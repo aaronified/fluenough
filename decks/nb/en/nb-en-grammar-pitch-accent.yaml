@@ -1,0 +1,20 @@
+schema: 1
+id: "nb-en-grammar-pitch-accent"
+kind: "layer"
+core: "nb-grammar-pitch-accent"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pitch accent: tone 1 and tone 2"
+description: "Pairs that differ by their pitch accent: Wiktionary marks the first with tone 1 (¹) and the second with tone 2 (²). Text-to-speech may not make the difference. Not yet checked by a Norwegian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Pitch accent: tone 1 and tone 2"
+  slot_name: "word"
+  slots:
+    "first": "the word with tone 1"
+    "second": "the word with tone 2"
+  entries:
+    "vannet-vanne": "first: the water (definite of vann), tone 1, /¹ʋanːə/; second: to water, tone 2, /²ʋanːə/."
+    "brygget-brygge": "first: the brew (definite of brygg), tone 1, /¹brʏɡːə/; second: pier, jetty; to brew, tone 2, /²brʏɡːə/."
+    "boender-boenner": "first: farmers (plural of bonde), tone 1, /¹bœnːər/; second: beans; prayers (plural of bønne and bønn), tone 2, /²bœnər/."
+  notes: "English Wikipedia, \"Norwegian phonology\", retrieved 2026-12-22 (CC BY-SA 4.0), section Accent: \"Norwegian is a stress-accent language, but has elements of pitch accent, with two distinct pitch patterns. They are used to differentiate polysyllabic words with otherwise identical pronunciation.\" English Wikipedia, \"Norwegian phonology\", section Accent: \"Accent 1 generally occurs in words that were monosyllabic in Old Norse, and accent 2 in words that were polysyllabic.\" Forms: English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22. Not yet checked by a Norwegian speaker: please report any mistake."

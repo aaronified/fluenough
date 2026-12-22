@@ -199,3 +199,14 @@ Facets a deck builder doubts, for a Norwegian reviewer. See [README](README.md).
 | nb-4481 | nb-abstract-words | meaning: the taught gloss of grundig is "thorough", shortened or chosen from Wiktionary's "careful, exhaustive, meticulous, painstaking, thorough, solid"; confirm it is the common meaning | Sonnet builder (nb word units to B1) | 2026-12-22 |
 | nb-4485 | nb-abstract-words | meaning: the taught gloss of anelse is "clue, idea", shortened or chosen from Wiktionary's "the act of guessing, sensing, suspecting; a clue, idea"; confirm it is the common meaning | Sonnet builder (nb word units to B1) | 2026-12-22 |
 | nb-4490 | nb-abstract-words | meaning: the taught gloss of styring is "control, rule, administration", shortened or chosen from Wiktionary's "control, rule, administration, government, management"; confirm it is the common meaning | Sonnet builder (nb word units to B1) | 2026-12-22 |
+
+## Grammar decks (2026-12-22)
+
+| Card | Deck | Question | Raised by | Date |
+|---|---|---|---|---|
+| all grammar decks | nb-grammar-* | grammar: tables are Wiktionary forms (all listed variants accepted) and the sentences are Tatoeba pairs picked by form matching, not parsed; confirm each sentence shows its topic | Sonnet builder (nb grammar) | 2026-12-22 |
+| nb-grammar-pitch-accent | nb-grammar-pitch-accent | sound: only 3 pairs; tones are Wiktionary's ¹ and ²; bønder and bønner also differ in Wiktionary's vowel/consonant length; confirm the pairs and that the gloss is right | Sonnet builder (nb grammar) | 2026-12-22 |
+| nb-grammar-sound-differences | nb-grammar-sound-differences | sound: pairs have identical Wiktionary IPA; some second words are rare (segl, gjest and jest); confirm | Sonnet builder (nb grammar) | 2026-12-22 |
+| nb-grammar-articles, nb-grammar-passive | nb-grammar-articles | grammar: empty cells are forms Wiktionary does not list; the -s passive is taken from verb tables and some (kjennes, læres, vaskes) may be more natural with another sense | Sonnet builder (nb grammar) | 2026-12-22 |
+| nb-grammar-imperative | nb-grammar-imperative | grammar: Wiktionary gives two imperatives for some verbs (åpne: åpn or åpne) | Sonnet builder (nb grammar) | 2026-12-22 |
+| nb-grammar-separable-particle-verbs | nb-grammar-separable-particle-verbs | grammar: only 5 particle verbs have forms on Wiktionary | Sonnet builder (nb grammar) | 2026-12-22 |

@@ -1,0 +1,42 @@
+# Norwegian (Bokmål) grammar table: Particle verbs. English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22.
+schema: 1
+id: "nb-grammar-separable-particle-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22."
+pattern:
+  slots: ["infinitive", "present", "past"]
+  entries:
+    - lemma: "ta med"
+      key: "ta-med"
+      forms:
+        "infinitive": "ta med"
+        "present": "tar med"
+        "past": "tok med"
+    - lemma: "finne opp"
+      key: "finne-opp"
+      forms:
+        "infinitive": "finne opp"
+        "present": "finner opp"
+        "past": "fant opp"
+    - lemma: "stå på"
+      key: "staa-paa"
+      forms:
+        "infinitive": "stå på"
+        "present": "står på"
+        "past": ["stod på", "sto på"]
+    - lemma: "laste opp"
+      key: "laste-opp"
+      forms:
+        "infinitive": "laste opp"
+        "present": "laster opp"
+        "past": "lastet opp"
+    - lemma: "laste ned"
+      key: "laste-ned"
+      forms:
+        "infinitive": "laste ned"
+        "present": "laster ned"
+        "past": "lastet ned"

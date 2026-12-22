@@ -1,0 +1,40 @@
+# Norwegian (Bokmål) grammar table: Verb second, part by part. English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22.
+schema: 1
+id: "nb-grammar-v2-word-order"
+part: "core"
+kind: "grammar"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22."
+pattern:
+  slots: ["first", "verb", "subject", "rest"]
+  entries:
+    - lemma: "Tatoeba 2886116"
+      key: "t2886116"
+      forms:
+        "first": "I dag"
+        "verb": "er"
+        "subject": "det"
+        "rest": "fødselsdagen til dattera di."
+    - lemma: "Tatoeba 2935184"
+      key: "t2935184"
+      forms:
+        "first": "I går"
+        "verb": "var"
+        "subject": "det"
+        "rest": "søndag, ikke lørdag."
+    - lemma: "Tatoeba 3304560"
+      key: "t3304560"
+      forms:
+        "first": "Nå"
+        "verb": "er"
+        "subject": "det"
+        "rest": "nok!"
+    - lemma: "Tatoeba 12576089"
+      key: "t12576089"
+      forms:
+        "first": "I dag"
+        "verb": "har"
+        "subject": "jeg"
+        "rest": "sett en stor gris."
