@@ -1,0 +1,40 @@
+schema: 1
+id: "ne-en-grammar-compound-verbs"
+kind: "layer"
+core: "ne-grammar-compound-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Two verbs as one"
+license: "CC-BY-SA-4.0"
+description: "Sentences where a second verb adds a shade of meaning, such as going on or being finished. Taken from Tatoeba and English Wiktionary. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ne-7222":
+    native: "I am eating."
+    notes:
+      "n1": "A second verb such as रहनु (rahanu) or सक्नु (saknu) is added to the first to say that an action goes on or is finished."
+  "ne-7223":
+    native: "I am studying."
+  "ne-7224":
+    native: "I was listening."
+  "ne-7225":
+    native: "I've finished cleaning my room."
+  "ne-7226":
+    native: "The moon has come out."
+  "ne-7227":
+    native: "I'll bring you a cup of tea while you wait."
+    bases:
+      "कप": { meaning: "cup" }
+      "ल्याइदिन्छु": { meaning: "to bring" }
+  "ne-7228":
+    native: "I am working."
+  "ne-7229":
+    native: "He is asleep."
+  "ne-7231":
+    native: "There's someone waiting for me outside."
+    bases:
+      "कोही": { meaning: "someone, anyone" }
+  "ne-7232":
+    native: "I'm still doing that."
+    bases:
+      "अझै": { meaning: "still, yet" }
+      "त्यही": { meaning: "that very" }
