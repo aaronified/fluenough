@@ -1,0 +1,27 @@
+schema: 1
+id: "yi-en-grammar-be-and-have"
+kind: "layer"
+core: "yi-grammar-be-and-have"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be and to have"
+license: "CC-BY-SA-4.0"
+description: "zayn (to be) and hobn (to have) in the present, past and future. Not yet checked by a Yiddish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "To be and to have"
+  slot_name: "person"
+  slots:
+    "ikh": "I (ikh)"
+    "du": "you (du)"
+    "er": "he (er)"
+    "mir": "we (mir)"
+    "ir": "you (ir)"
+    "zey": "they (zey)"
+  entries:
+    "zayn-present": "zayn, present: to be"
+    "zayn-past": "zayn, past: to be"
+    "zayn-future": "zayn, future: to be"
+    "hobn-present": "hobn, present: to have"
+    "hobn-past": "hobn, past: to have"
+    "hobn-future": "hobn, future: to have"
+  notes: "English Wikipedia, Yiddish grammar (revision 1388806739), section Auxiliary-verb constructions: \"Instead, the auxiliary verbs hobn 'to have' or zayn 'to be' are used with the past participle of the verb to construct the past tense.\" (Yiddish-script forms left out of the quotation where a romanisation follows them.) Not yet checked by a Yiddish speaker: please report any mistake."

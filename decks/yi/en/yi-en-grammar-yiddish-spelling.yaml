@@ -1,0 +1,30 @@
+schema: 1
+id: "yi-en-grammar-yiddish-spelling"
+kind: "layer"
+core: "yi-grammar-yiddish-spelling"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Spelling: final forms and letter pairs"
+license: "CC-BY-SA-4.0"
+description: "Five letters change shape at the end of a word, and some sounds take two or three letters. Not yet checked by a Yiddish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Spelling: final forms and letter pairs"
+  slot_name: "column"
+  slots:
+    "letter": "letter or letters"
+    "other": "at the end of a word"
+    "word": "a word"
+  entries:
+    "khof": "khof: is the form at the end of a word, as in ikh: I"
+    "mem": "mem: is the form at the end of a word, as in problem: problem"
+    "nun": "nun: is the form at the end of a word, as in hobn: to have"
+    "fey": "fey: is the form at the end of a word, as in dorf: village"
+    "tsadik": "tsadik: is the form at the end of a word, as in alts: everything"
+    "tsvey-vovn": "tsvey vovn: two or three letters for the sound v, as in vos: what"
+    "vov-yud": "vov yud: two or three letters for the sound oy, as in azoy: so, thus"
+    "tsvey-yudn": "tsvey yudn: two or three letters for the sound ey, as in zey: they"
+    "pasekh-tsvey-yudn": "pasekh tsvey yudn: two or three letters for the sound ay, as in zayn: to be"
+    "zayen-shin": "zayen shin: two or three letters for the sound zh, as in zhabe: frog"
+    "tes-shin": "tes shin: two or three letters for the sound tsh, as in mentsh: human being"
+    "daled-zayen-shin": "daled zayen shin: two or three letters for the sound dzh, as in fridzhider: refrigerator"
+  notes: "English Wikipedia, Yiddish orthography (revision 1390656209), section Yiddish alphabet: \"The table also includes several digraphs and a trigraph that are standard elements of the Yiddish writing system.\" Not yet checked by a Yiddish speaker: please report any mistake."

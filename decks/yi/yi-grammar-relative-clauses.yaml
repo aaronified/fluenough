@@ -1,0 +1,33 @@
+schema: 1
+id: "yi-grammar-relative-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "Forms and glosses: English Wiktionary Yiddish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["main", "vos", "rest"]
+  entries:
+    - lemma: "aramish iz a semitishe shprakh vos vert shoyn geredt toyznter yorn."
+      reading: "aramish iz a semitishe shprakh vos vert shoyn geredt toyznter yorn."
+      key: "relative-clauses-1"
+      forms:
+        "main": "אַראַמיש איז אַ סעמיטישע שפּראַך"
+        "vos": "וואָס"
+        "rest": "ווערט שוין גערעדט טויזנטער יאָרן."
+      readings:
+        "main": "aramish iz a semitishe shprakh"
+        "vos": "vos"
+        "rest": "vert shoyn geredt toyznter yorn."
+    - lemma: "un oyf tsepukenish di ale sonim vos viln undz farshvartsn undzer ponim"
+      reading: "un oyf tsepukenish di ale sonim vos viln undz farshvartsn undzer ponim"
+      key: "relative-clauses-2"
+      forms:
+        "main": "און אױף צעפּוקעניש די אַלע שׂונאים"
+        "vos": "וואָס"
+        "rest": "ווילן אונדז פֿאַרשוואַרצן אונדזער פּנים"
+      readings:
+        "main": "un oyf tsepukenish di ale sonim"
+        "vos": "vos"
+        "rest": "viln undz farshvartsn undzer ponim"
