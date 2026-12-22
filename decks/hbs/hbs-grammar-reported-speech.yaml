@@ -1,0 +1,169 @@
+schema: 1
+id: "hbs-grammar-reported-speech"
+part: "core"
+kind: "vocab"
+language: { code: "hbs", iso639_3: "hbs", name: "Serbo-Croatian", script: "latin", scripts: ["latin", "cyrillic"], tts: "sr-RS", icon: "S" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Forms from the English Wiktionary Serbo-Croatian entries (kaikki.org dump of 2026-12-22; CC BY-SA 4.0); sentences from Tatoeba (srp, hrv and bos with English, downloaded 2026-12-22; CC BY 2.0 FR)."
+cards:
+  - id: "hbs-5016"
+    target: "Mislim da su srećni."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да су срећни." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #5002271 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5002271)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "su", ref: "hbs-0162" }, { word: "srećni", ref: "hbs-0293" }]
+  - id: "hbs-5017"
+    target: "Mislim da te razumem."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да те разумем." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #5034770 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5034770)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "te", ref: "hbs-0007" }, { word: "razumem", ref: "hbs-0188" }]
+  - id: "hbs-5018"
+    target: "Mislim da je važno."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да је важно." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8829860 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8829860)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "je", ref: "hbs-0162" }, { word: "važno", ref: "hbs-0321" }]
+  - id: "hbs-5019"
+    target: "Mislim da pripadam ovde."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да припадам овде." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8840431 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8840431)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "pripadam", ref: "hbs-3092" }, { word: "ovde", ref: "hbs-0197" }]
+  - id: "hbs-5020"
+    target: "Mislim da mogu pobediti."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да могу победити." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8840703 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8840703)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "mogu", ref: "hbs-0169" }, { word: "pobediti", ref: "hbs-2777" }]
+  - id: "hbs-5021"
+    target: "Mislim da bi uživao."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да би уживао." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8869779 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8869779)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "bi", ref: "hbs-0162" }, { word: "uživao", ref: "hbs-2678" }]
+  - id: "hbs-5022"
+    target: "Mislim da bi uživala."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да би уживала." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8869781 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8869781)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "bi", ref: "hbs-0162" }, { word: "uživala", ref: "hbs-2678" }]
+  - id: "hbs-5023"
+    target: "Rekla je da je privlačna."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Рекла је да је привлачна." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #665337 by potatosoup, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/665337)" }
+    bases: [{ word: "Rekla", ref: "hbs-0176" }, { word: "je", ref: "hbs-0162" }, { word: "da", base: "da" }, { word: "privlačna", ref: "hbs-1473" }]
+  - id: "hbs-5024"
+    target: "Mislim da niko ne zna."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да нико не зна." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #4250301 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4250301)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "niko", ref: "hbs-0064" }, { word: "ne", ref: "hbs-0002" }, { word: "zna", ref: "hbs-0167" }]
+  - id: "hbs-5025"
+    target: "Mislim da smo imali sreće."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да смо имали среће." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #5002942 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5002942)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "smo", ref: "hbs-0162" }, { word: "imali", ref: "hbs-0163" }, { word: "sreće", ref: "hbs-2065" }]
+  - id: "hbs-5026"
+    target: "Mislila sam da trebaš pomoć."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислила сам да требаш помоћ." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #5864140 by astru, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5864140)" }
+    bases: [{ word: "Mislila", ref: "hbs-0187" }, { word: "sam", ref: "hbs-0162" }, { word: "da", base: "da" }, { word: "trebaš", ref: "hbs-0192" }, { word: "pomoć", ref: "hbs-1295" }]
+  - id: "hbs-5027"
+    target: "Mislim da pomaže."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да помаже." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8823952 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8823952)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "pomaže", ref: "hbs-1296" }]
+  - id: "hbs-5028"
+    target: "Mislim da se svi plaše."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да се сви плаше." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8835540 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8835540)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "se", ref: "hbs-0062" }, { word: "svi", ref: "hbs-0242" }, { word: "plaše", ref: "hbs-2082" }]
+  - id: "hbs-5029"
+    target: "Mislim da možemo."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да можемо." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8845646 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8845646)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "možemo", ref: "hbs-0169" }]
+  - id: "hbs-5030"
+    target: "Mislim da su me pratili."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да су ме пратили." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8870056 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8870056)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "su", ref: "hbs-0162" }, { word: "me", ref: "hbs-0006" }, { word: "pratili", ref: "hbs-3109" }]
+  - id: "hbs-5031"
+    target: "Mislio sam da me znaš."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислио сам да ме знаш." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8928730 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8928730)" }
+    bases: [{ word: "Mislio", ref: "hbs-0187" }, { word: "sam", ref: "hbs-0162" }, { word: "da", base: "da" }, { word: "me", ref: "hbs-0006" }, { word: "znaš", ref: "hbs-0167" }]
+  - id: "hbs-5032"
+    target: "Mislio sam da me poznaješ."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислио сам да ме познајеш." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8928731 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8928731)" }
+    bases: [{ word: "Mislio", ref: "hbs-0187" }, { word: "sam", ref: "hbs-0162" }, { word: "da", base: "da" }, { word: "me", ref: "hbs-0006" }, { word: "poznaješ", ref: "hbs-0433" }]
+  - id: "hbs-5033"
+    target: "Mislio sam da me poznajete."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислио сам да ме познајете." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #8928733 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/8928733)" }
+    bases: [{ word: "Mislio", ref: "hbs-0187" }, { word: "sam", ref: "hbs-0162" }, { word: "da", base: "da" }, { word: "me", ref: "hbs-0006" }, { word: "poznajete", ref: "hbs-0433" }]
+  - id: "hbs-5034"
+    target: "Mislim da smo našli jednog."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да смо нашли једног." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #11057529 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11057529)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "smo", ref: "hbs-0162" }, { word: "našli", ref: "hbs-0398" }, { word: "jednog", ref: "hbs-0125" }]
+  - id: "hbs-5035"
+    target: "Mislim da smo se već upoznali."
+    pos: "phrase"
+    target_scripts: { cyrillic: "Мислим да смо се већ упознали." }
+    tags: ["grammar", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "Sentence: Tatoeba #4246918 by Lebad, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4246918)" }
+    bases: [{ word: "Mislim", ref: "hbs-0187" }, { word: "da", base: "da" }, { word: "smo", ref: "hbs-0162" }, { word: "se", ref: "hbs-0062" }, { word: "već", ref: "hbs-0210" }, { word: "upoznali", ref: "hbs-2899" }]

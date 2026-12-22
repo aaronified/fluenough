@@ -1,0 +1,23 @@
+schema: 1
+id: "hbs-en-grammar-be-verb"
+kind: "layer"
+core: "hbs-grammar-be-verb"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The verb to be"
+description: "The three present forms of biti, to be. Forms and glosses: English Wiktionary. Not yet checked by a Serbo-Croatian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "The verb to be"
+  slot_name: "person"
+  slots:
+    "ja": "ja (I)"
+    "ti": "ti (you, singular)"
+    "on/ona/ono": "on, ona, ono (he, she, it)"
+    "mi": "mi (we)"
+    "vi": "vi (you, plural or formal)"
+    "oni/one/ona": "oni, one, ona (they)"
+  entries:
+    "sam": "sam: to be, the short unstressed present (am, is, are)."
+    "jesam": "jesam: to be, the emphatic present, used alone and in answers."
+    "budem": "budem: the perfective present of biti, used after if and when."
