@@ -8,23 +8,6 @@ license: "CC-BY-SA-4.0"
 source: "Sentences from Tatoeba (CC BY 2.0 FR) and English Wiktionary usage examples (CC BY-SA). Nothing is written by the builder."
 tags: ["beginner", "grammar", "unreviewed"]
 cards:
-  - id: "ne-7247"
-    target: "उसले भर्खरै भन्यो कि ऊ घरमा छैन।"
-    reading: "usle bharkharai bhanyo ki ū gharmā chaina."
-    ipa: "usle bʱʌrkʰʌrʌi bʱʌnjo ki u ɡʱʌrmaː t͡sʰʌinʌ"
-    phonetic: "[usle bʱʌrkʰʌɾʌi bʱʌnjo ki u ɡʱʌrmaː t͡sʰʌinʌ]"
-    phonetic_source: "rules"
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases:
-      - { word: "उसले", ref: "ne-1129" }
-      - { word: "भर्खरै", base: "भर्खरै", reading: "bharkharai" }
-      - { word: "भन्यो", ref: "ne-0403" }
-      - { word: "कि", ref: "ne-0249" }
-      - { word: "ऊ", ref: "ne-1102" }
-      - { word: "घरमा", ref: "ne-0128" }
-      - { word: "छैन", ref: "ne-4602" }
   - id: "ne-7248"
     target: "के गर्ने भनेर उनलाई थाहा थिएन।"
     reading: "ke garne bhaner unlāī thāhā thiena."
@@ -32,6 +15,8 @@ cards:
     phonetic: "[ke ɡʌrne bʱʌner unlaːi t̪ʰaːɦaː t̪ʰienʌ]"
     phonetic_source: "rules"
     pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
     bases:
       - { word: "के", ref: "ne-0135" }
       - { word: "गर्ने", ref: "ne-4601" }
