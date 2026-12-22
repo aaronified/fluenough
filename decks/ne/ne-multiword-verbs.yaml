@@ -1,0 +1,177 @@
+schema: 1
+id: "ne-multiword-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "ne", iso639_3: "npi", name: "Nepali", script: "devanagari", tts: "ne-NP", icon: "ने" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Nepali entries and their usage examples (CC BY-SA), kaikki.org dump"
+genre: "multiword"
+pattern_family: "phrasal"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "ne-8100"
+    target: "मन पर्नु"
+    reading: "man parnu"
+    ipa: "mʌn pʌrnu"
+    phonetic: "[mʌn pʌrnu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/मन"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "मन", ref: "ne-0422" }
+      - { word: "पर्नु", ref: "ne-1525" }
+  - id: "ne-8101"
+    target: "घूस दिनु"
+    reading: "ghūs dinu"
+    ipa: "ɡʱus d̪inu"
+    phonetic: "[ɡʱus d̪inu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/घूस"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "घूस", ref: "ne-4440" }
+      - { word: "दिनु", ref: "ne-1501" }
+  - id: "ne-8102"
+    target: "घूस खानु"
+    reading: "ghūs khānu"
+    ipa: "ɡʱus kʰaːnu"
+    phonetic: "[ɡʱus kʰaːnu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/घूस"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "घूस", ref: "ne-4440" }
+      - { word: "खानु", ref: "ne-4603" }
+  - id: "ne-8103"
+    target: "प्रश्न सोध्नु"
+    reading: "praśna sodhnu"
+    ipa: "prʌsnʌ sod̪ʱnu"
+    phonetic: "[prʌsnʌ sod̪ʱnu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/प्रश्न"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "प्रश्न", ref: "ne-4161" }
+      - { word: "सोध्नु", ref: "ne-1511" }
+  - id: "ne-8104"
+    target: "प्रश्न गर्नु"
+    reading: "praśna garnu"
+    ipa: "prʌsnʌ ɡʌrnu"
+    phonetic: "[prʌsnʌ ɡʌrnu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/प्रश्न"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "प्रश्न", ref: "ne-4161" }
+      - { word: "गर्नु", ref: "ne-4601" }
+  - id: "ne-8105"
+    target: "प्रयोग गर्नु"
+    reading: "prayog garnu"
+    ipa: "prʌjoɡ ɡʌrnu"
+    phonetic: "[prʌjoɡ ɡʌrnu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/प्रयोग"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "प्रयोग", ref: "ne-4392" }
+      - { word: "गर्नु", ref: "ne-4601" }
+  - id: "ne-8106"
+    target: "माफ गर्नु"
+    reading: "māph garnu"
+    ipa: "maːpʰ ɡʌrnu"
+    phonetic: "[maːpʰ ɡʌrnu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/माफ"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "माफ", ref: "ne-4142" }
+      - { word: "गर्नु", ref: "ne-4601" }
+  - id: "ne-8107"
+    target: "पक्का गर्नु"
+    reading: "pakkā garnu"
+    ipa: "pʌkkaː ɡʌrnu"
+    phonetic: "[pʌkkaː ɡʌrnu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/पक्का"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "पक्का", ref: "ne-4357" }
+      - { word: "गर्नु", ref: "ne-4601" }
+  - id: "ne-8108"
+    target: "परिचय गराउनु"
+    reading: "paricay garāunu"
+    ipa: "pʌrit͡sʌj ɡʌraːunu"
+    phonetic: "[pʌɾit͡sʌj ɡʌɾaːunu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/परिचय"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "परिचय", ref: "ne-1405" }
+      - { word: "गराउनु", ref: "ne-4277" }
+  - id: "ne-8109"
+    target: "मन भाँच्नु"
+    reading: "man bhām̐cnu"
+    ipa: "mʌn bʱãːt͡snu"
+    phonetic: "[mʌn bʱãːt͡snu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/मन"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "मन", ref: "ne-0422" }
+      - { word: "भाँच्नु", ref: "ne-4254" }
+  - id: "ne-8110"
+    target: "म्वाइँ खानु"
+    reading: "mvāĩ khānu"
+    ipa: "mwaːĩ kʰaːnu"
+    phonetic: "[mwaːĩ kʰaːnu]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    level: "B1"
+    modes: ["recognition", "production", "listening"]
+    source: "https://en.wiktionary.org/wiki/म्वाइँ"
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases:
+      - { word: "म्वाइँ", ref: "ne-4436" }
+      - { word: "खानु", ref: "ne-4603" }

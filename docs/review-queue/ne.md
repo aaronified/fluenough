@@ -90,3 +90,5 @@ Facets a deck builder doubts, for a Nepali reviewer. See [README](README.md). Ro
 | unit-level | B1 word decks (ne-4000..ne-4618) | meaning | Glosses are cut from en.wiktionary (kaikki) senses and themes are chosen by the builder; several words are literary or old-dictionary entries (कप्नु, पानु, मास्नु, ताकिति): confirm they are everyday words | NE-B1 | 2026-12-22 |
 | unit-level | B1 word decks | note | Etymology notes (borrowed from, comes from Sanskrit) follow the Wiktionary entry and are not checked further | NE-B1 | 2026-12-22 |
 | course-wide | sentences (ne-7000..ne-7119) | example | Tatoeba sentences as contributed, not checked by a speaker; some use तपाईको or tight spelling variants: confirm spelling and naturalness | NE-B1 | 2026-12-22 |
+| unit-level | proverbs-1, multiword-verbs | meaning | Proverbs (7) and two-word verbs (11) come from Wikiquote and Wiktionary only; confirm wording and meaning | NE-B1 | 2026-12-22 |
+| unit-level | situations | note | Cards are picked by the builder from existing decks: confirm the sheets are useful; police and emergency words are thin | NE-B1 | 2026-12-22 |

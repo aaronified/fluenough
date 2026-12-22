@@ -1,0 +1,79 @@
+schema: 1
+id: "ne-situations"
+name: "Nepali situations"
+kind: situations
+language: { code: ne, iso639_3: npi, name: Nepali, script: devanagari, tts: ne-NP, icon: "ने" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments, chosen from cards the course already has. Not yet checked by a Nepali speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["ne-0001", "ne-0002", "ne-0003", "ne-0004", "ne-0005", "ne-0007", "ne-0008", "ne-0015", "ne-0016", "ne-0017", "ne-0018"]
+    words: ["ne-1010", "ne-1009", "ne-1117", "ne-1100", "ne-1106"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    phrases: ["ne-0010", "ne-0006", "ne-0013"]
+    words: ["ne-2802", "ne-2801", "ne-2700", "ne-2702", "ne-2703", "ne-2704", "ne-2705", "ne-2706", "ne-2707", "ne-2708", "ne-2709", "ne-2710", "ne-2712", "ne-2603", "ne-2604"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Bus and journey" }
+    phrases: ["ne-0010", "ne-0011"]
+    words: ["ne-2800", "ne-2711", "ne-2605", "ne-2604", "ne-2808", "ne-1909", "ne-1910", "ne-1911"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel and airport" }
+    phrases: ["ne-0012", "ne-0014"]
+    words: ["ne-2806", "ne-4311", "ne-4310", "ne-4315", "ne-2805", "ne-2807", "ne-2709", "ne-1909", "ne-1905"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["ne-0019", "ne-0006"]
+    words: ["ne-3002", "ne-3115", "ne-3103", "ne-3104", "ne-3106", "ne-3100", "ne-3101", "ne-2511", "ne-2503", "ne-2602"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shops and market" }
+    phrases: ["ne-0006", "ne-0007"]
+    words: ["ne-2600", "ne-2601", "ne-2602", "ne-2603", "ne-2606", "ne-2500", "ne-2501", "ne-2502", "ne-1700", "ne-1701", "ne-1004", "ne-4063", "ne-4064"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Food and eating out" }
+    phrases: ["ne-0006", "ne-0007"]
+    words: ["ne-2400", "ne-2401", "ne-2402", "ne-2403", "ne-2404", "ne-2405", "ne-2406", "ne-2409", "ne-2425", "ne-2426", "ne-2429", "ne-2435", "ne-2455", "ne-2456", "ne-4106"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and illness" }
+    phrases: ["ne-0011", "ne-0013"]
+    words: ["ne-3001", "ne-2927", "ne-2928", "ne-2926", "ne-2929", "ne-4086", "ne-4087", "ne-4089", "ne-4098", "ne-4103"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["ne-0020", "ne-0010"]
+    words: ["ne-2203", "ne-3001", "ne-4343", "ne-4578", "ne-4580", "ne-2924", "ne-2914"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Phone and messages" }
+    phrases: ["ne-0010", "ne-0013"]
+    words: ["ne-4301", "ne-4302", "ne-4303", "ne-4304", "ne-4306", "ne-4464", "ne-4305"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and money" }
+    phrases: ["ne-0006"]
+    words: ["ne-2607", "ne-2602", "ne-2603", "ne-2606", "ne-4066", "ne-4067", "ne-4075", "ne-1710", "ne-1708"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["ne-0011", "ne-0013"]
+    words: ["ne-3000", "ne-4145", "ne-4146", "ne-4147", "ne-4152", "ne-4153", "ne-4155", "ne-4160", "ne-4161", "ne-4166", "ne-4168", "ne-4170"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["ne-0012"]
+    words: ["ne-2200", "ne-2201", "ne-2202", "ne-2204", "ne-2207", "ne-2210", "ne-2211", "ne-2212", "ne-2214", "ne-2219"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Police and the street" }
+    phrases: ["ne-0010", "ne-0009"]
+    words: ["ne-2203", "ne-2700", "ne-2702", "ne-2704", "ne-2710", "ne-2804", "ne-2803", "ne-2800", "ne-2712"]
