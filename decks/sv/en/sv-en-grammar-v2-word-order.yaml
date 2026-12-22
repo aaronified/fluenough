@@ -1,0 +1,30 @@
+schema: 1
+id: "sv-en-grammar-v2-word-order"
+kind: "layer"
+core: "sv-grammar-v2-word-order"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The verb comes second"
+description: "A main clause keeps the verb in second place, so after an opening adverb the subject follows the verb. Real sentences from Tatoeba. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The verb comes second"
+  slot_name: "part"
+  slots:
+    "first part": "what comes first"
+    "verb": "the verb"
+    "rest": "the rest"
+  entries:
+    "t4445567": "\"Now we can go.\" (Tatoeba sentence 4445567 by richke, translation 2891786 by CK, CC BY 2.0 FR)."
+    "t7889867": "\"Today it's Wednesday.\" (Tatoeba sentence 7889867 by Matteusmauritz, translation 7889865 by Matteusmauritz, CC BY 2.0 FR)."
+    "t1465364": "\"Here comes our teacher.\" (Tatoeba sentence 1465364 by Tximist, translation 272782 by CK, CC BY 2.0 FR)."
+    "t10164570": "\"Here's the key to my apartment.\" (Tatoeba sentence 10164570 by SilasNordgren, translation 3826575 by CK, CC BY 2.0 FR)."
+    "t918719": "\"Now they have three children.\" (Tatoeba sentence 918719 by Tximist, translation 305516 by CK, CC BY 2.0 FR)."
+    "t12025420": "\"Sometimes it's easy.\" (Tatoeba sentence 12025420 by Pineapple, translation 3737549 by CK, CC BY 2.0 FR)."
+    "t12025416": "\"Yesterday I bought a book.\" (Tatoeba sentence 12025416 by Pineapple, translation 453344 by saasmath, CC BY 2.0 FR)."
+    "t4452857": "\"Yesterday was Monday.\" (Tatoeba sentence 4452857 by richke, translation 3822343 by CK, CC BY 2.0 FR)."
+    "t4451353": "\"Now I've seen everything.\" (Tatoeba sentence 4451353 by richke, translation 3096274 by CK, CC BY 2.0 FR)."
+    "t1414075": "\"He often doesn't come to school.\" (Tatoeba sentence 1414075 by Fargy, translation 1315800 by CK, CC BY 2.0 FR)."
+    "t1490041": "\"You can eat very well there.\" (Tatoeba sentence 1490041 by marco87, translation 1490039 by marco87, CC BY 2.0 FR)."
+    "t2261270": "\"Sometimes, I don't understand him.\" (Tatoeba sentence 2261270 by Tximist, translation 1362553 by DanielTzvi, CC BY 2.0 FR)."
+  notes: "English Wikipedia, Swedish grammar (revision 1385083823), section Syntax: \"Like German, Swedish utilizes verb-second word order in main clauses, for instance after adverbs, adverbial phrases, and dependent clauses.\" Each sentence is a real Swedish sentence of Tatoeba (CC BY 2.0 FR, https://tatoeba.org), cut into its parts (the punctuation next to a cut may be left out of a cell) and not otherwise changed; its English is Tatoeba's translation. Cells left empty are not drilled. Not yet checked by a Swedish speaker: please report any mistake."

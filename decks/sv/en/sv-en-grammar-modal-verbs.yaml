@@ -1,0 +1,27 @@
+schema: 1
+id: "sv-en-grammar-modal-verbs"
+kind: "layer"
+core: "sv-grammar-modal-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Modal verbs"
+description: "Verbs used with another verb to say can, want, must, may, need, shall, ought to and usually. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Modal verbs"
+  slot_name: "form"
+  slots:
+    "infinitive": "the infinitive"
+    "present": "the present"
+    "past": "the past"
+    "supine": "the supine, used after har or hade"
+  entries:
+    "kunna": "kunna: to be able to."
+    "vilja": "vilja: to want, desire."
+    "maaste": "måste: must, have to."
+    "faa": "få: to get, to receive."
+    "behoeva": "behöva: to need."
+    "skola": "skola: shall, will, be going to expresses intended future."
+    "boera": "böra: should, ought to."
+    "bruka": "bruka: to use to."
+  notes: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Swedish grammar (revision 1385083823), section Verbs: \"Verbs do not inflect for person or number in modern standard Swedish.\" Not yet checked by a Swedish speaker: please report any mistake."

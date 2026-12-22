@@ -1,0 +1,76 @@
+# Swedish grammar topic modal-verbs. Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia.
+schema: 1
+id: "sv-grammar-modal-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia."
+pattern:
+  slots: ["infinitive", "present", "past", "supine"]
+  entries:
+    - lemma: "kunna"
+      key: "kunna"
+      ipa: "ˈkɵnːa"
+      forms:
+        "infinitive": "kunna"
+        "present": "kan"
+        "past": "kunde"
+        "supine": "kunnat"
+    - lemma: "vilja"
+      key: "vilja"
+      ipa: "ˈvɪlːja"
+      forms:
+        "infinitive": "vilja"
+        "present": "vill"
+        "past": "ville"
+        "supine": "velat"
+    - lemma: "måste"
+      key: "maaste"
+      ipa: "ˈmɔstɛ"
+      forms:
+        "infinitive": "måste"
+        "present": "måste"
+        "past": "måste"
+        "supine": "måst"
+    - lemma: "få"
+      key: "faa"
+      ipa: "foː"
+      forms:
+        "infinitive": "få"
+        "present": "får"
+        "past": "fick"
+        "supine": "fått"
+    - lemma: "behöva"
+      key: "behoeva"
+      ipa: "bɛˈhøːva"
+      forms:
+        "infinitive": "behöva"
+        "present": "behöver"
+        "past": "behövde"
+        "supine": "behövt"
+    - lemma: "skola"
+      key: "skola"
+      ipa: "ˈskuːla"
+      forms:
+        "infinitive": "skola"
+        "present": ["ska", "skall"]
+        "past": "skulle"
+        "supine": "skolat"
+    - lemma: "böra"
+      key: "boera"
+      ipa: "ˈbøːra"
+      forms:
+        "infinitive": "böra"
+        "present": "bör"
+        "past": "borde"
+        "supine": "bort"
+    - lemma: "bruka"
+      key: "bruka"
+      ipa: "ˈbrʉːka"
+      forms:
+        "infinitive": "bruka"
+        "present": "brukar"
+        "past": "brukade"
+        "supine": "brukat"

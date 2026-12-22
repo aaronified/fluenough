@@ -1,0 +1,22 @@
+schema: 1
+id: "sv-en-grammar-articles"
+kind: "layer"
+core: "sv-grammar-articles"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Articles"
+description: "The indefinite article en or ett, and the words put before a definite noun phrase. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Articles"
+  slot_name: "form"
+  slots:
+    "common": "with an en-word"
+    "neuter": "with an ett-word"
+    "plural": "with a plural noun"
+  entries:
+    "en": "en, ett: a, an (no plural)."
+    "den": "den, det, de: the, before an adjective and its noun."
+    "den-haer": "den här, det här, de här: this, these."
+    "den-daer": "den där, det där, de där: that, those."
+  notes: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Swedish grammar (revision 1385083823), section Articles and definite forms: \"The indefinite article, which is only used in the singular, is en for common nouns, and ett for neuter nouns, e.g. en flaska (\"a bottle\"), ett brev (\"a letter\").\" \"When an adjective or numeral is used in front of a noun with the definite article, an additional definite article is placed before the adjective(s). This additional definite article is det for neuter nouns, den for common nouns, and de for plural nouns, e.g. den nya flaskan (\"the new bottle\"), det nya brevet (\"the new letter\"), de fem flaskorna (\"the five bottles\").\" Not yet checked by a Swedish speaker: please report any mistake."
