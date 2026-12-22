@@ -1,0 +1,83 @@
+# Swedish situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Swedish deck, so progress, audio and notes are the card's own.
+# Draft: the choice of cards needs a Swedish reviewer. Built only from cards that exist:
+# phrases are the phrasebook's, words are those of the matching units.
+schema: 1
+id: "sv-situations"
+name: "Swedish situations"
+kind: situations
+language: { code: sv, iso639_3: swe, name: Swedish, script: latin, tts: sv-SE, icon: "Sv" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Swedish speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["sv-0011", "sv-0012", "sv-0013", "sv-0014", "sv-0015", "sv-0016", "sv-0017", "sv-0018", "sv-0019", "sv-0026", "sv-0027", "sv-0028", "sv-0030"]
+    words: ["sv-0144", "sv-0151", "sv-0152", "sv-0147"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    phrases: ["sv-0024", "sv-0022"]
+    words: ["sv-0581", "sv-0554", "sv-0555", "sv-0556", "sv-0557", "sv-0559", "sv-0566", "sv-0567", "sv-0568", "sv-0569", "sv-0565", "sv-0564", "sv-1671", "sv-1645"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Bus and train" }
+    phrases: ["sv-0023"]
+    words: ["sv-0574", "sv-0573", "sv-0576", "sv-0575", "sv-0584", "sv-0585", "sv-0586", "sv-0590", "sv-0589", "sv-1638", "sv-1639", "sv-1654", "sv-1655", "sv-1656", "sv-1662", "sv-1659", "sv-1642"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel and airport" }
+    phrases: ["sv-0021", "sv-0022"]
+    words: ["sv-0577", "sv-0587", "sv-1649", "sv-1648", "sv-1650", "sv-1651", "sv-1652", "sv-1643", "sv-1635", "sv-1636", "sv-1691", "sv-2171", "sv-1696", "sv-2170", "sv-2168"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["sv-0023", "sv-0024"]
+    words: ["sv-0652", "sv-1688", "sv-1685", "sv-1686", "sv-2164", "sv-2165", "sv-2166", "sv-1687", "sv-0695", "sv-0700", "sv-0708", "sv-0697", "sv-0659", "sv-0663"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["sv-0023", "sv-0017", "sv-0015"]
+    words: ["sv-0540", "sv-0541", "sv-0542", "sv-0543", "sv-0544", "sv-0545", "sv-0546", "sv-0547", "sv-0548", "sv-0550", "sv-1131", "sv-1129", "sv-1182", "sv-1139", "sv-1141", "sv-1142", "sv-1181", "sv-1133", "sv-1146", "sv-1132"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["sv-0017", "sv-0015", "sv-0016"]
+    words: ["sv-0650", "sv-0651", "sv-1235", "sv-1236", "sv-1238", "sv-1239", "sv-1240", "sv-1242", "sv-1241", "sv-0463", "sv-1237", "sv-1144", "sv-1243", "sv-0472", "sv-0010", "sv-0473", "sv-0521", "sv-0522", "sv-0524", "sv-0525", "sv-0527", "sv-0528", "sv-0401"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    phrases: ["sv-0025", "sv-0020", "sv-0030"]
+    words: ["sv-0445", "sv-0446", "sv-0635", "sv-1234", "sv-0634", "sv-1184", "sv-1185", "sv-1186", "sv-1188", "sv-1191", "sv-1192", "sv-1206", "sv-1208", "sv-1211", "sv-1198", "sv-0615", "sv-0596", "sv-0603"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["sv-0025", "sv-0020", "sv-0021", "sv-0022"]
+    words: ["sv-0449", "sv-1214", "sv-2903", "sv-2901", "sv-2902", "sv-2910", "sv-2911", "sv-2912", "sv-2917", "sv-0200", "sv-2060", "sv-2921", "sv-2922", "sv-2908"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Road and traffic" }
+    phrases: ["sv-0023", "sv-0024"]
+    words: ["sv-0572", "sv-0592", "sv-0591", "sv-1673", "sv-1674", "sv-0593", "sv-1672", "sv-0594", "sv-1670", "sv-1667", "sv-1668", "sv-1669", "sv-1678", "sv-1679", "sv-1680", "sv-1676", "sv-1677", "sv-1675", "sv-1681", "sv-1682", "sv-1690"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post and messages" }
+    phrases: ["sv-0023"]
+    words: ["sv-0466", "sv-1146", "sv-2191", "sv-0146", "sv-1145", "sv-0240", "sv-0672", "sv-1412", "sv-2225"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Money and the bank" }
+    phrases: ["sv-0023", "sv-0017"]
+    words: ["sv-0636", "sv-0552", "sv-1182", "sv-1130", "sv-1150", "sv-1128", "sv-0551", "sv-0553", "sv-2170", "sv-1151", "sv-1181", "sv-1129", "sv-1166", "sv-1167", "sv-2309"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["sv-0019", "sv-0030"]
+    words: ["sv-0633", "sv-1303", "sv-1304", "sv-1305", "sv-1306", "sv-1307", "sv-1308", "sv-1310", "sv-1311", "sv-1312", "sv-0444", "sv-0452", "sv-0451", "sv-1313", "sv-1314", "sv-1315", "sv-1318", "sv-1348", "sv-1352", "sv-1339", "sv-1340"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["sv-0019", "sv-0028"]
+    words: ["sv-0441", "sv-0442", "sv-1815", "sv-0456", "sv-0455", "sv-0453", "sv-0454", "sv-0458", "sv-0457", "sv-1816", "sv-1820", "sv-1821", "sv-1822", "sv-1824", "sv-1828", "sv-1826", "sv-1827", "sv-1833", "sv-1831", "sv-1857"]
