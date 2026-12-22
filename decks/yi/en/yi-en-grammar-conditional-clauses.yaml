@@ -1,0 +1,21 @@
+schema: 1
+id: "yi-en-grammar-conditional-clauses"
+kind: "layer"
+core: "yi-grammar-conditional-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Conditions: if and would"
+license: "CC-BY-SA-4.0"
+description: "oyb or az for if, and volt for would. Real example sentences from Wiktionary, cut into their parts. Not yet checked by a Yiddish speaker: please report any mistake."
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Conditions: if and would"
+  slot_name: "part"
+  slots:
+    "before": "before"
+    "marker": "if / would"
+    "after": "after"
+  entries:
+    "conditional-clauses-1": "\"If grandma had wheels, she would be a wagon.\" (usage example in the Wiktionary entry for וואָגן (vogn))"
+    "conditional-clauses-2": "\"She would rather study sociology.\" (usage example in the Wiktionary entry for וואָלט (volt))"
+    "conditional-clauses-3": "\"And if I will miss you, can you always hold onto my apron?\" (usage example in the Wiktionary entry for פֿאַרטעך (fartekh))"
+  notes: "English Wikipedia, Yiddish grammar (revision 1388806739), section Auxiliary-verb constructions: \"The auxiliary װאָלט (volt), accompanying the past participle, is used to form a conditional mood: ikh volt gegangen 'I would have gone'.\" The parts are cut from the sentence and not otherwise changed (punctuation next to a cut may be left out). (Yiddish-script forms left out of the quotation where a romanisation follows them.) Not yet checked by a Yiddish speaker: please report any mistake."

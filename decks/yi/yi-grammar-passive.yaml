@@ -1,0 +1,44 @@
+schema: 1
+id: "yi-grammar-passive"
+part: "core"
+kind: "grammar"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "Forms and glosses: English Wiktionary Yiddish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["before", "vern", "after"]
+  entries:
+    - lemma: "yeder mentsh vert geboyrn fray un glaykh in koved un rekht."
+      reading: "yeder mentsh vert geboyrn fray un glaykh in koved un rekht."
+      key: "passive-1"
+      forms:
+        "before": "יעדער מענטש"
+        "vern": "ווערט"
+        "after": "געבוירן פֿרײַ און גלײַך אין כּבֿוד און רעכט."
+      readings:
+        "before": "yeder mentsh"
+        "vern": "vert"
+        "after": "geboyrn fray un glaykh in koved un rekht."
+    - lemma: "ikh ver gezen fun dir"
+      reading: "ikh ver gezen fun dir"
+      key: "passive-2"
+      forms:
+        "before": "איך"
+        "vern": "ווער"
+        "after": "געזען פֿון דיר"
+      readings:
+        "before": "ikh"
+        "vern": "ver"
+        "after": "gezen fun dir"
+    - lemma: "aramish iz a semitishe shprakh vos vert shoyn geredt toyznter yorn."
+      reading: "aramish iz a semitishe shprakh vos vert shoyn geredt toyznter yorn."
+      key: "passive-3"
+      forms:
+        "before": "אַראַמיש איז אַ סעמיטישע שפּראַך וואָס"
+        "vern": "ווערט"
+        "after": "שוין גערעדט טויזנטער יאָרן."
+      readings:
+        "before": "aramish iz a semitishe shprakh vos"
+        "vern": "vert"
+        "after": "shoyn geredt toyznter yorn."

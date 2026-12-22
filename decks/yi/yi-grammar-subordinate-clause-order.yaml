@@ -1,0 +1,66 @@
+schema: 1
+id: "yi-grammar-subordinate-clause-order"
+part: "core"
+kind: "grammar"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "Forms and glosses: English Wiktionary Yiddish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["main", "link", "rest"]
+  entries:
+    - lemma: "er zogt, az er iz farlibt in mir."
+      reading: "er zogt, az er iz farlibt in mir."
+      key: "subordinate-clause-order-1"
+      forms:
+        "main": "ער זאָגט"
+        "link": "אַז"
+        "rest": "ער איז פֿאַרליבט אין מיר."
+      readings:
+        "main": "er zogt"
+        "link": "az"
+        "rest": "er iz farlibt in mir."
+    - lemma: "es tut mir layd az er ken dikh nisht farshteyn."
+      reading: "es tut mir layd az er ken dikh nisht farshteyn."
+      key: "subordinate-clause-order-2"
+      forms:
+        "main": "עס טוט מיר לײַד"
+        "link": "אַז"
+        "rest": "ער קען דיך נישט פֿאַרשטיין."
+      readings:
+        "main": "es tut mir layd"
+        "link": "az"
+        "rest": "er ken dikh nisht farshteyn."
+    - lemma: "er meynt az ale yidn zoln zikh lernen hebreish."
+      reading: "er meynt az ale yidn zoln zikh lernen hebreish."
+      key: "subordinate-clause-order-3"
+      forms:
+        "main": "ער מיינט"
+        "link": "אַז"
+        "rest": "אַלע ייִדן זאָלן זיך לערנען העברעיִש."
+      readings:
+        "main": "er meynt"
+        "link": "az"
+        "rest": "ale yidn zoln zikh lernen hebreish."
+    - lemma: "er vakst a bord veyl er veys az mir gefeln berd."
+      reading: "er vakst a bord veyl er veys az mir gefeln berd."
+      key: "subordinate-clause-order-4"
+      forms:
+        "main": "ער וואַקסט אַ באָרד"
+        "link": "ווייל"
+        "rest": "ער ווייס אַז מיר געפֿעלן בערד."
+      readings:
+        "main": "er vakst a bord"
+        "link": "veyl"
+        "rest": "er veys az mir gefeln berd."
+    - lemma: "slave derzet az tsemekh gefint zikh nit mer oyf zayn frierdikn ort."
+      reading: "slave derzet az tsemekh gefint zikh nit mer oyf zayn frierdikn ort."
+      key: "subordinate-clause-order-5"
+      forms:
+        "main": "סלאַווע דערזעט"
+        "link": "אַז"
+        "rest": "צמח געפינט זיך ניט מער אויף זיין פריערדיקן אָרט."
+      readings:
+        "main": "slave derzet"
+        "link": "az"
+        "rest": "tsemekh gefint zikh nit mer oyf zayn frierdikn ort."

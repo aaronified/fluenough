@@ -1,0 +1,121 @@
+schema: 1
+id: "yi-grammar-v2-word-order"
+part: "core"
+kind: "grammar"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "Forms and glosses: English Wiktionary Yiddish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["first", "verb", "rest"]
+  entries:
+    - lemma: "er iz mayn bruder."
+      reading: "er iz mayn bruder."
+      key: "v2-word-order-1"
+      forms:
+        "first": "ער"
+        "verb": "איז"
+        "rest": "מײַן ברודער."
+      readings:
+        "first": "er"
+        "verb": "iz"
+        "rest": "mayn bruder."
+    - lemma: "er hot a sakh gelt."
+      reading: "er hot a sakh gelt."
+      key: "v2-word-order-2"
+      forms:
+        "first": "ער"
+        "verb": "האָט"
+        "rest": "אַ סך געלט."
+      readings:
+        "first": "er"
+        "verb": "hot"
+        "rest": "a sakh gelt."
+    - lemma: "haynt yert er zikh"
+      reading: "haynt yert er zikh"
+      key: "v2-word-order-3"
+      forms:
+        "first": "הײַנט"
+        "verb": "יערט"
+        "rest": "ער זיך"
+      readings:
+        "first": "haynt"
+        "verb": "yert"
+        "rest": "er zikh"
+    - lemma: "keyn brider hot er nisht."
+      reading: "keyn brider hot er nisht."
+      key: "v2-word-order-4"
+      forms:
+        "first": "קיין ברידער"
+        "verb": "האָט"
+        "rest": "ער נישט."
+      readings:
+        "first": "keyn brider"
+        "verb": "hot"
+        "rest": "er nisht."
+    - lemma: "der groyser hunt iz mayner."
+      reading: "der groyser hunt iz mayner."
+      key: "v2-word-order-5"
+      forms:
+        "first": "דער גרויסער הונט"
+        "verb": "איז"
+        "rest": "מײַנער."
+      readings:
+        "first": "der groyser hunt"
+        "verb": "iz"
+        "rest": "mayner."
+    - lemma: "mayne brider zenen a tsviling."
+      reading: "mayne brider zenen a tsviling."
+      key: "v2-word-order-6"
+      forms:
+        "first": "מײַנע ברידער"
+        "verb": "זענען"
+        "rest": "אַ צווילינג."
+      readings:
+        "first": "mayne brider"
+        "verb": "zenen"
+        "rest": "a tsviling."
+    - lemma: "der hunt iz nit groys."
+      reading: "der hunt iz nit groys."
+      key: "v2-word-order-7"
+      forms:
+        "first": "דער הונט"
+        "verb": "איז"
+        "rest": "ניט גרויס."
+      readings:
+        "first": "der hunt"
+        "verb": "iz"
+        "rest": "nit groys."
+    - lemma: "yene mishpokhe hot dray tsvilingen."
+      reading: "yene mishpokhe hot dray tsvilingen."
+      key: "v2-word-order-8"
+      forms:
+        "first": "יענע משפּחה"
+        "verb": "האָט"
+        "rest": "דרײַ צווילינגען."
+      readings:
+        "first": "yene mishpokhe"
+        "verb": "hot"
+        "rest": "dray tsvilingen."
+    - lemma: "mame bet tsu got far beser gezunt."
+      reading: "mame bet tsu got far beser gezunt."
+      key: "v2-word-order-9"
+      forms:
+        "first": "מאַמע"
+        "verb": "בעט"
+        "rest": "צו גאָט פֿאַר בעסער געזונט."
+      readings:
+        "first": "mame"
+        "verb": "bet"
+        "rest": "tsu got far beser gezunt."
+    - lemma: "veganizm farshpreyt zikh in yisroel"
+      reading: "veganizm farshpreyt zikh in yisroel"
+      key: "v2-word-order-10"
+      forms:
+        "first": "וועגאַניזם"
+        "verb": "פֿאַרשפּרייט"
+        "rest": "זיך אין ישׂראל"
+      readings:
+        "first": "veganizm"
+        "verb": "farshpreyt"
+        "rest": "zikh in yisroel"

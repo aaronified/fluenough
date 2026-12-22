@@ -1,0 +1,136 @@
+schema: 1
+id: "yi-grammar-yiddish-spelling"
+part: "core"
+kind: "grammar"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "Forms and glosses: English Wiktionary Yiddish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["letter", "other", "word"]
+  entries:
+    - lemma: "כ ך (khof)"
+      reading: "khof"
+      key: "khof"
+      forms:
+        "letter": "כ"
+        "other": "ך"
+        "word": "איך"
+      readings:
+        "letter": "kh"
+        "other": "kh"
+        "word": "ikh"
+    - lemma: "מ ם (mem)"
+      reading: "mem"
+      key: "mem"
+      forms:
+        "letter": "מ"
+        "other": "ם"
+        "word": "פּראָבלעם"
+      readings:
+        "letter": "m"
+        "other": "m"
+        "word": "problem"
+    - lemma: "נ ן (nun)"
+      reading: "nun"
+      key: "nun"
+      forms:
+        "letter": "נ"
+        "other": "ן"
+        "word": "האָבן"
+      readings:
+        "letter": "n"
+        "other": "n"
+        "word": "hobn"
+    - lemma: "פֿ ף (fey)"
+      reading: "fey"
+      key: "fey"
+      forms:
+        "letter": "פֿ"
+        "other": "ף"
+        "word": "דאָרף"
+      readings:
+        "letter": "f"
+        "other": "f"
+        "word": "dorf"
+    - lemma: "צ ץ (tsadik)"
+      reading: "tsadik"
+      key: "tsadik"
+      forms:
+        "letter": "צ"
+        "other": "ץ"
+        "word": "אַלץ"
+      readings:
+        "letter": "ts"
+        "other": "ts"
+        "word": "alts"
+    - lemma: "וו (tsvey vovn)"
+      reading: "tsvey vovn"
+      key: "tsvey-vovn"
+      forms:
+        "letter": "וו"
+        "other": null
+        "word": "וואָס"
+      readings:
+        "letter": "v"
+        "word": "vos"
+    - lemma: "וי (vov yud)"
+      reading: "vov yud"
+      key: "vov-yud"
+      forms:
+        "letter": "וי"
+        "other": null
+        "word": "אַזוי"
+      readings:
+        "letter": "oy"
+        "word": "azoy"
+    - lemma: "יי (tsvey yudn)"
+      reading: "tsvey yudn"
+      key: "tsvey-yudn"
+      forms:
+        "letter": "יי"
+        "other": null
+        "word": "זיי"
+      readings:
+        "letter": "ey"
+        "word": "zey"
+    - lemma: "ײַ (pasekh tsvey yudn)"
+      reading: "pasekh tsvey yudn"
+      key: "pasekh-tsvey-yudn"
+      forms:
+        "letter": "ײַ"
+        "other": null
+        "word": "זײַן"
+      readings:
+        "letter": "ay"
+        "word": "zayn"
+    - lemma: "זש (zayen shin)"
+      reading: "zayen shin"
+      key: "zayen-shin"
+      forms:
+        "letter": "זש"
+        "other": null
+        "word": "זשאַבע"
+      readings:
+        "letter": "zh"
+        "word": "zhabe"
+    - lemma: "טש (tes shin)"
+      reading: "tes shin"
+      key: "tes-shin"
+      forms:
+        "letter": "טש"
+        "other": null
+        "word": "מענטש"
+      readings:
+        "letter": "tsh"
+        "word": "mentsh"
+    - lemma: "דזש (daled zayen shin)"
+      reading: "daled zayen shin"
+      key: "daled-zayen-shin"
+      forms:
+        "letter": "דזש"
+        "other": null
+        "word": "פֿרידזשידער"
+      readings:
+        "letter": "dzh"
+        "word": "fridzhider"

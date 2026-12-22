@@ -1,0 +1,29 @@
+schema: 1
+id: "hbs-en-grammar-sound-differences"
+kind: "layer"
+core: "hbs-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sounds English lacks: č, ć, dž, đ, lj, nj"
+description: "Pairs of words told apart by one sound. Forms and glosses: English Wiktionary. Not yet checked by a Serbo-Croatian speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Sounds English lacks: č, ć, dž, đ, lj, nj"
+  slot_name: "word"
+  slots:
+    "first": "the first word of the pair"
+    "second": "the second word of the pair"
+  entries:
+    "vece-and-vece": "first: evening; second: council. They differ in č and ć."
+    "spavacica-and-spavacica": "first: sleeper; second: nightgown. They differ in č and ć."
+    "dzak-and-djak": "first: sack, bag; second: pupil. They differ in dž and đ."
+    "ljutnja-and-lutnja": "first: anger; second: lute. They differ in lj and l."
+    "malj-and-mal": "first: mallet, hammer; second: small. They differ in lj and l."
+    "halja-and-hala": "first: plain robe, habit; second: hall. They differ in lj and l."
+    "koljac-and-kolac": "first: cutthroat; second: cake. They differ in lj and l."
+    "voljan-and-volan": "first: willing; second: steering wheel. They differ in lj and l."
+    "dinja-and-dina": "first: cantaloupe; second: dune. They differ in nj and n."
+    "vranj-and-vran": "first: bung; second: black, raven-colored. They differ in nj and n."
+    "konjak-and-konak": "first: cognac; second: inn, hostel. They differ in nj and n."
+    "lipanj-and-lipan": "first: June; second: grayling. They differ in nj and n."
+    "jednjak-and-jednak": "first: gullet, oesophagus; second: equal, identical, same. They differ in nj and n."

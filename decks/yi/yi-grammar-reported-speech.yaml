@@ -1,0 +1,75 @@
+schema: 1
+id: "yi-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "yi", iso639_3: "yid", name: "Yiddish", script: "hebrew", rtl: true, icon: "יי" }
+license: "CC-BY-SA-4.0"
+source: "Forms and glosses: English Wiktionary Yiddish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia (CC BY-SA 4.0)."
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["before", "say", "after"]
+  entries:
+    - lemma: "er zogt, az er iz farlibt in mir."
+      reading: "er zogt, az er iz farlibt in mir."
+      key: "reported-speech-1"
+      forms:
+        "before": "ער"
+        "say": "זאָגט"
+        "after": "אַז ער איז פֿאַרליבט אין מיר."
+      readings:
+        "before": "er"
+        "say": "zogt"
+        "after": "az er iz farlibt in mir."
+    - lemma: "tsi farshteystu vos er zogt?"
+      reading: "tsi farshteystu vos er zogt?"
+      key: "reported-speech-2"
+      forms:
+        "before": "צי פֿאַרשטייסטו וואָס ער"
+        "say": "זאָגט?"
+        "after": null
+      readings:
+        "before": "tsi farshteystu vos er"
+        "say": "zogt?"
+    - lemma: "un vos iz tomer er zogt neyn?"
+      reading: "un vos iz tomer er zogt neyn?"
+      key: "reported-speech-3"
+      forms:
+        "before": "און וואָס איז טאָמער ער"
+        "say": "זאָגט"
+        "after": "ניין?"
+      readings:
+        "before": "un vos iz tomer er"
+        "say": "zogt"
+        "after": "neyn?"
+    - lemma: "ikh hob fargesn vos er hot gezogt."
+      reading: "ikh hob fargesn vos er hot gezogt."
+      key: "reported-speech-4"
+      forms:
+        "before": "איך האָב פֿאַרגעסן וואָס ער האָט"
+        "say": "געזאָגט."
+        "after": null
+      readings:
+        "before": "ikh hob fargesn vos er hot"
+        "say": "gezogt."
+    - lemma: "ikh veys nit vi zogt men dos oyf yidish."
+      reading: "ikh veys nit vi zogt men dos oyf yidish."
+      key: "reported-speech-5"
+      forms:
+        "before": "איך ווייס ניט ווי"
+        "say": "זאָגט"
+        "after": "מען דאָס אויף ייִדיש."
+      readings:
+        "before": "ikh veys nit vi"
+        "say": "zogt"
+        "after": "men dos oyf yidish."
+    - lemma: "ikh farshtey nisht afile vos zog ikh."
+      reading: "ikh farshtey nisht afile vos zog ikh."
+      key: "reported-speech-6"
+      forms:
+        "before": "איך פֿאַרשטיי נישט אַפֿילו וואָס"
+        "say": "זאָג"
+        "after": "איך."
+      readings:
+        "before": "ikh farshtey nisht afile vos"
+        "say": "zog"
+        "after": "ikh."

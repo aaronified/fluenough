@@ -1,0 +1,162 @@
+schema: 1
+id: "hbs-multiword-verb-phrases"
+part: "core"
+kind: "vocab"
+language: { code: "hbs", iso639_3: "hbs", name: "Serbo-Croatian", script: "latin", scripts: ["latin", "cyrillic"], tts: "sr-RS", icon: "S" }
+license: "CC-BY-SA-4.0"
+genre: "multiword"
+pattern_family: "verb-phrase"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "hbs-6100"
+    target: "baciti kosku"
+    ipa: "bǎːt͡siti kôsku"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "бацити коску" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "baciti", ref: "hbs-1448" }, { word: "kosku", base: "koska" }]
+  - id: "hbs-6101"
+    target: "dići gomilu"
+    ipa: "dît͡ɕi ɡǒmilu"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "дићи гомилу" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "dići", ref: "hbs-3089" }, { word: "gomilu", base: "gomila" }]
+  - id: "hbs-6102"
+    target: "držati vodu"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "држати воду" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "držati", ref: "hbs-1533" }, { word: "vodu", ref: "hbs-0008" }]
+  - id: "hbs-6103"
+    target: "izmisliti toplu vodu"
+    ipa: "ǐzmisliti tôpluː ʋǒdu"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "измислити топлу воду" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "izmisliti", base: "izmisliti" }, { word: "toplu", ref: "hbs-0284" }, { word: "vodu", ref: "hbs-0008" }]
+  - id: "hbs-6104"
+    target: "izmišljati toplu vodu"
+    ipa: "izmǐːʃʎati tôpluː ʋǒdu"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "измишљати топлу воду" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "izmišljati", base: "izmišljati" }, { word: "toplu", ref: "hbs-0284" }, { word: "vodu", ref: "hbs-0008" }]
+  - id: "hbs-6105"
+    target: "kriti kao zmija noge"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "крити као змија ноге" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "kriti", ref: "hbs-1587" }, { word: "kao", base: "kao" }, { word: "zmija", ref: "hbs-0743" }, { word: "noge", ref: "hbs-0602" }]
+  - id: "hbs-6106"
+    target: "obilaziti kao mačak oko vruće kaše"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "обилазити као мачак око вруће каше" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "obilaziti", base: "obilaziti" }, { word: "kao", base: "kao" }, { word: "mačak", base: "mačak" }, { word: "oko", base: "oko" }, { word: "vruće", ref: "hbs-0282" }, { word: "kaše", base: "kaša" }]
+  - id: "hbs-6107"
+    target: "obučavati se"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "обучавати се" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "obučavati", base: "obučavati" }, { word: "se", ref: "hbs-0062" }]
+  - id: "hbs-6108"
+    target: "odmoriti se"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "одморити се" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "odmoriti", base: "odmoriti" }, { word: "se", ref: "hbs-0062" }]
+  - id: "hbs-6109"
+    target: "otkriti toplu vodu"
+    ipa: "ǒtkriti tôpluː ʋǒdu"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "открити топлу воду" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "otkriti", base: "otkriti" }, { word: "toplu", ref: "hbs-0284" }, { word: "vodu", ref: "hbs-0008" }]
+  - id: "hbs-6110"
+    target: "otkrivati toplu vodu"
+    ipa: "otkrǐːʋati tôpluː ʋǒdu"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "откривати топлу воду" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "otkrivati", base: "otkrivati" }, { word: "toplu", ref: "hbs-0284" }, { word: "vodu", ref: "hbs-0008" }]
+  - id: "hbs-6111"
+    target: "plaziti jezik"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "плазити језик" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "plaziti", base: "plaziti" }, { word: "jezik", ref: "hbs-0090" }]
+  - id: "hbs-6112"
+    target: "pušiti cigaru na cigaru"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "пушити цигару на цигару" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "pušiti", ref: "hbs-2044" }, { word: "cigaru", base: "cigara" }, { word: "na", ref: "hbs-0362" }]
+  - id: "hbs-6113"
+    target: "reći popu pop, a bobu bob"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "рећи попу поп, а бобу боб" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "reći", ref: "hbs-0176" }, { word: "popu", base: "pop" }, { word: "pop", base: "pop" }, { word: "a", base: "a" }, { word: "bobu", ref: "hbs-2607" }, { word: "bob", ref: "hbs-2607" }]
+  - id: "hbs-6114"
+    target: "ustati na levu nogu"
+    ipa: "ǔstati na lêːʋuː nôɡu"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "устати на леву ногу" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "ustati", ref: "hbs-1573" }, { word: "na", ref: "hbs-0362" }, { word: "levu", base: "levi" }, { word: "nogu", ref: "hbs-0602" }]
+  - id: "hbs-6115"
+    target: "čitati između redova"
+    pos: "phrase"
+    level: "B1"
+    target_scripts: { cyrillic: "читати између редова" }
+    modes: ["recognition", "listening", "production"]
+    notes:
+      - { id: "u1", kind: "usage" }
+    bases: [{ word: "čitati", ref: "hbs-0183" }, { word: "između", ref: "hbs-0377" }, { word: "redova", ref: "hbs-1442" }]

@@ -1,0 +1,39 @@
+# Serbo-Croatian grammar topic be-verb. Forms from the English Wiktionary Serbo-Croatian entries (kaikki.org dump of 2026-12-22; CC BY-SA 4.0); sentences from Tatoeba (srp, hrv and bos with English, downloaded 2026-12-22; CC BY 2.0 FR).
+schema: 1
+id: "hbs-grammar-be-verb"
+part: "core"
+kind: "grammar"
+language: { code: "hbs", iso639_3: "hbs", name: "Serbo-Croatian", script: "latin", scripts: ["latin", "cyrillic"], tts: "sr-RS", icon: "S" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Forms from the English Wiktionary Serbo-Croatian entries (kaikki.org dump of 2026-12-22; CC BY-SA 4.0); sentences from Tatoeba (srp, hrv and bos with English, downloaded 2026-12-22; CC BY 2.0 FR)."
+pattern:
+  slots: ["ja", "ti", "on/ona/ono", "mi", "vi", "oni/one/ona"]
+  entries:
+    - lemma: "sam"
+      key: "sam"
+      forms:
+        "ja": "sam"
+        "ti": "si"
+        "on/ona/ono": "je"
+        "mi": "smo"
+        "vi": "ste"
+        "oni/one/ona": "su"
+    - lemma: "jesam"
+      key: "jesam"
+      forms:
+        "ja": "jesam"
+        "ti": "jesi"
+        "on/ona/ono": "jest"
+        "mi": "jesmo"
+        "vi": "jeste"
+        "oni/one/ona": "jesu"
+    - lemma: "budem"
+      key: "budem"
+      forms:
+        "ja": "budem"
+        "ti": "budeš"
+        "on/ona/ono": "bude"
+        "mi": "budemo"
+        "vi": "budete"
+        "oni/one/ona": "budu"
