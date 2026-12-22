@@ -1,0 +1,75 @@
+# Maithili situation sheets (wiki/Deck-Format.md, "Situations files"): lists of card ids from the phrasebook and the word decks, never card text. Every id is a card of a Maithili deck. Not yet checked by a Maithili speaker.
+schema: 1
+id: "mai-situations"
+name: "Maithili situations"
+kind: situations
+language: { code: mai, iso639_3: mai, name: Maithili, script: devanagari, tts: hi-IN, icon: "मै" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments, taken from the phrasebook and the word decks. Not yet checked by a Maithili speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and introductions" }
+    phrases: ["mai-0011", "mai-0013", "mai-0014", "mai-0012", "mai-0021", "mai-0022"]
+    words: ["mai-0117", "mai-0120", "mai-0125", "mai-0817"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["mai-0016", "mai-0030"]
+    words: ["mai-0406", "mai-0409", "mai-0398", "mai-0399", "mai-0267", "mai-0268", "mai-0404"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["mai-0020", "mai-0013", "mai-0017"]
+    words: ["mai-0382", "mai-0383", "mai-0385", "mai-0386", "mai-0387"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["mai-0026", "mai-0017", "mai-0013"]
+    words: ["mai-0317", "mai-0318", "mai-0319", "mai-0320", "mai-0005", "mai-0330", "mai-0801"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and hospital" }
+    phrases: ["mai-0018", "mai-0016", "mai-0027"]
+    words: ["mai-0292", "mai-0440", "mai-0414", "mai-0423", "mai-0824"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Roads and directions" }
+    phrases: ["mai-0019", "mai-0027"]
+    words: ["mai-0397", "mai-0400", "mai-0401", "mai-0402", "mai-0269", "mai-0270"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and stations" }
+    phrases: ["mai-0020", "mai-0024"]
+    words: ["mai-0405", "mai-0413", "mai-0412", "mai-0487"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: ["mai-0017", "mai-0013"]
+    words: ["mai-0459", "mai-0499", "mai-0510", "mai-0511", "mai-0514"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Bank and money" }
+    phrases: ["mai-0017", "mai-0028"]
+    words: ["mai-0452", "mai-0385", "mai-0395", "mai-0396", "mai-0838"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergencies" }
+    phrases: ["mai-0018", "mai-0014"]
+    words: ["mai-0298", "mai-0451", "mai-0440", "mai-0797"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["mai-0015", "mai-0016", "mai-0027"]
+    words: ["mai-0438", "mai-0304", "mai-0291", "mai-0470", "mai-0471", "mai-0472", "mai-0807"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: ["mai-0023", "mai-0029"]
+    words: ["mai-0120", "mai-0306", "mai-0450", "mai-0296", "mai-0297"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["mai-0019", "mai-0024"]
+    words: ["mai-0412", "mai-0410", "mai-0411", "mai-0487"]
