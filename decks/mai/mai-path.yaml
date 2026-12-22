@@ -508,7 +508,8 @@ units:
       - { id: "negative-heard", text: { "en": "A short exchange that uses negative, after the daily life unit" } }
     reading_passages:
       - { id: "negative-read", text: { "en": "A short text that uses negative, after the daily life unit" } }
-  - planned: { id: "mai-weather", theme: "weather", words: 45 }
+  - decks: ["mai-weather", "*"]
+    words: 45
     listening_passages:
       - { id: "weather-forecast", text: { "en": "A radio forecast: sun, rain and wind" } }
     reading_passages:
@@ -516,7 +517,8 @@ units:
   # mai-grammar-past follows this unit: the past in -ल (-l), with no
   # ergative: देखलहुँ (dekhalahũ, "I saw"), देखलक (dekhalak, "he saw"),
   # देखलनि (dekhalani, "he saw", honoured).
-  - planned: { id: "mai-calendar", theme: "calendar", words: 16 }
+  - decks: ["mai-calendar", "*"]
+    words: 16
     listening_passages:
       - { id: "what-i-did", text: { "en": "Saying what you did last week" } }
     reading_passages:
@@ -580,12 +582,14 @@ units:
       - { id: "it-got-done", text: { "en": "Saying a thing is finished, or done for someone else" } }
     reading_passages:
       - { id: "finished-list", text: { "en": "A list of jobs, each ticked off" } }
-  - planned: { id: "mai-eating-out", theme: "eating-out", words: 10 }
+  - decks: ["mai-eating-out", "*"]
+    words: 10
     listening_passages:
       - { id: "ordering-a-meal", text: { "en": "Ordering a meal at a roadside hotel" } }
     reading_passages:
       - { id: "restaurant-bill", text: { "en": "A restaurant bill" } }
-  - planned: { id: "mai-cooking", theme: "cooking", words: 50 }
+  - decks: ["mai-cooking", "*"]
+    words: 50
     listening_passages:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes fish curry with mustard" } }
     reading_passages:
@@ -618,7 +622,8 @@ units:
       - { id: "doing-a-favour", text: { "en": "Asking someone to do a favour or make a call" } }
     reading_passages:
       - { id: "office-tasks", text: { "en": "A list of office tasks to do" } }
-  - planned: { id: "mai-school", theme: "school", words: 55 }
+  - decks: ["mai-school", "*"]
+    words: 55
     listening_passages:
       - { id: "school-day", text: { "en": "A child describes the school day" } }
     reading_passages:
@@ -641,7 +646,8 @@ units:
       - { id: "when-i-was-small", text: { "en": "Telling what you used to do when you were small, and what you were doing when the lights went out" } }
     reading_passages:
       - { id: "power-cut-story", text: { "en": "A short story of an evening during a power cut" } }
-  - planned: { id: "mai-chores", theme: "chores", words: 45 }
+  - decks: ["mai-chores", "*"]
+    words: 45
     listening_passages:
       - { id: "cleaning-day", text: { "en": "Family members share the cleaning" } }
     reading_passages:
@@ -651,7 +657,8 @@ units:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them at the station" } }
     reading_passages:
       - { id: "lost-and-found", text: { "en": "A lost-and-found notice describing a bag" } }
-  - planned: { id: "mai-verbs-3", theme: "verbs-3", words: 65 }
+  - decks: ["mai-verbs-3", "*"]
+    words: 65
     listening_passages:
       - { id: "a-busy-day", text: { "en": "Someone lists everything they did in a day" } }
     reading_passages:
@@ -666,7 +673,8 @@ units:
       - { id: "ticket-counter", text: { "en": "Buying a train ticket to Darbhanga at the counter" } }
     reading_passages:
       - { id: "train-timetable", text: { "en": "A train timetable and a platform notice" } }
-  - planned: { id: "mai-nature", theme: "nature", words: 55 }
+  - decks: ["mai-nature", "*"]
+    words: 55
     listening_passages:
       - { id: "by-the-pond", text: { "en": "Two people describe a walk by a village pond and its lotuses at dusk" } }
     reading_passages:
@@ -681,7 +689,8 @@ units:
       - { id: "first-day-at-work", text: { "en": "A new colleague's first day" } }
     reading_passages:
       - { id: "office-notice", text: { "en": "An office notice about a meeting" } }
-  - planned: { id: "mai-geography", theme: "geography", words: 50 }
+  - decks: ["mai-geography", "*"]
+    words: 50
     listening_passages:
       - { id: "where-is-mithila", text: { "en": "Naming the districts of Mithila, in Bihar and in Nepal, and its rivers" } }
     reading_passages:
@@ -696,12 +705,14 @@ units:
       - { id: "news-and-chat", text: { "en": "The same news read on the radio, then told to a friend" } }
     reading_passages:
       - { id: "written-notice", text: { "en": "A written notice and how it would be said aloud" } }
-  - planned: { id: "mai-health", theme: "health", words: 55 }
+  - decks: ["mai-health", "*"]
+    words: 55
     listening_passages:
       - { id: "doctor-call", text: { "en": "Booking a doctor's appointment by phone" } }
     reading_passages:
       - { id: "clinic-notice", text: { "en": "A notice at the clinic" } }
-  - planned: { id: "mai-feelings", theme: "feelings", words: 55 }
+  - decks: ["mai-feelings", "*"]
+    words: 55
     listening_passages:
       - { id: "a-hard-week", text: { "en": "A friend says how the week made them feel" } }
     reading_passages:
@@ -740,7 +751,8 @@ units:
       - { id: "rain-plans", text: { "en": "A friend's plans if it rains" } }
     reading_passages:
       - { id: "late-train", text: { "en": "A message: if the train is late" } }
-  - planned: { id: "mai-travel", theme: "travel", words: 55 }
+  - decks: ["mai-travel", "*"]
+    words: 55
     listening_passages:
       - { id: "hotel-booking", text: { "en": "Booking a room in Janakpur over the phone" } }
     reading_passages:
@@ -762,12 +774,14 @@ units:
       - { id: "why-are-you-going", text: { "en": "Saying what you are going somewhere to do" } }
     reading_passages:
       - { id: "course-advert", text: { "en": "An advert for a course: what it is for" } }
-  - planned: { id: "mai-technology", theme: "technology", words: 50 }
+  - decks: ["mai-technology", "*"]
+    words: 50
     listening_passages:
       - { id: "fixing-a-phone", text: { "en": "Asking a shop to fix a phone" } }
     reading_passages:
       - { id: "app-instructions", text: { "en": "Instructions inside a phone app" } }
-  - planned: { id: "mai-careers", theme: "careers", words: 50 }
+  - decks: ["mai-careers", "*"]
+    words: 50
     listening_passages:
       - { id: "job-interview", text: { "en": "A short job interview" } }
     reading_passages:
@@ -782,7 +796,8 @@ units:
       - { id: "kosi-floods", text: { "en": "Neighbours talk about the Kosi in flood and where to go" } }
     reading_passages:
       - { id: "clean-up-notice", text: { "en": "A notice for a neighbourhood clean-up" } }
-  - planned: { id: "mai-agriculture", theme: "agriculture", words: 50 }
+  - decks: ["mai-agriculture", "*"]
+    words: 50
     listening_passages:
       - { id: "a-farmer-talks", text: { "en": "A farmer talks about the season's paddy and the makhana pond" } }
     reading_passages:
@@ -797,7 +812,8 @@ units:
       - { id: "after-the-film", text: { "en": "Friends talk about a Maithili film they saw" } }
     reading_passages:
       - { id: "film-review", text: { "en": "A short film review" } }
-  - planned: { id: "mai-arts", theme: "arts", words: 45 }
+  - decks: ["mai-arts", "*"]
+    words: 45
     listening_passages:
       - { id: "a-painting-class", text: { "en": "A painter explains a Mithila painting class: lines, colours and the kohbar" } }
     reading_passages:
@@ -807,7 +823,8 @@ units:
       - { id: "having-things-done", text: { "en": "Asking someone to get things done: have it made, have it repaired" } }
     reading_passages:
       - { id: "service-request", text: { "en": "A written service request" } }
-  - planned: { id: "mai-history", theme: "history", words: 45 }
+  - decks: ["mai-history", "*"]
+    words: 45
     listening_passages:
       - { id: "a-palace-visit", text: { "en": "A guide tells the story of the Darbhanga Raj and its palaces" } }
     reading_passages:
@@ -827,7 +844,8 @@ units:
       - { id: "cricket-talk", text: { "en": "Friends talk about a cricket match" } }
     reading_passages:
       - { id: "match-report", text: { "en": "A short match report" } }
-  - planned: { id: "mai-relationships", theme: "relationships", words: 40 }
+  - decks: ["mai-relationships", "*"]
+    words: 40
     listening_passages:
       - { id: "neighbours-and-friends", text: { "en": "Talking about neighbours and old friends" } }
     reading_passages:
@@ -837,7 +855,8 @@ units:
       - { id: "someone-somewhere", text: { "en": "Talking about someone, something and somewhere" } }
     reading_passages:
       - { id: "lost-property-notice", text: { "en": "A notice about something someone lost" } }
-  - planned: { id: "mai-housing", theme: "housing", words: 40 }
+  - decks: ["mai-housing", "*"]
+    words: 40
     listening_passages:
       - { id: "renting-a-flat", text: { "en": "Asking an owner about a flat to rent" } }
     reading_passages:
@@ -870,12 +889,14 @@ units:
       - { id: "it-was-done", text: { "en": "Saying what was done, without saying by whom" } }
     reading_passages:
       - { id: "notice-board", text: { "en": "A notice board with announcements" } }
-  - planned: { id: "mai-abstract-words", theme: "abstract-words", words: 50 }
+  - decks: ["mai-abstract-words", "*"]
+    words: 50
     listening_passages:
       - { id: "a-discussion", text: { "en": "A short discussion of an idea" } }
     reading_passages:
       - { id: "opinion-column", text: { "en": "A short opinion column" } }
-  - planned: { id: "mai-money", theme: "money", words: 40 }
+  - decks: ["mai-money", "*"]
+    words: 40
     listening_passages:
       - { id: "at-the-bank", text: { "en": "Opening an account at a bank counter" } }
     reading_passages:
