@@ -4,6 +4,8 @@ Facets a deck builder doubts, for a Swedish reviewer. See [README](README.md). R
 
 | card id | unit | question for the reviewer | raised by | date |
 |---|---|---|---|---|
+| course-wide | sv-proverbs-1, sv-proverbs-2 (sv-8200 to sv-8290), 91 proverbs | source: the Swedish proverb entries of English Wiktionary (kaikki.org extract); the English is Wiktionary's gloss, often an equivalent English saying rather than a literal translation; a few entries were left out as crude, about corporal punishment or duplicates; confirm each proverb is in common use and the gloss fits | Sonnet builder (sv culture pass) | 2026-12-22 |
+| course-wide | sv-multiword-verbs, -adverbials, -linking, -phrases (sv-8400 to sv-8602) | selection: chosen by the builder from the multi-word entries of English Wiktionary by how often they occur in Tatoeba; phrases already in the phrasebook were left out; the English is Wiktionary's first gloss with brackets dropped; confirm each gloss and that the phrase is everyday | Sonnet builder (sv culture pass) | 2026-12-22 |
 | course-wide | grammar units | grammar: table forms are Wiktionary's; dialectal and dated variants (gifvit, gaf, tager and the like) were left out; confirm the forms shown | Sonnet builder (sv grammar) | 2026-12-22 |
 | course-wide | grammar sentences (sv-6000 to sv-6137) | naturalness: Tatoeba sentences matched to course cards by word form; confirm each is natural Swedish, its English fits, and each base word is the right one | Sonnet builder (sv grammar) | 2026-12-22 |
 | sv-grammar-sound-differences | sound differences | pronunciation: the pairs and their IPA are Wiktionary's; confirm the sj-sound and vowel pairs are good contrasts | Sonnet builder (sv grammar) | 2026-12-22 |

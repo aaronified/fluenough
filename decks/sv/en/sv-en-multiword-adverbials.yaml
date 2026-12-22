@@ -1,0 +1,391 @@
+schema: 1
+id: "sv-en-multiword-adverbials"
+kind: "layer"
+core: "sv-multiword-adverbials"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Multi-word adverbs"
+description: "Swedish adverb and prepositional phrases (i går, på väg and the like) that Wiktionary lists as entries of their own, each with Wiktionary’s gloss. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "sv-8496":
+    native: "tomorrow"
+    notes:
+      "u1": "English Wiktionary lists “i morgon” as a Swedish adverbial phrase: tomorrow."
+    bases:
+      "i": "in"
+  "sv-8497":
+    native: "yesterday"
+    notes:
+      "u1": "English Wiktionary lists “i går” as a Swedish adverbial phrase: yesterday."
+    bases:
+      "i": "in"
+      "går": "yesterday (in i går)"
+  "sv-8498":
+    native: "once"
+    notes:
+      "u1": "English Wiktionary lists “en gång” as a Swedish adverbial phrase: once."
+    bases:
+      "gång": "walking"
+  "sv-8499":
+    native: "not even"
+    notes:
+      "u1": "English Wiktionary lists “inte ens” as a Swedish adverbial phrase: not even."
+    bases:
+      "ens": "even"
+  "sv-8500":
+    native: "right now"
+    notes:
+      "u1": "English Wiktionary lists “just nu” as a Swedish adverbial phrase: right now."
+    bases:
+      "just": "just"
+  "sv-8501":
+    native: "not at all, absolutely not"
+    notes:
+      "u1": "English Wiktionary lists “inte alls” as a Swedish adverbial phrase: not at all, absolutely not."
+    bases:
+      "alls": "at all"
+  "sv-8502":
+    native: "this evening"
+    notes:
+      "u1": "English Wiktionary lists “i kväll” as a Swedish adverbial phrase: this evening; tonight."
+    bases:
+      "i": "in"
+  "sv-8503":
+    native: "all the time"
+    notes:
+      "u1": "English Wiktionary lists “hela tiden” as a Swedish adverbial phrase: all the time; all the time."
+  "sv-8504":
+    native: "too late"
+    notes:
+      "u1": "English Wiktionary lists “för sent” as a Swedish adverbial phrase: too late."
+    bases:
+      "sent": "late"
+  "sv-8505":
+    native: "in time"
+    notes:
+      "u1": "English Wiktionary lists “i tid” as a Swedish adverbial phrase: in time; on time."
+    bases:
+      "i": "in"
+  "sv-8506":
+    native: "some, a bit, to some extent"
+    notes:
+      "u1": "English Wiktionary lists “en del” as a Swedish adverbial phrase: some, a bit, to some extent."
+  "sv-8507":
+    native: "no longer, not any more"
+    notes:
+      "u1": "English Wiktionary lists “inte längre” as a Swedish adverbial phrase: no longer, not any more."
+  "sv-8508":
+    native: "in the end"
+    notes:
+      "u1": "English Wiktionary lists “till slut” as a Swedish adverbial phrase: in the end; eventually."
+  "sv-8509":
+    native: "this morning"
+    notes:
+      "u1": "English Wiktionary lists “i morse” as a Swedish adverbial phrase: this morning."
+    bases:
+      "i": "in"
+      "morse": "Morse"
+  "sv-8510":
+    native: "even"
+    notes:
+      "u1": "English Wiktionary lists “till och med” as a Swedish adverbial phrase: even."
+  "sv-8511":
+    native: "over there, yonder"
+    notes:
+      "u1": "English Wiktionary lists “där borta” as a Swedish adverbial phrase: over there, yonder; in North America or, less commonly, in another place far away from Sweden."
+    bases:
+      "borta": "away, not on one's home ground"
+  "sv-8512":
+    native: "instead"
+    notes:
+      "u1": "English Wiktionary lists “i stället” as a Swedish adverbial phrase: instead."
+    bases:
+      "i": "in"
+      "stället": "a place, a location, a position"
+  "sv-8513":
+    native: "simply, just, plain and simple"
+    notes:
+      "u1": "English Wiktionary lists “helt enkelt” as a Swedish adverbial phrase: simply, just, plain and simple; simply."
+  "sv-8514":
+    native: "someday, sometime"
+    notes:
+      "u1": "English Wiktionary lists “någon gång” as a Swedish adverbial phrase: someday, sometime."
+    bases:
+      "gång": "walking"
+  "sv-8515":
+    native: "tonight, this night"
+    notes:
+      "u1": "English Wiktionary lists “i natt” as a Swedish adverbial phrase: tonight, this night; last night."
+    bases:
+      "i": "in"
+  "sv-8516":
+    native: "long ago"
+    notes:
+      "u1": "English Wiktionary lists “länge sedan” as a Swedish adverbial phrase: long ago."
+    bases:
+      "länge": "a long time, during a long time, long"
+      "sedan": "sedan"
+  "sv-8517":
+    native: "this year"
+    notes:
+      "u1": "English Wiktionary lists “i år” as a Swedish adverbial phrase: this year."
+    bases:
+      "i": "in"
+  "sv-8518":
+    native: "every time; at each occasion"
+    notes:
+      "u1": "English Wiktionary lists “varje gång” as a Swedish adverbial phrase: every time; at each occasion."
+    bases:
+      "gång": "walking"
+  "sv-8519":
+    native: "a lot"
+    notes:
+      "u1": "English Wiktionary lists “en hel del” as a Swedish adverbial phrase: a lot."
+  "sv-8520":
+    native: "on foot, by foot"
+    notes:
+      "u1": "English Wiktionary lists “till fots” as a Swedish adverbial phrase: on foot, by foot."
+  "sv-8521":
+    native: "entirely, completely"
+    notes:
+      "u1": "English Wiktionary lists “helt och hållet” as a Swedish adverbial phrase: entirely, completely."
+  "sv-8522":
+    native: "anyhow, anyway"
+    notes:
+      "u1": "English Wiktionary lists “i alla fall” as a Swedish adverbial phrase: anyhow, anyway; at least."
+    bases:
+      "i": "in"
+      "alla": "all"
+      "fall": "a fall"
+  "sv-8523":
+    native: "almost"
+    notes:
+      "u1": "English Wiktionary lists “så gott som” as a Swedish adverbial phrase: almost; virtually, as good as."
+    bases:
+      "som": "who, which, that; as"
+  "sv-8524":
+    native: "for sale"
+    notes:
+      "u1": "English Wiktionary lists “till salu” as a Swedish adverbial phrase: for sale."
+    bases:
+      "salu": "sale, selling"
+  "sv-8525":
+    native: "somewhere else"
+    notes:
+      "u1": "English Wiktionary lists “någon annanstans” as a Swedish adverbial phrase: somewhere else; elsewhere."
+    bases:
+      "annanstans": "elsewhere"
+  "sv-8526":
+    native: "in, or during, the day after tomorrow; overmorrow"
+    notes:
+      "u1": "English Wiktionary lists “i övermorgon” as a Swedish adverbial phrase: in, or during, the day after tomorrow; overmorrow."
+    bases:
+      "i": "in"
+      "övermorgon": "only used in i övermorgon"
+  "sv-8527":
+    native: "in reality, in real life"
+    notes:
+      "u1": "English Wiktionary lists “på riktigt” as a Swedish adverbial phrase: in reality, in real life; for real."
+    bases:
+      "riktigt": "right, correct, proper"
+  "sv-8528":
+    native: "to bed"
+    notes:
+      "u1": "English Wiktionary lists “till sängs” as a Swedish adverbial phrase: to bed."
+  "sv-8529":
+    native: "last year"
+    notes:
+      "u1": "English Wiktionary lists “i fjol” as a Swedish adverbial phrase: last year."
+    bases:
+      "i": "in"
+      "fjol": "only used in i fjol"
+  "sv-8530":
+    native: "lately"
+    notes:
+      "u1": "English Wiktionary lists “på sistone” as a Swedish adverbial phrase: lately."
+    bases:
+      "sistone": "only used in på sistone"
+  "sv-8531":
+    native: "now and then, every so often, from time to time, occasionally"
+    notes:
+      "u1": "English Wiktionary lists “då och då” as a Swedish adverbial phrase: now and then, every so often, from time to time, occasionally."
+  "sv-8532":
+    native: "at the moment, currently, for now"
+    notes:
+      "u1": "English Wiktionary lists “för tillfället” as a Swedish adverbial phrase: at the moment, currently, for now."
+    bases:
+      "tillfället": "opportunity"
+  "sv-8533":
+    native: "forever"
+    notes:
+      "u1": "English Wiktionary lists “för alltid” as a Swedish adverbial phrase: forever."
+  "sv-8534":
+    native: "seriously, in earnest, for real"
+    notes:
+      "u1": "English Wiktionary lists “på allvar” as a Swedish adverbial phrase: seriously, in earnest, for real."
+    bases:
+      "allvar": "seriousness, earnestness, serious business"
+  "sv-8535":
+    native: "pretty much"
+    notes:
+      "u1": "English Wiktionary lists “i stort sett” as a Swedish adverbial phrase: pretty much; largely, virtually, etc."
+    bases:
+      "i": "in"
+  "sv-8536":
+    native: "in any case, anyway, anyhow"
+    notes:
+      "u1": "English Wiktionary lists “hur som helst” as a Swedish adverbial phrase: in any case, anyway, anyhow; in any way or manner whatever."
+    bases:
+      "som": "who, which, that; as"
+      "helst": "preferably"
+  "sv-8537":
+    native: "at present, currently"
+    notes:
+      "u1": "English Wiktionary lists “för närvarande” as a Swedish adverbial phrase: at present, currently."
+    bases:
+      "närvarande": "present"
+  "sv-8538":
+    native: "forever"
+    notes:
+      "u1": "English Wiktionary lists “för evigt” as a Swedish adverbial phrase: forever."
+    bases:
+      "evigt": "eternal, never-ending"
+  "sv-8539":
+    native: "on purpose"
+    notes:
+      "u1": "English Wiktionary lists “med flit” as a Swedish adverbial phrase: on purpose."
+    bases:
+      "flit": "diligence, industriousness, energy"
+  "sv-8540":
+    native: "over and over again, again and again"
+    notes:
+      "u1": "English Wiktionary lists “om och om igen” as a Swedish adverbial phrase: over and over again, again and again."
+  "sv-8541":
+    native: "nowadays, these days"
+    notes:
+      "u1": "English Wiktionary lists “nu för tiden” as a Swedish adverbial phrase: nowadays, these days."
+  "sv-8542":
+    native: "eventually"
+    notes:
+      "u1": "English Wiktionary lists “till sist” as a Swedish adverbial phrase: eventually; for last."
+    bases:
+      "sist": "last"
+  "sv-8543":
+    native: "anytime, at any moment, anywhen, whenever"
+    notes:
+      "u1": "English Wiktionary lists “när som helst” as a Swedish adverbial phrase: anytime, at any moment, anywhen, whenever."
+    bases:
+      "som": "who, which, that; as"
+      "helst": "preferably"
+  "sv-8544":
+    native: "at once, immediately"
+    notes:
+      "u1": "English Wiktionary lists “med en gång” as a Swedish adverbial phrase: at once, immediately."
+    bases:
+      "gång": "walking"
+  "sv-8545":
+    native: "in reality, actually"
+    notes:
+      "u1": "English Wiktionary lists “i själva verket” as a Swedish adverbial phrase: in reality, actually."
+    bases:
+      "i": "in"
+      "verket": "a work"
+  "sv-8546":
+    native: "on one's way, on the way"
+    notes:
+      "u1": "English Wiktionary lists “på väg” as a Swedish prepositional phrase: on one's way, on the way."
+  "sv-8547":
+    native: "nearby, in close proximity"
+    notes:
+      "u1": "English Wiktionary lists “i närheten” as a Swedish prepositional phrase: nearby, in close proximity."
+    bases:
+      "i": "in"
+      "närheten": "closeness"
+  "sv-8548":
+    native: "on the way, en route"
+    notes:
+      "u1": "English Wiktionary lists “på vägen” as a Swedish prepositional phrase: on the way, en route."
+  "sv-8549":
+    native: "planned or about to occur, on the way, underway"
+    notes:
+      "u1": "English Wiktionary lists “på gång” as a Swedish prepositional phrase: planned or about to occur, on the way, underway; currently being worked on, underway."
+    bases:
+      "gång": "walking"
+  "sv-8550":
+    native: "starting from/with/in, from, as of, on or after"
+    notes:
+      "u1": "English Wiktionary lists “från och med” as a Swedish prepositional phrase: starting from/with/in, from, as of, on or after."
+  "sv-8551":
+    native: "in advance, beforehand"
+    notes:
+      "u1": "English Wiktionary lists “i förväg” as a Swedish prepositional phrase: in advance, beforehand; leaving before."
+    bases:
+      "i": "in"
+      "förväg": "See i förväg"
+  "sv-8552":
+    native: "in the way"
+    notes:
+      "u1": "English Wiktionary lists “i vägen” as a Swedish prepositional phrase: in the way."
+    bases:
+      "i": "in"
+  "sv-8553":
+    native: "in the long run"
+    notes:
+      "u1": "English Wiktionary lists “i längden” as a Swedish prepositional phrase: in the long run."
+    bases:
+      "i": "in"
+      "längden": "length"
+  "sv-8554":
+    native: "after all"
+    notes:
+      "u1": "English Wiktionary lists “trots allt” as a Swedish prepositional phrase: after all; despite everything."
+    bases:
+      "trots": "in spite of"
+      "allt": "all"
+  "sv-8555":
+    native: "spot on, exactly"
+    notes:
+      "u1": "English Wiktionary lists “på pricken” as a Swedish prepositional phrase: spot on, exactly; on the dot, exactly."
+    bases:
+      "pricken": "a dot"
+  "sv-8556":
+    native: "on average"
+    notes:
+      "u1": "English Wiktionary lists “i genomsnitt” as a Swedish prepositional phrase: on average."
+    bases:
+      "i": "in"
+      "genomsnitt": "average"
+  "sv-8557":
+    native: "in practice"
+    notes:
+      "u1": "English Wiktionary lists “i praktiken” as a Swedish prepositional phrase: in practice."
+    bases:
+      "i": "in"
+      "praktiken": "practice, actual operation"
+  "sv-8558":
+    native: "afterwards, later"
+    notes:
+      "u1": "English Wiktionary lists “i efterhand” as a Swedish prepositional phrase: afterwards, later; after the fact, in hindsight, in retrospect."
+    bases:
+      "i": "in"
+      "efterhand": "afterwards, ex post facto"
+  "sv-8559":
+    native: "at most, at best"
+    notes:
+      "u1": "English Wiktionary lists “på sin höjd” as a Swedish prepositional phrase: at most, at best."
+    bases:
+      "höjd": "height, altitude, elevation"
+  "sv-8560":
+    native: "for once"
+    notes:
+      "u1": "English Wiktionary lists “för en gångs skull” as a Swedish prepositional phrase: for once."
+    bases:
+      "gångs": "walking"
+      "skull": "sake"
+  "sv-8561":
+    native: "constantly, unceasingly"
+    notes:
+      "u1": "English Wiktionary lists “i ett” as a Swedish adverbial phrase: constantly, unceasingly."
+    bases:
+      "i": "in"
