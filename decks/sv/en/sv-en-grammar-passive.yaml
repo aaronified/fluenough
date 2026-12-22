@@ -1,0 +1,32 @@
+schema: 1
+id: "sv-en-grammar-passive"
+kind: "layer"
+core: "sv-grammar-passive"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The passive with -s"
+description: "Adding -s to a verb makes the passive; the sentence deck shows it, and the passive with bli, in real sentences. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The passive with -s"
+  slot_name: "form"
+  slots:
+    "infinitive": "the infinitive"
+    "passive present": "the passive present (is done)"
+    "passive past": "the passive past (was done)"
+  entries:
+    "laesa": "läsa: to read."
+    "skriva": "skriva: to write, to type, to copy."
+    "oeppna": "öppna: to open."
+    "staenga": "stänga: to close, to shut."
+    "koepa": "köpa: to buy, to purchase."
+    "saelja": "sälja: to sell."
+    "laga": "laga: to repair."
+    "baera": "bära: to carry; to wear."
+    "maala": "måla: to paint."
+    "baka": "baka: to bake."
+    "goera": "göra: to do."
+    "hitta": "hitta: to find."
+    "anvaenda": "använda: to use."
+    "betala": "betala: to pay."
+  notes: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Swedish grammar (revision 1385083823), section Passive voice: \"adding an -s to the infinitive form of the verb (s-passive); this form tends to focus on the action itself rather than the result of it;\" \"using a form of bli (\"to become\") + the perfect participle (bli-passive); this form stresses the change caused by the action;\" Section Verbs: \"Swedish uses the passive voice more frequently than English.\" Not yet checked by a Swedish speaker: please report any mistake."

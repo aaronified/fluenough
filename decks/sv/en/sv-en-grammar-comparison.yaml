@@ -1,0 +1,32 @@
+schema: 1
+id: "sv-en-grammar-comparison"
+kind: "layer"
+core: "sv-grammar-comparison"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Comparison"
+description: "The comparative (bigger) and superlative (biggest) of adjectives. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Comparison"
+  slot_name: "form"
+  slots:
+    "positive": "the plain form"
+    "comparative": "more ... (comparative)"
+    "superlative": "most ... (superlative)"
+  entries:
+    "stor": "stor: big, large; of large size."
+    "liten": "liten: small, little; of small size."
+    "gammal": "gammal: old."
+    "ung": "ung: young."
+    "god": "god: tasty, good."
+    "bra": "bra: good."
+    "laang": "lång: long."
+    "hoeg": "hög: high; tall."
+    "laag": "låg: low, short."
+    "dyr": "dyr: expensive."
+    "billig": "billig: cheap; of low price, of little worth."
+    "varm": "varm: warm, hot."
+    "kall": "kall: cold; having a low temperature."
+    "snabb": "snabb: fast, quick."
+  notes: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Swedish grammar (revision 1385083823), section Comparatives and superlatives: \"Adjectives with comparative and superlative forms ending in -are and -ast, which is a majority, also, and so by rule, use the -e suffix for all persons on definite superlatives: den billigaste bilen (\"the cheapest car\").\" Not yet checked by a Swedish speaker: please report any mistake."

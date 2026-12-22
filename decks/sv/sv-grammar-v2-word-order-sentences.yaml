@@ -1,0 +1,142 @@
+# Swedish sentences for the topic v2-word-order: Tatoeba swe-eng pairs, each word resolved to a course card.
+schema: 1
+id: "sv-grammar-v2-word-order-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Tatoeba sentences (CC BY 2.0 FR, https://tatoeba.org); word senses from English Wiktionary (CC BY-SA)."
+cards:
+  - id: "sv-6103"
+    target: "Nu kan vi gå."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nu", ref: "sv-0256" }, { word: "kan", ref: "sv-0169" }, { word: "vi", ref: "sv-0045" }, { word: "gå", ref: "sv-0161" }]
+    confusables:
+      - { id: "f1", word: "kunna", kind: "form" }
+      - { id: "f2", word: "kunde", kind: "form" }
+      - { id: "f3", word: "kunnat", kind: "form" }
+  - id: "sv-6104"
+    target: "Idag är det onsdag."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Idag", ref: "sv-0416" }, { word: "är", ref: "sv-0158" }, { word: "det", ref: "sv-0044" }, { word: "onsdag", ref: "sv-0411" }]
+    confusables:
+      - { id: "f1", word: "vara", kind: "form" }
+      - { id: "f2", word: "var", kind: "form" }
+      - { id: "f3", word: "varit", kind: "form" }
+  - id: "sv-6105"
+    target: "Här kommer vår lärare."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Här", ref: "sv-0252" }, { word: "kommer", ref: "sv-0162" }, { word: "vår", ref: "sv-0061" }, { word: "lärare", ref: "sv-0444" }]
+    confusables:
+      - { id: "f1", word: "komma", kind: "form" }
+      - { id: "f2", word: "kom", kind: "form" }
+      - { id: "f3", word: "kommit", kind: "form" }
+  - id: "sv-6106"
+    target: "Här är nyckeln till min lägenhet."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Här", ref: "sv-0252" }, { word: "är", ref: "sv-0158" }, { word: "nyckeln", ref: "sv-0663" }, { word: "till", ref: "sv-0420" }, { word: "min", ref: "sv-0057" }, { word: "lägenhet", ref: "sv-0631" }]
+    confusables:
+      - { id: "f1", word: "vara", kind: "form" }
+      - { id: "f2", word: "var", kind: "form" }
+      - { id: "f3", word: "varit", kind: "form" }
+  - id: "sv-6107"
+    target: "Nu har de tre barn."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nu", ref: "sv-0256" }, { word: "har", ref: "sv-0159" }, { word: "de", ref: "sv-0047" }, { word: "tre", ref: "sv-0110" }, { word: "barn", ref: "sv-0072" }]
+    confusables:
+      - { id: "f1", word: "ha", kind: "form" }
+      - { id: "f2", word: "hade", kind: "form" }
+      - { id: "f3", word: "haft", kind: "form" }
+  - id: "sv-6108"
+    target: "Ibland är det lätt."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ibland", ref: "sv-0263" }, { word: "är", ref: "sv-0158" }, { word: "det", ref: "sv-0044" }, { word: "lätt", ref: "sv-0348" }]
+    confusables:
+      - { id: "f1", word: "vara", kind: "form" }
+      - { id: "f2", word: "var", kind: "form" }
+      - { id: "f3", word: "varit", kind: "form" }
+  - id: "sv-6109"
+    target: "Igår köpte jag en bok."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Igår", ref: "sv-0417" }, { word: "köpte", ref: "sv-0191" }, { word: "jag", ref: "sv-0003" }, { word: "en", ref: "sv-0009" }, { word: "bok", ref: "sv-0660" }]
+    confusables:
+      - { id: "f1", word: "köpa", kind: "form" }
+      - { id: "f2", word: "köper", kind: "form" }
+      - { id: "f3", word: "köpt", kind: "form" }
+  - id: "sv-6110"
+    target: "Igår var det måndag."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Igår", ref: "sv-0417" }, { word: "var", ref: "sv-0158" }, { word: "det", ref: "sv-0044" }, { word: "måndag", ref: "sv-0409" }]
+    confusables:
+      - { id: "f1", word: "vara", kind: "form" }
+      - { id: "f2", word: "är", kind: "form" }
+      - { id: "f3", word: "varit", kind: "form" }
+  - id: "sv-6111"
+    target: "Nu har jag sett allt."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Nu", ref: "sv-0256" }, { word: "har", ref: "sv-0159" }, { word: "jag", ref: "sv-0003" }, { word: "sett", ref: "sv-0163" }, { word: "allt", ref: "sv-0310" }]
+    confusables:
+      - { id: "f1", word: "ha", kind: "form" }
+      - { id: "f2", word: "hade", kind: "form" }
+      - { id: "f3", word: "haft", kind: "form" }
+  - id: "sv-6112"
+    target: "Ofta kommer han inte till skolan."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ofta", ref: "sv-0262" }, { word: "kommer", ref: "sv-0162" }, { word: "han", ref: "sv-0041" }, { word: "inte", ref: "sv-0269" }, { word: "till", ref: "sv-0420" }, { word: "skolan", ref: "sv-0633" }]
+    confusables:
+      - { id: "f1", word: "komma", kind: "form" }
+      - { id: "f2", word: "kom", kind: "form" }
+      - { id: "f3", word: "kommit", kind: "form" }
+  - id: "sv-6113"
+    target: "Ibland förstår jag inte honom."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ibland", ref: "sv-0263" }, { word: "förstår", ref: "sv-0180" }, { word: "jag", ref: "sv-0003" }, { word: "inte", ref: "sv-0269" }, { word: "honom", ref: "sv-0052" }]
+    confusables:
+      - { id: "f1", word: "förstå", kind: "form" }
+      - { id: "f2", word: "förstod", kind: "form" }
+      - { id: "f3", word: "förstått", kind: "form" }
+  - id: "sv-6114"
+    target: "Där kan man äta mycket bra."
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Där", ref: "sv-0253" }, { word: "kan", ref: "sv-0169" }, { word: "man", ref: "sv-0049" }, { word: "äta", ref: "sv-0165" }, { word: "mycket", ref: "sv-0270" }, { word: "bra", ref: "sv-0008" }]
+    confusables:
+      - { id: "f1", word: "kunna", kind: "form" }
+      - { id: "f2", word: "kunde", kind: "form" }
+      - { id: "f3", word: "kunnat", kind: "form" }

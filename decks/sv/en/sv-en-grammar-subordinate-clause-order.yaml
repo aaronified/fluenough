@@ -1,0 +1,34 @@
+schema: 1
+id: "sv-en-grammar-subordinate-clause-order"
+kind: "layer"
+core: "sv-grammar-subordinate-clause-order"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Word order after att and om"
+description: "In a clause after att or om, inte stands before the verb. Real sentences from Tatoeba. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Word order after att and om"
+  slot_name: "part"
+  slots:
+    "main clause": "the main clause"
+    "linking word": "the linking word (att, om)"
+    "subject": "the subject"
+    "inte": "inte (not)"
+    "verb and rest": "the verb and the rest"
+  entries:
+    "t13053337": "\"My friend wrote that he won't come.\" (Tatoeba sentence 13053337 by morbrorper, translation 8355855 by zarisi, CC BY 2.0 FR)."
+    "t9195362": "\"Shame you can't come.\" (Tatoeba sentence 9195362 by morbrorper, translation 9195132 by sundown, CC BY 2.0 FR)."
+    "t2144774": "\"I regret that I didn't go there.\" (Tatoeba sentence 2144774 by herrsilen, translation 2143903 by freddy1, CC BY 2.0 FR)."
+    "t3833718": "\"I knew it wasn't you.\" (Tatoeba sentence 3833718 by herrsilen, translation 2374789 by CK, CC BY 2.0 FR)."
+    "t2127965": "\"I hope that's not true.\" (Tatoeba sentence 2127965 by herrsilen, translation 1887413 by CK, CC BY 2.0 FR)."
+    "t4384282": "\"But what will you do if he doesn't come?\" (Tatoeba sentence 4384282 by richke, translation 39316 by CM, CC BY 2.0 FR)."
+    "t883045": "\"I know that I do not know.\" (Tatoeba sentence 883045 by marloncori, translation 750825 by sctld, CC BY 2.0 FR)."
+    "t2098275": "\"I knew I wasn't crazy.\" (Tatoeba sentence 2098275 by herrsilen, translation 1887464 by CK, CC BY 2.0 FR)."
+    "t11061823": "\"She says she's not lazy.\" (Tatoeba sentence 11061823 by SilasNordgren, translation 7405341 by CH, CC BY 2.0 FR)."
+    "t9163250": "\"We know that that isn't true.\" (Tatoeba sentence 9163250 by herrsilen, translation 7240119 by CK, CC BY 2.0 FR)."
+    "t8427180": "\"No one noticed that you weren't there.\" (Tatoeba sentence 8427180 by nickrobson, translation 8426915 by CK, CC BY 2.0 FR)."
+    "t12105438": "\"I know that you aren't ready.\" (Tatoeba sentence 12105438 by johanrhg, translation 6262810 by CK, CC BY 2.0 FR)."
+    "t2157551": "\"I know it's not easy.\" (Tatoeba sentence 2157551 by freddy1, translation 2156258 by Hybrid, CC BY 2.0 FR)."
+    "t10611307": "\"I'm glad he didn't come today.\" (Tatoeba sentence 10611307 by Pineapple, translation 8206055 by josivangoncalves, CC BY 2.0 FR)."
+  notes: "English Wikipedia, Swedish grammar (revision 1385083823), section Syntax: \"All three languages have a subject–verb–object basic word order, but Swedish sides with English in keeping this order also in Dependent clauses (where German puts the verb last).\" Each sentence is a real Swedish sentence of Tatoeba (CC BY 2.0 FR, https://tatoeba.org), cut into its parts (the punctuation next to a cut may be left out of a cell) and not otherwise changed; its English is Tatoeba's translation. Cells left empty are not drilled. Not yet checked by a Swedish speaker: please report any mistake."

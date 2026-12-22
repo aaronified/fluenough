@@ -1,0 +1,32 @@
+schema: 1
+id: "sv-en-grammar-gender-number"
+kind: "layer"
+core: "sv-grammar-gender-number"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adjectives: en, ett and plural"
+description: "An adjective changes with the gender and number of its noun: the common form, the neuter form and the plural form. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Adjectives: en, ett and plural"
+  slot_name: "form"
+  slots:
+    "common": "with an en-word"
+    "neuter": "with an ett-word"
+    "plural": "with a plural noun"
+  entries:
+    "stor": "stor: big, large; of large size."
+    "liten": "liten: small, little; of small size."
+    "gammal": "gammal: old."
+    "ung": "ung: young."
+    "god": "god: tasty, good."
+    "ny": "ny: new."
+    "kall": "kall: cold; having a low temperature."
+    "varm": "varm: warm, hot."
+    "roed": "röd: red."
+    "blaa": "blå: blue."
+    "groen": "grön: green."
+    "gul": "gul: yellow."
+    "vit": "vit: white."
+    "svart": "svart: black."
+  notes: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Swedish grammar (revision 1385083823), section Strong inflection: \"In singular indefinite, the form used with nouns of the common gender is the undeclined form, but with nouns of the neuter gender a suffix -t is added. In plural indefinite an -a suffix is added irrespective of gender.\" Not yet checked by a Swedish speaker: please report any mistake."

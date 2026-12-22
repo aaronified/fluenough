@@ -1,0 +1,22 @@
+schema: 1
+id: "sv-en-grammar-be-and-have"
+kind: "layer"
+core: "sv-grammar-be-and-have"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be and to have"
+description: "The verbs vara (to be) and ha (to have) in all their everyday forms. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "To be and to have"
+  slot_name: "form"
+  slots:
+    "infinitive": "the infinitive"
+    "present": "the present"
+    "past": "the past"
+    "supine": "the supine, used after har or hade"
+    "imperative": "the imperative"
+  entries:
+    "vara": "vara: to be."
+    "ha": "ha: to have."
+  notes: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Swedish grammar (revision 1385083823), section Verbs: \"Verbs do not inflect for person or number in modern standard Swedish.\" \"They inflect for the present and past tense and the imperative, subjunctive, and indicative mood.\" Not yet checked by a Swedish speaker: please report any mistake."

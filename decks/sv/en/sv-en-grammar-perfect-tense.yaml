@@ -1,0 +1,37 @@
+schema: 1
+id: "sv-en-grammar-perfect-tense"
+kind: "layer"
+core: "sv-grammar-perfect-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The perfect with ha"
+description: "The supine of 20 verbs, the form used after har and hade. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The perfect with ha"
+  slot_name: "form"
+  slots:
+    "infinitive": "the infinitive"
+    "supine": "the supine, used after har or hade"
+  entries:
+    "vara": "vara: to be."
+    "ha": "ha: to have."
+    "goera": "göra: to do."
+    "gaa": "gå: to walk; to go."
+    "komma": "komma: to come."
+    "se": "se: to see."
+    "aeta": "äta: to eat."
+    "dricka": "dricka: to drink."
+    "sova": "sova: to sleep."
+    "skriva": "skriva: to write, to type, to copy."
+    "laesa": "läsa: to read."
+    "koepa": "köpa: to buy, to purchase."
+    "ta": "ta: to take."
+    "ge": "ge: to give."
+    "saega": "säga: to say."
+    "foerstaa": "förstå: to understand."
+    "foersoeka": "försöka: to attempt, to try."
+    "laemna": "lämna: to leave."
+    "traeffa": "träffa: to meet."
+    "maala": "måla: to paint."
+  notes: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). English Wikipedia, Swedish grammar (revision 1385083823), section Supine form: \"The supine form is used after ha (\"to have\").\" \"The supine (supinum) form is used in Swedish to form the composite past form of a verb.\" Not yet checked by a Swedish speaker: please report any mistake."

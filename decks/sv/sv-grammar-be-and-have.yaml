@@ -1,0 +1,30 @@
+# Swedish grammar topic be-and-have. Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia.
+schema: 1
+id: "sv-grammar-be-and-have"
+part: "core"
+kind: "grammar"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Forms and glosses: English Wiktionary Swedish entries (kaikki.org dump of 2026-10-30, CC BY-SA 4.0). Rule text quoted from English Wikipedia."
+pattern:
+  slots: ["infinitive", "present", "past", "supine", "imperative"]
+  entries:
+    - lemma: "vara"
+      key: "vara"
+      ipa: "ˈvɑːra"
+      forms:
+        "infinitive": "vara"
+        "present": "är"
+        "past": "var"
+        "supine": "varit"
+        "imperative": "var"
+    - lemma: "ha"
+      key: "ha"
+      ipa: "hɑː"
+      forms:
+        "infinitive": "ha"
+        "present": "har"
+        "past": "hade"
+        "supine": "haft"
+        "imperative": "ha"

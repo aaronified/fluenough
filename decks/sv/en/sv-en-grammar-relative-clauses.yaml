@@ -1,0 +1,31 @@
+schema: 1
+id: "sv-en-grammar-relative-clauses"
+kind: "layer"
+core: "sv-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Relative clauses with som"
+description: "som joins a clause to the word it says more about. Real sentences from Tatoeba. Not yet checked by a Swedish speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Relative clauses with som"
+  slot_name: "part"
+  slots:
+    "main part": "the main part"
+    "som": "som (who, which, that)"
+    "relative clause": "the relative clause"
+  entries:
+    "t10663054": "\"Birds are animals which can fly.\" (Tatoeba sentence 10663054 by Pineapple, translation 8557675 by Rawrren, CC BY 2.0 FR)."
+    "t3453011": "\"The girl who sings there is my sister.\" (Tatoeba sentence 3453011 by mrkalling, translation 3452106 (no author listed), CC BY 2.0 FR)."
+    "t9177329": "\"That woman standing over there is my mother.\" (Tatoeba sentence 9177329 by morbrorper, translation 9177176 by CK, CC BY 2.0 FR)."
+    "t1965594": "\"She picked out the shoes that match the dress.\" (Tatoeba sentence 1965594 by Coedwig, translation 311122 by CM, CC BY 2.0 FR)."
+    "t8547942": "\"I have a friend who can help you.\" (Tatoeba sentence 8547942 by Airou, translation 8547391 by CK, CC BY 2.0 FR)."
+    "t3705518": "\"I had a hamster named Cookie.\" (Tatoeba sentence 3705518 by herrsilen, translation 2331589 by CK, CC BY 2.0 FR)."
+    "t10687075": "\"Do you have a ruler I could borrow?\" (Tatoeba sentence 10687075 by Pineapple, translation 10683938 by CK, CC BY 2.0 FR)."
+    "t1403233": "\"I returned the knife which I had borrowed.\" (Tatoeba sentence 1403233 by Fargy, translation 258418 by CK, CC BY 2.0 FR)."
+    "t1988638": "\"I have a dog that can run fast.\" (Tatoeba sentence 1988638 by Ribon, translation 1988615 by CK, CC BY 2.0 FR)."
+    "t1972669": "\"I remember the house where I grew up.\" (Tatoeba sentence 1972669 by herrsilen, translation 258302 by CK, CC BY 2.0 FR)."
+    "t3838295": "\"This is the house that he lives in.\" (Tatoeba sentence 3838295 by herrsilen, translation 56158 by CK, CC BY 2.0 FR)."
+    "t2693886": "\"Is there anyone who can answer?\" (Tatoeba sentence 2693886 by herrsilen, translation 1672902 by Amastan, CC BY 2.0 FR)."
+    "t410167": "\"I know the girl playing tennis.\" (Tatoeba sentence 410167 by herrsilen, translation 255090 by CK, CC BY 2.0 FR)."
+  notes: "English Wikipedia, Swedish grammar (revision 1385083823), section Demonstrative, interrogative, and relative pronouns: \"som: as, that, which, who (strictly speaking, a subordinating conjunction rather than a pronoun, som is used as an all-purpose relative pronoun whenever possible in Swedish).\" Each sentence is a real Swedish sentence of Tatoeba (CC BY 2.0 FR, https://tatoeba.org), cut into its parts (the punctuation next to a cut may be left out of a cell) and not otherwise changed; its English is Tatoeba's translation. Cells left empty are not drilled. Not yet checked by a Swedish speaker: please report any mistake."
