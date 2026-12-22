@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-transport-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8071"
+    target: "Bussen går hvert tiende minutt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #363496 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/363496)" }
+    bases: [{ word: "Bussen", ref: "nb-0739" }, { word: "går", ref: "nb-0180" }, { word: "hvert", ref: "nb-0064" }]
+  - id: "nb-8072"
+    target: "Jeg er på flyplassen nå."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #372730 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/372730)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "flyplassen", ref: "nb-0751" }]
+  - id: "nb-8073"
+    target: "Toget har ikke kommet ennå."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #613719 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/613719)" }
+    bases: [{ word: "Toget", ref: "nb-0740" }, { word: "har", ref: "nb-0178" }, { word: "kommet", ref: "nb-0181" }]
+  - id: "nb-8074"
+    target: "Se, her er sykkelen min."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1682621 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1682621)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "sykkelen", ref: "nb-0745" }]
+  - id: "nb-8075"
+    target: "Jeg trenger en ny sykkel."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1688893 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1688893)" }
+    bases: [{ word: "trenger", ref: "nb-0200" }, { word: "en", base: "en" }]
+  - id: "nb-8076"
+    target: "Båten din er ikke stor."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1979637 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1979637)" }
+    bases: [{ word: "Båten", ref: "nb-0743" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8077"
+    target: "Vi har aldri hatt bil."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2672698 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2672698)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "hatt", ref: "nb-0178" }]
+  - id: "nb-8078"
+    target: "Jeg har en gammel bil."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3774237 by giiraffen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3774237)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "en", base: "en" }]

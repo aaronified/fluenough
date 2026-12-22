@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-work-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8038"
+    target: "Hvorfor vil du bli sykepleier?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #348347 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/348347)" }
+    bases: [{ word: "vil", ref: "nb-0188" }]
+  - id: "nb-8039"
+    target: "Tom var en dårlig skuespiller."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2739587 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2739587)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "var", ref: "nb-0177" }, { word: "en", base: "en" }]
+  - id: "nb-8040"
+    target: "Du skulle ikke betalt regningen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2907027 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2907027)" }
+    bases: [{ word: "betalt", ref: "nb-0213" }, { word: "regningen", ref: "nb-0598" }]
+  - id: "nb-8041"
+    target: "Jeg har time hos legen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2916765 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2916765)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "legen", ref: "nb-0576" }]
+  - id: "nb-8042"
+    target: "Jeg tror han er lege."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2918188 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2918188)" }
+    bases: [{ word: "tror", ref: "nb-0186" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8043"
+    target: "Jeg trenger ikke jobben din."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2935291 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2935291)" }
+    bases: [{ word: "trenger", ref: "nb-0200" }, { word: "jobben", ref: "nb-0575" }]
+  - id: "nb-8044"
+    target: "Ikke alle kan bli kunstnere."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2962172 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2962172)" }
+    bases: [{ word: "kan", ref: "nb-0189" }, { word: "kunstnere", ref: "nb-0602" }]
+  - id: "nb-8045"
+    target: "Tom er ikke en journalist."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5154177 by sotolf, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5154177)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "er", ref: "nb-0177" }, { word: "en", base: "en" }]

@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-journey-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8232"
+    target: "Noen minutter senere ringte telefonen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #386957 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/386957)" }
+    bases: [{ word: "minutter", ref: "nb-0440" }, { word: "senere", ref: "nb-2789" }, { word: "ringte", ref: "nb-0230" }, { word: "telefonen", ref: "nb-0173" }]
+  - id: "nb-8233"
+    target: "Kan jeg få se førerkortet ditt?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #519587 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/519587)" }
+    bases: [{ word: "Kan", ref: "nb-0189" }, { word: "førerkortet", ref: "nb-2765" }, { word: "ditt", ref: "nb-0054" }]
+  - id: "nb-8234"
+    target: "De er ute av kontroll."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #815893 by heranje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/815893)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8235"
+    target: "De prøvde å svømme til sikkerhet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #815941 by heranje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/815941)" }
+    bases: [{ word: "prøvde", ref: "nb-0233" }, { word: "å", base: "å" }]
+  - id: "nb-8236"
+    target: "Han kom sent på kvelden."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1906579 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1906579)" }
+    bases: [{ word: "kom", ref: "nb-0181" }, { word: "sent", ref: "nb-2789" }, { word: "kvelden", ref: "nb-0448" }]
+  - id: "nb-8237"
+    target: "Jeg er her som turist."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2881787 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2881787)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8238"
+    target: "Førerkortet ditt har gått ut."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2889999 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2889999)" }
+    bases: [{ word: "Førerkortet", ref: "nb-2765" }, { word: "ditt", ref: "nb-0054" }, { word: "har", ref: "nb-0178" }, { word: "gått", ref: "nb-0180" }]
+  - id: "nb-8239"
+    target: "Han har en utenlandsk bil."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2948057 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2948057)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "en", base: "en" }]

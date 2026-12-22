@@ -1,0 +1,45 @@
+schema: 1
+id: "nb-agriculture-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8343"
+    target: "Disse åkrene gir avlinger med god kvalitet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #514917 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/514917)" }
+    bases: [{ word: "åkrene", ref: "nb-2851" }, { word: "gir", ref: "nb-0194" }, { word: "avlinger", ref: "nb-3766" }]
+  - id: "nb-8344"
+    target: "Det vil gjøre skade på kornet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #514938 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/514938)" }
+    bases: [{ word: "vil", ref: "nb-0188" }, { word: "kornet", ref: "nb-3753" }]
+  - id: "nb-8345"
+    target: "Stormen gjorde stor skade på avlingen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #514947 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/514947)" }
+    bases: [{ word: "Stormen", ref: "nb-2033" }, { word: "gjorde", ref: "nb-0179" }, { word: "avlingen", ref: "nb-3766" }]
+  - id: "nb-8346"
+    target: "Han driver mange hotell."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2925540 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2925540)" }
+    bases: [{ word: "driver", ref: "nb-3794" }]
+  - id: "nb-8347"
+    target: "Kalkunen var mør og saftig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11923939 by vikvaering, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11923939)" }
+    bases: [{ word: "Kalkunen", ref: "nb-3747" }, { word: "var", ref: "nb-0177" }]
+  - id: "nb-8348"
+    target: "Tom er i drivhuset."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #14060359 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14060359)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "er", ref: "nb-0177" }, { word: "i", base: "i" }, { word: "drivhuset", ref: "nb-3775" }]

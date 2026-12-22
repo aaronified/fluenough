@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-food-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8046"
+    target: "Vi er invitert på middag."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #375452 by maja, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/375452)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "invitert", ref: "nb-0549" }]
+  - id: "nb-8047"
+    target: "Denne kaken er veldig søt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1681733 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1681733)" }
+    bases: [{ word: "kaken", ref: "nb-0676" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8048"
+    target: "Når spiser du vanligvis frokost?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1763497 by Heipaadeg, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1763497)" }
+    bases: [{ word: "spiser", ref: "nb-0206" }]
+  - id: "nb-8049"
+    target: "Han spiste brød og kjøtt."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1791835 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1791835)" }
+    bases: [{ word: "spiste", ref: "nb-0206" }]
+  - id: "nb-8050"
+    target: "Han spiste frukt og grønnsaker."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1791839 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1791839)" }
+    bases: [{ word: "spiste", ref: "nb-0206" }, { word: "grønnsaker", ref: "nb-0654" }]
+  - id: "nb-8051"
+    target: "Maria vil bare ha syltetøy."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2602351 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2602351)" }
+    bases: [{ word: "Maria", base: "Maria" }, { word: "vil", ref: "nb-0188" }]
+  - id: "nb-8052"
+    target: "Hvorfor spiser du ikke grønnsaker?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2827727 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2827727)" }
+    bases: [{ word: "spiser", ref: "nb-0206" }, { word: "grønnsaker", ref: "nb-0654" }]
+  - id: "nb-8053"
+    target: "Har du allerede spist middag?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2875605 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2875605)" }
+    bases: [{ word: "Har", ref: "nb-0178" }, { word: "spist", ref: "nb-0206" }]

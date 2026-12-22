@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-travel-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8299"
+    target: "Vi må respektere lokale skikker."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #392131 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/392131)" }
+    bases: [{ word: "må", ref: "nb-0191" }, { word: "lokale", ref: "nb-3063" }, { word: "skikker", ref: "nb-3441" }]
+  - id: "nb-8300"
+    target: "Hvor mange vakter var det?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2935338 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2935338)" }
+    bases: [{ word: "vakter", ref: "nb-3393" }, { word: "var", ref: "nb-0177" }]
+  - id: "nb-8301"
+    target: "Dette er en flott utsikt, ikke sant?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2941306 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2941306)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "en", base: "en" }, { word: "sant", ref: "nb-0395" }]
+  - id: "nb-8302"
+    target: "Jeg har ikke nok minne."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2948462 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2948462)" }
+    bases: [{ word: "har", ref: "nb-0178" }]
+  - id: "nb-8303"
+    target: "Hvor er nødutgangen?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4550901 by giiraffen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4550901)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "nødutgangen", ref: "nb-3409" }]
+  - id: "nb-8304"
+    target: "Hun besøkte dyrehagen med ham."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4994875 by Improbably, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4994875)" }
+    bases: [{ word: "besøkte", ref: "nb-0548" }, { word: "dyrehagen", ref: "nb-3388" }]
+  - id: "nb-8305"
+    target: "Denne stien er farlig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #5154298 by sotolf, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5154298)" }
+    bases: [{ word: "stien", ref: "nb-3432" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8306"
+    target: "Det går ikke å fikse motoren."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6391755 by pergpau, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6391755)" }
+    bases: [{ word: "går", ref: "nb-0180" }, { word: "å", base: "å" }, { word: "motoren", ref: "nb-3418" }]

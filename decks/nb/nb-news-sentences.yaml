@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-news-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8283"
+    target: "Du skulle holdt det hemmelig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #342559 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/342559)" }
+    bases: [{ word: "holdt", ref: "nb-0237" }]
+  - id: "nb-8284"
+    target: "Jeg liker din artikkel."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1807410 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1807410)" }
+    bases: [{ word: "liker", ref: "nb-0198" }]
+  - id: "nb-8285"
+    target: "Vi vil snart få vite sannheten."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1869902 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1869902)" }
+    bases: [{ word: "vil", ref: "nb-0188" }, { word: "sannheten", ref: "nb-3241" }]
+  - id: "nb-8286"
+    target: "Jeg er ikke flink i sport."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2881894 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2881894)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "i", base: "i" }]
+  - id: "nb-8287"
+    target: "Jeg visste allerede sannheten."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2931826 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2931826)" }
+    bases: [{ word: "visste", ref: "nb-0184" }, { word: "sannheten", ref: "nb-3241" }]
+  - id: "nb-8288"
+    target: "Jeg vil ikke starte rykter."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3495424 by Meggie, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3495424)" }
+    bases: [{ word: "vil", ref: "nb-0188" }, { word: "rykter", ref: "nb-3240" }]
+  - id: "nb-8289"
+    target: "Les artikkelen på side to."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4994830 by Improbably, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4994830)" }
+    bases: [{ word: "Les", ref: "nb-0209" }, { word: "artikkelen", ref: "nb-3233" }]
+  - id: "nb-8290"
+    target: "Det var bare et rykte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12576276 by elithyia, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12576276)" }
+    bases: [{ word: "var", ref: "nb-0177" }, { word: "et", base: "en" }]

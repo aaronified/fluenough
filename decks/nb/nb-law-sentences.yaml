@@ -1,0 +1,39 @@
+schema: 1
+id: "nb-law-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8413"
+    target: "Ikke døm etter utseende."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #348328 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/348328)" }
+    bases: [{ word: "døm", ref: "nb-4327" }]
+  - id: "nb-8414"
+    target: "Hun var ung og uskyldig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1853808 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1853808)" }
+    bases: [{ word: "var", ref: "nb-0177" }]
+  - id: "nb-8417"
+    target: "Tom er en dømt forbryter."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2935263 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2935263)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "er", ref: "nb-0177" }, { word: "en", base: "en" }, { word: "dømt", ref: "nb-4327" }]
+  - id: "nb-8419"
+    target: "Er en annen forklaring mulig?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10941006 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10941006)" }
+    bases: [{ word: "Er", ref: "nb-0177" }, { word: "en", base: "en" }]
+  - id: "nb-8420"
+    target: "Jeg prøver å bevise det."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10943983 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10943983)" }
+    bases: [{ word: "prøver", ref: "nb-0233" }, { word: "å", base: "å" }]

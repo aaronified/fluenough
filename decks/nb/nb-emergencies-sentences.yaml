@@ -1,0 +1,45 @@
+schema: 1
+id: "nb-emergencies-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8405"
+    target: "Hva var årsaken til eksplosjonen?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #373165 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/373165)" }
+    bases: [{ word: "var", ref: "nb-0177" }, { word: "årsaken", ref: "nb-3297" }, { word: "eksplosjonen", ref: "nb-4245" }]
+  - id: "nb-8406"
+    target: "Terroristene har tatt gisler."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2152016 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2152016)" }
+    bases: [{ word: "Terroristene", ref: "nb-4266" }, { word: "har", ref: "nb-0178" }, { word: "tatt", ref: "nb-0193" }, { word: "gisler", ref: "nb-4263" }]
+  - id: "nb-8407"
+    target: "Tror du de mistenker meg?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2916720 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2916720)" }
+    bases: [{ word: "Tror", ref: "nb-0186" }, { word: "mistenker", ref: "nb-4278" }]
+  - id: "nb-8408"
+    target: "Han fikk lommeboken sin stjålet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2947976 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2947976)" }
+    bases: [{ word: "fikk", ref: "nb-0192" }, { word: "lommeboken", ref: "nb-2175" }, { word: "stjålet", ref: "nb-4275" }]
+  - id: "nb-8410"
+    target: "Skadede bjørner er vanligvis veldig farlige."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3480619 by Meggie, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3480619)" }
+    bases: [{ word: "Skadede", ref: "nb-4280" }, { word: "bjørner", ref: "nb-0977" }, { word: "er", ref: "nb-0177" }, { word: "farlige", ref: "nb-2902" }]
+  - id: "nb-8412"
+    target: "Tom har aldri stjålet noe."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10944064 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10944064)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "har", ref: "nb-0178" }, { word: "stjålet", ref: "nb-4275" }]
