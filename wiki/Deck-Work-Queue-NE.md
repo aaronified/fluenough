@@ -45,3 +45,40 @@ Left for the owner:
 - Branches `decks/ne-a1-wave1`, `decks/ne-phonetics-wave1`, `tools/ne-transcribe` and `phonetics/ne-registry` are left to delete.
 
 Lessons: a researched candidate list (JSON per unit), built before the first wave, kept the Haiku builders accurate. A Haiku worker flagged the reading scheme (छ → cha) as a bug, so state the scheme in the brief. Validate NFC in the engine. Wiktionary's REST API rate-limits, so use the kaikki dump.
+
+## 4. Completion pass (2026-12-22)
+
+Target: the smaller of "Wiktionary + Tatoeba maximum" and "B1 + culture", plus situations, proverbs, culture and creators where sourced.
+
+**Wikimedia dumps (owner, 2026-12-22: "Yes")** to using the official dumps (dumps.wikimedia.org) when an API returns 429: the API is left alone and the dumps are used. Used here for enwiki (multistream of 2026-12-01), newiki `page` and `langlinks`, and Wikiquote.
+
+### B1Progress (from decks-live's index)
+
+| Measure | Before | After |
+|---|---|---|
+| B1 planned words written | 709 of 2,809 (25.2%) | 1,228 of 2,812 (43.7%) |
+| Grammar topics taught | 3 of 14 | 14 of 14 |
+| Units written | 35 of 88 | 84 of 88 |
+| Culture cards | 0 of 72 | 72 of 72 |
+| Stage | Beta | Beta |
+
+The planned total rose by 3 (daily-life, 8 to 11); no planned count was lowered.
+
+### PRs merged to decks-live, one Sonnet review each
+
+| PR | What | Review |
+|---|---|---|
+| #2312 | B1 word units and Tatoeba sentence cards | dropped 75 of 594 words and 19 of 120 sentences |
+| #2313 | the 11 remaining grammar topics | dropped जानु past, the negative "she (plain)" past cells and 8 sentences |
+| #2314 | 72 culture cards, 18 creators | 1 title and meaning mismatch, 1 bio, 2 readings fixed |
+| #2315 | 7 proverbs, 11 two-word verbs, situations (14 icons) | situation references and two wordings fixed |
+
+### Gaps
+
+- Words: the sources are used up after filtering. The remaining kaikki lemmas are mostly numerals, inflected forms, vulgar words, old-dictionary spellings or off-theme words.
+- Units still planned: careers (56 words), cinema (62) and housing (46): no usable entries. The fourth unwritten unit in the index is after the B1 mark.
+- Recommendations: none added to the 7 there; each needs a written briefing and quiz questions.
+- Topics deck: not built.
+- For a Nepali speaker (with `docs/review-queue/ne.md`): everyday use of literary words, Tatoeba spellings, गरें and खाएं (the source writes an anusvara where standard spelling has गरेँ), sentence `ne-7097` (छ linked to "to be", though its first छ means six), and the readings of तोङवा and चितवन.
+- The generator scripts live only in the session scratch folder and do not include the review's drops: do not rerun them.
+- Branches left to delete if not removed on merge: `decks/ne-c-words`, `decks/ne-c-grammar`, `decks/ne-c-culture`, `decks/ne-c-extras`.
