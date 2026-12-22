@@ -43,18 +43,12 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #1988677 by Ribon, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1988677)" }
     bases: [{ word: "Jag", ref: "sv-0003" }, { word: "tror", ref: "sv-0178" }, { word: "han", ref: "sv-0041" }, { word: "är", ref: "sv-0158" }, { word: "ärlig", ref: "sv-1781" }]
-  - id: "sv-10165"
-    target: "Den vackra kvinna är vänlig."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1988967 by Ribon, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1988967)" }
-    bases: [{ word: "Den", ref: "sv-0043" }, { word: "vackra", ref: "sv-0370" }, { word: "kvinna", ref: "sv-0069" }, { word: "är", ref: "sv-0158" }, { word: "vänlig", ref: "sv-1797" }]
   - id: "sv-10166"
     target: "Tom är blyg och feg."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2212054 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2212054)" }
-    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "är", ref: "sv-0158" }, { word: "blyg", ref: "sv-1501" }, { word: "och", ref: "sv-0005" }, { word: "feg", ref: "sv-1785" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "är", ref: "sv-0158" }, { word: "blyg", ref: "sv-1501" }, { word: "och", ref: "sv-0005" }, { word: "feg", ref: "sv-1785" }]
   - id: "sv-10167"
     target: "Han är alltid väldigt artig."
     pos: "phrase"

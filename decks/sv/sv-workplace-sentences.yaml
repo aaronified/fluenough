@@ -31,18 +31,12 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4446606 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4446606)" }
     bases: [{ word: "Vad", ref: "sv-0031" }, { word: "har", ref: "sv-0159" }, { word: "du", ref: "sv-0004" }, { word: "för", ref: "sv-0435" }, { word: "order", ref: "sv-1865" }]
-  - id: "sv-10173"
-    target: "Nycklarna ligger på min skrivbord."
-    pos: "phrase"
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #10017550 by meshbags, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10017550)" }
-    bases: [{ word: "Nycklarna", ref: "sv-0663" }, { word: "ligger", ref: "sv-0188" }, { word: "på", ref: "sv-0418" }, { word: "min", ref: "sv-0057" }, { word: "skrivbord", ref: "sv-1828" }]
   - id: "sv-10174"
     target: "Tom översatte dokumentet till franska."
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #11588124 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11588124)" }
-    bases: [{ word: "Tom", ref: "sv-0356" }, { word: "översatte", ref: "sv-1346" }, { word: "dokumentet", ref: "sv-1825" }, { word: "till", ref: "sv-0420" }, { word: "franska", ref: "sv-1329" }]
+    bases: [{ word: "Tom", base: "Tom" }, { word: "översatte", ref: "sv-1346" }, { word: "dokumentet", ref: "sv-1825" }, { word: "till", ref: "sv-0420" }, { word: "franska", ref: "sv-1329" }]
   - id: "sv-10175"
     target: "Hur gick din intervju?"
     pos: "phrase"
@@ -60,7 +54,7 @@ cards:
     pos: "phrase"
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4343678 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4343678)" }
-    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "måste", ref: "sv-0170" }, { word: "avskeda", ref: "sv-1856" }, { word: "Tom", ref: "sv-0356" }]
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "måste", ref: "sv-0170" }, { word: "avskeda", ref: "sv-1856" }, { word: "Tom", base: "Tom" }]
   - id: "sv-10178"
     target: "Jag har ett kontrakt."
     pos: "phrase"
