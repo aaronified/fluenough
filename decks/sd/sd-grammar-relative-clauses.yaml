@@ -1,0 +1,101 @@
+# Sindhi grammar unit relative-clauses. Every form and Devanagari spelling is from en.wikipedia 'Sindhi language' (Third-person pronouns); readings and IPA come from tools/transcribe.py sd on the Devanagari spelling. No sentence is sourced, so no sentences deck.
+schema: 1
+id: "sd-grammar-relative-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["msg", "fsg", "osg", "pl", "opl"]
+  entries:
+    - lemma: "جو"
+      key: "jo"
+      reading: "jo"
+      ipa: "d͡ʑoː"
+      forms:
+        "msg": "جو"
+        "fsg": "جا"
+        "osg": "جنهن"
+        "pl": "جي"
+        "opl": "جن"
+      readings:
+        "msg": "jo"
+        "fsg": "jā"
+        "osg": "jaṁhiṁ"
+        "pl": "je"
+        "opl": "jini"
+      ipas:
+        "msg": "d͡ʑoː"
+        "fsg": "d͡ʑɑː"
+        "osg": "d͡ʑə̃hɪ̃"
+        "pl": "d͡ʑeː"
+        "opl": "d͡ʑɪnɪ"
+    - lemma: "سو"
+      key: "so"
+      reading: "so"
+      ipa: "soː"
+      forms:
+        "msg": "سو"
+        "fsg": "سا"
+        "osg": "تنهن"
+        "pl": "سي"
+        "opl": "تن"
+      readings:
+        "msg": "so"
+        "fsg": "sā"
+        "osg": "taṁhiṁ"
+        "pl": "se"
+        "opl": "tini"
+      ipas:
+        "msg": "soː"
+        "fsg": "sɑː"
+        "osg": "t̪ə̃hɪ̃"
+        "pl": "seː"
+        "opl": "t̪ɪnɪ"
+    - lemma: "ڪو"
+      key: "ko"
+      reading: "ko"
+      ipa: "koː"
+      forms:
+        "msg": "ڪو"
+        "fsg": "ڪا"
+        "osg": "ڪنهن"
+        "pl": "ڪي"
+        "opl": "ڪن"
+      readings:
+        "msg": "ko"
+        "fsg": "kā"
+        "osg": "kaṁhiṁ"
+        "pl": "ke"
+        "opl": "kini"
+      ipas:
+        "msg": "koː"
+        "fsg": "kɑː"
+        "osg": "kə̃hɪ̃"
+        "pl": "keː"
+        "opl": "kɪnɪ"
+    - lemma: "ڪير"
+      key: "keru"
+      reading: "keru"
+      ipa: "keːrʊ"
+      forms:
+        "msg": "ڪير"
+        "fsg": "ڪير"
+        "osg": "ڪنهن"
+        "pl": "ڪير"
+        "opl": "ڪن"
+      readings:
+        "msg": "keru"
+        "fsg": "ker"
+        "osg": "kaṁhiṁ"
+        "pl": "ker"
+        "opl": "kini"
+      ipas:
+        "msg": "keːrʊ"
+        "fsg": "keːr"
+        "osg": "kə̃hɪ̃"
+        "pl": "keːr"
+        "opl": "kɪnɪ"
