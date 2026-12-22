@@ -1,0 +1,77 @@
+# Punjabi unit help. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py, never by hand. Examples are en.wiktionary usage examples and Tatoeba sentences, with their source.
+schema: 1
+id: "pa-help"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+theme: "help"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-10233"
+    target: "ਮਦਦ"
+    target_scripts: { shahmukhi: "مدد" }
+    reading: "madad"
+    ipa: "məd̪əd̪"
+    phonetic: "[məd̪əd̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਮਦਦ ਦੀ ਲੋੜ", reading: "madad dī loṛ", ipa: "məd̪əd̪ d̪iː loːɽ", bases: [{ word: "ਦੀ", base: "ਦੀ", reading: "dī" }], source: "https://en.wiktionary.org/wiki/ਦਾ" }
+  - id: "pa-10234"
+    target: "ਵਾਹਰ"
+    reading: "vāhr"
+    ipa: "ʋaː˥ɾ"
+    phonetic: "[ʋäː˥ɾ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10235"
+    target: "ਸਹਾਇਕ"
+    reading: "sahāik"
+    ipa: "səaː˥˩ɪk"
+    phonetic: "[səäː˥˩ɪk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10236"
+    target: "ਹਾਜੀ"
+    target_scripts: { shahmukhi: "حاجی" }
+    reading: "hājī"
+    ipa: "ɦaːdʒiː"
+    phonetic: "[ɦäːdʒiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10237"
+    target: "ਪਿੱਠੂ"
+    target_scripts: { shahmukhi: "پٹھو" }
+    reading: "piṭṭhū"
+    ipa: "pɪʈʰːuː"
+    phonetic: "[pɪʈʰːuː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10238"
+    target: "ਸੰਭਾਲ਼"
+    reading: "sambhāḷ"
+    ipa: "sə˥mbaːɭ"
+    phonetic: "[sə˥mbäːɭ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

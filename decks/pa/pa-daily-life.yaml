@@ -1,0 +1,122 @@
+# Punjabi unit daily-life. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py, never by hand. Examples are en.wiktionary usage examples and Tatoeba sentences, with their source.
+schema: 1
+id: "pa-daily-life"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+theme: "daily-life"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-10000"
+    target: "ਜ਼ਿੰਦਗੀ"
+    target_scripts: { shahmukhi: "زندگی" }
+    reading: "zindagī"
+    ipa: "zɪnd̪əɡiː"
+    phonetic: "[zɪn̪d̪əɡiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਜ਼ਿੰਦਗੀ ਹਰ ਰੋਜ਼ ਨਵਾਂ ਇਮਤਿਹਾਨ ਲੈਂਦੀ ਹੈ।", reading: "zindagī har roz navāṁ imtihān laiṁdī hai.", ipa: "zɪnd̪əɡiː ɦəɾ ɾoːz nəʋãː ɪmt̪ɪaː˥˩n lɛːnd̪iː ɦɛː", bases: [{ word: "ਇਮਤਿਹਾਨ", base: "ਇਮਤਿਹਾਨ", reading: "imtihān" }, { word: "ਲੈਂਦੀ", ref: "pa-1022" }, { word: "ਹੈ", ref: "pa-1016" }], source: "https://en.wiktionary.org/wiki/ਇਮਤਿਹਾਨ" }
+      - { target: "ਉਸ ਦੇ ਬਿਨਾਂ ਜ਼ਿੰਦਗੀ ਫਿੱਕੀ ਜਿਹੀ ਜਾਪਦੀ ਏ।", reading: "us de bināṁ zindgī phikkī jihī jāpdī e.", ipa: "ʊs d̪eː bɪnãː zɪnd̪ɡiː pʰɪkːiː dʒɪɦiː dʒaːpd̪iː eː", bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਦੇ", ref: "pa-3006" }, { word: "ਬਿਨਾਂ", base: "ਬਿਨਾਂ", reading: "bināṁ" }, { word: "ਫਿੱਕੀ", base: "ਫਿੱਕਾ", reading: "phikkā" }, { word: "ਜਿਹੀ", base: "ਜਿਹਾ", reading: "jihā" }, { word: "ਜਾਪਦੀ", base: "ਜਾਪਣਾ", reading: "jāpṇā" }], source: "https://en.wiktionary.org/wiki/ਫਿੱਕਾ" }
+  - id: "pa-10001"
+    target: "ਲਾਮ"
+    target_scripts: { shahmukhi: "لام" }
+    reading: "lām"
+    ipa: "laːm"
+    phonetic: "[läːm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10002"
+    target: "ਨੀਂਦ"
+    target_scripts: { shahmukhi: "نیند" }
+    reading: "nīṁd"
+    ipa: "niːnd̪"
+    phonetic: "[niːn̪d̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਮੇਰੀ ਨੀਂਦ ਪੂਰੀ ਨਹੀਂ ਹੁੰਦੀ ।", reading: "merī nīṁd pūrī nahīṁ hundī .", ipa: "meːɾiː niːnd̪ puːɾiː nəɦĩː ɦʊnd̪iː", bases: [{ word: "ਹੁੰਦੀ", ref: "pa-1016" }], source: "tatoeba:3788548" }
+  - id: "pa-10003"
+    target: "ਵਾਸ"
+    target_scripts: { shahmukhi: "واس" }
+    reading: "vās"
+    ipa: "ʋaːs"
+    phonetic: "[ʋäːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10004"
+    target: "ਕਾਲ"
+    target_scripts: { shahmukhi: "كال" }
+    reading: "kāl"
+    ipa: "kaːl"
+    phonetic: "[käːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10005"
+    target: "ਅਗਾਂਹ"
+    target_scripts: { shahmukhi: "اگانھ" }
+    reading: "agāṁh"
+    ipa: "əɡãː˥"
+    phonetic: "[əɡä̃ː˥]"
+    phonetic_source: "rules"
+    pos: "adv"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10006"
+    target: "ਨਿਤਨੇਮ"
+    target_scripts: { shahmukhi: "نتنیم" }
+    reading: "nitnem"
+    ipa: "nɪt̪neːm"
+    phonetic: "[nɪt̪neːm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10007"
+    target: "ਸੇਕਣਾ"
+    reading: "sekṇā"
+    ipa: "seːkɳaː"
+    phonetic: "[seːkɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਧੁੱਪ ਸੇਕਣੀ", reading: "dhupp sekṇī", ipa: "t̪ʊ˥˩pː seːkɳiː", bases: [{ word: "ਸੇਕਣੀ", base: "ਸੇਕਣਾ", reading: "sekṇā" }], source: "https://en.wiktionary.org/wiki/ਸੇਕਣਾ" }
+  - id: "pa-10008"
+    target: "ਦਰੜਨਾ"
+    reading: "daraṛnā"
+    ipa: "d̪əɾəɽnaː"
+    phonetic: "[d̪əɾəɽnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10009"
+    target: "ਰੁੱਸਣਾ"
+    reading: "russaṇā"
+    ipa: "ɾʊsːəɳaː"
+    phonetic: "[ɾʊsːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"

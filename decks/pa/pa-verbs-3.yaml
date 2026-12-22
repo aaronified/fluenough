@@ -1,0 +1,610 @@
+# Punjabi unit verbs-3. Words and senses from en.wiktionary (kaikki.org dump); readings and IPA come from tools/transcribe.py, never by hand. Examples are en.wiktionary usage examples and Tatoeba sentences, with their source.
+schema: 1
+id: "pa-verbs-3"
+part: "core"
+kind: "vocab"
+language: { code: "pa", iso639_3: "pan", name: "Punjabi", script: "gurmukhi", tts: "pa-IN", icon: "ਪੰ", scripts: ["gurmukhi", "shahmukhi"] }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+theme: "verbs-3"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "pa-10440"
+    target: "ਜਾਗਣਾ"
+    target_scripts: { shahmukhi: "جاگنا" }
+    reading: "jāgṇā"
+    ipa: "dʒaːɡɳaː"
+    phonetic: "[dʒäːɡɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10441"
+    target: "ਠਾਕਣਾ"
+    target_scripts: { shahmukhi: "ٹھاکنا" }
+    reading: "ṭhākaṇā"
+    ipa: "ʈʰaːkəɳaː"
+    phonetic: "[ʈʰäːkəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਅਸੀਂ ਠੀਕ ਠਾਕ ਪਹੁੰਚੇ", reading: "asīṁ ṭhīk ṭhāk pahuñce", ipa: "əsĩː ʈʰiːk ʈʰaːk pɔː˥ɲtʃeː", bases: [{ word: "ਠਾਕ", base: "ਠਾਕਣਾ", reading: "ṭhākaṇā" }, { word: "ਪਹੁੰਚੇ", ref: "pa-1193" }], source: "https://en.wiktionary.org/wiki/ਪਹੁੰਚਣਾ" }
+      - { target: "ਸਭ ਕੁਝ ਠੀਕ ਠਾਕ ਚੱਲਣ ਦਿਆ?", reading: "sabh kujh ṭhīk ṭhāk callaṇ diā?", ipa: "sə˥b kʊ˥dʒ ʈʰiːk ʈʰaːk tʃəlːəɳ d̪ɪaː", bases: [{ word: "ਠਾਕ", base: "ਠਾਕਣਾ", reading: "ṭhākaṇā" }, { word: "ਚੱਲਣ", ref: "pa-1035" }, { word: "ਦਿਆ", base: "ਦਿਆ", reading: "diā" }], source: "https://en.wiktionary.org/wiki/ਠੀਕ ਠਾਕ" }
+  - id: "pa-10442"
+    target: "ਤੱਕਣਾ"
+    target_scripts: { shahmukhi: "تکنا" }
+    reading: "takkaṇā"
+    ipa: "t̪əkːəɳaː"
+    phonetic: "[t̪əkːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10443"
+    target: "ਪੜ੍ਹਣਾ"
+    reading: "paṛhṇā"
+    ipa: "pə˥ɽɳaː"
+    phonetic: "[pə˥ɽɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਰਵੀ ਕਿਤਾਬ ਪੜ੍ਹਦੀ।", reading: "ravī kitāb paṛhdī.", ipa: "ɾəʋiː kɪt̪aːb pə˥ɽd̪iː", bases: [{ word: "ਰਵੀ", base: "ਰਵਾ", reading: "ravā" }, { word: "ਪੜ੍ਹਦੀ", base: "ਪੜ੍ਹਣਾ", reading: "paṛhṇā" }], source: "https://en.wiktionary.org/wiki/ਰਾਵੀ" }
+      - { target: "ਤੈਂ ਕਿਹੜੀਆਂ ਕਿਤਾਬਾਂ ਪੜ੍ਹੀਆਂ ਹਨ?", reading: "taiṁ kihṛīāṁ kitābāṁ paṛhīāṁ han?", ipa: "t̪ɛ̃ː keː˥ɽiːãː kɪt̪aːbãː pə˥ɽiːãː ɦən", bases: [{ word: "ਤੈਂ", ref: "pa-0077" }, { word: "ਕਿਹੜੀਆਂ", ref: "pa-0074" }, { word: "ਕਿਤਾਬਾਂ", ref: "pa-5300" }, { word: "ਪੜ੍ਹੀਆਂ", base: "ਪੜ੍ਹਣਾ", reading: "paṛhṇā" }, { word: "ਹਨ", ref: "pa-1016" }], source: "https://en.wiktionary.org/wiki/ਪੜ੍ਹਨਾ" }
+  - id: "pa-10444"
+    target: "ਉਡਣਾ"
+    reading: "uḍaṇā"
+    ipa: "ʊɖəɳaː"
+    phonetic: "[ʊɖəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10445"
+    target: "ਸੁਣਾਉਣਾ"
+    reading: "suṇāuṇā"
+    ipa: "sʊɳaːʊɳaː"
+    phonetic: "[sʊɳäːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਘੋੜੇ ਦੀ ਹਿਣਕਾਰ ਦੂਰ ਤੱਕ ਸੁਣਾਈ ਦਿੱਤੀ।", reading: "ghoṛe dī hiṇkār dūr takk suṇāī dittī.", ipa: "koː˥˩ɽeː d̪iː ɦɪɳkaːɾ d̪uːɾ t̪əkː sʊɳaːiː d̪ɪt̪ːiː", bases: [{ word: "ਘੋੜੇ", ref: "pa-0045" }, { word: "ਦੀ", base: "ਦੀ", reading: "dī" }, { word: "ਹਿਣਕਾਰ", base: "ਹਿਣਕਾਰ", reading: "hiṇkār" }, { word: "ਸੁਣਾਈ", base: "ਸੁਣਾਉਣਾ", reading: "suṇāuṇā" }, { word: "ਦਿੱਤੀ", ref: "pa-1021" }], source: "https://en.wiktionary.org/wiki/ਹਿਣਕਾਰ" }
+  - id: "pa-10446"
+    target: "ਲੋਚਣਾ"
+    target_scripts: { shahmukhi: "لوچنا" }
+    reading: "locṇā"
+    ipa: "loːtʃɳaː"
+    phonetic: "[loːtʃɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10447"
+    target: "ਪਾਉਣਾ"
+    target_scripts: { shahmukhi: "پاہنا" }
+    reading: "pāuṇā"
+    ipa: "paːʊɳaː"
+    phonetic: "[päːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਡੰਡ ਪਾਉਣਾ", reading: "ḍaṇḍ pāuṇā", ipa: "ɖəɳɖ paːʊɳaː", bases: [{ word: "ਡੰਡ", base: "ਡੰਡ", reading: "ḍaṇḍ" }], source: "https://en.wiktionary.org/wiki/ਡੰਡ" }
+      - { target: "ਦਸਤਾਨੇ ਪਾਉਣੇ", reading: "dastāne pāuṇe", ipa: "d̪əst̪aːneː paːʊɳeː", bases: [{ word: "ਦਸਤਾਨੇ", base: "ਦਸਤਾਨਾ", reading: "dastānā" }, { word: "ਪਾਉਣੇ", base: "ਪਾਉਣਾ", reading: "pāuṇā" }], source: "https://en.wiktionary.org/wiki/ਦਸਤਾਨਾ" }
+  - id: "pa-10448"
+    target: "ਕਟਣਾ"
+    reading: "kaṭṇā"
+    ipa: "kəʈɳaː"
+    phonetic: "[kəʈɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10449"
+    target: "ਮੰਨਣਾ"
+    reading: "mannṇā"
+    ipa: "mənːɳaː"
+    phonetic: "[mənːɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਭਲਾਂ ਕੌਣ ਇਹ ਗੱਲ ਮੰਨੇਗਾ?", reading: "bhalāṁ kauṇ ih gall mannegā?", ipa: "pə˥˩lãː kɔːɳ eː˥ ɡəlː mənːeːɡaː", bases: [{ word: "ਭਲਾਂ", base: "ਭਲਾਂ", reading: "bhalāṁ" }, { word: "ਮੰਨੇਗਾ", base: "ਮੰਨਣਾ", reading: "mannṇā" }], source: "https://en.wiktionary.org/wiki/ਭਲਾਂ" }
+      - { target: "ਕੀ ਮੰਨ ਦਾ ਪਰਚਾਵਾ ਦੁੱਖਾਂ ਦਾ ਹੱਲ ਹੈ?", reading: "kī mann dā parcāvā dukkhāṁ dā hall hai?", ipa: "kiː mənː d̪aː pəɾtʃaːʋaː d̪ʊkʰːãː d̪aː ɦəlː ɦɛː", bases: [{ word: "ਮੰਨ", base: "ਮੰਨਣਾ", reading: "mannṇā" }, { word: "ਪਰਚਾਵਾ", base: "ਪਰਚਾਵਾ", reading: "parcāvā" }, { word: "ਦੁੱਖਾਂ", ref: "pa-10818" }, { word: "ਹੱਲ", base: "ਹੱਲ", reading: "hall" }, { word: "ਹੈ", ref: "pa-1016" }], source: "https://en.wiktionary.org/wiki/ਪਰਚਾਵਾ" }
+  - id: "pa-10450"
+    target: "ਬਚਾਉਣਾ"
+    reading: "bacāuṇā"
+    ipa: "bətʃaːʊɳaː"
+    phonetic: "[bətʃäːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10451"
+    target: "ਬੀਤਣਾ"
+    reading: "bītṇā"
+    ipa: "biːt̪ɳaː"
+    phonetic: "[biːt̪ɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਮੇਰੀ ਰਾਤ ਚੰਗੀ ਬੀਤੀ।", reading: "merī rāt caṅgī bītī.", ipa: "meːɾiː ɾaːt̪ tʃəŋɡiː biːt̪iː", bases: [{ word: "ਚੰਗੀ", ref: "pa-0006" }, { word: "ਬੀਤੀ", base: "ਬੀਤਣਾ", reading: "bītṇā" }], source: "tatoeba:3788516" }
+  - id: "pa-10452"
+    target: "ਛੱਡਣਾ"
+    reading: "chaḍḍaṇā"
+    ipa: "tʃʰəɖːəɳaː"
+    phonetic: "[tʃʰəɖːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10453"
+    target: "ਜਿਊਣਾ"
+    target_scripts: { shahmukhi: "جیونا" }
+    reading: "jiūṇā"
+    ipa: "dʒɪuːɳaː"
+    phonetic: "[dʒɪuːɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10454"
+    target: "ਬਹਿਣਾ"
+    target_scripts: { shahmukhi: "بہنا" }
+    reading: "bahiṇā"
+    ipa: "bɛː˥ɳaː"
+    phonetic: "[bɛː˥ɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10455"
+    target: "ਪੁਆਉਣਾ"
+    target_scripts: { shahmukhi: "پواؤنا" }
+    reading: "puāuṇā"
+    ipa: "pʊaːʊɳaː"
+    phonetic: "[pʊäːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10456"
+    target: "ਘੱਲਣਾ"
+    target_scripts: { shahmukhi: "گھلنا" }
+    reading: "ghallaṇā"
+    ipa: "kə˥˩lːəɳaː"
+    phonetic: "[kə˥˩lːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10457"
+    target: "ਦੁਖਣਾ"
+    reading: "dukhṇā"
+    ipa: "d̪ʊkʰɳaː"
+    phonetic: "[d̪ʊkʰɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਕਿਹੜੀ ਗੱਲ ਤੋਂ ਦੁਖੀ ਆ ਉਹ?", reading: "kihṛī gall toṁ dukhī ā uh?", ipa: "keː˥ɽiː ɡəlː t̪õː d̪ʊkʰiː aː oː˥", bases: [{ word: "ਕਿਹੜੀ", ref: "pa-0074" }, { word: "ਦੁਖੀ", base: "ਦੁਖਣਾ", reading: "dukhṇā" }], source: "https://en.wiktionary.org/wiki/ਤੋਂ" }
+  - id: "pa-10458"
+    target: "ਵਧਣਾ"
+    target_scripts: { shahmukhi: "ودھنا" }
+    reading: "vadhṇā"
+    ipa: "ʋə˥d̪ɳaː"
+    phonetic: "[ʋə˥d̪ɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10459"
+    target: "ਪੈਣਾ"
+    reading: "paiṇā"
+    ipa: "pɛːɳaː"
+    phonetic: "[pɛːɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਅੱਜ ਗੜੇ ਪਏ ਸਨ।", reading: "ajj gaṛe pae san.", ipa: "ədʒː ɡəɽeː pəeː sən", bases: [{ word: "ਗੜੇ", ref: "pa-10028" }, { word: "ਪਏ", base: "ਪੈਣਾ", reading: "paiṇā" }, { word: "ਸਨ", ref: "pa-1016" }], source: "https://en.wiktionary.org/wiki/ਗੜਾ" }
+      - { target: "ਕਿਤਾਬ ਭੁੰਜੇ ਪਈ ਹੈ।", reading: "kitāb bhuñje paī hai.", ipa: "kɪt̪aːb pʊ˥˩ɲdʒeː pəiː ɦɛː", bases: [{ word: "ਭੁੰਜੇ", base: "ਭੁੰਜੇ", reading: "bhuñje" }, { word: "ਪਈ", base: "ਪੈਣਾ", reading: "paiṇā" }, { word: "ਹੈ", ref: "pa-1016" }], source: "https://en.wiktionary.org/wiki/ਭੁੰਜੇ" }
+  - id: "pa-10460"
+    target: "ਛੂਹਣਾ"
+    reading: "chūhṇā"
+    ipa: "tʃʰuː˥ɳaː"
+    phonetic: "[tʃʰuː˥ɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10461"
+    target: "ਜਰਨਾ"
+    target_scripts: { shahmukhi: "جرنا" }
+    reading: "jarnā"
+    ipa: "dʒəɾnaː"
+    phonetic: "[dʒəɾnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਦਵੰਦਵਾਦ ਜਰੀਏ ਲੋਕਾਂ ਦੀ ਸੇਵਾ", reading: "davandvād jarīe lokāṁ dī sevā", ipa: "d̪əʋənd̪ʋaːd̪ dʒəɾiːeː loːkãː d̪iː seːʋaː", bases: [{ word: "ਦਵੰਦਵਾਦ", base: "ਦਵੰਦਵਾਦ", reading: "davandvād" }, { word: "ਜਰੀਏ", base: "ਜਰਨਾ", reading: "jarnā" }, { word: "ਲੋਕਾਂ", base: "ਲੋਕ", reading: "lok" }, { word: "ਦੀ", base: "ਦੀ", reading: "dī" }], source: "https://en.wiktionary.org/wiki/ਦਵੰਦਵਾਦ" }
+      - { target: "ਉਸ ਨੇ ਸਾਰੀ ਉਮਰ ਦੁੱਖ ਜਰ ਕੇ ਕੱਢੀ ਹੈ।", reading: "us ne sārī umar dukkh jar ke kaḍḍhī hai.", ipa: "ʊs neː saːɾiː ʊməɾ d̪ʊkʰː dʒəɾ keː kə˥ɖːiː ɦɛː", bases: [{ word: "ਉਸ", ref: "pa-0079" }, { word: "ਨੇ", base: "ਨੇ", reading: "ne" }, { word: "ਸਾਰੀ", ref: "pa-0097" }, { word: "ਜਰ", base: "ਜਰਨਾ", reading: "jarnā" }, { word: "ਕੱਢੀ", base: "ਕੱਢਣਾ", reading: "kaḍḍhaṇā" }, { word: "ਹੈ", ref: "pa-1016" }], source: "https://en.wiktionary.org/wiki/ਜਰਨਾ" }
+  - id: "pa-10462"
+    target: "ਪਰਤਣਾ"
+    target_scripts: { shahmukhi: "پرتنا" }
+    reading: "partaṇā"
+    ipa: "pəɾt̪əɳaː"
+    phonetic: "[pəɾt̪əɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਮੈਂ ਛੇਤੀ ਪਰਤਾਂਗੀ।", reading: "maiṁ chetī partāṁgī.", ipa: "mɛ̃ː tʃʰeːt̪iː pəɾt̪aːŋɡiː", bases: [{ word: "ਪਰਤਾਂਗੀ", base: "ਪਰਤਣਾ", reading: "partaṇā" }], source: "tatoeba:3793960" }
+  - id: "pa-10463"
+    target: "ਸਿੰਜਣਾ"
+    reading: "siñjṇā"
+    ipa: "sɪɲdʒɳaː"
+    phonetic: "[sɪɲdʒɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10464"
+    target: "ਰਹਾਉਣਾ"
+    reading: "rahāuṇā"
+    ipa: "ɾəaː˥˩ʊɳaː"
+    phonetic: "[ɾəäː˥˩ʊɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10465"
+    target: "ਕਰਾਉਣਾ"
+    target_scripts: { shahmukhi: "کراؤنا" }
+    reading: "karāuṇā"
+    ipa: "kəɾaːʊɳaː"
+    phonetic: "[kəɾäːʊɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10466"
+    target: "ਵੱਢਣਾ"
+    reading: "vaḍḍhaṇā"
+    ipa: "ʋə˥ɖːəɳaː"
+    phonetic: "[ʋə˥ɖːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10467"
+    target: "ਚੂਸਣਾ"
+    reading: "cūsṇā"
+    ipa: "tʃuːsɳaː"
+    phonetic: "[tʃuːsɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10468"
+    target: "ਥੁੱਕਣਾ"
+    reading: "thukkaṇā"
+    ipa: "t̪ʰʊkːəɳaː"
+    phonetic: "[t̪ʰʊkːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10469"
+    target: "ਮਰਨਾ"
+    reading: "marnā"
+    ipa: "məɾnaː"
+    phonetic: "[məɾnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਮਰ ਚੁੱਕਣਾ", reading: "mar cukkaṇā", ipa: "məɾ tʃʊkːəɳaː", bases: [{ word: "ਮਰ", base: "ਮਰਨਾ", reading: "marnā" }], source: "https://en.wiktionary.org/wiki/ਚੁੱਕਣਾ" }
+  - id: "pa-10470"
+    target: "ਮਾਰਨਾ"
+    reading: "mārnā"
+    ipa: "maːɾnaː"
+    phonetic: "[mäːɾnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਪੰਜਾ ਮਾਰਨਾ", reading: "pañjā mārnā", ipa: "pəɲdʒaː maːɾnaː", source: "https://en.wiktionary.org/wiki/ਪੰਜਾ" }
+      - { target: "ਇੱਕ ਚੱਕਰ ਮਾਰੋ।", reading: "ikk cakkar māro.", ipa: "ɪkː tʃəkːəɾ maːɾoː", bases: [{ word: "ਚੱਕਰ", base: "ਚੱਕਰ", reading: "cakkar" }, { word: "ਮਾਰੋ", base: "ਮਾਰਨਾ", reading: "mārnā" }], source: "https://en.wiktionary.org/wiki/ਮਾਰਨਾ" }
+  - id: "pa-10471"
+    target: "ਲੜਨਾ"
+    target_scripts: { shahmukhi: "لڑنا" }
+    reading: "laṛnā"
+    ipa: "ləɽnaː"
+    phonetic: "[ləɽnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10472"
+    target: "ਸੁੰਘਣਾ"
+    reading: "suṅghṇā"
+    ipa: "sʊ˥ŋɡɳaː"
+    phonetic: "[sʊ˥ŋɡɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10473"
+    target: "ਡਰਨਾ"
+    target_scripts: { shahmukhi: "ڈرنا" }
+    reading: "ḍarnā"
+    ipa: "ɖəɾnaː"
+    phonetic: "[ɖəɾnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਉਹ ਮੇਰੇ ਤੋਂ ਬਹੁਤ ਡਰਦਾ ਹੈ।", reading: "uh mere toṁ bahut ḍardā hai.", ipa: "oː˥ meːɾeː t̪õː bɔː˥t̪ ɖəɾd̪aː ɦɛː", bases: [{ word: "ਡਰਦਾ", base: "ਡਰਨਾ", reading: "ḍarnā" }, { word: "ਹੈ", ref: "pa-1016" }], source: "https://en.wiktionary.org/wiki/ਤੋਂ" }
+  - id: "pa-10474"
+    target: "ਫੂਕਣਾ"
+    target_scripts: { shahmukhi: "پھوکنا" }
+    reading: "phūkṇā"
+    ipa: "pʰuːkɳaː"
+    phonetic: "[pʰuːkɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10475"
+    target: "ਗਿਣਨਾ"
+    reading: "giṇnā"
+    ipa: "ɡɪɳnaː"
+    phonetic: "[ɡɪɳnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10476"
+    target: "ਤਾਰਨਾ"
+    target_scripts: { shahmukhi: "تارنا" }
+    reading: "tārnā"
+    ipa: "t̪aːɾnaː"
+    phonetic: "[t̪äːɾnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10477"
+    target: "ਵਗਣਾ"
+    reading: "vagṇā"
+    ipa: "ʋəɡɳaː"
+    phonetic: "[ʋəɡɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10478"
+    target: "ਜੰਮਣਾ"
+    reading: "jammṇā"
+    ipa: "dʒəmːɳaː"
+    phonetic: "[dʒəmːɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10479"
+    target: "ਸੁੱਜਣਾ"
+    reading: "sujjaṇā"
+    ipa: "sʊdʒːəɳaː"
+    phonetic: "[sʊdʒːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10480"
+    target: "ਲੇਟਣਾ"
+    reading: "leṭṇā"
+    ipa: "leːʈɳaː"
+    phonetic: "[leːʈɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10481"
+    target: "ਨਚੋੜਨਾ"
+    reading: "nacoṛnā"
+    ipa: "nətʃoːɽnaː"
+    phonetic: "[nətʃoːɽnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10482"
+    target: "ਖੋਭਣਾ"
+    reading: "khobhṇā"
+    ipa: "kʰoː˥bɳaː"
+    phonetic: "[kʰoː˥bɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10483"
+    target: "ਘਰੂੰਡਣਾ"
+    reading: "gharūṇḍṇā"
+    ipa: "kə˥˩ɾuːɳɖɳaː"
+    phonetic: "[kə˥˩ɾuːɳɖɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10484"
+    target: "ਜੜਨਾ"
+    reading: "jaṛnā"
+    ipa: "dʒəɽnaː"
+    phonetic: "[dʒəɽnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10485"
+    target: "ਸਾੜਨਾ"
+    reading: "sāṛnā"
+    ipa: "saːɽnaː"
+    phonetic: "[säːɽnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10486"
+    target: "ਮਲ਼ਨਾ"
+    target_scripts: { shahmukhi: "ملنا" }
+    reading: "maḷnā"
+    ipa: "məɭnaː"
+    phonetic: "[məɭnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10487"
+    target: "ਉਲਟੀ ਕਰਨਾ"
+    reading: "ulaṭī karnā"
+    ipa: "ʊləʈiː kəɾnaː"
+    phonetic: "[ʊləʈiː kəɾnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-10488"
+    target: "ਸਾਹ ਲੈਣਾ"
+    target_scripts: { shahmukhi: "ساہ لینا" }
+    reading: "sāh laiṇā"
+    ipa: "saː˥ lɛːɳaː"
+    phonetic: "[säː˥ lɛːɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+  - id: "pa-10489"
+    target: "ਕੁੱਟਣਾ"
+    reading: "kuṭṭaṇā"
+    ipa: "kʊʈːəɳaː"
+    phonetic: "[kʊʈːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10490"
+    target: "ਚੱਟਣਾ"
+    reading: "caṭṭaṇā"
+    ipa: "tʃəʈːəɳaː"
+    phonetic: "[tʃəʈːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10491"
+    target: "ਖੱਸਣਾ"
+    reading: "khassaṇā"
+    ipa: "kʰəsːəɳaː"
+    phonetic: "[kʰəsːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10492"
+    target: "ਵੜਨਾ"
+    target_scripts: { shahmukhi: "وڑنا" }
+    reading: "vaṛnā"
+    ipa: "ʋəɽnaː"
+    phonetic: "[ʋəɽnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10493"
+    target: "ਦਿੱਸਣਾ"
+    target_scripts: { shahmukhi: "دسنا" }
+    reading: "dissaṇā"
+    ipa: "d̪ɪsːəɳaː"
+    phonetic: "[d̪ɪsːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10494"
+    target: "ਲੱਗਣਾ"
+    target_scripts: { shahmukhi: "لگنا" }
+    reading: "laggaṇā"
+    ipa: "ləɡːəɳaː"
+    phonetic: "[ləɡːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਕਰੰਟ ਲੱਗ ਗਿਆ ਮੈਨੂੰ", reading: "karaṇṭ lagg giā mainūṁ", ipa: "kəɾəɳʈ ləɡː ɡɪaː mɛːnũː", bases: [{ word: "ਲੱਗ", base: "ਲੱਗਣਾ", reading: "laggaṇā" }, { word: "ਗਿਆ", ref: "pa-1017" }], source: "https://en.wiktionary.org/wiki/ਕਰੰਟ ਲੱਗਣਾ" }
+      - { target: "ਨਿੱਕਲਦਿਆਂ ਸੱਟ ਲੱਗੀ ।", reading: "nikkaldiāṁ saṭṭ laggī .", ipa: "nɪkːəld̪ɪãː səʈː ləɡːiː", bases: [{ word: "ਨਿੱਕਲਦਿਆਂ", ref: "pa-11546" }, { word: "ਲੱਗੀ", base: "ਲੱਗਣਾ", reading: "laggaṇā" }], source: "https://en.wiktionary.org/wiki/ਨਿੱਕਲਣਾ" }
+  - id: "pa-10495"
+    target: "ਖੁਲ੍ਹਣਾ"
+    reading: "khulhṇā"
+    ipa: "kʰʊ˥lɳaː"
+    phonetic: "[kʰʊ˥lɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10496"
+    target: "ਪੱਕਣਾ"
+    reading: "pakkaṇā"
+    ipa: "pəkːəɳaː"
+    phonetic: "[pəkːəɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10497"
+    target: "ਬਣਨਾ"
+    reading: "baṇnā"
+    ipa: "bəɳnaː"
+    phonetic: "[bəɳnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "ਇਹ ਤਲਵਾਰ ਲੋਹੇ ਤੋਂ ਬਣੀ ਹੋਈ ਹੈ।", reading: "ih talvār lohe toṁ baṇī hoī hai.", ipa: "eː˥ t̪əlʋaːɾ loːɦeː t̪õː bəɳiː ɦoːiː ɦɛː", bases: [{ word: "ਤਲਵਾਰ", base: "ਤਲਵਾਰ", reading: "talvār" }, { word: "ਲੋਹੇ", ref: "pa-11033" }, { word: "ਬਣੀ", base: "ਬਣਨਾ", reading: "baṇnā" }, { word: "ਹੋਈ", ref: "pa-1016" }, { word: "ਹੈ", ref: "pa-1016" }], source: "https://en.wiktionary.org/wiki/ਤੋਂ" }
+  - id: "pa-10498"
+    target: "ਲੋੜਨਾ"
+    reading: "loṛnā"
+    ipa: "loːɽnaː"
+    phonetic: "[loːɽnäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+  - id: "pa-10499"
+    target: "ਦਿਸਣਾ"
+    reading: "disṇā"
+    ipa: "d̪ɪsɳaː"
+    phonetic: "[d̪ɪsɳäː]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
