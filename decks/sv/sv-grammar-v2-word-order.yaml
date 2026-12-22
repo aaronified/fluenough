@@ -1,0 +1,84 @@
+# Swedish grammar topic v2-word-order. Sentences from tatoeba (swe-eng pairs, cc by 2.0 fr); rule text quoted from English Wikipedia.
+schema: 1
+id: "sv-grammar-v2-word-order"
+part: "core"
+kind: "grammar"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+source: "Sentences from tatoeba (swe-eng pairs, cc by 2.0 fr); rule text quoted from English Wikipedia."
+pattern:
+  slots: ["first part", "verb", "rest"]
+  entries:
+    - lemma: "Tatoeba 4445567"
+      key: "t4445567"
+      forms:
+        "first part": "Nu"
+        "verb": "kan"
+        "rest": "vi gå."
+    - lemma: "Tatoeba 7889867"
+      key: "t7889867"
+      forms:
+        "first part": "Idag"
+        "verb": "är"
+        "rest": "det onsdag."
+    - lemma: "Tatoeba 1465364"
+      key: "t1465364"
+      forms:
+        "first part": "Här"
+        "verb": "kommer"
+        "rest": "vår lärare."
+    - lemma: "Tatoeba 10164570"
+      key: "t10164570"
+      forms:
+        "first part": "Här"
+        "verb": "är"
+        "rest": "nyckeln till min lägenhet."
+    - lemma: "Tatoeba 918719"
+      key: "t918719"
+      forms:
+        "first part": "Nu"
+        "verb": "har"
+        "rest": "de tre barn."
+    - lemma: "Tatoeba 12025420"
+      key: "t12025420"
+      forms:
+        "first part": "Ibland"
+        "verb": "är"
+        "rest": "det lätt."
+    - lemma: "Tatoeba 12025416"
+      key: "t12025416"
+      forms:
+        "first part": "Igår"
+        "verb": "köpte"
+        "rest": "jag en bok."
+    - lemma: "Tatoeba 4452857"
+      key: "t4452857"
+      forms:
+        "first part": "Igår"
+        "verb": "var"
+        "rest": "det måndag."
+    - lemma: "Tatoeba 4451353"
+      key: "t4451353"
+      forms:
+        "first part": "Nu"
+        "verb": "har"
+        "rest": "jag sett allt."
+    - lemma: "Tatoeba 1414075"
+      key: "t1414075"
+      forms:
+        "first part": "Ofta"
+        "verb": "kommer"
+        "rest": "han inte till skolan."
+    - lemma: "Tatoeba 1490041"
+      key: "t1490041"
+      forms:
+        "first part": "Där"
+        "verb": "kan"
+        "rest": "man äta mycket bra."
+    - lemma: "Tatoeba 2261270"
+      key: "t2261270"
+      forms:
+        "first part": "Ibland"
+        "verb": "förstår"
+        "rest": "jag inte honom."

@@ -1,0 +1,72 @@
+# Norwegian (Bokmål) grammar table: Spelled differently, said alike. English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22.
+schema: 1
+id: "nb-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary Norwegian Bokmål entries (CC BY-SA 4.0), kaikki.org dump downloaded 2026-12-22."
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "jul and hjul"
+      key: "jul-hjul"
+      forms:
+        "first": "jul"
+        "second": "hjul"
+    - lemma: "hver and vær"
+      key: "hver-vaer"
+      forms:
+        "first": "hver"
+        "second": "vær"
+    - lemma: "man and mann"
+      key: "man-mann"
+      forms:
+        "first": "man"
+        "second": "mann"
+    - lemma: "hjemme and gjemme"
+      key: "hjemme-gjemme"
+      forms:
+        "first": "hjemme"
+        "second": "gjemme"
+    - lemma: "og and å"
+      key: "og-aa"
+      forms:
+        "first": "og"
+        "second": "å"
+    - lemma: "slott and slått"
+      key: "slott-slaatt"
+      forms:
+        "first": "slott"
+        "second": "slått"
+    - lemma: "seil and segl"
+      key: "seil-segl"
+      forms:
+        "first": "seil"
+        "second": "segl"
+    - lemma: "ful and fugl"
+      key: "ful-fugl"
+      forms:
+        "first": "ful"
+        "second": "fugl"
+    - lemma: "hun and hunn"
+      key: "hun-hunn"
+      forms:
+        "first": "hun"
+        "second": "hunn"
+    - lemma: "dø and død"
+      key: "doe-doed"
+      forms:
+        "first": "dø"
+        "second": "død"
+    - lemma: "flo and flod"
+      key: "flo-flod"
+      forms:
+        "first": "flo"
+        "second": "flod"
+    - lemma: "gjest and jest"
+      key: "gjest-jest"
+      forms:
+        "first": "gjest"
+        "second": "jest"

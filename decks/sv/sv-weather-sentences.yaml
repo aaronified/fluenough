@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-weather-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10013"
+    target: "Det kanske blir regn snart."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #892801 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/892801)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "kanske", ref: "sv-0277" }, { word: "blir", ref: "sv-0186" }, { word: "regn", ref: "sv-1026" }, { word: "snart", ref: "sv-0258" }]
+  - id: "sv-10014"
+    target: "Kan du frysa ner den?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4320815 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4320815)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "du", ref: "sv-0004" }, { word: "frysa", ref: "sv-1051" }, { word: "ner", ref: "sv-0292" }, { word: "den", ref: "sv-0043" }]
+  - id: "sv-10015"
+    target: "Det snöar nästan aldrig här."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4350258 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4350258)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "snöar", ref: "sv-1049" }, { word: "nästan", ref: "sv-0275" }, { word: "aldrig", ref: "sv-0261" }, { word: "här", ref: "sv-0252" }]
+  - id: "sv-10016"
+    target: "Jag tycker inte om snö."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9707253 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9707253)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "tycker", ref: "sv-0177" }, { word: "inte", ref: "sv-0269" }, { word: "om", ref: "sv-0425" }, { word: "snö", ref: "sv-1027" }]
+  - id: "sv-10017"
+    target: "Det regnar inte, det snöar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9765675 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9765675)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "regnar", ref: "sv-1048" }, { word: "inte", ref: "sv-0269" }, { word: "snöar", ref: "sv-1049" }]
+  - id: "sv-10018"
+    target: "Det är ganska fuktigt idag."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10673334 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10673334)" }
+    bases: [{ word: "Det", ref: "sv-0044" }, { word: "är", ref: "sv-0158" }, { word: "ganska", ref: "sv-0273" }, { word: "fuktigt", ref: "sv-1060" }, { word: "idag", ref: "sv-0416" }]
+  - id: "sv-10019"
+    target: "Hon är rädd för åska."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11163181 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11163181)" }
+    bases: [{ word: "Hon", ref: "sv-0042" }, { word: "är", ref: "sv-0158" }, { word: "rädd", ref: "sv-0382" }, { word: "för", ref: "sv-0435" }, { word: "åska", ref: "sv-1032" }]
+  - id: "sv-10020"
+    target: "Vatten kokar vid hundra grader."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #12399111 by Adelpa, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/12399111)" }
+    bases: [{ word: "Vatten", ref: "sv-0010" }, { word: "kokar", ref: "sv-0244" }, { word: "vid", ref: "sv-0419" }, { word: "hundra", ref: "sv-0137" }, { word: "grader", ref: "sv-1042" }]
+  - id: "sv-10021"
+    target: "Isen är väldigt tjock."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1988964 by Ribon, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1988964)" }
+    bases: [{ word: "Isen", ref: "sv-1036" }, { word: "är", ref: "sv-0158" }, { word: "väldigt", ref: "sv-0272" }, { word: "tjock", ref: "sv-0383" }]
+  - id: "sv-10022"
+    target: "Solen skiner för alla."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3684651 by loghaD, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3684651)" }
+    bases: [{ word: "Solen", ref: "sv-1028" }, { word: "skiner", ref: "sv-1053" }, { word: "för", ref: "sv-0435" }, { word: "alla", ref: "sv-0311" }]

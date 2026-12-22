@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-nature-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8240"
+    target: "Barnet plukket opp en liten stein."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #378912 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/378912)" }
+    bases: [{ word: "Barnet", ref: "nb-0073" }, { word: "plukket", ref: "nb-0561" }, { word: "en", base: "en" }]
+  - id: "nb-8241"
+    target: "Denne boken er om stjernene."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1979500 by Combine988, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1979500)" }
+    bases: [{ word: "boken", ref: "nb-0849" }, { word: "er", ref: "nb-0177" }, { word: "stjernene", ref: "nb-2862" }]
+  - id: "nb-8242"
+    target: "Himmelen var full av stjerner."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2816172 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2816172)" }
+    bases: [{ word: "Himmelen", ref: "nb-2051" }, { word: "var", ref: "nb-0177" }, { word: "stjerner", ref: "nb-2862" }]
+  - id: "nb-8243"
+    target: "Jeg gikk opp bakken."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2918200 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2918200)" }
+    bases: [{ word: "gikk", ref: "nb-0180" }, { word: "bakken", ref: "nb-2832" }]
+  - id: "nb-8244"
+    target: "Tom tok et bilde av blomstene."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2919716 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2919716)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "tok", ref: "nb-0193" }, { word: "et", base: "en" }, { word: "blomstene", ref: "nb-2827" }]
+  - id: "nb-8245"
+    target: "Har du gått deg vill?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2998894 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2998894)" }
+    bases: [{ word: "Har", ref: "nb-0178" }, { word: "gått", ref: "nb-0180" }]
+  - id: "nb-8246"
+    target: "Bladene endrer farge om høsten."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6366337 by RudeGuyGames, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6366337)" }
+    bases: [{ word: "Bladene", ref: "nb-2822" }, { word: "endrer", ref: "nb-2622" }, { word: "høsten", ref: "nb-2058" }]
+  - id: "nb-8247"
+    target: "Spis gress som en ku!"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10982072 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10982072)" }
+    bases: [{ word: "Spis", ref: "nb-0206" }, { word: "en", base: "en" }]

@@ -1,0 +1,69 @@
+schema: 1
+id: "sv-verbs-3-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10119"
+    target: "Jag har tappat min plånbok."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #372635 by ilayde, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/372635)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "har", ref: "sv-0159" }, { word: "tappat", ref: "sv-1552" }, { word: "min", ref: "sv-0057" }, { word: "plånbok", ref: "sv-0665" }]
+  - id: "sv-10120"
+    target: "Jag letar efter min nyckel."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #891565 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/891565)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "letar", ref: "sv-1550" }, { word: "efter", ref: "sv-0436" }, { word: "min", ref: "sv-0057" }, { word: "nyckel", ref: "sv-0663" }]
+  - id: "sv-10121"
+    target: "Jag växte upp på landet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #923172 by Tximist, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/923172)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "växte", ref: "sv-1580" }, { word: "upp", ref: "sv-0291" }, { word: "på", ref: "sv-0418" }, { word: "landet", ref: "sv-0148" }]
+  - id: "sv-10122"
+    target: "Tåget stannar på varje station."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1959099 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1959099)" }
+    bases: [{ word: "Tåget", ref: "sv-0574" }, { word: "stannar", ref: "sv-1525" }, { word: "på", ref: "sv-0418" }, { word: "varje", ref: "sv-0300" }, { word: "station", ref: "sv-0584" }]
+  - id: "sv-10123"
+    target: "Ibland känner jag mig ledsen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1959422 by Coedwig, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1959422)" }
+    bases: [{ word: "Ibland", ref: "sv-0263" }, { word: "känner", ref: "sv-1517" }, { word: "jag", ref: "sv-0003" }, { word: "mig", ref: "sv-0050" }, { word: "ledsen", ref: "sv-0337" }]
+  - id: "sv-10124"
+    target: "Hämta mig en torr handduk."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #1960260 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1960260)" }
+    bases: [{ word: "Hämta", ref: "sv-1549" }, { word: "mig", ref: "sv-0050" }, { word: "en", base: "en" }, { word: "torr", ref: "sv-1061" }, { word: "handduk", ref: "sv-0690" }]
+  - id: "sv-10125"
+    target: "Ursäkta mig, talar du engelska?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2014518 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2014518)" }
+    bases: [{ word: "Ursäkta", ref: "sv-1560" }, { word: "mig", ref: "sv-0050" }, { word: "talar", ref: "sv-0175" }, { word: "du", ref: "sv-0004" }, { word: "engelska", ref: "sv-0151" }]
+  - id: "sv-10126"
+    target: "Jag måste ändra på mig."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2021571 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2021571)" }
+    bases: [{ word: "Jag", ref: "sv-0003" }, { word: "måste", ref: "sv-0170" }, { word: "ändra", ref: "sv-1540" }, { word: "på", ref: "sv-0418" }, { word: "mig", ref: "sv-0050" }]
+  - id: "sv-10127"
+    target: "Du kan inte hoppa av."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2049067 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2049067)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "kan", ref: "sv-0169" }, { word: "inte", ref: "sv-0269" }, { word: "hoppa", ref: "sv-1571" }, { word: "av", ref: "sv-0422" }]
+  - id: "sv-10128"
+    target: "Du kan inte neka det."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2079139 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2079139)" }
+    bases: [{ word: "Du", ref: "sv-0004" }, { word: "kan", ref: "sv-0169" }, { word: "inte", ref: "sv-0269" }, { word: "neka", ref: "sv-1535" }, { word: "det", ref: "sv-0044" }]

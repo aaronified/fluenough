@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-workplace-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8256"
+    target: "Kan du signere her?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #370393 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/370393)" }
+    bases: [{ word: "Kan", ref: "nb-0189" }]
+  - id: "nb-8257"
+    target: "De har pause for øyeblikket."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #815760 by heranje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/815760)" }
+    bases: [{ word: "har", ref: "nb-0178" }, { word: "øyeblikket", ref: "nb-0459" }]
+  - id: "nb-8258"
+    target: "Jeg er ansvarlig for det."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2916849 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2916849)" }
+    bases: [{ word: "er", ref: "nb-0177" }]
+  - id: "nb-8259"
+    target: "Var du fornøyd med resultatene?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2935569 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2935569)" }
+    bases: [{ word: "Var", ref: "nb-0177" }, { word: "resultatene", ref: "nb-2998" }]
+  - id: "nb-8260"
+    target: "Han hadde en bitter erfaring."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2947960 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2947960)" }
+    bases: [{ word: "hadde", ref: "nb-0178" }, { word: "en", base: "en" }]
+  - id: "nb-8261"
+    target: "Jeg er mot dette prosjektet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2950199 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2950199)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "prosjektet", ref: "nb-2983" }]
+  - id: "nb-8262"
+    target: "Det var en god erfaring."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3499664 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3499664)" }
+    bases: [{ word: "var", ref: "nb-0177" }, { word: "en", base: "en" }]
+  - id: "nb-8263"
+    target: "Jeg er et ansvarlig menneske."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4992011 by Improbably, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4992011)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "et", base: "en" }]

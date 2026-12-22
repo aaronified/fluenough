@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-housing-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8397"
+    target: "Noen slo av alarmen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2935652 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2935652)" }
+    bases: [{ word: "slo", ref: "nb-0530" }, { word: "alarmen", ref: "nb-4224" }]
+  - id: "nb-8398"
+    target: "Ringen er trang."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2943594 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2943594)" }
+    bases: [{ word: "Ringen", ref: "nb-0953" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8399"
+    target: "Hun vridde om dørhåndtaket sakte."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2948985 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2948985)" }
+    bases: [{ word: "vridde", ref: "nb-2649" }, { word: "dørhåndtaket", ref: "nb-4234" }]
+  - id: "nb-8400"
+    target: "Det er en rød rose i vasen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3480824 by Meggie, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3480824)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "en", base: "en" }, { word: "i", base: "i" }, { word: "vasen", ref: "nb-4221" }]
+  - id: "nb-8401"
+    target: "Det var falsk alarm."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #3491533 by neron, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/3491533)" }
+    bases: [{ word: "var", ref: "nb-0177" }]
+  - id: "nb-8402"
+    target: "Det er mange hester i mitt nabolag."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4394571 by beeccy, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4394571)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "hester", ref: "nb-0964" }, { word: "i", base: "i" }, { word: "mitt", ref: "nb-0053" }]
+  - id: "nb-8403"
+    target: "Tom venter på verandaen."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #6364670 by RudeGuyGames, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/6364670)" }
+    bases: [{ word: "Tom", base: "Tom" }, { word: "venter", ref: "nb-0203" }, { word: "verandaen", ref: "nb-4210" }]
+  - id: "nb-8404"
+    target: "Jeg kjenner til dette nabolaget."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #14048059 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/14048059)" }
+    bases: [{ word: "kjenner", ref: "nb-0185" }, { word: "nabolaget", ref: "nb-4222" }]

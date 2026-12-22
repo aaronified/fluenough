@@ -1,0 +1,396 @@
+schema: 1
+id: "nb-weather"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Norwegian Bokmål entries (CC BY-SA), kaikki.org dump downloaded 2026-12-22"
+theme: "weather"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-2026"
+    target: "vær"
+    ipa: "ʋæːr"
+    pos: "noun"
+    gender: "n"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2027"
+    target: "sol"
+    ipa: "ˈsuːl"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2028"
+    target: "regn"
+    ipa: "ɾæɪ̯n"
+    pos: "noun"
+    gender: "n"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2029"
+    target: "snø"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2030"
+    target: "vind"
+    ipa: "ʋin"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2031"
+    target: "sky"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2032"
+    target: "tåke"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2033"
+    target: "storm"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2034"
+    target: "torden"
+    ipa: "tur.den"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2035"
+    target: "lyn"
+    pos: "noun"
+    gender: "n"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2036"
+    target: "frost"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2037"
+    target: "temperatur"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2038"
+    target: "grad"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2039"
+    target: "varme"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2040"
+    target: "kulde"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2041"
+    target: "hagl"
+    ipa: "hɑɡl"
+    pos: "noun"
+    gender: "n"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2042"
+    target: "regnbue"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2043"
+    target: "flom"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2044"
+    target: "klima"
+    pos: "noun"
+    gender: "n"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2045"
+    target: "sludd"
+    pos: "noun"
+    gender: "n"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2046"
+    target: "bris"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2047"
+    target: "orkan"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2048"
+    target: "snøstorm"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2049"
+    target: "skydekke"
+    pos: "noun"
+    gender: "n"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2050"
+    target: "luft"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2051"
+    target: "himmel"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2052"
+    target: "skur"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2053"
+    target: "regnskur"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2054"
+    target: "snøfnugg"
+    pos: "noun"
+    gender: "n"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2055"
+    target: "dugg"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2056"
+    target: "vinter"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2057"
+    target: "sommer"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2058"
+    target: "høst"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2059"
+    target: "værmelding"
+    pos: "noun"
+    gender: "f"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2060"
+    target: "lufttrykk"
+    pos: "noun"
+    gender: "n"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2061"
+    target: "termometer"
+    pos: "noun"
+    gender: "n"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2062"
+    target: "blåse"
+    ipa: "bloːse"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2063"
+    target: "skinne"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2064"
+    target: "fryse"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2065"
+    target: "smelte"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2066"
+    target: "het"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2067"
+    target: "mild"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2068"
+    target: "fuktig"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2069"
+    target: "klar"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2070"
+    target: "overskyet"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2071"
+    target: "vindfull"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2072"
+    target: "solrik"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2073"
+    target: "regnfull"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "nb-2074"
+    target: "glatt"
+    pos: "adj"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

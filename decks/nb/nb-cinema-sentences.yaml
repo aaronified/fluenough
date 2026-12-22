@@ -1,0 +1,57 @@
+schema: 1
+id: "nb-cinema-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word lemmas from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "nb-8349"
+    target: "Drømmen min har blitt virkelighet."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #815855 by heranje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/815855)" }
+    bases: [{ word: "Drømmen", ref: "nb-3838" }, { word: "har", ref: "nb-0178" }, { word: "blitt", ref: "nb-0236" }]
+  - id: "nb-8350"
+    target: "Det ble en stor suksess."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2573802 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2573802)" }
+    bases: [{ word: "ble", ref: "nb-0236" }, { word: "en", base: "en" }]
+  - id: "nb-8351"
+    target: "Det hadde dyp effekt på meg."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2941253 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2941253)" }
+    bases: [{ word: "hadde", ref: "nb-0178" }]
+  - id: "nb-8352"
+    target: "Å spille fiolin krever mye øving."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2941390 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2941390)" }
+    bases: [{ word: "Å", base: "å" }, { word: "krever", ref: "nb-2197" }, { word: "øving", ref: "nb-3870" }]
+  - id: "nb-8353"
+    target: "Han er håpløst romantisk."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2997643 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2997643)" }
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "håpløst", ref: "nb-2947" }]
+  - id: "nb-8354"
+    target: "Denne fortellingen er sann."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9211127 by janni, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9211127)" }
+    bases: [{ word: "fortellingen", ref: "nb-3835" }, { word: "er", ref: "nb-0177" }]
+  - id: "nb-8355"
+    target: "Mary ser ut som en kjendis."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10943001 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10943001)" }
+    bases: [{ word: "Mary", base: "Mary" }, { word: "ser", ref: "nb-0182" }, { word: "en", base: "en" }]
+  - id: "nb-8356"
+    target: "Det var en stor suksess."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10943554 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10943554)" }
+    bases: [{ word: "var", ref: "nb-0177" }, { word: "en", base: "en" }]

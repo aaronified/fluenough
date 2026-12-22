@@ -1,0 +1,57 @@
+schema: 1
+id: "sv-agriculture-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "sv", iso639_3: "swe", name: "Swedish", script: "latin", tts: "sv-SE", icon: "Sv" }
+license: "CC-BY-SA-4.0"
+source: "Swedish sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22, with each sentence's author named on its card; word glosses from English Wiktionary (CC BY-SA)"
+tags: ["unreviewed"]
+cards:
+  - id: "sv-10287"
+    target: "Har du grävt upp potatisar?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2594393 by Alex1975, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2594393)" }
+    bases: [{ word: "Har", ref: "sv-0159" }, { word: "du", ref: "sv-0004" }, { word: "grävt", ref: "sv-2506" }, { word: "upp", ref: "sv-0291" }, { word: "potatisar", ref: "sv-0485" }]
+  - id: "sv-10288"
+    target: "Kan du mjölka en ko?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #9165862 by morbrorper, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/9165862)" }
+    bases: [{ word: "Kan", ref: "sv-0169" }, { word: "du", ref: "sv-0004" }, { word: "mjölka", ref: "sv-2529" }, { word: "en", base: "en" }, { word: "ko", ref: "sv-0740" }]
+  - id: "sv-10289"
+    target: "Detta fält har aldrig plöjts."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11946753 by herrsilen, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11946753)" }
+    bases: [{ word: "Detta", ref: "sv-0064" }, { word: "fält", ref: "sv-1725" }, { word: "har", ref: "sv-0159" }, { word: "aldrig", ref: "sv-0261" }, { word: "plöjts", ref: "sv-2497" }]
+  - id: "sv-10290"
+    target: "Vi odlar vete här."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #4360015 by richke, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4360015)" }
+    bases: [{ word: "Vi", ref: "sv-0045" }, { word: "odlar", ref: "sv-2503" }, { word: "vete", ref: "sv-2515" }, { word: "här", ref: "sv-0252" }]
+  - id: "sv-10291"
+    target: "Hö är för hästar."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11281908 by Pineapple, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11281908)" }
+    bases: [{ word: "Hö", ref: "sv-2525" }, { word: "är", ref: "sv-0158" }, { word: "för", ref: "sv-0435" }, { word: "hästar", ref: "sv-0739" }]
+  - id: "sv-10292"
+    target: "Är detta en hingst eller ett sto?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #2535393 by Balamax, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2535393)" }
+    bases: [{ word: "Är", ref: "sv-0158" }, { word: "detta", ref: "sv-0064" }, { word: "en", base: "en" }, { word: "hingst", ref: "sv-2534" }, { word: "eller", ref: "sv-0006" }, { word: "ett", base: "en" }, { word: "sto", ref: "sv-2533" }]
+  - id: "sv-10293"
+    target: "Säljer de krattor?"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #10783986 by megamanenm, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10783986)" }
+    bases: [{ word: "Säljer", ref: "sv-0224" }, { word: "de", ref: "sv-0047" }, { word: "krattor", ref: "sv-2509" }]
+  - id: "sv-10294"
+    target: "Den fula ankungen blev en vacker svan."
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note", source: "Tatoeba sentence #11061976 by SilasNordgren, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/11061976)" }
+    bases: [{ word: "Den", ref: "sv-0043" }, { word: "fula", ref: "sv-1476" }, { word: "ankungen", ref: "sv-2542" }, { word: "blev", ref: "sv-0186" }, { word: "en", base: "en" }, { word: "vacker", ref: "sv-0370" }, { word: "svan", ref: "sv-0777" }]
