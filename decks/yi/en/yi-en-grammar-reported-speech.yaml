@@ -5,14 +5,14 @@ core: "yi-grammar-reported-speech"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Reporting what is said"
 license: "CC-BY-SA-4.0"
-description: "zogn, fregn and their clauses. Real example sentences from Wiktionary, cut into their parts. Not yet checked by a Yiddish speaker: please report any mistake."
+description: "zogn (to say) and its clauses. Real example sentences from Wiktionary, cut into their parts. Not yet checked by a Yiddish speaker: please report any mistake."
 tags: ["grammar", "unreviewed"]
 pattern:
   name: "Reporting what is said"
   slot_name: "part"
   slots:
     "before": "before"
-    "say": "say or ask"
+    "say": "say"
     "after": "after"
   entries:
     "reported-speech-1": "\"He says that he is in love with me.\" (usage example in the Wiktionary entry for פֿאַרליבט)"
