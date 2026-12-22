@@ -69,4 +69,12 @@ Owner decision, relayed by the orchestrator (2026-12-22): asked "Do you want to 
 
 #2307 (merged): culture 10 of 72, proverbs 10, multi-word expressions 193, situations 14 sheets (one per icon), poets in `decks/creators/pa.yaml`. Modern translators' English was removed from culture (not public domain); Macauliffe 1909 on Wikisource could not be matched under the rate limit, and the archive.org scan servers are blocked here.
 
-B1Progress for `pa`: 784/2875 words (27.3%) before, 1,898/2,913 (65.2%) after #2306, grammar 48/54. A second word pass is running.
+B1Progress for `pa`: 784/2875 words (27.3%) before, 1,898/2,913 (65.2%) after #2306, grammar 48/54.
+
+#2311 (merged): second word pass, 761 words kept after review. B1Progress is now 2,659/2,913 words (91.3%), grammar 48/54, 115 of 121 units written.
+
+Gaps:
+- 254 planned words: the themes' everyday words have no usable Punjabi entry in the kaikki dump or the English-dump translation tables, or review dropped them (wrong or unconfirmed gender, very rare, unsuitable). Weakest: sports, cinema, arts, emergencies, careers.
+- Grammar units comparison, conditional, while, causative, concessive and passive: too few Tatoeba or Wiktionary example sentences.
+- Culture 10 of 72: needs public-domain English translations.
+- No speaker has reviewed the new content. Many new word cards have no example sentence.
