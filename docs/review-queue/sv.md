@@ -5,7 +5,7 @@ Facets a deck builder doubts, for a Swedish reviewer. See [README](README.md). R
 | card id | unit | question for the reviewer | raised by | date |
 |---|---|---|---|---|
 | course-wide | grammar units | grammar: table forms are Wiktionary's; dialectal and dated variants (gifvit, gaf, tager and the like) were left out; confirm the forms shown | Sonnet builder (sv grammar) | 2026-12-22 |
-| course-wide | grammar sentences (sv-6000 to sv-6138) | naturalness: Tatoeba sentences matched to course cards by word form; confirm each is natural Swedish, its English fits, and each base word is the right one | Sonnet builder (sv grammar) | 2026-12-22 |
+| course-wide | grammar sentences (sv-6000 to sv-6137) | naturalness: Tatoeba sentences matched to course cards by word form; confirm each is natural Swedish, its English fits, and each base word is the right one | Sonnet builder (sv grammar) | 2026-12-22 |
 | sv-grammar-sound-differences | sound differences | pronunciation: the pairs and their IPA are Wiktionary's; confirm the sj-sound and vowel pairs are good contrasts | Sonnet builder (sv grammar) | 2026-12-22 |
 | sv-grammar-pitch-accent | pitch accent | pronunciation: accent 1 and 2 are as Wiktionary's IPA marks them; confirm each pair; the app cannot sound the difference reliably | Sonnet builder (sv grammar) | 2026-12-22 |
 | sv-grammar-separable-particle-verbs | particle verbs | grammar: sixteen verbs with a following particle chosen from Wiktionary's entries; confirm each is a particle verb and not a verb with a preposition | Sonnet builder (sv grammar) | 2026-12-22 |
