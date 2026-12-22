@@ -1,0 +1,317 @@
+schema: 1
+id: "nb-situation-phrases"
+part: "core"
+kind: "vocab"
+language: { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", script: "latin", tts: "nb-NO", icon: "Nb" }
+license: "CC-BY-SA-4.0"
+source: "Norwegian Bokmål sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org); each card's note gives its sentence and author."
+tags: ["beginner", "situations", "unreviewed"]
+cards:
+  - id: "nb-14600"
+    target: "Jeg trenger en taxi!"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "trenger", ref: "nb-0200" }, { word: "en", ref: "nb-0125" }, { word: "taxi", ref: "nb-0747" }]
+  - id: "nb-14601"
+    target: "Har taxien kommet enda?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Har", ref: "nb-0178" }, { word: "taxien", ref: "nb-0747" }, { word: "kommet", ref: "nb-0181" }, { word: "enda", ref: "nb-0306" }]
+  - id: "nb-14602"
+    target: "Tar dere kredittkort?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tar", ref: "nb-0193" }, { word: "dere", ref: "nb-0044" }, { word: "kredittkort", base: "kredittkort" }]
+  - id: "nb-14603"
+    target: "Jeg skal betale."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "skal", ref: "nb-0190" }, { word: "betale", ref: "nb-0213" }]
+  - id: "nb-14605"
+    target: "Er det noen suvenirbutikker her?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Er", ref: "nb-0177" }, { word: "det", ref: "nb-0042" }, { word: "noen", ref: "nb-0061" }, { word: "suvenirbutikker", base: "suvenirbutikk" }, { word: "her", ref: "nb-0244" }]
+  - id: "nb-14607"
+    target: "Kaffe eller te?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kaffe", ref: "nb-0679" }, { word: "eller", ref: "nb-0006" }, { word: "te", ref: "nb-0680" }]
+  - id: "nb-14608"
+    target: "Jeg tar regningen."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "tar", ref: "nb-0193" }, { word: "regningen", ref: "nb-0598" }]
+  - id: "nb-14609"
+    target: "Jeg liker ikke kaffe."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "liker", ref: "nb-0198" }, { word: "ikke", ref: "nb-0253" }, { word: "kaffe", ref: "nb-0679" }]
+  - id: "nb-14610"
+    target: "Har du hodepine?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Har", ref: "nb-0178" }, { word: "du", ref: "nb-0004" }, { word: "hodepine", base: "hodepine" }]
+  - id: "nb-14611"
+    target: "Gjør dette vondt?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Gjør", ref: "nb-0179" }, { word: "dette", ref: "nb-0066" }, { word: "vondt", base: "vond" }]
+  - id: "nb-14612"
+    target: "Jeg har hodepine."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "har", ref: "nb-0178" }, { word: "hodepine", base: "hodepine" }]
+  - id: "nb-14613"
+    target: "Du har feber."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Du", ref: "nb-0004" }, { word: "har", ref: "nb-0178" }, { word: "feber", base: "feber" }]
+  - id: "nb-14615"
+    target: "Jeg har ingen allergier."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "har", ref: "nb-0178" }, { word: "ingen", ref: "nb-0062" }, { word: "allergier", base: "allergi" }]
+  - id: "nb-14616"
+    target: "Her er kartet."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Her", ref: "nb-0244" }, { word: "er", ref: "nb-0177" }, { word: "kartet", ref: "nb-0721" }]
+  - id: "nb-14618"
+    target: "Når ankommer neste tog?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Når", ref: "nb-0035" }, { word: "ankommer", base: "ankomme" }, { word: "neste", base: "neste" }, { word: "tog", ref: "nb-0740" }]
+  - id: "nb-14619"
+    target: "Hvor går dette toget?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hvor", ref: "nb-0033" }, { word: "går", ref: "nb-0180" }, { word: "dette", ref: "nb-0066" }, { word: "toget", ref: "nb-0740" }]
+  - id: "nb-14620"
+    target: "Jeg har ikke billett."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "har", ref: "nb-0178" }, { word: "ikke", ref: "nb-0253" }, { word: "billett", ref: "nb-0753" }]
+  - id: "nb-14621"
+    target: "Hvor kan jeg kjøpe en billett?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hvor", ref: "nb-0033" }, { word: "kan", ref: "nb-0189" }, { word: "jeg", ref: "nb-0003" }, { word: "kjøpe", ref: "nb-0211" }, { word: "en", ref: "nb-0125" }, { word: "billett", ref: "nb-0753" }]
+  - id: "nb-14622"
+    target: "Hvordan kommer jeg meg til busstasjonen?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hvordan", ref: "nb-0036" }, { word: "kommer", ref: "nb-0181" }, { word: "jeg", ref: "nb-0003" }, { word: "meg", ref: "nb-0047" }, { word: "til", ref: "nb-0304" }, { word: "busstasjonen", base: "busstasjon" }]
+  - id: "nb-14624"
+    target: "Kofferten min er ødelagt."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kofferten", ref: "nb-0757" }, { word: "min", ref: "nb-0053" }, { word: "er", ref: "nb-0177" }, { word: "ødelagt", base: "ødelegge" }]
+  - id: "nb-14625"
+    target: "Jeg er på ferie."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "er", ref: "nb-0177" }, { word: "på", ref: "nb-0464" }, { word: "ferie", base: "ferie" }]
+  - id: "nb-14628"
+    target: "Jeg trenger et frimerke."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "trenger", ref: "nb-0200" }, { word: "et", ref: "nb-0125" }, { word: "frimerke", base: "frimerke" }]
+  - id: "nb-14629"
+    target: "Ikke send det brevet."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ikke", ref: "nb-0253" }, { word: "send", ref: "nb-0240" }, { word: "det", ref: "nb-0042" }, { word: "brevet", ref: "nb-0863" }]
+  - id: "nb-14630"
+    target: "Jeg trenger penger."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "trenger", ref: "nb-0200" }, { word: "penger", base: "penger" }]
+  - id: "nb-14631"
+    target: "Kan du veksle en dollar?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kan", ref: "nb-0189" }, { word: "du", ref: "nb-0004" }, { word: "veksle", base: "veksle" }, { word: "en", ref: "nb-0125" }, { word: "dollar", base: "dollar" }]
+  - id: "nb-14632"
+    target: "Jeg har ikke penger på meg nå."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "har", ref: "nb-0178" }, { word: "ikke", ref: "nb-0253" }, { word: "penger", base: "penger" }, { word: "på", ref: "nb-0464" }, { word: "meg", ref: "nb-0047" }, { word: "nå", ref: "nb-0246" }]
+  - id: "nb-14633"
+    target: "God dag!"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "God", ref: "nb-0352" }, { word: "dag", ref: "nb-0442" }]
+  - id: "nb-14634"
+    target: "God kveld."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "God", ref: "nb-0352" }, { word: "kveld", ref: "nb-0448" }]
+  - id: "nb-14635"
+    target: "Hvordan går det?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hvordan", ref: "nb-0036" }, { word: "går", ref: "nb-0180" }, { word: "det", ref: "nb-0042" }]
+  - id: "nb-14636"
+    target: "Ha en god dag!"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Ha", ref: "nb-0178" }, { word: "en", ref: "nb-0125" }, { word: "god", ref: "nb-0352" }, { word: "dag", ref: "nb-0442" }]
+  - id: "nb-14637"
+    target: "Politi!"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Politi", ref: "nb-0584" }]
+  - id: "nb-14638"
+    target: "Tilkall politiet!"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Tilkall", base: "tilkalle" }, { word: "politiet", ref: "nb-0584" }]
+  - id: "nb-14639"
+    target: "Trenger du ambulanse?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Trenger", ref: "nb-0200" }, { word: "du", ref: "nb-0004" }, { word: "ambulanse", base: "ambulanse" }]
+  - id: "nb-14640"
+    target: "Har du mistet noe?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Har", ref: "nb-0178" }, { word: "du", ref: "nb-0004" }, { word: "mistet", base: "miste" }, { word: "noe", ref: "nb-0083" }]
+  - id: "nb-14641"
+    target: "Vi bør ringe politiet."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Vi", ref: "nb-0043" }, { word: "bør", base: "burde" }, { word: "ringe", ref: "nb-0230" }, { word: "politiet", ref: "nb-0584" }]
+  - id: "nb-14642"
+    target: "Kan du hjelpe oss?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Kan", ref: "nb-0189" }, { word: "du", ref: "nb-0004" }, { word: "hjelpe", ref: "nb-0202" }, { word: "oss", ref: "nb-0051" }]
+  - id: "nb-14644"
+    target: "Hva betyr det?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Hva", ref: "nb-0031" }, { word: "betyr", ref: "nb-0234" }, { word: "det", ref: "nb-0042" }]
+  - id: "nb-14645"
+    target: "Er det noen spørsmål?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Er", ref: "nb-0177" }, { word: "det", ref: "nb-0042" }, { word: "noen", ref: "nb-0061" }, { word: "spørsmål", base: "spørsmål" }]
+  - id: "nb-14646"
+    target: "Gjør leksene dine."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Gjør", ref: "nb-0179" }, { word: "leksene", base: "lekse" }, { word: "dine", ref: "nb-0054" }]
+  - id: "nb-14647"
+    target: "Jeg er arbeidsløs."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "er", ref: "nb-0177" }, { word: "arbeidsløs", base: "arbeidsløs" }]
+  - id: "nb-14648"
+    target: "Bra jobbet!"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Bra", ref: "nb-0008" }, { word: "jobbet", ref: "nb-0214" }]
+  - id: "nb-14649"
+    target: "Har du et ledig rom?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Har", ref: "nb-0178" }, { word: "du", ref: "nb-0004" }, { word: "et", ref: "nb-0125" }, { word: "ledig", ref: "nb-0397" }, { word: "rom", ref: "nb-0896" }]
+  - id: "nb-14650"
+    target: "Jeg trenger et dobbeltrom."
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Jeg", ref: "nb-0003" }, { word: "trenger", ref: "nb-0200" }, { word: "et", ref: "nb-0125" }, { word: "dobbeltrom", base: "dobbeltrom" }]
+  - id: "nb-14651"
+    target: "Når bør vi sjekke ut?"
+    pos: "phrase"
+    tags: ["situations"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Når", ref: "nb-0035" }, { word: "bør", base: "burde" }, { word: "vi", ref: "nb-0043" }, { word: "sjekke", ref: "nb-2782" }, { word: "ut", ref: "nb-0279" }]
