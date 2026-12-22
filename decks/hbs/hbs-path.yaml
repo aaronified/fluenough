@@ -33,7 +33,9 @@ alphabet: []
 units:
   - decks: ["hbs-phrasebook", "hbs-first-words", "*"]
     words: 10
-  - planned: { id: "hbs-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["hbs-grammar-sound-differences"]
+    grammar: ["sound-differences"]
+    words: 0
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing sound differences" } }
     reading_passages:
@@ -62,12 +64,16 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Serbo-Croatian on the theme numbers 1 to 20" } }
-  - planned: { id: "hbs-script-letters", grammar: ["cyrillic-letters"] }
+  - decks: ["hbs-grammar-cyrillic-letters"]
+    grammar: ["cyrillic-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing cyrillic letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Serbo-Croatian showing cyrillic letters" } }
-  - planned: { id: "hbs-script-both-scripts", grammar: ["latin-and-cyrillic"] }
+  - decks: ["hbs-grammar-latin-and-cyrillic"]
+    grammar: ["latin-and-cyrillic"]
+    words: 0
     listening_passages:
       - { id: "script-both-scripts-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing latin and cyrillic" } }
     reading_passages:
@@ -102,7 +108,9 @@ units:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Serbo-Croatian on the theme describing things and feelings" } }
-  - planned: { id: "hbs-grammar-gender", grammar: ["grammatical-gender"] }
+  - decks: ["hbs-grammar-gender"]
+    grammar: ["grammatical-gender"]
+    words: 0
     listening_passages:
       - { id: "grammar-gender-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing grammatical gender" } }
     reading_passages:
@@ -131,7 +139,9 @@ units:
       - { id: "work-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Serbo-Croatian on the theme work" } }
-  - planned: { id: "hbs-grammar-present", grammar: ["present-tense"] }
+  - decks: ["hbs-grammar-present-tense", "hbs-grammar-present-tense-sentences"]
+    grammar: ["present-tense"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing present tense" } }
     reading_passages:
@@ -160,7 +170,9 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Serbo-Croatian on the theme market" } }
-  - planned: { id: "hbs-grammar-cases-1", grammar: ["nominative", "accusative", "prepositional-locative"] }
+  - decks: ["hbs-grammar-cases-1"]
+    grammar: ["nominative", "accusative", "prepositional-locative"]
+    words: 0
     listening_passages:
       - { id: "grammar-cases-1-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing nominative, accusative, prepositional locative" } }
     reading_passages:
@@ -189,7 +201,9 @@ units:
       - { id: "places-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Serbo-Croatian on the theme places" } }
-  - planned: { id: "hbs-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["hbs-grammar-be-verb"]
+    grammar: ["be-verb"]
+    words: 0
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing be verb" } }
     reading_passages:
@@ -237,7 +251,9 @@ units:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Serbo-Croatian on the theme calendar" } }
-  - planned: { id: "hbs-grammar-cases-2", grammar: ["genitive", "dative", "instrumental"] }
+  - decks: ["hbs-grammar-cases-2"]
+    grammar: ["genitive", "dative", "instrumental"]
+    words: 0
     listening_passages:
       - { id: "grammar-cases-2-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing genitive, dative, instrumental" } }
     reading_passages:
@@ -254,7 +270,9 @@ units:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Serbo-Croatian on the theme shopping" } }
-  - planned: { id: "hbs-grammar-past", grammar: ["past-tense"] }
+  - decks: ["hbs-grammar-past-tense", "hbs-grammar-past-tense-sentences"]
+    grammar: ["past-tense"]
+    words: 0
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing past tense" } }
     reading_passages:
@@ -277,7 +295,9 @@ units:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Serbo-Croatian on the theme cooking" } }
-  - planned: { id: "hbs-grammar-aspect", grammar: ["aspect-pairs"] }
+  - decks: ["hbs-grammar-aspect-pairs"]
+    grammar: ["aspect-pairs"]
+    words: 0
     listening_passages:
       - { id: "grammar-aspect-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing aspect pairs" } }
     reading_passages:
@@ -294,7 +314,9 @@ units:
       - { id: "school-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Serbo-Croatian on the theme school" } }
-  - planned: { id: "hbs-grammar-future", grammar: ["future"] }
+  - decks: ["hbs-grammar-future", "hbs-grammar-future-sentences"]
+    grammar: ["future"]
+    words: 0
     listening_passages:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing future" } }
     reading_passages:
@@ -317,7 +339,9 @@ units:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Serbo-Croatian on the theme appearance" } }
-  - planned: { id: "hbs-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["hbs-grammar-imperative", "hbs-grammar-imperative-sentences"]
+    grammar: ["imperative"]
+    words: 0
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing imperative" } }
     reading_passages:
@@ -334,7 +358,9 @@ units:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Serbo-Croatian on the theme phone" } }
-  - planned: { id: "hbs-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["hbs-grammar-comparison", "hbs-grammar-comparison-sentences"]
+    grammar: ["comparison"]
+    words: 0
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing comparison" } }
     reading_passages:
@@ -357,7 +383,9 @@ units:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Serbo-Croatian on the theme describing a room" } }
-  - planned: { id: "hbs-grammar-vocative", grammar: ["vocative"] }
+  - decks: ["hbs-grammar-vocative"]
+    grammar: ["vocative"]
+    words: 0
     listening_passages:
       - { id: "grammar-vocative-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing vocative" } }
     reading_passages:
@@ -393,7 +421,9 @@ units:
       - { id: "news-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Serbo-Croatian on the theme news" } }
-  - planned: { id: "hbs-grammar-verbs-of-motion", grammar: ["verbs-of-motion"] }
+  - decks: ["hbs-grammar-motion"]
+    grammar: ["verbs-of-motion"]
+    words: 0
     listening_passages:
       - { id: "grammar-verbs-of-motion-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing verbs of motion" } }
     reading_passages:
@@ -416,7 +446,9 @@ units:
       - { id: "services-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Serbo-Croatian on the theme services" } }
-  - planned: { id: "hbs-grammar-numerals", grammar: ["numerals-with-cases"] }
+  - decks: ["hbs-grammar-numerals-sentences"]
+    grammar: ["numerals-with-cases"]
+    words: 0
     listening_passages:
       - { id: "grammar-numerals-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing numerals with cases" } }
     reading_passages:
@@ -439,7 +471,9 @@ units:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Serbo-Croatian on the theme careers" } }
-  - planned: { id: "hbs-grammar-participles", grammar: ["participles"] }
+  - decks: ["hbs-grammar-participles"]
+    grammar: ["participles"]
+    words: 0
     listening_passages:
       - { id: "grammar-participles-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing participles" } }
     reading_passages:
@@ -456,7 +490,9 @@ units:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Serbo-Croatian on the theme agriculture" } }
-  - planned: { id: "hbs-grammar-conditional", grammar: ["conditional"] }
+  - decks: ["hbs-grammar-conditional", "hbs-grammar-conditional-sentences"]
+    grammar: ["conditional"]
+    words: 0
     listening_passages:
       - { id: "grammar-conditional-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing conditional" } }
     reading_passages:
@@ -479,7 +515,9 @@ units:
       - { id: "history-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Serbo-Croatian on the theme history" } }
-  - planned: { id: "hbs-grammar-relative-clauses", grammar: ["relative-clauses"] }
+  - decks: ["hbs-grammar-relative-clauses-sentences"]
+    grammar: ["relative-clauses"]
+    words: 0
     listening_passages:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing relative clauses" } }
     reading_passages:
@@ -502,7 +540,9 @@ units:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Serbo-Croatian on the theme relationships" } }
-  - planned: { id: "hbs-grammar-reported-speech", grammar: ["reported-speech"] }
+  - decks: ["hbs-grammar-reported-speech-sentences"]
+    grammar: ["reported-speech"]
+    words: 0
     listening_passages:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing reported speech" } }
     reading_passages:
@@ -525,7 +565,9 @@ units:
       - { id: "law-heard", text: { "en": "A short spoken passage in Serbo-Croatian on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Serbo-Croatian on the theme law" } }
-  - planned: { id: "hbs-grammar-pitch-accent", grammar: ["pitch-accent"] }
+  - decks: ["hbs-grammar-pitch-accent"]
+    grammar: ["pitch-accent"]
+    words: 0
     listening_passages:
       - { id: "grammar-pitch-accent-heard", text: { "en": "A short spoken passage in Serbo-Croatian showing pitch accent" } }
     reading_passages:
