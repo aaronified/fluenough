@@ -60,3 +60,9 @@ Owner order 2026-12-04: continue Punjabi A1 to full completion. Each PR had CI g
 | #1984 | decks-live | 21 gap-fill words (pa-9000..9020) from en.wiktionary, with table rows; units groceries, market, directions, adverbs, quantities and work reach their planned sizes |
 
 Left out for want of a source (no en.wiktionary page or dump entry): ਚੌਕ, ਮੋੜ, ਡੇਢ, ਨੌਕਰੀ, ਮਜ਼ਦੂਰ, ਡਰਾਈਵਰ, ਕਿਲੋ, ਦਰਜਨ, ਸੈਂਕੜਾ, ਰਾਸ਼ਨ, ਕਰਿਆਨਾ, ਕਾਰ, ਸੋਫ਼ਾ, ਫ਼ਰਿੱਜ, ਸਾੜ੍ਹੀ, ਹੋਟਲ, ਸੁੰਦਰ; ਸੱਜੇ and ਖੱਬੇ are forms of existing cards, ਚੌਲ is ਚਾਵਲ, ਪਿਆਜ਼ is ਗੰਢਾ. The engine PR #1847 merged after the others had been built on its branch; main-side registry #1852 merged first.
+
+## 5. Completion pass, 2026-12-22
+
+Owner decision, relayed by the orchestrator (2026-12-22): asked "Do you want to allow sessions to use the official Wikimedia dumps when the API rate-limits them?", the owner answered "Yes". After a 429, the same content may be taken from dumps.wikimedia.org; the rate-limited API is left alone, no mirrors or other hosts, sources and licences as before.
+
+#2306 (merged): units 48 to 120 from Wiktionary and Tatoeba, 1,115 word cards. Review dropped 509 cards (wrong sense, gender, form or theme). Units short of plan stay at their planned sizes; comparison, conditional, while, causative, concessive and passive stay planned (no usable sentences).
