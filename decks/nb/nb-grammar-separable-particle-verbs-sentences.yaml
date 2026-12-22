@@ -29,13 +29,6 @@ cards:
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #815838 by heranje, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/815838)" }
     bases: [{ word: "fant", ref: "nb-0195" }, { word: "radioen", ref: "nb-0891" }]
-  - id: "nb-12045"
-    target: "Bestem hvilken tid du ønsker å stå opp om morgenen."
-    pos: "phrase"
-    tags: ["grammar", "unreviewed"]
-    notes:
-      - { id: "n1", kind: "note", source: "Tatoeba sentence #1870018 by al_ex_an_der, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/1870018)" }
-    bases: [{ word: "Bestem", ref: "nb-0557" }, { word: "ønsker", ref: "nb-0555" }, { word: "å", base: "å" }, { word: "morgenen", ref: "nb-0445" }]
   - id: "nb-12046"
     target: "Gamle folk står opp veldig tidlig."
     pos: "phrase"
@@ -77,7 +70,7 @@ cards:
     tags: ["grammar", "unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #10944059 by Mayk, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/10944059)" }
-    bases: [{ word: "trenger", ref: "nb-0200" }, { word: "i", base: "i" }]
+    bases: [{ word: "trenger", ref: "nb-0200" }, { word: "i", base: "i" }, { word: "morgen", base: "i morgen" }]
   - id: "nb-12052"
     target: "Ta med barna inn."
     pos: "phrase"

@@ -14,21 +14,21 @@ cards:
     tags: ["grammar", "unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #342379 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/342379)" }
-    bases: [{ word: "ringer", ref: "nb-0230" }, { word: "en", base: "en" }]
+    bases: [{ word: "ringer", ref: "nb-0230" }, { word: "en", base: "en" }, { word: "gang", base: "gang" }]
   - id: "nb-12182"
     target: "De møtes en gang i uka."
     pos: "phrase"
     tags: ["grammar", "unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #342544 by gurobu, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/342544)" }
-    bases: [{ word: "en", base: "en" }, { word: "i", base: "i" }, { word: "uka", ref: "nb-0443" }]
+    bases: [{ word: "en", base: "en" }, { word: "gang", base: "gang" }, { word: "i", base: "i" }, { word: "uka", ref: "nb-0443" }]
   - id: "nb-12183"
     target: "Jeg svømmer en gang i uken."
     pos: "phrase"
     tags: ["grammar", "unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #561232 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/561232)" }
-    bases: [{ word: "svømmer", ref: "nb-0519" }, { word: "en", base: "en" }, { word: "i", base: "i" }, { word: "uken", ref: "nb-0443" }]
+    bases: [{ word: "svømmer", ref: "nb-0519" }, { word: "en", base: "en" }, { word: "gang", base: "gang" }, { word: "i", base: "i" }, { word: "uken", ref: "nb-0443" }]
   - id: "nb-12184"
     target: "Hun bor alene i en leilighet."
     pos: "phrase"
@@ -70,7 +70,7 @@ cards:
     tags: ["grammar", "unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #2895355 by eirik174, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/2895355)" }
-    bases: [{ word: "Stilen", ref: "nb-2396" }, { word: "har", ref: "nb-0178" }, { word: "et", base: "en" }]
+    bases: [{ word: "Stilen", ref: "nb-2396" }, { word: "har", ref: "nb-0178" }, { word: "et", base: "en" }, { word: "feil", base: "feil" }]
   - id: "nb-12190"
     target: "Jeg har hatt et godt liv."
     pos: "phrase"
@@ -91,7 +91,7 @@ cards:
     tags: ["grammar", "unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5220869 by RudeGuyGames, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5220869)" }
-    bases: [{ word: "er", ref: "nb-0177" }, { word: "ei", base: "en" }]
+    bases: [{ word: "er", ref: "nb-0177" }, { word: "ei", base: "en" }, { word: "pipe", base: "pipe" }]
   - id: "nb-12193"
     target: "Hunden var i ei eske under bordet."
     pos: "phrase"

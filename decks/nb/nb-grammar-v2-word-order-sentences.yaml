@@ -14,7 +14,7 @@ cards:
     tags: ["grammar", "unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #377802 by contour, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/377802)" }
-    bases: [{ word: "I", base: "i" }, { word: "går", ref: "nb-0180" }, { word: "var", ref: "nb-0177" }]
+    bases: [{ word: "I", base: "i" }, { word: "går", base: "i går" }, { word: "var", ref: "nb-0177" }]
   - id: "nb-12084"
     target: "Hver dag føler jeg meg bedre og bedre."
     pos: "phrase"
@@ -77,7 +77,7 @@ cards:
     tags: ["grammar", "unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #4991931 by Improbably, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/4991931)" }
-    bases: [{ word: "reiste", ref: "nb-0216" }, { word: "forlot", ref: "nb-2610" }, { word: "hallen", ref: "nb-4124" }]
+    bases: [{ word: "reiste", base: "reise" }, { word: "forlot", ref: "nb-2610" }, { word: "hallen", ref: "nb-4124" }]
   - id: "nb-12093"
     target: "Neste uke vil jeg besøke vennen min."
     pos: "phrase"
@@ -91,7 +91,7 @@ cards:
     tags: ["grammar", "unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "Tatoeba sentence #5339529 by pergpau, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5339529)" }
-    bases: [{ word: "skal", ref: "nb-0190" }]
+    bases: [{ word: "gang", base: "gang" }, { word: "skal", ref: "nb-0190" }]
   - id: "nb-12095"
     target: "Derfor trenger vi endringer."
     pos: "phrase"
