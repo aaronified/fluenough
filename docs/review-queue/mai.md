@@ -50,6 +50,8 @@ Questions about a unit or the whole course:
 | course-wide | mai-sound-differences | unit: Only six new words fit the pairs (डोर ताग गौर बड़ बाढ़ि धार); the other four planned words are cards of other units | MAI-wave1b | 2026-12-04 |
 | course-wide | all units | unit: No set cards (pronouns, question words, numbers, days, conjunctions, postpositions) are written yet | MAI-wave1b | 2026-12-04 |
 | course-wide | mai-pronouns, mai-grammar-needs | note: The form of तोँ with verbs (छह or छेँ) is not confirmed, so examples with तोँ avoid a verb for it | MAI-wave1b | 2026-12-04 |
+| course-wide | word decks mai-0774 to mai-0848 | meaning: These words and English meanings come from Wiktionary (many from translation tables of English entries), with no example sentences; confirm each is the everyday Maithili word | MAI-words2 | 2026-12-22 |
+| course-wide | mai-situations | missing phrase: The sheets reuse phrasebook cards; no open source has Maithili phrases for taxi, shop, doctor, bank or emergency beyond them | MAI-words2 | 2026-12-22 |
 
 ## Full text of shortened or merged concerns
 
@@ -76,11 +78,13 @@ Facets of single cards:
 | mai-0074 | mai-family | word | छथि is used for my sister, who may be younger than the speaker; confirm अछि or छथि | MAI-wave1 | 2026-12-04 |
 | mai-0086 | mai-family | word | छथि is used for my wife; confirm अछि or छथि | MAI-wave1 | 2026-12-04 |
 | mai-0045 | mai-pronouns | word | अहाँकेँ is written joined here but अहाँ केँ apart in the grammar decks; confirm one spelling | MAI-wave1 | 2026-12-04 |
-| course-wide | word decks mai-0774 to mai-0848 | meaning: These words and English meanings come from Wiktionary (many from translation tables of English entries), with no example sentences; confirm each is the everyday Maithili word | MAI-words2 | 2026-12-22 |
-| mai-0776 | mai-weather | part of speech: the source lists it as a verb with the meaning "drizzle, light rain"; taught as a noun, confirm | MAI-words2 | 2026-12-22 |
-| mai-0777 | mai-weather | meaning: घूर (mai-0777), अलाव: bonfire; confirm, and whether घूड़ि and घुड़ारी are forms of घूर | MAI-words2 | 2026-12-22 |
-| mai-0819 | mai-relationships | meaning: how तोह differs from तोँ (mai-0048) in respect and use | MAI-words2 | 2026-12-22 |
-| mai-0820 | mai-relationships | meaning: confirm the respect level of हिनि and हुनि | MAI-words2 | 2026-12-22 |
-| mai-0832 | mai-history | meaning: is this word in real use? | MAI-words2 | 2026-12-22 |
-| mai-0834 | mai-arts | meaning: is this borrowed word in real use? | MAI-words2 | 2026-12-22 |
-| course-wide | mai-situations | missing phrase: The sheets reuse phrasebook cards; no open source has Maithili phrases for taxi, shop, doctor, bank or emergency beyond them | MAI-words2 | 2026-12-22 |
+| mai-1200 | mai-culture-1 | word | Culture card words are Maithili Wikipedia titles; confirm they are natural Maithili, not Hindi or Nepali spellings | MAI-culture | 2026-12-22 |
+| mai-1211 | mai-culture-1 | meaning | बरसाति is linked to the English article Vata Purnima, whose first sentence does not mention Mithila; confirm the link | MAI-culture | 2026-12-22 |
+| mai-1257 | mai-culture-4 | word | The title is the sub-metropolitan city's name (जनकपुर उपमहानगरपालिका); confirm whether to teach जनकपुर alone | MAI-culture | 2026-12-22 |
+| mai-1268 | mai-culture-4 | meaning | The title means an ancient seat of learning, but the English sentence describes Sanskrit and Vedic learning in Mithila | MAI-culture | 2026-12-22 |
+| mai-0776 | mai-weather | word | The source lists it as a verb meaning drizzle or light rain; taught as a noun | MAI-words2 | 2026-12-22 |
+| mai-0777 | mai-weather | meaning | घूर and अलाव for bonfire, and whether घूड़ि and घुड़ारी are forms of घूर, are unconfirmed | MAI-words2 | 2026-12-22 |
+| mai-0819 | mai-relationships | meaning | How तोह differs from तोँ in respect and use is unconfirmed | MAI-words2 | 2026-12-22 |
+| mai-0820 | mai-relationships | meaning | The respect level of हिनि and हुनि is unconfirmed | MAI-words2 | 2026-12-22 |
+| mai-0832 | mai-history | meaning | Whether this word is in real use is unconfirmed | MAI-words2 | 2026-12-22 |
+| mai-0834 | mai-arts | meaning | Whether this borrowed word is in real use is unconfirmed | MAI-words2 | 2026-12-22 |

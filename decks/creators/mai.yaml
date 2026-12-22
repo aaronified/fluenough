@@ -1,12 +1,20 @@
 # The people behind the Maithili culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
 # Dates are the years of birth and death. Each bio is taken from the English Wikipedia article named above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
-# No Devanagari name is given: no Wikipedia page read gives one. No pictures: none has a licence checked yet.
+# The first two entries have no Devanagari name. From Jyotirishwar Thakur on, the Devanagari name is the title of the person's Maithili Wikipedia article and the bio is the first sentence of the English article (official dumps of 2026-12-01, dumps.wikimedia.org). No pictures: none has a licence checked yet.
 schema: 1
 kind: "creators"
 id: "creators-mai"
 language: "mai"
 license: "CC-BY-SA-4.0"
 eras:
+  - id: "medieval"
+    name: { en: "Medieval" }
+    from: 1200
+    to: 1500
+  - id: "xix"
+    name: { en: "Nineteenth century" }
+    from: 1800
+    to: 1900
   - id: "xx"
     name: { en: "Twentieth century" }
     from: 1900
@@ -30,3 +38,83 @@ creators:
     era: "xx"
     bio:
       en: "Rajkamal Choudhary was an Indian poet, short story writer, novelist, critic and thinker who wrote in Maithili and Hindi. In Maithili he wrote nearly 100 poems, three novels, 37 stories, three one-act plays and four critical essays. He died in 1967, and most of his work remained unpublished until after his death."
+  # Wikipedia: Jyotirishwar_Thakur, revision 1355165824
+  - id: "mai-jyotirishwar-thakur"
+    name:
+      en: { text: "Jyotirishwar Thakur" }
+      mai: { text: "ज्योतिरीश्वर ठाकुर", reading: "jyotirīśvar ṭhākur", ipa: "d͡ʑjoːt̪ɪɾiːsʋəɾ ʈʰaːkʊɾ" }
+    born: 1260
+    died: 1340
+    era: "medieval"
+    bio:
+      en: "Jyotirishwar Thakur was a Maithili poet, playwright, musician and an early Maithili and Sanskrit writer, known for the Varṇa Ratnākara, his encyclopedic work in Maithili."
+  # Wikipedia: Vidyapati, revision 1388682263
+  - id: "mai-vidyapati"
+    name:
+      en: { text: "Vidyapati" }
+      mai: { text: "विद्यापति", reading: "vidyāpati", ipa: "ʋɪd̪jaːpᵊt̪ɪ" }
+    born: { year: 1352, circa: true }
+    died: 1448
+    era: "medieval"
+    bio:
+      en: "Vidyapati, also known by the sobriquet Maithil Kavi Kokil, was a Maithili and Sanskrit polymath-poet-saint, playwright, composer, biographer, philosopher, law-theorist, writer, courtier and royal priest."
+  # Wikipedia: Chanda_Jha, revision 1381133328
+  - id: "mai-chanda-jha"
+    name:
+      en: { text: "Chanda Jha" }
+      mai: { text: "चन्दा झा", reading: "candā jhā", ipa: "t͡ɕənd̪aː d͡ʑʱaː" }
+    born: 1831
+    died: 1907
+    era: "xix"
+    bio:
+      en: "Chanda Jha also known as Kavi Chandra was the first poet to write Ramayana in Maithili language."
+  # Wikipedia: Nagarjun, revision 1381133356
+  - id: "mai-nagarjun"
+    name:
+      en: { text: "Nagarjun" }
+      mai: { text: "वैद्यनाथ मिश्र 'यात्री'", reading: "vaidyanāth miśra 'yātrī'", ipa: "ʋəɪ̯d̪jənaːt̪ʰ mɪsɾᵊ jaːt̪ɾiː" }
+    born: 1911
+    died: 1998
+    era: "xx"
+    bio:
+      en: "Vaidyanath Mishra, better known by his pen name Nagarjun, was a Hindi and Maithili poet who has also penned a number of novels, short stories, literary biographies and travelogues, and was known as Janakavi- the People's Poet."
+  # Wikipedia: Sita_Devi_(painter), revision 1388070372
+  - id: "mai-sita-devi"
+    name:
+      en: { text: "Sita Devi" }
+      mai: { text: "सीता देवी", reading: "sītā devī", ipa: "siːt̪aː d̪eːʋiː" }
+    born: 1914
+    died: 2005
+    era: "xx"
+    bio:
+      en: "Sita Devi was an Indian artist, specializing in painting in the Madhubani tradition."
+  # Wikipedia: Mahasundari_Devi, revision 1370416917
+  - id: "mai-mahasundari-devi"
+    name:
+      en: { text: "Mahasundari Devi" }
+      mai: { text: "महासुन्दरी देवी", reading: "mahāsundarī devī", ipa: "məɦaːsʊnd̪əɾiː d̪eːʋiː" }
+    born: 1922
+    died: 2013
+    era: "xx"
+    bio:
+      en: "Mahasundari Devi was an Indian artist and Madhubani painter."
+  # Wikipedia: Ganga_Devi_(painter), revision 1336876161
+  - id: "mai-ganga-devi"
+    name:
+      en: { text: "Ganga Devi" }
+      mai: { text: "गङ्गा देवी", reading: "gaṅgā devī", ipa: "ɡəŋɡaː d̪eːʋiː" }
+    born: 1928
+    died: 1991
+    era: "xx"
+    bio:
+      en: "Ganga Devi was an Indian painter, considered by many as one of the leading exponents of Madhubani painting tradition."
+  # Wikipedia: Sharda_Sinha, revision 1388067412
+  - id: "mai-sharda-sinha"
+    name:
+      en: { text: "Sharda Sinha" }
+      mai: { text: "शारदा सिन्हा", reading: "śāradā sinhā", ipa: "saːɾᵊd̪aː sɪnɦaː" }
+    born: 1952
+    died: 2024
+    era: "xx"
+    bio:
+      en: "Sharda Sinha was an Indian folk and classical singer."
