@@ -868,6 +868,218 @@ Facets a deck builder doubts, for an Odia reviewer. See [README](README.md). Row
 | or-5911 | future | word | ସକାଳୁ for early in the morning is ସକାଳ with a final ୁ; composed sentence, native speaker to confirm | OR-wave5 | 2026-12-04 |
 | or-5912 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
 | or-5913 | future | word | Composed sentence from the architect's knowledge, not from a corpus; native speaker to confirm it is natural | OR-wave5 | 2026-12-04 |
+| or-6014 | calendar | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6015 | calendar | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6016 | calendar | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6017 | calendar | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6018 | calendar | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6037 | weather | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6038 | weather | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6039 | weather | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6040 | weather | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6059 | festivals | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6060 | festivals | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6061 | festivals | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6071 | shopping | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6073 | shopping | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6074 | shopping | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6075 | shopping | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6095 | illness | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6096 | illness | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6097 | illness | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6098 | illness | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6099 | illness | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6131 | cooking | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6132 | cooking | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6133 | cooking | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6134 | cooking | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6135 | cooking | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6136 | cooking | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6137 | cooking | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6138 | cooking | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6139 | cooking | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6140 | cooking | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6144 | eating-out | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6145 | eating-out | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6146 | eating-out | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6147 | eating-out | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6148 | eating-out | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6169 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6170 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6171 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6172 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6173 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6174 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6175 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6176 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6177 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6178 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6179 | school | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6192 | hobbies | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6193 | hobbies | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6194 | hobbies | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6306 | phone | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6307 | phone | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6314 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6315 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6316 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6317 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6318 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6319 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6321 | journey | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6373 | nature | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6374 | nature | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6375 | nature | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6376 | nature | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6377 | nature | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6378 | nature | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6379 | nature | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6380 | nature | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6395 | adjectives-2 | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6396 | adjectives-2 | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6397 | adjectives-2 | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6398 | adjectives-2 | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6411 | workplace | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6421 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6422 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6423 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6424 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6425 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6426 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6427 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6428 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6429 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6430 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6431 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6432 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6433 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6434 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6435 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6436 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6437 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6438 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6439 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6440 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6441 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6442 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6443 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6444 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6445 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6446 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6447 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6448 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6449 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6450 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6451 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6452 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6453 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6454 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6455 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6456 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6457 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6458 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6459 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6460 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6461 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6462 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6463 | geography | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6478 | health | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6479 | health | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6480 | health | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6481 | health | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6500 | feelings | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6501 | feelings | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6502 | feelings | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6503 | feelings | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6509 | news | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6514 | opinions | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6515 | opinions | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6516 | opinions | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6526 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6527 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6528 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6529 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6530 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6531 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6532 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6533 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6534 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6535 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6536 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6537 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6538 | government | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6541 | technology | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6542 | technology | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6543 | technology | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6548 | environment | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6549 | environment | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6550 | environment | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6551 | environment | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6559 | agriculture | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6560 | agriculture | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6561 | arts | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6562 | arts | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6563 | arts | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6564 | arts | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6565 | arts | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6567 | arts | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6568 | arts | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6572 | history | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6574 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6575 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6576 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6578 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6579 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6580 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6581 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6582 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6583 | careers | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6596 | relationships | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6597 | relationships | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6598 | relationships | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6602 | housing | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6603 | housing | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6611 | law | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6612 | law | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6613 | law | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6614 | law | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6615 | law | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6616 | law | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6617 | law | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6631 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6632 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6633 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6634 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6635 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6636 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6637 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6638 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6639 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6640 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6641 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6642 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6643 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6644 | abstract-words | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6650 | money | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6651 | money | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-6652 | money | word | From a Wiktionary translation table, not an Odia headword; native speaker to confirm | OR-words | 2026-12-22 |
+| or-9013 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9014 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9015 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9016 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9017 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9018 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9019 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9020 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9021 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9022 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9023 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9024 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9025 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9026 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9027 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9028 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
+| or-9029 | grammar-imperatives | meaning | Meaning taken from a single-word Tatoeba sentence | OR-words | 2026-12-22 |
 
 Course-wide and unit-level doubts, in the older table.
 

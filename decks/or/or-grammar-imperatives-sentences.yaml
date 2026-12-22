@@ -1,0 +1,73 @@
+schema: 1
+id: "or-grammar-imperatives-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+source: "Odia sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22; Odia sentence ids #8163534, #8163552, #8163553, #8163518, #8163469, #14102517."
+tags: ["beginner", "grammar", "unreviewed"]
+
+cards:
+  - id: "or-10500"
+    target: "ଏଠିକୁ ଆସ।"
+    reading: "eṭhiku āsa."
+    ipa: "eʈʰiku asɔ"
+    phonetic: "[eʈʰiku asɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ଏଠିକୁ", ref: "or-1105" }
+      - { word: "ଆସ", ref: "or-0010" }
+  - id: "or-10501"
+    target: "ମୋ ପଛରେ ଆସନ୍ତୁ।"
+    reading: "mo pachare āsantu."
+    ipa: "mo pɔt͡ʃʰɔɾe asɔn̪t̪u"
+    phonetic: "[mo pɔt͡ʃʰɔɾe asɔn̪t̪u]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ମୋ", ref: "or-0459" }
+      - { word: "ପଛରେ", ref: "or-1508" }
+      - { word: "ଆସନ୍ତୁ", ref: "or-1003" }
+  - id: "or-10502"
+    target: "ଉତ୍ତର ଦିଅନ୍ତୁ।"
+    reading: "uttara diantu."
+    ipa: "ut̪t̪ɔɾɔ d̪iɔn̪t̪u"
+    phonetic: "[ut̪t̪ɔɾɔ d̪iɔn̪t̪u]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ଉତ୍ତର", ref: "or-4503" }
+      - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+  - id: "or-10503"
+    target: "ଦୟାକରି ପାସ୍ପୋର୍ଟ ଦେଖାନ୍ତୁ।"
+    reading: "dayākari pāsporṭa dekhāntu."
+    ipa: "d̪ɔjakɔɾi paspoɾʈɔ d̪ekʰan̪t̪u"
+    phonetic: "[d̪ɔjakɔɾi paspoɾʈɔ d̪ekʰan̪t̪u]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ଦୟାକରି", ref: "or-0017" }
+      - { word: "ପାସ୍ପୋର୍ଟ", base: "ପାସ୍ପୋର୍ଟ", reading: "pāsporṭa" }
+      - { word: "ଦେଖାନ୍ତୁ", ref: "or-1613" }
+  - id: "or-10504"
+    target: "ମାଛ ଦିଅନ୍ତୁ।"
+    reading: "mācha diantu."
+    ipa: "mat͡ʃʰɔ d̪iɔn̪t̪u"
+    phonetic: "[mat͡ʃʰɔ d̪iɔn̪t̪u]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ମାଛ", ref: "or-4214" }
+      - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+  - id: "or-10505"
+    target: "ଦୟାକରି ଆଉଥରେ କୁହନ୍ତୁ।"
+    reading: "dayākari āuthare kuhantu."
+    ipa: "d̪ɔjakɔɾi aut̪ʰɔɾe kuɦɔn̪t̪u"
+    phonetic: "[d̪ɔjakɔɾi aut̪ʰɔɾe kuɦɔn̪t̪u]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ଦୟାକରି", ref: "or-0017" }
+      - { word: "ଆଉଥରେ", base: "ଆଉଥରେ", reading: "āuthare" }
+      - { word: "କୁହନ୍ତୁ", ref: "or-1006" }

@@ -1,0 +1,51 @@
+schema: 1
+id: "or-help"
+part: "core"
+kind: "vocab"
+language: { code: "or", iso639_3: "ory", name: "Odia", script: "odia", tts: "or-IN", icon: "ଓ" }
+license: "CC-BY-SA-4.0"
+theme: "help"
+source: "Odia sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org), downloaded 2026-12-22; Odia sentence ids #8159764, #8163548, #8160224, #8163494."
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "or-10511"
+    target: "ସାହାଯ୍ୟ କର!"
+    reading: "sāhājya kara!"
+    ipa: "saɦad͡ʒjɔ kɔɾɔ"
+    phonetic: "[saɦad͡ʒjɔ kɔɾɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ସାହାଯ୍ୟ", ref: "or-6604" }
+      - { word: "କର", ref: "or-1007" }
+  - id: "or-10512"
+    target: "ଦୟାକରି ଧ୍ୟାନ ଦିଅନ୍ତୁ!"
+    reading: "dayākari dhyāna diantu!"
+    ipa: "d̪ɔjakɔɾi d̪ʱjan̪ɔ d̪iɔn̪t̪u"
+    phonetic: "[d̪ɔjakɔɾi d̪ʱjan̪ɔ d̪iɔn̪t̪u]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ଦୟାକରି", ref: "or-0017" }
+      - { word: "ଧ୍ୟାନ", base: "ଧ୍ୟାନ", reading: "dhyāna" }
+      - { word: "ଦିଅନ୍ତୁ", ref: "or-1009" }
+  - id: "or-10513"
+    target: "ସାବଧାନ।"
+    reading: "sābadhāna."
+    ipa: "sabɔd̪ʱan̪ɔ"
+    phonetic: "[sabɔd̪ʱan̪ɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ସାବଧାନ", base: "ସାବଧାନ", reading: "sābadhāna" }
+  - id: "or-10514"
+    target: "ନିଆଁ! ଦୌଡ଼!"
+    reading: "niām̐! dauṛa!"
+    ipa: "n̪iã d̪ɔuɽɔ"
+    phonetic: "[n̪iã d̪ɔuɽɔ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    bases:
+      - { word: "ନିଆଁ", ref: "or-5420" }
+      - { word: "ଦୌଡ଼", base: "ଦଉଡ଼ିବା", reading: "dauṛibā" }
