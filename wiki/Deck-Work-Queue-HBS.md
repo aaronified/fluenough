@@ -48,7 +48,7 @@ Sources: kaikki.org Wiktionary Serbo-Croatian dump, Tatoeba (srp, hrv, bos with 
 | B1 planned words written | 743 of 2,860 | 2,860 of 2,860 |
 | Grammar topics taught | 0 of 25 | 25 of 25 |
 | Planned units left up to B1 | yes | 0 |
-| Culture cards | 0 of 72 | 0 of 72 |
+| Culture cards | 0 of 72 | 77 (bar full) |
 
 ### PRs merged to decks-live
 
@@ -58,13 +58,16 @@ Sources: kaikki.org Wiktionary Serbo-Croatian dump, Tatoeba (srp, hrv, bos with 
 | #2302 | B1 word units |
 | #2304 | Grammar: all 25 topics |
 | #2305 | 12 proverbs, 58 multi-word expressions, 14 situations |
+| #2308 | 4 culture decks (77 cards), 12 new creators |
 
 #2302 was merged while its "Decks: validate" job was still running; the job then passed.
 
 ### Gaps
 
-- Culture: 0 cards. English Wikipedia's API returned 429 on every attempt, including after more than 30 minutes of quiet. The Wiktionary dump alone gives 1 usable card (folk quotations use archaic words with no sourced gloss; named authors need creator bios). Retry `Wikipedia titles with the English first sentence` when the limit lifts.
-- Recommendations: not built, same limit.
-- Creators: the 5 existing entries only, same limit.
+- Recommendations: not built; the format needs a briefing and quiz questions, which would have to be composed.
+- Culture: cards for Sarma, Slava, Gusle, Baška tablet, Đerdap, Lake Skadar, Zmijanje embroidery, Ivan Gundulić, prosciutto and articles with no Serbo-Croatian title were left out (article text did not strip cleanly, or no title).
+- Creators: Gundulić and Nušić left out (truncated first sentence; no birth year in the lead).
 - Word-sentence decks (outside grammar), script decks and IPA engine: not built.
 - For a Serbo-Croatian speaker: `docs/review-queue/hbs.md`.
+
+**Wikimedia dumps (owner, 2026-12-22: "Yes")** to "Do you want to allow sessions to use the official Wikimedia dumps when the API rate-limits them?" (relayed by the orchestrator session). The culture decks and creators were built from dumps.wikimedia.org (enwiki multistream of 2026-12-03 by byte range, shwiki `page` and `langlinks` of 2026-12-02); no mirrors.
