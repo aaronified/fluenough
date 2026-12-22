@@ -11,7 +11,7 @@ tags: ["grammar", "unreviewed"]
 table:
   applies_to:
     pos: ["verb"]
-    except: ["pa-0010", "pa-1034", "pa-10331", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10488", "pa-11345", "pa-11532", "pa-11535", "pa-12064", "pa-12123", "pa-12519"]
+    except: ["pa-0010", "pa-1034", "pa-10331", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10488", "pa-11345", "pa-11532", "pa-11535", "pa-12064", "pa-12123", "pa-12519", "pa-12801"]
   slots: ["main-m", "main-f", "tu-m", "tu-f", "oh-m", "oh-f", "asi-m", "asi-f", "tusi-m", "tusi-f", "ohpl-m", "ohpl-f"]
   rows:
     - word: "pa-0054"
@@ -836,6 +836,9 @@ table:
     - word: "pa-12647"
       forms: { "main-m": "ਖੁੱਸ ਰਿਹਾ ਹਾਂ", "main-f": "ਖੁੱਸ ਰਹੀ ਹਾਂ", "tu-m": "ਖੁੱਸ ਰਿਹਾ ਹੈਂ", "tu-f": "ਖੁੱਸ ਰਹੀ ਹੈਂ", "oh-m": "ਖੁੱਸ ਰਿਹਾ ਹੈ", "oh-f": "ਖੁੱਸ ਰਹੀ ਹੈ", "asi-m": "ਖੁੱਸ ਰਹੇ ਹਾਂ", "asi-f": "ਖੁੱਸ ਰਹੀਆਂ ਹਾਂ", "tusi-m": "ਖੁੱਸ ਰਹੇ ਹੋ", "tusi-f": "ਖੁੱਸ ਰਹੀਆਂ ਹੋ", "ohpl-m": "ਖੁੱਸ ਰਹੇ ਹਨ", "ohpl-f": "ਖੁੱਸ ਰਹੀਆਂ ਹਨ" }
       readings: { "main-m": "khuss rihā hāṁ", "main-f": "khuss rahī hāṁ", "tu-m": "khuss rihā haiṁ", "tu-f": "khuss rahī haiṁ", "oh-m": "khuss rihā hai", "oh-f": "khuss rahī hai", "asi-m": "khuss rahe hāṁ", "asi-f": "khuss rahīāṁ hāṁ", "tusi-m": "khuss rahe ho", "tusi-f": "khuss rahīāṁ ho", "ohpl-m": "khuss rahe han", "ohpl-f": "khuss rahīāṁ han" }
+    - word: "pa-12725"
+      forms: { "main-m": "ਪਰਚ ਰਿਹਾ ਹਾਂ", "main-f": "ਪਰਚ ਰਹੀ ਹਾਂ", "tu-m": "ਪਰਚ ਰਿਹਾ ਹੈਂ", "tu-f": "ਪਰਚ ਰਹੀ ਹੈਂ", "oh-m": "ਪਰਚ ਰਿਹਾ ਹੈ", "oh-f": "ਪਰਚ ਰਹੀ ਹੈ", "asi-m": "ਪਰਚ ਰਹੇ ਹਾਂ", "asi-f": "ਪਰਚ ਰਹੀਆਂ ਹਾਂ", "tusi-m": "ਪਰਚ ਰਹੇ ਹੋ", "tusi-f": "ਪਰਚ ਰਹੀਆਂ ਹੋ", "ohpl-m": "ਪਰਚ ਰਹੇ ਹਨ", "ohpl-f": "ਪਰਚ ਰਹੀਆਂ ਹਨ" }
+      readings: { "main-m": "parac rihā hāṁ", "main-f": "parac rahī hāṁ", "tu-m": "parac rihā haiṁ", "tu-f": "parac rahī haiṁ", "oh-m": "parac rihā hai", "oh-f": "parac rahī hai", "asi-m": "parac rahe hāṁ", "asi-f": "parac rahīāṁ hāṁ", "tusi-m": "parac rahe ho", "tusi-f": "parac rahīāṁ ho", "ohpl-m": "parac rahe han", "ohpl-f": "parac rahīāṁ han" }
 rules:
   - id: "pa-rule-continuous"
     slots: ["main-m", "main-f", "tu-m", "tu-f", "oh-m", "oh-f", "asi-m", "asi-f", "tusi-m", "tusi-f", "ohpl-m", "ohpl-f"]

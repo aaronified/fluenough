@@ -11,7 +11,7 @@ tags: ["grammar", "unreviewed"]
 table:
   applies_to:
     pos: ["verb"]
-    except: ["pa-0010", "pa-10331", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10488", "pa-11345", "pa-11532", "pa-11535", "pa-12064", "pa-12123", "pa-12519"]
+    except: ["pa-0010", "pa-10331", "pa-10478", "pa-10479", "pa-10480", "pa-10481", "pa-10482", "pa-10483", "pa-10488", "pa-11345", "pa-11532", "pa-11535", "pa-12064", "pa-12123", "pa-12519", "pa-12801"]
   slots: ["main-m", "main-f", "tu-m", "tu-f", "oh-m", "oh-f", "asi-m", "asi-f", "tusi-m", "tusi-f", "ohpl-m", "ohpl-f"]
   rows:
     - word: "pa-0054"
@@ -839,6 +839,9 @@ table:
     - word: "pa-12647"
       forms: { "main-m": "ਖੁੱਸਦਾ ਹਾਂ", "main-f": "ਖੁੱਸਦੀ ਹਾਂ", "tu-m": "ਖੁੱਸਦਾ ਹੈਂ", "tu-f": "ਖੁੱਸਦੀ ਹੈਂ", "oh-m": "ਖੁੱਸਦਾ ਹੈ", "oh-f": "ਖੁੱਸਦੀ ਹੈ", "asi-m": "ਖੁੱਸਦੇ ਹਾਂ", "asi-f": "ਖੁੱਸਦੀਆਂ ਹਾਂ", "tusi-m": "ਖੁੱਸਦੇ ਹੋ", "tusi-f": "ਖੁੱਸਦੀਆਂ ਹੋ", "ohpl-m": "ਖੁੱਸਦੇ ਹਨ", "ohpl-f": "ਖੁੱਸਦੀਆਂ ਹਨ" }
       readings: { "main-m": "khussadā hāṁ", "main-f": "khussadī hāṁ", "tu-m": "khussadā haiṁ", "tu-f": "khussadī haiṁ", "oh-m": "khussadā hai", "oh-f": "khussadī hai", "asi-m": "khussade hāṁ", "asi-f": "khussadīāṁ hāṁ", "tusi-m": "khussade ho", "tusi-f": "khussadīāṁ ho", "ohpl-m": "khussade han", "ohpl-f": "khussadīāṁ han" }
+    - word: "pa-12725"
+      forms: { "main-m": "ਪਰਚਦਾ ਹਾਂ", "main-f": "ਪਰਚਦੀ ਹਾਂ", "tu-m": "ਪਰਚਦਾ ਹੈਂ", "tu-f": "ਪਰਚਦੀ ਹੈਂ", "oh-m": "ਪਰਚਦਾ ਹੈ", "oh-f": "ਪਰਚਦੀ ਹੈ", "asi-m": "ਪਰਚਦੇ ਹਾਂ", "asi-f": "ਪਰਚਦੀਆਂ ਹਾਂ", "tusi-m": "ਪਰਚਦੇ ਹੋ", "tusi-f": "ਪਰਚਦੀਆਂ ਹੋ", "ohpl-m": "ਪਰਚਦੇ ਹਨ", "ohpl-f": "ਪਰਚਦੀਆਂ ਹਨ" }
+      readings: { "main-m": "parcadā hāṁ", "main-f": "parcadī hāṁ", "tu-m": "parcadā haiṁ", "tu-f": "parcadī haiṁ", "oh-m": "parcadā hai", "oh-f": "parcadī hai", "asi-m": "parcade hāṁ", "asi-f": "parcadīāṁ hāṁ", "tusi-m": "parcade ho", "tusi-f": "parcadīāṁ ho", "ohpl-m": "parcade han", "ohpl-f": "parcadīāṁ han" }
 rules:
   - id: "pa-rule-present-first"
     slots: ["main-m", "main-f", "asi-m", "asi-f"]
