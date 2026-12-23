@@ -1,0 +1,91 @@
+schema: 1
+id: "ha-grammar-grammatical-gender"
+part: "core"
+kind: "grammar"
+language: { code: "ha", iso639_3: "hau", name: "Hausa", script: "latin", tts: "ha-NG", icon: "Ha" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "en.wiktionary.org Hausa entries (CC BY-SA), kaikki.org dump of 2026-10-30"
+pattern:
+  slots: ["masculine", "feminine"]
+  entries:
+    - lemma: "kare"
+      key: "kare"
+      forms:
+        "masculine": "kare"
+        "feminine": "karya"
+    - lemma: "sarki"
+      key: "sarki"
+      forms:
+        "masculine": "sarki"
+        "feminine": "sarauniya"
+    - lemma: "yaro"
+      key: "yaro"
+      forms:
+        "masculine": "yaro"
+        "feminine": "yarinya"
+    - lemma: "sa"
+      key: "sa"
+      forms:
+        "masculine": "sa"
+        "feminine": "saniya"
+    - lemma: "jaki"
+      key: "jaki"
+      forms:
+        "masculine": "jaki"
+        "feminine": "jaka"
+    - lemma: "dogo"
+      key: "dogo"
+      forms:
+        "masculine": "dogo"
+        "feminine": "doguwa"
+    - lemma: "mugu"
+      key: "mugu"
+      forms:
+        "masculine": "mugu"
+        "feminine": ["muguwa", "mugunya"]
+    - lemma: "boka"
+      key: "boka"
+      forms:
+        "masculine": "boka"
+        "feminine": "bokanya"
+    - lemma: "malami"
+      key: "malami"
+      forms:
+        "masculine": "malami"
+        "feminine": "malama"
+    - lemma: "mutum"
+      key: "mutum"
+      forms:
+        "masculine": "mutum"
+        "feminine": "mutuniya"
+    - lemma: "huntu"
+      key: "huntu"
+      forms:
+        "masculine": "huntu"
+        "feminine": "huntuwa"
+    - lemma: "hutsu"
+      key: "hutsu"
+      forms:
+        "masculine": "hutsu"
+        "feminine": "hutsuwa"
+    - lemma: "tajiri"
+      key: "tajiri"
+      forms:
+        "masculine": "tajiri"
+        "feminine": "tajira"
+    - lemma: "kafiri"
+      key: "kafiri"
+      forms:
+        "masculine": "kafiri"
+        "feminine": "kafira"
+    - lemma: "alhaji"
+      key: "alhaji"
+      forms:
+        "masculine": "alhaji"
+        "feminine": "hajiya"
+    - lemma: "dari"
+      key: "dari"
+      forms:
+        "masculine": "dari"
+        "feminine": "daranya"

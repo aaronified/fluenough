@@ -14,3 +14,22 @@ Facets a deck builder doubts, for a Hausa reviewer. See [README](README.md). Row
 | unit-level | ha-adverbs | meaning: amma, har, kafin, idan, saboda, domin, tun, illa and hatta are conjunctions and prepositions taught with one Wiktionary sense each; confirm | Sonnet builder (ha A1 wave 1) | 2026-12-12 |
 | unit-level | ha-numbers-1-20, ha-pronouns | meaning: ɗaya (hooked) repeats the older first-words card Daya (no hook); the older cards Ni, Ruwa, Biyu, Kai and Kyau are not repeated; confirm which spelling the course keeps | Sonnet builder (ha A1 wave 1) | 2026-12-12 |
 | unit-level | ha-phrasebook | meaning: the older phrase card ha-0027 "Ina bandakin?" gives the possessed form of banɗaki without the hook; confirm | Sonnet builder (ha A1 wave 1) | 2026-12-12 |
+| course-wide | all units from ha-0500 | Gloss: each is the first Wiktionary sense, cut at a comma; same-gloss words are alt answers. Are these everyday words and meanings? | Sonnet builder (ha word completion) | 2026-12-23 |
+| course-wide | all units from ha-0500 | Translation-table words (about 200) come from English pages, with no gender, plural or tone marks. Are they natural Hausa? | Sonnet builder (ha word completion) | 2026-12-23 |
+| course-wide | all units from ha-0500 | Theme placement was done by hand and some units are loose fits (things, ideas and values, adverbs). Which words are too rare to teach? | Sonnet builder (ha word completion) | 2026-12-23 |
+| course-wide | ha-grammar-person-aspect-pronouns, -tenses, -negation | The forms were respelled from Wikipedia's pronoun table (tone and length dropped, j as y, ʃ as sh). Are they right in Boko? | Sonnet builder (ha word completion) | 2026-12-23 |
+| course-wide | ha-grammar-tones, -sound-differences | The pairs are two Wiktionary words each. Are the meanings and marks right? | Sonnet builder (ha word completion) | 2026-12-23 |
+
+| card id | unit | facet | concern (optional) | raised by | date |
+|---|---|---|---|---|---|
+| ha-4902 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-4905 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-4906 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-4907 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-4908 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-4909 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-4915 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-4916 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-4917 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-4918 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-4919 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |

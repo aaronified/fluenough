@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "ha", iso639_3: "hau", name: "Hausa", script: "latin", tts: "ha-NG", icon: "Ha" }
 license: "CC-BY-SA-4.0"
-source: "en.wiktionary.org Hausa entries (CC BY-SA), kaikki.org dump of 2026-10-30"
+source: "en.wiktionary.org Hausa entries and translation tables (CC BY-SA), kaikki.org dump of 2026-10-30"
 theme: "quantities"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -27,6 +27,40 @@ cards:
   - id: "ha-0124"
     target: "jimla"
     ipa: "ʒím.làː"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ha-0693"
+    target: "tilo"
+    ipa: "tìː.lóː"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ha-1212"
+    target: "humusi"
+    ipa: "hú.mùː.síː"
+    alt_target: ["humushi"]
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ha-1274"
+    target: "rubu'i"
+    ipa: "rú.bù.ʔíː"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ha-1293"
+    target: "ushiri"
+    ipa: "ʔú.ʃì.ríː"
+    alt_target: ["ushira"]
     pos: "noun"
     tags: ["unreviewed"]
     notes:

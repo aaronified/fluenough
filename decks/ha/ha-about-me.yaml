@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "ha", iso639_3: "hau", name: "Hausa", script: "latin", tts: "ha-NG", icon: "Ha" }
 license: "CC-BY-SA-4.0"
-source: "en.wiktionary.org Hausa entries (CC BY-SA), kaikki.org dump of 2026-10-30"
+source: "en.wiktionary.org Hausa entries and translation tables (CC BY-SA), kaikki.org dump of 2026-10-30"
 theme: "about-me"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -51,6 +51,14 @@ cards:
   - id: "ha-0081"
     target: "lafiya"
     ipa: "láː.fí.jàː"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ha-0502"
+    target: "malam"
+    ipa: "máː.làm"
     pos: "noun"
     tags: ["unreviewed"]
     notes:
