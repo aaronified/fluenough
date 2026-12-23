@@ -1,0 +1,87 @@
+# Books of the Toki Pona world to find and be asked about (wiki/Plan-Deck-Kinds-And-Topics.md, D13). Nothing of a work is quoted.
+# Briefings and questions come from English Wikipedia (dumps.wikimedia.org, December 2026) and, where named, English or multilingual Wikisource.
+# Only five: they are the works found whose author has a sourced year of birth.
+schema: 1
+kind: "recommendations"
+id: "recommendations-tok"
+language: "tok"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/Toki_Pona and https://en.wikisource.org/wiki/Toki_Pona:_The_Language_of_Good
+  - id: "tok-rec-language-of-good"
+    medium: "book"
+    title: { text: "Toki Pona: The Language of Good" }
+    creator: ["tok-sonja-lang"]
+    year: 2014
+    level: "A1"
+    script: "latin"
+    briefing: { en: "Sonja Lang's first book on Toki Pona, with lessons, texts and dictionaries, giving a completed form of the language as its creator used it. The English edition was dedicated to the public domain in 2026." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote this book?" }, options: { en: ["Sonja Lang", "Beatrix Potter", "Hermann Hesse"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "When was it first published?" }, options: { en: ["2001", "2014", "2024"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What happened to the English edition in 2026?" }, options: { en: ["It went out of print", "It was made into a film", "It was dedicated to the public domain"] }, answer: 3 }
+    legal:
+      - { kind: "archive", url: "https://en.wikisource.org/wiki/Toki_Pona:_The_Language_of_Good", note: "Only part of the book is transcribed there." }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Toki_Pona and https://en.wikisource.org/wiki/Toki_Pona_Dictionary
+  - id: "tok-rec-dictionary"
+    medium: "book"
+    title: { text: "Toki Pona Dictionary" }
+    creator: ["tok-sonja-lang"]
+    year: 2021
+    level: "B1"
+    script: "latin"
+    briefing: { en: "Lang's second book: a two-way Toki Pona and English dictionary with more than 11,000 entries, showing how the community of speakers uses the language." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of book is it?" }, options: { en: ["A novel", "A two-way dictionary", "A book of poems"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which two languages does it link?" }, options: { en: ["Toki Pona and English", "Toki Pona and Esperanto", "English and French"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Whose use of the language does it describe?" }, options: { en: ["Only the author's", "Its community of speakers'", "Schoolchildren's"] }, answer: 2 }
+    legal:
+      - { kind: "archive", url: "https://en.wikisource.org/wiki/Toki_Pona_Dictionary", note: "Marked CC0 there; some pages are left out." }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Toki_Pona and https://en.wikipedia.org/wiki/The_Wonderful_Wizard_of_Oz
+  - id: "tok-rec-wizard-of-oz"
+    medium: "book"
+    title: { text: "The Wonderful Wizard of Oz (Toki Pona edition)" }
+    creator: ["tok-l-frank-baum", "tok-sonja-lang"]
+    year: 2024
+    level: "B1"
+    script: "sitelen_pona"
+    briefing: { en: "Sonja Lang's Toki Pona adaptation of L. Frank Baum's 1900 children's novel, written in sitelen pona, the first of a planned series of illustrated storybooks. In the story, Dorothy and her dog Toto are swept by a cyclone to the land of Oz." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote the original novel?" }, options: { en: ["L. Frank Baum", "Hermann Hesse", "Beatrix Potter"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What carries Dorothy away from home?" }, options: { en: ["A ship", "A cyclone", "A train"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which writing is the Toki Pona edition in?" }, options: { en: ["Latin letters", "Braille", "Sitelen pona"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://wikisource.org/wiki/Toki_soweli_tan_jan_Beatrix_Potter and https://en.wikipedia.org/wiki/The_Tale_of_Peter_Rabbit
+  - id: "tok-rec-toki-soweli"
+    medium: "book"
+    title: { text: "toki soweli tan jan Beatrix Potter" }
+    creator: ["tok-beatrix-potter"]
+    year: 2022
+    level: "B1"
+    script: "latin"
+    briefing: { en: "Beatrix Potter's animal tales in Toki Pona, translated by jan Ke Tami and jan Pulepo and placed under CC0. The first tale follows Peter Rabbit into Mr. McGregor's garden." }
+    questions:
+      - { id: "q1", prompt: { en: "Who is chased around the garden in the first tale?" }, options: { en: ["Peter Rabbit", "Squirrel Nutkin", "Jemima Puddle-Duck"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Whose garden is it?" }, options: { en: ["Mr. Jeremy Fisher's", "Mr. McGregor's", "The tailor's"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does his mother offer him when he is home?" }, options: { en: ["Bread and milk", "Blackberries", "Chamomile tea"] }, answer: 3 }
+    legal:
+      - { kind: "public-domain", url: "https://wikisource.org/wiki/Toki_soweli_tan_jan_Beatrix_Potter" }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Toki_Pona (Sample texts) and https://en.wikipedia.org/wiki/Siddhartha_(novel)
+  - id: "tok-rec-jan-sitata"
+    medium: "book"
+    title: { text: "jan Sitata" }
+    creator: ["tok-hermann-hesse"]
+    year: 2022
+    level: "C1"
+    script: "latin"
+    briefing: { en: "jan Kala's Toki Pona translation of Hermann Hesse's novel Siddhartha, first published in German in 1922. It tells of the spiritual journey of a man named Siddhartha in the time of Gautama Buddha." }
+    questions:
+      - { id: "q1", prompt: { en: "Which novel is jan Sitata a translation of?" }, options: { en: ["Demian", "Siddhartha", "Steppenwolf"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "In which language did Hesse write it?" }, options: { en: ["German", "English", "French"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "In whose time is the story set?" }, options: { en: ["Napoleon's", "Julius Caesar's", "Gautama Buddha's"] }, answer: 3 }
+    legal:
+      - { kind: "archive", url: "https://wikisource.org/wiki/Jan_Sitata/lipu_nanpa_wan/jan_lili_pi_jan_sona_sewi" }
+    tags: ["unreviewed"]
