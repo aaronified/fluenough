@@ -76,7 +76,8 @@ units:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Garhwali showing accent marks" } }
     reading_passages:
       - { id: "script-accent-marks-text", text: { "en": "A short written text in Garhwali showing accent marks" } }
-  - planned: { id: "gbm-about-me", theme: "about-me", words: 8 }
+  - decks: ["gbm-about-me", "*"]
+    words: 8
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Garhwali on the theme talking about yourself" } }
     reading_passages:
@@ -140,7 +141,8 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Garhwali on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Garhwali on the theme tens and big numbers" } }
-  - planned: { id: "gbm-food", theme: "food", words: 69 }
+  - decks: ["gbm-food", "*"]
+    words: 69
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Garhwali on the theme food" } }
     reading_passages:
@@ -268,7 +270,8 @@ units:
       - { id: "help-heard", text: { "en": "A short spoken passage in Garhwali on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Garhwali on the theme help" } }
-  - planned: { id: "gbm-school", theme: "school", words: 57 }
+  - decks: ["gbm-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Garhwali on the theme school" } }
     reading_passages:
