@@ -213,12 +213,13 @@ class SpokenLanguage {
   /// Hindustani (#623).
   final List<String> aliases;
 
-  /// Whether [query] is in its English name, its own name or an alias,
-  /// ignoring case.
-  bool matches(String query) {
+  /// Whether [query] is in its English name, its own name, an alias or
+  /// [shownName] (its name in the interface language), ignoring case.
+  bool matches(String query, {String? shownName}) {
     final q = query.trim().toLowerCase();
     return q.isNotEmpty &&
         (name.toLowerCase().contains(q) ||
+            (shownName != null && shownName.toLowerCase().contains(q)) ||
             ownName.toLowerCase().contains(q) ||
             aliases.any((a) => a.toLowerCase().contains(q)));
   }

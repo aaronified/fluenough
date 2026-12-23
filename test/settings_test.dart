@@ -584,7 +584,21 @@ void main() {
         findsOneWidget,
       );
 
-      await choose(l10n.appLanguageSystem);
+      // The message is in the language just chosen, not the one left.
+      final hindi = lookupAppLocalizations(const Locale('hi'));
+      await choose(
+        l10n.settingsAppLanguageOption(
+          hindi.localeOwnName,
+          hindi.localeOwnIso639_3,
+        ),
+      );
+      expect(used(), const Locale('hi'));
+      expect(
+        find.text(hindi.settingsAppLanguageChanged(hindi.localeOwnName)),
+        findsOneWidget,
+      );
+
+      await choose(hindi.appLanguageSystem);
       expect(state.settings.appLocale, isNull);
       expect(used(), isNull);
       expect(

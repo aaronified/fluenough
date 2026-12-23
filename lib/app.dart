@@ -6,6 +6,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'app/app_log.dart';
 import 'app/app_scope.dart';
 import 'app/app_state.dart';
+import 'app/interface_locale.dart';
 import 'app/routes.dart';
 import 'app/shell_tab.dart';
 import 'app/storage_persist.dart';
@@ -214,8 +215,9 @@ class _FluenoughAppState extends State<FluenoughApp>
             GlobalWidgetsLocalizations.delegate,
             GlobalCupertinoLocalizations.delegate,
           ],
-          // Null follows the phone, resolved against supportedLocales.
-          locale: settings.appLocale,
+          // Null follows the phone, resolved against supportedLocales; so
+          // does a stored language this build does not ship.
+          locale: shippedLocale(settings.appLocale),
           supportedLocales: AppLocalizations.supportedLocales,
           theme: hapticTheme(
             AppTheme.light(

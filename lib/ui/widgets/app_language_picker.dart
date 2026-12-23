@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../app/features.dart';
+import '../../app/interface_locale.dart';
 import '../../l10n/app_localizations.dart';
 import '../theme.dart';
 import 'incoming.dart';
@@ -56,12 +57,6 @@ class AppLanguagePicker extends StatelessWidget {
     );
   }
 
-  /// The translation that ships for [locale]'s language, or null when there
-  /// is none, or [locale] is null.
-  static Locale? supported(Locale? locale) => AppLocalizations.supportedLocales
-      .where((l) => l.languageCode == locale?.languageCode)
-      .firstOrNull;
-
   /// [locale]'s name for itself, such as "English".
   static String ownName(Locale locale) =>
       lookupAppLocalizations(locale).localeOwnName;
@@ -70,7 +65,9 @@ class AppLanguagePicker extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     // A stored language that no longer ships follows the phone.
-    final chosen = followPhone ? supported(value) : value ?? current(context);
+    final chosen = followPhone
+        ? shippedLocale(value)
+        : value ?? current(context);
     final picked = isIncoming(context, Feature.uiLanguage) ? null : onChanged;
     final items = <DropdownMenuItem<Locale?>>[
       if (followPhone)

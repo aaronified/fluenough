@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-- **Choose the app's language.** The app language setting on the Appearance page now works, so you can follow your phone's language or pick one from its list.
+- **Five more app languages.** The app now speaks Hindi, Bengali, Gujarati, Tamil and Telugu, following your phone or the language you choose in Settings.
 
 ## [0.15.6] - 2026-12-13
 

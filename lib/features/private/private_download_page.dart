@@ -61,7 +61,10 @@ class _PrivateDownloadPageState extends State<PrivateDownloadPage> {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final state = AppScope.of(context);
-    final courses = state.downloadableCourses();
+    // A to Z by the name shown.
+    String named(LanguageInfo l) => l10n.languageNameOf(l.code, l.name);
+    final courses = state.downloadableCourses()
+      ..sort((a, b) => named(a.language).compareTo(named(b.language)));
     return SettingsSectionPage(
       title: l10n.privateDownload,
       builder: (context) => <Widget>[
@@ -85,10 +88,7 @@ class _PrivateDownloadPageState extends State<PrivateDownloadPage> {
                     'private-download-${course.language.code}',
                   ),
                   leading: const Icon(Icons.download_outlined),
-                  title: l10n.languageNameOf(
-                    course.language.code,
-                    course.language.name,
-                  ),
+                  title: named(course.language),
                   subtitle: l10n.privateDownloadDecks(course.decks),
                   trailing: _busy == course.language.code
                       ? const SizedBox(

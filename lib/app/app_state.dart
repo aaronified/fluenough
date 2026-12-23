@@ -11,6 +11,7 @@ import '../core/widget/home_widget_summary.dart';
 import '../core/private/private_ids.dart' show languageOfId;
 import 'achievements_holder.dart';
 import 'blob_store.dart';
+import 'interface_locale.dart';
 import 'dictionary_service.dart';
 import 'placement_bank.dart';
 import '../core/feedback/report.dart';
@@ -277,7 +278,10 @@ class AppState extends ChangeNotifier {
       available: () => features.isAvailable(Feature.homeWidget),
       summary: homeWidgetSummary,
       texts: () => homeWidgetTextsFor(
-        this.settings.appLocale ?? PlatformDispatcher.instance.locale,
+        interfaceLocale(
+          this.settings.appLocale,
+          PlatformDispatcher.instance.locales,
+        ),
       ),
       clock: now,
       // The medium widget's Start button opens Today, as a reminder does.
@@ -321,7 +325,10 @@ class AppState extends ChangeNotifier {
       available: () => features.isAvailable(Feature.reminder),
       forecast: dueForecast,
       words: () => reminderWordsFor(
-        this.settings.appLocale ?? PlatformDispatcher.instance.locale,
+        interfaceLocale(
+          this.settings.appLocale,
+          PlatformDispatcher.instance.locales,
+        ),
       ),
       clock: now,
       // A tap on a reminder opens Today.

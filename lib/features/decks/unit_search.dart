@@ -516,6 +516,12 @@ List<SearchHit> _collect(
   final cards = <SearchHit>[];
   for (final language in languages) {
     final code = language.code;
+    // Found by the name shown as well as by the English one.
+    final shownName = l10n.languageNameOf(code, language.name);
+    final names = <String>[
+      language.name,
+      if (shownName != language.name) shownName,
+    ];
     final plan = planOf?.call(code) ?? coursePlanOf(state, code);
     final courseUnits = state.courseUnits(code);
     final inCourse = <String>{};
@@ -525,9 +531,9 @@ List<SearchHit> _collect(
       if (!decks.any(deckAllowed)) continue;
       final title = unitTitle(state, decks);
       final found = unitOfDeck(state, decks.first.id, plan: plan);
-      final names = fold(<String>[
+      final unitNames = fold(<String>[
         title,
-        language.name,
+        ...names,
         ?found?.level?.label,
         for (final entry in decks) ...<String>[
           entry.deck.name,
@@ -538,7 +544,7 @@ List<SearchHit> _collect(
       final tags = fold(<String>[
         for (final entry in decks) ...?themes[entry.id]?.tags,
       ]);
-      final ranked = rankOf(names, tags);
+      final ranked = rankOf(unitNames, tags);
       if (ranked == null) continue;
       units.add(
         UnitHit(
@@ -557,7 +563,7 @@ List<SearchHit> _collect(
       for (final coming in plan.coming) {
         final r = rankAll(
           words,
-          fold(<String>[coming.title, language.name, ?coming.level?.label]),
+          fold(<String>[coming.title, ...names, ?coming.level?.label]),
           typos: typos,
         );
         if (r != null) units.add(ComingHit(language, coming, rank: r * 2));
@@ -569,13 +575,16 @@ List<SearchHit> _collect(
       if (!inCourse.contains(entry.id) &&
           statusChip == null &&
           deckAllowed(entry)) {
-        final names = fold(<String>[
+        final deckNames = fold(<String>[
           entry.deck.name,
-          language.name,
+          ...names,
           ?themes[entry.id]?.name,
           deckKindLabel(l10n, entry),
         ]);
-        final ranked = rankOf(names, fold(themes[entry.id]?.tags ?? const []));
+        final ranked = rankOf(
+          deckNames,
+          fold(themes[entry.id]?.tags ?? const []),
+        );
         if (ranked != null) {
           units.add(
             DeckHit(
