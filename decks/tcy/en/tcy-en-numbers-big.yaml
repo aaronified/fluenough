@@ -1,0 +1,15 @@
+schema: 1
+id: "tcy-en-numbers-big"
+kind: "layer"
+core: "tcy-numbers-big"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Numbers big"
+license: "CC-BY-SA-4.0"
+description: "Numbers big: Tulu words from Wiktionary with its English meanings. Not yet checked by a Tulu speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "tcy-2749":
+    native: "lakh"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Tulu entry (kaikki.org extract of 2026-10-30), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Kannada script (tools/transcribe.py kn); not checked by a native speaker."
