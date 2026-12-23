@@ -1,0 +1,20 @@
+schema: 1
+id: "bho-en-grammar-adjective-long"
+kind: "layer"
+core: "bho-grammar-adjective-long"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Short and long adjective forms"
+license: "CC-BY-SA-4.0"
+description: "The forms of बड़ (baṛ), big. Not yet checked by a Bhojpuri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Short and long adjective forms"
+  slot_name: "form"
+  slots:
+    "short": "short"
+    "long-m": "long, male noun"
+    "long-f": "long, female noun"
+    "redundant": "longest"
+  entries:
+    "bar": "big"
+  notes: "From the adjectives section of the Wikipedia article on Bhojpuri grammar. The short form does not change with gender; the long form in -का (-kā) or -की (-kī) does. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by a Bhojpuri speaker: please report any mistake."

@@ -1,0 +1,33 @@
+schema: 1
+id: "bho-en-grammar-past"
+kind: "layer"
+core: "bho-grammar-past"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Past tense"
+license: "CC-BY-SA-4.0"
+description: "The past tense of Bhojpuri verbs. Not yet checked by a Bhojpuri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Past tense"
+  slot_name: "person"
+  slots:
+    "p1": "I / we"
+    "p2": "you (honorific)"
+    "p3": "he, she, they (honorific)"
+  entries:
+    "karal": "to do"
+    "parhal": "to read, to study"
+    "bolal": "to speak, to say"
+    "baithal": "to sit"
+    "bhejal": "to send"
+    "pakaval": "to cook"
+    "khelal": "to play"
+    "letal": "to lie down"
+    "ghusal": "to enter"
+    "turhal": "to break"
+    "chusal": "to suck, to sip"
+    "parhaval": "to teach"
+    "ail": "to come"
+    "khail": "to eat"
+    "gail": "to go, to leave"
+  notes: "Forms as the English Wiktionary conjugation tables give them for each verb; where a table gives two forms, both are accepted. The table's other persons are empty. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by a Bhojpuri speaker: please report any mistake."

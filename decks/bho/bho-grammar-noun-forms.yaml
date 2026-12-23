@@ -1,0 +1,47 @@
+schema: 1
+id: "bho-grammar-noun-forms"
+part: "core"
+kind: "grammar"
+language: { code: "bho", iso639_3: "bho", name: "Bhojpuri", script: "devanagari", tts: "hi-IN", icon: "भो" }
+license: "CC-BY-SA-4.0"
+source: "English Wikipedia, Bhojpuri grammar (read 2026-12-23), CC BY-SA"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["plural", "long"]
+  entries:
+    - lemma: "घर"
+      key: "ghar"
+      reading: "ghar"
+      forms:
+        "plural": ["घरन", "घरवन", "घर सभ"]
+        "long": "घरवा"
+      readings:
+        "plural": ["gharan", "gharvan", "ghar sabh"]
+        "long": "gharvā"
+    - lemma: "घोड़ा"
+      key: "ghora"
+      reading: "ghōṛā"
+      forms:
+        "plural": ["घोड़न", "घोड़वन", "घोड़ा सभ"]
+        "long": "घोड़वा"
+      readings:
+        "plural": ["ghōṛan", "ghōṛvan", "ghōṛā sabh"]
+        "long": "ghōṛvā"
+    - lemma: "लइका"
+      key: "laika"
+      reading: "laikā"
+      forms:
+        "plural": ["लइकन", "लइका सभ"]
+        "long": "लइकवा"
+      readings:
+        "plural": ["laikan", "laikā sabh"]
+        "long": "laikvā"
+    - lemma: "राजा"
+      key: "raja"
+      reading: "rājā"
+      forms:
+        "plural": ["राजा लोग"]
+        "long": "रजवा"
+      readings:
+        "plural": ["rājā lōg"]
+        "long": "rajvā"

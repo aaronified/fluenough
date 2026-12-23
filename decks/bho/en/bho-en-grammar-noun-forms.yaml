@@ -1,0 +1,21 @@
+schema: 1
+id: "bho-en-grammar-noun-forms"
+kind: "layer"
+core: "bho-grammar-noun-forms"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Plural and long noun forms"
+license: "CC-BY-SA-4.0"
+description: "Bhojpuri noun plurals and the long form that marks a definite noun. Not yet checked by a Bhojpuri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Plural and long noun forms"
+  slot_name: "form"
+  slots:
+    "plural": "plural"
+    "long": "long (the)"
+  entries:
+    "ghar": "house"
+    "ghora": "horse"
+    "laika": "boy"
+    "raja": "king"
+  notes: "From the noun tables of the Wikipedia article on Bhojpuri grammar, whose romanised forms are written here in Devanagari. The plural adds -न (-n), -न्ह (-nh) or -नि (-ni), or सभ (sabh), all, or लोग (lōg), people; the long form, such as घरवा (gharvā), means 'the house'. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by a Bhojpuri speaker: please report any mistake."

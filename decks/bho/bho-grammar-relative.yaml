@@ -1,0 +1,22 @@
+schema: 1
+id: "bho-grammar-relative"
+part: "core"
+kind: "grammar"
+language: { code: "bho", iso639_3: "bho", name: "Bhojpuri", script: "devanagari", tts: "hi-IN", icon: "भो" }
+license: "CC-BY-SA-4.0"
+source: "English Wikipedia, Bhojpuri grammar (read 2026-12-23), CC BY-SA"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["direct", "obl", "gen"]
+  entries:
+    - lemma: "जे"
+      key: "je"
+      reading: "jē"
+      forms:
+        "direct": ["जे", "जवन", "जउन"]
+        "obl": ["जेकरा", "जवना", "जउना", "जेह", "जिन्हि", "जिनकरा", "जेहकरा"]
+        "gen": ["जेकर", "जेहकर", "जिनकर"]
+      readings:
+        "direct": ["jē", "javan", "jaun"]
+        "obl": ["jēkrā", "javnā", "jaunā", "jēh", "jinhi", "jinkrā", "jēhkrā"]
+        "gen": ["jēkar", "jēhkar", "jinkar"]
