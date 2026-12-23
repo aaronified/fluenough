@@ -134,3 +134,6 @@ Facets a deck builder doubts, for an Arabic reviewer (Modern Standard Arabic). S
 | ar-3425 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
 | ar-3428 | ar-animals | reading | Reading and gender are the builder's because the dictionary entry is unvocalised; check them | AR-200 | 2026-12-04 |
 | ar-0013 | ar-phrasebook | ipa | keeps the article's hamza after a word (engine lacks hamzat al-wasl); greetings read without case ending | AR-300 | 2026-12-04 |
+| ar-8000 | ar-culture-1 | reading | Culture readings come from Wiktionary or Wikipedia romanisations, made pausal; check them across the four culture decks | AR-C | 2026-12-23 |
+| ar-8030 | ar-culture-2 | reading | salūqiyy keeps the final doubled y of Wiktionary; check the pausal form | AR-C | 2026-12-23 |
+| ar-8043 | ar-culture-3 | meaning | هريس (harīs) is Wiktionary's reading for mash; the dish may be said harīs or harīsa | AR-C | 2026-12-23 |
