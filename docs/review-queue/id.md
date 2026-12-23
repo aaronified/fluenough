@@ -73,3 +73,53 @@ Facets a deck builder doubts, for an Indonesian reviewer. See [README](README.md
 | id-3004 | animals | note | bebek, kera, telepon: the e-vowel notes | ID-wave1 | 2026-12-01 |
 | id-2644 | body | meaning | kaki: leg and foot; pura Balinese Hindu temple; kampung and desa | ID-wave1 | 2026-12-01 |
 | id-0805 | id-sound-differences-sentences | ipa | anak saya di pantai: check final k as a stop; in Makanan itu enak, check whether enak has ɛ or e | ID-wave1 | 2026-12-01 |
+| id-9630 | culture-2 | ipa | ipa read from the modern spelling Pramudya Ananta Tur; check e (schwa or full) in Pramoedya Toer | ID-culture2 | 2026-12-23 |
+| id-9631 | culture-2 | ipa | ipa read from the modern spelling Khairil Anwar | ID-culture2 | 2026-12-23 |
+| id-9634 | culture-2 | ipa | ipa read from the modern spelling Sutan Takdir Alisyahbana | ID-culture2 | 2026-12-23 |
+| id-9640 | culture-2 | ipa | ipa read from the modern spelling Mokhtar Lubis | ID-culture2 | 2026-12-23 |
+| id-9642 | culture-2 | ipa | check e (schwa or full) in Nagarakretagama | ID-culture2 | 2026-12-23 |
+| id-9644 | culture-2 | ipa | check e (schwa or full) in Cerita | ID-culture2 | 2026-12-23 |
+| id-9650 | culture-2 | ipa | check e (schwa or full) in Seno | ID-culture2 | 2026-12-23 |
+| id-9651 | culture-2 | ipa | ipa read from the modern spelling Gunawan Mohamad; check e (schwa or full) in Goenawan | ID-culture2 | 2026-12-23 |
+| id-9654 | culture-3 | ipa | check e (schwa or full) in golek | ID-culture2 | 2026-12-23 |
+| id-9655 | culture-3 | ipa | check e (schwa or full) in Gamelan | ID-culture2 | 2026-12-23 |
+| id-9660 | culture-3 | ipa | check e (schwa or full) in Kendang | ID-culture2 | 2026-12-23 |
+| id-9662 | culture-3 | ipa | check e (schwa or full) in Songket | ID-culture2 | 2026-12-23 |
+| id-9665 | culture-3 | ipa | check e (schwa or full) in Kecak | ID-culture2 | 2026-12-23 |
+| id-9667 | culture-3 | ipa | check e (schwa or full) in Legong | ID-culture2 | 2026-12-23 |
+| id-9671 | culture-3 | ipa | check e (schwa or full) in Lenong | ID-culture2 | 2026-12-23 |
+| id-9672 | culture-3 | ipa | check e (schwa or full) in Ketoprak | ID-culture2 | 2026-12-23 |
+| id-9673 | culture-3 | ipa | check e (schwa or full) in Ondel-ondel | ID-culture2 | 2026-12-23 |
+| id-9675 | culture-3 | ipa | check e (schwa or full) in Pencak | ID-culture2 | 2026-12-23 |
+| id-9676 | culture-4 | ipa | ipa read from the modern spelling Sukarno; check e (schwa or full) in Soekarno | ID-culture2 | 2026-12-23 |
+| id-9678 | culture-4 | ipa | ipa read from the modern spelling Sutan Syahrir | ID-culture2 | 2026-12-23 |
+| id-9680 | culture-4 | ipa | check e (schwa or full) in Diponegoro | ID-culture2 | 2026-12-23 |
+| id-9681 | culture-4 | ipa | ipa read from the modern spelling Cut Nyak Dien; check e (schwa or full) in Dhien | ID-culture2 | 2026-12-23 |
+| id-9689 | culture-4 | ipa | ipa read from the modern spelling Wage Rudolf Supratman; check e (schwa or full) in Wage Soepratman | ID-culture2 | 2026-12-23 |
+| id-9695 | culture-4 | ipa | check e (schwa or full) in Gesang | ID-culture2 | 2026-12-23 |
+| id-9697 | culture-4 | ipa | ipa read from the modern spelling Rudi Hartono | ID-culture2 | 2026-12-23 |
+| id-9699 | culture-5 | ipa | check e (schwa or full) in Rendang | ID-culture2 | 2026-12-23 |
+| id-9703 | culture-5 | ipa | check e (schwa or full) in Tempe | ID-culture2 | 2026-12-23 |
+| id-9704 | culture-5 | ipa | check e (schwa or full) in Tumpeng | ID-culture2 | 2026-12-23 |
+| id-9707 | culture-5 | ipa | check e (schwa or full) in Gudeg | ID-culture2 | 2026-12-23 |
+| id-9710 | culture-5 | ipa | check e (schwa or full) in Pempek | ID-culture2 | 2026-12-23 |
+| id-9711 | culture-5 | ipa | check e (schwa or full) in Ketupat | ID-culture2 | 2026-12-23 |
+| id-9714 | culture-5 | ipa | check e (schwa or full) in Kerak telor | ID-culture2 | 2026-12-23 |
+| id-9715 | culture-5 | ipa | check e (schwa or full) in Kerupuk | ID-culture2 | 2026-12-23 |
+| id-9718 | culture-6 | ipa | check e (schwa or full) in Lebaran | ID-culture2 | 2026-12-23 |
+| id-9719 | culture-6 | ipa | check e (schwa or full) in Nyepi | ID-culture2 | 2026-12-23 |
+| id-9721 | culture-6 | ipa | check e (schwa or full) in Sekaten | ID-culture2 | 2026-12-23 |
+| id-9722 | culture-6 | ipa | check e (schwa or full) in Ngaben | ID-culture2 | 2026-12-23 |
+| id-9724 | culture-6 | ipa | check e (schwa or full) in Nyale | ID-culture2 | 2026-12-23 |
+| id-9725 | culture-6 | ipa | check e (schwa or full) in Pemuda | ID-culture2 | 2026-12-23 |
+| id-9733 | culture-6 | ipa | check e (schwa or full) in Kepulauan | ID-culture2 | 2026-12-23 |
+| id-9734 | culture-6 | ipa | check e (schwa or full) in Keraton | ID-culture2 | 2026-12-23 |
+| id-9743 | culture-7 | ipa | check e (schwa or full) in Kesultanan Demak | ID-culture2 | 2026-12-23 |
+| id-9744 | culture-7 | ipa | check e (schwa or full) in Kerajaan | ID-culture2 | 2026-12-23 |
+| id-9746 | culture-7 | ipa | check e (schwa or full) in Kemerdekaan Indonesia | ID-culture2 | 2026-12-23 |
+| id-9747 | culture-7 | ipa | check e (schwa or full) in Bhinneka | ID-culture2 | 2026-12-23 |
+| id-9748 | culture-7 | ipa | ipa read from the modern spelling Budi Utomo; check e (schwa or full) in Boedi Oetomo | ID-culture2 | 2026-12-23 |
+| id-9751 | culture-7 | ipa | check e (schwa or full) in Konferensi | ID-culture2 | 2026-12-23 |
+| id-9756 | culture-7 | ipa | check e (schwa or full) in Merah | ID-culture2 | 2026-12-23 |
+| id-9759 | culture-7 | ipa | check e (schwa or full) in Semar | ID-culture2 | 2026-12-23 |
+| id-9630 | culture-2 | meaning | culture-2 to 7: first sentences of English Wikipedia; check the Indonesian title matches and nothing is wrong or slanted | ID-culture2 | 2026-12-23 |
