@@ -15,12 +15,12 @@ Facets a deck builder doubts, for a Somali reviewer. See [README](README.md). Ro
 | course-wide | wave 2 (so-0401 to so-1254) | selection: every usable Wiktionary word now has a card, many from translation tables with no source page in Somali; say which are wrong or not used | Sonnet builder (so wave 2) | 2026-12-23 |
 | unit-level | so-grammar-tenses, so-grammar-verb-conjugation | the column labels of Wiktionary's verb tables are garbled; tenses were read by the usual column order; confirm every form | Sonnet builder (so wave 2) | 2026-12-23 |
 | unit-level | so-grammar-tone, so-grammar-gender | forms are Wiktionary's tone-marked noun forms and articles; confirm them, and the notes' wording | Sonnet builder (so wave 2) | 2026-12-23 |
+| course-wide | wave 2 | some headwords are the definite form the source gives (beeraha, runta, heesta, wajiga, nidaamka and others); say which should be the bare noun | Sonnet reviewer | 2026-12-23 |
 
 ## Card facets
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
-| so-0741 | so-school | meaning | translation table gives optics; confirm the everyday sense | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0553 | so-clothes | meaning | cyan from a translation table; confirm the colour word | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0554 | so-clothes | meaning | translation table gives gray; confirm bey is a colour word in use | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0555 | so-clothes | meaning | brown from a translation table; confirm | Sonnet builder (so wave 2) | 2026-12-23 |
@@ -39,7 +39,6 @@ Facets a deck builder doubts, for a Somali reviewer. See [README](README.md). Ro
 | so-1115 | so-weddings | meaning | glossed to marry and to move home; confirm | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0445 | so-everyday-verbs | meaning | looks like a verbal noun (infinitive); confirm it works as a verb card | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0498 | so-food | meaning | cucumber from a translation table; confirm against khiyaar | Sonnet builder (so wave 2) | 2026-12-23 |
-| so-0536 | so-things | meaning | glossed tangible; confirm the meaning | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0894 | so-nature | meaning | glossed bark (of a tree or a dog unclear); confirm which | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0895 | so-nature | meaning | a tree known only by a long description; confirm | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0759 | so-school | meaning | glossed force or power; confirm | Sonnet builder (so wave 2) | 2026-12-23 |
@@ -49,7 +48,6 @@ Facets a deck builder doubts, for a Somali reviewer. See [README](README.md). Ro
 | so-0900 | so-nature | meaning | two tree species in one gloss; confirm | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0920 | so-adjectives-2 | meaning | leh is a possessive ending more than a word; confirm it as a card | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0923 | so-adjectives-2 | meaning | glossed advanced or excellent; confirm | Sonnet builder (so wave 2) | 2026-12-23 |
-| so-0988 | so-news | meaning | astroturfer is an unlikely everyday meaning; confirm | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0432 | so-family | meaning | sister from a translation table; confirm huunno is used | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0408 | so-pronouns | meaning | long grammar gloss; confirm he or him | Sonnet builder (so wave 2) | 2026-12-23 |
 | so-0471 | so-more-verbs | meaning | verb to be; confirm the form given is the usual one | Sonnet builder (so wave 2) | 2026-12-23 |
