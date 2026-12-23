@@ -1,0 +1,13 @@
+schema: 1
+id: "isv-grammar-byti-present"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ja", "ty", "on", "my", "vy", "oni"]
+  entries:
+    - lemma: "byti"
+      forms: { "ja": "jesm", "ty": "jesi", "on": "jest", "my": "jesmo", "vy": "jeste", "oni": "sut" }

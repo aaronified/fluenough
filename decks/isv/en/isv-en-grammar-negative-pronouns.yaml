@@ -1,0 +1,26 @@
+schema: 1
+id: "isv-en-grammar-negative-pronouns"
+kind: "layer"
+core: "isv-grammar-negative-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Nobody and nothing"
+description: "ni- words take ne as well: nikto ne znaje, nobody knows. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+tags: ["unreviewed"]
+pattern:
+  name: "Nobody and nothing"
+  slot_name: "script"
+  slots: { "s": "in Latin letters", "c": "in Cyrillic" }
+  entries:
+    "ja": "I don't correct anyone."
+    "ljubiti": "I love doing nothing."
+    "pjenezy": "Money is nothing."
+    "nichto": "Tom doesn't do anything."
+    "ne": "Peace was never an option."
+    "nikto": "No one explained it to him."
+    "ty": "You're never going to know."
+    "vy": "You're never going to know."
+    "hotjeti": "No one wants to hear your poem."
+    "internet": "No one has ever lied on the Internet."
+  notes: "ni- words take ne as well: nikto ne znaje, nobody knows."

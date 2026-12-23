@@ -1,0 +1,30 @@
+schema: 1
+id: "isv-grammar-present-i-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ja", "ty", "on", "my", "vy", "oni"]
+  entries:
+    - lemma: "ljubiti"
+      forms: { "ja": "ljubju", "ty": "ljubiš", "on": "ljubi", "my": "ljubimo", "vy": "ljubite", "oni": "ljubet" }
+    - lemma: "govoriti"
+      forms: { "ja": "govorju", "ty": "govoriš", "on": "govori", "my": "govorimo", "vy": "govorite", "oni": "govoret" }
+    - lemma: "učiti"
+      key: "uchiti"
+      forms: { "ja": "uču", "ty": "učiš", "on": "uči", "my": "učimo", "vy": "učite", "oni": "učet" }
+    - lemma: "viděti"
+      key: "vidjeti"
+      forms: { "ja": "vidžu", "ty": "vidiš", "on": "vidi", "my": "vidimo", "vy": "vidite", "oni": "videt" }
+    - lemma: "mysliti"
+      forms: { "ja": "myslju", "ty": "mysliš", "on": "mysli", "my": "myslimo", "vy": "myslite", "oni": "myslet" }
+    - lemma: "spati"
+      forms: { "ja": "spju", "ty": "spiš", "on": "spi", "my": "spimo", "vy": "spite", "oni": "spet" }
+    - lemma: "značiti"
+      key: "znachiti"
+      forms: { "ja": "značu", "ty": "značiš", "on": "znači", "my": "značimo", "vy": "značite", "oni": "značet" }
+    - lemma: "kupiti"
+      forms: { "ja": "kupju", "ty": "kupiš", "on": "kupi", "my": "kupimo", "vy": "kupite", "oni": "kupet" }

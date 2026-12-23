@@ -1,0 +1,35 @@
+schema: 1
+id: "isv-grammar-negative-pronouns"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "ja"
+      forms: { "s": "Ja ne popravjaje nikogo.", "c": "Ја не поправјаје никого." }
+    - lemma: "ljubiti"
+      forms: { "s": "Ljubju ničego ne dělati.", "c": "Љубју ничего не дєлати." }
+    - lemma: "pěnezy"
+      key: "pjenezy"
+      forms: { "s": "Pěnezy ne sut ničto.", "c": "Пєнезы не сут ничто." }
+    - lemma: "ničto"
+      key: "nichto"
+      forms: { "s": "Tom ničto ne dělaje.", "c": "Том ничто не дєлаје." }
+    - lemma: "ne"
+      forms: { "s": "Mir nikogda ne byl opcija.", "c": "Мир никогда не был опција." }
+    - lemma: "nikto"
+      forms: { "s": "Nikto ne objasnil to jemu.", "c": "Никто не објаснил то јему." }
+    - lemma: "ty"
+      forms: { "s": "Ty nikogda ne bude znati.", "c": "Ты никогда не буде знати." }
+    - lemma: "vy"
+      forms: { "s": "Vy nikogda ne budete znati.", "c": "Вы никогда не будете знати." }
+    - lemma: "hotěti"
+      key: "hotjeti"
+      forms: { "s": "Nikto ne hoče slyšati tvoju poemy.", "c": "Никто не хоче слышати твоју поемы." }
+    - lemma: "internet"
+      forms: { "s": "Nikto nikogda ne krivdil na internetu.", "c": "Никто никогда не кривдил на интернету." }

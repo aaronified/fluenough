@@ -7,8 +7,9 @@
 # every unit from the first words to B1, with its size in words, its
 # grammar topics, the three milestones, and for each unit its listening and
 # reading passages. The word units are written, their glosses from the
-# Interslavic test Wiktionary on the Wikimedia Incubator (CC BY-SA 4.0);
-# units still planned are taught as "Coming" until written. Sizes follow the plan's levels (about 700, 900 and 1,200
+# Interslavic test Wiktionary on the Wikimedia Incubator (CC BY-SA 4.0).
+# The grammar units' tables take their forms from the same source; the
+# sentence units take Tatoeba sentences (CC BY 2.0 FR). Sizes follow the plan's levels (about 700, 900 and 1,200
 # words; low confidence) and are one number for every native language.
 #
 # The language's code is isv, its ISO 639-3 code, used for the folder and
@@ -78,14 +79,8 @@
 # join; a theme's sentence deck, isv-<theme>-sentences, joins its theme's
 # unit once written.
 #
-# Script units not written yet. The format has no planned form for an
-# alphabet unit, which counts neither words nor grammar: a planned unit is
-# a theme, which counts words, or a grammar topic. So each planned
-# Cyrillic unit is planned as a grammar unit of 0 words with a topic named
-# script-..., and when its deck is written it becomes a plain list unit,
-# its deck goes into alphabet, and its topic leaves the grammar count.
-# The path has no alphabet list until then: alphabet names only decks the
-# path lists, and a planned unit is none.
+# Script units. The Cyrillic decks are plain list units, listed in
+# alphabet: two vocab decks of letters and a table of known words.
 #
 # Every deck of Interslavic is listed exactly once.
 schema: 1
@@ -120,6 +115,12 @@ regions:
     name: { "en": "Eastern South Slavic (Bulgarian, Macedonian)" }
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
+# The decks that need the alphabet: a learner who learns without it
+# is not taught them.
+alphabet:
+  - "isv-script-cyrillic-shared"
+  - "isv-script-cyrillic-own"
+  - "isv-script-cyrillic-reading"
 units:
   # 1. The phrasebook, taught whole from the first lesson.
   # isv-first-words joins it when written.
@@ -130,7 +131,9 @@ units:
   # 2. The first word units, in the Latin alphabet. The sounds first: č š
   # ž and dž, c said ts, h, j said y, lj and nj, y and i, ě (said e or je,
   # as the reader's own language has it), and a stress that is not fixed.
-  - planned: { id: "isv-sound-differences", grammar: ["sound-differences", "hacek-letters"], words: 12 }
+  - decks: ["isv-sound-differences", "isv-grammar-sound-differences", "isv-grammar-hacek-letters", "*"]
+    words: 12
+    grammar: ["sound-differences", "hacek-letters"]
     listening_passages:
       - { id: "sounds-alike", text: { "en": "Pairs said one after the other: c and č, s and š, z and ž, l and lj" } }
     reading_passages:
@@ -168,21 +171,9 @@ units:
   # 3. The Cyrillic alphabet, after the first six word units (#554:
   # skipped by a learner who learns without it). Planned as grammar units
   # of 0 words until written (see the header).
-  - planned: { id: "isv-cyrillic-shared", grammar: "script-cyrillic-shared", words: 0 }
-    listening_passages:
-      - { id: "same-and-false-letters", text: { "en": "Letters that look and sound as in Latin, А (a), Е (e), К (k), М (m), О (o), Т (t), and the look-alikes that do not: В (v), Н (n), Р (r), С (s), У (u), Х (h)" } }
-    reading_passages:
-      - { id: "first-cyrillic-signs", text: { "en": "Short signs written in Cyrillic with these letters only: a metro sign, a taxi, a café" } }
-  - planned: { id: "isv-cyrillic-own", grammar: "script-cyrillic-own", words: 0 }
-    listening_passages:
-      - { id: "cyrillic-own-letters", text: { "en": "The letters with no Latin look-alike, each said with a known word: Б (b), Г (g), Д (d), Ж (ž), З (z), И (i), Л (l), П (p), Ф (f), Ц (c), Ч (č), Ш (š), and Є (ě), Ы (y), Ј (j), Љ (lj), Њ (nj), Џ (dž)" } }
-    reading_passages:
-      - { id: "letter-pairs-chart", text: { "en": "A chart of the Latin and Cyrillic alphabets side by side, one letter for one letter" } }
-  - planned: { id: "isv-cyrillic-reading", grammar: "script-cyrillic-reading", words: 0 }
-    listening_passages:
-      - { id: "known-words-in-cyrillic", text: { "en": "Known words heard, then found on a list written in Cyrillic: the family, the numbers, the questions" } }
-    reading_passages:
-      - { id: "two-script-notice", text: { "en": "A short notice printed twice, in Latin and in Cyrillic, as Interslavic sites often do" } }
+  - ["isv-script-cyrillic-shared"]
+  - ["isv-script-cyrillic-own"]
+  - ["isv-script-cyrillic-reading"]
   # 4. The core: about 200 common words, most common first (by judgement
   # until a corpus count is written).
   - decks: ["isv-about-me", "*"]
@@ -231,17 +222,23 @@ units:
   # ending and the adjective that agrees with it (novy dom, nova kniga,
   # novo selo), the plural, byti, the present, negation and questions, the
   # accusative with its animate row, then the possessives.
-  - planned: { id: "isv-grammar-gender", grammar: ["noun-gender", "adjective-agreement"] }
+  - decks: ["isv-grammar-noun-gender", "isv-grammar-adjective-agreement", "*"]
+    words: 0
+    grammar: ["noun-gender", "adjective-agreement"]
     listening_passages:
       - { id: "a-new-house", text: { "en": "Someone shows a new house, a new car and a new garden, each adjective agreeing with its noun" } }
     reading_passages:
       - { id: "gender-chart", text: { "en": "A chart of known nouns sorted by their endings: a consonant, -a, -o or -e" } }
-  - planned: { id: "isv-grammar-plural", grammar: ["nominative-plural"] }
+  - decks: ["isv-grammar-nominative-plural", "*"]
+    words: 0
+    grammar: ["nominative-plural"]
     listening_passages:
       - { id: "one-and-many", text: { "en": "A child counts what is on a table: one and many of each" } }
     reading_passages:
       - { id: "fruit-labels", text: { "en": "Labels on boxes of fruit, one and many" } }
-  - planned: { id: "isv-grammar-byti", grammar: ["byti-present"] }
+  - decks: ["isv-grammar-byti-present", "*"]
+    words: 0
+    grammar: ["byti-present"]
     listening_passages:
       - { id: "who-and-where", text: { "en": "Saying who someone is and where they are: jesm, jesi, jest, sut" } }
     reading_passages:
@@ -249,24 +246,32 @@ units:
   # The simplified conjugation: the present built from the infinitive by
   # a few regular patterns, the -e- verbs (dělati, piti) and the -i- verbs
   # (govoriti, viděti).
-  - planned: { id: "isv-grammar-present", grammar: ["present-e-verbs", "present-i-verbs"] }
+  - decks: ["isv-grammar-present-e-verbs", "isv-grammar-present-i-verbs", "*"]
+    words: 0
+    grammar: ["present-e-verbs", "present-i-verbs"]
     listening_passages:
       - { id: "what-we-do-now", text: { "en": "Friends say what they do now: each verb in the six persons" } }
     reading_passages:
       - { id: "conjugation-card", text: { "en": "A card showing how a known verb's present is built from its infinitive" } }
-  - planned: { id: "isv-grammar-negation-questions", grammar: ["negation-ne", "yes-no-questions"] }
+  - decks: ["isv-grammar-negation-ne", "isv-grammar-yes-no-questions", "*"]
+    words: 0
+    grammar: ["negation-ne", "yes-no-questions"]
     listening_passages:
       - { id: "yes-or-no", text: { "en": "Asking yes-or-no questions and answering da and ne" } }
     reading_passages:
       - { id: "quiz-card", text: { "en": "A short yes-or-no quiz on a café table" } }
   # The accusative, with its masculine animate row: vidim dom, but vidim
   # brata.
-  - planned: { id: "isv-grammar-accusative", grammar: ["accusative-singular", "accusative-animate"] }
+  - decks: ["isv-grammar-accusative-singular", "isv-grammar-accusative-animate", "*"]
+    words: 0
+    grammar: ["accusative-singular", "accusative-animate"]
     listening_passages:
       - { id: "who-sees-what", text: { "en": "Saying who sees, eats and buys what, the ending showing the object" } }
     reading_passages:
       - { id: "brother-and-house", text: { "en": "Short sentences in pairs: seeing a house and seeing a brother, where only the animate noun changes" } }
-  - planned: { id: "isv-grammar-possessives", grammar: ["possessive-pronouns"] }
+  - decks: ["isv-grammar-possessive-pronouns", "*"]
+    words: 0
+    grammar: ["possessive-pronouns"]
     listening_passages:
       - { id: "whose-is-it", text: { "en": "Sorting out whose bag, whose book and whose keys are on a table: moj, tvoj, naš, vaš" } }
     reading_passages:
@@ -304,7 +309,9 @@ units:
     reading_passages:
       - { id: "menu-card", text: { "en": "A restaurant menu card with dishes and prices" } }
   # The locative, after v and na: v domu, na stolu.
-  - planned: { id: "isv-grammar-locative", grammar: ["locative-singular", "prepositions-v-na"] }
+  - decks: ["isv-grammar-locative-singular", "isv-grammar-prepositions-v-na", "*"]
+    words: 0
+    grammar: ["locative-singular", "prepositions-v-na"]
     listening_passages:
       - { id: "where-it-is", text: { "en": "Saying where things and people are: in the house, on the table, at work" } }
     reading_passages:
@@ -323,7 +330,9 @@ units:
       - { id: "simple-map", text: { "en": "A simple map with a route in words" } }
   # The past: the l-form, by gender and number (dělal, dělala, dělali),
   # with byti or without it (ja jesm dělal, ja dělal).
-  - planned: { id: "isv-grammar-past", grammar: ["past-l-form"] }
+  - decks: ["isv-grammar-past-l-form", "*"]
+    words: 0
+    grammar: ["past-l-form"]
     listening_passages:
       - { id: "yesterday", text: { "en": "Saying what each person did yesterday, a man's and a woman's past apart" } }
     reading_passages:
@@ -342,7 +351,9 @@ units:
       - { id: "street-signs", text: { "en": "Signs along a street: pharmacy, school, bank, post office" } }
   # The genitive: of, from, without, and after a quantity (šalka kavy,
   # mnogo vody).
-  - planned: { id: "isv-grammar-genitive", grammar: ["genitive-singular", "genitive-of-quantity"] }
+  - decks: ["isv-grammar-genitive-singular", "isv-grammar-genitive-of-quantity", "*"]
+    words: 0
+    grammar: ["genitive-singular", "genitive-of-quantity"]
     listening_passages:
       - { id: "a-cup-of-coffee", text: { "en": "Ordering a cup of coffee, a glass of water and a piece of cake" } }
     reading_passages:
@@ -360,7 +371,9 @@ units:
     reading_passages:
       - { id: "opening-hours", text: { "en": "The opening hours on a shop door" } }
   # mogti, hotěti and musiti with an infinitive.
-  - planned: { id: "isv-grammar-modal-verbs", grammar: ["modal-infinitive"] }
+  - decks: ["isv-grammar-modal-infinitive", "*"]
+    words: 0
+    grammar: ["modal-infinitive"]
     listening_passages:
       - { id: "can-want-must", text: { "en": "Saying what you can, want and must do this weekend" } }
     reading_passages:
@@ -381,7 +394,9 @@ units:
     reading_passages:
       - { id: "daily-timetable", text: { "en": "A timetable for a day: wake, work, eat, sleep" } }
   # The dative: giving and telling to someone (dati bratu, pisati sestrě).
-  - planned: { id: "isv-grammar-dative", grammar: ["dative-singular"] }
+  - decks: ["isv-grammar-dative-singular", "*"]
+    words: 0
+    grammar: ["dative-singular"]
     listening_passages:
       - { id: "presents-for-everyone", text: { "en": "A family decides which present to give to whom" } }
     reading_passages:
@@ -393,7 +408,9 @@ units:
     reading_passages:
       - { id: "wall-calendar", text: { "en": "A wall calendar with appointments" } }
   # The instrumental: with, by means of, and after s, pod, nad, pred, za.
-  - planned: { id: "isv-grammar-instrumental", grammar: ["instrumental-singular", "prepositions-instrumental"] }
+  - decks: ["isv-grammar-instrumental-singular", "isv-grammar-prepositions-instrumental", "*"]
+    words: 0
+    grammar: ["instrumental-singular", "prepositions-instrumental"]
     listening_passages:
       - { id: "with-whom", text: { "en": "Saying who you go with, and what you write and travel with" } }
     reading_passages:
@@ -406,7 +423,9 @@ units:
       - { id: "shop-offer-sign", text: { "en": "A clothes shop's sign with its offers" } }
   # Aspect pairs over known verbs: the imperfective for a process, the
   # perfective for a finished whole (pisati, napisati; kupovati, kupiti).
-  - planned: { id: "isv-grammar-aspect", grammar: ["aspect-pairs", "perfective-prefixes"] }
+  - decks: ["isv-grammar-aspect-pairs", "isv-grammar-perfective-prefixes", "*"]
+    words: 0
+    grammar: ["aspect-pairs", "perfective-prefixes"]
     listening_passages:
       - { id: "writing-and-written", text: { "en": "Someone was writing a letter all evening, and finally wrote it" } }
     reading_passages:
@@ -425,7 +444,9 @@ units:
       - { id: "weather-message", text: { "en": "A message to a friend about the weather" } }
   # The future: budu with an imperfective infinitive, and a perfective's
   # present, which is its future (budu pisati; napišu).
-  - planned: { id: "isv-grammar-future", grammar: ["future-budu", "perfective-future"] }
+  - decks: ["isv-grammar-future-budu", "isv-grammar-perfective-future", "*"]
+    words: 0
+    grammar: ["future-budu", "perfective-future"]
     listening_passages:
       - { id: "tomorrow", text: { "en": "Saying what you will be doing tomorrow and what you will get done" } }
     reading_passages:
@@ -437,7 +458,9 @@ units:
     reading_passages:
       - { id: "lost-property-list", text: { "en": "A lost-property list at a railway station" } }
   # The vocative, the seventh case: calling someone (brate, sestro).
-  - planned: { id: "isv-grammar-vocative", grammar: ["vocative"] }
+  - decks: ["isv-grammar-vocative", "*"]
+    words: 0
+    grammar: ["vocative"]
     listening_passages:
       - { id: "calling-out", text: { "en": "Calling family members and friends to dinner by name" } }
     reading_passages:
@@ -450,13 +473,17 @@ units:
       - { id: "price-list", text: { "en": "A shop's price list and its offers" } }
   # Numbers with cases: two, three and four with one form, five and up
   # with the genitive plural.
-  - planned: { id: "isv-grammar-numerals-cases", grammar: ["numerals-with-cases"] }
+  - decks: ["isv-grammar-numerals-with-cases", "*"]
+    words: 0
+    grammar: ["numerals-with-cases"]
     listening_passages:
       - { id: "two-brothers-five-sisters", text: { "en": "Counting people and things at a party, from one to ten" } }
     reading_passages:
       - { id: "order-form", text: { "en": "An order form for a café: how many of each" } }
   # se and svoj, against him and his.
-  - planned: { id: "isv-grammar-reflexive", grammar: ["reflexive-se", "possessive-svoj"] }
+  - decks: ["isv-grammar-reflexive-se", "isv-grammar-possessive-svoj", "*"]
+    words: 0
+    grammar: ["reflexive-se", "possessive-svoj"]
     listening_passages:
       - { id: "getting-ready", text: { "en": "Saying what each person does to themselves in the morning: wash, dress" } }
     reading_passages:
@@ -473,7 +500,9 @@ units:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes a dish" } }
     reading_passages:
       - { id: "recipe-card", text: { "en": "A recipe card with its steps" } }
-  - planned: { id: "isv-grammar-imperative", grammar: ["imperative"] }
+  - decks: ["isv-grammar-imperative", "*"]
+    words: 0
+    grammar: ["imperative"]
     listening_passages:
       - { id: "class-instructions", text: { "en": "A teacher gives short instructions in class: sit, listen, write" } }
     reading_passages:
@@ -485,7 +514,9 @@ units:
     reading_passages:
       - { id: "class-timetable", text: { "en": "A school timetable" } }
   # The plural of every case, the six cases taught so far in the singular.
-  - planned: { id: "isv-grammar-plural-cases", grammar: ["plural-cases"] }
+  - decks: ["isv-grammar-plural-cases", "*"]
+    words: 0
+    grammar: ["plural-cases"]
     listening_passages:
       - { id: "in-the-shops", text: { "en": "Talking about the shops, the streets and the people in a town, all in the plural" } }
     reading_passages:
@@ -496,7 +527,9 @@ units:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they do at weekends" } }
     reading_passages:
       - { id: "club-poster", text: { "en": "A poster for a sports and music club" } }
-  - planned: { id: "isv-grammar-comparison", grammar: ["comparative", "superlative-naj"] }
+  - decks: ["isv-grammar-comparative", "isv-grammar-superlative-naj", "*"]
+    words: 0
+    grammar: ["comparative", "superlative-naj"]
     listening_passages:
       - { id: "which-is-better", text: { "en": "Two friends compare two phones: better, cheaper, the best" } }
     reading_passages:
@@ -509,7 +542,9 @@ units:
       - { id: "medicine-label", text: { "en": "The label on a packet of medicine" } }
   # Verbs of motion: going on foot and by vehicle, once and habitually
   # (idti, hoditi; jehati, jezditi), and their prefixes.
-  - planned: { id: "isv-grammar-motion-verbs", grammar: ["motion-verbs", "motion-prefixes"] }
+  - decks: ["isv-grammar-motion-verbs", "isv-grammar-motion-prefixes", "*"]
+    words: 0
+    grammar: ["motion-verbs", "motion-prefixes"]
     listening_passages:
       - { id: "walk-or-drive", text: { "en": "Saying where you are going now, where you go every day, and how" } }
     reading_passages:
@@ -527,7 +562,9 @@ units:
     reading_passages:
       - { id: "lost-and-found-notice", text: { "en": "A lost-and-found notice describing a bag" } }
   # The personal pronouns in every case: mene, mně, mnoju.
-  - planned: { id: "isv-grammar-pronoun-cases", grammar: ["personal-pronoun-cases"] }
+  - decks: ["isv-grammar-personal-pronoun-cases", "*"]
+    words: 0
+    grammar: ["personal-pronoun-cases"]
     listening_passages:
       - { id: "call-me-tomorrow", text: { "en": "Friends arrange who calls whom, who comes with whom, and who gives what to whom" } }
     reading_passages:
@@ -551,7 +588,9 @@ units:
     reading_passages:
       - { id: "train-timetable", text: { "en": "A train timetable and a platform notice" } }
   # i, a, ale, ili, and clauses with that and because.
-  - planned: { id: "isv-grammar-conjunctions", grammar: ["conjunctions", "subordinate-clauses"] }
+  - decks: ["isv-grammar-conjunctions", "isv-grammar-subordinate-clauses", "*"]
+    words: 0
+    grammar: ["conjunctions", "subordinate-clauses"]
     listening_passages:
       - { id: "because-and-but", text: { "en": "Saying why you are late, and that you are sorry" } }
     reading_passages:
@@ -591,7 +630,9 @@ units:
       - { id: "clinic-notice", text: { "en": "A notice at the clinic" } }
   # The conditional: by with the l-form (ja by dělal), for wishes and
   # polite requests.
-  - planned: { id: "isv-grammar-conditional", grammar: ["conditional-by"] }
+  - decks: ["isv-grammar-conditional-by", "*"]
+    words: 0
+    grammar: ["conditional-by"]
     listening_passages:
       - { id: "what-would-you-like", text: { "en": "Saying politely what you would like and what you would do" } }
     reading_passages:
@@ -604,7 +645,9 @@ units:
       - { id: "letter-to-a-friend", text: { "en": "A letter to a friend about worries and hopes" } }
   # The active participles: present (dělajuči) and past (dělavši), as
   # adjectives.
-  - planned: { id: "isv-grammar-participles-active", grammar: ["participle-present-active", "participle-past-active"] }
+  - decks: ["isv-grammar-participle-present-active", "isv-grammar-participle-past-active", "*"]
+    words: 0
+    grammar: ["participle-present-active", "participle-past-active"]
     listening_passages:
       - { id: "the-sleeping-child", text: { "en": "Describing people by what they are doing and what they have done" } }
     reading_passages:
@@ -622,7 +665,9 @@ units:
     reading_passages:
       - { id: "readers-letters", text: { "en": "Two short letters to a magazine" } }
   # The passive participle (pisany, napisany) and the passive with byti.
-  - planned: { id: "isv-grammar-passive", grammar: ["participle-passive", "passive-byti"] }
+  - decks: ["isv-grammar-participle-passive", "isv-grammar-passive-byti", "*"]
+    words: 0
+    grammar: ["participle-passive", "passive-byti"]
     listening_passages:
       - { id: "it-was-built", text: { "en": "A guide says when a bridge was built and by whom" } }
     reading_passages:
@@ -634,7 +679,9 @@ units:
     reading_passages:
       - { id: "itinerary", text: { "en": "A two-day trip itinerary" } }
   # Relative clauses with ktory in every case, and with kde and kogda.
-  - planned: { id: "isv-grammar-relative-clauses", grammar: ["relative-ktory"] }
+  - decks: ["isv-grammar-relative-ktory", "*"]
+    words: 0
+    grammar: ["relative-ktory"]
     listening_passages:
       - { id: "the-woman-who-came", text: { "en": "Describing people by what they did: the one who came, the one whose bag was lost" } }
     reading_passages:
@@ -652,7 +699,9 @@ units:
     reading_passages:
       - { id: "form-instructions", text: { "en": "Instructions on an application form" } }
   # The verbal noun in -nje over known verbs (čitati, čitanje).
-  - planned: { id: "isv-grammar-verbal-nouns", grammar: ["verbal-noun-nje"] }
+  - decks: ["isv-grammar-verbal-noun-nje", "*"]
+    words: 0
+    grammar: ["verbal-noun-nje"]
     listening_passages:
       - { id: "reading-and-swimming", text: { "en": "Friends say which activities they like: reading, swimming, cooking" } }
     reading_passages:
@@ -670,7 +719,9 @@ units:
     reading_passages:
       - { id: "job-advert", text: { "en": "A job advert" } }
   # What someone said and asked: indirect speech and indirect questions.
-  - planned: { id: "isv-grammar-reported-speech", grammar: ["reported-speech", "indirect-questions"] }
+  - decks: ["isv-grammar-reported-speech", "isv-grammar-indirect-questions", "*"]
+    words: 0
+    grammar: ["reported-speech", "indirect-questions"]
     listening_passages:
       - { id: "he-said-that", text: { "en": "Telling someone what a third person said and asked" } }
     reading_passages:
@@ -689,7 +740,9 @@ units:
       - { id: "film-review", text: { "en": "A short film review" } }
   # The participles as adverbs: doing one thing while or after doing
   # another.
-  - planned: { id: "isv-grammar-adverbial-participles", grammar: ["adverbial-participles"] }
+  - decks: ["isv-grammar-adverbial-participles", "*"]
+    words: 0
+    grammar: ["adverbial-participles"]
     listening_passages:
       - { id: "having-eaten", text: { "en": "Telling the steps of an evening: having eaten, walking home" } }
     reading_passages:
@@ -708,7 +761,9 @@ units:
       - { id: "museum-card", text: { "en": "A museum card about Cyril and Methodius and the first Slavic alphabet" } }
   # Word building over known roots: people and places (učitelj, -nik,
   # -ka, -ica), and the diminutives.
-  - planned: { id: "isv-grammar-word-formation", grammar: ["noun-suffixes", "diminutives"] }
+  - decks: ["isv-grammar-noun-suffixes", "isv-grammar-diminutives", "*"]
+    words: 0
+    grammar: ["noun-suffixes", "diminutives"]
     listening_passages:
       - { id: "who-works-where", text: { "en": "Children guess who works where, from the words for what they do" } }
     reading_passages:
@@ -720,7 +775,9 @@ units:
     reading_passages:
       - { id: "festival-invitation", text: { "en": "An invitation to a festival meal" } }
   # Conditions: ako for what may be, ako with by for what is not so.
-  - planned: { id: "isv-grammar-conditions", grammar: ["real-conditions", "unreal-conditions"] }
+  - decks: ["isv-grammar-real-conditions", "isv-grammar-unreal-conditions", "*"]
+    words: 0
+    grammar: ["real-conditions", "unreal-conditions"]
     listening_passages:
       - { id: "rain-plans", text: { "en": "A friend's plans if it rains, and what they would do if it did not" } }
     reading_passages:
@@ -739,7 +796,9 @@ units:
       - { id: "thank-you-note", text: { "en": "A thank-you note to a neighbour" } }
   # The secondary imperfectives, made back from prefixed perfectives
   # (prepisati, prepisyvati).
-  - planned: { id: "isv-grammar-secondary-imperfectives", grammar: ["secondary-imperfectives"] }
+  - decks: ["isv-grammar-secondary-imperfectives", "*"]
+    words: 0
+    grammar: ["secondary-imperfectives"]
     listening_passages:
       - { id: "copying-notes", text: { "en": "A student says what she rewrote once and what she rewrites every week" } }
     reading_passages:
@@ -757,7 +816,9 @@ units:
     reading_passages:
       - { id: "safety-notice", text: { "en": "A safety notice in a building" } }
   # někto, něčto, nikto, ničto, and the double negative (nikto ne).
-  - planned: { id: "isv-grammar-indefinite-pronouns", grammar: ["indefinite-pronouns", "negative-pronouns"] }
+  - decks: ["isv-grammar-indefinite-pronouns", "isv-grammar-negative-pronouns", "*"]
+    words: 0
+    grammar: ["indefinite-pronouns", "negative-pronouns"]
     listening_passages:
       - { id: "someone-no-one", text: { "en": "Looking for a lost cat: someone saw it somewhere, nobody saw it" } }
     reading_passages:
@@ -809,7 +870,9 @@ units:
   # The variant forms a reader meets: the same word or ending as written
   # by speakers of different Slavic languages, and the naturalistic
   # spellings beside the standard, read but not produced.
-  - planned: { id: "isv-grammar-variant-forms", grammar: ["variant-forms"] }
+  - decks: ["isv-grammar-variant-forms", "*"]
+    words: 0
+    grammar: ["variant-forms"]
     listening_passages:
       - { id: "two-speakers-one-language", text: { "en": "A Czech and a Serbian speaker say the same thing in Interslavic, each with some words of their own" } }
     reading_passages:

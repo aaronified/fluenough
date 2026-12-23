@@ -1,0 +1,39 @@
+schema: 1
+id: "isv-grammar-locative-singular"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nom", "loc"]
+  entries:
+    - lemma: "jezyk"
+      forms: { "nom": "jezyk", "loc": "jezyku" }
+    - lemma: "država"
+      key: "drzhava"
+      forms: { "nom": "država", "loc": "državě" }
+    - lemma: "grad"
+      forms: { "nom": "grad", "loc": "gradu" }
+    - lemma: "rok"
+      forms: { "nom": "rok", "loc": "roku" }
+    - lemma: "čas"
+      key: "chas"
+      forms: { "nom": "čas", "loc": "času" }
+    - lemma: "narod"
+      forms: { "nom": "narod", "loc": "narodu" }
+    - lemma: "čest"
+      key: "chest"
+      forms: { "nom": "čest", "loc": "česti" }
+    - lemma: "dom"
+      forms: { "nom": "dom", "loc": "domu" }
+    - lemma: "žena"
+      key: "zhena"
+      forms: { "nom": "žena", "loc": "ženě" }
+    - lemma: "naseljenje"
+      forms: { "nom": "naseljenje", "loc": "naseljenju" }
+    - lemma: "voda"
+      forms: { "nom": "voda", "loc": "vodě" }
+    - lemma: "ryba"
+      forms: { "nom": "ryba", "loc": "rybě" }

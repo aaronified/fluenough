@@ -1,0 +1,33 @@
+schema: 1
+id: "isv-grammar-secondary-imperfectives"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["inf", "on"]
+  entries:
+    - lemma: "prěpisati"
+      key: "prjepisati"
+      forms: { "inf": "prěpisyvati", "on": "prěpisyvaje" }
+    - lemma: "zapisati"
+      forms: { "inf": "zapisyvati", "on": "zapisyvaje" }
+    - lemma: "opisati"
+      forms: { "inf": "opisyvati", "on": "opisyvaje" }
+    - lemma: "dokazati"
+      forms: { "inf": "dokazyvati", "on": "dokazyvaje" }
+    - lemma: "pokazati"
+      forms: { "inf": "pokazyvati", "on": "pokazyvaje" }
+    - lemma: "uznati"
+      forms: { "inf": "uznavati", "on": "uznavaje" }
+    - lemma: "odkryti"
+      forms: { "inf": "odkryvati", "on": "odkryvaje" }
+    - lemma: "prědati"
+      key: "prjedati"
+      forms: { "inf": "prědavati", "on": "prědavaje" }
+    - lemma: "ukazati"
+      forms: { "inf": "ukazyvati", "on": "ukazyvaje" }
+    - lemma: "razkazati"
+      forms: { "inf": "razkazyvati", "on": "razkazyvaje" }

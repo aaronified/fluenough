@@ -1,0 +1,24 @@
+schema: 1
+id: "isv-en-grammar-motion-verbs"
+kind: "layer"
+core: "isv-grammar-motion-verbs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verbs of motion"
+description: "Verbs of motion come in pairs: one way once (idti), or many times and back (hoditi). Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Verbs of motion"
+  slot_name: "way of going"
+  slots: { "one": "once, one way (he/she)", "many": "habitually (he/she)" }
+  entries:
+    "idti": "go"
+    "jehati": "go (by transport); ride"
+    "bjegti": "run"
+    "letjeti": "fly"
+    "nesti": "carry (on foot); bear"
+    "plyvti": "swim; float"
+    "vesti": "lead"
+    "vezti": "transport; carry (by vehicle)"
+  notes: "Verbs of motion come in pairs: one way once (idti), or many times and back (hoditi)."

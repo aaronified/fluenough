@@ -1,0 +1,34 @@
+schema: 1
+id: "isv-grammar-subordinate-clauses"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "byti"
+      forms: { "s": "Tom je rěkl, že jest poranjeny.", "c": "Том је рєкл, же јест порањены." }
+    - lemma: "ja"
+      forms: { "s": "Ja jesm myslil, že ty ljubiš zabavy.", "c": "Ја јесм мыслил, же ты љубиш забавы." }
+    - lemma: "mysliti"
+      forms: { "s": "Ja jesm myslil, že vy ljubite zabavy.", "c": "Ја јесм мыслил, же вы љубите забавы." }
+    - lemma: "ty"
+      forms: { "s": "Ja jesm myslila, že ty ljubiš zabavy.", "c": "Ја јесм мыслила, же ты љубиш забавы." }
+    - lemma: "vy"
+      forms: { "s": "Ja jesm myslila, že vy ljubite zabavy.", "c": "Ја јесм мыслила, же вы љубите забавы." }
+    - lemma: "ona"
+      forms: { "s": "Ona kazala, že jej sad jest krasny.", "c": "Она казала, же јеј сад јест красны." }
+    - lemma: "děte"
+      key: "djete"
+      forms: { "s": "Děti često obvinjajut sebe, kogda jih roditelji razvodet se.", "c": "Дєти често обвињајут себе, когда јих родитељи разводет се." }
+    - lemma: "dost"
+      forms: { "s": "Ja jesm dost ista, že Tom ne ljubi me.", "c": "Ја јесм дост иста, же Том не љуби ме." }
+    - lemma: "ne"
+      forms: { "s": "Ja jesm dost isty, že Tom ne ljubi me.", "c": "Ја јесм дост исты, же Том не љуби ме." }
+    - lemma: "pověděti"
+      key: "povjedjeti"
+      forms: { "s": "Tom je pověděl mně, že bude glasovati on za Meri.", "c": "Том је повєдєл мнє, же буде гласовати он за Мери." }

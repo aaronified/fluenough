@@ -11,7 +11,13 @@ unverified. A speaker should check, above all:
 - the unit each word was put in (chosen by judgement from the English gloss);
 - the notes, which restate the source's declension and conjugation tables;
 - the IPA and Cyrillic spelling, derived from the Latin spelling by rule;
-- the words of the False friends unit.
+- the words of the False friends unit;
+- the grammar tables: forms are copied from the source's tables or headwords,
+  but which verb pairs, prefixed verbs, diminutives and derived nouns go
+  together was chosen by judgement, and the phrases built from two table
+  forms (the future with budu, the conditional with by) follow the source;
+- the Tatoeba sentences (authors rul and Fitiko) in the sentence tables, and
+  whether each shows its topic.
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|

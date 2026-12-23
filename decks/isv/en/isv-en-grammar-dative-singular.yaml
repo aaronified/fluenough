@@ -1,0 +1,28 @@
+schema: 1
+id: "isv-en-grammar-dative-singular"
+kind: "layer"
+core: "isv-grammar-dative-singular"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The dative: to someone"
+description: "The person something is given or said to is in the dative. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "The dative: to someone"
+  slot_name: "case"
+  slots: { "sg": "to one", "pl": "to several" }
+  entries:
+    "drzhava": "state; country"
+    "chlovjek": "human being"
+    "chest": "part"
+    "shkola": "school"
+    "vojak": "soldier; warrior"
+    "zhena": "woman"
+    "otec": "father"
+    "strana": "side"
+    "voda": "water"
+    "ryba": "fish"
+    "brat": "brother"
+    "mati": "mother"
+  notes: "The person something is given or said to is in the dative."

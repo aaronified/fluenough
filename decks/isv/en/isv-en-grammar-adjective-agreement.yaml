@@ -1,0 +1,28 @@
+schema: 1
+id: "isv-en-grammar-adjective-agreement"
+kind: "layer"
+core: "isv-grammar-adjective-agreement"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Adjective endings by gender"
+description: "An adjective ends in -y or -i for a masculine noun, -a for a feminine one and -o or -e for a neuter one. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Adjective endings by gender"
+  slot_name: "gender"
+  slots: { "m": "masculine", "f": "feminine", "n": "neuter" }
+  entries:
+    "veliky": "big; large; great"
+    "novy": "new"
+    "iny": "other; another; different"
+    "chrny": "black"
+    "razny": "different; various"
+    "dobry": "good"
+    "stary": "old"
+    "silny": "strong"
+    "krasivy": "beautiful"
+    "zhivy": "lively; alive; living"
+    "vazhny": "important"
+    "cjely": "whole; entire; intact"
+  notes: "An adjective ends in -y or -i for a masculine noun, -a for a feminine one and -o or -e for a neuter one."

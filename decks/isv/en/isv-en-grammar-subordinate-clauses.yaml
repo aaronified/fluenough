@@ -1,0 +1,26 @@
+schema: 1
+id: "isv-en-grammar-subordinate-clauses"
+kind: "layer"
+core: "isv-grammar-subordinate-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Clauses with that, because and when"
+description: "že means that, ibo because and kogda when. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+tags: ["unreviewed"]
+pattern:
+  name: "Clauses with that, because and when"
+  slot_name: "script"
+  slots: { "s": "in Latin letters", "c": "in Cyrillic" }
+  entries:
+    "byti": "Tom said he was wounded."
+    "ja": "I thought you liked parties."
+    "mysliti": "I thought you liked parties."
+    "ty": "I thought you liked parties."
+    "vy": "I thought you liked parties."
+    "ona": "She said her garden was pretty."
+    "djete": "Children often blame themselves when their parents divorce."
+    "dost": "I'm pretty sure that Tom doesn't like me."
+    "ne": "I'm pretty sure that Tom doesn't like me."
+    "povjedjeti": "Tom told me he'd vote for Mary."
+  notes: "že means that, ibo because and kogda when."

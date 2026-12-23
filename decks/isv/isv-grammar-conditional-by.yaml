@@ -1,0 +1,33 @@
+schema: 1
+id: "isv-grammar-conditional-by"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["m", "f", "n"]
+  entries:
+    - lemma: "mogti"
+      forms: { "m": "by mogl", "f": "by mogla", "n": "by moglo" }
+    - lemma: "ljubiti"
+      forms: { "m": "by ljubil", "f": "by ljubila", "n": "by ljubilo" }
+    - lemma: "koristati"
+      forms: { "m": "by koristal", "f": "by koristala", "n": "by koristalo" }
+    - lemma: "znati"
+      forms: { "m": "by znal", "f": "by znala", "n": "by znalo" }
+    - lemma: "dati"
+      forms: { "m": "by dal", "f": "by dala", "n": "by dalo" }
+    - lemma: "govoriti"
+      forms: { "m": "by govoril", "f": "by govorila", "n": "by govorilo" }
+    - lemma: "žiti"
+      key: "zhiti"
+      forms: { "m": "by žil", "f": "by žila", "n": "by žilo" }
+    - lemma: "pomogti"
+      forms: { "m": "by pomogl", "f": "by pomogla", "n": "by pomoglo" }
+    - lemma: "stati"
+      forms: { "m": "by stal", "f": "by stala", "n": "by stalo" }
+    - lemma: "hotěti"
+      key: "hotjeti"
+      forms: { "m": "by hotěl", "f": "by hotěla", "n": "by hotělo" }

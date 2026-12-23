@@ -1,0 +1,26 @@
+schema: 1
+id: "isv-en-grammar-negation-ne"
+kind: "layer"
+core: "isv-grammar-negation-ne"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Negation with ne"
+description: "ne before the verb makes it negative: ne znam. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+tags: ["unreviewed"]
+pattern:
+  name: "Negation with ne"
+  slot_name: "script"
+  slots: { "s": "in Latin letters", "c": "in Cyrillic" }
+  entries:
+    "ne": "Don't whisper!"
+    "ja": "I am not eating."
+    "znati": "I don't know."
+    "my": "We don't fly."
+    "gledjeti": "Don't look inside."
+    "jesti": "Don't eat meat!"
+    "ona": "She isn't going."
+    "zhena": "The woman doesn't work."
+    "byti": "France isn't Paris."
+    "govoriti": "I don't speak Japanese."
+  notes: "ne before the verb makes it negative: ne znam."

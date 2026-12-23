@@ -1,0 +1,23 @@
+schema: 1
+id: "isv-grammar-perfective-prefixes"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["na", "za", "po", "prě", "od", "pri"]
+  entries:
+    - lemma: "pisati"
+      forms: { "na": "napisati", "za": "zapisati", "po": null, "prě": "prěpisati", "od": "odpisati", "pri": "pripisati" }
+    - lemma: "dělati"
+      key: "djelati"
+      forms: { "na": "nadělati", "za": null, "po": null, "prě": null, "od": null, "pri": "pridělati" }
+    - lemma: "učiti"
+      key: "uchiti"
+      forms: { "na": "naučiti", "za": null, "po": null, "prě": null, "od": "odučiti", "pri": null }
+    - lemma: "dati"
+      forms: { "na": "nadati", "za": "zadati", "po": "podati", "prě": "prědati", "od": "oddati", "pri": "pridati" }
+    - lemma: "brati"
+      forms: { "na": "nabrati", "za": "zabrati", "po": null, "prě": null, "od": "odbrati", "pri": null }

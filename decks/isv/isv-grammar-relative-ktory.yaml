@@ -1,0 +1,21 @@
+schema: 1
+id: "isv-grammar-relative-ktory"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "ono"
+      forms: { "s": "Ono znaje, kde my živemo.", "c": "Оно знаје, кде мы живемо." }
+    - lemma: "ja"
+      forms: { "s": "Ja jesm jedina osoba ktora rabotaje dnes!", "c": "Ја јесм једина особа ктора работаје днес!" }
+    - lemma: "děte"
+      key: "djete"
+      forms: { "s": "Děti često obvinjajut sebe, kogda jih roditelji razvodet se.", "c": "Дєти често обвињајут себе, когда јих родитељи разводет се." }
+    - lemma: "byti"
+      forms: { "s": "Kendo jest japonska bojeva umětnost, ktora koristaje bambusove meče i zaščitny pancyr.", "c": "Кендо јест јапонска бојева умєтност, ктора користаје бамбусове мече и зашчитны панцыр." }

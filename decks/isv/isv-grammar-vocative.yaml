@@ -1,0 +1,33 @@
+schema: 1
+id: "isv-grammar-vocative"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nom", "voc"]
+  entries:
+    - lemma: "člověk"
+      key: "chlovjek"
+      forms: { "nom": "člověk", "voc": "člověče" }
+    - lemma: "kot"
+      forms: { "nom": "kot", "voc": "kote" }
+    - lemma: "vojak"
+      forms: { "nom": "vojak", "voc": "vojače" }
+    - lemma: "otec"
+      forms: { "nom": "otec", "voc": "otče" }
+    - lemma: "brat"
+      forms: { "nom": "brat", "voc": "brate" }
+    - lemma: "mati"
+      forms: { "nom": "mati", "voc": "mati" }
+    - lemma: "drug"
+      forms: { "nom": "drug", "voc": "druže" }
+    - lemma: "pes"
+      forms: { "nom": "pes", "voc": "pese" }
+    - lemma: "syn"
+      forms: { "nom": "syn", "voc": "syne" }
+    - lemma: "muž"
+      key: "muzh"
+      forms: { "nom": "muž", "voc": "mužu" }

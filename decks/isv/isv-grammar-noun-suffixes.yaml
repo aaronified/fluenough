@@ -1,0 +1,36 @@
+schema: 1
+id: "isv-grammar-noun-suffixes"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["one", "many"]
+  entries:
+    - lemma: "učiti"
+      key: "uchiti"
+      forms: { "one": "učitelj", "many": "učitelji" }
+    - lemma: "pisati"
+      forms: { "one": "pisatelj", "many": "pisatelji" }
+    - lemma: "čitati"
+      key: "chitati"
+      forms: { "one": "čitatelj", "many": "čitatelji" }
+    - lemma: "prodati"
+      forms: { "one": "prodavec", "many": "prodavci" }
+    - lemma: "kupiti"
+      forms: { "one": "kupec", "many": "kupci" }
+    - lemma: "loviti"
+      forms: { "one": "lovec", "many": "lovci" }
+    - lemma: "voditi"
+      forms: { "one": "voditelj", "many": "voditelji" }
+    - lemma: "gledati"
+      forms: { "one": "gledač", "many": "gledači" }
+    - lemma: "igrati"
+      forms: { "one": "igrač", "many": "igrači" }
+    - lemma: "izslědovati"
+      key: "izsljedovati"
+      forms: { "one": "izslědovatelj", "many": "izslědovatelji" }
+    - lemma: "osnovati"
+      forms: { "one": "osnovatelj", "many": "osnovatelji" }

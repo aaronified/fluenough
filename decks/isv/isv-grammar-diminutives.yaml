@@ -1,0 +1,29 @@
+schema: 1
+id: "isv-grammar-diminutives"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["one", "many"]
+  entries:
+    - lemma: "katka"
+      forms: { "one": "katočka", "many": "katočky" }
+    - lemma: "dom"
+      forms: { "one": "domče", "many": "domča" }
+    - lemma: "kot"
+      forms: { "one": "kotka", "many": "kotky" }
+    - lemma: "medvěd"
+      key: "medvjed"
+      forms: { "one": "medvědik", "many": "medvědiky" }
+    - lemma: "děte"
+      key: "djete"
+      forms: { "one": "dětetko", "many": "dětetka" }
+    - lemma: "ptica"
+      forms: { "one": "ptička", "many": "ptičky" }
+    - lemma: "ruka"
+      forms: { "one": "ručka", "many": "ručky" }
+    - lemma: "glava"
+      forms: { "one": "glavica", "many": "glavice" }

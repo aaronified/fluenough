@@ -1,0 +1,26 @@
+schema: 1
+id: "isv-en-grammar-yes-no-questions"
+kind: "layer"
+core: "isv-grammar-yes-no-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Yes and no questions with li"
+description: "A yes-or-no question puts li after the word asked about, or is told by the voice alone. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+tags: ["unreviewed"]
+pattern:
+  name: "Yes and no questions with li"
+  slot_name: "script"
+  slots: { "s": "in Latin letters", "c": "in Cyrillic" }
+  entries:
+    "li": "Is it helping?"
+    "byti": "Will you attack?"
+    "ty": "Will you attack?"
+    "ja": "Am I a sailor?"
+    "zautra": "Is tomorrow Thursday?"
+    "mogti": "Can I help?"
+    "my": "Can we help?"
+    "vy": "Can you help?"
+    "pomogti": "Can you help?"
+    "nositi": "Do you carry weapons?"
+  notes: "A yes-or-no question puts li after the word asked about, or is told by the voice alone."

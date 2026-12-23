@@ -1,0 +1,38 @@
+schema: 1
+id: "isv-grammar-verbal-noun-nje"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["vn", "gen"]
+  entries:
+    - lemma: "mogti"
+      forms: { "vn": "moženje", "gen": null }
+    - lemma: "ljubiti"
+      forms: { "vn": "ljubjenje", "gen": null }
+    - lemma: "koristati"
+      forms: { "vn": "koristanje", "gen": null }
+    - lemma: "znati"
+      forms: { "vn": "znanje", "gen": "znanja" }
+    - lemma: "dati"
+      forms: { "vn": "danje", "gen": null }
+    - lemma: "govoriti"
+      forms: { "vn": "govorjenje", "gen": null }
+    - lemma: "pomogti"
+      forms: { "vn": "pomoženje", "gen": null }
+    - lemma: "stati"
+      forms: { "vn": "stanje", "gen": "stanja" }
+    - lemma: "hotěti"
+      key: "hotjeti"
+      forms: { "vn": "hotěnje", "gen": null }
+    - lemma: "jesti"
+      forms: { "vn": "jedenje", "gen": "jedenja" }
+    - lemma: "htěti"
+      key: "htjeti"
+      forms: { "vn": "htěnje", "gen": null }
+    - lemma: "razuměti"
+      key: "razumjeti"
+      forms: { "vn": "razuměnje", "gen": null }

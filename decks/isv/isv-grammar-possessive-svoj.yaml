@@ -1,0 +1,32 @@
+schema: 1
+id: "isv-grammar-possessive-svoj"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "otec"
+      forms: { "s": "Slušaj svojego otca.", "c": "Слушај својего отца." }
+    - lemma: "mati"
+      forms: { "s": "Slušaj svoju mati.", "c": "Слушај своју мати." }
+    - lemma: "dati"
+      forms: { "s": "Daj mně svoje oružje.", "c": "Дај мнє своје оружје." }
+    - lemma: "ja"
+      forms: { "s": "Ja ljubju svoju mamy.", "c": "Ја љубју своју мамы." }
+    - lemma: "svoj"
+      forms: { "s": "Tom prěměnil svoj podhod.", "c": "Том прємєнил свој подход." }
+    - lemma: "byti"
+      forms: { "s": "Ja jesm sjedl svoj limon.", "c": "Ја јесм сједл свој лимон." }
+    - lemma: "limon"
+      forms: { "s": "Ja jesm sjedla svoj limon.", "c": "Ја јесм сједла свој лимон." }
+    - lemma: "my"
+      forms: { "s": "My jesmo nastrajali svoje gitary.", "c": "Мы јесмо настрајали своје гитары." }
+    - lemma: "on"
+      forms: { "s": "On je priznal svoju poražku.", "c": "Он је признал своју поражку." }
+    - lemma: "iskati"
+      forms: { "s": "Ja išču pod stolkě svoje obuvke.", "c": "Ја ишчу под столкє своје обувке." }

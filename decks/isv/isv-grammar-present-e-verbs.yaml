@@ -1,0 +1,30 @@
+schema: 1
+id: "isv-grammar-present-e-verbs"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ja", "ty", "on", "my", "vy", "oni"]
+  entries:
+    - lemma: "mogti"
+      forms: { "ja": "mogu", "ty": "možeš", "on": "može", "my": "možemo", "vy": "možete", "oni": "mogut" }
+    - lemma: "znati"
+      forms: { "ja": "znaju", "ty": "znaješ", "on": "znaje", "my": "znajemo", "vy": "znajete", "oni": "znajut" }
+    - lemma: "žiti"
+      key: "zhiti"
+      forms: { "ja": "živu", "ty": "živeš", "on": "žive", "my": "živemo", "vy": "živete", "oni": "živut" }
+    - lemma: "pomogti"
+      forms: { "ja": "pomogu", "ty": "pomožeš", "on": "pomože", "my": "pomožemo", "vy": "pomožete", "oni": "pomogut" }
+    - lemma: "hotěti"
+      key: "hotjeti"
+      forms: { "ja": "hoču", "ty": "hočeš", "on": "hoče", "my": "hočemo", "vy": "hočete", "oni": "hočut" }
+    - lemma: "jesti"
+      forms: { "ja": "jem", "ty": "ješ", "on": "je", "my": "jemo", "vy": "jete", "oni": "jedut" }
+    - lemma: "razuměti"
+      key: "razumjeti"
+      forms: { "ja": "razuměju", "ty": "razuměješ", "on": "razuměje", "my": "razumějemo", "vy": "razumějete", "oni": "razumějut" }
+    - lemma: "pisati"
+      forms: { "ja": "pišu", "ty": "pišeš", "on": "piše", "my": "pišemo", "vy": "pišete", "oni": "pišut" }

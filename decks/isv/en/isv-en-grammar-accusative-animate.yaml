@@ -1,0 +1,28 @@
+schema: 1
+id: "isv-en-grammar-accusative-animate"
+kind: "layer"
+core: "isv-grammar-accusative-animate"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The accusative of living masculines"
+description: "A masculine noun for a person or an animal takes the ending of the genitive in the accusative: brat, but vidim brata. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "The accusative of living masculines"
+  slot_name: "case"
+  slots: { "nom": "naming", "acc": "as the object (vidim ...)" }
+  entries:
+    "chlovjek": "human being"
+    "otec": "father"
+    "brat": "brother"
+    "drug": "friend"
+    "pes": "dog"
+    "syn": "son"
+    "muzh": "man"
+    "ljuby": "darling; sweetheart"
+    "roditelj": "parent"
+    "konj": "horse"
+    "prijatelj": "friend; boyfriend"
+    "student": "student"
+  notes: "A masculine noun for a person or an animal takes the ending of the genitive in the accusative: brat, but vidim brata."

@@ -1,0 +1,26 @@
+schema: 1
+id: "isv-en-grammar-possessive-pronouns"
+kind: "layer"
+core: "isv-grammar-possessive-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Whose it is: moj, tvoj, naš, vaš"
+description: "A possessive agrees with the thing owned: moj dom, moja kniga, moje selo. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+tags: ["unreviewed"]
+pattern:
+  name: "Whose it is: moj, tvoj, naš, vaš"
+  slot_name: "script"
+  slots: { "s": "in Latin letters", "c": "in Cyrillic" }
+  entries:
+    "zhena": "Does your wife work?"
+    "byti": "John is eating your banana."
+    "kde": "Where is my water?"
+    "moj": "Where's my backpack?"
+    "ime": "My name is Jack."
+    "jezyk": "There's no language like ours."
+    "on": "He took our money."
+    "ona": "She's our queen."
+    "vzeti": "She took my money."
+    "tvoj": "Tom is your enemy."
+  notes: "A possessive agrees with the thing owned: moj dom, moja kniga, moje selo."

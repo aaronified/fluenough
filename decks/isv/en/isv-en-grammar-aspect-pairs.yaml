@@ -1,0 +1,23 @@
+schema: 1
+id: "isv-en-grammar-aspect-pairs"
+kind: "layer"
+core: "isv-grammar-aspect-pairs"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Aspect pairs"
+description: "The imperfective verb is for the process (pisati), the perfective for the finished whole (napisati). Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Aspect pairs"
+  slot_name: "form"
+  slots: { "inf": "the perfective", "on": "the perfective, he/she" }
+  entries:
+    "pisati": "write"
+    "piti": "drink"
+    "prodavati": "sell"
+    "davati": "give"
+    "brati": "take"
+    "gledati": "look; watch; look at"
+    "slyshati": "hear"
+  notes: "The imperfective verb is for the process (pisati), the perfective for the finished whole (napisati)."

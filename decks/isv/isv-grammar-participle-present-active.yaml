@@ -1,0 +1,35 @@
+schema: 1
+id: "isv-grammar-participle-present-active"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["m", "f", "n"]
+  entries:
+    - lemma: "mogti"
+      forms: { "m": "moguči", "f": "moguča", "n": "moguče" }
+    - lemma: "ljubiti"
+      forms: { "m": "ljubeči", "f": "ljubeča", "n": "ljubeče" }
+    - lemma: "koristati"
+      forms: { "m": "koristajuči", "f": "koristajuča", "n": "koristajuče" }
+    - lemma: "znati"
+      forms: { "m": "znajuči", "f": "znajuča", "n": "znajuče" }
+    - lemma: "govoriti"
+      forms: { "m": "govoreči", "f": "govoreča", "n": "govoreče" }
+    - lemma: "žiti"
+      key: "zhiti"
+      forms: { "m": "živuči", "f": "živuča", "n": "živuče" }
+    - lemma: "hotěti"
+      key: "hotjeti"
+      forms: { "m": "hočuči", "f": "hočuča", "n": "hočuče" }
+    - lemma: "jesti"
+      forms: { "m": "jeduči", "f": "jeduča", "n": "jeduče" }
+    - lemma: "htěti"
+      key: "htjeti"
+      forms: { "m": "hčuči", "f": "hčuča", "n": "hčuče" }
+    - lemma: "razuměti"
+      key: "razumjeti"
+      forms: { "m": "razumějuči", "f": "razumějuča", "n": "razumějuče" }
