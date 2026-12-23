@@ -18,7 +18,6 @@ Facets a deck builder doubts, for a Khasi reviewer. See [README](README.md). Row
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
-| kha-1021 | sentences-2 | meaning | Tatoeba gives You're dishonest; Wiktionary glosses sla as leaf | Sonnet builder (kha completion) | 2026-12-23 |
 | kha-1027 | sentences-2 | meaning | Tatoeba gives She had a lot of respect for him; check the tense and the sense | Sonnet builder (kha completion) | 2026-12-23 |
 | kha-1026 | sentences-2 | meaning | Tatoeba gives He's not a girl; the pronoun um with a feminine noun is unclear to the builder | Sonnet builder (kha completion) | 2026-12-23 |
 | kha-1017 | sentences-2 | meaning | Tatoeba gives Dead as a question; lah may mean past or can here | Sonnet builder (kha completion) | 2026-12-23 |
