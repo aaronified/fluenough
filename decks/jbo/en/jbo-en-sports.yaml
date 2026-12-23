@@ -1,0 +1,50 @@
+schema: 1
+id: "jbo-en-sports"
+kind: "layer"
+core: "jbo-sports"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sports: games, teams, matches and medals"
+license: "CC-BY-SA-4.0"
+description: "Sports: games, teams, matches and medals: jivna, kanjunla, brabaktu, talsa, randa, farvi. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-1494":
+    native: "compete"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): compete; x1 competes/vies with opponent x2 in contest/competition x3 (event) for gain x4; x1 rivals x2. Sourced: Wiktionary Lojban entry \"jivna\" (Appendix:Lojban/jivna, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1495":
+    native: "watch"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (sumti) watch. Sourced: Wiktionary Lojban entry \"kanjunla\" (Appendix:Lojban/kanjunla, dump of 2026-12-01), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo mi kanjunla cu spofu":
+        native: "Something is wrong with my watch."
+        bases:
+          "kanjunla": "watch"
+  "jbo-1496":
+    native: "swimming pool"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (sumti) swimming pool. Sourced: Wiktionary Lojban entry \"brabaktu\" (Appendix:Lojban/brabaktu, dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1497":
+    native: "challenge"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): challenge; x1 (person) challenges x2 at/in property x3. Sourced: Wiktionary Lojban entry \"talsa\" (Appendix:Lojban/talsa, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1498":
+    native: "yield"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): yield; x1 yields/gives way/surrenders to x2 (force/agent) under conditions x3. Sourced: Wiktionary Lojban entry \"randa\" (Appendix:Lojban/randa, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1499":
+    native: "develop"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): develop; x1 develops/evolves towards/into x2 from x3 through stages x4. Sourced: Wiktionary Lojban entry \"farvi\" (Appendix:Lojban/farvi, dump of 2026-12-01), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo nu ctuca ku rinka lo nu farvi":
+        native: "Education is the agent of progress."
+        bases:
+          "farvi": "develop"
