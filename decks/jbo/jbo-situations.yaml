@@ -1,0 +1,82 @@
+# Lojban situation sheets (#724, #1145): lists of card ids, never card text. Every id
+# is a card of a Lojban deck, so progress, audio and notes are the card's own.
+# Draft: the choice of cards needs a Lojban reviewer. Built only from cards that exist (Wiktionary and Tatoeba sourced): phrases are the phrasebook's.
+schema: 1
+id: jbo-situations
+name: "Lojban situations"
+kind: situations
+language: { code: jbo, iso639_3: jbo, name: Lojban, script: latin, icon: "Lo" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greetings"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["jbo-0011", "jbo-0012", "jbo-0013", "jbo-0014", "jbo-0015", "jbo-0016", "jbo-0018", "jbo-0019", "jbo-0020", "jbo-0021", "jbo-0023", "jbo-0024"]
+    words: ["jbo-0001", "jbo-0002", "jbo-0003", "jbo-0004", "jbo-0037", "jbo-0038", "jbo-0039", "jbo-0036"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    phrases: ["jbo-0022", "jbo-0026"]
+    words: ["jbo-0315", "jbo-0324", "jbo-0329", "jbo-0326", "jbo-0327", "jbo-0010", "jbo-0490", "jbo-0491", "jbo-0591", "jbo-0597", "jbo-0194", "jbo-0195", "jbo-0198", "jbo-0197", "jbo-0167", "jbo-0343", "jbo-0344"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Bus and train" }
+    phrases: ["jbo-0027", "jbo-0028"]
+    words: ["jbo-0319", "jbo-0320", "jbo-0325", "jbo-0327", "jbo-0329", "jbo-0374", "jbo-0384", "jbo-0380", "jbo-0381", "jbo-0375", "jbo-0010", "jbo-0091"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel and airport" }
+    phrases: ["jbo-0027"]
+    words: ["jbo-0322", "jbo-0323", "jbo-0321", "jbo-0325", "jbo-0319", "jbo-0223", "jbo-0345", "jbo-0344", "jbo-0468", "jbo-0362", "jbo-0360", "jbo-0355"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel" }
+    phrases: []
+    words: ["jbo-0348", "jbo-0350", "jbo-0358", "jbo-0353", "jbo-0355", "jbo-0354", "jbo-0361", "jbo-0352", "jbo-0351", "jbo-0009", "jbo-0129"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: []
+    words: ["jbo-0343", "jbo-0270", "jbo-0279", "jbo-0272", "jbo-0277", "jbo-0166", "jbo-0278", "jbo-0284", "jbo-0399", "jbo-0402", "jbo-0401", "jbo-0395", "jbo-0259"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["jbo-0025"]
+    words: ["jbo-0297", "jbo-0299", "jbo-0294", "jbo-0289", "jbo-0005", "jbo-0288", "jbo-0287", "jbo-0292", "jbo-0293", "jbo-0295", "jbo-0301", "jbo-0303", "jbo-0309", "jbo-0308", "jbo-0307", "jbo-0298", "jbo-0152", "jbo-0145", "jbo-0356", "jbo-0305"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor and pharmacy" }
+    phrases: []
+    words: ["jbo-0276", "jbo-0615", "jbo-0616", "jbo-0617", "jbo-0618", "jbo-0632", "jbo-0148", "jbo-0334", "jbo-0330", "jbo-0331", "jbo-0333", "jbo-0337", "jbo-0340", "jbo-0341", "jbo-0335", "jbo-0342", "jbo-0619"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergency" }
+    phrases: ["jbo-0030"]
+    words: ["jbo-0280", "jbo-0617", "jbo-0276", "jbo-0165", "jbo-0572", "jbo-0616", "jbo-0482", "jbo-0082", "jbo-0673", "jbo-0444"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Money and bank" }
+    phrases: []
+    words: ["jbo-0285", "jbo-0272", "jbo-0283", "jbo-0277", "jbo-0279", "jbo-0282", "jbo-0286", "jbo-0234"]
+  - id: "post"
+    icon: "post"
+    title: { en: "Post and phone" }
+    phrases: []
+    words: ["jbo-0562", "jbo-0564", "jbo-0512", "jbo-0563", "jbo-0491", "jbo-0433", "jbo-0234"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["jbo-0019", "jbo-0020"]
+    words: ["jbo-0507", "jbo-0501", "jbo-0502", "jbo-0509", "jbo-0508", "jbo-0510", "jbo-0453", "jbo-0503", "jbo-0504", "jbo-0505", "jbo-0506", "jbo-0271", "jbo-0514", "jbo-0515", "jbo-0518", "jbo-0513", "jbo-0516"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    phrases: []
+    words: ["jbo-0269", "jbo-0274", "jbo-0286", "jbo-0357", "jbo-0275", "jbo-0281", "jbo-0282", "jbo-0442", "jbo-0459"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "On the road" }
+    phrases: ["jbo-0030"]
+    words: ["jbo-0315", "jbo-0329", "jbo-0326", "jbo-0328", "jbo-0280", "jbo-0327", "jbo-0324", "jbo-0316", "jbo-0317", "jbo-0597", "jbo-0591", "jbo-0180", "jbo-0130"]

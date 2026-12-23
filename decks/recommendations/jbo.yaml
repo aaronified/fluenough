@@ -1,0 +1,65 @@
+# Popular works available in Lojban that are not reproduced here: the learner finds them and the app asks the questions after the learner has marked the work as read.
+# Nothing of a work is quoted (wiki/Plan-Language-Completeness.md, "Source-it-yourself works"). No links are given: none has been checked. Years are those of the original works.
+# That the Lojban versions exist is taken from the English Wikipedia article on Lojban (dump of 2026-12-01); the facts in each briefing and question from the article on the work.
+schema: 1
+kind: "recommendations"
+id: "recommendations-jbo"
+language: "jbo"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/The_Little_Prince
+  - id: "jbo-rec-le-cmalu-noltru"
+    medium: "book"
+    title: { text: "le cmalu noltru" }
+    creator: ["jbo-saint-exupery"]
+    year: 1943
+    level: "B1"
+    script: "latin"
+    briefing: { en: "The Lojban translation of The Little Prince, a novella that Antoine de Saint-Exupéry wrote and illustrated himself. English Wikipedia's article on Lojban lists it among the works available in the language, and part of the translation is on Wikisource." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote and illustrated the original book?" }, options: { en: ["Antoine de Saint-Exupéry", "Lewis Carroll", "Franz Kafka"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it first published in the United States?" }, options: { en: ["1915", "1943", "1968"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does the young prince do in the story?" }, options: { en: ["He visits various planets, including Earth", "He runs a shop in Paris", "He sails round the world"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Wonderful_Wizard_of_Oz
+  - id: "jbo-rec-lo-se-manci-te-makfa"
+    medium: "book"
+    title: { text: "lo se manci te makfa pe la .oz." }
+    creator: ["jbo-l-frank-baum"]
+    year: 1900
+    level: "B1"
+    script: "latin"
+    briefing: { en: "The Lojban version of The Wonderful Wizard of Oz, a children's fantasy novel by the American author L. Frank Baum. English Wikipedia's article on Lojban lists it among the works available in the language." }
+    questions:
+      - { id: "q1", prompt: { en: "Where does the farm girl Dorothy live at the start?" }, options: { en: ["Kansas", "Wales", "Ontario"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What sweeps Dorothy and her dog away from home?" }, options: { en: ["A flood", "A cyclone", "A train"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What is the name of Dorothy's dog?" }, options: { en: ["Toto", "Dinah", "Pluto"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/The_Metamorphosis
+  - id: "jbo-rec-lo-nu-binxo"
+    medium: "book"
+    title: { text: "lo nu binxo" }
+    creator: ["jbo-franz-kafka"]
+    year: 1915
+    level: "B1"
+    script: "latin"
+    briefing: { en: "The Lojban version of The Metamorphosis, a novella by Franz Kafka first published in 1915. English Wikipedia's article on Lojban lists it among the works available in the language." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the name of the salesman who wakes up transformed?" }, options: { en: ["Gregor Samsa", "Alice", "Dorothy"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does he find himself transformed into?" }, options: { en: ["A dog", "A huge insect", "A tree"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which language did Kafka's novella first appear?" }, options: { en: ["German", "French", "English"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/In_a_Grove
+  - id: "jbo-rec-lo-nenri-be-lo-spati-denmi"
+    medium: "book"
+    title: { text: "lo nenri be lo spati denmi" }
+    creator: ["jbo-akutagawa"]
+    year: 1922
+    level: "B1"
+    script: "latin"
+    briefing: { en: "The Lojban version of In a Grove, a Japanese short story by Ryūnosuke Akutagawa first published in 1922. English Wikipedia's article on Lojban lists it among the works available in the language." }
+    questions:
+      - { id: "q1", prompt: { en: "How is the story told?" }, options: { en: ["In a series of testimonies", "As a diary of one child", "As a play in three acts"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Whose body has been found in a bamboo forest?" }, options: { en: ["A young samurai", "A merchant's", "A monk's"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which film is one of its adaptations?" }, options: { en: ["Akira Kurosawa's Rashōmon", "Incubus", "Metropolis"] }, answer: 1 }
+    tags: ["unreviewed"]
