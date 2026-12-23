@@ -1,0 +1,31 @@
+schema: 1
+id: "qu-en-grammar-subordination-suffixes"
+kind: "layer"
+core: "qu-grammar-subordination-suffixes"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verb suffixes that join clauses"
+license: "CC-BY-SA-4.0"
+description: "The participles and the doer form of Quechua verbs, from the Wiktionary conjugation tables. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Verb suffixes that join clauses"
+  slot_name: "form"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots: { "spa": "while or by doing (-spa)", "sqa": "done (-sqa)", "na": "to be done (-na)", "q": "one who does (-q)" }
+  entries:
+    "riy": "to go"
+    "hamuy": "to come"
+    "mikhuy": "to eat"
+    "upyay": "to drink"
+    "punyuy": "to sleep"
+    "rimay": "to speak"
+    "munay": "to want; to love"
+    "yachay": "to know; to learn"
+    "takiy": "to sing"
+    "tusuy": "to dance"
+    "puriy": "to walk"
+    "pukllay": "to play"
+    "qillqay": "to write"
+    "rantiy": "to buy"
+    "apay": "to carry"
+  notes: "These suffixes turn a verb into a word that hangs on another clause or names a person or thing: -spa (while doing), -sqa (done), -na (to be done) and -q (the one who does): mikhuspa, mikhusqa, mikhuna, mikhuq."

@@ -1,0 +1,20 @@
+schema: 1
+id: "qu-grammar-be-verb"
+part: "core"
+kind: "grammar"
+language: { code: "qu", iso639_3: "que", name: "Quechua", script: "latin", tts: "qu-PE", icon: "Qu" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Quechua inflection tables and head words (CC BY-SA), kaikki.org dump of 2026-10-30"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["1s", "2s", "3s", "1pi", "1pe", "2p", "3p"]
+  entries:
+    - lemma: "kay"
+      forms:
+        "1s": "kani"
+        "2s": "kanki"
+        "3s": "kan"
+        "1pi": "kanchik"
+        "1pe": "kayku"
+        "2p": "kankichik"
+        "3p": "kanku"

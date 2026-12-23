@@ -1,6 +1,6 @@
 # Popular works of Quechua literature that the learner finds (a library, a shop, a service) and the app asks the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
 # "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
-# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+# page named in the comment above the entry (read 2026-12-17, and 2026-12-23 from the official dump of 1 December 2026, CC BY-SA 4.0), nothing added.
 # The year of the manuscript is the c. 1608 given on the Francisco de Ávila page; the Huarochirí Manuscript page says only the late 16th century.
 schema: 1
 kind: "recommendations"
@@ -21,4 +21,43 @@ recommendations:
       - { id: "q1", prompt: { en: "In which language is the text written?" }, options: { en: ["Classical Quechua", "Classical Aymara", "Old Spanish"] }, answer: 1 }
       - { id: "q2", prompt: { en: "Which cleric recorded and annotated it?" }, options: { en: ["Hermann Trimborn", "Francisco de Ávila", "Antonio Valdés"] }, answer: 2 }
       - { id: "q3", prompt: { en: "Who discovered the document in Madrid and published a bilingual edition in 1939?" }, options: { en: ["Francisco de Ávila", "Johann Jakob von Tschudi", "Hermann Trimborn"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Kukuli
+  - id: "qu-rec-kukuli"
+    medium: "film"
+    title: { text: "Kukuli" }
+    creator: ["qu-luis-figueroa"]
+    year: 1961
+    level: "B1"
+    briefing: { en: "A 1961 Peruvian drama film directed by Luis Figueroa, Eulogio Nishiyama and César Villanueva. It was the first film to be spoken in the Quechua language." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title mean in Quechua?" }, options: { en: ["White-winged dove", "Blood of the condor", "Deep river"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was the film made?" }, options: { en: ["1939", "1961", "1992"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What was it the first of?" }, options: { en: ["The first Peruvian colour film", "The first film about Cusco", "The first film spoken in Quechua"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Blood_of_the_Condor
+  - id: "qu-rec-blood-of-the-condor"
+    medium: "film"
+    title: { text: "Blood of the Condor (Yawar Mallku)" }
+    creator: ["qu-jorge-sanjines"]
+    year: 1969
+    level: "C1"
+    briefing: { en: "A 1969 Bolivian film in Quechua, Spanish and English, co-written and directed by Jorge Sanjinés. It tells of an indigenous Bolivian community receiving medical care from an American agency that is secretly sterilising local women." }
+    questions:
+      - { id: "q1", prompt: { en: "In which country was the film made?" }, options: { en: ["Peru", "Bolivia", "Ecuador"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who co-wrote and directed it?" }, options: { en: ["Jorge Sanjinés", "Luis Figueroa", "Claudia Llosa"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is the agency in the story secretly doing?" }, options: { en: ["Buying farm land", "Closing the schools", "Sterilising local women"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Renata_Flores
+  - id: "qu-rec-isqun"
+    medium: "song"
+    title: { text: "Isqun" }
+    creator: ["qu-renata-flores"]
+    year: 2021
+    level: "B1"
+    briefing: { en: "The first album of the Peruvian singer Renata Flores, released in March 2021 and largely in Quechua." }
+    questions:
+      - { id: "q1", prompt: { en: "Whose album is it?" }, options: { en: ["Luzmila Carpio", "Renata Flores", "Magaly Solier"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which language is most of it in?" }, options: { en: ["Quechua", "Aymara", "English"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "When was it released?" }, options: { en: ["2015", "2018", "2021"] }, answer: 3 }
     tags: ["unreviewed"]

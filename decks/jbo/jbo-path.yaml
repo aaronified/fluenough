@@ -206,7 +206,8 @@ units:
   # 3. No script units: Lojban is written in Latin letters.
   # 4. The core: about 200 common words, most common first (by judgement
   # until a count is written, #516).
-  - planned: { id: "jbo-about-me", theme: "about-me", words: 25 }
+  - decks: ["jbo-about-me", "*"]
+    words: 25
     listening_passages:
       - { id: "introducing-yourself", text: { "en": "Introducing yourself to a new member of a Lojban chat: name, home, languages" } }
     reading_passages:
@@ -224,7 +225,8 @@ units:
   # cmavo English says with adverbs: the tenses pu, ca, ba, the distances
   # zi, za, zu, the frequencies roi, reroi, so'iroi, and ji'a, ku'i, za'u.
   # Their grammar comes in A1 and A2's tense rules.
-  - planned: { id: "jbo-adverbs", theme: "adverbs", words: 25 }
+  - decks: ["jbo-adverbs", "*"]
+    words: 25
     listening_passages:
       - { id: "how-often", text: { "en": "Saying when and how often things are done: pu, ca, ba, roi" } }
     reading_passages:
@@ -312,7 +314,8 @@ units:
     reading_passages:
       - { id: "business-card", text: { "en": "A business card and a short job description" } }
   # Few new cmavo (ki'o, pi, ni'u, ma'u); the rest is digit strings.
-  - planned: { id: "jbo-numbers-big", theme: "numbers-big", words: 10 }
+  - decks: ["jbo-numbers-big", "*"]
+    words: 10
     listening_passages:
       - { id: "big-numbers", text: { "en": "Hearing prices, years and phone numbers digit by digit" } }
     reading_passages:
@@ -324,12 +327,14 @@ units:
       - { id: "first-second-third", text: { "en": "A race is announced: who came pamoi, remoi and cimoi" } }
     reading_passages:
       - { id: "floor-guide", text: { "en": "A floor guide in a building: the first floor, the second floor" } }
-  - planned: { id: "jbo-market", theme: "market", words: 30 }
+  - decks: ["jbo-market", "*"]
+    words: 30
     listening_passages:
       - { id: "at-the-market", text: { "en": "Buying fruit and vegetables at a market stall: lo vecnu, lo te vecnu, lo jdima" } }
     reading_passages:
       - { id: "market-price-board", text: { "en": "A price board at a market" } }
-  - planned: { id: "jbo-groceries", theme: "groceries", words: 30 }
+  - decks: ["jbo-groceries", "*"]
+    words: 30
     listening_passages:
       - { id: "shopping-list-aloud", text: { "en": "Two people go through a shopping list" } }
     reading_passages:
@@ -355,7 +360,8 @@ units:
       - { id: "bus-stop", text: { "en": "Asking which bus goes to the centre: the fifth place of klama" } }
     reading_passages:
       - { id: "timetable", text: { "en": "A bus and tram timetable" } }
-  - planned: { id: "jbo-directions", theme: "directions", words: 20 }
+  - decks: ["jbo-directions", "*"]
+    words: 20
     listening_passages:
       - { id: "asking-the-way", text: { "en": "Asking the way to the station and being told" } }
     reading_passages:
@@ -417,7 +423,8 @@ units:
     milestone: "A1"
   # A2: the themes and grammar of the CEFR's A2, each its words, its rules,
   # then its sentences.
-  - planned: { id: "jbo-daily-life", theme: "daily-life", words: 35 }
+  - decks: ["jbo-daily-life", "*"]
+    words: 35
     listening_passages:
       - { id: "a-normal-day", text: { "en": "Someone talks through an ordinary day" } }
     reading_passages:
@@ -428,7 +435,8 @@ units:
       - { id: "pretty-little-girl", text: { "en": "Three tanru of the same words grouped three ways, and what each means" } }
     reading_passages:
       - { id: "grouping-chart", text: { "en": "A chart of three-word tanru with and without bo and ke" } }
-  - planned: { id: "jbo-calendar", theme: "calendar", words: 25 }
+  - decks: ["jbo-calendar", "*"]
+    words: 25
     listening_passages:
       - { id: "making-a-date", text: { "en": "Fixing a day and a time with a friend" } }
     reading_passages:
@@ -488,7 +496,8 @@ units:
       - { id: "long-ago", text: { "en": "Saying how long ago, for how long and how many times: puzu, ze'u, reroi" } }
     reading_passages:
       - { id: "diary-and-plan", text: { "en": "A diary line for yesterday and a plan for tomorrow" } }
-  - planned: { id: "jbo-shopping", theme: "shopping", words: 35 }
+  - decks: ["jbo-shopping", "*"]
+    words: 35
     listening_passages:
       - { id: "asking-the-price", text: { "en": "Asking about price and size at a shop" } }
     reading_passages:
@@ -500,19 +509,22 @@ units:
       - { id: "whose-is-it", text: { "en": "Sorting out whose bag, whose book and whose keys are on a table" } }
     reading_passages:
       - { id: "lost-property-tags", text: { "en": "Name tags on lost things: lo mi bevri, lo do cukta" } }
-  - planned: { id: "jbo-eating-out", theme: "eating-out", words: 30 }
+  - decks: ["jbo-eating-out", "*"]
+    words: 30
     listening_passages:
       - { id: "booking-a-table", text: { "en": "Booking a table and ordering" } }
     reading_passages:
       - { id: "restaurant-bill", text: { "en": "A restaurant bill and a tip" } }
-  - planned: { id: "jbo-cooking", theme: "cooking", words: 30 }
+  - decks: ["jbo-cooking", "*"]
+    words: 30
     listening_passages:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes a dish" } }
     reading_passages:
       - { id: "recipe-card", text: { "en": "A recipe card with its steps" } }
   # The UI attitudinals as words: .ui, .oi, .ua, .ue, .ii, .au, .a'o,
   # .e'e, .o'u, .u'u, .i'e, .uu, .ie and their kin.
-  - planned: { id: "jbo-attitudinals", theme: "attitudinals", words: 40 }
+  - decks: ["jbo-attitudinals", "*"]
+    words: 40
     listening_passages:
       - { id: "a-day-of-feelings", text: { "en": "A friend tells a day with an attitudinal on every sentence: .ui, .oi, .ua" } }
     reading_passages:
@@ -550,7 +562,8 @@ units:
       - { id: "with-what", text: { "en": "Saying with what, why and in which language things were done: pi'o, mu'i, bau" } }
     reading_passages:
       - { id: "repair-notes", text: { "en": "Notes in a workshop: what was fixed, with which tool and why" } }
-  - planned: { id: "jbo-illness", theme: "illness", words: 30 }
+  - decks: ["jbo-illness", "*"]
+    words: 30
     listening_passages:
       - { id: "a-cold-and-a-fever", text: { "en": "Telling a friend you have a cold and a fever" } }
     reading_passages:
@@ -561,12 +574,14 @@ units:
       - { id: "big-and-red", text: { "en": "Describing a thing as barda je xunre, and asking ji" } }
     reading_passages:
       - { id: "product-label", text: { "en": "A product label: cheap and good, small or light" } }
-  - planned: { id: "jbo-chores", theme: "chores", words: 25 }
+  - decks: ["jbo-chores", "*"]
+    words: 25
     listening_passages:
       - { id: "cleaning-day", text: { "en": "Family members share the cleaning" } }
     reading_passages:
       - { id: "chore-list", text: { "en": "A weekly chore list on the wall" } }
-  - planned: { id: "jbo-appearance", theme: "appearance", words: 30 }
+  - decks: ["jbo-appearance", "*"]
+    words: 30
     listening_passages:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them at the station" } }
     reading_passages:
@@ -590,7 +605,8 @@ units:
       - { id: "phone-call", text: { "en": "A phone call to arrange a meeting" } }
     reading_passages:
       - { id: "text-messages", text: { "en": "A few text messages between friends" } }
-  - planned: { id: "jbo-journey", theme: "journey", words: 35 }
+  - decks: ["jbo-journey", "*"]
+    words: 35
     listening_passages:
       - { id: "ticket-counter", text: { "en": "Buying a train ticket at the counter" } }
     reading_passages:
@@ -673,7 +689,8 @@ units:
       - { id: "if-then", text: { "en": "Stating rules of a game: ganai it rains gi we stay in" } }
     reading_passages:
       - { id: "house-rules", text: { "en": "A list of house rules, each both, either or if" } }
-  - planned: { id: "jbo-travel", theme: "travel", words: 40 }
+  - decks: ["jbo-travel", "*"]
+    words: 40
     listening_passages:
       - { id: "hotel-booking", text: { "en": "Booking a room with a host over the phone" } }
     reading_passages:
@@ -685,7 +702,8 @@ units:
       - { id: "carrying-the-table", text: { "en": "Two people carry a table together: lo nanmu joi lo ninmu" } }
     reading_passages:
       - { id: "team-list", text: { "en": "A team list: who works together, in what order, and who does what respectively" } }
-  - planned: { id: "jbo-services", theme: "services", words: 35 }
+  - decks: ["jbo-services", "*"]
+    words: 35
     listening_passages:
       - { id: "at-the-post-office", text: { "en": "Sending a parcel at the post office counter" } }
     reading_passages:
@@ -703,7 +721,8 @@ units:
     reading_passages:
       - { id: "form-instructions", text: { "en": "Instructions on an application form" } }
   # Mostly lujvo and fu'ivla: Lojban has few gismu for modern things.
-  - planned: { id: "jbo-technology", theme: "technology", words: 35 }
+  - decks: ["jbo-technology", "*"]
+    words: 35
     listening_passages:
       - { id: "fixing-a-phone", text: { "en": "Asking a shop to fix a phone" } }
     reading_passages:
@@ -715,7 +734,8 @@ units:
       - { id: "whose-places", text: { "en": "A teacher fills the places of a new lujvo and asks which come from which gismu" } }
     reading_passages:
       - { id: "lujvo-definitions", text: { "en": "Dictionary-style definitions of known lujvo, each with its numbered places" } }
-  - planned: { id: "jbo-careers", theme: "careers", words: 35 }
+  - decks: ["jbo-careers", "*"]
+    words: 35
     listening_passages:
       - { id: "job-interview", text: { "en": "A short job interview" } }
     reading_passages:
@@ -727,7 +747,8 @@ units:
       - { id: "what-does-it-mean", text: { "en": "Asking what a word means: zo klama cu mo" } }
     reading_passages:
       - { id: "glossary-page", text: { "en": "A glossary page quoting words with zo and phrases with lu ... li'u" } }
-  - planned: { id: "jbo-environment", theme: "environment", words: 35 }
+  - decks: ["jbo-environment", "*"]
+    words: 35
     listening_passages:
       - { id: "recycling-talk", text: { "en": "Neighbours talk about recycling and the heat" } }
     reading_passages:
@@ -738,7 +759,8 @@ units:
       - { id: "he-said-that", text: { "en": "Telling someone what a third person said" } }
     reading_passages:
       - { id: "message-thread", text: { "en": "A message thread passing on what someone said" } }
-  - planned: { id: "jbo-cinema", theme: "cinema", words: 30 }
+  - decks: ["jbo-cinema", "*"]
+    words: 30
     listening_passages:
       - { id: "after-the-film", text: { "en": "Friends talk about a film they saw" } }
     reading_passages:
@@ -750,12 +772,14 @@ units:
       - { id: "all-the-dogs", text: { "en": "Talking about dogs as a set, as a mass and as the typical dog" } }
     reading_passages:
       - { id: "encyclopedia-entry", text: { "en": "A short encyclopedia entry on an animal, written with lo'e" } }
-  - planned: { id: "jbo-arts", theme: "arts", words: 30 }
+  - decks: ["jbo-arts", "*"]
+    words: 30
     listening_passages:
       - { id: "a-music-class", text: { "en": "A teacher explains a music class" } }
     reading_passages:
       - { id: "exhibition-notice", text: { "en": "A notice for an art exhibition" } }
-  - planned: { id: "jbo-history", theme: "history", words: 30 }
+  - decks: ["jbo-history", "*"]
+    words: 30
     listening_passages:
       - { id: "a-castle-visit", text: { "en": "A guide tells the story of an old castle" } }
     reading_passages:
@@ -767,7 +791,8 @@ units:
       - { id: "after-you-come", text: { "en": "Saying what happens before, during and after another event" } }
     reading_passages:
       - { id: "event-programme", text: { "en": "A day's programme: what happens during and after each talk" } }
-  - planned: { id: "jbo-festivals", theme: "festivals", words: 25 }
+  - decks: ["jbo-festivals", "*"]
+    words: 25
     listening_passages:
       - { id: "festival-days", text: { "en": "Neighbours plan the days of a festival together" } }
     reading_passages:
@@ -780,12 +805,14 @@ units:
       - { id: "lojbanise-a-name", text: { "en": "Speakers turn their own names into Lojban names and say them with their pauses" } }
     reading_passages:
       - { id: "menu-of-loans", text: { "en": "A café menu of borrowed food words spelled the Lojban way" } }
-  - planned: { id: "jbo-sports", theme: "sports", words: 25 }
+  - decks: ["jbo-sports", "*"]
+    words: 25
     listening_passages:
       - { id: "football-talk", text: { "en": "Friends talk about a football match" } }
     reading_passages:
       - { id: "match-report", text: { "en": "A short match report" } }
-  - planned: { id: "jbo-relationships", theme: "relationships", words: 35 }
+  - decks: ["jbo-relationships", "*"]
+    words: 35
     listening_passages:
       - { id: "neighbours-and-friends", text: { "en": "Talking about neighbours and old friends" } }
     reading_passages:
@@ -797,12 +824,14 @@ units:
       - { id: "not-all", text: { "en": "Saying not everyone came, and no one came, and the difference" } }
     reading_passages:
       - { id: "opposites-chart", text: { "en": "A chart of known gismu with their na'e, to'e and no'e forms" } }
-  - planned: { id: "jbo-housing", theme: "housing", words: 30 }
+  - decks: ["jbo-housing", "*"]
+    words: 30
     listening_passages:
       - { id: "renting-a-flat", text: { "en": "Asking an owner about a flat to rent" } }
     reading_passages:
       - { id: "rental-terms", text: { "en": "The terms of a rental" } }
-  - planned: { id: "jbo-emergencies", theme: "emergencies", words: 25 }
+  - decks: ["jbo-emergencies", "*"]
+    words: 25
     listening_passages:
       - { id: "calling-for-help", text: { "en": "Calling for help after an accident" } }
     reading_passages:
@@ -813,12 +842,14 @@ units:
       - { id: "someone-somewhere", text: { "en": "Saying there is someone who knows: su'o da zo'u da djuno" } }
     reading_passages:
       - { id: "logic-puzzle", text: { "en": "A short logic puzzle written with da and de" } }
-  - planned: { id: "jbo-law", theme: "law", words: 30 }
+  - decks: ["jbo-law", "*"]
+    words: 30
     listening_passages:
       - { id: "police-complaint", text: { "en": "Making a complaint at a police station" } }
     reading_passages:
       - { id: "rights-leaflet", text: { "en": "A leaflet on a tenant's rights" } }
-  - planned: { id: "jbo-verbs-4", theme: "verbs-4", words: 45 }
+  - decks: ["jbo-verbs-4", "*"]
+    words: 45
     listening_passages:
       - { id: "a-long-story", text: { "en": "A story told in a sequence of events" } }
     reading_passages:
@@ -836,12 +867,14 @@ units:
       - { id: "the-experience", text: { "en": "Talking about a journey as an event, a process, a state and an experience" } }
     reading_passages:
       - { id: "essay-paragraph", text: { "en": "A paragraph of an essay that names each kind of abstraction" } }
-  - planned: { id: "jbo-money", theme: "money", words: 30 }
+  - decks: ["jbo-money", "*"]
+    words: 30
     listening_passages:
       - { id: "at-the-bank", text: { "en": "Opening an account at a bank counter" } }
     reading_passages:
       - { id: "bill-and-receipt", text: { "en": "A bill and a receipt" } }
-  - planned: { id: "jbo-literature", theme: "literature", words: 30 }
+  - decks: ["jbo-literature", "*"]
+    words: 30
     listening_passages:
       - { id: "a-poem-read-aloud", text: { "en": "A teacher reads a short Lojban poem and explains it" } }
     reading_passages:
@@ -852,7 +885,8 @@ units:
       - { id: "two-plus-two", text: { "en": "Doing simple sums aloud with li, and naming a group of three as cimei" } }
     reading_passages:
       - { id: "score-sheet", text: { "en": "A score sheet with totals and teams" } }
-  - planned: { id: "jbo-verbs-5", theme: "verbs-5", words: 40 }
+  - decks: ["jbo-verbs-5", "*"]
+    words: 40
     listening_passages:
       - { id: "what-happened-next", text: { "en": "Telling a long story with every step in order" } }
     reading_passages:
@@ -860,7 +894,8 @@ units:
   # The speakers' community: the Logical Language Group, the baseline and
   # its proposals, jbovlaste, the chat rooms, la .uitcion., translated
   # books and the gismu's six source languages.
-  - planned: { id: "jbo-language-community", theme: "language-community", words: 35 }
+  - decks: ["jbo-language-community", "*"]
+    words: 35
     listening_passages:
       - { id: "on-the-call", text: { "en": "Speakers from several countries meet on a voice call and say how they learnt Lojban" } }
     reading_passages:

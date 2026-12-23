@@ -1,0 +1,31 @@
+schema: 1
+id: "qu-en-grammar-present-tense"
+kind: "layer"
+core: "qu-grammar-present-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Present tense"
+license: "CC-BY-SA-4.0"
+description: "The present tense of Quechua verbs, one form for each of seven persons, from the Wiktionary conjugation tables. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Present tense"
+  slot_name: "person"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots: { "1s": "I", "2s": "you (one)", "3s": "he, she, it", "1pi": "we (with you)", "1pe": "we (without you)", "2p": "you (several)", "3p": "they" }
+  entries:
+    "riy": "to go"
+    "hamuy": "to come"
+    "mikhuy": "to eat"
+    "upyay": "to drink"
+    "punyuy": "to sleep"
+    "rimay": "to speak"
+    "munay": "to want; to love"
+    "yachay": "to know; to learn"
+    "takiy": "to sing"
+    "tusuy": "to dance"
+    "puriy": "to walk"
+    "pukllay": "to play"
+    "qillqay": "to write"
+    "rantiy": "to buy"
+    "apay": "to carry"
+  notes: "The present drops the -y of the dictionary form and adds the person ending: mikhuy (to eat) gives mikhuni (I eat), mikhunki (you eat), mikhun (he, she or it eats). There are two words for we: -nchik includes the person spoken to, -yku leaves them out."

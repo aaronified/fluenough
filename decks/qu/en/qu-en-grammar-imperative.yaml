@@ -1,0 +1,31 @@
+schema: 1
+id: "qu-en-grammar-imperative"
+kind: "layer"
+core: "qu-grammar-imperative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Commands"
+license: "CC-BY-SA-4.0"
+description: "The imperative of Quechua verbs, from the Wiktionary conjugation tables. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Commands"
+  slot_name: "command"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots: { "2s": "do it! (to one person)", "3s": "let him or her do it", "1pi": "let us do it", "2p": "do it! (to several)", "3p": "let them do it" }
+  entries:
+    "riy": "to go"
+    "hamuy": "to come"
+    "mikhuy": "to eat"
+    "upyay": "to drink"
+    "punyuy": "to sleep"
+    "rimay": "to speak"
+    "munay": "to want; to love"
+    "yachay": "to know; to learn"
+    "takiy": "to sing"
+    "tusuy": "to dance"
+    "puriy": "to walk"
+    "pukllay": "to play"
+    "qillqay": "to write"
+    "rantiy": "to buy"
+    "apay": "to carry"
+  notes: "To one person, the command is the dictionary form itself: mikhuy! (eat!). -chun asks that someone else do it (mikhuchun), -sun is let us (mikhusun), and -ychik speaks to several people."

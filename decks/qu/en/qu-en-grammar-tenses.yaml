@@ -1,0 +1,31 @@
+schema: 1
+id: "qu-en-grammar-tenses"
+kind: "layer"
+core: "qu-grammar-tenses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Tenses"
+license: "CC-BY-SA-4.0"
+description: "Present, two past forms and the future, for he or she, from the Wiktionary conjugation tables. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Tenses"
+  slot_name: "tense"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots: { "present": "now: he or she does", "past": "past (-rqa): he or she did", "sqa": "past with -sqa: he or she had done", "future": "future: he or she will" }
+  entries:
+    "riy": "to go"
+    "hamuy": "to come"
+    "mikhuy": "to eat"
+    "upyay": "to drink"
+    "punyuy": "to sleep"
+    "rimay": "to speak"
+    "munay": "to want; to love"
+    "yachay": "to know; to learn"
+    "takiy": "to sing"
+    "tusuy": "to dance"
+    "puriy": "to walk"
+    "pukllay": "to play"
+    "qillqay": "to write"
+    "rantiy": "to buy"
+    "apay": "to carry"
+  notes: "-rqa marks a past, -sqa a second past (Wikipedia's table calls it the pluperfect), and -nqa the future: mikhurqan (ate), mikhusqan (had eaten), mikhunqa (will eat)."

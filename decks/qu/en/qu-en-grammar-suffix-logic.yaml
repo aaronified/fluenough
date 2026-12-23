@@ -1,0 +1,23 @@
+schema: 1
+id: "qu-en-grammar-suffix-logic"
+kind: "layer"
+core: "qu-grammar-suffix-logic"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Suffixes stack in order"
+license: "CC-BY-SA-4.0"
+description: "Quechua builds words by adding suffixes one after another: owner, plural, then case. Forms from the Wiktionary declension tables. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Suffixes stack in order"
+  slot_name: "form"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots: { "pl": "more than one (-kuna)", "placc": "the plural as object (-kunata)", "myplloc": "in my ... (plural)" }
+  entries:
+    "wasi": "house; home"
+    "mama": "mother"
+    "llaqta": "town; city"
+    "alqu": "dog"
+    "chakra": "farmland; field"
+    "maki": "hand"
+    "rumi": "stone; rock"
+  notes: "Each suffix has one job and the order is fixed: root, owner, plural, case. wasi + y + kuna + pi = wasiykunapi, in my houses."

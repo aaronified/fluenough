@@ -1,0 +1,58 @@
+schema: 1
+id: "qu-about-me-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "qu", iso639_3: "que", name: "Quechua", script: "latin", tts: "qu-PE", icon: "Qu" }
+license: "CC-BY-SA-4.0"
+source: "Quechua sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org)"
+tags: ["sentences", "unreviewed"]
+cards:
+  - id: "qu-2162"
+    target: "Paykunaqa hatun."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/773337" }
+    bases: [{ word: "Paykunaqa", ref: "qu-0044" }, { word: "hatun", ref: "qu-0010" }]
+  - id: "qu-2163"
+    target: "Huk, iskay, kinsa..."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13962749" }
+    bases: [{ word: "Huk", ref: "qu-0007" }, { word: "iskay", ref: "qu-0008" }, { word: "kinsa", ref: "qu-0069" }]
+  - id: "qu-2165"
+    target: "Huk, iskay, kinsa, tawa, pisqa."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13962751" }
+    bases: [{ word: "Huk", ref: "qu-0007" }, { word: "iskay", ref: "qu-0008" }, { word: "kinsa", ref: "qu-0069" }, { word: "tawa", ref: "qu-0070" }, { word: "pisqa", ref: "qu-0071" }]
+  - id: "qu-2166"
+    target: "Runa kanki."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13966604" }
+    bases: [{ word: "Runa", ref: "qu-0047" }, { word: "kanki", ref: "qu-0079" }]
+  - id: "qu-2167"
+    target: "Ñañaykiqa imayna kan?"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6166141" }
+    bases: [{ word: "Ñañaykiqa", ref: "qu-0064" }, { word: "imayna", ref: "qu-0036" }, { word: "kan", ref: "qu-0079" }]
+  - id: "qu-2168"
+    target: "Unu kanchu?"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/773341" }
+    bases: [{ word: "Unu", ref: "qu-0005" }, { word: "kanchu", ref: "qu-0079" }]
+  - id: "qu-2169"
+    target: "Ima sutiyki?"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/773466" }
+    bases: [{ word: "Ima", ref: "qu-0032" }, { word: "sutiyki", ref: "qu-0078" }]
