@@ -19,6 +19,6 @@ Facets a deck builder doubts, for a Kumaoni reviewer. See [README](README.md). R
 | kfy-1111 | nature | meaning | from an English entry's translation table, not a Kumaoni entry | Sonnet builder (kfy completion) | 2026-12-23 |
 | kfy-3000 | culture | reading | name is a Wikipedia Hindi or lead form, not a checked Kumaoni spelling | Sonnet builder (kfy completion) | 2026-12-23 |
 | kfy-3011 | culture | reading | name is a Wikipedia Hindi or lead form, not a checked Kumaoni spelling | Sonnet builder (kfy completion) | 2026-12-23 |
-| kfy-3025 | culture | reading | name is a Wikipedia Hindi or lead form, not a checked Kumaoni spelling | Sonnet builder (kfy completion) | 2026-12-23 |
+| kfy-3072 | culture | reading | name is a Wikipedia Hindi or lead form, not a checked Kumaoni spelling | Sonnet builder (kfy completion) | 2026-12-23 |
 | kfy-3040 | culture | reading | name is a Wikipedia Hindi or lead form, not a checked Kumaoni spelling | Sonnet builder (kfy completion) | 2026-12-23 |
 | kfy-3050 | culture | reading | name is a Wikipedia Hindi or lead form, not a checked Kumaoni spelling | Sonnet builder (kfy completion) | 2026-12-23 |
