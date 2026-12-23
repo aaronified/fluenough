@@ -338,6 +338,7 @@ A plan with no tracking issue is flagged.
 - [Hindustani grammar tables as rules decks (HI-094 to HI-099)](https://github.com/aaronified/fluenough/wiki/Plan-Hindustani-Grammar-Tables), **no tracking issue**
 - [import any text, and make cards from its words](https://github.com/aaronified/fluenough/wiki/Plan-Import-Text) (Written 2026-10-05), tracks #220
 - [readings made in the app, for sentences the learner adds](https://github.com/aaronified/fluenough/wiki/Plan-In-App-Readings) (Written 2026-10-05), tracks #221
+- [the app's interface in Indian languages](https://github.com/aaronified/fluenough/wiki/Plan-Interface-Translation), **no tracking issue**
 - [the IPA, taught like a language](https://github.com/aaronified/fluenough/wiki/Plan-Ipa-Course), **no tracking issue**
 - [the IPA course revamp, and a phonology deck for every language](https://github.com/aaronified/fluenough/wiki/Plan-Ipa-Revamp-And-Language-Phonology) (Written 2026-10-26), **no tracking issue**
 - [a deck that teaches ISO 15919, in each language](https://github.com/aaronified/fluenough/wiki/Plan-Iso-15919-Deck), **no tracking issue**
