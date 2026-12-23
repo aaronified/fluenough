@@ -66,6 +66,7 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | unit-level | B1 sentences | [example] Sentences are Wiktionary usage examples and Tatoeba sentences, not edited: check naturalness and spelling | PA-B1 | 2026-12-22 |
 | unit-level | B1 grammar rules | [note] Past, perfect, further past, habitual past, past continuous, negative, conjunctive, imperative and subjunctive tables are built from each verb's en.wiktionary conjugation table (compound forms put ਸੀ, ਹੈ or ਨਹੀਂ with them): check the agreement of transitive verbs in the past (they agree with the object) and the slot labels | PA-B1 | 2026-12-22 |
 | unit-level | B1 grammar sentences | [example] Sentences were picked for a topic by a word search over Wiktionary and Tatoeba sentences: check that each really shows the topic | PA-B1 | 2026-12-22 |
+| unit-level | culture (pa-23000..pa-23162) | [reading] Titles are read with no hint and both scripts are wiki article titles: confirm readings, tones and that each pair names one item | PA-C culture | 2026-12-23 |
 
 ## Full text of shortened or merged concerns
 
@@ -432,3 +433,11 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-9018 | work | word | Shahmukhi اَفْسَر is copied from the page with its diacritics; confirm. The spelling without the dot, ਅਫਸਰ, is the alternative answer | PA-5C | 2026-12-06 |
 | pa-9019 | work | word | ਨਾਈ: the plural row (ਨਾਈ, ਨਾਈਆਂ) follows ਭਾਈ by rule; confirm | PA-5C | 2026-12-06 |
 | pa-9020 | work | word | ਕਮਾਉਣਾ 'earn; gain'; tense rows follow ਆਉਣਾ, not the page's pa-conj table; confirm | PA-5C | 2026-12-06 |
+| pa-23110 | pa-culture-7 | reading | ਬਖ਼ਸ਼ read bak͟haś by the engine; a form with no vowel between k͟h and ś may be right | PA-C culture | 2026-12-23 |
+| pa-23112 | pa-culture-7 | reading | ਕਾਦਰਯਾਰ read kādryār by the engine with no hint; kādaryār may be the usual saying | PA-C culture | 2026-12-23 |
+| pa-23130 | pa-culture-7 | reading | ਅਹਿਮਦ read ahimad by the engine with no hint; confirm the reading and tone | PA-C culture | 2026-12-23 |
+| pa-23012 | pa-culture-2 | word | Title is ਕਪੂਰਥਲਾ ਸ਼ਹਿਰ (with "city"); the bare name ਕਪੂਰਥਲਾ may be the better card text | PA-C culture | 2026-12-23 |
+| pa-23007 | pa-culture-2 | reading | ਬਹਾਵਲਪੁਰ read bahāvlpur by the engine; the vowels may be wrong | PA-C culture | 2026-12-23 |
+| pa-23089 | pa-culture-6 | reading | ਅਮਰਦਾਸ read amrdās by the engine; a vowel between m and r may be missing (amardās) | PA-C culture | 2026-12-23 |
+| pa-23109 | pa-culture-7 | reading | ਖ਼ਵਾਜਾ read k͟havājā by the engine; the vowel after k͟h is doubtful | PA-C culture | 2026-12-23 |
+| pa-23107 | pa-culture-7 | reading | ਲੋਕਧਾਰਾ: the engine puts a high tone before ਧ (loː˥kd̪aːɾaː); confirm the tone | PA-C culture | 2026-12-23 |
