@@ -1,0 +1,75 @@
+schema: 1
+id: "bho-grammar-pronouns"
+part: "core"
+kind: "grammar"
+language: { code: "bho", iso639_3: "bho", name: "Bhojpuri", script: "devanagari", tts: "hi-IN", icon: "भो" }
+license: "CC-BY-SA-4.0"
+source: "English Wikipedia, Bhojpuri grammar (read 2026-12-23), CC BY-SA"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nom", "obl", "gen"]
+  entries:
+    - lemma: "हम"
+      key: "ham"
+      reading: "ham"
+      forms:
+        "nom": "हम"
+        "obl": "हमरा"
+        "gen": ["हमार", "हमरे"]
+      readings:
+        "nom": "ham"
+        "obl": "hamrā"
+        "gen": ["hamār", "hamrē"]
+    - lemma: "तें"
+      key: "ten"
+      reading: "tēm̐"
+      forms:
+        "nom": "तें"
+        "obl": ["तो", "तोहि", "तोरा"]
+        "gen": ["तोर", "तोरे"]
+      readings:
+        "nom": "tēm̐"
+        "obl": ["tō", "tōhi", "tōrā"]
+        "gen": ["tōr", "tōrē"]
+    - lemma: "तूँ"
+      key: "tun"
+      reading: "tūm̐"
+      forms:
+        "nom": "तूँ"
+        "obl": "तोहरा"
+        "gen": ["तोहार", "तोहरे"]
+      readings:
+        "nom": "tūm̐"
+        "obl": "tōhrā"
+        "gen": ["tōhār", "tōhrē"]
+    - lemma: "रउवा"
+      key: "rauva"
+      reading: "rauvā"
+      forms:
+        "nom": ["रउवा", "रवा", "रउरा", "अपने"]
+        "obl": ["रउवा", "रवा", "रउरा", "अपना"]
+        "gen": ["राउर", "रउरे", "अपने के"]
+      readings:
+        "nom": ["rauvā", "ravā", "raurā", "apnē"]
+        "obl": ["rauvā", "ravā", "raurā", "apnā"]
+        "gen": ["rāur", "raurē", "apnē kē"]
+    - lemma: "हमनी"
+      key: "hamni"
+      reading: "hamnī"
+      forms:
+        "nom": ["हमनी के", "हमहन"]
+        "obl": ["हमनी", "हमहन"]
+        "gen": null
+      readings:
+        "nom": ["hamnī kē", "hamhan"]
+        "obl": ["hamnī", "hamhan"]
+    - lemma: "तोहनी"
+      key: "tohni"
+      reading: "tōhnī"
+      forms:
+        "nom": "तोहनी के"
+        "obl": "तोहनी"
+        "gen": null
+      readings:
+        "nom": "tōhnī kē"
+        "obl": "tōhnī"

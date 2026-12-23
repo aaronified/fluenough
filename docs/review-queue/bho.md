@@ -12,3 +12,22 @@ Facets a deck builder doubts, for a Bhojpuri reviewer. See [README](README.md). 
 | course-wide | bho-food, bho-things, bho-animals | scope: several entries are regional foods, crafts or birds (kasaili, amchur, rhino, snail); confirm they belong in an A1 unit or move them later | Sonnet builder (bho a1 wave 1) | 2026-12-08 |
 | course-wide | all units | older cards: the first words and phrasebook were Claude-written; the Wiktionary words here differ in places (छव six, एगो one, दुइ two against the first words' एक and दु); confirm which spelling the course keeps | Sonnet builder (bho a1 wave 1) | 2026-12-08 |
 | bho-1103 | bho-numbers-1-20 | meaning: एगो is glossed "one" and is used with the classifier -गो; confirm it is a counting form or the plain number | Sonnet builder (bho a1 wave 1) | 2026-12-08 |
+| course-wide | bho-grammar-present-tense, -past-tense, -future, -imperative | grammar: the verb forms are what the Wiktionary bho-conj and bho-conj-v templates give; several (करऽलों, जाऽलों, पिअल) look unusual; confirm every form | Sonnet builder (bho completion) | 2026-12-23 |
+| course-wide | noun-form and postposition tables | spelling: the Devanagari is transliterated from Wikipedia's Kaithi table; confirm | Sonnet builder (bho completion) | 2026-12-23 |
+| course-wide | words from the Swadesh list | meaning: the sense is the Swadesh slot's English word, not a dictionary gloss; confirm | Sonnet builder (bho completion) | 2026-12-23 |
+
+## Facet rows
+
+| card id | unit | facet | concern (optional) | raised by | date |
+|---|---|---|---|---|---|
+| bho-2470 | bho-technology | meaning | Wiktionary glosses it weightfulness; the usual sense is gravity | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-2216 | bho-groceries | meaning | Glossed spinach; confirm the spelling against पालक | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-2002 | bho-calendar | meaning | From a Wikipedia weekday table; confirm everyday use | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-2482 | bho-abstract-words | meaning | Source also glosses it loud; only force and strength are kept | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-2015 | bho-pronouns | meaning | Very familiar or disrespectful you; confirm a learner should see it | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-2018 | bho-pronouns | meaning | Given as a very respectful you; it also means own | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-2008 | bho-questions | meaning | From a Swadesh list; the same spelling is the of/to postposition | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-2373 | bho-nature | meaning | Swadesh slot lake; it may mean pond | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-2050 | bho-about-me | meaning | Swadesh slot person; confirm the word is everyday | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-2279 | bho-health | reading | Spelled with a nukta as the source writes it; confirm the spelling | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-2349 | bho-animals | meaning | The source lists it for both wing and feather | Sonnet builder (bho completion) | 2026-12-23 |
