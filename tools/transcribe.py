@@ -9451,7 +9451,7 @@ _SD_ARAB_C = {
     "ڏ": "d̄", "ڊ": "ḍ", "ڍ": "ḍh", "ذ": "z", "ر": "r", "ڙ": "ṛ",
     "ز": "z", "س": "s", "ش": "ś", "ص": "s", "ض": "z", "ط": "t",
     "ظ": "z", "ع": "'", "غ": "ġ", "ف": "f", "ڦ": "ph", "ق": "q",
-    "ڪ": "k", "ک": "k", "ڳ": "ḡ", "گ": "g", "ڱ": "ṅ", "ل": "l",
+    "ڪ": "k", "ک": "kh", "ڳ": "ḡ", "گ": "g", "ڱ": "ṅ", "ل": "l",
     "م": "m", "ن": "n", "ڻ": "ṇ", "ه": "h", "ہ": "h", "ھ": "",
     "ي": "y", "ی": "y", "ى": "y", "و": "v", "ا": "", "آ": "", "ء": "",
     "ں": ""}
@@ -9526,13 +9526,19 @@ def _sd_arab_word(w: str) -> str:
         if c == "ھ":
             if last not in ("C",) or not out:
                 raise CannotRead("ھ needs a consonant before it")
-            out[-1] += "h"
+            if out[-1] != "kh":          # کھ is kh, already aspirated
+                out[-1] += "h"
+            if mark:
+                out.append(mark)
+                last = "M"
             continue
         r = _SD_ARAB_C[c]
         if c in "ويیى" and (mark or m & {_SD_SUKUN, _SD_SHADDA}):
             r = {"و": "v"}.get(c, "y")
         out.append(r)
         if _SD_SHADDA in m:
+            if c == "ک":
+                out[-1] = "k"            # doubled kh is kkh
             out.append(r)
         last = "C"
         if _SD_DAGGER in m:
