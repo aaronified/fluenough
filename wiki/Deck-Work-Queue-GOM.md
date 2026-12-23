@@ -25,7 +25,7 @@ The 2026-12-11 check ([Deck-Work-Queue-KOK](Deck-Work-Queue-KOK.md), section 4) 
 | Order | PR | What | State |
 |---|---|---|---|
 | 1 | [#2354](https://github.com/aaronified/fluenough/pull/2354) | About 1,000 Wiktionary words | All checks green, review applied; **open**: this session's merge was refused by its permission check |
-| 2 | [#2357](https://github.com/aaronified/fluenough/pull/2357) | 4 culture decks, 27 proverbs, creators, recommendations, situation sheets | Stacked on #2354; review applied; **open**, merge after #2354 |
+| 2 | [#2357](https://github.com/aaronified/fluenough/pull/2357) | 4 culture decks, 27 proverbs, creators, recommendations, situation sheets | Stacked on #2354; all checks green, review applied; **open**, merge after #2354 |
 
 ## Gaps
 
