@@ -1,0 +1,66 @@
+schema: 1
+id: "sd-hobbies"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "hobbies"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2249"
+    target: "ڦوڪڻو"
+    reading: "phūkiṇo"
+    ipa: "pʰuːkɪɳoː"
+    phonetic: "[pʰuːkɪɳˑoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2250"
+    target: "لغڙ"
+    reading: "laġaṛu"
+    ipa: "ləɣəɽʊ"
+    phonetic: "[ləɣˑəɽˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي لغڙ آهي"
+        reading: "hī laġaṛu āhe"
+        ipa: "hiː ləɣəɽʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو لغڙ آهي"
+        reading: "hī muṁhiñjo laġaṛu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː ləɣəɽʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2251"
+    target: "شڪار ڪرڻ"
+    reading: "śikāru karaṇu"
+    ipa: "ʃɪkɑːrʊ kərəɳʊ"
+    phonetic: "[ʃɪkˑɑːrʊ kərˑəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "شڪار", base: "شڪار", reading: "śikāru" }
+      - { word: "ڪرڻ", ref: "sd-2020" }
+  - id: "sd-2252"
+    target: "ڳائڻ"
+    reading: "ḡāiṇu"
+    ipa: "ɠɑːɪɳʊ"
+    phonetic: "[ɠɑːɪɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

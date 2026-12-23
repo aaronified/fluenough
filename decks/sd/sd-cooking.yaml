@@ -1,0 +1,89 @@
+schema: 1
+id: "sd-cooking"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "cooking"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2785"
+    target: "تندور"
+    reading: "tandūru"
+    ipa: "t̪ənd̪uːrʊ"
+    phonetic: "[t̪ənd̪uːrʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي تندور آهي"
+        reading: "hī tandūru āhe"
+        ipa: "hiː t̪ənd̪uːrʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو تندور آهي"
+        reading: "hī muṁhiñjo tandūru āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː t̪ənd̪uːrʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2786"
+    target: "انچلو"
+    reading: "añcilo"
+    ipa: "əɲt͡ɕɪloː"
+    phonetic: "[əɲt͡ɕɪlˑoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي انچلو آهي"
+        reading: "hī añcilo āhe"
+        ipa: "hiː əɲt͡ɕɪloː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو انچلو آهي"
+        reading: "hī muṁhiñjo añcilo āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː əɲt͡ɕɪloː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2788"
+    target: "گهوٽڻ"
+    reading: "ghoṭaṇu"
+    ipa: "ɡʱoːʈəɳʊ"
+    phonetic: "[ɡʱoːʈəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2789"
+    target: "ترڻ"
+    reading: "taraṇu"
+    ipa: "t̪ərəɳʊ"
+    phonetic: "[t̪ərˑəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2790"
+    target: "ڪٽڻ"
+    reading: "kuṭaṇu"
+    ipa: "kʊʈəɳʊ"
+    phonetic: "[kʊʈˑəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

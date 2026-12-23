@@ -1,0 +1,91 @@
+# Kashmiri B1 word unit hobbies. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 7 of 57 planned words.
+schema: 1
+id: "ks-hobbies"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "hobbies"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10403"
+    target: "اَبساوُن"
+    reading: "absāvun"
+    ipa: "absaːʋun"
+    phonetic: "[ɐbsaːʋʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-10404"
+    target: "تار"
+    reading: "tār"
+    ipa: "t̪aːr"
+    phonetic: "[t̪aːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10405"
+    target: "گؠوُن"
+    reading: "gyavun"
+    ipa: "ɡʲaʋun"
+    phonetic: "[ɡʲɐʋʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10406"
+    target: "گِنٛدُن"
+    reading: "gim̐dun"
+    ipa: "ɡĩd̪un"
+    phonetic: "[ɡɪ̃d̪ʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10407"
+    target: "ییٖرُن"
+    target_scripts: { devanagari: "यीरुन" }
+    reading: "yīrun"
+    ipa: "jiːrun"
+    phonetic: "[jiːrʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-10408"
+    target: "وُپھ"
+    target_scripts: { devanagari: "वुफ" }
+    reading: "vuph"
+    ipa: "ʋupʰ"
+    phonetic: "[ʋʊpʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10409"
+    target: "وُڈُن"
+    target_scripts: { devanagari: "वुडुन" }
+    reading: "vuḍun"
+    ipa: "ʋuɖun"
+    phonetic: "[ʋʊɖʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"

@@ -1,0 +1,106 @@
+schema: 1
+id: "sd-help"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "help"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2661"
+    target: "نمستي"
+    reading: "namaste"
+    ipa: "nəməst̪eː"
+    phonetic: "[nəmˑəst̪eː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2662"
+    target: "شاباس"
+    reading: "śābāsi"
+    ipa: "ʃɑːbɑːsɪ"
+    phonetic: "[ʃɑːbɑːsɪ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2663"
+    target: "صبح بخير"
+    reading: "subhu bak͟hairu"
+    ipa: "sʊbʱʊ bəxæːrʊ"
+    phonetic: "[sʊbʱˑʊ bəxˑæːrʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "صبح", ref: "sd-2114" }
+      - { word: "بخير", base: "بخير", reading: "bak͟hairu" }
+  - id: "sd-2664"
+    target: "خدا حافظ"
+    reading: "k͟hudā hāfizu"
+    ipa: "xʊd̪ɑː hɑːfɪzʊ"
+    phonetic: "[xʊd̪ˑɑː hɑːfɪzˑʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "خدا", base: "خدا", reading: "k͟hudā" }
+      - { word: "حافظ", base: "حافظ", reading: "hāfizu" }
+  - id: "sd-2665"
+    target: "الله حافظ"
+    reading: "allāhu hāfizu"
+    ipa: "əlːɑːhʊ hɑːfɪzʊ"
+    phonetic: "[əlːɑːhʊ hɑːfɪzˑʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "الله", base: "الله", reading: "allāhu" }
+      - { word: "حافظ", base: "حافظ", reading: "hāfizu" }
+  - id: "sd-2666"
+    target: "سلام"
+    reading: "salāmu"
+    ipa: "səlɑːmʊ"
+    phonetic: "[səlˑɑːmʊ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2667"
+    target: "الا"
+    reading: "alā"
+    ipa: "əlɑː"
+    phonetic: "[əlˑɑː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2668"
+    target: "مرحبا"
+    reading: "marahibā"
+    ipa: "mərəhɪbɑː"
+    phonetic: "[mərˑəhˑɪbˑɑː]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2669"
+    target: "مدت"
+    reading: "madat"
+    ipa: "məd̪ət̪"
+    phonetic: "[məd̪ˑət̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

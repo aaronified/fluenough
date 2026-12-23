@@ -1,0 +1,108 @@
+schema: 1
+id: "sd-news"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "news"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2461"
+    target: "اڀار"
+    reading: "ubhār"
+    ipa: "ʊbʱɑːr"
+    phonetic: "[ʊbʱˑɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2462"
+    target: "حملو"
+    reading: "hamlo"
+    ipa: "həmloː"
+    phonetic: "[həmloː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي حملو آهي"
+        reading: "hī hamlo āhe"
+        ipa: "hiː həmloː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2463"
+    target: "اخبار"
+    reading: "ak͟hbār"
+    ipa: "əxbɑːr"
+    phonetic: "[əxbɑːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي اخبار آهي"
+        reading: "hī ak͟hbār āhe"
+        ipa: "hiː əxbɑːr ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي اخبار آهي"
+        reading: "hī muṁhiñjī ak͟hbār āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː əxbɑːr ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2464"
+    target: "پروگرام"
+    reading: "progrāmu"
+    ipa: "proːɡrɑːmʊ"
+    phonetic: "[proːɡrɑːmʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي پروگرام آهي"
+        reading: "hī progrāmu āhe"
+        ipa: "hiː proːɡrɑːmʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو پروگرام آهي"
+        reading: "hī muṁhiñjo progrāmu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː proːɡrɑːmʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2465"
+    target: "ترقي"
+    reading: "taraqī"
+    ipa: "t̪ərəqiː"
+    phonetic: "[t̪ərˑəqˑiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2466"
+    target: "جنگ"
+    reading: "jangi"
+    ipa: "d͡ʑənɡɪ"
+    phonetic: "[d͡ʑənɡɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

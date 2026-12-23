@@ -1,0 +1,137 @@
+# Kashmiri B1 word unit government. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 10 of 46 planned words.
+schema: 1
+id: "ks-government"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "government"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10770"
+    target: "آزٲدی"
+    reading: "āzạ̄dī"
+    ipa: "aːzəːd̪iː"
+    phonetic: "[aːzəːd̪iː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10771"
+    target: "باجگُذار رِیاسَتھ"
+    reading: "bājguzār riyāsath"
+    ipa: "baːd͡ʒɡuzaːr rijaːsat̪ʰ"
+    phonetic: "[baːd͡ʒɡʊzaːr rɪjaːsɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "باجگُذار", base: "باجگُذار", reading: "bājguzār" }
+      - { word: "رِیاسَتھ", base: "رِیاسَتھ", reading: "riyāsath" }
+  - id: "ks-10772"
+    target: "پادشاہَتھ"
+    reading: "pādśāhath"
+    ipa: "paːd̪ʃaːhat̪ʰ"
+    phonetic: "[paːd̪ʃaːhɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10773"
+    target: "جۆمہوٗرِیَتھ"
+    reading: "jomhūriyath"
+    ipa: "d͡ʒomhuːrijat̪ʰ"
+    phonetic: "[d͡ʒomhuːrɪjɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10774"
+    target: "سَرمایہِ دٲری"
+    reading: "sarmāyi dạ̄rī"
+    ipa: "sarmaːji d̪əːriː"
+    phonetic: "[sɐrmaːjɪ d̪əːriː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "سَرمایہِ", base: "سَرمایہِ", reading: "sarmāyi" }
+      - { word: "دٲری", base: "دٲری", reading: "dạ̄rī" }
+  - id: "ks-10775"
+    target: "سِوَل"
+    reading: "sival"
+    ipa: "siʋal"
+    phonetic: "[sɪʋɐl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-10776"
+    target: "سِیاسَتھ"
+    target_scripts: { devanagari: "सियासथ" }
+    reading: "siyāsath"
+    ipa: "sijaːsat̪ʰ"
+    phonetic: "[sɪjaːsɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10777"
+    target: "شَخصی حۆکوٗمَتھ"
+    reading: "śak͟hsī hokūmath"
+    ipa: "ʃaxsiː hokuːmat̪ʰ"
+    phonetic: "[ʃɐxsiː hokuːmɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "شَخصی", base: "شَخصی", reading: "śak͟hsī" }
+      - { word: "حۆکوٗمَتھ", base: "حۆکوٗمَتھ", reading: "hokūmath" }
+  - id: "ks-10778"
+    target: "کُٹوال"
+    target_scripts: { devanagari: "कुटवाल्" }
+    reading: "kuṭvāl"
+    ipa: "kuʈʋaːl"
+    phonetic: "[kʊʈʋaːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10779"
+    target: "لوٗکہٕ راج"
+    reading: "lūkụ rāj"
+    ipa: "luːkɨ raːd͡ʒ"
+    phonetic: "[luːkɪ̈ raːd͡ʒ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "لوٗکہٕ", ref: "ks-1057" }
+      - { word: "راج", base: "راج", reading: "rāj" }

@@ -1,0 +1,288 @@
+# Kashmiri B1 word unit festivals. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 24 of 41 planned words.
+schema: 1
+id: "ks-festivals"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "festivals"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10270"
+    target: "اِفطیٛار"
+    reading: "iftyār"
+    ipa: "ift̪ʲaːr"
+    phonetic: "[ɪft̪ʲaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+    bases: "self"
+  - id: "ks-10271"
+    target: "اِمام"
+    target_scripts: { devanagari: "इमाम" }
+    reading: "imām"
+    ipa: "imaːm"
+    phonetic: "[ɪmaːm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10272"
+    target: "پاٹھ"
+    reading: "pāṭh"
+    ipa: "paːʈʰ"
+    phonetic: "[paːʈʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10273"
+    target: "تَفسیٖر"
+    target_scripts: { devanagari: "तफ़सीर" }
+    reading: "tafsīr"
+    ipa: "t̪afsiːr"
+    phonetic: "[t̪ɐfsiːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10274"
+    target: "ٹھوکُر"
+    target_scripts: { devanagari: "ठोकुर" }
+    reading: "ṭhōkur"
+    ipa: "ʈʰoːkur"
+    phonetic: "[ʈʰoːkʊr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10275"
+    target: "خۄطبہٕ"
+    reading: "k͟họtbụ"
+    ipa: "xɔt̪bɨ"
+    phonetic: "[xɔt̪bɪ̈]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10276"
+    target: "ڈٲلؠ"
+    reading: "ḍạ̄l'"
+    ipa: "ɖəːlʲ"
+    phonetic: "[ɖəːlʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10278"
+    target: "روزٕ تھَوُن"
+    reading: "rōzụ thavun"
+    ipa: "roːzɨ t̪ʰaʋun"
+    phonetic: "[roːzɪ̈ t̪ʰɐʋʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+    bases:
+      - { word: "روزٕ", base: "روزٕ", reading: "rōzụ" }
+      - { word: "تھَوُن", base: "تھَوُن", reading: "thavun" }
+  - id: "ks-10279"
+    target: "رَچھِ کَرنہِ"
+    reading: "rachi karni"
+    ipa: "rat͡ʃʰi karni"
+    phonetic: "[rɐt͡ʃʰɪ kɐrnɪ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "رَچھِ", base: "رَچھِ", reading: "rachi" }
+      - { word: "کَرنہِ", base: "کَرنہِ", reading: "karni" }
+  - id: "ks-10280"
+    target: "زا دۄہ مُبارَکھ"
+    reading: "zā dọh mubārakh"
+    ipa: "zaː d̪ɔh mubaːrakʰ"
+    phonetic: "[zaː d̪ɔh mʊbaːrɐkʰ]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+    bases:
+      - { word: "زا", base: "زا", reading: "zā" }
+      - { word: "مُبارَکھ", base: "مُبارَکھ", reading: "mubārakh" }
+  - id: "ks-10281"
+    target: "زَکات"
+    reading: "zakāt"
+    ipa: "zakaːt̪"
+    phonetic: "[zɐkaːt̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10283"
+    target: "فاقہٕ"
+    reading: "fāqụ"
+    ipa: "faːqɨ"
+    phonetic: "[faːqɪ̈]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10284"
+    target: "قُرآن"
+    reading: "qurān"
+    ipa: "quraːn"
+    phonetic: "[qʊraːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10285"
+    target: "وۄپَس"
+    reading: "vọpas"
+    ipa: "ʋɔpas"
+    phonetic: "[ʋɔpɐs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10286"
+    target: "وۄپَس دیُٛن"
+    reading: "vọpas dyun"
+    ipa: "ʋɔpas d̪ʲun"
+    phonetic: "[ʋɔpɐs d̪ʲʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10287"
+    target: "ؤہرٕوود"
+    reading: "vạhrụvōd"
+    ipa: "ʋəhrɨʋoːd̪"
+    phonetic: "[ʋəhrɪ̈ʋoːd̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10288"
+    target: "دَرشُن"
+    target_scripts: { devanagari: "दर्शुन" }
+    reading: "darśun"
+    ipa: "d̪arʃun"
+    phonetic: "[d̪ɐrʃʊn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10289"
+    target: "مسلم"
+    reading: "muslim"
+    ipa: "muslim"
+    phonetic: "[mʊslɪm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10290"
+    target: "مسلمان"
+    reading: "musalmān"
+    ipa: "musalmaːn"
+    phonetic: "[mʊsɐlmaːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10291"
+    target: "رَمضان"
+    reading: "ramzān"
+    ipa: "ramzaːn"
+    phonetic: "[rɐmzaːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10292"
+    target: "صَوم"
+    reading: "savm"
+    ipa: "saʋm"
+    phonetic: "[sɐʋm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10293"
+    target: "سحری"
+    reading: "sahrī"
+    ipa: "sahriː"
+    phonetic: "[sɐhriː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10294"
+    target: "کَربَلا"
+    reading: "karbalā"
+    ipa: "karbalaː"
+    phonetic: "[kɐrbɐlaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11059"
+    target: "شِو"
+    target_scripts: { devanagari: "शिव" }
+    reading: "śiv"
+    ipa: "ʃiʋ"
+    phonetic: "[ʃɪʋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"

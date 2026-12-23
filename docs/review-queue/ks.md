@@ -494,6 +494,13 @@ Facets a deck builder doubts, for a Kashmiri reviewer. See [README](README.md). 
 | ks-4054 | grammar-present | word | I am walking with پَکان is derived from the pack's sentence about boats on a lake: check that the sentence is natural for a person | Sonnet deck builder, grammar | 2026-12-06 |
 | ks-4058 | grammar-imperatives | note | imperatives -tụ (one person) and with تَو (several) are from generated paradigm; check polite sense | Sonnet deck builder, grammar | 2026-12-06 |
 | ks-4056 | grammar-imperatives | word | commands built from the pack's forms plus a course noun; check each is natural, e.g. آب اَن (bring water) | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-15015 | culture-1 | reading | engine reading of the cherry title; check the vowels | deck builder, culture | 2026-12-23 |
+| ks-15026 | culture-2 | reading | two-part river title read by the engine; check the vowels | deck builder, culture | 2026-12-23 |
+| ks-15040 | culture-3 | meaning | the English sentence is about the Indian santoor in general, not the Kashmiri one | deck builder, culture | 2026-12-23 |
+| ks-15041 | culture-3 | meaning | the title names the Kashmiri boat; the English sentence is about houseboats in general | deck builder, culture | 2026-12-23 |
+| ks-15046 | culture-3 | reading | engine reading of a long article title; check the vowels | deck builder, culture | 2026-12-23 |
+| ks-15070 | culture-4 | reading | the engine reads sūfēt; the article title has no vowel mark after ف, check whether it should be sūfiyat | Sonnet reviewer | 2026-12-23 |
+| ks-15205 | proverbs-1 | word | Wiktionary also gives this proverb with one more word, shown as another spelling | deck builder, culture | 2026-12-23 |
 
 Questions about a whole unit or the course, and words left out (old table; never asked of one card):
 
@@ -527,3 +534,20 @@ Questions about a whole unit or the course, and words left out (old table; never
 | unit-level | course-wide | two cards here differ from wave 1 cards only by a vowel mark: fry (taladun) vs pick up in the everyday verbs, sugar vs piece in the quantities; consider lookalike notes once both branches land | deck builder, wave 2a | 2026-12-06 |
 | unit-level | course-wide | a sentence from Wiktionary is used where a word card has one; the meaning of each of its other words is inferred from the translation and written as a base, check them | deck builder, wave 2a | 2026-12-06 |
 | unit-level | course-wide | the pack gives only the masculine singular present of to be (chu, chukh, chus); feminine and plural forms are seen only in Wiktionary sentences, so derived examples use the masculine | deck builder, wave 2a | 2026-12-06 |
+| ks-11018 | abstract-words | reading | engine reading am̐g differs from Wiktionary romanisation ang | deck builder, B1 words | 2026-12-23 |
+| ks-10876 | relationships | reading | engine reading ạ̄hī differs from Wiktionary romanisation ạ̄hy | deck builder, B1 words | 2026-12-23 |
+| ks-10556 | nature | reading | engine reading zav differs from Wiktionary romanisation zuv | deck builder, B1 words | 2026-12-23 |
+| ks-11059 | festivals | reading | engine reading śiv differs from Wiktionary romanisation śiw | deck builder, B1 words | 2026-12-23 |
+| ks-10723 | feelings | reading | engine reading khyamā differs from Wiktionary romanisation khæmā | deck builder, B1 words | 2026-12-23 |
+| ks-10160 | body | reading | engine reading muś differs from Wiktionary romanisation miś | deck builder, B1 words | 2026-12-23 |
+| ks-10301 | shopping | reading | engine reading mọlul differs from Wiktionary romanisation mwalul | deck builder, B1 words | 2026-12-23 |
+| ks-10946 | housing | reading | engine reading vūr differs from Wiktionary romanisation wūr | deck builder, B1 words | 2026-12-23 |
+| ks-10019 | family | reading | engine reading vēr differs from Wiktionary romanisation wīr | deck builder, B1 words | 2026-12-23 |
+| ks-10603 | nature | reading | engine reading hōm̐k differs from Wiktionary romanisation hōnk | deck builder, B1 words | 2026-12-23 |
+| ks-10408 | hobbies | reading | engine reading vuph differs from Wiktionary romanisation wuph | deck builder, B1 words | 2026-12-23 |
+| ks-10305 | shopping | reading | engine reading mọl differs from Wiktionary romanisation mwal | deck builder, B1 words | 2026-12-23 |
+| ks-11075 | abstract-words | reading | engine reading vọndụ differs from Wiktionary romanisation wwaṃdụ | deck builder, B1 words | 2026-12-23 |
+| unit-level | course-wide | 8 B1 word cards have no full vowel marks; their reading is Wiktionary's romanisation, so check reading and IPA | deck builder, B1 words | 2026-12-23 |
+| unit-level | course-wide | B1 word meanings are shortened dictionary glosses, some long or old-fashioned; check each is natural and current | deck builder, B1 words | 2026-12-23 |
+| unit-level | course-wide | B1 words marked (second word) or (third word) share a meaning with another card; check they are true synonyms in use | deck builder, B1 words | 2026-12-23 |
+| unit-level | course-wide | multiword B1 cards: a word no card teaches is given as its own base, with the reading taken from the card; check which are forms of another word | reviewer, B1 words | 2026-12-23 |

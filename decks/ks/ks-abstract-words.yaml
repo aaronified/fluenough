@@ -1,0 +1,750 @@
+# Kashmiri B1 word unit abstract-words. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 62 of 62 planned words.
+schema: 1
+id: "ks-abstract-words"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "abstract-words"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-11012"
+    target: "ایٖمان"
+    target_scripts: { devanagari: "ईमान" }
+    reading: "īmān"
+    ipa: "iːmaːn"
+    phonetic: "[iːmaːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11013"
+    target: "اَبؠن"
+    reading: "abyan"
+    ipa: "abʲan"
+    phonetic: "[ɐbʲɐn]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11014"
+    target: "اَٹوٗٹ"
+    reading: "aṭūṭ"
+    ipa: "aʈuːʈ"
+    phonetic: "[ɐʈuːʈ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11015"
+    target: "اَٹَل"
+    reading: "aṭal"
+    ipa: "aʈal"
+    phonetic: "[ɐʈɐl]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11016"
+    target: "اَدۄے"
+    reading: "adọy"
+    ipa: "ad̪ɔj"
+    phonetic: "[ɐd̪ɔj]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-11017"
+    target: "اَرژَن"
+    reading: "arċan"
+    ipa: "art͡san"
+    phonetic: "[ɐrt͡sɐn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-11018"
+    target: "اَنٛگ"
+    reading: "am̐g"
+    ipa: "ãɡ"
+    phonetic: "[ɐ̃ɡ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11019"
+    target: "اۆک زَمٲنؠ"
+    reading: "ok zamạ̄n'"
+    ipa: "ok zaməːnʲ"
+    phonetic: "[ok zɐməːnʲ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "اۆک", base: "اۆک", reading: "ok" }
+      - { word: "زَمٲنؠ", base: "زَمٲنؠ", reading: "zamạ̄n'" }
+  - id: "ks-11020"
+    target: "آدَن"
+    reading: "ādan"
+    ipa: "aːd̪an"
+    phonetic: "[aːd̪ɐn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11021"
+    target: "آگُر"
+    target_scripts: { devanagari: "आगुर" }
+    reading: "āgur"
+    ipa: "aːɡur"
+    phonetic: "[aːɡʊr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-11022"
+    target: "آے"
+    reading: "āy"
+    ipa: "aːj"
+    phonetic: "[aːj]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11023"
+    target: "أنٛزرَن"
+    reading: "ạm̐zran"
+    ipa: "ə̃zran"
+    phonetic: "[ə̃zrɐn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11024"
+    target: "بار"
+    reading: "bār"
+    ipa: "baːr"
+    phonetic: "[baːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11025"
+    target: "بوگ"
+    target_scripts: { devanagari: "बोग" }
+    reading: "bōg"
+    ipa: "boːɡ"
+    phonetic: "[boːɡ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11026"
+    target: "پاے"
+    reading: "pāy"
+    ipa: "paːj"
+    phonetic: "[paːj]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11027"
+    target: "پٲدٕ"
+    target_scripts: { devanagari: "पाॅदॖ" }
+    reading: "pạ̄dụ"
+    ipa: "pəːd̪ɨ"
+    phonetic: "[pəːd̪ɪ̈]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11028"
+    target: "پرَٛکٕرٲن"
+    reading: "prakụrạ̄n"
+    ipa: "prakɨrəːn"
+    phonetic: "[prɐkɪ̈rəːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11029"
+    target: "پرٛاگ"
+    reading: "prāg"
+    ipa: "praːɡ"
+    phonetic: "[praːɡ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11030"
+    target: "پرٛانؠر"
+    reading: "prānyar"
+    ipa: "praːnʲar"
+    phonetic: "[praːnʲɐr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11031"
+    target: "پوگ"
+    target_scripts: { devanagari: "पोग" }
+    reading: "pōg"
+    ipa: "poːɡ"
+    phonetic: "[poːɡ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11032"
+    target: "پَدٕکرٛٲم"
+    reading: "padụkrạ̄m"
+    ipa: "pad̪ɨkrəːm"
+    phonetic: "[pɐd̪ɪ̈krəːm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11033"
+    target: "پھاس"
+    reading: "phās"
+    ipa: "pʰaːs"
+    phonetic: "[pʰaːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11034"
+    target: "پھَش"
+    target_scripts: { devanagari: "फश" }
+    reading: "phaś"
+    ipa: "pʰaʃ"
+    phonetic: "[pʰɐʃ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11035"
+    target: "پھُرَتھ"
+    target_scripts: { devanagari: "फुरथ" }
+    reading: "phurath"
+    ipa: "pʰurat̪ʰ"
+    phonetic: "[pʰʊrɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11036"
+    target: "خَطا"
+    target_scripts: { devanagari: "ख़ता" }
+    reading: "k͟hatā"
+    ipa: "xat̪aː"
+    phonetic: "[xɐt̪aː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11037"
+    target: "خٔمِیازٕ"
+    reading: "k͟hạmiyāzụ"
+    ipa: "xəmijaːzɨ"
+    phonetic: "[xəmɪjaːzɪ̈]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11038"
+    target: "دَب"
+    target_scripts: { devanagari: "दब" }
+    reading: "dab"
+    ipa: "d̪ab"
+    phonetic: "[d̪ɐb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11039"
+    target: "ڈۆلمُت"
+    reading: "ḍolmut"
+    ipa: "ɖolmut̪"
+    phonetic: "[ɖolmʊt̪]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11040"
+    target: "رَژٕوٲنؠ"
+    reading: "raċụvạ̄n'"
+    ipa: "rat͡sɨʋəːnʲ"
+    phonetic: "[rɐt͡sɪ̈ʋəːnʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11041"
+    target: "رِکھ"
+    target_scripts: { devanagari: "रिख" }
+    reading: "rikh"
+    ipa: "rikʰ"
+    phonetic: "[rɪkʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-11042"
+    target: "رٔچھ"
+    reading: "rạch"
+    ipa: "rət͡ʃʰ"
+    phonetic: "[rət͡ʃʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-11043"
+    target: "رٟپھ"
+    target_scripts: { devanagari: "रॗफ" }
+    reading: "rụ̄ph"
+    ipa: "rɨːpʰ"
+    phonetic: "[rɨːpʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11044"
+    target: "زاتھ"
+    target_scripts: { devanagari: "ज़ाथ" }
+    reading: "zāth"
+    ipa: "zaːt̪ʰ"
+    phonetic: "[zaːt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11045"
+    target: "زان"
+    target_scripts: { devanagari: "ज़ान" }
+    reading: "zān"
+    ipa: "zaːn"
+    phonetic: "[zaːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11046"
+    target: "زیٖوَن"
+    target_scripts: { devanagari: "ज़ीवन" }
+    reading: "zīvan"
+    ipa: "ziːʋan"
+    phonetic: "[ziːʋɐn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-11047"
+    target: "زَڈ"
+    reading: "zaḍ"
+    ipa: "zaɖ"
+    phonetic: "[zɐɖ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+    bases: "self"
+  - id: "ks-11048"
+    target: "زَگَتھ"
+    target_scripts: { devanagari: "ज़गथ" }
+    reading: "zagath"
+    ipa: "zaɡat̪ʰ"
+    phonetic: "[zɐɡɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11049"
+    target: "زَنَم"
+    target_scripts: { devanagari: "ज़नम" }
+    reading: "zanam"
+    ipa: "zanam"
+    phonetic: "[zɐnɐm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11050"
+    target: "ژیر"
+    target_scripts: { devanagari: "च़ेर" }
+    reading: "ċēr"
+    ipa: "t͡seːr"
+    phonetic: "[t͡seːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-11051"
+    target: "ژؠتھ"
+    target_scripts: { devanagari: "च़्यथ" }
+    reading: "ċyath"
+    ipa: "t͡sʲat̪ʰ"
+    phonetic: "[t͡sʲɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11052"
+    target: "ژۆمرَن"
+    reading: "ċomran"
+    ipa: "t͡somran"
+    phonetic: "[t͡somrɐn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11053"
+    target: "سؠزَر"
+    reading: "syazar"
+    ipa: "sʲazar"
+    phonetic: "[sʲɐzɐr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11054"
+    target: "سَنٛز"
+    target_scripts: { devanagari: "संज़" }
+    reading: "sam̐z"
+    ipa: "sãz"
+    phonetic: "[sɐ̃z]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11056"
+    target: "شٲنٛتی"
+    reading: "śạ̄m̐tī"
+    ipa: "ʃə̃ːt̪iː"
+    phonetic: "[ʃə̃ːt̪iː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11057"
+    target: "شوٗب"
+    reading: "śūb"
+    ipa: "ʃuːb"
+    phonetic: "[ʃuːb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11058"
+    target: "شوٗبرَن"
+    reading: "śūbran"
+    ipa: "ʃuːbran"
+    phonetic: "[ʃuːbrɐn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11060"
+    target: "عَقٕل"
+    reading: "aqụl"
+    ipa: "aqɨl"
+    phonetic: "[ɐqɪ̈l]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11061"
+    target: "کٲڈؠ"
+    target_scripts: { devanagari: "कऻड्य" }
+    reading: "kạ̄ḍ'"
+    ipa: "kəːɖʲ"
+    phonetic: "[kəːɖʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11062"
+    target: "گاٹہٕ"
+    target_scripts: { devanagari: "गाटॖ" }
+    reading: "gāṭụ"
+    ipa: "ɡaːʈɨ"
+    phonetic: "[ɡaːʈɪ̈]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11063"
+    target: "گاٹہٕ جار"
+    reading: "gāṭụ jār"
+    ipa: "ɡaːʈɨ d͡ʒaːr"
+    phonetic: "[ɡaːʈɪ̈ d͡ʒaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "جار", base: "جار", reading: "jār" }
+  - id: "ks-11064"
+    target: "گاش"
+    target_scripts: { devanagari: "गाश" }
+    reading: "gāś"
+    ipa: "ɡaːʃ"
+    phonetic: "[ɡaːʃ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11065"
+    target: "مٲنٛتھٕر"
+    reading: "mạ̄m̐thụr"
+    ipa: "mə̃ːt̪ʰɨr"
+    phonetic: "[mə̃ːt̪ʰɪ̈r]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11066"
+    target: "مَزہَب"
+    reading: "mazhab"
+    ipa: "mazhab"
+    phonetic: "[mɐzhɐb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11067"
+    target: "نَوُتھ"
+    reading: "navuth"
+    ipa: "naʋut̪ʰ"
+    phonetic: "[nɐʋʊt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11068"
+    target: "وَرگ"
+    reading: "varg"
+    ipa: "ʋarɡ"
+    phonetic: "[ʋɐrɡ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11069"
+    target: "وَرگہٕ بَنٛدی"
+    reading: "vargụ bam̐dī"
+    ipa: "ʋarɡɨ bãd̪iː"
+    phonetic: "[ʋɐrɡɪ̈ bɐ̃d̪iː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "وَرگہٕ", ref: "ks-11068" }
+      - { word: "بَنٛدی", base: "بَنٛدی", reading: "bam̐dī" }
+  - id: "ks-11070"
+    target: "ہٲل"
+    reading: "hạ̄l"
+    ipa: "həːl"
+    phonetic: "[həːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11071"
+    target: "ہِشَر"
+    reading: "hiśar"
+    ipa: "hiʃar"
+    phonetic: "[hɪʃɐr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11072"
+    target: "یَژھ پَژھ"
+    reading: "yaċh paċh"
+    ipa: "jat͡sʰ pat͡sʰ"
+    phonetic: "[jɐt͡sʰ pɐt͡sʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11073"
+    target: "زَمانہٕ"
+    target_scripts: { devanagari: "ज़मानॖ" }
+    reading: "zamānụ"
+    ipa: "zamaːnɨ"
+    phonetic: "[zɐmaːnɪ̈]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11075"
+    target: "وۄندٕ"
+    target_scripts: { devanagari: "व्वंदॖ" }
+    reading: "vọndụ"
+    ipa: "ʋɔnd̪ɨ"
+    phonetic: "[ʋɔnd̪ɪ̈]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-11076"
+    target: "رَحْمت"
+    reading: "rahmat"
+    ipa: "rahmat̪"
+    phonetic: "[rɐhmɐt̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases: "self"

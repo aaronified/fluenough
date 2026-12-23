@@ -1,0 +1,81 @@
+# Kashmiri B1 word unit careers. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 6 of 56 planned words.
+schema: 1
+id: "ks-careers"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "careers"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10783"
+    target: "پرَٛتھُن"
+    target_scripts: { devanagari: "प्रथुन" }
+    reading: "prathun"
+    ipa: "prat̪ʰun"
+    phonetic: "[prɐt̪ʰʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10784"
+    target: "والُن"
+    target_scripts: { devanagari: "वालुन" }
+    reading: "vālun"
+    ipa: "ʋaːlun"
+    phonetic: "[ʋaːlʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10785"
+    target: "وۄستٲدِل"
+    reading: "vọstạ̄dil"
+    ipa: "ʋɔst̪əːd̪il"
+    phonetic: "[ʋɔst̪əːd̪ɪl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10786"
+    target: "وۄستہٕ"
+    reading: "vọstụ"
+    ipa: "ʋɔst̪ɨ"
+    phonetic: "[ʋɔst̪ɪ̈]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10787"
+    target: "وۄستہٕ کار"
+    reading: "vọstụ kār"
+    ipa: "ʋɔst̪ɨ kaːr"
+    phonetic: "[ʋɔst̪ɪ̈ kaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "کار", base: "کار", reading: "kār" }
+  - id: "ks-10788"
+    target: "وۄستِل"
+    reading: "vọstil"
+    ipa: "ʋɔst̪il"
+    phonetic: "[ʋɔst̪ɪl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"

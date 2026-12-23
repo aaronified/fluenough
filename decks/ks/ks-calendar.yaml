@@ -1,0 +1,243 @@
+# Kashmiri B1 word unit calendar. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 20 of 15 planned words.
+schema: 1
+id: "ks-calendar"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "calendar"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10251"
+    target: "تٲریٖخ"
+    reading: "tạ̄rīk͟h"
+    ipa: "t̪əːriːx"
+    phonetic: "[t̪əːriːx]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10252"
+    target: "جَماتھ"
+    reading: "jamāth"
+    ipa: "d͡ʒamaːt̪ʰ"
+    phonetic: "[d͡ʒɐmaːt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10253"
+    target: "چِلَے خۄرٕد"
+    reading: "cilay k͟họrụd"
+    ipa: "t͡ʃilaj xɔrɨd̪"
+    phonetic: "[t͡ʃɪlɐj xɔrɪ̈d̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "چِلَے", base: "چِلَے", reading: "cilay" }
+  - id: "ks-10254"
+    target: "رؠتھ"
+    reading: "ryath"
+    ipa: "rʲat̪ʰ"
+    phonetic: "[rʲɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10256"
+    target: "وار"
+    reading: "vār"
+    ipa: "ʋaːr"
+    phonetic: "[ʋaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10257"
+    target: "ہار"
+    target_scripts: { devanagari: "हार" }
+    reading: "hār"
+    ipa: "haːr"
+    phonetic: "[haːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10258"
+    target: "ماگ"
+    target_scripts: { devanagari: "माग" }
+    reading: "māg"
+    ipa: "maːɡ"
+    phonetic: "[maːɡ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10259"
+    target: "پھاگُن"
+    target_scripts: { devanagari: "फागुन" }
+    reading: "phāgun"
+    ipa: "pʰaːɡun"
+    phonetic: "[pʰaːɡʊn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10260"
+    target: "ژِتھٕر"
+    target_scripts: { devanagari: "च़िथॖर" }
+    reading: "ċithụr"
+    ipa: "t͡sit̪ʰɨr"
+    phonetic: "[t͡sɪt̪ʰɪ̈r]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10261"
+    target: "وَہؠکھ"
+    target_scripts: { devanagari: "वह्यख" }
+    reading: "vahyakh"
+    ipa: "ʋahʲakʰ"
+    phonetic: "[ʋɐhʲɐkʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10262"
+    target: "بیساکھ"
+    reading: "bēsākh"
+    ipa: "beːsaːkʰ"
+    phonetic: "[beːsaːkʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10263"
+    target: "زیٹھ"
+    target_scripts: { devanagari: "ज़ेठ" }
+    reading: "zēṭh"
+    ipa: "zeːʈʰ"
+    phonetic: "[zeːʈʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10264"
+    target: "شرٛاوُن"
+    target_scripts: { devanagari: "श्रावुन" }
+    reading: "śrāvun"
+    ipa: "ʃraːʋun"
+    phonetic: "[ʃraːʋʊn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10265"
+    target: "بٲدٕرپؠتھ"
+    reading: "bạ̄dụrpyath"
+    ipa: "bəːd̪ɨrpʲat̪ʰ"
+    phonetic: "[bəːd̪ɪ̈rpʲɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-10266"
+    target: "ٲشِد"
+    reading: "ạ̄śid"
+    ipa: "əːʃid̪"
+    phonetic: "[əːʃɪd̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10267"
+    target: "کارتِکھ"
+    target_scripts: { devanagari: "कार्तिख" }
+    reading: "kārtikh"
+    ipa: "kaːrt̪ikʰ"
+    phonetic: "[kaːrt̪ɪkʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10268"
+    target: "مَنٛجہۆر"
+    reading: "mam̐jhor"
+    ipa: "mãd͡ʒhor"
+    phonetic: "[mɐ̃d͡ʒhor]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-10269"
+    target: "پوہ"
+    reading: "pōh"
+    ipa: "poːh"
+    phonetic: "[poːh]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-10277"
+    target: "روز"
+    reading: "rōz"
+    ipa: "roːz"
+    phonetic: "[roːz]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10282"
+    target: "شۆکُروار"
+    reading: "śokurvār"
+    ipa: "ʃokurʋaːr"
+    phonetic: "[ʃokʊrʋaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
