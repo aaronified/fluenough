@@ -83,4 +83,3 @@ Not done:
 - Creators, proverbs, recommendations: none added (12 creators, 32 proverbs and a recommendations file already exist).
 - Skipped items: no English link or no Wiktionary reading (for example Krai Thong, Lilit Phra Lo, Menora, Yi Peng, Benjarong, most large temples and modern artists); ambiguous word splits (Krayasat, Bang Rachan, Sepak takraw); foreign-centred, generic or broken first sentences (for example Larb, Sang Sinxay, Foi thong, Vesak).
 - Nothing is checked by a Thai speaker; doubts are in `docs/review-queue/th.md`.
-- Branch `decks/th-c-culture3` is left if the merge did not delete it.
