@@ -22,24 +22,14 @@ Facets a deck builder doubts, for a Hausa reviewer. See [README](README.md). Row
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
-| ha-4900 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
-| ha-4901 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4902 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
-| ha-4903 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
-| ha-4904 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4905 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4906 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4907 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4908 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4909 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
-| ha-4910 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
-| ha-4911 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
-| ha-4912 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
-| ha-4913 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
-| ha-4914 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4915 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4916 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4917 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4918 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4919 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
-| ha-4920 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
