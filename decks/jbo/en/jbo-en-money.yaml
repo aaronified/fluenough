@@ -5,96 +5,31 @@ core: "jbo-money"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Money: banks, bills, prices and payment"
 license: "CC-BY-SA-4.0"
-description: "Money: banks, bills, prices and payment: fepni, dekto, decti, centi, milti, mikri, nanvi, picti. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+description: "Money: banks, bills, prices and payment: binra, cteki, fepni, terve'u, zivle. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
 tags: ["unreviewed"]
 cards:
+  "jbo-1281":
+    native: "insure"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): insure; x1 insures/indemnifies x2 (person) against peril x3 (event) providing benefit(s) x4 (event). Sourced: Wiktionary Lojban entry \"binra\" (Appendix:Lojban/binra, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1282":
+    native: "tax"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): tax; x1 is a tax/levy/duty on goods/services/event x2 levied against x3 by authority/collector x4. Sourced: Wiktionary Lojban entry \"cteki\" (Appendix:Lojban/cteki, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko'a kakne lo nu jdika lo cteki":
+        native: "He was able to reduce taxes."
+        bases:
+          "cteki": "tax"
   "jbo-1586":
     native: "cent"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): cent; x1 is measured in kopeck/cent money-subunits as x2 [quantity], in monetary system x3. Sourced: Wiktionary Lojban entry \"fepni\" (Appendix:Lojban/fepni, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1587":
-    native: "ten"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): ten; x1 is ten (10; 1*101) of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"dekto\" (Appendix:Lojban/dekto, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1588":
-    native: "tenth"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): tenth; x1 is a tenth (1/10) of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"decti\" (Appendix:Lojban/decti, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1589":
-    native: "centi-"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): centi-; x1 is a hundredth (1/100) of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"centi\" (Appendix:Lojban/centi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1590":
-    native: "thousandth"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): thousandth; x1 is a thousandth [1/1000] of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"milti\" (Appendix:Lojban/milti, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1591":
-    native: "micro"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): micro; x1 is a millionth [10-6] of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"mikri\" (Appendix:Lojban/mikri, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1592":
-    native: "nano"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): nano; x1 is a billionth/thousand-millionth (1x10-9) of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"nanvi\" (Appendix:Lojban/nanvi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1593":
-    native: "pico"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): pico; x1 is a trillionth (10-12 of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"picti\" (Appendix:Lojban/picti, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1594":
-    native: "femto"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): femto; x1 is 10-15 of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"femti\" (Appendix:Lojban/femti, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1595":
-    native: "atto"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): atto; x1 is 10-18 of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"xatsi\" (Appendix:Lojban/xatsi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1596":
-    native: "zepto"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): zepto; x1 is 10-21 of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"zepti\" (Appendix:Lojban/zepti, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1597":
-    native: "yocto-"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): yocto-; x1 is 10-24 of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"gocti\" (Appendix:Lojban/gocti, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1598":
-    native: "peta"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): peta; x1 is 1015 of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"petso\" (Appendix:Lojban/petso, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1599":
-    native: "tera"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): tera; x1 is a trillion [1012] of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"terto\" (Appendix:Lojban/terto, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1600":
-    native: "exa"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): exa; x1 is 1018 of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"xexso\" (Appendix:Lojban/xexso, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1601":
-    native: "zetta-"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): zetta-; x1 is 1021 of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"zetro\" (Appendix:Lojban/zetro, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-1602":
-    native: "yotta"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): yotta; x1 is 1024 of x2 in dimension/aspect x3 (default is units). Sourced: Wiktionary Lojban entry \"gotro\" (Appendix:Lojban/gotro, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
   "jbo-1603":
-    native: "to buy"
+    native: "buy"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): buy; x1 is a buyer purchasing goods x2 from seller x3 for amount/cost/expense x4. Sourced: Wiktionary Lojban entry \"terve'u\" (Appendix:Lojban/terve'u, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
@@ -102,8 +37,13 @@ cards:
       "ko terve'u":
         native: "Buy!"
         bases:
-          "terve'u": "to buy"
+          "terve'u": "buy"
       "mi terve'u lo xrula":
         native: "I'm buying a flower."
         bases:
-          "terve'u": "to buy"
+          "terve'u": "buy"
+  "jbo-1976":
+    native: "invest"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): invest; x1 (agent) invests resources x2 in investment x3 expecting return/profit x4 (object(s)/event). Sourced: Wiktionary Lojban entry \"zivle\" (Appendix:Lojban/zivle, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
