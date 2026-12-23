@@ -44,7 +44,7 @@ Facets a deck builder doubts, for a Mizo reviewer. See [README](README.md). Rows
 | lus-2149 | body | meaning | taken from the unreviewed Mizo test wiki on Incubator | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2151 | things | meaning | taken from the translation table of English "light", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2155 | things | meaning | taken from the translation table of English "iron", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
-| lus-2164 | clothes | meaning | taken from the translation table of English "yellow", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
+| lus-2164 | describing | meaning | taken from the translation table of English "yellow", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2165 | clothes | meaning | taken from the translation table of English "blue", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2170 | animals | meaning | taken from the translation table of English "ant", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2173 | animals | meaning | taken from the translation table of English "bee", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
@@ -91,7 +91,7 @@ Facets a deck builder doubts, for a Mizo reviewer. See [README](README.md). Rows
 | lus-2359 | workplace | meaning | taken from the translation table of English "order", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2361 | workplace | meaning | taken from the translation table of English "order", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2364 | workplace | meaning | taken from the translation table of English "order", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
-| lus-2365 | geography | meaning | taken from the translation table of English "sunset", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
+| lus-2365 | abstract-words | meaning | taken from the translation table of English "sunset", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2366 | geography | meaning | taken from the translation table of English "continent", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2368 | geography | meaning | taken from the translation table of English "sunrise", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2369 | geography | meaning | taken from the translation table of English "sunset", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
@@ -134,7 +134,7 @@ Facets a deck builder doubts, for a Mizo reviewer. See [README](README.md). Rows
 | lus-2457 | emergencies | meaning | taken from the translation table of English "caution", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2460 | emergencies | meaning | taken from the translation table of English "light", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2466 | emergencies | meaning | taken from the translation table of English "caution", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
-| lus-2467 | emergencies | meaning | taken from the translation table of English "caution", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
+| lus-2467 | law | meaning | taken from the translation table of English "caution", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2475 | law | meaning | taken from the translation table of English "decision", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2485 | verbs-4 | meaning | taken from the translation table of English "thin", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2499 | verbs-4 | meaning | taken from the translation table of English "thin", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
@@ -147,7 +147,7 @@ Facets a deck builder doubts, for a Mizo reviewer. See [README](README.md). Rows
 | lus-2528 | abstract-words | meaning | taken from the translation table of English "start", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2532 | abstract-words | meaning | taken from the translation table of English "search", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2533 | abstract-words | meaning | taken from the translation table of English "search", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
-| lus-2014 | pronouns | word | Wiktionary files this word under a broken page title | Sonnet builder (lus words) | 2026-12-23 |
+| lus-2014 | pronouns | word | taken as the singular named by the Wiktionary entry for in, not from an entry for i | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2121 | groceries | word | the parts given as base words are a guess from separate headwords | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2169 | animals | word | the parts given as base words are a guess from separate headwords | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2243 | chores | word | the parts given as base words are a guess from separate headwords | Sonnet builder (lus words) | 2026-12-23 |
