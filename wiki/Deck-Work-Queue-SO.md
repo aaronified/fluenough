@@ -36,3 +36,25 @@ Shortfall against the plan (about 690 words, 368 built): the Somali Wiktionary h
 Left for the owner: a Somali speaker's review of `docs/review-queue/so.md` (A1 level, the glosses, the tone-marked forms); the many A1 words the source does not hold. Branch to delete after merge: `decks/so-a1-wave1`.
 
 Lesson: Somali Wiktionary is a thin and noisy source (the dump has wrong glosses and clan-political entries), so a thin wave stops well below the plan; head lines carry tone-marked headwords, gender, plural and verb forms.
+
+## 4. Completion pass (2026-12-23)
+
+Target: the Wiktionary and Tatoeba maximum (smaller than B1 plus culture).
+
+| PR | Base | What | State |
+|---|---|---|---|
+| #2358 | decks-live | 837 word cards (`so-0401` to `so-1254`, ids dropped in review left unused), 5 grammar decks, planned words restored to the pre-#2039 plan | Reviewed; merge first |
+| #2359 | decks-live | 72 culture cards, 2 proverbs, 1 situations sheet | Reviewed; merge second |
+
+The merges were left to the owner: the session's permission system denied them.
+
+B1Progress (words): 378/2478 (15%) in the index before, 370/2808 (13%) against the original plan; about 1215/2835 (42%) with #2358. Culture 0/72 to 72/72 with #2359.
+
+Gaps:
+
+- Words: the source is used up. `so-cinema` has none, and many units are short.
+- Grammar: only gender, present tense, tenses, imperative and tone have source forms.
+- Proverbs: two with English meanings (English Wikiquote). Kirk's 1905 grammar was not read: the download redirected to a host the network blocks.
+- Situations: one sheet; no other is supported by existing cards and Wikivoyage.
+- Creators (3) and recommendations (6) already exist.
+- Wikimedia APIs returned 429 and were not called again; the genre sources are official dumps. No Incubator source.
