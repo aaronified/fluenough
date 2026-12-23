@@ -1,0 +1,41 @@
+schema: 1
+id: "bho-grammar-comparison"
+part: "core"
+kind: "vocab"
+language: { code: "bho", iso639_3: "bho", name: "Bhojpuri", script: "devanagari", tts: "hi-IN", icon: "भो" }
+license: "CC-BY-SA-4.0"
+source: "English Wikipedia, Bhojpuri grammar (read 2026-12-23), CC BY-SA"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "bho-2610"
+    target: "ई लइक ओकरा से ढेर सुन्नर बाटे।"
+    reading: "ī laik ōkrā sē ḍhēr sunnar bāṭē."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ई", ref: "bho-2019" }
+      - { word: "लइक", ref: "bho-2045" }
+      - { word: "ओकरा", ref: "bho-2013" }
+      - { word: "से", ref: "bho-2601" }
+      - { word: "ढेर", ref: "bho-2099" }
+      - { word: "सुन्नर", base: "सुन्नर", reading: "sunnar" }
+      - { word: "बाटे", base: "बाटे", reading: "bāṭē" }
+  - id: "bho-2611"
+    target: "ऊ लइका एकरा से उमिर मे तनि उनइस हवे।"
+    reading: "ū laikā ēkrā sē umir mē tani unais havē."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ऊ", ref: "bho-2013" }
+      - { word: "लइका", ref: "bho-2045" }
+      - { word: "एकरा", ref: "bho-2019" }
+      - { word: "से", ref: "bho-2601" }
+      - { word: "उमिर", ref: "bho-2049" }
+      - { word: "मे", ref: "bho-2177" }
+      - { word: "तनि", ref: "bho-2104" }
+      - { word: "उनइस", base: "उनइस", reading: "unais" }
+      - { word: "हवे", base: "हवे", reading: "havē" }

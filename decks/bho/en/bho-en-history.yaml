@@ -1,0 +1,15 @@
+schema: 1
+id: "bho-en-history"
+kind: "layer"
+core: "bho-history"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "History"
+license: "CC-BY-SA-4.0"
+description: "History from Wiktionary and Wikipedia. Not yet checked by a Bhojpuri speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "bho-2439":
+    native: "king"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary (Bhojpuri entries and translation tables, via the dictionary pack dictionaries/bho, kaikki 2026-10-30), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi), not the source's; not checked by a native speaker."

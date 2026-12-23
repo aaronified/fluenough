@@ -1,0 +1,19 @@
+schema: 1
+id: "bho-en-grammar-relative-clauses"
+kind: "layer"
+core: "bho-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The relative pronoun जे (jē)"
+license: "CC-BY-SA-4.0"
+description: "The relative pronoun जे (jē), who or which. Not yet checked by a Bhojpuri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "The relative pronoun जे (jē)"
+  slot_name: "form"
+  slots:
+    "direct": "subject"
+    "obl": "before a postposition (oblique)"
+    "gen": "possessive"
+  entries:
+    "je": "who, which (relative)"
+  notes: "From the relative pronoun table of the Wikipedia article on Bhojpuri grammar. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by a Bhojpuri speaker: please report any mistake."

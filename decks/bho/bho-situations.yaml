@@ -1,0 +1,38 @@
+# Bhojpuri situation sheets (#724, #1145): lists of card ids, never card text.
+schema: 1
+id: "bho-situations"
+name: "Bhojpuri situations"
+kind: situations
+language: { code: bho, iso639_3: bho, name: Bhojpuri, script: devanagari, icon: "भो" }
+license: "CC-BY-SA-4.0"
+description: "Key words for everyday moments. Not yet checked by a Bhojpuri speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Meeting people" }
+    words: ["bho-0001", "bho-0002", "bho-0003", "bho-0004", "bho-0015", "bho-0016", "bho-0017", "bho-0018", "bho-0007", "bho-0005"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Asking the way" }
+    words: ["bho-0010", "bho-0137", "bho-0133", "bho-0134", "bho-1160", "bho-0013", "bho-0011"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Places and country" }
+    words: ["bho-1155", "bho-1156", "bho-1157", "bho-1158", "bho-1159", "bho-1160", "bho-1161", "bho-1162"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Food and drink" }
+    words: ["bho-0125", "bho-0126", "bho-0127", "bho-0006", "bho-0007", "bho-1106", "bho-1117", "bho-1147", "bho-1145", "bho-1134"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "At home" }
+    words: ["bho-0128", "bho-1171", "bho-1170", "bho-1172", "bho-0019", "bho-1116"]
+  - id: "school"
+    icon: "school"
+    title: { en: "Reading and study" }
+    words: ["bho-1114", "bho-1115", "bho-1163", "bho-1164", "bho-1119", "bho-0014"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Asking for help" }
+    words: ["bho-0020", "bho-0009", "bho-0010", "bho-0012", "bho-0019", "bho-0013"]
