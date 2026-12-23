@@ -1,0 +1,23 @@
+# Popular works of the Rajasthani-speaking world that are not in the public domain: the learner finds them (a library, a shop, a service) and the app asks
+# the questions after the learner has marked the work as seen, read or heard. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
+# "Source-it-yourself works"). No links are given: no link has been checked. Each entry names the English Wikipedia page its briefing and questions are taken from.
+schema: 1
+kind: "recommendations"
+id: "recommendations-raj"
+language: "raj"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/Vijaydan_Detha
+  - id: "raj-rec-batan-ri-phulwari"
+    medium: "book"
+    title: { text: "Batan Ri Phulwari" }
+    creator: ["raj-vijaydan-detha"]
+    year: 1960
+    level: "C1"
+    script: "devanagari"
+    briefing: { en: "Vijaydan Detha's collection of stories in 14 volumes, published from 1960 to 1975. The name is glossed as 'Garden of Tales', and the stories draw on folklore in the spoken dialects of Rajasthan." }
+    questions:
+      - { id: "q1", prompt: { en: "How many volumes does the collection have?" }, options: { en: ["Three", "Seven", "Fourteen"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What do the stories draw on?" }, options: { en: ["Folklore in the spoken dialects of Rajasthan", "Court records of the Mughal emperors", "Translations of English novels"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which institute did the author found with Komal Kothari to document Rajasthani folklore?" }, options: { en: ["Sahitya Akademi", "Rupayan Sansthan", "Rajasthani Granthagar"] }, answer: 2 }
+    tags: ["unreviewed"]

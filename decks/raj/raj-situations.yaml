@@ -1,0 +1,40 @@
+# Rajasthani situation sheets (wiki/Deck-Format.md, "Situations files"): lists of card ids from the phrasebook and the word decks, never card text. Not yet checked by a Rajasthani speaker.
+schema: 1
+id: "raj-situations"
+name: "Rajasthani situations"
+kind: situations
+language: { code: raj, iso639_3: raj, name: Rajasthani, script: devanagari, tts: hi-IN, icon: "रा" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments, taken from the phrasebook and the word decks. Not yet checked by a Rajasthani speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and courtesy" }
+    phrases: ["raj-9001", "raj-9002", "raj-9014", "raj-9020", "raj-9015", "raj-9021", "raj-9016", "raj-9017", "raj-9022", "raj-9023", "raj-9026", "raj-9025", "raj-0101", "raj-9024"]
+    words: ["raj-1161", "raj-1437", "raj-1435", "raj-1436"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergencies and help" }
+    phrases: ["raj-9019", "raj-9027", "raj-9028", "raj-9012", "raj-9013"]
+    words: ["raj-1406", "raj-0128", "raj-0125"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Roads and directions" }
+    phrases: ["raj-9031", "raj-9032", "raj-9018"]
+    words: ["raj-1166", "raj-1162", "raj-0137", "raj-0133", "raj-0134", "raj-1307", "raj-1308", "raj-1309"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Food and drink" }
+    phrases: ["raj-9023", "raj-9022"]
+    words: ["raj-0125", "raj-1146", "raj-1136", "raj-1237", "raj-1233", "raj-1244", "raj-1243", "raj-1245", "raj-1246", "raj-1147", "raj-1328", "raj-1172", "raj-1323"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "Hotel and lodging" }
+    phrases: ["raj-9029", "raj-9016"]
+    words: ["raj-0128", "raj-1163", "raj-1374", "raj-1376", "raj-1156", "raj-1152"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Money" }
+    phrases: ["raj-9030"]
+    words: ["raj-1396", "raj-1397", "raj-1149", "raj-1401"]
