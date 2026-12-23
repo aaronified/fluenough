@@ -11,7 +11,7 @@ Facets a deck builder doubts, for a Chhattisgarhi reviewer. See [README](README.
 | hne-1102 | hne-things | scope: जस (fame, glory, praise) is a literary word; confirm it belongs at A1 | Sonnet builder (hne a1 wave 1) | 2026-12-08 |
 | hne-1112 | hne-numbers-big | meaning: सहस is glossed "thousand" with हजार (hajār) as a synonym; confirm which is the everyday form | Sonnet builder (hne a1 wave 1) | 2026-12-08 |
 | course-wide | all units | older cards: the first words and phrasebook were Claude-written (marked doubtful); confirm their spellings against these Wiktionary entries | Sonnet builder (hne a1 wave 1) | 2026-12-08 |
-| course-wide | hne-1113 to hne-1123 | meaning: from Wiktionary entries, synonym or derived-term lists and translation tables; hne-1114 and 1116 to 1119 have no entry of their own | Sonnet builder (hne-c-completion) | 2026-12-23 |
+| course-wide | hne-1113 to hne-1123 | meaning: from Wiktionary entries, synonym or derived-term lists and translation tables; hne-1114, 1116, 1118 and 1119 have no entry of their own | Sonnet builder (hne-c-completion) | 2026-12-23 |
 
 ## Facet rows
 
@@ -52,6 +52,5 @@ Facets a deck builder doubts, for a Chhattisgarhi reviewer. See [README](README.
 | hne-3035 | hne-culture-2 | word | Incubator-derived name, matched to the English article by hand; confirm it is the usual Chhattisgarhi form. | Sonnet builder (hne-c-completion) | 2026-12-23 |
 | hne-3036 | hne-culture-2 | word | Incubator-derived name, matched to the English article by hand; confirm it is the usual Chhattisgarhi form. | Sonnet builder (hne-c-completion) | 2026-12-23 |
 | hne-1114 | hne-things | meaning | Given only as a synonym of सिया; confirm it is used in Chhattisgarhi. | Sonnet builder (hne-c-completion) | 2026-12-23 |
-| hne-1117 | hne-things | meaning | पानी-भाजी glossed "fish" in a derived-terms list only; confirm. | Sonnet builder (hne-c-completion) | 2026-12-23 |
 | hne-1118 | hne-things | meaning | लरिआ given as a synonym of the language name; confirm what it refers to. | Sonnet builder (hne-c-completion) | 2026-12-23 |
 | hne-1119 | hne-numbers-big | word | हजार given as a synonym of सहस; confirm the everyday form. | Sonnet builder (hne-c-completion) | 2026-12-23 |
