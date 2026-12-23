@@ -41,3 +41,26 @@ Review (2026-12-12): one Sonnet review found wrong glosses (`to` + a noun), part
 ## 4. Proverbs (#2369, 2026-12-23)
 
 No proverbs deck. English Wiktionary (dump, 3,552 Lojban pages) labels no Lojban entry as a proverb; Wikisource, enwikiquote and Gutenberg gave none. Tatoeba has at least 19 Lojban sentences that translate an English sentence tagged `proverb` (for example 3855768, 2793946, 3028386, 4453466, 5300062), but none of the Lojban ones is CC0 and the validator takes only CC0, CC BY 4.0 or CC BY-SA 4.0 for a licensed proverb card, while these are CC BY 2.0 FR. They can be added if the owner allows that licence. Also left for a Lojban speaker: the phrasebook cards `jbo-0022` and `jbo-0025`, kept off the situation sheets (`docs/review-queue/jbo.md`).
+
+## 5. Completion pass (2026-12-23)
+
+Sources: the official en.wiktionary dump of 2026-12-01 (the API returned 429) and Tatoeba. No Wikimedia Incubator material.
+
+| Measure | Before | After #2368 |
+|---|---|---|
+| Planned B1 words written | 700 of 1,872 (37%) | 1,525 of 1,872 (81%), from decks-live's index |
+| Grammar topics | 0 of 91 | 0 of 91 |
+| Culture cards | 0 of 72 | 0 (72 of 72 once #2369 merges) |
+| Stage | alpha | alpha |
+
+| PR | What | State |
+|---|---|---|
+| #2368 | 1,526 word cards (`jbo-0721` to `jbo-2248`) | merged by the orchestrator |
+| #2369 | 72 culture cards, 14 situation sheets, 5 creators, 4 recommendations | reviewed, green, open |
+
+Gaps:
+
+- Words: every Wiktionary candidate with a gloss of its own is used; the rest are rafsi pages, pages with no definition, spelling variants. The shortfall to 1,872 is units whose themes have too few words (help 0 of 15, workplace 4 of 30, news 4 of 40, and others).
+- Grammar units (including sound-differences) and Tatoeba sentence decks: not built, so the app shows alpha.
+- Proverbs: section 4.
+- Lojban authors Robin Lee Powell and selpa'i: not recommended, no sourced year or birth year.
