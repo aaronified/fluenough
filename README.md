@@ -230,8 +230,8 @@ below is written from `decks/index.json` each time the decks change.
 | Middle English | Indo-European | Germanic | Latin | in progress |
 | Mizo | Sino-Tibetan | Tibeto-Burman | Latin | in progress |
 | Mycenaean Greek | Indo-European | Hellenic | Linear B | in progress |
-| Nepali | Indo-European | Indo-Aryan | Devanagari | A1 |
-| Norwegian (Bokmål) | Indo-European | Germanic | Latin | in progress |
+| Nepali | Indo-European | Indo-Aryan | Devanagari | A2 |
+| Norwegian (Bokmål) | Indo-European | Germanic | Latin | B1 |
 | Odia | Indo-European | Indo-Aryan | Odia | A1 |
 | Old English | Indo-European | Germanic | Latin | in progress |
 | Pali | Indo-European | Indo-Aryan | Devanagari | in progress |
@@ -245,13 +245,13 @@ below is written from `decks/index.json` each time the decks change.
 | Rajasthani | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Russian | Indo-European | Slavic | Cyrillic | B1 |
 | Santali | Austroasiatic | Munda | Ol Chiki, Latin, Devanagari, Eastern Nagari | in progress |
-| Serbo-Croatian | Indo-European | Slavic | Latin, Cyrillic | in progress |
+| Serbo-Croatian | Indo-European | Slavic | Latin, Cyrillic | B1 |
 | Sindhi | Indo-European | Indo-Aryan | Perso-Arabic, Devanagari | A1 |
 | Somali | Afro-Asiatic | Cushitic | Latin | in progress |
 | Spanish | Indo-European | Romance | Latin | B1 |
 | Sumerian | Isolate | — | Cuneiform | in progress |
 | Swahili | Niger-Congo | Bantu | Latin | B1 |
-| Swedish | Indo-European | Germanic | Latin | in progress |
+| Swedish | Indo-European | Germanic | Latin | B1 |
 | Tamil | Dravidian | South | Tamil | B1 |
 | Telugu | Dravidian | South-Central | Telugu | B1 |
 | Thai | Kra-Dai | Tai | Thai | B1 |
@@ -261,7 +261,7 @@ below is written from `decks/index.json` each time the decks change.
 | Ukrainian | Indo-European | Slavic | Cyrillic | B1 |
 | Vedic Sanskrit | Indo-European | Indo-Aryan | Devanagari | A1 |
 | Vietnamese | Austroasiatic | Vietic | Latin | B1 |
-| Yiddish | Indo-European | Germanic | Hebrew | in progress |
+| Yiddish | Indo-European | Germanic | Hebrew | B1 |
 <!-- languages:end -->
 
 **Levels are approximate.** They come from the vocabulary sizes and the units
