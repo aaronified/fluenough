@@ -42,6 +42,12 @@ offline on your phone once a language's decks are downloaded.
 > incoming". See
 > [wiki Roadmap](https://github.com/aaronified/fluenough/wiki/Roadmap).
 
+<p align="center">
+  <video src="assets/promo.mp4" controls muted playsinline width="720"></video>
+</p>
+
+<p align="center"><a href="assets/promo.mp4">Watch the 8-second promo video</a></p>
+
 ## Screenshots
 
 A Bengali learner from English, three and a half weeks in.
