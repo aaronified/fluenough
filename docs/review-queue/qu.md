@@ -19,11 +19,10 @@ Facets a deck builder doubts, for a Quechua reviewer. See [README](README.md). R
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
-| qu-0401 | qu-numbers-1-20 | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
+| qu-0401 | qu-school | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0414 | qu-adverbs | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0418 | qu-adverbs | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0467 | qu-daily-life | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
-| qu-0475 | qu-weather | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0489 | qu-weather | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0497 | qu-weather | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0501 | qu-weather | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
@@ -58,7 +57,7 @@ Facets a deck builder doubts, for a Quechua reviewer. See [README](README.md). R
 | qu-0611 | qu-shopping | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0612 | qu-illness | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0613 | qu-illness | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
-| qu-0614 | qu-illness | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
+| qu-0614 | qu-geography | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0615 | qu-illness | word | Spelled with j, the Bolivian way; the Peruvian official spelling would use h. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0616 | qu-illness | word | Spelled with j, the Bolivian way; the Peruvian official spelling would use h. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0617 | qu-illness | word | Spelled with j, the Bolivian way; the Peruvian official spelling would use h. | Sonnet builder (qu words) | 2026-12-23 |
@@ -113,12 +112,11 @@ Facets a deck builder doubts, for a Quechua reviewer. See [README](README.md). R
 | qu-0814 | qu-chores | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0815 | qu-chores | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0831 | qu-chores | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
-| qu-0842 | qu-appearance | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
+| qu-0842 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0847 | qu-appearance | word | Spelled with j, the Bolivian way; the Peruvian official spelling would use h. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0852 | qu-appearance | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0854 | qu-appearance | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0870 | qu-appearance | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
-| qu-0886 | qu-verbs-3 | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-0958 | qu-verbs-3 | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1005 | qu-phone | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1021 | qu-journey | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
@@ -163,7 +161,6 @@ Facets a deck builder doubts, for a Quechua reviewer. See [README](README.md). R
 | qu-1108 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1109 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1112 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
-| qu-1113 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1116 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1117 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1122 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
@@ -172,7 +169,6 @@ Facets a deck builder doubts, for a Quechua reviewer. See [README](README.md). R
 | qu-1128 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1129 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1131 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
-| qu-1132 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1135 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1136 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1137 | qu-nature | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
@@ -247,10 +243,10 @@ Facets a deck builder doubts, for a Quechua reviewer. See [README](README.md). R
 | qu-1438 | qu-travel | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1445 | qu-travel | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1450 | qu-services | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
-| qu-1453 | qu-services | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
+| qu-1453 | qu-appearance | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1455 | qu-services | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1456 | qu-services | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
-| qu-1458 | qu-government | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
+| qu-1458 | qu-arts | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1463 | qu-government | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1467 | qu-government | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1468 | qu-government | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
@@ -375,11 +371,12 @@ Facets a deck builder doubts, for a Quechua reviewer. See [README](README.md). R
 | qu-1855 | qu-emergencies | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1856 | qu-emergencies | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1858 | qu-emergencies | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
-| qu-1895 | qu-verbs-4 | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
-| qu-1897 | qu-verbs-4 | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1900 | qu-verbs-4 | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1929 | qu-verbs-4 | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1954 | qu-verbs-4 | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-1962 | qu-verbs-4 | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-2096 | qu-abstract-words | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
 | qu-2125 | qu-abstract-words | word | From a Wiktionary translation table with no variety given; may not be a Southern Quechua word or spelling. | Sonnet builder (qu words) | 2026-12-23 |
+| qu-1354 | qu-health | word | rinri is the Ayacucho form of ninri, which the course already has; kept because two compounds use it. | Sonnet reviewer (PR 2361) | 2026-12-23 |
+| qu-1143 | qu-nature | word | soqso has o with no q: not the official three-vowel spelling (likely suqsu); please confirm. | Sonnet reviewer (PR 2361) | 2026-12-23 |
+| qu-1636 | qu-agriculture | word | qorachasqa is not the official three-vowel spelling (likely qurachasqa); please confirm. | Sonnet reviewer (PR 2361) | 2026-12-23 |
