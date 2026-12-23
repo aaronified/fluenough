@@ -34,3 +34,37 @@ Status (2026-12-06): owner order: Dogri (`doi`, tracker #1170) to A1, thin, ever
 - Branches to delete after merge: `decks/doi-a1-wave1`.
 
 Lessons: `kaikki.org` has no Dogri extract, so the Wiktionary category page and per-entry raw wikitext are the source; the Wiktionary API rate-limits a session, so fetch entries slowly with a User-Agent.
+
+## 5. Completion pass (2026-12-23)
+
+Target: the Wiktionary and Tatoeba maximum (smaller than B1), plus culture and situations. Sources: the kaikki.org Wiktionary dump (Dogri entries and English translation tables), and official Wikimedia dumps: English Wikipedia, English Wikivoyage "Dogri phrasebook", the Dogri test Wikipedia on Incubator. The Wiktionary API returned 429, so dumps were used. Nothing composed. Merged: #2330.
+
+### B1Progress (from decks-live's index)
+
+| Measure | Before | After |
+|---|---|---|
+| B1 planned words written | 56 of 2,660 | 170 of 2,829 |
+| A1 planned words written | 56 of 560 | 126 of 729 |
+| Grammar topics taught | 0 of 19 | 0 of 17 |
+| Culture cards | 0 | 8 |
+
+The planned totals rose because the A1 wave had cut five units (everyday verbs, body, places, things, animals) to the size of their decks; the template counts are restored. The two script-unit grammar topics (conjunct letters, accent marks) were removed from the path: the validator accepts a unit's topic only when its decks teach it.
+
+### Built
+
+Word units from the sources (Wikivoyage cards are tagged doubtful: that page mixes in Hindi and Punjabi), conjunct and accent-mark script decks, one culture deck, six creators, six situation sheets.
+
+### Gaps
+
+| Gap | Reason |
+|---|---|
+| Planned words | Dogri has about 50 Wiktionary entries and about 20 translations; Wikivoyage is exhausted |
+| Multi-word phrase cards | Each word needs a gloss that no source gives; the sheets use phrasebook cards |
+| Tatoeba | No `doi` or `dgo` export |
+| Grammar units | No source gives tables with Devanagari forms |
+| Proverbs | None found in the Wikisource, English Wikiquote or Hindi Wikiquote dumps; the Punjabi Wikiquote dump was not available |
+| Recommendations | Four exist. A new one needs a publication year, and the Wikipedia award tables give only award years; Wikidata's API was not called after the 429 |
+| Culture to 72 | Only 8 Dogri titles have a matching English article |
+| Speaker review | `docs/review-queue/doi.md` |
+
+Branch to delete if it was not deleted automatically: `decks/doi-c-words`.
