@@ -60,3 +60,30 @@ Left for the owner:
 - Branches to delete after merge: `tools/ks-transcribe`, `tools/ks-phonetic-registry`, `decks/ks-a1-wave1`, `decks/ks-a1-wave2a`, `decks/ks-a1-wave2b`, `decks/ks-a1-grammar`, `phonetics/ks-wave1`, `phonetics/ks-wave2`.
 
 Lessons: build the candidate lists from the pack's own fields and check one entry by hand first; give parallel builders separate id ranges and separate worktrees; merge decks-live into each stacked branch after every squash merge.
+
+## 4. Completion pass (2026-12-23)
+
+Owner order, relayed by the orchestrator: complete `ks` to the Wiktionary + Tatoeba maximum or B1 + culture, whichever is smaller. This replaces the A1 stop above. The Wiktionary maximum is smaller.
+
+| PR (to decks-live) | What | State |
+|---|---|---|
+| #2328 | B1 word units from Wiktionary (about 1,040 cards, ids ks-10000 up) | Reviewed, CI green, not merged |
+| #2329 | Culture 72 cards, 10 proverbs, 21 creators, 2 films | Reviewed, CI green, not merged |
+| #2331 | 5 grammar tables, 2 sentences, 11 situation sheets, 14 topics. Stacked on #2328 | Reviewed, not merged; merge after #2328 |
+
+| Measure | Before | After all three merge |
+|---|---|---|
+| B1 planned words written | 522 of 2,839 (18.4%) | 1,387 of 2,839 (48.9%) |
+| Culture cards | 0 of 72 | 72 of 72 |
+| Grammar topics taught | 6 of 16 | 10 of 16 |
+
+The "after" figures are computed from the branches, not from decks-live's index.
+
+Gaps, with reasons:
+
+- Words: the sources run out. `ks-phone`, `ks-travel` and `ks-cinema` have under 3 words each.
+- Grammar: comparison, compound verbs, subjunctive, relative clauses, passive and reported speech have no sourced forms.
+- Sentences: Tatoeba's Perso-Arabic Kashmiri sentences have no linked English.
+- Proverbs: Kashmiri Wiktionary has about 216 more, explained only in Kashmiri; translating them would be composing.
+- Recommendations: films only. Books, songs and plays lack a sourced printed title or year.
+- Readings and tables are checked by no Kashmiri speaker (`docs/review-queue/ks.md`).
