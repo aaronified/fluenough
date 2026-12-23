@@ -1,0 +1,31 @@
+schema: 1
+id: "qu-en-grammar-negation"
+kind: "layer"
+core: "qu-grammar-negation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Saying no to a command"
+license: "CC-BY-SA-4.0"
+description: "The command and the negative command (ama ... -chu), from the Wiktionary conjugation tables. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Saying no to a command"
+  slot_name: "command"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots: { "do": "do it! (one person)", "dont": "don't do it! (one person)", "dont-pl": "don't do it! (several people)" }
+  entries:
+    "riy": "to go"
+    "hamuy": "to come"
+    "mikhuy": "to eat"
+    "upyay": "to drink"
+    "punyuy": "to sleep"
+    "rimay": "to speak"
+    "munay": "to want; to love"
+    "yachay": "to know; to learn"
+    "takiy": "to sing"
+    "tusuy": "to dance"
+    "puriy": "to walk"
+    "pukllay": "to play"
+    "qillqay": "to write"
+    "rantiy": "to buy"
+    "apay": "to carry"
+  notes: "A negative command puts ama before the verb and -chu on it: mikhuy (eat!), ama mikhuychu (don't eat!). In statements the no word is mana, also with -chu: mana yachanichu (I don't know)."

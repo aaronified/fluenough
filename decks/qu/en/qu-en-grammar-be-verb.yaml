@@ -1,0 +1,17 @@
+schema: 1
+id: "qu-en-grammar-be-verb"
+kind: "layer"
+core: "qu-grammar-be-verb"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be: kay"
+license: "CC-BY-SA-4.0"
+description: "The present of kay (to be), from the Wiktionary conjugation table. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "To be: kay"
+  slot_name: "person"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots: { "1s": "I", "2s": "you (one)", "3s": "he, she, it", "1pi": "we (with you)", "1pe": "we (without you)", "2p": "you (several)", "3p": "they" }
+  entries:
+    "kay": "to be"
+  notes: "kay (to be) takes the same endings as other verbs: kani (I am), kanki (you are), kan (he, she, it is). Wikipedia notes that -mi or -m on another word often carries the sense of is, as in Paymi allin runa (he is a good man)."

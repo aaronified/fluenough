@@ -1,0 +1,113 @@
+schema: 1
+id: "qu-grammar-ejectives-and-aspirates"
+part: "core"
+kind: "grammar"
+language: { code: "qu", iso639_3: "que", name: "Quechua", script: "latin", tts: "qu-PE", icon: "Qu" }
+license: "CC-BY-SA-4.0"
+source: "en.wikipedia.org 'Southern Quechua' and 'Quechuan languages' (CC BY-SA); word meanings from en.wiktionary.org Quechua inflection tables and head words (CC BY-SA), kaikki.org dump of 2026-10-30"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["plain", "aspirated", "ejective"]
+  entries:
+    - lemma: "tanta"
+      key: "tanta"
+      forms:
+        "plain": "tanta"
+        "aspirated": "thanta"
+        "ejective": "t'anta"
+    - lemma: "kanka"
+      key: "kanka"
+      forms:
+        "plain": "kanka"
+        "aspirated": "khanka"
+        "ejective": "k'anka"
+    - lemma: "kacha"
+      key: "kacha"
+      forms:
+        "plain": "kacha"
+        "aspirated": "khacha"
+        "ejective": "k'acha"
+    - lemma: "suka"
+      key: "suka"
+      forms:
+        "plain": "suka"
+        "aspirated": "sukha"
+        "ejective": "suk'a"
+    - lemma: "chaki"
+      key: "chaki"
+      forms:
+        "plain": "chaki"
+        "aspirated": null
+        "ejective": "ch'aki"
+    - lemma: "qara"
+      key: "qara"
+      forms:
+        "plain": "qara"
+        "aspirated": null
+        "ejective": "q'ara"
+    - lemma: "tika"
+      key: "tika"
+      forms:
+        "plain": "tika"
+        "aspirated": null
+        "ejective": "t'ika"
+    - lemma: "chiri"
+      key: "chiri"
+      forms:
+        "plain": "chiri"
+        "aspirated": null
+        "ejective": "ch'iri"
+    - lemma: "kancha"
+      key: "kancha"
+      forms:
+        "plain": "kancha"
+        "aspirated": null
+        "ejective": "k'ancha"
+    - lemma: "wata"
+      key: "wata"
+      forms:
+        "plain": "wata"
+        "aspirated": null
+        "ejective": "wat'a"
+    - lemma: "waytay"
+      key: "waytay"
+      forms:
+        "plain": "waytay"
+        "aspirated": null
+        "ejective": "wayt'ay"
+    - lemma: "sinqa"
+      key: "sinqa"
+      forms:
+        "plain": "sinqa"
+        "aspirated": null
+        "ejective": "sinq'a"
+    - lemma: "kawchu"
+      key: "kawchu"
+      forms:
+        "plain": "kawchu"
+        "aspirated": null
+        "ejective": "k'awchu"
+    - lemma: "yutu"
+      key: "yutu"
+      forms:
+        "plain": "yutu"
+        "aspirated": "yuthu"
+        "ejective": null
+    - lemma: "puyu"
+      key: "puyu"
+      forms:
+        "plain": "puyu"
+        "aspirated": "phuyu"
+        "ejective": null
+    - lemma: "llamkay"
+      key: "llamkay"
+      forms:
+        "plain": "llamkay"
+        "aspirated": "llamkhay"
+        "ejective": null
+    - lemma: "qulluy"
+      key: "qulluy"
+      forms:
+        "plain": "qulluy"
+        "aspirated": "qhulluy"
+        "ejective": null

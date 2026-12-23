@@ -1,0 +1,61 @@
+schema: 1
+id: "qu-grammar-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "qu", iso639_3: "que", name: "Quechua", script: "latin", tts: "qu-PE", icon: "Qu" }
+license: "CC-BY-SA-4.0"
+source: "en.wikipedia.org 'Southern Quechua' and 'Quechuan languages' (CC BY-SA); word meanings from en.wiktionary.org Quechua inflection tables and head words (CC BY-SA), kaikki.org dump of 2026-10-30"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["k", "q"]
+  entries:
+    - lemma: "kiru qiru"
+      key: "kiru"
+      forms:
+        "k": "kiru"
+        "q": "qiru"
+    - lemma: "kulli qulli"
+      key: "kulli"
+      forms:
+        "k": "kulli"
+        "q": "qulli"
+    - lemma: "kusi qusi"
+      key: "kusi"
+      forms:
+        "k": "kusi"
+        "q": "qusi"
+    - lemma: "punku punqu"
+      key: "punku"
+      forms:
+        "k": "punku"
+        "q": "punqu"
+    - lemma: "killa qilla"
+      key: "killa"
+      forms:
+        "k": "killa"
+        "q": "qilla"
+    - lemma: "kusa qusa"
+      key: "kusa"
+      forms:
+        "k": "kusa"
+        "q": "qusa"
+    - lemma: "chuki chuqi"
+      key: "chuki"
+      forms:
+        "k": "chuki"
+        "q": "chuqi"
+    - lemma: "tuktu tuqtu"
+      key: "tuktu"
+      forms:
+        "k": "tuktu"
+        "q": "tuqtu"
+    - lemma: "tiksi tiqsi"
+      key: "tiksi"
+      forms:
+        "k": "tiksi"
+        "q": "tiqsi"
+    - lemma: "wiki wiqi"
+      key: "wiki"
+      forms:
+        "k": "wiki"
+        "q": "wiqi"

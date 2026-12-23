@@ -1,0 +1,74 @@
+schema: 1
+id: "qu-abstract-words-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "qu", iso639_3: "que", name: "Quechua", script: "latin", tts: "qu-PE", icon: "Qu" }
+license: "CC-BY-SA-4.0"
+source: "Quechua sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org)"
+theme: "abstract-words"
+tags: ["sentences", "unreviewed"]
+cards:
+  - id: "qu-2210"
+    target: "Mikhuq kusikun puñuq kusikun."
+    pos: "phrase"
+    source: "tatoeba:2871719"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2871719" }
+    bases: [{ word: "Mikhuq", ref: "qu-0085" }, { word: "kusikun", ref: "qu-1398" }, { word: "puñuq", ref: "qu-0087" }]
+  - id: "qu-2211"
+    target: "K'acha kani."
+    pos: "phrase"
+    source: "tatoeba:6166115"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6166115" }
+    bases: [{ word: "K'acha", ref: "qu-1395" }, { word: "kani", ref: "qu-0079" }]
+  - id: "qu-2212"
+    target: "Ama hamuychu."
+    pos: "phrase"
+    source: "tatoeba:773583"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/773583" }
+    bases: [{ word: "Ama", ref: "qu-1690" }, { word: "hamuychu", ref: "qu-0083" }]
+  - id: "qu-2213"
+    target: "Ama pukllasunchu."
+    pos: "phrase"
+    source: "tatoeba:773588"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/773588" }
+    bases: [{ word: "Ama", ref: "qu-1690" }, { word: "pukllasunchu", ref: "qu-0106" }]
+  - id: "qu-2214"
+    target: "Ñuqa challwani."
+    pos: "phrase"
+    source: "tatoeba:13960094"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13960094" }
+    bases: [{ word: "Ñuqa", ref: "qu-0003" }, { word: "challwani", ref: "qu-1922" }]
+  - id: "qu-2215"
+    target: "Ama suway, ama llullay, ama qillay."
+    pos: "phrase"
+    source: "tatoeba:2876501"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2876501" }
+    bases: [{ word: "Ama", ref: "qu-1690" }, { word: "suway", ref: "qu-1884" }, { word: "llullay", ref: "qu-1977" }, { word: "qillay", ref: "qu-1410" }]
+  - id: "qu-2216"
+    target: "Ñuqaqa hinallam purirqani."
+    pos: "phrase"
+    source: "tatoeba:14098110"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14098110" }
+    bases: [{ word: "Ñuqaqa", ref: "qu-0003" }, { word: "hinallam", ref: "qu-2089" }, { word: "purirqani", ref: "qu-0110" }]
+  - id: "qu-2217"
+    target: "Huk kutikama!"
+    pos: "phrase"
+    source: "tatoeba:773530"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/773530" }
+    bases: [{ word: "Huk", ref: "qu-0007" }, { word: "kutikama", ref: "qu-2100" }]

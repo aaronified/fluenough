@@ -1,0 +1,26 @@
+schema: 1
+id: "qu-en-grammar-sound-differences"
+kind: "layer"
+core: "qu-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sounds English lacks: k and q"
+license: "CC-BY-SA-4.0"
+description: "Pairs of words that differ by k (made at the soft palate) or q (made further back, at the uvula), from their Wiktionary entries and the consonants listed for Southern Quechua. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Sounds English lacks: k and q"
+  slot_name: "sound"
+  prompt: "{gloss}: {slot}"
+  slots: { "k": "the word with k", "q": "the word with q" }
+  entries:
+    "kiru": "with k: kiru (tooth); with q: qiru (cup)"
+    "kulli": "with k: kulli (purple); with q: qulli (buddleia)"
+    "kusi": "with k: kusi (happy); with q: qusi (coarse cloth for blankets)"
+    "punku": "with k: punku (door); with q: punqu (slave (person owned as property by another person))"
+    "killa": "with k: killa (month); with q: qilla (laziness, idleness)"
+    "kusa": "with k: kusa (good, pleasant, magnificent (of inanimate objects or things)); with q: qusa (husband)"
+    "chuki": "with k: chuki (iron); with q: chuqi (metal, mineral, ore)"
+    "tuktu": "with k: tuktu (flower); with q: tuqtu (broody hen, dove)"
+    "tiksi": "with k: tiksi (base, origin, foundation); with q: tiqsi (foundation, base)"
+    "wiki": "with k: wiki (wiki); with q: wiqi (tear, cry)"
+  notes: "Quechua separates k from q, which is made further back in the throat; English has no q of this kind. The official spelling writes only a, i and u for native words: next to q, i sounds like e and u like o."

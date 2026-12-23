@@ -1,0 +1,33 @@
+schema: 1
+id: "qu-grammar-sov-word-order"
+part: "core"
+kind: "vocab"
+language: { code: "qu", iso639_3: "que", name: "Quechua", script: "latin", tts: "qu-PE", icon: "Qu" }
+license: "CC-BY-SA-4.0"
+source: "Quechua sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org)"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "qu-2148"
+    target: "Ñuqa t'antatam munani."
+    pos: "phrase"
+    source: "tatoeba:3881829"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/3881829" }
+    bases: [{ word: "Ñuqa", ref: "qu-0003" }, { word: "t'antatam", ref: "qu-0232" }, { word: "munani", ref: "qu-0091" }]
+  - id: "qu-2149"
+    target: "Yupay yachayta chiqnini."
+    pos: "phrase"
+    source: "tatoeba:2897924"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2897924" }
+    bases: [{ word: "Yupay", ref: "qu-0763" }, { word: "yachayta", ref: "qu-0092" }, { word: "chiqnini", ref: "qu-1391" }]
+  - id: "qu-2150"
+    target: "Payta munani."
+    pos: "phrase"
+    source: "tatoeba:774868"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/774868" }
+    bases: [{ word: "Payta", ref: "qu-0040" }, { word: "munani", ref: "qu-0091" }]

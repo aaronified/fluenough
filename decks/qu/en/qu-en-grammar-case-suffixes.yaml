@@ -1,0 +1,26 @@
+schema: 1
+id: "qu-en-grammar-case-suffixes"
+kind: "layer"
+core: "qu-grammar-case-suffixes"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Case suffixes"
+license: "CC-BY-SA-4.0"
+description: "The case suffixes on Quechua nouns, from the Wiktionary declension tables. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Case suffixes"
+  slot_name: "case"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots: { "nom": "as the subject (no suffix)", "acc": "as the object (-ta)", "dat": "to, towards (-man)", "gen": "of (-pa or -p)", "loc": "in, at (-pi)", "abl": "from (-manta)", "ins": "with (-wan)", "ben": "for (-paq)" }
+  entries:
+    "wasi": "house; home"
+    "llaqta": "town; city"
+    "runa": "person; human being"
+    "mama": "mother"
+    "alqu": "dog"
+    "mayu": "river"
+    "urqu": "mountain; hill"
+    "chakra": "farmland; field"
+    "qucha": "lake"
+    "rumi": "stone; rock"
+  notes: "A case suffix says what part a noun plays: wasi (house), wasiman (to the house), wasipi (in the house), wasimanta (from the house), wasiwan (with the house)."
