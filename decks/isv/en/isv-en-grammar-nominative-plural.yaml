@@ -1,0 +1,30 @@
+schema: 1
+id: "isv-en-grammar-nominative-plural"
+kind: "layer"
+core: "isv-grammar-nominative-plural"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The nominative plural"
+description: "The plural ending depends on gender and on the last sound: compare dom, domy; žena, ženy; selo, sela. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "The nominative plural"
+  slot_name: "number"
+  slots: { "one": "one", "many": "many" }
+  entries:
+    "jezyk": "language"
+    "drzhava": "state; country"
+    "grad": "town"
+    "rok": "year"
+    "chlovjek": "human being"
+    "ime": "appellation"
+    "chas": "time"
+    "narod": "nation; people"
+    "chest": "part"
+    "dom": "house; home; abode"
+    "zhena": "woman"
+    "naseljenje": "population"
+    "otec": "father"
+    "voda": "water"
+  notes: "The plural ending depends on gender and on the last sound: compare dom, domy; žena, ženy; selo, sela."

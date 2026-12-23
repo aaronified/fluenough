@@ -1,0 +1,29 @@
+schema: 1
+id: "isv-grammar-hacek-letters"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["one", "many"]
+  entries:
+    - lemma: "čas"
+      key: "chas"
+      forms: { "one": "čas", "many": "časy" }
+    - lemma: "žena"
+      key: "zhena"
+      forms: { "one": "žena", "many": "ženy" }
+    - lemma: "hlěb"
+      key: "hljeb"
+      forms: { "one": "hlěb", "many": "hlěby" }
+    - lemma: "cvět"
+      key: "cvjet"
+      forms: { "one": "cvět", "many": "cvěty" }
+    - lemma: "noč"
+      key: "noch"
+      forms: { "one": "noč", "many": "noči" }
+    - lemma: "žaba"
+      key: "zhaba"
+      forms: { "one": "žaba", "many": "žaby" }

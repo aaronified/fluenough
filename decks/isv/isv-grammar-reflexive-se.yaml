@@ -1,0 +1,30 @@
+schema: 1
+id: "isv-grammar-reflexive-se"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "izviniti"
+      forms: { "s": "Izvini se.", "c": "Извини се." }
+    - lemma: "někto"
+      key: "njekto"
+      forms: { "s": "Někto zasmějal se.", "c": "Нєкто засмєјал се." }
+    - lemma: "ty"
+      forms: { "s": "Ty trevožiš se!", "c": "Ты тревожиш се!" }
+    - lemma: "učiti"
+      key: "uchiti"
+      forms: { "s": "Uči se francuzsky.", "c": "Учи се французски." }
+    - lemma: "vy"
+      forms: { "s": "Vy trevožite se!", "c": "Вы тревожите се!" }
+    - lemma: "ja"
+      forms: { "s": "Ja uču se arabsky.", "c": "Ја учу се арабски." }
+    - lemma: "kompjuter"
+      forms: { "s": "Kompjuter je slomil se.", "c": "Компјутер је сломил се." }
+    - lemma: "pomalo"
+      forms: { "s": "Lednik dvigaje se pomalo.", "c": "Ледник двигаје се помало." }

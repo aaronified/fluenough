@@ -1,0 +1,66 @@
+schema: 1
+id: "isv-script-cyrillic-reading"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["script", "unreviewed"]
+pattern:
+  slots: ["one", "many"]
+  entries:
+    - lemma: "ili"
+      forms: { "one": "или", "many": null }
+    - lemma: "li"
+      forms: { "one": "ли", "many": null }
+    - lemma: "ale"
+      forms: { "one": "але", "many": null }
+    - lemma: "kde"
+      forms: { "one": "кде", "many": null }
+    - lemma: "čto"
+      key: "chto"
+      forms: { "one": "что", "many": null }
+    - lemma: "kto"
+      forms: { "one": "кто", "many": null }
+    - lemma: "tri"
+      forms: { "one": "три", "many": null }
+    - lemma: "dva"
+      forms: { "one": "два", "many": null }
+    - lemma: "čemu"
+      key: "chemu"
+      forms: { "one": "чему", "many": null }
+    - lemma: "otec"
+      forms: { "one": "отец", "many": "отци" }
+    - lemma: "začto"
+      key: "zachto"
+      forms: { "one": "зачто", "many": null }
+    - lemma: "brat"
+      forms: { "one": "брат", "many": "брати" }
+    - lemma: "mati"
+      forms: { "one": "мати", "many": "матери" }
+    - lemma: "rodina"
+      forms: { "one": "родина", "many": "родины" }
+    - lemma: "pet"
+      forms: { "one": "пет", "many": null }
+    - lemma: "deset"
+      forms: { "one": "десет", "many": null }
+    - lemma: "šest"
+      key: "shest"
+      forms: { "one": "шест", "many": null }
+    - lemma: "syn"
+      forms: { "one": "сын", "many": "сыни" }
+    - lemma: "děte"
+      key: "djete"
+      forms: { "one": "дєте", "many": "дєти" }
+    - lemma: "muž"
+      key: "muzh"
+      forms: { "one": "муж", "many": "мужи" }
+    - lemma: "osm"
+      forms: { "one": "осм", "many": null }
+    - lemma: "četyri"
+      key: "chetyri"
+      forms: { "one": "четыри", "many": null }
+    - lemma: "roditelj"
+      forms: { "one": "родитељ", "many": "родитељи" }
+    - lemma: "pol"
+      forms: { "one": "пол", "many": "полы" }

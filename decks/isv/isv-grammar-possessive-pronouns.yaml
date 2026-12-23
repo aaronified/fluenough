@@ -1,0 +1,31 @@
+schema: 1
+id: "isv-grammar-possessive-pronouns"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "žena"
+      key: "zhena"
+      forms: { "s": "Tvoja žena rabotaje?", "c": "Твоја жена работаје?" }
+    - lemma: "banan"
+      forms: { "s": "Džon je tvoj banan.", "c": "Џон је твој банан." }
+    - lemma: "kde"
+      forms: { "s": "Kde je moja voda?", "c": "Кде је моја вода?" }
+    - lemma: "moj"
+      forms: { "s": "Kde jest moj rukzak?", "c": "Кде јест мој рукзак?" }
+    - lemma: "jezyk"
+      forms: { "s": "Nema jezyka kak naš.", "c": "Нема језыка как наш." }
+    - lemma: "on"
+      forms: { "s": "On vzel naše pěnezy.", "c": "Он взел наше пєнезы." }
+    - lemma: "ona"
+      forms: { "s": "Ona jest naša kraljeva.", "c": "Она јест наша краљева." }
+    - lemma: "vzeti"
+      forms: { "s": "Ona vzela moje pěnezy.", "c": "Она взела моје пєнезы." }
+    - lemma: "tvoj"
+      forms: { "s": "Tom jest tvoj neprijatelj.", "c": "Том јест твој непријатељ." }

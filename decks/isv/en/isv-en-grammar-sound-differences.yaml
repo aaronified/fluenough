@@ -1,0 +1,21 @@
+schema: 1
+id: "isv-en-grammar-sound-differences"
+kind: "layer"
+core: "isv-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Sounds English lacks"
+description: "Words with c (said ts), h, lj, nj or y, sounds that are written or said unlike English. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Sounds English lacks"
+  slot_name: "number"
+  slots: { "one": "one", "many": "many" }
+  entries:
+    "jezyk": "language"
+    "ljubov": "love; affection"
+    "hljeb": "bread"
+    "cvjet": "flower"
+    "konj": "horse"
+  notes: "Words with c (said ts), h, lj, nj or y, sounds that are written or said unlike English."

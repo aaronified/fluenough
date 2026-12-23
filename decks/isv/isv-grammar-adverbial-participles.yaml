@@ -1,0 +1,41 @@
+schema: 1
+id: "isv-grammar-adverbial-participles"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["now", "done"]
+  entries:
+    - lemma: "pisati"
+      forms: { "now": "pišuči", "done": "pisavši" }
+    - lemma: "označati"
+      key: "oznachati"
+      forms: { "now": "označajuči", "done": "označavši" }
+    - lemma: "dělati"
+      key: "djelati"
+      forms: { "now": "dělajuči", "done": "dělavši" }
+    - lemma: "nazyvati"
+      forms: { "now": "nazyvajuči", "done": "nazyvavši" }
+    - lemma: "mysliti"
+      forms: { "now": "mysleči", "done": "myslivši" }
+    - lemma: "spati"
+      forms: { "now": "speči", "done": "spavši" }
+    - lemma: "rabotati"
+      forms: { "now": "rabotajuči", "done": "rabotavši" }
+    - lemma: "značiti"
+      key: "znachiti"
+      forms: { "now": "značeči", "done": "značivši" }
+    - lemma: "nenaviděti"
+      key: "nenavidjeti"
+      forms: { "now": "nenavideči", "done": "nenaviděvši" }
+    - lemma: "čitati"
+      key: "chitati"
+      forms: { "now": "čitajuči", "done": "čitavši" }
+    - lemma: "igrati"
+      forms: { "now": "igrajuči", "done": "igravši" }
+    - lemma: "vključati"
+      key: "vkljuchati"
+      forms: { "now": "vključajuči", "done": "vključavši" }

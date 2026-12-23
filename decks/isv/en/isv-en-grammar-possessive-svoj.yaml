@@ -1,0 +1,25 @@
+schema: 1
+id: "isv-en-grammar-possessive-svoj"
+kind: "layer"
+core: "isv-grammar-possessive-svoj"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "One's own: svoj"
+description: "svoj means the doer's own; jego means someone else's. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+tags: ["unreviewed"]
+pattern:
+  name: "One's own: svoj"
+  slot_name: "script"
+  slots: { "s": "in Latin letters", "c": "in Cyrillic" }
+  entries:
+    "otec": "Listen to your father."
+    "mati": "Listen to your mother."
+    "dati": "Give me your weapon."
+    "svoj": "Tom changed his approach."
+    "jesti": "I ate my lemon."
+    "limon": "I ate my lemon."
+    "my": "We tuned our guitars."
+    "on": "He admitted his defeat."
+    "iskati": "I'm looking for my shoes under the chair."
+  notes: "svoj means the doer's own; jego means someone else's."

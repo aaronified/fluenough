@@ -1,0 +1,41 @@
+schema: 1
+id: "isv-grammar-genitive-of-quantity"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["sg", "pl"]
+  entries:
+    - lemma: "jezyk"
+      forms: { "sg": "jezyka", "pl": "jezykov" }
+    - lemma: "država"
+      key: "drzhava"
+      forms: { "sg": "državy", "pl": "držav" }
+    - lemma: "grad"
+      forms: { "sg": "grada", "pl": "gradov" }
+    - lemma: "rok"
+      forms: { "sg": "roka", "pl": "rokov" }
+    - lemma: "čas"
+      key: "chas"
+      forms: { "sg": "časa", "pl": "časov" }
+    - lemma: "narod"
+      forms: { "sg": "naroda", "pl": "narodov" }
+    - lemma: "čest"
+      key: "chest"
+      forms: { "sg": "česti", "pl": "čestij" }
+    - lemma: "dom"
+      forms: { "sg": "doma", "pl": "domov" }
+    - lemma: "škola"
+      key: "shkola"
+      forms: { "sg": "školy", "pl": "škol" }
+    - lemma: "město"
+      key: "mjesto"
+      forms: { "sg": "města", "pl": "měst" }
+    - lemma: "žena"
+      key: "zhena"
+      forms: { "sg": "ženy", "pl": "žen" }
+    - lemma: "kraj"
+      forms: { "sg": "kraja", "pl": "krajev" }

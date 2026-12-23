@@ -1,0 +1,44 @@
+schema: 1
+id: "isv-grammar-nominative-plural"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["one", "many"]
+  entries:
+    - lemma: "jezyk"
+      forms: { "one": "jezyk", "many": "jezyky" }
+    - lemma: "država"
+      key: "drzhava"
+      forms: { "one": "država", "many": "državy" }
+    - lemma: "grad"
+      forms: { "one": "grad", "many": "grady" }
+    - lemma: "rok"
+      forms: { "one": "rok", "many": "roky" }
+    - lemma: "člověk"
+      key: "chlovjek"
+      forms: { "one": "člověk", "many": "ljudi" }
+    - lemma: "ime"
+      forms: { "one": "ime", "many": "imena" }
+    - lemma: "čas"
+      key: "chas"
+      forms: { "one": "čas", "many": "časy" }
+    - lemma: "narod"
+      forms: { "one": "narod", "many": "narody" }
+    - lemma: "čest"
+      key: "chest"
+      forms: { "one": "čest", "many": "česti" }
+    - lemma: "dom"
+      forms: { "one": "dom", "many": "domy" }
+    - lemma: "žena"
+      key: "zhena"
+      forms: { "one": "žena", "many": "ženy" }
+    - lemma: "naseljenje"
+      forms: { "one": "naseljenje", "many": "naseljenja" }
+    - lemma: "otec"
+      forms: { "one": "otec", "many": "otci" }
+    - lemma: "voda"
+      forms: { "one": "voda", "many": "vody" }

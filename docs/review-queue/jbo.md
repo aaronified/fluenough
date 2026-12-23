@@ -13,6 +13,12 @@ Facets a deck builder doubts, for a Lojban reviewer. See [README](README.md). Ro
 | course-wide | all new units | place structure: given only where Wiktionary gives it, as the first definition line with x1 to x5; some are long or terse | Sonnet builder (jbo A1 wave 1) | 2026-12-12 |
 | unit-level | jbo-abstract-words, jbo-adverbs, jbo-quantities | placement: structure cmavo (le, la, nu, ka, se, te, fa, fe, je, ja, ga, gi) sit in abstract-words; the grammar units still plan to teach them; confirm the order | Sonnet builder (jbo A1 wave 1) | 2026-12-12 |
 | course-wide | words jbo-0721 on | meaning, pos and theme: glosses are fragments of Wiktionary (dump of 2026-12-01), pos guessed, unit chosen by the builder; confirm | Sonnet builder (jbo words) | 2026-12-23 |
+| course-wide | jbo-culture-1..4 | meaning: each card pairs a paragraph of the Wikisource Alice translation with Carroll's own English; confirm each pair says the same | Sonnet builder (jbo culture) | 2026-12-23 |
+| course-wide | jbo-culture-1..4 | note: the Lojban is as Wikisource has it, including `i` written without its pause dot; confirm it should stay so | Sonnet builder (jbo culture) | 2026-12-23 |
+| course-wide | jbo-culture-1..4 | unit: rights rest on the Wikisource statement that the translation is in the public domain; a person should confirm the basis | Sonnet builder (jbo culture) | 2026-12-23 |
+| course-wide | jbo-culture-1..4 | meaning: word glosses are the first English Wiktionary sense of the written word; compounds with no page have none | Sonnet builder (jbo culture) | 2026-12-23 |
+| unit-level | jbo-situations | unit: the choice of cards for each situation sheet was made by the builder; confirm they fit | Sonnet builder (jbo culture) | 2026-12-23 |
+| unit-level | recommendations-jbo | unit: that each Lojban version exists is taken from English Wikipedia's Lojban article; no version was opened or checked | Sonnet builder (jbo culture) | 2026-12-23 |
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
@@ -327,3 +333,6 @@ Facets a deck builder doubts, for a Lojban reviewer. See [README](README.md). Ro
 | jbo-2226 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
 | jbo-2242 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
 | jbo-2247 | jbo-about-me | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-5012 | jbo-culture-1 | meaning | Confirm that iseju noda va cuntu ta covers 'at any rate' and 'no business there' | Sonnet builder (jbo culture) | 2026-12-23 |
+| jbo-0022 | jbo-phrasebook | meaning | `ko klama do` is glossed 'Come to me!', but do is the listener, so 'me' would be mi; left off the taxi situation sheet until settled | Sonnet review (jbo culture) | 2026-12-23 |
+| jbo-0025 | jbo-phrasebook | meaning | `mi pinxe djacu` lacks an article, so it may not say 'I drink water'; off the eating-out sheet until settled | Sonnet review (jbo culture) | 2026-12-23 |

@@ -1,0 +1,19 @@
+schema: 1
+id: "isv-grammar-unreal-conditions"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "byti"
+      forms: { "s": "Bylo by bezsmyslno.", "c": "Было бы безсмыслно." }
+    - lemma: "težky"
+      key: "tezhky"
+      forms: { "s": "Bylo by težko.", "c": "Было бы тежко." }
+    - lemma: "mogti"
+      forms: { "s": "Tom by mogl byti špion.", "c": "Том бы могл быти шпион." }

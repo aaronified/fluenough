@@ -1,0 +1,28 @@
+schema: 1
+id: "isv-en-grammar-locative-singular"
+kind: "layer"
+core: "isv-grammar-locative-singular"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The locative singular"
+description: "After v (in) and na (on) a noun for the place takes the locative: v domu, na stolu. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "The locative singular"
+  slot_name: "case"
+  slots: { "nom": "naming", "loc": "after v or na (place)" }
+  entries:
+    "jezyk": "language"
+    "drzhava": "state; country"
+    "grad": "town"
+    "rok": "year"
+    "chas": "time"
+    "narod": "nation; people"
+    "chest": "part"
+    "dom": "house; home; abode"
+    "zhena": "woman"
+    "naseljenje": "population"
+    "voda": "water"
+    "ryba": "fish"
+  notes: "After v (in) and na (on) a noun for the place takes the locative: v domu, na stolu."

@@ -1,0 +1,20 @@
+schema: 1
+id: "isv-en-grammar-perfective-prefixes"
+kind: "layer"
+core: "isv-grammar-perfective-prefixes"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Prefixes that make a perfective"
+description: "A prefix makes a perfective verb and may change the meaning: pisati, napisati, zapisati. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Prefixes that make a perfective"
+  slot_name: "prefix"
+  slots: { "na": "with na-", "za": "with za-", "prě": "with prě-", "od": "with od-", "pri": "with pri-" }
+  entries:
+    "pisati": "write"
+    "djelati": "do; make"
+    "uchiti": "teach"
+    "brati": "take"
+  notes: "A prefix makes a perfective verb and may change the meaning: pisati, napisati, zapisati."

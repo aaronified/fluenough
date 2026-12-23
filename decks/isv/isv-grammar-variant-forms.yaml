@@ -1,0 +1,37 @@
+schema: 1
+id: "isv-grammar-variant-forms"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["a", "b"]
+  entries:
+    - lemma: "mogti"
+      forms: { "a": "mogu", "b": "možem" }
+    - lemma: "ljubiti"
+      forms: { "a": "ljubju", "b": "ljubim" }
+    - lemma: "koristati"
+      forms: { "a": "koristaju", "b": "koristam" }
+    - lemma: "znati"
+      forms: { "a": "znaju", "b": "znam" }
+    - lemma: "govoriti"
+      forms: { "a": "govorju", "b": "govorim" }
+    - lemma: "žiti"
+      key: "zhiti"
+      forms: { "a": "živu", "b": "živem" }
+    - lemma: "pomogti"
+      forms: { "a": "pomogu", "b": "pomožem" }
+    - lemma: "stati"
+      forms: { "a": "stanu", "b": "stanem" }
+    - lemma: "hotěti"
+      key: "hotjeti"
+      forms: { "a": "hoču", "b": "hočem" }
+    - lemma: "razuměti"
+      key: "razumjeti"
+      forms: { "a": "razuměju", "b": "razuměm" }
+    - lemma: "učiti"
+      key: "uchiti"
+      forms: { "a": "uču", "b": "učim" }

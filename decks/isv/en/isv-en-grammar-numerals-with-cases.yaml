@@ -1,0 +1,28 @@
+schema: 1
+id: "isv-en-grammar-numerals-with-cases"
+kind: "layer"
+core: "isv-grammar-numerals-with-cases"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Numbers and the form of the noun"
+description: "After two, three and four the noun takes the nominative plural; after five and more, the genitive plural. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Numbers and the form of the noun"
+  slot_name: "number"
+  slots: { "few": "after dva, tri, četyri", "many": "after pet and more" }
+  entries:
+    "jezyk": "language"
+    "god": "year"
+    "drzhava": "state; country"
+    "grad": "town"
+    "rok": "year"
+    "ime": "appellation"
+    "chas": "time"
+    "narod": "nation; people"
+    "chest": "part"
+    "ljeto": "summer"
+    "dom": "house; home; abode"
+    "shkola": "school"
+  notes: "After two, three and four the noun takes the nominative plural; after five and more, the genitive plural."

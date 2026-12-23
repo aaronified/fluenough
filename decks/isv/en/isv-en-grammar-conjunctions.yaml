@@ -1,0 +1,27 @@
+schema: 1
+id: "isv-en-grammar-conjunctions"
+kind: "layer"
+core: "isv-grammar-conjunctions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "And, but, or"
+description: "i and a join, ale means but and ili means or. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+tags: ["unreviewed"]
+pattern:
+  name: "And, but, or"
+  slot_name: "script"
+  slots: { "s": "in Latin letters", "c": "in Cyrillic" }
+  entries:
+    "zautra": "What about tomorrow?"
+    "kazati": "Tell, don't show."
+    "dnes": "Not tomorrow, today!"
+    "mlatok": "The hammer and sickle stand for communism."
+    "silny": "They're strong and brave."
+    "okrutny": "It was cruel and unjustifiable."
+    "odvazhny": "You're strong and brave."
+    "hrabry": "You're strong and brave."
+    "ale": "It's good, but not good enough."
+    "nikto": "Everyone says it, nobody knows it."
+    "ili": "Have you eaten, or not yet?"
+  notes: "i and a join, ale means but and ili means or."

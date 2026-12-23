@@ -1,0 +1,24 @@
+schema: 1
+id: "isv-en-grammar-secondary-imperfectives"
+kind: "layer"
+core: "isv-grammar-secondary-imperfectives"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Imperfectives made back from a prefixed verb"
+description: "A prefixed perfective gets an imperfective again with -yva-, -iva- or -a-: prěpisati, prěpisyvati. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Imperfectives made back from a prefixed verb"
+  slot_name: "form"
+  slots: { "inf": "the imperfective", "on": "the imperfective, he/she" }
+  entries:
+    "prjepisati": "rewrite; copy"
+    "zapisati": "record; save (on a computer); write down"
+    "opisati": "describe"
+    "dokazati": "prove"
+    "pokazati": "show"
+    "odkryti": "discover; disclose; uncover"
+    "prjedati": "hand over; deliver; convey"
+    "razkazati": "tell; narrate; relate"
+  notes: "A prefixed perfective gets an imperfective again with -yva-, -iva- or -a-: prěpisati, prěpisyvati."

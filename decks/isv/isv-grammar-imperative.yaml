@@ -1,0 +1,40 @@
+schema: 1
+id: "isv-grammar-imperative"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ty", "my", "vy"]
+  entries:
+    - lemma: "mogti"
+      forms: { "ty": "moži", "my": "možimo", "vy": "možite" }
+    - lemma: "ljubiti"
+      forms: { "ty": "ljubi", "my": "ljubimo", "vy": "ljubite" }
+    - lemma: "znati"
+      forms: { "ty": "znaj", "my": "znajmo", "vy": "znajte" }
+    - lemma: "dati"
+      forms: { "ty": "daj", "my": "dajmo", "vy": "dajte" }
+    - lemma: "govoriti"
+      forms: { "ty": "govori", "my": "govorimo", "vy": "govorite" }
+    - lemma: "žiti"
+      key: "zhiti"
+      forms: { "ty": "živi", "my": "živimo", "vy": "živite" }
+    - lemma: "pomogti"
+      forms: { "ty": "pomoži", "my": "pomožimo", "vy": "pomožite" }
+    - lemma: "hotěti"
+      key: "hotjeti"
+      forms: { "ty": "hoči", "my": "hočimo", "vy": "hočite" }
+    - lemma: "jesti"
+      forms: { "ty": "jed", "my": "jedmo", "vy": "jedte" }
+    - lemma: "razuměti"
+      key: "razumjeti"
+      forms: { "ty": "razuměj", "my": "razumějmo", "vy": "razumějte" }
+    - lemma: "učiti"
+      key: "uchiti"
+      forms: { "ty": "uči", "my": "učimo", "vy": "učite" }
+    - lemma: "viděti"
+      key: "vidjeti"
+      forms: { "ty": "vidi", "my": "vidimo", "vy": "vidite" }
