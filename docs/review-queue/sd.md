@@ -1352,3 +1352,6 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | sd-0126 | sound-differences | word | پاڻ 'self' is given without a final vowel (dictionary पाण); confirm the reading | SD-100 | 2026-12-06 |
 | sd-0102 | sound-differences | note | ڄار is paired with ٻار as two implosives made at different places; confirm that the pair is a useful contrast | SD-100 | 2026-12-06 |
 | sd-4113 | grammar-postpositions | word | the plural ڀائر (4113, 4210) and the unchanged oblique ڀاءُ (4101, 4109) have no source in the dictionary pack: confirm both | SD-grammar | 2026-12-06 |
+| sd-6000 | culture | note | Culture cards give the English Wikipedia first sentence as the meaning: check each Sindhi title names the same thing | SD-culture | 2026-12-22 |
+| sd-6500 | proverbs | word | Proverb meanings are Sindhi Wiktionary's English glosses, some loose: check each against the Sindhi (49 cards, sd-6500 up) | SD-culture | 2026-12-22 |
+| sd-6000 | culture | reading | Most culture and proverb cards have no reading: no source spells these words with their short vowels | SD-culture | 2026-12-22 |
