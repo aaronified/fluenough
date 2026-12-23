@@ -46,3 +46,31 @@ Decisions made by the builder:
 | #2015 | decks-live | 13 word units, the path, `docs/review-queue/lus.md` |
 
 Left for the owner: a Mizo speaker's review of `docs/review-queue/lus.md`. Branch to delete after merge: `decks/lus-a1-wave1`.
+
+## 4. Completion pass (2026-12-23)
+
+| Measure | Before | After (#2351, #2352) |
+|---|---|---|
+| Words toward B1 | 276 / 2646 (10.4%) | 810 / 2757 (29.4%) |
+| Grammar topics | 0 / 18 | 4 / 18 |
+| Culture cards | 0 / 72 | 72 / 72 |
+| Stage | Alpha | Alpha |
+
+The plan total rose because `words` was raised on units whose decks exceed it. None was lowered.
+
+| PR | What | State (2026-12-23) |
+|---|---|---|
+| #2351 | 534 word cards, 4 grammar tables | merged |
+| #2352 | culture, 7 proverbs, 32 facts, 16 creators, 6 situation sheets | green and reviewed, open |
+
+Gaps:
+
+| Gap | Reason |
+|---|---|
+| Words | Wiktionary (entries and translation tables) and the Incubator test wiki are used up, apart from about 45 variants, stem II forms and unsourced multi-word parts. Tatoeba: no Mizo sentences found |
+| 14 grammar topics | No sourced forms with English meanings |
+| Stem I/II verb pairs (about 150) | No plan topic fits them; owner to decide |
+| Situations: taxi, traffic, rail, hotel, post, bank, emergency, work | No sourced sentence with English. archive.org downloads (Lorrain and Savidge 1898, Lewin 1874) are blocked by the network policy |
+| Recommendations | Only *Khawnglung Run* has an article; no plot and no director birth year |
+
+Branches to delete after merge: `decks/lus-c-words`, `decks/lus-c-culture`.
