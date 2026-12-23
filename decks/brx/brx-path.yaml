@@ -135,11 +135,16 @@ units:
       - { id: "work-text", text: { "en": "A short written text in Bodo on the theme work" } }
   - decks: ["brx-grammar-pronouns"]
     words: 0
-    grammar: ["pronouns", "number"]
+    grammar: ["pronouns"]
     listening_passages:
-      - { id: "grammar-pronouns-heard", text: { "en": "A short spoken passage in Bodo showing pronouns, number" } }
+      - { id: "grammar-pronouns-heard", text: { "en": "A short spoken passage in Bodo showing pronouns" } }
     reading_passages:
-      - { id: "grammar-pronouns-text", text: { "en": "A short written text in Bodo showing pronouns, number" } }
+      - { id: "grammar-pronouns-text", text: { "en": "A short written text in Bodo showing pronouns" } }
+  - planned: { id: "brx-grammar-number", grammar: ["number"] }
+    listening_passages:
+      - { id: "grammar-number-heard", text: { "en": "A short spoken passage in Bodo showing number" } }
+    reading_passages:
+      - { id: "grammar-number-text", text: { "en": "A short written text in Bodo showing number" } }
   - planned: { id: "brx-numbers-big", theme: "numbers-big", words: 14 }
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Bodo on the theme tens and big numbers" } }
