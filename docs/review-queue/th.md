@@ -25,7 +25,7 @@ Facets a deck builder doubts, for a Thai reviewer. See [README](README.md). Rows
 | course-wide | th-culture-2 to 8 | meaning: each card is a thwiki title with the enwiki first sentence, brackets removed; check the two name the same thing | Sonnet builder (th culture) | 2026-12-23 |
 | course-wide | th-culture-2 to 8 | reading: split titles join Wiktionary word readings and IPA; check linking syllables and word cuts | Sonnet builder (th culture) | 2026-12-23 |
 | course-wide | th-culture-2 to 8 | meaning: base glosses are one Wiktionary sense, picked by hand; name parts may not carry that sense | Sonnet builder (th culture) | 2026-12-23 |
-| th-11052 | th-culture-5 | reading: combining forms rom-má and râat-chá chosen from Wiktionary; confirm | Sonnet builder (th culture) | 2026-12-23 |
+| th-11052 | th-culture-5 | reading: combining form râat-chá chosen from Wiktionary; confirm | Sonnet builder (th culture) | 2026-12-23 |
 | th-11053 | th-culture-5 | reading: combining form râat-chá and dù-sìt chosen from Wiktionary; confirm | Sonnet builder (th culture) | 2026-12-23 |
 | th-11116 | th-culture-8 | reading: sù-pan-ná is the combining form; its base gloss is gold; confirm | Sonnet builder (th culture) | 2026-12-23 |
 | th-11033 | th-culture-4 | meaning: the parts ตา (eye) and โขน may not be how the festival name is formed | Sonnet builder (th culture) | 2026-12-23 |
