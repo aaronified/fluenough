@@ -44,3 +44,27 @@ Decisions made by the builder:
 Left for the owner: a Garhwali speaker's review of `docs/review-queue/gbm.md`. Branch to delete after merge: `decks/gbm-a1-wave1`.
 
 Lesson: the validator needs a reading in parentheses beside every Devanagari word in a card note; the MediaWiki API answered 429 from the first request; the plain category page and `index.php?action=raw` worked at 4 s gaps (about 4 minutes for 54 pages). Wiktionary has too few Garhwali entries to fill the A1 plan: it supplies 42 of the roughly 300 words the path plans.
+
+## 4. Completion pass (2026-12-23)
+
+[#2350](https://github.com/aaronified/fluenough/pull/2350) into decks-live: **open**. All CI checks are green and one Sonnet review's findings are applied; this session's merge was refused by its permission check.
+
+| Measure | Before | After #2350 |
+|---|---|---|
+| B1 planned words | 81 of 2,545 | 84 of 2,545 |
+| Grammar topics | 0 of 20 | 0 of 20 |
+| Culture cards | 0 of 72 | 35 of 72 |
+
+Also in the PR: 5 phrasebook phrases, 4 creators, 8 situation sheets.
+
+| Gap | Reason |
+|---|---|
+| Words | English Wiktionary (dump read 2026-12-23) has 55 Garhwali entries and 3 translation-table words; all usable ones are carded. No Garhwali Wiktionary test wiki has entries |
+| Tatoeba | 36 sentences with English links; none has a sourced gloss for every word, which the validator requires |
+| Proverbs | Upreti, *Proverbs & Folklore of Kumaun and Garhwal* (1894, public domain) is on archive.org (`cu31924089930774`), but its file hosts (`*.archive.org`) are blocked by this environment's network settings. Allowing them unblocks proverbs |
+| Recommendations | The only candidate, the film *Jagwal* (1983), needs its director in the creators file with a birth year; none found |
+| Culture 35 of 72 | No more subjects with both an English source and a sourced Devanagari name |
+| Situations | 8 of 14 icons: no sourced cards for the other six |
+| Grammar | Not built: not part of the completion measure here, and the Wikipedia tables conflict with Wiktionary |
+
+The Wiktionary API answered 429, so official Wikimedia dumps were used.
