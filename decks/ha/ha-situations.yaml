@@ -1,0 +1,77 @@
+# Hausa situation sheets (#724, #1145): lists of card ids, never card text. The phrases are cards of ha-phrasebook (each from the course or from Wikivoyage or Tatoeba); the words are cards of the theme decks.
+# Draft: needs a Hausa reviewer.
+schema: 1
+id: "ha-situations"
+name: "Hausa situations"
+kind: situations
+language: { code: "ha", iso639_3: "hau", name: "Hausa", script: "latin", tts: "ha-NG", icon: "Ha" }
+license: "CC-BY-SA-4.0"
+description: "Short Hausa phrases and words for everyday moments. Not yet checked by a Hausa speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Meeting people" }
+    phrases: ["ha-0011", "ha-0012", "ha-0013", "ha-0014", "ha-0015", "ha-0024", "ha-0025", "ha-0030"]
+    words: ["ha-0076", "ha-0670", "ha-1256", "ha-1092"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Food and drink" }
+    phrases: ["ha-5502", "ha-0020"]
+    words: ["ha-0082", "ha-0083", "ha-0005", "ha-0208", "ha-0209", "ha-0210", "ha-0235", "ha-0238", "ha-0230", "ha-0240"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Buying things" }
+    phrases: ["ha-0026"]
+    words: ["ha-0254", "ha-0253", "ha-0255", "ha-1562", "ha-1273", "ha-0259"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "At the doctor" }
+    phrases: ["ha-5503"]
+    words: ["ha-0186", "ha-0194", "ha-0313", "ha-0812", "ha-1176", "ha-0301"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergencies" }
+    phrases: ["ha-0028"]
+    words: ["ha-1057", "ha-1098", "ha-1198", "ha-1093", "ha-0343", "ha-0313"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["ha-5500"]
+    words: ["ha-0273", "ha-0271", "ha-0272", "ha-0265", "ha-0266"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "On the road" }
+    words: ["ha-0265", "ha-0267", "ha-0278", "ha-0271", "ha-0261", "ha-0262", "ha-0263", "ha-0264", "ha-1093"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Train" }
+    phrases: ["ha-5504"]
+    words: ["ha-0279", "ha-0151", "ha-0152", "ha-0159", "ha-0277"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "A place to stay" }
+    phrases: ["ha-5501", "ha-0027"]
+    words: ["ha-1648", "ha-0370", "ha-1539", "ha-0376", "ha-1501"]
+  - id: "post"
+    icon: "post"
+    title: { en: "The post office" }
+    words: ["ha-1032", "ha-0363", "ha-0859", "ha-1596", "ha-1205", "ha-1636"]
+  - id: "bank"
+    icon: "bank"
+    title: { en: "Money and the bank" }
+    phrases: ["ha-0026"]
+    words: ["ha-1611", "ha-0255", "ha-0256", "ha-0257", "ha-0258"]
+  - id: "school"
+    icon: "school"
+    title: { en: "At school" }
+    words: ["ha-0312", "ha-0184", "ha-0185", "ha-0335", "ha-0337", "ha-0944", "ha-1181"]
+  - id: "work"
+    icon: "work"
+    title: { en: "At work" }
+    words: ["ha-0180", "ha-0181", "ha-0317", "ha-0608", "ha-0182", "ha-0183"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travelling" }
+    phrases: ["ha-0029", "ha-0021", "ha-0023"]
+    words: ["ha-0279", "ha-0365", "ha-0706", "ha-0849", "ha-0886", "ha-1090"]
