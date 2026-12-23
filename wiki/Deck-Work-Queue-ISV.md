@@ -4,12 +4,12 @@ Interslavic (`isv`), completion session of 2026-12-23. Tracker #1195.
 
 ## B1Progress
 
-| Measure | Before | decks-live now | After #2371 and #2372 |
-|---|---|---|---|
-| Words | 10 / 2,792 | 10 / 2,792 | 2,792 / 2,792 |
-| Grammar topics | 0 / 60 | 0 / 60 | 57 / 57 |
-| Culture cards | 0 / 72 | 72 / 72 | 72 / 72 |
-| Stage | Alpha | Alpha | Complete |
+| Measure | Before | decks-live now |
+|---|---|---|
+| Words | 10 / 2,792 | 2,792 / 2,792 |
+| Grammar topics | 0 / 60 | 57 / 57 |
+| Culture cards | 0 / 72 | 72 / 72 |
+| Stage | Alpha | Complete |
 
 The 3 Cyrillic script topics became alphabet decks and left the grammar count, as the path's header says.
 
@@ -18,8 +18,8 @@ The 3 Cyrillic script topics became alphabet decks and left the grammar count, a
 | PR | Branch | Content | State |
 |---|---|---|---|
 | #2370 | `decks/isv-c-culture` | culture (72), 1 proverb, 6 creators, 6 recommendations | merged |
-| #2371 | `decks/isv-c-words` | word units | open, CI green, reviewed; merge first |
-| #2372 | `decks/isv-c-grammar` | grammar, sound differences, Cyrillic, 20 situation cards | open, CI green, reviewed; stacked on #2371, merge second |
+| #2371 | `decks/isv-c-words` | word units | merged |
+| #2372 | `decks/isv-c-grammar` | grammar, sound differences, Cyrillic, 20 situation cards | merged |
 
 ## Sources
 
