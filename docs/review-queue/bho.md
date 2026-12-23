@@ -22,4 +22,3 @@ Facets a deck builder doubts, for a Bhojpuri reviewer. See [README](README.md). 
 | bho-3035 | bho-culture-2 | reading | Song title; the reading comes from the Hindi tables, not a Bhojpuri engine. | Sonnet builder (bho-c-culture) | 2026-12-23 |
 | bho-3045 | bho-culture-3 | reading | Film title; the reading comes from the Hindi tables, not a Bhojpuri engine. | Sonnet builder (bho-c-culture) | 2026-12-23 |
 | bho-3050 | bho-culture-3 | word | Bhojpuri Wikipedia title matched to Govardhan Puja; confirm it is the usual name of that festival. | Sonnet builder (bho-c-culture) | 2026-12-23 |
-| bho-3066 | bho-culture-4 | reading | Local name of Buxar; the schwa was set from the article title by hint, not from a source of speech. | Sonnet builder (bho-c-culture) | 2026-12-23 |
