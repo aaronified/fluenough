@@ -222,21 +222,21 @@ units:
   # ending and the adjective that agrees with it (novy dom, nova kniga,
   # novo selo), the plural, byti, the present, negation and questions, the
   # accusative with its animate row, then the possessives.
-  - decks: ["isv-grammar-noun-gender", "isv-grammar-adjective-agreement", "*"]
+  - decks: ["isv-grammar-noun-gender", "isv-grammar-adjective-agreement"]
     words: 0
     grammar: ["noun-gender", "adjective-agreement"]
     listening_passages:
       - { id: "a-new-house", text: { "en": "Someone shows a new house, a new car and a new garden, each adjective agreeing with its noun" } }
     reading_passages:
       - { id: "gender-chart", text: { "en": "A chart of known nouns sorted by their endings: a consonant, -a, -o or -e" } }
-  - decks: ["isv-grammar-nominative-plural", "*"]
+  - decks: ["isv-grammar-nominative-plural"]
     words: 0
     grammar: ["nominative-plural"]
     listening_passages:
       - { id: "one-and-many", text: { "en": "A child counts what is on a table: one and many of each" } }
     reading_passages:
       - { id: "fruit-labels", text: { "en": "Labels on boxes of fruit, one and many" } }
-  - decks: ["isv-grammar-byti-present", "*"]
+  - decks: ["isv-grammar-byti-present"]
     words: 0
     grammar: ["byti-present"]
     listening_passages:
@@ -246,14 +246,14 @@ units:
   # The simplified conjugation: the present built from the infinitive by
   # a few regular patterns, the -e- verbs (dělati, piti) and the -i- verbs
   # (govoriti, viděti).
-  - decks: ["isv-grammar-present-e-verbs", "isv-grammar-present-i-verbs", "*"]
+  - decks: ["isv-grammar-present-e-verbs", "isv-grammar-present-i-verbs"]
     words: 0
     grammar: ["present-e-verbs", "present-i-verbs"]
     listening_passages:
       - { id: "what-we-do-now", text: { "en": "Friends say what they do now: each verb in the six persons" } }
     reading_passages:
       - { id: "conjugation-card", text: { "en": "A card showing how a known verb's present is built from its infinitive" } }
-  - decks: ["isv-grammar-negation-ne", "isv-grammar-yes-no-questions", "*"]
+  - decks: ["isv-grammar-negation-ne", "isv-grammar-yes-no-questions"]
     words: 0
     grammar: ["negation-ne", "yes-no-questions"]
     listening_passages:
@@ -262,14 +262,14 @@ units:
       - { id: "quiz-card", text: { "en": "A short yes-or-no quiz on a café table" } }
   # The accusative, with its masculine animate row: vidim dom, but vidim
   # brata.
-  - decks: ["isv-grammar-accusative-singular", "isv-grammar-accusative-animate", "*"]
+  - decks: ["isv-grammar-accusative-singular", "isv-grammar-accusative-animate"]
     words: 0
     grammar: ["accusative-singular", "accusative-animate"]
     listening_passages:
       - { id: "who-sees-what", text: { "en": "Saying who sees, eats and buys what, the ending showing the object" } }
     reading_passages:
       - { id: "brother-and-house", text: { "en": "Short sentences in pairs: seeing a house and seeing a brother, where only the animate noun changes" } }
-  - decks: ["isv-grammar-possessive-pronouns", "*"]
+  - decks: ["isv-grammar-possessive-pronouns"]
     words: 0
     grammar: ["possessive-pronouns"]
     listening_passages:
@@ -309,7 +309,7 @@ units:
     reading_passages:
       - { id: "menu-card", text: { "en": "A restaurant menu card with dishes and prices" } }
   # The locative, after v and na: v domu, na stolu.
-  - decks: ["isv-grammar-locative-singular", "isv-grammar-prepositions-v-na", "*"]
+  - decks: ["isv-grammar-locative-singular", "isv-grammar-prepositions-v-na"]
     words: 0
     grammar: ["locative-singular", "prepositions-v-na"]
     listening_passages:
@@ -330,7 +330,7 @@ units:
       - { id: "simple-map", text: { "en": "A simple map with a route in words" } }
   # The past: the l-form, by gender and number (dělal, dělala, dělali),
   # with byti or without it (ja jesm dělal, ja dělal).
-  - decks: ["isv-grammar-past-l-form", "*"]
+  - decks: ["isv-grammar-past-l-form"]
     words: 0
     grammar: ["past-l-form"]
     listening_passages:
@@ -351,7 +351,7 @@ units:
       - { id: "street-signs", text: { "en": "Signs along a street: pharmacy, school, bank, post office" } }
   # The genitive: of, from, without, and after a quantity (šalka kavy,
   # mnogo vody).
-  - decks: ["isv-grammar-genitive-singular", "isv-grammar-genitive-of-quantity", "*"]
+  - decks: ["isv-grammar-genitive-singular", "isv-grammar-genitive-of-quantity"]
     words: 0
     grammar: ["genitive-singular", "genitive-of-quantity"]
     listening_passages:
@@ -371,7 +371,7 @@ units:
     reading_passages:
       - { id: "opening-hours", text: { "en": "The opening hours on a shop door" } }
   # mogti, hotěti and musiti with an infinitive.
-  - decks: ["isv-grammar-modal-infinitive", "*"]
+  - decks: ["isv-grammar-modal-infinitive"]
     words: 0
     grammar: ["modal-infinitive"]
     listening_passages:
@@ -394,7 +394,7 @@ units:
     reading_passages:
       - { id: "daily-timetable", text: { "en": "A timetable for a day: wake, work, eat, sleep" } }
   # The dative: giving and telling to someone (dati bratu, pisati sestrě).
-  - decks: ["isv-grammar-dative-singular", "*"]
+  - decks: ["isv-grammar-dative-singular"]
     words: 0
     grammar: ["dative-singular"]
     listening_passages:
@@ -408,7 +408,7 @@ units:
     reading_passages:
       - { id: "wall-calendar", text: { "en": "A wall calendar with appointments" } }
   # The instrumental: with, by means of, and after s, pod, nad, pred, za.
-  - decks: ["isv-grammar-instrumental-singular", "isv-grammar-prepositions-instrumental", "*"]
+  - decks: ["isv-grammar-instrumental-singular", "isv-grammar-prepositions-instrumental"]
     words: 0
     grammar: ["instrumental-singular", "prepositions-instrumental"]
     listening_passages:
@@ -423,7 +423,7 @@ units:
       - { id: "shop-offer-sign", text: { "en": "A clothes shop's sign with its offers" } }
   # Aspect pairs over known verbs: the imperfective for a process, the
   # perfective for a finished whole (pisati, napisati; kupovati, kupiti).
-  - decks: ["isv-grammar-aspect-pairs", "isv-grammar-perfective-prefixes", "*"]
+  - decks: ["isv-grammar-aspect-pairs", "isv-grammar-perfective-prefixes"]
     words: 0
     grammar: ["aspect-pairs", "perfective-prefixes"]
     listening_passages:
@@ -444,7 +444,7 @@ units:
       - { id: "weather-message", text: { "en": "A message to a friend about the weather" } }
   # The future: budu with an imperfective infinitive, and a perfective's
   # present, which is its future (budu pisati; napišu).
-  - decks: ["isv-grammar-future-budu", "isv-grammar-perfective-future", "*"]
+  - decks: ["isv-grammar-future-budu", "isv-grammar-perfective-future"]
     words: 0
     grammar: ["future-budu", "perfective-future"]
     listening_passages:
@@ -458,7 +458,7 @@ units:
     reading_passages:
       - { id: "lost-property-list", text: { "en": "A lost-property list at a railway station" } }
   # The vocative, the seventh case: calling someone (brate, sestro).
-  - decks: ["isv-grammar-vocative", "*"]
+  - decks: ["isv-grammar-vocative"]
     words: 0
     grammar: ["vocative"]
     listening_passages:
@@ -473,7 +473,7 @@ units:
       - { id: "price-list", text: { "en": "A shop's price list and its offers" } }
   # Numbers with cases: two, three and four with one form, five and up
   # with the genitive plural.
-  - decks: ["isv-grammar-numerals-with-cases", "*"]
+  - decks: ["isv-grammar-numerals-with-cases"]
     words: 0
     grammar: ["numerals-with-cases"]
     listening_passages:
@@ -481,7 +481,7 @@ units:
     reading_passages:
       - { id: "order-form", text: { "en": "An order form for a café: how many of each" } }
   # se and svoj, against him and his.
-  - decks: ["isv-grammar-reflexive-se", "isv-grammar-possessive-svoj", "*"]
+  - decks: ["isv-grammar-reflexive-se", "isv-grammar-possessive-svoj"]
     words: 0
     grammar: ["reflexive-se", "possessive-svoj"]
     listening_passages:
@@ -500,7 +500,7 @@ units:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes a dish" } }
     reading_passages:
       - { id: "recipe-card", text: { "en": "A recipe card with its steps" } }
-  - decks: ["isv-grammar-imperative", "*"]
+  - decks: ["isv-grammar-imperative"]
     words: 0
     grammar: ["imperative"]
     listening_passages:
@@ -514,7 +514,7 @@ units:
     reading_passages:
       - { id: "class-timetable", text: { "en": "A school timetable" } }
   # The plural of every case, the six cases taught so far in the singular.
-  - decks: ["isv-grammar-plural-cases", "*"]
+  - decks: ["isv-grammar-plural-cases"]
     words: 0
     grammar: ["plural-cases"]
     listening_passages:
@@ -527,7 +527,7 @@ units:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they do at weekends" } }
     reading_passages:
       - { id: "club-poster", text: { "en": "A poster for a sports and music club" } }
-  - decks: ["isv-grammar-comparative", "isv-grammar-superlative-naj", "*"]
+  - decks: ["isv-grammar-comparative", "isv-grammar-superlative-naj"]
     words: 0
     grammar: ["comparative", "superlative-naj"]
     listening_passages:
@@ -542,7 +542,7 @@ units:
       - { id: "medicine-label", text: { "en": "The label on a packet of medicine" } }
   # Verbs of motion: going on foot and by vehicle, once and habitually
   # (idti, hoditi; jehati, jezditi), and their prefixes.
-  - decks: ["isv-grammar-motion-verbs", "isv-grammar-motion-prefixes", "*"]
+  - decks: ["isv-grammar-motion-verbs", "isv-grammar-motion-prefixes"]
     words: 0
     grammar: ["motion-verbs", "motion-prefixes"]
     listening_passages:
@@ -562,7 +562,7 @@ units:
     reading_passages:
       - { id: "lost-and-found-notice", text: { "en": "A lost-and-found notice describing a bag" } }
   # The personal pronouns in every case: mene, mně, mnoju.
-  - decks: ["isv-grammar-personal-pronoun-cases", "*"]
+  - decks: ["isv-grammar-personal-pronoun-cases"]
     words: 0
     grammar: ["personal-pronoun-cases"]
     listening_passages:
@@ -588,7 +588,7 @@ units:
     reading_passages:
       - { id: "train-timetable", text: { "en": "A train timetable and a platform notice" } }
   # i, a, ale, ili, and clauses with that and because.
-  - decks: ["isv-grammar-conjunctions", "isv-grammar-subordinate-clauses", "*"]
+  - decks: ["isv-grammar-conjunctions", "isv-grammar-subordinate-clauses"]
     words: 0
     grammar: ["conjunctions", "subordinate-clauses"]
     listening_passages:
@@ -630,7 +630,7 @@ units:
       - { id: "clinic-notice", text: { "en": "A notice at the clinic" } }
   # The conditional: by with the l-form (ja by dělal), for wishes and
   # polite requests.
-  - decks: ["isv-grammar-conditional-by", "*"]
+  - decks: ["isv-grammar-conditional-by"]
     words: 0
     grammar: ["conditional-by"]
     listening_passages:
@@ -645,7 +645,7 @@ units:
       - { id: "letter-to-a-friend", text: { "en": "A letter to a friend about worries and hopes" } }
   # The active participles: present (dělajuči) and past (dělavši), as
   # adjectives.
-  - decks: ["isv-grammar-participle-present-active", "isv-grammar-participle-past-active", "*"]
+  - decks: ["isv-grammar-participle-present-active", "isv-grammar-participle-past-active"]
     words: 0
     grammar: ["participle-present-active", "participle-past-active"]
     listening_passages:
@@ -665,7 +665,7 @@ units:
     reading_passages:
       - { id: "readers-letters", text: { "en": "Two short letters to a magazine" } }
   # The passive participle (pisany, napisany) and the passive with byti.
-  - decks: ["isv-grammar-participle-passive", "isv-grammar-passive-byti", "*"]
+  - decks: ["isv-grammar-participle-passive", "isv-grammar-passive-byti"]
     words: 0
     grammar: ["participle-passive", "passive-byti"]
     listening_passages:
@@ -679,7 +679,7 @@ units:
     reading_passages:
       - { id: "itinerary", text: { "en": "A two-day trip itinerary" } }
   # Relative clauses with ktory in every case, and with kde and kogda.
-  - decks: ["isv-grammar-relative-ktory", "*"]
+  - decks: ["isv-grammar-relative-ktory"]
     words: 0
     grammar: ["relative-ktory"]
     listening_passages:
@@ -699,7 +699,7 @@ units:
     reading_passages:
       - { id: "form-instructions", text: { "en": "Instructions on an application form" } }
   # The verbal noun in -nje over known verbs (čitati, čitanje).
-  - decks: ["isv-grammar-verbal-noun-nje", "*"]
+  - decks: ["isv-grammar-verbal-noun-nje"]
     words: 0
     grammar: ["verbal-noun-nje"]
     listening_passages:
@@ -719,7 +719,7 @@ units:
     reading_passages:
       - { id: "job-advert", text: { "en": "A job advert" } }
   # What someone said and asked: indirect speech and indirect questions.
-  - decks: ["isv-grammar-reported-speech", "isv-grammar-indirect-questions", "*"]
+  - decks: ["isv-grammar-reported-speech", "isv-grammar-indirect-questions"]
     words: 0
     grammar: ["reported-speech", "indirect-questions"]
     listening_passages:
@@ -740,7 +740,7 @@ units:
       - { id: "film-review", text: { "en": "A short film review" } }
   # The participles as adverbs: doing one thing while or after doing
   # another.
-  - decks: ["isv-grammar-adverbial-participles", "*"]
+  - decks: ["isv-grammar-adverbial-participles"]
     words: 0
     grammar: ["adverbial-participles"]
     listening_passages:
@@ -761,7 +761,7 @@ units:
       - { id: "museum-card", text: { "en": "A museum card about Cyril and Methodius and the first Slavic alphabet" } }
   # Word building over known roots: people and places (učitelj, -nik,
   # -ka, -ica), and the diminutives.
-  - decks: ["isv-grammar-noun-suffixes", "isv-grammar-diminutives", "*"]
+  - decks: ["isv-grammar-noun-suffixes", "isv-grammar-diminutives"]
     words: 0
     grammar: ["noun-suffixes", "diminutives"]
     listening_passages:
@@ -775,7 +775,7 @@ units:
     reading_passages:
       - { id: "festival-invitation", text: { "en": "An invitation to a festival meal" } }
   # Conditions: ako for what may be, ako with by for what is not so.
-  - decks: ["isv-grammar-real-conditions", "isv-grammar-unreal-conditions", "*"]
+  - decks: ["isv-grammar-real-conditions", "isv-grammar-unreal-conditions"]
     words: 0
     grammar: ["real-conditions", "unreal-conditions"]
     listening_passages:
@@ -796,7 +796,7 @@ units:
       - { id: "thank-you-note", text: { "en": "A thank-you note to a neighbour" } }
   # The secondary imperfectives, made back from prefixed perfectives
   # (prepisati, prepisyvati).
-  - decks: ["isv-grammar-secondary-imperfectives", "*"]
+  - decks: ["isv-grammar-secondary-imperfectives"]
     words: 0
     grammar: ["secondary-imperfectives"]
     listening_passages:
@@ -816,7 +816,7 @@ units:
     reading_passages:
       - { id: "safety-notice", text: { "en": "A safety notice in a building" } }
   # někto, něčto, nikto, ničto, and the double negative (nikto ne).
-  - decks: ["isv-grammar-indefinite-pronouns", "isv-grammar-negative-pronouns", "*"]
+  - decks: ["isv-grammar-indefinite-pronouns", "isv-grammar-negative-pronouns"]
     words: 0
     grammar: ["indefinite-pronouns", "negative-pronouns"]
     listening_passages:
@@ -870,7 +870,7 @@ units:
   # The variant forms a reader meets: the same word or ending as written
   # by speakers of different Slavic languages, and the naturalistic
   # spellings beside the standard, read but not produced.
-  - decks: ["isv-grammar-variant-forms", "*"]
+  - decks: ["isv-grammar-variant-forms"]
     words: 0
     grammar: ["variant-forms"]
     listening_passages:
