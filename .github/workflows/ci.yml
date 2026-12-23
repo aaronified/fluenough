@@ -120,6 +120,9 @@ jobs:
       # The English synonym sets (ADR-0050): format, sorting, no word in two
       # sets, and the decks' not_synonyms entries.
       - run: python3 tools/validate_synonyms.py assets/synonyms/en.yaml decks/
+      # One invalid row in docs/review-queue/ silently stops the review-queue
+      # feed (#2320), so it fails the pull request instead.
+      - run: python3 tools/check_review_queue.py
 
   # The validator now gates CI on more than deck content — it checks that
   # decks/index.json, which the app downloads decks by, is current
