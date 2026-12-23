@@ -1,0 +1,207 @@
+# Topics a learner of Toki Pona would search for: what each one is, and the decks that teach it (wiki/Plan-Deck-Kinds-And-Topics.md, D6). A topic holds no card text of its own.
+schema: 1
+kind: "topics"
+id: "tok-topics"
+language: "tok"
+license: "CC-BY-SA-4.0"
+topics:
+  - id: "tok-sounds"
+    name: { en: "Sounds and syllables" }
+    summary: { en: "The 9 consonants and 5 vowels, how syllables are built, and the stress on the first syllable." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["sounds-syllables", "first-syllable-stress"]
+  - id: "tok-sound-pairs"
+    name: { en: "Sounds to tell apart" }
+    summary: { en: "Everyday words that differ in one sound, such as sina (you) and sona (to know), or pan (bread) and pana (to give)." }
+    kind: "words"
+    level: "A1"
+    decks: ["tok-sound-differences"]
+  - id: "tok-li"
+    name: { en: "Li and the basic sentence" }
+    summary: { en: "Li comes before the predicate, except when the subject is mi or sina alone: ona li moku (they eat), mi moku (I eat)." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["li-predicate", "mi-sina-without-li"]
+  - id: "tok-object"
+    name: { en: "E marks the object" }
+    summary: { en: "E comes before the thing a verb acts on, as in mi pali e pan (I make bread)." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["e-object"]
+  - id: "tok-word-roles"
+    name: { en: "One word, three roles" }
+    summary: { en: "A word has no fixed part of speech: moku is food, to eat or a describing word, by its place in the sentence." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["word-roles"]
+  - id: "tok-negation"
+    name: { en: "Saying no with ala" }
+    summary: { en: "Ala comes right after the verb or describing word it denies, as in ona li moku ala (they do not eat)." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["negation-ala"]
+  - id: "tok-questions"
+    name: { en: "Asking and answering" }
+    summary: { en: "Yes-no questions repeat the verb around ala, the answer repeats the verb, and seme takes the place of what you do not know." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["x-ala-x-questions", "seme-questions", "answering-yes-no"]
+    decks: ["tok-questions"]
+  - id: "tok-commands"
+    name: { en: "Commands and calling with o" }
+    summary: { en: "O before a verb makes a command, and o after a name calls the person by it." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["o-commands", "o-address"]
+  - id: "tok-modifiers"
+    name: { en: "Words that describe other words" }
+    summary: { en: "A describing word or a number comes after the word it describes: jan pona (a good person), jan tu (two people)." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["head-first-modifiers", "number-after-noun"]
+  - id: "tok-time"
+    name: { en: "Time with la" }
+    summary: { en: "Tenpo pini la, tenpo ni la and tenpo kama la set a sentence in the past, now or the future; the verb does not change." }
+    kind: "grammar"
+    level: "A1"
+    grammar: ["tenpo-la"]
+    decks: ["tok-time"]
+  - id: "tok-pi"
+    name: { en: "Grouping words with pi" }
+    summary: { en: "Pi groups the words after it: tomo pi telo suli is a building of big water, tomo telo suli a big water building." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["pi", "pi-words"]
+  - id: "tok-prepositions"
+    name: { en: "Prepositions" }
+    summary: { en: "Lon (at, in), tawa (to, for), tan (from), kepeken (using) and sama (like)." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["prepositions"]
+  - id: "tok-preverbs"
+    name: { en: "Preverbs" }
+    summary: { en: "Words before a verb such as wile (want to), ken (can), awen (keep on) and pini (finish)." }
+    kind: "verbs"
+    level: "A2"
+    grammar: ["preverbs"]
+  - id: "tok-la-clauses"
+    name: { en: "If and when with la" }
+    summary: { en: "A whole clause before la sets the condition, as in sina kama la, mi lape (if you come, I sleep)." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["la-clauses"]
+  - id: "tok-joining"
+    name: { en: "Joining words and sentences" }
+    summary: { en: "En joins subjects, anu gives a choice, taso means only or but, and each new clause takes its own li where one is needed." }
+    kind: "grammar"
+    level: "A2"
+    grammar: ["joining-words", "joining"]
+  - id: "tok-compounds"
+    name: { en: "Compounds" }
+    summary: { en: "A head word with a modifier read as one phrase: tomo tawa (a car), ilo toki (a phone), jan pona (a friend)." }
+    kind: "words"
+    level: "B1"
+    grammar: ["compounds"]
+  - id: "tok-unnamed"
+    name: { en: "Describing what has no word" }
+    summary: { en: "Choose the head word for the kind of thing, then add modifiers, with pi for longer descriptions." }
+    kind: "words"
+    level: "B1"
+    grammar: ["describing-unnamed"]
+  - id: "tok-names"
+    name: { en: "Names" }
+    summary: { en: "A name comes after its head and has a capital: jan Ali (a person called Ali), ma Inli, toki Inli." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["names"]
+  - id: "tok-reported-speech"
+    name: { en: "Saying what someone said" }
+    summary: { en: "Toki e ni: followed by the words, as in ona li toki e ni: mi pona (they say: I am well)." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["reported-speech"]
+  - id: "tok-la-chains"
+    name: { en: "Several contexts with la" }
+    summary: { en: "More than one la phrase can come before a sentence, such as a time and then a place." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["la-chains"]
+  - id: "tok-numbers"
+    name: { en: "Numbers" }
+    summary: { en: "Wan (one), tu (two), luka (five) and ale (all), with nanpa for a number or an order." }
+    kind: "words"
+    level: "A1"
+    decks: ["tok-numbers-1-20"]
+  - id: "tok-numbers-full"
+    name: { en: "The full number system" }
+    summary: { en: "Mute is twenty and ale a hundred, and the values are added, largest first: mute tu is twenty-two." }
+    kind: "grammar"
+    level: "B1"
+    grammar: ["numbers"]
+  - id: "tok-family"
+    name: { en: "Family and people" }
+    summary: { en: "Words for a parent, a man, a woman, a group, to love, and beside." }
+    kind: "words"
+    level: "A1"
+    decks: ["tok-family"]
+  - id: "tok-food"
+    name: { en: "Food and drink" }
+    summary: { en: "Words for water, fruit, sweet, fire and cold." }
+    kind: "words"
+    level: "A1"
+    decks: ["tok-food"]
+  - id: "tok-home"
+    name: { en: "Home and things" }
+    summary: { en: "Words for a house, a table, a box, a door and a tool, and for stick, ball, string, paper, picture and stone." }
+    kind: "words"
+    level: "A1"
+    decks: ["tok-home", "tok-things"]
+  - id: "tok-body"
+    name: { en: "Body and health" }
+    summary: { en: "Words for the body, head, foot, mouth, skin, nose, eye and medicine." }
+    kind: "words"
+    level: "A2"
+    decks: ["tok-body", "tok-health"]
+  - id: "tok-colours"
+    name: { en: "Colours and clothes" }
+    summary: { en: "Clothes, colour and the five colour words: loje, jelo, laso, walo and pimeja." }
+    kind: "words"
+    level: "A2"
+    decks: ["tok-clothes"]
+  - id: "tok-nature"
+    name: { en: "Animals and nature" }
+    summary: { en: "Words for land animals, birds, fish, insects, reptiles, plants and land." }
+    kind: "words"
+    level: "A2"
+    decks: ["tok-animals", "tok-nature"]
+  - id: "tok-feelings"
+    name: { en: "Feelings" }
+    summary: { en: "Words for to feel, fun and play, strange, and dirty." }
+    kind: "words"
+    level: "A2"
+    decks: ["tok-feelings"]
+  - id: "tok-places"
+    name: { en: "Places and directions" }
+    summary: { en: "Words for below, inside, behind, in front and above, and for a way, a reason and a tool used." }
+    kind: "words"
+    level: "A2"
+    decks: ["tok-location", "tok-directions"]
+  - id: "tok-money"
+    name: { en: "Market and money" }
+    summary: { en: "Words for a market or shop and for money." }
+    kind: "words"
+    level: "A2"
+    decks: ["tok-market"]
+  - id: "tok-community"
+    name: { en: "The books and the community" }
+    summary: { en: "Pu and ku, the first book and the dictionary, and sentences about the toki pona community." }
+    kind: "other"
+    level: "B1"
+    decks: ["tok-language-community", "tok-language-community-sentences"]
+  - id: "tok-sitelen-pona"
+    name: { en: "Sitelen pona" }
+    summary: { en: "The logographic script with one glyph for each word." }
+    kind: "script"
+    level: "A1"
+    decks: ["tok-script-sitelen-pona"]
