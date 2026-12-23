@@ -1,0 +1,49 @@
+schema: 1
+id: "jbo-en-money"
+kind: "layer"
+core: "jbo-money"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Money: banks, bills, prices and payment"
+license: "CC-BY-SA-4.0"
+description: "Money: banks, bills, prices and payment: binra, cteki, fepni, terve'u, zivle. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-1281":
+    native: "insure"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): insure; x1 insures/indemnifies x2 (person) against peril x3 (event) providing benefit(s) x4 (event). Sourced: Wiktionary Lojban entry \"binra\" (Appendix:Lojban/binra, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1282":
+    native: "tax"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): tax; x1 is a tax/levy/duty on goods/services/event x2 levied against x3 by authority/collector x4. Sourced: Wiktionary Lojban entry \"cteki\" (Appendix:Lojban/cteki, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko'a kakne lo nu jdika lo cteki":
+        native: "He was able to reduce taxes."
+        bases:
+          "cteki": "tax"
+  "jbo-1586":
+    native: "cent"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): cent; x1 is measured in kopeck/cent money-subunits as x2 [quantity], in monetary system x3. Sourced: Wiktionary Lojban entry \"fepni\" (Appendix:Lojban/fepni, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1603":
+    native: "buy"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): buy; x1 is a buyer purchasing goods x2 from seller x3 for amount/cost/expense x4. Sourced: Wiktionary Lojban entry \"terve'u\" (Appendix:Lojban/terve'u, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko terve'u":
+        native: "Buy!"
+        bases:
+          "terve'u": "buy"
+      "mi terve'u lo xrula":
+        native: "I'm buying a flower."
+        bases:
+          "terve'u": "buy"
+  "jbo-1976":
+    native: "invest"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): invest; x1 (agent) invests resources x2 in investment x3 expecting return/profit x4 (object(s)/event). Sourced: Wiktionary Lojban entry \"zivle\" (Appendix:Lojban/zivle, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."

@@ -1,0 +1,204 @@
+schema: 1
+id: "jbo-en-directions"
+kind: "layer"
+core: "jbo-directions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Directions"
+license: "CC-BY-SA-4.0"
+description: "Directions: stuna, stici, berti, snanu, zu'a, ti'a, ri'u, ga'u. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-0721":
+    native: "east"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): east; x1 is to the east/eastern side of x2 according to frame of reference x3. Sourced: Wiktionary Lojban entry \"stuna\" (Appendix:Lojban/stuna, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi stuna lo stici":
+        native: "I'm to the east of the west."
+        bases:
+          "stuna": "east"
+      "mi stici lo stuna":
+        native: "I am west of the east."
+        bases:
+          "stuna": "east"
+  "jbo-0722":
+    native: "west"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): west; x1 is to the west/western side of x2 according to frame of reference x3. Sourced: Wiktionary Lojban entry \"stici\" (Appendix:Lojban/stici, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0723":
+    native: "north"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): north; x1 is to the north/northern side [right-hand-rule pole] of x2 according to frame of reference x3. Sourced: Wiktionary Lojban entry \"berti\" (Appendix:Lojban/berti, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi snanu lo berti":
+        native: "I am south of the north."
+        bases:
+          "berti": "north"
+  "jbo-0724":
+    native: "south"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): south; x1 is to the south/southern side of x2 according to frame of reference x3. Sourced: Wiktionary Lojban entry \"snanu\" (Appendix:Lojban/snanu, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "loi vi canko cu se bancu lo snanu":
+        native: "These windows look to the south."
+        bases:
+          "snanu": "south"
+  "jbo-0725":
+    native: "to the left of"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): to the left of. Sourced: Wiktionary Lojban entry \"zu'a\" (Appendix:Lojban/zu'a, dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-0726":
+    native: "behind"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): behind. Sourced: Wiktionary Lojban entry \"ti'a\" (Appendix:Lojban/ti'a, dump of 2026-12-01), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko'a sanli ti'a le stizu":
+        native: "He stood behind the chair."
+        bases:
+          "ti'a": "behind"
+      "lo nakni pu ti'a na'e darno":
+        native: "He was not far behind."
+        bases:
+          "ti'a": "behind"
+  "jbo-0727":
+    native: "to the right of"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): to the right of. Sourced: Wiktionary Lojban entry \"ri'u\" (Appendix:Lojban/ri'u, dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-0728":
+    native: "upwards"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (as adverb) upwards. Sourced: Wiktionary Lojban entry \"ga'u\" (Appendix:Lojban/ga'u, dump of 2026-12-01), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko'a sipna ga'u re kicne":
+        native: "She sleeps with two pillows."
+        bases:
+          "ga'u": "upwards"
+      "lo cipni cu vofli ga'u lo tricu":
+        native: "Birds are flying above the trees."
+        bases:
+          "ga'u": "upwards"
+  "jbo-0729":
+    native: "above"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): above; x1 is directly/vertically above/upwards-from x2 in gravity/frame of reference x3. Sourced: Wiktionary Lojban entry \"gapru\" (Appendix:Lojban/gapru, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0730":
+    native: "inside, within"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (preposition) inside, within. Sourced: Wiktionary Lojban entry \"ne'i\" (Appendix:Lojban/ne'i, dump of 2026-12-01), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "za'u ko'a bacru ne'i vo'a":
+        native: "They are talking among themselves."
+        bases:
+          "ne'i": "inside, within"
+      "pei glare ne'i le vi kumfa":
+        native: "It is very hot in this room, isn't it?"
+        bases:
+          "ne'i": "inside, within"
+  "jbo-0731":
+    native: "between"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): between; x1 is between/among set of points/bounds/limits x2 (set)/amidst mass x2 in property x3 (ka). Sourced: Wiktionary Lojban entry \"jbini\" (Appendix:Lojban/jbini, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0732":
+    native: "across"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): across; x1 is located across/on the other side of gap/boundary x2 from x3; x1 is opposite (fi) x3. Sourced: Wiktionary Lojban entry \"ragve\" (Appendix:Lojban/ragve, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo xotli cu ragve lo dargu":
+        native: "There's a hotel across the street."
+        bases:
+          "ragve": "across"
+  "jbo-0733":
+    native: "facing away from"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): facing away from. Sourced: Wiktionary Lojban entry \"to'o\" (Appendix:Lojban/to'o, dump of 2026-12-01), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko to'o klama":
+        native: "Go away."
+        bases:
+          "to'o": "facing away from"
+      "seja'e ma do pu bajra to'o":
+        native: "Why did you run away?"
+        bases:
+          "to'o": "facing away from"
+  "jbo-0734":
+    native: "at or in the (very) same location and/or spot as"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): at or in the (very) same location and/or spot as; spatially coincident with. Sourced: Wiktionary Lojban entry \"bu'u\" (Appendix:Lojban/bu'u, dump of 2026-12-01), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "e'o do tadni bu'u":
+        native: "Please study here."
+        bases:
+          "bu'u": "at or in the (very) same location and/or spot as"
+      "mi na gunka bu'u ti":
+        native: "I don't work here."
+        bases:
+          "bu'u": "at or in the (very) same location and/or spot as"
+  "jbo-0735":
+    native: "denotes motion or movement"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): denotes motion or movement. Sourced: Wiktionary Lojban entry \"mo'i\" (Appendix:Lojban/mo'i, dump of 2026-12-01), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo nanla pu bajra mo'i ne'i lo kumfa":
+        native: "The boy came running into the room."
+        bases:
+          "mo'i": "denotes motion or movement"
+  "jbo-0736":
+    native: "intersect"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): intersect; x1 intersects/crosses/traverses x2 at locus x3. Sourced: Wiktionary Lojban entry \"kruca\" (Appendix:Lojban/kruca, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko carna fi lo pritu bu'u lo te kruca":
+        native: "Turn right at the crossroad."
+        bases:
+          "kruca": "intersect"
+  "jbo-0737":
+    native: "stretch"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): stretch; x1 stretches/extends to range x2 [interval/extent] in dimension x3 from relaxed range x4. Sourced: Wiktionary Lojban entry \"tcena\" (Appendix:Lojban/tcena, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0738":
+    native: "range"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): range; x1 ranges/extends/spans/persists/reaches across/over interval/gap/area/scope/extent/range x2. Sourced: Wiktionary Lojban entry \"kuspe\" (Appendix:Lojban/kuspe, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0739":
+    native: "mile"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): mile; x1 is x2 (default 1) long local distance unit(s) [non-metric], x3 subunits, standard x4. Sourced: Wiktionary Lojban entry \"minli\" (Appendix:Lojban/minli, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0740":
+    native: "anterior"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): anterior; x1 is anterior/ahead/forward/(in/on) the front of x2 which faces/in-frame-of-reference x3. Sourced: Wiktionary Lojban entry \"crane\" (Appendix:Lojban/crane, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ko jundi lo crane":
+        native: "Watch the front."
+        bases:
+          "crane": "anterior"
+  "jbo-0741":
+    native: "side"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): side; x1 is to the side of/lateral to x2 and facing x3 from point of view/in-frame-of-reference x4. Sourced: Wiktionary Lojban entry \"mlana\" (Appendix:Lojban/mlana, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ra mlana ra":
+        native: "He's at her side."
+        bases:
+          "mlana": "side"
