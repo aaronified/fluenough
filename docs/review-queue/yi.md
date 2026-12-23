@@ -32,7 +32,6 @@ Facets a deck builder doubts, for a Yiddish reviewer. See [README](README.md). R
 | yi-9413 | yi-culture-3 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9414 | yi-culture-3 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9415 | yi-culture-3 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
-| yi-9416 | yi-culture-3 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9417 | yi-culture-3 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9418 | yi-culture-3 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9419 | yi-culture-3 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
@@ -44,21 +43,18 @@ Facets a deck builder doubts, for a Yiddish reviewer. See [README](README.md). R
 | yi-9429 | yi-culture-4 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9430 | yi-culture-4 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9431 | yi-culture-4 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
-| yi-9432 | yi-culture-4 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9433 | yi-culture-4 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9434 | yi-culture-4 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
-| yi-9435 | yi-culture-4 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
-| yi-9436 | yi-culture-4 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
+| yi-9435 | yi-culture-4 | reading | Unpointed name: simor (from Seymour) rekhttsayt is by letter rules; no source gives it. | Sonnet reviewer (yi culture) | 2026-12-23 |
 | yi-9437 | yi-culture-4 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9438 | yi-culture-4 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9439 | yi-culture-4 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9440 | yi-culture-4 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9443 | yi-culture-4 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9446 | yi-culture-4 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
-| yi-9448 | yi-culture-5 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
+| yi-9448 | yi-culture-5 | reading | Two yiwiki pages link to The Forward; the newspaper page title is used, read forverts. Confirm. | Sonnet reviewer (yi culture) | 2026-12-23 |
 | yi-9451 | yi-culture-5 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9452 | yi-culture-5 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
-| yi-9455 | yi-culture-5 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9456 | yi-culture-5 | reading | Reading written by the builder from YIVO letter rules; no source gives it, and unpointed letters may be read two ways. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9457 | yi-culture-5 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
 | yi-9458 | yi-culture-5 | reading | Some words are read by YIVO letter rules applied by the builder; check names, unpointed alef and pe. | Sonnet builder (yi culture) | 2026-12-23 |
