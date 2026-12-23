@@ -35,3 +35,33 @@ Decisions made by the builder:
 | #2013 | decks-live | 3 word units, the path, `docs/review-queue/kfy.md` |
 
 Why so thin: Wiktionary has only 11 Kumaoni lemmas. Everything else (numbers, body, places, grammar, script decks) needs a source beyond Wiktionary and was not invented. Left for the owner: a Kumaoni speaker's review of `docs/review-queue/kfy.md`. Branch to delete after merge: `decks/kfy-a1-wave1`.
+
+## 4. Completion pass (2026-12-23)
+
+PR #2349 to decks-live. Sources: raw wiktextract (kaikki.org), English and Hindi Wikipedia official dumps (the Wikimedia API returned 429; owner approved dumps on 2026-12-22).
+
+| Added | Count |
+|---|---|
+| Wiktionary words (`kfy-1109` to `kfy-1113`) | 5 |
+| Culture cards (`kfy-3000` to `kfy-3072`, not `3025`) | 72 |
+| Creators | 2 |
+| Recommendations | 1 |
+| Situation sheets | 6 |
+
+| B1Progress | Before | After |
+|---|---|---|
+| Written / planned words | 48 / 2691 (1.8%) | 53 / 2829 (1.9%) |
+| Culture | 0 / 72 | 72 / 72 |
+| Grammar topics | 0 / 20 | 0 / 20 |
+| Stage | alpha | alpha |
+
+Planned words of everyday-verbs, food and things went back to 36, 69 and 42; wave 1 had lowered them to the card counts.
+
+| Gap | Reason |
+|---|---|
+| Words | Wiktionary is used up: 11 Kumaoni entries and 4 translations |
+| Tatoeba | No Kumaoni sentences |
+| Wiktionary Incubator | No `Wt/kfy` pages |
+| Grammar, script decks, sentences | No source found |
+| Proverbs | Upreti, *Proverbs & Folklore of Kumaun and Garhwal* (1894, archive.org `cu31924089930774`) has them; archive.org download hosts are blocked in the cloud environment. Wikiquote and Wikisource titles show none |
+| Kumaoni spellings of culture names | Names are Hindi Wikipedia or article forms, flagged for review |
