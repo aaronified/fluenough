@@ -334,3 +334,5 @@ Facets a deck builder doubts, for a Lojban reviewer. See [README](README.md). Ro
 | jbo-2242 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
 | jbo-2247 | jbo-about-me | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
 | jbo-5012 | jbo-culture-1 | meaning | Confirm that iseju noda va cuntu ta covers 'at any rate' and 'no business there' | Sonnet builder (jbo culture) | 2026-12-23 |
+| jbo-0022 | jbo-phrasebook | meaning | `ko klama do` is glossed 'Come to me!', but do is the listener, so 'me' would be mi; left off the taxi situation sheet until settled | Sonnet review (jbo culture) | 2026-12-23 |
+| jbo-0025 | jbo-phrasebook | meaning | `mi pinxe djacu` has no article before djacu, which reads as one compound predicate, not 'I drink water'; left off the eating-out situation sheet until settled | Sonnet review (jbo culture) | 2026-12-23 |
