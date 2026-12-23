@@ -1,4 +1,29 @@
-# Deck work queue: Rajasthani A1 plan
+# Deck work queue: Rajasthani
+
+Status (2026-12-23): completion pass merged to `decks-live` (#2339, branch `decks/raj-c-words`). Goal: the smaller of the Wiktionary + Tatoeba maximum and B1 + culture; the former is far smaller.
+
+## Completion pass (2026-12-23)
+
+| B1Progress | Before | After |
+|---|---|---|
+| Words written / planned | 127 / 2517 (5.0%) | 368 / 2829 (13.0%) |
+| Grammar topics | 0 / 20 | 0 / 20 |
+| Path units written | 11 / 88 | 26 / 88 |
+| Stage | alpha | alpha |
+
+- Planned words: the A1 wave (#2007) had lowered them on ten units; they are restored (2517 to 2829).
+- Added: 241 words (Wiktionary Marwari, Mewari, Dhundhari entries and translation tables, Wikivoyage), 13 phrases (Wikivoyage Rajasthani phrasebook), 17 culture cards, 6 situations, 2 creators, 1 recommendation.
+- Culture titles come from **Wikimedia Incubator** test wikis (Wp/raj, Wp/rwr); all are in the review queue.
+- Sources were read from official dumps (dumps.wikimedia.org) after the API returned 429. kaikki and Tatoeba have no Rajasthani-family data.
+
+| Gap | Reason |
+|---|---|
+| Proverbs | none in Wiktionary, Hindi Wikisource or the Incubator |
+| Culture beyond 17 cards | only Incubator titles give a Rajasthani-language name |
+| Grammar, script decks, IPA, examples | no citable source |
+| Recommendations beyond one | the film found (Bai Chali Sasariye) has no sourced birth year for its director |
+
+## Earlier: A1 wave 1 (2026-12-08)
 
 Status (2026-12-08): owner order: Rajasthani (`raj`, tracker #1182) to A1, thin, everything from Wiktionary, nothing composed. Shape follows [Deck-Work-Queue-TCY](Deck-Work-Queue-TCY.md). Deck PR: #2007 (`decks/raj-a1-wave1` to `decks-live`). No engine; no `phonetic` fields.
 
