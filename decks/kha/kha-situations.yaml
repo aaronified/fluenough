@@ -1,0 +1,45 @@
+# Khasi situation sheets (#724, #1145): lists of card ids, never card text.
+schema: 1
+id: "kha-situations"
+name: "Khasi situations"
+kind: situations
+language: { code: "kha", iso639_3: "kha", name: "Khasi", script: "latin", icon: "K" }
+license: "CC-BY-SA-4.0"
+description: "Key words for everyday moments. Not yet checked by a Khasi speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Meeting people" }
+    phrases: ["kha-9001", "kha-9002", "kha-9003", "kha-9004", "kha-9015", "kha-1004", "kha-1016"]
+    words: ["kha-0124", "kha-0195", "kha-0102", "kha-0101", "kha-0148"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Food and drink" }
+    phrases: ["kha-1000", "kha-1011", "kha-1012"]
+    words: ["kha-0123", "kha-0122", "kha-0330", "kha-0187", "kha-0188", "kha-0348", "kha-0332", "kha-0186"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Finding the way" }
+    words: ["kha-0193", "kha-0129", "kha-0128", "kha-0370", "kha-0192", "kha-0230", "kha-0369", "kha-0371"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Money and goods" }
+    words: ["kha-0201", "kha-0234", "kha-0198", "kha-0194", "kha-0373", "kha-0329", "kha-0357"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The body" }
+    words: ["kha-0150", "kha-0151", "kha-0152", "kha-0153", "kha-0157", "kha-0155", "kha-0156", "kha-0309", "kha-0306"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School and reading" }
+    phrases: ["kha-1023", "kha-1022"]
+    words: ["kha-0194", "kha-0377", "kha-0378", "kha-0196", "kha-0222", "kha-0224", "kha-0240"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "At home" }
+    words: ["kha-0191", "kha-0372", "kha-0363", "kha-0333", "kha-0229", "kha-0230", "kha-0231"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    words: ["kha-0368", "kha-0233", "kha-0232", "kha-0241", "kha-0225"]

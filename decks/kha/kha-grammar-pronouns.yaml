@@ -1,0 +1,12 @@
+schema: 1
+id: "kha-grammar-pronouns"
+part: "core"
+kind: "grammar"
+language: { code: "kha", iso639_3: "kha", name: "Khasi", script: "latin", icon: "K" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nga", "me", "pha", "u", "ka", "ngi", "phi", "ki"]
+  entries:
+    - lemma: "thoh"
+      forms: { "nga": "nga thoh", "me": "me thoh", "pha": "pha thoh", "u": "u thoh", "ka": "ka thoh", "ngi": "ngi thoh", "phi": "phi thoh", "ki": "ki thoh" }

@@ -1,0 +1,15 @@
+schema: 1
+id: "kha-en-grammar-pronouns"
+kind: "layer"
+core: "kha-grammar-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns with a verb"
+license: "CC-BY-SA-4.0"
+description: "The personal pronouns in front of a verb, from the table in English Wikipedia, article Khasi language (revision 1386202295, CC BY-SA 4.0), which cites Roberts's Grammar of the Khassi Language (1891). Not yet checked by a Khasi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Pronouns with a verb"
+  slot_name: "person"
+  slots: { "nga": "I, nga", "me": "you (to a man), me", "pha": "you (to a woman), pha", "u": "he, u", "ka": "she, ka", "ngi": "we, ngi", "phi": "you (more than one, or polite), phi", "ki": "they, ki" }
+  entries:
+    "thoh": "to write"

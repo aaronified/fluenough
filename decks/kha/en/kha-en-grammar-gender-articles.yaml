@@ -1,0 +1,17 @@
+schema: 1
+id: "kha-en-grammar-gender-articles"
+kind: "layer"
+core: "kha-grammar-gender-articles"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Gender articles u and ka"
+license: "CC-BY-SA-4.0"
+description: "The articles u (masculine) and ka (feminine) before the same noun, from English Wikipedia, article Khasi language (revision 1386202295, CC BY-SA 4.0), which cites Roberts's Grammar of the Khassi Language (1891). Not yet checked by a Khasi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Gender articles u and ka"
+  slot_name: "article"
+  slots: { "u": "with u", "ka": "with ka" }
+  entries:
+    "syiar": "chicken: with u a rooster, with ka a hen"
+    "dieng": "with u a tree, with ka wood"
+    "ngap": "with u a bee, with ka honey"

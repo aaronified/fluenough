@@ -1,0 +1,12 @@
+schema: 1
+id: "kha-grammar-prepositions"
+part: "core"
+kind: "grammar"
+language: { code: "kha", iso639_3: "kha", name: "Khasi", script: "latin", icon: "K" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nom-s", "nom-p", "acc-s", "acc-p", "ins-s", "ins-p", "abl-s", "abl-p", "gen-s", "gen-p", "loc-s", "loc-p"]
+  entries:
+    - lemma: "lum"
+      forms: { "nom-s": "u lum", "nom-p": "ki lum", "acc-s": "ia u lum", "acc-p": "ia ki lum", "ins-s": "da u lum", "ins-p": "da ki lum", "abl-s": "na u lum", "abl-p": "na ki lum", "gen-s": "jong u lum", "gen-p": "jong ki lum", "loc-s": "ha u lum", "loc-p": "ha ki lum" }

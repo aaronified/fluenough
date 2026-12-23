@@ -1,0 +1,21 @@
+schema: 1
+id: "kha-en-grammar-causatives"
+kind: "layer"
+core: "kha-grammar-causatives"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Causatives with pyn-"
+license: "CC-BY-SA-4.0"
+description: "Verbs and their causatives, formed with pyn-. The first six rows are the table in English Wikipedia, article Khasi language (revision 1386202295, CC BY-SA 4.0), which cites Roberts's Grammar of the Khassi Language (1891); iap and pyniap are from Gurdon, The Khasis (2nd ed., 1914; Project Gutenberg eBook 12786, public domain). Not yet checked by a Khasi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Causatives with pyn-"
+  slot_name: "form"
+  slots: { "base": "the verb", "causative": "to make it happen" }
+  entries:
+    "hiar": "to come down (causative: to let down, export)"
+    "tip": "to know (causative: to make known)"
+    "phuh": "to blossom (causative: to beautify)"
+    "iaid": "to walk (causative: to drive, put agoing)"
+    "jot": "torn (causative: to destroy)"
+    "poi": "to arrive (causative: to deliver)"
+    "iap": "to die (causative: to kill)"
