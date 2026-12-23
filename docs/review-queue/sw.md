@@ -74,3 +74,5 @@ Questions for a Swahili reviewer. See [README](README.md). Rows are removed when
 | sw-11023 | sw-culture-1 | word | the title keeps the article's place qualifier after the comma | Sonnet builder (sw culture) | 2026-12-23 |
 | sw-11024 | sw-culture-1 | word | the title keeps the article's place qualifier after the comma | Sonnet builder (sw culture) | 2026-12-23 |
 | sw-11119 | sw-culture-6 | meaning | the English sentence says she serves since 2021, which can go out of date | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11133 | sw-culture-6 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet reviewer (sw culture) | 2026-12-23 |
+| sw-11134 | sw-culture-6 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet reviewer (sw culture) | 2026-12-23 |
