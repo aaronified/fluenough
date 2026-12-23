@@ -43,3 +43,27 @@ Decisions made by the builder:
 Left for the owner: an Awadhi speaker's review of `docs/review-queue/awa.md`. Branch to delete after merge: `decks/awa-a1-wave1`.
 
 Lesson: the MediaWiki API answered 429 for the whole session; the plain category page and `index.php?action=raw` worked at 4 s gaps (about 10 minutes for 94 pages).
+
+## 4. Completion pass, 2026-12-23
+
+| PR (decks-live) | Added | Sources | State |
+|---|---|---|---|
+| [#2341](https://github.com/aaronified/fluenough/pull/2341) | 72 culture cards, 10 creators, 3 recommendations, 7 situation sheets | Awadhi and English Wikipedia dumps | Merged (by the orchestrator) |
+| [#2343](https://github.com/aaronified/fluenough/pull/2343) | 185 word cards, 5 phrases, 66 examples, 8 grammar decks | English Wiktionary dumps, English Wikipedia, Tatoeba | **Open**: CI green, review applied; not merged by this session (its merges are refused) |
+
+| B1Progress for `awa` | Before | After #2343 (computed) |
+|---|---|---|
+| Planned words written | 95 / 2550 (3.7%) | 280 / 2829 (9.9%) |
+| Grammar topics | 0 / 20 | 8 / 19 |
+| Culture | 0 / 72 | 72 / 72 |
+| Stage | alpha | alpha |
+
+The planned total rose because the first wave's lowered word counts were restored. `ergative-agreement` was dropped (no agentive postposition, English Wikipedia).
+
+Gaps:
+
+- **Words.** Wiktionary and Tatoeba are close to used up.
+- **Grammar not built** (no sourced paradigm or too few examples): sound differences, letters, conjuncts, accent marks, compound verbs, comparison, subjunctive, passive, relative clauses, conditionals, reported speech.
+- **Proverbs.** Awadhi Wikipedia's page अवधी में कहावत has Awadhi proverbs with no English meaning; none found with one.
+- **Recommendations.** Hanuman Chalisa, Vinaya Patrika, Chandayan and Madhumalati lack a year; Wikidata dumps were not searched.
+- **Branches to delete after merge:** `decks/awa-c-words`, `decks/awa-c-culture`.
