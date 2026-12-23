@@ -1,5 +1,5 @@
 # Kashmiri A1 wave 2b (unit places). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
-# Written 26 of 46 planned words. The pack has no market, hospital, bank (only riverbank), station, restaurant or street. One word per concept: house is گَرٕ (also مَکان and ہال), mountain is کۄہ (also سَنٛگُر), island is جٔزیٖرٕ (also لانٛکھ and لٲنٛکھ). Skipped: a trench, a camp, a cowshed (one sense is rude), a pit for storing vegetables, an entrance hall, and the words for a Bengali or a Punjabi person (people words). Cards for a feminine noun have no derived example: the pack gives only the masculine singular present of the verb to be.
+# Written 31 of 46 planned words. The pack has no market, hospital, bank (only riverbank), station, restaurant or street. One word per concept: house is گَرٕ (also مَکان and ہال), mountain is کۄہ (also سَنٛگُر), island is جٔزیٖرٕ (also لانٛکھ and لٲنٛکھ). Skipped: a trench, a camp, a cowshed (one sense is rude), a pit for storing vegetables, an entrance hall, and the words for a Bengali or a Punjabi person (people words). Cards for a feminine noun have no derived example: the pack gives only the masculine singular present of the verb to be.
 schema: 1
 id: "ks-places"
 part: "core"
@@ -474,4 +474,62 @@ cards:
     gender: "f"
     notes:
       - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10165"
+    target: "شَہَر"
+    target_scripts: { devanagari: "शहर" }
+    reading: "śahar"
+    ipa: "ʃahar"
+    phonetic: "[ʃɐhɐr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10166"
+    target: "قَبرِستان"
+    reading: "qabristān"
+    ipa: "qabrist̪aːn"
+    phonetic: "[qɐbrɪst̪aːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10167"
+    target: "مَرگُزار"
+    reading: "marguzār"
+    ipa: "marɡuzaːr"
+    phonetic: "[mɐrɡʊzaːr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+    bases: "self"
+  - id: "ks-10708"
+    target: "پاس"
+    reading: "pās"
+    ipa: "paːs"
+    phonetic: "[paːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10195"
+    target: "شاے"
+    reading: "śāy"
+    ipa: "ʃaːj"
+    phonetic: "[ʃaːj]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
     bases: "self"

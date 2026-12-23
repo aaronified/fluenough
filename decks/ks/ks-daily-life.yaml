@@ -1,0 +1,58 @@
+# Kashmiri B1 word unit daily-life. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 4 of 8 planned words.
+schema: 1
+id: "ks-daily-life"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "daily-life"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10205"
+    target: "خۄفتہٕ"
+    reading: "k͟họftụ"
+    ipa: "xɔft̪ɨ"
+    phonetic: "[xɔft̪ɪ̈]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10206"
+    target: "خۄفتَن"
+    reading: "k͟họftan"
+    ipa: "xɔft̪an"
+    phonetic: "[xɔft̪ɐn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10207"
+    target: "زاگُن"
+    reading: "zāgun"
+    ipa: "zaːɡun"
+    phonetic: "[zaːɡʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10209"
+    target: "طَش"
+    target_scripts: { devanagari: "तश" }
+    reading: "taś"
+    ipa: "t̪aʃ"
+    phonetic: "[t̪ɐʃ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"

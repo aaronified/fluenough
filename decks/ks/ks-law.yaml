@@ -1,0 +1,103 @@
+# Kashmiri B1 word unit law. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 8 of 41 planned words.
+schema: 1
+id: "ks-law"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "law"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10954"
+    target: "اِجازَتھ"
+    target_scripts: { devanagari: "इजाज़थ" }
+    reading: "ijāzath"
+    ipa: "id͡ʒaːzat̪ʰ"
+    phonetic: "[ɪd͡ʒaːzɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10955"
+    target: "پرٛاہ"
+    reading: "prāh"
+    ipa: "praːh"
+    phonetic: "[praːh]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10956"
+    target: "درَٛنٛگہٕ روچھ"
+    reading: "dram̐gụ rōch"
+    ipa: "d̪rãɡɨ roːt͡ʃʰ"
+    phonetic: "[d̪rɐ̃ɡɪ̈ roːt͡ʃʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "درَٛنٛگہٕ", base: "درَٛنٛگہٕ", reading: "dram̐gụ" }
+      - { word: "روچھ", base: "روچھ", reading: "rōch" }
+  - id: "ks-10957"
+    target: "رٲچھدَر"
+    reading: "rạ̄chdar"
+    ipa: "rəːt͡ʃʰd̪ar"
+    phonetic: "[rəːt͡ʃʰd̪ɐr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10958"
+    target: "سَزا"
+    target_scripts: { devanagari: "सज़ा" }
+    reading: "sazā"
+    ipa: "sazaː"
+    phonetic: "[sɐzaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10959"
+    target: "قٲضؠ"
+    reading: "qạ̄z'"
+    ipa: "qəːzʲ"
+    phonetic: "[qəːzʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10960"
+    target: "نَکھٕ والُن"
+    reading: "nakhụ vālun"
+    ipa: "nakʰɨ ʋaːlun"
+    phonetic: "[nɐkʰɪ̈ ʋaːlʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10961"
+    target: "ہانٛژھ"
+    reading: "hām̐ċh"
+    ipa: "hãːt͡sʰ"
+    phonetic: "[hãːt͡sʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

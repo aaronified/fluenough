@@ -1,0 +1,280 @@
+# Kashmiri B1 word unit journey. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 20 of 62 planned words.
+schema: 1
+id: "ks-journey"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "journey"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10496"
+    target: "اورٕ یور پَکُن"
+    reading: "ōrụ yōr pakun"
+    ipa: "oːrɨ joːr pakun"
+    phonetic: "[oːrɪ̈ joːr pɐkʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "اورٕ", base: "اورٕ", reading: "ōrụ" }
+  - id: "ks-10497"
+    target: "اَتہٕ گَتھ"
+    reading: "atụ gath"
+    ipa: "at̪ɨ ɡat̪ʰ"
+    phonetic: "[ɐt̪ɪ̈ ɡɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "اَتہٕ", base: "اَتہٕ", reading: "atụ" }
+      - { word: "گَتھ", base: "گَتھ", reading: "gath" }
+  - id: "ks-10498"
+    target: "کِلومیٖٹَر"
+    reading: "kilōmīṭar"
+    ipa: "kiloːmiːʈar"
+    phonetic: "[kɪloːmiːʈɐr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10499"
+    target: "کٔدٕل"
+    reading: "kạdụl"
+    ipa: "kəd̪ɨl"
+    phonetic: "[kəd̪ɪ̈l]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10500"
+    target: "وَتہِ پَکہٕ وُن"
+    reading: "vati pakụ vun"
+    ipa: "ʋat̪i pakɨ ʋun"
+    phonetic: "[ʋɐt̪ɪ pɐkɪ̈ ʋʊn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+      - { word: "پَکہٕ", base: "پَکہٕ", reading: "pakụ" }
+      - { word: "وُن", base: "وُن", reading: "vun" }
+  - id: "ks-10501"
+    target: "وَتہِ پَکُن"
+    reading: "vati pakun"
+    ipa: "ʋat̪i pakun"
+    phonetic: "[ʋɐt̪ɪ pɐkʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+  - id: "ks-10502"
+    target: "وَتہِ ڈۆلمُت"
+    reading: "vati ḍolmut"
+    ipa: "ʋat̪i ɖolmut̪"
+    phonetic: "[ʋɐt̪ɪ ɖolmʊt̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+      - { id: "n3", kind: "note" }
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+  - id: "ks-10503"
+    target: "وَتہِ روو"
+    reading: "vati rōv"
+    ipa: "ʋat̪i roːʋ"
+    phonetic: "[ʋɐt̪ɪ roːʋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "usage" }
+      - { id: "n4", kind: "note" }
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+      - { word: "روو", ref: "ks-2088" }
+  - id: "ks-10504"
+    target: "وَتہِ روٗد"
+    reading: "vati rūd"
+    ipa: "ʋat̪i ruːd̪"
+    phonetic: "[ʋɐt̪ɪ ruːd̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "usage" }
+      - { id: "n4", kind: "note" }
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+  - id: "ks-10505"
+    target: "وَتہِ نیرُن"
+    reading: "vati nērun"
+    ipa: "ʋat̪i neːrun"
+    phonetic: "[ʋɐt̪ɪ neːrʊn]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+  - id: "ks-10506"
+    target: "وَتہِ وول"
+    reading: "vati vōl"
+    ipa: "ʋat̪i ʋoːl"
+    phonetic: "[ʋɐt̪ɪ ʋoːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+      - { word: "وول", base: "وول", reading: "vōl" }
+  - id: "ks-10507"
+    target: "وَتہٕ پٲنٛتھُن"
+    reading: "vatụ pạ̄m̐thun"
+    ipa: "ʋat̪ɨ pə̃ːt̪ʰun"
+    phonetic: "[ʋɐt̪ɪ̈ pə̃ːt̪ʰʊn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+      - { word: "پٲنٛتھُن", base: "پٲنٛتھُن", reading: "pạ̄m̐thun" }
+  - id: "ks-10508"
+    target: "وَتہٕ خَرٕچ"
+    reading: "vatụ k͟harục"
+    ipa: "ʋat̪ɨ xarɨt͡ʃ"
+    phonetic: "[ʋɐt̪ɪ̈ xɐrɪ̈t͡ʃ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+      - { word: "خَرٕچ", base: "خَرٕچ", reading: "k͟harục" }
+  - id: "ks-10509"
+    target: "وَتہٕ روچھ"
+    reading: "vatụ rōch"
+    ipa: "ʋat̪ɨ roːt͡ʃʰ"
+    phonetic: "[ʋɐt̪ɪ̈ roːt͡ʃʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+      - { word: "روچھ", base: "روچھ", reading: "rōch" }
+  - id: "ks-10510"
+    target: "وَتہٕ کامَن"
+    reading: "vatụ kāman"
+    ipa: "ʋat̪ɨ kaːman"
+    phonetic: "[ʋɐt̪ɪ̈ kaːmɐn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+      - { word: "کامَن", base: "کامَن", reading: "kāman" }
+  - id: "ks-10511"
+    target: "وَتہٕ گام"
+    reading: "vatụ gām"
+    ipa: "ʋat̪ɨ ɡaːm"
+    phonetic: "[ʋɐt̪ɪ̈ ɡaːm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "note" }
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+  - id: "ks-10512"
+    target: "وَتہٕ گَتھ"
+    reading: "vatụ gath"
+    ipa: "ʋat̪ɨ ɡat̪ʰ"
+    phonetic: "[ʋɐt̪ɪ̈ ɡɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+      - { word: "گَتھ", base: "گَتھ", reading: "gath" }
+  - id: "ks-10513"
+    target: "جَہاز"
+    target_scripts: { devanagari: "जहाज़" }
+    reading: "jahāz"
+    ipa: "d͡ʒahaːz"
+    phonetic: "[d͡ʒɐhaːz]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10859"
+    target: "یِہ تٕہ گَژھ"
+    target_scripts: { devanagari: "यि तॖ गछ़" }
+    reading: "yih tụh gaċh"
+    ipa: "jih t̪ɨh ɡat͡sʰ"
+    phonetic: "[jɪh t̪ɪ̈h ɡɐt͡sʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "یِہ", base: "یِہ", reading: "yih" }
+      - { word: "تٕہ", base: "تٕہ", reading: "tụh" }
+      - { word: "گَژھ", base: "گَژھ", reading: "gaċh" }
+  - id: "ks-10765"
+    target: "وتہِ راوُل"
+    reading: "vati rāvul"
+    ipa: "ʋat̪i raːʋul"
+    phonetic: "[ʋɐt̪ɪ raːʋʊl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases:
+      - { word: "وتہِ", ref: "ks-3004" }
+      - { word: "راوُل", base: "راوُل", reading: "rāvul" }
