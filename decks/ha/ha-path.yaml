@@ -162,9 +162,11 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Hausa on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Hausa on the theme market" } }
-  - decks: ["ha-grammar-be-and-have"]
-    grammar: ["be-and-have"]
+  # The "not having" forms only: no source read gives "be" or an affirmative
+  # "have", so the topic below stays planned and this table counts no topic.
+  - decks: ["ha-grammar-not-having"]
     words: 0
+  - planned: { id: "ha-grammar-be-and-have", grammar: ["be-and-have"] }
     listening_passages:
       - { id: "grammar-be-and-have-heard", text: { "en": "A short spoken passage in Hausa showing be and have" } }
     reading_passages:
