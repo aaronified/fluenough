@@ -83,7 +83,8 @@ class SindhiTest(unittest.TestCase):
         # ک (U+06A9) is Sindhi khe, ڪ (U+06AA) is kāf
         self.assertEqual(sd("کَ"), ("kha", "kʰə"))
         self.assertEqual(sd("ڪَ"), ("ka", "kə"))
-        self.assertEqual(sd("کھ"), ("kh", "kʰ"))
+        self.assertEqual(sd("کھَ"), ("kha", "kʰə"))
+        self.assertEqual(sd("کّ"), ("kkh", "kːʰ"))
 
     def test_unvowelled_perso_arabic_without_a_hint_is_refused(self):
         with self.assertRaises(CannotRead):

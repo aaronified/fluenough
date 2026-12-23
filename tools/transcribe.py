@@ -9528,12 +9528,17 @@ def _sd_arab_word(w: str) -> str:
                 raise CannotRead("ھ needs a consonant before it")
             if out[-1] != "kh":          # کھ is kh, already aspirated
                 out[-1] += "h"
+            if mark:
+                out.append(mark)
+                last = "M"
             continue
         r = _SD_ARAB_C[c]
         if c in "ويیى" and (mark or m & {_SD_SUKUN, _SD_SHADDA}):
             r = {"و": "v"}.get(c, "y")
         out.append(r)
         if _SD_SHADDA in m:
+            if c == "ک":
+                out[-1] = "k"            # doubled kh is kkh
             out.append(r)
         last = "C"
         if _SD_DAGGER in m:
