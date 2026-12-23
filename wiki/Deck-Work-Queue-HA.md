@@ -40,3 +40,35 @@ The one Sonnet review found blockers (rare or specialist words, meanings already
 Left for the owner: a Hausa speaker's review of `docs/review-queue/ha.md` (especially whether the words are A1 level, the glosses, the tone-marked forms); the many A1 words the source does not hold. Branch to delete after merge: `decks/ha-a1-wave1`.
 
 Lesson: Hausa Wiktionary is only a few thousand entries, so a thin wave stops well below the plan; its head lines carry tone-marked forms, gender, plural and a possessed form for nearly every noun, and some headwords use a combining tilde (r̃) the validator should not be given.
+
+## 4. Completion pass (2026-12-23)
+
+B1Progress computed from decks-live's index:
+
+| Measure | Before | After (#2355, #2356) |
+|---|---|---|
+| Words toward B1 | 419 / 2519 (16.6%) | 1527 / 2860 (53.4%) |
+| Grammar topics | 0 / 14 | 8 / 14 |
+| Culture cards | 0 / 72 | 72 / 72 |
+| Stage | Alpha | Alpha |
+
+The plan total rose because `words` was raised on units whose decks exceed it. None was lowered.
+
+| PR | What | State (2026-12-23) |
+|---|---|---|
+| #2355 | 1,109 word cards, 8 grammar tables, 11 sentences | merged |
+| #2356 | 72 culture cards, 55 proverbs, 35 facts, 8 creators, 3 recommendations, 14 situation sheets, 5 phrasebook cards | merged |
+| #2360 | negative possessive table ("not having"); counts no grammar topic | reviewed, to be merged by the orchestrator |
+
+Gaps:
+
+| Gap | Reason |
+|---|---|
+| Words | Wiktionary (entries and translation tables) is used up apart from names, letters, forms-of, vulgar, hyphenated, definition-only glosses, multi-word headwords with an untaught part, and words the review dropped. Cinema and eating out have no cards |
+| Sentences | Very few Tatoeba sentences use only taught words |
+| Grammar: be-and-have, imperative, comparison, relative clauses, subordinate clauses, reported speech | No sourced forms in the Wikipedia article, Wikibooks Hausa, the Wiktionary function-word pages and Swadesh list, or the Wiktionary extract |
+| Situations | 14 sheets, but post, school, work, bank, traffic and shops have few or no true phrases |
+| Recommendations | Gandoki, So Aljannar Duniya and Dan Maraya's songs have no stated year in what was read; Wikidata was not queried |
+| Native check | Nothing checked by a Hausa speaker (`docs/review-queue/ha.md`); proverbs keep their books' pre-Boko spelling |
+
+Sources: the en.wikipedia and en.wiktionary APIs returned 429 once each, so Wikimedia data after that came from the dumps of 2026-12-01. Nothing from Incubator. Branches to delete: `decks/ha-c-words`, `decks/ha-c-culture`, `decks/ha-c-grammar` (after merge).
