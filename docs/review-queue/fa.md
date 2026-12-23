@@ -287,7 +287,6 @@ Facets a deck builder doubts, for a Persian reviewer. See [README](README.md). R
 | fa-9161 | fa-culture-9 | reading | Builder wrote the reading of this name in the course romanisation; no dictionary source was read | FA-400 | 2026-12-23 |
 | fa-9162 | fa-culture-9 | reading | Builder wrote the reading of this name in the course romanisation; no dictionary source was read | FA-400 | 2026-12-23 |
 | fa-9163 | fa-culture-9 | reading | Builder wrote the reading of this name in the course romanisation; no dictionary source was read | FA-400 | 2026-12-23 |
-| fa-9164 | fa-culture-9 | reading | Builder wrote the reading of this name in the course romanisation; no dictionary source was read | FA-400 | 2026-12-23 |
 | fa-9165 | fa-culture-9 | reading | Builder wrote the reading of this name in the course romanisation; no dictionary source was read | FA-400 | 2026-12-23 |
 | fa-9166 | fa-culture-9 | reading | Builder wrote the reading of this name in the course romanisation; no dictionary source was read | FA-400 | 2026-12-23 |
 | fa-9167 | fa-culture-9 | reading | Builder wrote the reading of this name in the course romanisation; no dictionary source was read | FA-400 | 2026-12-23 |
