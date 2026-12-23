@@ -19,6 +19,21 @@ unverified. A speaker should check, above all:
 - the Tatoeba sentences (authors rul and Fitiko) in the sentence tables, and
   whether each shows its topic.
 
+No source read here lists the False friends words as false friends: the
+unit's membership is judgement alone, so a speaker should confirm or replace
+each one.
+
+Also to check, outside the word decks (these are not rows below, because
+their cards arrive in another pull request, #2370, or are not cards):
+
+- isv-culture-1 to isv-culture-4: the 72 titles come from the Incubator test
+  wiki, and each meaning is the first sentence of an English Wikipedia
+  article, so a title and its meaning may not match;
+- isv-proverbs-1, card isv-9100: the proverb comes from the Incubator test
+  Wiktionary; check that Interslavic speakers use it;
+- `decks/recommendations/isv.yaml`: the Latin script of some titles and the
+  levels are inferred.
+
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
 | isv-2813 | isv-false-friends | unit | Put in False friends by judgement; check it is a trap across Slavic languages. | deck builder | 2026-12-23 |
@@ -57,3 +72,6 @@ unverified. A speaker should check, above all:
 | isv-0321 | isv-quantities | meaning | The source gives part; the like word means honour elsewhere. | deck builder | 2026-12-23 |
 | isv-0201 | isv-numbers-1-20 | meaning | The source gives half; check it belongs among the numbers. | deck builder | 2026-12-23 |
 | isv-0527 | isv-groceries | meaning | The source gives yeast; check the form against kvas. | deck builder | 2026-12-23 |
+| isv-9200 | isv-situations-phrases | word | The sentence uses a personal name (Jack); one without a name may serve a learner better. | deck reviewer | 2026-12-23 |
+| isv-2025 | isv-government | meaning | The source gives tax; the like word usually means payment in other Slavic languages. | deck reviewer | 2026-12-23 |
+| isv-2337 | isv-festivals | meaning | The source gives baptism; the like word means cross in several Slavic languages. | deck reviewer | 2026-12-23 |
