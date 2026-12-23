@@ -1,0 +1,22 @@
+# Kumaoni works the learner finds and the app asks about after the learner has marked the work as seen. Nothing of a work is quoted.
+# The briefing and questions are from the English Wikipedia article "Bedu Pako Baro Masa" (official dump of 2026-12-03,
+# read 2026-12-23, CC BY-SA 4.0); wrong options are invented distractors. No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-kfy"
+language: "kfy"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Bedu Pako Baro Masa
+  - id: "kfy-rec-bedu-pako-baro-masa"
+    medium: "song"
+    title: { text: "Bedu Pako Baro Masa" }
+    creator: ["kfy-mohan-upreti"]
+    year: 1952
+    level: "B1"
+    briefing: { en: "A Kumaoni folk song composed by Mohan Upreti and B. M. Shah, written by Brijendra Lal Shah and first sung on stage in 1952 in Nainital." }
+    questions:
+      - { id: "q1", prompt: { en: "Where was the song first sung on stage?" }, options: { en: ["Government Inter College, Nainital", "A temple in Jageshwar", "A film studio in Mumbai"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which regiment has it as its official song?" }, options: { en: ["Garhwal Rifles", "Kumaon Regiment", "Gorkha Rifles"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which fruit does the refrain say ripens all year round?" }, options: { en: ["The bayberry", "The apple", "The fig"] }, answer: 3 }
+    tags: ["unreviewed"]
