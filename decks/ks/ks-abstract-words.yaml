@@ -100,7 +100,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "اۆک", base: "اۆک", reading: "ok" }
+      - { word: "زَمٲنؠ", base: "زَمٲنؠ", reading: "zamạ̄n'" }
   - id: "ks-11020"
     target: "آدَن"
     reading: "ādan"
@@ -604,7 +606,8 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "جار", base: "جار", reading: "jār" }
   - id: "ks-11064"
     target: "گاش"
     target_scripts: { devanagari: "गाश" }
@@ -672,7 +675,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَرگہٕ", ref: "ks-11068" }
+      - { word: "بَنٛدی", base: "بَنٛدی", reading: "bam̐dī" }
   - id: "ks-11070"
     target: "ہٲل"
     reading: "hạ̄l"

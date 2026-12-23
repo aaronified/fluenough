@@ -43,7 +43,9 @@ cards:
     gender: "m"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "اِشارٕ", base: "اِشارٕ", reading: "iśārụ" }
+      - { word: "ہاوَکھ", ref: "ks-1380" }
   - id: "ks-10353"
     target: "اۆر اَچھُر"
     target_scripts: { devanagari: "ऒर अछुर" }
@@ -69,7 +71,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "برٛۆنٛہہ", base: "برٛۆنٛہہ", reading: "brom̐h" }
   - id: "ks-10355"
     target: "پرَٛزان"
     target_scripts: { devanagari: "प्रज़ान" }
@@ -145,7 +148,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "پۆت", base: "پۆت", reading: "pot" }
+      - { word: "جٲے", base: "جٲے", reading: "jạ̄y" }
   - id: "ks-10361"
     target: "پۆت لۆگ"
     target_scripts: { devanagari: "पॊत लॊग" }
@@ -158,7 +163,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "پۆت", base: "پۆت", reading: "pot" }
+      - { word: "لۆگ", base: "لۆگ", reading: "log" }
   - id: "ks-10362"
     target: "تالرَن"
     reading: "tālran"
@@ -339,7 +346,8 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ترٛاش", base: "ترٛاش", reading: "trāś" }
   - id: "ks-10378"
     target: "کرٛاوُت"
     reading: "krāvut"
@@ -400,7 +408,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "لۆگ", base: "لۆگ", reading: "log" }
   - id: "ks-10383"
     target: "لیکھُن"
     reading: "lēkhun"
@@ -458,7 +467,8 @@ cards:
     gender: "f"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَن", base: "وَن", reading: "van" }
   - id: "ks-10388"
     target: "وَنَن وول"
     reading: "vanan vōl"
@@ -469,7 +479,9 @@ cards:
     gender: "m"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَنَن", ref: "ks-10491" }
+      - { word: "وول", base: "وول", reading: "vōl" }
   - id: "ks-10389"
     target: "وُٹھؠ"
     reading: "vuṭh'"
@@ -491,7 +503,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وُٹھٕ", base: "وُٹھٕ", reading: "vuṭhụ" }
   - id: "ks-10391"
     target: "وۄشژار"
     reading: "vọśċār"
@@ -527,7 +540,9 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "usage" }
       - { id: "n3", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ہَم", base: "ہَم", reading: "ham" }
+      - { word: "اَچھِرؠ", base: "اَچھِرؠ", reading: "achir'" }
   - id: "ks-10394"
     target: "ہَم آوٲزؠ"
     reading: "ham āvạ̄z'"
@@ -539,7 +554,9 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "usage" }
       - { id: "n3", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ہَم", base: "ہَم", reading: "ham" }
+      - { word: "آوٲزؠ", base: "آوٲزؠ", reading: "āvạ̄z'" }
   - id: "ks-10395"
     target: "ہَم نٲوؠ"
     reading: "ham nạ̄v'"
@@ -551,7 +568,9 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "usage" }
       - { id: "n3", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ہَم", base: "ہَم", reading: "ham" }
+      - { word: "نٲوؠ", base: "نٲوؠ", reading: "nạ̄v'" }
   - id: "ks-10396"
     target: "ہُرکرٛاوُت"
     reading: "hurkrāvut"
@@ -596,7 +615,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "برٛۆنٛہہ", base: "برٛۆنٛہہ", reading: "brom̐h" }
+      - { word: "لۆگ", base: "لۆگ", reading: "log" }
   - id: "ks-10400"
     target: "کوشُر"
     reading: "kōśur"
@@ -628,7 +649,8 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ماجہِ", ref: "ks-0012" }
   - id: "ks-10420"
     target: "پۆرمُت"
     reading: "pormut"

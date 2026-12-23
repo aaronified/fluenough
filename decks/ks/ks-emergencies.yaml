@@ -53,7 +53,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "دَیہِ", ref: "ks-0107" }
+      - { word: "گَتھ", base: "گَتھ", reading: "gath" }
   - id: "ks-10952"
     target: "لاش"
     reading: "lāś"

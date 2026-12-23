@@ -42,7 +42,9 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "میٚہمان", base: "میٚہمان", reading: "mehmān" }
+      - { word: "نَوٲزی", base: "نَوٲزی", reading: "navạ̄zī" }
   - id: "ks-10323"
     target: "نوٗنہٕ چاے"
     reading: "nūnụ cāy"
@@ -52,7 +54,8 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "نوٗنہٕ", base: "نوٗنہٕ", reading: "nūnụ" }
   - id: "ks-10324"
     target: "واکھ"
     target_scripts: { devanagari: "वाख" }
@@ -75,4 +78,6 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "پٔژھؠ", ref: "ks-1060" }
+      - { word: "لٲز", base: "لٲز", reading: "lạ̄z" }

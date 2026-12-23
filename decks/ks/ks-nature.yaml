@@ -100,7 +100,9 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "usage" }
-    bases: "self"
+    bases:
+      - { word: "بِل", base: "بِل", reading: "bil" }
+      - { word: "بِچُر", base: "بِچُر", reading: "bicur" }
   - id: "ks-10522"
     target: "بٕہٕر"
     reading: "bụhụr"
@@ -171,7 +173,8 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "پوشہِ", ref: "ks-10526" }
   - id: "ks-10528"
     target: "پَر"
     target_scripts: { devanagari: "पर" }
@@ -208,7 +211,9 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "پَنہٕ", base: "پَنہٕ", reading: "panụ" }
+      - { word: "پونٛپُر", base: "پونٛپُر", reading: "pōm̐pur" }
   - id: "ks-10531"
     target: "پَھل"
     reading: "phal"
@@ -251,7 +256,8 @@ cards:
     gender: "m"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "پۄژھٕ", base: "پۄژھٕ", reading: "pọċhụ" }
   - id: "ks-10535"
     target: "پۆنٛز"
     target_scripts: { devanagari: "पॊंज़" }
@@ -403,7 +409,8 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "خۄڈٕ", base: "خۄڈٕ", reading: "k͟họḍụ" }
   - id: "ks-10550"
     target: "دُمتوٗلؠ"
     target_scripts: { devanagari: "दुम्तूल्य्" }
@@ -427,7 +434,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
-    bases: "self"
+    bases:
+      - { word: "رامہٕ", base: "رامہٕ", reading: "rāmụ" }
+      - { word: "ہوٗنؠ", base: "ہوٗنؠ", reading: "hūn'" }
   - id: "ks-10552"
     target: "روٗسؠ کٔٹ"
     target_scripts: { devanagari: "रूस्य कऺट" }
@@ -439,7 +448,8 @@ cards:
     gender: "f"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "روٗسؠ", base: "روٗسؠ", reading: "rūs'" }
   - id: "ks-10553"
     target: "رؠے"
     reading: "ryay"
@@ -477,7 +487,8 @@ cards:
     gender: "f"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "زوٗنہٕ", ref: "ks-10554" }
   - id: "ks-10556"
     target: "زَو"
     target_scripts: { devanagari: "ज़व" }
@@ -537,7 +548,8 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ژَرِ", ref: "ks-10562" }
   - id: "ks-10561"
     target: "ژَکَو"
     target_scripts: { devanagari: "च़कव" }
@@ -622,7 +634,9 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "usage" }
-    bases: "self"
+    bases:
+      - { word: "سَتہٕ", ref: "ks-1201" }
+      - { word: "تُت", base: "تُت", reading: "tut" }
   - id: "ks-10568"
     target: "سَریسۄرَپھ"
     reading: "sarēsọraph"
@@ -668,7 +682,9 @@ cards:
     gender: "m"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "سۆک", base: "سۆک", reading: "sok" }
+      - { word: "پٔچھَن", base: "پٔچھَن", reading: "pạchan" }
   - id: "ks-10573"
     target: "شوگہٕ"
     target_scripts: { devanagari: "शोगॖ" }
@@ -728,7 +744,9 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "usage" }
-    bases: "self"
+    bases:
+      - { word: "کرٛینٛکہٕ", base: "کرٛینٛکہٕ", reading: "krēm̐kụ" }
+      - { word: "لٔٹ", base: "لٔٹ", reading: "lạṭ" }
   - id: "ks-10579"
     target: "کیُٛس"
     reading: "kyus"
@@ -776,7 +794,8 @@ cards:
     gender: "m"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "کِسؠ", base: "کِسؠ", reading: "kis'" }
   - id: "ks-10583"
     target: "کِسؠ پوٗت"
     reading: "kis' pūt"
@@ -787,7 +806,9 @@ cards:
     gender: "m"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "کِسؠ", base: "کِسؠ", reading: "kis'" }
+      - { word: "پوٗت", base: "پوٗت", reading: "pūt" }
   - id: "ks-10584"
     target: "کٔچھوٕ"
     reading: "kạchvụ"
@@ -809,7 +830,9 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "کۄلہٕ", base: "کۄلہٕ", reading: "kọlụ" }
+      - { word: "ٹوٗنٛچ", base: "ٹوٗنٛچ", reading: "ṭūm̐c" }
   - id: "ks-10586"
     target: "کۆنٛڈ"
     reading: "kom̐ḍ"
@@ -857,7 +880,9 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "گوش", base: "گوش", reading: "gōś" }
+      - { word: "خۄر", base: "خۄر", reading: "k͟họr" }
   - id: "ks-10590"
     target: "گُل"
     target_scripts: { devanagari: "गुल" }
@@ -903,7 +928,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "لٔٹؠ", ref: "ks-3042" }
   - id: "ks-10594"
     target: "مَگَر مَژھ"
     reading: "magar maċh"
@@ -914,7 +940,8 @@ cards:
     gender: "m"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "مَگَر", base: "مَگَر", reading: "magar" }
   - id: "ks-10595"
     target: "نوٗل"
     reading: "nūl"
@@ -957,7 +984,8 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَن", base: "وَن", reading: "van" }
   - id: "ks-10599"
     target: "وۄدُر"
     reading: "vọdur"
@@ -1057,7 +1085,9 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ۂسؠ", ref: "ks-3158" }
+      - { word: "تِنؠ", base: "تِنؠ", reading: "tin'" }
   - id: "ks-10608"
     target: "ۂسؠ‌تِنؠ"
     reading: "hạs'tin'"
@@ -1078,7 +1108,8 @@ cards:
     gender: "f"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "یٔمبٕر", base: "یٔمبٕر", reading: "yạmbụr" }
   - id: "ks-10610"
     target: "آفتاب"
     reading: "āftāb"
@@ -1153,7 +1184,8 @@ cards:
     gender: "m"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "پادَر", base: "پادَر", reading: "pādar" }
   - id: "ks-10860"
     target: "شۆکُر"
     target_scripts: { devanagari: "शॊकुर" }

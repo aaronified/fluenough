@@ -30,7 +30,9 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "باجگُذار", base: "باجگُذار", reading: "bājguzār" }
+      - { word: "رِیاسَتھ", base: "رِیاسَتھ", reading: "riyāsath" }
   - id: "ks-10772"
     target: "پادشاہَتھ"
     reading: "pādśāhath"
@@ -63,7 +65,9 @@ cards:
     gender: "f"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "سَرمایہِ", base: "سَرمایہِ", reading: "sarmāyi" }
+      - { word: "دٲری", base: "دٲری", reading: "dạ̄rī" }
   - id: "ks-10775"
     target: "سِوَل"
     reading: "sival"
@@ -101,7 +105,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "شَخصی", base: "شَخصی", reading: "śak͟hsī" }
+      - { word: "حۆکوٗمَتھ", base: "حۆکوٗمَتھ", reading: "hokūmath" }
   - id: "ks-10778"
     target: "کُٹوال"
     target_scripts: { devanagari: "कुटवाल्" }
@@ -126,4 +132,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "لوٗکہٕ", ref: "ks-1057" }
+      - { word: "راج", base: "راج", reading: "rāj" }

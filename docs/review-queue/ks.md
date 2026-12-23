@@ -544,3 +544,4 @@ Questions about a whole unit or the course, and words left out (old table; never
 | unit-level | course-wide | 8 B1 word cards have no full vowel marks; their reading is Wiktionary's romanisation, so check reading and IPA | deck builder, B1 words | 2026-12-23 |
 | unit-level | course-wide | B1 word meanings are shortened dictionary glosses, some long or old-fashioned; check each is natural and current | deck builder, B1 words | 2026-12-23 |
 | unit-level | course-wide | B1 words marked (second word) or (third word) share a meaning with another card; check they are true synonyms in use | deck builder, B1 words | 2026-12-23 |
+| unit-level | course-wide | multiword B1 cards: a word no card teaches is given as its own base, with the reading taken from the card; check which are forms of another word | reviewer, B1 words | 2026-12-23 |

@@ -226,7 +226,9 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "چوب", base: "چوب", reading: "cōb" }
+      - { word: "دِنؠ", ref: "ks-10465" }
   - id: "ks-10463"
     target: "چَمکُن"
     reading: "camkun"
@@ -374,7 +376,8 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "شایع", base: "شایع", reading: "śāy" }
   - id: "ks-10478"
     target: "کھالُن"
     target_scripts: { devanagari: "खालुन" }
@@ -491,7 +494,8 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "دِنؠ", ref: "ks-10465" }
   - id: "ks-10489"
     target: "ہارُن"
     reading: "hārun"

@@ -50,7 +50,10 @@ cards:
     pos: "adj"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "اۆک", base: "اۆک", reading: "ok" }
+      - { word: "وٲرؠ", base: "وٲرؠ", reading: "vạ̄r'" }
+      - { word: "شُن", base: "شُن", reading: "śun" }
   - id: "ks-10620"
     target: "پاکھ"
     reading: "pākh"
@@ -132,7 +135,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "نےٚ", base: "نےٚ", reading: "ne" }
   - id: "ks-10629"
     target: "وٲرؠ شُن"
     reading: "vạ̄r' śun"
@@ -143,4 +147,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وٲرؠ", base: "وٲرؠ", reading: "vạ̄r'" }
+      - { word: "شُن", base: "شُن", reading: "śun" }

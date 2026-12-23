@@ -34,7 +34,9 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ژۄرٔنٛگؠ", base: "ژۄرٔنٛگؠ", reading: "ċọrạm̐g'" }
+      - { word: "پٔٹ", base: "پٔٹ", reading: "pạṭ" }
   - id: "ks-10872"
     target: "ژۄرۆنٛگ"
     target_scripts: { devanagari: "च़्वरॊंग" }
@@ -58,7 +60,9 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "فُٹ", base: "فُٹ", reading: "fuṭ" }
+      - { word: "بال", base: "بال", reading: "bāl" }
   - id: "ks-10575"
     target: "فیٖلڈِنٛگ کَرٕنؠ"
     reading: "fīlḍim̐g karụn'"
@@ -68,4 +72,6 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "فیٖلڈِنٛگ", base: "فیٖلڈِنٛگ", reading: "fīlḍim̐g" }
+      - { word: "کَرٕنؠ", ref: "ks-1351" }

@@ -44,7 +44,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
-    bases: "self"
+    bases:
+      - { word: "دۄدٕ", ref: "ks-2142" }
+      - { word: "گوٗر", base: "گوٗر", reading: "gūr" }
   - id: "ks-10634"
     target: "دۄدٕ وول"
     reading: "dọdụ vōl"
@@ -56,7 +58,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
-    bases: "self"
+    bases:
+      - { word: "دۄدٕ", ref: "ks-2142" }
+      - { word: "وول", base: "وول", reading: "vōl" }
   - id: "ks-10635"
     target: "رۄکُن"
     reading: "rọkun"
@@ -103,4 +107,5 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "جَرنَل", base: "جَرنَل", reading: "jarnal" }

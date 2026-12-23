@@ -71,7 +71,8 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "بٔرِتھ", ref: "ks-2085" }
   - id: "ks-10968"
     target: "پانہٕ ناوُن"
     reading: "pānụ nāvun"
@@ -82,7 +83,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "پانہٕ", base: "پانہٕ", reading: "pānụ" }
+      - { word: "ناوُن", base: "ناوُن", reading: "nāvun" }
   - id: "ks-10969"
     target: "پوٹھُن"
     reading: "pōṭhun"
@@ -167,7 +170,8 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "تَرجُمہٕ", base: "تَرجُمہٕ", reading: "tarjumụ" }
   - id: "ks-10977"
     target: "تھَدُن"
     target_scripts: { devanagari: "थदुन" }
@@ -208,7 +212,9 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "دونٛکھہٕ", base: "دونٛکھہٕ", reading: "dōm̐khụ" }
+      - { word: "دُیٛن", ref: "ks-10465" }
   - id: "ks-10981"
     target: "دَرُن"
     reading: "darun"
@@ -261,7 +267,9 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ژؠتَس", base: "ژؠتَس", reading: "ċyatas" }
+      - { word: "پیۆن", base: "پیۆن", reading: "pyon" }
   - id: "ks-10986"
     target: "ژَسُن"
     reading: "ċasun"
@@ -338,7 +346,9 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "کنہِ", ref: "ks-3092" }
+      - { word: "لایِنؠ", base: "لایِنؠ", reading: "lāyin'" }
   - id: "ks-10993"
     target: "لؠکھ ژارٕنؠ"
     reading: "lyakh ċārụn'"
@@ -348,7 +358,8 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ژارٕنؠ", base: "ژارٕنؠ", reading: "ċārụn'" }
   - id: "ks-10994"
     target: "لَڑٲے"
     reading: "laṛạ̄y"
@@ -369,7 +380,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "مٲنؠ", base: "مٲنؠ", reading: "mạ̄n'" }
   - id: "ks-10996"
     target: "مٔشِتھ گَژھُن"
     reading: "mạśith gaċhun"
@@ -379,7 +391,8 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "مٔشِتھ", base: "مٔشِتھ", reading: "mạśith" }
   - id: "ks-10997"
     target: "نَنُن"
     target_scripts: { devanagari: "ननुन" }
@@ -401,7 +414,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
   - id: "ks-10999"
     target: "وَتہِ آسُن"
     reading: "vati āsun"
@@ -412,7 +426,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
   - id: "ks-11000"
     target: "وَتہِ پؠٹھ بِہُن"
     reading: "vati pyaṭh bihun"
@@ -423,7 +438,10 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+      - { word: "پؠٹھ", base: "پؠٹھ", reading: "pyaṭh" }
+      - { word: "بِہُن", base: "بِہُن", reading: "bihun" }
   - id: "ks-11001"
     target: "وَتہِ پؠٹھٕ اَنُن"
     reading: "vati pyaṭhụ anun"
@@ -434,7 +452,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+      - { word: "پؠٹھٕ", base: "پؠٹھٕ", reading: "pyaṭhụ" }
   - id: "ks-11002"
     target: "وَتہِ ڈَلُن"
     reading: "vati ḍalun"
@@ -445,7 +465,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+      - { word: "ڈَلُن", base: "ڈَلُن", reading: "ḍalun" }
   - id: "ks-11003"
     target: "وَتہِ راوُن"
     reading: "vati rāvun"
@@ -456,7 +478,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
   - id: "ks-11004"
     target: "وَتہِ لاگُن"
     reading: "vati lāgun"
@@ -467,7 +490,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+      - { word: "لاگُن", base: "لاگُن", reading: "lāgun" }
   - id: "ks-11005"
     target: "وَتہِ لَگُن"
     reading: "vati lagun"
@@ -478,7 +503,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
   - id: "ks-11007"
     target: "وُہُن"
     reading: "vuhun"

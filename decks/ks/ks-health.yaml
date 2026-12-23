@@ -29,7 +29,8 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "پوچھَر", base: "پوچھَر", reading: "pōchar" }
   - id: "ks-10680"
     target: "پیٖن"
     target_scripts: { devanagari: "पीन" }
@@ -206,7 +207,9 @@ cards:
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "usage" }
       - { id: "n4", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "گاشہِ", ref: "ks-11064" }
+      - { word: "رۆس", base: "رۆس", reading: "ros" }
   - id: "ks-10695"
     target: "گَبگَب"
     target_scripts: { devanagari: "गब्गब" }
@@ -305,4 +308,6 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "یاوَن", base: "یاوَن", reading: "yāvan" }
+      - { word: "کال", base: "کال", reading: "kāl" }

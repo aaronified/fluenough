@@ -18,7 +18,8 @@ cards:
     pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "اورٕ", base: "اورٕ", reading: "ōrụ" }
   - id: "ks-10497"
     target: "اَتہٕ گَتھ"
     reading: "atụ gath"
@@ -30,7 +31,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "اَتہٕ", base: "اَتہٕ", reading: "atụ" }
+      - { word: "گَتھ", base: "گَتھ", reading: "gath" }
   - id: "ks-10498"
     target: "کِلومیٖٹَر"
     reading: "kilōmīṭar"
@@ -63,7 +66,10 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "usage" }
       - { id: "n3", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+      - { word: "پَکہٕ", base: "پَکہٕ", reading: "pakụ" }
+      - { word: "وُن", base: "وُن", reading: "vun" }
   - id: "ks-10501"
     target: "وَتہِ پَکُن"
     reading: "vati pakun"
@@ -74,7 +80,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
   - id: "ks-10502"
     target: "وَتہِ ڈۆلمُت"
     reading: "vati ḍolmut"
@@ -87,7 +94,8 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "usage" }
       - { id: "n3", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
   - id: "ks-10503"
     target: "وَتہِ روو"
     reading: "vati rvv"
@@ -101,7 +109,9 @@ cards:
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "usage" }
       - { id: "n4", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+      - { word: "روو", ref: "ks-2088" }
   - id: "ks-10504"
     target: "وَتہِ روٗد"
     reading: "vati rūd"
@@ -115,7 +125,8 @@ cards:
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "usage" }
       - { id: "n4", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
   - id: "ks-10505"
     target: "وَتہِ نیرُن"
     reading: "vati nērun"
@@ -126,7 +137,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
   - id: "ks-10506"
     target: "وَتہِ وول"
     reading: "vati vōl"
@@ -137,7 +149,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہِ", ref: "ks-3004" }
+      - { word: "وول", base: "وول", reading: "vōl" }
   - id: "ks-10507"
     target: "وَتہٕ پٲنٛتھُن"
     reading: "vatụ pạ̄m̐thun"
@@ -149,7 +163,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+      - { word: "پٲنٛتھُن", base: "پٲنٛتھُن", reading: "pạ̄m̐thun" }
   - id: "ks-10508"
     target: "وَتہٕ خَرٕچ"
     reading: "vatụ k͟harục"
@@ -161,7 +177,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+      - { word: "خَرٕچ", base: "خَرٕچ", reading: "k͟harục" }
   - id: "ks-10509"
     target: "وَتہٕ روچھ"
     reading: "vatụ rōch"
@@ -172,7 +190,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+      - { word: "روچھ", base: "روچھ", reading: "rōch" }
   - id: "ks-10510"
     target: "وَتہٕ کامَن"
     reading: "vatụ kāman"
@@ -184,7 +204,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+      - { word: "کامَن", base: "کامَن", reading: "kāman" }
   - id: "ks-10511"
     target: "وَتہٕ گام"
     reading: "vatụ gām"
@@ -197,7 +219,8 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
   - id: "ks-10512"
     target: "وَتہٕ گَتھ"
     reading: "vatụ gath"
@@ -209,7 +232,9 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وَتہٕ", ref: "ks-3004" }
+      - { word: "گَتھ", base: "گَتھ", reading: "gath" }
   - id: "ks-10513"
     target: "جَہاز"
     target_scripts: { devanagari: "जहाज़" }
@@ -235,7 +260,10 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "یِہ", base: "یِہ", reading: "yih" }
+      - { word: "تٕہ", base: "تٕہ", reading: "tụh" }
+      - { word: "گَژھ", base: "گَژھ", reading: "gaċh" }
   - id: "ks-10765"
     target: "وتہِ راوُل"
     reading: "vati rāvul"
@@ -247,4 +275,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وتہِ", ref: "ks-3004" }
+      - { word: "راوُل", base: "راوُل", reading: "rāvul" }

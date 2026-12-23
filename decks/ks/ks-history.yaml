@@ -28,7 +28,9 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "آرمی", base: "آرمی", reading: "ārmī" }
+      - { word: "وول", base: "وول", reading: "vōl" }
   - id: "ks-10833"
     target: "بَٹھ"
     reading: "baṭh"
@@ -53,7 +55,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "کَنہِ", ref: "ks-3092" }
   - id: "ks-10838"
     target: "جَد زَبان"
     reading: "jad zabān"
@@ -63,7 +66,8 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "جَد", base: "جَد", reading: "jad" }
   - id: "ks-10839"
     target: "جَرنٲل"
     reading: "jarnạ̄l"
@@ -142,7 +146,8 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "سالار", base: "سالار", reading: "sālār" }
   - id: "ks-10848"
     target: "سِپَر"
     target_scripts: { devanagari: "सिपर" }
@@ -223,7 +228,8 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "وول", base: "وول", reading: "vōl" }
   - id: "ks-10858"
     target: "یۆد"
     target_scripts: { devanagari: "यॊद" }
@@ -248,4 +254,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "بُرزٕ", base: "بُرزٕ", reading: "burzụ" }
+      - { word: "ہوم", base: "ہوم", reading: "hōm" }
