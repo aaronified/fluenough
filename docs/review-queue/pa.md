@@ -437,3 +437,7 @@ Facets a deck builder doubts, for a Punjabi reviewer. See [README](README.md). R
 | pa-23112 | pa-culture-7 | reading | ਕਾਦਰਯਾਰ read kādryār by the engine with no hint; kādaryār may be the usual saying | PA-C culture | 2026-12-23 |
 | pa-23130 | pa-culture-7 | reading | ਅਹਿਮਦ read ahimad by the engine with no hint; confirm the reading and tone | PA-C culture | 2026-12-23 |
 | pa-23012 | pa-culture-2 | word | Title is ਕਪੂਰਥਲਾ ਸ਼ਹਿਰ (with "city"); the bare name ਕਪੂਰਥਲਾ may be the better card text | PA-C culture | 2026-12-23 |
+| pa-23007 | pa-culture-2 | reading | ਬਹਾਵਲਪੁਰ read bahāvlpur by the engine; the vowels may be wrong | PA-C culture | 2026-12-23 |
+| pa-23089 | pa-culture-6 | reading | ਅਮਰਦਾਸ read amrdās by the engine; a vowel between m and r may be missing (amardās) | PA-C culture | 2026-12-23 |
+| pa-23109 | pa-culture-7 | reading | ਖ਼ਵਾਜਾ read k͟havājā by the engine; the vowel after k͟h is doubtful | PA-C culture | 2026-12-23 |
+| pa-23107 | pa-culture-7 | reading | ਲੋਕਧਾਰਾ: the engine puts a high tone before ਧ (loː˥kd̪aːɾaː); confirm the tone | PA-C culture | 2026-12-23 |
