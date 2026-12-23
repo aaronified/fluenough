@@ -67,3 +67,16 @@ Gaps:
 - Proverbs: only what Wikiquote and Wiktionary list.
 - No Yiddish speaker has reviewed any of it (`docs/review-queue/yi.md`).
 - Branches to delete: `decks/yi-c-words`, `decks/yi-c-grammar`, `decks/yi-c-genres`, if they were not removed at merge.
+
+## Culture pass (2026-12-23)
+
+PR #2385 (`decks/yi-c-culture` to `decks-live`): reviewed once, all checks green at `6f558aec`, **open, not merged** (the session's permission system denied the merge).
+
+| | decks-live today | With #2385 |
+|---|---|---|
+| Culture cards (bar 72) | 42 | 116 |
+
+- Method: Yiddish Wikipedia article titles with the first sentence of the linked English article (official dumps of 2026-12-01).
+- Creators and recommendations: none added; no new creator is cited, and recommendations need composed quiz questions.
+- Items without a sourced reading, English article or Yiddish Wikipedia link were left out.
+- A Yiddish speaker's review is still needed (`docs/review-queue/yi.md`).
