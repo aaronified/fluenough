@@ -18,7 +18,6 @@ Facets a deck builder doubts, for an Awadhi reviewer. See [README](README.md). R
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
 | awa-3002 | awa-culture-1 | meaning | Awadhi Wikipedia title matched to the English article by its language link; confirm it is the usual name. | Sonnet builder (awa-c-culture) | 2026-12-23 |
-| awa-3015 | awa-culture-1 | reading | Hindi-table reading drops a vowel in the surname; confirm how it is said. | Sonnet builder (awa-c-culture) | 2026-12-23 |
 | awa-3058 | awa-culture-4 | reading | Hindi-table reading of the vocalic r; confirm the Awadhi pronunciation. | Sonnet builder (awa-c-culture) | 2026-12-23 |
 | awa-3037 | awa-culture-3 | word | The Awadhi Wikipedia title for Holi is the name shown; confirm it is the everyday name. | Sonnet builder (awa-c-culture) | 2026-12-23 |
 | awa-3071 | awa-culture-4 | word | The article title carries an honorific before the name; confirm that is wanted. | Sonnet builder (awa-c-culture) | 2026-12-23 |
