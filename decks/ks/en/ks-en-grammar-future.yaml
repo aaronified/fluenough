@@ -1,0 +1,30 @@
+schema: 1
+id: "ks-en-grammar-future"
+kind: "layer"
+core: "ks-grammar-future"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The future"
+license: "CC-BY-SA-4.0"
+description: "The future 'I will do' for nine verbs, for each person. Taken from the dictionary pack (Wiktionary, verb paradigm tables). Not yet checked by a Kashmiri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "The future"
+  slot_name: "person"
+  slots:
+    "i": "I"
+    "you": "you (one person)"
+    "he": "he or she"
+    "we": "we"
+    "youpl": "you (more than one)"
+    "they": "they"
+  entries:
+    "karun": "to do"
+    "anun": "to bring"
+    "ranun": "to cook"
+    "havun": "to show; to explain"
+    "tulun": "to pick up"
+    "barun": "to fill; to insert"
+    "ravun": "to disappear, be lost"
+    "kadun": "to take out, bring out"
+    "zalun": "to burn, kindle"
+  notes: "The future is one word: an ending on the verb's stem. کَرٕ (karụ) 'I will do', کَرَکھ (karakh) 'you will do', کَرِ (kari) 'he or she will do', کَرَو (karav) 'we will do', کَرَن (karan) 'they will do'. Men and women use the same forms. Some verbs change their vowel in 'you (more than one) will do'."
