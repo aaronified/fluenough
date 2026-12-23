@@ -7,6 +7,7 @@ import '../../app/profile.dart';
 import '../../app/routes.dart';
 import '../../app/shell_tab.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/app_language_picker.dart';
 import '../../ui/widgets/incoming.dart';
@@ -18,10 +19,10 @@ import 'pin_page.dart';
 /// they learn, and an optional PIN. Reached from Add profile, so behind
 /// `Feature.profiles`.
 ///
-/// Design screen `new-profile`. "I speak" is the interface-language picker,
-/// disabled until #46 (`Feature.uiLanguage`); the PIN switch is behind
-/// `Feature.pinLock`. Create profile adds the profile to `AppState`, in memory
-/// until #3, makes it current and goes to Today.
+/// Design screen `new-profile`. "I speak" is the interface-language picker
+/// (#46, `Feature.uiLanguage`); the PIN switch is behind `Feature.pinLock`.
+/// Create profile adds the profile to `AppState`, in memory until #3, makes
+/// it current and goes to Today.
 class NewProfilePage extends StatefulWidget {
   const NewProfilePage({super.key, this.initialName = ''});
 
@@ -178,7 +179,9 @@ class _NewProfilePageState extends State<NewProfilePage> {
                     children: <Widget>[
                       for (final language in languages)
                         FilterChip(
-                          label: Text(language.name),
+                          label: Text(
+                            l10n.languageNameOf(language.code, language.name),
+                          ),
                           selected: learning.contains(language.code),
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(AppRadii.chip),

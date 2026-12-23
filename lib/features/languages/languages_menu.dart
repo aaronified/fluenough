@@ -137,7 +137,7 @@ class LanguagesMenu extends StatelessWidget {
                 ? null
                 : (_) => state.toggleFactLanguage(code),
             child: _Label(
-              title: factLanguageName(state, spokenList, code),
+              title: factLanguageName(l10n, state, spokenList, code),
               line: checked.length == 1 && checked.contains(code)
                   ? l10n.factLanguagesLast
                   : null,

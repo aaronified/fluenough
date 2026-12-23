@@ -7,6 +7,7 @@ import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../core/models/drill_mode.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/card_picture.dart';
@@ -170,7 +171,7 @@ class _TypedDrillState extends State<TypedDrill> {
     final answered = _session.answer != null;
     return <Widget>[
       Text(
-        l10n.drillAskIn(language.name),
+        l10n.drillAskIn(l10n.languageNameOf(language.code, language.name)),
         textAlign: TextAlign.center,
         style: theme.textTheme.labelLarge!.copyWith(
           color: scheme.onSurfaceVariant,
@@ -288,9 +289,9 @@ class _TypedDrillState extends State<TypedDrill> {
     if (translit) return l10n.drillTypeLatin(_exampleReading());
     return language.needsReading
         ? l10n.drillTypeInScript(
-            l10n.scriptNameOr(language.script, language.name),
+            l10n.scriptNameOr(language.script, l10n.languageNameOf(language.code, language.name)),
           )
-        : l10n.drillTypeIn(language.name);
+        : l10n.drillTypeIn(l10n.languageNameOf(language.code, language.name));
   }
 
   /// A reading from another card in the deck, as it is typed, to show what

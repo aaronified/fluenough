@@ -526,6 +526,73 @@ void main() {
   });
 
   group('Appearance', () {
+    testWidgets('the app language picked here is stored and used, and can '
+        'follow the phone again (#46)', (tester) async {
+      usePhone(tester);
+      final state = await pumpApp(
+        tester,
+        state: AppState.test(
+          settings: SettingsNotifier(
+            spokenLanguages: const <String>['en'],
+            learningChosen: true,
+          ),
+        ),
+      );
+      final l10n = l10nOf(tester);
+      Future<void> tapText(String text) async {
+        await tester.ensureVisible(find.text(text));
+        await tester.pumpAndSettle();
+        await tester.tap(find.text(text));
+        await tester.pumpAndSettle();
+      }
+
+      await tapText(l10n.navSettings);
+      await tapText(l10n.settingsRowLook);
+      final picker = find.byType(DropdownButton<Locale?>);
+      await tester.scrollUntilVisible(
+        picker,
+        200,
+        scrollable: find
+            .descendant(
+              of: find.byType(AppearancePage),
+              matching: find.byType(Scrollable),
+            )
+            .first,
+      );
+      Future<void> choose(String label) async {
+        await clearSnackBars(tester);
+        await tester.ensureVisible(picker);
+        await tester.pumpAndSettle();
+        await tester.tap(picker);
+        await tester.pumpAndSettle();
+        // The menu's entry, over the button's own.
+        await tester.tap(find.text(label).last);
+        await tester.pumpAndSettle();
+      }
+
+      Locale? used() =>
+          tester.widget<MaterialApp>(find.byType(MaterialApp)).locale;
+
+      expect(state.settings.appLocale, isNull);
+      expect(find.text(l10n.appLanguageSystem), findsOneWidget);
+
+      await choose(l10n.settingsAppLanguageOption('English', 'eng'));
+      expect(state.settings.appLocale, const Locale('en'));
+      expect(used(), const Locale('en'));
+      expect(
+        find.text(l10n.settingsAppLanguageChanged('English')),
+        findsOneWidget,
+      );
+
+      await choose(l10n.appLanguageSystem);
+      expect(state.settings.appLocale, isNull);
+      expect(used(), isNull);
+      expect(
+        find.text(l10n.settingsAppLanguageChanged(l10n.appLanguageSystem)),
+        findsOneWidget,
+      );
+    });
+
     testWidgets('a colour and high contrast picked here theme the whole app', (
       tester,
     ) async {

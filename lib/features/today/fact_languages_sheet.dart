@@ -4,6 +4,7 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/hint.dart';
 import '../../app/language_directory_loader.dart';
@@ -52,20 +53,26 @@ class FactLanguagesButton extends StatelessWidget {
   }
 }
 
-/// The name of the language [code]: from [all] (the languages of
-/// `assets/languages.yaml`), else from the courses, else the code itself.
+/// The name of the language [code] in the interface language: from [all]
+/// (the languages of `assets/languages.yaml`), else from the courses, else
+/// the code itself.
 String factLanguageName(
+  AppLocalizations l10n,
   AppState state,
   List<SpokenLanguage>? all,
   String code,
 ) {
   for (final language in all ?? const <SpokenLanguage>[]) {
-    if (language.code == code) return language.name;
+    if (language.code == code) {
+      return l10n.languageNameOf(code, language.name);
+    }
   }
   for (final language in state.languages) {
-    if (language.code == code) return language.name;
+    if (language.code == code) {
+      return l10n.languageNameOf(code, language.name);
+    }
   }
-  return code;
+  return l10n.languageNameOf(code, code);
 }
 
 /// The line under Fact languages in the Languages menu: the names of the
@@ -85,7 +92,7 @@ String factLanguagesLine(
   String? names;
   for (final code in known) {
     if (!checked.contains(code)) continue;
-    final name = factLanguageName(state, all, code);
+    final name = factLanguageName(l10n, state, all, code);
     names = names == null ? name : l10n.settingsFactLanguagesJoin(names, name);
   }
   return names ?? l10n.settingsFactLanguagesAll;
@@ -138,8 +145,8 @@ class _FactLanguagesSheetState extends State<FactLanguagesSheet> {
     }, onError: (Object _) {});
   }
 
-  String _name(AppState state, String code) =>
-      factLanguageName(state, _all, code);
+  String _name(AppLocalizations l10n, AppState state, String code) =>
+      factLanguageName(l10n, state, _all, code);
 
   @override
   Widget build(BuildContext context) {
@@ -172,7 +179,7 @@ class _FactLanguagesSheetState extends State<FactLanguagesSheet> {
                   CheckboxListTile(
                     key: ValueKey<String>('fact-language-$code'),
                     value: checked.contains(code),
-                    title: Text(_name(state, code)),
+                    title: Text(_name(l10n, state, code)),
                     subtitle: checked.length == 1 && checked.contains(code)
                         ? Text(l10n.factLanguagesLast)
                         : null,

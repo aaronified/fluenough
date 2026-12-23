@@ -8,6 +8,7 @@ import '../../app/skill.dart';
 import '../../core/models/deck.dart';
 import '../../app/browser_words.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/skill_visuals.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
@@ -192,7 +193,8 @@ class ActivitiesPage extends StatelessWidget {
     ];
     String names(bool Function(LanguageInfo) lacks) => <String>[
       for (final language in learned)
-        if (lacks(language)) language.name,
+        if (lacks(language))
+          l10n.languageNameOf(language.code, language.name),
     ].join(l10n.commonListSeparator);
     if (skill.needsVoice) {
       final missing = names((l) => state.voiceStatus(l) == VoiceStatus.missing);
@@ -218,7 +220,8 @@ class ActivitiesPage extends StatelessWidget {
   String _offForLine(AppLocalizations l10n, AppState state, Skill skill) {
     final off = <String>[
       for (final language in state.languages)
-        if (state.settings.isOffFor(skill, language.code)) language.name,
+        if (state.settings.isOffFor(skill, language.code))
+          l10n.languageNameOf(language.code, language.name),
     ];
     return off.isEmpty
         ? l10n.settingsSkillOnForAll
@@ -251,9 +254,13 @@ class ActivitiesPage extends StatelessWidget {
               children: <Widget>[
                 for (final language in languages)
                   GroupedTile.toggle(
-                    title: language.name,
-                    subtitleOn: l10n.settingsSkillAskedIn(language.name),
-                    subtitleOff: l10n.settingsSkillNotAskedIn(language.name),
+                    title: l10n.languageNameOf(language.code, language.name),
+                    subtitleOn: l10n.settingsSkillAskedIn(
+                      l10n.languageNameOf(language.code, language.name),
+                    ),
+                    subtitleOff: l10n.settingsSkillNotAskedIn(
+                      l10n.languageNameOf(language.code, language.name),
+                    ),
                     padding: _dialogRow,
                     value: !settings.isOffFor(skill, language.code),
                     onChanged: (on) =>

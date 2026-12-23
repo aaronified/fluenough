@@ -250,6 +250,7 @@ void changeAll(SettingsNotifier s) {
     ..countSpeakerTap()
     ..speechRate = 0.8
     ..themeMode = ThemeMode.dark
+    ..appLocale = const Locale('en')
     ..seed = ThemeSeed.clay
     ..dynamicColour = true
     ..highContrast = true

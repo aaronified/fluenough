@@ -276,7 +276,9 @@ class AppState extends ChangeNotifier {
       gateway: homeWidgetGateway,
       available: () => features.isAvailable(Feature.homeWidget),
       summary: homeWidgetSummary,
-      texts: () => homeWidgetTextsFor(PlatformDispatcher.instance.locale),
+      texts: () => homeWidgetTextsFor(
+        this.settings.appLocale ?? PlatformDispatcher.instance.locale,
+      ),
       clock: now,
       // The medium widget's Start button opens Today, as a reminder does.
       onStart: () => unawaited(reminderOpened()),
@@ -318,7 +320,9 @@ class AppState extends ChangeNotifier {
       settings: this.settings,
       available: () => features.isAvailable(Feature.reminder),
       forecast: dueForecast,
-      words: () => reminderWordsFor(PlatformDispatcher.instance.locale),
+      words: () => reminderWordsFor(
+        this.settings.appLocale ?? PlatformDispatcher.instance.locale,
+      ),
       clock: now,
       // A tap on a reminder opens Today.
       onOpened: () => unawaited(reminderOpened()),
@@ -347,6 +351,7 @@ class AppState extends ChangeNotifier {
     ];
     return HomeWidgetSummary(
       language: name.isEmpty ? '' : name.first,
+      languageCode: code,
       day: DateTime(at.year, at.month, at.day),
       dueToday: due[0],
       dueNext: due[1],
@@ -378,6 +383,7 @@ class AppState extends ChangeNotifier {
       if (due[1] <= 0) continue;
       result.add(
         HomeWidgetLanguageDue(
+          code: language.code,
           name: language.name,
           dueToday: due[0],
           dueNext: due[1],

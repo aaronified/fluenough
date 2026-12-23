@@ -8,6 +8,7 @@ import '../../core/data/sections.dart' show DeckSections, nameIn;
 import '../../core/search/fuzzy.dart';
 import '../../core/search/search_items.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import 'broken_deck_tile.dart';
@@ -622,7 +623,10 @@ class _NoResults extends StatelessWidget {
           const SizedBox(height: 8),
           Text(
             l10n.searchNothingTypedBody(
-              state.languageByCode(language)?.name ?? language,
+              l10n.languageNameOf(
+                language,
+                state.languageByCode(language)?.name ?? language,
+              ),
             ),
             textAlign: TextAlign.center,
             style: theme.textTheme.bodyLarge!.copyWith(

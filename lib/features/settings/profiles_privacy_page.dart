@@ -4,6 +4,7 @@ import '../../app/app_scope.dart';
 import '../../app/features.dart';
 import '../../app/routes.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/theme.dart';
 import 'settings_controls.dart';
@@ -26,7 +27,8 @@ class ProfilesPrivacyPage extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     final learning = <String>[
       for (final language in state.languages)
-        if (state.currentProfile.learns(language.code)) language.name,
+        if (state.currentProfile.learns(language.code))
+          l10n.languageNameOf(language.code, language.name),
     ].join(l10n.commonListSeparator);
     final pinOn = state.features.isAvailable(Feature.pinLock);
     return SettingsSectionPage(

@@ -11,6 +11,7 @@ import '../../app/app_state.dart';
 import '../../app/language_work.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../language_name.dart';
 import '../theme.dart';
 import 'language_glyph.dart';
 import '../card_text_scale.dart';
@@ -223,6 +224,22 @@ class _LanguageBarState extends State<LanguageBar>
     super.dispose();
   }
 
+  /// The interface language the grown pill was measured in.
+  Locale? _locale;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final locale = Localizations.localeOf(context);
+    if (_locale != null && _locale != locale) {
+      // The name is another word now: measure the grown pill again.
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) _regrow(animate: false);
+      });
+    }
+    _locale = locale;
+  }
+
   bool get _onProgress => widget.screen == LanguageBarScreen.progress;
   bool get _rtl => Directionality.of(context) == TextDirection.rtl;
 
@@ -246,7 +263,9 @@ class _LanguageBarState extends State<LanguageBar>
     final l10n = AppLocalizations.of(context)!;
     SemanticsService.sendAnnouncement(
       View.of(context),
-      l10n.languageMenuLabel(language.name),
+      l10n.languageMenuLabel(
+        l10n.languageNameOf(language.code, language.name),
+      ),
       Directionality.of(context),
     );
   }
@@ -348,6 +367,7 @@ class _LanguageBarState extends State<LanguageBar>
     final direction = Directionality.of(context);
     final language = choices[i];
     final glyph = languageGlyph(language, AppScope.read(context));
+    final l10n = AppLocalizations.of(context)!;
     double width(String text, TextStyle style) => (TextPainter(
       text: TextSpan(text: text, style: style),
       textDirection: direction,
@@ -369,7 +389,7 @@ class _LanguageBarState extends State<LanguageBar>
           ),
         ) +
         10 +
-        width(language.name, label) +
+        width(l10n.languageNameOf(language.code, language.name), label) +
         16;
     // The wheel has the bar's whole width, less its own padding.
     final room = (context.size?.width ?? 390) - 8;
@@ -641,6 +661,7 @@ class _LanguageBarState extends State<LanguageBar>
     bool hasWork,
   ) {
     final scheme = theme.colorScheme;
+    final l10n = AppLocalizations.of(context)!;
     final scale = phoneTextScaleOf(context);
     final grow = _growAmount;
     final width =
@@ -691,7 +712,7 @@ class _LanguageBarState extends State<LanguageBar>
                           const SizedBox(width: 10),
                           Flexible(
                             child: Text(
-                              language.name,
+                              l10n.languageNameOf(language.code, language.name),
                               maxLines: 1,
                               softWrap: false,
                               overflow: TextOverflow.ellipsis,
@@ -818,7 +839,11 @@ class _LanguageBarState extends State<LanguageBar>
           button: true,
           label: _withWork(
             l10n,
-            l10n.languageBarLabel(choices[at].name, at + 1, choices.length),
+            l10n.languageBarLabel(
+              l10n.languageNameOf(choices[at].code, choices[at].name),
+              at + 1,
+              choices.length,
+            ),
             state.languageHasWork(choices[at].code),
           ),
           onTap: _toggleMenu,
@@ -826,12 +851,16 @@ class _LanguageBarState extends State<LanguageBar>
           customSemanticsActions: <CustomSemanticsAction, VoidCallback>{
             if (next != null)
               CustomSemanticsAction(
-                label: l10n.languageBarNext(next.name),
+                label: l10n.languageBarNext(
+                  l10n.languageNameOf(next.code, next.name),
+                ),
               ): () =>
                   _choose(state, next),
             if (previous != null)
               CustomSemanticsAction(
-                label: l10n.languageBarPrevious(previous.name),
+                label: l10n.languageBarPrevious(
+                  l10n.languageNameOf(previous.code, previous.name),
+                ),
               ): () =>
                   _choose(state, previous),
           },
@@ -906,6 +935,7 @@ class _LanguageBarState extends State<LanguageBar>
       return const SizedBox.shrink();
     }
     final language = choices[_mod(_pos!.round())];
+    final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     return Align(
@@ -939,7 +969,7 @@ class _LanguageBarState extends State<LanguageBar>
                       ),
                       const SizedBox(width: 8),
                       Text(
-                        language.name,
+                        l10n.languageNameOf(language.code, language.name),
                         style: theme.textTheme.labelLarge!.copyWith(
                           color: scheme.onInverseSurface,
                         ),
@@ -985,6 +1015,8 @@ class LanguageBarChip extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final scale = phoneTextScaleOf(context);
+    final l10n = AppLocalizations.of(context)!;
+    final name = l10n.languageNameOf(language.code, language.name);
     final foreground = selected
         ? scheme.onSecondaryContainer
         : scheme.onSurfaceVariant;
@@ -1016,7 +1048,7 @@ class LanguageBarChip extends StatelessWidget {
           ),
           const SizedBox(width: 6),
           Text(
-            language.name,
+            name,
             maxLines: 1,
             softWrap: false,
             style: theme.textTheme.labelLarge!.copyWith(color: foreground),
@@ -1026,8 +1058,7 @@ class LanguageBarChip extends StatelessWidget {
     );
     return hasWork
         ? Semantics(
-            label: AppLocalizations.of(context)!
-                .languageHasCardsToDo(language.name),
+            label: l10n.languageHasCardsToDo(name),
             excludeSemantics: true,
             child: chip,
           )

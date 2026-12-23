@@ -10,6 +10,7 @@ import '../../app/shell_tab.dart';
 import '../../app/unlocks.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/skill_visuals.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/expressive_shape.dart';
@@ -91,7 +92,12 @@ class SummaryPage extends StatelessWidget {
                       child: Text(
                         finished == null
                             ? l10n.summaryTitle
-                            : l10n.summaryLanguageDone(finished.name),
+                            : l10n.summaryLanguageDone(
+                                l10n.languageNameOf(
+                                  finished.code,
+                                  finished.name,
+                                ),
+                              ),
                         textAlign: TextAlign.center,
                         style: theme.textTheme.headlineLarge!.copyWith(
                           fontWeight: FontWeight.w700,
@@ -173,7 +179,10 @@ class SummaryPage extends StatelessWidget {
                             },
                             child: Text(
                               l10n.summaryStartLanguage(
-                                language.name,
+                                l10n.languageNameOf(
+                                  language.code,
+                                  language.name,
+                                ),
                                 state
                                     .buildSession(
                                       DrillRequest.today(

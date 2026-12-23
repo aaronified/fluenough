@@ -15,6 +15,7 @@ import '../../core/tts/tts_engine.dart';
 import '../../core/tts/voice_apps.dart';
 import '../../app/browser_words.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
@@ -649,6 +650,7 @@ class LanguageVoiceCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final available = voiceStatus == VoiceStatus.available;
@@ -683,7 +685,7 @@ class LanguageVoiceCard extends StatelessWidget {
               TextSpan(
                 children: <InlineSpan>[
                   TextSpan(
-                    text: language.name,
+                    text: l10n.languageNameOf(language.code, language.name),
                     style: theme.textTheme.titleMedium,
                   ),
                   const WidgetSpan(child: SizedBox(width: 6)),
@@ -850,7 +852,7 @@ class LanguageVoiceCard extends StatelessWidget {
             else if (say != null)
               Semantics(
                 button: true,
-                label: l10n.voicesPlayLabel(language.name),
+                label: l10n.voicesPlayLabel(l10n.languageNameOf(language.code, language.name)),
                 excludeSemantics: true,
                 onTap: () => onPlay(say),
                 child: FilledButton.tonalIcon(
@@ -922,7 +924,7 @@ class LanguageVoiceCard extends StatelessWidget {
             else
               Semantics(
                 button: true,
-                label: l10n.voicesSayLabel(language.name),
+                label: l10n.voicesSayLabel(l10n.languageNameOf(language.code, language.name)),
                 excludeSemantics: true,
                 onTap: onSay,
                 child: FilledButton.tonalIcon(
@@ -983,7 +985,9 @@ class _AiListenerRow extends StatelessWidget {
         _ => l10n.voicesAiFailedOther,
       },
     };
-    final installLabel = l10n.voicesAiInstallLabel(language.name);
+    final installLabel = l10n.voicesAiInstallLabel(
+      l10n.languageNameOf(language.code, language.name),
+    );
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
@@ -997,7 +1001,10 @@ class _AiListenerRow extends StatelessWidget {
         if (downloading) ...<Widget>[
           const SizedBox(height: 8),
           Semantics(
-            label: l10n.voicesAiProgressLabel(language.name, state.percent),
+            label: l10n.voicesAiProgressLabel(
+              l10n.languageNameOf(language.code, language.name),
+              state.percent,
+            ),
             child: ExcludeSemantics(
               child: LinearProgressIndicator(
                 value: state.totalBytes > 0
@@ -1012,7 +1019,7 @@ class _AiListenerRow extends StatelessWidget {
             switch (state.phase) {
               AsrInstallPhase.downloading => Semantics(
                 button: true,
-                label: l10n.voicesAiCancelLabel(language.name),
+                label: l10n.voicesAiCancelLabel(l10n.languageNameOf(language.code, language.name)),
                 excludeSemantics: true,
                 onTap: onCancel,
                 child: OutlinedButton(
@@ -1023,7 +1030,7 @@ class _AiListenerRow extends StatelessWidget {
               ),
               AsrInstallPhase.installed => Semantics(
                 button: true,
-                label: l10n.voicesAiRemoveLabel(language.name),
+                label: l10n.voicesAiRemoveLabel(l10n.languageNameOf(language.code, language.name)),
                 excludeSemantics: true,
                 onTap: onRemove,
                 child: OutlinedButton(

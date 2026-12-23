@@ -4,6 +4,7 @@ import '../../app/app_scope.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/decks/script_fonts.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/report_button.dart';
@@ -183,13 +184,14 @@ class _KnownLanguageSheetState extends State<KnownLanguageSheet> {
     final current = widget.current;
     final several = language.hasSeveralScripts;
     final own = !several && language.asksInOwnScript;
-    String name(String? script) => l10n.scriptNameOr(script, language.name);
+    final languageName = l10n.languageNameOf(language.code, language.name);
+    String name(String? script) => l10n.scriptNameOr(script, languageName);
     final ownScripts = several && language.asksScriptsInOwnScript;
     // English is kept below an own-script text, so a learner who only
     // speaks the language still understands it. English itself has none.
     final below = language.code != 'en';
     final englishQuestion = several
-        ? l10n.knownReadsWhichScripts(language.name)
+        ? l10n.knownReadsWhichScripts(languageName)
         : l10n.knownReadsScript(name(language.script));
     final ownQuestion = several
         ? (ownScripts ? language.scriptsQuestion : null)
@@ -239,8 +241,8 @@ class _KnownLanguageSheetState extends State<KnownLanguageSheet> {
                         4,
                       ),
                       child: Text.rich(
-                        language.ownName == language.name
-                            ? TextSpan(text: language.name)
+                        language.ownName == languageName
+                            ? TextSpan(text: languageName)
                             : _ownNameMarked(l10n, language),
                         style: theme.textTheme.bodyMedium!.copyWith(
                           color: theme.colorScheme.onSurfaceVariant,
@@ -335,7 +337,7 @@ class _KnownLanguageSheetState extends State<KnownLanguageSheet> {
               option(
                 key: const ValueKey<String>('know-speak'),
                 text: Text(
-                  l10n.knownSpeakOnly(language.name),
+                  l10n.knownSpeakOnly(languageName),
                   style: theme.textTheme.bodyLarge,
                 ),
                 icon: Icons.record_voice_over_outlined,
@@ -353,7 +355,7 @@ class _KnownLanguageSheetState extends State<KnownLanguageSheet> {
                             ? TextButton(
                                 key: const ValueKey<String>('know-remove'),
                                 onPressed: () => pop(const KnownReply.remove()),
-                                child: Text(l10n.knownRemove(language.name)),
+                                child: Text(l10n.knownRemove(languageName)),
                               )
                             : null,
                       ),
@@ -470,7 +472,10 @@ class _OwnAndEnglish extends StatelessWidget {
 /// "Bengali · বাংলা" with বাংলা marked as Bengali, so a screen reader reads
 /// it in a Bengali voice. The token still sets the order.
 TextSpan _ownNameMarked(AppLocalizations l10n, SpokenLanguage language) {
-  final text = l10n.spokenOption(language.name, language.ownName);
+  final text = l10n.spokenOption(
+    l10n.languageNameOf(language.code, language.name),
+    language.ownName,
+  );
   final at = text.lastIndexOf(language.ownName);
   if (at < 0) return TextSpan(text: text);
   return TextSpan(

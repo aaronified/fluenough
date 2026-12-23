@@ -3,6 +3,7 @@ import 'package:flutter/material.dart' hide Card;
 import '../../app/app_scope.dart';
 import '../../core/review/sent_state.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
@@ -97,8 +98,12 @@ class ReviewedSentPage extends StatelessWidget {
                   padding: const EdgeInsets.only(bottom: 8),
                   child: GroupedList.settings(
                     header: l10n.reviewDeckHeader(
-                      group.first.deck?.language.name ??
-                          group.first.review.language,
+                      l10n.languageNameOf(
+                        group.first.deck?.language.code ??
+                            group.first.review.language,
+                        group.first.deck?.language.name ??
+                            group.first.review.language,
+                      ),
                       group.first.deck?.deck.name ?? group.first.review.deckId,
                     ),
                     children: <Widget>[

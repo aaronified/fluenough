@@ -5,6 +5,7 @@ import '../../app/app_state.dart';
 import '../../core/models/deck.dart';
 import '../../core/scheduling/study_hours.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/language_glyph.dart';
 import '../decks/course_hours.dart';
@@ -245,7 +246,14 @@ class _HoursPopup extends StatelessWidget {
                         foreground: scheme.onSecondaryContainer,
                       ),
                       const SizedBox(width: 8),
-                      Expanded(child: Text(entry.language.name)),
+                      Expanded(
+                        child: Text(
+                          l10n.languageNameOf(
+                            entry.language.code,
+                            entry.language.name,
+                          ),
+                        ),
+                      ),
                     ],
                   ),
                   entry.spent,

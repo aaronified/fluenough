@@ -5,6 +5,7 @@ import '../../app/app_scope.dart';
 import '../../app/backups.dart';
 import '../../core/updates/release_check.dart' show isNewerVersion;
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 
 /// The names of [codes], as a list a sentence can hold: "Bengali and Hindi",
@@ -19,7 +20,9 @@ String languageNames(
     for (final language in AppScope.read(context).languages)
       language.code: language.name,
   };
-  final names = <String>[for (final code in codes) known[code] ?? code];
+  final names = <String>[
+    for (final code in codes) l10n.languageNameOf(code, known[code] ?? code),
+  ];
   return names.length == 2
       ? l10n.setListPair(names.first, names.last)
       : names.join(l10n.commonListSeparator);

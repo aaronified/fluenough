@@ -11,6 +11,7 @@ import '../../core/placement/item_registry.dart'
 import '../../core/placement/v3_session.dart';
 import '../../core/speech/speech_engine.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/target_text.dart';
 import '../drill/choice_tile.dart';
@@ -129,7 +130,10 @@ class _V3QuestionViewState extends State<V3QuestionView> {
   };
 
   String _title(AppLocalizations l10n) {
-    final name = widget.language.name;
+    final name = l10n.languageNameOf(
+      widget.language.code,
+      widget.language.name,
+    );
     if (_q.script) {
       return _q.isHeard
           ? l10n.findLevelScriptWhichLetter

@@ -142,6 +142,7 @@ enum Feature {
     Feature.deckUpdates,
     Feature.reminder,
     Feature.homeWidget,
+    Feature.uiLanguage,
   };
 }
 

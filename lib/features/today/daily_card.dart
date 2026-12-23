@@ -9,6 +9,7 @@ import '../../app/routes.dart';
 import '../../app/session.dart';
 import '../../core/scheduling/daily_budget.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 
 /// The size of the ring and of the button inside it.
@@ -89,7 +90,7 @@ class _Daily extends StatelessWidget {
             child: Semantics(
               header: true,
               child: Text(
-                plan.language.name,
+                l10n.languageNameOf(plan.language.code, plan.language.name),
                 textAlign: TextAlign.center,
                 style: theme.textTheme.sectionTitle,
               ),

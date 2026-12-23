@@ -81,7 +81,8 @@ class LanguageDownloadActions extends StatelessWidget {
 
   final String code;
 
-  /// Its English name, for the remove dialog and the bar's label.
+  /// Its name in the interface language, for the remove dialog and the
+  /// bar's label.
   final String name;
 
   /// Called once it is removed, which also stops it being learned.
@@ -216,7 +217,8 @@ class LanguageRowActions extends StatelessWidget {
 
   final String code;
 
-  /// Its English name, for the remove dialog and the cross's label.
+  /// Its name in the interface language, for the remove dialog and the
+  /// cross's label.
   final String name;
 
   /// Called once it is removed, which also stops it being learned.

@@ -4,6 +4,7 @@ import '../../core/achievements/achievement.dart';
 import '../../core/languages/language_skills.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../languages/skill_widgets.dart';
@@ -117,7 +118,10 @@ class _AchievementsViewState extends State<AchievementsView> {
     final scripts = <String>{
       for (final key in keys)
         if (key.script != null)
-          l10n.scriptNameOr(key.script, widget.language.name),
+          l10n.scriptNameOr(
+            key.script,
+            l10n.languageNameOf(widget.language.code, widget.language.name),
+          ),
     };
     final scriptText = scripts.join(', ');
     return <Widget>[
@@ -334,7 +338,10 @@ class _SkillHeading extends StatelessWidget {
                     ? label
                     : l10n.achvSkillHeading(
                         label,
-                        l10n.scriptNameOr(script, language.name),
+                        l10n.scriptNameOr(
+                          script,
+                          l10n.languageNameOf(language.code, language.name),
+                        ),
                       ),
                 style: theme.textTheme.labelLarge!.copyWith(
                   fontWeight: FontWeight.w600,

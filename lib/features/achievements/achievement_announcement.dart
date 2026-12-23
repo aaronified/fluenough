@@ -5,6 +5,7 @@ import '../../app/routes.dart';
 import '../../core/achievements/achievement.dart';
 import '../../core/achievements/achievement_news.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/indic_script.dart';
 import '../../ui/theme.dart';
 import 'achievement_texts.dart';
 import 'badge_glyph.dart';
@@ -149,10 +150,10 @@ class _NewBadgeCard extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[
                   Text(
-                    l10n.achvNewBadge.toUpperCase(),
+                    capitalsFor(l10n.achvNewBadge),
                     style: theme.textTheme.labelSmall!.copyWith(
                       fontWeight: FontWeight.w700,
-                      letterSpacing: 0.4,
+                      letterSpacing: letterSpacingFor(l10n.achvNewBadge, 0.4),
                       color: scheme.onSecondaryContainer,
                     ),
                   ),

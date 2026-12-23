@@ -16,6 +16,7 @@ import '../../core/feedback/content_report.dart';
 import '../../core/models/card.dart';
 import '../../core/progress/recent_answers.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../review/review_sheets.dart' show CardFace;
 import '../../ui/theme.dart';
 import '../../ui/widgets/system_bar.dart';
@@ -431,7 +432,12 @@ class _EntryViewState extends State<_EntryView> {
                   AppNavigator.selectTab(context, ShellTab.decks);
                 },
                 child: Text(
-                  l10n.wordsEntryOpenCourse(info?.name ?? request.language),
+                  l10n.wordsEntryOpenCourse(
+                    l10n.languageNameOf(
+                      request.language,
+                      info?.name ?? request.language,
+                    ),
+                  ),
                 ),
               ),
             ] else ...<Widget>[

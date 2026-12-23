@@ -6,6 +6,7 @@ import '../../app/culture.dart';
 import '../../app/routes.dart';
 import '../../core/decks/timeline_entries.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
@@ -329,10 +330,12 @@ class CultureTimelinePage extends StatelessWidget {
                   ),
                   child: Text(
                     creator == null
-                        ? l10n.cultureTimelineIntro(info.name)
+                        ? l10n.cultureTimelineIntro(
+                            l10n.languageNameOf(info.code, info.name),
+                          )
                         : l10n.cultureTimelineIntroCreator(
                             creator.nameFor(spoken, target: language).text,
-                            info.name,
+                            l10n.languageNameOf(info.code, info.name),
                           ),
                     style: theme.textTheme.bodyMedium!.copyWith(
                       color: scheme.onSurfaceVariant,

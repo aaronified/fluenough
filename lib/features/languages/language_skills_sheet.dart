@@ -21,6 +21,7 @@ import '../../core/placement/declaration_options.dart';
 import '../../core/placement/placement_questions.dart' show PlacementSkill;
 import '../../core/languages/language_skills.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
@@ -65,7 +66,7 @@ Future<void> showLanguageSkills(
           ..hideCurrentSnackBar()
           ..showSnackBar(
             SnackBar(
-              content: Text(l10n.languagesToastPool(view.name)),
+              content: Text(l10n.languagesToastPool(view.nameIn(l10n))),
               action: SnackBarAction(
                 label: l10n.languagesUndo,
                 onPressed: () => state.applySkills(view.language, previous),
@@ -163,6 +164,18 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     return _levelScripts!;
   }
 
+  /// The language's name in the interface language, and its title.
+  String _name = '';
+  String _title = '';
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final l10n = AppLocalizations.of(context)!;
+    _name = _view.nameIn(l10n);
+    _title = _view.titleIn(l10n);
+  }
+
   @override
   void initState() {
     super.initState();
@@ -213,7 +226,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     return _change(
       next,
       const <SkillKey>[SkillKey(SkillKind.speak), SkillKey(SkillKind.hear)],
-      name: _view.name,
+      name: _name,
       skill: next.spokenLevel == SpokenLevel.hear
           ? l10n.languagesToastPhraseHear
           : l10n.languagesToastPhraseSpoken,
@@ -235,11 +248,11 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       canLearn: _view.canLearn,
       canWrite: _view.language.typed,
     );
-    final scriptName = l10n.scriptNameOr(script, _view.name);
+    final scriptName = l10n.scriptNameOr(script, _name);
     return _change(
       next,
       _skills.keysOfScript(script),
-      name: _view.name,
+      name: _name,
       skill: next.scriptLevelOf(script) == ScriptLevel.read
           ? l10n.languagesToastPhraseRead(scriptName)
           : l10n.languagesToastPhraseScript(scriptName),
@@ -262,7 +275,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     return _change(
       next,
       const <SkillKey>[key],
-      name: _view.name,
+      name: _name,
       skill: l10n.languagesToastPhraseGestures,
       state: level,
       mark: markOf(level, covered: level == SkillState.know && _covers()),
@@ -341,7 +354,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     final ok = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: Text(l10n.languagesDownloadTitle(_view.name)),
+        title: Text(l10n.languagesDownloadTitle(_name)),
         content: Text(
           l10n.languagesDownloadBody(formatSize(l10n, _view.course?.size ?? 0)),
         ),
@@ -399,7 +412,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       barrierDismissible: false,
       builder: (_) => _SoundCheckDialog(
         state: _state,
-        name: _view.name,
+        name: _name,
         sample: _view.language.ownName,
         voice: voice,
       ),
@@ -407,8 +420,8 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     if (!mounted) return false;
     _toast(
       ok == true
-          ? l10n.languagesToastSoundOk(_view.name)
-          : l10n.languagesToastSoundBad(_view.name),
+          ? l10n.languagesToastSoundOk(_name)
+          : l10n.languagesToastSoundBad(_name),
     );
     return ok == true;
   }
@@ -423,7 +436,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       await showFontCheckSheet(context, fontScript);
     }
     if (!mounted) return false;
-    final name = l10n.scriptNameOr(script, _view.name);
+    final name = l10n.scriptNameOr(script, _name);
     final ok =
         !scriptSamples.containsKey(fontScript) ||
         switch (fonts.stateOf(fontScript)) {
@@ -432,8 +445,8 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
         };
     _toast(
       ok
-          ? l10n.languagesToastScriptOk(_view.name, name)
-          : l10n.languagesToastScriptBad(_view.name, name),
+          ? l10n.languagesToastScriptOk(_name, name)
+          : l10n.languagesToastScriptBad(_name, name),
     );
     return ok;
   }
@@ -452,7 +465,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     if (!mounted) return;
     _state.applySkills(_view.language, _skills);
     if (_skills.anyLearn) _startDownload();
-    _toast(l10n.languagesToastAdded(_view.name));
+    _toast(l10n.languagesToastAdded(_name));
     Navigator.of(context).pop(true);
   }
 
@@ -463,14 +476,14 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     final next = stepMinutes(now, direction);
     if (next == now) return;
     settings.setDailyMinutes(_code, next);
-    _toast(l10n.languagesToastMinutes(_view.name, next));
+    _toast(l10n.languagesToastMinutes(_name, next));
   }
 
   Future<void> _checkUpdates() async {
     final l10n = AppLocalizations.of(context)!;
     final downloads = _state.deckDownloads;
     if (downloads == null) return;
-    _toast(l10n.languagesToastChecking(_view.name));
+    _toast(l10n.languagesToastChecking(_name));
     await downloads.checkForUpdates(
       _state.settings.spokenLanguages,
       force: true,
@@ -478,10 +491,10 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     if (!mounted) return;
     _toast(
       downloads.indexStatus == IndexStatus.failed
-          ? l10n.languagesToastCheckFailed(_view.name)
+          ? l10n.languagesToastCheckFailed(_name)
           : downloads.updates.containsKey(_code)
-          ? l10n.languagesToastUpdate(_view.name)
-          : l10n.languagesToastUpToDate(_view.name),
+          ? l10n.languagesToastUpdate(_name)
+          : l10n.languagesToastUpToDate(_name),
     );
   }
 
@@ -504,7 +517,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       context,
       state: _state,
       code: _code,
-      name: _view.name,
+      name: _name,
       built: _builtLevel,
       skills: _skills,
       shape: _shape,
@@ -554,7 +567,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     final l10n = AppLocalizations.of(context)!;
     final choice = await showDeleteLanguageDataDialog(
       context,
-      name: _view.name,
+      name: _name,
       today: _state.now(),
     );
     if (choice == null || !mounted) return;
@@ -583,7 +596,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     }
     _state.haptics.danger();
     if (!mounted) return;
-    _toast(l10n.languagesToastDeleted(_view.name));
+    _toast(l10n.languagesToastDeleted(_name));
     if (choice.decks && next.isAllLeave) {
       widget.onPooled?.call(_skills);
       Navigator.of(context).pop();
@@ -605,7 +618,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
         draft: _isDraft,
         state: _state,
         scripts: _scripts,
-        title: _view.title,
+        title: _title,
         close: l10n.languagesInfoClose,
         closeLabel: l10n.languagesInfoCloseLabel,
       ),
@@ -666,7 +679,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
             children: <Widget>[
               Expanded(
                 child: Text(
-                  _view.title,
+                  _title,
                   style: theme.textTheme.titleLarge!.copyWith(
                     fontWeight: FontWeight.w700,
                   ),
@@ -680,7 +693,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                   icon: const Icon(Icons.sync),
                 ),
               LabelledIconButton(
-                label: l10n.languagesInfoIcon(_view.name),
+                label: l10n.languagesInfoIcon(_name),
                 hint: l10n.hintInfo,
                 onPressed: _showInfo,
                 icon: Text(
@@ -743,7 +756,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                   _Note(text: l10n.languagesEnglishLocked),
                 ] else if (!_view.canLearn) ...<Widget>[
                   const SizedBox(height: 8),
-                  _Note(text: l10n.languagesNoCourseNote(_view.name)),
+                  _Note(text: l10n.languagesNoCourseNote(_name)),
                 ],
                 if (pendingDecks) ...<Widget>[
                   const SizedBox(height: 4),
@@ -824,12 +837,12 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                         final face = scriptGlyphFace(
                           context,
                           script,
-                          l10n.scriptNameOr(script, _view.name),
+                          l10n.scriptNameOr(script, _name),
                         );
                         return _Tile(glyph: face.text, family: face.family);
                       },
                     ),
-                    title: l10n.scriptNameOr(script, _view.name),
+                    title: l10n.scriptNameOr(script, _name),
                     keys: _skills.keysOfScript(script),
                     pill: _scriptPill(context, script),
                     // The words (Read, Write) sit with the first script row;
@@ -882,7 +895,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                           : widget.draft
                           ? (_skills.isAllLeave
                                 ? l10n.languagesSetOne
-                                : l10n.languagesAddLanguage(_view.name))
+                                : l10n.languagesAddLanguage(_name))
                           : l10n.languagesDone,
                     ),
                   ),
@@ -946,16 +959,20 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     if (language == null) return null;
     final l10n = AppLocalizations.of(context)!;
     final native = _state.courseNative(_code);
-    final name = _state
+    final taughtFrom = _state
         .nativeOptions(_code)
         .where((option) => option.native.code == native)
         .firstOrNull
-        ?.native
-        .name;
+        ?.native;
+    final name = taughtFrom == null
+        ? null
+        : l10n.languageNameOf(taughtFrom.code, taughtFrom.name);
     return _LinkRow(
       key: const ValueKey<String>('languages-native'),
       icon: Icons.translate,
-      title: l10n.nativeChoiceTitle(language.name),
+      title: l10n.nativeChoiceTitle(
+        l10n.languageNameOf(language.code, language.name),
+      ),
       subtitle: name ?? '',
       opensScreen: true,
       onTap: () => NativeChoicePage.open(context, language),
@@ -1134,7 +1151,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       canLearn: _view.canLearn,
       canWrite: _view.language.typed,
     );
-    final name = scriptPillName(l10n, script, _view.name);
+    final name = scriptPillName(l10n, script, _name);
     return SkillBadge(
       key: ValueKey<String>('skill-script:$script'),
       kind: SkillKind.read,
@@ -1228,7 +1245,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
           text: l10n.languagesLearningHeading,
         ),
         Text(
-          l10n.languagesMinutesLabel(_view.name),
+          l10n.languagesMinutesLabel(_name),
           style: theme.textTheme.labelLarge!.copyWith(
             color: scheme.onSurfaceVariant,
             fontWeight: FontWeight.w700,
@@ -1704,7 +1721,10 @@ class _InfoDialog extends StatelessWidget {
     final share = skills.anyLearn ? state.learnedShare(view.code) : null;
     final onPhone = downloads == null ? 0 : downloads.sizeOnPhone(view.code);
     final checked = downloads?.checkedAt;
-    final taught = course?.nativeFor(spoken)?.name;
+    final native = course?.nativeFor(spoken);
+    final taught = native == null
+        ? null
+        : l10n.languageNameOf(native.code, native.name);
     final family = languageFamilies.contains(view.language.family)
         ? view.language.family
         : null;
@@ -1784,11 +1804,11 @@ class _InfoDialog extends StatelessWidget {
             for (final script in scripts)
               kv(
                 _scriptsHeading(l10n, view.language, scripts.length),
-                l10n.scriptNameOr(script, view.name),
+                l10n.scriptNameOr(script, view.nameIn(l10n)),
               ),
             if (taught != null) kv(l10n.languagesInfoTaughtFrom, taught),
             if (course == null)
-              Text(l10n.languagesInfoNoCourse(view.name))
+              Text(l10n.languagesInfoNoCourse(view.nameIn(l10n)))
             else ...<Widget>[
               kv(l10n.languagesInfoSize, formatSize(l10n, course.size)),
               if (!draft) ...<Widget>[

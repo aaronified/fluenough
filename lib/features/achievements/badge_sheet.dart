@@ -5,6 +5,7 @@ import '../../core/data/course_path.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/target_text.dart';
@@ -75,7 +76,10 @@ class BadgeSheet extends StatelessWidget {
     }
     final skill = def.skill;
     if (skill != null && skill.kind.isScript) {
-      return l10n.scriptNameOr(skill.script, language.name);
+      return l10n.scriptNameOr(
+        skill.script,
+        l10n.languageNameOf(language.code, language.name),
+      );
     }
     return '';
   }
@@ -132,8 +136,11 @@ class BadgeSheet extends StatelessWidget {
             ),
             Text(
               kind.isEmpty
-                  ? language.name
-                  : l10n.achvSubline(language.name, kind),
+                  ? l10n.languageNameOf(language.code, language.name)
+                  : l10n.achvSubline(
+                      l10n.languageNameOf(language.code, language.name),
+                      kind,
+                    ),
               textAlign: TextAlign.center,
               style: theme.textTheme.bodyMedium!.copyWith(
                 color: scheme.onSurfaceVariant,
@@ -383,7 +390,9 @@ class LevelsSheet extends StatelessWidget {
             Semantics(
               header: true,
               child: Text(
-                l10n.achvLevelsTitle(language.name),
+                l10n.achvLevelsTitle(
+                  l10n.languageNameOf(language.code, language.name),
+                ),
                 style: theme.textTheme.headlineSmall,
               ),
             ),

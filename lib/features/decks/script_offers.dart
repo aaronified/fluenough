@@ -6,6 +6,7 @@ import '../../core/data/spoken_languages.dart';
 import '../../core/models/deck.dart';
 import '../../core/search/script_of.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../app/language_directory_loader.dart';
@@ -58,7 +59,11 @@ class _ScriptOffersState extends State<ScriptOffers> {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final script = widget.script;
-    final scriptName = l10n.scriptNameOr(script, widget.shown.name);
+    String named(String code, String name) => l10n.languageNameOf(code, name);
+    final scriptName = l10n.scriptNameOr(
+      script,
+      named(widget.shown.code, widget.shown.name),
+    );
     final others = <LanguageInfo>[
       for (final language in state.languageChoices)
         if (language.code != widget.shown.code &&
@@ -136,14 +141,18 @@ class _ScriptOffersState extends State<ScriptOffers> {
                 ),
                 for (final language in others)
                   row(
-                    title: l10n.searchScriptSwitchTitle(language.name),
+                    title: l10n.searchScriptSwitchTitle(
+                      named(language.code, language.name),
+                    ),
                     line: l10n.searchScriptIsTarget(scriptName),
                     button: l10n.searchSwitch,
                     onPressed: () => state.showLanguage(language.code),
                   ),
                 for (final course in courses)
                   row(
-                    title: l10n.searchAddCourse(course.name),
+                    title: l10n.searchAddCourse(
+                      named(course.code, course.name),
+                    ),
                     line: l10n.searchAddCourseLine(scriptName),
                     button: l10n.searchAdd,
                     onPressed: () => AppNavigator.openLearnLanguages(
@@ -153,8 +162,13 @@ class _ScriptOffersState extends State<ScriptOffers> {
                   ),
                 for (final language in known)
                   row(
-                    title: l10n.searchAddKnown(language.name),
-                    line: l10n.searchAddKnownLine(language.name, scriptName),
+                    title: l10n.searchAddKnown(
+                      named(language.code, language.name),
+                    ),
+                    line: l10n.searchAddKnownLine(
+                      named(language.code, language.name),
+                      scriptName,
+                    ),
                     button: l10n.searchAdd,
                     onPressed: () => state.settings.spokenLanguages = <String>[
                       ...state.settings.spokenLanguages,

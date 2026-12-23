@@ -13,6 +13,7 @@ import '../../core/models/drill_mode.dart';
 import '../../core/speech/speech_engine.dart';
 import '../../app/browser_words.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/card_text_scale.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/hint.dart';
@@ -397,7 +398,7 @@ class _PairCompareState extends State<PairCompare> {
     final banner = !settings.soundOn
         ? l10n.speakerSoundOff
         : !_state.hasVoice(language)
-        ? l10n.pairNoVoice(language.name)
+        ? l10n.pairNoVoice(l10n.languageNameOf(language.code, language.name))
         : null;
     return LayoutBuilder(
       builder: (context, constraints) {
@@ -591,14 +592,14 @@ class _PairCompareState extends State<PairCompare> {
         spacing: 8,
         children: <Widget>[
           _label(l10n.pairSayOne),
-          Text(onlineAskText(l10n, language.name), style: help),
+          Text(onlineAskText(l10n, l10n.languageNameOf(language.code, language.name)), style: help),
           FilledButton(
             onPressed: () {
               _state.settings.allowOnlineSpeech(language.code, true);
               _listen();
             },
             child: Text(
-              l10n.drillOnlineAllow(language.name),
+              l10n.drillOnlineAllow(l10n.languageNameOf(language.code, language.name)),
               textAlign: TextAlign.center,
             ),
           ),
@@ -610,7 +611,9 @@ class _PairCompareState extends State<PairCompare> {
       );
     }
     final unavailable = switch (status) {
-      SpeechStatus.missing => l10n.drillUnheardUnsupported(language.name),
+      SpeechStatus.missing => l10n.drillUnheardUnsupported(
+        l10n.languageNameOf(language.code, language.name),
+      ),
       SpeechStatus.off ||
       SpeechStatus.checking => l10n.drillUnheardNoRecogniser,
       _ => null,

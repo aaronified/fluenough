@@ -76,10 +76,19 @@ class AppearancePage extends StatelessWidget {
     final settings = state.settings;
     Widget languagePicker({bool fullWidth = false}) => AppLanguagePicker(
       fullWidth: fullWidth,
-      onChanged: (locale) => showAppSnackBar(
-        context,
-        l10n.settingsAppLanguageChanged(AppLanguagePicker.ownName(locale)),
-      ),
+      followPhone: true,
+      value: settings.appLocale,
+      onChanged: (locale) {
+        settings.appLocale = locale;
+        showAppSnackBar(
+          context,
+          l10n.settingsAppLanguageChanged(
+            locale == null
+                ? l10n.appLanguageSystem
+                : AppLanguagePicker.ownName(locale),
+          ),
+        );
+      },
     );
     return Scaffold(
       appBar: AppBar(title: Text(l10n.appearanceTitle)),
@@ -237,9 +246,8 @@ class AppearancePage extends StatelessWidget {
                 ),
                 const SizedBox(height: 24),
               ],
-              // The language of the app's own words (owner, 2026-10-12): one
-              // more row here, with no page of its own. Until #46 there is
-              // only English, and no setting to hold another choice.
+              // The language of the app's own words (owner, 2026-10-12, #46):
+              // one more row here, with no page of its own.
               _Block(
                 child: isLargeText(context)
                     // Large text: the picker goes under its title, as wide

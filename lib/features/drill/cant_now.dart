@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/skill.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import 'drill_session.dart';
 
 /// "Can't speak now" or "Can't listen now" (#89), on a speaking or listening
@@ -37,7 +38,7 @@ class CantNowButton extends StatelessWidget {
             ),
             ListTile(
               leading: const Icon(Icons.translate),
-              title: Text(l10n.cantNowOffFor(language.name)),
+              title: Text(l10n.cantNowOffFor(l10n.languageNameOf(language.code, language.name))),
               onTap: () => Navigator.of(context).pop(_Choice.offForLanguage),
             ),
             ListTile(

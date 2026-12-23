@@ -8,6 +8,7 @@ import '../../core/decks/font_check.dart';
 import '../../core/decks/language_catalog.dart';
 import '../../core/decks/script_fonts.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 
 /// One language as the Languages page shows it: its entry in
 /// `assets/languages.yaml`, and its course where decks exist for it.
@@ -23,6 +24,9 @@ class LanguageView {
   String get code => language.code;
   String get name => language.name;
 
+  /// [name] in the interface language.
+  String nameIn(AppLocalizations l10n) => l10n.languageNameOf(code, name);
+
   /// Whether Learn is offered: a course has decks to download, and this
   /// app is new enough to read them. The gate is language-level only: a
   /// language's own `min_app` greys the row, while a deck's or a file's
@@ -32,10 +36,14 @@ class LanguageView {
   /// The app version the course needs, when this app is older (ADR-0052).
   String? get needsApp => course?.needsApp;
 
-  /// "Hindustani · हिन्दुस्तानी", or the name alone where both are the same.
-  String get title => language.ownName.isEmpty || language.ownName == name
-      ? name
-      : '$name · ${language.ownName}';
+  /// "Hindustani · हिन्दुस्तानी", or the name alone where both are the same,
+  /// the name in the interface language.
+  String titleIn(AppLocalizations l10n) {
+    final named = nameIn(l10n);
+    return language.ownName.isEmpty || language.ownName == named
+        ? named
+        : '$named · ${language.ownName}';
+  }
 
   /// The glyph on the language's tile: the first letter of its own name, or
   /// for a notation its own mark (`ə` for the IPA, `⠃` for braille).
@@ -106,9 +114,15 @@ List<LanguageView> languageViews(AppState state, List<SpokenLanguage> all) {
 }
 
 /// The dialect the app teaches for [language]: named in the list, else
-/// "Standard" and its name.
-String dialectOf(AppLocalizations l10n, SpokenLanguage language) =>
-    language.dialect ?? l10n.languagesDialectStandard(language.name);
+/// "Standard" and its name, in the interface language.
+String dialectOf(AppLocalizations l10n, SpokenLanguage language) {
+  final dialect = language.dialect;
+  return dialect == null
+      ? l10n.languagesDialectStandard(
+          l10n.languageNameOf(language.code, language.name),
+        )
+      : l10n.dialectNameOf(language.code, dialect);
+}
 
 /// The glyph of a script's tile: the first letter of its sample, or of its
 /// name for a script with no sample.

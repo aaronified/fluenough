@@ -26,6 +26,7 @@ import 'features/words/words_page.dart';
 import 'features/today/today_page.dart';
 import 'l10n/app_localizations.dart';
 import 'ui/theme.dart';
+import 'ui/western_digits.dart';
 import 'ui/widgets/tab_pager.dart';
 
 /// The app: [AppState] at the top, then [MaterialApp] with the interface
@@ -71,6 +72,8 @@ class _FluenoughAppState extends State<FluenoughApp>
   @override
   void initState() {
     super.initState();
+    // Before anything is built, so before any date or number is formatted.
+    useWesternDigits();
     WidgetsBinding.instance.addObserver(this);
     // The daily reminder is planned once the decks are read, as what is due
     // depends on them (#90).
@@ -211,6 +214,8 @@ class _FluenoughAppState extends State<FluenoughApp>
             GlobalWidgetsLocalizations.delegate,
             GlobalCupertinoLocalizations.delegate,
           ],
+          // Null follows the phone, resolved against supportedLocales.
+          locale: settings.appLocale,
           supportedLocales: AppLocalizations.supportedLocales,
           theme: hapticTheme(
             AppTheme.light(

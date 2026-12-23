@@ -11,6 +11,7 @@ import '../../app/skill.dart';
 import '../../core/models/drill_mode.dart';
 import '../../core/scheduling/skill_fit.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/mode_pill.dart';
@@ -182,7 +183,7 @@ class _Body extends StatelessWidget {
             child: Semantics(
               header: true,
               child: Text(
-                _languageName(state, code),
+                _languageName(l10n, state, code),
                 style: theme.textTheme.titleSmall!.copyWith(
                   color: scheme.primary,
                 ),
@@ -449,7 +450,10 @@ class _SkillRow extends StatelessWidget {
           style: theme.textTheme.bodyMedium,
         ),
         if (source != null && source != pace.key.language)
-          Text(l10n.paceBorrowed(_languageName(state, source)), style: muted),
+          Text(
+            l10n.paceBorrowed(_languageName(l10n, state, source)),
+            style: muted,
+          ),
         _Track(days: now.days, start: start.days, axis: axis),
         _Verdict(
           icon: direction.icon,
@@ -708,12 +712,15 @@ int _roundUp(int days) {
   return math.max(step, (days / step).ceil() * step);
 }
 
-/// The name of the language [code], as its deck files give it, or the code.
-String _languageName(AppState state, String code) {
+/// The name of the language [code] in the interface language, else as its
+/// deck files give it, or the code.
+String _languageName(AppLocalizations l10n, AppState state, String code) {
   for (final language in state.languages) {
-    if (language.code == code) return language.name;
+    if (language.code == code) {
+      return l10n.languageNameOf(code, language.name);
+    }
   }
-  return code;
+  return l10n.languageNameOf(code, code);
 }
 
 /// The side padding of the popover's sections: the dialog gives its content
@@ -730,7 +737,7 @@ Future<void> showHowYouLearnPopover(BuildContext context, String? language) {
   final theme = Theme.of(context);
   final name = language == null
       ? null
-      : _languageName(AppScope.read(context), language);
+      : _languageName(l10n, AppScope.read(context), language);
   return showDialog<void>(
     context: context,
     builder: (context) => AlertDialog(

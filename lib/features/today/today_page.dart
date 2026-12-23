@@ -7,6 +7,7 @@ import '../../app/features.dart';
 import '../../app/routes.dart';
 import '../../app/shell_tab.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/language_bar.dart';
@@ -403,7 +404,12 @@ class _TodayFactCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
                 Text(
-                  l10n.todayFactFor(fact.language.name),
+                  l10n.todayFactFor(
+                    l10n.languageNameOf(
+                      fact.language.code,
+                      fact.language.name,
+                    ),
+                  ),
                   style: theme.textTheme.sectionTitle,
                 ),
                 for (final (i, text) in fact.texts.indexed) ...<Widget>[

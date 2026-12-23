@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/deck_catalog.dart';
 import '../../core/feedback/content_report.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/content_report.dart';
 
@@ -43,7 +44,12 @@ class UnreviewedNotice extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
                 Text(
-                  l10n.deckUnreviewed(entry.language.name),
+                  l10n.deckUnreviewed(
+                    l10n.languageNameOf(
+                      entry.language.code,
+                      entry.language.name,
+                    ),
+                  ),
                   style: theme.textTheme.bodyMedium!.copyWith(
                     color: scheme.onSurfaceVariant,
                   ),

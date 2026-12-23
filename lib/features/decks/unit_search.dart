@@ -20,6 +20,7 @@ import '../../core/search/fuzzy.dart';
 import '../../core/search/query.dart';
 import '../../core/search/script_of.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/deck_tile.dart';
 import '../../ui/widgets/grouped_list.dart';
@@ -1058,7 +1059,10 @@ class _HitTile extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final hit = this.hit;
-    final language = hit.language.name;
+    final language = l10n.languageNameOf(
+      hit.language.code,
+      hit.language.name,
+    );
     final (
       String title,
       String line,

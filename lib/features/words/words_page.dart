@@ -21,6 +21,7 @@ import '../../core/dictionary/rail_letters.dart';
 import '../../core/progress/mastery.dart';
 import '../../core/progress/recent_answers.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/language_bar.dart';
@@ -120,7 +121,8 @@ class _WordsPageState extends State<WordsPage> {
       );
     }
     final info = state.languageByCode(code);
-    final name = info?.name ?? code;
+    final english = info?.name ?? code;
+    final name = l10n.languageNameOf(code, english);
     if (!service.loaded) {
       return Center(
         child: CircularProgressIndicator(semanticsLabel: l10n.wordsOpening),
@@ -132,6 +134,7 @@ class _WordsPageState extends State<WordsPage> {
         key: ValueKey<String>('$code/${installed.version}'),
         language: code,
         languageName: name,
+        section: english,
         view: _views.putIfAbsent(code, _View.new),
       );
     }
@@ -322,11 +325,15 @@ class _DictionaryView extends StatefulWidget {
     super.key,
     required this.language,
     required this.languageName,
+    required this.section,
     required this.view,
   });
 
   final String language;
   final String languageName;
+
+  /// The language's English name, which heads its section on Wiktionary.
+  final String section;
   final _View view;
 
   @override
@@ -1320,7 +1327,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
       final url = wiktionaryUrl(
         _view.query,
         edition: 'en',
-        section: widget.languageName,
+        section: widget.section,
       );
       return SliverToBoxAdapter(
         child: Padding(

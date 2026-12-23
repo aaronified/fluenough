@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/features.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/segmented.dart';
@@ -53,7 +54,7 @@ class InputModeChoice extends StatelessWidget {
             SegmentOption<String>(
               value: script,
               label: l10n.drillInputScript(
-                l10n.scriptNameOr(script, language.name),
+                l10n.scriptNameOr(script, l10n.languageNameOf(language.code, language.name)),
               ),
               leading: TargetText(
                 _glyph(script),

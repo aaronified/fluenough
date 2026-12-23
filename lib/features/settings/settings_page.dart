@@ -9,6 +9,7 @@ import '../../app/features.dart';
 import '../../app/routes.dart';
 import '../../app/skill.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/app_language_picker.dart';
 import '../../ui/widgets/fluenough_mark.dart';
@@ -130,7 +131,8 @@ class SettingsPage extends StatelessWidget {
     final settings = state.settings;
     final learning = <String>[
       for (final language in state.languages)
-        if (state.currentProfile.learns(language.code)) language.name,
+        if (state.currentProfile.learns(language.code))
+          l10n.languageNameOf(language.code, language.name),
     ].join(l10n.commonListSeparator);
     final off = <bool>[
       for (final skill in Skill.values)
@@ -284,7 +286,8 @@ class _ProfileCard extends StatelessWidget {
     final profile = state.currentProfile;
     final learning = <String>[
       for (final language in state.languages)
-        if (profile.learns(language.code)) language.name,
+        if (profile.learns(language.code))
+          l10n.languageNameOf(language.code, language.name),
     ].join(l10n.commonListSeparator);
     final incoming = isIncoming(context, Feature.profiles);
     final name = profile.name ?? l10n.commonUnnamedProfile;

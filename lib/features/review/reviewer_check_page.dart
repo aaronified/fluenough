@@ -15,6 +15,7 @@ import '../../core/placement/v3_result.dart';
 import '../../core/review/facets.dart';
 import '../../core/review/review_quorum.dart' show ReviewCheck;
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/system_bar.dart';
@@ -75,7 +76,7 @@ class ReviewerCheckCoursesPage extends StatelessWidget {
       body: ListenableBuilder(
         listenable: state.settings,
         builder: (context, _) {
-          final names = languageNamesOf(state);
+          final names = l10n.languageNamesByCode(languageNamesOf(state));
           final codes = state.learningCodes.toList()
             ..sort((a, b) => (names[a] ?? a).compareTo(names[b] ?? b));
           return ListView(

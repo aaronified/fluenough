@@ -12,6 +12,7 @@ import '../../core/data/spoken_languages.dart' show SpokenLanguage;
 import '../../core/models/deck.dart';
 import '../../core/search/query.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/deck_tile.dart';
 import '../../ui/widgets/grouped_list.dart';
@@ -748,7 +749,16 @@ class _DecksPageState extends State<DecksPage> {
                         key: _header,
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: <Widget>[
-                          _searchBar(l10n, state, language?.name),
+                          _searchBar(
+                            l10n,
+                            state,
+                            language == null
+                                ? null
+                                : l10n.languageNameOf(
+                                    language.code,
+                                    language.name,
+                                  ),
+                          ),
                           ?menu,
                           if (outcome == null &&
                               _focus.hasFocus &&

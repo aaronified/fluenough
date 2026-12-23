@@ -18,6 +18,7 @@ import '../../core/decks/notation.dart';
 import '../../core/placement/placement_check.dart' show kOlderPlacementModel;
 import '../../core/scheduling/placed_review.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/page_parts.dart';
@@ -264,7 +265,11 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
       _ticked = <String>{..._ticked, code};
     });
     if (already) return;
-    _announce(l10n.pickerAnnounceChosen(language.name));
+    _announce(
+      l10n.pickerAnnounceChosen(
+        l10n.languageNameOf(language.code, language.name),
+      ),
+    );
     _startDownload(state, code);
     _showCard(language.key);
   }
@@ -286,7 +291,11 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
       _ticked = <String>{..._ticked}..remove(code);
       _scriptsChosen.remove(code);
     });
-    _announce(l10n.pickerAnnounceUnchosen(language.name));
+    _announce(
+      l10n.pickerAnnounceUnchosen(
+        l10n.languageNameOf(language.code, language.name),
+      ),
+    );
   }
 
   /// Opens [language]'s sheet and applies its answer.
@@ -445,7 +454,10 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     final codes = _scriptCodes(language);
     if (codes.isEmpty) return const <SheetScript>[];
     final readers = scriptReaders(_spokenList, state.settings.scriptsRead);
-    final names = <String, String>{for (final l in _spokenList) l.code: l.name};
+    final l10n = AppLocalizations.of(context)!;
+    final names = <String, String>{
+      for (final l in _spokenList) l.code: l10n.languageNameOf(l.code, l.name),
+    };
     final learning = _scriptsFor(state, language);
     final catalog = state.catalogLanguages(
       ownNames: _ownNames,
@@ -462,7 +474,7 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
               if (other.code != language.code &&
                   _isTicked(other) &&
                   _scriptCodes(other).contains(script))
-                other.name,
+                l10n.languageNameOf(other.code, other.name),
           ];
           final known = <String>[
             for (final reader in readers[script] ?? const <String>[])
@@ -557,7 +569,11 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     final stop = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: Text(l10n.pickerStopTitle(language.name)),
+        title: Text(
+          l10n.pickerStopTitle(
+            l10n.languageNameOf(language.code, language.name),
+          ),
+        ),
         content: Text(
           share == null
               ? l10n.pickerStopBodyPlain
@@ -640,9 +656,12 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     setState(() => _ticked = <String>{..._ticked}..remove(code));
     // Its card closes, taking the line that says where the rest comes
     // from, so that is a toast, which a screen reader announces.
+    final l10n = AppLocalizations.of(context)!;
     showAppSnackBar(
       context,
-      AppLocalizations.of(context)!.pickerCancelledUnchosen(language.name),
+      l10n.pickerCancelledUnchosen(
+        l10n.languageNameOf(language.code, language.name),
+      ),
     );
   }
 
@@ -1042,7 +1061,9 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     };
     final added = _added(all);
     final waiting = _waiting(state, added);
-    final names = <String, String>{for (final l in all) l.code: l.name};
+    final names = <String, String>{
+      for (final l in all) l.code: l10n.languageNameOf(l.code, l.name),
+    };
     String join(List<String> codes) =>
         <String>[for (final code in codes) names[code] ?? code]
             .join(l10n.commonListSeparator);
@@ -1343,18 +1364,21 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     if (script == null) return null;
     final code = language.code;
     final readers = scriptReaders(_spokenList, state.settings.scriptsRead);
-    final names = <String, String>{for (final l in _spokenList) l.code: l.name};
+    final l10n = AppLocalizations.of(context)!;
+    final names = <String, String>{
+      for (final l in _spokenList) l.code: l10n.languageNameOf(l.code, l.name),
+    };
     final through = <String>[
       for (final reader in readers[script] ?? const <String>[])
         if (reader != code) names[reader] ?? reader,
     ];
     if (through.isEmpty) return null;
-    final l10n = AppLocalizations.of(context)!;
     final lessons = state.scriptLessons(code, native: native);
-    final scriptName = l10n.scriptNameOr(script, language.name);
+    final name = l10n.languageNameOf(code, language.name);
+    final scriptName = l10n.scriptNameOr(script, name);
     return ScriptTestOffer(
       key: ValueKey<String>('script-test-$code'),
-      language: language.name,
+      language: name,
       script: scriptName,
       through: through,
       ownLetters: <String, ScriptLetter>{
@@ -1396,6 +1420,7 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     bool learningGroup,
     String group,
   ) {
+    final l10n = AppLocalizations.of(context)!;
     final spoken = state.settings.spokenLanguages;
     final code = language.code;
     final ticked = _isTicked(language);
@@ -1433,7 +1458,7 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
               hasDownloadRow(downloads, code)
           ? LanguageRowActions(
               code: code,
-              name: language.name,
+              name: l10n.languageNameOf(code, language.name),
               // Removed, it is no longer learned: Continue must not bring it
               // back.
               onRemoved: () {
@@ -1456,7 +1481,7 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
             download != null &&
             _showsDownload(downloads, download, code))
           LanguageDownloadBlock(
-            name: language.name,
+            name: l10n.languageNameOf(code, language.name),
             download: download,
             downloading: downloads.isDownloading(code),
             paused: downloads.isPaused(code),

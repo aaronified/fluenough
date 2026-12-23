@@ -19836,5 +19836,33 @@
         "example": "masculine"
       }
     }
+  },
+  "languageName": "{code, select, en{English} es{Spanish} fr{French} te{Telugu} hi{Hindustani} bn{Bengali} mr{Marathi} kn{Kannada} ja{Japanese} as{Assamese} brx{Bodo} doi{Dogri} gu{Gujarati} ks{Kashmiri} kok{Konkani} mai{Maithili} ml{Malayalam} mni{Manipuri} ne{Nepali} or{Odia} pa{Punjabi} sa{Classical Sanskrit} sat{Santali} sd{Sindhi} ta{Tamil} bho{Bhojpuri} tcy{Tulu} raj{Rajasthani} mag{Magahi} hne{Chhattisgarhi} awa{Awadhi} bgc{Haryanvi} kfy{Kumaoni} gbm{Garhwali} lus{Mizo} kha{Khasi} gom{Goan Konkani} de{German} zh{Mandarin Chinese} ko{Korean} eo{Esperanto} tok{Toki Pona} jbo{Lojban} isv{Interslavic} pt{Portuguese} it{Italian} ca{Catalan} sv{Swedish} nb{Norwegian (Bokmål)} yi{Yiddish} ru{Russian} pl{Polish} hbs{Serbo-Croatian} el{Greek (Modern)} he{Hebrew} fi{Finnish} hu{Hungarian} tr{Turkish} eu{Basque} ga{Irish} ar{Arabic} yue{Cantonese} th{Thai} vi{Vietnamese} fil{Filipino} ms{Malay} af{Afrikaans} nl{Dutch} uk{Ukrainian} id{Indonesian} fa{Persian} ps{Pashto} sw{Swahili} ha{Hausa} so{Somali} qu{Quechua} gmy{Mycenaean Greek} sux{Sumerian} egy{Egyptian} ine{Proto-Indo-European} vsn{Vedic Sanskrit} la{Latin} ang{Old English} enm{Middle English} grc{Classical Greek} qgh{Archaic Greek} qgk{Koine Greek} pli{Pali} arc{Aramaic (Imperial)} qap{Ashokan Prakrit} ins{Indian Sign Language} ase{American Sign Language} tlh{Klingon} sjn{Sindarin} qya{Quenya} qdo{Dothraki} qhv{High Valyrian} ipa{IPA} qbe{English Braille} qmo{Morse Code} other{{name}}}",
+  "@languageName": {
+    "description": "A language's name in the interface language, keyed by its code in assets/languages.yaml; {name} is the English name from that file, shown for a language with no case here.",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "dialectName": "{code, select, en{Any variety} es{Castilian Spanish (Spain)} fr{Standard French (France)} hi{Khari Boli (खड़ी बोली), standard Hindustani} bn{Standard Colloquial Bengali (চলিত), Kolkata (Rarhi)} ja{Standard Japanese (標準語), Tokyo} pa{Majhi (ਮਾਝੀ), the Eastern Punjabi standard} sa{Classical Sanskrit (संस्कृतम्), as Pāṇini's grammar fixes it} de{Standard German (Germany)} zh{Putonghua (普通话), as taught in mainland China} ko{Standard Korean (표준어), Seoul} eo{No dialects: one standard (Fundamento)} tok{No dialects: one standard} ms{Standard Malay (Bahasa Melayu), Malaysian and Bruneian} fa{Standard Persian (فارسی معیار), as spoken in Tehran (the Iranian standard)} ps{Southern Pashto (کندهاري), the Kandahar standard} other{{dialect}}}",
+  "@dialectName": {
+    "description": "A language's dialect name (for example which Arabic or which Greek is taught), keyed by the language code; {dialect} is the English fallback from assets/languages.yaml.",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "dialect": {
+        "type": "String"
+      }
+    }
+  },
+  "appLanguageSystem": "Phone language",
+  "@appLanguageSystem": {
+    "description": "The first entry of the app language picker: follow the phone's own language."
   }
 }

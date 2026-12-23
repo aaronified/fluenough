@@ -14,6 +14,7 @@ import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../core/private/private_ids.dart' show languageOfId;
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/skill_visuals.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/bottom_actions.dart';
@@ -330,7 +331,7 @@ class _Header extends StatelessWidget {
                     children: <Widget>[
                       Text(
                         l10n.deckHeaderLine(
-                          language.name,
+                          l10n.languageNameOf(language.code, language.name),
                           language.iso639_3,
                           deckKindLabel(l10n, entry),
                         ),

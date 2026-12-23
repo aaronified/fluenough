@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/deck_tile.dart';
@@ -69,10 +70,14 @@ class _SkippedScriptSectionState extends State<SkippedScriptSection> {
     final scheme = theme.colorScheme;
     final view = widget.view;
     final first = widget.skipped.decks.first;
-    final script = l10n.scriptNameOr(widget.skipped.script, view.language.name);
+    final languageName = l10n.languageNameOf(
+      view.language.code,
+      view.language.name,
+    );
+    final script = l10n.scriptNameOr(widget.skipped.script, languageName);
     final learned = <String>[
       for (final s in state.learnedScripts(view.language))
-        l10n.scriptNameOr(s, view.language.name),
+        l10n.scriptNameOr(s, languageName),
     ].join(', ');
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -128,7 +133,7 @@ class _SkippedScriptSectionState extends State<SkippedScriptSection> {
                 ),
                 const SizedBox(height: 8),
                 Text(
-                  l10n.pathSkippedScriptWhy(view.language.name, learned),
+                  l10n.pathSkippedScriptWhy(languageName, learned),
                   style: theme.textTheme.bodyMedium!.copyWith(
                     color: scheme.onSurfaceVariant,
                   ),

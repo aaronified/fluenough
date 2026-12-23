@@ -8,6 +8,8 @@ class OwnDeck {
     required this.cards,
     required this.language,
     required this.native,
+    required this.languageCode,
+    required this.nativeCode,
   });
 
   final String id;
@@ -19,6 +21,10 @@ class OwnDeck {
   /// The names of the language it teaches and the one it teaches from.
   final String language;
   final String native;
+
+  /// Their codes.
+  final String languageCode;
+  final String nativeCode;
 }
 
 /// The decks the learner added (not bundled, not private), from the language
@@ -39,6 +45,8 @@ extension OwnDecksOnState on AppState {
               cards: entry.itemCount,
               language: entry.language.name,
               native: entry.deck.native.name,
+              languageCode: entry.language.code,
+              nativeCode: entry.deck.native.code,
             ),
       ];
     }
@@ -59,6 +67,8 @@ extension OwnDecksOnState on AppState {
           cards: deck.cards,
           language: summary.info.name,
           native: natives[deck.native] ?? deck.native,
+          languageCode: language.code,
+          nativeCode: deck.native,
         );
         own.add(row);
       }

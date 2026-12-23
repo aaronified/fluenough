@@ -7,6 +7,7 @@ import '../../app/app_state.dart';
 import '../../app/features.dart';
 import '../../app/skill.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/skill_visuals.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/incoming.dart';
@@ -55,7 +56,8 @@ class _LeechesPageState extends State<LeechesPage> {
     final actions = LeechActions.of(state.progress);
     final languageOf = languageLookupOf(state, language: language);
     final name = <String, String>{
-      for (final l in state.languages) l.code: l.name,
+      for (final l in state.languages)
+        l.code: l10n.languageNameOf(l.code, l.name),
     }[language];
     final reading = language != null && state.isLanguageReading(language);
     return Scaffold(
@@ -123,7 +125,8 @@ class _LeechesPageState extends State<LeechesPage> {
                   const SizedBox(height: 12),
                   _UnreadLeeches(
                     name: <String, String>{
-                      for (final l in state.languages) l.code: l.name,
+                      for (final l in state.languages)
+                        l.code: l10n.languageNameOf(l.code, l.name),
                     }[entry.key],
                     code: entry.key,
                     count: entry.value,

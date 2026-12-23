@@ -8,6 +8,7 @@ import '../../core/placement/reviewer_check_rules.dart';
 import '../../core/review/review_pairs.dart';
 import '../../core/review/reviewer_key.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
 import '../decks/path_parts.dart' show joinParts;
@@ -62,7 +63,7 @@ class ReviewSection extends StatelessWidget {
     final mailed = reviewing.sentMails.isNotEmpty;
     final flagged = on ? flaggedQueueOf(state).count : 0;
     final reviewed = on ? reviewPairsOf(state) : const <ReviewPair>{};
-    final names = languageNamesOf(state);
+    final names = l10n.languageNamesByCode(languageNamesOf(state));
     // Read one language at a time, the decks of the languages read so far:
     // the reviewer's screens read a course when they open it (P-C3).
     final toReview = <String>{
@@ -77,7 +78,10 @@ class ReviewSection extends StatelessWidget {
       if (code != null)
         for (final entry in state.decks)
           if (reviewing.helpedBuild(entry))
-            l10n.reviewSettingsHelpedDeck(entry.deck.name, entry.language.name),
+            l10n.reviewSettingsHelpedDeck(
+              entry.deck.name,
+              l10n.languageNameOf(entry.language.code, entry.language.name),
+            ),
     ];
     final list = GroupedList.settings(
       header: heading ? l10n.reviewSettingsSection : null,

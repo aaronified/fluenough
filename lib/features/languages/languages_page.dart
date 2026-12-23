@@ -615,7 +615,7 @@ class LanguageRow extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
                         Text(
-                          view.title,
+                          view.titleIn(l10n),
                           style: theme.textTheme.titleMedium!.copyWith(
                             fontWeight: FontWeight.w600,
                           ),
@@ -768,7 +768,7 @@ class LanguageRow extends StatelessWidget {
       level.isKnow ? SkillState.know : SkillState.leave,
       found,
     );
-    final name = scriptPillName(l10n, script, view.name);
+    final name = scriptPillName(l10n, script, view.nameIn(l10n));
     // The glyph is drawn again once the script's font is loaded.
     return ListenableBuilder(
       listenable: Listenable.merge(<Listenable?>[scriptFontsOf(context)]),
@@ -776,7 +776,7 @@ class LanguageRow extends StatelessWidget {
         final face = scriptGlyphFace(
           context,
           script,
-          l10n.scriptNameOr(script, view.name),
+          l10n.scriptNameOr(script, view.nameIn(l10n)),
         );
         return SkillBadge(
           kind: SkillKind.read,

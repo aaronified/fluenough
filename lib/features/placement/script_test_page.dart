@@ -7,6 +7,7 @@ import '../../app/language_offer.dart';
 import '../../app/script_test.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/target_text.dart';
 
@@ -54,7 +55,7 @@ class _ScriptTestPageState extends State<ScriptTestPage> {
         child: question == null
             ? _Result(
                 test: test,
-                language: _language.name,
+                language: l10n.languageNameOf(_language.code, _language.name),
                 onDone: () => Navigator.of(context).pop(test.passed),
                 onRetake: () => setState(() => _test = _start()),
               )

@@ -6,6 +6,7 @@ import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../core/scheduling/ask.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/card_picture.dart';
 import '../../ui/widgets/drill_frame.dart';
 import '../../ui/widgets/feedback_banner.dart';
@@ -298,7 +299,7 @@ class ChoiceDrill extends StatelessWidget {
       Text(
         session.ask == Ask.chooseForm
             ? l10n.drillChooseForm
-            : l10n.drillChooseWord(language.name),
+            : l10n.drillChooseWord(l10n.languageNameOf(language.code, language.name)),
         textAlign: TextAlign.center,
         style: theme.textTheme.labelLarge!.copyWith(
           color: scheme.onSurfaceVariant,

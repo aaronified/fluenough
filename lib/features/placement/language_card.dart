@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/language_offer.dart';
 import '../../core/decks/language_catalog.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 
@@ -278,11 +279,12 @@ class _Summary extends StatelessWidget {
       ];
     }
 
+    final name = l10n.languageNameOf(language.code, language.name);
     final own = language.ownName;
     return TextSpan(
       children: <TextSpan>[
-        ...marked(language.name),
-        if (own != null && own != language.name) ...<TextSpan>[
+        ...marked(name),
+        if (own != null && own != name) ...<TextSpan>[
           TextSpan(text: l10n.pickerNameSeparator),
           ...marked(own, locale: Locale(language.code)),
         ],
@@ -370,6 +372,8 @@ class _TaughtFrom extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final natives = language.nativesInOrder(spoken);
+    String nativeName(CatalogNative native) =>
+        l10n.languageNameOf(native.code, native.name);
     final tag = switch (stage) {
       CourseStage.alpha => (
         l10n.pickerAlpha,
@@ -382,7 +386,7 @@ class _TaughtFrom extends StatelessWidget {
         ? const SizedBox.shrink()
         : Semantics(
             label: l10n.pickerTaughtFromLine(
-              natives.map((n) => n.name).join(l10n.commonListSeparator),
+              natives.map(nativeName).join(l10n.commonListSeparator),
             ),
             child: ExcludeSemantics(
               child: Wrap(
@@ -398,7 +402,7 @@ class _TaughtFrom extends StatelessWidget {
                   ),
                   for (final native in natives)
                     _Chip(
-                      text: native.name,
+                      text: nativeName(native),
                       mine: spoken.contains(native.code),
                     ),
                 ],
@@ -507,7 +511,10 @@ class ScriptChoice extends StatelessWidget {
                     children: <Widget>[
                       Text(
                         l10n.pickerLearnScript(
-                          l10n.scriptNameOr(language.script, language.name),
+                          l10n.scriptNameOr(
+                            language.script,
+                            l10n.languageNameOf(language.code, language.name),
+                          ),
                         ),
                         style: theme.textTheme.titleMedium!.copyWith(
                           fontWeight: FontWeight.w600,
@@ -623,7 +630,9 @@ class NativeChoiceField extends StatelessWidget {
               for (final option in options)
                 ButtonSegment<String>(
                   value: option.code,
-                  label: Text(option.name),
+                  label: Text(
+                    l10n.languageNameOf(option.code, option.name),
+                  ),
                 ),
             ],
             selected: <String>{chosen},
@@ -636,6 +645,7 @@ class NativeChoiceField extends StatelessWidget {
       (o) => o.code == chosen,
       orElse: () => options.first,
     );
+    final currentName = l10n.languageNameOf(current.code, current.name);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
@@ -647,8 +657,8 @@ class NativeChoiceField extends StatelessWidget {
         ListTile(
           contentPadding: EdgeInsetsDirectional.zero,
           title: Text(
-            current.name,
-            semanticsLabel: l10n.pickerNativeChoiceLabel(current.name),
+            currentName,
+            semanticsLabel: l10n.pickerNativeChoiceLabel(currentName),
           ),
           subtitle: Text(coverage(l10n, current.progress)),
           trailing: ExcludeSemantics(
@@ -688,7 +698,9 @@ class NativeChoiceField extends StatelessWidget {
                 child: Semantics(
                   header: true,
                   child: Text(
-                    l10n.pickerLearnFrom(language.name),
+                    l10n.pickerLearnFrom(
+                      l10n.languageNameOf(language.code, language.name),
+                    ),
                     style: Theme.of(context).textTheme.titleLarge,
                   ),
                 ),
@@ -696,7 +708,9 @@ class NativeChoiceField extends StatelessWidget {
               for (final option in options)
                 RadioListTile<String>(
                   value: option.code,
-                  title: Text(option.name),
+                  title: Text(
+                    l10n.languageNameOf(option.code, option.name),
+                  ),
                   subtitle: Text(coverage(l10n, option.progress)),
                 ),
             ],
