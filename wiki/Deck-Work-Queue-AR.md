@@ -84,3 +84,13 @@ Merged #2229 (`decks/ar-c-sentences`): `ar-sentences-1` (7 sentences, `ar-7000`.
 - **Culture: 0 of 72, blocked.** A culture card needs the Arabic text with all its vowels, because the reading is the source of the IPA and may not be composed. Arabic Wikipedia text has no vowels; Arabic Wikisource's classical poems are only partly vowelled (checked: Imru' al-Qais, Mu'allaqa); the one fully vowelled text on Wikisource is the Qur'an, not suitable as 72 "culture" cards. Wikimedia's API also rate-limited this container (HTTP 429, retry-after 35 s, honoured; the query then succeeded). A route would be a vowelled Wikisource work, found and checked by a person.
 - **Situations: 12 of 14.** `post` and `emergency` wait for the services and emergencies words to be reviewed in.
 - **Grammar still not built** (no Wiktionary table): future, comparison, pronoun suffixes, relative clauses, conditional clauses, reported speech, number-noun agreement; construct state (unvocalised indefinite and construct forms are the same string).
+
+## 8. Culture pass (2026-12-23)
+
+Culture 0 to 87 of 72. Merged #2367 (`decks/ar-c-culture`): `ar-culture-1..4` (`ar-8000..8086`): stories and writers, music, dress and craft, food, festivals, customs and places. One Sonnet review.
+
+- Method: English Wikipedia's own articles (official dump of 2026-12-01, multistream by byte range; owner's "Yes" to dumps, 2026-12-22) give the Arabic name and the English opening sentence; the reading is from the Wiktionary entry (kaikki.org dump) or the article's own romanisation, made pausal; `ipa` from the engine. This replaces the "vowelled text needed" blocker of section 6: a published romanisation carries the vowels.
+- The Wikipedia API returned HTTP 429 once; it was not called again.
+- Left out: items with no published romanisation (among them dabke, mansaf and qatayef) and 13 whose Arabic name is already a card.
+- For a native speaker: the romanisations made pausal and converted to the course's letters (`docs/review-queue/ar.md`).
+- Proverbs, creators and recommendations already existed; nothing added.
