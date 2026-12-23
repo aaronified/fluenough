@@ -33,3 +33,23 @@ Status (2026-12-08): owner order: Tulu (`tcy`, tracker #1181) to A1, thin, every
 - Branches to delete after merge: `decks/tcy-a1-wave1`.
 
 Lessons: fetch Wiktionary entries as `index.php?action=raw&title=` at 3 s spacing with a User-Agent; the category list page is plain HTML, not the API.
+
+## 5. Completion pass (2026-12-23)
+
+| Measure (app's B1Progress) | Before | After |
+|---|---|---|
+| Words toward B1 | 116 / 2530 (the first wave had lowered planned sizes) | 1013 / 2814 (36%), planned sizes restored |
+| Grammar topics | 0 / 17 | 0 / 17 |
+| Stage | Alpha | Alpha |
+| Culture | 0 / 72 | 72 / 72 |
+
+Merged: #2345 (words from the English Wiktionary and Tulu Wiktionary dumps), #2347 (culture, 23 proverbs from Brigel 1872 on Tulu Wikisource, 8 situation sheets, 1 creator). Wikimedia APIs returned 429, so the official dumps were used. Nothing from Incubator.
+
+| Gap | Reason |
+|---|---|
+| Remaining words | no further Wiktionary entry with an English meaning and a Kannada-script headword (same-meaning duplicates and unsuited entries dropped); Tatoeba showed no Tulu export |
+| Grammar | Wikipedia's Tulu tables are romanised only; Brigel's Wikisource scan is unproofread and its Kannada forms are garbled |
+| Recommendations | a creator needs a birth year and death year or `living`; none of the sourced Tulu film directors or authors has both |
+| More creators | same |
+
+For a Tulu speaker: `docs/review-queue/tcy.md` on decks-live (includes whether ಏಪ, cards tcy-0023 and tcy-9019, means "when" rather than "where"). Branches to delete: `decks/tcy-c-words`, `decks/tcy-c-culture`, `decks/tcy-a1-wave1`.
