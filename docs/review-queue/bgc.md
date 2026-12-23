@@ -11,5 +11,10 @@ Facets a deck builder doubts, for a Haryanvi reviewer. See [README](README.md). 
 | bgc-1143 | bgc-adverbs | form: तावळी is listed under Noun with the gloss "quickly, early"; taught as an adverb; confirm | Sonnet builder (bgc a1 wave 1) | 2026-12-10 |
 | course-wide | bgc-family | scope: three words for "sister" (जीजी, बेबे, भाण) and two for "man/husband" (मरद, भरतार); confirm which are everyday and the forms of address | Sonnet builder (bgc a1 wave 1) | 2026-12-10 |
 | course-wide | all units | older cards: the first words and phrasebook were Claude-written (marked doubtful); confirm their spellings against these Wiktionary entries | Sonnet builder (bgc a1 wave 1) | 2026-12-10 |
-| course-wide | completion pass (bgc-1200 to bgc-1376) | meaning: glosses are Wiktionary's (Haryanvi entries and English translation tables, dump read 2026-12-23), many rural or dialect words; a speaker should confirm them and the part of speech (Wiktionary labels several adjectives as nouns) | Sonnet architect (bgc completion) | 2026-12-23 |
-| bgc-1376 | bgc-geography | form: अंबाला is one of four spellings in Wiktionary's translation table; confirm | Sonnet architect (bgc completion) | 2026-12-23 |
+| course-wide | completion pass (bgc-1200 to bgc-1375) | meaning: glosses are Wiktionary's (Haryanvi entries and English translation tables, dump read 2026-12-23), many rural or dialect words; a speaker should confirm them and the part of speech (Wiktionary labels several adjectives as nouns) | Sonnet architect (bgc completion) | 2026-12-23 |
+| bgc-1375 | bgc-geography | form: अंबाला is one of four spellings in Wiktionary's translation table; confirm | Sonnet architect (bgc completion) | 2026-12-23 |
+
+| card id | unit | facet | concern | raised by | date |
+|---|---|---|---|---|---|
+| bgc-1347 | bgc-questions | meaning | Wiktionary marks this sense as uncertain; confirm the meaning and use. | Sonnet reviewer (#2346) | 2026-12-23 |
+| bgc-1374 | bgc-family | meaning | From the Incubator test Wiktionary (Wt/bgc) only; confirm the word and meaning. | Sonnet reviewer (#2346) | 2026-12-23 |
