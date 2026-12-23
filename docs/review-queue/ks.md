@@ -545,3 +545,8 @@ Questions about a whole unit or the course, and words left out (old table; never
 | unit-level | course-wide | B1 word meanings are shortened dictionary glosses, some long or old-fashioned; check each is natural and current | deck builder, B1 words | 2026-12-23 |
 | unit-level | course-wide | B1 words marked (second word) or (third word) share a meaning with another card; check they are true synonyms in use | deck builder, B1 words | 2026-12-23 |
 | unit-level | course-wide | multiword B1 cards: a word no card teaches is given as its own base, with the reading taken from the card; check which are forms of another word | reviewer, B1 words | 2026-12-23 |
+| ks-16000 | grammar-past-tense | word | مےٚ as "by me" is the builder's gloss of a Wiktionary sentence; no table in the sources gives it | deck builder, grammar | 2026-12-23 |
+| ks-16002 | grammar-past-tense | reading | the engine's reading of a two-sentence example; check آو and آمُت | deck builder, grammar | 2026-12-23 |
+| ks-1382 | grammar-ergative-agreement | note | the past of تُلُن with a feminine thing is تُج in the Wiktionary table; check it | deck builder, grammar | 2026-12-23 |
+| unit-level | course-wide | the past, future, conditional and case tables are Wiktionary template output; a speaker should check them | deck builder, grammar | 2026-12-23 |
+| unit-level | course-wide | situation sheets: the choice of cards for each scene is unchecked | deck builder, grammar | 2026-12-23 |
