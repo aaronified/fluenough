@@ -530,7 +530,7 @@ Questions about a whole unit or the course, and words left out (old table; never
 | ks-11018 | abstract-words | reading | engine reading am̐g differs from Wiktionary romanisation ang | deck builder, B1 words | 2026-12-23 |
 | ks-10876 | relationships | reading | engine reading ạ̄hī differs from Wiktionary romanisation ạ̄hy | deck builder, B1 words | 2026-12-23 |
 | ks-10556 | nature | reading | engine reading zav differs from Wiktionary romanisation zuv | deck builder, B1 words | 2026-12-23 |
-| ks-11059 | abstract-words | reading | engine reading śiv differs from Wiktionary romanisation śiw | deck builder, B1 words | 2026-12-23 |
+| ks-11059 | festivals | reading | engine reading śiv differs from Wiktionary romanisation śiw | deck builder, B1 words | 2026-12-23 |
 | ks-10723 | feelings | reading | engine reading khyamā differs from Wiktionary romanisation khæmā | deck builder, B1 words | 2026-12-23 |
 | ks-10592 | nature | reading | engine reading lvv differs from Wiktionary romanisation lōv | deck builder, B1 words | 2026-12-23 |
 | ks-10160 | body | reading | engine reading muś differs from Wiktionary romanisation miś | deck builder, B1 words | 2026-12-23 |
@@ -540,7 +540,6 @@ Questions about a whole unit or the course, and words left out (old table; never
 | ks-10603 | nature | reading | engine reading hōm̐k differs from Wiktionary romanisation hōnk | deck builder, B1 words | 2026-12-23 |
 | ks-10408 | hobbies | reading | engine reading vuph differs from Wiktionary romanisation wuph | deck builder, B1 words | 2026-12-23 |
 | ks-10305 | shopping | reading | engine reading mọl differs from Wiktionary romanisation mwal | deck builder, B1 words | 2026-12-23 |
-| ks-10829 | arts | reading | engine reading pāthụnāvun differs from Wiktionary romanisation pāthun | deck builder, B1 words | 2026-12-23 |
 | ks-11075 | abstract-words | reading | engine reading vọndụ differs from Wiktionary romanisation wwaṃdụ | deck builder, B1 words | 2026-12-23 |
 | unit-level | course-wide | 8 B1 word cards have no full vowel marks; their reading is Wiktionary's romanisation, so check reading and IPA | deck builder, B1 words | 2026-12-23 |
 | unit-level | course-wide | B1 word meanings are shortened dictionary glosses, some long or old-fashioned; check each is natural and current | deck builder, B1 words | 2026-12-23 |

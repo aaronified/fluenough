@@ -1,5 +1,5 @@
 # Kashmiri B1 word unit housing. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
-# Written 5 of 46 planned words.
+# Written 6 of 46 planned words.
 schema: 1
 id: "ks-housing"
 part: "core"
@@ -68,4 +68,17 @@ cards:
     gender: "f"
     notes:
       - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10826"
+    target: "ہال"
+    target_scripts: { devanagari: "हाल्" }
+    reading: "hāl"
+    ipa: "haːl"
+    phonetic: "[haːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
     bases: "self"

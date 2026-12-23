@@ -1,5 +1,5 @@
 # Kashmiri B1 word unit festivals. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
-# Written 25 of 41 planned words.
+# Written 24 of 41 planned words.
 schema: 1
 id: "ks-festivals"
 part: "core"
@@ -89,16 +89,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
-  - id: "ks-10277"
-    target: "روز"
-    reading: "rōz"
-    ipa: "roːz"
-    phonetic: "[roːz]"
-    phonetic_source: "rules"
-    pos: "noun"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
   - id: "ks-10278"
     target: "روزٕ تھَوُن"
     reading: "rōzụ thavun"
@@ -141,18 +131,6 @@ cards:
     pos: "noun"
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
-  - id: "ks-10282"
-    target: "شۆکُروار"
-    reading: "śokurvār"
-    ipa: "ʃokurʋaːr"
-    phonetic: "[ʃokʊrʋaːr]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "f"
-    notes:
-      - { id: "n1", kind: "note" }
-      - { id: "n2", kind: "note" }
     bases: "self"
   - id: "ks-10283"
     target: "فاقہٕ"
@@ -282,6 +260,19 @@ cards:
     reading: "karbalā"
     ipa: "karbalaː"
     phonetic: "[kɐrbɐlaː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11059"
+    target: "شِو"
+    target_scripts: { devanagari: "शिव" }
+    reading: "śiv"
+    ipa: "ʃiʋ"
+    phonetic: "[ʃɪʋ]"
     phonetic_source: "rules"
     pos: "noun"
     gender: "m"

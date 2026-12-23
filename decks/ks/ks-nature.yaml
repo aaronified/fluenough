@@ -1,5 +1,5 @@
 # Kashmiri B1 word unit nature. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
-# Written 102 of 56 planned words.
+# Written 98 of 56 planned words.
 schema: 1
 id: "ks-nature"
 part: "core"
@@ -22,18 +22,6 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "note" }
-    bases: "self"
-  - id: "ks-10515"
-    target: "اَختابہٕ"
-    reading: "ak͟htābụ"
-    ipa: "axt̪aːbɨ"
-    phonetic: "[ɐxt̪aːbɪ̈]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "m"
-    notes:
-      - { id: "n1", kind: "note" }
-      - { id: "n2", kind: "behaviour" }
     bases: "self"
   - id: "ks-10516"
     target: "اَسمٲنؠ أنٛز"
@@ -406,17 +394,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
-  - id: "ks-10547"
-    target: "خَنٛدَق"
-    reading: "k͟ham̐daq"
-    ipa: "xãd̪aq"
-    phonetic: "[xɐ̃d̪ɐq]"
-    phonetic_source: "rules"
-    pos: "noun"
-    notes:
-      - { id: "n1", kind: "note" }
-      - { id: "n2", kind: "note" }
-    bases: "self"
   - id: "ks-10548"
     target: "خۄڈٕ کیٛۆم"
     reading: "k͟họḍụ kyom"
@@ -424,18 +401,6 @@ cards:
     phonetic: "[xɔɖɪ̈ kʲom]"
     phonetic_source: "rules"
     pos: "noun"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
-  - id: "ks-10549"
-    target: "درٛامُن"
-    target_scripts: { devanagari: "द्रामुन" }
-    reading: "drāmun"
-    ipa: "d̪raːmun"
-    phonetic: "[d̪raːmʊn]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "m"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
@@ -681,17 +646,6 @@ cards:
       - { id: "n2", kind: "behaviour" }
       - { id: "n3", kind: "note" }
     bases: "self"
-  - id: "ks-10570"
-    target: "سٔنٛگیٖن"
-    reading: "sạm̐gīn"
-    ipa: "sə̃ɡiːn"
-    phonetic: "[sə̃ɡiːn]"
-    phonetic_source: "rules"
-    pos: "adv"
-    notes:
-      - { id: "n1", kind: "note" }
-      - { id: "n2", kind: "usage" }
-    bases: "self"
   - id: "ks-10571"
     target: "سۄژَل"
     target_scripts: { devanagari: "स्वच़ल" }
@@ -735,16 +689,6 @@ cards:
     phonetic_source: "rules"
     pos: "noun"
     gender: "f"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
-  - id: "ks-10575"
-    target: "فیٖلڈِنٛگ کَرٕنؠ"
-    reading: "fīlḍim̐g karụn'"
-    ipa: "fiːlɖĩɡ karɨnʲ"
-    phonetic: "[fiːlɖɪ̃ɡ kɐrɪ̈nʲ]"
-    phonetic_source: "rules"
-    pos: "verb"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
@@ -1199,11 +1143,23 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
     bases: "self"
-  - id: "ks-10615"
-    target: "رَو"
-    reading: "rav"
-    ipa: "raʋ"
-    phonetic: "[rɐʋ]"
+  - id: "ks-10834"
+    target: "پادَر سٕہہ"
+    reading: "pādar sụh"
+    ipa: "paːd̪ar sɨh"
+    phonetic: "[paːd̪ɐr sɪ̈h]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10860"
+    target: "شۆکُر"
+    target_scripts: { devanagari: "शॊकुर" }
+    reading: "śokur"
+    ipa: "ʃokur"
+    phonetic: "[ʃokʊr]"
     phonetic_source: "rules"
     pos: "noun"
     gender: "m"

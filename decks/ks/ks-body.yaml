@@ -1,5 +1,5 @@
 # Kashmiri A1 wave 2b (unit body). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
-# Written 31 of 30 planned words. The pack has no head, back, belly, neck, knee or nail. Skipped: a second word for tear (اوٚش), two other spellings of eyebrow and heart, skin or hide (ژَم), shoulder blade, bearded. Cards for a feminine noun have no derived example: the pack gives only the masculine singular present of the verb to be.
+# Written 43 of 30 planned words. The pack has no head, back, belly, neck, knee or nail. Skipped: a second word for tear (اوٚش), two other spellings of eyebrow and heart, skin or hide (ژَم), shoulder blade, bearded. Cards for a feminine noun have no derived example: the pack gives only the masculine singular present of the verb to be.
 schema: 1
 id: "ks-body"
 part: "core"
@@ -682,27 +682,6 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
     bases: "self"
-  - id: "ks-10152"
-    target: "پوو"
-    reading: "pvv"
-    ipa: "pʋʋ"
-    phonetic: "[pʋʋ]"
-    phonetic_source: "rules"
-    pos: "noun"
-    notes:
-      - { id: "n1", kind: "note" }
-      - { id: "n2", kind: "usage" }
-    bases: "self"
-  - id: "ks-10153"
-    target: "پۆہ"
-    reading: "poh"
-    ipa: "poh"
-    phonetic: "[poh]"
-    phonetic_source: "rules"
-    pos: "noun"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
   - id: "ks-10154"
     target: "پھیٛۆک"
     reading: "phyok"
@@ -737,16 +716,6 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "usage" }
-    bases: "self"
-  - id: "ks-10157"
-    target: "دِیٛل"
-    reading: "diyl"
-    ipa: "d̪ijl"
-    phonetic: "[d̪ɪjl]"
-    phonetic_source: "rules"
-    pos: "noun"
-    notes:
-      - { id: "n1", kind: "note" }
     bases: "self"
   - id: "ks-10158"
     target: "ژِپِنؠ"
@@ -827,4 +796,15 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10201"
+    target: "جَتھ"
+    reading: "jath"
+    ipa: "d͡ʒat̪ʰ"
+    phonetic: "[d͡ʒɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
     bases: "self"

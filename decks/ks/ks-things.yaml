@@ -1,5 +1,5 @@
 # Kashmiri A1 wave 2b (unit things). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
-# Written 30 of 42 planned words. The pack has no phone, bag, plate, spoon, knife, bottle, bed or mirror. One word per concept: book is کِتاب (also پوٗتھ and پوٗتھؠ), cup is کَپ (also پیالہٕ), wood is لٔکٕر (also ۂٹ). A hat, a shoe and a button are taught in the clothes unit. Skipped: rifle and shield (weapons), a large basket (پٔج), a skewer, chloroform, a large sheet (وَتُن).
+# Written 54 of 42 planned words. The pack has no phone, bag, plate, spoon, knife, bottle, bed or mirror. One word per concept: book is کِتاب (also پوٗتھ and پوٗتھؠ), cup is کَپ (also پیالہٕ), wood is لٔکٕر (also ۂٹ). A hat, a shoe and a button are taught in the clothes unit. Skipped: rifle and shield (weapons), a large basket (پٔج), a skewer, chloroform, a large sheet (وَتُن).
 schema: 1
 id: "ks-things"
 part: "core"
@@ -830,15 +830,36 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
-  - id: "ks-10189"
-    target: "ژٕمُر"
-    reading: "ċụmur"
-    ipa: "t͡sɨmur"
-    phonetic: "[t͡sɪ̈mʊr]"
+  - id: "ks-10152"
+    target: "پوو"
+    reading: "pvv"
+    ipa: "pʋʋ"
+    phonetic: "[pʋʋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+    bases: "self"
+  - id: "ks-10153"
+    target: "پۆہ"
+    reading: "poh"
+    ipa: "poh"
+    phonetic: "[poh]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10766"
+    target: "ڈٟس"
+    target_scripts: { devanagari: "डॗस" }
+    reading: "ḍụ̄s"
+    ipa: "ɖɨːs"
+    phonetic: "[ɖɨːs]"
     phonetic_source: "rules"
     pos: "noun"
     gender: "m"
     notes:
       - { id: "n1", kind: "note" }
-      - { id: "n2", kind: "note" }
     bases: "self"

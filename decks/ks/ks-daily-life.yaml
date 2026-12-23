@@ -1,5 +1,5 @@
 # Kashmiri B1 word unit daily-life. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
-# Written 7 of 8 planned words.
+# Written 4 of 8 planned words.
 schema: 1
 id: "ks-daily-life"
 part: "core"
@@ -43,18 +43,6 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
     bases: "self"
-  - id: "ks-10208"
-    target: "زامَن"
-    target_scripts: { devanagari: "ज़ामन" }
-    reading: "zāman"
-    ipa: "zaːman"
-    phonetic: "[zaːmɐn]"
-    phonetic_source: "rules"
-    pos: "verb"
-    notes:
-      - { id: "n1", kind: "note" }
-      - { id: "n2", kind: "note" }
-    bases: "self"
   - id: "ks-10209"
     target: "طَش"
     target_scripts: { devanagari: "तश" }
@@ -67,24 +55,4 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
-    bases: "self"
-  - id: "ks-10210"
-    target: "نؠثٕر"
-    reading: "nyasụr"
-    ipa: "nʲasɨr"
-    phonetic: "[nʲɐsɪ̈r]"
-    phonetic_source: "rules"
-    pos: "verb"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
-  - id: "ks-10211"
-    target: "نِندٕر"
-    reading: "nindụr"
-    ipa: "nind̪ɨr"
-    phonetic: "[nɪnd̪ɪ̈r]"
-    phonetic_source: "rules"
-    pos: "verb"
-    notes:
-      - { id: "n1", kind: "note" }
     bases: "self"

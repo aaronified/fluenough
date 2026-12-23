@@ -1,5 +1,5 @@
 # Kashmiri B1 word unit school. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
-# Written 53 of 57 planned words.
+# Written 57 of 57 planned words.
 schema: 1
 id: "ks-school"
 part: "core"
@@ -619,11 +619,59 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
-  - id: "ks-10402"
-    target: "بِہٲرؠ"
-    reading: "bihạ̄r'"
-    ipa: "bihəːrʲ"
-    phonetic: "[bɪhəːrʲ]"
+  - id: "ks-10919"
+    target: "ماجہِ زؠو"
+    reading: "māji zyav"
+    ipa: "maːd͡ʒi zʲaʋ"
+    phonetic: "[maːd͡ʒɪ zʲɐʋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10420"
+    target: "پۆرمُت"
+    reading: "pormut"
+    ipa: "pormut̪"
+    phonetic: "[pormʊt̪]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-11055"
+    target: "سۄر"
+    reading: "sọr"
+    ipa: "sɔr"
+    phonetic: "[sɔr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10748"
+    target: "باوُت"
+    target_scripts: { devanagari: "बावुत" }
+    reading: "bāvut"
+    ipa: "baːʋut̪"
+    phonetic: "[baːʋʊt̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-10637"
+    target: "ژاٹھ"
+    target_scripts: { devanagari: "च़ाठ्" }
+    reading: "ċāṭh"
+    ipa: "t͡saːʈʰ"
+    phonetic: "[t͡saːʈʰ]"
     phonetic_source: "rules"
     pos: "noun"
     gender: "m"

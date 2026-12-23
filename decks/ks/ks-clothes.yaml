@@ -1,5 +1,5 @@
 # Kashmiri A1 wave 2b (unit clothes). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
-# Written 8 of 28 planned words. The pack has no shirt, trousers, scarf, shawl, socks, belt, ring, bag or wool. The cap, the shoe and the button are here, not in the things unit, where the first pass had put them. Skipped: a strip of cloth (دٔج) and a bundle of rags (ترٛوٛنٛگ, the engine cannot read it).
+# Written 12 of 28 planned words. The pack has no shirt, trousers, scarf, shawl, socks, belt, ring, bag or wool. The cap, the shoe and the button are here, not in the things unit, where the first pass had put them. Skipped: a strip of cloth (دٔج) and a bundle of rags (ترٛوٛنٛگ, the engine cannot read it).
 schema: 1
 id: "ks-clothes"
 part: "core"
@@ -200,29 +200,6 @@ cards:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
     bases: "self"
-  - id: "ks-10200"
-    target: "تٕژھ"
-    reading: "tụċh"
-    ipa: "t̪ɨt͡sʰ"
-    phonetic: "[t̪ɪ̈t͡sʰ]"
-    phonetic_source: "rules"
-    pos: "noun"
-    gender: "f"
-    notes:
-      - { id: "n1", kind: "note" }
-      - { id: "n2", kind: "note" }
-    bases: "self"
-  - id: "ks-10201"
-    target: "جَتھ"
-    reading: "jath"
-    ipa: "d͡ʒat̪ʰ"
-    phonetic: "[d͡ʒɐt̪ʰ]"
-    phonetic_source: "rules"
-    pos: "noun"
-    notes:
-      - { id: "n1", kind: "note" }
-      - { id: "n2", kind: "usage" }
-    bases: "self"
   - id: "ks-10202"
     target: "چَپٕنؠ"
     reading: "capụn'"
@@ -230,17 +207,6 @@ cards:
     phonetic: "[t͡ʃɐpɪ̈nʲ]"
     phonetic_source: "rules"
     pos: "noun"
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
-  - id: "ks-10203"
-    target: "چھۆت"
-    target_scripts: { devanagari: "छॊत" }
-    reading: "chot"
-    ipa: "t͡ʃʰot̪"
-    phonetic: "[t͡ʃʰot̪]"
-    phonetic_source: "rules"
-    pos: "adj"
     notes:
       - { id: "n1", kind: "note" }
     bases: "self"
