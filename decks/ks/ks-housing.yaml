@@ -1,0 +1,61 @@
+# Kashmiri B1 word unit housing. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 5 of 46 planned words.
+schema: 1
+id: "ks-housing"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "housing"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10943"
+    target: "ڈیٖڈؠ"
+    reading: "ḍīḍ'"
+    ipa: "ɖiːɖʲ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10944"
+    target: "لٔر"
+    reading: "lạr"
+    ipa: "lər"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-10945"
+    target: "مَکان"
+    target_scripts: { devanagari: "मकान" }
+    reading: "makān"
+    ipa: "makaːn"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10946"
+    target: "ووٗر"
+    target_scripts: { devanagari: "वूर" }
+    reading: "vūr"
+    ipa: "ʋuːr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10947"
+    target: "ہیر"
+    reading: "hēr"
+    ipa: "heːr"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

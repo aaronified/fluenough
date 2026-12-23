@@ -1,0 +1,114 @@
+# Kashmiri B1 word unit shopping. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 11 of 57 planned words.
+schema: 1
+id: "ks-shopping"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "shopping"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10295"
+    target: "بٔنٛزرَن"
+    reading: "bạm̐zran"
+    ipa: "bə̃zran"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10296"
+    target: "دارُن"
+    target_scripts: { devanagari: "दारुन" }
+    reading: "dārun"
+    ipa: "d̪aːrun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10297"
+    target: "درٛۄجَر"
+    reading: "drọjar"
+    ipa: "d̪rɔd͡ʒar"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10298"
+    target: "درٛۄگُن"
+    reading: "drọgun"
+    ipa: "d̪rɔɡun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10299"
+    target: "سرٛۄجَر"
+    reading: "srọjar"
+    ipa: "srɔd͡ʒar"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10300"
+    target: "سرٛۄگُن"
+    reading: "srọgun"
+    ipa: "srɔɡun"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10301"
+    target: "مۄلُل"
+    target_scripts: { devanagari: "म्वलुल" }
+    reading: "mọlul"
+    ipa: "mɔlul"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10302"
+    target: "ناس"
+    target_scripts: { devanagari: "नास" }
+    reading: "nās"
+    ipa: "naːs"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10303"
+    target: "وان"
+    target_scripts: { devanagari: "वान" }
+    reading: "vān"
+    ipa: "ʋaːn"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10304"
+    target: "وٲنؠ"
+    reading: "vạ̄n'"
+    ipa: "ʋəːnʲ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10305"
+    target: "مۄل"
+    target_scripts: { devanagari: "म्वल" }
+    reading: "mọl"
+    ipa: "mɔl"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

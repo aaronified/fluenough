@@ -1,0 +1,69 @@
+# Kashmiri B1 word unit help. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 6 of 6 planned words.
+schema: 1
+id: "ks-help"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "help"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10344"
+    target: "آلَو"
+    reading: "ālav"
+    ipa: "aːlaʋ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10345"
+    target: "آواز"
+    target_scripts: { devanagari: "आवाज़" }
+    reading: "āvāz"
+    ipa: "aːʋaːz"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10346"
+    target: "تۄحفہٕ"
+    reading: "tọhfụ"
+    ipa: "t̪ɔhfɨ"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10347"
+    target: "خۄش آمدید"
+    reading: "k͟họś āmdēd"
+    ipa: "xɔʃ aːmd̪eːd̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10348"
+    target: "ناد"
+    reading: "nād"
+    ipa: "naːd̪"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10349"
+    target: "نَمَسکار"
+    target_scripts: { devanagari: "नमस्कार" }
+    reading: "namaskār"
+    ipa: "namaskaːr"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"

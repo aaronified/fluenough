@@ -1,0 +1,114 @@
+# Kashmiri B1 word unit environment. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 10 of 56 planned words.
+schema: 1
+id: "ks-environment"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "environment"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10789"
+    target: "بُتہٕ راتھ"
+    target_scripts: { devanagari: "बुतॖराथ" }
+    reading: "butụ rāth"
+    ipa: "but̪ɨ raːt̪ʰ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "usage" }
+      - { id: "n4", kind: "note" }
+    bases: "self"
+  - id: "ks-10790"
+    target: "پَل"
+    reading: "pal"
+    ipa: "pal"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10791"
+    target: "درٛاگ"
+    target_scripts: { devanagari: "द्राग" }
+    reading: "drāg"
+    ipa: "d̪raːɡ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10792"
+    target: "رَب"
+    target_scripts: { devanagari: "रब" }
+    reading: "rab"
+    ipa: "rab"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10793"
+    target: "ژھۄٹھ"
+    reading: "ċhọṭh"
+    ipa: "t͡sʰɔʈʰ"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10794"
+    target: "گۆد"
+    reading: "god"
+    ipa: "ɡod̪"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-10795"
+    target: "لَژھ"
+    reading: "laċh"
+    ipa: "lat͡sʰ"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10796"
+    target: "مَل"
+    target_scripts: { devanagari: "मल" }
+    reading: "mal"
+    ipa: "mal"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10797"
+    target: "نَب"
+    target_scripts: { devanagari: "नब" }
+    reading: "nab"
+    ipa: "nab"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10798"
+    target: "ہام"
+    target_scripts: { devanagari: "हाम" }
+    reading: "hām"
+    ipa: "haːm"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
