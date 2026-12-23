@@ -232,11 +232,7 @@ class DeckTile extends StatelessWidget {
     }
     return entry.bundled
         ? l10n.deckMeta(name, language.iso639_3, entry.itemCount)
-        : l10n.deckMetaImported(
-            name,
-            language.iso639_3,
-            entry.itemCount,
-          );
+        : l10n.deckMetaImported(name, language.iso639_3, entry.itemCount);
   }
 
   @override

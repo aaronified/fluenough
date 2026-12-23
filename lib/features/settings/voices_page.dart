@@ -852,7 +852,9 @@ class LanguageVoiceCard extends StatelessWidget {
             else if (say != null)
               Semantics(
                 button: true,
-                label: l10n.voicesPlayLabel(l10n.languageNameOf(language.code, language.name)),
+                label: l10n.voicesPlayLabel(
+                  l10n.languageNameOf(language.code, language.name),
+                ),
                 excludeSemantics: true,
                 onTap: () => onPlay(say),
                 child: FilledButton.tonalIcon(
@@ -924,7 +926,9 @@ class LanguageVoiceCard extends StatelessWidget {
             else
               Semantics(
                 button: true,
-                label: l10n.voicesSayLabel(l10n.languageNameOf(language.code, language.name)),
+                label: l10n.voicesSayLabel(
+                  l10n.languageNameOf(language.code, language.name),
+                ),
                 excludeSemantics: true,
                 onTap: onSay,
                 child: FilledButton.tonalIcon(
@@ -1019,7 +1023,9 @@ class _AiListenerRow extends StatelessWidget {
             switch (state.phase) {
               AsrInstallPhase.downloading => Semantics(
                 button: true,
-                label: l10n.voicesAiCancelLabel(l10n.languageNameOf(language.code, language.name)),
+                label: l10n.voicesAiCancelLabel(
+                  l10n.languageNameOf(language.code, language.name),
+                ),
                 excludeSemantics: true,
                 onTap: onCancel,
                 child: OutlinedButton(
@@ -1030,7 +1036,9 @@ class _AiListenerRow extends StatelessWidget {
               ),
               AsrInstallPhase.installed => Semantics(
                 button: true,
-                label: l10n.voicesAiRemoveLabel(l10n.languageNameOf(language.code, language.name)),
+                label: l10n.voicesAiRemoveLabel(
+                  l10n.languageNameOf(language.code, language.name),
+                ),
                 excludeSemantics: true,
                 onTap: onRemove,
                 child: OutlinedButton(

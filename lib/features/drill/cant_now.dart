@@ -38,7 +38,11 @@ class CantNowButton extends StatelessWidget {
             ),
             ListTile(
               leading: const Icon(Icons.translate),
-              title: Text(l10n.cantNowOffFor(l10n.languageNameOf(language.code, language.name))),
+              title: Text(
+                l10n.cantNowOffFor(
+                  l10n.languageNameOf(language.code, language.name),
+                ),
+              ),
               onTap: () => Navigator.of(context).pop(_Choice.offForLanguage),
             ),
             ListTile(

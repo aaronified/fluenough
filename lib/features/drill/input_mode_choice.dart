@@ -54,7 +54,10 @@ class InputModeChoice extends StatelessWidget {
             SegmentOption<String>(
               value: script,
               label: l10n.drillInputScript(
-                l10n.scriptNameOr(script, l10n.languageNameOf(language.code, language.name)),
+                l10n.scriptNameOr(
+                  script,
+                  l10n.languageNameOf(language.code, language.name),
+                ),
               ),
               leading: TargetText(
                 _glyph(script),

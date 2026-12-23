@@ -79,10 +79,8 @@ class SecondSpeakerStepView extends StatelessWidget {
       context,
       card: card,
       facet: step.facet,
-      languageName: AppLocalizations.of(context)!.languageNameOf(
-        deck.language.code,
-        deck.language.name,
-      ),
+      languageName: AppLocalizations.of(context)!
+          .languageNameOf(deck.language.code, deck.language.name),
       current: FacetAnswer.flagged(step.tags.toSet()),
     );
     if (answer == null || !context.mounted) return;

@@ -630,9 +630,7 @@ class NativeChoiceField extends StatelessWidget {
               for (final option in options)
                 ButtonSegment<String>(
                   value: option.code,
-                  label: Text(
-                    l10n.languageNameOf(option.code, option.name),
-                  ),
+                  label: Text(l10n.languageNameOf(option.code, option.name)),
                 ),
             ],
             selected: <String>{chosen},
@@ -708,9 +706,7 @@ class NativeChoiceField extends StatelessWidget {
               for (final option in options)
                 RadioListTile<String>(
                   value: option.code,
-                  title: Text(
-                    l10n.languageNameOf(option.code, option.name),
-                  ),
+                  title: Text(l10n.languageNameOf(option.code, option.name)),
                   subtitle: Text(coverage(l10n, option.progress)),
                 ),
             ],

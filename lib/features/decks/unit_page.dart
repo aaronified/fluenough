@@ -142,7 +142,11 @@ class _UnitPageState extends State<UnitPage> {
         return AlertDialog(
           icon: const Icon(Icons.fact_check_outlined),
           title: Text(l10n.reviewFirstTitle),
-          content: Text(l10n.reviewFirstBody(l10n.languageNameOf(language.code, language.name))),
+          content: Text(
+            l10n.reviewFirstBody(
+              l10n.languageNameOf(language.code, language.name),
+            ),
+          ),
           actions: <Widget>[
             TextButton(
               onPressed: () => Navigator.of(context).pop(false),

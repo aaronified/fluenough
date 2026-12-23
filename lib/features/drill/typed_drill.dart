@@ -289,7 +289,10 @@ class _TypedDrillState extends State<TypedDrill> {
     if (translit) return l10n.drillTypeLatin(_exampleReading());
     return language.needsReading
         ? l10n.drillTypeInScript(
-            l10n.scriptNameOr(language.script, l10n.languageNameOf(language.code, language.name)),
+            l10n.scriptNameOr(
+              language.script,
+              l10n.languageNameOf(language.code, language.name),
+            ),
           )
         : l10n.drillTypeIn(l10n.languageNameOf(language.code, language.name));
   }

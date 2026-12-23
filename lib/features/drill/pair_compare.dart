@@ -592,14 +592,22 @@ class _PairCompareState extends State<PairCompare> {
         spacing: 8,
         children: <Widget>[
           _label(l10n.pairSayOne),
-          Text(onlineAskText(l10n, l10n.languageNameOf(language.code, language.name)), style: help),
+          Text(
+            onlineAskText(
+              l10n,
+              l10n.languageNameOf(language.code, language.name),
+            ),
+            style: help,
+          ),
           FilledButton(
             onPressed: () {
               _state.settings.allowOnlineSpeech(language.code, true);
               _listen();
             },
             child: Text(
-              l10n.drillOnlineAllow(l10n.languageNameOf(language.code, language.name)),
+              l10n.drillOnlineAllow(
+                l10n.languageNameOf(language.code, language.name),
+              ),
               textAlign: TextAlign.center,
             ),
           ),

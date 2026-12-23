@@ -234,7 +234,10 @@ class SpeakingDrill extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
         Text(
-          onlineAskText(l10n, l10n.languageNameOf(language.code, language.name)),
+          onlineAskText(
+            l10n,
+            l10n.languageNameOf(language.code, language.name),
+          ),
           textAlign: TextAlign.center,
           style: theme.textTheme.bodyLarge,
         ),
@@ -245,7 +248,9 @@ class SpeakingDrill extends StatelessWidget {
             session.listen();
           },
           child: Text(
-            l10n.drillOnlineAllow(l10n.languageNameOf(language.code, language.name)),
+            l10n.drillOnlineAllow(
+              l10n.languageNameOf(language.code, language.name),
+            ),
             textAlign: TextAlign.center,
           ),
         ),

@@ -263,9 +263,7 @@ class _LanguageBarState extends State<LanguageBar>
     final l10n = AppLocalizations.of(context)!;
     SemanticsService.sendAnnouncement(
       View.of(context),
-      l10n.languageMenuLabel(
-        l10n.languageNameOf(language.code, language.name),
-      ),
+      l10n.languageMenuLabel(l10n.languageNameOf(language.code, language.name)),
       Directionality.of(context),
     );
   }

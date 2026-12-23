@@ -201,7 +201,9 @@ class _SpeechTestSheetState extends State<SpeechTestSheet> {
               Semantics(
                 header: true,
                 child: Text(
-                  l10n.voicesSayLabel(l10n.languageNameOf(language.code, language.name)),
+                  l10n.voicesSayLabel(
+                    l10n.languageNameOf(language.code, language.name),
+                  ),
                   style: theme.textTheme.titleLarge,
                 ),
               ),
@@ -432,7 +434,10 @@ class _SpeechTestSheetState extends State<SpeechTestSheet> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
         Text(
-          onlineAskText(l10n, l10n.languageNameOf(language.code, language.name)),
+          onlineAskText(
+            l10n,
+            l10n.languageNameOf(language.code, language.name),
+          ),
           textAlign: TextAlign.center,
           style: theme.textTheme.bodyLarge,
         ),
@@ -443,7 +448,9 @@ class _SpeechTestSheetState extends State<SpeechTestSheet> {
             _listen(_for);
           },
           child: Text(
-            l10n.drillOnlineAllow(l10n.languageNameOf(language.code, language.name)),
+            l10n.drillOnlineAllow(
+              l10n.languageNameOf(language.code, language.name),
+            ),
             textAlign: TextAlign.center,
           ),
         ),

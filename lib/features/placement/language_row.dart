@@ -164,8 +164,7 @@ class LanguageRow extends StatelessWidget {
     final name = l10n.languageNameOf(language.code, language.name);
     final names = <String>[
       name,
-      if (language.ownName case final own?
-          when own.isNotEmpty && own != name)
+      if (language.ownName case final own? when own.isNotEmpty && own != name)
         own,
     ];
     final label = <String>[

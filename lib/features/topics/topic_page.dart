@@ -132,10 +132,7 @@ class _TopicPageState extends State<TopicPage> {
     final drillable = ids.isEmpty
         ? 0
         : _drillCount(state, language, ids, fresh);
-    final languageName = l10n.languageNameOf(
-      language,
-      info?.name ?? language,
-    );
+    final languageName = l10n.languageNameOf(language, info?.name ?? language);
     final kind = switch (topic.kind) {
       TopicKind.grammar => l10n.topicKindGrammar,
       TopicKind.verbs => l10n.topicKindVerbs,

@@ -1059,10 +1059,7 @@ class _HitTile extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final hit = this.hit;
-    final language = l10n.languageNameOf(
-      hit.language.code,
-      hit.language.name,
-    );
+    final language = l10n.languageNameOf(hit.language.code, hit.language.name);
     final (
       String title,
       String line,

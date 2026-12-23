@@ -75,10 +75,7 @@ class AppLanguagePicker extends StatelessWidget {
     final items = <DropdownMenuItem<Locale?>>[
       if (followPhone)
         DropdownMenuItem<Locale?>(
-          child: Text(
-            l10n.appLanguageSystem,
-            overflow: TextOverflow.ellipsis,
-          ),
+          child: Text(l10n.appLanguageSystem, overflow: TextOverflow.ellipsis),
         ),
       for (final locale in AppLocalizations.supportedLocales)
         DropdownMenuItem<Locale?>(

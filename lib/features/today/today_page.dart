@@ -405,10 +405,7 @@ class _TodayFactCard extends StatelessWidget {
               children: <Widget>[
                 Text(
                   l10n.todayFactFor(
-                    l10n.languageNameOf(
-                      fact.language.code,
-                      fact.language.name,
-                    ),
+                    l10n.languageNameOf(fact.language.code, fact.language.name),
                   ),
                   style: theme.textTheme.sectionTitle,
                 ),

@@ -193,8 +193,7 @@ class ActivitiesPage extends StatelessWidget {
     ];
     String names(bool Function(LanguageInfo) lacks) => <String>[
       for (final language in learned)
-        if (lacks(language))
-          l10n.languageNameOf(language.code, language.name),
+        if (lacks(language)) l10n.languageNameOf(language.code, language.name),
     ].join(l10n.commonListSeparator);
     if (skill.needsVoice) {
       final missing = names((l) => state.voiceStatus(l) == VoiceStatus.missing);
