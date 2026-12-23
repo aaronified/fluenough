@@ -206,22 +206,26 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Quechua on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "qu-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["qu-daily-life", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Quechua on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Quechua on the theme a day" } }
-  - planned: { id: "qu-weather", theme: "weather", words: 46 }
+  - decks: ["qu-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Quechua on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Quechua on the theme weather" } }
-  - planned: { id: "qu-calendar", theme: "calendar", words: 15 }
+  - decks: ["qu-calendar", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Quechua on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Quechua on the theme calendar" } }
-  - planned: { id: "qu-festivals", theme: "festivals", words: 41 }
+  - decks: ["qu-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Quechua on the theme festivals" } }
     reading_passages:
@@ -231,17 +235,20 @@ units:
       - { id: "grammar-cases-heard", text: { "en": "A short spoken passage in Quechua showing case suffixes" } }
     reading_passages:
       - { id: "grammar-cases-text", text: { "en": "A short written text in Quechua showing case suffixes" } }
-  - planned: { id: "qu-shopping", theme: "shopping", words: 57 }
+  - decks: ["qu-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Quechua on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Quechua on the theme shopping" } }
-  - planned: { id: "qu-illness", theme: "illness", words: 51 }
+  - decks: ["qu-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Quechua on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Quechua on the theme illness" } }
-  - planned: { id: "qu-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["qu-eating-out", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Quechua on the theme eating out" } }
     reading_passages:
@@ -251,17 +258,20 @@ units:
       - { id: "grammar-evidentials-heard", text: { "en": "A short spoken passage in Quechua showing evidentials" } }
     reading_passages:
       - { id: "grammar-evidentials-text", text: { "en": "A short written text in Quechua showing evidentials" } }
-  - planned: { id: "qu-cooking", theme: "cooking", words: 51 }
+  - decks: ["qu-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Quechua on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Quechua on the theme cooking" } }
-  - planned: { id: "qu-help", theme: "help", words: 6 }
+  - decks: ["qu-help", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Quechua on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Quechua on the theme help" } }
-  - planned: { id: "qu-school", theme: "school", words: 57 }
+  - decks: ["qu-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Quechua on the theme school" } }
     reading_passages:
@@ -271,22 +281,26 @@ units:
       - { id: "grammar-tenses-heard", text: { "en": "A short spoken passage in Quechua showing tenses" } }
     reading_passages:
       - { id: "grammar-tenses-text", text: { "en": "A short written text in Quechua showing tenses" } }
-  - planned: { id: "qu-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["qu-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Quechua on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Quechua on the theme hobbies" } }
-  - planned: { id: "qu-chores", theme: "chores", words: 46 }
+  - decks: ["qu-chores", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Quechua on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Quechua on the theme chores" } }
-  - planned: { id: "qu-appearance", theme: "appearance", words: 56 }
+  - decks: ["qu-appearance", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Quechua on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Quechua on the theme appearance" } }
-  - planned: { id: "qu-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["qu-verbs-3", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Quechua on the theme more daily actions" } }
     reading_passages:
@@ -296,17 +310,20 @@ units:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Quechua showing negation" } }
     reading_passages:
       - { id: "grammar-negation-text", text: { "en": "A short written text in Quechua showing negation" } }
-  - planned: { id: "qu-phone", theme: "phone", words: 46 }
+  - decks: ["qu-phone", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Quechua on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Quechua on the theme phone" } }
-  - planned: { id: "qu-journey", theme: "journey", words: 62 }
+  - decks: ["qu-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Quechua on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Quechua on the theme journey" } }
-  - planned: { id: "qu-nature", theme: "nature", words: 56 }
+  - decks: ["qu-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Quechua on the theme nature" } }
     reading_passages:
@@ -316,48 +333,57 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Quechua showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Quechua showing imperative" } }
-  - planned: { id: "qu-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["qu-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Quechua on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Quechua on the theme describing a room" } }
-  - planned: { id: "qu-workplace", theme: "workplace", words: 51 }
+  - decks: ["qu-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Quechua on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Quechua on the theme workplace" } }
-  - planned: { id: "qu-geography", theme: "geography", words: 51 }
+  - decks: ["qu-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Quechua on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Quechua on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "qu-health", theme: "health", words: 62 }
+  - decks: ["qu-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Quechua on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Quechua on the theme health" } }
-  - planned: { id: "qu-feelings", theme: "feelings", words: 62 }
+  - decks: ["qu-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Quechua on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Quechua on the theme feelings" } }
-  - planned: { id: "qu-news", theme: "news", words: 62 }
+  - decks: ["qu-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Quechua on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Quechua on the theme news" } }
-  - planned: { id: "qu-opinions", theme: "opinions", words: 57 }
+  - decks: ["qu-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Quechua on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Quechua on the theme opinions" } }
-  - planned: { id: "qu-travel", theme: "travel", words: 62 }
+  - decks: ["qu-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Quechua on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Quechua on the theme travel" } }
-  - planned: { id: "qu-services", theme: "services", words: 51 }
+  - decks: ["qu-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Quechua on the theme services" } }
     reading_passages:
@@ -367,27 +393,32 @@ units:
       - { id: "grammar-subordination-heard", text: { "en": "A short spoken passage in Quechua showing subordination suffixes" } }
     reading_passages:
       - { id: "grammar-subordination-text", text: { "en": "A short written text in Quechua showing subordination suffixes" } }
-  - planned: { id: "qu-government", theme: "government", words: 46 }
+  - decks: ["qu-government", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Quechua on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Quechua on the theme government" } }
-  - planned: { id: "qu-technology", theme: "technology", words: 56 }
+  - decks: ["qu-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Quechua on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Quechua on the theme technology" } }
-  - planned: { id: "qu-careers", theme: "careers", words: 56 }
+  - decks: ["qu-careers", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Quechua on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Quechua on the theme careers" } }
-  - planned: { id: "qu-environment", theme: "environment", words: 56 }
+  - decks: ["qu-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Quechua on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Quechua on the theme environment" } }
-  - planned: { id: "qu-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["qu-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Quechua on the theme agriculture" } }
     reading_passages:
@@ -402,12 +433,14 @@ units:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Quechua on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Quechua on the theme cinema" } }
-  - planned: { id: "qu-arts", theme: "arts", words: 51 }
+  - decks: ["qu-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Quechua on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Quechua on the theme arts" } }
-  - planned: { id: "qu-history", theme: "history", words: 51 }
+  - decks: ["qu-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Quechua on the theme history" } }
     reading_passages:
@@ -417,12 +450,14 @@ units:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Quechua on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Quechua on the theme weddings" } }
-  - planned: { id: "qu-sports", theme: "sports", words: 46 }
+  - decks: ["qu-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Quechua on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Quechua on the theme sports" } }
-  - planned: { id: "qu-relationships", theme: "relationships", words: 51 }
+  - decks: ["qu-relationships", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Quechua on the theme relationships" } }
     reading_passages:
@@ -432,27 +467,32 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Quechua showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Quechua showing reported speech" } }
-  - planned: { id: "qu-housing", theme: "housing", words: 46 }
+  - decks: ["qu-housing", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Quechua on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Quechua on the theme housing" } }
-  - planned: { id: "qu-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["qu-emergencies", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Quechua on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Quechua on the theme emergencies" } }
-  - planned: { id: "qu-law", theme: "law", words: 41 }
+  - decks: ["qu-law", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Quechua on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Quechua on the theme law" } }
-  - planned: { id: "qu-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["qu-verbs-4", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Quechua on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Quechua on the theme story actions" } }
-  - planned: { id: "qu-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["qu-abstract-words", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Quechua on the theme ideas and values" } }
     reading_passages:
