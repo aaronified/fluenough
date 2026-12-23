@@ -1,0 +1,26 @@
+schema: 1
+id: "ha-en-grammar-negation"
+kind: "layer"
+core: "ha-grammar-negation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Negative pronouns"
+description: "The negative forms of the Hausa pronouns. Not yet checked by a Hausa speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Negative pronouns"
+  slot_name: "form"
+  slots:
+    "perfect": "negative perfect"
+    "continuous": "negative continuous"
+    "subjunctive": "negative subjunctive"
+  entries:
+    "ni": "I"
+    "mu": "we"
+    "kai": "you (one man)"
+    "ke": "you (one woman)"
+    "ku": "you (more than one)"
+    "shi": "he"
+    "ita": "she"
+    "su": "they"
+  notes: "Forms from the pronoun table of the Wikipedia article on the Hausa language (CC BY-SA 4.0). The table writes tone, long vowels, j for y and ʃ for sh; here they are written in ordinary Boko spelling. In the negative perfect the verb stands between the two parts (ban ... ba)."

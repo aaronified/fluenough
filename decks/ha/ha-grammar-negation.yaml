@@ -1,0 +1,59 @@
+schema: 1
+id: "ha-grammar-negation"
+part: "core"
+kind: "grammar"
+language: { code: "ha", iso639_3: "hau", name: "Hausa", script: "latin", tts: "ha-NG", icon: "Ha" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Wikipedia, “Hausa language” (CC BY-SA 4.0), read 2026-12-23"
+pattern:
+  slots: ["perfect", "continuous", "subjunctive"]
+  entries:
+    - lemma: "ni"
+      key: "ni"
+      forms:
+        "perfect": "ban ... ba"
+        "continuous": "ba na"
+        "subjunctive": ["kada in", "kar in"]
+    - lemma: "mu"
+      key: "mu"
+      forms:
+        "perfect": "bamu ... ba"
+        "continuous": "ba ma"
+        "subjunctive": ["kada mu", "kar mu"]
+    - lemma: "kai"
+      key: "kai"
+      forms:
+        "perfect": "baka ... ba"
+        "continuous": "ba ka"
+        "subjunctive": ["kada ka", "kar ka"]
+    - lemma: "ke"
+      key: "ke"
+      forms:
+        "perfect": "baki ... ba"
+        "continuous": "ba kya"
+        "subjunctive": ["kada ki", "kar ki"]
+    - lemma: "ku"
+      key: "ku"
+      forms:
+        "perfect": "baku ... ba"
+        "continuous": "ba kwa"
+        "subjunctive": ["kada ku", "kar ku"]
+    - lemma: "shi"
+      key: "shi"
+      forms:
+        "perfect": "bai ... ba"
+        "continuous": "ba ya"
+        "subjunctive": ["kada ya", "kar ya"]
+    - lemma: "ita"
+      key: "ita"
+      forms:
+        "perfect": "bata ... ba"
+        "continuous": "ba ta"
+        "subjunctive": ["kada ta", "kar ta"]
+    - lemma: "su"
+      key: "su"
+      forms:
+        "perfect": "basu ... ba"
+        "continuous": "ba sa"
+        "subjunctive": ["kada su", "kar su"]

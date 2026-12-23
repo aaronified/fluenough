@@ -1,0 +1,24 @@
+schema: 1
+id: "ha-en-grammar-sound-differences"
+kind: "layer"
+core: "ha-grammar-sound-differences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Plain and hooked letters"
+description: "Word pairs that differ only by a hooked letter. Not yet checked by a Hausa speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Plain and hooked letters"
+  slot_name: "letter"
+  slots:
+    "plain": "plain letter"
+    "hooked": "hooked letter"
+  entries:
+    "kissa": "intrigue / story"
+    "dari": "korrigum (an antelope) / hundred"
+    "baki": "mouth, beak / black, dark"
+    "kafa": "leg / foot"
+    "tabo": "scar / mud"
+    "kunci": "cheek / narrowness"
+    "makari": "antidote / boundary"
+  notes: "b and ɓ, d and ɗ, k and ƙ are different letters and different sounds. Each pair is two Wiktionary words that differ only by the hook."

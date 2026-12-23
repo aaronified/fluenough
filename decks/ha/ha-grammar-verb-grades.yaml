@@ -1,0 +1,39 @@
+schema: 1
+id: "ha-grammar-verb-grades"
+part: "core"
+kind: "grammar"
+language: { code: "ha", iso639_3: "hau", name: "Hausa", script: "latin", tts: "ha-NG", icon: "Ha" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Wikipedia, “Hausa language” (CC BY-SA 4.0), read 2026-12-23"
+pattern:
+  slots: ["verb"]
+  entries:
+    - lemma: "grade 1"
+      key: "grade-1"
+      forms:
+        "verb": "kama"
+    - lemma: "grade 2"
+      key: "grade-2"
+      forms:
+        "verb": "saya"
+    - lemma: "grade 3"
+      key: "grade-3"
+      forms:
+        "verb": "shiga"
+    - lemma: "grade 4"
+      key: "grade-4"
+      forms:
+        "verb": "riƙe"
+    - lemma: "grade 5"
+      key: "grade-5"
+      forms:
+        "verb": "mayar"
+    - lemma: "grade 6"
+      key: "grade-6"
+      forms:
+        "verb": "kawo"
+    - lemma: "grade 7"
+      key: "grade-7"
+      forms:
+        "verb": "kamu"

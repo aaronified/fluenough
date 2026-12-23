@@ -11,10 +11,12 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words), and so are
-# 25 word units up to the A1 mark (Wiktionary only). Every other unit is
-# planned, so the course teaches each as "Coming" until its deck is written. The passages are placeholders: each describes its unit's
-# theme or grammar and is reworded when the passage is written.
+# Unit 1 is written: the phrasebook and the first words. So are the word
+# units Wiktionary could fill (its Hausa entries and translation tables),
+# many of them thinner than their planned size, and eight grammar tables.
+# Every other unit is planned, so the course teaches each as "Coming" until
+# its deck is written. The passages are placeholders: each describes its
+# unit's theme or grammar and is reworded when the passage is written.
 #
 # From the scheme, for this language: Tones + vowel length (unmarked in Boko script); gender; person-aspect pronouns; plurals; verb grades.
 #
@@ -24,36 +26,40 @@ schema: 1
 kind: "path"
 id: "ha-path"
 language: "ha"
-description: "Hausa: the planned path to B1. Written so far: the phrasebook, the first words and 25 word units that Wiktionary could fill."
+description: "Hausa: the planned path to B1. Written so far: the phrasebook, the first words, word units from Wiktionary and eight grammar tables."
 genders: ["m", "f"]
 alphabet: []
 units:
   - decks: ["ha-phrasebook", "ha-first-words", "*"]
     words: 10
-  - planned: { id: "ha-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["ha-grammar-sound-differences"]
+    grammar: ["sound-differences"]
+    words: 0
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Hausa showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Hausa showing sound differences" } }
-  - planned: { id: "ha-tones", grammar: ["tones"] }
+  - decks: ["ha-grammar-tones"]
+    grammar: ["tones"]
+    words: 0
     listening_passages:
       - { id: "tones-heard", text: { "en": "A short spoken passage in Hausa showing tones" } }
     reading_passages:
       - { id: "tones-text", text: { "en": "A short written text in Hausa showing tones" } }
   - decks: ["ha-questions", "*"]
-    words: 6
+    words: 7
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Hausa on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Hausa on the theme yes, no and questions" } }
   - decks: ["ha-pronouns", "*"]
-    words: 15
+    words: 20
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Hausa on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Hausa on the theme pronouns and people words" } }
   - decks: ["ha-family", "*"]
-    words: 13
+    words: 20
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Hausa on the theme family" } }
     reading_passages:
@@ -65,36 +71,38 @@ units:
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Hausa on the theme numbers 1 to 20" } }
   - decks: ["ha-about-me", "*"]
-    words: 6
+    words: 7
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Hausa on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Hausa on the theme talking about yourself" } }
   - decks: ["ha-everyday-verbs", "*"]
-    words: 19
+    words: 20
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Hausa on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Hausa on the theme everyday verbs" } }
   - decks: ["ha-adverbs", "*"]
-    words: 21
+    words: 42
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Hausa on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Hausa on the theme adverbs" } }
   - decks: ["ha-quantities", "*"]
-    words: 3
+    words: 7
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Hausa on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Hausa on the theme quantities" } }
   - decks: ["ha-describing", "*"]
-    words: 26
+    words: 31
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Hausa on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Hausa on the theme describing things and feelings" } }
-  - planned: { id: "ha-grammar-gender", grammar: ["grammatical-gender"] }
+  - decks: ["ha-grammar-grammatical-gender"]
+    grammar: ["grammatical-gender"]
+    words: 0
     listening_passages:
       - { id: "grammar-gender-heard", text: { "en": "A short spoken passage in Hausa showing grammatical gender" } }
     reading_passages:
@@ -118,12 +126,14 @@ units:
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Hausa on the theme more verbs" } }
   - decks: ["ha-work", "*"]
-    words: 19
+    words: 21
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Hausa on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Hausa on the theme work" } }
-  - planned: { id: "ha-grammar-pronouns-aspect", grammar: ["person-aspect-pronouns"] }
+  - decks: ["ha-grammar-person-aspect-pronouns", "ha-grammar-person-aspect-pronouns-sentences"]
+    grammar: ["person-aspect-pronouns"]
+    words: 0
     listening_passages:
       - { id: "grammar-pronouns-aspect-heard", text: { "en": "A short spoken passage in Hausa showing person aspect pronouns" } }
     reading_passages:
@@ -135,7 +145,7 @@ units:
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Hausa on the theme tens and big numbers" } }
   - decks: ["ha-food", "*"]
-    words: 41
+    words: 71
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Hausa on the theme food" } }
     reading_passages:
@@ -158,125 +168,143 @@ units:
     reading_passages:
       - { id: "grammar-be-and-have-text", text: { "en": "A short written text in Hausa showing be and have" } }
   - decks: ["ha-directions", "*"]
-    words: 10
+    words: 11
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Hausa on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Hausa on the theme directions" } }
   - decks: ["ha-transport", "*"]
-    words: 9
+    words: 16
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Hausa on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Hausa on the theme transport" } }
   - decks: ["ha-body", "*"]
-    words: 29
+    words: 41
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Hausa on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Hausa on the theme body" } }
   - decks: ["ha-places", "*"]
-    words: 25
+    words: 33
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Hausa on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Hausa on the theme places" } }
-  - planned: { id: "ha-grammar-negation", grammar: ["negation"] }
+  - decks: ["ha-grammar-negation"]
+    grammar: ["negation"]
+    words: 0
     listening_passages:
       - { id: "grammar-negation-heard", text: { "en": "A short spoken passage in Hausa showing negation" } }
     reading_passages:
       - { id: "grammar-negation-text", text: { "en": "A short written text in Hausa showing negation" } }
   - decks: ["ha-things", "*"]
-    words: 35
+    words: 89
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Hausa on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Hausa on the theme things" } }
   - decks: ["ha-home", "*"]
-    words: 17
+    words: 18
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Hausa on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Hausa on the theme home" } }
   - decks: ["ha-clothes", "*"]
-    words: 23
+    words: 30
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Hausa on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Hausa on the theme clothes" } }
   - decks: ["ha-animals", "*"]
-    words: 31
+    words: 92
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Hausa on the theme animals" } }
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Hausa on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "ha-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["ha-daily-life", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Hausa on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Hausa on the theme a day" } }
-  - planned: { id: "ha-weather", theme: "weather", words: 46 }
+  - decks: ["ha-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Hausa on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Hausa on the theme weather" } }
-  - planned: { id: "ha-calendar", theme: "calendar", words: 15 }
+  - decks: ["ha-calendar", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Hausa on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Hausa on the theme calendar" } }
-  - planned: { id: "ha-festivals", theme: "festivals", words: 41 }
+  - decks: ["ha-festivals", "*"]
+    words: 99
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Hausa on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Hausa on the theme festivals" } }
-  - planned: { id: "ha-grammar-plurals", grammar: ["plural-forms"] }
+  - decks: ["ha-grammar-plural-forms"]
+    grammar: ["plural-forms"]
+    words: 0
     listening_passages:
       - { id: "grammar-plurals-heard", text: { "en": "A short spoken passage in Hausa showing plural forms" } }
     reading_passages:
       - { id: "grammar-plurals-text", text: { "en": "A short written text in Hausa showing plural forms" } }
-  - planned: { id: "ha-shopping", theme: "shopping", words: 57 }
+  - decks: ["ha-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Hausa on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Hausa on the theme shopping" } }
-  - planned: { id: "ha-illness", theme: "illness", words: 51 }
+  - decks: ["ha-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Hausa on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Hausa on the theme illness" } }
-  - planned: { id: "ha-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["ha-eating-out", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Hausa on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Hausa on the theme eating out" } }
-  - planned: { id: "ha-cooking", theme: "cooking", words: 51 }
+  - decks: ["ha-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Hausa on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Hausa on the theme cooking" } }
-  - planned: { id: "ha-grammar-tenses", grammar: ["tenses"] }
+  - decks: ["ha-grammar-tenses"]
+    grammar: ["tenses"]
+    words: 0
     listening_passages:
       - { id: "grammar-tenses-heard", text: { "en": "A short spoken passage in Hausa showing tenses" } }
     reading_passages:
       - { id: "grammar-tenses-text", text: { "en": "A short written text in Hausa showing tenses" } }
-  - planned: { id: "ha-help", theme: "help", words: 6 }
+  - decks: ["ha-help", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Hausa on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Hausa on the theme help" } }
-  - planned: { id: "ha-school", theme: "school", words: 57 }
+  - decks: ["ha-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Hausa on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Hausa on the theme school" } }
-  - planned: { id: "ha-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["ha-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Hausa on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Hausa on the theme hobbies" } }
-  - planned: { id: "ha-chores", theme: "chores", words: 46 }
+  - decks: ["ha-chores", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Hausa on the theme chores" } }
     reading_passages:
@@ -286,22 +314,26 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Hausa showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Hausa showing imperative" } }
-  - planned: { id: "ha-appearance", theme: "appearance", words: 56 }
+  - decks: ["ha-appearance", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Hausa on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Hausa on the theme appearance" } }
-  - planned: { id: "ha-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["ha-verbs-3", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Hausa on the theme more daily actions" } }
     reading_passages:
       - { id: "verbs-3-text", text: { "en": "A short written text in Hausa on the theme more daily actions" } }
-  - planned: { id: "ha-phone", theme: "phone", words: 46 }
+  - decks: ["ha-phone", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Hausa on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Hausa on the theme phone" } }
-  - planned: { id: "ha-journey", theme: "journey", words: 62 }
+  - decks: ["ha-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Hausa on the theme journey" } }
     reading_passages:
@@ -311,73 +343,88 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Hausa showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Hausa showing comparison" } }
-  - planned: { id: "ha-nature", theme: "nature", words: 56 }
+  - decks: ["ha-nature", "*"]
+    words: 58
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Hausa on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Hausa on the theme nature" } }
-  - planned: { id: "ha-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["ha-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Hausa on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Hausa on the theme describing a room" } }
-  - planned: { id: "ha-workplace", theme: "workplace", words: 51 }
+  - decks: ["ha-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Hausa on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Hausa on the theme workplace" } }
-  - planned: { id: "ha-geography", theme: "geography", words: 51 }
+  - decks: ["ha-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Hausa on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Hausa on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "ha-health", theme: "health", words: 62 }
+  - decks: ["ha-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Hausa on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Hausa on the theme health" } }
-  - planned: { id: "ha-feelings", theme: "feelings", words: 62 }
+  - decks: ["ha-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Hausa on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Hausa on the theme feelings" } }
-  - planned: { id: "ha-news", theme: "news", words: 62 }
+  - decks: ["ha-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Hausa on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Hausa on the theme news" } }
-  - planned: { id: "ha-opinions", theme: "opinions", words: 57 }
+  - decks: ["ha-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Hausa on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Hausa on the theme opinions" } }
-  - planned: { id: "ha-travel", theme: "travel", words: 62 }
+  - decks: ["ha-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Hausa on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Hausa on the theme travel" } }
-  - planned: { id: "ha-grammar-verb-grades", grammar: ["verb-grades"] }
+  - decks: ["ha-grammar-verb-grades"]
+    grammar: ["verb-grades"]
+    words: 0
     listening_passages:
       - { id: "grammar-verb-grades-heard", text: { "en": "A short spoken passage in Hausa showing verb grades" } }
     reading_passages:
       - { id: "grammar-verb-grades-text", text: { "en": "A short written text in Hausa showing verb grades" } }
-  - planned: { id: "ha-services", theme: "services", words: 51 }
+  - decks: ["ha-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Hausa on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Hausa on the theme services" } }
-  - planned: { id: "ha-government", theme: "government", words: 46 }
+  - decks: ["ha-government", "*"]
+    words: 61
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Hausa on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Hausa on the theme government" } }
-  - planned: { id: "ha-technology", theme: "technology", words: 56 }
+  - decks: ["ha-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Hausa on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Hausa on the theme technology" } }
-  - planned: { id: "ha-careers", theme: "careers", words: 56 }
+  - decks: ["ha-careers", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Hausa on the theme careers" } }
     reading_passages:
@@ -387,27 +434,32 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Hausa showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Hausa showing relative clauses" } }
-  - planned: { id: "ha-environment", theme: "environment", words: 56 }
+  - decks: ["ha-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Hausa on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Hausa on the theme environment" } }
-  - planned: { id: "ha-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["ha-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Hausa on the theme agriculture" } }
     reading_passages:
       - { id: "agriculture-text", text: { "en": "A short written text in Hausa on the theme agriculture" } }
-  - planned: { id: "ha-cinema", theme: "cinema", words: 62 }
+  - decks: ["ha-cinema", "*"]
+    words: 62
     listening_passages:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Hausa on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Hausa on the theme cinema" } }
-  - planned: { id: "ha-arts", theme: "arts", words: 51 }
+  - decks: ["ha-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Hausa on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Hausa on the theme arts" } }
-  - planned: { id: "ha-history", theme: "history", words: 51 }
+  - decks: ["ha-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Hausa on the theme history" } }
     reading_passages:
@@ -417,22 +469,26 @@ units:
       - { id: "grammar-subordinate-clauses-heard", text: { "en": "A short spoken passage in Hausa showing subordinate clauses" } }
     reading_passages:
       - { id: "grammar-subordinate-clauses-text", text: { "en": "A short written text in Hausa showing subordinate clauses" } }
-  - planned: { id: "ha-weddings", theme: "weddings", words: 51 }
+  - decks: ["ha-weddings", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Hausa on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Hausa on the theme weddings" } }
-  - planned: { id: "ha-sports", theme: "sports", words: 46 }
+  - decks: ["ha-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Hausa on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Hausa on the theme sports" } }
-  - planned: { id: "ha-relationships", theme: "relationships", words: 51 }
+  - decks: ["ha-relationships", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Hausa on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Hausa on the theme relationships" } }
-  - planned: { id: "ha-housing", theme: "housing", words: 46 }
+  - decks: ["ha-housing", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Hausa on the theme housing" } }
     reading_passages:
@@ -442,22 +498,26 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Hausa showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Hausa showing reported speech" } }
-  - planned: { id: "ha-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["ha-emergencies", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Hausa on the theme emergencies" } }
     reading_passages:
       - { id: "emergencies-text", text: { "en": "A short written text in Hausa on the theme emergencies" } }
-  - planned: { id: "ha-law", theme: "law", words: 41 }
+  - decks: ["ha-law", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Hausa on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Hausa on the theme law" } }
-  - planned: { id: "ha-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["ha-verbs-4", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Hausa on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Hausa on the theme story actions" } }
-  - planned: { id: "ha-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["ha-abstract-words", "*"]
+    words: 106
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Hausa on the theme ideas and values" } }
     reading_passages:

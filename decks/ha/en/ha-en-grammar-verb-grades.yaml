@@ -1,0 +1,23 @@
+schema: 1
+id: "ha-en-grammar-verb-grades"
+kind: "layer"
+core: "ha-grammar-verb-grades"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Verb grades"
+description: "The seven grades of Hausa verbs, with an example of each. Not yet checked by a Hausa speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Verb grades"
+  slot_name: "form"
+  slots:
+    "verb": "verb"
+  entries:
+    "grade-1": "to take (grade 1: ends in -a; mostly transitive)"
+    "grade-2": "to buy (grade 2: ends in -a; transitive)"
+    "grade-3": "to enter (grade 3: mostly intransitive)"
+    "grade-4": "to hold (grade 4: ends in -e)"
+    "grade-5": "to put back (grade 5: ends in -ar; mostly causative)"
+    "grade-6": "to bring (grade 6: ends in -o; action towards the speaker)"
+    "grade-7": "to get captured (grade 7: ends in -u; passive meaning)"
+  notes: "The seven verb grades and one example of each, from the table of the Wikipedia article on the Hausa language (CC BY-SA 4.0). Its tone marks are left out as in everyday spelling."
