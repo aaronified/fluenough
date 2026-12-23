@@ -78,3 +78,14 @@ Merged on decks-live, each with CI green and one Sonnet review whose blocking fi
 - Culture poems are in the 1908 spelling with about 60 hand-set stress marks (listed in `docs/review-queue/uk.md`).
 - Dictionary: pack on decks-live; nothing new found beyond [Dictionary-Queue](Dictionary-Queue.md).
 - Nothing is checked by a Ukrainian speaker. Branches `decks/uk-c-words`, `decks/uk-c-grammar`, `decks/uk-c-situations` and `decks/uk-c-culture` are left for the owner to delete.
+
+## 5. Culture pass (2026-12-23)
+
+Culture cards 11 to 140 (bar: 72), PR #2381 to `decks-live`, one Sonnet review (findings fixed), CI green: `uk-culture-2` to `-10` (classic literature; 20th-century literature; folk music and dance; composers and singers; art, crafts, theatre and film; festivals and beliefs; food and drink; places; history and peoples), 129 cards in `uk-12000` to `uk-12130`; `uk-12068` and `uk-12113` were removed in review and stay unused. Source: ukwiki article titles with the first sentence of the linked English Wikipedia article, from the official dumps of dumps.wikimedia.org (2026-12-01; no 429); readings and IPA from the engine; word glosses from the kaikki Ukrainian dump. This replaces "Culture 11 of 72" in section 4.
+
+Not done:
+
+- Creators, proverbs, recommendations: none added.
+- Skipped items: no English or Ukrainian link, a wrong or generic article behind the link, or an unsuitable or foreign-centred first sentence (for example Zakhar Berkut, Pysanka, motanka doll, Malevich, Repin, Bortniansky); about 40 further candidates were trimmed.
+- Stresses set by the builder or where sources differ are in `docs/review-queue/uk.md`; nothing is checked by a Ukrainian speaker.
+- Branch `decks/uk-c-culture-2` can be deleted if it was not deleted on merge.
