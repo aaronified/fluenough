@@ -1,0 +1,34 @@
+# Kumaoni situation sheets (#724, #1145): lists of card ids, never card text.
+schema: 1
+id: "kfy-situations"
+name: "Kumaoni situations"
+kind: situations
+language: { code: kfy, iso639_3: kfy, name: Kumaoni, script: devanagari, icon: "कु" }
+license: "CC-BY-SA-4.0"
+description: "Key words for everyday moments. Not yet checked by a Kumaoni speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Meeting people" }
+    words: ["kfy-9001", "kfy-9004", "kfy-9014", "kfy-9015", "kfy-9016", "kfy-9017", "kfy-9002"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Food and drink" }
+    words: ["kfy-0125", "kfy-0126", "kfy-0127", "kfy-1102", "kfy-1103", "kfy-1104", "kfy-1105"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "At home" }
+    words: ["kfy-0128", "kfy-0118", "kfy-0119", "kfy-0120", "kfy-0121", "kfy-0122"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Counting" }
+    words: ["kfy-0108", "kfy-0109", "kfy-0110", "kfy-0111", "kfy-0112", "kfy-0113", "kfy-0114", "kfy-0115", "kfy-0116", "kfy-0117"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Asking the way" }
+    words: ["kfy-9007", "kfy-9018", "kfy-0137", "kfy-0133", "kfy-0134", "kfy-1108"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Asking for help" }
+    words: ["kfy-9019", "kfy-9010", "kfy-9012", "kfy-9013", "kfy-9011", "kfy-1108"]
