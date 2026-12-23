@@ -21,7 +21,7 @@ recommendations:
       - { id: "q2", prompt: { en: "When was it first published?" }, options: { en: ["2001", "2014", "2024"] }, answer: 2 }
       - { id: "q3", prompt: { en: "What happened to the English edition in 2026?" }, options: { en: ["It went out of print", "It was made into a film", "It was dedicated to the public domain"] }, answer: 3 }
     legal:
-      - { kind: "archive", url: "https://en.wikisource.org/wiki/Toki_Pona:_The_Language_of_Good", note: "Only part of the book is transcribed there." }
+      - { kind: "archive", url: "https://en.wikisource.org/wiki/Toki_Pona:_The_Language_of_Good", note: { en: "Only part of the book is transcribed there." } }
     tags: ["unreviewed"]
   # Source: https://en.wikipedia.org/wiki/Toki_Pona and https://en.wikisource.org/wiki/Toki_Pona_Dictionary
   - id: "tok-rec-dictionary"
@@ -37,7 +37,7 @@ recommendations:
       - { id: "q2", prompt: { en: "Which two languages does it link?" }, options: { en: ["Toki Pona and English", "Toki Pona and Esperanto", "English and French"] }, answer: 1 }
       - { id: "q3", prompt: { en: "Whose use of the language does it describe?" }, options: { en: ["Only the author's", "Its community of speakers'", "Schoolchildren's"] }, answer: 2 }
     legal:
-      - { kind: "archive", url: "https://en.wikisource.org/wiki/Toki_Pona_Dictionary", note: "Marked CC0 there; some pages are left out." }
+      - { kind: "archive", url: "https://en.wikisource.org/wiki/Toki_Pona_Dictionary", note: { en: "Marked CC0 there; some pages are left out." } }
     tags: ["unreviewed"]
   # Source: https://en.wikipedia.org/wiki/Toki_Pona and https://en.wikipedia.org/wiki/The_Wonderful_Wizard_of_Oz
   - id: "tok-rec-wizard-of-oz"
