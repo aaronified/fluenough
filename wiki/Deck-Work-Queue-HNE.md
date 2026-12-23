@@ -39,3 +39,28 @@ Decisions made by the builder:
 Left for the owner: a Chhattisgarhi speaker's review of `docs/review-queue/hne.md` and of the older first words and phrasebook; a published grammar or speaker for anything beyond this. Branch to delete after merge: `decks/hne-a1-wave1`.
 
 Lesson: the Wiktionary API answered at once with a User-Agent and `maxlag` (no 429 this time); the whole category fits in two requests.
+
+## 4. Completion pass (2026-12-23)
+
+PR #2344 (`decks/hne-c-completion` to `decks-live`): **open**, CI green on `3cefd29f`, one Sonnet review applied. The session's permission system denied the merge; squash-merge it to finish.
+
+| Measure (B1Progress) | Before | After merge (computed from the PR's path) |
+|---|---|---|
+| Planned words to B1 | 2650 | 2660 |
+| Written | 52 (2.0%) | 62 (2.3%) |
+| Culture | 0/72 | 34/72 |
+| Stage | alpha | alpha |
+
+- Added: 10 words from en.wiktionary (ids from `hne-1113`; `hne-1117` dropped), 34 culture cards (Incubator Wp/hne names with English Wikipedia first sentences), 7 situation sheets, 6 creators, 2 recommendations.
+- Sources: official dumps of 2026-12-01 only; the Wikimedia APIs returned 429 and were not called again.
+
+| Gap | Reason |
+|---|---|
+| Words | Wiktionary is used up; Tatoeba has no `hne` export |
+| Culture, 38 short | Incubator Wp/hne has about six real articles; unrelated list-page filler was removed in review |
+| Proverbs | none with English in the English Wikisource title dump or the Gutenberg catalogue |
+| Grammar, proverbs from a book | Hira Lal Kavyopadhyaya, *A Grammar of the Chhattisgarhi Dialect of Eastern Hindi* (1921, archive.org `in.ernet.dli.2015.279313`, not yet read): the file host `dn790003.ca.archive.org` is blocked by this environment's network rules. Allowing `*.archive.org` hosts would unlock it |
+| Recommendations: films | no sourced birth year for either director |
+| Older readings | `tools/transcribe.py hi` dropped vowels in five culture readings (fixed); older `hne` readings were not audited |
+
+Branch to delete after merge: `decks/hne-c-completion`.
