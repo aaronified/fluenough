@@ -81,12 +81,12 @@ Facets a deck builder doubts, for an Indonesian reviewer. See [README](README.md
 | id-9644 | culture-2 | ipa | check e (schwa or full) in Cerita | ID-culture2 | 2026-12-23 |
 | id-9650 | culture-2 | ipa | check e (schwa or full) in Seno | ID-culture2 | 2026-12-23 |
 | id-9651 | culture-2 | ipa | ipa read from the modern spelling Gunawan Mohamad; check e (schwa or full) in Goenawan | ID-culture2 | 2026-12-23 |
-| id-9654 | culture-3 | ipa | check e (schwa or full) in golek | ID-culture2 | 2026-12-23 |
+| id-9654 | culture-3 | ipa | ipa: golek read with ɛ, per the review | ID-culture2 | 2026-12-23 |
 | id-9655 | culture-3 | ipa | check e (schwa or full) in Gamelan | ID-culture2 | 2026-12-23 |
 | id-9660 | culture-3 | ipa | check e (schwa or full) in Kendang | ID-culture2 | 2026-12-23 |
-| id-9662 | culture-3 | ipa | check e (schwa or full) in Songket | ID-culture2 | 2026-12-23 |
-| id-9665 | culture-3 | ipa | check e (schwa or full) in Kecak | ID-culture2 | 2026-12-23 |
-| id-9667 | culture-3 | ipa | check e (schwa or full) in Legong | ID-culture2 | 2026-12-23 |
+| id-9662 | culture-3 | ipa | ipa: songket read with ɛ, per the review | ID-culture2 | 2026-12-23 |
+| id-9665 | culture-3 | ipa | ipa: e read full in Kecak, per the review | ID-culture2 | 2026-12-23 |
+| id-9667 | culture-3 | ipa | ipa: e read full in Legong, per the review | ID-culture2 | 2026-12-23 |
 | id-9671 | culture-3 | ipa | check e (schwa or full) in Lenong | ID-culture2 | 2026-12-23 |
 | id-9672 | culture-3 | ipa | check e (schwa or full) in Ketoprak | ID-culture2 | 2026-12-23 |
 | id-9673 | culture-3 | ipa | check e (schwa or full) in Ondel-ondel | ID-culture2 | 2026-12-23 |
@@ -98,14 +98,12 @@ Facets a deck builder doubts, for an Indonesian reviewer. See [README](README.md
 | id-9689 | culture-4 | ipa | ipa read from the modern spelling Wage Rudolf Supratman; check e (schwa or full) in Wage Soepratman | ID-culture2 | 2026-12-23 |
 | id-9695 | culture-4 | ipa | check e (schwa or full) in Gesang | ID-culture2 | 2026-12-23 |
 | id-9697 | culture-4 | ipa | ipa read from the modern spelling Rudi Hartono | ID-culture2 | 2026-12-23 |
-| id-9699 | culture-5 | ipa | check e (schwa or full) in Rendang | ID-culture2 | 2026-12-23 |
-| id-9703 | culture-5 | ipa | check e (schwa or full) in Tempe | ID-culture2 | 2026-12-23 |
+| id-9703 | culture-5 | ipa | ipa: e read full in tempe, per the review | ID-culture2 | 2026-12-23 |
 | id-9704 | culture-5 | ipa | check e (schwa or full) in Tumpeng | ID-culture2 | 2026-12-23 |
 | id-9707 | culture-5 | ipa | check e (schwa or full) in Gudeg | ID-culture2 | 2026-12-23 |
 | id-9710 | culture-5 | ipa | check e (schwa or full) in Pempek | ID-culture2 | 2026-12-23 |
 | id-9711 | culture-5 | ipa | check e (schwa or full) in Ketupat | ID-culture2 | 2026-12-23 |
 | id-9714 | culture-5 | ipa | check e (schwa or full) in Kerak telor | ID-culture2 | 2026-12-23 |
-| id-9715 | culture-5 | ipa | check e (schwa or full) in Kerupuk | ID-culture2 | 2026-12-23 |
 | id-9718 | culture-6 | ipa | check e (schwa or full) in Lebaran | ID-culture2 | 2026-12-23 |
 | id-9719 | culture-6 | ipa | check e (schwa or full) in Nyepi | ID-culture2 | 2026-12-23 |
 | id-9721 | culture-6 | ipa | check e (schwa or full) in Sekaten | ID-culture2 | 2026-12-23 |
@@ -119,7 +117,9 @@ Facets a deck builder doubts, for an Indonesian reviewer. See [README](README.md
 | id-9746 | culture-7 | ipa | check e (schwa or full) in Kemerdekaan Indonesia | ID-culture2 | 2026-12-23 |
 | id-9747 | culture-7 | ipa | check e (schwa or full) in Bhinneka | ID-culture2 | 2026-12-23 |
 | id-9748 | culture-7 | ipa | ipa read from the modern spelling Budi Utomo; check e (schwa or full) in Boedi Oetomo | ID-culture2 | 2026-12-23 |
-| id-9751 | culture-7 | ipa | check e (schwa or full) in Konferensi | ID-culture2 | 2026-12-23 |
+| id-9751 | culture-7 | ipa | ipa: Konferensi read with rɛn, per the review | ID-culture2 | 2026-12-23 |
 | id-9756 | culture-7 | ipa | check e (schwa or full) in Merah | ID-culture2 | 2026-12-23 |
 | id-9759 | culture-7 | ipa | check e (schwa or full) in Semar | ID-culture2 | 2026-12-23 |
 | id-9630 | culture-2 | meaning | culture-2 to 7: first sentences of English Wikipedia; check the Indonesian title matches and nothing is wrong or slanted | ID-culture2 | 2026-12-23 |
+| id-9632 | culture-2 | ipa | ipa reads Djoko as Joko | ID-culture2 | 2026-12-23 |
+| id-9666 | culture-3 | meaning | Barongan may also mean the Javanese form; the English describes the Balinese Barong | ID-culture2 | 2026-12-23 |
