@@ -20,3 +20,6 @@ Facets a deck builder doubts, for a Haryanvi reviewer. See [README](README.md). 
 |---|---|---|---|---|---|
 | bgc-1347 | bgc-questions | meaning | Wiktionary marks this sense as uncertain; confirm the meaning and use. | Sonnet reviewer (#2346) | 2026-12-23 |
 | bgc-1374 | bgc-family | meaning | From the Incubator test Wiktionary (Wt/bgc) only; confirm the word and meaning. | Sonnet reviewer (#2346) | 2026-12-23 |
+| bgc-3003 | bgc-culture-1 | reading | Devanagari form is tagged Sanskrit in the source; confirm the Haryanvi name. | Sonnet architect (bgc completion) | 2026-12-23 |
+| bgc-3007 | bgc-culture-1 | reading | Name is tagged Hindi in the source; confirm how it is said in Haryanvi. | Sonnet architect (bgc completion) | 2026-12-23 |
+| bgc-3011 | bgc-culture-1 | reading | Name taken from a verse signature; confirm the usual form. | Sonnet architect (bgc completion) | 2026-12-23 |
