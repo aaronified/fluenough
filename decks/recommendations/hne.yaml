@@ -1,0 +1,35 @@
+# Chhattisgarhi works the learner finds (a library, a stage, a shop) and the app asks the questions after the learner has marked the work as seen, read or heard.
+# Nothing of a work is quoted. Each briefing and question is taken only from the English Wikipedia articles (official dump of 2026-12-01,
+# read 2026-12-23, CC BY-SA 4.0); wrong options are invented distractors. No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-hne"
+language: "hne"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Habib Tanvir
+  - id: "hne-rec-gaon-ke-naon-sasural"
+    medium: "play"
+    title: { text: "Gaon Ke Naon Sasural, Mor Naon Damand" }
+    creator: ["hne-habib-tanvir"]
+    year: 1972
+    level: "B1"
+    briefing: { en: "A play by Habib Tanvir in the Chhattisgarhi Nach style, staged in 1972. It is based on a comic folk tale in which an old man falls in love with a young woman, who later elopes with another young man." }
+    questions:
+      - { id: "q1", prompt: { en: "Which folk style does the play use?" }, options: { en: ["Nach", "Kathakali", "Yakshagana"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who falls in love with the young woman?" }, options: { en: ["A young soldier", "An old man", "A merchant's son"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What kind of tale is it based on?" }, options: { en: ["A war epic", "A ghost story", "A comic folk tale"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Habib Tanvir
+  - id: "hne-rec-charandas-chor"
+    medium: "play"
+    title: { text: "Charandas Chor" }
+    creator: ["hne-habib-tanvir"]
+    year: 1975
+    level: "B1"
+    briefing: { en: "Habib Tanvir's best known play, about a thief in the manner of Robin Hood. It uses the Chhattisgarhi Nach style, with a chorus that comments through song." }
+    questions:
+      - { id: "q1", prompt: { en: "What is Charandas?" }, options: { en: ["A thief", "A king", "A priest"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does the chorus do in this style?" }, options: { en: ["Sells tickets", "Comments through song", "Paints the set"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the play win at Edinburgh in 1982?" }, options: { en: ["The Booker Prize", "The Jnanpith Award", "A Fringe First"] }, answer: 3 }
+    tags: ["unreviewed"]
