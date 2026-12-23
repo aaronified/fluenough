@@ -385,4 +385,3 @@ Facets a deck builder doubts, for a Quechua reviewer. See [README](README.md). R
 | qu-5041 | qu-culture-3 | word | Spelling from the Quechua Wikipedia title; may not be the Cusco form | Sonnet builder (qu culture) | 2026-12-23 |
 | qu-5049 | qu-culture-3 | word | Wikipedia species title; unsure speakers say Antikuna | Sonnet builder (qu culture) | 2026-12-23 |
 | qu-5072 | qu-proverbs-1 | word | Spelling suwa and qilla follows the Quechua Wikipedia; the English source writes sua and qhilla | Sonnet builder (qu culture) | 2026-12-23 |
-| qu-0025 | qu-phrasebook | meaning | Glossed how much, but Wiktionary and qu-questions give hayk'aq as when | Sonnet builder (qu culture) | 2026-12-23 |
