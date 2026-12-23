@@ -16,3 +16,4 @@ Facets a deck builder doubts, for a Tulu reviewer. See [README](README.md). Rows
 | tcy-1133 | tcy-nature | meaning: Wiktionary lists both ಮಳೆ and ಬರ್ಸೊ as rain; only ಮಳೆ is taught; confirm which is usual | Sonnet builder (tcy A1 wave 1) | 2026-12-08 |
 | tcy-1186 | tcy-everyday-verbs | form: Wiktionary headwords Tulu verbs in the -ನಿ form; confirm it is the right citation form to teach | Sonnet builder (tcy A1 wave 1) | 2026-12-08 |
 | course-wide | word completion (tcy-2000 up) | meaning: most glosses are the English translation line of a tcy.wiktionary.org entry, copied with light trimming; several look copied or too narrow, so a Tulu speaker should check them | Sonnet (tcy completion pass) | 2026-12-23 |
+| course-wide | proverbs (tcy-4000 up) | spelling: the sayings come from an unproofread Tulu Wikisource scan of Brigel 1872; a Tulu speaker should check them | Sonnet (tcy completion pass) | 2026-12-23 |
