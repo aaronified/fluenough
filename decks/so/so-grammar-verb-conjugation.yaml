@@ -1,0 +1,65 @@
+schema: 1
+id: "so-grammar-verb-conjugation"
+part: "core"
+kind: "grammar"
+language: { code: "so", iso639_3: "som", name: "Somali", script: "latin", tts: "so-SO", icon: "So" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Somali inflection tables and head lines (CC BY-SA), kaikki.org dump of 2026-10-30"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["i", "you", "he", "she", "we", "you-all", "they"]
+  entries:
+    - lemma: "cab"
+      forms:
+        "i": "cabbaa"
+        "you": "cabtaa"
+        "he": "cabbaa"
+        "she": "cabtaa"
+        "we": "cabnaa"
+        "you-all": "cabtaan"
+        "they": "cabbaan"
+    - lemma: "kac"
+      forms:
+        "i": "kacaa"
+        "you": "kacdaa"
+        "he": "kacaa"
+        "she": "kacdaa"
+        "we": "kacnaa"
+        "you-all": "kacdaan"
+        "they": "kacaan"
+    - lemma: "qor"
+      forms:
+        "i": "qoraa"
+        "you": null
+        "he": "qoraa"
+        "she": null
+        "we": null
+        "you-all": null
+        "they": "qoraan"
+    - lemma: "cayaar"
+      forms:
+        "i": "cayaaraa"
+        "you": null
+        "he": "cayaaraa"
+        "she": null
+        "we": null
+        "you-all": null
+        "they": "cayaaraan"
+    - lemma: "afuuf"
+      forms:
+        "i": "afuufaa"
+        "you": null
+        "he": "afuufaa"
+        "she": null
+        "we": null
+        "you-all": null
+        "they": "afuufaan"
+    - lemma: "maax"
+      forms:
+        "i": "maaxaa"
+        "you": null
+        "he": "maaxaa"
+        "she": null
+        "we": null
+        "you-all": null
+        "they": "maaxaan"

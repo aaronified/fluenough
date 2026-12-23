@@ -1,0 +1,25 @@
+schema: 1
+id: "so-en-grammar-grammatical-gender"
+kind: "layer"
+core: "so-grammar-grammatical-gender"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Gender and the article"
+license: "CC-BY-SA-4.0"
+description: "Somali nouns are masculine or feminine, and the article shows which. Not yet checked by a Somali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Gender and the article"
+  slot_name: "form"
+  slots: { "definite": "the ...", "this": "this ..." }
+  entries:
+    "inan": "son (masculine)"
+    "walaal": "brother or sibling (masculine)"
+    "dad": "people (masculine)"
+    "duq": "elder (masculine)"
+    "naag": "woman (feminine)"
+    "gabadh": "daughter (feminine)"
+    "hooyo": "mother (feminine)"
+    "eeddo": "paternal aunt (feminine)"
+    "habaryar": "maternal aunt (feminine)"
+    "abbaanwarre": "husband (masculine)"
+  notes: "The article is added to the end of the noun. A masculine noun takes an ending with k, or with g or h in its place (inanka, abbaanwarraha); a feminine noun takes t, or d or dh (naagta, hooyada, gabadhdha). The forms are Wiktionary's; an empty cell is a form it does not give."
