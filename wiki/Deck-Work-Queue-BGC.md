@@ -44,3 +44,32 @@ Decisions made by the builder:
 Left for the owner: a Haryanvi speaker's review of `docs/review-queue/bgc.md` and of the older first words and phrasebook; a published grammar or speaker for anything beyond this. Branch to delete after merge: `decks/bgc-a1-wave1`.
 
 Lesson: the Wiktionary API rate-limited (429) the shared proxy IP several times; batches of 25 titles per request with 4 s gaps and a User-Agent finished the whole category.
+
+## 4. Completion pass, 2026-12-23
+
+| PR (decks-live) | Added | Sources |
+|---|---|---|
+| #2346 | 173 word cards (`bgc-1200` to `bgc-1375`, with gaps), planned word counts restored | English Wiktionary entries and translation tables; one card from the Incubator test Wiktionary (flagged) |
+| #2348 | 12 culture cards, 5 creators, 1 recommendation, 10 situation sheets | English Wikipedia; one name from the Incubator Wp/bgc |
+
+| B1Progress for `bgc` | Before | After (computed) |
+|---|---|---|
+| Planned words written | 84 / 2552 (3.3%) | 253 / 2829 (8.9%) |
+| Grammar topics | 0 / 20 | 0 / 20 |
+| Path units written | 11 / 88 | 33 / 88 |
+| Culture | 0 / 72 | 12 / 72 |
+| Stage | alpha | alpha |
+
+Sources were read from the official dumps (dumps.wikimedia.org) after the API returned 429. Tatoeba and kaikki have no Haryanvi data.
+
+| Gap | Reason |
+|---|---|
+| Words | Wiktionary is used up, except synonyms, spelling variants, one sexual term and three hyphenated words whose parts have no sourced gloss |
+| Incubator Wt/Wp `bgc` | almost all in Perso-Arabic script, which the course does not teach. **Owner question:** add it, as Kaithi was added for Magahi? |
+| Grammar, script decks, IPA | no paradigm or rule in any source read |
+| Examples | only one Wiktionary example has an English translation, and its words are not glossed |
+| Proverbs | none in Wiktionary with an English meaning. Maconachie's *Selected Agricultural Proverbs of the Panjab* (1890) was not looked for: it is not on Wikisource or in this session's allowed sources |
+| Culture beyond 12 | English Wikipedia gives a Devanagari name for few Haryana subjects |
+| Recommendations beyond one | other works have no creator with a sourced birth year |
+
+Branches to delete: `decks/bgc-c-words`, `decks/bgc-c-culture`.
