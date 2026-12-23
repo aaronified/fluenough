@@ -37,3 +37,24 @@ Shortfall against the plan (about 690 words, 345 built): the Quechua Wiktionary 
 Left for the owner: a Quechua speaker's review of `docs/review-queue/qu.md` (variety and spelling, A1 level, the glosses); the many A1 words the source does not hold. Branch to delete after merge: `decks/qu-a1-wave1`.
 
 Lesson: Quechua Wiktionary is a thin, mixed-variety source, so a thin wave stops about half way to the plan; the dictionary pack and the kaikki dump are one and the same source, so the deck can be built from `dictionaries/qu` on decks-live without a network fetch.
+
+## 4. Completion pass (2026-12-23)
+
+| B1Progress (from decks-live's index) | Before | After |
+|---|---|---|
+| Planned words to B1 | 355 / 2455 (14.5%) | 1631 / 2455 (66.4%) |
+| A1 / A2 / B1 words | 355/355, 0/900, 0/1200 | 355/355, 622/900, 654/1200 |
+| Grammar topics | 0 / 14 | 14 / 14 |
+| Culture cards | 0 / 72 | 72 / 72 |
+| Stage | Alpha | Beta (`qu-cinema` and `qu-weddings` unwritten) |
+
+Merged into decks-live: #2361 (1,722 word cards), #2363 (grammar and Tatoeba sentence decks), #2365 (culture, 1 proverb, 12 situation sheets, 11 creators, 3 recommendations). Planned `words` numbers are unchanged. Incubator: nothing used.
+
+Gaps:
+
+- Words: Wiktionary has no more usable on-theme words (the maximum, per the Complete definition). Thinnest: journeys, hobbies, phone, workplace, news, travel, services, careers, illness. `qu-cinema` and `qu-weddings` have none.
+- Variety: Wiktionary and Tatoeba do not reliably separate Quechua varieties. Doubtful words, most translation-table ones among them, are rows in `docs/review-queue/qu.md`.
+- Proverbs: one with an English source. The Quechua Wikipedia page "Chanin yachaykuna" lists more, with Spanish meanings only.
+- Situations: no post or bank sheet (not enough fitting cards).
+- Recommendations: Retablo, Uchpa and Liberato Kani left out (no sourced birth year for the creator).
+- Card `qu-0025` glosses *Hayk'aq?* as "how much?"; Wiktionary gives "when". Unchanged; it needs a decision.
