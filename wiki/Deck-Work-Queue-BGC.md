@@ -50,14 +50,14 @@ Lesson: the Wiktionary API rate-limited (429) the shared proxy IP several times;
 | PR (decks-live) | Added | Sources |
 |---|---|---|
 | #2346 | 173 word cards (`bgc-1200` to `bgc-1375`, with gaps), planned word counts restored | English Wiktionary entries and translation tables; one card from the Incubator test Wiktionary (flagged) |
-| #2348 | 12 culture cards, 5 creators, 1 recommendation, 10 situation sheets | English Wikipedia; one name from the Incubator Wp/bgc |
+| #2348 (**open**: CI green, review applied, not merged) | 12 culture cards, 5 creators, 1 recommendation, 10 situation sheets | English Wikipedia; one name from the Incubator Wp/bgc |
 
 | B1Progress for `bgc` | Before | After (computed) |
 |---|---|---|
 | Planned words written | 84 / 2552 (3.3%) | 253 / 2829 (8.9%) |
 | Grammar topics | 0 / 20 | 0 / 20 |
 | Path units written | 11 / 88 | 33 / 88 |
-| Culture | 0 / 72 | 12 / 72 |
+| Culture | 0 / 72 | 12 / 72 once #2348 merges |
 | Stage | alpha | alpha |
 
 Sources were read from the official dumps (dumps.wikimedia.org) after the API returned 429. Tatoeba and kaikki have no Haryanvi data.
@@ -72,4 +72,4 @@ Sources were read from the official dumps (dumps.wikimedia.org) after the API re
 | Culture beyond 12 | English Wikipedia gives a Devanagari name for few Haryana subjects |
 | Recommendations beyond one | other works have no creator with a sourced birth year |
 
-Branches to delete: `decks/bgc-c-words`, `decks/bgc-c-culture`.
+Branches to delete: `decks/bgc-c-words`, and `decks/bgc-c-culture` after #2348 merges.
