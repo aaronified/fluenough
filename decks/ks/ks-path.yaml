@@ -268,7 +268,9 @@ units:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Kashmiri on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Kashmiri on the theme festivals" } }
-  - planned: { id: "ks-grammar-past", grammar: ["past-tense", "ergative-agreement"] }
+  - decks: ["ks-grammar-past-tense", "ks-grammar-past-tense-sentences", "ks-grammar-ergative-agreement"]
+    words: 0
+    grammar: ["past-tense", "ergative-agreement"]
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Kashmiri showing past tense, ergative agreement" } }
     reading_passages:
@@ -291,7 +293,9 @@ units:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Kashmiri on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Kashmiri on the theme eating out" } }
-  - planned: { id: "ks-grammar-future", grammar: ["future"] }
+  - decks: ["ks-grammar-future"]
+    words: 0
+    grammar: ["future"]
     listening_passages:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Kashmiri showing future" } }
     reading_passages:
@@ -314,7 +318,9 @@ units:
       - { id: "school-heard", text: { "en": "A short spoken passage in Kashmiri on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Kashmiri on the theme school" } }
-  - planned: { id: "ks-grammar-oblique-case", grammar: ["oblique-case"] }
+  - decks: ["ks-grammar-oblique-case"]
+    words: 0
+    grammar: ["oblique-case"]
     listening_passages:
       - { id: "grammar-oblique-case-heard", text: { "en": "A short spoken passage in Kashmiri showing oblique case" } }
     reading_passages:
@@ -492,7 +498,9 @@ units:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Kashmiri on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Kashmiri on the theme weddings" } }
-  - planned: { id: "ks-grammar-conditional-clauses", grammar: ["conditional-clauses"] }
+  - decks: ["ks-grammar-conditional-clauses"]
+    words: 0
+    grammar: ["conditional-clauses"]
     listening_passages:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Kashmiri showing conditional clauses" } }
     reading_passages:

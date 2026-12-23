@@ -1,0 +1,32 @@
+schema: 1
+id: "ks-en-grammar-past-tense-sentences"
+kind: "layer"
+core: "ks-grammar-past-tense-sentences"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The past: sentences"
+license: "CC-BY-SA-4.0"
+description: "Two past-tense example sentences from Wiktionary. Not yet checked by a Kashmiri speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "ks-16000":
+    native: "I read a book"
+    notes:
+      "n1": "مےٚ (me) is 'by me', the form of بہٕ (bụ) used with a past verb that has an object. کِتاب (kitāb) is feminine, so the verb is پٔر (pạr). This sentence is an example in Wiktionary."
+    bases:
+      "مےٚ": "by me (the past form of بہٕ (bụ), I)"
+      "پٔر": "read (the past of پَرُن (parun), with a feminine thing)"
+    confusables:
+      "c1": { why: "پَرُن (parun): This is the dictionary form, 'to read', not the past form." }
+      "c2": { why: "بہٕ (bụ): This is 'I' as the subject of a present sentence, not the form used with this past verb." }
+      "c3": { why: "چھُس (chus): This is 'am', for the present." }
+  "ks-16001":
+    native: "He went to the village to live"
+    notes:
+      "n1": "گَو (gav) is the past of گَژھُن (gaċhun), 'to go'. روزنہِ (rōzni) is 'in order to live'. This sentence is an example in Wiktionary."
+    bases:
+      "گَو": "went (the past of گَژھُن (gaċhun), to go)"
+      "روزنہِ": "to live, in order to stay (from روزُن (rōzun))"
+    confusables:
+      "c1": { why: "گَژھُن (gaċhun): This is the dictionary form, 'to go', not the past form." }
+      "c2": { why: "روزُن (rōzun): This is the dictionary form, 'to stay', not the form that says why." }
+      "c3": { why: "سۄ (sọ): This is 'she', and the sentence is about a man." }
