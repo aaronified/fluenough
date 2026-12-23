@@ -1,0 +1,24 @@
+schema: 1
+id: "brx-en-grammar-pronouns"
+kind: "layer"
+core: "brx-grammar-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Personal pronouns: one and many"
+description: "Bodo personal pronouns for one person and for several, from Wiktionary's pronoun table. Not yet checked by a Bodo speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Personal pronouns: one and many"
+  slot_name: "number"
+  slots:
+    "singular": "one (singular)"
+    "plural": "more than one (plural)"
+  entries:
+    "i": "I"
+    "you": "you (not honorific)"
+    "you-honorific": "you (honorific)"
+    "he-near": "he, she, it (near)"
+    "he-far": "he, she, it (far)"
+    "he-near-honorific": "he, she (honorific, near)"
+    "he-far-honorific": "he, she (honorific, far)"
+  notes: "The plural of आं (aŋ), I, is जों (zwŋ), we. Wiktionary's table gives a near and a far form for he, she and it, and honorific forms for you and for he and she."

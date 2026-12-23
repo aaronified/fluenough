@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "brx", iso639_3: "brx", name: "Bodo", script: "devanagari", icon: "बो" }
 license: "CC-BY-SA-4.0"
-source: "Wiktionary (en.wiktionary.org, Bodo (India) entries, read 2026-12-06), CC BY-SA 4.0"
+source: "Wiktionary (en.wiktionary.org, Bodo (India) entries, dump of 2026-12-01), CC BY-SA 4.0; Wikimedia Incubator, Bodo Wiktionary test wiki (incubator.wikimedia.org, Wt/brx pages, dump of 2026-12-01), CC BY-SA 4.0; Tatoeba example sentences, CC BY 2.0 FR"
 theme: "everyday-verbs"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -16,6 +16,11 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
+    examples:
+      - target: "\"जेब्लाबो थि समाव ओंखाम जा,\" आइया आंखौ बुंदोंमोन।"
+        reading: "\"zeblabw ti somao wŋkam za,\" aiya aŋkwu buŋdwŋmwno."
+      - target: "नों फिथाइ सामथाइ जानो मोजां मोनो ना?"
+        reading: "nwŋ fitai samtai zanw mwzaŋ mwnw na?"
   - id: "brx-1101"
     target: "खालाम"
     reading: "khalam"
@@ -37,3 +42,385 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
+  - id: "brx-1234"
+    target: "लों"
+    reading: "lwng"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "जेब्लाबो गोगो दै लों।"
+        reading: "zeblabw gwgw dwi lwŋ."
+      - target: "बांद्राय जुमाय लोंनाया देहानि खहा जायो।"
+        reading: "baŋdray zumay lwŋnaya dehani koha zayw."
+  - id: "brx-1235"
+    target: "हो"
+    reading: "hw"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "बे थाइजौखौ बिनो हो।"
+        reading: "be taizwukwu binw hw."
+      - target: "मोसौखौ गोजानाव होना दोनहर।"
+        reading: "mwswukwu gwzanao hwna dwnohro."
+  - id: "brx-1236"
+    target: "सोब"
+    reading: "swb"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "सिख्रिया बिबाराव बिदै सोबो।"
+        reading: "sikriya bibarao bidwi swbw."
+      - target: "बेदलावा मानसिनि थै सोबो।"
+        reading: "bedlaoa mansini twi swbw."
+  - id: "brx-1237"
+    target: "नाजा"
+    reading: "naja"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "नोंनि जिउनि थांखिखौ मोनफुंनो गले गले नाजा।"
+        reading: "nwŋni ziuni taŋkikwu mwnfuŋnw gole gole naza."
+      - target: "सैथो बाथ्राखौ सिखोमानो दानाजा।"
+        reading: "switw batrakwu sikwmanw danaza."
+  - id: "brx-1238"
+    target: "अन"
+    reading: "on"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "बिमाया गावनि फिसाफोरखौ अनो।"
+        reading: "bimaya gaoni fisafwrkwu onw."
+      - target: "नों आंखौ अनो ना?"
+        reading: "nwŋ aŋkwu onw na?"
+  - id: "brx-1239"
+    target: "खुदुम"
+    reading: "khudum"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "बिमाया गावनि गथ'खौ खुदुमदों।"
+        reading: "bimaya gaoni got'kwu kudumdwŋ."
+      - target: "बिदाया बिगैखौ अननानै खुदुमदों।"
+        reading: "bidaya bigwikwu onnanwi kudumdwŋ."
+  - id: "brx-1240"
+    target: "उन्दु"
+    reading: "undu"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "brx-1241"
+    target: "मिनि"
+    reading: "mini"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "आंनि बाथ्राखौ खोनानानै बाजैआ मिनिदों।"
+        reading: "aŋni batrakwu kwnananwi bazwia minidwŋ."
+      - target: "गथ'फोरा मिनि मिनि गेलेदों।"
+        reading: "got'fwra mini mini geledwŋ."
+  - id: "brx-1242"
+    target: "लुबै"
+    reading: "lubwi"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "आं नोंखौ नायनो लुबैदों।"
+        reading: "aŋ nwŋkwu naynw lubwidwŋ."
+      - target: "नों आपेल जानो लुबैयो ना?"
+  - id: "brx-1243"
+    target: "ला"
+    reading: "la"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "अखा हानो हागौ साथा गंसे लोगोआव ला।"
+        reading: "oka hanw hagwu sata goŋse lwgwao la."
+      - target: "जेब्लाबो गावनि देहाखौ जोथोन ला।"
+        reading: "zeblabw gaoni dehakwu zwtwn la."
+  - id: "brx-1244"
+    target: "बुं"
+    reading: "bung"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "नोंनो मा नांगौ बुं।"
+        reading: "nwŋnw ma naŋgwu buŋ."
+      - target: "आफाया बुंदोंमोन, \"फेग्रा मुवा दा जा।\""
+        reading: "afaya buŋdwŋmwn, \"fegra muoa da za.\""
+  - id: "brx-1245"
+    target: "माव"
+    reading: "maw"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "बेखौ माव।"
+        reading: "bekwu maoo."
+        source: "https://tatoeba.org/en/sentences/show/6447041"
+      - target: "आइया ननि खामानि मावो।"
+        reading: "aiya noni kamani maow."
+      - target: "समाज जौगानाय हाबा माव।"
+        reading: "somaz zwuganay haba maoo."
+  - id: "brx-1246"
+    target: "नु"
+    reading: "nu"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "जों मेगनजों नुयो।"
+        reading: "zwŋ megonzwŋ nuyw."
+  - id: "brx-1247"
+    target: "नाय"
+    reading: "nay"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "थेमा नायनि फै।"
+        reading: "tema nayni fwi."
+        source: "https://tatoeba.org/en/sentences/show/3339482"
+      - target: "नों फख्रिनि दैयाव मा नायदों?"
+        reading: "nwŋ fokrini dwiyao ma naydwŋ?"
+  - id: "brx-1248"
+    target: "मोनाम"
+    reading: "mwnam"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "आलु सेवनाया गाज्रि मोनामो।"
+        reading: "alu seonaya gazri mwnamw."
+      - target: "आं माबा मोनसे गेसाव मोनामनाय मोनदों।"
+        reading: "aŋ maba mwnse gesao mwnamnay mwndwŋ."
+  - id: "brx-1249"
+    target: "खार"
+    reading: "khar"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "आंनि उन्दै फंबाइया गोख्रै खारनो हायो।"
+        reading: "aŋni undwi foŋbaiya gwkrwi karnw hayw."
+      - target: "\"सान्दुंआव दा खार,\" बिमाया गथ'खौ बुंदोंमोन।"
+        reading: "\"sanduŋao da kar,\" bimaya got'kwu buŋdwŋmwno."
+      - target: "बिनि नखरा जोंनि गामिनिफ्राइ गुबुन दाबसे जायगायाव खारलांबाय।"
+        reading: "bini nokra zwŋni gaminifrai gubun dabse zaygayao karlaŋbayo."
+  - id: "brx-1250"
+    target: "थाबाय"
+    reading: "thabay"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "बिसोर सानफ्रोमबो स्कुलाव थाबायनानै थाङो।"
+      - target: "गथ'साया थाबायनो रोंबाय।"
+        reading: "got'saya tabaynw rwŋbayo."
+  - id: "brx-1251"
+    target: "बि"
+    reading: "bi"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "\"इसोरनाव बोर बि, नोंनि साननाया जाफुंगोन,\" बियो आंखौ बुंदोंमोन।"
+        reading: "\"iswrnao bwr bi, nwŋni sannaya zafuŋgwn,\" biyw aŋkwu buŋdwŋmwno."
+      - target: "गावनि मावनाय गोरोन्थिनि थाखाय फिसालाया बिफानियाव निमाहा बिदों।"
+        reading: "gaoni maonay gwrwntini takay fisalaya bifaniyao nimaha bidwŋ."
+  - id: "brx-1252"
+    target: "ज"
+    reading: "jo"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "आफाया खामफ्लाइयाव जनानै आरुं जिरगासिनो दं।"
+        reading: "afaya kamoflaiyao zonanwi aruŋ zirgasinw doŋ."
+      - target: "दैसा सेराव जनानै लावखारा सिफुं सुदों।"
+        reading: "dwisa serao zonanwi laokara sifuŋ sudwŋ."
+  - id: "brx-1253"
+    target: "खोना"
+    reading: "khwna"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "आं सिंहनि सोगोमनाय खोनादोंमोन।"
+        reading: "aŋ siŋhni swgwmnay kwnadwŋmwno."
+      - target: "आं सोरनिबा सुनाय सिफुंनि देंखो खोनादों।"
+        reading: "aŋ swrniba sunay sifuŋni deŋkw kwnadwŋ."
+  - id: "brx-1254"
+    target: "थां"
+    reading: "thang"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "नों दिनै दुब्लियाव दा थां।"
+        reading: "nwŋ dinwi dubliyao da taŋ."
+      - target: "नों गाबोन ना गुरनो थांगोन नामा?"
+        reading: "nwŋ gabwn na gurnw taŋgwn nama?"
+  - id: "brx-1255"
+    target: "फै"
+    reading: "phwi"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "गोखरै फै।"
+        reading: "gwkrwi fwi."
+        source: "https://tatoeba.org/en/sentences/show/8619194"
+      - target: "नों फैगौ रबिबार खालि जोंनि न'आव फै।"
+        reading: "nwŋ fwigwu robibar kali zwŋni n'ao fwi."
+      - target: "नों गुवाहाटीनिफ्राय गामियाव माब्ला फैगोन?"
+  - id: "brx-1256"
+    target: "ने"
+    reading: "ne"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "आंखौबो दसे ने।"
+        reading: "aŋkwubw dose ne."
+      - target: "गथ'आ न'आव फैनायखौ बिमाया नेगासिनो दं।"
+        reading: "got'a n'ao fwinaykwu bimaya negasinw doŋ."
+  - id: "brx-1257"
+    target: "सं"
+    reading: "song"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "आइया दिनै गोथाव ओंख्रि संदों।"
+        reading: "aiya dinwi gwtao wŋkri soŋdwŋ."
+      - target: "नों ओंखाम संनो रोंगौ ना?"
+        reading: "nwŋ wŋkam soŋnw rwŋgwu na?"
+  - id: "brx-1258"
+    target: "सों"
+    reading: "swng"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "फोरोंगिरिया फरायसानाव बिगियाननि मोनसे सोंथि सोंदों।"
+        reading: "fwrwŋgiriya foraysanao bigiyanni mwnse swŋti swŋdwŋ."
+      - target: "खांख्राइनि आथिंआ थोंबेसे बिनाव सों।"
+        reading: "kaŋkraini atiŋa twŋbese binao swŋ."
+      - target: "आइआ सिथ्लायाव हिसान सोंदों।"
+        reading: "aia sitlayao hisan swŋdwŋ."
+  - id: "brx-1259"
+    target: "हम"
+    reading: "hom"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "आइजोआ माइ दुब्लियाव ना हमगासिनो दं।"
+        reading: "aizwa mai dubliyao na homgasinw doŋ."
+      - target: "बे दिरुंखौ हम।"
+        reading: "be diruŋkwu homo."
+      - target: "आइआ आंनि थाखाय बिथा थाइसे हमदों।"
+        reading: "aia aŋni takay bita taise homdwŋ."
+  - id: "brx-1260"
+    target: "हाब"
+    reading: "hab"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "एनजरा गुदुङाव हाबबाय।"
+        reading: "enozra guduŋao habbayo."
+      - target: "गथ'नि मेगनाव खुथा हाबदों।"
+        reading: "got'ni megnao kuta habdwŋ."
+      - target: "बे लामाजों गारि हाबो ना?"
+        reading: "be lamazwŋ gari habw na?"
+  - id: "brx-1261"
+    target: "बाय"
+    reading: "bay"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "फावगालिआ हाथाइनिफ्राय बजासे खुन्दुं बायबाय।"
+        reading: "faogalia hatainifray bozase kunduŋ baybayo."
+      - target: "नों अमा फिसा बायबाय नामा?"
+        reading: "nwŋ oma fisa baybay nama?"
+      - target: "बार हुंखाजों बारिनि गय बिफां फांसे बायबाय।"
+        reading: "bar huŋkazwŋ barini goy bifaŋ faŋse baybayo."
+  - id: "brx-1262"
+    target: "गेले"
+    reading: "gele"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "बियो गेलेग्रा फोथाराव फुटबल गेलेनो थांबाय।"
+      - target: "गथ'फोरा दंफां ओंखाम-ओंख्रि गेलेदों।"
+        reading: "got'fwra doŋfaŋ wŋkam-wŋkri geledwŋ."
+  - id: "brx-1263"
+    target: "गान"
+    reading: "gan"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "बर' हिनजावफोरा दख'ना गानो।"
+        reading: "bor' hinzaofwra dok'na ganw."
+      - target: "आखाइयाव नों सनानि आसान गानदों नामा?"
+        reading: "akaiyao nwŋ sonani asan gandwŋ nama?"
+      - target: "बिनि गोदोनायाव दोंसे बिबारनि माला गानहो।"
+        reading: "bini gwdwnayao dwŋse bibarni mala ganhw."
+  - id: "brx-1264"
+    target: "लिं"
+    reading: "ling"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "\"गाबोन अखा हायाब्ला माइ गायनाय साउरिखौ दा लिं,\" आफाया आंखौ बुंदोंमोन।"
+        reading: "\"gabwn oka hayabla mai gaynay saurikwu da liŋ,\" afaya aŋkwu buŋdwŋmwno."
+      - target: "ओंखाम गोरलै जानो बियो नोंखौबो लिंदों ना?"
+        reading: "wŋkam gwrlwi zanw biyw nwŋkwubw liŋdwŋ na?"
+      - target: "आं नोंखौ मा सोमोन्दो लिंनो?"
+        reading: "aŋ nwŋkwu ma swmwndw liŋnw?"

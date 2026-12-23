@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "brx", iso639_3: "brx", name: "Bodo", script: "devanagari", icon: "बो" }
 license: "CC-BY-SA-4.0"
-source: "Wiktionary (en.wiktionary.org, Bodo (India) entries, read 2026-12-06), CC BY-SA 4.0"
+source: "Wiktionary (en.wiktionary.org, Bodo (India) entries, dump of 2026-12-01), CC BY-SA 4.0; Wikimedia Incubator, Bodo Wiktionary test wiki (incubator.wikimedia.org, Wt/brx pages, dump of 2026-12-01), CC BY-SA 4.0"
 theme: "places"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -45,3 +45,31 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "note" }
+    examples:
+      - target: "बुरलुंबुथुरा मोनसे दैमा।"
+        reading: "burluŋbutura mwnse dwima."
+      - target: "भारतनि बांसिन नोगोरफोरा दैमा सेराव दं।"
+  - id: "brx-1412"
+    target: "हिसानसालि"
+    reading: "hisansali"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "मैनाथिया गावनि हिसानसालियाव सि दादों।"
+        reading: "mwinatiya gaoni hisansaliyao si dadwŋ."
+      - target: "आंनि हिसानसालियाव गोबां रोखोमनि जि दानाय जायो।"
+        reading: "aŋni hisansaliyao gwbaŋ rwkwmni zi danay zayw."
+  - id: "brx-1413"
+    target: "न"
+    reading: "no"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "आंनि नआ गामियाव दं।"
+        reading: "aŋni noa gamiyao doŋ."
+      - target: "नोगोराव गोबां गेदेर गेदेर न दं।"
+        reading: "nwgwrao gwbaŋ geder geder no doŋ."
