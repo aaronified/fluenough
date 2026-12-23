@@ -46,3 +46,34 @@ Left for the owner:
 - A published grammar or a speaker for grammar units, examples, scripts and IPA; the Wikipedia articles on the Boro language and the Bodo script, and Tatoeba, if they become reachable.
 - A phonetician for any engine.
 - Branch to delete after merge: `decks/brx-a1-wave1`.
+
+## 4. Completion pass, 2026-12-23
+
+Goal: Wiktionary + Tatoeba maximum (smaller than B1 + culture), with culture, proverbs, creators, recommendations and situations where sourced. Both PRs merged to decks-live with one Sonnet review each.
+
+| Measure (`B1Progress`) | Before | After |
+|---|---|---|
+| Planned words written | 55 / 2501 (2%) | 341 / 2814 (12%) |
+| Grammar topics | 0 / 20 | 2 / 20 |
+| Path units written | 11 / 87 | 49 / 88 |
+| Culture cards | 0 / 72 | 72 / 72 |
+| Stage | Alpha | Alpha |
+
+The planned total rose because the A1 pass had lowered the word counts of filled units; they are restored.
+
+| PR | What |
+|---|---|
+| #2332 | 289 word cards, two pronoun grammar decks |
+| #2333 | 72 culture cards, 3 proverbs, 3 situation sheets, 2 more creators, 4 more recommendations |
+
+Sources, replacing the "source is thin" finding of section 2: the Bodo Wiktionary test wiki on Wikimedia Incubator (mostly one contributor, unreviewed, CC BY-SA 4.0), the en.wiktionary, enwiki, Wikidata and Incubator dumps of 2026-12-01 from dumps.wikimedia.org (the APIs returned 429), and Tatoeba's Bodo export (11 sentences).
+
+| Gap | Reason |
+|---|---|
+| Example sentences (523 held back, recoverable from commit `64c923f6c` of #2332) | brx has a B1 plan, so every word of an example needs a taught card or a `bases` entry, and no source gives the base words. A Bodo reader can supply them (review queue) |
+| Words to B1 | the sources are used up; sexual or vulgar entries and entries with no English gloss or reading were left out |
+| Grammar beyond pronouns and case markers | no sourced paradigms |
+| Proverbs | only 3 have English; the Wikisource dump has no Bodo proverbs |
+| Recommendations for films Jwlwi, Dau Huduni Methai and Sahitya Akademi books | no sourced birth or publication year |
+
+Branches to delete: `decks/brx-c-words`, `decks/brx-c-culture`.
