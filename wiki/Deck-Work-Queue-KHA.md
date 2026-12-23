@@ -46,3 +46,26 @@ Decisions made by the builder:
 Left for the owner: a Khasi speaker's review of `docs/review-queue/kha.md`. Branch to delete after merge: `decks/kha-a1-wave1`.
 
 Lesson: the MediaWiki API was not needed; the category page (two pages of 200) plus `index.php?action=raw` at 4 s gaps fetched all 212 entries in about 14 minutes.
+
+## 4. Completion pass (2026-12-23)
+
+[#2353](https://github.com/aaronified/fluenough/pull/2353) into decks-live: **open, to be merged**. All CI checks are green on `acecca54` and one Sonnet review's findings are applied; this session's merge was refused by its permission check.
+
+| Measure | Before | After #2353 (computed from the branch) |
+|---|---|---|
+| B1 planned words | 130 of 2,519 | 224 of 2,556 |
+| Grammar topics | 0 of 17 | 10 of 17 |
+| Culture cards | 0 of 72 | 72 of 72 |
+
+Also in the PR: 30 Tatoeba sentences (29 after review), 4 proverbs, 6 creators, 3 recommendations, 8 situation sheets.
+
+| Gap | Reason |
+|---|---|
+| Words | Every entry of the Wiktionary dictionary pack is a card or an `alt_target`; only the prefixes `jing-` and `pyn-` are left out. There is no Khasi Wiktionary test wiki |
+| Sentences | 2,497 Tatoeba sentences, but very few use only words Wiktionary glosses (`ban`, `ba`, `leh`, `don`, `ha` have no gloss) |
+| Grammar | 7 topics without a sourced table: sound differences, word order, imperative, comparison, clause linking, conditional, reported speech |
+| Situations | 8 sheets, 4 of them on icons the released app does not draw; no sourced cards for the rest |
+| Proverbs | 4, all from Gurdon; none found in the Wikiquote or Wikisource dumps |
+| Recommendations | No dated work found for Soso Tham; Rafy's *Folk-Tales* left out (no birth year for Rafy) |
+
+For the owner: multilingual Wikisource holds U Nissor Singh's public-domain Khasi–English dictionary. It was not used, because word cards come from Wiktionary or Tatoeba only; allowing it would fill far more units.
