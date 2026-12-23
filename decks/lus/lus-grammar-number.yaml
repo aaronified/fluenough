@@ -1,0 +1,51 @@
+schema: 1
+id: "lus-grammar-number"
+part: "core"
+kind: "grammar"
+language: { code: "lus", iso639_3: "lus", name: "Mizo", script: "latin", icon: "M" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary (Mizo pronoun and noun entries: the plural forms they give) and, for mipa and naupang, English Wikipedia, \"Mizo language\" (both CC BY-SA)"
+pattern:
+  slots: ["singular", "plural"]
+  entries:
+    - lemma: "kha"
+      key: "kha"
+      forms:
+        "singular": "kha"
+        "plural": "khâng"
+    - lemma: "khi"
+      key: "khi"
+      forms:
+        "singular": "khi"
+        "plural": "khîng"
+    - lemma: "khu"
+      key: "khu"
+      forms:
+        "singular": "khu"
+        "plural": "khûng"
+    - lemma: "saw"
+      key: "saw"
+      forms:
+        "singular": "saw"
+        "plural": "sâwng"
+    - lemma: "chu"
+      key: "chu"
+      forms:
+        "singular": "chu"
+        "plural": "chûng"
+    - lemma: "mipa"
+      key: "mipa"
+      forms:
+        "singular": "mipa"
+        "plural": ["mipate", "mipaho"]
+    - lemma: "naupang"
+      key: "naupang"
+      forms:
+        "singular": "naupang"
+        "plural": ["naupangte", "naupangho"]
+    - lemma: "vok"
+      key: "vok"
+      forms:
+        "singular": "vok"
+        "plural": "vokte"
