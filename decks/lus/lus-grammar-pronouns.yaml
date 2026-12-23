@@ -1,0 +1,41 @@
+schema: 1
+id: "lus-grammar-pronouns"
+part: "core"
+kind: "grammar"
+language: { code: "lus", iso639_3: "lus", name: "Mizo", script: "latin", icon: "M" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary (Mizo pronoun entries, clitic and free forms) (CC BY-SA)"
+pattern:
+  slots: ["short", "free"]
+  entries:
+    - lemma: "ka"
+      key: "ka"
+      forms:
+        "short": "ka"
+        "free": "kei"
+    - lemma: "i"
+      key: "i"
+      forms:
+        "short": "i"
+        "free": "nang"
+    - lemma: "a"
+      key: "a"
+      forms:
+        "short": "a"
+        "free": "ani"
+    - lemma: "kan"
+      key: "kan"
+      forms:
+        "short": "kan"
+        "free": "keini"
+    - lemma: "in"
+      key: "in"
+      forms:
+        "short": "in"
+        "free": "nangni"
+    - lemma: "an"
+      key: "an"
+      forms:
+        "short": "an"
+        "free": "anni"

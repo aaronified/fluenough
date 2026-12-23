@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "lus", iso639_3: "lus", name: "Mizo", script: "latin", icon: "M" }
 license: "CC-BY-SA-4.0"
-source: "en.wiktionary.org Mizo entries (CC BY-SA), read 2026-12-11 via the kaikki.org dump in dictionaries/lus"
+source: "en.wiktionary.org Mizo entries and translation tables (CC BY-SA), via the kaikki.org dump, and the Mizo Wiktionary test wiki on Wikimedia Incubator (CC BY-SA); each card's note says which"
 theme: "family"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -124,6 +124,39 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "lus-1119"
     target: "hotu"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "lus-2016"
+    target: "awmpui"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "lus-2017"
+    target: "awmpui nula"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "awmpui", base: "awmpui" }
+      - { word: "nula", ref: "lus-1114" }
+  - id: "lus-2018"
+    target: "bawi"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "lus-2019"
+    target: "mâkpa"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "lus-2020"
+    target: "nufa"
     pos: "noun"
     tags: ["unreviewed"]
     notes:

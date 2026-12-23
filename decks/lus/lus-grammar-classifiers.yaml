@@ -1,0 +1,56 @@
+schema: 1
+id: "lus-grammar-classifiers"
+part: "core"
+kind: "grammar"
+language: { code: "lus", iso639_3: "lus", name: "Mizo", script: "latin", icon: "M" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary (Mizo numeral entries: the inanimate forms they give) (CC BY-SA)"
+pattern:
+  slots: ["pa", "inanimate"]
+  entries:
+    - lemma: "pakhat"
+      key: "pakhat"
+      forms:
+        "pa": "pakhat"
+        "inanimate": "khat"
+    - lemma: "pahnih"
+      key: "pahnih"
+      forms:
+        "pa": "pahnih"
+        "inanimate": "hnih"
+    - lemma: "pathum"
+      key: "pathum"
+      forms:
+        "pa": "pathum"
+        "inanimate": "thum"
+    - lemma: "pali"
+      key: "pali"
+      forms:
+        "pa": "pali"
+        "inanimate": "li"
+    - lemma: "panga"
+      key: "panga"
+      forms:
+        "pa": "panga"
+        "inanimate": "nga"
+    - lemma: "paruk"
+      key: "paruk"
+      forms:
+        "pa": "paruk"
+        "inanimate": "ruk"
+    - lemma: "pasarih"
+      key: "pasarih"
+      forms:
+        "pa": "pasarih"
+        "inanimate": "sarih"
+    - lemma: "pariat"
+      key: "pariat"
+      forms:
+        "pa": "pariat"
+        "inanimate": "riat"
+    - lemma: "pakua"
+      key: "pakua"
+      forms:
+        "pa": "pakua"
+        "inanimate": "kua"
