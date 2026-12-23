@@ -73,3 +73,14 @@ Owner order: "Complete = Wiktionary+Tatoeba maximum, or B1 plan + culture (72 ca
 - **Grammar:** polite-particles, register and classifiers are thin (few Tatoeba pairs with clear markers); about 9 markers had no usable sentence (เมื่อไหร่, เท่าไหร่ lack readings in the dump); the situation phrase for "how do I get there" was dropped because the dump has no "how" sense for ยังไง.
 - **Readings:** the A1 cards mix Paiboon and RTGS-like spellings (th-0001 to th-0030 versus the rest); `docs/review-queue/th.md` lists this for a Thai reviewer. Nothing is checked by a Thai speaker. Five situation icons (hotel, post, bank, greeting, emergency) need app 0.10.3 or newer.
 - Branches left for the owner to delete: `decks/th-c-words`, `decks/th-c-words2`, `decks/th-c-grammar`, `decks/th-c-situations`, `decks/th-c-culture`, `decks/th-c-culture2`, `decks/th-c-sentences`, `decks/th-c-topics`.
+
+## 5. Culture pass (2026-12-23)
+
+Culture cards 3 to 124 (bar: 72), PR #2378 to `decks-live`, one Sonnet review (findings fixed), CI green: `th-culture-2` to `-8` (literature; theatre, dance and music; festivals, beliefs and customs; places; history and kings; food and drink; sport, crafts, dress and language). Ids `th-11000` to `th-11122`; `th-11019` and `th-11105` were removed in review and stay unused. Source: thwiki article titles with the first sentence of the linked English Wikipedia article, from the official dumps of dumps.wikimedia.org; readings and IPA from the kaikki Thai dump. This replaces "Culture is 3 of 72" in section 4.
+
+Not done:
+
+- Creators, proverbs, recommendations: none added (12 creators, 32 proverbs and a recommendations file already exist).
+- Skipped items: no English link or no Wiktionary reading (for example Krai Thong, Lilit Phra Lo, Menora, Yi Peng, Benjarong, most large temples and modern artists); ambiguous word splits (Krayasat, Bang Rachan, Sepak takraw); foreign-centred, generic or broken first sentences (for example Larb, Sang Sinxay, Foi thong, Vesak).
+- Nothing is checked by a Thai speaker; doubts are in `docs/review-queue/th.md`.
+- Branch `decks/th-c-culture3` is left if the merge did not delete it.
