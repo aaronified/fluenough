@@ -272,7 +272,6 @@ Doubts about the course as a whole (not rows, as the README says):
 | ps-11035 | culture-2 | reading | reading built word by word from Wiktionary entries; names and endings not in an entry are from spelling | Sonnet builder (ps culture) | 2026-12-23 |
 | ps-11036 | culture-2 | reading | reading built word by word from Wiktionary entries; names and endings not in an entry are from spelling | Sonnet builder (ps culture) | 2026-12-23 |
 | ps-11037 | culture-2 | reading | reading built word by word from Wiktionary entries; names and endings not in an entry are from spelling | Sonnet builder (ps culture) | 2026-12-23 |
-| ps-11038 | culture-2 | reading | reading written from the spelling and the English name; no romanisation was read, vowels may be wrong | Sonnet builder (ps culture) | 2026-12-23 |
 | ps-11039 | culture-3 | reading | reading written from the spelling and the English name; no romanisation was read, vowels may be wrong | Sonnet builder (ps culture) | 2026-12-23 |
 | ps-11040 | culture-3 | reading | reading written from the spelling and the English name; no romanisation was read, vowels may be wrong | Sonnet builder (ps culture) | 2026-12-23 |
 | ps-11041 | culture-3 | reading | reading written from the spelling and the English name; no romanisation was read, vowels may be wrong | Sonnet builder (ps culture) | 2026-12-23 |
