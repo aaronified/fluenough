@@ -532,7 +532,6 @@ Questions about a whole unit or the course, and words left out (old table; never
 | ks-10556 | nature | reading | engine reading zav differs from Wiktionary romanisation zuv | deck builder, B1 words | 2026-12-23 |
 | ks-11059 | festivals | reading | engine reading śiv differs from Wiktionary romanisation śiw | deck builder, B1 words | 2026-12-23 |
 | ks-10723 | feelings | reading | engine reading khyamā differs from Wiktionary romanisation khæmā | deck builder, B1 words | 2026-12-23 |
-| ks-10592 | nature | reading | engine reading lvv differs from Wiktionary romanisation lōv | deck builder, B1 words | 2026-12-23 |
 | ks-10160 | body | reading | engine reading muś differs from Wiktionary romanisation miś | deck builder, B1 words | 2026-12-23 |
 | ks-10301 | shopping | reading | engine reading mọlul differs from Wiktionary romanisation mwalul | deck builder, B1 words | 2026-12-23 |
 | ks-10946 | housing | reading | engine reading vūr differs from Wiktionary romanisation wūr | deck builder, B1 words | 2026-12-23 |
