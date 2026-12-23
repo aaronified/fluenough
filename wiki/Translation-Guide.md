@@ -4,7 +4,7 @@ Two kinds of text can be translated. They work differently.
 
 | What | Where it lives | State today |
 |---|---|---|
-| The app's own text: menus, buttons, messages | `lib/l10n/app_en.arb` | English only |
+| The app's own text: menus, buttons, messages | `lib/l10n/app_en.arb` | English, Hindi, Bengali, Gujarati, Tamil, Telugu |
 | What decks say to a learner: meanings, notes, deck names | `decks/<language>/<native>/` English layers | English layers for most courses |
 
 You do not need to write Dart for either. [ADR-0006](ADR-0006-Interface-Text-Is-Tokens) set this up so that a deck contributor, who knows the language, can translate the app too.
@@ -15,7 +15,7 @@ You do not need to write Dart for either. [ADR-0006](ADR-0006-Interface-Text-Is-
 
 No visible text is written into a screen. Every label is a token with a value in an ARB file. ARB is JSON. The English file is `lib/l10n/app_en.arb`. It has about 3,500 messages. It is the template: `l10n.yaml` names it, and other languages are generated against it ([`l10n.yaml`](https://github.com/aaronified/fluenough/blob/main/l10n.yaml)).
 
-Today there is no other ARB. The app is English only. The language picker in the screens exists but is disabled, with "Feature incoming" ([#46](https://github.com/aaronified/fluenough/issues/46)).
+Besides English there are files for Hindi, Bengali, Gujarati, Tamil and Telugu. No native speaker has checked them, so corrections are welcome. A learner picks the app language on the Look and language screen in Settings, or leaves it on "Phone language".
 
 The style sheets for Indian languages are listed in [Plan: interface translation](Plan-Interface-Translation).
 
@@ -33,7 +33,7 @@ Your language then appears in `AppLocalizations.supportedLocales`, which the lan
 
 ### Rules for a translation
 
-- **Keep the placeholders.** `{count}`, `{language}` and `{title}` stand for values the app fills. Do not translate them or change their spelling. Move them where your grammar needs them.
+- **Keep the placeholders.** `{count}`, `{language}` and `{title}` stand for values the app fills. Do not translate them or change their spelling. Move them where your grammar needs them. CI checks placeholders and plural forms (`tools/check_arb.py`).
 - **Plurals and choices.** A value such as `{count, plural, =1{1 card} other{{count} cards}}` is ICU text. Keep the shape. Write the words for each case inside the braces. Your language may need more cases, such as `few` or `many`.
 - **Do not build a sentence from pieces.** If a message holds a whole sentence with a placeholder, translate the whole sentence, so you control word order.
 - **Longer text.** Hindi, Bengali and Telugu are often longer than English. The app is drawn at up to 1.4 times text size ([#505](https://github.com/aaronified/fluenough/issues/505)). Short labels are better.

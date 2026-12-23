@@ -2,6 +2,10 @@
 
 The app's own text (not deck content) in Hindi, Bengali, Gujarati, Tamil and Telugu.
 
+## State
+
+All five are on main (#2386, #2387), with every message translated. Not yet released.
+
 ## Owner's brief (2026-12-23)
 
 > "Before app review, put opus agents to do app translations (ui, not content). The most easiest indic languages only. Hindi, bengali are must. Pick at least a couple between tamil, telugu, kannada, malayalam, and gujarati (based on your expertise, more than 2 is also fine, but you must be expert in those languages)."
@@ -34,3 +38,4 @@ The app's own text (not deck content) in Hindi, Bengali, Gujarati, Tamil and Tel
 - No native speaker has checked any translation. Confidence: high for register and grammar in Hindi and Bengali, medium for Gujarati, Tamil and Telugu, low for the IPA symbol names in all five.
 - Bengali uses ঝালাই for review and অনুশীলন for practice, the reverse of Tippani, because the two mean different things here.
 - Label lengths have not been seen on a screen; the app review does that.
+- Language search matches the name exactly as shown: Telugu names that contain a zero-width non-joiner, and Hindi names with a nukta, must be typed with it.
