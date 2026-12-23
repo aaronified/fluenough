@@ -107,3 +107,14 @@ Exhausted sources, one line each:
 | Card-data note | `sat-9003` base gloss reads ᱡᱚᱦᱟᱨ as "hello" in a "good night" card; left for a Santali speaker (review queue) |
 
 Open: Santali speaker review (`docs/review-queue/sat.md`), a public-domain Santali dictionary or grammar (Bodding, Campbell) read page by page for more words and grammar.
+
+## 8. Culture pass, 2026-12-23
+
+PR #2377 on decks-live (merged, CI green, one Sonnet review): 113 culture cards `sat-11000..11113` (not 11037) in `sat-culture-1..7`. Culture 0 → 113 of 72. Each target is a Santali Wikipedia article title, each meaning the first sentence of the linked English Wikipedia article (official dumps of 2026-12-01, CC BY-SA 4.0). No API was called for content. Creators and recommendations already existed.
+
+| Gap | Reason |
+|---|---|
+| Proverbs | No sourced Santali proverb with an English source has been found |
+| Ranchi, Majhi Ramdas Tudu, Austroasiatic languages | `santali()` or the title check cannot read the satwiki title |
+| Titles and readings | Unchecked by a speaker (review queue row) |
+
