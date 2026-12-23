@@ -26,7 +26,7 @@ schema: 1
 kind: "path"
 id: "mag-path"
 language: "mag"
-description: "Magahi: the planned path to B1. Written so far: the phrasebook, the first words and three small word units and the Kaithi word decks from Wiktionary's Magahi entries."
+description: "Magahi: the planned path to B1. Written so far: the phrasebook, the first words and word units from Wiktionary (Devanagari and Kaithi) and from Wikimedia Incubator article titles."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -37,17 +37,19 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Magahi showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Magahi showing sound differences" } }
-  - planned: { id: "mag-questions", theme: "questions", words: 12 }
+  - decks: ["mag-questions-kaithi", "*"]
+    words: 12
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Magahi on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Magahi on the theme yes, no and questions" } }
-  - planned: { id: "mag-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["mag-pronouns-kaithi", "*"]
+    words: 36
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Magahi on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Magahi on the theme pronouns and people words" } }
-  - decks: ["mag-family", "*"]
+  - decks: ["mag-family", "mag-family-kaithi", "*"]
     words: 2
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Magahi on the theme family" } }
@@ -73,7 +75,8 @@ units:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Magahi showing accent marks" } }
     reading_passages:
       - { id: "script-accent-marks-text", text: { "en": "A short written text in Magahi showing accent marks" } }
-  - planned: { id: "mag-about-me", theme: "about-me", words: 8 }
+  - decks: ["mag-about-me", "mag-about-me-kaithi", "*"]
+    words: 8
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Magahi on the theme talking about yourself" } }
     reading_passages:
@@ -84,12 +87,14 @@ units:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Magahi on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Magahi on the theme everyday verbs" } }
-  - planned: { id: "mag-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["mag-adverbs-kaithi", "*"]
+    words: 54
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Magahi on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Magahi on the theme adverbs" } }
-  - planned: { id: "mag-quantities", theme: "quantities", words: 33 }
+  - decks: ["mag-quantities", "mag-quantities-kaithi", "*"]
+    words: 33
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Magahi on the theme quantities" } }
     reading_passages:
@@ -99,17 +104,20 @@ units:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Magahi showing be verb" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Magahi showing be verb" } }
-  - planned: { id: "mag-describing", theme: "describing", words: 43 }
+  - decks: ["mag-describing", "mag-describing-kaithi", "*"]
+    words: 43
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Magahi on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Magahi on the theme describing things and feelings" } }
-  - planned: { id: "mag-time", theme: "time", words: 19 }
+  - decks: ["mag-time", "mag-time-kaithi", "*"]
+    words: 19
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Magahi on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Magahi on the theme time" } }
-  - planned: { id: "mag-location", theme: "location", words: 15 }
+  - decks: ["mag-location-kaithi", "*"]
+    words: 15
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Magahi on the theme location" } }
     reading_passages:
@@ -119,22 +127,26 @@ units:
       - { id: "grammar-postpositions-heard", text: { "en": "A short spoken passage in Magahi showing postpositions" } }
     reading_passages:
       - { id: "grammar-postpositions-text", text: { "en": "A short written text in Magahi showing postpositions" } }
-  - planned: { id: "mag-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["mag-more-verbs-kaithi", "*"]
+    words: 35
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Magahi on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Magahi on the theme more verbs" } }
-  - planned: { id: "mag-work", theme: "work", words: 21 }
+  - decks: ["mag-work-kaithi", "*"]
+    words: 21
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Magahi on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Magahi on the theme work" } }
-  - planned: { id: "mag-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["mag-numbers-big-kaithi", "*"]
+    words: 14
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Magahi on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Magahi on the theme tens and big numbers" } }
-  - planned: { id: "mag-food", theme: "food", words: 69 }
+  - decks: ["mag-food", "mag-food-kaithi", "*"]
+    words: 69
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Magahi on the theme food" } }
     reading_passages:
@@ -144,7 +156,8 @@ units:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short spoken passage in Magahi showing gender agreement" } }
     reading_passages:
       - { id: "grammar-gender-agreement-text", text: { "en": "A short written text in Magahi showing gender agreement" } }
-  - planned: { id: "mag-groceries", theme: "groceries", words: 17 }
+  - decks: ["mag-groceries-kaithi", "*"]
+    words: 17
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Magahi on the theme groceries" } }
     reading_passages:
@@ -164,22 +177,25 @@ units:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Magahi showing present tense" } }
     reading_passages:
       - { id: "grammar-present-text", text: { "en": "A short written text in Magahi showing present tense" } }
-  - planned: { id: "mag-transport", theme: "transport", words: 9 }
+  - decks: ["mag-transport", "*"]
+    words: 9
     listening_passages:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Magahi on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Magahi on the theme transport" } }
-  - planned: { id: "mag-body", theme: "body", words: 30 }
+  - decks: ["mag-body", "mag-body-kaithi", "*"]
+    words: 30
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Magahi on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Magahi on the theme body" } }
-  - planned: { id: "mag-places", theme: "places", words: 46 }
+  - decks: ["mag-places", "*"]
+    words: 46
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Magahi on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Magahi on the theme places" } }
-  - decks: ["mag-things", "*"]
+  - decks: ["mag-things", "mag-things-kaithi", "*"]
     words: 5
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Magahi on the theme things" } }
@@ -190,38 +206,45 @@ units:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Magahi showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Magahi showing imperative" } }
-  - planned: { id: "mag-home", theme: "home", words: 21 }
+  - decks: ["mag-home-kaithi", "*"]
+    words: 21
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Magahi on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Magahi on the theme home" } }
-  - planned: { id: "mag-clothes", theme: "clothes", words: 28 }
+  - decks: ["mag-clothes-kaithi", "*"]
+    words: 28
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Magahi on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Magahi on the theme clothes" } }
-  - planned: { id: "mag-animals", theme: "animals", words: 32 }
+  - decks: ["mag-animals", "mag-animals-kaithi", "*"]
+    words: 32
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Magahi on the theme animals" } }
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Magahi on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "mag-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["mag-daily-life-kaithi", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Magahi on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Magahi on the theme a day" } }
-  - planned: { id: "mag-weather", theme: "weather", words: 46 }
+  - decks: ["mag-weather-kaithi", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Magahi on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Magahi on the theme weather" } }
-  - planned: { id: "mag-calendar", theme: "calendar", words: 15 }
+  - decks: ["mag-calendar", "mag-calendar-kaithi", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Magahi on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Magahi on the theme calendar" } }
-  - planned: { id: "mag-festivals", theme: "festivals", words: 41 }
+  - decks: ["mag-festivals", "mag-festivals-kaithi", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Magahi on the theme festivals" } }
     reading_passages:
@@ -231,7 +254,8 @@ units:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Magahi showing past tense, ergative agreement" } }
     reading_passages:
       - { id: "grammar-past-text", text: { "en": "A short written text in Magahi showing past tense, ergative agreement" } }
-  - planned: { id: "mag-shopping", theme: "shopping", words: 57 }
+  - decks: ["mag-shopping", "mag-shopping-kaithi", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Magahi on the theme shopping" } }
     reading_passages:
@@ -241,7 +265,8 @@ units:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Magahi on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Magahi on the theme illness" } }
-  - planned: { id: "mag-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["mag-eating-out-kaithi", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Magahi on the theme eating out" } }
     reading_passages:
@@ -251,17 +276,20 @@ units:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Magahi showing future" } }
     reading_passages:
       - { id: "grammar-future-text", text: { "en": "A short written text in Magahi showing future" } }
-  - planned: { id: "mag-cooking", theme: "cooking", words: 51 }
+  - decks: ["mag-cooking-kaithi", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Magahi on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Magahi on the theme cooking" } }
-  - planned: { id: "mag-help", theme: "help", words: 6 }
+  - decks: ["mag-help-kaithi", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Magahi on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Magahi on the theme help" } }
-  - planned: { id: "mag-school", theme: "school", words: 57 }
+  - decks: ["mag-school", "mag-school-kaithi", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Magahi on the theme school" } }
     reading_passages:
@@ -276,17 +304,20 @@ units:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Magahi on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Magahi on the theme hobbies" } }
-  - planned: { id: "mag-chores", theme: "chores", words: 46 }
+  - decks: ["mag-chores-kaithi", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Magahi on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Magahi on the theme chores" } }
-  - planned: { id: "mag-appearance", theme: "appearance", words: 56 }
+  - decks: ["mag-appearance-kaithi", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Magahi on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Magahi on the theme appearance" } }
-  - planned: { id: "mag-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["mag-verbs-3-kaithi", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Magahi on the theme more daily actions" } }
     reading_passages:
@@ -296,17 +327,20 @@ units:
       - { id: "grammar-compound-verbs-heard", text: { "en": "A short spoken passage in Magahi showing compound verbs" } }
     reading_passages:
       - { id: "grammar-compound-verbs-text", text: { "en": "A short written text in Magahi showing compound verbs" } }
-  - planned: { id: "mag-phone", theme: "phone", words: 46 }
+  - decks: ["mag-phone-kaithi", "*"]
+    words: 46
     listening_passages:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Magahi on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Magahi on the theme phone" } }
-  - planned: { id: "mag-journey", theme: "journey", words: 62 }
+  - decks: ["mag-journey-kaithi", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Magahi on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Magahi on the theme journey" } }
-  - planned: { id: "mag-nature", theme: "nature", words: 56 }
+  - decks: ["mag-nature", "mag-nature-kaithi", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Magahi on the theme nature" } }
     reading_passages:
@@ -316,38 +350,45 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Magahi showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Magahi showing comparison" } }
-  - planned: { id: "mag-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["mag-adjectives-2-kaithi", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Magahi on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Magahi on the theme describing a room" } }
-  - planned: { id: "mag-workplace", theme: "workplace", words: 51 }
+  - decks: ["mag-workplace-kaithi", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Magahi on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Magahi on the theme workplace" } }
-  - planned: { id: "mag-geography", theme: "geography", words: 51 }
+  - decks: ["mag-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Magahi on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Magahi on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "mag-health", theme: "health", words: 62 }
+  - decks: ["mag-health", "mag-health-kaithi", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Magahi on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Magahi on the theme health" } }
-  - planned: { id: "mag-feelings", theme: "feelings", words: 62 }
+  - decks: ["mag-feelings-kaithi", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Magahi on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Magahi on the theme feelings" } }
-  - planned: { id: "mag-news", theme: "news", words: 62 }
+  - decks: ["mag-news", "mag-news-kaithi", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Magahi on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Magahi on the theme news" } }
-  - planned: { id: "mag-opinions", theme: "opinions", words: 57 }
+  - decks: ["mag-opinions-kaithi", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Magahi on the theme opinions" } }
     reading_passages:
@@ -357,22 +398,26 @@ units:
       - { id: "grammar-subjunctive-heard", text: { "en": "A short spoken passage in Magahi showing subjunctive" } }
     reading_passages:
       - { id: "grammar-subjunctive-text", text: { "en": "A short written text in Magahi showing subjunctive" } }
-  - planned: { id: "mag-travel", theme: "travel", words: 62 }
+  - decks: ["mag-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Magahi on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Magahi on the theme travel" } }
-  - planned: { id: "mag-services", theme: "services", words: 51 }
+  - decks: ["mag-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Magahi on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Magahi on the theme services" } }
-  - planned: { id: "mag-government", theme: "government", words: 46 }
+  - decks: ["mag-government", "mag-government-kaithi", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Magahi on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Magahi on the theme government" } }
-  - planned: { id: "mag-technology", theme: "technology", words: 56 }
+  - decks: ["mag-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Magahi on the theme technology" } }
     reading_passages:
@@ -382,17 +427,20 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Magahi showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Magahi showing relative clauses" } }
-  - planned: { id: "mag-careers", theme: "careers", words: 56 }
+  - decks: ["mag-careers", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Magahi on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Magahi on the theme careers" } }
-  - planned: { id: "mag-environment", theme: "environment", words: 56 }
+  - decks: ["mag-environment-kaithi", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Magahi on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Magahi on the theme environment" } }
-  - planned: { id: "mag-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["mag-agriculture-kaithi", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Magahi on the theme agriculture" } }
     reading_passages:
@@ -407,12 +455,14 @@ units:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Magahi on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Magahi on the theme cinema" } }
-  - planned: { id: "mag-arts", theme: "arts", words: 51 }
+  - decks: ["mag-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Magahi on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Magahi on the theme arts" } }
-  - planned: { id: "mag-history", theme: "history", words: 51 }
+  - decks: ["mag-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Magahi on the theme history" } }
     reading_passages:
@@ -432,17 +482,20 @@ units:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Magahi on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Magahi on the theme sports" } }
-  - planned: { id: "mag-relationships", theme: "relationships", words: 51 }
+  - decks: ["mag-relationships", "mag-relationships-kaithi", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Magahi on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Magahi on the theme relationships" } }
-  - planned: { id: "mag-housing", theme: "housing", words: 46 }
+  - decks: ["mag-housing-kaithi", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Magahi on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Magahi on the theme housing" } }
-  - planned: { id: "mag-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["mag-emergencies-kaithi", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Magahi on the theme emergencies" } }
     reading_passages:
@@ -452,7 +505,8 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Magahi showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Magahi showing reported speech" } }
-  - planned: { id: "mag-law", theme: "law", words: 41 }
+  - decks: ["mag-law", "mag-law-kaithi", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Magahi on the theme law" } }
     reading_passages:
@@ -462,13 +516,13 @@ units:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Magahi on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Magahi on the theme story actions" } }
-  - planned: { id: "mag-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["mag-abstract-words", "mag-abstract-words-kaithi", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Magahi on the theme ideas and values" } }
     reading_passages:
       - { id: "abstract-words-text", text: { "en": "A short written text in Magahi on the theme ideas and values" } }
     milestone: "B1"
-  # Kaithi words (owner, 2026-12-12: "Add Kaithi"): the Kaithi headwords of Wiktionary's Magahi entries that passed the filters (no affixes, compounds, names or vulgar, rare or obsolete senses), grouped by part of speech.
-  - decks: ["mag-kaithi-nouns-1", "mag-kaithi-nouns-2", "mag-kaithi-nouns-3", "mag-kaithi-verbs", "mag-kaithi-adjectives", "mag-kaithi-other-words"]
-    words: 771
+  - decks: ["mag-kaithi-other-words"]
+    words: 75
   - ["*"]
