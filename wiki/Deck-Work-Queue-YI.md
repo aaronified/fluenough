@@ -70,9 +70,9 @@ Gaps:
 
 ## Culture pass (2026-12-23)
 
-PR #2385 (`decks/yi-c-culture` to `decks-live`): reviewed once, all checks green at `6f558aec`, **open, not merged** (the session's permission system denied the merge).
+PR #2385 (`decks/yi-c-culture` to `decks-live`): reviewed once, all checks green at `6f558aec`, **merged** (`3ed9575b`).
 
-| | decks-live today | With #2385 |
+| | Before #2385 | decks-live now |
 |---|---|---|
 | Culture cards (bar 72) | 42 | 116 |
 
