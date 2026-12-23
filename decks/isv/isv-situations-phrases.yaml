@@ -13,6 +13,10 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14100009" }
+    bases:
+      - { word: "Moje", ref: "isv-0160" }
+      - { word: "je", ref: "isv-0238" }
+      - { word: "Jack", base: "Jack" }
   - id: "isv-9201"
     target: "Prosim govorite s mnoju po anglijskomu."
     target_scripts: { cyrillic: "Просим говорите с мноју по англијскому." }
@@ -21,6 +25,11 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13511905" }
+    bases:
+      - { word: "govorite", ref: "isv-0239" }
+      - { word: "s", base: "s" }
+      - { word: "mnoju", ref: "isv-0003" }
+      - { word: "anglijskomu", base: "anglijsky" }
   - id: "isv-9202"
     target: "Ja ne razuměju poljsky."
     target_scripts: { cyrillic: "Ја не разумєју пољски." }
@@ -29,6 +38,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14110385" }
+    bases:
+      - { word: "razuměju", ref: "isv-0258" }
+      - { word: "poljsky", base: "poljsky" }
   - id: "isv-9203"
     target: "Ja ne znam."
     target_scripts: { cyrillic: "Ја не знам." }
@@ -37,6 +49,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14010391" }
+    bases:
+      - { word: "znam", ref: "isv-0242" }
   - id: "isv-9204"
     target: "Na pomoč!"
     target_scripts: { cyrillic: "На помоч!" }
@@ -45,6 +59,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14111105" }
+    bases:
+      - { word: "Na", base: "na" }
+      - { word: "pomoč", base: "pomoč" }
   - id: "isv-9205"
     target: "Pomožite!"
     target_scripts: { cyrillic: "Поможите!" }
@@ -61,6 +78,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14111263" }
+    bases:
+      - { word: "Možete", ref: "isv-0244" }
   - id: "isv-9207"
     target: "Mně je potrěbna pomoč."
     target_scripts: { cyrillic: "Мнє је потрєбна помоч." }
@@ -69,6 +88,11 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14111674" }
+    bases:
+      - { word: "Mně", ref: "isv-0003" }
+      - { word: "je", ref: "isv-0238" }
+      - { word: "potrěbna", base: "potrěbny" }
+      - { word: "pomoč", base: "pomoč" }
   - id: "isv-9208"
     target: "Kde jest jeda?"
     target_scripts: { cyrillic: "Кде јест једа?" }
@@ -77,6 +101,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14103914" }
+    bases:
+      - { word: "jest", ref: "isv-0238" }
   - id: "isv-9209"
     target: "Ja hču sjesti kus torta."
     target_scripts: { cyrillic: "Ја хчу сјести кус торта." }
@@ -85,6 +111,10 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14103905" }
+    bases:
+      - { word: "hču", ref: "isv-0245" }
+      - { word: "sjesti", ref: "isv-0248" }
+      - { word: "torta", ref: "isv-2362" }
   - id: "isv-9210"
     target: "Ja ne jem supy."
     target_scripts: { cyrillic: "Ја не јем супы." }
@@ -93,6 +123,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13153276" }
+    bases:
+      - { word: "jem", ref: "isv-0248" }
+      - { word: "supy", ref: "isv-0549" }
   - id: "isv-9211"
     target: "Kde je moja voda?"
     target_scripts: { cyrillic: "Кде је моја вода?" }
@@ -101,6 +134,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13802124" }
+    bases:
+      - { word: "je", ref: "isv-0238" }
+      - { word: "moja", ref: "isv-0160" }
   - id: "isv-9212"
     target: "Ja hočem kupiti jabloka."
     target_scripts: { cyrillic: "Ја хочем купити јаблока." }
@@ -109,6 +145,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13988392" }
+    bases:
+      - { word: "hočem", ref: "isv-0245" }
+      - { word: "jabloka", ref: "isv-0545" }
   - id: "isv-9213"
     target: "Ja kupuju jajtse."
     target_scripts: { cyrillic: "Ја купују јајтсе." }
@@ -117,6 +156,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13161096" }
+    bases:
+      - { word: "kupuju", ref: "isv-1070" }
+      - { word: "jajtse", ref: "isv-0481" }
   - id: "isv-9214"
     target: "My byhmo htěli kupiti divan."
     target_scripts: { cyrillic: "Мы быхмо хтєли купити диван." }
@@ -125,6 +167,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14104063" }
+    bases:
+      - { word: "byhmo", ref: "isv-0238" }
+      - { word: "htěli", ref: "isv-0245" }
   - id: "isv-9215"
     target: "Koliko ostavaje?"
     target_scripts: { cyrillic: "Колико оставаје?" }
@@ -133,6 +178,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13118917" }
+    bases:
+      - { word: "ostavaje", ref: "isv-2604" }
   - id: "isv-9216"
     target: "Kde jest škola?"
     target_scripts: { cyrillic: "Кде јест школа?" }
@@ -141,6 +188,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13995231" }
+    bases:
+      - { word: "jest", ref: "isv-0238" }
   - id: "isv-9217"
     target: "Kde nahodi se tvoja škola?"
     target_scripts: { cyrillic: "Кде находи се твоја школа?" }
@@ -149,6 +198,10 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14010412" }
+    bases:
+      - { word: "nahodi", ref: "isv-1439" }
+      - { word: "se", base: "se" }
+      - { word: "tvoja", ref: "isv-0161" }
   - id: "isv-9218"
     target: "Kde jest Pariž?"
     target_scripts: { cyrillic: "Кде јест Париж?" }
@@ -157,6 +210,9 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14102583" }
+    bases:
+      - { word: "jest", ref: "isv-0238" }
+      - { word: "Pariž", base: "Pariž" }
   - id: "isv-9219"
     target: "Tam je avtobus."
     target_scripts: { cyrillic: "Там је автобус." }
@@ -165,3 +221,5 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14103444" }
+    bases:
+      - { word: "je", ref: "isv-0238" }
