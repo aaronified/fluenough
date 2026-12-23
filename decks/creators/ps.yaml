@@ -1,13 +1,18 @@
 # The people behind the Pashto culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
 # Dates are the years of birth and death. Each bio is taken from the English Wikipedia article named above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added;
 # a year is circa where the article gives only a date in the Islamic calendar (Rahman Baba: the article gives AH 1042 and AH 1118, and c. 1653-1711 in its short description, which is used here) or where its dates disagree.
-# No Pashto name is given: no Wikipedia page read gives one in a form checked here. No pictures: none has a licence checked yet.
+# The three entries read on 2026-12-17 carry no Pashto name. The entries added on 2026-12-23 name the person as the Pashto Wikipedia article title does, with the builder's reading
+# (docs/review-queue/ps.md), and their bios are the opening sentences of the English article named above each (official dump of 1 December 2026), bracketed text left out. No pictures: none has a licence checked yet.
 schema: 1
 kind: "creators"
 id: "creators-ps"
 language: "ps"
 license: "CC-BY-SA-4.0"
 eras:
+  - id: "xvi"
+    name: { en: "Sixteenth century" }
+    from: 1500
+    to: 1600
   - id: "xvii"
     name: { en: "Seventeenth century" }
     from: 1600
@@ -44,3 +49,133 @@ creators:
     era: "xx"
     bio:
       en: "Badar Munir was a Pakistani film actor from Madyan in Swat. He starred in over 732 Pashto, Urdu and Punjabi language films from 1969 to 2008. His first movie was Yousuf Khan Sher Bano (1970), the first Pashto language film of the Pakistan film industry."
+  # Wikipedia: Pir_Roshan
+  - id: "ps-pir-roshan"
+    name:
+      ps: { text: "پير روښان", reading: "pir rox̌ān", ipa: "pir roʂɑn" }
+      en: { text: "Pir Roshan" }
+    born: { year: 1520, circa: true }
+    died: { year: 1580, circa: true }
+    era: "xvi"
+    bio:
+      en: "Bāyazīd Khān Ansārī, commonly known as Pīr Rōshān or Pīr Rōkhān, was an Ormur warrior, Sufi Pir and revolutionary leader."
+  # Wikipedia: Ashraf_Khan_Khattak
+  - id: "ps-ashraf-khan-khattak"
+    name:
+      ps: { text: "اشرف خان هجری", reading: "ašraf xān hijri", ipa: "aʃraf xɑn hidʒri" }
+      en: { text: "Ashraf Khan Khattak" }
+    born: { year: 1630, circa: true }
+    died: 1693
+    era: "xvii"
+    bio:
+      en: "Ashraf Khan Khattak was the eldest son of Khushal Khan Khattak and ruler of the Khattak clan for a time."
+  # Wikipedia: Nazo_Tokhi
+  - id: "ps-nazo-tokhi"
+    name:
+      ps: { text: "نازو توخۍ", reading: "nāzo toxəy", ipa: "nɑzo toxəj" }
+      en: { text: "Nazo Tokhi" }
+    born: 1651
+    died: 1717
+    era: "xvii"
+    bio:
+      en: "Nazo Tokhi was an Afghan poet and writer in the Pashto language. Mother of the famous early-18th century Afghan king Mirwais Hotak, she grew up in an influential family in the Kandahar region. She is remembered as a brave woman warrior in Afghan history and as the \"Mother of the Afghan Nation\"."
+  # Wikipedia: Hamza_Shinwari
+  - id: "ps-hamza-shinwari"
+    name:
+      ps: { text: "امير حمزه شينواری", reading: "amir hamza šinwāray", ipa: "amir hamza ʃinwɑraj" }
+      en: { text: "Hamza Shinwari" }
+    born: 1907
+    died: 1994
+    era: "xx"
+    bio:
+      en: "Amir Hamza Khan Shinwari, commonly known as Hamza Baba was a prominent Pashto poet, playwright and author."
+  # Wikipedia: Abdul_Ghani_Khan
+  - id: "ps-ghani-khan"
+    name:
+      ps: { text: "غني خان", reading: "ġani xān", ipa: "ɣani xɑn" }
+      en: { text: "Ghani Khan" }
+    born: { year: 1914, circa: true }
+    died: 1996
+    era: "xx"
+    bio:
+      en: "Khan Abdul Ghani Khan was a Pashtun philosopher, poet and politician, who is regarded as one of the greatest modern figures in Pashto literature."
+  # Wikipedia: Ajmal_Khattak
+  - id: "ps-ajmal-khattak"
+    name:
+      ps: { text: "اجمل خټک", reading: "ajmal xəṭak", ipa: "adʒmal xəʈak" }
+      en: { text: "Ajmal Khattak" }
+    born: 1925
+    died: 2010
+    era: "xx"
+    bio:
+      en: "Ajmal Khan Khattak was a Pakistani politician, writer and Pashto language poet from North-West Frontier Province, who served as the President of Awami National Party. He was a close friend of Khan Abdul Wali Khan."
+  # Wikipedia: Gul_Pacha_Ulfat
+  - id: "ps-gul-pacha-ulfat"
+    name:
+      ps: { text: "ګل پاچا الفت", reading: "gul pāčā́ ulfat", ipa: "ɡul pɑˈtʃɑ ulfat" }
+      en: { text: "Gul Pacha Ulfat" }
+    born: 1909
+    died: 1977
+    era: "xx"
+    bio:
+      en: "Sayyid Gul Pacha Ulfat was born in 1909 in Qarghayi District of Laghman Province, Afghanistan. Ulfat was a prominent poet and author of the Pashto language."
+  # Wikipedia: Abdul_Rauf_Benawa
+  - id: "ps-abdul-rauf-benawa"
+    name:
+      ps: { text: "عبدالروف بېنوا", reading: "abdurrauf benawā", ipa: "abdurrauf benawɑ" }
+      en: { text: "Abdul Rauf Benawa" }
+    born: 1913
+    died: 1987
+    era: "xx"
+    bio:
+      en: "Abdul Rauf Benawa was an Afghan writer, poet, journalist, historian and social activist. One of his major works is a series of educational poems called \"Sad Reflection\"."
+  # Wikipedia: Qalandar_Momand
+  - id: "ps-qalandar-momand"
+    name:
+      ps: { text: "قلندر مومند", reading: "qalandar momand", ipa: "qalandar momand" }
+      en: { text: "Qalandar Momand" }
+    born: 1930
+    died: 2003
+    era: "xx"
+    bio:
+      en: "Sahibzada Habib-ur-Rahman Qalandar Momand was a well-known Pashto poet, short story writer, journalist and linguist."
+  # Wikipedia: Awalmir
+  - id: "ps-awalmir"
+    name:
+      ps: { text: "استاد اولمير", reading: "ustād awalmir", ipa: "ustɑd awalmir" }
+      en: { text: "Awalmir" }
+    born: 1931
+    died: 1982
+    era: "xx"
+    bio:
+      en: "Ustad Awalmir was an Afghan composer, musician, singer, and poet who wrote and sang in the Pashto language."
+  # Wikipedia: Sahib_Shah_Sabir
+  - id: "ps-sahib-shah-sabir"
+    name:
+      ps: { text: "صاحب شاه صابر", reading: "sāhib šāh sābir", ipa: "sɑhib ʃɑh sɑbir" }
+      en: { text: "Sahib Shah Sabir" }
+    born: 1956
+    died: 2007
+    era: "xx"
+    bio:
+      en: "Sahib Shah Sabir was a renowned poet of the Pashto language in the modern era. He held a PhD degree in literature along with three master's degrees in Pashto literature, Urdu literature, and political science, all from the University of Peshawar."
+  # Wikipedia: Khyal_Muhammad
+  - id: "ps-khyal-muhammad"
+    name:
+      ps: { text: "خيال محمد", reading: "xyāl mohammad", ipa: "xjɑl mohammad" }
+      en: { text: "Khyal Muhammad" }
+    born: 1946
+    living: true
+    era: "xx"
+    bio:
+      en: "Ustad Khyal Muhammad is a Pashtun singer from Khyber Pakhtunkhwa, Pakistan. He has appeared regularly on television, usually singing ghazals and in movies."
+  # Wikipedia: Zarsanga
+  - id: "ps-zarsanga"
+    name:
+      ps: { text: "زرڅانگه", reading: "zarśānga", ipa: "zartsɑŋɡa" }
+      en: { text: "Zarsanga" }
+    born: 1946
+    living: true
+    era: "xx"
+    bio:
+      en: "Zarsanga is a Pashtun singer from Khyber Pakhtunkhwa, primarily associated with Pashto folk music. She began her singing career singing for Radio Pakistan in Peshawar and for some television programmes and has performed extensively in Afghanistan."
