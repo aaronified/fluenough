@@ -494,6 +494,13 @@ Facets a deck builder doubts, for a Kashmiri reviewer. See [README](README.md). 
 | ks-4054 | grammar-present | word | I am walking with پَکان is derived from the pack's sentence about boats on a lake: check that the sentence is natural for a person | Sonnet deck builder, grammar | 2026-12-06 |
 | ks-4058 | grammar-imperatives | note | imperatives -tụ (one person) and with تَو (several) are from generated paradigm; check polite sense | Sonnet deck builder, grammar | 2026-12-06 |
 | ks-4056 | grammar-imperatives | word | commands built from the pack's forms plus a course noun; check each is natural, e.g. آب اَن (bring water) | Sonnet deck builder, grammar | 2026-12-06 |
+| ks-15015 | culture-1 | reading | engine reading of the cherry title; check the vowels | deck builder, culture | 2026-12-23 |
+| ks-15026 | culture-2 | reading | two-part river title read by the engine; check the vowels | deck builder, culture | 2026-12-23 |
+| ks-15040 | culture-3 | meaning | the English sentence is about the Indian santoor in general, not the Kashmiri one | deck builder, culture | 2026-12-23 |
+| ks-15041 | culture-3 | meaning | the title names the Kashmiri boat; the English sentence is about houseboats in general | deck builder, culture | 2026-12-23 |
+| ks-15046 | culture-3 | reading | engine reading of a long article title; check the vowels | deck builder, culture | 2026-12-23 |
+| ks-15070 | culture-4 | reading | the engine reads sūfēt; the article title has no vowel mark after ف, check whether it should be sūfiyat | Sonnet reviewer | 2026-12-23 |
+| ks-15205 | proverbs-1 | word | Wiktionary also gives this proverb with one more word, shown as another spelling | deck builder, culture | 2026-12-23 |
 
 Questions about a whole unit or the course, and words left out (old table; never asked of one card):
 
