@@ -843,7 +843,6 @@ class _LanguageSheetState extends State<LanguageSheet> {
   Widget _startStep(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    final language = widget.language;
     final entries = _entries;
     Widget notice(String text) => _Block(
       child: Row(
