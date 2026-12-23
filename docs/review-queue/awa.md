@@ -87,3 +87,11 @@ Facets a deck builder doubts, for an Awadhi reviewer. See [README](README.md). R
 | awa-1378 | awa-government | meaning | Meaning inferred from the aligned English of Tatoeba sentences | Sonnet builder (awa completion) | 2026-12-23 |
 | awa-1379 | awa-government | meaning | From a translation table; confirm it is the everyday word | Sonnet builder (awa completion) | 2026-12-23 |
 | awa-1384 | awa-hobbies | meaning | Meaning inferred from the aligned English of Tatoeba sentences | Sonnet builder (awa completion) | 2026-12-23 |
+| awa-3002 | awa-culture-1 | meaning | Awadhi Wikipedia title matched to the English article by its language link; confirm it is the usual name. | Sonnet builder (awa-c-culture) | 2026-12-23 |
+| awa-3058 | awa-culture-4 | reading | Hindi-table reading of the vocalic r; confirm the Awadhi pronunciation. | Sonnet builder (awa-c-culture) | 2026-12-23 |
+| awa-3037 | awa-culture-3 | word | The Awadhi Wikipedia title for Holi is the name shown; confirm it is the everyday name. | Sonnet builder (awa-c-culture) | 2026-12-23 |
+| awa-3071 | awa-culture-4 | word | The article title carries an honorific before the name; confirm that is wanted. | Sonnet builder (awa-c-culture) | 2026-12-23 |
+| awa-3069 | awa-culture-4 | word | The title carries the pen name in quotes; confirm the usual form. | Sonnet builder (awa-c-culture) | 2026-12-23 |
+| awa-3047 | awa-culture-3 | word | Article title, not an everyday phrase; confirm it reads naturally. | Sonnet builder (awa-c-culture) | 2026-12-23 |
+| awa-3033 | awa-culture-2 | word | The title carries the city after a comma; confirm the usual name. | Sonnet builder (awa-c-culture) | 2026-12-23 |
+| awa-3000 | awa-culture-1 | reading | Culture readings come from the Hindi tables, not an Awadhi engine; this covers all culture cards. | Sonnet builder (awa-c-culture) | 2026-12-23 |
