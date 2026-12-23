@@ -1,0 +1,38 @@
+# Dogri situation sheets (#724, #1145): lists of card ids, never card text.
+schema: 1
+id: "doi-situations"
+name: "Dogri situations"
+kind: situations
+language: { code: doi, iso639_3: doi, name: Dogri, script: devanagari, tts: hi-IN, icon: "डो" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Dogri speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi and directions" }
+    words: ["doi-2068", "doi-2069", "doi-2070", "doi-2071", "doi-2072", "doi-2073", "doi-2074", "doi-2075"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Police and emergencies" }
+    phrases: ["doi-9019"]
+    words: ["doi-2128", "doi-2129", "doi-2107"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Getting around" }
+    phrases: ["doi-9018", "doi-2012"]
+    words: ["doi-2081", "doi-2082", "doi-2086", "doi-2122"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    words: ["doi-2045", "doi-2046", "doi-2047", "doi-2048", "doi-2060", "doi-2061", "doi-2063", "doi-2052", "doi-2057", "doi-2058", "doi-0125", "doi-0127"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["doi-9003", "doi-9012"]
+    words: ["doi-2067", "doi-2134", "doi-2135", "doi-2136", "doi-2050", "doi-2051", "doi-2053", "doi-2049"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "Doctor" }
+    phrases: ["doi-9010"]
+    words: ["doi-2118", "doi-2119", "doi-2107", "doi-1100"]

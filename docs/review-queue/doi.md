@@ -13,3 +13,6 @@ Facets a deck builder doubts, for a Dogri reviewer. See [README](README.md). Row
 | doi-1301 | doi-things | spelling: Wiktionary lists इट्ट; its Dogri dictionary source (J&K) headword is ईंट; confirm the spelling | Sonnet builder (doi wave 1) | 2026-12-06 |
 | doi-1304 | doi-things | meaning: कान्नी is glossed pen only; confirm | Sonnet builder (doi wave 1) | 2026-12-06 |
 | doi-1501 | doi-places | meaning: समुंदरी कनारा is a two-word phrase; confirm it is the usual word for beach | Sonnet builder (doi wave 1) | 2026-12-06 |
+| course-wide | all units | meaning: cards tagged doubtful come from the Wikivoyage phrasebook, which mixes in Hindi and Punjabi words; please check each word, spelling and phrase | Sonnet builder (doi completion) | 2026-12-23 |
+| course-wide | all units | reading: readings of the new Wikivoyage, translation and phrase cards are the builder's transliteration of the Devanagari | Sonnet builder (doi completion) | 2026-12-23 |
+| doi-4100 | doi-script-accent-marks | spelling: are ह्, the apostrophe, anusvara and avagraha described correctly? | Sonnet builder (doi completion) | 2026-12-23 |
