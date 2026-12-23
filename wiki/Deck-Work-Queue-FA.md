@@ -81,3 +81,14 @@ All merged to `decks-live`, each with CI green and one Sonnet review:
 - **Sources:** kaikki dump, en.wikipedia, fa.wikisource, Gutenberg 246, 13060, 38511 and local Tatoeba dumps all reachable; no 429 met, so none exhausted. gutendex.com is blocked by the proxy.
 - **Review owed:** a Persian speaker (readings are Wiktionary's Iranian romanisations; verb stress marks; hand-made ezafe and name readings; Khayyam pairings by Heron-Allen); rows are in `docs/review-queue/fa.md`.
 - Branches `decks/fa-c-words`, `decks/fa-c-grammar`, `decks/fa-c-situations` and `decks/fa-c-culture` are left for the owner to delete.
+
+## 5. Culture pass (2026-12-23)
+
+Culture cards (core decks of genre `culture`; proverbs do not count): 17 of 72 before, 192 after.
+
+- **PR #2380** (`decks-live`): `fa-culture-4` to `fa-culture-9`, 175 cards (books, poets, places, food, festivals, arts and history), one Sonnet review.
+- **Method:** the Persian name is the title of the Persian Wikipedia article linked to the English one (fawiki `langlinks` and `page` dumps of 2026-12-02); the English is the English article's opening sentence (enwiki multistream dump of 2026-12-03, read by range request), CC BY-SA 4.0. The Wikipedia API answered 429 and was not called again (dumps: owner's "Yes" of 2026-12-22).
+- **Readings** are the builder's, not from a dictionary; every card has a row in `docs/review-queue/fa.md`. A Persian speaker's check is owed.
+- **Left out:** targets that repeat an existing Persian word (دوغ, یخچال, دستگاه, تار, دف); two articles with no usable opening sentence (torshi, Mehdi Akhavan-Sales); Faravahar (the Persian title names the royal glory, not the Fravashi).
+- **Unchanged:** proverbs (16), creators and recommendations already exist.
+- Merged as bcd3213 with every check green; #2380 squash-merged.
