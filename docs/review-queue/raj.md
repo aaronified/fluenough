@@ -121,10 +121,10 @@ Facets a deck builder doubts, for a Rajasthani reviewer. See [README](README.md)
 | raj-9023 | raj-phrasebook | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
 | raj-9024 | raj-phrasebook | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
 | raj-9025 | raj-phrasebook | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
-| raj-9026 | raj-phrasebook | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
-| raj-9027 | raj-phrasebook | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
-| raj-9028 | raj-phrasebook | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
-| raj-9029 | raj-phrasebook | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
-| raj-9030 | raj-phrasebook | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
-| raj-9031 | raj-phrasebook | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
-| raj-9032 | raj-phrasebook | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
+| raj-9026 | raj-help | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
+| raj-9027 | raj-help | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
+| raj-9028 | raj-help | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
+| raj-9029 | raj-directions | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
+| raj-9030 | raj-directions | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
+| raj-9031 | raj-directions | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |
+| raj-9032 | raj-directions | word | From the Wikivoyage phrasebook; check spelling and naturalness | Sonnet raj completion | 2026-12-23 |

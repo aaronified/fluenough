@@ -143,11 +143,8 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Rajasthani on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Rajasthani on the theme market" } }
-  - planned: { id: "raj-directions", theme: "directions", words: 13 }
-    listening_passages:
-      - { id: "directions-heard", text: { "en": "A short spoken passage in Rajasthani on the theme directions" } }
-    reading_passages:
-      - { id: "directions-text", text: { "en": "A short written text in Rajasthani on the theme directions" } }
+  - decks: ["raj-directions", "*"]
+    words: 13
   - planned: { id: "raj-grammar-present", grammar: ["present-tense"] }
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Rajasthani showing present tense" } }
@@ -236,11 +233,8 @@ units:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Rajasthani on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Rajasthani on the theme cooking" } }
-  - planned: { id: "raj-help", theme: "help", words: 6 }
-    listening_passages:
-      - { id: "help-heard", text: { "en": "A short spoken passage in Rajasthani on the theme help" } }
-    reading_passages:
-      - { id: "help-text", text: { "en": "A short written text in Rajasthani on the theme help" } }
+  - decks: ["raj-help", "*"]
+    words: 6
   - decks: ["raj-school", "*"]
     words: 57
   - planned: { id: "raj-grammar-oblique-case", grammar: ["oblique-case"] }

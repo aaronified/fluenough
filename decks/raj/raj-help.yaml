@@ -1,0 +1,34 @@
+schema: 1
+id: "raj-help"
+part: "core"
+kind: "vocab"
+language: { code: "raj", iso639_3: "raj", name: "Rajasthani", script: "devanagari", tts: "hi-IN", icon: "रा" }
+license: "CC-BY-SA-4.0"
+source: "Wikivoyage, Rajasthani phrasebook (CC BY-SA), dump of December 2026"
+theme: "help"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "raj-9026"
+    target: "म्हाने जाण दौ सा"
+    reading: "mhānē jāṇ dau sā"
+    pos: "phrase"
+    tags: ["courtesy", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "म्हाने", base: "म्हाने", reading: "mhānē" }, { word: "जाण", base: "जाण", reading: "jāṇ" }, { word: "दौ", base: "दौ", reading: "dau" }, { word: "सा", base: "सा", reading: "sā" }]
+  - id: "raj-9027"
+    target: "मदद!"
+    reading: "madad!"
+    pos: "phrase"
+    tags: ["emergency", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "raj-9028"
+    target: "मैं आपरी बात नी समझयो"
+    reading: "maim̐ āprī bāt nī samjhyō"
+    pos: "phrase"
+    tags: ["understanding", "unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "मैं", base: "मैं", reading: "maim̐" }, { word: "आपरी", base: "आपरी", reading: "āprī" }, { word: "बात", base: "बात", reading: "bāt" }, { word: "नी", base: "नी", reading: "nī" }, { word: "समझयो", base: "समझयो", reading: "samjhyō" }]
