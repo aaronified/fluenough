@@ -116,3 +116,15 @@ Each had one Sonnet review (no blocking findings) and green CI. Branches `decks/
 - Dictionary: `dictionaries/sw` is built from Wiktionary; no gaps found in this pass.
 - Situations: no phone, school, hotel or doctor phrase cards (no sourced phrases); titles English only.
 - Review nits for a Swahili speaker: `sw-10002` rap has no stress mark; loose theme fits (10151 ajinabi, 10172 johari, 10225 kiki, 10433 stani); 10224 kusona and 10435 kuhalisi unverified; 10065 karai gloss repeats itself; weak situation fits sw-2849, sw-0027, sw-6167.
+
+## Culture pass (2026-12-23)
+
+Culture cards 0 to 135 (bar: 72), PR #2374 to `decks-live`, merged with one Sonnet review and green CI: `sw-culture-1` places (32), `-2` food and customs (30), `-3` literature (17), `-4` music (18), `-5` history and peoples (17), `-6` people (21); ids `sw-11000` to `sw-11134`; 12 creators added. Source: swwiki article titles with the first sentence of the linked English Wikipedia article, from the official dumps (the API returned 429). This replaces "Culture 0/72" above.
+
+Not done:
+
+- Proverbs: none added beyond the 11 in `sw-proverbs-1`.
+- Recommendations: none added; `decks/recommendations/sw.yaml` already holds 6.
+- Skipped items: no Swahili article linked (for example pilau, biryani, dhow, Ebrahim Hussein, Adam Shafi, Wangari Maathai); names the IPA tool cannot read or reads as nonsense (Grace Ogot, Ngũgĩ wa Thiong'o, Remmy Ongala, Diamond Platnumz); broken English first sentence (Fort Jesus, Ruins of Gedi).
+- Some names are read by Swahili spelling rules; queued in `docs/review-queue/sw.md`.
+- Branch `decks/sw-c-culture` is left if the merge did not delete it.
