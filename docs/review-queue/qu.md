@@ -14,3 +14,14 @@ Facets a deck builder doubts, for a Quechua reviewer. See [README](README.md). R
 | unit-level | qu-time | meaning: the weekday names (intichaw, killachaw, atipachaw, quyllurchaw, illapachaw, ch'askachaw, k'uychichaw) and qanchischaw (week) are Wiktionary's; the first-words deck uses p'unchay for day, Wiktionary has p'unchaw; confirm | Sonnet builder (qu A1 wave 1) | 2026-12-12 |
 | unit-level | qu-numbers-1-20 | selection: one and two are in the first-words deck (huk, iskay); three is kimsa here but kinsa in the first-words examples; confirm | Sonnet builder (qu A1 wave 1) | 2026-12-12 |
 | unit-level | qu-transport | meaning: antakuru (train), antanka (aeroplane) and iskaymuyu (bicycle) are modern coinages in Wiktionary; karru (car) is a loan; confirm they are in use | Sonnet builder (qu A1 wave 1) | 2026-12-12 |
+
+| card id | unit | facet | concern (optional) | raised by | date |
+|---|---|---|---|---|---|
+| qu-5014 | qu-culture-1 | word | The Wikipedia title carries llaqta; unsure this is how the site is named | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-5034 | qu-culture-2 | word | Title given without its disambiguator; check the word | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-5038 | qu-culture-3 | word | Spelling from the Quechua Wikipedia title; may not be the Cusco form | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-5041 | qu-culture-3 | word | Spelling from the Quechua Wikipedia title; may not be the Cusco form | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-5048 | qu-culture-3 | word | Wikipedia species title; unsure speakers say Antikuna | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-5049 | qu-culture-3 | word | Wikipedia species title; unsure speakers say Antikuna | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-5072 | qu-proverbs-1 | word | Spelling suwa and qilla follows the Quechua Wikipedia; the English source writes sua and qhilla | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-0025 | qu-phrasebook | meaning | Glossed how much, but Wiktionary and qu-questions give hayk'aq as when | Sonnet builder (qu culture) | 2026-12-23 |
