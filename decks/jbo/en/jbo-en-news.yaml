@@ -1,0 +1,39 @@
+schema: 1
+id: "jbo-en-news"
+kind: "layer"
+core: "jbo-news"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "News: papers, reporters, elections and warnings"
+license: "CC-BY-SA-4.0"
+description: "News: papers, reporters, elections and warnings: vidni, cradi, datni, bilni. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-1320":
+    native: "video"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): video; x1 is a video monitor/CRT/screen (machine) serving function x2. Sourced: Wiktionary Lojban entry \"vidni\" (Appendix:Lojban/vidni, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1321":
+    native: "radio"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): radio; x1 broadcasts/transmits (via radio waves) x2 via station/frequency x3 to (radio) receiver x4. Sourced: Wiktionary Lojban entry \"cradi\" (Appendix:Lojban/cradi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1327":
+    native: "data"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): data; x1 (du'u) (fact/measurement) is data/information/statistic(s) about x2 gathered by method x3. Sourced: Wiktionary Lojban entry \"datni\" (Appendix:Lojban/datni, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ue mi cirko lo datni":
+        native: "Oh, I lost the data!"
+        bases:
+          "datni": "data"
+      "mi ckire fi lo co'e be lo datni":
+        native: "Thanks for the info."
+        bases:
+          "datni": "data"
+  "jbo-1974":
+    native: "military"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): military; x1 is military/regimented/is strongly organized/prepared by system x2 for purpose x3. Sourced: Wiktionary Lojban entry \"bilni\" (Appendix:Lojban/bilni, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."

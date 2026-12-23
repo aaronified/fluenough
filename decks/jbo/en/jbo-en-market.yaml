@@ -5,14 +5,19 @@ core: "jbo-market"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Market"
 license: "CC-BY-SA-4.0"
-description: "Market: perli, najnimre, kruji, matne, pesxu, jduli, titnanba, dembi. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+description: "Market: perli, najnimre, kruji, matne, pesxu, guzme, nimre, ri'onimre. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
 tags: ["unreviewed"]
 cards:
   "jbo-0833":
     native: "pear"
     wiktionary: true
     notes:
-      "n1": "Places (Wiktionary): pear; x1 is a pear [fruit] of species/strain x2. Sourced: Wiktionary Lojban entry \"perli\" (Appendix:Lojban/perli, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+      "n1": "Places (Wiktionary): pear; x1 is a pear [fruit] of species/strain x2. Sourced: Wiktionary Lojban entry \"perli\" (Appendix:Lojban/perli, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "do jukpa loi xruki joi perli":
+        native: "You cook turkey with pears."
+        bases:
+          "perli": "pear"
   "jbo-0834":
     native: "orange (fruit)"
     wiktionary: true
@@ -56,35 +61,6 @@ cards:
         native: "She offered me some marmalade."
         bases:
           "pesxu": "paste"
-  "jbo-0838":
-    native: "jelly"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): jelly; x1 is a quantity of jelly/semisolid [texture] of material/composition including x2. Sourced: Wiktionary Lojban entry \"jduli\" (Appendix:Lojban/jduli, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0839":
-    native: "cake or cookie"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is a cake/cookie made from grains x2. Sourced: Wiktionary Lojban entry \"titnanba\" (Appendix:Lojban/titnanba, dump of 2026-12-01), CC BY-SA; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ra ca zbasu lo titnanba":
-        native: "He is making cookies."
-        bases:
-          "titnanba": "cake or cookie"
-      "mi djica tu'a loi titnanba":
-        native: "I want some cake."
-        bases:
-          "titnanba": "cake or cookie"
-  "jbo-0840":
-    native: "bean"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): bean; x1 is a bean/pea/leguminous seed from plant (legume) x2. Sourced: Wiktionary Lojban entry \"dembi\" (Appendix:Lojban/dembi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "ma nelci lo dembi":
-        native: "Who likes beans?"
-        bases:
-          "dembi": "bean"
   "jbo-0841":
     native: "melon"
     wiktionary: true
@@ -95,44 +71,6 @@ cards:
         native: "The squash was delicious."
         bases:
           "guzme": "melon"
-  "jbo-0842":
-    native: "tomato"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): tomato; x1 is a tomato [fruit/vegetable/plant] of species/strain x2. Sourced: Wiktionary Lojban entry \"tamca\" (Appendix:Lojban/tamca, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "mi xebni lo tamca":
-        native: "I hate tomatoes."
-        bases:
-          "tamca": "tomato"
-      "ko'a pu ca'o citka lo tamca":
-        native: "He was eating tomatoes."
-        bases:
-          "tamca": "tomato"
-  "jbo-0843":
-    native: "onion"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): onion; x1 is a quantity of/contains onions/scallions of type/cultivar x2. Sourced: Wiktionary Lojban entry \"sluni\" (Appendix:Lojban/sluni, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0844":
-    native: "potato"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): potato; x1 is a potato [an edible tuber] of variety/cultivar x2. Sourced: Wiktionary Lojban entry \"patlu\" (Appendix:Lojban/patlu, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
-    examples:
-      "mi nelci lo salta be lo patlu":
-        native: "I like potato salad."
-        bases:
-          "patlu": "potato"
-      "le nakni cu nelci lo salta be lo patlu":
-        native: "He likes potato salad."
-        bases:
-          "patlu": "potato"
-  "jbo-0845":
-    native: "cabbage"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): cabbage; x1 is a quantity of cabbage/lettuce/leafy vegetable of species/strain x2. Sourced: Wiktionary Lojban entry \"kobli\" (Appendix:Lojban/kobli, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
   "jbo-0846":
     native: "citrus"
     wiktionary: true
@@ -178,21 +116,11 @@ cards:
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): nut; x1 is a nut (body-part: hard-shelled fruit) from plant/species x2 with shell x3 and kernel x4. Sourced: Wiktionary Lojban entry \"narge\" (Appendix:Lojban/narge, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0854":
-    native: "garlic"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): garlic; x1 is a quantity of garlic [bulb] of species/strain x2. Sourced: Wiktionary Lojban entry \"sunga\" (Appendix:Lojban/sunga, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
   "jbo-0855":
     native: "mushroom"
     wiktionary: true
     notes:
       "n1": "Definition (Wiktionary): (sumti) mushroom. Sourced: Wiktionary Lojban entry \"ledgrute\" (Appendix:Lojban/ledgrute, dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
-  "jbo-0856":
-    native: "sauce"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): sauce; x1 is a sauce/topping/gravy/frosting for use with x2, containing ingredient(s) including x3. Sourced: Wiktionary Lojban entry \"sanso\" (Appendix:Lojban/sanso, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
   "jbo-0857":
     native: "wheat"
     wiktionary: true
@@ -243,11 +171,6 @@ cards:
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): soya; x1 is a quantity of soya [grain/bean] of species/strain x2. Sourced: Wiktionary Lojban entry \"sobde\" (Appendix:Lojban/sobde, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0866":
-    native: "beef"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): x1 is beef/bovine meat from species/breed x2. Sourced: Wiktionary Lojban entry \"bakre'u\" (Appendix:Lojban/bakre'u, dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
   "jbo-0867":
     native: "woad"
     wiktionary: true
@@ -259,7 +182,7 @@ cards:
     notes:
       "n1": "Places (Wiktionary): x1 is a toothache plant/spotflower/paracress of species/variety x2. Sourced: Wiktionary Lojban entry \"akmela\" (Appendix:Lojban/akmela, dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
   "jbo-0869":
-    native: "shrub or bush"
+    native: "shrub/bush"
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): x1 is a shrub/bush of species x2. Sourced: Wiktionary Lojban entry \"dzitricu\" (Appendix:Lojban/dzitricu, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
@@ -268,8 +191,23 @@ cards:
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): buckwheat; x1 is a quantity of buckwheat/rhubarb/sorrel grass of species/strain x2. Sourced: Wiktionary Lojban entry \"xruba\" (Appendix:Lojban/xruba, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0871":
-    native: "seasoning"
+  "jbo-1977":
+    native: "maize"
     wiktionary: true
     notes:
-      "n1": "Places (Wiktionary): seasoning; x1 is a seasoning/condiment/spice causing flavor/effect x2 (event/property). Sourced: Wiktionary Lojban entry \"tsapi\" (Appendix:Lojban/tsapi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+      "n1": "Places (Wiktionary): maize; x1 is a quantity of maize/corn [grain] of species/strain x2 (abstraction). Sourced: Wiktionary Lojban entry \"zumri\" (Appendix:Lojban/zumri, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1978":
+    native: "root"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): root; x1 is a root [body-part] of plant/species x2. Sourced: Wiktionary Lojban entry \"genja\" (Appendix:Lojban/genja, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1979":
+    native: "leaf"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): leaf; x1 is a leaf of plant x2; x1 is foliage of x2. Sourced: Wiktionary Lojban entry \"pezli\" (Appendix:Lojban/pezli, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1980":
+    native: "crust"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): crust; x1 is a crust/rind/peel/skin/hide/outer cover of x2. Sourced: Wiktionary Lojban entry \"pilka\" (Appendix:Lojban/pilka, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."

@@ -12,7 +12,7 @@ Facets a deck builder doubts, for a Lojban reviewer. See [README](README.md). Ro
 | course-wide | all new units | example: Tatoeba sentences (CC BY 2.0 FR) in which every word is a card or a Wiktionary entry with a gloss; up to two per card, shortest first; the English is Tatoeba's translation; confirm each shows the word naturally | Sonnet builder (jbo A1 wave 1) | 2026-12-12 |
 | course-wide | all new units | place structure: given only where Wiktionary gives it, as the first definition line with x1 to x5; some are long or terse | Sonnet builder (jbo A1 wave 1) | 2026-12-12 |
 | unit-level | jbo-abstract-words, jbo-adverbs, jbo-quantities | placement: structure cmavo (le, la, nu, ka, se, te, fa, fe, je, ja, ga, gi) sit in abstract-words; the grammar units still plan to teach them; confirm the order | Sonnet builder (jbo A1 wave 1) | 2026-12-12 |
-| course-wide | words jbo-0721 on | meaning, pos and theme: glosses from the Wiktionary dump of 2026-12-01, pos guessed from the place structure, unit chosen by the builder; confirm | Sonnet builder (jbo words) | 2026-12-23 |
+| course-wide | words jbo-0721 on | meaning, pos and theme: glosses are fragments of Wiktionary (dump of 2026-12-01), pos guessed, unit chosen by the builder; confirm | Sonnet builder (jbo words) | 2026-12-23 |
 | course-wide | jbo-culture-1..4 | meaning: each card pairs a paragraph of the Wikisource Alice translation with Carroll's own English; confirm each pair says the same | Sonnet builder (jbo culture) | 2026-12-23 |
 | course-wide | jbo-culture-1..4 | note: the Lojban is as Wikisource has it, including `i` written without its pause dot; confirm it should stay so | Sonnet builder (jbo culture) | 2026-12-23 |
 | course-wide | jbo-culture-1..4 | unit: rights rest on the Wikisource statement that the translation is in the public domain; a person should confirm the basis | Sonnet builder (jbo culture) | 2026-12-23 |
@@ -22,70 +22,316 @@ Facets a deck builder doubts, for a Lojban reviewer. See [README](README.md). Ro
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
-| jbo-0791 | jbo-adverbs | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-0813 | jbo-adverbs | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-0824 | jbo-numbers-big | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1141 | jbo-attitudinals | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1143 | jbo-attitudinals | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1278 | jbo-travel | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1279 | jbo-travel | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1361 | jbo-technology | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1374 | jbo-careers | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1386 | jbo-environment | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1444 | jbo-cinema | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1603 | jbo-money | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1618 | jbo-literature | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1655 | jbo-language-community | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1658 | jbo-language-community | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1667 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1668 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1669 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1674 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1675 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1676 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1677 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1678 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1679 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1680 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1681 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1682 | jbo-pronouns | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1724 | jbo-quantities | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1728 | jbo-addressing | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1760 | jbo-animals | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1777 | jbo-clothes | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1816 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1818 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1820 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1826 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1827 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1831 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1839 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1840 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1841 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1843 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1846 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1847 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1852 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1853 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1854 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1855 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1856 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1860 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1866 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1871 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1872 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1873 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1874 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1879 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1891 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1892 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1896 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1897 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1899 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1901 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1902 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1905 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1909 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1911 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
-| jbo-1951 | jbo-abstract-words | meaning | the builder shortened the gloss from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0783 | jbo-about-me | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0784 | jbo-about-me | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0785 | jbo-about-me | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0786 | jbo-about-me | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0787 | jbo-about-me | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0790 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0791 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0794 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0805 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0806 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0808 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0809 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0810 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0811 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0813 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0814 | jbo-adverbs | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0824 | jbo-numbers-big | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0834 | jbo-market | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0839 | jbo-eating-out | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0850 | jbo-market | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0855 | jbo-market | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0866 | jbo-eating-out | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0867 | jbo-market | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0868 | jbo-market | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0869 | jbo-market | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0879 | jbo-groceries | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0880 | jbo-groceries | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0881 | jbo-groceries | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0882 | jbo-groceries | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0904 | jbo-verbs-5 | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0945 | jbo-eating-out | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-0946 | jbo-eating-out | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1018 | jbo-calendar | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1019 | jbo-calendar | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1020 | jbo-calendar | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1021 | jbo-calendar | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1022 | jbo-calendar | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1023 | jbo-calendar | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1024 | jbo-calendar | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1096 | jbo-attitudinals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1099 | jbo-attitudinals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1100 | jbo-attitudinals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1141 | jbo-attitudinals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1142 | jbo-attitudinals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1143 | jbo-attitudinals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1144 | jbo-attitudinals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1145 | jbo-attitudinals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1188 | jbo-chores | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1194 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1195 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1196 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1197 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1198 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1199 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1200 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1201 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1202 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1221 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1225 | jbo-appearance | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1226 | jbo-journey | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1234 | jbo-journey | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1235 | jbo-journey | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1236 | jbo-journey | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1237 | jbo-journey | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1238 | jbo-journey | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1239 | jbo-journey | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1241 | jbo-journey | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1243 | jbo-journey | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1245 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1253 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1258 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1259 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1260 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1264 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1265 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1266 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1267 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1268 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1269 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1270 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1271 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1272 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1273 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1274 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1275 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1276 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1277 | jbo-travel | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1299 | jbo-services | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1319 | jbo-technology | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1323 | jbo-technology | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1324 | jbo-technology | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1325 | jbo-technology | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1326 | jbo-technology | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1331 | jbo-technology | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1361 | jbo-technology | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1362 | jbo-careers | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1363 | jbo-careers | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1365 | jbo-careers | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1367 | jbo-workplace | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1374 | jbo-careers | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1376 | jbo-careers | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1377 | jbo-careers | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1381 | jbo-careers | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1382 | jbo-careers | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1386 | jbo-environment | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1388 | jbo-environment | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1389 | jbo-environment | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1403 | jbo-environment | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1431 | jbo-cinema | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1432 | jbo-cinema | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1433 | jbo-cinema | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1438 | jbo-cinema | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1445 | jbo-cinema | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1454 | jbo-arts | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1455 | jbo-arts | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1456 | jbo-arts | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1476 | jbo-history | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1477 | jbo-history | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1478 | jbo-history | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1479 | jbo-history | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1480 | jbo-history | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1481 | jbo-history | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1490 | jbo-festivals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1495 | jbo-sports | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1496 | jbo-sports | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1503 | jbo-relationships | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1505 | jbo-relationships | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1535 | jbo-housing | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1536 | jbo-housing | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1539 | jbo-housing | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1580 | jbo-verbs-4 | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1581 | jbo-verbs-4 | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1582 | jbo-verbs-4 | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1583 | jbo-verbs-4 | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1584 | jbo-verbs-4 | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1585 | jbo-verbs-4 | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1614 | jbo-literature | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1615 | jbo-literature | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1616 | jbo-literature | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1618 | jbo-literature | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1628 | jbo-nature | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1642 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1646 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1647 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1648 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1649 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1650 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1651 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1652 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1653 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1654 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1655 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1657 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1658 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1659 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1661 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1662 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1663 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1665 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1667 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1668 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1669 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1670 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1671 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1672 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1674 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1675 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1676 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1677 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1678 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1679 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1680 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1681 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1683 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1684 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1685 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1686 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1687 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1688 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1689 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1690 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1691 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1692 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1693 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1694 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1695 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1696 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1697 | jbo-pronouns | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1704 | jbo-numbers-1-20 | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1724 | jbo-quantities | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1725 | jbo-questions | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1726 | jbo-questions | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1727 | jbo-questions | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1728 | jbo-addressing | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1730 | jbo-addressing | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1731 | jbo-addressing | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1732 | jbo-addressing | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1734 | jbo-addressing | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1735 | jbo-opinions | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1737 | jbo-opinions | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1738 | jbo-opinions | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1759 | jbo-animals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1760 | jbo-animals | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1773 | jbo-clothes | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1774 | jbo-clothes | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1775 | jbo-clothes | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1777 | jbo-clothes | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1779 | jbo-clothes | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1793 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1794 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1797 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1801 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1803 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1804 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1805 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1807 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1810 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1811 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1813 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1815 | jbo-language-community | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1816 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1817 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1818 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1819 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1820 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1821 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1827 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1828 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1829 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1831 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1833 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1834 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1836 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1837 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1838 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1839 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1841 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1842 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1843 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1844 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1847 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1849 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1850 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1851 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1852 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1853 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1854 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1855 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1856 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1857 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1860 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1862 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1863 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1864 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1865 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1866 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1868 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1869 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1871 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1872 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1873 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1874 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1879 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1880 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1881 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1886 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1888 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1891 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1892 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1893 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1894 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1895 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1896 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1897 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1898 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1899 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1900 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1901 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1902 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1904 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1907 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1908 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1909 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1910 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1911 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1912 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1914 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1917 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1921 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1922 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1924 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1951 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1958 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1963 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1971 | jbo-time | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1972 | jbo-time | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-1984 | jbo-school | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2018 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2023 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2029 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2048 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2063 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2074 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2092 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2093 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2104 | jbo-literature | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2133 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2180 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2184 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2226 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2242 | jbo-abstract-words | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
+| jbo-2247 | jbo-about-me | meaning | the gloss is a short fragment cut from the Wiktionary definition | Sonnet builder (jbo words) | 2026-12-23 |
 | jbo-5012 | jbo-culture-1 | meaning | Confirm that iseju noda va cuntu ta covers 'at any rate' and 'no business there' | Sonnet builder (jbo culture) | 2026-12-23 |

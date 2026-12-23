@@ -5,9 +5,59 @@ core: "jbo-illness"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Illness and the doctor"
 license: "CC-BY-SA-4.0"
-description: "Illness and the doctor: kenra, jurme, vidru, jinku, besna, fepri, livga, cutne. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+description: "Illness and the doctor: vamtu, kafke, sputu, pinca, kalci, xasne, vikmi, kenra. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
 tags: ["unreviewed"]
 cards:
+  "jbo-0949":
+    native: "vomit"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): vomit; x1 vomits/regurgitates x2; x1 throws x2 up; [violent] digestive expulsion. Sourced: Wiktionary Lojban entry \"vamtu\" (Appendix:Lojban/vamtu, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0950":
+    native: "cough"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): cough; x1 coughs/farts/burps up/out x2 [predominantly gaseous] from orifice x3. Sourced: Wiktionary Lojban entry \"kafke\" (Appendix:Lojban/kafke, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi te bilma kafke":
+        native: "I have a cough."
+        bases:
+          "kafke": "cough"
+  "jbo-0951":
+    native: "spit"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): spit; x1 spits/expectorates x2 [predominantly liquid] from x3 to/onto x4. Sourced: Wiktionary Lojban entry \"sputu\" (Appendix:Lojban/sputu, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0952":
+    native: "urine"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): urine; x1 is a/the urine/piss/pee of x2. Sourced: Wiktionary Lojban entry \"pinca\" (Appendix:Lojban/pinca, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0953":
+    native: "feces"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): feces; x1 is a/the feces/excrement/dung/shit of x2 (animal/person); (adjective:) x1 is fecal (matter). Sourced: Wiktionary Lojban entry \"kalci\" (Appendix:Lojban/kalci, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "loi kalci pe'a cu fasnu":
+        native: "Shit happens."
+        bases:
+          "kalci": "feces"
+  "jbo-0954":
+    native: "sweat"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): sweat; x1 is a/the sweat/perspiration from body x2, excreted by gland(s)/organs x3. Sourced: Wiktionary Lojban entry \"xasne\" (Appendix:Lojban/xasne, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0955":
+    native: "excrete"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): excrete; x1 [body] excretes waste x2 from source x3 via means/route x4. Sourced: Wiktionary Lojban entry \"vikmi\" (Appendix:Lojban/vikmi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma stuzi lo vikmi kumfa":
+        native: "Where is the toilet?"
+        bases:
+          "vikmi": "excrete"
   "jbo-1147":
     native: "cancer"
     wiktionary: true

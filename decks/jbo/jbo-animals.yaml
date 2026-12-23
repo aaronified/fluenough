@@ -305,6 +305,8 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
+    examples:
+      - { target: "lo since cu respa", bases: [{ word: "lo", ref: "jbo-0674" }, { word: "since", ref: "jbo-1986" }, { word: "cu", ref: "jbo-0675" }, { word: "respa", base: "respa" }], source: "Tatoeba sentence #5183773 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/5183773)" }
   - id: "jbo-1759"
     target: "latcmo"
     ipa: "ˈlatʃmo"
@@ -391,3 +393,12 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
+  - id: "jbo-1986"
+    target: "since"
+    ipa: "ˈsinʃe"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - { target: "ra na terpa lo since", bases: [{ word: "ra", ref: "jbo-0041" }, { word: "na", ref: "jbo-0680" }, { word: "terpa", ref: "jbo-0626" }, { word: "lo", ref: "jbo-0674" }, { word: "since", base: "since" }], source: "Tatoeba sentence #758185 by FB, CC BY 2.0 FR (https://tatoeba.org/en/sentences/show/758185)" }

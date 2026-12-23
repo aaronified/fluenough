@@ -5,9 +5,72 @@ core: "jbo-cooking"
 native: { code: "en", iso639_3: "eng", name: "English" }
 name: "Cooking"
 license: "CC-BY-SA-4.0"
-description: "Cooking: toknu, marxa, zalvi, polje, jicla, lunsa, cokcu, panlo. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+description: "Cooking: dembi, tamca, sluni, patlu, kobli, sunga, sanso, tsapi. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
 tags: ["unreviewed"]
 cards:
+  "jbo-0840":
+    native: "bean"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): bean; x1 is a bean/pea/leguminous seed from plant (legume) x2. Sourced: Wiktionary Lojban entry \"dembi\" (Appendix:Lojban/dembi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ma nelci lo dembi":
+        native: "Who likes beans?"
+        bases:
+          "dembi": "bean"
+  "jbo-0842":
+    native: "tomato"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): tomato; x1 is a tomato [fruit/vegetable/plant] of species/strain x2. Sourced: Wiktionary Lojban entry \"tamca\" (Appendix:Lojban/tamca, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi xebni lo tamca":
+        native: "I hate tomatoes."
+        bases:
+          "tamca": "tomato"
+      "ko'a pu ca'o citka lo tamca":
+        native: "He was eating tomatoes."
+        bases:
+          "tamca": "tomato"
+  "jbo-0843":
+    native: "onion"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): onion; x1 is a quantity of/contains onions/scallions of type/cultivar x2. Sourced: Wiktionary Lojban entry \"sluni\" (Appendix:Lojban/sluni, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0844":
+    native: "potato"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): potato; x1 is a potato [an edible tuber] of variety/cultivar x2. Sourced: Wiktionary Lojban entry \"patlu\" (Appendix:Lojban/patlu, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi nelci lo salta be lo patlu":
+        native: "I like potato salad."
+        bases:
+          "patlu": "potato"
+      "le nakni cu nelci lo salta be lo patlu":
+        native: "He likes potato salad."
+        bases:
+          "patlu": "potato"
+  "jbo-0845":
+    native: "cabbage"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): cabbage; x1 is a quantity of cabbage/lettuce/leafy vegetable of species/strain x2. Sourced: Wiktionary Lojban entry \"kobli\" (Appendix:Lojban/kobli, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0854":
+    native: "garlic"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): garlic; x1 is a quantity of garlic [bulb] of species/strain x2. Sourced: Wiktionary Lojban entry \"sunga\" (Appendix:Lojban/sunga, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0856":
+    native: "sauce"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): sauce; x1 is a sauce/topping/gravy/frosting for use with x2, containing ingredient(s) including x3. Sourced: Wiktionary Lojban entry \"sanso\" (Appendix:Lojban/sanso, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-0871":
+    native: "seasoning"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): seasoning; x1 is a seasoning/condiment/spice causing flavor/effect x2 (event/property). Sourced: Wiktionary Lojban entry \"tsapi\" (Appendix:Lojban/tsapi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
   "jbo-0903":
     native: "oven"
     wiktionary: true
@@ -51,7 +114,12 @@ cards:
     native: "soak up"
     wiktionary: true
     notes:
-      "n1": "Places (Wiktionary): soak up; x1 soaks up/absorbs/sucks up x2 from x3 into x4; x1 is an absorbant. Sourced: Wiktionary Lojban entry \"cokcu\" (Appendix:Lojban/cokcu, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+      "n1": "Places (Wiktionary): soak up; x1 soaks up/absorbs/sucks up x2 from x3 into x4; x1 is an absorbant. Sourced: Wiktionary Lojban entry \"cokcu\" (Appendix:Lojban/cokcu, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo panje ku cokcu lo litki":
+        native: "A sponge absorbs liquids."
+        bases:
+          "cokcu": "soak up"
   "jbo-0914":
     native: "slice"
     wiktionary: true
@@ -117,31 +185,6 @@ cards:
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): hemp; x1 is a quantity of hemp/marijuana/jute of species/strain x2. Sourced: Wiktionary Lojban entry \"marna\" (Appendix:Lojban/marna, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0926":
-    native: "cotton"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): cotton; x1 is a quantity of/contains/is made of cotton. Sourced: Wiktionary Lojban entry \"mapni\" (Appendix:Lojban/mapni, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0927":
-    native: "linen"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): linen; x1 is a quantity of/contains/is made of linen/flax [type of fabric/material]. Sourced: Wiktionary Lojban entry \"matli\" (Appendix:Lojban/matli, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0928":
-    native: "silk"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): silk; x1 is a quantity of/contains/is made of silk produced by x2. Sourced: Wiktionary Lojban entry \"silka\" (Appendix:Lojban/silka, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0929":
-    native: "wool"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): wool; x1 is a quantity of/made from/consists of wool [tight curly hair] from animal/species/source x2. Sourced: Wiktionary Lojban entry \"sunla\" (Appendix:Lojban/sunla, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0930":
-    native: "cloth"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): cloth; x1 is an amount of cloth/fabric of type/material x2. Sourced: Wiktionary Lojban entry \"bukpu\" (Appendix:Lojban/bukpu, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
   "jbo-0931":
     native: "rope"
     wiktionary: true
@@ -157,18 +200,3 @@ cards:
     wiktionary: true
     notes:
       "n1": "Places (Wiktionary): chain; x1 is a length of chain/links of material x2 with link properties x3. Sourced: Wiktionary Lojban entry \"linsi\" (Appendix:Lojban/linsi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0934":
-    native: "nail"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): nail; x1 is a nail/tack (pointed driven/frictional fastener) of type/size x2 (ka), made of material x3. Sourced: Wiktionary Lojban entry \"dinko\" (Appendix:Lojban/dinko, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0935":
-    native: "screw"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): screw; x1 is a screw [fastener] for purpose x2, threads [pitch, material] x3, frame [size, material] x4. Sourced: Wiktionary Lojban entry \"klupe\" (Appendix:Lojban/klupe, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
-  "jbo-0936":
-    native: "pin"
-    wiktionary: true
-    notes:
-      "n1": "Places (Wiktionary): pin; x1 is a pin/peg (needle-shaped tool) for fastening to/piercing x2, of material/properties x3. Sourced: Wiktionary Lojban entry \"pijne\" (Appendix:Lojban/pijne, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
