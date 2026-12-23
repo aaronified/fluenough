@@ -1,7 +1,7 @@
 # A work of Kashmiri cinema that the learner finds (a library, a shop, a service) and the app asks
 # the questions after the learner has marked the work as seen. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
 # "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
-# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
+# page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0; the 1972 and 1952 films from the official dump of 2026-12-01, read 2026-12-23), nothing added.
 # Three films are listed: the other Kashmiri works on Wikipedia (the films Mainz Raat, Valley of Saints and Akh Daleel Loolech, the poets' collections)
 # either have no article for their maker with a year of birth, or give no year, no script or no language for the work. No Kashmiri title is given: no page read gives one.
 schema: 1
@@ -33,8 +33,8 @@ recommendations:
     briefing: { en: "A biographical film about the Kashmiri poet Mahjoor, made in Urdu and Kashmiri as a joint venture of the Department of Information of Jammu and Kashmir and the filmmaker Prabhat Mukherjee. The cast includes Balraj Sahni and Parikshat Sahni." }
     questions:
       - { id: "q1", prompt: { en: "Whose life does the film tell?" }, options: { en: ["The poet Mahjoor", "The poet Rasul Mir", "The poet Rehman Rahi"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Which languages was the film made in?" }, options: { en: ["Hindi and Bengali", "Urdu and Kashmiri", "Persian and Sanskrit"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Who played the title role?" }, options: { en: ["Pran Kishore", "Mohammad Yousuf Qureshi", "Balraj Sahni"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Which languages was the film made in?" }, options: { en: ["Tamil and Bengali", "Urdu and Kashmiri", "Persian and Sanskrit"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who played the title role?" }, options: { en: ["Balraj Sahni", "Pran Kishore", "Parikshat Sahni"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Kashmiri_cinema, Ezra_Mir
   - id: "ks-rec-pamposh"
