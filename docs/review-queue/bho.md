@@ -31,3 +31,8 @@ Facets a deck builder doubts, for a Bhojpuri reviewer. See [README](README.md). 
 | bho-2050 | bho-about-me | meaning | Swadesh slot person; confirm the word is everyday | Sonnet builder (bho completion) | 2026-12-23 |
 | bho-2279 | bho-health | reading | Spelled with a nukta as the source writes it; confirm the spelling | Sonnet builder (bho completion) | 2026-12-23 |
 | bho-2349 | bho-animals | meaning | The source lists it for both wing and feather | Sonnet builder (bho completion) | 2026-12-23 |
+| bho-3100 | bho-proverbs-1 | meaning | Translation is from English Wikiquote, which cites Fallon's dictionary; the book was not read. | Sonnet builder (bho-c-culture) | 2026-12-23 |
+| bho-3100 | bho-proverbs-1 | reading | Letter-for-letter Hindi-table reading; dialect spelling may be said differently. | Sonnet builder (bho-c-culture) | 2026-12-23 |
+| bho-3035 | bho-culture-2 | reading | Song title; the reading comes from the Hindi tables, not a Bhojpuri engine. | Sonnet builder (bho-c-culture) | 2026-12-23 |
+| bho-3045 | bho-culture-3 | reading | Film title; the reading comes from the Hindi tables, not a Bhojpuri engine. | Sonnet builder (bho-c-culture) | 2026-12-23 |
+| bho-3050 | bho-culture-3 | word | Bhojpuri Wikipedia title matched to Govardhan Puja; confirm it is the usual name of that festival. | Sonnet builder (bho-c-culture) | 2026-12-23 |
