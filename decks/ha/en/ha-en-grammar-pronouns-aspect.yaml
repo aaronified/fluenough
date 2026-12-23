@@ -1,0 +1,28 @@
+schema: 1
+id: "ha-en-grammar-pronouns-aspect"
+kind: "layer"
+core: "ha-grammar-pronouns-aspect"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Person and aspect pronouns"
+description: "The pronouns that carry person and aspect in Hausa. Not yet checked by a Hausa speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Person and aspect pronouns"
+  slot_name: "aspect"
+  slots:
+    "perfect": "perfect"
+    "relative": "relative perfect"
+    "continuous": "continuous"
+    "relative-continuous": "relative continuous"
+    "subjunctive": "subjunctive"
+  entries:
+    "ni": "I"
+    "mu": "we"
+    "kai": "you (one man)"
+    "ke": "you (one woman)"
+    "ku": "you (more than one)"
+    "shi": "he"
+    "ita": "she"
+    "su": "they"
+  notes: "Forms from the pronoun table of the Wikipedia article on the Hausa language (CC BY-SA 4.0). The table writes tone, long vowels, j for y and ʃ for sh; here they are written in ordinary Boko spelling."

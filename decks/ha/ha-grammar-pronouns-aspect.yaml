@@ -1,0 +1,75 @@
+schema: 1
+id: "ha-grammar-pronouns-aspect"
+part: "core"
+kind: "grammar"
+language: { code: "ha", iso639_3: "hau", name: "Hausa", script: "latin", tts: "ha-NG", icon: "Ha" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Wikipedia, “Hausa language” (CC BY-SA 4.0), read 2026-12-23"
+pattern:
+  slots: ["perfect", "relative", "continuous", "relative-continuous", "subjunctive"]
+  entries:
+    - lemma: "ni"
+      key: "ni"
+      forms:
+        "perfect": "na"
+        "relative": "na"
+        "continuous": "ina"
+        "relative-continuous": ["nake", "nike"]
+        "subjunctive": "in"
+    - lemma: "mu"
+      key: "mu"
+      forms:
+        "perfect": "mun"
+        "relative": "muka"
+        "continuous": "muna"
+        "relative-continuous": "muke"
+        "subjunctive": "mu"
+    - lemma: "kai"
+      key: "kai"
+      forms:
+        "perfect": "ka"
+        "relative": "ka"
+        "continuous": "kana"
+        "relative-continuous": "kake"
+        "subjunctive": "ka"
+    - lemma: "ke"
+      key: "ke"
+      forms:
+        "perfect": "kin"
+        "relative": "kika"
+        "continuous": "kina"
+        "relative-continuous": "kike"
+        "subjunctive": "ki"
+    - lemma: "ku"
+      key: "ku"
+      forms:
+        "perfect": "kun"
+        "relative": "kuka"
+        "continuous": "kuna"
+        "relative-continuous": "kuke"
+        "subjunctive": "ku"
+    - lemma: "shi"
+      key: "shi"
+      forms:
+        "perfect": "ya"
+        "relative": "ya"
+        "continuous": ["yana", "shina"]
+        "relative-continuous": ["yake", "shike"]
+        "subjunctive": "ya"
+    - lemma: "ita"
+      key: "ita"
+      forms:
+        "perfect": "ta"
+        "relative": "ta"
+        "continuous": "tana"
+        "relative-continuous": "take"
+        "subjunctive": "ta"
+    - lemma: "su"
+      key: "su"
+      forms:
+        "perfect": "sun"
+        "relative": "suka"
+        "continuous": "suna"
+        "relative-continuous": "suke"
+        "subjunctive": "su"

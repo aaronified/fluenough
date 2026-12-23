@@ -1,0 +1,59 @@
+schema: 1
+id: "ha-grammar-tenses"
+part: "core"
+kind: "grammar"
+language: { code: "ha", iso639_3: "hau", name: "Hausa", script: "latin", tts: "ha-NG", icon: "Ha" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Wikipedia, “Hausa language” (CC BY-SA 4.0), read 2026-12-23"
+pattern:
+  slots: ["future", "indefinite", "habitual"]
+  entries:
+    - lemma: "ni"
+      key: "ni"
+      forms:
+        "future": ["zan", "za ni"]
+        "indefinite": "na"
+        "habitual": "nakan"
+    - lemma: "mu"
+      key: "mu"
+      forms:
+        "future": "za mu"
+        "indefinite": ["ma", "mwa"]
+        "habitual": "mukan"
+    - lemma: "kai"
+      key: "kai"
+      forms:
+        "future": "za ka"
+        "indefinite": "ka"
+        "habitual": "kakan"
+    - lemma: "ke"
+      key: "ke"
+      forms:
+        "future": "za ki"
+        "indefinite": "kya"
+        "habitual": "kikan"
+    - lemma: "ku"
+      key: "ku"
+      forms:
+        "future": "za ku"
+        "indefinite": "kwa"
+        "habitual": "kukan"
+    - lemma: "shi"
+      key: "shi"
+      forms:
+        "future": ["zai", "za ya"]
+        "indefinite": "ya"
+        "habitual": "yakan"
+    - lemma: "ita"
+      key: "ita"
+      forms:
+        "future": "za ta"
+        "indefinite": "ta"
+        "habitual": "takan"
+    - lemma: "su"
+      key: "su"
+      forms:
+        "future": "za su"
+        "indefinite": ["sa", "swa"]
+        "habitual": "sukan"
