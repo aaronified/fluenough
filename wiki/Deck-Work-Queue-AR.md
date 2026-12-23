@@ -85,7 +85,7 @@ Merged #2229 (`decks/ar-c-sentences`): `ar-sentences-1` (7 sentences, `ar-7000`.
 - **Situations: 12 of 14.** `post` and `emergency` wait for the services and emergencies words to be reviewed in.
 - **Grammar still not built** (no Wiktionary table): future, comparison, pronoun suffixes, relative clauses, conditional clauses, reported speech, number-noun agreement; construct state (unvocalised indefinite and construct forms are the same string).
 
-## 8. Culture pass (2026-12-23)
+## 7. Culture pass (2026-12-23)
 
 Culture 0 to 87 of 72. Merged #2367 (`decks/ar-c-culture`): `ar-culture-1..4` (`ar-8000..8086`): stories and writers, music, dress and craft, food, festivals, customs and places. One Sonnet review.
 
