@@ -1,0 +1,43 @@
+schema: 1
+id: "ha-grammar-not-having"
+part: "core"
+kind: "grammar"
+language: { code: "ha", iso639_3: "hau", name: "Hausa", script: "latin", tts: "ha-NG", icon: "Ha" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "Wikipedia, “Hausa language” (CC BY-SA 4.0), dump 2026-12-01"
+pattern:
+  slots: ["negative-possessive"]
+  entries:
+    - lemma: "ni"
+      key: "ni"
+      forms:
+        "negative-possessive": "ba ni"
+    - lemma: "mu"
+      key: "mu"
+      forms:
+        "negative-possessive": "ba mu"
+    - lemma: "kai"
+      key: "kai"
+      forms:
+        "negative-possessive": "ba ka"
+    - lemma: "ke"
+      key: "ke"
+      forms:
+        "negative-possessive": "ba ki"
+    - lemma: "ku"
+      key: "ku"
+      forms:
+        "negative-possessive": "ba ku"
+    - lemma: "shi"
+      key: "shi"
+      forms:
+        "negative-possessive": "ba shi"
+    - lemma: "ita"
+      key: "ita"
+      forms:
+        "negative-possessive": "ba ta"
+    - lemma: "su"
+      key: "su"
+      forms:
+        "negative-possessive": "ba su"
