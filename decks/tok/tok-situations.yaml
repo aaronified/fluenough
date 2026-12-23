@@ -1,0 +1,76 @@
+# Toki Pona situation sheets (#724, #1145): lists of card ids, never card text. Every id is a card of a Toki Pona deck.
+# Draft: the choice of cards needs a Toki Pona speaker. No rail sheet: no card names a bus or a train.
+schema: 1
+id: tok-situations
+name: "Toki Pona situations"
+kind: situations
+language: { code: "tok", iso639_3: "tok", name: "Toki Pona", script: "latin", scripts: ["latin", "sitelen_pona"], icon: "Tp" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Toki Pona speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greetings"
+    icon: "greeting"
+    title: { en: "Greetings and introductions" }
+    phrases: ["tok-0008", "tok-0022", "tok-0021", "tok-0010", "tok-0009", "tok-0011", "tok-0012", "tok-0013"]
+    words: ["tok-0001", "tok-0002", "tok-0003", "tok-0004", "tok-0006"]
+  - id: "cab"
+    icon: "taxi"
+    title: { en: "Going by car" }
+    phrases: ["tok-0373", "tok-0379", "tok-0590", "tok-0591", "tok-0378"]
+    words: ["tok-0369", "tok-0088", "tok-0087", "tok-0370", "tok-0371"]
+  - id: "directions"
+    icon: "traffic"
+    title: { en: "Where things are" }
+    phrases: ["tok-0355", "tok-0356", "tok-0357", "tok-0358", "tok-0360", "tok-0361"]
+    words: ["tok-0350", "tok-0351", "tok-0352", "tok-0353", "tok-0354", "tok-0162"]
+  - id: "food"
+    icon: "eat"
+    title: { en: "Food and drink" }
+    phrases: ["tok-0019", "tok-0020", "tok-0204", "tok-0198", "tok-0201", "tok-0202", "tok-0498"]
+    words: ["tok-0080", "tok-0192", "tok-0193", "tok-0034", "tok-0194", "tok-0195", "tok-0196", "tok-0649", "tok-0651"]
+  - id: "market"
+    icon: "shops"
+    title: { en: "At the market" }
+    phrases: ["tok-0481", "tok-0480", "tok-0479", "tok-0485", "tok-0434", "tok-0431"]
+    words: ["tok-0476", "tok-0477", "tok-0085", "tok-0086", "tok-0035", "tok-0420", "tok-0421"]
+  - id: "health"
+    icon: "doctor"
+    title: { en: "Feeling ill and medicine" }
+    phrases: ["tok-0580", "tok-0577", "tok-0576", "tok-0325", "tok-0323", "tok-0579"]
+    words: ["tok-0574", "tok-0575", "tok-0316", "tok-0317", "tok-0318", "tok-0319", "tok-0320", "tok-0321", "tok-0298"]
+  - id: "trouble"
+    icon: "emergency"
+    title: { en: "When something goes wrong" }
+    phrases: ["tok-0302", "tok-0308", "tok-0593", "tok-0328", "tok-0181"]
+    words: ["tok-0298", "tok-0301", "tok-0087", "tok-0195"]
+  - id: "stay"
+    icon: "hotel"
+    title: { en: "A place to sleep" }
+    phrases: ["tok-0306", "tok-0250", "tok-0359", "tok-0257"]
+    words: ["tok-0245", "tok-0246", "tok-0081", "tok-0299", "tok-0248"]
+  - id: "messages"
+    icon: "post"
+    title: { en: "Paper and messages" }
+    phrases: ["tok-0640", "tok-0592", "tok-0593", "tok-0469", "tok-0564"]
+    words: ["tok-0459", "tok-0460", "tok-0249", "tok-0001", "tok-0035"]
+  - id: "money"
+    icon: "bank"
+    title: { en: "Money and numbers" }
+    phrases: ["tok-0479", "tok-0482", "tok-0478", "tok-0480"]
+    words: ["tok-0477", "tok-0215", "tok-0211", "tok-0212", "tok-0213", "tok-0124", "tok-0214"]
+  - id: "school"
+    icon: "school"
+    title: { en: "Learning and understanding" }
+    phrases: ["tok-0029", "tok-0017", "tok-0016", "tok-0015", "tok-0018", "tok-0564"]
+    words: ["tok-0007", "tok-0006", "tok-0001", "tok-0459", "tok-0743", "tok-0215"]
+  - id: "work"
+    icon: "work"
+    title: { en: "At work" }
+    phrases: ["tok-0376", "tok-0389", "tok-0377", "tok-0547", "tok-0447", "tok-0305"]
+    words: ["tok-0082", "tok-0249", "tok-0300", "tok-0267", "tok-0268"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travelling the land" }
+    phrases: ["tok-0511", "tok-0515", "tok-0509", "tok-0638", "tok-0637"]
+    words: ["tok-0507", "tok-0088", "tok-0192", "tok-0506", "tok-0369"]
