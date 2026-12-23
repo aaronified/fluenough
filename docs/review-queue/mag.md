@@ -13,3 +13,4 @@ Facets a deck builder doubts, for a Magahi reviewer. See [README](README.md). Ro
 | course-wide | the Kaithi units | reading: Wiktionary's romanisation, not ISO 15919, kept as written (a few carry unusual letters); the Devanagari spelling is on the card only where Wiktionary gives one (about 1 in 6) | Sonnet architect (mag A1 wave 2) | 2026-12-12 |
 | unit-level | the new Devanagari words (mag-1200 to mag-1586) | from Wikimedia Incubator Wp/mag article titles: confirm each is Magahi and the everyday word | Sonnet architect (completion pass) | 2026-12-23 |
 | unit-level | the new Devanagari words (mag-1200 to mag-1586) | meaning is the English Wikipedia title of the same Wikidata item; confirm it fits the word | Sonnet architect (completion pass) | 2026-12-23 |
+| unit-level | mag-culture-1 to -3 (mag-3000 to mag-3076) | the Magahi names are Wikimedia Incubator Wp/mag article titles: confirm each is the Magahi name | Sonnet architect (completion pass) | 2026-12-23 |
