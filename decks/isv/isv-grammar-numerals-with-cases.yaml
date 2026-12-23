@@ -1,0 +1,40 @@
+schema: 1
+id: "isv-grammar-numerals-with-cases"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["few", "many"]
+  entries:
+    - lemma: "jezyk"
+      forms: { "few": "jezyky", "many": "jezykov" }
+    - lemma: "god"
+      forms: { "few": "gody", "many": "godov" }
+    - lemma: "država"
+      key: "drzhava"
+      forms: { "few": "državy", "many": "držav" }
+    - lemma: "grad"
+      forms: { "few": "grady", "many": "gradov" }
+    - lemma: "rok"
+      forms: { "few": "roky", "many": "rokov" }
+    - lemma: "ime"
+      forms: { "few": "imena", "many": "imen" }
+    - lemma: "čas"
+      key: "chas"
+      forms: { "few": "časy", "many": "časov" }
+    - lemma: "narod"
+      forms: { "few": "narody", "many": "narodov" }
+    - lemma: "čest"
+      key: "chest"
+      forms: { "few": "česti", "many": "čestij" }
+    - lemma: "lěto"
+      key: "ljeto"
+      forms: { "few": "lěta", "many": "lět" }
+    - lemma: "dom"
+      forms: { "few": "domy", "many": "domov" }
+    - lemma: "škola"
+      key: "shkola"
+      forms: { "few": "školy", "many": "škol" }

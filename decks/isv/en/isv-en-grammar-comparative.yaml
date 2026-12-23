@@ -1,0 +1,21 @@
+schema: 1
+id: "isv-en-grammar-comparative"
+kind: "layer"
+core: "isv-grammar-comparative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The comparative"
+description: "Some comparatives are their own words: dobry, lěpši; maly, menši. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "The comparative"
+  slot_name: "gender"
+  slots: { "m": "more so (masculine)", "f": "more so (feminine)" }
+  entries:
+    "dobry": "good"
+    "veliky": "big; large; great"
+    "maly": "small; little"
+    "vysoky": "high; tall"
+    "mlady": "young"
+  notes: "Some comparatives are their own words: dobry, lěpši; maly, menši."

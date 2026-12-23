@@ -1,0 +1,35 @@
+schema: 1
+id: "isv-grammar-conjunctions"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "zautra"
+      forms: { "s": "A zautra?", "c": "А заутра?" }
+    - lemma: "kazati"
+      forms: { "s": "Kaži, a ne okaži.", "c": "Кажи, а не окажи." }
+    - lemma: "dnes"
+      forms: { "s": "Ne zautra, a dnes!", "c": "Не заутра, а днес!" }
+    - lemma: "mlatok"
+      forms: { "s": "Mlatok i srp simbolizujut komunizm.", "c": "Млаток и срп симболизујут комунизм." }
+    - lemma: "silny"
+      forms: { "s": "Oni sut silni i hrabri.", "c": "Они сут силни и храбри." }
+    - lemma: "okrutny"
+      forms: { "s": "To byl okrutno i nezakonno.", "c": "То был окрутно и незаконно." }
+    - lemma: "odvažny"
+      key: "odvazhny"
+      forms: { "s": "Ty jesi silna i odvažna.", "c": "Ты јеси силна и одважна." }
+    - lemma: "hrabry"
+      forms: { "s": "Ty jesi silny i hrabry.", "c": "Ты јеси силны и храбры." }
+    - lemma: "ale"
+      forms: { "s": "To jest dobro, ale nedostatočno dobro.", "c": "То јест добро, але недостаточно добро." }
+    - lemma: "nikto"
+      forms: { "s": "Vsi govoret to, ale nikto ne zna to.", "c": "Вси говорет то, але никто не зна то." }
+    - lemma: "ili"
+      forms: { "s": "Ty jesi sjedl, ili ješče ne?", "c": "Ты јеси сједл, или јешче не?" }

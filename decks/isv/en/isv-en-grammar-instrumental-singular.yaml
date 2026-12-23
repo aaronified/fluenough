@@ -1,0 +1,28 @@
+schema: 1
+id: "isv-en-grammar-instrumental-singular"
+kind: "layer"
+core: "isv-grammar-instrumental-singular"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The instrumental: with, by means of"
+description: "The instrumental says with what or by what something is done. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "The instrumental: with, by means of"
+  slot_name: "case"
+  slots: { "sg": "with one", "pl": "with several" }
+  entries:
+    "jezyk": "language"
+    "god": "year"
+    "drzhava": "state; country"
+    "grad": "town"
+    "rok": "year"
+    "chlovjek": "human being"
+    "chas": "time"
+    "narod": "nation; people"
+    "chest": "part"
+    "dom": "house; home; abode"
+    "shkola": "school"
+    "vojak": "soldier; warrior"
+  notes: "The instrumental says with what or by what something is done."

@@ -1,0 +1,21 @@
+schema: 1
+id: "isv-grammar-personal-pronoun-cases"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["acc", "dat", "ins"]
+  entries:
+    - lemma: "ja"
+      forms: { "acc": "mene", "dat": "mně", "ins": "mnoju" }
+    - lemma: "ty"
+      forms: { "acc": "tebe", "dat": "tobě", "ins": "toboju" }
+    - lemma: "on"
+      forms: { "acc": "jego", "dat": "jemu", "ins": "njim" }
+    - lemma: "my"
+      forms: { "acc": "nas", "dat": "nam", "ins": "nami" }
+    - lemma: "vy"
+      forms: { "acc": "vas", "dat": "vam", "ins": "vami" }

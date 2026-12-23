@@ -1,0 +1,34 @@
+schema: 1
+id: "isv-grammar-negation-ne"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "ne"
+      forms: { "s": "Ne šepči!", "c": "Не шепчи!" }
+    - lemma: "ja"
+      forms: { "s": "Ja ne jem.", "c": "Ја не јем." }
+    - lemma: "znati"
+      forms: { "s": "Ja ne znaju.", "c": "Ја не знају." }
+    - lemma: "my"
+      forms: { "s": "My ne lětamo.", "c": "Мы не лєтамо." }
+    - lemma: "gleděti"
+      key: "gledjeti"
+      forms: { "s": "Ne gledi dovnutra.", "c": "Не гледи довнутра." }
+    - lemma: "jesti"
+      forms: { "s": "Ne jed meso!", "c": "Не јед месо!" }
+    - lemma: "ona"
+      forms: { "s": "Ona ne ide.", "c": "Она не иде." }
+    - lemma: "žena"
+      key: "zhena"
+      forms: { "s": "Žena ne rabotaje.", "c": "Жена не работаје." }
+    - lemma: "byti"
+      forms: { "s": "Francija ne jest Pariž.", "c": "Франција не јест Париж." }
+    - lemma: "govoriti"
+      forms: { "s": "Ja ne govorim japonsky.", "c": "Ја не говорим јапонски." }

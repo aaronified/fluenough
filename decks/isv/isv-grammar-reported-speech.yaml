@@ -1,0 +1,23 @@
+schema: 1
+id: "isv-grammar-reported-speech"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "ja"
+      forms: { "s": "Ja jesm myslil, že ty ljubiš zabavy.", "c": "Ја јесм мыслил, же ты љубиш забавы." }
+    - lemma: "byti"
+      forms: { "s": "Ja jesm myslil, že vy ljubite zabavy.", "c": "Ја јесм мыслил, же вы љубите забавы." }
+    - lemma: "mysliti"
+      forms: { "s": "Ja jesm myslila, že ty ljubiš zabavy.", "c": "Ја јесм мыслила, же ты љубиш забавы." }
+    - lemma: "vy"
+      forms: { "s": "Ja jesm myslila, že vy ljubite zabavy.", "c": "Ја јесм мыслила, же вы љубите забавы." }
+    - lemma: "pověděti"
+      key: "povjedjeti"
+      forms: { "s": "Tom je pověděl mně, že bude glasovati on za Meri.", "c": "Том је повєдєл мнє, же буде гласовати он за Мери." }

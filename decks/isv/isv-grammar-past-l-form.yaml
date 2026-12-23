@@ -1,0 +1,40 @@
+schema: 1
+id: "isv-grammar-past-l-form"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["m", "f", "n", "pl"]
+  entries:
+    - lemma: "mogti"
+      forms: { "m": "mogl", "f": "mogla", "n": "moglo", "pl": "mogli" }
+    - lemma: "ljubiti"
+      forms: { "m": "ljubil", "f": "ljubila", "n": "ljubilo", "pl": "ljubili" }
+    - lemma: "znati"
+      forms: { "m": "znal", "f": "znala", "n": "znalo", "pl": "znali" }
+    - lemma: "dati"
+      forms: { "m": "dal", "f": "dala", "n": "dalo", "pl": "dali" }
+    - lemma: "govoriti"
+      forms: { "m": "govoril", "f": "govorila", "n": "govorilo", "pl": "govorili" }
+    - lemma: "žiti"
+      key: "zhiti"
+      forms: { "m": "žil", "f": "žila", "n": "žilo", "pl": "žili" }
+    - lemma: "pomogti"
+      forms: { "m": "pomogl", "f": "pomogla", "n": "pomoglo", "pl": "pomogli" }
+    - lemma: "hotěti"
+      key: "hotjeti"
+      forms: { "m": "hotěl", "f": "hotěla", "n": "hotělo", "pl": "hotěli" }
+    - lemma: "jesti"
+      forms: { "m": "jedl", "f": "jedla", "n": "jedlo", "pl": "jedli" }
+    - lemma: "razuměti"
+      key: "razumjeti"
+      forms: { "m": "razuměl", "f": "razuměla", "n": "razumělo", "pl": "razuměli" }
+    - lemma: "učiti"
+      key: "uchiti"
+      forms: { "m": "učil", "f": "učila", "n": "učilo", "pl": "učili" }
+    - lemma: "viděti"
+      key: "vidjeti"
+      forms: { "m": "viděl", "f": "viděla", "n": "vidělo", "pl": "viděli" }

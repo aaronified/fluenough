@@ -1,0 +1,33 @@
+schema: 1
+id: "isv-grammar-participle-past-active"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["m", "f", "n"]
+  entries:
+    - lemma: "mogti"
+      forms: { "m": "mogši", "f": "mogša", "n": "mogše" }
+    - lemma: "ljubiti"
+      forms: { "m": "ljubivši", "f": "ljubivša", "n": "ljubivše" }
+    - lemma: "koristati"
+      forms: { "m": "koristavši", "f": "koristavša", "n": "koristavše" }
+    - lemma: "znati"
+      forms: { "m": "znavši", "f": "znavša", "n": "znavše" }
+    - lemma: "dati"
+      forms: { "m": "davši", "f": "davša", "n": "davše" }
+    - lemma: "govoriti"
+      forms: { "m": "govorivši", "f": "govorivša", "n": "govorivše" }
+    - lemma: "žiti"
+      key: "zhiti"
+      forms: { "m": "živši", "f": "živša", "n": "živše" }
+    - lemma: "pomogti"
+      forms: { "m": "pomogši", "f": "pomogša", "n": "pomogše" }
+    - lemma: "stati"
+      forms: { "m": "stavši", "f": "stavša", "n": "stavše" }
+    - lemma: "hotěti"
+      key: "hotjeti"
+      forms: { "m": "hotěvši", "f": "hotěvša", "n": "hotěvše" }

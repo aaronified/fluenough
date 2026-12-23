@@ -1,0 +1,17 @@
+schema: 1
+id: "isv-en-grammar-byti-present"
+kind: "layer"
+core: "isv-grammar-byti-present"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "byti, to be"
+description: "The present of byti: jesm, jesi, jest, jesmo, jeste, sut. It is often left out, or said je, in the third person. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "byti, to be"
+  slot_name: "person"
+  slots: { "ja": "I", "ty": "you (one)", "on": "he, she, it", "my": "we", "vy": "you (several)", "oni": "they" }
+  entries:
+    "byti": "to be"
+  notes: "The present of byti: jesm, jesi, jest, jesmo, jeste, sut. It is often left out, or said je, in the third person."

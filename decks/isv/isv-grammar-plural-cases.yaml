@@ -1,0 +1,33 @@
+schema: 1
+id: "isv-grammar-plural-cases"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["gen", "dat", "ins", "loc"]
+  entries:
+    - lemma: "jezyk"
+      forms: { "gen": "jezykov", "dat": "jezykam", "ins": "jezykami", "loc": "jezykah" }
+    - lemma: "kirilica"
+      forms: { "gen": "kirilic", "dat": "kirilicam", "ins": "kirilicami", "loc": "kirilicah" }
+    - lemma: "god"
+      forms: { "gen": "godov", "dat": "godam", "ins": "godami", "loc": "godah" }
+    - lemma: "bukva"
+      forms: { "gen": "bukv", "dat": "bukvam", "ins": "bukvami", "loc": "bukvah" }
+    - lemma: "država"
+      key: "drzhava"
+      forms: { "gen": "držav", "dat": "državam", "ins": "državami", "loc": "državah" }
+    - lemma: "grad"
+      forms: { "gen": "gradov", "dat": "gradam", "ins": "gradami", "loc": "gradah" }
+    - lemma: "rok"
+      forms: { "gen": "rokov", "dat": "rokam", "ins": "rokami", "loc": "rokah" }
+    - lemma: "ime"
+      forms: { "gen": "imen", "dat": "imenam", "ins": "imenami", "loc": "imenah" }
+    - lemma: "čas"
+      key: "chas"
+      forms: { "gen": "časov", "dat": "časam", "ins": "časami", "loc": "časah" }
+    - lemma: "narod"
+      forms: { "gen": "narodov", "dat": "narodam", "ins": "narodami", "loc": "narodah" }

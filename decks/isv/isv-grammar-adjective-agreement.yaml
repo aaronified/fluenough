@@ -1,0 +1,39 @@
+schema: 1
+id: "isv-grammar-adjective-agreement"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["m", "f", "n"]
+  entries:
+    - lemma: "veliky"
+      forms: { "m": "veliky", "f": "velika", "n": "veliko" }
+    - lemma: "novy"
+      forms: { "m": "novy", "f": "nova", "n": "novo" }
+    - lemma: "iny"
+      forms: { "m": "iny", "f": "ina", "n": "ino" }
+    - lemma: "črny"
+      key: "chrny"
+      forms: { "m": "črny", "f": "črna", "n": "črno" }
+    - lemma: "razny"
+      forms: { "m": "razny", "f": "razna", "n": "razno" }
+    - lemma: "dobry"
+      forms: { "m": "dobry", "f": "dobra", "n": "dobro" }
+    - lemma: "stary"
+      forms: { "m": "stary", "f": "stara", "n": "staro" }
+    - lemma: "silny"
+      forms: { "m": "silny", "f": "silna", "n": "silno" }
+    - lemma: "krasivy"
+      forms: { "m": "krasivy", "f": "krasiva", "n": "krasivo" }
+    - lemma: "živy"
+      key: "zhivy"
+      forms: { "m": "živy", "f": "živa", "n": "živo" }
+    - lemma: "važny"
+      key: "vazhny"
+      forms: { "m": "važny", "f": "važna", "n": "važno" }
+    - lemma: "cěly"
+      key: "cjely"
+      forms: { "m": "cěly", "f": "cěla", "n": "cělo" }

@@ -1,0 +1,28 @@
+schema: 1
+id: "isv-en-grammar-genitive-of-quantity"
+kind: "layer"
+core: "isv-grammar-genitive-of-quantity"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The genitive after a quantity"
+description: "After a quantity word such as mnogo, malo or a cup of, the noun is in the genitive. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "The genitive after a quantity"
+  slot_name: "number"
+  slots: { "sg": "a cup of ... (mass)", "pl": "many ..." }
+  entries:
+    "jezyk": "language"
+    "drzhava": "state; country"
+    "grad": "town"
+    "rok": "year"
+    "chas": "time"
+    "narod": "nation; people"
+    "chest": "part"
+    "dom": "house; home; abode"
+    "shkola": "school"
+    "mjesto": "place; site"
+    "zhena": "woman"
+    "kraj": "country"
+  notes: "After a quantity word such as mnogo, malo or a cup of, the noun is in the genitive."

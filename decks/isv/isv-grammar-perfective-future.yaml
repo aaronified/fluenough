@@ -1,0 +1,33 @@
+schema: 1
+id: "isv-grammar-perfective-future"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["ja", "ty", "on"]
+  entries:
+    - lemma: "dati"
+      forms: { "ja": "dam", "ty": "daš", "on": "da" }
+    - lemma: "pomogti"
+      forms: { "ja": "pomogu", "ty": "pomožeš", "on": "pomože" }
+    - lemma: "početi"
+      key: "pocheti"
+      forms: { "ja": "počnu", "ty": "počneš", "on": "počne" }
+    - lemma: "najdti"
+      forms: { "ja": "najdu", "ty": "najdeš", "on": "najde" }
+    - lemma: "kupiti"
+      forms: { "ja": "kupju", "ty": "kupiš", "on": "kupi" }
+    - lemma: "poglednuti"
+      forms: { "ja": "poglednu", "ty": "pogledneš", "on": "pogledne" }
+    - lemma: "vratiti"
+      forms: { "ja": "vraču", "ty": "vratiš", "on": "vrati" }
+    - lemma: "ostati"
+      forms: { "ja": "ostanu", "ty": "ostaneš", "on": "ostane" }
+    - lemma: "prodati"
+      forms: { "ja": "prodam", "ty": "prodaš", "on": "proda" }
+    - lemma: "položiti"
+      key: "polozhiti"
+      forms: { "ja": "položu", "ty": "položiš", "on": "položi" }

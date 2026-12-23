@@ -1,0 +1,21 @@
+schema: 1
+id: "isv-en-grammar-motion-prefixes"
+kind: "layer"
+core: "isv-grammar-motion-prefixes"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Prefixes on verbs of motion"
+description: "A prefix gives the direction: prijdti arrive, ujdti leave, vojdti enter, vyjdti go out, prějdti cross. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Prefixes on verbs of motion"
+  slot_name: "prefix"
+  slots: { "pri": "arriving (pri-)", "u": "going away (u-)", "v": "going in (v-)", "vy": "going out (iz-, vy-)", "pre": "across (prě-)", "od": "off (od-)" }
+  entries:
+    "idti": "go"
+    "jehati": "go (by transport); ride"
+    "letjeti": "fly"
+    "bjegti": "run"
+    "nesti": "carry (on foot); bear"
+  notes: "A prefix gives the direction: prijdti arrive, ujdti leave, vojdti enter, vyjdti go out, prějdti cross."

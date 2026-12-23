@@ -1,0 +1,17 @@
+schema: 1
+id: "isv-grammar-superlative-naj"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["m", "f"]
+  entries:
+    - lemma: "dobry"
+      forms: { "m": "najlěpši", "f": "najlěpša" }
+    - lemma: "veliky"
+      forms: { "m": "največši", "f": "največša" }
+    - lemma: "maly"
+      forms: { "m": "najmenši", "f": "najmenša" }

@@ -1,0 +1,22 @@
+schema: 1
+id: "isv-en-grammar-hacek-letters"
+kind: "layer"
+core: "isv-grammar-hacek-letters"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Letters with a hook: č, š, ž, ě"
+description: "Words written with č, š, ž or ě: č sounds like ch, š like sh, ž like the s in measure. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Letters with a hook: č, š, ž, ě"
+  slot_name: "number"
+  slots: { "one": "one", "many": "many" }
+  entries:
+    "chas": "time"
+    "zhena": "woman"
+    "hljeb": "bread"
+    "cvjet": "flower"
+    "noch": "night"
+    "zhaba": "frog"
+  notes: "Words written with č, š, ž or ě: č sounds like ch, š like sh, ž like the s in measure."

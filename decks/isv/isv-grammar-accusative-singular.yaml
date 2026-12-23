@@ -1,0 +1,39 @@
+schema: 1
+id: "isv-grammar-accusative-singular"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nom", "acc"]
+  entries:
+    - lemma: "jezyk"
+      forms: { "nom": "jezyk", "acc": "jezyk" }
+    - lemma: "država"
+      key: "drzhava"
+      forms: { "nom": "država", "acc": "državu" }
+    - lemma: "grad"
+      forms: { "nom": "grad", "acc": "grad" }
+    - lemma: "rok"
+      forms: { "nom": "rok", "acc": "rok" }
+    - lemma: "ime"
+      forms: { "nom": "ime", "acc": "ime" }
+    - lemma: "čas"
+      key: "chas"
+      forms: { "nom": "čas", "acc": "čas" }
+    - lemma: "narod"
+      forms: { "nom": "narod", "acc": "narod" }
+    - lemma: "čest"
+      key: "chest"
+      forms: { "nom": "čest", "acc": "čest" }
+    - lemma: "dom"
+      forms: { "nom": "dom", "acc": "dom" }
+    - lemma: "žena"
+      key: "zhena"
+      forms: { "nom": "žena", "acc": "ženu" }
+    - lemma: "naseljenje"
+      forms: { "nom": "naseljenje", "acc": "naseljenje" }
+    - lemma: "voda"
+      forms: { "nom": "voda", "acc": "vodu" }

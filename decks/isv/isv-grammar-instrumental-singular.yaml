@@ -1,0 +1,40 @@
+schema: 1
+id: "isv-grammar-instrumental-singular"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["sg", "pl"]
+  entries:
+    - lemma: "jezyk"
+      forms: { "sg": "jezykom", "pl": "jezykami" }
+    - lemma: "god"
+      forms: { "sg": "godom", "pl": "godami" }
+    - lemma: "država"
+      key: "drzhava"
+      forms: { "sg": "državoju", "pl": "državami" }
+    - lemma: "grad"
+      forms: { "sg": "gradom", "pl": "gradami" }
+    - lemma: "rok"
+      forms: { "sg": "rokom", "pl": "rokami" }
+    - lemma: "člověk"
+      key: "chlovjek"
+      forms: { "sg": "člověkom", "pl": "ljudami" }
+    - lemma: "čas"
+      key: "chas"
+      forms: { "sg": "časom", "pl": "časami" }
+    - lemma: "narod"
+      forms: { "sg": "narodom", "pl": "narodami" }
+    - lemma: "čest"
+      key: "chest"
+      forms: { "sg": "čestju", "pl": "čestami" }
+    - lemma: "dom"
+      forms: { "sg": "domom", "pl": "domami" }
+    - lemma: "škola"
+      key: "shkola"
+      forms: { "sg": "školoju", "pl": "školami" }
+    - lemma: "vojak"
+      forms: { "sg": "vojakom", "pl": "vojakami" }
