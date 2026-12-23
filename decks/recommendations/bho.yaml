@@ -1,0 +1,78 @@
+# Bhojpuri works the learner finds (a library, a stage, a shop) and the app asks the questions after the learner has marked the work as seen, read or heard.
+# Nothing of a work is quoted. Each briefing and question is taken only from the English Wikipedia article named above the entry (official dump of 2026-12-01,
+# read 2026-12-23, CC BY-SA 4.0); wrong options are invented distractors. No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-bho"
+language: "bho"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Bidesiya (play)
+  - id: "bho-rec-bidesiya"
+    medium: "play"
+    title: { text: "बिदेसिया", reading: "bidēsiyā" }
+    creator: ["bho-bhikhari-thakur"]
+    year: 1912
+    level: "B1"
+    wikidata: "Q85746962"
+    briefing: { en: "A Bhojpuri play by Bhikhari Thakur, also called Bahara Bahar, first staged in 1912 and published as a book in 1917. It is about the separation of a husband who leaves for Calcutta to earn and his wife at home." }
+    questions:
+      - { id: "q1", prompt: { en: "Where does the husband go to earn?" }, options: { en: ["Calcutta", "Bombay", "Delhi"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who carries the wife's message to him?" }, options: { en: ["His brother", "A traveller, Batohiya", "A priest"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was the play published as a book?" }, options: { en: ["1912", "1925", "1917"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Beti Bechwa
+  - id: "bho-rec-beti-bechwa"
+    medium: "play"
+    title: { text: "बेटी बेचवा", reading: "bēṭī bēcvā" }
+    creator: ["bho-bhikhari-thakur"]
+    year: 1925
+    level: "B1"
+    wikidata: "Q96417821"
+    briefing: { en: "A Bhojpuri play by Bhikhari Thakur, also called Beti Biyog, about the sale of daughters in marriage to old men for money." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the play's title mean?" }, options: { en: ["The daughter seller", "The traveller", "The son's return"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the daughter's name?" }, options: { en: ["Saloni", "Upato", "Pyari Sundari"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who is the bridegroom?" }, options: { en: ["A young soldier", "A traveller", "An old man"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Batohiya
+  - id: "bho-rec-batohiya"
+    medium: "song"
+    title: { text: "बटोहिया", reading: "baṭōhiyā" }
+    creator: ["bho-raghuveer-narayan"]
+    year: 1911
+    level: "B1"
+    wikidata: "Q96417769"
+    briefing: { en: "A Bhojpuri poem by Raghuveer Narayan, written in 1911 and sung as a song. In it an indentured labourer in a British colony tells a traveller about India as a heaven on earth." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title mean?" }, options: { en: ["A traveller", "A river", "A wedding"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who speaks in the song?" }, options: { en: ["A king", "An indentured labourer in a British colony", "A schoolteacher"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it written?" }, options: { en: ["1875", "1930", "1911"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Loha Singh (play)
+  - id: "bho-rec-loha-singh"
+    medium: "play"
+    title: { text: "लोहा सिंह", reading: "lōhā siṁh" }
+    creator: ["bho-rameshwar-singh-kashyap"]
+    year: 1954
+    level: "B1"
+    briefing: { en: "A Bhojpuri play by Rameshwar Singh Kashyap about a retired British Army veteran, broadcast every week on All India Radio, Patna, from 1954." }
+    questions:
+      - { id: "q1", prompt: { en: "Who is Loha Singh?" }, options: { en: ["A retired army veteran", "A shopkeeper", "A boatman"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "On which station was it broadcast?" }, options: { en: ["Radio Ceylon", "All India Radio, Patna", "BBC"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who wrote the play?" }, options: { en: ["Bhikhari Thakur", "Mahendar Misir", "Rameshwar Singh Kashyap"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Bidesiya (film); Bidesiya (play)
+  - id: "bho-rec-bidesiya-film"
+    medium: "film"
+    title: { text: "बिदेसिया", reading: "bidēsiyā" }
+    creator: ["bho-sn-tripathi"]
+    year: 1963
+    level: "B1"
+    wikidata: "Q4904120"
+    briefing: { en: "A Bhojpuri film released in 1963, directed by S. N. Tripathi and produced by Bachubhai Shah, adapted from Bhikhari Thakur's play of the same name." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["S. N. Tripathi", "Kundan Kumar", "Govind Moonis"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is it adapted from?" }, options: { en: ["A novel", "Bhikhari Thakur's play Bidesiya", "A folk song"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it released?" }, options: { en: ["1955", "1977", "1963"] }, answer: 3 }
+    tags: ["unreviewed"]
