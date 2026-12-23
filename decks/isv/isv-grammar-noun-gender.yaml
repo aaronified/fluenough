@@ -1,0 +1,40 @@
+schema: 1
+id: "isv-grammar-noun-gender"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["sg", "pl"]
+  entries:
+    - lemma: "jezyk"
+      forms: { "sg": "novy", "pl": "nove" }
+    - lemma: "država"
+      key: "drzhava"
+      forms: { "sg": "nova", "pl": "nove" }
+    - lemma: "grad"
+      forms: { "sg": "novy", "pl": "nove" }
+    - lemma: "rok"
+      forms: { "sg": "novy", "pl": "nove" }
+    - lemma: "člověk"
+      key: "chlovjek"
+      forms: { "sg": "novy", "pl": "novi" }
+    - lemma: "ime"
+      forms: { "sg": "novo", "pl": "nove" }
+    - lemma: "čas"
+      key: "chas"
+      forms: { "sg": "novy", "pl": "nove" }
+    - lemma: "narod"
+      forms: { "sg": "novy", "pl": "nove" }
+    - lemma: "čest"
+      key: "chest"
+      forms: { "sg": "nova", "pl": "nove" }
+    - lemma: "dom"
+      forms: { "sg": "novy", "pl": "nove" }
+    - lemma: "žena"
+      key: "zhena"
+      forms: { "sg": "nova", "pl": "nove" }
+    - lemma: "naseljenje"
+      forms: { "sg": "novo", "pl": "nove" }

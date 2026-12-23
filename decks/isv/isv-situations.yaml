@@ -1,0 +1,30 @@
+# Interslavic situation sheets (#724, #1145): lists of card ids, never card text. Draft: the choice needs an Interslavic speaker.
+schema: 1
+id: isv-situations
+name: "Interslavic situations"
+kind: situations
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases for everyday moments. Not yet checked by an Interslavic speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greetings"
+    icon: "greeting"
+    title: { en: "Greetings and introductions" }
+    phrases: ["isv-9200", "isv-9201", "isv-9202", "isv-9203"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Asking for help" }
+    phrases: ["isv-9204", "isv-9205", "isv-9206", "isv-9207"]
+  - id: "food"
+    icon: "eat"
+    title: { en: "Food and drink" }
+    phrases: ["isv-9208", "isv-9209", "isv-9210", "isv-9211"]
+  - id: "shopping"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["isv-9212", "isv-9213", "isv-9214", "isv-9215"]
+  - id: "finding"
+    icon: "traffic"
+    title: { en: "Where things are" }
+    phrases: ["isv-9216", "isv-9217", "isv-9218", "isv-9219"]

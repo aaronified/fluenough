@@ -1,0 +1,19 @@
+schema: 1
+id: "isv-en-grammar-indirect-questions"
+kind: "layer"
+core: "isv-grammar-indirect-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Indirect questions"
+description: "A question inside a sentence keeps its question word: ja ne znam kde. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+tags: ["unreviewed"]
+pattern:
+  name: "Indirect questions"
+  slot_name: "script"
+  slots: { "s": "in Latin letters", "c": "in Cyrillic" }
+  entries:
+    "kde": "It knows where we live."
+    "zachto": "I don't know why you're learning Swedish."
+    "uchiti": "I don't know why you're learning Swedish."
+  notes: "A question inside a sentence keeps its question word: ja ne znam kde."

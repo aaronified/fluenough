@@ -1,0 +1,26 @@
+schema: 1
+id: "isv-en-grammar-noun-suffixes"
+kind: "layer"
+core: "isv-grammar-noun-suffixes"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Words for people: -telj, -ec, -ač"
+description: "A verb makes a word for the person who does it with -telj, -ec, -nik or -ač: učiti, učitelj. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Words for people: -telj, -ec, -ač"
+  slot_name: "form"
+  slots: { "one": "the person", "many": "the people" }
+  entries:
+    "uchiti": "teach"
+    "pisati": "write"
+    "chitati": "read"
+    "prodati": "sell"
+    "kupiti": "buy"
+    "voditi": "lead"
+    "gledati": "look; watch; look at"
+    "igrati": "play"
+    "izsljedovati": "explore"
+    "osnovati": "found; establish; base"
+  notes: "A verb makes a word for the person who does it with -telj, -ec, -nik or -ač: učiti, učitelj."

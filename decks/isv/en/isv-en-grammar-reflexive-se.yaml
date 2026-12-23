@@ -1,0 +1,24 @@
+schema: 1
+id: "isv-en-grammar-reflexive-se"
+kind: "layer"
+core: "isv-grammar-reflexive-se"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The reflexive se"
+description: "se shows the action turns back on the doer, or happens to each other. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+tags: ["unreviewed"]
+pattern:
+  name: "The reflexive se"
+  slot_name: "script"
+  slots: { "s": "in Latin letters", "c": "in Cyrillic" }
+  entries:
+    "izviniti": "Apologize."
+    "njekto": "Somebody laughed."
+    "ty": "You're worried!"
+    "uchiti": "Learn French."
+    "vy": "You're worried!"
+    "ja": "I'm learning Arabic."
+    "kompjuter": "The computer broke down."
+    "pomalo": "The glacier is moving slowly."
+  notes: "se shows the action turns back on the doer, or happens to each other."

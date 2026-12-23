@@ -1,0 +1,27 @@
+schema: 1
+id: "isv-grammar-modal-infinitive"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba (tatoeba.org) Interslavic sentences with their English translations, CC BY 2.0 FR"
+authors: [{ name: "rul", url: "https://tatoeba.org/en/user/profile/rul" }, { name: "Fitiko", url: "https://tatoeba.org/en/user/profile/Fitiko" }]
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["s", "c"]
+  entries:
+    - lemma: "mogti"
+      forms: { "s": "Ja mogu pomogti.", "c": "Ја могу помогти." }
+    - lemma: "byti"
+      forms: { "s": "Može byti zautra.", "c": "Може быти заутра." }
+    - lemma: "žiti"
+      key: "zhiti"
+      forms: { "s": "Ty hočeš žiti?", "c": "Ты хочеш жити?" }
+    - lemma: "pomogti"
+      forms: { "s": "Ty možeš pomogti.", "c": "Ты можеш помогти." }
+    - lemma: "kuriti"
+      forms: { "s": "Ja ne mogu kuriti.", "c": "Ја не могу курити." }
+    - lemma: "li"
+      forms: { "s": "Mogu li ja pomogti?", "c": "Могу ли ја помогти?" }
+    - lemma: "my"
+      forms: { "s": "Možemo li my pomogti?", "c": "Можемо ли мы помогти?" }

@@ -1,0 +1,23 @@
+schema: 1
+id: "isv-grammar-motion-prefixes"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["pri", "u", "v", "vy", "pre", "od"]
+  entries:
+    - lemma: "idti"
+      forms: { "pri": "prijdti", "u": "ujdti", "v": "vojdti", "vy": "vyjdti", "pre": "prějdti", "od": "odidti" }
+    - lemma: "jehati"
+      forms: { "pri": "prijehati", "u": "ujehati", "v": "vjehati", "vy": "izjehati", "pre": null, "od": "odjehati" }
+    - lemma: "letěti"
+      key: "letjeti"
+      forms: { "pri": "priletěti", "u": "uletěti", "v": null, "vy": null, "pre": null, "od": "odletěti" }
+    - lemma: "běgti"
+      key: "bjegti"
+      forms: { "pri": null, "u": "uběgti", "v": null, "vy": null, "pre": null, "od": "odběgti" }
+    - lemma: "nesti"
+      forms: { "pri": "prinesti", "u": null, "v": "vnesti", "vy": null, "pre": "prěnesti", "od": "odnesti" }

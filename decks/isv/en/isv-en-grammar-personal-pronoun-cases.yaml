@@ -1,0 +1,21 @@
+schema: 1
+id: "isv-en-grammar-personal-pronoun-cases"
+kind: "layer"
+core: "isv-grammar-personal-pronoun-cases"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Personal pronouns in the cases"
+description: "Each pronoun changes by case: ja, mene, mně, mnoju. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "Personal pronouns in the cases"
+  slot_name: "case"
+  slots: { "acc": "object (me)", "dat": "to (me)", "ins": "with (me)" }
+  entries:
+    "ja": "I"
+    "ty": "you (one)"
+    "on": "he"
+    "my": "we"
+    "vy": "you (several)"
+  notes: "Each pronoun changes by case: ja, mene, mně, mnoju."

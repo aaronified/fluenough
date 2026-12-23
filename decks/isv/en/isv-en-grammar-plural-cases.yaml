@@ -1,0 +1,26 @@
+schema: 1
+id: "isv-en-grammar-plural-cases"
+kind: "layer"
+core: "isv-grammar-plural-cases"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The plural of the cases"
+description: "In the plural the genitive ends in -ov or -ej or nothing, the dative in -am, the instrumental in -ami, the locative in -ah. Not yet checked by an Interslavic speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "The plural of the cases"
+  slot_name: "case"
+  slots: { "gen": "of them", "dat": "to them", "ins": "with them", "loc": "in or about them" }
+  entries:
+    "jezyk": "language"
+    "kirilica": "Cyrillic alphabet"
+    "god": "year"
+    "bukva": "letter (alphabet)"
+    "drzhava": "state; country"
+    "grad": "town"
+    "rok": "year"
+    "ime": "appellation"
+    "chas": "time"
+    "narod": "nation; people"
+  notes: "In the plural the genitive ends in -ov or -ej or nothing, the dative in -am, the instrumental in -ami, the locative in -ah."

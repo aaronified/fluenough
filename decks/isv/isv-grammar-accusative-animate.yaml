@@ -1,0 +1,37 @@
+schema: 1
+id: "isv-grammar-accusative-animate"
+part: "core"
+kind: "grammar"
+language: { code: "isv", iso639_3: "isv", name: "Interslavic", script: "latin", scripts: ["latin", "cyrillic"], icon: "Me" }
+license: "CC-BY-SA-4.0"
+source: "Wikimedia Incubator Interslavic test Wiktionary (Wt/isv), CC BY-SA 4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["nom", "acc"]
+  entries:
+    - lemma: "člověk"
+      key: "chlovjek"
+      forms: { "nom": "člověk", "acc": "člověka" }
+    - lemma: "otec"
+      forms: { "nom": "otec", "acc": "otca" }
+    - lemma: "brat"
+      forms: { "nom": "brat", "acc": "brata" }
+    - lemma: "drug"
+      forms: { "nom": "drug", "acc": "druga" }
+    - lemma: "pes"
+      forms: { "nom": "pes", "acc": "pesa" }
+    - lemma: "syn"
+      forms: { "nom": "syn", "acc": "syna" }
+    - lemma: "muž"
+      key: "muzh"
+      forms: { "nom": "muž", "acc": "muža" }
+    - lemma: "ljuby"
+      forms: { "nom": "ljuby", "acc": "ljubogo" }
+    - lemma: "roditelj"
+      forms: { "nom": "roditelj", "acc": "roditelja" }
+    - lemma: "konj"
+      forms: { "nom": "konj", "acc": "konja" }
+    - lemma: "prijatelj"
+      forms: { "nom": "prijatelj", "acc": "prijatelja" }
+    - lemma: "student"
+      forms: { "nom": "student", "acc": "studenta" }
