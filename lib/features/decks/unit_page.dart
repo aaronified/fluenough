@@ -16,6 +16,7 @@ import '../../core/private/private_ids.dart' show languageOfId;
 import '../../core/progress/mastery.dart' show kKnownRecall;
 import '../../core/progress/unlocks.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/bottom_actions.dart';
 import '../../ui/widgets/deck_tile.dart';
@@ -141,7 +142,11 @@ class _UnitPageState extends State<UnitPage> {
         return AlertDialog(
           icon: const Icon(Icons.fact_check_outlined),
           title: Text(l10n.reviewFirstTitle),
-          content: Text(l10n.reviewFirstBody(language.name)),
+          content: Text(
+            l10n.reviewFirstBody(
+              l10n.languageNameOf(language.code, language.name),
+            ),
+          ),
           actions: <Widget>[
             TextButton(
               onPressed: () => Navigator.of(context).pop(false),
@@ -219,7 +224,13 @@ class _UnitPageState extends State<UnitPage> {
         return Scaffold(
           appBar: AppBar(
             title: Text(
-              l10n.decksCourseHeading(language.name, first.deck.native.name),
+              l10n.decksCourseHeading(
+                l10n.languageNameOf(language.code, language.name),
+                l10n.languageNameOf(
+                  first.deck.native.code,
+                  first.deck.native.name,
+                ),
+              ),
               style: Theme.of(context).textTheme.titleMedium,
             ),
             actions: <Widget>[

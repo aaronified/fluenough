@@ -5,6 +5,7 @@ import '../../app/app_state.dart';
 import '../../core/models/reading.dart' show ReadingQuestion;
 import '../../core/models/recommendation.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
@@ -138,7 +139,7 @@ class _WorkQuestionsPageState extends State<WorkQuestionsPage> {
               horizontal: AppSizes.textInset,
             ),
             child: Text(
-              l10n.recQuestionsIntro(info.name),
+              l10n.recQuestionsIntro(l10n.languageNameOf(info.code, info.name)),
               style: theme.textTheme.bodyMedium!.copyWith(
                 color: scheme.onSurfaceVariant,
               ),

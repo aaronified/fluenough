@@ -4,6 +4,7 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../core/review/review_session.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
@@ -196,7 +197,7 @@ class _SessionTabState extends State<_SessionTab> {
     final source = _source!;
     final resuming = _run != null;
     final shown = _shown;
-    final names = languageNamesOf(state);
+    final names = l10n.languageNamesByCode(languageNamesOf(state));
     final open = shown == null
         ? 0
         : ReviewQueueBuilder.firstOpen(source, shown.cards, reviewing.reviews);

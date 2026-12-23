@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../l10n/app_localizations.dart';
+import '../../ui/indic_script.dart';
 import '../stats/level_badge.dart';
 import 'achievement_texts.dart';
 import 'badge_view.dart';
@@ -77,15 +78,16 @@ class BadgeGlyph extends StatelessWidget {
 
     final Widget face;
     if (level != null) {
+      final name = def.name(l10n);
       face = FittedBox(
         fit: BoxFit.scaleDown,
         child: Text(
-          def.name(l10n),
+          name,
           maxLines: 1,
           style: TextStyle(
             fontSize: size.levelText,
             fontWeight: FontWeight.w700,
-            letterSpacing: 0.2,
+            letterSpacing: letterSpacingFor(name, 0.2),
             color: ink,
           ),
         ),

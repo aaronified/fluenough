@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../app/language_data_deletion.dart';
+import '../../core/review/fix_text.dart' show nfc;
 import '../../l10n/app_localizations.dart';
 
 /// What the dialog gives back: the ticks, with the decks, which the sheet
@@ -60,7 +61,10 @@ class _DeleteLanguageDataDialogState extends State<DeleteLanguageDataDialog> {
 
   bool get _anything => _reviews || _placement || _settings || _decks;
 
-  bool get _canDelete => _typed.text == widget.name && _anything && _rangeOk;
+  // The name is in the interface language, which a keyboard may type
+  // composed or not.
+  bool get _canDelete =>
+      nfc(_typed.text) == nfc(widget.name) && _anything && _rangeOk;
 
   Future<void> _pick({required bool first}) async {
     final picked = await showDatePicker(

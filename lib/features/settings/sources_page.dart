@@ -13,6 +13,7 @@ import '../../core/models/creator.dart';
 import '../../core/models/deck.dart';
 import '../../core/models/recommendation.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
@@ -495,7 +496,7 @@ class SourcesPage extends StatelessWidget {
                 for (final (:language, :lines) in media)
                   GroupedTile(
                     leading: const Icon(Icons.perm_media_outlined),
-                    title: language.name,
+                    title: l10n.languageNameOf(language.code, language.name),
                     subtitleLines: <String>[
                       for (final line in lines)
                         l10n.sourcesMediaLine(line.credit, line.license),
@@ -511,7 +512,7 @@ class SourcesPage extends StatelessWidget {
                 for (final (:language, :lines) in sources)
                   GroupedTile(
                     leading: const Icon(Icons.menu_book_outlined),
-                    title: language.name,
+                    title: l10n.languageNameOf(language.code, language.name),
                     subtitleLines: <String>[
                       for (final line in lines)
                         l10n.settingsSourceLine(line.source, line.kind),

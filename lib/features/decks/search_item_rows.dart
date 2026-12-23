@@ -13,6 +13,7 @@ import '../../core/logs/log_entry.dart' show describeError;
 import '../../core/progress/recent_answers.dart' show MasteryLevel;
 import '../../core/search/search_items.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/target_text.dart';
 import '../downloads/download_text.dart';
@@ -62,8 +63,8 @@ Widget? itemResultRow(
   }
 }
 
-String _languageName(AppState state, String code) =>
-    state.languageByCode(code)?.name ?? code;
+String _languageName(AppLocalizations l10n, AppState state, String code) =>
+    l10n.languageNameOf(code, state.languageByCode(code)?.name ?? code);
 
 Widget _situationRow(
   BuildContext context,
@@ -123,7 +124,7 @@ Widget _topicRow(
     lines: <Widget>[
       RowLine(
         l10n.searchTopicSummary(
-          _languageName(state, language),
+          _languageName(l10n, state, language),
           l10n.commonCardCount(cards),
           l10n.searchUnitsCount(resolved?.units.length ?? 0),
           l10n.searchDecksCount(resolved?.decks.length ?? 0),
@@ -298,7 +299,7 @@ class _DeckResultRowState extends State<_DeckResultRow> {
     final cards = entry?.itemCount ?? shelf?.cards ?? 0;
     final added = entry != null && entry.deck.hidden;
     final level = row.level;
-    final languageName = _languageName(state, index.language);
+    final languageName = _languageName(l10n, state, index.language);
     final snippet = result.snippetCard == null
         ? null
         : index.cardOf(result.snippetCard!);

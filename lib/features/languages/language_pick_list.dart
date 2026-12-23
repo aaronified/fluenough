@@ -333,8 +333,9 @@ class _LanguagePickListState extends State<LanguagePickList> {
     final added = widget.isAdded(view);
     final needs = view.needsApp;
     final haptics = AppScope.maybeRead(context)?.haptics;
+    final name = view.nameIn(l10n);
     final own = view.language.ownName.split(' · ').first;
-    final native = own.isEmpty ? view.name : own;
+    final native = own.isEmpty ? name : own;
     final status = needs != null
         ? l10n.appUpdateNeeded(needs)
         : _status(context, view);
@@ -343,8 +344,8 @@ class _LanguagePickListState extends State<LanguagePickList> {
     return Semantics(
       button: true,
       label: <String>[
-        view.name,
-        if (native != view.name) native,
+        name,
+        if (native != name) native,
         status,
         if (added) l10n.languagesAdded,
       ].join(l10n.commonListSeparator),
@@ -377,9 +378,9 @@ class _LanguagePickListState extends State<LanguagePickList> {
                       color: onColor,
                     ),
                   ),
-                  if (native != view.name)
+                  if (native != name)
                     Text(
-                      view.name,
+                      name,
                       style: theme.textTheme.bodyMedium!.copyWith(
                         fontWeight: FontWeight.w500,
                         color: onColor,
@@ -462,9 +463,10 @@ class _LanguagePickListState extends State<LanguagePickList> {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final own = view.language.ownName;
+    final name = view.nameIn(l10n);
     return Semantics(
       container: true,
-      label: l10n.languagesNoCourseLabel(view.name),
+      label: l10n.languagesNoCourseLabel(name),
       excludeSemantics: true,
       child: ConstrainedBox(
         key: ValueKey<String>('soon-${view.code}'),
@@ -497,13 +499,13 @@ class _LanguagePickListState extends State<LanguagePickList> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: <Widget>[
                     Text(
-                      view.name,
+                      name,
                       style: theme.textTheme.titleMedium!.copyWith(
                         fontWeight: FontWeight.w500,
                         color: scheme.onSurfaceVariant,
                       ),
                     ),
-                    if (own.isNotEmpty && own != view.name)
+                    if (own.isNotEmpty && own != name)
                       Text(
                         own,
                         style: theme.textTheme.bodyMedium!.copyWith(
@@ -531,6 +533,7 @@ class _LanguagePickListState extends State<LanguagePickList> {
     final scheme = theme.colorScheme;
     final added = widget.isAdded(view);
     final own = view.language.ownName;
+    final name = view.nameIn(l10n);
     // A course this app is too old to read is shown greyed, with the app
     // version it needs; a tap opens where the app is downloaded (ADR-0052).
     final needs = view.needsApp;
@@ -587,7 +590,7 @@ class _LanguagePickListState extends State<LanguagePickList> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: <Widget>[
                           Text(
-                            view.name,
+                            name,
                             style: theme.textTheme.titleMedium!.copyWith(
                               fontWeight: FontWeight.w600,
                               color: needs != null
@@ -602,7 +605,7 @@ class _LanguagePickListState extends State<LanguagePickList> {
                                 color: scheme.onSurfaceVariant,
                               ),
                             ),
-                          if (own.isNotEmpty && own != view.name)
+                          if (own.isNotEmpty && own != name)
                             Text(
                               own,
                               style: theme.textTheme.bodyMedium!.copyWith(

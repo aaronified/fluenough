@@ -6,6 +6,7 @@ import '../../app/app_scope.dart';
 import '../../app/own_decks.dart';
 import '../../app/routes.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
 import '../decks/import_page.dart' show saveDeckTemplate;
@@ -94,10 +95,18 @@ class _YourDecksPageState extends State<YourDecksPage> {
             ),
           )
         else
-          for (final MapEntry(key: (language, native), value: entries)
-              in groups.entries)
+          for (final entries in groups.values)
             GroupedList.settings(
-              header: l10n.settingsDecksGroup(language, native),
+              header: l10n.settingsDecksGroup(
+                l10n.languageNameOf(
+                  entries.first.languageCode,
+                  entries.first.language,
+                ),
+                l10n.languageNameOf(
+                  entries.first.nativeCode,
+                  entries.first.native,
+                ),
+              ),
               children: <Widget>[
                 for (final entry in entries) _OwnDeck(entry: entry),
               ],

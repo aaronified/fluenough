@@ -6,6 +6,7 @@ import '../../app/private_languages.dart';
 import '../../app/routes.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import 'private_widgets.dart';
 
@@ -72,7 +73,10 @@ class PrivateNoVoiceNotice extends StatelessWidget {
     if (language == null || !state.privateNoVoice(language)) {
       return const SizedBox.shrink();
     }
-    return PrivateNoVoiceBlock(name: language.name);
+    final l10n = AppLocalizations.of(context)!;
+    return PrivateNoVoiceBlock(
+      name: l10n.languageNameOf(language.code, language.name),
+    );
   }
 }
 

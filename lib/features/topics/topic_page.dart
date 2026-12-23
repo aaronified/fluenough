@@ -16,6 +16,7 @@ import '../../core/models/topic.dart';
 import '../../core/progress/recent_answers.dart'
     show MasteryLevel, RecentAnswers;
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/bottom_actions.dart';
 import '../../ui/widgets/grouped_list.dart';
@@ -131,7 +132,7 @@ class _TopicPageState extends State<TopicPage> {
     final drillable = ids.isEmpty
         ? 0
         : _drillCount(state, language, ids, fresh);
-    final languageName = info?.name ?? language;
+    final languageName = l10n.languageNameOf(language, info?.name ?? language);
     final kind = switch (topic.kind) {
       TopicKind.grammar => l10n.topicKindGrammar,
       TopicKind.verbs => l10n.topicKindVerbs,

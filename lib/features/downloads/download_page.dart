@@ -8,6 +8,7 @@ import '../../app/app_state.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/routes.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'download_text.dart';
@@ -108,7 +109,7 @@ class _DownloadPageState extends State<DownloadPage> {
     final downloads = state.deckDownloads;
     final names = <String, String>{
       for (final language in state.languagesOnOffer)
-        language.code: language.name,
+        language.code: l10n.languageNameOf(language.code, language.name),
     };
     return Scaffold(
       appBar: AppBar(

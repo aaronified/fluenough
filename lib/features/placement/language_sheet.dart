@@ -6,6 +6,7 @@ import '../../core/decks/language_catalog.dart';
 import '../../core/decks/language_resources.dart';
 import '../../core/scheduling/placed_review.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/snack.dart' show openLink;
@@ -46,7 +47,7 @@ class SheetScript {
   final ({int decks, int learnedDecks, double share})? progress;
 
   /// The languages the learner learns, and those they know, that are
-  /// written in it too, by their English names.
+  /// written in it too, by their names in the interface language.
   final List<String> sharedLearning;
   final List<String> sharedKnown;
 }
@@ -233,6 +234,10 @@ class LanguageSheet extends StatefulWidget {
 enum _Step { course, scripts, start }
 
 class _LanguageSheetState extends State<LanguageSheet> {
+  /// The language's name in the interface language.
+  String _languageName(AppLocalizations l10n) =>
+      l10n.languageNameOf(widget.language.code, widget.language.name);
+
   _Step _step = _Step.course;
   late final Set<String> _scripts = <String>{...widget.initialScripts};
   late bool _findLanguage = widget.findLanguage;
@@ -427,14 +432,15 @@ class _LanguageSheetState extends State<LanguageSheet> {
     final nativeCode = _native ?? language.nativeFor(widget.spoken)?.code;
     final nativeName = language.natives
         .where((n) => n.code == nativeCode)
-        .map((n) => n.name)
+        .map((n) => l10n.languageNameOf(n.code, n.name))
         .firstOrNull;
     final names = <String>[
-      for (final s in widget.scripts) l10n.scriptNameOr(s.code, language.name),
+      for (final s in widget.scripts)
+        l10n.scriptNameOr(s.code, _languageName(l10n)),
     ];
     final readsNames = <String>[
       for (final s in widget.scripts)
-        if (s.reads) l10n.scriptNameOr(s.code, language.name),
+        if (s.reads) l10n.scriptNameOr(s.code, _languageName(l10n)),
     ];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -447,7 +453,7 @@ class _LanguageSheetState extends State<LanguageSheet> {
               children: <Widget>[
                 Expanded(
                   child: Text(
-                    '${l10n.pickerFindBody(language.name)}'
+                    '${l10n.pickerFindBody(_languageName(l10n))}'
                     '${widget.scripts.length > 1 ? ' ${l10n.pickerFindEachScript}' : ''}',
                     style: theme.textTheme.bodyMedium,
                   ),
@@ -463,7 +469,7 @@ class _LanguageSheetState extends State<LanguageSheet> {
             ),
           ),
           if (_placedReview case final choice?)
-            _placedWordsRow(context, language.name, choice),
+            _placedWordsRow(context, _languageName(l10n), choice),
         ],
         if (widget.learned && _hasScripts) ...<Widget>[
           PickerHeading(l10n.pickerSectionScripts),
@@ -474,7 +480,8 @@ class _LanguageSheetState extends State<LanguageSheet> {
                 l10n.pickerScriptsLearnt(
                   [
                     for (final s in widget.scripts)
-                      if (s.learning) l10n.scriptNameOr(s.code, language.name),
+                      if (s.learning)
+                        l10n.scriptNameOr(s.code, _languageName(l10n)),
                   ].join(', '),
                   widget.scripts.where((s) => s.learning).length,
                   widget.scripts.length,
@@ -502,15 +509,15 @@ class _LanguageSheetState extends State<LanguageSheet> {
               children: <Widget>[
                 Text(
                   readsNames.isEmpty
-                      ? l10n.pickerKnowSpeaks(language.name)
+                      ? l10n.pickerKnowSpeaks(_languageName(l10n))
                       : l10n.pickerKnowReads(
-                          language.name,
+                          _languageName(l10n),
                           readsNames.join(l10n.commonListSeparator),
                         ),
                   style: theme.textTheme.bodyLarge,
                 ),
                 Text(
-                  l10n.pickerKnowBody(language.name),
+                  l10n.pickerKnowBody(_languageName(l10n)),
                   style: theme.textTheme.bodyMedium!.copyWith(
                     color: theme.colorScheme.onSurfaceVariant,
                   ),
@@ -601,7 +608,7 @@ class _LanguageSheetState extends State<LanguageSheet> {
               Semantics(
                 header: true,
                 child: Text(
-                  l10n.resourceTitle(widget.language.name),
+                  l10n.resourceTitle(_languageName(l10n)),
                   style: theme.textTheme.titleMedium,
                 ),
               ),
@@ -646,7 +653,7 @@ class _LanguageSheetState extends State<LanguageSheet> {
   Widget _learnedScript(BuildContext context, SheetScript script) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    final name = l10n.scriptNameOr(script.code, widget.language.name);
+    final name = l10n.scriptNameOr(script.code, _languageName(l10n));
     final progress = script.progress;
     return _Block(
       key: ValueKey<String>('sheet-learned-${script.code}'),
@@ -724,7 +731,7 @@ class _LanguageSheetState extends State<LanguageSheet> {
   List<Widget> _sharedNotes(BuildContext context, SheetScript script) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    final name = l10n.scriptNameOr(script.code, widget.language.name);
+    final name = l10n.scriptNameOr(script.code, _languageName(l10n));
     String join(List<String> names) => names.join(l10n.commonListSeparator);
     final style = theme.textTheme.bodyMedium!.copyWith(
       color: theme.colorScheme.onSurfaceVariant,
@@ -771,7 +778,7 @@ class _LanguageSheetState extends State<LanguageSheet> {
               end: 12,
             ),
             title: Text(
-              l10n.scriptNameOr(script.code, widget.language.name),
+              l10n.scriptNameOr(script.code, _languageName(l10n)),
               style: theme.textTheme.titleMedium,
             ),
             subtitle: Column(
@@ -836,7 +843,6 @@ class _LanguageSheetState extends State<LanguageSheet> {
   Widget _startStep(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    final language = widget.language;
     final entries = _entries;
     Widget notice(String text) => _Block(
       child: Row(
@@ -865,9 +871,9 @@ class _LanguageSheetState extends State<LanguageSheet> {
         for (final entry in entries) ...<Widget>[
           PickerHeading(
             entry == null
-                ? l10n.pickerStartLanguage(language.name)
+                ? l10n.pickerStartLanguage(_languageName(l10n))
                 : l10n.pickerStartScript(
-                    l10n.scriptNameOr(entry, language.name),
+                    l10n.scriptNameOr(entry, _languageName(l10n)),
                   ),
           ),
           RadioGroup<bool>(

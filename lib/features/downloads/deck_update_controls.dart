@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/deck_downloads.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import 'app_update_needed.dart';
 import 'download_text.dart';
 import 'language_download_row.dart';
@@ -23,7 +24,7 @@ class DeckUpdateControls extends StatefulWidget {
 
   final DeckDownloads downloads;
 
-  /// The languages' English names, by code, for the line that lists the
+  /// The languages' names, by code, for the line that lists the
   /// updates found.
   final Map<String, String> names;
 
@@ -59,8 +60,10 @@ class _DeckUpdateControlsState extends State<DeckUpdateControls> {
     if (found.isNotEmpty) {
       say = l10n.deckDownloadsFound(
         found.length,
-        <String>[for (final code in found) widget.names[code] ?? code]
-            .join(l10n.commonListSeparator),
+        <String>[
+          for (final code in found)
+            l10n.languageNameOf(code, widget.names[code] ?? code),
+        ].join(l10n.commonListSeparator),
         formatSize(l10n, downloads.updateBytes),
       );
     } else if (checking) {

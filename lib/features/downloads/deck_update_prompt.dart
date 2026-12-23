@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/deck_downloads.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/snack.dart';
 import 'download_text.dart';
 
@@ -56,7 +57,7 @@ class _DeckUpdatePromptState extends State<DeckUpdatePrompt> {
     final state = AppScope.read(context);
     final names = <String, String>{
       for (final language in state.languagesOnOffer)
-        language.code: language.name,
+        language.code: l10n.languageNameOf(language.code, language.name),
     };
     final languages = downloads.updates.keys
         .map((code) => names[code] ?? code)

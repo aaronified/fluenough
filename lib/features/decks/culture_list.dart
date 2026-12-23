@@ -9,6 +9,7 @@ import '../../app/routes.dart';
 import '../../core/models/recommendation.dart';
 import '../../core/search/query.dart' show CultureFilter;
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../culture/culture_parts.dart' show cultureLanguage;
@@ -176,7 +177,10 @@ class _CultureListState extends State<CultureList> {
             child: Text(
               widget.query.trim().isEmpty && widget.filter.isEmpty
                   ? l10n.decksCultureNone(
-                      cultureLanguage(state, widget.language).name,
+                      l10n.languageNameOf(
+                        widget.language,
+                        cultureLanguage(state, widget.language).name,
+                      ),
                     )
                   : l10n.decksEmptySearch,
               textAlign: TextAlign.center,

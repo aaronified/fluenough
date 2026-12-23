@@ -10,6 +10,7 @@ import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../core/review/deck_review.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/page_parts.dart';
@@ -86,7 +87,9 @@ class _OffensiveReviewPageState extends State<OffensiveReviewPage> {
       );
     }
     final title = Text(
-      l10n.reviewOffensivePageTitle(language.name),
+      l10n.reviewOffensivePageTitle(
+        l10n.languageNameOf(language.code, language.name),
+      ),
       overflow: TextOverflow.ellipsis,
     );
     return switch (_step) {
@@ -173,7 +176,9 @@ class _OffensiveReviewPageState extends State<OffensiveReviewPage> {
       body: decks.isEmpty && pairs.isEmpty
           ? EmptyState(
               icon: Icons.check_circle_outline,
-              title: l10n.reviewOffensiveNone(language.name),
+              title: l10n.reviewOffensiveNone(
+                l10n.languageNameOf(language.code, language.name),
+              ),
             )
           : ListView(
               padding: const EdgeInsetsDirectional.fromSTEB(
@@ -465,7 +470,9 @@ class _Age extends StatelessWidget {
             ),
             const SizedBox(height: 12),
             Text(
-              l10n.reviewOffensiveAgeBody(language.name),
+              l10n.reviewOffensiveAgeBody(
+                l10n.languageNameOf(language.code, language.name),
+              ),
               style: theme.textTheme.bodyLarge,
               textAlign: TextAlign.center,
             ),

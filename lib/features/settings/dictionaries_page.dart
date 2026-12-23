@@ -9,6 +9,7 @@ import '../../app/routes.dart';
 import '../../core/dictionary/dictionary_index.dart';
 import '../../core/dictionary/dictionary_packs.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../words/words_parts.dart';
@@ -178,8 +179,10 @@ class _PackRow extends StatelessWidget {
     final service = state.dictionaries;
     final PackListing? listing = service.listingOf(language);
     final installed = service.installedOf(language);
-    final name =
-        listing?.name ?? state.languageByCode(language)?.name ?? language;
+    final name = l10n.languageNameOf(
+      language,
+      listing?.name ?? state.languageByCode(language)?.name ?? language,
+    );
     final status = service.stateOf(language);
     final progress = service.progressOf(language);
     final failure = service.failureOf(language);

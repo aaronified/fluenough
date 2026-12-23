@@ -15,6 +15,8 @@ import '../../core/review/card_fields.dart';
 import '../../core/review/deck_review.dart';
 import '../../core/review/move_targets.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/indic_script.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/card_picture.dart';
 import '../../ui/widgets/hint.dart';
@@ -1665,7 +1667,7 @@ class _SuggestSheetState extends State<SuggestSheet> {
       semanticsLabel: name,
       style: theme.textTheme.labelMedium!.copyWith(
         color: theme.colorScheme.onSurfaceVariant,
-        letterSpacing: 0.8,
+        letterSpacing: letterSpacingFor(name, 0.8),
       ),
     );
   }
@@ -2521,7 +2523,10 @@ class _SuggestSheetState extends State<SuggestSheet> {
     final pick = await showMoveSheet(
       context,
       targets: targets,
-      languageName: widget.deck.language.name,
+      languageName: l10n.languageNameOf(
+        widget.deck.language.code,
+        widget.deck.language.name,
+      ),
       chosen: _moveTo,
     );
     if (pick == null || !mounted) return;
@@ -2943,7 +2948,7 @@ TextSpan _smallCaps(TextSpan span) => TextSpan(
   children: <TextSpan>[
     for (final child in span.children!.cast<TextSpan>())
       TextSpan(
-        text: child.locale == null ? child.text!.toUpperCase() : child.text,
+        text: child.locale == null ? capitalsFor(child.text!) : child.text,
         locale: child.locale,
       ),
   ],
@@ -3050,7 +3055,9 @@ class _RateSheetState extends State<RateSheet> {
         if (regions.isNotEmpty) ...<Widget>[
           const SizedBox(height: 16),
           Text(
-            l10n.reviewRateWhere(language.name),
+            l10n.reviewRateWhere(
+              l10n.languageNameOf(language.code, language.name),
+            ),
             style: theme.textTheme.titleSmall,
           ),
           const SizedBox(height: 4),

@@ -7,6 +7,7 @@ import '../../app/app_state.dart';
 import '../../app/situations.dart';
 import '../../core/models/situation.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/incoming.dart';
 import 'fitted_label.dart';
@@ -90,11 +91,12 @@ class _SituationsEditorState extends State<SituationsEditor> {
     Navigator.of(context).pop();
   }
 
-  String get _languageName {
+  String _languageName(AppLocalizations l10n) {
+    var name = widget.language;
     for (final info in _state.languageChoices) {
-      if (info.code == widget.language) return info.name;
+      if (info.code == widget.language) name = info.name;
     }
-    return widget.language;
+    return l10n.languageNameOf(widget.language, name);
   }
 
   @override
@@ -125,7 +127,7 @@ class _SituationsEditorState extends State<SituationsEditor> {
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[
-                  _LanguageChip(name: _languageName),
+                  _LanguageChip(name: _languageName(l10n)),
                   const SizedBox(height: 8),
                   _SectionHeader(
                     title: l10n.situationsEditOnToday,

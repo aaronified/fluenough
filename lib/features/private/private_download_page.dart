@@ -8,6 +8,7 @@ import '../../core/models/deck.dart';
 import '../../core/private/private_export.dart';
 import '../../core/private/private_ids.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
@@ -84,7 +85,10 @@ class _PrivateDownloadPageState extends State<PrivateDownloadPage> {
                     'private-download-${course.language.code}',
                   ),
                   leading: const Icon(Icons.download_outlined),
-                  title: course.language.name,
+                  title: l10n.languageNameOf(
+                    course.language.code,
+                    course.language.name,
+                  ),
                   subtitle: l10n.privateDownloadDecks(course.decks),
                   trailing: _busy == course.language.code
                       ? const SizedBox(

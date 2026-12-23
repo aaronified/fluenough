@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/decks/language_catalog.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 
 /// A course's stage as the Alpha, Beta or Complete tag says it, with what a
@@ -84,11 +85,12 @@ TextSpan languageNames(
     ];
   }
 
+  final name = l10n.languageNameOf(language.code, language.name);
   final own = language.ownName;
   return TextSpan(
     children: <TextSpan>[
-      ...marked(language.name),
-      if (own != null && own != language.name) ...<TextSpan>[
+      ...marked(name),
+      if (own != null && own != name) ...<TextSpan>[
         TextSpan(text: l10n.pickerNameSeparator),
         ...marked(own, locale: Locale(language.code)),
       ],
@@ -159,10 +161,10 @@ class LanguageRow extends StatelessWidget {
       (_, final words?) => l10n.pickerYouWords(words),
       _ => null,
     };
+    final name = l10n.languageNameOf(language.code, language.name);
     final names = <String>[
-      language.name,
-      if (language.ownName case final own?
-          when own.isNotEmpty && own != language.name)
+      name,
+      if (language.ownName case final own? when own.isNotEmpty && own != name)
         own,
     ];
     final label = <String>[

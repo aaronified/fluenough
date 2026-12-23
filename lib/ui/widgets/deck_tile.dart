@@ -4,6 +4,7 @@ import '../../app/app_state.dart';
 import '../../app/deck_catalog.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../language_name.dart';
 import '../theme.dart';
 import 'incoming.dart';
 
@@ -221,20 +222,17 @@ class DeckTile extends StatelessWidget {
   /// passages for a reading deck (#98).
   static String metaFor(AppLocalizations l10n, DeckEntry entry) {
     final language = entry.language;
+    final name = l10n.languageNameOf(language.code, language.name);
     if (entry.deck.kind == DeckKind.reading && entry.bundled) {
       return l10n.deckMetaReading(
-        language.name,
+        name,
         language.iso639_3,
         entry.deck.passages.length,
       );
     }
     return entry.bundled
-        ? l10n.deckMeta(language.name, language.iso639_3, entry.itemCount)
-        : l10n.deckMetaImported(
-            language.name,
-            language.iso639_3,
-            entry.itemCount,
-          );
+        ? l10n.deckMeta(name, language.iso639_3, entry.itemCount)
+        : l10n.deckMetaImported(name, language.iso639_3, entry.itemCount);
   }
 
   @override

@@ -12,6 +12,7 @@ import '../../core/models/drill_mode.dart';
 import '../../core/speech/speech_engine.dart';
 import '../../app/browser_words.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/target_text.dart';
 import '../decks/word_sheet.dart' show isRude;
 import 'settings_controls.dart';
@@ -200,7 +201,9 @@ class _SpeechTestSheetState extends State<SpeechTestSheet> {
               Semantics(
                 header: true,
                 child: Text(
-                  l10n.voicesSayLabel(language.name),
+                  l10n.voicesSayLabel(
+                    l10n.languageNameOf(language.code, language.name),
+                  ),
                   style: theme.textTheme.titleLarge,
                 ),
               ),
@@ -390,7 +393,9 @@ class _SpeechTestSheetState extends State<SpeechTestSheet> {
       SpeechFailure.noMatch => l10n.drillUnheardNoMatch,
       SpeechFailure.permissionDenied => microphoneRefusedText(l10n),
       SpeechFailure.noRecogniser => noRecogniserText(l10n),
-      SpeechFailure.unsupported => l10n.drillUnheardUnsupported(language.name),
+      SpeechFailure.unsupported => l10n.drillUnheardUnsupported(
+        l10n.languageNameOf(language.code, language.name),
+      ),
       SpeechFailure.network => l10n.drillUnheardNetwork,
       SpeechFailure.notOnDevice ||
       SpeechFailure.other => l10n.drillUnheardOther,
@@ -429,7 +434,10 @@ class _SpeechTestSheetState extends State<SpeechTestSheet> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
         Text(
-          onlineAskText(l10n, language.name),
+          onlineAskText(
+            l10n,
+            l10n.languageNameOf(language.code, language.name),
+          ),
           textAlign: TextAlign.center,
           style: theme.textTheme.bodyLarge,
         ),
@@ -440,7 +448,9 @@ class _SpeechTestSheetState extends State<SpeechTestSheet> {
             _listen(_for);
           },
           child: Text(
-            l10n.drillOnlineAllow(language.name),
+            l10n.drillOnlineAllow(
+              l10n.languageNameOf(language.code, language.name),
+            ),
             textAlign: TextAlign.center,
           ),
         ),

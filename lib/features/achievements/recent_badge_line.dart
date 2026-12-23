@@ -4,6 +4,7 @@ import '../../app/app_scope.dart';
 import '../../app/routes.dart';
 import '../../core/achievements/achievement.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import 'achievement_texts.dart';
 import 'badge_glyph.dart';
@@ -26,6 +27,7 @@ class RecentBadgeEntry extends StatelessWidget {
     final code = language;
     if (code == null) return const SizedBox.shrink();
     final state = AppScope.of(context);
+    final l10n = AppLocalizations.of(context)!;
     return ListenableBuilder(
       listenable: state.achievements,
       builder: (context, _) {
@@ -33,7 +35,7 @@ class RecentBadgeEntry extends StatelessWidget {
         if (report == null) return const SizedBox.shrink();
         final name = state.languages
             .where((l) => l.code == code)
-            .map((l) => l.name)
+            .map((l) => l10n.languageNameOf(l.code, l.name))
             .firstOrNull;
         return RecentBadgeLine(
           report: report,

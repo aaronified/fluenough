@@ -2,6 +2,7 @@ import '../../app/app_state.dart';
 import '../../app/features.dart';
 import '../../app/profile.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 
 /// How the profile screens name a profile: its own name, or "You" for the
 /// unnamed default. Names are the learner's own words and never translated.
@@ -23,7 +24,8 @@ String profileLanguages(
 ) {
   final names = <String>[
     for (final language in state.languages)
-      if (profile.learns(language.code)) language.name,
+      if (profile.learns(language.code))
+        l10n.languageNameOf(language.code, language.name),
   ];
   return names.isEmpty
       ? l10n.profilesLearningNothing

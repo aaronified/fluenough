@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:flutter/material.dart' show ThemeMode, TimeOfDay;
+import 'package:flutter/material.dart' show Locale, ThemeMode, TimeOfDay;
 import 'package:flutter/foundation.dart';
 
 import '../core/placement/outcome_log.dart';
@@ -53,6 +53,7 @@ class SettingsNotifier extends ChangeNotifier {
     this._matchTapToHear = true,
     this._speechRate = 1.0,
     this._themeMode = ThemeMode.system,
+    this._appLocale,
     this._seed = ThemeSeed.forest,
     this._dynamicColour = false,
     this._highContrast = false,
@@ -111,6 +112,7 @@ class SettingsNotifier extends ChangeNotifier {
   int _speakerTaps = 0;
   double _speechRate;
   ThemeMode _themeMode;
+  Locale? _appLocale;
   ThemeSeed _seed;
   bool _dynamicColour;
   bool _highContrast;
@@ -1421,6 +1423,11 @@ class SettingsNotifier extends ChangeNotifier {
   set themeMode(ThemeMode value) =>
       _set(_themeMode, value, (v) => _themeMode = v);
 
+  /// The interface language the learner chose, or null to follow the phone's.
+  Locale? get appLocale => _appLocale;
+  set appLocale(Locale? value) =>
+      _set(_appLocale, value, (v) => _appLocale = v);
+
   ThemeSeed get seed => _seed;
   set seed(ThemeSeed value) => _set(_seed, value, (v) => _seed = v);
 
@@ -1540,6 +1547,8 @@ class SettingsNotifier extends ChangeNotifier {
     'speaker_taps': '$_speakerTaps',
     'speech_rate': '$_speechRate',
     'theme_mode': _themeMode.name,
+    // Empty follows the phone.
+    'app_locale': _appLocale?.languageCode ?? '',
     'seed': _seed.name,
     'dynamic_colour': '$_dynamicColour',
     'high_contrast': '$_highContrast',
@@ -1748,6 +1757,9 @@ class SettingsNotifier extends ChangeNotifier {
     if (pick('speech_rate', _parseFinite) case final v?) speechRate = v;
     if (pick('theme_mode', (t) => named(ThemeMode.values, t)) case final v?) {
       themeMode = v;
+    }
+    if (pick('app_locale', (t) => t) case final v?) {
+      appLocale = v.isEmpty ? null : Locale(v);
     }
     if (pick('seed', (t) => named(ThemeSeed.values, t)) case final v?) {
       seed = v;

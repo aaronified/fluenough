@@ -16,6 +16,7 @@ import '../../core/review/review_question.dart';
 import '../../core/review/sent_mail.dart';
 import '../../core/review/sent_state.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/bottom_actions.dart';
 import '../../ui/widgets/page_parts.dart';
@@ -216,7 +217,7 @@ class _ReviewsToSendPageState extends State<ReviewsToSendPage> {
         ];
         final waiting = decks.isNotEmpty || byLanguage.isNotEmpty;
         final single = decks.length + byLanguage.length == 1;
-        final names = languageNamesOf(state);
+        final names = l10n.languageNamesByCode(languageNamesOf(state));
         final carried = <DeckReview>[
           for (final deck in chosenDecks)
             deck.without(_held[deck.deckId] ?? const <String>{}),
@@ -466,11 +467,14 @@ class _DeckGroup extends StatelessWidget {
     ];
     int rank(String id) => order[id] ?? 1 << 30;
     cards.sort((a, b) => rank(a.id).compareTo(rank(b.id)));
-    final names = languageNamesOf(state);
+    final names = l10n.languageNamesByCode(languageNamesOf(state));
+    final language = entry?.language;
     return _Group(
       title: entry?.deck.name ?? review.deckId,
       subtitle: joinParts(l10n, <String>[
-        entry?.language.name ?? names[review.language] ?? review.language,
+        language == null
+            ? names[review.language] ?? review.language
+            : l10n.languageNameOf(language.code, language.name),
         l10n.reviewSendDeckCount(cards.length),
       ]),
       signedOff: shown.unsentSignOff,

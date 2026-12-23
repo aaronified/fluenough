@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/links.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/card_text_scale.dart';
@@ -24,7 +25,7 @@ class KeyboardHint extends StatelessWidget {
     // otherwise be squeezed to nothing beside it.
     final large = isLargeText(context);
     final hint = Text(
-      l10n.drillKeyboardHint(language.name),
+      l10n.drillKeyboardHint(l10n.languageNameOf(language.code, language.name)),
       style: theme.textTheme.bodySmall!.copyWith(
         fontSize: 13,
         height: 18 / 13,

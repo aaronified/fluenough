@@ -6,6 +6,7 @@ import '../../app/app_scope.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/languages/language_skills.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../languages/language_pick_list.dart';
 import '../languages/language_skills_sheet.dart';
 import '../languages/language_views.dart';
@@ -199,6 +200,7 @@ Future<bool> showSkillsSheet(
   required LanguageSkills? initial,
   required bool draft,
 }) async {
+  final l10n = AppLocalizations.of(context)!;
   final english = all.where((l) => l.code == englishCode).firstOrNull;
   final added = await showModalBottomSheet<bool>(
     context: context,
@@ -211,9 +213,11 @@ Future<bool> showSkillsSheet(
       initial: initial,
       others: <String, LanguageSkills>{
         for (final c in answers.chosen)
-          if (c.language.code != view.code) c.language.name: c.skills,
+          if (c.language.code != view.code)
+            l10n.languageNameOf(c.language.code, c.language.name): c.skills,
         if (english != null && view.code != englishCode)
-          english.name: englishKnownByDefault(),
+          l10n.languageNameOf(english.code, english.name):
+              englishKnownByDefault(),
       },
       names: <String, String>{for (final l in all) l.code: l.name},
       onSet: (skills) => answers.setSkills(view.language, skills),

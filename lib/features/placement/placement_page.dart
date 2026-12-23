@@ -13,6 +13,7 @@ import '../../core/grading/romanised.dart';
 import '../../core/models/deck.dart';
 import '../../core/scheduling/placed_review.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/drill_frame.dart';
@@ -399,7 +400,7 @@ class _PlacementPageState extends State<PlacementPage> {
     // drawn by its frame, whose header closes it, and so is the result.
     if (stage == _Stage.result) {
       return _Result(
-        language: language.name,
+        language: l10n.languageNameOf(language.code, language.name),
         lines: _resultLines(l10n, state, language),
         tryAgainNote: _tryAgainNote(l10n),
         noFurther: !_canTryAgain,
@@ -424,7 +425,8 @@ class _PlacementPageState extends State<PlacementPage> {
       onClose: _stop,
       onSkip: widget.skippable && _number == 0 ? _skip : null,
       deckName: inWalk
-          ? (deck?.deck.name ?? language.name)
+          ? (deck?.deck.name ??
+                l10n.languageNameOf(language.code, language.name))
           : l10n.scriptNameOr(_script.script, _script.script),
       progress: _number / (_number + 8),
       report: ContentTarget.card(ask.card.id, deck: deck?.deck),
@@ -566,7 +568,12 @@ class _PlacementPageState extends State<PlacementPage> {
           key: key,
           question: ask,
           number: number,
-          title: Text(l10n.placementProduce(language.name, card.native)),
+          title: Text(
+            l10n.placementProduce(
+              l10n.languageNameOf(language.code, language.name),
+              card.native,
+            ),
+          ),
           hint: l10n.placementProduceHint,
           romanised: romanised,
           onAnswer: onAnswer,
@@ -673,9 +680,10 @@ class _PlacementPageState extends State<PlacementPage> {
     LanguageInfo language,
   ) {
     final units = _units(state);
+    final name = l10n.languageNameOf(language.code, language.name);
     // A course may have nothing yet but its alphabet decks (#47).
     if (units.isEmpty) {
-      return <String>[l10n.placementNoAlphabet(language.name)];
+      return <String>[l10n.placementNoAlphabet(name)];
     }
     final lines = <String>[
       for (final script in _toCheck)
@@ -698,13 +706,13 @@ class _PlacementPageState extends State<PlacementPage> {
         .where((e) => !placed.contains(e.id) && !studied(e))
         .firstOrNull;
     if (start == null) {
-      lines.add(l10n.placementResultAll(language.name));
+      lines.add(l10n.placementResultAll(name));
     } else if (course.any((e) => placed.contains(e.id))) {
-      lines.add(l10n.placementResultAt(language.name, start.deck.name));
+      lines.add(l10n.placementResultAt(name, start.deck.name));
     } else if (identical(start, course.firstOrNull)) {
-      lines.add(l10n.placementResultStart(language.name, start.deck.name));
+      lines.add(l10n.placementResultStart(name, start.deck.name));
     } else {
-      lines.add(l10n.placementResultContinue(language.name, start.deck.name));
+      lines.add(l10n.placementResultContinue(name, start.deck.name));
     }
     if (!_canTryAgain) lines.add(l10n.placementNoFurther);
     return lines;

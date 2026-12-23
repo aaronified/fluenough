@@ -66,6 +66,8 @@ abstract final class HomeWidgetKeys {
       uri.path == '/start';
 }
 
+String _asIs(String code, String name) => name;
+
 /// The widget's words, chosen where the locale is known.
 class HomeWidgetTexts {
   const HomeWidgetTexts({
@@ -75,6 +77,7 @@ class HomeWidgetTexts {
     required this.open,
     required this.languageDue,
     required this.start,
+    this.languageName = _asIs,
   });
 
   /// The line for [count] cards due, [count] above zero.
@@ -95,6 +98,10 @@ class HomeWidgetTexts {
 
   /// The label of the medium widget's Start button.
   final String start;
+
+  /// The language [code]'s name in the widget's own language, where [name]
+  /// is its English name.
+  final String Function(String code, String name) languageName;
 }
 
 /// One language's cards due, for the medium widget.
@@ -103,9 +110,13 @@ class HomeWidgetLanguageDue {
     required this.name,
     required this.dueToday,
     required this.dueNext,
+    this.code = '',
   });
 
-  /// The language's name.
+  /// The language's code.
+  final String code;
+
+  /// The language's English name.
   final String name;
 
   /// Cards due by the end of the summary's day, those already due included.
@@ -125,10 +136,14 @@ class HomeWidgetSummary {
     required this.streak,
     required this.practisedToday,
     this.languages = const <HomeWidgetLanguageDue>[],
+    this.languageCode = '',
   });
 
-  /// The shown language's name, or empty when no language is shown.
+  /// The shown language's English name, or empty when no language is shown.
   final String language;
+
+  /// The shown language's code.
+  final String languageCode;
 
   /// The calendar day the numbers are for (only the date part matters).
   final DateTime day;
@@ -181,7 +196,10 @@ class HomeWidgetSummary {
         });
     return <String>[
       for (final language in due.take(mediumRows))
-        texts.languageDue(language.name, countOf(language)),
+        texts.languageDue(
+          texts.languageName(language.code, language.name),
+          countOf(language),
+        ),
     ];
   }
 
@@ -190,7 +208,7 @@ class HomeWidgetSummary {
     String due(int count) => count <= 0 ? texts.allDone : texts.due(count);
     String streakLine(int days) => days <= 0 ? '' : texts.streak(days);
     return <String, String>{
-      HomeWidgetKeys.language: language,
+      HomeWidgetKeys.language: texts.languageName(languageCode, language),
       HomeWidgetKeys.day: dayKey(day),
       HomeWidgetKeys.dueToday: due(dueToday),
       HomeWidgetKeys.dueNext: due(dueNext),

@@ -7,6 +7,7 @@ import '../../app/routes.dart';
 import '../../core/decks/weave.dart';
 import '../../core/models/creator.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/page_parts.dart';
@@ -78,7 +79,7 @@ class CultureDeckPage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text(
-          l10n.cultureDeckTitle(info.name),
+          l10n.cultureDeckTitle(l10n.languageNameOf(info.code, info.name)),
           style: theme.textTheme.titleMedium,
         ),
       ),

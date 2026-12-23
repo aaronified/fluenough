@@ -7,6 +7,7 @@ import '../../core/models/deck.dart';
 import '../../core/speech/speech_engine.dart';
 import '../../app/browser_words.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/drill_frame.dart';
 import '../../ui/widgets/hint.dart';
@@ -95,7 +96,7 @@ class SpeakingDrill extends StatelessWidget {
     final answered = session.answer != null;
     return <Widget>[
       Text(
-        l10n.drillSayIn(language.name),
+        l10n.drillSayIn(l10n.languageNameOf(language.code, language.name)),
         textAlign: TextAlign.center,
         style: theme.textTheme.labelLarge!.copyWith(
           color: scheme.onSurfaceVariant,
@@ -233,7 +234,10 @@ class SpeakingDrill extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
         Text(
-          onlineAskText(l10n, language.name),
+          onlineAskText(
+            l10n,
+            l10n.languageNameOf(language.code, language.name),
+          ),
           textAlign: TextAlign.center,
           style: theme.textTheme.bodyLarge,
         ),
@@ -244,7 +248,9 @@ class SpeakingDrill extends StatelessWidget {
             session.listen();
           },
           child: Text(
-            l10n.drillOnlineAllow(language.name),
+            l10n.drillOnlineAllow(
+              l10n.languageNameOf(language.code, language.name),
+            ),
             textAlign: TextAlign.center,
           ),
         ),

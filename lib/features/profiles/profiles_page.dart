@@ -8,6 +8,7 @@ import '../../app/profile.dart';
 import '../../app/routes.dart';
 import '../../app/shell_tab.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/indic_script.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/profile_avatar.dart';
@@ -67,7 +68,10 @@ class ProfilesPage extends StatelessWidget {
                         textAlign: TextAlign.center,
                         style: theme.textTheme.displaySmall!.copyWith(
                           fontWeight: FontWeight.w600,
-                          letterSpacing: -0.5,
+                          letterSpacing: letterSpacingFor(
+                            l10n.profilesTitle,
+                            -0.5,
+                          ),
                         ),
                       ),
                     ),

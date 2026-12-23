@@ -31,6 +31,7 @@ class AddLanguagePage extends StatefulWidget {
 class _AddLanguagePageState extends State<AddLanguagePage> {
   Future<void> _pick(LanguageView view) async {
     final state = AppScope.read(context);
+    final l10n = AppLocalizations.of(context)!;
     final all = widget.spokenList;
     final held = <LanguageView>[
       for (final v in languageViews(state, all))
@@ -47,7 +48,7 @@ class _AddLanguagePageState extends State<AddLanguagePage> {
         draft: !added,
         others: <String, LanguageSkills>{
           for (final v in held)
-            if (v.code != view.code) v.name: state.skillsOf(v.language),
+            if (v.code != view.code) v.nameIn(l10n): state.skillsOf(v.language),
         },
         names: <String, String>{for (final l in all) l.code: l.name},
       ),

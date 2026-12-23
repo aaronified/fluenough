@@ -11,8 +11,9 @@ import 'incoming.dart';
 /// new ARB file adds itself.
 ///
 /// Settings' App language row and the new-profile screen's "I speak" are
-/// this one list. It is disabled while `Feature.uiLanguage` is incoming;
-/// wrap it in the incoming layout its screen uses.
+/// this one list. Settings' row also offers [followPhone], as its first
+/// entry. It is disabled while `Feature.uiLanguage` is incoming; wrap it in
+/// the incoming layout its screen uses.
 class AppLanguagePicker extends StatelessWidget {
   const AppLanguagePicker({
     super.key,
@@ -20,15 +21,20 @@ class AppLanguagePicker extends StatelessWidget {
     required this.onChanged,
     this.decoration,
     this.fullWidth = false,
+    this.followPhone = false,
   });
 
   /// The locale shown as chosen. Null shows the interface language in use,
-  /// as [current] finds it.
+  /// as [current] finds it, or, with [followPhone], "Phone language".
   final Locale? value;
 
-  /// Called with the locale picked. Null, or `Feature.uiLanguage` incoming,
-  /// disables the picker.
-  final ValueChanged<Locale>? onChanged;
+  /// Called with the locale picked, null for "Phone language". Null here, or
+  /// `Feature.uiLanguage` incoming, disables the picker.
+  final ValueChanged<Locale?>? onChanged;
+
+  /// Whether the first entry follows the phone's own language
+  /// (`appLanguageSystem`).
+  final bool followPhone;
 
   /// Null draws the compact outlined box at the end of a Settings row, 45%
   /// of the screen wide. Otherwise a form field as wide as it is given, with
@@ -50,6 +56,12 @@ class AppLanguagePicker extends StatelessWidget {
     );
   }
 
+  /// The translation that ships for [locale]'s language, or null when there
+  /// is none, or [locale] is null.
+  static Locale? supported(Locale? locale) => AppLocalizations.supportedLocales
+      .where((l) => l.languageCode == locale?.languageCode)
+      .firstOrNull;
+
   /// [locale]'s name for itself, such as "English".
   static String ownName(Locale locale) =>
       lookupAppLocalizations(locale).localeOwnName;
@@ -57,17 +69,16 @@ class AppLanguagePicker extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final chosen = value ?? current(context);
-    final change = onChanged;
-    final ValueChanged<Locale?>? picked =
-        change == null || isIncoming(context, Feature.uiLanguage)
-        ? null
-        : (locale) {
-            if (locale != null) change(locale);
-          };
-    final items = <DropdownMenuItem<Locale>>[
+    // A stored language that no longer ships follows the phone.
+    final chosen = followPhone ? supported(value) : value ?? current(context);
+    final picked = isIncoming(context, Feature.uiLanguage) ? null : onChanged;
+    final items = <DropdownMenuItem<Locale?>>[
+      if (followPhone)
+        DropdownMenuItem<Locale?>(
+          child: Text(l10n.appLanguageSystem, overflow: TextOverflow.ellipsis),
+        ),
       for (final locale in AppLocalizations.supportedLocales)
-        DropdownMenuItem<Locale>(
+        DropdownMenuItem<Locale?>(
           value: locale,
           child: Text(
             l10n.settingsAppLanguageOption(
@@ -82,7 +93,7 @@ class AppLanguagePicker extends StatelessWidget {
 
     final field = decoration;
     if (field != null) {
-      return DropdownButtonFormField<Locale>(
+      return DropdownButtonFormField<Locale?>(
         initialValue: chosen,
         isExpanded: true,
         decoration: field,
@@ -104,7 +115,7 @@ class AppLanguagePicker extends StatelessWidget {
           borderRadius: BorderRadius.circular(AppRadii.chip),
         ),
         child: DropdownButtonHideUnderline(
-          child: DropdownButton<Locale>(
+          child: DropdownButton<Locale?>(
             value: chosen,
             isExpanded: true,
             borderRadius: BorderRadius.circular(AppRadii.chip),

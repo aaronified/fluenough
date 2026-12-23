@@ -5,6 +5,7 @@ import '../../app/app_state.dart';
 import '../../app/routes.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 
 /// On Today, when the phone recognises the shown language only online and
@@ -60,9 +61,10 @@ class _SpeechOnlineCardState extends State<SpeechOnlineCard> {
         context: context,
         builder: (context) {
           final l10n = AppLocalizations.of(context)!;
+          final name = l10n.languageNameOf(language.code, language.name);
           return AlertDialog(
-            title: Text(l10n.speechOnlineAlertTitle(language.name)),
-            content: Text(l10n.speechOnlineAlertBody(language.name)),
+            title: Text(l10n.speechOnlineAlertTitle(name)),
+            content: Text(l10n.speechOnlineAlertBody(name)),
             actions: <Widget>[
               TextButton(
                 onPressed: () => Navigator.of(context).pop(false),
@@ -121,7 +123,9 @@ class _SpeechOnlineCardState extends State<SpeechOnlineCard> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: <Widget>[
                     Text(
-                      l10n.speechOnlineLine(language.name),
+                      l10n.speechOnlineLine(
+                        l10n.languageNameOf(language.code, language.name),
+                      ),
                       style: theme.textTheme.bodyMedium,
                     ),
                     const SizedBox(height: 8),

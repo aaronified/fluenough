@@ -4,6 +4,7 @@ import '../../app/app_scope.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/features.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/card_text_scale.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/deck_tile.dart';
@@ -114,8 +115,14 @@ class _CourseCardState extends State<CourseCard> {
                         children: <Widget>[
                           Text(
                             l10n.decksCourseHeading(
-                              view.language.name,
-                              view.native.name,
+                              l10n.languageNameOf(
+                                view.language.code,
+                                view.language.name,
+                              ),
+                              l10n.languageNameOf(
+                                view.native.code,
+                                view.native.name,
+                              ),
                             ),
                             style: theme.textTheme.titleLarge,
                           ),

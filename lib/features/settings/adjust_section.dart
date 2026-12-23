@@ -6,6 +6,7 @@ import '../../app/routes.dart';
 import '../../app/skill.dart';
 import '../../core/scheduling/skill_fit.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/mode_pill.dart';
 import '../../ui/theme.dart';
@@ -43,7 +44,7 @@ class AdjustSection extends StatelessWidget {
         final String status;
         if (busy && current != null) {
           status = l10n.settingsAdjusting(
-            _languageName(state, current.language),
+            _languageName(l10n, state, current.language),
             current.mode.name,
             (tuner.done + 1).clamp(1, tuner.total),
             tuner.total,
@@ -144,12 +145,15 @@ class AdjustSection extends StatelessWidget {
   }
 }
 
-/// The name of the language [code], as its deck files give it, or the code.
-String _languageName(AppState state, String code) {
+/// The name of the language [code] in the interface language, else as its
+/// deck files give it, or the code.
+String _languageName(AppLocalizations l10n, AppState state, String code) {
   for (final language in state.languages) {
-    if (language.code == code) return language.name;
+    if (language.code == code) {
+      return l10n.languageNameOf(code, language.name);
+    }
   }
-  return code;
+  return l10n.languageNameOf(code, code);
 }
 
 /// "Adjusted to you": every skill a fit looked at, what changed for it or
@@ -194,7 +198,7 @@ Future<void> showAdjustedSheet(
               child: Semantics(
                 header: true,
                 child: Text(
-                  _languageName(state, heading),
+                  _languageName(l10n, state, heading),
                   style: theme.textTheme.titleSmall!.copyWith(
                     color: theme.colorScheme.primary,
                   ),

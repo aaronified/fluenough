@@ -11,6 +11,8 @@ import '../../core/review/review_receipt.dart';
 import '../../core/review/review_session.dart';
 import '../../core/review/second_speaker.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/indic_script.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import 'facet_labels.dart';
 import 'facet_tags_sheet.dart';
@@ -77,7 +79,8 @@ class SecondSpeakerStepView extends StatelessWidget {
       context,
       card: card,
       facet: step.facet,
-      languageName: deck.language.name,
+      languageName: AppLocalizations.of(context)!
+          .languageNameOf(deck.language.code, deck.language.name),
       current: FacetAnswer.flagged(step.tags.toSet()),
     );
     if (answer == null || !context.mounted) return;
@@ -96,12 +99,13 @@ class SecondSpeakerStepView extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final facet = facetTitle(l10n, step.facet);
     final label = Text(
-      facetTitle(l10n, step.facet).toUpperCase(),
+      capitalsFor(facet),
       style: theme.textTheme.labelSmall!.copyWith(
         color: scheme.onSurfaceVariant,
         fontWeight: FontWeight.w700,
-        letterSpacing: 0.4,
+        letterSpacing: letterSpacingFor(facet, 0.4),
       ),
     );
     final buttons = switch (step) {
@@ -258,11 +262,11 @@ class _Box extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
             Text(
-              label.toUpperCase(),
+              capitalsFor(label),
               style: theme.textTheme.labelSmall!.copyWith(
                 color: scheme.onSurfaceVariant,
                 fontWeight: FontWeight.w700,
-                letterSpacing: 0.3,
+                letterSpacing: letterSpacingFor(label, 0.3),
               ),
             ),
             const SizedBox(height: 4),
@@ -486,7 +490,10 @@ class ReviewDigestView extends StatelessWidget {
         context,
         card: card,
         facet: item.facet,
-        languageName: deck.language.name,
+        languageName: l10n.languageNameOf(
+          deck.language.code,
+          deck.language.name,
+        ),
       );
       if (a == null) return;
       give(
@@ -518,11 +525,11 @@ class ReviewDigestView extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: <Widget>[
                       Text(
-                        title.toUpperCase(),
+                        capitalsFor(title),
                         style: theme.textTheme.labelSmall!.copyWith(
                           color: scheme.onSurfaceVariant,
                           fontWeight: FontWeight.w700,
-                          letterSpacing: 0.4,
+                          letterSpacing: letterSpacingFor(title, 0.4),
                         ),
                       ),
                       Text(text, style: theme.textTheme.titleMedium),

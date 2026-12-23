@@ -4,6 +4,7 @@ import '../../app/app_scope.dart';
 import '../../app/browser_words.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 
 /// Asks whether to recognise [language] online before any audio leaves the
 /// device, as the speaking drill does, for Find my level and placement's Say
@@ -31,7 +32,10 @@ class OnlineSpeechAsk extends StatelessWidget {
       spacing: 8,
       children: <Widget>[
         Text(
-          onlineAskText(l10n, language.name),
+          onlineAskText(
+            l10n,
+            l10n.languageNameOf(language.code, language.name),
+          ),
           textAlign: TextAlign.center,
           style: theme.textTheme.bodyLarge,
         ),
@@ -43,7 +47,9 @@ class OnlineSpeechAsk extends StatelessWidget {
             onAllowed();
           },
           child: Text(
-            l10n.drillOnlineAllow(language.name),
+            l10n.drillOnlineAllow(
+              l10n.languageNameOf(language.code, language.name),
+            ),
             textAlign: TextAlign.center,
           ),
         ),

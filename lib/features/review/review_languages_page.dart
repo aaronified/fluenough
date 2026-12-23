@@ -8,6 +8,7 @@ import '../../app/routes.dart';
 import '../../core/review/review_pairs.dart';
 import '../../core/review/review_quorum.dart' show ReviewerTier;
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/page_parts.dart';
@@ -110,7 +111,10 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
             keyed.contains(pair))
           pair,
     ];
-    final names = <String, String>{...languageNamesOf(state), ..._knownNames};
+    final names = l10n.languageNamesByCode(<String, String>{
+      ...languageNamesOf(state),
+      ..._knownNames,
+    });
     String name(String code) => names[code] ?? code;
     return ListView(
       padding: const EdgeInsetsDirectional.fromSTEB(
@@ -324,7 +328,10 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
   ) async {
     if (on && !_onPhone(state, pair)) {
       final l10n = AppLocalizations.of(context)!;
-      final name = languageNamesOf(state)[pair.target] ?? pair.target;
+      final name = l10n.languageNameOf(
+        pair.target,
+        languageNamesOf(state)[pair.target] ?? pair.target,
+      );
       final yes = await showDialog<bool>(
         context: context,
         builder: (context) => AlertDialog(

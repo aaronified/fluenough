@@ -4,6 +4,7 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 
@@ -43,16 +44,20 @@ class _NativeChoiceState extends State<NativeChoice> {
     final options = state.nativeOptions(widget.language.code);
     final chosen =
         _chosen ?? widget.initial ?? state.courseNative(widget.language.code);
+    final name = l10n.languageNameOf(
+      widget.language.code,
+      widget.language.name,
+    );
     return ListView(
       padding: const EdgeInsetsDirectional.all(AppSizes.gutter),
       children: <Widget>[
         Text(
-          l10n.nativeChoiceTitle(widget.language.name),
+          l10n.nativeChoiceTitle(name),
           style: theme.textTheme.headlineSmall,
         ),
         const SizedBox(height: 12),
         Text(
-          l10n.nativeChoiceBody(widget.language.name),
+          l10n.nativeChoiceBody(name),
           style: theme.textTheme.bodyLarge!.copyWith(
             color: theme.colorScheme.onSurfaceVariant,
           ),
@@ -61,7 +66,7 @@ class _NativeChoiceState extends State<NativeChoice> {
         Semantics(
           container: true,
           explicitChildNodes: true,
-          label: l10n.nativeChoiceGroup(widget.language.name),
+          label: l10n.nativeChoiceGroup(name),
           child: RadioGroup<String>(
             groupValue: chosen,
             onChanged: (code) => setState(() => _chosen = code),
@@ -70,7 +75,10 @@ class _NativeChoiceState extends State<NativeChoice> {
                 for (final option in options)
                   GroupedTile(
                     selected: option.native.code == chosen,
-                    title: option.native.name,
+                    title: l10n.languageNameOf(
+                      option.native.code,
+                      option.native.name,
+                    ),
                     subtitle: coverageLine(l10n, option),
                     onTap: () => setState(() => _chosen = option.native.code),
                     trailing: Radio<String>(
@@ -121,8 +129,11 @@ class NativeChoicePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
+    final l10n = AppLocalizations.of(context)!;
     return Scaffold(
-      appBar: AppBar(title: Text(language.name)),
+      appBar: AppBar(
+        title: Text(l10n.languageNameOf(language.code, language.name)),
+      ),
       body: SafeArea(
         top: false,
         child: NativeChoice(
@@ -179,7 +190,9 @@ class NativeChoiceCards extends StatelessWidget {
                 const SizedBox(width: 12),
                 Expanded(
                   child: Text(
-                    l10n.nativeChoiceNew(language.name),
+                    l10n.nativeChoiceNew(
+                      l10n.languageNameOf(language.code, language.name),
+                    ),
                     style: theme.textTheme.titleSmall!.copyWith(
                       color: scheme.onSecondaryContainer,
                     ),

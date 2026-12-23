@@ -5,6 +5,7 @@ import '../../app/app_scope.dart';
 import '../../core/review/review_quorum.dart';
 import '../../core/review/reviewer_key.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'review_waiting.dart';
@@ -160,7 +161,7 @@ class ReviewerKeyPage extends StatelessWidget {
         builder: (context, _) {
           final key = reviewing.key;
           final theme = Theme.of(context);
-          final names = languageNamesOf(state);
+          final names = l10n.languageNamesByCode(languageNamesOf(state));
           String name(String code) => names[code] ?? code;
           return ListView(
             padding: const EdgeInsetsDirectional.fromSTEB(

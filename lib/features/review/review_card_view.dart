@@ -6,6 +6,8 @@ import '../../core/models/card.dart';
 import '../../core/review/facets.dart';
 import '../../core/review/review_session.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/indic_script.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/ipa_line.dart';
 import '../../ui/widgets/speaker.dart';
@@ -129,7 +131,10 @@ class ReviewCardView extends StatelessWidget {
                   context,
                   card: card,
                   facet: facet,
-                  languageName: deck.language.name,
+                  languageName: l10n.languageNameOf(
+                    deck.language.code,
+                    deck.language.name,
+                  ),
                   current: answers[facet],
                 );
                 if (a != null) answer(facet, a);
@@ -304,11 +309,11 @@ class _FacetRow extends StatelessWidget {
         children: <Widget>[
           if (!_unlabelled)
             Text(
-              title.toUpperCase(),
+              capitalsFor(title),
               style: theme.textTheme.labelSmall!.copyWith(
                 color: scheme.onSurfaceVariant,
                 fontWeight: FontWeight.w700,
-                letterSpacing: 0.4,
+                letterSpacing: letterSpacingFor(title, 0.4),
               ),
             ),
           _value(context, l10n),

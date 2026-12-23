@@ -6,6 +6,7 @@ import '../../app/routes.dart';
 import '../../core/review/sent_state.dart';
 import '../../ui/theme.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
@@ -182,7 +183,7 @@ class _Language extends StatelessWidget {
     final fold = GroupedTile(
       expanded: unfolded,
       leading: const Icon(Icons.translate_outlined),
-      title: language.name,
+      title: l10n.languageNameOf(language.code, language.name),
       subtitle: waiting.reading
           ? l10n.commonLoadingDecks
           : decks.isEmpty
@@ -230,7 +231,9 @@ class _Language extends StatelessWidget {
       else if (waiting.isEmpty)
         GroupedTile(
           leading: const Icon(Icons.check_circle_outline),
-          title: l10n.reviewWaitingNothing(language.name),
+          title: l10n.reviewWaitingNothing(
+            l10n.languageNameOf(language.code, language.name),
+          ),
         ),
       for (final unit in waiting.units)
         GroupedTile(
@@ -250,7 +253,12 @@ class _Language extends StatelessWidget {
           leading: const Icon(Icons.style_outlined),
           title: d.deck.deck.name,
           subtitle: joinParts(l10n, <String>[
-            l10n.reviewWaitingFrom(d.deck.deck.native.name),
+            l10n.reviewWaitingFrom(
+              l10n.languageNameOf(
+                d.deck.deck.native.code,
+                d.deck.deck.native.name,
+              ),
+            ),
             l10n.reviewWaitingCardsLeft(d.left),
           ]),
           trailing: const Icon(Icons.chevron_right),
