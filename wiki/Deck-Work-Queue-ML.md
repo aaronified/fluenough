@@ -145,3 +145,15 @@ By the owner's 2026-12-16 definition ("Wiktionary + Tatoeba maximum, or B1 + cul
 | Rerun when limits lift | `python3 tools/fetch_culture_media.py --lang ml --wait-rate-limit --api-interval 3 --download-interval 4`; Wikisource Malayalam texts with published English translations, each with translator, year and rights recorded |
 
 Retry 2026-12-17 (after a cross-session request to retry culture with throttling): three backoff attempts per host with a descriptive User-Agent. Wikisource (ml, en) answered 429 on all but one request, and the one 200 was followed by 429 on the next query; Wikimedia Commons answered 200; Gutenberg answered 200 but lists no Malayalam text with a published English translation reachable by search; gutendex.com is not allowed by the network policy. No public-domain Malayalam passage with a published English rendering (translator, year, rights) could be read, so culture stays 0 of 72. Retry when the Wikimedia limit lifts, starting with Wikisource Malayalam pages that link a published English translation.
+
+## 7. Culture pass (2026-12-23)
+
+Culture is now 107 cards (bar: 72), decks `ml-culture-1` to `ml-culture-6` (ids `ml-7000` to `ml-7106`), merged in #2373 with CI green and one review (no blocking findings). This replaces the "0 of 72" in sections 4 to 6.
+
+| Item | Detail |
+|---|---|
+| Method | Each card is a Malayalam Wikipedia article title (mlwiki dump of 2026-12-01, `langlinks` and `page`); the English is the first sentence of the linked English article (enwiki multistream dump of 2026-12-03). Nothing written by the builder |
+| Source host | dumps.wikimedia.org, after the Wikipedia API answered 429 (owner approval of the dumps, 2026-12-22) |
+| Edits to source text | Initials are written without full stops, so the validator does not read them as sentence breaks |
+| Already present | proverbs (#2071), creators and recommendations (#2119) |
+| Left | 4 rows in `docs/review-queue/ml.md` (ml-7016, ml-7027, ml-7033, ml-7091) |
