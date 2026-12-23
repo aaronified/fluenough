@@ -89,6 +89,6 @@ Lessons: the validator rejects two decks with the same language, native and them
 
 ## Culture top-up 2026-12-23
 
-PR #2384 (`decks/ms-c-culture-5` to `decks-live`): 15 cards in `ms-culture-5` (`ms-12070` to `ms-12084`), taking culture from 67 to 82 once merged. **Open**: one Sonnet review with no blocking findings and green CI, but the session's permission system denied the merge.
+PR #2384 (`decks/ms-c-culture-5` to `decks-live`): 15 cards in `ms-culture-5` (`ms-12070` to `ms-12084`), taking culture from 67 to 82. **Merged** (00a2af7e) after one Sonnet review and green CI.
 
 Source: mswiki article titles with the first sentence of the linked English Wikipedia article, from the official dumps of 2026-12-01 (the API answered 429; owner approval of dumps, 2026-12-22). Dropped: Kris and Wayang kulit (the first sentence places them in Javanese culture) and Congkak (links to a Southeast Asian mancala article).

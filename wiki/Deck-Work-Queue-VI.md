@@ -100,6 +100,6 @@ Gaps and reasons: see the sections of this page for words, culture, grammar, sen
 
 ## Culture top-up 2026-12-23
 
-PR #2383 (`decks/vi-c-culture-5` to `decks-live`): 13 cards in `vi-culture-5` (`vi-12072` to `vi-12084`), taking culture from 71 to 84 once merged. **Open**: one Sonnet review with no blocking findings and green CI, but the session's permission system denied the merge.
+PR #2383 (`decks/vi-c-culture-5` to `decks-live`): 13 cards in `vi-culture-5` (`vi-12072` to `vi-12084`), taking culture from 71 to 84. **Merged** (dcc2f31d) after one Sonnet review and green CI.
 
 Source: viwiki article titles with the first sentence of the linked English Wikipedia article, from the official dumps of 2026-12-01 (the API answered 429; owner approval of dumps, 2026-12-22). Cải lương was dropped: the source sentence has an unmatched bracket.
