@@ -1,0 +1,152 @@
+schema: 1
+id: "sd-shopping"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "shopping"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2620"
+    target: "امير"
+    reading: "amīru"
+    ipa: "əmiːrʊ"
+    phonetic: "[əmˑiːrʊ]"
+    phonetic_source: "rules"
+    pos: "adj"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2621"
+    target: "نيلام"
+    reading: "nīlāmu"
+    ipa: "niːlɑːmʊ"
+    phonetic: "[niːlɑːmʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي نيلام آهي"
+        reading: "hī nīlāmu āhe"
+        ipa: "hiː niːlɑːmʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو نيلام آهي"
+        reading: "hī muṁhiñjo nīlāmu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː niːlɑːmʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2622"
+    target: "پيسو"
+    reading: "paiso"
+    ipa: "pæːsoː"
+    phonetic: "[pæːsoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2623"
+    target: "عطر"
+    reading: "'aturu"
+    ipa: "ʔət̪ʊrʊ"
+    phonetic: "[ʔət̪ˑʊrˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2624"
+    target: "اگھوتري"
+    reading: "aghotirī"
+    ipa: "əɡʱoːt̪ɪriː"
+    phonetic: "[əɡʱˑoːt̪ɪrˑiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي اگھوتري آهي"
+        reading: "hī aghotirī āhe"
+        ipa: "hiː əɡʱoːt̪ɪriː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي اگھوتري آهي"
+        reading: "hī muṁhiñjī aghotirī āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː əɡʱoːt̪ɪriː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2625"
+    target: "رقم"
+    reading: "raqam"
+    ipa: "rəqəm"
+    phonetic: "[rəqˑəm]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2627"
+    target: "پرس"
+    reading: "purs"
+    ipa: "pʊrs"
+    phonetic: "[pʊrs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي پرس آهي"
+        reading: "hī purs āhe"
+        ipa: "hiː pʊrs ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو پرس آهي"
+        reading: "hī muṁhiñjo purs āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː pʊrs ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2628"
+    target: "رپيو"
+    reading: "rupayo"
+    ipa: "rʊpəjoː"
+    phonetic: "[rʊpˑəjˑoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي رپيو آهي"
+        reading: "hī rupayo āhe"
+        ipa: "hiː rʊpəjoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو رپيو آهي"
+        reading: "hī muṁhiñjo rupayo āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː rʊpəjoː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }

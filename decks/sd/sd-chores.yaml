@@ -1,0 +1,97 @@
+schema: 1
+id: "sd-chores"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "chores"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2860"
+    target: "استري"
+    reading: "istarī"
+    ipa: "ɪst̪əriː"
+    phonetic: "[ɪst̪ərˑiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي استري آهي"
+        reading: "hī istarī āhe"
+        ipa: "hiː ɪst̪əriː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي استري آهي"
+        reading: "hī muṁhiñjī istarī āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː ɪst̪əriː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2861"
+    target: "ڪچرو"
+    reading: "kaciro"
+    ipa: "kət͡ɕɪroː"
+    phonetic: "[kət͡ɕˑɪrˑoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2862"
+    target: "صاف ڪرڻ"
+    reading: "sāfu karaṇu"
+    ipa: "sɑːfʊ kərəɳʊ"
+    phonetic: "[sɑːfʊ kərˑəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "صاف", ref: "sd-2099" }
+      - { word: "ڪرڻ", ref: "sd-2020" }
+  - id: "sd-2863"
+    target: "مهٽڻ"
+    reading: "mahṭaṇu"
+    ipa: "məhʈəɳʊ"
+    phonetic: "[məhʈəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2864"
+    target: "ڇنڊڻ"
+    reading: "chaṇḍaṇu"
+    ipa: "t͡ɕʰəɳɖəɳʊ"
+    phonetic: "[t͡ɕʰəɳɖəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2865"
+    target: "ڇٽڻ"
+    reading: "chaṭaṇu"
+    ipa: "t͡ɕʰəʈəɳʊ"
+    phonetic: "[t͡ɕʰəʈˑəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2866"
+    target: "اگھڻ"
+    reading: "ughaṇu"
+    ipa: "ʊɡʱəɳʊ"
+    phonetic: "[ʊɡʱˑəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

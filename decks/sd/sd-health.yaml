@@ -1,0 +1,90 @@
+schema: 1
+id: "sd-health"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "health"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2311"
+    target: "ٻڦو"
+    reading: "b̄apho"
+    ipa: "ɓəpʰoː"
+    phonetic: "[ɓəpʰˑoː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2312"
+    target: "خواب"
+    reading: "k͟huvābu"
+    ipa: "xʊʋɑːbʊ"
+    phonetic: "[xʊʋɑːbʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي خواب آهي"
+        reading: "hī k͟huvābu āhe"
+        ipa: "hiː xʊʋɑːbʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو خواب آهي"
+        reading: "hī muṁhiñjo k͟huvābu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː xʊʋɑːbʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2313"
+    target: "آرام"
+    reading: "ārāmu"
+    ipa: "ɑːrɑːmʊ"
+    phonetic: "[ɑːrɑːmʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2314"
+    target: "اٻاسي"
+    reading: "ub̄āsī"
+    ipa: "ʊɓɑːsiː"
+    phonetic: "[ʊɓˑɑːsiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي اٻاسي آهي"
+        reading: "hī ub̄āsī āhe"
+        ipa: "hiː ʊɓɑːsiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجي اٻاسي آهي"
+        reading: "hī muṁhiñjī ub̄āsī āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑiː ʊɓɑːsiː ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجي", base: "منهنجي", reading: "muṁhiñjī" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2315"
+    target: "اوڪڻ"
+    reading: "okaṇu"
+    ipa: "oːkəɳʊ"
+    phonetic: "[oːkəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

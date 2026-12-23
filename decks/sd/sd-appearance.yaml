@@ -1,0 +1,70 @@
+schema: 1
+id: "sd-appearance"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "appearance"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2512"
+    target: "شڪل"
+    reading: "śikili"
+    ipa: "ʃɪkɪlɪ"
+    phonetic: "[ʃɪkˑɪlˑɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2513"
+    target: "چوٽ"
+    reading: "coṭu"
+    ipa: "t͡ɕoːʈʊ"
+    phonetic: "[t͡ɕoːʈʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي چوٽ آهي"
+        reading: "hī coṭu āhe"
+        ipa: "hiː t͡ɕoːʈʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو چوٽ آهي"
+        reading: "hī muṁhiñjo coṭu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː t͡ɕoːʈʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2514"
+    target: "زلف"
+    reading: "zulfu"
+    ipa: "zʊlfʊ"
+    phonetic: "[zʊlfʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي زلف آهي"
+        reading: "hī zulfu āhe"
+        ipa: "hiː zʊlfʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو زلف آهي"
+        reading: "hī muṁhiñjo zulfu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː zʊlfʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
