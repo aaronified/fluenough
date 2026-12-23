@@ -44,3 +44,27 @@ Not built, and gaps left open:
 | Copies on decks-live | decks-live keeps its own `lib/l10n/app_en.arb` (script names) and `lib/core/decks/font_check.dart` (font-check samples), which main's tools tests read there; a new script added on main must be copied to both, as `kaithi` was in #2059 |
 | Reviewer | a Magahi speaker: readings are Wiktionary's romanisation, not ISO 15919; `docs/review-queue/mag.md` |
 
+
+## 6. Completion pass (2026-12-23)
+
+Merged to `decks-live`: #2340 (words), #2342 (culture, situations, creators, recommendations).
+
+| Measure (B1Progress) | Before | After |
+|---|---|---|
+| Planned words to B1 | 2733 | 2733 |
+| Written | 48 (1%) | 1052 (38%) |
+| Culture | 0/72 | 72/72 (77 cards) |
+| Stage | alpha | alpha |
+
+- Words: 387 Devanagari words whose target is a Wikimedia **Incubator** Wp/mag article title and whose meaning is the English Wikipedia title of the same Wikidata item (read from the official dumps); the Kaithi Wiktionary words moved into themed units, ids unchanged.
+- Culture: Incubator title plus the English Wikipedia first sentence. Situations: 14 sheets. Creators: 3. Recommendations: Bhaiyaa (1961), Fool Bahadur (1928).
+- All Incubator cards are in `docs/review-queue/mag.md`.
+- Dumps only: the Wikimedia APIs returned 429 and were not called again.
+
+| Gap | Reason |
+|---|---|
+| Proverbs | No Magahi proverb with an English source: none found in the English Wikisource title index, the Gutenberg catalogue, or (by title) English Wikipedia; Incubator Wq/mag has no sayings |
+| Remaining words to B1 | Wiktionary is used up; Tatoeba has no Magahi sentences; the remaining Incubator titles are mostly place names and advanced maths and physics terms with no unit. Some units stay empty (numbers 1-20, market, directions, illness, hobbies, cinema, weddings, sports, verbs-4) |
+| Grammar, sentences, script decks, IPA | No source; no engine |
+
+Open for a speaker: the phrasebook cards (`mag-9001` to `mag-9019`, older) look Bhojpuri in places.
