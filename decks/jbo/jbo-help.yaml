@@ -1,0 +1,24 @@
+schema: 1
+id: "jbo-help"
+part: "core"
+kind: "vocab"
+language: { code: "jbo", iso639_3: "jbo", name: "Lojban", script: "latin", icon: "Lo" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Lojban entries (Appendix:Lojban namespace, CC BY-SA), dump of 2026-12-01; example sentences from Tatoeba (CC BY 2.0 FR)"
+theme: "help"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "jbo-2121"
+    target: "ma tcika ti"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "ma", ref: "jbo-0031" }, { word: "tcika", ref: "jbo-0380" }, { word: "ti", ref: "jbo-0042" }]
+  - id: "jbo-2246"
+    target: "xu do se bangu la lojban"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "xu", ref: "jbo-0032" }, { word: "do", ref: "jbo-0004" }, { word: "se", ref: "jbo-0678" }, { word: "bangu", ref: "jbo-0502" }, { word: "la", ref: "jbo-0676" }, { word: "lojban", ref: "jbo-1639" }]

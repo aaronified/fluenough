@@ -1,0 +1,90 @@
+# Works of the Interslavic world to find and be asked about (wiki/Plan-Deck-Kinds-And-Topics.md, D13). Nothing of a work is quoted.
+# Briefings and questions come from English Wikipedia (official dump of 2026-12-01, dumps.wikimedia.org, CC BY-SA 4.0).
+schema: 1
+kind: "recommendations"
+id: "recommendations-isv"
+language: "isv"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Source: https://en.wikipedia.org/wiki/The_Painted_Bird_(film)
+  - id: "isv-rec-painted-bird"
+    medium: "film"
+    title: { text: "Kolorovana ptica" }
+    creator: ["isv-vaclav-marhoul"]
+    year: 2019
+    level: "B1"
+    briefing: { en: "A 2019 Czech war drama film written, directed and produced by Václav Marhoul, adapted from Jerzy Kosiński's novel The Painted Bird. It is the first film to feature the Interslavic language. Its scenes are brutal." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["Václav Marhoul", "Jan van Steenbergen", "Vojtěch Merunka"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which novelist wrote the book it is adapted from?" }, options: { en: ["Stanisław Lem", "Jerzy Kosiński", "Franz Kafka"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Why did the director decide to use Interslavic?" }, options: { en: ["So that it would be easier to dub", "So that only Czechs would understand it", "So that no Slavic nation would identify with the story"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Interslavic (Books in Interslavic)
+  - id: "isv-rec-maly-princ"
+    medium: "book"
+    title: { text: "Maly princ" }
+    creator: ["isv-antoine-de-saint-exupery", "isv-jan-van-steenbergen"]
+    year: 2021
+    level: "B1"
+    script: "latin"
+    briefing: { en: "Jan van Steenbergen's 2021 translation into Interslavic of The Little Prince by Antoine de Saint-Exupéry, a novella about a young prince who visits various planets, including Earth." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote the original novella?" }, options: { en: ["Antoine de Saint-Exupéry", "Jerzy Kosiński", "Samo Tomášik"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who translated it into Interslavic?" }, options: { en: ["Václav Marhoul", "Jan van Steenbergen", "Ján Herkeľ"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does the young prince visit?" }, options: { en: ["Castles", "Islands", "Planets"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Interslavic (Books in Interslavic)
+  - id: "isv-rec-citateljnik"
+    medium: "book"
+    title: { text: "Čitateljnik" }
+    creator: ["isv-jan-van-steenbergen", "isv-vojtech-merunka"]
+    year: 2018
+    level: "B1"
+    script: "latin"
+    briefing: { en: "Čitateljnik is an anthology of short Interslavic texts by sixteen different authors, edited by Jan van Steenbergen and Vojtěch Merunka and published in 2018." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of book is it?" }, options: { en: ["A novel", "An anthology of short texts", "A film script"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "How many authors wrote its texts?" }, options: { en: ["Two", "Sixteen", "One"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which language are its texts?" }, options: { en: ["Interslavic", "English", "Latin"] }, answer: 1 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Interslavic (Literature)
+  - id: "isv-rec-introduction-merunka"
+    medium: "book"
+    title: { text: "Interslavic zonal constructed language: an introduction for English-speakers" }
+    creator: ["isv-vojtech-merunka"]
+    year: 2018
+    level: "A1"
+    script: "latin"
+    briefing: { en: "An introduction to Interslavic for speakers of English, by Vojtěch Merunka, published in 2018. Interslavic is a pan-Slavic auxiliary language whose purpose is to help speakers of various Slavic languages communicate." }
+    questions:
+      - { id: "q1", prompt: { en: "For whom is this introduction written?" }, options: { en: ["Speakers of English", "Speakers of Czech", "Speakers of Latin"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What kind of language is Interslavic?" }, options: { en: ["A programming language", "A pan-Slavic auxiliary language", "A dead language"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was the book published?" }, options: { en: ["1826", "2021", "2018"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/J%C3%A1n_Herke%C4%BE
+  - id: "isv-rec-elementa"
+    medium: "book"
+    title: { text: "Elementa universalis linguae Slavicae" }
+    creator: ["isv-jan-herkel"]
+    year: 1826
+    level: "B1"
+    script: "latin"
+    briefing: { en: "Ján Herkeľ's 1826 work on Universalis Lingua Slavica, an early zonal auxiliary language for Slavs. Herkeľ was a Slovak attorney and writer." }
+    questions:
+      - { id: "q1", prompt: { en: "Who was the author?" }, options: { en: ["Ján Herkeľ", "Juraj Križanić", "Matija Majar"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What did the author create?" }, options: { en: ["An alphabet for Greek", "An early auxiliary language for Slavs", "A Slovak newspaper"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year did the work appear?" }, options: { en: ["1666", "1908", "1826"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Source: https://en.wikipedia.org/wiki/Hey,_Slavs
+  - id: "isv-rec-hej-slovjani"
+    medium: "song"
+    title: { text: "Hej, slovjani" }
+    creator: ["isv-samo-tomasik"]
+    year: 1834
+    level: "A1"
+    briefing: { en: "A patriotic song dedicated to the Slavs, widely considered the Pan-Slavic anthem. Samo Tomášik wrote its lyrics in 1834 in Prague, under the title Hej, Slováci." }
+    questions:
+      - { id: "q1", prompt: { en: "To whom is the song dedicated?" }, options: { en: ["The Slavs", "The Romans", "Sailors"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who wrote the lyrics?" }, options: { en: ["Ján Herkeľ", "Samo Tomášik", "Václav Marhoul"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where were they first written?" }, options: { en: ["In Warsaw", "In Belgrade", "In Prague"] }, answer: 3 }
+    tags: ["unreviewed"]
