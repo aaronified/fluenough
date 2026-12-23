@@ -1,0 +1,28 @@
+schema: 1
+id: "awa-en-work"
+kind: "layer"
+core: "awa-work"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Work"
+license: "CC-BY-SA-4.0"
+description: "Work: Awadhi words from Wiktionary, Wikipedia and Tatoeba. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "awa-1356":
+    native: "farmer"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3628705 (CC BY 2.0 FR); the meaning is taken from their aligned English; in the examples, रहा (rahā), रही (rahī), रहेन (rahēn) and भवा (bhavā) are forms of होब (hōb), 'to be'; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+    examples:
+      "कछू किसान रहेन, कछू सिकारी रहेन।":
+        native: "Some were farmers, some were hunters."
+  "awa-1357":
+    native: "hunter"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3628702 (CC BY 2.0 FR); the meaning is taken from their aligned English; in the examples, रहा (rahā), रही (rahī), रहेन (rahēn) and भवा (bhavā) are forms of होब (hōb), 'to be'; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+    examples:
+      "टाम सिकारी ह।":
+        native: "Tom is a hunter."
+        bases:
+          "टाम": "Tom"
+      "कछू किसान रहेन, कछू सिकारी रहेन।":
+        native: "Some were farmers, some were hunters."

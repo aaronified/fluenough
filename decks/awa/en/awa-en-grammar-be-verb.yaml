@@ -1,0 +1,21 @@
+schema: 1
+id: "awa-en-grammar-be-verb"
+kind: "layer"
+core: "awa-grammar-be-verb"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be"
+license: "CC-BY-SA-4.0"
+description: "To be in Awadhi. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "To be"
+  slot_name: "form"
+  slots:
+    "1sg": "I am"
+    "3sg": "he, she, it is"
+    "past-m": "was (masculine)"
+    "past-f": "was (feminine)"
+    "past-pl": "were"
+  entries:
+    "hob": "to be"
+  notes: "Forms of होब (hōb), 'to be', as Tatoeba's Awadhi sentences use them: मइँ खुस अहउँ (maim̐ khus ahaum̐) 'I am happy', टाम खुस ह (ṭām khus ha) 'Tom is happy', टाम खुस रहा (ṭām khus rahā) 'Tom was happy', टाम क एक बिटिया रही (ṭām ka ēk biṭiyā rahī) 'Tom had one daughter', कछू सिकारी रहेन (kachū sikārī rahēn) 'some were hunters'. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by an Awadhi speaker: please report any mistake."

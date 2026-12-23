@@ -1,0 +1,19 @@
+schema: 1
+id: "awa-en-grammar-imperative"
+kind: "layer"
+core: "awa-grammar-imperative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Telling someone to do something"
+license: "CC-BY-SA-4.0"
+description: "Telling someone to do something in Awadhi. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Telling someone to do something"
+  slot_name: "form"
+  slots:
+    "imp": "do it!"
+  entries:
+    "sunab": "to hear, to listen"
+    "deb": "to give"
+    "karab": "to do"
+  notes: "सुनौ (sunau) 'listen', मोका समइ द्या (mōkā samai dyā) 'give me time', अराम करा (arām karā) 'take a rest'. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by an Awadhi speaker: please report any mistake."

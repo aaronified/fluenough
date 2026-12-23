@@ -1,0 +1,43 @@
+schema: 1
+id: "awa-grammar-past-tense"
+part: "core"
+kind: "grammar"
+language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
+license: "CC-BY-SA-4.0"
+source: "English Wikipedia, Awadhi language (dump read 2026-12-23), CC BY-SA; Tatoeba sentences with their aligned English, CC BY 2.0 FR; read 2026-12-23"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["1sg", "3sg"]
+  entries:
+    - lemma: "देब"
+      key: "deb"
+      reading: "dēb"
+      forms:
+        "1sg": null
+        "3sg": "दिहेस"
+      readings:
+        "3sg": "dihēs"
+    - lemma: "कहब"
+      key: "kahab"
+      reading: "kahab"
+      forms:
+        "1sg": "कहेउँ"
+        "3sg": null
+      readings:
+        "1sg": "kahēum̐"
+    - lemma: "उड़ब"
+      key: "urab"
+      reading: "uṛab"
+      forms:
+        "1sg": null
+        "3sg": "उड़ेस"
+      readings:
+        "3sg": "uṛēs"
+    - lemma: "होब"
+      key: "hob"
+      reading: "hōb"
+      forms:
+        "1sg": null
+        "3sg": "भवा"
+      readings:
+        "3sg": "bhavā"

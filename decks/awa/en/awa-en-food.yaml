@@ -1,0 +1,39 @@
+schema: 1
+id: "awa-en-food"
+kind: "layer"
+core: "awa-food"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Food and drink"
+license: "CC-BY-SA-4.0"
+description: "Food and drink: Awadhi words from Wiktionary, Wikipedia and Tatoeba. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "awa-1293":
+    native: "fruit"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: English Wiktionary Awadhi Swadesh list (Module:Swadesh/data/awa, item 54; dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+  "awa-1294":
+    native: "seed"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: English Wiktionary Awadhi Swadesh list (Module:Swadesh/data/awa, item 55; dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+  "awa-1295":
+    native: "salt"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: English Wiktionary Awadhi Swadesh list (Module:Swadesh/data/awa, item 155; dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+  "awa-1296":
+    native: "milk"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: the Awadhi translation in English Wiktionary's entry 'milk' (dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+  "awa-1297":
+    native: "apple"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #2666581, #2666582 (CC BY 2.0 FR); the meaning is taken from their aligned English; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+    examples:
+      "ऊ एक सेब खात है।":
+        native: "He's eating an apple."
+      "ऊ सेब खात है।":
+        native: "He's eating an apple."

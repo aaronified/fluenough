@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
 license: "CC-BY-SA-4.0"
-source: "en.wiktionary.org Awadhi entries (CC BY-SA), read 2026-12-10"
+source: "en.wiktionary (entries, translation tables, Awadhi Swadesh list), English Wikipedia Awadhi language (CC BY-SA); Tatoeba (CC BY 2.0 FR); read 2026-12-23"
 theme: "things"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -101,3 +101,63 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
+  - id: "awa-1342"
+    target: "लाठी"
+    reading: "lāṭhī"
+    alt_target: ["स्वाँटा", "छड़ी"]
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1343"
+    target: "किताब"
+    reading: "kitāb"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "ई एक किताब है।"
+        reading: "ī ēk kitāb hai."
+        source: "Tatoeba #2666600, CC BY 2.0 FR"
+        bases:
+          - { word: "है", ref: "awa-1242" }
+      - target: "किताब है।"
+        reading: "kitāb hai."
+        source: "Tatoeba #2666603, CC BY 2.0 FR"
+        bases:
+          - { word: "है", ref: "awa-1242" }
+  - id: "awa-1344"
+    target: "डेबिया"
+    reading: "ḍēbiyā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1345"
+    target: "भर्रा"
+    reading: "bharrā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1346"
+    target: "कटार"
+    reading: "kaṭār"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1347"
+    target: "भेंट"
+    reading: "bhēṇṭ"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "जिन्नगी एक भेंट ह।"
+        reading: "jinnagī ēk bhēṇṭ ha."
+        source: "Tatoeba #3627892, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }

@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
 license: "CC-BY-SA-4.0"
-source: "en.wiktionary.org Awadhi entries (CC BY-SA), read 2026-12-10"
+source: "en.wiktionary (entries, translation tables, Awadhi Swadesh list), English Wikipedia Awadhi language (CC BY-SA); Tatoeba (CC BY 2.0 FR); read 2026-12-23"
 theme: "time"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -32,6 +32,51 @@ cards:
   - id: "awa-1133"
     target: "रितु"
     reading: "ritu"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1282"
+    target: "कल"
+    reading: "kal"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "कल काहे नाहीं?"
+        reading: "kal kāhē nāhīm̐?"
+        source: "Tatoeba #3627565, CC BY 2.0 FR"
+  - id: "awa-1283"
+    target: "सुबह"
+    reading: "subah"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1284"
+    target: "समइ"
+    reading: "samai"
+    alt_target: ["समय"]
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "समइ खतम।"
+        reading: "samai khatam."
+        source: "Tatoeba #3628172, CC BY 2.0 FR"
+        bases:
+          - { word: "खतम", base: "खतम", reading: "khatam" }
+      - target: "मोका समइ द्या।"
+        reading: "mōkā samai dyā."
+        source: "Tatoeba #3628173, CC BY 2.0 FR"
+        bases:
+          - { word: "मोका", ref: "awa-1100" }
+          - { word: "द्या", ref: "awa-1115" }
+  - id: "awa-1285"
+    target: "रविवार"
+    reading: "ravivār"
     pos: "noun"
     tags: ["unreviewed"]
     notes:

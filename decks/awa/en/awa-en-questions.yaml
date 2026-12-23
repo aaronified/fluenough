@@ -1,0 +1,29 @@
+schema: 1
+id: "awa-en-questions"
+kind: "layer"
+core: "awa-questions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Yes, no and questions"
+license: "CC-BY-SA-4.0"
+description: "Yes, no and questions: Awadhi words from Wiktionary, Wikipedia and Tatoeba. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "awa-1200":
+    native: "when"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: English Wiktionary Awadhi Swadesh list (Module:Swadesh/data/awa, item 14; dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+  "awa-1201":
+    native: "how"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: English Wiktionary Awadhi Swadesh list (Module:Swadesh/data/awa, item 15; dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+  "awa-1202":
+    native: "why"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3380689, #3627560, #3627564 (CC BY 2.0 FR); the meaning is taken from their aligned English; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+    examples:
+      "काहे?":
+        native: "Why?"
+      "काहे नाहीं?":
+        native: "Why not?"

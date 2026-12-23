@@ -1,0 +1,65 @@
+schema: 1
+id: "awa-en-feelings"
+kind: "layer"
+core: "awa-feelings"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Feelings and moods"
+license: "CC-BY-SA-4.0"
+description: "Feelings and moods: Awadhi words from Wiktionary, Wikipedia and Tatoeba. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "awa-1358":
+    native: "life"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3627883, #3627886 (CC BY 2.0 FR); the meaning is taken from their aligned English; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+    examples:
+      "इ मोरी जिन्नगी ह।":
+        native: "It's my life."
+      "जिन्नगी सुन्नर ह।":
+        native: "Life is beautiful."
+  "awa-1359":
+    native: "rest"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3628199, #3628203, #3628205 (CC BY 2.0 FR); the meaning is taken from their aligned English; in the examples, रहा (rahā), रही (rahī), रहेन (rahēn) and भवा (bhavā) are forms of होब (hōb), 'to be'; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+    examples:
+      "अराम करा।":
+        native: "Take a rest."
+      "टाम क अराम क जरूरत रही।":
+        native: "Tom needed rest."
+        bases:
+          "टाम": "Tom"
+  "awa-1360":
+    native: "need"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3628164, #3628165 (CC BY 2.0 FR); the meaning is taken from their aligned English; in the examples, रहा (rahā), रही (rahī), रहेन (rahēn) and भवा (bhavā) are forms of होब (hōb), 'to be'; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+    examples:
+      "टाम क पानी क जरूरत रही।":
+        native: "Tom needed water."
+        bases:
+          "टाम": "Tom"
+      "टाम क पानी क जरूरत ह।":
+        native: "Tom needs water."
+        bases:
+          "टाम": "Tom"
+  "awa-1361":
+    native: "happiness"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3627811 (CC BY 2.0 FR); the meaning is taken from their aligned English; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+    examples:
+      "खुसी का ह?":
+        native: "What is happiness?"
+  "awa-1362":
+    native: "doubt, apprehension"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: English Wiktionary Awadhi entry (dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+  "awa-1363":
+    native: "courage, nerve"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: English Wiktionary Awadhi entry (dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+  "awa-1364":
+    native: "forgiveness"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: English Wiktionary Awadhi entry (dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."

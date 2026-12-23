@@ -1,0 +1,22 @@
+schema: 1
+id: "awa-en-grammar-gender-agreement"
+kind: "layer"
+core: "awa-grammar-gender-agreement"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Words that agree"
+license: "CC-BY-SA-4.0"
+description: "Words that agree in Awadhi. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Words that agree"
+  slot_name: "gender and number"
+  slots:
+    "m": "masculine"
+    "f": "feminine"
+    "pl": "plural"
+  entries:
+    "bara": "big"
+    "mor": "my"
+    "tohar": "your"
+    "raha": "was"
+  notes: "इ मछरी बड़ी ह (i machrī baṛī ha) 'this fish is big' beside उ घर बड़ा ह (u ghar baṛā ha) 'that house is big'. The forms of मोर (mōr) follow the Wikipedia article on Awadhi (mōrā, mōrī, mōrē). The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by an Awadhi speaker: please report any mistake."

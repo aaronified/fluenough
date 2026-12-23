@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
 license: "CC-BY-SA-4.0"
-source: "en.wiktionary.org Awadhi entries (CC BY-SA), read 2026-12-10"
+source: "en.wiktionary (entries, translation tables, Awadhi Swadesh list), English Wikipedia Awadhi language (CC BY-SA); Tatoeba (CC BY 2.0 FR); read 2026-12-23"
 theme: "animals"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -50,3 +50,97 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
+  - id: "awa-1316"
+    target: "चिरैया"
+    reading: "ciraiyā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1317"
+    target: "कुतवा"
+    reading: "kutvā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1318"
+    target: "जुँआ"
+    reading: "jum̐ā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1319"
+    target: "साँप"
+    reading: "sām̐p"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1320"
+    target: "जनावर"
+    reading: "janāvar"
+    alt_target: ["जनावरन"]
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "पान्डा सुन्नर जनावरन है।"
+        reading: "pānḍā sunnar janāvran hai."
+        source: "Tatoeba #3628600, CC BY 2.0 FR"
+        bases:
+          - { word: "है", ref: "awa-1242" }
+      - target: "उ जनावर ह।"
+        reading: "u janāvar ha."
+        source: "Tatoeba #3628604, CC BY 2.0 FR"
+        bases:
+          - { word: "उ", ref: "awa-1207" }
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1321"
+    target: "कौआ"
+    reading: "kauā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1322"
+    target: "फ़ाक्ता"
+    reading: "fāktā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1323"
+    target: "रासभ"
+    reading: "rāsabh"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1324"
+    target: "बीरबहूटी"
+    reading: "bīrbahūṭī"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1325"
+    target: "पान्डा"
+    reading: "pānḍā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "पान्डा सुन्नर जनावरन है।"
+        reading: "pānḍā sunnar janāvran hai."
+        source: "Tatoeba #3628600, CC BY 2.0 FR"
+        bases:
+          - { word: "है", ref: "awa-1242" }
+      - target: "पान्डा गाभीन ह।"
+        reading: "pānḍā gābhīn ha."
+        source: "Tatoeba #3627855, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }

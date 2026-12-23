@@ -1,0 +1,19 @@
+schema: 1
+id: "awa-en-grammar-future"
+kind: "layer"
+core: "awa-grammar-future"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Future"
+license: "CC-BY-SA-4.0"
+description: "Future in Awadhi. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Future"
+  slot_name: "person"
+  slots:
+    "1sg": "I will"
+    "3pl": "they will"
+  entries:
+    "deb": "to give"
+    "khavab": "to eat"
+  notes: "तू मोका रकत द्या (tū mōkā rakat dyā), मइँ तोका आज़ादी देबउँ (maim̐ tōkā āzādī dēbaum̐) 'give me your blood, I will give you freedom'; जो जइहैं सो मारउ खइहैं (jō jaihaim̐ sō mārau khaihaim̐) 'those who go will be beaten' (quoted in the Wikipedia article on Awadhi). The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by an Awadhi speaker: please report any mistake."

@@ -1,0 +1,20 @@
+schema: 1
+id: "awa-en-grammar-present-tense"
+kind: "layer"
+core: "awa-grammar-present-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Present tense"
+license: "CC-BY-SA-4.0"
+description: "Present tense in Awadhi. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Present tense"
+  slot_name: "person"
+  slots:
+    "1sg": "I"
+    "3sg": "he, she, it"
+  entries:
+    "karab": "to do"
+    "khavab": "to eat"
+    "hob": "to be"
+  notes: "The present is the -त (-ta) form of the verb with 'to be': मइँ तोहसे पिरेम करत हउँ (maim̐ tōhsē pirēm karat haum̐) 'I love you', ऊ सेब खात है (ū sēb khāt hai) 'he is eating an apple'. Only attested persons are filled. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by an Awadhi speaker: please report any mistake."

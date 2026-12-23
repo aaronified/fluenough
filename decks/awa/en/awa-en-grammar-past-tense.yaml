@@ -1,0 +1,21 @@
+schema: 1
+id: "awa-en-grammar-past-tense"
+kind: "layer"
+core: "awa-grammar-past-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Past tense"
+license: "CC-BY-SA-4.0"
+description: "Past tense in Awadhi. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Past tense"
+  slot_name: "person"
+  slots:
+    "1sg": "I"
+    "3sg": "he, she, it"
+  entries:
+    "deb": "to give"
+    "kahab": "to say"
+    "urab": "to fly"
+    "hob": "to be, to happen"
+  notes: "टाम रकत दिहेस (ṭām rakat dihēs) 'Tom gave blood', मइँ कहेउँ नाहीं (maim̐ kahēum̐ nāhīm̐) 'I did not say'. Some third-person forms end in -एस (-ēs), as in दिहेस (dihēs) and उड़ेस (uṛēs). The subject takes no ने (nē). The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by an Awadhi speaker: please report any mistake."

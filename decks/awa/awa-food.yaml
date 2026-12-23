@@ -1,0 +1,59 @@
+schema: 1
+id: "awa-food"
+part: "core"
+kind: "vocab"
+language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary (entries, translation tables, Awadhi Swadesh list), English Wikipedia Awadhi language (CC BY-SA); Tatoeba (CC BY 2.0 FR); read 2026-12-23"
+theme: "food"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "awa-1293"
+    target: "फल"
+    reading: "phal"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1294"
+    target: "बिआ"
+    reading: "biā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1295"
+    target: "लोन"
+    reading: "lōn"
+    alt_target: ["नोन"]
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1296"
+    target: "दूध"
+    reading: "dūdh"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1297"
+    target: "सेब"
+    reading: "sēb"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "ऊ एक सेब खात है।"
+        reading: "ū ēk sēb khāt hai."
+        source: "Tatoeba #2666581, CC BY 2.0 FR"
+        bases:
+          - { word: "खात", ref: "awa-1225" }
+          - { word: "है", ref: "awa-1242" }
+      - target: "ऊ सेब खात है।"
+        reading: "ū sēb khāt hai."
+        source: "Tatoeba #2666582, CC BY 2.0 FR"
+        bases:
+          - { word: "खात", ref: "awa-1225" }
+          - { word: "है", ref: "awa-1242" }

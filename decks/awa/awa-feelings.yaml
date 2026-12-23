@@ -1,0 +1,106 @@
+schema: 1
+id: "awa-feelings"
+part: "core"
+kind: "vocab"
+language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary (entries, translation tables, Awadhi Swadesh list), English Wikipedia Awadhi language (CC BY-SA); Tatoeba (CC BY 2.0 FR); read 2026-12-23"
+theme: "feelings"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "awa-1358"
+    target: "जिन्नगी"
+    reading: "jinnagī"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "इ मोरी जिन्नगी ह।"
+        reading: "i mōrī jinnagī ha."
+        source: "Tatoeba #3627883, CC BY 2.0 FR"
+        bases:
+          - { word: "इ", ref: "awa-1204" }
+          - { word: "मोरी", ref: "awa-1212" }
+          - { word: "ह", ref: "awa-1242" }
+      - target: "जिन्नगी सुन्नर ह।"
+        reading: "jinnagī sunnar ha."
+        source: "Tatoeba #3627867, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1359"
+    target: "अराम"
+    reading: "arām"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "अराम करा।"
+        reading: "arām karā."
+        source: "Tatoeba #3628199, CC BY 2.0 FR"
+        bases:
+          - { word: "करा", ref: "awa-1112" }
+      - target: "टाम क अराम क जरूरत रही।"
+        reading: "ṭām ka arām ka jarūrat rahī."
+        source: "Tatoeba #3628203, CC BY 2.0 FR"
+        bases:
+          - { word: "टाम", base: "टाम", reading: "ṭām" }
+          - { word: "क", ref: "awa-1106" }
+          - { word: "रही", ref: "awa-1242" }
+  - id: "awa-1360"
+    target: "जरूरत"
+    reading: "jarūrat"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "टाम क पानी क जरूरत रही।"
+        reading: "ṭām ka pānī ka jarūrat rahī."
+        source: "Tatoeba #3628164, CC BY 2.0 FR"
+        bases:
+          - { word: "टाम", base: "टाम", reading: "ṭām" }
+          - { word: "क", ref: "awa-1106" }
+          - { word: "रही", ref: "awa-1242" }
+      - target: "टाम क पानी क जरूरत ह।"
+        reading: "ṭām ka pānī ka jarūrat ha."
+        source: "Tatoeba #3628165, CC BY 2.0 FR"
+        bases:
+          - { word: "टाम", base: "टाम", reading: "ṭām" }
+          - { word: "क", ref: "awa-1106" }
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1361"
+    target: "खुसी"
+    reading: "khusī"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "खुसी का ह?"
+        reading: "khusī kā ha?"
+        source: "Tatoeba #3627811, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1362"
+    target: "अंदेसा"
+    reading: "andēsā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1363"
+    target: "जुर्रति"
+    reading: "jurrati"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1364"
+    target: "छमा"
+    reading: "chamā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }

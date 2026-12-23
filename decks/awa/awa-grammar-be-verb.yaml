@@ -1,0 +1,26 @@
+schema: 1
+id: "awa-grammar-be-verb"
+part: "core"
+kind: "grammar"
+language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences with their aligned English, CC BY 2.0 FR; read 2026-12-23"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["1sg", "3sg", "past-m", "past-f", "past-pl"]
+  entries:
+    - lemma: "होब"
+      key: "hob"
+      reading: "hōb"
+      forms:
+        "1sg": ["अहउँ", "अहइँ"]
+        "3sg": ["ह", "है"]
+        "past-m": "रहा"
+        "past-f": "रही"
+        "past-pl": "रहेन"
+      readings:
+        "1sg": ["ahaum̐", "ahaim̐"]
+        "3sg": ["ha", "hai"]
+        "past-m": "rahā"
+        "past-f": "rahī"
+        "past-pl": "rahēn"
