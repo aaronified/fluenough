@@ -47,3 +47,29 @@ Left for the owner:
 - Branch to delete after merge: `decks/bho-a1-wave1`.
 
 Lessons: batch the Wiktionary wikitext requests, one at a time, long waits between retries; run the fetch detached so a watcher timeout does not kill it.
+
+## 4. Completion pass, 2026-12-23
+
+| PR (decks-live) | Added | Sources | State |
+|---|---|---|---|
+| [#2337](https://github.com/aaronified/fluenough/pull/2337) | 531 cards; 215 grammar cells; 10 of 21 grammar topics | Wiktionary dictionary pack and Swadesh list, Wikipedia tables, 1 Tatoeba example | **Open, not merged**: CI green, review applied; merge refused by the session's permission system |
+| [#2338](https://github.com/aaronified/fluenough/pull/2338) | 72 culture cards, 1 proverb, 12 creators, 5 recommendations, 7 situation sheets | Bhojpuri and English Wikipedia, English Wikiquote | **Open, not merged**: CI green, review applied |
+
+Merge order: #2337, then #2338 (conflict in `docs/review-queue/bho.md` only: keep both blocks).
+
+| B1Progress for `bho` | Before (decks-live index) | With both (computed from the PR heads) |
+|---|---|---|
+| Planned words written | 124 / 2578 (4.8%) | 653 / 2858 (22.8%) |
+| Grammar topics | 0 / 20 | 10 / 21 |
+| Culture | 0 / 72 | 72 / 72 |
+| Stage | alpha | alpha |
+
+The planned total rose because the first wave's lowered word counts were restored.
+
+Gaps:
+
+- **Words.** Wiktionary is used up. Left out: forms composed only from romanisation, compounds whose parts no source glosses, a few doubtful entries.
+- **Grammar not built:** be-verb (no paradigm), gender agreement (romanised only), sound differences, letters, conjuncts, accent marks, compound verbs, subjunctive, passive, conditional, reported speech (no sourced forms).
+- **Proverbs.** Hindi Wiktionary lists about 460 Bhojpuri proverbs with Hindi meanings only. Owner decision: may English meanings be translated from the Hindi ones?
+- **Recommendations.** Wikidata returned 429; Heera Dom, Teg Ali Teg, Kundan Kumar, Ramnath Pandey and Gabarghichor still lack years.
+- **Branches to delete after merge:** `decks/bho-c-words`, `decks/bho-c-culture`.
