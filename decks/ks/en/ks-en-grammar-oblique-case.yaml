@@ -1,0 +1,35 @@
+schema: 1
+id: "ks-en-grammar-oblique-case"
+kind: "layer"
+core: "ks-grammar-oblique-case"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Describing words in the oblique cases"
+license: "CC-BY-SA-4.0"
+description: "Eight describing words in the dative, ergative and ablative, masculine and feminine, one and more than one. Taken from the Wiktionary declension tables. Not yet checked by a Kashmiri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Describing words in the oblique cases"
+  slot_name: "case, gender and number"
+  slots:
+    "dat-msg": "dative, one masculine"
+    "dat-mpl": "dative, masculine, more than one"
+    "dat-fsg": "dative, one feminine"
+    "dat-fpl": "dative, feminine, more than one"
+    "erg-msg": "ergative, one masculine"
+    "erg-mpl": "ergative, masculine, more than one"
+    "erg-fsg": "ergative, one feminine"
+    "erg-fpl": "ergative, feminine, more than one"
+    "abl-msg": "ablative, one masculine"
+    "abl-mpl": "ablative, masculine, more than one"
+    "abl-fsg": "ablative, one feminine"
+    "abl-fpl": "ablative, feminine, more than one"
+  entries:
+    "kashur": "Kashmiri"
+    "or": "healthy"
+    "pron": "old"
+    "tot": "hot"
+    "bod": "big"
+    "nov": "new"
+    "chot": "faded, pale, light"
+    "dor": "strong, or hard"
+  notes: "A describing word before a noun takes the same case as the noun. The dative is used with many postpositions and for 'to someone', the ergative for the one who did something in the past, and the ablative with postpositions such as 'from'. کٲشُر (kạ̄śur), 'Kashmiri', becomes کٲشِرِس (kạ̄śiris) in the dative for one masculine noun and کٲشِرِ (kạ̄śiri) for one feminine noun."

@@ -1,0 +1,61 @@
+# Kashmiri grammar unit past-tense, sentences: example sentences of the Wiktionary (via kaikki.org) entries, unchanged. Readings and IPA come from tools/transcribe.py ks. Not checked by a Kashmiri speaker.
+schema: 1
+id: "ks-grammar-past-tense-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+authors:
+  - { name: "Fluenough contributors" }
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "ks-16000"
+    target: "مےٚ پٔر اَکھ کِتاب"
+    reading: "me pạr akh kitāb"
+    ipa: "me pər akʰ kit̪aːb"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "مےٚ", base: "بہٕ", reading: "bụ" }
+      - { word: "پٔر", base: "پَرُن", reading: "parun" }
+      - { word: "اَکھ", ref: "ks-0007" }
+      - { word: "کِتاب", ref: "ks-3073" }
+    confusables:
+      - { id: "c1", word: "پَرُن", reading: "parun", kind: "word" }
+      - { id: "c2", word: "بہٕ", reading: "bụ", kind: "word" }
+      - { id: "c3", word: "چھُس", reading: "chus", kind: "word" }
+  - id: "ks-16001"
+    target: "سُہ گَو گام روزنہِ"
+    reading: "suh gav gām rōzni"
+    ipa: "suh ɡaʋ ɡaːm roːzni"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "سُہ", ref: "ks-1050" }
+      - { word: "گَو", base: "گَژھُن", reading: "gaċhun" }
+      - { word: "گام", ref: "ks-1307" }
+      - { word: "روزنہِ", base: "روزُن", reading: "rōzun" }
+    confusables:
+      - { id: "c1", word: "گَژھُن", reading: "gaċhun", kind: "word" }
+      - { id: "c2", word: "روزُن", reading: "rōzun", kind: "word" }
+      - { id: "c3", word: "سۄ", reading: "sọ", kind: "word" }
+  - id: "ks-16002"
+    target: "سُہ کَر آو؟ سُہ اوس راتھ آمُت۔"
+    reading: "suh kar āv? suh ōs rāth āmut."
+    ipa: "suh kar aːʋ suh oːs raːt̪ʰ aːmut̪"
+    pos: "phrase"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "سُہ", ref: "ks-1050" }
+      - { word: "کَر", ref: "ks-1003" }
+      - { word: "آو", base: "یُن", reading: "yun" }
+      - { word: "اوس", base: "آسُن", reading: "āsun" }
+      - { word: "راتھ", ref: "ks-1452" }
+      - { word: "آمُت", base: "یُن", reading: "yun" }
+    confusables:
+      - { id: "c1", word: "یُن", reading: "yun", kind: "word" }
+      - { id: "c2", word: "اوسُس", reading: "ōsus", kind: "word" }
+      - { id: "c3", word: "سۄ", reading: "sọ", kind: "word" }
