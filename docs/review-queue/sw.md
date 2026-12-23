@@ -52,3 +52,27 @@ Questions for a Swahili reviewer. See [README](README.md). Rows are removed when
 | sw-2980 | narrow IPA (sw-phonetics) | Wiktionary writes mbwa as [m̩bʷɑ] with a syllabic m, unlike mbuzi [ᵐbuzi]; the rules write [mbʷa]. A syllabic m before ɲ (mnyama) or m (mmoja) has no Wiktionary form and is left plain. Please say whether these are syllabic. | Sonnet SW-160 | 2026-11-27 |
 | sw-1821 | narrow IPA (sw-phonetics) | Wiktionary writes mbwa as [m̩bʷɑ] with a syllabic m, unlike mbuzi [ᵐbuzi]; the rules write [mbʷa]. A syllabic m before ɲ (mnyama) or m (mmoja) has no Wiktionary form and is left plain. Please say whether these are syllabic. | Sonnet SW-160 | 2026-11-27 |
 | course-wide | recommendations | meaning | decks/recommendations/sw.yaml holds the 6 works, each written only from its English Wikipedia page (tags unreviewed): Are the briefings and quiz answers right, and are the levels fair? Malaika is dated 1945 as the English Wikipedia page gives it, though its authorship is disputed: is that year right? | Sonnet deck coder | 2026-12-17 |
+
+## Facet rows (add new rows to this table)
+
+| card id | unit | facet | concern (optional) | raised by | date |
+|---|---|---|---|---|---|
+| sw-11062 | sw-culture-3 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11063 | sw-culture-3 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11078 | sw-culture-3 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11085 | sw-culture-4 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11088 | sw-culture-4 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11096 | sw-culture-4 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11118 | sw-culture-6 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11125 | sw-culture-6 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11130 | sw-culture-6 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11091 | sw-culture-4 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11034 | sw-culture-2 | meaning | the English sentence is about githeri, a Kenyan dish; confirm kande names the same food | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11033 | sw-culture-2 | word | the Swahili title is andazi while the English article is headed mandazi | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11032 | sw-culture-2 | meaning | the English first sentence is long and lists names from many countries | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11059 | sw-culture-2 | meaning | the English sentence only says it is a Swahili phrase and does not say what it means | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11023 | sw-culture-1 | word | the title keeps the article's place qualifier after the comma | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11024 | sw-culture-1 | word | the title keeps the article's place qualifier after the comma | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11119 | sw-culture-6 | meaning | the English sentence says she serves since 2021, which can go out of date | Sonnet builder (sw culture) | 2026-12-23 |
+| sw-11133 | sw-culture-6 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet reviewer (sw culture) | 2026-12-23 |
+| sw-11134 | sw-culture-6 | ipa | the Swahili spelling rules were applied to a name with a non-Swahili spelling | Sonnet reviewer (sw culture) | 2026-12-23 |
