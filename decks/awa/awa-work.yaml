@@ -1,0 +1,42 @@
+schema: 1
+id: "awa-work"
+part: "core"
+kind: "vocab"
+language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary (entries, translation tables, Awadhi Swadesh list), English Wikipedia Awadhi language (CC BY-SA); Tatoeba (CC BY 2.0 FR); read 2026-12-23"
+theme: "work"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "awa-1356"
+    target: "किसान"
+    reading: "kisān"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "कछू किसान रहेन, कछू सिकारी रहेन।"
+        reading: "kachū kisān rahēn, kachū sikārī rahēn."
+        source: "Tatoeba #3628705, CC BY 2.0 FR"
+        bases:
+          - { word: "रहेन", ref: "awa-1242" }
+  - id: "awa-1357"
+    target: "सिकारी"
+    reading: "sikārī"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "टाम सिकारी ह।"
+        reading: "ṭām sikārī ha."
+        source: "Tatoeba #3628702, CC BY 2.0 FR"
+        bases:
+          - { word: "टाम", base: "टाम", reading: "ṭām" }
+          - { word: "ह", ref: "awa-1242" }
+      - target: "कछू किसान रहेन, कछू सिकारी रहेन।"
+        reading: "kachū kisān rahēn, kachū sikārī rahēn."
+        source: "Tatoeba #3628705, CC BY 2.0 FR"
+        bases:
+          - { word: "रहेन", ref: "awa-1242" }

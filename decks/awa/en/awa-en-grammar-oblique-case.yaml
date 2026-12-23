@@ -1,0 +1,21 @@
+schema: 1
+id: "awa-en-grammar-oblique-case"
+kind: "layer"
+core: "awa-grammar-oblique-case"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronoun cases"
+license: "CC-BY-SA-4.0"
+description: "Pronoun cases in Awadhi. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Pronoun cases"
+  slot_name: "case"
+  slots:
+    "dir": "subject"
+    "obl": "before a postposition (oblique)"
+    "gen": "possessive"
+    "dat": "to or for (dative)"
+  entries:
+    "mai": "I"
+    "ham": "we"
+  notes: "From the first-person pronoun table of the Wikipedia article on the Awadhi language. Where it gives two forms, both are accepted. The table has no agent form: Awadhi has no agentive postposition. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by an Awadhi speaker: please report any mistake."

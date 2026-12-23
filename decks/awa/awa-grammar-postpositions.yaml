@@ -1,0 +1,71 @@
+schema: 1
+id: "awa-grammar-postpositions"
+part: "core"
+kind: "grammar"
+language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
+license: "CC-BY-SA-4.0"
+source: "Tatoeba sentences with their aligned English, CC BY 2.0 FR; read 2026-12-23"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["of", "in", "from", "on"]
+  entries:
+    - lemma: "टाम"
+      key: "tom"
+      reading: "ṭām"
+      forms:
+        "of": "टाम क"
+        "in": null
+        "from": null
+        "on": null
+      readings:
+        "of": "ṭām ka"
+    - lemma: "पानी"
+      key: "pani"
+      reading: "pānī"
+      forms:
+        "of": "पानी क"
+        "in": null
+        "from": null
+        "on": null
+      readings:
+        "of": "pānī ka"
+    - lemma: "चीन"
+      key: "chin"
+      reading: "cīn"
+      forms:
+        "of": null
+        "in": "चीन मा"
+        "from": null
+        "on": null
+      readings:
+        "in": "cīn mā"
+    - lemma: "कनाडा"
+      key: "kanada"
+      reading: "kanāḍā"
+      forms:
+        "of": null
+        "in": "कनाडा माँ"
+        "from": null
+        "on": null
+      readings:
+        "in": "kanāḍā mām̐"
+    - lemma: "दक्खिन"
+      key: "dakkhin"
+      reading: "dakkhin"
+      forms:
+        "of": null
+        "in": null
+        "from": "दक्खिन स"
+        "on": null
+      readings:
+        "from": "dakkhin sa"
+    - lemma: "हइदराबाद"
+      key: "haidarabad"
+      reading: "haidrābād"
+      forms:
+        "of": null
+        "in": null
+        "from": null
+        "on": "हइदराबाद प"
+      readings:
+        "on": "haidrābād pa"

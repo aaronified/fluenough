@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
 license: "CC-BY-SA-4.0"
-source: "en.wiktionary.org Awadhi entries (CC BY-SA), read 2026-12-10"
+source: "en.wiktionary (entries, translation tables, Awadhi Swadesh list), English Wikipedia Awadhi language (CC BY-SA); Tatoeba (CC BY 2.0 FR); read 2026-12-23"
 theme: "places"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -25,6 +25,85 @@ cards:
   - id: "awa-1155"
     target: "नैहर"
     reading: "naihar"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1348"
+    target: "बजार"
+    reading: "bajār"
+    alt_target: ["बाजार"]
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "बाजार बड़ा ह।"
+        reading: "bājār baṛā ha."
+        source: "Tatoeba #3628243, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1349"
+    target: "ठउर"
+    reading: "ṭhaur"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "का सुन्नर ठउर ह!"
+        reading: "kā sunnar ṭhaur ha!"
+        source: "Tatoeba #3628623, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }
+      - target: "इ ठउर सुन्नर ह।"
+        reading: "i ṭhaur sunnar ha."
+        source: "Tatoeba #3628624, CC BY 2.0 FR"
+        bases:
+          - { word: "इ", ref: "awa-1204" }
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1350"
+    target: "देस"
+    reading: "dēs"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "सुन्नर देस ह।"
+        reading: "sunnar dēs ha."
+        source: "Tatoeba #3629999, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }
+      - target: "जापान सुन्नर देस ह।"
+        reading: "jāpān sunnar dēs ha."
+        source: "Tatoeba #3630000, CC BY 2.0 FR"
+        bases:
+          - { word: "जापान", base: "जापान", reading: "jāpān" }
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1351"
+    target: "दुकान"
+    reading: "dukān"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1352"
+    target: "इस्कूल"
+    reading: "iskūl"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "ई इस्कूल है।"
+        reading: "ī iskūl hai."
+        source: "Tatoeba #3380680, CC BY 2.0 FR"
+        bases:
+          - { word: "है", ref: "awa-1242" }
+  - id: "awa-1353"
+    target: "परोस"
+    reading: "parōs"
     pos: "noun"
     tags: ["unreviewed"]
     notes:

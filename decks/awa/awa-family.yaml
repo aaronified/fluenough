@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
 license: "CC-BY-SA-4.0"
-source: "en.wiktionary.org Awadhi entries (CC BY-SA), read 2026-12-10"
+source: "en.wiktionary (entries, translation tables, Awadhi Swadesh list), English Wikipedia Awadhi language (CC BY-SA); Tatoeba (CC BY 2.0 FR); read 2026-12-23"
 theme: "family"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -36,3 +36,61 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
+  - id: "awa-1218"
+    target: "मेहारू"
+    reading: "mēhārū"
+    alt_target: ["मेहरवा", "इस्तिरी"]
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1219"
+    target: "भतेरा"
+    reading: "bhatērā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1220"
+    target: "जना"
+    reading: "janā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1221"
+    target: "मनई"
+    reading: "manaī"
+    alt_target: ["अदमी"]
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1222"
+    target: "चाचा"
+    reading: "cācā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1223"
+    target: "मामा"
+    reading: "māmā"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1224"
+    target: "बिटियन"
+    reading: "biṭiyan"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "मोरी दुइ बिटियन ह।"
+        reading: "mōrī dui biṭiyan ha."
+        source: "Tatoeba #3628210, CC BY 2.0 FR"
+        bases:
+          - { word: "मोरी", ref: "awa-1212" }
+          - { word: "ह", ref: "awa-1242" }

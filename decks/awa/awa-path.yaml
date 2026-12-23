@@ -11,11 +11,14 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words. Nine small word units
-# that Wiktionary's Awadhi entries could fill are written too (56 cards). Every
-# other unit is planned, so the course teaches each as "Coming" until its
+# Written: the phrasebook, the first words, the word units that Wiktionary,
+# Wikipedia and Tatoeba could fill, and eight grammar units. Every other unit is
+# planned, so the course teaches each as "Coming" until its
 # deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
+#
+# No ergative: the past takes no ने (English Wikipedia, "Awadhi language"), so
+# the past unit has no ergative topic.
 #
 # From the scheme, for this language: Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Awadhi.
 #
@@ -27,7 +30,7 @@ schema: 1
 kind: "path"
 id: "awa-path"
 language: "awa"
-description: "Awadhi: the planned path to B1. Written so far: the phrasebook, the first words and nine small word units from Wiktionary's Awadhi entries."
+description: "Awadhi: the path to B1. Written so far: the phrasebook, the first words, and the word and grammar units that Wiktionary, Wikipedia and Tatoeba could fill."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -38,19 +41,20 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Awadhi showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Awadhi showing sound differences" } }
-  - planned: { id: "awa-questions", theme: "questions", words: 12 }
+  - decks: ["awa-questions", "*"]
+    words: 12
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Awadhi on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Awadhi on the theme yes, no and questions" } }
   - decks: ["awa-pronouns", "*"]
-    words: 8
+    words: 36
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Awadhi on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Awadhi on the theme pronouns and people words" } }
   - decks: ["awa-family", "*"]
-    words: 4
+    words: 27
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Awadhi on the theme family" } }
     reading_passages:
@@ -81,55 +85,63 @@ units:
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Awadhi on the theme talking about yourself" } }
   - decks: ["awa-everyday-verbs", "*"]
-    words: 7
+    words: 36
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Awadhi on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Awadhi on the theme everyday verbs" } }
   - decks: ["awa-adverbs", "*"]
-    words: 4
+    words: 54
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Awadhi on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Awadhi on the theme adverbs" } }
-  - planned: { id: "awa-quantities", theme: "quantities", words: 33 }
+  - decks: ["awa-quantities", "*"]
+    words: 33
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Awadhi on the theme quantities" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Awadhi on the theme quantities" } }
-  - planned: { id: "awa-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["awa-grammar-be-verb"]
+    words: 0
+    grammar: ["be-verb"]
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short spoken passage in Awadhi showing be verb" } }
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Awadhi showing be verb" } }
   - decks: ["awa-describing", "*"]
-    words: 7
+    words: 43
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Awadhi on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Awadhi on the theme describing things and feelings" } }
   - decks: ["awa-time", "*"]
-    words: 4
+    words: 19
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Awadhi on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Awadhi on the theme time" } }
-  - planned: { id: "awa-location", theme: "location", words: 15 }
+  - decks: ["awa-location", "*"]
+    words: 15
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Awadhi on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Awadhi on the theme location" } }
-  - planned: { id: "awa-grammar-postpositions", grammar: ["postpositions"] }
+  - decks: ["awa-grammar-postpositions"]
+    words: 0
+    grammar: ["postpositions"]
     listening_passages:
       - { id: "grammar-postpositions-heard", text: { "en": "A short spoken passage in Awadhi showing postpositions" } }
     reading_passages:
       - { id: "grammar-postpositions-text", text: { "en": "A short written text in Awadhi showing postpositions" } }
-  - planned: { id: "awa-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["awa-more-verbs", "*"]
+    words: 35
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Awadhi on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Awadhi on the theme more verbs" } }
-  - planned: { id: "awa-work", theme: "work", words: 21 }
+  - decks: ["awa-work", "*"]
+    words: 21
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Awadhi on the theme work" } }
     reading_passages:
@@ -139,12 +151,15 @@ units:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Awadhi on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Awadhi on the theme tens and big numbers" } }
-  - planned: { id: "awa-food", theme: "food", words: 69 }
+  - decks: ["awa-food", "*"]
+    words: 69
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Awadhi on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Awadhi on the theme food" } }
-  - planned: { id: "awa-grammar-gender-agreement", grammar: ["gender-agreement"] }
+  - decks: ["awa-grammar-gender-agreement"]
+    words: 0
+    grammar: ["gender-agreement"]
     listening_passages:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short spoken passage in Awadhi showing gender agreement" } }
     reading_passages:
@@ -164,7 +179,9 @@ units:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Awadhi on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Awadhi on the theme directions" } }
-  - planned: { id: "awa-grammar-present", grammar: ["present-tense"] }
+  - decks: ["awa-grammar-present-tense"]
+    words: 0
+    grammar: ["present-tense"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Awadhi showing present tense" } }
     reading_passages:
@@ -174,24 +191,27 @@ units:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Awadhi on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Awadhi on the theme transport" } }
-  - planned: { id: "awa-body", theme: "body", words: 30 }
+  - decks: ["awa-body", "*"]
+    words: 30
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Awadhi on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Awadhi on the theme body" } }
   - decks: ["awa-places", "*"]
-    words: 3
+    words: 46
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Awadhi on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Awadhi on the theme places" } }
   - decks: ["awa-things", "*"]
-    words: 13
+    words: 42
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Awadhi on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Awadhi on the theme things" } }
-  - planned: { id: "awa-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["awa-grammar-imperative"]
+    words: 0
+    grammar: ["imperative"]
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Awadhi showing imperative" } }
     reading_passages:
@@ -207,7 +227,7 @@ units:
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Awadhi on the theme clothes" } }
   - decks: ["awa-animals", "*"]
-    words: 6
+    words: 32
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Awadhi on the theme animals" } }
     reading_passages:
@@ -228,12 +248,15 @@ units:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Awadhi on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Awadhi on the theme calendar" } }
-  - planned: { id: "awa-festivals", theme: "festivals", words: 41 }
+  - decks: ["awa-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Awadhi on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Awadhi on the theme festivals" } }
-  - planned: { id: "awa-grammar-past", grammar: ["past-tense", "ergative-agreement"] }
+  - decks: ["awa-grammar-past-tense"]
+    words: 0
+    grammar: ["past-tense"]
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Awadhi showing past tense, ergative agreement" } }
     reading_passages:
@@ -253,7 +276,9 @@ units:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Awadhi on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Awadhi on the theme eating out" } }
-  - planned: { id: "awa-grammar-future", grammar: ["future"] }
+  - decks: ["awa-grammar-future"]
+    words: 0
+    grammar: ["future"]
     listening_passages:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Awadhi showing future" } }
     reading_passages:
@@ -268,17 +293,21 @@ units:
       - { id: "help-heard", text: { "en": "A short spoken passage in Awadhi on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Awadhi on the theme help" } }
-  - planned: { id: "awa-school", theme: "school", words: 57 }
+  - decks: ["awa-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Awadhi on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Awadhi on the theme school" } }
-  - planned: { id: "awa-grammar-oblique-case", grammar: ["oblique-case"] }
+  - decks: ["awa-grammar-oblique-case"]
+    words: 0
+    grammar: ["oblique-case"]
     listening_passages:
       - { id: "grammar-oblique-case-heard", text: { "en": "A short spoken passage in Awadhi showing oblique case" } }
     reading_passages:
       - { id: "grammar-oblique-case-text", text: { "en": "A short written text in Awadhi showing oblique case" } }
-  - planned: { id: "awa-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["awa-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Awadhi on the theme hobbies" } }
     reading_passages:
@@ -308,12 +337,14 @@ units:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Awadhi on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Awadhi on the theme phone" } }
-  - planned: { id: "awa-journey", theme: "journey", words: 62 }
+  - decks: ["awa-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Awadhi on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Awadhi on the theme journey" } }
-  - planned: { id: "awa-nature", theme: "nature", words: 56 }
+  - decks: ["awa-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Awadhi on the theme nature" } }
     reading_passages:
@@ -344,7 +375,8 @@ units:
       - { id: "health-heard", text: { "en": "A short spoken passage in Awadhi on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Awadhi on the theme health" } }
-  - planned: { id: "awa-feelings", theme: "feelings", words: 62 }
+  - decks: ["awa-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Awadhi on the theme feelings" } }
     reading_passages:
@@ -374,7 +406,8 @@ units:
       - { id: "services-heard", text: { "en": "A short spoken passage in Awadhi on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Awadhi on the theme services" } }
-  - planned: { id: "awa-government", theme: "government", words: 46 }
+  - decks: ["awa-government", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Awadhi on the theme government" } }
     reading_passages:
@@ -469,7 +502,8 @@ units:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Awadhi on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Awadhi on the theme story actions" } }
-  - planned: { id: "awa-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["awa-abstract-words", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Awadhi on the theme ideas and values" } }
     reading_passages:

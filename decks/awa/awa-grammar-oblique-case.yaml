@@ -1,0 +1,37 @@
+schema: 1
+id: "awa-grammar-oblique-case"
+part: "core"
+kind: "grammar"
+language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
+license: "CC-BY-SA-4.0"
+source: "English Wikipedia, Awadhi language (dump read 2026-12-23), CC BY-SA"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["dir", "obl", "gen", "dat"]
+  entries:
+    - lemma: "मै"
+      key: "mai"
+      reading: "mai"
+      forms:
+        "dir": "मै"
+        "obl": ["महि", "मो"]
+        "gen": "मोर"
+        "dat": ["मइका", "मोका"]
+      readings:
+        "dir": "mai"
+        "obl": ["mahi", "mō"]
+        "gen": "mōr"
+        "dat": ["maikā", "mōkā"]
+    - lemma: "हम"
+      key: "ham"
+      reading: "ham"
+      forms:
+        "dir": "हम"
+        "obl": "हम"
+        "gen": "हमार"
+        "dat": ["हमै", "हमका"]
+      readings:
+        "dir": "ham"
+        "obl": "ham"
+        "gen": "hamār"
+        "dat": ["hamai", "hamkā"]

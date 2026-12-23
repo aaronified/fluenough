@@ -1,0 +1,25 @@
+schema: 1
+id: "awa-en-grammar-postpositions"
+kind: "layer"
+core: "awa-grammar-postpositions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "A noun with a postposition"
+license: "CC-BY-SA-4.0"
+description: "A noun with a postposition in Awadhi. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "A noun with a postposition"
+  slot_name: "postposition"
+  slots:
+    "of": "of क"
+    "in": "in मा / माँ"
+    "from": "from स"
+    "on": "on प"
+  entries:
+    "tom": "Tom"
+    "pani": "water"
+    "chin": "China"
+    "kanada": "Canada"
+    "dakkhin": "the south"
+    "haidarabad": "Hyderabad"
+  notes: "Only the combinations Tatoeba's sentences attest are filled. क also marks the person who needs or likes something: टाम क पानी क जरूरत ह 'Tom needs water'. The Wikipedia article on Awadhi notes that the locative is माँ and that there is no agentive postposition. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by an Awadhi speaker: please report any mistake."

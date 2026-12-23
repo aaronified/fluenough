@@ -1,0 +1,19 @@
+schema: 1
+id: "awa-en-government"
+kind: "layer"
+core: "awa-government"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Government: offices, forms, laws and elections"
+license: "CC-BY-SA-4.0"
+description: "Government: offices, forms, laws and elections: Awadhi words from Wiktionary, Wikipedia and Tatoeba. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "awa-1378":
+    native: "rule, reign"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3630132 (CC BY 2.0 FR); the meaning is taken from their aligned English; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+  "awa-1379":
+    native: "king"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: the Awadhi translation in English Wiktionary's entry 'king' (dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."

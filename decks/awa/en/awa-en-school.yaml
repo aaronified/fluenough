@@ -1,0 +1,30 @@
+schema: 1
+id: "awa-en-school"
+kind: "layer"
+core: "awa-school"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "School"
+license: "CC-BY-SA-4.0"
+description: "School: Awadhi words from Wiktionary, Wikipedia and Tatoeba. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "awa-1354":
+    native: "language"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3628684, #3628686, #3628695 (CC BY 2.0 FR); the meaning is taken from their aligned English; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+    examples:
+      "मोका मोरी भाखा पसन्द ह।":
+        native: "I like my language."
+      "अंग्रेजी भाखा ह।":
+        native: "English is a language."
+  "awa-1355":
+    native: "English (language)"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3628686, #3628691 (CC BY 2.0 FR); the meaning is taken from their aligned English; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
+    examples:
+      "अंग्रेजी भाखा ह।":
+        native: "English is a language."
+  "awa-1382":
+    native: "answer"
+    notes:
+      "n1": "Sourced: Tatoeba sentences #3949956 (CC BY 2.0 FR); the meaning is taken from their aligned English; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."

@@ -1,0 +1,51 @@
+schema: 1
+id: "awa-school"
+part: "core"
+kind: "vocab"
+language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary (entries, translation tables, Awadhi Swadesh list), English Wikipedia Awadhi language (CC BY-SA); Tatoeba (CC BY 2.0 FR); read 2026-12-23"
+theme: "school"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "awa-1354"
+    target: "भाखा"
+    reading: "bhākhā"
+    alt_target: ["भाषा"]
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "मोका मोरी भाखा पसन्द ह।"
+        reading: "mōkā mōrī bhākhā pasand ha."
+        source: "Tatoeba #3628684, CC BY 2.0 FR"
+        bases:
+          - { word: "मोका", ref: "awa-1100" }
+          - { word: "मोरी", ref: "awa-1212" }
+          - { word: "ह", ref: "awa-1242" }
+      - target: "अंग्रेजी भाखा ह।"
+        reading: "aṅgrējī bhākhā ha."
+        source: "Tatoeba #3628686, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1355"
+    target: "अंग्रेजी"
+    reading: "aṅgrējī"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "अंग्रेजी भाखा ह।"
+        reading: "aṅgrējī bhākhā ha."
+        source: "Tatoeba #3628686, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1382"
+    target: "जवाब"
+    reading: "javāb"
+    pos: "noun"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }

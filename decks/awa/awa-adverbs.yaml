@@ -4,7 +4,7 @@ part: "core"
 kind: "vocab"
 language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
 license: "CC-BY-SA-4.0"
-source: "en.wiktionary.org Awadhi entries (CC BY-SA), read 2026-12-10"
+source: "en.wiktionary (entries, translation tables, Awadhi Swadesh list), English Wikipedia Awadhi language (CC BY-SA); Tatoeba (CC BY 2.0 FR); read 2026-12-23"
 theme: "adverbs"
 tags: ["beginner", "unreviewed"]
 cards:
@@ -36,3 +36,101 @@ cards:
     tags: ["unreviewed"]
     notes:
       - { id: "n1", kind: "note" }
+  - id: "awa-1244"
+    target: "बहुत"
+    reading: "bahut"
+    alt_target: ["ढेर", "बहोत"]
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1245"
+    target: "नाई"
+    reading: "nāī"
+    alt_target: ["नहीं"]
+    pos: "particle"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1246"
+    target: "हमेसा"
+    reading: "hamēsā"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1247"
+    target: "फुन"
+    reading: "phun"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "फुन का?"
+        reading: "phun kā?"
+        source: "Tatoeba #3627683, CC BY 2.0 FR"
+      - target: "फुन का भवा?"
+        reading: "phun kā bhavā?"
+        source: "Tatoeba #3627685, CC BY 2.0 FR"
+        bases:
+          - { word: "भवा", ref: "awa-1242" }
+  - id: "awa-1248"
+    target: "सचमुच"
+    reading: "sacmuc"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "सचमुच सुन्नर ह।"
+        reading: "sacmuc sunnar ha."
+        source: "Tatoeba #3628003, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1249"
+    target: "ज्यादा"
+    reading: "jyādā"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1250"
+    target: "कम"
+    reading: "kam"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+  - id: "awa-1251"
+    target: "बाहेर"
+    reading: "bāhēr"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "बाहेर अँधियारा ह।"
+        reading: "bāhēr am̐dhiyārā ha."
+        source: "Tatoeba #3628194, CC BY 2.0 FR"
+        bases:
+          - { word: "ह", ref: "awa-1242" }
+  - id: "awa-1252"
+    target: "पाछे"
+    reading: "pāchē"
+    pos: "adv"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    examples:
+      - target: "ओकरे पाछे का भवा?"
+        reading: "ōkrē pāchē kā bhavā?"
+        source: "Tatoeba #3630075, CC BY 2.0 FR"
+        bases:
+          - { word: "भवा", ref: "awa-1242" }
+      - target: "ओकरे पाछे उ घर गएस।"
+        reading: "ōkrē pāchē u ghar gaēs."
+        source: "Tatoeba #3630076, CC BY 2.0 FR"
+        bases:
+          - { word: "उ", ref: "awa-1207" }
+          - { word: "गएस", base: "जाब", reading: "jāb" }

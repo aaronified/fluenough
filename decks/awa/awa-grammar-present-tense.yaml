@@ -1,0 +1,35 @@
+schema: 1
+id: "awa-grammar-present-tense"
+part: "core"
+kind: "grammar"
+language: { code: "awa", iso639_3: "awa", name: "Awadhi", script: "devanagari", tts: "hi-IN", icon: "अव" }
+license: "CC-BY-SA-4.0"
+source: "English Wiktionary (translation table of 'I love you') and Tatoeba sentences with their aligned English, CC BY 2.0 FR; read 2026-12-23"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["1sg", "3sg"]
+  entries:
+    - lemma: "करब"
+      key: "karab"
+      reading: "karab"
+      forms:
+        "1sg": "करत हउँ"
+        "3sg": null
+      readings:
+        "1sg": "karat haum̐"
+    - lemma: "खावब"
+      key: "khavab"
+      reading: "khāvab"
+      forms:
+        "1sg": null
+        "3sg": "खात है"
+      readings:
+        "3sg": "khāt hai"
+    - lemma: "होब"
+      key: "hob"
+      reading: "hōb"
+      forms:
+        "1sg": null
+        "3sg": "होत ह"
+      readings:
+        "3sg": "hōt ha"

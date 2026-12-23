@@ -1,0 +1,15 @@
+schema: 1
+id: "awa-en-quantities"
+kind: "layer"
+core: "awa-quantities"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "How much and how many"
+license: "CC-BY-SA-4.0"
+description: "How much and how many: Awadhi words from Wiktionary, Wikipedia and Tatoeba. Not yet checked by an Awadhi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "awa-1253":
+    native: "few; a little"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: English Wiktionary Awadhi Swadesh list (Module:Swadesh/data/awa, item 20; dump read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables), not the source's; not checked by a native speaker."
