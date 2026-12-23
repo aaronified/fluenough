@@ -5,77 +5,37 @@ kind: "grammar"
 language: { code: "lus", iso639_3: "lus", name: "Mizo", script: "latin", icon: "M" }
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
-source: "English Wiktionary (Mizo pronoun, determiner and noun entries: the plural forms they give) and, for mipa and naupang, English Wikipedia, \"Mizo language\" (both CC BY-SA)"
+source: "English Wiktionary (Mizo pronoun entries, clitic and free forms) (CC BY-SA)"
 pattern:
-  slots: ["singular", "plural"]
+  slots: ["short", "free"]
   entries:
-    - lemma: "ka"
-      key: "ka"
+    - lemma: "I"
+      key: "i-sg"
       forms:
-        "singular": "ka"
-        "plural": "kan"
-    - lemma: "i"
-      key: "i"
+        "short": "ka"
+        "free": "kei"
+    - lemma: "you"
+      key: "you-sg"
       forms:
-        "singular": "i"
-        "plural": "in"
-    - lemma: "a"
-      key: "a"
+        "short": "i"
+        "free": "nang"
+    - lemma: "he, she, it"
+      key: "he"
       forms:
-        "singular": "a"
-        "plural": "an"
-    - lemma: "kei"
-      key: "kei"
+        "short": "a"
+        "free": "ani"
+    - lemma: "we"
+      key: "we"
       forms:
-        "singular": "kei"
-        "plural": "keini"
-    - lemma: "nang"
-      key: "nang"
+        "short": "kan"
+        "free": "keini"
+    - lemma: "you all"
+      key: "you-pl"
       forms:
-        "singular": "nang"
-        "plural": "nangni"
-    - lemma: "ani"
-      key: "ani"
+        "short": "in"
+        "free": "nangni"
+    - lemma: "they"
+      key: "they"
       forms:
-        "singular": "ani"
-        "plural": "anni"
-    - lemma: "kha"
-      key: "kha"
-      forms:
-        "singular": "kha"
-        "plural": "khâng"
-    - lemma: "khi"
-      key: "khi"
-      forms:
-        "singular": "khi"
-        "plural": "khîng"
-    - lemma: "khu"
-      key: "khu"
-      forms:
-        "singular": "khu"
-        "plural": "khûng"
-    - lemma: "saw"
-      key: "saw"
-      forms:
-        "singular": "saw"
-        "plural": "sâwng"
-    - lemma: "chu"
-      key: "chu"
-      forms:
-        "singular": "chu"
-        "plural": "chûng"
-    - lemma: "mipa"
-      key: "mipa"
-      forms:
-        "singular": "mipa"
-        "plural": ["mipate", "mipaho"]
-    - lemma: "naupang"
-      key: "naupang"
-      forms:
-        "singular": "naupang"
-        "plural": ["naupangte", "naupangho"]
-    - lemma: "vok"
-      key: "vok"
-      forms:
-        "singular": "vok"
-        "plural": "vokte"
+        "short": "an"
+        "free": "anni"

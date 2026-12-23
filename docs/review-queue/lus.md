@@ -33,7 +33,6 @@ Facets a deck builder doubts, for a Mizo reviewer. See [README](README.md). Rows
 | lus-2091 | more-verbs | meaning | taken from the translation table of English "dismiss", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2092 | more-verbs | meaning | taken from the translation table of English "dismiss", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2132 | groceries | meaning | taken from the unreviewed Mizo test wiki on Incubator | Sonnet builder (lus words) | 2026-12-23 |
-| lus-2138 | transport | meaning | taken from the translation table of English "airport", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2140 | transport | meaning | taken from the translation table of English "airport", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2142 | transport | meaning | taken from the unreviewed Mizo test wiki on Incubator | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2143 | body | meaning | taken from the translation table of English "cheek", so the sense may not be the common one | Sonnet builder (lus words) | 2026-12-23 |
