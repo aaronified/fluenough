@@ -1,0 +1,69 @@
+# Quechua situation sheets (#724, #1145): lists of card ids, never card text. Every id is a card of a Quechua deck, whose words come from Wiktionary.
+schema: 1
+id: "qu-situations"
+name: "Quechua situations"
+kind: situations
+language: { code: qu, iso639_3: que, name: Quechua, script: latin, tts: qu-PE, icon: "Qu" }
+license: "CC-BY-SA-4.0"
+description: "Key phrases and words for everyday moments. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Greetings and basics" }
+    phrases: ["qu-0011", "qu-0012", "qu-0013", "qu-0014", "qu-0015", "qu-0016", "qu-0017", "qu-0018", "qu-0019", "qu-0030"]
+    words: ["qu-0001", "qu-0002", "qu-0003", "qu-0004"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Taxi" }
+    phrases: ["qu-0026", "qu-0027"]
+    words: ["qu-0266", "qu-0271", "qu-0259", "qu-0260", "qu-0261", "qu-0298", "qu-0037", "qu-0038"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    phrases: ["qu-0018"]
+    words: ["qu-0256", "qu-0257", "qu-0258", "qu-0034", "qu-0108", "qu-0109", "qu-0132", "qu-0133"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Eating out" }
+    phrases: ["qu-0018"]
+    words: ["qu-0227", "qu-0228", "qu-0232", "qu-0233", "qu-0229", "qu-0230", "qu-0005", "qu-0085", "qu-0086"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "At the doctor" }
+    phrases: ["qu-0028", "qu-0020"]
+    words: ["qu-0273", "qu-0286", "qu-0280", "qu-0281", "qu-0282", "qu-0289", "qu-0201", "qu-0204"]
+  - id: "traffic"
+    icon: "traffic"
+    title: { en: "Directions" }
+    phrases: ["qu-0026", "qu-0027"]
+    words: ["qu-0259", "qu-0260", "qu-0261", "qu-0262", "qu-0263", "qu-0264", "qu-0265", "qu-0271", "qu-0272"]
+  - id: "rail"
+    icon: "rail"
+    title: { en: "Trains and transport" }
+    phrases: ["qu-0026", "qu-0027"]
+    words: ["qu-0267", "qu-0266", "qu-0268", "qu-0269", "qu-0270", "qu-0035", "qu-0039"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "A place to sleep" }
+    phrases: ["qu-0026"]
+    words: ["qu-0311", "qu-0333", "qu-0334", "qu-0338", "qu-0341", "qu-0087", "qu-0168"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Emergencies" }
+    phrases: ["qu-0028", "qu-0027"]
+    words: ["qu-0221", "qu-0197", "qu-0201", "qu-0204", "qu-0328"]
+  - id: "school"
+    icon: "school"
+    title: { en: "School" }
+    phrases: ["qu-0020", "qu-0021"]
+    words: ["qu-0217", "qu-0218", "qu-0312", "qu-0313", "qu-0314", "qu-0092", "qu-0102", "qu-0103"]
+  - id: "work"
+    icon: "work"
+    title: { en: "Work" }
+    words: ["qu-0216", "qu-0217", "qu-0219", "qu-0220", "qu-0221", "qu-0222", "qu-0107"]
+  - id: "travel"
+    icon: "travel"
+    title: { en: "Travel" }
+    phrases: ["qu-0026", "qu-0029"]
+    words: ["qu-0298", "qu-0300", "qu-0301", "qu-0302", "qu-0303", "qu-0310", "qu-0271", "qu-0272", "qu-0083", "qu-0084"]

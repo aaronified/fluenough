@@ -380,3 +380,9 @@ Facets a deck builder doubts, for a Quechua reviewer. See [README](README.md). R
 | qu-1354 | qu-health | word | rinri is the Ayacucho form of ninri, which the course already has; kept because two compounds use it. | Sonnet reviewer (PR 2361) | 2026-12-23 |
 | qu-1143 | qu-nature | word | soqso has o with no q: not the official three-vowel spelling (likely suqsu); please confirm. | Sonnet reviewer (PR 2361) | 2026-12-23 |
 | qu-1636 | qu-agriculture | word | qorachasqa is not the official three-vowel spelling (likely qurachasqa); please confirm. | Sonnet reviewer (PR 2361) | 2026-12-23 |
+| qu-5014 | qu-culture-1 | word | The Wikipedia title carries llaqta; unsure this is how the site is named | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-5038 | qu-culture-3 | word | Spelling from the Quechua Wikipedia title; may not be the Cusco form | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-5041 | qu-culture-3 | word | Spelling from the Quechua Wikipedia title; may not be the Cusco form | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-5049 | qu-culture-3 | word | Wikipedia species title; unsure speakers say Antikuna | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-5072 | qu-proverbs-1 | word | Spelling suwa and qilla follows the Quechua Wikipedia; the English source writes sua and qhilla | Sonnet builder (qu culture) | 2026-12-23 |
+| qu-0025 | qu-phrasebook | meaning | Glossed how much, but Wiktionary and qu-questions give hayk'aq as when | Sonnet builder (qu culture) | 2026-12-23 |
