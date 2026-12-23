@@ -185,11 +185,9 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-7627 | abstract-words | meaning | several dictionary senses; the gloss 'evil, wrong' was chosen for everyday use | UK-C-WORDS | 2026-12-17 |
 | uk-12054 | culture-5 | ipa | The name has two marked stresses; only the second is written | UK-C-CULTURE-2 | 2026-12-23 |
 | uk-12057 | culture-6 | ipa | Sources give two stresses for Вишиванка; the one on the third syllable was taken | UK-C-CULTURE-2 | 2026-12-23 |
-| uk-12068 | culture-6 | ipa | Stress of Параджанов was set by the builder: no Wiktionary or Wikipedia form marks it | UK-C-CULTURE-2 | 2026-12-23 |
 | uk-12074 | culture-7 | ipa | Sources give two stresses for вишиванки; the one on the third syllable was taken | UK-C-CULTURE-2 | 2026-12-23 |
 | uk-12076 | culture-7 | ipa | Stress of Сорочинський was set by the builder: no Wiktionary or Wikipedia form marks it | UK-C-CULTURE-2 | 2026-12-23 |
 | uk-12117 | culture-10 | ipa | Stress on the last syllable as the Ukrainian Wikipedia article marks it; the other stress is also heard | UK-C-CULTURE-2 | 2026-12-23 |
 | uk-12123 | culture-10 | ipa | Stress of Орлика was set by the builder: no Wiktionary or Wikipedia form marks it | UK-C-CULTURE-2 | 2026-12-23 |
 | uk-12033 | culture-4 | meaning | The source sentence has a typing slip (smetimes) kept as published | UK-C-CULTURE-2 | 2026-12-23 |
 | uk-12092 | culture-8 | meaning | A Cyrillic letter typed in the word is in the source sentence was written in Latin | UK-C-CULTURE-2 | 2026-12-23 |
-| uk-12000 | culture-2 | meaning | The word gloss of Eneida describes the Latin epic of Virgil, the only Wiktionary sense | UK-C-CULTURE-2 | 2026-12-23 |
