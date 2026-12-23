@@ -83,3 +83,17 @@ Merged on decks-live, each with CI green and one Sonnet review whose blocking fi
 - Situations: hotel, post, bank and travel sheets missing (no Pashto words for them); the nine sheets are thin; the emergency sheet has 2 words and 3 phrases.
 - The Wikimedia action API returned HTTP 429 even after backoff; `index.php?action=raw` and WebFetch worked.
 - Nothing is checked by a Pashto speaker. Branches `decks/ps-c-words`, `decks/ps-c-grammar`, `decks/ps-c-situations` are left for the owner to delete.
+
+## 5. Culture pass (2026-12-23)
+
+[PR #2376](https://github.com/aaronified/fluenough/pull/2376) to `decks-live`: **open, not merged** (the session's permission system denied the merge). One Sonnet review, findings fixed; CI green on `35286b5`.
+
+| Measure | Before | On the PR |
+|---|---|---|
+| Culture cards (bar 72) | 0 | 135 (`ps-culture-1` to `-7`, ids `ps-11000` up; `ps-11038` dropped) |
+
+- Source: pswiki article titles with the first sentence of the linked English Wikipedia article, from the official dumps (the API returned 429). 13 creators added.
+- Readings are not sourced as a whole: many are written from the spelling and the English name. Each card has a row in `docs/review-queue/ps.md`; creator readings have none. No Pashto speaker has checked anything.
+- Proverbs: none; no Pashto proverb with a published English translation was found (English Wikiquote's "Afghan proverbs" page gives Dari ones).
+- Recommendations: none added; `decks/recommendations/ps.yaml` already holds 3.
+- Dropped: items with no pswiki article (bolani, mantu, chapli kebab, landay), wrong links, a Persian title and 29 lower-priority items.
