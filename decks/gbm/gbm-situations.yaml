@@ -1,0 +1,42 @@
+# Garhwali situation sheets (#724, #1145): lists of card ids, never card text.
+schema: 1
+id: "gbm-situations"
+name: "Garhwali situations"
+kind: situations
+language: { code: gbm, iso639_3: gbm, name: Garhwali, script: devanagari, icon: "गढ" }
+license: "CC-BY-SA-4.0"
+description: "Key words for everyday moments. Not yet checked by a Garhwali speaker: please report any mistake."
+tags: ["unreviewed"]
+situations:
+  - id: "greeting"
+    icon: "greeting"
+    title: { en: "Meeting people" }
+    words: ["gbm-0001", "gbm-0200", "gbm-0201", "gbm-0202", "gbm-0002", "gbm-0003", "gbm-0004", "gbm-0005", "gbm-0015", "gbm-0016", "gbm-0007", "gbm-0009"]
+  - id: "taxi"
+    icon: "taxi"
+    title: { en: "Asking the way" }
+    words: ["gbm-0010", "gbm-0137", "gbm-0133", "gbm-0134", "gbm-0177", "gbm-0157", "gbm-0160"]
+  - id: "eat"
+    icon: "eat"
+    title: { en: "Food and drink" }
+    words: ["gbm-0125", "gbm-0126", "gbm-0127", "gbm-0190", "gbm-0158", "gbm-0006", "gbm-0007"]
+  - id: "shops"
+    icon: "shops"
+    title: { en: "Shopping" }
+    words: ["gbm-0206", "gbm-0135", "gbm-0108", "gbm-0109", "gbm-0110", "gbm-0111", "gbm-0112", "gbm-0117"]
+  - id: "doctor"
+    icon: "doctor"
+    title: { en: "The body" }
+    words: ["gbm-0147", "gbm-0150", "gbm-0152", "gbm-0153", "gbm-0149"]
+  - id: "emergency"
+    icon: "emergency"
+    title: { en: "Asking for help" }
+    words: ["gbm-0020", "gbm-0010", "gbm-0011", "gbm-0013", "gbm-0019"]
+  - id: "hotel"
+    icon: "hotel"
+    title: { en: "At home" }
+    words: ["gbm-0128", "gbm-0019", "gbm-0145", "gbm-0119", "gbm-0120", "gbm-0121"]
+  - id: "school"
+    icon: "school"
+    title: { en: "Reading and language" }
+    words: ["gbm-0155", "gbm-0191", "gbm-0159", "gbm-0129", "gbm-0017", "gbm-0012"]
