@@ -63,3 +63,45 @@ recommendations:
       - { id: "q2", prompt: { en: "Which award did it win in the Hausa category in 2018?" }, options: { en: ["Best Indigenous Movie of the Year", "Best Song of the Year", "Best Documentary"] }, answer: 1 }
       - { id: "q3", prompt: { en: "Who plays Mansoor, the title role?" }, options: { en: ["Ali Nuhu", "Baballe Hayatu", "Umar M Shareef"] }, answer: 3 }
     tags: ["unreviewed"]
+  # Wikipedia: Balaraba Ramat Yakubu (official dump of 2026-12-01, read 2026-12-23)
+  - id: "ha-rec-budurwar-zuciya"
+    medium: "book"
+    title: { text: "Budurwar Zuciya" }
+    creator: ["ha-balaraba-ramat-yakubu"]
+    year: 1987
+    level: "B2"
+    script: "latin"
+    briefing: { en: "The first novel of Balaraba Ramat Yakubu, published in 1987; its title means Young at Heart. She writes in Hausa and is a leader in the genre of littattafan soyayya, or love literature." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title Budurwar Zuciya mean?" }, options: { en: ["Young at Heart", "Who Will Marry an Ignorant Woman?", "Love is Paradise on Earth"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What genre of Hausa writing is Balaraba Ramat Yakubu a leader in?" }, options: { en: ["War songs", "Love literature", "Praise poetry"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was the novel published?" }, options: { en: ["1959", "1970", "1987"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Balaraba Ramat Yakubu (official dump of 2026-12-01, read 2026-12-23)
+  - id: "ha-rec-alhaki-kuykuyo-ne"
+    medium: "book"
+    title: { text: "Alhaki Kuykuyo Ne" }
+    creator: ["ha-balaraba-ramat-yakubu"]
+    year: 1990
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A novel by Balaraba Ramat Yakubu, published in 1990. An English translation, Sin Is a Puppy That Follows You Home, was published in 2012 by Blaft Publications, and the book was adapted into a film in 1998." }
+    questions:
+      - { id: "q1", prompt: { en: "What is the English title of the translation?" }, options: { en: ["Young at Heart", "Sin Is a Puppy That Follows You Home", "Water of Cure"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Which publisher issued the English translation in 2012?" }, options: { en: ["Blaft Publications", "The Zaria Corporation", "The Translation Bureau"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who adapted the book into a film in 1998?" }, options: { en: ["Ali Nuhu", "Adamu Halilu", "Abdulkareem Muhammed"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Balaraba Ramat Yakubu (official dump of 2026-12-01, read 2026-12-23)
+  - id: "ha-rec-wa-zai-auri-jahila"
+    medium: "book"
+    title: { text: "Wa Zai Auri Jahila?" }
+    creator: ["ha-balaraba-ramat-yakubu"]
+    year: 1990
+    level: "B2"
+    script: "latin"
+    briefing: { en: "A novel by Balaraba Ramat Yakubu, published in 1990; its title means Who Will Marry an Ignorant Woman. Her stories have focused on issues such as forced marriages and women's education." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title mean?" }, options: { en: ["Who Will Marry an Ignorant Woman?", "Young at Heart", "Sin Is a Puppy"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which issues have her stories focused on?" }, options: { en: ["Trade and travel", "Forced marriages and women's education", "War and conquest"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which language does the author write?" }, options: { en: ["Hausa", "Yoruba", "Arabic"] }, answer: 1 }
+    tags: ["unreviewed"]

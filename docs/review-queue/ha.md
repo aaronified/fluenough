@@ -19,6 +19,8 @@ Facets a deck builder doubts, for a Hausa reviewer. See [README](README.md). Row
 | course-wide | all units from ha-0500 | Theme placement was done by hand and some units are loose fits (things, ideas and values, adverbs). Which words are too rare to teach? | Sonnet builder (ha word completion) | 2026-12-23 |
 | course-wide | ha-grammar-person-aspect-pronouns, -tenses, -negation | The forms were respelled from Wikipedia's pronoun table (tone and length dropped, j as y, ʃ as sh). Are they right in Boko? | Sonnet builder (ha word completion) | 2026-12-23 |
 | course-wide | ha-grammar-tones, -sound-differences | The pairs are two Wiktionary words each. Are the meanings and marks right? | Sonnet builder (ha word completion) | 2026-12-23 |
+| course-wide | ha-proverbs-1 to -3 | spelling: the proverbs keep the old spelling of Merrick (1905), Robinson and Rattray, not Boko hooked letters; should a modern spelling be given? | Sonnet builder (ha culture) | 2026-12-23 |
+| course-wide | ha-culture-1 to -3 | meaning: each gloss is a sentence of an English Wikipedia article; several headwords also appear as word cards with a plain gloss; confirm the names are the Hausa forms | Sonnet builder (ha culture) | 2026-12-23 |
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|
@@ -33,3 +35,8 @@ Facets a deck builder doubts, for a Hausa reviewer. See [README](README.md). Row
 | ha-4917 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4918 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
 | ha-4919 | ha-grammar-person-aspect-pronouns-sentences | meaning | Tatoeba sentence, mostly one contributor's translations; the Hausa may be stiff or wrong | Sonnet builder (ha word completion) | 2026-12-23 |
+| ha-5500 | ha-phrasebook | meaning | Wikivoyage gives this for a man; the woman form is in the note, not a card | Sonnet builder (ha culture) | 2026-12-23 |
+| ha-5501 | ha-phrasebook | meaning | Wikivoyage glosses this as asking where to stay; it may mean where one should stop | Sonnet builder (ha culture) | 2026-12-23 |
+| ha-5503 | ha-phrasebook | meaning | Tatoeba sentence from one contributor; the Hausa may be stiff | Sonnet builder (ha culture) | 2026-12-23 |
+| ha-5504 | ha-phrasebook | meaning | Tatoeba spells kasan without the hooked k of the noun; the wording may be stiff | Sonnet builder (ha culture) | 2026-12-23 |
+| ha-5104 | ha-proverbs-1 | meaning | the English is an idiom of the book, not a word for word translation | Sonnet builder (ha culture) | 2026-12-23 |
