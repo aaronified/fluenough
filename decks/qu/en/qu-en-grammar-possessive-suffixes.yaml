@@ -1,0 +1,26 @@
+schema: 1
+id: "qu-en-grammar-possessive-suffixes"
+kind: "layer"
+core: "qu-grammar-possessive-suffixes"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Possessive suffixes"
+license: "CC-BY-SA-4.0"
+description: "Who owns it: the possessive suffixes on Quechua nouns, from the Wiktionary declension tables. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Possessive suffixes"
+  slot_name: "owner"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots: { "1s": "my", "2s": "your (one)", "3s": "his, her, its", "1pi": "our (with you)", "1pe": "our (without you)", "2p": "your (several)", "3p": "their" }
+  entries:
+    "wasi": "house; home"
+    "mama": "mother"
+    "tayta": "father"
+    "churi": "son (of a man)"
+    "suti": "name"
+    "maki": "hand"
+    "chakra": "farmland; field"
+    "llaqta": "town; city"
+    "nyawi": "eye"
+    "uma": "head"
+  notes: "The owner is a suffix on the thing owned: wasiy (my house), wasiyki (your house), wasin (his or her house), wasinchik (our house, yours too), wasiyku (our house, not yours)."

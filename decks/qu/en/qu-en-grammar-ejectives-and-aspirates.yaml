@@ -1,0 +1,30 @@
+schema: 1
+id: "qu-en-grammar-ejectives-and-aspirates"
+kind: "layer"
+core: "qu-grammar-ejectives-and-aspirates"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Ejectives and aspirates"
+license: "CC-BY-SA-4.0"
+description: "Words that differ only in how a stop is released: plain, with a puff of air (h) or with a catch ('). From the Wiktionary entries of the words and the consonants listed for Cusco Quechua. Not yet checked by a Quechua speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Ejectives and aspirates"
+  slot_name: "sound"
+  prompt: "{gloss}: {slot}"
+  slots: { "plain": "the plain word", "aspirated": "the aspirated word (h)", "ejective": "the ejective word (')" }
+  entries:
+    "tanta": "plain: tanta (meeting, gathering); aspirated: thanta (rag); ejective: t'anta (bread)"
+    "kanka": "plain: kanka (roast, roasted meat); aspirated: khanka (dirty); ejective: k'anka (rooster)"
+    "kacha": "plain: kacha (messenger); aspirated: khacha (callus); ejective: k'acha (elegance, grace, mercy)"
+    "suka": "plain: suka (furrow); aspirated: sukha (afternoon); ejective: suk'a (things put in order)"
+    "chaki": "plain: chaki (foot); ejective: ch'aki (dry)"
+    "qara": "plain: qara (skin); ejective: q'ara (naked, bare, bald)"
+    "tika": "plain: tika (adobe brick); ejective: t'ika (flower, bloom)"
+    "chiri": "plain: chiri (cold); ejective: ch'iri (ruffled or frizzy hair)"
+    "kancha": "plain: kancha (courtyard); ejective: k'ancha (light, brightness)"
+    "wata": "plain: wata (year); ejective: wat'a (island)"
+    "waytay": "plain: waytay (to bloom, flower); ejective: wayt'ay (to swim, to wallow in mud)"
+    "yutu": "plain: yutu (partridge); aspirated: yuthu (tinamou)"
+    "llamkay": "plain: llamkay (to work); aspirated: llamkhay (to touch, caress, fondle)"
+    "qulluy": "plain: qulluy (to fail, go bankrupt); aspirated: qhulluy (to cut off, mutilate)"
+  notes: "Cusco Quechua has three kinds of p, t, ch, k and q: plain, aspirated (written with h: ph, th, chh, kh, qh) and ejective (written with an apostrophe). The difference changes the word: tanta (meeting), thanta (rag), t'anta (bread). Ayacucho Quechua has only the plain kind."

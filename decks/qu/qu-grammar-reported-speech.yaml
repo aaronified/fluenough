@@ -1,0 +1,37 @@
+schema: 1
+id: "qu-grammar-reported-speech"
+part: "core"
+kind: "vocab"
+language: { code: "qu", iso639_3: "que", name: "Quechua", script: "latin", tts: "qu-PE", icon: "Qu" }
+license: "CC-BY-SA-4.0"
+source: "Quechua sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org)"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "qu-2158"
+    target: "Runas wasinman rin."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/773309" }
+    bases: [{ word: "Runas", ref: "qu-0047" }, { word: "wasinman", ref: "qu-0333" }, { word: "rin", ref: "qu-0082" }]
+  - id: "qu-2159"
+    target: "Niptinmi, ruwasaq."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/774932" }
+    bases: [{ word: "Niptinmi", ref: "qu-0099" }, { word: "ruwasaq", ref: "qu-0093" }]
+  - id: "qu-2160"
+    target: "Niptinmi manachu ruwankiman?"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/774934" }
+    bases: [{ word: "Niptinmi", ref: "qu-0099" }, { word: "manachu", ref: "qu-0002" }, { word: "ruwankiman", ref: "qu-0093" }]
+  - id: "qu-2161"
+    target: "Nispapas, ruwanqa."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/774938" }
+    bases: [{ word: "Nispapas", ref: "qu-0099" }, { word: "ruwanqa", ref: "qu-0093" }]

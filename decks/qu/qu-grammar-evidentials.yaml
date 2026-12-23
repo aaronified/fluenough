@@ -1,0 +1,58 @@
+schema: 1
+id: "qu-grammar-evidentials"
+part: "core"
+kind: "vocab"
+language: { code: "qu", iso639_3: "que", name: "Quechua", script: "latin", tts: "qu-PE", icon: "Qu" }
+license: "CC-BY-SA-4.0"
+source: "Quechua sentences and their English translations from Tatoeba (CC BY 2.0 FR, https://tatoeba.org)"
+tags: ["grammar", "unreviewed"]
+cards:
+  - id: "qu-2151"
+    target: "Manam yachanichu."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7250604" }
+    bases: [{ word: "Manam", ref: "qu-0002" }, { word: "yachanichu", ref: "qu-0092" }]
+  - id: "qu-2152"
+    target: "Manam atinichu."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7250609" }
+    bases: [{ word: "Manam", ref: "qu-0002" }, { word: "atinichu", ref: "qu-2085" }]
+  - id: "qu-2153"
+    target: "Paymi allin runa."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13963260" }
+    bases: [{ word: "Paymi", ref: "qu-0040" }, { word: "allin", ref: "qu-0006" }, { word: "runa", ref: "qu-0047" }]
+  - id: "qu-2154"
+    target: "Ancha allinmi."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13963086" }
+    bases: [{ word: "Ancha", ref: "qu-0121" }, { word: "allinmi", ref: "qu-0017" }]
+  - id: "qu-2155"
+    target: "Ñuqa k'acham."
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/6166112" }
+    bases: [{ word: "Ñuqa", ref: "qu-0003" }, { word: "k'acham", ref: "qu-1395" }]
+  - id: "qu-2156"
+    target: "Payqa kaypim!"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2897918" }
+    bases: [{ word: "Payqa", ref: "qu-0040" }, { word: "kaypim", ref: "qu-0009" }]
+  - id: "qu-2157"
+    target: "¡Kusam!"
+    pos: "phrase"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/14074022" }
+    bases: [{ word: "Kusam", ref: "qu-1198" }]
