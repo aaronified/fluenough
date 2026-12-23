@@ -13,9 +13,11 @@ You do not need to write Dart for either. [ADR-0006](ADR-0006-Interface-Text-Is-
 
 ### How it works
 
-No visible text is written into a screen. Every label is a token with a value in an ARB file. ARB is JSON. The English file is `lib/l10n/app_en.arb`. It has about 1,600 messages. It is the template: `l10n.yaml` names it, and other languages are generated against it ([`l10n.yaml`](https://github.com/aaronified/fluenough/blob/main/l10n.yaml)).
+No visible text is written into a screen. Every label is a token with a value in an ARB file. ARB is JSON. The English file is `lib/l10n/app_en.arb`. It has about 3,500 messages. It is the template: `l10n.yaml` names it, and other languages are generated against it ([`l10n.yaml`](https://github.com/aaronified/fluenough/blob/main/l10n.yaml)).
 
 Today there is no other ARB. The app is English only. The language picker in the screens exists but is disabled, with "Feature incoming" ([#46](https://github.com/aaronified/fluenough/issues/46)).
+
+The style sheets for Indian languages are listed in [Plan: interface translation](Plan-Interface-Translation).
 
 ### Add a language
 

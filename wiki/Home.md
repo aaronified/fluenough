@@ -39,6 +39,7 @@ Code and decks live in the [repository](https://github.com/aaronified/fluenough)
 ## 4. Translation guide
 
 - [Translation Guide](Translation-Guide): translate the app text and the decks
+- [Interface translation](Plan-Interface-Translation): the plan and style sheets for Indian languages
 
 ## 5. Building on iOS
 
