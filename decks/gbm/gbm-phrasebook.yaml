@@ -252,7 +252,8 @@ cards:
     phrasebook: true
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "ढकुली", base: "ढकुली", reading: "ḍhakulī" }
   - id: "gbm-0201"
     target: "सेमन्या"
     reading: "sēmanyā"
@@ -261,7 +262,8 @@ cards:
     phrasebook: true
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "सेमन्या", base: "सेमन्या", reading: "sēmanyā" }
   - id: "gbm-0202"
     target: "जिवार"
     reading: "jivār"
@@ -270,7 +272,8 @@ cards:
     phrasebook: true
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "जिवार", base: "जिवार", reading: "jivār" }
   - id: "gbm-0203"
     target: "किलै"
     reading: "kilai"
@@ -279,26 +282,9 @@ cards:
     phrasebook: true
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "किलै", base: "किलै", reading: "kilai" }
   - id: "gbm-0204"
-    target: "कन"
-    reading: "kan"
-    pos: "phrase"
-    tags: ["unreviewed"]
-    phrasebook: true
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
-  - id: "gbm-0205"
-    target: "कैक"
-    reading: "kaik"
-    pos: "phrase"
-    tags: ["unreviewed"]
-    phrasebook: true
-    notes:
-      - { id: "n1", kind: "note" }
-    bases: "self"
-  - id: "gbm-0206"
     target: "कथ्गा"
     reading: "kathgā"
     pos: "phrase"
@@ -306,4 +292,5 @@ cards:
     phrasebook: true
     notes:
       - { id: "n1", kind: "note" }
-    bases: "self"
+    bases:
+      - { word: "कथ्गा", base: "कथ्गा", reading: "kathgā" }
