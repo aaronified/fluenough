@@ -114,7 +114,7 @@ class _LanguagesPageState extends State<LanguagesPage> {
           if (all != null)
             ListenableBuilder(
               listenable: state.settings,
-              builder: (context, _) => _held(state, all).isEmpty
+              builder: (context, _) => _held(state, all, l10n).isEmpty
                   ? const SizedBox.shrink()
                   : LabelledIconButton(
                       label: l10n.languagesAdd,
@@ -141,10 +141,12 @@ class _LanguagesPageState extends State<LanguagesPage> {
     );
   }
 
-  /// The languages with a skill that is not Leave, Learning first.
+  /// The languages with a skill that is not Leave, Learning first, then in
+  /// the learner's order, else by the name shown.
   List<(LanguageView, LanguageSkills)> _held(
     AppState state,
     List<SpokenLanguage> all,
+    AppLocalizations l10n,
   ) {
     final views = languageViews(state, all);
     final held = <(LanguageView, LanguageSkills)>[
@@ -162,7 +164,9 @@ class _LanguagesPageState extends State<LanguagesPage> {
     held.sort((a, b) {
       if (a.$2.anyLearn != b.$2.anyLearn) return a.$2.anyLearn ? -1 : 1;
       final byRank = rank(a.$1, a.$2).compareTo(rank(b.$1, b.$2));
-      return byRank != 0 ? byRank : a.$1.name.compareTo(b.$1.name);
+      return byRank != 0
+          ? byRank
+          : a.$1.nameIn(l10n).compareTo(b.$1.nameIn(l10n));
     });
     return held;
   }
@@ -211,7 +215,7 @@ class _LanguagesPageState extends State<LanguagesPage> {
   Widget _body(BuildContext context, AppState state, List<SpokenLanguage> all) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    final held = _held(state, all);
+    final held = _held(state, all, l10n);
     final hasSign = held.any((h) => h.$1.language.isSign);
     final filter = _filter == LanguageFilter.gesture && !hasSign
         ? null

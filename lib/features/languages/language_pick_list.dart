@@ -91,8 +91,11 @@ class _LanguagePickListState extends State<LanguagePickList> {
     super.dispose();
   }
 
-  static int _byName(LanguageView a, LanguageView b) {
-    final byName = a.name.toLowerCase().compareTo(b.name.toLowerCase());
+  /// A to Z by the name shown, in the interface language.
+  static int _byName(AppLocalizations l10n, LanguageView a, LanguageView b) {
+    final first = a.nameIn(l10n).toLowerCase();
+    final second = b.nameIn(l10n).toLowerCase();
+    final byName = first.compareTo(second);
     return byName != 0 ? byName : a.code.compareTo(b.code);
   }
 
@@ -141,8 +144,9 @@ class _LanguagePickListState extends State<LanguagePickList> {
     final searching = query.isNotEmpty;
     var matching = <LanguageView>[
       for (final v in widget.views)
-        if (!searching || v.language.matches(query)) v,
-    ]..sort(_byName);
+        if (!searching || v.language.matches(query, shownName: v.nameIn(l10n)))
+          v,
+    ]..sort((a, b) => _byName(l10n, a, b));
     // A search lists the popular languages first, as it always has.
     if (searching) {
       matching = <LanguageView>[

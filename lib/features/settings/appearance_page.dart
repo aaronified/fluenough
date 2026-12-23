@@ -6,6 +6,7 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/deck_catalog.dart';
 import '../../app/features.dart';
+import '../../app/interface_locale.dart';
 import '../../app/routes.dart';
 import '../../app/settings.dart';
 import '../../core/models/card.dart';
@@ -80,12 +81,17 @@ class AppearancePage extends StatelessWidget {
       value: settings.appLocale,
       onChanged: (locale) {
         settings.appLocale = locale;
+        // Said in the language now in use, not the one just left.
+        final next = lookupAppLocalizations(
+          interfaceLocale(
+            locale,
+            WidgetsBinding.instance.platformDispatcher.locales,
+          ),
+        );
         showAppSnackBar(
           context,
-          l10n.settingsAppLanguageChanged(
-            locale == null
-                ? l10n.appLanguageSystem
-                : AppLanguagePicker.ownName(locale),
+          next.settingsAppLanguageChanged(
+            locale == null ? next.appLanguageSystem : next.localeOwnName,
           ),
         );
       },

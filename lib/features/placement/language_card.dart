@@ -371,9 +371,9 @@ class _TaughtFrom extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final natives = language.nativesInOrder(spoken);
     String nativeName(CatalogNative native) =>
         l10n.languageNameOf(native.code, native.name);
+    final natives = language.nativesInOrder(spoken, nameOf: nativeName);
     final tag = switch (stage) {
       CourseStage.alpha => (
         l10n.pickerAlpha,

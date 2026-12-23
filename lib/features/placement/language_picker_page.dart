@@ -1040,16 +1040,31 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     );
     final query = _search.text;
     final searching = query.trim().isNotEmpty;
+    String shownName(CatalogLanguage l) => l10n.languageNameOf(l.code, l.name);
     final shown = <CatalogLanguage>[
       for (final language in all)
-        if (LanguageSearch.matches(language, query)) language,
+        if (LanguageSearch.matches(
+          language,
+          query,
+          shownName: shownName(language),
+        ))
+          language,
     ];
-    final learning = pickerOrder(shown.where(_isTicked), spoken);
-    final popular = popularOf(all.where((l) => !_isTicked(l)), spoken);
+    final learning = pickerOrder(
+      shown.where(_isTicked),
+      spoken,
+      nameOf: shownName,
+    );
+    final popular = popularOf(
+      all.where((l) => !_isTicked(l)),
+      spoken,
+      nameOf: shownName,
+    );
     final families = groupByFamily(
       shown,
       order: _familyOrder,
       familyOf: _familyOf,
+      nameOf: shownName,
     );
     final totals = <String, int>{
       for (final family in groupByFamily(

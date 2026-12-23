@@ -180,19 +180,20 @@ class HomeWidgetSummary {
   }
 
   /// The lines of the top [mediumRows] languages by cards due on one day,
-  /// most first, then by name; a language with nothing due is left out.
-  /// [countOf] picks the day's count.
+  /// most first, then by the name shown; a language with nothing due is left
+  /// out. [countOf] picks the day's count.
   List<String> _topLines(
     HomeWidgetTexts texts,
     int Function(HomeWidgetLanguageDue language) countOf,
   ) {
+    String named(HomeWidgetLanguageDue l) => texts.languageName(l.code, l.name);
     final due =
         <HomeWidgetLanguageDue>[
           for (final language in languages)
             if (countOf(language) > 0) language,
         ]..sort((a, b) {
           final byCount = countOf(b).compareTo(countOf(a));
-          return byCount != 0 ? byCount : a.name.compareTo(b.name);
+          return byCount != 0 ? byCount : named(a).compareTo(named(b));
         });
     return <String>[
       for (final language in due.take(mediumRows))
