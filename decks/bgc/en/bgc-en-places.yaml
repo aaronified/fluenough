@@ -1,0 +1,15 @@
+schema: 1
+id: "bgc-en-places"
+kind: "layer"
+core: "bgc-places"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Places"
+license: "CC-BY-SA-4.0"
+description: "Places from Wiktionary. Not yet checked by a Haryanvi speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "bgc-1269":
+    native: "open area inside a house, outer area"
+    wiktionary: true
+    notes:
+      "n1": "Sourced: Wiktionary Haryanvi entry (official dump, read 2026-12-23), CC BY-SA; the reading is a letter-for-letter ISO 15919 reading of the Devanagari (tools/transcribe.py hi, the Hindi tables); not checked by a native speaker."
