@@ -78,3 +78,11 @@ Gaps:
 - Grammar units comparison, conditional, while, causative, concessive and passive: too few Tatoeba or Wiktionary example sentences.
 - Culture 10 of 72: needs public-domain English translations.
 - No speaker has reviewed the new content. Many new word cards have no example sentence.
+
+## 6. Culture pass, 2026-12-23
+
+#2379 (to decks-live, **open**): `pa-culture-2` to `-8`, 161 cards (`pa-23000` to `pa-23162`, two dropped), Punjabi Wikipedia titles with the first sentence of the English article, from the official Wikimedia dumps of 1 December 2026 (the API returned 429). CI green on head `ff8f3bfd9`, one review, findings fixed. The session's merge was denied by its permission system; it needs merging.
+
+Culture: 10 of 72 on decks-live today (proverbs do not count towards the bar), 171 once #2379 merges. Creators and recommendations already existed.
+
+Left out: items already word cards; 89 candidates with no Punjabi article under the English title tried; a few with unusable source text or readings. 115 of the 161 carry Shahmukhi. No Punjabi speaker has reviewed them.
