@@ -78,3 +78,4 @@ Questions for a Santali reviewer. See [README](README.md). Rows are removed when
 | sat-2362..2445 | sat-weather to sat-abstract-words | The engine writes ᱟᱹ as ā (jāṛi, sāgun, kānun) where Wiktionary's sound lines show [ə] (e.g. ᱥᱟᱹᱜᱩᱱ [səɡun]), and ᱶ as w̃ (saw̃het', saw̃ta): which reading does Santali use? | Haiku builder | 2026-12-13 |
 | sat-2389, sat-2390, sat-2391 | sat-school | ᱵᱷᱟᱥᱟ, ᱵᱳᱞᱤ and ᱨᱚᱲ are all glossed language or speech in Wiktionary (ᱯᱟᱹᱨᱥᱤ too, not taught); the glosses language, dialect and speech split them, please confirm how each is used. | Haiku builder | 2026-12-13 |
 | sat-2367 | sat-weather | ᱨᱟᱛᱟᱝ is glossed hoar frost and snow, ᱵᱳᱨᱳᱯ ice and frost: please confirm which is which. | Haiku builder | 2026-12-13 |
+| sat-11000..11113 | sat-culture | Titles are from satwiki, meanings from English Wikipedia: check each title and its engine reading. | Sonnet architect | 2026-12-23 |
