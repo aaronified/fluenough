@@ -70,11 +70,29 @@ cards:
     modes: ["recognition", "listening"]
   - ref: "brx-1375"
     modes: ["recognition", "listening"]
-  - ref: "brx-1310"
+  - id: "brx-2049"
+    target: "खाम"
+    reading: "kham"
+    pos: "noun"
+    level: "B1"
     modes: ["recognition", "listening"]
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "homograph", ref: "brx-1310" }
+    source:
+      author: "anonymous"
+      work: "Bodo Wiktionary test on Wikimedia Incubator: खाम"
+      date: "2026"
+      edition: "Page Wt/brx/खाम, section Noun, Incubator dump of 2026-12-01, read 2026-12-23; the English is the entry's own gloss."
+      url: "https://incubator.wikimedia.org/wiki/Wt/brx/%E0%A4%96%E0%A4%BE%E0%A4%AE"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
   - id: "brx-2050"
     target: "नांगोल"
-    reading: "nang.gwl"
+    reading: "nanggwl"
     pos: "noun"
     level: "B1"
     modes: ["recognition", "listening"]
