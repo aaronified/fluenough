@@ -1,0 +1,51 @@
+schema: 1
+id: "so-grammar-grammatical-gender"
+part: "core"
+kind: "grammar"
+language: { code: "so", iso639_3: "som", name: "Somali", script: "latin", tts: "so-SO", icon: "So" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Somali inflection tables and head lines (CC BY-SA), kaikki.org dump of 2026-10-30"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["definite", "this"]
+  entries:
+    - lemma: "inan"
+      forms:
+        "definite": "inanka"
+        "this": "inankan"
+    - lemma: "walaal"
+      forms:
+        "definite": "walaalka"
+        "this": null
+    - lemma: "dad"
+      forms:
+        "definite": "dadka"
+        "this": null
+    - lemma: "duq"
+      forms:
+        "definite": "duqa"
+        "this": null
+    - lemma: "naag"
+      forms:
+        "definite": "naagta"
+        "this": null
+    - lemma: "gabadh"
+      forms:
+        "definite": "gabadhdha"
+        "this": "gabadhdhan"
+    - lemma: "hooyo"
+      forms:
+        "definite": "hooyada"
+        "this": "hooyadan"
+    - lemma: "eeddo"
+      forms:
+        "definite": "eeddada"
+        "this": "eeddadan"
+    - lemma: "habaryar"
+      forms:
+        "definite": "habaryarta"
+        "this": "habaryartan"
+    - lemma: "abbaanwarre"
+      forms:
+        "definite": "abbaanwarraha"
+        "this": "abbaanwarrahan"

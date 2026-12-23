@@ -1,0 +1,42 @@
+schema: 1
+id: "so-news"
+part: "core"
+kind: "vocab"
+language: { code: "so", iso639_3: "som", name: "Somali", script: "latin", tts: "so-SO", icon: "So" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Somali entries and translation tables (CC BY-SA), kaikki.org dump of 2026-10-30"
+theme: "news"
+tags: ["unreviewed"]
+cards:
+  - id: "so-0984"
+    target: "daabici"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "so-0985"
+    target: "duul"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "homograph", ref: "so-1214" }
+    bases: "self"
+  - id: "so-0986"
+    target: "war"
+    ipa: "ˈwɑ̄r"
+    pos: "noun"
+    gender: "m"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "so-0987"
+    target: "wargeli"
+    pos: "verb"
+    tags: ["unreviewed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

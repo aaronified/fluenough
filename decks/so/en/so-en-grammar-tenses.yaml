@@ -1,0 +1,21 @@
+schema: 1
+id: "so-en-grammar-tenses"
+kind: "layer"
+core: "so-grammar-tenses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Tenses of he"
+license: "CC-BY-SA-4.0"
+description: "Present, progressive, past and future forms used with he. Not yet checked by a Somali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Tenses of he"
+  slot_name: "tense"
+  slots: { "present": "he does (habitually)", "progressive": "he is doing", "past": "he did", "future": "he will do" }
+  entries:
+    "cab": "to drink"
+    "kac": "to get up"
+    "qor": "to write"
+    "cayaar": "to play"
+    "afuuf": "to blow"
+    "maax": "to ooze; to flow out"
+  notes: "These are the forms used with he. The progressive (is doing) ends in -ayaa, the simple past in -ay, and the future is the infinitive followed by doonaa. In kac (to get up) the stem changes to kici before doonaa: kici doonaa. The forms are from Wiktionary's inflection tables."

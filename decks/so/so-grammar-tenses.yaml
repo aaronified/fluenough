@@ -1,0 +1,47 @@
+schema: 1
+id: "so-grammar-tenses"
+part: "core"
+kind: "grammar"
+language: { code: "so", iso639_3: "som", name: "Somali", script: "latin", tts: "so-SO", icon: "So" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Somali inflection tables and head lines (CC BY-SA), kaikki.org dump of 2026-10-30"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["present", "progressive", "past", "future"]
+  entries:
+    - lemma: "cab"
+      forms:
+        "present": "cabbaa"
+        "progressive": "cabayaa"
+        "past": "cabbay"
+        "future": "cabbi doonaa"
+    - lemma: "kac"
+      forms:
+        "present": "kacaa"
+        "progressive": "kacayaa"
+        "past": "kacay"
+        "future": "kici doonaa"
+    - lemma: "qor"
+      forms:
+        "present": "qoraa"
+        "progressive": null
+        "past": "qoray"
+        "future": null
+    - lemma: "cayaar"
+      forms:
+        "present": "cayaaraa"
+        "progressive": null
+        "past": "cayaaray"
+        "future": null
+    - lemma: "afuuf"
+      forms:
+        "present": "afuufaa"
+        "progressive": null
+        "past": "afuufay"
+        "future": null
+    - lemma: "maax"
+      forms:
+        "present": "maaxaa"
+        "progressive": null
+        "past": "maaxay"
+        "future": null

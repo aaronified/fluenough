@@ -1,0 +1,29 @@
+schema: 1
+id: "so-en-grammar-tone"
+kind: "layer"
+core: "so-grammar-tone"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Tone and case"
+license: "CC-BY-SA-4.0"
+description: "How tone marks the job a noun does in a sentence. Not yet checked by a Somali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Tone and case"
+  slot_name: "case"
+  slots: { "absolutive": "named alone or as the object", "nominative": "as the subject", "genitive": "of the ... (possessor)" }
+  entries:
+    "nin": "man"
+    "dad": "people"
+    "awr": "camel"
+    "geel": "camels"
+    "jeer": "hippopotamus"
+    "il": "eye"
+    "lug": "leg"
+    "laf": "bone"
+    "dheg": "ear"
+    "bad": "sea"
+    "bir": "metal; iron"
+    "af": "mouth; language"
+    "sac": "cow"
+    "ey": "dog"
+  notes: "Somali tone is not written in everyday spelling; the marks here show it as Wiktionary does. The same noun changes its tone, and sometimes adds a vowel, with its job in the sentence: nín (a man), nin (a man as the subject), nín (of a man)."

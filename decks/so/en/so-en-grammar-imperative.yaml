@@ -1,0 +1,23 @@
+schema: 1
+id: "so-en-grammar-imperative"
+kind: "layer"
+core: "so-grammar-imperative"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The imperative"
+license: "CC-BY-SA-4.0"
+description: "Telling one person or several people to do something. Not yet checked by a Somali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "The imperative"
+  slot_name: "who you tell"
+  slots: { "one": "to one person", "many": "to several people" }
+  entries:
+    "cab": "to drink"
+    "qor": "to write"
+    "kac": "to get up"
+    "cayaar": "to play"
+    "afuuf": "to blow"
+    "maax": "to ooze; to flow out"
+    "kas": "to understand"
+    "qaniin": "to bite"
+  notes: "The command to one person is the verb itself. The command to several people adds -a; in cab (to drink) the last consonant is doubled: cabba. The forms are from Wiktionary's inflection tables."

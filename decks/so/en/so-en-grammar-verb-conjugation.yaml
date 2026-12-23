@@ -1,0 +1,21 @@
+schema: 1
+id: "so-en-grammar-verb-conjugation"
+kind: "layer"
+core: "so-grammar-verb-conjugation"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Present tense by person"
+license: "CC-BY-SA-4.0"
+description: "The simple present of a few verbs, person by person. Not yet checked by a Somali speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Present tense by person"
+  slot_name: "person"
+  slots: { "i": "I", "you": "you (one person)", "he": "he", "she": "she", "we": "we", "you-all": "you (several)", "they": "they" }
+  entries:
+    "cab": "to drink"
+    "kac": "to get up"
+    "qor": "to write"
+    "cayaar": "to play"
+    "afuuf": "to blow"
+    "maax": "to ooze; to flow out"
+  notes: "The simple present (what one does, habitually) takes an ending for the person: -aa for I and he, -taa or -daa for you and she, -naa for we, -taan or -daan for you (several), -aan for they. The forms are from Wiktionary's inflection tables; where its table for a verb is broken, the cell is left empty."
