@@ -22,4 +22,12 @@ Facets a deck builder doubts, for a Thai reviewer. See [README](README.md). Rows
 | unit-level | th-script-consonants | meaning: a letter's reading and IPA are those of its name in Wiktionary (for example gɔɔ, kɔː˧), not the sound alone; class and initial sound are from Wikipedia's table; confirm the cards teach what a learner needs | Sonnet builder (th completion) | 2026-12-17 |
 | unit-level | th-situations (PR for situations) | selection: sheets list existing cards chosen by their Wiktionary glosses and a few real Tatoeba sentences; confirm each is the right word for the scene and say what is missing | Sonnet builder (th completion) | 2026-12-17 |
 | unit-level | th-proverbs-1 (PR for proverbs) | meaning: each English is the Wiktionary entry's gloss, sometimes a different English proverb with a similar sense; confirm the sense, and the word split behind each reading | Sonnet builder (th completion) | 2026-12-17 |
-| course-wide | culture | culture: none built; no public-domain English translation of a Thai text with a named translator, year and rights basis was reachable (Thai Wikisource has Thai originals only; Gutendex and the Wikipedia action APIs not tried); needs a source | Sonnet builder (th completion) | 2026-12-17 |
+| course-wide | th-culture-2 to 8 | meaning: each card is a thwiki title with the enwiki first sentence, brackets removed; check the two name the same thing | Sonnet builder (th culture) | 2026-12-23 |
+| course-wide | th-culture-2 to 8 | reading: split titles join Wiktionary word readings and IPA; check linking syllables and word cuts | Sonnet builder (th culture) | 2026-12-23 |
+| course-wide | th-culture-2 to 8 | meaning: base glosses are one Wiktionary sense, picked by hand; name parts may not carry that sense | Sonnet builder (th culture) | 2026-12-23 |
+| th-11052 | th-culture-5 | reading: combining forms rom-má and râat-chá chosen from Wiktionary; confirm | Sonnet builder (th culture) | 2026-12-23 |
+| th-11053 | th-culture-5 | reading: combining form râat-chá and dù-sìt chosen from Wiktionary; confirm | Sonnet builder (th culture) | 2026-12-23 |
+| th-11116 | th-culture-8 | reading: sù-pan-ná is the combining form; its base gloss is gold; confirm | Sonnet builder (th culture) | 2026-12-23 |
+| th-11033 | th-culture-4 | meaning: the parts ตา (eye) and โขน may not be how the festival name is formed | Sonnet builder (th culture) | 2026-12-23 |
+| th-11031 | th-culture-4 | meaning: enwiki sentence repeats Thai New Year; confirm it is good enough | Sonnet builder (th culture) | 2026-12-23 |
+| th-11030 | th-culture-3 | meaning: source sentence has a stray "Lanna" left after its script was removed; confirm | Sonnet builder (th culture) | 2026-12-23 |

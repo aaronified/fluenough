@@ -1,0 +1,460 @@
+# A culture deck: each card is the title of a Thai Wikipedia article, with the first sentence of the English article as its meaning. Nothing is written by the builder.
+schema: 1
+id: "th-culture-8"
+part: "core"
+kind: "vocab"
+language: { code: "th", iso639_3: "tha", name: "Thai", script: "thai", tts: "th-TH", icon: "ภา" }
+license: "CC-BY-SA-4.0"
+genre: "culture"
+level: "B1"
+tags: ["unreviewed"]
+cards:
+  - id: "th-11104"
+    target: "มวยไทย"
+    reading: "muai-tai"
+    ipa: "mua̯j˧.tʰaj˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    notes:
+      - { id: "n1", kind: "note" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Muay Thai"
+      date: "2026"
+      edition: "English Wikipedia, article Muay Thai, revision 1387316776 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Muay_Thai&oldid=1387316776"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11105"
+    target: "มวยคาดเชือก"
+    reading: "muai kâat chʉ̂ʉak"
+    ipa: "mua̯j˧ kʰaːt̚˥˩ tɕʰɯa̯k̚˥˩"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["มวย", "คาด", "เชือก"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "มวย", ref: "th-6628" }
+      - { word: "คาด", base: "คาด", reading: "kâat" }
+      - { word: "เชือก", base: "เชือก", reading: "chʉ̂ʉak" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Muay boran"
+      date: "2026"
+      edition: "English Wikipedia, article Muay boran, revision 1380891226 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Muay_boran&oldid=1380891226"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11106"
+    target: "กระบี่กระบอง"
+    reading: "grà-bìi-grà-bɔɔng"
+    ipa: "kra˨˩.biː˨˩.kra˨˩.bɔːŋ˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    notes:
+      - { id: "n1", kind: "note" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Krabi–krabong"
+      date: "2026"
+      edition: "English Wikipedia, article Krabi–krabong, revision 1388408422 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Krabi%E2%80%93krabong&oldid=1388408422"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11107"
+    target: "หมากรุกไทย"
+    reading: "màak-rúk tai"
+    ipa: "maːk̚˨˩.ruk̚˦˥ tʰaj˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["หมากรุก", "ไทย"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "หมากรุก", ref: "th-7074" }
+      - { word: "ไทย", ref: "th-0146" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Makruk"
+      date: "2026"
+      edition: "English Wikipedia, article Makruk, revision 1381563233 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Makruk&oldid=1381563233"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11108"
+    target: "ปลากัด"
+    reading: "bplaa gàt"
+    ipa: "plaː˧ kat̚˨˩"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["ปลา", "กัด"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ปลา", ref: "th-0581" }
+      - { word: "กัด", base: "กัด", reading: "gàt" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Siamese fighting fish"
+      date: "2026"
+      edition: "English Wikipedia, article Siamese fighting fish, revision 1385829597 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Siamese_fighting_fish&oldid=1385829597"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11109"
+    target: "บัวขาว บัญชาเมฆ"
+    reading: "buua kǎao ban-chaa mêek"
+    ipa: "bua̯˧ kʰaːw˩˩˦ ban˧.tɕʰaː˧ meːk̚˥˩"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["บัว", "ขาว", "บัญชา", "เมฆ"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "บัว", base: "บัว", reading: "buua" }
+      - { word: "ขาว", ref: "th-0356" }
+      - { word: "บัญชา", base: "บัญชา", reading: "ban-chaa" }
+      - { word: "เมฆ", ref: "th-5033" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Buakaw Banchamek"
+      date: "2026"
+      edition: "English Wikipedia, article Buakaw Banchamek, revision 1388777302 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Buakaw_Banchamek&oldid=1388777302"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11110"
+    target: "ผ้าไหมไทย"
+    reading: "pâa-mǎi tai"
+    ipa: "pʰaː˥˩.maj˩˩˦ tʰaj˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["ผ้าไหม", "ไทย"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ผ้าไหม", base: "ผ้าไหม", reading: "pâa-mǎi" }
+      - { word: "ไทย", ref: "th-0146" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Thai silk"
+      date: "2026"
+      edition: "English Wikipedia, article Thai silk, revision 1373297400 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Thai_silk&oldid=1373297400"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11111"
+    target: "สไบ"
+    reading: "sà-bai"
+    ipa: "sa˨˩.baj˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    notes:
+      - { id: "n1", kind: "note" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Sbai"
+      date: "2026"
+      edition: "English Wikipedia, article Sbai, revision 1389084114 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Sbai&oldid=1389084114"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11112"
+    target: "ขันโตก"
+    reading: "kǎn-dtòok"
+    ipa: "kʰan˩˩˦.toːk̚˨˩"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    notes:
+      - { id: "n1", kind: "note" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Khantok"
+      date: "2026"
+      edition: "English Wikipedia, article Khantok, revision 1382261616 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Khantok&oldid=1382261616"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11113"
+    target: "เรือนไทย"
+    reading: "rʉʉan tai"
+    ipa: "rɯa̯n˧ tʰaj˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["เรือน", "ไทย"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "เรือน", base: "เรือน", reading: "rʉʉan" }
+      - { word: "ไทย", ref: "th-0146" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Traditional Thai house"
+      date: "2026"
+      edition: "English Wikipedia, article Traditional Thai house, revision 1376658665 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Traditional_Thai_house&oldid=1376658665"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11114"
+    target: "หอไตร"
+    reading: "hɔ̌ɔ dtrai"
+    ipa: "hɔː˩˩˦ traj˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["หอ", "ไตร"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "หอ", base: "หอ", reading: "hɔ̌ɔ" }
+      - { word: "ไตร", base: "ไตร", reading: "dtrai" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Ho trai"
+      date: "2026"
+      edition: "English Wikipedia, article Ho trai, revision 1298223403 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Ho_trai&oldid=1298223403"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11115"
+    target: "เรือหางยาว"
+    reading: "rʉʉa hǎang yaao"
+    ipa: "rɯa̯˧ haːŋ˩˩˦ jaːw˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["เรือ", "หาง", "ยาว"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "เรือ", ref: "th-0705" }
+      - { word: "หาง", base: "หาง", reading: "hǎang" }
+      - { word: "ยาว", ref: "th-0301" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Long-tail boat"
+      date: "2026"
+      edition: "English Wikipedia, article Long-tail boat, revision 1386304734 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Long-tail_boat&oldid=1386304734"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11116"
+    target: "เรือพระที่นั่งสุพรรณหงส์"
+    reading: "rʉʉa prá tîi-nâng sù-pan-ná hǒng"
+    ipa: "rɯa̯˧ pʰraʔ˦˥ tʰiː˥˩.naŋ˥˩ su˨˩.pʰan˧.na˦˥ hoŋ˩˩˦"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["เรือ", "พระ", "ที่นั่ง", "สุพรรณ", "หงส์"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "เรือ", ref: "th-0705" }
+      - { word: "พระ", base: "พระ", reading: "prá" }
+      - { word: "ที่นั่ง", base: "ที่นั่ง", reading: "tîi-nâng" }
+      - { word: "สุพรรณ", base: "สุพรรณ", reading: "sù-pan-ná" }
+      - { word: "หงส์", base: "หงส์", reading: "hǒng" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Royal Barge Suphannahong"
+      date: "2026"
+      edition: "English Wikipedia, article Royal Barge Suphannahong, revision 1388713349 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Royal_Barge_Suphannahong&oldid=1388713349"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11117"
+    target: "ศิลปะไทย"
+    reading: "sǐn-lá-bpà tai"
+    ipa: "sin˩˩˦.la˦˥.paʔ˨˩ tʰaj˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["ศิลปะ", "ไทย"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ศิลปะ", ref: "th-5339" }
+      - { word: "ไทย", ref: "th-0146" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Thai art"
+      date: "2026"
+      edition: "English Wikipedia, article Thai art, revision 1381577606 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Thai_art&oldid=1381577606"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11118"
+    target: "ศิลปินแห่งชาติ"
+    reading: "sǐn-lá-bpin hɛ̀ng-châat"
+    ipa: "sin˩˩˦.la˦˥.pin˧ hɛŋ˨˩.tɕʰaːt̚˥˩"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["ศิลปิน", "แห่งชาติ"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ศิลปิน", ref: "th-0545" }
+      - { word: "แห่งชาติ", ref: "th-5835" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: National Artist (Thailand)"
+      date: "2026"
+      edition: "English Wikipedia, article National Artist (Thailand), revision 1386193896 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=National_Artist_(Thailand)&oldid=1386193896"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11119"
+    target: "ภาษาไทย"
+    reading: "paa-sǎa tai"
+    ipa: "pʰaː˧.saː˩˩˦ tʰaj˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["ภาษา", "ไทย"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "ภาษา", ref: "th-0145" }
+      - { word: "ไทย", ref: "th-0146" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Thai language"
+      date: "2026"
+      edition: "English Wikipedia, article Thai language, revision 1386888127 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Thai_language&oldid=1386888127"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11120"
+    target: "อักษรไทย"
+    reading: "àk-sɔ̌ɔn tai"
+    ipa: "ʔak̚˨˩.sɔːn˩˩˦ tʰaj˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["อักษร", "ไทย"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "อักษร", base: "อักษร", reading: "àk-sɔ̌ɔn" }
+      - { word: "ไทย", ref: "th-0146" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Thai script"
+      date: "2026"
+      edition: "English Wikipedia, article Thai script, revision 1387564240 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Thai_script&oldid=1387564240"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11121"
+    target: "อักษรธรรมล้านนา"
+    reading: "àk-sɔ̌ɔn tam láan-naa"
+    ipa: "ʔak̚˨˩.sɔːn˩˩˦ tʰam˧ laːn˦˥.naː˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["อักษร", "ธรรม", "ล้านนา"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "อักษร", base: "อักษร", reading: "àk-sɔ̌ɔn" }
+      - { word: "ธรรม", base: "ธรรม", reading: "tam" }
+      - { word: "ล้านนา", base: "ล้านนา", reading: "láan-naa" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Tai Tham script"
+      date: "2026"
+      edition: "English Wikipedia, article Tai Tham script, revision 1370827116 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Tai_Tham_script&oldid=1370827116"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
+  - id: "th-11122"
+    target: "นาฬิกาหกชั่วโมง"
+    reading: "naa-lí-gaa hòk chûua-moong"
+    ipa: "naː˧.li˦˥.kaː˧ hok̚˨˩ tɕʰua̯˥˩.moːŋ˧"
+    pos: "noun"
+    level: "B1"
+    modes: ["recognition", "listening"]
+    words: ["นาฬิกา", "หก", "ชั่วโมง"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "นาฬิกา", ref: "th-0420" }
+      - { word: "หก", ref: "th-0112" }
+      - { word: "ชั่วโมง", ref: "th-0395" }
+    source:
+      author: "anonymous"
+      work: "English Wikipedia: Thai six-hour clock"
+      date: "2026"
+      edition: "English Wikipedia, article Thai six-hour clock, revision 1334119760 (official dump of 1 December 2026, dumps.wikimedia.org), first sentence, with markup and bracketed text left out. The card text is the title of the linked Thai Wikipedia article (thwiki dump of 1 December 2026, langlinks and page tables), with any bracketed part left out; nothing is written by the builder."
+      url: "https://en.wikipedia.org/w/index.php?title=Thai_six-hour_clock&oldid=1334119760"
+      basis: "licensed"
+      licence: "CC-BY-SA-4.0"
+      licence_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+      jurisdiction: "US"
+      rights_checked: "2026-12-23"
