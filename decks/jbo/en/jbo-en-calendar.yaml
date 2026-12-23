@@ -1,0 +1,219 @@
+schema: 1
+id: "jbo-en-calendar"
+kind: "layer"
+core: "jbo-calendar"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Months and years"
+license: "CC-BY-SA-4.0"
+description: "Months and years: cabdei, prulamdei, bavlamdei, crisa, dunra, vensa, critu, citsi. Lojban words from Wiktionary entries and example sentences from Tatoeba. Not yet checked by a Lojban speaker: please report any mistake."
+tags: ["unreviewed"]
+cards:
+  "jbo-1009":
+    native: "today"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): today; x1 is the day occurring at the same time as x2 in day-standard x3. Sourced: Wiktionary Lojban entry \"cabdei\" (Appendix:Lojban/cabdei, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "dilnu cabdei":
+        native: "It's cloudy today."
+        bases:
+          "cabdei": "today"
+      "ma cabdei fasnu":
+        native: "What happens today?"
+        bases:
+          "cabdei": "today"
+  "jbo-1010":
+    native: "yesterday"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): yesterday; x1 is the day before x2 in day-standard x3. Sourced: Wiktionary Lojban entry \"prulamdei\" (Appendix:Lojban/prulamdei, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lenku ca lo prulamdei":
+        native: "It was cold yesterday."
+        bases:
+          "prulamdei": "yesterday"
+      "mo'u prulamdei snime carvi":
+        native: "Yesterday, snow fell."
+        bases:
+          "prulamdei": "yesterday"
+  "jbo-1011":
+    native: "tomorrow"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): tomorrow; x1 is the day after x2 in day-standard x3. Sourced: Wiktionary Lojban entry \"bavlamdei\" (Appendix:Lojban/bavlamdei, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ba carvi ca lo bavlamdei":
+        native: "It'll rain tomorrow."
+        bases:
+          "bavlamdei": "tomorrow"
+      "do ma gasnu ca lo bavlamdei":
+        native: "What are you doing tomorrow?"
+        bases:
+          "bavlamdei": "tomorrow"
+  "jbo-1012":
+    native: "summer"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): summer; x1 is summer/summertime [hot season] of year x2 at location x3. Sourced: Wiktionary Lojban entry \"crisa\" (Appendix:Lojban/crisa, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "sei lakne vi carvi de'i lo crisa":
+        native: "It tends to rain here a lot in the summer."
+        bases:
+          "crisa": "summer"
+      "lo ca crisa cu traji lo ka glare":
+        native: "This summer is incredibly hot."
+        bases:
+          "crisa": "summer"
+  "jbo-1013":
+    native: "winter"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): winter; x1 is winter/wintertime (cold season) of year x2 at location x3. Sourced: Wiktionary Lojban entry \"dunra\" (Appendix:Lojban/dunra, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "mi xebni lo dunra":
+        native: "I hate winter."
+        bases:
+          "dunra": "winter"
+      "mi na nelci lo dunra":
+        native: "I don't like winter."
+        bases:
+          "dunra": "winter"
+  "jbo-1014":
+    native: "spring"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): spring; x1 is spring/springtime [warming season] of year x2 at location x3; (adjective:) x1 is vernal. Sourced: Wiktionary Lojban entry \"vensa\" (Appendix:Lojban/vensa, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "do zmadu nelci lo vensa ji lo critu":
+        native: "Which do you like better, spring or autumn?"
+        bases:
+          "vensa": "spring"
+  "jbo-1015":
+    native: "autumn"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): autumn; x1 is autumn/fall [harvest/cooling season] of year x2 at location x3. Sourced: Wiktionary Lojban entry \"critu\" (Appendix:Lojban/critu, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1016":
+    native: "season"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): season; x1 is a season/is seasonal [cyclical interval], defined by interval/property x2, of year(s) x3. Sourced: Wiktionary Lojban entry \"citsi\" (Appendix:Lojban/citsi, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "lo dunra mi se nelci terai lo citsi":
+        native: "Winter is my favorite season."
+        bases:
+          "citsi": "season"
+  "jbo-1017":
+    native: "daytime"
+    wiktionary: true
+    notes:
+      "n1": "Places (Wiktionary): x1 is the daytime of day x2 at location x3; x1 is diurnal. Sourced: Wiktionary Lojban entry \"donri\" (Appendix:Lojban/donri, dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; example sentences and their translations from Tatoeba (CC BY 2.0 FR); not checked by a native speaker."
+    examples:
+      "ca donri midju":
+        native: "It is midday."
+        bases:
+          "donri": "daytime"
+      "mi vi citka ca ro donri":
+        native: "I eat here every day."
+        bases:
+          "donri": "daytime"
+  "jbo-1018":
+    native: "Monday"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (when day 1 is Monday) Monday. Sourced: Wiktionary Lojban entry \"padjed.\" (Appendix:Lojban/padjed., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1019":
+    native: "Tuesday"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (when day 1 is Monday) Tuesday. Sourced: Wiktionary Lojban entry \"redjed.\" (Appendix:Lojban/redjed., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1020":
+    native: "Wednesday"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (when day 1 is Monday) Wednesday. Sourced: Wiktionary Lojban entry \"cidjed.\" (Appendix:Lojban/cidjed., dump of 2026-12-01), CC BY-SA; IPA from Wiktionary; not checked by a native speaker."
+  "jbo-1021":
+    native: "Thursday"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (when day 1 is Monday) Thursday. Sourced: Wiktionary Lojban entry \"vodjed.\" (Appendix:Lojban/vodjed., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1022":
+    native: "Friday"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (when day 1 is Monday) Friday. Sourced: Wiktionary Lojban entry \"mudjed.\" (Appendix:Lojban/mudjed., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1023":
+    native: "Saturday"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (when day 1 is Monday) Saturday. Sourced: Wiktionary Lojban entry \"xadjed.\" (Appendix:Lojban/xadjed., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1024":
+    native: "Sunday"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): (when day 1 is Monday) Sunday. Sourced: Wiktionary Lojban entry \"zedjed.\" (Appendix:Lojban/zedjed., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1025":
+    native: "Sunday"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): Sunday. Sourced: Wiktionary Lojban entry \"soldei\" (Appendix:Lojban/soldei, dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1026":
+    native: "one o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): one o'clock. Sourced: Wiktionary Lojban entry \"pacac.\" (Appendix:Lojban/pacac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1027":
+    native: "two o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): two o'clock. Sourced: Wiktionary Lojban entry \"recac.\" (Appendix:Lojban/recac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1028":
+    native: "three o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): three o'clock. Sourced: Wiktionary Lojban entry \"cicac.\" (Appendix:Lojban/cicac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1029":
+    native: "four o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): four o'clock. Sourced: Wiktionary Lojban entry \"vocac.\" (Appendix:Lojban/vocac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1030":
+    native: "five o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): five o'clock. Sourced: Wiktionary Lojban entry \"mucac.\" (Appendix:Lojban/mucac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1031":
+    native: "six o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): six o'clock. Sourced: Wiktionary Lojban entry \"xacac.\" (Appendix:Lojban/xacac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1032":
+    native: "seven o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): seven o'clock. Sourced: Wiktionary Lojban entry \"zecac.\" (Appendix:Lojban/zecac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1033":
+    native: "eight o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): eight o'clock. Sourced: Wiktionary Lojban entry \"bicac.\" (Appendix:Lojban/bicac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1034":
+    native: "nine o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): nine o'clock. Sourced: Wiktionary Lojban entry \"socac.\" (Appendix:Lojban/socac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1035":
+    native: "ten o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): ten o'clock. Sourced: Wiktionary Lojban entry \"daucac.\" (Appendix:Lojban/daucac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1036":
+    native: "eleven o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): eleven o'clock. Sourced: Wiktionary Lojban entry \"feicac.\" (Appendix:Lojban/feicac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
+  "jbo-1037":
+    native: "twelve o'clock"
+    wiktionary: true
+    notes:
+      "n1": "Definition (Wiktionary): twelve o'clock. Sourced: Wiktionary Lojban entry \"gaicac.\" (Appendix:Lojban/gaicac., dump of 2026-12-01), CC BY-SA; not checked by a native speaker."
