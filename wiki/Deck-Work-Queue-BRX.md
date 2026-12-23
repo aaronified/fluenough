@@ -76,4 +76,4 @@ Sources, replacing the "source is thin" finding of section 2: the Bodo Wiktionar
 | Proverbs | only 3 have English; the Wikisource dump has no Bodo proverbs |
 | Recommendations for films Jwlwi, Dau Huduni Methai and Sahitya Akademi books | no sourced birth or publication year |
 
-Branches to delete: `decks/brx-c-words`, `decks/brx-c-culture`.
+No Bodo branches are left on the remote.
