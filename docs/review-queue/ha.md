@@ -18,6 +18,7 @@ Facets a deck builder doubts, for a Hausa reviewer. See [README](README.md). Row
 | course-wide | all units from ha-0500 | Translation-table words (about 200) come from English pages, with no gender, plural or tone marks. Are they natural Hausa? | Sonnet builder (ha word completion) | 2026-12-23 |
 | course-wide | all units from ha-0500 | Theme placement was done by hand and some units are loose fits (things, ideas and values, adverbs). Which words are too rare to teach? | Sonnet builder (ha word completion) | 2026-12-23 |
 | course-wide | ha-grammar-person-aspect-pronouns, -tenses, -negation | The forms were respelled from Wikipedia's pronoun table (tone and length dropped, j as y, ʃ as sh). Are they right in Boko? | Sonnet builder (ha word completion) | 2026-12-23 |
+| unit-level | ha-grammar-be-and-have | Only Wikipedia's negative possessive row, respelled in Boko (ba ni, ba ka). Right before da? | Sonnet builder (ha grammar) | 2026-12-23 |
 | course-wide | ha-grammar-tones, -sound-differences | The pairs are two Wiktionary words each. Are the meanings and marks right? | Sonnet builder (ha word completion) | 2026-12-23 |
 
 | card id | unit | facet | concern (optional) | raised by | date |

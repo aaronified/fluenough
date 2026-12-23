@@ -13,7 +13,7 @@
 #
 # Unit 1 is written: the phrasebook and the first words. So are the word
 # units Wiktionary could fill (its Hausa entries and translation tables),
-# many of them thinner than their planned size, and eight grammar tables.
+# many of them thinner than their planned size, and nine grammar tables.
 # Every other unit is planned, so the course teaches each as "Coming" until
 # its deck is written. The passages are placeholders: each describes its
 # unit's theme or grammar and is reworded when the passage is written.
@@ -26,7 +26,7 @@ schema: 1
 kind: "path"
 id: "ha-path"
 language: "ha"
-description: "Hausa: the planned path to B1. Written so far: the phrasebook, the first words, word units from Wiktionary and eight grammar tables."
+description: "Hausa: the planned path to B1. Written so far: the phrasebook, the first words, word units from Wiktionary and nine grammar tables."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -162,7 +162,9 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Hausa on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Hausa on the theme market" } }
-  - planned: { id: "ha-grammar-be-and-have", grammar: ["be-and-have"] }
+  - decks: ["ha-grammar-be-and-have"]
+    grammar: ["be-and-have"]
+    words: 0
     listening_passages:
       - { id: "grammar-be-and-have-heard", text: { "en": "A short spoken passage in Hausa showing be and have" } }
     reading_passages:
