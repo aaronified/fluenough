@@ -1,0 +1,24 @@
+schema: 1
+id: "ha-en-grammar-not-having"
+kind: "layer"
+core: "ha-grammar-not-having"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Not having"
+description: "The negative possessive forms of the Hausa pronouns, used to say someone does not have something. Not yet checked by a Hausa speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "Not having"
+  slot_name: "form"
+  slots:
+    "negative-possessive": "negative possessive (not having)"
+  entries:
+    "ni": "I"
+    "mu": "we"
+    "kai": "you (one man)"
+    "ke": "you (one woman)"
+    "ku": "you (more than one)"
+    "shi": "he"
+    "ita": "she"
+    "su": "they"
+  notes: "Forms from the pronoun table of the Wikipedia article on the Hausa language (CC BY-SA 4.0), row labelled negative (possessives). The table writes tone, long vowels and ʃ for sh; here they are written in ordinary Boko spelling. Tatoeba sentences taught in this course put them before da: Ba shi da hankali (He has no common sense), Ba ni da kuɗi da yawa (I don't have much ready money)."
