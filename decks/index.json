@@ -9,6 +9,7 @@
     {"content_sha256": "9c501fb5e1e4f3b4855ac99682f7bb13bf5030e29c2f7c073c56ab55df1c3d55", "kind": "creators", "min_app": "0.9.6", "path": "decks/creators/ar.yaml", "schema": 1, "sha256": "9c501fb5e1e4f3b4855ac99682f7bb13bf5030e29c2f7c073c56ab55df1c3d55", "size": 4844},
     {"content_sha256": "ef06bbc0642d728bd45290863a50637a0563a8b266c8955b0a3198d873a8204a", "kind": "creators", "min_app": "0.9.6", "path": "decks/creators/as.yaml", "schema": 1, "sha256": "ef06bbc0642d728bd45290863a50637a0563a8b266c8955b0a3198d873a8204a", "size": 13183},
     {"content_sha256": "cf39bc534b9c9d9310d1a83fd2d45de51af7f68f86cc7728aee7f7cdcac3544b", "kind": "creators", "min_app": "0.9.6", "path": "decks/creators/awa.yaml", "schema": 1, "sha256": "cf39bc534b9c9d9310d1a83fd2d45de51af7f68f86cc7728aee7f7cdcac3544b", "size": 3919},
+    {"content_sha256": "6b7f092bf5cd4a3b900891ecdd292e32af9ffc73370221e644a5f72f667ef5ca", "kind": "creators", "min_app": "0.9.6", "path": "decks/creators/bgc.yaml", "schema": 1, "sha256": "6b7f092bf5cd4a3b900891ecdd292e32af9ffc73370221e644a5f72f667ef5ca", "size": 1757},
     {"content_sha256": "808d70e94179d3f23023e61f683ac7fe7876731a5504327a308868790d863ee4", "kind": "creators", "min_app": "0.9.6", "path": "decks/creators/bho.yaml", "schema": 1, "sha256": "808d70e94179d3f23023e61f683ac7fe7876731a5504327a308868790d863ee4", "size": 4641},
     {"content_sha256": "94437bb9dbf1ecba9205f2befd1a3b425b8f5839ef6398230b44b94aeb0333dd", "kind": "creators", "min_app": "0.9.6", "path": "decks/creators/bn.yaml", "schema": 1, "sha256": "94437bb9dbf1ecba9205f2befd1a3b425b8f5839ef6398230b44b94aeb0333dd", "size": 44535},
     {"content_sha256": "07528fd6d749e1bc78dc62aed93b049bf634d4278ac30f5509f19d11b9fb8ddc", "kind": "creators", "min_app": "0.9.6", "path": "decks/creators/brx.yaml", "schema": 1, "sha256": "07528fd6d749e1bc78dc62aed93b049bf634d4278ac30f5509f19d11b9fb8ddc", "size": 2341},
@@ -76,6 +77,7 @@
     {"content_sha256": "2fa011bc17f9e0b20b23d05d5bd0a3f46cb6717b9b6c07e8a55a4ef39e1e8819", "kind": "recommendations", "min_app": "0.9.6", "path": "decks/recommendations/ar.yaml", "schema": 1, "sha256": "2fa011bc17f9e0b20b23d05d5bd0a3f46cb6717b9b6c07e8a55a4ef39e1e8819", "size": 9535},
     {"content_sha256": "43d2595a71881846af994675419cddbb7e820f913f6e2ee700af1015c149aa01", "kind": "recommendations", "min_app": "0.9.6", "path": "decks/recommendations/as.yaml", "schema": 1, "sha256": "43d2595a71881846af994675419cddbb7e820f913f6e2ee700af1015c149aa01", "size": 9926},
     {"content_sha256": "1e1ea9cb5fa0b8d7801c035a702c7cdfbd1454166041da49b810fb86249b7e91", "kind": "recommendations", "min_app": "0.9.6", "path": "decks/recommendations/awa.yaml", "schema": 1, "sha256": "1e1ea9cb5fa0b8d7801c035a702c7cdfbd1454166041da49b810fb86249b7e91", "size": 3368},
+    {"content_sha256": "bc1f3d04f59fd865bafe0c1ba119832cd52f77917827a63c5a46ce8080316ad8", "kind": "recommendations", "min_app": "0.9.6", "path": "decks/recommendations/bgc.yaml", "schema": 1, "sha256": "bc1f3d04f59fd865bafe0c1ba119832cd52f77917827a63c5a46ce8080316ad8", "size": 1360},
     {"content_sha256": "6d165e5d4da4c4fde5c6dcec1828e95edd39875f1a20a78564d40d717cd9d267", "kind": "recommendations", "min_app": "0.9.6", "path": "decks/recommendations/bho.yaml", "schema": 1, "sha256": "6d165e5d4da4c4fde5c6dcec1828e95edd39875f1a20a78564d40d717cd9d267", "size": 5070},
     {"content_sha256": "6b5e2525001c964b321ab923631dd9a125e4a99400d515e7d455c5783e609b17", "kind": "recommendations", "min_app": "0.9.6", "path": "decks/recommendations/bn.yaml", "schema": 1, "sha256": "6b5e2525001c964b321ab923631dd9a125e4a99400d515e7d455c5783e609b17", "size": 22614},
     {"content_sha256": "990a1134e765e5352913fc72bb72c93f437f2f89c2b25792cba4af190e36af1e", "kind": "recommendations", "min_app": "0.9.6", "path": "decks/recommendations/brx.yaml", "schema": 1, "sha256": "990a1134e765e5352913fc72bb72c93f437f2f89c2b25792cba4af190e36af1e", "size": 7354},
@@ -1997,7 +1999,7 @@
       "script": "devanagari",
       "script_decks": false,
       "natives": [{"code": "en", "name": "English"}],
-      "size": 226927,
+      "size": 244027,
       "path": ["bgc-phrasebook", "bgc-first-words", "bgc-questions", "bgc-family", "bgc-everyday-verbs", "bgc-adverbs", "bgc-quantities", "bgc-describing", "bgc-location", "bgc-more-verbs", "bgc-work", "bgc-food", "bgc-directions", "bgc-body", "bgc-places", "bgc-things", "bgc-home", "bgc-clothes", "bgc-animals", "bgc-daily-life", "bgc-weather", "bgc-festivals", "bgc-illness", "bgc-school", "bgc-appearance", "bgc-nature", "bgc-geography", "bgc-health", "bgc-feelings", "bgc-news", "bgc-agriculture", "bgc-history", "bgc-relationships"],
       "units": [
         {"decks": ["bgc-phrasebook", "bgc-first-words"], "has": {"en": 39}, "words": 39},
@@ -2157,6 +2159,13 @@
         {"content_sha256": "f3f00ed6a0611047be0b8a0205f8f84826eb42f052b007b3836b2989e73318ef", "deck": "bgc-things", "kind": "layer", "native": "en", "path": "decks/bgc/en/bgc-en-things.yaml", "schema": 1, "sha256": "f3f00ed6a0611047be0b8a0205f8f84826eb42f052b007b3836b2989e73318ef", "size": 7167},
         {"content_sha256": "e7aecff64f01154628f075807daca749dda1e3ba784ff4a1066720cd68814ddc", "deck": "bgc-weather", "kind": "layer", "native": "en", "path": "decks/bgc/en/bgc-en-weather.yaml", "schema": 1, "sha256": "e7aecff64f01154628f075807daca749dda1e3ba784ff4a1066720cd68814ddc", "size": 2538},
         {"content_sha256": "0437616d107ae4014eea62e383e4dce9dda622dbe3b6ad643d2c4d4032858e36", "deck": "bgc-work", "kind": "layer", "native": "en", "path": "decks/bgc/en/bgc-en-work.yaml", "schema": 1, "sha256": "0437616d107ae4014eea62e383e4dce9dda622dbe3b6ad643d2c4d4032858e36", "size": 1242}
+      ],
+      "situations": [
+        {"content_sha256": "f3af1027d9b61f77ca8227e989a9eb557726c1f48c98dc7fc6901f9ca6c762e4", "kind": "situations", "min_app": "0.10.3", "path": "decks/bgc/bgc-situations.yaml", "schema": 1, "sha256": "f3af1027d9b61f77ca8227e989a9eb557726c1f48c98dc7fc6901f9ca6c762e4", "size": 2118}
+      ],
+      "shelves": [
+        {"cards": 12, "content_sha256": "543bba67b0fa733e806c0fa35420c6d30da2c13d98f4233940a2408f3b4a697b", "core": "bgc-culture-1", "deck": "bgc-culture-1", "genre": "culture", "hidden": false, "kind": "vocab", "level": "B1", "min_app": "0.9.6", "part": "core", "path": "decks/bgc/bgc-culture-1.yaml", "schema": 1, "section": "beyond-basics", "sha256": "543bba67b0fa733e806c0fa35420c6d30da2c13d98f4233940a2408f3b4a697b", "size": 10630, "weave": true},
+        {"cards": 12, "content_sha256": "0c36fdfce41eec884faf0bd72ce0ac8320c57dc0e8e7019a79bac51ab5ff010b", "core": "bgc-culture-1", "deck": "bgc-culture-1", "genre": "culture", "hidden": false, "kind": "layer", "level": "B1", "min_app": "0.9.6", "native": "en", "path": "decks/bgc/en/bgc-en-culture-1.yaml", "schema": 1, "section": "beyond-basics", "sha256": "0c36fdfce41eec884faf0bd72ce0ac8320c57dc0e8e7019a79bac51ab5ff010b", "size": 4352, "title": "Haryana: people, places and festivals", "weave": true}
       ],
       "fonts": [
         {"family": "Noto Sans Devanagari", "path": "decks/fonts/devanagari/NotoSansDevanagari.ttf", "script": "devanagari", "sha256": "14ec4af41f27482216d1c2229f417ff9b1425e1babb014e57d1d40d03229853e", "size": 641944},
