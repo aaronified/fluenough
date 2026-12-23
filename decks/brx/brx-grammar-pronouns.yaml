@@ -1,0 +1,74 @@
+schema: 1
+id: "brx-grammar-pronouns"
+part: "core"
+kind: "grammar"
+language: { code: "brx", iso639_3: "brx", name: "Bodo", script: "devanagari", icon: "बो" }
+license: "CC-BY-SA-4.0"
+source: "Wiktionary (en.wiktionary.org, Template:brx-personal pronouns, dump of 2026-12-01), readings by Wiktionary Module:brx-translit, CC BY-SA 4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["singular", "plural"]
+  entries:
+    - lemma: "आं"
+      key: "i"
+      reading: "aŋ"
+      forms:
+        "singular": "आं"
+        "plural": "जों"
+      readings:
+        "singular": "aŋ"
+        "plural": "zwŋ"
+    - lemma: "नों"
+      key: "you"
+      reading: "nwŋ"
+      forms:
+        "singular": "नों"
+        "plural": "नोंसोर"
+      readings:
+        "singular": "nwŋ"
+        "plural": "nwŋswr"
+    - lemma: "नोंथां"
+      key: "you-honorific"
+      reading: "nwŋtaŋ"
+      forms:
+        "singular": "नोंथां"
+        "plural": "नोंथांमोन"
+      readings:
+        "singular": "nwŋtaŋ"
+        "plural": "nwŋtaŋmwn"
+    - lemma: "बि"
+      key: "he-near"
+      reading: "bi"
+      forms:
+        "singular": "बि"
+        "plural": "बिसोर"
+      readings:
+        "singular": "bi"
+        "plural": "biswr"
+    - lemma: "बै"
+      key: "he-far"
+      reading: "bwi"
+      forms:
+        "singular": "बै"
+        "plural": "बैसोर"
+      readings:
+        "singular": "bwi"
+        "plural": "bwiswr"
+    - lemma: "बिथां"
+      key: "he-near-honorific"
+      reading: "bitaŋ"
+      forms:
+        "singular": "बिथां"
+        "plural": "बिथांमोन"
+      readings:
+        "singular": "bitaŋ"
+        "plural": "bitaŋmwn"
+    - lemma: "बैथां"
+      key: "he-far-honorific"
+      reading: "bwitaŋ"
+      forms:
+        "singular": "बैथां"
+        "plural": "बैथांमोन"
+      readings:
+        "singular": "bwitaŋ"
+        "plural": "bwitaŋmwn"
