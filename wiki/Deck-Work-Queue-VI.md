@@ -97,3 +97,9 @@ B1Progress (the app's own measure, computed from `decks/index.json` of decks-liv
 PRs (all squash-merged to decks-live after one Sonnet review and green CI): #2242 A2 words (21 decks), #2243 B1 words (22 decks plus 3 top-ups), #2246 grammar (14 topics, 12 sentence decks), #2250 and #2252 Tatoeba sentence decks (33 plus 12), #2251 situations. #2244 (culture 71 cards, proverbs 55, creators) is the last open PR; it waits on #2248 (13 ids added to `MEANING_ALL_REQUIRED` on main, for culture meanings that are Wiktionary's translation of a multi-sentence quotation).
 
 Gaps and reasons: see the sections of this page for words, culture, grammar, sentences and situations. In short: the four short units ran out of clean everyday Wiktionary lemmas; only about 800 of 22,190 Tatoeba vie-eng pairs map to course cards with fitting senses; passive and negation grammar decks are thin because Wiktionary lists few markers; no Wiktionary appendix exists for Vietnamese pronouns or classifiers; culture stops at authors who died before 1955 with Wiktionary-given translations. Nothing is checked by a Vietnamese speaker. Known A1 follow-up: the Hà Nội IPA of tôi, một, không, bạn, xin, ơn, tốt, lỗi, vâng, và, hoặc, nước, tạm, biệt on the first-words and phrasebook cards differs from the current Wiktionary entry (needs its own fix PR).
+
+## Culture top-up 2026-12-23
+
+PR #2383 (`decks/vi-c-culture-5` to `decks-live`): 13 cards in `vi-culture-5` (`vi-12072` to `vi-12084`), taking culture from 71 to 84 once merged. **Open**: one Sonnet review with no blocking findings and green CI, but the session's permission system denied the merge.
+
+Source: viwiki article titles with the first sentence of the linked English Wikipedia article, from the official dumps of 2026-12-01 (the API answered 429; owner approval of dumps, 2026-12-22). Cải lương was dropped: the source sentence has an unmatched bracket.
