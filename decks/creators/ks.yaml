@@ -1,16 +1,25 @@
 # The people behind the Kashmiri culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
-# The year of birth is the one in the short description of the English Wikipedia article named above the entry (read 2026-12-17, CC BY-SA 4.0); the bio is taken
-# from the article, nothing added. No Kashmiri name is given: no Wikipedia page read gives one. No pictures: none has a licence checked yet.
+# Entries after the first: years from the English Wikipedia article named above each (official dump of 2026-12-01, read 2026-12-23), the bio shortened from its opening; a Kashmiri name is
+# the title of the linked Kashmiri Wikipedia article where the ks engine reads it. For the first entry, the year of birth is the one in the short description of the English Wikipedia article named above the entry (read 2026-12-17, CC BY-SA 4.0); the bio is taken
+# from the article, nothing added. For the first entry no Kashmiri name is given. No pictures: none has a licence checked yet.
 schema: 1
 kind: "creators"
 id: "creators-ks"
 language: "ks"
 license: "CC-BY-SA-4.0"
 eras:
+  - id: "medieval"
+    name: { en: "Fourteenth to sixteenth centuries" }
+    from: 1300
+    to: 1600
+  - id: "xix"
+    name: { en: "Eighteenth and nineteenth centuries" }
+    from: 1750
+    to: 1900
   - id: "xx"
-    name: { en: "Twentieth century" }
+    name: { en: "Twentieth century and after" }
     from: 1900
-    to: 2000
+    to: null
 creators:
   # Wikipedia: Aamir_Bashir
   - id: "ks-aamir-bashir"
@@ -21,3 +30,201 @@ creators:
     era: "xx"
     bio:
       en: "Aamir Bashir is an Indian actor, film producer and director who works in Hindi films, born and raised in Kashmir. For his directorial debut Harud he won the National Film Award for Best Urdu Feature Film at the 60th National Film Awards."
+  # Wikipedia: Lalleshwari
+  - id: "ks-lal-ded"
+    name:
+      ks: { text: "لَل دؠد", reading: "lal dyad", ipa: "lal d̪ʲad̪" }
+      en: { text: "Lal Ded" }
+    born: { year: 1320, circa: true }
+    died: { year: 1392, circa: true }
+    era: "medieval"
+    bio:
+      en: "Lalleshwari, also commonly known as Lal Ded, was a Kashmiri mystic of the Kashmir Shaivism school of Hindu philosophy. She was the creator of the style of mystic poetry called vatsun or Vakhs."
+  # Wikipedia: Nund_Rishi
+  - id: "ks-nund-rishi"
+    name:
+      ks: { text: "نُنٛدٕ ریٛۆش", reading: "num̐dụ ryoś", ipa: "nũd̪ɨ rʲoʃ" }
+      en: { text: "Nund Rishi" }
+    born: { year: 1377, circa: true }
+    died: { year: 1438, circa: true }
+    era: "medieval"
+    bio:
+      en: "Nund Rishi was a Kashmiri Sufi saint, mystic, poet and Islamic preacher. He is regarded among the founders of the Rishi order."
+  # Wikipedia: Habba_Khatoon
+  - id: "ks-habba-khatoon"
+    name:
+      ks: { text: "حَبہٕ خوتوٗن", reading: "habụ k͟hōtūn", ipa: "habɨ xoːt̪uːn" }
+      en: { text: "Habba Khatoon" }
+    born: 1554
+    died: 1609
+    era: "medieval"
+    bio:
+      en: "Habba Khatoon, also known by the honorary title The Nightingale of Kashmir, was a Kashmiri Muslim poet and ascetic in the 16th century."
+  # Wikipedia: Mahmud_Gami
+  - id: "ks-mahmud-gami"
+    name:
+      ks: { text: "مَحموٗد گٲمی", reading: "mahmūd gạ̄mī", ipa: "mahmuːd̪ ɡəːmiː" }
+      en: { text: "Mahmud Gami" }
+    born: { year: 1765, circa: true }
+    died: { year: 1855, circa: true }
+    era: "xix"
+    bio:
+      en: "Mahmud Gami was a nineteenth-century Kashmiri poet from Doru Shahabad. He is well known for introducing the Persian forms of masnavi and ghazal to the Kashmiri language."
+  # Wikipedia: Rasul_Mir
+  - id: "ks-rasul-mir"
+    name:
+      ks: { text: "رَسوٗل میٖر", reading: "rasūl mīr", ipa: "rasuːl miːr" }
+      en: { text: "Rasul Mir" }
+    born: 1840
+    died: 1870
+    era: "xix"
+    bio:
+      en: "Rasul Mir, also known as Rasul Mir Shahabadi, was a Kashmiri romantic poet born in Doru Shahabad."
+  # Wikipedia: Mahjoor
+  - id: "ks-mahjoor"
+    name:
+      ks: { text: "مَہجوٗر", reading: "mahjūr", ipa: "mahd͡ʒuːr" }
+      en: { text: "Mahjoor" }
+    born: 1885
+    died: 1952
+    era: "xx"
+    bio:
+      en: "Peerzada Ghulam Ahmad, known by his pen name as Mahjoor, was a poet of the Kashmir Valley. He is recognized as father of Kashmiri poetry."
+  # Wikipedia: Zinda_Kaul
+  - id: "ks-zinda-kaul"
+    name:
+      ks: { text: "زِندَہ کول", reading: "zindah kōl", ipa: "zind̪ah koːl" }
+      en: { text: "Zinda Kaul" }
+    born: 1884
+    died: 1965
+    era: "xx"
+    bio:
+      en: "Zinda Kaul was a Kashmiri poet, writer and teacher. He composed in Persian, Hindi, Urdu and Kashmiri."
+  # Wikipedia: Abdul_Ahad_Azad
+  - id: "ks-abdul-ahad-azad"
+    name:
+      en: { text: "Abdul Ahad Azad" }
+    born: 1903
+    died: 1948
+    era: "xx"
+    bio:
+      en: "Abdul Ahad Azad was a Kashmiri poet, historian and literary critic, born in the Rangar village of Chadoora in Budgam district."
+  # Wikipedia: Dinanath_Nadim
+  - id: "ks-dinanath-nadim"
+    name:
+      ks: { text: "ديٖنا ناتھ نٲدِم", reading: "dīnā nāth nạ̄dim", ipa: "d̪iːnaː naːt̪ʰ nəːd̪im" }
+      en: { text: "Dinanath Nadim" }
+    born: 1916
+    died: 1988
+    era: "xx"
+    bio:
+      en: "Dinanath Kaul Nadim was a prominent Kashmiri poet of the 20th century."
+  # Wikipedia: Rehman_Rahi
+  - id: "ks-rehman-rahi"
+    name:
+      ks: { text: "رَحمان راہی", reading: "rahmān rāhī", ipa: "rahmaːn raːhiː" }
+      en: { text: "Rehman Rahi" }
+    born: 1925
+    died: 2023
+    era: "xx"
+    bio:
+      en: "Abdur Rehman Rahi was a Kashmiri poet, translator and critic. He is the first Kashmiri writer to be awarded the Jnanpith."
+  # Wikipedia: Amin_Kamil
+  - id: "ks-amin-kamil"
+    name:
+      en: { text: "Amin Kamil" }
+    born: 1924
+    died: 2014
+    era: "xx"
+    bio:
+      en: "Amin Kamil was a Kashmiri poet, literary critic, researcher and editor. He is also known for his short stories."
+  # Wikipedia: Ghulam_Nabi_Firaq
+  - id: "ks-ghulam-nabi-firaq"
+    name:
+      en: { text: "Ghulam Nabi Firaq" }
+    born: 1927
+    died: 2016
+    era: "xx"
+    bio:
+      en: "Ghulam Nabi Firaq was a Kashmiri poet, writer and an educationist."
+  # Wikipedia: Raj_Begum
+  - id: "ks-raj-begum"
+    name:
+      en: { text: "Raj Begum" }
+    born: 1927
+    died: 2016
+    era: "xx"
+    bio:
+      en: "Raj Begum was an Indian playback and folk singer from Kashmir. She was often called the Nightingale or Melody Queen of Kashmir."
+  # Wikipedia: Moti_Lal_Kemmu
+  - id: "ks-moti-lal-kemmu"
+    name:
+      en: { text: "Moti Lal Kemmu" }
+    born: 1933
+    died: 2018
+    era: "xx"
+    bio:
+      en: "Moti Lal Kemmu was an Indian contemporary playwright from Jammu and Kashmir."
+  # Wikipedia: Marghoob_Banihali
+  - id: "ks-marghoob-banihali"
+    name:
+      en: { text: "Marghoob Banihali" }
+    born: 1937
+    died: 2021
+    era: "xx"
+    bio:
+      en: "Marghoob Banihali was a Kashmiri poet from Bankoot, Banihal."
+  # Wikipedia: Ghulam_Nabi_Khayal
+  - id: "ks-ghulam-nabi-khayal"
+    name:
+      en: { text: "Ghulam Nabi Khayal" }
+    born: 1939
+    died: 2023
+    era: "xx"
+    bio:
+      en: "Ghulam Nabi Khayal was an Indian Kashmiri poet and essayist. He authored 30 books in Kashmiri, Urdu and English."
+  # Wikipedia: Farooq_Nazki
+  - id: "ks-farooq-nazki"
+    name:
+      en: { text: "Farooq Nazki" }
+    born: 1940
+    died: 2024
+    era: "xx"
+    bio:
+      en: "Farooq Nazki was an Indian poet, broadcaster and media personality from Jammu and Kashmir."
+  # Wikipedia: Zareef_Ahmad_Zareef
+  - id: "ks-zareef-ahmad-zareef"
+    name:
+      en: { text: "Zareef Ahmad Zareef" }
+    born: 1943
+    living: true
+    era: "xx"
+    bio:
+      en: "Zareef Ahmad Zareef is a Kashmiri poet, writer, social activist and environmentalist. He is best known for his satirical poetry."
+  # Wikipedia: Naseem_Shafaie
+  - id: "ks-naseem-shafaie"
+    name:
+      en: { text: "Naseem Shafaie" }
+    born: 1952
+    living: true
+    era: "xx"
+    bio:
+      en: "Naseem Shafaie is a Kashmiri language poet. Her collection Na Thsay Na Aks won the 2011 Sahitya Akademi Award for Kashmiri."
+  # Wikipedia: Prabhat_Mukherjee
+  - id: "ks-prabhat-mukherjee"
+    name:
+      en: { text: "Prabhat Mukherjee" }
+    born: 1917
+    died: 1997
+    era: "xx"
+    bio:
+      en: "Prabhat Mukherjee was an Indian film director, actor and writer."
+  # Wikipedia: Ezra_Mir
+  - id: "ks-ezra-mir"
+    name:
+      en: { text: "Ezra Mir" }
+    born: 1903
+    died: 1993
+    era: "xx"
+    bio:
+      en: "Ezra Mir was an Indian film-maker, known for his documentary films."

@@ -2,8 +2,8 @@
 # the questions after the learner has marked the work as seen. Nothing of a work is quoted (wiki/Plan-Language-Completeness.md,
 # "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
 # page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
-# Only one work is listed: the other Kashmiri works on Wikipedia (the films Mainz Raat and Akh Daleel Loolech, the poets' collections) either have no
-# article for their maker with a year of birth, or give no year, no script or no language for the work. No Kashmiri title is given: no page read gives one.
+# Three films are listed: the other Kashmiri works on Wikipedia (the films Mainz Raat, Valley of Saints and Akh Daleel Loolech, the poets' collections)
+# either have no article for their maker with a year of birth, or give no year, no script or no language for the work. No Kashmiri title is given: no page read gives one.
 schema: 1
 kind: "recommendations"
 id: "recommendations-ks"
@@ -22,4 +22,30 @@ recommendations:
       - { id: "q1", prompt: { en: "What does the title Harud mean?" }, options: { en: ["Autumn", "Winter", "Spring"] }, answer: 1 }
       - { id: "q2", prompt: { en: "In which city does the film take place?" }, options: { en: ["Jammu", "Srinagar", "Delhi"] }, answer: 2 }
       - { id: "q3", prompt: { en: "At which festival did it premiere in 2010?" }, options: { en: ["Cannes Film Festival", "Berlin Film Festival", "Toronto International Film Festival"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Shayar-e-Kashmir_Mahjoor, Kashmiri_cinema, Prabhat_Mukherjee
+  - id: "ks-rec-shayar-e-kashmir-mahjoor"
+    medium: "film"
+    title: { text: "Shayar-e-Kashmir Mahjoor" }
+    creator: ["ks-prabhat-mukherjee"]
+    year: 1972
+    level: "B1"
+    briefing: { en: "A biographical film about the Kashmiri poet Mahjoor, made in Urdu and Kashmiri as a joint venture of the Department of Information of Jammu and Kashmir and the filmmaker Prabhat Mukherjee. The cast includes Balraj Sahni and Parikshat Sahni." }
+    questions:
+      - { id: "q1", prompt: { en: "Whose life does the film tell?" }, options: { en: ["The poet Mahjoor", "The poet Rasul Mir", "The poet Rehman Rahi"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which languages was the film made in?" }, options: { en: ["Hindi and Bengali", "Urdu and Kashmiri", "Persian and Sanskrit"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who played the title role?" }, options: { en: ["Pran Kishore", "Mohammad Yousuf Qureshi", "Balraj Sahni"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Kashmiri_cinema, Ezra_Mir
+  - id: "ks-rec-pamposh"
+    medium: "film"
+    title: { text: "Pamposh" }
+    creator: ["ks-ezra-mir"]
+    year: 1952
+    level: "B1"
+    briefing: { en: "A 1952 documentary by Ezra Mir, whose title means lotus. It was the first Kashmiri film shown at the Cannes Film Festival." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title Pamposh mean?" }, options: { en: ["Lotus", "Saffron", "Snow"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What kind of film is Pamposh?" }, options: { en: ["A comedy", "A documentary", "A cartoon"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "At which film festival was it shown?" }, options: { en: ["Berlin", "Venice", "Cannes"] }, answer: 3 }
     tags: ["unreviewed"]
