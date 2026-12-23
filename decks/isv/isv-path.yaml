@@ -5,10 +5,10 @@
 #
 # This is also Interslavic's B1 plan (docs/DECK-FORMAT.md, "The B1 plan"):
 # every unit from the first words to B1, with its size in words, its
-# grammar topics, the three milestones, and for each planned unit its
-# listening and reading passages. No Interslavic deck is written yet, so
-# every unit is planned: the course teaches each as "Coming" until its deck
-# is written. Sizes follow the plan's levels (about 700, 900 and 1,200
+# grammar topics, the three milestones, and for each unit its listening and
+# reading passages. The word units are written, their glosses from the
+# Interslavic test Wiktionary on the Wikimedia Incubator (CC BY-SA 4.0);
+# units still planned are taught as "Coming" until written. Sizes follow the plan's levels (about 700, 900 and 1,200
 # words; low confidence) and are one number for every native language.
 #
 # The language's code is isv, its ISO 639-3 code, used for the folder and
@@ -135,27 +135,32 @@ units:
       - { id: "sounds-alike", text: { "en": "Pairs said one after the other: c and č, s and š, z and ž, l and lj" } }
     reading_passages:
       - { id: "hacek-words", text: { "en": "A short list of everyday words spelled with č, š, ž and ě" } }
-  - planned: { id: "isv-questions", theme: "questions", words: 15 }
+  - decks: ["isv-questions", "*"]
+    words: 15
     listening_passages:
       - { id: "asking-around", text: { "en": "Asking kto, čto, kde and kogda at a station" } }
     reading_passages:
       - { id: "tourist-leaflet", text: { "en": "A leaflet answering the questions a visitor asks" } }
-  - planned: { id: "isv-addressing", theme: "addressing", words: 15 }
+  - decks: ["isv-addressing", "*"]
+    words: 15
     listening_passages:
       - { id: "meeting-a-neighbour", text: { "en": "Greeting a neighbour with ty and an older stranger with vy, gospodin and gospoža" } }
     reading_passages:
       - { id: "name-badges", text: { "en": "Name badges at a meeting, with first names and countries" } }
-  - planned: { id: "isv-pronouns", theme: "pronouns", words: 20 }
+  - decks: ["isv-pronouns", "*"]
+    words: 20
     listening_passages:
       - { id: "who-is-who", text: { "en": "Pointing out who is who at a family gathering: on, ona, oni" } }
     reading_passages:
       - { id: "seating-chart", text: { "en": "A seating chart for a party, with names and who sits where" } }
-  - planned: { id: "isv-family", theme: "family", words: 30 }
+  - decks: ["isv-family", "*"]
+    words: 30
     listening_passages:
       - { id: "my-family", text: { "en": "Someone describes the people in a family photo" } }
     reading_passages:
       - { id: "family-tree", text: { "en": "A small family tree with names and relations" } }
-  - planned: { id: "isv-numbers-1-20", theme: "numbers-1-20", words: 20 }
+  - decks: ["isv-numbers-1-20", "*"]
+    words: 20
     listening_passages:
       - { id: "counting-aloud", text: { "en": "Counting objects aloud, from one to twenty" } }
     reading_passages:
@@ -180,37 +185,44 @@ units:
       - { id: "two-script-notice", text: { "en": "A short notice printed twice, in Latin and in Cyrillic, as Interslavic sites often do" } }
   # 4. The core: about 200 common words, most common first (by judgement
   # until a corpus count is written).
-  - planned: { id: "isv-about-me", theme: "about-me", words: 25 }
+  - decks: ["isv-about-me", "*"]
+    words: 25
     listening_passages:
       - { id: "introducing-yourself", text: { "en": "Introducing yourself to a new member of an online language group" } }
     reading_passages:
       - { id: "registration-form", text: { "en": "A simple registration form: name, age, country, languages" } }
-  - planned: { id: "isv-everyday-verbs", theme: "everyday-verbs", words: 40 }
+  - decks: ["isv-everyday-verbs", "*"]
+    words: 40
     listening_passages:
       - { id: "morning-routine", text: { "en": "A mother says what each person in the house does in the morning" } }
     reading_passages:
       - { id: "fridge-note", text: { "en": "A note on the fridge: what to eat, what to drink and where things are" } }
-  - planned: { id: "isv-adverbs", theme: "adverbs", words: 30 }
+  - decks: ["isv-adverbs", "*"]
+    words: 30
     listening_passages:
       - { id: "how-often", text: { "en": "Saying how often and how well things are done: uže, ješče, često, dobro" } }
     reading_passages:
       - { id: "habit-survey", text: { "en": "A short survey about everyday habits" } }
-  - planned: { id: "isv-quantities", theme: "quantities", words: 25 }
+  - decks: ["isv-quantities", "*"]
+    words: 25
     listening_passages:
       - { id: "at-the-grocers", text: { "en": "Asking how much and how many at a grocer's: koliko, mnogo, malo" } }
     reading_passages:
       - { id: "recipe-amounts", text: { "en": "A recipe card with amounts" } }
-  - planned: { id: "isv-describing", theme: "describing", words: 35 }
+  - decks: ["isv-describing", "*"]
+    words: 35
     listening_passages:
       - { id: "how-are-you-feeling", text: { "en": "A friend asks how you feel today, and you answer" } }
     reading_passages:
       - { id: "postcard-from-the-coast", text: { "en": "A short postcard: the weather and the food" } }
-  - planned: { id: "isv-location", theme: "location", words: 15 }
+  - decks: ["isv-location", "*"]
+    words: 15
     listening_passages:
       - { id: "where-are-my-keys", text: { "en": "Looking for keys: here, there, in, on, under, beside" } }
     reading_passages:
       - { id: "room-description", text: { "en": "A short description of a room and where its furniture is" } }
-  - planned: { id: "isv-more-verbs", theme: "more-verbs", words: 25 }
+  - decks: ["isv-more-verbs", "*"]
+    words: 25
     listening_passages:
       - { id: "after-work", text: { "en": "Two friends say what they do after work" } }
     reading_passages:
@@ -261,27 +273,32 @@ units:
       - { id: "lost-property-tags", text: { "en": "Name tags on lost things, each with its owner" } }
   # 6. Then the other A1 themes, each its words, its rules, then its
   # sentences.
-  - planned: { id: "isv-work", theme: "work", words: 35 }
+  - decks: ["isv-work", "*"]
+    words: 35
     listening_passages:
       - { id: "what-do-you-do", text: { "en": "Two people ask each other what they do for a living" } }
     reading_passages:
       - { id: "business-card", text: { "en": "A business card and a short job description" } }
-  - planned: { id: "isv-numbers-big", theme: "numbers-big", words: 20 }
+  - decks: ["isv-numbers-big", "*"]
+    words: 20
     listening_passages:
       - { id: "big-numbers", text: { "en": "Hearing prices, years and phone numbers" } }
     reading_passages:
       - { id: "price-tags", text: { "en": "Price tags and a bus-route number board" } }
-  - planned: { id: "isv-market", theme: "market", words: 40 }
+  - decks: ["isv-market", "*"]
+    words: 40
     listening_passages:
       - { id: "at-the-market", text: { "en": "Buying fruit and vegetables at a market stall" } }
     reading_passages:
       - { id: "market-price-board", text: { "en": "A price board at a market" } }
-  - planned: { id: "isv-groceries", theme: "groceries", words: 35 }
+  - decks: ["isv-groceries", "*"]
+    words: 35
     listening_passages:
       - { id: "shopping-list-aloud", text: { "en": "Two people go through a shopping list" } }
     reading_passages:
       - { id: "shopping-list", text: { "en": "A handwritten shopping list" } }
-  - planned: { id: "isv-food", theme: "food", words: 50 }
+  - decks: ["isv-food", "*"]
+    words: 50
     listening_passages:
       - { id: "ordering-a-meal", text: { "en": "Choosing dishes from a menu" } }
     reading_passages:
@@ -292,12 +309,14 @@ units:
       - { id: "where-it-is", text: { "en": "Saying where things and people are: in the house, on the table, at work" } }
     reading_passages:
       - { id: "museum-plan", text: { "en": "A museum plan: what is in which room and on which floor" } }
-  - planned: { id: "isv-transport", theme: "transport", words: 35 }
+  - decks: ["isv-transport", "*"]
+    words: 35
     listening_passages:
       - { id: "bus-stop", text: { "en": "Asking which bus goes to the centre" } }
     reading_passages:
       - { id: "timetable", text: { "en": "A bus and tram timetable" } }
-  - planned: { id: "isv-directions", theme: "directions", words: 30 }
+  - decks: ["isv-directions", "*"]
+    words: 30
     listening_passages:
       - { id: "asking-the-way", text: { "en": "Asking the way to the station and being told" } }
     reading_passages:
@@ -309,12 +328,14 @@ units:
       - { id: "yesterday", text: { "en": "Saying what each person did yesterday, a man's and a woman's past apart" } }
     reading_passages:
       - { id: "diary-line", text: { "en": "A diary line for yesterday" } }
-  - planned: { id: "isv-body", theme: "body", words: 30 }
+  - decks: ["isv-body", "*"]
+    words: 30
     listening_passages:
       - { id: "at-the-doctors", text: { "en": "Telling a doctor where it hurts" } }
     reading_passages:
       - { id: "stretching-chart", text: { "en": "A chart of simple morning stretches" } }
-  - planned: { id: "isv-places", theme: "places", words: 40 }
+  - decks: ["isv-places", "*"]
+    words: 40
     listening_passages:
       - { id: "walk-to-the-market", text: { "en": "A neighbour names the places you pass on the way to the market" } }
     reading_passages:
@@ -326,12 +347,14 @@ units:
       - { id: "a-cup-of-coffee", text: { "en": "Ordering a cup of coffee, a glass of water and a piece of cake" } }
     reading_passages:
       - { id: "whose-and-how-much", text: { "en": "A short list of whose things are where, and how much of each is left" } }
-  - planned: { id: "isv-home", theme: "home", words: 40 }
+  - decks: ["isv-home", "*"]
+    words: 40
     listening_passages:
       - { id: "a-flat-tour", text: { "en": "A tour of a flat, room by room" } }
     reading_passages:
       - { id: "flat-advert", text: { "en": "A short advert for a flat to rent" } }
-  - planned: { id: "isv-time", theme: "time", words: 30 }
+  - decks: ["isv-time", "*"]
+    words: 30
     listening_passages:
       - { id: "what-time-is-it", text: { "en": "Asking and telling the time" } }
     reading_passages:
@@ -342,7 +365,8 @@ units:
       - { id: "can-want-must", text: { "en": "Saying what you can, want and must do this weekend" } }
     reading_passages:
       - { id: "invitation-note", text: { "en": "A note inviting a friend, with what each can bring" } }
-  - planned: { id: "isv-help", theme: "help", words: 20 }
+  - decks: ["isv-help", "*"]
+    words: 20
     listening_passages:
       - { id: "lost-in-the-city", text: { "en": "Asking for help when lost" } }
     reading_passages:
@@ -350,7 +374,8 @@ units:
     milestone: "A1"
   # A2: the themes and grammar of the CEFR's A2, each its words, its rules,
   # then its sentences.
-  - planned: { id: "isv-daily-life", theme: "daily-life", words: 45 }
+  - decks: ["isv-daily-life", "*"]
+    words: 45
     listening_passages:
       - { id: "a-normal-day", text: { "en": "Someone talks through an ordinary day" } }
     reading_passages:
@@ -361,7 +386,8 @@ units:
       - { id: "presents-for-everyone", text: { "en": "A family decides which present to give to whom" } }
     reading_passages:
       - { id: "gift-tags", text: { "en": "Gift tags: to mother, to brother, to a friend" } }
-  - planned: { id: "isv-calendar", theme: "calendar", words: 35 }
+  - decks: ["isv-calendar", "*"]
+    words: 35
     listening_passages:
       - { id: "making-a-date", text: { "en": "Fixing a day and a time with a friend" } }
     reading_passages:
@@ -372,7 +398,8 @@ units:
       - { id: "with-whom", text: { "en": "Saying who you go with, and what you write and travel with" } }
     reading_passages:
       - { id: "picture-captions", text: { "en": "Captions under photos: under the tree, above the door, with a friend" } }
-  - planned: { id: "isv-clothes", theme: "clothes", words: 40 }
+  - decks: ["isv-clothes", "*"]
+    words: 40
     listening_passages:
       - { id: "choosing-a-shirt", text: { "en": "Choosing a colour and a size in a clothes shop" } }
     reading_passages:
@@ -384,12 +411,14 @@ units:
       - { id: "writing-and-written", text: { "en": "Someone was writing a letter all evening, and finally wrote it" } }
     reading_passages:
       - { id: "done-and-doing", text: { "en": "A to-do list: what is being done and what is done" } }
-  - planned: { id: "isv-animals", theme: "animals", words: 35 }
+  - decks: ["isv-animals", "*"]
+    words: 35
     listening_passages:
       - { id: "a-farm-visit", text: { "en": "A child names the animals seen on a visit to a farm" } }
     reading_passages:
       - { id: "zoo-board", text: { "en": "A zoo board with each animal and what it eats" } }
-  - planned: { id: "isv-weather", theme: "weather", words: 40 }
+  - decks: ["isv-weather", "*"]
+    words: 40
     listening_passages:
       - { id: "weather-forecast", text: { "en": "A radio forecast: sun, rain and wind" } }
     reading_passages:
@@ -401,7 +430,8 @@ units:
       - { id: "tomorrow", text: { "en": "Saying what you will be doing tomorrow and what you will get done" } }
     reading_passages:
       - { id: "plan-for-tomorrow", text: { "en": "A plan for tomorrow, hour by hour" } }
-  - planned: { id: "isv-things", theme: "things", words: 50 }
+  - decks: ["isv-things", "*"]
+    words: 50
     listening_passages:
       - { id: "packing-for-a-trip", text: { "en": "Two people pack a bag for a trip" } }
     reading_passages:
@@ -412,7 +442,8 @@ units:
       - { id: "calling-out", text: { "en": "Calling family members and friends to dinner by name" } }
     reading_passages:
       - { id: "letter-openings", text: { "en": "The openings of short letters: dear brother, dear friend" } }
-  - planned: { id: "isv-shopping", theme: "shopping", words: 50 }
+  - decks: ["isv-shopping", "*"]
+    words: 50
     listening_passages:
       - { id: "asking-the-price", text: { "en": "Asking about price and size at a shop" } }
     reading_passages:
@@ -430,12 +461,14 @@ units:
       - { id: "getting-ready", text: { "en": "Saying what each person does to themselves in the morning: wash, dress" } }
     reading_passages:
       - { id: "his-or-his-own", text: { "en": "Short notes where svoj and jego tell whose bike someone took" } }
-  - planned: { id: "isv-eating-out", theme: "eating-out", words: 40 }
+  - decks: ["isv-eating-out", "*"]
+    words: 40
     listening_passages:
       - { id: "booking-a-table", text: { "en": "Booking a table and ordering" } }
     reading_passages:
       - { id: "restaurant-bill", text: { "en": "A restaurant bill and a tip" } }
-  - planned: { id: "isv-cooking", theme: "cooking", words: 40 }
+  - decks: ["isv-cooking", "*"]
+    words: 40
     listening_passages:
       - { id: "a-recipe-aloud", text: { "en": "A grandmother says how she makes a dish" } }
     reading_passages:
@@ -445,7 +478,8 @@ units:
       - { id: "class-instructions", text: { "en": "A teacher gives short instructions in class: sit, listen, write" } }
     reading_passages:
       - { id: "signs-and-rules", text: { "en": "Signs saying what to do and what not to do" } }
-  - planned: { id: "isv-school", theme: "school", words: 45 }
+  - decks: ["isv-school", "*"]
+    words: 45
     listening_passages:
       - { id: "school-day", text: { "en": "A child describes the school day" } }
     reading_passages:
@@ -456,7 +490,8 @@ units:
       - { id: "in-the-shops", text: { "en": "Talking about the shops, the streets and the people in a town, all in the plural" } }
     reading_passages:
       - { id: "town-guide", text: { "en": "A short town guide: in the parks, with friends, for children" } }
-  - planned: { id: "isv-hobbies", theme: "hobbies", words: 45 }
+  - decks: ["isv-hobbies", "*"]
+    words: 45
     listening_passages:
       - { id: "weekend-hobbies", text: { "en": "Friends talk about what they do at weekends" } }
     reading_passages:
@@ -466,7 +501,8 @@ units:
       - { id: "which-is-better", text: { "en": "Two friends compare two phones: better, cheaper, the best" } }
     reading_passages:
       - { id: "two-cities", text: { "en": "A short text comparing two cities" } }
-  - planned: { id: "isv-illness", theme: "illness", words: 40 }
+  - decks: ["isv-illness", "*"]
+    words: 40
     listening_passages:
       - { id: "a-cold-and-a-fever", text: { "en": "Telling a friend you have a cold and a fever" } }
     reading_passages:
@@ -478,12 +514,14 @@ units:
       - { id: "walk-or-drive", text: { "en": "Saying where you are going now, where you go every day, and how" } }
     reading_passages:
       - { id: "commute-notes", text: { "en": "Short notes on how each family member gets to work and school" } }
-  - planned: { id: "isv-chores", theme: "chores", words: 35 }
+  - decks: ["isv-chores", "*"]
+    words: 35
     listening_passages:
       - { id: "cleaning-day", text: { "en": "Family members share the cleaning" } }
     reading_passages:
       - { id: "chore-list", text: { "en": "A weekly chore list on the wall" } }
-  - planned: { id: "isv-appearance", theme: "appearance", words: 40 }
+  - decks: ["isv-appearance", "*"]
+    words: 40
     listening_passages:
       - { id: "describing-a-friend", text: { "en": "Describing a friend to someone who will meet them at the station" } }
     reading_passages:
@@ -494,17 +532,20 @@ units:
       - { id: "call-me-tomorrow", text: { "en": "Friends arrange who calls whom, who comes with whom, and who gives what to whom" } }
     reading_passages:
       - { id: "chat-messages", text: { "en": "A few chat messages full of me, you, him and her" } }
-  - planned: { id: "isv-verbs-3", theme: "verbs-3", words: 55 }
+  - decks: ["isv-verbs-3", "*"]
+    words: 55
     listening_passages:
       - { id: "a-busy-day", text: { "en": "Someone lists everything they did in a day" } }
     reading_passages:
       - { id: "diary-entry", text: { "en": "A short diary entry" } }
-  - planned: { id: "isv-phone", theme: "phone", words: 35 }
+  - decks: ["isv-phone", "*"]
+    words: 35
     listening_passages:
       - { id: "phone-call", text: { "en": "A phone call to arrange a meeting" } }
     reading_passages:
       - { id: "text-messages", text: { "en": "A few text messages between friends" } }
-  - planned: { id: "isv-journey", theme: "journey", words: 45 }
+  - decks: ["isv-journey", "*"]
+    words: 45
     listening_passages:
       - { id: "ticket-counter", text: { "en": "Buying a train ticket at the counter" } }
     reading_passages:
@@ -515,30 +556,35 @@ units:
       - { id: "because-and-but", text: { "en": "Saying why you are late, and that you are sorry" } }
     reading_passages:
       - { id: "excuse-note", text: { "en": "A short note explaining why someone could not come" } }
-  - planned: { id: "isv-nature", theme: "nature", words: 40 }
+  - decks: ["isv-nature", "*"]
+    words: 40
     listening_passages:
       - { id: "walk-by-the-river", text: { "en": "Two people describe a walk by the river at dusk" } }
     reading_passages:
       - { id: "park-signs", text: { "en": "Signs in a park" } }
-  - planned: { id: "isv-adjectives-2", theme: "adjectives-2", words: 40 }
+  - decks: ["isv-adjectives-2", "*"]
+    words: 40
     listening_passages:
       - { id: "describing-a-room", text: { "en": "Describing a rented room" } }
     reading_passages:
       - { id: "room-to-let", text: { "en": "A room-to-let advert" } }
-  - planned: { id: "isv-workplace", theme: "workplace", words: 40 }
+  - decks: ["isv-workplace", "*"]
+    words: 40
     listening_passages:
       - { id: "first-day-at-work", text: { "en": "A new colleague's first day" } }
     reading_passages:
       - { id: "office-notice", text: { "en": "An office notice about a meeting" } }
   # Countries, their peoples and their languages, the Slavic ones first.
-  - planned: { id: "isv-geography", theme: "geography", words: 35 }
+  - decks: ["isv-geography", "*"]
+    words: 35
     listening_passages:
       - { id: "where-speakers-live", text: { "en": "Speakers at an online meeting say which countries and cities they come from" } }
     reading_passages:
       - { id: "slavic-map-caption", text: { "en": "A map caption naming the Slavic countries, their peoples and their languages" } }
     milestone: "A2"
   # B1: the themes and grammar of the CEFR's B1.
-  - planned: { id: "isv-health", theme: "health", words: 55 }
+  - decks: ["isv-health", "*"]
+    words: 55
     listening_passages:
       - { id: "doctor-call", text: { "en": "Booking a doctor's appointment by phone" } }
     reading_passages:
@@ -550,7 +596,8 @@ units:
       - { id: "what-would-you-like", text: { "en": "Saying politely what you would like and what you would do" } }
     reading_passages:
       - { id: "polite-requests", text: { "en": "Polite requests written in the conditional" } }
-  - planned: { id: "isv-feelings", theme: "feelings", words: 55 }
+  - decks: ["isv-feelings", "*"]
+    words: 55
     listening_passages:
       - { id: "a-hard-week", text: { "en": "A friend says how the week made them feel" } }
     reading_passages:
@@ -562,12 +609,14 @@ units:
       - { id: "the-sleeping-child", text: { "en": "Describing people by what they are doing and what they have done" } }
     reading_passages:
       - { id: "readers-and-travellers", text: { "en": "A club notice to its working members and its returning ones" } }
-  - planned: { id: "isv-news", theme: "news", words: 55 }
+  - decks: ["isv-news", "*"]
+    words: 55
     listening_passages:
       - { id: "radio-news", text: { "en": "A short radio news bulletin" } }
     reading_passages:
       - { id: "headline-list", text: { "en": "A list of news headlines" } }
-  - planned: { id: "isv-opinions", theme: "opinions", words: 50 }
+  - decks: ["isv-opinions", "*"]
+    words: 50
     listening_passages:
       - { id: "agreeing-and-disagreeing", text: { "en": "Two friends agree and disagree politely over coffee" } }
     reading_passages:
@@ -578,7 +627,8 @@ units:
       - { id: "it-was-built", text: { "en": "A guide says when a bridge was built and by whom" } }
     reading_passages:
       - { id: "repair-shop-ticket", text: { "en": "A repair shop's ticket: received, repaired, ready" } }
-  - planned: { id: "isv-travel", theme: "travel", words: 55 }
+  - decks: ["isv-travel", "*"]
+    words: 55
     listening_passages:
       - { id: "hotel-booking", text: { "en": "Booking a room over the phone" } }
     reading_passages:
@@ -589,12 +639,14 @@ units:
       - { id: "the-woman-who-came", text: { "en": "Describing people by what they did: the one who came, the one whose bag was lost" } }
     reading_passages:
       - { id: "shop-reviews", text: { "en": "Short reviews of a shop and its staff" } }
-  - planned: { id: "isv-services", theme: "services", words: 45 }
+  - decks: ["isv-services", "*"]
+    words: 45
     listening_passages:
       - { id: "at-the-post-office", text: { "en": "Sending a parcel at the post office counter" } }
     reading_passages:
       - { id: "bank-form", text: { "en": "A simple bank form" } }
-  - planned: { id: "isv-government", theme: "government", words: 40 }
+  - decks: ["isv-government", "*"]
+    words: 40
     listening_passages:
       - { id: "at-the-office", text: { "en": "Asking an officer which document is needed" } }
     reading_passages:
@@ -605,12 +657,14 @@ units:
       - { id: "reading-and-swimming", text: { "en": "Friends say which activities they like: reading, swimming, cooking" } }
     reading_passages:
       - { id: "course-list", text: { "en": "A list of evening courses, each named by its activity" } }
-  - planned: { id: "isv-technology", theme: "technology", words: 50 }
+  - decks: ["isv-technology", "*"]
+    words: 50
     listening_passages:
       - { id: "fixing-a-phone", text: { "en": "Asking a shop to fix a phone" } }
     reading_passages:
       - { id: "app-instructions", text: { "en": "Instructions inside a phone app" } }
-  - planned: { id: "isv-careers", theme: "careers", words: 50 }
+  - decks: ["isv-careers", "*"]
+    words: 50
     listening_passages:
       - { id: "job-interview", text: { "en": "A short job interview" } }
     reading_passages:
@@ -621,12 +675,14 @@ units:
       - { id: "he-said-that", text: { "en": "Telling someone what a third person said and asked" } }
     reading_passages:
       - { id: "message-thread", text: { "en": "A message thread passing on what someone said" } }
-  - planned: { id: "isv-environment", theme: "environment", words: 50 }
+  - decks: ["isv-environment", "*"]
+    words: 50
     listening_passages:
       - { id: "recycling-talk", text: { "en": "Neighbours talk about recycling and the heat" } }
     reading_passages:
       - { id: "clean-up-notice", text: { "en": "A notice for a neighbourhood clean-up" } }
-  - planned: { id: "isv-cinema", theme: "cinema", words: 50 }
+  - decks: ["isv-cinema", "*"]
+    words: 50
     listening_passages:
       - { id: "after-the-film", text: { "en": "Friends talk about a film they saw" } }
     reading_passages:
@@ -638,12 +694,14 @@ units:
       - { id: "having-eaten", text: { "en": "Telling the steps of an evening: having eaten, walking home" } }
     reading_passages:
       - { id: "travel-diary", text: { "en": "A travel diary written with adverbial participles" } }
-  - planned: { id: "isv-arts", theme: "arts", words: 45 }
+  - decks: ["isv-arts", "*"]
+    words: 45
     listening_passages:
       - { id: "a-music-class", text: { "en": "A teacher explains a music class" } }
     reading_passages:
       - { id: "exhibition-notice", text: { "en": "A notice for an art exhibition" } }
-  - planned: { id: "isv-history", theme: "history", words: 45 }
+  - decks: ["isv-history", "*"]
+    words: 45
     listening_passages:
       - { id: "a-castle-visit", text: { "en": "A guide tells the story of an old castle" } }
     reading_passages:
@@ -655,7 +713,8 @@ units:
       - { id: "who-works-where", text: { "en": "Children guess who works where, from the words for what they do" } }
     reading_passages:
       - { id: "town-directory", text: { "en": "A small town directory of shops, workplaces and the people in them" } }
-  - planned: { id: "isv-festivals", theme: "festivals", words: 40 }
+  - decks: ["isv-festivals", "*"]
+    words: 40
     listening_passages:
       - { id: "festival-days", text: { "en": "Neighbours plan the days of a festival together" } }
     reading_passages:
@@ -666,12 +725,14 @@ units:
       - { id: "rain-plans", text: { "en": "A friend's plans if it rains, and what they would do if it did not" } }
     reading_passages:
       - { id: "late-train", text: { "en": "A message: if the train is late" } }
-  - planned: { id: "isv-sports", theme: "sports", words: 40 }
+  - decks: ["isv-sports", "*"]
+    words: 40
     listening_passages:
       - { id: "football-talk", text: { "en": "Friends talk about a football match" } }
     reading_passages:
       - { id: "match-report", text: { "en": "A short match report" } }
-  - planned: { id: "isv-relationships", theme: "relationships", words: 45 }
+  - decks: ["isv-relationships", "*"]
+    words: 45
     listening_passages:
       - { id: "neighbours-and-friends", text: { "en": "Talking about neighbours and old friends" } }
     reading_passages:
@@ -683,12 +744,14 @@ units:
       - { id: "copying-notes", text: { "en": "A student says what she rewrote once and what she rewrites every week" } }
     reading_passages:
       - { id: "office-routine", text: { "en": "An office routine: what is checked daily and what was checked today" } }
-  - planned: { id: "isv-housing", theme: "housing", words: 40 }
+  - decks: ["isv-housing", "*"]
+    words: 40
     listening_passages:
       - { id: "renting-a-flat", text: { "en": "Asking an owner about a flat to rent" } }
     reading_passages:
       - { id: "rental-terms", text: { "en": "The terms of a rental" } }
-  - planned: { id: "isv-emergencies", theme: "emergencies", words: 35 }
+  - decks: ["isv-emergencies", "*"]
+    words: 35
     listening_passages:
       - { id: "calling-for-help", text: { "en": "Calling for help after an accident" } }
     reading_passages:
@@ -699,39 +762,46 @@ units:
       - { id: "someone-no-one", text: { "en": "Looking for a lost cat: someone saw it somewhere, nobody saw it" } }
     reading_passages:
       - { id: "lost-cat-notice", text: { "en": "A notice about a lost cat" } }
-  - planned: { id: "isv-law", theme: "law", words: 35 }
+  - decks: ["isv-law", "*"]
+    words: 35
     listening_passages:
       - { id: "police-complaint", text: { "en": "Making a complaint at a police station" } }
     reading_passages:
       - { id: "rights-leaflet", text: { "en": "A leaflet on a tenant's rights" } }
-  - planned: { id: "isv-verbs-4", theme: "verbs-4", words: 55 }
+  - decks: ["isv-verbs-4", "*"]
+    words: 55
     listening_passages:
       - { id: "a-long-story", text: { "en": "A story told in a sequence of events" } }
     reading_passages:
       - { id: "short-story", text: { "en": "A short story with a turn" } }
-  - planned: { id: "isv-abstract-words", theme: "abstract-words", words: 55 }
+  - decks: ["isv-abstract-words", "*"]
+    words: 55
     listening_passages:
       - { id: "a-discussion", text: { "en": "A short discussion of an idea" } }
     reading_passages:
       - { id: "opinion-column", text: { "en": "A short opinion column" } }
-  - planned: { id: "isv-money", theme: "money", words: 45 }
+  - decks: ["isv-money", "*"]
+    words: 45
     listening_passages:
       - { id: "at-the-bank", text: { "en": "Opening an account at a bank counter" } }
     reading_passages:
       - { id: "bill-and-receipt", text: { "en": "A bill and a receipt" } }
-  - planned: { id: "isv-literature", theme: "literature", words: 50 }
+  - decks: ["isv-literature", "*"]
+    words: 50
     listening_passages:
       - { id: "a-poem-read-aloud", text: { "en": "A teacher reads a short poem and explains it" } }
     reading_passages:
       - { id: "book-blurb", text: { "en": "The back-cover blurb of a novel" } }
-  - planned: { id: "isv-verbs-5", theme: "verbs-5", words: 45 }
+  - decks: ["isv-verbs-5", "*"]
+    words: 45
     listening_passages:
       - { id: "what-happened-next", text: { "en": "Telling a long story with every step in order" } }
     reading_passages:
       - { id: "newspaper-feature", text: { "en": "A newspaper feature with a short interview" } }
   # Words that mean different things in different Slavic languages, and
   # the Interslavic word that avoids the trap.
-  - planned: { id: "isv-false-friends", theme: "false-friends", words: 30 }
+  - decks: ["isv-false-friends", "*"]
+    words: 30
     listening_passages:
       - { id: "a-misunderstanding", text: { "en": "A Pole and a Russian laugh over a word that means one thing to one and another to the other" } }
     reading_passages:
@@ -746,7 +816,8 @@ units:
       - { id: "forum-thread", text: { "en": "A forum thread in Interslavic, its posts written by speakers of four Slavic languages" } }
   # The speakers' community: the dictionary, news sites, forums, music and
   # translations, the scheme's "native-community content".
-  - planned: { id: "isv-language-community", theme: "language-community", words: 40 }
+  - decks: ["isv-language-community", "*"]
+    words: 40
     listening_passages:
       - { id: "an-online-meeting", text: { "en": "Speakers from several Slavic countries meet in an online call and say how they found Interslavic" } }
     reading_passages:
