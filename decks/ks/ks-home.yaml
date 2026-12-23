@@ -1,5 +1,5 @@
 # Kashmiri A1 wave 2b (unit home). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
-# Written 12 of 21 planned words. The pack has no bed, kitchen, bathroom, wall or floor. One word per concept: door is دَروازٕ (also بَر), lamp is ژونٛگ (also دٟپ, a lamp for Hindu worship). Skipped: a second house word (لٔر, same concept as house in the places unit), a duvet cover (ووٗر), a ladder or staircase (ہیر has no vowel marks and no Devanagari spelling).
+# Written 19 of 21 planned words. The pack has no bed, kitchen, bathroom, wall or floor. One word per concept: door is دَروازٕ (also بَر), lamp is ژونٛگ (also دٟپ, a lamp for Hindu worship). Skipped: a second house word (لٔر, same concept as house in the places unit), a duvet cover (ووٗر), a ladder or staircase (ہیر has no vowel marks and no Devanagari spelling).
 schema: 1
 id: "ks-home"
 part: "core"
@@ -216,4 +216,84 @@ cards:
     notes:
       - { id: "n1", kind: "note" }
       - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-10190"
+    target: "بَر"
+    target_scripts: { devanagari: "बर" }
+    reading: "bar"
+    ipa: "bar"
+    phonetic: "[bɐr]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10191"
+    target: "پیالہٕ"
+    reading: "pyālụ"
+    ipa: "pʲaːlɨ"
+    phonetic: "[pʲaːlɪ̈]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10192"
+    target: "پیٖٹھ"
+    reading: "pīṭh"
+    ipa: "piːʈʰ"
+    phonetic: "[piːʈʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10193"
+    target: "خوس"
+    reading: "k͟hōs"
+    ipa: "xoːs"
+    phonetic: "[xoːs]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10194"
+    target: "شانٛد"
+    reading: "śām̐d"
+    ipa: "ʃãːd̪"
+    phonetic: "[ʃãːd̪]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10196"
+    target: "کھَو"
+    target_scripts: { devanagari: "खव" }
+    reading: "khav"
+    ipa: "kʰaʋ"
+    phonetic: "[kʰɐʋ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10197"
+    target: "ماتامال"
+    reading: "mātāmāl"
+    ipa: "maːt̪aːmaːl"
+    phonetic: "[maːt̪aːmaːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
     bases: "self"

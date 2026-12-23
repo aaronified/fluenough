@@ -1,0 +1,77 @@
+# Kashmiri B1 word unit sports. Words, readings and IPA come from the dictionary pack and Wiktionary (kaikki.org) through tools/transcribe.py (the ks engine), never by hand.
+# Written 5 of 46 planned words.
+schema: 1
+id: "ks-sports"
+part: "core"
+kind: "vocab"
+language: { code: "ks", iso639_3: "kas", name: "Kashmiri", script: "perso_arabic", scripts: ["perso_arabic", "devanagari"], rtl: true, icon: "ک" }
+license: "CC-BY-SA-4.0"
+theme: "sports"
+tags: ["unreviewed"]
+cards:
+  - id: "ks-10870"
+    target: "ٹھۄل"
+    target_scripts: { devanagari: "ठ्वल" }
+    reading: "ṭhọl"
+    ipa: "ʈʰɔl"
+    phonetic: "[ʈʰɔl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-10871"
+    target: "ژۄرٔنٛگؠ پٔٹ"
+    reading: "ċọrạm̐g' pạṭ"
+    ipa: "t͡sɔrə̃ɡʲ pəʈ"
+    phonetic: "[t͡sɔrə̃ɡʲ pəʈ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "note" }
+    bases:
+      - { word: "ژۄرٔنٛگؠ", base: "ژۄرٔنٛگؠ", reading: "ċọrạm̐g'" }
+      - { word: "پٔٹ", base: "پٔٹ", reading: "pạṭ" }
+  - id: "ks-10872"
+    target: "ژۄرۆنٛگ"
+    target_scripts: { devanagari: "च़्वरॊंग" }
+    reading: "ċọrom̐g"
+    ipa: "t͡sɔrõɡ"
+    phonetic: "[t͡sɔrõɡ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-10873"
+    target: "فُٹ بال"
+    reading: "fuṭ bāl"
+    ipa: "fuʈ baːl"
+    phonetic: "[fʊʈ baːl]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "فُٹ", base: "فُٹ", reading: "fuṭ" }
+      - { word: "بال", base: "بال", reading: "bāl" }
+  - id: "ks-10575"
+    target: "فیٖلڈِنٛگ کَرٕنؠ"
+    reading: "fīlḍim̐g karụn'"
+    ipa: "fiːlɖĩɡ karɨnʲ"
+    phonetic: "[fiːlɖɪ̃ɡ kɐrɪ̈nʲ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "فیٖلڈِنٛگ", base: "فیٖلڈِنٛگ", reading: "fīlḍim̐g" }
+      - { word: "کَرٕنؠ", ref: "ks-1351" }

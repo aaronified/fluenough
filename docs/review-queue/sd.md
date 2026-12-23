@@ -315,6 +315,9 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | unit-level | grammar-imperatives | [word] ڏيءُ is the pack's command to one person for ڏئڻ; its plural had no source and is not taught: confirm and add | SD-grammar | 2026-12-06 |
 | unit-level | grammar-imperatives | [example] sentences sd-4400 to sd-4415 are derived from course words, not taken from a source; confirm each is natural | SD-grammar | 2026-12-06 |
 | unit-level | grammar-imperatives | [ipa] the singular command has a light final -u in the reading (acu) that print does not write: confirm how it is said | SD-grammar | 2026-12-06 |
+| unit-level | course | [reading] readings added from Wiktionary romanisation or vowelled spelling, not from Devanagari: check the short vowels | SD-words | 2026-12-22 |
+| unit-level | course | [word] glosses from English translation tables and Sindhi Wiktionary are single-source: check each word is current Sindhi | SD-words | 2026-12-22 |
+| unit-level | grammar-oblique-case | [word] forms copied from one Wikipedia table, without short-vowel marks; no sentence deck: confirm the plurals | SD-words | 2026-12-22 |
 
 ## Full text of shortened or merged concerns
 
@@ -1349,3 +1352,6 @@ Facets a deck builder doubts, for a Sindhi reviewer. See [README](README.md). Ro
 | sd-0126 | sound-differences | word | پاڻ 'self' is given without a final vowel (dictionary पाण); confirm the reading | SD-100 | 2026-12-06 |
 | sd-0102 | sound-differences | note | ڄار is paired with ٻار as two implosives made at different places; confirm that the pair is a useful contrast | SD-100 | 2026-12-06 |
 | sd-4113 | grammar-postpositions | word | the plural ڀائر (4113, 4210) and the unchanged oblique ڀاءُ (4101, 4109) have no source in the dictionary pack: confirm both | SD-grammar | 2026-12-06 |
+| sd-6000 | culture | note | Culture cards give the English Wikipedia first sentence as the meaning: check each Sindhi title names the same thing | SD-culture | 2026-12-22 |
+| sd-6500 | proverbs | word | Proverb meanings are Sindhi Wiktionary's English glosses, some loose: check each against the Sindhi (49 cards, sd-6500 up) | SD-culture | 2026-12-22 |
+| sd-6000 | culture | reading | Most culture and proverb cards have no reading: no source spells these words with their short vowels | SD-culture | 2026-12-22 |

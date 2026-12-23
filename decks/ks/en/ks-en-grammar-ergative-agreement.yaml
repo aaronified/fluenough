@@ -1,0 +1,30 @@
+schema: 1
+id: "ks-en-grammar-ergative-agreement"
+kind: "layer"
+core: "ks-grammar-ergative-agreement"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The past: the verb agrees with the thing"
+license: "CC-BY-SA-4.0"
+description: "The simple past 'I did it' for seven verbs: the verb changes with the gender and number of the thing done, and 'you' adds its own ending. Taken from the dictionary pack (Wiktionary, verb paradigm tables). Not yet checked by a Kashmiri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "The past: the verb agrees with the thing"
+  slot_name: "who did it, and to what"
+  slots:
+    "obj-msg": "I, he or she did it to one masculine thing"
+    "you-msg": "you (one) did it to one masculine thing"
+    "youpl-msg": "you (more than one) did it to one masculine thing"
+    "obj-mpl": "I, he or she did it to masculine things"
+    "obj-fsg": "I, he or she did it to one feminine thing"
+    "you-fsg": "you (one) did it to one feminine thing"
+    "youpl-fsg": "you (more than one) did it to one feminine thing"
+    "obj-fpl": "I, he or she did it to feminine things"
+  entries:
+    "karun": "to do"
+    "anun": "to bring"
+    "ranun": "to cook"
+    "tulun": "to pick up"
+    "barun": "to fill; to insert"
+    "kadun": "to take out, bring out"
+    "zalun": "to burn, kindle"
+  notes: "In the simple past of a verb with an object, the verb agrees with the object, not with the one who does it: کۆر (kor) for one masculine thing, کٔر (kạr) for one feminine thing, کٔرؠ (kạr') for masculine things, کَرِ (kari) for feminine things. The one who does it takes a special form, such as مےٚ (me), 'by me'. The stem vowel changes, and some verbs change a consonant too, as تُلُن (tulun) does to تُج (tuj) with a feminine thing."

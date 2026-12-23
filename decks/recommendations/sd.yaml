@@ -3,7 +3,8 @@
 # "Source-it-yourself works"). No links are given: no link has been checked. Each briefing and each question is taken only from the English Wikipedia
 # page named in the comment above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added.
 # No Sindhi title of the film is given: no Wikipedia page read gives one.
-# Only two works are listed: the other Sindhi works on Wikipedia either have no article for their maker or give no year for the work.
+# Three works are listed: the other Sindhi works found on Wikipedia either have no article for their maker, give no year for the work,
+# give no printed script, or give directors that disagree. Zeenat comes from Sindhi pages on multilingual Wikisource (dump of 2026-12-01).
 # The year of Shah Jo Risalo is that of its first edition (1866); the poems are much older.
 schema: 1
 kind: "recommendations"
@@ -37,4 +38,20 @@ recommendations:
       - { id: "q1", prompt: { en: "How many Surs do the traditional compilations contain?" }, options: { en: ["30", "7", "100"] }, answer: 1 }
       - { id: "q2", prompt: { en: "Who edited the Risalo and published it from Leipzig in 1866?" }, options: { en: ["Elsa Kazi", "Ernest Trumpp", "Nabi Bakhsh Baloch"] }, answer: 2 }
       - { id: "q3", prompt: { en: "What are the heroines of the Risalo's romantic tales known as?" }, options: { en: ["The Twelve Wives", "The Three Graces", "The Seven Queens"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikisource: زينت (header: author and year; contents: the chapters); Wikipedia: Mirza_Qaleech_Baig (the Latin title "Zeenat (novel)")
+  - id: "sd-rec-zeenat"
+    medium: "book"
+    title: { text: "زينت", reading: "Zeenat" }
+    creator: ["sd-mirza-qaleech-baig"]
+    year: 1890
+    level: "B2"
+    script: "perso_arabic"
+    briefing: { en: "A Sindhi novel by Mirza Qaleech Baig, dated 1890. Its text, with a foreword and twenty chapters, is on multilingual Wikisource, marked there as public domain in Pakistan." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote Zeenat?" }, options: { en: ["Mirza Qaleech Baig", "Shaikh Ayaz", "Sachal Sarmast"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What kind of work is Zeenat?" }, options: { en: ["A book of poems", "A novel", "A dictionary"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "From which year is Zeenat dated?" }, options: { en: ["1925", "1965", "1890"] }, answer: 3 }
+    legal:
+      - { kind: "public-domain", url: "https://wikisource.org/wiki/%D8%B2%D9%8A%D9%86%D8%AA" }
     tags: ["unreviewed"]

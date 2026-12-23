@@ -1,0 +1,62 @@
+schema: 1
+id: "sd-verbs-4"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "verbs-4"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2833"
+    target: "ڌيان"
+    reading: "dhyānu"
+    ipa: "d̪ʱjɑːnʊ"
+    phonetic: "[d̪ʱjɑːnʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2834"
+    target: "گنوائڻ"
+    reading: "gaṁvāiṇu"
+    ipa: "ɡə̃ʋɑːɪɳʊ"
+    phonetic: "[ɡə̃ʋɑːɪɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2835"
+    target: "چتوڻ"
+    reading: "citavaṇu"
+    ipa: "t͡ɕɪt̪əʋəɳʊ"
+    phonetic: "[t͡ɕɪt̪ˑəʋəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2836"
+    target: "رکيا ڪرڻ"
+    reading: "rakhyā karaṇu"
+    ipa: "rəkʰjɑː kərəɳʊ"
+    phonetic: "[rəkʰjɑː kərˑəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "رکيا", base: "رکيا", reading: "rakhyā" }
+      - { word: "ڪرڻ", ref: "sd-2020" }
+  - id: "sd-2837"
+    target: "ڪسڻ"
+    reading: "kasaṇu"
+    ipa: "kəsəɳʊ"
+    phonetic: "[kəsˑəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

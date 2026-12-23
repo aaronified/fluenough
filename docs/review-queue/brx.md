@@ -10,3 +10,7 @@ Facets a deck builder doubts, for a Bodo reviewer. See [README](README.md). Rows
 | course-wide | all units | ipa: no engine and no cited rules exist, so the new cards carry no IPA | Sonnet builder (brx a1) | 2026-12-06 |
 | brx-1100 | brx-everyday-verbs | meaning: Wiktionary gives two senses (eat; have a meal); is "eat" the everyday sense? | Sonnet builder (brx a1) | 2026-12-06 |
 | brx-1122 | brx-family | meaning: Wiktionary lists "man" before "husband"; is husband the right gloss for a family card? | Sonnet builder (brx a1) | 2026-12-06 |
+| course-wide | all units | source: most new words come from the Bodo Wiktionary test wiki on Wikimedia Incubator, mostly one contributor; please check words and sentences | Sonnet builder (brx-c) | 2026-12-23 |
+| course-wide | all units | reading: pronoun readings follow Wiktionary's Module:brx-translit, word readings follow each entry's own romanisation; which to keep? | Sonnet builder (brx-c) | 2026-12-23 |
+| course-wide | grammar | grammar: pronoun case forms are from Wiktionary's pronoun table; please confirm them, above all the honorific and far forms | Sonnet builder (brx-c) | 2026-12-23 |
+| course-wide | all units | examples: the sources' example sentences are held back, since a B1 deck needs a base word for every inflected word and none is sourced; can a Bodo reader give them? | Sonnet reviewer (brx-c) | 2026-12-23 |

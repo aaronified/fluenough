@@ -1,0 +1,235 @@
+schema: 1
+id: "sd-weather"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "weather"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2763"
+    target: "هوا"
+    reading: "havā"
+    ipa: "həʋɑː"
+    phonetic: "[həʋɑː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2764"
+    target: "سرء"
+    reading: "sarau"
+    ipa: "sərɔː"
+    phonetic: "[sərˑɔː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2765"
+    target: "آب و هوا"
+    reading: "ābu o havā"
+    ipa: "ɑːbʊ oː həʋɑː"
+    phonetic: "[ɑːbʊ oː həʋɑː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases:
+      - { word: "آب", ref: "sd-3000" }
+      - { word: "و", ref: "sd-0190" }
+      - { word: "هوا", base: "هوا", reading: "havā" }
+  - id: "sd-2767"
+    target: "ڪڪر"
+    reading: "kakaru"
+    ipa: "kəkərʊ"
+    phonetic: "[kəkˑərˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي ڪڪر آهي"
+        reading: "hī kakaru āhe"
+        ipa: "hiː kəkərʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو ڪڪر آهي"
+        reading: "hī muṁhiñjo kakaru āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː kəkərʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2768"
+    target: "بادل"
+    reading: "bādalu"
+    ipa: "bɑːd̪əlʊ"
+    phonetic: "[bɑːd̪əlˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي بادل آهي"
+        reading: "hī bādalu āhe"
+        ipa: "hiː bɑːd̪əlʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو بادل آهي"
+        reading: "hī muṁhiñjo bādalu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː bɑːd̪əlʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2769"
+    target: "شبنم"
+    reading: "śabinami"
+    ipa: "ʃəbɪnəmɪ"
+    phonetic: "[ʃəbˑɪnˑəmˑɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2770"
+    target: "ماڪ"
+    reading: "māk"
+    ipa: "mɑːk"
+    phonetic: "[mɑːk]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2772"
+    target: "بجلي"
+    reading: "bijilī"
+    ipa: "bɪd͡ʑɪliː"
+    phonetic: "[bɪd͡ʑˑɪlˑiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2773"
+    target: "ڪوهيرو"
+    reading: "kohīro"
+    ipa: "koːhiːroː"
+    phonetic: "[koːhiːroː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2774"
+    target: "گرمي"
+    reading: "garmī"
+    ipa: "ɡərmiː"
+    phonetic: "[ɡərmiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2775"
+    target: "وڄ"
+    reading: "vij̄u"
+    ipa: "ʋɪʄʊ"
+    phonetic: "[ʋɪʄˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2776"
+    target: "مينهن"
+    reading: "mīṁhuṁ"
+    ipa: "mĩːhʊ̃"
+    phonetic: "[mĩːhʊ̃]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2777"
+    target: "برسات"
+    reading: "barsāta"
+    ipa: "bərsɑːt̪ə"
+    phonetic: "[bərsɑːt̪ə]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2779"
+    target: "برف"
+    reading: "barf"
+    ipa: "bərf"
+    phonetic: "[bərf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2780"
+    target: "بسنت"
+    reading: "basantu"
+    ipa: "bəsənt̪ʊ"
+    phonetic: "[bəsˑənt̪ʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2782"
+    target: "پون"
+    reading: "pavanu"
+    ipa: "pəʋənʊ"
+    phonetic: "[pəʋənˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2783"
+    target: "ڄمڻ"
+    reading: "j̄amaṇu"
+    ipa: "ʄəməɳʊ"
+    phonetic: "[ʄəmˑəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2784"
+    target: "گجڻ"
+    reading: "gajaṇu"
+    ipa: "ɡəd͡ʑəɳʊ"
+    phonetic: "[ɡəd͡ʑˑəɳˑʊ]"
+    phonetic_source: "rules"
+    pos: "verb"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

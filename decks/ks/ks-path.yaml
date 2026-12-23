@@ -244,87 +244,107 @@ units:
     reading_passages:
       - { id: "animals-text", text: { "en": "A short written text in Kashmiri on the theme animals" } }
     milestone: "A1"
-  - planned: { id: "ks-daily-life", theme: "daily-life", words: 8 }
+  - decks: ["ks-daily-life", "*"]
+    words: 8
     listening_passages:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Kashmiri on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Kashmiri on the theme a day" } }
-  - planned: { id: "ks-weather", theme: "weather", words: 46 }
+  - decks: ["ks-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Kashmiri on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Kashmiri on the theme weather" } }
-  - planned: { id: "ks-calendar", theme: "calendar", words: 15 }
+  - decks: ["ks-calendar", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Kashmiri on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Kashmiri on the theme calendar" } }
-  - planned: { id: "ks-festivals", theme: "festivals", words: 41 }
+  - decks: ["ks-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Kashmiri on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Kashmiri on the theme festivals" } }
-  - planned: { id: "ks-grammar-past", grammar: ["past-tense", "ergative-agreement"] }
+  - decks: ["ks-grammar-past-tense", "ks-grammar-past-tense-sentences", "ks-grammar-ergative-agreement"]
+    words: 0
+    grammar: ["past-tense", "ergative-agreement"]
     listening_passages:
       - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Kashmiri showing past tense, ergative agreement" } }
     reading_passages:
       - { id: "grammar-past-text", text: { "en": "A short written text in Kashmiri showing past tense, ergative agreement" } }
-  - planned: { id: "ks-shopping", theme: "shopping", words: 57 }
+  - decks: ["ks-shopping", "*"]
+    words: 57
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Kashmiri on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Kashmiri on the theme shopping" } }
-  - planned: { id: "ks-illness", theme: "illness", words: 51 }
+  - decks: ["ks-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Kashmiri on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Kashmiri on the theme illness" } }
-  - planned: { id: "ks-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["ks-eating-out", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Kashmiri on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Kashmiri on the theme eating out" } }
-  - planned: { id: "ks-grammar-future", grammar: ["future"] }
+  - decks: ["ks-grammar-future"]
+    words: 0
+    grammar: ["future"]
     listening_passages:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Kashmiri showing future" } }
     reading_passages:
       - { id: "grammar-future-text", text: { "en": "A short written text in Kashmiri showing future" } }
-  - planned: { id: "ks-cooking", theme: "cooking", words: 51 }
+  - decks: ["ks-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Kashmiri on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Kashmiri on the theme cooking" } }
-  - planned: { id: "ks-help", theme: "help", words: 6 }
+  - decks: ["ks-help", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Kashmiri on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Kashmiri on the theme help" } }
-  - planned: { id: "ks-school", theme: "school", words: 57 }
+  - decks: ["ks-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Kashmiri on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Kashmiri on the theme school" } }
-  - planned: { id: "ks-grammar-oblique-case", grammar: ["oblique-case"] }
+  - decks: ["ks-grammar-oblique-case"]
+    words: 0
+    grammar: ["oblique-case"]
     listening_passages:
       - { id: "grammar-oblique-case-heard", text: { "en": "A short spoken passage in Kashmiri showing oblique case" } }
     reading_passages:
       - { id: "grammar-oblique-case-text", text: { "en": "A short written text in Kashmiri showing oblique case" } }
-  - planned: { id: "ks-hobbies", theme: "hobbies", words: 57 }
+  - decks: ["ks-hobbies", "*"]
+    words: 57
     listening_passages:
       - { id: "hobbies-heard", text: { "en": "A short spoken passage in Kashmiri on the theme hobbies" } }
     reading_passages:
       - { id: "hobbies-text", text: { "en": "A short written text in Kashmiri on the theme hobbies" } }
-  - planned: { id: "ks-chores", theme: "chores", words: 46 }
+  - decks: ["ks-chores", "*"]
+    words: 46
     listening_passages:
       - { id: "chores-heard", text: { "en": "A short spoken passage in Kashmiri on the theme chores" } }
     reading_passages:
       - { id: "chores-text", text: { "en": "A short written text in Kashmiri on the theme chores" } }
-  - planned: { id: "ks-appearance", theme: "appearance", words: 56 }
+  - decks: ["ks-appearance", "*"]
+    words: 56
     listening_passages:
       - { id: "appearance-heard", text: { "en": "A short spoken passage in Kashmiri on the theme appearance" } }
     reading_passages:
       - { id: "appearance-text", text: { "en": "A short written text in Kashmiri on the theme appearance" } }
-  - planned: { id: "ks-verbs-3", theme: "verbs-3", words: 72 }
+  - decks: ["ks-verbs-3", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-3-heard", text: { "en": "A short spoken passage in Kashmiri on the theme more daily actions" } }
     reading_passages:
@@ -339,12 +359,14 @@ units:
       - { id: "phone-heard", text: { "en": "A short spoken passage in Kashmiri on the theme phone" } }
     reading_passages:
       - { id: "phone-text", text: { "en": "A short written text in Kashmiri on the theme phone" } }
-  - planned: { id: "ks-journey", theme: "journey", words: 62 }
+  - decks: ["ks-journey", "*"]
+    words: 62
     listening_passages:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Kashmiri on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Kashmiri on the theme journey" } }
-  - planned: { id: "ks-nature", theme: "nature", words: 56 }
+  - decks: ["ks-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Kashmiri on the theme nature" } }
     reading_passages:
@@ -354,38 +376,45 @@ units:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Kashmiri showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Kashmiri showing comparison" } }
-  - planned: { id: "ks-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["ks-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Kashmiri on the theme describing a room" } }
     reading_passages:
       - { id: "adjectives-2-text", text: { "en": "A short written text in Kashmiri on the theme describing a room" } }
-  - planned: { id: "ks-workplace", theme: "workplace", words: 51 }
+  - decks: ["ks-workplace", "*"]
+    words: 51
     listening_passages:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Kashmiri on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Kashmiri on the theme workplace" } }
-  - planned: { id: "ks-geography", theme: "geography", words: 51 }
+  - decks: ["ks-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Kashmiri on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Kashmiri on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "ks-health", theme: "health", words: 62 }
+  - decks: ["ks-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Kashmiri on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Kashmiri on the theme health" } }
-  - planned: { id: "ks-feelings", theme: "feelings", words: 62 }
+  - decks: ["ks-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Kashmiri on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Kashmiri on the theme feelings" } }
-  - planned: { id: "ks-news", theme: "news", words: 62 }
+  - decks: ["ks-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Kashmiri on the theme news" } }
     reading_passages:
       - { id: "news-text", text: { "en": "A short written text in Kashmiri on the theme news" } }
-  - planned: { id: "ks-opinions", theme: "opinions", words: 57 }
+  - decks: ["ks-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Kashmiri on the theme opinions" } }
     reading_passages:
@@ -400,17 +429,20 @@ units:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Kashmiri on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Kashmiri on the theme travel" } }
-  - planned: { id: "ks-services", theme: "services", words: 51 }
+  - decks: ["ks-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Kashmiri on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Kashmiri on the theme services" } }
-  - planned: { id: "ks-government", theme: "government", words: 46 }
+  - decks: ["ks-government", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Kashmiri on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Kashmiri on the theme government" } }
-  - planned: { id: "ks-technology", theme: "technology", words: 56 }
+  - decks: ["ks-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Kashmiri on the theme technology" } }
     reading_passages:
@@ -420,17 +452,20 @@ units:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Kashmiri showing relative clauses" } }
     reading_passages:
       - { id: "grammar-relative-clauses-text", text: { "en": "A short written text in Kashmiri showing relative clauses" } }
-  - planned: { id: "ks-careers", theme: "careers", words: 56 }
+  - decks: ["ks-careers", "*"]
+    words: 56
     listening_passages:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Kashmiri on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Kashmiri on the theme careers" } }
-  - planned: { id: "ks-environment", theme: "environment", words: 56 }
+  - decks: ["ks-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Kashmiri on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Kashmiri on the theme environment" } }
-  - planned: { id: "ks-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["ks-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Kashmiri on the theme agriculture" } }
     reading_passages:
@@ -445,42 +480,51 @@ units:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Kashmiri on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Kashmiri on the theme cinema" } }
-  - planned: { id: "ks-arts", theme: "arts", words: 51 }
+  - decks: ["ks-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Kashmiri on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Kashmiri on the theme arts" } }
-  - planned: { id: "ks-history", theme: "history", words: 51 }
+  - decks: ["ks-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Kashmiri on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Kashmiri on the theme history" } }
-  - planned: { id: "ks-weddings", theme: "weddings", words: 51 }
+  - decks: ["ks-weddings", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Kashmiri on the theme weddings" } }
     reading_passages:
       - { id: "weddings-text", text: { "en": "A short written text in Kashmiri on the theme weddings" } }
-  - planned: { id: "ks-grammar-conditional-clauses", grammar: ["conditional-clauses"] }
+  - decks: ["ks-grammar-conditional-clauses"]
+    words: 0
+    grammar: ["conditional-clauses"]
     listening_passages:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Kashmiri showing conditional clauses" } }
     reading_passages:
       - { id: "grammar-conditional-clauses-text", text: { "en": "A short written text in Kashmiri showing conditional clauses" } }
-  - planned: { id: "ks-sports", theme: "sports", words: 46 }
+  - decks: ["ks-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Kashmiri on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Kashmiri on the theme sports" } }
-  - planned: { id: "ks-relationships", theme: "relationships", words: 51 }
+  - decks: ["ks-relationships", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Kashmiri on the theme relationships" } }
     reading_passages:
       - { id: "relationships-text", text: { "en": "A short written text in Kashmiri on the theme relationships" } }
-  - planned: { id: "ks-housing", theme: "housing", words: 46 }
+  - decks: ["ks-housing", "*"]
+    words: 46
     listening_passages:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Kashmiri on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Kashmiri on the theme housing" } }
-  - planned: { id: "ks-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["ks-emergencies", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Kashmiri on the theme emergencies" } }
     reading_passages:
@@ -490,17 +534,20 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Kashmiri showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Kashmiri showing reported speech" } }
-  - planned: { id: "ks-law", theme: "law", words: 41 }
+  - decks: ["ks-law", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Kashmiri on the theme law" } }
     reading_passages:
       - { id: "law-text", text: { "en": "A short written text in Kashmiri on the theme law" } }
-  - planned: { id: "ks-verbs-4", theme: "verbs-4", words: 72 }
+  - decks: ["ks-verbs-4", "*"]
+    words: 72
     listening_passages:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Kashmiri on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Kashmiri on the theme story actions" } }
-  - planned: { id: "ks-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["ks-abstract-words", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Kashmiri on the theme ideas and values" } }
     reading_passages:

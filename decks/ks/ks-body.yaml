@@ -1,5 +1,5 @@
 # Kashmiri A1 wave 2b (unit body). Words, readings and IPA come from the dictionary pack and tools/transcribe.py (the ks engine), never by hand; examples marked source are Wiktionary's, the others are derived frames.
-# Written 31 of 30 planned words. The pack has no head, back, belly, neck, knee or nail. Skipped: a second word for tear (اوٚش), two other spellings of eyebrow and heart, skin or hide (ژَم), shoulder blade, bearded. Cards for a feminine noun have no derived example: the pack gives only the masculine singular present of the verb to be.
+# Written 43 of 30 planned words. The pack has no head, back, belly, neck, knee or nail. Skipped: a second word for tear (اوٚش), two other spellings of eyebrow and heart, skin or hide (ژَم), shoulder blade, bearded. Cards for a feminine noun have no derived example: the pack gives only the masculine singular present of the verb to be.
 schema: 1
 id: "ks-body"
 part: "core"
@@ -670,3 +670,141 @@ cards:
           - { word: "یہِ", base: "یہِ", reading: "yi" }
           - { word: "چھُ", base: "آسُن", reading: "āsun" }
           - { word: "میٛون", base: "میٛون", reading: "myōn" }
+  - id: "ks-10151"
+    target: "بَستہٕ"
+    reading: "bastụ"
+    ipa: "bast̪ɨ"
+    phonetic: "[bɐst̪ɪ̈]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10154"
+    target: "پھیٛۆک"
+    reading: "phyok"
+    ipa: "pʰʲok"
+    phonetic: "[pʰʲok]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+    bases: "self"
+  - id: "ks-10155"
+    target: "تونٛتھ"
+    reading: "tōm̐th"
+    ipa: "t̪õːt̪ʰ"
+    phonetic: "[t̪õːt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10156"
+    target: "توٗن"
+    reading: "tūn"
+    ipa: "t̪uːn"
+    phonetic: "[t̪uːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+    bases: "self"
+  - id: "ks-10158"
+    target: "ژِپِنؠ"
+    target_scripts: { devanagari: "च़िपिन्य" }
+    reading: "ċipin'"
+    ipa: "t͡sipinʲ"
+    phonetic: "[t͡sɪpɪnʲ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10159"
+    target: "گَردَن"
+    reading: "gardan"
+    ipa: "ɡard̪an"
+    phonetic: "[ɡɐrd̪ɐn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10160"
+    target: "مُش"
+    reading: "muś"
+    ipa: "muʃ"
+    phonetic: "[mʊʃ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "behaviour" }
+      - { id: "n3", kind: "note" }
+    bases: "self"
+  - id: "ks-10161"
+    target: "مۄٹھ"
+    reading: "mọṭh"
+    ipa: "mɔʈʰ"
+    phonetic: "[mɔʈʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10162"
+    target: "ناب"
+    reading: "nāb"
+    ipa: "naːb"
+    phonetic: "[naːb]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10163"
+    target: "ناف"
+    reading: "nāf"
+    ipa: "naːf"
+    phonetic: "[naːf]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "ks-10164"
+    target: "کَلہٕ"
+    target_scripts: { devanagari: "कलॖ" }
+    reading: "kalụ"
+    ipa: "kalɨ"
+    phonetic: "[kɐlɪ̈]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "note" }
+    bases: "self"
+  - id: "ks-10201"
+    target: "جَتھ"
+    reading: "jath"
+    ipa: "d͡ʒat̪ʰ"
+    phonetic: "[d͡ʒɐt̪ʰ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+      - { id: "n2", kind: "usage" }
+    bases: "self"

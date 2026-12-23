@@ -1,0 +1,34 @@
+schema: 1
+id: "brx-en-grammar-case-markers"
+kind: "layer"
+core: "brx-grammar-case-markers"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Pronouns with case endings"
+description: "Five case forms of the Bodo personal pronouns, from Wiktionary's pronoun table. Not yet checked by a Bodo speaker: please report any mistake."
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "Pronouns with case endings"
+  slot_name: "case"
+  slots:
+    "accusative": "object (accusative), with खौ (kwu)"
+    "dative": "to or for (dative), with नो (nw)"
+    "genitive": "of (genitive), with नि (ni)"
+    "instrumental": "with or by (instrumental), with जों (zwŋ)"
+    "locative": "at or in (locative), with नाव (nao)"
+  entries:
+    "i": "I"
+    "we": "we"
+    "you": "you (not honorific)"
+    "you-honorific": "you (honorific)"
+    "you-plural": "you (plural, not honorific)"
+    "you-plural-honorific": "you (plural, honorific)"
+    "he-near": "he, she, it (near)"
+    "he-far": "he, she, it (far)"
+    "he-near-honorific": "he, she (honorific, near)"
+    "he-far-honorific": "he, she (honorific, far)"
+    "they-near": "they (not honorific, near)"
+    "they-far": "they (not honorific, far)"
+    "they-near-honorific": "they (honorific, near)"
+    "they-far-honorific": "they (honorific, far)"
+  notes: "The ending is written joined to the pronoun: आं (aŋ), I, becomes आंखौ (aŋkwu) as an object and आंनि (aŋni) for my."
