@@ -48,3 +48,57 @@ recommendations:
       - { id: "q2", prompt: { en: "In which year did it win the Sahitya Akademi Award?" }, options: { en: ["1986", "2014", "2015"] }, answer: 2 }
       - { id: "q3", prompt: { en: "Besides being a poet, what is the author?" }, options: { en: ["A film director", "A cleric", "A politician"] }, answer: 3 }
     tags: ["unreviewed"]
+  # Entries from here on. Bodo works that the learner finds (a library, a shop) and the app asks the questions after the learner has
+  # marked the work as read or seen. Nothing of a work is quoted. Titles, years and facts from English Wikipedia,
+  # articles Satish Chandra Basumatary and Madaram Brahma (official dump of 2026-12-01, read 2026-12-23).
+  # No links are given: no link has been checked.
+  - id: "brx-rec-khonthai-methai"
+    medium: "book"
+    title: { text: "Khonthai Methai" }
+    creator: ["brx-madaram-brahma"]
+    year: 1923
+    level: "C1"
+    script: "devanagari"
+    briefing: { en: "A book of poems and lyrics by Madaram Brahma, dated 1923." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the book contain?" }, options: { en: ["Poems and lyrics", "Travel letters", "A grammar"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who wrote it?" }, options: { en: ["Satish Chandra Basumatary", "Madaram Brahma", "Rupnath Brahma"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year is it dated?" }, options: { en: ["1952", "1988", "1923"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "brx-rec-boroni-gudi-sipsa-arw-aroj"
+    medium: "book"
+    title: { text: "Boroni Gudi Sipsa Arw Aroj" }
+    creator: ["brx-madaram-brahma"]
+    year: 1926
+    level: "C1"
+    script: "devanagari"
+    briefing: { en: "A book of hymns and prayers in the Bodo language by Madaram Brahma, dated 1926." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of book is it?" }, options: { en: ["Hymns and prayers", "Short stories", "A dictionary"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which language is it written?" }, options: { en: ["Assamese", "Bodo", "Bengali"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year is it dated?" }, options: { en: ["1901", "1975", "1926"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "brx-rec-raimali"
+    medium: "play"
+    title: { text: "Raimali" }
+    creator: ["brx-madaram-brahma"]
+    year: 1926
+    level: "C1"
+    briefing: { en: "A play by Madaram Brahma, who wrote poems, songs and plays in Bodo. It is dated 1926." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of work is Raimali?" }, options: { en: ["A play", "A film", "A song book"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which award did its author receive in 1988?" }, options: { en: ["The Nobel Prize", "The Padma Shri", "The Booker Prize"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year is the play dated?" }, options: { en: ["1946", "1990", "1926"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "brx-rec-rani-laimuti"
+    medium: "play"
+    title: { text: "Rani Laimuti" }
+    creator: ["brx-satish-chandra-basumatary"]
+    year: 1924
+    level: "C1"
+    briefing: { en: "A play by Satish Chandra Basumatary, a Bodo poet and dramatist. It is dated 1924, the year he edited the first Bodo magazine, Bibar." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of work is Rani Laimuti?" }, options: { en: ["A play", "A novel", "A film"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which Bodo magazine did its author edit?" }, options: { en: ["Bhumi", "Bibar", "Sirinai Mandar"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year is the play dated?" }, options: { en: ["1901", "1974", "1924"] }, answer: 3 }
+    tags: ["unreviewed"]
