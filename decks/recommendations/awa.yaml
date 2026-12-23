@@ -1,0 +1,52 @@
+# Awadhi works the learner finds (a library, a stage, a shop) and the app asks the questions after the learner has marked the work as seen, read or heard.
+# Nothing of a work is quoted. Each briefing and question is taken only from the English Wikipedia article named above the entry (official dump of 2026-12-01,
+# read 2026-12-23, CC BY-SA 4.0); wrong options are invented distractors. No links are given: no link has been checked.
+schema: 1
+kind: "recommendations"
+id: "recommendations-awa"
+language: "awa"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Ramcharitmanas
+  - id: "awa-rec-ramcharitmanas"
+    medium: "book"
+    title: { text: "श्रीरामचरितमानस", reading: "śrīrāmcaritmānas" }
+    creator: ["awa-tulsidas"]
+    year: 1574
+    level: "B1"
+    script: "devanagari"
+    wikidata: "Q2724561"
+    briefing: { en: "An epic poem in Awadhi by the bhakti poet Tulsidas, begun in Ayodhya in 1574. It retells the story of Rama, with the Ramayana of Valmiki as its main inspiration." }
+    questions:
+      - { id: "q1", prompt: { en: "What does the title mean?" }, options: { en: ["Lake of the deeds of Rama", "Song of the river", "House of the poet"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which language is it written?" }, options: { en: ["Sanskrit", "Awadhi", "Persian"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which dramatic tradition grew from it?" }, options: { en: ["Kathak", "Nautanki", "Ramlila"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Padmavat
+  - id: "awa-rec-padmavat"
+    medium: "book"
+    title: { text: "पद्मावत", reading: "padmāvat" }
+    creator: ["awa-malik-muhammad-jayasi"]
+    year: 1540
+    level: "B1"
+    script: "devanagari"
+    wikidata: "Q2080955"
+    briefing: { en: "An epic poem written in 1540 by the Sufi poet Malik Muhammad Jayasi in Awadhi. It tells an allegorical story about the desire of the Delhi Sultan Alauddin Khalji for Padmavati, queen of Chittor." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote the poem?" }, options: { en: ["Malik Muhammad Jayasi", "Tulsidas", "Maulana Daud"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which bird tells Ratansen about Padmavati?" }, options: { en: ["A crow", "A parrot", "A swan"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where is Padmavati a princess?" }, options: { en: ["Chittor", "Delhi", "The Singhal kingdom"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Gunga Jumna
+  - id: "awa-rec-gunga-jumna"
+    medium: "film"
+    title: { text: "Gunga Jumna" }
+    creator: ["awa-dilip-kumar"]
+    year: 1961
+    level: "B1"
+    briefing: { en: "A 1961 crime drama film, written and produced by Dilip Kumar and directed by Nitin Bose, about two brothers who end up on opposite sides of the law. Its rural dialogue is in a dialect that the English article identifies as Awadhi." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote and produced the film?" }, options: { en: ["Dilip Kumar", "Nitin Bose", "Naushad"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does the younger brother Jumna become?" }, options: { en: ["A teacher", "A police officer", "A landlord"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it released?" }, options: { en: ["1955", "1972", "1961"] }, answer: 3 }
+    tags: ["unreviewed"]
