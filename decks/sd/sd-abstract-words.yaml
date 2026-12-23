@@ -1,0 +1,77 @@
+schema: 1
+id: "sd-abstract-words"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "abstract-words"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2438"
+    target: "ليک"
+    reading: "lekhu"
+    ipa: "leːkʰʊ"
+    phonetic: "[leːkʰʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2439"
+    target: "زندگي"
+    reading: "zindagī"
+    ipa: "zɪnd̪əɡiː"
+    phonetic: "[zɪnd̪əɡˑiː]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2440"
+    target: "جان"
+    reading: "jān"
+    ipa: "d͡ʑɑːn"
+    phonetic: "[d͡ʑɑːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2441"
+    target: "ياد"
+    reading: "yādi"
+    ipa: "jɑːd̪ɪ"
+    phonetic: "[jɑːd̪ɪ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+  - id: "sd-2442"
+    target: "روح"
+    reading: "rūhu"
+    ipa: "ruːhʊ"
+    phonetic: "[ruːhʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي روح آهي"
+        reading: "hī rūhu āhe"
+        ipa: "hiː ruːhʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو روح آهي"
+        reading: "hī muṁhiñjo rūhu āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː ruːhʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }

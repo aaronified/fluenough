@@ -1,0 +1,87 @@
+schema: 1
+id: "sd-travel"
+part: "core"
+kind: "vocab"
+language: { code: "sd", iso639_3: "snd", name: "Sindhi", script: "perso_arabic", rtl: true, icon: "س" }
+license: "CC-BY-SA-4.0"
+theme: "travel"
+tags: ["unreviewed"]
+cards:
+  - id: "sd-2893"
+    target: "پاسپورٽ"
+    reading: "pāsporṭ"
+    ipa: "pɑːspoːrʈ"
+    phonetic: "[pɑːspoːrʈ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي پاسپورٽ آهي"
+        reading: "hī pāsporṭ āhe"
+        ipa: "hiː pɑːspoːrʈ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2894"
+    target: "سوار"
+    reading: "savāru"
+    ipa: "səʋɑːrʊ"
+    phonetic: "[səʋɑːrʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي سوار آهي"
+        reading: "hī savāru āhe"
+        ipa: "hiː səʋɑːrʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو سوار آهي"
+        reading: "hī muṁhiñjo savāru āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː səʋɑːrʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2895"
+    target: "مسافر"
+    reading: "musāfiru"
+    ipa: "mʊsɑːfɪrʊ"
+    phonetic: "[mʊsˑɑːfɪrˑʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - target: "هي مسافر آهي"
+        reading: "hī musāfiru āhe"
+        ipa: "hiː mʊsɑːfɪrʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+      - target: "هي منهنجو مسافر آهي"
+        reading: "hī muṁhiñjo musāfiru āhe"
+        ipa: "hiː mʊ̃hɪɲd͡ʑoː mʊsɑːfɪrʊ ɑːheː"
+        bases:
+          - { word: "هي", ref: "sd-0008" }
+          - { word: "منهنجو", base: "منهنجو", reading: "muṁhiñjo" }
+          - { word: "آهي", base: "آهي", reading: "āhe" }
+  - id: "sd-2896"
+    target: "انتظار"
+    reading: "intizāru"
+    ipa: "ɪnt̪ɪzɑːrʊ"
+    phonetic: "[ɪnt̪ɪzˑɑːrʊ]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"

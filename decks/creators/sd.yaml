@@ -1,6 +1,6 @@
 # The people behind the Sindhi culture decks (wiki/Plan-Deck-Kinds-And-Topics.md, D5).
-# Dates are the years of birth and death. Each bio is taken from the English Wikipedia article named above the entry (read 2026-12-17, CC BY-SA 4.0), nothing added;
-# a year is circa where the article does not settle it (Bhittai: 1689 or 1690).
+# Dates are the years of birth and death. Each bio is taken from the English Wikipedia article named above the entry (read 2026-12-17 or, for the later entries, from the official dump of 2026-12-01; CC BY-SA 4.0), nothing added;
+# a year is circa where the article does not settle it (Bhittai: 1689 or 1690; Sachal's death: 1825 or 1827).
 # No Sindhi name is given: no Wikipedia page read gives one in a form checked here. No pictures: none has a licence checked yet.
 schema: 1
 kind: "creators"
@@ -8,10 +8,18 @@ id: "creators-sd"
 language: "sd"
 license: "CC-BY-SA-4.0"
 eras:
+  - id: "xvi"
+    name: { en: "Sixteenth century" }
+    from: 1500
+    to: 1600
   - id: "xviii"
     name: { en: "Eighteenth century" }
     from: 1700
     to: 1800
+  - id: "xix"
+    name: { en: "Nineteenth century" }
+    from: 1800
+    to: 1900
   - id: "xx"
     name: { en: "Twentieth century" }
     from: 1900
@@ -35,3 +43,147 @@ creators:
     era: "xx"
     bio:
       en: "Arjun Hingorani was an Indian Bollywood director, producer and actor. He launched Dharmendra and Sadhana Shivdasani in Indian cinema, and made the Sindhi film Abana in 1958."
+  # Wikipedia: Qazi_Qadan
+  - id: "sd-qazi-qadan"
+    name:
+      en: { text: "Qazi Qadan" }
+    born: 1493
+    died: 1551
+    era: "xvi"
+    bio:
+      en: "Qazi Qadan, born in Bakkar/Bukkur, was the first Sindhi Sufi poet from Sindh in modern-day Pakistan, during the Samma Dynasty. He is also called \"The Father of Classical Sindhi Poetry\"."
+  # Wikipedia: Sachal_Sarmast
+  - id: "sd-sachal-sarmast"
+    name:
+      en: { text: "Sachal Sarmast" }
+    born: { year: 1739, circa: true }
+    died: { year: 1825, circa: true }
+    era: "xviii"
+    bio:
+      en: "Sachal Sarmast or Sacho Sarmast, was an 18th and 19th century Sindhi Sufi mystic and poet. He is regarded as an important figure in the Sindhi literature."
+  # Wikipedia: Sami_(poet)
+  - id: "sd-sami"
+    name:
+      en: { text: "Sami" }
+    born: 1743
+    died: 1850
+    era: "xviii"
+    bio:
+      en: "Chainrai Bachomal Dattaramani Sami was a Sindhi language poet who merged the Vedic wisdom in his Sindhi Shlokas in Beit form."
+  # Wikipedia: Qadir_Bux_Bedil
+  - id: "sd-qadir-bux-bedil"
+    name:
+      en: { text: "Qadir Bux Bedil" }
+    born: 1814
+    died: 1873
+    era: "xix"
+    bio:
+      en: "Faqir Qadir Bux Bedil better known by his pen name Bedil was a Sufi poet and scholar of great stature."
+  # Wikipedia: Mirza_Qaleech_Baig
+  - id: "sd-mirza-qaleech-baig"
+    name:
+      en: { text: "Mirza Qaleech Baig" }
+    born: 1853
+    died: 1929
+    era: "xix"
+    bio:
+      en: "Mirza Qaleech Baig, also Kalich Baig/Beg, was a Sindhi scholar active in English and Sindhi literature."
+  # Wikipedia: Hotchand_Molchand_Gurbakhshani
+  - id: "sd-hotchand-gurbakhshani"
+    name:
+      en: { text: "Hotchand Molchand Gurbakhshani" }
+    born: 1884
+    died: 1947
+    era: "xx"
+    bio:
+      en: "Hotchand Molchand Gurbakhshani was an educationist and scholar, known for his annotated translation of the Sufi poetic compendium Shah Jo Risalo."
+  # Wikipedia: Elsa_Kazi
+  - id: "sd-elsa-kazi"
+    name:
+      en: { text: "Elsa Kazi" }
+    born: 1884
+    died: 1967
+    era: "xx"
+    bio:
+      en: "Elsa Kazi, commonly known as \"Mother Elsa\", particularly in the Sindh province of Pakistan, was a German writer of one-act plays, short stories, novels and history, and a poet."
+  # Wikipedia: Gobind_Malhi
+  - id: "sd-gobind-malhi"
+    name:
+      en: { text: "Gobind Malhi" }
+    born: 1921
+    died: 2001
+    era: "xx"
+    bio:
+      en: "Gobind Malhi was a Sindhi fictionist, essayist and a dramatist-director. He is credited with having revived Sindhi theatre in India."
+  # Wikipedia: Narayan_Shyam
+  - id: "sd-narayan-shyam"
+    name:
+      en: { text: "Narayan Shyam" }
+    born: 1922
+    died: 1989
+    era: "xx"
+    bio:
+      en: "Narayan Gokaldas Nagwani a.k.a. Narayan Shyam or Narain Shyam was a Sindhi language poet from India. He was one of the foremost poets associated with the progressive movement."
+  # Wikipedia: Shaikh_Ayaz
+  - id: "sd-shaikh-ayaz"
+    name:
+      en: { text: "Shaikh Ayaz" }
+    born: 1923
+    died: 1997
+    era: "xx"
+    bio:
+      en: "Shaikh Ayaz SI born Mubarak Ali Shaikh was a Sindhi language poet, prose writer and former vice-chancellor of the University of Sindh."
+  # Wikipedia: Popati_Hiranandani
+  - id: "sd-popati-hiranandani"
+    name:
+      en: { text: "Popati Hiranandani" }
+    born: 1924
+    died: 2005
+    era: "xx"
+    bio:
+      en: "Popati Hiranandani was an Indian writer who authored more than sixty books in Sindhi language during her life. She was an essayist, fiction writer, poet, educationist, feminist and social activist."
+  # Wikipedia: Mai_Bhagi
+  - id: "sd-mai-bhagi"
+    name:
+      en: { text: "Mai Bhagi" }
+    born: { year: 1920, circa: true }
+    died: 1986
+    era: "xx"
+    bio:
+      en: "Mai Bhagi was a Sindhi folk singer and musician."
+  # Wikipedia: Allan_Fakir
+  - id: "sd-allan-fakir"
+    name:
+      en: { text: "Allan Fakir" }
+    born: 1932
+    died: 2000
+    era: "xx"
+    bio:
+      en: "Allan Fakir or Allan Faqir was a Sindhi folk singer from Sindh, Pakistan."
+  # Wikipedia: Abida_Parveen
+  - id: "sd-abida-parveen"
+    name:
+      en: { text: "Abida Parveen" }
+    born: 1954
+    living: true
+    era: "xx"
+    bio:
+      en: "Abida Parveen is a Pakistani singer, composer, musician of Sufi music, painter and an entrepreneur."
+  # Wikipedia: Zarina_Baloch
+  - id: "sd-zarina-baloch"
+    name:
+      en: { text: "Zarina Baloch" }
+    born: 1931
+    died: 2005
+    era: "xx"
+    bio:
+      en: "Zarina Baloch was a Sindhi folk music singer, vocalist and composer from the Sindh province of Pakistan."
+  # Wikipedia: Muhammad_Juman
+  - id: "sd-muhammad-juman"
+    name:
+      en: { text: "Muhammad Juman" }
+    born: 1935
+    died: 1990
+    era: "xx"
+    bio:
+      en: "Ustad Muhammad Juman was a Sindhi musician and classical singer from Pakistan, whose impact on Sindhi music is still pervasive."
