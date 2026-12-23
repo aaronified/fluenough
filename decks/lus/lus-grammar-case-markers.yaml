@@ -1,0 +1,41 @@
+schema: 1
+id: "lus-grammar-case-markers"
+part: "core"
+kind: "grammar"
+language: { code: "lus", iso639_3: "lus", name: "Mizo", script: "latin", icon: "M" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+source: "English Wiktionary (Mizo determiner entries: the ergative and oblique forms they give) (CC BY-SA)"
+pattern:
+  slots: ["plain", "marked"]
+  entries:
+    - lemma: "hi"
+      key: "hi"
+      forms:
+        "plain": "hi"
+        "marked": "hian"
+    - lemma: "kha"
+      key: "kha"
+      forms:
+        "plain": "kha"
+        "marked": "khân"
+    - lemma: "khi"
+      key: "khi"
+      forms:
+        "plain": "khi"
+        "marked": "khian"
+    - lemma: "khu"
+      key: "khu"
+      forms:
+        "plain": "khu"
+        "marked": "khuan"
+    - lemma: "saw"
+      key: "saw"
+      forms:
+        "plain": "saw"
+        "marked": "sâwn"
+    - lemma: "chu"
+      key: "chu"
+      forms:
+        "plain": "chu"
+        "marked": "chuan"
