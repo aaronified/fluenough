@@ -156,3 +156,110 @@ Facets a deck builder doubts, for a Mizo reviewer. See [README](README.md). Rows
 | lus-2463 | emergencies | word | the parts given as base words are a guess from separate headwords | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2473 | law | word | the parts given as base words are a guess from separate headwords | Sonnet builder (lus words) | 2026-12-23 |
 | lus-2518 | abstract-words | word | the parts given as base words are a guess from separate headwords | Sonnet builder (lus words) | 2026-12-23 |
+| lus-5000 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5001 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5002 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5003 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5004 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5005 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5006 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5007 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5008 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5009 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5010 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5011 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5012 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5013 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5014 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5015 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5016 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5017 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5018 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5019 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5020 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5021 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5022 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5023 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5024 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5025 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5026 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5027 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5028 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5029 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5030 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5031 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5032 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5033 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5034 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5035 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5036 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5037 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5038 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5039 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5040 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5041 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5042 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5043 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5044 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5045 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5046 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5047 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5048 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5049 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5050 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5051 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5052 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5053 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5054 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5055 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5056 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5057 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5058 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5059 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5060 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5061 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5062 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5063 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5064 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5065 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5066 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5067 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5068 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5069 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5070 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5071 | culture | word | the English is a Wikipedia sentence about the name, not a translation; confirm name, spelling and tone marks | Sonnet culture builder | 2026-12-23 |
+| lus-5100 | proverbs | word | saying and English copied from Wikiquote or Wikipedia; confirm wording, tone marks and meaning | Sonnet culture builder | 2026-12-23 |
+| lus-5101 | proverbs | word | saying and English copied from Wikiquote or Wikipedia; confirm wording, tone marks and meaning | Sonnet culture builder | 2026-12-23 |
+| lus-5102 | proverbs | word | saying and English copied from Wikiquote or Wikipedia; confirm wording, tone marks and meaning | Sonnet culture builder | 2026-12-23 |
+| lus-5103 | proverbs | word | saying and English copied from Wikiquote or Wikipedia; confirm wording, tone marks and meaning | Sonnet culture builder | 2026-12-23 |
+| lus-5104 | proverbs | word | saying and English copied from Wikiquote or Wikipedia; confirm wording, tone marks and meaning | Sonnet culture builder | 2026-12-23 |
+| lus-5105 | proverbs | word | saying and English copied from Wikiquote or Wikipedia; confirm wording, tone marks and meaning | Sonnet culture builder | 2026-12-23 |
+| lus-5106 | proverbs | word | saying and English copied from Wikiquote or Wikipedia; confirm wording, tone marks and meaning | Sonnet culture builder | 2026-12-23 |
+| lus-5200 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5200 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5201 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5201 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5202 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5202 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5203 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5203 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5204 | situations | word | 1912 spelling or wording from Shakespear; confirm the modern form | Sonnet culture builder | 2026-12-23 |
+| lus-5204 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5205 | situations | word | base "hre" is linked to the card "hria"; the stem pair is not sourced | Sonnet culture builder | 2026-12-23 |
+| lus-5205 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5206 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5206 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5207 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5207 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5208 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5208 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5209 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5209 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5210 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5210 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5211 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5211 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5212 | situations | word | 1912 spelling or wording from Shakespear; confirm the modern form | Sonnet culture builder | 2026-12-23 |
+| lus-5212 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
+| lus-5213 | situations | word | sentence from a Wiktionary example or a 1912 book (Shakespear); confirm it is natural modern Mizo | Sonnet culture builder | 2026-12-23 |
+| lus-5213 | situations | meaning | word-by-word base meanings are condensed from Wiktionary and Shakespear glosses; confirm each | Sonnet culture builder | 2026-12-23 |
