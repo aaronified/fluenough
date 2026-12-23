@@ -85,3 +85,30 @@ What changes with each choice:
 - **The old decks** `mni-first-words` and `mni-phrasebook` keep `script: "bengali"` in this wave. Until the decision, the path mixes two decks of each script, which the app may draw with two scripts for one language.
 - **The icon** is মৈ on every deck (the validator requires one icon per language). Meitei-first would use ꯃꯩ and change every deck's header.
 - **Recommendation of the builder, not a decision:** Meitei Mayek first, because every source is in it and the Bengali forms are derived. The owner decides.
+
+## 4. Completion pass, 2026-12-23
+
+Deck PR [#2334](https://github.com/aaronified/fluenough/pull/2334) (decks-live): **open, not merged**. CI is green on its head and its one Sonnet review's findings are applied; the merge was refused by the session's permission system.
+
+| Added | Source |
+|---|---|
+| 288 word cards | Wiktionary (kaikki.org extract) |
+| 72 culture cards (3 decks) | English Wikipedia: Meitei-script name and first sentence (official dump) |
+| 31 proverbs (2 decks) | English Wikipedia, "Meitei proverbs" table (most cite Primrose 1888; the book was not read) |
+| 12 situation sheets | card ids only |
+| Path | planned word counts restored to the original plan where the A1 wave had cut them |
+
+| B1Progress for `mni` | Before (decks-live index) | With #2334 (computed from its head) |
+|---|---|---|
+| Planned words written | 296 / 2618 (11.3%) | 584 / 2837 (20.6%) |
+| Grammar topics | 0 / 17 | 0 / 17 |
+| Culture | 0 / 72 | 72 / 72 |
+| Stage | alpha | alpha |
+
+Gaps:
+
+- **Words.** Wiktionary is used up for this pass. Left out: personal and clan names, letter names, vulgar words; 48 compound headwords whose parts no source glosses (the validator needs a `bases` entry for each part); 2 Tatoeba sentences, for the same reason.
+- **Grammar.** The English Wikipedia "Meitei grammar" article gives only a handful of Meitei-script forms (plural -ꯁꯤꯡ, two gender markers), too few for a table.
+- **Proverbs.** Meitei Wikipedia lists about 90 more, with no meanings, so they are not carded.
+- **Unreviewed.** No Manipuri speaker has checked the cards. Three culture sources tagged as AI-generated on Wikipedia were replaced.
+- **Branch to delete after merge:** `decks/mni-c-words`.
