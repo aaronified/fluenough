@@ -1,0 +1,35 @@
+# Popular Magahi works that the learner finds and the app asks about afterwards. Nothing of a work is quoted. No links are given: none has been checked.
+# Each briefing and question is taken only from the English Wikipedia page named above the entry (official dump, read 2026-12-23, CC BY-SA 4.0), nothing added.
+schema: 1
+kind: "recommendations"
+id: "recommendations-mag"
+language: "mag"
+license: "CC-BY-SA-4.0"
+recommendations:
+  # Wikipedia: Bhaiyaa
+  - id: "mag-rec-bhaiyaa"
+    medium: "film"
+    title: { text: "Bhaiyaa" }
+    creator: ["mag-phani-majumdar"]
+    year: 1961
+    level: "B1"
+    briefing: { en: "A Magahi film released in 1961 and directed by Phani Majumdar." }
+    questions:
+      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["Phani Majumdar", "Prakash Jha", "Goutam Ghose"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it released?" }, options: { en: ["1933", "1961", "1984"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which language is the film?" }, options: { en: ["Maithili", "Bhojpuri", "Magahi"] }, answer: 3 }
+    tags: ["unreviewed"]
+  # Wikipedia: Phool_Bahadur
+  - id: "mag-rec-fool-bahadur"
+    medium: "book"
+    title: { text: "फूल बहादुर", reading: "phūl bahādur" }
+    creator: ["mag-jayanath-pati"]
+    year: 1928
+    level: "B1"
+    script: "devanagari"
+    briefing: { en: "Fool Bahadur is a comic novel in Magahi by Jayanath Pati, published in 1928 on April Fools' Day. English Wikipedia calls it the first novel written in Magahi." }
+    questions:
+      - { id: "q1", prompt: { en: "Who wrote the novel?" }, options: { en: ["Jayanath Pati", "Mathura Prasad Naveen", "Phani Majumdar"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What kind of novel is it?" }, options: { en: ["A detective novel", "A comic novel", "A travel novel"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "On which day was it published?" }, options: { en: ["Independence Day", "New Year's Day", "April Fools' Day"] }, answer: 3 }
+    tags: ["unreviewed"]
