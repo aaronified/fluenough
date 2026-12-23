@@ -57,4 +57,4 @@ Gaps:
 - Proverbs: one with an English source. The Quechua Wikipedia page "Chanin yachaykuna" lists more, with Spanish meanings only.
 - Situations: no post or bank sheet (not enough fitting cards).
 - Recommendations: Retablo, Uchpa and Liberato Kani left out (no sourced birth year for the creator).
-- Card `qu-0025` glosses *Hayk'aq?* as "how much?"; Wiktionary gives "when". Unchanged; it needs a decision.
+- Fixed (#2366): `qu-0025` glossed *Hayk'aq?* as "how much?"; Wiktionary gives "when". The card is retired; `qu-2218` is *Hayk'aq?* "when?" and `qu-2219` is *Hayk'a?* "how much?".
