@@ -1,0 +1,25 @@
+schema: 1
+id: "kha-grammar-causatives"
+part: "core"
+kind: "grammar"
+language: { code: "kha", iso639_3: "kha", name: "Khasi", script: "latin", icon: "K" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["base", "causative"]
+  entries:
+    - lemma: "hiar"
+      forms: { "base": "hiar", "causative": "pynhiar" }
+    - lemma: "tip"
+      forms: { "base": "tip", "causative": "pyntip" }
+    - lemma: "phuh"
+      forms: { "base": "phuh", "causative": "pynphuh" }
+    - lemma: "ïaid"
+      key: "iaid"
+      forms: { "base": "ïaid", "causative": "pyn-ïaid" }
+    - lemma: "jot"
+      forms: { "base": "jot", "causative": "pyn-jot" }
+    - lemma: "poi"
+      forms: { "base": "poi", "causative": "pyn-poi" }
+    - lemma: "iap"
+      forms: { "base": "iap", "causative": "pyniap" }

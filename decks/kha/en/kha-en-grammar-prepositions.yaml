@@ -1,0 +1,15 @@
+schema: 1
+id: "kha-en-grammar-prepositions"
+kind: "layer"
+core: "kha-grammar-prepositions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Case particles with lum"
+license: "CC-BY-SA-4.0"
+description: "The declension of lum, 'hill', with its case particles, from the table in Gurdon, The Khasis (2nd ed., 1914; Project Gutenberg eBook 12786, public domain). Not yet checked by a Khasi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Case particles with lum"
+  slot_name: "case"
+  slots: { "nom-s": "nominative, one", "nom-p": "nominative, many", "acc-s": "accusative, one", "acc-p": "accusative, many", "ins-s": "instrumental (with), one", "ins-p": "instrumental (with), many", "abl-s": "ablative (from), one", "abl-p": "ablative (from), many", "gen-s": "genitive (of), one", "gen-p": "genitive (of), many", "loc-s": "locative (at, in), one", "loc-p": "locative (at, in), many" }
+  entries:
+    "lum": "hill"

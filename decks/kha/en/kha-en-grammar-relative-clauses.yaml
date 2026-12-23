@@ -1,0 +1,16 @@
+schema: 1
+id: "kha-en-grammar-relative-clauses"
+kind: "layer"
+core: "kha-grammar-relative-clauses"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Who, which, this"
+license: "CC-BY-SA-4.0"
+description: "The relative pronouns made with ba and the near demonstratives made with ne, from Gurdon, The Khasis (2nd ed., 1914; Project Gutenberg eBook 12786, public domain). Not yet checked by a Khasi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Who, which, this"
+  slot_name: "article"
+  slots: { "u": "with u (he)", "ka": "with ka (she)", "i": "with i (diminutive)", "ki": "with ki (plural)" }
+  entries:
+    "ba": "who, which (relative)"
+    "ne": "this (near)"

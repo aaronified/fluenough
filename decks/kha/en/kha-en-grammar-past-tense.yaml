@@ -1,0 +1,15 @@
+schema: 1
+id: "kha-en-grammar-past-tense"
+kind: "layer"
+core: "kha-grammar-past-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "To be: past"
+license: "CC-BY-SA-4.0"
+description: "The past of long, 'to be', with the particle la, copied from the conjugation table of Gurdon, The Khasis (2nd ed., 1914; Project Gutenberg eBook 12786, public domain). Not yet checked by a Khasi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "To be: past"
+  slot_name: "person"
+  slots: { "nga": "I, nga", "me": "you (to a man), me", "pha": "you (to a woman), pha", "u": "he, u", "ka": "she, ka", "ngi": "we, ngi", "phi": "you (more than one, or polite), phi", "ki": "they, ki" }
+  entries:
+    "long": "to be"

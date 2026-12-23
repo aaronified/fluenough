@@ -1,0 +1,49 @@
+# Works to find elsewhere (D13). Nothing of a work is quoted. Facts from English Wikipedia (official dump, read 2026-12-23, CC BY-SA 4.0) and, for
+# Gurdon, the Project Gutenberg record of eBook 12786.
+schema: 1
+kind: "recommendations"
+id: "recommendations-kha"
+language: "kha"
+license: "CC-BY-SA-4.0"
+recommendations:
+  - id: "kha-rec-shithiar"
+    medium: "book"
+    title: { text: "Shithiar Ki Khana Lyngkot" }
+    creator: ["kha-paul-lyngdoh"]
+    year: 1989
+    level: "B1"
+    script: "latin"
+    briefing: { en: "A collection of short stories in Khasi by Paul Lyngdoh, written while the author was a high-school student and now part of the Higher Secondary curriculum of the Meghalaya Board of School Education." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of book is it?" }, options: { en: ["A collection of short stories", "A dictionary", "A grammar"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it published?" }, options: { en: ["1921", "1989", "2021"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who studies it as part of their curriculum?" }, options: { en: ["University teachers", "Medical students", "Higher Secondary students in Meghalaya"] }, answer: 3 }
+    tags: ["unreviewed"]
+  - id: "kha-rec-gurdon-the-khasis"
+    medium: "book"
+    title: { text: "The Khasis" }
+    creator: ["kha-gurdon"]
+    year: 1914
+    level: "C1"
+    script: "latin"
+    briefing: { en: "An English account of the Khasi people by P. R. T. Gurdon: their customs, laws, religion, folklore and language. The second edition is in the public domain." }
+    questions:
+      - { id: "q1", prompt: { en: "Which people is the book about?" }, options: { en: ["The Khasis", "The Garos", "The Mizos"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which language is the book written?" }, options: { en: ["Khasi", "English", "Welsh"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which of these does it cover?" }, options: { en: ["Modern computing", "Space travel", "Religious beliefs and folklore"] }, answer: 3 }
+    legal:
+      - { kind: "public-domain", url: "https://www.gutenberg.org/ebooks/12786" }
+    tags: ["unreviewed"]
+  - id: "kha-rec-funeral-nights"
+    medium: "book"
+    title: { text: "Funeral Nights" }
+    creator: ["kha-kynpham-sing-nongkynrih"]
+    year: 2021
+    level: "C1"
+    script: "latin"
+    briefing: { en: "An epic novel of 1024 pages by Kynpham Sing Nongkynrih, which The Guardian reviewed as an enchanting and revealing epic ensemble about the Khasis." }
+    questions:
+      - { id: "q1", prompt: { en: "What kind of work is Funeral Nights?" }, options: { en: ["An epic novel", "A cookery book", "A phrasebook"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it published?" }, options: { en: ["1989", "2021", "1940"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who wrote it?" }, options: { en: ["U Soso Tham", "Paul Lyngdoh", "Kynpham Sing Nongkynrih"] }, answer: 3 }
+    tags: ["unreviewed"]

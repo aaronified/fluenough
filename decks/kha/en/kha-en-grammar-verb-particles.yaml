@@ -1,0 +1,15 @@
+schema: 1
+id: "kha-en-grammar-verb-particles"
+kind: "layer"
+core: "kha-grammar-verb-particles"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Negation particles"
+license: "CC-BY-SA-4.0"
+description: "Negative forms of thoh, 'to write', from the table in English Wikipedia, article Khasi language (revision 1386202295, CC BY-SA 4.0), which cites Roberts's Grammar of the Khassi Language (1891). Not yet checked by a Khasi speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Negation particles"
+  slot_name: "negative"
+  slots: { "does": "he does not", "did": "he did not", "will": "he will not", "should": "he should not" }
+  entries:
+    "thoh": "to write"

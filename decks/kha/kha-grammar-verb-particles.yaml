@@ -1,0 +1,12 @@
+schema: 1
+id: "kha-grammar-verb-particles"
+part: "core"
+kind: "grammar"
+language: { code: "kha", iso639_3: "kha", name: "Khasi", script: "latin", icon: "K" }
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["does", "did", "will", "should"]
+  entries:
+    - lemma: "thoh"
+      forms: { "does": "um ju thoh", "did": "um shym thoh", "will": "um nym thoh", "should": "um dei ban thoh" }
