@@ -11,11 +11,16 @@
 # family; edit the generator's data, or take a unit over by hand once its
 # deck is written (#959).
 #
-# Unit 1 is written: the phrasebook and the first words (10 words); nine small word units that
-# Wiktionary's Bhojpuri entries could fill are written too. Every
-# other unit is planned, so the course teaches each as "Coming" until its
-# deck is written. The passages are placeholders: each describes its unit's
-# theme or grammar and is reworded when the passage is written.
+# Written: the phrasebook, the first words, the word units that Wiktionary,
+# the dictionary pack dictionaries/bho and Wikipedia could fill, and the
+# grammar units that Wikipedia's Bhojpuri grammar and Wiktionary's
+# conjugation tables give forms for. Every other unit is planned, so the
+# course teaches each as "Coming" until its deck is written. The passages are
+# placeholders: each describes its unit's theme or grammar and is reworded
+# when the passage is written.
+#
+# No ergative: the past takes no ने (ne), so Hindi's ne unit has no
+# counterpart. (Not taken from Wikipedia's Bhojpuri grammar article.)
 #
 # From the scheme, for this language: Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Bhojpuri.
 #
@@ -27,7 +32,7 @@ schema: 1
 kind: "path"
 id: "bho-path"
 language: "bho"
-description: "Bhojpuri: the planned path to B1. Written so far: the phrasebook, the first words and nine small word units from Wiktionary's Bhojpuri entries."
+description: "Bhojpuri: the path to B1. Written so far: the phrasebook, the first words, and the word and grammar units that Wiktionary and Wikipedia could fill."
 genders: ["m", "f"]
 alphabet: []
 units:
@@ -38,24 +43,26 @@ units:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Bhojpuri showing sound differences" } }
     reading_passages:
       - { id: "sound-differences-text", text: { "en": "A short written text in Bhojpuri showing sound differences" } }
-  - planned: { id: "bho-questions", theme: "questions", words: 12 }
+  - decks: ["bho-questions", "*"]
+    words: 12
     listening_passages:
       - { id: "questions-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme yes, no and questions" } }
     reading_passages:
       - { id: "questions-text", text: { "en": "A short written text in Bhojpuri on the theme yes, no and questions" } }
-  - planned: { id: "bho-pronouns", theme: "pronouns", words: 36 }
+  - decks: ["bho-pronouns", "bho-grammar-pronouns", "*"]
+    words: 36
     listening_passages:
       - { id: "pronouns-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme pronouns and people words" } }
     reading_passages:
       - { id: "pronouns-text", text: { "en": "A short written text in Bhojpuri on the theme pronouns and people words" } }
   - decks: ["bho-family", "*"]
-    words: 3
+    words: 27
     listening_passages:
       - { id: "family-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme family" } }
     reading_passages:
       - { id: "family-text", text: { "en": "A short written text in Bhojpuri on the theme family" } }
   - decks: ["bho-numbers-1-20", "*"]
-    words: 2
+    words: 22
     listening_passages:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme numbers 1 to 20" } }
     reading_passages:
@@ -75,23 +82,26 @@ units:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Bhojpuri showing accent marks" } }
     reading_passages:
       - { id: "script-accent-marks-text", text: { "en": "A short written text in Bhojpuri showing accent marks" } }
-  - planned: { id: "bho-about-me", theme: "about-me", words: 8 }
+  - decks: ["bho-about-me", "*"]
+    words: 8
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme talking about yourself" } }
     reading_passages:
       - { id: "about-me-text", text: { "en": "A short written text in Bhojpuri on the theme talking about yourself" } }
   - decks: ["bho-everyday-verbs", "*"]
-    words: 16
+    words: 36
     listening_passages:
       - { id: "everyday-verbs-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme everyday verbs" } }
     reading_passages:
       - { id: "everyday-verbs-text", text: { "en": "A short written text in Bhojpuri on the theme everyday verbs" } }
-  - planned: { id: "bho-adverbs", theme: "adverbs", words: 54 }
+  - decks: ["bho-adverbs", "*"]
+    words: 54
     listening_passages:
       - { id: "adverbs-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme adverbs" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Bhojpuri on the theme adverbs" } }
-  - planned: { id: "bho-quantities", theme: "quantities", words: 33 }
+  - decks: ["bho-quantities", "*"]
+    words: 33
     listening_passages:
       - { id: "quantities-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme quantities" } }
     reading_passages:
@@ -102,44 +112,50 @@ units:
     reading_passages:
       - { id: "grammar-be-verb-text", text: { "en": "A short written text in Bhojpuri showing be verb" } }
   - decks: ["bho-describing", "*"]
-    words: 11
+    words: 49
     listening_passages:
       - { id: "describing-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme describing things and feelings" } }
     reading_passages:
       - { id: "describing-text", text: { "en": "A short written text in Bhojpuri on the theme describing things and feelings" } }
   - decks: ["bho-time", "*"]
-    words: 2
+    words: 19
     listening_passages:
       - { id: "time-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme time" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Bhojpuri on the theme time" } }
-  - planned: { id: "bho-location", theme: "location", words: 15 }
+  - decks: ["bho-location", "*"]
+    words: 15
     listening_passages:
       - { id: "location-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme location" } }
     reading_passages:
       - { id: "location-text", text: { "en": "A short written text in Bhojpuri on the theme location" } }
-  - planned: { id: "bho-grammar-postpositions", grammar: ["postpositions"] }
+  - decks: ["bho-grammar-postpositions", "bho-grammar-postpositions-words", "bho-grammar-noun-forms"]
+    words: 1
+    grammar: ["postpositions"]
     listening_passages:
       - { id: "grammar-postpositions-heard", text: { "en": "A short spoken passage in Bhojpuri showing postpositions" } }
     reading_passages:
       - { id: "grammar-postpositions-text", text: { "en": "A short written text in Bhojpuri showing postpositions" } }
-  - planned: { id: "bho-more-verbs", theme: "more-verbs", words: 35 }
+  - decks: ["bho-more-verbs", "*"]
+    words: 35
     listening_passages:
       - { id: "more-verbs-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme more verbs" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Bhojpuri on the theme more verbs" } }
-  - planned: { id: "bho-work", theme: "work", words: 21 }
+  - decks: ["bho-work", "*"]
+    words: 21
     listening_passages:
       - { id: "work-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme work" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Bhojpuri on the theme work" } }
-  - planned: { id: "bho-numbers-big", theme: "numbers-big", words: 14 }
+  - decks: ["bho-numbers-big", "*"]
+    words: 14
     listening_passages:
       - { id: "numbers-big-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme tens and big numbers" } }
     reading_passages:
       - { id: "numbers-big-text", text: { "en": "A short written text in Bhojpuri on the theme tens and big numbers" } }
   - decks: ["bho-food", "*"]
-    words: 21
+    words: 69
     listening_passages:
       - { id: "food-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme food" } }
     reading_passages:
@@ -149,7 +165,8 @@ units:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short spoken passage in Bhojpuri showing gender agreement" } }
     reading_passages:
       - { id: "grammar-gender-agreement-text", text: { "en": "A short written text in Bhojpuri showing gender agreement" } }
-  - planned: { id: "bho-groceries", theme: "groceries", words: 17 }
+  - decks: ["bho-groceries", "*"]
+    words: 17
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme groceries" } }
     reading_passages:
@@ -159,12 +176,15 @@ units:
       - { id: "market-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme market" } }
     reading_passages:
       - { id: "market-text", text: { "en": "A short written text in Bhojpuri on the theme market" } }
-  - planned: { id: "bho-directions", theme: "directions", words: 13 }
+  - decks: ["bho-directions", "*"]
+    words: 13
     listening_passages:
       - { id: "directions-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme directions" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Bhojpuri on the theme directions" } }
-  - planned: { id: "bho-grammar-present", grammar: ["present-tense"] }
+  - decks: ["bho-grammar-present-tense"]
+    words: 0
+    grammar: ["present-tense"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short spoken passage in Bhojpuri showing present tense" } }
     reading_passages:
@@ -174,40 +194,45 @@ units:
       - { id: "transport-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme transport" } }
     reading_passages:
       - { id: "transport-text", text: { "en": "A short written text in Bhojpuri on the theme transport" } }
-  - planned: { id: "bho-body", theme: "body", words: 30 }
+  - decks: ["bho-body", "*"]
+    words: 40
     listening_passages:
       - { id: "body-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme body" } }
     reading_passages:
       - { id: "body-text", text: { "en": "A short written text in Bhojpuri on the theme body" } }
   - decks: ["bho-places", "*"]
-    words: 8
+    words: 46
     listening_passages:
       - { id: "places-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme places" } }
     reading_passages:
       - { id: "places-text", text: { "en": "A short written text in Bhojpuri on the theme places" } }
   - decks: ["bho-things", "*"]
-    words: 10
+    words: 42
     listening_passages:
       - { id: "things-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme things" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Bhojpuri on the theme things" } }
-  - planned: { id: "bho-grammar-imperatives", grammar: ["imperative"] }
+  - decks: ["bho-grammar-imperative"]
+    words: 0
+    grammar: ["imperative"]
     listening_passages:
       - { id: "grammar-imperatives-heard", text: { "en": "A short spoken passage in Bhojpuri showing imperative" } }
     reading_passages:
       - { id: "grammar-imperatives-text", text: { "en": "A short written text in Bhojpuri showing imperative" } }
-  - planned: { id: "bho-home", theme: "home", words: 21 }
+  - decks: ["bho-home", "*"]
+    words: 21
     listening_passages:
       - { id: "home-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme home" } }
     reading_passages:
       - { id: "home-text", text: { "en": "A short written text in Bhojpuri on the theme home" } }
-  - planned: { id: "bho-clothes", theme: "clothes", words: 28 }
+  - decks: ["bho-clothes", "*"]
+    words: 28
     listening_passages:
       - { id: "clothes-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme clothes" } }
     reading_passages:
       - { id: "clothes-text", text: { "en": "A short written text in Bhojpuri on the theme clothes" } }
   - decks: ["bho-animals", "*"]
-    words: 12
+    words: 44
     listening_passages:
       - { id: "animals-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme animals" } }
     reading_passages:
@@ -218,47 +243,57 @@ units:
       - { id: "daily-life-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme a day" } }
     reading_passages:
       - { id: "daily-life-text", text: { "en": "A short written text in Bhojpuri on the theme a day" } }
-  - planned: { id: "bho-weather", theme: "weather", words: 46 }
+  - decks: ["bho-weather", "*"]
+    words: 46
     listening_passages:
       - { id: "weather-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme weather" } }
     reading_passages:
       - { id: "weather-text", text: { "en": "A short written text in Bhojpuri on the theme weather" } }
-  - planned: { id: "bho-calendar", theme: "calendar", words: 15 }
+  - decks: ["bho-calendar", "*"]
+    words: 15
     listening_passages:
       - { id: "calendar-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme calendar" } }
     reading_passages:
       - { id: "calendar-text", text: { "en": "A short written text in Bhojpuri on the theme calendar" } }
-  - planned: { id: "bho-festivals", theme: "festivals", words: 41 }
+  - decks: ["bho-festivals", "*"]
+    words: 41
     listening_passages:
       - { id: "festivals-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme festivals" } }
     reading_passages:
       - { id: "festivals-text", text: { "en": "A short written text in Bhojpuri on the theme festivals" } }
-  - planned: { id: "bho-grammar-past", grammar: ["past-tense", "ergative-agreement"] }
+  - decks: ["bho-grammar-past-tense"]
+    words: 0
+    grammar: ["past-tense"]
     listening_passages:
-      - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Bhojpuri showing past tense, ergative agreement" } }
+      - { id: "grammar-past-heard", text: { "en": "A short spoken passage in Bhojpuri showing past tense" } }
     reading_passages:
-      - { id: "grammar-past-text", text: { "en": "A short written text in Bhojpuri showing past tense, ergative agreement" } }
+      - { id: "grammar-past-text", text: { "en": "A short written text in Bhojpuri showing past tense" } }
   - planned: { id: "bho-shopping", theme: "shopping", words: 57 }
     listening_passages:
       - { id: "shopping-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme shopping" } }
     reading_passages:
       - { id: "shopping-text", text: { "en": "A short written text in Bhojpuri on the theme shopping" } }
-  - planned: { id: "bho-illness", theme: "illness", words: 51 }
+  - decks: ["bho-illness", "*"]
+    words: 51
     listening_passages:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Bhojpuri on the theme illness" } }
-  - planned: { id: "bho-eating-out", theme: "eating-out", words: 9 }
+  - decks: ["bho-eating-out", "*"]
+    words: 9
     listening_passages:
       - { id: "eating-out-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme eating out" } }
     reading_passages:
       - { id: "eating-out-text", text: { "en": "A short written text in Bhojpuri on the theme eating out" } }
-  - planned: { id: "bho-grammar-future", grammar: ["future"] }
+  - decks: ["bho-grammar-future"]
+    words: 0
+    grammar: ["future"]
     listening_passages:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Bhojpuri showing future" } }
     reading_passages:
       - { id: "grammar-future-text", text: { "en": "A short written text in Bhojpuri showing future" } }
-  - planned: { id: "bho-cooking", theme: "cooking", words: 51 }
+  - decks: ["bho-cooking", "*"]
+    words: 51
     listening_passages:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme cooking" } }
     reading_passages:
@@ -268,12 +303,15 @@ units:
       - { id: "help-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme help" } }
     reading_passages:
       - { id: "help-text", text: { "en": "A short written text in Bhojpuri on the theme help" } }
-  - planned: { id: "bho-school", theme: "school", words: 57 }
+  - decks: ["bho-school", "*"]
+    words: 57
     listening_passages:
       - { id: "school-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme school" } }
     reading_passages:
       - { id: "school-text", text: { "en": "A short written text in Bhojpuri on the theme school" } }
-  - planned: { id: "bho-grammar-oblique-case", grammar: ["oblique-case"] }
+  - decks: ["bho-grammar-oblique-case"]
+    words: 0
+    grammar: ["oblique-case"]
     listening_passages:
       - { id: "grammar-oblique-case-heard", text: { "en": "A short spoken passage in Bhojpuri showing oblique case" } }
     reading_passages:
@@ -313,17 +351,21 @@ units:
       - { id: "journey-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme journey" } }
     reading_passages:
       - { id: "journey-text", text: { "en": "A short written text in Bhojpuri on the theme journey" } }
-  - planned: { id: "bho-nature", theme: "nature", words: 56 }
+  - decks: ["bho-nature", "*"]
+    words: 56
     listening_passages:
       - { id: "nature-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme nature" } }
     reading_passages:
       - { id: "nature-text", text: { "en": "A short written text in Bhojpuri on the theme nature" } }
-  - planned: { id: "bho-grammar-comparison", grammar: ["comparison"] }
+  - decks: ["bho-grammar-comparison"]
+    words: 0
+    grammar: ["comparison"]
     listening_passages:
       - { id: "grammar-comparison-heard", text: { "en": "A short spoken passage in Bhojpuri showing comparison" } }
     reading_passages:
       - { id: "grammar-comparison-text", text: { "en": "A short written text in Bhojpuri showing comparison" } }
-  - planned: { id: "bho-adjectives-2", theme: "adjectives-2", words: 62 }
+  - decks: ["bho-adjectives-2", "*"]
+    words: 62
     listening_passages:
       - { id: "adjectives-2-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme describing a room" } }
     reading_passages:
@@ -333,23 +375,27 @@ units:
       - { id: "workplace-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme workplace" } }
     reading_passages:
       - { id: "workplace-text", text: { "en": "A short written text in Bhojpuri on the theme workplace" } }
-  - planned: { id: "bho-geography", theme: "geography", words: 51 }
+  - decks: ["bho-geography", "*"]
+    words: 51
     listening_passages:
       - { id: "geography-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme geography" } }
     reading_passages:
       - { id: "geography-text", text: { "en": "A short written text in Bhojpuri on the theme geography" } }
     milestone: "A2"
-  - planned: { id: "bho-health", theme: "health", words: 62 }
+  - decks: ["bho-health", "*"]
+    words: 62
     listening_passages:
       - { id: "health-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme health" } }
     reading_passages:
       - { id: "health-text", text: { "en": "A short written text in Bhojpuri on the theme health" } }
-  - planned: { id: "bho-feelings", theme: "feelings", words: 62 }
+  - decks: ["bho-feelings", "*"]
+    words: 62
     listening_passages:
       - { id: "feelings-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme feelings" } }
     reading_passages:
       - { id: "feelings-text", text: { "en": "A short written text in Bhojpuri on the theme feelings" } }
-  - planned: { id: "bho-news", theme: "news", words: 62 }
+  - decks: ["bho-news", "*"]
+    words: 62
     listening_passages:
       - { id: "news-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme news" } }
     reading_passages:
@@ -364,27 +410,33 @@ units:
       - { id: "grammar-subjunctive-heard", text: { "en": "A short spoken passage in Bhojpuri showing subjunctive" } }
     reading_passages:
       - { id: "grammar-subjunctive-text", text: { "en": "A short written text in Bhojpuri showing subjunctive" } }
-  - planned: { id: "bho-travel", theme: "travel", words: 62 }
+  - decks: ["bho-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme travel" } }
     reading_passages:
       - { id: "travel-text", text: { "en": "A short written text in Bhojpuri on the theme travel" } }
-  - planned: { id: "bho-services", theme: "services", words: 51 }
+  - decks: ["bho-services", "*"]
+    words: 51
     listening_passages:
       - { id: "services-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme services" } }
     reading_passages:
       - { id: "services-text", text: { "en": "A short written text in Bhojpuri on the theme services" } }
-  - planned: { id: "bho-government", theme: "government", words: 46 }
+  - decks: ["bho-government", "*"]
+    words: 46
     listening_passages:
       - { id: "government-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme government" } }
     reading_passages:
       - { id: "government-text", text: { "en": "A short written text in Bhojpuri on the theme government" } }
-  - planned: { id: "bho-technology", theme: "technology", words: 56 }
+  - decks: ["bho-technology", "*"]
+    words: 56
     listening_passages:
       - { id: "technology-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme technology" } }
     reading_passages:
       - { id: "technology-text", text: { "en": "A short written text in Bhojpuri on the theme technology" } }
-  - planned: { id: "bho-grammar-relative-clauses", grammar: ["relative-clauses"] }
+  - decks: ["bho-grammar-relative-clauses"]
+    words: 0
+    grammar: ["relative-clauses"]
     listening_passages:
       - { id: "grammar-relative-clauses-heard", text: { "en": "A short spoken passage in Bhojpuri showing relative clauses" } }
     reading_passages:
@@ -394,12 +446,14 @@ units:
       - { id: "careers-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme careers" } }
     reading_passages:
       - { id: "careers-text", text: { "en": "A short written text in Bhojpuri on the theme careers" } }
-  - planned: { id: "bho-environment", theme: "environment", words: 56 }
+  - decks: ["bho-environment", "*"]
+    words: 56
     listening_passages:
       - { id: "environment-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme environment" } }
     reading_passages:
       - { id: "environment-text", text: { "en": "A short written text in Bhojpuri on the theme environment" } }
-  - planned: { id: "bho-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["bho-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme agriculture" } }
     reading_passages:
@@ -414,17 +468,20 @@ units:
       - { id: "cinema-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme cinema" } }
     reading_passages:
       - { id: "cinema-text", text: { "en": "A short written text in Bhojpuri on the theme cinema" } }
-  - planned: { id: "bho-arts", theme: "arts", words: 51 }
+  - decks: ["bho-arts", "*"]
+    words: 51
     listening_passages:
       - { id: "arts-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme arts" } }
     reading_passages:
       - { id: "arts-text", text: { "en": "A short written text in Bhojpuri on the theme arts" } }
-  - planned: { id: "bho-history", theme: "history", words: 51 }
+  - decks: ["bho-history", "*"]
+    words: 51
     listening_passages:
       - { id: "history-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme history" } }
     reading_passages:
       - { id: "history-text", text: { "en": "A short written text in Bhojpuri on the theme history" } }
-  - planned: { id: "bho-weddings", theme: "weddings", words: 51 }
+  - decks: ["bho-weddings", "*"]
+    words: 51
     listening_passages:
       - { id: "weddings-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme weddings" } }
     reading_passages:
@@ -434,12 +491,14 @@ units:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Bhojpuri showing conditional clauses" } }
     reading_passages:
       - { id: "grammar-conditional-clauses-text", text: { "en": "A short written text in Bhojpuri showing conditional clauses" } }
-  - planned: { id: "bho-sports", theme: "sports", words: 46 }
+  - decks: ["bho-sports", "*"]
+    words: 46
     listening_passages:
       - { id: "sports-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme sports" } }
     reading_passages:
       - { id: "sports-text", text: { "en": "A short written text in Bhojpuri on the theme sports" } }
-  - planned: { id: "bho-relationships", theme: "relationships", words: 51 }
+  - decks: ["bho-relationships", "*"]
+    words: 51
     listening_passages:
       - { id: "relationships-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme relationships" } }
     reading_passages:
@@ -449,7 +508,8 @@ units:
       - { id: "housing-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme housing" } }
     reading_passages:
       - { id: "housing-text", text: { "en": "A short written text in Bhojpuri on the theme housing" } }
-  - planned: { id: "bho-emergencies", theme: "emergencies", words: 41 }
+  - decks: ["bho-emergencies", "*"]
+    words: 41
     listening_passages:
       - { id: "emergencies-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme emergencies" } }
     reading_passages:
@@ -459,7 +519,8 @@ units:
       - { id: "grammar-reported-speech-heard", text: { "en": "A short spoken passage in Bhojpuri showing reported speech" } }
     reading_passages:
       - { id: "grammar-reported-speech-text", text: { "en": "A short written text in Bhojpuri showing reported speech" } }
-  - planned: { id: "bho-law", theme: "law", words: 41 }
+  - decks: ["bho-law", "*"]
+    words: 41
     listening_passages:
       - { id: "law-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme law" } }
     reading_passages:
@@ -469,7 +530,8 @@ units:
       - { id: "verbs-4-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme story actions" } }
     reading_passages:
       - { id: "verbs-4-text", text: { "en": "A short written text in Bhojpuri on the theme story actions" } }
-  - planned: { id: "bho-abstract-words", theme: "abstract-words", words: 62 }
+  - decks: ["bho-abstract-words", "*"]
+    words: 62
     listening_passages:
       - { id: "abstract-words-heard", text: { "en": "A short spoken passage in Bhojpuri on the theme ideas and values" } }
     reading_passages:

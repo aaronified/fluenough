@@ -1,0 +1,24 @@
+schema: 1
+id: "bho-en-grammar-pronouns"
+kind: "layer"
+core: "bho-grammar-pronouns"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "Personal pronouns"
+license: "CC-BY-SA-4.0"
+description: "The Bhojpuri personal pronouns: subject, oblique and possessive forms. Not yet checked by a Bhojpuri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "Personal pronouns"
+  slot_name: "form"
+  slots:
+    "nom": "subject"
+    "obl": "before a postposition (oblique)"
+    "gen": "possessive"
+  entries:
+    "ham": "I"
+    "ten": "you (non-honorific)"
+    "tun": "you (ordinary respectful)"
+    "rauva": "you (very respectful)"
+    "hamni": "we"
+    "tohni": "you (plural)"
+  notes: "From the pronoun table of the Wikipedia article on Bhojpuri grammar. तें (tēm̐) is used to younger people, servants and in disrespect or close affection; तूँ (tūm̐) is ordinarily respectful; रउवा (rauvā) and अपने (apnē) show great respect. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by a Bhojpuri speaker: please report any mistake."

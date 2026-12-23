@@ -1,0 +1,41 @@
+schema: 1
+id: "bho-grammar-oblique-case"
+part: "core"
+kind: "grammar"
+language: { code: "bho", iso639_3: "bho", name: "Bhojpuri", script: "devanagari", tts: "hi-IN", icon: "भो" }
+license: "CC-BY-SA-4.0"
+source: "English Wikipedia, Bhojpuri grammar (read 2026-12-23), CC BY-SA"
+tags: ["grammar", "unreviewed"]
+pattern:
+  slots: ["obl", "gen", "formal-obl", "formal-gen", "plural-obl"]
+  entries:
+    - lemma: "ई"
+      key: "i"
+      reading: "ī"
+      forms:
+        "obl": ["ए", "एह", "एकरा"]
+        "gen": "एकर"
+        "formal-obl": ["इनका", "इनकरा"]
+        "formal-gen": "इनकर"
+        "plural-obl": ["एकनी", "इनहन", "हेकनी", "हिनहन"]
+      readings:
+        "obl": ["ē", "ēh", "ēkrā"]
+        "gen": "ēkar"
+        "formal-obl": ["inkā", "inkrā"]
+        "formal-gen": "inkar"
+        "plural-obl": ["ēknī", "inhan", "hēknī", "hinhan"]
+    - lemma: "ऊ"
+      key: "u"
+      reading: "ū"
+      forms:
+        "obl": ["ओ", "ओह", "ओकरा"]
+        "gen": "ओकर"
+        "formal-obl": ["उनका", "उनकरा"]
+        "formal-gen": "उनकर"
+        "plural-obl": ["ओकनी"]
+      readings:
+        "obl": ["ō", "ōh", "ōkrā"]
+        "gen": "ōkar"
+        "formal-obl": ["unkā", "unkrā"]
+        "formal-gen": "unkar"
+        "plural-obl": ["ōknī"]

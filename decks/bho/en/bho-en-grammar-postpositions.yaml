@@ -1,0 +1,19 @@
+schema: 1
+id: "bho-en-grammar-postpositions"
+kind: "layer"
+core: "bho-grammar-postpositions"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "A noun with a postposition"
+license: "CC-BY-SA-4.0"
+description: "घर (ghar), house, with the postpositions. Not yet checked by a Bhojpuri speaker: please report any mistake."
+tags: ["unreviewed"]
+pattern:
+  name: "A noun with a postposition"
+  slot_name: "postposition"
+  slots:
+    "of": "to or of के (kē)"
+    "in": "in or on मे (mē)"
+  entries:
+    "ghar": "house"
+    "gharan": "houses"
+  notes: "From the noun inflection table of the Wikipedia article on Bhojpuri grammar, whose Kaithi forms are written here in Devanagari. घरे (gharē) is a case form that means 'in the house' on its own, for the singular only. The readings are letter-for-letter ISO 15919 readings of the Devanagari (tools/transcribe.py hi), not the source's. Not yet checked by a Bhojpuri speaker: please report any mistake."
