@@ -1,6 +1,9 @@
 import '../../app/app_state.dart';
 import '../../app/unlocks.dart';
 import '../../app/deck_catalog.dart';
+import '../../app/course_download.dart';
+import '../../l10n/app_localizations.dart';
+import '../downloads/course_download_note.dart';
 import '../../core/data/course_path.dart' show Milestone, PlanUnit;
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
@@ -49,6 +52,7 @@ class CoursePlan {
   const CoursePlan({
     this.levelEnds = const <CefrLevel, String>{},
     this.coming = const <ComingUnit>[],
+    this.comingDecks = const <ComingUnit, List<String>>{},
   });
 
   /// No levels marked and nothing coming.
@@ -59,6 +63,10 @@ class CoursePlan {
 
   /// The units still being written, in order.
   final List<ComingUnit> coming;
+
+  /// The decks, by core id, that the path lists for a unit of [coming]: it
+  /// may be written, and only not downloaded yet (#2441).
+  final Map<ComingUnit, List<String>> comingDecks;
 
   bool get isEmpty => levelEnds.isEmpty && coming.isEmpty;
 }
@@ -109,21 +117,60 @@ CoursePlan coursePlanOf(AppState state, String language) {
     start = end + 1;
   }
 
-  final coming = <ComingUnit>[
-    for (final (i, unit) in plan.indexed)
-      if (unit.isComing)
-        (
-          title: _comingTitle(
-            state,
-            unit,
-            whole != null && i < whole.length ? whole[i] : null,
-            language,
-          ),
-          level: levelAt(i),
-          words: unit.words,
-        ),
-  ];
-  return CoursePlan(levelEnds: levelEnds, coming: coming);
+  final coming = <ComingUnit>[];
+  final comingDecks = <ComingUnit, List<String>>{};
+  for (final (i, unit) in plan.indexed) {
+    if (!unit.isComing) continue;
+    final written = whole != null && i < whole.length ? whole[i] : null;
+    final next = (
+      title: _comingTitle(state, unit, written, language),
+      level: levelAt(i),
+      words: unit.words,
+    );
+    coming.add(next);
+    if (written != null && written.decks.isNotEmpty) {
+      comingDecks[next] = written.decks;
+    }
+  }
+  return CoursePlan(
+    levelEnds: levelEnds,
+    coming: coming,
+    comingDecks: comingDecks,
+  );
+}
+
+/// The units of [plan]'s coming ones that are written and whose decks are
+/// still to download, for [language] taught from [native] (#2441). Read
+/// live, as a download goes on without the path changing.
+Set<ComingUnit> unitsToDownload(
+  AppState state,
+  CoursePlan plan,
+  String language,
+  String native,
+) {
+  if (plan.comingDecks.isEmpty) return const <ComingUnit>{};
+  final decks = state.decksToDownload(language, native);
+  if (decks.isEmpty) return const <ComingUnit>{};
+  return <ComingUnit>{
+    for (final MapEntry(key: unit, value: ids) in plan.comingDecks.entries)
+      if (ids.any(decks.contains)) unit,
+  };
+}
+
+/// A unit not to be opened yet, said in a line: still to download, or
+/// coming, with its planned size.
+String comingUnitText(
+  AppLocalizations l10n,
+  AppState state,
+  ComingUnit unit, {
+  required String language,
+  required bool toDownload,
+}) {
+  if (toDownload) {
+    return deckToDownloadText(l10n, state.courseDownloadOf(language));
+  }
+  final words = unit.words ?? 0;
+  return words == 0 ? l10n.pathComing : l10n.pathComingWords(words);
 }
 
 CefrLevel _levelOf(Milestone milestone) => switch (milestone) {

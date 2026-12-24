@@ -6,6 +6,7 @@ import '../../app/app_state.dart';
 import '../../app/features.dart';
 import '../../app/routes.dart';
 import '../../app/shell_tab.dart';
+import '../downloads/course_download_note.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
@@ -88,7 +89,11 @@ class TodayPage extends StatelessWidget {
     return Scaffold(
       body: SafeArea(
         bottom: false,
-        child: LanguageBarFrame(screen: LanguageBarScreen.today, child: body),
+        child: LanguageBarFrame(
+          screen: LanguageBarScreen.today,
+          below: CourseDownloadNote(language: state.shownLanguage),
+          child: body,
+        ),
       ),
     );
   }

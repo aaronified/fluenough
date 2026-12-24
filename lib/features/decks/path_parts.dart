@@ -238,7 +238,15 @@ class MilestoneMark extends StatelessWidget {
 /// A level reached, or to reach: its code on a scalloped medallion, solid
 /// once earned, its name, and when or what is left.
 class AchievementMark extends StatelessWidget {
-  const AchievementMark({super.key, required this.step, required this.now});
+  const AchievementMark({
+    super.key,
+    required this.step,
+    required this.now,
+    this.toDownload = 0,
+  });
+
+  /// How many of [step]'s coming units are only still to download.
+  final int toDownload;
 
   final AchievementStep step;
   final DateTime now;
@@ -251,8 +259,8 @@ class AchievementMark extends StatelessWidget {
     final label = step.level.label;
     final line = step.earned
         ? earnedLine(context, step.earnedAt, now)
-        : step.coming > 0
-        ? l10n.pathUnitsToGoComing(step.unitsToGo, step.coming)
+        : step.coming > toDownload
+        ? l10n.pathUnitsToGoComing(step.unitsToGo, step.coming - toDownload)
         : l10n.pathUnitsToGo(step.unitsToGo);
     return MergeSemantics(
       child: Column(
@@ -317,11 +325,15 @@ class LevelHeader extends StatelessWidget {
   const LevelHeader({
     super.key,
     required this.step,
+    this.toDownload = 0,
     this.expanded = true,
     this.onToggle,
   });
 
   final LevelStep step;
+
+  /// How many of [step]'s coming units are only still to download.
+  final int toDownload;
   final bool expanded;
   final VoidCallback? onToggle;
 
@@ -336,7 +348,9 @@ class LevelHeader extends StatelessWidget {
       l10n.pathLevelUnits(step.units + step.coming),
       if (step.done > 0) l10n.pathLevelDone(step.done),
       if (step.words > 0) l10n.pathUnitWords(step.words),
-      if (step.coming > 0) l10n.pathLevelComing(step.coming),
+      if (toDownload > 0) l10n.pathLevelToDownload(toDownload),
+      if (step.coming > toDownload)
+        l10n.pathLevelComing(step.coming - toDownload),
     ]);
     final radius = BorderRadius.circular(AppRadii.group);
     return Semantics(

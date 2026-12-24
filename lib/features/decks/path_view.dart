@@ -31,6 +31,10 @@ class _PathBuilder {
   final ValueChanged<UnitStep> onOpen;
   final Key? upNextKey;
 
+  /// The units shown as coming that are only still to download.
+  Set<ComingUnit> get _toDownload =>
+      unitsToDownload(state, view.plan, view.language.code, view.native.code);
+
   /// Where each node sits across the path, from its start (0) to its end
   /// (1), in turn: a gentle zigzag.
   static const List<double> _sway = <double>[0.1, 0.35, 0.65, 0.9, 0.65, 0.35];
@@ -46,6 +50,10 @@ class _PathBuilder {
     // Everything is behind the learner once every unit is done.
     final reached = upNext < 0 ? steps.length : upNext;
     final now = state.now();
+    final l10n = AppLocalizations.of(context)!;
+    final toDownload = _toDownload;
+    int toDownloadIn(CefrLevel level) =>
+        toDownload.where((u) => u.level == level).length;
     {
       {
         final nodeWidth = math.min(
@@ -99,14 +107,30 @@ class _PathBuilder {
               width: nodeWidth,
               onTap: () => onOpen(step),
             ),
-            ComingStep() => _ComingNode(step: step, width: nodeWidth),
+            ComingStep() => _ComingNode(
+              step: step,
+              line: comingUnitText(
+                l10n,
+                state,
+                step.unit,
+                language: language,
+                toDownload: toDownload.contains(step.unit),
+              ),
+              toDownload: toDownload.contains(step.unit),
+              width: nodeWidth,
+            ),
             MilestoneStep() => MilestoneMark(step: step, now: now),
-            AchievementStep() => AchievementMark(step: step, now: now),
+            AchievementStep() => AchievementMark(
+              step: step,
+              now: now,
+              toDownload: toDownloadIn(step.level),
+            ),
             LevelStep() => () {
               final level = step.level.label;
               final collapsed = settings.isLevelCollapsed(language, level);
               return LevelHeader(
                 step: step,
+                toDownload: toDownloadIn(step.level),
                 expanded: !collapsed,
                 onToggle: () =>
                     settings.setLevelCollapsed(language, level, !collapsed),
@@ -181,6 +205,15 @@ class CoursePathSliver extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final downloads = state.deckDownloads;
+    if (downloads == null) return _path(context);
+    return ListenableBuilder(
+      listenable: downloads,
+      builder: (context, _) => _path(context),
+    );
+  }
+
+  Widget _path(BuildContext context) {
     return SliverLayoutBuilder(
       builder: (context, constraints) {
         final path = _PathBuilder(
@@ -520,19 +553,29 @@ class _DueDot extends StatelessWidget {
   }
 }
 
-/// A unit still being written: outlined, its name and size, not opened.
+/// A unit still being written, or still to download: outlined, its name and
+/// size, not opened.
 class _ComingNode extends StatelessWidget {
-  const _ComingNode({required this.step, required this.width});
+  const _ComingNode({
+    required this.step,
+    required this.line,
+    required this.toDownload,
+    required this.width,
+  });
 
   final ComingStep step;
+
+  /// What it says under its name.
+  final String line;
+
+  /// Whether it is written, and only still to download.
+  final bool toDownload;
   final double width;
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final words = step.unit.words;
     return MergeSemantics(
       child: Container(
         width: width,
@@ -552,7 +595,7 @@ class _ComingNode extends StatelessWidget {
                 borderRadius: BorderRadius.circular(AppRadii.chip),
               ),
               child: Icon(
-                Icons.more_horiz,
+                toDownload ? Icons.download_outlined : Icons.more_horiz,
                 color: scheme.onSurfaceVariant,
                 size: 22,
               ),
@@ -569,9 +612,7 @@ class _ComingNode extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    words == null
-                        ? l10n.pathComing
-                        : l10n.pathComingWords(words),
+                    line,
                     style: theme.textTheme.bodySmall!.copyWith(
                       color: scheme.onSurfaceVariant,
                     ),

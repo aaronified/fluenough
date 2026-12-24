@@ -74,19 +74,25 @@ class _AchievementsViewState extends State<AchievementsView> {
     switch (_tab) {
       case AchievementTab.levels:
         final levels = chainViews(report.ofKind(AchievementKind.level));
+        final words = chainViews(report.ofKind(AchievementKind.wordCount));
+        if (levels.isEmpty && words.isEmpty) {
+          return <Widget>[_Note(text: l10n.achvNone)];
+        }
+        // No heading over nothing: a level whose units are not all here has
+        // no badge.
         return <Widget>[
-          _Heading(l10n.achvGroupLevels),
-          _Grid(
-            views: levels,
-            columns: 3,
-            onTap: (view) => widget.onLevels(levels),
-          ),
-          _Heading(l10n.achvGroupWords),
-          _Grid(
-            views: chainViews(report.ofKind(AchievementKind.wordCount)),
-            columns: 3,
-            onTap: widget.onBadge,
-          ),
+          if (levels.isNotEmpty) ...<Widget>[
+            _Heading(l10n.achvGroupLevels),
+            _Grid(
+              views: levels,
+              columns: 3,
+              onTap: (view) => widget.onLevels(levels),
+            ),
+          ],
+          if (words.isNotEmpty) ...<Widget>[
+            _Heading(l10n.achvGroupWords),
+            _Grid(views: words, columns: 3, onTap: widget.onBadge),
+          ],
         ];
       case AchievementTab.skills:
         return _skills(context, l10n);

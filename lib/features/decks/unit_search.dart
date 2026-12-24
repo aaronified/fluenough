@@ -70,11 +70,19 @@ final class UnitHit extends SearchHit {
   final CefrLevel? level;
 }
 
-/// A unit a course's plan names, not written yet.
+/// A unit a course's plan names, not written yet or not downloaded yet.
 final class ComingHit extends SearchHit {
-  const ComingHit(super.language, this.unit, {super.rank});
+  const ComingHit(
+    super.language,
+    this.unit, {
+    super.rank,
+    this.toDownload = false,
+  });
 
   final ComingUnit unit;
+
+  /// Whether it is written, and only still to download.
+  final bool toDownload;
 }
 
 /// A deck its course leaves out.
@@ -559,13 +567,28 @@ List<SearchHit> _collect(
       );
     }
     if (!narrowed) {
+      final toDownload = unitsToDownload(
+        state,
+        plan,
+        code,
+        state.courseNative(code) ?? '',
+      );
       for (final coming in plan.coming) {
         final r = rankAll(
           words,
           fold(<String>[coming.title, ...names, ?coming.level?.label]),
           typos: typos,
         );
-        if (r != null) units.add(ComingHit(language, coming, rank: r * 2));
+        if (r != null) {
+          units.add(
+            ComingHit(
+              language,
+              coming,
+              rank: r * 2,
+              toDownload: toDownload.contains(coming),
+            ),
+          );
+        }
       }
     }
     final native = state.courseNative(code);
@@ -1091,16 +1114,21 @@ class _HitTile extends StatelessWidget {
         joinParts(l10n, <String>[
           language,
           ?hit.unit.level?.label,
-          if (hit.unit.words case final words?)
-            l10n.pathComingWords(words)
-          else
-            l10n.pathComing,
+          comingUnitText(
+            l10n,
+            state,
+            hit.unit,
+            language: hit.language.code,
+            toDownload: hit.toDownload,
+          ),
         ]),
-        Pill(
-          text: l10n.pathComing,
-          background: scheme.surfaceContainerHighest,
-          foreground: scheme.onSurfaceVariant,
-        ),
+        hit.toDownload
+            ? const SizedBox.shrink()
+            : Pill(
+                text: l10n.pathComing,
+                background: scheme.surfaceContainerHighest,
+                foreground: scheme.onSurfaceVariant,
+              ),
         null,
       ),
       EntryHit() => (

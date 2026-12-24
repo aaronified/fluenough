@@ -11,6 +11,7 @@ import '../../app/routes.dart';
 import '../../core/data/spoken_languages.dart' show SpokenLanguage;
 import '../../core/models/deck.dart';
 import '../../core/search/query.dart';
+import '../downloads/course_download_note.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
@@ -561,6 +562,7 @@ class _DecksPageState extends State<DecksPage> {
           bottom: false,
           child: LanguageBarFrame(
             screen: LanguageBarScreen.decks,
+            below: CourseDownloadNote(language: code),
             child: _body(context, state, languages, code),
           ),
         ),

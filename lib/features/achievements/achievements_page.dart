@@ -6,6 +6,7 @@ import '../../core/achievements/achievement.dart';
 import '../../core/models/deck.dart';
 import '../../core/models/drill_mode.dart';
 import '../../l10n/app_localizations.dart';
+import '../downloads/course_download_note.dart';
 import '../stats/stats_numbers.dart';
 import 'achievements_view.dart';
 import 'badge_sheet.dart';
@@ -35,32 +36,41 @@ class AchievementsPage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: Text(l10n.achvTitle)),
       body: SafeArea(
-        child: ListenableBuilder(
-          listenable: state.achievements,
-          builder: (context, _) {
-            final report = state.achievements.of(code);
-            if (report == null) {
-              return const Center(child: CircularProgressIndicator());
-            }
-            final info = _languageOf(state, code);
-            return AchievementsView(
-              report: report,
-              language: info,
-              initialTab: initialTab,
-              onBadge: (view) => showBadgeSheet(
-                context,
-                view: view,
-                language: info,
-                cards: _cardsOf(state, info, view.result),
-              ),
-              onLevels: (levels) =>
-                  showLevelsSheet(context, levels: levels, language: info),
-            );
-          },
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            // Badges of decks still to download are not shown: this says why.
+            CourseDownloadNote(language: code),
+            Expanded(child: _badges(state, code)),
+          ],
         ),
       ),
     );
   }
+
+  Widget _badges(AppState state, String? code) => ListenableBuilder(
+    listenable: state.achievements,
+    builder: (context, _) {
+      final report = state.achievements.of(code);
+      if (report == null) {
+        return const Center(child: CircularProgressIndicator());
+      }
+      final info = _languageOf(state, code);
+      return AchievementsView(
+        report: report,
+        language: info,
+        initialTab: initialTab,
+        onBadge: (view) => showBadgeSheet(
+          context,
+          view: view,
+          language: info,
+          cards: _cardsOf(state, info, view.result),
+        ),
+        onLevels: (levels) =>
+            showLevelsSheet(context, levels: levels, language: info),
+      );
+    },
+  );
 }
 
 /// The language [code], or a bare one when the profile has none.

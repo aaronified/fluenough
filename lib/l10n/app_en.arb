@@ -1758,6 +1758,14 @@
       }
     }
   },
+  "pathDownloading": "Downloading",
+  "@pathDownloading": {
+    "description": "Under a unit of the path, or a situation, whose decks are still downloading."
+  },
+  "pathNotDownloaded": "Not downloaded yet",
+  "@pathNotDownloaded": {
+    "description": "Under a unit of the path, or a situation, that is written but whose decks are not on the device, as their download stopped."
+  },
   "pathFirstDeck": "First deck finished",
   "@pathFirstDeck": {
     "description": "A milestone on the path: every word of one deck learned."
@@ -1885,6 +1893,15 @@
       "count": {
         "type": "int",
         "example": "7"
+      }
+    }
+  },
+  "pathLevelToDownload": "{count} to download",
+  "@pathLevelToDownload": {
+    "description": "On a level of the path: how many of its units are still to download.",
+    "placeholders": {
+      "count": {
+        "type": "int"
       }
     }
   },
@@ -6548,6 +6565,14 @@
   "deckDownloadsGetRest": "Download the rest",
   "@deckDownloadsGetRest": {
     "description": "Button on a language's row when some of its decks are still to download."
+  },
+  "courseDownloadFailed": "Download failed. Only part of this course is here.",
+  "@courseDownloadFailed": {
+    "description": "At the top of Today, Decks and the badges when a course's download failed; beside a Try again button."
+  },
+  "courseDownloadPartial": "Only part of this course is downloaded.",
+  "@courseDownloadPartial": {
+    "description": "At the top of Today, Decks and the badges when some of a course was never downloaded; beside a \"Download the rest\" button."
   },
   "deckDownloadsUpToDate": "Up to date · {size}",
   "@deckDownloadsUpToDate": {
