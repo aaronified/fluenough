@@ -1,0 +1,27 @@
+schema: 1
+id: "bn-hi-emergencies"
+kind: "layer"
+core: "bn-emergencies"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "bn-4028":
+    examples: { "ত্রাণ এসেছে।": "राहत पहुँच गई है।" }
+  "bn-4038":
+    native: "बचाने वाला; बचावकर्मी"
+    examples:
+      "উদ্ধারকারীরা নদীতে নামলেন।":
+        bases: { "উদ্ধারকারীরা": "बचाने वाला; बचावकर्मी" }
+      "উদ্ধারকারীদের ধন্যবাদ।":
+        native: "बचाने वालों का धन्यवाद।"
+        bases: { "উদ্ধারকারীদের": "बचाने वाला; बचावकर्मी" }
+  "bn-4052":
+    examples:
+      "এই জায়গা বিপজ্জনক।":
+        bases: { "এই": "यह" }
+  "bn-4053":
+    examples:
+      "অজ্ঞান মানুষকে ধরো।":
+        native: "बेहोश आदमी को पकड़ो।"
+        bases: { "মানুষকে": "आदमी; इंसान" }

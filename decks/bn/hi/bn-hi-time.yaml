@@ -1,0 +1,30 @@
+schema: 1
+id: "bn-hi-time"
+kind: "layer"
+core: "bn-time"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "bn-0318":
+    examples:
+      "শুভ সকাল!":
+        native: "सुप्रभात!"
+        bases: { "শুভ": "शुभ; अच्छा" }
+  "bn-0322":
+    examples:
+      "কটা বাজে?": { "native": "कितने बजे हैं?" }
+  "bn-0324":
+    native: "कितने बजे हैं?"
+  "bn-0326":
+    examples:
+      "আমি এক সপ্তাহের সফরে আছি।":
+        bases: { "আছি": "होना; है" }
+      "গত সপ্তাহে":
+        native: "पिछले हफ़्ते"
+        bases: { "গত": "पिछला; बीता हुआ" }
+  "bn-0653":
+    native: "पिछले हफ़्ते"
+    bases: { "গত": "पिछला; बीता हुआ" }
+  "bn-0654":
+    native: "अगले हफ़्ते"

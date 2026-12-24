@@ -1,0 +1,32 @@
+schema: 1
+id: "bn-hi-verbs-5"
+kind: "layer"
+core: "bn-verbs-5"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "bn-4483":
+    native: "बुलवाना"
+    examples:
+      "আমি ডাক্তার ডাকালাম।":
+        bases: { "ডাকালাম": "बुलवाना" }
+      "দাদাকে ডাকাও।":
+        native: "भैया को बुलवाओ।"
+        bases: { "ডাকাও": "बुलवाना" }
+  "bn-4501":
+    bases: { "সম্পন্ন": "पूरा" }
+    examples:
+      "কাজটা সম্পন্ন হলো।":
+        native: "काम पूरा हो गया।"
+        bases: { "সম্পন্ন": "पूरा" }
+      "সে সব কাজ সম্পন্ন করল।":
+        bases: { "সম্পন্ন": "पूरा" }
+  "bn-4520":
+    examples:
+      "এই বিষয়টা উল্লেখ করো না।":
+        bases: { "এই": "यह" }
+  "bn-4523":
+    examples:
+      "এই তথ্যটা সংযোজন করো।":
+        bases: { "এই": "यह" }
