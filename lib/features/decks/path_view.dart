@@ -325,7 +325,8 @@ class _ConnectorPainter extends CustomPainter {
 }
 
 /// A unit on the path: done (a tick), up next (a play button, highlighted,
-/// under "Up next"), or ahead (its number, or a script unit's letter), with
+/// under "Up next"), in progress or ahead (its number, or a script unit's
+/// letter), or left out of the course's counts, which its line says, with
 /// its name, its line and the reviews due in it.
 class _UnitNode extends StatelessWidget {
   const _UnitNode({
@@ -348,6 +349,8 @@ class _UnitNode extends StatelessWidget {
     final scheme = theme.colorScheme;
     final meta = unitMeta(l10n, state, step.content);
     final status = step.status;
+    // Neither done nor up next: a quiet card with an outline.
+    final quiet = status != UnitStatus.done && status != UnitStatus.upNext;
     final (bg, fg, sub) = switch (status) {
       UnitStatus.done => (
         scheme.secondaryContainer,
@@ -355,7 +358,10 @@ class _UnitNode extends StatelessWidget {
         scheme.onSecondaryContainer,
       ),
       UnitStatus.upNext => (scheme.primary, scheme.onPrimary, scheme.onPrimary),
-      UnitStatus.ahead => (
+      UnitStatus.inProgress ||
+      UnitStatus.ahead ||
+      UnitStatus.off ||
+      UnitStatus.viewOnly => (
         scheme.surfaceContainerHigh,
         scheme.onSurface,
         scheme.onSurfaceVariant,
@@ -364,7 +370,16 @@ class _UnitNode extends StatelessWidget {
     final statusWord = switch (status) {
       UnitStatus.done => l10n.pathUnitDone,
       UnitStatus.upNext => l10n.pathUpNext,
+      UnitStatus.inProgress => l10n.pathUnitInProgress,
       UnitStatus.ahead => l10n.pathUnitAhead,
+      UnitStatus.off => l10n.pathUnitOff,
+      UnitStatus.viewOnly => l10n.pathUnitViewOnly,
+    };
+    // Said on the tile where its look alone would not say it.
+    final line = switch (status) {
+      UnitStatus.inProgress || UnitStatus.off || UnitStatus.viewOnly =>
+        joinParts(l10n, <String>[statusWord, if (meta.isNotEmpty) meta]),
+      _ => meta,
     };
     // In reviewer mode, a unit with a deck no native speaker has signed
     // off, in a language the reviewer reviews (docs/plans/deck-browser.md).
@@ -378,7 +393,17 @@ class _UnitNode extends StatelessWidget {
     final leading = switch (status) {
       UnitStatus.done => Icon(Icons.check_rounded, color: fg, size: 22),
       UnitStatus.upNext => Icon(Icons.play_arrow_rounded, color: fg, size: 26),
-      UnitStatus.ahead =>
+      UnitStatus.off => Icon(
+        Icons.visibility_off_outlined,
+        color: fg,
+        size: 22,
+      ),
+      UnitStatus.viewOnly => Icon(
+        Icons.menu_book_outlined,
+        color: fg,
+        size: 22,
+      ),
+      UnitStatus.inProgress || UnitStatus.ahead =>
         step.content.isScript || !step.onPath
             ? DeckGlyph(
                 glyph: step.decks.first.glyph,
@@ -400,8 +425,13 @@ class _UnitNode extends StatelessWidget {
       elevation: status == UnitStatus.upNext ? 2 : 0,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(AppRadii.field),
-        side: status == UnitStatus.ahead
-            ? BorderSide(color: scheme.outlineVariant)
+        side: quiet
+            ? BorderSide(
+                color: status == UnitStatus.inProgress
+                    ? scheme.primary
+                    : scheme.outlineVariant,
+                width: status == UnitStatus.inProgress ? 2 : 1,
+              )
             : BorderSide.none,
       ),
       clipBehavior: Clip.antiAlias,
@@ -440,9 +470,9 @@ class _UnitNode extends StatelessWidget {
                           fontWeight: FontWeight.w700,
                         ),
                       ),
-                      if (meta.isNotEmpty)
+                      if (line.isNotEmpty)
                         Text(
-                          meta,
+                          line,
                           style: theme.textTheme.bodySmall!.copyWith(
                             color: sub,
                           ),

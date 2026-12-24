@@ -19,20 +19,19 @@ String joinParts(AppLocalizations l10n, List<String> parts) {
 }
 
 /// A unit's line: its letters for a script unit, else its words, rules,
-/// sentences open and passages, each where it has some.
+/// sentences and passages, each where it has some, by the count its page
+/// shows ([unitCounts]).
 String unitMeta(AppLocalizations l10n, AppState state, UnitContent content) {
-  if (content.isScript && content.words.isNotEmpty) {
-    return l10n.pathUnitLetters(content.words.length);
+  final counts = unitCounts(state, content);
+  if (content.isScript && counts.words > 0) {
+    return l10n.pathUnitLetters(counts.wordsLearnt, counts.words);
   }
-  final sentences = content.sentences;
   return joinParts(l10n, <String>[
-    if (content.words.isNotEmpty) l10n.pathUnitWords(content.words.length),
-    if (content.rules.isNotEmpty) l10n.pathUnitRules(content.rules.length),
-    if (sentences.isNotEmpty)
-      l10n.pathUnitSentences(
-        sentences.where(state.isTaught).length,
-        sentences.length,
-      ),
+    if (counts.words > 0)
+      l10n.pathUnitWordsLearnt(counts.wordsLearnt, counts.words),
+    if (counts.rules > 0) l10n.pathUnitRules(counts.rules),
+    if (counts.sentences > 0)
+      l10n.pathUnitSentences(counts.sentencesLearnt, counts.sentences),
     if (content.passages > 0) l10n.pathUnitPassages(content.passages),
   ]);
 }

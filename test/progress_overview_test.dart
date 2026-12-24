@@ -574,17 +574,16 @@ void main() {
           unitOfDeck(state, 'te-en-directions')!.decks,
         );
         final answers = RecentAnswers(state.progress.log);
-        final known = content.words
-            .where((c) => answers.of(c.id).level == MasteryLevel.known)
-            .length;
-        expect(known, greaterThan(0));
+        // The count of its tile on the path: the words taught (#2400).
+        final learnt = content.words.where(state.isTaught).length;
+        expect(learnt, greaterThan(0));
         expect(
-          find.text(l10n.unitFraction('$known', '${content.words.length}')),
+          find.text(l10n.unitFraction('$learnt', '${content.words.length}')),
           findsOneWidget,
         );
-        expect(find.text(l10n.unitWordsKnown), findsOneWidget);
+        expect(find.text(l10n.unitWordsLearnt), findsOneWidget);
         expect(find.text(l10n.unitRulesKnown), findsOneWidget);
-        expect(find.text(l10n.unitSentencesOpen), findsOneWidget);
+        expect(find.text(l10n.unitSentencesLearnt), findsOneWidget);
         expect(find.text(l10n.unitKnownMeans(85)), findsOneWidget);
 
         // The first six words, then all of them.

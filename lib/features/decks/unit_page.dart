@@ -314,12 +314,8 @@ class _UnitPageState extends State<UnitPage> {
               UnitCultureCard(language: language.code, decks: decks),
               const SizedBox(height: 20),
               _Tiles(
-                content: content,
-                words: words,
-                sentences: sentences,
-                answers: answers,
-                gate: gate,
-                state: state,
+                script: content.isScript,
+                counts: unitCounts(state, content),
               ),
               if (content.phrasebook.isNotEmpty) ...<Widget>[
                 const SizedBox(height: 24),
@@ -599,26 +595,14 @@ class _Header extends StatelessWidget {
   }
 }
 
-/// Words known, rules known and sentences open, each where the unit has
-/// some, abreast. A rule of a rules deck counts by its own answers, a
-/// grammar deck's table as one; a sentence is open once taught or once its
-/// words and rules are known ([Unlocks.isOffered]).
+/// Words learnt, rules known and sentences learnt, each where the unit has
+/// some, abreast: the count its tile on the path shows ([unitCounts]).
 class _Tiles extends StatelessWidget {
-  const _Tiles({
-    required this.content,
-    required this.words,
-    required this.sentences,
-    required this.answers,
-    required this.gate,
-    required this.state,
-  });
+  const _Tiles({required this.script, required this.counts});
 
-  final UnitContent content;
-  final List<Card> words;
-  final List<Card> sentences;
-  final RecentAnswers answers;
-  final Unlocks gate;
-  final AppState state;
+  /// Whether the unit teaches a script: its words are letters.
+  final bool script;
+  final UnitCounts counts;
 
   @override
   Widget build(BuildContext context) {
@@ -627,39 +611,21 @@ class _Tiles extends StatelessWidget {
       formatCount(context, count),
       formatCount(context, total),
     );
-    final known = words
-        .where((c) => answers.of(c.id).level == MasteryLevel.known)
-        .length;
-    var rulesTotal = 0;
-    var rulesKnown = 0;
-    for (final entry in content.rules) {
-      if (entry.deck.kind == DeckKind.rules && entry.deck.rules.isNotEmpty) {
-        for (final rule in entry.deck.rules) {
-          rulesTotal++;
-          if (gate.isRuleKnown(rule.id)) rulesKnown++;
-        }
-      } else {
-        rulesTotal++;
-        final standing = answers.ofAll(entry.cards.map((c) => c.id));
-        if (standing.level == MasteryLevel.known) rulesKnown++;
-      }
-    }
-    final open = sentences.where(gate.isOffered).length;
     final tiles = <Widget>[
-      if (words.isNotEmpty)
+      if (counts.words > 0)
         StatTile(
-          value: fraction(known, words.length),
-          label: content.isScript ? l10n.unitLettersKnown : l10n.unitWordsKnown,
+          value: fraction(counts.wordsLearnt, counts.words),
+          label: script ? l10n.unitLettersLearnt : l10n.unitWordsLearnt,
         ),
-      if (rulesTotal > 0)
+      if (counts.rules > 0)
         StatTile(
-          value: fraction(rulesKnown, rulesTotal),
+          value: fraction(counts.rulesKnown, counts.rules),
           label: l10n.unitRulesKnown,
         ),
-      if (sentences.isNotEmpty)
+      if (counts.sentences > 0)
         StatTile(
-          value: fraction(open, sentences.length),
-          label: l10n.unitSentencesOpen,
+          value: fraction(counts.sentencesLearnt, counts.sentences),
+          label: l10n.unitSentencesLearnt,
         ),
     ];
     if (tiles.isEmpty) return const SizedBox.shrink();

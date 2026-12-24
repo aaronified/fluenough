@@ -1332,7 +1332,7 @@ class AppState extends ChangeNotifier {
     }
     final list = List<DeckEntry>.unmodifiable(<DeckEntry>[
       for (final entry in <DeckEntry>[...decks, ...addedHiddenDecks])
-        if (!_cultureOff(entry)) entry,
+        if (!isSwitchedOff(entry)) entry,
       ...worksDecks,
     ]);
     _drillDecksMemo = (view, _settingsVersion, _structureVersion, list);
@@ -1342,8 +1342,8 @@ class AppState extends ChangeNotifier {
   (Catalog, int, int, List<DeckEntry>)? _drillDecksMemo;
 
   /// Whether [entry] is a culture or proverbs deck while culture items are
-  /// off for its language.
-  bool _cultureOff(DeckEntry entry) =>
+  /// off for its language: the path leaves it out of its counts (#2398).
+  bool isSwitchedOff(DeckEntry entry) =>
       !settings.cultureFor(entry.language.code).items &&
       cultureGenres.contains(entry.deck.genre);
 
@@ -4008,7 +4008,7 @@ class AppState extends ChangeNotifier {
   /// may teach is taught. A closed sentence does not count.
   bool _isTaughtOut(DeckEntry entry) =>
       isPlaced(entry) ||
-      _cultureOff(entry) ||
+      isSwitchedOff(entry) ||
       !canDrill(entry) ||
       notStudiedOpenIn(entry) == 0;
 
@@ -4019,7 +4019,7 @@ class AppState extends ChangeNotifier {
     ('isFinished', entry.id),
     () =>
         isPlaced(entry) ||
-        _cultureOff(entry) ||
+        isSwitchedOff(entry) ||
         !canDrill(entry) ||
         // A unit none of whose cards can be learned yet is never done: only
         // one the learner has begun is (it just never holds the path back,
@@ -5408,7 +5408,7 @@ class AppState extends ChangeNotifier {
                 if (unit.first.language.code == language)
                   <DeckEntry>[
                     for (final entry in unit)
-                      if (!_cultureOff(entry)) entry,
+                      if (!isSwitchedOff(entry)) entry,
                   ],
             ]),
             // The questions of completed works come after the path's own

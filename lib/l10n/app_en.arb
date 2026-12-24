@@ -1654,6 +1654,42 @@
       }
     }
   },
+  "pathUnitWordsLearnt": "{learnt}/{total} words learnt",
+  "@pathUnitWordsLearnt": {
+    "description": "On a unit's tile on the path and in search: how many of its words have been learnt (taught at least once) out of all of them, phrasebook words included. The unit's own page shows the same count.",
+    "placeholders": {
+      "learnt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "pathUnitSentences": "{learnt}/{total} sentences learnt",
+  "@pathUnitSentences": {
+    "description": "On a unit's tile on the path and in search: how many of its sentences and phrases have been learnt (taught at least once) out of all of them.",
+    "placeholders": {
+      "learnt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "pathUnitLetters": "Script · {learnt}/{total} letters learnt",
+  "@pathUnitLetters": {
+    "description": "On the tile of a unit that teaches a script: how many of its letters have been learnt out of all of them.",
+    "placeholders": {
+      "learnt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "pathUnitRules": "{count, plural, =1{1 rule} other{{count} rules}}",
   "@pathUnitRules": {
     "description": "Part of a unit's line: how many grammar rules (tables) it teaches.",
@@ -1661,30 +1697,6 @@
       "count": {
         "type": "int",
         "example": "2"
-      }
-    }
-  },
-  "pathUnitSentences": "{open}/{total} sentences",
-  "@pathUnitSentences": {
-    "description": "Part of a unit's line: how many of its sentences are open, out of all of them.",
-    "placeholders": {
-      "open": {
-        "type": "int",
-        "example": "1"
-      },
-      "total": {
-        "type": "int",
-        "example": "11"
-      }
-    }
-  },
-  "pathUnitLetters": "Script · {count, plural, =1{1 letter} other{{count} letters}}",
-  "@pathUnitLetters": {
-    "description": "A script unit's line on the path: how many letters it teaches.",
-    "placeholders": {
-      "count": {
-        "type": "int",
-        "example": "62"
       }
     }
   },
@@ -1729,6 +1741,18 @@
   "pathUnitAhead": "Not started",
   "@pathUnitAhead": {
     "description": "What a screen reader hears of a unit on the path after the one the learner is on."
+  },
+  "pathUnitInProgress": "In progress",
+  "@pathUnitInProgress": {
+    "description": "The status of a unit after the one up next on the path, of which some words have been learnt."
+  },
+  "pathUnitOff": "Switched off",
+  "@pathUnitOff": {
+    "description": "The status of a unit on the path that the learner switched off, as culture units are when Culture is off for the language. It counts neither as done nor as to do."
+  },
+  "pathUnitViewOnly": "Only to read",
+  "@pathUnitViewOnly": {
+    "description": "The status of a unit on the path whose cards can only be read: there is nothing to practise in it."
   },
   "pathUnitSemantics": "{title}, unit {number}, {status}. {meta}",
   "@pathUnitSemantics": {
@@ -2045,21 +2069,21 @@
   "@unitReview": {
     "description": "Button at the top end of a unit's screen: checks the unit's cards before they ship, for speakers who review decks."
   },
-  "unitLettersKnown": "letters known",
-  "@unitLettersKnown": {
-    "description": "Under a number on a script unit's screen: how many of its letters are known."
+  "unitLettersLearnt": "letters learnt",
+  "@unitLettersLearnt": {
+    "description": "Label under a fraction on a script unit's page: how many of its letters have been learnt (taught at least once)."
   },
-  "unitWordsKnown": "words known",
-  "@unitWordsKnown": {
-    "description": "Under a number on a unit's screen: how many of its words are known."
+  "unitWordsLearnt": "words learnt",
+  "@unitWordsLearnt": {
+    "description": "Label under a fraction on a unit's page: how many of its words have been learnt (taught at least once), phrasebook words included. The unit's tile on the path shows the same count."
   },
   "unitRulesKnown": "rules known",
   "@unitRulesKnown": {
     "description": "Under a number on a unit's screen: how many of its rules are known."
   },
-  "unitSentencesOpen": "sentences open",
-  "@unitSentencesOpen": {
-    "description": "Under a number on a unit's screen: how many of its sentences are open, that is, taught or with every word and rule in them known."
+  "unitSentencesLearnt": "sentences learnt",
+  "@unitSentencesLearnt": {
+    "description": "Label under a fraction on a unit's page: how many of its sentences and phrases have been learnt (taught at least once)."
   },
   "unitFraction": "{count}/{total}",
   "@unitFraction": {
@@ -12871,9 +12895,9 @@
   "@ipaSymbolPractise": {
     "description": "The button on a sound of a word's IPA that opens the practice of that one sound in the IPA course."
   },
-  "deckWordCount": "{shown} of {total, plural, =1{1 word} other{{total} words}}",
+  "deckWordCount": "{shown} of {total, plural, =1{1 card} other{{total} cards}}",
   "@deckWordCount": {
-    "description": "On a deck's page, above its words: how many the tag chips leave in view, of how many it has.",
+    "description": "On a deck's page: how many of the deck's cards (words, phrases and sentences) are in view out of all of them.",
     "placeholders": {
       "shown": {
         "type": "int",

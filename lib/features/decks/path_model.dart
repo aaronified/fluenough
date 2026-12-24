@@ -233,14 +233,30 @@ String _words(String id) {
 
 /// Where a unit stands for the learner.
 enum UnitStatus {
-  /// Every deck in it finished or placed.
+  /// Every deck in it that can be learned finished or placed.
   done,
 
   /// The first unit not done: where the learner is.
   upNext,
 
-  /// After the unit up next.
+  /// After the unit up next, with something of it learnt (#2399).
+  inProgress,
+
+  /// After the unit up next, with nothing of it learnt.
   ahead,
+
+  /// Switched off in the language's settings, as culture is: neither done
+  /// nor to do (#2398).
+  off,
+
+  /// Nothing in it can be drilled, only read: neither done nor to do.
+  viewOnly;
+
+  /// Whether the course's counts of units take it.
+  bool get counts => this != off && this != viewOnly;
+
+  /// Whether it is still to be finished.
+  bool get isToDo => counts && this != done;
 }
 
 /// Whether [card] is a sentence or a phrase rather than a single word: a
@@ -314,6 +330,54 @@ class UnitContent {
   };
 }
 
+/// How much of a unit is learnt: the one count its tile on the path and its
+/// page both show (#2400). Every card of the unit's decks is in it, the
+/// phrasebook too. A card is learnt once it has been taught, or placed; how
+/// well it is remembered since is its chip's to say. A rule counts once it
+/// is known.
+typedef UnitCounts = ({
+  int words,
+  int wordsLearnt,
+  int sentences,
+  int sentencesLearnt,
+  int rules,
+  int rulesKnown,
+});
+
+/// The [UnitCounts] of [content]. A rule of a rules deck counts by its own
+/// answers, a grammar deck's table as one.
+UnitCounts unitCounts(AppState state, UnitContent content) {
+  final placed = <String>{
+    for (final entry in content.decks)
+      if (state.isPlaced(entry)) entry.id,
+  };
+  bool learnt(Card card) =>
+      placed.contains(card.deckId) || state.isTaught(card);
+  var rules = 0;
+  var rulesKnown = 0;
+  for (final entry in content.rules) {
+    if (entry.deck.kind == DeckKind.rules && entry.deck.rules.isNotEmpty) {
+      final gate = state.unlocksFor(entry.language.code);
+      for (final rule in entry.deck.rules) {
+        rules++;
+        if (gate.isRuleKnown(rule.id)) rulesKnown++;
+      }
+    } else {
+      rules++;
+      final standing = state.recentAnswers.ofAll(entry.cards.map((c) => c.id));
+      if (standing.level == MasteryLevel.known) rulesKnown++;
+    }
+  }
+  return (
+    words: content.words.length,
+    wordsLearnt: content.words.where(learnt).length,
+    sentences: content.sentences.length,
+    sentencesLearnt: content.sentences.where(learnt).length,
+    rules: rules,
+    rulesKnown: rulesKnown,
+  );
+}
+
 /// One unit's title: its theme deck's name, or else its first deck's.
 String unitTitle(AppState state, List<DeckEntry> decks) {
   for (final entry in decks) {
@@ -384,7 +448,8 @@ final class LevelStep extends PathStep {
 
   final CefrLevel level;
 
-  /// Its written units, and how many of them are done.
+  /// Its written units, and how many of them are done: only those that can
+  /// be done ([UnitStatus.counts]).
   final int units;
   final int done;
 
@@ -521,7 +586,8 @@ class CourseView {
 
   Iterable<UnitStep> get units => steps.whereType<UnitStep>();
 
-  int get unitCount => units.length;
+  /// The units that can be done, and how many are (#2398).
+  int get unitCount => units.where((u) => u.status.counts).length;
   int get doneCount => units.where((u) => u.status == UnitStatus.done).length;
 
   /// The unit the learner is on, or null when every unit is done.
@@ -622,13 +688,23 @@ CourseView? _courseView(
   final unitSteps = <UnitStep>[];
   var foundNext = false;
   for (final (i, decks) in units.indexed) {
-    final done = decks.every(state.isFinished);
-    final status = done
+    // A deck switched off, or that nothing can be drilled in, is never
+    // finished: it is left out, and a unit of such decks alone counts
+    // neither as done nor as to do.
+    final on = decks.where((e) => !state.isSwitchedOff(e)).toList();
+    final drilled = on.where(state.canDrill).toList();
+    final status = on.isEmpty
+        ? UnitStatus.off
+        : drilled.isEmpty
+        ? UnitStatus.viewOnly
+        : drilled.every(state.isFinished)
         ? UnitStatus.done
-        : foundNext
-        ? UnitStatus.ahead
-        : UnitStatus.upNext;
-    if (!done) foundNext = true;
+        : !foundNext
+        ? UnitStatus.upNext
+        : drilled.any((e) => state.isPlaced(e) || e.cards.any(state.isTaught))
+        ? UnitStatus.inProgress
+        : UnitStatus.ahead;
+    if (status == UnitStatus.upNext) foundNext = true;
     unitSteps.add(
       UnitStep(
         number: i + 1,
@@ -662,7 +738,11 @@ CourseView? _courseView(
   var anyFinished = false;
   for (final unit in units) {
     for (final entry in unit) {
-      if (!state.canDrill(entry) || !state.isFinished(entry)) continue;
+      if (state.isSwitchedOff(entry) ||
+          !state.canDrill(entry) ||
+          !state.isFinished(entry)) {
+        continue;
+      }
       final ids = entry.cards.map((c) => c.id).toList();
       if (state.isPlaced(entry)
           ? !ids.every(learned.contains)
@@ -698,7 +778,7 @@ CourseView? _courseView(
       end++;
     }
     final run = unitSteps.sublist(scriptStart, end + 1);
-    final toGo = run.where((u) => u.status != UnitStatus.done).length;
+    final toGo = run.where((u) => u.status.isToDo).length;
     final dates = <DateTime>[
       for (final unit in run)
         ...unit.content.cardIds.map(recent.firstPassed).nonNulls,
@@ -816,7 +896,7 @@ CourseView? _courseView(
     steps.add(
       LevelStep(
         level: level,
-        units: inLevel.length,
+        units: inLevel.where((u) => u.status.counts).length,
         done: inLevel.where((u) => u.status == UnitStatus.done).length,
         words: inLevel
             .where((u) => !u.content.isScript)
@@ -831,9 +911,7 @@ CourseView? _courseView(
     final coming = thePlan.coming.where((c) => c.level == level).toList();
     steps.addAll(coming.map(ComingStep.new));
     final inLevel = unitSteps.where((u) => u.level == level).toList();
-    final toGo =
-        inLevel.where((u) => u.status != UnitStatus.done).length +
-        coming.length;
+    final toGo = inLevel.where((u) => u.status.isToDo).length + coming.length;
     DateTime? at;
     if (toGo == 0) {
       for (final unit in inLevel) {

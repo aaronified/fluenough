@@ -54,6 +54,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **The day changes at midnight.** Today moves to the new day while the app is open, and a lesson that runs past midnight leaves you the next day's lesson.
 - **The end screen says what you finished.** A situation, a culture item or a lesson no longer claims you have completed the language for today.
 - **No lessons yet means no lessons yet.** A course with nothing to learn says so, instead of telling you the day is done.
+- **Switching culture off no longer finishes units.** Units you switch off, or that can only be read, are marked as such on the path and are not counted as done.
+- **Units you have started say so.** The path marks them In progress and shows how many of their words you have learnt.
+- **One count for each unit.** The path and the unit's page now show the same number of words and sentences, with the phrasebook included.
 
 ## [0.15.6] - 2026-12-13
 
