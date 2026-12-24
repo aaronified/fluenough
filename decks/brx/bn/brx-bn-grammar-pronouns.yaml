@@ -1,0 +1,24 @@
+schema: 1
+id: "brx-bn-grammar-pronouns"
+kind: "layer"
+core: "brx-grammar-pronouns"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ব্যক্তিবাচক সর্বনাম: একজন আর অনেকে"
+description: "একজন আর অনেকের জন্য বোড়ো সর্বনাম, Wiktionary-র সর্বনামের সারণি থেকে। বোড়োভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "ব্যক্তিবাচক সর্বনাম: একজন আর অনেকে"
+  slot_name: "বচন"
+  slots:
+    "singular": "এক (একবচন)"
+    "plural": "একের বেশি (বহুবচন)"
+  entries:
+    "i": "আমি"
+    "you": "তুমি (সম্মানসূচক নয়)"
+    "you-honorific": "আপনি"
+    "he-near": "এ, এটা (কাছের)"
+    "he-far": "ও, ওটা (দূরের)"
+    "he-near-honorific": "ইনি (সম্মান দিয়ে, কাছের)"
+    "he-far-honorific": "উনি (সম্মান দিয়ে, দূরের)"
+  notes: "आं (aŋ) \"আমি\"-র বহুবচন जों (zwŋ) \"আমরা\"। Wiktionary-র সারণিতে \"সে\"-র কাছের আর দূরের আলাদা রূপ আছে, আর \"তুমি\" ও \"সে\"-র সম্মানসূচক রূপও আছে।"
