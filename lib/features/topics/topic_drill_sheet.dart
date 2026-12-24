@@ -87,6 +87,7 @@ class _TopicDrillSheetState extends State<TopicDrillSheet> {
     revise: widget.revise,
     skills: <Skill>{..._skills},
     limit: _count == 0 ? null : _count,
+    title: widget.topicName,
   );
 
   /// The last count, kept for the skills and size it was made for, so a

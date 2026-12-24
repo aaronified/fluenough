@@ -13,6 +13,7 @@ import 'app/shell_tab.dart';
 import 'app/storage_persist.dart';
 import 'core/decks/script_fonts.dart';
 import 'core/placement/declaration_options.dart' show builtA1;
+import 'core/progress/streak.dart' show addDays, dateOnly;
 import 'features/decks/decks_page.dart';
 import 'features/downloads/deck_update_prompt.dart';
 import 'features/fonts/font_check_prompt.dart';
@@ -94,6 +95,22 @@ class _FluenoughAppState extends State<FluenoughApp>
       requestPersistentStorage().whenComplete(widget.state.webInstall.load),
     );
     if (widget.splash) _watchStartUp(_splash);
+    _watchDay();
+  }
+
+  /// Fires as the next day begins, so that a screen left open moves to it
+  /// (#2408).
+  Timer? _midnight;
+
+  void _watchDay() {
+    _midnight?.cancel();
+    final now = widget.state.now();
+    final next = addDays(dateOnly(now), 1);
+    _midnight = Timer(next.difference(now) + const Duration(seconds: 1), () {
+      widget.state.checkDay();
+      unawaited(widget.state.homeWidget.flush());
+      _watchDay();
+    });
   }
 
   /// What the splash waits for: the review log read, the catalog read, and
@@ -136,6 +153,7 @@ class _FluenoughAppState extends State<FluenoughApp>
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
+    _midnight?.cancel();
     _removeCatalogListener?.call();
     _disposed = true;
     _splash.dispose();
@@ -151,7 +169,10 @@ class _FluenoughAppState extends State<FluenoughApp>
     switch (lifecycle) {
       case AppLifecycleState.resumed:
         reminders.appResumed();
-        // A new day may have begun while the app was away.
+        // A new day may have begun while the app was away. The timer that
+        // waits for it stands still while the phone sleeps.
+        widget.state.checkDay();
+        _watchDay();
         unawaited(widget.state.homeWidget.flush());
         // Android's installer, if it was open, has been closed (#487).
         widget.state.updates.appResumed();

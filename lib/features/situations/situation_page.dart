@@ -130,6 +130,9 @@ class SituationPage extends StatelessWidget {
                               ids,
                               language: language,
                               revise: !fresh,
+                              title: sheet.titleFor(
+                                state.settings.spokenLanguages,
+                              ),
                             ),
                           )
                         : null,

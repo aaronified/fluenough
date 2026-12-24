@@ -270,18 +270,23 @@ class DrillSession extends ChangeNotifier {
     super.notifyListeners();
   }
 
-  /// The clock has run out: Today counts the minutes it ran, though a
-  /// card's time is capped differently, so the day reads done.
+  /// Today counts the minutes the clock ran, though a card's time is capped
+  /// differently. They belong to the day the session started on: one that
+  /// runs past midnight leaves the new day its own lesson (#2409).
   void _settleClock(DailyRun run, Duration used) {
     final target = run.spentAtStart + used;
-    final spent = _state.dailySpent(run.language);
+    var spent = _state.dailySpent(run.language, on: startedAt);
+    // The answers given after midnight are the new day's in the log.
+    if (!isSameDay(startedAt, _state.now())) {
+      spent += _state.dailySpent(run.language);
+    }
     if (spent < target) {
       // Clock time is kept in whole milliseconds: rounded up, so that the
       // day reads the full time rather than a microsecond short of it.
       final gap = target - spent;
       _state.settings.addClockTime(
         run.language,
-        _state.now(),
+        startedAt,
         Duration(milliseconds: (gap.inMicroseconds / 1000).ceil()),
       );
     }
@@ -2254,10 +2259,17 @@ class DrillSession extends ChangeNotifier {
       }
     }
     if (next >= items.length) {
-      // The day's session has ended: its time reads full on Today, which
-      // then offers nothing pending (#1007).
+      // The day's session has ended: Today reads done and offers nothing
+      // pending (#1007), with the minutes really used (#2403).
       _learn.end();
-      if (run != null) _settleClock(run, run.clock.budget);
+      if (run != null) {
+        final used = run.clock.usedAt(_state.now());
+        final budget = run.clock.budget;
+        _settleClock(run, used < budget ? used : budget);
+        if (!run.keepGoing) {
+          _state.settings.finishDay(run.language, startedAt, run.dayMinutes);
+        }
+      }
       _endedAt = _state.now();
       _watch.stop();
       notifyListeners();

@@ -71,14 +71,19 @@ class _Daily extends StatelessWidget {
       context,
       AppScope.read(context).dailyResult(code),
     );
-    final label = plan.done
+    final label = !plan.hasLessons
+        ? l10n.todayNoLessons
+        : plan.done
         ? l10n.todayDailyDone
         : plan.inProgress
         ? l10n.todayDailyContinue
         : l10n.todayDailyStart;
-    // Keep going time is part of the day's total (#1009): the ring stays
-    // full and greyed, and the line reads the total.
-    final progress = plan.done && plan.keptGoing
+    // Keep going time is part of the day's total (#1009), and a day can end
+    // before its minutes are spent (#2403): the ring stays full and greyed,
+    // and the line reads the total.
+    final progress = !plan.hasLessons
+        ? l10n.todayNoLessonsBody
+        : plan.showsTotal
         ? l10n.todayDailyTotal(plan.totalMinutes)
         : l10n.todayDailyProgress(plan.minutesDone, plan.minutes);
     return Column(
@@ -102,7 +107,11 @@ class _Daily extends StatelessWidget {
             label: label,
             done: plan.done,
             doneLabel: l10n.todayDailyDoneOpens,
-            onPressed: plan.done ? openSummary : start,
+            onPressed: !plan.hasLessons
+                ? null
+                : plan.done
+                ? openSummary
+                : start,
           ),
         ),
         const SizedBox(height: 6),
@@ -147,18 +156,26 @@ class _Ring extends StatelessWidget {
 
   /// What a screen reader says of the greyed button.
   final String doneLabel;
-  final VoidCallback onPressed;
+
+  /// Null for a course with nothing to start.
+  final VoidCallback? onPressed;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final foreground = done ? scheme.onSurfaceVariant : scheme.onPrimary;
+    final foreground = done || onPressed == null
+        ? scheme.onSurfaceVariant
+        : scheme.onPrimary;
     final content = Column(
       mainAxisSize: MainAxisSize.min,
       children: <Widget>[
         Icon(
-          done ? Icons.check_rounded : Icons.play_arrow_rounded,
+          onPressed == null
+              ? Icons.hourglass_empty
+              : done
+              ? Icons.check_rounded
+              : Icons.play_arrow_rounded,
           size: 32,
           color: foreground,
         ),
@@ -182,6 +199,7 @@ class _Ring extends StatelessWidget {
         shape: const CircleBorder(),
         backgroundColor: done ? scheme.surfaceContainerHigh : null,
         foregroundColor: done ? scheme.onSurfaceVariant : null,
+        disabledBackgroundColor: scheme.surfaceContainerHigh,
       ),
       onPressed: onPressed,
       child: content,

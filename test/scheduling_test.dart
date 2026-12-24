@@ -209,6 +209,22 @@ void main() {
       expect(Fsrs.next(first, 1, now: later).lapses, 0);
     });
 
+    test('a review is due from the start of the local day it falls on, and '
+        'not on the day it was given', () {
+      // Practised at 09:30 (#2407).
+      final at = DateTime(2026, 3, 14, 9, 30);
+      final state = Fsrs.next(null, 1, now: at);
+      expect(state.dueAt, DateTime(2026, 3, 15, 9, 30));
+      expect(state.isDue(DateTime(2026, 3, 14, 23, 59)), isFalse);
+      expect(state.isDue(DateTime(2026, 3, 15)), isTrue);
+      expect(state.isDue(DateTime(2026, 3, 15, 7)), isTrue);
+      expect(state.isDue(DateTime(2026, 3, 20)), isTrue);
+      // The clocks go back that night: 24 hours later is the same day.
+      final late = DateTime(2026, 10, 25, 0, 30);
+      final longDay = Fsrs.next(null, 1, now: late);
+      expect(longDay.isDue(late.add(const Duration(hours: 2))), isFalse);
+    });
+
     test('a first review is due the next day, in whole days of 24 hours '
         'across daylight saving', () {
       final first = Fsrs.next(null, 1, now: start);

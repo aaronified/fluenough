@@ -240,12 +240,10 @@ class _DrillPageState extends State<DrillPage> {
       final request = widget.request;
       if (request.lesson || request.daily) {
         final state = AppScope.read(context);
-        state.settings.markLessonDone(request.language!, state.now());
+        // The day it started on: past midnight, the new day keeps its own.
+        state.settings.markLessonDone(request.language!, session.startedAt);
       }
-      AppNavigator.showSummary(
-        context,
-        session.result.inLanguage(widget.request.language),
-      );
+      AppNavigator.showSummary(context, session.result.of(widget.request));
     }
   }
 

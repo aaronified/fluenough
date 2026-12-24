@@ -12,6 +12,13 @@ DateTime calendarDay(DateTime time) => time.isUtc
     ? DateTime.utc(time.year, time.month, time.day)
     : DateTime(time.year, time.month, time.day);
 
+/// [day]'s calendar date as `yyyy-mm-dd`: how the time kept beside the review
+/// log is filed.
+String dayKeyOf(DateTime day) =>
+    '${day.year.toString().padLeft(4, '0')}-'
+    '${day.month.toString().padLeft(2, '0')}-'
+    '${day.day.toString().padLeft(2, '0')}';
+
 /// [day] moved by whole calendar days, safe across daylight saving changes.
 DateTime _addDays(DateTime day, int days) => day.isUtc
     ? DateTime.utc(day.year, day.month, day.day + days)
@@ -43,7 +50,8 @@ class PracticeDay {
 
   final DateTime day;
 
-  /// The time on cards that day (`StudyHours.spent`).
+  /// The time spent that day: on cards (`StudyHours.spent`), and what is
+  /// kept beside the log.
   final Duration spent;
   final DayMark mark;
 
@@ -63,11 +71,18 @@ DayMark markOf(Duration spent, Duration quota, {required bool practised}) {
 
 /// The last [days] days ending on [now]'s day, oldest first, from [reviews]
 /// (of one language, or of every language for All: any practice counts).
+///
+/// [beside] is the day's time the log does not hold, teach cards and the
+/// session's clock, by [dayKeyOf], so that a day has the minutes Today
+/// counted (#2403). [finished] are the days Today called done, by the same
+/// key: their quota counts as met, however quickly it went.
 List<PracticeDay> practiceWeek(
   Iterable<ReviewEvent> reviews, {
   required DateTime now,
   Duration quota = kDefaultDailyQuota,
   int days = 7,
+  Map<String, Duration> beside = const <String, Duration>{},
+  Set<String> finished = const <String>{},
 }) {
   final today = calendarDay(now);
   final first = _addDays(today, -(days - 1));
@@ -85,16 +100,22 @@ List<PracticeDay> practiceWeek(
   // DateTime's own day arithmetic, so a daylight saving change does not
   // skip or repeat a day.
   final dates = <DateTime>[for (var i = 0; i < days; i++) _addDays(first, i)];
+  Duration spentOn(DateTime day) =>
+      StudyHours.spent(byDay[day] ?? const <ReviewEvent>[]) +
+      (beside[dayKeyOf(day)] ?? Duration.zero);
+  DayMark markOn(DateTime day) {
+    final mark = markOf(spentOn(day), quota, practised: byDay.containsKey(day));
+    return mark == DayMark.some && finished.contains(dayKeyOf(day))
+        ? DayMark.met
+        : mark;
+  }
+
   return <PracticeDay>[
     for (final (i, day) in dates.indexed)
       PracticeDay(
         day: day,
-        spent: StudyHours.spent(byDay[day] ?? const <ReviewEvent>[]),
-        mark: markOf(
-          StudyHours.spent(byDay[day] ?? const <ReviewEvent>[]),
-          quota,
-          practised: byDay.containsKey(day),
-        ),
+        spent: spentOn(day),
+        mark: markOn(day),
         joinsNext:
             i < days - 1 &&
             byDay.containsKey(day) &&

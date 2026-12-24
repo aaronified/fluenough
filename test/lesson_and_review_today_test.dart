@@ -6,6 +6,7 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/daily_plan.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/memory_progress.dart';
+import 'package:fluenough/app/repository_decks.dart';
 import 'package:fluenough/app/routes.dart';
 import 'package:fluenough/app/session.dart';
 import 'package:fluenough/app/settings.dart';
@@ -18,6 +19,8 @@ import 'package:fluenough/core/scheduling/daily_timer.dart';
 import 'package:fluenough/core/scheduling/session_queue.dart';
 import 'package:fluenough/core/speech/speech_engine.dart';
 import 'package:fluenough/core/tts/fixed_tts_engine.dart';
+import 'package:fluenough/core/tts/tts_engine.dart';
+import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/features/decks/deck_detail_page.dart';
 import 'package:fluenough/features/drill/drill_page.dart';
 import 'package:fluenough/features/drill/drill_session.dart';
@@ -469,9 +472,80 @@ void main() {
       expect(served.intersection({for (final c in cards) c.id}), isEmpty);
     });
 
-    test('a day\'s session that has nothing left to ask ends with the full '
-        'time, and Today reads the day done (#1007)', () async {
-      final state = spanishLearner();
+    test(
+      'a day\'s session that has nothing left to ask ends the day with the '
+      'minutes really used, also after a restart (#1007, #2403, #2404)',
+      () async {
+        final state = spanishLearner();
+        await state.load();
+        final spanish = state.languages.firstWhere((l) => l.code == 'es');
+        final card = state.decks
+            .firstWhere((d) => d.language.code == 'es')
+            .cards
+            .first;
+        final run = state.startDaily('es')!;
+        // No new word is left to teach today, and the one card is asked.
+        run.taught = DailyPlanner.newCap;
+        run.asked.add(card.id);
+        final session = DrillSession(
+          state: state,
+          items: <SessionItem>[
+            SessionItem(card: card, mode: DrillMode.recognition, state: null),
+          ],
+          daily: run,
+        );
+        addTearDown(session.dispose);
+        // Four minutes on the clock, twenty seconds a screen.
+        for (var i = 0; i < 12; i++) {
+          run.clock.screenShown(state.now().add(const Duration(seconds: 20)));
+          run.clock.screenShown(state.now());
+        }
+        session.reveal();
+        session.rate(SelfGrade.good);
+
+        // Nothing was left, so the session ended: the day is done, at the four
+        // minutes it took and not the fifteen it was given.
+        expect(session.finished, isTrue);
+        final plan = state.dailyPlanFor(spanish);
+        expect(plan.budgetDone, isFalse);
+        expect(plan.done, isTrue);
+        expect(plan.fraction, 1.0);
+        expect(plan.totalMinutes, 4);
+        expect(plan.showsTotal, isTrue);
+        // The ring opens the summary of a day that is completed.
+        expect(state.dailyResult('es').dayDone, isTrue);
+
+        // The same after the app is closed and opened again.
+        final again = AppState.test(
+          settings: SettingsNotifier()..restore(state.settings.toStored()),
+          progress: MemoryProgress(),
+        );
+        await again.load();
+        final reopened = again.dailyPlanFor(spanish);
+        expect(reopened.done, isTrue);
+        expect(again.startDaily('es')!.keepGoing, isTrue);
+
+        // More minutes open the day again.
+        state.settings.setDailyMinutes('es', 30);
+        expect(state.dailyPlanFor(spanish).done, isFalse);
+      },
+    );
+
+    test('a session that runs past midnight counts for the day it started, '
+        'and the new day keeps its own (#2409)', () async {
+      var at = DateTime(2026, 10, 1, 23, 58);
+      final state = AppState(
+        catalog: DeckCatalog(RepositoryDeckSource()),
+        progress: MemoryProgress(),
+        tts: const NullTtsEngine(),
+        clock: () => at,
+        settings: SettingsNotifier(
+          spokenLanguages: const <String>['en'],
+          learningLanguages: const <String>['es'],
+          learningChosen: true,
+        ),
+      );
+      addTearDown(state.dispose);
       await state.load();
       final spanish = state.languages.firstWhere((l) => l.code == 'es');
       final card = state.decks
@@ -479,7 +553,6 @@ void main() {
           .cards
           .first;
       final run = state.startDaily('es')!;
-      // No new word is left to teach today, and the one card is asked.
       run.taught = DailyPlanner.newCap;
       run.asked.add(card.id);
       final session = DrillSession(
@@ -491,16 +564,20 @@ void main() {
       );
       addTearDown(session.dispose);
       session.reveal();
+      at = DateTime(2026, 10, 2, 0, 3);
       session.rate(SelfGrade.good);
-
-      // Nothing was left, so the session ended, with its time full rather
-      // than a minute short.
       expect(session.finished, isTrue);
+      expect(state.settings.finishedDays(language: 'es'), <String>{
+        '2026-10-01',
+      });
       expect(
-        state.dailySpent('es'),
-        greaterThanOrEqualTo(run.spentAtStart + run.clock.budget),
+        state.settings.clockTimeOn(at, language: 'es'),
+        Duration.zero,
+        reason: 'the clock ran for the day before',
       );
-      expect(state.dailyPlanFor(spanish).done, isTrue);
+      final plan = state.dailyPlanFor(spanish);
+      expect(plan.done, isFalse);
+      expect(plan.finished, isFalse);
     });
 
     testWidgets('catching up says so, and "+ 5 min" adds five minutes a tap '
@@ -732,7 +809,7 @@ void main() {
       },
     );
 
-    testWidgets('a day that has ended shows the full time and no pending, and '
+    testWidgets('a day that has ended shows its time and no pending, and '
         'its greyed ring opens the summary (#1007)', (tester) async {
       usePhone(tester);
       final state = spanishLearner();
@@ -757,7 +834,8 @@ void main() {
         state: state,
       );
       final l10n = l10nOf(tester);
-      expect(find.text(l10n.todayDailyProgress(15, 15)), findsOneWidget);
+      expect(find.text(l10n.todayDailyTotal(14)), findsOneWidget);
+      expect(find.text(l10n.todayDailyDone), findsOneWidget);
       expect(find.text(l10n.todayDailyReviewMinutes(0)), findsNothing);
       expect(find.text(l10n.todayDailyNewMinutes(0)), findsNothing);
       expect(find.bySemanticsLabel(l10n.todayDailyDoneOpens), findsOneWidget);
@@ -1009,6 +1087,62 @@ void main() {
   });
 
   group('the summary', () {
+    testWidgets('only the day\'s own session completes the language; a sheet, '
+        'a lesson and practice say what was finished (#2405)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      final state = AppState.test(
+        settings: SettingsNotifier(
+          spokenLanguages: const <String>['en'],
+          learningLanguages: const <String>['es'],
+          learningChosen: true,
+        ),
+      );
+      for (final (request, heading)
+          in <(DrillRequest, String Function(AppLocalizations))>[
+            (
+              const DrillRequest.daily(language: 'es'),
+              (l10n) => l10n.summaryLanguageDone('Spanish'),
+            ),
+            (
+              const DrillRequest.sheet(
+                <String>{'es-hola'},
+                language: 'es',
+                title: 'Hotel',
+              ),
+              (l10n) => l10n.summaryItemDone('Hotel'),
+            ),
+            (
+              DrillRequest.lesson(language: 'es'),
+              (l10n) => l10n.summaryLessonDone,
+            ),
+            (
+              const DrillRequest.today(language: 'es'),
+              (l10n) => l10n.summaryTitle,
+            ),
+          ]) {
+        await pumpScreen(
+          tester,
+          SummaryPage(result: fiveAnswers.of(request)),
+          state: state,
+        );
+        final l10n = l10nOf(tester);
+        expect(find.text(heading(l10n)), findsOneWidget, reason: '$request');
+        expect(
+          find.text(l10n.summaryLanguageDone('Spanish')),
+          request.daily ? findsOneWidget : findsNothing,
+        );
+      }
+      // The day is not done, so Keep going starts the day's own session.
+      final keepGoing = find.text(l10nOf(tester).summaryKeepGoing);
+      await tester.ensureVisible(keepGoing);
+      await tester.pumpAndSettle();
+      await tester.tap(keepGoing);
+      await tester.pumpAndSettle();
+      final request = tester.widget<DrillPage>(find.byType(DrillPage)).request;
+      expect(request.daily, isTrue);
+      expect(request.keepGoing, isFalse);
+    });
+
     testWidgets('the summary\'s skill scores come from the session, and Done '
         'returns to Today', (tester) async {
       usePhone(tester);

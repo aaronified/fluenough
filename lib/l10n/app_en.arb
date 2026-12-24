@@ -861,6 +861,14 @@
       }
     }
   },
+  "todayNoLessons": "No lessons yet",
+  "@todayNoLessons": {
+    "description": "In the ring on Today, and as the title of the Decks tab, for a course that has nothing to learn yet. Short: it must fit a round button."
+  },
+  "todayNoLessonsBody": "This course has nothing to learn yet.",
+  "@todayNoLessonsBody": {
+    "description": "Under todayNoLessons: what that means."
+  },
   "summaryAllCaughtUp": "All caught up: nothing is worth reviewing yet, and today’s new words are done.",
   "@summaryAllCaughtUp": {
     "description": "On the summary, in place of Keep going, when there is nothing left worth doing today: no card is close enough to due to be worth an early review, and the day's new words are all taught."
@@ -5403,6 +5411,19 @@
         "example": "Hindi"
       }
     }
+  },
+  "summaryItemDone": "{name}: finished",
+  "@summaryItemDone": {
+    "description": "Heading of the summary after practising one situation, culture item or topic: its name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryLessonDone": "Lesson done",
+  "@summaryLessonDone": {
+    "description": "Heading of the summary after a lesson of new words that is not the whole day’s session."
   },
   "summaryLesson": "Today’s lesson",
   "@summaryLesson": {

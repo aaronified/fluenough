@@ -49,6 +49,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **The deck check names missing cards.** When a deck you add lists a card the app cannot find, the check says which card will be left out and why.
 - **The web version says what needs the Android app.** The dictionary popup and Your decks no longer point to dictionaries and packages the web version does not have.
 - **A course that is still downloading says so.** Today, Decks and the badges show the download and offer Try again if it stops, and lessons that have not arrived are no longer called coming or learnt.
+- **Reviews wait for you from the morning.** Cards promised for tomorrow are ready from the start of that day, whatever time you practised.
+- **A finished day shows your real minutes.** When nothing is left to do, Today says you are done with the time you really spent, stays done after you reopen the app, and Progress shows the same minutes.
+- **The day changes at midnight.** Today moves to the new day while the app is open, and a lesson that runs past midnight leaves you the next day's lesson.
+- **The end screen says what you finished.** A situation, a culture item or a lesson no longer claims you have completed the language for today.
+- **No lessons yet means no lessons yet.** A course with nothing to learn says so, instead of telling you the day is done.
 
 ## [0.15.6] - 2026-12-13
 

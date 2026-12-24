@@ -73,8 +73,13 @@ class SummaryPage extends StatelessWidget {
     final total = plan?.totalMinutes ?? 0;
     // Keep going is offered while it has something to serve; else the summary
     // says so (#1010).
+    // After a sheet, a lesson or practice the day may not be done yet: then
+    // it goes on with the day's own session.
+    final dayDone = plan?.done ?? false;
     final keepGoingWork =
-        finished != null && state.keepGoingHasWork(finished.code);
+        finished != null &&
+        ((plan!.hasLessons && !dayDone) ||
+            state.keepGoingHasWork(finished.code));
 
     // "All caught up" only when Today's tiles say so too (#2413).
     final caughtUp =
@@ -97,14 +102,7 @@ class SummaryPage extends StatelessWidget {
                     Semantics(
                       header: true,
                       child: Text(
-                        finished == null
-                            ? l10n.summaryTitle
-                            : l10n.summaryLanguageDone(
-                                l10n.languageNameOf(
-                                  finished.code,
-                                  finished.name,
-                                ),
-                              ),
+                        _heading(l10n, result, finished),
                         textAlign: TextAlign.center,
                         style: theme.textTheme.headlineLarge!.copyWith(
                           fontWeight: FontWeight.w700,
@@ -227,7 +225,7 @@ class SummaryPage extends StatelessWidget {
                             context,
                             DrillRequest.daily(
                               language: finished.code,
-                              keepGoing: true,
+                              keepGoing: dayDone,
                             ),
                           ),
                           child: Text(l10n.summaryKeepGoing),
@@ -253,6 +251,23 @@ class SummaryPage extends StatelessWidget {
       ),
     );
   }
+}
+
+/// What the session finished (#2405): the language's day only when the day's
+/// own session ran to its end, else the situation, culture item or topic by
+/// its name, the lesson, or just the session.
+String _heading(
+  AppLocalizations l10n,
+  SessionResult result,
+  LanguageInfo? language,
+) {
+  if (result.dayDone && language != null) {
+    return l10n.summaryLanguageDone(
+      l10n.languageNameOf(language.code, language.name),
+    );
+  }
+  if (result.title case final title?) return l10n.summaryItemDone(title);
+  return result.lesson ? l10n.summaryLessonDone : l10n.summaryTitle;
 }
 
 /// Plays the one reward the app has, `success`, once, as the summary of a

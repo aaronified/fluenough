@@ -279,6 +279,7 @@ class _TopicPageState extends State<TopicPage> {
                         ids,
                         language: language,
                         revise: !fresh,
+                        title: name,
                       ),
                     ),
               icon: const Icon(Icons.play_arrow),

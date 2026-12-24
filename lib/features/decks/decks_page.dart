@@ -555,7 +555,8 @@ class _DecksPageState extends State<DecksPage> {
       },
       child: Scaffold(
         floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,
-        floatingActionButton: open || !ready || _cultureShown(code)
+        floatingActionButton:
+            open || !ready || _cultureShown(code) || !state.hasLessons(code)
             ? null
             : _WhereIAmButton(label: l10n.decksWhereIAm, onPressed: _toUpNext),
         body: SafeArea(
@@ -888,6 +889,21 @@ class _DecksPageState extends State<DecksPage> {
                           opacity: dim,
                           sliver: SliverToBoxAdapter(
                             child: CultureList(language: code, query: ''),
+                          ),
+                        ),
+                      ),
+                    // A course with nothing to learn says so rather than
+                    // show a blank page (#2406).
+                    if (!open && !cultureMode && view == null)
+                      SliverToBoxAdapter(
+                        child: Padding(
+                          padding: const EdgeInsetsDirectional.symmetric(
+                            vertical: 32,
+                          ),
+                          child: EmptyState(
+                            icon: Icons.hourglass_empty,
+                            title: l10n.todayNoLessons,
+                            body: l10n.todayNoLessonsBody,
                           ),
                         ),
                       ),

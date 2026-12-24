@@ -274,6 +274,7 @@ class AppState extends ChangeNotifier {
        placementBanks = PlacementBanks(store: bankStore, runner: bankRunner),
        _profiles = List<Profile>.of(profiles),
        _currentProfileId = currentProfileId ?? profiles.first.id {
+    _day = dateOnly(now());
     homeWidget = HomeWidgetService(
       gateway: homeWidgetGateway,
       available: () => features.isAvailable(Feature.homeWidget),
@@ -870,6 +871,21 @@ class AppState extends ChangeNotifier {
     final value = compute();
     _todayMemo = _lazyPending.isEmpty ? (stamp, value) : null;
     return value;
+  }
+
+  /// The day the screens were last told of.
+  late DateTime _day;
+
+  /// Tells the screens once the calendar day has changed, for an app left
+  /// open past midnight or opened again the next day: the date, the ring,
+  /// the streak and what is due are the new day's (#2408). Nothing happens
+  /// while it is still the same day.
+  void checkDay() {
+    final today = dateOnly(now());
+    if (_disposed || today == _day) return;
+    _day = today;
+    _derived.clear();
+    _notifyKeepingStructure();
   }
 
   final Map<String, (Object, Object?)> _courseMemo =
@@ -4666,7 +4682,11 @@ class AppState extends ChangeNotifier {
       // Placement's credit took the learner no time, so it says nothing of
       // their pace.
       if (e.isView || e.hasCreditShape) continue;
-      final time = StudyHours.capped(e.elapsed);
+      // Whole milliseconds, as the log is stored: the day must not lose a
+      // minute when it is read again after a restart (#2404).
+      final time = Duration(
+        milliseconds: StudyHours.capped(e.elapsed).inMilliseconds,
+      );
       final day = dateOnly(e.at);
       for (final key in <String?>{Abilities.languageOf(e.cardId), null}) {
         final tally = _answerTimes.putIfAbsent(key, _AnswerTimes.new);
@@ -4685,9 +4705,10 @@ class AppState extends ChangeNotifier {
   double secondsPerCardIn(String? language) =>
       _timesIn(language, now()).secondsPerCard;
 
-  /// The time spent today on [language]: answers and teach cards.
-  Duration dailySpent(String language) {
-    final at = now();
+  /// The time spent on [language] today, or on the day of [on]: answers,
+  /// teach cards and the session's clock.
+  Duration dailySpent(String language, {DateTime? on}) {
+    final at = on ?? now();
     return _timesIn(language, at).spent +
         settings.teachTimeOn(at, language: language) +
         settings.clockTimeOn(at, language: language);
@@ -4699,6 +4720,7 @@ class AppState extends ChangeNotifier {
   SessionResult dailyResult(String language) {
     final at = now();
     final today = dateOnly(at);
+    final decks = decksOf(language);
     final answers = <SessionAnswer>[
       for (final e in progress.log.practised)
         if (!e.at.isBefore(today) && Abilities.languageOf(e.cardId) == language)
@@ -4713,8 +4735,14 @@ class AppState extends ChangeNotifier {
       startedAt: today,
       endedAt: at,
       language: language,
+      dayDone: decks.isNotEmpty && dailyPlanFor(decks.first.language).done,
     );
   }
+
+  /// Whether [language]'s course has anything to teach this learner: a
+  /// sign language learned without SignWriting has no unit at all (#2406).
+  bool hasLessons(String language) =>
+      courseUnits(language).any((unit) => unit.any((e) => e.cards.isNotEmpty));
 
   /// What the daily planner is given for [language], and plans: the same
   /// for Today ([dailyPlanFor]) and for the session ([nextDailyRound]), so
@@ -4900,12 +4928,10 @@ class AppState extends ChangeNotifier {
     final minutes = max(DailyBudget.minMinutes, goal + extra);
     final times = _timesIn(code, at);
     // Teach cards are timed like answers (#886), in the settings.
-    final spent =
-        times.spent +
-        settings.teachTimeOn(at, language: code) +
-        settings.clockTimeOn(at, language: code);
-    final left = minutes * 60 - spent.inSeconds;
-    // With the budget spent, the split is what "Keep going" would buy, from
+    final spent = dailySpent(code, on: at);
+    final finished = settings.isDayFinished(code, at, minutes);
+    final left = finished ? 0 : minutes * 60 - spent.inSeconds;
+    // With the day done, the split is what "Keep going" would buy, from
     // the pools and under the caps Keep going serves by (#1010).
     final going = left <= 0;
     final pools = _dailyPools(code, at, const <String>{}, keepGoing: going);
@@ -4951,6 +4977,8 @@ class AppState extends ChangeNotifier {
       secondsPerCard: times.secondsPerCard,
       secondsPerTeach: DailyBudget.secondsPerTeach(teach.time, teach.cards),
       due: pools.due.length,
+      finished: finished,
+      hasLessons: hasLessons(code),
       newAvailable: min(dailyNewCap, fresh),
       split: DailySplit(
         reviews: round.reviews + round.fillers,
@@ -4990,7 +5018,7 @@ class AppState extends ChangeNotifier {
     final left = Duration(minutes: plan.minutes) - plan.spent;
     // The budget is spent, or Keep going was asked for: this stretch is
     // shown as the time taken (#1009).
-    final going = keepGoing || left <= Duration.zero;
+    final going = keepGoing || plan.finished || left <= Duration.zero;
     return DailyRun(
       language: language,
       clock: DailyCountdown(
@@ -4999,6 +5027,7 @@ class AppState extends ChangeNotifier {
         countsUp: going,
       ),
       spentAtStart: plan.spent,
+      dayMinutes: plan.minutes,
       keepGoing: going,
       taughtBefore: newWordsToday(now()),
       pairsBefore: newPairsToday(now(), language),

@@ -37,6 +37,8 @@ class FsrsState {
   /// Days from the last review to [dueAt].
   final int intervalDays;
 
+  /// The moment the interval ends. The pair is asked from the start of that
+  /// day on ([isDue]).
   final DateTime dueAt;
 
   final DateTime lastReviewAt;
@@ -57,7 +59,20 @@ class FsrsState {
   /// replaying the log, which fills it.
   final double recallAtReview;
 
-  bool isDue(DateTime now) => !dueAt.isAfter(now);
+  /// Whether the pair is due at [now]: from the start of the local day
+  /// [dueAt] falls on, so that the hour a learner opens the app does not
+  /// matter (#2407). Never on the day it was last reviewed before [dueAt]
+  /// itself: a day of 25 hours can hold both.
+  bool isDue(DateTime now) {
+    if (!dueAt.isAfter(now)) return true;
+    DateTime dayOf(DateTime at) {
+      final here = now.isUtc ? at.toUtc() : at.toLocal();
+      return DateTime.utc(here.year, here.month, here.day);
+    }
+
+    final today = dayOf(now);
+    return !dayOf(dueAt).isAfter(today) && dayOf(lastReviewAt).isBefore(today);
+  }
 
   @override
   String toString() =>
