@@ -26,6 +26,10 @@ class PracticeWeekCard extends StatelessWidget {
   final List<PracticeDay> week;
   final Duration quota;
 
+  /// From the middle of a day's mark to inside its edge, a dot's or a
+  /// flame's.
+  static const double _markEdge = 6;
+
   /// The flame's colour, as the mockup's: a dark orange on light, a pale
   /// one on dark.
   static Color fireOf(Brightness brightness) => brightness == Brightness.dark
@@ -141,13 +145,14 @@ class PracticeWeekCard extends StatelessWidget {
                             clipBehavior: Clip.none,
                             alignment: Alignment.center,
                             children: <Widget>[
-                              mark(day),
-                              // Out of the mark's half-width, over to the
-                              // next day's: the streak's line.
+                              // From this day's mark to the next day's, both
+                              // drawn over its ends: the streak's line, with
+                              // no gap at either (#2472).
                               if (day.joinsNext)
                                 PositionedDirectional(
-                                  start: box.maxWidth / 2 + 16,
-                                  width: box.maxWidth - 32,
+                                  key: const ValueKey<String>('streak-join'),
+                                  start: box.maxWidth / 2 + _markEdge,
+                                  width: box.maxWidth - 2 * _markEdge,
                                   top: 15,
                                   height: 3,
                                   child: DecoratedBox(
@@ -159,6 +164,7 @@ class PracticeWeekCard extends StatelessWidget {
                                     ),
                                   ),
                                 ),
+                              mark(day),
                             ],
                           ),
                         ),

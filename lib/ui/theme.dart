@@ -327,6 +327,22 @@ extension AppTextStyles on TextTheme {
     fontWeight: FontWeight.w600,
   );
 
+  /// The meaning a question asks by, in the size of a [word] (`displaySmall`
+  /// unless given) and smaller for a phrase and a sentence, so that the
+  /// answers under it stay on the screen (#2453).
+  TextStyle promptOf(String text, {TextStyle? word}) {
+    final length = text.characters.length;
+    final base = word ?? displaySmall!;
+    final most = length > 32
+        ? titleLarge!
+        : length > 16
+        ? headlineSmall!
+        : base;
+    return (most.fontSize! < base.fontSize! ? most : base).copyWith(
+      fontWeight: FontWeight.w600,
+    );
+  }
+
   /// 28/34 bold: the number on a stat tile.
   TextStyle get statValue => headlineMedium!.copyWith(
     fontSize: 28,

@@ -456,27 +456,27 @@ class AppShell extends StatelessWidget {
                     if (changed) AppScope.read(context).haptics.select();
                   },
                   destinations: <Widget>[
-                    NavigationDestination(
+                    _ShellDestination(
                       icon: const Icon(Icons.home_outlined),
                       selectedIcon: const Icon(Icons.home),
                       label: l10n.navToday,
                     ),
-                    NavigationDestination(
+                    _ShellDestination(
                       icon: const Icon(Icons.layers_outlined),
                       selectedIcon: const Icon(Icons.layers),
                       label: l10n.navDecks,
                     ),
-                    NavigationDestination(
+                    _ShellDestination(
                       icon: const Icon(Icons.book_outlined),
                       selectedIcon: const Icon(Icons.book),
                       label: l10n.navWords,
                     ),
-                    NavigationDestination(
+                    _ShellDestination(
                       icon: const Icon(Icons.insert_chart_outlined),
                       selectedIcon: const Icon(Icons.insert_chart),
                       label: l10n.navProgress,
                     ),
-                    NavigationDestination(
+                    _ShellDestination(
                       icon: const _SettingsIcon(Icons.settings_outlined),
                       selectedIcon: const _SettingsIcon(Icons.settings),
                       label: l10n.navSettings,
@@ -490,6 +490,66 @@ class AppShell extends StatelessWidget {
       ),
     );
   }
+}
+
+/// A tab of the bottom bar whose label keeps to one line: it is set smaller
+/// where the word is wider than its fifth of the bar, as Tamil's are at any
+/// size and "Progress" at large text (#2458).
+class _ShellDestination extends StatelessWidget {
+  const _ShellDestination({
+    required this.icon,
+    required this.selectedIcon,
+    required this.label,
+  });
+
+  final Widget icon;
+  final Widget selectedIcon;
+  final String label;
+
+  /// The largest text [NavigationDestination] draws its label at.
+  static const double _largestLabel = 1.3;
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, constraints) {
+      final theme = NavigationBarTheme.of(context);
+      final style = theme.labelTextStyle;
+      final base = style?.resolve(const <WidgetState>{WidgetState.selected});
+      var scale = 1.0;
+      if (base != null && constraints.maxWidth.isFinite) {
+        final painter = TextPainter(
+          text: TextSpan(text: label, style: base),
+          textDirection: Directionality.of(context),
+          textScaler: MediaQuery.textScalerOf(context)
+              .clamp(maxScaleFactor: _largestLabel),
+          maxLines: 1,
+        )..layout();
+        // A little air, so that neighbours never touch.
+        final room = constraints.maxWidth - 6;
+        if (painter.width > room && room > 0) scale = room / painter.width;
+        painter.dispose();
+      }
+      return NavigationBarTheme(
+        data: theme.copyWith(
+          labelTextStyle: scale == 1
+              ? style
+              : WidgetStateProperty.resolveWith(
+                  (states) => style
+                      ?.resolve(states)
+                      ?.apply(
+                        fontSizeFactor: scale,
+                        letterSpacingFactor: scale,
+                      ),
+                ),
+        ),
+        child: NavigationDestination(
+          icon: icon,
+          selectedIcon: selectedIcon,
+          label: label,
+        ),
+      );
+    },
+  );
 }
 
 /// The Settings tab's [icon], with a dot while a newer version is out

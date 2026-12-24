@@ -338,8 +338,9 @@ class _PlacementTilesState extends State<PlacementTiles> {
       shown: Text(
         card.native,
         textAlign: TextAlign.center,
-        style: theme.textTheme.headlineMedium!.copyWith(
-          fontWeight: FontWeight.w600,
+        style: theme.textTheme.promptOf(
+          card.native,
+          word: theme.textTheme.headlineMedium!,
         ),
       ),
 

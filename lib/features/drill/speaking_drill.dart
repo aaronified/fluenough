@@ -105,11 +105,10 @@ class SpeakingDrill extends StatelessWidget {
       Text(
         card.native,
         textAlign: TextAlign.center,
-        style:
-            (answered
-                    ? theme.textTheme.headlineSmall!
-                    : theme.textTheme.displaySmall!)
-                .copyWith(fontWeight: FontWeight.w600),
+        style: theme.textTheme.promptOf(
+          card.native,
+          word: answered ? theme.textTheme.headlineSmall : null,
+        ),
       ),
       // The word, once answered: only now, hearing it first would be saying
       // it after the phone. Its sound is the Word button under the card.

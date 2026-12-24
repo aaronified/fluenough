@@ -281,6 +281,25 @@ class _SamplePainter extends CustomPainter {
       old.style != style || old.brightness != brightness;
 }
 
+/// Which of the labels along an axis to draw, given where each would start
+/// and end: the last and the first, then those between that have [gap] free on
+/// both sides, so that none is written over another (#2471).
+List<int> labelsWithRoom(List<(double, double)> spans, {double gap = 8}) {
+  final drawn = <int>[];
+  for (final n in <int>[
+    if (spans.isNotEmpty) spans.length - 1,
+    for (var i = 0; i < spans.length - 1; i++) i,
+  ]) {
+    final (start, end) = spans[n];
+    if (drawn.every(
+      (d) => end + gap <= spans[d].$1 || start >= spans[d].$2 + gap,
+    )) {
+      drawn.add(n);
+    }
+  }
+  return drawn..sort();
+}
+
 class _LinesPainter extends CustomPainter {
   const _LinesPainter({
     required this.lines,
@@ -340,13 +359,20 @@ class _LinesPainter extends CustomPainter {
         Offset(left - 6 - label.width, y(v) - label.height / 2),
       );
     }
-    for (final (i, text) in weeks) {
-      final label = _text(text);
-      final dx = (x(i) - label.width / 2).clamp(
-        left,
-        size.width - right - label.width,
+    final labels = <TextPainter>[for (final (_, text) in weeks) _text(text)];
+    final spans = <(double, double)>[
+      for (final (n, (i, _)) in weeks.indexed)
+        () {
+          final w = labels[n].width;
+          final start = (x(i) - w / 2).clamp(left, size.width - right - w);
+          return (start, start + w);
+        }(),
+    ];
+    for (final n in labelsWithRoom(spans)) {
+      labels[n].paint(
+        canvas,
+        Offset(spans[n].$1, size.height - labels[n].height),
       );
-      label.paint(canvas, Offset(dx, size.height - label.height));
     }
     for (final skill in kStarSkills) {
       final style = SkillLineStyle.all[skill]!;

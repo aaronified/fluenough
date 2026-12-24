@@ -653,7 +653,13 @@ class DrillCard extends StatelessWidget {
   final bool snug;
 
   @override
-  Widget build(BuildContext context) => DecoratedBox(
+  Widget build(BuildContext context) => _card(
+    context,
+    // At the largest text the room goes to the words and the answers.
+    snug: snug || MediaQuery.textScalerOf(context).scale(10) > 12.5,
+  );
+
+  Widget _card(BuildContext context, {required bool snug}) => DecoratedBox(
     decoration: BoxDecoration(
       color: Theme.of(context).colorScheme.surfaceContainerHigh,
       borderRadius: BorderRadius.circular(

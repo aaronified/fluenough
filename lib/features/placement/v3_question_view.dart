@@ -14,6 +14,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/widgets/whole_words.dart';
 import '../drill/choice_tile.dart';
 import '../drill/rearrange_drill.dart' show rearrangeBoard;
 import '../drill/speaking_practice.dart' show unheardMessage;
@@ -183,8 +184,9 @@ class _V3QuestionViewState extends State<V3QuestionView> {
             : Text(
                 text,
                 textAlign: TextAlign.center,
-                style: theme.textTheme.headlineMedium!.copyWith(
-                  fontWeight: FontWeight.w600,
+                style: theme.textTheme.promptOf(
+                  text,
+                  word: theme.textTheme.headlineMedium!,
                 ),
               ),
       );
@@ -204,12 +206,15 @@ class _V3QuestionViewState extends State<V3QuestionView> {
       );
     }
     if (_q.mode == V3Mode.gap || _q.gapBefore.isNotEmpty) {
+      final gapped = '${_q.gapBefore}${'＿' * _q.gapBlanks}${_q.gapAfter}';
       column.add(
         Padding(
           padding: const EdgeInsets.only(top: 12),
-          child: TargetText.hero(
-            '${_q.gapBefore}${'＿' * _q.gapBlanks}${_q.gapAfter}',
-            language: widget.shown,
+          // The blanks stay beside the letters: on a line of their own, one
+          // word would look like two (#2453).
+          child: WholeWords(
+            oneLine: gapped.contains(' ') ? null : 0,
+            child: TargetText.hero(gapped, language: widget.shown),
           ),
         ),
       );
@@ -288,6 +293,7 @@ class _V3QuestionViewState extends State<V3QuestionView> {
     language: widget.shown,
     direction: widget.shown.rightToLeft ? TextDirection.rtl : TextDirection.ltr,
     answered: false,
+    spare: _q.tiles.length > (_q.item?.answerTiles.length ?? 0),
     onPlace: (i) => setState(() {
       if (!_placed.contains(i)) _placed.add(i);
     }),

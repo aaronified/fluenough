@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 
 import '../../core/feedback/content_report.dart';
@@ -74,8 +76,9 @@ class RearrangeDrill extends StatelessWidget {
         Text(
           card.native,
           textAlign: TextAlign.center,
-          style: theme.textTheme.headlineMedium!.copyWith(
-            fontWeight: FontWeight.w600,
+          style: theme.textTheme.promptOf(
+            card.native,
+            word: theme.textTheme.headlineMedium!,
           ),
         ),
         // The meaning is the prompt above. Only now: hearing it would give
@@ -113,6 +116,7 @@ class RearrangeDrill extends StatelessWidget {
           answered: answer != null,
           onPlace: session.place,
           onUnplace: session.unplace,
+          spare: tiles.length > session.answerWords.length,
           // Answered, the right order and, when the learner arranged the
           // words wrong, their own arrangement too, marked wrong (owner,
           // 2026-10-31, doubt 13).
@@ -158,7 +162,8 @@ class RearrangeDrill extends StatelessWidget {
 /// and placement's sentence question: tapping a word puts it next on the
 /// line, and tapping it there takes it back. [language] is the words'
 /// language, or null for Latin letters; [direction] lays them out; once
-/// [answered] the words are no longer tappable.
+/// [answered] the words are no longer tappable. [spare] says that some of
+/// [tiles] will be left over.
 List<Widget> rearrangeBoard(
   BuildContext context, {
   required List<String> tiles,
@@ -168,6 +173,7 @@ List<Widget> rearrangeBoard(
   required bool answered,
   required ValueChanged<int> onPlace,
   required ValueChanged<int> onUnplace,
+  bool spare = false,
   List<String>? rightOrder,
   bool? correct,
 }) {
@@ -274,30 +280,73 @@ List<Widget> rearrangeBoard(
         ),
       ),
     ),
+    if (!answered && spare)
+      Text(
+        l10n.drillRearrangeSpare,
+        textAlign: TextAlign.center,
+        style: Theme.of(context).textTheme.bodyMedium!
+            .copyWith(color: scheme.onSurfaceVariant),
+      ),
     if (!answered)
-      Semantics(
-        container: true,
-        label: l10n.drillRearrangeWords,
-        child: Wrap(
-          textDirection: direction,
-          alignment: WrapAlignment.center,
-          spacing: 8,
-          runSpacing: 8,
-          children: <Widget>[
-            for (var i = 0; i < tiles.length; i++)
-              placed.contains(i)
-                  // Its place kept, so the others don't move.
-                  ? ExcludeSemantics(
-                      child: Visibility.maintain(
-                        visible: false,
-                        child: word(i, inAnswer: false),
-                      ),
-                    )
-                  : word(i, inAnswer: false),
-          ],
+      _KeptInView(
+        placed: placed.length,
+        child: Semantics(
+          container: true,
+          label: l10n.drillRearrangeWords,
+          child: Wrap(
+            textDirection: direction,
+            alignment: WrapAlignment.center,
+            spacing: 8,
+            runSpacing: 8,
+            children: <Widget>[
+              for (var i = 0; i < tiles.length; i++)
+                placed.contains(i)
+                    // Its place kept, so the others don't move.
+                    ? ExcludeSemantics(
+                        child: Visibility.maintain(
+                          visible: false,
+                          child: word(i, inAnswer: false),
+                        ),
+                      )
+                    : word(i, inAnswer: false),
+            ],
+          ),
         ),
       ),
   ];
+}
+
+/// The tiles still to place, scrolled back into view when a word placed
+/// makes the answer above a line taller: they would slide under Check
+/// (#2453).
+class _KeptInView extends StatefulWidget {
+  const _KeptInView({required this.placed, required this.child});
+
+  final int placed;
+  final Widget child;
+
+  @override
+  State<_KeptInView> createState() => _KeptInViewState();
+}
+
+class _KeptInViewState extends State<_KeptInView> {
+  @override
+  void didUpdateWidget(_KeptInView old) {
+    super.didUpdateWidget(old);
+    if (widget.placed <= old.placed) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      unawaited(
+        Scrollable.ensureVisible(
+          context,
+          alignmentPolicy: ScrollPositionAlignmentPolicy.keepVisibleAtEnd,
+        ),
+      );
+    });
+  }
+
+  @override
+  Widget build(BuildContext context) => widget.child;
 }
 
 /// How a word tile is drawn once the order is checked.
@@ -357,21 +406,26 @@ class WordTile extends StatelessWidget {
                 horizontal: 14,
                 vertical: 8,
               ),
-              child: language == null
-                  ? Text(
-                      text,
-                      textAlign: TextAlign.center,
-                      style: theme.textTheme.titleMedium!.copyWith(
-                        fontWeight: FontWeight.w600,
-                        color: mark == null ? null : fg,
+              // In the middle of a tile taller than its text (#2470).
+              child: Center(
+                widthFactor: 1,
+                heightFactor: 1,
+                child: language == null
+                    ? Text(
+                        text,
+                        textAlign: TextAlign.center,
+                        style: theme.textTheme.titleMedium!.copyWith(
+                          fontWeight: FontWeight.w600,
+                          color: mark == null ? null : fg,
+                        ),
+                      )
+                    : TargetText.card(
+                        text,
+                        language: language,
+                        fontSize: 18,
+                        color: fg,
                       ),
-                    )
-                  : TargetText.card(
-                      text,
-                      language: language,
-                      fontSize: 18,
-                      color: fg,
-                    ),
+              ),
             ),
           ),
         ),

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../ui/theme.dart';
+import '../../ui/widgets/whole_words.dart';
 
 /// One of Progress's rounded panels: a heading and its rows, 12 apart.
 class StatsSection extends StatelessWidget {
@@ -29,11 +30,14 @@ class StatsSection extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
-          Row(
+          // The button goes under a heading too long to stand beside it.
+          OverflowBar(
+            alignment: MainAxisAlignment.spaceBetween,
+            overflowAlignment: OverflowBarAlignment.start,
             children: <Widget>[
-              Expanded(
-                child: Semantics(
-                  header: true,
+              Semantics(
+                header: true,
+                child: WholeWords(
                   child: Text(title, style: theme.textTheme.titleMedium),
                 ),
               ),

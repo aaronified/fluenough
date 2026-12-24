@@ -7,6 +7,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/skill_ink.dart';
 import '../../ui/theme.dart';
 import 'skill_lines.dart';
+import '../../ui/widgets/whole_words.dart';
 
 /// How long the star takes to grow from the centre, once, on open.
 const Duration kStarGrowTime = Duration(milliseconds: 400);
@@ -146,7 +147,6 @@ class _Star extends StatelessWidget {
       height: 1.25,
     );
     final scaler = MediaQuery.textScalerOf(context);
-    // Bold at 14 sp or more is a large text: 3:1 is enough for it.
     final nameSize = math.max(14.0, style.fontSize!);
     final line = (scaler.scale(style.fontSize!) * style.height!).ceilToDouble();
     final direction = Directionality.of(context);
@@ -161,12 +161,12 @@ class _Star extends StatelessWidget {
       return TextSpan(
         style: style,
         children: <InlineSpan>[
-          // The name is always in its skill's colour (owner, 2026-10-26),
-          // bold, so the 3:1 of a large text holds.
+          // The name is always in its skill's hue (owner, 2026-10-26), as
+          // light or dark as the card needs to be read on (#2469).
           TextSpan(
             text: masterySkillLabel(l10n, skill),
             style: TextStyle(
-              color: skillInk(skill),
+              color: skillTextInk(skill, on: scheme.surfaceContainerLow),
               fontWeight: FontWeight.w700,
               fontSize: nameSize,
             ),
@@ -186,8 +186,13 @@ class _Star extends StatelessWidget {
         text: spanOf(i),
         textDirection: direction,
         textScaler: scaler,
-      )..layout(maxWidth: width);
-      final h = painter.height.ceilToDouble() + 1;
+      )..layout();
+      // Drawn smaller where a word is wider than its side of the star, as
+      // [WholeWords] does.
+      final word = painter.minIntrinsicWidth;
+      final scale = word > width ? width / word : 1.0;
+      painter.layout(maxWidth: width / scale);
+      final h = (painter.height * scale).ceilToDouble() + 1;
       painter.dispose();
       return h;
     }
@@ -265,11 +270,13 @@ class _Star extends StatelessWidget {
             height: h,
             child: Align(
               alignment: alignment,
-              child: Text.rich(
-                spanOf(i),
-                key: ValueKey<String>('star-label-$i'),
-                textAlign: align,
-                style: style,
+              child: WholeWords(
+                child: Text.rich(
+                  spanOf(i),
+                  key: ValueKey<String>('star-label-$i'),
+                  textAlign: align,
+                  style: style,
+                ),
               ),
             ),
           );

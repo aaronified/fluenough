@@ -14,6 +14,7 @@ import '../../ui/widgets/ipa_line.dart';
 import '../../ui/widgets/reading_first.dart';
 import '../../ui/widgets/speaker.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/theme.dart';
 import 'cant_now.dart';
 import 'choice_tile.dart';
 import 'drill_session.dart';
@@ -323,9 +324,7 @@ class ChoiceDrill extends StatelessWidget {
       Text(
         session.ask.promptOf(card, session.item.mode),
         textAlign: TextAlign.center,
-        style: theme.textTheme.displaySmall!.copyWith(
-          fontWeight: FontWeight.w600,
-        ),
+        style: theme.textTheme.promptOf(card.promptFor(session.item.mode)),
       ),
       // Only once answered: hearing the word would give the answer away.
       // The meaning is the prompt above.

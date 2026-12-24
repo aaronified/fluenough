@@ -9,6 +9,7 @@ import '../../ui/theme.dart';
 import 'achievement_texts.dart';
 import 'badge_glyph.dart';
 import 'badge_view.dart';
+import '../../ui/widgets/whole_words.dart';
 
 /// The Achievements entry on Progress, under the Level tile (the approved
 /// mockup `achievements`, "Summary entry"): a heading with how many are
@@ -97,9 +98,11 @@ class RecentBadgeLine extends StatelessWidget {
                 Expanded(
                   child: Semantics(
                     header: true,
-                    child: Text(
-                      l10n.achvEntryTitle,
-                      style: theme.textTheme.titleSmall,
+                    child: WholeWords(
+                      child: Text(
+                        l10n.achvEntryTitle,
+                        style: theme.textTheme.titleSmall,
+                      ),
                     ),
                   ),
                 ),
