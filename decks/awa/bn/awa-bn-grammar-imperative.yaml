@@ -1,0 +1,19 @@
+schema: 1
+id: "awa-bn-grammar-imperative"
+kind: "layer"
+core: "awa-grammar-imperative"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কাউকে কিছু করতে বলা"
+description: "অবধিতে কাউকে কিছু করতে বলা। অবধিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "কাউকে কিছু করতে বলা"
+  slot_name: "রূপ"
+  slots:
+    "imp": "করো!"
+  entries:
+    "sunab": "শোনা"
+    "deb": "দেওয়া"
+    "karab": "করা"
+  notes: "सुनौ (sunau) 'শোনো', मोका समइ द्या (mōkā samai dyā) 'আমাকে সময় দাও', अराम करा (arām karā) 'বিশ্রাম নাও'। উচ্চারণগুলো দেবনাগরীর অক্ষরে অক্ষরে ISO 15919 পাঠ (tools/transcribe.py hi), সূত্রের নয়। অবধিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"

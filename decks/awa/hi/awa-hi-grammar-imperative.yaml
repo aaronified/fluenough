@@ -1,0 +1,19 @@
+schema: 1
+id: "awa-hi-grammar-imperative"
+kind: "layer"
+core: "awa-grammar-imperative"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "किसी से कुछ करने को कहना"
+description: "अवधी में किसी से कुछ करने को कहना। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "किसी से कुछ करने को कहना"
+  slot_name: "रूप"
+  slots:
+    "imp": "करो!"
+  entries:
+    "sunab": "सुनना"
+    "deb": "देना"
+    "karab": "करना"
+  notes: "सुनौ (sunau) 'सुनो', मोका समइ द्या (mōkā samai dyā) 'मुझे समय दो', अराम करा (arām karā) 'आराम करो'। उच्चारण देवनागरी के अक्षर-अक्षर ISO 15919 पाठ हैं (tools/transcribe.py hi), स्रोत के नहीं। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"

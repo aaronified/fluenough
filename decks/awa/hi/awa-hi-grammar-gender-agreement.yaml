@@ -1,0 +1,22 @@
+schema: 1
+id: "awa-hi-grammar-gender-agreement"
+kind: "layer"
+core: "awa-grammar-gender-agreement"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मेल खाने वाले शब्द"
+description: "अवधी में मेल खाने वाले शब्द। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "मेल खाने वाले शब्द"
+  slot_name: "लिंग और वचन"
+  slots:
+    "m": "पुल्लिंग"
+    "f": "स्त्रीलिंग"
+    "pl": "बहुवचन"
+  entries:
+    "bara": "बड़ा"
+    "mor": "मेरा"
+    "tohar": "तुम्हारा"
+    "raha": "था"
+  notes: "इ मछरी बड़ी ह (i machrī baṛī ha) 'यह मछली बड़ी है' और उ घर बड़ा ह (u ghar baṛā ha) 'वह घर बड़ा है'। मोर (mōr) के रूप अंग्रेज़ी विकिपीडिया के अवधी लेख के हिसाब से हैं (mōrā, mōrī, mōrē)। उच्चारण देवनागरी के अक्षर-अक्षर ISO 15919 पाठ हैं (tools/transcribe.py hi), स्रोत के नहीं। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"

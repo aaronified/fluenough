@@ -1,0 +1,21 @@
+schema: 1
+id: "awa-hi-grammar-past-tense"
+kind: "layer"
+core: "awa-grammar-past-tense"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "भूतकाल"
+description: "अवधी में भूतकाल। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "भूतकाल"
+  slot_name: "पुरुष"
+  slots:
+    "1sg": "मैं"
+    "3sg": "वह"
+  entries:
+    "deb": "देना"
+    "kahab": "कहना"
+    "urab": "उड़ना"
+    "hob": "होना"
+  notes: "टाम रकत दिहेस (ṭām rakat dihēs) 'टॉम ने ख़ून दिया', मइँ कहेउँ नाहीं (maim̐ kahēum̐ nāhīm̐) 'मैंने नहीं कहा'। 'वह' के कुछ रूपों के आख़िर में -एस (-ēs) आता है, जैसे दिहेस (dihēs) और उड़ेस (uṛēs)। कर्ता के साथ ने (nē) नहीं लगता, हिंदी से अलग। उच्चारण देवनागरी के अक्षर-अक्षर ISO 15919 पाठ हैं (tools/transcribe.py hi), स्रोत के नहीं। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
