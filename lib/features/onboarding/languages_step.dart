@@ -92,44 +92,56 @@ class _OnboardingLanguagesState extends State<OnboardingLanguages> {
           for (final r in rows)
             if (!r.$2.anyLearn) r,
         ];
+        Widget indent(Widget child) => Padding(
+          padding: const EdgeInsetsDirectional.symmetric(horizontal: 24),
+          child: child,
+        );
         Widget row((LanguageView, LanguageSkills) r) => LanguageRow(
           key: ValueKey<String>('language-${r.$1.code}'),
           view: r.$1,
           skills: r.$2,
           onTap: () => _edit(context, all, r.$1, r.$2),
         );
-        return ListView(
-          padding: const EdgeInsetsDirectional.only(bottom: 24),
+        // The button follows the list, and stays in view under it when the
+        // list, or the heading at large text, fills the screen (#2434).
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
-            QuestionHeading(
-              title: l10n.onboardingLanguagesListTitle,
-              body: l10n.onboardingLanguagesListBody,
-            ),
-            Padding(
-              padding: const EdgeInsetsDirectional.symmetric(horizontal: 24),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
+            Flexible(
+              child: ListView(
+                shrinkWrap: true,
+                padding: EdgeInsets.zero,
                 children: <Widget>[
+                  QuestionHeading(
+                    title: l10n.onboardingLanguagesListTitle,
+                    body: l10n.onboardingLanguagesListBody,
+                  ),
                   if (learning.isNotEmpty) ...<Widget>[
-                    LanguageSection(
-                      text: l10n.languagesSectionLearning(learning.length),
+                    indent(
+                      LanguageSection(
+                        text: l10n.languagesSectionLearning(learning.length),
+                      ),
                     ),
-                    for (final r in learning) row(r),
+                    for (final r in learning) indent(row(r)),
                   ],
                   if (know.isNotEmpty) ...<Widget>[
-                    LanguageSection(
-                      text: l10n.languagesSectionKnow(know.length),
+                    indent(
+                      LanguageSection(
+                        text: l10n.languagesSectionKnow(know.length),
+                      ),
                     ),
-                    for (final r in know) row(r),
+                    for (final r in know) indent(row(r)),
                   ],
-                  const SizedBox(height: 12),
-                  OutlinedButton.icon(
-                    key: const ValueKey<String>('onboarding-add-language'),
-                    onPressed: () => _add(context, all),
-                    icon: const Icon(Icons.add),
-                    label: Text(l10n.languagesAdd),
-                  ),
                 ],
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsetsDirectional.fromSTEB(24, 12, 24, 12),
+              child: OutlinedButton.icon(
+                key: const ValueKey<String>('onboarding-add-language'),
+                onPressed: () => _add(context, all),
+                icon: const Icon(Icons.add),
+                label: Text(l10n.languagesAdd),
               ),
             ),
           ],

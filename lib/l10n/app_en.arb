@@ -13438,7 +13438,7 @@
       }
     }
   },
-  "fontCheckAsk": "Can you read this?",
+  "fontCheckAsk": "Do these letters show properly?",
   "@fontCheckAsk": {
     "description": "The font check's question, over a sample of the script drawn in the phone's own font."
   },
@@ -13466,11 +13466,11 @@
       }
     }
   },
-  "fontCheckYes": "Yes, I can read it",
+  "fontCheckYes": "Yes, they show",
   "@fontCheckYes": {
     "description": "Font check answer: the phone's own font draws the script."
   },
-  "fontCheckNo": "No, it shows boxes",
+  "fontCheckNo": "No, I see boxes",
   "@fontCheckNo": {
     "description": "Font check answer: the phone's own font does not draw the script, so its font is downloaded."
   },
@@ -13506,11 +13506,11 @@
   "@fontCheckBackground": {
     "description": "Font check, while the font downloads: closes the sheet and leaves the download going."
   },
-  "fontCheckReadNow": "Can you read it now?",
+  "fontCheckReadNow": "Do the letters show properly now?",
   "@fontCheckReadNow": {
     "description": "Font check, after the font downloaded: the sample is drawn again, in the downloaded font."
   },
-  "fontCheckStillBoxes": "No, it still shows boxes",
+  "fontCheckStillBoxes": "No, I still see boxes",
   "@fontCheckStillBoxes": {
     "description": "Font check answer after the download: even the downloaded font does not draw the script."
   },
@@ -14642,6 +14642,20 @@
       }
     }
   },
+  "languagesDeleteHintName": "Delete turns on once you type {language} here.",
+  "@languagesDeleteHintName": {
+    "description": "Under the box of the dialog that deletes a language's data, while the name typed there is missing or is not the language's: why Delete is off.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Telugu"
+      }
+    }
+  },
+  "languagesDeleteHintTick": "Tick at least one thing to delete.",
+  "@languagesDeleteHintTick": {
+    "description": "Under the box of the dialog that deletes a language's data, while nothing is ticked: why Delete is off."
+  },
   "languagesDeleteReviews": "Reviews",
   "@languagesDeleteReviews": {
     "description": "Tick box of the delete dialog: the language's reviews."
@@ -14736,11 +14750,11 @@
       }
     }
   },
-  "languagesDeleteDecks": "Deck data",
+  "languagesDeleteDecks": "Remove this language",
   "@languagesDeleteDecks": {
     "description": "Tick box of the delete dialog: the decks on the phone."
   },
-  "languagesDeleteDecksSub": "The decks of {language} on this phone, now. What you are learning stops; what you already know stays. They download again when you need them.",
+  "languagesDeleteDecksSub": "You stop learning {language}, and its decks leave this phone. What you already know stays. The decks download again when you need them.",
   "@languagesDeleteDecksSub": {
     "description": "Explains what deleting the deck data does.",
     "placeholders": {

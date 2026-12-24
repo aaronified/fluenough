@@ -43,6 +43,7 @@ import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 
 import 'support/harness.dart';
+import 'support/picker.dart';
 
 // From app_shell_test.dart.
 /// Whether [page] is the tab on screen, rather than kept alive offstage.
@@ -518,18 +519,49 @@ void main() {
       }
     });
 
+    testWidgets('on a small phone at large text, Add a language is in view on '
+        'arrival and the button before it holds its words (#2434)', (
+      tester,
+    ) async {
+      usePhone(tester, textScale: 1.4);
+      tester.view.physicalSize = const Size(320 * 3, 640 * 3);
+      await pumpScreen(
+        tester,
+        OnboardingFlow(startAt: 'languages-intro', choices: pickerSpokenList),
+      );
+      final l10n = l10nOf(tester);
+      final choose = find.widgetWithText(
+        FilledButton,
+        l10n.onboardingLanguagesAction,
+      );
+      final label = tester.getRect(find.text(l10n.onboardingLanguagesAction));
+      final button = tester.getRect(choose);
+      expect(label.top - button.top, greaterThanOrEqualTo(8));
+      expect(button.bottom - label.bottom, greaterThanOrEqualTo(8));
+      await tester.tap(choose);
+      await tester.pumpAndSettle();
+      final add = find.byKey(const ValueKey<String>('onboarding-add-language'));
+      expect(add.hitTestable(), findsOneWidget);
+      await tester.tap(add);
+      await tester.pumpAndSettle();
+      expect(
+        find.byKey(const ValueKey<String>('languages-add-search')),
+        findsOneWidget,
+      );
+      expect(tester.takeException(), isNull);
+    });
+
     testWidgets('Back on "What do you want to learn?" returns to the languages '
         'known with their answers, also after the app is opened again '
         '(#2431)', (tester) async {
       usePhone(tester, textScale: 1.4);
       final settings = SettingsNotifier(
         spokenLanguages: const <String>['bn', 'en'],
-        scriptsRead: const <String, bool>{'bn': true, 'en': true},
-      );
+      )..scriptsRead = const <String, bool>{'bn': true, 'en': true};
       final state = AppState.test(settings: settings);
       addTearDown(state.dispose);
       addTearDown(settings.dispose);
-      await tester.pumpWidget(FluenoughApp(state: state));
+      await tester.pumpWidget(withLanguageList(FluenoughApp(state: state)));
       await tester.pumpAndSettle();
       final l10n = l10nOf(tester);
       final bengali = find.byKey(const ValueKey<String>('language-bn'));

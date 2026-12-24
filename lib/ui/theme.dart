@@ -446,9 +446,18 @@ abstract final class AppButtonStyles {
     alignment: AlignmentDirectional.centerEnd,
   );
 
-  /// 64 px, 18 px bold: the main action of a screen.
+  /// 64 px, 18 px bold: the main action of a screen. A label that wraps at
+  /// large text keeps clear of the button's edges (#2434).
   static ButtonStyle tall(BuildContext context) => ButtonStyle(
     minimumSize: const WidgetStatePropertyAll(Size(64, AppSizes.tallButton)),
+    padding: WidgetStatePropertyAll(
+      ButtonStyleButton.scaledPadding(
+        const EdgeInsets.symmetric(horizontal: 24, vertical: 10),
+        const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+        const EdgeInsets.symmetric(horizontal: 6, vertical: 10),
+        MediaQuery.textScalerOf(context).scale(14) / 14,
+      ),
+    ),
     textStyle: WidgetStatePropertyAll(
       Theme.of(context).textTheme.titleLarge!
           .copyWith(fontSize: 18, height: 24 / 18, fontWeight: FontWeight.w700),
