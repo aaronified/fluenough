@@ -3,12 +3,16 @@ id: "te-hi-grammar-future"
 kind: "layer"
 core: "te-grammar-future"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "भविष्य और आदत"
+description: "मैं जाऊँगा, वह रोज़ खाती है: दोनों के लिए एक ही काल। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
+  name: "अभूतकाल"
   slot_name: "पुरुष"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
     "cheeyadam": "करना"
     "velladam": "जाना"
     "raavadam": "आना"
+  notes: "क्रिया करने वाले के पुरुष और वचन से मेल खाती है। अन्य पुरुष में पुरुष के लिए -డు (-ḍu) लगता है, और महिला और चीज़ दोनों के लिए -ది (-di): ఆమె వచ్చింది (āme vaccindi), అది వచ్చింది (adi vaccindi)। बहुवचन या आदर वाले మీరు (mīru) के साथ बहुवचन की क्रिया आती है। भविष्य और आदत का रूप एक ही है: నేను టీ తాగుతాను (nēnu ṭī tāgutānu) यानी 'मैं चाय पिऊँगा' भी और 'मैं चाय पीता हूँ' भी।"

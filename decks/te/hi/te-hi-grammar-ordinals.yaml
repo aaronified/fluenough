@@ -3,9 +3,25 @@ id: "te-hi-grammar-ordinals"
 kind: "layer"
 core: "te-grammar-ordinals"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "क्रम वाली संख्याएँ"
+description: "पहले से दसवें तक: तारीख़, हफ़्ते और जन्मदिन के लिए संख्या से क्रम कैसे बनता है। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
+  name: "क्रम वाली संख्याएँ"
+  slot_name: "क्रम"
   prompt: "{lemma} ({gloss}) — {slot}"
   slots:
     "క్రమ (krama)": "संज्ञा से पहले"
+  entries:
+    "modati": "पहला"
+    "rendava": "दूसरा"
+    "mudava": "तीसरा"
+    "nalugava": "चौथा"
+    "aidava": "पाँचवाँ"
+    "aarava": "छठा"
+    "edava": "सातवाँ"
+    "enimidava": "आठवाँ"
+    "tommidava": "नौवाँ"
+    "padava": "दसवाँ"
+  notes: "संख्या का आख़िरी स्वर, -ు (-u) या -ి (-i), हटाकर -వ (-va) जोड़ते हैं: రెండు (reṇḍu), दो, से రెండవ (reṇḍava), दूसरा; పది (padi), दस, से పదవ (padava), दसवाँ। 'पहला' अलग है: यह మొదటి (modaṭi) है, ఒకటి (okaṭi), एक, से नहीं बना। स्कूल की कक्षाओं के लिए ఒకటవ (okaṭava) सुनाई देता है, जैसे ఒకటవ తరగతి (okaṭava taragati), पहली कक्षा। हिंदी की तरह यह संज्ञा से पहले आता है: రెండవ రోజు (reṇḍava rōju), दूसरा दिन।"

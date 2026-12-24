@@ -3,9 +3,25 @@ id: "te-bn-grammar-ordinals"
 kind: "layer"
 core: "te-grammar-ordinals"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রমবাচক সংখ্যা"
+description: "প্রথম থেকে দশম: তারিখ, সপ্তাহ আর জন্মদিনের জন্য সংখ্যা থেকে ক্রম কীভাবে হয়। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
+  name: "ক্রমবাচক সংখ্যা"
+  slot_name: "ক্রম"
   prompt: "{lemma} ({gloss}) — {slot}"
   slots:
     "క్రమ (krama)": "বিশেষ্যের আগে"
+  entries:
+    "modati": "প্রথম"
+    "rendava": "দ্বিতীয়"
+    "mudava": "তৃতীয়"
+    "nalugava": "চতুর্থ"
+    "aidava": "পঞ্চম"
+    "aarava": "ষষ্ঠ"
+    "edava": "সপ্তম"
+    "enimidava": "অষ্টম"
+    "tommidava": "নবম"
+    "padava": "দশম"
+  notes: "সংখ্যার শেষ স্বর, -ు (-u) বা -ి (-i), বাদ দিয়ে -వ (-va) জোড়া হয়: రెండు (reṇḍu), দুই, থেকে రెండవ (reṇḍava), দ্বিতীয়; పది (padi), দশ, থেকে పదవ (padava), দশম। 'প্রথম' আলাদা: সেটা మొదటి (modaṭi), ఒకటి (okaṭi), এক, থেকে তৈরি নয়। স্কুলের ক্লাসের বেলায় ఒకటవ (okaṭava) শোনা যায়, যেমন ఒకటవ తరగతి (okaṭava taragati), প্রথম শ্রেণি। বাংলার মতোই বিশেষ্যের আগে বসে: రెండవ రోజు (reṇḍava rōju), দ্বিতীয় দিন।"

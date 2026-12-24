@@ -3,12 +3,16 @@ id: "te-bn-grammar-future"
 kind: "layer"
 core: "te-grammar-future"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ভবিষ্যৎ আর অভ্যাস"
+description: "আমি যাব, ও রোজ খায়: দুটোর জন্য একটাই কাল। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
+  name: "অ-অতীত কাল"
   slot_name: "পুরুষ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
     "cheeyadam": "করা"
     "velladam": "যাওয়া"
     "raavadam": "আসা"
+  notes: "ক্রিয়া চলে কর্তার পুরুষ আর বচন মেনে। প্রথম পুরুষে ছেলেদের জন্য -డు (-ḍu), আর মেয়ে ও জিনিস দুয়ের জন্যই -ది (-di): ఆమె వచ్చింది (āme vaccindi), అది వచ్చింది (adi vaccindi)। বহুবচন বা সম্মানের మీరు (mīru)-এর সঙ্গে বহুবচনের ক্রিয়া বসে। ভবিষ্যৎ আর অভ্যাসের একই রূপ: నేను టీ తాగుతాను (nēnu ṭī tāgutānu) মানে 'আমি চা খাব'-ও, 'আমি চা খাই'-ও।"
