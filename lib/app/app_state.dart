@@ -3659,7 +3659,9 @@ class AppState extends ChangeNotifier {
   int newLettersToday(DateTime now) {
     newWordsToday(now);
     final at = _newWordsAt!;
-    return at.todaysScript.keys.where((id) => !at.earlier.contains(id)).length;
+    return at.todaysScript.keys
+        .where((id) => !at.earlier.contains(id) && !at.credited.contains(id))
+        .length;
   }
 
   /// Script words first drilled today (a card of a script deck), for the

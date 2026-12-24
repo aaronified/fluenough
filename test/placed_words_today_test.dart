@@ -146,6 +146,52 @@ void main() {
       );
     });
 
+    test(
+      'a letter placement credited is no new letter, one learned is (#2480)',
+      () async {
+        final progress = MemoryProgress()
+          ..record(
+            deckId: 'hi-en-letters',
+            cardId: 'hi-en-letters-0001',
+            mode: DrillMode.recognition,
+            grade: 5,
+            now: _now,
+          );
+        final state = AppState.test(
+          decks: MemoryDeckSource(const <String, String>{
+            'decks/hi/hi-en-letters.yaml': '''
+schema: 1
+id: hi-en-letters
+name: "Letters"
+language: { code: hi, iso639_3: hin, name: Hindustani, script: devanagari }
+native: { code: en, iso639_3: eng, name: English }
+license: CC0-1.0
+tags: [script]
+cards:
+  - { id: hi-en-letters-0001, target: "क", native: "ka", reading: "ka" }
+  - { id: hi-en-letters-0002, target: "ख", native: "kha", reading: "kha" }
+''',
+          }),
+          progress: progress,
+          now: _now,
+        );
+        addTearDown(state.dispose);
+        await state.load();
+        expect(state.newWordsToday(_now), 0);
+        expect(state.newLettersToday(_now), 0);
+        progress.record(
+          deckId: 'hi-en-letters',
+          cardId: 'hi-en-letters-0002',
+          mode: DrillMode.recognition,
+          grade: 4,
+          now: _now,
+          elapsed: const Duration(seconds: 4),
+        );
+        expect(state.newWordsToday(_now), 1);
+        expect(state.newLettersToday(_now), 1);
+      },
+    );
+
     test('a real answer the same day counts, and is the only one', () async {
       final state = await _placed();
       state.progress.record(

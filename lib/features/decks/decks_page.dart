@@ -1025,10 +1025,13 @@ class _DecksPageState extends State<DecksPage> {
                           padding: const EdgeInsetsDirectional.symmetric(
                             vertical: 32,
                           ),
-                          child: EmptyState(
-                            icon: Icons.hourglass_empty,
-                            title: l10n.todayNoLessons,
-                            body: l10n.todayNoLessonsBody,
+                          child: NoLessonsText(
+                            language: code!,
+                            builder: (context, text) => EmptyState(
+                              icon: Icons.hourglass_empty,
+                              title: l10n.todayNoLessons,
+                              body: text,
+                            ),
                           ),
                         ),
                       ),

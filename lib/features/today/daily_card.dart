@@ -11,6 +11,7 @@ import '../../core/scheduling/daily_budget.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
+import '../downloads/course_download_note.dart';
 
 /// The size of the ring and of the button inside it.
 const double _ringSize = 200;
@@ -81,11 +82,19 @@ class _Daily extends StatelessWidget {
     // Keep going time is part of the day's total (#1009), and a day can end
     // before its minutes are spent (#2403): the ring stays full and greyed,
     // and the line reads the total.
-    final progress = !plan.hasLessons
-        ? l10n.todayNoLessonsBody
-        : plan.showsTotal
+    final progress = plan.showsTotal
         ? l10n.todayDailyTotal(plan.totalMinutes)
         : l10n.todayDailyProgress(plan.minutesDone, plan.minutes);
+    Widget underRing(String text) => Semantics(
+      container: true,
+      child: Text(
+        text,
+        textAlign: TextAlign.center,
+        style: theme.textTheme.titleMedium!.copyWith(
+          fontWeight: FontWeight.w500,
+        ),
+      ),
+    );
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
@@ -115,16 +124,13 @@ class _Daily extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 6),
-        Semantics(
-          container: true,
-          child: Text(
-            progress,
-            textAlign: TextAlign.center,
-            style: theme.textTheme.titleMedium!.copyWith(
-              fontWeight: FontWeight.w500,
-            ),
+        if (plan.hasLessons)
+          underRing(progress)
+        else
+          NoLessonsText(
+            language: code,
+            builder: (context, text) => underRing(text),
           ),
-        ),
         if (plan.showsSplit) ...<Widget>[
           const SizedBox(height: 6),
           _Split(plan: plan),

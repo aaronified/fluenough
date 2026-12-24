@@ -60,16 +60,20 @@ Map<String, String> _files() => <String, String>{
 
 /// A Testlang learner whose device has every file but [_late], and a
 /// [remote] that offers them all.
-AppState _partial(FakeDeckRemote remote) {
+AppState _partial(
+  FakeDeckRemote remote, {
+  String code = 'zz',
+  List<String> late = _late,
+}) {
   final index = indexFor(remote.files);
   final here = MemoryDownloadedDecks(<IndexFile, String>{
-    for (final file in DeckIndex.parse(index).language('zz')!.files)
-      if (!_late.contains(file.path)) file: remote.files[file.path]!,
+    for (final file in DeckIndex.parse(index).language(code)!.files)
+      if (!late.contains(file.path)) file: remote.files[file.path]!,
   })..notes['index.json'] = index;
   final now = DateTime(2026, 9, 28, 19);
   final settings = SettingsNotifier(
     spokenLanguages: const <String>['en'],
-    learningLanguages: const <String>['zz'],
+    learningLanguages: <String>[code],
   )..learningChosen = true;
   return AppState.test(
     decks: here,
@@ -89,9 +93,9 @@ FakeDeckRemote _refusing() => FakeDeckRemote(_files())
   });
 
 /// [state] once its launch has tried, and failed, to fetch what is missing.
-Future<AppState> _tried(AppState state) async {
+Future<AppState> _tried(AppState state, {String code = 'zz'}) async {
   await state.load();
-  await state.deckDownloads!.downloadRest('zz', const <String>['en']);
+  await state.deckDownloads!.downloadRest(code, const <String>['en']);
   return state;
 }
 
@@ -221,6 +225,57 @@ void main() {
       findsOneWidget,
     );
     semantics.dispose();
+  });
+
+  testWidgets('a learner who reads no script, with only the letters here, is '
+      'told the lessons are still to download, not that there are none', (
+    tester,
+  ) async {
+    usePhone(tester);
+    String deck(String id, String target, {String tags = ''}) =>
+        '''
+schema: 1
+id: hi-en-$id
+name: "$id"
+language: { code: hi, iso639_3: hin, name: Hindustani, script: devanagari }
+native: { code: en, iso639_3: eng, name: English }
+license: CC0-1.0
+${tags}cards:
+  - { id: hi-en-$id-0001, target: "$target", native: "$id one", reading: "ka" }
+''';
+    const words = 'decks/hi/hi-en-words.yaml';
+    final remote = FakeDeckRemote(<String, String>{
+      'decks/hi/hi-en-letters.yaml': deck(
+        'letters',
+        'क',
+        tags: 'tags: [script]\n',
+      ),
+      words: deck('words', 'घर'),
+      'decks/hi/hi-path.yaml': '''
+schema: 1
+kind: path
+id: hi-path
+language: hi
+alphabet:
+  - hi-letters
+units:
+  - [hi-letters]
+  - [hi-words]
+''',
+    })..failures[words] = FetchFailure.rateLimited;
+    final state = await _tried(
+      _partial(remote, code: 'hi', late: const <String>[words]),
+      code: 'hi',
+    );
+    state.settings.setLearnsAlphabet('hi', false);
+    expect(state.hasLessons('hi'), isFalse);
+    for (final page in const <Widget>[TodayPage(), DecksPage()]) {
+      await pumpScreen(tester, page, state: state);
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.todayNoLessons), findsOneWidget);
+      expect(find.text(l10n.pathNotDownloaded), findsOneWidget);
+      expect(find.text(l10n.todayNoLessonsBody), findsNothing);
+    }
   });
 
   testWidgets('the badges say it above them', (tester) async {

@@ -17,6 +17,41 @@ String deckToDownloadText(AppLocalizations l10n, CourseDownload? download) =>
     ? l10n.pathDownloading
     : l10n.pathNotDownloaded;
 
+/// What is said of a [language] with nothing to learn on this device: that
+/// its lessons are still to download, where the course has some (#2441), or
+/// else that it has none (#2406). It follows the download.
+class NoLessonsText extends StatelessWidget {
+  const NoLessonsText({
+    super.key,
+    required this.language,
+    required this.builder,
+  });
+
+  final String language;
+  final Widget Function(BuildContext context, String text) builder;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final state = AppScope.of(context);
+    return ListenableBuilder(
+      listenable: Listenable.merge(<Listenable?>[state.deckDownloads]),
+      builder: (context, _) {
+        final native = state.courseNative(language);
+        final waiting =
+            native != null &&
+            state.decksToDownload(language, native).isNotEmpty;
+        return builder(
+          context,
+          waiting
+              ? deckToDownloadText(l10n, state.courseDownloadOf(language))
+              : l10n.todayNoLessonsBody,
+        );
+      },
+    );
+  }
+}
+
 /// Says that [language]'s course is still downloading, or that only part of
 /// it is here, with a button that fetches the rest (#2441). It sits above
 /// what scrolls on Today, Decks and the badges, and is nothing once the
