@@ -1,0 +1,32 @@
+schema: 1
+id: "ml-bn-market"
+kind: "layer"
+core: "ml-market"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ml-0233":
+    examples:
+      "മീൻ വേണം.":
+        bases: { "വേണം": "দরকার" }
+  "ml-0234":
+    examples:
+      "പച്ചക്കറി ചന്തയിൽ": { "native": "সবজি বাজারে আছে।" }
+      "പച്ചക്കറി വേണം.":
+        native: "সবজি লাগবে।"
+        bases: { "വേണം": "দরকার" }
+  "ml-0235":
+    examples:
+      "ഇറച്ചി വേണം.":
+        bases: { "വേണം": "দরকার" }
+  "ml-0238":
+    examples:
+      "ചന്ത എവിടെ?": { "native": "বাজারটা কোথায়?" }
+      "ചന്ത അകലെ.": { "native": "বাজারটা দূরে।" }
+  "ml-0239":
+    examples:
+      "പഴങ്ങൾ വേണം.":
+        native: "ফল লাগবে।"
+        bases: { "വേണം": "দরকার" }
+      "പഴങ്ങൾ എവിടെ?": { "native": "ফলগুলো কোথায়?" }

@@ -1,0 +1,29 @@
+schema: 1
+id: "ml-bn-grammar-differences"
+kind: "layer"
+core: "ml-grammar-differences"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "ml-0750":
+    examples:
+      "ഇത് മലയാളത്തിൽ എന്താണ്?":
+        bases: { "ഇത്": "এটা" }
+  "ml-0751":
+    examples:
+      "എനിക്ക് ഒരു ചായ വേണം.":
+        bases: { "ഒരു": "একটা" }
+      "വീട്ടിൽ ഒരു കുട്ടി ഉണ്ട്.":
+        bases: { "ഒരു": "একটা", "ഉണ്ട്": "আছে" }
+  "ml-0752":
+    examples:
+      "ഇത് എന്റെ വീട് ആണ്.":
+        bases: { "ഇത്": "এটা" }
+  "ml-0753":
+    examples:
+      "വീട്ടിൽ ചായ ഉണ്ട്.":
+        bases: { "ഉണ്ട്": "আছে" }
+  "ml-0758":
+    native: "এটা কি বাড়ি?"
+    bases: { "ഇത്": "এটা" }

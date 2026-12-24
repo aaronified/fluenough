@@ -1,0 +1,32 @@
+schema: 1
+id: "ml-hi-market"
+kind: "layer"
+core: "ml-market"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ml-0233":
+    examples:
+      "മീൻ വേണം.":
+        bases: { "വേണം": "चाहिए" }
+  "ml-0234":
+    examples:
+      "പച്ചക്കറി ചന്തയിൽ": { "native": "सब्ज़ियाँ बाज़ार में हैं।" }
+      "പച്ചക്കറി വേണം.":
+        native: "सब्ज़ी चाहिए।"
+        bases: { "വേണം": "चाहिए" }
+  "ml-0235":
+    examples:
+      "ഇറച്ചി വേണം.":
+        bases: { "വേണം": "चाहिए" }
+  "ml-0238":
+    examples:
+      "ചന്ത എവിടെ?": { "native": "बाज़ार कहाँ है?" }
+      "ചന്ത അകലെ.": { "native": "बाज़ार दूर है।" }
+  "ml-0239":
+    examples:
+      "പഴങ്ങൾ വേണം.":
+        native: "फल चाहिए।"
+        bases: { "വേണം": "चाहिए" }
+      "പഴങ്ങൾ എവിടെ?": { "native": "फल कहाँ हैं?" }

@@ -1,0 +1,29 @@
+schema: 1
+id: "ml-hi-grammar-differences"
+kind: "layer"
+core: "ml-grammar-differences"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "ml-0750":
+    examples:
+      "ഇത് മലയാളത്തിൽ എന്താണ്?":
+        bases: { "ഇത്": "यह" }
+  "ml-0751":
+    examples:
+      "എനിക്ക് ഒരു ചായ വേണം.":
+        bases: { "ഒരു": "एक" }
+      "വീട്ടിൽ ഒരു കുട്ടി ഉണ്ട്.":
+        bases: { "ഒരു": "एक", "ഉണ്ട്": "है" }
+  "ml-0752":
+    examples:
+      "ഇത് എന്റെ വീട് ആണ്.":
+        bases: { "ഇത്": "यह" }
+  "ml-0753":
+    examples:
+      "വീട്ടിൽ ചായ ഉണ്ട്.":
+        bases: { "ഉണ്ട്": "है" }
+  "ml-0758":
+    native: "क्या यह घर है?"
+    bases: { "ഇത്": "यह" }

@@ -1,0 +1,19 @@
+schema: 1
+id: "ml-hi-transport-sentences"
+kind: "layer"
+core: "ml-transport-sentences"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ml-3057":
+    bases: { "വേണോ": "चाहिए क्या" }
+  "ml-3058":
+    bases: { "ഉണ്ട്": "है क्या" }
+  "ml-3059":
+    bases: { "വേണം": "चाहिए" }
+    notes:
+      "n1": "\"को\" वाले प्रत्यय ക്ക് (kk) से पहले ഞാൻ (ñāṉ) का रूप എനിക്ക് (enikk) है; मूल बदलकर എന (ena) हो जाता है।"
+  "ml-3062":
+    confusables:
+      "w2": { "why": "സാവധാനം (sāvadhānaṁ) यानी धीरे, उल्टा।" }

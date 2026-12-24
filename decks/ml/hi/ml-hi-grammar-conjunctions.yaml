@@ -1,0 +1,18 @@
+schema: 1
+id: "ml-hi-grammar-conjunctions"
+kind: "layer"
+core: "ml-grammar-conjunctions"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "ml-0745":
+    examples:
+      "ചായ വേണം. കൂടാതെ ഒരു പഴവും വേണം.":
+        bases: { "ഒരു": "एक" }
+  "ml-0746":
+    examples:
+      "മഴ പെയ്യുന്നു. എങ്കിലും ഞാൻ പോകും.":
+        bases: { "മഴ": "बारिश" }
+      "വില കൂടുതലാണ്. എങ്കിലും ഇത് നല്ലതാണ്.":
+        bases: { "ഇത്": "यह" }
