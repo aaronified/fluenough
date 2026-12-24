@@ -5251,9 +5251,9 @@
   "@learnLearned": {
     "description": "Small notice after the second question of a new word is answered right, when both of its questions were right: the word is learned."
   },
-  "learnNotYet": "Not yet",
+  "learnNotYet": "Not right this time",
   "@learnNotYet": {
-    "description": "Small notice after a new word's question is missed: the word is not learned yet and will come back."
+    "description": "In the toast after a question of a lesson answered wrong: the word is not learnt yet and comes again"
   },
   "feedbackCorrect": "Correct",
   "@feedbackCorrect": {
@@ -7939,6 +7939,10 @@
         "example": "Aro"
       }
     }
+  },
+  "settingsDeleteWarningYours": "Deletes your review log for good. Export it first if you might want it back.",
+  "@settingsDeleteWarningYours": {
+    "description": "settingsDeleteWarning for the profile that has no name of its own, so that no name is put in the sentence"
   },
   "settingsProfileDeleted": "Profile deleted",
   "@settingsProfileDeleted": {
@@ -12095,9 +12099,9 @@
   "@settingsProfilesPrivacy": {
     "description": "A heading on Profiles and privacy above the PIN lock."
   },
-  "settingsProfilesAbout": "Profiles, and the PIN that locks one, come in 0.6.0 (#204).",
+  "settingsProfilesAbout": "Profiles and a PIN lock are coming.",
   "@settingsProfilesAbout": {
-    "description": "A line on Profiles and privacy."
+    "description": "On the Profiles page, under the rows that are not switched on yet: what is coming. No version and no date"
   },
   "settingsLogActionsLabel": "App log actions",
   "@settingsLogActionsLabel": {
@@ -12865,6 +12869,24 @@
       }
     }
   },
+  "voiceAppNote": "{app, select, google{Natural voices. Already on most phones; update it and download a language in its settings.} espeak{Robotic, but it covers every language here, small and fully offline.} voxsherpa{Natural-sounding voices that work offline; the model files are large. Choose it as the phone’s speech engine after installing.} sherpatts{Free and open source; it downloads each voice once, then works offline.} other{}}",
+  "@voiceAppNote": {
+    "description": "What a voice app offers, under its name on the Voices page. app is its id in assets/voice_apps.yaml; other is empty: an app not named here shows the file’s own English line",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceAppVoices": "{app, select, google{Google’s voices} espeak{eSpeak NG (robotic)} voxsherpa{Kokoro neural voices} sherpatts{Piper neural voices} other{}}",
+  "@voiceAppVoices": {
+    "description": "The voice family of a voice app, under its name on the Voices page. app as in voiceAppNote",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
   "voiceAppArm64": "64-bit ARM phones only",
   "@voiceAppArm64": {
     "description": "Requirement shown under a voice app: it runs only on phones with a 64-bit ARM processor (arm64), which most phones made since 2017 have."
@@ -13467,7 +13489,7 @@
   "@progressLevelB1": {
     "description": "The third level a course's path reaches."
   },
-  "progressLevelNone": "None yet",
+  "progressLevelNone": "No level yet",
   "@progressLevelNone": {
     "description": "The Level tile before the first level, A1, is reached."
   },

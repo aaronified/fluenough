@@ -89,9 +89,10 @@ class ProfilesPrivacyPage extends StatelessWidget {
                 GroupedTile(
                   leading: const Icon(Icons.delete_outline),
                   title: l10n.settingsDeleteProfile,
-                  subtitle: l10n.settingsDeleteWarning(
-                    state.currentProfile.name ?? l10n.commonUnnamedProfile,
-                  ),
+                  subtitle: switch (state.currentProfile.name) {
+                    final name? => l10n.settingsDeleteWarning(name),
+                    null => l10n.settingsDeleteWarningYours,
+                  },
                   titleColor: scheme.error,
                   feature: Feature.deleteProfile,
                 ),

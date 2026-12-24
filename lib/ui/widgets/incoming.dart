@@ -48,8 +48,6 @@ class IncomingBadge extends StatelessWidget {
         AppLocalizations.of(context)!.incomingBadge,
         style: Theme.of(context).textTheme.badge
             .copyWith(color: scheme.onSurfaceVariant),
-        softWrap: false,
-        overflow: TextOverflow.fade,
       ),
     );
   }

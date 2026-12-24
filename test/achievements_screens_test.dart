@@ -405,7 +405,8 @@ void main() {
           find.text(l10n.achvEarnedOn(achievementDate(l10n, day))),
           findsOneWidget,
         );
-        expect(find.text(l10n.achvHowWords('100')), findsOneWidget);
+        expect(find.text(l10n.achvDoneWords('100')), findsOneWidget);
+        expect(find.text(l10n.achvHowWords('100')), findsNothing);
         expect(find.text(l10n.achvFewWords), findsOneWidget);
         // The words are the course's own, in their script.
         expect(find.text('मैं'), findsOneWidget);
@@ -694,7 +695,13 @@ void main() {
         ),
         findsOneWidget,
       );
-      expect(find.text(report.earned.last.def.how(l10n)), findsOneWidget);
+      // What was done, not what to do: the badge is already earned.
+      final latest = report.earned.last;
+      expect(
+        find.text(latest.def.done(l10n, cards: latest.need)),
+        findsOneWidget,
+      );
+      expect(find.text(latest.def.how(l10n)), findsNothing);
     });
 
     testWidgets('is not there before the first badge', (tester) async {

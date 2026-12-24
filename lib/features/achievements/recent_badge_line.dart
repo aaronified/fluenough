@@ -151,7 +151,7 @@ class RecentBadgeLine extends StatelessWidget {
                               ),
                             ),
                             Text(
-                              latest.def.how(l10n),
+                              latest.def.done(l10n, cards: latest.need),
                               style: theme.textTheme.bodySmall!.copyWith(
                                 color: scheme.onSurfaceVariant,
                               ),

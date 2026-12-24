@@ -13,6 +13,7 @@ import '../../ui/skill_visuals.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/theme.dart';
+import '../decks/path_parts.dart' show joinParts;
 import 'adjust_section.dart';
 import 'settings_controls.dart';
 import 'settings_section_page.dart';
@@ -132,8 +133,15 @@ class ActivitiesPage extends StatelessWidget {
     );
   }
 
+  /// A row of its own under a skill's switch, set in from it (#2510).
+  static Widget _under(IconData icon) => Padding(
+    padding: const EdgeInsetsDirectional.only(start: 24),
+    child: Icon(icon),
+  );
+
   /// What a pausable skill adds while it is on: the pause, and the
-  /// languages it is asked in.
+  /// languages it is asked in. Both are set in under the skill's switch and
+  /// name it, so that they are not read as holding for every activity.
   List<Widget> _pause(BuildContext context, AppState state, Skill skill) {
     final l10n = AppLocalizations.of(context)!;
     final settings = state.settings;
@@ -146,11 +154,12 @@ class ActivitiesPage extends StatelessWidget {
       if (settings.pausedUntil(skill) case final until?
           when until.isAfter(state.now()))
         GroupedTile(
-          leading: const Icon(Icons.timer_outlined),
+          leading: _under(Icons.timer_outlined),
           title: l10n.settingsPausedUntil(
             MaterialLocalizations.of(context)
                 .formatTimeOfDay(TimeOfDay.fromDateTime(until)),
           ),
+          subtitle: skill.settingsLabel(l10n),
           trailing: TextButton(
             onPressed: () => settings.resume(skill),
             child: Text(l10n.settingsResume),
@@ -158,17 +167,21 @@ class ActivitiesPage extends StatelessWidget {
         )
       else
         GroupedTile(
-          leading: const Icon(Icons.timer_outlined),
+          leading: _under(Icons.timer_outlined),
           title: l10n.cantNowPause,
+          subtitle: skill.settingsLabel(l10n),
           onTap: () => settings.pause(
             skill,
             until: state.now().add(const Duration(hours: 1)),
           ),
         ),
       GroupedTile(
-        leading: const Icon(Icons.translate),
+        leading: _under(Icons.translate),
         title: l10n.settingsSkillLanguages,
-        subtitle: _offForLine(l10n, state, skill),
+        subtitle: joinParts(l10n, <String>[
+          skill.settingsLabel(l10n),
+          _offForLine(l10n, state, skill),
+        ]),
         trailing: const Icon(Icons.chevron_right),
         onTap: () => _chooseLanguages(context, state, skill),
       ),

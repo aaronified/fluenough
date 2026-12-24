@@ -88,6 +88,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Other meanings only when they add something.** A card no longer repeats its own meaning in other words, and a tip about a similar word is shown whole.
 - **Put the words in order more easily.** The app says when you will not need every tile, and keeps the tiles you have left in view.
 - **Easier to read in dark and high contrast.** Chosen filters and buttons that are off now have labels you can read.
+- **Checking decks is harder to get wrong.** Your latest answer on a card is the one that counts, a suggestion you are typing is not lost by a stray swipe, and grey buttons say what is missing.
+- **Daily questions ask only what is new.** Cards you have already marked are not asked again, and a No asks what is wrong.
+- **Checking decks has a clearer name.** The Reviewing setting is now called Checking decks, so it is not mistaken for reviewing your words.
+- **Tags in your language.** The tags on Progress and the tabs in Search now have names in the app's language.
+- **Voice apps explained in your language.** The Voices page describes each voice app in the app's language.
+- **Pause and Languages say what they are for.** In Activities and memory they sit under the skill they belong to and name it.
+- **Earned badges say what you did.** They no longer tell you how to earn what you already have.
+- **Clearer words in the app's Indian languages.** Practice types, the daily goal, streaks, the wrong-answer message and several buttons read more naturally in Hindi, Bengali, Gujarati, Tamil and Telugu.
 
 ## [0.15.6] - 2026-12-13
 

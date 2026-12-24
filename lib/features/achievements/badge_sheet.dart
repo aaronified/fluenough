@@ -182,7 +182,9 @@ class BadgeSheet extends StatelessWidget {
               ),
             const SizedBox(height: 6),
             Text(
-              def.how(l10n),
+              shown == BadgeShown.earned
+                  ? def.done(l10n, cards: result.need)
+                  : def.how(l10n),
               style: theme.textTheme.bodyMedium!.copyWith(
                 color: scheme.onSurfaceVariant,
               ),
