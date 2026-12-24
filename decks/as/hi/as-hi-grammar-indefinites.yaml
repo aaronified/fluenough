@@ -1,0 +1,22 @@
+schema: 1
+id: "as-hi-grammar-indefinites"
+kind: "layer"
+core: "as-grammar-indefinites"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "कोई, कुछ, कहीं"
+description: "सवाल के शब्दों से असमिया में कोई, कुछ या कहीं कैसे कहते हैं: কোন (kun), কি (ki), ক'ত (kot), কেতিয়া (ketiyā) में -বা (-bā) लगता है, और कोई नहीं या कुछ नहीं के लिए নাই (nāi)। सिर्फ़ पहले सीखे सवाल के शब्द। अभी तक असमिया बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "कोई, कुछ, कहीं"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "some one (positive): -বা (-bā)": "कोई या कुछ"
+    "none (negative)": "कोई नहीं या कुछ नहीं (इनकार)"
+  entries:
+    "kon": "कौन"
+    "ki": "क्या"
+    "kot": "कहाँ"
+    "ketiya": "कब"
+  notes: "सवाल के शब्द में -বা (-bā) लगाने से कोई, कुछ या कहीं का मतलब बनता है: কোনোবা আহিছে (konobā āhise), कोई आया है। इनकार में सवाल का शब्द নাই (nāi) के साथ आता है: কোনেও নাই (koneu nāi), कोई नहीं है; একো নাই (eko nāi), कुछ नहीं है।"

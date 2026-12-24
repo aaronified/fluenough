@@ -1,0 +1,28 @@
+schema: 1
+id: "as-bn-grammar-conjunctive"
+kind: "layer"
+core: "as-grammar-conjunctive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "একটার পর একটা কাজ: জোড়ার রূপ"
+description: "অসমিয়ায় এক দমে কাজ কীভাবে জোড়ে: ক্রিয়া জোড়ার রূপে, যেমন উঠি (uthi), খাই (khāi) বা গৈ (goi), তারপর পরের ক্রিয়া, বাংলার 'উঠে, খেয়ে, গিয়ে'-র মতো। শুধু আগে শেখা ক্রিয়া। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "একটার পর একটা কাজ: জোড়ার রূপ"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "joining form": "জোড়ার রূপ (করে)"
+    "chained: the first action, then another": "পরপর দুটো কাজ (যেমন উঠে খাওয়া)"
+  entries:
+    "uta": "ওঠা"
+    "khua": "খাওয়া"
+    "dhua": "ধোয়া"
+    "zua": "যাওয়া"
+    "aha": "আসা"
+    "kora": "করা"
+    "loa": "নেওয়া"
+    "diya": "দেওয়া"
+    "porha": "পড়া"
+    "xua": "শোয়া; ঘুমোনো"
+  notes: "জোড়ার রূপ পরপর হওয়া দুটো কাজের প্রথমটা বলে: উঠি খাওঁ (uthi khāum̐), উঠে খাই। দ্বিতীয় ক্রিয়া সাধারণ বিভক্তি নেয়। যোৱা (zuwā), যাওয়া, ক্রিয়ার জোড়ার রূপ গৈ (goi): গৈ খাওঁ (goi khāum̐), গিয়ে খাই।"

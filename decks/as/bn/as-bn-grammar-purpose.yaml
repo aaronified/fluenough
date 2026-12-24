@@ -1,0 +1,26 @@
+schema: 1
+id: "as-bn-grammar-purpose"
+kind: "layer"
+core: "as-grammar-purpose"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জন্য: কোনও কাজের উদ্দেশ্য"
+description: "কেউ কেন কিছু করে, অসমিয়ায় তা কীভাবে বলে: ক্রিয়ায় -বৰ (-bôr) বসে, তারপর বাবে (bābe), জন্য, বা -বৰ কাৰণে (kārône), কারণে। শুধু আগে শেখা ক্রিয়া। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "জন্য: কোনও কাজের উদ্দেশ্য"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "for the purpose: -বৰ বাবে (-bôr bābe)": "জন্য (উদ্দেশ্য)"
+    "for the reason: -বৰ কাৰণে (-bôr kārône)": "কারণে"
+  entries:
+    "khua": "খাওয়া"
+    "zua": "যাওয়া"
+    "kora": "করা"
+    "aha": "আসা"
+    "porha": "পড়া"
+    "xika": "শেখা"
+    "kina": "কেনা"
+    "xua": "শোয়া; ঘুমোনো"
+  notes: "'কেন' বোঝাতে ক্রিয়ায় -বৰ (-bôr) বসে, তারপর বাবে (bābe), জন্য, বা কাৰণে (kārône), কারণে: মই পঢ়িবৰ বাবে যাওঁ (moi pôrhibôr bābe zāum̐), পড়ার জন্য যাই। ক্রিয়ার মূল ভবিষ্যতের মতো বদলায়: যোৱা (zuwā), যাওয়া, হয় যাবৰ (zābôr), আর কিনা (kinā), কেনা, হয় কিনিবৰ (kinibôr)।"

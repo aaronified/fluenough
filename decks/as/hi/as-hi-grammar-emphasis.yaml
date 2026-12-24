@@ -1,0 +1,23 @@
+schema: 1
+id: "as-hi-grammar-emphasis"
+kind: "layer"
+core: "as-grammar-emphasis"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "बहुत, सचमुच, एकदम: विशेषण पर ज़ोर"
+description: "असमिया में विशेषण पर ज़ोर कैसे देते हैं: उसके आगे অতি (ôti), बहुत, या সঁচাকৈ (sôm̐sākôi), सचमुच, या একেবাৰে (ekebāre), एकदम, रखिए। सिर्फ़ पहले सीखे विशेषण। अभी तक असमिया बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "बहुत, सचमुच, एकदम: विशेषण पर ज़ोर"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "very: অতি (ôti) before the adjective": "बहुत (ôti)"
+    "really: সঁচাকৈ (sôm̐sākôi) before the adjective": "सचमुच (sôm̐sākôi)"
+  entries:
+    "dangor": "बड़ा (उम्र में भी)"
+    "bhal": "अच्छा"
+    "soru": "छोटा (उम्र में भी)"
+    "beya": "बुरा; ख़राब"
+    "dighol": "लंबा"
+  notes: "विशेषण पर ज़ोर देने के लिए उसके आगे क्रियाविशेषण रखिए: অতি ভাল (ôti bhāl), बहुत अच्छा; সঁচাকৈ ডাঙৰ (sôm̐sākôi dāṅôr), सचमुच बड़ा; একেবাৰে বেয়া (ekebāre beyā), एकदम बुरा। विशेषण ख़ुद नहीं बदलता।"

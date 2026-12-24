@@ -1,0 +1,23 @@
+schema: 1
+id: "as-bn-grammar-relative"
+kind: "layer"
+core: "as-grammar-relative"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "যে … সে: সম্বন্ধ উপবাক্য"
+description: "অসমিয়ায় উপবাক্য কীভাবে বিশেষ্যের সঙ্গে জোড়ে: যি (zi), যে, বসে বিশেষ্যের আগে, আর তার জবাব সেইজন (seizôn) বা সেইটো (seitu), সে বা সেটা, বাংলার 'যে … সে'-র মতো। শুধু আগে শেখা বিশেষ্য। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "যে … সে: সম্বন্ধ উপবাক্য"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "relative: যি (zi), who or which": "যে; যা"
+    "correlative: সেইজন or সেইটো (sei-), that one": "সে; সেটা (যার কথা হচ্ছে)"
+  entries:
+    "manuh": "মানুষ"
+    "kitap": "বই"
+    "ghor": "ঘর; বাড়ি"
+    "bazar": "বাজার"
+    "bas": "বাস"
+  notes: "যি (zi), যে, বসে সেই বিশেষ্যের আগে যার কথা বলছে, আর যার কথা হচ্ছে সে মানুষ হলে সেইজন (seizôn), জিনিস হলে সেইটো (seitu)। বাক্যে আগে 'যে'-র অংশ, তারপর তার জবাব: যি কিতাপ ভাল (zi kitāp bhāl), যে বইটা ভালো; সেইটো কিনোঁ (seitu kinum̐), সেটা কিনি।"
