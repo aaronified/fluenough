@@ -17,11 +17,11 @@ recommendations:
     creator: ["mai-phani-majumdar"]
     year: 1965
     level: "B1"
-    briefing: { en: "A Maithili film directed by Phani Majumdar, the first feature film in the Maithili language. It is based on the novel Kanyadaan by Hari Mohan Jha, and its dialogues were written by the Hindi writer Phanishwar Nath Renu." }
+    briefing: { en: "A Maithili film directed by Phani Majumdar, the first feature film in the Maithili language. It is based on the novel Kanyadaan by Hari Mohan Jha, and its dialogues were written by the Hindi writer Phanishwar Nath Renu.", hi: "फणी मजुमदार की मैथिली फ़िल्म, मैथिली भाषा की पहली फ़ीचर फ़िल्म। यह हरिमोहन झा के उपन्यास कन्यादान पर बनी है, और इसके संवाद हिंदी लेखक फणीश्वर नाथ रेणु ने लिखे।", bn: "ফণী মজুমদারের পরিচালনায় মৈথিলী ছবি, মৈথিলী ভাষার প্রথম কাহিনিচিত্র। হরিমোহন ঝা-র উপন্যাস কন্যাদান থেকে তৈরি, সংলাপ লিখেছেন হিন্দি লেখক ফণীশ্বরনাথ রেণু।" }
     questions:
-      - { id: "q1", prompt: { en: "What is special about this film in Maithili?" }, options: { en: ["It was the first feature film in the language", "It was the first film shot abroad", "It was the first film with songs"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who directed it?" }, options: { en: ["Nitin Chandra", "Phani Majumdar", "Arjun Hingorani"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Whose novel is the film based on?" }, options: { en: ["Rajkamal Choudhary", "Nagarjun", "Hari Mohan Jha"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What is special about this film in Maithili?", hi: "मैथिली में इस फ़िल्म की क्या ख़ास बात है?", bn: "মৈথিলীতে এই ছবিটার বিশেষত্ব কী?" }, options: { en: ["It was the first feature film in the language", "It was the first film shot abroad", "It was the first film with songs"], hi: ["यह इस भाषा की पहली फ़ीचर फ़िल्म थी", "यह विदेश में शूट हुई पहली फ़िल्म थी", "यह गानों वाली पहली फ़िल्म थी"], bn: ["এটা এই ভাষার প্রথম কাহিনিচিত্র", "এটা বিদেশে শুটিং হওয়া প্রথম ছবি", "এটা গান দেওয়া প্রথম ছবি"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who directed it?", hi: "इसका निर्देशन किसने किया?", bn: "এটা কে পরিচালনা করেছেন?" }, options: { en: ["Nitin Chandra", "Phani Majumdar", "Arjun Hingorani"], hi: ["नितिन चंद्रा", "फणी मजुमदार", "अर्जुन हिंगोरानी"], bn: ["নীতিন চন্দ্রা", "ফণী মজুমদার", "অর্জুন হিঙ্গোরানি"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Whose novel is the film based on?", hi: "फ़िल्म किसके उपन्यास पर बनी है?", bn: "ছবিটা কার উপন্যাস থেকে তৈরি?" }, options: { en: ["Rajkamal Choudhary", "Nagarjun", "Hari Mohan Jha"], hi: ["राजकमल चौधरी", "नागार्जुन", "हरिमोहन झा"], bn: ["রাজকমল চৌধুরী", "নাগার্জুন", "হরিমোহন ঝা"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Rajkamal_Choudhary
   - id: "mai-rec-ekta-champakali-ekta-vishdhar"
@@ -31,9 +31,9 @@ recommendations:
     year: 1983
     level: "B2"
     script: "devanagari"
-    briefing: { en: "A collection of the Maithili work of Rajkamal Choudhary, edited by Taranand Viyogi and published in 1983, after his death. Its title story attacks a social problem of Mithila: young women who are forcibly married to an unequal match." }
+    briefing: { en: "A collection of the Maithili work of Rajkamal Choudhary, edited by Taranand Viyogi and published in 1983, after his death. Its title story attacks a social problem of Mithila: young women who are forcibly married to an unequal match.", hi: "राजकमल चौधरी की मैथिली रचनाओं का संग्रह, जिसका संपादन तारानंद वियोगी ने किया और जो 1983 में, उनके निधन के बाद, छपा। शीर्षक कहानी मिथिला की एक सामाजिक बुराई पर चोट करती है: लड़कियों की ज़बरदस्ती बेमेल शादी।", bn: "রাজকমল চৌধুরীর মৈথিলী লেখার সংকলন, সম্পাদনা তারানন্দ বিয়োগী, প্রকাশিত 1983 সালে, লেখকের মৃত্যুর পরে। নাম-গল্পটা মিথিলার একটা সামাজিক সমস্যাকে আঘাত করে: জোর করে মেয়েদের বেমানান বিয়ে দেওয়া।" }
     questions:
-      - { id: "q1", prompt: { en: "Who edited the collection?" }, options: { en: ["Taranand Viyogi", "Mohan Bhardwaj", "Madhusudan Choudhary"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "In which year was it published?" }, options: { en: ["1958", "1983", "1967"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What social problem does the title story attack?" }, options: { en: ["Floods in the village", "Leaving the village for the city", "Women forced into an unequal marriage"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who edited the collection?", hi: "संग्रह का संपादन किसने किया?", bn: "সংকলনটা কে সম্পাদনা করেছেন?" }, options: { en: ["Taranand Viyogi", "Mohan Bhardwaj", "Madhusudan Choudhary"], hi: ["तारानंद वियोगी", "मोहन भारद्वाज", "मधुसूदन चौधरी"], bn: ["তারানন্দ বিয়োগী", "মোহন ভরদ্বাজ", "মধুসূদন চৌধুরী"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it published?", hi: "यह किस साल छपा?", bn: "এটা কোন সালে প্রকাশিত হয়?" }, options: { en: ["1958", "1983", "1967"], hi: ["1958", "1983", "1967"], bn: ["1958", "1983", "1967"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What social problem does the title story attack?", hi: "शीर्षक कहानी किस सामाजिक बुराई पर चोट करती है?", bn: "নাম-গল্পটা কোন সামাজিক সমস্যাকে আঘাত করে?" }, options: { en: ["Floods in the village", "Leaving the village for the city", "Women forced into an unequal marriage"], hi: ["गाँव में बाढ़", "गाँव छोड़कर शहर जाना", "औरतों की ज़बरदस्ती बेमेल शादी"], bn: ["গ্রামে বন্যা", "গ্রাম ছেড়ে শহরে যাওয়া", "মেয়েদের জোর করে বেমানান বিয়ে"] }, answer: 3 }
     tags: ["unreviewed"]
