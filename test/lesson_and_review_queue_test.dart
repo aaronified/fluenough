@@ -1450,16 +1450,12 @@ cards:
     });
 
     group('aksharas', () {
-      test('a line breaks only between aksharas, never inside one', () {
+      test('a word splits between its aksharas, never inside one', () {
         expect(aksharasOf('తాగుతుంది'), ['తా', 'గు', 'తుం', 'ది']);
         expect(aksharasOf('చూస్తాడు'), ['చూ', 'స్తా', 'డు']);
         expect(aksharasOf('क्षत्रिय'), ['क्ष', 'त्रि', 'य']);
         expect(aksharasOf('আপনি'), ['আ', 'প', 'নি']);
         expect(aksharasOf('తాగుతుంది').join(), 'తాగుతుంది');
-        expect(breakableWord('తాగుతుంది'), 'తా​గు​తుం​ది');
-        // Short words, and text with spaces, are left as they are.
-        expect(breakableWord('తాగు'), 'తాగు');
-        expect(breakableWord('ఇంటి నుంచి'), 'ఇంటి నుంచి');
       });
     });
   });

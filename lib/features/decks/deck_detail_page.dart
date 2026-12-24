@@ -26,6 +26,8 @@ import '../../ui/widgets/content_report.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/widgets/whole_words.dart';
+import '../../ui/widgets/word_and_meaning.dart';
 import 'deck_content.dart';
 import 'deck_facts.dart';
 import 'passage_preview.dart';
@@ -494,48 +496,38 @@ class _WordRow extends StatelessWidget {
             decoration: BoxDecoration(
               border: Border(top: BorderSide(color: scheme.outlineVariant)),
             ),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: <Widget>[
-                      TargetText(
-                        card.target,
-                        language: language,
-                        fontSize: 20,
-                        fontWeight: FontWeight.w500,
-                        textAlign: TextAlign.start,
-                        card: card,
-                      ),
-                      if (reading != null)
-                        ReadingText(
-                          reading,
-                          swapped: lines.swapped,
-                          style: theme.textTheme.bodySmall!.copyWith(
-                            color: scheme.onSurfaceVariant,
-                          ),
-                        ),
-                    ],
+            child: WordAndMeaning(
+              word: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  TargetText(
+                    card.target,
+                    language: language,
+                    fontSize: 20,
+                    fontWeight: FontWeight.w500,
+                    textAlign: listTextAlign(context),
+                    card: card,
                   ),
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    spacing: 4,
-                    children: <Widget>[
-                      Text(
-                        card.native,
-                        textAlign: TextAlign.start,
-                        style: theme.textTheme.bodyMedium,
+                  if (reading != null)
+                    ReadingText(
+                      reading,
+                      swapped: lines.swapped,
+                      style: theme.textTheme.bodySmall!.copyWith(
+                        color: scheme.onSurfaceVariant,
                       ),
-                      MasteryChip(mastery: mastery, untaught: untaught),
-                    ],
+                    ),
+                ],
+              ),
+              meaning: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                spacing: 4,
+                children: <Widget>[
+                  WholeWords(
+                    child: Text(card.native, style: theme.textTheme.bodyMedium),
                   ),
-                ),
-              ],
+                  MasteryChip(mastery: mastery, untaught: untaught),
+                ],
+              ),
             ),
           ),
         ),

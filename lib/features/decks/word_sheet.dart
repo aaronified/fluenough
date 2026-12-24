@@ -16,6 +16,7 @@ import '../../ui/widgets/ipa_line.dart';
 import '../../ui/widgets/content_report.dart';
 import '../../ui/widgets/speaker.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/theme.dart';
 import '../culture/creator_sheet.dart';
 import '../culture/culture_parts.dart';
 import '../drill/ipa_examples.dart';
@@ -188,19 +189,17 @@ class WordSheet extends StatelessWidget {
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
-                // One line: a word too wide for the sheet shrinks to fit.
-                FittedBox(
-                  fit: BoxFit.scaleDown,
-                  alignment: AlignmentDirectional.centerStart,
-                  child: TargetText(
-                    card.target,
-                    language: language,
-                    fontSize: 52,
-                    fontWeight: FontWeight.w500,
-                    textAlign: TextAlign.start,
-                    card: card,
-                    semanticLabel: card.native,
-                  ),
+                // A word too wide for the sheet shrinks to fit; a phrase is
+                // set smaller and wraps, never squeezed onto one line
+                // (#2454).
+                TargetText(
+                  card.target,
+                  language: language,
+                  fontSize: TargetSizes.forLength(card.target, 52),
+                  fontWeight: FontWeight.w500,
+                  textAlign: listTextAlign(context),
+                  card: card,
+                  semanticLabel: card.native,
                 ),
                 if (reading != null)
                   ReadingWithInfo(

@@ -36,7 +36,23 @@ class TeachSwipe extends StatefulWidget {
     this.onBack,
     this.enabled = true,
     this.pinned = false,
+    this.atFoot = false,
+    this.intro = true,
   });
+
+  /// Whether the chevrons stand at the foot of the screen, in the room the
+  /// caller leaves there ([tabRoom] at the sides of a foot, [tabStrip] under
+  /// a card without one); else halfway up its edges.
+  final bool atFoot;
+
+  /// Whether the chevrons show for a moment as the card appears.
+  final bool intro;
+
+  /// The room at the side of a foot for a chevron: its 48 and a gap.
+  static const double tabRoom = 56;
+
+  /// The height of a strip that holds the chevrons and nothing else.
+  static const double tabStrip = 64;
 
   /// Whether the chevrons stay in view while [enabled], instead of showing
   /// for a second as the card is swiped: the drill has no Continue button,
@@ -93,7 +109,7 @@ class _TeachSwipeState extends State<TeachSwipe> with TickerProviderStateMixin {
   void initState() {
     super.initState();
     _spring.addListener(() => setState(() => _dx = _spring.value));
-    if (widget.enabled) _intro();
+    if (widget.enabled && widget.intro) _intro();
   }
 
   /// The intro: shown for 1 s as the card first appears, or as swiping is
@@ -108,7 +124,7 @@ class _TeachSwipeState extends State<TeachSwipe> with TickerProviderStateMixin {
     super.didUpdateWidget(oldWidget);
     if (widget.enabled == oldWidget.enabled) return;
     if (widget.enabled) {
-      _intro();
+      if (widget.intro) _intro();
     } else {
       _hideTimer?.cancel();
       _chevronsShown = false;
@@ -260,6 +276,7 @@ class _TeachSwipeState extends State<TeachSwipe> with TickerProviderStateMixin {
             if (widget.enabled && widget.onBack != null)
               _Chevron(
                 next: false,
+                atFoot: widget.atFoot,
                 shown: _chevronsShown || widget.pinned,
                 label: l10n.drillPreviousCard,
                 onTap: () => _tapped(-1),
@@ -267,6 +284,7 @@ class _TeachSwipeState extends State<TeachSwipe> with TickerProviderStateMixin {
             if (widget.enabled)
               _Chevron(
                 next: true,
+                atFoot: widget.atFoot,
                 shown: _chevronsShown || widget.pinned,
                 label: l10n.drillNextCard,
                 onTap: () => _tapped(1),
@@ -284,6 +302,7 @@ class _TeachSwipeState extends State<TeachSwipe> with TickerProviderStateMixin {
 class _Chevron extends StatelessWidget {
   const _Chevron({
     required this.next,
+    required this.atFoot,
     required this.shown,
     required this.label,
     required this.onTap,
@@ -291,6 +310,7 @@ class _Chevron extends StatelessWidget {
 
   /// Whether it is the chevron to the next card, on the end edge.
   final bool next;
+  final bool atFoot;
   final bool shown;
   final String label;
   final VoidCallback onTap;
@@ -303,11 +323,10 @@ class _Chevron extends StatelessWidget {
       start: 0,
       end: 0,
       top: 0,
-      bottom: 0,
+      // As high as the foot's own padding.
+      bottom: atFoot ? 20 : 0,
       child: Align(
-        alignment: next
-            ? AlignmentDirectional.centerEnd
-            : AlignmentDirectional.centerStart,
+        alignment: AlignmentDirectional(next ? 1 : -1, atFoot ? 1 : 0),
         child: AnimatedOpacity(
           opacity: shown ? 0.92 : 0,
           duration: const Duration(milliseconds: 150),

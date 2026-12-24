@@ -5,6 +5,7 @@ import '../../app/app_state.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/expressive_shape.dart';
+import '../../ui/widgets/whole_words.dart';
 import 'path_model.dart';
 import 'word_mastery.dart';
 
@@ -132,11 +133,13 @@ class Pill extends StatelessWidget {
     child: Center(
       widthFactor: 1,
       heightFactor: 1,
-      child: Text(
-        text,
-        textAlign: TextAlign.center,
-        style: Theme.of(context).textTheme.labelMedium!
-            .copyWith(color: foreground, fontWeight: FontWeight.w700),
+      child: WholeWords(
+        child: Text(
+          text,
+          textAlign: TextAlign.center,
+          style: Theme.of(context).textTheme.labelMedium!
+              .copyWith(color: foreground, fontWeight: FontWeight.w700),
+        ),
       ),
     ),
   );

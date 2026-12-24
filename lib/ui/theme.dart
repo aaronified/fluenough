@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../app/settings.dart';
@@ -500,7 +502,9 @@ abstract final class AppButtonStyles {
 }
 
 /// How large to draw a card's target text, from the design: 96 for one or two
-/// characters, 64 up to five, 48 beyond, times the learner's card text scale.
+/// characters, 64 up to five, 48 beyond, times the learner's card text scale;
+/// a phrase is drawn smaller, 36, and a sentence 28, so that the answers under
+/// it stay on the screen (#2453).
 abstract final class TargetSizes {
   static double forText(String text, {double scale = 1.0}) {
     final graphemes = text.characters.length;
@@ -509,8 +513,24 @@ abstract final class TargetSizes {
         : graphemes <= 5
         ? 64.0
         : 48.0;
-    return base * scale;
+    return forLength(text, base) * scale;
   }
+
+  /// [size], the size [text] would have as a word, or the smaller size of a
+  /// phrase or a sentence where [text] is one: a prompt, a reading or a
+  /// meaning on a card.
+  static double forLength(String text, double size) {
+    // A character of a script written without spaces is as wide as two
+    // letters, and says as much.
+    final length = text.characters.length + _wide.allMatches(text).length;
+    if (length > 28) return math.min(size, 28);
+    final word = !text.trim().contains(RegExp(r'\s')) && length <= 20;
+    return length > 14 && !word ? math.min(size, 36) : size;
+  }
+
+  static final RegExp _wide = RegExp(
+    '[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af]',
+  );
 
   /// Line height for left-to-right scripts.
   static const double ltrHeight = 1.25;

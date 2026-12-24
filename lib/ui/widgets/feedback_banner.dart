@@ -29,6 +29,21 @@ enum FeedbackKind {
   locked,
 }
 
+/// A line the banner under this adds to its verdict: "Learned", when the
+/// answer was the one that did it (#2456). Part of the banner, it covers
+/// nothing and goes with its own card.
+class FeedbackNote extends InheritedWidget {
+  const FeedbackNote({super.key, required this.note, required super.child});
+
+  final String? note;
+
+  static String? _of(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<FeedbackNote>()?.note;
+
+  @override
+  bool updateShouldNotify(FeedbackNote old) => note != old.note;
+}
+
 /// The status panel at the foot of a drill once an answer is in: a bold
 /// [title] ("Right, but mind the accent") and an optional [detail] ("You
 /// typed “el nino”. Written: el niño").
@@ -179,6 +194,23 @@ class _FeedbackBannerState extends State<FeedbackBanner> {
                           ? TextDirection.rtl
                           : null,
                       style: theme.textTheme.bodyMedium!.copyWith(color: fg),
+                    ),
+                  ],
+                  if (FeedbackNote._of(context) case final note?) ...<Widget>[
+                    const SizedBox(height: 2),
+                    Row(
+                      children: <Widget>[
+                        Icon(Icons.star, size: 16, color: fg),
+                        const SizedBox(width: 4),
+                        Expanded(
+                          child: Text(
+                            note,
+                            style: theme.textTheme.labelLarge!.copyWith(
+                              color: fg,
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
                   ],
                 ],

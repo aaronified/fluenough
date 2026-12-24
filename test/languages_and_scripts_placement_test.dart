@@ -307,12 +307,9 @@ Future<void> placeAll(
   expect(words, greaterThan(0), reason: 'placement asked a word');
 }
 
-/// The [word] on screen as written: a long word on a drill card is drawn
-/// with breaks between its aksharas (#515), and keeps the word as its
-/// semantics label.
-Finder shownWord(String word) => find.byWidgetPredicate(
-  (w) => w is Text && (w.data == word || w.semanticsLabel == word),
-);
+/// The [word] on screen as written.
+Finder shownWord(String word) =>
+    find.byWidgetPredicate((w) => w is Text && w.data == word);
 
 Future<void> pumpPlacement(WidgetTester tester, AppState state) async {
   usePhone(tester);

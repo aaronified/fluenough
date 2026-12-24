@@ -43,6 +43,8 @@ import 'word_mastery.dart';
 import 'word_sheet.dart';
 import '../../ui/card_text_scale.dart';
 import '../../ui/widgets/ipa_line.dart';
+import '../../ui/widgets/whole_words.dart';
+import '../../ui/widgets/word_and_meaning.dart';
 
 /// A unit of a course's path (the owner's design): its level and number,
 /// its name and description, how many of its words and rules are known and
@@ -726,18 +728,20 @@ class CardRow extends StatelessWidget {
       card.target,
       language: language,
       fontSize: sentence ? 17 : 20,
-      textAlign: TextAlign.start,
+      textAlign: listTextAlign(context),
       color: closed ? muted : null,
       card: card,
     );
     final meaning = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
-        Text(
-          card.native,
-          style: theme.textTheme.bodyMedium!.copyWith(
-            fontWeight: FontWeight.w700,
-            color: closed ? muted : null,
+        WholeWords(
+          child: Text(
+            card.native,
+            style: theme.textTheme.bodyMedium!.copyWith(
+              fontWeight: FontWeight.w700,
+              color: closed ? muted : null,
+            ),
           ),
         ),
         if (reading != null)
@@ -777,7 +781,7 @@ class CardRow extends StatelessWidget {
             child: Padding(
               padding: const EdgeInsetsDirectional.fromSTEB(16, 10, 12, 10),
               // A sentence takes the row's width over its meaning; a word
-              // sits beside it.
+              // sits beside it where both have room for their words.
               child: sentence
                   ? Row(
                       children: <Widget>[
@@ -797,24 +801,25 @@ class CardRow extends StatelessWidget {
                         ],
                       ],
                     )
-                  : Row(
-                      children: <Widget>[
-                        Expanded(flex: 4, child: target),
-                        const SizedBox(width: 10),
-                        Expanded(flex: 5, child: meaning),
-                        if (status != null) ...<Widget>[
-                          const SizedBox(width: 8),
-                          // A slot as wide for every row, so the meaning
-                          // column starts at the same x whatever the mark.
-                          ConstrainedBox(
-                            constraints: const BoxConstraints(minWidth: 96),
-                            child: Align(
-                              alignment: AlignmentDirectional.centerEnd,
-                              child: status,
+                  : WordAndMeaning(
+                      share: 4 / 9,
+                      gap: 10,
+                      centred: true,
+                      word: target,
+                      meaning: meaning,
+                      // A slot as wide for every row, so the meaning
+                      // column starts at the same x whatever the mark.
+                      status: status == null
+                          ? null
+                          : ConstrainedBox(
+                              constraints: const BoxConstraints(minWidth: 96),
+                              child: Align(
+                                alignment: AlignmentDirectional.centerEnd,
+                                widthFactor: 1,
+                                heightFactor: 1,
+                                child: status,
+                              ),
                             ),
-                          ),
-                        ],
-                      ],
                     ),
             ),
           ),

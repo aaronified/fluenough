@@ -4,6 +4,7 @@ import 'ipa_line.dart';
 
 import '../../core/models/card.dart' as model;
 import '../../core/models/deck.dart';
+import '../theme.dart';
 import 'target_text.dart';
 
 /// A word for a language learned without its alphabet: its [reading] first,
@@ -31,7 +32,7 @@ class ReadingFirst extends StatelessWidget {
   /// learner learns, as [TargetText.card] does. Null shows it as given.
   final model.Card? card;
 
-  /// The reading's size; the script is shown at two thirds of it.
+  /// The reading's size as a word, smaller for a phrase; the script is shown at two thirds of it.
   final double fontSize;
 
   /// The reading's colour; the script is muted.
@@ -51,6 +52,8 @@ class ReadingFirst extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    // A phrase or a sentence is smaller, as its script would be (#2453).
+    final size = TargetSizes.forLength(reading, fontSize);
     final readingText = ReadingText(
       reading,
       swapped: ipaFont,
@@ -58,7 +61,7 @@ class ReadingFirst extends StatelessWidget {
           ? TextAlign.start
           : TextAlign.center,
       style: theme.textTheme.headlineMedium!.copyWith(
-        fontSize: fontSize,
+        fontSize: size,
         fontWeight: FontWeight.w600,
         color: color,
       ),
@@ -72,7 +75,7 @@ class ReadingFirst extends StatelessWidget {
           target,
           language: language,
           card: card,
-          fontSize: fontSize * 2 / 3,
+          fontSize: size * 2 / 3,
           color: theme.colorScheme.onSurfaceVariant,
           textAlign: alignment == CrossAxisAlignment.start
               ? TextAlign.start

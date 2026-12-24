@@ -10,8 +10,10 @@ import '../../l10n/app_localizations.dart';
 import '../theme.dart';
 import 'mode_pill.dart';
 import 'content_report.dart';
+import 'feedback_banner.dart';
 import 'teach_swipe.dart';
 import 'wave_progress.dart';
+import 'whole_words.dart';
 
 /// A button the drill's page puts in every drill's header, beside the bug
 /// icon: the sounds of the card's word, which each kind of drill would
@@ -284,7 +286,7 @@ class DrillGoing {
 /// and the gaps are smaller. A drill with a typed
 /// answer does its part, building a smaller card and leaving out what can
 /// wait until the keyboard closes.
-class DrillFrame extends StatelessWidget {
+class DrillFrame extends StatefulWidget {
   const DrillFrame({
     super.key,
     this.skill,
@@ -320,8 +322,9 @@ class DrillFrame extends StatelessWidget {
   /// colour (owner, 2026-10-31, doubt 4).
   final String? pillLabel;
 
-  /// Whether a soft fade at the foot of the body says there is more below,
-  /// while there is.
+  /// Whether the soft fade at the foot of the body is all that says there is
+  /// more below, as on a teach card. Otherwise an arrow stands in it, so that
+  /// answers under the edge of the screen are not missed (#2453).
   final bool fade;
 
   /// What the header says in place of "3/8" ([DrillHeader.positionLabel]).
@@ -368,18 +371,78 @@ class DrillFrame extends StatelessWidget {
   final List<Widget> actions;
 
   @override
+  State<DrillFrame> createState() => _DrillFrameState();
+}
+
+class _DrillFrameState extends State<DrillFrame> {
+  /// The first of [DrillFrame.belowCard], where the answers are.
+  final GlobalKey _answers = GlobalKey();
+
+  static bool _isWrong(Widget? feedback) =>
+      feedback is FeedbackBanner && feedback.kind == FeedbackKind.wrong;
+
+  @override
+  void didUpdateWidget(DrillFrame old) {
+    super.didUpdateWidget(old);
+    // Marked wrong, the card grows with what its lesson showed, which would
+    // push the marked answers under the foot: they are brought back into
+    // view, together (#2455).
+    if (old.feedback == null && _isWrong(widget.feedback)) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _showAnswers());
+    }
+  }
+
+  void _showAnswers() {
+    final answers = _answers.currentContext;
+    if (!mounted || answers == null) return;
+    final view = Scrollable.maybeOf(answers)?.context.size?.height;
+    final height = answers.size?.height;
+    Scrollable.ensureVisible(
+      answers,
+      duration: MediaQuery.disableAnimationsOf(context)
+          ? Duration.zero
+          : const Duration(milliseconds: 250),
+      curve: Curves.easeOut,
+      // Answers taller than the view show from their top.
+      alignmentPolicy: view != null && height != null && height > view
+          ? ScrollPositionAlignmentPolicy.explicit
+          : ScrollPositionAlignmentPolicy.keepVisibleAtEnd,
+    );
+  }
+
+  @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final DrillFrame(
+      :skill,
+      :deckName,
+      :position,
+      :total,
+      :going,
+      :feedback,
+      :actions,
+      :belowCard,
+    ) = widget;
     final done = total == 0 ? 0.0 : (position - 1) / total;
-    final below = belowCard;
     final compact = keyboardOpen(context);
     final gap = compact ? 8.0 : 16.0;
 
-    final going = this.going;
     final hasFoot = feedback != null || actions.isNotEmpty;
+    // Tabs that stay stand at the foot, beside what is in it, or in a strip
+    // of their own under the card where there is nothing (#2457): they never
+    // cover an answer or a note.
+    final tabs = going != null && going.pinned && going.nextOn;
+    // Tabs that come and go stand there too on a card with no foot, over the
+    // room left under its content.
+    final low = tabs || !hasFoot;
     final scroll = SingleChildScrollView(
-      padding: const EdgeInsetsDirectional.fromSTEB(16, 4, 16, 16),
+      padding: EdgeInsetsDirectional.fromSTEB(
+        16,
+        4,
+        16,
+        going != null && !tabs && !hasFoot ? TeachSwipe.tabStrip : 16,
+      ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
@@ -391,16 +454,18 @@ class DrillFrame extends StatelessWidget {
                 // rather than pushing the row off the screen.
                 if (skill != null) ...<Widget>[
                   Flexible(
-                    child: ModePill(skill: skill!, prefix: pillLabel),
+                    child: ModePill(skill: skill, prefix: widget.pillLabel),
                   ),
                   const SizedBox(width: 8),
                 ],
                 Expanded(
-                  child: Text(
-                    deckName,
-                    style: theme.textTheme.bodyMedium!.copyWith(
-                      color: scheme.onSurfaceVariant,
-                      fontSize: 13,
+                  child: WholeWords(
+                    child: Text(
+                      deckName,
+                      style: theme.textTheme.bodyMedium!.copyWith(
+                        color: scheme.onSurfaceVariant,
+                        fontSize: 13,
+                      ),
                     ),
                   ),
                 ),
@@ -412,32 +477,40 @@ class DrillFrame extends StatelessWidget {
           // widgets, such as a speaker that played as it
           // appeared, keep their state as needsSound changes.
           _NeedsSound(
-            card: card,
-            active: needsSound,
+            card: widget.card,
+            active: widget.needsSound,
             compact: compact,
-            snug: snugCard,
+            snug: widget.snugCard,
           ),
-          if (below != null)
-            for (final widget in below) ...<Widget>[
+          if (belowCard != null)
+            for (final (i, below) in belowCard.indexed) ...<Widget>[
               SizedBox(height: gap),
-              widget,
+              if (i == 0) KeyedSubtree(key: _answers, child: below) else below,
             ],
         ],
       ),
     );
     final bodyAndFoot = <Widget>[
-      Expanded(child: fade ? _MoreBelow(child: scroll) : scroll),
+      Expanded(
+        // A question whose answers start under the screen says so.
+        child: _MoreBelow(sign: !widget.fade && !compact, child: scroll),
+      ),
       if (hasFoot)
         Padding(
           padding: compact
               ? const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 8)
-              : const EdgeInsetsDirectional.fromSTEB(16, 12, 16, 20),
+              : EdgeInsetsDirectional.fromSTEB(
+                  tabs && going.onBack != null ? TeachSwipe.tabRoom : 16,
+                  12,
+                  tabs ? TeachSwipe.tabRoom : 16,
+                  20,
+                ),
           child: Column(
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: <Widget>[
               if (feedback != null) ...<Widget>[
-                feedback!,
+                feedback,
                 if (actions.isNotEmpty) const SizedBox(height: 10),
               ],
               for (var i = 0; i < actions.length; i++) ...<Widget>[
@@ -446,7 +519,9 @@ class DrillFrame extends StatelessWidget {
               ],
             ],
           ),
-        ),
+        )
+      else if (tabs)
+        const SizedBox(height: TeachSwipe.tabStrip),
     ];
 
     return Scaffold(
@@ -455,12 +530,12 @@ class DrillFrame extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
             DrillHeader(
-              progress: progress ?? done,
+              progress: widget.progress ?? done,
               position: position,
               total: total,
-              onClose: onClose,
-              report: report,
-              positionLabel: positionLabel,
+              onClose: widget.onClose,
+              report: widget.report,
+              positionLabel: widget.positionLabel,
             ),
             if (going == null)
               ...bodyAndFoot
@@ -470,7 +545,11 @@ class DrillFrame extends StatelessWidget {
                   enabled: going.nextOn,
                   onNext: going.onNext,
                   onBack: going.onBack,
-                  pinned: going.pinned && going.nextOn,
+                  pinned: tabs,
+                  atFoot: low,
+                  // Over a foot with its own buttons the tabs show only
+                  // while the card is swiped.
+                  intro: low,
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: bodyAndFoot,
@@ -487,9 +566,12 @@ class DrillFrame extends StatelessWidget {
 /// A soft fade at the foot of [child] while there is more to scroll below,
 /// the teach card's cue that it goes on (#691).
 class _MoreBelow extends StatefulWidget {
-  const _MoreBelow({required this.child});
+  const _MoreBelow({required this.child, this.sign = false});
 
   final Widget child;
+
+  /// Whether an arrow says there is more, besides the fade.
+  final bool sign;
 
   @override
   State<_MoreBelow> createState() => _MoreBelowState();
@@ -499,7 +581,8 @@ class _MoreBelowState extends State<_MoreBelow> {
   bool _more = false;
 
   bool _update(ScrollMetrics metrics) {
-    final more = metrics.extentAfter > 1;
+    // The body's own bottom padding is not more to see.
+    final more = metrics.extentAfter > 16;
     if (more != _more && mounted) setState(() => _more = more);
     return false;
   }
@@ -532,6 +615,14 @@ class _MoreBelowState extends State<_MoreBelow> {
                         colors: <Color>[surface.withValues(alpha: 0), surface],
                       ),
                     ),
+                    child: widget.sign
+                        ? Center(
+                            child: Icon(
+                              Icons.keyboard_double_arrow_down,
+                              color: Theme.of(context).colorScheme.primary,
+                            ),
+                          )
+                        : null,
                   ),
                 ),
               ),

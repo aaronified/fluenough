@@ -15,8 +15,8 @@ import '../../core/scheduling/session_queue.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/drill_frame.dart'
     show DrillClockScope, DrillHeaderScope;
+import '../../ui/widgets/feedback_banner.dart';
 import '../../ui/widgets/page_parts.dart';
-import '../../ui/widgets/snack.dart';
 import '../script/script_guide_page.dart';
 import '../summary/summary_page.dart';
 import 'choice_drill.dart';
@@ -82,6 +82,9 @@ class _DrillPageState extends State<DrillPage> {
   bool _loaded = false;
   bool _failed = false;
   bool _summaryShown = false;
+
+  /// The position of the question whose answer made its word learned.
+  int? _learnedAt;
 
   @override
   void initState() {
@@ -227,13 +230,11 @@ class _DrillPageState extends State<DrillPage> {
 
   void _onSession() {
     final session = _session!;
-    final notice = session.takeLearnNotice();
-    if (notice != null && mounted) {
-      final l10n = AppLocalizations.of(context)!;
-      showAppSnackBar(
-        context,
-        notice == LearnNotice.learned ? l10n.learnLearned : l10n.learnNotYet,
-      );
+    // Said in the answer's own banner, never over the next card (#2456). A
+    // miss needs no word besides "Not quite" (#2455).
+    if (session.takeLearnNotice() == LearnNotice.learned &&
+        session.phase == DrillPhase.feedback) {
+      _learnedAt = session.position;
     }
     if (session.finished && !_summaryShown) {
       _summaryShown = true;
@@ -355,7 +356,12 @@ class _DrillPageState extends State<DrillPage> {
           session,
           DrillHeaderScope(
             action: SoundsOfWordButton(card: session.item.card),
-            child: _drill(session),
+            child: FeedbackNote(
+              note: _learnedAt == session.position && !session.readOnly
+                  ? AppLocalizations.of(context)!.learnLearned
+                  : null,
+              child: _drill(session),
+            ),
           ),
         ),
       ),
