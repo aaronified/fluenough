@@ -66,6 +66,9 @@ class AlikeWarning extends StatelessWidget {
       color: scheme.onTertiaryContainer,
     );
     final named = this.named;
+    final shown = named == null || language == null
+        ? null
+        : shownTarget(context, named, language!);
     final care = this.care;
     final speaking = kind == AlikeKind.sound;
     return MergeSemantics(
@@ -100,11 +103,11 @@ class AlikeWarning extends StatelessWidget {
                     style: style,
                   ),
                   if (care != null && care.isNotEmpty) Text(care, style: style),
-                  if (named != null && language != null)
+                  if (named != null && shown != null)
                     Text.rich(
-                      quotingTarget(_name(l10n, named), <String>[
-                        named.target,
-                      ], language!),
+                      quotingTarget(_name(l10n, named, shown.text), <String>[
+                        shown.text,
+                      ], shown.language),
                       style: style,
                     )
                   else
@@ -139,13 +142,13 @@ class AlikeWarning extends StatelessWidget {
     );
   }
 
-  String _name(AppLocalizations l10n, Card word) {
-    final reading = word.reading;
+  String _name(AppLocalizations l10n, Card card, String word) {
+    final reading = card.reading;
     return switch ((kind, reading)) {
-      (AlikeKind.sound, null) => l10n.reviewAlikeSoundsNoReading(word.target),
-      (AlikeKind.sound, final r?) => l10n.reviewAlikeSounds(word.target, r),
-      (AlikeKind.look, null) => l10n.reviewAlikeLooksNoReading(word.target),
-      (AlikeKind.look, final r?) => l10n.reviewAlikeLooks(word.target, r),
+      (AlikeKind.sound, null) => l10n.reviewAlikeSoundsNoReading(word),
+      (AlikeKind.sound, final r?) => l10n.reviewAlikeSounds(word, r),
+      (AlikeKind.look, null) => l10n.reviewAlikeLooksNoReading(word),
+      (AlikeKind.look, final r?) => l10n.reviewAlikeLooks(word, r),
     };
   }
 }

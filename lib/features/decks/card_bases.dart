@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart' hide Card;
 
+import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../core/decks/script_fonts.dart' show privateUseScripts;
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
@@ -91,18 +93,80 @@ Card? Function(String id) baseFinder(
 };
 
 /// [card]'s base words, found as [baseFinder] finds them for the deck that
-/// holds it.
-List<ShownBase> basesOf(AppState state, Card card, LanguageInfo language) =>
-    card.bases.isEmpty
-    ? const <ShownBase>[]
-    : shownBases(
-        card,
-        baseFinder(
-          state,
-          language: language.code,
-          native: state.deckOf(card)?.deck.native.code,
-        ),
-      );
+/// holds it, each written in the script the learner reads ([baseShown]).
+List<ShownBase> basesOf(AppState state, Card card, LanguageInfo language) {
+  if (card.bases.isEmpty) return const <ShownBase>[];
+  final find = baseFinder(
+    state,
+    language: language.code,
+    native: state.deckOf(card)?.deck.native.code,
+  );
+  return <ShownBase>[
+    for (final base in shownBases(card, find))
+      baseShown(state, base, language, find: find),
+  ];
+}
+
+/// [base] in the script [language]'s text is shown in to the learner (#2418):
+/// as the card that teaches it spells it, else as another card of the course
+/// with the same word does, else its reading alone, since the spelling it has
+/// is one they do not read. Unchanged where they read [language]'s own script,
+/// and where nothing better is known.
+ShownBase baseShown(
+  AppState state,
+  ShownBase base,
+  LanguageInfo language, {
+  required Card? Function(String id) find,
+}) {
+  final spelled = spellingShown(
+    state,
+    base.base,
+    language,
+    card: base.ref == null ? null : find(base.ref!),
+  );
+  final reading = base.reading;
+  final text = spelled ?? reading;
+  if (text == null || text == base.base) return base;
+  return (
+    word: base.word,
+    base: text,
+    reading: spelled == null ? null : reading,
+    meaning: base.meaning,
+    inline: base.inline,
+    ref: base.ref,
+  );
+}
+
+/// [word], written in [language]'s own script, in the script the learner
+/// reads: as [card], the one that teaches it, or else the first card of the
+/// course that is this word, spells it. [word] itself where they read
+/// [language]'s own; null where no card spells it for them.
+String? spellingShown(
+  AppState state,
+  String word,
+  LanguageInfo language, {
+  Card? card,
+}) {
+  final script = state.languageShown(language).script;
+  // Glyphs of a private-use script need a font that may not be there yet.
+  if (script == language.script || privateUseScripts.contains(script)) {
+    return word;
+  }
+  String? of(Card c, LanguageInfo own) =>
+      c.target != word ? null : c.targetIn(script, firstScript: own.script);
+  if (card != null) {
+    if (of(card, state.deckOf(card)?.language ?? language) case final text?) {
+      return text;
+    }
+  }
+  for (final entry in state.decksOf(language.code)) {
+    if (entry.language.code != language.code) continue;
+    for (final c in entry.cards) {
+      if (of(c, entry.language) case final text?) return text;
+    }
+  }
+  return null;
+}
 
 /// One base as its line says it: "जाना (jānā) · to go", its reading only
 /// where [reading] is true.
@@ -151,7 +215,7 @@ class BaseLine extends StatelessWidget {
     return Text.rich(
       quotingTarget(l10n.cardBases(bases.length, list), <String>[
         for (final b in bases) b.base,
-      ], language),
+      ], AppScope.maybeRead(context)?.languageShown(language) ?? language),
       textAlign: TextAlign.center,
       style: theme.textTheme.bodyMedium!.copyWith(
         fontSize: fontSize,

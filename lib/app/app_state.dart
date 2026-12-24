@@ -4279,14 +4279,32 @@ class AppState extends ChangeNotifier {
     ];
   }
 
+  /// [language] in the script its text is shown in to this learner: its own,
+  /// unless they read only another ([_shownScripts]).
+  LanguageInfo languageShown(LanguageInfo language) {
+    final shown = _shownScripts(language);
+    return shown.isEmpty || shown.contains(language.script)
+        ? language
+        : language.inScript(shown.first);
+  }
+
   /// The script [_spellingShown] draws the main text in.
   String _mainScript(
     String? Function(String script, {required String firstScript}) spelling,
     LanguageInfo language, {
     Set<String>? scripts,
   }) {
-    final first = language.script;
     final shown = _shownScripts(language, scripts: scripts);
+    return _mainOf(spelling, language.script, shown);
+  }
+
+  /// The one of [shown] a text written first in [first] is drawn in, by the
+  /// [spelling]s it has; [first] where it has none of them.
+  static String _mainOf(
+    String? Function(String script, {required String firstScript}) spelling,
+    String first,
+    List<String> shown,
+  ) {
     if (shown.isEmpty || shown.contains(first)) return first;
     for (final script in shown) {
       if (spelling(script, firstScript: first) != null) return script;
@@ -4369,7 +4387,7 @@ class AppState extends ChangeNotifier {
   /// chosen among its own row's alone ([formChoices], DECK-FORMAT.md, Rules
   /// decks).
   List<Card> choicePool(Card card, Ask ask) {
-    final pool = _choicePool(card, ask);
+    final pool = _choicePool(card, ask, sameScript: _sameScriptAs(card, ask));
     if (!card.isSign || ask.choosesAmongForms) return pool;
     // A sign is chosen among sign pictures (ADR-0056): where the course has
     // three other signs to offer, nothing else is.
@@ -4380,7 +4398,29 @@ class AppState extends ChangeNotifier {
     return signs.map(ask.optionOf).toSet().length >= 3 ? signs : pool;
   }
 
-  List<Card> _choicePool(Card card, Ask ask) {
+  /// Which cards are shown in the script [card] is, where [ask] chooses among
+  /// words of a course written in several: an option in another script would
+  /// give the answer away, and be one the learner may not read (#2418). Null
+  /// where every card is.
+  bool Function(Card other)? _sameScriptAs(Card card, Ask ask) {
+    if (ask.choosesMeaning || ask.choosesPicture || card.isSign) return null;
+    final language = deckOf(card)?.language;
+    if (language == null || _courseScripts(language).length < 2) return null;
+    final shown = _shownScripts(language);
+    String scriptOf(Card c) => _mainOf(
+      c.targetIn,
+      (_view.byId(c.deckId)?.language ?? language).script,
+      shown,
+    );
+    final script = scriptOf(card);
+    return (other) => scriptOf(other) == script;
+  }
+
+  List<Card> _choicePool(
+    Card card,
+    Ask ask, {
+    bool Function(Card other)? sameScript,
+  }) {
     final entry = deckOf(card);
     if (entry == null) return const <Card>[];
     // Never a second right answer: another card of the same meaning (#2391).
@@ -4399,10 +4439,11 @@ class AppState extends ChangeNotifier {
         !c.practiceOnly &&
         c.isGrammarCell == cell &&
         ask.optionOf(c) != right &&
-        !same.overlaps(c);
+        !same.overlaps(c) &&
+        (sameScript?.call(c) ?? true);
     final own = entry.cards.where(alike).toList();
     if (own.map(ask.optionOf).toSet().length >= 3) return own;
-    return <Card>[
+    final pool = <Card>[
       ...own,
       for (final other in decksOf(entry.language.code))
         if (other.id != entry.id &&
@@ -4410,6 +4451,10 @@ class AppState extends ChangeNotifier {
             other.deck.native.code == entry.deck.native.code)
           ...other.cards.where(alike),
     ];
+    // Too few words in the learner's script to choose among: any will do.
+    return sameScript != null && pool.map(ask.optionOf).toSet().length < 3
+        ? _choicePool(card, ask)
+        : pool;
   }
 
   /// The other cards of [card]'s course whose word answers [card]'s meaning as

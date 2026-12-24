@@ -11,7 +11,7 @@ import '../../ui/widgets/drill_frame.dart';
 import '../../ui/widgets/ipa_line.dart';
 import '../../ui/widgets/reading_first.dart';
 import '../../ui/widgets/target_text.dart';
-import '../decks/card_bases.dart' show baseFinder;
+import '../decks/card_bases.dart' show baseFinder, spellingShown;
 import '../decks/card_blocks.dart';
 import '../decks/card_notes.dart' show proseNoteList;
 import '../decks/ipa_info_dot.dart';
@@ -136,15 +136,20 @@ class TeachCard extends StatelessWidget {
       var word = f.word;
       var formReading = f.reading;
       final ref = f.ref;
+      Card? other;
       if (word == null && ref != null) {
-        final other = find(ref);
+        other = find(ref);
         word = other?.target;
         formReading = other?.reading;
       }
       if (word == null || word.trim().isEmpty) continue;
+      final spelled = spellingShown(state, word, language, card: other);
       forms.add(
         _TeachForm(
-          word: word,
+          word: spelled ?? word,
+          language: spelled == null || spelled == word
+              ? language
+              : state.languageShown(language),
           reading: formReading,
           label: _formLabel(l10n, f.kind),
           text: f.text,
@@ -157,6 +162,7 @@ class TeachCard extends StatelessWidget {
       word = ReadingFirst(
         reading: readingText,
         target: card.target,
+        card: card,
         language: language,
         fontSize: 48,
       );
@@ -313,7 +319,7 @@ class TeachCard extends StatelessWidget {
       if (forms.isNotEmpty)
         SizedBox(
           width: double.infinity,
-          child: _FormsTable(forms: forms, language: language),
+          child: _FormsTable(forms: forms),
         ),
     ];
     if (inShell) {
@@ -523,12 +529,16 @@ class _IpaButton extends StatelessWidget {
 class _TeachForm {
   const _TeachForm({
     required this.word,
+    required this.language,
     required this.reading,
     required this.label,
     required this.text,
   });
 
   final String word;
+
+  /// The language [word] is drawn as: in the learner's script (#2418).
+  final LanguageInfo language;
   final String? reading;
   final String? label;
   final String? text;
@@ -537,10 +547,9 @@ class _TeachForm {
 /// A word's forms in the review's inner box: each row the form with its
 /// reading, and what the form is and means.
 class _FormsTable extends StatelessWidget {
-  const _FormsTable({required this.forms, required this.language});
+  const _FormsTable({required this.forms});
 
   final List<_TeachForm> forms;
-  final LanguageInfo language;
 
   @override
   Widget build(BuildContext context) {
@@ -579,7 +588,7 @@ class _FormsTable extends StatelessWidget {
                           children: <Widget>[
                             TargetText.card(
                               forms[i].word,
-                              language: language,
+                              language: forms[i].language,
                               fontSize: 16,
                               fontWeight: FontWeight.w400,
                               color: scheme.onSurface,
@@ -703,6 +712,7 @@ Future<void> showDictionary(
         child: TargetText(
           card.target,
           language: language,
+          card: card,
           fontSize: 24,
           fontWeight: FontWeight.w500,
           textAlign: TextAlign.start,

@@ -108,7 +108,7 @@ class SetDrill extends StatelessWidget {
         ),
         if (part.isLast)
           Text(
-            nextLine(l10n, part),
+            nextLine(context, part, language),
             textAlign: TextAlign.center,
             style: theme.textTheme.bodyMedium!.copyWith(
               color: scheme.onSurfaceVariant,
@@ -124,7 +124,10 @@ class SetDrill extends StatelessWidget {
 /// members it skips because the learner knows them, always named with
 /// their readings, for a split set and for verb forms too (owner,
 /// 2026-10-16, #515: "Name them always").
-String nextLine(AppLocalizations l10n, SetPart part) {
+String nextLine(BuildContext context, SetPart part, LanguageInfo language) {
+  final l10n = AppLocalizations.of(context)!;
+  String shownWord(Card card) =>
+      quotedWord(card, shownTarget(context, card, language).text);
   final next = part.next;
   if (next != null) return l10n.setNextSet(next.set.name);
   final fresh = part.lessonNew;
@@ -143,10 +146,10 @@ String nextLine(AppLocalizations l10n, SetPart part) {
   return '$line ${l10n.setKnownWords(names)}';
 }
 
-/// [card]'s word as interface prose quotes it: with its reading in
-/// brackets, as `आप (āp)`, where it has one.
-String shownWord(Card card) =>
-    card.reading == null ? card.target : '${card.target} (${card.reading})';
+/// [card]'s word, [shown] in the learner's script, as interface prose quotes
+/// it: with its reading in brackets, as `आप (āp)`, where it has one.
+String quotedWord(Card card, String shown) =>
+    card.reading == null ? shown : '$shown (${card.reading})';
 
 /// [words] as one list, "A, B and C", its joins the interface language's.
 String joinWords(AppLocalizations l10n, List<String> words) {
@@ -262,7 +265,8 @@ class SetMemberRow extends StatelessWidget {
                     children: <Widget>[
                       TargetText.card(
                         card.target,
-                        language: language,
+                        language: cardLanguage(context, card, language),
+                        card: card,
                         fontSize: 24,
                         textAlign: TextAlign.start,
                         color: known ? muted : scheme.onSurface,
@@ -304,7 +308,7 @@ class SetMemberRow extends StatelessWidget {
         ),
       ),
     );
-    final word = shownWord(card);
+    final word = quotedWord(card, shownTarget(context, card, language).text);
     return Semantics(
       button: play != null,
       excludeSemantics: true,

@@ -155,6 +155,7 @@ class PictureChoiceDrill extends StatelessWidget {
         ReadingFirst(
           reading: reading,
           target: card.target,
+          card: card,
           language: language,
           fontSize: 48,
           ipaFont: lines.swapped,

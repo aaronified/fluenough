@@ -77,8 +77,9 @@ class PairCompareButton extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     // The reading only while the setting shows readings, as other target text.
     final reading = AppScope.of(context).settings.showRomanisation;
+    final shown = shownTarget(context, partner, language);
     final label = l10n.pairCompareWith(
-      reading ? _wordReading(context, l10n, partner) : partner.target,
+      reading ? _wordReading(context, l10n, partner, shown.text) : shown.text,
     );
     return OutlinedButton.icon(
       onPressed: () => showPairCompare(
@@ -89,7 +90,7 @@ class PairCompareButton extends StatelessWidget {
       ),
       icon: const Icon(Icons.compare_arrows),
       label: Text.rich(
-        quotingTarget(label, <String>[partner.target], language),
+        quotingTarget(label, <String>[shown.text], shown.language),
         textAlign: TextAlign.center,
       ),
     );
@@ -103,17 +104,26 @@ String? _quoted(BuildContext context, Card card) => quotedReading(
   target: card.target,
 );
 
-String _wordReading(BuildContext context, AppLocalizations l10n, Card card) =>
-    switch (_quoted(context, card)) {
-      null => card.target,
-      final reading => l10n.pairWordReading(card.target, reading),
-    };
+/// [card]'s word as shown to the learner ([shownTarget]), with its reading.
+String _wordReading(
+  BuildContext context,
+  AppLocalizations l10n,
+  Card card,
+  String word,
+) => switch (_quoted(context, card)) {
+  null => word,
+  final reading => l10n.pairWordReading(word, reading),
+};
 
-String _named(BuildContext context, AppLocalizations l10n, Card card) =>
-    switch (_quoted(context, card)) {
-      null => l10n.cardPartnerNoReading(card.target, card.native),
-      final reading => l10n.cardPartner(card.target, reading, card.native),
-    };
+String _named(
+  BuildContext context,
+  AppLocalizations l10n,
+  Card card,
+  String word,
+) => switch (_quoted(context, card)) {
+  null => l10n.cardPartnerNoReading(word, card.native),
+  final reading => l10n.cardPartner(word, reading, card.native),
+};
 
 /// Opens the minimal-pair popup of [card] and [partner]: full screen, in a
 /// 3 px border of the theme's colour with rounded corners, and a cross at
@@ -704,12 +714,16 @@ class _PairCompareState extends State<PairCompare> {
       PairSide.second => widget.second,
       null => _heardCard,
     };
+    final knownWord = known == null
+        ? null
+        : shownTarget(context, known, language);
+    final quoteLanguage = knownWord?.language ?? language;
     final heard = known == null
         ? l10n.pairHeardPlain(match.heard)
-        : l10n.pairHeardWord(_named(context, l10n, known));
+        : l10n.pairHeardWord(_named(context, l10n, known, knownWord!.text));
     final chip = side == null
         ? l10n.pairMatchedNeither
-        : l10n.pairMatchedWord(known!.target);
+        : l10n.pairMatchedWord(knownWord!.text);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       spacing: 8,
@@ -717,8 +731,8 @@ class _PairCompareState extends State<PairCompare> {
         Text.rich(
           quotingTarget(heard, <String>[
             match.heard,
-            if (known != null) known.target,
-          ], language),
+            ?knownWord?.text,
+          ], quoteLanguage),
           style: theme.textTheme.bodyLarge,
         ),
         Container(
@@ -735,8 +749,8 @@ class _PairCompareState extends State<PairCompare> {
           child: Text.rich(
             quotingTarget(
               chip,
-              side == null ? const <String>[] : <String>[known!.target],
-              language,
+              side == null ? const <String>[] : <String>[knownWord!.text],
+              quoteLanguage,
             ),
             style: theme.textTheme.labelLarge!.copyWith(
               color: side == null
@@ -873,11 +887,13 @@ class _PairCompareState extends State<PairCompare> {
       final target = _cards[quiz.target];
       final picked = _cards[quiz.picked!];
       final right = quiz.picked == quiz.target;
+      final targetWord = shownTarget(context, target, language);
+      final pickedWord = shownTarget(context, picked, language);
       final text = right
-          ? l10n.pairRight(_named(context, l10n, target))
+          ? l10n.pairRight(_named(context, l10n, target, targetWord.text))
           : l10n.pairWrong(
-              _named(context, l10n, target),
-              _wordReading(context, l10n, picked),
+              _named(context, l10n, target, targetWord.text),
+              _wordReading(context, l10n, picked, pickedWord.text),
             );
       final color = right ? scheme.primary : scheme.error;
       body = Column(
@@ -897,9 +913,9 @@ class _PairCompareState extends State<PairCompare> {
                 Expanded(
                   child: Text.rich(
                     quotingTarget(text, <String>[
-                      target.target,
-                      if (!right) picked.target,
-                    ], language),
+                      targetWord.text,
+                      if (!right) pickedWord.text,
+                    ], targetWord.language),
                     style: theme.textTheme.bodyLarge!.copyWith(color: color),
                   ),
                 ),
