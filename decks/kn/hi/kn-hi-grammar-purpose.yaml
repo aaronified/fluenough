@@ -3,9 +3,12 @@ id: "kn-hi-grammar-purpose"
 kind: "layer"
 core: "kn-grammar-purpose"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मक़सद: करने के लिए"
+description: "कोई कुछ क्यों करता है, यह बताना: वह करने के लिए, या उसी मक़सद से। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "मक़सद"
   slot_name: "रूप"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -18,3 +21,4 @@ pattern:
     "bare": "लिखना"
     "oodu": "पढ़ना"
     "kodu": "देना"
+  notes: "वजह बताने के लिए क्रिया का मूल रूप ज़रूरत वाले शब्द या वाक्य की क्रिया से पहले आता है: ಪುಸ್ತಕ ಓದಲು ಬೇಕು (pustaka ōdalu bēku), पढ़ने के लिए किताब चाहिए। मक़सद पर ज़ोर देना हो तो लंबा रूप: ಓದುವುದಕ್ಕಾಗಿ (ōduvudakkāgi), पढ़ने के मक़सद से।"

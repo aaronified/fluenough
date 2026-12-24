@@ -3,9 +3,13 @@ id: "kn-hi-grammar-before-after"
 kind: "layer"
 core: "kn-grammar-before-after"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "पहले और बाद: करने से पहले, करने के बाद"
+description: "दो कामों का क्रम: कुछ करने से पहले, और उसे करने के बाद। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "पहले और बाद"
+  slot_name: "क्रम"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
     "maadu": "करना"
@@ -17,3 +21,4 @@ pattern:
     "bare": "लिखना"
     "oodu": "पढ़ना"
     "kodu": "देना"
+  notes: "'पहले' के लिए क्रिया का मूल रूप ಮೊದಲು (modalu) से पहले आता है, जैसे ಊಟ ಮಾಡುವ ಮೊದಲು (ūṭa māḍuva modalu), खाना खाने से पहले। 'बाद' के लिए क्रिया का भूतकाल वाला रूप ನಂತರ (nantara) से पहले आता है, जैसे ಊಟ ಮಾಡಿದ ನಂತರ (ūṭa māḍida nantara), खाना खाने के बाद।"

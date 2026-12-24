@@ -3,9 +3,12 @@ id: "kn-bn-grammar-causative"
 kind: "layer"
 core: "kn-grammar-causative"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করানো: কাজ করানো, কাউকে দিয়ে কিছু করানো"
+description: "অন্যকে দিয়ে কাজ করানো: কাজ করিয়ে নেওয়া, বাচ্চাকে খাওয়ানো, কাউকে পড়ানো। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "প্রযোজক ক্রিয়া (করানো)"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -15,4 +18,6 @@ pattern:
     "bare": "লেখা"
     "oodu": "পড়া"
     "kodu": "দেওয়া"
+    "tooru": "দেখা দেওয়া"
     "baru": "আসা"
+  notes: "অন্যকে দিয়ে কাজ করাতে মূলের সঙ্গে ಇಸು (isu) বা ಸು (su) জোড়ে: ತಿನ್ನಿಸು (tinnisu), খাওয়ানো, আর ಬರೆಸು (baresu), লেখানো। অতীত: ಅಮ್ಮ ಮಗುವಿಗೆ ತಿನ್ನಿಸಿದರು (amma maguvige tinnisidaru), মা বাচ্চাকে খাওয়ালেন। ತೋರು (tōru) (দেখা দেওয়া) থেকে হয় ತೋರಿಸು (tōrisu) (দেখানো)।"

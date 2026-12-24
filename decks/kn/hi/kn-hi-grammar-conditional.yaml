@@ -3,9 +3,12 @@ id: "kn-hi-grammar-conditional"
 kind: "layer"
 core: "kn-grammar-conditional"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "शर्त: अगर बारिश हो"
+description: "अगर कोई कुछ करे, तो: 'अगर' वाला हिस्सा, क्रिया और 'अगर' के प्रत्यय के साथ, जो हो सकता है उसके लिए। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "शर्त वाला रूप"
   slot_name: "रूप"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -18,3 +21,4 @@ pattern:
     "bare": "लिखना"
     "oodu": "पढ़ना"
     "kodu": "देना"
+  notes: "शर्त वाले हिस्से में क्रिया का भूतकाल का रूप 'अगर' के प्रत्यय के साथ आता है: ಬಂದರೆ (bandare), अगर कोई आए; ಮಾಡಿದರೆ (māḍidare), अगर कोई करे। 'नहीं' के लिए क्रिया का नकारात्मक भूतकाल और ಇದ್ದರೆ (iddare): ಬರದಿದ್ದರೆ (baradiddare), अगर कोई न आए। मुख्य वाक्य बाद में आता है, जैसे ಮಳೆ ಬಂದರೆ ಛತ್ರಿ ಬೇಕು (maḷe bandare chatri bēku): बारिश हो तो छाता चाहिए।"

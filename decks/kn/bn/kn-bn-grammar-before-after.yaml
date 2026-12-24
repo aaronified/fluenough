@@ -3,9 +3,13 @@ id: "kn-bn-grammar-before-after"
 kind: "layer"
 core: "kn-grammar-before-after"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "আগে আর পরে: করার আগে, করার পরে"
+description: "দুটো কাজের ক্রম: কিছু করার আগে, আর সেটা করার পরে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "আগে আর পরে"
+  slot_name: "ক্রম"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
     "maadu": "করা"
@@ -17,3 +21,4 @@ pattern:
     "bare": "লেখা"
     "oodu": "পড়া"
     "kodu": "দেওয়া"
+  notes: "'আগে' বোঝাতে ক্রিয়ার মূল রূপ ಮೊದಲು (modalu)-এর আগে বসে, যেমন ಊಟ ಮಾಡುವ ಮೊದಲು (ūṭa māḍuva modalu), খাওয়ার আগে। 'পরে' বোঝাতে ক্রিয়ার অতীত রূপ ನಂತರ (nantara)-এর আগে বসে, যেমন ಊಟ ಮಾಡಿದ ನಂತರ (ūṭa māḍida nantara), খাওয়ার পরে।"

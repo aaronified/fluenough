@@ -3,9 +3,12 @@ id: "kn-bn-grammar-while"
 kind: "layer"
 core: "kn-grammar-while"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করতে করতে: একটা কাজের সঙ্গে আরেকটা"
+description: "একসঙ্গে দুটো কাজ: একটা করতে করতে আরেকটা হওয়া, আর কোনও কাজ একটানা করে যাওয়া। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "করতে করতে"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -18,3 +21,4 @@ pattern:
     "bare": "লেখা"
     "oodu": "পড়া"
     "kodu": "দেওয়া"
+  notes: "একই সময়ে দুটো কাজ হলে ক্রিয়ার 'করতে করতে' রূপ বসে: ಓದುತ್ತ (ōdutta), পড়তে পড়তে, যেমন ಓದುತ್ತ ಊಟ ಮಾಡು (ōdutta ūṭa māḍu), পড়তে পড়তে খাও। যে কাজ একটানা চলে তার জন্য ಲೇ (lē)-ওয়ালা রূপ: ಓದುತ್ತಲೇ (ōduttalē), পড়েই চলা।"
