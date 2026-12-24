@@ -3,10 +3,22 @@ id: "gu-bn-grammar-emphasis"
 kind: "layer"
 core: "gu-grammar-emphasis"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জোর দেওয়া: -ই, -ও"
+description: "જ (ja) মানে '-ই', আর પણ (paṇ) মানে '-ও'; বাংলার মতোই দুটোই যে শব্দে জোর তার পরে বসে। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "জোর দেওয়ার শব্দ"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "plain": "জোর ছাড়া"
+    "only": "-ই, শুধু (শব্দের পরে જ (ja))"
+    "also or even": "-ও, এমনকি (শব্দের পরে પણ (paṇ))"
   entries:
+    "te": "ও; সে; ওটা"
+    "a": "এটা; এই"
+    "ek": "এক; একটা"
     "hu": "আমি"
+    "koi": "কেউ"
+  notes: "যে শব্দে জোর, ঠিক তার পরেই এটা বসে। '-ই'-র জন্য ja আর '-ও'-র জন্য pan। na-র (না) সঙ্গে pan মানে '-ও না': ek pan nahi, একটাও না।"

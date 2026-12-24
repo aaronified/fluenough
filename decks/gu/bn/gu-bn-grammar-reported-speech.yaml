@@ -3,15 +3,24 @@ id: "gu-bn-grammar-reported-speech"
 kind: "layer"
 core: "gu-grammar-reported-speech"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অন্যের কথা বলা: ও বলল যে"
+description: "অন্য কেউ যা বলেছে তা জানানো, 'যে' আর বলার ক্রিয়া দিয়ে। এটা বাক্যের গড়ন, ক্রিয়ার সারণি নয়: তাই সারিগুলো শুধু উদাহরণের ক্রিয়া। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 pattern:
+  name: "অন্যের কথা বলা: ও বলল যে"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "present (he says)": "বর্তমান: ও বলে"
+    "past (he said)": "অতীত: ও বলল"
   entries:
     "kahevum": "বলা"
     "puchhvum": "জিজ্ঞেস করা"
+    "manvum": "বিশ্বাস করা; মনে হওয়া"
     "bolvum": "কথা বলা"
     "likhvum": "লেখা"
     "vicharvum": "ভাবা"
     "samjavavum": "বুঝিয়ে বলা"
+    "janvum": "জানা"
+  notes: "অন্যের কথা বলতে কথাটা કે (ke) (ke), 'যে', এর পরে বসান, বাংলার মতোই: તે કહે છે કે હું આવીશ (te kahe che ke hum̐ āviś), ও বলে যে আমি আসব। বলার ক্রিয়া নিজের রূপ নেয়: বর্তমান કહે છે (kahe che), অতীত કહ્યું (kahyum̐), আর অতীতে কর্তা તેણે (teṇe)। કે (ke)-এর পরের ক্রিয়া নিজের কালেই থাকে, যেমন উদাহরণে। প্রশ্নও এভাবেই জানানো হয়, પૂછ્યું (puchyum̐) দিয়ে, যেমন તેણે પૂછ્યું કે (teṇe puchyum̐ ke) ... (ও জিজ্ঞেস করল যে ...)।"
