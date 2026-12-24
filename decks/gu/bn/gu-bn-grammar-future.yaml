@@ -3,9 +3,12 @@ id: "gu-bn-grammar-future"
 kind: "layer"
 core: "gu-grammar-future"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ভবিষ্যৎ কাল"
+description: "আমি যাব, ওরা আসবে: প্রতিটা পুরুষের একটা শেষাংশ, লিঙ্গের কোনও ব্যাপার নেই। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "ভবিষ্যৎ"
   slot_name: "পুরুষ (আমি, তুমি, ও)"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -13,3 +16,4 @@ pattern:
     "javun": "যাওয়া"
     "aavvun": "আসা"
     "khaavun": "খাওয়া"
+  notes: "মূল আর શ (śa) দেওয়া শেষাংশ: -ઈશ (-iś) (હું (hum̐), તું (tum̐)), -શે (-śe) (તે (te), તેઓ (teo)), -ઈશું (-iśum̐) (અમે (ame)), -શો (-śo) (તમે (tame))। বাংলার মতোই ভবিষ্যতে লিঙ্গ দেখা যায় না, হিন্দিতে যায়। রোজকার কথায় તું (tum̐)-এর সঙ্গে প্রায়ই -શે (-śe)-ও বসে: તું ક્યારે આવશે (tum̐ kyāre āvśe)? ভবিষ্যৎ দিয়ে করা অনুরোধ ভদ্র: બેસશો (besśo)? বসবেন না?"
