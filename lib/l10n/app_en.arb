@@ -2723,9 +2723,14 @@
   "@reportInMailApp": {
     "description": "SnackBar after the report opens in the reporter's mail app."
   },
-  "reportNoMailApp": "No mail app on this phone could take the report.",
+  "reportNoMailApp": "No mail app here could take the report. You can write to {address} instead.",
   "@reportNoMailApp": {
-    "description": "Shown when no mail app can open the report."
+    "description": "Shown when no mail app can open the report, on a phone or in a browser. {address} is the app's own mail address.",
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
   },
   "reportIssuePrompt": "What happened, or what would help?",
   "@reportIssuePrompt": {

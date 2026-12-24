@@ -40,6 +40,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Questions in the script you chose.** If you learn only one of a language's scripts, such as Urdu's, Find my level now asks in that script.
 - **A level check without the letters.** If you cannot read the script yet and only Read and Write are checked, the words come with their romanisation.
 - **Digits are no longer asked as letters.** The letter questions in Find my level use letters only.
+- **Decks you add stay in the web version.** A deck you add from a file is still there after you reload the page.
+- **Backups show in the web version.** Back up now says it worked, and the backup is listed under Recent backups, also after a reload.
+- **Reporting a problem works in the web version.** The report page opens, and when no mail app can take the report the app gives the address to write to.
+- **See who wrote it.** The cards of a culture deck name the writer, the work and the year, and in the web version the people behind the works show too.
+- **No more updates for fonts you turned down.** The app no longer offers a large font again as a deck update after you chose not to download it.
 
 ## [0.15.6] - 2026-12-13
 

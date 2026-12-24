@@ -8,6 +8,7 @@ import '../core/data/pattern_expander.dart';
 import '../core/models/deck.dart';
 import '../core/private/private_ids.dart';
 import 'deck_catalog.dart';
+import 'saved_file.dart';
 
 /// What adding a deck file would do (#22): add it, replace a deck added
 /// before, or nothing, and why.
@@ -131,13 +132,13 @@ class PickerDeckFiles implements DeckFiles {
   const PickerDeckFiles();
 
   @override
-  Future<bool> save(String fileName, String contents) async =>
-      await FilePicker.saveFile(
-        fileName: fileName,
-        bytes: Uint8List.fromList(utf8.encode(contents)),
-        mimeType: 'application/yaml',
-      ) !=
-      null;
+  Future<bool> save(String fileName, String contents) async => fileWasSaved(
+    await FilePicker.saveFile(
+      fileName: fileName,
+      bytes: Uint8List.fromList(utf8.encode(contents)),
+      mimeType: 'application/yaml',
+    ),
+  );
 
   @override
   Future<({String name, String text})?> open({required String title}) async {

@@ -1185,7 +1185,10 @@ void main() {
             'Crash',
           );
           await tapInList(tester, find.text(l10n.reportSend));
-          expect(find.text(l10n.reportNoMailApp), findsOneWidget);
+          expect(
+            find.text(l10n.reportNoMailApp(AppLinks.feedbackEmail)),
+            findsOneWidget,
+          );
 
           reports.outcome = const ReportFailed(ReportFailure.notSetUp);
           await tapInList(tester, find.text(l10n.reportSend));

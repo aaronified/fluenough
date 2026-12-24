@@ -24,3 +24,29 @@ abstract interface class BlobStore {
   /// Removes everything.
   Future<void> clear();
 }
+
+/// A [BlobStore] that would not keep or remove something: a browser whose
+/// storage is denied or full. An [Exception], as a full disk on the phone is,
+/// so that a screen that says "not saved" for one says it for the other.
+class BlobStoreException implements Exception {
+  const BlobStoreException(this.cause);
+
+  final Object cause;
+
+  @override
+  String toString() => 'BlobStoreException: $cause';
+}
+
+extension KeptBlobs on BlobStore {
+  /// [write], with whatever it throws as a [BlobStoreException].
+  Future<void> keep(
+    Map<String, Uint8List> puts, {
+    Iterable<String> deletes = const <String>[],
+  }) async {
+    try {
+      await write(puts, deletes: deletes);
+    } on Object catch (error, stack) {
+      Error.throwWithStackTrace(BlobStoreException(error), stack);
+    }
+  }
+}

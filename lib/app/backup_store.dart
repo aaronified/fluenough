@@ -2,6 +2,7 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import '../core/backup/app_backup.dart';
+import 'blob_store.dart';
 
 /// A backup the app keeps in its own storage (#470): what made it, when,
 /// and how much it holds. [id] names it to its [BackupStore].
@@ -89,15 +90,7 @@ class FileBackupStore implements BackupStore {
   @override
   Future<StoredBackup> add(AppBackup backup) async {
     await directory.create(recursive: true);
-    final at = backup.createdAt;
-    String two(int n) => n.toString().padLeft(2, '0');
-    final stamp =
-        '${at.year}${two(at.month)}${two(at.day)}-'
-        '${two(at.hour)}${two(at.minute)}${two(at.second)}-'
-        '${at.millisecond.toString().padLeft(3, '0')}-${_serial(_count++)}';
-    final name =
-        'fluenough-backup-$stamp-${backup.kind.name}.'
-        '${AppBackup.extension}';
+    final name = _storedName(backup, _count++);
     final file = File('${directory.path}/$name');
     // Written beside, then moved in: a backup cut short is never listed.
     final partial = File('${file.path}$_partial');
@@ -118,6 +111,58 @@ class FileBackupStore implements BackupStore {
     final file = File('${directory.path}/${backup.id}');
     if (await file.exists()) await file.delete();
   }
+}
+
+/// [BackupStore] in a [BlobStore], the browser's IndexedDB on the web, one
+/// key per backup, so that the backups kept outlast a reload (#2440).
+///
+/// A browser may refuse its storage at any time: then [list] is empty, told
+/// to [onProblem], and [add] and [delete] throw a [BlobStoreException].
+class BlobBackupStore implements BackupStore {
+  BlobBackupStore(this._blobs, {this.onProblem});
+
+  final BlobStore _blobs;
+
+  /// Told what the browser's storage would not do.
+  final void Function(String problem)? onProblem;
+
+  int _count = 0;
+
+  @override
+  Future<List<StoredBackup>> list() async {
+    final found = <StoredBackup>[];
+    try {
+      for (final key in await _blobs.keys()) {
+        final bytes = await _blobs.read(key);
+        if (bytes == null) continue;
+        try {
+          found.add(StoredBackup(id: key, info: BackupInfo.peek(bytes)));
+        } on Object {
+          // Not a backup, or one a newer app made: left alone, not listed.
+        }
+      }
+    } on Object catch (error) {
+      onProblem?.call('the backups kept could not be listed: $error');
+    }
+    return _newestFirst(found);
+  }
+
+  @override
+  Future<StoredBackup> add(AppBackup backup) async {
+    final name = _storedName(backup, _count++);
+    final bytes = backup.encode();
+    await _blobs.keep(<String, Uint8List>{name: bytes});
+    return StoredBackup(id: name, info: BackupInfo.peek(bytes));
+  }
+
+  @override
+  Future<Uint8List> read(StoredBackup backup) async =>
+      await _blobs.read(backup.id) ??
+      (throw StateError('no backup kept as ${backup.id}'));
+
+  @override
+  Future<void> delete(StoredBackup backup) =>
+      _blobs.keep(const <String, Uint8List>{}, deletes: <String>[backup.id]);
 }
 
 /// [BackupStore] in memory, for tests and the gallery.
@@ -155,6 +200,18 @@ List<StoredBackup> _newestFirst(List<StoredBackup> backups) =>
       final byTime = b.createdAt.compareTo(a.createdAt);
       return byTime != 0 ? byTime : b.id.compareTo(a.id);
     });
+
+/// The file name [backup] is kept as, the [count]th kept since launch: when it
+/// was made, to the millisecond, and what made it.
+String _storedName(AppBackup backup, int count) {
+  final at = backup.createdAt;
+  String two(int n) => n.toString().padLeft(2, '0');
+  final stamp =
+      '${at.year}${two(at.month)}${two(at.day)}-'
+      '${two(at.hour)}${two(at.minute)}${two(at.second)}-'
+      '${at.millisecond.toString().padLeft(3, '0')}-${_serial(count)}';
+  return 'fluenough-backup-$stamp-${backup.kind.name}.${AppBackup.extension}';
+}
 
 /// [n] as a fixed-width number, so that names sort in the order made.
 String _serial(int n) => n.toString().padLeft(6, '0');

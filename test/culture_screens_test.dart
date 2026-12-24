@@ -15,6 +15,7 @@ import 'package:fluenough/features/culture/culture_deck_page.dart';
 import 'package:fluenough/features/culture/culture_item_page.dart';
 import 'package:fluenough/features/culture/culture_timeline.dart';
 import 'package:fluenough/features/decks/unit_page.dart';
+import 'package:fluenough/features/decks/word_sheet.dart';
 import 'package:fluenough/l10n/app_localizations_en.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -201,6 +202,37 @@ void main() {
       await pumpScreen(tester, _item('zz-7201'), state: state);
       expect(find.byType(CreatorChip), findsNothing);
       expect(find.text(_l10n.cultureLegacyTitle), findsNothing);
+    });
+
+    testWidgets('a card of a culture deck says whose words it quotes, and '
+        'names the creator unless the options say not to (#2438)', (
+      tester,
+    ) async {
+      usePhone(tester);
+      final state = await cultureApp(reach: 'b1');
+      final entry = state.decks.firstWhere(
+        (e) => e.cards.any((c) => c.id == 'zz-7201'),
+      );
+      await pumpScreen(
+        tester,
+        Scaffold(
+          body: WordSheet(
+            card: entry.cards.firstWhere((c) => c.id == 'zz-7201'),
+            language: entry.language,
+          ),
+        ),
+        state: state,
+      );
+      final source = find.textContaining(
+        'Antonio Machado · Proverbios y cantares · 1912',
+      );
+      expect(source, findsOneWidget);
+      expect(find.byType(CreatorChip), findsOneWidget);
+
+      state.settings.setCultureFor('zz', const CultureOptions(creators: false));
+      await tester.pumpAndSettle();
+      expect(source, findsOneWidget);
+      expect(find.byType(CreatorChip), findsNothing);
     });
 
     testWidgets('is shown whatever its level', (tester) async {

@@ -105,7 +105,9 @@ class LauncherLinks implements LinkOpener {
         Uri.parse(url),
         mode: LaunchMode.externalApplication,
       );
-    } on Exception {
+    } on Object {
+      // Whatever went wrong, the caller offers the link to copy instead. A
+      // browser throws errors that are not exceptions.
       return false;
     }
   }

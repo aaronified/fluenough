@@ -1461,6 +1461,26 @@ void main() {
         expect(d.stateOf('hi', english), LanguageDownloadState.partial);
       });
 
+      test('a font the learner chose not to download is no update; once '
+          'they want it, it is (#2437)', () async {
+        serve(<String, List<String>>{
+          'hi': <String>[_devanagari, _nastaliq],
+        });
+        final d = downloads()..wantsFont = (script) => script == 'devanagari';
+        await d.open();
+        expect(await d.downloadFirst('hi', english), isNull);
+        expect(await d.downloadRest('hi', english), isNull);
+        expect(phone.fontFiles.keys, <String>[_devanagari]);
+
+        await d.checkForUpdates(english, force: true);
+        expect(d.updates, isEmpty);
+        expect(d.stateOf('hi', english), LanguageDownloadState.upToDate);
+
+        d.wantsFont = (_) => true;
+        await d.checkForUpdates(english, force: true);
+        expect(d.updates.keys, <String>['hi']);
+      });
+
       test('a font that does not match the index is thrown away and fails '
           'the download', () async {
         serve(<String, List<String>>{

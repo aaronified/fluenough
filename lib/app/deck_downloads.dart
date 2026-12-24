@@ -2093,7 +2093,9 @@ class DeckDownloads extends ChangeNotifier {
         _wantedFiles(entry, entry.nativesFor(spoken)),
         _onPhone,
         reviewer: _reviewer,
-        fonts: entry.fonts,
+        // Only the fonts an update would fetch: one the learner chose not to
+        // download is no update (#2437).
+        fonts: _fontsToFetch(entry),
         fontsOnPhone: _fontsOnPhone,
       );
       if (!changes.isEmpty) updates[language] = changes;

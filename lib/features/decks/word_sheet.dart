@@ -2,6 +2,7 @@ import 'package:flutter/material.dart' hide Card;
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/culture.dart';
 import '../../app/unlocks.dart';
 import '../../app/deck_catalog.dart';
 import '../../core/decks/adult_gate.dart';
@@ -15,6 +16,8 @@ import '../../ui/widgets/ipa_line.dart';
 import '../../ui/widgets/content_report.dart';
 import '../../ui/widgets/speaker.dart';
 import '../../ui/widgets/target_text.dart';
+import '../culture/creator_sheet.dart';
+import '../culture/culture_parts.dart';
 import '../drill/ipa_examples.dart';
 import '../review/alike_warning.dart';
 import '../review/review_flow_page.dart' show showReviewCard;
@@ -66,7 +69,7 @@ bool adultContentOn(AppState state) => state.settings.adultContent;
 /// IPA with an info dot, whose popup has each sound of the IPA, from the IPA
 /// course, with its practice; the
 /// meaning, its part of speech and gender, other meanings and accepted
-/// answers; its picture; its notes; the base words of its forms; the
+/// answers; its picture; whose words a culture card quotes; its notes; the base words of its forms; the
 /// warnings, each with its title; the dictionary entry; every example; the
 /// facts that name it; its tags; how hard it has been in each skill, for
 /// the learner; and last its id, where the learner stands with it, and
@@ -107,6 +110,34 @@ class WordSheet extends StatelessWidget {
       pairOf(deck),
       QueueCardRef(deckId: deck.id, cardId: card.id),
     );
+  }
+
+  /// Whose words a culture card quotes (#2438): its source line, author, work,
+  /// date and why it may be quoted, and under it the creator, who opens in
+  /// their card, unless the language's "Show creator and legacy" is off.
+  /// Nothing for a card that quotes no work.
+  List<Widget> _work(BuildContext context, AppState state) {
+    final line = cultureSourceLine(
+      AppLocalizations.of(context)!,
+      card.sourceBlock,
+    );
+    final creator =
+        card.creators.isEmpty ||
+            !state.settings.cultureFor(language.code).creators
+        ? null
+        : state.creatorsOf(language.code)?.byId(card.creators.first);
+    final theme = Theme.of(context);
+    return <Widget>[
+      if (line != null)
+        Text(
+          line,
+          style: theme.textTheme.bodySmall!.copyWith(
+            color: theme.colorScheme.onSurfaceVariant,
+          ),
+        ),
+      if (creator != null)
+        CreatorChip(language: language.code, creatorId: creator.id),
+    ];
   }
 
   @override
@@ -237,6 +268,7 @@ class WordSheet extends StatelessWidget {
               ],
             ),
             if (card.hasPicture) Center(child: CardPicture(card, size: 120)),
+            ..._work(context, state),
             for (final note in notes) NoteBlock(text: note, titled: true),
             if (bases.isNotEmpty) BaseLine(bases: bases, language: language),
             for (final alike in rudeAlikes)
