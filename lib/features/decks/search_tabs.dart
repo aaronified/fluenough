@@ -139,38 +139,6 @@ List<ResultTab> resultTabs({
   ];
 }
 
-/// The search as the learner meant it: each word of [typed] found only despite
-/// a typo, replaced by the word the results have ("teform" by "te-form"), or
-/// null when no word could be put right.
-String? correctedQuery(String typed, List<ItemResult> results) {
-  final words = searchWords(typed);
-  if (words.isEmpty) return null;
-  final tokens = <String>[
-    for (final r in results.take(5))
-      for (final field in r.row.fields) ...field.split(RegExp(r'\s+')),
-  ];
-  var changed = false;
-  final corrected = <String>[];
-  for (final word in words) {
-    if (matchWord(word, tokens, typos: false) != null) {
-      corrected.add(word);
-      continue;
-    }
-    String? found;
-    for (final token in tokens) {
-      if (token.isEmpty) continue;
-      if (matchWord(word, <String>[token]) != null) {
-        found = token;
-        break;
-      }
-    }
-    if (found == null) return null;
-    corrected.add(found);
-    changed = true;
-  }
-  return changed ? corrected.join(' ') : null;
-}
-
 /// The typed results of the Decks tab's search (#1140, the approved mockup
 /// `search-results-tabs.html`): a native [TabBar] of the kinds that have
 /// results, with their counts and the best match's first, and under it the
@@ -250,22 +218,48 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
     final spoken = spokenFor(context, state);
     final sections = state.catalogOf(language).sections;
     final text = _typed;
-    final found = state.searchItems(language, text, exact: _exact);
+    // A typo is allowed for only where nothing at all is found as typed: the
+    // words, the other kinds and the culture list count alike (#2443).
+    final outcome = widget.outcome;
+    final asTyped =
+        (outcome.hits.isNotEmpty && !outcome.closeOnly) ||
+        widget.extraTabs.isNotEmpty;
+    var found = state.searchItems(language, text, exact: _exact || asTyped);
+    final showClose =
+        !_exact && !asTyped && (found.close || found.outcome.results.isEmpty);
+    // Of the words' nearest word and the other kinds', the one with fewer
+    // typos is searched for, everywhere.
+    Correction? corrected;
+    var closeWords = showClose;
+    if (showClose) {
+      corrected = outcome.correction;
+      final other = found.correction;
+      if (other != null &&
+          (corrected == null || other.distance < corrected.distance)) {
+        corrected = other;
+        closeWords = outcome.correction?.text == other.text;
+      } else if (corrected != null && corrected.text != other?.text) {
+        found = state.searchItems(language, corrected.text, exact: true);
+      }
+    }
     final index = state.itemSearchFor(language);
     final items = found.outcome.results;
     final wordHits = <SearchHit>[
-      for (final hit in widget.outcome.hits)
-        if ((hit is CardHit || hit is EntryHit) && !(_exact && hit.isClose))
+      for (final hit in outcome.hits)
+        if ((hit is CardHit || hit is EntryHit) && (closeWords || !hit.isClose))
           hit,
     ];
-    final wordsClose = wordHits.isNotEmpty && wordHits.every((h) => h.isClose);
     final tabs = resultTabs(
       l10n: l10n,
       sections: sections,
       spoken: spoken,
       items: items,
       words: wordHits.length,
-      wordsRank: wordHits.isEmpty ? 0 : wordHits.first.rank,
+      // Both kinds of rank count from the word searched for.
+      wordsRank: wordHits.isEmpty
+          ? 0
+          : wordHits.first.rank -
+                (corrected == null ? 0 : 2 * MatchQuality.close.index),
     );
     final session = SearchSession.of(state);
     final shown = <ResultTab>[...tabs, ...widget.extraTabs];
@@ -276,9 +270,6 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
         : shown.isEmpty
         ? null
         : shown.first.kind;
-    final close =
-        (found.close && items.isNotEmpty) || (wordsClose && items.isEmpty);
-    final corrected = close ? correctedQuery(text, items) : null;
     return SliverMainAxisGroup(
       slivers: <Widget>[
         if (shown.isEmpty && widget.outcome.broken.isEmpty)
@@ -290,7 +281,7 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
             ),
           )
         else if (shown.isNotEmpty) ...<Widget>[
-          if (close && !_exact && tabs.isNotEmpty)
+          if (showClose && tabs.isNotEmpty)
             SliverToBoxAdapter(
               child: Padding(
                 padding: const EdgeInsetsDirectional.only(start: 8, bottom: 8),
@@ -300,7 +291,7 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
                     Text(
                       corrected == null
                           ? l10n.searchCloseMatches(text)
-                          : l10n.searchShowingResultsFor(corrected),
+                          : l10n.searchShowingResultsFor(corrected.text),
                       style: theme.textTheme.bodyMedium!.copyWith(
                         color: scheme.onSurfaceVariant,
                       ),

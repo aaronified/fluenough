@@ -11,6 +11,7 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/deck_downloads.dart';
 import 'package:fluenough/app/downloaded_decks.dart';
+import 'package:fluenough/app/item_search.dart';
 import 'package:fluenough/core/data/sections.dart';
 import 'package:fluenough/core/search/search_items.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
@@ -127,9 +128,22 @@ void main() {
       final results = <ItemResult>[
         _result('topics', 2, fields: <String>['house', 'te-form']),
       ];
-      expect(correctedQuery('hose', results), 'house');
-      expect(correctedQuery('house', results), isNull);
-      expect(correctedQuery('zzzzzz', results), isNull);
+      expect(correctionOfItems('hose', results)?.text, 'house');
+      expect(correctionOfItems('house', results), isNull);
+      expect(correctionOfItems('zzzzzz', results), isNull);
+    });
+
+    test('is never put right with an id the app keeps to itself', () {
+      const concept = ItemResult(
+        row: ItemRow(
+          type: SearchItemType.concept,
+          id: 'zz:conditional-nara',
+          kind: ResultKind.concepts,
+          fields: <String>['conditional-nara', 'conditional nara'],
+        ),
+        rank: 6,
+      );
+      expect(correctionOfItems('conditionel', <ItemResult>[concept]), isNull);
     });
   });
 

@@ -68,6 +68,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Situations without a language.** With nothing to learn yet, Morse code or a sign language, the tiles say which languages to add, and the tick beside the heading says Works offline.
 - **Read and Write badges say words.** In a course that teaches no letters, such as Spanish, the Start badges say your first 5 words.
 - **Find my level for more learners.** It is offered before you add a language even if you speak none of the languages it is taught from.
+- **Search Japanese in kanji.** Typing a word in kanji on Decks now finds it, also when the course teaches the word in kana.
+- **Search the way you type.** Words are found by everyday spellings of their sound, such as sayonara, nihao, ni3hao3, neellu or lv.
+- **Typing mistakes find the right word.** Search now offers the nearest word in the course, and only when nothing matches what you typed.
 
 ## [0.15.6] - 2026-12-13
 

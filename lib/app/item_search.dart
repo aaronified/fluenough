@@ -3,6 +3,7 @@ import '../core/decks/deck_index.dart' show IndexShelf;
 import '../core/models/card.dart';
 import '../core/models/deck.dart';
 import '../core/models/situation.dart';
+import '../core/search/fuzzy.dart' show Correction, correctionOf;
 import '../core/search/search_items.dart';
 import '../core/logs/log_entry.dart' show describeError;
 import 'app_state.dart';
@@ -184,7 +185,11 @@ class ItemSearchIndex {
 
 /// One search over the typed items, with what the screen says about it.
 class ItemSearchResult {
-  const ItemSearchResult({required this.outcome, this.close = false});
+  const ItemSearchResult({
+    required this.outcome,
+    this.close = false,
+    this.correction,
+  });
 
   static const ItemSearchResult empty = ItemSearchResult(
     outcome: ItemSearchOutcome.empty,
@@ -195,6 +200,10 @@ class ItemSearchResult {
 
   /// Everything was found despite a typo.
   final bool close;
+
+  /// What was searched for in place of what was typed, when [close] and a word
+  /// near enough was found.
+  final Correction? correction;
 }
 
 final Expando<Map<String, _Kept>> _indexes = Expando<Map<String, _Kept>>(
@@ -236,41 +245,67 @@ extension ItemSearchState on AppState {
   }
 
   /// Searches [query] in [language]'s items: exact matches first, and those
-  /// found despite a typo only when none is found exactly, unless [exact].
-  /// Plain words are not in it (the Decks tab's word search finds them).
-  /// Never throws.
+  /// found despite a typo only when none is found exactly, unless [exact]: the
+  /// nearest word's, or else everything close. [kinds] limits it to those
+  /// search kinds. Plain words are not in it (the Decks tab's word search
+  /// finds them). Never throws.
   ItemSearchResult searchItems(
     String language,
     String query, {
     bool exact = false,
+    Set<String>? kinds,
   }) {
     try {
       final index = itemSearchFor(language);
-      ItemSearchOutcome run({required bool typos}) => withoutWords(
+      ItemSearchOutcome run(
+        String text, {
+        bool loose = false,
+        bool typos = false,
+      }) => withoutWords(
         index.corpus.search(
-          query,
+          text,
+          kinds: kinds,
           languages: <String>{language},
+          loose: loose,
           typos: typos,
           sections: catalogOf(language).sections,
         ),
       );
 
-      var typos = false;
-      var found = run(typos: false);
-      if (found.results.isEmpty && !exact) {
-        typos = true;
-        found = run(typos: true);
+      var found = run(query);
+      if (found.results.isEmpty) found = run(query, loose: true);
+      if (found.results.isNotEmpty || exact) {
+        return ItemSearchResult(outcome: found);
       }
-      return ItemSearchResult(
-        outcome: found,
-        close: typos && found.results.isNotEmpty,
-      );
+      found = run(query, typos: true);
+      if (found.results.isEmpty) return ItemSearchResult.empty;
+      final correction = correctionOfItems(query, found.results);
+      if (correction != null) {
+        final corrected = run(correction.text);
+        if (corrected.results.isNotEmpty) {
+          return ItemSearchResult(
+            outcome: corrected,
+            close: true,
+            correction: correction,
+          );
+        }
+      }
+      return ItemSearchResult(outcome: found, close: true);
     } on Object catch (error, stack) {
       log.error(describeError('Typed search failed', error, stack));
       return ItemSearchResult.empty;
     }
   }
 }
+
+/// [query] put right with the words of [results], or null ([correctionOf]). A
+/// grammar concept's text is its id, which is never shown (#2444), so it is
+/// not a word to offer.
+Correction? correctionOfItems(String query, List<ItemResult> results) =>
+    correctionOf(searchWords(query), <List<String>>[
+      for (final r in results)
+        if (r.row.type != SearchItemType.concept) r.row.fields,
+    ]);
 
 /// [found] without the plain words (`cards` kind), its tabs worked out again.
 ItemSearchOutcome withoutWords(ItemSearchOutcome found) {

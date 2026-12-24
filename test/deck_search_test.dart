@@ -140,9 +140,10 @@ void main() {
     });
 
     test('a query in another script is not searched; it is named', () {
-      expect(foreignScript('पानी', telugu.first), 'devanagari');
-      expect(foreignScript('ఎందుకు', telugu.first), isNull);
-      expect(foreignScript('water', telugu.first), isNull);
+      final scripts = courseScripts(state, telugu.first);
+      expect(foreignScript('पानी', scripts), 'devanagari');
+      expect(foreignScript('ఎందుకు', scripts), isNull);
+      expect(foreignScript('water', scripts), isNull);
       final outcome = runSearch(state, l10n, text: 'পানী', languages: telugu);
       expect(outcome.foreign, 'bengali');
       expect(outcome.hits, isEmpty);

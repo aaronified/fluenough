@@ -5,7 +5,6 @@ import '../../app/app_state.dart';
 import '../../app/unlocks.dart';
 import '../../app/deck_catalog.dart';
 import '../../app/routes.dart';
-import '../../core/grading/diacritics.dart';
 import '../../core/data/themes.dart' show DeckTheme;
 import '../../core/models/card.dart' hide wordsOf;
 import '../../core/models/deck.dart';
@@ -17,7 +16,9 @@ import '../../core/models/review_event.dart' show ProgressKey;
 import '../../core/search/card_index.dart';
 import '../../core/search/fuzzy.dart';
 import '../../core/search/query.dart';
+import '../../core/search/romanised.dart';
 import '../../core/search/script_of.dart';
+import '../../core/search/search_items.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
@@ -133,30 +134,11 @@ final class EntryHit extends SearchHit {
   final PatternEntry entry;
 }
 
-/// [text] as the search compares it: lower case, Latin diacritics folded
-/// away, so that `kalam` is found in `kalaṁ`.
-String searchForm(String text) => foldDiacritics(text.toLowerCase());
+/// [text] as the search compares it ([foldForSearch]).
+String searchForm(String text) => foldForSearch(text);
 
 /// The words of [query], in [searchForm].
-List<String> queryWords(String query) => <String>[
-  for (final word in searchForm(query).split(RegExp(r'\s+')))
-    if (word.isNotEmpty) word,
-];
-
-/// How well every word of [words] is found in [fields], all in
-/// [searchForm]: the worst of the words' [MatchQuality] indexes, or null if
-/// one is not found. With [typos] a word found only despite a typo counts
-/// as [MatchQuality.close].
-int? rankAll(List<String> words, List<String> fields, {bool typos = true}) {
-  if (words.isEmpty) return null;
-  var worst = 0;
-  for (final word in words) {
-    final quality = matchWord(word, fields, typos: typos);
-    if (quality == null) return null;
-    if (quality.index > worst) worst = quality.index;
-  }
-  return worst;
-}
+List<String> queryWords(String query) => searchWords(query);
 
 /// Whether every word of [query] is found, ignoring case and Latin
 /// diacritics, in one of [fields], exactly. An empty query matches nothing:
@@ -166,7 +148,7 @@ bool matchesAll(String query, Iterable<String> fields, {bool folded = false}) {
   final searchable = folded
       ? fields.toList()
       : <String>[for (final f in fields) searchForm(f)];
-  return rankAll(queryWords(query), searchable, typos: false) != null;
+  return rankWords(queryWords(query), searchable, typos: false) != null;
 }
 
 /// What a deck is, for the `kind:` token and its chip, read from what decks
@@ -192,24 +174,18 @@ SearchKind? searchKindOf(DeckEntry entry) {
 }
 
 /// A card and its searchable text, folded once.
-typedef _IndexedCard = ({DeckEntry entry, Card card, List<String> fields});
+typedef _IndexedCard = ({
+  DeckEntry entry,
+  Card card,
+  List<String> fields,
+  List<String> readings,
+});
 
 /// A deck's searchable cards, built the first time it is searched and kept
 /// as long as the deck is.
 final Expando<List<_IndexedCard>> _cardIndex = Expando<List<_IndexedCard>>(
   'card search index',
 );
-
-/// What a search can find a card by: its target, its spellings in the
-/// course's other scripts, its readings, its meaning and its other meanings.
-List<String> _cardFields(Card card) => <String>[
-  card.target,
-  ...card.targetScripts.values,
-  ...card.readings,
-  card.native,
-  ...card.altNative,
-  for (final sense in card.senses) sense.native,
-];
 
 List<_IndexedCard> _indexOf(DeckEntry entry) =>
     _cardIndex[entry] ??= <_IndexedCard>[
@@ -224,14 +200,19 @@ List<_IndexedCard> _indexOf(DeckEntry entry) =>
               entry: entry,
               card: card,
               fields: <String>[
-                for (final field in _cardFields(card))
+                for (final field in cardSearchFields(card))
                   if (field.isNotEmpty) searchForm(field),
               ],
+              readings: looseReadings(card.readings.map(searchForm)),
             ),
     ];
 
 /// A grammar table's row and its searchable text, folded once.
-typedef _IndexedEntry = ({PatternEntry entry, List<String> fields});
+typedef _IndexedEntry = ({
+  PatternEntry entry,
+  List<String> fields,
+  List<String> readings,
+});
 
 final Expando<List<_IndexedEntry>> _entryIndex = Expando<List<_IndexedEntry>>(
   'grammar table search index',
@@ -248,6 +229,9 @@ List<_IndexedEntry> _entriesOf(DeckEntry entry) =>
             for (final field in <String?>[row.lemma, row.reading, row.gloss])
               if (field != null && field.isNotEmpty) searchForm(field),
           ],
+          readings: looseReadings(<String>[
+            if (row.reading case final reading?) searchForm(reading),
+          ]),
         ),
     ];
 
@@ -359,14 +343,23 @@ List<DeckTheme> courseThemes(AppState state, String language) {
   ];
 }
 
+/// Every script [language]'s course is written in: those of all its decks, as
+/// a deck names only its own. Japanese's first decks are in kana alone and its
+/// kanji decks name kanji beside it (#2442).
+Set<String> courseScripts(AppState state, LanguageInfo language) => <String>{
+  ...language.allScripts,
+  for (final entry in state.decksOf(language.code))
+    ...entry.language.allScripts,
+};
+
 /// The script [text] is typed in when it is not one the course reads: not
 /// Latin (read as the transliteration and as English) and not one of
-/// [language]'s. Such a query is not searched; the learner is offered what
-/// to do instead (mockup section 7).
-String? foreignScript(String text, LanguageInfo language) {
+/// [scripts], every script of the course ([courseScripts]). Such a query is
+/// not searched; the learner is offered what to do instead (mockup section 7).
+String? foreignScript(String text, Iterable<String> scripts) {
   final script = scriptOf(text);
   if (script == null || script == 'latin') return null;
-  return scriptBelongsTo(script, language.allScripts) ? null : script;
+  return scriptBelongsTo(script, scripts) ? null : script;
 }
 
 /// What a search found, with what the screen says about it.
@@ -377,6 +370,7 @@ class SearchOutcome {
     this.parsed = const ParsedSearch(),
     this.chips = const <SearchToken, String>{},
     this.closeOnly = false,
+    this.correction,
     this.otherKinds = 0,
     this.foreign,
   });
@@ -392,6 +386,10 @@ class SearchOutcome {
 
   /// Everything was found despite a typo: "Close matches for ...".
   final bool closeOnly;
+
+  /// What was searched for in place of what was typed, when [closeOnly] and a
+  /// word near enough was found.
+  final Correction? correction;
 
   /// With a kind chosen and nothing of it, how many results of the other
   /// kinds there are.
@@ -410,9 +408,11 @@ class SearchOutcome {
 /// order of [languages]: units by their name, their decks' names, kinds and
 /// themes (and a theme's tags, after names), their level or their language;
 /// units still being written by name; decks a course leaves out; then the
-/// course's cards, one row each, however many (#527). Exact matches come
-/// first, then those found despite a typo, which are looked for only when
-/// nothing is found exactly. `kind:`, `status:` and `theme:` narrow it, and
+/// course's cards, one row each, however many (#527). Words found as typed
+/// come first; with none, or only a part of one, those whose reading is typed
+/// the everyday way (#2444). Only when nothing at all is found is a typo
+/// allowed for: the nearest word is searched for in place of the one typed
+/// (#2443), or with none near enough, everything close is listed. `kind:`, `status:` and `theme:` narrow it, and
 /// with chips and no text everything they allow is listed, in path order.
 SearchOutcome runSearch(
   AppState state,
@@ -439,21 +439,53 @@ SearchOutcome runSearch(
     return SearchOutcome(parsed: parsed, chips: all);
   }
   if (languages.isNotEmpty && words.isNotEmpty) {
-    final foreign = foreignScript(parsed.text, languages.first);
+    final foreign = foreignScript(
+      parsed.text,
+      courseScripts(state, languages.first),
+    );
     if (foreign != null) {
       return SearchOutcome(parsed: parsed, chips: all, foreign: foreign);
     }
   }
   List<SearchHit> collect(
     Map<SearchToken, String> chips, {
+    List<String>? instead,
     bool typos = false,
-  }) => _collect(state, l10n, words, chips, languages, planOf, typos);
+    bool loose = false,
+    List<List<String>>? matched,
+  }) => _collect(
+    state,
+    l10n,
+    instead ?? words,
+    chips,
+    languages,
+    planOf,
+    typos: typos,
+    loose: loose,
+    corrected: instead != null,
+    matched: matched,
+  );
 
   var hits = collect(all);
+  if (words.isNotEmpty &&
+      !hits.any((h) => h.rank ~/ 2 <= MatchQuality.start.index)) {
+    hits = collect(all, loose: true);
+  }
   var closeOnly = false;
+  Correction? correction;
   if (hits.isEmpty && words.isNotEmpty) {
-    hits = collect(all, typos: true);
+    final matched = <List<String>>[];
+    hits = collect(all, typos: true, matched: matched);
     closeOnly = hits.isNotEmpty;
+    correction = correctionOf(words, matched);
+    if (correction != null) {
+      final nearest = collect(all, instead: correction.words);
+      if (nearest.isEmpty) {
+        correction = null;
+      } else {
+        hits = nearest;
+      }
+    }
   }
   var otherKinds = 0;
   if (hits.isEmpty && all.containsKey(SearchToken.kind)) {
@@ -470,19 +502,42 @@ SearchOutcome runSearch(
     parsed: parsed,
     chips: all,
     closeOnly: closeOnly,
+    correction: correction,
     otherKinds: otherKinds,
   );
 }
 
+/// What [words] find, as [runSearch] says. [loose] also finds a reading typed
+/// the everyday way; [corrected] says the words are not those typed, so that
+/// what they find is close and no more; and the text of each thing found is
+/// added to [matched].
 List<SearchHit> _collect(
   AppState state,
   AppLocalizations l10n,
   List<String> words,
   Map<SearchToken, String> chips,
   List<LanguageInfo> languages,
-  CoursePlan Function(String language)? planOf,
-  bool typos,
-) {
+  CoursePlan Function(String language)? planOf, {
+  required bool typos,
+  required bool loose,
+  required bool corrected,
+  List<List<String>>? matched,
+}) {
+  int? rankAll(
+    List<String> fields, [
+    List<String> readings = const <String>[],
+  ]) {
+    final rank = rankWords(
+      words,
+      fields,
+      typos: typos,
+      readings: loose ? readings : const <String>[],
+    );
+    if (rank == null) return null;
+    matched?.add(fields);
+    return corrected ? rank + MatchQuality.close.index : rank;
+  }
+
   final kindChip = chips[SearchToken.kind] == null
       ? null
       : SearchKind.values.byName(chips[SearchToken.kind]!);
@@ -502,10 +557,10 @@ List<SearchHit> _collect(
   // A rank from the words, by names first and then by a theme's tags.
   (int, String?)? rankOf(List<String> names, List<String> tags) {
     if (words.isEmpty) return (0, null);
-    final byName = rankAll(words, names, typos: typos);
+    final byName = rankAll(names);
     if (byName != null) return (byName * 2, null);
     if (tags.isEmpty) return null;
-    final byTag = rankAll(words, <String>[...names, ...tags], typos: typos);
+    final byTag = rankAll(<String>[...names, ...tags]);
     if (byTag == null) return null;
     final tag = tags.firstWhere(
       (t) => matchWord(words.first, <String>[t], typos: typos) != null,
@@ -575,9 +630,7 @@ List<SearchHit> _collect(
       );
       for (final coming in plan.coming) {
         final r = rankAll(
-          words,
           fold(<String>[coming.title, ...names, ?coming.level?.label]),
-          typos: typos,
         );
         if (r != null) {
           units.add(
@@ -627,7 +680,8 @@ List<SearchHit> _collect(
             deckAllowed(entry))
           entry,
     ];
-    final allowed = _candidateCards(courseDecks, words, typos);
+    // The index holds readings as they are written, not in loose forms.
+    final allowed = loose ? null : _candidateCards(courseDecks, words, typos);
     // A card taught in several decks is one row, named by the deck that
     // teaches it first, with the count of the others.
     final found = <String>{};
@@ -638,7 +692,7 @@ List<SearchHit> _collect(
         if (allowed != null && !allowed.contains(indexed.card.id)) continue;
         var rank = 0;
         if (words.isNotEmpty) {
-          final r = rankAll(words, indexed.fields, typos: typos);
+          final r = rankAll(indexed.fields, indexed.readings);
           if (r == null) continue;
           rank = r * 2;
         }
@@ -688,7 +742,7 @@ List<SearchHit> _collect(
         if (entry.deck.pattern == null) continue;
         for (final row in _entriesOf(entry)) {
           if (words.isEmpty) continue;
-          final r = rankAll(words, row.fields, typos: typos);
+          final r = rankAll(row.fields, row.readings);
           if (r == null || taught.contains(searchForm(row.entry.lemma))) {
             continue;
           }
