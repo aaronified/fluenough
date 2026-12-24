@@ -4,7 +4,8 @@ import 'app_state.dart';
 
 /// Whether [card] teaches a sign of a script and not a word: `pos: "letter"`,
 /// or, in a script deck, one Han character or one letter whose card does not
-/// say what it is, as the older decks' do not.
+/// say what it is, as the older decks' do not. A word of one letter, which a
+/// script deck has to read, means something other than its sound.
 ///
 /// Such a card is worded as a letter and shows its sign large (#2476, #2480).
 bool isLetterCard(AppState state, Card card) {
@@ -15,7 +16,10 @@ bool isLetterCard(AppState state, Card card) {
   return entry != null &&
       entry.isScript &&
       !card.isSign &&
-      (han || aksharasOf(card.target.trim()).length == 1);
+      (han ||
+          aksharasOf(card.target.trim()).length == 1 &&
+              (card.reading ?? card.native).trim().toLowerCase() ==
+                  card.native.trim().toLowerCase());
 }
 
 final RegExp _han = RegExp(

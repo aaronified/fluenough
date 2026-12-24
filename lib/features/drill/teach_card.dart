@@ -797,7 +797,14 @@ Future<void> showDictionary(
   if (named == 'senses') {
     return (
       rude: const <RudeAlike>[],
-      similar: all.where((s) => s.kind == SimilarKind.meanings).firstOrNull,
+      // A letter's are its other spellings.
+      similar: all
+          .where(
+            (s) =>
+                s.kind == SimilarKind.meanings ||
+                s.kind == SimilarKind.spellings,
+          )
+          .firstOrNull,
     );
   }
   final note = card.notes

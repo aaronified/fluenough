@@ -4,12 +4,17 @@
 
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/letter_cards.dart';
+import 'package:fluenough/app/session.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/decks/other_meanings.dart';
 import 'package:fluenough/core/languages/kana_chart.dart';
 import 'package:fluenough/core/models/card.dart';
 import 'package:fluenough/core/progress/mastery.dart';
 import 'package:fluenough/features/decks/card_blocks.dart';
+import 'package:fluenough/features/drill/drill_page.dart';
+import 'package:fluenough/features/drill/drill_preset.dart';
+import 'package:fluenough/features/drill/input_mode_choice.dart';
 import 'package:fluenough/features/drill/taught_details.dart';
 import 'package:fluenough/features/drill/teach_card.dart';
 import 'package:fluenough/features/settings/settings_page.dart';
@@ -18,6 +23,7 @@ import 'package:fluenough/features/today/streak_card.dart';
 import 'package:fluenough/features/today/today_numbers.dart';
 import 'package:fluenough/features/topics/topic_page.dart';
 import 'package:fluenough/app/skill.dart';
+import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/l10n/app_localizations_en.dart';
 import 'package:fluenough/ui/skill_ink.dart';
 import 'package:fluenough/ui/theme.dart';
@@ -101,6 +107,42 @@ void main() {
         tester.getRect(find.text('abcd efgh')).width,
         lessThanOrEqualTo(100.5),
       );
+    });
+
+    testWidgets('each label of the bottom bar is one line within its fifth '
+        'of the bar, at large text (#2458)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      tester.view.physicalSize = const Size(360 * 3, 800 * 3);
+      for (final code in <String>['en', 'ta']) {
+        final state = AppState.test();
+        state.settings.appLocale = Locale(code);
+        await pumpApp(tester, state: state);
+        final l10n = lookupAppLocalizations(Locale(code));
+        for (final label in <String>[
+          l10n.navToday,
+          l10n.navDecks,
+          l10n.navWords,
+          l10n.navProgress,
+          l10n.navSettings,
+        ]) {
+          final text = find.descendant(
+            of: find.byType(NavigationBar),
+            matching: find.text(label),
+          );
+          expect(text, findsOneWidget, reason: label);
+          expect(tester.getSize(text).width, lessThanOrEqualTo(360 / 5));
+          // Not wrapped: the box is as wide as the whole text.
+          final paragraph = tester.renderObject<RenderParagraph>(
+            find.descendant(of: text, matching: find.byType(RichText)),
+          );
+          expect(
+            paragraph.getMaxIntrinsicWidth(double.infinity),
+            lessThanOrEqualTo(paragraph.size.width + 0.5),
+            reason: label,
+          );
+        }
+        expect(tester.takeException(), isNull, reason: code);
+      }
     });
 
     testWidgets('a word in a list has a line of its own where it does not '
@@ -368,6 +410,64 @@ void main() {
       expect(said.kind, SimilarKind.spellings);
       expect(said.meanings, <String>['si']);
     });
+  });
+
+  test('a word of one letter in a script deck is a word', () async {
+    final state = AppState.test(
+      decks: MemoryDeckSource(const <String, String>{
+        'decks/hi/hi-en-script-reading.yaml': '''
+schema: 1
+id: hi-en-script-reading
+name: "Script reading"
+language: { code: hi, iso639_3: hin, name: Hindi, script: devanagari }
+native: { code: en, iso639_3: eng, name: English }
+license: CC0-1.0
+tags: [script]
+cards:
+  - { id: hi-9001, target: "सा", native: "she", reading: "sā" }
+  - { id: hi-9002, target: "क", native: "ka", reading: "ka" }
+''',
+      }),
+    );
+    addTearDown(state.dispose);
+    await state.load();
+    final cards = state.deckById('hi-en-script-reading')!.cards;
+    expect(isLetterCard(state, cards.first), isFalse);
+    expect(isLetterCard(state, cards.last), isTrue);
+  });
+
+  testWidgets('a typed answer\'s field keeps its focus and text as the '
+      'keyboard opens and closes', (tester) async {
+    usePhone(tester);
+    await pumpScreen(
+      tester,
+      DrillPage(
+        request: DrillRequest.untaught(
+          'te-en-first-words',
+          skill: Skill.production,
+        ),
+        preset: const DrillPreset(target: 'నమస్కారం'),
+      ),
+    );
+    // The choice above the field is what comes and goes.
+    expect(find.byType(InputModeChoice), findsOneWidget);
+    await tester.showKeyboard(find.byType(TextField));
+    await tester.enterText(find.byType(TextField), 'nama');
+    final field = tester.state<EditableTextState>(find.byType(EditableText));
+    for (final (inset, choice) in <(double, Matcher)>[
+      (300, findsNothing),
+      (0, findsOneWidget),
+    ]) {
+      tester.view.viewInsets = FakeViewPadding(bottom: inset * 3);
+      await tester.pumpAndSettle();
+      expect(find.byType(InputModeChoice), choice);
+      expect(
+        tester.state<EditableTextState>(find.byType(EditableText)),
+        same(field),
+      );
+      expect(field.widget.focusNode.hasFocus, isTrue);
+      expect(field.textEditingValue.text, 'nama');
+    }
   });
 
   testWidgets('an example keeps its reading after the answer while the word '
