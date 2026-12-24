@@ -151,20 +151,9 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 
 ## Approved, not scheduled
 
-- [#2389](https://github.com/aaronified/fluenough/issues/2389) "Which is it in {language}?" prints the answer as the question
-- [#2390](https://github.com/aaronified/fluenough/issues/2390) Learn on a unit page only shows the cards and records nothing
-- [#2391](https://github.com/aaronified/fluenough/issues/2391) Two options have the same meaning and only one of them is accepted
-- [#2392](https://github.com/aaronified/fluenough/issues/2392) Letter drills print the romanised answer under the letter, so letters become Learned without being read
-- [#2393](https://github.com/aaronified/fluenough/issues/2393) Typed romanisation ignores vowel length and tone even in the units that teach them
-- [#2394](https://github.com/aaronified/fluenough/issues/2394) A long vowel typed with a macron is marked wrong
-- [#2395](https://github.com/aaronified/fluenough/issues/2395) Correct romaji typed into the Kana box is just "Not quite", with no hint that kana are wanted
-- [#2396](https://github.com/aaronified/fluenough/issues/2396) The "e.g." typing hint can be the answer
-- [#2397](https://github.com/aaronified/fluenough/issues/2397) Word-order tiles stay in Hanzi while Transliteration is selected
 - [#2398](https://github.com/aaronified/fluenough/issues/2398) Switching Culture off marks the culture units Done
 - [#2399](https://github.com/aaronified/fluenough/issues/2399) A unit you are part way through is shown as "Not started" on the path
 - [#2400](https://github.com/aaronified/fluenough/issues/2400) The path, the unit page and the deck page give different counts for the same unit
-- [#2401](https://github.com/aaronified/fluenough/issues/2401) Sentences counted as open are labelled "Not open yet"
-- [#2402](https://github.com/aaronified/fluenough/issues/2402) Most answers on new words are recorded nowhere, while the app says they are
 - [#2403](https://github.com/aaronified/fluenough/issues/2403) Today says "15 of 15 min" after a few minutes, while Progress counts 1 or 4
 - [#2404](https://github.com/aaronified/fluenough/issues/2404) "Done for today" turns back into "Continue, 14 of 15 min" when the app is reopened
 - [#2405](https://github.com/aaronified/fluenough/issues/2405) A short side activity ends with "You've completed {language} for today"
