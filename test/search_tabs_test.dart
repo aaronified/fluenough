@@ -17,6 +17,7 @@ import 'package:fluenough/core/search/search_items.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/decks/search_tabs.dart';
 import 'package:fluenough/features/topics/topic_page.dart';
+import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/l10n/app_localizations_en.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -116,6 +117,25 @@ void main() {
         'situations',
         'cards',
       ]);
+    });
+
+    test('are named in the app\'s language, the file\'s name in it first', () {
+      final hindi = lookupAppLocalizations(const Locale('hi'));
+      String name(DeckSections sections, String kind) =>
+          searchKindName(hindi, sections, const <String>['hi', 'en'], kind);
+      expect(name(sections, 'decks'), hindi.searchKindDecks);
+      expect(name(sections, 'later'), 'later');
+      const own = DeckSections(
+        searchKinds: <SearchKindInfo>[
+          SearchKindInfo(
+            id: 'decks',
+            names: <String, String>{'en': 'Decks', 'hi': 'गड्डी'},
+            row: 'deck',
+            order: 1,
+          ),
+        ],
+      );
+      expect(name(own, 'decks'), 'गड्डी');
     });
 
     test('have no tab at all for no result', () {

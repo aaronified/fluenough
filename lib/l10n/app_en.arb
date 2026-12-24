@@ -5624,6 +5624,24 @@
   "@statsAllTagsEmpty": {
     "description": "The All tags page when no card in the languages counted has a tag."
   },
+  "statsTagName": "{tag, select, aspiration{Breathy consonants} dental_retroflex{Two kinds of t and d} vowel_length{Long and short vowels} gemination{Double consonants} lateral{Two kinds of l} nasal{Sounds through the nose} hard_soft{Hard and soft consonants} hushing{Sh and zh sounds} final_devoicing{Last consonants} own_letter{Special letters} honorific{Words of respect} polite{Polite forms} gender{Gender} case_endings{Word endings} articles{A, an and the} classifiers{Counting words} postpositions{In, on, from} particle{Small linking words} negation{Saying no and not} word_order{Word order} grammar{Grammar} pronoun{I, you, he, she} adjective{Describing words} adverb{Adverbs} verb{Verbs} noun{Nouns} question{Questions} answer{Answers} number{Numbers} greeting{Greetings} courtesy{Please and thank you} help{Asking for help} emergency{Emergencies} people{People} family{Family} home{Home} place{Places} directions{Directions} clock{Time} food{Food} drink{Drinks} shopping{Shopping} travel{Travel} work{Work} body{The body} animals{Animals} clothes{Clothes} weather{Weather} nature{Nature} health{Health} feelings{Feelings} school{School} other{}}",
+  "@statsTagName": {
+    "description": "The name of a tag on the words of a course, on Progress and All tags: what the words with it have in common. tag is the tag’s id in the decks with _ for a hyphen; other is empty, for a tag the app has no name for, which is not shown",
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
+  "statsTagAbout": "{tag, select, aspiration{Said with a puff of air, like kh beside k} dental_retroflex{Tongue on the teeth, or curled back} vowel_length{How long a vowel is held changes the word} gemination{A consonant held twice as long, like the mm in amma} lateral{Plain l, and l with the tongue curled back} nasal{Vowels and consonants said partly through the nose} hard_soft{The same letter, said plain or with a y sound} hushing{Telling the sh, zh and ch sounds apart} final_devoicing{At the end of a word, d is said as t and b as p} own_letter{Letters that this language adds to a shared script} honorific{What to call elders and others you respect} polite{How to talk to strangers and elders} gender{Words that change for he, she and it} case_endings{Endings that say to, from, with or of} articles{How the language says a, an and the, or leaves them out} classifiers{Small words added when things are counted or pointed out} postpositions{Place words that come after the noun} particle{Words such as and, or and even} negation{Turning a sentence into a no} word_order{Which word comes where in a sentence} other{}}",
+  "@statsTagAbout": {
+    "description": "One short line under a tag’s name on All tags: what the tag covers. tag as in statsTagName; empty for a tag whose name says enough",
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
   "statsTagUnansweredValue": "–",
   "@statsTagUnansweredValue": {
     "description": "Where a tag's share known would be, for a tag with nothing taught yet."

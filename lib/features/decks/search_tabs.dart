@@ -53,32 +53,34 @@ class SearchSession {
 /// deck result kind: `culture:film`, `culture:decks`, `culture:all`.
 const String cultureTabPrefix = 'culture:';
 
-/// A search kind's name for a tab or a hint: the sections file's, in the first
-/// language the learner reads that it is written in, else the app's own name
-/// for the kinds the code knows, else the id.
+/// A search kind's name for a tab or a hint: the sections file's in the app's
+/// language, else the app's own name for the kinds the code knows (the file
+/// gives most names in English alone), else the file's in the first language
+/// the learner reads that it is written in, else the id.
 String searchKindName(
   AppLocalizations l10n,
   DeckSections sections,
   List<String> spoken,
   String kind,
 ) {
-  final named = sections.searchKind(kind);
-  if (named != null && named.names.isNotEmpty) {
-    return nameIn(named.names, spoken);
-  }
-  return switch (kind) {
-    ResultKind.situations => l10n.searchKindSituations,
-    ResultKind.topics => l10n.searchKindTopics,
-    ResultKind.decks => l10n.searchKindDecks,
-    ResultKind.concepts => l10n.searchKindConcepts,
-    ResultKind.cards => l10n.searchKindWords,
-    ResultKind.units => l10n.searchKindUnits,
-    'culture' => l10n.searchKindCulture,
-    'proverbs' => l10n.searchKindProverbs,
-    'multiword' => l10n.searchKindMultiword,
-    _ => kind,
-  };
+  final names = sections.searchKind(kind)?.names;
+  return names?[l10n.localeName] ??
+      _ownKindName(l10n, kind) ??
+      (names == null || names.isEmpty ? kind : nameIn(names, spoken));
 }
+
+String? _ownKindName(AppLocalizations l10n, String kind) => switch (kind) {
+  ResultKind.situations => l10n.searchKindSituations,
+  ResultKind.topics => l10n.searchKindTopics,
+  ResultKind.decks => l10n.searchKindDecks,
+  ResultKind.concepts => l10n.searchKindConcepts,
+  ResultKind.cards => l10n.searchKindWords,
+  ResultKind.units => l10n.searchKindUnits,
+  'culture' => l10n.searchKindCulture,
+  'proverbs' => l10n.searchKindProverbs,
+  'multiword' => l10n.searchKindMultiword,
+  _ => null,
+};
 
 /// One tab: a search kind, what it is called and how many results it has.
 class ResultTab {

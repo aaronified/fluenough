@@ -22,6 +22,7 @@ import 'package:fluenough/features/stats/progress_mastery.dart';
 import 'package:fluenough/features/stats/skill_star.dart';
 import 'package:fluenough/features/stats/stats_numbers.dart';
 import 'package:fluenough/features/stats/stats_page.dart';
+import 'package:fluenough/features/stats/tag_names.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/widgets/language_bar.dart';
 import 'package:fluenough/features/gallery/fixtures.dart';
@@ -878,12 +879,31 @@ void main() {
       tester.view.physicalSize = const Size(390 * 3, 4000 * 3);
       await tester.pumpAndSettle();
       expect(find.text(l10n.statsWeakestTags), findsOneWidget);
+      // By the names a learner can read, never a deck's own code.
+      final named = <String, String>{
+        for (final tag in numbers.weakestTags.keys) tag: ?tagName(l10n, tag),
+      };
+      expect(named, isNotEmpty);
+      for (final name in named.values.take(3)) {
+        expect(find.text(name), findsWidgets, reason: name);
+      }
       for (final tag in numbers.weakestTags.keys) {
-        expect(find.text(tag), findsWidgets, reason: tag);
+        expect(find.text(tag), findsNothing, reason: tag);
       }
       expect(find.text(l10n.statsLeeches(leeches)), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
+  });
+
+  test('a tag has a name in every app language, and an unknown one none', () {
+    for (final locale in AppLocalizations.supportedLocales) {
+      final l10n = lookupAppLocalizations(locale);
+      for (final tag in <String>['dental-retroflex', 'vowel-length']) {
+        expect(tagName(l10n, tag), isNot(contains(tag)), reason: '$locale');
+        expect(tagAbout(l10n, tag), isNotNull, reason: '$locale');
+      }
+      expect(tagName(l10n, 'verbs-3'), isNull);
+    }
   });
 
   group('the star', () {

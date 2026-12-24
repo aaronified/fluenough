@@ -20,6 +20,7 @@ import '../downloads/download_text.dart';
 import '../situations/situation_page.dart' show SituationRequest;
 import 'deck_content.dart';
 import 'result_marks.dart';
+import 'search_tabs.dart' show searchKindName;
 import 'unit_labels.dart';
 import 'word_sheet.dart';
 
@@ -220,10 +221,12 @@ Widget _cultureRow(
   if (card == null || entry == null) return const SizedBox.shrink();
   final language = state.languageByCode(index.language) ?? entry.language;
   final sections = state.catalogOf(index.language).sections;
-  final kind = sections.searchKind(result.row.kind);
-  final kindName = kind == null
-      ? result.row.kind
-      : nameIn(kind.names, spokenFor(context, state));
+  final kindName = searchKindName(
+    AppLocalizations.of(context)!,
+    sections,
+    spokenFor(context, state),
+    result.row.kind,
+  );
   return ResultRow(
     title: card.target,
     titleWidget: TargetText(
@@ -404,7 +407,12 @@ class _DeckResultRowState extends State<_DeckResultRow> {
       tags: <Widget>[
         if (genre != null)
           ResultTag(
-            text: nameIn(genre.names, spoken),
+            // A genre is named as its tab in the search is.
+            text:
+                genre.names[l10n.localeName] == null &&
+                    genre.id == genre.searchKind
+                ? searchKindName(l10n, sections, spoken, genre.id)
+                : nameIn(genre.names, spoken),
             style: ResultTagStyle.kind,
           )
         else if (entry != null)
