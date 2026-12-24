@@ -225,6 +225,13 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2462](https://github.com/aaronified/fluenough/issues/2462) The theme preview word is split, leaving a half letter or a lone sign
 - [#2463](https://github.com/aaronified/fluenough/issues/2463) Progress tiles cut their text off
 - [#2464](https://github.com/aaronified/fluenough/issues/2464) Web: the storage warning is squeezed into a narrow column
+- [#2465](https://github.com/aaronified/fluenough/issues/2465) The language name in the top switcher is cut off although there is room
+- [#2466](https://github.com/aaronified/fluenough/issues/2466) The skill icon key and a grammar table are cut at the right edge
+- [#2467](https://github.com/aaronified/fluenough/issues/2467) Urdu words are aligned differently from row to row in word lists
+- [#2468](https://github.com/aaronified/fluenough/issues/2468) High contrast makes the selected chips unreadable
+- [#2469](https://github.com/aaronified/fluenough/issues/2469) Some dark theme text has weak contrast (Switch button, skill names)
+- [#2470](https://github.com/aaronified/fluenough/issues/2470) The ABC icon on the selected Transliteration button is almost invisible
+- [#2471](https://github.com/aaronified/fluenough/issues/2471) Week labels overlap in the mastery charts
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -349,8 +356,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1194](https://github.com/aaronified/fluenough/issues/1194) Language: Lojban: full deck format
 - [#1195](https://github.com/aaronified/fluenough/issues/1195) Language: Interslavic: full deck format
 - [#1196](https://github.com/aaronified/fluenough/issues/1196) Language: Afrikaans: full deck format
-- [#1196](https://github.com/aaronified/fluenough/issues/1196) Language: Afrikaans: full deck format
-- [#1197](https://github.com/aaronified/fluenough/issues/1197) Language: Dutch: full deck format
 - [#1197](https://github.com/aaronified/fluenough/issues/1197) Language: Dutch: full deck format
 - [#1198](https://github.com/aaronified/fluenough/issues/1198) Language: Ukrainian: full deck format
 - [#1199](https://github.com/aaronified/fluenough/issues/1199) Language: Indonesian: full deck format
@@ -358,6 +363,8 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1202](https://github.com/aaronified/fluenough/issues/1202) Language: Mycenaean Greek: full deck format
 - [#1203](https://github.com/aaronified/fluenough/issues/1203) Language: Sumerian: full deck format
 - [#1204](https://github.com/aaronified/fluenough/issues/1204) Language: Egyptian: full deck format
+- [#1204](https://github.com/aaronified/fluenough/issues/1204) Language: Egyptian: full deck format
+- [#1205](https://github.com/aaronified/fluenough/issues/1205) Language: Proto-Indo-European: full deck format
 - [#1205](https://github.com/aaronified/fluenough/issues/1205) Language: Proto-Indo-European: full deck format
 - [#1207](https://github.com/aaronified/fluenough/issues/1207) Language: Latin: full deck format
 - [#1208](https://github.com/aaronified/fluenough/issues/1208) Language: Old English: full deck format
