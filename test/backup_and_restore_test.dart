@@ -904,6 +904,9 @@ void main() {
             final l10n = l10nOf(tester);
             await tester.tap(find.text(l10n.settingsDataRestore));
             await tester.pumpAndSettle();
+            // The sheet scrolls where it is taller than the phone.
+            await tester.ensureVisible(find.text(l10n.settingsRestoreConfirm));
+            await tester.pumpAndSettle();
             await tester.tap(find.text(l10n.settingsRestoreConfirm));
             await tester.pumpAndSettle();
             expect(find.text(l10n.settingsDataRestoreFailed), findsOneWidget);

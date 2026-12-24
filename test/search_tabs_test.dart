@@ -281,6 +281,8 @@ void main() {
       expect(find.text('House visit'), findsNothing);
       // What is typed looks in the type alone.
       await tester.enterText(find.byType(TextField), 'house');
+      // The search waits for a pause in the typing.
+      await tester.pump(const Duration(milliseconds: 200));
       await tester.pumpAndSettle();
       expect(find.text('House words'), findsOneWidget);
       expect(find.text('Library words'), findsNothing);

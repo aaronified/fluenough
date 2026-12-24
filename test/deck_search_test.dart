@@ -302,7 +302,16 @@ void main() {
     }
 
     Future<void> type(WidgetTester tester, String text) async {
-      await tester.enterText(find.byType(TextField), text);
+      final field = find.byType(TextField);
+      if (field.evaluate().isEmpty) {
+        // The path opens at the unit up next, the bar scrolled away: back up.
+        tester
+            .widget<CustomScrollView>(find.byType(CustomScrollView))
+            .controller!
+            .jumpTo(0);
+        await tester.pumpAndSettle();
+      }
+      await tester.enterText(field, text);
       await tester.pumpAndSettle();
     }
 
