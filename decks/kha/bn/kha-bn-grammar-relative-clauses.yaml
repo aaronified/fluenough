@@ -1,0 +1,20 @@
+schema: 1
+id: "kha-bn-grammar-relative-clauses"
+kind: "layer"
+core: "kha-grammar-relative-clauses"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "যে, এই"
+description: "ba দিয়ে তৈরি সম্বন্ধবাচক সর্বনাম আর ne দিয়ে তৈরি কাছের জিনিস দেখানোর শব্দ, Gurdon-এর The Khasis (দ্বিতীয় সংস্করণ, 1914; Project Gutenberg eBook 12786, পাবলিক ডোমেন) থেকে। খাসিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "যে, এই"
+  slot_name: "লিঙ্গের শব্দ"
+  slots:
+    "u": "u দিয়ে (ছেলে)"
+    "ka": "ka দিয়ে (মেয়ে)"
+    "i": "i দিয়ে (ছোট বা আদরের)"
+    "ki": "ki দিয়ে (বহুবচন)"
+  entries:
+    "ba": "যে, যা"
+    "ne": "এই (কাছের)"

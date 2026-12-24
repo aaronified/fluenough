@@ -1,0 +1,27 @@
+schema: 1
+id: "kha-bn-grammar-prepositions"
+kind: "layer"
+core: "kha-grammar-prepositions"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "lum-এর সঙ্গে কারকের শব্দ"
+description: "lum 'পাহাড়'-এর সব কারকের রূপ, কারক বোঝানোর শব্দ সমেত, Gurdon-এর The Khasis (দ্বিতীয় সংস্করণ, 1914; Project Gutenberg eBook 12786, পাবলিক ডোমেন)-এর সারণি থেকে। খাসিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "lum-এর সঙ্গে কারকের শব্দ"
+  slot_name: "কারক"
+  slots:
+    "nom-s": "কর্তা, এক"
+    "nom-p": "কর্তা, অনেক"
+    "acc-s": "কর্ম (কে), এক"
+    "acc-p": "কর্ম (কে), অনেক"
+    "ins-s": "করণ (দিয়ে), এক"
+    "ins-p": "করণ (দিয়ে), অনেক"
+    "abl-s": "অপাদান (থেকে), এক"
+    "abl-p": "অপাদান (থেকে), অনেক"
+    "gen-s": "সম্বন্ধ (র, এর), এক"
+    "gen-p": "সম্বন্ধ (র, এর), অনেক"
+    "loc-s": "অধিকরণ (এ, তে), এক"
+    "loc-p": "অধিকরণ (এ, তে), অনেক"
+  entries:
+    "lum": "পাহাড়, টিলা"

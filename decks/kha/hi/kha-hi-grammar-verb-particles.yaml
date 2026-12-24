@@ -1,0 +1,19 @@
+schema: 1
+id: "kha-hi-grammar-verb-particles"
+kind: "layer"
+core: "kha-grammar-verb-particles"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "'नहीं' वाले सहायक शब्द"
+description: "thoh 'लिखना' के 'नहीं' वाले रूप, अंग्रेज़ी Wikipedia के लेख Khasi language (संस्करण 1386202295, CC BY-SA 4.0) से, जो Roberts की Grammar of the Khassi Language (1891) का हवाला देता है। अभी तक खासी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "'नहीं' वाले सहायक शब्द"
+  slot_name: "नकार"
+  slots:
+    "does": "वह नहीं करता"
+    "did": "उसने नहीं किया"
+    "will": "वह नहीं करेगा"
+    "should": "उसे नहीं करना चाहिए"
+  entries:
+    "thoh": "लिखना"

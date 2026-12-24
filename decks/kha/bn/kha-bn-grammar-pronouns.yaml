@@ -1,0 +1,23 @@
+schema: 1
+id: "kha-bn-grammar-pronouns"
+kind: "layer"
+core: "kha-grammar-pronouns"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রিয়ার সঙ্গে সর্বনাম"
+description: "ক্রিয়ার আগে বসা ব্যক্তিবাচক সর্বনাম, ইংরেজি Wikipedia-র Khasi language নিবন্ধ (সংস্করণ 1386202295, CC BY-SA 4.0) থেকে, যা Roberts-এর Grammar of the Khassi Language (1891) উদ্ধৃত করে। খাসিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ক্রিয়ার সঙ্গে সর্বনাম"
+  slot_name: "পুরুষ"
+  slots:
+    "nga": "আমি, nga"
+    "me": "তুমি (ছেলেকে), me"
+    "pha": "তুমি (মেয়েকে), pha"
+    "u": "সে (ছেলে), u"
+    "ka": "সে (মেয়ে), ka"
+    "ngi": "আমরা, ngi"
+    "phi": "তোমরা, বা আপনি (সম্মান দিয়ে), phi"
+    "ki": "ওরা, ki"
+  entries:
+    "thoh": "লেখা"

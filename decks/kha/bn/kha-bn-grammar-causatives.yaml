@@ -1,0 +1,23 @@
+schema: 1
+id: "kha-bn-grammar-causatives"
+kind: "layer"
+core: "kha-grammar-causatives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "pyn- দিয়ে \"করানো\" বোঝানো ক্রিয়া"
+description: "ক্রিয়া আর pyn- জুড়ে তৈরি তাদের প্রযোজক রূপ। প্রথম ছটা সারি ইংরেজি Wikipedia-র Khasi language নিবন্ধ (সংস্করণ 1386202295, CC BY-SA 4.0) থেকে, যা Roberts-এর Grammar of the Khassi Language (1891) উদ্ধৃত করে; iap আর pyniap Gurdon-এর The Khasis (দ্বিতীয় সংস্করণ, 1914; Project Gutenberg eBook 12786, পাবলিক ডোমেন) থেকে। খাসিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "pyn- দিয়ে \"করানো\" বোঝানো ক্রিয়া"
+  slot_name: "রূপ"
+  slots:
+    "base": "মূল ক্রিয়া"
+    "causative": "কাজটা করানো"
+  entries:
+    "hiar": "নেমে আসা (প্রযোজক: নামানো, রপ্তানি করা)"
+    "tip": "জানা (প্রযোজক: জানানো)"
+    "phuh": "ফোটা (ফুল) (প্রযোজক: সুন্দর করা)"
+    "iaid": "হাঁটা (প্রযোজক: চালানো, চালু করা)"
+    "jot": "ছেঁড়া (প্রযোজক: নষ্ট করা)"
+    "poi": "পৌঁছোনো (প্রযোজক: পৌঁছে দেওয়া)"
+    "iap": "মরা (প্রযোজক: মেরে ফেলা)"

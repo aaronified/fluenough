@@ -1,0 +1,23 @@
+schema: 1
+id: "kha-bn-grammar-past-tense"
+kind: "layer"
+core: "kha-grammar-past-tense"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "হওয়া: অতীত"
+description: "long 'হওয়া'-র অতীত কালের রূপ, সহায়ক শব্দ la দিয়ে, Gurdon-এর The Khasis (দ্বিতীয় সংস্করণ, 1914; Project Gutenberg eBook 12786, পাবলিক ডোমেন)-এর ক্রিয়ারূপের সারণি থেকে। খাসিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "হওয়া: অতীত"
+  slot_name: "পুরুষ"
+  slots:
+    "nga": "আমি, nga"
+    "me": "তুমি (ছেলেকে), me"
+    "pha": "তুমি (মেয়েকে), pha"
+    "u": "সে (ছেলে), u"
+    "ka": "সে (মেয়ে), ka"
+    "ngi": "আমরা, ngi"
+    "phi": "তোমরা, বা আপনি (সম্মান দিয়ে), phi"
+    "ki": "ওরা, ki"
+  entries:
+    "long": "হওয়া"
