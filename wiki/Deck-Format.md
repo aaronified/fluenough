@@ -2677,7 +2677,7 @@ language: { code: "qbe", iso639_3: "eng", name: "English Braille", script: "brai
   equivalent (`b`, `1`, "capital letter indicator"), and its note begins
   with its dots, "Dots 1-2", then says how it relates to cells learned
   before. There is no `reading`: beside the cell it would give the answer
-  away. Every card is `modes: ["recognition", "production"]`. A note that
+  away. Every card is `modes: ["listening", "speaking"]`. A note that
   quotes a letter's cell gives its letter after it, `⠁ (a)`, as a word in a
   script takes its reading.
 - **One cell, one card.** Where UEB gives one cell two uses, as ⠦ for the
@@ -2734,7 +2734,7 @@ units:
 | `regions` | no | The language's regions ([Regions](#regions)). |
 | `genders` | no | The language's gender classes, such as `["m", "f"]`, or `[]` for a language without gender: what a noun's `gender` may be ([Gender](#gender)). |
 | `levels` | no | The words per level, such as `{ A1: 120, A2: 60, B1: 80 }`, in place of the default sizes ([The sizes](#the-b1-plan), [ADR-0045](ADR-0045-Path-Level-Sizes)). |
-| `achievement_sets` | no | The sets the Achievements count (#322): a list of `{ id, kind, decks }`, about 14 a course. `id` is `[a-z0-9-]+` and unique, `kind` is `word` (Pronouns, Family) or `grammar` (Past tense), and `decks` are core ids the path lists: the deck, its sentences deck and its reading deck. A set is mastered when every card of those decks has been known. A path without the key has no sets. |
+| `achievement_sets` | no | The sets the Achievements count (#322): a list of `{ id, kind, decks }`, about 14 a course. `id` is `[a-z0-9-]+` and unique, `kind` is `word` (Pronouns, Family) or `grammar` (Past tense), and `decks` are core ids the path lists: the deck, its sentences deck and its reading deck. A set is mastered when every card of those decks has been known. A path without the key has no sets. The app holds each set's name in every interface language (`_setName` in `lib/features/achievements/achievement_texts.dart`), so take an `id` another path uses where it fits; one the app has no name for is shown as its words, in English. |
 | `description` | no | Free text. |
 
 **A deck's core id** is `<lang>-<name>`: a core's own id, a layer's core
@@ -2803,7 +2803,7 @@ of the language, or whose unit was placed whole there, reads as placed.
   too: their short sentences leave out `pos: phrase`. A letter
   that sounds exactly like another, such as Bengali ন and ণ, or whose
   sound a recogniser writes another way (ঋ is written রি), is drilled by
-  reading and writing only (`modes: [recognition, production]`), since no
+  reading and writing only (`modes: ["listening", "speaking"]`), since no
   ear and no recogniser can tell them apart; so is a mark that is not a
   sound of its own, written on a host letter (কং).
 - **The move from course paths.** Until ADR-0036 a path was one course's,
@@ -3954,7 +3954,7 @@ the English layers say they are not yet checked by a native speaker).
 - **`examples`**: one or two sentences that use the letter, each with its
   `target`, `reading`, `ipa` and `bases`, as any card's examples are.
 - **`modes`**: on a letter that sounds exactly like another, `modes:
-  [recognition, production]`, so that it is drilled by reading and writing
+  ["listening", "speaking"]`, so that it is drilled by reading and writing
   only ([Paths](#paths)).
 - **`hears: "form"`**: on a word of a `<lang>-script-reading` deck, which is
   heard and typed as its form ([`hears`](#card-fields)).
@@ -4197,17 +4197,26 @@ fact carries its own text in every language it is written in. It has
 Culture, proverb, multi-word-verb and professional decks arrive as data on
 `decks-live`; the design and the reasons are in
 [Plan-Deck-Kinds-And-Topics](Plan-Deck-Kinds-And-Topics). The question types
-stay the fixed set of #107: a genre only narrows which a card may carry.
+stay the fixed set of #107: a genre only narrows which a card may be asked.
 
 **Header.** `genre`, `level`, `hidden`, `professional`, `section` and `weave`
 (table above), all on the core or single file and never on a layer.
 
-| `genre` | Header `kind` | A card may carry `modes` | Also required |
-|---|---|---|---|
-| `culture` | `vocab` (`pos: phrase`), `reading` | `recognition`, `listening` (a reading deck's questions take `reading`); never `production` or `grammar` | `level`, a `source` block and a `creator` on every card |
-| `proverbs` | `vocab` | `recognition`, `listening` | `level`, a `source` block and a `register` on every card |
-| `multiword` | `vocab`, `grammar` | `recognition`, `production`, `listening`, `grammar` on a pattern's cells | `level`, a `usage` note on every card |
-| `professional` | `vocab`, `reading` | `recognition`, `production`, `listening` | `professional`, `hidden: true`, `level`; one deck is one situation of one profession in one language |
+| `genre` | Header `kind` | A card is asked | Its `modes` (what it is left out of) | Also required |
+|---|---|---|---|---|
+| `culture` | `vocab` (`pos: phrase`), `reading` | `recognition`, `listening` (a reading deck's questions take `reading`); never `production` or `grammar` | `["production", "speaking"]` | `level`, a `source` block and a `creator` on every card |
+| `proverbs` | `vocab` | `recognition`, `listening` | `["production", "speaking"]` | `level`, a `source` block and a `register` on every card |
+| `multiword` | `vocab`, `grammar` | `recognition`, `production`, `listening`, `grammar` on a pattern's cells | `["speaking"]` | `level`, a `usage` note on every card |
+| `professional` | `vocab`, `reading` | `recognition`, `production`, `listening` | `["speaking"]` | `professional`, `hidden: true`, `level`; one deck is one situation of one profession in one language |
+
+`modes` means here what it means on every card, the skills the card is left
+**out of**, so a `vocab` genre deck's card names each vocabulary skill its genre
+does not ask, and never `recognition`. The validator refuses a card that leaves
+one of them unnamed, no `modes` at all included. A card may name more, such as
+`listening` for a word the phone's voice cannot read. A `ref` in a
+`multiword` or `professional` deck that gives no `modes` keeps the word's own;
+in a `culture` or `proverbs` deck it names them, as the word itself is typed and
+spoken.
 
 **Levels.** `A1 < A2 < B1 < B2 < C1 < C2`. A deck's `level` is the lowest it
 suits; a card's `level` (optional) may not be lower. A learner's level in a
@@ -4243,6 +4252,13 @@ The validator requires `date`, `basis`, `jurisdiction`, `rights_checked`,
 `author`, `work` or `collection`, and `edition` or `url`; checks the
 public-domain floor; limits `quotation` to 25 words and 5 cards a deck; and
 allows `oral-tradition` for proverbs and folk items only.
+
+**Verse.** A verse of two or more lines is written with its line breaks, `\n`
+in the quoted string, in `target`, in `reading` at the same words, and in the
+layer's `native` where the translation is verse too:
+`target: "Twinkle, twinkle, little star,\nHow I wonder what you are!"`. Never a
+` / ` between lines, and never a break in `ipa` or `phonetic`. The app shows the
+lines as lines and reads them aloud as one text.
 
 **Creators.** A culture card names its creator, `creator: "te-gurajada"`. A
 creator appears once, in `decks/creators/<code>.yaml` (`kind: creators`), a

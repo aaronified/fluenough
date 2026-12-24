@@ -1141,6 +1141,19 @@ class IsoAndIpa(unittest.TestCase):
             self.write("hi-en-probe.yaml", vocab("Saṃskṛtam", "sɐ̃skr̩t̪ɐm")),
             "lowercase IAST letters")
 
+    def _a_verse_reading_breaks_where_its_lines_do(self) -> None:
+        # In the double-quoted YAML this is the escape, so a line break (#2484).
+        self.romanisation()
+        ipa = "nəməst̪eː"
+        self.assertEqual(
+            self.write("hi-en-probe.yaml", vocab(r"namastē\nnamastē", ipa)).errors, [])
+        self.assertRejected(
+            self.write("hi-en-probe.yaml", vocab(r"namastē\nNamastē", ipa)),
+            "lowercase ISO 15919 letters")
+        self.assertRejected(
+            self.write("hi-en-probe.yaml", vocab(r"namastē\n\nnamastē", ipa)),
+            "lowercase ISO 15919 letters")
+
     def _typed_needs_the_standard(self) -> None:
         text = ROMANISATION.format(typed=TYPED).replace(
             'standard: "ISO 15919"\n', "")
@@ -1211,6 +1224,7 @@ class IsoAndIpa(unittest.TestCase):
             self._an_iso_romanisation_file_is_valid,
             self._iso_15919_and_iast_are_the_standards_known,
             self._iast_adds_the_anusvara_dot_m_and_the_vocalic_long_letters,
+            self._a_verse_reading_breaks_where_its_lines_do,
             self._typed_needs_the_standard,
             self._typed_pairs_are_iso_letters_and_how_they_are_typed,
             self._with_the_standard_readings_are_iso_letters,

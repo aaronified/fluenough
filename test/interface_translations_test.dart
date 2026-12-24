@@ -10,6 +10,8 @@ import 'package:fluenough/app/home_widget_words.dart';
 import 'package:fluenough/app/interface_locale.dart';
 import 'package:fluenough/app/reminder_words.dart';
 import 'package:fluenough/app/settings.dart';
+import 'package:fluenough/core/achievements/achievement.dart';
+import 'package:fluenough/features/achievements/achievement_texts.dart';
 import 'package:fluenough/features/languages/language_pick_list.dart';
 import 'package:fluenough/features/languages/language_views.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
@@ -34,6 +36,53 @@ void main() {
         );
       }
     }
+  });
+
+  test('the sets of a course are named in each interface language', () {
+    // Spanish's, as its path chooses them (#2513).
+    const sets = <String>[
+      'pronouns',
+      'numbers-1-20',
+      'everyday-words',
+      'nouns-and-adjectives',
+      'present-tense',
+      'food',
+      'places',
+      'weather',
+      'eating-out',
+      'preterite',
+      'imperfect',
+      'health',
+      'abstract-words',
+      'subjunctive',
+      'the-passive',
+    ];
+    final latin = RegExp('[A-Za-z]');
+    for (final code in <String>['bn', 'gu', 'hi', 'ta', 'te']) {
+      final l10n = lookupAppLocalizations(Locale(code));
+      for (final set in sets) {
+        final badge = AchievementDef.deckSet(set, grammar: false);
+        for (final name in <String>[badge.name(l10n), badge.fullName(l10n)]) {
+          expect(name, isNot(contains(latin)), reason: '$code, $set');
+        }
+      }
+    }
+  });
+
+  test('a set name reads well inside the sentences about its badge', () {
+    final l10n = lookupAppLocalizations(const Locale('en'));
+    final keigo = AchievementDef.deckSet('keigo', grammar: true);
+    for (final line in <String>[keigo.how(l10n), keigo.done(l10n, cards: 40)]) {
+      expect(line, contains('keigo (respectful speech)'));
+    }
+    // Several past-tense decks, not the one table.
+    final past = AchievementDef.deckSet('past-tenses', grammar: true);
+    expect(past.fullName(l10n), 'Past tenses');
+  });
+
+  test('a set the app has no name for is its id as words', () {
+    final badge = AchievementDef.deckSet('sea-songs', grammar: false);
+    expect(badge.name(lookupAppLocalizations(const Locale('en'))), 'Sea songs');
   });
 
   testWidgets('a language is found by the name shown, and listed by it', (

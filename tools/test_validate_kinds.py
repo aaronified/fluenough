@@ -165,25 +165,68 @@ class Header(KindsCase):
 class Modes(KindsCase):
     def test_a_culture_card_is_not_typed(self) -> None:
         self.edit(CULTURE, lambda d: card(d, "zz-9201").__setitem__(
-            "modes", ["recognition", "production"]))
-        self.assertIn("mode 'production' is not allowed on a culture card",
+            "modes", ["speaking"]))
+        self.assertIn("modes must leave out production on a culture card",
                       "\n".join(self.errors(CULTURE)))
 
-    def test_a_proverb_is_only_recognised_and_heard(self) -> None:
+    def test_a_genre_card_with_no_modes_is_refused(self) -> None:
+        for rel, cid, skills in ((CULTURE, "zz-9201", "production and speaking"),
+                                 (PROVERBS, "zz-9401", "production and speaking"),
+                                 (MULTIWORD, "zz-9501", "speaking"),
+                                 (MEDICINE, "zz-9601", "speaking")):
+            self.edit(rel, lambda d: card(d, cid).pop("modes"))
+            self.assertIn(f"card {cid}: modes must leave out {skills} on a",
+                          "\n".join(self.errors(rel)))
+
+    def test_a_genre_card_is_always_asked_recognition(self) -> None:
+        # The list of what a card IS asked, the mistake of #2388.
+        for rel, cid, modes in (
+                (CULTURE, "zz-9201", ["recognition", "listening"]),
+                (PROVERBS, "zz-9401", ["recognition", "listening"]),
+                (MULTIWORD, "zz-9501", ["recognition", "production", "listening"]),
+                (MEDICINE, "zz-9601", ["recognition", "production", "listening"])):
+            self.edit(rel, lambda d: card(d, cid).__setitem__("modes", modes))
+            errors = "\n".join(self.errors(rel))
+            self.assertIn("card is always asked recognition", errors)
+            self.assertIn("modes must leave out", errors)
+
+    def test_a_genre_card_may_leave_out_more(self) -> None:
+        self.edit(MULTIWORD, lambda d: card(d, "zz-9501").__setitem__(
+            "modes", ["listening", "speaking"]))
+        self.assertEqual(self.errors(MULTIWORD), [])
+
+    def test_a_proverb_has_no_grammar_to_leave_out(self) -> None:
         self.edit(PROVERBS, lambda d: card(d, "zz-9401").__setitem__(
-            "modes", ["recognition", "grammar"]))
+            "modes", ["production", "speaking", "grammar"]))
         self.assertIn("mode 'grammar' is not allowed on a proverbs card",
                       "\n".join(self.errors(PROVERBS)))
 
-    def test_a_multiword_verb_may_be_produced(self) -> None:
+    def test_a_multiword_verb_may_name_grammar(self) -> None:
         self.edit(MULTIWORD, lambda d: card(d, "zz-9501").__setitem__(
-            "modes", ["recognition", "production", "listening", "grammar"]))
+            "modes", ["speaking", "grammar"]))
         self.assertEqual(self.errors(MULTIWORD), [])
 
     def test_a_professional_card_is_not_a_grammar_cell(self) -> None:
-        self.edit(MEDICINE, lambda d: card(d, "zz-9601").__setitem__("modes", ["grammar"]))
+        self.edit(MEDICINE, lambda d: card(d, "zz-9601").__setitem__(
+            "modes", ["speaking", "grammar"]))
         self.assertIn("mode 'grammar' is not allowed on a professional card",
                       "\n".join(self.errors(MEDICINE)))
+
+    def test_a_ref_without_modes_keeps_the_words_own(self) -> None:
+        self.edit(MEDICINE, lambda d: d["cards"].append({"ref": "zz-9001"}))
+        self.assertNotIn("card zz-9001", "\n".join(self.errors(MEDICINE)))
+        self.edit(MEDICINE, lambda d: d["cards"][-1].__setitem__("modes", ["listening"]))
+        self.assertIn("card zz-9001: modes must leave out speaking",
+                      "\n".join(self.errors(MEDICINE)))
+
+    def test_a_culture_or_proverbs_ref_names_what_it_leaves_out(self) -> None:
+        for rel in (CULTURE, PROVERBS):
+            self.edit(rel, lambda d: d["cards"].append({"ref": "zz-9001"}))
+            self.assertIn("card zz-9001: modes must leave out production and speaking",
+                          "\n".join(self.errors(rel)))
+            self.edit(rel, lambda d: d["cards"][-1].__setitem__(
+                "modes", ["production", "speaking"]))
+            self.assertNotIn("card zz-9001: modes", "\n".join(self.errors(rel)))
 
     def test_a_mode_outside_the_fixed_set_is_still_refused(self) -> None:
         self.edit(CULTURE, lambda d: card(d, "zz-9201").__setitem__("modes", ["dance"]))
