@@ -1,0 +1,20 @@
+schema: 1
+id: "pa-bn-grammar-perfect"
+kind: "layer"
+core: "pa-grammar-perfect"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রিয়া: পুরাঘটিত বর্তমান"
+description: "কোর্সের প্রতিটা ক্রিয়া: পুরাঘটিত বর্তমান। পাঞ্জাবিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "রূপ"
+  slots:
+    "m-sg": "করেছে: একজন পুরুষ বা পুংলিঙ্গ জিনিস"
+    "f-sg": "করেছে: একজন মহিলা বা স্ত্রীলিঙ্গ জিনিস"
+    "m-pl": "করেছে: পুরুষেরা বা মেশানো দল"
+    "f-pl": "করেছে: মহিলারা বা স্ত্রীলিঙ্গ জিনিস"
+rules:
+  "pa-rule-perfect":
+    name: "পুরাঘটিত বর্তমান: অতীতের রূপ আর ਹੈ (hai) বা ਹਨ (han)"
+    explanation: "কিছু হয়ে গেছে বলতে অতীতের রূপের পরে একজন হলে {1} আর একের বেশি হলে {2} বসান।"

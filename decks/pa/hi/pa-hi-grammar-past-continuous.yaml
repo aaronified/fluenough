@@ -1,0 +1,20 @@
+schema: 1
+id: "pa-hi-grammar-past-continuous"
+kind: "layer"
+core: "pa-grammar-past-continuous"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "क्रियाएँ: कर रहा था"
+description: "कोर्स की हर क्रिया: कर रहा था। अभी तक पंजाबी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "रूप"
+  slots:
+    "m-sg": "कर रहा था: एक पुरुष या पुल्लिंग चीज़"
+    "f-sg": "कर रही थी: एक स्त्री या स्त्रीलिंग चीज़"
+    "m-pl": "कर रहे थे: पुरुष या मिला-जुला समूह"
+    "f-pl": "कर रही थीं: स्त्रियाँ या स्त्रीलिंग चीज़ें"
+rules:
+  "pa-rule-past-continuous":
+    name: "कर रहा था: धातु, ਰਿਹਾ (rihā) और ਸੀ (sī)"
+    explanation: "जो चल रहा था, उसके लिए क्रिया की धातु, फिर काम करने वाले के हिसाब से {1}, {2}, {3} या {4}, फिर {5} या {6}।"

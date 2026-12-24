@@ -1,0 +1,18 @@
+schema: 1
+id: "pa-hi-grammar-imperatives"
+kind: "layer"
+core: "pa-grammar-imperatives"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "क्रियाएँ: आदेश"
+description: "कोर्स की हर क्रिया: आदेश। अभी तक पंजाबी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "रूप"
+  slots:
+    "tu": "आदेश, एक व्यक्ति को ('तू')"
+    "tusi": "आदेश, आदर से या कई लोगों को ('आप')"
+rules:
+  "pa-rule-imperatives":
+    name: "आदेश: धातु, या -ਓ (-o)"
+    explanation: "अपनेपन में आदेश आम तौर पर अकेली धातु होता है, जैसे {1}; आदर से या कई लोगों को कहना हो तो -ਓ (-o) जुड़ता है, जैसे {2}।"
