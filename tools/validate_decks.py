@@ -8426,7 +8426,7 @@ def _check_genre_modes(r: Report, where: str, card: dict, spec: dict,
     """A genre card's `modes` lists the skills it is left out of, as on every
     card (#2388): each vocabulary skill its genre does not ask, and never
     recognition, which every genre asks."""
-    if is_ref and "modes" not in card:
+    if is_ref and "modes" not in card and "production" in spec["skills"]:
         return  # The word keeps the skills it is taught in where it is written.
     modes = card.get("modes")
     if modes is None:

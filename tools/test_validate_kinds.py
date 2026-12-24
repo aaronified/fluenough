@@ -219,6 +219,15 @@ class Modes(KindsCase):
         self.assertIn("card zz-9001: modes must leave out speaking",
                       "\n".join(self.errors(MEDICINE)))
 
+    def test_a_culture_or_proverbs_ref_names_what_it_leaves_out(self) -> None:
+        for rel in (CULTURE, PROVERBS):
+            self.edit(rel, lambda d: d["cards"].append({"ref": "zz-9001"}))
+            self.assertIn("card zz-9001: modes must leave out production and speaking",
+                          "\n".join(self.errors(rel)))
+            self.edit(rel, lambda d: d["cards"][-1].__setitem__(
+                "modes", ["production", "speaking"]))
+            self.assertNotIn("card zz-9001: modes", "\n".join(self.errors(rel)))
+
     def test_a_mode_outside_the_fixed_set_is_still_refused(self) -> None:
         self.edit(CULTURE, lambda d: card(d, "zz-9201").__setitem__("modes", ["dance"]))
         self.assertIn("unknown mode 'dance'", "\n".join(self.errors(CULTURE)))

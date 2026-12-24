@@ -2677,7 +2677,7 @@ language: { code: "qbe", iso639_3: "eng", name: "English Braille", script: "brai
   equivalent (`b`, `1`, "capital letter indicator"), and its note begins
   with its dots, "Dots 1-2", then says how it relates to cells learned
   before. There is no `reading`: beside the cell it would give the answer
-  away. Every card is `modes: ["recognition", "production"]`. A note that
+  away. Every card is `modes: ["listening", "speaking"]`. A note that
   quotes a letter's cell gives its letter after it, `⠁ (a)`, as a word in a
   script takes its reading.
 - **One cell, one card.** Where UEB gives one cell two uses, as ⠦ for the
@@ -2803,7 +2803,7 @@ of the language, or whose unit was placed whole there, reads as placed.
   too: their short sentences leave out `pos: phrase`. A letter
   that sounds exactly like another, such as Bengali ন and ণ, or whose
   sound a recogniser writes another way (ঋ is written রি), is drilled by
-  reading and writing only (`modes: [recognition, production]`), since no
+  reading and writing only (`modes: ["listening", "speaking"]`), since no
   ear and no recogniser can tell them apart; so is a mark that is not a
   sound of its own, written on a host letter (কং).
 - **The move from course paths.** Until ADR-0036 a path was one course's,
@@ -3954,7 +3954,7 @@ the English layers say they are not yet checked by a native speaker).
 - **`examples`**: one or two sentences that use the letter, each with its
   `target`, `reading`, `ipa` and `bases`, as any card's examples are.
 - **`modes`**: on a letter that sounds exactly like another, `modes:
-  [recognition, production]`, so that it is drilled by reading and writing
+  ["listening", "speaking"]`, so that it is drilled by reading and writing
   only ([Paths](#paths)).
 - **`hears: "form"`**: on a word of a `<lang>-script-reading` deck, which is
   heard and typed as its form ([`hears`](#card-fields)).
@@ -4213,8 +4213,10 @@ stay the fixed set of #107: a genre only narrows which a card may be asked.
 **out of**, so a `vocab` genre deck's card names each vocabulary skill its genre
 does not ask, and never `recognition`. The validator refuses a card that leaves
 one of them unnamed, no `modes` at all included. A card may name more, such as
-`listening` for a word the phone's voice cannot read. A `ref` that gives no
-`modes` keeps the word's own.
+`listening` for a word the phone's voice cannot read. A `ref` in a
+`multiword` or `professional` deck that gives no `modes` keeps the word's own;
+in a `culture` or `proverbs` deck it names them, as the word itself is typed and
+spoken.
 
 **Levels.** `A1 < A2 < B1 < B2 < C1 < C2`. A deck's `level` is the lowest it
 suits; a card's `level` (optional) may not be lower. A learner's level in a
