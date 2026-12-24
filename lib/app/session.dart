@@ -1,4 +1,5 @@
 import '../core/private/private_ids.dart' show languageOfId;
+import '../core/progress/tag_spelling.dart';
 import '../core/scheduling/fsrs.dart';
 import '../core/scheduling/script_split.dart';
 import 'skill.dart';
@@ -136,11 +137,17 @@ class DrillRequest {
     : this(script: ScriptScope.only, revise: revise);
 
   /// Practice of one [tag] from Progress's All tags page: up to [count]
-  /// words the learner has been taught that carry it, picked at random, due
+  /// words the learner has been taught that carry it, in any of its spellings
+  /// ([tagSpellings]), picked at random, due
   /// or not. Only [language]'s, the one the bar at the top shows, or every
   /// language's when null. Every answer is recorded (ADR-0033).
   DrillRequest.tag(String tag, {required int count, String? language})
-    : this(revise: true, tags: <String>{tag}, limit: count, language: language);
+    : this(
+        revise: true,
+        tags: tagSpellings(tag),
+        limit: count,
+        language: language,
+      );
 
   /// The sounds of a word (ADR-0041): the IPA course's cards [cardIds], in
   /// their order, each taught, checked and practised as a lesson does. Every

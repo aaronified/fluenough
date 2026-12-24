@@ -4,6 +4,7 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/routes.dart';
 import '../../app/session.dart';
+import '../../core/progress/tag_spelling.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/hint.dart';
 import '../../ui/widgets/page_parts.dart';
@@ -64,7 +65,7 @@ class _AllTagsPageState extends State<AllTagsPage> {
           in state
               .buildSession(DrillRequest(revise: true, language: language))
               .items) {
-        for (final tag in item.card.tags) {
+        for (final tag in item.card.tags.map(tagKey).toSet()) {
           counts[tag] = (counts[tag] ?? 0) + 1;
         }
       }
@@ -127,7 +128,7 @@ class _AllTagsPageState extends State<AllTagsPage> {
               for (final entry in decks)
                 if (state.currentProfile.learns(entry.language.code) &&
                     (language == null || entry.language.code == language))
-                  for (final card in entry.cards) ...card.tags,
+                  for (final card in entry.cards) ...card.tags.map(tagKey),
             }..removeAll(numbers.weakestTags.keys);
             // Under the names a learner can read; a tag without one is a
             // deck's own label, and is left out.

@@ -1,3 +1,4 @@
+import '../../core/progress/tag_spelling.dart';
 import '../../l10n/app_localizations.dart';
 
 /// The name of the card tag [tag] in the app's language, or null for a tag
@@ -11,7 +12,8 @@ String? tagAbout(AppLocalizations l10n, String tag) =>
     _textOf(l10n.statsTagAbout, tag);
 
 String? _textOf(String Function(String) message, String tag) {
+  final key = tagKey(tag);
   // `time` is a word of its own in the strings' syntax.
-  final text = message(tag == 'time' ? 'clock' : tag.replaceAll('-', '_'));
+  final text = message(key == 'time' ? 'clock' : key.replaceAll('-', '_'));
   return text.isEmpty ? null : text;
 }

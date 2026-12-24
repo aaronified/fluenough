@@ -1,6 +1,7 @@
 import '../models/review_event.dart';
 import '../scheduling/fsrs.dart';
 import 'mastery.dart';
+import 'tag_spelling.dart';
 
 /// How well the pairs carrying one tag are known now (#678, owner,
 /// 2026-10-23: Weakest tags use FSRS today, not the all-time share of right
@@ -36,7 +37,7 @@ class TagStrength {
 /// The strength of every tag of the pairs in [reviews] (oldest first), at
 /// [now], weakest first: the larger share of taught pairs not known, then
 /// the lower mean recall now, then the tag's name. A tag with nothing taught
-/// is not listed.
+/// is not listed. The spellings of one tag are one tag ([tagKey]).
 ///
 /// A pair is a card in one mode (script skills apart), taught once it has a
 /// review and known by its last review as the star counts it. [tagsOf] says
@@ -60,7 +61,7 @@ List<TagStrength> tagStrengths(
     final parameters = parametersOf?.call(e) ?? Fsrs.w;
     final isKnown = leavesKnown(e, parameters: parameters);
     final chance = Fsrs.retrievability(e.after, now, parameters: parameters);
-    for (final tag in tagsOf(e).toSet()) {
+    for (final tag in tagsOf(e).map(tagKey).toSet()) {
       taught[tag] = (taught[tag] ?? 0) + 1;
       if (isKnown) known[tag] = (known[tag] ?? 0) + 1;
       recall[tag] = (recall[tag] ?? 0) + chance;

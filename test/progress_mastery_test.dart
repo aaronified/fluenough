@@ -903,6 +903,20 @@ void main() {
         expect(tagAbout(l10n, tag), isNotNull, reason: '$locale');
       }
       expect(tagName(l10n, 'verbs-3'), isNull);
+      // The other spellings decks use have the same name.
+      for (final (variant, tag) in <(String, String)>[
+        ('places', 'place'),
+        ('adverbs', 'adverb'),
+        ('adv', 'adverb'),
+        ('pronouns', 'pronoun'),
+        ('emergencies', 'emergency'),
+        ('questions', 'question'),
+        ('numbers', 'number'),
+        ('adj', 'adjective'),
+      ]) {
+        expect(tagName(l10n, variant), isNotNull, reason: '$locale $variant');
+        expect(tagName(l10n, variant), tagName(l10n, tag), reason: '$locale');
+      }
     }
   });
 

@@ -1607,6 +1607,14 @@ cards:
   });
 
   group('a tag\'s practice', () {
+    test('asks for the words under every spelling of the tag', () {
+      expect(DrillRequest.tag('place', count: 3).tags, <String>{
+        'place',
+        'places',
+      });
+      expect(DrillRequest.tag('food', count: 3).tags, <String>{'food'});
+    });
+
     test('a tag\'s practice is a capped set of taught words carrying the tag, '
         'and records every answer', () async {
       final state = await knowing(8);
