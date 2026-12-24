@@ -3,7 +3,23 @@ id: "ml-bn-grammar-sandhi"
 kind: "layer"
 core: "ml-grammar-sandhi"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমের সন্ধি: শব্দ কীভাবে জোড়ে"
+description: "মালয়ালমে শব্দ জোড়ার চারটে উপায় (লোপ, দ্বিত্ব, আগম আর আদেশ), ইংরেজি উইকিপিডিয়া নিবন্ধের উদাহরণ দিয়ে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "যে দুটো শব্দ জোড়ে"
   slot_name: "রূপ"
+  slots:
+    "joined": "জোড়া শব্দ"
+  entries:
+    "kandu-illa": "লোপ সন্ধি (lōpa sandhi): প্রথম শব্দের শেষ স্বর বাদ যায়"
+    "naya-kutti": "লোপ সন্ধি (lōpa sandhi): প্রথম শব্দের শেষ স্বর বাদ যায়"
+    "mara-kombu": "দ্বিত্ব সন্ধি (dvitva sandhi): দ্বিতীয় শব্দের প্রথম ব্যঞ্জন জোড়া হয়ে যায়"
+    "kai-kuli": "দ্বিত্ব সন্ধি (dvitva sandhi): দ্বিতীয় শব্দের প্রথম ব্যঞ্জন জোড়া হয়ে যায়"
+    "vazhi-ampalam": "আগম সন্ধি (āgama sandhi): দুটো স্বরের মাঝে y আসে"
+    "potu-ayi": "আগম সন্ধি (āgama sandhi): দুটো স্বরের মাঝে v আসে"
+    "vin-talam": "আদেশ সন্ধি (ādēśa sandhi): t-র জায়গায় ṭ আসে"
+    "valam-kai": "আদেশ সন্ধি (ādēśa sandhi): m-এর জায়গায় ṅ আসে"
+    "nal-ma": "আদেশ সন্ধি (ādēśa sandhi): l-এর জায়গায় ṉ আসে"
+  notes: "মালয়ালমের সন্ধির (জোড়, സന്ധി (sandhi)) নিজস্ব চার রকম আছে: লোপ, দ্বিত্ব, আগম আর আদেশ, যেমন കണ്ട് (kaṇṭ) + ഇല്ല (illa) = കണ്ടില്ല (kaṇṭilla); সূত্র: ইংরেজি উইকিপিডিয়া, Malayalam grammar, Sandhi unique to Malayalam।"

@@ -3,9 +3,25 @@ id: "ml-hi-grammar-irregular"
 kind: "layer"
 core: "ml-grammar-irregular"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मलयालम का अनियमित भूतकाल"
+description: "क्रियाएँ जिनका भूतकाल अपने वर्ग के नियम से नहीं चलता, अंग्रेज़ी विकिपीडिया लेख से। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "अनियमित भूतकाल"
   slot_name: "रूप"
+  slots:
+    "past": "भूतकाल"
   entries:
+    "irikkuka": "बैठना"
+    "paniyuka": "बनाना (इमारत)"
+    "nilkkuka": "खड़ा होना"
     "tinnuka": "खाना"
+    "peruka": "जन्म देना"
+    "aruka": "कटना; टूटकर अलग होना"
+    "vevuka": "पकना"
+    "novuka": "दुखना"
+    "cakuka": "मरना"
+    "akuka": "होना; बनना"
+    "kanuka": "देखना"
+  notes: "ये क्रियाएँ अपने वर्ग का नियम तोड़ती हैं, इसलिए ഇരിക്കുക (irikkuka) से ഇരുന്നു (irunnu) और കാണുക (kāṇuka) से കണ്ടു (kaṇṭu); स्रोत: अंग्रेज़ी विकिपीडिया, Malayalam grammar, Past tense (Exceptions and Irregulars)।"

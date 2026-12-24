@@ -3,7 +3,23 @@ id: "ml-bn-grammar-past"
 kind: "layer"
 core: "ml-grammar-past"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমের অতীত কাল"
+description: "চলতি ক্রিয়ার অতীত কাল, ইংরেজি উইকিপিডিয়া নিবন্ধের নিয়মের সারণি থেকে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "অতীত কাল"
   slot_name: "রূপ"
+  slots:
+    "past": "অতীত কাল"
+  entries:
+    "aticcu": "মারা (পেটানো)"
+    "pathippikkuka": "শেখানো; পড়ানো"
+    "nanaykkuka": "ভেজানো; জল দেওয়া"
+    "orkkuka": "ভাবা; মনে করা"
+    "tolkkuka": "হেরে যাওয়া; ফেল করা"
+    "parayuka": "বলা; জানানো"
+    "ceyyuka": "করা"
+    "ituka": "রাখা; দেওয়া (আগে হ্রস্ব স্বর)"
+    "patuka": "গাওয়া (আগে দীর্ঘ স্বর)"
+  notes: "অতীত কালের সব ক্রিয়া -ു (-u) বা -ി (-i)-এ শেষ হয়। কোন প্রত্যয় লাগবে তা ঠিক হয় মূলের শেষ ধ্বনি দিয়ে, আর সেটা অভিধানের রূপের প্রত্যয়ের জায়গায় বসে, যেমন -യുക (-yuka)-এর জায়গায় -ഞ്ഞു (-ññu): പറയുക (paṟayuka) থেকে പറഞ്ഞു (paṟaññu), আর ചെയ്യുക (ceyyuka) থেকে ചെയ്തു (ceytu); সূত্র: ইংরেজি উইকিপিডিয়া, Malayalam grammar, Past tense (Common Past Tense Formations)।"

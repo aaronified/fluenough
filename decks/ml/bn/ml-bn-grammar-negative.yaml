@@ -3,7 +3,18 @@ id: "ml-bn-grammar-negative"
 kind: "layer"
 core: "ml-grammar-negative"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমে না-বাচক"
+description: "কীভাবে 'না' বলে: একই বাক্য -ഇല്ല (-illa) বা -അല്ല (-alla) দিয়ে, ইংরেজি উইকিপিডিয়া নিবন্ধের উদাহরণ থেকে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "বাক্যকে না-বাচক করা"
   slot_name: "রূপ"
+  slots:
+    "negative": "না-বাচক রূপ"
+  entries:
+    "happy-is": "ও খুশি"
+    "happy-was": "ও খুশি ছিল"
+    "has-book": "ওর (মেয়ের) বই আছে"
+    "going": "যাচ্ছে"
+  notes: "সব কালের না-বাচক হয় -ഇല്ല (-illa) দিয়ে, শুধু 'কী হয়' বোঝানো ক্রিয়ার বর্তমানে -അല്ല (-alla) বসে, তাই അവൻ സന്തുഷ്ടനാണ് (avaṉ santuṣṭanāṇ) থেকে അവൻ സന്തുഷ്ടനല്ല (avaṉ santuṣṭanalla), আর പോകുന്നു (pōkunnu) থেকে പോകുന്നില്ല (pōkunnilla) (সূত্রে আছে അവൾ പോകുന്നില്ല (avaḷ pōkunnilla), ও যাচ্ছে না); সূত্র: ইংরেজি উইকিপিডিয়া, Malayalam grammar, Negation।"

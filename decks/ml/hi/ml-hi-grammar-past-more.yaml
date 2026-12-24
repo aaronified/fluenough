@@ -3,9 +3,19 @@ id: "ml-hi-grammar-past-more"
 kind: "layer"
 core: "ml-grammar-past-more"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मलयालम का भूतकाल: और रूप"
+description: "एक क्रिया के भूतकाल के रूप: सीधा, चल रहा, पूरा हो चुका, चलता आ रहा और आदत वाला, अंग्रेज़ी विकिपीडिया लेख की तालिका से। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "भूतकाल और उसके प्रकार"
   slot_name: "रूप"
+  slots:
+    "simple": "सीधा भूतकाल (किया)"
+    "continuous": "चल रहा था"
+    "perfect": "तब तक हो चुका था"
+    "perfect-continuous": "तब तक चलता आ रहा था"
+    "habitual": "पहले की आदत (किया करता था)"
   entries:
     "poka": "जाना"
+  notes: "പോകുക (pōkuka) के भूतकाल में हर प्रकार का एक रूप है, सीधे പോയി (pōyi) से लेकर പോയിരുന്നു (pōyirunnu) तक, जो बताता है कि काम पहले ही हो चुका था; स्रोत: अंग्रेज़ी विकिपीडिया, Malayalam grammar, Aspect (പോകുക (pōkuka) की तालिका)।"

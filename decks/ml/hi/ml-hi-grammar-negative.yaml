@@ -3,7 +3,18 @@ id: "ml-hi-grammar-negative"
 kind: "layer"
 core: "ml-grammar-negative"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मलयालम में नकार"
+description: "'नहीं' कैसे कहते हैं: वही वाक्य -ഇല്ല (-illa) या -അല്ല (-alla) के साथ, अंग्रेज़ी विकिपीडिया लेख के उदाहरणों से। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "वाक्य को नकारना"
   slot_name: "रूप"
+  slots:
+    "negative": "नकार वाला रूप"
+  entries:
+    "happy-is": "वह ख़ुश है"
+    "happy-was": "वह ख़ुश था"
+    "has-book": "उसके (लड़की के) पास किताब है"
+    "going": "जा रहा है"
+  notes: "हर काल का नकार -ഇല്ല (-illa) से बनता है, बस 'क्या है' वाले 'है' के वर्तमान में -അല്ല (-alla) आता है, इसलिए അവൻ സന്തുഷ്ടനാണ് (avaṉ santuṣṭanāṇ) से അവൻ സന്തുഷ്ടനല്ല (avaṉ santuṣṭanalla), और പോകുന്നു (pōkunnu) से പോകുന്നില്ല (pōkunnilla) (स्रोत में അവൾ പോകുന്നില്ല (avaḷ pōkunnilla) है, वह नहीं जा रही है); स्रोत: अंग्रेज़ी विकिपीडिया, Malayalam grammar, Negation।"

@@ -3,7 +3,23 @@ id: "ml-hi-grammar-sandhi"
 kind: "layer"
 core: "ml-grammar-sandhi"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मलयालम की संधि: शब्द कैसे जुड़ते हैं"
+description: "मलयालम में शब्द जुड़ने के चार तरीक़े (लोप, दोहरा होना, आगम और आदेश), अंग्रेज़ी विकिपीडिया लेख के उदाहरणों के साथ। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "दो शब्द जो जुड़ते हैं"
   slot_name: "रूप"
+  slots:
+    "joined": "जुड़ा हुआ शब्द"
+  entries:
+    "kandu-illa": "लोप संधि (lōpa sandhi): पहले शब्द का आख़िरी स्वर हट जाता है"
+    "naya-kutti": "लोप संधि (lōpa sandhi): पहले शब्द का आख़िरी स्वर हट जाता है"
+    "mara-kombu": "द्वित्व संधि (dvitva sandhi): दूसरे शब्द का पहला व्यंजन दोहरा हो जाता है"
+    "kai-kuli": "द्वित्व संधि (dvitva sandhi): दूसरे शब्द का पहला व्यंजन दोहरा हो जाता है"
+    "vazhi-ampalam": "आगम संधि (āgama sandhi): दो स्वरों के बीच y आ जाता है"
+    "potu-ayi": "आगम संधि (āgama sandhi): दो स्वरों के बीच v आ जाता है"
+    "vin-talam": "आदेश संधि (ādēśa sandhi): t की जगह ṭ आ जाता है"
+    "valam-kai": "आदेश संधि (ādēśa sandhi): m की जगह ṅ आ जाता है"
+    "nal-ma": "आदेश संधि (ādēśa sandhi): l की जगह ṉ आ जाता है"
+  notes: "मलयालम की संधि (जोड़, സന്ധി (sandhi)) के अपने चार प्रकार हैं: लोप, दोहरा होना, आगम और आदेश, जैसे കണ്ട് (kaṇṭ) + ഇല്ല (illa) = കണ്ടില്ല (kaṇṭilla); स्रोत: अंग्रेज़ी विकिपीडिया, Malayalam grammar, Sandhi unique to Malayalam।"

@@ -3,15 +3,23 @@ id: "ml-bn-grammar-adjectives"
 kind: "layer"
 core: "ml-grammar-adjectives"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বিশেষণ: বিশেষ্যের আগে, আর একা"
+description: "কোর্সের বিশেষণ, বিশেষ্যের আগে, আর 'যেটা এমন, যেগুলো এমন' বোঝাতে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
+  name: "বিশেষণের রূপ"
   slot_name: "রূপ"
   slots:
     "before-noun": "বিশেষ্যের আগে"
+    "one": "যেটা …, একটা (-ത് (-t))"
+    "ones": "যেগুলো …, অনেক (-വ (-va))"
   entries:
+    "nalla": "ভালো"
+    "valiya": "বড়"
     "ceriya": "ছোট"
     "putiya": "নতুন"
     "pazhaya": "পুরোনো"
     "cuduulla": "গরম"
     "thanutta": "ঠান্ডা"
+  notes: "মালয়ালমের বিশেষণ বিশেষ্যের আগে বসে, লিঙ্গ বা বচনে বদলায় না: വലിയ വീട് (valiya vīṭ), বড় বাড়ি, আর വലിയ വീടുകൾ (valiya vīṭukaḷ), বড় বড় বাড়ি। জিনিসটাকেই বোঝাতে একটার জন্য -ത് (-t) জুড়ুন: പുതിയത് (putiyat), নতুনটা; অনেকের জন্য -വ (-va): പുതിയവ (putiyava), নতুনগুলো। মানুষের জন্য -വൻ (-van) (ছেলে) আর -വൾ (-vaḷ) (মেয়ে), যেমন നല്ലവൻ (nallavaṉ) আর നല്ലവൾ (nallavaḷ)। সূত্র: ইংরেজি উইকিপিডিয়া, Malayalam grammar (বিশেষণ); এই কোর্সের পরিকল্পনা (বিশেষণ থেকে হওয়া বিশেষ্য)।"

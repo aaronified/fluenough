@@ -3,7 +3,26 @@ id: "ml-hi-grammar-verb-classes"
 kind: "layer"
 core: "ml-grammar-verb-classes"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "भूतकाल में क्रियाओं के वर्ग"
+description: "भूतकाल में क्रियाओं के और वर्ग, हर एक का एक उदाहरण, अंग्रेज़ी विकिपीडिया लेख की नियम-तालिका से। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "वर्ग के हिसाब से भूतकाल"
   slot_name: "रूप"
+  slots:
+    "past": "भूतकाल"
+  entries:
+    "kuttuka": "जोड़ना"
+    "niruka": "जलन होना; दुखना"
+    "pattuka": "चिपकना; अटकना"
+    "natattuka": "आयोजित करना; चलाना"
+    "urukuka": "पिघलना"
+    "munnuka": "डूबना"
+    "ennuka": "गिनना"
+    "tuppuka": "थूकना"
+    "tonnuka": "लगना; महसूस होना"
+    "padaruka": "फैलना"
+    "uruluka": "लुढ़कना"
+    "tanukkuka": "ठंडा होना"
+  notes: "ज़्यादातर वर्गों का भूतकाल -ഇ (-i) पर ख़त्म होता है, जैसे കൂട്ടുക (kūṭṭuka) से കൂട്ടി (kūṭṭi), पर छोटे स्वर के बाद -രുക (-ruka) वाले वर्ग में -ർന്നു (-ṟnnu) लगता है, जैसे പടരുക (paṭaruka) से പടർന്നു (paṭarnnu); स्रोत: अंग्रेज़ी विकिपीडिया, Malayalam grammar, Past tense (Common Past Tense Formations)।"

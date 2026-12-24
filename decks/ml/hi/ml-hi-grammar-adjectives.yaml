@@ -3,15 +3,23 @@ id: "ml-hi-grammar-adjectives"
 kind: "layer"
 core: "ml-grammar-adjectives"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "विशेषण: संज्ञा से पहले, और अकेले"
+description: "कोर्स के विशेषण, संज्ञा से पहले, और 'जो ऐसा है, जो ऐसे हैं' के रूप में। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
+  name: "विशेषण के रूप"
   slot_name: "रूप"
   slots:
     "before-noun": "संज्ञा से पहले"
+    "one": "जो … है, एक (-ത് (-t))"
+    "ones": "जो … हैं, कई (-വ (-va))"
   entries:
+    "nalla": "अच्छा"
+    "valiya": "बड़ा"
     "ceriya": "छोटा"
     "putiya": "नया"
     "pazhaya": "पुराना"
     "cuduulla": "गरम"
     "thanutta": "ठंडा"
+  notes: "मलयालम का विशेषण संज्ञा से पहले आता है और लिंग या वचन से नहीं बदलता: വലിയ വീട് (valiya vīṭ), बड़ा घर, और വലിയ വീടുകൾ (valiya vīṭukaḷ), बड़े घर। चीज़ को ही नाम देना हो तो एक के लिए -ത് (-t) जोड़िए: പുതിയത് (putiyat), नया वाला; कई के लिए -വ (-va): പുതിയവ (putiyava), नए वाले। इंसान के लिए -വൻ (-van) (लड़का) और -വൾ (-vaḷ) (लड़की), जैसे നല്ലവൻ (nallavaṉ) और നല്ലവൾ (nallavaḷ)। स्रोत: अंग्रेज़ी विकिपीडिया, Malayalam grammar (विशेषण); इस कोर्स की योजना (विशेषण से बनी संज्ञाएँ)।"

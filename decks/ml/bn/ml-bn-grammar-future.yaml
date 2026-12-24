@@ -3,9 +3,12 @@ id: "ml-bn-grammar-future"
 kind: "layer"
 core: "ml-grammar-future"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমের ভবিষ্যৎ কাল"
+description: "সেই কয়েকটা চলতি ক্রিয়ারই ভবিষ্যৎ কাল, সঙ্গে না-বাচক। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "ভবিষ্যৎ কাল: সবার জন্য একটাই রূপ"
   slot_name: "রূপ"
   slots:
     "statement": "সাধারণ কথা"
