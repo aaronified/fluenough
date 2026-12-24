@@ -9,19 +9,19 @@ language: "sd"
 license: "CC-BY-SA-4.0"
 eras:
   - id: "xvi"
-    name: { en: "Sixteenth century" }
+    name: { en: "Sixteenth century", hi: "सोलहवीं सदी", bn: "ষোড়শ শতক" }
     from: 1500
     to: 1600
   - id: "xviii"
-    name: { en: "Eighteenth century" }
+    name: { en: "Eighteenth century", hi: "अठारहवीं सदी", bn: "অষ্টাদশ শতক" }
     from: 1700
     to: 1800
   - id: "xix"
-    name: { en: "Nineteenth century" }
+    name: { en: "Nineteenth century", hi: "उन्नीसवीं सदी", bn: "ঊনবিংশ শতক" }
     from: 1800
     to: 1900
   - id: "xx"
-    name: { en: "Twentieth century" }
+    name: { en: "Twentieth century", hi: "बीसवीं सदी", bn: "বিশ শতক" }
     from: 1900
     to: 2000
 creators:
@@ -29,161 +29,233 @@ creators:
   - id: "sd-shah-abdul-latif-bhittai"
     name:
       en: { text: "Shah Abdul Latif Bhittai" }
+      hi: { text: "शाह अब्दुल लतीफ़ भिटाई", reading: "śāh abdul latīf bhiṭāī" }
+      bn: { text: "শাহ আব্দুল লতিফ ভিটাই", reading: "śāh ābdul lotif bhiṭāi" }
     born: { year: 1689, circa: true }
     died: 1752
     era: "xviii"
     bio:
       en: "Shah Abdul Latif Bhittai was a Sindhi Sufi and poet, widely considered the greatest poet in the Sindhi language. His poems were compiled by his disciples in Shah Jo Risalo. He spent the last years of his life at Bhit and died in 1752."
+      hi: "शाह अब्दुल लतीफ़ भिटाई सिंधी सूफ़ी और कवि थे, जिन्हें सिंधी भाषा का सबसे महान कवि माना जाता है। उनके शिष्यों ने उनकी कविताएँ \"शाह जो रिसालो\" में इकट्ठी कीं। उन्होंने जीवन के आख़िरी साल भिट में बिताए और 1752 में उनका देहांत हुआ।"
+      bn: "শাহ আব্দুল লতিফ ভিটাই ছিলেন সিন্ধি সুফি ও কবি, যাঁকে সিন্ধি ভাষার শ্রেষ্ঠ কবি বলে মানা হয়। তাঁর শিষ্যরা তাঁর কবিতা \"শাহ জো রিসালো\"-তে সংকলন করেন। জীবনের শেষ বছরগুলো তিনি ভিটে কাটান, মারা যান 1752 সালে।"
   # Wikipedia: Arjun_Hingorani
   - id: "sd-arjun-hingorani"
     name:
       en: { text: "Arjun Hingorani" }
+      hi: { text: "अर्जुन हिंगोरानी", reading: "arjun hiṅgorānī" }
+      bn: { text: "অর্জুন হিঙ্গোরানি", reading: "orjun hiṅgorāni" }
     born: 1926
     died: 2018
     era: "xx"
     bio:
       en: "Arjun Hingorani was an Indian Bollywood director, producer and actor. He launched Dharmendra and Sadhana Shivdasani in Indian cinema, and made the Sindhi film Abana in 1958."
+      hi: "अर्जुन हिंगोरानी भारतीय बॉलीवुड निर्देशक, निर्माता और अभिनेता थे। भारतीय सिनेमा में धर्मेंद्र और साधना शिवदासानी को उन्होंने ही मौक़ा दिया, और 1958 में सिंधी फ़िल्म \"अबाना\" बनाई।"
+      bn: "অর্জুন হিঙ্গোরানি ছিলেন বলিউডের ভারতীয় পরিচালক, প্রযোজক ও অভিনেতা। ভারতীয় সিনেমায় ধর্মেন্দ্র আর সাধনা শিবদাসানিকে তিনিই প্রথম সুযোগ দেন, আর 1958 সালে সিন্ধি ছবি \"আবানা\" বানান।"
   # Wikipedia: Qazi_Qadan
   - id: "sd-qazi-qadan"
     name:
       en: { text: "Qazi Qadan" }
+      hi: { text: "क़ाज़ी क़ादन", reading: "qāzī qādan" }
+      bn: { text: "কাজি কাদন", reading: "kāji kādon" }
     born: 1493
     died: 1551
     era: "xvi"
     bio:
       en: "Qazi Qadan, born in Bakkar/Bukkur, was the first Sindhi Sufi poet from Sindh in modern-day Pakistan, during the Samma Dynasty. He is also called \"The Father of Classical Sindhi Poetry\"."
+      hi: "बक्खर (बुक्कुर) में जन्मे क़ाज़ी क़ादन सम्मा राजवंश के दौर में, आज के पाकिस्तान के सिंध के पहले सिंधी सूफ़ी कवि थे। उन्हें \"शास्त्रीय सिंधी कविता का जनक\" भी कहा जाता है।"
+      bn: "বক্কর (বুক্কুর)-এ জন্মানো কাজি কাদন ছিলেন সাম্মা রাজবংশের আমলে, আজকের পাকিস্তানের সিন্ধের প্রথম সিন্ধি সুফি কবি। তাঁকে \"ধ্রুপদী সিন্ধি কবিতার জনক\"-ও বলা হয়।"
   # Wikipedia: Sachal_Sarmast
   - id: "sd-sachal-sarmast"
     name:
       en: { text: "Sachal Sarmast" }
+      hi: { text: "सचल सरमस्त", reading: "sacal sarmast" }
+      bn: { text: "সচল সরমস্ত", reading: "socol sormosto" }
     born: { year: 1739, circa: true }
     died: { year: 1825, circa: true }
     era: "xviii"
     bio:
       en: "Sachal Sarmast or Sacho Sarmast, was an 18th and 19th century Sindhi Sufi mystic and poet. He is regarded as an important figure in the Sindhi literature."
+      hi: "सचल सरमस्त (सचो सरमस्त) 18वीं और 19वीं सदी के सिंधी सूफ़ी संत और कवि थे। सिंधी साहित्य में उनका नाम बड़े आदर से लिया जाता है।"
+      bn: "সচল সরমস্ত (সচো সরমস্ত) ছিলেন 18 ও 19 শতকের সিন্ধি সুফি সাধক ও কবি। সিন্ধি সাহিত্যে তাঁর স্থান খুবই গুরুত্বপূর্ণ।"
   # Wikipedia: Sami_(poet)
   - id: "sd-sami"
     name:
       en: { text: "Sami" }
+      hi: { text: "सामी", reading: "sāmī" }
+      bn: { text: "সামি", reading: "sāmi" }
     born: 1743
     died: 1850
     era: "xviii"
     bio:
       en: "Chainrai Bachomal Dattaramani Sami was a Sindhi language poet who merged the Vedic wisdom in his Sindhi Shlokas in Beit form."
+      hi: "चैनराय बचोमल दत्तारामानी \"सामी\" सिंधी के कवि थे, जिन्होंने बैत के रूप में लिखे अपने सिंधी श्लोकों में वेदों का ज्ञान पिरोया।"
+      bn: "চৈনরায় বচোমল দত্তারামানি \"সামি\" ছিলেন সিন্ধি ভাষার কবি, যিনি বৈত আকারে লেখা তাঁর সিন্ধি শ্লোকে বেদের জ্ঞান মিশিয়ে দিয়েছিলেন।"
   # Wikipedia: Qadir_Bux_Bedil
   - id: "sd-qadir-bux-bedil"
     name:
       en: { text: "Qadir Bux Bedil" }
+      hi: { text: "क़ादिर बख़्श बेदिल", reading: "qādir bak͟hś bedil" }
+      bn: { text: "কাদির বখশ বেদিল", reading: "kādir bokhś bedil" }
     born: 1814
     died: 1873
     era: "xix"
     bio:
       en: "Faqir Qadir Bux Bedil better known by his pen name Bedil was a Sufi poet and scholar of great stature."
+      hi: "फ़क़ीर क़ादिर बख़्श बेदिल, जो अपने तख़ल्लुस \"बेदिल\" से ज़्यादा जाने जाते हैं, बड़े पाये के सूफ़ी कवि और विद्वान थे।"
+      bn: "ফকির কাদির বখশ বেদিল, যিনি \"বেদিল\" ছদ্মনামেই বেশি পরিচিত, ছিলেন উঁচু মাপের সুফি কবি ও পণ্ডিত।"
   # Wikipedia: Mirza_Qaleech_Baig
   - id: "sd-mirza-qaleech-baig"
     name:
       en: { text: "Mirza Qaleech Baig" }
+      hi: { text: "मिर्ज़ा क़लीच बेग", reading: "mirzā qalīc beg" }
+      bn: { text: "মির্জা কলিচ বেগ", reading: "mirjā kolic beg" }
     born: 1853
     died: 1929
     era: "xix"
     bio:
       en: "Mirza Qaleech Baig, also Kalich Baig/Beg, was a Sindhi scholar active in English and Sindhi literature."
+      hi: "मिर्ज़ा क़लीच बेग सिंधी विद्वान थे, जिन्होंने अंग्रेज़ी और सिंधी साहित्य में काम किया।"
+      bn: "মির্জা কলিচ বেগ ছিলেন সিন্ধি পণ্ডিত, যিনি ইংরেজি ও সিন্ধি সাহিত্যে কাজ করেছেন।"
   # Wikipedia: Hotchand_Molchand_Gurbakhshani
   - id: "sd-hotchand-gurbakhshani"
     name:
       en: { text: "Hotchand Molchand Gurbakhshani" }
+      hi: { text: "होतचंद मूलचंद गुरबख़्शाणी", reading: "hotcand mūlcand gurbak͟hśāṇī" }
+      bn: { text: "হোতচন্দ মূলচন্দ গুরবখশানি", reading: "hotcondo mulcondo gurbokhśāni" }
     born: 1884
     died: 1947
     era: "xx"
     bio:
       en: "Hotchand Molchand Gurbakhshani was an educationist and scholar, known for his annotated translation of the Sufi poetic compendium Shah Jo Risalo."
+      hi: "होतचंद मूलचंद गुरबख़्शाणी शिक्षाविद् और विद्वान थे, जो सूफ़ी काव्य-संग्रह \"शाह जो रिसालो\" के टिप्पणियों वाले अनुवाद के लिए जाने जाते हैं।"
+      bn: "হোতচন্দ মূলচন্দ গুরবখশানি ছিলেন শিক্ষাবিদ ও পণ্ডিত, সুফি কাব্যসংকলন \"শাহ জো রিসালো\"-র টীকা-সহ অনুবাদের জন্য পরিচিত।"
   # Wikipedia: Elsa_Kazi
   - id: "sd-elsa-kazi"
     name:
       en: { text: "Elsa Kazi" }
+      hi: { text: "एल्सा काज़ी", reading: "elsā kāzī" }
+      bn: { text: "এলসা কাজি", reading: "elsā kāji" }
     born: 1884
     died: 1967
     era: "xx"
     bio:
       en: "Elsa Kazi, commonly known as \"Mother Elsa\", particularly in the Sindh province of Pakistan, was a German writer of one-act plays, short stories, novels and history, and a poet."
+      hi: "एल्सा काज़ी, जिन्हें ख़ासकर पाकिस्तान के सिंध प्रांत में \"मदर एल्सा\" कहा जाता है, जर्मन लेखिका और कवयित्री थीं, जिन्होंने एकांकी, कहानियाँ, उपन्यास और इतिहास लिखे।"
+      bn: "এলসা কাজি, যাঁকে বিশেষ করে পাকিস্তানের সিন্ধ প্রদেশে \"মাদার এলসা\" বলা হয়, ছিলেন জার্মান লেখিকা ও কবি; তিনি একাঙ্ক নাটক, ছোটগল্প, উপন্যাস আর ইতিহাস লিখেছেন।"
   # Wikipedia: Gobind_Malhi
   - id: "sd-gobind-malhi"
     name:
       en: { text: "Gobind Malhi" }
+      hi: { text: "गोबिंद माल्ही", reading: "gobind mālhī" }
+      bn: { text: "গোবিন্দ মালহি", reading: "gobindo mālhi" }
     born: 1921
     died: 2001
     era: "xx"
     bio:
       en: "Gobind Malhi was a Sindhi fictionist, essayist and a dramatist-director. He is credited with having revived Sindhi theatre in India."
+      hi: "गोबिंद माल्ही सिंधी कथाकार, निबंधकार और नाटककार-निर्देशक थे। भारत में सिंधी रंगमंच को फिर से ज़िंदा करने का श्रेय उन्हें दिया जाता है।"
+      bn: "গোবিন্দ মালহি ছিলেন সিন্ধি কথাসাহিত্যিক, প্রাবন্ধিক ও নাট্যকার-পরিচালক। ভারতে সিন্ধি থিয়েটারকে নতুন প্রাণ দেওয়ার কৃতিত্ব তাঁর।"
   # Wikipedia: Narayan_Shyam
   - id: "sd-narayan-shyam"
     name:
       en: { text: "Narayan Shyam" }
+      hi: { text: "नारायण श्याम", reading: "nārāyaṇ śyām" }
+      bn: { text: "নারায়ণ শ্যাম", reading: "nārāyon śêm" }
     born: 1922
     died: 1989
     era: "xx"
     bio:
       en: "Narayan Gokaldas Nagwani a.k.a. Narayan Shyam or Narain Shyam was a Sindhi language poet from India. He was one of the foremost poets associated with the progressive movement."
+      hi: "नारायण गोकलदास नागवानी, यानी नारायण श्याम, भारत के सिंधी कवि थे। वे प्रगतिशील आंदोलन से जुड़े सबसे बड़े कवियों में गिने जाते थे।"
+      bn: "নারায়ণ গোকলদাস নাগবানি, অর্থাৎ নারায়ণ শ্যাম, ছিলেন ভারতের সিন্ধি কবি। প্রগতিশীল আন্দোলনের সঙ্গে যুক্ত প্রথম সারির কবিদের একজন ছিলেন তিনি।"
   # Wikipedia: Shaikh_Ayaz
   - id: "sd-shaikh-ayaz"
     name:
       en: { text: "Shaikh Ayaz" }
+      hi: { text: "शेख़ अयाज़", reading: "śek͟h ayāz" }
+      bn: { text: "শেখ আয়াজ", reading: "śekh āyāj" }
     born: 1923
     died: 1997
     era: "xx"
     bio:
       en: "Shaikh Ayaz SI born Mubarak Ali Shaikh was a Sindhi language poet, prose writer and former vice-chancellor of the University of Sindh."
+      hi: "शेख़ अयाज़ (जन्म का नाम मुबारक अली शेख़) सिंधी कवि, गद्यकार और सिंध यूनिवर्सिटी के कुलपति थे।"
+      bn: "শেখ আয়াজ (জন্মনাম মুবারক আলি শেখ) ছিলেন সিন্ধি কবি, গদ্যকার ও সিন্ধ বিশ্ববিদ্যালয়ের প্রাক্তন উপাচার্য।"
   # Wikipedia: Popati_Hiranandani
   - id: "sd-popati-hiranandani"
     name:
       en: { text: "Popati Hiranandani" }
+      hi: { text: "पोपटी हीरानंदाणी", reading: "popṭī hīrānandāṇī" }
+      bn: { text: "পোপটি হীরানন্দানি", reading: "popṭi hirānondāni" }
     born: 1924
     died: 2005
     era: "xx"
     bio:
       en: "Popati Hiranandani was an Indian writer who authored more than sixty books in Sindhi language during her life. She was an essayist, fiction writer, poet, educationist, feminist and social activist."
+      hi: "पोपटी हीरानंदाणी भारतीय लेखिका थीं, जिन्होंने सिंधी में साठ से ज़्यादा किताबें लिखीं। वे निबंधकार, कथाकार, कवयित्री, शिक्षाविद्, नारीवादी और सामाजिक कार्यकर्ता थीं।"
+      bn: "পোপটি হীরানন্দানি ছিলেন ভারতীয় লেখিকা, সিন্ধিতে ষাটটিরও বেশি বই লিখেছেন। তিনি ছিলেন প্রাবন্ধিক, কথাসাহিত্যিক, কবি, শিক্ষাবিদ, নারীবাদী ও সমাজকর্মী।"
   # Wikipedia: Mai_Bhagi
   - id: "sd-mai-bhagi"
     name:
       en: { text: "Mai Bhagi" }
+      hi: { text: "माई भागी", reading: "māī bhāgī" }
+      bn: { text: "মাই ভাগি", reading: "māi bhāgi" }
     born: { year: 1920, circa: true }
     died: 1986
     era: "xx"
     bio:
       en: "Mai Bhagi was a Sindhi folk singer and musician."
+      hi: "माई भागी सिंधी लोक गायिका और संगीतकार थीं।"
+      bn: "মাই ভাগি ছিলেন সিন্ধি লোকগীতি শিল্পী ও সংগীতজ্ঞ।"
   # Wikipedia: Allan_Fakir
   - id: "sd-allan-fakir"
     name:
       en: { text: "Allan Fakir" }
+      hi: { text: "अलन फ़क़ीर", reading: "alan faqīr" }
+      bn: { text: "আলন ফকির", reading: "ālon phokir" }
     born: 1932
     died: 2000
     era: "xx"
     bio:
       en: "Allan Fakir or Allan Faqir was a Sindhi folk singer from Sindh, Pakistan."
+      hi: "अलन फ़क़ीर पाकिस्तान के सिंध के सिंधी लोक गायक थे।"
+      bn: "আলন ফকির ছিলেন পাকিস্তানের সিন্ধের সিন্ধি লোকগীতি শিল্পী।"
   # Wikipedia: Abida_Parveen
   - id: "sd-abida-parveen"
     name:
       en: { text: "Abida Parveen" }
+      hi: { text: "आबिदा परवीन", reading: "ābidā parvīn" }
+      bn: { text: "আবিদা পারভিন", reading: "ābidā pārbhin" }
     born: 1954
     living: true
     era: "xx"
     bio:
       en: "Abida Parveen is a Pakistani singer, composer, musician of Sufi music, painter and an entrepreneur."
+      hi: "आबिदा परवीन पाकिस्तानी गायिका, संगीतकार, सूफ़ी संगीत की कलाकार, चित्रकार और उद्यमी हैं।"
+      bn: "আবিদা পারভিন পাকিস্তানি গায়িকা, সুরকার, সুফি সংগীতের শিল্পী, চিত্রশিল্পী ও উদ্যোক্তা।"
   # Wikipedia: Zarina_Baloch
   - id: "sd-zarina-baloch"
     name:
       en: { text: "Zarina Baloch" }
+      hi: { text: "ज़रीना बलोच", reading: "zarīnā baloc" }
+      bn: { text: "জরিনা বালোচ", reading: "jorinā bāloc" }
     born: 1931
     died: 2005
     era: "xx"
     bio:
       en: "Zarina Baloch was a Sindhi folk music singer, vocalist and composer from the Sindh province of Pakistan."
+      hi: "ज़रीना बलोच पाकिस्तान के सिंध प्रांत की सिंधी लोक गायिका और संगीतकार थीं।"
+      bn: "জরিনা বালোচ ছিলেন পাকিস্তানের সিন্ধ প্রদেশের সিন্ধি লোকগীতি শিল্পী ও সুরকার।"
   # Wikipedia: Muhammad_Juman
   - id: "sd-muhammad-juman"
     name:
       en: { text: "Muhammad Juman" }
+      hi: { text: "मुहम्मद जुमन", reading: "muhammad juman" }
+      bn: { text: "মুহাম্মদ জুমন", reading: "muhāmmod jumon" }
     born: 1935
     died: 1990
     era: "xx"
     bio:
       en: "Ustad Muhammad Juman was a Sindhi musician and classical singer from Pakistan, whose impact on Sindhi music is still pervasive."
+      hi: "उस्ताद मुहम्मद जुमन पाकिस्तान के सिंधी संगीतकार और शास्त्रीय गायक थे, जिनका असर सिंधी संगीत पर आज भी गहरा है।"
+      bn: "ওস্তাদ মুহাম্মদ জুমন ছিলেন পাকিস্তানের সিন্ধি সংগীতজ্ঞ ও শাস্ত্রীয় সংগীতশিল্পী, সিন্ধি সংগীতে যাঁর প্রভাব আজও গভীর।"
