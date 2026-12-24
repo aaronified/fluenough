@@ -11,11 +11,19 @@ cards:
     examples:
       "La amistad es un tesoro.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা" }
+      "Nuestra amistad dura años.":
+        bases: { "Nuestra": "আমাদের" }
   "es-2731":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "vecino": "প্রতিবেশী; পাশের বাড়ির লোক" }
     examples:
       "El vecino me ayuda con el jardín.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "me": "আমাকে; আমার", "con": "সঙ্গে" }
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "vecino": "প্রতিবেশী; পাশের বাড়ির লোক"
+          "me": "আমাকে; আমার"
+          "con": "সঙ্গে"
+      "Mi vecina es muy amable.":
+        bases: { "vecina": "প্রতিবেশী; পাশের বাড়ির লোক" }
   "es-2732":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -76,7 +84,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Le doy un abrazo a mi amiga.":
-        bases: { "un": "একটা", "a": "-কে; (কোথাও) দিকে" }
+        bases: { "un": "একটা", "a": "-কে; (কোথাও) দিকে", "amiga": "বান্ধবী" }
       "El abrazo es cálido.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2741":
@@ -171,7 +179,7 @@ cards:
   "es-2755":
     examples:
       "Es una amiga leal.":
-        bases: { "una": "একটা" }
+        bases: { "una": "একটা", "amiga": "বান্ধবী" }
   "es-2756":
     examples:
       "El camarero es amable.":

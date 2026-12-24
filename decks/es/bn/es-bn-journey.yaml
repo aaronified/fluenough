@@ -3,234 +3,438 @@ id: "es-bn-journey"
 kind: "layer"
 core: "es-journey"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "যাত্রা"
+description: "ট্রেন, প্লেন আর গাড়িতে যাওয়ার শব্দ: টিকিট আর ভাড়া, প্ল্যাটফর্ম আর সিট, দেরি আর লাগেজ, আর বেড়ানো, ওঠা, লাগেজ জমা দেওয়া আর নামার ক্রিয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1690":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "যাত্রা; বেড়ানো"
+    notes:
+      "n1": "viaje মানে এক জায়গা থেকে আরেক জায়গায় যাত্রা। buen viaje মানে যাত্রা শুভ হোক।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "viaje": "যাত্রা; বেড়ানো" }
     examples:
       "Hago un viaje a Sevilla.":
-        bases: { "un": "একটা", "a": "-কে; (কোথাও) দিকে" }
+        native: "আমি সেভিয়া বেড়াতে যাই।"
+        bases: { "un": "একটা", "viaje": "যাত্রা; বেড়ানো", "a": "-কে; (কোথাও) দিকে", "Sevilla": "সেভিয়া" }
       "El viaje dura cuatro horas.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "যেতে চার ঘণ্টা লাগে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "viaje": "যাত্রা; বেড়ানো" }
   "es-1691":
+    native: "বেড়ানো; যাতায়াত করা"
+    notes:
+      "n1": "viajar মানে বেড়ানো বা যাতায়াত করা, অন্য জায়গায় যাওয়া। yo রূপ viajo।"
+    bases: { "viajar": "বেড়ানো; যাতায়াত করা" }
     examples:
       "Viajo en tren.":
-        bases: { "en": "মধ্যে" }
+        native: "আমি ট্রেনে যাতায়াত করি।"
+        bases: { "Viajo": "বেড়ানো; যাতায়াত করা", "en": "মধ্যে" }
+      "Viajamos mucho.":
+        native: "আমরা অনেক বেড়াই।"
+        bases: { "Viajamos": "বেড়ানো; যাতায়াত করা" }
   "es-1692":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ভ্রমণকারী; যাত্রী"
+    notes:
+      "n1": "viajero মানে যে বেড়াতে বা যাত্রায় বেরিয়েছে। বহুবচন viajeros।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "viajero": "ভ্রমণকারী; যাত্রী" }
     examples:
       "El viajero espera en el andén.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "যাত্রী প্ল্যাটফর্মে অপেক্ষা করে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "viajero": "ভ্রমণকারী; যাত্রী", "en": "মধ্যে" }
       "Los viajeros llegan tarde.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "যাত্রীরা দেরিতে পৌঁছয়।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "viajeros": "ভ্রমণকারী; যাত্রী" }
   "es-1693":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "প্ল্যাটফর্ম"
+    notes: { "n1": "el andén মানে স্টেশনের প্ল্যাটফর্ম, যেখানে ট্রেন থামে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "andén": "প্ল্যাটফর্ম" }
     examples:
       "El tren sale del andén dos.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
+        native: "ট্রেন দু নম্বর প্ল্যাটফর্ম থেকে ছাড়ে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র", "andén": "প্ল্যাটফর্ম" }
       "El andén está lleno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "প্ল্যাটফর্মে ভিড়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "andén": "প্ল্যাটফর্ম" }
   "es-1694":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "লাগেজ; মালপত্র"
+    notes: { "n1": "el equipaje মানে যাত্রার সব লাগেজ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "equipaje": "লাগেজ; মালপত্র" }
+    examples:
+      "Mi equipaje es muy pesado.":
+        native: "আমার লাগেজ খুব ভারী।"
+        bases: { "equipaje": "লাগেজ; মালপত্র" }
+      "No llevo equipaje.":
+        native: "আমার সঙ্গে লাগেজ নেই।"
+        bases: { "equipaje": "লাগেজ; মালপত্র" }
   "es-1695":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "টিকিট কাউন্টার"
+    notes: { "n1": "la taquilla মানে স্টেশন বা সিনেমার টিকিট কাউন্টার।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "taquilla": "টিকিট কাউন্টার" }
     examples:
       "Compro el billete en la taquilla.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি টিকিট কাউন্টার থেকে টিকিট কাটি।"
+        bases:
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "taquilla": "টিকিট কাউন্টার"
       "La taquilla está cerrada.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "টিকিট কাউন্টার বন্ধ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "taquilla": "টিকিট কাউন্টার" }
   "es-1696":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "(ট্রেনের) কামরা"
+    notes: { "n1": "el vagón মানে ট্রেনের একটা কামরা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "vagón": "(ট্রেনের) কামরা" }
     examples:
       "El vagón está lleno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কামরাটা ভরা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "vagón": "(ট্রেনের) কামরা" }
       "Mi asiento está en el vagón tres.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার সিট তিন নম্বর কামরায়।"
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "vagón": "(ট্রেনের) কামরা" }
   "es-1697":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "সিট"
+    notes: { "n1": "el asiento মানে ট্রেন, বাস বা প্লেনের সিট।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "asiento": "সিট" }
     examples:
       "¿Este asiento está libre?":
-        bases: { "Este": "এই" }
+        native: "এই সিটটা কি খালি?"
+        bases: { "Este": "এই", "asiento": "সিট" }
       "Mi asiento es el número doce.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার সিট বারো নম্বর।"
+        bases: { "asiento": "সিট", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1698":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "যাওয়া; এক দিকের যাত্রা"
+    notes:
+      "n1": "la ida মানে যাওয়ার যাত্রা। billete de ida মানে শুধু যাওয়ার টিকিট।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ida": "যাওয়া; এক দিকের যাত্রা" }
     examples:
       "Un billete de ida, por favor.":
-        bases: { "Un": "একটা", "de": "-এর, -র", "por": "জন্য", "favor": "অনুগ্রহ" }
+        native: "একটা শুধু যাওয়ার টিকিট, প্লিজ।"
+        bases: { "Un": "একটা", "de": "-এর, -র", "ida": "যাওয়া; এক দিকের যাত্রা", "por": "জন্য", "favor": "অনুগ্রহ" }
       "La ida es a las ocho.":
+        native: "যাওয়া আটটায়।"
         bases:
           "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "ida": "যাওয়া; এক দিকের যাত্রা"
           "a": "-কে; (কোথাও) দিকে"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
   "es-1699":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ফেরা"
+    notes:
+      "n1": "la vuelta মানে ফেরার যাত্রা। ida y vuelta মানে যাওয়া-আসার টিকিট।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vuelta": "ফেরা" }
     examples:
       "Quiero un billete de ida y vuelta.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমার যাওয়া-আসার টিকিট চাই।"
+        bases: { "un": "একটা", "de": "-এর, -র", "vuelta": "ফেরা" }
       "La vuelta es el domingo.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ফেরা রবিবার।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vuelta": "ফেরা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1700":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "দেরি"
+    notes:
+      "n1": "el retraso মানে দেরি, যখন কিছু লেট হয়। con retraso মানে দেরিতে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "retraso": "দেরি" }
     examples:
       "El tren tiene un retraso de diez minutos.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা", "de": "-এর, -র" }
+        native: "ট্রেন দশ মিনিট লেট।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা", "retraso": "দেরি", "de": "-এর, -র" }
       "Hay un retraso en el vuelo.":
-        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ফ্লাইট লেট আছে।"
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "retraso": "দেরি", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1701":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ফ্লাইট"
+    notes: { "n1": "el vuelo মানে প্লেনের ফ্লাইট। বহুবচন vuelos।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "vuelo": "ফ্লাইট" }
     examples:
       "Mi vuelo sale a las nueve.":
+        native: "আমার ফ্লাইট নটায়।"
         bases: { "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "El vuelo es directo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ফ্লাইটটা ডাইরেক্ট।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "directo": "সরাসরি; ডাইরেক্ট" }
   "es-1702":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "যাত্রী"
+    notes: { "n1": "el pasajero মানে বাস, প্লেন বা ট্রেনের যাত্রী।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pasajero": "যাত্রী" }
     examples:
       "El pasajero muestra el billete.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "যাত্রী টিকিট দেখায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pasajero": "যাত্রী" }
       "Los pasajeros esperan en la puerta.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "যাত্রীরা গেটে অপেক্ষা করে।"
+        bases:
+          "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "pasajeros": "যাত্রী"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1703":
+    native: "বাতিল করা"
+    notes: { "n1": "cancelar মানে যাত্রা, বুকিং বা অনুষ্ঠান বাতিল করা।" }
+    bases: { "cancelar": "বাতিল করা" }
     examples:
       "Cancelan el vuelo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ওরা ফ্লাইট বাতিল করে।"
+        bases: { "Cancelan": "বাতিল করা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Cancelo la reserva.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি বুকিং বাতিল করি।"
+        bases: { "Cancelo": "বাতিল করা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1704":
+    native: "(লাগেজ) চেক-ইন করা"
+    notes: { "n1": "facturar মানে এয়ারপোর্টে লাগেজ চেক-ইন করা।" }
+    bases: { "facturar": "(লাগেজ) চেক-ইন করা" }
     examples:
       "Facturo la maleta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি সুটকেসটা চেক-ইন করি।"
+        bases: { "Facturo": "(লাগেজ) চেক-ইন করা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Facturamos antes de las seis.":
-        bases: { "de": "-এর, -র", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমরা ছটার আগে চেক-ইন করি।"
+        bases: { "Facturamos": "(লাগেজ) চেক-ইন করা", "de": "-এর, -র", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1705":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ভাড়া"
+    notes: { "n1": "la tarifa মানে যাত্রার ভাড়া, বা বাঁধা রেট।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarifa": "ভাড়া" }
     examples:
       "La tarifa es barata.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ভাড়া সস্তা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarifa": "ভাড়া" }
       "¿Cuál es la tarifa?":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ভাড়া কত?"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarifa": "ভাড়া" }
   "es-1706":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "টিকিট (মুখের কথায়)"
+    notes:
+      "n1": "el ticket মানে বাস বা মেট্রোর টিকিট, বা দোকানের রসিদ। ট্রেনের জন্য billete বেশি চলে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ticket": "টিকিট (মুখের কথায়)" }
     examples:
       "Compro un ticket.":
-        bases: { "un": "একটা" }
+        native: "আমি একটা টিকিট কিনি।"
+        bases: { "un": "একটা", "ticket": "টিকিট (মুখের কথায়)" }
       "El ticket es de papel.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "টিকিটটা কাগজের।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ticket": "টিকিট (মুখের কথায়)", "de": "-এর, -র" }
   "es-1707":
+    native: "দেরি হওয়া"
+    notes: { "n1": "retrasarse মানে দেরি হওয়া। yo রূপ me retraso।" }
+    bases: { "retrasarse": "দেরি হওয়া" }
     examples:
       "El tren se retrasa hoy.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "se": "নিজেকে" }
+        native: "আজ ট্রেন লেট।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "se": "নিজেকে", "retrasa": "দেরি হওয়া" }
       "Nos retrasamos por el tráfico.":
-        bases: { "Nos": "আমাদের; একে অন্যকে", "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ট্রাফিকের জন্য আমাদের দেরি হচ্ছে।"
+        bases:
+          "Nos": "আমাদের; একে অন্যকে"
+          "retrasamos": "দেরি হওয়া"
+          "por": "জন্য"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "tráfico": "ট্রাফিক"
   "es-1708":
+    native: "পথ হারানো; হারিয়ে যাওয়া"
+    notes:
+      "n1": "perderse মানে পথ হারানো, বা কিছু মিস করা। মূল বদলায়: me pierdo।"
+    bases: { "perderse": "পথ হারানো; হারিয়ে যাওয়া" }
     examples:
       "Me pierdo en la ciudad.":
-        bases: { "Me": "আমাকে; আমার", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি শহরে পথ হারিয়ে ফেলি।"
+        bases:
+          "Me": "আমাকে; আমার"
+          "pierdo": "পথ হারানো; হারিয়ে যাওয়া"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "No te pierdas el tren.":
-        bases: { "te": "(তুমি) নিজেকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ট্রেনটা মিস কোরো না।"
+        bases: { "te": "(তুমি) নিজেকে", "pierdas": "পথ হারানো; হারিয়ে যাওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1709":
+    native: "(জাহাজে, প্লেনে) ওঠা"
+    notes: { "n1": "embarcar মানে প্লেন, জাহাজ বা ট্রেনে ওঠা।" }
+    bases: { "embarcar": "(জাহাজে, প্লেনে) ওঠা" }
     examples:
       "Embarcamos en el barco.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমরা জাহাজে উঠি।"
+        bases: { "Embarcamos": "(জাহাজে, প্লেনে) ওঠা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Embarcan a las ocho.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ওরা আটটায় ওঠে।"
+        bases:
+          "Embarcan": "(জাহাজে, প্লেনে) ওঠা"
+          "a": "-কে; (কোথাও) দিকে"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
   "es-1710":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চেকিং"
+    notes:
+      "n1": "el control মানে সীমান্ত বা এয়ারপোর্টে চেকিং। control de seguridad মানে সিকিউরিটি চেক।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "control": "চেকিং" }
     examples:
       "El control de seguridad es largo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "সিকিউরিটি চেকে সময় লাগে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "control": "চেকিং", "de": "-এর, -র", "seguridad": "নিরাপত্তা; সিকিউরিটি" }
       "Hay un control en la puerta.":
-        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "গেটে চেকিং আছে।"
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "control": "চেকিং", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1711":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "গন্তব্য"
+    notes: { "n1": "el destino মানে যেখানে আপনি যাচ্ছেন সেই জায়গা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "destino": "গন্তব্য" }
     examples:
+      "¿Cuál es tu destino?":
+        native: "তুমি কোথায় যাচ্ছ?"
+        bases: { "destino": "গন্তব্য" }
       "Llegamos a nuestro destino.":
-        bases: { "a": "-কে; (কোথাও) দিকে" }
+        native: "আমরা গন্তব্যে পৌঁছই।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "nuestro": "আমাদের", "destino": "গন্তব্য" }
   "es-1712":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "(রেলের) লাইন"
+    notes: { "n1": "la vía মানে রেললাইন, বা রাস্তা বা পথ।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vía": "(রেলের) লাইন" }
     examples:
       "El tren sale de la vía tres.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-      "La vía está mojada.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-1713":
-    examples:
-      "El avión aterriza a las cinco.":
+        native: "ট্রেন তিন নম্বর লাইন থেকে ছাড়ে।"
         bases:
           "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "vía": "(রেলের) লাইন"
+      "La vía está mojada.":
+        native: "লাইনটা ভেজা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vía": "(রেলের) লাইন" }
+  "es-1713":
+    native: "নামা (প্লেনের); ল্যান্ড করা"
+    notes: { "n1": "aterrizar মানে প্লেন নামা। উলটো despegar।" }
+    bases: { "aterrizar": "নামা (প্লেনের); ল্যান্ড করা" }
+    examples:
+      "El avión aterriza a las cinco.":
+        native: "প্লেন পাঁচটায় নামে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "aterriza": "নামা (প্লেনের); ল্যান্ড করা"
           "a": "-কে; (কোথাও) দিকে"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
       "Aterrizamos en Madrid.":
-        bases: { "en": "মধ্যে" }
+        native: "আমরা মাদ্রিদে নামি।"
+        bases: { "Aterrizamos": "নামা (প্লেনের); ল্যান্ড করা", "en": "মধ্যে", "Madrid": "মাদ্রিদ" }
   "es-1714":
+    native: "(প্লেন) ছাড়া; টেক অফ করা"
+    notes: { "n1": "despegar মানে প্লেনের আকাশে ওঠা। উলটো aterrizar।" }
+    bases: { "despegar": "(প্লেন) ছাড়া; টেক অফ করা" }
     examples:
       "El avión despega a tiempo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "a": "-কে; (কোথাও) দিকে", "tiempo": "সময়" }
-      "Despegamos a las nueve.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
-  "es-1715":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Pagamos el peaje.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-      "El peaje es caro.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
-  "es-1716":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-    examples:
-      "La gasolina es cara.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-1717":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-    examples:
-      "La gasolinera está cerca.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-      "Paro en la gasolinera.":
-        bases: { "Paro": "থামা; থামানো", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-1718":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "El itinerario es muy largo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
-      "Tengo un itinerario claro.":
-        bases: { "un": "একটা" }
-  "es-1719":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-    examples:
-      "La guía dice que el museo es bonito.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "que": "যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
-      "Tenemos una guía en el viaje.":
-        bases: { "una": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
-  "es-1720":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "El embarque empieza a las ocho.":
+        native: "প্লেন সময়মতো ছাড়ে।"
         bases:
           "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "despega": "(প্লেন) ছাড়া; টেক অফ করা"
+          "a": "-কে; (কোথাও) দিকে"
+          "tiempo": "সময়"
+      "Despegamos a las nueve.":
+        native: "আমাদের প্লেন নটায় ছাড়ে।"
+        bases:
+          "Despegamos": "(প্লেন) ছাড়া; টেক অফ করা"
+          "a": "-কে; (কোথাও) দিকে"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+  "es-1715":
+    native: "টোল"
+    notes: { "n1": "el peaje মানে রাস্তা ব্যবহারের টাকা, টোল।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "peaje": "টোল" }
+    examples:
+      "Pagamos el peaje.":
+        native: "আমরা টোল দিই।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "peaje": "টোল" }
+      "El peaje es caro.":
+        native: "টোল বেশি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "peaje": "টোল" }
+  "es-1716":
+    native: "পেট্রল"
+    notes: { "n1": "la gasolina মানে পেট্রল, গাড়ির তেল।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "gasolina": "পেট্রল" }
+    examples:
+      "Necesitamos gasolina.":
+        native: "আমাদের পেট্রল লাগবে।"
+        bases: { "gasolina": "পেট্রল" }
+      "La gasolina es cara.":
+        native: "পেট্রল দামি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "gasolina": "পেট্রল" }
+  "es-1717":
+    native: "পেট্রল পাম্প"
+    notes: { "n1": "la gasolinera মানে পেট্রল পাম্প, যেখানে তেল ভরে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "gasolinera": "পেট্রল পাম্প" }
+    examples:
+      "La gasolinera está cerca.":
+        native: "পেট্রল পাম্পটা কাছেই।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "gasolinera": "পেট্রল পাম্প" }
+      "Paro en la gasolinera.":
+        native: "আমি পেট্রল পাম্পে থামি।"
+        bases: { "Paro": "থামা; থামানো", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "gasolinera": "পেট্রল পাম্প" }
+  "es-1718":
+    native: "বেড়ানোর প্ল্যান"
+    notes: { "n1": "el itinerario মানে যাত্রার প্ল্যান, জায়গা আর সময় সমেত।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "itinerario": "বেড়ানোর প্ল্যান" }
+    examples:
+      "El itinerario es muy largo.":
+        native: "বেড়ানোর প্ল্যানটা খুব লম্বা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "itinerario": "বেড়ানোর প্ল্যান" }
+      "Tengo un itinerario claro.":
+        native: "আমার প্ল্যানটা পরিষ্কার।"
+        bases: { "un": "একটা", "itinerario": "বেড়ানোর প্ল্যান" }
+  "es-1719":
+    native: "গাইড; গাইডবুক"
+    notes: { "n1": "la guía মানে গাইডবুক, বা যে মহিলা পথ দেখান।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "guía": "গাইড; গাইডবুক" }
+    examples:
+      "La guía dice que el museo es bonito.":
+        native: "গাইডবুকে লেখা আছে মিউজিয়ামটা সুন্দর।"
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "guía": "গাইড; গাইডবুক"
+          "que": "যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+      "Tenemos una guía en el viaje.":
+        native: "বেড়াতে আমাদের একজন গাইড আছে।"
+        bases: { "una": "একটা", "guía": "গাইড; গাইডবুক", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1720":
+    native: "বোর্ডিং"
+    notes: { "n1": "el embarque মানে প্লেন বা জাহাজে ওঠা, বোর্ডিং।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "embarque": "বোর্ডিং" }
+    examples:
+      "El embarque empieza a las ocho.":
+        native: "বোর্ডিং আটটায় শুরু।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "embarque": "বোর্ডিং"
           "a": "-কে; (কোথাও) দিকে"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
       "La puerta de embarque es la cinco.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "বোর্ডিং গেট পাঁচ নম্বর।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "embarque": "বোর্ডিং" }
   "es-1721":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কাস্টমস"
+    notes: { "n1": "la aduana মানে কাস্টমস, সীমান্তে জিনিসের চেকিং।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "aduana": "কাস্টমস" }
     examples:
       "Pasamos por la aduana.":
-        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমরা কাস্টমস পেরোই।"
+        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "aduana": "কাস্টমস" }
       "La aduana está cerrada.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কাস্টমস বন্ধ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "aduana": "কাস্টমস" }
   "es-1722":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "হেলমেট"
+    notes: { "n1": "el casco মানে সাইকেল বা মোটরসাইকেলের হেলমেট।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "casco": "হেলমেট" }
     examples:
       "Llevo casco en la bicicleta.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি সাইকেলে হেলমেট পরি।"
+        bases: { "casco": "হেলমেট", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El casco es azul.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "হেলমেটটা নীল।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "casco": "হেলমেট" }
   "es-1723":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "হস্টেল"
+    notes: { "n1": "el hostal মানে সস্তা হোটেল, সাদামাটা ঘর।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "hostal": "হস্টেল" }
     examples:
       "Nos quedamos en un hostal.":
-        bases: { "Nos": "আমাদের; একে অন্যকে", "en": "মধ্যে", "un": "একটা" }
+        native: "আমরা একটা হস্টেলে থাকি।"
+        bases: { "Nos": "আমাদের; একে অন্যকে", "en": "মধ্যে", "un": "একটা", "hostal": "হস্টেল" }
       "El hostal es barato.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "হস্টেলটা সস্তা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "hostal": "হস্টেল" }

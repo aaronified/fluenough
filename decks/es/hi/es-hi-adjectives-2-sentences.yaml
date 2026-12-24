@@ -3,18 +3,53 @@ id: "es-hi-adjectives-2-sentences"
 kind: "layer"
 core: "es-adjectives-2-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: कमरे का वर्णन"
+description: "कमरे और घर का वर्णन करने वाले छह वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1834":
+    notes: { "n1": "जगह के टिकने वाले गुण के लिए ser: es amplio, es luminoso।" }
+    native: "बैठक बड़ी और रोशन है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "oscuro": { "why": "oscuro यानी अँधेरा, रोशन का उलटा।" }
+      "estrecho": { "why": "estrecho यानी तंग, खुले का उलटा।" }
   "es-1835":
+    notes: { "n1": "टिकने वाले गुण के लिए ser: es moderna, es antiguo।" }
+    native: "रसोई आधुनिक है, पर बाथरूम पुराना है।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "incomodo": { "why": "incómodo यानी जो आरामदेह न हो, पुराना नहीं।" }
+      "nuevo": { "why": "nuevo यानी नया, antiguo का उलटा।" }
   "es-1836":
+    notes:
+      "n1": "चीज़ किससे बनी है, यह ser और de बताते हैं: es de madera, लकड़ी का है।"
+    native: "सोफ़ा आरामदेह है और फ़र्श लकड़ी का है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+    confusables:
+      "cuero": { "why": "cuero यानी चमड़ा, जिससे फ़र्नीचर बनता है।" }
+      "alfombra": { "why": "alfombra यानी क़ालीन, जो फ़र्श पर बिछाते हैं।" }
   "es-1837":
+    notes:
+      "n1": "hay का मतलब 'है' भी है और 'हैं' भी, इसलिए एकवचन और बहुवचन दोनों संज्ञाओं से पहले यही रूप आता है।"
+    native: "सड़क पर बहुत शोर है।"
     bases: { "Hay": "होना (मौजूद)", "ruido": "शोर; आवाज़", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "silencioso": { "why": "silencioso यानी शांत, शोर भरे का उलटा।" }
+      "ruidoso": { "why": "ruidoso यानी शोर भरा, इसी बात का विशेषण।" }
   "es-1838":
+    notes:
+      "n1": "estar के साथ participio हालत बताता है: está amueblado, फ़र्नीचर लगा हुआ है।"
+    native: "फ़्लैट में फ़र्नीचर है और सब सलीक़े से है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "mueble": { "why": "mueble यानी फ़र्नीचर की एक चीज़।" }
+      "vacio": { "why": "vacío यानी ख़ाली, फ़र्नीचर वाले का उलटा।" }
   "es-1839":
+    notes: { "n1": "hasta यानी तक: hasta el ático, सबसे ऊपर की मंज़िल तक।" }
+    native: "हम सीढ़ियाँ चढ़कर सबसे ऊपर की मंज़िल तक जाते हैं।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hasta": "तक", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "balcon": { "why": "balcón यानी बालकनी, कमरे के बाहर।" }
+      "sotano": { "why": "sótano यानी तहख़ाना, ज़मीन के नीचे।" }

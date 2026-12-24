@@ -83,9 +83,9 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Pulsa el enlace de abajo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        bases: { "Pulsa": "টেপা; চাপ দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
       "El enlace no funciona.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "funciona": "কাজ করা" }
   "es-2327":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -144,14 +144,18 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Pulsa el botón verde.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Pulsa": "টেপা; চাপ দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "El botón no funciona.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "funciona": "কাজ করা" }
   "es-2336":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Pulso el icono de la aplicación.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases:
+          "Pulso": "টেপা; চাপ দেওয়া"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "El icono es azul.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2337":
@@ -200,11 +204,13 @@ cards:
       "Reinicia el móvil, por favor.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য", "favor": "অনুগ্রহ" }
   "es-2344":
+    native: "জোড়া; লাগানো"
+    bases: { "conectar": "জোড়া; লাগানো" }
     examples:
       "Conecto el móvil al wifi.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)" }
+        bases: { "Conecto": "জোড়া; লাগানো", "el": "(পুংলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)" }
       "Conecta el cable al enchufe.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)" }
+        bases: { "Conecta": "জোড়া; লাগানো", "el": "(পুংলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)" }
   "es-2345":
     examples:
       "Comparto las fotos con mis amigos.":

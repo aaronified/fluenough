@@ -3,200 +3,365 @@ id: "es-hi-geography"
 kind: "layer"
 core: "es-geography"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "भूगोल: दुनिया, नक़्शे और जगहें"
+description: "दुनिया और नक़्शे के शब्द: महाद्वीप और स्पेनिश बोलने वाले देश, राजधानियाँ और शहर, सीमाएँ, इलाक़े, और गाँव या शहर वाली जगहों के शब्द। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1895":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "राजधानी"
+    notes: { "n1": "la capital यानी देश की राजधानी, जहाँ सरकार बैठती है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "capital": "राजधानी" }
     examples:
       "La capital de España es Madrid.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "स्पेन की राजधानी मैड्रिड है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "capital": "राजधानी", "de": "का" }
       "Lima es la capital de Perú.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "लीमा पेरू की राजधानी है।"
+        bases: { "Lima": "लीमा", "la": "(स्त्रीलिंग का आर्टिकल)", "capital": "राजधानी", "de": "का" }
   "es-1896":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "महाद्वीप"
+    notes:
+      "n1": "el continente यानी महाद्वीप, दुनिया की ज़मीन का एक बड़ा हिस्सा।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "continente": "महाद्वीप" }
     examples:
       "Europa es un continente.":
-        bases: { "un": "एक" }
+        native: "यूरोप एक महाद्वीप है।"
+        bases: { "un": "एक", "continente": "महाद्वीप" }
       "El continente tiene muchos países.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "इस महाद्वीप में बहुत-से देश हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "continente": "महाद्वीप" }
   "es-1897":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पूरब"
+    notes:
+      "n1": "el este यानी पूरब, जहाँ से सूरज निकलता है। उलटा el oeste है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "este": "पूरब" }
     examples:
       "El sol sale por el este.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "por": "के लिए" }
+        native: "सूरज पूरब में उगता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "este": "पूरब" }
       "La ciudad está al este de Madrid.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "al": "की ओर; को (a + el)", "de": "का" }
+        native: "यह शहर मैड्रिड के पूरब में है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "al": "की ओर; को (a + el)", "este": "पूरब", "de": "का" }
   "es-1898":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सीमा; सरहद"
+    notes: { "n1": "la frontera यानी दो देशों के बीच की सीमा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "frontera": "सीमा; सरहद" }
     examples:
       "Hay una frontera entre Francia y España.":
-        bases: { "Hay": "होना (मौजूद)", "una": "एक" }
+        native: "फ़्रांस और स्पेन के बीच सीमा है।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "frontera": "सीमा; सरहद", "Francia": "फ़्रांस" }
       "Cruzamos la frontera en coche.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "हम कार से सीमा पार करते हैं।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "frontera": "सीमा; सरहद", "en": "में" }
   "es-1899":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "इलाक़ा"
+    notes: { "n1": "la región यानी देश का एक इलाक़ा, जिसकी अपनी पहचान हो।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "región": "इलाक़ा" }
     examples:
       "Esta región es muy bonita.":
-        bases: { "Esta": "यह" }
+        native: "यह इलाक़ा बहुत सुंदर है।"
+        bases: { "Esta": "यह", "región": "इलाक़ा" }
       "La región tiene montañas y ríos.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "इस इलाक़े में पहाड़ और नदियाँ हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "región": "इलाक़ा" }
   "es-1900":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दुनिया"
+    notes: { "n1": "el mundo यानी दुनिया, पूरी धरती और उसके सब लोग।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mundo": "दुनिया" }
     examples:
       "El mundo es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "दुनिया बड़ी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "mundo": "दुनिया" }
       "Viajo por el mundo.":
-        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं दुनिया घूमता हूँ।"
+        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "mundo": "दुनिया" }
   "es-1901":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "रहने वाला; निवासी"
+    notes: { "n1": "el habitante यानी किसी जगह का रहने वाला। बहुवचन habitantes।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "habitante": "रहने वाला; निवासी" }
     examples:
       "Madrid tiene tres millones de habitantes.":
-        bases: { "de": "का" }
+        native: "मैड्रिड में तीस लाख लोग रहते हैं।"
+        bases: { "millones": "दस लाख (मिलियन)", "de": "का", "habitantes": "रहने वाला; निवासी" }
       "Los habitantes de la isla son pocos.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "द्वीप के रहने वाले कम हैं।"
+        bases:
+          "Los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "habitantes": "रहने वाला; निवासी"
+          "de": "का"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-1902":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "आबादी; जनसंख्या"
+    notes: { "n1": "la población यानी किसी जगह के लोगों की गिनती।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "población": "आबादी; जनसंख्या" }
     examples:
       "La población de México es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "मेक्सिको की आबादी बड़ी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "población": "आबादी; जनसंख्या", "de": "का" }
       "La población del pueblo es pequeña.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
+        native: "गाँव की आबादी कम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "población": "आबादी; जनसंख्या", "del": "का" }
   "es-1903":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नागरिक"
+    notes: { "n1": "el ciudadano यानी नागरिक, जिसके पास देश के अधिकार हों।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ciudadano": "नागरिक" }
     examples:
       "Soy ciudadano de España.":
-        bases: { "de": "का" }
+        native: "मैं स्पेन का नागरिक हूँ।"
+        bases: { "ciudadano": "नागरिक", "de": "का" }
       "Es un ciudadano de Chile.":
-        bases: { "un": "एक", "de": "का" }
+        native: "वह चिली का नागरिक है।"
+        bases: { "un": "एक", "ciudadano": "नागरिक", "de": "का" }
   "es-1904":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "गोलार्ध"
+    notes:
+      "n1": "el hemisferio यानी भूमध्य रेखा के उत्तर या दक्षिण की आधी धरती।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "hemisferio": "गोलार्ध" }
     examples:
       "España está en el hemisferio norte.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "स्पेन उत्तरी गोलार्ध में है।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "hemisferio": "गोलार्ध" }
       "Argentina está en el hemisferio sur.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "अर्जेंटीना दक्षिणी गोलार्ध में है।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "hemisferio": "गोलार्ध" }
   "es-1905":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "इलाक़ा; ज़ोन"
+    notes: { "n1": "la zona यानी किसी जगह का एक इलाक़ा, अपनी ख़ासियत वाला।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "zona": "इलाक़ा; ज़ोन" }
     examples:
       "Es una zona tranquila.":
-        bases: { "una": "एक" }
+        native: "यह शांत इलाक़ा है।"
+        bases: { "una": "एक", "zona": "इलाक़ा; ज़ोन" }
       "La zona norte es montañosa.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "उत्तर का इलाक़ा पहाड़ी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "zona": "इलाक़ा; ज़ोन" }
   "es-1906":
+    native: "ग्रामीण; गाँव का"
+    notes: { "n1": "rural यानी गाँव का, शहर का नहीं। लिंग के साथ यह नहीं बदलता।" }
+    bases: { "rural": "ग्रामीण; गाँव का" }
     examples:
       "Vivo en una zona rural.":
-        bases: { "en": "में", "una": "एक" }
+        native: "मैं ग्रामीण इलाक़े में रहता हूँ।"
+        bases: { "en": "में", "una": "एक", "rural": "ग्रामीण; गाँव का" }
       "El pueblo es rural.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "यह बस्ती देहाती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "rural": "ग्रामीण; गाँव का" }
   "es-1907":
+    native: "शहरी"
+    notes:
+      "n1": "urbano यानी शहर का। rural का उलटा। संज्ञा से मिलता है: urbana।"
+    bases: { "urbano": "शहरी" }
     examples:
       "Vivo en un barrio urbano.":
-        bases: { "en": "में", "un": "एक" }
+        native: "मैं शहरी मोहल्ले में रहता हूँ।"
+        bases: { "en": "में", "un": "एक", "urbano": "शहरी" }
       "La vida urbana es rápida.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "शहर की ज़िंदगी तेज़ होती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vida": "जीवन; ज़िंदगी", "urbana": "शहरी" }
   "es-1908":
+    native: "यूरोप"
+    notes:
+      "n1": "Europa यानी यूरोप, एक महाद्वीप। स्पेनिश स्पेन में बोली जाती है, यूरोप के ज़्यादातर दूसरे देशों में नहीं।"
+    bases: { "Europa": "यूरोप" }
     examples:
       "Europa es un continente.":
-        bases: { "un": "एक" }
+        native: "यूरोप एक महाद्वीप है।"
+        bases: { "Europa": "यूरोप", "un": "एक" }
       "Viajo a Europa en verano.":
-        bases: { "a": "को; (किसी जगह) की ओर", "en": "में" }
+        native: "मैं गर्मियों में यूरोप जाता हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "Europa": "यूरोप", "en": "में" }
   "es-1909":
     native: "अमेरिका महाद्वीप"
+    notes:
+      "n1": "América यानी उत्तर और दक्षिण अमेरिका। लैटिन अमेरिका में स्पेनिश बहुत बोली जाती है।"
     bases: { "América": "अमेरिका महाद्वीप" }
     examples:
       "América es muy grande.":
         native: "अमेरिका महाद्वीप बहुत बड़ा है।"
         bases: { "América": "अमेरिका महाद्वीप" }
       "Muchos países de América hablan español.":
+        native: "अमेरिका महाद्वीप के बहुत-से देशों में स्पेनिश बोली जाती है।"
         bases: { "de": "का", "América": "अमेरिका महाद्वीप" }
   "es-1910":
+    native: "स्पेन"
+    notes: { "n1": "España यानी स्पेन, यूरोप में, जहाँ स्पेनिश शुरू हुई।" }
+    bases: { "España": "स्पेन" }
     examples:
       "Vivo en España.":
-        bases: { "en": "में" }
+        native: "मैं स्पेन में रहता हूँ।"
+        bases: { "en": "में", "España": "स्पेन" }
       "España es un país europeo.":
-        bases: { "un": "एक" }
+        native: "स्पेन यूरोप का देश है।"
+        bases: { "España": "स्पेन", "un": "एक", "europeo": "यूरोपीय" }
   "es-1911":
+    native: "मेक्सिको"
+    notes:
+      "n1": "México यानी मेक्सिको, उत्तरी अमेरिका में, जहाँ बहुत लोग स्पेनिश बोलते हैं।"
+    bases: { "México": "मेक्सिको" }
     examples:
       "México es un país grande.":
-        bases: { "un": "एक" }
+        native: "मेक्सिको बड़ा देश है।"
+        bases: { "México": "मेक्सिको", "un": "एक" }
       "Viajamos a México en invierno.":
-        bases: { "a": "को; (किसी जगह) की ओर", "en": "में" }
+        native: "हम सर्दियों में मेक्सिको जाते हैं।"
+        bases: { "a": "को; (किसी जगह) की ओर", "México": "मेक्सिको", "en": "में" }
   "es-1912":
+    native: "अर्जेंटीना"
+    notes: { "n1": "Argentina दक्षिण अमेरिका में है, राजधानी ब्यूनस आयर्स।" }
+    bases: { "Argentina": "अर्जेंटीना" }
     examples:
       "Argentina tiene una capital grande.":
-        bases: { "una": "एक" }
+        native: "अर्जेंटीना की राजधानी बड़ी है।"
+        bases: { "Argentina": "अर्जेंटीना", "una": "एक" }
       "Mi amiga es de Argentina.":
-        bases: { "de": "का" }
+        native: "मेरी दोस्त अर्जेंटीना से है।"
+        bases: { "amiga": "दोस्त (लड़की)", "de": "का", "Argentina": "अर्जेंटीना" }
   "es-1913":
+    native: "कोलंबिया"
+    notes:
+      "n1": "Colombia दक्षिण अमेरिका के उत्तर-पश्चिम में है, राजधानी बोगोटा।"
+    bases: { "Colombia": "कोलंबिया" }
     examples:
       "Colombia es un país bonito.":
-        bases: { "un": "एक" }
+        native: "कोलंबिया सुंदर देश है।"
+        bases: { "Colombia": "कोलंबिया", "un": "एक" }
       "Bogotá es la capital de Colombia.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "बोगोटा कोलंबिया की राजधानी है।"
+        bases: { "Bogotá": "बोगोटा", "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Colombia": "कोलंबिया" }
   "es-1914":
+    native: "पेरू"
+    notes: { "n1": "Perú यानी पेरू, दक्षिण अमेरिका में, राजधानी लीमा।" }
+    bases: { "Perú": "पेरू" }
     examples:
+      "Perú tiene montañas altas.":
+        native: "पेरू में ऊँचे पहाड़ हैं।"
+        bases: { "Perú": "पेरू" }
       "Lima está en Perú.":
-        bases: { "en": "में" }
+        native: "लीमा पेरू में है।"
+        bases: { "Lima": "लीमा", "en": "में", "Perú": "पेरू" }
   "es-1915":
+    native: "चिली"
+    notes:
+      "n1": "Chile दक्षिण अमेरिका के प्रशांत महासागर वाले किनारे का लंबा देश है।"
+    bases: { "Chile": "चिली" }
     examples:
+      "Chile es muy largo.":
+        native: "चिली बहुत लंबा है।"
+        bases: { "Chile": "चिली" }
       "Santiago es la capital de Chile.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "सैंटियागो चिली की राजधानी है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Chile": "चिली" }
   "es-1916":
+    native: "क्यूबा"
+    notes: { "n1": "Cuba कैरेबियन का द्वीप है, राजधानी हवाना।" }
+    bases: { "Cuba": "क्यूबा" }
     examples:
       "Cuba es una isla.":
-        bases: { "una": "एक" }
+        native: "क्यूबा एक द्वीप है।"
+        bases: { "Cuba": "क्यूबा", "una": "एक" }
       "La playa de Cuba es preciosa.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "क्यूबा का बीच बहुत सुंदर है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Cuba": "क्यूबा", "preciosa": "बहुत सुंदर" }
   "es-1917":
+    native: "वेनेज़ुएला"
+    notes: { "n1": "Venezuela दक्षिण अमेरिका के उत्तर में है, कैरेबियन तट पर।" }
+    bases: { "Venezuela": "वेनेज़ुएला" }
     examples:
+      "Venezuela tiene playas bonitas.":
+        native: "वेनेज़ुएला में सुंदर बीच हैं।"
+        bases: { "Venezuela": "वेनेज़ुएला" }
       "Mi tío trabaja en Venezuela.":
-        bases: { "en": "में" }
+        native: "मेरे चाचा वेनेज़ुएला में काम करते हैं।"
+        bases: { "en": "में", "Venezuela": "वेनेज़ुएला" }
   "es-1918":
+    native: "इक्वाडोर"
+    notes: { "n1": "Ecuador दक्षिण अमेरिका में भूमध्य रेखा पर है, राजधानी कीटो।" }
+    bases: { "Ecuador": "इक्वाडोर" }
     examples:
       "Ecuador está en América.":
-        bases: { "en": "में" }
+        native: "इक्वाडोर अमेरिका महाद्वीप में है।"
+        bases: { "Ecuador": "इक्वाडोर", "en": "में", "América": "अमेरिका (महाद्वीप)" }
       "Quito es la capital de Ecuador.":
-        bases: { "Quito": "हटाना; उतारना", "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "कीटो इक्वाडोर की राजधानी है।"
+        bases: { "Quito": "हटाना; उतारना", "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Ecuador": "इक्वाडोर" }
   "es-1919":
     native: "मैड्रिड"
+    notes: { "n1": "Madrid स्पेन की राजधानी और सबसे बड़ा शहर है।" }
     bases: { "Madrid": "मैड्रिड" }
     examples:
       "Madrid es una ciudad grande.":
+        native: "मैड्रिड बड़ा शहर है।"
         bases: { "Madrid": "मैड्रिड", "una": "एक" }
       "Vivo en Madrid desde hace un año.":
+        native: "मैं एक साल से मैड्रिड में रह रहा हूँ।"
         bases: { "en": "में", "Madrid": "मैड्रिड", "desde": "से", "un": "एक" }
   "es-1920":
+    native: "बार्सिलोना"
+    notes: { "n1": "Barcelona स्पेन के उत्तर-पूर्वी तट का शहर है।" }
+    bases: { "Barcelona": "बार्सिलोना" }
     examples:
       "Barcelona está en la costa.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बार्सिलोना समुद्र तट पर है।"
+        bases: { "Barcelona": "बार्सिलोना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Barcelona es muy bonita.":
+        native: "बार्सिलोना बहुत सुंदर है।"
+        bases: { "Barcelona": "बार्सिलोना" }
   "es-1921":
+    native: "सेविया"
+    notes:
+      "n1": "Sevilla यानी सेविया, स्पेन के दक्षिण का शहर, जहाँ गर्मी बहुत पड़ती है।"
+    bases: { "Sevilla": "सेविया" }
     examples:
       "Sevilla está en el sur de España.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "सेविया स्पेन के दक्षिण में है।"
+        bases: { "Sevilla": "सेविया", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
       "Sevilla es muy caliente en verano.":
-        bases: { "en": "में" }
+        native: "गर्मियों में सेविया बहुत गरम रहता है।"
+        bases: { "Sevilla": "सेविया", "en": "में" }
   "es-1922":
+    native: "तोलेदो"
+    notes:
+      "n1": "Toledo स्पेन के बीच में नदी के ऊपर पहाड़ी पर बसा पुराना शहर है।"
+    bases: { "Toledo": "तोलेदो" }
     examples:
       "Toledo es una ciudad antigua.":
-        bases: { "una": "एक" }
+        native: "तोलेदो पुराना शहर है।"
+        bases: { "Toledo": "तोलेदो", "una": "एक" }
       "Toledo está en el centro de España.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा", "de": "का" }
+        native: "तोलेदो स्पेन के बीच में है।"
+        bases: { "Toledo": "तोलेदो", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा", "de": "का" }
   "es-1923":
+    native: "ग्रानाडा"
+    notes: { "n1": "Granada स्पेन के दक्षिण में पहाड़ों के नीचे बसा शहर है।" }
+    bases: { "Granada": "ग्रानाडा" }
     examples:
       "Granada es una ciudad bonita.":
-        bases: { "una": "एक" }
+        native: "ग्रानाडा सुंदर शहर है।"
+        bases: { "Granada": "ग्रानाडा", "una": "एक" }
       "Visitamos Granada en otoño.":
-        bases: { "en": "में" }
+        native: "हम पतझड़ में ग्रानाडा जाते हैं।"
+        bases: { "Granada": "ग्रानाडा", "en": "में" }
   "es-1924":
+    native: "बिलबाओ"
+    notes: { "n1": "Bilbao स्पेन के उत्तर में, बास्क इलाक़े का शहर है।" }
+    bases: { "Bilbao": "बिलबाओ" }
     examples:
       "Bilbao está en el norte.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "बिलबाओ उत्तर में है।"
+        bases: { "Bilbao": "बिलबाओ", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Bilbao es un puerto importante.":
-        bases: { "un": "एक" }
+        native: "बिलबाओ बड़ा बंदरगाह है।"
+        bases: { "Bilbao": "बिलबाओ", "un": "एक", "puerto": "बंदरगाह" }
   "es-1925":
+    native: "सैंटियागो"
+    notes:
+      "n1": "Santiago चिली की राजधानी है, और स्पेन के उत्तर-पश्चिम का एक शहर भी।"
+    bases: { "Santiago": "सैंटियागो" }
     examples:
       "Santiago es la capital de Chile.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "सैंटियागो चिली की राजधानी है।"
+        bases: { "Santiago": "सैंटियागो", "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
       "Santiago tiene una catedral famosa.":
-        bases: { "una": "एक" }
+        native: "सैंटियागो में एक मशहूर बड़ा गिरजाघर है।"
+        bases: { "Santiago": "सैंटियागो", "una": "एक", "famosa": "मशहूर; प्रसिद्ध" }

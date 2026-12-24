@@ -11,11 +11,15 @@ cards:
     examples:
       "La amistad es un tesoro.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
+      "Nuestra amistad dura años.":
+        bases: { "Nuestra": "हमारा" }
   "es-2731":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "vecino": "पड़ोसी" }
     examples:
       "El vecino me ayuda con el jardín.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "me": "मुझे; मुझको", "con": "के साथ" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vecino": "पड़ोसी", "me": "मुझे; मुझको", "con": "के साथ" }
+      "Mi vecina es muy amable.":
+        bases: { "vecina": "पड़ोसी" }
   "es-2732":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -76,7 +80,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Le doy un abrazo a mi amiga.":
-        bases: { "un": "एक", "a": "को; (किसी जगह) की ओर" }
+        bases: { "un": "एक", "a": "को; (किसी जगह) की ओर", "amiga": "दोस्त (लड़की)" }
       "El abrazo es cálido.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-2741":
@@ -171,7 +175,7 @@ cards:
   "es-2755":
     examples:
       "Es una amiga leal.":
-        bases: { "una": "एक" }
+        bases: { "una": "एक", "amiga": "दोस्त (लड़की)" }
   "es-2756":
     examples:
       "El camarero es amable.":

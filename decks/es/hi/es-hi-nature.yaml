@@ -3,273 +3,433 @@ id: "es-hi-nature"
 kind: "layer"
 core: "es-nature"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "प्रकृति: पेड़, ज़मीन और पानी"
+description: "बाहर की दुनिया के शब्द: पेड़ और फूल, जंगल और पहाड़, नदी, झील और समुद्र, आसमान और मौसम, ज़मीन और पत्थर, और बोना और फ़सल काटना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1748":
+    native: "पेड़"
+    notes: { "n1": "árbol यानी पेड़। इसकी डालें ramas हैं और पत्ते hojas।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "árbol": "पेड़" }
     examples:
       "Hay un árbol grande en el parque.":
+        native: "पार्क में एक बड़ा पेड़ है।"
         bases: { "Hay": "होना (मौजूद)", "un": "एक", "árbol": "पेड़", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Las hojas del árbol son verdes.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "del": "का", "árbol": "पेड़" }
+        native: "पेड़ के पत्ते हरे हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "del": "का", "árbol": "पेड़", "hojas": "पत्ता" }
   "es-1749":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "जंगल"
+    notes: { "n1": "bosque यानी जंगल, पार्क से बड़ा और ज़्यादा घना।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "bosque": "जंगल" }
     examples:
       "Paseamos por el bosque.":
-        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम जंगल में टहलते हैं।"
+        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "bosque": "जंगल" }
       "En el bosque hay muchos pájaros.":
-        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
+        native: "जंगल में बहुत-से पक्षी हैं।"
+        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)", "bosque": "जंगल", "hay": "होना (मौजूद)" }
   "es-1750":
+    native: "पर्वत; पहाड़"
+    notes: { "n1": "montaña यानी पहाड़। montañoso यानी पहाड़ी (इलाक़ा)।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "montaña": "पर्वत; पहाड़" }
     examples:
       "La montaña es muy alta.":
+        native: "पहाड़ बहुत ऊँचा है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "montaña": "पर्वत; पहाड़", "alta": "ऊँचाई पर; ऊँचा" }
       "Subimos a la montaña.":
+        native: "हम पहाड़ पर चढ़ते हैं।"
         bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "montaña": "पर्वत; पहाड़" }
   "es-1751":
+    native: "नदी"
+    notes: { "n1": "río यानी नदी, जो समुद्र या झील में मिलती है।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "río": "नदी" }
     examples:
       "El río pasa por la ciudad.":
+        native: "नदी शहर से होकर बहती है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "río": "नदी", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Nadamos en el río.":
+        native: "हम नदी में तैरते हैं।"
         bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "río": "नदी" }
   "es-1752":
+    native: "झील"
+    notes: { "n1": "lago यानी झील, ठहरे हुए पानी की बड़ी जगह।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "lago": "झील" }
     examples:
       "El lago está muy tranquilo.":
+        native: "झील बहुत शांत है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "lago": "झील" }
       "Hay peces en el lago.":
+        native: "झील में मछलियाँ हैं।"
         bases: { "Hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "lago": "झील" }
   "es-1753":
+    native: "समुद्र"
+    notes:
+      "n1": "el mar यानी समुद्र, जिसका पानी खारा है। कुछ इलाक़ों में यह स्त्रीलिंग भी है, पर आप el कहिए।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "mar": "समुद्र" }
     examples:
       "El mar es azul.":
+        native: "समुद्र नीला है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "mar": "समुद्र" }
       "Vemos el mar desde la ventana.":
+        native: "हमें खिड़की से समुद्र दिखता है।"
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "mar": "समुद्र", "desde": "से", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1754":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "महासागर"
+    notes: { "n1": "el océano यानी महासागर, बहुत बड़ा समुद्र।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "océano": "महासागर" }
     examples:
       "El océano es muy grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "महासागर बहुत बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "océano": "महासागर" }
       "Cruzamos el océano en barco.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "हम जहाज़ से महासागर पार करते हैं।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "océano": "महासागर", "en": "में" }
   "es-1755":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "द्वीप; टापू"
+    notes: { "n1": "la isla यानी द्वीप, चारों तरफ़ पानी से घिरी ज़मीन।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "isla": "द्वीप; टापू" }
     examples:
       "Vivo en una isla.":
-        bases: { "en": "में", "una": "एक" }
+        native: "मैं एक द्वीप पर रहता हूँ।"
+        bases: { "en": "में", "una": "एक", "isla": "द्वीप; टापू" }
       "La isla tiene playas bonitas.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "द्वीप पर सुंदर बीच हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "isla": "द्वीप; टापू" }
   "es-1756":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "रेगिस्तान"
+    notes: { "n1": "el desierto यानी रेगिस्तान, सूखा और कम बारिश वाला।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "desierto": "रेगिस्तान" }
     examples:
       "El desierto es seco y caliente.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "रेगिस्तान सूखा और गरम होता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "desierto": "रेगिस्तान" }
       "Viajamos por el desierto.":
-        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम रेगिस्तान से होकर सफ़र करते हैं।"
+        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "desierto": "रेगिस्तान" }
   "es-1757":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "घना जंगल; वर्षावन"
+    notes: { "n1": "la selva यानी गरम इलाक़े का घना जंगल, नम और जीवों से भरा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "selva": "घना जंगल; वर्षावन" }
     examples:
       "La selva es húmeda.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घने जंगल में नमी होती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "selva": "घना जंगल; वर्षावन" }
       "Hay animales en la selva.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "जंगल में जानवर हैं।"
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "selva": "घना जंगल; वर्षावन" }
   "es-1758":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "फूल"
+    notes: { "n1": "la flor यानी फूल, पौधे का खिलने वाला हिस्सा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "flor": "फूल" }
     examples:
       "Esta flor es roja.":
-        bases: { "Esta": "यह" }
+        native: "यह फूल लाल है।"
+        bases: { "Esta": "यह", "flor": "फूल" }
       "Las flores huelen bien.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "फूलों की ख़ुशबू अच्छी है।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "flores": "फूल", "huelen": "महकना; सूँघना" }
   "es-1759":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "टहनी; डाल"
+    notes: { "n1": "la rama यानी पेड़ की डाल।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "rama": "टहनी; डाल" }
     examples:
       "La rama del árbol es fuerte.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
+        native: "पेड़ की डाल मज़बूत है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "rama": "टहनी; डाल", "del": "का" }
       "Una rama cae en el suelo.":
-        bases: { "Una": "एक", "cae": "गिरना; पड़ना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "एक डाल ज़मीन पर गिरती है।"
+        bases: { "Una": "एक", "rama": "टहनी; डाल", "cae": "गिरना; पड़ना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1760":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "धरती; ज़मीन; मिट्टी"
+    notes: { "n1": "la tierra यानी धरती, ग्रह, और मिट्टी या ज़मीन भी।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tierra": "धरती; ज़मीन; मिट्टी" }
     examples:
       "La tierra gira alrededor del sol.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
+        native: "धरती सूरज के चारों ओर घूमती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tierra": "धरती; ज़मीन; मिट्टी", "alrededor": "चारों ओर", "del": "का" }
       "Plantamos en la tierra.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम मिट्टी में पौधे लगाते हैं।"
+        bases: { "Plantamos": "लगाना; रोपना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "tierra": "धरती; ज़मीन; मिट्टी" }
   "es-1761":
+    native: "चट्टान"
+    notes: { "n1": "la roca यानी बड़ी, सख़्त चट्टान।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "roca": "चट्टान" }
     examples:
       "La roca es muy dura.":
+        native: "चट्टान बहुत सख़्त है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "roca": "चट्टान" }
       "Subimos a la roca.":
+        native: "हम चट्टान पर चढ़ते हैं।"
         bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "roca": "चट्टान" }
   "es-1762":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पत्थर"
+    notes: { "n1": "la piedra यानी पत्थर, चट्टान से छोटा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "piedra": "पत्थर" }
     examples:
       "Hay una piedra en el camino.":
-        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "रास्ते में एक पत्थर है।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "piedra": "पत्थर", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "camino": "रास्ता" }
       "La piedra es gris.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "पत्थर स्लेटी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "piedra": "पत्थर" }
   "es-1763":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "रेत; बालू"
+    notes: { "n1": "la arena यानी रेत, बीच या रेगिस्तान की।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "arena": "रेत; बालू" }
     examples:
       "La arena de la playa es suave.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "बीच की रेत मुलायम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "arena": "रेत; बालू", "de": "का", "suave": "मुलायम; नरम" }
       "Caminamos sobre la arena.":
-        bases: { "sobre": "के ऊपर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम रेत पर चलते हैं।"
+        bases: { "sobre": "के ऊपर", "la": "(स्त्रीलिंग का आर्टिकल)", "arena": "रेत; बालू" }
   "es-1764":
+    native: "चाँद"
+    notes: { "n1": "la luna यानी चाँद, जो रात में दिखता है।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "luna": "चाँद" }
     examples:
       "La luna brilla de noche.":
         native: "चाँद रात को चमकता है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "luna": "चाँद", "de": "का" }
       "Hay luna llena.":
+        native: "पूरा चाँद है।"
         bases: { "Hay": "होना (मौजूद)", "luna": "चाँद" }
   "es-1765":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "तारा"
+    notes: { "n1": "la estrella यानी आसमान का तारा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "estrella": "तारा" }
     examples:
       "Veo una estrella en el cielo.":
-        bases: { "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे आसमान में एक तारा दिखता है।"
+        bases: { "una": "एक", "estrella": "तारा", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Las estrellas son muy lejanas.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "तारे बहुत दूर हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "estrellas": "तारा", "lejanas": "दूर का" }
   "es-1766":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बिजली (आसमान की)"
+    notes:
+      "n1": "el relámpago यानी आँधी-तूफ़ान में चमकने वाली बिजली। बहुवचन relámpagos।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "relámpago": "बिजली (आसमान की)" }
     examples:
       "Veo un relámpago.":
-        bases: { "un": "एक" }
+        native: "मुझे बिजली चमकती दिखती है।"
+        bases: { "un": "एक", "relámpago": "बिजली (आसमान की)" }
       "Hay relámpagos y truenos.":
-        bases: { "Hay": "होना (मौजूद)" }
+        native: "बिजली चमक रही है और बादल गरज रहे हैं।"
+        bases: { "Hay": "होना (मौजूद)", "relámpagos": "बिजली (आसमान की)" }
   "es-1767":
+    native: "आग"
+    notes: { "n1": "el fuego यानी आग, लपट और गरमी।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "fuego": "आग; आँच" }
     examples:
       "Hacemos fuego en el campo.":
+        native: "हम गाँव में आग जलाते हैं।"
         bases: { "fuego": "आग; आँच", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "El fuego es muy caliente.":
+        native: "आग बहुत गरम होती है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "fuego": "आग; आँच" }
   "es-1768":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कीड़ा"
+    notes: { "n1": "el insecto यानी कीड़ा, छह पैरों वाला छोटा जीव।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "insecto": "कीड़ा" }
     examples:
       "Un insecto vuela cerca.":
-        bases: { "Un": "एक" }
+        native: "एक कीड़ा पास में उड़ता है।"
+        bases: { "Un": "एक", "insecto": "कीड़ा" }
       "Los insectos son pequeños.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "कीड़े छोटे होते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "insectos": "कीड़ा" }
   "es-1769":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "घास"
+    notes: { "n1": "la hierba यानी घास, या खाने में डालने की हरी पत्तियाँ।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hierba": "घास" }
     examples:
       "La hierba está mojada.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घास गीली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "hierba": "घास" }
       "Hay mucha hierba en el campo.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैदान में बहुत घास है।"
+        bases: { "Hay": "होना (मौजूद)", "hierba": "घास", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1770":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "लॉन"
+    notes: { "n1": "el césped यानी लॉन, बग़ीचे या पार्क की घास।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "césped": "लॉन" }
     examples:
       "El césped es verde.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "लॉन हरा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "césped": "लॉन" }
       "Cortamos el césped.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम लॉन की घास काटते हैं।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "césped": "लॉन" }
   "es-1771":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "घास का मैदान"
+    notes: { "n1": "la pradera यानी घास का चौड़ा, समतल मैदान।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pradera": "घास का मैदान" }
     examples:
       "La pradera está llena de flores.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "घास का मैदान फूलों से भरा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "pradera": "घास का मैदान", "de": "का" }
       "Las vacas comen en la pradera.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "गायें घास के मैदान में चरती हैं।"
+        bases:
+          "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "pradera": "घास का मैदान"
   "es-1772":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "गाँव-देहात; खेत"
+    notes: { "n1": "el campo यानी शहर से दूर गाँव-देहात, या फ़सल का खेत।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "campo": "गाँव-देहात; खेत" }
     examples:
       "Vivimos en el campo.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम गाँव में रहते हैं।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "campo": "गाँव-देहात; खेत" }
       "El campo es tranquilo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "गाँव में शांति है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "campo": "गाँव-देहात; खेत" }
   "es-1773":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "घाटी"
+    notes: { "n1": "el valle यानी घाटी, पहाड़ों के बीच की नीची ज़मीन।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "valle": "घाटी" }
     examples:
       "El valle es muy verde.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "घाटी बहुत हरी-भरी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "valle": "घाटी" }
       "El río cruza el valle.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "नदी घाटी से होकर जाती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "valle": "घाटी" }
   "es-1774":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पहाड़ी"
+    notes: { "n1": "la colina यानी पहाड़ी, पहाड़ से छोटी।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "colina": "पहाड़ी" }
     examples:
       "Subimos la colina.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम पहाड़ी पर चढ़ते हैं।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "colina": "पहाड़ी" }
       "La colina es alta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "alta": "ऊँचाई पर; ऊँचा" }
+        native: "पहाड़ी ऊँची है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "colina": "पहाड़ी", "alta": "ऊँचाई पर; ऊँचा" }
   "es-1775":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "गुफा"
+    notes: { "n1": "la cueva यानी चट्टान या पहाड़ी में गुफा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cueva": "गुफा" }
     examples:
       "Entramos en una cueva.":
-        bases: { "en": "में", "una": "एक" }
+        native: "हम एक गुफा में जाते हैं।"
+        bases: { "en": "में", "una": "एक", "cueva": "गुफा" }
       "La cueva es oscura.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "गुफा में अँधेरा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cueva": "गुफा" }
   "es-1776":
+    native: "समुद्र तट"
+    notes: { "n1": "la costa यानी समुद्र के साथ-साथ की ज़मीन।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "costa": "समुद्र तट" }
     examples:
       "Vivimos en la costa.":
+        native: "हम समुद्र तट पर रहते हैं।"
         bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "costa": "समुद्र तट" }
       "La costa es bonita.":
+        native: "तट सुंदर है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "costa": "समुद्र तट" }
   "es-1777":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "किनारा; तट"
+    notes: { "n1": "la orilla यानी नदी, झील या समुद्र का किनारा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "orilla": "किनारा; तट" }
     examples:
       "Nos sentamos en la orilla.":
-        bases: { "Nos": "हमें; एक-दूसरे को", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम किनारे पर बैठते हैं।"
+        bases: { "Nos": "हमें; एक-दूसरे को", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "orilla": "किनारा; तट" }
       "La orilla del río es verde.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
+        native: "नदी का किनारा हरा-भरा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "orilla": "किनारा; तट", "del": "का" }
   "es-1778":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "प्रकृति; क़ुदरत"
+    notes: { "n1": "la naturaleza यानी प्रकृति, जो इंसान ने नहीं बनाया।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "naturaleza": "प्रकृति; क़ुदरत" }
     examples:
       "Me gusta la naturaleza.":
-        bases: { "Me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुझे प्रकृति पसंद है।"
+        bases: { "Me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)", "naturaleza": "प्रकृति; क़ुदरत" }
       "La naturaleza es bella.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "प्रकृति सुंदर है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "naturaleza": "प्रकृति; क़ुदरत", "bella": "सुंदर" }
   "es-1779":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नज़ारा"
+    notes: { "n1": "el paisaje यानी किसी इलाक़े का नज़ारा।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "paisaje": "नज़ारा" }
     examples:
       "El paisaje es precioso.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "नज़ारा बहुत सुंदर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "paisaje": "नज़ारा", "precioso": "बहुत सुंदर" }
       "Miro el paisaje desde el tren.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "desde": "से" }
+        native: "मैं ट्रेन से नज़ारा देखता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "paisaje": "नज़ारा", "desde": "से" }
   "es-1780":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "झरना"
+    notes: { "n1": "la cascada यानी झरना, ऊपर से गिरता पानी।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cascada": "झरना" }
     examples:
       "La cascada es muy alta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "alta": "ऊँचाई पर; ऊँचा" }
+        native: "झरना बहुत ऊँचा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cascada": "झरना", "alta": "ऊँचाई पर; ऊँचा" }
       "Vemos una cascada.":
-        bases: { "una": "एक" }
+        native: "हम एक झरना देखते हैं।"
+        bases: { "una": "एक", "cascada": "झरना" }
   "es-1781":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ज्वालामुखी"
+    notes: { "n1": "el volcán यानी ज्वालामुखी, जो आग और चट्टानें उगल सकता है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "volcán": "ज्वालामुखी" }
     examples:
       "El volcán está activo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ज्वालामुखी सक्रिय है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "volcán": "ज्वालामुखी", "activo": "सक्रिय" }
       "Visitamos un volcán.":
-        bases: { "un": "एक" }
+        native: "हम एक ज्वालामुखी देखने जाते हैं।"
+        bases: { "un": "एक", "volcán": "ज्वालामुखी" }
   "es-1782":
     native: "पहाड़ी"
+    notes:
+      "n1": "montañoso यानी पहाड़ी, जहाँ बहुत पहाड़ हों। संज्ञा से मिलता है: montañosa।"
     bases: { "montañoso": "पहाड़ी" }
     examples:
       "Es un país montañoso.":
         native: "यह एक पहाड़ी देश है।"
         bases: { "un": "एक", "montañoso": "पहाड़ी" }
       "El norte es montañoso.":
+        native: "उत्तर पहाड़ी इलाक़ा है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "montañoso": "पहाड़ी" }
   "es-1783":
     native: "उष्णकटिबंधीय"
+    notes: { "n1": "tropical यानी भूमध्य रेखा के पास का, गरम और नम।" }
     bases: { "tropical": "उष्णकटिबंधीय" }
     examples:
       "El clima es tropical.":
+        native: "यहाँ की जलवायु गरम और नम है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "tropical": "उष्णकटिबंधीय" }
       "Hace calor tropical.":
         native: "उष्णकटिबंध जैसी गरमी है।"
         bases: { "tropical": "उष्णकटिबंधीय" }
   "es-1784":
+    native: "बोना"
+    notes: { "n1": "sembrar यानी बीज बोना। मूल बदलता है: siembro, siembras।" }
+    bases: { "sembrar": "बोना" }
     examples:
+      "Siembro tomates.":
+        native: "मैं टमाटर बोता हूँ।"
+        bases: { "Siembro": "बोना" }
       "Siembran maíz en la pradera.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वे मैदान में मक्का बोते हैं।"
+        bases: { "Siembran": "बोना", "maíz": "मक्का", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1785":
+    native: "फ़सल काटना; तोड़ना"
+    notes: { "n1": "cosechar यानी पकी फ़सल काटना या बटोरना।" }
+    bases: { "cosechar": "फ़सल काटना; तोड़ना" }
     examples:
       "Cosechamos las manzanas.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "हम सेब तोड़ते हैं।"
+        bases: { "Cosechamos": "फ़सल काटना; तोड़ना", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "Cosechan el trigo en verano.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "वे गर्मियों में गेहूँ काटते हैं।"
+        bases: { "Cosechan": "फ़सल काटना; तोड़ना", "el": "(पुल्लिंग का आर्टिकल)", "trigo": "गेहूँ", "en": "में" }

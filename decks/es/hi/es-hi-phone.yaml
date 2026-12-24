@@ -3,188 +3,341 @@ id: "es-hi-phone"
 kind: "layer"
 core: "es-phone"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "फ़ोन"
+description: "फ़ोन और इंटरनेट के शब्द: कॉल और मैसेज, बैटरी और सिग्नल, पासवर्ड और ऐप, और भेजना, चालू-बंद करना और डिलीट करना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1650":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कॉल"
+    notes: { "n1": "llamada यानी फ़ोन कॉल। hacer una llamada यानी कॉल करना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "llamada": "कॉल" }
     examples:
       "Recibo una llamada de mi madre.":
-        bases: { "una": "एक", "de": "का" }
+        native: "मेरी माँ का फ़ोन आता है।"
+        bases: { "una": "एक", "llamada": "कॉल", "de": "का" }
       "La llamada es larga":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कॉल लंबी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "llamada": "कॉल" }
   "es-1651":
+    native: "मैसेज; संदेश"
+    notes:
+      "n1": "mensaje यानी मैसेज, लिखा हुआ या बोला हुआ। mensaje de texto यानी टेक्स्ट मैसेज।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "mensaje": "मैसेज; संदेश" }
     examples:
       "Envío un mensaje a mi amiga.":
-        bases: { "un": "एक", "mensaje": "मैसेज; संदेश", "a": "को; (किसी जगह) की ओर" }
+        native: "मैं अपनी दोस्त को मैसेज भेजता हूँ।"
+        bases: { "un": "एक", "mensaje": "मैसेज; संदेश", "a": "को; (किसी जगह) की ओर", "amiga": "दोस्त (लड़की)" }
       "Recibo un mensaje de texto.":
-        bases: { "un": "एक", "mensaje": "मैसेज; संदेश", "de": "का" }
+        native: "मुझे एक टेक्स्ट मैसेज आता है।"
+        bases: { "un": "एक", "mensaje": "मैसेज; संदेश", "de": "का", "texto": "टेक्स्ट" }
   "es-1652":
+    native: "भेजना"
+    notes:
+      "n1": "enviar यानी मैसेज, ईमेल या फ़ोटो भेजना। yo वाला रूप envío है।"
+    bases: { "enviar": "भेजना" }
     examples:
       "Envío el correo hoy.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं आज ईमेल भेजूँगा।"
+        bases: { "Envío": "भेजना", "el": "(पुल्लिंग का आर्टिकल)" }
       "¿Me envías la foto?":
-        bases: { "Me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुझे फ़ोटो भेजोगे?"
+        bases: { "Me": "मुझे; मुझको", "envías": "भेजना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1653":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बैटरी"
+    notes:
+      "n1": "la batería यानी फ़ोन की बैटरी। cargar la batería यानी चार्ज करना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "batería": "बैटरी" }
     examples:
       "La batería está casi vacía.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बैटरी लगभग ख़त्म है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "batería": "बैटरी" }
       "Cargo la batería por la noche.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए" }
+        native: "मैं रात को बैटरी चार्ज करता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "batería": "बैटरी", "por": "के लिए" }
   "es-1654":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ऐप"
+    notes: { "n1": "la aplicación यानी फ़ोन का ऐप। छोटा रूप app है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "aplicación": "ऐप" }
     examples:
       "Esta aplicación es gratis.":
-        bases: { "Esta": "यह" }
+        native: "यह ऐप मुफ़्त है।"
+        bases: { "Esta": "यह", "aplicación": "ऐप" }
       "Descargo una aplicación.":
-        bases: { "una": "एक" }
+        native: "मैं एक ऐप डाउनलोड करता हूँ।"
+        bases: { "una": "एक", "aplicación": "ऐप" }
   "es-1655":
+    native: "डाउनलोड करना"
+    notes:
+      "n1": "descargar यानी फ़ाइल या ऐप फ़ोन या कंप्यूटर में डाउनलोड करना।"
+    bases: { "descargar": "डाउनलोड करना" }
     examples:
       "Descargo la música.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत" }
+        native: "मैं गाने डाउनलोड करता हूँ।"
+        bases: { "Descargo": "डाउनलोड करना", "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत" }
       "Descargamos los vídeos.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "हम वीडियो डाउनलोड करते हैं।"
+        bases: { "Descargamos": "डाउनलोड करना", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-1656":
     native: "इंटरनेट"
+    notes:
+      "n1": "internet यानी इंटरनेट। स्पेनिश में यह पुल्लिंग है: el internet।"
     bases: { "internet": "इंटरनेट" }
     examples:
       "No tengo internet en casa.":
+        native: "मेरे घर पर इंटरनेट नहीं है।"
         bases: { "internet": "इंटरनेट", "en": "में" }
       "El internet es rápido.":
+        native: "इंटरनेट तेज़ है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "internet": "इंटरनेट" }
   "es-1657":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "वाई-फ़ाई"
+    notes: { "n1": "el wifi यानी घर या कैफ़े का बिना तार वाला कनेक्शन।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "wifi": "वाई-फ़ाई" }
     examples:
       "¿Hay wifi aquí?":
-        bases: { "Hay": "होना (मौजूद)" }
+        native: "यहाँ वाई-फ़ाई है?"
+        bases: { "Hay": "होना (मौजूद)", "wifi": "वाई-फ़ाई" }
       "La contraseña del wifi es fácil.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
+        native: "वाई-फ़ाई का पासवर्ड आसान है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का", "wifi": "वाई-फ़ाई" }
   "es-1658":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सिग्नल"
+    notes: { "n1": "la señal यानी फ़ोन या रेडियो का सिग्नल।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "señal": "सिग्नल" }
     examples:
       "No hay señal en el campo.":
-        bases: { "hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "campo": "खेत; मैदान" }
+        native: "गाँव में सिग्नल नहीं है।"
+        bases: { "hay": "होना (मौजूद)", "señal": "सिग्नल", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "campo": "खेत; मैदान" }
       "La señal es muy débil.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सिग्नल बहुत कमज़ोर है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "señal": "सिग्नल", "débil": "कमज़ोर" }
   "es-1659":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कनेक्शन"
+    notes: { "n1": "la conexión यानी इंटरनेट या नेटवर्क का कनेक्शन।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "conexión": "कनेक्शन" }
     examples:
       "La conexión es lenta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कनेक्शन धीमा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "conexión": "कनेक्शन" }
       "Hay una buena conexión en la oficina.":
-        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "ऑफ़िस में कनेक्शन अच्छा है।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "conexión": "कनेक्शन", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1660":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पासवर्ड"
+    notes: { "n1": "la contraseña यानी अकाउंट या फ़ोन-कंप्यूटर का पासवर्ड।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "contraseña": "पासवर्ड" }
     examples:
+      "Mi contraseña es segura.":
+        native: "मेरा पासवर्ड सुरक्षित है।"
+        bases: { "contraseña": "पासवर्ड", "segura": "सुरक्षित" }
       "Olvido la contraseña del correo.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
+        native: "मैं ईमेल का पासवर्ड भूल जाता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "contraseña": "पासवर्ड", "del": "का" }
   "es-1661":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "लेटर बॉक्स; वॉइसमेल"
+    notes: { "n1": "el buzón यानी चिट्ठियों का डिब्बा, या फ़ोन का वॉइसमेल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "buzón": "लेटर बॉक्स; वॉइसमेल" }
     examples:
       "Dejo un mensaje en el buzón de voz.":
-        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "मैं वॉइसमेल पर मैसेज छोड़ता हूँ।"
+        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "buzón": "लेटर बॉक्स; वॉइसमेल", "de": "का", "voz": "आवाज़" }
       "El buzón está lleno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेलबॉक्स भरा हुआ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "buzón": "लेटर बॉक्स; वॉइसमेल" }
   "es-1662":
+    native: "बंद करना"
+    notes: { "n1": "apagar यानी बत्ती, फ़ोन या मशीन बंद करना। उलटा encender है।" }
+    bases: { "apagar": "बंद करना" }
     examples:
       "Apago el móvil por la noche.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं रात को मोबाइल बंद कर देता हूँ।"
+        bases: { "Apago": "बंद करना", "el": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Apaga la luz, por favor.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए", "favor": "मेहरबानी" }
+        native: "बत्ती बंद कर दो, प्लीज़।"
+        bases: { "Apaga": "बंद करना", "la": "(स्त्रीलिंग का आर्टिकल)", "luz": "रोशनी; बत्ती", "por": "के लिए", "favor": "मेहरबानी" }
   "es-1663":
+    native: "चालू करना"
+    notes:
+      "n1": "encender यानी बत्ती या मशीन चालू करना, या आग जलाना। मूल बदलता है: enciendo, enciendes।"
+    bases: { "encender": "चालू करना" }
     examples:
       "Enciendo la pantalla.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं स्क्रीन चालू करता हूँ।"
+        bases: { "Enciendo": "चालू करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Enciende la luz.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बत्ती जला दो।"
+        bases: { "Enciende": "चालू करना", "la": "(स्त्रीलिंग का आर्टिकल)", "luz": "रोशनी; बत्ती" }
   "es-1664":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "वीडियो"
+    notes: { "n1": "el vídeo यानी वीडियो, चलती तस्वीर। बहुवचन vídeos।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "vídeo": "वीडियो" }
     examples:
       "Veo un vídeo en el móvil.":
-        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं मोबाइल पर एक वीडियो देखता हूँ।"
+        bases: { "un": "एक", "vídeo": "वीडियो", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Este vídeo es muy divertido.":
-        bases: { "Este": "यह" }
+        native: "यह वीडियो बहुत मज़ेदार है।"
+        bases: { "Este": "यह", "vídeo": "वीडियो" }
   "es-1665":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कीबोर्ड का बटन; की"
+    notes: { "n1": "la tecla यानी कीबोर्ड या फ़ोन का बटन।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tecla": "कीबोर्ड का बटन; की" }
     examples:
       "Pulsa la tecla verde.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हरा बटन दबाओ।"
+        bases: { "Pulsa": "दबाना", "la": "(स्त्रीलिंग का आर्टिकल)", "tecla": "कीबोर्ड का बटन; की" }
       "La tecla está rota.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बटन टूटा हुआ है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tecla": "कीबोर्ड का बटन; की" }
   "es-1666":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "नेटवर्क"
+    notes:
+      "n1": "la red यानी नेटवर्क, कई मशीनों का आपस में जुड़ना, या सोशल नेटवर्क।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "red": "नेटवर्क" }
     examples:
+      "No tengo red aquí.":
+        native: "यहाँ मेरा नेटवर्क नहीं आ रहा।"
+        bases: { "red": "नेटवर्क" }
       "La red es segura.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "नेटवर्क सुरक्षित है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "red": "नेटवर्क", "segura": "सुरक्षित" }
   "es-1667":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "टैबलेट (कंप्यूटर)"
+    notes: { "n1": "la tableta यानी टैबलेट, छूकर चलाने वाला चपटा कंप्यूटर।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tableta": "टैबलेट (कंप्यूटर)" }
     examples:
       "Leo en la tableta.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं टैबलेट पर पढ़ता हूँ।"
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "tableta": "टैबलेट (कंप्यूटर)" }
       "La tableta es nueva.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "टैबलेट नया है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tableta": "टैबलेट (कंप्यूटर)" }
   "es-1668":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "केबल"
+    notes: { "n1": "el cable यानी चार्ज करने या जोड़ने का तार, केबल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cable": "केबल" }
     examples:
       "Necesito un cable de carga.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मुझे चार्जिंग केबल चाहिए।"
+        bases: { "un": "एक", "cable": "केबल", "de": "का" }
       "El cable está en el cajón.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "cajón": "दराज़" }
+        native: "केबल दराज़ में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cable": "केबल", "en": "में", "cajón": "दराज़" }
   "es-1669":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ईयरफ़ोन"
+    notes:
+      "n1": "el auricular यानी ईयरफ़ोन, कान में या कान पर लगाने वाला। बहुवचन auriculares।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "auricular": "ईयरफ़ोन" }
     examples:
       "Llevo los auriculares en el bolsillo.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "bolsillo": "जेब" }
+        native: "मैं ईयरफ़ोन जेब में रखता हूँ।"
+        bases:
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "auriculares": "ईयरफ़ोन"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "bolsillo": "जेब"
       "El auricular izquierdo no funciona.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बायाँ ईयरफ़ोन काम नहीं कर रहा।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "auricular": "ईयरफ़ोन", "izquierdo": "बायाँ", "funciona": "काम करना" }
   "es-1670":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "स्पीकर; लाउडस्पीकर"
+    notes: { "n1": "el altavoz यानी संगीत या आवाज़ का स्पीकर।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "altavoz": "स्पीकर; लाउडस्पीकर" }
     examples:
       "El altavoz está roto.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "स्पीकर ख़राब है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "altavoz": "स्पीकर; लाउडस्पीकर" }
       "Pongo la música en el altavoz.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं स्पीकर पर गाने चलाता हूँ।"
+        bases:
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "música": "संगीत"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "altavoz": "स्पीकर; लाउडस्पीकर"
   "es-1671":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "माइक; माइक्रोफ़ोन"
+    notes:
+      "n1": "el micrófono यानी माइक, रिकॉर्ड करने या बहुत लोगों से बोलने के लिए।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "micrófono": "माइक; माइक्रोफ़ोन" }
     examples:
       "El micrófono no funciona.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "माइक काम नहीं कर रहा।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "micrófono": "माइक; माइक्रोफ़ोन", "funciona": "काम करना" }
       "Hablo por el micrófono.":
-        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं माइक पर बोलता हूँ।"
+        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "micrófono": "माइक; माइक्रोफ़ोन" }
   "es-1672":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "यूज़र"
+    notes:
+      "n1": "el usuario यानी फ़ोन या ऐप इस्तेमाल करने वाला। स्त्रीलिंग la usuaria है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "usuario": "यूज़र" }
     examples:
       "Soy un usuario nuevo.":
-        bases: { "un": "एक" }
+        native: "मैं नया यूज़र हूँ।"
+        bases: { "un": "एक", "usuario": "यूज़र" }
       "El usuario escribe su nombre.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "यूज़र अपना नाम लिखता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "usuario": "यूज़र" }
   "es-1673":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "प्रोफ़ाइल"
+    notes: { "n1": "el perfil यानी प्रोफ़ाइल, आपके नाम और फ़ोटो वाला पेज।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "perfil": "प्रोफ़ाइल" }
+    examples:
+      "Mi perfil es público.":
+        native: "मेरी प्रोफ़ाइल पब्लिक है।"
+        bases: { "perfil": "प्रोफ़ाइल", "público": "सार्वजनिक; पब्लिक" }
+      "Cambio mi perfil.":
+        native: "मैं अपनी प्रोफ़ाइल बदलता हूँ।"
+        bases: { "perfil": "प्रोफ़ाइल" }
   "es-1674":
+    native: "डिलीट करना"
+    notes: { "n1": "borrar यानी मैसेज, फ़ोटो या फ़ाइल डिलीट करना।" }
+    bases: { "borrar": "डिलीट करना" }
     examples:
       "Borro el mensaje.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं मैसेज डिलीट करता हूँ।"
+        bases: { "Borro": "डिलीट करना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Borro la foto vieja.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं पुरानी फ़ोटो डिलीट करता हूँ।"
+        bases: { "Borro": "डिलीट करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1675":
+    native: "डायल करना"
+    notes: { "n1": "marcar यानी फ़ोन नंबर डायल करना, या निशान लगाना।" }
+    bases: { "marcar": "डायल करना" }
     examples:
       "Marco el número.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं नंबर डायल करता हूँ।"
+        bases: { "Marco": "डायल करना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Marca el código.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "कोड डायल करो।"
+        bases: { "Marca": "डायल करना", "el": "(पुल्लिंग का आर्टिकल)", "código": "कोड" }
   "es-1676":
+    native: "कीबोर्ड"
+    notes: { "n1": "el teclado यानी कंप्यूटर या पियानो का कीबोर्ड।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "teclado": "कीबोर्ड" }
     examples:
       "El teclado está sucio.":
+        native: "कीबोर्ड गंदा है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "teclado": "कीबोर्ड" }
       "El teclado tiene muchas teclas.":
+        native: "कीबोर्ड में बहुत-से बटन हैं।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "teclado": "कीबोर्ड" }
   "es-1677":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "प्रिंटर"
+    notes: { "n1": "la impresora यानी काग़ज़ पर छापने वाला प्रिंटर।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "impresora": "प्रिंटर" }
     examples:
       "La impresora está en la oficina.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "प्रिंटर ऑफ़िस में है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "impresora": "प्रिंटर", "en": "में" }
       "Imprimo las fotos en la impresora.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं प्रिंटर पर फ़ोटो छापता हूँ।"
+        bases:
+          "Imprimo": "छापना; प्रिंट करना"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "impresora": "प्रिंटर"

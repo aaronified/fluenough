@@ -3,9 +3,12 @@ id: "es-hi-grammar-imperfect"
 kind: "layer"
 core: "es-grammar-imperfect"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "अपूर्ण बीता काल (imperfecto): पहले क्या होता था"
+description: "imperfecto बताता है कि पहले क्या हुआ करता था, क्या चल रहा था, और चीज़ें कैसी थीं: de pequeño vivía en un pueblo, बचपन में मैं गाँव में रहता था। -ar वाली क्रियाओं में -aba, -abas, -aba, -ábamos, -abais, -aban; -er और -ir वाली में -ía, -ías, -ía, -íamos, -íais, -ían। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "नियमित और अनियमित क्रियाओं का imperfecto"
   slot_name: "व्यक्ति"
   prompt: "{lemma} ({gloss}): {slot}"
   slots:
@@ -18,7 +21,11 @@ pattern:
   entries:
     "hablar": "बोलना"
     "trabajar": "काम करना"
+    "jugar": "खेलना"
     "comer": "खाना खाना"
     "vivir": "रहना; जीना"
     "escribir": "लिखना"
+    "ser": "होना (टिकने वाला)"
     "ir": "जाना"
+    "ver": "देखना"
+  notes: "imperfecto क्रिया के मूल पर बनता है, -ar में -aba और -er, -ir में -ía लगाकर, और वर्तनी नहीं बदलती। सिर्फ़ तीन क्रियाएँ अनियमित हैं: ser (era), ir (iba) और ver (veía)। आदतों के लिए (todos los días), पुरानी बातों के वर्णन के लिए (era alto), और जो चल रहा था जब कुछ और हुआ, उसके लिए यही रूप है।"

@@ -3,238 +3,437 @@ id: "es-bn-health"
 kind: "layer"
 core: "es-health"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "স্বাস্থ্য আর ফিটনেস"
+description: "স্বাস্থ্য আর শরীরের শব্দ: ক্লিনিক আর নার্স, ফুসফুস আর হাড়, খাবার আর পুষ্টি, স্ট্রেস আর বিশ্রাম, ট্রেনার আর ট্রেনিং, আর বিশ্রাম নেওয়া, ক্লান্ত হওয়া, ওজন বাড়া আর কমার ক্রিয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1938":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "নার্স (পুরুষ)"
+    notes:
+      "n1": "el enfermero মানে পুরুষ নার্স, রোগীদের দেখাশোনা করে। স্ত্রীলিঙ্গ la enfermera।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "enfermero": "নার্স (পুরুষ)" }
     examples:
       "El enfermero me toma la tensión.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "me": "আমাকে; আমার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "নার্স আমার প্রেশার মাপে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "enfermero": "নার্স (পুরুষ)"
+          "me": "আমাকে; আমার"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Hay un enfermero en la clínica.":
-        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ক্লিনিকে একজন নার্স আছে।"
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "enfermero": "নার্স (পুরুষ)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1939":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ক্লিনিক"
+    notes:
+      "n1": "la clínica মানে ছোট চিকিৎসাকেন্দ্র, যে রোগীরা ভর্তি নয় তাদের জন্য।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "clínica": "ক্লিনিক" }
     examples:
       "La clínica está cerca de casa.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "ক্লিনিকটা বাড়ির কাছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "clínica": "ক্লিনিক", "de": "-এর, -র" }
       "Tengo una cita en la clínica.":
-        bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ক্লিনিকে আমার অ্যাপয়েন্টমেন্ট আছে।"
+        bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "clínica": "ক্লিনিক" }
   "es-1940":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ক্লান্তি"
+    notes:
+      "n1": "el cansancio মানে ক্লান্তি, শরীরে জোর না থাকা। ক্রিয়া cansarse।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cansancio": "ক্লান্তি" }
     examples:
+      "Siento mucho cansancio.":
+        native: "আমার খুব ক্লান্ত লাগছে।"
+        bases: { "cansancio": "ক্লান্তি" }
       "El cansancio es normal después del trabajo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "normal": "স্বাভাবিক", "del": "-এর, -র" }
+        native: "কাজের পরে ক্লান্তি স্বাভাবিক।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cansancio": "ক্লান্তি", "normal": "স্বাভাবিক", "del": "-এর, -র" }
   "es-1941":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "এনার্জি; শক্তি"
+    notes:
+      "n1": "la energía মানে কাজ করার শক্তি। tener energía মানে এনার্জি থাকা।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "energía": "এনার্জি; শক্তি" }
     examples:
+      "Tengo mucha energía hoy.":
+        native: "আজ আমার অনেক এনার্জি।"
+        bases: { "energía": "এনার্জি; শক্তি" }
       "La energía del sol es limpia.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
+        native: "সৌরশক্তি পরিষ্কার।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "energía": "এনার্জি; শক্তি", "del": "-এর, -র" }
   "es-1942":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "স্ট্রেস; চাপ"
+    notes: { "n1": "el estrés মানে স্ট্রেস, খুব চাপে থাকার অনুভূতি।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "estrés": "স্ট্রেস; চাপ" }
     examples:
       "El estrés es malo para la salud.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "স্ট্রেস স্বাস্থ্যের পক্ষে খারাপ।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "estrés": "স্ট্রেস; চাপ"
+          "para": "জন্য"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Tengo estrés por el trabajo.":
-        bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কাজের জন্য আমার খুব স্ট্রেস।"
+        bases: { "estrés": "স্ট্রেস; চাপ", "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1943":
+    native: "রিল্যাক্স করা"
+    notes:
+      "n1": "relajarse মানে রিল্যাক্স করা, শান্ত হওয়া। yo রূপ me relajo।"
+    bases: { "relajarse": "রিল্যাক্স করা" }
     examples:
       "Me relajo en el baño.":
-        bases: { "Me": "আমাকে; আমার", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি স্নান করতে করতে রিল্যাক্স করি।"
+        bases: { "Me": "আমাকে; আমার", "relajo": "রিল্যাক্স করা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Nos relajamos en el parque.":
-        bases: { "Nos": "আমাদের; একে অন্যকে", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমরা পার্কে রিল্যাক্স করি।"
+        bases: { "Nos": "আমাদের; একে অন্যকে", "relajamos": "রিল্যাক্স করা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1944":
+    native: "নিশ্চিন্ত; শান্ত"
+    notes:
+      "n1": "relajado মানে নিশ্চিন্ত, টেনশন নেই এমন। বিশেষ্যের সঙ্গে মেলে: relajada।"
+    bases: { "relajado": "নিশ্চিন্ত; শান্ত" }
     examples:
+      "Estoy muy relajado hoy.":
+        native: "আজ আমি খুব নিশ্চিন্ত।"
+        bases: { "relajado": "নিশ্চিন্ত; শান্ত" }
       "La familia está relajada.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পরিবারের সবাই নিশ্চিন্ত।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "relajada": "নিশ্চিন্ত; শান্ত" }
   "es-1945":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পুষ্টি"
+    notes: { "n1": "la nutrición মানে পুষ্টি, স্বাস্থ্যের জন্য দরকারি খাবার।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nutrición": "পুষ্টি" }
     examples:
       "La nutrición es importante para los niños.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "para": "জন্য", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "বাচ্চাদের জন্য পুষ্টি জরুরি।"
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "nutrición": "পুষ্টি"
+          "para": "জন্য"
+          "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
       "Estudio nutrición en la universidad.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি ইউনিভার্সিটিতে পুষ্টিবিজ্ঞান পড়ি।"
+        bases: { "nutrición": "পুষ্টি", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1946":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ভিটামিন"
+    notes: { "n1": "la vitamina মানে ভিটামিন, ফল আর সবজিতে থাকে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vitamina": "ভিটামিন" }
     examples:
       "La naranja tiene vitamina C.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কমলালেবুতে ভিটামিন সি আছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vitamina": "ভিটামিন", "C": "সি (ভিটামিনের অক্ষর)" }
       "Tomo una vitamina cada día.":
-        bases: { "una": "একটা" }
+        native: "আমি রোজ একটা ভিটামিন খাই।"
+        bases: { "una": "একটা", "vitamina": "ভিটামিন" }
   "es-1947":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ক্যালোরি"
+    notes:
+      "n1": "la caloría মানে ক্যালোরি, খাবারের শক্তির একক। বহুবচন calorías।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "caloría": "ক্যালোরি" }
     examples:
       "Este pastel tiene muchas calorías.":
-        bases: { "Este": "এই" }
+        native: "এই কেকটায় অনেক ক্যালোরি।"
+        bases: { "calorías": "ক্যালোরি", "Este": "এই" }
       "Cuento las calorías de la comida.":
+        native: "আমি খাবারের ক্যালোরি গুনি।"
         bases:
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "calorías": "ক্যালোরি"
           "de": "-এর, -র"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1948":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "খাওয়াদাওয়া; খাদ্যাভ্যাস"
+    notes: { "n1": "la alimentación মানে কেউ কী আর কীভাবে খায়।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "alimentación": "খাওয়াদাওয়া; খাদ্যাভ্যাস" }
     examples:
       "Una buena alimentación es importante.":
-        bases: { "Una": "একটা" }
+        native: "ভালো খাওয়াদাওয়া জরুরি।"
+        bases: { "Una": "একটা", "alimentación": "খাওয়াদাওয়া; খাদ্যাভ্যাস" }
       "La alimentación de los niños es sana.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "বাচ্চাদের খাওয়াদাওয়া স্বাস্থ্যকর।"
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "alimentación": "খাওয়াদাওয়া; খাদ্যাভ্যাস"
+          "de": "-এর, -র"
+          "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
   "es-1949":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "খাবার (একটা জিনিস)"
+    notes: { "n1": "el alimento মানে খাওয়ার একটা জিনিস।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "alimento": "খাবার (একটা জিনিস)" }
     examples:
       "El pan es un alimento básico.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
+        native: "পাউরুটি একটা সাধারণ রোজকার খাবার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা", "alimento": "খাবার (একটা জিনিস)", "básico": "মৌলিক; সাধারণ" }
       "Los alimentos frescos son mejores.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "mejores": "আরও ভালো" }
+        native: "টাটকা খাবার বেশি ভালো।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "alimentos": "খাবার (একটা জিনিস)", "mejores": "আরও ভালো", "frescos": "টাটকা" }
   "es-1950":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "প্রোটিন"
+    notes: { "n1": "la proteína মানে প্রোটিন, মাংস, মাছ, ডিম আর ডালে থাকে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "proteína": "প্রোটিন" }
     examples:
       "El pollo tiene mucha proteína.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "মুরগিতে অনেক প্রোটিন।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "proteína": "প্রোটিন" }
       "Las proteínas son buenas para los músculos.":
+        native: "প্রোটিন পেশির জন্য ভালো।"
         bases:
           "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "proteínas": "প্রোটিন"
           "para": "জন্য"
           "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
   "es-1951":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "চর্বি"
+    notes:
+      "n1": "la grasa মানে চর্বি, খাবারে বা শরীরে। তেলতেলে ভাবকেও grasa বলে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "grasa": "চর্বি" }
     examples:
       "Esta carne tiene mucha grasa.":
-        bases: { "Esta": "এই" }
+        native: "এই মাংসটায় অনেক চর্বি।"
+        bases: { "Esta": "এই", "grasa": "চর্বি" }
       "Evito la grasa en la comida.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "আমি খাবারে চর্বি এড়িয়ে চলি।"
+        bases: { "Evito": "এড়ানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "grasa": "চর্বি", "en": "মধ্যে" }
   "es-1952":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "অভ্যাস"
+    notes: { "n1": "el hábito মানে অভ্যাস, যা নিয়মিত করা হয়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "hábito": "অভ্যাস" }
     examples:
       "Tengo el hábito de caminar.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "আমার হাঁটার অভ্যাস আছে।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "hábito": "অভ্যাস", "de": "-এর, -র" }
       "Un buen hábito es dormir ocho horas.":
-        bases: { "Un": "একটা" }
+        native: "আট ঘণ্টা ঘুমোনো ভালো অভ্যাস।"
+        bases: { "Un": "একটা", "hábito": "অভ্যাস" }
   "es-1953":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "রীতি; অভ্যাস"
+    notes: { "n1": "la costumbre মানে রীতি, বা রোজকার জীবনের অভ্যাস।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "costumbre": "রীতি; অভ্যাস" }
     examples:
       "Es una costumbre sana.":
-        bases: { "una": "একটা" }
+        native: "এটা একটা স্বাস্থ্যকর অভ্যাস।"
+        bases: { "una": "একটা", "costumbre": "রীতি; অভ্যাস" }
       "Por costumbre, me levanto temprano.":
-        bases: { "Por": "জন্য", "me": "আমাকে; আমার" }
+        native: "অভ্যাসবশে আমি তাড়াতাড়ি উঠি।"
+        bases: { "Por": "জন্য", "costumbre": "রীতি; অভ্যাস", "me": "আমাকে; আমার" }
   "es-1954":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ভালো থাকা; সুস্থতা"
+    notes: { "n1": "el bienestar মানে শরীর আর মন ভালো থাকা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "bienestar": "ভালো থাকা; সুস্থতা" }
     examples:
       "El deporte da bienestar.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "খেলাধুলো করলে শরীর-মন ভালো থাকে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "bienestar": "ভালো থাকা; সুস্থতা" }
       "Busco el bienestar en el campo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "আমি গ্রামে শান্তি খুঁজি।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "bienestar": "ভালো থাকা; সুস্থতা", "en": "মধ্যে" }
   "es-1955":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মালিশ"
+    notes: { "n1": "el masaje মানে মালিশ, শরীর টিপে আরাম দেওয়া।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "masaje": "মালিশ" }
     examples:
       "Quiero un masaje en la espalda.":
-        bases: { "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি পিঠে মালিশ চাই।"
+        bases: { "un": "একটা", "masaje": "মালিশ", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El masaje es muy relajante.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "relajante": "আরাম দেয় এমন" }
+        native: "মালিশে খুব আরাম হয়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "masaje": "মালিশ", "relajante": "আরাম দেয় এমন" }
   "es-1956":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ফুসফুস"
+    notes: { "n1": "el pulmón মানে ফুসফুস। বহুবচন pulmones।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pulmón": "ফুসফুস" }
     examples:
       "Los pulmones respiran el aire.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)", "aire": "বাতাস" }
+        native: "ফুসফুস বাতাস টানে।"
+        bases:
+          "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "pulmones": "ফুসফুস"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "aire": "বাতাস"
       "Tengo un problema en el pulmón.":
-        bases: { "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার ফুসফুসে সমস্যা আছে।"
+        bases: { "un": "একটা", "problema": "সমস্যা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "pulmón": "ফুসফুস" }
   "es-1957":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "হাড়"
+    notes: { "n1": "el hueso মানে শরীরের হাড়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "hueso": "হাড়" }
     examples:
       "Me rompí un hueso del brazo.":
-        bases: { "Me": "আমাকে; আমার", "un": "একটা", "del": "-এর, -র" }
+        native: "আমার হাতের একটা হাড় ভেঙে গেল।"
+        bases: { "Me": "আমাকে; আমার", "un": "একটা", "hueso": "হাড়", "del": "-এর, -র" }
       "Los huesos son fuertes.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "হাড় শক্ত।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "huesos": "হাড়" }
   "es-1958":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পেশি"
+    notes: { "n1": "el músculo মানে পেশি, যা শরীরটাকে নাড়ায়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "músculo": "পেশি" }
     examples:
       "Tengo un músculo de la pierna dolorido.":
-        bases: { "un": "একটা", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার পায়ের একটা পেশিতে ব্যথা।"
+        bases: { "un": "একটা", "músculo": "পেশি", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "dolorido": "ব্যথা হয়েছে এমন" }
       "El ejercicio fortalece los músculos.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
-  "es-1959":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "El entrenador llega a las siete.":
+        native: "ব্যায়ামে পেশি মজবুত হয়।"
         bases:
           "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "fortalece": "মজবুত করা"
+          "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "músculos": "পেশি"
+  "es-1959":
+    native: "ট্রেনার; কোচ"
+    notes:
+      "n1": "el entrenador মানে কোচ বা ট্রেনার, যিনি খেলা শেখান। স্ত্রীলিঙ্গ la entrenadora।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "entrenador": "ট্রেনার; কোচ" }
+    examples:
+      "El entrenador llega a las siete.":
+        native: "ট্রেনার সাতটায় আসেন।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "entrenador": "ট্রেনার; কোচ"
           "a": "-কে; (কোথাও) দিকে"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
       "Mi entrenador es muy amable.":
-        bases: { "amable": "দয়ালু" }
+        native: "আমার কোচ খুব অমায়িক।"
+        bases: { "entrenador": "ট্রেনার; কোচ", "amable": "দয়ালু" }
   "es-1960":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ট্রেনিং"
+    notes: { "n1": "el entrenamiento মানে ট্রেনিং, খেলার নিয়মিত অভ্যাস।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "entrenamiento": "ট্রেনিং" }
     examples:
       "El entrenamiento es los martes.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ট্রেনিং মঙ্গলবার মঙ্গলবার হয়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "entrenamiento": "ট্রেনিং", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Hago un entrenamiento de media hora.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমি আধ ঘণ্টা ট্রেনিং করি।"
+        bases: { "un": "একটা", "entrenamiento": "ট্রেনিং", "de": "-এর, -র" }
   "es-1961":
     native: "প্র্যাকটিস করা; ট্রেনিং করা"
+    notes:
+      "n1": "entrenar মানে খেলা বা কোনও দক্ষতার ট্রেনিং করা। বিশেষ্য entrenamiento।"
     bases: { "entrenar": "প্র্যাকটিস করা; ট্রেনিং করা" }
     examples:
       "Entreno tres días a la semana.":
+        native: "আমি সপ্তাহে তিন দিন ট্রেনিং করি।"
         bases:
           "Entreno": "প্র্যাকটিস করা; ট্রেনিং করা"
           "a": "-কে; (কোথাও) দিকে"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Entrenamos para la carrera.":
-        bases: { "Entrenamos": "প্র্যাকটিস করা; ট্রেনিং করা", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমরা দৌড় প্রতিযোগিতার জন্য ট্রেনিং করি।"
+        bases:
+          "Entrenamos": "প্র্যাকটিস করা; ট্রেনিং করা"
+          "para": "জন্য"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "carrera": "দৌড় প্রতিযোগিতা"
   "es-1962":
+    native: "ক্লান্ত হওয়া"
+    notes: { "n1": "cansarse মানে ক্লান্ত হওয়া। yo রূপ me canso।" }
+    bases: { "cansarse": "ক্লান্ত হওয়া" }
     examples:
       "Me canso mucho en el gimnasio.":
-        bases: { "Me": "আমাকে; আমার", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "জিমে আমি খুব ক্লান্ত হয়ে যাই।"
+        bases: { "Me": "আমাকে; আমার", "canso": "ক্লান্ত হওয়া", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Mi padre se cansa pronto.":
-        bases: { "se": "নিজেকে" }
+        native: "আমার বাবা তাড়াতাড়ি ক্লান্ত হয়ে পড়েন।"
+        bases: { "se": "নিজেকে", "cansa": "ক্লান্ত হওয়া" }
   "es-1963":
+    native: "ওজন কমানো; রোগা হওয়া"
+    notes: { "n1": "adelgazar মানে ওজন কমা, রোগা হওয়া। উলটো engordar।" }
+    bases: { "adelgazar": "ওজন কমানো; রোগা হওয়া" }
     examples:
       "Quiero adelgazar un poco.":
-        bases: { "un": "একটা" }
+        native: "আমি একটু ওজন কমাতে চাই।"
+        bases: { "adelgazar": "ওজন কমানো; রোগা হওয়া", "un": "একটা" }
       "Adelgazo con la dieta.":
-        bases: { "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ডায়েট করে আমার ওজন কমছে।"
+        bases: { "Adelgazo": "ওজন কমানো; রোগা হওয়া", "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1964":
+    native: "ওজন বাড়া; মোটা হওয়া"
+    notes: { "n1": "engordar মানে ওজন বাড়া, মোটা হওয়া। উলটো adelgazar।" }
+    bases: { "engordar": "ওজন বাড়া; মোটা হওয়া" }
     examples:
       "Engordo si como mucho.":
-        bases: { "si": "যদি" }
+        native: "বেশি খেলে আমার ওজন বাড়ে।"
+        bases: { "Engordo": "ওজন বাড়া; মোটা হওয়া", "si": "যদি" }
       "Los niños engordan en invierno.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে" }
+        native: "শীতকালে বাচ্চাদের ওজন বাড়ে।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "engordan": "ওজন বাড়া; মোটা হওয়া", "en": "মধ্যে" }
+  "es-1965":
+    native: "সুস্থ; স্বাস্থ্যকর"
+    notes:
+      "n1": "sano মানে সুস্থ বা স্বাস্থ্যকর। বিশেষ্যের সঙ্গে মেলে: sana। উলটো enfermo।"
+    bases: { "sano": "সুস্থ; স্বাস্থ্যকর" }
+    examples:
+      "Quiero comer sano.":
+        native: "আমি স্বাস্থ্যকর খাবার খেতে চাই।"
+        bases: { "sano": "সুস্থ; স্বাস্থ্যকর" }
+      "Mi hermana es sana y fuerte.":
+        native: "আমার বোন সুস্থ আর সবল।"
+        bases: { "sana": "সুস্থ; স্বাস্থ্যকর" }
   "es-1966":
+    native: "বসে বসে করার; নড়াচড়া কম এমন"
+    notes:
+      "n1": "sedentario মানে যাতে নড়াচড়া কম। বিশেষ্যের সঙ্গে মেলে: sedentaria।"
+    bases: { "sedentario": "বসে বসে করার; নড়াচড়া কম এমন" }
     examples:
       "Llevo una vida sedentaria.":
-        bases: { "una": "একটা" }
+        native: "আমার জীবনে নড়াচড়া কম।"
+        bases: { "una": "একটা", "vida": "জীবন", "sedentaria": "বসে বসে করার; নড়াচড়া কম এমন" }
       "El trabajo es sedentario.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কাজটা বসে বসে করার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sedentario": "বসে বসে করার; নড়াচড়া কম এমন" }
   "es-1967":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "শ্বাস (নেওয়া)"
+    notes: { "n1": "la respiración মানে শ্বাস নেওয়া আর ছাড়া।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "respiración": "শ্বাস (নেওয়া)" }
     examples:
       "La respiración es lenta.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শ্বাস ধীরে চলছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "respiración": "শ্বাস (নেওয়া)" }
       "Hago ejercicios de respiración.":
-        bases: { "de": "-এর, -র" }
+        native: "আমি শ্বাসের ব্যায়াম করি।"
+        bases: { "de": "-এর, -র", "respiración": "শ্বাস (নেওয়া)" }
   "es-1968":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ছন্দ; গতি"
+    notes: { "n1": "el ritmo মানে ছন্দ, বা কোনও কাজের গতি।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ritmo": "ছন্দ; গতি" }
     examples:
       "El ritmo del corazón es rápido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
+        native: "বুকের ধুকপুকুনি জোরে চলছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ritmo": "ছন্দ; গতি", "del": "-এর, -র" }
       "Camino a un ritmo tranquilo.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "un": "একটা" }
+        native: "আমি ধীরেসুস্থে হাঁটি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "un": "একটা", "ritmo": "ছন্দ; গতি" }
   "es-1969":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বসা বা দাঁড়ানোর ভঙ্গি"
+    notes: { "n1": "la postura মানে বসা বা দাঁড়ানোর সময় শরীর রাখার ভঙ্গি।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "postura": "বসা বা দাঁড়ানোর ভঙ্গি" }
     examples:
       "Tengo una buena postura al sentarme.":
-        bases: { "una": "একটা", "al": "-এ; -র দিকে (a + el)" }
+        native: "আমি ঠিক ভঙ্গিতে বসি।"
+        bases: { "una": "একটা", "postura": "বসা বা দাঁড়ানোর ভঙ্গি", "al": "-এ; -র দিকে (a + el)" }
       "La postura es importante para la espalda.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "para": "জন্য" }
+        native: "পিঠের জন্য ঠিক ভঙ্গিটা জরুরি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "postura": "বসা বা দাঁড়ানোর ভঙ্গি", "para": "জন্য" }
   "es-1970":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "অবসাদ"
+    notes: { "n1": "la fatiga মানে গভীর ক্লান্তি, বিশ্রামেও যায় না।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fatiga": "অবসাদ" }
     examples:
       "Siento fatiga después del viaje.":
-        bases: { "del": "-এর, -র" }
+        native: "যাত্রার পরে আমার অবসাদ লাগে।"
+        bases: { "fatiga": "অবসাদ", "del": "-এর, -র" }
       "La fatiga es un síntoma.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা" }
+        native: "অবসাদ একটা লক্ষণ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fatiga": "অবসাদ", "un": "একটা" }
   "es-1971":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ঘাম"
+    notes: { "n1": "el sudor মানে ঘাম, গরমে বা খাটলে চামড়া থেকে বেরোনো জল।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "sudor": "ঘাম" }
     examples:
       "El sudor cae por la frente.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cae": "পড়া", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কপাল বেয়ে ঘাম পড়ে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sudor": "ঘাম", "cae": "পড়া", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Tengo sudor en la espalda.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার পিঠে ঘাম।"
+        bases: { "sudor": "ঘাম", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }

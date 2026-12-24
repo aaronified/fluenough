@@ -3,14 +3,26 @@ id: "es-hi-grammar-por-para"
 kind: "layer"
 core: "es-grammar-por-para"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "por और para"
+description: "por और para दोनों के लिए हिंदी में अक्सर 'के लिए' आता है, पर ये एक नहीं हैं। por वजह, रास्ता और समय है: lo hago por ti, मैं यह तुम्हारी वजह से करता हूँ। para मक़सद, पाने वाला और आख़िरी तारीख़ है: es para ti, यह तुम्हारे लिए है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "एक ही वाक्य में por और para"
+  slot_name: "इस्तेमाल"
   prompt: "{lemma} ({gloss}): {slot}"
+  slots:
+    "por (reason)": "por: की वजह से; कारण या बदले में"
+    "para (purpose)": "para: करने के लिए; मक़सद"
+    "por (place or time)": "por: किसी जगह से होकर, या किसी समय"
+    "para (deadline or recipient)": "para: किसी तारीख़ तक, या किसी व्यक्ति के लिए"
   entries:
     "trabajar": "काम करना"
     "comprar": "ख़रीदना"
+    "viajar": "सफ़र करना"
     "estudiar": "पढ़ाई करना"
     "pagar": "पैसे देना; चुकाना"
     "caminar": "पैदल चलना"
     "llamar": "बुलाना; फ़ोन करना"
+    "esperar": "इंतज़ार करना"
+  notes: "por वजह (por dinero, पैसों की वजह से), रास्ते या जगह (por el parque, पार्क से होकर), और दिन के हिस्से या अवधि (por la noche, रात को) के लिए आता है। para मक़सद (para vivir, जीने के लिए), पाने वाले (para mi madre, मेरी माँ के लिए) और आख़िरी तारीख़ (para el lunes, सोमवार तक) के लिए। por और para एक-दूसरे की जगह नहीं आते: बदलिए तो वाक्य का मतलब बदल जाता है।"

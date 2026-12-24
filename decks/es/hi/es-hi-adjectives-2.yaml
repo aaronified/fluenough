@@ -3,247 +3,437 @@ id: "es-hi-adjectives-2"
 kind: "layer"
 core: "es-adjectives-2"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "कमरे का वर्णन"
+description: "घर और कमरों के विशेषण: बड़ा या तंग, रोशन या अँधेरा, नया या पुराना, शांत या शोर भरा, और चीज़ें किससे बनी हैं, लकड़ी से लिनन तक। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1798":
+    native: "खुला; बड़ा (जगह)"
+    notes:
+      "n1": "amplio यानी खुला, जहाँ बहुत जगह हो। संज्ञा से मिलता है: amplia।"
+    bases: { "amplio": "खुला; बड़ा (जगह)" }
     examples:
       "El salón es muy amplio.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बैठक बहुत बड़ी और खुली है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "amplio": "खुला; बड़ा (जगह)" }
       "Tiene una cocina amplia.":
-        bases: { "una": "एक" }
+        native: "इसमें बड़ी रसोई है।"
+        bases: { "una": "एक", "amplia": "खुला; बड़ा (जगह)" }
   "es-1799":
+    native: "रोशनी भरा"
+    notes:
+      "n1": "luminoso यानी रोशन, जहाँ बहुत रोशनी हो। संज्ञा से मिलता है: luminosa।"
+    bases: { "luminoso": "रोशनी भरा" }
     examples:
       "La habitación es luminosa.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कमरे में अच्छी रोशनी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "luminosa": "रोशनी भरा" }
       "Hay muchas ventanas luminosas.":
-        bases: { "Hay": "होना (मौजूद)" }
+        native: "बहुत-सी खिड़कियों से रोशनी आती है।"
+        bases: { "Hay": "होना (मौजूद)", "luminosas": "रोशनी भरा" }
   "es-1800":
+    native: "तंग; सँकरा"
+    notes:
+      "n1": "estrecho यानी तंग, चौड़ा नहीं। संज्ञा से मिलता है: estrecha।"
+    bases: { "estrecho": "तंग; सँकरा" }
     examples:
       "El pasillo es muy estrecho.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "गलियारा बहुत तंग है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "estrecho": "तंग; सँकरा" }
       "La escalera es estrecha.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सीढ़ी तंग है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "estrecha": "तंग; सँकरा" }
   "es-1801":
+    native: "शोर भरा; शोर मचाने वाला"
+    notes: { "n1": "ruidoso यानी शोर वाला। उलटा silencioso है।" }
+    bases: { "ruidoso": "शोर भरा; शोर मचाने वाला" }
     examples:
       "La calle es ruidosa.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सड़क पर बहुत शोर है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "ruidosa": "शोर भरा; शोर मचाने वाला" }
       "El vecino es muy ruidoso.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "पड़ोसी बहुत शोर मचाता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vecino": "पड़ोसी", "ruidoso": "शोर भरा; शोर मचाने वाला" }
   "es-1802":
     native: "जो आरामदायक न हो"
+    notes:
+      "n1": "incómodo यानी जो आरामदेह न हो, cómodo का उलटा। संज्ञा से मिलता है: incómoda।"
     bases: { "incómodo": "जो आरामदायक न हो" }
     examples:
       "El sofá es incómodo.":
+        native: "सोफ़ा आरामदेह नहीं है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "incómodo": "जो आरामदायक न हो" }
       "La silla es incómoda.":
         native: "कुर्सी आरामदायक नहीं है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "incómoda": "जो आरामदायक न हो" }
   "es-1803":
+    native: "आधुनिक"
+    notes: { "n1": "moderno यानी आधुनिक। उलटा antiguo है।" }
+    bases: { "moderno": "आधुनिक" }
     examples:
       "El piso es moderno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "फ़्लैट आधुनिक है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "moderno": "आधुनिक" }
       "Los muebles son modernos.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "फ़र्नीचर आधुनिक है।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "modernos": "आधुनिक" }
   "es-1804":
+    native: "पुराना; प्राचीन"
+    notes:
+      "n1": "antiguo यानी बहुत पहले का, पुराना। संज्ञा से मिलता है: antigua।"
+    bases: { "antiguo": "पुराना; प्राचीन" }
     examples:
       "La casa es antigua.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घर पुराना है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "antigua": "पुराना; प्राचीन" }
       "El armario es antiguo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "अलमारी पुरानी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "antiguo": "पुराना; प्राचीन" }
   "es-1805":
+    native: "सलीक़े से रखा हुआ; साफ़-सुथरा"
+    notes:
+      "n1": "ordenado यानी सलीक़े से रखा हुआ। संज्ञा से मिलता है: ordenada।"
+    bases: { "ordenado": "सलीक़े से रखा हुआ; साफ़-सुथरा" }
     examples:
+      "Mi cuarto está ordenado.":
+        native: "मेरा कमरा सलीक़े से है।"
+        bases: { "ordenado": "सलीक़े से रखा हुआ; साफ़-सुथरा" }
       "La cocina está ordenada.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "रसोई साफ़-सुथरी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "ordenada": "सलीक़े से रखा हुआ; साफ़-सुथरा" }
   "es-1806":
+    native: "शांत; ख़ामोश"
+    notes:
+      "n1": "silencioso यानी शांत, जहाँ शोर न हो। संज्ञा से मिलता है: silenciosa।"
+    bases: { "silencioso": "शांत; ख़ामोश" }
     examples:
       "El barrio es silencioso.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "मोहल्ला शांत है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "silencioso": "शांत; ख़ामोश" }
       "Es un lugar silencioso.":
-        bases: { "un": "एक" }
+        native: "यह शांत जगह है।"
+        bases: { "un": "एक", "lugar": "जगह", "silencioso": "शांत; ख़ामोश" }
   "es-1807":
+    native: "गरम; गुनगुना"
+    notes:
+      "n1": "cálido यानी हल्का गरम, सुहाता हुआ। संज्ञा से मिलता है: cálida।"
+    bases: { "cálido": "गरम; गुनगुना" }
     examples:
       "El clima es cálido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "यहाँ का मौसम गरम रहता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cálido": "गरम; गुनगुना" }
       "El salón tiene un color cálido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        native: "बैठक का रंग गरमाहट भरा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक", "cálido": "गरम; गुनगुना" }
   "es-1808":
+    native: "फ़र्नीचर वाला"
+    notes:
+      "n1": "amueblado यानी जिसमें फ़र्नीचर हो। संज्ञा से मिलता है: amueblada।"
+    bases: { "amueblado": "फ़र्नीचर वाला" }
     examples:
       "El piso está amueblado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "फ़्लैट में फ़र्नीचर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "amueblado": "फ़र्नीचर वाला" }
       "Alquilo un piso amueblado.":
-        bases: { "un": "एक" }
+        native: "मैं फ़र्नीचर वाला फ़्लैट किराये पर लेता हूँ।"
+        bases: { "un": "एक", "amueblado": "फ़र्नीचर वाला" }
   "es-1809":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "फ़र्नीचर (एक चीज़)"
+    notes: { "n1": "el mueble यानी फ़र्नीचर की एक चीज़, जैसे मेज़ या पलंग।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mueble": "फ़र्नीचर (एक चीज़)" }
     examples:
       "El mueble es de madera.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "यह फ़र्नीचर लकड़ी का है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "mueble": "फ़र्नीचर (एक चीज़)", "de": "का" }
       "Hay pocos muebles en la sala.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "sala": "बैठक; ड्रॉइंग रूम" }
+        native: "कमरे में कम फ़र्नीचर है।"
+        bases:
+          "Hay": "होना (मौजूद)"
+          "muebles": "फ़र्नीचर (एक चीज़)"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "sala": "बैठक; ड्रॉइंग रूम"
   "es-1810":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "शेल्फ़; किताबों की अलमारी"
+    notes: { "n1": "la estantería यानी किताबों या चीज़ों की शेल्फ़।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "estantería": "शेल्फ़; किताबों की अलमारी" }
     examples:
       "La estantería está llena de libros.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "शेल्फ़ किताबों से भरी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "estantería": "शेल्फ़; किताबों की अलमारी", "de": "का" }
       "Pongo los libros en la estantería.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं किताबें शेल्फ़ पर रखता हूँ।"
+        bases:
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "estantería": "शेल्फ़; किताबों की अलमारी"
   "es-1811":
+    native: "बालकनी"
+    notes: { "n1": "el balcón यानी बालकनी, खिड़की के बाहर, जहाँ कुर्सी रख सकें।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "balcón": "बालकनी" }
     examples:
       "Salimos al balcón.":
+        native: "हम बालकनी में निकलते हैं।"
         bases: { "al": "की ओर; को (a + el)", "balcón": "बालकनी" }
       "El balcón tiene flores.":
+        native: "बालकनी में फूल हैं।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "balcón": "बालकनी" }
   "es-1812":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सीढ़ी; ज़ीना"
+    notes: { "n1": "la escalera यानी घर के अंदर का ज़ीना, या चढ़ने की सीढ़ी।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "escalera": "सीढ़ी; ज़ीना" }
     examples:
       "La escalera es muy estrecha.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सीढ़ी बहुत तंग है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "escalera": "सीढ़ी; ज़ीना" }
       "Subo la escalera.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं सीढ़ियाँ चढ़ता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "escalera": "सीढ़ी; ज़ीना" }
   "es-1813":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "तहख़ाना; बेसमेंट"
+    notes: { "n1": "el sótano यानी तहख़ाना, घर के नीचे की मंज़िल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "sótano": "तहख़ाना; बेसमेंट" }
     examples:
       "El sótano es oscuro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "तहख़ाने में अँधेरा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sótano": "तहख़ाना; बेसमेंट" }
       "Guardo las cajas en el sótano.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं डिब्बे तहख़ाने में रखता हूँ।"
+        bases:
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "sótano": "तहख़ाना; बेसमेंट"
   "es-1814":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "अटारी; सबसे ऊपर का फ़्लैट"
+    notes: { "n1": "el ático यानी इमारत की सबसे ऊपरी मंज़िल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ático": "अटारी; सबसे ऊपर का फ़्लैट" }
     examples:
       "Vivimos en el ático.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम सबसे ऊपर वाले फ़्लैट में रहते हैं।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "ático": "अटारी; सबसे ऊपर का फ़्लैट" }
       "El ático tiene vistas.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ऊपर वाले फ़्लैट से अच्छा नज़ारा दिखता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ático": "अटारी; सबसे ऊपर का फ़्लैट", "vistas": "नज़ारा; दृश्य" }
   "es-1815":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "गैराज"
+    notes: { "n1": "el garaje यानी कार रखने की जगह, गैराज।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "garaje": "गैराज" }
     examples:
       "El coche está en el garaje.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "कार गैराज में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "garaje": "गैराज" }
       "El garaje es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "गैराज बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "garaje": "गैराज" }
   "es-1816":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नल"
+    notes: { "n1": "el grifo यानी पानी का नल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "grifo": "नल" }
     examples:
       "Abro el grifo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं नल खोलता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "grifo": "नल" }
       "El grifo del baño gotea.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
+        native: "बाथरूम का नल टपकता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "grifo": "नल", "del": "का", "gotea": "टपकना" }
   "es-1817":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बाथटब"
+    notes: { "n1": "la bañera यानी बाथटब, जिसमें लेटकर नहाते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "bañera": "बाथटब" }
     examples:
       "La bañera es blanca.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बाथटब सफ़ेद है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "bañera": "बाथटब" }
       "Me baño en la bañera.":
-        bases: { "Me": "मुझे; मुझको", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं बाथटब में नहाता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "bañera": "बाथटब" }
   "es-1818":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "वॉशबेसिन"
+    notes: { "n1": "el lavabo यानी वॉशबेसिन, जहाँ हाथ धोते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "lavabo": "वॉशबेसिन" }
     examples:
       "El lavabo está en el baño.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "वॉशबेसिन बाथरूम में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "lavabo": "वॉशबेसिन", "en": "में" }
       "El lavabo está limpio.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "वॉशबेसिन साफ़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "lavabo": "वॉशबेसिन" }
   "es-1819":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कमोड"
+    notes: { "n1": "el inodoro यानी बाथरूम का कमोड।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "inodoro": "कमोड" }
     examples:
       "El inodoro está limpio.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कमोड साफ़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "inodoro": "कमोड" }
       "El inodoro no funciona.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कमोड ख़राब है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "inodoro": "कमोड", "funciona": "काम करना" }
   "es-1820":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "प्लग; सॉकेट"
+    notes: { "n1": "el enchufe यानी बिजली का प्लग या सॉकेट।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "enchufe": "प्लग; सॉकेट" }
     examples:
       "El enchufe está detrás de la mesa.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "detrás": "पीछे", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सॉकेट मेज़ के पीछे है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "enchufe": "प्लग; सॉकेट"
+          "detrás": "पीछे"
+          "de": "का"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Conecto el cargador al enchufe.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "al": "की ओर; को (a + el)" }
+        native: "मैं चार्जर सॉकेट में लगाता हूँ।"
+        bases:
+          "Conecto": "जोड़ना; लगाना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "al": "की ओर; को (a + el)"
+          "enchufe": "प्लग; सॉकेट"
   "es-1821":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "टाइल"
+    notes:
+      "n1": "el azulejo यानी दीवार या फ़र्श की टाइल, अक्सर रसोई या बाथरूम में।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "azulejo": "टाइल" }
     examples:
       "Los azulejos son azules.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "टाइलें नीली हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "azulejos": "टाइल" }
       "El azulejo está roto.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "टाइल टूटी हुई है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "azulejo": "टाइल" }
   "es-1822":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "लकड़ी"
+    notes: { "n1": "la madera यानी पेड़ की लकड़ी, जिससे फ़र्नीचर बनता है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "madera": "लकड़ी" }
     examples:
       "La mesa es de madera.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "मेज़ लकड़ी की है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "madera": "लकड़ी" }
       "La madera es fuerte.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "लकड़ी मज़बूत होती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "madera": "लकड़ी" }
   "es-1823":
+    native: "धातु; मेटल"
+    notes: { "n1": "el metal यानी धातु, लोहे या स्टील जैसी सख़्त चीज़।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "metal": "धातु; मेटल" }
     examples:
       "La silla es de metal.":
         native: "कुर्सी धातु की है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "metal": "धातु; मेटल" }
       "El metal es frío.":
+        native: "धातु ठंडी होती है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "metal": "धातु; मेटल" }
   "es-1824":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "काँच"
+    notes: { "n1": "el vidrio यानी काँच, जिससे खिड़कियाँ और बोतलें बनती हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "vidrio": "काँच" }
     examples:
       "La ventana es de vidrio.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "खिड़की काँच की है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "vidrio": "काँच" }
       "El vidrio es transparente.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "काँच पारदर्शी होता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vidrio": "काँच", "transparente": "पारदर्शी" }
   "es-1825":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "काँच; क्रिस्टल"
+    notes: { "n1": "el cristal यानी काँच या क्रिस्टल, साफ़ और चमकीला।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cristal": "काँच; क्रिस्टल" }
     examples:
       "El espejo tiene un cristal roto.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        native: "आईने का काँच टूटा हुआ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक", "cristal": "काँच; क्रिस्टल" }
       "La lámpara es de cristal.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "लैंप क्रिस्टल का है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "cristal": "काँच; क्रिस्टल" }
   "es-1826":
+    native: "प्लास्टिक"
+    notes: { "n1": "el plástico यानी प्लास्टिक, इंसान की बनाई हल्की चीज़।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "plástico": "प्लास्टिक" }
     examples:
       "La caja es de plástico.":
+        native: "डिब्बा प्लास्टिक का है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "plástico": "प्लास्टिक" }
       "El plástico no es bueno para la naturaleza.":
+        native: "प्लास्टिक प्रकृति के लिए अच्छा नहीं है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "plástico": "प्लास्टिक", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1827":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चमड़ा"
+    notes:
+      "n1": "el cuero यानी चमड़ा, जानवर की खाल, जिससे जूते या फ़र्नीचर बनते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cuero": "चमड़ा" }
     examples:
       "El sofá es de cuero.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "सोफ़ा चमड़े का है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "cuero": "चमड़ा" }
       "Los zapatos son de cuero.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "de": "का" }
+        native: "जूते चमड़े के हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "de": "का", "cuero": "चमड़ा" }
   "es-1828":
+    native: "सूती; कपास"
+    notes: { "n1": "el algodón यानी कपास, कपड़ों का मुलायम रेशा।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "algodón": "सूती कपड़ा; कपास" }
     examples:
       "Las cortinas son de algodón.":
+        native: "पर्दे सूती हैं।"
         bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "de": "का", "algodón": "सूती कपड़ा; कपास" }
       "La camisa es de algodón.":
+        native: "शर्ट सूती है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "algodón": "सूती कपड़ा; कपास" }
   "es-1829":
+    native: "ऊन"
+    notes: { "n1": "la lana यानी भेड़ का ऊन, गरम और मुलायम।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "lana": "ऊन" }
     examples:
       "La manta es de lana.":
+        native: "कंबल ऊनी है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "manta": "कंबल", "de": "का", "lana": "ऊन" }
       "Mi abrigo es de lana.":
+        native: "मेरा कोट ऊनी है।"
         bases: { "de": "का", "lana": "ऊन" }
   "es-1830":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "रेशम; सिल्क"
+    notes: { "n1": "la seda यानी रेशम, चिकना और महीन कपड़ा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "seda": "रेशम; सिल्क" }
     examples:
       "El vestido es de seda.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "ड्रेस रेशम की है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "seda": "रेशम; सिल्क" }
       "La seda es muy suave.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "रेशम बहुत मुलायम होता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "seda": "रेशम; सिल्क", "suave": "मुलायम; नरम" }
   "es-1831":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "लिनन"
+    notes: { "n1": "el lino यानी लिनन, एक पौधे से बना कपड़ा।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "lino": "लिनन" }
     examples:
       "El mantel es de lino.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "मेज़पोश लिनन का है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "lino": "लिनन" }
       "Las sábanas de lino son frescas.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "sábanas": "चादर", "de": "का" }
+        native: "लिनन की चादरें ठंडी रहती हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "sábanas": "चादर", "de": "का", "lino": "लिनन" }
   "es-1832":
+    native: "सजाना"
+    notes: { "n1": "decorar यानी कमरा या केक सजाना।" }
+    bases: { "decorar": "सजाना" }
     examples:
       "Decoro el salón con plantas.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ" }
+        native: "मैं पौधों से बैठक सजाता हूँ।"
+        bases: { "Decoro": "सजाना", "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ" }
       "Decoramos la casa para la fiesta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "para": "के लिए" }
+        native: "हम पार्टी के लिए घर सजाते हैं।"
+        bases: { "Decoramos": "सजाना", "la": "(स्त्रीलिंग का आर्टिकल)", "para": "के लिए" }
   "es-1833":
+    native: "मरम्मत करना; नया रूप देना"
+    notes: { "n1": "reformar यानी इमारत या कमरे को नया रूप देना।" }
+    bases: { "reformar": "मरम्मत करना; नया रूप देना" }
     examples:
       "Reformamos la cocina.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम रसोई नई करवा रहे हैं।"
+        bases: { "Reformamos": "मरम्मत करना; नया रूप देना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Reforman el piso el año que viene.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "que": "कि" }
+        native: "वे अगले साल फ़्लैट की मरम्मत करवाएँगे।"
+        bases: { "Reforman": "मरम्मत करना; नया रूप देना", "el": "(पुल्लिंग का आर्टिकल)", "que": "कि" }

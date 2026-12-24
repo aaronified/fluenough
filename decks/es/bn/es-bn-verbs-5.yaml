@@ -73,12 +73,12 @@ cards:
           "de": "-এর, -র"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
   "es-3082":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "producto": "প্রোডাক্ট; পণ্য" }
     examples:
       "El producto es nuevo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "producto": "প্রোডাক্ট; পণ্য" }
       "Compro un producto local.":
-        bases: { "un": "একটা" }
+        bases: { "un": "একটা", "producto": "প্রোডাক্ট; পণ্য" }
   "es-3083":
     examples:
       "Continúo el viaje.":
@@ -111,6 +111,10 @@ cards:
           "El": "(পুংলিঙ্গের আর্টিকেল)"
           "a": "-কে; (কোথাও) দিকে"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+  "es-3088":
+    examples:
+      "Sucede algo raro.":
+        bases: { "raro": "অদ্ভুত" }
   "es-3089":
     examples:
       "El plan resultó bien.":

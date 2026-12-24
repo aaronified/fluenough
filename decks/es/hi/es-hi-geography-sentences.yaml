@@ -3,18 +3,56 @@ id: "es-hi-geography-sentences"
 kind: "layer"
 core: "es-geography-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: भूगोल"
+description: "देशों, शहरों और नक़्शों पर छह वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1926":
+    notes:
+      "n1": "कोई चीज़ क्या है, यह ser बताता है: la capital de España es Madrid।"
+    native: "स्पेन की राजधानी मैड्रिड है।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+    confusables:
+      "pais": { "why": "país यानी पूरा देश, राजधानी नहीं।" }
+      "ciudad": { "why": "ciudad यानी शहर, देश से छोटा।" }
   "es-1927":
-    bases: { "Hay": "होना (मौजूद)", "una": "एक" }
+    notes:
+      "n1": "hay का मतलब 'है' भी है और 'हैं' भी, इसलिए एकवचन और बहुवचन दोनों संज्ञाओं से पहले यही रूप आता है।"
+    native: "फ़्रांस और स्पेन के बीच सीमा है।"
+    bases: { "Hay": "होना (मौजूद)", "una": "एक", "Francia": "फ़्रांस" }
+    confusables:
+      "region": { "why": "región यानी देश का एक इलाक़ा, दो देशों के बीच की रेखा नहीं।" }
+      "zona": { "why": "zona यानी इलाक़ा, ज़्यादा आम शब्द।" }
   "es-1928":
+    notes:
+      "n1": "जगह के लिए estar आता है: está en el hemisferio sur, दक्षिणी गोलार्ध में है।"
+    native: "अर्जेंटीना दक्षिणी गोलार्ध में है।"
     bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "este": { "why": "este यानी पूरब, दिशा, गोलार्ध नहीं।" }
+      "mundo": { "why": "mundo यानी पूरी दुनिया, सबसे बड़ा शब्द।" }
   "es-1929":
+    notes:
+      "n1": "cerca में संज्ञा से पहले de लगता है: cerca de un pueblo, गाँव के पास।"
+    native: "मैं ग्रामीण इलाक़े में, एक गाँव के पास रहता हूँ।"
     bases: { "en": "में", "una": "एक", "de": "का", "un": "एक" }
+    confusables:
+      "urbano": { "why": "urbano यानी शहर का, rural का उलटा।" }
+      "poblacion": { "why": "población यानी आबादी, लोगों की गिनती।" }
   "es-1930":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+    notes:
+      "n1": "ser बताता है कि चीज़ क्या है, जैसे राजधानी: Lima es la capital।"
+    native: "लीमा पेरू की राजधानी है।"
+    bases: { "Lima": "लीमा", "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+    confusables:
+      "chile": { "why": "Chile दूसरा देश है, दक्षिण में।" }
+      "colombia": { "why": "Colombia दूसरा देश है, उत्तर में।" }
   "es-1931":
+    notes:
+      "n1": "por किसी जगह में या उससे होकर घूमना बताता है: por el mundo, दुनिया भर में।"
+    native: "मैं अपने दोस्तों के साथ दुनिया घूमता हूँ।"
     bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ" }
+    confusables:
+      "europa": { "why": "Europa एक महाद्वीप है, पूरी दुनिया नहीं।" }
+      "habitante": { "why": "habitante यानी किसी जगह का रहने वाला।" }

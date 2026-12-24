@@ -3,14 +3,26 @@ id: "es-bn-grammar-por-para"
 kind: "layer"
 core: "es-grammar-por-para"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "por আর para"
+description: "por আর para দুটোর বাংলাই প্রায়ই 'জন্য', কিন্তু এক নয়। por হলো কারণ, পথ আর সময়: lo hago por ti, আমি এটা তোমার কারণে করি। para হলো উদ্দেশ্য, যে পাবে আর শেষ তারিখ: es para ti, এটা তোমার জন্য। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "একই বাক্যে por আর para"
+  slot_name: "ব্যবহার"
   prompt: "{lemma} ({gloss}): {slot}"
+  slots:
+    "por (reason)": "por: কারণে; কোনও কারণ বা বিনিময়ে"
+    "para (purpose)": "para: করার জন্য; উদ্দেশ্য"
+    "por (place or time)": "por: কোনও জায়গা দিয়ে, বা কোনও সময়ে"
+    "para (deadline or recipient)": "para: কোনও তারিখের মধ্যে, বা কারও জন্য"
   entries:
     "trabajar": "কাজ করা"
     "comprar": "কেনা"
+    "viajar": "বেড়ানো; যাতায়াত করা"
     "estudiar": "পড়াশোনা করা"
     "pagar": "টাকা দেওয়া; মেটানো"
     "caminar": "হাঁটা"
     "llamar": "ডাকা; ফোন করা"
+    "esperar": "অপেক্ষা করা"
+  notes: "por বসে কারণ (por dinero, টাকার কারণে), পথ বা জায়গা (por el parque, পার্কের মধ্যে দিয়ে), আর দিনের অংশ বা সময়কাল (por la noche, রাতে) বোঝাতে। para বসে উদ্দেশ্য (para vivir, বাঁচার জন্য), যে পাবে (para mi madre, আমার মায়ের জন্য) আর শেষ তারিখ (para el lunes, সোমবারের মধ্যে) বোঝাতে। por আর para একে অন্যের জায়গায় বসে না: বদলালে বাক্যের মানেও বদলে যায়।"

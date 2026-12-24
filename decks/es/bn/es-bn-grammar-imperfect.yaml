@@ -3,9 +3,12 @@ id: "es-bn-grammar-imperfect"
 kind: "layer"
 core: "es-grammar-imperfect"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অসমাপ্ত অতীত (imperfecto): আগে যা হতো"
+description: "imperfecto দিয়ে বলে আগে কী হতো, কী চলছিল, আর সব কেমন ছিল: de pequeño vivía en un pueblo, ছোটবেলায় আমি গ্রামে থাকতাম। -ar ক্রিয়ায় -aba, -abas, -aba, -ábamos, -abais, -aban; -er আর -ir ক্রিয়ায় -ía, -ías, -ía, -íamos, -íais, -ían। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "নিয়মিত আর অনিয়মিত ক্রিয়ার imperfecto"
   slot_name: "লোক; মানুষ"
   prompt: "{lemma} ({gloss}): {slot}"
   slots:
@@ -18,7 +21,11 @@ pattern:
   entries:
     "hablar": "কথা বলা"
     "trabajar": "কাজ করা"
+    "jugar": "খেলা"
     "comer": "খাওয়া"
     "vivir": "থাকা; বাঁচা"
     "escribir": "লেখা"
+    "ser": "হওয়া (স্থায়ী)"
     "ir": "যাওয়া"
+    "ver": "দেখা"
+  notes: "imperfecto হয় ক্রিয়ার মূলের সঙ্গে, -ar-এ -aba আর -er, -ir-এ -ía বসিয়ে, বানান বদলায় না। মাত্র তিনটে ক্রিয়া অনিয়মিত: ser (era), ir (iba) আর ver (veía)। অভ্যাস (todos los días), অতীতের বর্ণনা (era alto), আর অন্য কিছু ঘটার সময় যা চলছিল, এসবের জন্য এই রূপ।"

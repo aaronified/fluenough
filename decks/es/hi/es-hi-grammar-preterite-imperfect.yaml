@@ -3,12 +3,21 @@ id: "es-hi-grammar-preterite-imperfect"
 kind: "layer"
 core: "es-grammar-preterite-imperfect"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "preterite और imperfecto साथ में"
+description: "दो बीते काल, दो काम। imperfecto पृष्ठभूमि और आदत है: llovía, बारिश हो रही थी। preterite वह घटना है जो हुई और ख़त्म हो गई: llegó, वह पहुँचा। साथ में ये कहानी सुनाते हैं: llovía cuando llegó, वह पहुँचा तब बारिश हो रही थी। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "एक ही क्रिया: imperfecto या preterite"
+  slot_name: "काल"
   prompt: "{lemma} ({gloss}): {slot}"
+  slots:
+    "imperfecto": "imperfecto: पृष्ठभूमि, आदत, या चीज़ें कैसी थीं"
+    "indefinido": "preterite: एक पूरी हो चुकी घटना"
   entries:
     "tener": "(किसी के) पास होना"
+    "estar": "होना (जगह, हालत)"
+    "ser": "होना"
     "hablar": "बोलना"
     "llegar": "पहुँचना"
     "dormir": "सोना"
@@ -16,3 +25,4 @@ pattern:
     "vivir": "रहना; जीना"
     "trabajar": "काम करना"
     "comer": "खाना खाना"
+  notes: "जो चल रहा था, जो आम तौर पर होता था और चीज़ें जैसी थीं, उनके लिए imperfecto। जो एक घटना शुरू होकर ख़त्म हो गई, उसके लिए preterite। कहानी में imperfecto माहौल बनाता है और preterite बात आगे बढ़ाता है: llovía cuando llegó el tren, ट्रेन आई तब बारिश हो रही थी। कुछ क्रियाओं का मतलब बदल जाता है: tener imperfecto में 'होना, पास होना' है और preterite में 'आ पड़ना, मिलना' (tuvo un problema, उसे एक दिक़्क़त आई); conocer और saber भी ऐसे ही बदलते हैं।"

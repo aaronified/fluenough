@@ -18,7 +18,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La democracia da voz a todos.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "voz": "आवाज़", "a": "को; (किसी जगह) की ओर" }
       "La democracia necesita votantes.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2941":
@@ -93,7 +93,11 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La causa del problema es el ruido.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "del": "का"
+          "problema": "दिक़्क़त; समस्या"
+          "el": "(पुल्लिंग का आर्टिकल)"
       "Hablamos de causa con mis amigos.":
         bases: { "de": "का", "con": "के साथ" }
   "es-2952":
@@ -157,7 +161,11 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Busco el equilibrio en la vida.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases:
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "vida": "जीवन; ज़िंदगी"
       "Hablamos de equilibrio con mis amigos.":
         bases: { "de": "का", "con": "के साथ" }
   "es-2961":

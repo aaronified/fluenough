@@ -3,234 +3,425 @@ id: "es-hi-journey"
 kind: "layer"
 core: "es-journey"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सफ़र"
+description: "ट्रेन, हवाई जहाज़ और कार के सफ़र के शब्द: टिकट और किराया, प्लेटफ़ॉर्म और सीट, देरी और सामान, और सफ़र करना, चढ़ना, सामान जमा करना और उतरना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1690":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सफ़र; यात्रा"
+    notes:
+      "n1": "viaje यानी एक जगह से दूसरी जगह का सफ़र। buen viaje यानी सफ़र अच्छा रहे।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "viaje": "सफ़र; यात्रा" }
     examples:
       "Hago un viaje a Sevilla.":
-        bases: { "un": "एक", "a": "को; (किसी जगह) की ओर" }
+        native: "मैं सेविया घूमने जाता हूँ।"
+        bases: { "un": "एक", "viaje": "सफ़र; यात्रा", "a": "को; (किसी जगह) की ओर", "Sevilla": "सेविया" }
       "El viaje dura cuatro horas.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "सफ़र चार घंटे का है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "viaje": "सफ़र; यात्रा" }
   "es-1691":
+    native: "सफ़र करना; घूमना"
+    notes:
+      "n1": "viajar यानी सफ़र करना, दूसरी जगह जाना। yo वाला रूप viajo है।"
+    bases: { "viajar": "सफ़र करना; घूमना" }
     examples:
       "Viajo en tren.":
-        bases: { "en": "में" }
+        native: "मैं ट्रेन से सफ़र करता हूँ।"
+        bases: { "Viajo": "सफ़र करना; घूमना", "en": "में" }
+      "Viajamos mucho.":
+        native: "हम बहुत घूमते हैं।"
+        bases: { "Viajamos": "सफ़र करना; घूमना" }
   "es-1692":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "यात्री; घूमने वाला"
+    notes: { "n1": "viajero यानी सफ़र करने वाला। बहुवचन viajeros।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "viajero": "यात्री; घूमने वाला" }
     examples:
       "El viajero espera en el andén.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "यात्री प्लेटफ़ॉर्म पर इंतज़ार करता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "viajero": "यात्री; घूमने वाला", "en": "में" }
       "Los viajeros llegan tarde.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "यात्री देर से पहुँचते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "viajeros": "यात्री; घूमने वाला" }
   "es-1693":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "प्लेटफ़ॉर्म"
+    notes: { "n1": "el andén यानी स्टेशन का प्लेटफ़ॉर्म, जहाँ ट्रेन रुकती है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "andén": "प्लेटफ़ॉर्म" }
     examples:
       "El tren sale del andén dos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
+        native: "ट्रेन दो नंबर प्लेटफ़ॉर्म से छूटती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का", "andén": "प्लेटफ़ॉर्म" }
       "El andén está lleno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "प्लेटफ़ॉर्म भरा हुआ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "andén": "प्लेटफ़ॉर्म" }
   "es-1694":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सामान (सफ़र का)"
+    notes: { "n1": "el equipaje यानी सफ़र का सारा सामान।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "equipaje": "सामान (सफ़र का)" }
+    examples:
+      "Mi equipaje es muy pesado.":
+        native: "मेरा सामान बहुत भारी है।"
+        bases: { "equipaje": "सामान (सफ़र का)" }
+      "No llevo equipaje.":
+        native: "मेरे पास सामान नहीं है।"
+        bases: { "equipaje": "सामान (सफ़र का)" }
   "es-1695":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "टिकट खिड़की"
+    notes: { "n1": "la taquilla यानी स्टेशन या सिनेमा की टिकट खिड़की।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "taquilla": "टिकट खिड़की" }
     examples:
       "Compro el billete en la taquilla.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं टिकट खिड़की से टिकट ख़रीदता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "taquilla": "टिकट खिड़की" }
       "La taquilla está cerrada.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "टिकट खिड़की बंद है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "taquilla": "टिकट खिड़की" }
   "es-1696":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "(ट्रेन का) डिब्बा"
+    notes: { "n1": "el vagón यानी ट्रेन का एक डिब्बा।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "vagón": "(ट्रेन का) डिब्बा" }
     examples:
       "El vagón está lleno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "डिब्बा भरा हुआ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vagón": "(ट्रेन का) डिब्बा" }
       "Mi asiento está en el vagón tres.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरी सीट तीन नंबर डिब्बे में है।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "vagón": "(ट्रेन का) डिब्बा" }
   "es-1697":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सीट"
+    notes: { "n1": "el asiento यानी ट्रेन, बस या हवाई जहाज़ की सीट।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "asiento": "सीट" }
     examples:
       "¿Este asiento está libre?":
-        bases: { "Este": "यह" }
+        native: "क्या यह सीट ख़ाली है?"
+        bases: { "Este": "यह", "asiento": "सीट" }
       "Mi asiento es el número doce.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरी सीट बारह नंबर है।"
+        bases: { "asiento": "सीट", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1698":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "जाने का सफ़र; एक तरफ़ का"
+    notes:
+      "n1": "la ida यानी जाने का सफ़र। billete de ida यानी एक तरफ़ का टिकट।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "ida": "जाने का सफ़र; एक तरफ़ का" }
     examples:
       "Un billete de ida, por favor.":
-        bases: { "Un": "एक", "de": "का", "por": "के लिए", "favor": "मेहरबानी" }
+        native: "एक तरफ़ का टिकट, प्लीज़।"
+        bases: { "Un": "एक", "de": "का", "ida": "जाने का सफ़र; एक तरफ़ का", "por": "के लिए", "favor": "मेहरबानी" }
       "La ida es a las ocho.":
+        native: "जाना आठ बजे है।"
         bases:
           "La": "(स्त्रीलिंग का आर्टिकल)"
+          "ida": "जाने का सफ़र; एक तरफ़ का"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
   "es-1699":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "वापसी"
+    notes:
+      "n1": "la vuelta यानी वापसी का सफ़र। ida y vuelta यानी आने-जाने का टिकट।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "vuelta": "वापसी" }
     examples:
       "Quiero un billete de ida y vuelta.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मुझे आने-जाने का टिकट चाहिए।"
+        bases: { "un": "एक", "de": "का", "vuelta": "वापसी" }
       "La vuelta es el domingo.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "वापसी इतवार को है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vuelta": "वापसी", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1700":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "देरी"
+    notes:
+      "n1": "el retraso यानी देरी, जब कुछ लेट हो। con retraso यानी देर से।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "retraso": "देरी" }
     examples:
       "El tren tiene un retraso de diez minutos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक", "de": "का" }
+        native: "ट्रेन दस मिनट लेट है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक", "retraso": "देरी", "de": "का" }
       "Hay un retraso en el vuelo.":
-        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "फ़्लाइट लेट है।"
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "retraso": "देरी", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1701":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "फ़्लाइट"
+    notes: { "n1": "el vuelo यानी हवाई जहाज़ की फ़्लाइट। बहुवचन vuelos।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "vuelo": "फ़्लाइट" }
     examples:
       "Mi vuelo sale a las nueve.":
+        native: "मेरी फ़्लाइट नौ बजे है।"
         bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "El vuelo es directo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "फ़्लाइट सीधी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "directo": "सीधा; डायरेक्ट" }
   "es-1702":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "यात्री; मुसाफ़िर"
+    notes: { "n1": "el pasajero यानी बस, हवाई जहाज़ या ट्रेन का यात्री।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pasajero": "यात्री; मुसाफ़िर" }
     examples:
       "El pasajero muestra el billete.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "यात्री टिकट दिखाता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pasajero": "यात्री; मुसाफ़िर" }
       "Los pasajeros esperan en la puerta.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "यात्री गेट पर इंतज़ार करते हैं।"
+        bases:
+          "Los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "pasajeros": "यात्री; मुसाफ़िर"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-1703":
+    native: "कैंसल करना, रद्द करना"
+    notes: { "n1": "cancelar यानी सफ़र, बुकिंग या कार्यक्रम रद्द करना।" }
+    bases: { "cancelar": "कैंसल करना, रद्द करना" }
     examples:
       "Cancelan el vuelo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "वे फ़्लाइट रद्द कर देते हैं।"
+        bases: { "Cancelan": "कैंसल करना, रद्द करना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Cancelo la reserva.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं बुकिंग कैंसल करता हूँ।"
+        bases: { "Cancelo": "कैंसल करना, रद्द करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1704":
+    native: "(सामान) चेक-इन करना"
+    notes: { "n1": "facturar यानी एयरपोर्ट पर सामान चेक-इन करना।" }
+    bases: { "facturar": "(सामान) चेक-इन करना" }
     examples:
       "Facturo la maleta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं सूटकेस चेक-इन करता हूँ।"
+        bases: { "Facturo": "(सामान) चेक-इन करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Facturamos antes de las seis.":
-        bases: { "de": "का", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "हम छह बजे से पहले चेक-इन करते हैं।"
+        bases: { "Facturamos": "(सामान) चेक-इन करना", "de": "का", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
   "es-1705":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "किराया"
+    notes: { "n1": "la tarifa यानी सफ़र का किराया, या तय रेट।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tarifa": "किराया" }
     examples:
       "La tarifa es barata.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "किराया सस्ता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tarifa": "किराया" }
       "¿Cuál es la tarifa?":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "किराया कितना है?"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tarifa": "किराया" }
   "es-1706":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "टिकट (बोलचाल में)"
+    notes:
+      "n1": "el ticket यानी बस या मेट्रो का टिकट, या दुकान की रसीद। ट्रेन के लिए billete ज़्यादा चलता है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ticket": "टिकट (बोलचाल में)" }
     examples:
       "Compro un ticket.":
-        bases: { "un": "एक" }
+        native: "मैं एक टिकट ख़रीदता हूँ।"
+        bases: { "un": "एक", "ticket": "टिकट (बोलचाल में)" }
       "El ticket es de papel.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "टिकट काग़ज़ का है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ticket": "टिकट (बोलचाल में)", "de": "का" }
   "es-1707":
+    native: "देर होना; लेट होना"
+    notes: { "n1": "retrasarse यानी लेट होना। yo वाला रूप me retraso है।" }
+    bases: { "retrasarse": "देर होना; लेट होना" }
     examples:
       "El tren se retrasa hoy.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "se": "ख़ुद को" }
+        native: "आज ट्रेन लेट है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "se": "ख़ुद को", "retrasa": "देर होना; लेट होना" }
       "Nos retrasamos por el tráfico.":
-        bases: { "Nos": "हमें; एक-दूसरे को", "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "ट्रैफ़िक की वजह से हमें देर हो रही है।"
+        bases:
+          "Nos": "हमें; एक-दूसरे को"
+          "retrasamos": "देर होना; लेट होना"
+          "por": "के लिए"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "tráfico": "ट्रैफ़िक"
   "es-1708":
+    native: "रास्ता भूलना; खो जाना"
+    notes:
+      "n1": "perderse यानी रास्ता भूलना, या कुछ छूट जाना। मूल बदलता है: me pierdo।"
+    bases: { "perderse": "रास्ता भूलना; खो जाना" }
     examples:
       "Me pierdo en la ciudad.":
-        bases: { "Me": "मुझे; मुझको", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं शहर में रास्ता भूल जाता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "pierdo": "रास्ता भूलना; खो जाना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "No te pierdas el tren.":
-        bases: { "te": "(तुम) ख़ुद को", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "ट्रेन मत छोड़ देना।"
+        bases: { "te": "(तुम) ख़ुद को", "pierdas": "रास्ता भूलना; खो जाना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1709":
+    native: "(जहाज़ पर) चढ़ना"
+    notes: { "n1": "embarcar यानी हवाई जहाज़, नाव या ट्रेन पर चढ़ना।" }
+    bases: { "embarcar": "(जहाज़ पर) चढ़ना" }
     examples:
       "Embarcamos en el barco.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम जहाज़ पर चढ़ते हैं।"
+        bases: { "Embarcamos": "(जहाज़ पर) चढ़ना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Embarcan a las ocho.":
-        bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "वे आठ बजे चढ़ते हैं।"
+        bases:
+          "Embarcan": "(जहाज़ पर) चढ़ना"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
   "es-1710":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "जाँच; चेकिंग"
+    notes:
+      "n1": "el control यानी सीमा या एयरपोर्ट पर जाँच। control de seguridad यानी सिक्योरिटी चेक।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "control": "जाँच; चेकिंग" }
     examples:
       "El control de seguridad es largo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "सिक्योरिटी चेक लंबा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "control": "जाँच; चेकिंग", "de": "का", "seguridad": "सुरक्षा; सिक्योरिटी" }
       "Hay un control en la puerta.":
-        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "गेट पर चेकिंग है।"
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "control": "जाँच; चेकिंग", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1711":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मंज़िल (जहाँ जाना है)"
+    notes: { "n1": "el destino यानी वह जगह जहाँ आप जा रहे हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "destino": "मंज़िल (जहाँ जाना है)" }
     examples:
+      "¿Cuál es tu destino?":
+        native: "तुम कहाँ जा रहे हो?"
+        bases: { "destino": "मंज़िल (जहाँ जाना है)" }
       "Llegamos a nuestro destino.":
-        bases: { "a": "को; (किसी जगह) की ओर" }
+        native: "हम अपनी मंज़िल पर पहुँचते हैं।"
+        bases: { "a": "को; (किसी जगह) की ओर", "nuestro": "हमारा", "destino": "मंज़िल (जहाँ जाना है)" }
   "es-1712":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "(रेल की) पटरी; लाइन"
+    notes: { "n1": "la vía यानी रेल की पटरी, या सड़क या रास्ता।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "vía": "(रेल की) पटरी; लाइन" }
     examples:
       "El tren sale de la vía tres.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
-      "La vía está mojada.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-1713":
-    examples:
-      "El avión aterriza a las cinco.":
+        native: "ट्रेन तीन नंबर लाइन से छूटती है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "de": "का"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "vía": "(रेल की) पटरी; लाइन"
+      "La vía está mojada.":
+        native: "पटरी गीली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vía": "(रेल की) पटरी; लाइन" }
+  "es-1713":
+    native: "उतरना (हवाई जहाज़ का); लैंड करना"
+    notes: { "n1": "aterrizar यानी हवाई जहाज़ का उतरना। उलटा despegar है।" }
+    bases: { "aterrizar": "उतरना (हवाई जहाज़ का); लैंड करना" }
+    examples:
+      "El avión aterriza a las cinco.":
+        native: "हवाई जहाज़ पाँच बजे उतरता है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "aterriza": "उतरना (हवाई जहाज़ का); लैंड करना"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "Aterrizamos en Madrid.":
-        bases: { "en": "में" }
+        native: "हम मैड्रिड में उतरते हैं।"
+        bases: { "Aterrizamos": "उतरना (हवाई जहाज़ का); लैंड करना", "en": "में", "Madrid": "मैड्रिड" }
   "es-1714":
+    native: "उड़ान भरना; टेक-ऑफ़ करना"
+    notes: { "n1": "despegar यानी हवाई जहाज़ का उड़ान भरना। उलटा aterrizar है।" }
+    bases: { "despegar": "उड़ान भरना; टेक-ऑफ़ करना" }
     examples:
       "El avión despega a tiempo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर", "tiempo": "समय" }
-      "Despegamos a las nueve.":
-        bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
-  "es-1715":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-    examples:
-      "Pagamos el peaje.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-      "El peaje es caro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
-  "es-1716":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
-    examples:
-      "La gasolina es cara.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-1717":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
-    examples:
-      "La gasolinera está cerca.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
-      "Paro en la gasolinera.":
-        bases: { "Paro": "रुकना; रोकना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-1718":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-    examples:
-      "El itinerario es muy largo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
-      "Tengo un itinerario claro.":
-        bases: { "un": "एक" }
-  "es-1719":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
-    examples:
-      "La guía dice que el museo es bonito.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "que": "कि", "el": "(पुल्लिंग का आर्टिकल)" }
-      "Tenemos una guía en el viaje.":
-        bases: { "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
-  "es-1720":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-    examples:
-      "El embarque empieza a las ocho.":
+        native: "हवाई जहाज़ समय पर उड़ता है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "despega": "उड़ान भरना; टेक-ऑफ़ करना"
+          "a": "को; (किसी जगह) की ओर"
+          "tiempo": "समय"
+      "Despegamos a las nueve.":
+        native: "हम नौ बजे उड़ते हैं।"
+        bases:
+          "Despegamos": "उड़ान भरना; टेक-ऑफ़ करना"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+  "es-1715":
+    native: "टोल"
+    notes: { "n1": "el peaje यानी सड़क इस्तेमाल करने के पैसे, टोल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "peaje": "टोल" }
+    examples:
+      "Pagamos el peaje.":
+        native: "हम टोल देते हैं।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "peaje": "टोल" }
+      "El peaje es caro.":
+        native: "टोल महँगा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "peaje": "टोल" }
+  "es-1716":
+    native: "पेट्रोल"
+    notes: { "n1": "la gasolina यानी पेट्रोल, कार का ईंधन।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "gasolina": "पेट्रोल" }
+    examples:
+      "Necesitamos gasolina.":
+        native: "हमें पेट्रोल चाहिए।"
+        bases: { "gasolina": "पेट्रोल" }
+      "La gasolina es cara.":
+        native: "पेट्रोल महँगा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "gasolina": "पेट्रोल" }
+  "es-1717":
+    native: "पेट्रोल पंप"
+    notes: { "n1": "la gasolinera यानी पेट्रोल पंप, जहाँ पेट्रोल भरवाते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "gasolinera": "पेट्रोल पंप" }
+    examples:
+      "La gasolinera está cerca.":
+        native: "पेट्रोल पंप पास में है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "gasolinera": "पेट्रोल पंप" }
+      "Paro en la gasolinera.":
+        native: "मैं पेट्रोल पंप पर रुकता हूँ।"
+        bases: { "Paro": "रुकना; रोकना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "gasolinera": "पेट्रोल पंप" }
+  "es-1718":
+    native: "सफ़र का प्लान"
+    notes: { "n1": "el itinerario यानी सफ़र का प्लान, जगहों और समय के साथ।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "itinerario": "सफ़र का प्लान" }
+    examples:
+      "El itinerario es muy largo.":
+        native: "सफ़र का प्लान बहुत लंबा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "itinerario": "सफ़र का प्लान" }
+      "Tengo un itinerario claro.":
+        native: "मेरा सफ़र का प्लान साफ़ है।"
+        bases: { "un": "एक", "itinerario": "सफ़र का प्लान" }
+  "es-1719":
+    native: "गाइड; गाइडबुक"
+    notes: { "n1": "la guía यानी गाइडबुक, या रास्ता दिखाने वाली।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "guía": "गाइड; गाइडबुक" }
+    examples:
+      "La guía dice que el museo es bonito.":
+        native: "गाइडबुक में लिखा है कि म्यूज़ियम सुंदर है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "guía": "गाइड; गाइडबुक", "que": "कि", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Tenemos una guía en el viaje.":
+        native: "सफ़र में हमारे साथ एक गाइड है।"
+        bases: { "una": "एक", "guía": "गाइड; गाइडबुक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1720":
+    native: "बोर्डिंग"
+    notes: { "n1": "el embarque यानी हवाई जहाज़ या जहाज़ पर चढ़ना, बोर्डिंग।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "embarque": "बोर्डिंग" }
+    examples:
+      "El embarque empieza a las ocho.":
+        native: "बोर्डिंग आठ बजे शुरू होती है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "embarque": "बोर्डिंग"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "La puerta de embarque es la cinco.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "बोर्डिंग गेट पाँच नंबर है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "embarque": "बोर्डिंग" }
   "es-1721":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कस्टम"
+    notes: { "n1": "la aduana यानी कस्टम, सीमा पर सामान की जाँच।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "aduana": "कस्टम" }
     examples:
       "Pasamos por la aduana.":
-        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम कस्टम से गुज़रते हैं।"
+        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)", "aduana": "कस्टम" }
       "La aduana está cerrada.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कस्टम बंद है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "aduana": "कस्टम" }
   "es-1722":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "हेलमेट"
+    notes: { "n1": "el casco यानी साइकिल या मोटरसाइकिल का हेलमेट।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "casco": "हेलमेट" }
     examples:
       "Llevo casco en la bicicleta.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं साइकिल पर हेलमेट पहनता हूँ।"
+        bases: { "casco": "हेलमेट", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El casco es azul.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "हेलमेट नीला है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "casco": "हेलमेट" }
   "es-1723":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "हॉस्टल"
+    notes: { "n1": "el hostal यानी सस्ता होटल, सादे कमरों वाला।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "hostal": "हॉस्टल" }
     examples:
       "Nos quedamos en un hostal.":
-        bases: { "Nos": "हमें; एक-दूसरे को", "en": "में", "un": "एक" }
+        native: "हम एक हॉस्टल में ठहरते हैं।"
+        bases: { "Nos": "हमें; एक-दूसरे को", "en": "में", "un": "एक", "hostal": "हॉस्टल" }
       "El hostal es barato.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "हॉस्टल सस्ता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "hostal": "हॉस्टल" }

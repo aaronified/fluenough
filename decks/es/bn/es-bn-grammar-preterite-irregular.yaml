@@ -3,9 +3,12 @@ id: "es-bn-grammar-preterite-irregular"
 kind: "layer"
 core: "es-grammar-preterite-irregular"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অতীত কাল (preterite): অনিয়মিত ক্রিয়া"
+description: "কিছু চেনা ক্রিয়ার মূল preterite-এ বদলে যায় আর শেষাংশও আলাদা হয়। ser আর ir-এর রূপ এক, fui আর fue: কোনটা বোঝানো হচ্ছে তা প্রসঙ্গ থেকে বোঝা যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "অনিয়মিত ক্রিয়ার preterite"
   slot_name: "লোক; মানুষ"
   prompt: "{lemma} ({gloss}): {slot}"
   slots:
@@ -16,7 +19,12 @@ pattern:
     "vosotros": "তোমরা (স্পেন)"
     "ellos": "ওরা"
   entries:
+    "ser": "হওয়া"
     "ir": "যাওয়া"
     "tener": "(কারও) থাকা"
+    "estar": "থাকা; হওয়া (জায়গা, অবস্থা)"
     "hacer": "করা; বানানো"
+    "querer": "চাওয়া"
     "dormir": "ঘুমোনো"
+    "traer": "আনা"
+  notes: "এই ক্রিয়াগুলোর মূল বদলায়, তারপর -e, -iste, -o, -imos, -isteis, -ieron বসে (traer-এ j-র সঙ্গে -eron)। ser আর ir দুটোরই রূপ fui আর fue: fue a Madrid মানে ও মাদ্রিদ গেল, আর fue un día bueno মানে দিনটা ভালো ছিল। hacer-এর 'ও'-র রূপ hizo, c-র জায়গায় z। dormir-এ 'ও' আর 'ওরা'-র রূপে মূলের স্বর বদলায়: durmió, durmieron।"

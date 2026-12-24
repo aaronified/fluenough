@@ -3,187 +3,374 @@ id: "es-bn-verbs-3"
 kind: "layer"
 core: "es-verbs-3"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "রোজকার আরও কাজ"
+description: "সারা দিনের ক্রিয়া: ঘুম থেকে ওঠা আর তৈরি হওয়া, বসা আর থাকা, ভাবা আর বলা, দেখা আর শোনা, দেওয়া, আর রোজকার অনিয়মিত ক্রিয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1607":
+    native: "(কাউকে) জাগানো; ঘুম থেকে তোলা"
+    notes:
+      "n1": "despertar মানে কাউকে জাগানো। despertarse মানে নিজে জাগা। মূল বদলায়: despierto।"
+    bases: { "despertar": "(কাউকে) জাগানো; ঘুম থেকে তোলা" }
     examples:
       "Me despierto a las siete.":
         native: "আমার সাতটায় ঘুম ভাঙে।"
-        bases: { "Me": "আমাকে; আমার", "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        bases:
+          "Me": "আমাকে; আমার"
+          "despierto": "(কাউকে) জাগানো; ঘুম থেকে তোলা"
+          "a": "-কে; (কোথাও) দিকে"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
       "El ruido despierta al bebé.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ruido": "আওয়াজ; শব্দ", "al": "-এ; -র দিকে (a + el)" }
+        native: "আওয়াজে বাচ্চাটা জেগে যায়।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "ruido": "আওয়াজ; শব্দ"
+          "despierta": "(কাউকে) জাগানো; ঘুম থেকে তোলা"
+          "al": "-এ; -র দিকে (a + el)"
   "es-1608":
+    native: "তোলা"
+    notes: { "n1": "levantar মানে কিছু তোলা। levantarse মানে নিজে ওঠা।" }
+    bases: { "levantar": "তোলা" }
     examples:
       "Levanto la mano.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি হাত তুলি।"
+        bases: { "Levanto": "তোলা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Levanto la caja del suelo.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
+        native: "আমি মেঝে থেকে বাক্সটা তুলি।"
+        bases: { "Levanto": "তোলা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
   "es-1609":
+    native: "চুল আঁচড়ানো (নিজের)"
+    notes: { "n1": "peinarse মানে নিজের চুল আঁচড়ানো। peinar মানে অন্যের চুল।" }
+    bases: { "peinarse": "চুল আঁচড়ানো (নিজের)" }
     examples:
       "Me peino cada mañana.":
-        bases: { "Me": "আমাকে; আমার" }
+        native: "আমি রোজ সকালে চুল আঁচড়াই।"
+        bases: { "Me": "আমাকে; আমার", "peino": "চুল আঁচড়ানো (নিজের)" }
       "Ella se peina el pelo largo.":
-        bases: { "se": "নিজেকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ও লম্বা চুল আঁচড়ায়। (মহিলা)"
+        bases: { "se": "নিজেকে", "peina": "চুল আঁচড়ানো (নিজের)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1610":
+    native: "দাড়ি কামানো"
+    notes: { "n1": "afeitarse মানে নিজের দাড়ি কামানো।" }
+    bases: { "afeitarse": "দাড়ি কামানো" }
     examples:
       "Me afeito con agua fría.":
-        bases: { "Me": "আমাকে; আমার", "con": "সঙ্গে" }
+        native: "আমি ঠান্ডা জলে দাড়ি কামাই।"
+        bases: { "Me": "আমাকে; আমার", "afeito": "দাড়ি কামানো", "con": "সঙ্গে" }
       "Mi padre se afeita los domingos.":
-        bases: { "se": "নিজেকে", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমার বাবা রবিবার রবিবার দাড়ি কামান।"
+        bases: { "se": "নিজেকে", "afeita": "দাড়ি কামানো", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1611":
+    native: "ব্রাশ করা (নিজের দাঁত বা চুল)"
+    notes:
+      "n1": "cepillarse মানে নিজের দাঁত বা চুল ব্রাশ করা: cepillarse los dientes।"
+    bases: { "cepillarse": "ব্রাশ করা (নিজের দাঁত বা চুল)" }
     examples:
       "Me cepillo los dientes dos veces.":
-        bases: { "Me": "আমাকে; আমার", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি দুবার দাঁত মাজি।"
+        bases:
+          "Me": "আমাকে; আমার"
+          "cepillo": "ব্রাশ করা (নিজের দাঁত বা চুল)"
+          "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
       "Él se cepilla el pelo.":
-        bases: { "se": "নিজেকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ও চুল ব্রাশ করে। (পুরুষ)"
+        bases: { "se": "নিজেকে", "cepilla": "ব্রাশ করা (নিজের দাঁত বা চুল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1612":
+    native: "গোনা; বলা (গল্প)"
+    notes: { "n1": "contar মানে গোনা, বা গল্প বলা। মূল বদলায়: cuento, cuentas।" }
+    bases: { "contar": "গোনা; বলা (গল্প)" }
     examples:
       "Cuento hasta diez.":
-        bases: { "hasta": "পর্যন্ত" }
+        native: "আমি দশ পর্যন্ত গুনি।"
+        bases: { "Cuento": "গোনা; বলা (গল্প)", "hasta": "পর্যন্ত" }
       "Cuenta una historia.":
-        bases: { "una": "একটা", "historia": "ইতিহাস" }
+        native: "ও একটা গল্প বলে।"
+        bases: { "Cuenta": "গোনা; বলা (গল্প)", "una": "একটা", "historia": "ইতিহাস" }
   "es-1613":
+    native: "শোনা (কানে আসা)"
+    notes:
+      "n1": "oír মানে আওয়াজ কানে আসা, চেষ্টা ছাড়াই। yo রূপ oigo। escuchar মানে মন দিয়ে শোনা।"
+    bases: { "oír": "শোনা (কানে আসা)" }
     examples:
       "Oigo un ruido.":
-        bases: { "un": "একটা", "ruido": "আওয়াজ; শব্দ" }
+        native: "আমি একটা আওয়াজ শুনতে পাচ্ছি।"
+        bases: { "Oigo": "শোনা (কানে আসা)", "un": "একটা", "ruido": "আওয়াজ; শব্দ" }
       "¿Oyes la música?":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "música": "গান; সংগীত" }
+        native: "গানটা শুনতে পাচ্ছ?"
+        bases: { "Oyes": "শোনা (কানে আসা)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "música": "গান; সংগীত" }
   "es-1614":
     native: "হাঁটা"
+    notes: { "n1": "andar মানে হাঁটা, পায়ে হেঁটে যাওয়া। yo রূপ ando।" }
     bases: { "andar": "হাঁটা" }
     examples:
       "Ando tres kilómetros al día.":
-        bases: { "Ando": "হাঁটা", "al": "-এ; -র দিকে (a + el)" }
+        native: "আমি দিনে তিন কিলোমিটার হাঁটি।"
+        bases: { "Ando": "হাঁটা", "kilómetros": "কিলোমিটার", "al": "-এ; -র দিকে (a + el)" }
       "El niño anda bien.":
         native: "বাচ্চাটা ভালো হাঁটে।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "anda": "হাঁটা" }
   "es-1615":
+    native: "বসা"
+    notes: { "n1": "sentarse মানে বসে পড়া। মূল বদলায়: me siento।" }
+    bases: { "sentarse": "বসা" }
     examples:
       "Me siento en el sofá.":
-        bases: { "Me": "আমাকে; আমার", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি সোফায় বসি।"
+        bases: { "Me": "আমাকে; আমার", "siento": "বসা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Nos sentamos a comer.":
-        bases: { "Nos": "আমাদের; একে অন্যকে", "a": "-কে; (কোথাও) দিকে" }
+        native: "আমরা খেতে বসি।"
+        bases: { "Nos": "আমাদের; একে অন্যকে", "sentamos": "বসা", "a": "-কে; (কোথাও) দিকে" }
   "es-1616":
+    native: "থেকে যাওয়া; থাকা"
+    notes: { "n1": "quedarse মানে কোথাও বা কারও সঙ্গে থেকে যাওয়া।" }
+    bases: { "quedarse": "থেকে যাওয়া; থাকা" }
     examples:
       "Me quedo en casa.":
-        bases: { "Me": "আমাকে; আমার", "en": "মধ্যে" }
+        native: "আমি বাড়িতেই থাকি।"
+        bases: { "Me": "আমাকে; আমার", "quedo": "থেকে যাওয়া; থাকা", "en": "মধ্যে" }
       "Se queda con los niños.":
-        bases: { "Se": "নিজেকে", "con": "সঙ্গে", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ও বাচ্চাদের সঙ্গে থেকে যায়।"
+        bases: { "Se": "নিজেকে", "queda": "থেকে যাওয়া; থাকা", "con": "সঙ্গে", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1617":
+    native: "ভাবা; চিন্তা করা"
+    notes:
+      "n1": "pensar মানে ভাবা। মূল বদলায়: pienso, piensas। pensar en মানে কারও বা কিছুর কথা ভাবা।"
+    bases: { "pensar": "ভাবা; চিন্তা করা" }
     examples:
       "Pienso en mis amigos.":
-        bases: { "en": "মধ্যে" }
+        native: "আমি বন্ধুদের কথা ভাবি।"
+        bases: { "Pienso": "ভাবা; চিন্তা করা", "en": "মধ্যে" }
+      "No pienso ir hoy.":
+        native: "আজ যাওয়ার কথা ভাবছি না।"
+        bases: { "pienso": "ভাবা; চিন্তা করা" }
   "es-1618":
+    native: "বিশ্বাস করা; মনে হওয়া"
+    notes:
+      "n1": "creer মানে বিশ্বাস করা, বা মনে হওয়া যে এমন। creer en মানে কারও বা কিছুর ওপর বিশ্বাস করা।"
+    bases: { "creer": "বিশ্বাস করা; মনে হওয়া" }
     examples:
       "Creo que llueve.":
-        bases: { "que": "যে" }
+        native: "মনে হচ্ছে বৃষ্টি পড়ছে।"
+        bases: { "Creo": "বিশ্বাস করা; মনে হওয়া", "que": "যে" }
       "¿Crees en mí?":
-        bases: { "en": "মধ্যে" }
+        native: "তুমি আমাকে বিশ্বাস করো?"
+        bases: { "Crees": "বিশ্বাস করা; মনে হওয়া", "en": "মধ্যে", "mí": "আমার; আমাকে" }
   "es-1619":
     native: "অনুভব করা; দুঃখ পাওয়া"
+    notes:
+      "n1": "sentir মানে কিছু অনুভব করা, বা দুঃখিত হওয়া। মূল বদলায়: siento, sientes।"
     bases: { "sentir": "অনুভব করা; দুঃখ পাওয়া" }
     examples:
       "Siento frío.":
+        native: "আমার শীত করছে।"
         bases: { "Siento": "অনুভব করা; দুঃখ পাওয়া" }
       "Lo siento mucho.":
+        native: "আমি খুব দুঃখিত।"
         bases: { "Lo": "ওটা", "siento": "অনুভব করা; দুঃখ পাওয়া" }
+  "es-1620":
+    native: "ঘটা; হওয়া"
+    notes:
+      "n1": "ocurrir মানে ঘটা। ঘটনার জন্য বসে, মানুষের জন্য নয়। suceder-ও চলে।"
+    bases: { "ocurrir": "ঘটা; হওয়া" }
+    examples:
+      "Ocurre algo raro.":
+        native: "অদ্ভুত কিছু ঘটছে।"
+        bases: { "Ocurre": "ঘটা; হওয়া", "raro": "অদ্ভুত" }
+      "¿Qué ocurrió ayer?":
+        native: "গতকাল কী হলো?"
+        bases: { "ocurrió": "ঘটা; হওয়া" }
   "es-1621":
+    native: "ঘুমিয়ে পড়া"
+    notes:
+      "n1": "dormirse মানে ঘুমিয়ে পড়া। মূল বদলায়: me duermo, te duermes।"
+    bases: { "dormirse": "ঘুমিয়ে পড়া" }
     examples:
       "Me duermo temprano.":
-        bases: { "Me": "আমাকে; আমার" }
+        native: "আমি তাড়াতাড়ি ঘুমিয়ে পড়ি।"
+        bases: { "Me": "আমাকে; আমার", "duermo": "ঘুমিয়ে পড়া" }
       "El bebé se duerme en el coche.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "se": "নিজেকে", "en": "মধ্যে" }
+        native: "বাচ্চাটা গাড়িতে ঘুমিয়ে পড়ে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "se": "নিজেকে", "duerme": "ঘুমিয়ে পড়া", "en": "মধ্যে" }
   "es-1622":
+    native: "মেকআপ করা"
+    notes: { "n1": "maquillarse মানে মেকআপ করা। বিশেষ্য maquillaje।" }
+    bases: { "maquillarse": "মেকআপ করা" }
     examples:
       "Me maquillo para la fiesta.":
-        bases: { "Me": "আমাকে; আমার", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি পার্টির জন্য মেকআপ করি।"
+        bases: { "Me": "আমাকে; আমার", "maquillo": "মেকআপ করা", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Ella se maquilla cada día.":
-        bases: { "se": "নিজেকে" }
+        native: "ও রোজ মেকআপ করে। (মহিলা)"
+        bases: { "se": "নিজেকে", "maquilla": "মেকআপ করা" }
   "es-1623":
+    native: "বের করা; (নম্বর) পাওয়া"
+    notes: { "n1": "sacar মানে কিছু বের করা, নম্বর পাওয়া, বা ছবি তোলা।" }
+    bases: { "sacar": "বের করা; (নম্বর) পাওয়া" }
     examples:
       "Saco el dinero del banco.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
+        native: "আমি ব্যাংক থেকে টাকা তুলি।"
+        bases: { "Saco": "বের করা; (নম্বর) পাওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
       "Saco fotos en la playa.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি সমুদ্রতীরে ছবি তুলি।"
+        bases: { "Saco": "বের করা; (নম্বর) পাওয়া", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1624":
+    native: "ভেতরে রাখা; ঢোকানো"
+    notes: { "n1": "meter মানে কিছু ভেতরে ঢোকানো। sacar-এর উলটো।" }
+    bases: { "meter": "ভেতরে রাখা; ঢোকানো" }
     examples:
       "Meto la ropa en la maleta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "আমি জামাকাপড় সুটকেসে ভরি।"
+        bases: { "Meto": "ভেতরে রাখা; ঢোকানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
       "Mete la llave en la puerta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "দরজায় চাবিটা ঢোকাও।"
+        bases: { "Mete": "ভেতরে রাখা; ঢোকানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-1625":
+    native: "দেখা"
+    notes: { "n1": "ver মানে দেখা, কোনও অনুষ্ঠান দেখাও। yo রূপ veo।" }
+    bases: { "ver": "দেখা" }
     examples:
       "Veo la televisión.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "televisión": "টিভি" }
+        native: "আমি টিভি দেখি।"
+        bases: { "Veo": "দেখা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "televisión": "টিভি" }
       "¿Ves el mar?":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "mar": "সমুদ্র" }
+        native: "সমুদ্রটা দেখতে পাচ্ছ?"
+        bases: { "Ves": "দেখা", "el": "(পুংলিঙ্গের আর্টিকেল)", "mar": "সমুদ্র" }
   "es-1626":
+    native: "স্বপ্ন দেখা"
+    notes:
+      "n1": "soñar মানে স্বপ্ন দেখা, ঘুমে বা কোনও ইচ্ছে নিয়ে। মূল বদলায়: sueño, sueñas।"
+    bases: { "soñar": "স্বপ্ন দেখা" }
     examples:
       "Sueño con el mar.":
-        bases: { "con": "সঙ্গে", "el": "(পুংলিঙ্গের আর্টিকেল)", "mar": "সমুদ্র" }
+        native: "আমি সমুদ্রের স্বপ্ন দেখি।"
+        bases: { "Sueño": "স্বপ্ন দেখা", "con": "সঙ্গে", "el": "(পুংলিঙ্গের আর্টিকেল)", "mar": "সমুদ্র" }
       "Sueña con viajar.":
-        bases: { "con": "সঙ্গে" }
+        native: "ও বেড়ানোর স্বপ্ন দেখে।"
+        bases: { "Sueña": "স্বপ্ন দেখা", "con": "সঙ্গে", "viajar": "বেড়ানো; যাতায়াত করা" }
   "es-1627":
     native: "বলা; জানানো"
+    notes: { "n1": "decir মানে বলা। yo রূপ digo, আর অতীতে dije।" }
     bases: { "decir": "বলা; জানানো" }
     examples:
       "Digo la verdad.":
+        native: "আমি সত্যি কথা বলি।"
         bases: { "Digo": "বলা; জানানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdad": "সত্যি" }
       "¿Qué dices":
+        native: "কী বলছ?"
         bases: { "dices": "বলা; জানানো" }
   "es-1628":
     native: "রাখা; সাজানো; চালানো"
+    notes:
+      "n1": "poner মানে রাখা, টেবিল সাজানো, বা কিছু চালানো। yo রূপ pongo।"
     bases: { "poner": "রাখা; সাজানো; চালানো" }
     examples:
       "Pongo la mesa.":
         native: "আমি টেবিল সাজাই। (খাওয়ার জন্য)"
         bases: { "Pongo": "রাখা; সাজানো; চালানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Pongo la radio.":
-        bases: { "Pongo": "রাখা; সাজানো; চালানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি রেডিও চালাই।"
+        bases: { "Pongo": "রাখা; সাজানো; চালানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "radio": "রেডিও" }
   "es-1629":
     native: "দেওয়া"
+    notes:
+      "n1": "dar মানে দেওয়া। yo রূপ doy। dar un paseo মানে হাঁটতে বেরোনো।"
     bases: { "dar": "দেওয়া" }
     examples:
       "Doy un paseo por la tarde.":
+        native: "আমি বিকেলে হাঁটতে বেরোই।"
         bases: { "Doy": "দেওয়া", "un": "একটা", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Te doy las gracias.":
+        native: "তোমাকে ধন্যবাদ জানাই।"
         bases: { "Te": "(তুমি) নিজেকে", "doy": "দেওয়া", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "gracias": "ধন্যবাদ" }
   "es-1630":
+    native: "জানা (কোনও কথা)"
+    notes:
+      "n1": "saber মানে কোনও কথা জানা বা কিছু করতে জানা। yo রূপ sé। conocer মানে মানুষ বা জায়গা চেনা।"
+    bases: { "saber": "জানা (কোনও কথা)" }
     examples:
       "Sé la respuesta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "respuesta": "উত্তর" }
+        native: "আমি উত্তরটা জানি।"
+        bases: { "Sé": "জানা (কোনও কথা)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "respuesta": "উত্তর" }
+      "¿Sabes dónde está?":
+        native: "ওটা কোথায় জানো?"
+        bases: { "Sabes": "জানা (কোনও কথা)" }
   "es-1631":
+    native: "চেনা (মানুষ বা জায়গা)"
+    notes: { "n1": "conocer মানে মানুষ, জায়গা বা বই চেনা। yo রূপ conozco।" }
+    bases: { "conocer": "চেনা (মানুষ বা জায়গা)" }
     examples:
       "Conozco a tus padres.":
-        bases: { "a": "-কে; (কোথাও) দিকে" }
+        native: "আমি তোমার বাবা-মাকে চিনি।"
+        bases: { "Conozco": "চেনা (মানুষ বা জায়গা)", "a": "-কে; (কোথাও) দিকে", "tus": "তোমার" }
       "Conozco un buen restaurante.":
-        bases: { "un": "একটা" }
+        native: "আমি একটা ভালো রেস্তোরাঁ চিনি।"
+        bases: { "Conozco": "চেনা (মানুষ বা জায়গা)", "un": "একটা" }
   "es-1632":
+    native: "আসা"
+    notes: { "n1": "venir মানে যে বলছে তার দিকে আসা। yo রূপ vengo।" }
+    bases: { "venir": "আসা" }
     examples:
       "Vengo a clase en autobús.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে" }
+        native: "আমি বাসে ক্লাসে আসি।"
+        bases: { "Vengo": "আসা", "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে" }
       "¿Vienes con nosotros?":
-        bases: { "con": "সঙ্গে" }
+        native: "আমাদের সঙ্গে আসবে?"
+        bases: { "Vienes": "আসা", "con": "সঙ্গে" }
   "es-1633":
     native: "পারা"
+    notes: { "n1": "poder মানে পারা, বা অনুমতি থাকা। মূল বদলায়: puedo, puedes।" }
     bases: { "poder": "পারা" }
     examples:
       "Puedo hablar contigo.":
-        bases: { "Puedo": "পারা" }
+        native: "আমি তোমার সঙ্গে কথা বলতে পারি।"
+        bases: { "Puedo": "পারা", "contigo": "তোমার সঙ্গে" }
       "No puedo dormir.":
+        native: "আমার ঘুম আসছে না।"
         bases: { "puedo": "পারা" }
   "es-1634":
+    native: "জমা দেওয়া; পৌঁছে দেওয়া"
+    notes:
+      "n1": "entregar মানে কিছু হাতে দেওয়া বা জমা দেওয়া, বা পৌঁছে দেওয়া।"
+    bases: { "entregar": "জমা দেওয়া; পৌঁছে দেওয়া" }
     examples:
       "Entrego el trabajo el lunes.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি সোমবার কাজটা জমা দেব।"
+        bases: { "Entrego": "জমা দেওয়া; পৌঁছে দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Entregan los paquetes en casa.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে" }
+        native: "ওরা পার্সেল বাড়িতে পৌঁছে দেয়।"
+        bases: { "Entregan": "জমা দেওয়া; পৌঁছে দেওয়া", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে" }
   "es-1635":
+    native: "দেখানো"
+    notes:
+      "n1": "mostrar মানে কাউকে কিছু দেখানো। মূল বদলায়: muestro, muestras।"
+    bases: { "mostrar": "দেখানো" }
     examples:
+      "Muestro mis fotos.":
+        native: "আমি আমার ছবিগুলো দেখাই।"
+        bases: { "Muestro": "দেখানো" }
       "¿Me muestras el mapa?":
-        bases: { "Me": "আমাকে; আমার", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ম্যাপটা একটু দেখাবে?"
+        bases: { "Me": "আমাকে; আমার", "muestras": "দেখানো", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1636":
+    native: "(গাড়ি) চালানো"
+    notes: { "n1": "conducir মানে গাড়ি চালানো। yo রূপ conduzco।" }
+    bases: { "conducir": "(গাড়ি) চালানো" }
     examples:
       "Conduzco un coche.":
-        bases: { "un": "একটা" }
+        native: "আমি গাড়ি চালাই।"
+        bases: { "Conduzco": "(গাড়ি) চালানো", "un": "একটা" }
+      "Conduce despacio.":
+        native: "ও আস্তে গাড়ি চালায়।"
+        bases: { "Conduce": "(গাড়ি) চালানো" }
+  "es-1637":
+    native: "বড় হওয়া; বাড়া"
+    notes: { "n1": "crecer মানে বড় হওয়া, বাচ্চা বা গাছের মতো। yo রূপ crezco।" }
+    bases: { "crecer": "বড় হওয়া; বাড়া" }
+    examples:
+      "Crezco cada día.":
+        native: "আমি রোজ একটু করে বড় হচ্ছি।"
+        bases: { "Crezco": "বড় হওয়া; বাড়া" }
+      "Mi hijo crece rápido.":
+        native: "আমার ছেলে তাড়াতাড়ি বড় হচ্ছে।"
+        bases: { "crece": "বড় হওয়া; বাড়া" }

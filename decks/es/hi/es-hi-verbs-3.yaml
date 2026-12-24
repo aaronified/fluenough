@@ -3,190 +3,379 @@ id: "es-hi-verbs-3"
 kind: "layer"
 core: "es-verbs-3"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "रोज़ के और काम"
+description: "दिन भर की क्रियाएँ: जागना और तैयार होना, बैठना और रुकना, सोचना और कहना, देखना और सुनना, देना, और रोज़ की अनियमित क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1607":
+    native: "जगाना (किसी को)"
+    notes:
+      "n1": "despertar यानी किसी को जगाना। despertarse यानी ख़ुद जागना। मूल बदलता है: despierto।"
+    bases: { "despertar": "जगाना (किसी को)" }
     examples:
       "Me despierto a las siete.":
         native: "मैं सात बजे जागता हूँ।"
         bases:
           "Me": "मुझे; मुझको"
+          "despierto": "जगाना (किसी को)"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "El ruido despierta al bebé.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ruido": "शोर; आवाज़", "al": "की ओर; को (a + el)" }
+        native: "शोर से बच्चा जाग जाता है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "ruido": "शोर; आवाज़"
+          "despierta": "जगाना (किसी को)"
+          "al": "की ओर; को (a + el)"
   "es-1608":
+    native: "उठाना; ऊपर करना"
+    notes: { "n1": "levantar यानी कोई चीज़ उठाना। levantarse यानी ख़ुद उठना।" }
+    bases: { "levantar": "उठाना; ऊपर करना" }
     examples:
       "Levanto la mano.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं हाथ उठाता हूँ।"
+        bases: { "Levanto": "उठाना; ऊपर करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Levanto la caja del suelo.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
+        native: "मैं फ़र्श से डिब्बा उठाता हूँ।"
+        bases: { "Levanto": "उठाना; ऊपर करना", "la": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
   "es-1609":
+    native: "कंघी करना (अपने बालों में)"
+    notes:
+      "n1": "peinarse यानी अपने बालों में कंघी करना। peinar यानी किसी और के।"
+    bases: { "peinarse": "कंघी करना (अपने बालों में)" }
     examples:
       "Me peino cada mañana.":
-        bases: { "Me": "मुझे; मुझको" }
+        native: "मैं हर सुबह कंघी करता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "peino": "कंघी करना (अपने बालों में)" }
       "Ella se peina el pelo largo.":
-        bases: { "se": "ख़ुद को", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "वह अपने लंबे बालों में कंघी करती है।"
+        bases: { "se": "ख़ुद को", "peina": "कंघी करना (अपने बालों में)", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1610":
+    native: "दाढ़ी बनाना"
+    notes: { "n1": "afeitarse यानी अपनी दाढ़ी बनाना।" }
+    bases: { "afeitarse": "दाढ़ी बनाना" }
     examples:
       "Me afeito con agua fría.":
-        bases: { "Me": "मुझे; मुझको", "con": "के साथ" }
+        native: "मैं ठंडे पानी से दाढ़ी बनाता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "afeito": "दाढ़ी बनाना", "con": "के साथ" }
       "Mi padre se afeita los domingos.":
-        bases: { "se": "ख़ुद को", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "मेरे पिता इतवार को दाढ़ी बनाते हैं।"
+        bases: { "se": "ख़ुद को", "afeita": "दाढ़ी बनाना", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-1611":
+    native: "ब्रश करना (अपने दाँत या बाल)"
+    notes:
+      "n1": "cepillarse यानी अपने दाँत या बाल ब्रश करना: cepillarse los dientes।"
+    bases: { "cepillarse": "ब्रश करना (अपने दाँत या बाल)" }
     examples:
       "Me cepillo los dientes dos veces.":
-        bases: { "Me": "मुझे; मुझको", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "मैं दो बार दाँत ब्रश करता हूँ।"
+        bases:
+          "Me": "मुझे; मुझको"
+          "cepillo": "ब्रश करना (अपने दाँत या बाल)"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
       "Él se cepilla el pelo.":
-        bases: { "se": "ख़ुद को", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "वह बालों में ब्रश करता है।"
+        bases: { "se": "ख़ुद को", "cepilla": "ब्रश करना (अपने दाँत या बाल)", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1612":
+    native: "गिनना; सुनाना (कहानी)"
+    notes:
+      "n1": "contar यानी गिनना, या कहानी सुनाना। मूल बदलता है: cuento, cuentas।"
+    bases: { "contar": "गिनना; सुनाना (कहानी)" }
     examples:
       "Cuento hasta diez.":
-        bases: { "hasta": "तक" }
+        native: "मैं दस तक गिनता हूँ।"
+        bases: { "Cuento": "गिनना; सुनाना (कहानी)", "hasta": "तक" }
       "Cuenta una historia.":
-        bases: { "una": "एक", "historia": "इतिहास" }
+        native: "वह एक कहानी सुनाती है।"
+        bases: { "Cuenta": "गिनना; सुनाना (कहानी)", "una": "एक", "historia": "इतिहास" }
   "es-1613":
+    native: "सुनना (सुनाई देना)"
+    notes:
+      "n1": "oír यानी आवाज़ कान में पड़ना, बिना कोशिश के। yo वाला रूप oigo है। escuchar यानी ध्यान से सुनना।"
+    bases: { "oír": "सुनना (सुनाई देना)" }
     examples:
       "Oigo un ruido.":
-        bases: { "un": "एक", "ruido": "शोर; आवाज़" }
+        native: "मुझे कोई आवाज़ सुनाई दे रही है।"
+        bases: { "Oigo": "सुनना (सुनाई देना)", "un": "एक", "ruido": "शोर; आवाज़" }
       "¿Oyes la música?":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत" }
+        native: "तुम्हें संगीत सुनाई दे रहा है?"
+        bases: { "Oyes": "सुनना (सुनाई देना)", "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत" }
   "es-1614":
     native: "चलना"
+    notes: { "n1": "andar यानी चलना, पैदल जाना। yo वाला रूप ando है।" }
     bases: { "andar": "चलना" }
     examples:
       "Ando tres kilómetros al día.":
-        bases: { "Ando": "चलना", "al": "की ओर; को (a + el)" }
+        native: "मैं रोज़ तीन किलोमीटर चलता हूँ।"
+        bases: { "Ando": "चलना", "kilómetros": "किलोमीटर", "al": "की ओर; को (a + el)" }
       "El niño anda bien.":
         native: "बच्चा अच्छे से चलता है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "anda": "चलना" }
   "es-1615":
+    native: "बैठना"
+    notes: { "n1": "sentarse यानी बैठ जाना। मूल बदलता है: me siento।" }
+    bases: { "sentarse": "बैठना" }
     examples:
       "Me siento en el sofá.":
-        bases: { "Me": "मुझे; मुझको", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं सोफ़े पर बैठता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "siento": "बैठना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Nos sentamos a comer.":
-        bases: { "Nos": "हमें; एक-दूसरे को", "a": "को; (किसी जगह) की ओर" }
+        native: "हम खाने बैठते हैं।"
+        bases: { "Nos": "हमें; एक-दूसरे को", "sentamos": "बैठना", "a": "को; (किसी जगह) की ओर" }
   "es-1616":
+    native: "रुकना; ठहरना"
+    notes: { "n1": "quedarse यानी किसी जगह या किसी के साथ रुक जाना।" }
+    bases: { "quedarse": "रुकना; ठहरना" }
     examples:
       "Me quedo en casa.":
-        bases: { "Me": "मुझे; मुझको", "en": "में" }
+        native: "मैं घर पर रहता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "quedo": "रुकना; ठहरना", "en": "में" }
       "Se queda con los niños.":
-        bases: { "Se": "ख़ुद को", "con": "के साथ", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "वह बच्चों के साथ रुकती है।"
+        bases: { "Se": "ख़ुद को", "queda": "रुकना; ठहरना", "con": "के साथ", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-1617":
+    native: "सोचना"
+    notes:
+      "n1": "pensar यानी सोचना। मूल बदलता है: pienso, piensas। pensar en यानी किसी के बारे में सोचना।"
+    bases: { "pensar": "सोचना" }
     examples:
       "Pienso en mis amigos.":
-        bases: { "en": "में" }
+        native: "मैं अपने दोस्तों के बारे में सोचता हूँ।"
+        bases: { "Pienso": "सोचना", "en": "में" }
+      "No pienso ir hoy.":
+        native: "आज मेरा जाने का इरादा नहीं है।"
+        bases: { "pienso": "सोचना" }
   "es-1618":
+    native: "मानना; लगना"
+    notes:
+      "n1": "creer यानी मानना, या लगना कि ऐसा है। creer en यानी किसी पर भरोसा करना।"
+    bases: { "creer": "मानना; लगना" }
     examples:
       "Creo que llueve.":
-        bases: { "que": "कि" }
+        native: "मुझे लगता है बारिश हो रही है।"
+        bases: { "Creo": "मानना; लगना", "que": "कि" }
       "¿Crees en mí?":
-        bases: { "en": "में" }
+        native: "तुम मुझ पर भरोसा करते हो?"
+        bases: { "Crees": "मानना; लगना", "en": "में", "mí": "मुझ (पर, को)" }
   "es-1619":
     native: "महसूस करना; अफ़सोस होना"
+    notes:
+      "n1": "sentir यानी कुछ महसूस करना, या अफ़सोस होना। मूल बदलता है: siento, sientes।"
     bases: { "sentir": "महसूस करना; अफ़सोस होना" }
     examples:
       "Siento frío.":
+        native: "मुझे ठंड लग रही है।"
         bases: { "Siento": "महसूस करना; अफ़सोस होना" }
       "Lo siento mucho.":
+        native: "मुझे बहुत अफ़सोस है।"
         bases: { "Lo": "वह (चीज़)", "siento": "महसूस करना; अफ़सोस होना" }
+  "es-1620":
+    native: "होना; घटना"
+    notes:
+      "n1": "ocurrir यानी होना, घटना। यह बातों के लिए आता है, लोगों के लिए नहीं। suceder भी चलता है।"
+    bases: { "ocurrir": "होना; घटना" }
+    examples:
+      "Ocurre algo raro.":
+        native: "कुछ अजीब हो रहा है।"
+        bases: { "Ocurre": "होना; घटना", "raro": "अजीब" }
+      "¿Qué ocurrió ayer?":
+        native: "कल क्या हुआ?"
+        bases: { "ocurrió": "होना; घटना" }
   "es-1621":
+    native: "सो जाना; नींद आ जाना"
+    notes:
+      "n1": "dormirse यानी नींद आ जाना। मूल बदलता है: me duermo, te duermes।"
+    bases: { "dormirse": "सो जाना; नींद आ जाना" }
     examples:
       "Me duermo temprano.":
-        bases: { "Me": "मुझे; मुझको" }
+        native: "मुझे जल्दी नींद आ जाती है।"
+        bases: { "Me": "मुझे; मुझको", "duermo": "सो जाना; नींद आ जाना" }
       "El bebé se duerme en el coche.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "se": "ख़ुद को", "en": "में" }
+        native: "बच्चा कार में सो जाता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "se": "ख़ुद को", "duerme": "सो जाना; नींद आ जाना", "en": "में" }
   "es-1622":
+    native: "मेकअप करना"
+    notes: { "n1": "maquillarse यानी मेकअप करना। संज्ञा maquillaje है।" }
+    bases: { "maquillarse": "मेकअप करना" }
     examples:
       "Me maquillo para la fiesta.":
-        bases: { "Me": "मुझे; मुझको", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं पार्टी के लिए मेकअप करती हूँ।"
+        bases: { "Me": "मुझे; मुझको", "maquillo": "मेकअप करना", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Ella se maquilla cada día.":
-        bases: { "se": "ख़ुद को" }
+        native: "वह रोज़ मेकअप करती है।"
+        bases: { "se": "ख़ुद को", "maquilla": "मेकअप करना" }
   "es-1623":
+    native: "निकालना; (नंबर) लाना"
+    notes: { "n1": "sacar यानी कुछ निकालना, नंबर लाना, या फ़ोटो खींचना।" }
+    bases: { "sacar": "निकालना; (नंबर) लाना" }
     examples:
       "Saco el dinero del banco.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "del": "का" }
+        native: "मैं बैंक से पैसे निकालता हूँ।"
+        bases: { "Saco": "निकालना; (नंबर) लाना", "el": "(पुल्लिंग का आर्टिकल)", "del": "का" }
       "Saco fotos en la playa.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं बीच पर फ़ोटो खींचता हूँ।"
+        bases: { "Saco": "निकालना; (नंबर) लाना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1624":
+    native: "अंदर डालना"
+    notes: { "n1": "meter यानी कुछ अंदर डालना। sacar का उलटा।" }
+    bases: { "meter": "अंदर डालना" }
     examples:
       "Meto la ropa en la maleta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "मैं कपड़े सूटकेस में डालता हूँ।"
+        bases: { "Meto": "अंदर डालना", "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
       "Mete la llave en la puerta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "दरवाज़े में चाबी लगाओ।"
+        bases: { "Mete": "अंदर डालना", "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
   "es-1625":
+    native: "देखना"
+    notes: { "n1": "ver यानी देखना, कोई प्रोग्राम देखना भी। yo वाला रूप veo है।" }
+    bases: { "ver": "देखना" }
     examples:
       "Veo la televisión.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "televisión": "टीवी" }
+        native: "मैं टीवी देखता हूँ।"
+        bases: { "Veo": "देखना", "la": "(स्त्रीलिंग का आर्टिकल)", "televisión": "टीवी" }
       "¿Ves el mar?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "mar": "समुद्र" }
+        native: "तुम्हें समुद्र दिख रहा है?"
+        bases: { "Ves": "देखना", "el": "(पुल्लिंग का आर्टिकल)", "mar": "समुद्र" }
   "es-1626":
+    native: "सपना देखना"
+    notes:
+      "n1": "soñar यानी सपना देखना, नींद में या किसी चाह का। मूल बदलता है: sueño, sueñas।"
+    bases: { "soñar": "सपना देखना" }
     examples:
       "Sueño con el mar.":
-        bases: { "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)", "mar": "समुद्र" }
+        native: "मुझे समुद्र के सपने आते हैं।"
+        bases: { "Sueño": "सपना देखना", "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)", "mar": "समुद्र" }
       "Sueña con viajar.":
-        bases: { "con": "के साथ" }
+        native: "वह घूमने-फिरने के सपने देखती है।"
+        bases: { "Sueña": "सपना देखना", "con": "के साथ", "viajar": "सफ़र करना; घूमना" }
   "es-1627":
     native: "कहना; बताना"
+    notes:
+      "n1": "decir यानी कहना या बताना। yo वाला रूप digo है, और बीते काल में dije।"
     bases: { "decir": "कहना; बताना" }
     examples:
       "Digo la verdad.":
+        native: "मैं सच बोलता हूँ।"
         bases: { "Digo": "कहना; बताना", "la": "(स्त्रीलिंग का आर्टिकल)", "verdad": "सच" }
       "¿Qué dices":
+        native: "क्या कह रहे हो?"
         bases: { "dices": "कहना; बताना" }
   "es-1628":
     native: "रखना; लगाना; चालू करना"
+    notes:
+      "n1": "poner यानी रखना, मेज़ लगाना, या कुछ चालू करना। yo वाला रूप pongo है।"
     bases: { "poner": "रखना; लगाना; चालू करना" }
     examples:
       "Pongo la mesa.":
         native: "मैं मेज़ लगाता हूँ। (खाने के लिए)"
         bases: { "Pongo": "रखना; लगाना; चालू करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Pongo la radio.":
-        bases: { "Pongo": "रखना; लगाना; चालू करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं रेडियो चलाता हूँ।"
+        bases: { "Pongo": "रखना; लगाना; चालू करना", "la": "(स्त्रीलिंग का आर्टिकल)", "radio": "रेडियो" }
   "es-1629":
     native: "देना"
+    notes:
+      "n1": "dar यानी देना। yo वाला रूप doy है। dar un paseo यानी टहलने जाना।"
     bases: { "dar": "देना" }
     examples:
       "Doy un paseo por la tarde.":
+        native: "मैं शाम को टहलने जाता हूँ।"
         bases: { "Doy": "देना", "un": "एक", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Te doy las gracias.":
+        native: "मैं तुम्हें धन्यवाद देता हूँ।"
         bases: { "Te": "(तुम) ख़ुद को", "doy": "देना", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "gracias": "धन्यवाद" }
   "es-1630":
+    native: "जानना (कोई बात)"
+    notes:
+      "n1": "saber यानी कोई बात जानना या कुछ करना आना। yo वाला रूप sé है। conocer यानी व्यक्ति या जगह को जानना।"
+    bases: { "saber": "जानना (कोई बात)" }
     examples:
       "Sé la respuesta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "respuesta": "जवाब" }
+        native: "मुझे जवाब पता है।"
+        bases: { "Sé": "जानना (कोई बात)", "la": "(स्त्रीलिंग का आर्टिकल)", "respuesta": "जवाब" }
+      "¿Sabes dónde está?":
+        native: "तुम्हें पता है वह कहाँ है?"
+        bases: { "Sabes": "जानना (कोई बात)" }
   "es-1631":
+    native: "जानना; पहचानना (व्यक्ति या जगह)"
+    notes:
+      "n1": "conocer यानी व्यक्ति, जगह या किताब को जानना। yo वाला रूप conozco है।"
+    bases: { "conocer": "जानना; पहचानना (व्यक्ति या जगह)" }
     examples:
       "Conozco a tus padres.":
-        bases: { "a": "को; (किसी जगह) की ओर" }
+        native: "मैं तुम्हारे माता-पिता को जानता हूँ।"
+        bases: { "Conozco": "जानना; पहचानना (व्यक्ति या जगह)", "a": "को; (किसी जगह) की ओर", "tus": "तुम्हारे" }
       "Conozco un buen restaurante.":
-        bases: { "un": "एक" }
+        native: "मैं एक अच्छा रेस्टोरेंट जानता हूँ।"
+        bases: { "Conozco": "जानना; पहचानना (व्यक्ति या जगह)", "un": "एक" }
   "es-1632":
+    native: "आना"
+    notes: { "n1": "venir यानी बोलने वाले की तरफ़ आना। yo वाला रूप vengo है।" }
+    bases: { "venir": "आना" }
     examples:
       "Vengo a clase en autobús.":
-        bases: { "a": "को; (किसी जगह) की ओर", "en": "में" }
+        native: "मैं बस से क्लास आता हूँ।"
+        bases: { "Vengo": "आना", "a": "को; (किसी जगह) की ओर", "en": "में" }
       "¿Vienes con nosotros?":
-        bases: { "con": "के साथ" }
+        native: "हमारे साथ चल रहे हो?"
+        bases: { "Vienes": "आना", "con": "के साथ" }
   "es-1633":
     native: "सकना"
+    notes:
+      "n1": "poder यानी सकना, या इजाज़त होना। मूल बदलता है: puedo, puedes।"
     bases: { "poder": "सकना" }
     examples:
       "Puedo hablar contigo.":
-        bases: { "Puedo": "सकना" }
+        native: "मैं तुमसे बात कर सकता हूँ।"
+        bases: { "Puedo": "सकना", "contigo": "तुम्हारे साथ" }
       "No puedo dormir.":
+        native: "मुझे नींद नहीं आ रही।"
         bases: { "puedo": "सकना" }
   "es-1634":
+    native: "जमा करना; पहुँचाना"
+    notes: { "n1": "entregar यानी कुछ सौंपना या जमा करना, या पहुँचाना।" }
+    bases: { "entregar": "जमा करना; पहुँचाना" }
     examples:
       "Entrego el trabajo el lunes.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं सोमवार को काम जमा करूँगा।"
+        bases: { "Entrego": "जमा करना; पहुँचाना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Entregan los paquetes en casa.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में" }
+        native: "वे पार्सल घर पर पहुँचाते हैं।"
+        bases: { "Entregan": "जमा करना; पहुँचाना", "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में" }
   "es-1635":
+    native: "दिखाना"
+    notes:
+      "n1": "mostrar यानी किसी को कुछ दिखाना। मूल बदलता है: muestro, muestras।"
+    bases: { "mostrar": "दिखाना" }
     examples:
+      "Muestro mis fotos.":
+        native: "मैं अपनी फ़ोटो दिखाता हूँ।"
+        bases: { "Muestro": "दिखाना" }
       "¿Me muestras el mapa?":
-        bases: { "Me": "मुझे; मुझको", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे नक़्शा दिखाओगे?"
+        bases: { "Me": "मुझे; मुझको", "muestras": "दिखाना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1636":
+    native: "(गाड़ी) चलाना"
+    notes: { "n1": "conducir यानी कार चलाना। yo वाला रूप conduzco है।" }
+    bases: { "conducir": "(गाड़ी) चलाना" }
     examples:
       "Conduzco un coche.":
-        bases: { "un": "एक" }
+        native: "मैं कार चलाता हूँ।"
+        bases: { "Conduzco": "(गाड़ी) चलाना", "un": "एक" }
+      "Conduce despacio.":
+        native: "वह धीरे चलाती है।"
+        bases: { "Conduce": "(गाड़ी) चलाना" }
+  "es-1637":
+    native: "बढ़ना; बड़ा होना"
+    notes:
+      "n1": "crecer यानी बढ़ना, जैसे बच्चा या पौधा। yo वाला रूप crezco है।"
+    bases: { "crecer": "बढ़ना; बड़ा होना" }
+    examples:
+      "Crezco cada día.":
+        native: "मैं हर दिन बढ़ रहा हूँ।"
+        bases: { "Crezco": "बढ़ना; बड़ा होना" }
+      "Mi hijo crece rápido.":
+        native: "मेरा बेटा तेज़ी से बढ़ रहा है।"
+        bases: { "crece": "बढ़ना; बड़ा होना" }

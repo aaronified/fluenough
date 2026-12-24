@@ -3,247 +3,433 @@ id: "es-bn-adjectives-2"
 kind: "layer"
 core: "es-adjectives-2"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ঘরের বর্ণনা"
+description: "বাড়ি আর ঘরের বিশেষণ: বড় বা সরু, আলোময় বা অন্ধকার, নতুন বা পুরোনো, চুপচাপ বা হইচই, আর জিনিস কী দিয়ে তৈরি, কাঠ থেকে লিনেন। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1798":
+    native: "বড়সড়; চওড়া"
+    notes:
+      "n1": "amplio মানে বড়সড়, অনেক জায়গা আছে এমন। বিশেষ্যের সঙ্গে মেলে: amplia।"
+    bases: { "amplio": "বড়সড়; চওড়া" }
     examples:
       "El salón es muy amplio.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বসার ঘরটা বেশ বড়সড়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "amplio": "বড়সড়; চওড়া" }
       "Tiene una cocina amplia.":
-        bases: { "una": "একটা" }
+        native: "এখানে বড়সড় একটা রান্নাঘর আছে।"
+        bases: { "una": "একটা", "amplia": "বড়সড়; চওড়া" }
   "es-1799":
+    native: "আলোয় ভরা"
+    notes: { "n1": "luminoso মানে আলোয় ভরা। বিশেষ্যের সঙ্গে মেলে: luminosa।" }
+    bases: { "luminoso": "আলোয় ভরা" }
     examples:
       "La habitación es luminosa.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ঘরটা আলো-ঝলমলে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "luminosa": "আলোয় ভরা" }
       "Hay muchas ventanas luminosas.":
-        bases: { "Hay": "থাকা (আছে)" }
+        native: "আলো আসা অনেক জানলা আছে।"
+        bases: { "Hay": "থাকা (আছে)", "luminosas": "আলোয় ভরা" }
   "es-1800":
+    native: "সরু"
+    notes:
+      "n1": "estrecho মানে সরু, চওড়া নয়। বিশেষ্যের সঙ্গে মেলে: estrecha।"
+    bases: { "estrecho": "সরু" }
     examples:
       "El pasillo es muy estrecho.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "প্যাসেজটা খুব সরু।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "estrecho": "সরু" }
       "La escalera es estrecha.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সিঁড়িটা সরু।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "estrecha": "সরু" }
   "es-1801":
+    native: "হইচইয়ে ভরা; যে হইচই করে"
+    notes: { "n1": "ruidoso মানে হইচইয়ে ভরা। উলটো silencioso।" }
+    bases: { "ruidoso": "হইচইয়ে ভরা; যে হইচই করে" }
     examples:
       "La calle es ruidosa.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাস্তাটায় হইচই।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ruidosa": "হইচইয়ে ভরা; যে হইচই করে" }
       "El vecino es muy ruidoso.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পাশের বাড়ির লোকটা খুব হইচই করে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "vecino": "প্রতিবেশী; পাশের বাড়ির লোক"
+          "ruidoso": "হইচইয়ে ভরা; যে হইচই করে"
   "es-1802":
     native: "অস্বস্তিকর; আরামের নয়"
+    notes:
+      "n1": "incómodo মানে যাতে আরাম নেই, cómodo-র উলটো। বিশেষ্যের সঙ্গে মেলে: incómoda।"
     bases: { "incómodo": "অস্বস্তিকর; আরামের নয়" }
     examples:
       "El sofá es incómodo.":
+        native: "সোফাটায় বসে আরাম নেই।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "incómodo": "অস্বস্তিকর; আরামের নয়" }
       "La silla es incómoda.":
         native: "চেয়ারটায় বসে আরাম নেই।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "incómoda": "অস্বস্তিকর; আরামের নয়" }
   "es-1803":
+    native: "আধুনিক"
+    notes: { "n1": "moderno মানে আধুনিক। উলটো antiguo।" }
+    bases: { "moderno": "আধুনিক" }
     examples:
       "El piso es moderno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ফ্ল্যাটটা আধুনিক।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "moderno": "আধুনিক" }
       "Los muebles son modernos.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আসবাবগুলো আধুনিক।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "modernos": "আধুনিক" }
   "es-1804":
+    native: "পুরোনো; প্রাচীন"
+    notes:
+      "n1": "antiguo মানে অনেক কালের, পুরোনো। বিশেষ্যের সঙ্গে মেলে: antigua।"
+    bases: { "antiguo": "পুরোনো; প্রাচীন" }
     examples:
       "La casa es antigua.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাড়িটা পুরোনো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "antigua": "পুরোনো; প্রাচীন" }
       "El armario es antiguo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আলমারিটা পুরোনো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "antiguo": "পুরোনো; প্রাচীন" }
   "es-1805":
+    native: "গোছানো"
+    notes: { "n1": "ordenado মানে গোছানো। বিশেষ্যের সঙ্গে মেলে: ordenada।" }
+    bases: { "ordenado": "গোছানো" }
     examples:
+      "Mi cuarto está ordenado.":
+        native: "আমার ঘরটা গোছানো।"
+        bases: { "ordenado": "গোছানো" }
       "La cocina está ordenada.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রান্নাঘরটা গোছানো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ordenada": "গোছানো" }
   "es-1806":
+    native: "নিরিবিলি; চুপচাপ"
+    notes:
+      "n1": "silencioso মানে চুপচাপ, আওয়াজ নেই। বিশেষ্যের সঙ্গে মেলে: silenciosa।"
+    bases: { "silencioso": "নিরিবিলি; চুপচাপ" }
     examples:
       "El barrio es silencioso.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পাড়াটা নিরিবিলি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "silencioso": "নিরিবিলি; চুপচাপ" }
       "Es un lugar silencioso.":
-        bases: { "un": "একটা" }
+        native: "জায়গাটা নিরিবিলি।"
+        bases: { "un": "একটা", "lugar": "জায়গা", "silencioso": "নিরিবিলি; চুপচাপ" }
   "es-1807":
+    native: "উষ্ণ; গরম"
+    notes:
+      "n1": "cálido মানে হালকা গরম, আরামের। বিশেষ্যের সঙ্গে মেলে: cálida।"
+    bases: { "cálido": "উষ্ণ; গরম" }
     examples:
       "El clima es cálido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "এখানকার আবহাওয়া গরম।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cálido": "উষ্ণ; গরম" }
       "El salón tiene un color cálido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
+        native: "বসার ঘরের রংটা উষ্ণ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা", "cálido": "উষ্ণ; গরম" }
   "es-1808":
+    native: "আসবাব সমেত"
+    notes:
+      "n1": "amueblado মানে আসবাব দেওয়া। বিশেষ্যের সঙ্গে মেলে: amueblada।"
+    bases: { "amueblado": "আসবাব সমেত" }
     examples:
       "El piso está amueblado.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ফ্ল্যাটটা আসবাব সমেত।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "amueblado": "আসবাব সমেত" }
       "Alquilo un piso amueblado.":
-        bases: { "un": "একটা" }
+        native: "আমি আসবাব সমেত একটা ফ্ল্যাট ভাড়া নিই।"
+        bases: { "un": "একটা", "amueblado": "আসবাব সমেত" }
   "es-1809":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "আসবাব (একটা)"
+    notes: { "n1": "el mueble মানে একটা আসবাব, যেমন টেবিল বা খাট।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "mueble": "আসবাব (একটা)" }
     examples:
       "El mueble es de madera.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "আসবাবটা কাঠের।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "mueble": "আসবাব (একটা)", "de": "-এর, -র" }
       "Hay pocos muebles en la sala.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sala": "বসার ঘর" }
+        native: "ঘরে আসবাব কম।"
+        bases: { "Hay": "থাকা (আছে)", "muebles": "আসবাব (একটা)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sala": "বসার ঘর" }
   "es-1810":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "তাক; বইয়ের তাক"
+    notes: { "n1": "la estantería মানে বই বা জিনিস রাখার তাক।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "estantería": "তাক; বইয়ের তাক" }
     examples:
       "La estantería está llena de libros.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "তাকটা বইয়ে ভরা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "estantería": "তাক; বইয়ের তাক", "de": "-এর, -র" }
       "Pongo los libros en la estantería.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি বইগুলো তাকে রাখি।"
+        bases:
+          "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "estantería": "তাক; বইয়ের তাক"
   "es-1811":
+    native: "বারান্দা"
+    notes:
+      "n1": "el balcón মানে বারান্দা, জানলার বাইরে, যেখানে চেয়ার পাতা যায়।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "balcón": "বারান্দা" }
     examples:
       "Salimos al balcón.":
+        native: "আমরা বারান্দায় বেরোই।"
         bases: { "al": "-এ; -র দিকে (a + el)", "balcón": "বারান্দা" }
       "El balcón tiene flores.":
+        native: "বারান্দায় ফুল আছে।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "balcón": "বারান্দা" }
   "es-1812":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "সিঁড়ি; মই"
+    notes: { "n1": "la escalera মানে বাড়ির সিঁড়ি, বা মই।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "escalera": "সিঁড়ি; মই" }
     examples:
       "La escalera es muy estrecha.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সিঁড়িটা খুব সরু।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "escalera": "সিঁড়ি; মই" }
       "Subo la escalera.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি সিঁড়ি দিয়ে উঠি।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "escalera": "সিঁড়ি; মই" }
   "es-1813":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বেসমেন্ট"
+    notes: { "n1": "el sótano মানে বেসমেন্ট, একতলার নিচে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "sótano": "বেসমেন্ট" }
     examples:
       "El sótano es oscuro.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বেসমেন্টটা অন্ধকার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sótano": "বেসমেন্ট" }
       "Guardo las cajas en el sótano.":
-        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি বাক্সগুলো বেসমেন্টে রাখি।"
+        bases:
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "sótano": "বেসমেন্ট"
   "es-1814":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চিলেকোঠা; সবচেয়ে ওপরের ফ্ল্যাট"
+    notes: { "n1": "el ático মানে বাড়ির সবচেয়ে ওপরের তলা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ático": "চিলেকোঠা; সবচেয়ে ওপরের ফ্ল্যাট" }
     examples:
       "Vivimos en el ático.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমরা সবচেয়ে ওপরের ফ্ল্যাটে থাকি।"
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "ático": "চিলেকোঠা; সবচেয়ে ওপরের ফ্ল্যাট" }
       "El ático tiene vistas.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ওপরের ফ্ল্যাটটা থেকে সুন্দর দৃশ্য দেখা যায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ático": "চিলেকোঠা; সবচেয়ে ওপরের ফ্ল্যাট", "vistas": "দৃশ্য" }
   "es-1815":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "গ্যারেজ"
+    notes: { "n1": "el garaje মানে গাড়ি রাখার জায়গা, গ্যারেজ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "garaje": "গ্যারেজ" }
     examples:
       "El coche está en el garaje.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "গাড়িটা গ্যারেজে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "garaje": "গ্যারেজ" }
       "El garaje es grande.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "গ্যারেজটা বড়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "garaje": "গ্যারেজ" }
   "es-1816":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কল"
+    notes: { "n1": "el grifo মানে জলের কল।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "grifo": "কল" }
     examples:
       "Abro el grifo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি কল খুলি।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "grifo": "কল" }
       "El grifo del baño gotea.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
+        native: "বাথরুমের কলটা দিয়ে জল পড়ে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "grifo": "কল", "del": "-এর, -র", "gotea": "টপ টপ করে পড়া" }
   "es-1817":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বাথটব"
+    notes: { "n1": "la bañera মানে বাথটব, যাতে শুয়ে স্নান করে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bañera": "বাথটব" }
     examples:
       "La bañera es blanca.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাথটবটা সাদা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bañera": "বাথটব" }
       "Me baño en la bañera.":
-        bases: { "Me": "আমাকে; আমার", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি বাথটবে স্নান করি।"
+        bases: { "Me": "আমাকে; আমার", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bañera": "বাথটব" }
   "es-1818":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বেসিন"
+    notes: { "n1": "el lavabo মানে বেসিন, যেখানে হাত ধোয়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "lavabo": "বেসিন" }
     examples:
       "El lavabo está en el baño.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "বেসিনটা বাথরুমে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "lavabo": "বেসিন", "en": "মধ্যে" }
       "El lavabo está limpio.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বেসিনটা পরিষ্কার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "lavabo": "বেসিন" }
   "es-1819":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কমোড"
+    notes: { "n1": "el inodoro মানে বাথরুমের কমোড।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "inodoro": "কমোড" }
     examples:
       "El inodoro está limpio.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কমোডটা পরিষ্কার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "inodoro": "কমোড" }
       "El inodoro no funciona.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কমোডটা কাজ করছে না।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "inodoro": "কমোড", "funciona": "কাজ করা" }
   "es-1820":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "প্লাগ; সকেট"
+    notes: { "n1": "el enchufe মানে বিদ্যুতের প্লাগ বা সকেট।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "enchufe": "প্লাগ; সকেট" }
     examples:
       "El enchufe está detrás de la mesa.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "detrás": "পিছনে", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সকেটটা টেবিলের পেছনে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "enchufe": "প্লাগ; সকেট"
+          "detrás": "পিছনে"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Conecto el cargador al enchufe.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)" }
+        native: "আমি চার্জারটা সকেটে লাগাই।"
+        bases:
+          "Conecto": "জোড়া; লাগানো"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "al": "-এ; -র দিকে (a + el)"
+          "enchufe": "প্লাগ; সকেট"
   "es-1821":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "টাইল"
+    notes:
+      "n1": "el azulejo মানে দেওয়াল বা মেঝের টাইল, বেশির ভাগ রান্নাঘর বা বাথরুমে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "azulejo": "টাইল" }
     examples:
       "Los azulejos son azules.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "টাইলগুলো নীল।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "azulejos": "টাইল" }
       "El azulejo está roto.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "টাইলটা ভাঙা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "azulejo": "টাইল" }
   "es-1822":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কাঠ"
+    notes: { "n1": "la madera মানে গাছের কাঠ, যা দিয়ে আসবাব হয়।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "madera": "কাঠ" }
     examples:
       "La mesa es de madera.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "টেবিলটা কাঠের।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "madera": "কাঠ" }
       "La madera es fuerte.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কাঠ মজবুত।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "madera": "কাঠ" }
   "es-1823":
+    native: "ধাতু; মেটাল"
+    notes: { "n1": "el metal মানে ধাতু, লোহা বা স্টিলের মতো শক্ত জিনিস।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "metal": "ধাতু; মেটাল" }
     examples:
       "La silla es de metal.":
         native: "চেয়ারটা ধাতুর।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "metal": "ধাতু; মেটাল" }
       "El metal es frío.":
+        native: "ধাতু ঠান্ডা।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "metal": "ধাতু; মেটাল" }
   "es-1824":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কাচ"
+    notes: { "n1": "el vidrio মানে কাচ, যা দিয়ে জানলা আর বোতল হয়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "vidrio": "কাচ" }
     examples:
       "La ventana es de vidrio.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "জানলাটা কাচের।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "vidrio": "কাচ" }
       "El vidrio es transparente.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কাচ স্বচ্ছ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "vidrio": "কাচ", "transparente": "স্বচ্ছ" }
   "es-1825":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কাচ; ক্রিস্টাল"
+    notes: { "n1": "el cristal মানে কাচ বা ক্রিস্টাল, স্বচ্ছ আর ঝকঝকে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cristal": "কাচ; ক্রিস্টাল" }
     examples:
       "El espejo tiene un cristal roto.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
+        native: "আয়নাটার কাচ ভাঙা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা", "cristal": "কাচ; ক্রিস্টাল" }
       "La lámpara es de cristal.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "বাতিটা ক্রিস্টালের।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "cristal": "কাচ; ক্রিস্টাল" }
   "es-1826":
+    native: "প্লাস্টিক"
+    notes: { "n1": "el plástico মানে প্লাস্টিক, মানুষের তৈরি হালকা জিনিস।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "plástico": "প্লাস্টিক" }
     examples:
       "La caja es de plástico.":
+        native: "বাক্সটা প্লাস্টিকের।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "plástico": "প্লাস্টিক" }
       "El plástico no es bueno para la naturaleza.":
+        native: "প্লাস্টিক প্রকৃতির পক্ষে ভালো নয়।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "plástico": "প্লাস্টিক", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1827":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চামড়া"
+    notes: { "n1": "el cuero মানে পশুর চামড়া, যা দিয়ে জুতো বা আসবাব হয়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cuero": "চামড়া" }
     examples:
       "El sofá es de cuero.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "সোফাটা চামড়ার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "cuero": "চামড়া" }
       "Los zapatos son de cuero.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "de": "-এর, -র" }
+        native: "জুতোটা চামড়ার।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "de": "-এর, -র", "cuero": "চামড়া" }
   "es-1828":
+    native: "সুতি; তুলো"
+    notes: { "n1": "el algodón মানে তুলো বা সুতি, জামাকাপড়ের নরম আঁশ।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "algodón": "সুতি; তুলো" }
     examples:
       "Las cortinas son de algodón.":
+        native: "পর্দাগুলো সুতির।"
         bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "de": "-এর, -র", "algodón": "সুতি; তুলো" }
       "La camisa es de algodón.":
+        native: "শার্টটা সুতির।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "algodón": "সুতি; তুলো" }
   "es-1829":
+    native: "উল; পশম"
+    notes: { "n1": "la lana মানে ভেড়ার উল, গরম আর নরম।" }
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lana": "উল; পশম" }
     examples:
       "La manta es de lana.":
+        native: "কম্বলটা উলের।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "manta": "কম্বল", "de": "-এর, -র", "lana": "উল; পশম" }
       "Mi abrigo es de lana.":
+        native: "আমার কোটটা উলের।"
         bases: { "de": "-এর, -র", "lana": "উল; পশম" }
   "es-1830":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "রেশম; সিল্ক"
+    notes: { "n1": "la seda মানে রেশম, মসৃণ আর মিহি কাপড়।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "seda": "রেশম; সিল্ক" }
     examples:
       "El vestido es de seda.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "ড্রেসটা সিল্কের।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "seda": "রেশম; সিল্ক" }
       "La seda es muy suave.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রেশম খুব নরম।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "seda": "রেশম; সিল্ক", "suave": "নরম" }
   "es-1831":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "লিনেন"
+    notes: { "n1": "el lino মানে লিনেন, একরকম গাছ থেকে তৈরি কাপড়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "lino": "লিনেন" }
     examples:
       "El mantel es de lino.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "টেবিলক্লথটা লিনেনের।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "lino": "লিনেন" }
       "Las sábanas de lino son frescas.":
-        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "sábanas": "চাদর", "de": "-এর, -র" }
+        native: "লিনেনের চাদর ঠান্ডা থাকে।"
+        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "sábanas": "চাদর", "de": "-এর, -র", "lino": "লিনেন" }
   "es-1832":
+    native: "সাজানো"
+    notes: { "n1": "decorar মানে ঘর বা কেক সাজানো।" }
+    bases: { "decorar": "সাজানো" }
     examples:
       "Decoro el salón con plantas.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
+        native: "আমি গাছ দিয়ে বসার ঘর সাজাই।"
+        bases: { "Decoro": "সাজানো", "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
       "Decoramos la casa para la fiesta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "para": "জন্য" }
+        native: "আমরা পার্টির জন্য বাড়ি সাজাই।"
+        bases: { "Decoramos": "সাজানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "para": "জন্য" }
   "es-1833":
+    native: "সারিয়ে নতুন করা"
+    notes: { "n1": "reformar মানে বাড়ি বা ঘর সারিয়ে নতুন করা।" }
+    bases: { "reformar": "সারিয়ে নতুন করা" }
     examples:
       "Reformamos la cocina.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমরা রান্নাঘরটা সারিয়ে নতুন করছি।"
+        bases: { "Reformamos": "সারিয়ে নতুন করা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Reforman el piso el año que viene.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "que": "যে" }
+        native: "ওরা সামনের বছর ফ্ল্যাটটা সারিয়ে নতুন করবে।"
+        bases: { "Reforman": "সারিয়ে নতুন করা", "el": "(পুংলিঙ্গের আর্টিকেল)", "que": "যে" }

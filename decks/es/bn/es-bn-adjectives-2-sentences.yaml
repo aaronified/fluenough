@@ -3,18 +3,53 @@ id: "es-bn-adjectives-2-sentences"
 kind: "layer"
 core: "es-adjectives-2-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: ঘরের বর্ণনা"
+description: "ঘর আর বাড়ির বর্ণনার ছটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1834":
+    notes: { "n1": "জায়গার স্থায়ী গুণের জন্য ser: es amplio, es luminoso।" }
+    native: "বসার ঘরটা বড়সড় আর আলোয় ভরা।"
     bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "oscuro": { "why": "oscuro মানে অন্ধকার, আলোয় ভরার উলটো।" }
+      "estrecho": { "why": "estrecho মানে সরু, বড়সড়ের উলটো।" }
   "es-1835":
+    notes: { "n1": "স্থায়ী গুণের জন্য ser: es moderna, es antiguo।" }
+    native: "রান্নাঘরটা আধুনিক, কিন্তু বাথরুমটা পুরোনো।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "incomodo": { "why": "incómodo মানে যাতে আরাম নেই, পুরোনো নয়।" }
+      "nuevo": { "why": "nuevo মানে নতুন, antiguo-র উলটো।" }
   "es-1836":
+    notes:
+      "n1": "জিনিস কী দিয়ে তৈরি তা ser আর de দিয়ে বলে: es de madera, কাঠের।"
+    native: "সোফাটা আরামের আর মেঝেটা কাঠের।"
     bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+    confusables:
+      "cuero": { "why": "cuero মানে চামড়া, আসবাবে লাগে।" }
+      "alfombra": { "why": "alfombra মানে কার্পেট, মেঝেতে পাতে।" }
   "es-1837":
+    notes:
+      "n1": "hay মানে 'আছে', একটা জিনিস হোক বা অনেক, তাই একবচন আর বহুবচন দুই রকম বিশেষ্যের আগে একই রূপ বসে।"
+    native: "রাস্তায় খুব আওয়াজ।"
     bases: { "Hay": "থাকা (আছে)", "ruido": "আওয়াজ; শব্দ", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "silencioso": { "why": "silencioso মানে চুপচাপ, হইচইয়ের উলটো।" }
+      "ruidoso": { "why": "ruidoso মানে হইচইয়ে ভরা, একই কথার বিশেষণ।" }
   "es-1838":
+    notes:
+      "n1": "estar-এর সঙ্গে participio অবস্থা বোঝায়: está amueblado, আসবাব দেওয়া।"
+    native: "ফ্ল্যাটটা আসবাব সমেত আর গোছানো।"
     bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "mueble": { "why": "mueble মানে একটা আসবাব।" }
+      "vacio": { "why": "vacío মানে খালি, আসবাব দেওয়ার উলটো।" }
   "es-1839":
+    notes: { "n1": "hasta মানে পর্যন্ত: hasta el ático, চিলেকোঠা পর্যন্ত।" }
+    native: "আমরা সিঁড়ি দিয়ে চিলেকোঠা পর্যন্ত উঠি।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hasta": "পর্যন্ত", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "balcon": { "why": "balcón মানে বারান্দা, ঘরের বাইরে।" }
+      "sotano": { "why": "sótano মানে বেসমেন্ট, মাটির নিচে।" }

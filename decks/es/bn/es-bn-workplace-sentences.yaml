@@ -3,21 +3,57 @@ id: "es-bn-workplace-sentences"
 kind: "layer"
 core: "es-workplace-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: কাজের জায়গা"
+description: "কাজ আর অফিস নিয়ে ছটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1883":
+    notes: { "n1": "empezar-এর মূলের e empiezo-তে ie হয়, empezamos-এ নয়।" }
+    native: "আমি চুক্তিতে সই করি আর সোমবার থেকে শুরু করি।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "nomina": { "why": "nómina মানে মাইনের স্লিপ, প্রতি মাসের মাইনে।" }
+      "puesto": { "why": "puesto মানে পদ, চাকরিতে আপনার জায়গা।" }
   "es-1884":
+    notes:
+      "n1": "এখানে presentar মানে রিপোর্ট পেশ করা, কারও সঙ্গে আলাপ করানো নয়।"
+    native: "ডিরেক্টর মিটিংয়ে রিপোর্ট পেশ করেন।"
     bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "organizar": { "why": "organizar মানে মিটিংয়ের আয়োজন, তার আগে।" }
+      "discutir": { "why": "discutir মানে রিপোর্ট নিয়ে আলোচনা, তার পরে।" }
   "es-1885":
+    notes:
+      "n1": "a tiempo parcial মানে পার্ট টাইম, আর a tiempo completo মানে ফুল টাইম।"
+    native: "আমি কারখানায় পার্ট টাইম কাজ করি।"
     bases: { "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tiempo": "সময়" }
+    confusables:
+      "completo": { "why": "completo মানে পুরো, parcial-এর উলটো।" }
+      "taller": { "why": "taller মানে ওয়ার্কশপ, আরও ছোট কাজের জায়গা।" }
   "es-1886":
-    bases: { "a": "-কে; (কোথাও) দিকে" }
+    notes: { "n1": "jefa মানে মহিলা বস; পুংলিঙ্গ jefe।" }
+    native: "আমার বস দুজন কর্মী নেন।"
+    bases: { "jefa": "বস (মহিলা)", "a": "-কে; (কোথাও) দিকে" }
+    confusables:
+      "despedir": { "why": "despedir মানে ছাড়ানো, কাজে নেওয়ার উলটো।" }
+      "empresario": { "why": "empresario মানে কোম্পানির মালিক, ব্যবসায়ী।" }
   "es-1887":
+    notes:
+      "n1": "negocio মানে ব্যবসা বা দোকান, ইংরেজির negotiation নয়, সেটা negociación।"
+    native: "দোকানটা ছটায় বন্ধ হয়।"
     bases:
       "El": "(পুংলিঙ্গের আর্টিকেল)"
       "a": "-কে; (কোথাও) দিকে"
       "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+    confusables:
+      "almacen": { "why": "almacén মানে গুদাম, মাল রাখার জায়গা।" }
+      "compania": { "why": "compañía মানে বড় কোম্পানি।" }
   "es-1888":
+    notes:
+      "n1": "jubilarse হলো -se দেওয়া ক্রিয়া, অবসর নেওয়া: me jubilo, আমি অবসর নিই।"
+    native: "আমি ষাট বছরে রিটায়ার করব।"
     bases: { "Me": "আমাকে; আমার", "a": "-কে; (কোথাও) দিকে", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+    confusables:
+      "dimitir": { "why": "dimitir মানে ইস্তফা দেওয়া, অবসরের আগেই।" }
+      "permiso": { "why": "permiso মানে ছুটি বা অনুমতি, অল্প সময়ের।" }

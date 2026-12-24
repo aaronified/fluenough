@@ -3,200 +3,364 @@ id: "es-bn-geography"
 kind: "layer"
 core: "es-geography"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ভূগোল: পৃথিবী, ম্যাপ আর জায়গা"
+description: "পৃথিবী আর ম্যাপের শব্দ: মহাদেশ আর স্প্যানিশ বলা দেশ, রাজধানী আর শহর, সীমান্ত, অঞ্চল, আর গ্রাম্য বা শহুরে জায়গার শব্দ। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1895":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "রাজধানী"
+    notes: { "n1": "la capital মানে দেশের রাজধানী, যেখানে সরকার বসে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "capital": "রাজধানী" }
     examples:
       "La capital de España es Madrid.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "স্পেনের রাজধানী মাদ্রিদ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "capital": "রাজধানী", "de": "-এর, -র" }
       "Lima es la capital de Perú.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "লিমা পেরুর রাজধানী।"
+        bases: { "Lima": "লিমা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "capital": "রাজধানী", "de": "-এর, -র" }
   "es-1896":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মহাদেশ"
+    notes: { "n1": "el continente মানে মহাদেশ, পৃথিবীর স্থলভাগের একটা বড় অংশ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "continente": "মহাদেশ" }
     examples:
       "Europa es un continente.":
-        bases: { "un": "একটা" }
+        native: "ইউরোপ একটা মহাদেশ।"
+        bases: { "un": "একটা", "continente": "মহাদেশ" }
       "El continente tiene muchos países.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "মহাদেশটায় অনেক দেশ আছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "continente": "মহাদেশ" }
   "es-1897":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পূর্ব; পুব"
+    notes: { "n1": "el este মানে পুব, যেদিকে সূর্য ওঠে। উলটো el oeste।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "este": "পূর্ব; পুব" }
     examples:
       "El sol sale por el este.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য" }
+        native: "সূর্য পুব দিকে ওঠে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য", "este": "পূর্ব; পুব" }
       "La ciudad está al este de Madrid.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)", "de": "-এর, -র" }
+        native: "শহরটা মাদ্রিদের পুব দিকে।"
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "al": "-এ; -র দিকে (a + el)"
+          "este": "পূর্ব; পুব"
+          "de": "-এর, -র"
   "es-1898":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "সীমান্ত; সীমানা"
+    notes: { "n1": "la frontera মানে দুই দেশের মাঝের সীমান্ত।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "frontera": "সীমান্ত; সীমানা" }
     examples:
       "Hay una frontera entre Francia y España.":
-        bases: { "Hay": "থাকা (আছে)", "una": "একটা" }
+        native: "ফ্রান্স আর স্পেনের মাঝে সীমান্ত আছে।"
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "frontera": "সীমান্ত; সীমানা", "Francia": "ফ্রান্স" }
       "Cruzamos la frontera en coche.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "আমরা গাড়িতে সীমান্ত পেরোই।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "frontera": "সীমান্ত; সীমানা", "en": "মধ্যে" }
   "es-1899":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "অঞ্চল"
+    notes: { "n1": "la región মানে দেশের একটা অঞ্চল, যার নিজের চরিত্র আছে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "región": "অঞ্চল" }
     examples:
       "Esta región es muy bonita.":
-        bases: { "Esta": "এই" }
+        native: "এই অঞ্চলটা খুব সুন্দর।"
+        bases: { "Esta": "এই", "región": "অঞ্চল" }
       "La región tiene montañas y ríos.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "এই অঞ্চলে পাহাড় আর নদী আছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "región": "অঞ্চল" }
   "es-1900":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পৃথিবী; বিশ্ব"
+    notes: { "n1": "el mundo মানে পৃথিবী, গোটা গ্রহ আর তার সব মানুষ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "mundo": "পৃথিবী; বিশ্ব" }
     examples:
       "El mundo es grande.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পৃথিবীটা বড়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "mundo": "পৃথিবী; বিশ্ব" }
       "Viajo por el mundo.":
-        bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি পৃথিবী ঘুরে বেড়াই।"
+        bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)", "mundo": "পৃথিবী; বিশ্ব" }
   "es-1901":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বাসিন্দা"
+    notes: { "n1": "el habitante মানে কোনও জায়গার বাসিন্দা। বহুবচন habitantes।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "habitante": "বাসিন্দা" }
     examples:
       "Madrid tiene tres millones de habitantes.":
-        bases: { "de": "-এর, -র" }
+        native: "মাদ্রিদে তিরিশ লাখ লোক থাকে।"
+        bases: { "millones": "দশ লাখ (মিলিয়ন)", "de": "-এর, -র", "habitantes": "বাসিন্দা" }
       "Los habitantes de la isla son pocos.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "দ্বীপের বাসিন্দা কম।"
+        bases:
+          "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "habitantes": "বাসিন্দা"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1902":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "জনসংখ্যা"
+    notes: { "n1": "la población মানে কোনও জায়গার লোকসংখ্যা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "población": "জনসংখ্যা" }
     examples:
       "La población de México es grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "মেক্সিকোর জনসংখ্যা অনেক।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "población": "জনসংখ্যা", "de": "-এর, -র" }
       "La población del pueblo es pequeña.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
+        native: "গ্রামটার জনসংখ্যা কম।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "población": "জনসংখ্যা", "del": "-এর, -র" }
   "es-1903":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "নাগরিক"
+    notes: { "n1": "el ciudadano মানে নাগরিক, যার দেশের অধিকার আছে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ciudadano": "নাগরিক" }
     examples:
       "Soy ciudadano de España.":
-        bases: { "de": "-এর, -র" }
+        native: "আমি স্পেনের নাগরিক।"
+        bases: { "ciudadano": "নাগরিক", "de": "-এর, -র" }
       "Es un ciudadano de Chile.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "ও চিলির নাগরিক।"
+        bases: { "un": "একটা", "ciudadano": "নাগরিক", "de": "-এর, -র" }
   "es-1904":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "গোলার্ধ"
+    notes:
+      "n1": "el hemisferio মানে বিষুবরেখার উত্তর বা দক্ষিণের আধখানা পৃথিবী।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "hemisferio": "গোলার্ধ" }
     examples:
       "España está en el hemisferio norte.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "স্পেন উত্তর গোলার্ধে।"
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "hemisferio": "গোলার্ধ" }
       "Argentina está en el hemisferio sur.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আর্জেন্টিনা দক্ষিণ গোলার্ধে।"
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "hemisferio": "গোলার্ধ" }
   "es-1905":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "এলাকা"
+    notes: { "n1": "la zona মানে কোনও জায়গার একটা এলাকা, নিজের চরিত্র আছে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "zona": "এলাকা" }
     examples:
       "Es una zona tranquila.":
-        bases: { "una": "একটা" }
+        native: "এলাকাটা শান্ত।"
+        bases: { "una": "একটা", "zona": "এলাকা" }
       "La zona norte es montañosa.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "উত্তরের এলাকাটা পাহাড়ি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "zona": "এলাকা" }
   "es-1906":
+    native: "গ্রামীণ; গ্রামের"
+    notes: { "n1": "rural মানে গ্রামের, শহরের নয়। লিঙ্গ বদলালেও এটা বদলায় না।" }
+    bases: { "rural": "গ্রামীণ; গ্রামের" }
     examples:
       "Vivo en una zona rural.":
-        bases: { "en": "মধ্যে", "una": "একটা" }
+        native: "আমি গ্রামাঞ্চলে থাকি।"
+        bases: { "en": "মধ্যে", "una": "একটা", "rural": "গ্রামীণ; গ্রামের" }
       "El pueblo es rural.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "জায়গাটা একেবারে গ্রাম।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "rural": "গ্রামীণ; গ্রামের" }
   "es-1907":
+    native: "শহুরে"
+    notes:
+      "n1": "urbano মানে শহরের। rural-এর উলটো। বিশেষ্যের সঙ্গে মেলে: urbana।"
+    bases: { "urbano": "শহুরে" }
     examples:
       "Vivo en un barrio urbano.":
-        bases: { "en": "মধ্যে", "un": "একটা" }
+        native: "আমি শহরের একটা পাড়ায় থাকি।"
+        bases: { "en": "মধ্যে", "un": "একটা", "urbano": "শহুরে" }
       "La vida urbana es rápida.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শহরের জীবন খুব ছুটন্ত।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vida": "জীবন", "urbana": "শহুরে" }
   "es-1908":
+    native: "ইউরোপ"
+    notes:
+      "n1": "Europa মানে ইউরোপ, একটা মহাদেশ। স্প্যানিশ চলে স্পেনে, ইউরোপের বাকি বেশির ভাগ দেশে নয়।"
+    bases: { "Europa": "ইউরোপ" }
     examples:
       "Europa es un continente.":
-        bases: { "un": "একটা" }
+        native: "ইউরোপ একটা মহাদেশ।"
+        bases: { "Europa": "ইউরোপ", "un": "একটা" }
       "Viajo a Europa en verano.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে" }
+        native: "আমি গরমকালে ইউরোপ যাই।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "Europa": "ইউরোপ", "en": "মধ্যে" }
   "es-1909":
     native: "আমেরিকা মহাদেশ"
+    notes:
+      "n1": "América মানে উত্তর আর দক্ষিণ আমেরিকা। লাতিন আমেরিকায় স্প্যানিশ খুব চলে।"
     bases: { "América": "আমেরিকা মহাদেশ" }
     examples:
       "América es muy grande.":
         native: "আমেরিকা মহাদেশ খুব বড়।"
         bases: { "América": "আমেরিকা মহাদেশ" }
       "Muchos países de América hablan español.":
+        native: "আমেরিকা মহাদেশের অনেক দেশে স্প্যানিশ চলে।"
         bases: { "de": "-এর, -র", "América": "আমেরিকা মহাদেশ" }
   "es-1910":
+    native: "স্পেন"
+    notes: { "n1": "España মানে স্পেন, ইউরোপে, স্প্যানিশের জন্ম এখানেই।" }
+    bases: { "España": "স্পেন" }
     examples:
       "Vivo en España.":
-        bases: { "en": "মধ্যে" }
+        native: "আমি স্পেনে থাকি।"
+        bases: { "en": "মধ্যে", "España": "স্পেন" }
       "España es un país europeo.":
-        bases: { "un": "একটা" }
+        native: "স্পেন ইউরোপের একটা দেশ।"
+        bases: { "España": "স্পেন", "un": "একটা", "europeo": "ইউরোপীয়" }
   "es-1911":
+    native: "মেক্সিকো"
+    notes:
+      "n1": "México মানে মেক্সিকো, উত্তর আমেরিকায়, অনেক লোক স্প্যানিশ বলে।"
+    bases: { "México": "মেক্সিকো" }
     examples:
       "México es un país grande.":
-        bases: { "un": "একটা" }
+        native: "মেক্সিকো বড় দেশ।"
+        bases: { "México": "মেক্সিকো", "un": "একটা" }
       "Viajamos a México en invierno.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে" }
+        native: "আমরা শীতকালে মেক্সিকো যাই।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "México": "মেক্সিকো", "en": "মধ্যে" }
   "es-1912":
+    native: "আর্জেন্টিনা"
+    notes: { "n1": "Argentina দক্ষিণ আমেরিকায়, রাজধানী বুয়েনোস আইরেস।" }
+    bases: { "Argentina": "আর্জেন্টিনা" }
     examples:
       "Argentina tiene una capital grande.":
-        bases: { "una": "একটা" }
+        native: "আর্জেন্টিনার রাজধানী বড়।"
+        bases: { "Argentina": "আর্জেন্টিনা", "una": "একটা" }
       "Mi amiga es de Argentina.":
-        bases: { "de": "-এর, -র" }
+        native: "আমার বান্ধবী আর্জেন্টিনার।"
+        bases: { "amiga": "বান্ধবী", "de": "-এর, -র", "Argentina": "আর্জেন্টিনা" }
   "es-1913":
+    native: "কলম্বিয়া"
+    notes: { "n1": "Colombia দক্ষিণ আমেরিকার উত্তর-পশ্চিমে, রাজধানী বোগোতা।" }
+    bases: { "Colombia": "কলম্বিয়া" }
     examples:
       "Colombia es un país bonito.":
-        bases: { "un": "একটা" }
+        native: "কলম্বিয়া সুন্দর দেশ।"
+        bases: { "Colombia": "কলম্বিয়া", "un": "একটা" }
       "Bogotá es la capital de Colombia.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "বোগোতা কলম্বিয়ার রাজধানী।"
+        bases: { "Bogotá": "বোগোতা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Colombia": "কলম্বিয়া" }
   "es-1914":
+    native: "পেরু"
+    notes: { "n1": "Perú মানে পেরু, দক্ষিণ আমেরিকায়, রাজধানী লিমা।" }
+    bases: { "Perú": "পেরু" }
     examples:
+      "Perú tiene montañas altas.":
+        native: "পেরুতে উঁচু উঁচু পাহাড় আছে।"
+        bases: { "Perú": "পেরু" }
       "Lima está en Perú.":
-        bases: { "en": "মধ্যে" }
+        native: "লিমা পেরুতে।"
+        bases: { "Lima": "লিমা", "en": "মধ্যে", "Perú": "পেরু" }
   "es-1915":
+    native: "চিলি"
+    notes: { "n1": "Chile দক্ষিণ আমেরিকার প্রশান্ত মহাসাগরের দিকের লম্বা দেশ।" }
+    bases: { "Chile": "চিলি" }
     examples:
+      "Chile es muy largo.":
+        native: "চিলি খুব লম্বা।"
+        bases: { "Chile": "চিলি" }
       "Santiago es la capital de Chile.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "সান্তিয়াগো চিলির রাজধানী।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Chile": "চিলি" }
   "es-1916":
+    native: "কিউবা"
+    notes: { "n1": "Cuba ক্যারিবিয়ানের দ্বীপ, রাজধানী হাভানা।" }
+    bases: { "Cuba": "কিউবা" }
     examples:
       "Cuba es una isla.":
-        bases: { "una": "একটা" }
+        native: "কিউবা একটা দ্বীপ।"
+        bases: { "Cuba": "কিউবা", "una": "একটা" }
       "La playa de Cuba es preciosa.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "কিউবার সমুদ্রতীর অপূর্ব।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Cuba": "কিউবা", "preciosa": "অপূর্ব; খুব সুন্দর" }
   "es-1917":
+    native: "ভেনেজুয়েলা"
+    notes: { "n1": "Venezuela দক্ষিণ আমেরিকার উত্তরে, ক্যারিবিয়ান উপকূলে।" }
+    bases: { "Venezuela": "ভেনেজুয়েলা" }
     examples:
+      "Venezuela tiene playas bonitas.":
+        native: "ভেনেজুয়েলায় সুন্দর সব সমুদ্রতীর আছে।"
+        bases: { "Venezuela": "ভেনেজুয়েলা" }
       "Mi tío trabaja en Venezuela.":
-        bases: { "en": "মধ্যে" }
+        native: "আমার কাকা ভেনেজুয়েলায় কাজ করেন।"
+        bases: { "en": "মধ্যে", "Venezuela": "ভেনেজুয়েলা" }
   "es-1918":
+    native: "ইকুয়েডর"
+    notes: { "n1": "Ecuador দক্ষিণ আমেরিকায় বিষুবরেখার ওপর, রাজধানী কিতো।" }
+    bases: { "Ecuador": "ইকুয়েডর" }
     examples:
       "Ecuador está en América.":
-        bases: { "en": "মধ্যে" }
+        native: "ইকুয়েডর আমেরিকা মহাদেশে।"
+        bases: { "Ecuador": "ইকুয়েডর", "en": "মধ্যে", "América": "আমেরিকা (মহাদেশ)" }
       "Quito es la capital de Ecuador.":
-        bases: { "Quito": "সরানো; খোলা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "কিতো ইকুয়েডরের রাজধানী।"
+        bases: { "Quito": "সরানো; খোলা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Ecuador": "ইকুয়েডর" }
   "es-1919":
     native: "মাদ্রিদ"
+    notes: { "n1": "Madrid স্পেনের রাজধানী আর সবচেয়ে বড় শহর।" }
     bases: { "Madrid": "মাদ্রিদ" }
     examples:
       "Madrid es una ciudad grande.":
+        native: "মাদ্রিদ বড় শহর।"
         bases: { "Madrid": "মাদ্রিদ", "una": "একটা" }
       "Vivo en Madrid desde hace un año.":
+        native: "আমি এক বছর ধরে মাদ্রিদে থাকি।"
         bases: { "en": "মধ্যে", "Madrid": "মাদ্রিদ", "desde": "থেকে", "un": "একটা" }
   "es-1920":
+    native: "বার্সেলোনা"
+    notes: { "n1": "Barcelona স্পেনের উত্তর-পূর্ব উপকূলের শহর।" }
+    bases: { "Barcelona": "বার্সেলোনা" }
     examples:
       "Barcelona está en la costa.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বার্সেলোনা উপকূলে।"
+        bases: { "Barcelona": "বার্সেলোনা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Barcelona es muy bonita.":
+        native: "বার্সেলোনা খুব সুন্দর।"
+        bases: { "Barcelona": "বার্সেলোনা" }
   "es-1921":
+    native: "সেভিয়া"
+    notes:
+      "n1": "Sevilla মানে সেভিয়া, স্পেনের দক্ষিণের শহর, গরমকালে খুব গরম।"
+    bases: { "Sevilla": "সেভিয়া" }
     examples:
       "Sevilla está en el sur de España.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "সেভিয়া স্পেনের দক্ষিণে।"
+        bases: { "Sevilla": "সেভিয়া", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
       "Sevilla es muy caliente en verano.":
-        bases: { "en": "মধ্যে" }
+        native: "গরমকালে সেভিয়া খুব গরম।"
+        bases: { "Sevilla": "সেভিয়া", "en": "মধ্যে" }
   "es-1922":
+    native: "তোলেদো"
+    notes: { "n1": "Toledo মধ্য স্পেনের পুরোনো শহর, নদীর ওপরে টিলায়।" }
+    bases: { "Toledo": "তোলেদো" }
     examples:
       "Toledo es una ciudad antigua.":
-        bases: { "una": "একটা" }
+        native: "তোলেদো পুরোনো শহর।"
+        bases: { "Toledo": "তোলেদো", "una": "একটা" }
       "Toledo está en el centro de España.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা", "de": "-এর, -র" }
+        native: "তোলেদো স্পেনের মাঝখানে।"
+        bases: { "Toledo": "তোলেদো", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা", "de": "-এর, -র" }
   "es-1923":
+    native: "গ্রানাদা"
+    notes: { "n1": "Granada স্পেনের দক্ষিণে পাহাড়ের নিচের শহর।" }
+    bases: { "Granada": "গ্রানাদা" }
     examples:
       "Granada es una ciudad bonita.":
-        bases: { "una": "একটা" }
+        native: "গ্রানাদা সুন্দর শহর।"
+        bases: { "Granada": "গ্রানাদা", "una": "একটা" }
       "Visitamos Granada en otoño.":
-        bases: { "en": "মধ্যে" }
+        native: "আমরা শরতে গ্রানাদা যাই।"
+        bases: { "Granada": "গ্রানাদা", "en": "মধ্যে" }
   "es-1924":
+    native: "বিলবাও"
+    notes: { "n1": "Bilbao স্পেনের উত্তরে, বাস্ক অঞ্চলের শহর।" }
+    bases: { "Bilbao": "বিলবাও" }
     examples:
       "Bilbao está en el norte.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বিলবাও উত্তরে।"
+        bases: { "Bilbao": "বিলবাও", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Bilbao es un puerto importante.":
-        bases: { "un": "একটা" }
+        native: "বিলবাও গুরুত্বপূর্ণ বন্দর।"
+        bases: { "Bilbao": "বিলবাও", "un": "একটা", "puerto": "বন্দর" }
   "es-1925":
+    native: "সান্তিয়াগো"
+    notes:
+      "n1": "Santiago চিলির রাজধানী, আবার স্পেনের উত্তর-পশ্চিমের একটা শহরও।"
+    bases: { "Santiago": "সান্তিয়াগো" }
     examples:
       "Santiago es la capital de Chile.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "সান্তিয়াগো চিলির রাজধানী।"
+        bases: { "Santiago": "সান্তিয়াগো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
       "Santiago tiene una catedral famosa.":
-        bases: { "una": "একটা" }
+        native: "সান্তিয়াগোয় একটা বিখ্যাত ক্যাথিড্রাল আছে।"
+        bases: { "Santiago": "সান্তিয়াগো", "una": "একটা", "famosa": "বিখ্যাত" }

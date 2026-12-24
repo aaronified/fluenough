@@ -3,12 +3,21 @@ id: "es-bn-grammar-preterite-imperfect"
 kind: "layer"
 core: "es-grammar-preterite-imperfect"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "preterite আর imperfecto একসঙ্গে"
+description: "দুটো অতীত কাল, দুটো কাজ। imperfecto হলো পটভূমি আর অভ্যাস: llovía, বৃষ্টি পড়ছিল। preterite হলো যে ঘটনা ঘটে শেষ হয়ে গেছে: llegó, ও এল। দুটো মিলে গল্প বলে: llovía cuando llegó, ও যখন এল তখন বৃষ্টি পড়ছিল। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "একই ক্রিয়া: imperfecto না preterite"
+  slot_name: "কাল"
   prompt: "{lemma} ({gloss}): {slot}"
+  slots:
+    "imperfecto": "imperfecto: পটভূমি, অভ্যাস, বা সব কেমন ছিল"
+    "indefinido": "preterite: একটা শেষ হয়ে যাওয়া ঘটনা"
   entries:
     "tener": "(কারও) থাকা"
+    "estar": "থাকা; হওয়া (জায়গা, অবস্থা)"
+    "ser": "হওয়া"
     "hablar": "কথা বলা"
     "llegar": "পৌঁছনো"
     "dormir": "ঘুমোনো"
@@ -16,3 +25,4 @@ pattern:
     "vivir": "থাকা; বাঁচা"
     "trabajar": "কাজ করা"
     "comer": "খাওয়া"
+  notes: "যা চলছিল, যা সাধারণত হতো আর সব যেমন ছিল, তার জন্য imperfecto। যে একটা ঘটনা শুরু হয়ে শেষ হয়ে গেছে তার জন্য preterite। গল্পে imperfecto পরিবেশটা আঁকে আর preterite গল্প এগিয়ে নেয়: llovía cuando llegó el tren, ট্রেন যখন এল তখন বৃষ্টি পড়ছিল। কিছু ক্রিয়ার মানে বদলে যায়: tener imperfecto-তে 'থাকা' আর preterite-এ 'হওয়া, পাওয়া' (tuvo un problema, ওর একটা সমস্যা হলো); conocer আর saber-ও এভাবেই বদলায়।"

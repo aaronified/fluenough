@@ -3,239 +3,443 @@ id: "es-hi-health"
 kind: "layer"
 core: "es-health"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सेहत और फ़िटनेस"
+description: "सेहत और शरीर के शब्द: क्लिनिक और नर्स, फेफड़े और हड्डियाँ, खाना और पोषण, तनाव और आराम, ट्रेनर और ट्रेनिंग, और आराम करना, थकना, वज़न बढ़ना और घटना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1938":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नर्स (पुरुष)"
+    notes:
+      "n1": "el enfermero यानी पुरुष नर्स, जो मरीज़ों की देखभाल करता है। स्त्रीलिंग la enfermera है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "enfermero": "नर्स (पुरुष)" }
     examples:
       "El enfermero me toma la tensión.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "नर्स मेरा ब्लड प्रेशर नापता है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "enfermero": "नर्स (पुरुष)"
+          "me": "मुझे; मुझको"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Hay un enfermero en la clínica.":
-        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "क्लिनिक में एक नर्स है।"
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "enfermero": "नर्स (पुरुष)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1939":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "क्लिनिक"
+    notes:
+      "n1": "la clínica यानी छोटा अस्पताल, उन मरीज़ों के लिए जो भर्ती नहीं हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "clínica": "क्लिनिक" }
     examples:
       "La clínica está cerca de casa.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "क्लिनिक घर के पास है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "clínica": "क्लिनिक", "de": "का" }
       "Tengo una cita en la clínica.":
-        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "क्लिनिक में मेरा अपॉइंटमेंट है।"
+        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "clínica": "क्लिनिक" }
   "es-1940":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "थकान"
+    notes: { "n1": "el cansancio यानी थकान, जब ताक़त न बचे। क्रिया cansarse है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cansancio": "थकान" }
     examples:
+      "Siento mucho cansancio.":
+        native: "मुझे बहुत थकान लग रही है।"
+        bases: { "cansancio": "थकान" }
       "El cansancio es normal después del trabajo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "normal": "सामान्य; आम", "del": "का" }
+        native: "काम के बाद थकान आम बात है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cansancio": "थकान", "normal": "सामान्य; आम", "del": "का" }
   "es-1941":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ताक़त; एनर्जी"
+    notes:
+      "n1": "la energía यानी काम करने की ताक़त। tener energía यानी ताक़त होना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "energía": "ताक़त; एनर्जी" }
     examples:
+      "Tengo mucha energía hoy.":
+        native: "आज मुझमें बहुत एनर्जी है।"
+        bases: { "energía": "ताक़त; एनर्जी" }
       "La energía del sol es limpia.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
+        native: "सूरज की ऊर्जा साफ़ है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "energía": "ताक़त; एनर्जी", "del": "का" }
   "es-1942":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "तनाव; स्ट्रेस"
+    notes: { "n1": "el estrés यानी तनाव, बहुत दबाव का एहसास।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "estrés": "तनाव; स्ट्रेस" }
     examples:
       "El estrés es malo para la salud.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "तनाव सेहत के लिए बुरा है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "estrés": "तनाव; स्ट्रेस"
+          "para": "के लिए"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Tengo estrés por el trabajo.":
-        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "काम की वजह से मुझे तनाव है।"
+        bases: { "estrés": "तनाव; स्ट्रेस", "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1943":
+    native: "आराम करना; रिलैक्स करना"
+    notes:
+      "n1": "relajarse यानी आराम करना, शांत होना। yo वाला रूप me relajo है।"
+    bases: { "relajarse": "आराम करना; रिलैक्स करना" }
     examples:
       "Me relajo en el baño.":
-        bases: { "Me": "मुझे; मुझको", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं नहाते हुए रिलैक्स करता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "relajo": "आराम करना; रिलैक्स करना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Nos relajamos en el parque.":
-        bases: { "Nos": "हमें; एक-दूसरे को", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम पार्क में आराम करते हैं।"
+        bases:
+          "Nos": "हमें; एक-दूसरे को"
+          "relajamos": "आराम करना; रिलैक्स करना"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
   "es-1944":
+    native: "निश्चिंत; शांत"
+    notes:
+      "n1": "relajado यानी शांत, बिना तनाव का। संज्ञा से मिलता है: relajada।"
+    bases: { "relajado": "निश्चिंत; शांत" }
     examples:
+      "Estoy muy relajado hoy.":
+        native: "आज मैं बहुत निश्चिंत हूँ।"
+        bases: { "relajado": "निश्चिंत; शांत" }
       "La familia está relajada.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "परिवार निश्चिंत है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "relajada": "निश्चिंत; शांत" }
   "es-1945":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पोषण"
+    notes: { "n1": "la nutrición यानी पोषण, सेहत के लिए ज़रूरी खाना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "nutrición": "पोषण" }
     examples:
       "La nutrición es importante para los niños.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "para": "के लिए", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "बच्चों के लिए पोषण ज़रूरी है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "nutrición": "पोषण"
+          "para": "के लिए"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
       "Estudio nutrición en la universidad.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं यूनिवर्सिटी में पोषण की पढ़ाई करता हूँ।"
+        bases: { "nutrición": "पोषण", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1946":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "विटामिन"
+    notes: { "n1": "la vitamina यानी विटामिन, जो फलों और सब्ज़ियों में होता है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "vitamina": "विटामिन" }
     examples:
       "La naranja tiene vitamina C.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "संतरे में विटामिन सी होता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vitamina": "विटामिन", "C": "सी (विटामिन का अक्षर)" }
       "Tomo una vitamina cada día.":
-        bases: { "una": "एक" }
+        native: "मैं रोज़ एक विटामिन लेता हूँ।"
+        bases: { "una": "एक", "vitamina": "विटामिन" }
   "es-1947":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कैलोरी"
+    notes:
+      "n1": "la caloría यानी कैलोरी, खाने की ऊर्जा की इकाई। बहुवचन calorías।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "caloría": "कैलोरी" }
     examples:
       "Este pastel tiene muchas calorías.":
-        bases: { "Este": "यह" }
+        native: "इस केक में बहुत कैलोरी है।"
+        bases: { "calorías": "कैलोरी", "Este": "यह" }
       "Cuento las calorías de la comida.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं खाने की कैलोरी गिनता हूँ।"
+        bases:
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "calorías": "कैलोरी"
+          "de": "का"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-1948":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "खान-पान"
+    notes: { "n1": "la alimentación यानी कोई कैसे और क्या खाता है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "alimentación": "खान-पान" }
     examples:
       "Una buena alimentación es importante.":
-        bases: { "Una": "एक" }
+        native: "अच्छा खान-पान ज़रूरी है।"
+        bases: { "Una": "एक", "alimentación": "खान-पान" }
       "La alimentación de los niños es sana.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "बच्चों का खान-पान सेहतमंद है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "alimentación": "खान-पान"
+          "de": "का"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
   "es-1949":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "खाने की चीज़"
+    notes: { "n1": "el alimento यानी खाने की एक चीज़।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "alimento": "खाने की चीज़" }
     examples:
       "El pan es un alimento básico.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        native: "ब्रेड खाने की बुनियादी चीज़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक", "alimento": "खाने की चीज़", "básico": "बुनियादी" }
       "Los alimentos frescos son mejores.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "mejores": "बेहतर" }
+        native: "ताज़ी चीज़ें बेहतर होती हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "alimentos": "खाने की चीज़", "mejores": "बेहतर", "frescos": "ताज़ा" }
   "es-1950":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "प्रोटीन"
+    notes:
+      "n1": "la proteína यानी प्रोटीन, जो मांस, मछली, अंडे और दालों में होता है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "proteína": "प्रोटीन" }
     examples:
       "El pollo tiene mucha proteína.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चिकन में बहुत प्रोटीन होता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "proteína": "प्रोटीन" }
       "Las proteínas son buenas para los músculos.":
+        native: "प्रोटीन मांसपेशियों के लिए अच्छा है।"
         bases:
           "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "proteínas": "प्रोटीन"
           "para": "के लिए"
           "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
   "es-1951":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "चर्बी"
+    notes:
+      "n1": "la grasa यानी चर्बी, खाने में या शरीर में। चिकनाई को भी grasa कहते हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "grasa": "चर्बी" }
     examples:
       "Esta carne tiene mucha grasa.":
-        bases: { "Esta": "यह" }
+        native: "इस मांस में बहुत चर्बी है।"
+        bases: { "Esta": "यह", "grasa": "चर्बी" }
       "Evito la grasa en la comida.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "मैं खाने में चिकनाई से बचता हूँ।"
+        bases: { "Evito": "बचना (किसी चीज़ से)", "la": "(स्त्रीलिंग का आर्टिकल)", "grasa": "चर्बी", "en": "में" }
   "es-1952":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "आदत"
+    notes: { "n1": "el hábito यानी आदत, जो काम बार-बार करते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "hábito": "आदत" }
     examples:
       "Tengo el hábito de caminar.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "मुझे पैदल चलने की आदत है।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "hábito": "आदत", "de": "का" }
       "Un buen hábito es dormir ocho horas.":
-        bases: { "Un": "एक" }
+        native: "आठ घंटे सोना अच्छी आदत है।"
+        bases: { "Un": "एक", "hábito": "आदत" }
   "es-1953":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "रिवाज; आदत"
+    notes: { "n1": "la costumbre यानी रिवाज, या रोज़ की ज़िंदगी की आदत।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "costumbre": "रिवाज; आदत" }
     examples:
       "Es una costumbre sana.":
-        bases: { "una": "एक" }
+        native: "यह सेहतमंद आदत है।"
+        bases: { "una": "एक", "costumbre": "रिवाज; आदत" }
       "Por costumbre, me levanto temprano.":
-        bases: { "Por": "के लिए", "me": "मुझे; मुझको" }
+        native: "आदत है, इसलिए मैं जल्दी उठता हूँ।"
+        bases: { "Por": "के लिए", "costumbre": "रिवाज; आदत", "me": "मुझे; मुझको" }
   "es-1954":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "तंदुरुस्ती; सुकून"
+    notes: { "n1": "el bienestar यानी शरीर और मन से अच्छा महसूस करना।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "bienestar": "तंदुरुस्ती; सुकून" }
     examples:
       "El deporte da bienestar.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "खेलकूद से शरीर और मन अच्छे रहते हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "bienestar": "तंदुरुस्ती; सुकून" }
       "Busco el bienestar en el campo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "मैं गाँव में सुकून ढूँढता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "bienestar": "तंदुरुस्ती; सुकून", "en": "में" }
   "es-1955":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मालिश"
+    notes: { "n1": "el masaje यानी मालिश, शरीर को दबाकर आराम देना।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "masaje": "मालिश" }
     examples:
       "Quiero un masaje en la espalda.":
-        bases: { "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुझे पीठ की मालिश चाहिए।"
+        bases: { "un": "एक", "masaje": "मालिश", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El masaje es muy relajante.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "relajante": "सुकून देने वाला" }
+        native: "मालिश से बहुत आराम मिलता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "masaje": "मालिश", "relajante": "सुकून देने वाला" }
   "es-1956":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "फेफड़ा"
+    notes: { "n1": "el pulmón यानी फेफड़ा। बहुवचन pulmones।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pulmón": "फेफड़ा" }
     examples:
       "Los pulmones respiran el aire.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)", "aire": "हवा" }
+        native: "फेफड़े हवा खींचते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "pulmones": "फेफड़ा", "el": "(पुल्लिंग का आर्टिकल)", "aire": "हवा" }
       "Tengo un problema en el pulmón.":
-        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरे फेफड़े में तकलीफ़ है।"
+        bases: { "un": "एक", "problema": "दिक़्क़त; समस्या", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "pulmón": "फेफड़ा" }
   "es-1957":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "हड्डी"
+    notes: { "n1": "el hueso यानी शरीर की हड्डी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "hueso": "हड्डी" }
     examples:
       "Me rompí un hueso del brazo.":
-        bases: { "Me": "मुझे; मुझको", "un": "एक", "del": "का" }
+        native: "मेरी बाँह की हड्डी टूट गई।"
+        bases: { "Me": "मुझे; मुझको", "un": "एक", "hueso": "हड्डी", "del": "का" }
       "Los huesos son fuertes.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "हड्डियाँ मज़बूत होती हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "huesos": "हड्डी" }
   "es-1958":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मांसपेशी"
+    notes: { "n1": "el músculo यानी मांसपेशी, जो शरीर को हिलाती है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "músculo": "मांसपेशी" }
     examples:
       "Tengo un músculo de la pierna dolorido.":
-        bases: { "un": "एक", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरी टाँग की एक मांसपेशी दुख रही है।"
+        bases: { "un": "एक", "músculo": "मांसपेशी", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)", "dolorido": "दुखता हुआ" }
       "El ejercicio fortalece los músculos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
-  "es-1959":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-    examples:
-      "El entrenador llega a las siete.":
+        native: "कसरत से मांसपेशियाँ मज़बूत होती हैं।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "fortalece": "मज़बूत करना"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "músculos": "मांसपेशी"
+  "es-1959":
+    native: "ट्रेनर; कोच"
+    notes:
+      "n1": "el entrenador यानी खेल सिखाने वाला कोच या ट्रेनर। स्त्रीलिंग la entrenadora है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "entrenador": "ट्रेनर; कोच" }
+    examples:
+      "El entrenador llega a las siete.":
+        native: "ट्रेनर सात बजे आता है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "entrenador": "ट्रेनर; कोच"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "Mi entrenador es muy amable.":
-        bases: { "amable": "दयालु" }
+        native: "मेरे कोच बहुत अच्छे हैं।"
+        bases: { "entrenador": "ट्रेनर; कोच", "amable": "दयालु" }
   "es-1960":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ट्रेनिंग"
+    notes: { "n1": "el entrenamiento यानी ट्रेनिंग, खेल का नियमित अभ्यास।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "entrenamiento": "ट्रेनिंग" }
     examples:
       "El entrenamiento es los martes.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "ट्रेनिंग मंगलवार को होती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "entrenamiento": "ट्रेनिंग", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
       "Hago un entrenamiento de media hora.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मैं आधे घंटे की ट्रेनिंग करता हूँ।"
+        bases: { "un": "एक", "entrenamiento": "ट्रेनिंग", "de": "का" }
   "es-1961":
     native: "प्रैक्टिस करना; ट्रेनिंग करना"
+    notes:
+      "n1": "entrenar यानी खेल या हुनर की ट्रेनिंग करना। संज्ञा entrenamiento है।"
     bases: { "entrenar": "प्रैक्टिस करना; ट्रेनिंग करना" }
     examples:
       "Entreno tres días a la semana.":
+        native: "मैं हफ़्ते में तीन दिन ट्रेनिंग करता हूँ।"
         bases:
           "Entreno": "प्रैक्टिस करना; ट्रेनिंग करना"
           "a": "को; (किसी जगह) की ओर"
           "la": "(स्त्रीलिंग का आर्टिकल)"
       "Entrenamos para la carrera.":
-        bases: { "Entrenamos": "प्रैक्टिस करना; ट्रेनिंग करना", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम दौड़ के लिए ट्रेनिंग करते हैं।"
+        bases:
+          "Entrenamos": "प्रैक्टिस करना; ट्रेनिंग करना"
+          "para": "के लिए"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "carrera": "दौड़"
   "es-1962":
+    native: "थकना"
+    notes: { "n1": "cansarse यानी थकना। yo वाला रूप me canso है।" }
+    bases: { "cansarse": "थकना" }
     examples:
       "Me canso mucho en el gimnasio.":
-        bases: { "Me": "मुझे; मुझको", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "जिम में मैं बहुत थक जाता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "canso": "थकना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Mi padre se cansa pronto.":
-        bases: { "se": "ख़ुद को" }
+        native: "मेरे पिता जल्दी थक जाते हैं।"
+        bases: { "se": "ख़ुद को", "cansa": "थकना" }
   "es-1963":
+    native: "वज़न घटाना; दुबला होना"
+    notes: { "n1": "adelgazar यानी वज़न घटना, दुबला होना। उलटा engordar है।" }
+    bases: { "adelgazar": "वज़न घटाना; दुबला होना" }
     examples:
       "Quiero adelgazar un poco.":
-        bases: { "un": "एक" }
+        native: "मैं थोड़ा वज़न घटाना चाहता हूँ।"
+        bases: { "adelgazar": "वज़न घटाना; दुबला होना", "un": "एक" }
       "Adelgazo con la dieta.":
-        bases: { "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "डाइट से मेरा वज़न घट रहा है।"
+        bases: { "Adelgazo": "वज़न घटाना; दुबला होना", "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1964":
+    native: "वज़न बढ़ना; मोटा होना"
+    notes: { "n1": "engordar यानी वज़न बढ़ना, मोटा होना। उलटा adelgazar है।" }
+    bases: { "engordar": "वज़न बढ़ना; मोटा होना" }
     examples:
       "Engordo si como mucho.":
-        bases: { "si": "अगर" }
+        native: "ज़्यादा खाऊँ तो मेरा वज़न बढ़ता है।"
+        bases: { "Engordo": "वज़न बढ़ना; मोटा होना", "si": "अगर" }
       "Los niños engordan en invierno.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में" }
+        native: "सर्दियों में बच्चों का वज़न बढ़ता है।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "engordan": "वज़न बढ़ना; मोटा होना", "en": "में" }
+  "es-1965":
+    native: "सेहतमंद; तंदुरुस्त"
+    notes:
+      "n1": "sano यानी सेहतमंद। संज्ञा से मिलता है: sana। उलटा enfermo है।"
+    bases: { "sano": "सेहतमंद; तंदुरुस्त" }
+    examples:
+      "Quiero comer sano.":
+        native: "मैं सेहतमंद खाना चाहता हूँ।"
+        bases: { "sano": "सेहतमंद; तंदुरुस्त" }
+      "Mi hermana es sana y fuerte.":
+        native: "मेरी बहन तंदुरुस्त और मज़बूत है।"
+        bases: { "sana": "सेहतमंद; तंदुरुस्त" }
   "es-1966":
+    native: "बैठे-बैठे वाला; कम चलने-फिरने वाला"
+    notes:
+      "n1": "sedentario यानी जिसमें चलना-फिरना कम हो। संज्ञा से मिलता है: sedentaria।"
+    bases: { "sedentario": "बैठे-बैठे वाला; कम चलने-फिरने वाला" }
     examples:
       "Llevo una vida sedentaria.":
-        bases: { "una": "एक" }
+        native: "मेरा चलना-फिरना कम होता है।"
+        bases: { "una": "एक", "vida": "जीवन; ज़िंदगी", "sedentaria": "बैठे-बैठे वाला; कम चलने-फिरने वाला" }
       "El trabajo es sedentario.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "काम बैठे-बैठे का है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sedentario": "बैठे-बैठे वाला; कम चलने-फिरने वाला" }
   "es-1967":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "साँस (लेना)"
+    notes: { "n1": "la respiración यानी साँस लेना और छोड़ना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "respiración": "साँस (लेना)" }
     examples:
       "La respiración es lenta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "साँस धीमी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "respiración": "साँस (लेना)" }
       "Hago ejercicios de respiración.":
-        bases: { "de": "का" }
+        native: "मैं साँस के व्यायाम करता हूँ।"
+        bases: { "de": "का", "respiración": "साँस (लेना)" }
   "es-1968":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "लय; रफ़्तार"
+    notes: { "n1": "el ritmo यानी लय, या किसी काम की रफ़्तार।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ritmo": "लय; रफ़्तार" }
     examples:
       "El ritmo del corazón es rápido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
+        native: "दिल की धड़कन तेज़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ritmo": "लय; रफ़्तार", "del": "का" }
       "Camino a un ritmo tranquilo.":
-        bases: { "a": "को; (किसी जगह) की ओर", "un": "एक" }
+        native: "मैं आराम से चलता हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "un": "एक", "ritmo": "लय; रफ़्तार" }
   "es-1969":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बैठने-खड़े होने का ढंग"
+    notes: { "n1": "la postura यानी बैठते या खड़े होते समय शरीर रखने का ढंग।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "postura": "बैठने-खड़े होने का ढंग" }
     examples:
       "Tengo una buena postura al sentarme.":
-        bases: { "una": "एक", "al": "की ओर; को (a + el)" }
+        native: "मैं सीधा होकर बैठता हूँ।"
+        bases: { "una": "एक", "postura": "बैठने-खड़े होने का ढंग", "al": "की ओर; को (a + el)" }
       "La postura es importante para la espalda.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "para": "के लिए" }
+        native: "पीठ के लिए बैठने का सही ढंग ज़रूरी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "postura": "बैठने-खड़े होने का ढंग", "para": "के लिए" }
   "es-1970":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "थकावट"
+    notes: { "n1": "la fatiga यानी गहरी थकावट, जो आराम से नहीं जाती।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "fatiga": "थकावट" }
     examples:
       "Siento fatiga después del viaje.":
-        bases: { "del": "का" }
+        native: "सफ़र के बाद मुझे थकावट लगती है।"
+        bases: { "fatiga": "थकावट", "del": "का" }
       "La fatiga es un síntoma.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
+        native: "थकावट एक लक्षण है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "fatiga": "थकावट", "un": "एक" }
   "es-1971":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पसीना"
+    notes:
+      "n1": "el sudor यानी पसीना, गरमी या मेहनत में त्वचा से निकलने वाला पानी।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "sudor": "पसीना" }
     examples:
       "El sudor cae por la frente.":
+        native: "माथे से पसीना टपकता है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "sudor": "पसीना"
           "cae": "गिरना; पड़ना"
           "por": "के लिए"
           "la": "(स्त्रीलिंग का आर्टिकल)"
       "Tengo sudor en la espalda.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरी पीठ पर पसीना है।"
+        bases: { "sudor": "पसीना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }

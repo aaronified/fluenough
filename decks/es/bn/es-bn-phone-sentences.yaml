@@ -3,18 +3,55 @@ id: "es-bn-phone-sentences"
 kind: "layer"
 core: "es-phone-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: ফোন"
+description: "ফোন আর মেসেজ নিয়ে ছটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1678":
+    notes:
+      "n1": "contestar মানে উত্তর দেওয়া বা ফোন ধরা, ইংরেজির contest নয়: contesto, আমি উত্তর দিই।"
+    native: "একটা ফোন আসে আর আমি ধরি।"
     bases: { "una": "একটা" }
+    confusables:
+      "llamar": { "why": "llamar মানে কল করা, যে ফোন করে তার কাজ।" }
+      "colgar": { "why": "colgar মানে ফোন রাখা, কলের শেষ।" }
   "es-1679":
+    notes:
+      "n1": "envío-তে í-র ওপর চিহ্ন, কারণ জোর ওখানেই, আর enviar-এ জোর শেষ অংশে।"
+    native: "আমি ছবিটা দিয়ে একটা মেসেজ পাঠাই।"
     bases: { "un": "একটা", "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "correo": { "why": "correo মানে ইমেল, লেখা লম্বা বার্তা।" }
+      "llamada": { "why": "llamada মানে ফোন কল, বলা, লেখা নয়।" }
   "es-1680":
+    notes:
+      "n1": "বদলাতে পারে এমন অবস্থার জন্য estar: está casi vacía, প্রায় খালি।"
+    native: "ব্যাটারি প্রায় শেষ।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "cargador": { "why": "cargador মানে চার্জার, যা প্লাগে লাগায়।" }
+      "apagar": { "why": "apagar মানে 'বন্ধ করা', 'চার্জ দেওয়া' নয়।" }
   "es-1681":
+    notes:
+      "n1": "একটা হোক বা অনেক, hay একই থাকে; no hay señal মানে সিগন্যাল নেই।"
+    native: "সিগন্যাল নেই আর কানেকশনটা স্লো।"
     bases: { "hay": "থাকা (আছে)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "internet": { "why": "internet মানে ইন্টারনেটই, গোটা পরিষেবাটা।" }
+      "wifi": { "why": "wifi মানে বাড়ির ভেতরের কানেকশন।" }
   "es-1682":
+    notes:
+      "n1": "borro আর apago হলো বর্তমানের yo রূপ, যেখানে -ar-এর জায়গায় -o বসে: আমি ডিলিট করি, আমি বন্ধ করি।"
+    native: "আমি ভিডিওটা ডিলিট করি আর স্ক্রিন বন্ধ করি।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "encender": { "why": "encender মানে চালু করা, apagar-এর উলটো।" }
+      "descargar": { "why": "descargar মানে ডাউনলোড করা, ডিলিটের উলটো।" }
   "es-1683":
+    notes: { "n1": "de আর el মিলে হয় del: del correo, ইমেলের।" }
+    native: "আমি ইমেলের পাসওয়ার্ড ভুলে যাই।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
+    confusables:
+      "perfil": { "why": "perfil মানে 'প্রোফাইল', 'পাসওয়ার্ড' নয়।" }
+      "usuario": { "why": "usuario মানে ইউজার, যার অ্যাকাউন্ট।" }

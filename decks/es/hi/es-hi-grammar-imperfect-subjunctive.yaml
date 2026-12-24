@@ -6,11 +6,14 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  slot_name: "इस्तेमाल"
   prompt: "{lemma} ({gloss}): {slot}"
   entries:
     "hablar": "बोलना"
     "tener": "(किसी के) पास होना"
+    "ser": "होना"
     "ir": "जाना"
     "hacer": "करना; बनाना"
+    "estar": "होना (जगह, हालत)"
     "comer": "खाना खाना"
     "vivir": "रहना; जीना"

@@ -3,21 +3,57 @@ id: "es-hi-workplace-sentences"
 kind: "layer"
 core: "es-workplace-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: काम की जगह"
+description: "काम और ऑफ़िस पर छह वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1883":
+    notes:
+      "n1": "empezar के मूल का e empiezo में ie हो जाता है, empezamos में नहीं।"
+    native: "मैं कॉन्ट्रैक्ट पर दस्तख़त करता हूँ और सोमवार से शुरू करता हूँ।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "nomina": { "why": "nómina यानी सैलरी स्लिप, हर महीने की तनख़्वाह।" }
+      "puesto": { "why": "puesto यानी पद, आपकी नौकरी की जगह।" }
   "es-1884":
+    notes: { "n1": "यहाँ presentar यानी रिपोर्ट पेश करना, किसी से मिलवाना नहीं।" }
+    native: "डायरेक्टर मीटिंग में रिपोर्ट पेश करते हैं।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "organizar": { "why": "organizar यानी मीटिंग का इंतज़ाम, उससे पहले।" }
+      "discutir": { "why": "discutir यानी रिपोर्ट पर चर्चा, उसके बाद।" }
   "es-1885":
+    notes:
+      "n1": "a tiempo parcial यानी पार्ट टाइम, और a tiempo completo यानी फ़ुल टाइम।"
+    native: "मैं कारख़ाने में पार्ट टाइम काम करता हूँ।"
     bases: { "a": "को; (किसी जगह) की ओर", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "tiempo": "समय" }
+    confusables:
+      "completo": { "why": "completo यानी पूरा, parcial का उलटा।" }
+      "taller": { "why": "taller यानी वर्कशॉप, काम की छोटी जगह।" }
   "es-1886":
-    bases: { "a": "को; (किसी जगह) की ओर" }
+    notes: { "n1": "jefa महिला बॉस के लिए है; पुल्लिंग jefe है।" }
+    native: "मेरी बॉस दो कर्मचारी रखती हैं।"
+    bases: { "jefa": "बॉस (महिला)", "a": "को; (किसी जगह) की ओर" }
+    confusables:
+      "despedir": { "why": "despedir यानी निकालना, काम पर रखने का उलटा।" }
+      "empresario": { "why": "empresario यानी कंपनी का मालिक, कारोबारी।" }
   "es-1887":
+    notes:
+      "n1": "negocio यानी कारोबार या दुकान, अंग्रेज़ी का negotiation नहीं, जो negociación है।"
+    native: "दुकान छह बजे बंद होती है।"
     bases:
       "El": "(पुल्लिंग का आर्टिकल)"
       "a": "को; (किसी जगह) की ओर"
       "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+    confusables:
+      "almacen": { "why": "almacén यानी गोदाम, माल रखने की जगह।" }
+      "compania": { "why": "compañía यानी बड़ी कंपनी।" }
   "es-1888":
+    notes:
+      "n1": "jubilarse -se वाली क्रिया है, रिटायर होना: me jubilo, मैं रिटायर होता हूँ।"
+    native: "मैं साठ साल में रिटायर होऊँगा।"
     bases: { "Me": "मुझे; मुझको", "a": "को; (किसी जगह) की ओर", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+    confusables:
+      "dimitir": { "why": "dimitir यानी इस्तीफ़ा देना, रिटायर होने से पहले।" }
+      "permiso": { "why": "permiso यानी छुट्टी या इजाज़त, थोड़े समय की।" }

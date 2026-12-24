@@ -3,18 +3,54 @@ id: "es-bn-geography-sentences"
 kind: "layer"
 core: "es-geography-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: ভূগোল"
+description: "দেশ, শহর আর ম্যাপ নিয়ে ছটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1926":
+    notes: { "n1": "কিছু কী তা ser দিয়ে বলে: la capital de España es Madrid।" }
+    native: "স্পেনের রাজধানী মাদ্রিদ।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+    confusables:
+      "pais": { "why": "país মানে গোটা দেশ, রাজধানী নয়।" }
+      "ciudad": { "why": "ciudad মানে শহর, দেশের চেয়ে ছোট।" }
   "es-1927":
-    bases: { "Hay": "থাকা (আছে)", "una": "একটা" }
+    notes:
+      "n1": "hay মানে 'আছে', একটা জিনিস হোক বা অনেক, তাই একবচন আর বহুবচন দুই রকম বিশেষ্যের আগে একই রূপ বসে।"
+    native: "ফ্রান্স আর স্পেনের মাঝে সীমান্ত আছে।"
+    bases: { "Hay": "থাকা (আছে)", "una": "একটা", "Francia": "ফ্রান্স" }
+    confusables:
+      "region": { "why": "región মানে দেশের একটা অংশ, দুটোর মাঝের সীমা নয়।" }
+      "zona": { "why": "zona মানে এলাকা, আরও সাধারণ শব্দ।" }
   "es-1928":
+    notes:
+      "n1": "কোথায় আছে তা estar দিয়ে বলে: está en el hemisferio sur, দক্ষিণ গোলার্ধে।"
+    native: "আর্জেন্টিনা দক্ষিণ গোলার্ধে।"
     bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "este": { "why": "este মানে পুব, দিক, গোলার্ধ নয়।" }
+      "mundo": { "why": "mundo মানে গোটা পৃথিবী, সবচেয়ে বড় কথা।" }
   "es-1929":
+    notes:
+      "n1": "cerca-র পরে বিশেষ্যের আগে de বসে: cerca de un pueblo, গ্রামের কাছে।"
+    native: "আমি গ্রামাঞ্চলে থাকি, একটা গ্রামের কাছে।"
     bases: { "en": "মধ্যে", "una": "একটা", "de": "-এর, -র", "un": "একটা" }
+    confusables:
+      "urbano": { "why": "urbano মানে শহরের, rural-এর উলটো।" }
+      "poblacion": { "why": "población মানে জনসংখ্যা, লোকের হিসেব।" }
   "es-1930":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+    notes: { "n1": "কিছু কী তা ser দিয়ে বলে, যেমন রাজধানী: Lima es la capital।" }
+    native: "লিমা পেরুর রাজধানী।"
+    bases: { "Lima": "লিমা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+    confusables:
+      "chile": { "why": "Chile অন্য দেশ, দক্ষিণে।" }
+      "colombia": { "why": "Colombia অন্য দেশ, উত্তরে।" }
   "es-1931":
+    notes:
+      "n1": "por কোনও জায়গা ঘুরে বা তার মধ্যে দিয়ে যাওয়া বোঝায়: por el mundo, পৃথিবী জুড়ে।"
+    native: "আমি বন্ধুদের সঙ্গে পৃথিবী ঘুরি।"
     bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
+    confusables:
+      "europa": { "why": "Europa একটা মহাদেশ, গোটা পৃথিবী নয়।" }
+      "habitante": { "why": "habitante মানে কোনও জায়গার বাসিন্দা।" }

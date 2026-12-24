@@ -3,210 +3,375 @@ id: "es-hi-workplace"
 kind: "layer"
 core: "es-workplace"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "काम की जगह"
+description: "नौकरी और ऑफ़िस के शब्द: कॉन्ट्रैक्ट और सैलरी स्लिप, प्रोजेक्ट और रिपोर्ट, बॉस और टीम, फ़ुल टाइम या पार्ट टाइम, और काम पर रखना, दस्तख़त करना, पेश करना और प्लान करना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1852":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कॉन्ट्रैक्ट; अनुबंध"
+    notes:
+      "n1": "el contrato यानी कॉन्ट्रैक्ट, जिस पर कर्मचारी और कंपनी दस्तख़त करते हैं। क्रिया contratar है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "contrato": "कॉन्ट्रैक्ट; अनुबंध" }
     examples:
       "Firmo el contrato hoy.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं आज कॉन्ट्रैक्ट पर दस्तख़त करूँगा।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "contrato": "कॉन्ट्रैक्ट; अनुबंध" }
       "El contrato es de un año.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "un": "एक" }
+        native: "कॉन्ट्रैक्ट एक साल का है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "contrato": "कॉन्ट्रैक्ट; अनुबंध", "de": "का", "un": "एक" }
   "es-1853":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "प्रोजेक्ट"
+    notes: { "n1": "el proyecto यानी प्रोजेक्ट, तय मक़सद और समय वाला काम।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "proyecto": "प्रोजेक्ट" }
     examples:
       "El proyecto es urgente.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "प्रोजेक्ट अर्जेंट है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "proyecto": "प्रोजेक्ट" }
       "Trabajo en un proyecto nuevo.":
-        bases: { "en": "में", "un": "एक" }
+        native: "मैं एक नए प्रोजेक्ट पर काम कर रहा हूँ।"
+        bases: { "en": "में", "un": "एक", "proyecto": "प्रोजेक्ट" }
   "es-1854":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "रिपोर्ट"
+    notes: { "n1": "el informe यानी काम या पढ़ाई पर लिखी रिपोर्ट।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "informe": "रिपोर्ट" }
     examples:
       "Escribo el informe para el jefe.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "para": "के लिए" }
+        native: "मैं बॉस के लिए रिपोर्ट लिखता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "informe": "रिपोर्ट", "para": "के लिए" }
       "El informe está listo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "रिपोर्ट तैयार है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "informe": "रिपोर्ट" }
   "es-1855":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "(अपना) ऑफ़िस; केबिन"
+    notes:
+      "n1": "el despacho यानी निजी ऑफ़िस, एक व्यक्ति या छोटी टीम का कमरा।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "despacho": "(अपना) ऑफ़िस; केबिन" }
     examples:
       "Mi despacho está en el segundo piso.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरा केबिन दूसरी मंज़िल पर है।"
+        bases: { "despacho": "(अपना) ऑफ़िस; केबिन", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "El despacho es pequeño.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "केबिन छोटा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "despacho": "(अपना) ऑफ़िस; केबिन" }
   "es-1856":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "डायरेक्टर; प्रमुख"
+    notes: { "n1": "el director यानी स्कूल, कंपनी या विभाग का प्रमुख।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "director": "डायरेक्टर; प्रमुख" }
     examples:
       "El director llega a las nueve.":
+        native: "डायरेक्टर नौ बजे आते हैं।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "director": "डायरेक्टर; प्रमुख"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "Hablo con el director.":
-        bases: { "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं डायरेक्टर से बात करता हूँ।"
+        bases: { "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)", "director": "डायरेक्टर; प्रमुख" }
   "es-1857":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मैनेजर"
+    notes: { "n1": "el gerente यानी दुकान, बैंक या कंपनी का मैनेजर।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "gerente": "मैनेजर" }
     examples:
       "La gerente es muy amable.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "amable": "दयालु" }
+        native: "मैनेजर बहुत अच्छे स्वभाव की हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "gerente": "मैनेजर", "amable": "दयालु" }
       "El gerente trabaja hoy.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैनेजर आज काम पर हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "gerente": "मैनेजर" }
   "es-1858":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "इजाज़त; छुट्टी"
+    notes: { "n1": "el permiso यानी कुछ करने की इजाज़त, या काम से छुट्टी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "permiso": "इजाज़त; छुट्टी" }
     examples:
       "Pido un permiso para salir.":
-        bases: { "un": "एक", "para": "के लिए" }
+        native: "मैं जाने की इजाज़त माँगता हूँ।"
+        bases: { "un": "एक", "permiso": "इजाज़त; छुट्टी", "para": "के लिए" }
       "Tengo permiso para faltar.":
-        bases: { "para": "के लिए", "faltar": "कम होना; न होना" }
+        native: "मुझे न आने की छुट्टी मिली है।"
+        bases: { "permiso": "इजाज़त; छुट्टी", "para": "के लिए", "faltar": "कम होना; न होना" }
   "es-1859":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "वर्कशॉप"
+    notes: { "n1": "el taller यानी वर्कशॉप, जहाँ चीज़ें बनती या ठीक होती हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "taller": "वर्कशॉप" }
     examples:
       "El taller está en la calle.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वर्कशॉप उसी सड़क पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "taller": "वर्कशॉप", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Trabajo en un taller de coches.":
-        bases: { "en": "में", "un": "एक", "de": "का" }
+        native: "मैं कार की वर्कशॉप में काम करता हूँ।"
+        bases: { "en": "में", "un": "एक", "taller": "वर्कशॉप", "de": "का" }
   "es-1860":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कारख़ाना; फ़ैक्टरी"
+    notes: { "n1": "la fábrica यानी कारख़ाना, जहाँ बहुत-सा माल बनता है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "fábrica": "कारख़ाना; फ़ैक्टरी" }
     examples:
       "Mi padre trabaja en una fábrica.":
-        bases: { "en": "में", "una": "एक" }
+        native: "मेरे पिता एक कारख़ाने में काम करते हैं।"
+        bases: { "en": "में", "una": "एक", "fábrica": "कारख़ाना; फ़ैक्टरी" }
       "La fábrica es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कारख़ाना बड़ा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "fábrica": "कारख़ाना; फ़ैक्टरी" }
   "es-1861":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कारोबारी; बिज़नेसमैन"
+    notes: { "n1": "el empresario यानी कारोबारी, जो कंपनी चलाता हो।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "empresario": "कारोबारी; बिज़नेसमैन" }
     examples:
       "Es un empresario conocido.":
-        bases: { "un": "एक" }
+        native: "वे जाने-माने कारोबारी हैं।"
+        bases: { "un": "एक", "empresario": "कारोबारी; बिज़नेसमैन", "conocido": "जाना-माना" }
       "El empresario viaja mucho.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कारोबारी बहुत सफ़र करते हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "empresario": "कारोबारी; बिज़नेसमैन" }
   "es-1862":
+    native: "पूरा; भरा हुआ"
+    notes: { "n1": "completo यानी पूरा। tiempo completo यानी फ़ुल टाइम।" }
+    bases: { "completo": "पूरा; भरा हुआ" }
     examples:
       "Trabajo a tiempo completo.":
-        bases: { "a": "को; (किसी जगह) की ओर", "tiempo": "समय" }
+        native: "मैं फ़ुल टाइम काम करता हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "completo": "पूरा; भरा हुआ", "tiempo": "समय" }
       "El teatro está completo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "थिएटर पूरा भरा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "completo": "पूरा; भरा हुआ" }
   "es-1863":
+    native: "पार्ट टाइम; आंशिक"
+    notes: { "n1": "parcial यानी आंशिक। tiempo parcial यानी पार्ट टाइम।" }
+    bases: { "parcial": "पार्ट टाइम; आंशिक" }
     examples:
       "Tengo un trabajo parcial.":
-        bases: { "un": "एक" }
+        native: "मेरे पास पार्ट टाइम काम है।"
+        bases: { "un": "एक", "parcial": "पार्ट टाइम; आंशिक" }
       "Trabajo a tiempo parcial.":
-        bases: { "a": "को; (किसी जगह) की ओर", "tiempo": "समय" }
+        native: "मैं पार्ट टाइम काम करता हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "parcial": "पार्ट टाइम; आंशिक", "tiempo": "समय" }
   "es-1864":
+    native: "एक्स्ट्रा; अतिरिक्त"
+    notes:
+      "n1": "extra यानी एक्स्ट्रा, आम से ज़्यादा। लिंग के साथ यह नहीं बदलता।"
+    bases: { "extra": "एक्स्ट्रा; अतिरिक्त" }
     examples:
       "Hago horas extra los viernes.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "मैं शुक्रवार को ओवरटाइम करता हूँ।"
+        bases: { "extra": "एक्स्ट्रा; अतिरिक्त", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
       "Pago un extra por el seguro.":
-        bases: { "un": "एक", "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बीमे के लिए अलग से पैसे देता हूँ।"
+        bases: { "un": "एक", "extra": "एक्स्ट्रा; अतिरिक्त", "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "seguro": "सुरक्षित" }
   "es-1865":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कारोबार; धंधा"
+    notes: { "n1": "el negocio यानी कारोबार, दुकान या कंपनी, और उसका धंधा।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "negocio": "कारोबार; धंधा" }
     examples:
       "Tengo un negocio pequeño.":
-        bases: { "un": "एक" }
+        native: "मेरा छोटा-सा कारोबार है।"
+        bases: { "un": "एक", "negocio": "कारोबार; धंधा" }
       "El negocio va bien.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कारोबार अच्छा चल रहा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "negocio": "कारोबार; धंधा" }
   "es-1866":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कंपनी"
+    notes: { "n1": "la compañía यानी कंपनी, जहाँ लोग साथ काम करते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "compañía": "कंपनी" }
     examples:
       "Trabajo para una compañía grande.":
-        bases: { "para": "के लिए", "una": "एक" }
+        native: "मैं एक बड़ी कंपनी में काम करता हूँ।"
+        bases: { "para": "के लिए", "una": "एक", "compañía": "कंपनी" }
       "La compañía está en Madrid.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "कंपनी मैड्रिड में है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "compañía": "कंपनी", "en": "में", "Madrid": "मैड्रिड" }
   "es-1867":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "गोदाम"
+    notes: { "n1": "el almacén यानी गोदाम, जहाँ माल रखते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "almacén": "गोदाम" }
     examples:
       "Trabajo en un almacén.":
-        bases: { "en": "में", "un": "एक" }
+        native: "मैं गोदाम में काम करता हूँ।"
+        bases: { "en": "में", "un": "एक", "almacén": "गोदाम" }
       "El almacén está lleno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "गोदाम भरा हुआ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "almacén": "गोदाम" }
   "es-1868":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कर्मचारी; मज़दूर"
+    notes:
+      "n1": "el trabajador यानी कर्मचारी, जो पैसों के लिए काम करे। स्त्रीलिंग la trabajadora है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "trabajador": "कर्मचारी; मज़दूर" }
     examples:
       "Es un trabajador muy bueno.":
-        bases: { "un": "एक" }
+        native: "वह बहुत अच्छा कर्मचारी है।"
+        bases: { "un": "एक", "trabajador": "कर्मचारी; मज़दूर" }
       "Los trabajadores llegan temprano.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "कर्मचारी जल्दी आ जाते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "trabajadores": "कर्मचारी; मज़दूर" }
   "es-1869":
+    native: "काम पर रखना"
+    notes: { "n1": "contratar यानी किसी को काम पर रखना।" }
+    bases: { "contratar": "काम पर रखना" }
     examples:
       "Contratan a dos personas.":
-        bases: { "a": "को; (किसी जगह) की ओर" }
+        native: "वे दो लोगों को काम पर रखते हैं।"
+        bases: { "Contratan": "काम पर रखना", "a": "को; (किसी जगह) की ओर" }
       "Contrato a una secretaria.":
-        bases: { "a": "को; (किसी जगह) की ओर", "una": "एक" }
+        native: "मैं एक सेक्रेटरी रखता हूँ।"
+        bases: { "Contrato": "काम पर रखना", "a": "को; (किसी जगह) की ओर", "una": "एक" }
   "es-1870":
+    native: "नौकरी से निकालना"
+    notes:
+      "n1": "despedir यानी किसी को नौकरी से निकालना। मूल बदलता है: despido, despides।"
+    bases: { "despedir": "नौकरी से निकालना" }
     examples:
       "Despiden a los trabajadores.":
-        bases: { "a": "को; (किसी जगह) की ओर", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "वे कर्मचारियों को निकाल देते हैं।"
+        bases:
+          "Despiden": "नौकरी से निकालना"
+          "a": "को; (किसी जगह) की ओर"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
       "Me despido del trabajo.":
-        bases: { "Me": "मुझे; मुझको", "del": "का" }
+        native: "मैं नौकरी छोड़ रहा हूँ।"
+        bases: { "Me": "मुझे; मुझको", "despido": "(नौकरी) छोड़ना; विदा लेना", "del": "का" }
   "es-1871":
+    native: "इस्तीफ़ा देना"
+    notes: { "n1": "dimitir यानी नौकरी या पद से इस्तीफ़ा देना।" }
+    bases: { "dimitir": "इस्तीफ़ा देना" }
     examples:
       "Dimito del puesto.":
-        bases: { "del": "का" }
+        native: "मैं पद से इस्तीफ़ा देता हूँ।"
+        bases: { "Dimito": "इस्तीफ़ा देना", "del": "का", "puesto": "पद; नौकरी" }
       "Dimite el director.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "डायरेक्टर इस्तीफ़ा देते हैं।"
+        bases: { "Dimite": "इस्तीफ़ा देना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1872":
+    native: "रिटायर होना"
+    notes: { "n1": "jubilarse यानी नौकरी के आख़िर में रिटायर होना।" }
+    bases: { "jubilarse": "रिटायर होना" }
     examples:
       "Me jubilo a los sesenta años.":
-        bases: { "Me": "मुझे; मुझको", "a": "को; (किसी जगह) की ओर", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "मैं साठ साल में रिटायर होऊँगा।"
+        bases:
+          "Me": "मुझे; मुझको"
+          "jubilo": "रिटायर होना"
+          "a": "को; (किसी जगह) की ओर"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
       "Mi padre se jubila el año que viene.":
-        bases: { "se": "ख़ुद को", "el": "(पुल्लिंग का आर्टिकल)", "que": "कि" }
+        native: "मेरे पिता अगले साल रिटायर होंगे।"
+        bases: { "se": "ख़ुद को", "jubila": "रिटायर होना", "el": "(पुल्लिंग का आर्टिकल)", "que": "कि" }
   "es-1873":
+    native: "पेश करना; जमा करना"
+    notes: { "n1": "presentar यानी सबके सामने कुछ पेश करना, या काग़ज़ जमा करना।" }
+    bases: { "presentar": "पेश करना; जमा करना" }
     examples:
       "Presento el proyecto el lunes.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं सोमवार को प्रोजेक्ट पेश करूँगा।"
+        bases: { "Presento": "पेश करना; जमा करना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Presenta el informe, por favor.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "favor": "मेहरबानी" }
+        native: "रिपोर्ट जमा कर दो, प्लीज़।"
+        bases: { "Presenta": "पेश करना; जमा करना", "el": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "favor": "मेहरबानी" }
   "es-1874":
+    native: "दस्तख़त करना"
+    notes: { "n1": "firmar यानी काग़ज़ या कॉन्ट्रैक्ट पर दस्तख़त करना।" }
+    bases: { "firmar": "दस्तख़त करना" }
     examples:
       "Firmo el contrato.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं कॉन्ट्रैक्ट पर दस्तख़त करता हूँ।"
+        bases: { "Firmo": "दस्तख़त करना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Firman el documento.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "वे काग़ज़ पर दस्तख़त करते हैं।"
+        bases: { "Firman": "दस्तख़त करना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1875":
+    native: "(लोगों से) मिलना; मीटिंग करना"
+    notes:
+      "n1": "reunirse यानी काम के लिए लोगों से मिलना। मूल बदलता है: me reúno।"
+    bases: { "reunirse": "(लोगों से) मिलना; मीटिंग करना" }
     examples:
       "Nos reunimos en la oficina.":
-        bases: { "Nos": "हमें; एक-दूसरे को", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम ऑफ़िस में मिलते हैं।"
+        bases:
+          "Nos": "हमें; एक-दूसरे को"
+          "reunimos": "(लोगों से) मिलना; मीटिंग करना"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Se reúnen cada martes.":
-        bases: { "Se": "ख़ुद को" }
+        native: "वे हर मंगलवार मिलते हैं।"
+        bases: { "Se": "ख़ुद को", "reúnen": "(लोगों से) मिलना; मीटिंग करना" }
   "es-1876":
+    native: "योजना बनाना; प्लान करना"
+    notes: { "n1": "planificar यानी काम या सफ़र पहले से प्लान करना।" }
+    bases: { "planificar": "योजना बनाना; प्लान करना" }
     examples:
       "Planifico el trabajo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं काम का प्लान बनाता हूँ।"
+        bases: { "Planifico": "योजना बनाना; प्लान करना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Planificamos el viaje.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम सफ़र का प्लान बनाते हैं।"
+        bases: { "Planificamos": "योजना बनाना; प्लान करना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1877":
+    native: "इंतज़ाम करना"
+    notes:
+      "n1": "organizar यानी किसी चीज़ का इंतज़ाम करना, या चीज़ों-लोगों को व्यवस्थित करना।"
+    bases: { "organizar": "इंतज़ाम करना" }
     examples:
       "Organizo la reunión.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं मीटिंग रखता हूँ।"
+        bases: { "Organizo": "इंतज़ाम करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Organizan la fiesta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वे पार्टी का इंतज़ाम करते हैं।"
+        bases: { "Organizan": "इंतज़ाम करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1878":
+    native: "चर्चा करना; बहस करना"
+    notes: { "n1": "discutir यानी किसी बात पर चर्चा करना, या बहस करना।" }
+    bases: { "discutir": "चर्चा करना; बहस करना" }
     examples:
       "Discutimos el proyecto.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम प्रोजेक्ट पर चर्चा करते हैं।"
+        bases: { "Discutimos": "चर्चा करना; बहस करना", "el": "(पुल्लिंग का आर्टिकल)" }
       "No discuto con el jefe.":
-        bases: { "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बॉस से बहस नहीं करता।"
+        bases: { "discuto": "चर्चा करना; बहस करना", "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1879":
+    native: "बनाना (नया)"
+    notes: { "n1": "crear यानी कुछ नया बनाना, टीम, चीज़ या प्लान।" }
+    bases: { "crear": "बनाना (नया)" }
     examples:
       "Creo un equipo nuevo.":
-        bases: { "un": "एक" }
+        native: "मैं एक नई टीम बनाता हूँ।"
+        bases: { "Creo": "बनाना (नया)", "un": "एक" }
       "Creamos un producto.":
-        bases: { "un": "एक" }
+        native: "हम एक प्रोडक्ट बनाते हैं।"
+        bases: { "Creamos": "बनाना (नया)", "un": "एक", "producto": "प्रोडक्ट; उत्पाद" }
   "es-1880":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सैलरी स्लिप; तनख़्वाह"
+    notes: { "n1": "la nómina यानी सैलरी स्लिप, जिसमें तनख़्वाह लिखी होती है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "nómina": "सैलरी स्लिप; तनख़्वाह" }
     examples:
       "La nómina llega el día treinta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "सैलरी स्लिप तीस तारीख़ को आती है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "nómina": "सैलरी स्लिप; तनख़्वाह"
+          "el": "(पुल्लिंग का आर्टिकल)"
       "Miro la nómina cada mes.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं हर महीने सैलरी स्लिप देखता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "nómina": "सैलरी स्लिप; तनख़्वाह" }
   "es-1881":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सचिव; सेक्रेटरी"
+    notes:
+      "n1": "la secretaria यानी सेक्रेटरी, जो फ़ोन उठाती और चिट्ठियाँ लिखती है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "secretaria": "सचिव; सेक्रेटरी" }
     examples:
       "La secretaria contesta el teléfono.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "सेक्रेटरी फ़ोन उठाती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "secretaria": "सचिव; सेक्रेटरी", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Mi secretaria es muy eficiente.":
+        native: "मेरी सेक्रेटरी बहुत अच्छा काम करती है।"
+        bases: { "secretaria": "सचिव; सेक्रेटरी", "eficiente": "कुशल; अच्छा काम करने वाला" }
   "es-1882":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बीमारी की छुट्टी"
+    notes: { "n1": "la baja यानी बीमारी की वजह से काम से छुट्टी।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "baja": "बीमारी की छुट्टी" }
     examples:
       "Estoy de baja.":
-        bases: { "de": "का" }
+        native: "मैं बीमारी की छुट्टी पर हूँ।"
+        bases: { "de": "का", "baja": "बीमारी की छुट्टी" }
       "La baja es de una semana.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "una": "एक" }
+        native: "छुट्टी एक हफ़्ते की है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "baja": "बीमारी की छुट्टी", "de": "का", "una": "एक" }
