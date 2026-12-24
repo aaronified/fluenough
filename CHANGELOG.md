@@ -45,6 +45,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Reporting a problem works in the web version.** The report page opens, and when no mail app can take the report the app gives the address to write to.
 - **See who wrote it.** The cards of a culture deck name the writer, the work and the year, and in the web version the people behind the works show too.
 - **No more updates for fonts you turned down.** The app no longer offers a large font again as a deck update after you chose not to download it.
+- **Backups show their time.** Recent backups gives the time beside the date, so two backups from one day can be told apart.
 
 ## [0.15.6] - 2026-12-13
 

@@ -11892,7 +11892,7 @@
   },
   "settingsBackupMadeByYou": "Made by you, {date}",
   "@settingsBackupMadeByYou": {
-      "description": "A backup in Recent backups that the learner made with Back up now. date is a short date such as Dec 2.",
+      "description": "A backup in Recent backups that the learner made with Back up now. date is a short date and time such as Dec 2, 7:00 PM.",
       "placeholders": {
           "date": {
               "type": "String"
@@ -11901,7 +11901,7 @@
   },
   "settingsBackupBeforeUpdate": "Before updating to {version}, {date}",
   "@settingsBackupBeforeUpdate": {
-      "description": "A backup in Recent backups that the app made as the download of an app update began. version is the version being downloaded; date is a short date.",
+      "description": "A backup in Recent backups that the app made as the download of an app update began. version is the version being downloaded; date is a short date and time.",
       "placeholders": {
           "version": {
               "type": "String"
@@ -11913,7 +11913,7 @@
   },
   "settingsBackupBeforeRestore": "Before restoring, {date}",
   "@settingsBackupBeforeRestore": {
-      "description": "A backup in Recent backups: the copy of what a restore was about to replace. date is a short date.",
+      "description": "A backup in Recent backups: the copy of what a restore was about to replace. date is a short date and time.",
       "placeholders": {
           "date": {
               "type": "String"
@@ -11922,7 +11922,7 @@
   },
   "settingsBackupFromFile": "Restored from a file, {date}",
   "@settingsBackupFromFile": {
-      "description": "A backup in Recent backups: a file the learner restored from, kept as it was read. date is a short date.",
+      "description": "A backup in Recent backups: a file the learner restored from, kept as it was read. date is a short date and time.",
       "placeholders": {
           "date": {
               "type": "String"
@@ -11993,7 +11993,7 @@
   },
   "settingsRestoreMadeAt": "{date}, {time}",
   "@settingsRestoreMadeAt": {
-      "description": "In the restore sheet: when the backup was made.",
+      "description": "When a backup was made, in Recent backups and in the restore sheet.",
       "placeholders": {
           "date": {
               "type": "String"
@@ -14809,7 +14809,7 @@
   },
   "settingsBackupBeforeDelete": "Before deleting data, {date}",
   "@settingsBackupBeforeDelete": {
-    "description": "A backup in Recent backups: the copy made before a language's data was deleted. date is a short date.",
+    "description": "A backup in Recent backups: the copy made before a language's data was deleted. date is a short date and time.",
     "placeholders": {
       "date": {
         "type": "String",
