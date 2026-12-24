@@ -5,8 +5,10 @@
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/unlocks.dart';
+import 'package:fluenough/core/models/card.dart';
 import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/progress/unlocks.dart';
+import 'package:fluenough/features/decks/path_model.dart';
 import 'package:fluenough/features/decks/unit_page.dart';
 import 'package:flutter/widgets.dart' show Scrollable;
 import 'package:flutter_test/flutter_test.dart';
@@ -44,6 +46,18 @@ void _know(AppState state, String id) {
 }
 
 void main() {
+  test('a letter with its shapes side by side is no sentence', () {
+    Card shapes(String? pos) => Card(
+      id: 'fa-0341',
+      deckId: 'fa-en-letter-forms',
+      target: 'بـ ـبـ ـب',
+      native: 'b',
+      pos: pos,
+    );
+    expect(isSentence(shapes('letter')), isFalse);
+    expect(isSentence(shapes('phrase')), isTrue);
+  });
+
   test('a lesson offers a sentence only once every word and rule in it is '
       'known', () async {
     final state = await _bengali();
@@ -53,6 +67,8 @@ void main() {
       state.untaughtCards('bn', deckId: _deck).map((c) => c.id),
       isNot(contains(_sentence)),
     );
+
+    expect(untaughtSentence(state, card), UntaughtSentence.locked);
 
     // The last thing it waits for is known: a word, or a rule through one of
     // its cells.
@@ -64,6 +80,8 @@ void main() {
     }
     expect(state.unlocksFor('bn').waitingFor(card), isEmpty);
     expect(state.unlocksFor('bn').isClosed(card), isFalse);
+    // Open, and so no longer said to be closed, though not learnt (#2401).
+    expect(untaughtSentence(state, card), UntaughtSentence.open);
     expect(
       state.untaughtCards('bn', deckId: _deck).map((c) => c.id),
       contains(_sentence),

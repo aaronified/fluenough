@@ -434,6 +434,7 @@ class DatabaseProgress extends ChangeNotifier implements ProgressStore {
     String? answerGiven,
     String? script,
     Ask? asked,
+    bool attempt = false,
   }) {
     assert(_isReady, 'record before ready');
     final chosen = _memory.parameters;
@@ -447,6 +448,7 @@ class DatabaseProgress extends ChangeNotifier implements ProgressStore {
       answerGiven: answerGiven,
       script: script,
       asked: asked,
+      attempt: attempt,
     );
     _write(
       () => _log.record(
@@ -459,6 +461,7 @@ class DatabaseProgress extends ChangeNotifier implements ProgressStore {
         answerGiven: answerGiven,
         script: script,
         asked: asked,
+        attempt: attempt,
         parameters: chosen.forPair((cardId: cardId, mode: mode)),
       ),
       'while saving a review',

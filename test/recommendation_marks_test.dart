@@ -6,6 +6,7 @@
 
 import 'dart:io';
 
+import 'package:drift/drift.dart' show Value;
 import 'package:drift/native.dart';
 import 'package:fluenough/app/recommendation_progress.dart';
 import 'package:fluenough/core/data/database.dart';
@@ -85,9 +86,44 @@ void main() {
     });
   });
 
+  group('moving from schema 12', () {
+    test('adds the learn attempt mark, false on every older review', () async {
+      final dir = Directory.systemTemp.createTempSync('fluenough');
+      addTearDown(() => dir.deleteSync(recursive: true));
+      final file = File('${dir.path}/twelve.sqlite');
+      ReviewsCompanion review(String card, {bool attempt = false}) =>
+          ReviewsCompanion.insert(
+            ts: _at,
+            deckId: 'zz-en-words',
+            cardId: card,
+            mode: DrillMode.production,
+            grade: 4,
+            elapsedMs: 3000,
+            attempt: Value(attempt),
+            intervalAfter: 6,
+          );
+
+      final old = AppDatabase(NativeDatabase(file));
+      await old.reviewsDao.append(review('zz-9001'));
+      await old.customStatement('ALTER TABLE reviews DROP COLUMN attempt');
+      await old.customStatement('PRAGMA user_version = 12');
+      await old.close();
+
+      final upgraded = AppDatabase(NativeDatabase(file));
+      addTearDown(upgraded.close);
+      expect((await upgraded.reviewsDao.all()).single.attempt, isFalse);
+      await upgraded.reviewsDao.append(review('zz-9002', attempt: true));
+      expect((await upgraded.reviewsDao.all()).last.attempt, isTrue);
+      await expectLater(
+        upgraded.customStatement('DELETE FROM reviews'),
+        throwsA(anything),
+      );
+    });
+  });
+
   group('moving from schema 11', () {
     test('adds the table and leaves the review log alone', () async {
-      expect(AppDatabase.currentSchemaVersion, 12);
+      expect(AppDatabase.currentSchemaVersion, 13);
       final dir = Directory.systemTemp.createTempSync('fluenough');
       addTearDown(() => dir.deleteSync(recursive: true));
       final file = File('${dir.path}/eleven.sqlite');

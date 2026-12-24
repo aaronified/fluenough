@@ -40,6 +40,7 @@ AppBackup fixtureBackup({
         answerGiven: null,
         script: null,
         asked: null,
+        attempt: false,
       ),
   ], const <LeechAction>[]),
   settings: settings,

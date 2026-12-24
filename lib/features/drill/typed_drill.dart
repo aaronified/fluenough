@@ -140,6 +140,7 @@ class _TypedDrillState extends State<TypedDrill> {
                 onChanged: (_) => setState(() {}),
                 onSubmitted: (_) => _check(),
               ),
+              if (session.asksForScript) WrongLettersLine(session: session),
               if (!listening && language.needsReading && !translit && !typing)
                 KeyboardHint(language: writing),
             ],
@@ -286,7 +287,12 @@ class _TypedDrillState extends State<TypedDrill> {
           ? l10n.drillTypeMeaning
           : l10n.drillTypeHeard;
     }
-    if (translit) return l10n.drillTypeLatin(_exampleReading());
+    if (translit) {
+      final example = _session.exampleReading;
+      return example == null
+          ? l10n.drillTypeLatinPlain
+          : l10n.drillTypeLatin(example);
+    }
     return language.needsReading
         ? l10n.drillTypeInScript(
             l10n.scriptNameOr(
@@ -295,20 +301,6 @@ class _TypedDrillState extends State<TypedDrill> {
             ),
           )
         : l10n.drillTypeIn(l10n.languageNameOf(language.code, language.name));
-  }
-
-  /// A reading from another card in the deck, as it is typed, to show what
-  /// typing in Latin letters looks like without giving this card's answer
-  /// away.
-  String _exampleReading() {
-    final current = _session.item.card;
-    for (final card in _session.deck.cards) {
-      final reading = card.reading;
-      if (card.id != current.id && reading != null && reading != '') {
-        return _session.asTyped(reading);
-      }
-    }
-    return '';
   }
 
   List<Widget> _actions(

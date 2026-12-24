@@ -3,11 +3,15 @@
 // after and the second after two other questions, both right the first time,
 // all in one sitting. Only then does it reach FSRS.
 
+import 'dart:convert';
+
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/memory_progress.dart';
 import 'package:fluenough/app/session.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/models/card.dart';
+import 'package:fluenough/core/data/log_jsonl.dart';
 import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/scheduling/learn_sequence.dart';
 import 'package:fluenough/core/scheduling/lesson.dart';
@@ -165,6 +169,35 @@ void main() {
       t.end();
       expect(t.open, isEmpty);
       expect(t.answer('a', LearnStep.second, true, 'q2').held, isEmpty);
+    });
+
+    test('every answer that did not make its item learned is handed over '
+        'once, and none that did', () {
+      final lost = <String>[];
+      LearnTracker<String> logging() =>
+          LearnTracker<String>(now: () => clock, onUnlearnt: lost.add);
+
+      run(logging());
+      expect(lost, isEmpty, reason: 'learned');
+
+      run(logging(), second: false);
+      expect(lost, <String>['q1', 'q2']);
+
+      lost.clear();
+      run(logging(), first: false);
+      expect(lost, <String>['q1']);
+
+      lost.clear();
+      run(logging(), between: learnGap + 1);
+      expect(lost, <String>['q1', 'q2'], reason: 'the gap was broken');
+
+      lost.clear();
+      final left = logging()..shown('a');
+      left.answer('a', LearnStep.first, true, 'q1');
+      left
+        ..end()
+        ..end();
+      expect(lost, <String>['q1'], reason: 'the drill was left');
     });
 
     test('a first question left unanswered ends its attempt', () {
@@ -492,14 +525,18 @@ cards:
         play(run.session); // show b, Q1 b, show c, Q1 c
       }
       for (var i = 0; i < 3; i++) {
-        play(run.session); // Q2 a (asked again, not recorded), Q2 b, Q2 c
+        play(run.session); // Q2 a (asked again, learns nothing), Q2 b, Q2 c
       }
       expect(run.session.finished, isTrue);
       expect(run.state.isTaught(run.cards[0]), isFalse);
-      expect(
-        run.state.progress.log.where((e) => e.cardId == run.cards[0].id),
-        isEmpty,
+      // Both answers are in the log, as attempts that schedule nothing.
+      final kept = run.state.progress.log.where(
+        (e) => e.cardId == run.cards[0].id,
       );
+      expect(kept.map((e) => (e.attempt, e.passed)), <(bool, bool)>[
+        (true, false),
+        (true, true),
+      ]);
       expect(run.state.isTaught(run.cards[1]), isTrue);
       expect(run.state.isTaught(run.cards[2]), isTrue);
     });
@@ -513,18 +550,64 @@ cards:
       play(run.session);
       play(run.session);
       expect(run.state.isTaught(run.cards[0]), isFalse);
-      expect(
-        run.state.progress.log.where((e) => e.cardId == run.cards[0].id),
-        isEmpty,
+      final kept = run.state.progress.log.where(
+        (e) => e.cardId == run.cards[0].id,
       );
+      expect(kept.map((e) => (e.attempt, e.passed)), <(bool, bool)>[
+        (true, true),
+        (true, false),
+      ]);
+      // It counts as practice, and not as a word learned or a card known.
+      expect(run.state.progress.reviewsOn(run.state.now()), 6);
+      expect(run.state.newWordsToday(run.state.now()), 2);
+      expect(kept.answered, isEmpty);
     });
 
-    test('a sitting left part-way has written nothing', () async {
+    test(
+      'a sitting left part-way logs its answers and learns nothing',
+      () async {
+        final run = await start(3);
+        for (var i = 0; i < 6; i++) {
+          play(run.session);
+        }
+        run.session.leave();
+        expect(run.state.progress.log, hasLength(3));
+        expect(run.state.progress.log.every((e) => e.attempt), isTrue);
+        expect(run.state.progress.states, isEmpty);
+        expect(
+          run.state.untaughtCards('es').map((c) => c.id),
+          containsAll(<String>[for (final card in run.cards) card.id]),
+        );
+        // Leaving is once.
+        run.session.leave();
+        expect(run.state.progress.log, hasLength(3));
+      },
+    );
+
+    test('a daily session left part-way keeps the clock time it used, so that '
+        'Continue goes on from it', () async {
       final run = await start(3);
-      for (var i = 0; i < 6; i++) {
-        play(run.session);
+      final state = run.state;
+      final daily = state.startDaily('es')!;
+      final session = DrillSession(
+        state: state,
+        items: List<SessionItem>.of(run.session.items),
+        daily: daily,
+      );
+      addTearDown(session.dispose);
+      for (var i = 0; i < 4; i++) {
+        // Twenty seconds on each screen.
+        daily.clock.screenShown(state.now().add(const Duration(seconds: 20)));
+        play(session);
       }
-      expect(run.state.progress.log, isEmpty);
+      final used = daily.clock.usedAt(state.now());
+      expect(used, const Duration(seconds: 80));
+      session.leave();
+      expect(state.dailySpent('es'), greaterThanOrEqualTo(used));
+      expect(
+        state.startDaily('es')!.clock.budget,
+        lessThanOrEqualTo(daily.clock.budget - used),
+      );
     });
   });
 
@@ -567,7 +650,13 @@ ${[for (var i = 1; i <= count; i++) '  - { id: es-en-pool-000$i, target: "palabr
   });
 
   group('what is kept from before', () {
-    LoggedReview review(String card, int grade, int day, {Ask? asked}) => (
+    LoggedReview review(
+      String card,
+      int grade,
+      int day, {
+      Ask? asked,
+      bool attempt = false,
+    }) => (
       key: (cardId: card, mode: DrillMode.recognition),
       deckId: 'd',
       at: DateTime(2026, 11, day),
@@ -576,6 +665,7 @@ ${[for (var i = 1; i <= count; i++) '  - { id: es-en-pool-000$i, target: "palabr
       answerGiven: asked == Ask.teach ? null : 'x',
       script: null,
       asked: asked,
+      attempt: attempt,
     );
 
     test('a card only ever looked at has no state, one answered keeps it', () {
@@ -592,6 +682,58 @@ ${[for (var i = 1; i <= count; i++) '  - { id: es-en-pool-000$i, target: "palabr
       expect(again.states.values.single.dueAt, once.states.values.single.dueAt);
       // The rows stay in the log, as events.
       expect(once.events, hasLength(3));
+    });
+
+    test('a learn attempt changes no state, however the log is replayed', () {
+      final reviews = <LoggedReview>[
+        review('known', 4, 1, asked: Ask.chooseMeaning),
+        review('known', 4, 5, asked: Ask.chooseMeaning),
+      ];
+      final tried = <LoggedReview>[
+        review('tried', 4, 1, asked: Ask.chooseMeaning, attempt: true),
+        review('tried', 1, 2, asked: Ask.chooseWord, attempt: true),
+        reviews.first,
+        review('known', 1, 3, asked: Ask.chooseWord, attempt: true),
+        reviews.last,
+      ];
+      final without = replayReviews(reviews);
+      final replayed = replayReviews(tried);
+      expect(replayed.events, hasLength(5));
+      expect(replayed.states.keys, without.states.keys);
+      final (a, b) = (
+        replayed.states.values.single,
+        without.states.values.single,
+      );
+      expect(
+        (a.dueAt, a.stability, a.difficulty, a.lapses),
+        (b.dueAt, b.stability, b.difficulty, b.lapses),
+      );
+    });
+
+    test('a backup keeps learn attempts apart, and one without any still '
+        'reads', () {
+      final reviews = <LoggedReview>[
+        review('tried', 1, 1, asked: Ask.chooseMeaning, attempt: true),
+        review('known', 4, 2, asked: Ask.chooseMeaning),
+      ];
+      final text = LogJsonl.encode(reviews, const <LeechAction>[]);
+      // An app that does not know attempts reads the line's type and skips
+      // it, never taking it for a review.
+      final types = <Object?>[
+        for (final line in text.trim().split('\n').skip(1))
+          (jsonDecode(line) as Map<String, Object?>)['type'],
+      ];
+      expect(types, <String>['attempt', 'review']);
+      final back = LogJsonl.decode(text).reviews;
+      expect(back.map((r) => (r.key.cardId, r.attempt)), <(String, bool)>[
+        ('tried', true),
+        ('known', false),
+      ]);
+      final old = LogJsonl.encode(<LoggedReview>[
+        reviews.last,
+      ], const <LeechAction>[]);
+      expect(old, isNot(contains('attempt')));
+      expect(LogJsonl.decode(old).reviews.single.attempt, isFalse);
     });
 
     test('a backup with the removed settings keys restores without them', () {

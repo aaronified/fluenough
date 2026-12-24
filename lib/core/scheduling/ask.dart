@@ -109,6 +109,12 @@ enum Ask {
       ? card.native
       : card.target;
 
+  /// What a question of this kind about [card] in [mode] shows: the meaning
+  /// where its word is chosen, whichever skill it counts for, since a word
+  /// shown as the prompt would be its own answer; else [Card.promptFor].
+  String promptOf(Card card, DrillMode mode) =>
+      this == chooseWord ? card.native : card.promptFor(mode);
+
   /// The grade a right answer to this kind of question records in [mode]
   /// (ADR-0034, DECK-FORMAT.md, Rules decks): Good (4) for a meaning seen and
   /// chosen, in Recognition or of a rule's form, since choosing what a seen
@@ -282,12 +288,22 @@ List<SessionItem> reviewAsks(
   ];
 }
 
-/// Whether [group] can be matched: no two of its cards share a meaning or
-/// a target, which would make two matches right.
+/// Whether [group] can be matched: no two of its cards share a target, or a
+/// meaning, whole or as one of the other's meanings ([SameMeaning]), which
+/// would make two matches right.
 bool _matchable(List<SessionItem> group) {
   // A sign has no text to match with its meaning (ADR-0056).
   if (group.any((item) => item.card.isSign)) return false;
   final natives = <String>{for (final item in group) item.card.native};
   final targets = <String>{for (final item in group) item.card.target};
-  return natives.length == group.length && targets.length == group.length;
+  if (natives.length != group.length || targets.length != group.length) {
+    return false;
+  }
+  for (final a in group) {
+    final same = SameMeaning(a.card);
+    for (final b in group) {
+      if (!identical(a, b) && same.overlaps(b.card)) return false;
+    }
+  }
+  return true;
 }

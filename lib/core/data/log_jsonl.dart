@@ -36,7 +36,9 @@ abstract final class LogJsonl {
       jsonEncode(<String, Object>{'format': format, 'version': version}),
       for (final r in reviews)
         jsonEncode(<String, Object?>{
-          'type': 'review',
+          // An attempt is a line of a type an older app does not know, which
+          // skips it as its schedule must (wiki, Plan-Learned-Rule).
+          'type': r.attempt ? 'attempt' : 'review',
           'ts': r.at.toUtc().toIso8601String(),
           'deck': r.deckId,
           'card': r.key.cardId,
@@ -133,7 +135,7 @@ abstract final class LogJsonl {
         continue;
       }
       switch (decoded['type']) {
-        case 'review':
+        case 'review' || 'attempt':
           reviews.add((
             key: _key(decoded, n),
             deckId: _deck(decoded, n),
@@ -143,6 +145,7 @@ abstract final class LogJsonl {
             answerGiven: _answer(decoded, n),
             script: _script(decoded, n),
             asked: Ask.values.asNameMap()[decoded['asked']],
+            attempt: decoded['type'] == 'attempt',
           ));
         case 'leech':
           final kind = LeechActionKind.values.asNameMap()[decoded['kind']];
@@ -370,9 +373,11 @@ abstract final class LogJsonl {
 }
 
 /// What makes two reviews the same review, for an import that must not
-/// double the history: the pair and the moment, to the millisecond.
+/// double the history: the pair and the moment, to the millisecond, and
+/// whether it is a learn attempt.
 String reviewIdentity(LoggedReview r) =>
-    '${r.key.cardId}|${r.key.mode.name}|${r.at.millisecondsSinceEpoch}';
+    '${r.key.cardId}|${r.key.mode.name}|${r.at.millisecondsSinceEpoch}'
+    '${r.attempt ? '|attempt' : ''}';
 
 /// The same, for a leech action.
 String leechIdentity(LeechAction a) =>

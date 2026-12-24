@@ -28,7 +28,7 @@ import 'card_facts.dart';
 import 'card_notes.dart';
 import 'checked_by_line.dart';
 import 'ipa_info_dot.dart';
-import 'path_model.dart' show isSentence;
+import 'path_model.dart' show untaughtSentence;
 import 'path_parts.dart' show joinParts, masteryName;
 import 'wiktionary_links.dart';
 
@@ -139,7 +139,7 @@ class WordSheet extends StatelessWidget {
     final status = masteryName(
       l10n,
       state.recentAnswers.of(card.id),
-      notOpen: isSentence(card) && !state.isTaught(card),
+      untaught: untaughtSentence(state, card),
     );
     final line = joinParts(l10n, <String>[?card.pos, ?card.gender]);
     final checked = checkedByOf(state.decksOf(language.code), card).length;

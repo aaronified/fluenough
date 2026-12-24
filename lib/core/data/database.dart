@@ -99,12 +99,14 @@ class AppDatabase extends _$AppDatabase {
   ///    completed (wiki Plan-Deck-Kinds-And-Topics.md, D13, T25). A plain
   ///    table, not append-only: un-marking deletes a row. `reviews` is not
   ///    touched.
+  /// 13: `reviews` gains `attempt`: a learn attempt, which the replay skips
+  ///    (wiki Plan-Learned-Rule.md, #2402). Older rows are none.
   @override
   int get schemaVersion => currentSchemaVersion;
 
   /// [schemaVersion], for what needs it without a database: a backup says
   /// which schema it was made under (#470).
-  static const int currentSchemaVersion = 12;
+  static const int currentSchemaVersion = 13;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -232,6 +234,15 @@ class AppDatabase extends _$AppDatabase {
           "AND name = 'recommendation_marks'",
         ).get();
         if (exists.isEmpty) await m.createTable(recommendationMarks);
+      }
+      if (from < 13) {
+        // Once, as in step 9: a column with a default, so no row is
+        // rewritten and the append-only triggers are not set off.
+        final has = await customSelect(
+          "SELECT name FROM pragma_table_info('reviews') "
+          "WHERE name = 'attempt'",
+        ).get();
+        if (has.isEmpty) await m.addColumn(reviews, reviews.attempt);
       }
     },
   );

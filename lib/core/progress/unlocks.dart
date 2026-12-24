@@ -5,7 +5,9 @@ import 'recent_answers.dart';
 
 /// Whether [card] is a sentence or a phrase: what a lesson holds back until
 /// the words and rules it uses are known, unless it is a phrasebook chunk.
-bool isSentenceCard(Card card) => card.pos == 'phrase' || card.rearranges;
+/// Never a letter, though its card may write its shapes side by side.
+bool isSentenceCard(Card card) =>
+    !card.isLetterOrDigit && (card.pos == 'phrase' || card.rearranges);
 
 /// What a closed sentence waits for: a word or a rule.
 enum NeedKind { word, rule }

@@ -51,6 +51,16 @@ One per answered card, oldest first: a row of the `reviews` table
 | `script` | no | The script the card was shown in, or the answer typed in, when the learner learns it, such as `devanagari` (#653). Absent for transliteration, a script not learned, and reviews from before it was kept. What the script skills are worked out from. |
 | `asked` | no | How the card was asked: `own` (typed, rated or said), `chooseMeaning`, `chooseWord`, `hearAndChoose`, `hearMeaning`, `matchPairs`, `rearrange`, `chooseFormMeaning`, `chooseForm` (#653), `choosePicture` or `hearPicture` (#91, Seen words: the picture of a word shown or played, chosen from four; `answer` holds the emoji chosen), or `teach` (#694: a card's first view in a walkthrough, grade 0 and no answer, which readers that count answers skip). Absent for reviews from before it was kept. |
 
+## `attempt` lines
+
+One per learn attempt (from schema 13; [Plan-Learned-Rule](Plan-Learned-Rule)):
+an answer about an item that did not become learned by it, because a question
+of the pair was missed or the sitting ended before the second. The fields are
+those of a `review` line, with `type` `attempt`. It counts as practice (time,
+days, streaks, Your data) and never changes a schedule. An app from before
+attempts skips the line. In the database it is a row of `reviews` with
+`attempt` set.
+
 ## `leech` lines
 
 One per action taken on a leech, oldest first: a row of `leech_actions`.

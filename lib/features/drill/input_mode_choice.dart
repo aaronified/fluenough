@@ -19,10 +19,15 @@ class InputModeChoice extends StatelessWidget {
     super.key,
     required this.session,
     required this.onChanged,
+    this.latin = true,
   });
 
   final DrillSession session;
   final VoidCallback onChanged;
+
+  /// Whether Latin letters are among the choices: not where the current card
+  /// cannot be answered in them.
+  final bool latin;
 
   @override
   Widget build(BuildContext context) {
@@ -37,7 +42,9 @@ class InputModeChoice extends StatelessWidget {
         semanticLabel: l10n.drillInputModeGroup,
         // The 48dp tap target, which 44 fell short of at small text.
         height: 48,
-        selected: session.transliterating ? _translit : session.inputScript,
+        selected: latin && session.transliterating
+            ? _translit
+            : session.inputScript,
         onSelected: incoming
             ? null
             : (choice) {
@@ -65,11 +72,12 @@ class InputModeChoice extends StatelessWidget {
                 fontSize: 16,
               ),
             ),
-          SegmentOption<String>(
-            value: _translit,
-            label: l10n.drillInputTranslit,
-            leading: const Icon(Icons.abc, size: 20),
-          ),
+          if (latin)
+            SegmentOption<String>(
+              value: _translit,
+              label: l10n.drillInputTranslit,
+              leading: const Icon(Icons.abc, size: 20),
+            ),
         ],
       ),
     );
@@ -87,5 +95,34 @@ class InputModeChoice extends StatelessWidget {
     );
     final trimmed = spelling?.trim() ?? '';
     return trimmed.isEmpty ? session.deck.glyph : trimmed.characters.first;
+  }
+}
+
+/// Under a typed answer refused for its Latin letters
+/// ([DrillSession.asksForScript], #2395): which script it is wanted in.
+class WrongLettersLine extends StatelessWidget {
+  const WrongLettersLine({super.key, required this.session});
+
+  final DrillSession session;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final language = session.deck.language;
+    return Semantics(
+      liveRegion: true,
+      child: Text(
+        l10n.drillWrongLetters(
+          l10n.scriptNameOr(
+            session.inputLanguage.script,
+            l10n.languageNameOf(language.code, language.name),
+          ),
+        ),
+        style: theme.textTheme.bodyMedium!.copyWith(
+          color: theme.colorScheme.error,
+        ),
+      ),
+    );
   }
 }

@@ -33,7 +33,8 @@ class ReviewLog {
   /// Records a review of one pair: runs [Fsrs.next] on its stored state,
   /// with the [parameters] that schedule the pair, appends the review and
   /// stores the new state, atomically. Returns the event. Throws
-  /// [ArgumentError], writing nothing, for a grade outside 0–5.
+  /// [ArgumentError], writing nothing, for a grade outside 0–5. An [attempt]
+  /// ([ReviewEvent.attempt]) is appended, and the stored state left as it is.
   Future<ReviewEvent> record({
     required String deckId,
     required String cardId,
@@ -44,6 +45,7 @@ class ReviewLog {
     String? answerGiven,
     String? script,
     Ask? asked,
+    bool attempt = false,
     List<double> parameters = Fsrs.w,
   }) => _db.transaction(() async {
     final key = (cardId: cardId, mode: mode);
@@ -66,13 +68,14 @@ class ReviewLog {
         answerGiven: Value(answerGiven),
         script: Value(script),
         asked: Value(asked?.name),
+        attempt: Value(attempt),
         intervalBefore: Value(before?.intervalDays),
         intervalAfter: after.intervalDays,
         stabilityAfter: Value(after.stability),
         difficultyAfter: Value(after.difficulty),
       ),
     );
-    await _db.cardStatesDao.put(after.toRow(key));
+    if (!attempt) await _db.cardStatesDao.put(after.toRow(key));
     return ReviewEvent(
       at: now,
       deckId: deckId,
@@ -83,6 +86,7 @@ class ReviewLog {
       answerGiven: answerGiven,
       script: script,
       asked: asked,
+      attempt: attempt,
       before: before,
       after: after,
     );
@@ -455,7 +459,7 @@ class ReviewLog {
     ).kept;
     final parameters = SkillParameters(
       fitted: await this.fitted(),
-      lastStudied: SkillParameters.lastStudiedIn(studied.map(_studied)),
+      lastStudied: SkillParameters.lastStudiedIn(studiesOf(studied)),
     ).merged(fitted);
     for (final MapEntry(:key, :value) in parameters.fitted.entries) {
       await _putFitted(key, value);
@@ -511,7 +515,7 @@ class ReviewLog {
     ).kept;
     final parameters = SkillParameters(
       fitted: fitted,
-      lastStudied: SkillParameters.lastStudiedIn(studied.map(_studied)),
+      lastStudied: SkillParameters.lastStudiedIn(studiesOf(studied)),
     );
     for (final MapEntry(:key, :value) in fitted.entries) {
       await _putFitted(key, value);
@@ -560,7 +564,7 @@ class ReviewLog {
     final remaining = await reviews();
     final parameters = SkillParameters(
       fitted: await fitted(),
-      lastStudied: SkillParameters.lastStudiedIn(remaining.map(_studied)),
+      lastStudied: SkillParameters.lastStudiedIn(studiesOf(remaining)),
     );
     await _rebuild(parameters);
     await _db.replaySnapshotsDao.clear();
@@ -578,6 +582,7 @@ class ReviewLog {
       answerGiven: Value(event.answerGiven),
       script: Value(event.script),
       asked: Value(event.asked?.name),
+      attempt: Value(event.attempt),
       intervalBefore: Value(event.before?.intervalDays),
       intervalAfter: event.after.intervalDays,
       stabilityAfter: Value(event.after.stability),
@@ -660,9 +665,6 @@ class ReviewLog {
       actionsInTimeOrder(await _db.leechActionsDao.all());
 }
 
-({String cardId, DateTime at}) _studied(LoggedReview r) =>
-    (cardId: r.key.cardId, at: r.at);
-
 /// [row]'s fit, or null for one that does not hold 21 numbers.
 FittedParameters? _fitted(FsrsParametersRow row) {
   final values = <double>[];
@@ -690,4 +692,5 @@ LoggedReview _logged(ReviewRow row) => (
   answerGiven: row.answerGiven,
   script: row.script,
   asked: Ask.values.asNameMap()[row.asked],
+  attempt: row.attempt,
 );

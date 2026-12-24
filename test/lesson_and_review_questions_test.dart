@@ -765,6 +765,7 @@ cards:
               script: null,
               asked: null,
               key: r.key,
+              attempt: false,
             ),
         ], const []);
         expect(text, contains('"grammar"'));
@@ -808,6 +809,7 @@ cards:
             expect(
               banner(tester).detail,
               '${l10n.feedbackAnswer('habláis')}\n'
+              '${l10n.feedbackYouTyped('hablamos')}\n'
               '${l10n.feedbackTableOtherCell('nosotros', 'vosotros')}',
             );
 
@@ -842,17 +844,24 @@ cards:
         expect(
           banner(tester).detail,
           '${l10n.feedbackAnswer('habláis')}\n'
+          '${l10n.feedbackYouTyped('hablar')}\n'
           '${l10n.feedbackTableUninflected('vosotros')}',
         );
       });
 
-      testWidgets('an unmatched wrong answer adds no line', (tester) async {
+      testWidgets('an unmatched wrong answer adds no line about the table', (
+        tester,
+      ) async {
         usePhone(tester);
         await pumpScreen(tester, const GrammarDrill(), state: grammarOn());
         await typeAndCheck(tester, 'comeis');
         final l10n = l10nOf(tester);
         expect(banner(tester).kind, FeedbackKind.wrong);
-        expect(banner(tester).detail, l10n.feedbackAnswer('habláis'));
+        expect(
+          banner(tester).detail,
+          '${l10n.feedbackAnswer('habláis')}\n'
+          '${l10n.feedbackYouTyped('comeis')}',
+        );
       });
     });
 

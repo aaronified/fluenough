@@ -2184,7 +2184,7 @@
   },
   "unitNotOpen": "Not open yet",
   "@unitNotOpen": {
-    "description": "Status of a sentence a lesson has not taught yet."
+    "description": "Status of a sentence that still waits for words or rules the learner does not know."
   },
   "unitShowAll": "Show all {count}",
   "@unitShowAll": {
@@ -3935,6 +3935,16 @@
       }
     }
   },
+  "drillWrongLetters": "Those are Latin letters. Type it in {script} and check again.",
+  "@drillWrongLetters": {
+    "description": "Under the answer field, after an answer typed in Latin letters where the script is wanted. It is not counted as a mistake. {script} is the script's own name.",
+    "placeholders": {
+      "script": {
+        "type": "String",
+        "example": "Devanagari"
+      }
+    }
+  },
   "drillTypeLatin": "Type it in Latin letters, e.g. {example}",
   "@drillTypeLatin": {
     "description": "Label of the answer field when typing the romanisation. example is a reading from the deck.",
@@ -3944,6 +3954,10 @@
         "example": "ladka"
       }
     }
+  },
+  "drillTypeLatinPlain": "Type it in Latin letters",
+  "@drillTypeLatinPlain": {
+    "description": "Label of the answer field when typing the romanisation, where the deck has no other word to show as an example."
   },
   "drillTypeHeard": "Type what you hear",
   "@drillTypeHeard": {
@@ -4737,7 +4751,7 @@
   },
   "setNotLearnt": "Not learnt yet",
   "@setNotLearnt": {
-    "description": "Mark on a set member in a Full list of every verb of the course that the learner has not learnt yet, #515."
+    "description": "Mark on what the learner has not learnt yet: a set member in a Full list of every verb of the course (#515), or a sentence that is open to be learned."
   },
   "setSheetLearnt": "{count, plural, =1{1 form · {learnt} learnt} other{{count} forms · {learnt} learnt}}",
   "@setSheetLearnt": {
@@ -5053,7 +5067,7 @@
   "@drillEndTitle": {
     "description": "Title of the dialog when closing a session part-way."
   },
-  "drillEndBody": "Your answers so far are already recorded.",
+  "drillEndBody": "Your answers so far are saved. Words you haven't learnt yet will start again next time.",
   "@drillEndBody": {
     "description": "Body of the end-session dialog."
   },
@@ -5099,6 +5113,10 @@
   "@feedbackLengthClose": {
     "description": "Speaking drill: the word heard differs from the answer only in a short or a long vowel, which a recogniser cannot reliably hear. Counted as almost right, not wrong."
   },
+  "feedbackToneClose": "Close, mind the tone",
+  "@feedbackToneClose": {
+    "description": "An answer typed in Latin letters whose letters were right but whose tone marks were left out or wrong, as in Mandarin."
+  },
   "feedbackArticle": "Right, but keep the article",
   "@feedbackArticle": {
     "description": "Feedback: right apart from the leading article, like el or la. Still counted as correct."
@@ -5118,6 +5136,16 @@
       "answer": {
         "type": "String",
         "example": "el niño"
+      }
+    }
+  },
+  "feedbackYouTyped": "You typed “{typed}”.",
+  "@feedbackYouTyped": {
+    "description": "Under the right answer, after a wrong typed answer: what the learner typed.",
+    "placeholders": {
+      "typed": {
+        "type": "String",
+        "example": "casa"
       }
     }
   },

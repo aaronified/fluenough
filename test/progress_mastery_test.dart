@@ -215,6 +215,18 @@ void main() {
       _answer(progress, 'a', 4, Duration.zero);
       expect(startedOn(progress.log), DateTime(2026, 9, 1));
       expect(startedOn(const <ReviewEvent>[]), isNull);
+
+      // An answer about a word not learnt yet is an answer too (#2402).
+      final trying = MemoryProgress()
+        ..record(
+          deckId: 'xx-deck',
+          cardId: 'a',
+          mode: DrillMode.recognition,
+          grade: 1,
+          now: _start,
+          attempt: true,
+        );
+      expect(startedOn(trying.log), DateTime(2026, 9, 1));
     });
   });
 

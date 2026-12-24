@@ -109,8 +109,9 @@ abstract final class SkillFit {
     final bySkill = <SkillKey, Map<Object, List<FitReview>>>{};
     final counts = <SkillKey, int>{};
     for (final review in reviews) {
-      // A walkthrough's view of a card is no answer to fit (#694).
-      if (review.asked == Ask.teach) continue;
+      // A walkthrough's view of a card is no answer to fit (#694), and a
+      // learn attempt schedules nothing.
+      if (review.asked == Ask.teach || review.attempt) continue;
       if (!withPlacementCredit && hasCreditShape(review)) continue;
       final skill = skillOf(review.key);
       counts[skill] = (counts[skill] ?? 0) + 1;

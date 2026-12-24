@@ -92,7 +92,7 @@ extension PlacementOutcomes on AppState {
         final seen = <String>{};
         for (final e in progress.log) {
           if (samples.length >= kJoinReviews) break;
-          if (e.isPlaced || !modes.contains(e.mode)) continue;
+          if (e.attempt || e.isPlaced || !modes.contains(e.mode)) continue;
           if (e.at.toUtc().millisecondsSinceEpoch ~/ 86400000 <= o.day) {
             continue;
           }

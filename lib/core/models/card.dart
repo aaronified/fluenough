@@ -879,6 +879,43 @@ class Card {
   String toString() => 'Card($id: $target = $native)';
 }
 
+/// Which cards mean the same as [card] (#2391): a question that shows a
+/// meaning must not offer two of them, and either answers it. `cuántos` and
+/// `cuántas` are both "how many", and `to leave` is one of the meanings of
+/// "to go, to leave". What a card says in brackets counts, so "you (formal)"
+/// is not "you (informal)".
+class SameMeaning {
+  SameMeaning(this.card)
+    : _whole = _key(card.native),
+      _parts = <String>{for (final m in card.meanings) _key(m)};
+
+  final Card card;
+  final String _whole;
+  final Set<String> _parts;
+
+  static String _key(String text) => text.trim().toLowerCase();
+
+  /// Whether [other] means [card]'s whole meaning too, so that its word
+  /// answers [card]'s prompt. A rules table's cell asks for a form of one
+  /// word, so only that word's forms answer it.
+  bool answeredBy(Card other) {
+    if (_whole.isEmpty || other.isGrammarCell != card.isGrammarCell) {
+      return false;
+    }
+    if (other.rule?.word != card.rule?.word) return false;
+    // Cheap first: [Card.meanings] splits the text.
+    bool may(String text) => text.toLowerCase().contains(_whole);
+    return (may(other.native) || other.altNative.any(may)) &&
+        other.meanings.any((m) => _key(m) == _whole);
+  }
+
+  /// Whether [other] and [card] could be taken for one another by meaning:
+  /// either one's whole meaning is among the other's.
+  bool overlaps(Card other) =>
+      answeredBy(other) ||
+      (_whole.isNotEmpty && _parts.contains(_key(other.native)));
+}
+
 /// The words of [text], split at spaces, without what holds no letter, such
 /// as a dash standing alone. Punctuation stays with its word.
 List<String> wordsOf(String text) => <String>[

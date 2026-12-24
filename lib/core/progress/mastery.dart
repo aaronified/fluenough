@@ -272,10 +272,11 @@ bool levelPlaced(
   return true;
 }
 
-/// The day of the first answer in [reviews], or null with none.
+/// The day of the first answer in [reviews], learn attempts included as the
+/// streak and the week count them, or null with none.
 DateTime? startedOn(Iterable<ReviewEvent> reviews) {
   DateTime? first;
-  for (final e in reviews.answered) {
+  for (final e in reviews.practised) {
     if (first == null || e.at.isBefore(first)) first = e.at;
   }
   return first == null ? null : calendarDay(first);

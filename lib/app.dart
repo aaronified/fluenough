@@ -28,6 +28,7 @@ import 'features/today/today_page.dart';
 import 'l10n/app_localizations.dart';
 import 'ui/theme.dart';
 import 'ui/western_digits.dart';
+import 'ui/widgets/nav_label_style.dart';
 import 'ui/widgets/tab_pager.dart';
 
 /// The app: [AppState] at the top, then [MaterialApp] with the interface
@@ -397,6 +398,13 @@ class AppShell extends StatelessWidget {
                 ),
                 bottomNavigationBar: NavigationBar(
                   selectedIndex: current.index,
+                  labelTextStyle: navLabelStyle(context, <String>[
+                    l10n.navToday,
+                    l10n.navDecks,
+                    l10n.navWords,
+                    l10n.navProgress,
+                    l10n.navSettings,
+                  ]),
                   onDestinationSelected: (i) {
                     final changed = tab.value.index != i;
                     tab.value = ShellTab.values[i];

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart' hide Card;
 
 import '../../core/grading/answer_grader.dart';
+import '../../core/grading/romanised.dart' show MarksOff;
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
@@ -13,9 +14,10 @@ import 'drill_session.dart';
 /// | Outcome | Kind | Title | Detail |
 /// | --- | --- | --- | --- |
 /// | exact | correct | Correct | the answer |
+/// | exact, length or tone not typed | close | Close, mind the… | You typed “x”. Written: y |
 /// | accent, article or both | close | Right, but mind… | You typed “x”. Written: y |
 /// | near miss | nearMiss | Almost. Did you mean y? | You typed “x”. Near misses… |
-/// | wrong | wrong | Not quite | Answer: y |
+/// | wrong | wrong | Not quite | Answer: y, then You typed “x” |
 /// | Don't know | wrong | Here it is | Answer: y |
 ///
 /// For a missed accent or article the grade is 4 whichever it was; the
@@ -95,6 +97,13 @@ class AnswerFeedback extends StatelessWidget {
         l10n.feedbackCorrect,
         withHint(shown(graded.matched), answer.typed),
       ),
+      // Right, but the length or the tone was not typed: said, with the
+      // reading as it is written (#2393).
+      AnswerOutcome.exact when answer.marksOff != null => banner(
+        FeedbackKind.close,
+        marksLine(l10n, answer.marksOff!),
+        l10n.feedbackTypedWritten(answer.typed, shown(graded.matched)),
+      ),
       AnswerOutcome.exact => banner(
         FeedbackKind.correct,
         l10n.feedbackCorrect,
@@ -135,10 +144,20 @@ class AnswerFeedback extends StatelessWidget {
         l10n.feedbackWrong,
         spoken
             ? _spokenWrong(l10n, answer, shown(null))
-            : l10n.feedbackAnswer(shown(null)),
+            : <String>[
+                l10n.feedbackAnswer(shown(null)),
+                l10n.feedbackYouTyped(answer.typed.trim()),
+                if (answer.marksOff case final off?) marksLine(l10n, off),
+              ].join('\n'),
       ),
     };
   }
+
+  /// What to mind in a Latin-letter answer whose length or tone is [off].
+  static String marksLine(AppLocalizations l10n, MarksOff off) => switch (off) {
+    MarksOff.length => l10n.feedbackLengthClose,
+    MarksOff.tone => l10n.feedbackToneClose,
+  };
 
   /// "Also: take care" for one or two words, "Also right" for more
   /// (ADR-0050): a hint is a word or two, so a long answer is not repeated.

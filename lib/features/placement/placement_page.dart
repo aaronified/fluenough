@@ -513,7 +513,10 @@ class _PlacementPageState extends State<PlacementPage> {
     final key = ValueKey<Object>(ask);
     final card = ask.card;
     final written = state.deckOf(card)?.language ?? language;
-    final romanised = RomanisedSpelling(state.romanisationFor(written));
+    final romanised = RomanisedSpelling(
+      state.romanisationFor(written),
+      language: written.code,
+    );
     switch (ask) {
       case MatchQuestion():
         return PlacementMatch(

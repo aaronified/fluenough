@@ -106,6 +106,7 @@ abstract interface class ProgressStore implements Listenable {
     String? answerGiven,
     String? script,
     Ask? asked,
+    bool attempt,
   });
 
   /// What the learner has done about leeches, oldest first. Append-only.
@@ -315,9 +316,7 @@ class MemoryProgress extends ChangeNotifier implements ProgressStore {
   SkillParameters get parameters => _parameters;
 
   static Map<String, DateTime> _lastStudied(Iterable<LoggedReview> reviews) =>
-      SkillParameters.lastStudiedIn(<({String cardId, DateTime at})>[
-        for (final r in reviews) (cardId: r.key.cardId, at: r.at),
-      ]);
+      SkillParameters.lastStudiedIn(studiesOf(reviews));
 
   @override
   Future<void> putFitted(SkillKey key, FittedParameters value) async {
@@ -369,6 +368,7 @@ class MemoryProgress extends ChangeNotifier implements ProgressStore {
     String? answerGiven,
     String? script,
     Ask? asked,
+    bool attempt = false,
   }) {
     final key = (cardId: cardId, mode: mode);
     final before = _states[key];
@@ -389,9 +389,19 @@ class MemoryProgress extends ChangeNotifier implements ProgressStore {
       answerGiven: answerGiven,
       script: script,
       asked: asked,
+      attempt: attempt,
       before: before,
       after: after,
     );
+    if (attempt) {
+      // In the log, and nowhere in the schedule.
+      _log.add(event);
+      _index.add(event);
+      _languageTick[skillOf(key).language] = ++_tick;
+      _languageTick[languageOfId(deckId)] = _tick;
+      notifyListeners();
+      return event;
+    }
     _states[key] = after;
     implyReview(_states, _skills, logged(event), parameters: _parameters);
     scriptReview(
@@ -729,19 +739,19 @@ extension ProgressQueries on ProgressStore {
 
   /// New pairs introduced on [day]'s calendar date.
   int newIntroducedOn(DateTime day) =>
-      log.where((e) => e.wasNew && isSameDay(e.at, day)).length;
+      log.where((e) => !e.attempt && e.wasNew && isSameDay(e.at, day)).length;
 
   /// Reviews given on [day]'s calendar date.
   int reviewsOn(DateTime day) =>
-      log.answered.where((e) => isSameDay(e.at, day)).length;
+      log.practised.where((e) => isSameDay(e.at, day)).length;
 
   /// Whether any review was given on [day]'s calendar date.
   bool practisedOn(DateTime day) =>
-      log.answered.any((e) => isSameDay(e.at, day));
+      log.practised.any((e) => isSameDay(e.at, day));
 
   /// Consecutive days with a review, ending today — or yesterday, if today
   /// has none yet, so that a streak is not broken before the day is over.
-  int streakAt(DateTime now) => streakIn(log.answered, now);
+  int streakAt(DateTime now) => streakIn(log.practised, now);
 
   /// Distinct cards of [cardIds], a deck's, reviewed successfully at least
   /// once, in any mode and in any deck: the deck's "Learned" count.

@@ -3593,6 +3593,8 @@ class AppState extends ChangeNotifier {
     }
     for (var i = at.read; i < log.length; i++) {
       final e = log[i];
+      // A word tried and not learned yet is no new word (Plan-Learned-Rule).
+      if (e.attempt) continue;
       if (e.at.isBefore(today)) {
         at.earlier.add(e.cardId);
         at.earlierPairs.add((e.cardId, e.mode));
@@ -4381,7 +4383,14 @@ class AppState extends ChangeNotifier {
   List<Card> _choicePool(Card card, Ask ask) {
     final entry = deckOf(card);
     if (entry == null) return const <Card>[];
-    if (ask.choosesAmongForms) return formChoices(card, ask, entry.cards);
+    // Never a second right answer: another card of the same meaning (#2391).
+    final same = SameMeaning(card);
+    if (ask.choosesAmongForms) {
+      return <Card>[
+        for (final c in formChoices(card, ask, entry.cards))
+          if (!same.overlaps(c)) c,
+      ];
+    }
     final right = ask.optionOf(card);
     final cell = card.isGrammarCell;
     bool alike(Card c) =>
@@ -4389,7 +4398,8 @@ class AppState extends ChangeNotifier {
         c is! QuestionCard &&
         !c.practiceOnly &&
         c.isGrammarCell == cell &&
-        ask.optionOf(c) != right;
+        ask.optionOf(c) != right &&
+        !same.overlaps(c);
     final own = entry.cards.where(alike).toList();
     if (own.map(ask.optionOf).toSet().length >= 3) return own;
     return <Card>[
@@ -4400,6 +4410,28 @@ class AppState extends ChangeNotifier {
             other.deck.native.code == entry.deck.native.code)
           ...other.cards.where(alike),
     ];
+  }
+
+  /// The other cards of [card]'s course whose word answers [card]'s meaning as
+  /// well as its own does (#2391): cuántas for "how many".
+  Iterable<Card> sameMeaningAs(Card card) sync* {
+    final entry = deckOf(card);
+    if (entry == null) return;
+    final same = SameMeaning(card);
+    for (final other in decksOf(entry.language.code)) {
+      if (other.language.code != entry.language.code ||
+          other.deck.native.code != entry.deck.native.code) {
+        continue;
+      }
+      for (final c in other.cards) {
+        if (c.id != card.id &&
+            c is! QuestionCard &&
+            !c.practiceOnly &&
+            same.answeredBy(c)) {
+          yield c;
+        }
+      }
+    }
   }
 
   /// [card]'s minimal-pair partner (ADR-0034), as a deck of its language and
@@ -4527,7 +4559,7 @@ class AppState extends ChangeNotifier {
     final at = now();
     final today = dateOnly(at);
     final answers = <SessionAnswer>[
-      for (final e in progress.log.answered)
+      for (final e in progress.log.practised)
         if (!e.at.isBefore(today) && Abilities.languageOf(e.cardId) == language)
           SessionAnswer(
             skill: Skill.of(e.mode),
@@ -5171,7 +5203,8 @@ class AppState extends ChangeNotifier {
   }
 
   /// The cards a lesson in [language] can teach, in their order: from
-  /// [deckId], or else from the pending units (ADR-0013). Those not taught
+  /// [deckId], or from [deckIds], a unit's decks in their order,
+  /// or else from the pending units (ADR-0013). Those not taught
   /// yet that can be drilled now, and with [tags] given, only those
   /// carrying one of them: a deck page's tag chips. A sentence waits until
   /// its words and rules are known, and a rules table's cell until its word
@@ -5179,10 +5212,12 @@ class AppState extends ChangeNotifier {
   List<Card> untaughtCards(
     String language, {
     String? deckId,
+    Set<String>? deckIds,
     Set<String> tags = const <String>{},
   }) {
-    final cards = deckId != null
-        ? deckById(deckId)?.cards ?? const <Card>[]
+    final from = deckId == null ? deckIds : <String>{deckId};
+    final cards = from != null
+        ? <Card>[for (final id in from) ...?deckById(id)?.cards]
         : <Card>[
             ..._alternating(<List<DeckEntry>>[
               for (final unit in pendingUnits)
@@ -5250,7 +5285,7 @@ class AppState extends ChangeNotifier {
     final cards = <Card>[
       for (final card in untaughtCards(
         request.language!,
-        deckId: request.deckIds?.single,
+        deckIds: request.deckIds,
         tags: request.tags,
       ))
         if (!exclude.contains(card.id) &&
@@ -5685,6 +5720,9 @@ class AppState extends ChangeNotifier {
   /// A grade 5 with no [elapsed] time and no [answerGiven] has the shape of
   /// placement credit (`ReviewEvent.hasCreditShape`); this never writes it
   /// for a real answer (see below), and `creditPlacement` alone writes it.
+  ///
+  /// An [attempt] is an answer about an item not learned by it, given [at]:
+  /// logged, and skipped by the scheduler (`ReviewEvent.attempt`).
   ReviewEvent record(
     SessionItem item,
     int grade, {
@@ -5692,6 +5730,8 @@ class AppState extends ChangeNotifier {
     String? answerGiven,
     String? script,
     Ask? asked,
+    bool attempt = false,
+    DateTime? at,
   }) {
     _recordingLanguage = deckById(item.card.deckId)?.language.code;
     // A real answer is never written in the shape of placement credit
@@ -5704,33 +5744,22 @@ class AppState extends ChangeNotifier {
     );
     final ReviewEvent event;
     try {
-      event = _record(item, grade, elapsed, answerGiven, script, asked);
+      event = progress.record(
+        deckId: item.card.deckId,
+        cardId: item.card.id,
+        mode: item.mode,
+        grade: grade,
+        now: at ?? _batchAt ?? now(),
+        elapsed: elapsed,
+        answerGiven: answerGiven,
+        script: script,
+        asked: asked,
+        attempt: attempt,
+      );
     } finally {
       _recordingLanguage = null;
     }
     if (settings.autoAdjust) tuner.afterReview(event);
-    return event;
-  }
-
-  ReviewEvent _record(
-    SessionItem item,
-    int grade,
-    Duration elapsed,
-    String? answerGiven,
-    String? script,
-    Ask? asked,
-  ) {
-    final event = progress.record(
-      deckId: item.card.deckId,
-      cardId: item.card.id,
-      mode: item.mode,
-      grade: grade,
-      now: _batchAt ?? now(),
-      elapsed: elapsed,
-      answerGiven: answerGiven,
-      script: script,
-      asked: asked,
-    );
     return event;
   }
 
