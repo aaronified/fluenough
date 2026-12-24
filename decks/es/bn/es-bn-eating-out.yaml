@@ -27,17 +27,17 @@ cards:
       "Miro la carta antes de pedir.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-1260":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "vaso": "গ্লাস" }
     examples:
       "Quiero un vaso de agua.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        bases: { "un": "একটা", "vaso": "গ্লাস", "de": "-এর, -র" }
       "El vaso está sucio.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "vaso": "গ্লাস" }
   "es-1261":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Necesito una servilleta, por favor.":
-        bases: { "una": "একটা", "por": "জন্য" }
+        bases: { "una": "একটা", "por": "জন্য", "favor": "অনুগ্রহ" }
       "La servilleta está en la mesa.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-1262":
@@ -46,7 +46,7 @@ cards:
       "¿Me pasa la sal y la pimienta?":
         bases: { "Me": "আমাকে; আমার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Sin pimienta, por favor.":
-        bases: { "por": "জন্য" }
+        bases: { "Sin": "ছাড়া", "por": "জন্য", "favor": "অনুগ্রহ" }
   "es-1263":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -90,7 +90,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Un refresco, por favor.":
-        bases: { "Un": "একটা", "por": "জন্য" }
+        bases: { "Un": "একটা", "por": "জন্য", "favor": "অনুগ্রহ" }
       "Tomo un refresco con la comida.":
         bases: { "un": "একটা", "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1270":
@@ -99,29 +99,31 @@ cards:
       "Tomo un café en la barra.":
         bases: { "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Hay tres personas en la barra.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1271":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El bocadillo es de jamón.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-1272":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pastel": "কেক" }
     examples:
       "El pastel es de chocolate.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pastel": "কেক", "de": "-এর, -র" }
       "Quiero un pastel de fresa.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        bases: { "un": "একটা", "pastel": "কেক", "de": "-এর, -র" }
   "es-1273":
     examples:
       "El café es muy amargo.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "El té es amargo sin azúcar.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sin": "ছাড়া" }
   "es-1274":
     examples:
       "El vinagre es ácido.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Este vino es muy ácido.":
+        bases: { "Este": "এই" }
   "es-1275":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -141,7 +143,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Una jarra de agua, por favor.":
-        bases: { "Una": "একটা", "de": "-এর, -র", "por": "জন্য" }
+        bases: { "Una": "একটা", "de": "-এর, -র", "por": "জন্য", "favor": "অনুগ্রহ" }
       "La jarra está llena.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1279":
@@ -162,7 +164,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay un mantel en la mesa.":
-        bases: { "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El mantel es blanco.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1282":
@@ -187,7 +189,7 @@ cards:
   "es-1285":
     examples:
       "¿Me trae agua, por favor?":
-        bases: { "Me": "আমাকে; আমার", "por": "জন্য" }
+        bases: { "Me": "আমাকে; আমার", "por": "জন্য", "favor": "অনুগ্রহ" }
       "Mi amigo trae el vino.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1286":
@@ -207,7 +209,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Una copa de vino, por favor.":
-        bases: { "Una": "একটা", "de": "-এর, -র", "por": "জন্য" }
+        bases: { "Una": "একটা", "de": "-এর, -র", "por": "জন্য", "favor": "অনুগ্রহ" }
       "Brindamos con una copa.":
         bases: { "con": "সঙ্গে", "una": "একটা" }
   "es-1289":

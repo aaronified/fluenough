@@ -3,147 +3,278 @@ id: "es-hi-everyday-verbs"
 kind: "layer"
 core: "es-everyday-verbs"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "रोज़ की क्रियाएँ"
+description: "आम दिन की क्रियाएँ: खाना और पकाना, सफ़ाई, ख़रीदारी, बाहर जाना, पढ़ना-लिखना और सीखना। -ar, -er और -ir वाली नियमित क्रियाएँ, हर एक का मूल रूप। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0280":
+    native: "ख़रीदना"
+    notes:
+      "n1": "comprar यानी ख़रीदना। यह -ar वाली नियमित क्रिया है: compro, compras, compra।"
     examples:
       "Quiero comprar pan.":
-        bases: { "pan": "ब्रेड" }
+        native: "मैं ब्रेड ख़रीदना चाहता हूँ।"
+        bases: { "comprar": "ख़रीदना", "pan": "ब्रेड" }
       "Voy a comprar leche.":
-        bases: { "a": "को; (किसी जगह) की ओर", "leche": "दूध" }
+        native: "मैं दूध ख़रीदने जा रहा हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "comprar": "ख़रीदना", "leche": "दूध" }
   "es-0281":
+    native: "चलना"
+    notes:
+      "n1": "caminar यानी पैदल चलना। यह -ar वाली नियमित क्रिया है: camino, caminas, camina।"
     examples:
       "Me gusta caminar por el parque.":
-        bases: { "Me": "मुझे", "gusta": "पसंद आना", "por": "से होकर", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे पार्क में टहलना पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "caminar": "चलना", "por": "से होकर", "el": "(पुल्लिंग का आर्टिकल)" }
       "Quiero caminar a casa.":
-        bases: { "a": "को; (किसी जगह) की ओर" }
+        native: "मैं पैदल घर जाना चाहता हूँ।"
+        bases: { "caminar": "चलना", "a": "को; (किसी जगह) की ओर", "casa": "घर" }
   "es-0282":
+    native: "नाश्ता करना"
+    notes: { "n1": "desayunar यानी नाश्ता करना। desayuno संज्ञा है: नाश्ता।" }
     examples:
       "Quiero desayunar a las siete.":
-        bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं सात बजे नाश्ता करना चाहता हूँ।"
+        bases:
+          "desayunar": "नाश्ता करना"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "Antes de salir, quiero desayunar.":
-        bases: { "de": "का" }
+        native: "निकलने से पहले मैं नाश्ता करना चाहता हूँ।"
+        bases: { "Antes": "पहले", "de": "का", "desayunar": "नाश्ता करना" }
   "es-0283":
+    native: "रात का खाना खाना"
+    notes: { "n1": "cenar यानी रात का खाना खाना, भरपूर हो या हल्का।" }
     examples:
       "Vamos a cenar juntos.":
-        bases: { "a": "को; (किसी जगह) की ओर", "juntos": "साथ में; मिलकर" }
+        native: "हम साथ में रात का खाना खाने वाले हैं।"
+        bases: { "a": "को; (किसी जगह) की ओर", "cenar": "रात का खाना खाना", "juntos": "साथ में; मिलकर" }
       "Me gusta cenar temprano.":
-        bases: { "Me": "मुझे", "gusta": "पसंद आना" }
+        native: "मुझे रात का खाना जल्दी खाना पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "cenar": "रात का खाना खाना", "temprano": "जल्दी; समय से पहले" }
   "es-0284":
+    native: "पकाना"
+    notes:
+      "n1": "cocinar यानी पकाना। cocina (रसोई) संज्ञा है, और 'वह पकाता है' भी ऐसे ही लिखते हैं।"
     examples:
       "Me gusta cocinar para mi familia.":
-        bases: { "Me": "मुझे", "gusta": "पसंद आना", "para": "के लिए", "familia": "परिवार" }
+        native: "मुझे अपने परिवार के लिए खाना बनाना पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "cocinar": "पकाना", "para": "के लिए", "familia": "परिवार" }
       "Mi abuelo sabe cocinar muy bien.":
-        bases: { "abuelo": "दादा; नाना", "muy": "बहुत" }
+        native: "मेरे दादा बहुत अच्छा खाना बनाना जानते हैं।"
+        bases: { "abuelo": "दादा; नाना", "sabe": "जानना", "cocinar": "पकाना", "muy": "बहुत", "bien": "अच्छे से; अच्छा" }
   "es-0285":
+    native: "साफ़ करना"
+    notes: { "n1": "limpiar यानी साफ़ करना। limpio विशेषण है: साफ़।" }
     examples:
       "Hay que limpiar la mesa.":
-        bases: { "Hay": "होना (मौजूद)", "que": "कि", "la": "(स्त्रीलिंग का आर्टिकल)", "mesa": "मेज़" }
+        native: "मेज़ साफ़ करनी है।"
+        bases: { "Hay": "होना (मौजूद)", "que": "कि", "limpiar": "साफ़ करना", "la": "(स्त्रीलिंग का आर्टिकल)", "mesa": "मेज़" }
       "Voy a limpiar el baño.":
-        bases: { "a": "को; (किसी जगह) की ओर", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बाथरूम साफ़ करने जा रहा हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "limpiar": "साफ़ करना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0286":
+    native: "धोना"
+    notes: { "n1": "lavar यानी धोना। कपड़े, बर्तन और हाथ, सबके लिए चलता है।" }
     examples:
       "Hay que lavar los platos.":
-        bases: { "Hay": "होना (मौजूद)", "que": "कि", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "बर्तन धोने हैं।"
+        bases: { "Hay": "होना (मौजूद)", "que": "कि", "lavar": "धोना", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
       "Quiero lavar la ropa.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं कपड़े धोना चाहता हूँ।"
+        bases: { "lavar": "धोना", "la": "(स्त्रीलिंग का आर्टिकल)", "ropa": "कपड़े" }
   "es-0287":
+    native: "इस्तेमाल करना"
+    notes:
+      "n1": "usar यानी इस्तेमाल करना। यह -ar वाली नियमित क्रिया है: uso, usas, usa।"
     examples:
+      "¿Puedo usar tu teléfono?":
+        native: "क्या मैं तुम्हारा फ़ोन इस्तेमाल कर सकता हूँ?"
+        bases: { "Puedo": "सकना", "usar": "इस्तेमाल करना", "teléfono": "फ़ोन" }
       "Quiero usar el libro para estudiar.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "libro": "किताब", "para": "के लिए" }
+        native: "मैं पढ़ाई के लिए यह किताब इस्तेमाल करना चाहता हूँ।"
+        bases: { "usar": "इस्तेमाल करना", "el": "(पुल्लिंग का आर्टिकल)", "libro": "किताब", "para": "के लिए" }
   "es-0288":
+    native: "चाहिए होना"
+    notes:
+      "n1": "necesitar यानी ज़रूरत होना। चीज़ सीधे इसके बाद आती है: necesito dinero (मुझे पैसे चाहिए)।"
     examples:
       "Voy a necesitar ayuda.":
-        bases: { "a": "को; (किसी जगह) की ओर" }
+        native: "मुझे मदद की ज़रूरत पड़ेगी।"
+        bases: { "a": "को; (किसी जगह) की ओर", "necesitar": "चाहिए होना" }
       "Es normal necesitar ayuda a veces.":
-        bases: { "a": "को; (किसी जगह) की ओर", "veces": "बार" }
+        native: "कभी-कभी मदद की ज़रूरत होना आम बात है।"
+        bases: { "normal": "सामान्य; आम", "necesitar": "चाहिए होना", "a": "को; (किसी जगह) की ओर", "veces": "बार" }
   "es-0289":
+    native: "ढूँढना"
+    notes:
+      "n1": "buscar यानी ढूँढना। यह -ar वाली नियमित क्रिया है: busco, buscas, busca।"
     examples:
       "Voy a buscar las llaves.":
-        bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं चाबियाँ ढूँढने जा रहा हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "buscar": "ढूँढना", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "Quiero buscar un piso.":
-        bases: { "un": "एक" }
+        native: "मैं एक फ़्लैट ढूँढना चाहता हूँ।"
+        bases: { "buscar": "ढूँढना", "un": "एक" }
   "es-0290":
     native: "पहुँचना"
+    notes: { "n1": "llegar यानी पहुँचना। यह salir (निकलना) का उलटा है।" }
     examples:
       "Quiero llegar a tiempo.":
-        bases: { "llegar": "पहुँचना", "a": "को; (किसी जगह) की ओर" }
+        native: "मैं समय पर पहुँचना चाहता हूँ।"
+        bases: { "llegar": "पहुँचना", "a": "को; (किसी जगह) की ओर", "tiempo": "समय" }
       "Ana va a llegar mañana.":
+        native: "एना कल पहुँचने वाली है।"
         bases: { "Ana": "एना", "a": "को; (किसी जगह) की ओर", "llegar": "पहुँचना", "mañana": "कल (आने वाला)" }
   "es-0291":
+    native: "सुनना"
+    notes:
+      "n1": "escuchar यानी ध्यान से सुनना। oír यानी सुनाई देना, बिना कोशिश के।"
     examples:
       "Me gusta escuchar música.":
-        bases: { "Me": "मुझे", "gusta": "पसंद आना" }
+        native: "मुझे संगीत सुनना पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "escuchar": "सुनना", "música": "संगीत" }
       "Quiero escuchar el mensaje.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं मैसेज सुनना चाहता हूँ।"
+        bases: { "escuchar": "सुनना", "el": "(पुल्लिंग का आर्टिकल)", "mensaje": "मैसेज; संदेश" }
   "es-0292":
+    native: "देखना (ध्यान से)"
+    notes:
+      "n1": "mirar यानी किसी चीज़ की ओर देखना या उसे देखते रहना। ver यानी दिखना, देखना।"
     examples:
       "Me gusta mirar la televisión.":
-        bases: { "Me": "मुझे", "gusta": "पसंद आना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुझे टीवी देखना पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "mirar": "देखना (ध्यान से)", "la": "(स्त्रीलिंग का आर्टिकल)", "televisión": "टीवी" }
       "Voy a mirar el mapa.":
-        bases: { "a": "को; (किसी जगह) की ओर", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं नक़्शा देखने जा रहा हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "mirar": "देखना (ध्यान से)", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0293":
+    native: "तैयार करना; बनाना"
+    notes: { "n1": "preparar यानी तैयार करना: preparar la comida (खाना बनाना)।" }
     examples:
       "Voy a preparar la comida.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "comida": "खाना" }
+        native: "मैं खाना बनाने जा रहा हूँ।"
+        bases:
+          "a": "को; (किसी जगह) की ओर"
+          "preparar": "तैयार करना; बनाना"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "comida": "खाना"
       "Quiero preparar un café.":
-        bases: { "un": "एक" }
+        native: "मैं कॉफ़ी बनाना चाहता हूँ।"
+        bases: { "preparar": "तैयार करना; बनाना", "un": "एक" }
   "es-0294":
+    native: "नाचना"
+    notes:
+      "n1": "bailar यानी नाचना। यह -ar वाली नियमित क्रिया है: bailo, bailas, baila।"
     examples:
       "Me gusta bailar con mis amigos.":
-        bases: { "Me": "मुझे", "gusta": "पसंद आना", "con": "के साथ", "mis": "मेरा" }
+        native: "मुझे अपने दोस्तों के साथ नाचना पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "bailar": "नाचना", "con": "के साथ", "mis": "मेरा", "amigos": "दोस्त" }
       "Ana quiere bailar esta noche.":
-        bases: { "Ana": "एना", "noche": "रात" }
+        native: "एना आज रात नाचना चाहती है।"
+        bases: { "Ana": "एना", "bailar": "नाचना", "noche": "रात" }
   "es-0295":
+    native: "पैसे देना; चुकाना"
+    notes:
+      "n1": "pagar यानी पैसे देना। यह -ar वाली नियमित क्रिया है: pago, pagas, paga।"
     examples:
       "Quiero pagar con tarjeta.":
-        bases: { "con": "के साथ" }
+        native: "मैं कार्ड से पैसे देना चाहता हूँ।"
+        bases: { "pagar": "पैसे देना; चुकाना", "con": "के साथ" }
       "Voy a pagar la cuenta.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं बिल चुकाने जा रहा हूँ।"
+        bases:
+          "a": "को; (किसी जगह) की ओर"
+          "pagar": "पैसे देना; चुकाना"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-0296":
+    native: "पढ़ना"
+    notes:
+      "n1": "leer यानी पढ़ना। यह -er वाली नियमित क्रिया है: leo, lees, lee।"
     examples:
       "Me gusta leer por la noche.":
-        bases: { "Me": "मुझे", "gusta": "पसंद आना", "por": "से होकर", "la": "(स्त्रीलिंग का आर्टिकल)", "noche": "रात" }
+        native: "मुझे रात को पढ़ना पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "leer": "पढ़ना", "por": "से होकर", "la": "(स्त्रीलिंग का आर्टिकल)", "noche": "रात" }
       "Quiero leer el periódico.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं अख़बार पढ़ना चाहता हूँ।"
+        bases: { "leer": "पढ़ना", "el": "(पुल्लिंग का आर्टिकल)", "periódico": "अख़बार" }
   "es-0297":
+    native: "लिखना"
+    notes:
+      "n1": "escribir यानी लिखना। यह -ir वाली नियमित क्रिया है: escribo, escribes, escribe।"
     examples:
       "Quiero escribir una carta.":
-        bases: { "una": "एक" }
+        native: "मैं एक चिट्ठी लिखना चाहता हूँ।"
+        bases: { "escribir": "लिखना", "una": "एक", "carta": "चिट्ठी" }
       "Voy a escribir a Luis.":
-        bases: { "a": "को; (किसी जगह) की ओर", "Luis": "लुइस" }
+        native: "मैं लुइस को लिखने जा रहा हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "escribir": "लिखना", "Luis": "लुइस" }
   "es-0298":
+    native: "खोलना"
+    notes:
+      "n1": "abrir यानी खोलना। यह -ir वाली नियमित क्रिया है: abro, abres, abre।"
     examples:
       "Voy a abrir la puerta.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं दरवाज़ा खोलने जा रहा हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "abrir": "खोलना", "la": "(स्त्रीलिंग का आर्टिकल)", "puerta": "दरवाज़ा" }
       "Hay que abrir la ventana.":
-        bases: { "Hay": "होना (मौजूद)", "que": "कि", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "खिड़की खोलनी है।"
+        bases: { "Hay": "होना (मौजूद)", "que": "कि", "abrir": "खोलना", "la": "(स्त्रीलिंग का आर्टिकल)", "ventana": "खिड़की" }
   "es-0299":
+    native: "सीखना"
+    notes:
+      "n1": "aprender यानी सीखना। यह -er वाली नियमित क्रिया है: aprendo, aprendes, aprende।"
     examples:
       "Quiero aprender español.":
-        bases: { "español": "स्पेनिश" }
+        native: "मैं स्पेनिश सीखना चाहता हूँ।"
+        bases: { "aprender": "सीखना", "español": "स्पेनिश" }
       "Me gusta aprender idiomas.":
-        bases: { "Me": "मुझे", "gusta": "पसंद आना" }
+        native: "मुझे भाषाएँ सीखना पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "aprender": "सीखना", "idiomas": "भाषा" }
   "es-0300":
+    native: "तय करना"
+    notes:
+      "n1": "decidir यानी तय करना। यह -ir वाली नियमित क्रिया है: decido, decides, decide।"
     examples:
       "Tengo que decidir hoy.":
-        bases: { "que": "कि", "hoy": "आज" }
+        native: "मुझे आज तय करना है।"
+        bases: { "que": "कि", "decidir": "तय करना", "hoy": "आज" }
+      "Es difícil decidir.":
+        native: "तय करना मुश्किल है।"
+        bases: { "difícil": "मुश्किल", "decidir": "तय करना" }
   "es-0301":
+    native: "पाना; ग्रहण करना"
+    notes: { "n1": "recibir यानी पाना, जब कोई कुछ भेजे या दे।" }
     examples:
       "Quiero recibir un correo.":
-        bases: { "un": "एक" }
+        native: "मैं चाहता हूँ कि मुझे एक ईमेल मिले।"
+        bases: { "recibir": "पाना; ग्रहण करना", "un": "एक", "correo": "ईमेल" }
       "Voy a recibir una carta.":
-        bases: { "a": "को; (किसी जगह) की ओर", "una": "एक" }
+        native: "मुझे एक चिट्ठी मिलने वाली है।"
+        bases: { "a": "को; (किसी जगह) की ओर", "recibir": "पाना; ग्रहण करना", "una": "एक", "carta": "चिट्ठी" }
   "es-0302":
+    native: "बुलाना"
+    notes: { "n1": "llamar यानी बुलाना या फ़ोन करना। llamarse यानी नाम होना।" }
     examples:
       "Voy a llamar a mi madre.":
-        bases: { "a": "को; (किसी जगह) की ओर", "madre": "माँ" }
+        native: "मैं अपनी माँ को फ़ोन करने जा रहा हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "llamar": "बुलाना", "madre": "माँ" }
       "Quiero llamar al médico.":
-        bases: { "al": "की ओर; को (a + el)", "médico": "डॉक्टर" }
+        native: "मैं डॉक्टर को बुलाना चाहता हूँ।"
+        bases: { "llamar": "बुलाना", "al": "की ओर; को (a + el)", "médico": "डॉक्टर" }
   "es-0303":
+    native: "मदद करना"
+    notes:
+      "n1": "ayudar यानी मदद करना। यह -ar वाली नियमित क्रिया है: ayudo, ayudas, ayuda।"
     examples:
       "Quiero ayudar a mi hermano.":
-        bases: { "a": "को; (किसी जगह) की ओर", "hermano": "भाई" }
+        native: "मैं अपने भाई की मदद करना चाहता हूँ।"
+        bases: { "ayudar": "मदद करना", "a": "को; (किसी जगह) की ओर", "hermano": "भाई" }
       "Es bueno ayudar a los vecinos.":
-        bases: { "a": "को; (किसी जगह) की ओर", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "पड़ोसियों की मदद करना अच्छी बात है।"
+        bases:
+          "ayudar": "मदद करना"
+          "a": "को; (किसी जगह) की ओर"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "vecinos": "पड़ोसी"

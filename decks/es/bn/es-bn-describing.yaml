@@ -3,218 +3,417 @@ id: "es-bn-describing"
 kind: "layer"
 core: "es-describing"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জিনিস আর অনুভূতির বর্ণনা"
+description: "চেহারা, স্বাদ, দাম, কঠিন-সহজ, অনুভূতি আর জিনিসের অবস্থা বোঝানো বিশেষণ, প্রতিটার উলটোটা সমেত। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0404":
+    native: "কুৎসিত; বিশ্রী"
+    notes: { "n1": "feo মানে কুৎসিত। উলটো bonito (সুন্দর)।" }
     examples:
       "El edificio es feo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বাড়িটা দেখতে বিশ্রী।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "feo": "কুৎসিত; বিশ্রী" }
       "Ana tiene un perro feo.":
-        bases: { "Ana": "আনা", "un": "একটা" }
+        native: "আনার কুকুরটা দেখতে বিশ্রী।"
+        bases: { "Ana": "আনা", "un": "একটা", "perro": "কুকুর", "feo": "কুৎসিত; বিশ্রী" }
   "es-0405":
+    native: "সুন্দর; মিষ্টি"
+    notes:
+      "n1": "bonito মানে সুন্দর, মানুষের চেয়ে জিনিস আর জায়গার কথায় বেশি চলে।"
     examples:
       "La casa es bonita.":
+        native: "বাড়িটা সুন্দর।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bonita": "সুন্দর" }
       "¡Qué bonito es el parque!":
+        native: "পার্কটা কী সুন্দর!"
         bases: { "bonito": "সুন্দর", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0406":
+    native: "সুদর্শন; দেখতে সুন্দর"
+    notes: { "n1": "guapo মানে দেখতে সুন্দর। মানুষের কথায় চলে।" }
+    examples:
+      "Mi hermano es muy guapo.":
+        native: "আমার ভাই দেখতে খুব সুন্দর।"
+        bases: { "guapo": "সুদর্শন" }
+      "Ese chico es guapo.":
+        native: "ওই ছেলেটা দেখতে সুন্দর।"
+        bases: { "Ese": "ওই", "guapo": "সুদর্শন" }
   "es-0407":
+    native: "গরম"
+    notes: { "n1": "caliente মানে গরম, খাবার-পানীয় আর আবহাওয়ার কথায়।" }
     examples:
       "La sopa está muy caliente.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "স্যুপটা খুব গরম।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "caliente": "গরম" }
       "El café está caliente.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কফিটা গরম।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "caliente": "গরম" }
   "es-0408":
+    native: "ঠান্ডা"
+    notes: { "n1": "frío মানে ঠান্ডা। hace frío মানে ঠান্ডা পড়েছে (আবহাওয়া)।" }
     examples:
       "Hace frío en invierno.":
-        bases: { "en": "মধ্যে" }
+        native: "শীতকালে ঠান্ডা পড়ে।"
+        bases: { "frío": "ঠান্ডা", "en": "মধ্যে", "invierno": "শীতকাল" }
       "El agua está fría.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "জলটা ঠান্ডা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "fría": "ঠান্ডা" }
   "es-0409":
+    native: "সুস্বাদু; বড়লোক"
+    notes:
+      "n1": "খাবারের কথায় rico মানে সুস্বাদু, টাকার কথায় বড়লোক। স্বাদের উলটো soso (পানসে)।"
     examples:
       "La comida es muy rica.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "খাবারটা খুব ভালো খেতে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "rica": "সুস্বাদু" }
       "El pan está rico.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পাউরুটিটা ভালো খেতে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "rico": "সুস্বাদু" }
   "es-0410":
+    native: "সুস্বাদু"
+    notes: { "n1": "sabroso মানে সুস্বাদু, খাবারের কথায়। rico বেশি চলে।" }
     examples:
+      "Esta sopa es muy sabrosa.":
+        native: "এই স্যুপটা খুব ভালো খেতে।"
+        bases: { "Esta": "এই", "sabrosa": "সুস্বাদু" }
       "Comí un pastel sabroso.":
-        bases: { "un": "একটা" }
+        native: "আমি একটা ভালো কেক খেলাম।"
+        bases: { "un": "একটা", "pastel": "কেক", "sabroso": "সুস্বাদু" }
   "es-0411":
+    native: "সস্তা"
+    notes: { "n1": "barato মানে সস্তা। উলটো caro (দামি)।" }
     examples:
+      "Este libro es barato.":
+        native: "এই বইটা সস্তা।"
+        bases: { "Este": "এই", "barato": "সস্তা" }
       "La fruta está barata hoy.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আজ ফল সস্তা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "barata": "সস্তা" }
   "es-0412":
     native: "দামি"
+    notes: { "n1": "caro মানে দামি। উলটো barato।" }
     examples:
       "El taxi es caro.":
+        native: "ট্যাক্সির ভাড়া বেশি।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "caro": "দামি" }
       "Los zapatos son muy caros.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "caros": "দামি" }
+        native: "জুতোটা খুব দামি।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "zapatos": "জুতো", "caros": "দামি" }
   "es-0413":
     native: "সহজ"
+    notes: { "n1": "fácil মানে সহজ। উলটো difícil।" }
     examples:
       "La lección es fácil.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fácil": "সহজ" }
+        native: "পাঠটা সহজ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lección": "পাঠ; পড়া", "fácil": "সহজ" }
       "Hablar español es fácil.":
+        native: "স্প্যানিশ বলা সহজ।"
         bases: { "español": "স্প্যানিশ", "fácil": "সহজ" }
   "es-0414":
+    native: "কঠিন; শক্ত"
+    notes: { "n1": "difícil মানে কঠিন। বহুবচন difíciles।" }
     examples:
       "El examen es difícil.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পরীক্ষাটা কঠিন।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "examen": "পরীক্ষা", "difícil": "কঠিন" }
+      "Es difícil leer sin gafas.":
+        native: "চশমা ছাড়া পড়া কঠিন।"
+        bases: { "difícil": "কঠিন", "sin": "ছাড়া", "gafas": "চশমা" }
   "es-0415":
+    native: "আস্তে; ধীর"
+    notes: { "n1": "lento মানে ধীর, জিনিস আর মানুষের কথায়। উলটো rápido।" }
     examples:
       "El tren es muy lento.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ট্রেনটা খুব আস্তে চলে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "lento": "আস্তে; ধীর" }
+      "Internet es lento hoy.":
+        native: "আজ ইন্টারনেট স্লো।"
+        bases: { "Internet": "ইন্টারনেট", "lento": "আস্তে; ধীর" }
   "es-0416":
+    native: "পরিষ্কার"
+    notes: { "n1": "limpio মানে পরিষ্কার। উলটো sucio (নোংরা)।" }
     examples:
       "La cocina está limpia.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রান্নাঘরটা পরিষ্কার।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "limpia": "পরিষ্কার" }
+      "Mi camisa está limpia.":
+        native: "আমার শার্টটা পরিষ্কার।"
+        bases: { "camisa": "শার্ট; জামা", "limpia": "পরিষ্কার" }
   "es-0417":
+    native: "নোংরা"
+    notes: { "n1": "sucio মানে নোংরা। উলটো limpio।" }
     examples:
       "El suelo está sucio.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "মেঝেটা নোংরা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sucio": "নোংরা" }
       "Las manos están sucias.":
-        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "হাত নোংরা।"
+        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "manos": "হাত", "sucias": "নোংরা" }
   "es-0418":
+    native: "খুশি"
+    notes:
+      "n1": "contento মানে খুশি, অল্প সময়ের জন্য। এর সঙ্গে estar বসে: estoy contento।"
     examples:
       "Estoy contento con el resultado.":
-        bases: { "con": "সঙ্গে", "el": "(পুংলিঙ্গের আর্টিকেল)", "resultado": "ফল; রেজাল্ট" }
+        native: "ফল নিয়ে আমি খুশি।"
+        bases: { "contento": "খুশি", "con": "সঙ্গে", "el": "(পুংলিঙ্গের আর্টিকেল)", "resultado": "ফল; রেজাল্ট" }
+      "Mi madre está contenta hoy.":
+        native: "আমার মা আজ খুশি।"
+        bases: { "contenta": "খুশি" }
   "es-0419":
     native: "মন খারাপ"
+    notes: { "n1": "triste মানে মন খারাপ, দুঃখী। দুই লিঙ্গেই এক।" }
     examples:
       "¿Por qué estás triste?":
         native: "তোমার মন খারাপ কেন?"
-        bases: { "triste": "মন খারাপ" }
+        bases: { "Por": "-এর জন্য; কারণে", "triste": "মন খারাপ" }
       "Ana está triste porque llueve.":
-        bases: { "Ana": "আনা", "triste": "মন খারাপ" }
+        native: "বৃষ্টি হচ্ছে বলে আনার মন খারাপ।"
+        bases: { "Ana": "আনা", "triste": "মন খারাপ", "porque": "কারণ", "llueve": "বৃষ্টি হওয়া" }
   "es-0420":
     native: "ক্লান্ত"
+    notes: { "n1": "cansado মানে ক্লান্ত। এর সঙ্গে estar বসে: estoy cansado।" }
     examples:
       "Estoy muy cansado hoy.":
+        native: "আজ আমি খুব ক্লান্ত।"
         bases: { "cansado": "ক্লান্ত" }
       "Mi padre está cansado después de trabajar.":
+        native: "কাজের পরে আমার বাবা ক্লান্ত।"
         bases: { "cansado": "ক্লান্ত", "de": "-এর, -র" }
   "es-0421":
+    native: "অসুস্থ"
+    notes: { "n1": "enfermo মানে অসুস্থ। স্ত্রীলিঙ্গ enferma।" }
     examples:
+      "Mi hijo está enfermo.":
+        native: "আমার ছেলে অসুস্থ।"
+        bases: { "enfermo": "অসুস্থ" }
       "La madre de Ana está enferma.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Ana": "আনা" }
+        native: "আনার মা অসুস্থ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Ana": "আনা", "enferma": "অসুস্থ" }
   "es-0422":
+    native: "মিশুকে; ভালো"
+    notes: { "n1": "simpático মানে মিশুকে, ভালো স্বভাবের, মানুষের কথায়।" }
     examples:
+      "Mi profesor es muy simpático.":
+        native: "আমার স্যার খুব ভালো মানুষ।"
+        bases: { "simpático": "মিশুকে; ভালো" }
       "Ana es simpática con todos.":
-        bases: { "Ana": "আনা", "con": "সঙ্গে" }
+        native: "আনা সবার সঙ্গে ভালো ব্যবহার করে।"
+        bases: { "Ana": "আনা", "simpática": "মিশুকে; ভালো", "con": "সঙ্গে" }
   "es-0423":
+    native: "একঘেয়ে; বিরক্ত (একঘেয়েমিতে)"
+    notes:
+      "n1": "জিনিসের কথায় aburrido মানে একঘেয়ে, আর মানুষের কথায় যার একঘেয়ে লাগছে।"
     examples:
       "La película es aburrida.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "película": "সিনেমা" }
+        native: "সিনেমাটা বোরিং।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "película": "সিনেমা", "aburrida": "একঘেয়ে; বোরিং" }
       "Estoy aburrido en casa.":
-        bases: { "en": "মধ্যে" }
+        native: "বাড়িতে আমার বোর লাগছে।"
+        bases: { "aburrido": "একঘেয়ে; বোরিং", "en": "মধ্যে" }
   "es-0424":
+    native: "আকর্ষণীয়"
+    notes:
+      "n1": "interesante মানে আকর্ষণীয়, দুই লিঙ্গেই এক; বহুবচন interesantes।"
     examples:
       "El libro es muy interesante.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বইটা খুব ইন্টারেস্টিং।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "interesante": "আকর্ষণীয়" }
       "Ana tiene una idea interesante.":
-        bases: { "Ana": "আনা", "una": "একটা" }
+        native: "আনার মাথায় একটা ইন্টারেস্টিং আইডিয়া আছে।"
+        bases: { "Ana": "আনা", "una": "একটা", "idea": "ভাবনা; আইডিয়া", "interesante": "আকর্ষণীয়" }
   "es-0425":
+    native: "ব্যস্ত; ভর্তি (সিট, ঘর)"
+    notes: { "n1": "ocupado মানে ব্যস্ত, বা যা কেউ নিয়ে রেখেছে, যেমন সিট।" }
     examples:
+      "Hoy estoy muy ocupado.":
+        native: "আজ আমি খুব ব্যস্ত।"
+        bases: { "ocupado": "ব্যস্ত" }
       "La oficina está ocupada.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "অফিসটা ভর্তি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oficina": "অফিস", "ocupada": "ব্যস্ত" }
   "es-0426":
+    native: "ফাঁকা; মুক্ত"
+    notes:
+      "n1": "libre মানে ফাঁকা: ব্যস্ত নয়, বা কেউ নিয়ে রাখেনি। দুই লিঙ্গেই এক।"
     examples:
       "¿Estás libre el sábado?":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "শনিবার তুমি ফাঁকা আছ?"
+        bases: { "libre": "ফাঁকা; মুক্ত", "el": "(পুংলিঙ্গের আর্টিকেল)", "sábado": "শনিবার" }
       "El baño está libre.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বাথরুমটা ফাঁকা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "libre": "ফাঁকা; মুক্ত" }
   "es-0427":
+    native: "ভরা"
+    notes: { "n1": "lleno মানে ভরা। উলটো vacío।" }
     examples:
       "La botella está llena.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বোতলটা ভরা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "llena": "ভরা" }
       "El autobús está lleno de gente.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "বাসটা লোকে ভর্তি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "lleno": "ভরা", "de": "-এর, -র", "gente": "লোক; মানুষ" }
   "es-0428":
+    native: "খালি"
+    notes: { "n1": "vacío মানে খালি। উলটো lleno।" }
     examples:
       "La caja está vacía.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাক্সটা খালি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vacía": "খালি" }
       "El vaso está vacío.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "গ্লাসটা খালি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "vaso": "গ্লাস", "vacío": "খালি" }
   "es-0429":
+    native: "লম্বা"
+    notes: { "n1": "largo মানে লম্বা। উলটো corto।" }
     examples:
       "El río es muy largo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "নদীটা খুব লম্বা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "río": "নদী", "largo": "লম্বা" }
       "La carta es larga.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "চিঠিটা লম্বা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "carta": "চিঠি", "larga": "লম্বা" }
   "es-0430":
+    native: "ছোট (লম্বায়)"
+    notes:
+      "n1": "corto মানে লম্বায় ছোট। উলটো largo। বেঁটে মানুষের জন্য bajo।"
     examples:
       "El pelo de Ana es corto.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Ana": "আনা" }
+        native: "আনার চুল ছোট।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Ana": "আনা", "corto": "ছোট (লম্বায়)" }
       "La falda es muy corta.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "স্কার্টটা খুব ছোট।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "falda": "স্কার্ট", "corta": "ছোট (লম্বায়)" }
   "es-0431":
+    native: "পুরোনো; বুড়ো"
+    notes:
+      "n1": "viejo মানে বুড়ো বা পুরোনো, মানুষ আর জিনিস দুইয়ের কথায়। জিনিসের কথায় উলটো nuevo।"
     examples:
+      "Mi abuelo es viejo.":
+        native: "আমার দাদু বুড়ো।"
+        bases: { "viejo": "পুরোনো; বুড়ো" }
       "La casa es vieja.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাড়িটা পুরোনো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vieja": "পুরোনো; বুড়ো" }
   "es-0432":
+    native: "জোরালো; শক্তিশালী"
+    notes:
+      "n1": "fuerte মানে শক্তিশালী; আওয়াজ বা স্বাদের কথায় জোরালো, কড়া।"
     examples:
       "Mi hermana es muy fuerte.":
+        native: "আমার বোনের গায়ে খুব জোর।"
         bases: { "fuerte": "জোরালো; শক্তিশালী" }
       "El café es muy fuerte.":
+        native: "কফিটা খুব কড়া।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "fuerte": "জোরালো; শক্তিশালী" }
   "es-0433":
+    native: "আরামদায়ক"
+    notes: { "n1": "cómodo মানে আরামদায়ক, চেয়ার, খাট আর জামাকাপড়ের কথায়।" }
     examples:
       "La silla es muy cómoda.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "চেয়ারটা খুব আরামের।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cómoda": "আরামদায়ক" }
+      "Esta cama es cómoda.":
+        native: "এই খাটটা আরামের।"
+        bases: { "Esta": "এই", "cómoda": "আরামদায়ক" }
   "es-0434":
+    native: "মজার"
+    notes: { "n1": "divertido মানে মজার।" }
     examples:
       "La fiesta es muy divertida.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fiesta": "পার্টি; উৎসব" }
+        native: "পার্টিটা খুব মজার।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fiesta": "পার্টি; উৎসব", "divertida": "মজার" }
       "Ana es una persona divertida.":
-        bases: { "Ana": "আনা", "una": "একটা" }
+        native: "আনা মজার মানুষ।"
+        bases: { "Ana": "আনা", "una": "একটা", "divertida": "মজার" }
   "es-0435":
     native: "জরুরি; গুরুত্বপূর্ণ"
+    notes: { "n1": "importante মানে জরুরি, দুই লিঙ্গেই এক।" }
     examples:
       "Es importante comer bien.":
+        native: "ভালো করে খাওয়া জরুরি।"
         bases: { "importante": "জরুরি; গুরুত্বপূর্ণ" }
       "La salud es importante.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "importante": "জরুরি; গুরুত্বপূর্ণ" }
+        native: "স্বাস্থ্য জরুরি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "salud": "স্বাস্থ্য", "importante": "জরুরি; গুরুত্বপূর্ণ" }
   "es-0436":
+    native: "লাজুক"
+    notes: { "n1": "tímido মানে লাজুক।" }
     examples:
+      "Mi hijo es tímido.":
+        native: "আমার ছেলে লাজুক।"
+        bases: { "tímido": "লাজুক" }
       "Ana no es tímida con los niños.":
-        bases: { "Ana": "আনা", "con": "সঙ্গে", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "বাচ্চাদের সঙ্গে আনা লজ্জা পায় না।"
+        bases: { "Ana": "আনা", "tímida": "লাজুক", "con": "সঙ্গে", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "niños": "বাচ্চা" }
   "es-0437":
+    native: "রোগা; ছিপছিপে"
+    notes: { "n1": "delgado মানে রোগা বা পাতলা, মানুষ আর জিনিসের কথায়।" }
     examples:
       "El perro es muy delgado.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কুকুরটা খুব রোগা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "perro": "কুকুর", "delgado": "রোগা; পাতলা" }
       "Ana es alta y delgada.":
-        bases: { "Ana": "আনা" }
+        native: "আনা লম্বা আর রোগা।"
+        bases: { "Ana": "আনা", "delgada": "রোগা; পাতলা" }
   "es-0438":
+    native: "পরিষ্কার; আলোয় ভরা; হালকা (রং)"
+    notes: { "n1": "claro মানে আলোয় ভরা বা হালকা, পরিষ্কারও।" }
     examples:
       "La habitación es muy clara.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ঘরটায় অনেক আলো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "clara": "আলোয় ভরা; উজ্জ্বল" }
       "El cielo está claro hoy.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আজ আকাশ পরিষ্কার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ", "claro": "আলোয় ভরা; উজ্জ্বল" }
   "es-0439":
+    native: "অন্ধকার"
+    notes: { "n1": "oscuro মানে অন্ধকার বা গাঢ় (রং)। উলটো claro।" }
     examples:
       "La noche es oscura.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাতটা অন্ধকার।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oscura": "অন্ধকার" }
       "El pasillo está oscuro.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "করিডরটা অন্ধকার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "oscuro": "অন্ধকার" }
   "es-0440":
+    native: "ভেজা"
+    notes: { "n1": "mojado মানে ভেজা। উলটো seco।" }
     examples:
       "La camisa está mojada.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শার্টটা ভেজা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "camisa": "শার্ট; জামা", "mojada": "ভেজা" }
       "Tengo las manos mojadas.":
-        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমার হাত ভেজা।"
+        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "manos": "হাত", "mojadas": "ভেজা" }
   "es-0441":
+    native: "শুকনো"
+    notes: { "n1": "seco মানে শুকনো। উলটো mojado।" }
     examples:
       "La ropa está seca.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "জামাকাপড় শুকনো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ropa": "জামাকাপড়", "seca": "শুকনো" }
       "El pan está seco.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পাউরুটিটা শুকনো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "seco": "শুকনো" }
   "es-0442":
+    native: "খুশি"
+    notes: { "n1": "feliz মানে খুশি, দুই লিঙ্গেই এক। বহুবচন felices।" }
     examples:
       "Ana está feliz hoy.":
-        bases: { "Ana": "আনা" }
+        native: "আনা আজ খুশি।"
+        bases: { "Ana": "আনা", "feliz": "খুশি" }
+      "Mis padres son muy felices.":
+        native: "আমার বাবা-মা খুব সুখী।"
+        bases: { "Mis": "আমার", "padres": "বাবা-মা", "felices": "খুশি" }
   "es-0443":
+    native: "নার্ভাস"
+    notes: { "n1": "nervioso মানে নার্ভাস। স্ত্রীলিঙ্গ nerviosa।" }
     examples:
+      "Estoy nervioso antes del examen.":
+        native: "পরীক্ষার আগে আমার নার্ভাস লাগছে।"
+        bases: { "nervioso": "নার্ভাস", "del": "-এর, -র (de + el)", "examen": "পরীক্ষা" }
       "Ana está nerviosa hoy.":
-        bases: { "Ana": "আনা" }
+        native: "আনা আজ নার্ভাস।"
+        bases: { "Ana": "আনা", "nerviosa": "নার্ভাস" }

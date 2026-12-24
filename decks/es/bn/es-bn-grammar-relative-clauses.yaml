@@ -6,4 +6,10 @@ native: { code: "bn", iso639_3: "ben", name: "Bengali" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "persona": "লোক; মানুষ"
+    "tienda": "দোকান"
+    "ciudad": "শহর"
+    "libro": "বই"
+    "casa": "বাড়ি"

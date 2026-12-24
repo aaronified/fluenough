@@ -3,138 +3,238 @@ id: "es-hi-adverbs"
 kind: "layer"
 core: "es-adverbs"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "क्रियाविशेषण: कितनी बार, कैसे, कब"
+description: "कितनी बार (हमेशा, कभी नहीं, अक्सर, कभी-कभी), कैसे (अच्छे से, बुरी तरह, धीरे, जल्दी) और कब (आज, कल, अब, पहले, बाद में, सवेरे, जल्द) बताने वाले शब्द। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0320":
+    native: "हमेशा"
+    notes: { "n1": "siempre यानी हमेशा। इसका उलटा nunca (कभी नहीं) है।" }
     examples:
       "Siempre desayuno a las siete.":
-        bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं हमेशा सात बजे नाश्ता करता हूँ।"
+        bases: { "Siempre": "हमेशा", "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "Ana siempre llega temprano.":
-        bases: { "Ana": "एना" }
+        native: "एना हमेशा जल्दी पहुँचती है।"
+        bases: { "Ana": "एना", "siempre": "हमेशा" }
   "es-0321":
+    native: "कभी नहीं"
+    notes:
+      "n1": "nunca यानी कभी नहीं। या तो अकेला nunca क्रिया से पहले आता है (nunca como carne), या no पहले और nunca बाद में (no como nunca carne)। दोनों का मतलब है: मैं कभी मांस नहीं खाता।"
     examples:
+      "Nunca como carne.":
+        native: "मैं कभी मांस नहीं खाता।"
+        bases: { "Nunca": "कभी नहीं" }
       "Mi padre nunca llega tarde.":
-        bases: { "padre": "पिता", "tarde": "देर से" }
+        native: "मेरे पिता कभी देर से नहीं पहुँचते।"
+        bases: { "padre": "पिता", "nunca": "कभी नहीं", "tarde": "देर से" }
   "es-0322":
+    native: "कभी-कभी"
+    notes:
+      "n1": "a veces यानी कभी-कभी। दो शब्द हैं, यहाँ दोनों साथ सिखाए गए हैं।"
     bases: { "a": "को; (किसी जगह) की ओर", "veces": "बार" }
     examples:
       "A veces cocino con mi madre.":
+        native: "कभी-कभी मैं माँ के साथ खाना बनाता हूँ।"
         bases: { "A": "को; (किसी जगह) की ओर", "veces": "बार", "con": "के साथ", "madre": "माँ" }
       "Ana y yo estudiamos juntos a veces.":
+        native: "एना और मैं कभी-कभी साथ पढ़ते हैं।"
         bases: { "Ana": "एना", "juntos": "साथ में; मिलकर", "a": "को; (किसी जगह) की ओर", "veces": "बार" }
   "es-0323":
+    native: "आम तौर पर"
+    notes: { "n1": "normalmente यानी आम तौर पर, हमेशा नहीं।" }
     examples:
       "Normalmente ceno a las nueve.":
-        bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं आम तौर पर रात का खाना नौ बजे खाता हूँ।"
+        bases: { "Normalmente": "आम तौर पर", "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "Normalmente hablo con mi madre.":
-        bases: { "con": "के साथ", "madre": "माँ" }
+        native: "आम तौर पर मैं माँ से बात करता हूँ।"
+        bases: { "Normalmente": "आम तौर पर", "con": "के साथ", "madre": "माँ" }
   "es-0324":
-    bases: { "a": "को; (किसी जगह) की ओर" }
+    native: "अक्सर"
+    notes: { "n1": "a menudo यानी अक्सर, कई बार। दो शब्द हैं।" }
+    bases: { "a": "को; (किसी जगह) की ओर", "menudo": "अक्सर" }
     examples:
       "Mi hermana escribe a menudo.":
-        bases: { "hermana": "बहन", "a": "को; (किसी जगह) की ओर" }
+        native: "मेरी बहन अक्सर लिखती है।"
+        bases: { "hermana": "बहन", "a": "को; (किसी जगह) की ओर", "menudo": "अक्सर" }
       "Visitamos a menudo a la abuela.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "abuela": "दादी; नानी" }
+        native: "हम अक्सर दादी से मिलने जाते हैं।"
+        bases: { "a": "को; (किसी जगह) की ओर", "menudo": "अक्सर", "la": "(स्त्रीलिंग का आर्टिकल)", "abuela": "दादी; नानी" }
   "es-0325":
+    native: "लगभग; क़रीब-क़रीब"
+    notes:
+      "n1": "casi यानी लगभग। जिस शब्द पर असर हो उससे पहले आता है: casi siempre (लगभग हमेशा)।"
     examples:
       "Casi nunca llego tarde.":
-        bases: { "tarde": "देर से" }
+        native: "मैं लगभग कभी देर से नहीं पहुँचता।"
+        bases: { "Casi": "लगभग; क़रीब-क़रीब", "tarde": "देर से" }
       "Casi siempre compro pan.":
-        bases: { "pan": "ब्रेड" }
+        native: "मैं लगभग हमेशा ब्रेड ख़रीदता हूँ।"
+        bases: { "Casi": "लगभग; क़रीब-क़रीब", "pan": "ब्रेड" }
   "es-0326":
+    native: "अच्छे से; अच्छा"
+    notes:
+      "n1": "bien यानी अच्छे से, कोई काम कितना अच्छा होता है। इसका उलटा mal (बुरी तरह) है।"
     examples:
       "Ana habla bien el español.":
-        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)", "español": "स्पेनिश" }
+        native: "एना अच्छी स्पेनिश बोलती है।"
+        bases: { "Ana": "एना", "bien": "अच्छे से; अच्छा", "el": "(पुल्लिंग का आर्टिकल)", "español": "स्पेनिश" }
+      "Cocino bien.":
+        native: "मैं अच्छा खाना बनाता हूँ।"
+        bases: { "bien": "अच्छे से; अच्छा" }
   "es-0327":
+    native: "बुरी तरह"
+    notes: { "n1": "mal यानी बुरी तरह, ठीक से नहीं। इसका उलटा bien है।" }
     examples:
       "Hablo mal el inglés.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "inglés": "अंग्रेज़ी" }
+        native: "मैं ठीक से अंग्रेज़ी नहीं बोलता।"
+        bases: { "mal": "बुरी तरह", "el": "(पुल्लिंग का आर्टिकल)", "inglés": "अंग्रेज़ी" }
       "Ana come mal cuando está triste.":
-        bases: { "Ana": "एना", "triste": "उदास" }
+        native: "एना उदास हो तो ठीक से नहीं खाती।"
+        bases: { "Ana": "एना", "mal": "बुरी तरह", "cuando": "जब", "triste": "उदास" }
   "es-0328":
     native: "धीरे-धीरे"
+    notes: { "n1": "despacio यानी धीरे। उलटा rápido है: जल्दी।" }
     examples:
       "Ana camina despacio.":
+        native: "एना धीरे चलती है।"
         bases: { "Ana": "एना", "despacio": "धीरे-धीरे" }
       "Habla despacio, por favor.":
+        native: "धीरे बोलो, प्लीज़।"
         bases: { "despacio": "धीरे-धीरे", "por": "से होकर", "favor": "मेहरबानी" }
   "es-0329":
+    native: "जल्दी"
+    notes: { "n1": "rápido यानी जल्दी, तेज़। despacio का उलटा।" }
     examples:
       "Mi hermano come rápido.":
-        bases: { "hermano": "भाई" }
+        native: "मेरा भाई जल्दी-जल्दी खाता है।"
+        bases: { "hermano": "भाई", "rápido": "जल्दी" }
       "Escribo rápido en el teclado.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं कीबोर्ड पर तेज़ लिखता हूँ।"
+        bases: { "rápido": "जल्दी", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "teclado": "कीबोर्ड" }
   "es-0330":
     native: "बहुत"
+    notes:
+      "n1": "muy यानी बहुत। विशेषण या किसी और क्रियाविशेषण से पहले आता है: muy bien (बहुत अच्छे से)।"
     examples:
       "Esta casa es muy grande.":
-        bases: { "muy": "बहुत" }
+        native: "यह घर बहुत बड़ा है।"
+        bases: { "casa": "घर", "muy": "बहुत" }
       "Ana es muy simpática.":
+        native: "एना बहुत मिलनसार है।"
         bases: { "Ana": "एना", "muy": "बहुत", "simpática": "मिलनसार; दोस्ताना" }
   "es-0331":
     native: "आज"
+    notes: { "n1": "hoy यानी आज। बीता हुआ कल ayer है और आने वाला कल mañana।" }
     examples:
       "Hoy hablo con mi madre.":
+        native: "आज मैं माँ से बात करता हूँ।"
         bases: { "Hoy": "आज", "con": "के साथ", "madre": "माँ" }
       "Hoy es lunes.":
-        bases: { "Hoy": "आज" }
+        native: "आज सोमवार है।"
+        bases: { "Hoy": "आज", "lunes": "सोमवार" }
   "es-0332":
     native: "कल (बीता हुआ)"
+    notes: { "n1": "ayer यानी बीता हुआ कल। आने वाले कल के लिए mañana है।" }
     examples:
       "Ayer llegué tarde a casa.":
-        bases: { "Ayer": "कल (बीता हुआ)", "tarde": "देर से", "a": "को; (किसी जगह) की ओर" }
+        native: "कल मैं देर से घर पहुँचा।"
+        bases: { "Ayer": "कल (बीता हुआ)", "llegué": "पहुँचना", "tarde": "देर से", "a": "को; (किसी जगह) की ओर", "casa": "घर" }
       "Ayer compré pan.":
-        bases: { "Ayer": "कल (बीता हुआ)", "pan": "ब्रेड" }
+        native: "कल मैंने ब्रेड ख़रीदी।"
+        bases: { "Ayer": "कल (बीता हुआ)", "compré": "ख़रीदना", "pan": "ब्रेड" }
   "es-0333":
     native: "अब"
+    notes: { "n1": "ahora यानी अब, इसी समय।" }
     examples:
       "Ahora trabajo en Lima.":
+        native: "अब मैं लीमा में काम करता हूँ।"
         bases: { "Ahora": "अब", "en": "में", "Lima": "लीमा" }
       "Ahora estudio español.":
+        native: "अब मैं स्पेनिश पढ़ता हूँ।"
         bases: { "Ahora": "अब", "español": "स्पेनिश" }
   "es-0334":
+    native: "फिर; बाद में"
+    notes: { "n1": "luego यानी फिर, या बाद में। después यानी के बाद।" }
     examples:
       "Luego trabajo en el jardín.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "बाद में मैं बग़ीचे में काम करता हूँ।"
+        bases: { "Luego": "फिर", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Comemos y luego estudiamos.":
+        native: "हम खाना खाते हैं और फिर पढ़ते हैं।"
+        bases: { "luego": "फिर" }
   "es-0335":
+    native: "पहले"
+    notes: { "n1": "antes यानी पहले। इसका उलटा después है।" }
     examples:
       "Antes desayuno en casa.":
-        bases: { "en": "में" }
+        native: "पहले मैं घर पर नाश्ता करता हूँ।"
+        bases: { "Antes": "पहले", "en": "में", "casa": "घर" }
       "Antes de salir, cenamos.":
-        bases: { "de": "का" }
+        native: "निकलने से पहले हम रात का खाना खाते हैं।"
+        bases: { "Antes": "पहले", "de": "का" }
   "es-0336":
+    native: "के बाद"
+    notes: { "n1": "después यानी बाद में। यह antes का उलटा है।" }
     examples:
       "Después limpio la casa.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "उसके बाद मैं घर साफ़ करता हूँ।"
+        bases: { "Después": "के बाद", "la": "(स्त्रीलिंग का आर्टिकल)", "casa": "घर" }
       "Después de cenar, escucho música.":
-        bases: { "de": "का" }
+        native: "रात के खाने के बाद मैं संगीत सुनता हूँ।"
+        bases: { "Después": "के बाद", "de": "का", "música": "संगीत" }
   "es-0337":
+    native: "जल्द; जल्दी ही"
+    notes: { "n1": "pronto यानी जल्द, थोड़ी ही देर में।" }
     examples:
       "Pronto llega el tren.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "ट्रेन जल्द ही आने वाली है।"
+        bases: { "Pronto": "जल्द; जल्दी ही", "el": "(पुल्लिंग का आर्टिकल)" }
       "Llego pronto a clase.":
-        bases: { "a": "को; (किसी जगह) की ओर", "clase": "कक्षा; क्लास" }
+        native: "मैं क्लास में जल्दी पहुँचता हूँ।"
+        bases: { "pronto": "जल्द; जल्दी ही", "a": "को; (किसी जगह) की ओर", "clase": "कक्षा; क्लास" }
   "es-0338":
+    native: "जल्दी; समय से पहले"
+    notes:
+      "n1": "temprano यानी जल्दी, समय से पहले। इसका उलटा tarde (देर से) है।"
     examples:
       "Ana llega temprano.":
-        bases: { "Ana": "एना" }
+        native: "एना जल्दी पहुँचती है।"
+        bases: { "Ana": "एना", "temprano": "जल्दी; समय से पहले" }
       "Me levanto temprano.":
-        bases: { "Me": "मुझे" }
+        native: "मैं जल्दी उठता हूँ।"
+        bases: { "Me": "मुझे", "levanto": "उठना; उठाना", "temprano": "जल्दी; समय से पहले" }
   "es-0339":
+    native: "अभी तक; अभी भी"
+    notes:
+      "n1": "todavía यानी अभी भी, जो बात अभी ख़त्म नहीं हुई। ya यानी पहले ही।"
     examples:
       "Todavía no sé la respuesta.":
-        bases: { "sé": "जानना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुझे अभी भी जवाब नहीं पता।"
+        bases: { "Todavía": "अभी तक; अभी भी", "sé": "जानना", "la": "(स्त्रीलिंग का आर्टिकल)", "respuesta": "जवाब" }
+      "¿Todavía trabajas aquí?":
+        native: "तुम अभी भी यहाँ काम करते हो?"
+        bases: { "Todavía": "अभी तक; अभी भी" }
   "es-0340":
+    native: "पहले ही; अब तक"
+    notes: { "n1": "ya यानी पहले ही, जो उम्मीद से पहले हो चुका हो।" }
     examples:
       "Ya sé la respuesta.":
-        bases: { "sé": "जानना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुझे जवाब पहले से पता है।"
+        bases: { "Ya": "पहले ही; अब तक", "sé": "जानना", "la": "(स्त्रीलिंग का आर्टिकल)", "respuesta": "जवाब" }
       "Ya es tarde.":
-        bases: { "tarde": "देर से" }
+        native: "देर हो चुकी है।"
+        bases: { "Ya": "पहले ही; अब तक", "tarde": "देर से" }
   "es-0341":
+    native: "रोज़"
+    notes: { "n1": "todos los días यानी हर दिन, एक भी दिन छोड़े बिना।" }
     bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "días": "दिन" }
     examples:
       "Todos los días bebo café.":
+        native: "मैं रोज़ कॉफ़ी पीता हूँ।"
         bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "días": "दिन" }
       "Hago ejercicio todos los días.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "días": "दिन" }
+        native: "मैं रोज़ कसरत करता हूँ।"
+        bases: { "ejercicio": "कसरत", "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "días": "दिन" }

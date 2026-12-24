@@ -191,9 +191,14 @@ cards:
       "La salud mejora cada día.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1486":
+    native: "और बिगड़ना"
+    bases: { "empeorar": "और बिगड़ना" }
     examples:
       "Empeora por la noche.":
-        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "रात को हालत और बिगड़ जाती है।"
+        bases: { "Empeora": "और बिगड़ना", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Mi tos empeora":
+        bases: { "empeora": "और बिगड़ना" }
   "es-1487":
     examples:
       "Cuido a mi madre.":
@@ -201,10 +206,12 @@ cards:
       "Cuidar la salud es importante.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1488":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "salud": "सेहत; स्वास्थ्य" }
     examples:
       "La salud es lo primero.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "lo": "वह (चीज़)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "salud": "सेहत; स्वास्थ्य", "lo": "वह (चीज़)" }
+      "Cuido mi salud.":
+        bases: { "salud": "सेहत; स्वास्थ्य" }
   "es-1489":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -216,7 +223,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay sangre en la herida.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La sangre es roja.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1491":

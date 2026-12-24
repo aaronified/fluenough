@@ -6,4 +6,14 @@ native: { code: "bn", iso639_3: "ben", name: "Bengali" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  slot_name: "লোক; মানুষ"
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "comer": "খাওয়া"
+    "beber": "পান করা; খাওয়া (জল, চা)"
+    "comprar": "কেনা"
+    "estudiar": "পড়াশোনা করা"
+    "trabajar": "কাজ করা"
+    "llegar": "পৌঁছনো"
+    "cenar": "রাতের খাবার খাওয়া"
+    "cocinar": "রান্না করা"

@@ -16,6 +16,8 @@ cards:
     examples:
       "La habitación es luminosa.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "Hay muchas ventanas luminosas.":
+        bases: { "Hay": "होना (मौजूद)" }
   "es-1800":
     examples:
       "El pasillo es muy estrecho.":
@@ -29,11 +31,14 @@ cards:
       "El vecino es muy ruidoso.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1802":
+    native: "जो आरामदायक न हो"
+    bases: { "incómodo": "जो आरामदायक न हो" }
     examples:
       "El sofá es incómodo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "incómodo": "जो आरामदायक न हो" }
       "La silla es incómoda.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कुर्सी आरामदायक नहीं है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "incómoda": "जो आरामदायक न हो" }
   "es-1803":
     examples:
       "El piso es moderno.":
@@ -74,7 +79,7 @@ cards:
       "El mueble es de madera.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
       "Hay pocos muebles en la sala.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1810":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -167,12 +172,13 @@ cards:
       "La madera es fuerte.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1823":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "metal": "धातु; मेटल" }
     examples:
       "La silla es de metal.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "कुर्सी धातु की है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "metal": "धातु; मेटल" }
       "El metal es frío.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "metal": "धातु; मेटल" }
   "es-1824":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:

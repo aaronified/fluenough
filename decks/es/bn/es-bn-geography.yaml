@@ -31,7 +31,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay una frontera entre Francia y España.":
-        bases: { "una": "একটা" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা" }
       "Cruzamos la frontera en coche.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-1899":
@@ -100,9 +100,14 @@ cards:
       "Viajo a Europa en verano.":
         bases: { "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে" }
   "es-1909":
+    native: "আমেরিকা মহাদেশ"
+    bases: { "América": "আমেরিকা মহাদেশ" }
     examples:
+      "América es muy grande.":
+        native: "আমেরিকা মহাদেশ খুব বড়।"
+        bases: { "América": "আমেরিকা মহাদেশ" }
       "Muchos países de América hablan español.":
-        bases: { "de": "-এর, -র" }
+        bases: { "de": "-এর, -র", "América": "আমেরিকা মহাদেশ" }
   "es-1910":
     examples:
       "Vivo en España.":
@@ -158,7 +163,7 @@ cards:
       "Madrid es una ciudad grande.":
         bases: { "Madrid": "মাদ্রিদ", "una": "একটা" }
       "Vivo en Madrid desde hace un año.":
-        bases: { "en": "মধ্যে", "Madrid": "মাদ্রিদ", "un": "একটা" }
+        bases: { "en": "মধ্যে", "Madrid": "মাদ্রিদ", "desde": "থেকে", "un": "একটা" }
   "es-1920":
     examples:
       "Barcelona está en la costa.":

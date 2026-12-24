@@ -6,4 +6,11 @@ native: { code: "bn", iso639_3: "ben", name: "Bengali" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "comprar": "কেনা"
+    "ayudar": "সাহায্য করা"
+    "llamar": "ডাকা; ফোন করা"
+    "pedir": "চাওয়া; অর্ডার করা"
+    "leer": "পড়া"
+    "escribir": "লেখা"

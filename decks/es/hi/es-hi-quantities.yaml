@@ -3,181 +3,330 @@ id: "es-hi-quantities"
 kind: "layer"
 core: "es-quantities"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मात्रा: कितना, कितने, तौल और डिब्बे"
+description: "मात्रा, तौल और डिब्बों के शब्द, और थोड़ा, बहुत और हर एक के शब्द। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0358":
+    native: "थोड़ा; कम"
+    notes: { "n1": "poco यानी कम। un poco de यानी किसी चीज़ का थोड़ा-सा।" }
     examples:
       "Tengo poco tiempo hoy.":
-        bases: { "poco": "थोड़ा" }
+        native: "आज मेरे पास समय कम है।"
+        bases: { "poco": "थोड़ा", "tiempo": "समय" }
       "Hay poco pan en la mesa.":
-        bases: { "poco": "थोड़ा", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेज़ पर थोड़ी ही ब्रेड है।"
+        bases: { "Hay": "होना (मौजूद)", "poco": "थोड़ा", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0359":
+    native: "कुछ"
+    notes: { "n1": "algo यानी कुछ। इसका उलटा nada (कुछ नहीं) है।" }
     examples:
       "¿Quieres algo de beber?":
-        bases: { "de": "का" }
+        native: "कुछ पियोगे?"
+        bases: { "algo": "कुछ", "de": "का" }
       "Tengo algo para ti.":
-        bases: { "para": "के लिए" }
+        native: "मेरे पास तुम्हारे लिए कुछ है।"
+        bases: { "algo": "कुछ", "para": "के लिए", "ti": "तुम" }
   "es-0360":
     native: "कुछ नहीं"
+    notes:
+      "n1": "nada यानी कुछ नहीं। क्रिया से पहले no हो तो nada बाद में आता है: no tengo nada (मेरे पास कुछ नहीं है)।"
     examples:
       "No tengo nada.":
+        native: "मेरे पास कुछ नहीं है।"
         bases: { "nada": "कुछ नहीं" }
       "Ana no come nada.":
+        native: "एना कुछ नहीं खाती।"
         bases: { "Ana": "एना", "nada": "कुछ नहीं" }
   "es-0361":
+    native: "काफ़ी"
+    notes:
+      "n1": "विशेषण से पहले bastante यानी 'काफ़ी', और संज्ञा से पहले 'जितना चाहिए उतना'।"
     examples:
       "La comida es bastante buena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "खाना काफ़ी अच्छा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "bastante": "काफ़ी" }
       "Hay bastante agua para todos.":
-        bases: { "para": "के लिए" }
-  "es-0363":
+        native: "सबके लिए काफ़ी पानी है।"
+        bases: { "Hay": "होना (मौजूद)", "bastante": "काफ़ी", "para": "के लिए" }
+  "es-0362":
+    native: "बहुत ज़्यादा; ज़रूरत से ज़्यादा"
+    notes: { "n1": "demasiado यानी ज़रूरत से ज़्यादा। poco का उलटा है।" }
     examples:
+      "Hablas demasiado rápido.":
+        native: "तुम बहुत तेज़ बोलते हो।"
+        bases: { "demasiado": "बहुत ज़्यादा" }
+      "Comemos demasiado pan.":
+        native: "हम बहुत ज़्यादा ब्रेड खाते हैं।"
+        bases: { "demasiado": "बहुत ज़्यादा" }
+  "es-0363":
+    native: "ज़्यादा"
+    notes:
+      "n1": "más यानी ज़्यादा या और। जोड़ में 'और' भी यही है, और el या la के साथ 'सबसे ज़्यादा'।"
+    examples:
+      "Quiero más agua.":
+        native: "मुझे और पानी चाहिए।"
+        bases: { "más": "ज़्यादा" }
       "Ana come más que yo.":
-        bases: { "Ana": "एना", "que": "कि" }
+        native: "एना मुझसे ज़्यादा खाती है।"
+        bases: { "Ana": "एना", "más": "ज़्यादा", "que": "कि" }
   "es-0364":
+    native: "कम"
+    notes: { "n1": "menos यानी कम, más का उलटा।" }
     examples:
       "Trabajo menos los sábados.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "शनिवार को मैं कम काम करता हूँ।"
+        bases: { "menos": "कम", "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "sábados": "शनिवार" }
       "Bebo menos café que antes.":
-        bases: { "que": "कि" }
+        native: "मैं पहले से कम कॉफ़ी पीता हूँ।"
+        bases: { "menos": "कम", "que": "कि" }
   "es-0365":
+    native: "काफ़ी; पर्याप्त"
+    notes: { "n1": "suficiente यानी जितना चाहिए उतना। बहुवचन suficientes।" }
     examples:
       "Tengo suficiente dinero para el viaje.":
-        bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "viaje": "सफ़र; यात्रा" }
+        native: "मेरे पास सफ़र के लिए काफ़ी पैसे हैं।"
+        bases: { "suficiente": "काफ़ी", "dinero": "पैसे", "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "viaje": "सफ़र; यात्रा" }
       "¿Es suficiente para cuatro?":
-        bases: { "para": "के लिए" }
+        native: "क्या यह चार लोगों के लिए काफ़ी है?"
+        bases: { "suficiente": "काफ़ी", "para": "के लिए" }
   "es-0366":
+    native: "हर; हर एक"
+    notes: { "n1": "cada यानी हर एक, और इसके साथ एकवचन संज्ञा आती है: cada día।" }
     examples:
+      "Como pan cada día.":
+        native: "मैं रोज़ ब्रेड खाता हूँ।"
+        bases: { "cada": "हर" }
       "Cada persona tiene un nombre.":
-        bases: { "un": "एक" }
+        native: "हर व्यक्ति का एक नाम होता है।"
+        bases: { "Cada": "हर", "un": "एक" }
   "es-0367":
+    native: "कई"
+    notes:
+      "n1": "varios यानी कई, और यह हमेशा बहुवचन है: varios libros, varias casas।"
     examples:
+      "Compré varios libros.":
+        native: "मैंने कई किताबें ख़रीदीं।"
+        bases: { "varios": "कई", "libros": "किताब" }
       "Hay varias personas en la calle.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सड़क पर कई लोग हैं।"
+        bases: { "Hay": "होना (मौजूद)", "varias": "कई", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0368":
+    native: "आधा"
+    notes:
+      "n1": "medio यानी आधा, और अपनी संज्ञा से मिलता है: medio kilo, media manzana।"
     examples:
       "Quiero medio kilo de queso.":
-        bases: { "de": "का" }
+        native: "मुझे आधा किलो चीज़ चाहिए।"
+        bases: { "medio": "आधा", "de": "का" }
+      "Comí media manzana.":
+        native: "मैंने आधा सेब खाया।"
+        bases: { "media": "आधा" }
   "es-0369":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "आधा हिस्सा"
+    notes: { "n1": "la mitad यानी आधा हिस्सा, संज्ञा: la mitad de la pizza।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mitad": "आधा" }
     examples:
       "Comí la mitad del pan.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैंने आधी ब्रेड खाई।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mitad": "आधा", "del": "का (de + el)" }
       "Ana bebe la mitad del agua.":
-        bases: { "Ana": "एना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एना आधा पानी पीती है।"
+        bases: { "Ana": "एना", "la": "(स्त्रीलिंग का आर्टिकल)", "mitad": "आधा", "del": "का (de + el)" }
   "es-0370":
+    native: "दुगुना; डबल"
+    notes: { "n1": "doble यानी दुगुना: el doble de।" }
     examples:
       "Un café cuesta el doble.":
-        bases: { "Un": "एक", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "एक कॉफ़ी दुगुने की है।"
+        bases: { "Un": "एक", "el": "(पुल्लिंग का आर्टिकल)", "doble": "दुगुना; डबल" }
       "Ahora gano el doble que antes.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "que": "कि" }
+        native: "अब मैं पहले से दुगुना कमाता हूँ।"
+        bases: { "gano": "कमाना", "el": "(पुल्लिंग का आर्टिकल)", "doble": "दुगुना; डबल", "que": "कि" }
   "es-0371":
+    native: "पूरा"
+    notes: { "n1": "entero यानी पूरा: una manzana entera, पूरा एक सेब।" }
     examples:
       "Comí una manzana entera.":
-        bases: { "una": "एक" }
+        native: "मैंने पूरा सेब खाया।"
+        bases: { "una": "एक", "entera": "पूरा" }
       "Ana leyó el libro entero.":
-        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "एना ने पूरी किताब पढ़ी।"
+        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)", "entero": "पूरा" }
   "es-0372":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मात्रा"
+    notes: { "n1": "la cantidad किसी चीज़ की मात्रा है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cantidad": "मात्रा" }
     examples:
       "Hay una cantidad grande de arroz.":
-        bases: { "una": "एक", "de": "का" }
+        native: "चावल बड़ी मात्रा में है।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "cantidad": "मात्रा", "de": "का" }
       "La cantidad de sal es pequeña.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "नमक की मात्रा कम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cantidad": "मात्रा", "de": "का" }
   "es-0373":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "जोड़ी; जोड़ा"
+    notes: { "n1": "el par यानी जोड़ी। un par de यानी किसी चीज़ के दो-एक।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "par": "जोड़ी" }
     examples:
       "Necesito un par de huevos.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मुझे दो-एक अंडे चाहिए।"
+        bases: { "un": "एक", "par": "जोड़ी", "de": "का", "huevos": "अंडा" }
       "Ana compró un par de zapatos.":
-        bases: { "Ana": "एना", "un": "एक", "de": "का" }
+        native: "एना ने एक जोड़ी जूते ख़रीदे।"
+        bases: { "Ana": "एना", "un": "एक", "par": "जोड़ी", "de": "का", "zapatos": "जूता" }
   "es-0374":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "दर्जन"
+    notes: { "n1": "la docena यानी दर्जन: una docena de huevos।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "docena": "दर्जन" }
     examples:
       "Compré una docena de huevos.":
-        bases: { "una": "एक", "de": "का" }
+        native: "मैंने एक दर्जन अंडे ख़रीदे।"
+        bases: { "una": "एक", "docena": "दर्जन", "de": "का", "huevos": "अंडा" }
       "Hay una docena de rosas en el jarrón.":
-        bases: { "una": "एक", "de": "का", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "फूलदान में एक दर्जन गुलाब हैं।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "docena": "दर्जन", "de": "का", "rosas": "गुलाब", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "jarrón": "फूलदान" }
   "es-0375":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "किलो; किलोग्राम"
+    notes: { "n1": "el kilo यानी किलो: un kilo de manzanas, एक किलो सेब।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "kilo": "किलो" }
     examples:
       "Quiero un kilo de manzanas.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मुझे एक किलो सेब चाहिए।"
+        bases: { "un": "एक", "kilo": "किलो", "de": "का", "manzanas": "सेब" }
       "El kilo de pan cuesta dos euros.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "एक किलो ब्रेड दो यूरो की है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "kilo": "किलो", "de": "का", "euros": "यूरो" }
   "es-0376":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ग्राम"
+    notes: { "n1": "el gramo यानी ग्राम। हज़ार gramos का एक किलो होता है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "gramo": "ग्राम" }
     examples:
       "Necesito cien gramos de queso.":
-        bases: { "de": "का" }
+        native: "मुझे सौ ग्राम चीज़ चाहिए।"
+        bases: { "gramos": "ग्राम", "de": "का" }
       "Un gramo de sal es muy poco.":
-        bases: { "Un": "एक", "de": "का" }
+        native: "एक ग्राम नमक बहुत कम है।"
+        bases: { "Un": "एक", "gramo": "ग्राम", "de": "का" }
   "es-0377":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "लीटर"
+    notes: { "n1": "el litro यानी लीटर: un litro de leche, एक लीटर दूध।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "litro": "लीटर" }
     examples:
       "Bebo dos litros de agua al día.":
-        bases: { "de": "का", "al": "की ओर; को (a + el)" }
+        native: "मैं दिन में दो लीटर पानी पीता हूँ।"
+        bases: { "litros": "लीटर", "de": "का", "al": "की ओर; को (a + el)" }
       "Compro un litro de leche.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मैं एक लीटर दूध ख़रीदता हूँ।"
+        bases: { "un": "एक", "litro": "लीटर", "de": "का" }
   "es-0378":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पैकेट; पार्सल"
+    notes: { "n1": "el paquete यानी पैकेट या पार्सल: un paquete de galletas।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "paquete": "पैकेट" }
     examples:
       "Compré un paquete de galletas.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मैंने बिस्कुट का एक पैकेट ख़रीदा।"
+        bases: { "un": "एक", "paquete": "पैकेट", "de": "का", "galletas": "बिस्कुट" }
       "El paquete de arroz es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "चावल का पैकेट बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "paquete": "पैकेट", "de": "का" }
   "es-0379":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बोतल"
+    notes: { "n1": "la botella यानी बोतल: una botella de vino।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "botella": "बोतल" }
     examples:
       "Hay una botella de vino en la mesa.":
-        bases: { "una": "एक", "de": "का", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेज़ पर वाइन की एक बोतल है।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "botella": "बोतल", "de": "का", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Ana abre la botella.":
-        bases: { "Ana": "एना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एना बोतल खोलती है।"
+        bases: { "Ana": "एना", "la": "(स्त्रीलिंग का आर्टिकल)", "botella": "बोतल" }
   "es-0380":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बैग"
+    notes: { "n1": "la bolsa यानी थैला, ख़रीदारी का या कूड़े का।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "bolsa": "बैग" }
     examples:
       "Ana lleva una bolsa grande.":
-        bases: { "Ana": "एना", "una": "एक" }
+        native: "एना के हाथ में बड़ा बैग है।"
+        bases: { "Ana": "एना", "una": "एक", "bolsa": "बैग" }
       "Pongo la bolsa en el suelo.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बैग फ़र्श पर रखता हूँ।"
+        bases: { "Pongo": "रखना", "la": "(स्त्रीलिंग का आर्टिकल)", "bolsa": "बैग", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0381":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "टिन का डिब्बा; कैन"
+    notes: { "n1": "la lata यानी टिन या कैन: una lata de tomates।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "lata": "टिन का डिब्बा" }
     examples:
       "Compré una lata de tomates.":
-        bases: { "una": "एक", "de": "का" }
+        native: "मैंने टमाटर का एक टिन ख़रीदा।"
+        bases: { "una": "एक", "lata": "टिन का डिब्बा", "de": "का", "tomates": "टमाटर" }
+      "Esta lata está vacía.":
+        native: "यह कैन ख़ाली है।"
+        bases: { "Esta": "यह", "lata": "टिन का डिब्बा", "vacía": "ख़ाली" }
   "es-0382":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पेटी; बक्सा"
+    notes: { "n1": "la caja यानी डिब्बा या पेटी।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "caja": "डिब्बा; पेटी" }
     examples:
       "Hay una caja de galletas en el armario.":
-        bases: { "una": "एक", "de": "का", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "अलमारी में बिस्कुट का एक डिब्बा है।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "caja": "डिब्बा; पेटी", "de": "का", "galletas": "बिस्कुट", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "La caja está abierta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "डिब्बा खुला है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "caja": "डिब्बा; पेटी" }
   "es-0383":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कप"
+    notes: { "n1": "la taza यानी कप, कॉफ़ी या चाय वाला।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "taza": "कप" }
     examples:
       "Tomo una taza de café.":
-        bases: { "una": "एक", "de": "का" }
+        native: "मैं एक कप कॉफ़ी पीता हूँ।"
+        bases: { "una": "एक", "taza": "कप", "de": "का" }
       "Ana lava la taza.":
-        bases: { "Ana": "एना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एना कप धोती है।"
+        bases: { "Ana": "एना", "la": "(स्त्रीलिंग का आर्टिकल)", "taza": "कप" }
   "es-0384":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "टुकड़ा"
+    notes: { "n1": "el trozo किसी चीज़ का टुकड़ा है: un trozo de pan।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "trozo": "टुकड़ा" }
     examples:
       "Como un trozo de pan.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मैं ब्रेड का एक टुकड़ा खाता हूँ।"
+        bases: { "un": "एक", "trozo": "टुकड़ा", "de": "का" }
       "Ana corta un trozo de queso.":
-        bases: { "Ana": "एना", "un": "एक", "de": "का" }
+        native: "एना चीज़ का एक टुकड़ा काटती है।"
+        bases: { "Ana": "एना", "corta": "काटना", "un": "एक", "trozo": "टुकड़ा", "de": "का" }
   "es-0385":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ढेर; बहुत सारा"
+    notes: { "n1": "el montón यानी ढेर। un montón de यानी बहुत सारा।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "montón": "ढेर" }
     examples:
       "Tengo un montón de trabajo.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मेरे पास ढेर सारा काम है।"
+        bases: { "un": "एक", "montón": "ढेर", "de": "का" }
       "Hay un montón de gente en la calle.":
-        bases: { "un": "एक", "de": "का", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सड़क पर बहुत सारे लोग हैं।"
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "montón": "ढेर", "de": "का", "gente": "लोग; व्यक्ति", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0386":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बाक़ी; बचा हुआ"
+    notes: { "n1": "el resto यानी बाक़ी, जो बचा हो: el resto del día।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "resto": "बाक़ी" }
     examples:
       "Como el resto del pan.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बाक़ी ब्रेड खाता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "resto": "बाक़ी", "del": "का (de + el)" }
       "Ana lee el resto del libro.":
-        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "एना बाक़ी किताब पढ़ती है।"
+        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)", "resto": "बाक़ी", "del": "का (de + el)" }
+  "es-0387":
+    native: "वज़न होना; तौलना"
+    notes:
+      "n1": "pesar यानी तौलना या वज़न होना। इसके अंत नियमित हैं: peso, pesas, pesa, pesamos, pesáis, pesan।"
+    examples:
+      "Esta maleta pesa mucho.":
+        native: "यह सूटकेस बहुत भारी है।"
+        bases: { "Esta": "यह", "maleta": "सूटकेस", "pesa": "वज़न होना" }
+      "¿Cuánto pesas?":
+        native: "तुम्हारा वज़न कितना है?"
+        bases: { "pesas": "वज़न होना" }

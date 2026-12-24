@@ -19,7 +19,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "¿Me da el recibo, por favor?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "Me": "मुझे" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "Me": "मुझे", "favor": "मेहरबानी" }
       "Guarde el recibo para devolver la camisa.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1215":
@@ -34,6 +34,8 @@ cards:
     examples:
       "Llevo una cesta, no un carrito.":
         bases: { "una": "एक", "un": "एक" }
+      "La cesta es pequeña.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1217":
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
     examples:
@@ -51,6 +53,8 @@ cards:
   "es-1219":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "La cajera cobra la compra.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Pregunto a la cajera el precio.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1220":
@@ -71,7 +75,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La factura es de cien euros.":
-        bases: { "de": "का" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-1223":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -96,6 +100,8 @@ cards:
     examples:
       "Hay venta de ropa hoy.":
         bases: { "de": "का" }
+      "La venta empieza el viernes.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1227":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -107,8 +113,10 @@ cards:
         bases: { "para": "के लिए", "un": "एक", "viaje": "सफ़र; यात्रा" }
   "es-1230":
     examples:
+      "Quiero devolver esta camisa.":
+        bases: { "esta": "यह" }
       "Puedo devolverlo si no me gusta.":
-        bases: { "me": "मुझे" }
+        bases: { "Puedo": "सकना", "me": "मुझे" }
   "es-1231":
     examples:
       "Elijo la camisa azul.":
@@ -125,8 +133,19 @@ cards:
     examples:
       "Compro un coche usado.":
         bases: { "un": "एक" }
+      "La tienda vende libros usados.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1235":
+    examples:
+      "La entrada es gratis.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-4750":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La garantía cubre dos años.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "¿Tiene garantía este móvil?":
+        bases: { "este": "यह" }
   "es-4751":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -142,15 +161,20 @@ cards:
   "es-4753":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "¿Qué marca es este reloj?":
+        bases: { "este": "यह" }
       "Compro siempre la misma marca.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "misma": "वही; एक ही" }
   "es-4754":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "¿Hay este modelo en azul?":
-        bases: { "en": "में" }
+        bases: { "este": "यह", "en": "में" }
   "es-4755":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La calidad es muy buena.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-4756":
     examples:
       "Le ofrezco un descuento.":
@@ -162,6 +186,9 @@ cards:
         bases: { "un": "एक", "de": "का" }
   "es-4758":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La unidad cuesta dos euros.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-4759":
     examples:
       "Tengo una talla mediana.":
@@ -188,7 +215,7 @@ cards:
       "Compro en una tienda de ropa.":
         bases: { "en": "में", "una": "एक", "de": "का" }
       "La tienda de ropa abre hoy.":
-        bases: { "de": "का" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-4763":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:

@@ -3,19 +3,66 @@ id: "es-hi-numbers-big-sentences"
 kind: "layer"
 core: "es-numbers-big-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: बड़ी संख्याएँ"
+description: "दहाई, सैकड़ा, हज़ार और पहला-दूसरा वाले आठ वाक्य, हर एक के साथ वे संख्याएँ जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
-  "es-0554":
-    bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-0555":
+  "es-0553":
+    notes: { "n1": "उम्र के साथ tener आता है, ser नहीं: tiene cincuenta años।" }
+    native: "मेरे पिता पचास साल के हैं।"
     confusables:
-      "quince": { "why": "quince यानी 'पंद्रह'।" }
-  "es-0557":
-    bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-0558":
-    bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-0559":
+      "tres": { "why": "tres यानी तीन, छोटी संख्या; cuarenta यानी चालीस।" }
+      "cinco": { "why": "cinco यानी पाँच; cincuenta यानी पचास।" }
+  "es-0554":
+    notes: { "n1": "संज्ञा से पहले cien आता है, ciento नहीं: cien personas।" }
+    native: "सड़क पर सौ लोग हैं।"
     bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "mil": { "why": "mil यानी हज़ार, सौ का दस गुना।" }
+      "doscientos": { "why": "doscientos यानी दो सौ, सौ का दुगुना।" }
+  "es-0555":
+    notes:
+      "n1": "tengo अनियमित tener का 'मैं' वाला रूप है: yo tengo, मेरे पास है।"
+    native: "आज मेरे पास पाँच यूरो हैं।"
+    confusables:
+      "cincuenta": { "why": "cincuenta यानी पचास, पाँच का दस गुना।" }
+      "quince": { "why": "quince यानी 'पंद्रह'।" }
+  "es-0556":
+    notes:
+      "n1": "mil का बहुवचन नहीं होता और इससे पहले un नहीं लगता: mil personas।"
+    native: "यहाँ हज़ार लोग रहते हैं।"
+    confusables:
+      "millon": { "why": "un millón यानी दस लाख, हज़ार का हज़ार गुना।" }
+      "cien": { "why": "cien यानी सौ, हज़ार का दसवाँ हिस्सा।" }
+  "es-0557":
+    notes:
+      "n1": "पुल्लिंग एकवचन संज्ञा से पहले primero छोटा होकर primer हो जाता है: primer día।"
+    native: "दफ़्तर में यह मेरा पहला दिन है।"
+    bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "segundo": { "why": "segundo यानी दूसरा, पहले के बाद वाला।" }
+      "dos": { "why": "dos यानी दो, संख्या, क्रम नहीं।" }
+  "es-0558":
+    notes: { "n1": "segundo स्त्रीलिंग reunión से मिलता है, इसलिए segunda।" }
+    native: "दूसरी मीटिंग आज है।"
+    bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "primero": { "why": "primero यानी पहला, दूसरे से पहले।" }
+      "dos": { "why": "dos यानी दो, गिनती, क्रम नहीं।" }
+  "es-0559":
+    notes:
+      "n1": "इक्कीस से उनतीस तक की संख्याएँ एक ही शब्द में लिखते हैं: veintidós।"
+    native: "दफ़्तर में बाईस लोग हैं।"
+    bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "veintiuno": { "why": "veintiuno यानी इक्कीस, एक कम।" }
+      "veinte": { "why": "veinte यानी बीस, दो कम।" }
   "es-0560":
+    notes:
+      "n1": "cien अकेला या संज्ञा से पहले आता है; 101 से 199 तक ciento: ciento uno।"
+    native: "सौ बड़ी संख्या है।"
     bases: { "un": "एक" }
+    confusables:
+      "treinta": { "why": "treinta यानी 'तीस', 'सौ' नहीं।" }
+      "mil": { "why": "mil यानी हज़ार, इससे बड़ी संख्या।" }

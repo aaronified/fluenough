@@ -3,181 +3,345 @@ id: "es-bn-quantities"
 kind: "layer"
 core: "es-quantities"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "পরিমাণ: কতটা, কটা, ওজন আর পাত্র"
+description: "পরিমাণ, ওজন আর পাত্রের শব্দ, আর একটু, অনেক আর প্রতিটা বোঝানোর শব্দ। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0358":
+    native: "কম; অল্প"
+    notes: { "n1": "poco মানে কম। un poco de মানে একটুখানি।" }
     examples:
       "Tengo poco tiempo hoy.":
-        bases: { "poco": "একটু; কম" }
+        native: "আজ আমার হাতে সময় কম।"
+        bases: { "poco": "একটু; কম", "tiempo": "সময়" }
       "Hay poco pan en la mesa.":
-        bases: { "poco": "একটু; কম", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "টেবিলে পাউরুটি কম আছে।"
+        bases: { "Hay": "থাকা (আছে)", "poco": "একটু; কম", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0359":
+    native: "কিছু একটা"
+    notes: { "n1": "algo মানে কিছু একটা। উলটো nada (কিছু না)।" }
     examples:
       "¿Quieres algo de beber?":
-        bases: { "de": "-এর, -র" }
+        native: "কিছু খাবে? (পানীয়)"
+        bases: { "algo": "কিছু একটা", "de": "-এর, -র" }
       "Tengo algo para ti.":
-        bases: { "para": "জন্য" }
+        native: "তোমার জন্য একটা জিনিস আছে।"
+        bases: { "algo": "কিছু একটা", "para": "জন্য", "ti": "তুমি" }
   "es-0360":
     native: "কিছু না"
+    notes:
+      "n1": "nada মানে কিছু না। ক্রিয়ার আগে no থাকলে nada পরে বসে: no tengo nada (আমার কিছুই নেই)।"
     examples:
       "No tengo nada.":
+        native: "আমার কিছুই নেই।"
         bases: { "nada": "কিছু না" }
       "Ana no come nada.":
+        native: "আনা কিছুই খায় না।"
         bases: { "Ana": "আনা", "nada": "কিছু না" }
   "es-0361":
+    native: "বেশ; যথেষ্ট"
+    notes:
+      "n1": "বিশেষণের আগে bastante মানে 'বেশ', আর বিশেষ্যের আগে 'যথেষ্ট'।"
     examples:
       "La comida es bastante buena.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "খাবারটা বেশ ভালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bastante": "বেশ" }
       "Hay bastante agua para todos.":
-        bases: { "para": "জন্য" }
-  "es-0363":
+        native: "সবার জন্য যথেষ্ট জল আছে।"
+        bases: { "Hay": "থাকা (আছে)", "bastante": "বেশ", "para": "জন্য" }
+  "es-0362":
+    native: "বড্ড বেশি; অতিরিক্ত"
+    notes: { "n1": "demasiado মানে দরকারের চেয়ে বেশি। poco-র উলটো।" }
     examples:
+      "Hablas demasiado rápido.":
+        native: "তুমি বড্ড তাড়াতাড়ি কথা বলো।"
+        bases: { "demasiado": "বড্ড বেশি" }
+      "Comemos demasiado pan.":
+        native: "আমরা বড্ড বেশি পাউরুটি খাই।"
+        bases: { "demasiado": "বড্ড বেশি" }
+  "es-0363":
+    native: "বেশি"
+    notes:
+      "n1": "más মানে আরও বা বেশি। যোগের হিসেবে 'আর'-ও এটাই, আর el বা la-র সঙ্গে 'সবচেয়ে বেশি'।"
+    examples:
+      "Quiero más agua.":
+        native: "আমার আরও জল চাই।"
+        bases: { "más": "বেশি" }
       "Ana come más que yo.":
-        bases: { "Ana": "আনা", "que": "যে" }
+        native: "আনা আমার চেয়ে বেশি খায়।"
+        bases: { "Ana": "আনা", "más": "বেশি", "que": "যে" }
   "es-0364":
+    native: "কম"
+    notes: { "n1": "menos মানে কম, más-এর উলটো।" }
     examples:
       "Trabajo menos los sábados.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "শনিবার আমি কম কাজ করি।"
+        bases: { "menos": "কম", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "sábados": "শনিবার" }
       "Bebo menos café que antes.":
-        bases: { "que": "যে" }
+        native: "আমি আগের চেয়ে কম কফি খাই।"
+        bases: { "menos": "কম", "que": "যে" }
   "es-0365":
+    native: "যথেষ্ট"
+    notes: { "n1": "suficiente মানে যথেষ্ট। বহুবচন suficientes।" }
     examples:
       "Tengo suficiente dinero para el viaje.":
-        bases: { "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)", "viaje": "সফর; যাত্রা" }
+        native: "বেড়ানোর জন্য আমার যথেষ্ট টাকা আছে।"
+        bases: { "suficiente": "যথেষ্ট", "dinero": "টাকাপয়সা", "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)", "viaje": "সফর; যাত্রা" }
       "¿Es suficiente para cuatro?":
-        bases: { "para": "জন্য" }
+        native: "চারজনের জন্য এটা যথেষ্ট?"
+        bases: { "suficiente": "যথেষ্ট", "para": "জন্য" }
   "es-0366":
+    native: "প্রতিটা; প্রত্যেক"
+    notes: { "n1": "cada মানে প্রতিটা, আর এর সঙ্গে একবচন বিশেষ্য বসে: cada día।" }
     examples:
+      "Como pan cada día.":
+        native: "আমি রোজ পাউরুটি খাই।"
+        bases: { "cada": "প্রতি" }
       "Cada persona tiene un nombre.":
-        bases: { "un": "একটা" }
+        native: "প্রত্যেক মানুষের একটা নাম আছে।"
+        bases: { "Cada": "প্রতি", "un": "একটা" }
   "es-0367":
+    native: "বেশ কয়েকটা; কয়েক"
+    notes:
+      "n1": "varios মানে বেশ কয়েকটা, সব সময় বহুবচন: varios libros, varias casas।"
     examples:
+      "Compré varios libros.":
+        native: "আমি বেশ কয়েকটা বই কিনলাম।"
+        bases: { "varios": "বেশ কয়েকটা; কয়েক", "libros": "বই" }
       "Hay varias personas en la calle.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাস্তায় বেশ কয়েকজন লোক আছে।"
+        bases: { "Hay": "থাকা (আছে)", "varias": "বেশ কয়েকটা; কয়েক", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0368":
+    native: "অর্ধেক"
+    notes:
+      "n1": "medio মানে অর্ধেক বা আধ, বিশেষ্যের সঙ্গে মেলে: medio kilo, media manzana।"
     examples:
       "Quiero medio kilo de queso.":
-        bases: { "de": "-এর, -র" }
+        native: "আমার আধ কিলো চিজ চাই।"
+        bases: { "medio": "অর্ধেক", "de": "-এর, -র" }
+      "Comí media manzana.":
+        native: "আমি আধখানা আপেল খেলাম।"
+        bases: { "media": "অর্ধেক" }
   "es-0369":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "অর্ধেক (বিশেষ্য)"
+    notes: { "n1": "la mitad মানে অর্ধেকটা, বিশেষ্য: la mitad de la pizza।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mitad": "অর্ধেক" }
     examples:
       "Comí la mitad del pan.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি পাউরুটির অর্ধেকটা খেলাম।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mitad": "অর্ধেক", "del": "-এর, -র (de + el)" }
       "Ana bebe la mitad del agua.":
-        bases: { "Ana": "আনা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আনা জলের অর্ধেকটা খায়।"
+        bases: { "Ana": "আনা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mitad": "অর্ধেক", "del": "-এর, -র (de + el)" }
   "es-0370":
+    native: "দ্বিগুণ; ডবল"
+    notes: { "n1": "doble মানে দ্বিগুণ: el doble de।" }
     examples:
       "Un café cuesta el doble.":
-        bases: { "Un": "একটা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "একটা কফির দাম দ্বিগুণ।"
+        bases: { "Un": "একটা", "el": "(পুংলিঙ্গের আর্টিকেল)", "doble": "দ্বিগুণ; ডবল" }
       "Ahora gano el doble que antes.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "que": "যে" }
+        native: "এখন আমি আগের দ্বিগুণ রোজগার করি।"
+        bases: { "gano": "রোজগার করা", "el": "(পুংলিঙ্গের আর্টিকেল)", "doble": "দ্বিগুণ; ডবল", "que": "যে" }
   "es-0371":
+    native: "গোটা; পুরো"
+    notes: { "n1": "entero মানে গোটা: una manzana entera, গোটা একটা আপেল।" }
     examples:
       "Comí una manzana entera.":
-        bases: { "una": "একটা" }
+        native: "আমি গোটা একটা আপেল খেলাম।"
+        bases: { "una": "একটা", "entera": "গোটা" }
       "Ana leyó el libro entero.":
-        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আনা পুরো বইটা পড়ল।"
+        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)", "entero": "গোটা" }
   "es-0372":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পরিমাণ"
+    notes: { "n1": "la cantidad মানে কোনও জিনিসের পরিমাণ।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cantidad": "পরিমাণ" }
     examples:
       "Hay una cantidad grande de arroz.":
-        bases: { "una": "একটা", "de": "-এর, -র" }
+        native: "অনেকটা চাল আছে।"
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "cantidad": "পরিমাণ", "de": "-এর, -র" }
       "La cantidad de sal es pequeña.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "নুনের পরিমাণ কম।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cantidad": "পরিমাণ", "de": "-এর, -র" }
   "es-0373":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "জুটি; জোড়া"
+    notes: { "n1": "el par মানে জোড়া। un par de মানে দু-একটা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "par": "জোড়া" }
     examples:
       "Necesito un par de huevos.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমার গোটা দুয়েক ডিম লাগবে।"
+        bases: { "un": "একটা", "par": "জোড়া", "de": "-এর, -র", "huevos": "ডিম" }
       "Ana compró un par de zapatos.":
-        bases: { "Ana": "আনা", "un": "একটা", "de": "-এর, -র" }
+        native: "আনা একজোড়া জুতো কিনল।"
+        bases: { "Ana": "আনা", "un": "একটা", "par": "জোড়া", "de": "-এর, -র", "zapatos": "জুতো" }
   "es-0374":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ডজন"
+    notes: { "n1": "la docena মানে ডজন: una docena de huevos।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "docena": "ডজন" }
     examples:
       "Compré una docena de huevos.":
-        bases: { "una": "একটা", "de": "-এর, -র" }
+        native: "আমি এক ডজন ডিম কিনলাম।"
+        bases: { "una": "একটা", "docena": "ডজন", "de": "-এর, -র", "huevos": "ডিম" }
       "Hay una docena de rosas en el jarrón.":
-        bases: { "una": "একটা", "de": "-এর, -র", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ফুলদানিতে এক ডজন গোলাপ আছে।"
+        bases:
+          "Hay": "থাকা (আছে)"
+          "una": "একটা"
+          "docena": "ডজন"
+          "de": "-এর, -র"
+          "rosas": "গোলাপ"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "jarrón": "ফুলদানি"
   "es-0375":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কিলো; কিলোগ্রাম"
+    notes: { "n1": "el kilo মানে কিলো: un kilo de manzanas, এক কিলো আপেল।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "kilo": "কিলো" }
     examples:
       "Quiero un kilo de manzanas.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমার এক কিলো আপেল চাই।"
+        bases: { "un": "একটা", "kilo": "কিলো", "de": "-এর, -র", "manzanas": "আপেল" }
       "El kilo de pan cuesta dos euros.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "এক কিলো পাউরুটির দাম দু ইউরো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "kilo": "কিলো", "de": "-এর, -র", "euros": "ইউরো" }
   "es-0376":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "গ্রাম (ওজন)"
+    notes: { "n1": "el gramo মানে গ্রাম (ওজন)। হাজার gramos-এ এক কিলো।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "gramo": "গ্রাম (ওজন)" }
     examples:
       "Necesito cien gramos de queso.":
-        bases: { "de": "-এর, -র" }
+        native: "আমার একশো গ্রাম চিজ লাগবে।"
+        bases: { "gramos": "গ্রাম (ওজন)", "de": "-এর, -র" }
       "Un gramo de sal es muy poco.":
-        bases: { "Un": "একটা", "de": "-এর, -র" }
+        native: "এক গ্রাম নুন খুবই কম।"
+        bases: { "Un": "একটা", "gramo": "গ্রাম (ওজন)", "de": "-এর, -র" }
   "es-0377":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "লিটার"
+    notes: { "n1": "el litro মানে লিটার: un litro de leche, এক লিটার দুধ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "litro": "লিটার" }
     examples:
       "Bebo dos litros de agua al día.":
-        bases: { "de": "-এর, -র", "al": "-এ; -র দিকে (a + el)" }
+        native: "আমি দিনে দু লিটার জল খাই।"
+        bases: { "litros": "লিটার", "de": "-এর, -র", "al": "-এ; -র দিকে (a + el)" }
       "Compro un litro de leche.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমি এক লিটার দুধ কিনি।"
+        bases: { "un": "একটা", "litro": "লিটার", "de": "-এর, -র" }
   "es-0378":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "প্যাকেট; পার্সেল"
+    notes: { "n1": "el paquete মানে প্যাকেট বা পার্সেল: un paquete de galletas।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "paquete": "প্যাকেট" }
     examples:
       "Compré un paquete de galletas.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমি এক প্যাকেট বিস্কুট কিনলাম।"
+        bases: { "un": "একটা", "paquete": "প্যাকেট", "de": "-এর, -র", "galletas": "বিস্কুট" }
       "El paquete de arroz es grande.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "চালের প্যাকেটটা বড়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "paquete": "প্যাকেট", "de": "-এর, -র" }
   "es-0379":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বোতল"
+    notes: { "n1": "la botella মানে বোতল: una botella de vino।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "botella": "বোতল" }
     examples:
       "Hay una botella de vino en la mesa.":
-        bases: { "una": "একটা", "de": "-এর, -র", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "টেবিলে এক বোতল ওয়াইন আছে।"
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "botella": "বোতল", "de": "-এর, -র", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Ana abre la botella.":
-        bases: { "Ana": "আনা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আনা বোতলটা খোলে।"
+        bases: { "Ana": "আনা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "botella": "বোতল" }
   "es-0380":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ব্যাগ"
+    notes: { "n1": "la bolsa মানে ব্যাগ বা থলে, বাজারের বা ময়লার।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bolsa": "ব্যাগ" }
     examples:
       "Ana lleva una bolsa grande.":
-        bases: { "Ana": "আনা", "una": "একটা" }
+        native: "আনার হাতে একটা বড় ব্যাগ।"
+        bases: { "Ana": "আনা", "una": "একটা", "bolsa": "ব্যাগ" }
       "Pongo la bolsa en el suelo.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি ব্যাগটা মেঝেতে রাখি।"
+        bases: { "Pongo": "রাখা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bolsa": "ব্যাগ", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0381":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "টিন; ক্যান"
+    notes: { "n1": "la lata মানে টিন বা ক্যান: una lata de tomates।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lata": "টিন" }
     examples:
       "Compré una lata de tomates.":
-        bases: { "una": "একটা", "de": "-এর, -র" }
+        native: "আমি এক টিন টমেটো কিনলাম।"
+        bases: { "una": "একটা", "lata": "টিন", "de": "-এর, -র", "tomates": "টমেটো" }
+      "Esta lata está vacía.":
+        native: "এই টিনটা খালি।"
+        bases: { "Esta": "এই", "lata": "টিন", "vacía": "খালি" }
   "es-0382":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বাক্স; পেটি"
+    notes: { "n1": "la caja মানে বাক্স বা পেটি।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "caja": "বাক্স" }
     examples:
       "Hay una caja de galletas en el armario.":
-        bases: { "una": "একটা", "de": "-এর, -র", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আলমারিতে এক বাক্স বিস্কুট আছে।"
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "caja": "বাক্স", "de": "-এর, -র", "galletas": "বিস্কুট", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "La caja está abierta.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাক্সটা খোলা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "caja": "বাক্স" }
   "es-0383":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কাপ"
+    notes: { "n1": "la taza মানে কাপ, কফি বা চায়ের।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "taza": "কাপ" }
     examples:
       "Tomo una taza de café.":
-        bases: { "una": "একটা", "de": "-এর, -র" }
+        native: "আমি এক কাপ কফি খাই।"
+        bases: { "una": "একটা", "taza": "কাপ", "de": "-এর, -র" }
       "Ana lava la taza.":
-        bases: { "Ana": "আনা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আনা কাপটা ধোয়।"
+        bases: { "Ana": "আনা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "taza": "কাপ" }
   "es-0384":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "টুকরো"
+    notes: { "n1": "el trozo মানে কোনও কিছুর টুকরো: un trozo de pan।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "trozo": "টুকরো" }
     examples:
       "Como un trozo de pan.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমি এক টুকরো পাউরুটি খাই।"
+        bases: { "un": "একটা", "trozo": "টুকরো", "de": "-এর, -র" }
       "Ana corta un trozo de queso.":
-        bases: { "Ana": "আনা", "un": "একটা", "de": "-এর, -র" }
+        native: "আনা এক টুকরো চিজ কাটে।"
+        bases: { "Ana": "আনা", "corta": "কাটা", "un": "একটা", "trozo": "টুকরো", "de": "-এর, -র" }
   "es-0385":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "গাদা; অনেক"
+    notes: { "n1": "el montón মানে গাদা। un montón de মানে অনেক।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "montón": "গাদা" }
     examples:
       "Tengo un montón de trabajo.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমার এক গাদা কাজ।"
+        bases: { "un": "একটা", "montón": "গাদা", "de": "-এর, -র" }
       "Hay un montón de gente en la calle.":
-        bases: { "un": "একটা", "de": "-এর, -র", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাস্তায় অনেক লোক।"
+        bases:
+          "Hay": "থাকা (আছে)"
+          "un": "একটা"
+          "montón": "গাদা"
+          "de": "-এর, -র"
+          "gente": "লোক; মানুষ"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-0386":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বাকিটা; বাকি"
+    notes: { "n1": "el resto মানে বাকিটা, যা রয়ে গেছে: el resto del día।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "resto": "বাকিটা" }
     examples:
       "Como el resto del pan.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি বাকি পাউরুটিটা খাই।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "resto": "বাকিটা", "del": "-এর, -র (de + el)" }
       "Ana lee el resto del libro.":
-        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আনা বইয়ের বাকিটা পড়ে।"
+        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)", "resto": "বাকিটা", "del": "-এর, -র (de + el)" }
+  "es-0387":
+    native: "ওজন হওয়া; ওজন করা"
+    notes:
+      "n1": "pesar মানে ওজন করা বা ওজন হওয়া। শেষাংশ নিয়মিত: peso, pesas, pesa, pesamos, pesáis, pesan।"
+    examples:
+      "Esta maleta pesa mucho.":
+        native: "এই সুটকেসটা খুব ভারী।"
+        bases: { "Esta": "এই", "maleta": "সুটকেস", "pesa": "ওজন হওয়া" }
+      "¿Cuánto pesas?":
+        native: "তোমার ওজন কত?"
+        bases: { "pesas": "ওজন হওয়া" }

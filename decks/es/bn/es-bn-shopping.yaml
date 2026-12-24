@@ -19,7 +19,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "¿Me da el recibo, por favor?":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "Me": "আমাকে" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য", "Me": "আমাকে", "favor": "অনুগ্রহ" }
       "Guarde el recibo para devolver la camisa.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1215":
@@ -34,6 +34,8 @@ cards:
     examples:
       "Llevo una cesta, no un carrito.":
         bases: { "una": "একটা", "un": "একটা" }
+      "La cesta es pequeña.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1217":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা" }
     examples:
@@ -51,6 +53,8 @@ cards:
   "es-1219":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
+      "La cajera cobra la compra.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Pregunto a la cajera el precio.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1220":
@@ -71,7 +75,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La factura es de cien euros.":
-        bases: { "de": "-এর, -র" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-1223":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -96,6 +100,8 @@ cards:
     examples:
       "Hay venta de ropa hoy.":
         bases: { "de": "-এর, -র" }
+      "La venta empieza el viernes.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1227":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -107,8 +113,10 @@ cards:
         bases: { "para": "জন্য", "un": "একটা", "viaje": "সফর; যাত্রা" }
   "es-1230":
     examples:
+      "Quiero devolver esta camisa.":
+        bases: { "esta": "এই" }
       "Puedo devolverlo si no me gusta.":
-        bases: { "me": "আমাকে" }
+        bases: { "Puedo": "পারা", "me": "আমাকে" }
   "es-1231":
     examples:
       "Elijo la camisa azul.":
@@ -125,8 +133,19 @@ cards:
     examples:
       "Compro un coche usado.":
         bases: { "un": "একটা" }
+      "La tienda vende libros usados.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1235":
+    examples:
+      "La entrada es gratis.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-4750":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La garantía cubre dos años.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "¿Tiene garantía este móvil?":
+        bases: { "este": "এই" }
   "es-4751":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -142,15 +161,20 @@ cards:
   "es-4753":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
+      "¿Qué marca es este reloj?":
+        bases: { "este": "এই" }
       "Compro siempre la misma marca.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "misma": "একই" }
   "es-4754":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "¿Hay este modelo en azul?":
-        bases: { "en": "মধ্যে" }
+        bases: { "este": "এই", "en": "মধ্যে" }
   "es-4755":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La calidad es muy buena.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-4756":
     examples:
       "Le ofrezco un descuento.":
@@ -162,6 +186,9 @@ cards:
         bases: { "un": "একটা", "de": "-এর, -র" }
   "es-4758":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La unidad cuesta dos euros.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-4759":
     examples:
       "Tengo una talla mediana.":
@@ -188,7 +215,7 @@ cards:
       "Compro en una tienda de ropa.":
         bases: { "en": "মধ্যে", "una": "একটা", "de": "-এর, -র" }
       "La tienda de ropa abre hoy.":
-        bases: { "de": "-এর, -র" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-4763":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:

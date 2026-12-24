@@ -44,6 +44,7 @@ cards:
       "Tomo un taxi.":
         bases: { "un": "একটা" }
       "El taxi es caro.":
+        native: "ট্যাক্সির ভাড়া বেশি।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0678":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
@@ -102,12 +103,13 @@ cards:
       "El billete cuesta cinco euros.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0686":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "aeropuerto": "এয়ারপোর্ট; বিমানবন্দর" }
     examples:
       "El aeropuerto está lejos.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "aeropuerto": "এয়ারপোর্ট; বিমানবন্দর" }
       "El aeropuerto es grande.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "এয়ারপোর্টটা বড়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "aeropuerto": "এয়ারপোর্ট; বিমানবন্দর" }
   "es-0687":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -154,6 +156,8 @@ cards:
     examples:
       "Bajo en la parada.":
         bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Bajamos del tren.":
+        bases: { "del": "-এর, -র (de + el)" }
   "es-0693":
     examples:
       "Espero el autobús.":

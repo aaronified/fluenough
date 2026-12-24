@@ -21,10 +21,13 @@ cards:
       "La lista es larga.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0603":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "queso": "चीज़ (पनीर जैसा)" }
     examples:
+      "Compro queso y leche.":
+        native: "मैं चीज़ और दूध ख़रीदता हूँ।"
+        bases: { "queso": "चीज़ (पनीर जैसा)" }
       "El queso es caro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "queso": "चीज़ (पनीर जैसा)" }
   "es-0604":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -70,12 +73,13 @@ cards:
       "El café está frío.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-0612":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "té": "चाय" }
     examples:
       "Bebo té con leche.":
-        bases: { "con": "के साथ" }
+        native: "मैं दूध वाली चाय पीता हूँ।"
+        bases: { "té": "चाय", "con": "के साथ" }
       "El té está caliente.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "té": "चाय" }
   "es-0613":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -114,15 +118,21 @@ cards:
       "La harina está en una mesa.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "una": "एक" }
   "es-0620":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "vino": "वाइन" }
     examples:
+      "Bebo vino.":
+        native: "मैं वाइन पीता हूँ।"
+        bases: { "vino": "वाइन" }
       "El vino es bueno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vino": "वाइन" }
   "es-0621":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cerveza": "बीयर" }
     examples:
+      "Bebo cerveza.":
+        native: "मैं बीयर पीता हूँ।"
+        bases: { "cerveza": "बीयर" }
       "La cerveza está fría.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cerveza": "बीयर" }
   "es-0622":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:

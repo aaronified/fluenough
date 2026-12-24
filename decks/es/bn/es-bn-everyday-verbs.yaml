@@ -3,147 +3,276 @@ id: "es-bn-everyday-verbs"
 kind: "layer"
 core: "es-everyday-verbs"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "রোজকার ক্রিয়া"
+description: "সাধারণ দিনের ক্রিয়া: খাওয়া আর রান্না, পরিষ্কার করা, কেনাকাটা, বেরোনো, পড়া-লেখা আর শেখা। -ar, -er আর -ir ধরনের নিয়মিত ক্রিয়া, প্রতিটার মূল রূপ। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0280":
+    native: "কেনা"
+    notes:
+      "n1": "comprar মানে কেনা। এটা -ar ধরনের নিয়মিত ক্রিয়া: compro, compras, compra।"
     examples:
       "Quiero comprar pan.":
-        bases: { "pan": "পাউরুটি" }
+        native: "আমি পাউরুটি কিনতে চাই।"
+        bases: { "comprar": "কেনা", "pan": "পাউরুটি" }
       "Voy a comprar leche.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "leche": "দুধ" }
+        native: "আমি দুধ কিনতে যাচ্ছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "comprar": "কেনা", "leche": "দুধ" }
   "es-0281":
+    native: "হাঁটা"
+    notes:
+      "n1": "caminar মানে হাঁটা। এটা -ar ধরনের নিয়মিত ক্রিয়া: camino, caminas, camina।"
     examples:
       "Me gusta caminar por el parque.":
-        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "por": "দিয়ে; হয়ে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার পার্কে হাঁটতে ভালো লাগে।"
+        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "caminar": "হাঁটা", "por": "দিয়ে; হয়ে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Quiero caminar a casa.":
-        bases: { "a": "-কে; (কোথাও) দিকে" }
+        native: "আমি হেঁটে বাড়ি যেতে চাই।"
+        bases: { "caminar": "হাঁটা", "a": "-কে; (কোথাও) দিকে", "casa": "বাড়ি" }
   "es-0282":
+    native: "সকালের জলখাবার খাওয়া"
+    notes:
+      "n1": "desayunar মানে সকালের জলখাবার খাওয়া। desayuno হলো বিশেষ্য: জলখাবার।"
     examples:
       "Quiero desayunar a las siete.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি সাতটায় জলখাবার খেতে চাই।"
+        bases:
+          "desayunar": "সকালের জলখাবার খাওয়া"
+          "a": "-কে; (কোথাও) দিকে"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
       "Antes de salir, quiero desayunar.":
-        bases: { "de": "-এর, -র" }
+        native: "বেরোনোর আগে আমি জলখাবার খেতে চাই।"
+        bases: { "Antes": "আগে", "de": "-এর, -র", "desayunar": "সকালের জলখাবার খাওয়া" }
   "es-0283":
+    native: "রাতের খাবার খাওয়া"
+    notes: { "n1": "cenar মানে রাতের খাবার খাওয়া, ভরপেট হোক বা হালকা।" }
     examples:
       "Vamos a cenar juntos.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "juntos": "একসঙ্গে" }
+        native: "আমরা একসঙ্গে রাতের খাবার খাব।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "cenar": "রাতের খাবার খাওয়া", "juntos": "একসঙ্গে" }
       "Me gusta cenar temprano.":
-        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা" }
+        native: "আমার তাড়াতাড়ি রাতের খাবার খেতে ভালো লাগে।"
+        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "cenar": "রাতের খাবার খাওয়া", "temprano": "তাড়াতাড়ি; আগেভাগে" }
   "es-0284":
+    native: "রান্না করা"
+    notes:
+      "n1": "cocinar মানে রান্না করা। cocina (রান্নাঘর) বিশেষ্য, আর 'ও রান্না করে'-ও একই বানানে লেখে।"
     examples:
       "Me gusta cocinar para mi familia.":
-        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "para": "জন্য", "familia": "পরিবার" }
+        native: "আমার পরিবারের জন্য রান্না করতে ভালো লাগে।"
+        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "cocinar": "রান্না করা", "para": "জন্য", "familia": "পরিবার" }
       "Mi abuelo sabe cocinar muy bien.":
-        bases: { "abuelo": "দাদু; ঠাকুরদা", "muy": "খুব" }
+        native: "আমার দাদু খুব ভালো রান্না করতে জানেন।"
+        bases: { "abuelo": "দাদু; ঠাকুরদা", "sabe": "জানা", "cocinar": "রান্না করা", "muy": "খুব", "bien": "ভালো; ভালোভাবে" }
   "es-0285":
+    native: "পরিষ্কার করা"
+    notes: { "n1": "limpiar মানে পরিষ্কার করা। limpio বিশেষণ: পরিষ্কার।" }
     examples:
       "Hay que limpiar la mesa.":
-        bases: { "Hay": "থাকা (আছে)", "que": "যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mesa": "টেবিল" }
+        native: "টেবিলটা পরিষ্কার করতে হবে।"
+        bases: { "Hay": "থাকা (আছে)", "que": "যে", "limpiar": "পরিষ্কার করা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mesa": "টেবিল" }
       "Voy a limpiar el baño.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি বাথরুম পরিষ্কার করতে যাচ্ছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "limpiar": "পরিষ্কার করা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0286":
+    native: "কাচা; ধোয়া"
+    notes:
+      "n1": "lavar মানে ধোয়া বা কাচা। জামাকাপড়, বাসন আর হাত, সবের জন্যই চলে।"
     examples:
       "Hay que lavar los platos.":
-        bases: { "Hay": "থাকা (আছে)", "que": "যে", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "বাসনগুলো মাজতে হবে।"
+        bases: { "Hay": "থাকা (আছে)", "que": "যে", "lavar": "কাচা; ধোয়া", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Quiero lavar la ropa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি জামাকাপড় কাচতে চাই।"
+        bases: { "lavar": "কাচা; ধোয়া", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ropa": "জামাকাপড়" }
   "es-0287":
+    native: "ব্যবহার করা"
+    notes:
+      "n1": "usar মানে ব্যবহার করা। এটা -ar ধরনের নিয়মিত ক্রিয়া: uso, usas, usa।"
     examples:
+      "¿Puedo usar tu teléfono?":
+        native: "তোমার ফোনটা একটু ব্যবহার করতে পারি?"
+        bases: { "Puedo": "পারা", "usar": "ব্যবহার করা", "teléfono": "ফোন" }
       "Quiero usar el libro para estudiar.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "libro": "বই", "para": "জন্য" }
+        native: "আমি পড়াশোনার জন্য বইটা ব্যবহার করতে চাই।"
+        bases: { "usar": "ব্যবহার করা", "el": "(পুংলিঙ্গের আর্টিকেল)", "libro": "বই", "para": "জন্য" }
   "es-0288":
+    native: "দরকার হওয়া"
+    notes:
+      "n1": "necesitar মানে দরকার হওয়া। জিনিসটা সোজা এর পরে বসে: necesito dinero (আমার টাকা দরকার)।"
     examples:
       "Voy a necesitar ayuda.":
-        bases: { "a": "-কে; (কোথাও) দিকে" }
+        native: "আমার সাহায্য লাগবে।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "necesitar": "দরকার হওয়া" }
       "Es normal necesitar ayuda a veces.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "veces": "বার" }
+        native: "মাঝে মাঝে সাহায্য লাগা স্বাভাবিক।"
+        bases: { "normal": "স্বাভাবিক", "necesitar": "দরকার হওয়া", "a": "-কে; (কোথাও) দিকে", "veces": "বার" }
   "es-0289":
+    native: "খোঁজা"
+    notes:
+      "n1": "buscar মানে খোঁজা। এটা -ar ধরনের নিয়মিত ক্রিয়া: busco, buscas, busca।"
     examples:
       "Voy a buscar las llaves.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি চাবিগুলো খুঁজতে যাচ্ছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "buscar": "খোঁজা", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Quiero buscar un piso.":
-        bases: { "un": "একটা" }
+        native: "আমি একটা ফ্ল্যাট খুঁজতে চাই।"
+        bases: { "buscar": "খোঁজা", "un": "একটা" }
   "es-0290":
     native: "পৌঁছনো"
+    notes: { "n1": "llegar মানে পৌঁছনো। salir (বেরোনো)-র উলটো।" }
     examples:
       "Quiero llegar a tiempo.":
-        bases: { "llegar": "পৌঁছনো", "a": "-কে; (কোথাও) দিকে" }
+        native: "আমি সময়মতো পৌঁছতে চাই।"
+        bases: { "llegar": "পৌঁছনো", "a": "-কে; (কোথাও) দিকে", "tiempo": "সময়" }
       "Ana va a llegar mañana.":
+        native: "আনা কাল পৌঁছবে।"
         bases: { "Ana": "আনা", "a": "-কে; (কোথাও) দিকে", "llegar": "পৌঁছনো", "mañana": "কাল, আগামীকাল" }
   "es-0291":
+    native: "শোনা"
+    notes:
+      "n1": "escuchar মানে মন দিয়ে শোনা। oír মানে শুনতে পাওয়া, চেষ্টা না করেই।"
     examples:
       "Me gusta escuchar música.":
-        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা" }
+        native: "আমার গান শুনতে ভালো লাগে।"
+        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "escuchar": "শোনা", "música": "গান; সংগীত" }
       "Quiero escuchar el mensaje.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি মেসেজটা শুনতে চাই।"
+        bases: { "escuchar": "শোনা", "el": "(পুংলিঙ্গের আর্টিকেল)", "mensaje": "মেসেজ; বার্তা" }
   "es-0292":
+    native: "দেখা (তাকিয়ে)"
+    notes:
+      "n1": "mirar মানে কোনও কিছুর দিকে তাকানো বা তাকিয়ে দেখা। ver মানে দেখতে পাওয়া, দেখা।"
     examples:
       "Me gusta mirar la televisión.":
-        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার টিভি দেখতে ভালো লাগে।"
+        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "mirar": "দেখা (তাকিয়ে)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "televisión": "টিভি" }
       "Voy a mirar el mapa.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি ম্যাপটা দেখতে যাচ্ছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "mirar": "দেখা (তাকিয়ে)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0293":
+    native: "তৈরি করা"
+    notes: { "n1": "preparar মানে তৈরি করা: preparar la comida (খাবার বানানো)।" }
     examples:
       "Voy a preparar la comida.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "comida": "খাবার" }
+        native: "আমি খাবার বানাতে যাচ্ছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "preparar": "তৈরি করা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "comida": "খাবার" }
       "Quiero preparar un café.":
-        bases: { "un": "একটা" }
+        native: "আমি একটা কফি বানাতে চাই।"
+        bases: { "preparar": "তৈরি করা", "un": "একটা" }
   "es-0294":
+    native: "নাচা"
+    notes:
+      "n1": "bailar মানে নাচা। এটা -ar ধরনের নিয়মিত ক্রিয়া: bailo, bailas, baila।"
     examples:
       "Me gusta bailar con mis amigos.":
-        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "con": "সঙ্গে", "mis": "আমার" }
+        native: "আমার বন্ধুদের সঙ্গে নাচতে ভালো লাগে।"
+        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "bailar": "নাচা", "con": "সঙ্গে", "mis": "আমার", "amigos": "বন্ধু" }
       "Ana quiere bailar esta noche.":
-        bases: { "Ana": "আনা", "noche": "রাত" }
+        native: "আনা আজ রাতে নাচতে চায়।"
+        bases: { "Ana": "আনা", "bailar": "নাচা", "noche": "রাত" }
   "es-0295":
+    native: "টাকা দেওয়া; মেটানো"
+    notes:
+      "n1": "pagar মানে টাকা দেওয়া। এটা -ar ধরনের নিয়মিত ক্রিয়া: pago, pagas, paga।"
     examples:
       "Quiero pagar con tarjeta.":
-        bases: { "con": "সঙ্গে" }
+        native: "আমি কার্ডে টাকা দিতে চাই।"
+        bases: { "pagar": "টাকা দেওয়া; মেটানো", "con": "সঙ্গে" }
       "Voy a pagar la cuenta.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি বিল মেটাতে যাচ্ছি।"
+        bases:
+          "a": "-কে; (কোথাও) দিকে"
+          "pagar": "টাকা দেওয়া; মেটানো"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-0296":
+    native: "পড়া"
+    notes:
+      "n1": "leer মানে পড়া। এটা -er ধরনের নিয়মিত ক্রিয়া: leo, lees, lee।"
     examples:
       "Me gusta leer por la noche.":
-        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "por": "দিয়ে; হয়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "noche": "রাত" }
+        native: "আমার রাতে পড়তে ভালো লাগে।"
+        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "leer": "পড়া", "por": "দিয়ে; হয়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "noche": "রাত" }
       "Quiero leer el periódico.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি খবরের কাগজ পড়তে চাই।"
+        bases: { "leer": "পড়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "periódico": "খবরের কাগজ" }
   "es-0297":
+    native: "লেখা"
+    notes:
+      "n1": "escribir মানে লেখা। এটা -ir ধরনের নিয়মিত ক্রিয়া: escribo, escribes, escribe।"
     examples:
       "Quiero escribir una carta.":
-        bases: { "una": "একটা" }
+        native: "আমি একটা চিঠি লিখতে চাই।"
+        bases: { "escribir": "লেখা", "una": "একটা", "carta": "চিঠি" }
       "Voy a escribir a Luis.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "Luis": "লুইস" }
+        native: "আমি লুইসকে লিখতে যাচ্ছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "escribir": "লেখা", "Luis": "লুইস" }
   "es-0298":
+    native: "খোলা"
+    notes:
+      "n1": "abrir মানে খোলা। এটা -ir ধরনের নিয়মিত ক্রিয়া: abro, abres, abre।"
     examples:
       "Voy a abrir la puerta.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি দরজাটা খুলতে যাচ্ছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "abrir": "খোলা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "puerta": "দরজা" }
       "Hay que abrir la ventana.":
-        bases: { "Hay": "থাকা (আছে)", "que": "যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "জানলাটা খুলতে হবে।"
+        bases: { "Hay": "থাকা (আছে)", "que": "যে", "abrir": "খোলা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ventana": "জানলা" }
   "es-0299":
+    native: "শেখা"
+    notes:
+      "n1": "aprender মানে শেখা। এটা -er ধরনের নিয়মিত ক্রিয়া: aprendo, aprendes, aprende।"
     examples:
       "Quiero aprender español.":
-        bases: { "español": "স্প্যানিশ" }
+        native: "আমি স্প্যানিশ শিখতে চাই।"
+        bases: { "aprender": "শেখা", "español": "স্প্যানিশ" }
       "Me gusta aprender idiomas.":
-        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা" }
+        native: "আমার ভাষা শিখতে ভালো লাগে।"
+        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "aprender": "শেখা", "idiomas": "ভাষা" }
   "es-0300":
+    native: "ঠিক করা"
+    notes:
+      "n1": "decidir মানে ঠিক করা। এটা -ir ধরনের নিয়মিত ক্রিয়া: decido, decides, decide।"
     examples:
       "Tengo que decidir hoy.":
-        bases: { "que": "যে", "hoy": "আজ" }
+        native: "আমাকে আজ ঠিক করতে হবে।"
+        bases: { "que": "যে", "decidir": "ঠিক করা", "hoy": "আজ" }
+      "Es difícil decidir.":
+        native: "ঠিক করা কঠিন।"
+        bases: { "difícil": "কঠিন", "decidir": "ঠিক করা" }
   "es-0301":
+    native: "গ্রহণ করা; পাওয়া"
+    notes: { "n1": "recibir মানে পাওয়া, কেউ কিছু পাঠালে বা দিলে।" }
     examples:
       "Quiero recibir un correo.":
-        bases: { "un": "একটা" }
+        native: "আমি একটা ইমেল পেতে চাই।"
+        bases: { "recibir": "গ্রহণ করা; পাওয়া", "un": "একটা", "correo": "ইমেল" }
       "Voy a recibir una carta.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "una": "একটা" }
+        native: "আমি একটা চিঠি পেতে চলেছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "recibir": "গ্রহণ করা; পাওয়া", "una": "একটা", "carta": "চিঠি" }
   "es-0302":
+    native: "ডাকা"
+    notes: { "n1": "llamar মানে ডাকা বা ফোন করা। llamarse মানে নাম হওয়া।" }
     examples:
       "Voy a llamar a mi madre.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "madre": "মা" }
+        native: "আমি মাকে ফোন করতে যাচ্ছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "llamar": "ডাকা", "madre": "মা" }
       "Quiero llamar al médico.":
-        bases: { "al": "-এ; -র দিকে (a + el)", "médico": "ডাক্তার" }
+        native: "আমি ডাক্তার ডাকতে চাই।"
+        bases: { "llamar": "ডাকা", "al": "-এ; -র দিকে (a + el)", "médico": "ডাক্তার" }
   "es-0303":
+    native: "সাহায্য করা"
+    notes:
+      "n1": "ayudar মানে সাহায্য করা। এটা -ar ধরনের নিয়মিত ক্রিয়া: ayudo, ayudas, ayuda।"
     examples:
       "Quiero ayudar a mi hermano.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "hermano": "ভাই" }
+        native: "আমি আমার ভাইকে সাহায্য করতে চাই।"
+        bases: { "ayudar": "সাহায্য করা", "a": "-কে; (কোথাও) দিকে", "hermano": "ভাই" }
       "Es bueno ayudar a los vecinos.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "প্রতিবেশীদের সাহায্য করা ভালো।"
+        bases:
+          "ayudar": "সাহায্য করা"
+          "a": "-কে; (কোথাও) দিকে"
+          "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "vecinos": "প্রতিবেশী"

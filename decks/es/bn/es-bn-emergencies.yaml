@@ -29,16 +29,16 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay una explosión en la fábrica.":
-        bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La explosión se oye desde lejos.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oye": "এই; শোনো" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "se": "নিজেকে (reflexive)", "oye": "এই; শোনো", "desde": "থেকে" }
   "es-2815":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El terremoto dura un minuto.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
       "Hay un terremoto en la costa.":
-        bases: { "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2816":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -50,7 +50,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay peligro en el río.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "El peligro es grande.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2818":
@@ -59,7 +59,7 @@ cards:
       "La seguridad es lo primero.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lo": "ওটা" }
       "Hay seguridad en el edificio.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2819":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -99,15 +99,18 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay una alerta de tormenta.":
-        bases: { "una": "একটা", "de": "-এর, -র" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "de": "-এর, -র" }
       "La alerta llega por el móvil.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2825":
+    native: "আহত"
+    bases: { "herido": "আহত" }
     examples:
       "El hombre está herido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "লোকটা আহত।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "herido": "আহত" }
       "Hay tres heridos en el accidente.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "heridos": "আহত", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2826":
     examples:
       "Es un accidente grave.":
@@ -137,16 +140,20 @@ cards:
       "Me ahogo en el mar.":
         bases: { "Me": "আমাকে; আমার", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "El niño se ahoga en la piscina.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "se": "নিজেকে (reflexive)"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-2831":
     examples:
       "Me caigo en la escalera.":
         bases: { "Me": "আমাকে; আমার", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El niño se cae en el parque.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "se": "নিজেকে (reflexive)", "en": "মধ্যে" }
   "es-2832":
     examples:
       "Me quemo con el agua caliente.":
         bases: { "Me": "আমাকে; আমার", "con": "সঙ্গে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Se quema la mano.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Se": "নিজেকে (reflexive)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }

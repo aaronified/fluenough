@@ -3,7 +3,21 @@ id: "es-bn-grammar-imperatives"
 kind: "layer"
 core: "es-grammar-imperatives"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "স্প্যানিশে আদেশ"
+description: "বন্ধুকে (tú) আদেশের রূপ él/ella-র বর্তমানের মতোই: habla, come, vive। মানা করতে no আর উলটো স্বরের tú রূপ: no hables, no comas। usted-কে আদেশ subjunctive রূপে: hable, coma। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "আদেশ: tú, tú-কে মানা, আর usted"
+  slot_name: "আদেশ"
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "hablar": "কথা বলা"
+    "mirar": "তাকানো; দেখা"
+    "escuchar": "শোনা"
+    "comer": "খাওয়া"
+    "beber": "পান করা; খাওয়া (জল, চা)"
+    "leer": "পড়া"
+    "vivir": "থাকা; বাঁচা"
+    "escribir": "লেখা"
+    "abrir": "খোলা"

@@ -3,20 +3,88 @@ id: "es-bn-describing-sentences"
 kind: "layer"
 core: "es-describing-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: কেমন তা বলা"
+description: "'কেমন' বোঝানো শব্দ দিয়ে দশটা বাক্য, প্রতিটার সঙ্গে যে শব্দের সঙ্গে সবচেয়ে বেশি গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
+  "es-0444":
+    notes:
+      "n1": "ser স্থায়ী গুণ বোঝায়, যেমন উচ্চতা, তাই es alto, está alto নয়।"
+    native: "আমার ভাই লম্বা আর দেখতে সুন্দর।"
+    confusables:
+      "bajo": { "why": "bajo মানে বেঁটে বা নিচু: alto-র উলটো।" }
+      "feo": { "why": "feo মানে কুৎসিত, guapo-র উলটো।" }
   "es-0445":
+    notes:
+      "n1": "যে তাপমাত্রা বদলাতে পারে, যেমন কফি ঠান্ডা হওয়া, তার জন্য estar, ser নয়।"
+    native: "কফিটা ঠান্ডা, কিন্তু স্যুপটা খুব গরম।"
     bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "lento": { "why": "lento মানে 'ধীর', 'ঠান্ডা' নয়।" }
+      "rico": { "why": "rico মানে সুস্বাদু, যা বাক্যে নেই।" }
+  "es-0446":
+    notes:
+      "n1": "আজ কেমন লাগছে তা estar দিয়ে বলে, তাই estoy cansado; ser বললে মনে হবে এটা স্বভাব।"
+    native: "আজ আমি ক্লান্ত, মনও খারাপ।"
+    confusables:
+      "contento": { "why": "contento মানে খুশি, triste-র উলটো।" }
+      "feliz": { "why": "feliz মানে খুশি, যা বাক্যে নেই।" }
   "es-0447":
-    bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "para": "জন্য", "Ana": "আনা" }
+    notes: { "n1": "কার জন্য সহজ বা কঠিন তা para দিয়ে বলে: fácil para Ana।" }
+    native: "পরীক্ষাটা কঠিন, তবে আনার জন্য সহজ।"
+    bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "examen": "পরীক্ষা", "para": "জন্য", "Ana": "আনা" }
+    confusables:
+      "importante": { "why": "importante মানে জরুরি, আলাদা কথা।" }
+      "interesante": { "why": "interesante মানে 'আকর্ষণীয়', 'সহজ' নয়।" }
   "es-0448":
-    bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+    notes:
+      "n1": "sucias আর mojadas-এর শেষে -as, কারণ manos স্ত্রীলিঙ্গ বহুবচন।"
+    native: "হাত নোংরা আর ভেজা।"
+    bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "manos": "হাত" }
+    confusables:
+      "limpio": { "why": "limpio মানে পরিষ্কার, sucio-র উলটো।" }
+      "seco": { "why": "seco মানে শুকনো, mojado-র উলটো।" }
   "es-0449":
+    notes:
+      "n1": "dice que-র পরে সোজা কথা সাধারণ রূপেই বসে, es, subjunctive নয়।"
+    native: "আমার মা বলেন বাড়িটা সুন্দর।"
     bases: { "dice": "বলা", "que": "যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "viejo": { "why": "viejo মানে 'পুরোনো', 'সুন্দর' নয়।" }
+      "largo": { "why": "largo মানে 'লম্বা', 'সুন্দর' নয়।" }
   "es-0450":
+    notes:
+      "n1": "estar এখনকার অবস্থা বোঝায়, ocupada; ser স্থায়ী স্বভাব, es nerviosa।"
+    native: "আনা ব্যস্ত নয়, তবে খুব নার্ভাস স্বভাবের।"
     bases: { "Ana": "আনা" }
+    confusables:
+      "libre": { "why": "libre মানে ফাঁকা, 'ব্যস্ত নয়'-এর কাছাকাছি।" }
+      "timido": { "why": "tímido মানে 'লাজুক', 'নার্ভাস' নয়।" }
   "es-0451":
-    bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "agua স্ত্রীলিঙ্গ, তবু জোর দেওয়া a-র আগে la নয়, el বসে: el agua।"
+    native: "লেকের জলটা ঠান্ডা।"
+    bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)", "lago": "হ্রদ; লেক" }
+    confusables:
+      "caliente": { "why": "caliente মানে গরম, fría-র উলটো।" }
+      "claro": { "why": "claro মানে 'পরিষ্কার', 'ঠান্ডা' নয়।" }
+  "es-0452":
+    notes:
+      "n1": "es importante-র পরে সোজা ক্রিয়ার মূল রূপ বসে, de বা a নয়: es importante comer bien।"
+    native: "ভালো করে খাওয়া জরুরি।"
+    confusables:
+      "facil": { "why": "fácil মানে 'সহজ', 'জরুরি' নয়।" }
+      "bueno": { "why": "bueno বিশেষণ: 'ভালো'; ক্রিয়ার সঙ্গে bien বসে।" }
   "es-0453":
-    bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "জিনিস এখন কী অবস্থায় তা estar দিয়ে বলে, ser দিয়ে নয়: está llena, ভরা।"
+    native: "বোতলটা ভরা, কিন্তু গ্লাসটা খালি রয়ে গেল।"
+    bases:
+      "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+      "el": "(পুংলিঙ্গের আর্টিকেল)"
+      "vaso": "গ্লাস"
+      "queda": "রয়ে যাওয়া"
+    confusables:
+      "claro": { "why": "claro মানে 'পরিষ্কার', 'খালি' নয়।" }
+      "oscuro": { "why": "oscuro মানে 'অন্ধকার', 'খালি' নয়।" }

@@ -3,70 +3,194 @@ id: "es-hi-numbers-big"
 kind: "layer"
 core: "es-numbers-big"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "दहाइयाँ और बड़ी संख्याएँ"
+description: "तीस से नब्बे तक की दहाइयाँ, सौ, दो सौ, पाँच सौ, हज़ार और दस लाख, साथ में यूरो और पहला-दूसरा। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0536":
+    native: "तीस"
+    notes:
+      "n1": "treinta यानी तीस। बीस के बाद की दहाइयाँ एक ही शब्द हैं: treinta, cuarenta, cincuenta।"
     examples:
+      "Mi madre tiene treinta años.":
+        native: "मेरी माँ तीस साल की हैं।"
+        bases: { "treinta": "तीस" }
       "Hay treinta personas en la casa.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घर में तीस लोग हैं।"
+        bases: { "Hay": "होना (मौजूद)", "treinta": "तीस", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0537":
+    native: "चालीस"
+    notes:
+      "n1": "cuarenta यानी चालीस। बाक़ी दहाइयों की तरह एक ही शब्द में लिखते हैं।"
     examples:
+      "Mi tía tiene cuarenta años.":
+        native: "मेरी मौसी चालीस साल की हैं।"
+        bases: { "cuarenta": "चालीस" }
       "Hay cuarenta casas en la calle.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सड़क पर चालीस घर हैं।"
+        bases: { "Hay": "होना (मौजूद)", "cuarenta": "चालीस", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0538":
+    native: "पचास"
+    notes:
+      "n1": "cincuenta यानी पचास। इसका पहला हिस्सा cinco (पाँच) जैसा सुनाई देता है।"
     examples:
+      "Mi padre tiene cincuenta años.":
+        native: "मेरे पिता पचास साल के हैं।"
+        bases: { "cincuenta": "पचास" }
       "Hay cincuenta libros en la mesa.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेज़ पर पचास किताबें हैं।"
+        bases: { "Hay": "होना (मौजूद)", "cincuenta": "पचास", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0539":
+    native: "साठ"
+    notes:
+      "n1": "sesenta यानी साठ। सब दहाइयाँ -enta पर ख़त्म होती हैं (सिर्फ़ treinta -inta पर)।"
     examples:
+      "Mi suegra tiene sesenta años.":
+        native: "मेरी सास साठ साल की हैं।"
+        bases: { "sesenta": "साठ" }
       "La ciudad tiene sesenta barrios.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "शहर में साठ मोहल्ले हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "sesenta": "साठ" }
   "es-0540":
+    native: "सत्तर"
+    notes:
+      "n1": "setenta यानी सत्तर। इसका पहला हिस्सा siete (सात) जैसा सुनाई देता है।"
     examples:
+      "Mi abuela tiene setenta años.":
+        native: "मेरी दादी सत्तर साल की हैं।"
+        bases: { "setenta": "सत्तर" }
       "Hay setenta casas en el barrio.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मोहल्ले में सत्तर घर हैं।"
+        bases: { "Hay": "होना (मौजूद)", "setenta": "सत्तर", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0541":
+    native: "अस्सी"
+    notes:
+      "n1": "ochenta यानी अस्सी। इसका पहला हिस्सा ocho (आठ) जैसा सुनाई देता है।"
     examples:
+      "Mi abuelo tiene ochenta años.":
+        native: "मेरे दादा अस्सी साल के हैं।"
+        bases: { "ochenta": "अस्सी" }
       "Hay ochenta niños en el barrio.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मोहल्ले में अस्सी बच्चे हैं।"
+        bases: { "Hay": "होना (मौजूद)", "ochenta": "अस्सी", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0542":
+    native: "नब्बे"
+    notes:
+      "n1": "noventa यानी नब्बे। इसका पहला हिस्सा nueve (नौ) जैसा सुनाई देता है।"
+    examples:
+      "Mi tío tiene noventa años.":
+        native: "मेरे चाचा नब्बे साल के हैं।"
+        bases: { "noventa": "नब्बे" }
+      "Tengo noventa euros.":
+        native: "मेरे पास नब्बे यूरो हैं।"
+        bases: { "noventa": "नब्बे" }
   "es-0543":
+    native: "सौ"
+    notes:
+      "n1": "cien यानी सौ। आगे और संख्या हो तो ciento हो जाता है: ciento dos, एक सौ दो।"
     examples:
       "Hay cien personas en la calle.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सड़क पर सौ लोग हैं।"
+        bases: { "Hay": "होना (मौजूद)", "cien": "सौ", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Cien es un número grande.":
-        bases: { "un": "एक" }
+        native: "सौ बड़ी संख्या है।"
+        bases: { "Cien": "सौ", "un": "एक" }
   "es-0544":
+    native: "दो सौ"
+    notes:
+      "n1": "doscientos यानी दो सौ। स्त्रीलिंग संज्ञा के साथ बदलता है: doscientas personas।"
     examples:
       "Hay doscientas personas en la ciudad.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "शहर में दो सौ लोग हैं।"
+        bases: { "Hay": "होना (मौजूद)", "doscientas": "दो सौ", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Doscientos es más que cien.":
-        bases: { "que": "कि" }
+        native: "दो सौ, सौ से ज़्यादा है।"
+        bases: { "Doscientos": "दो सौ", "que": "कि" }
   "es-0545":
+    native: "पाँच सौ"
+    notes:
+      "n1": "quinientos यानी पाँच सौ। स्त्रीलिंग संज्ञा के साथ quinientas।"
     examples:
       "Hay quinientas casas en la ciudad.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "शहर में पाँच सौ घर हैं।"
+        bases: { "Hay": "होना (मौजूद)", "quinientas": "पाँच सौ", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Quinientos es la mitad de mil.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "पाँच सौ, हज़ार का आधा है।"
+        bases: { "Quinientos": "पाँच सौ", "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-0546":
+    native: "एक हज़ार"
+    notes: { "n1": "mil यानी हज़ार। इसमें s कभी नहीं जुड़ता: dos mil, दो हज़ार।" }
+    examples:
+      "Mil personas viven aquí.":
+        native: "यहाँ हज़ार लोग रहते हैं।"
+        bases: { "Mil": "एक हज़ार" }
+      "Tengo mil euros.":
+        native: "मेरे पास हज़ार यूरो हैं।"
+        bases: { "mil": "एक हज़ार" }
   "es-0547":
+    native: "दस लाख; मिलियन"
+    notes:
+      "n1": "millón यानी दस लाख। संज्ञा से पहले de चाहिए: un millón de personas।"
     examples:
       "Hay un millón de personas en la ciudad.":
-        bases: { "Hay": "होना (मौजूद)", "un": "एक", "de": "का", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "शहर में दस लाख लोग हैं।"
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "millón": "दस लाख; मिलियन", "de": "का", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Un millón es mucho más que cien mil.":
-        bases: { "Un": "एक", "que": "कि" }
+        native: "दस लाख, एक लाख से बहुत ज़्यादा है।"
+        bases: { "Un": "एक", "millón": "दस लाख; मिलियन", "que": "कि" }
   "es-0548":
+    native: "बाईस"
+    notes:
+      "n1": "veintidós यानी बाईस। बीस और तीस के बीच की संख्याएँ एक ही शब्द में लिखते हैं।"
     examples:
+      "Tengo veintidós años.":
+        native: "मैं बाईस साल का हूँ।"
+        bases: { "veintidós": "बाईस" }
       "Hay veintidós personas en la oficina.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दफ़्तर में बाईस लोग हैं।"
+        bases: { "Hay": "होना (मौजूद)", "veintidós": "बाईस", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0549":
+    native: "इक्कीस"
+    notes:
+      "n1": "veintiuno यानी इक्कीस। पुल्लिंग संज्ञा से पहले veintiún हो जाता है: veintiún años।"
+    examples:
+      "Veintiuno más uno son veintidós.":
+        native: "इक्कीस और एक बाईस होते हैं।"
+        bases: { "Veintiuno": "इक्कीस" }
+      "Tengo veintiún años.":
+        native: "मैं इक्कीस साल का हूँ।"
+        bases: { "veintiún": "इक्कीस" }
   "es-0550":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "यूरो (मुद्रा)"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "euro": "यूरो" }
+    notes: { "n1": "el euro यानी यूरो, मुद्रा। बहुवचन euros: dos euros।" }
+    examples:
+      "Tengo cinco euros.":
+        native: "मेरे पास पाँच यूरो हैं।"
+        bases: { "euros": "यूरो (मुद्रा)" }
+      "Hoy tengo diez euros.":
+        native: "आज मेरे पास दस यूरो हैं।"
+        bases: { "euros": "यूरो (मुद्रा)" }
   "es-0551":
+    native: "पहला"
+    notes:
+      "n1": "primero यानी पहला। पुल्लिंग संज्ञा से पहले primer हो जाता है: el primer día।"
     examples:
       "Es mi primer día en la oficina.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दफ़्तर में यह मेरा पहला दिन है।"
+        bases: { "primer": "पहला", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Vivo en la primera casa del barrio.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं मोहल्ले के पहले घर में रहता हूँ।"
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "primera": "पहला", "del": "का (de + el)" }
   "es-0552":
+    native: "दूसरा"
+    notes:
+      "n1": "segundo यानी दूसरा, पहले के बाद वाला: el segundo, la segunda।"
     examples:
+      "Es mi segundo año aquí.":
+        native: "यहाँ यह मेरा दूसरा साल है।"
+        bases: { "segundo": "दूसरा" }
       "La segunda reunión es hoy.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दूसरी मीटिंग आज है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "segunda": "दूसरा" }

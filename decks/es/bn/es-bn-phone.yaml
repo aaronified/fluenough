@@ -14,12 +14,12 @@ cards:
       "La llamada es larga":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1651":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "mensaje": "মেসেজ; বার্তা" }
     examples:
       "Envío un mensaje a mi amiga.":
-        bases: { "un": "একটা", "a": "-কে; (কোথাও) দিকে" }
+        bases: { "un": "একটা", "mensaje": "মেসেজ; বার্তা", "a": "-কে; (কোথাও) দিকে" }
       "Recibo un mensaje de texto.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        bases: { "un": "একটা", "mensaje": "মেসেজ; বার্তা", "de": "-এর, -র" }
   "es-1652":
     examples:
       "Envío el correo hoy.":
@@ -41,25 +41,29 @@ cards:
   "es-1655":
     examples:
       "Descargo la música.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "música": "গান; সংগীত" }
       "Descargamos los vídeos.":
         bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1656":
+    native: "ইন্টারনেট"
+    bases: { "internet": "ইন্টারনেট" }
     examples:
       "No tengo internet en casa.":
-        bases: { "en": "মধ্যে" }
+        bases: { "internet": "ইন্টারনেট", "en": "মধ্যে" }
       "El internet es rápido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "internet": "ইন্টারনেট" }
   "es-1657":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
+      "¿Hay wifi aquí?":
+        bases: { "Hay": "থাকা (আছে)" }
       "La contraseña del wifi es fácil.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1658":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "No hay señal en el campo.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "hay": "থাকা (আছে)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "La señal es muy débil.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1659":
@@ -68,7 +72,7 @@ cards:
       "La conexión es lenta.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Hay una buena conexión en la oficina.":
-        bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1660":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -86,7 +90,7 @@ cards:
       "Apago el móvil por la noche.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Apaga la luz, por favor.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য" }
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য", "favor": "অনুগ্রহ" }
   "es-1663":
     examples:
       "Enciendo la pantalla.":
@@ -98,6 +102,8 @@ cards:
     examples:
       "Veo un vídeo en el móvil.":
         bases: { "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Este vídeo es muy divertido.":
+        bases: { "Este": "এই" }
   "es-1665":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -137,7 +143,11 @@ cards:
       "El altavoz está roto.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Pongo la música en el altavoz.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases:
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "música": "গান; সংগীত"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
   "es-1671":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -167,12 +177,12 @@ cards:
       "Marca el código.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1676":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "teclado": "কিবোর্ড" }
     examples:
       "El teclado está sucio.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "teclado": "কিবোর্ড" }
       "El teclado tiene muchas teclas.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "teclado": "কিবোর্ড" }
   "es-1677":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:

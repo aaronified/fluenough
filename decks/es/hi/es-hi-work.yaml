@@ -3,140 +3,262 @@ id: "es-hi-work"
 kind: "layer"
 core: "es-work"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "काम"
+description: "काम और दफ़्तर: पेशे, ऑफ़िस, बॉस, तनख़्वाह और शिफ़्ट, और कमाना, ख़त्म करना, बेचना और जवाब देना। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0502":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "काम; नौकरी"
+    notes:
+      "n1": "trabajo संज्ञा है: काम या नौकरी। क्रिया trabajar है: काम करना।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "trabajo": "काम; नौकरी" }
     examples:
       "Tengo un trabajo nuevo.":
-        bases: { "un": "एक" }
+        native: "मेरी नई नौकरी है।"
+        bases: { "un": "एक", "trabajo": "काम; नौकरी" }
       "Mi trabajo es en la oficina.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरा काम दफ़्तर में है।"
+        bases: { "trabajo": "काम; नौकरी", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0503":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "दफ़्तर; ऑफ़िस"
+    notes:
+      "n1": "oficina यानी दफ़्तर: वह कमरा या इमारत जहाँ लोग काम करते हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "oficina": "दफ़्तर; ऑफ़िस" }
     examples:
       "La oficina está abierta hoy.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दफ़्तर आज खुला है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "oficina": "दफ़्तर; ऑफ़िस" }
       "Trabajo en la oficina.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं दफ़्तर में काम करता हूँ।"
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "oficina": "दफ़्तर; ऑफ़िस" }
   "es-0504":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बॉस"
+    notes: { "n1": "jefe यानी बॉस। महिला बॉस के लिए la jefa।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "jefe": "बॉस" }
     examples:
+      "Mi jefe es simpático.":
+        native: "मेरे बॉस मिलनसार हैं।"
+        bases: { "jefe": "बॉस" }
       "El jefe llega temprano.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बॉस जल्दी पहुँचते हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "jefe": "बॉस" }
   "es-0505":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कर्मचारी"
+    notes: { "n1": "empleado यानी कर्मचारी। स्त्रीलिंग la empleada।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "empleado": "कर्मचारी" }
     examples:
       "El empleado trabaja en la empresa.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कर्मचारी कंपनी में काम करता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "empleado": "कर्मचारी", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Un empleado nuevo llega hoy.":
-        bases: { "Un": "एक" }
+        native: "आज एक नया कर्मचारी आ रहा है।"
+        bases: { "Un": "एक", "empleado": "कर्मचारी" }
   "es-0506":
+    native: "डॉक्टर"
+    notes:
+      "n1": "médico यानी डॉक्टर। महिला डॉक्टर को la médica या la médico कहते हैं।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "médico": "डॉक्टर" }
     examples:
       "El médico trabaja en el hospital.":
+        native: "डॉक्टर अस्पताल में काम करते हैं।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "médico": "डॉक्टर", "en": "में" }
       "Llamo al médico.":
-        bases: { "médico": "डॉक्टर" }
+        native: "मैं डॉक्टर को फ़ोन करता हूँ।"
+        bases: { "al": "को (a + el)", "médico": "डॉक्टर" }
   "es-0507":
+    native: "नर्स"
+    notes: { "n1": "enfermera यानी नर्स। पुल्लिंग enfermero।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "enfermera": "नर्स" }
     examples:
       "La enfermera ayuda al médico.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "enfermera": "नर्स" }
+        native: "नर्स डॉक्टर की मदद करती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "enfermera": "नर्स", "al": "को (a + el)" }
       "La enfermera trabaja por la noche.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "enfermera": "नर्स" }
+        native: "नर्स रात में काम करती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "enfermera": "नर्स", "por": "के समय; में" }
   "es-0508":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "रसोइया"
+    notes: { "n1": "cocinero यानी रसोइया। क्रिया cocinar है: पकाना।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cocinero": "रसोइया" }
     examples:
       "El cocinero cocina la comida.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "रसोइया खाना बनाता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cocinero": "रसोइया", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Mi hermano es cocinero.":
+        native: "मेरा भाई रसोइया है।"
+        bases: { "cocinero": "रसोइया" }
   "es-0509":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ड्राइवर"
+    notes: { "n1": "conductor यानी ड्राइवर, कार, बस या ट्रेन का।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "conductor": "ड्राइवर" }
     examples:
       "El conductor conduce el coche.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ड्राइवर कार चलाता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "conductor": "ड्राइवर", "conduce": "(गाड़ी) चलाना" }
       "Un conductor llega tarde.":
-        bases: { "Un": "एक", "tarde": "देर से" }
+        native: "एक ड्राइवर देर से पहुँचता है।"
+        bases: { "Un": "एक", "conductor": "ड्राइवर", "tarde": "देर से" }
   "es-0510":
+    native: "इंजीनियर"
+    notes: { "n1": "ingeniero यानी इंजीनियर। स्त्रीलिंग ingeniera।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "ingeniero": "इंजीनियर" }
     examples:
       "Mi padre es ingeniero.":
+        native: "मेरे पिता इंजीनियर हैं।"
         bases: { "ingeniero": "इंजीनियर" }
       "El ingeniero necesita el documento.":
+        native: "इंजीनियर को वह काग़ज़ चाहिए।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "ingeniero": "इंजीनियर" }
   "es-0511":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मीटिंग; बैठक"
+    notes: { "n1": "reunión यानी मीटिंग। क्रिया reunirse है: मिल-बैठना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "reunión": "मीटिंग; बैठक" }
     examples:
       "La reunión empieza a las nueve.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मीटिंग नौ बजे शुरू होती है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "reunión": "मीटिंग; बैठक"
+          "a": "बजे"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "Hay una reunión hoy en la oficina.":
-        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "आज दफ़्तर में एक मीटिंग है।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "reunión": "मीटिंग; बैठक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0512":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "टाइमटेबल; काम के घंटे"
+    notes: { "n1": "horario यानी टाइमटेबल, और किसी के काम के घंटे भी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "horario": "टाइमटेबल; काम के घंटे" }
     examples:
       "El horario es nuevo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "टाइमटेबल नया है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "horario": "टाइमटेबल; काम के घंटे" }
       "Mi horario es de ocho a cuatro.":
-        bases: { "de": "से", "a": "को; (किसी जगह) की ओर" }
+        native: "मेरे काम के घंटे आठ से चार हैं।"
+        bases: { "horario": "टाइमटेबल; काम के घंटे", "de": "से", "a": "को; (किसी जगह) की ओर" }
   "es-0513":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पैसे"
+    notes: { "n1": "dinero यानी पैसे। बहुत पैसे के लिए mucho dinero।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "dinero": "पैसे" }
     examples:
+      "No tengo dinero.":
+        native: "मेरे पास पैसा नहीं है।"
+        bases: { "dinero": "पैसे" }
       "El dinero no es todo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "पैसा सब कुछ नहीं है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "dinero": "पैसे", "todo": "सब कुछ" }
   "es-0514":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कंपनी"
+    notes: { "n1": "empresa यानी कंपनी या कारोबार।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "empresa": "कंपनी" }
     examples:
       "La empresa tiene dos oficinas.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कंपनी के दो दफ़्तर हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "empresa": "कंपनी", "oficinas": "दफ़्तर; ऑफ़िस" }
       "Mi hermana trabaja para una empresa grande.":
-        bases: { "para": "के लिए", "una": "एक" }
+        native: "मेरी बहन एक बड़ी कंपनी में काम करती है।"
+        bases: { "para": "के लिए", "una": "एक", "empresa": "कंपनी" }
   "es-0515":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ग्राहक; कस्टमर"
+    notes:
+      "n1": "cliente यानी ग्राहक। पुरुष और महिला दोनों के लिए एक ही शब्द।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cliente": "ग्राहक; कस्टमर" }
     examples:
       "El cliente pide agua.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ग्राहक पानी माँगता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cliente": "ग्राहक; कस्टमर" }
+      "Hoy hay muchos clientes.":
+        native: "आज बहुत ग्राहक हैं।"
+        bases: { "hay": "होना (मौजूद)", "muchos": "बहुत; कई", "clientes": "ग्राहक" }
   "es-0516":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "शिफ़्ट; बारी"
+    notes: { "n1": "turno यानी काम की शिफ़्ट, या लाइन में बारी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "turno": "शिफ़्ट; बारी" }
     examples:
       "Mi turno empieza a las siete.":
-        bases: { "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मेरी शिफ़्ट सात बजे शुरू होती है।"
+        bases: { "turno": "शिफ़्ट; बारी", "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "Hoy tengo el turno de la noche.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "आज मेरी रात की शिफ़्ट है।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "turno": "शिफ़्ट; बारी", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0517":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "तनख़्वाह; वेतन"
+    notes: { "n1": "sueldo यानी हर महीने मिलने वाली तनख़्वाह।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "sueldo": "तनख़्वाह; वेतन" }
     examples:
       "El sueldo es bueno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "तनख़्वाह अच्छी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sueldo": "तनख़्वाह; वेतन" }
+      "Mi sueldo es bajo.":
+        native: "मेरी तनख़्वाह कम है।"
+        bases: { "sueldo": "तनख़्वाह; वेतन" }
   "es-0518":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ब्रेक; थोड़ा आराम"
+    notes: { "n1": "pausa यानी छोटा ब्रेक, जैसे कॉफ़ी के लिए।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pausa": "ब्रेक; थोड़ा आराम" }
     examples:
       "Tengo una pausa a las once.":
-        bases: { "una": "एक", "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "ग्यारह बजे मेरा ब्रेक है।"
+        bases: { "una": "एक", "pausa": "ब्रेक; थोड़ा आराम", "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "La pausa es corta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "ब्रेक छोटा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "pausa": "ब्रेक; थोड़ा आराम" }
   "es-0519":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दस्तावेज़; काग़ज़"
+    notes: { "n1": "documento यानी दस्तावेज़, जैसे फ़ॉर्म या चिट्ठी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "documento": "दस्तावेज़; काग़ज़" }
     examples:
       "Necesito el documento.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे वह काग़ज़ चाहिए।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "documento": "दस्तावेज़; काग़ज़" }
       "¿Dónde está el documento?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "काग़ज़ कहाँ है?"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "documento": "दस्तावेज़; काग़ज़" }
+  "es-0520":
+    native: "कमाना; जीतना"
+    notes:
+      "n1": "ganar यानी पैसे कमाना, या खेल जीतना। यह -ar वाली नियमित क्रिया है: gano, ganas, gana।"
+    examples:
+      "Gano mucho dinero.":
+        native: "मैं बहुत पैसे कमाता हूँ।"
+        bases: { "Gano": "कमाना" }
+      "Mi hermano gana bien.":
+        native: "मेरा भाई अच्छा कमाता है।"
+        bases: { "gana": "कमाना" }
   "es-0521":
+    native: "ख़त्म करना"
+    notes:
+      "n1": "terminar यानी ख़त्म करना। यह -ar वाली नियमित क्रिया है: termino, terminas, termina।"
     examples:
       "Termino el trabajo a las cinco.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं पाँच बजे काम ख़त्म करता हूँ।"
+        bases:
+          "Termino": "ख़त्म करना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "a": "बजे"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "¿Cuándo terminas la reunión?":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "तुम मीटिंग कब ख़त्म करोगे?"
+        bases: { "terminas": "ख़त्म करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0522":
+    native: "बेचना"
+    notes:
+      "n1": "vender यानी बेचना। यह -er वाली नियमित क्रिया है: vendo, vendes, vende।"
     examples:
       "Vendemos pan en la tienda.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम दुकान में ब्रेड बेचते हैं।"
+        bases: { "Vendemos": "बेचना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La empresa vende muchos productos.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कंपनी बहुत-सी चीज़ें बेचती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vende": "बेचना", "muchos": "बहुत; कई", "productos": "उत्पाद; चीज़" }
   "es-0523":
+    native: "जवाब देना"
+    notes:
+      "n1": "contestar यानी जवाब देना, सवाल, चिट्ठी या फ़ोन का। यह -ar वाली नियमित क्रिया है: contesto, contestas, contesta।"
     examples:
       "Contesto el teléfono.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं फ़ोन उठाता हूँ।"
+        bases: { "Contesto": "जवाब देना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Por favor contesta la pregunta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pregunta": "सवाल" }
+        native: "कृपया सवाल का जवाब दो।"
+        bases: { "Por": "के लिए", "favor": "मेहरबानी", "contesta": "जवाब देना", "la": "(स्त्रीलिंग का आर्टिकल)", "pregunta": "सवाल" }

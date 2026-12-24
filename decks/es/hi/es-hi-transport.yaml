@@ -44,6 +44,7 @@ cards:
       "Tomo un taxi.":
         bases: { "un": "एक" }
       "El taxi es caro.":
+        native: "टैक्सी महँगी है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-0678":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
@@ -102,12 +103,13 @@ cards:
       "El billete cuesta cinco euros.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-0686":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "aeropuerto": "हवाई अड्डा; एयरपोर्ट" }
     examples:
       "El aeropuerto está lejos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aeropuerto": "हवाई अड्डा; एयरपोर्ट" }
       "El aeropuerto es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "एयरपोर्ट बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aeropuerto": "हवाई अड्डा; एयरपोर्ट" }
   "es-0687":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -154,6 +156,8 @@ cards:
     examples:
       "Bajo en la parada.":
         bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Bajamos del tren.":
+        bases: { "del": "का (de + el)" }
   "es-0693":
     examples:
       "Espero el autobús.":

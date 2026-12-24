@@ -26,7 +26,7 @@ cards:
       "El inicio del curso es en septiembre.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
       "Desde el inicio fue difícil.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Desde": "থেকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-3076":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -84,11 +84,14 @@ cards:
       "Continúo el viaje.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-3084":
+    native: "শেষ করা; শেষ হওয়া"
+    bases: { "acabar": "শেষ করা; শেষ হওয়া" }
     examples:
       "Acabo el libro hoy.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি আজ বইটা শেষ করি।"
+        bases: { "Acabo": "শেষ করা; শেষ হওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Acabamos de llegar.":
-        bases: { "de": "-এর, -র" }
+        bases: { "Acabamos": "শেষ করা; শেষ হওয়া", "de": "-এর, -র" }
   "es-3085":
     examples:
       "Comienzo el trabajo mañana.":
@@ -115,7 +118,7 @@ cards:
   "es-3090":
     examples:
       "Intentan llegar a tiempo.":
-        bases: { "a": "-কে; (কোথাও) দিকে" }
+        bases: { "a": "-কে; (কোথাও) দিকে", "tiempo": "সময়" }
   "es-3091":
     examples:
       "Logran terminar el proyecto.":
@@ -135,19 +138,25 @@ cards:
   "es-3094":
     examples:
       "Mando una carta.":
-        bases: { "una": "একটা" }
+        bases: { "una": "একটা", "carta": "চিঠি" }
       "El jefe manda un informe.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
   "es-3095":
+    native: "বদলে দেওয়া; রূপ বদলানো"
+    bases: { "transformar": "বদলে দেওয়া; রূপ বদলানো" }
     examples:
       "Transformo la casa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Transformo": "বদলে দেওয়া; রূপ বদলানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La ciudad se transforma.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শহরটা বদলে যাচ্ছে।"
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "se": "নিজেকে (reflexive)"
+          "transforma": "বদলে দেওয়া; রূপ বদলানো"
   "es-3096":
     examples:
       "Evoluciona con el tiempo.":
-        bases: { "con": "সঙ্গে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "con": "সঙ্গে", "el": "(পুংলিঙ্গের আর্টিকেল)", "tiempo": "সময়" }
       "Los animales evolucionan.":
         bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-3097":
@@ -171,7 +180,7 @@ cards:
       "Separo los platos.":
         bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Se separan en el parque.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Se": "নিজেকে (reflexive)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-3101":
     examples:
       "Uno las piezas.":

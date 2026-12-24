@@ -3,7 +3,17 @@ id: "es-hi-grammar-prepositions"
 kind: "layer"
 core: "es-grammar-prepositions"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "जगह बताने वाले स्पेनिश शब्द"
+description: "चीज़ कहाँ है: en (में, पर), encima de (के ऊपर), debajo de (के नीचे), delante de (के सामने), al lado de (के बग़ल में)। हिंदी में ऐसे शब्द संज्ञा के बाद आते हैं, स्पेनिश में पहले। इनके बाद का आर्टिकल संज्ञा के साथ बदलता है, और de और el मिलकर del, a और el मिलकर al बनते हैं। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "जगह बताने वाले शब्द"
+  slot_name: "जगह का शब्द"
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "casa": "घर"
+    "mesa": "मेज़"
+    "cama": "पलंग; बिस्तर"
+    "libro": "किताब"
+    "puerta": "दरवाज़ा"

@@ -3,141 +3,286 @@ id: "es-bn-core-100"
 kind: "layer"
 core: "es-core-100"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "স্প্যানিশের মূল শব্দ"
+description: "সবচেয়ে বেশি কাজে লাগা স্প্যানিশ বিশেষ্য, ক্রিয়া, বিশেষণ আর ভদ্রতার কথা। এটা শুরু, পুরো কোর্স নয়।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0001":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "hombre পুংলিঙ্গ, তাই el নেয়। -o দিয়ে শেষ হওয়া বেশির ভাগ বিশেষ্য পুংলিঙ্গ।"
+    native: "লোক; পুরুষ"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "hombre": "লোক; পুরুষ" }
     examples:
       "El hombre está herido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "লোকটা আহত।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "herido": "আহত", "hombre": "লোক; পুরুষ" }
       "Es un hombre atractivo.":
-        bases: { "un": "একটা" }
+        native: "ও আকর্ষণীয় পুরুষ।"
+        bases: { "un": "একটা", "atractivo": "আকর্ষণীয়", "hombre": "লোক; পুরুষ" }
   "es-0002":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    notes: { "n1": "mujer স্ত্রীলিঙ্গ, তাই la নেয়, যদিও -er দিয়ে শেষ।" }
+    native: "মহিলা"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mujer": "মহিলা" }
+    examples:
+      "Hay igualdad entre hombres y mujeres.":
+        native: "পুরুষ আর মহিলার মধ্যে সমতা আছে।"
+        bases: { "Hay": "থাকা (আছে)", "igualdad": "সমতা; সাম্য", "mujeres": "মহিলা" }
   "es-0003":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "বহুবচন niños মানে ছেলেমেয়ে দুই-ই হতে পারে, দলটা মেশানো হলে।"
+    native: "ছেলে; বাচ্চা"
+    alt_native: ["বাচ্চা"]
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "niño": "ছেলে" }
     examples:
       "El niño anda bien.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বাচ্চাটা ভালো হাঁটে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "anda": "হাঁটা", "niño": "ছেলে" }
       "El niño es rubio.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বাচ্চাটার চুল সোনালি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "rubio": "সোনালি চুলের", "niño": "ছেলে" }
   "es-0004":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "niña স্ত্রীলিঙ্গ, তাই la নেয়। -a দিয়ে শেষ হওয়া বেশির ভাগ বিশেষ্য স্ত্রীলিঙ্গ।"
+    native: "মেয়ে; বাচ্চা মেয়ে"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "niña": "মেয়ে" }
     examples:
       "La niña es encantadora.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মেয়েটা খুব মিষ্টি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "encantadora": "মিষ্টি; মনকাড়া", "niña": "মেয়ে" }
       "La niña es flaca.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মেয়েটা রোগা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "flaca": "রোগা", "niña": "মেয়ে" }
   "es-0005":
+    native: "বন্ধু"
+    notes: { "n1": "বন্ধু মেয়ে হলে la amiga।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "amigo": "বন্ধু" }
     examples:
       "Nosotros somos amigos.":
         native: "আমরা বন্ধু।"
-        bases: { "Nosotros": "আমরা" }
+        bases: { "Nosotros": "আমরা", "amigos": "বন্ধু" }
       "Confío en mi amigo.":
-        bases: { "en": "মধ্যে" }
+        native: "আমি আমার বন্ধুকে বিশ্বাস করি।"
+        bases: { "Confío": "বিশ্বাস করা", "en": "মধ্যে", "amigo": "বন্ধু" }
   "es-0006":
+    notes:
+      "n1": "en casa মানে বাড়িতে, আর্টিকেল ছাড়া। en la casa মানে বাড়িটার ভেতরে।"
+    native: "বাড়ি"
+    alt_native: ["বাড়ি; ঘর"]
     examples:
       "Alquilamos una casa.":
-        bases: { "una": "একটা" }
+        native: "আমরা একটা বাড়ি ভাড়া নিই।"
+        bases: { "Alquilamos": "ভাড়া নেওয়া বা দেওয়া", "una": "একটা", "casa": "বাড়ি" }
       "La casa es muy grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "muy": "খুব" }
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাড়িটা খুব বড়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "casa": "বাড়ি", "muy": "খুব" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "casa": "বাড়ি" }
   "es-0007":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "puerta স্ত্রীলিঙ্গ, তাই la নেয়। -a দিয়ে শেষ হওয়া বেশির ভাগ বিশেষ্য স্ত্রীলিঙ্গ।"
+    native: "দরজা"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "puerta": "দরজা" }
     examples:
       "Empujo la puerta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি দরজাটা ঠেলি।"
+        bases: { "Empujo": "ঠেলা; ধাক্কা দেওয়া", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "puerta": "দরজা" }
       "Alguien llama a la puerta.":
         native: "কেউ একজন দরজায় টোকা দিচ্ছে।"
         bases:
           "llama": "(দরজায়) টোকা দেওয়া; ডাকা"
           "a": "বাজা (-টায়)"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "puerta": "দরজা"
   "es-0008":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "ventana স্ত্রীলিঙ্গ, তাই la নেয়। -a দিয়ে শেষ হওয়া বেশির ভাগ বিশেষ্য স্ত্রীলিঙ্গ।"
+    native: "জানলা"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ventana": "জানলা" }
     examples:
       "Escaparon por la ventana.":
-        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওরা জানলা দিয়ে পালাল।"
+        bases: { "Escaparon": "পালানো", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ventana": "জানলা" }
       "Gritan desde la ventana.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওরা জানলা থেকে চেঁচায়।"
+        bases: { "Gritan": "চেঁচানো", "desde": "থেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ventana": "জানলা" }
   "es-0009":
+    notes:
+      "n1": "mesa স্ত্রীলিঙ্গ, তাই la নেয়। -a দিয়ে শেষ হওয়া বেশির ভাগ বিশেষ্য স্ত্রীলিঙ্গ।"
+    native: "টেবিল"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mesa": "টেবিল" }
     examples:
       "Pongo la mesa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি টেবিল সাজাই। (খাওয়ার জন্য)"
+        bases: { "Pongo": "রাখা; সাজানো; চালানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mesa": "টেবিল" }
+      "La mesa es marrón.":
+        native: "টেবিলটা বাদামি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "marrón": "বাদামি", "mesa": "টেবিল" }
   "es-0010":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "silla স্ত্রীলিঙ্গ, তাই la নেয়। -a দিয়ে শেষ হওয়া বেশির ভাগ বিশেষ্য স্ত্রীলিঙ্গ।"
+    native: "চেয়ার"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "silla": "চেয়ার" }
     examples:
       "La silla es incómoda.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "চেয়ারটায় বসে আরাম নেই।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "incómoda": "অস্বস্তিকর; আরামের নয়", "silla": "চেয়ার" }
       "La silla es de metal.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "চেয়ারটা ধাতুর।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "metal": "ধাতু; মেটাল", "silla": "চেয়ার" }
   "es-0011":
+    notes:
+      "n1": "libro পুংলিঙ্গ, তাই el নেয়। -o দিয়ে শেষ হওয়া বেশির ভাগ বিশেষ্য পুংলিঙ্গ।"
+    native: "বই"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "libro": "বই" }
     examples:
       "Pierdo el libro.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি বইটা হারিয়ে ফেলি।"
+        bases: { "Pierdo": "হারানো", "el": "(পুংলিঙ্গের আর্টিকেল)", "libro": "বই" }
       "Acabo el libro hoy.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি আজ বইটা শেষ করি।"
+        bases: { "Acabo": "শেষ করা; শেষ হওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "libro": "বই" }
   "es-0013":
+    notes: { "n1": "pan পুংলিঙ্গ, তাই el নেয়: el pan।" }
+    native: "পাউরুটি; রুটি"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pan": "পাউরুটি" }
+    examples:
+      "Comemos demasiado pan.":
+        native: "আমরা বড্ড বেশি পাউরুটি খাই।"
+        bases: { "demasiado": "বড্ড বেশি", "pan": "পাউরুটি" }
+      "Como pan cada día.":
+        native: "আমি রোজ পাউরুটি খাই।"
+        bases: { "cada": "প্রতি", "pan": "পাউরুটি" }
   "es-0014":
+    notes:
+      "n1": "leche স্ত্রীলিঙ্গ, তাই la নেয়। -e দিয়ে শেষ হওয়া বিশেষ্য যে কোনও লিঙ্গের হতে পারে।"
+    native: "দুধ"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "leche": "দুধ" }
     examples:
       "Bebo té con leche.":
-        bases: { "con": "সঙ্গে" }
+        native: "আমি দুধ দেওয়া চা খাই।"
+        bases: { "té": "চা", "con": "সঙ্গে", "leche": "দুধ" }
+      "Compro queso y leche.":
+        native: "আমি চিজ আর দুধ কিনি।"
+        bases: { "queso": "চিজ", "leche": "দুধ" }
   "es-0016":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "ciudad স্ত্রীলিঙ্গ, তাই la নেয়। -dad দিয়ে শেষ হওয়া বিশেষ্য স্ত্রীলিঙ্গ।"
+    native: "শহর"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ciudad": "শহর" }
     examples:
       "Conquistan la ciudad.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওরা শহর জয় করে।"
+        bases: { "Conquistan": "জয় করা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ciudad": "শহর" }
       "La ciudad se transforma.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শহরটা বদলে যাচ্ছে।"
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "se": "নিজেকে (reflexive)"
+          "transforma": "বদলে দেওয়া; রূপ বদলানো"
+          "ciudad": "শহর"
   "es-0018":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    notes: { "n1": "país পুংলিঙ্গ, তাই el নেয়: el país। বহুবচন países।" }
+    native: "দেশ"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "país": "দেশ" }
     examples:
       "Es un país montañoso.":
-        bases: { "un": "একটা" }
+        native: "এটা একটা পাহাড়ি দেশ।"
+        bases: { "un": "একটা", "montañoso": "পাহাড়ি", "país": "দেশ" }
       "Es un país pobre.":
-        bases: { "un": "একটা" }
+        native: "এটা একটা গরিব দেশ।"
+        bases: { "un": "একটা", "pobre": "গরিব", "país": "দেশ" }
   "es-0019":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "দিন"
+    notes: { "n1": "-a দিয়ে শেষ, তবু পুংলিঙ্গ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "día": "দিন" }
     examples:
-      "buenos días": { "native": "সুপ্রভাত" }
+      "buenos días":
+        native: "সুপ্রভাত"
+        bases: { "días": "দিন" }
       "Buenos días, profesora.":
         native: "সুপ্রভাত, দিদিমণি।"
-        bases: { "profesora": "শিক্ষিকা" }
+        bases: { "profesora": "শিক্ষিকা", "días": "দিন" }
   "es-0020":
+    notes:
+      "n1": "por la noche মানে রাতে, সাধারণভাবে। esta noche মানে আজ রাতে।"
+    native: "রাত"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "noche": "রাত" }
     examples:
-      "buenas noches": { "native": "শুভরাত্রি" }
+      "buenas noches":
+        native: "শুভরাত্রি"
+        bases: { "noches": "রাত" }
       "Empeora por la noche.":
-        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাতে আরও খারাপ হয়।"
+        bases: { "Empeora": "আরও খারাপ হওয়া", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "noche": "রাত" }
   "es-0021":
+    notes:
+      "n1": "বহুবচন años দিয়ে বয়সও বলে: tiene siete años, ওর বয়স সাত বছর।"
+    native: "বছর"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "año": "বছর" }
-  "es-0025":
     examples:
+      "Tengo veintidós años.":
+        native: "আমার বয়স বাইশ।"
+        bases: { "veintidós": "বাইশ", "años": "বছর" }
+      "Tengo veintiún años.":
+        native: "আমার বয়স একুশ।"
+        bases: { "veintiún": "একুশ", "años": "বছর" }
+  "es-0025":
+    notes: { "n1": "'আমি'-র রূপ অনিয়মিত: yo hago, আমি করি, yo hazo নয়।" }
+    native: "করা"
+    alt_native: ["বানানো; করা"]
+    examples:
+      "Hace calor tropical.":
+        native: "ক্রান্তীয় দেশের মতো গরম।"
+        bases: { "tropical": "ক্রান্তীয়", "Hace": "করা" }
       "Hace mucho calor.":
         native: "খুব গরম।"
         bases: { "Hace": "হওয়া (আবহাওয়া); করা", "mucho": "অনেক; বেশি", "calor": "গরম; তাপ" }
+  "es-0029":
+    notes:
+      "n1": "beber -er ধরনের ক্রিয়া: bebo, bebes, bebe, সাধারণ -er ছাঁদে।"
+    native: "পান করা; খাওয়া (জল, চা)"
+    examples:
+      "Bebo cerveza.":
+        native: "আমি বিয়ার খাই।"
+        bases: { "cerveza": "বিয়ার", "Bebo": "পান করা; খাওয়া (জল, চা)" }
+      "Bebo vino.":
+        native: "আমি ওয়াইন খাই।"
+        bases: { "vino": "ওয়াইন", "Bebo": "পান করা; খাওয়া (জল, চা)" }
   "es-0030":
+    notes:
+      "n1": "vivir -ir ধরনের ক্রিয়া: vivo, vives, vive, সাধারণ -ir ছাঁদে।"
+    native: "থাকা"
     examples:
       "Ella vive aquí.":
         native: "ও এখানে থাকে। (মহিলা)"
-        bases: { "Ella": "ও; সে (মহিলা)" }
+        bases: { "Ella": "ও; সে (মহিলা)", "vive": "থাকা" }
   "es-0031":
+    notes:
+      "n1": "একবচন বিশেষ্যের আগে gran হয়ে যায়: un gran día, একটা দারুণ দিন।"
+    native: "বড়"
+    alt_native: ["বিশাল"]
     examples:
+      "América es muy grande.":
+        native: "আমেরিকা মহাদেশ খুব বড়।"
+        bases: { "América": "আমেরিকা মহাদেশ", "grande": "বড়" }
       "El aeropuerto es grande.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "এয়ারপোর্টটা বড়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "aeropuerto": "এয়ারপোর্ট; বিমানবন্দর", "grande": "বড়" }
   "es-0032":
+    notes:
+      "n1": "pequeño বিশেষ্যের সঙ্গে মিলে শেষটা বদলায়: pequeña, pequeños, pequeñas।"
+    native: "ছোট"
+    alt_native: ["ছোট্ট"]
     examples:
       "El baño es pequeño.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বাথরুমটা ছোট।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "baño": "বাথরুম", "pequeño": "ছোট" }
       "El dedo es pequeño.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আঙুলটা ছোট।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "dedo": "আঙুল", "pequeño": "ছোট" }
   "es-0033":
+    notes:
+      "n1": "পুংলিঙ্গ একবচন বিশেষ্যের আগে buen হয়ে যায়: un buen día, একটা ভালো দিন।"
     native: "ভালো"
     examples:
       "buenas tardes":
@@ -147,14 +292,24 @@ cards:
         native: "শুভ অপরাহ্ণ, দিদিমণি।"
         bases: { "tardes": "দুপুর; বিকেল", "Buenas": "ভালো" }
   "es-0034":
+    notes:
+      "n1": "পুংলিঙ্গ একবচন বিশেষ্যের আগে mal হয়ে যায়: un mal día, একটা খারাপ দিন।"
+    native: "খারাপ"
     examples:
       "El aburrimiento es malo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "একঘেয়েমি খারাপ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "aburrimiento": "একঘেয়েমি", "malo": "খারাপ" }
       "Los prejuicios son malos.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "কুসংস্কার আর আগে থেকে ধরে নেওয়া ধারণা খারাপ।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "prejuicios": "আগে থেকে ধরে নেওয়া ধারণা", "malos": "খারাপ" }
   "es-0035":
+    notes:
+      "n1": "nuevo বিশেষ্যের সঙ্গে মিলে শেষটা বদলায়: nueva, nuevos, nuevas।"
+    native: "নতুন"
     examples:
       "Busco un empleo nuevo.":
-        bases: { "un": "একটা" }
+        native: "আমি নতুন চাকরি খুঁজছি।"
+        bases: { "un": "একটা", "empleo": "চাকরি", "nuevo": "নতুন" }
       "Compro una raqueta nueva.":
-        bases: { "una": "একটা" }
+        native: "আমি একটা নতুন র‍্যাকেট কিনি।"
+        bases: { "una": "একটা", "raqueta": "র‍্যাকেট", "nueva": "নতুন" }

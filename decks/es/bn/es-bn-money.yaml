@@ -47,11 +47,14 @@ cards:
       "La deuda es grande.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2998":
+    native: "গরিব"
+    bases: { "pobre": "গরিব" }
     examples:
       "Es un país pobre.":
-        bases: { "un": "একটা" }
+        native: "এটা একটা গরিব দেশ।"
+        bases: { "un": "একটা", "pobre": "গরিব" }
       "Una familia pobre vive aquí.":
-        bases: { "Una": "একটা" }
+        bases: { "Una": "একটা", "pobre": "গরিব" }
   "es-2999":
     examples:
       "Invierto en la bolsa.":
@@ -135,7 +138,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay una ganancia pequeña.":
-        bases: { "una": "একটা" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা" }
       "Las ganancias suben cada año.":
         bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-3012":
@@ -144,4 +147,4 @@ cards:
       "La pérdida es grande.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Hay una pérdida de dinero.":
-        bases: { "una": "একটা", "de": "-এর, -র" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "de": "-এর, -র" }

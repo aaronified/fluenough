@@ -47,11 +47,14 @@ cards:
       "La deuda es grande.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2998":
+    native: "ग़रीब"
+    bases: { "pobre": "ग़रीब" }
     examples:
       "Es un país pobre.":
-        bases: { "un": "एक" }
+        native: "यह एक ग़रीब देश है।"
+        bases: { "un": "एक", "pobre": "ग़रीब" }
       "Una familia pobre vive aquí.":
-        bases: { "Una": "एक" }
+        bases: { "Una": "एक", "pobre": "ग़रीब" }
   "es-2999":
     examples:
       "Invierto en la bolsa.":
@@ -135,7 +138,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay una ganancia pequeña.":
-        bases: { "una": "एक" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक" }
       "Las ganancias suben cada año.":
         bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
   "es-3012":
@@ -144,4 +147,4 @@ cards:
       "La pérdida es grande.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Hay una pérdida de dinero.":
-        bases: { "una": "एक", "de": "का" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "de": "का" }

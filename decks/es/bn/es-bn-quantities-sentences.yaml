@@ -3,22 +3,85 @@ id: "es-bn-quantities-sentences"
 kind: "layer"
 core: "es-quantities-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: পরিমাণ"
+description: "পরিমাণের শব্দ দিয়ে দশটা বাক্য, প্রতিটার সঙ্গে যে শব্দের সঙ্গে সবচেয়ে বেশি গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0388":
-    bases: { "un": "একটা", "de": "-এর, -র" }
+    notes:
+      "n1": "মাপের একক আর জিনিসের মাঝে de বসে: un kilo de manzanas, এক কিলো আপেল।"
+    native: "আমি এক কিলো আপেল কিনি, কিন্তু আর কিছু চাই না।"
+    bases: { "un": "একটা", "de": "-এর, -র", "manzanas": "আপেল" }
+    confusables:
+      "algo": { "why": "algo মানে কিছু একটা; এখানে ঠিক শব্দ nada।" }
+      "bastante": { "why": "bastante মানে 'যথেষ্ট', 'কিছু না' নয়।" }
   "es-0389":
-    bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "poco বিশেষ্যের সঙ্গে মেলে: poca agua, agua-র জন্য স্ত্রীলিঙ্গ।"
+    native: "বোতলে খুব কম জল আছে।"
+    bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "mucho": { "why": "mucho মানে অনেক, poca-র উলটো।" }
+      "demasiado": { "why": "demasiado মানে 'বড্ড বেশি', 'খুব কম' নয়।" }
   "es-0390":
+    notes:
+      "n1": "tener que-র পরে ক্রিয়ার মূল রূপ মানে করতে হবে: tengo que pesar, আমাকে ওজন করতে হবে।"
+    native: "আমাকে প্যাকেটটা ওজন করতে হবে।"
     bases: { "que": "যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "comprar": { "why": "comprar মানে কেনা: এখানে প্যাকেটটা ওজন করা হচ্ছে।" }
+      "lata": { "why": "lata মানে 'টিন', 'প্যাকেট' নয়।" }
   "es-0391":
+    notes:
+      "n1": "cada কখনও বদলায় না, একবচন বিশেষ্যের আগে বসে: cada día, প্রতিদিন।"
+    native: "আমি প্রতিদিন দু লিটার জল খাই।"
     bases: { "de": "-এর, -র" }
+    confusables:
+      "medio": { "why": "medio মানে 'অর্ধেক', 'দু লিটার' নয়।" }
+      "docena": { "why": "una docena মানে 'এক ডজন', 'দু লিটার' নয়।" }
   "es-0392":
-    bases: { "un": "একটা", "de": "-এর, -র" }
+    notes:
+      "n1": "মাপ আর জিনিসের মাঝে de বসে: un litro de leche, এক লিটার দুধ।"
+    native: "আমরা বারোটা ডিম আর এক লিটার দুধ কিনি।"
+    bases: { "huevos": "ডিম", "un": "একটা", "de": "-এর, -র" }
+    confusables:
+      "docena": { "why": "una docena মানে এক ডজন; doce হলো সংখ্যা বারো।" }
+      "entero": { "why": "entero মানে গোটা, কোনও সংখ্যা নয়।" }
+  "es-0393":
+    notes: { "n1": "casi বদলায় না, আর vacía মেলে স্ত্রীলিঙ্গ botella-র সঙ্গে।" }
+    native: "এই বোতলটা প্রায় খালি।"
+    bases: { "Esta": "এই", "vacía": "খালি" }
+    confusables:
+      "llena": { "why": "llena মানে ভরা, vacía-র উলটো।" }
+      "bolsa": { "why": "bolsa মানে 'ব্যাগ', 'বোতল' নয়।" }
   "es-0394":
-    bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "para": "জন্য" }
+    notes: { "n1": "de আর el মিলে হয় del: la mitad del pastel, কেকের অর্ধেক।" }
+    native: "কেকের অর্ধেকটা তোমার জন্য।"
+    bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)", "pastel": "কেক", "para": "জন্য", "ti": "তুমি" }
+    confusables:
+      "entero": { "why": "entero মানে গোটা: পুরো কেক, অর্ধেক নয়।" }
+      "doble": { "why": "doble মানে 'দ্বিগুণ', 'অর্ধেক' নয়।" }
   "es-0395":
-    bases: { "un": "একটা", "de": "-এর, -র", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "hay মানে 'আছে', বর্তমানে বদলায় না: hay un montón de gente, অনেক লোক আছে।"
+    native: "পার্কে অনেক লোক।"
+    bases: { "Hay": "থাকা (আছে)", "un": "একটা", "de": "-এর, -র", "gente": "লোক; মানুষ", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "algo": { "why": "algo মানে 'কিছু একটা', 'অনেক' নয়।" }
+      "nada": { "why": "nada মানে কিছু না, 'অনেক'-এর উলটো।" }
   "es-0396":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "de আর el মিলে হয় del, de el নয়: el resto del pan, বাকি পাউরুটি।"
+    native: "বাকি পাউরুটির ওজন কত?"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
+    confusables:
+      "mucho": { "why": "mucho মানে অনেক; এখানে প্রশ্নটা পরিমাণ জানতে চায়।" }
+      "todo": { "why": "todo মানে 'সবটা', 'বাকিটা' নয়।" }
+  "es-0397":
+    notes:
+      "n1": "পুংলিঙ্গ বিশেষ্যের আগে uno হয় un: un paquete। একা থাকলে বা no-র পরে uno-ই থাকে।"
+    native: "আমার বেশ কয়েকটা প্যাকেট লাগবে, একটা নয়।"
+    confusables:
+      "suficiente": { "why": "suficiente মানে যথেষ্ট, 'বেশ কয়েকটা' নয়।" }
+      "mas": { "why": "más মানে 'বেশি', 'বেশ কয়েকটা' নয়।" }

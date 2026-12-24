@@ -191,9 +191,14 @@ cards:
       "La salud mejora cada día.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1486":
+    native: "আরও খারাপ হওয়া"
+    bases: { "empeorar": "আরও খারাপ হওয়া" }
     examples:
       "Empeora por la noche.":
-        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাতে আরও খারাপ হয়।"
+        bases: { "Empeora": "আরও খারাপ হওয়া", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Mi tos empeora":
+        bases: { "empeora": "আরও খারাপ হওয়া" }
   "es-1487":
     examples:
       "Cuido a mi madre.":
@@ -201,10 +206,12 @@ cards:
       "Cuidar la salud es importante.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1488":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "salud": "স্বাস্থ্য" }
     examples:
       "La salud es lo primero.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lo": "ওটা" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "salud": "স্বাস্থ্য", "lo": "ওটা" }
+      "Cuido mi salud.":
+        bases: { "salud": "স্বাস্থ্য" }
   "es-1489":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -216,7 +223,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay sangre en la herida.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La sangre es roja.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1491":

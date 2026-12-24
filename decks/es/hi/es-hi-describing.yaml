@@ -3,218 +3,417 @@ id: "es-hi-describing"
 kind: "layer"
 core: "es-describing"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "चीज़ें और भावनाएँ बताना"
+description: "रूप, स्वाद, दाम, मुश्किल, भावनाएँ और चीज़ों की हालत बताने वाले विशेषण, हर एक अपने उलटे के साथ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0404":
+    native: "बदसूरत"
+    notes: { "n1": "feo यानी बदसूरत। इसका उलटा bonito (सुंदर) है।" }
     examples:
       "El edificio es feo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "इमारत बदसूरत है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "feo": "बदसूरत" }
       "Ana tiene un perro feo.":
-        bases: { "Ana": "एना", "un": "एक" }
+        native: "एना का कुत्ता बदसूरत है।"
+        bases: { "Ana": "एना", "un": "एक", "perro": "कुत्ता", "feo": "बदसूरत" }
   "es-0405":
+    native: "सुंदर; प्यारा"
+    notes:
+      "n1": "bonito यानी सुंदर, और लोगों से ज़्यादा चीज़ों और जगहों के लिए चलता है।"
     examples:
       "La casa es bonita.":
+        native: "घर सुंदर है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "bonita": "सुंदर" }
       "¡Qué bonito es el parque!":
+        native: "पार्क कितना सुंदर है!"
         bases: { "bonito": "सुंदर", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0406":
+    native: "ख़ूबसूरत; हैंडसम"
+    notes: { "n1": "guapo यानी दिखने में ख़ूबसूरत। लोगों के लिए चलता है।" }
+    examples:
+      "Mi hermano es muy guapo.":
+        native: "मेरा भाई बहुत हैंडसम है।"
+        bases: { "guapo": "ख़ूबसूरत" }
+      "Ese chico es guapo.":
+        native: "वह लड़का हैंडसम है।"
+        bases: { "Ese": "वह", "guapo": "ख़ूबसूरत" }
   "es-0407":
+    native: "गरम"
+    notes: { "n1": "caliente यानी गरम, खाने-पीने की चीज़ और मौसम के लिए।" }
     examples:
       "La sopa está muy caliente.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सूप बहुत गरम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "caliente": "गरम" }
       "El café está caliente.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कॉफ़ी गरम है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "caliente": "गरम" }
   "es-0408":
+    native: "ठंडा"
+    notes: { "n1": "frío यानी ठंडा। hace frío यानी ठंड है (मौसम)।" }
     examples:
       "Hace frío en invierno.":
-        bases: { "en": "में" }
+        native: "सर्दियों में ठंड पड़ती है।"
+        bases: { "frío": "ठंडा", "en": "में", "invierno": "सर्दी का मौसम" }
       "El agua está fría.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "पानी ठंडा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "fría": "ठंडा" }
   "es-0409":
+    native: "स्वादिष्ट; अमीर"
+    notes:
+      "n1": "खाने के लिए rico यानी स्वादिष्ट, और पैसे के लिए अमीर। स्वाद में इसका उलटा soso (फीका) है।"
     examples:
       "La comida es muy rica.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "खाना बहुत स्वादिष्ट है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "rica": "स्वादिष्ट" }
       "El pan está rico.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ब्रेड स्वादिष्ट है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "rico": "स्वादिष्ट" }
   "es-0410":
+    native: "स्वादिष्ट"
+    notes: { "n1": "sabroso यानी स्वादिष्ट, खाने के लिए। rico ज़्यादा चलता है।" }
     examples:
+      "Esta sopa es muy sabrosa.":
+        native: "यह सूप बहुत स्वादिष्ट है।"
+        bases: { "Esta": "यह", "sabrosa": "स्वादिष्ट" }
       "Comí un pastel sabroso.":
-        bases: { "un": "एक" }
+        native: "मैंने स्वादिष्ट केक खाया।"
+        bases: { "un": "एक", "pastel": "केक", "sabroso": "स्वादिष्ट" }
   "es-0411":
+    native: "सस्ता"
+    notes: { "n1": "barato यानी सस्ता। इसका उलटा caro (महँगा) है।" }
     examples:
+      "Este libro es barato.":
+        native: "यह किताब सस्ती है।"
+        bases: { "Este": "यह", "barato": "सस्ता" }
       "La fruta está barata hoy.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "आज फल सस्ते हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "barata": "सस्ता" }
   "es-0412":
     native: "महँगा"
+    notes: { "n1": "caro यानी महँगा। इसका उलटा barato है।" }
     examples:
       "El taxi es caro.":
+        native: "टैक्सी महँगी है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "caro": "महँगा" }
       "Los zapatos son muy caros.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "caros": "महँगा" }
+        native: "जूते बहुत महँगे हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "zapatos": "जूता", "caros": "महँगा" }
   "es-0413":
     native: "आसान"
+    notes: { "n1": "fácil यानी आसान। इसका उलटा difícil है।" }
     examples:
       "La lección es fácil.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "fácil": "आसान" }
+        native: "पाठ आसान है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "lección": "पाठ", "fácil": "आसान" }
       "Hablar español es fácil.":
+        native: "स्पेनिश बोलना आसान है।"
         bases: { "español": "स्पेनिश", "fácil": "आसान" }
   "es-0414":
+    native: "मुश्किल; कठिन"
+    notes: { "n1": "difícil यानी मुश्किल। बहुवचन difíciles।" }
     examples:
       "El examen es difícil.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "परीक्षा मुश्किल है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "examen": "परीक्षा", "difícil": "मुश्किल" }
+      "Es difícil leer sin gafas.":
+        native: "चश्मे के बिना पढ़ना मुश्किल है।"
+        bases: { "difícil": "मुश्किल", "sin": "बिना", "gafas": "चश्मा" }
   "es-0415":
+    native: "धीमा"
+    notes:
+      "n1": "lento यानी धीमा, चीज़ों और लोगों के लिए। इसका उलटा rápido है।"
     examples:
       "El tren es muy lento.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ट्रेन बहुत धीमी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "lento": "धीमा" }
+      "Internet es lento hoy.":
+        native: "आज इंटरनेट धीमा है।"
+        bases: { "Internet": "इंटरनेट", "lento": "धीमा" }
   "es-0416":
+    native: "साफ़"
+    notes: { "n1": "limpio यानी साफ़। इसका उलटा sucio (गंदा) है।" }
     examples:
       "La cocina está limpia.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "रसोई साफ़ है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "limpia": "साफ़" }
+      "Mi camisa está limpia.":
+        native: "मेरी शर्ट साफ़ है।"
+        bases: { "camisa": "क़मीज़; शर्ट", "limpia": "साफ़" }
   "es-0417":
+    native: "गंदा"
+    notes: { "n1": "sucio यानी गंदा। इसका उलटा limpio है।" }
     examples:
       "El suelo está sucio.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "फ़र्श गंदा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sucio": "गंदा" }
       "Las manos están sucias.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "हाथ गंदे हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "manos": "हाथ", "sucias": "गंदा" }
   "es-0418":
+    native: "ख़ुश"
+    notes:
+      "n1": "contento यानी ख़ुश, थोड़ी देर के लिए। इसके साथ estar आता है: estoy contento।"
     examples:
       "Estoy contento con el resultado.":
-        bases: { "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)", "resultado": "नतीजा; रिज़ल्ट" }
+        native: "मैं नतीजे से ख़ुश हूँ।"
+        bases: { "contento": "ख़ुश", "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)", "resultado": "नतीजा; रिज़ल्ट" }
+      "Mi madre está contenta hoy.":
+        native: "मेरी माँ आज ख़ुश हैं।"
+        bases: { "contenta": "ख़ुश" }
   "es-0419":
     native: "उदास"
+    notes: { "n1": "triste यानी उदास। दोनों लिंगों में एक जैसा।" }
     examples:
       "¿Por qué estás triste?":
         native: "तुम उदास क्यों हो?"
-        bases: { "triste": "उदास" }
+        bases: { "Por": "के कारण; से", "triste": "उदास" }
       "Ana está triste porque llueve.":
-        bases: { "Ana": "एना", "triste": "उदास" }
+        native: "एना उदास है क्योंकि बारिश हो रही है।"
+        bases: { "Ana": "एना", "triste": "उदास", "porque": "क्योंकि", "llueve": "बारिश होना" }
   "es-0420":
     native: "थका हुआ"
+    notes: { "n1": "cansado यानी थका हुआ। इसके साथ estar आता है: estoy cansado।" }
     examples:
       "Estoy muy cansado hoy.":
+        native: "आज मैं बहुत थका हुआ हूँ।"
         bases: { "cansado": "थका हुआ" }
       "Mi padre está cansado después de trabajar.":
+        native: "काम के बाद मेरे पिता थके हुए हैं।"
         bases: { "cansado": "थका हुआ", "de": "का" }
   "es-0421":
+    native: "बीमार"
+    notes: { "n1": "enfermo यानी बीमार। स्त्रीलिंग enferma।" }
     examples:
+      "Mi hijo está enfermo.":
+        native: "मेरा बेटा बीमार है।"
+        bases: { "enfermo": "बीमार" }
       "La madre de Ana está enferma.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Ana": "एना" }
+        native: "एना की माँ बीमार हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Ana": "एना", "enferma": "बीमार" }
   "es-0422":
+    native: "मिलनसार; भला"
+    notes: { "n1": "simpático यानी मिलनसार, अच्छे स्वभाव का, लोगों के लिए।" }
     examples:
+      "Mi profesor es muy simpático.":
+        native: "मेरे टीचर बहुत अच्छे स्वभाव के हैं।"
+        bases: { "simpático": "मिलनसार; भला" }
       "Ana es simpática con todos.":
-        bases: { "Ana": "एना", "con": "के साथ" }
+        native: "एना सबसे अच्छे से पेश आती है।"
+        bases: { "Ana": "एना", "simpática": "मिलनसार; भला", "con": "के साथ" }
   "es-0423":
+    native: "बोरिंग; ऊबा हुआ"
+    notes:
+      "n1": "चीज़ों के लिए aburrido यानी बोरिंग, और लोगों के लिए ऊबा हुआ।"
     examples:
       "La película es aburrida.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "película": "फ़िल्म" }
+        native: "फ़िल्म बोरिंग है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "película": "फ़िल्म", "aburrida": "उबाऊ; बोरिंग" }
       "Estoy aburrido en casa.":
-        bases: { "en": "में" }
+        native: "मैं घर पर बोर हो रहा हूँ।"
+        bases: { "aburrido": "उबाऊ; बोरिंग", "en": "में" }
   "es-0424":
+    native: "दिलचस्प"
+    notes:
+      "n1": "interesante यानी दिलचस्प, दोनों लिंगों में एक जैसा; बहुवचन interesantes।"
     examples:
       "El libro es muy interesante.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "किताब बहुत दिलचस्प है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "interesante": "दिलचस्प" }
       "Ana tiene una idea interesante.":
-        bases: { "Ana": "एना", "una": "एक" }
+        native: "एना के पास एक दिलचस्प आइडिया है।"
+        bases: { "Ana": "एना", "una": "एक", "idea": "ख़याल; विचार", "interesante": "दिलचस्प" }
   "es-0425":
+    native: "व्यस्त; भरा हुआ (सीट, कमरा)"
+    notes: { "n1": "ocupado यानी व्यस्त, या जिसे किसी ने ले रखा हो, जैसे सीट।" }
     examples:
+      "Hoy estoy muy ocupado.":
+        native: "आज मैं बहुत व्यस्त हूँ।"
+        bases: { "ocupado": "व्यस्त; बिज़ी" }
       "La oficina está ocupada.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दफ़्तर भरा हुआ है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "oficina": "दफ़्तर; ऑफ़िस", "ocupada": "व्यस्त; बिज़ी" }
   "es-0426":
+    native: "ख़ाली; आज़ाद"
+    notes:
+      "n1": "libre यानी ख़ाली: जो व्यस्त न हो या जिसे किसी ने न ले रखा हो। दोनों लिंगों में एक जैसा।"
     examples:
       "¿Estás libre el sábado?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "शनिवार को तुम ख़ाली हो?"
+        bases: { "libre": "ख़ाली; आज़ाद", "el": "(पुल्लिंग का आर्टिकल)", "sábado": "शनिवार" }
       "El baño está libre.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बाथरूम ख़ाली है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "libre": "ख़ाली; आज़ाद" }
   "es-0427":
+    native: "भरा हुआ"
+    notes: { "n1": "lleno यानी भरा हुआ। इसका उलटा vacío है।" }
     examples:
       "La botella está llena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बोतल भरी हुई है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "llena": "भरा हुआ" }
       "El autobús está lleno de gente.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "बस लोगों से भरी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "lleno": "भरा हुआ", "de": "का", "gente": "लोग; व्यक्ति" }
   "es-0428":
+    native: "ख़ाली"
+    notes: { "n1": "vacío यानी ख़ाली। इसका उलटा lleno है।" }
     examples:
       "La caja está vacía.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "डिब्बा ख़ाली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vacía": "ख़ाली" }
       "El vaso está vacío.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "गिलास ख़ाली है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vaso": "गिलास", "vacío": "ख़ाली" }
   "es-0429":
+    native: "लंबा"
+    notes: { "n1": "largo यानी लंबा। इसका उलटा corto है।" }
     examples:
       "El río es muy largo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "नदी बहुत लंबी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "río": "नदी", "largo": "लंबा" }
       "La carta es larga.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "चिट्ठी लंबी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "carta": "चिट्ठी", "larga": "लंबा" }
   "es-0430":
+    native: "छोटा (लंबाई में)"
+    notes:
+      "n1": "corto यानी लंबाई में छोटा। इसका उलटा largo है। नाटे इंसान के लिए bajo है।"
     examples:
       "El pelo de Ana es corto.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "Ana": "एना" }
+        native: "एना के बाल छोटे हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "Ana": "एना", "corto": "छोटा (लंबाई में)" }
       "La falda es muy corta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "स्कर्ट बहुत छोटी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "falda": "स्कर्ट", "corta": "छोटा (लंबाई में)" }
   "es-0431":
+    native: "पुराना; बूढ़ा"
+    notes:
+      "n1": "viejo यानी बूढ़ा या पुराना, लोगों और चीज़ों दोनों के लिए। चीज़ों में इसका उलटा nuevo है।"
     examples:
+      "Mi abuelo es viejo.":
+        native: "मेरे दादा बूढ़े हैं।"
+        bases: { "viejo": "पुराना; बूढ़ा" }
       "La casa es vieja.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घर पुराना है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vieja": "पुराना; बूढ़ा" }
   "es-0432":
+    native: "ताक़तवर; तेज़"
+    notes: { "n1": "fuerte यानी ताक़तवर; आवाज़ या स्वाद के लिए तेज़।" }
     examples:
       "Mi hermana es muy fuerte.":
+        native: "मेरी बहन बहुत ताक़तवर है।"
         bases: { "fuerte": "ताक़तवर" }
       "El café es muy fuerte.":
+        native: "कॉफ़ी बहुत कड़क है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "fuerte": "ताक़तवर" }
   "es-0433":
+    native: "आरामदायक"
+    notes: { "n1": "cómodo यानी आरामदायक, कुर्सी, पलंग और कपड़ों के लिए।" }
     examples:
       "La silla es muy cómoda.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कुर्सी बहुत आरामदायक है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cómoda": "आरामदायक" }
+      "Esta cama es cómoda.":
+        native: "यह पलंग आरामदायक है।"
+        bases: { "Esta": "यह", "cómoda": "आरामदायक" }
   "es-0434":
+    native: "मज़ेदार"
+    notes: { "n1": "divertido यानी मज़ेदार।" }
     examples:
       "La fiesta es muy divertida.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "fiesta": "पार्टी; जश्न" }
+        native: "पार्टी बहुत मज़ेदार है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "fiesta": "पार्टी; जश्न", "divertida": "मज़ेदार" }
       "Ana es una persona divertida.":
-        bases: { "Ana": "एना", "una": "एक" }
+        native: "एना मज़ेदार इंसान है।"
+        bases: { "Ana": "एना", "una": "एक", "divertida": "मज़ेदार" }
   "es-0435":
     native: "ज़रूरी; महत्वपूर्ण"
+    notes: { "n1": "importante यानी ज़रूरी, दोनों लिंगों में एक जैसा।" }
     examples:
       "Es importante comer bien.":
+        native: "अच्छा खाना ज़रूरी है।"
         bases: { "importante": "ज़रूरी; महत्वपूर्ण" }
       "La salud es importante.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "importante": "ज़रूरी; महत्वपूर्ण" }
+        native: "सेहत ज़रूरी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "salud": "सेहत; स्वास्थ्य", "importante": "ज़रूरी; महत्वपूर्ण" }
   "es-0436":
+    native: "शर्मीला"
+    notes: { "n1": "tímido यानी शर्मीला।" }
     examples:
+      "Mi hijo es tímido.":
+        native: "मेरा बेटा शर्मीला है।"
+        bases: { "tímido": "शर्मीला" }
       "Ana no es tímida con los niños.":
-        bases: { "Ana": "एना", "con": "के साथ", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "एना बच्चों के साथ नहीं शरमाती।"
+        bases: { "Ana": "एना", "tímida": "शर्मीला", "con": "के साथ", "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "niños": "बच्चा" }
   "es-0437":
+    native: "दुबला; पतला"
+    notes: { "n1": "delgado यानी पतला, लोगों और चीज़ों के लिए।" }
     examples:
       "El perro es muy delgado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कुत्ता बहुत दुबला है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "perro": "कुत्ता", "delgado": "पतला; दुबला" }
       "Ana es alta y delgada.":
-        bases: { "Ana": "एना" }
+        native: "एना लंबी और पतली है।"
+        bases: { "Ana": "एना", "delgada": "पतला; दुबला" }
   "es-0438":
+    native: "साफ़; रोशन; हल्का (रंग)"
+    notes: { "n1": "claro यानी रोशन या हल्का, और साफ़ भी।" }
     examples:
       "La habitación es muy clara.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कमरे में ख़ूब रोशनी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "clara": "रोशन; चमकीला" }
       "El cielo está claro hoy.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "आज आसमान साफ़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान", "claro": "रोशन; चमकीला" }
   "es-0439":
+    native: "अँधेरा"
+    notes: { "n1": "oscuro यानी अँधेरा या गहरा (रंग)। इसका उलटा claro है।" }
     examples:
       "La noche es oscura.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "रात अँधेरी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "oscura": "अँधेरा" }
       "El pasillo está oscuro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "गलियारे में अँधेरा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "oscuro": "अँधेरा" }
   "es-0440":
+    native: "गीला"
+    notes: { "n1": "mojado यानी गीला। इसका उलटा seco है।" }
     examples:
       "La camisa está mojada.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "शर्ट गीली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "camisa": "क़मीज़; शर्ट", "mojada": "गीला" }
       "Tengo las manos mojadas.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मेरे हाथ गीले हैं।"
+        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "manos": "हाथ", "mojadas": "गीला" }
   "es-0441":
+    native: "सूखा"
+    notes: { "n1": "seco यानी सूखा। इसका उलटा mojado है।" }
     examples:
       "La ropa está seca.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कपड़े सूख गए हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "ropa": "कपड़े", "seca": "सूखा" }
       "El pan está seco.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ब्रेड सूखी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "seco": "सूखा" }
   "es-0442":
+    native: "ख़ुश"
+    notes: { "n1": "feliz यानी ख़ुश, दोनों लिंगों में एक जैसा। बहुवचन felices।" }
     examples:
       "Ana está feliz hoy.":
-        bases: { "Ana": "एना" }
+        native: "एना आज ख़ुश है।"
+        bases: { "Ana": "एना", "feliz": "ख़ुश" }
+      "Mis padres son muy felices.":
+        native: "मेरे माता-पिता बहुत ख़ुश हैं।"
+        bases: { "Mis": "मेरा", "padres": "माता-पिता", "felices": "ख़ुश" }
   "es-0443":
+    native: "घबराया हुआ; नर्वस"
+    notes: { "n1": "nervioso यानी घबराया हुआ। स्त्रीलिंग nerviosa।" }
     examples:
+      "Estoy nervioso antes del examen.":
+        native: "परीक्षा से पहले मुझे घबराहट हो रही है।"
+        bases: { "nervioso": "घबराया हुआ; नर्वस", "del": "का (de + el)", "examen": "परीक्षा" }
       "Ana está nerviosa hoy.":
-        bases: { "Ana": "एना" }
+        native: "एना आज घबराई हुई है।"
+        bases: { "Ana": "एना", "nerviosa": "घबराया हुआ; नर्वस" }

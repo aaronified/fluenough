@@ -10,6 +10,12 @@ cards:
     examples:
       "Ana lleva una camisa roja.":
         bases: { "Ana": "एना", "una": "एक" }
+  "es-1008":
+    examples:
+      "Mi bolsa es azul.":
+        bases: { "bolsa": "बैग" }
+      "El cielo es azul hoy.":
+        bases: { "cielo": "आसमान" }
   "es-1009":
     examples:
       "Ana tiene un vestido verde.":
@@ -17,9 +23,11 @@ cards:
   "es-1010":
     examples:
       "La camisa amarilla es de Luis.":
-        bases: { "de": "का", "Luis": "लुइस" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Luis": "लुइस" }
   "es-1012":
     examples:
+      "La camiseta blanca es bonita.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "El papel es blanco.":
         bases: { "papel": "काग़ज़" }
   "es-1013":
@@ -27,36 +35,45 @@ cards:
       "Los zapatos grises son caros.":
         bases: { "caros": "महँगा" }
       "Hoy el cielo está gris.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
   "es-1014":
+    native: "भूरा"
     examples:
       "Llevo un abrigo marrón.":
-        bases: { "un": "एक" }
+        bases: { "un": "एक", "marrón": "भूरा" }
+      "La mesa es marrón.":
+        native: "मेज़ भूरी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "marrón": "भूरा" }
   "es-1015":
+    native: "संतरा"
     examples:
       "Me gusta la falda naranja.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "naranja": "संतरा" }
+      "La blusa naranja es muy bonita.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "naranja": "संतरा" }
   "es-1016":
     examples:
       "Mi color favorito es el morado.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1027":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "ropa": "कपड़े" }
     examples:
       "Compro ropa en la tienda.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "ropa": "कपड़े", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La ropa es cara.":
-        bases: { "cara": "महँगा" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "ropa": "कपड़े", "cara": "महँगा" }
   "es-1017":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "camisa": "क़मीज़; शर्ट" }
     examples:
+      "Esta camisa es muy grande.":
+        bases: { "camisa": "क़मीज़; शर्ट" }
       "Necesito una camisa nueva.":
-        bases: { "una": "एक" }
+        bases: { "una": "एक", "camisa": "क़मीज़; शर्ट", "nueva": "नया" }
   "es-1021":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La camiseta de Ana es azul.":
-        bases: { "de": "का", "Ana": "एना" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Ana": "एना" }
       "Llevo una camiseta de algodón.":
         bases: { "una": "एक" }
   "es-1019":
@@ -67,12 +84,12 @@ cards:
       "Los pantalones están en el armario.":
         bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1024":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "falda": "स्कर्ट" }
     examples:
       "Ana lleva una falda larga.":
-        bases: { "Ana": "एना", "una": "एक" }
+        bases: { "Ana": "एना", "una": "एक", "falda": "स्कर्ट", "larga": "लंबा" }
       "La falda roja es de mi hermana.":
-        bases: { "de": "का", "hermana": "बहन" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "falda": "स्कर्ट", "de": "का", "hermana": "बहन" }
   "es-1018":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -82,7 +99,9 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Llevo una chaqueta porque hace frío.":
-        bases: { "una": "एक" }
+        bases: { "una": "एक", "porque": "क्योंकि" }
+      "Esta chaqueta es cómoda.":
+        bases: { "cómoda": "आरामदायक" }
   "es-1023":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -98,6 +117,8 @@ cards:
   "es-1025":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "La blusa cuesta veinte euros.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Compro una blusa en la tienda.":
         bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1022":
@@ -106,14 +127,14 @@ cards:
       "Mis zapatos son negros.":
         bases: { "zapatos": "जूते" }
       "Necesito unos zapatos nuevos.":
-        bases: { "zapatos": "जूते" }
+        bases: { "zapatos": "जूते", "nuevos": "नया" }
   "es-1029":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Las botas son para el invierno.":
         bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
       "Ana lleva botas marrones.":
-        bases: { "Ana": "एना" }
+        bases: { "Ana": "एना", "marrones": "भूरा" }
   "es-1030":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -130,7 +151,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La bufanda es de lana.":
-        bases: { "de": "का" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-1033":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -150,7 +171,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Tengo la talla pequeña.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pequeña": "छोटा" }
   "es-1037":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -158,6 +179,9 @@ cards:
         bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1038":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La moda cambia cada año.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1026":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -166,13 +190,15 @@ cards:
   "es-1039":
     examples:
       "Me pongo el abrigo porque hace frío.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "porque": "क्योंकि" }
       "¿Te pones la bufanda?":
         bases: { "Te": "(तुम) ख़ुद को", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1040":
     examples:
       "Me pruebo la falda antes de comprarla.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "¿Puedo probarme esta blusa?":
+        bases: { "esta": "यह" }
   "es-1041":
     examples:
       "Esta chaqueta me queda bien.":

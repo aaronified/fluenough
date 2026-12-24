@@ -21,10 +21,13 @@ cards:
       "La lista es larga.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0603":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "queso": "চিজ" }
     examples:
+      "Compro queso y leche.":
+        native: "আমি চিজ আর দুধ কিনি।"
+        bases: { "queso": "চিজ" }
       "El queso es caro.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "queso": "চিজ" }
   "es-0604":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -70,12 +73,13 @@ cards:
       "El café está frío.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0612":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "té": "চা" }
     examples:
       "Bebo té con leche.":
-        bases: { "con": "সঙ্গে" }
+        native: "আমি দুধ দেওয়া চা খাই।"
+        bases: { "té": "চা", "con": "সঙ্গে" }
       "El té está caliente.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "té": "চা" }
   "es-0613":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -114,15 +118,21 @@ cards:
       "La harina está en una mesa.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "una": "একটা" }
   "es-0620":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "vino": "ওয়াইন" }
     examples:
+      "Bebo vino.":
+        native: "আমি ওয়াইন খাই।"
+        bases: { "vino": "ওয়াইন" }
       "El vino es bueno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "vino": "ওয়াইন" }
   "es-0621":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cerveza": "বিয়ার" }
     examples:
+      "Bebo cerveza.":
+        native: "আমি বিয়ার খাই।"
+        bases: { "cerveza": "বিয়ার" }
       "La cerveza está fría.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cerveza": "বিয়ার" }
   "es-0622":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:

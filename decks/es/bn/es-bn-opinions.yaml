@@ -17,7 +17,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay un desacuerdo entre los amigos.":
-        bases: { "un": "একটা", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
       "No estoy de acuerdo, es un desacuerdo.":
         bases: { "de": "-এর, -র", "un": "একটা" }
   "es-2106":
@@ -38,12 +38,13 @@ cards:
       "Leo una crítica de la película.":
         bases: { "una": "একটা", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "película": "সিনেমা" }
   "es-2109":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "prejuicio": "আগে থেকে ধরে নেওয়া ধারণা" }
     examples:
       "Los prejuicios son malos.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "কুসংস্কার আর আগে থেকে ধরে নেওয়া ধারণা খারাপ।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "prejuicios": "আগে থেকে ধরে নেওয়া ধারণা" }
       "Tiene un prejuicio contra los extranjeros.":
-        bases: { "un": "একটা", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        bases: { "un": "একটা", "prejuicio": "আগে থেকে ধরে নেওয়া ধারণা", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-2110":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -57,12 +58,12 @@ cards:
       "La verdad es que no sé.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdad": "সত্যি", "que": "যে" }
   "es-2112":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "idea": "ভাবনা; আইডিয়া" }
     examples:
       "Tengo una idea.":
-        bases: { "una": "একটা" }
+        bases: { "una": "একটা", "idea": "ভাবনা; আইডিয়া" }
       "Es una buena idea.":
-        bases: { "una": "একটা" }
+        bases: { "una": "একটা", "idea": "ভাবনা; আইডিয়া" }
   "es-2113":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -173,14 +174,18 @@ cards:
     examples:
       "Es un esfuerzo inútil.":
         bases: { "un": "একটা" }
+      "Este libro es inútil.":
+        bases: { "Este": "এই" }
   "es-2134":
     examples:
+      "Tu respuesta es correcta.":
+        bases: { "respuesta": "উত্তর" }
       "Es el camino correcto.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2135":
     examples:
       "La respuesta es equivocada.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "respuesta": "উত্তর" }
   "es-2136":
     examples:
       "Es una historia verdadera.":
@@ -191,6 +196,8 @@ cards:
     examples:
       "Es una noticia falsa.":
         bases: { "una": "একটা" }
+      "Esa respuesta es falsa.":
+        bases: { "Esa": "ওই", "respuesta": "উত্তর" }
   "es-2138":
     examples:
       "Estoy seguro de eso.":
@@ -203,6 +210,10 @@ cards:
         bases: { "que": "যে" }
       "Es un resultado probable.":
         bases: { "un": "একটা", "resultado": "ফল; রেজাল্ট" }
+  "es-2140":
+    examples:
+      "Esa idea es imposible.":
+        bases: { "Esa": "ওই" }
   "es-2141":
     examples:
       "Es una solución posible.":

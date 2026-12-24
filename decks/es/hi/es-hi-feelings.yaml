@@ -38,7 +38,7 @@ cards:
       "Tengo miedo a la oscuridad.":
         bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El miedo es normal.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "normal": "सामान्य; आम" }
   "es-1995":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -59,7 +59,7 @@ cards:
       "Es una sorpresa muy agradable.":
         bases: { "una": "एक" }
       "Tengo una sorpresa para ti.":
-        bases: { "una": "एक", "para": "के लिए" }
+        bases: { "una": "एक", "para": "के लिए", "ti": "तुम" }
   "es-1998":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -85,7 +85,7 @@ cards:
       "Siento orgullo de mis hijos.":
         bases: { "de": "का" }
       "El orgullo es bueno cuando es justo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cuando": "जब" }
   "es-2002":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -118,7 +118,7 @@ cards:
       "La soledad es triste.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Vivo con soledad desde que se fue.":
-        bases: { "con": "के साथ", "que": "कि", "se": "ख़ुद को" }
+        bases: { "con": "के साथ", "desde": "से", "que": "कि", "se": "ख़ुद को" }
   "es-2007":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -141,19 +141,20 @@ cards:
       "Es una pena que no vengas.":
         bases: { "una": "एक", "que": "कि" }
   "es-2010":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "aburrimiento": "बोरियत" }
     examples:
       "El aburrimiento es malo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बोरियत बुरी चीज़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aburrimiento": "बोरियत" }
       "Siento aburrimiento en la clase.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "aburrimiento": "बोरियत", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2011":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay confusión en la sala.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La confusión es normal.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "normal": "सामान्य; आम" }
   "es-2012":
     examples:
       "Los niños están alegres.":
@@ -197,7 +198,7 @@ cards:
   "es-2020":
     examples:
       "Estamos enamorados desde hace un año.":
-        bases: { "un": "एक" }
+        bases: { "desde": "से", "un": "एक" }
   "es-2021":
     examples:
       "Estoy solo en casa.":
@@ -207,7 +208,7 @@ cards:
   "es-2022":
     examples:
       "Estoy aliviada, el examen ha terminado.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "ha": "होना (मौजूद)" }
       "Estamos aliviados por la noticia.":
         bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2023":
@@ -247,7 +248,7 @@ cards:
   "es-2029":
     examples:
       "Lloro cuando veo una película triste.":
-        bases: { "una": "एक", "película": "फ़िल्म" }
+        bases: { "cuando": "जब", "una": "एक", "película": "फ़िल्म" }
       "El bebé llora mucho.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-2030":

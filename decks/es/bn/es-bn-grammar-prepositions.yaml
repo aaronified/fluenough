@@ -3,7 +3,17 @@ id: "es-bn-grammar-prepositions"
 kind: "layer"
 core: "es-grammar-prepositions"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জায়গা বোঝানো স্প্যানিশ শব্দ"
+description: "জিনিস কোথায়: en (-এ, ওপরে), encima de (-এর ওপরে), debajo de (-এর নিচে), delante de (-এর সামনে), al lado de (-এর পাশে)। বাংলায় এমন শব্দ বিশেষ্যের পরে বসে, স্প্যানিশে আগে। এদের পরের আর্টিকেল বিশেষ্যের সঙ্গে বদলায়, আর de আর el মিলে হয় del, a আর el মিলে al। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "জায়গা বোঝানো শব্দ"
+  slot_name: "জায়গার শব্দ"
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "casa": "বাড়ি"
+    "mesa": "টেবিল"
+    "cama": "খাট; বিছানা"
+    "libro": "বই"
+    "puerta": "দরজা"

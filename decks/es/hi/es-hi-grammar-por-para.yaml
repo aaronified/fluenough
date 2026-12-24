@@ -6,4 +6,11 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "trabajar": "काम करना"
+    "comprar": "ख़रीदना"
+    "estudiar": "पढ़ाई करना"
+    "pagar": "पैसे देना; चुकाना"
+    "caminar": "पैदल चलना"
+    "llamar": "बुलाना; फ़ोन करना"

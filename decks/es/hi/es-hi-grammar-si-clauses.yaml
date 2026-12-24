@@ -6,4 +6,11 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "tener": "(किसी के) पास होना"
+    "ir": "जाना"
+    "llamar": "बुलाना; फ़ोन करना"
+    "comer": "खाना खाना"
+    "hacer": "करना; बनाना"
+    "hablar": "बोलना"

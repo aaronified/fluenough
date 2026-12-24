@@ -49,7 +49,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Tengo confianza en ti.":
-        bases: { "en": "মধ্যে" }
+        bases: { "en": "মধ্যে", "ti": "তুমি" }
       "La confianza es importante.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2737":
@@ -107,11 +107,14 @@ cards:
       "La relación es muy cercana.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2745":
+    native: "বিশ্বাস করা"
+    bases: { "confiar": "বিশ্বাস করা" }
     examples:
       "Confío en mi amigo.":
-        bases: { "en": "মধ্যে" }
+        native: "আমি আমার বন্ধুকে বিশ্বাস করি।"
+        bases: { "Confío": "বিশ্বাস করা", "en": "মধ্যে" }
       "Confían en el vecino.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Confían": "বিশ্বাস করা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2746":
     examples:
       "Te agradezco la ayuda.":
@@ -141,11 +144,13 @@ cards:
       "Me reconcilio con mi amigo.":
         bases: { "Me": "আমাকে; আমার", "con": "সঙ্গে" }
       "Se reconcilian después de la discusión.":
-        bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Se": "নিজেকে (reflexive)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2751":
     examples:
       "Me llevo bien con mis vecinos.":
         bases: { "Me": "আমাকে; আমার", "con": "সঙ্গে" }
+      "Se llevan muy bien.":
+        bases: { "Se": "নিজেকে (reflexive)" }
   "es-2752":
     examples:
       "Es un vecino amistoso.":
@@ -157,7 +162,7 @@ cards:
       "Es una persona generosa.":
         bases: { "una": "একটা" }
       "El vecino es generoso con su tiempo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "tiempo": "সময়" }
   "es-2754":
     examples:
       "Es un amigo sincero.":
@@ -171,8 +176,11 @@ cards:
       "El camarero es amable.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2757":
+    native: "মিষ্টি; মনকাড়া"
+    bases: { "encantador": "মিষ্টি; মনকাড়া" }
     examples:
       "Es un vecino encantador.":
-        bases: { "un": "একটা" }
+        bases: { "un": "একটা", "encantador": "মিষ্টি; মনকাড়া" }
       "La niña es encantadora.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মেয়েটা খুব মিষ্টি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "encantadora": "মিষ্টি; মনকাড়া" }

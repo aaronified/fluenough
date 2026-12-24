@@ -7,14 +7,21 @@ license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0958":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "lunes": "सोमवार" }
     examples:
       "El lunes tengo clase de inglés.":
-        bases: { "clase": "कक्षा; क्लास", "inglés": "अंग्रेज़ी" }
+        bases: { "lunes": "सोमवार", "clase": "कक्षा; क्लास", "inglés": "अंग्रेज़ी" }
       "Llego a casa el lunes por la noche.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases:
+          "a": "को; (किसी जगह) की ओर"
+          "lunes": "सोमवार"
+          "por": "के समय; में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-0959":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El martes voy al mercado.":
+        bases: { "mercado": "बाज़ार" }
   "es-0960":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -33,18 +40,25 @@ cards:
       "Nos vemos el viernes.":
         bases: { "Nos": "हमें; एक-दूसरे को", "vemos": "देखना" }
   "es-0963":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "sábado": "शनिवार" }
     examples:
+      "El sábado voy al cine.":
+        bases: { "sábado": "शनिवार" }
       "Los sábados hago la compra.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0964":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "La tienda está cerrada los domingos.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "domingos": "इतवार" }
   "es-0966":
     examples:
       "Enero es el primer mes del año.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "del": "का (de + el)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "primer": "पहला", "del": "का (de + el)" }
   "es-0967":
     examples:
+      "En febrero hace menos frío.":
+        bases: { "menos": "कम" }
       "Febrero tiene veintiocho días.":
         bases: { "días": "दिन" }
   "es-0968":
@@ -52,9 +66,11 @@ cards:
       "En marzo empieza la primavera.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El examen es en marzo.":
-        bases: { "en": "में" }
+        bases: { "examen": "परीक्षा", "en": "में" }
   "es-0969":
     examples:
+      "En abril llueve mucho.":
+        bases: { "llueve": "बारिश होना" }
       "Mi reunión es en abril.":
         bases: { "en": "में" }
   "es-0970":
@@ -78,6 +94,8 @@ cards:
         bases: { "un": "एक", "de": "का" }
   "es-0973":
     examples:
+      "En agosto mucha gente viaja.":
+        bases: { "gente": "लोग; व्यक्ति" }
       "Mi cumpleaños no es en agosto.":
         bases: { "en": "में" }
   "es-0974":
@@ -85,7 +103,7 @@ cards:
       "En septiembre empieza el curso.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)" }
       "Septiembre tiene treinta días.":
-        bases: { "días": "दिन" }
+        bases: { "treinta": "तीस", "días": "दिन" }
   "es-0975":
     examples:
       "En octubre cambia el tiempo.":
@@ -94,8 +112,10 @@ cards:
         bases: { "un": "एक", "de": "का" }
   "es-0976":
     examples:
+      "En noviembre hace frío y llueve.":
+        bases: { "llueve": "बारिश होना" }
       "La fiesta es en noviembre.":
-        bases: { "en": "में" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
   "es-0977":
     examples:
       "En diciembre hay muchas fiestas.":
@@ -120,7 +140,7 @@ cards:
       "Escribo la cita en la agenda.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
       "La agenda de Ana está llena.":
-        bases: { "de": "का", "Ana": "एना" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Ana": "एना", "llena": "भरा हुआ" }
   "es-0978":
     native: "कल (आने वाला)"
     examples:
@@ -136,6 +156,8 @@ cards:
     examples:
       "El próximo lunes voy al médico.":
         bases: { "médico": "डॉक्टर" }
+      "La próxima cita es el jueves.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0979":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "fiesta": "पार्टी; जश्न" }
     examples:
@@ -156,13 +178,17 @@ cards:
   "es-0983":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
+      "En otoño llueve mucho.":
+        bases: { "llueve": "बारिश होना" }
       "El otoño empieza en septiembre.":
         bases: { "en": "में" }
   "es-0990":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "invierno": "सर्दी का मौसम" }
     examples:
+      "En invierno hace frío.":
+        bases: { "invierno": "सर्दी का मौसम" }
       "Mi cumpleaños es en invierno.":
-        bases: { "en": "में" }
+        bases: { "en": "में", "invierno": "सर्दी का मौसम" }
   "es-0981":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:

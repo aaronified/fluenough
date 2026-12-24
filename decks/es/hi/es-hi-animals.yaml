@@ -14,10 +14,12 @@ cards:
       "El animal duerme en el jardín.":
         bases: { "en": "में" }
   "es-1061":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "perro": "कुत्ता" }
     examples:
       "El perro de Ana come carne.":
-        bases: { "de": "का", "Ana": "एना" }
+        bases: { "perro": "कुत्ता", "de": "का", "Ana": "एना" }
+      "Mi perro duerme mucho.":
+        bases: { "perro": "कुत्ता" }
   "es-1062":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1063":
@@ -38,25 +40,31 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Ana monta a caballo los domingos.":
-        bases: { "Ana": "एना" }
+        bases: { "Ana": "एना", "domingos": "इतवार" }
   "es-1069":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "La vaca da leche.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "En la granja hay muchas vacas.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
   "es-1071":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "La carne de cerdo es barata.":
-        bases: { "de": "का" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-1072":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "La oveja tiene lana.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Las ovejas comen en el campo.":
         bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1073":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "La gallina pone huevos.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Hay tres gallinas en el corral.":
         bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1074":
@@ -91,23 +99,27 @@ cards:
   "es-1082":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "La serpiente se mueve despacio.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Hay serpientes en el bosque.":
         bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1083":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La rana salta al agua.":
-        bases: { "agua": "पानी" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "agua": "पानी" }
       "Las ranas viven cerca del agua.":
         bases: { "del": "का (de + el)", "agua": "पानी" }
   "es-1084":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La mariposa vuela en el jardín.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1085":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "La abeja hace miel.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Las abejas viven en grupo.":
         bases: { "en": "में" }
   "es-1086":
@@ -115,14 +127,20 @@ cards:
     examples:
       "Una hormiga camina por la mesa.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Las hormigas son muy pequeñas.":
+        bases: { "pequeñas": "छोटा" }
   "es-1087":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La jirafa tiene el cuello largo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+      "La jirafa come hojas.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1088":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "La cebra tiene rayas.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Una cebra vive en África.":
         bases: { "en": "में" }
   "es-1089":
@@ -133,6 +151,8 @@ cards:
   "es-1090":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "La tortuga camina muy despacio.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Una tortuga vive muchos años.":
         bases: { "años": "साल" }
   "es-1091":
@@ -144,7 +164,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La araña hace una tela.":
-        bases: { "una": "एक" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
       "Tengo miedo de las arañas.":
         bases: { "de": "का", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
   "es-1093":
@@ -157,6 +177,8 @@ cards:
   "es-1070":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "La granja tiene vacas y cerdos.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Pasamos el día en la granja.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1064":
@@ -172,19 +194,21 @@ cards:
   "es-1068":
     examples:
       "Corro en el parque los domingos.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "domingos": "इतवार" }
       "Los niños corren en la calle.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "niños": "बच्चा; लड़का", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1075":
     examples:
       "El conejo salta en el jardín.":
         bases: { "en": "में" }
       "Saltamos al agua desde la roca.":
-        bases: { "agua": "पानी", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "agua": "पानी", "desde": "से", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1094":
     examples:
+      "El perro ladra cuando llega alguien.":
+        bases: { "cuando": "जब" }
       "Los perros ladran por la noche.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "por": "के समय; में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1078":
     examples:
       "En la selva viven animales salvajes.":

@@ -22,7 +22,7 @@ cards:
           "a": "বাজা (-টায়)"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
       "La cama de Ana es muy cómoda.":
-        bases: { "de": "-এর, -র", "Ana": "আনা" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Ana": "আনা", "cómoda": "আরামদায়ক" }
   "es-0902":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -41,12 +41,14 @@ cards:
       "Después de comer, duermo la siesta.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "En verano, Ana toma una siesta corta.":
-        bases: { "Ana": "আনা", "una": "একটা" }
+        bases: { "Ana": "আনা", "una": "একটা", "corta": "ছোট (লম্বায়)" }
   "es-0907":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hago la tarea después de cenar.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La tarea de hoy es fácil.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0908":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -58,7 +60,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Es la primera vez que visito Madrid.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "que": "যে", "Madrid": "মাদ্রিদ" }
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "primera": "প্রথম", "que": "যে", "Madrid": "মাদ্রিদ" }
       "Una vez al día, bebo agua.":
         bases: { "agua": "জল" }
   "es-0910":
@@ -81,24 +83,26 @@ cards:
       "Voy al gimnasio tres veces a la semana.":
         bases: { "veces": "বার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0913":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ejercicio": "ব্যায়াম" }
     examples:
       "Hago ejercicio por la mañana.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "ejercicio": "ব্যায়াম", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Necesito más ejercicio.":
+        bases: { "más": "বেশি", "ejercicio": "ব্যায়াম" }
   "es-0914":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hago la compra los sábados.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La compra está en la bolsa.":
-        bases: { "en": "মধ্যে" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "bolsa": "ব্যাগ" }
   "es-0915":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Doy un paseo por el parque después de cenar.":
         bases: { "un": "একটা", "por": "দিয়ে; হয়ে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Hacemos un paseo los domingos.":
-        bases: { "un": "একটা" }
+        bases: { "un": "একটা", "domingos": "রবিবার" }
   "es-0916":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -117,7 +121,7 @@ cards:
       "Desayuno en la cocina.":
         bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La cocina está al lado del salón.":
-        bases: { "del": "-এর, -র (de + el)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
   "es-0919":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -129,7 +133,7 @@ cards:
       "Mi móvil está en la mesa.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mesa": "টেবিল" }
       "Llamo a Ana por el móvil.":
-        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Ana": "আনা", "por": "-এর জন্য; কারণে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0921":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -141,11 +145,13 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Uso el cepillo de dientes por la noche.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0922":
     examples:
       "Me despierto a las siete.":
         bases: { "Me": "(আমি) নিজেকে", "a": "বাজা (-টায়)", "siete": "সাত" }
+      "Nos despertamos tarde los domingos.":
+        bases: { "domingos": "রবিবার" }
   "es-0924":
     examples:
       "Me levanto temprano los días de trabajo.":
@@ -157,19 +163,19 @@ cards:
       "Me ducho después del gimnasio.":
         bases: { "Me": "(আমি) নিজেকে", "del": "-এর, -র (de + el)" }
       "Mi hermano se ducha por la noche.":
-        bases: { "hermano": "ভাই", "se": "নিজেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "hermano": "ভাই", "se": "নিজেকে", "por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0926":
     examples:
       "Me lavo las manos antes de comer.":
         bases: { "Me": "(আমি) নিজেকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Los niños se lavan la cara por la mañana.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "niños": "বাচ্চা; ছেলে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0927":
     examples:
       "Me visto rápido por la mañana.":
         bases: { "Me": "(আমি) নিজেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Ana se viste con ropa cómoda.":
-        bases: { "Ana": "আনা" }
+        bases: { "Ana": "আনা", "ropa": "জামাকাপড়", "cómoda": "আরামদায়ক" }
   "es-0901":
     examples:
       "Me acuesto a las once.":
@@ -179,7 +185,7 @@ cards:
   "es-0904":
     examples:
       "Los niños duermen en la misma cama.":
-        bases: { "duermen": "ঘুমোনো", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "misma": "একই" }
+        bases: { "niños": "বাচ্চা; ছেলে", "duermen": "ঘুমোনো", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "misma": "একই" }
   "es-0928":
     examples:
       "Ana descansa en el parque.":
@@ -207,13 +213,16 @@ cards:
       "Paseamos por el centro los sábados.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা" }
       "Mi abuelo pasea al perro cada tarde.":
-        bases: { "abuelo": "দাদু; ঠাকুরদা" }
+        bases: { "abuelo": "দাদু; ঠাকুরদা", "perro": "কুকুর" }
   "es-0932":
     examples:
       "¿Estás listo para el trabajo?":
         bases: { "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "La cena está lista a las nueve.":
-        bases: { "a": "বাজা (-টায়)", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "a": "বাজা (-টায়)"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
   "es-0933":
     examples:
       "Me despierto temprano y entonces desayuno.":

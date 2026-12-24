@@ -22,7 +22,11 @@ cards:
       "Hago deporte los sábados.":
         bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
       "El deporte es bueno para la salud.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "para": "के लिए"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "salud": "सेहत; स्वास्थ्य"
   "es-1403":
     examples:
       "Juego al fútbol con mis amigos.":
@@ -36,9 +40,13 @@ cards:
       "Me gusta pintar en casa.":
         bases: { "Me": "मुझे; मुझको", "en": "में" }
   "es-1405":
+    native: "गाना"
+    bases: { "cantar": "गाना" }
     examples:
       "Canto en el coro.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Canto": "गाना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Mi hermana canta muy bien.":
+        bases: { "canta": "गाना" }
   "es-1406":
     examples:
       "Toco la guitarra por la tarde.":
@@ -109,6 +117,8 @@ cards:
     examples:
       "Me gustan los videojuegos.":
         bases: { "Me": "मुझे; मुझको", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+      "Este videojuego es muy difícil.":
+        bases: { "Este": "यह" }
   "es-1417":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -126,7 +136,7 @@ cards:
   "es-1419":
     examples:
       "Pesco en el río.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "río": "नदी" }
       "Pescan con su padre.":
         bases: { "con": "के साथ" }
   "es-1420":
@@ -204,8 +214,10 @@ cards:
         bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1431":
     examples:
+      "Disfruto del tiempo libre.":
+        bases: { "tiempo": "समय" }
       "Disfrutamos de la música.":
-        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत" }
   "es-1432":
     examples:
       "Me gusta leer.":

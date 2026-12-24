@@ -27,17 +27,17 @@ cards:
       "Miro la carta antes de pedir.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-1260":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "vaso": "गिलास" }
     examples:
       "Quiero un vaso de agua.":
-        bases: { "un": "एक", "de": "का" }
+        bases: { "un": "एक", "vaso": "गिलास", "de": "का" }
       "El vaso está sucio.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vaso": "गिलास" }
   "es-1261":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Necesito una servilleta, por favor.":
-        bases: { "una": "एक", "por": "के लिए" }
+        bases: { "una": "एक", "por": "के लिए", "favor": "मेहरबानी" }
       "La servilleta está en la mesa.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
   "es-1262":
@@ -46,7 +46,7 @@ cards:
       "¿Me pasa la sal y la pimienta?":
         bases: { "Me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Sin pimienta, por favor.":
-        bases: { "por": "के लिए" }
+        bases: { "Sin": "बिना", "por": "के लिए", "favor": "मेहरबानी" }
   "es-1263":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -90,7 +90,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Un refresco, por favor.":
-        bases: { "Un": "एक", "por": "के लिए" }
+        bases: { "Un": "एक", "por": "के लिए", "favor": "मेहरबानी" }
       "Tomo un refresco con la comida.":
         bases: { "un": "एक", "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1270":
@@ -99,29 +99,31 @@ cards:
       "Tomo un café en la barra.":
         bases: { "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Hay tres personas en la barra.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1271":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El bocadillo es de jamón.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
   "es-1272":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pastel": "केक" }
     examples:
       "El pastel es de chocolate.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pastel": "केक", "de": "का" }
       "Quiero un pastel de fresa.":
-        bases: { "un": "एक", "de": "का" }
+        bases: { "un": "एक", "pastel": "केक", "de": "का" }
   "es-1273":
     examples:
       "El café es muy amargo.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "El té es amargo sin azúcar.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sin": "बिना" }
   "es-1274":
     examples:
       "El vinagre es ácido.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Este vino es muy ácido.":
+        bases: { "Este": "यह" }
   "es-1275":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -141,7 +143,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Una jarra de agua, por favor.":
-        bases: { "Una": "एक", "de": "का", "por": "के लिए" }
+        bases: { "Una": "एक", "de": "का", "por": "के लिए", "favor": "मेहरबानी" }
       "La jarra está llena.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1279":
@@ -162,7 +164,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Hay un mantel en la mesa.":
-        bases: { "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El mantel es blanco.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1282":
@@ -187,7 +189,7 @@ cards:
   "es-1285":
     examples:
       "¿Me trae agua, por favor?":
-        bases: { "Me": "मुझे; मुझको", "por": "के लिए" }
+        bases: { "Me": "मुझे; मुझको", "por": "के लिए", "favor": "मेहरबानी" }
       "Mi amigo trae el vino.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1286":
@@ -207,7 +209,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Una copa de vino, por favor.":
-        bases: { "Una": "एक", "de": "का", "por": "के लिए" }
+        bases: { "Una": "एक", "de": "का", "por": "के लिए", "favor": "मेहरबानी" }
       "Brindamos con una copa.":
         bases: { "con": "के साथ", "una": "एक" }
   "es-1289":

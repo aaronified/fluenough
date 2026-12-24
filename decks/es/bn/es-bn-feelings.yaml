@@ -38,7 +38,7 @@ cards:
       "Tengo miedo a la oscuridad.":
         bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El miedo es normal.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "normal": "স্বাভাবিক" }
   "es-1995":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -59,7 +59,7 @@ cards:
       "Es una sorpresa muy agradable.":
         bases: { "una": "একটা" }
       "Tengo una sorpresa para ti.":
-        bases: { "una": "একটা", "para": "জন্য" }
+        bases: { "una": "একটা", "para": "জন্য", "ti": "তুমি" }
   "es-1998":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -85,7 +85,7 @@ cards:
       "Siento orgullo de mis hijos.":
         bases: { "de": "-এর, -র" }
       "El orgullo es bueno cuando es justo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cuando": "যখন" }
   "es-2002":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -118,7 +118,7 @@ cards:
       "La soledad es triste.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Vivo con soledad desde que se fue.":
-        bases: { "con": "সঙ্গে", "que": "যে", "se": "নিজেকে" }
+        bases: { "con": "সঙ্গে", "desde": "থেকে", "que": "যে", "se": "নিজেকে" }
   "es-2007":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -141,19 +141,20 @@ cards:
       "Es una pena que no vengas.":
         bases: { "una": "একটা", "que": "যে" }
   "es-2010":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "aburrimiento": "একঘেয়েমি" }
     examples:
       "El aburrimiento es malo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "একঘেয়েমি খারাপ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "aburrimiento": "একঘেয়েমি" }
       "Siento aburrimiento en la clase.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "aburrimiento": "একঘেয়েমি", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2011":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay confusión en la sala.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La confusión es normal.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "normal": "স্বাভাবিক" }
   "es-2012":
     examples:
       "Los niños están alegres.":
@@ -197,7 +198,7 @@ cards:
   "es-2020":
     examples:
       "Estamos enamorados desde hace un año.":
-        bases: { "un": "একটা" }
+        bases: { "desde": "থেকে", "un": "একটা" }
   "es-2021":
     examples:
       "Estoy solo en casa.":
@@ -207,7 +208,7 @@ cards:
   "es-2022":
     examples:
       "Estoy aliviada, el examen ha terminado.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ha": "থাকা (আছে)" }
       "Estamos aliviados por la noticia.":
         bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2023":
@@ -247,7 +248,7 @@ cards:
   "es-2029":
     examples:
       "Lloro cuando veo una película triste.":
-        bases: { "una": "একটা", "película": "সিনেমা" }
+        bases: { "cuando": "যখন", "una": "একটা", "película": "সিনেমা" }
       "El bebé llora mucho.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2030":

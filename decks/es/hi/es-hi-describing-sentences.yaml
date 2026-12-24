@@ -3,20 +3,85 @@ id: "es-hi-describing-sentences"
 kind: "layer"
 core: "es-describing-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: बताना कि कैसा है"
+description: "'कैसा' बताने वाले शब्दों से दस वाक्य, हर एक के साथ वह शब्द जिससे सबसे ज़्यादा गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
+  "es-0444":
+    notes:
+      "n1": "ser टिकने वाला गुण बताता है, जैसे क़द, इसलिए es alto, está alto नहीं।"
+    native: "मेरा भाई लंबा और हैंडसम है।"
+    confusables:
+      "bajo": { "why": "bajo यानी नाटा या नीचा: alto का उलटा।" }
+      "feo": { "why": "feo यानी बदसूरत, guapo का उलटा।" }
   "es-0445":
+    notes:
+      "n1": "जो तापमान बदल सकता है, जैसे कॉफ़ी का ठंडा होना, उसके लिए estar आता है, ser नहीं।"
+    native: "कॉफ़ी ठंडी है, लेकिन सूप बहुत गरम है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "lento": { "why": "lento यानी 'धीमा', 'ठंडा' नहीं।" }
+      "rico": { "why": "rico यानी स्वादिष्ट, जो वाक्य में नहीं है।" }
+  "es-0446":
+    notes:
+      "n1": "आज कैसा लग रहा है, यह estar बताता है, इसलिए estoy cansado; ser कहें तो लगेगा कि यह स्वभाव है।"
+    native: "आज मैं थका हुआ और उदास हूँ।"
+    confusables:
+      "contento": { "why": "contento यानी ख़ुश, triste का उलटा।" }
+      "feliz": { "why": "feliz यानी ख़ुश, जो वाक्य में नहीं है।" }
   "es-0447":
-    bases: { "El": "(पुल्लिंग का आर्टिकल)", "para": "के लिए", "Ana": "एना" }
+    notes:
+      "n1": "कोई चीज़ किसके लिए आसान या मुश्किल है, यह para बताता है: fácil para Ana।"
+    native: "परीक्षा मुश्किल है, लेकिन एना के लिए आसान।"
+    bases: { "El": "(पुल्लिंग का आर्टिकल)", "examen": "परीक्षा", "para": "के लिए", "Ana": "एना" }
+    confusables:
+      "importante": { "why": "importante यानी ज़रूरी, अलग बात है।" }
+      "interesante": { "why": "interesante यानी 'दिलचस्प', 'आसान' नहीं।" }
   "es-0448":
-    bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+    notes:
+      "n1": "sucias और mojadas के अंत में -as है, क्योंकि manos स्त्रीलिंग बहुवचन है।"
+    native: "हाथ गंदे और गीले हैं।"
+    bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "manos": "हाथ" }
+    confusables:
+      "limpio": { "why": "limpio यानी साफ़, sucio का उलटा।" }
+      "seco": { "why": "seco यानी सूखा, mojado का उलटा।" }
   "es-0449":
+    notes:
+      "n1": "dice que के बाद सीधी बात सामान्य रूप में आती है, es, subjunctive में नहीं।"
+    native: "मेरी माँ कहती हैं कि घर सुंदर है।"
     bases: { "dice": "कहना", "que": "कि", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "viejo": { "why": "viejo यानी 'पुराना', 'सुंदर' नहीं।" }
+      "largo": { "why": "largo यानी 'लंबा', 'सुंदर' नहीं।" }
   "es-0450":
+    notes:
+      "n1": "estar अभी की हालत बताता है, ocupada; ser टिकने वाला स्वभाव, es nerviosa।"
+    native: "एना व्यस्त नहीं है, लेकिन वह घबराने वाले स्वभाव की है।"
     bases: { "Ana": "एना" }
+    confusables:
+      "libre": { "why": "libre यानी ख़ाली, जो 'व्यस्त नहीं' के क़रीब है।" }
+      "timido": { "why": "tímido यानी 'शर्मीला', 'घबराया हुआ' नहीं।" }
   "es-0451":
-    bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+    notes:
+      "n1": "agua स्त्रीलिंग है, पर ज़ोर वाले a से पहले la की जगह el आता है: el agua।"
+    native: "झील का पानी ठंडा है।"
+    bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का (de + el)", "lago": "झील" }
+    confusables:
+      "caliente": { "why": "caliente यानी गरम, fría का उलटा।" }
+      "claro": { "why": "claro यानी 'साफ़', 'ठंडा' नहीं।" }
+  "es-0452":
+    notes:
+      "n1": "es importante के बाद सीधे क्रिया का मूल रूप आता है, de या a नहीं: es importante comer bien।"
+    native: "अच्छा खाना ज़रूरी है।"
+    confusables:
+      "facil": { "why": "fácil यानी 'आसान', 'ज़रूरी' नहीं।" }
+      "bueno": { "why": "bueno विशेषण है: 'अच्छा'; क्रिया के साथ bien आता है।" }
   "es-0453":
-    bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+    notes:
+      "n1": "चीज़ अभी किस हालत में है, यह estar बताता है, ser नहीं: está llena, भरी हुई है।"
+    native: "बोतल भरी है, लेकिन गिलास ख़ाली रह गया।"
+    bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)", "vaso": "गिलास", "queda": "रह जाना" }
+    confusables:
+      "claro": { "why": "claro यानी 'साफ़', 'ख़ाली' नहीं।" }
+      "oscuro": { "why": "oscuro यानी 'अँधेरा', 'ख़ाली' नहीं।" }

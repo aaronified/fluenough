@@ -29,16 +29,16 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay una explosión en la fábrica.":
-        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La explosión se oye desde lejos.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "oye": "अरे; सुनो" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "se": "ख़ुद को (reflexive)", "oye": "अरे; सुनो", "desde": "से" }
   "es-2815":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El terremoto dura un minuto.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
       "Hay un terremoto en la costa.":
-        bases: { "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2816":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -50,7 +50,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Hay peligro en el río.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "El peligro es grande.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-2818":
@@ -59,7 +59,7 @@ cards:
       "La seguridad es lo primero.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "lo": "वह (चीज़)" }
       "Hay seguridad en el edificio.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-2819":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -99,15 +99,18 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay una alerta de tormenta.":
-        bases: { "una": "एक", "de": "का" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "de": "का" }
       "La alerta llega por el móvil.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-2825":
+    native: "घायल"
+    bases: { "herido": "घायल" }
     examples:
       "El hombre está herido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "आदमी घायल है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "herido": "घायल" }
       "Hay tres heridos en el accidente.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "heridos": "घायल", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-2826":
     examples:
       "Es un accidente grave.":
@@ -137,16 +140,20 @@ cards:
       "Me ahogo en el mar.":
         bases: { "Me": "मुझे; मुझको", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "El niño se ahoga en la piscina.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "se": "ख़ुद को (reflexive)"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-2831":
     examples:
       "Me caigo en la escalera.":
         bases: { "Me": "मुझे; मुझको", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El niño se cae en el parque.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "se": "ख़ुद को (reflexive)", "en": "में" }
   "es-2832":
     examples:
       "Me quemo con el agua caliente.":
         bases: { "Me": "मुझे; मुझको", "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)" }
       "Se quema la mano.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Se": "ख़ुद को (reflexive)", "la": "(स्त्रीलिंग का आर्टिकल)" }

@@ -23,7 +23,7 @@ cards:
       "El misterio es grande.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Hay un misterio en el castillo.":
-        bases: { "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2894":
     examples:
       "Es un secreto.":
@@ -87,9 +87,9 @@ cards:
   "es-2904":
     examples:
       "Hay silencio en el bosque.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Pido silencio, por favor.":
-        bases: { "por": "জন্য" }
+        bases: { "por": "জন্য", "favor": "অনুগ্রহ" }
   "es-2905":
     examples:
       "Doy un paso hacia la puerta.":
@@ -115,9 +115,14 @@ cards:
       "Descubren el tesoro en la cueva.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2909":
+    native: "পালানো"
+    bases: { "escapar": "পালানো" }
     examples:
+      "Escapo del castillo.":
+        bases: { "Escapo": "পালানো" }
       "Escaparon por la ventana.":
-        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওরা জানলা দিয়ে পালাল।"
+        bases: { "Escaparon": "পালানো", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2910":
     examples:
       "El dragón persigue al príncipe.":
@@ -128,18 +133,23 @@ cards:
     examples:
       "Escondo la llave.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Ella se esconde detrás del árbol.":
+        bases: { "se": "নিজেকে (reflexive)" }
   "es-2912":
     examples:
       "Abrazo a mi madre.":
         bases: { "a": "-কে; (কোথাও) দিকে" }
       "Se abrazan al final.":
-        bases: { "al": "-এ; -র দিকে (a + el)" }
+        bases: { "Se": "নিজেকে (reflexive)", "al": "-এ; -র দিকে (a + el)" }
   "es-2913":
+    native: "চেঁচানো"
+    bases: { "gritar": "চেঁচানো" }
     examples:
       "Grito de miedo.":
-        bases: { "de": "-এর, -র" }
+        bases: { "Grito": "চেঁচানো", "de": "-এর, -র" }
       "Gritan desde la ventana.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওরা জানলা থেকে চেঁচায়।"
+        bases: { "Gritan": "চেঁচানো", "desde": "থেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2914":
     examples:
       "Susurro un secreto.":
@@ -157,19 +167,22 @@ cards:
       "No pegues al perro.":
         bases: { "al": "-এ; -র দিকে (a + el)" }
       "Pego el sello en la carta.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "carta": "চিঠি" }
   "es-2917":
+    native: "ঠেলা; ধাক্কা দেওয়া"
+    bases: { "empujar": "ঠেলা; ধাক্কা দেওয়া" }
     examples:
       "Empujo la puerta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি দরজাটা ঠেলি।"
+        bases: { "Empujo": "ঠেলা; ধাক্কা দেওয়া", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Empujan el coche.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Empujan": "ঠেলা; ধাক্কা দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2918":
     examples:
       "Observo las estrellas.":
         bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Observan el bosque desde la colina.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "desde": "থেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2919":
     examples:
       "Te prometo la verdad.":

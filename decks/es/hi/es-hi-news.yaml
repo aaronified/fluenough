@@ -14,12 +14,12 @@ cards:
       "La noticia es de ayer.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-2053":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "periódico": "अख़बार" }
     examples:
       "Leo el periódico cada mañana.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "periódico": "अख़बार" }
       "El periódico cuesta un euro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "periódico": "अख़बार", "un": "एक" }
   "es-2054":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -38,7 +38,7 @@ cards:
       "La portada es muy grande.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Hay una foto en la portada.":
-        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2057":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -52,7 +52,7 @@ cards:
       "Las elecciones son en mayo.":
         bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "en": "में" }
       "Hay una elección en la ciudad.":
-        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2059":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -71,7 +71,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay una ley nueva.":
-        bases: { "una": "एक" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक" }
       "La ley protege a los trabajadores.":
         bases:
           "La": "(स्त्रीलिंग का आर्टिकल)"
@@ -81,7 +81,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay una crisis en el país.":
-        bases: { "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "La crisis afecta a muchas familias.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर" }
   "es-2063":
@@ -95,14 +95,14 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay huelga de trenes el martes.":
-        bases: { "de": "का", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "de": "का", "el": "(पुल्लिंग का आर्टिकल)" }
       "La huelga dura una semana.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
   "es-2065":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay una manifestación en el centro.":
-        bases: { "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
       "La manifestación es pacífica.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2066":
@@ -120,12 +120,12 @@ cards:
       "El canal de la televisión es nuevo.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2068":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "televisión": "टीवी" }
     examples:
       "Veo la televisión por la noche.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए" }
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "televisión": "टीवी", "por": "के लिए" }
       "La televisión es muy grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "televisión": "टीवी" }
   "es-2069":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -161,7 +161,7 @@ cards:
       "La publicidad es muy cara.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Hay mucha publicidad en la calle.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2074":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -254,7 +254,7 @@ cards:
       "El comunicado dice la verdad.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)", "verdad": "सच" }
       "Hay un comunicado del gobierno.":
-        bases: { "un": "एक" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक" }
   "es-2087":
     examples:
       "Informo de la noticia.":

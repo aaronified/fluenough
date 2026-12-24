@@ -6,4 +6,14 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  slot_name: "व्यक्ति"
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "hablar": "बोलना"
+    "trabajar": "काम करना"
+    "comprar": "ख़रीदना"
+    "cocinar": "पकाना"
+    "llegar": "पहुँचना"
+    "comer": "खाना खाना"
+    "vivir": "रहना; जीना"
+    "escribir": "लिखना"

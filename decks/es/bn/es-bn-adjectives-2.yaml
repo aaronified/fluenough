@@ -16,6 +16,8 @@ cards:
     examples:
       "La habitación es luminosa.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Hay muchas ventanas luminosas.":
+        bases: { "Hay": "থাকা (আছে)" }
   "es-1800":
     examples:
       "El pasillo es muy estrecho.":
@@ -29,11 +31,14 @@ cards:
       "El vecino es muy ruidoso.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1802":
+    native: "অস্বস্তিকর; আরামের নয়"
+    bases: { "incómodo": "অস্বস্তিকর; আরামের নয়" }
     examples:
       "El sofá es incómodo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "incómodo": "অস্বস্তিকর; আরামের নয়" }
       "La silla es incómoda.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "চেয়ারটায় বসে আরাম নেই।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "incómoda": "অস্বস্তিকর; আরামের নয়" }
   "es-1803":
     examples:
       "El piso es moderno.":
@@ -74,7 +79,7 @@ cards:
       "El mueble es de madera.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
       "Hay pocos muebles en la sala.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1810":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -167,12 +172,13 @@ cards:
       "La madera es fuerte.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1823":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "metal": "ধাতু; মেটাল" }
     examples:
       "La silla es de metal.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "চেয়ারটা ধাতুর।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "metal": "ধাতু; মেটাল" }
       "El metal es frío.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "metal": "ধাতু; মেটাল" }
   "es-1824":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:

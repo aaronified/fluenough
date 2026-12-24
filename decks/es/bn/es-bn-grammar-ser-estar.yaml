@@ -3,7 +3,14 @@ id: "es-bn-grammar-ser-estar"
 kind: "layer"
 core: "es-grammar-ser-estar"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "স্প্যানিশে 'হওয়া' আর 'থাকা': ser আর estar"
+description: "'হওয়া'-র জন্য স্প্যানিশে দুটো ক্রিয়া। ser বলে কে বা কী: কে, কী, কোথাকার, কেমন। estar বলে কোথায় আছে আর এখন কেমন আছে। প্রতিটা পুরুষে দুটোরই নিজের রূপ। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "হওয়া আর থাকা: ser আর estar"
+  slot_name: "লোক; মানুষ"
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "ser": "হওয়া: কে বা কী, কোথাকার"
+    "estar": "থাকা: কোথায়, এখন কেমন"

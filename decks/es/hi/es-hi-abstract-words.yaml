@@ -7,10 +7,13 @@ license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-2939":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "igualdad": "बराबरी; समानता" }
     examples:
       "La igualdad es un derecho.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "igualdad": "बराबरी; समानता", "un": "एक" }
+      "Hay igualdad entre hombres y mujeres.":
+        native: "पुरुषों और महिलाओं में बराबरी है।"
+        bases: { "Hay": "होना (मौजूद)", "igualdad": "बराबरी; समानता" }
   "es-2940":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -96,13 +99,15 @@ cards:
   "es-2952":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "Hay consecuencias graves.":
+        bases: { "Hay": "होना (मौजूद)" }
       "Hablamos de consecuencia con mis amigos.":
         bases: { "de": "का", "con": "के साथ" }
   "es-2953":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay una posibilidad de éxito.":
-        bases: { "una": "एक", "de": "का" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "de": "का" }
       "Hablamos de posibilidad con mis amigos.":
         bases: { "de": "का", "con": "के साथ" }
   "es-2954":

@@ -12,7 +12,7 @@ cards:
       "El enfermero me toma la tensión.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "me": "আমাকে; আমার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Hay un enfermero en la clínica.":
-        bases: { "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1939":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -24,7 +24,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El cansancio es normal después del trabajo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "normal": "স্বাভাবিক" }
   "es-1941":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -64,6 +64,8 @@ cards:
   "es-1947":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
+      "Este pastel tiene muchas calorías.":
+        bases: { "Este": "এই" }
       "Cuento las calorías de la comida.":
         bases:
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"

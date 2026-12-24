@@ -3,19 +3,63 @@ id: "es-bn-numbers-big-sentences"
 kind: "layer"
 core: "es-numbers-big-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: বড় সংখ্যা"
+description: "দশক, শতক, হাজার আর প্রথম-দ্বিতীয় দিয়ে আটটা বাক্য, প্রতিটার সঙ্গে যে সংখ্যাগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
-  "es-0554":
-    bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-0555":
+  "es-0553":
+    notes: { "n1": "বয়সের সঙ্গে tener বসে, ser নয়: tiene cincuenta años।" }
+    native: "আমার বাবার বয়স পঞ্চাশ।"
     confusables:
-      "quince": { "why": "quince মানে 'পনেরো'।" }
-  "es-0557":
-    bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-0558":
-    bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-0559":
+      "tres": { "why": "tres মানে তিন, ছোট সংখ্যা; cuarenta মানে চল্লিশ।" }
+      "cinco": { "why": "cinco মানে পাঁচ; cincuenta মানে পঞ্চাশ।" }
+  "es-0554":
+    notes: { "n1": "বিশেষ্যের আগে cien বসে, ciento নয়: cien personas।" }
+    native: "রাস্তায় একশো লোক আছে।"
     bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "mil": { "why": "mil মানে হাজার, একশোর দশ গুণ।" }
+      "doscientos": { "why": "doscientos মানে দুশো, একশোর দ্বিগুণ।" }
+  "es-0555":
+    notes: { "n1": "tengo অনিয়মিত tener-এর 'আমি' রূপ: yo tengo, আমার আছে।" }
+    native: "আজ আমার কাছে পাঁচ ইউরো আছে।"
+    confusables:
+      "cincuenta": { "why": "cincuenta মানে পঞ্চাশ, পাঁচের দশ গুণ।" }
+      "quince": { "why": "quince মানে 'পনেরো'।" }
+  "es-0556":
+    notes: { "n1": "mil-এর বহুবচন নেই, আগে un-ও বসে না: mil personas।" }
+    native: "এখানে হাজার লোক থাকে।"
+    confusables:
+      "millon": { "why": "un millón মানে দশ লাখ, হাজারের হাজার গুণ।" }
+      "cien": { "why": "cien মানে একশো, হাজারের দশ ভাগের এক ভাগ।" }
+  "es-0557":
+    notes:
+      "n1": "পুংলিঙ্গ একবচন বিশেষ্যের আগে primero ছোট হয়ে primer হয়: primer día।"
+    native: "অফিসে আজ আমার প্রথম দিন।"
+    bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "segundo": { "why": "segundo মানে দ্বিতীয়, প্রথমের পরেরটা।" }
+      "dos": { "why": "dos মানে দুই, সংখ্যা, ক্রম নয়।" }
+  "es-0558":
+    notes: { "n1": "segundo মেলে স্ত্রীলিঙ্গ reunión-এর সঙ্গে, তাই segunda।" }
+    native: "দ্বিতীয় মিটিংটা আজ।"
+    bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "primero": { "why": "primero মানে প্রথম, দ্বিতীয়র আগে।" }
+      "dos": { "why": "dos মানে দুই, গোনার সংখ্যা, ক্রম নয়।" }
+  "es-0559":
+    notes: { "n1": "একুশ থেকে উনতিরিশ পর্যন্ত সংখ্যা এক শব্দে লেখে: veintidós।" }
+    native: "অফিসে বাইশজন আছে।"
+    bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "veintiuno": { "why": "veintiuno মানে একুশ, এক কম।" }
+      "veinte": { "why": "veinte মানে কুড়ি, দুই কম।" }
   "es-0560":
+    notes:
+      "n1": "cien একা বা বিশেষ্যের আগে বসে; 101 থেকে 199 পর্যন্ত ciento: ciento uno।"
+    native: "একশো একটা বড় সংখ্যা।"
     bases: { "un": "একটা" }
+    confusables:
+      "treinta": { "why": "treinta মানে 'তিরিশ', 'একশো' নয়।" }
+      "mil": { "why": "mil মানে হাজার, আরও বড় সংখ্যা।" }

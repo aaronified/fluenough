@@ -26,12 +26,13 @@ cards:
       "Mi cuarto tiene una cama.":
         bases: { "una": "একটা" }
   "es-0805":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "baño": "বাথরুম" }
     examples:
       "El baño es pequeño.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বাথরুমটা ছোট।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "baño": "বাথরুম" }
       "Hay un baño en el piso.":
-        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "baño": "বাথরুম", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0806":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -127,6 +128,7 @@ cards:
       "El suelo está limpio.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "El suelo está sucio.":
+        native: "মেঝেটা নোংরা।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0820":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
@@ -166,6 +168,7 @@ cards:
   "es-0825":
     examples:
       "Alquilo un piso.":
-        bases: { "un": "একটা" }
+        bases: { "Alquilo": "ভাড়া নেওয়া বা দেওয়া", "un": "একটা" }
       "Alquilamos una casa.":
-        bases: { "una": "একটা" }
+        native: "আমরা একটা বাড়ি ভাড়া নিই।"
+        bases: { "Alquilamos": "ভাড়া নেওয়া বা দেওয়া", "una": "একটা" }

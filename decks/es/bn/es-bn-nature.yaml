@@ -10,7 +10,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay un árbol grande en el parque.":
-        bases: { "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Las hojas del árbol son verdes.":
         bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1749":
@@ -19,7 +19,7 @@ cards:
       "Paseamos por el bosque.":
         bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "En el bosque hay muchos pájaros.":
-        bases: { "En": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "En": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)" }
   "es-1750":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -28,26 +28,26 @@ cards:
       "Subimos a la montaña.":
         bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1751":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "río": "নদী" }
     examples:
       "El río pasa por la ciudad.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "río": "নদী", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Nadamos en el río.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "río": "নদী" }
   "es-1752":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "lago": "হ্রদ; লেক" }
     examples:
       "El lago está muy tranquilo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "lago": "হ্রদ; লেক" }
       "Hay peces en el lago.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "lago": "হ্রদ; লেক" }
   "es-1753":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El mar es azul.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Vemos el mar desde la ventana.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "desde": "থেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1754":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -75,7 +75,7 @@ cards:
       "La selva es húmeda.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Hay animales en la selva.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1758":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -106,7 +106,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay una piedra en el camino.":
-        bases: { "una": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "La piedra es gris.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1763":
@@ -121,6 +121,8 @@ cards:
     examples:
       "La luna brilla de noche.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+      "Hay luna llena.":
+        bases: { "Hay": "থাকা (আছে)" }
   "es-1765":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -133,6 +135,8 @@ cards:
     examples:
       "Veo un relámpago.":
         bases: { "un": "একটা" }
+      "Hay relámpagos y truenos.":
+        bases: { "Hay": "থাকা (আছে)" }
   "es-1767":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -153,7 +157,7 @@ cards:
       "La hierba está mojada.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Hay mucha hierba en el campo.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1770":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -226,7 +230,7 @@ cards:
       "El paisaje es precioso.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Miro el paisaje desde el tren.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "desde": "থেকে" }
   "es-1780":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -242,15 +246,23 @@ cards:
       "Visitamos un volcán.":
         bases: { "un": "একটা" }
   "es-1782":
+    native: "পাহাড়ি"
+    bases: { "montañoso": "পাহাড়ি" }
     examples:
       "Es un país montañoso.":
-        bases: { "un": "একটা" }
+        native: "এটা একটা পাহাড়ি দেশ।"
+        bases: { "un": "একটা", "montañoso": "পাহাড়ি" }
       "El norte es montañoso.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "montañoso": "পাহাড়ি" }
   "es-1783":
+    native: "ক্রান্তীয়"
+    bases: { "tropical": "ক্রান্তীয়" }
     examples:
       "El clima es tropical.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "tropical": "ক্রান্তীয়" }
+      "Hace calor tropical.":
+        native: "ক্রান্তীয় দেশের মতো গরম।"
+        bases: { "tropical": "ক্রান্তীয়" }
   "es-1784":
     examples:
       "Siembran maíz en la pradera.":

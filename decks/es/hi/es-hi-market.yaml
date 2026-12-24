@@ -3,146 +3,255 @@ id: "es-hi-market"
 kind: "layer"
 core: "es-market"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "बाज़ार"
+description: "बाज़ार और उसके स्टॉल: फल-सब्ज़ी, दाम और ऑफ़र, बेचने वाला और दुकान, और दाम होना और बदलना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0567":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बाज़ार"
+    notes:
+      "n1": "el mercado यानी बाज़ार, जहाँ स्टॉलों से लोग खाने की चीज़ें ख़रीदते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mercado": "बाज़ार" }
     examples:
       "El mercado está en la ciudad.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बाज़ार शहर में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "mercado": "बाज़ार", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Compro pan en el mercado.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बाज़ार से ब्रेड ख़रीदता हूँ।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "mercado": "बाज़ार" }
   "es-0568":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "फल"
+    notes:
+      "n1": "fruta यानी फल। एक फल una fruta है; सेब और नाशपाती frutas हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "fruta": "फल" }
     examples:
       "La fruta es buena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "फल अच्छे हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "fruta": "फल" }
       "Compro fruta en el mercado.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बाज़ार से फल ख़रीदता हूँ।"
+        bases: { "fruta": "फल", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0569":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सेब"
+    notes: { "n1": "manzana यानी सेब। बहुवचन manzanas।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "manzana": "सेब" }
     examples:
       "Compro una manzana.":
-        bases: { "una": "एक" }
+        native: "मैं एक सेब ख़रीदता हूँ।"
+        bases: { "una": "एक", "manzana": "सेब" }
       "Las manzanas son buenas.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "सेब अच्छे हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "manzanas": "सेब" }
   "es-0570":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "संतरा"
+    notes: { "n1": "naranja यानी संतरा, फल। नारंगी रंग के लिए भी यही शब्द है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "naranja": "संतरा" }
     examples:
       "Compro una naranja.":
-        bases: { "una": "एक" }
+        native: "मैं एक संतरा ख़रीदता हूँ।"
+        bases: { "una": "एक", "naranja": "संतरा" }
       "La naranja es buena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "संतरा अच्छा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "naranja": "संतरा" }
   "es-0571":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "नाशपाती"
+    notes: { "n1": "pera यानी नाशपाती। बहुवचन peras।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pera": "नाशपाती" }
     examples:
       "Ana compra una pera.":
-        bases: { "una": "एक" }
+        native: "एना एक नाशपाती ख़रीदती है।"
+        bases: { "Ana": "एना", "una": "एक", "pera": "नाशपाती" }
       "La pera es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "नाशपाती बड़ी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "pera": "नाशपाती" }
   "es-0572":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "स्ट्रॉबेरी"
+    notes: { "n1": "fresa यानी स्ट्रॉबेरी। बहुवचन fresas।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "fresa": "स्ट्रॉबेरी" }
     examples:
+      "Compro fresas.":
+        native: "मैं स्ट्रॉबेरी ख़रीदता हूँ।"
+        bases: { "fresas": "स्ट्रॉबेरी" }
       "Las fresas son buenas.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "स्ट्रॉबेरी अच्छी हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "fresas": "स्ट्रॉबेरी" }
   "es-0573":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "केला"
+    notes:
+      "n1": "plátano यानी केला। कुछ देशों में सब्ज़ी वाले कच्चे केले को भी कहते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "plátano": "केला" }
     examples:
+      "Compro dos plátanos.":
+        native: "मैं दो केले ख़रीदता हूँ।"
+        bases: { "plátanos": "केला" }
       "El plátano es bueno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "केला अच्छा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "plátano": "केला" }
   "es-0574":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "टमाटर"
+    notes: { "n1": "tomate यानी टमाटर। पुल्लिंग शब्द है: el tomate।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "tomate": "टमाटर" }
     examples:
       "Compro un kilo de tomates.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मैं एक किलो टमाटर ख़रीदता हूँ।"
+        bases: { "un": "एक", "de": "का", "tomates": "टमाटर" }
       "El tomate es rico.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "टमाटर स्वादिष्ट है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "tomate": "टमाटर" }
   "es-0575":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "प्याज़"
+    notes: { "n1": "cebolla यानी प्याज़। बहुत-से पकवानों में पड़ता है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cebolla": "प्याज़" }
     examples:
       "Necesito una cebolla.":
-        bases: { "una": "एक" }
+        native: "मुझे एक प्याज़ चाहिए।"
+        bases: { "una": "एक", "cebolla": "प्याज़" }
       "La cebolla es pequeña.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "प्याज़ छोटा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cebolla": "प्याज़" }
   "es-0576":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "आलू"
+    notes:
+      "n1": "patata यानी आलू। स्पेन में patata कहते हैं, लैटिन अमेरिका में papa।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "patata": "आलू" }
     examples:
+      "Compro patatas.":
+        native: "मैं आलू ख़रीदता हूँ।"
+        bases: { "patatas": "आलू" }
       "La patata es barata.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "आलू सस्ता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "patata": "आलू" }
   "es-0577":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "गाजर"
+    notes: { "n1": "zanahoria यानी गाजर। बहुवचन zanahorias।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "zanahoria": "गाजर" }
     examples:
+      "Mi madre compra zanahorias.":
+        native: "मेरी माँ गाजर ख़रीदती हैं।"
+        bases: { "zanahorias": "गाजर" }
       "La zanahoria es larga.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "गाजर लंबी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "zanahoria": "गाजर" }
   "es-0578":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "लेट्यूस; सलाद पत्ता"
+    notes: { "n1": "lechuga यानी सलाद का पत्ता, लेट्यूस।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "lechuga": "लेट्यूस; सलाद पत्ता" }
     examples:
       "Compro una lechuga.":
-        bases: { "una": "एक" }
+        native: "मैं एक लेट्यूस ख़रीदता हूँ।"
+        bases: { "una": "एक", "lechuga": "लेट्यूस; सलाद पत्ता" }
       "La lechuga es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "लेट्यूस बड़ा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "lechuga": "लेट्यूस; सलाद पत्ता" }
   "es-0579":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सब्ज़ी"
+    notes: { "n1": "verdura यानी सब्ज़ियाँ; एक सब्ज़ी una verdura है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "verdura": "सब्ज़ी" }
     examples:
       "Compro verdura en el mercado.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बाज़ार से सब्ज़ी ख़रीदता हूँ।"
+        bases: { "verdura": "सब्ज़ी", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "La verdura es buena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सब्ज़ी अच्छी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "verdura": "सब्ज़ी" }
   "es-0580":
+    native: "दाम"
+    notes: { "n1": "precio यानी दाम। दाम पूछने के लिए ¿Cuál es el precio? कहिए।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "precio": "दाम" }
     examples:
       "El precio es bajo.":
+        native: "दाम कम है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "precio": "दाम" }
       "¿Cuál es el precio?":
+        native: "दाम क्या है?"
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "precio": "दाम" }
   "es-0581":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "स्टॉल"
+    notes: { "n1": "puesto यानी बाज़ार का स्टॉल, खुले में लगी छोटी दुकान।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "puesto": "स्टॉल" }
     examples:
       "El puesto de fruta está aquí.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "फलों का स्टॉल यहाँ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "puesto": "स्टॉल", "de": "का" }
       "Compro pan en el puesto.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं स्टॉल से ब्रेड ख़रीदता हूँ।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "puesto": "स्टॉल" }
   "es-0582":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बेचने वाला"
+    notes: { "n1": "vendedor यानी बेचने वाला आदमी। स्त्रीलिंग la vendedora।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "vendedor": "बेचने वाला" }
     examples:
       "El vendedor es simpático.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बेचने वाला मिलनसार है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vendedor": "बेचने वाला" }
       "El vendedor vende fruta.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बेचने वाला फल बेचता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vendedor": "बेचने वाला" }
   "es-0583":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बेचने वाली"
+    notes: { "n1": "vendedora यानी बेचने वाली औरत।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "vendedora": "बेचने वाली" }
     examples:
       "La vendedora es simpática.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बेचने वाली मिलनसार है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vendedora": "बेचने वाली" }
       "La vendedora vende pan.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बेचने वाली ब्रेड बेचती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vendedora": "बेचने वाली" }
   "es-0584":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "दुकान"
+    notes: { "n1": "tienda यानी दुकान, जहाँ से चीज़ें ख़रीदते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tienda": "दुकान" }
     examples:
       "La tienda está en una calle grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "una": "एक" }
+        native: "दुकान एक बड़ी सड़क पर है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tienda": "दुकान", "en": "में", "una": "एक" }
       "Compro pan en la tienda.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं दुकान से ब्रेड ख़रीदता हूँ।"
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "tienda": "दुकान" }
   "es-0585":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ऑफ़र; ख़ास दाम"
+    notes:
+      "n1": "oferta यानी ऑफ़र, कम किया हुआ ख़ास दाम। en oferta यानी ऑफ़र में।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "oferta": "ऑफ़र" }
     examples:
       "Hay una oferta hoy.":
-        bases: { "Hay": "होना (मौजूद)", "una": "एक" }
+        native: "आज ऑफ़र है।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "oferta": "ऑफ़र" }
       "La fruta está en oferta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "फलों पर ऑफ़र है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "oferta": "ऑफ़र" }
   "es-0586":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "खुल्ले पैसे; बाक़ी पैसे"
+    notes: { "n1": "cambio यानी पैसे देने के बाद वापस मिलने वाले खुल्ले।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cambio": "खुल्ले पैसे; बाक़ी पैसे" }
     examples:
+      "No tengo cambio.":
+        native: "मेरे पास खुल्ले नहीं हैं।"
+        bases: { "cambio": "खुल्ले पैसे; बाक़ी पैसे" }
       "Necesito el cambio.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे बाक़ी पैसे चाहिए।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "cambio": "खुल्ले पैसे; बाक़ी पैसे" }
   "es-0587":
+    native: "(दाम) होना; क़ीमत होना"
+    notes:
+      "n1": "costar यानी दाम होना। मूल बदलता है: cuesta, cuestan। दाम पूछने के लिए ¿Cuánto cuesta? कहिए।"
     examples:
       "¿Cuánto cuesta el pan?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "ब्रेड कितने की है?"
+        bases: { "cuesta": "दाम होना", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Esta manzana cuesta poco.":
+        native: "यह सेब सस्ता है।"
+        bases: { "Esta": "यह", "cuesta": "दाम होना" }
   "es-0588":
+    native: "बदलना"
+    notes:
+      "n1": "cambiar यानी बदलना: पैसे खुल्ले कराना, या एक चीज़ देकर दूसरी लेना। यह -ar वाली नियमित क्रिया है।"
     examples:
       "Necesito cambiar el dinero.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे पैसे बदलवाने हैं।"
+        bases: { "cambiar": "बदलना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Él cambia dinero en la tienda.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वह दुकान में पैसे बदलवाता है।"
+        bases: { "cambia": "बदलना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }

@@ -3,7 +3,21 @@ id: "es-hi-grammar-imperatives"
 kind: "layer"
 core: "es-grammar-imperatives"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "स्पेनिश में आदेश"
+description: "दोस्त (tú) को दिया आदेश él/ella के वर्तमान जैसा ही होता है: habla, come, vive। मना करने के लिए no और उलटे स्वर वाला tú रूप: no hables, no comas। usted को आदेश subjunctive रूप से देते हैं: hable, coma। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "आदेश: tú, tú को मनाही, और usted"
+  slot_name: "आदेश"
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "hablar": "बोलना"
+    "mirar": "देखना"
+    "escuchar": "सुनना"
+    "comer": "खाना खाना"
+    "beber": "पीना"
+    "leer": "पढ़ना"
+    "vivir": "रहना; जीना"
+    "escribir": "लिखना"
+    "abrir": "खोलना"

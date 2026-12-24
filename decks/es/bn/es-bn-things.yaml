@@ -8,6 +8,9 @@ tags: ["unreviewed"]
 cards:
   "es-1165":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "¿Qué es este objeto?":
+        bases: { "este": "এই" }
   "es-1166":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -16,10 +19,12 @@ cards:
       "Es una cosa pequeña.":
         bases: { "una": "একটা" }
   "es-1167":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "maleta": "সুটকেস" }
     examples:
+      "Mi maleta es grande.":
+        bases: { "maleta": "সুটকেস" }
       "Necesito una maleta más grande.":
-        bases: { "una": "একটা" }
+        bases: { "una": "একটা", "maleta": "সুটকেস" }
   "es-1168":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -71,6 +76,8 @@ cards:
   "es-1176":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
+      "La toalla está húmeda.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Necesito una toalla limpia.":
         bases: { "una": "একটা" }
   "es-1177":
@@ -83,13 +90,17 @@ cards:
   "es-1178":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
+      "La bombilla no funciona.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Cambia la bombilla, por favor.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য", "favor": "অনুগ্রহ" }
   "es-1179":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Como la sopa con una cuchara.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "una": "একটা" }
+      "La cuchara está sucia.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1180":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -101,7 +112,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Corta el pan con el cuchillo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "Corta": "কাটা" }
       "El cuchillo está en la mesa.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1182":
@@ -115,7 +126,7 @@ cards:
       "¿Dónde está el mando?":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Dame el mando, por favor.":
-        bases: { "Dame": "দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Dame": "দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য", "favor": "অনুগ্রহ" }
   "es-1184":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -125,7 +136,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La pantalla del móvil es grande.":
-        bases: { "del": "-এর, -র (de + el)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
       "Mira la pantalla.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1186":
@@ -141,7 +152,7 @@ cards:
       "Barro el suelo con la escoba.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La escoba está detrás de la puerta.":
-        bases: { "de": "-এর, -র" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-1188":
     examples:
       "Guardo las cosas en la caja.":
@@ -172,7 +183,7 @@ cards:
   "es-1192":
     examples:
       "Cargo el móvil por la noche.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "¿Cargas el ordenador?":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1193":
@@ -181,6 +192,10 @@ cards:
         bases: { "Me": "আমাকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Te presto mi bolígrafo.":
         bases: { "Te": "(তুমি) নিজেকে" }
+  "es-1196":
+    examples:
+      "La pantalla está rota.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1197":
     examples:
       "Es útil tener una cámara.":
@@ -202,6 +217,8 @@ cards:
     examples:
       "Duermo con dos almohadas.":
         bases: { "con": "সঙ্গে" }
+      "Esta almohada es muy blanda.":
+        bases: { "Esta": "এই" }
   "es-4740":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -226,3 +243,5 @@ cards:
     examples:
       "El colchón es muy cómodo.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Este colchón es nuevo.":
+        bases: { "Este": "এই" }

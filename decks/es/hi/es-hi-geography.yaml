@@ -31,7 +31,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay una frontera entre Francia y España.":
-        bases: { "una": "एक" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक" }
       "Cruzamos la frontera en coche.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
   "es-1899":
@@ -100,9 +100,14 @@ cards:
       "Viajo a Europa en verano.":
         bases: { "a": "को; (किसी जगह) की ओर", "en": "में" }
   "es-1909":
+    native: "अमेरिका महाद्वीप"
+    bases: { "América": "अमेरिका महाद्वीप" }
     examples:
+      "América es muy grande.":
+        native: "अमेरिका महाद्वीप बहुत बड़ा है।"
+        bases: { "América": "अमेरिका महाद्वीप" }
       "Muchos países de América hablan español.":
-        bases: { "de": "का" }
+        bases: { "de": "का", "América": "अमेरिका महाद्वीप" }
   "es-1910":
     examples:
       "Vivo en España.":
@@ -158,7 +163,7 @@ cards:
       "Madrid es una ciudad grande.":
         bases: { "Madrid": "मैड्रिड", "una": "एक" }
       "Vivo en Madrid desde hace un año.":
-        bases: { "en": "में", "Madrid": "मैड्रिड", "un": "एक" }
+        bases: { "en": "में", "Madrid": "मैड्रिड", "desde": "से", "un": "एक" }
   "es-1920":
     examples:
       "Barcelona está en la costa.":

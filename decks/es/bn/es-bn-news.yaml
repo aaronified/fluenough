@@ -14,12 +14,12 @@ cards:
       "La noticia es de ayer.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-2053":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "periódico": "খবরের কাগজ" }
     examples:
       "Leo el periódico cada mañana.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "periódico": "খবরের কাগজ" }
       "El periódico cuesta un euro.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "periódico": "খবরের কাগজ", "un": "একটা" }
   "es-2054":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -38,7 +38,7 @@ cards:
       "La portada es muy grande.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Hay una foto en la portada.":
-        bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2057":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -52,7 +52,7 @@ cards:
       "Las elecciones son en mayo.":
         bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে" }
       "Hay una elección en la ciudad.":
-        bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2059":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -71,7 +71,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay una ley nueva.":
-        bases: { "una": "একটা" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা" }
       "La ley protege a los trabajadores.":
         bases:
           "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
@@ -81,7 +81,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay una crisis en el país.":
-        bases: { "una": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "La crisis afecta a muchas familias.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "a": "-কে; (কোথাও) দিকে" }
   "es-2063":
@@ -95,14 +95,19 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay huelga de trenes el martes.":
-        bases: { "de": "-এর, -র", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "de": "-এর, -র", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "La huelga dura una semana.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "una": "একটা" }
   "es-2065":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Hay una manifestación en el centro.":
-        bases: { "una": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা" }
+        bases:
+          "Hay": "থাকা (আছে)"
+          "una": "একটা"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "centro": "সেন্টার; মাঝের এলাকা"
       "La manifestación es pacífica.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2066":
@@ -120,12 +125,12 @@ cards:
       "El canal de la televisión es nuevo.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2068":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "televisión": "টিভি" }
     examples:
       "Veo la televisión por la noche.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য" }
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "televisión": "টিভি", "por": "জন্য" }
       "La televisión es muy grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "televisión": "টিভি" }
   "es-2069":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -161,7 +166,7 @@ cards:
       "La publicidad es muy cara.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Hay mucha publicidad en la calle.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2074":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -254,7 +259,7 @@ cards:
       "El comunicado dice la verdad.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdad": "সত্যি" }
       "Hay un comunicado del gobierno.":
-        bases: { "un": "একটা" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা" }
   "es-2087":
     examples:
       "Informo de la noticia.":

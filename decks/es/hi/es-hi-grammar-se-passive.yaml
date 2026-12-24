@@ -6,4 +6,10 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "vender": "बेचना"
+    "abrir": "खोलना"
+    "hablar": "बोलना"
+    "escribir": "लिखना"
+    "cerrar": "बंद करना"

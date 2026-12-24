@@ -3,22 +3,85 @@ id: "es-hi-quantities-sentences"
 kind: "layer"
 core: "es-quantities-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: मात्रा"
+description: "मात्रा के शब्दों वाले दस वाक्य, हर एक के साथ वह शब्द जिससे सबसे ज़्यादा गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0388":
-    bases: { "un": "एक", "de": "का" }
+    notes:
+      "n1": "माप की इकाई और चीज़ के बीच de आता है: un kilo de manzanas, एक किलो सेब।"
+    native: "मैं एक किलो सेब ख़रीदता हूँ, लेकिन मुझे और कुछ नहीं चाहिए।"
+    bases: { "un": "एक", "de": "का", "manzanas": "सेब" }
+    confusables:
+      "algo": { "why": "algo यानी कुछ; यहाँ सही शब्द nada है।" }
+      "bastante": { "why": "bastante यानी 'काफ़ी', 'कुछ नहीं' नहीं।" }
   "es-0389":
-    bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes:
+      "n1": "poco अपनी संज्ञा से मिलता है: poca agua, agua के लिए स्त्रीलिंग।"
+    native: "बोतल में बहुत कम पानी है।"
+    bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "mucho": { "why": "mucho यानी बहुत, poca का उलटा।" }
+      "demasiado": { "why": "demasiado यानी 'ज़रूरत से ज़्यादा', 'बहुत कम' नहीं।" }
   "es-0390":
+    notes:
+      "n1": "tener que के बाद क्रिया का मूल रूप, मतलब करना पड़ना: tengo que pesar, मुझे तौलना है।"
+    native: "मुझे पैकेट तौलना है।"
     bases: { "que": "कि", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "comprar": { "why": "comprar यानी ख़रीदना: यहाँ पैकेट तौला जा रहा है।" }
+      "lata": { "why": "lata यानी 'टिन का डिब्बा', 'पैकेट' नहीं।" }
   "es-0391":
+    notes:
+      "n1": "cada कभी नहीं बदलता और एकवचन संज्ञा से पहले आता है: cada día, हर दिन।"
+    native: "मैं हर दिन दो लीटर पानी पीता हूँ।"
     bases: { "de": "का" }
+    confusables:
+      "medio": { "why": "medio यानी 'आधा', 'दो लीटर' नहीं।" }
+      "docena": { "why": "una docena यानी 'एक दर्जन', 'दो लीटर' नहीं।" }
   "es-0392":
-    bases: { "un": "एक", "de": "का" }
+    notes:
+      "n1": "माप और चीज़ के बीच de आता है: un litro de leche, एक लीटर दूध।"
+    native: "हम बारह अंडे और एक लीटर दूध ख़रीदते हैं।"
+    bases: { "huevos": "अंडा", "un": "एक", "de": "का" }
+    confusables:
+      "docena": { "why": "una docena यानी एक दर्जन; doce संख्या बारह है।" }
+      "entero": { "why": "entero यानी पूरा, कोई संख्या नहीं।" }
+  "es-0393":
+    notes: { "n1": "casi नहीं बदलता, और vacía स्त्रीलिंग botella से मिलता है।" }
+    native: "यह बोतल लगभग ख़ाली है।"
+    bases: { "Esta": "यह", "vacía": "ख़ाली" }
+    confusables:
+      "llena": { "why": "llena यानी भरी हुई, vacía का उलटा।" }
+      "bolsa": { "why": "bolsa यानी 'थैला', 'बोतल' नहीं।" }
   "es-0394":
-    bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "para": "के लिए" }
+    notes: { "n1": "de और el मिलकर del बनते हैं: la mitad del pastel, आधा केक।" }
+    native: "आधा केक तुम्हारे लिए है।"
+    bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का (de + el)", "pastel": "केक", "para": "के लिए", "ti": "तुम" }
+    confusables:
+      "entero": { "why": "entero यानी पूरा: पूरा केक, आधा नहीं।" }
+      "doble": { "why": "doble यानी 'दुगुना', 'आधा' नहीं।" }
   "es-0395":
-    bases: { "un": "एक", "de": "का", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+    notes:
+      "n1": "hay यानी 'है' या 'हैं', और वर्तमान में नहीं बदलता: hay un montón de gente, बहुत सारे लोग हैं।"
+    native: "पार्क में बहुत सारे लोग हैं।"
+    bases: { "Hay": "होना (मौजूद)", "un": "एक", "de": "का", "gente": "लोग; व्यक्ति", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "algo": { "why": "algo यानी 'कुछ', 'बहुत सारा' नहीं।" }
+      "nada": { "why": "nada यानी कुछ नहीं, 'बहुत सारा' का उलटा।" }
   "es-0396":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    notes:
+      "n1": "de और el मिलकर del बनते हैं, de el नहीं: el resto del pan, बाक़ी ब्रेड।"
+    native: "बाक़ी ब्रेड का वज़न कितना है?"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "del": "का (de + el)" }
+    confusables:
+      "mucho": { "why": "mucho यानी बहुत; यहाँ सवाल मात्रा पूछता है।" }
+      "todo": { "why": "todo यानी 'सारा', 'बाक़ी' नहीं।" }
+  "es-0397":
+    notes:
+      "n1": "पुल्लिंग संज्ञा से पहले uno बदलकर un होता है: un paquete। अकेला हो या no के बाद, तो uno ही रहता है।"
+    native: "मुझे कई पैकेट चाहिए, एक नहीं।"
+    confusables:
+      "suficiente": { "why": "suficiente यानी काफ़ी, 'कई' नहीं।" }
+      "mas": { "why": "más यानी 'ज़्यादा', 'कई' नहीं।" }

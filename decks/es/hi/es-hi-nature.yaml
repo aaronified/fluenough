@@ -10,7 +10,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Hay un árbol grande en el parque.":
-        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Las hojas del árbol son verdes.":
         bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
   "es-1749":
@@ -19,7 +19,7 @@ cards:
       "Paseamos por el bosque.":
         bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
       "En el bosque hay muchos pájaros.":
-        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
   "es-1750":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -28,26 +28,26 @@ cards:
       "Subimos a la montaña.":
         bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1751":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "río": "नदी" }
     examples:
       "El río pasa por la ciudad.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "río": "नदी", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Nadamos en el río.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "río": "नदी" }
   "es-1752":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "lago": "झील" }
     examples:
       "El lago está muy tranquilo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "lago": "झील" }
       "Hay peces en el lago.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "lago": "झील" }
   "es-1753":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El mar es azul.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Vemos el mar desde la ventana.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "desde": "से", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1754":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -75,7 +75,7 @@ cards:
       "La selva es húmeda.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Hay animales en la selva.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1758":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -106,7 +106,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hay una piedra en el camino.":
-        bases: { "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "La piedra es gris.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1763":
@@ -121,6 +121,8 @@ cards:
     examples:
       "La luna brilla de noche.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+      "Hay luna llena.":
+        bases: { "Hay": "होना (मौजूद)" }
   "es-1765":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -133,6 +135,8 @@ cards:
     examples:
       "Veo un relámpago.":
         bases: { "un": "एक" }
+      "Hay relámpagos y truenos.":
+        bases: { "Hay": "होना (मौजूद)" }
   "es-1767":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -153,7 +157,7 @@ cards:
       "La hierba está mojada.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Hay mucha hierba en el campo.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1770":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -223,7 +227,7 @@ cards:
       "El paisaje es precioso.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Miro el paisaje desde el tren.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "desde": "से" }
   "es-1780":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -239,15 +243,23 @@ cards:
       "Visitamos un volcán.":
         bases: { "un": "एक" }
   "es-1782":
+    native: "पहाड़ी"
+    bases: { "montañoso": "पहाड़ी" }
     examples:
       "Es un país montañoso.":
-        bases: { "un": "एक" }
+        native: "यह एक पहाड़ी देश है।"
+        bases: { "un": "एक", "montañoso": "पहाड़ी" }
       "El norte es montañoso.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "montañoso": "पहाड़ी" }
   "es-1783":
+    native: "उष्णकटिबंधीय"
+    bases: { "tropical": "उष्णकटिबंधीय" }
     examples:
       "El clima es tropical.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "tropical": "उष्णकटिबंधीय" }
+      "Hace calor tropical.":
+        native: "उष्णकटिबंध जैसी गरमी है।"
+        bases: { "tropical": "उष्णकटिबंधीय" }
   "es-1784":
     examples:
       "Siembran maíz en la pradera.":

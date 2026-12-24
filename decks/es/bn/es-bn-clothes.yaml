@@ -10,6 +10,12 @@ cards:
     examples:
       "Ana lleva una camisa roja.":
         bases: { "Ana": "আনা", "una": "একটা" }
+  "es-1008":
+    examples:
+      "Mi bolsa es azul.":
+        bases: { "bolsa": "ব্যাগ" }
+      "El cielo es azul hoy.":
+        bases: { "cielo": "আকাশ" }
   "es-1009":
     examples:
       "Ana tiene un vestido verde.":
@@ -17,9 +23,11 @@ cards:
   "es-1010":
     examples:
       "La camisa amarilla es de Luis.":
-        bases: { "de": "-এর, -র", "Luis": "লুইস" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Luis": "লুইস" }
   "es-1012":
     examples:
+      "La camiseta blanca es bonita.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El papel es blanco.":
         bases: { "papel": "কাগজ" }
   "es-1013":
@@ -27,36 +35,45 @@ cards:
       "Los zapatos grises son caros.":
         bases: { "caros": "দামি" }
       "Hoy el cielo está gris.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
   "es-1014":
+    native: "বাদামি"
     examples:
       "Llevo un abrigo marrón.":
-        bases: { "un": "একটা" }
+        bases: { "un": "একটা", "marrón": "বাদামি" }
+      "La mesa es marrón.":
+        native: "টেবিলটা বাদামি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "marrón": "বাদামি" }
   "es-1015":
+    native: "কমলালেবু"
     examples:
       "Me gusta la falda naranja.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "naranja": "কমলালেবু" }
+      "La blusa naranja es muy bonita.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "naranja": "কমলালেবু" }
   "es-1016":
     examples:
       "Mi color favorito es el morado.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1027":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ropa": "জামাকাপড়" }
     examples:
       "Compro ropa en la tienda.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "ropa": "জামাকাপড়", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La ropa es cara.":
-        bases: { "cara": "দামি" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ropa": "জামাকাপড়", "cara": "দামি" }
   "es-1017":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "camisa": "শার্ট; জামা" }
     examples:
+      "Esta camisa es muy grande.":
+        bases: { "camisa": "শার্ট; জামা" }
       "Necesito una camisa nueva.":
-        bases: { "una": "একটা" }
+        bases: { "una": "একটা", "camisa": "শার্ট; জামা", "nueva": "নতুন" }
   "es-1021":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La camiseta de Ana es azul.":
-        bases: { "de": "-এর, -র", "Ana": "আনা" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Ana": "আনা" }
       "Llevo una camiseta de algodón.":
         bases: { "una": "একটা" }
   "es-1019":
@@ -67,12 +84,12 @@ cards:
       "Los pantalones están en el armario.":
         bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1024":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "falda": "স্কার্ট" }
     examples:
       "Ana lleva una falda larga.":
-        bases: { "Ana": "আনা", "una": "একটা" }
+        bases: { "Ana": "আনা", "una": "একটা", "falda": "স্কার্ট", "larga": "লম্বা" }
       "La falda roja es de mi hermana.":
-        bases: { "de": "-এর, -র", "hermana": "বোন" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "falda": "স্কার্ট", "de": "-এর, -র", "hermana": "বোন" }
   "es-1018":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -82,7 +99,9 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Llevo una chaqueta porque hace frío.":
-        bases: { "una": "একটা" }
+        bases: { "una": "একটা", "porque": "কারণ" }
+      "Esta chaqueta es cómoda.":
+        bases: { "cómoda": "আরামদায়ক" }
   "es-1023":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -98,6 +117,8 @@ cards:
   "es-1025":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
+      "La blusa cuesta veinte euros.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Compro una blusa en la tienda.":
         bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1022":
@@ -106,14 +127,14 @@ cards:
       "Mis zapatos son negros.":
         bases: { "zapatos": "জুতো" }
       "Necesito unos zapatos nuevos.":
-        bases: { "zapatos": "জুতো" }
+        bases: { "zapatos": "জুতো", "nuevos": "নতুন" }
   "es-1029":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Las botas son para el invierno.":
         bases: { "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Ana lleva botas marrones.":
-        bases: { "Ana": "আনা" }
+        bases: { "Ana": "আনা", "marrones": "বাদামি" }
   "es-1030":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -130,7 +151,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La bufanda es de lana.":
-        bases: { "de": "-এর, -র" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-1033":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -150,7 +171,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Tengo la talla pequeña.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pequeña": "ছোট" }
   "es-1037":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -158,6 +179,9 @@ cards:
         bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1038":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La moda cambia cada año.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1026":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -166,13 +190,15 @@ cards:
   "es-1039":
     examples:
       "Me pongo el abrigo porque hace frío.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "porque": "কারণ" }
       "¿Te pones la bufanda?":
         bases: { "Te": "(তুমি) নিজেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1040":
     examples:
       "Me pruebo la falda antes de comprarla.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "¿Puedo probarme esta blusa?":
+        bases: { "esta": "এই" }
   "es-1041":
     examples:
       "Esta chaqueta me queda bien.":

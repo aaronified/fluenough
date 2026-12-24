@@ -3,138 +3,285 @@ id: "es-hi-core-100"
 kind: "layer"
 core: "es-core-100"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "स्पेनिश के मुख्य शब्द"
+description: "सबसे ज़्यादा काम आने वाली स्पेनिश संज्ञाएँ, क्रियाएँ, विशेषण और शिष्टाचार की बातें। यह शुरुआत है, पूरा कोर्स नहीं।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0001":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    notes:
+      "n1": "hombre पुल्लिंग है, इसलिए el लेता है। -o पर ख़त्म होने वाली ज़्यादातर संज्ञाएँ पुल्लिंग होती हैं।"
+    native: "आदमी"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "hombre": "आदमी" }
     examples:
       "El hombre está herido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "आदमी घायल है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "herido": "घायल", "hombre": "आदमी" }
       "Es un hombre atractivo.":
-        bases: { "un": "एक" }
+        native: "वह आकर्षक आदमी है।"
+        bases: { "un": "एक", "atractivo": "आकर्षक", "hombre": "आदमी" }
   "es-0002":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes:
+      "n1": "mujer स्त्रीलिंग है, इसलिए la लेता है, हालाँकि -er पर ख़त्म होता है।"
+    native: "औरत; महिला"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mujer": "औरत; महिला" }
+    examples:
+      "Hay igualdad entre hombres y mujeres.":
+        native: "पुरुषों और महिलाओं में बराबरी है।"
+        bases: { "Hay": "होना (मौजूद)", "igualdad": "बराबरी; समानता", "mujeres": "औरत; महिला" }
   "es-0003":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    notes:
+      "n1": "बहुवचन niños में लड़के और लड़कियाँ दोनों आ सकते हैं, जब समूह मिला-जुला हो।"
+    native: "लड़का; बच्चा"
+    alt_native: ["बच्चा"]
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "niño": "लड़का" }
     examples:
       "El niño anda bien.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बच्चा अच्छे से चलता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "anda": "चलना", "niño": "लड़का" }
       "El niño es rubio.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बच्चे के बाल सुनहरे हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "rubio": "सुनहरे बालों वाला", "niño": "लड़का" }
   "es-0004":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes:
+      "n1": "niña स्त्रीलिंग है, इसलिए la लेता है। -a पर ख़त्म होने वाली ज़्यादातर संज्ञाएँ स्त्रीलिंग होती हैं।"
+    native: "लड़की; बच्ची"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "niña": "लड़की" }
     examples:
       "La niña es encantadora.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "लड़की बहुत प्यारी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "encantadora": "प्यारा; मनमोहक", "niña": "लड़की" }
       "La niña es flaca.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "लड़की पतली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "flaca": "दुबला-पतला", "niña": "लड़की" }
   "es-0005":
+    native: "दोस्त"
+    notes: { "n1": "दोस्त लड़की हो तो la amiga।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "amigo": "दोस्त" }
     examples:
       "Nosotros somos amigos.":
         native: "हम दोस्त हैं।"
-        bases: { "Nosotros": "हम" }
+        bases: { "Nosotros": "हम", "amigos": "दोस्त" }
       "Confío en mi amigo.":
-        bases: { "en": "में" }
+        native: "मुझे अपने दोस्त पर भरोसा है।"
+        bases: { "Confío": "भरोसा करना", "en": "में", "amigo": "दोस्त" }
   "es-0006":
+    notes:
+      "n1": "en casa यानी घर पर, बिना आर्टिकल के। en la casa यानी घर के अंदर, मकान में।"
+    native: "घर; मकान"
+    alt_native: ["घर"]
     examples:
       "Alquilamos una casa.":
-        bases: { "una": "एक" }
+        native: "हम एक घर किराए पर लेते हैं।"
+        bases: { "Alquilamos": "किराए पर लेना या देना", "una": "एक", "casa": "घर" }
       "La casa es muy grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "muy": "बहुत" }
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घर बहुत बड़ा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "casa": "घर", "muy": "बहुत" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "casa": "घर" }
   "es-0007":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes:
+      "n1": "puerta स्त्रीलिंग है, इसलिए la लेता है। -a पर ख़त्म होने वाली ज़्यादातर संज्ञाएँ स्त्रीलिंग होती हैं।"
+    native: "दरवाज़ा"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "puerta": "दरवाज़ा" }
     examples:
       "Empujo la puerta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं दरवाज़ा धकेलता हूँ।"
+        bases: { "Empujo": "धकेलना; धक्का देना", "la": "(स्त्रीलिंग का आर्टिकल)", "puerta": "दरवाज़ा" }
       "Alguien llama a la puerta.":
         native: "कोई दरवाज़ा खटखटा रहा है।"
-        bases: { "llama": "(दरवाज़ा) खटखटाना; बुलाना", "a": "बजे", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "llama": "(दरवाज़ा) खटखटाना; बुलाना", "a": "बजे", "la": "(स्त्रीलिंग का आर्टिकल)", "puerta": "दरवाज़ा" }
   "es-0008":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes:
+      "n1": "ventana स्त्रीलिंग है, इसलिए la लेता है। -a पर ख़त्म होने वाली ज़्यादातर संज्ञाएँ स्त्रीलिंग होती हैं।"
+    native: "खिड़की"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "ventana": "खिड़की" }
     examples:
       "Escaparon por la ventana.":
-        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वे खिड़की से भाग गए।"
+        bases: { "Escaparon": "भाग निकलना", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)", "ventana": "खिड़की" }
       "Gritan desde la ventana.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वे खिड़की से चिल्लाते हैं।"
+        bases: { "Gritan": "चिल्लाना", "desde": "से", "la": "(स्त्रीलिंग का आर्टिकल)", "ventana": "खिड़की" }
   "es-0009":
+    notes:
+      "n1": "mesa स्त्रीलिंग है, इसलिए la लेता है। -a पर ख़त्म होने वाली ज़्यादातर संज्ञाएँ स्त्रीलिंग होती हैं।"
+    native: "मेज़"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mesa": "मेज़" }
     examples:
       "Pongo la mesa.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं मेज़ लगाता हूँ। (खाने के लिए)"
+        bases: { "Pongo": "रखना; लगाना; चालू करना", "la": "(स्त्रीलिंग का आर्टिकल)", "mesa": "मेज़" }
+      "La mesa es marrón.":
+        native: "मेज़ भूरी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "marrón": "भूरा", "mesa": "मेज़" }
   "es-0010":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes:
+      "n1": "silla स्त्रीलिंग है, इसलिए la लेता है। -a पर ख़त्म होने वाली ज़्यादातर संज्ञाएँ स्त्रीलिंग होती हैं।"
+    native: "कुर्सी"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "silla": "कुर्सी" }
     examples:
       "La silla es incómoda.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कुर्सी आरामदायक नहीं है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "incómoda": "जो आरामदायक न हो", "silla": "कुर्सी" }
       "La silla es de metal.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "कुर्सी धातु की है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "metal": "धातु; मेटल", "silla": "कुर्सी" }
   "es-0011":
+    notes:
+      "n1": "libro पुल्लिंग है, इसलिए el लेता है। -o पर ख़त्म होने वाली ज़्यादातर संज्ञाएँ पुल्लिंग होती हैं।"
+    native: "किताब"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "libro": "किताब" }
     examples:
       "Pierdo el libro.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं किताब खो देता हूँ।"
+        bases: { "Pierdo": "खोना", "el": "(पुल्लिंग का आर्टिकल)", "libro": "किताब" }
       "Acabo el libro hoy.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं आज किताब ख़त्म करता हूँ।"
+        bases: { "Acabo": "ख़त्म करना; ख़त्म होना", "el": "(पुल्लिंग का आर्टिकल)", "libro": "किताब" }
   "es-0013":
+    notes: { "n1": "pan पुल्लिंग है, इसलिए el लेता है: el pan।" }
+    native: "ब्रेड; रोटी"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "pan": "ब्रेड" }
+    examples:
+      "Comemos demasiado pan.":
+        native: "हम बहुत ज़्यादा ब्रेड खाते हैं।"
+        bases: { "demasiado": "बहुत ज़्यादा", "pan": "ब्रेड" }
+      "Como pan cada día.":
+        native: "मैं रोज़ ब्रेड खाता हूँ।"
+        bases: { "cada": "हर", "pan": "ब्रेड" }
   "es-0014":
+    notes:
+      "n1": "leche स्त्रीलिंग है, इसलिए la लेता है। -e पर ख़त्म होने वाली संज्ञाएँ किसी भी लिंग की हो सकती हैं।"
+    native: "दूध"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "leche": "दूध" }
     examples:
       "Bebo té con leche.":
-        bases: { "con": "के साथ" }
+        native: "मैं दूध वाली चाय पीता हूँ।"
+        bases: { "té": "चाय", "con": "के साथ", "leche": "दूध" }
+      "Compro queso y leche.":
+        native: "मैं चीज़ और दूध ख़रीदता हूँ।"
+        bases: { "queso": "चीज़ (पनीर जैसा)", "leche": "दूध" }
   "es-0016":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes:
+      "n1": "ciudad स्त्रीलिंग है, इसलिए la लेता है। -dad पर ख़त्म होने वाली संज्ञाएँ स्त्रीलिंग होती हैं।"
+    native: "शहर"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "ciudad": "शहर" }
     examples:
       "Conquistan la ciudad.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वे शहर जीत लेते हैं।"
+        bases: { "Conquistan": "जीतना; फ़तह करना", "la": "(स्त्रीलिंग का आर्टिकल)", "ciudad": "शहर" }
       "La ciudad se transforma.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "शहर बदल रहा है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "se": "ख़ुद को (reflexive)"
+          "transforma": "बदलना; रूप बदलना"
+          "ciudad": "शहर"
   "es-0018":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    notes:
+      "n1": "país पुल्लिंग है, इसलिए el लेता है: el país। बहुवचन países है।"
+    native: "देश"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "país": "देश" }
     examples:
       "Es un país montañoso.":
-        bases: { "un": "एक" }
+        native: "यह एक पहाड़ी देश है।"
+        bases: { "un": "एक", "montañoso": "पहाड़ी", "país": "देश" }
       "Es un país pobre.":
-        bases: { "un": "एक" }
+        native: "यह एक ग़रीब देश है।"
+        bases: { "un": "एक", "pobre": "ग़रीब", "país": "देश" }
   "es-0019":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दिन"
+    notes: { "n1": "-a पर ख़त्म होता है, फिर भी पुल्लिंग है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "día": "दिन" }
     examples:
-      "buenos días": { "native": "सुप्रभात" }
+      "buenos días":
+        native: "सुप्रभात"
+        bases: { "días": "दिन" }
       "Buenos días, profesora.":
         native: "सुप्रभात, मैडम। (टीचर से)"
-        bases: { "profesora": "टीचर (महिला)" }
+        bases: { "profesora": "टीचर (महिला)", "días": "दिन" }
   "es-0020":
+    notes:
+      "n1": "por la noche यानी रात को, आम तौर पर। esta noche यानी आज रात।"
+    native: "रात"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "noche": "रात" }
     examples:
-      "buenas noches": { "native": "शुभ रात्रि" }
+      "buenas noches":
+        native: "शुभ रात्रि"
+        bases: { "noches": "रात" }
       "Empeora por la noche.":
-        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "रात को हालत और बिगड़ जाती है।"
+        bases: { "Empeora": "और बिगड़ना", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)", "noche": "रात" }
   "es-0021":
+    notes:
+      "n1": "बहुवचन años से उम्र भी बताते हैं: tiene siete años, वह सात साल की है।"
+    native: "साल"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "año": "साल" }
-  "es-0025":
     examples:
+      "Tengo veintidós años.":
+        native: "मैं बाईस साल का हूँ।"
+        bases: { "veintidós": "बाईस", "años": "साल" }
+      "Tengo veintiún años.":
+        native: "मैं इक्कीस साल का हूँ।"
+        bases: { "veintiún": "इक्कीस", "años": "साल" }
+  "es-0025":
+    notes:
+      "n1": "'मैं' वाला रूप अनियमित है: yo hago, मैं करता हूँ, yo hazo नहीं।"
+    native: "करना"
+    alt_native: ["बनाना"]
+    examples:
+      "Hace calor tropical.":
+        native: "उष्णकटिबंध जैसी गरमी है।"
+        bases: { "tropical": "उष्णकटिबंधीय", "Hace": "करना" }
       "Hace mucho calor.":
         native: "बहुत गरमी है।"
         bases: { "Hace": "होना (मौसम); करना", "mucho": "बहुत; ज़्यादा", "calor": "गरमी" }
+  "es-0029":
+    notes:
+      "n1": "beber -er वाली क्रिया है: bebo, bebes, bebe, आम -er ढाँचे पर।"
+    native: "पीना"
+    examples:
+      "Bebo cerveza.":
+        native: "मैं बीयर पीता हूँ।"
+        bases: { "cerveza": "बीयर", "Bebo": "पीना" }
+      "Bebo vino.":
+        native: "मैं वाइन पीता हूँ।"
+        bases: { "vino": "वाइन", "Bebo": "पीना" }
   "es-0030":
+    notes:
+      "n1": "vivir -ir वाली क्रिया है: vivo, vives, vive, आम -ir ढाँचे पर।"
+    native: "रहना"
     examples:
       "Ella vive aquí.":
         native: "वह यहाँ रहती है।"
-        bases: { "Ella": "वह (महिला)" }
+        bases: { "Ella": "वह (महिला)", "vive": "रहना" }
   "es-0031":
+    notes:
+      "n1": "एकवचन संज्ञा से पहले gran हो जाता है: un gran día, एक शानदार दिन।"
+    native: "बड़ा"
+    alt_native: ["विशाल"]
     examples:
+      "América es muy grande.":
+        native: "अमेरिका महाद्वीप बहुत बड़ा है।"
+        bases: { "América": "अमेरिका महाद्वीप", "grande": "बड़ा" }
       "El aeropuerto es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "एयरपोर्ट बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aeropuerto": "हवाई अड्डा; एयरपोर्ट", "grande": "बड़ा" }
   "es-0032":
+    notes:
+      "n1": "pequeño संज्ञा के हिसाब से अंत बदलता है: pequeña, pequeños, pequeñas।"
+    native: "छोटा"
+    alt_native: ["छोटा-सा"]
     examples:
       "El baño es pequeño.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बाथरूम छोटा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "baño": "बाथरूम", "pequeño": "छोटा" }
       "El dedo es pequeño.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "उँगली छोटी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "dedo": "उँगली", "pequeño": "छोटा" }
   "es-0033":
+    notes:
+      "n1": "पुल्लिंग एकवचन संज्ञा से पहले buen हो जाता है: un buen día, एक अच्छा दिन।"
     native: "अच्छा"
     examples:
       "buenas tardes":
@@ -144,14 +291,24 @@ cards:
         native: "नमस्कार, मैडम। (दोपहर, टीचर से)"
         bases: { "tardes": "दोपहर; शाम", "Buenas": "अच्छा" }
   "es-0034":
+    notes:
+      "n1": "पुल्लिंग एकवचन संज्ञा से पहले mal हो जाता है: un mal día, एक बुरा दिन।"
+    native: "बुरा"
     examples:
       "El aburrimiento es malo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बोरियत बुरी चीज़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aburrimiento": "बोरियत", "malo": "बुरा" }
       "Los prejuicios son malos.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "पूर्वाग्रह बुरे होते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "prejuicios": "पूर्वाग्रह; पहले से बनी राय", "malos": "बुरा" }
   "es-0035":
+    notes:
+      "n1": "nuevo संज्ञा के हिसाब से अंत बदलता है: nueva, nuevos, nuevas।"
+    native: "नया"
     examples:
       "Busco un empleo nuevo.":
-        bases: { "un": "एक" }
+        native: "मैं नई नौकरी ढूँढ रहा हूँ।"
+        bases: { "un": "एक", "empleo": "नौकरी", "nuevo": "नया" }
       "Compro una raqueta nueva.":
-        bases: { "una": "एक" }
+        native: "मैं नया रैकेट ख़रीदता हूँ।"
+        bases: { "una": "एक", "raqueta": "रैकेट", "nueva": "नया" }

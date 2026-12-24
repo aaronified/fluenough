@@ -19,7 +19,7 @@ cards:
       "El rey vive en el palacio.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
       "Hay un rey en la historia.":
-        bases: { "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2556":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -45,7 +45,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La guerra duró mucho tiempo.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tiempo": "समय" }
       "Muchas personas sufren la guerra.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2560":
@@ -78,7 +78,7 @@ cards:
           "a": "को; (किसी जगह) की ओर"
           "la": "(स्त्रीलिंग का आर्टिकल)"
       "Hay un ejército grande.":
-        bases: { "un": "एक" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक" }
   "es-2564":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -173,7 +173,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La dinastía gobernó mucho tiempo.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tiempo": "समय" }
       "Es de una dinastía antigua.":
         bases: { "de": "का", "una": "एक" }
   "es-2578":
@@ -219,11 +219,14 @@ cards:
       "La exploradora descubre una isla.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
   "es-2584":
+    native: "जीतना; फ़तह करना"
+    bases: { "conquistar": "जीतना; फ़तह करना" }
     examples:
       "Conquistan la ciudad.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वे शहर जीत लेते हैं।"
+        bases: { "Conquistan": "जीतना; फ़तह करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Conquistó a todos con su música.":
-        bases: { "a": "को; (किसी जगह) की ओर", "con": "के साथ" }
+        bases: { "Conquistó": "जीतना; फ़तह करना", "a": "को; (किसी जगह) की ओर", "con": "के साथ" }
   "es-2585":
     examples:
       "Luchamos por la libertad.":

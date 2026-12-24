@@ -3,146 +3,253 @@ id: "es-bn-market"
 kind: "layer"
 core: "es-market"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাজার"
+description: "বাজার আর তার স্টল: ফল-সবজি, দাম আর অফার, বিক্রেতা আর দোকান, আর দাম হওয়া আর বদলানোর ক্রিয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0567":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বাজার"
+    notes:
+      "n1": "el mercado মানে বাজার, যেখানে স্টল থেকে লোকে খাবার জিনিস কেনে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "mercado": "বাজার" }
     examples:
       "El mercado está en la ciudad.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাজারটা শহরে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "mercado": "বাজার", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Compro pan en el mercado.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি বাজার থেকে পাউরুটি কিনি।"
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "mercado": "বাজার" }
   "es-0568":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ফল"
+    notes:
+      "n1": "fruta মানে ফল। একটা ফল হলো una fruta; আপেল আর নাসপাতি frutas।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fruta": "ফল" }
     examples:
       "La fruta es buena.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ফলগুলো ভালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fruta": "ফল" }
       "Compro fruta en el mercado.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি বাজার থেকে ফল কিনি।"
+        bases: { "fruta": "ফল", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0569":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "আপেল"
+    notes: { "n1": "manzana মানে আপেল। বহুবচন manzanas।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "manzana": "আপেল" }
     examples:
       "Compro una manzana.":
-        bases: { "una": "একটা" }
+        native: "আমি একটা আপেল কিনি।"
+        bases: { "una": "একটা", "manzana": "আপেল" }
       "Las manzanas son buenas.":
-        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আপেলগুলো ভালো।"
+        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "manzanas": "আপেল" }
   "es-0570":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কমলালেবু"
+    notes: { "n1": "naranja মানে কমলালেবু, ফল। কমলা রঙের জন্যও একই শব্দ।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "naranja": "কমলালেবু" }
     examples:
       "Compro una naranja.":
-        bases: { "una": "একটা" }
+        native: "আমি একটা কমলালেবু কিনি।"
+        bases: { "una": "একটা", "naranja": "কমলালেবু" }
       "La naranja es buena.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কমলালেবুটা ভালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "naranja": "কমলালেবু" }
   "es-0571":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "নাসপাতি"
+    notes: { "n1": "pera মানে নাসপাতি। বহুবচন peras।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pera": "নাসপাতি" }
     examples:
       "Ana compra una pera.":
-        bases: { "una": "একটা" }
+        native: "আনা একটা নাসপাতি কেনে।"
+        bases: { "Ana": "আনা", "una": "একটা", "pera": "নাসপাতি" }
       "La pera es grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "নাসপাতিটা বড়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pera": "নাসপাতি" }
   "es-0572":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "স্ট্রবেরি"
+    notes: { "n1": "fresa মানে স্ট্রবেরি। বহুবচন fresas।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fresa": "স্ট্রবেরি" }
     examples:
+      "Compro fresas.":
+        native: "আমি স্ট্রবেরি কিনি।"
+        bases: { "fresas": "স্ট্রবেরি" }
       "Las fresas son buenas.":
-        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "স্ট্রবেরিগুলো ভালো।"
+        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "fresas": "স্ট্রবেরি" }
   "es-0573":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কলা"
+    notes: { "n1": "plátano মানে কলা। কোনও কোনও দেশে কাঁচকলাকেও বলে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "plátano": "কলা" }
     examples:
+      "Compro dos plátanos.":
+        native: "আমি দুটো কলা কিনি।"
+        bases: { "plátanos": "কলা" }
       "El plátano es bueno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কলাটা ভালো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "plátano": "কলা" }
   "es-0574":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "টমেটো"
+    notes: { "n1": "tomate মানে টমেটো। শব্দটা পুংলিঙ্গ: el tomate।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "tomate": "টমেটো" }
     examples:
       "Compro un kilo de tomates.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমি এক কিলো টমেটো কিনি।"
+        bases: { "un": "একটা", "de": "-এর, -র", "tomates": "টমেটো" }
       "El tomate es rico.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "টমেটোটা ভালো খেতে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "tomate": "টমেটো" }
   "es-0575":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পেঁয়াজ"
+    notes: { "n1": "cebolla মানে পেঁয়াজ। অনেক রান্নায় লাগে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cebolla": "পেঁয়াজ" }
     examples:
       "Necesito una cebolla.":
-        bases: { "una": "একটা" }
+        native: "আমার একটা পেঁয়াজ লাগবে।"
+        bases: { "una": "একটা", "cebolla": "পেঁয়াজ" }
       "La cebolla es pequeña.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পেঁয়াজটা ছোট।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cebolla": "পেঁয়াজ" }
   "es-0576":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "আলু"
+    notes: { "n1": "patata মানে আলু। স্পেনে patata বলে, লাতিন আমেরিকায় papa।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "patata": "আলু" }
     examples:
+      "Compro patatas.":
+        native: "আমি আলু কিনি।"
+        bases: { "patatas": "আলু" }
       "La patata es barata.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আলু সস্তা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "patata": "আলু" }
   "es-0577":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "গাজর"
+    notes: { "n1": "zanahoria মানে গাজর। বহুবচন zanahorias।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "zanahoria": "গাজর" }
     examples:
+      "Mi madre compra zanahorias.":
+        native: "আমার মা গাজর কেনেন।"
+        bases: { "zanahorias": "গাজর" }
       "La zanahoria es larga.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "গাজরটা লম্বা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "zanahoria": "গাজর" }
   "es-0578":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "লেটুস"
+    notes: { "n1": "lechuga মানে লেটুস, স্যালাডের পাতা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lechuga": "লেটুস" }
     examples:
       "Compro una lechuga.":
-        bases: { "una": "একটা" }
+        native: "আমি একটা লেটুস কিনি।"
+        bases: { "una": "একটা", "lechuga": "লেটুস" }
       "La lechuga es grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "লেটুসটা বড়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lechuga": "লেটুস" }
   "es-0579":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "শাকসবজি"
+    notes: { "n1": "verdura মানে শাকসবজি; একটা সবজি হলো una verdura।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdura": "শাকসবজি" }
     examples:
       "Compro verdura en el mercado.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি বাজার থেকে সবজি কিনি।"
+        bases: { "verdura": "শাকসবজি", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "La verdura es buena.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সবজিটা ভালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdura": "শাকসবজি" }
   "es-0580":
+    native: "দাম"
+    notes: { "n1": "precio মানে দাম। দাম জানতে বলুন ¿Cuál es el precio?" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "precio": "দাম" }
     examples:
       "El precio es bajo.":
+        native: "দাম কম।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "precio": "দাম" }
       "¿Cuál es el precio?":
+        native: "দাম কত?"
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "precio": "দাম" }
   "es-0581":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "স্টল"
+    notes: { "n1": "puesto মানে বাজারের স্টল, খোলা জায়গার ছোট দোকান।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "puesto": "স্টল" }
     examples:
       "El puesto de fruta está aquí.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "ফলের স্টলটা এখানে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "puesto": "স্টল", "de": "-এর, -র" }
       "Compro pan en el puesto.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি স্টল থেকে পাউরুটি কিনি।"
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "puesto": "স্টল" }
   "es-0582":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বিক্রেতা (পুরুষ)"
+    notes:
+      "n1": "vendedor মানে যে পুরুষ বিক্রি করে। স্ত্রীলিঙ্গ la vendedora।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "vendedor": "বিক্রেতা (পুরুষ)" }
     examples:
       "El vendedor es simpático.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বিক্রেতা মিশুকে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "vendedor": "বিক্রেতা (পুরুষ)" }
       "El vendedor vende fruta.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বিক্রেতা ফল বিক্রি করে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "vendedor": "বিক্রেতা (পুরুষ)" }
   "es-0583":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বিক্রেতা (মহিলা)"
+    notes: { "n1": "vendedora মানে যে মহিলা বিক্রি করে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vendedora": "বিক্রেতা (মহিলা)" }
     examples:
       "La vendedora es simpática.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বিক্রেতা মিশুকে। (মহিলা)"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vendedora": "বিক্রেতা (মহিলা)" }
       "La vendedora vende pan.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বিক্রেতা পাউরুটি বিক্রি করে। (মহিলা)"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vendedora": "বিক্রেতা (মহিলা)" }
   "es-0584":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "দোকান"
+    notes: { "n1": "tienda মানে দোকান, যেখান থেকে জিনিস কেনা হয়।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tienda": "দোকান" }
     examples:
       "La tienda está en una calle grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "una": "একটা" }
+        native: "দোকানটা একটা বড় রাস্তায়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tienda": "দোকান", "en": "মধ্যে", "una": "একটা" }
       "Compro pan en la tienda.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি দোকান থেকে পাউরুটি কিনি।"
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tienda": "দোকান" }
   "es-0585":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "অফার; বিশেষ দাম"
+    notes: { "n1": "oferta মানে অফার, কম করা বিশেষ দাম। en oferta মানে অফারে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oferta": "অফার" }
     examples:
       "Hay una oferta hoy.":
-        bases: { "Hay": "থাকা (আছে)", "una": "একটা" }
+        native: "আজ অফার আছে।"
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "oferta": "অফার" }
       "La fruta está en oferta.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "ফলে অফার চলছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "oferta": "অফার" }
   "es-0586":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "খুচরো; ফেরত টাকা"
+    notes: { "n1": "cambio মানে দাম দেওয়ার পরে ফেরত পাওয়া খুচরো।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cambio": "খুচরো; ফেরত টাকা" }
     examples:
+      "No tengo cambio.":
+        native: "আমার কাছে খুচরো নেই।"
+        bases: { "cambio": "খুচরো; ফেরত টাকা" }
       "Necesito el cambio.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার ফেরত টাকাটা লাগবে।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cambio": "খুচরো; ফেরত টাকা" }
   "es-0587":
+    native: "দাম হওয়া"
+    notes:
+      "n1": "costar মানে দাম হওয়া। মূল বদলায়: cuesta, cuestan। দাম জানতে বলুন ¿Cuánto cuesta?"
     examples:
       "¿Cuánto cuesta el pan?":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পাউরুটির দাম কত?"
+        bases: { "cuesta": "দাম হওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Esta manzana cuesta poco.":
+        native: "এই আপেলটার দাম কম।"
+        bases: { "Esta": "এই", "cuesta": "দাম হওয়া" }
   "es-0588":
+    native: "বদলানো"
+    notes:
+      "n1": "cambiar মানে বদলানো: টাকা ভাঙানো, বা এক জিনিস দিয়ে আরেকটা নেওয়া। এটা -ar ধরনের নিয়মিত ক্রিয়া।"
     examples:
       "Necesito cambiar el dinero.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার টাকা বদলাতে হবে।"
+        bases: { "cambiar": "বদলানো", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Él cambia dinero en la tienda.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ও দোকানে টাকা বদলায়।"
+        bases: { "cambia": "বদলানো", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }

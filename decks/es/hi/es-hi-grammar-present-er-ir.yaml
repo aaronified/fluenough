@@ -3,7 +3,23 @@ id: "es-hi-grammar-present-er-ir"
 kind: "layer"
 core: "es-grammar-present-er-ir"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "स्पेनिश वर्तमान काल, -er और -ir वाली नियमित क्रियाएँ"
+description: "-er और -ir वाली क्रियाओं के -o, -es, -e, -en अंत एक जैसे हैं, और फ़र्क़ सिर्फ़ nosotros और vosotros में है: comemos और coméis, पर vivimos और vivís। जहाँ -ar वाली में -a- है, वहाँ इनमें -e- है: como, comes, come। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "वर्तमान काल, -er और -ir वाली नियमित क्रियाएँ"
+  slot_name: "व्यक्ति"
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "comer": "खाना खाना"
+    "beber": "पीना"
+    "leer": "पढ़ना"
+    "aprender": "सीखना"
+    "abrir": "खोलना"
+    "escribir": "लिखना"
+    "vivir": "रहना; जीना"
+    "decidir": "तय करना"
+    "recibir": "पाना"
+    "vender": "बेचना"
+    "subir": "ऊपर जाना; चढ़ना"

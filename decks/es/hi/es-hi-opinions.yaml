@@ -17,7 +17,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Hay un desacuerdo entre los amigos.":
-        bases: { "un": "एक", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
       "No estoy de acuerdo, es un desacuerdo.":
         bases: { "de": "का", "un": "एक" }
   "es-2106":
@@ -38,12 +38,13 @@ cards:
       "Leo una crítica de la película.":
         bases: { "una": "एक", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)", "película": "फ़िल्म" }
   "es-2109":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "prejuicio": "पूर्वाग्रह; पहले से बनी राय" }
     examples:
       "Los prejuicios son malos.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "पूर्वाग्रह बुरे होते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "prejuicios": "पूर्वाग्रह; पहले से बनी राय" }
       "Tiene un prejuicio contra los extranjeros.":
-        bases: { "un": "एक", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        bases: { "un": "एक", "prejuicio": "पूर्वाग्रह; पहले से बनी राय", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-2110":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -57,12 +58,12 @@ cards:
       "La verdad es que no sé.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "verdad": "सच", "que": "कि" }
   "es-2112":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "idea": "ख़याल; विचार" }
     examples:
       "Tengo una idea.":
-        bases: { "una": "एक" }
+        bases: { "una": "एक", "idea": "ख़याल; विचार" }
       "Es una buena idea.":
-        bases: { "una": "एक" }
+        bases: { "una": "एक", "idea": "ख़याल; विचार" }
   "es-2113":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -173,14 +174,18 @@ cards:
     examples:
       "Es un esfuerzo inútil.":
         bases: { "un": "एक" }
+      "Este libro es inútil.":
+        bases: { "Este": "यह" }
   "es-2134":
     examples:
+      "Tu respuesta es correcta.":
+        bases: { "respuesta": "जवाब" }
       "Es el camino correcto.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-2135":
     examples:
       "La respuesta es equivocada.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "respuesta": "जवाब" }
   "es-2136":
     examples:
       "Es una historia verdadera.":
@@ -191,6 +196,8 @@ cards:
     examples:
       "Es una noticia falsa.":
         bases: { "una": "एक" }
+      "Esa respuesta es falsa.":
+        bases: { "Esa": "वह", "respuesta": "जवाब" }
   "es-2138":
     examples:
       "Estoy seguro de eso.":
@@ -203,6 +210,10 @@ cards:
         bases: { "que": "कि" }
       "Es un resultado probable.":
         bases: { "un": "एक", "resultado": "नतीजा; रिज़ल्ट" }
+  "es-2140":
+    examples:
+      "Esa idea es imposible.":
+        bases: { "Esa": "वह" }
   "es-2141":
     examples:
       "Es una solución posible.":

@@ -6,4 +6,11 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "comprar": "ख़रीदना"
+    "ayudar": "मदद करना"
+    "llamar": "बुलाना; फ़ोन करना"
+    "pedir": "माँगना; ऑर्डर करना"
+    "leer": "पढ़ना"
+    "escribir": "लिखना"

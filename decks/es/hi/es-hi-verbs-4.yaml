@@ -23,7 +23,7 @@ cards:
       "El misterio es grande.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Hay un misterio en el castillo.":
-        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-2894":
     examples:
       "Es un secreto.":
@@ -87,9 +87,9 @@ cards:
   "es-2904":
     examples:
       "Hay silencio en el bosque.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Pido silencio, por favor.":
-        bases: { "por": "के लिए" }
+        bases: { "por": "के लिए", "favor": "मेहरबानी" }
   "es-2905":
     examples:
       "Doy un paso hacia la puerta.":
@@ -115,9 +115,14 @@ cards:
       "Descubren el tesoro en la cueva.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2909":
+    native: "भाग निकलना"
+    bases: { "escapar": "भाग निकलना" }
     examples:
+      "Escapo del castillo.":
+        bases: { "Escapo": "भाग निकलना" }
       "Escaparon por la ventana.":
-        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वे खिड़की से भाग गए।"
+        bases: { "Escaparon": "भाग निकलना", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2910":
     examples:
       "El dragón persigue al príncipe.":
@@ -128,18 +133,23 @@ cards:
     examples:
       "Escondo la llave.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Ella se esconde detrás del árbol.":
+        bases: { "se": "ख़ुद को (reflexive)" }
   "es-2912":
     examples:
       "Abrazo a mi madre.":
         bases: { "a": "को; (किसी जगह) की ओर" }
       "Se abrazan al final.":
-        bases: { "al": "की ओर; को (a + el)" }
+        bases: { "Se": "ख़ुद को (reflexive)", "al": "की ओर; को (a + el)" }
   "es-2913":
+    native: "चिल्लाना"
+    bases: { "gritar": "चिल्लाना" }
     examples:
       "Grito de miedo.":
-        bases: { "de": "का" }
+        bases: { "Grito": "चिल्लाना", "de": "का" }
       "Gritan desde la ventana.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वे खिड़की से चिल्लाते हैं।"
+        bases: { "Gritan": "चिल्लाना", "desde": "से", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2914":
     examples:
       "Susurro un secreto.":
@@ -157,19 +167,22 @@ cards:
       "No pegues al perro.":
         bases: { "al": "की ओर; को (a + el)" }
       "Pego el sello en la carta.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "carta": "चिट्ठी" }
   "es-2917":
+    native: "धकेलना; धक्का देना"
+    bases: { "empujar": "धकेलना; धक्का देना" }
     examples:
       "Empujo la puerta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं दरवाज़ा धकेलता हूँ।"
+        bases: { "Empujo": "धकेलना; धक्का देना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Empujan el coche.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Empujan": "धकेलना; धक्का देना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-2918":
     examples:
       "Observo las estrellas.":
         bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "Observan el bosque desde la colina.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "desde": "से", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2919":
     examples:
       "Te prometo la verdad.":

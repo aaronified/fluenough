@@ -6,4 +6,11 @@ native: { code: "bn", iso639_3: "ben", name: "Bengali" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  slot_name: "ঠিকানা"
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "hablar": "কথা বলা"
+    "comer": "খাওয়া"
+    "vivir": "থাকা; বাঁচা"
+    "tener": "(কারও) থাকা"
+    "ir": "যাওয়া"

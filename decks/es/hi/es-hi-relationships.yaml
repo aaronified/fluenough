@@ -49,7 +49,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Tengo confianza en ti.":
-        bases: { "en": "में" }
+        bases: { "en": "में", "ti": "तुम" }
       "La confianza es importante.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2737":
@@ -107,11 +107,14 @@ cards:
       "La relación es muy cercana.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2745":
+    native: "भरोसा करना"
+    bases: { "confiar": "भरोसा करना" }
     examples:
       "Confío en mi amigo.":
-        bases: { "en": "में" }
+        native: "मुझे अपने दोस्त पर भरोसा है।"
+        bases: { "Confío": "भरोसा करना", "en": "में" }
       "Confían en el vecino.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Confían": "भरोसा करना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-2746":
     examples:
       "Te agradezco la ayuda.":
@@ -141,11 +144,13 @@ cards:
       "Me reconcilio con mi amigo.":
         bases: { "Me": "मुझे; मुझको", "con": "के साथ" }
       "Se reconcilian después de la discusión.":
-        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Se": "ख़ुद को (reflexive)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2751":
     examples:
       "Me llevo bien con mis vecinos.":
         bases: { "Me": "मुझे; मुझको", "con": "के साथ" }
+      "Se llevan muy bien.":
+        bases: { "Se": "ख़ुद को (reflexive)" }
   "es-2752":
     examples:
       "Es un vecino amistoso.":
@@ -157,7 +162,7 @@ cards:
       "Es una persona generosa.":
         bases: { "una": "एक" }
       "El vecino es generoso con su tiempo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "con": "के साथ" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "con": "के साथ", "tiempo": "समय" }
   "es-2754":
     examples:
       "Es un amigo sincero.":
@@ -171,8 +176,11 @@ cards:
       "El camarero es amable.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-2757":
+    native: "प्यारा; मनमोहक"
+    bases: { "encantador": "प्यारा; मनमोहक" }
     examples:
       "Es un vecino encantador.":
-        bases: { "un": "एक" }
+        bases: { "un": "एक", "encantador": "प्यारा; मनमोहक" }
       "La niña es encantadora.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "लड़की बहुत प्यारी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "encantadora": "प्यारा; मनमोहक" }

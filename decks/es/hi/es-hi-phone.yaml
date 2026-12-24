@@ -14,12 +14,12 @@ cards:
       "La llamada es larga":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1651":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mensaje": "मैसेज; संदेश" }
     examples:
       "Envío un mensaje a mi amiga.":
-        bases: { "un": "एक", "a": "को; (किसी जगह) की ओर" }
+        bases: { "un": "एक", "mensaje": "मैसेज; संदेश", "a": "को; (किसी जगह) की ओर" }
       "Recibo un mensaje de texto.":
-        bases: { "un": "एक", "de": "का" }
+        bases: { "un": "एक", "mensaje": "मैसेज; संदेश", "de": "का" }
   "es-1652":
     examples:
       "Envío el correo hoy.":
@@ -41,25 +41,29 @@ cards:
   "es-1655":
     examples:
       "Descargo la música.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत" }
       "Descargamos los vídeos.":
         bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-1656":
+    native: "इंटरनेट"
+    bases: { "internet": "इंटरनेट" }
     examples:
       "No tengo internet en casa.":
-        bases: { "en": "में" }
+        bases: { "internet": "इंटरनेट", "en": "में" }
       "El internet es rápido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "internet": "इंटरनेट" }
   "es-1657":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
+      "¿Hay wifi aquí?":
+        bases: { "Hay": "होना (मौजूद)" }
       "La contraseña del wifi es fácil.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1658":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "No hay señal en el campo.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "La señal es muy débil.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1659":
@@ -68,7 +72,7 @@ cards:
       "La conexión es lenta.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Hay una buena conexión en la oficina.":
-        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1660":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -86,7 +90,7 @@ cards:
       "Apago el móvil por la noche.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Apaga la luz, por favor.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए" }
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए", "favor": "मेहरबानी" }
   "es-1663":
     examples:
       "Enciendo la pantalla.":
@@ -98,6 +102,8 @@ cards:
     examples:
       "Veo un vídeo en el móvil.":
         bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Este vídeo es muy divertido.":
+        bases: { "Este": "यह" }
   "es-1665":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -137,7 +143,7 @@ cards:
       "El altavoz está roto.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Pongo la música en el altavoz.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1671":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -167,12 +173,12 @@ cards:
       "Marca el código.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1676":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "teclado": "कीबोर्ड" }
     examples:
       "El teclado está sucio.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "teclado": "कीबोर्ड" }
       "El teclado tiene muchas teclas.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "teclado": "कीबोर्ड" }
   "es-1677":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:

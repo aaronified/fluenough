@@ -3,70 +3,196 @@ id: "es-bn-numbers-big"
 kind: "layer"
 core: "es-numbers-big"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "দশক আর বড় সংখ্যা"
+description: "তিরিশ থেকে নব্বইয়ের দশক, একশো, দুশো, পাঁচশো, হাজার আর দশ লাখ, সঙ্গে ইউরো আর প্রথম-দ্বিতীয়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0536":
+    native: "তিরিশ"
+    notes:
+      "n1": "treinta মানে তিরিশ। কুড়ির পরের দশকগুলো একটাই শব্দ: treinta, cuarenta, cincuenta।"
     examples:
+      "Mi madre tiene treinta años.":
+        native: "আমার মায়ের বয়স তিরিশ।"
+        bases: { "treinta": "তিরিশ" }
       "Hay treinta personas en la casa.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাড়িতে তিরিশজন লোক আছে।"
+        bases: { "Hay": "থাকা (আছে)", "treinta": "তিরিশ", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0537":
+    native: "চল্লিশ"
+    notes: { "n1": "cuarenta মানে চল্লিশ। অন্য দশকের মতোই এক শব্দে লেখে।" }
     examples:
+      "Mi tía tiene cuarenta años.":
+        native: "আমার মাসির বয়স চল্লিশ।"
+        bases: { "cuarenta": "চল্লিশ" }
       "Hay cuarenta casas en la calle.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাস্তাটায় চল্লিশটা বাড়ি।"
+        bases: { "Hay": "থাকা (আছে)", "cuarenta": "চল্লিশ", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0538":
+    native: "পঞ্চাশ"
+    notes:
+      "n1": "cincuenta মানে পঞ্চাশ। প্রথম অংশটা cinco (পাঁচ)-র মতো শোনায়।"
     examples:
+      "Mi padre tiene cincuenta años.":
+        native: "আমার বাবার বয়স পঞ্চাশ।"
+        bases: { "cincuenta": "পঞ্চাশ" }
       "Hay cincuenta libros en la mesa.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "টেবিলে পঞ্চাশটা বই আছে।"
+        bases: { "Hay": "থাকা (আছে)", "cincuenta": "পঞ্চাশ", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0539":
+    native: "ষাট"
+    notes:
+      "n1": "sesenta মানে ষাট। সব দশকের শেষে -enta (শুধু treinta-য় -inta)।"
     examples:
+      "Mi suegra tiene sesenta años.":
+        native: "আমার শাশুড়ির বয়স ষাট।"
+        bases: { "sesenta": "ষাট" }
       "La ciudad tiene sesenta barrios.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শহরে ষাটটা পাড়া আছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sesenta": "ষাট" }
   "es-0540":
+    native: "সত্তর"
+    notes: { "n1": "setenta মানে সত্তর। প্রথম অংশটা siete (সাত)-র মতো শোনায়।" }
     examples:
+      "Mi abuela tiene setenta años.":
+        native: "আমার ঠাকুমার বয়স সত্তর।"
+        bases: { "setenta": "সত্তর" }
       "Hay setenta casas en el barrio.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পাড়ায় সত্তরটা বাড়ি আছে।"
+        bases: { "Hay": "থাকা (আছে)", "setenta": "সত্তর", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0541":
+    native: "আশি"
+    notes: { "n1": "ochenta মানে আশি। প্রথম অংশটা ocho (আট)-র মতো শোনায়।" }
     examples:
+      "Mi abuelo tiene ochenta años.":
+        native: "আমার দাদুর বয়স আশি।"
+        bases: { "ochenta": "আশি" }
       "Hay ochenta niños en el barrio.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পাড়ায় আশিটা বাচ্চা আছে।"
+        bases: { "Hay": "থাকা (আছে)", "ochenta": "আশি", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0542":
+    native: "নব্বই"
+    notes: { "n1": "noventa মানে নব্বই। প্রথম অংশটা nueve (নয়)-র মতো শোনায়।" }
+    examples:
+      "Mi tío tiene noventa años.":
+        native: "আমার কাকার বয়স নব্বই।"
+        bases: { "noventa": "নব্বই" }
+      "Tengo noventa euros.":
+        native: "আমার কাছে নব্বই ইউরো আছে।"
+        bases: { "noventa": "নব্বই" }
   "es-0543":
+    native: "একশো"
+    notes:
+      "n1": "cien মানে একশো। পরে আরও সংখ্যা থাকলে ciento হয়: ciento dos, একশো দুই।"
     examples:
       "Hay cien personas en la calle.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাস্তায় একশো লোক আছে।"
+        bases: { "Hay": "থাকা (আছে)", "cien": "একশো", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Cien es un número grande.":
-        bases: { "un": "একটা" }
+        native: "একশো একটা বড় সংখ্যা।"
+        bases: { "Cien": "একশো", "un": "একটা" }
   "es-0544":
+    native: "দুশো"
+    notes:
+      "n1": "doscientos মানে দুশো। স্ত্রীলিঙ্গ বিশেষ্যের সঙ্গে বদলায়: doscientas personas।"
     examples:
       "Hay doscientas personas en la ciudad.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শহরে দুশো লোক আছে।"
+        bases: { "Hay": "থাকা (আছে)", "doscientas": "দুশো", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Doscientos es más que cien.":
-        bases: { "que": "যে" }
+        native: "দুশো একশোর চেয়ে বেশি।"
+        bases: { "Doscientos": "দুশো", "que": "যে" }
   "es-0545":
+    native: "পাঁচশো"
+    notes:
+      "n1": "quinientos মানে পাঁচশো। স্ত্রীলিঙ্গ বিশেষ্যের সঙ্গে quinientas।"
     examples:
       "Hay quinientas casas en la ciudad.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শহরে পাঁচশোটা বাড়ি আছে।"
+        bases: { "Hay": "থাকা (আছে)", "quinientas": "পাঁচশো", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Quinientos es la mitad de mil.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "পাঁচশো হাজারের অর্ধেক।"
+        bases: { "Quinientos": "পাঁচশো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-0546":
+    native: "এক হাজার"
+    notes: { "n1": "mil মানে হাজার। এতে কখনও s বসে না: dos mil, দু হাজার।" }
+    examples:
+      "Mil personas viven aquí.":
+        native: "এখানে হাজার লোক থাকে।"
+        bases: { "Mil": "এক হাজার" }
+      "Tengo mil euros.":
+        native: "আমার কাছে হাজার ইউরো আছে।"
+        bases: { "mil": "এক হাজার" }
   "es-0547":
+    native: "দশ লাখ; মিলিয়ন"
+    notes:
+      "n1": "millón মানে দশ লাখ। বিশেষ্যের আগে de লাগে: un millón de personas।"
     examples:
       "Hay un millón de personas en la ciudad.":
-        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "de": "-এর, -র", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শহরে দশ লাখ লোক আছে।"
+        bases:
+          "Hay": "থাকা (আছে)"
+          "un": "একটা"
+          "millón": "দশ লাখ; মিলিয়ন"
+          "de": "-এর, -র"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Un millón es mucho más que cien mil.":
-        bases: { "Un": "একটা", "que": "যে" }
+        native: "দশ লাখ এক লাখের চেয়ে অনেক বেশি।"
+        bases: { "Un": "একটা", "millón": "দশ লাখ; মিলিয়ন", "que": "যে" }
   "es-0548":
+    native: "বাইশ"
+    notes:
+      "n1": "veintidós মানে বাইশ। কুড়ি আর তিরিশের মাঝের সংখ্যাগুলো এক শব্দে লেখে।"
     examples:
+      "Tengo veintidós años.":
+        native: "আমার বয়স বাইশ।"
+        bases: { "veintidós": "বাইশ" }
       "Hay veintidós personas en la oficina.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "অফিসে বাইশজন আছে।"
+        bases: { "Hay": "থাকা (আছে)", "veintidós": "বাইশ", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0549":
+    native: "একুশ"
+    notes:
+      "n1": "veintiuno মানে একুশ। পুংলিঙ্গ বিশেষ্যের আগে veintiún হয়: veintiún años।"
+    examples:
+      "Veintiuno más uno son veintidós.":
+        native: "একুশ আর এক বাইশ।"
+        bases: { "Veintiuno": "একুশ" }
+      "Tengo veintiún años.":
+        native: "আমার বয়স একুশ।"
+        bases: { "veintiún": "একুশ" }
   "es-0550":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ইউরো (টাকা)"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "euro": "ইউরো" }
+    notes: { "n1": "el euro মানে ইউরো, টাকার একক। বহুবচন euros: dos euros।" }
+    examples:
+      "Tengo cinco euros.":
+        native: "আমার কাছে পাঁচ ইউরো আছে।"
+        bases: { "euros": "ইউরো (টাকা)" }
+      "Hoy tengo diez euros.":
+        native: "আজ আমার কাছে দশ ইউরো আছে।"
+        bases: { "euros": "ইউরো (টাকা)" }
   "es-0551":
+    native: "প্রথম"
+    notes:
+      "n1": "primero মানে প্রথম। পুংলিঙ্গ বিশেষ্যের আগে primer হয়: el primer día।"
     examples:
       "Es mi primer día en la oficina.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "অফিসে আজ আমার প্রথম দিন।"
+        bases: { "primer": "প্রথম", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Vivo en la primera casa del barrio.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি পাড়ার প্রথম বাড়িটায় থাকি।"
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "primera": "প্রথম", "del": "-এর, -র (de + el)" }
   "es-0552":
+    native: "দ্বিতীয়"
+    notes:
+      "n1": "segundo মানে দ্বিতীয়, প্রথমের পরেরটা: el segundo, la segunda।"
     examples:
+      "Es mi segundo año aquí.":
+        native: "এখানে এটা আমার দ্বিতীয় বছর।"
+        bases: { "segundo": "দ্বিতীয়" }
       "La segunda reunión es hoy.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "দ্বিতীয় মিটিংটা আজ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "segunda": "দ্বিতীয়" }

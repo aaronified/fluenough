@@ -22,7 +22,7 @@ cards:
       "Hago deporte los sábados.":
         bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
       "El deporte es bueno para la salud.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "salud": "স্বাস্থ্য" }
   "es-1403":
     examples:
       "Juego al fútbol con mis amigos.":
@@ -36,9 +36,13 @@ cards:
       "Me gusta pintar en casa.":
         bases: { "Me": "আমাকে; আমার", "en": "মধ্যে" }
   "es-1405":
+    native: "গান গাওয়া"
+    bases: { "cantar": "গান গাওয়া" }
     examples:
       "Canto en el coro.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Canto": "গান গাওয়া", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Mi hermana canta muy bien.":
+        bases: { "canta": "গান গাওয়া" }
   "es-1406":
     examples:
       "Toco la guitarra por la tarde.":
@@ -109,6 +113,8 @@ cards:
     examples:
       "Me gustan los videojuegos.":
         bases: { "Me": "আমাকে; আমার", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+      "Este videojuego es muy difícil.":
+        bases: { "Este": "এই" }
   "es-1417":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -126,7 +132,7 @@ cards:
   "es-1419":
     examples:
       "Pesco en el río.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "río": "নদী" }
       "Pescan con su padre.":
         bases: { "con": "সঙ্গে" }
   "es-1420":
@@ -204,8 +210,10 @@ cards:
         bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1431":
     examples:
+      "Disfruto del tiempo libre.":
+        bases: { "tiempo": "সময়" }
       "Disfrutamos de la música.":
-        bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "música": "গান; সংগীত" }
   "es-1432":
     examples:
       "Me gusta leer.":

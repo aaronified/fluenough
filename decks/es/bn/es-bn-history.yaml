@@ -19,7 +19,7 @@ cards:
       "El rey vive en el palacio.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
       "Hay un rey en la historia.":
-        bases: { "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2556":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -45,7 +45,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La guerra duró mucho tiempo.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tiempo": "সময়" }
       "Muchas personas sufren la guerra.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2560":
@@ -78,7 +78,7 @@ cards:
           "a": "-কে; (কোথাও) দিকে"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Hay un ejército grande.":
-        bases: { "un": "একটা" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা" }
   "es-2564":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -173,7 +173,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La dinastía gobernó mucho tiempo.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tiempo": "সময়" }
       "Es de una dinastía antigua.":
         bases: { "de": "-এর, -র", "una": "একটা" }
   "es-2578":
@@ -219,11 +219,14 @@ cards:
       "La exploradora descubre una isla.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "una": "একটা" }
   "es-2584":
+    native: "জয় করা"
+    bases: { "conquistar": "জয় করা" }
     examples:
       "Conquistan la ciudad.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওরা শহর জয় করে।"
+        bases: { "Conquistan": "জয় করা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Conquistó a todos con su música.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "con": "সঙ্গে" }
+        bases: { "Conquistó": "জয় করা", "a": "-কে; (কোথাও) দিকে", "con": "সঙ্গে" }
   "es-2585":
     examples:
       "Luchamos por la libertad.":

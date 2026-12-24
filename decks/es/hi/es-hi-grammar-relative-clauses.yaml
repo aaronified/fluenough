@@ -6,4 +6,10 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}): {slot}"
+  entries:
+    "persona": "व्यक्ति"
+    "tienda": "दुकान"
+    "ciudad": "शहर"
+    "libro": "किताब"
+    "casa": "घर"

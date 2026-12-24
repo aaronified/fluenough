@@ -22,7 +22,7 @@ cards:
           "a": "बजे"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "La cama de Ana es muy cómoda.":
-        bases: { "de": "का", "Ana": "एना" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Ana": "एना", "cómoda": "आरामदायक" }
   "es-0902":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -41,12 +41,14 @@ cards:
       "Después de comer, duermo la siesta.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
       "En verano, Ana toma una siesta corta.":
-        bases: { "Ana": "एना", "una": "एक" }
+        bases: { "Ana": "एना", "una": "एक", "corta": "छोटा (लंबाई में)" }
   "es-0907":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hago la tarea después de cenar.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La tarea de hoy es fácil.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0908":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -58,7 +60,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Es la primera vez que visito Madrid.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "que": "कि", "Madrid": "मैड्रिड" }
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "primera": "पहला", "que": "कि", "Madrid": "मैड्रिड" }
       "Una vez al día, bebo agua.":
         bases: { "agua": "पानी" }
   "es-0910":
@@ -81,24 +83,26 @@ cards:
       "Voy al gimnasio tres veces a la semana.":
         bases: { "veces": "बार", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0913":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ejercicio": "कसरत" }
     examples:
       "Hago ejercicio por la mañana.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "ejercicio": "कसरत", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Necesito más ejercicio.":
+        bases: { "más": "ज़्यादा", "ejercicio": "कसरत" }
   "es-0914":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Hago la compra los sábados.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La compra está en la bolsa.":
-        bases: { "en": "में" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "bolsa": "बैग" }
   "es-0915":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Doy un paseo por el parque después de cenar.":
         bases: { "un": "एक", "por": "से होकर", "el": "(पुल्लिंग का आर्टिकल)" }
       "Hacemos un paseo los domingos.":
-        bases: { "un": "एक" }
+        bases: { "un": "एक", "domingos": "इतवार" }
   "es-0916":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -117,7 +121,7 @@ cards:
       "Desayuno en la cocina.":
         bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La cocina está al lado del salón.":
-        bases: { "del": "का (de + el)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का (de + el)" }
   "es-0919":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -129,7 +133,7 @@ cards:
       "Mi móvil está en la mesa.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mesa": "मेज़" }
       "Llamo a Ana por el móvil.":
-        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Ana": "एना", "por": "के कारण; से", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0921":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -141,11 +145,13 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Uso el cepillo de dientes por la noche.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "por": "के समय; में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0922":
     examples:
       "Me despierto a las siete.":
         bases: { "Me": "(मैं) ख़ुद को", "a": "बजे", "siete": "सात" }
+      "Nos despertamos tarde los domingos.":
+        bases: { "domingos": "इतवार" }
   "es-0924":
     examples:
       "Me levanto temprano los días de trabajo.":
@@ -157,19 +163,19 @@ cards:
       "Me ducho después del gimnasio.":
         bases: { "Me": "(मैं) ख़ुद को", "del": "का (de + el)" }
       "Mi hermano se ducha por la noche.":
-        bases: { "hermano": "भाई", "se": "ख़ुद को", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "hermano": "भाई", "se": "ख़ुद को", "por": "के समय; में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0926":
     examples:
       "Me lavo las manos antes de comer.":
         bases: { "Me": "(मैं) ख़ुद को", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "Los niños se lavan la cara por la mañana.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "niños": "बच्चा; लड़का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0927":
     examples:
       "Me visto rápido por la mañana.":
         bases: { "Me": "(मैं) ख़ुद को", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Ana se viste con ropa cómoda.":
-        bases: { "Ana": "एना" }
+        bases: { "Ana": "एना", "ropa": "कपड़े", "cómoda": "आरामदायक" }
   "es-0901":
     examples:
       "Me acuesto a las once.":
@@ -179,7 +185,7 @@ cards:
   "es-0904":
     examples:
       "Los niños duermen en la misma cama.":
-        bases: { "duermen": "सोना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "misma": "वही; एक ही" }
+        bases: { "niños": "बच्चा; लड़का", "duermen": "सोना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "misma": "वही; एक ही" }
   "es-0928":
     examples:
       "Ana descansa en el parque.":
@@ -207,13 +213,13 @@ cards:
       "Paseamos por el centro los sábados.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
       "Mi abuelo pasea al perro cada tarde.":
-        bases: { "abuelo": "दादा; नाना" }
+        bases: { "abuelo": "दादा; नाना", "perro": "कुत्ता" }
   "es-0932":
     examples:
       "¿Estás listo para el trabajo?":
         bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
       "La cena está lista a las nueve.":
-        bases: { "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
   "es-0933":
     examples:
       "Me despierto temprano y entonces desayuno.":

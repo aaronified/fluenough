@@ -3,146 +3,264 @@ id: "es-bn-work"
 kind: "layer"
 core: "es-work"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কাজ"
+description: "কাজ আর কাজের জায়গা: পেশা, অফিস, বস, মাইনে আর শিফট, আর রোজগার করা, শেষ করা, বিক্রি করা আর উত্তর দেওয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0502":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কাজ; চাকরি"
+    notes: { "n1": "trabajo বিশেষ্য: কাজ বা চাকরি। ক্রিয়া trabajar: কাজ করা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "trabajo": "কাজ; চাকরি" }
     examples:
       "Tengo un trabajo nuevo.":
-        bases: { "un": "একটা" }
+        native: "আমার নতুন চাকরি হয়েছে।"
+        bases: { "un": "একটা", "trabajo": "কাজ; চাকরি" }
       "Mi trabajo es en la oficina.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার কাজ অফিসে।"
+        bases: { "trabajo": "কাজ; চাকরি", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0503":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "অফিস"
+    notes: { "n1": "oficina মানে অফিস: যে ঘর বা বাড়িতে লোকে কাজ করে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oficina": "অফিস" }
     examples:
       "La oficina está abierta hoy.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "অফিস আজ খোলা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oficina": "অফিস" }
       "Trabajo en la oficina.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি অফিসে কাজ করি।"
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oficina": "অফিস" }
   "es-0504":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বস"
+    notes: { "n1": "jefe মানে বস। মহিলা বস হলে la jefa।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "jefe": "বস" }
     examples:
+      "Mi jefe es simpático.":
+        native: "আমার বস মিশুকে।"
+        bases: { "jefe": "বস" }
       "El jefe llega temprano.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বস তাড়াতাড়ি আসেন।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "jefe": "বস" }
   "es-0505":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কর্মী"
+    notes: { "n1": "empleado মানে কর্মী। স্ত্রীলিঙ্গ la empleada।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "empleado": "কর্মী" }
     examples:
       "El empleado trabaja en la empresa.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কর্মী কোম্পানিতে কাজ করে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "empleado": "কর্মী", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Un empleado nuevo llega hoy.":
-        bases: { "Un": "একটা" }
+        native: "আজ একজন নতুন কর্মী আসছে।"
+        bases: { "Un": "একটা", "empleado": "কর্মী" }
   "es-0506":
+    native: "ডাক্তার"
+    notes:
+      "n1": "médico মানে ডাক্তার। মহিলা ডাক্তারকে la médica বা la médico বলে।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "médico": "ডাক্তার" }
     examples:
       "El médico trabaja en el hospital.":
+        native: "ডাক্তার হাসপাতালে কাজ করেন।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "médico": "ডাক্তার", "en": "মধ্যে" }
       "Llamo al médico.":
-        bases: { "médico": "ডাক্তার" }
+        native: "আমি ডাক্তারকে ফোন করি।"
+        bases: { "al": "-কে (a + el)", "médico": "ডাক্তার" }
   "es-0507":
+    native: "নার্স"
+    notes: { "n1": "enfermera মানে নার্স। পুংলিঙ্গ enfermero।" }
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "enfermera": "নার্স" }
     examples:
       "La enfermera ayuda al médico.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "enfermera": "নার্স" }
+        native: "নার্স ডাক্তারকে সাহায্য করে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "enfermera": "নার্স", "al": "-কে (a + el)" }
       "La enfermera trabaja por la noche.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "enfermera": "নার্স" }
+        native: "নার্স রাতে কাজ করে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "enfermera": "নার্স", "por": "-এ; সময়ে" }
   "es-0508":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "রাঁধুনি"
+    notes: { "n1": "cocinero মানে রাঁধুনি। ক্রিয়া cocinar: রান্না করা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cocinero": "রাঁধুনি" }
     examples:
       "El cocinero cocina la comida.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাঁধুনি খাবার রান্না করে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cocinero": "রাঁধুনি", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Mi hermano es cocinero.":
+        native: "আমার ভাই রাঁধুনি।"
+        bases: { "cocinero": "রাঁধুনি" }
   "es-0509":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ড্রাইভার"
+    notes:
+      "n1": "conductor মানে ড্রাইভার, গাড়ি, বাস বা ট্রেনের; কন্ডাক্টর নয়।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "conductor": "ড্রাইভার" }
     examples:
       "El conductor conduce el coche.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ড্রাইভার গাড়ি চালায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "conductor": "ড্রাইভার", "conduce": "(গাড়ি) চালানো" }
       "Un conductor llega tarde.":
-        bases: { "Un": "একটা", "tarde": "দেরি করে" }
+        native: "একজন ড্রাইভার দেরি করে আসে।"
+        bases: { "Un": "একটা", "conductor": "ড্রাইভার", "tarde": "দেরি করে" }
   "es-0510":
+    native: "ইঞ্জিনিয়ার"
+    notes: { "n1": "ingeniero মানে ইঞ্জিনিয়ার। স্ত্রীলিঙ্গ ingeniera।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ingeniero": "ইঞ্জিনিয়ার" }
     examples:
       "Mi padre es ingeniero.":
+        native: "আমার বাবা ইঞ্জিনিয়ার।"
         bases: { "ingeniero": "ইঞ্জিনিয়ার" }
       "El ingeniero necesita el documento.":
+        native: "ইঞ্জিনিয়ারের কাগজটা দরকার।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ingeniero": "ইঞ্জিনিয়ার" }
   "es-0511":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মিটিং"
+    notes: { "n1": "reunión মানে মিটিং। ক্রিয়া reunirse: একসঙ্গে বসা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "reunión": "মিটিং" }
     examples:
       "La reunión empieza a las nueve.":
+        native: "মিটিং নটায় শুরু।"
         bases:
           "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "reunión": "মিটিং"
           "a": "বাজা (-টায়)"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
       "Hay una reunión hoy en la oficina.":
-        bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আজ অফিসে একটা মিটিং আছে।"
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "reunión": "মিটিং", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0512":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "টাইমটেবিল; কাজের সময়"
+    notes: { "n1": "horario মানে টাইমটেবিল, কারও কাজের সময়ও।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "horario": "টাইমটেবিল; কাজের সময়" }
     examples:
       "El horario es nuevo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "টাইমটেবিলটা নতুন।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "horario": "টাইমটেবিল; কাজের সময়" }
       "Mi horario es de ocho a cuatro.":
-        bases: { "de": "থেকে", "a": "-কে; (কোথাও) দিকে" }
+        native: "আমার কাজের সময় আটটা থেকে চারটে।"
+        bases: { "horario": "টাইমটেবিল; কাজের সময়", "de": "থেকে", "a": "-কে; (কোথাও) দিকে" }
   "es-0513":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "টাকাপয়সা"
+    notes: { "n1": "dinero মানে টাকা। অনেক টাকা হলে mucho dinero।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "dinero": "টাকাপয়সা" }
     examples:
+      "No tengo dinero.":
+        native: "আমার টাকা নেই।"
+        bases: { "dinero": "টাকাপয়সা" }
       "El dinero no es todo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "টাকাই সব নয়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "dinero": "টাকাপয়সা", "todo": "সব কিছু" }
   "es-0514":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কোম্পানি"
+    notes: { "n1": "empresa মানে কোম্পানি বা ব্যবসা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "empresa": "কোম্পানি" }
     examples:
       "La empresa tiene dos oficinas.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কোম্পানির দুটো অফিস।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "empresa": "কোম্পানি", "oficinas": "অফিস" }
       "Mi hermana trabaja para una empresa grande.":
-        bases: { "para": "জন্য", "una": "একটা" }
+        native: "আমার বোন একটা বড় কোম্পানিতে কাজ করে।"
+        bases: { "para": "জন্য", "una": "একটা", "empresa": "কোম্পানি" }
   "es-0515":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "খদ্দের; কাস্টমার"
+    notes: { "n1": "cliente মানে খদ্দের। পুরুষ আর মহিলা দুজনের জন্যই একই শব্দ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cliente": "খদ্দের; কাস্টমার" }
     examples:
       "El cliente pide agua.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "খদ্দের জল চায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cliente": "খদ্দের; কাস্টমার" }
+      "Hoy hay muchos clientes.":
+        native: "আজ অনেক খদ্দের।"
+        bases: { "hay": "থাকা (আছে)", "muchos": "অনেক", "clientes": "খদ্দের; কাস্টমার" }
   "es-0516":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "শিফট; পালা"
+    notes: { "n1": "turno মানে কাজের শিফট, বা লাইনে পালা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "turno": "শিফট; পালা" }
     examples:
       "Mi turno empieza a las siete.":
-        bases: { "a": "বাজা (-টায়)", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমার শিফট সাতটায় শুরু।"
+        bases: { "turno": "শিফট; পালা", "a": "বাজা (-টায়)", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Hoy tengo el turno de la noche.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আজ আমার নাইট শিফট।"
+        bases:
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "turno": "শিফট; পালা"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-0517":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মাইনে; বেতন"
+    notes: { "n1": "sueldo মানে মাসে মাসে পাওয়া মাইনে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "sueldo": "মাইনে; বেতন" }
     examples:
       "El sueldo es bueno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "মাইনে ভালো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sueldo": "মাইনে; বেতন" }
+      "Mi sueldo es bajo.":
+        native: "আমার মাইনে কম।"
+        bases: { "sueldo": "মাইনে; বেতন" }
   "es-0518":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বিরতি; ব্রেক"
+    notes: { "n1": "pausa মানে ছোট বিরতি, যেমন কফির জন্য।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pausa": "বিরতি; ব্রেক" }
     examples:
       "Tengo una pausa a las once.":
-        bases: { "una": "একটা", "a": "বাজা (-টায়)", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "এগারোটায় আমার ব্রেক।"
+        bases: { "una": "একটা", "pausa": "বিরতি; ব্রেক", "a": "বাজা (-টায়)", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "La pausa es corta.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বিরতিটা ছোট।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pausa": "বিরতি; ব্রেক" }
   "es-0519":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "নথি; কাগজপত্র"
+    notes: { "n1": "documento মানে নথি বা কাগজ, যেমন ফর্ম বা চিঠি।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "documento": "নথি; কাগজপত্র" }
     examples:
       "Necesito el documento.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার কাগজটা দরকার।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "documento": "নথি; কাগজপত্র" }
       "¿Dónde está el documento?":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কাগজটা কোথায়?"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "documento": "নথি; কাগজপত্র" }
+  "es-0520":
+    native: "রোজগার করা; জেতা"
+    notes:
+      "n1": "ganar মানে টাকা রোজগার করা, বা খেলায় জেতা। এটা -ar ধরনের নিয়মিত ক্রিয়া: gano, ganas, gana।"
+    examples:
+      "Gano mucho dinero.":
+        native: "আমি অনেক টাকা রোজগার করি।"
+        bases: { "Gano": "রোজগার করা" }
+      "Mi hermano gana bien.":
+        native: "আমার ভাই ভালো রোজগার করে।"
+        bases: { "gana": "রোজগার করা" }
   "es-0521":
+    native: "শেষ করা"
+    notes:
+      "n1": "terminar মানে শেষ করা। এটা -ar ধরনের নিয়মিত ক্রিয়া: termino, terminas, termina।"
     examples:
       "Termino el trabajo a las cinco.":
+        native: "আমি পাঁচটায় কাজ শেষ করি।"
         bases:
+          "Termino": "শেষ করা"
           "el": "(পুংলিঙ্গের আর্টিকেল)"
           "a": "বাজা (-টায়)"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
       "¿Cuándo terminas la reunión?":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "তুমি মিটিং কখন শেষ করবে?"
+        bases: { "terminas": "শেষ করা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0522":
+    native: "বিক্রি করা"
+    notes:
+      "n1": "vender মানে বিক্রি করা। এটা -er ধরনের নিয়মিত ক্রিয়া: vendo, vendes, vende।"
     examples:
       "Vendemos pan en la tienda.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমরা দোকানে পাউরুটি বিক্রি করি।"
+        bases: { "Vendemos": "বিক্রি করা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La empresa vende muchos productos.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কোম্পানিটা অনেক জিনিস বিক্রি করে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vende": "বিক্রি করা", "muchos": "অনেক", "productos": "জিনিস; পণ্য" }
   "es-0523":
+    native: "উত্তর দেওয়া"
+    notes:
+      "n1": "contestar মানে উত্তর দেওয়া, প্রশ্ন, চিঠি বা ফোনের। এটা -ar ধরনের নিয়মিত ক্রিয়া: contesto, contestas, contesta।"
     examples:
       "Contesto el teléfono.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি ফোন ধরি।"
+        bases: { "Contesto": "উত্তর দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Por favor contesta la pregunta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pregunta": "প্রশ্ন" }
+        native: "প্রশ্নটার উত্তর দাও, প্লিজ।"
+        bases: { "Por": "জন্য", "favor": "অনুগ্রহ", "contesta": "উত্তর দেওয়া", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pregunta": "প্রশ্ন" }

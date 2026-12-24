@@ -26,12 +26,13 @@ cards:
       "Mi cuarto tiene una cama.":
         bases: { "una": "एक" }
   "es-0805":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "baño": "बाथरूम" }
     examples:
       "El baño es pequeño.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बाथरूम छोटा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "baño": "बाथरूम" }
       "Hay un baño en el piso.":
-        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "baño": "बाथरूम", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0806":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -127,6 +128,7 @@ cards:
       "El suelo está limpio.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "El suelo está sucio.":
+        native: "फ़र्श गंदा है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-0820":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
@@ -166,6 +168,7 @@ cards:
   "es-0825":
     examples:
       "Alquilo un piso.":
-        bases: { "un": "एक" }
+        bases: { "Alquilo": "किराए पर लेना या देना", "un": "एक" }
       "Alquilamos una casa.":
-        bases: { "una": "एक" }
+        native: "हम एक घर किराए पर लेते हैं।"
+        bases: { "Alquilamos": "किराए पर लेना या देना", "una": "एक" }

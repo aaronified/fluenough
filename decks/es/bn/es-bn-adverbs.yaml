@@ -3,138 +3,241 @@ id: "es-bn-adverbs"
 kind: "layer"
 core: "es-adverbs"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রিয়া-বিশেষণ: কতবার, কেমন করে, কখন"
+description: "কতবার (সব সময়, কখনও না, প্রায়ই, মাঝে মাঝে), কেমন করে (ভালো, খারাপ, আস্তে, তাড়াতাড়ি) আর কখন (আজ, কাল, এখন, আগে, পরে, সকাল সকাল, শিগগির) বোঝানোর শব্দ। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0320":
+    native: "সব সময়"
+    notes: { "n1": "siempre মানে সব সময়। উলটো nunca (কখনও না)।" }
     examples:
       "Siempre desayuno a las siete.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি সব সময় সাতটায় জলখাবার খাই।"
+        bases: { "Siempre": "সব সময়", "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Ana siempre llega temprano.":
-        bases: { "Ana": "আনা" }
+        native: "আনা সব সময় তাড়াতাড়ি আসে।"
+        bases: { "Ana": "আনা", "siempre": "সব সময়" }
   "es-0321":
+    native: "কখনও না"
+    notes:
+      "n1": "nunca মানে কখনও না। হয় একা nunca ক্রিয়ার আগে বসে (nunca como carne), নয়তো no আগে আর nunca পরে (no como nunca carne)। দুটোর মানেই: আমি কখনও মাংস খাই না।"
     examples:
+      "Nunca como carne.":
+        native: "আমি কখনও মাংস খাই না।"
+        bases: { "Nunca": "কখনও না" }
       "Mi padre nunca llega tarde.":
-        bases: { "padre": "বাবা", "tarde": "দেরি করে" }
+        native: "আমার বাবা কখনও দেরি করে আসেন না।"
+        bases: { "padre": "বাবা", "nunca": "কখনও না", "tarde": "দেরি করে" }
   "es-0322":
+    native: "মাঝে মাঝে"
+    notes:
+      "n1": "a veces মানে মাঝে মাঝে। দুটো শব্দ, এখানে একসঙ্গে শেখানো হচ্ছে।"
     bases: { "a": "-কে; (কোথাও) দিকে", "veces": "বার" }
     examples:
       "A veces cocino con mi madre.":
+        native: "মাঝে মাঝে আমি মায়ের সঙ্গে রান্না করি।"
         bases: { "A": "-কে; (কোথাও) দিকে", "veces": "বার", "con": "সঙ্গে", "madre": "মা" }
       "Ana y yo estudiamos juntos a veces.":
+        native: "আনা আর আমি মাঝে মাঝে একসঙ্গে পড়ি।"
         bases: { "Ana": "আনা", "juntos": "একসঙ্গে", "a": "-কে; (কোথাও) দিকে", "veces": "বার" }
   "es-0323":
+    native: "সাধারণত"
+    notes: { "n1": "normalmente মানে সাধারণত, সব সময় নয়।" }
     examples:
       "Normalmente ceno a las nueve.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি সাধারণত নটায় রাতের খাবার খাই।"
+        bases: { "Normalmente": "সাধারণত", "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Normalmente hablo con mi madre.":
-        bases: { "con": "সঙ্গে", "madre": "মা" }
+        native: "আমি সাধারণত মায়ের সঙ্গে কথা বলি।"
+        bases: { "Normalmente": "সাধারণত", "con": "সঙ্গে", "madre": "মা" }
   "es-0324":
-    bases: { "a": "-কে; (কোথাও) দিকে" }
+    native: "প্রায়ই"
+    notes: { "n1": "a menudo মানে প্রায়ই, অনেকবার। দুটো শব্দ।" }
+    bases: { "a": "-কে; (কোথাও) দিকে", "menudo": "প্রায়ই" }
     examples:
       "Mi hermana escribe a menudo.":
-        bases: { "hermana": "বোন", "a": "-কে; (কোথাও) দিকে" }
+        native: "আমার বোন প্রায়ই লেখে।"
+        bases: { "hermana": "বোন", "a": "-কে; (কোথাও) দিকে", "menudo": "প্রায়ই" }
       "Visitamos a menudo a la abuela.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "abuela": "ঠাকুমা; দিদিমা" }
+        native: "আমরা প্রায়ই ঠাকুমার সঙ্গে দেখা করতে যাই।"
+        bases:
+          "a": "-কে; (কোথাও) দিকে"
+          "menudo": "প্রায়ই"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "abuela": "ঠাকুমা; দিদিমা"
   "es-0325":
+    native: "প্রায়"
+    notes:
+      "n1": "casi মানে প্রায়। যে শব্দের কথা হচ্ছে তার আগে বসে: casi siempre (প্রায় সব সময়)।"
     examples:
       "Casi nunca llego tarde.":
-        bases: { "tarde": "দেরি করে" }
+        native: "আমি প্রায় কখনওই দেরি করি না।"
+        bases: { "Casi": "প্রায়", "tarde": "দেরি করে" }
       "Casi siempre compro pan.":
-        bases: { "pan": "পাউরুটি" }
+        native: "আমি প্রায় সব সময়ই পাউরুটি কিনি।"
+        bases: { "Casi": "প্রায়", "pan": "পাউরুটি" }
   "es-0326":
+    native: "ভালো; ভালোভাবে"
+    notes:
+      "n1": "bien মানে ভালোভাবে, কাজটা কত ভালো হচ্ছে। উলটো mal (খারাপভাবে)।"
     examples:
       "Ana habla bien el español.":
-        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)", "español": "স্প্যানিশ" }
+        native: "আনা ভালো স্প্যানিশ বলে।"
+        bases: { "Ana": "আনা", "bien": "ভালো; ভালোভাবে", "el": "(পুংলিঙ্গের আর্টিকেল)", "español": "স্প্যানিশ" }
+      "Cocino bien.":
+        native: "আমি ভালো রান্না করি।"
+        bases: { "bien": "ভালো; ভালোভাবে" }
   "es-0327":
+    native: "খারাপভাবে"
+    notes: { "n1": "mal মানে খারাপভাবে। উলটো bien।" }
     examples:
       "Hablo mal el inglés.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "inglés": "ইংরেজি" }
+        native: "আমি খারাপ ইংরেজি বলি।"
+        bases: { "mal": "খারাপভাবে", "el": "(পুংলিঙ্গের আর্টিকেল)", "inglés": "ইংরেজি" }
       "Ana come mal cuando está triste.":
-        bases: { "Ana": "আনা", "triste": "মন খারাপ" }
+        native: "মন খারাপ থাকলে আনা ভালো করে খায় না।"
+        bases: { "Ana": "আনা", "mal": "খারাপভাবে", "cuando": "যখন", "triste": "মন খারাপ" }
   "es-0328":
     native: "আস্তে আস্তে; ধীরে"
+    notes: { "n1": "despacio মানে আস্তে। উলটো rápido, তাড়াতাড়ি।" }
     examples:
       "Ana camina despacio.":
+        native: "আনা আস্তে হাঁটে।"
         bases: { "Ana": "আনা", "despacio": "আস্তে আস্তে; ধীরে" }
       "Habla despacio, por favor.":
+        native: "একটু আস্তে বলো, প্লিজ।"
         bases: { "despacio": "আস্তে আস্তে; ধীরে", "por": "দিয়ে; হয়ে", "favor": "অনুগ্রহ" }
   "es-0329":
+    native: "তাড়াতাড়ি"
+    notes: { "n1": "rápido মানে তাড়াতাড়ি, জোরে। despacio-র উলটো।" }
     examples:
       "Mi hermano come rápido.":
-        bases: { "hermano": "ভাই" }
+        native: "আমার ভাই তাড়াতাড়ি খায়।"
+        bases: { "hermano": "ভাই", "rápido": "তাড়াতাড়ি" }
       "Escribo rápido en el teclado.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি কিবোর্ডে তাড়াতাড়ি লিখি।"
+        bases: { "rápido": "তাড়াতাড়ি", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "teclado": "কিবোর্ড" }
   "es-0330":
     native: "খুব"
+    notes:
+      "n1": "muy মানে খুব। বিশেষণ বা অন্য ক্রিয়া-বিশেষণের আগে বসে: muy bien (খুব ভালো)।"
     examples:
       "Esta casa es muy grande.":
-        bases: { "muy": "খুব" }
+        native: "এই বাড়িটা খুব বড়।"
+        bases: { "casa": "বাড়ি", "muy": "খুব" }
       "Ana es muy simpática.":
+        native: "আনা খুব মিশুকে।"
         bases: { "Ana": "আনা", "muy": "খুব", "simpática": "মিশুকে; বন্ধুসুলভ" }
   "es-0331":
     native: "আজ"
+    notes: { "n1": "hoy মানে আজ। গতকাল হলো ayer আর আগামীকাল mañana।" }
     examples:
       "Hoy hablo con mi madre.":
+        native: "আজ আমি মায়ের সঙ্গে কথা বলি।"
         bases: { "Hoy": "আজ", "con": "সঙ্গে", "madre": "মা" }
       "Hoy es lunes.":
-        bases: { "Hoy": "আজ" }
+        native: "আজ সোমবার।"
+        bases: { "Hoy": "আজ", "lunes": "সোমবার" }
   "es-0332":
     native: "গতকাল"
+    notes: { "n1": "ayer মানে গতকাল। আগামীকালের জন্য mañana।" }
     examples:
       "Ayer llegué tarde a casa.":
-        bases: { "Ayer": "গতকাল", "tarde": "দেরি করে", "a": "-কে; (কোথাও) দিকে" }
+        native: "কাল আমি দেরি করে বাড়ি পৌঁছলাম।"
+        bases: { "Ayer": "গতকাল", "llegué": "পৌঁছনো", "tarde": "দেরি করে", "a": "-কে; (কোথাও) দিকে", "casa": "বাড়ি" }
       "Ayer compré pan.":
-        bases: { "Ayer": "গতকাল", "pan": "পাউরুটি" }
+        native: "কাল আমি পাউরুটি কিনলাম।"
+        bases: { "Ayer": "গতকাল", "compré": "কেনা", "pan": "পাউরুটি" }
   "es-0333":
     native: "এখন"
+    notes: { "n1": "ahora মানে এখন, এই মুহূর্তে।" }
     examples:
       "Ahora trabajo en Lima.":
+        native: "এখন আমি লিমায় কাজ করি।"
         bases: { "Ahora": "এখন", "en": "মধ্যে", "Lima": "লিমা" }
       "Ahora estudio español.":
+        native: "এখন আমি স্প্যানিশ পড়ি।"
         bases: { "Ahora": "এখন", "español": "স্প্যানিশ" }
   "es-0334":
+    native: "তারপর; পরে"
+    notes: { "n1": "luego মানে তারপর, বা পরে। después মানে -এর পরে।" }
     examples:
       "Luego trabajo en el jardín.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পরে আমি বাগানে কাজ করি।"
+        bases: { "Luego": "তারপর", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Comemos y luego estudiamos.":
+        native: "আমরা খাই, তারপর পড়াশোনা করি।"
+        bases: { "luego": "তারপর" }
   "es-0335":
+    native: "আগে"
+    notes: { "n1": "antes মানে আগে। উলটো después।" }
     examples:
       "Antes desayuno en casa.":
-        bases: { "en": "মধ্যে" }
+        native: "আগে আমি বাড়িতে জলখাবার খাই।"
+        bases: { "Antes": "আগে", "en": "মধ্যে", "casa": "বাড়ি" }
       "Antes de salir, cenamos.":
-        bases: { "de": "-এর, -র" }
+        native: "বেরোনোর আগে আমরা রাতের খাবার খাই।"
+        bases: { "Antes": "আগে", "de": "-এর, -র" }
   "es-0336":
+    native: "পরে"
+    notes: { "n1": "después মানে পরে। antes-এর উলটো।" }
     examples:
       "Después limpio la casa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "তারপর আমি বাড়ি পরিষ্কার করি।"
+        bases: { "Después": "পরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "casa": "বাড়ি" }
       "Después de cenar, escucho música.":
-        bases: { "de": "-এর, -র" }
+        native: "রাতের খাবারের পরে আমি গান শুনি।"
+        bases: { "Después": "পরে", "de": "-এর, -র", "música": "গান; সংগীত" }
   "es-0337":
+    native: "শিগগির"
+    notes: { "n1": "pronto মানে শিগগির, একটু পরেই।" }
     examples:
       "Pronto llega el tren.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ট্রেন শিগগিরই আসছে।"
+        bases: { "Pronto": "শিগগির", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Llego pronto a clase.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "clase": "ক্লাস" }
+        native: "আমি ক্লাসে তাড়াতাড়ি পৌঁছই।"
+        bases: { "pronto": "শিগগির", "a": "-কে; (কোথাও) দিকে", "clase": "ক্লাস" }
   "es-0338":
+    native: "তাড়াতাড়ি; আগেভাগে"
+    notes: { "n1": "temprano মানে তাড়াতাড়ি, আগেভাগে। উলটো tarde (দেরি করে)।" }
     examples:
       "Ana llega temprano.":
-        bases: { "Ana": "আনা" }
+        native: "আনা তাড়াতাড়ি আসে।"
+        bases: { "Ana": "আনা", "temprano": "তাড়াতাড়ি; আগেভাগে" }
       "Me levanto temprano.":
-        bases: { "Me": "আমাকে" }
+        native: "আমি তাড়াতাড়ি উঠি।"
+        bases: { "Me": "আমাকে", "levanto": "ওঠা; ওঠানো", "temprano": "তাড়াতাড়ি; আগেভাগে" }
   "es-0339":
+    native: "এখনও"
+    notes:
+      "n1": "todavía মানে এখনও, যা শেষ হয়নি তার কথায়। ya মানে এর মধ্যেই।"
     examples:
       "Todavía no sé la respuesta.":
-        bases: { "sé": "জানা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি এখনও উত্তরটা জানি না।"
+        bases: { "Todavía": "এখনও", "sé": "জানা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "respuesta": "উত্তর" }
+      "¿Todavía trabajas aquí?":
+        native: "তুমি এখনও এখানে কাজ করো?"
+        bases: { "Todavía": "এখনও" }
   "es-0340":
+    native: "এর মধ্যেই; আগেই"
+    notes: { "n1": "ya মানে এর মধ্যেই, যা ভাবার আগেই হয়ে গেছে।" }
     examples:
       "Ya sé la respuesta.":
-        bases: { "sé": "জানা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "উত্তরটা আমার জানা হয়ে গেছে।"
+        bases: { "Ya": "এর মধ্যেই; আগেই", "sé": "জানা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "respuesta": "উত্তর" }
       "Ya es tarde.":
-        bases: { "tarde": "দেরি করে" }
+        native: "এর মধ্যেই দেরি হয়ে গেছে।"
+        bases: { "Ya": "এর মধ্যেই; আগেই", "tarde": "দেরি করে" }
   "es-0341":
+    native: "রোজ"
+    notes: { "n1": "todos los días মানে রোজ, একটা দিনও বাদ না দিয়ে।" }
     bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "días": "দিন" }
     examples:
       "Todos los días bebo café.":
+        native: "আমি রোজ কফি খাই।"
         bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "días": "দিন" }
       "Hago ejercicio todos los días.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "días": "দিন" }
+        native: "আমি রোজ ব্যায়াম করি।"
+        bases: { "ejercicio": "ব্যায়াম", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "días": "দিন" }
