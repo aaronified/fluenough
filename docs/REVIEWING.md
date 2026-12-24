@@ -42,7 +42,7 @@ thing anyone can give these decks.
 
 ## Your code and languages
 
-1. Open **Settings**, find the **Reviewing** group and turn on **Review decks**.
+1. Open **Settings**, find the **Checking decks** group and turn on **Review decks**.
 2. The app asks first, then makes your **reviewer code** on your phone, like
    `FL-XXXX-XXXX-C`. Nothing is sent when you turn reviewing on. You can copy
    the code from Settings.
@@ -69,7 +69,7 @@ You can turn reviewing off whenever you like. Your code is kept.
 If the owner gave you a **reviewer key** (a line of text starting `FLK1.`), you
 are a Verified reviewer for the courses it names.
 
-1. Open **Settings > Reviewing > I have a reviewer key**, paste the key and tap
+1. Open **Settings > Checking decks > I have a reviewer key**, paste the key and tap
    **Unlock**. The app checks it on your phone, with no network. If you were not
    reviewing yet, it turns reviewing on and makes your reviewer code for you.
 2. The page then says **Verified** and ticks the courses the key unlocks. Those
@@ -230,12 +230,12 @@ use **Suggest a change** there, which the daily question does not offer.
 - **Recordings.** There is no recording option yet. A recording can only be
   flagged when it is bad, and the card then uses text-to-speech.
 - **How many a day** is yours to choose, in this guide's step and later in
-  Settings under **Reviewing**, **Questions a day**. The default is 10. What
+  Settings under **Checking decks**, **Questions a day**. The default is 10. What
   you do not answer waits for the next day.
 - **Sending.** Answers wait on your phone until you send them, and they go in
   **the same mail as your reviews that wait** (owner, 2026-10-30: "Send all
   pending review in that same mail"). Tap **Send answers** here, or **Send
-  review** in Settings under **Reviewing**: either way one mail opens in your
+  review** in Settings under **Checking decks**: either way one mail opens in your
   mail app with Fluenough's address, a file for each deck and a file for each
   language of answers. The subject is the review mail's,
   `[Fluenough review] CODE (languages)`. Do not change the files.
