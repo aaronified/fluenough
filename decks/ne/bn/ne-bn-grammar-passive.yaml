@@ -1,0 +1,24 @@
+schema: 1
+id: "ne-bn-grammar-passive"
+kind: "layer"
+core: "ne-grammar-passive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "যখন কাজ করা হয়: কর্মবাচ্য"
+description: "পাঁচটি ক্রিয়ার কর্মবাচ্য, কর্তা ছাড়া রূপে। নেপালিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "যখন কাজ করা হয়: কর্মবাচ্য"
+  slot_name: "সময়"
+  slots:
+    "now": "এখন হয়"
+    "past": "হয়েছে"
+    "future": "হবে"
+    "not-now": "হয় না"
+    "not-past": "হয়নি"
+  entries:
+    "lekhinu": "লেখা হওয়া"
+    "painu": "পাওয়া যাওয়া"
+    "dekhinu": "দেখা যাওয়া"
+    "bhaninu": "বলা হওয়া"
+  notes: "-इनु (-inu) দেওয়া ক্রিয়া কর্মবাচ্য: लेख्नु (lekhnu), লেখা, থেকে लेखिनु (lekhinu), লেখা হওয়া। -न्छ (-ncha) রূপ বলে কী করা হয় বা করা যায়: पाइन्छ (pāincha), পাওয়া যায়।"
