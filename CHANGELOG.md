@@ -26,7 +26,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Go back while setting up.** The page that asks what you want to learn now has a Back button, and the line above Continue says truly whether a check comes next.
 - **A clearer font check.** The app now asks whether the letters show properly, not whether you can read them.
 - **Deleting a language is clearer.** Capitals no longer matter when you type its name, the box stays in view, and a line says what is still missing.
-- **Setting up fits small phones.** With large text, the button that adds a language is in view at once and long button labels no longer touch the edges.
+- **Setting up fits small phones.** With large text, the button that adds a language is in view at once, long button labels no longer touch the edges, and the button on a language's skills sheet is no longer hidden behind the phone's navigation bar.
 - **Complete means complete.** A course is marked Complete only when all its bars are full, and a finished course no longer seems to miss one unit.
 
 ## [0.15.6] - 2026-12-13
