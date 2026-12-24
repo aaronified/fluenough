@@ -15,11 +15,11 @@ recommendations:
     creator: ["pa-anurag-singh"]
     year: 2012
     level: "A2"
-    briefing: { en: "A Punjabi comedy about Fateh Singh, a Jat villager who wants to marry a Canadian woman to get Canadian citizenship, and Pooja, a modern city woman who hopes to go to Canada to study fashion design. They meet at a passport office and end up sharing an apartment." }
+    briefing: { en: "A Punjabi comedy about Fateh Singh, a Jat villager who wants to marry a Canadian woman to get Canadian citizenship, and Pooja, a modern city woman who hopes to go to Canada to study fashion design. They meet at a passport office and end up sharing an apartment.", hi: "एक पंजाबी कॉमेडी: फ़तेह सिंह गाँव का एक जट्ट है, जो कनाडा की नागरिकता पाने के लिए किसी कनाडाई औरत से शादी करना चाहता है; पूजा शहर की आधुनिक लड़की है, जो फ़ैशन डिज़ाइन पढ़ने कनाडा जाना चाहती है। दोनों पासपोर्ट दफ़्तर में मिलते हैं और आख़िर में एक ही फ़्लैट में रहने लगते हैं।", bn: "একটা পাঞ্জাবি কমেডি: ফতেহ সিং গ্রামের এক জাট, কানাডার নাগরিকত্ব পেতে কানাডার কোনও মেয়েকে বিয়ে করতে চায়; পূজা শহরের আধুনিক মেয়ে, ফ্যাশন ডিজাইন পড়তে কানাডা যেতে চায়। পাসপোর্ট অফিসে তাদের দেখা হয়, আর শেষে এক ফ্ল্যাটেই থাকতে শুরু করে।" }
     questions:
-      - { id: "q1", prompt: { en: "Why does Fateh want to marry a Canadian woman?" }, options: { en: ["To get Canadian citizenship", "To open a restaurant", "To become a singer"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What does Pooja hope to study in Canada?" }, options: { en: ["Medicine", "Fashion design", "Law"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Where do Fateh and Pooja first meet?" }, options: { en: ["At a wedding", "At a school", "At a passport office"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Why does Fateh want to marry a Canadian woman?", hi: "फ़तेह कनाडाई औरत से शादी क्यों करना चाहता है?", bn: "ফতেহ কেন কানাডার মেয়েকে বিয়ে করতে চায়?" }, options: { en: ["To get Canadian citizenship", "To open a restaurant", "To become a singer"], hi: ["कनाडा की नागरिकता पाने के लिए", "रेस्टोरेंट खोलने के लिए", "गायक बनने के लिए"], bn: ["কানাডার নাগরিকত্ব পেতে", "রেস্তোরাঁ খুলতে", "গায়ক হতে"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Pooja hope to study in Canada?", hi: "पूजा कनाडा में क्या पढ़ना चाहती है?", bn: "পূজা কানাডায় কী পড়তে চায়?" }, options: { en: ["Medicine", "Fashion design", "Law"], hi: ["डॉक्टरी", "फ़ैशन डिज़ाइन", "क़ानून"], bn: ["ডাক্তারি", "ফ্যাশন ডিজাইন", "আইন"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where do Fateh and Pooja first meet?", hi: "फ़तेह और पूजा पहली बार कहाँ मिलते हैं?", bn: "ফতেহ আর পূজার প্রথম দেখা কোথায়?" }, options: { en: ["At a wedding", "At a school", "At a passport office"], hi: ["एक शादी में", "एक स्कूल में", "पासपोर्ट दफ़्तर में"], bn: ["একটা বিয়েতে", "একটা স্কুলে", "পাসপোর্ট অফিসে"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Punjab 1984
   - id: "pa-rec-punjab-1984"
@@ -28,11 +28,11 @@ recommendations:
     creator: ["pa-anurag-singh"]
     year: 2014
     level: "B2"
-    briefing: { en: "A Punjabi drama set in Punjab around Operation Blue Star in June 1984. In 1986 a mother, Satwant Kaur, waits every day outside a police station for news of her son Shiva, a college student who disappeared a year earlier." }
+    briefing: { en: "A Punjabi drama set in Punjab around Operation Blue Star in June 1984. In 1986 a mother, Satwant Kaur, waits every day outside a police station for news of her son Shiva, a college student who disappeared a year earlier.", hi: "जून 1984 के ऑपरेशन ब्लू स्टार के आसपास के पंजाब की कहानी। 1986 में सतवंत कौर नाम की एक माँ हर दिन थाने के बाहर अपने बेटे शिवा की ख़बर का इंतज़ार करती है, जो कॉलेज में पढ़ता था और एक साल पहले ग़ायब हो गया।", bn: "1984 সালের জুনের অপারেশন ব্লু স্টারের সময়কার পাঞ্জাব নিয়ে একটা পাঞ্জাবি ছবি। 1986 সালে সতবন্ত কৌর নামে এক মা রোজ থানার বাইরে ছেলে শিবার খবরের অপেক্ষায় বসে থাকেন; কলেজে পড়া ছেলেটা এক বছর আগে নিখোঁজ হয়েছে।" }
     questions:
-      - { id: "q1", prompt: { en: "What is the name of the mother?" }, options: { en: ["Satwant Kaur", "Jeeti", "Kammo"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What is her son Shiva?" }, options: { en: ["A farmer", "A college student", "A policeman"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Where does she wait every day for news of her son?" }, options: { en: ["At a railway station", "At a temple", "Outside a police station"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What is the name of the mother?", hi: "माँ का नाम क्या है?", bn: "মায়ের নাম কী?" }, options: { en: ["Satwant Kaur", "Jeeti", "Kammo"], hi: ["सतवंत कौर", "जीती", "कम्मो"], bn: ["সতবন্ত কৌর", "জিতি", "কম্মো"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is her son Shiva?", hi: "उनका बेटा शिवा क्या करता है?", bn: "তাঁর ছেলে শিবা কী করে?" }, options: { en: ["A farmer", "A college student", "A policeman"], hi: ["किसान", "कॉलेज का छात्र", "पुलिस वाला"], bn: ["চাষি", "কলেজের ছাত্র", "পুলিশ"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where does she wait every day for news of her son?", hi: "वे हर दिन अपने बेटे की ख़बर का इंतज़ार कहाँ करती हैं?", bn: "তিনি রোজ কোথায় ছেলের খবরের অপেক্ষা করেন?" }, options: { en: ["At a railway station", "At a temple", "Outside a police station"], hi: ["रेलवे स्टेशन पर", "मंदिर में", "थाने के बाहर"], bn: ["রেল স্টেশনে", "মন্দিরে", "থানার বাইরে"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Laung Laachi
   - id: "pa-rec-laung-laachi"
@@ -41,11 +41,11 @@ recommendations:
     creator: ["pa-amberdeep-singh"]
     year: 2018
     level: "A2"
-    briefing: { en: "A Punjabi film about Laachi, who loves to sing and dance. She marries Mehnga as her family wishes, but she asks him to pretend that they are strangers so that she can have the chance to fall in love first." }
+    briefing: { en: "A Punjabi film about Laachi, who loves to sing and dance. She marries Mehnga as her family wishes, but she asks him to pretend that they are strangers so that she can have the chance to fall in love first.", hi: "लाची की कहानी, जिसे गाना और नाचना बहुत पसंद है। वह परिवार की मर्ज़ी से मेहंगा से शादी करती है, पर उससे कहती है कि दोनों अजनबी होने का नाटक करें, ताकि उसे पहले प्यार करने का मौक़ा मिले।", bn: "লাচির গল্প, যে গাইতে আর নাচতে খুব ভালোবাসে। বাড়ির ইচ্ছেয় সে মেহঙ্গাকে বিয়ে করে, কিন্তু তাকে বলে দুজনে অচেনা হওয়ার ভান করতে, যাতে আগে প্রেমে পড়ার সুযোগটা পায়।" }
     questions:
-      - { id: "q1", prompt: { en: "What does Laachi love to do?" }, options: { en: ["Sing and dance", "Cook", "Paint"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What is the name of her husband?" }, options: { en: ["Ajitpal", "Mehnga", "Fateh"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What does she ask him to pretend?" }, options: { en: ["That he is rich", "That he is a doctor", "That they are strangers"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does Laachi love to do?", hi: "लाची को क्या करना बहुत पसंद है?", bn: "লাচি কী করতে খুব ভালোবাসে?" }, options: { en: ["Sing and dance", "Cook", "Paint"], hi: ["गाना और नाचना", "खाना बनाना", "चित्र बनाना"], bn: ["গাওয়া আর নাচা", "রান্না করা", "ছবি আঁকা"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of her husband?", hi: "उसके पति का नाम क्या है?", bn: "ওর স্বামীর নাম কী?" }, options: { en: ["Ajitpal", "Mehnga", "Fateh"], hi: ["अजीतपाल", "मेहंगा", "फ़तेह"], bn: ["অজিতপাল", "মেহঙ্গা", "ফতেহ"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does she ask him to pretend?", hi: "वह उससे किस बात का नाटक करने को कहती है?", bn: "সে স্বামীকে কীসের ভান করতে বলে?" }, options: { en: ["That he is rich", "That he is a doctor", "That they are strangers"], hi: ["कि वह अमीर है", "कि वह डॉक्टर है", "कि वे दोनों अजनबी हैं"], bn: ["যে সে বড়লোক", "যে সে ডাক্তার", "যে তারা দুজন অচেনা"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: The Legend of Maula Jatt
   - id: "pa-rec-the-legend-of-maula-jatt"
@@ -54,11 +54,11 @@ recommendations:
     creator: ["pa-bilal-lashari"]
     year: 2022
     level: "B2"
-    briefing: { en: "A Punjabi action film set in a fictionalised Punjab. Maula, the only survivor of an attack on his family's haveli, is raised by a woman called Daani and grows up to be a famous wrestler, until he is given his father's gandasa and must face the Natt clan." }
+    briefing: { en: "A Punjabi action film set in a fictionalised Punjab. Maula, the only survivor of an attack on his family's haveli, is raised by a woman called Daani and grows up to be a famous wrestler, until he is given his father's gandasa and must face the Natt clan.", hi: "एक काल्पनिक पंजाब की पंजाबी एक्शन फ़िल्म। परिवार की हवेली पर हुए हमले में अकेला बचा मौला, दानी नाम की औरत के हाथों पलता है और बड़ा होकर मशहूर पहलवान बनता है; फिर उसे अपने पिता का गंडासा मिलता है और नत्त क़बीले का सामना करना पड़ता है।", bn: "এক কাল্পনিক পাঞ্জাবের পাঞ্জাবি অ্যাকশন ছবি। পরিবারের হাভেলিতে হামলায় একমাত্র বেঁচে যাওয়া মৌলা দানি নামে এক মহিলার কাছে মানুষ হয়, বড় হয়ে নামী কুস্তিগির হয়; তারপর তার হাতে আসে বাবার গন্ডাসা, আর নত্ত গোষ্ঠীর মুখোমুখি হতে হয়।" }
     questions:
-      - { id: "q1", prompt: { en: "What does Maula become as a young man?" }, options: { en: ["A wrestler", "A teacher", "A singer"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who raises Maula after the attack?" }, options: { en: ["His uncle", "Daani", "Noori Natt"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which weapon does Maula get from his father?" }, options: { en: ["A sword", "A bow", "A gandasa"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does Maula become as a young man?", hi: "जवान होकर मौला क्या बनता है?", bn: "বড় হয়ে মৌলা কী হয়?" }, options: { en: ["A wrestler", "A teacher", "A singer"], hi: ["पहलवान", "अध्यापक", "गायक"], bn: ["কুস্তিগির", "শিক্ষক", "গায়ক"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who raises Maula after the attack?", hi: "हमले के बाद मौला को कौन पालता है?", bn: "হামলার পর মৌলাকে কে মানুষ করে?" }, options: { en: ["His uncle", "Daani", "Noori Natt"], hi: ["उसके चाचा", "दानी", "नूरी नत्त"], bn: ["ওর কাকা", "দানি", "নূরি নত্ত"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which weapon does Maula get from his father?", hi: "मौला को अपने पिता का कौन-सा हथियार मिलता है?", bn: "মৌলা বাবার কোন অস্ত্রটা পায়?" }, options: { en: ["A sword", "A bow", "A gandasa"], hi: ["तलवार", "धनुष", "गंडासा"], bn: ["তলোয়ার", "ধনুক", "গন্ডাসা"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Chaar Sahibzaade
   - id: "pa-rec-chaar-sahibzaade"
@@ -67,11 +67,11 @@ recommendations:
     creator: ["pa-harry-baweja"]
     year: 2014
     level: "B2"
-    briefing: { en: "A film in Punjabi and Hindi about the history of Guru Gobind Singh and his four sons. It shows the Battle of Chamkaur in December 1704, in which forty-two Sikhs fought a much larger Mughal force." }
+    briefing: { en: "A film in Punjabi and Hindi about the history of Guru Gobind Singh and his four sons. It shows the Battle of Chamkaur in December 1704, in which forty-two Sikhs fought a much larger Mughal force.", hi: "गुरु गोबिंद सिंह और उनके चार बेटों के इतिहास पर पंजाबी और हिंदी की फ़िल्म। इसमें दिसंबर 1704 की चमकौर की लड़ाई दिखाई गई है, जिसमें बयालीस सिख एक बहुत बड़ी मुग़ल फ़ौज से लड़े।", bn: "গুরু গোবিন্দ সিং আর তাঁর চার ছেলের ইতিহাস নিয়ে পাঞ্জাবি আর হিন্দি ছবি। এতে 1704 সালের ডিসেম্বরের চমকৌরের যুদ্ধ দেখানো হয়েছে, যেখানে বিয়াল্লিশ জন শিখ অনেক বড় মুঘল বাহিনীর সঙ্গে লড়েছিলেন।" }
     questions:
-      - { id: "q1", prompt: { en: "Whose four sons does the film tell about?" }, options: { en: ["Guru Tegh Bahadur", "Guru Nanak", "Guru Gobind Singh"] }, answer: 3 }
-      - { id: "q2", prompt: { en: "In which month and year is the Battle of Chamkaur?" }, options: { en: ["December 1704", "June 1984", "March 1849"] }, answer: 1 }
-      - { id: "q3", prompt: { en: "How many Sikhs fought in the Battle of Chamkaur?" }, options: { en: ["Seventy", "Forty-two", "Four"] }, answer: 2 }
+      - { id: "q1", prompt: { en: "Whose four sons does the film tell about?", hi: "फ़िल्म किसके चार बेटों की कहानी बताती है?", bn: "ছবিটা কার চার ছেলের কথা বলে?" }, options: { en: ["Guru Tegh Bahadur", "Guru Nanak", "Guru Gobind Singh"], hi: ["गुरु तेग़ बहादुर", "गुरु नानक", "गुरु गोबिंद सिंह"], bn: ["গুরু তেগ বাহাদুর", "গুরু নানক", "গুরু গোবিন্দ সিং"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "In which month and year is the Battle of Chamkaur?", hi: "चमकौर की लड़ाई किस महीने और साल में हुई?", bn: "চমকৌরের যুদ্ধ কোন মাসে, কোন সালে?" }, options: { en: ["December 1704", "June 1984", "March 1849"], hi: ["दिसंबर 1704", "जून 1984", "मार्च 1849"], bn: ["ডিসেম্বর 1704", "জুন 1984", "মার্চ 1849"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "How many Sikhs fought in the Battle of Chamkaur?", hi: "चमकौर की लड़ाई में कितने सिख लड़े?", bn: "চমকৌরের যুদ্ধে কতজন শিখ লড়েছিলেন?" }, options: { en: ["Seventy", "Forty-two", "Four"], hi: ["सत्तर", "बयालीस", "चार"], bn: ["সত্তর", "বিয়াল্লিশ", "চার"] }, answer: 2 }
     tags: ["unreviewed"]
   # Wikipedia: Pinjar (novel)
   - id: "pa-rec-pinjar"
@@ -81,9 +81,9 @@ recommendations:
     year: 1950
     level: "B2"
     script: "gurmukhi"
-    briefing: { en: "A Punjabi novel about Indian society during the partition of India in 1947. It tells the story of Puro, a Hindu woman who is abducted by a Muslim man called Rashid." }
+    briefing: { en: "A Punjabi novel about Indian society during the partition of India in 1947. It tells the story of Puro, a Hindu woman who is abducted by a Muslim man called Rashid.", hi: "1947 में भारत के बँटवारे के समय के समाज पर एक पंजाबी उपन्यास। यह पुरो की कहानी है, एक हिंदू औरत जिसे रशीद नाम का एक मुसलमान आदमी उठा ले जाता है।", bn: "1947 সালের দেশভাগের সময়কার ভারতীয় সমাজ নিয়ে একটা পাঞ্জাবি উপন্যাস। এটা পুরোর গল্প, এক হিন্দু মেয়ে, যাকে রশিদ নামে এক মুসলমান লোক তুলে নিয়ে যায়।" }
     questions:
-      - { id: "q1", prompt: { en: "During which event is the novel set?" }, options: { en: ["The partition of India", "The Second World War", "The Mughal wars"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who abducts Puro?" }, options: { en: ["Shiva", "Rashid", "Mehnga"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What do Puro's parents do when she escapes from him?" }, options: { en: ["They hide her", "They refuse to accept her", "They send her to London"] }, answer: 2 }
+      - { id: "q1", prompt: { en: "During which event is the novel set?", hi: "उपन्यास किस घटना के समय का है?", bn: "উপন্যাসটা কোন ঘটনার সময়কার?" }, options: { en: ["The partition of India", "The Second World War", "The Mughal wars"], hi: ["भारत का बँटवारा", "दूसरा विश्वयुद्ध", "मुग़लों की लड़ाइयाँ"], bn: ["দেশভাগ", "দ্বিতীয় বিশ্বযুদ্ধ", "মুঘলদের যুদ্ধ"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who abducts Puro?", hi: "पुरो को कौन उठा ले जाता है?", bn: "পুরোকে কে তুলে নিয়ে যায়?" }, options: { en: ["Shiva", "Rashid", "Mehnga"], hi: ["शिवा", "रशीद", "मेहंगा"], bn: ["শিবা", "রশিদ", "মেহঙ্গা"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What do Puro's parents do when she escapes from him?", hi: "जब पुरो उसके यहाँ से भाग आती है, तो उसके माँ-बाप क्या करते हैं?", bn: "ওর কাছ থেকে পুরো পালিয়ে এলে ওর বাবা-মা কী করেন?" }, options: { en: ["They hide her", "They refuse to accept her", "They send her to London"], hi: ["वे उसे छिपा देते हैं", "वे उसे अपनाने से मना कर देते हैं", "वे उसे लंदन भेज देते हैं"], bn: ["তাঁরা ওকে লুকিয়ে রাখেন", "তাঁরা ওকে ঘরে নিতে রাজি হন না", "তাঁরা ওকে লন্ডনে পাঠিয়ে দেন"] }, answer: 2 }
     tags: ["unreviewed"]
