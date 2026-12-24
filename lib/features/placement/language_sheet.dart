@@ -451,28 +451,30 @@ class _LanguageSheetState extends State<LanguageSheet> {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
         _resourcesCard(context),
-        if (widget.learned && widget.hasPlacement) ...<Widget>[
+        if (widget.learned &&
+            (widget.hasPlacement || _placedReview != null)) ...<Widget>[
           PickerHeading(l10n.pickerSectionLevel),
-          _Block(
-            child: Row(
-              children: <Widget>[
-                Expanded(
-                  child: Text(
-                    '${l10n.pickerFindBody(_languageName(l10n))}'
-                    '${widget.scripts.length > 1 ? ' ${l10n.pickerFindEachScript}' : ''}',
-                    style: theme.textTheme.bodyMedium,
+          if (widget.hasPlacement)
+            _Block(
+              child: Row(
+                children: <Widget>[
+                  Expanded(
+                    child: Text(
+                      '${l10n.pickerFindBody(_languageName(l10n))}'
+                      '${widget.scripts.length > 1 ? ' ${l10n.pickerFindEachScript}' : ''}',
+                      style: theme.textTheme.bodyMedium,
+                    ),
                   ),
-                ),
-                const SizedBox(width: 12),
-                FilledButton.tonal(
-                  key: const ValueKey<String>('sheet-find'),
-                  onPressed: () =>
-                      Navigator.of(context).pop(const SheetReply.find()),
-                  child: Text(l10n.placementFind),
-                ),
-              ],
+                  const SizedBox(width: 12),
+                  FilledButton.tonal(
+                    key: const ValueKey<String>('sheet-find'),
+                    onPressed: () =>
+                        Navigator.of(context).pop(const SheetReply.find()),
+                    child: Text(l10n.placementFind),
+                  ),
+                ],
+              ),
             ),
-          ),
           if (_placedReview case final choice?)
             _placedWordsRow(context, _languageName(l10n), choice),
         ],

@@ -14,6 +14,7 @@ import '../../core/data/spoken_languages.dart';
 import '../../core/decks/deck_index.dart' show decksBeforeReady;
 import '../../core/decks/language_catalog.dart';
 import '../../core/decks/notation.dart';
+import '../../core/placement/declaration_options.dart' show builtA1;
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
@@ -370,8 +371,15 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
         onNative: chosen
             ? (picked) => setState(() => _native[code] = picked)
             : null,
-        // A notation has no level to find (ADR-0041, ADR-0043).
-        hasPlacement: !isNotationCode(code),
+        // A notation has no level to find (ADR-0041, ADR-0043), nor has a
+        // course not written to A1, in any language it could be taught from.
+        hasPlacement:
+            !isNotationCode(code) &&
+            (learns
+                ? state.builtLevelOf(code) >= builtA1
+                : language
+                      .spokenNatives(spoken)
+                      .any((n) => n.progress.builtLevel >= builtA1)),
         findLanguage: _findLanguage[code] ?? true,
         findScripts: _findScripts[code] ?? const <String, bool>{},
         confirmStop: learns ? () => _confirmStop(state, language) : null,
@@ -596,7 +604,7 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
   Future<void> _findLevel(AppState state, CatalogLanguage language) async {
     final code = language.code;
     final native = state.courseNative(code);
-    // A passed script test stays, whatever the check finds.
+    // A passed script test stays, whatever a finished check finds.
     final skipped = state.scriptLessonsSkipped(code, native: native);
     final end = await openFindLevel(
       context,

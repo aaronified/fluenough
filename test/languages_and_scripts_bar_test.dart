@@ -469,6 +469,21 @@ void main() {
     });
 
     group('a language\'s sheet', () {
+      testWidgets('offers Find my level only for a course written to A1 '
+          '(#2416)', (tester) async {
+        await pumpFresh(
+          tester,
+          learning: const <String>['hi', 'ml'],
+          firstRun: false,
+        );
+        await openSheet(tester, 'hi');
+        expect(sheetKey('sheet-find'), findsOneWidget);
+        await closeSheet(tester);
+        await openSheet(tester, 'ml');
+        expect(sheetKey('sheet-stop'), findsOneWidget);
+        expect(sheetKey('sheet-find'), findsNothing);
+      });
+
       testWidgets('learning goes in steps, each with Back: scripts, then where '
           'to start, and nothing is saved until Continue', (tester) async {
         final state = await pumpFresh(tester);

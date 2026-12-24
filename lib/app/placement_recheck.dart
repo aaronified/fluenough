@@ -102,10 +102,17 @@ extension PlacementRecheck on AppState {
   }
 
   /// Whether placement holds anything of [code]: a deck it placed, or credit
-  /// still in the log.
+  /// still in the log. Letters skipped with no check ever finished are a
+  /// passed script test's, not placement's.
   bool holdsPlacement(String code) {
-    if (settings.placedDecks.any((id) => deckLanguage(id) == code)) return true;
     final moments = settings.placedAtOf(code);
+    if (settings.placedDecks.any(
+      (id) =>
+          deckLanguage(id) == code &&
+          (moments.isNotEmpty || !(deckById(id)?.isScript ?? false)),
+    )) {
+      return true;
+    }
     if (moments.isEmpty) return false;
     return progress.log.any(
       (e) =>
