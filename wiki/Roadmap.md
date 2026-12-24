@@ -164,6 +164,13 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2398](https://github.com/aaronified/fluenough/issues/2398) Switching Culture off marks the culture units Done
 - [#2399](https://github.com/aaronified/fluenough/issues/2399) A unit you are part way through is shown as "Not started" on the path
 - [#2400](https://github.com/aaronified/fluenough/issues/2400) The path, the unit page and the deck page give different counts for the same unit
+- [#2401](https://github.com/aaronified/fluenough/issues/2401) Sentences counted as open are labelled "Not open yet"
+- [#2402](https://github.com/aaronified/fluenough/issues/2402) Most answers on new words are recorded nowhere, while the app says they are
+- [#2403](https://github.com/aaronified/fluenough/issues/2403) Today says "15 of 15 min" after a few minutes, while Progress counts 1 or 4
+- [#2404](https://github.com/aaronified/fluenough/issues/2404) "Done for today" turns back into "Continue, 14 of 15 min" when the app is reopened
+- [#2405](https://github.com/aaronified/fluenough/issues/2405) A short side activity ends with "You've completed {language} for today"
+- [#2406](https://github.com/aaronified/fluenough/issues/2406) A course with no lessons (sign languages) says you have completed it for today
+- [#2407](https://github.com/aaronified/fluenough/issues/2407) Reviews fall due at the exact time of day, so practising a bit earlier than yesterday finds almost nothing
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
