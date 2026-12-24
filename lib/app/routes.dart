@@ -502,6 +502,10 @@ abstract final class AppNavigator {
       Navigator.of(context)
           .pushNamed(AppRoutes.learnLanguages, arguments: query);
 
+  /// The list of languages to add one from, Languages behind it (#2430).
+  static Future<void> openAddLanguage(BuildContext context) =>
+      openLearnLanguages(context, query: '');
+
   /// The Voices page; with [language], scrolled to that language's card
   /// (#233).
   static Future<void> openVoices(BuildContext context, {String? language}) =>

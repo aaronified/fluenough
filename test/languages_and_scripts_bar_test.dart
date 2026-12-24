@@ -22,6 +22,8 @@ import 'package:fluenough/core/tts/tts_engine.dart';
 import 'package:fluenough/features/decks/course_card.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/gallery/fixtures.dart';
+import 'package:fluenough/features/languages/languages_page.dart'
+    show LanguagesPage;
 import 'package:fluenough/features/placement/language_picker_page.dart';
 import 'package:fluenough/features/placement/language_row.dart';
 import 'package:fluenough/features/placement/picker_fixtures.dart';
@@ -892,7 +894,20 @@ void main() {
           final spanish = nameOf(state, 'es');
           await openMenu(tester);
           final items = find.byType(MenuItemButton);
-          expect(items, findsNWidgets(2));
+          // The two languages, then Add a language, in a menu centred under
+          // the pill (#2436).
+          expect(items, findsNWidgets(3));
+          expect(
+            find.descendant(
+              of: items.last,
+              matching: find.text(l10nOf(tester).languagesAdd),
+            ),
+            findsOneWidget,
+          );
+          expect(
+            tester.getCenter(items.first).dx,
+            moreOrLessEquals(tester.getCenter(zone()).dx, epsilon: 1),
+          );
           for (final name in <String>[hindi, spanish]) {
             expect(
               find.descendant(
@@ -928,6 +943,13 @@ void main() {
           await tester.pumpAndSettle();
           expect(state.shownLanguage, 'es');
           expect(find.byType(MenuItemButton), findsNothing);
+
+          await openMenu(tester);
+          await tester.tap(items.last);
+          // Not settled: the page waits for the list of languages.
+          await tester.pump();
+          await tester.pump(const Duration(seconds: 1));
+          expect(find.byType(LanguagesPage), findsOneWidget);
         }
 
         {

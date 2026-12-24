@@ -5,11 +5,13 @@
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/settings.dart';
+import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
 import 'package:fluenough/features/placement/native_choice.dart';
 import 'package:fluenough/features/settings/settings_page.dart';
 import 'package:fluenough/features/settings/research_page.dart';
 import 'package:fluenough/features/settings/your_decks_page.dart';
+import 'package:fluenough/features/today/today_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -67,6 +69,33 @@ Future<void> _tapItem(WidgetTester tester, String key) async {
 }
 
 void main() {
+  for (final page in const <Widget>[TodayPage(), DecksPage()]) {
+    testWidgets('with no language to learn, ${page.runtimeType} offers Add a '
+        'language, which opens the list (#2430)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      await pumpScreen(
+        tester,
+        page,
+        state: AppState.test(
+          decks: MemoryDeckSource(const <String, String>{}),
+          settings: SettingsNotifier(
+            spokenLanguages: const <String>['en'],
+            learningChosen: true,
+          ),
+        ),
+      );
+      final l10n = _l10n(tester);
+      expect(find.text(l10n.todayNoLanguage), findsOneWidget);
+      final add = find.widgetWithText(FilledButton, l10n.languagesAdd);
+      await tester.ensureVisible(add);
+      await tester.tap(add);
+      await tester.pump();
+      await tester.pump(const Duration(seconds: 1));
+      expect(find.byType(LanguagesPage), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+  }
+
   testWidgets('Settings: Your languages opens the Languages list, with no '
       'page of rows between', (tester) async {
     usePhone(tester);

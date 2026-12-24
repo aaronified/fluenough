@@ -581,6 +581,21 @@ void main() {
     expect(find.byKey(const ValueKey<String>('add-hi')), findsNothing);
   });
 
+  testWidgets('opened to add a language, it opens Add a language with an '
+      'empty search (#2430)', (tester) async {
+    usePhone(tester, textScale: 1.4);
+    await pumpScreen(
+      tester,
+      LanguagesPage(spokenList: pickerSpokenList, initialQuery: ''),
+      state: learner(),
+    );
+    await tester.pumpAndSettle();
+    final search = tester.widget<TextField>(
+      find.byKey(const ValueKey<String>('languages-add-search')),
+    );
+    expect(search.controller!.text, isEmpty);
+  });
+
   testWidgets('a filter pill keeps only the languages with that state', (
     tester,
   ) async {

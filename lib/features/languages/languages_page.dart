@@ -41,7 +41,8 @@ class LanguagesPage extends StatefulWidget {
   const LanguagesPage({super.key, this.spokenList, this.initialQuery});
 
   /// A language's name to open Add a language at, its search holding it, as
-  /// the deck search's shortcut to a course does (#918); null opens the list.
+  /// the deck search's shortcut to a course does (#918), or empty to open it
+  /// at every language; null opens the list.
   final String? initialQuery;
 
   /// The languages of `assets/languages.yaml`, for a test; null reads them
@@ -90,7 +91,7 @@ class _LanguagesPageState extends State<LanguagesPage> {
   /// languages are known (#918).
   void _openQuery() {
     final query = widget.initialQuery;
-    if (_queryOpened || query == null || query.trim().isEmpty) return;
+    if (_queryOpened || query == null) return;
     _queryOpened = true;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final all = _all;
