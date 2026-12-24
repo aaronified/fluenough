@@ -3,7 +3,18 @@ id: "kn-bn-grammar-indefinites"
 kind: "layer"
 core: "kn-grammar-indefinites"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কেউ, কিছু, কোথাও আর তাদের উল্টো"
+description: "কেউ, কিছু, কোথাও, আর তাদের উল্টো: কেউ না, কিছু না, কোথাও না, সবই প্রশ্নের শব্দ থেকে তৈরি। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "অনির্দিষ্ট শব্দ"
+  slot_name: "মানে"
   prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "yaaru": "কে"
+    "enu": "কী"
+    "elli": "কোথায়"
+    "yavaaga": "কখন"
+    "yavudu": "কোন"
+  notes: "প্রশ্নের শব্দে ಓ (ō) জুড়লে 'কেউ, কিছু' বোঝায়: ಯಾರೋ (yārō), কেউ, আর ಏನೋ (ēnō), কিছু। না বোঝাতে ಊ (ū) আর ಇಲ್ಲ (illa): ಯಾರೂ ಇಲ್ಲ (yārū illa), কেউ না, আর ಏನೂ ಇಲ್ಲ (ēnū illa), কিছু না।"

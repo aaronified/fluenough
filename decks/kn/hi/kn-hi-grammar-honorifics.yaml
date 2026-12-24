@@ -3,9 +3,13 @@ id: "kn-hi-grammar-honorifics"
 kind: "layer"
 core: "kn-grammar-honorifics"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "आदर: बड़ों से अदब से बोलना"
+description: "बड़ों, अनजान लोगों या दोस्त से बोलना: आदर वाली आज्ञा, आदर वाला 'आप', और इज़्ज़त दिखाने वाले शब्द। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "आदर"
+  slot_name: "किससे"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
     "maadu": "करना"
@@ -16,3 +20,5 @@ pattern:
     "kudi": "पीना"
     "oodu": "पढ़ना"
     "kodu": "देना"
+    "kooru": "बैठना"
+  notes: "दोस्त या बच्चे से सीधी आज्ञा में बोलते हैं: ಬಾ (bā), आओ। बड़ों, अनजान लोगों या कई लोगों से आदर वाला रूप: ಬನ್ನಿ (banni), आइए, और 'आप' के लिए ನೀವು (nīvu)। ದಯವಿಟ್ಟು (dayaviṭṭu) (कृपया) और ಸ್ವಾಮಿ (svāmi) (सर, जी) भी इज़्ज़त दिखाते हैं।"

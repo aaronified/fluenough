@@ -3,12 +3,19 @@ id: "kn-bn-grammar-emphasis"
 kind: "layer"
 core: "kn-grammar-emphasis"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জোর দেওয়া: শুধু, -ও"
+description: "শুধু একটা জিনিস, বা সঙ্গে আরেকটাও: শুধু জল, জলও। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "জোর"
+  slot_name: "মানে"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
+    "neeru": "জল"
+    "haalu": "দুধ"
     "pustaka": "বই"
     "mane": "বাড়ি"
     "avanu": "ও (ছেলে)"
     "avalu": "ও (মেয়ে)"
+  notes: "'শুধু' বোঝাতে শব্দের পরে ಮಾತ್ರ (mātra) বসে: ನೀರು ಮಾತ್ರ (nīru mātra), শুধু জল। '-ও' বোঝাতে তার পরে ಕೂಡ (kūḍa): ನೀರು ಕೂಡ (nīru kūḍa), জলও। যে শব্দে জোর, সেটা বদলায় না।"

@@ -3,9 +3,13 @@ id: "kn-hi-grammar-reported-speech"
 kind: "layer"
 core: "kn-grammar-reported-speech"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "कही हुई बात: उसने कहा कि"
+description: "किसी की कही या पूछी बात बताना: उसने कहा कि वह जाता है, उसने पूछा कि क्या वह जाता है। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "कही हुई बात"
+  slot_name: "क्या बताया"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
     "maadu": "करना"
@@ -17,3 +21,4 @@ pattern:
     "bare": "लिखना"
     "oodu": "पढ़ना"
     "kodu": "देना"
+  notes: "किसी की कही बात बताने के लिए वह वाक्य ಎಂದು (endu (कि) से पहले आता है, फिर ಹೇಳಿದ (hēḷida) (कहा): ಅವನು ಬರುತ್ತಾನೆ ಎಂದು ಹೇಳಿದ (avanu baruttāne endu hēḷida), उसने कहा कि वह आता है। हाँ-ना वाले सवाल के लिए क्रिया को ಆ (ā) पर ख़त्म करके ಕೇಳಿದ (kēḷida) (पूछा) लगाते हैं: ಅವನು ಬರುತ್ತಾನಾ ಎಂದು ಕೇಳಿದ (avanu baruttānā endu kēḷida)।"

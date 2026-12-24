@@ -3,9 +3,13 @@ id: "kn-bn-grammar-reported-speech"
 kind: "layer"
 core: "kn-grammar-reported-speech"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বলা কথা: ও বলল যে"
+description: "কারও বলা বা জিজ্ঞেস করা কথা জানানো: ও বলল যে ও যায়, ও জিজ্ঞেস করল ও যায় কিনা। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "বলা কথা"
+  slot_name: "কী জানানো হল"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
     "maadu": "করা"
@@ -17,3 +21,4 @@ pattern:
     "bare": "লেখা"
     "oodu": "পড়া"
     "kodu": "দেওয়া"
+  notes: "কারও বলা কথা জানাতে সেই বাক্যটা ಎಂದು (endu (যে)-র আগে বসে, তারপর ಹೇಳಿದ (hēḷida) (বলল): ಅವನು ಬರುತ್ತಾನೆ ಎಂದು ಹೇಳಿದ (avanu baruttāne endu hēḷida), ও বলল যে ও আসে। হ্যাঁ-না প্রশ্নের বেলায় ক্রিয়া শেষ হয় ಆ (ā) দিয়ে, আর বসে ಕೇಳಿದ (kēḷida) (জিজ্ঞেস করল): ಅವನು ಬರುತ್ತಾನಾ ಎಂದು ಕೇಳಿದ (avanu baruttānā endu kēḷida)।"
