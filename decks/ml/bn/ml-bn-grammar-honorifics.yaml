@@ -3,10 +3,17 @@ id: "ml-bn-grammar-honorifics"
 kind: "layer"
 core: "ml-grammar-honorifics"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমে সম্মানের রূপ"
+description: "'তুমি' আর 'ও' সম্মান করে বলার উপায়, ইংরেজি উইকিপিডিয়া নিবন্ধের সর্বনামের অংশ থেকে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "সাধারণ আর সম্মানের"
   slot_name: "রূপ"
+  slots:
+    "respectful": "সম্মানের রূপ"
   entries:
+    "nee": "তুমি (ঘরোয়া, একজন)"
     "avan": "ও (ছেলে)"
     "aval": "ও (মেয়ে)"
+  notes: "ঘরোয়া നീ (nī)-এর আনুষ্ঠানিক রূপ നിങ്ങൾ (niṅṅaḷ) আর সম্মানের বা দাপ্তরিক রূপ താങ്കൾ (tāṅkaḷ), আর সম্মান দেখাতে বহুবচন അവർ (avar) একজনের জন্যও বসে; সূত্র: ইংরেজি উইকিপিডিয়া, Malayalam grammar, Nouns (Pronouns)।"
