@@ -262,6 +262,13 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2504](https://github.com/aaronified/fluenough/issues/2504) "Reviews to send" shows an old count until the page is reopened
 - [#2505](https://github.com/aaronified/fluenough/issues/2505) "All good" is grey during a card review with no explanation
 - [#2506](https://github.com/aaronified/fluenough/issues/2506) "Skip for today" skips only one question
+- [#2507](https://github.com/aaronified/fluenough/issues/2507) "Send review" is active with nothing reviewed and opens an empty page
+- [#2509](https://github.com/aaronified/fluenough/issues/2509) Reviewing switched on without a language leads to empty pages with no way on
+- [#2511](https://github.com/aaronified/fluenough/issues/2511) Deck search result tabs and type chips are in English in other interface languages
+- [#2512](https://github.com/aaronified/fluenough/issues/2512) Progress shows raw tag codes such as dental-retroflex and vowel-length
+- [#2513](https://github.com/aaronified/fluenough/issues/2513) Badge set names mix English and Hindi in one list
+- [#2514](https://github.com/aaronified/fluenough/issues/2514) Voice descriptions on the Voices page are in English on a translated interface
+- [#2515](https://github.com/aaronified/fluenough/issues/2515) Hindi interface: several strings are unclear or wrong
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -293,6 +300,8 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2491](https://github.com/aaronified/fluenough/issues/2491) The pairs of percentages on the mastery chart are not explained
 - [#2496](https://github.com/aaronified/fluenough/issues/2496) Backups made on the same day cannot be told apart
 - [#2501](https://github.com/aaronified/fluenough/issues/2501) The "Offline" tick beside Situations looks like a connection problem
+- [#2508](https://github.com/aaronified/fluenough/issues/2508) The "Reviewing" setting is easily read as your own word reviews
+- [#2510](https://github.com/aaronified/fluenough/issues/2510) "Pause for an hour" and "Languages" do not say they apply only to Heard words
 - [#25](https://github.com/aaronified/fluenough/issues/25) F-Droid metadata and submission
 - [#30](https://github.com/aaronified/fluenough/issues/30) Script decks: document their conventions; positional forms for Arabic-script languages
 - [#99](https://github.com/aaronified/fluenough/issues/99) Culture decks: beyond the basics (tracking)
