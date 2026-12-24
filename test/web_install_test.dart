@@ -227,7 +227,13 @@ void main() {
       final l10n = l10nOf(tester);
       expect(find.text(l10n.webStorageIntro), findsOneWidget);
       expect(find.text(l10n.webStorageMayClear), findsOneWidget);
-      await tester.ensureVisible(find.text(l10n.webStorageKeepButton));
+      // To the middle of the screen: from its top edge, the text over the
+      // button would be above the screen, and stay there.
+      await Scrollable.ensureVisible(
+        tester.element(find.text(l10n.webStorageKeepButton)),
+        alignment: 0.5,
+      );
+      await tester.pumpAndSettle();
       await tester.tap(find.text(l10n.webStorageKeepButton));
       await tester.pumpAndSettle();
       expect(browser.kept, isTrue);
