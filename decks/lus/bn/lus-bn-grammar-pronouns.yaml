@@ -1,0 +1,23 @@
+schema: 1
+id: "lus-bn-grammar-pronouns"
+kind: "layer"
+core: "lus-grammar-pronouns"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সর্বনামের ছোট আর স্বাধীন রূপ"
+description: "মিজো সর্বনামের ছোট আর স্বাধীন রূপ, ইংরেজি Wiktionary থেকে। মিজোভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "সর্বনামের ছোট আর স্বাধীন রূপ"
+  slot_name: "রূপ"
+  slots:
+    "short": "ছোট রূপ"
+    "free": "স্বাধীন রূপ"
+  entries:
+    "ka": "আমি, আমার"
+    "i": "তুমি (একজন)"
+    "a": "সে, এটা"
+    "kan": "আমরা"
+    "in": "তোমরা"
+    "an": "তারা"
+  notes: "ছোট রূপ ক্রিয়া বা বিশেষ্যের আগে বসে (ka, i, a, kan, in, an); স্বাধীন রূপ একা বসে (kei, nang, ani, keini, nangni, anni)। স্বাধীন ani জোর দেওয়ার জন্য। রূপগুলো ইংরেজি Wiktionary থেকে (CC BY-SA)।"

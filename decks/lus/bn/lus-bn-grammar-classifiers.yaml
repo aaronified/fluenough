@@ -1,0 +1,26 @@
+schema: 1
+id: "lus-bn-grammar-classifiers"
+kind: "layer"
+core: "lus-grammar-classifiers"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "pa- সহ আর pa- ছাড়া সংখ্যা"
+description: "এক থেকে নয় সংখ্যা, pa- সমেত, আর জড় জিনিসের জন্য তাদের রূপ, ইংরেজি Wiktionary থেকে। মিজোভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "pa- সহ আর pa- ছাড়া সংখ্যা"
+  slot_name: "রূপ"
+  slots:
+    "pa": "pa- সহ (জীবন্ত কিছুর জন্য)"
+    "inanimate": "জড় জিনিসের জন্য"
+  entries:
+    "pakhat": "এক"
+    "pahnih": "দুই"
+    "pathum": "তিন"
+    "pali": "চার"
+    "panga": "পাঁচ"
+    "paruk": "ছয়"
+    "pasarih": "সাত"
+    "pariat": "আট"
+    "pakua": "নয়"
+  notes: "ইংরেজি Wiktionary-তে pa- সহ রূপটা মূল সংখ্যা হিসেবে দেওয়া, বেশির ভাগই 'জীবন্ত কিছুর জন্য' বলে চিহ্নিত, আর pa- ছাড়া রূপটা জড় জিনিসের জন্য (khat, hnih)।"
