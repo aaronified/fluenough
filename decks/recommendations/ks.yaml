@@ -17,11 +17,11 @@ recommendations:
     creator: ["ks-aamir-bashir"]
     year: 2010
     level: "B1"
-    briefing: { en: "An independent art house drama in Kashmiri whose title means autumn, and the feature-film directorial debut of Aamir Bashir. It stars Reza Naji and Shahnawaz Bhat, takes place in Srinagar and tells the story of a family who lives in the conflict-ridden region of Kashmir." }
+    briefing: { en: "An independent art house drama in Kashmiri whose title means autumn, and the feature-film directorial debut of Aamir Bashir. It stars Reza Naji and Shahnawaz Bhat, takes place in Srinagar and tells the story of a family who lives in the conflict-ridden region of Kashmir.", hi: "कश्मीरी की एक स्वतंत्र आर्ट फ़िल्म, जिसके नाम का मतलब पतझड़ है; यह आमिर बशीर की निर्देशक के रूप में पहली फ़ीचर फ़िल्म है। इसमें रज़ा नाजी और शाहनवाज़ भट हैं। श्रीनगर में घटती यह कहानी संघर्ष झेल रहे कश्मीर के एक परिवार की है।", bn: "কাশ্মীরি ভাষার এক স্বাধীন শিল্পধর্মী ছবি, যার নামের মানে পাতাঝরার ঋতু; পরিচালক হিসেবে আমির বশিরের প্রথম কাহিনিচিত্র। অভিনয়ে রেজা নাজি আর শাহনওয়াজ ভাট। শ্রীনগরের পটভূমিতে সংঘাতে জর্জরিত কাশ্মীরের এক পরিবারের গল্প।" }
     questions:
-      - { id: "q1", prompt: { en: "What does the title Harud mean?" }, options: { en: ["Autumn", "Winter", "Spring"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "In which city does the film take place?" }, options: { en: ["Jammu", "Srinagar", "Delhi"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "At which festival did it premiere in 2010?" }, options: { en: ["Cannes Film Festival", "Berlin Film Festival", "Toronto International Film Festival"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does the title Harud mean?", hi: "\"हारुद\" नाम का क्या मतलब है?", bn: "\"হারুদ\" নামের মানে কী?" }, options: { en: ["Autumn", "Winter", "Spring"], hi: ["पतझड़", "सर्दी", "बसंत"], bn: ["পাতাঝরার ঋতু", "শীত", "বসন্ত"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which city does the film take place?", hi: "फ़िल्म किस शहर में घटती है?", bn: "ছবির ঘটনা কোন শহরে?" }, options: { en: ["Jammu", "Srinagar", "Delhi"], hi: ["जम्मू", "श्रीनगर", "दिल्ली"], bn: ["জম্মু", "শ্রীনগর", "দিল্লি"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "At which festival did it premiere in 2010?", hi: "2010 में इसका प्रीमियर किस फ़ेस्टिवल में हुआ?", bn: "2010 সালে কোন উৎসবে এর প্রিমিয়ার হয়?" }, options: { en: ["Cannes Film Festival", "Berlin Film Festival", "Toronto International Film Festival"], hi: ["कान फ़िल्म फ़ेस्टिवल", "बर्लिन फ़िल्म फ़ेस्टिवल", "टोरंटो इंटरनेशनल फ़िल्म फ़ेस्टिवल"], bn: ["কান চলচ্চিত্র উৎসব", "বার্লিন চলচ্চিত্র উৎসব", "টরন্টো আন্তর্জাতিক চলচ্চিত্র উৎসব"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Shayar-e-Kashmir_Mahjoor, Kashmiri_cinema, Prabhat_Mukherjee
   - id: "ks-rec-shayar-e-kashmir-mahjoor"
@@ -30,11 +30,11 @@ recommendations:
     creator: ["ks-prabhat-mukherjee"]
     year: 1972
     level: "B1"
-    briefing: { en: "A biographical film about the Kashmiri poet Mahjoor, made in Urdu and Kashmiri as a joint venture of the Department of Information of Jammu and Kashmir and the filmmaker Prabhat Mukherjee. The cast includes Balraj Sahni and Parikshat Sahni." }
+    briefing: { en: "A biographical film about the Kashmiri poet Mahjoor, made in Urdu and Kashmiri as a joint venture of the Department of Information of Jammu and Kashmir and the filmmaker Prabhat Mukherjee. The cast includes Balraj Sahni and Parikshat Sahni.", hi: "कश्मीरी कवि महजूर के जीवन पर बनी फ़िल्म, जिसे जम्मू और कश्मीर के सूचना विभाग और फ़िल्मकार प्रभात मुखर्जी ने मिलकर उर्दू और कश्मीरी में बनाया। कलाकारों में बलराज साहनी और परीक्षित साहनी हैं।", bn: "কাশ্মীরি কবি মাহজুরের জীবন নিয়ে ছবি; জম্মু ও কাশ্মীরের তথ্য দপ্তর আর চলচ্চিত্রকার প্রভাত মুখোপাধ্যায় মিলে উর্দু আর কাশ্মীরিতে বানিয়েছেন। অভিনয়ে বলরাজ সাহনি, পরীক্ষিৎ সাহনি প্রমুখ।" }
     questions:
-      - { id: "q1", prompt: { en: "Whose life does the film tell?" }, options: { en: ["The poet Mahjoor", "The poet Rasul Mir", "The poet Rehman Rahi"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Which languages was the film made in?" }, options: { en: ["Tamil and Bengali", "Urdu and Kashmiri", "Persian and Sanskrit"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Who played the title role?" }, options: { en: ["Balraj Sahni", "Pran Kishore", "Parikshat Sahni"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Whose life does the film tell?", hi: "फ़िल्म किसके जीवन की कहानी कहती है?", bn: "ছবিটা কার জীবনের গল্প?" }, options: { en: ["The poet Mahjoor", "The poet Rasul Mir", "The poet Rehman Rahi"], hi: ["कवि महजूर", "कवि रसूल मीर", "कवि रहमान राही"], bn: ["কবি মাহজুর", "কবি রসুল মীর", "কবি রহমান রাহি"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which languages was the film made in?", hi: "फ़िल्म किन भाषाओं में बनी थी?", bn: "ছবিটা কোন কোন ভাষায় তৈরি?" }, options: { en: ["Tamil and Bengali", "Urdu and Kashmiri", "Persian and Sanskrit"], hi: ["तमिल और बांग्ला", "उर्दू और कश्मीरी", "फ़ारसी और संस्कृत"], bn: ["তামিল আর বাংলা", "উর্দু আর কাশ্মীরি", "ফারসি আর সংস্কৃত"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who played the title role?", hi: "मुख्य भूमिका किसने निभाई?", bn: "নামভূমিকায় কে ছিলেন?" }, options: { en: ["Balraj Sahni", "Pran Kishore", "Parikshat Sahni"], hi: ["बलराज साहनी", "प्राण किशोर", "परीक्षित साहनी"], bn: ["বলরাজ সাহনি", "প্রাণ কিশোর", "পরীক্ষিৎ সাহনি"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Kashmiri_cinema, Ezra_Mir
   - id: "ks-rec-pamposh"
@@ -43,9 +43,9 @@ recommendations:
     creator: ["ks-ezra-mir"]
     year: 1952
     level: "B1"
-    briefing: { en: "A 1952 documentary by Ezra Mir, whose title means lotus. It was the first Kashmiri film shown at the Cannes Film Festival." }
+    briefing: { en: "A 1952 documentary by Ezra Mir, whose title means lotus. It was the first Kashmiri film shown at the Cannes Film Festival.", hi: "एज़रा मीर की 1952 की डॉक्यूमेंट्री, जिसके नाम का मतलब कमल है। यह कान फ़िल्म फ़ेस्टिवल में दिखाई गई पहली कश्मीरी फ़िल्म थी।", bn: "এজরা মীরের 1952 সালের তথ্যচিত্র, যার নামের মানে পদ্ম। কান চলচ্চিত্র উৎসবে দেখানো প্রথম কাশ্মীরি ছবি এটাই।" }
     questions:
-      - { id: "q1", prompt: { en: "What does the title Pamposh mean?" }, options: { en: ["Lotus", "Saffron", "Snow"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What kind of film is Pamposh?" }, options: { en: ["A comedy", "A documentary", "A cartoon"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "At which film festival was it shown?" }, options: { en: ["Berlin", "Venice", "Cannes"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does the title Pamposh mean?", hi: "\"पंपोश\" नाम का क्या मतलब है?", bn: "\"পম্পোশ\" নামের মানে কী?" }, options: { en: ["Lotus", "Saffron", "Snow"], hi: ["कमल", "केसर", "बर्फ़"], bn: ["পদ্ম", "জাফরান", "তুষার"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What kind of film is Pamposh?", hi: "\"पंपोश\" किस तरह की फ़िल्म है?", bn: "\"পম্পোশ\" কী ধরনের ছবি?" }, options: { en: ["A comedy", "A documentary", "A cartoon"], hi: ["कॉमेडी", "डॉक्यूमेंट्री", "कार्टून"], bn: ["কমেডি", "তথ্যচিত্র", "কার্টুন"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "At which film festival was it shown?", hi: "यह किस फ़िल्म फ़ेस्टिवल में दिखाई गई?", bn: "এটা কোন চলচ্চিত্র উৎসবে দেখানো হয়?" }, options: { en: ["Berlin", "Venice", "Cannes"], hi: ["बर्लिन", "वेनिस", "कान"], bn: ["বার্লিন", "ভেনিস", "কান"] }, answer: 3 }
     tags: ["unreviewed"]
