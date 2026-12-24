@@ -471,8 +471,8 @@ class _ImportPageState extends State<ImportPage> {
 }
 
 /// A file that passed its check: the deck's name, its cards and licence, each
-/// card that will be left out with the reason (#2497), and the button that adds it, or replaces the deck added before with its
-/// id.
+/// card that will be left out with the reason (#2497), and the button that
+/// adds it, or replaces the deck added before with its id.
 class _CheckedDeck extends StatelessWidget {
   const _CheckedDeck({required this.check, required this.onAdd});
 

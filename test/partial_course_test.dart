@@ -252,4 +252,28 @@ void main() {
     expect(find.text(l10n.courseDownloadPartial), findsNothing);
     expect(find.text(l10n.deckDownloadsGetRest), findsNothing);
   });
+
+  testWidgets('new decks of a course that was finished are an update, not a '
+      'course only partly downloaded', (tester) async {
+    usePhone(tester);
+    final all = _files();
+    final remote = FakeDeckRemote(<String, String>{
+      for (final MapEntry(:key, :value) in all.entries)
+        if (!_late.contains(key)) key: value,
+    });
+    final state = await _tried(_partial(remote));
+    final downloads = state.deckDownloads!;
+    expect(downloads.isFinished('zz'), isTrue);
+
+    remote.files.addAll(all);
+    expect(await downloads.refreshIndex(), isTrue);
+    // The new unit is still told as not downloaded, not as coming.
+    expect(state.courseDownloadOf('zz'), CourseDownload.partial);
+    expect(_toDownload(state), hasLength(1));
+
+    await pumpScreen(tester, const DecksPage(), state: state);
+    final l10n = l10nOf(tester);
+    expect(find.text(l10n.courseDownloadPartial), findsNothing);
+    expect(find.text(l10n.deckDownloadsGetRest), findsNothing);
+  });
 }

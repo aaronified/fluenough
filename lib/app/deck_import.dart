@@ -83,11 +83,13 @@ final class DeckCardTaken extends DeckCheck {
 /// with an id another deck has. An id a deck added before has replaces that
 /// deck; the id of a deck that comes with the app is refused. A card listed by
 /// ref that no deck here can give is left out, and told in
-/// [DeckAccepted.leftOut].
+/// [DeckAccepted.leftOut]. Such a card is looked for in [refsFrom] when given:
+/// every deck the catalog reads, those the learner is not shown included.
 DeckCheck checkAddedDeck(
   String text, {
   required String fileName,
   required Iterable<DeckEntry> decks,
+  Iterable<DeckEntry>? refsFrom,
 }) {
   final Deck deck;
   try {
@@ -127,7 +129,7 @@ DeckCheck checkAddedDeck(
   final written = deck.refs.isEmpty
       ? const <String, Map<String, Card>>{}
       : cardsWrittenIn(<Deck>[
-          for (final entry in decks)
+          for (final entry in refsFrom ?? decks)
             if (entry.id != deck.id) entry.deck,
           deck,
         ]);

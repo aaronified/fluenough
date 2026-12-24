@@ -1726,8 +1726,12 @@ class AppState extends ChangeNotifier {
   bool get canAddDecks => deckCatalog.added != null;
 
   /// What adding [text], the file [fileName], as a deck would do (#22).
-  DeckCheck checkDeck(String text, String fileName) =>
-      checkAddedDeck(text, fileName: fileName, decks: decks);
+  DeckCheck checkDeck(String text, String fileName) => checkAddedDeck(
+    text,
+    fileName: fileName,
+    decks: decks,
+    refsFrom: _catalog.decks.followedBy(_catalog.hidden),
+  );
 
   /// Keeps [text], the file of [deck], with the decks added before,
   /// replacing one with its id, and reads the catalog again. The path puts

@@ -1,4 +1,5 @@
 import 'app_state.dart';
+import 'deck_downloads.dart';
 
 /// Where the download of a course that is not all here stands.
 enum CourseDownload {
@@ -8,7 +9,9 @@ enum CourseDownload {
   /// The last try failed, or was refused part way.
   failed,
 
-  /// Some of its files were never fetched, and nothing is fetching them.
+  /// Some of its files were never fetched, and nothing is fetching them: the
+  /// download was cut short, or new decks came out since it finished
+  /// ([DeckDownloads.isFinished]).
   partial,
 }
 
@@ -21,8 +24,8 @@ extension CourseDownloads on AppState {
     final downloads = deckDownloads;
     if (downloads == null) return null;
     final here = downloads.languagesOnPhone.contains(language);
-    // An update of a course that is all here, or the look for one that
-    // failed, leaves nothing out.
+    // Changed files of a course that is all here, or a look for an update
+    // that failed, leave nothing out.
     if (here && downloads.missing(language, settings.spokenLanguages).isEmpty) {
       return null;
     }

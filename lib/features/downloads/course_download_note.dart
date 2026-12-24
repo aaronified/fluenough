@@ -20,7 +20,8 @@ String deckToDownloadText(AppLocalizations l10n, CourseDownload? download) =>
 /// Says that [language]'s course is still downloading, or that only part of
 /// it is here, with a button that fetches the rest (#2441). It sits above
 /// what scrolls on Today, Decks and the badges, and is nothing once the
-/// whole course is here.
+/// whole course is here. New decks of a course that was finished are an
+/// update, which the update prompt and Languages I'm learning offer.
 class CourseDownloadNote extends StatelessWidget {
   const CourseDownloadNote({super.key, required this.language});
 
@@ -37,7 +38,11 @@ class CourseDownloadNote extends StatelessWidget {
       listenable: Listenable.merge(<Listenable>[downloads, state.settings]),
       builder: (context, _) {
         final download = state.courseDownloadOf(code);
-        if (download == null) return const SizedBox.shrink();
+        if (download == null ||
+            (download == CourseDownload.partial &&
+                downloads.isFinished(code))) {
+          return const SizedBox.shrink();
+        }
         final scheme = Theme.of(context).colorScheme;
         return Material(
           color: scheme.surfaceContainerHigh,

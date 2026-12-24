@@ -4,8 +4,8 @@ import '../l10n/app_localizations.dart';
 
 /// Whether the words about the microphone and the speech recogniser say
 /// "browser" and name a browser's way to allow the microphone, rather than
-/// "phone" and Android's Settings, and so with the few other words that differ. True in the web build. A test sets it to
-/// check both.
+/// "phone" and Android's Settings, and so with the few other words that
+/// differ. True in the web build. A test sets it to check both.
 bool browserWords = kIsWeb;
 
 /// Speaking: the microphone permission was refused.

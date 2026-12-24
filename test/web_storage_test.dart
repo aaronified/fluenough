@@ -8,10 +8,12 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/backup_files.dart';
 import 'package:fluenough/app/backup_store.dart';
 import 'package:fluenough/app/blob_store.dart';
+import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/saved_file.dart';
 import 'package:fluenough/core/backup/app_backup.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'support/kinds_course.dart';
 import 'support/memory_blob_store.dart';
 
 const String _deck = '''
@@ -19,6 +21,30 @@ schema: 1
 id: "hi-en-my-words"
 language: { code: "hi", iso639_3: "hin", name: "Hindi" }
 ''';
+
+const String _added = '''
+schema: 1
+id: "zz-en-mine"
+name: "Mine"
+kind: "vocab"
+language: { code: "zz", iso639_3: "zzz", name: "Testlang", script: "latin", tts: "es-ES" }
+native: { code: "en", iso639_3: "eng", name: "English" }
+license: "CC-BY-SA-4.0"
+cards:
+  - id: "zz-my-0001"
+    target: "sol"
+    native: "sun"
+''';
+
+/// The browser's decks, one of which is listed but cannot be read.
+class _OneUnreadable extends MemoryDeckStore {
+  _OneUnreadable(super.decks);
+
+  @override
+  Future<String> read(String path) => path.endsWith('broken.yaml')
+      ? Future<String>.error(StateError('refused'))
+      : super.read(path);
+}
 
 /// The app with its backups in [blobs], as a page load makes it.
 AppState _app(
@@ -68,6 +94,22 @@ void main() {
       );
       expect(await store.list(), isEmpty);
       expect(problems, hasLength(1));
+    });
+
+    test('one that cannot be read leaves the other decks in place', () async {
+      final mine = kindsDeck('zz', 'words', <KindsCard>[
+        kindsCard('zz-0001', 'casa', 'house'),
+      ]);
+      final catalog = await DeckCatalog(
+        MemoryDeckSource(mine),
+        added: _OneUnreadable(<String, String>{
+          'broken': _deck,
+          'zz-en-mine': _added,
+        }),
+      ).load();
+      expect(<String>[
+        for (final deck in catalog.decks) deck.id,
+      ], unorderedEquals(<String>['zz-en-words', 'zz-en-mine']));
     });
   });
 

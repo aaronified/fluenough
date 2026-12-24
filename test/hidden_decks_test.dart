@@ -7,6 +7,7 @@
 
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/deck_import.dart';
 import 'package:fluenough/app/memory_progress.dart';
 import 'package:fluenough/app/placement_plan.dart';
 import 'package:fluenough/app/placement_run_setup.dart';
@@ -279,6 +280,37 @@ void main() {
       expect(app.addedHiddenDecks, isEmpty);
       expect(ids(app.decks), <String>['zz-en-words']);
     });
+  });
+
+  test('a deck to add may list a card of a hidden deck, or of an adult deck '
+      'the learner is not shown (#2497)', () async {
+    final app = _state(<String, String>{
+      ...kindsCourse(),
+      ...kindsDeck('zz', 'adult', <KindsCard>[
+        kindsCard('zz-0701', 'tonto', 'fool'),
+      ], header: 'tags: ["offensive", "rated"]'),
+    });
+    await app.load();
+    expect(ids(app.decks), isNot(contains('zz-en-adult')));
+
+    final check = app.checkDeck('''
+schema: 1
+id: "zz-en-mine"
+name: "Mine"
+kind: "vocab"
+language: { code: "zz", iso639_3: "zzz", name: "Testlang", script: "latin", tts: "es-ES" }
+native: { code: "en", iso639_3: "eng", name: "English" }
+license: "CC-BY-SA-4.0"
+cards:
+  - ref: "zz-0501"
+  - ref: "zz-0701"
+  - ref: "zz-9999"
+''', 'mine.yaml');
+    expect(check, isA<DeckAccepted>());
+    expect((check as DeckAccepted).leftOut, <LeftOutCard>[
+      (cardId: 'zz-9999', reason: LeftOutReason.notFound),
+    ]);
+    expect(check.cardCount, 2);
   });
 
   group('a deck with a bad kind field', () {

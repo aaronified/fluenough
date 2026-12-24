@@ -1122,11 +1122,17 @@ class DeckCatalog {
     final added = this.added;
     if (added != null) {
       for (final path in await added.list()) {
-        final at = defer ? locateOn(added, path) : null;
-        if (at != null) {
-          disk[path] = at;
-        } else {
-          files[path] = await added.read(path);
+        try {
+          final at = defer ? locateOn(added, path) : null;
+          if (at != null) {
+            disk[path] = at;
+          } else {
+            files[path] = await added.read(path);
+          }
+        } on Object catch (e, stack) {
+          // One that cannot be read is left out, and told: the rest of the
+          // catalog still loads.
+          log?.error(describeError('Added deck $path', e, stack));
         }
       }
     }

@@ -1202,6 +1202,10 @@ class DeckDownloads extends ChangeNotifier {
   /// Languages I'm learning, and is not resumed at launch.
   bool isPaused(String language) => _paused.contains(language);
 
+  /// Whether [language]'s download was finished once: what it lacks now is an
+  /// update, offered as one, not a download cut short.
+  bool isFinished(String language) => _complete.contains(language);
+
   /// Why [language]'s last download failed, until it is tried again.
   DeckDownloadFailure? failureOf(String language) => _failures[language];
 
