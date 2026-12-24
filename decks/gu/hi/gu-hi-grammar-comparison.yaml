@@ -3,9 +3,16 @@ id: "gu-hi-grammar-comparison"
 kind: "layer"
 core: "gu-grammar-comparison"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "तुलना: ज़्यादा और सबसे"
+description: "हिंदी की तरह गुजराती में 'ज़्यादा' और 'सबसे' के शब्द विशेषण से पहले आते हैं, और 'से' तुलना वाली चीज़ के बाद। मात्रा वाले शब्दों की तुलना नहीं होती, इसलिए वे तालिका में नहीं हैं: ઘણા (ghaṇā), થોડા (thoḍā), કેટલા (keṭlā), દરેક (darek), બંને (banne), આખું (ākhum̐), પૂરતું (pūrtum̐), અનેક (anek), અમુક (amuk) और કેટલાક (keṭlāk)। जो विशेषण कोई पक्की हालत, आकार, क़िस्म या क्रिया से बना रूप बताते हैं, वे भी नहीं हैं: બંધ (bandh), ચાલુ (cālu), હાજર (hājar), બેભાન (bebhān), બેરોજગાર (berojgār), નિવૃત્ત (nivrutt), નિર્દોષ (nirdoś), ગેરકાયદે (gerkāyde), કાયદેસર (kāydesar), મફત (maphat), ઓનલાઇન (onlāin), સરકારી (sarkāri), વૈવાહિક (vaivāhik), રાષ્ટ્રીય (rāśṭriy), આંતરરાષ્ટ્રીય (āntarrāśṭriy), સ્થાનિક (sthānik), કાલ્પનિક (kālpanik), સંમત (sammat), અસંમત (asammat), ગોળ (goḷ), ચોરસ (coras), ભરેલું (bharelum̐), તૂટેલું (tuṭelum̐), ડરેલો (ḍarelo), હસતો (hasto) और ચમકતું (camktum̐)। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 table:
-
+  slot_name: "कितना"
+  slots:
+    "comparative": "ज़्यादा (से)"
+    "superlative": "सबसे"
 rules:
-
+  "gu-rule-comparison":
+    name: "ज़्यादा और सबसे"
+    explanation: "{1} (vadhāre) विशेषण से पहले आकर 'ज़्यादा' बताता है, और {2} (sauthi) 'सबसे'; विशेषण अपने आम रूप में रहता है। {3} (karatām̐) तुलना वाली चीज़ के बाद आता है, जैसे 'इससे ज़्यादा'।"

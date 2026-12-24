@@ -3,9 +3,12 @@ id: "gu-bn-grammar-irregular"
 kind: "layer"
 core: "gu-grammar-irregular"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অনিয়মিত ক্রিয়া"
+description: "চেনা ক্রিয়া যাদের অতীত নিয়ম মানে না, সঙ্গে তাদের ভবিষ্যৎ আর ভদ্র অনুরোধ। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "অনিয়মিত ক্রিয়া"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -19,3 +22,4 @@ pattern:
     "kahevun": "বলা"
     "thavun": "হওয়া"
     "suuvun": "ঘুমোনো; শোওয়া"
+  notes: "নিয়মিত ক্রিয়ার মূলে -યું (-yum̐) বসিয়ে অতীত হয়: બોલવું (bolvum̐), બોલ્યું (bolyum̐); આવવું (āvvum̐), આવ્યું (āvyum̐)। সবচেয়ে বেশি চলা ক্রিয়ার মধ্যে এগুলো তা করে না: જવું (javum̐) থেকে ગયું (gayum̐), લેવું લીધું (levum̐ lidhum̐), ખાવું ખાધું (khāvum̐ khādhum̐)। এদের ভবিষ্যৎ আর অনুরোধ নিয়মিত। এখানে অতীত দেওয়া হয়েছে ক্লীবলিঙ্গে; যথারীতি বদলায়: ગયો (gayo), ગઈ (gai), ગયું (gayum̐)।"
