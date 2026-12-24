@@ -5201,7 +5201,8 @@ class AppState extends ChangeNotifier {
   }
 
   /// The cards a lesson in [language] can teach, in their order: from
-  /// [deckId], or else from the pending units (ADR-0013). Those not taught
+  /// [deckId], or from [deckIds], a unit's decks in their order,
+  /// or else from the pending units (ADR-0013). Those not taught
   /// yet that can be drilled now, and with [tags] given, only those
   /// carrying one of them: a deck page's tag chips. A sentence waits until
   /// its words and rules are known, and a rules table's cell until its word
@@ -5209,10 +5210,12 @@ class AppState extends ChangeNotifier {
   List<Card> untaughtCards(
     String language, {
     String? deckId,
+    Set<String>? deckIds,
     Set<String> tags = const <String>{},
   }) {
-    final cards = deckId != null
-        ? deckById(deckId)?.cards ?? const <Card>[]
+    final from = deckId == null ? deckIds : <String>{deckId};
+    final cards = from != null
+        ? <Card>[for (final id in from) ...?deckById(id)?.cards]
         : <Card>[
             ..._alternating(<List<DeckEntry>>[
               for (final unit in pendingUnits)
@@ -5280,7 +5283,7 @@ class AppState extends ChangeNotifier {
     final cards = <Card>[
       for (final card in untaughtCards(
         request.language!,
-        deckId: request.deckIds?.single,
+        deckIds: request.deckIds,
         tags: request.tags,
       ))
         if (!exclude.contains(card.id) &&

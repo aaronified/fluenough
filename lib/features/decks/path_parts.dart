@@ -55,20 +55,20 @@ String levelLine(AppLocalizations l10n, CefrLevel level) => switch (level) {
 };
 
 /// The status pill of a word, a rule or a sentence: Known, Learning 64%,
-/// New, or for a sentence not taught, Not open yet.
+/// New, or for a sentence not taught, Not learnt yet or Not open yet.
 class MasteryChip extends StatelessWidget {
-  const MasteryChip({super.key, required this.mastery, this.notOpen = false});
+  const MasteryChip({super.key, required this.mastery, this.untaught});
 
   final Mastery mastery;
 
-  /// A sentence no lesson has taught yet.
-  final bool notOpen;
+  /// For a sentence no lesson has taught yet, whether it is open.
+  final UntaughtSentence? untaught;
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
-    final (bg, fg) = notOpen
+    final (bg, fg) = untaught != null
         ? (scheme.surfaceContainerHighest, scheme.onSurfaceVariant)
         : switch (mastery.level) {
             MasteryLevel.known => (
@@ -85,7 +85,7 @@ class MasteryChip extends StatelessWidget {
             ),
           };
     return Pill(
-      text: masteryName(l10n, mastery, notOpen: notOpen),
+      text: masteryName(l10n, mastery, untaught: untaught),
       background: bg,
       foreground: fg,
     );
@@ -93,20 +93,21 @@ class MasteryChip extends StatelessWidget {
 }
 
 /// Where a word, rule or sentence stands, as its chip says it: Known,
-/// Learning 64%, New, or for a sentence no lesson has taught, Not open yet.
+/// Learning 64%, New, or for a sentence no lesson has taught, Not learnt yet
+/// once it is open and Not open yet before.
 String masteryName(
   AppLocalizations l10n,
   Mastery mastery, {
-  bool notOpen = false,
-}) => notOpen
-    ? l10n.unitNotOpen
-    : switch (mastery.level) {
-        MasteryLevel.known => l10n.unitKnown,
-        MasteryLevel.learning => l10n.unitLearning(
-          (mastery.share * 100).round(),
-        ),
-        MasteryLevel.fresh => l10n.unitNew,
-      };
+  UntaughtSentence? untaught,
+}) => switch (untaught) {
+  UntaughtSentence.locked => l10n.unitNotOpen,
+  UntaughtSentence.open => l10n.setNotLearnt,
+  null => switch (mastery.level) {
+    MasteryLevel.known => l10n.unitKnown,
+    MasteryLevel.learning => l10n.unitLearning((mastery.share * 100).round()),
+    MasteryLevel.fresh => l10n.unitNew,
+  },
+};
 
 /// A small rounded label: a status, a level, a count.
 class Pill extends StatelessWidget {

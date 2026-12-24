@@ -49,15 +49,17 @@ class DrillRequest {
     : this(daily: true, language: language, keepGoing: keepGoing);
 
   /// A lesson (ADR-0024): new words from [language]'s pending units, or with
-  /// [deckId] from that deck, taught, checked and practised. With [tags], only
+  /// [deckId] from that deck, or with [deckIds] from those, a unit's, taught,
+  /// checked and practised. With [tags], only
   /// words carrying one of them: a deck page's "+ Learn" as its tag chips
   /// filter it.
   DrillRequest.lesson({
     required String language,
     String? deckId,
+    Set<String>? deckIds,
     Set<String> tags = const <String>{},
   }) : this(
-         deckIds: deckId == null ? null : <String>{deckId},
+         deckIds: deckId == null ? deckIds : <String>{deckId},
          lesson: true,
          language: language,
          tags: tags,

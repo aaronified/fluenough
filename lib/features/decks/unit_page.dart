@@ -213,8 +213,14 @@ class _UnitPageState extends State<UnitPage> {
         final large = isLargeText(context);
         final ids = <String>{for (final e in decks) e.id};
         final due = state.buildSession(DrillRequest(deckIds: ids)).due.length;
-        // Learn walks every card of the unit, taught or not; the label is
-        // Relearn once all are taught, and the counts are information only.
+        // Learn is a lesson on the unit's words not learned yet, as a deck
+        // page's is (#2390). With none it is the walkthrough, which shows
+        // every card of the unit and records nothing: Relearn, once all are
+        // taught. The counts are information only.
+        final lesson = DrillRequest.lesson(
+          language: language.code,
+          deckIds: ids,
+        );
         final walk = state.walkCards(decks);
         final fresh = state.newToWalk(<Card>[for (final w in walk) w.card]);
         var section = 0;
@@ -416,7 +422,7 @@ class _UnitPageState extends State<UnitPage> {
                           card: card,
                           language: language,
                           mastery: answers.of(card.id),
-                          notOpen: !state.isTaught(card),
+                          untaught: untaughtSentence(state, card),
                           onTap: () => showWordSheet(
                             context,
                             card: card,
@@ -476,9 +482,11 @@ class _UnitPageState extends State<UnitPage> {
               subtext: l10n.unitLearnSubtext(fresh, due),
               onPressed: walk.isEmpty
                   ? null
-                  : () => AppNavigator.openWalkthrough(context, <String>[
-                      for (final entry in decks) entry.id,
-                    ]),
+                  : () => state.lessonFor(lesson).isNotEmpty
+                        ? AppNavigator.startDrill(context, lesson)
+                        : AppNavigator.openWalkthrough(context, <String>[
+                            for (final entry in decks) entry.id,
+                          ]),
             ),
           ),
         );
@@ -712,7 +720,7 @@ class CardRow extends StatelessWidget {
     required this.language,
     required this.mastery,
     required this.onTap,
-    this.notOpen = false,
+    this.untaught,
     this.phrasebook = false,
     this.waiting,
   });
@@ -721,7 +729,7 @@ class CardRow extends StatelessWidget {
   final LanguageInfo language;
   final Mastery mastery;
   final VoidCallback onTap;
-  final bool notOpen;
+  final UntaughtSentence? untaught;
 
   /// Whether it is a phrasebook chunk.
   final bool phrasebook;
@@ -789,7 +797,7 @@ class CardRow extends StatelessWidget {
           )
         : phrasebook
         ? null
-        : MasteryChip(mastery: mastery, notOpen: notOpen);
+        : MasteryChip(mastery: mastery, untaught: untaught);
     return Semantics(
       hint: closed ? l10n.unitWhyClosedHint : l10n.unitOpenWord,
       child: MergeSemantics(

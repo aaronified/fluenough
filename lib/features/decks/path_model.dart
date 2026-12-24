@@ -200,6 +200,19 @@ enum UnitStatus {
 /// phrase, or anything put in order to produce it (ADR-0024).
 bool isSentence(Card card) => isSentenceCard(card);
 
+/// Where a sentence no lesson has taught yet stands (#2401): still waiting for
+/// its words and rules, or open to be learned.
+enum UntaughtSentence { locked, open }
+
+/// [card] as an [UntaughtSentence], or null for a word, or a sentence taught.
+UntaughtSentence? untaughtSentence(AppState state, Card card) {
+  if (!isSentence(card) || state.isTaught(card)) return null;
+  final language = state.deckOf(card)?.language.code;
+  return language == null || state.unlocksFor(language).isOffered(card)
+      ? UntaughtSentence.open
+      : UntaughtSentence.locked;
+}
+
 /// What a unit teaches, as its screen lists it.
 class UnitContent {
   UnitContent(this.decks) {

@@ -29,7 +29,7 @@ import '../../ui/widgets/target_text.dart';
 import 'deck_content.dart';
 import 'deck_facts.dart';
 import 'passage_preview.dart';
-import 'path_model.dart' show isSentence;
+import 'path_model.dart';
 import 'path_parts.dart';
 import 'unreviewed_notice.dart';
 import 'word_mastery.dart';
@@ -260,7 +260,7 @@ class _DeckDetailPageState extends State<DeckDetailPage> {
                     language: entry.language,
                     showReading: state.settings.showRomanisation,
                     mastery: answers.of(card.id),
-                    notOpen: isSentence(card) && !state.isTaught(card),
+                    untaught: untaughtSentence(state, card),
                     onTap: () => showWordSheet(
                       context,
                       card: card,
@@ -448,7 +448,7 @@ class _WordRow extends StatelessWidget {
     required this.language,
     required this.showReading,
     required this.mastery,
-    required this.notOpen,
+    required this.untaught,
     required this.onTap,
   });
 
@@ -456,7 +456,7 @@ class _WordRow extends StatelessWidget {
   final LanguageInfo language;
   final bool showReading;
   final Mastery mastery;
-  final bool notOpen;
+  final UntaughtSentence? untaught;
   final VoidCallback onTap;
 
   @override
@@ -523,7 +523,7 @@ class _WordRow extends StatelessWidget {
                         textAlign: TextAlign.start,
                         style: theme.textTheme.bodyMedium,
                       ),
-                      MasteryChip(mastery: mastery, notOpen: notOpen),
+                      MasteryChip(mastery: mastery, untaught: untaught),
                     ],
                   ),
                 ),
