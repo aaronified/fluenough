@@ -151,6 +151,10 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 
 ## Approved, not scheduled
 
+- [#2388](https://github.com/aaronified/fluenough/issues/2388) Culture, proverb, multi-word verb and professional decks switch off the very skills they were meant to ask
+- [#2389](https://github.com/aaronified/fluenough/issues/2389) "Which is it in {language}?" prints the answer as the question
+- [#2390](https://github.com/aaronified/fluenough/issues/2390) Learn on a unit page only shows the cards and records nothing
+- [#2391](https://github.com/aaronified/fluenough/issues/2391) Two options have the same meaning and only one of them is accepted
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -231,6 +235,8 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#344](https://github.com/aaronified/fluenough/issues/344) Listening in context: content, in phases
 - [#345](https://github.com/aaronified/fluenough/issues/345) Release signing: developer console account and registration
 - [#346](https://github.com/aaronified/fluenough/issues/346) Release signing: prove ownership in the APK
+- [#346](https://github.com/aaronified/fluenough/issues/346) Release signing: prove ownership in the APK
+- [#349](https://github.com/aaronified/fluenough/issues/349) Word-order tiles: content for 1,098 cards
 - [#349](https://github.com/aaronified/fluenough/issues/349) Word-order tiles: content for 1,098 cards
 - [#350](https://github.com/aaronified/fluenough/issues/350) Language paths: new languages, one full course each
 - [#351](https://github.com/aaronified/fluenough/issues/351) New course: Punjabi
