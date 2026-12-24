@@ -105,6 +105,7 @@ class RenderWordAndMeaning extends RenderBox
     double width,
     Size Function(RenderBox child, BoxConstraints constraints) measure, {
     void Function(RenderBox child, Offset at, Size size)? place,
+    double least = 0,
   }) {
     final status = _status;
     final mark = status == null
@@ -130,7 +131,9 @@ class RenderWordAndMeaning extends RenderBox
     final text = beside
         ? math.max(word.height, meaning.height)
         : word.height + _lead + meaning.height;
-    final height = math.max(text, mark.height);
+    // [least]: the height the row is given at least, which the text and the
+    // status are centred in.
+    final height = math.max(least, math.max(text, mark.height));
     if (place != null) {
       final top = _centred ? (height - text) / 2 : 0.0;
       double down(double own) => beside && _centred ? (text - own) / 2 : 0;
@@ -167,6 +170,7 @@ class RenderWordAndMeaning extends RenderBox
           child.layout(constraints, parentUsesSize: true);
           return child.size;
         },
+        least: constraints.minHeight,
         place: (child, at, own) {
           (child.parentData! as _Slot).offset =
               _textDirection == TextDirection.rtl

@@ -546,6 +546,42 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
+    testWidgets('on a phone held sideways with the keyboard up everything '
+        'scrolls, and the box keeps its focus and its text', (tester) async {
+      await open(tester, size: const Size(640, 360));
+      final box = find.byKey(const ValueKey<String>('delete-name'));
+      await tester.ensureVisible(box);
+      await tester.tap(box);
+      await tester.enterText(box, 'Telu');
+      await tester.pump();
+      EditableTextState field() => tester.state<EditableTextState>(
+        find.descendant(of: box, matching: find.byType(EditableText)),
+      );
+      final before = field();
+      expect(before.widget.focusNode.hasFocus, isTrue);
+
+      tester.view.viewInsets = const FakeViewPadding(bottom: 200 * 3);
+      addTearDown(tester.view.resetViewInsets);
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+      expect(field(), same(before), reason: 'the same box, not a new one');
+      expect(field().widget.focusNode.hasFocus, isTrue);
+      expect(find.text('Telu'), findsOneWidget);
+
+      // The buttons are reached by scrolling.
+      final delete = find.byKey(const ValueKey<String>('delete-confirm'));
+      await tester.ensureVisible(delete);
+      await tester.pumpAndSettle();
+      expect(delete.hitTestable(), findsOneWidget);
+      expect(tester.getRect(delete).bottom, lessThanOrEqualTo(360 - 200));
+
+      // The keyboard down again, it is still the same box.
+      tester.view.resetViewInsets();
+      await tester.pumpAndSettle();
+      expect(field(), same(before));
+      expect(tester.takeException(), isNull);
+    });
+
     testWidgets('a range with the first day after the last says so and '
         'cannot be deleted', (tester) async {
       await open(tester);

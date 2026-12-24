@@ -474,7 +474,9 @@ void main() {
         expect(tester.takeException(), isNull, reason: 'no overflow at 1.4x');
 
         // The star is in reach without scrolling at 1.4x.
-        await tester.tap(find.byType(SkillStarCard));
+        await tester.tapAt(
+          tester.getTopLeft(find.byType(SkillStarCard)) + const Offset(24, 24),
+        );
         await tester.pumpAndSettle();
         expect(find.byType(OverTimePage), findsOneWidget);
         expect(find.text(l10n.progressMasteryChart), findsOneWidget);
@@ -725,7 +727,18 @@ void main() {
         of: find.byType(ProgressTiles),
         matching: find.byType(FittedBox),
       );
-      expect(fitted, findsNWidgets(4), reason: 'two counts, the level');
+      expect(fitted, findsNWidgets(3), reason: 'two counts, the level');
+      // The line that says when it started wraps, and is never shrunk
+      // (#2463).
+      final start = find.descendant(
+        of: find.byType(ProgressTiles),
+        matching: find.textContaining('Course started'),
+      );
+      expect(start, findsOneWidget);
+      expect(
+        find.ancestor(of: start, matching: find.byType(FittedBox)),
+        findsNothing,
+      );
       for (final box in fitted.evaluate()) {
         final render = box.renderObject! as RenderFittedBox;
         final child = render.child!.size;
@@ -736,6 +749,43 @@ void main() {
         expect(child.height, lessThan(70), reason: 'one line, never wrapped');
       }
       expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('the line between two days of a streak reaches both marks '
+        '(#2472)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      await pumpScreen(
+        tester,
+        Scaffold(
+          body: PracticeWeekCard(
+            week: <PracticeDay>[
+              for (var i = 0; i < 7; i++)
+                PracticeDay(
+                  day: DateTime(2026, 9, 1 + i),
+                  spent: const Duration(minutes: 16),
+                  mark: DayMark.met,
+                  joinsNext: i < 6,
+                ),
+            ],
+            quota: kDefaultDailyQuota,
+          ),
+        ),
+      );
+      final joins = find.byKey(const ValueKey<String>('streak-join'));
+      final marks = find.descendant(
+        of: find.byType(PracticeWeekCard),
+        matching: find.byType(Icon),
+      );
+      expect(joins, findsNWidgets(6));
+      expect(marks, findsNWidgets(7));
+      for (var i = 0; i < 6; i++) {
+        final join = tester.getRect(joins.at(i));
+        expect(join.left, lessThanOrEqualTo(tester.getRect(marks.at(i)).right));
+        expect(
+          join.right,
+          greaterThanOrEqualTo(tester.getRect(marks.at(i + 1)).left),
+        );
+      }
     });
 
     testWidgets('each day is a labelled image saying its state and minutes', (
@@ -887,8 +937,8 @@ void main() {
         // height at that width is what shows it.
         final paragraph = tester.renderObject<RenderParagraph>(finder);
         expect(
-          paragraph.getMaxIntrinsicHeight(rect.width),
-          lessThanOrEqualTo(rect.height + 0.5),
+          paragraph.getMaxIntrinsicHeight(paragraph.size.width),
+          lessThanOrEqualTo(paragraph.size.height + 0.5),
           reason: 'label $i is not cut short',
         );
       }

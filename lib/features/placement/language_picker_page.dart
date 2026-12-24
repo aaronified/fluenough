@@ -1201,25 +1201,36 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
                         MergeSemantics(
                           child: Semantics(
                             label: query.isEmpty ? null : l10n.pickerSearchHint,
-                            child: SearchBar(
-                              controller: _search,
-                              hintText: l10n.pickerSearchHint,
-                              elevation: const WidgetStatePropertyAll<double>(
-                                0,
+                            child: Theme(
+                              // A long hint keeps its last word, the verb in
+                              // Tamil (#2461).
+                              data: theme.copyWith(
+                                inputDecorationTheme: theme.inputDecorationTheme
+                                    .copyWith(hintMaxLines: 2),
                               ),
-                              constraints: const BoxConstraints(minHeight: 56),
-                              padding:
-                                  const WidgetStatePropertyAll<
-                                    EdgeInsetsGeometry
-                                  >(
-                                    EdgeInsetsDirectional.symmetric(
-                                      horizontal: 16,
+                              child: SearchBar(
+                                controller: _search,
+                                hintText: l10n.pickerSearchHint,
+                                elevation: const WidgetStatePropertyAll<double>(
+                                  0,
+                                ),
+                                constraints: const BoxConstraints(
+                                  minHeight: 56,
+                                ),
+                                padding:
+                                    const WidgetStatePropertyAll<
+                                      EdgeInsetsGeometry
+                                    >(
+                                      EdgeInsetsDirectional.symmetric(
+                                        horizontal: 16,
+                                      ),
                                     ),
-                                  ),
-                              leading: const Icon(Icons.search),
-                              trailing: <Widget>[
-                                if (query.isNotEmpty) const SizedBox(width: 40),
-                              ],
+                                leading: const Icon(Icons.search),
+                                trailing: <Widget>[
+                                  if (query.isNotEmpty)
+                                    const SizedBox(width: 40),
+                                ],
+                              ),
                             ),
                           ),
                         ),

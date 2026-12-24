@@ -78,6 +78,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Reading decks can be started.** Learn, or a tap on a passage, starts its questions.
 - **See what to learn first.** A topic you cannot drill yet names the words to learn first and links to their unit.
 - **Only filters that find something.** Search no longer offers kinds the course has nothing of, and marks books, films and songs that are still to come.
+- **Words are never broken in the middle.** A long word is drawn a little smaller instead of being split over two lines, on cards, in lists, on buttons and in headings.
+- **Long questions fit.** A phrase or a sentence is set smaller than a word, so the question and its answers stay on the screen with large text.
+- **See the right answer after a mistake.** The marked answers come back into view when you are wrong, and the arrows no longer cover the card.
+- **Progress is easier to read with large text.** Titles, hours and dates wrap instead of shrinking, chart dates no longer overlap, and the names on the skill star stand out more.
+- **Letters are taught as letters.** A new letter is the largest thing on its card, is called a letter, and Today counts letters apart from words.
+- **Kana charts have the five vowel columns.** Each letter shows its sound under it, with gaps where a sound does not exist.
+- **Examples keep their reading.** After you answer, an example shows how it is read for as long as the word does.
+- **Other meanings only when they add something.** A card no longer repeats its own meaning in other words, and a tip about a similar word is shown whole.
+- **Put the words in order more easily.** The app says when you will not need every tile, and keeps the tiles you have left in view.
+- **Easier to read in dark and high contrast.** Chosen filters and buttons that are off now have labels you can read.
 
 ## [0.15.6] - 2026-12-13
 

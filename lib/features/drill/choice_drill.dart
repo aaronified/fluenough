@@ -14,6 +14,7 @@ import '../../ui/widgets/ipa_line.dart';
 import '../../ui/widgets/reading_first.dart';
 import '../../ui/widgets/speaker.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/widgets/whole_words.dart';
 import '../../ui/theme.dart';
 import 'cant_now.dart';
 import 'choice_tile.dart';
@@ -125,7 +126,9 @@ class ChoiceDrill extends StatelessWidget {
                         label: (style) => ask == Ask.hearMeaning
                             ? _OptionMeaning(card: option, style: style)
                             : ask.choosesMeaning
-                            ? Text(option.native, style: style)
+                            ? WholeWords(
+                                child: Text(option.native, style: style),
+                              )
                             : _OptionWord(
                                 card: option,
                                 language: language,
@@ -448,7 +451,7 @@ class _OptionMeaning extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final meaning = Text(card.native, style: style);
+    final meaning = WholeWords(child: Text(card.native, style: style));
     if (!card.hasPicture) return meaning;
     return Row(
       children: <Widget>[
