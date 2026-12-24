@@ -601,9 +601,13 @@ CourseView? _courseView(
   void place(int unit, MilestoneStep step) =>
       (after[unit] ??= <MilestoneStep>[]).add(step);
 
+  // Words placement credited were not learned here: no milestone counts them
+  // (#2411).
   final learned = <String>{
     for (final entry in state.progress.states.entries)
-      if (entry.value.repetitions > 0) entry.key.cardId,
+      if (entry.value.repetitions > 0 &&
+          recent.firstPassed(entry.key.cardId) != null)
+        entry.key.cardId,
   };
 
   // The first deck finished, after the first unit.
@@ -613,7 +617,11 @@ CourseView? _courseView(
     for (final entry in unit) {
       if (!state.canDrill(entry) || !state.isFinished(entry)) continue;
       final ids = entry.cards.map((c) => c.id).toList();
-      if (!state.isPlaced(entry) && !ids.any(learned.contains)) continue;
+      if (state.isPlaced(entry)
+          ? !ids.every(learned.contains)
+          : !ids.any(learned.contains)) {
+        continue;
+      }
       anyFinished = true;
       final dates = ids.map(recent.firstPassed).nonNulls.toList();
       if (dates.isEmpty) continue;

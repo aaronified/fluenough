@@ -48,10 +48,14 @@ class RecentAnswers {
     ParametersOfReview parametersOf = _defaultParameters,
   }) {
     for (final event in log.answered) {
-      (_answers[event.cardId] ??= <({DateTime at, bool passed})>[]).add((
-        at: event.at,
-        passed: event.passed,
-      ));
+      _seen.add(event.cardId);
+      // Placement's credit is no answer: it dates no milestone (#2411).
+      if (!event.hasCreditShape) {
+        (_answers[event.cardId] ??= <({DateTime at, bool passed})>[]).add((
+          at: event.at,
+          passed: event.passed,
+        ));
+      }
       if (masterySkillOf(event.mode) == null) continue;
       final bySkill = _last[event.cardId] ??= <String, ReviewEvent>{};
       final key = '${event.mode.name}|${event.script ?? ''}';
@@ -69,6 +73,8 @@ class RecentAnswers {
     }
   }
 
+  /// The cards with a review of any kind, placement's credit included.
+  final Set<String> _seen = <String>{};
   final Map<String, List<({DateTime at, bool passed})>> _answers =
       <String, List<({DateTime at, bool passed})>>{};
   final Map<String, Map<String, ReviewEvent>> _last =
@@ -82,7 +88,7 @@ class RecentAnswers {
   /// table. Known when every skill answered in any of them is.
   Mastery ofAll(Iterable<String> cardIds) {
     final ids = cardIds.toSet();
-    if (!ids.any(_answers.containsKey)) {
+    if (!ids.any(_seen.contains)) {
       return (level: MasteryLevel.fresh, share: 0);
     }
     final (:known, :total) = countOfAll(ids);
@@ -122,7 +128,8 @@ class RecentAnswers {
         bySkill.values.every((e) => e.isPlaced);
   }
 
-  /// When [cardId] was first answered, right or wrong, or null if never.
+  /// When [cardId] was first answered, right or wrong, or null if never:
+  /// placement's credit is not an answer.
   DateTime? firstAnswered(String cardId) => _answers[cardId]?.first.at;
 
   /// When [cardId] was first answered right, or null if it never was.

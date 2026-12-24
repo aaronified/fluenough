@@ -211,8 +211,7 @@ class _UnitPageState extends State<UnitPage> {
             if (!card.phrasebook) card,
         ];
         final large = isLargeText(context);
-        final ids = <String>{for (final e in decks) e.id};
-        final due = state.buildSession(DrillRequest(deckIds: ids)).due.length;
+        final due = state.dueInDecks(decks);
         // Learn is a lesson on the unit's words not learned yet, as a deck
         // page's is (#2390). With none it is the walkthrough, which shows
         // every card of the unit and records nothing: Relearn, once all are

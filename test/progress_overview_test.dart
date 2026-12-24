@@ -487,7 +487,7 @@ void main() {
       MemoryProgress onDays(List<int> daysAgo) {
         final progress = MemoryProgress();
         for (final d in daysAgo) {
-          answer(progress, 'c$d', 5, at: monday.subtract(Duration(days: d)));
+          answer(progress, 'c$d', 4, at: monday.subtract(Duration(days: d)));
         }
         return progress;
       }

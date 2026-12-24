@@ -28,6 +28,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Deleting a language is clearer.** Capitals no longer matter when you type its name, the box stays in view, and a line says what is still missing.
 - **Setting up fits small phones.** With large text, the button that adds a language is in view at once, long button labels no longer touch the edges, and the button on a language's skills sheet is no longer hidden behind the phone's navigation bar.
 - **Complete means complete.** A course is marked Complete only when all its bars are full, and a finished course no longer seems to miss one unit.
+- **Words from Find my level no longer count as today's work.** They add no new words, no streak day and no milestone; only your own answers do.
+- **The same number everywhere.** The skills on Today, the counts on Decks and the day's plan now agree on what is waiting, and "All caught up" shows only when nothing is.
+- **Spot-checks stay small.** After a high level, at most ten of the words you already knew are checked in a day.
+- **Hours left tells the truth.** It counts everything still to learn, instead of dropping to zero after Find my level.
 
 ## [0.15.6] - 2026-12-13
 

@@ -4,6 +4,7 @@ import '../../app/app_state.dart';
 import '../../core/models/drill_mode.dart';
 import '../../core/models/review_event.dart';
 import '../../core/scheduling/fsrs.dart';
+import '../../core/scheduling/placed_review.dart';
 import '../../core/scheduling/study_hours.dart';
 import '../../core/private/private_ids.dart';
 
@@ -26,7 +27,9 @@ int courseHoursComputed = 0;
 /// not the units planned to B1 (owner, 2026-10-10): each pair of a card in
 /// them and a mode it can be drilled in now (`AppState.drillableModes`, so
 /// skills switched off, those the phone cannot do and pairs set aside are
-/// left out), not yet remembered. Script decks are in the course only for
+/// left out), not yet remembered: the skills Today has still to introduce
+/// count whole. Placed words set in stone are never asked, so they are left
+/// out too (#2415). Script decks are in the course only for
 /// a learner of the alphabet (`AppState.courseUnits`).
 CourseHours courseHours(AppState state, String language) => state.derived((
   #courseHours,
@@ -51,6 +54,9 @@ CourseHours _courseHours(AppState state, String language) {
     for (final entry in unit) {
       for (final card in entry.cards) {
         for (final mode in modesOf(card)) {
+          if (state.placedReviewOf(card, mode) == PlacedReview.setInStone) {
+            continue;
+          }
           final key = (cardId: card.id, mode: mode);
           if (seen.add(key)) {
             pairs.add((mode, state.progress.stateOf(card.id, mode)));

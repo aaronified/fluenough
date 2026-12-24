@@ -5,7 +5,6 @@ import '../../app/app_state.dart';
 import '../../app/unlocks.dart';
 import '../../app/deck_catalog.dart';
 import '../../app/routes.dart';
-import '../../app/session.dart';
 import '../../core/grading/diacritics.dart';
 import '../../core/data/themes.dart' show DeckTheme;
 import '../../core/models/card.dart' hide wordsOf;
@@ -1186,12 +1185,7 @@ class _HitTile extends StatelessWidget {
     if (!state.currentProfile.learns(language)) {
       return const DeckBadge(kind: DeckBadgeKind.start);
     }
-    final due = state
-        .buildSession(
-          DrillRequest(deckIds: <String>{for (final e in hit.decks) e.id}),
-        )
-        .due
-        .length;
+    final due = state.dueInDecks(hit.decks);
     if (due > 0) return DeckBadge(kind: DeckBadgeKind.due, count: due);
     return hit.decks.every(state.isFinished)
         ? const DeckBadge(kind: DeckBadgeKind.done)

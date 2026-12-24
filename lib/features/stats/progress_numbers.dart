@@ -310,7 +310,8 @@ class ProgressNumbersHolder extends ChangeNotifier {
     final found = <String>{};
     var any = false;
     var unknown = false;
-    for (final e in progress.log.practised) {
+    for (final e in progress.log) {
+      if (e.isView) continue;
       any = true;
       final code = table.of(e.deckId);
       if (code == null) {
@@ -346,7 +347,10 @@ class ProgressNumbersHolder extends ChangeNotifier {
           if (counts(e.deckId)) e,
       ],
       allAnswered: language == null && unknown
-          ? <ReviewEvent>[...progress.log.practised]
+          ? <ReviewEvent>[
+              for (final e in progress.log)
+                if (!e.isView) e,
+            ]
           : null,
       codes: codes,
       inputs: inputs,

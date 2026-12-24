@@ -14,7 +14,7 @@ import '../../ui/widgets/pace_parts.dart';
 /// Grammar (ADR-0034), and after them the Script tile ([TodayScript]), which
 /// is not a [Skill]. Minimal pairs have none: they are drilled from their
 /// own decks (#31). Speaking has one only while it is switched on
-/// (ADR-0030).
+/// (ADR-0030), and Reading only while questions about passages wait.
 const List<Skill> todaySkills = <Skill>[
   Skill.recognition,
   Skill.listening,
@@ -213,6 +213,10 @@ class TodayNumbers {
             (state.settings.isEnabled(skill) &&
                 state.features.isAvailable(skill.feature)))
           skill: state.skillTile(skill).length,
+      // The questions of reading passages have a tile only while some wait,
+      // so that the tiles hold every kind of review the plan counts (#2413).
+      if (state.skillTile(Skill.reading).length case final n when n > 0)
+        Skill.reading: n,
     };
     final hasScript = decks.any(
       (d) => split.scriptDecks.contains(d.id) && !state.leavesOut(d),
@@ -313,6 +317,10 @@ class TodayNumbers {
   /// Null when no deck the profile learns is a script deck: there is
   /// nothing for it to hold.
   final TodayScript? script;
+
+  /// Whether any tile still counts a card.
+  bool get anyWaiting =>
+      bySkill.values.any((count) => count > 0) || (script?.count ?? 0) > 0;
 
   /// Listening is on, but no language the profile learns has a voice on
   /// this phone.

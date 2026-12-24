@@ -17,6 +17,7 @@ import '../../ui/widgets/expressive_shape.dart';
 import '../../ui/widgets/mode_pill.dart';
 import '../../ui/widgets/stat_tile.dart';
 import '../achievements/achievement_announcement.dart';
+import '../today/today_numbers.dart';
 
 /// The end of a session: a pill per skill with its right answers, the streak, what is due tomorrow.
 ///
@@ -74,6 +75,12 @@ class SummaryPage extends StatelessWidget {
     // says so (#1010).
     final keepGoingWork =
         finished != null && state.keepGoingHasWork(finished.code);
+
+    // "All caught up" only when Today's tiles say so too (#2413).
+    final caughtUp =
+        finished != null &&
+        !keepGoingWork &&
+        !TodayNumbers.of(state, onScreen: false).anyWaiting;
 
     return _Reward(
       earned: !empty,
@@ -205,7 +212,9 @@ class SummaryPage extends StatelessWidget {
                       ),
                       if (finished != null && !keepGoingWork)
                         Text(
-                          l10n.summaryAllCaughtUp,
+                          caughtUp
+                              ? l10n.summaryAllCaughtUp
+                              : l10n.summaryEnoughToday,
                           textAlign: TextAlign.center,
                           style: theme.textTheme.bodyMedium!.copyWith(
                             color: scheme.onSurfaceVariant,
