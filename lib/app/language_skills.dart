@@ -131,6 +131,21 @@ extension LanguageSkillsOnState on AppState {
     settings.spokenLanguages = kept;
   }
 
+  /// Adds [language] to the languages the learner speaks, as they asked. One
+  /// whose skills are set on the Languages page is said to be spoken there
+  /// too, so that [dropUnspokenLanguages] keeps it.
+  void addSpokenLanguage(SpokenLanguage language) {
+    if (settings.languageSkillsOf(language.code) != null) {
+      applySkills(
+        language,
+        skillsOf(language).withSpokenLevel(SpokenLevel.hearSpeak),
+      );
+    }
+    final spoken = settings.spokenLanguages;
+    if (spoken.contains(language.code)) return;
+    settings.spokenLanguages = <String>[...spoken, language.code];
+  }
+
   /// Whether the skills set for [code] know a script of it, but neither
   /// Speak, Hear nor Gestures.
   bool readsOnly(String code) {

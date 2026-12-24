@@ -207,6 +207,22 @@ void main() {
     expect(state.settings.scriptsRead[es.code], isTrue);
   });
 
+  test('a language read only that the learner adds to those they know stays '
+      'known at the next launch', () {
+    final state = AppState.test(
+      settings: SettingsNotifier(spokenLanguages: const <String>['en'])
+        ..scriptsRead = <String, bool>{es.code: true, 'en': true}
+        ..setLanguageSkills('es', const <String, String>{'read:latin': 'know'}),
+    );
+    addTearDown(state.dispose);
+    state
+      ..addSpokenLanguage(es)
+      ..dropUnspokenLanguages();
+    expect(state.settings.spokenLanguages, <String>['en', 'es']);
+    expect(state.skillsOf(es).spokenLevel, SpokenLevel.hearSpeak);
+    expect(state.settings.scriptsRead[es.code], isTrue);
+  });
+
   test('English is fixed: sending it back to the pool changes nothing', () {
     final state = AppState.test(
       settings: SettingsNotifier(spokenLanguages: const <String>['en']),
