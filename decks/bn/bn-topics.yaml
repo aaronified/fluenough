@@ -7,156 +7,156 @@ language: "bn"
 license: "CC-BY-SA-4.0"
 topics:
   - id: "bn-vowels"
-    name: { en: "Vowel letters" }
-    summary: { en: "The vowel letters of Bengali that stand on their own, at the start of a word or where no consonant comes before the vowel sound." }
+    name: { en: "Vowel letters", hi: "स्वर अक्षर" }
+    summary: { en: "The vowel letters of Bengali that stand on their own, at the start of a word or where no consonant comes before the vowel sound.", hi: "बांग्ला के वे स्वर अक्षर जो अकेले खड़े होते हैं, शब्द के शुरू में या जहाँ स्वर से पहले कोई व्यंजन न हो।" }
     kind: "script"
     level: "A1"
     decks: ["bn-script-vowels"]
     chars: ["অ", "আ", "ই", "ঈ", "উ", "ঊ", "ঋ", "এ", "ঐ", "ও", "ঔ"]
   - id: "bn-consonants"
-    name: { en: "Consonant letters" }
-    summary: { en: "The consonant letters of Bengali, each of which carries an inherent 'o' sound unless a vowel sign or a hasanta changes it." }
+    name: { en: "Consonant letters", hi: "व्यंजन अक्षर" }
+    summary: { en: "The consonant letters of Bengali, each of which carries an inherent 'o' sound unless a vowel sign or a hasanta changes it.", hi: "बांग्ला के व्यंजन अक्षर, जिनमें से हर एक के साथ एक 'ओ' जैसा स्वर रहता है जब तक कोई मात्रा या हलंत उसे न बदले।" }
     term: { text: "ব্যঞ্জনবর্ণ", reading: "bênjonborno" }
     kind: "script"
     level: "A1"
     decks: ["bn-script-consonants"]
     chars: ["ক", "খ", "গ", "ঘ", "ঙ", "চ", "ছ", "জ", "ঝ", "ঞ", "ট", "ঠ", "ড", "ঢ", "ণ", "ত", "থ", "দ", "ধ", "ন", "প", "ফ", "ব", "ভ", "ম", "য", "র", "ল", "শ", "ষ", "স", "হ", "ড়", "ঢ়", "য়", "ৎ", "কং", "কঃ", "কাঁ"]
   - id: "bn-vowel-signs"
-    name: { en: "Vowel signs" }
-    summary: { en: "The marks written with a consonant to show which vowel it carries, used in place of the independent vowel letter." }
+    name: { en: "Vowel signs", hi: "मात्राएँ" }
+    summary: { en: "The marks written with a consonant to show which vowel it carries, used in place of the independent vowel letter.", hi: "व्यंजन के साथ लगने वाले चिह्न, जो बताते हैं कि उसके साथ कौन-सा स्वर है; पूरे स्वर अक्षर की जगह आते हैं।" }
     kind: "script"
     level: "A1"
     decks: ["bn-script-vowel-signs"]
     chars: ["কা", "কি", "কী", "কু", "কূ", "কৃ", "কে", "কৈ", "কো", "কৌ", "ক্", "মা", "মি", "মী", "মু", "মূ", "মে", "মো"]
   - id: "bn-conjuncts"
-    name: { en: "Conjunct letters" }
-    summary: { en: "Two consonants with no vowel between them, joined into one written shape; the course teaches them in three decks of growing size." }
+    name: { en: "Conjunct letters", hi: "संयुक्ताक्षर" }
+    summary: { en: "Two consonants with no vowel between them, joined into one written shape; the course teaches them in three decks of growing size.", hi: "दो व्यंजन जिनके बीच स्वर न हो, एक ही आकार में जुड़े हुए; कोर्स इन्हें बढ़ते आकार के तीन डेक में सिखाता है।" }
     term: { text: "যুক্তাক্ষর", reading: "juktākkhor" }
     kind: "script"
     level: "A1"
     decks: ["bn-script-conjuncts", "bn-script-conjuncts-2", "bn-script-conjuncts-3"]
     chars: ["ক্ষ", "জ্ঞ", "ক্ত", "ক্র", "প্র", "ত্র", "র্ম", "ন্ত", "ন্দ", "স্ত", "স্থ", "শ্র", "ষ্ট", "ঙ্গ", "ঞ্চ", "ন্ন", "ত্ত", "দ্ধ", "ল্প", "স্ব", "ব্য", "স্ত্র", "ত্ম", "ম্ব", "ঙ্ক", "ক্ক", "ক্ট", "ক্স", "গ্ন", "গ্র", "গ্ধ", "চ্চ", "চ্ছ", "জ্জ", "জ্ব", "ঞ্জ", "ট্ট", "ট্র", "ড্র", "ণ্ড", "ণ্ঠ", "ত্ন", "ত্ব", "থ্য", "দ্দ", "দ্ব", "দ্ভ", "দ্য", "দ্র", "ধ্ব", "ন্ধ", "ন্ম", "প্ত", "প্স", "ব্দ", "ব্ধ", "ব্র", "ভ্র", "ম্প", "ম্ফ", "ম্ভ", "ম্ল", "ম্ম", "ল্ল", "শ্চ", "শ্ম", "ষ্ক", "ষ্ণ", "ষ্প", "ষ্ম", "স্ক", "স্খ", "স্ট", "স্ন", "স্প"]
   - id: "bn-digits"
-    name: { en: "Bengali digits" }
-    summary: { en: "The digits of Bengali from zero to nine, which the script writes in its own shapes for numbers." }
+    name: { en: "Bengali digits", hi: "बांग्ला अंक" }
+    summary: { en: "The digits of Bengali from zero to nine, which the script writes in its own shapes for numbers.", hi: "शून्य से नौ तक के बांग्ला अंक, जिनके आकार इस लिपि के अपने हैं।" }
     kind: "script"
     level: "A1"
     decks: ["bn-script-digits"]
     chars: ["০", "১", "২", "৩", "৪", "৫", "৬", "৭", "৮", "৯"]
   - id: "bn-case-endings"
-    name: { en: "Case endings on nouns" }
-    summary: { en: "The endings added to a noun to show its role in the sentence: the plural, the possessive, the place where, the to, from and with forms." }
+    name: { en: "Case endings on nouns", hi: "संज्ञा के कारक प्रत्यय" }
+    summary: { en: "The endings added to a noun to show its role in the sentence: the plural, the possessive, the place where, the to, from and with forms.", hi: "संज्ञा पर लगने वाले वे प्रत्यय जो वाक्य में उसका काम बताते हैं: बहुवचन, 'का', 'में', और 'को', 'से' और 'के साथ' वाले रूप।" }
     kind: "grammar"
     level: "A1"
     decks: ["bn-grammar-noun-forms", "bn-grammar-nouns"]
     grammar: ["plural", "gen", "loc", "ke", "theke", "sathe", "nouns"]
   - id: "bn-postpositions"
-    name: { en: "Postpositions" }
-    summary: { en: "Words placed after a noun to do the work that an English preposition does, such as near, with or before." }
+    name: { en: "Postpositions", hi: "परसर्ग" }
+    summary: { en: "Words placed after a noun to do the work that an English preposition does, such as near, with or before.", hi: "संज्ञा के बाद आने वाले शब्द, हिंदी के 'के पास', 'के साथ' या 'से पहले' की तरह।" }
     kind: "grammar"
     level: "A1"
     decks: ["bn-grammar-postpositions"]
     grammar: ["postpositions"]
   - id: "bn-present"
-    name: { en: "The present tense" }
-    summary: { en: "The present tense of Bengali verbs, with its endings for each person, and the continuous form for an action that is going on now." }
+    name: { en: "The present tense", hi: "वर्तमान काल" }
+    summary: { en: "The present tense of Bengali verbs, with its endings for each person, and the continuous form for an action that is going on now.", hi: "बांग्ला क्रियाओं का वर्तमान काल, हर पुरुष के प्रत्ययों के साथ, और अभी चल रहे काम के लिए जारी रूप।" }
     kind: "grammar"
     level: "A1"
     decks: ["bn-grammar-present", "bn-grammar-verb-present", "bn-grammar-continuous", "bn-grammar-verb-continuous"]
     grammar: ["present", "present-first", "present-second", "present-third", "continuous", "continuous-first", "continuous-second", "continuous-third"]
   - id: "bn-past"
-    name: { en: "The past tenses" }
-    summary: { en: "The past tenses of Bengali verbs: the simple past, the perfect, the past negative, the past continuous, the past perfect and the habitual past for what used to happen." }
+    name: { en: "The past tenses", hi: "भूतकाल के रूप" }
+    summary: { en: "The past tenses of Bengali verbs: the simple past, the perfect, the past negative, the past continuous, the past perfect and the habitual past for what used to happen.", hi: "बांग्ला क्रियाओं के भूतकाल: सादा भूतकाल, पूर्ण वर्तमान, भूतकाल का नकार, जारी भूतकाल, पूर्ण भूतकाल, और पहले अक्सर होने वाली बात के लिए आदत वाला भूतकाल।" }
     kind: "grammar"
     level: "A2"
     decks: ["bn-grammar-past", "bn-grammar-verb-past", "bn-grammar-perfect", "bn-grammar-verb-perfect", "bn-grammar-past-negative", "bn-grammar-verb-past-negative", "bn-grammar-past-more", "bn-grammar-verb-past-perfect", "bn-grammar-past-continuous", "bn-grammar-verb-past-continuous", "bn-grammar-habitual-past", "bn-grammar-verb-habitual-past"]
     grammar: ["past", "past-first", "past-second", "past-third", "perfect", "perfect-first", "perfect-second", "perfect-third", "past-negative", "past-negative-first", "past-negative-second", "past-negative-third", "past-more", "past-perfect-first", "past-perfect-second", "past-perfect-third", "past-continuous", "past-continuous-first", "past-continuous-second", "past-continuous-third", "habitual-past", "habitual-past-first", "habitual-past-second", "habitual-past-third"]
   - id: "bn-future"
-    name: { en: "The future tense" }
-    summary: { en: "The future tense of Bengali verbs, with its endings for each person." }
+    name: { en: "The future tense", hi: "भविष्य काल" }
+    summary: { en: "The future tense of Bengali verbs, with its endings for each person.", hi: "बांग्ला क्रियाओं का भविष्य काल, हर पुरुष के प्रत्ययों के साथ।" }
     kind: "grammar"
     level: "A1"
     decks: ["bn-grammar-future", "bn-grammar-verb-future"]
     grammar: ["future", "future-first", "future-second", "future-third"]
   - id: "bn-pronouns-and-respect"
-    name: { en: "Pronouns and the three words for you" }
-    summary: { en: "The words for I, you and he, she or it, their forms with postpositions, and the three words for you, which show respect or closeness." }
+    name: { en: "Pronouns and the three words for you", hi: "सर्वनाम और तू, तुम, आप" }
+    summary: { en: "The words for I, you and he, she or it, their forms with postpositions, and the three words for you, which show respect or closeness.", hi: "मैं, तुम और वह के शब्द, परसर्गों के साथ उनके रूप, और तू, तुम और आप के तीन शब्द, जो आदर या अपनापन दिखाते हैं।" }
     kind: "grammar"
     level: "A1"
     decks: ["bn-grammar-pronouns", "bn-grammar-pronoun-forms", "bn-grammar-honorifics"]
     grammar: ["pronouns", "pronoun-gen", "pronoun-obj", "pronoun-with", "honorifics"]
   - id: "bn-questions-and-indefinites"
-    name: { en: "Questions and indefinite words" }
-    summary: { en: "How to ask a question in Bengali, and the indefinite words that mean someone, something or somewhere." }
+    name: { en: "Questions and indefinite words", hi: "सवाल और अनिश्चित शब्द" }
+    summary: { en: "How to ask a question in Bengali, and the indefinite words that mean someone, something or somewhere.", hi: "बांग्ला में सवाल कैसे पूछें, और 'कोई', 'कुछ' और 'कहीं' के शब्द।" }
     kind: "grammar"
     level: "A1"
     decks: ["bn-grammar-questions", "bn-grammar-indefinites"]
     grammar: ["questions", "indefinites"]
   - id: "bn-clause-linking"
-    name: { en: "Linking clauses" }
-    summary: { en: "How to join two clauses: relative clauses that say which one, if clauses, clauses of purpose, before and after, while, and although." }
+    name: { en: "Linking clauses", hi: "वाक्यों को जोड़ना" }
+    summary: { en: "How to join two clauses: relative clauses that say which one, if clauses, clauses of purpose, before and after, while, and although.", hi: "दो वाक्य कैसे जोड़ें: 'जो' वाले वाक्य, 'अगर' वाले, मक़सद वाले, पहले और बाद, 'करते समय' और 'हालाँकि'।" }
     kind: "grammar"
     level: "B1"
     decks: ["bn-grammar-relative", "bn-grammar-conditional", "bn-grammar-purpose", "bn-grammar-before-after", "bn-grammar-while", "bn-grammar-concessive"]
     grammar: ["relative", "conditional", "purpose", "before-after", "while", "concessive"]
   - id: "bn-passive-and-causative"
-    name: { en: "The passive and the causative" }
-    summary: { en: "The passive, where the thing that is done becomes the subject, and the causative, where the subject makes someone else do an action." }
+    name: { en: "The passive and the causative", hi: "कर्मवाच्य और प्रेरणार्थक" }
+    summary: { en: "The passive, where the thing that is done becomes the subject, and the causative, where the subject makes someone else do an action.", hi: "कर्मवाच्य, जिसमें काम जिस पर हो वह कर्ता की जगह आता है, और प्रेरणार्थक, जिसमें कर्ता किसी और से काम करवाता है।" }
     kind: "grammar"
     level: "B1"
     decks: ["bn-grammar-passive", "bn-grammar-causative"]
     grammar: ["passive", "causative"]
   - id: "bn-kinship"
-    name: { en: "Family and relatives" }
-    summary: { en: "The words for parents, brothers and sisters, children and the wider family, and how to name the people in a family." }
+    name: { en: "Family and relatives", hi: "परिवार और रिश्तेदार" }
+    summary: { en: "The words for parents, brothers and sisters, children and the wider family, and how to name the people in a family.", hi: "माता-पिता, भाई-बहन, बच्चों और रिश्तेदारों के शब्द, और परिवार में किसे क्या कहते हैं।" }
     kind: "words"
     level: "A1"
     decks: ["bn-family"]
   - id: "bn-food"
-    name: { en: "Food and dishes" }
-    summary: { en: "The words for everyday food, fruit, drinks and dishes, for eating out and for shopping for food." }
+    name: { en: "Food and dishes", hi: "खाना और पकवान" }
+    summary: { en: "The words for everyday food, fruit, drinks and dishes, for eating out and for shopping for food.", hi: "रोज़ के खाने, फल, पेय और पकवानों के, बाहर खाने और खाने की ख़रीदारी के शब्द।" }
     kind: "words"
     level: "A1"
     decks: ["bn-food"]
   - id: "bn-numbers-and-counting"
-    name: { en: "Numbers and counting" }
-    summary: { en: "Counting from one to twenty and on to larger numbers, in the words the course teaches for them." }
+    name: { en: "Numbers and counting", hi: "संख्याएँ और गिनती" }
+    summary: { en: "Counting from one to twenty and on to larger numbers, in the words the course teaches for them.", hi: "एक से बीस तक और आगे की बड़ी संख्याओं तक गिनती, उन शब्दों में जो कोर्स सिखाता है।" }
     kind: "words"
     level: "A1"
     decks: ["bn-numbers-1-20", "bn-numbers-big"]
   - id: "bn-formal-and-colloquial"
-    name: { en: "Formal and colloquial Bengali" }
-    summary: { en: "The older formal written forms of some Bengali words, as found in old books, and the everyday spoken forms they correspond to." }
+    name: { en: "Formal and colloquial Bengali", hi: "औपचारिक और बोलचाल की बांग्ला" }
+    summary: { en: "The older formal written forms of some Bengali words, as found in old books, and the everyday spoken forms they correspond to.", hi: "कुछ बांग्ला शब्दों के पुराने औपचारिक लिखित रूप, जो पुरानी किताबों में मिलते हैं, और उनके रोज़ की बोलचाल वाले रूप।" }
     kind: "words"
     level: "A2"
     decks: ["bn-sadhu-cholito"]
   - id: "bn-culture-early-medieval"
-    name: { en: "Early and medieval Bengali works" }
-    summary: { en: "Short lines of verse from Bengali works of the early and medieval periods, and songs of the Bengal Renaissance, with who wrote them and when." }
+    name: { en: "Early and medieval Bengali works", hi: "पुरानी और मध्यकालीन बांग्ला रचनाएँ" }
+    summary: { en: "Short lines of verse from Bengali works of the early and medieval periods, and songs of the Bengal Renaissance, with who wrote them and when.", hi: "पुराने और मध्यकाल की बांग्ला रचनाओं की छोटी पंक्तियाँ और बंगाल नवजागरण के गीत, किसने और कब लिखे यह बताते हुए।" }
     kind: "other"
     level: "A2"
     decks: ["bn-culture-1"]
   - id: "bn-culture-nineteenth-century"
-    name: { en: "Nineteenth-century Bengali writing" }
-    summary: { en: "Short lines of prose and verse from the nineteenth century, from the first primers and novels to the poets and playwrights of the Bengal Renaissance, with who wrote them and when." }
+    name: { en: "Nineteenth-century Bengali writing", hi: "उन्नीसवीं सदी की बांग्ला रचनाएँ" }
+    summary: { en: "Short lines of prose and verse from the nineteenth century, from the first primers and novels to the poets and playwrights of the Bengal Renaissance, with who wrote them and when.", hi: "उन्नीसवीं सदी के गद्य और कविता की छोटी पंक्तियाँ, पहली पाठ्यपुस्तकों और उपन्यासों से बंगाल नवजागरण के कवियों और नाटककारों तक, किसने और कब लिखीं यह बताते हुए।" }
     kind: "other"
     level: "B1"
     decks: ["bn-culture-2"]
   - id: "bn-culture-tagore-twentieth-century"
-    name: { en: "Tagore and twentieth-century Bengali writing" }
-    summary: { en: "Short lines from songs, poems and stories by Rabindranath Tagore and his circle, and from twentieth-century novels and poems by authors who died by 1955, with who wrote them and when." }
+    name: { en: "Tagore and twentieth-century Bengali writing", hi: "रवींद्रनाथ और बीसवीं सदी की बांग्ला रचनाएँ" }
+    summary: { en: "Short lines from songs, poems and stories by Rabindranath Tagore and his circle, and from twentieth-century novels and poems by authors who died by 1955, with who wrote them and when.", hi: "रवींद्रनाथ टैगोर और उनके आसपास के लेखकों के गीतों, कविताओं और कहानियों की, और 1955 तक गुज़रे लेखकों के बीसवीं सदी के उपन्यासों और कविताओं की छोटी पंक्तियाँ, किसने और कब लिखीं यह बताते हुए।" }
     kind: "other"
     level: "B1"
     decks: ["bn-culture-3", "bn-culture-4"]
   - id: "bn-proverbs"
-    name: { en: "Proverbs" }
-    summary: { en: "Short Bengali proverbs from oral tradition and from the 1868 collection Pravadmala, with their literal sense and what each is said about." }
+    name: { en: "Proverbs", hi: "कहावतें" }
+    summary: { en: "Short Bengali proverbs from oral tradition and from the 1868 collection Pravadmala, with their literal sense and what each is said about.", hi: "लोक-परंपरा और 1868 के संग्रह 'प्रवादमाला' की छोटी बांग्ला कहावतें, शाब्दिक मतलब के साथ और किसके लिए कही जाती हैं यह बताते हुए।" }
     kind: "words"
     level: "A2"
     decks: ["bn-proverbs-1", "bn-proverbs-2", "bn-proverbs-3"]
   - id: "bn-multiword-verbs"
-    name: { en: "Multi-word verbs" }
-    summary: { en: "Verbs made of a noun, an adjective or a verb joined to a light verb, a verb joined to another verb, or an idiom, and the compound and conjunct verbs that the course teaches." }
+    name: { en: "Multi-word verbs", hi: "कई शब्दों की क्रियाएँ" }
+    summary: { en: "Verbs made of a noun, an adjective or a verb joined to a light verb, a verb joined to another verb, or an idiom, and the compound and conjunct verbs that the course teaches.", hi: "संज्ञा, विशेषण या क्रिया के साथ सहायक क्रिया से बनी क्रियाएँ, दो क्रियाओं के जोड़, मुहावरे, और कोर्स की सिखाई संयुक्त क्रियाएँ।" }
     kind: "verbs"
     level: "B1"
     decks: ["bn-multiword-aspectual", "bn-multiword-conjunct-kora", "bn-multiword-conjunct-other", "bn-multiword-idiomatic", "bn-grammar-conjunct-verbs", "bn-grammar-compound-verbs"]

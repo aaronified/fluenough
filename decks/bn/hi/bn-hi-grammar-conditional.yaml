@@ -1,0 +1,25 @@
+schema: 1
+id: "bn-hi-grammar-conditional"
+kind: "layer"
+core: "bn-grammar-conditional"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "अगर: -লে (-le) वाला रूप"
+description: "शर्त: क्रिया का -লে (-le) वाला रूप 'अगर' कहता है, और उससे पहले না (nā) 'अगर नहीं'। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "अगर"
+  slot_name: "रूप"
+  slots:
+    "conditional": "अगर (ऐसा हो), -le वाली क्रिया"
+    "negative conditional": "अगर नहीं (ऐसा न हो)"
+  entries:
+    "asa": "आना"
+    "jaoa": "जाना"
+    "khaoa": "खाना"
+    "kora": "करना"
+    "thaka": "रहना"
+    "dekha": "देखना"
+    "bola": "कहना"
+    "paoa": "पाना"
+  notes: "क्रिया का -লে (-le) वाला रूप 'अगर' वाला रूप है: আসলে (āsle), अगर आओ; গেলে (gele), अगर जाओ। 'अगर नहीं' के लिए उससे पहले না (nā): না আসলে (nā āsle)। कुछ क्रियाओं का धातु बदलता है: যাওয়া (jāoā) से গেলে (gele), খাওয়া (khāoā) से খেলে (khele), পাওয়া (pāoā) से পেলে (pele), হওয়া (hôoā) से হলে (hôle)। हर पुरुष के लिए रूप एक ही है।"

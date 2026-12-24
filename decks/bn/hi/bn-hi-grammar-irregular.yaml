@@ -1,0 +1,21 @@
+schema: 1
+id: "bn-hi-grammar-irregular"
+kind: "layer"
+core: "bn-grammar-irregular"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "अनियमित क्रियाएँ"
+description: "रोज़ की वे क्रियाएँ जिनका धातु हर काल में बदलता है।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "अनियमित क्रियाएँ"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "jaoa": "जाना"
+    "asha": "आना"
+    "deoa": "देना"
+    "neoa": "लेना"
+    "khaoa": "खाना"
+    "hoa": "होना; बनना"
+  notes: "ये बांग्ला की सबसे ज़्यादा काम आने वाली क्रियाओं में हैं, इसलिए इन्हें याद कर लेना अच्छा है। धातु का स्वर बदलता है: দেওয়া (deoyā) से দিই (dii), দিলাম (dilām), দেব (deb)। আসা (āsā) और যাওয়া (jāoyā) का भूतकाल अलग है: এলাম (elām), গেলাম (gelām)। আসা (āsā) का भूतकाल এলাম (elām) है, या আসলাম (āślām); अभ्यास में दोनों सही माने जाते हैं। হোন (hon), হওয়া (hôoyā) का आदर वाला अनुरोध, ো (o) के साथ लिखा जाता है ताकि वर्तमान হন (hôn) से अलग दिखे।"
