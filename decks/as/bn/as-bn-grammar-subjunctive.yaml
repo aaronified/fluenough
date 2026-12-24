@@ -1,0 +1,26 @@
+schema: 1
+id: "as-bn-grammar-subjunctive"
+kind: "layer"
+core: "as-grammar-subjunctive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সে আসুক: ইচ্ছা আর অনুরোধের রূপ"
+description: "অসমিয়ায় ভদ্র ইচ্ছা, প্রস্তাব বা অনুরোধ: সে, উনি বা ওরা-র জন্য -ক (-ôk) বিভক্তি, আর ক্রিয়ার আগে ব'লক (bolôk), চলো। শুধু আগে শেখা ক্রিয়া। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "সে আসুক: ইচ্ছা আর অনুরোধের রূপ"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "he, she or they (polite): -ক (-ôk)": "সে, উনি: করুক, করুন"
+    "let us: ব'লক (bolôk) and the verb": "চলো (একসঙ্গে)"
+  entries:
+    "zua": "যাওয়া"
+    "khua": "খাওয়া"
+    "kora": "করা"
+    "aha": "আসা"
+    "loa": "নেওয়া"
+    "porha": "পড়া"
+    "xuna": "শোনা"
+    "diya": "দেওয়া"
+  notes: "সে, উনি বা ওরা-র জন্য ক্রিয়ার শেষে -ক (-ôk) বসে: আহক (āhôk), সে আসুক; আপুনি বহক (āpuni bôhôk), আপনি বসুন। একসঙ্গে কিছু করার প্রস্তাবে ক্রিয়ার 'আমি'-র রূপের আগে ব'লক (bolôk), চলো, বসান: ব'লক যাওঁ (bolôk zāum̐), চলো যাই।"

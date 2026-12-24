@@ -8,19 +8,19 @@ language: "as"
 license: "CC-BY-SA-4.0"
 eras:
   - id: "shankari"
-    name: { en: "Shankari literature" }
+    name: { en: "Shankari literature", hi: "शंकरी साहित्य", bn: "শংকরী সাহিত্য" }
     from: 1490
     to: 1700
   - id: "missionary"
-    name: { en: "Missionary literature" }
+    name: { en: "Missionary literature", hi: "मिशनरी साहित्य", bn: "মিশনারি সাহিত্য" }
     from: 1826
     to: 1870
   - id: "hemchandra-gunabhiram"
-    name: { en: "The era of Hemchandra Barua and Gunabhiram Barua" }
+    name: { en: "The era of Hemchandra Barua and Gunabhiram Barua", hi: "हेमचंद्र बरुआ और गुणाभिराम बरुआ का युग", bn: "হেমচন্দ্র বরুয়া আর গুণাভিরাম বরুয়ার যুগ" }
     from: 1870
     to: 1890
   - id: "romantic"
-    name: { en: "Romantic era, or Bezbaroa's era" }
+    name: { en: "Romantic era, or Bezbaroa's era", hi: "रोमांटिक युग, या बेजबरुआ का युग", bn: "রোমান্টিক যুগ, বা বেজবরুয়ার যুগ" }
     from: 1890
     to: 1940
 creators:
@@ -28,168 +28,220 @@ creators:
     name:
       as: { text: "শ্ৰীমন্ত শংকৰদেৱ", reading: "xrimônt xôṅkôrôdew", ipa: "xɹimɔnt xɔŋkɔɹɔdew" }
       en: { text: "Srimanta Sankardev" }
+      hi: { text: "श्रीमंत शंकरदेव", reading: "śrīmant śaṅkardev" }
+      bn: { text: "শ্রীমন্ত শংকরদেব", reading: "śrimonto śoṅkordeb" }
     born: 1449
     died: 1568
     era: "shankari"
     bio:
       en: "Srimanta Sankardev was a 15th and 16th century Assamese saint, scholar, poet and playwright, and a figure of importance in the Bhakti movement in Assam. He is credited with devising new forms of music, theatre and dance, and a literary language called Brajavali."
+      hi: "श्रीमंत शंकरदेव 15वीं और 16वीं सदी के असमिया संत, विद्वान, कवि और नाटककार थे, और असम के भक्ति आंदोलन की बड़ी हस्ती। संगीत, रंगमंच और नृत्य के नए रूप, और ब्रजावली नाम की साहित्यिक भाषा गढ़ने का श्रेय उन्हें दिया जाता है।"
+      bn: "শ্রীমন্ত শংকরদেব ছিলেন 15 আর 16 শতকের অসমিয়া সাধক, পণ্ডিত, কবি আর নাট্যকার, আসামের ভক্তি আন্দোলনের এক বড় নাম। গান, নাটক আর নাচের নতুন রূপ, আর ব্রজাবলি নামের সাহিত্যিক ভাষা তাঁরই তৈরি বলে ধরা হয়।"
     legacy:
-      text: { en: "He is credited with new forms of music (the Borgeet), theatre (Ankia Naat and Bhaona) and dance (Sattriya)." }
+      text: { en: "He is credited with new forms of music (the Borgeet), theatre (Ankia Naat and Bhaona) and dance (Sattriya).", hi: "संगीत (बरगीत), रंगमंच (अंकीया नाट और भाओना) और नृत्य (सत्रिया) के नए रूपों का श्रेय उन्हें दिया जाता है।", bn: "গান (বরগীত), নাটক (অঙ্কীয়া নাট আর ভাওনা) আর নাচের (সত্রীয়া) নতুন রূপ তাঁর সৃষ্টি বলে ধরা হয়।" }
       items:
-        - { kind: "music", text: { en: "He is credited with devising a new form of music, the Borgeet." }, source: { url: "https://en.wikipedia.org/wiki/Srimanta_Sankardev", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "He is credited with devising the theatrical forms Ankia Naat and Bhaona, and the dance Sattriya." }, source: { url: "https://en.wikipedia.org/wiki/Srimanta_Sankardev", accessed: "2026-11-15" } }
+        - { kind: "music", text: { en: "He is credited with devising a new form of music, the Borgeet.", hi: "संगीत का नया रूप, बरगीत, गढ़ने का श्रेय उन्हें दिया जाता है।", bn: "গানের নতুন এক রূপ, বরগীত, তাঁর সৃষ্টি বলে ধরা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Srimanta_Sankardev", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He is credited with devising the theatrical forms Ankia Naat and Bhaona, and the dance Sattriya.", hi: "अंकीया नाट और भाओना नाम के नाट्य-रूप, और सत्रिया नृत्य, गढ़ने का श्रेय उन्हें दिया जाता है।", bn: "অঙ্কীয়া নাট আর ভাওনা নামের নাট্যরূপ, আর সত্রীয়া নাচ, তাঁর সৃষ্টি বলে ধরা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Srimanta_Sankardev", accessed: "2026-11-15" } }
   - id: "as-madhavdev"
     name:
       as: { text: "মাধৱদেৱ", reading: "mādhôwôdew", ipa: "madʱɔwɔdew" }
       en: { text: "Madhavdev" }
+      hi: { text: "माधवदेव", reading: "mādhavdev" }
+      bn: { text: "মাধবদেব", reading: "mādhobdeb" }
     born: { year: 1489, circa: true }
     died: 1596
     era: "shankari"
     bio:
       en: "Madhavdev was a preceptor of the Ekasarana Dharma and the most prominent disciple of Srimanta Sankardev. He became the religious and artistic successor of Sankardev after the latter died in 1568. The English Wikipedia gives his birth as May 1489, but other pages give other years, so the year of his birth is not certain."
+      hi: "माधवदेव एकशरण धर्म के गुरु और श्रीमंत शंकरदेव के सबसे प्रमुख शिष्य थे। 1568 में शंकरदेव के निधन के बाद वे धर्म और कला में उनके उत्तराधिकारी बने। अंग्रेज़ी विकिपीडिया उनका जन्म मई 1489 में बताता है, पर दूसरे पन्ने दूसरे साल देते हैं, इसलिए जन्म का साल पक्का नहीं है।"
+      bn: "মাধবদেব ছিলেন একশরণ ধর্মের গুরু আর শ্রীমন্ত শংকরদেবের প্রধান শিষ্য। 1568-এ শংকরদেবের মৃত্যুর পর ধর্মে আর শিল্পে তিনিই তাঁর উত্তরসূরি হন। ইংরেজি উইকিপিডিয়ায় তাঁর জন্ম মে 1489, কিন্তু অন্য পাতায় অন্য সাল আছে, তাই জন্মসাল নিশ্চিত নয়।"
     legacy:
-      text: { en: "He is known for his book of hymns, the Naam Ghosa, and for a large selection of songs called Borgeets." }
+      text: { en: "He is known for his book of hymns, the Naam Ghosa, and for a large selection of songs called Borgeets.", hi: "वे भजनों की किताब नामघोषा और बरगीत नाम के बहुत-से गीतों के लिए जाने जाते हैं।", bn: "তিনি পরিচিত নামঘোষা নামের পদের বই আর বরগীত নামের বহু গানের জন্য।" }
       items:
-        - { kind: "other", text: { en: "He is known for his book of hymns, the Naam Ghosa." }, source: { url: "https://en.wikipedia.org/wiki/Madhavdev", accessed: "2026-11-15" } }
-        - { kind: "music", text: { en: "He is known for a large selection of songs called Borgeets." }, source: { url: "https://en.wikipedia.org/wiki/Madhavdev", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He is known for his book of hymns, the Naam Ghosa.", hi: "वे भजनों की किताब नामघोषा के लिए जाने जाते हैं।", bn: "তিনি পরিচিত নামঘোষা নামের পদের বইয়ের জন্য।" }, source: { url: "https://en.wikipedia.org/wiki/Madhavdev", accessed: "2026-11-15" } }
+        - { kind: "music", text: { en: "He is known for a large selection of songs called Borgeets.", hi: "वे बरगीत नाम के बहुत-से गीतों के लिए जाने जाते हैं।", bn: "তিনি পরিচিত বরগীত নামের বহু গানের জন্য।" }, source: { url: "https://en.wikipedia.org/wiki/Madhavdev", accessed: "2026-11-15" } }
   - id: "as-anandaram-dhekial-phukan"
     name:
       as: { text: "আনন্দৰাম ঢেকিয়াল ফুকন", reading: "ānôndôrām dhekiyāl phukôn", ipa: "anɔndɔɹam dʱekijal pʰukɔn" }
       en: { text: "Anandaram Dhekial Phukan" }
+      hi: { text: "आनंदराम ढेकियाल फुकन", reading: "ānandrām ḍhekiyāl phukan" }
+      bn: { text: "আনন্দরাম ঢেকিয়াল ফুকন", reading: "ānondorām ḍhekiyāl phukon" }
     born: 1829
     died: 1859
     era: "missionary"
     bio:
       en: "Anandaram Dhekial Phukan was one of the pioneers of Assamese literature in the Orunodoi era. He is remembered for his efforts to promote the Assamese language."
+      hi: "आनंदराम ढेकियाल फुकन अरुणोदय युग में असमिया साहित्य के अगुआ लोगों में थे। असमिया भाषा को आगे बढ़ाने की कोशिशों के लिए उन्हें याद किया जाता है।"
+      bn: "আনন্দরাম ঢেকিয়াল ফুকন ছিলেন অরুণোদয় যুগে অসমিয়া সাহিত্যের পথিকৃৎদের একজন। অসমিয়া ভাষার প্রসারে তাঁর চেষ্টার জন্য তাঁকে মনে রাখা হয়।"
     legacy:
-      text: { en: "He played a major role in reinstating Assamese as the official language of Assam." }
+      text: { en: "He played a major role in reinstating Assamese as the official language of Assam.", hi: "असमिया को फिर से असम की राजभाषा बनवाने में उनकी बड़ी भूमिका थी।", bn: "অসমিয়াকে আবার আসামের সরকারি ভাষা করার পিছনে তাঁর বড় ভূমিকা ছিল।" }
       items:
-        - { kind: "other", text: { en: "He played a major role in reinstating the Assamese language as the official language of Assam." }, source: { url: "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He played a major role in reinstating the Assamese language as the official language of Assam.", hi: "असमिया भाषा को फिर से असम की राजभाषा बनवाने में उनकी बड़ी भूमिका थी।", bn: "অসমিয়া ভাষাকে আবার আসামের সরকারি ভাষা করার পিছনে তাঁর বড় ভূমিকা ছিল।" }, source: { url: "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan", accessed: "2026-11-15" } }
   - id: "as-gunabhiram-barua"
     name:
       as: { text: "গুণাভিৰাম বৰুৱা", reading: "gunābhirām boruwā", ipa: "ɡunabʱiɹam boɹuwa" }
       en: { text: "Gunabhiram Barua" }
+      hi: { text: "गुणाभिराम बरुआ", reading: "guṇābhirām baruā" }
+      bn: { text: "গুণাভিরাম বরুয়া", reading: "gunābhirām boruyā" }
     born: { year: 1834, circa: true }
     died: 1894
     era: "hemchandra-gunabhiram"
     bio:
       en: "Gunabhiram Barua was a dramatist, historian, essayist and social reformer of Assam. The English Wikipedia gives 1834 as the year of his birth, while its categories say 1837, so the year is not certain."
+      hi: "गुणाभिराम बरुआ असम के नाटककार, इतिहासकार, निबंधकार और समाज सुधारक थे। अंग्रेज़ी विकिपीडिया उनके जन्म का साल 1834 बताता है, जबकि उसी की श्रेणियों में 1837 है, इसलिए साल पक्का नहीं है।"
+      bn: "গুণাভিরাম বরুয়া ছিলেন আসামের নাট্যকার, ইতিহাসবিদ, প্রাবন্ধিক আর সমাজ সংস্কারক। ইংরেজি উইকিপিডিয়া জন্মসাল দেয় 1834, অথচ তারই বিষয়শ্রেণিতে আছে 1837, তাই সালটা নিশ্চিত নয়।"
     legacy:
-      text: { en: "He is remembered as a dramatist, historian, essayist and social reformer." }
+      text: { en: "He is remembered as a dramatist, historian, essayist and social reformer.", hi: "उन्हें नाटककार, इतिहासकार, निबंधकार और समाज सुधारक के रूप में याद किया जाता है।", bn: "তাঁকে নাট্যকার, ইতিহাসবিদ, প্রাবন্ধিক আর সমাজ সংস্কারক হিসেবে মনে রাখা হয়।" }
       items:
-        - { kind: "other", text: { en: "He is remembered as a dramatist, historian, essayist and social reformer." }, source: { url: "https://en.wikipedia.org/wiki/Gunabhiram_Barua", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He is remembered as a dramatist, historian, essayist and social reformer.", hi: "उन्हें नाटककार, इतिहासकार, निबंधकार और समाज सुधारक के रूप में याद किया जाता है।", bn: "তাঁকে নাট্যকার, ইতিহাসবিদ, প্রাবন্ধিক আর সমাজ সংস্কারক হিসেবে মনে রাখা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Gunabhiram_Barua", accessed: "2026-11-15" } }
   - id: "as-lakshminath-bezbaroa"
     name:
       as: { text: "লক্ষ্মীনাথ বেজবৰুৱা", reading: "lokkhmināth bezôboruwā", ipa: "lokkʰminatʰ bezɔboɹuwa" }
       en: { text: "Lakshminath Bezbaroa" }
+      hi: { text: "लक्ष्मीनाथ बेजबरुआ", reading: "lakṣmīnāth bejbaruā" }
+      bn: { text: "লক্ষ্মীনাথ বেজবরুয়া", reading: "lokkhināth bejboruyā" }
     born: { year: 1864, circa: true }
     died: 1938
     era: "romantic"
     bio:
       en: "Lakshminath Bezbaroa was a poet, essayist, novelist and playwright from Assam, and one of the writers of the Jonaki era. The English Wikipedia gives 14 October 1864 as his birthday, while its infobox says 1868, so the year is not certain."
+      hi: "लक्ष्मीनाथ बेजबरुआ असम के कवि, निबंधकार, उपन्यासकार और नाटककार थे, और जोनाकी युग के लेखकों में से एक। अंग्रेज़ी विकिपीडिया उनका जन्मदिन 14 अक्टूबर 1864 बताता है, जबकि उसके इन्फ़ोबॉक्स में 1868 है, इसलिए साल पक्का नहीं है।"
+      bn: "লক্ষ্মীনাথ বেজবরুয়া ছিলেন আসামের কবি, প্রাবন্ধিক, ঔপন্যাসিক আর নাট্যকার, জোনাকি যুগের লেখকদের একজন। ইংরেজি উইকিপিডিয়া জন্মদিন দেয় 14 অক্টোবর 1864, অথচ তার তথ্যছকে আছে 1868, তাই সালটা নিশ্চিত নয়।"
     legacy:
-      text: { en: "He is commonly known as the father of the Assamese short story." }
+      text: { en: "He is commonly known as the father of the Assamese short story.", hi: "उन्हें आम तौर पर असमिया कहानी का जनक कहा जाता है।", bn: "তাঁকে সাধারণত অসমিয়া ছোটগল্পের জনক বলা হয়।" }
       items:
-        - { kind: "other", text: { en: "He is commonly known as the father of the Assamese short story." }, source: { url: "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "He compiled the folk tales of Burhi Aair Sadhu, first published in October and November 1911 and still one of the most popular texts of Assamese literature." }, source: { url: "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He is commonly known as the father of the Assamese short story.", hi: "उन्हें आम तौर पर असमिया कहानी का जनक कहा जाता है।", bn: "তাঁকে সাধারণত অসমিয়া ছোটগল্পের জনক বলা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He compiled the folk tales of Burhi Aair Sadhu, first published in October and November 1911 and still one of the most popular texts of Assamese literature.", hi: "उन्होंने बुढ़ी आइर साधु की लोककथाएँ इकट्ठी कीं, जो पहली बार अक्टूबर और नवंबर 1911 में छपीं और आज भी असमिया साहित्य की सबसे लोकप्रिय किताबों में हैं।", bn: "বুড়ি আইর সাধুর লোককথাগুলি তিনি জড়ো করেন; প্রথম ছাপা হয় অক্টোবর আর নভেম্বর 1911-এ, আর আজও এটি অসমিয়া সাহিত্যের সবচেয়ে জনপ্রিয় বইগুলির একটি।" }, source: { url: "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa", accessed: "2026-11-15" } }
   - id: "as-rajanikanta-bordoloi"
     name:
       as: { text: "ৰজনীকান্ত বৰদলৈ", reading: "rôzonikānt bôrôdôlôi", ipa: "ɹɔzonikant bɔɹɔdɔlɔi" }
       en: { text: "Rajanikanta Bordoloi" }
+      hi: { text: "रजनीकांत बरदलै", reading: "rajnīkānt bardalai" }
+      bn: { text: "রজনীকান্ত বরদলৈ", reading: "rojonikānto bordoloi" }
     born: { year: 1867, circa: true }
     died: { year: 1940, circa: true }
     era: "romantic"
     bio:
       en: "Rajanikanta Bordoloi was a writer, journalist and tea planter from Assam, whom some critics called the Walter Scott of Assam. The years of his birth and death differ between the sources, so both are given as approximate."
+      hi: "रजनीकांत बरदलै असम के लेखक, पत्रकार और चाय बाग़ान मालिक थे, जिन्हें कुछ आलोचक असम का वॉल्टर स्कॉट कहते थे। उनके जन्म और निधन के साल अलग-अलग स्रोतों में अलग हैं, इसलिए दोनों अंदाज़न दिए गए हैं।"
+      bn: "রজনীকান্ত বরদলৈ ছিলেন আসামের লেখক, সাংবাদিক আর চা-বাগানের মালিক; কোনও কোনও সমালোচক তাঁকে আসামের ওয়াল্টার স্কট বলতেন। জন্ম আর মৃত্যুর সাল এক এক জায়গায় এক এক রকম, তাই দুটোই আনুমানিক দেওয়া।"
     legacy:
-      text: { en: "He was President of the Asam Sahitya Sabha in 1925, held at Nagaon." }
+      text: { en: "He was President of the Asam Sahitya Sabha in 1925, held at Nagaon.", hi: "वे 1925 में नगाँव में हुई असम साहित्य सभा के अध्यक्ष थे।", bn: "1925-এ নগাঁওয়ে হওয়া অসম সাহিত্য সভার সভাপতি ছিলেন তিনি।" }
       items:
-        - { kind: "other", text: { en: "He was President of the Asam Sahitya Sabha in 1925, which was held at Nagaon." }, source: { url: "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He was President of the Asam Sahitya Sabha in 1925, which was held at Nagaon.", hi: "वे 1925 की असम साहित्य सभा के अध्यक्ष थे, जो नगाँव में हुई थी।", bn: "তিনি 1925-এর অসম সাহিত্য সভার সভাপতি ছিলেন, যা নগাঁওয়ে হয়েছিল।" }, source: { url: "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi", accessed: "2026-11-15" } }
   - id: "as-chandra-kumar-agarwala"
     name:
       as: { text: "চন্দ্ৰকুমাৰ আগৰৱালা", reading: "sôndrokumār āgôrôwālā", ipa: "sɔndɹokumaɹ aɡɔɹɔwala" }
       en: { text: "Chandra Kumar Agarwala" }
+      hi: { text: "चंद्रकुमार अगरवाला", reading: "candrakumār agarvālā" }
+      bn: { text: "চন্দ্রকুমার আগরওয়ালা", reading: "condrokumār āgorwālā" }
     born: 1867
     died: 1938
     era: "romantic"
     bio:
       en: "Chandra Kumar Agarwala was a writer, poet and journalist from Assam and a pioneer of the Jonaki era. He was the first editor and financer of the Jonaki magazine."
+      hi: "चंद्रकुमार अगरवाला असम के लेखक, कवि और पत्रकार थे, और जोनाकी युग के अगुआ। वे जोनाकी पत्रिका के पहले संपादक थे और उसका ख़र्च भी उठाते थे।"
+      bn: "চন্দ্রকুমার আগরওয়ালা ছিলেন আসামের লেখক, কবি আর সাংবাদিক, জোনাকি যুগের পথিকৃৎ। জোনাকি পত্রিকার প্রথম সম্পাদক তিনি, খরচও জোগাতেন।"
     legacy:
-      text: { en: "He was the first editor and financer of the Jonaki magazine, and was titled the Pratimar Khonikor (the miner of Pratima)." }
+      text: { en: "He was the first editor and financer of the Jonaki magazine, and was titled the Pratimar Khonikor (the miner of Pratima).", hi: "वे जोनाकी पत्रिका के पहले संपादक और उसका ख़र्च उठाने वाले थे, और उन्हें प्रतिमार खनिकर (प्रतिमा का खनिक) कहा गया।", bn: "তিনি জোনাকি পত্রিকার প্রথম সম্পাদক, খরচও জোগাতেন, আর তাঁকে বলা হত প্রতিমার খনিকর (প্রতিমার কারিগর)।" }
       items:
-        - { kind: "other", text: { en: "He was the first editor and financer of the Jonaki magazine." }, source: { url: "https://en.wikipedia.org/wiki/Chandra_Kumar_Agarwala", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He was the first editor and financer of the Jonaki magazine.", hi: "वे जोनाकी पत्रिका के पहले संपादक थे और उसका ख़र्च भी उठाते थे।", bn: "তিনি জোনাকি পত্রিকার প্রথম সম্পাদক, খরচও জোগাতেন।" }, source: { url: "https://en.wikipedia.org/wiki/Chandra_Kumar_Agarwala", accessed: "2026-11-15" } }
   - id: "as-padmanath-gohain-baruah"
     name:
       as: { text: "পদ্মনাথ গোহাঞিবৰুৱা", reading: "pôdmônāth guhāniboruwā", ipa: "pɔdmɔnatʰ ɡʊhaniboɹuwa" }
       en: { text: "Padmanath Gohain Baruah" }
+      hi: { text: "पद्मनाथ गोहाईं बरुआ", reading: "padmanāth gohāī̃ baruā" }
+      bn: { text: "পদ্মনাথ গোহাঁই বরুয়া", reading: "poddonāth gohā̃i boruyā" }
     born: 1871
     died: 1946
     era: "romantic"
     bio:
       en: "Padmanath Gohain Baruah was the first president of the Asam Sahitya Sabha and a prominent name in the early part of modern Assamese literature. He was a novelist, poet and dramatist."
+      hi: "पद्मनाथ गोहाईं बरुआ असम साहित्य सभा के पहले अध्यक्ष थे और आधुनिक असमिया साहित्य के शुरुआती दौर का बड़ा नाम। वे उपन्यासकार, कवि और नाटककार थे।"
+      bn: "পদ্মনাথ গোহাঁই বরুয়া ছিলেন অসম সাহিত্য সভার প্রথম সভাপতি, আধুনিক অসমিয়া সাহিত্যের গোড়ার দিকের বড় নাম। তিনি ঔপন্যাসিক, কবি আর নাট্যকার।"
     legacy:
-      text: { en: "He was the first president of the Asam Sahitya Sabha." }
+      text: { en: "He was the first president of the Asam Sahitya Sabha.", hi: "वे असम साहित्य सभा के पहले अध्यक्ष थे।", bn: "তিনি অসম সাহিত্য সভার প্রথম সভাপতি ছিলেন।" }
       items:
-        - { kind: "other", text: { en: "He was the first president of the Asam Sahitya Sabha." }, source: { url: "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He was the first president of the Asam Sahitya Sabha.", hi: "वे असम साहित्य सभा के पहले अध्यक्ष थे।", bn: "তিনি অসম সাহিত্য সভার প্রথম সভাপতি ছিলেন।" }, source: { url: "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah", accessed: "2026-11-15" } }
   - id: "as-jahnu-barua"
     name:
       en: { text: "Jahnu Barua" }
+      hi: { text: "जाह्नु बरुआ", reading: "jāhnu baruā" }
+      bn: { text: "জাহ্নু বরুয়া", reading: "jāhnu boruyā" }
     born: 1952
     living: true
     bio:
       en: "Jahnu Barua is an Indian film director from Assam, born in 1952 at Sivasagar. He has written and directed a number of Assamese and Hindi films."
+      hi: "जाह्नु बरुआ असम के भारतीय फ़िल्म निर्देशक हैं, जिनका जन्म 1952 में शिवसागर में हुआ। उन्होंने कई असमिया और हिंदी फ़िल्में लिखी और बनाई हैं।"
+      bn: "জাহ্নু বরুয়া আসামের ভারতীয় চলচ্চিত্র পরিচালক, জন্ম 1952-তে শিবসাগরে। অনেক অসমিয়া আর হিন্দি ছবি লিখেছেন আর পরিচালনা করেছেন।"
     legacy:
-      text: { en: "He has been awarded the Padma Shri and the Padma Bhushan." }
+      text: { en: "He has been awarded the Padma Shri and the Padma Bhushan.", hi: "उन्हें पद्म श्री और पद्म भूषण मिल चुके हैं।", bn: "তিনি পদ্মশ্রী আর পদ্মভূষণ পেয়েছেন।" }
       items:
-        - { kind: "other", text: { en: "He was conferred the Padma Shri in 2003 and the Padma Bhushan in 2015." }, source: { url: "https://en.wikipedia.org/wiki/Jahnu_Barua", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He was conferred the Padma Shri in 2003 and the Padma Bhushan in 2015.", hi: "उन्हें 2003 में पद्म श्री और 2015 में पद्म भूषण मिला।", bn: "তিনি 2003-এ পদ্মশ্রী আর 2015-তে পদ্মভূষণ পান।" }, source: { url: "https://en.wikipedia.org/wiki/Jahnu_Barua", accessed: "2026-11-15" } }
   - id: "as-jyoti-prasad-agarwala"
     name:
       as: { text: "জ্যোতিপ্ৰসাদ আগৰৱালা", reading: "zyotiprôsād āgôrwālā", ipa: "zjotipɹɔsad aɡɔɹwala" }
       en: { text: "Jyoti Prasad Agarwala" }
+      hi: { text: "ज्योतिप्रसाद अगरवाला", reading: "jyotiprasād agarvālā" }
+      bn: { text: "জ্যোতিপ্রসাদ আগরওয়ালা", reading: "jyotiprośād āgorwālā" }
     born: 1903
     died: 1951
     bio:
       en: "Jyoti Prasad Agarwala was a playwright, songwriter, poet, writer and filmmaker from Assam, popularly called the Rupkonwar of Assamese culture. He died at Tezpur in 1951."
+      hi: "ज्योतिप्रसाद अगरवाला असम के नाटककार, गीतकार, कवि, लेखक और फ़िल्मकार थे, जिन्हें लोग प्यार से असमिया संस्कृति का रूपकोंवर कहते हैं। उनका निधन 1951 में तेज़पुर में हुआ।"
+      bn: "জ্যোতিপ্রসাদ আগরওয়ালা ছিলেন আসামের নাট্যকার, গীতিকার, কবি, লেখক আর চলচ্চিত্রকার; লোকে তাঁকে অসমিয়া সংস্কৃতির রূপকোঁয়র বলে। 1951-য় তেজপুরে মারা যান।"
     legacy:
-      text: { en: "He made Joymoti, released in 1935, which the English Wikipedia calls the first film from Assam." }
+      text: { en: "He made Joymoti, released in 1935, which the English Wikipedia calls the first film from Assam.", hi: "उन्होंने 1935 में आई जयमती बनाई, जिसे अंग्रेज़ी विकिपीडिया असम की पहली फ़िल्म कहता है।", bn: "তিনি জয়মতী বানান, মুক্তি পায় 1935-এ; ইংরেজি উইকিপিডিয়া একে আসামের প্রথম ছবি বলে।" }
       items:
-        - { kind: "other", text: { en: "He made Joymoti, released in 1935, which was the first film from Assam." }, source: { url: "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "He is popularly called the Rupkonwar of Assamese culture." }, source: { url: "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He made Joymoti, released in 1935, which was the first film from Assam.", hi: "उन्होंने 1935 में आई जयमती बनाई, जो असम की पहली फ़िल्म थी।", bn: "তিনি জয়মতী বানান, মুক্তি পায় 1935-এ, আসামের প্রথম ছবি।" }, source: { url: "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He is popularly called the Rupkonwar of Assamese culture.", hi: "लोग उन्हें असमिया संस्कृति का रूपकोंवर कहते हैं।", bn: "লোকে তাঁকে অসমিয়া সংস্কৃতির রূপকোঁয়র বলে।" }, source: { url: "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala", accessed: "2026-11-15" } }
   - id: "as-birendra-kumar-bhattacharya"
     name:
       en: { text: "Birendra Kumar Bhattacharya" }
+      hi: { text: "बीरेंद्र कुमार भट्टाचार्य", reading: "bīrendra kumār bhaṭṭācārya" }
+      bn: { text: "বীরেন্দ্রকুমার ভট্টাচার্য", reading: "birendrokumār bhoṭṭācārjo" }
     born: 1924
     died: 1997
     bio:
       en: "Birendra Kumar Bhattacharya was an Indian writer in Assamese, and the first Assamese writer to receive the Jnanpith Award, in 1979, for the novel Mrityunjay. He was President of the Asam Sahitya Sabha from 1983 to 1985."
+      hi: "बीरेंद्र कुमार भट्टाचार्य असमिया के भारतीय लेखक थे, और ज्ञानपीठ पुरस्कार पाने वाले पहले असमिया लेखक, 1979 में, उपन्यास मृत्युंजय के लिए। वे 1983 से 1985 तक असम साहित्य सभा के अध्यक्ष थे।"
+      bn: "বীরেন্দ্রকুমার ভট্টাচার্য ছিলেন অসমিয়া ভাষার ভারতীয় লেখক, জ্ঞানপীঠ পুরস্কার পাওয়া প্রথম অসমিয়া লেখক, 1979-তে, মৃত্যুঞ্জয় উপন্যাসের জন্য। 1983 থেকে 1985 পর্যন্ত অসম সাহিত্য সভার সভাপতি ছিলেন।"
     legacy:
-      text: { en: "He was the first Assamese writer to receive the Jnanpith Award." }
+      text: { en: "He was the first Assamese writer to receive the Jnanpith Award.", hi: "वे ज्ञानपीठ पुरस्कार पाने वाले पहले असमिया लेखक थे।", bn: "তিনি জ্ঞানপীঠ পুরস্কার পাওয়া প্রথম অসমিয়া লেখক।" }
       items:
-        - { kind: "other", text: { en: "He was the first Assamese writer to receive the Jnanpith Award, in 1979, for Mrityunjay." }, source: { url: "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "He was President of the Asam Sahitya Sabha during 1983 to 1985." }, source: { url: "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He was the first Assamese writer to receive the Jnanpith Award, in 1979, for Mrityunjay.", hi: "वे ज्ञानपीठ पुरस्कार पाने वाले पहले असमिया लेखक थे, 1979 में, मृत्युंजय के लिए।", bn: "তিনি জ্ঞানপীঠ পুরস্কার পাওয়া প্রথম অসমিয়া লেখক, 1979-তে, মৃত্যুঞ্জয়ের জন্য।" }, source: { url: "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He was President of the Asam Sahitya Sabha during 1983 to 1985.", hi: "वे 1983 से 1985 तक असम साहित्य सभा के अध्यक्ष थे।", bn: "তিনি 1983 থেকে 1985 পর্যন্ত অসম সাহিত্য সভার সভাপতি ছিলেন।" }, source: { url: "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya", accessed: "2026-11-15" } }
   - id: "as-zubeen-garg"
     name:
       as: { text: "জুবিন গাৰ্গ", reading: "zubin gārg", ipa: "zubin ɡaɹɡ" }
       en: { text: "Zubeen Garg" }
+      hi: { text: "ज़ुबीन गर्ग", reading: "zubīn garg" }
+      bn: { text: "জুবিন গর্গ", reading: "jubin gorgo" }
     born: 1972
     died: 2025
     bio:
       en: "Zubeen Garg was an Indian musician, composer and singer who worked mainly in Assamese. He made his debut in 1992 with the Assamese solo album Anamika, and he died in September 2025."
+      hi: "ज़ुबीन गर्ग भारतीय संगीतकार और गायक थे, जो ज़्यादातर असमिया में गाते थे। उनकी शुरुआत 1992 में असमिया सोलो एल्बम अनामिका से हुई, और सितंबर 2025 में उनका निधन हुआ।"
+      bn: "জুবিন গর্গ ছিলেন ভারতীয় সুরকার আর গায়ক, বেশির ভাগ কাজ অসমিয়ায়। 1992-তে অসমিয়া একক অ্যালবাম অনামিকা দিয়ে শুরু, মারা যান সেপ্টেম্বর 2025-এ।"
     legacy:
-      text: { en: "His song Mayabini Ratir Bukut was sung at his funeral, as he had asked in a 2019 concert." }
+      text: { en: "His song Mayabini Ratir Bukut was sung at his funeral, as he had asked in a 2019 concert.", hi: "उनका गाना मायाबिनी रातिर बुकुत उनके अंतिम संस्कार में गाया गया, जैसा उन्होंने 2019 के एक कॉन्सर्ट में कहा था।", bn: "তাঁর গান মায়াবিনী রাতির বুকুত তাঁর শেষকৃত্যে গাওয়া হয়, 2019-এর এক কনসার্টে তিনি যেমন চেয়েছিলেন।" }
       items:
-        - { kind: "music", text: { en: "His song Mayabini Ratir Bukut was sung at his funeral, as he had asked in a 2019 concert." }, source: { url: "https://en.wikipedia.org/wiki/Zubeen_Garg", accessed: "2026-11-15" } }
-        - { kind: "music", text: { en: "He made his debut in 1992 with the Assamese solo album Anamika." }, source: { url: "https://en.wikipedia.org/wiki/Zubeen_Garg", accessed: "2026-11-15" } }
+        - { kind: "music", text: { en: "His song Mayabini Ratir Bukut was sung at his funeral, as he had asked in a 2019 concert.", hi: "उनका गाना मायाबिनी रातिर बुकुत उनके अंतिम संस्कार में गाया गया, जैसा उन्होंने 2019 के एक कॉन्सर्ट में कहा था।", bn: "তাঁর গান মায়াবিনী রাতির বুকুত তাঁর শেষকৃত্যে গাওয়া হয়, 2019-এর এক কনসার্টে তিনি যেমন চেয়েছিলেন।" }, source: { url: "https://en.wikipedia.org/wiki/Zubeen_Garg", accessed: "2026-11-15" } }
+        - { kind: "music", text: { en: "He made his debut in 1992 with the Assamese solo album Anamika.", hi: "उनकी शुरुआत 1992 में असमिया सोलो एल्बम अनामिका से हुई।", bn: "1992-তে অসমিয়া একক অ্যালবাম অনামিকা দিয়ে তাঁর শুরু।" }, source: { url: "https://en.wikipedia.org/wiki/Zubeen_Garg", accessed: "2026-11-15" } }
   - id: "as-bhupen-hazarika"
     name:
       as: { text: "ভূপেন হাজৰিকা", reading: "bhupen hāzorikā", ipa: "bʱupen hazoɹika" }
       en: { text: "Bhupen Hazarika" }
+      hi: { text: "भूपेन हज़ारिका", reading: "bhūpen hazārikā" }
+      bn: { text: "ভূপেন হাজারিকা", reading: "bhupen hājārikā" }
     born: 1926
     died: 2011
     bio:
       en: "Bhupen Hazarika was an Assamese singer, lyricist and composer, known for his baritone voice and his use of folk music. He was born at Sadiya in 1926 and died in 2011."
+      hi: "भूपेन हज़ारिका असमिया गायक, गीतकार और संगीतकार थे, जो अपनी भारी आवाज़ और लोकसंगीत के इस्तेमाल के लिए जाने जाते हैं। उनका जन्म 1926 में सदिया में हुआ और निधन 2011 में।"
+      bn: "ভূপেন হাজারিকা ছিলেন অসমিয়া গায়ক, গীতিকার আর সুরকার, গম্ভীর গলা আর লোকসংগীতের ব্যবহারের জন্য পরিচিত। জন্ম 1926-এ সদিয়ায়, মৃত্যু 2011-য়।"
     legacy:
-      text: { en: "He won the National Film Award for Best Music Direction for Chameli Memsaab in 1975." }
+      text: { en: "He won the National Film Award for Best Music Direction for Chameli Memsaab in 1975.", hi: "1975 में चमेली मेमसाब के लिए उन्हें सर्वश्रेष्ठ संगीत निर्देशन का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "1975-এ চামেলি মেমসাবের জন্য তিনি সেরা সংগীত পরিচালনার জাতীয় চলচ্চিত্র পুরস্কার পান।" }
       items:
-        - { kind: "music", text: { en: "He won the National Film Award for Best Music Direction for the film Chameli Memsaab, at the 23rd National Film Awards in 1975." }, source: { url: "https://en.wikipedia.org/wiki/Bhupen_Hazarika", accessed: "2026-11-15" } }
-        - { kind: "music", text: { en: "His song Bistirno Parore is based on the tune, imagery and theme of Paul Robeson's Ol' Man River." }, source: { url: "https://en.wikipedia.org/wiki/Bhupen_Hazarika", accessed: "2026-11-15" } }
+        - { kind: "music", text: { en: "He won the National Film Award for Best Music Direction for the film Chameli Memsaab, at the 23rd National Film Awards in 1975.", hi: "1975 में 23वें राष्ट्रीय फ़िल्म पुरस्कारों में फ़िल्म चमेली मेमसाब के लिए उन्हें सर्वश्रेष्ठ संगीत निर्देशन का पुरस्कार मिला।", bn: "1975-এ 23তম জাতীয় চলচ্চিত্র পুরস্কারে চামেলি মেমসাব ছবির জন্য তিনি সেরা সংগীত পরিচালনার পুরস্কার পান।" }, source: { url: "https://en.wikipedia.org/wiki/Bhupen_Hazarika", accessed: "2026-11-15" } }
+        - { kind: "music", text: { en: "His song Bistirno Parore is based on the tune, imagery and theme of Paul Robeson's Ol' Man River.", hi: "उनका गाना बिस्तीर्ण पारोरे पॉल रॉब्सन के Ol' Man River की धुन, तस्वीरों और विषय पर आधारित है।", bn: "তাঁর গান বিস্তীর্ণ পাররে পল রোবসনের Ol' Man River-এর সুর, ছবি আর ভাবনা থেকে নেওয়া।" }, source: { url: "https://en.wikipedia.org/wiki/Bhupen_Hazarika", accessed: "2026-11-15" } }

@@ -1,0 +1,26 @@
+schema: 1
+id: "as-bn-grammar-while"
+kind: "layer"
+core: "as-grammar-while"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করতে করতে: -ওঁতে (-m̐te) রূপ"
+description: "'করতে করতে' অসমিয়ায় কীভাবে বলে: ক্রিয়ায় -ওঁতে (-m̐te) বসে, আর দুটো কাজ একসঙ্গে হয়। শুধু আগে শেখা ক্রিয়া। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "করতে করতে: -ওঁতে (-m̐te) রূপ"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "while: the verb with -ওঁতে (-m̐te)": "করতে করতে; করার সময়"
+    "at the same time: একেলগে (ekelôge) and the same form": "একসঙ্গে, একই সময়ে"
+  entries:
+    "khua": "খাওয়া"
+    "zua": "যাওয়া"
+    "kora": "করা"
+    "porha": "পড়া"
+    "xuna": "শোনা"
+    "xua": "শোয়া; ঘুমোনো"
+    "randha": "রান্না করা"
+    "thoka": "থাকা"
+  notes: "'করতে করতে' বোঝাতে ক্রিয়ায় -ওঁতে (-m̐te) বসে: মই চাহ খাওঁতে কিতাপ পঢ়োঁ (moi sāh khāum̐te kitāp pôrhum̐), চা খেতে খেতে বই পড়ি। এতে মূলের স্বর বদলায়: খাওঁতে (khāum̐te), যাওঁতে (zāum̐te), কৰোঁতে (kôrum̐te)।"

@@ -1,0 +1,26 @@
+schema: 1
+id: "as-hi-grammar-conditional"
+kind: "layer"
+core: "as-grammar-conditional"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "अगर … तो"
+description: "असमिया में 'अगर' कैसे कहते हैं: क्रिया में -লে (-le) लगता है और उससे पहले যদি (zodi) आता है, और नतीजे से पहले তেন্তে (tente), तो। सिर्फ़ पहले सीखी क्रियाएँ। अभी तक असमिया बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "अगर … तो"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "if: the verb with -লে (-le)": "अगर (शर्त)"
+    "then: তেন্তে (tente) and the future": "तो (नतीजा)"
+  entries:
+    "khua": "खाना; पीना"
+    "kora": "करना"
+    "zua": "जाना"
+    "aha": "आना"
+    "porha": "पढ़ना"
+    "xuna": "सुनना"
+    "loa": "लेना"
+    "diya": "देना"
+  notes: "'अगर' कहने के लिए शर्त से पहले যদি (zodi) लगाइए, और क्रिया के आख़िर में -লে (-le): যদি বৰষুণ হয় (zodi bôrôxun hôy), अगर बारिश हो। फिर नतीजा आता है, अक्सर তেন্তে (tente), तो, के साथ: তেন্তে ঘৰত থাকিম (tente ghôrôt thākim), तो मैं घर पर रहूँगा। গ'লে (gole), যোৱা (zuwā), यानी जाना, का 'अगर' वाला रूप है।"

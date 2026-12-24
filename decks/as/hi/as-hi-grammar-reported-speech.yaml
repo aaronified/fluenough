@@ -1,0 +1,23 @@
+schema: 1
+id: "as-hi-grammar-reported-speech"
+kind: "layer"
+core: "as-grammar-reported-speech"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "उसने कहा कि: किसी की बात बताना"
+description: "किसी ने जो कहा या सोचा वह असमिया में कैसे बताते हैं: उसकी बात বুলি (buli), कि, से पहले आती है, और फिर कहने, सोचने या जानने की क्रिया। सिर्फ़ पहले सीखी क्रियाएँ। अभी तक असमिया बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "उसने कहा कि: किसी की बात बताना"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "now or in general: বুলি (buli) and the present verb": "कि (वर्तमान)"
+    "in the past: বুলি (buli) and the past verb": "कि (भूतकाल)"
+  entries:
+    "kua": "कहना; बताना"
+    "bhaba": "सोचना"
+    "zona": "जानना"
+    "buza": "समझना"
+    "xuna": "सुनना"
+  notes: "किसी की कही या सोची बात पहले आती है, फिर বুলি (buli), कि, और उसके बाद क्रिया: আজি বৰষুণ হ'ব বুলি সি কয় (āzi bôrôxun hôb buli xi kôy), वह कहता है कि आज बारिश होगी। कहने वाली क्रिया में पुरुष का वही आम प्रत्यय लगता है।"

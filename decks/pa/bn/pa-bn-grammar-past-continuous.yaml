@@ -1,0 +1,20 @@
+schema: 1
+id: "pa-bn-grammar-past-continuous"
+kind: "layer"
+core: "pa-grammar-past-continuous"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রিয়া: করছিল"
+description: "কোর্সের প্রতিটা ক্রিয়া: করছিল। পাঞ্জাবিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "রূপ"
+  slots:
+    "m-sg": "করছিল: একজন পুরুষ বা পুংলিঙ্গ জিনিস"
+    "f-sg": "করছিল: একজন মহিলা বা স্ত্রীলিঙ্গ জিনিস"
+    "m-pl": "করছিল: পুরুষেরা বা মেশানো দল"
+    "f-pl": "করছিল: মহিলারা বা স্ত্রীলিঙ্গ জিনিস"
+rules:
+  "pa-rule-past-continuous":
+    name: "করছিল: মূল, ਰਿਹਾ (rihā) আর ਸੀ (sī)"
+    explanation: "যা চলছিল তা বলতে ক্রিয়ার মূল, তারপর যে করছে তার সঙ্গে মিলিয়ে {1}, {2}, {3} বা {4}, তারপর {5} বা {6}।"

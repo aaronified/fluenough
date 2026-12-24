@@ -1,0 +1,26 @@
+schema: 1
+id: "as-bn-grammar-passive"
+kind: "layer"
+core: "as-grammar-passive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করা হয়: কর্মবাচ্য"
+description: "কে করল না বলে কাজটা হল বলা: ক্রিয়ার মূল রূপ, তার পরে হয় (hôy), হয়, বা হ'ল (hôl), হল। শুধু আগে শেখা ক্রিয়া। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "করা হয়: কর্মবাচ্য"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "is done: -া হয় (-ā hôy)": "করা হয় (এখন)"
+    "was done: -া হ'ল (-ā hôl)": "করা হল (আগে)"
+  entries:
+    "kora": "করা"
+    "khua": "খাওয়া"
+    "likha": "লেখা"
+    "porha": "পড়া"
+    "kina": "কেনা"
+    "diya": "দেওয়া"
+    "xuna": "শোনা"
+    "dekha": "দেখা"
+  notes: "কর্মবাচ্যে ক্রিয়ার মূল রূপ বসে হয় (hôy), হয়, বা হ'ল (hôl), হল-এর আগে, হুবহু বাংলার মতো: চাউল খোৱা হয় (sāul khuwā hôy), চাল খাওয়া হয়; এইটো কিতাপ লিখা হ'ল (eitu kitāp likhā hôl), এই বইটা লেখা হল। কে করল তা বলা হয় না।"
