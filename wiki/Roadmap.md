@@ -232,6 +232,13 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2469](https://github.com/aaronified/fluenough/issues/2469) Some dark theme text has weak contrast (Switch button, skill names)
 - [#2470](https://github.com/aaronified/fluenough/issues/2470) The ABC icon on the selected Transliteration button is almost invisible
 - [#2471](https://github.com/aaronified/fluenough/issues/2471) Week labels overlap in the mastery charts
+- [#2472](https://github.com/aaronified/fluenough/issues/2472) The streak connector on Progress is a stub that does not join the days
+- [#2473](https://github.com/aaronified/fluenough/issues/2473) Card review screens cut off the counter, a tab name, the rating scale and a privacy hint
+- [#2474](https://github.com/aaronified/fluenough/issues/2474) The "How reviewing works" title is pressed against the left edge
+- [#2475](https://github.com/aaronified/fluenough/issues/2475) Culture and proverb units on the path are marked with a stray letter
+- [#2476](https://github.com/aaronified/fluenough/issues/2476) The script being learnt is drawn small and grey under a huge romanisation
+- [#2478](https://github.com/aaronified/fluenough/issues/2478) The tone comparison tip is cut off with an ellipsis on the introduction card
+- [#2479](https://github.com/aaronified/fluenough/issues/2479) Example sentences lose their romaji or pinyin after the answer
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -258,6 +265,8 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2410](https://github.com/aaronified/fluenough/issues/2410) A broken streak reads "No streak yet", as if there had never been one
 - [#2433](https://github.com/aaronified/fluenough/issues/2433) The main button when adding a language says only "Check"
 - [#2448](https://github.com/aaronified/fluenough/issues/2448) Searching for a word opens on the Decks tab instead of the word
+- [#2477](https://github.com/aaronified/fluenough/issues/2477) The kana chart does not follow the vowel columns
+- [#2480](https://github.com/aaronified/fluenough/issues/2480) Letter cards are worded as if letters were words
 - [#25](https://github.com/aaronified/fluenough/issues/25) F-Droid metadata and submission
 - [#30](https://github.com/aaronified/fluenough/issues/30) Script decks: document their conventions; positional forms for Arabic-script languages
 - [#99](https://github.com/aaronified/fluenough/issues/99) Culture decks: beyond the basics (tracking)
@@ -304,6 +313,8 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#325](https://github.com/aaronified/fluenough/issues/325) Audio drills: the audio service, controls and queue
 - [#326](https://github.com/aaronified/fluenough/issues/326) Audio drills: grading by the recogniser and the screen-off fallback
 - [#328](https://github.com/aaronified/fluenough/issues/328) Explain mistakes: rules a card can name
+- [#328](https://github.com/aaronified/fluenough/issues/328) Explain mistakes: rules a card can name
+- [#329](https://github.com/aaronified/fluenough/issues/329) Explain mistakes: known mistakes per sentence
 - [#329](https://github.com/aaronified/fluenough/issues/329) Explain mistakes: known mistakes per sentence
 - [#330](https://github.com/aaronified/fluenough/issues/330) Explain mistakes: in every grammar drill, with content
 - [#332](https://github.com/aaronified/fluenough/issues/332) Handwriting: stroke data
@@ -363,8 +374,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1202](https://github.com/aaronified/fluenough/issues/1202) Language: Mycenaean Greek: full deck format
 - [#1203](https://github.com/aaronified/fluenough/issues/1203) Language: Sumerian: full deck format
 - [#1204](https://github.com/aaronified/fluenough/issues/1204) Language: Egyptian: full deck format
-- [#1204](https://github.com/aaronified/fluenough/issues/1204) Language: Egyptian: full deck format
-- [#1205](https://github.com/aaronified/fluenough/issues/1205) Language: Proto-Indo-European: full deck format
 - [#1205](https://github.com/aaronified/fluenough/issues/1205) Language: Proto-Indo-European: full deck format
 - [#1207](https://github.com/aaronified/fluenough/issues/1207) Language: Latin: full deck format
 - [#1208](https://github.com/aaronified/fluenough/issues/1208) Language: Old English: full deck format
