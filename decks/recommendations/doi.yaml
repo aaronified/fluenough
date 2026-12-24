@@ -14,11 +14,11 @@ recommendations:
     creator: ["doi-ram-nath-shastri"]
     year: 1956
     level: "B2"
-    briefing: { en: "The first published Dogri play, co-authored in 1956 by Ram Nath Shastri with Dinu Bhai Pant and Ram Kumar Abrol." }
+    briefing: { en: "The first published Dogri play, co-authored in 1956 by Ram Nath Shastri with Dinu Bhai Pant and Ram Kumar Abrol.", hi: "छपने वाला पहला डोगरी नाटक, जिसे 1956 में राम नाथ शास्त्री ने दीनू भाई पंत और राम कुमार अबरोल के साथ मिलकर लिखा।", bn: "প্রথম ছাপা ডোগরি নাটক, 1956 সালে রাম নাথ শাস্ত্রী দীনু ভাই পন্ত আর রাম কুমার অবরোলের সঙ্গে মিলে লেখেন।" }
     questions:
-      - { id: "q1", prompt: { en: "What is the place of this play in Dogri literature?" }, options: { en: ["It is the first published Dogri play", "It is the first Dogri novel", "It is the first Dogri film"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who co-authored it with Ram Nath Shastri?" }, options: { en: ["Padma Sachdev and Dinu Bhai Pant", "Dinu Bhai Pant and Ram Kumar Abrol", "Sansar Chand Baru and N. D. Mishra"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "In which year was it published?" }, options: { en: ["1944", "1976", "1956"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What is the place of this play in Dogri literature?", hi: "डोगरी साहित्य में इस नाटक की क्या जगह है?", bn: "ডোগরি সাহিত্যে এই নাটকের স্থান কী?" }, options: { en: ["It is the first published Dogri play", "It is the first Dogri novel", "It is the first Dogri film"], hi: ["यह छपने वाला पहला डोगरी नाटक है", "यह पहला डोगरी उपन्यास है", "यह पहली डोगरी फ़िल्म है"], bn: ["এটা প্রথম ছাপা ডোগরি নাটক", "এটা প্রথম ডোগরি উপন্যাস", "এটা প্রথম ডোগরি সিনেমা"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who co-authored it with Ram Nath Shastri?", hi: "राम नाथ शास्त्री के साथ इसे किसने लिखा?", bn: "রাম নাথ শাস্ত্রীর সঙ্গে এটা কারা লেখেন?" }, options: { en: ["Padma Sachdev and Dinu Bhai Pant", "Dinu Bhai Pant and Ram Kumar Abrol", "Sansar Chand Baru and N. D. Mishra"], hi: ["पद्मा सचदेव और दीनू भाई पंत", "दीनू भाई पंत और राम कुमार अबरोल", "संसार चंद बडू और एन. डी. मिश्रा"], bn: ["পদ্মা সচদেব আর দীনু ভাই পন্ত", "দীনু ভাই পন্ত আর রাম কুমার অবরোল", "সংসার চাঁদ বড়ু আর এন. ডি. মিশ্র"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it published?", hi: "यह किस साल छपा?", bn: "এটা কোন সালে বেরোয়?" }, options: { en: ["1944", "1976", "1956"], hi: ["1944", "1976", "1956"], bn: ["1944", "1976", "1956"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Ram Nath Shastri
   - id: "doi-rec-badnami-di-chhan"
@@ -28,11 +28,11 @@ recommendations:
     year: 1976
     level: "B2"
     script: "devanagari"
-    briefing: { en: "A collection of six Dogri short stories by Ram Nath Shastri, published in 1976. It won him the Sahitya Akademi Award (Dogri) in 1976." }
+    briefing: { en: "A collection of six Dogri short stories by Ram Nath Shastri, published in 1976. It won him the Sahitya Akademi Award (Dogri) in 1976.", hi: "राम नाथ शास्त्री की छह डोगरी कहानियों का संग्रह, 1976 में छपा। इसके लिए उन्हें 1976 में साहित्य अकादमी पुरस्कार (डोगरी) मिला।", bn: "রাম নাথ শাস্ত্রীর ছটা ডোগরি ছোটগল্পের বই, 1976 সালে বেরোয়। এর জন্য তিনি 1976 সালে সাহিত্য অকাদেমি পুরস্কার (ডোগরি) পান।" }
     questions:
-      - { id: "q1", prompt: { en: "How many short stories does the collection hold?" }, options: { en: ["Six", "Three", "Twelve"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Which award did it win for Shastri in 1976?" }, options: { en: ["The Padma Shri", "The Sahitya Akademi Award (Dogri)", "The Saraswati Samman"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "In which year was it published?" }, options: { en: ["1956", "1989", "1976"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "How many short stories does the collection hold?", hi: "इस संग्रह में कितनी कहानियाँ हैं?", bn: "বইটায় কটা ছোটগল্প আছে?" }, options: { en: ["Six", "Three", "Twelve"], hi: ["छह", "तीन", "बारह"], bn: ["ছটা", "তিনটে", "বারোটা"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which award did it win for Shastri in 1976?", hi: "1976 में इसके लिए शास्त्री को कौन-सा पुरस्कार मिला?", bn: "1976 সালে এর জন্য শাস্ত্রী কোন পুরস্কার পান?" }, options: { en: ["The Padma Shri", "The Sahitya Akademi Award (Dogri)", "The Saraswati Samman"], hi: ["पद्मश्री", "साहित्य अकादमी पुरस्कार (डोगरी)", "सरस्वती सम्मान"], bn: ["পদ্মশ্রী", "সাহিত্য অকাদেমি পুরস্কার (ডোগরি)", "সরস্বতী সম্মান"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it published?", hi: "यह किस साल छपा?", bn: "এটা কোন সালে বেরোয়?" }, options: { en: ["1956", "1989", "1976"], hi: ["1956", "1989", "1976"], bn: ["1956", "1989", "1976"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Ram Nath Shastri
   - id: "doi-rec-talkhiyan"
@@ -42,11 +42,11 @@ recommendations:
     year: 1980
     level: "C1"
     script: "devanagari"
-    briefing: { en: "A collection of Dogri ghazals by Ram Nath Shastri, published in 1980. It won a J&K State Cultural Academy Award in 1981." }
+    briefing: { en: "A collection of Dogri ghazals by Ram Nath Shastri, published in 1980. It won a J&K State Cultural Academy Award in 1981.", hi: "राम नाथ शास्त्री की डोगरी ग़ज़लों का संग्रह, 1980 में छपा। 1981 में इसे J&K State Cultural Academy का पुरस्कार मिला।", bn: "রাম নাথ শাস্ত্রীর ডোগরি গজলের বই, 1980 সালে বেরোয়। 1981 সালে J&K State Cultural Academy-র পুরস্কার পায়।" }
     questions:
-      - { id: "q1", prompt: { en: "What kind of poems does the collection hold?" }, options: { en: ["Ghazals", "Ballads", "One-act plays"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Which award did it win in 1981?" }, options: { en: ["The Sahitya Akademi Fellowship", "A J&K State Cultural Academy Award", "The Duggar Rattan Award"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "In which year was it published?" }, options: { en: ["1973", "1989", "1980"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What kind of poems does the collection hold?", hi: "इस संग्रह में किस तरह की रचनाएँ हैं?", bn: "বইটায় কী ধরনের কবিতা আছে?" }, options: { en: ["Ghazals", "Ballads", "One-act plays"], hi: ["ग़ज़लें", "गाथागीत", "एकांकी नाटक"], bn: ["গজল", "গাথা", "একাঙ্ক নাটক"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which award did it win in 1981?", hi: "1981 में इसे कौन-सा पुरस्कार मिला?", bn: "1981 সালে এটা কোন পুরস্কার পায়?" }, options: { en: ["The Sahitya Akademi Fellowship", "A J&K State Cultural Academy Award", "The Duggar Rattan Award"], hi: ["साहित्य अकादमी फ़ेलोशिप", "J&K State Cultural Academy का पुरस्कार", "डुग्गर रत्न पुरस्कार"], bn: ["সাহিত্য অকাদেমি ফেলোশিপ", "J&K State Cultural Academy-র পুরস্কার", "ডুগ্গর রতন পুরস্কার"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it published?", hi: "यह किस साल छपा?", bn: "এটা কোন সালে বেরোয়?" }, options: { en: ["1973", "1989", "1980"], hi: ["1973", "1989", "1980"], bn: ["1973", "1989", "1980"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Padma Sachdev
   - id: "doi-rec-meri-kavita-mere-geet"
@@ -56,9 +56,9 @@ recommendations:
     year: 1969
     level: "B2"
     script: "devanagari"
-    briefing: { en: "A Dogri poetry collection by Padma Sachdev, whose title means My Poems, My Songs. It won the Sahitya Akademi Award. In the preface the Hindi poet Ramdhari Singh Dinkar wrote that after reading her poems he felt he should throw his pen away." }
+    briefing: { en: "A Dogri poetry collection by Padma Sachdev, whose title means My Poems, My Songs. It won the Sahitya Akademi Award. In the preface the Hindi poet Ramdhari Singh Dinkar wrote that after reading her poems he felt he should throw his pen away.", hi: "पद्मा सचदेव का डोगरी कविता-संग्रह, जिसके नाम का मतलब है 'मेरी कविता, मेरे गीत'। इसे साहित्य अकादमी पुरस्कार मिला। भूमिका में हिंदी कवि रामधारी सिंह दिनकर ने लिखा कि इनकी कविताएँ पढ़कर उन्हें लगा कि अपनी क़लम फेंक दें।", bn: "পদ্মা সচদেবের ডোগরি কবিতার বই, নামের মানে 'আমার কবিতা, আমার গান'। এটা সাহিত্য অকাদেমি পুরস্কার পায়। ভূমিকায় হিন্দি কবি রামধারী সিং দিনকর লিখেছেন, এই কবিতাগুলো পড়ে তাঁর মনে হয়েছিল নিজের কলমটা ছুড়ে ফেলে দেওয়া উচিত।" }
     questions:
-      - { id: "q1", prompt: { en: "What does the title mean in English?" }, options: { en: ["My Poems, My Songs", "Dark Lanes", "Rivers Tawi and Chenab"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who wrote the preface?" }, options: { en: ["Ram Nath Shastri", "The Hindi poet Ramdhari Singh Dinkar", "Surinder Singh"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which award did the collection win?" }, options: { en: ["The Saraswati Samman", "The Kabir Samman", "The Sahitya Akademi Award"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does the title mean in English?", hi: "नाम का मतलब क्या है?", bn: "নামটার মানে কী?" }, options: { en: ["My Poems, My Songs", "Dark Lanes", "Rivers Tawi and Chenab"], hi: ["मेरी कविता, मेरे गीत", "अँधेरी गलियाँ", "तवी और चिनाब नदियाँ"], bn: ["আমার কবিতা, আমার গান", "অন্ধকার গলি", "তাওয়ি আর চেনাব নদী"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who wrote the preface?", hi: "भूमिका किसने लिखी?", bn: "ভূমিকা কে লিখেছেন?" }, options: { en: ["Ram Nath Shastri", "The Hindi poet Ramdhari Singh Dinkar", "Surinder Singh"], hi: ["राम नाथ शास्त्री", "हिंदी कवि रामधारी सिंह दिनकर", "सुरिंदर सिंह"], bn: ["রাম নাথ শাস্ত্রী", "হিন্দি কবি রামধারী সিং দিনকর", "সুরিন্দর সিং"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the collection win?", hi: "इस संग्रह को कौन-सा पुरस्कार मिला?", bn: "বইটা কোন পুরস্কার পায়?" }, options: { en: ["The Saraswati Samman", "The Kabir Samman", "The Sahitya Akademi Award"], hi: ["सरस्वती सम्मान", "कबीर सम्मान", "साहित्य अकादमी पुरस्कार"], bn: ["সরস্বতী সম্মান", "কবির সম্মান", "সাহিত্য অকাদেমি পুরস্কার"] }, answer: 3 }
     tags: ["unreviewed"]
