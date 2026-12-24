@@ -460,12 +460,19 @@ Map<Facet, FacetAnswer> shortcutAnswers(
       facet: const FacetAnswer.right(),
 };
 
-/// Whether the card screen's one button is enabled: reading, IPA and audio,
-/// where the card has them, have each an answer (decision 6).
-bool canFinishCard(Set<Facet> applicable, Map<Facet, FacetAnswer> answers) =>
-    separatelyConfirmedFacets
-        .where(applicable.contains)
-        .every(answers.containsKey);
+/// The facets the card screen's one button still waits for: reading, IPA and
+/// audio, those the card has and the reviewer has not answered, in card order
+/// (decision 6). None: the button is enabled.
+List<Facet> facetsToConfirm(
+  Set<Facet> applicable,
+  Map<Facet, FacetAnswer> answers,
+) => <Facet>[
+  for (final facet in Facet.values)
+    if (separatelyConfirmedFacets.contains(facet) &&
+        applicable.contains(facet) &&
+        !answers.containsKey(facet))
+      facet,
+];
 
 /// Whether the button reads "Done" rather than "All good": a facet of the
 /// card is flagged.

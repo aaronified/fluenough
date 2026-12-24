@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../app/app_scope.dart';
 import '../../app/skill.dart';
 import '../../core/feedback/content_report.dart';
 import '../../core/scheduling/ask.dart';
@@ -43,9 +44,7 @@ class TeachDrill extends StatelessWidget {
       skill: rule ? Skill.grammar : Skill.recognition,
       pillLabel: rule
           ? l10n.ruleCardKind
-          : card.pos == 'phrase'
-          ? l10n.teachNewPhrase
-          : l10n.teachNewWord,
+          : newCardLabel(l10n, AppScope.read(context), card),
       deckName: session.deck.deck.name,
       position: session.position,
       total: session.total,

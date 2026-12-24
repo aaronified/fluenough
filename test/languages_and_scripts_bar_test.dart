@@ -469,6 +469,21 @@ void main() {
     });
 
     group('a language\'s sheet', () {
+      testWidgets('offers Find my level only for a course written to A1 '
+          '(#2416)', (tester) async {
+        await pumpFresh(
+          tester,
+          learning: const <String>['hi', 'ml'],
+          firstRun: false,
+        );
+        await openSheet(tester, 'hi');
+        expect(sheetKey('sheet-find'), findsOneWidget);
+        await closeSheet(tester);
+        await openSheet(tester, 'ml');
+        expect(sheetKey('sheet-stop'), findsOneWidget);
+        expect(sheetKey('sheet-find'), findsNothing);
+      });
+
       testWidgets('learning goes in steps, each with Back: scripts, then where '
           'to start, and nothing is saved until Continue', (tester) async {
         final state = await pumpFresh(tester);
@@ -576,6 +591,8 @@ void main() {
 
       testWidgets('Cancel, before or after the first decks, keeps whole decks; a '
           'failure says why and Try again resumes', (tester) async {
+        // The index says the course has levels to find, so they are offered.
+        remote.index = withUnits(indexFor(remote.files));
         final state = await start(tester);
         final l10n = l10nOf(tester);
         final downloads = state.deckDownloads!;
@@ -600,8 +617,7 @@ void main() {
         // The course starts with what arrived.
         await tester.tap(continueButton(l10n));
         await tester.pumpAndSettle();
-        await giveUp(tester);
-        await tester.tap(find.text(l10n.placementDone));
+        await tester.tap(find.text(l10n.placementStartAtBeginning));
         await tester.pumpAndSettle();
         expect(state.settings.learningLanguages, <String>['hi']);
 
@@ -807,15 +823,6 @@ void main() {
         }
         await tapText(tester, l10n.commonContinue);
         expect(find.text(l10n.nativeChoiceTitle('Hindi')), findsNothing);
-        expect(find.text(l10n.placementQuestion), findsOneWidget);
-        expect(
-          state.settings.courseNative('hi'),
-          isNull,
-          reason: 'not yet saved',
-        );
-
-        await giveUp(tester);
-        await tapText(tester, l10n.placementDone);
         expect(state.settings.courseNative('hi'), 'bn');
         expect(state.settings.nativesOffered('hi'), <String>{'bn', 'en'});
         expect(state.needsNativeChoice('hi'), isFalse);

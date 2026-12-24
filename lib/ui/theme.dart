@@ -1,8 +1,11 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../app/settings.dart';
 import '../core/decks/script_fonts.dart';
 import '../app/skill.dart';
+import 'widgets/whole_words.dart';
 
 /// The family all interface text is drawn in: Roboto, bundled in `pubspec.yaml`
 /// so that no phone can answer the request for it with another font.
@@ -149,6 +152,7 @@ abstract final class AppTheme {
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: ButtonStyle(
+          foregroundBuilder: _wholeWords,
           minimumSize: const WidgetStatePropertyAll(
             Size(64, AppSizes.primaryButton),
           ),
@@ -163,6 +167,7 @@ abstract final class AppTheme {
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: ButtonStyle(
+          foregroundBuilder: _wholeWords,
           minimumSize: const WidgetStatePropertyAll(
             Size(64, AppSizes.primaryButton),
           ),
@@ -189,6 +194,7 @@ abstract final class AppTheme {
       ),
       textButtonTheme: TextButtonThemeData(
         style: ButtonStyle(
+          foregroundBuilder: _wholeWords,
           minimumSize: const WidgetStatePropertyAll(
             Size(48, AppSizes.compactButton),
           ),
@@ -210,7 +216,18 @@ abstract final class AppTheme {
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(AppRadii.chip),
         ),
-        labelStyle: text.labelLarge!.copyWith(fontWeight: FontWeight.w600),
+        // A chosen chip's label is the colour made for its fill: the text
+        // theme's own is dark on dark in high contrast (#2468).
+        labelStyle: text.labelLarge!.copyWith(
+          fontWeight: FontWeight.w600,
+          color: WidgetStateColor.resolveWith(
+            (states) => states.contains(WidgetState.disabled)
+                ? scheme.onSurface.withValues(alpha: 0.38)
+                : states.contains(WidgetState.selected)
+                ? scheme.onSecondaryContainer
+                : scheme.onSurface,
+          ),
+        ),
         side: WidgetStateBorderSide.resolveWith(
           (states) => states.contains(WidgetState.selected)
               ? BorderSide(color: scheme.secondaryContainer)
@@ -272,6 +289,14 @@ abstract final class AppTheme {
     );
   }
 
+  /// A button's label wraps between words, and is drawn smaller where one word
+  /// is wider than the button: it never breaks inside a word (#2461).
+  static Widget _wholeWords(
+    BuildContext context,
+    Set<WidgetState> states,
+    Widget? child,
+  ) => child == null ? const SizedBox.shrink() : WholeWords(child: child);
+
   /// M3's type scale with the design's heavier weights: headings at 600
   /// where M3 has 400, labels at 600 where M3 has 500.
   static TextTheme _textTheme(TextTheme t) {
@@ -324,6 +349,22 @@ extension AppTextStyles on TextTheme {
     height: 24 / 18,
     fontWeight: FontWeight.w600,
   );
+
+  /// The meaning a question asks by, in the size of a [word] (`displaySmall`
+  /// unless given) and smaller for a phrase and a sentence, so that the
+  /// answers under it stay on the screen (#2453).
+  TextStyle promptOf(String text, {TextStyle? word}) {
+    final length = text.characters.length;
+    final base = word ?? displaySmall!;
+    final most = length > 32
+        ? titleLarge!
+        : length > 16
+        ? headlineSmall!
+        : base;
+    return (most.fontSize! < base.fontSize! ? most : base).copyWith(
+      fontWeight: FontWeight.w600,
+    );
+  }
 
   /// 28/34 bold: the number on a stat tile.
   TextStyle get statValue => headlineMedium!.copyWith(
@@ -500,7 +541,9 @@ abstract final class AppButtonStyles {
 }
 
 /// How large to draw a card's target text, from the design: 96 for one or two
-/// characters, 64 up to five, 48 beyond, times the learner's card text scale.
+/// characters, 64 up to five, 48 beyond, times the learner's card text scale;
+/// a phrase is drawn smaller, 36, and a sentence 28, so that the answers under
+/// it stay on the screen (#2453).
 abstract final class TargetSizes {
   static double forText(String text, {double scale = 1.0}) {
     final graphemes = text.characters.length;
@@ -509,8 +552,24 @@ abstract final class TargetSizes {
         : graphemes <= 5
         ? 64.0
         : 48.0;
-    return base * scale;
+    return forLength(text, base) * scale;
   }
+
+  /// [size], the size [text] would have as a word, or the smaller size of a
+  /// phrase or a sentence where [text] is one: a prompt, a reading or a
+  /// meaning on a card.
+  static double forLength(String text, double size) {
+    // A character of a script written without spaces is as wide as two
+    // letters, and says as much.
+    final length = text.characters.length + _wide.allMatches(text).length;
+    if (length > 28) return math.min(size, 28);
+    final word = !text.trim().contains(RegExp(r'\s')) && length <= 20;
+    return length > 14 && !word ? math.min(size, 36) : size;
+  }
+
+  static final RegExp _wide = RegExp(
+    '[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af]',
+  );
 
   /// Line height for left-to-right scripts.
   static const double ltrHeight = 1.25;

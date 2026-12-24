@@ -31,6 +31,7 @@ import 'package:fluenough/features/settings/app_log_page.dart';
 import 'package:fluenough/features/settings/daily_minutes.dart';
 import 'package:fluenough/features/settings/appearance_page.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
+import 'package:fluenough/features/settings/profiles_privacy_page.dart';
 import 'package:fluenough/features/settings/reviewing_page.dart';
 import 'package:fluenough/features/settings/settings_controls.dart';
 import 'package:fluenough/features/settings/settings_page.dart';
@@ -396,7 +397,9 @@ void main() {
             Skill.listening,
             Skill.reading,
           ]) {
-            final row = _row(skill.settingsLabel(l10n));
+            // The switch is the first row that names the skill: those set
+            // in under it name it too.
+            final row = _row(skill.settingsLabel(l10n)).first;
             await scrollTo(tester, row);
             expect(settings.isEnabled(skill), isTrue);
             expect(
@@ -447,6 +450,44 @@ void main() {
           }
         },
       );
+    });
+
+    testWidgets('the pause and the languages say which skill they are for', (
+      tester,
+    ) async {
+      usePhone(tester);
+      final state = await pumpScreen(tester, const ActivitiesPage());
+      final l10n = l10nOf(tester);
+      final heard = l10n.skillListeningSettingsTitle;
+      expect(state.settings.isEnabled(Skill.listening), isTrue);
+      Finder naming(String title) => find.descendant(
+        of: _row(title),
+        matching: find.textContaining(heard),
+      );
+      await scrollTo(tester, naming(l10n.cantNowPause));
+      expect(naming(l10n.cantNowPause), findsOneWidget);
+      expect(naming(l10n.settingsSkillLanguages), findsOneWidget);
+      // Set in from the switch they belong to.
+      expect(
+        tester.getTopLeft(find.text(l10n.cantNowPause)).dx,
+        greaterThan(tester.getTopLeft(find.text(heard).first).dx),
+      );
+    });
+
+    testWidgets('with no name of its own the profile is "your" log', (
+      tester,
+    ) async {
+      usePhone(tester);
+      tester.view.physicalSize = const Size(390 * 3, 2000 * 3);
+      final state = await pumpScreen(tester, const ProfilesPrivacyPage());
+      final l10n = l10nOf(tester);
+      expect(state.currentProfile.name, isNull);
+      expect(find.text(l10n.settingsDeleteWarningYours), findsOneWidget);
+      expect(
+        find.text(l10n.settingsDeleteWarning(l10n.commonUnnamedProfile)),
+        findsNothing,
+      );
+      expect(find.text(l10n.settingsProfilesAbout), findsOneWidget);
     });
 
     group('Your data', () {
@@ -1185,7 +1226,10 @@ void main() {
             'Crash',
           );
           await tapInList(tester, find.text(l10n.reportSend));
-          expect(find.text(l10n.reportNoMailApp), findsOneWidget);
+          expect(
+            find.text(l10n.reportNoMailApp(AppLinks.feedbackEmail)),
+            findsOneWidget,
+          );
 
           reports.outcome = const ReportFailed(ReportFailure.notSetUp);
           await tapInList(tester, find.text(l10n.reportSend));

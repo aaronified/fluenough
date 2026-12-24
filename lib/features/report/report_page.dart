@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/features.dart';
+import '../../app/links.dart';
 import '../../core/feedback/report.dart';
 import '../../core/logs/log_entry.dart';
 import '../../l10n/app_localizations.dart';
@@ -159,7 +160,7 @@ class _ReportPageState extends State<ReportPage> {
   String _failureText(AppLocalizations l10n, ReportFailure failure) =>
       switch (failure) {
         ReportFailure.notSetUp => l10n.reportNotSetUp,
-        ReportFailure.noMailApp => l10n.reportNoMailApp,
+        ReportFailure.noMailApp => l10n.reportNoMailApp(AppLinks.feedbackEmail),
       };
 
   @override

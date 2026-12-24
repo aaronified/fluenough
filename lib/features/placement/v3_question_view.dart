@@ -14,6 +14,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/widgets/whole_words.dart';
 import '../drill/choice_tile.dart';
 import '../drill/rearrange_drill.dart' show rearrangeBoard;
 import '../drill/speaking_practice.dart' show unheardMessage;
@@ -32,16 +33,23 @@ class V3QuestionView extends StatefulWidget {
     required this.question,
     required this.number,
     required this.language,
+    LanguageInfo? shown,
     required this.native,
     required this.run,
     required this.onChanged,
     required this.onListened,
     this.cardOf,
-  });
+  }) : shown = shown ?? language;
 
   final V3Question question;
   final int number;
+
+  /// The language as its cards are written: what the voice and the recogniser
+  /// go by.
   final LanguageInfo language;
+
+  /// The language in the script the question is written in.
+  final LanguageInfo shown;
   final LanguageInfo native;
 
   /// The run the answers go to.
@@ -172,23 +180,41 @@ class _V3QuestionViewState extends State<V3QuestionView> {
     if (text != null && text.isNotEmpty) {
       column.add(
         _q.shownIsTarget
-            ? TargetText.hero(text, language: widget.language)
+            ? TargetText.hero(text, language: widget.shown)
             : Text(
                 text,
                 textAlign: TextAlign.center,
-                style: theme.textTheme.headlineMedium!.copyWith(
-                  fontWeight: FontWeight.w600,
+                style: theme.textTheme.promptOf(
+                  text,
+                  word: theme.textTheme.headlineMedium!,
                 ),
               ),
       );
     }
+    if (_q.reading case final reading? when reading.isNotEmpty) {
+      column.add(
+        Padding(
+          padding: const EdgeInsets.only(top: 4),
+          child: Text(
+            reading,
+            textAlign: TextAlign.center,
+            style: theme.textTheme.titleLarge!.copyWith(
+              color: theme.colorScheme.onSurfaceVariant,
+            ),
+          ),
+        ),
+      );
+    }
     if (_q.mode == V3Mode.gap || _q.gapBefore.isNotEmpty) {
+      final gapped = '${_q.gapBefore}${'＿' * _q.gapBlanks}${_q.gapAfter}';
       column.add(
         Padding(
           padding: const EdgeInsets.only(top: 12),
-          child: TargetText.hero(
-            '${_q.gapBefore}${'＿' * _q.gapBlanks}${_q.gapAfter}',
-            language: widget.language,
+          // The blanks stay beside the letters: on a line of their own, one
+          // word would look like two (#2453).
+          child: WholeWords(
+            oneLine: gapped.contains(' ') ? null : 0,
+            child: TargetText.hero(gapped, language: widget.shown),
           ),
         ),
       );
@@ -233,13 +259,26 @@ class _V3QuestionViewState extends State<V3QuestionView> {
               chosen: false,
               answered: false,
               onTap: () => _done(() => _run.answerPick(i)),
-              label: (style) => _q.optionsAreTarget
-                  ? TargetText.card(
+              label: (style) => switch (_q.optionReadings.elementAtOrNull(i)) {
+                final reading? => Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: <Widget>[
+                    TargetText.card(
                       option,
-                      language: widget.language,
+                      language: widget.shown,
                       fontSize: 22,
-                    )
-                  : Text(option, style: style),
+                    ),
+                    Text(reading, style: style),
+                  ],
+                ),
+                null when _q.optionsAreTarget => TargetText.card(
+                  option,
+                  language: widget.shown,
+                  fontSize: 22,
+                ),
+                null => Text(option, style: style),
+              },
             ),
           ],
         ],
@@ -251,11 +290,10 @@ class _V3QuestionViewState extends State<V3QuestionView> {
     context,
     tiles: _q.tiles,
     placed: _placed,
-    language: widget.language,
-    direction: widget.language.rightToLeft
-        ? TextDirection.rtl
-        : TextDirection.ltr,
+    language: widget.shown,
+    direction: widget.shown.rightToLeft ? TextDirection.rtl : TextDirection.ltr,
     answered: false,
+    spare: _q.tiles.length > (_q.item?.answerTiles.length ?? 0),
     onPlace: (i) => setState(() {
       if (!_placed.contains(i)) _placed.add(i);
     }),
@@ -274,10 +312,14 @@ class _V3QuestionViewState extends State<V3QuestionView> {
       controller: _typed,
       autocorrect: false,
       enableSuggestions: false,
-      textDirection: widget.language.rightToLeft ? TextDirection.rtl : null,
+      textDirection: widget.shown.rightToLeft && !_q.acceptsReading
+          ? TextDirection.rtl
+          : null,
       decoration: InputDecoration(
         hintText: _q.mode == V3Mode.gap
             ? l10n.findLevelGapHint
+            : _q.acceptsReading
+            ? l10n.placementProduceHint
             : l10n.findLevelTypeHint,
         border: AppRadii.fieldBorder,
       ),

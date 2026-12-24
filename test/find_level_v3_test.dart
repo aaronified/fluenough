@@ -15,6 +15,7 @@ import 'package:fluenough/core/placement/item_registry.dart';
 import 'package:fluenough/core/placement/v3_result.dart';
 import 'package:fluenough/core/placement/v3_session.dart';
 import 'package:fluenough/features/placement/find_level_preparing.dart';
+import 'package:fluenough/features/placement/path_places.dart';
 import 'package:fluenough/features/placement/v3_question_view.dart';
 import 'package:fluenough/features/placement/v3_result_page.dart';
 import 'package:fluenough/features/placement/v3_run_page.dart';
@@ -124,6 +125,8 @@ V3RunPage _page(
   List<List<String>>? progress,
   List<V3Result>? written,
   List<V3ScriptStart>? restarts,
+  bool Function(V3Result, Map<PlacementSkill, int>)? lowers,
+  VoidCallback? onKeepOld,
 }) => V3RunPage(
   run: run,
   languageName: 'Xish',
@@ -135,6 +138,8 @@ V3RunPage _page(
   },
   onProgress: (r) => progress?.add(List<String>.of(r.events)),
   onFinish: (result, overrides) => written?.add(result),
+  lowers: lowers,
+  onKeepOld: onKeepOld,
 );
 
 Future<void> _tap(WidgetTester tester, Finder finder) async {
@@ -238,6 +243,59 @@ void main() {
         if (!run.finished && run.question?.mode == V3Mode.yesNo) {
           await _tap(tester, _key('find-level-dont-know'));
           expect(run.events.last, 'd');
+        }
+      });
+
+      testWidgets('a learner who cannot read the script yet sees the '
+          'romanisation of the word and of each option (#2420)', (
+        tester,
+      ) async {
+        Future<void> show(RegItem item) async {
+          usePhone(tester, textScale: scale);
+          await pumpScreen(
+            tester,
+            themeMode: mode,
+            Scaffold(
+              body: V3QuestionView(
+                question: V3Run.questionOf(item, romanised: true),
+                number: 1,
+                language: _language,
+                native: _native,
+                run: _TilesRun(),
+                onChanged: () {},
+                onListened: ({required heard}) {},
+              ),
+            ),
+          );
+        }
+
+        await show(
+          RegItem(
+            id: 'r:F2',
+            format: 'F2',
+            cardId: 'r',
+            deck: 0,
+            prompt: 'घर',
+            promptRoman: 'ghar',
+            options: const <String>['house', 'book', 'tea', 'road'],
+            correct: 0,
+          ),
+        );
+        expect(find.text('ghar'), findsOneWidget);
+        await show(
+          RegItem(
+            id: 'r:F3',
+            format: 'F3',
+            cardId: 'r',
+            deck: 0,
+            prompt: 'house',
+            options: const <String>['घर', 'चाय', 'नाम', 'काम'],
+            optionsRoman: const <String>['ghar', 'chāy', 'nām', 'kām'],
+            correct: 0,
+          ),
+        );
+        for (final reading in <String>['ghar', 'chāy', 'nām', 'kām']) {
+          expect(find.text(reading, skipOffstage: false), findsOneWidget);
         }
       });
 
@@ -439,7 +497,120 @@ void main() {
       await _tap(tester, _key('find-level-change-use'));
       await _tap(tester, _key('find-level-done'));
       expect(done.single.keys, <PlacementSkill>[PlacementSkill.read]);
-      expect(done.single[PlacementSkill.read], lessThan(9));
+      expect(done.single[PlacementSkill.read], 13);
+    });
+
+    // 31 counts of decks over 11 units: three decks to a unit.
+    final places = PathPlaces(<PathPlace>[
+      for (var known = 0; known <= 30; known++)
+        (number: known ~/ 3 + 1, name: 'Unit name ${known ~/ 3 + 1}'),
+    ]);
+
+    testWidgets('the start is named as the path names its units, a change '
+        'steps one unit at a time, and Cancel keeps the start', (tester) async {
+      final done = <Map<PlacementSkill, int>>[];
+      await _open(
+        tester,
+        () => V3ResultPage(
+          result: result(),
+          places: places,
+          onDone: done.add,
+          onRestart: (_) {},
+        ),
+        <Object?>[],
+        textScale: 1.4,
+      );
+      // 14 decks known: the fifth unit.
+      expect(find.text('Start: unit 5, Unit name 5'), findsOneWidget);
+
+      await _tap(tester, _key('find-level-change-read'));
+      await _tap(tester, _key('find-level-change-less'));
+      expect(find.text('Unit name 4'), findsOneWidget);
+      await _tap(tester, find.text('Cancel'));
+      expect(find.text('Start: unit 5, Unit name 5'), findsOneWidget);
+
+      await _tap(tester, _key('find-level-change-read'));
+      expect(find.text('Unit name 5'), findsOneWidget);
+      await _tap(tester, _key('find-level-change-less'));
+      await _tap(tester, _key('find-level-change-use'));
+      expect(find.text('Start: unit 4, Unit name 4'), findsOneWidget);
+      await _tap(tester, _key('find-level-done'));
+      expect(done.single, <PlacementSkill, int>{PlacementSkill.read: 9});
+    });
+
+    testWidgets('a skill this phone could not check is listed as not tested', (
+      tester,
+    ) async {
+      await _open(
+        tester,
+        () => V3ResultPage(
+          result: result(
+            skills: const <V3SkillResult>[
+              V3SkillResult(
+                skill: PlacementSkill.read,
+                status: V3Status.placed,
+                startUnit: 14,
+              ),
+            ],
+          ),
+          untested: const <PlacementSkill>[
+            PlacementSkill.hear,
+            PlacementSkill.say,
+          ],
+          onDone: (_) {},
+          onRestart: (_) {},
+        ),
+        <Object?>[],
+      );
+      expect(
+        find.text(
+          'Hear: not tested (no sound on this phone)',
+          skipOffstage: false,
+        ),
+        findsOneWidget,
+      );
+      expect(
+        find.textContaining('Say: not tested', skipOffstage: false),
+        findsOneWidget,
+      );
+    });
+
+    testWidgets('a result lower than the level held is written only once the '
+        'learner says so; Keep the old level writes nothing (#2417)', (
+      tester,
+    ) async {
+      final written = <V3Result>[];
+      var kept = 0;
+      Future<void> openDone() async {
+        final run = _run();
+        while (!run.finished) {
+          if (run.atCheckpoint) run.stop();
+          if (run.finished) break;
+          run.dontKnow();
+        }
+        await _open(
+          tester,
+          () => _page(
+            run,
+            written: written,
+            lowers: (_, _) => true,
+            onKeepOld: () => kept++,
+          ),
+          <Object?>[],
+          textScale: 1.4,
+        );
+        await _tap(tester, _key('find-level-done'));
+        expect(find.text('Start lower than before?'), findsOneWidget);
+        expect(written, isEmpty);
+      }
+
+      await openDone();
+      await _tap(tester, _key('find-level-lower-keep'));
+      expect((kept, written.length), (1, 0));
+
+      await openDone();
+      await _tap(tester, _key('find-level-lower-use'));
+      expect((kept, written.length), (1, 1));
     });
 
     testWidgets('Read and Write that need the script say why and offer a '

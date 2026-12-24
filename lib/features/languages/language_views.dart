@@ -36,11 +36,14 @@ class LanguageView {
   /// The app version the course needs, when this app is older (ADR-0052).
   String? get needsApp => course?.needsApp;
 
-  /// "Hindustani · हिन्दुस्तानी", or the name alone where both are the same,
-  /// the name in the interface language.
+  /// "Hindustani · हिन्दुस्तानी", the name in the interface language first, or
+  /// that name alone where both are the same or the app is in this language:
+  /// one spelling is enough then (#2515).
   String titleIn(AppLocalizations l10n) {
     final named = nameIn(l10n);
-    return language.ownName.isEmpty || language.ownName == named
+    return language.ownName.isEmpty ||
+            language.ownName == named ||
+            l10n.localeName == code
         ? named
         : '$named · ${language.ownName}';
   }

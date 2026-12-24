@@ -6,11 +6,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/profile.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/situations.dart';
 import 'package:fluenough/features/situations/fitted_label.dart';
 import 'package:fluenough/features/situations/situations_editor.dart';
 import 'package:fluenough/features/today/situations_card.dart';
+import 'package:fluenough/l10n/app_localizations.dart';
 
 import 'support/harness.dart';
 
@@ -106,6 +108,39 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   }
+
+  testWidgets('with no language to learn, the tiles say to add one, not that '
+      'they are not in this version (#2500)', (tester) async {
+    final state = AppState.test(
+      decks: MemoryDeckSource(<String, String>{
+        'decks/hi/hi-en-words.yaml': _words,
+        'decks/hi/hi-situations.yaml': _situations(),
+      }),
+      settings: SettingsNotifier(
+        spokenLanguages: const <String>['en'],
+        learningLanguages: const <String>[],
+        learningChosen: true,
+      ),
+      // A profile with no set of its own learns every language.
+      profiles: const <Profile>[Profile(id: 'default', languages: <String>{})],
+    );
+    addTearDown(state.dispose);
+    await _pumpCard(tester, state: state);
+    final l10n = l10nOf(tester);
+    expect(state.situationsNeedLanguage, isTrue);
+    expect(find.text(l10n.situationsNeedAny), findsOneWidget);
+    expect(find.text(l10n.situationUpcoming), findsNothing);
+
+    await tester.tap(find.text(l10n.situationTaxi));
+    await tester.pump(const Duration(milliseconds: 300));
+    expect(find.text(l10n.incomingSnackBar), findsNothing);
+    expect(
+      find.text(l10n.situationsNeedAny),
+      findsNWidgets(2),
+      reason: 'under the heading and in the message of the tap',
+    );
+    expect(tester.takeException(), isNull);
+  });
 
   testWidgets('tapping a tile under More adds it once there is room, a tile '
       'on Today removes it, and Done saves the choice for the language', (
@@ -209,12 +244,6 @@ void main() {
       matching: find.text(title),
     );
 
-    VoidCallback? onTapOf(WidgetTester tester, String title) => tester
-        .widget<InkWell>(
-          find.ancestor(of: tile(title), matching: find.byType(InkWell)).first,
-        )
-        .onTap;
-
     Finder count(WidgetTester tester, int n) =>
         find.text(l10nOf(tester).situationsEditCount(n, situationsOnCard));
 
@@ -239,29 +268,31 @@ void main() {
     });
 
     testWidgets('no more than six can be on Today: a tap on a tile under '
-        'More does nothing at six, and it is disabled', (tester) async {
+        'More at six adds nothing and says to remove one first (#2499)', (
+      tester,
+    ) async {
       final state = await open(tester);
+      final noRoom = find.text(l10nOf(tester).situationsEditNoRoom);
       expect(count(tester, 6), findsOneWidget);
-      expect(onTapOf(tester, 'Scene 7'), isNull);
-      expect(onTapOf(tester, 'Scene 8'), isNull);
-      expect(onTapOf(tester, 'Scene 6'), isNotNull);
+      expect(noRoom, findsNothing);
 
-      await tester.ensureVisible(tile('Scene 7'));
-      await tester.tap(tile('Scene 7'), warnIfMissed: false);
-      await tester.pumpAndSettle();
-      expect(count(tester, 6), findsOneWidget);
-      expect(count(tester, 7), findsNothing);
-
-      // Room again once one is removed; then exactly one more fits.
-      await tester.tap(tile('Scene 6'));
-      await tester.pumpAndSettle();
-      expect(count(tester, 5), findsOneWidget);
-      expect(onTapOf(tester, 'Scene 7'), isNotNull);
       await tester.ensureVisible(tile('Scene 7'));
       await tester.tap(tile('Scene 7'));
       await tester.pumpAndSettle();
       expect(count(tester, 6), findsOneWidget);
-      expect(onTapOf(tester, 'Scene 8'), isNull);
+      expect(count(tester, 7), findsNothing);
+      expect(noRoom.hitTestable(), findsOneWidget);
+
+      // Room again once one is removed; then exactly one more fits.
+      await tester.ensureVisible(tile('Scene 6'));
+      await tester.tap(tile('Scene 6'));
+      await tester.pumpAndSettle();
+      expect(count(tester, 5), findsOneWidget);
+      expect(noRoom, findsNothing);
+      await tester.ensureVisible(tile('Scene 7'));
+      await tester.tap(tile('Scene 7'));
+      await tester.pumpAndSettle();
+      expect(count(tester, 6), findsOneWidget);
       await tester.tap(find.text(l10nOf(tester).commonDone));
       await tester.pumpAndSettle();
       expect(state.settings.situationsShownOf('hi'), <String>[
@@ -273,6 +304,46 @@ void main() {
         's7',
       ]);
     });
+
+    for (final locale in <String>['en', 'ta']) {
+      testWidgets('Reset, Cancel and Done sit in one row at 360 x 640 and '
+          '1.4x text ($locale)', (tester) async {
+        usePhone(tester, textScale: 1.4);
+        tester.view.physicalSize = const Size(360 * 3, 640 * 3);
+        await pumpScreen(
+          tester,
+          Builder(
+            builder: (context) => Localizations.override(
+              context: context,
+              locale: Locale(locale),
+              child: const SituationsEditor(language: 'hi'),
+            ),
+          ),
+          state: _learner(),
+        );
+        final l10n = lookupAppLocalizations(Locale(locale));
+        final tops = <double>{
+          for (final label in <String>[
+            l10n.situationsEditReset,
+            l10n.commonCancel,
+            l10n.commonDone,
+          ])
+            tester
+                .getCenter(
+                  find
+                      .ancestor(
+                        of: find.text(label),
+                        matching: find.bySubtype<ButtonStyleButton>(),
+                      )
+                      .first,
+                )
+                .dy
+                .roundToDouble(),
+        };
+        expect(tops, hasLength(1));
+        expect(tester.takeException(), isNull);
+      });
+    }
 
     testWidgets('empty places are dashed slots exactly as big as a tile', (
       tester,
@@ -349,7 +420,11 @@ void main() {
       ]);
       await open(tester, state: state);
       expect(count(tester, 6), findsOneWidget);
-      expect(onTapOf(tester, 'Scene 2'), isNull);
+      // Scene 2 waits under More: a tap on it does not add it.
+      await tester.ensureVisible(tile('Scene 2'));
+      await tester.tap(tile('Scene 2'));
+      await tester.pumpAndSettle();
+      expect(count(tester, 6), findsOneWidget);
       await tester.tap(find.text(l10nOf(tester).commonDone));
       await tester.pumpAndSettle();
       expect(state.settings.situationsShownOf('hi'), <String>[

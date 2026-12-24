@@ -405,7 +405,8 @@ void main() {
           find.text(l10n.achvEarnedOn(achievementDate(l10n, day))),
           findsOneWidget,
         );
-        expect(find.text(l10n.achvHowWords('100')), findsOneWidget);
+        expect(find.text(l10n.achvDoneWords('100')), findsOneWidget);
+        expect(find.text(l10n.achvHowWords('100')), findsNothing);
         expect(find.text(l10n.achvFewWords), findsOneWidget);
         // The words are the course's own, in their script.
         expect(find.text('मैं'), findsOneWidget);
@@ -413,6 +414,40 @@ void main() {
         expect(find.byType(LinearProgressIndicator), findsNothing);
       });
     }
+
+    testWidgets('an earned skill badge says what was done, not how', (
+      tester,
+    ) async {
+      final day = DateTime.utc(2026, 10, 14, 12);
+      await _pumpSheet(
+        tester,
+        BadgeSheet(
+          view: BadgeView(
+            earned(
+              AchievementDef.skillStart(const SkillKey(SkillKind.hear)),
+              day,
+              need: 10,
+            ),
+            BadgeShown.earned,
+          ),
+          language: hindustani,
+          cards: const <BadgeCardRow>[],
+        ),
+      );
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.achvDoneHearStart), findsOneWidget);
+      expect(find.text(l10n.achvHowHearStart), findsNothing);
+      for (final kind in SkillKind.values) {
+        final skill = SkillKey(kind, kind.isScript ? 'devanagari' : null);
+        for (final def in <AchievementDef>[
+          AchievementDef.skillStart(skill),
+          AchievementDef.skillStart(skill, countsWords: true),
+          AchievementDef.skillMaster(skill),
+        ]) {
+          expect(def.done(l10n, cards: 10), isNot(def.how(l10n)));
+        }
+      }
+    });
 
     testWidgets('a word count in progress shows a bar and waits for a break', (
       tester,
@@ -694,7 +729,13 @@ void main() {
         ),
         findsOneWidget,
       );
-      expect(find.text(report.earned.last.def.how(l10n)), findsOneWidget);
+      // What was done, not what to do: the badge is already earned.
+      final latest = report.earned.last;
+      expect(
+        find.text(latest.def.done(l10n, cards: latest.need)),
+        findsOneWidget,
+      );
+      expect(find.text(latest.def.how(l10n)), findsNothing);
     });
 
     testWidgets('is not there before the first badge', (tester) async {
@@ -811,6 +852,32 @@ void main() {
       expect(find.text(l10n.achvMore('1')), findsOneWidget);
     });
 
+    testWidgets('See on Progress opens the tab that holds the new badge, with '
+        'the badge in view (#2488)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      final state = await answered(3);
+      looked(state);
+      await pumpScreen(
+        tester,
+        announcement(since),
+        state: state,
+        settle: false,
+      );
+      await tester.pump(const Duration(milliseconds: 300));
+      final l10n = l10nOf(tester);
+      await tester.tap(find.text(l10n.achvSeeOnProgress));
+      await tester.pumpAndSettle();
+      expect(find.byType(AchievementsView), findsOneWidget);
+      expect(find.text(l10n.achvGroupInARow), findsOneWidget);
+      expect(find.text(l10n.achvGroupWords), findsNothing);
+      final tile = find.byWidgetPredicate(
+        (w) => w is BadgeTile && w.view.result.def.id == 'other-streak-3',
+      );
+      expect(tile, findsOneWidget);
+      expect(tile.hitTestable(), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+
     testWidgets('badges from past reviews are celebrated once, in one quiet '
         'card', (tester) async {
       _tallPhone(tester);
@@ -824,7 +891,10 @@ void main() {
       );
       await tester.pump(const Duration(milliseconds: 300));
       final l10n = l10nOf(tester);
-      expect(find.text(l10n.achvPastFound(1)), findsOneWidget);
+      expect(
+        find.text(l10n.achvPastNamed(l10n.achvDays('3'), 0)),
+        findsOneWidget,
+      );
       expect(find.text(l10n.achvSeeThem), findsOneWidget);
       expect(find.text(l10n.achvNewBadge.toUpperCase()), findsNothing);
       expect(find.byType(BadgeGlyph), findsOneWidget);
@@ -837,7 +907,10 @@ void main() {
         settle: false,
       );
       await tester.pump(const Duration(milliseconds: 300));
-      expect(find.text(l10n.achvPastFound(1)), findsNothing);
+      expect(
+        find.text(l10n.achvPastNamed(l10n.achvDays('3'), 0)),
+        findsNothing,
+      );
       expect(find.byType(BadgeGlyph), findsNothing);
     });
 

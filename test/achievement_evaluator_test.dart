@@ -135,6 +135,42 @@ void main() {
       expect(report['level-a2']!.status, AchievementStatus.inProgress);
     });
 
+    test('a grammar table counts as one, known once three of its forms are, '
+        'however many words it has (#2485)', () {
+      final base = courseFacts();
+      final deck = base.decksUpTo(1).first;
+      final facts = AchievementFacts(
+        language: base.language,
+        unitDecks: base.unitDecks,
+        unitWritten: base.unitWritten,
+        marks: base.marks,
+        decks: <String, AchievementDeck>{
+          ...base.decks,
+          deck: AchievementDeck(
+            id: deck,
+            cards: <AchievementCard>[
+              ...base.decks[deck]!.cards,
+              for (var n = 0; n < 500; n++)
+                AchievementCard('zz-cell-$n', 0, rule: 'zz-plural'),
+            ],
+          ),
+        },
+      );
+      final ids = facts.cardIdsUpTo(20).toList();
+      final log = FixtureLog(_start);
+      _knowAll(log, ids);
+      log
+        ..know('zz-cell-7', 60)
+        ..know('zz-cell-90', 61);
+      final almost = _evaluate(log, facts)['level-a1']!;
+      expect((almost.have, almost.need), (ids.length, ids.length + 1));
+      expect(almost.status, AchievementStatus.inProgress);
+      log.know('zz-cell-400', 62);
+      final done = _evaluate(log, facts)['level-a1']!;
+      expect(done.status, AchievementStatus.earned);
+      expect(done.earnedAt, log.day(63));
+    });
+
     test('a card counts once it has been known: a later lapse never takes '
         'the level away, and its date stays', () {
       final facts = courseFacts();
@@ -303,6 +339,31 @@ void main() {
       report = _evaluate(log, facts);
       expect(report[read]!.status, AchievementStatus.earned);
       expect(report[read]!.earnedAt, log.day(21));
+    });
+
+    test('a course that teaches no letters counts words for the Read and '
+        'Write Starts, and the badge knows it (#2489)', () {
+      final base = courseFacts();
+      const read = 'skill-read-devanagari-start';
+      expect(
+        _evaluate(FixtureLog(_start), base)[read]!.def.countsWords,
+        isFalse,
+      );
+      final facts = AchievementFacts(
+        language: base.language,
+        unitDecks: base.unitDecks,
+        unitWritten: base.unitWritten,
+        marks: base.marks,
+        skills: base.skills,
+        decks: <String, AchievementDeck>{
+          for (final MapEntry(:key, :value) in base.decks.entries)
+            if (!value.isScript) key: value,
+        },
+      );
+      expect(
+        _evaluate(FixtureLog(_start), facts)[read]!.def.countsWords,
+        isTrue,
+      );
     });
 
     test('Read Master: every script and word card up to the A1 mark known '
@@ -657,6 +718,36 @@ void main() {
       // Packed for the trip, the log gives the report the events give.
       expect(shown(inPlace), shown(_evaluate(log, facts)));
       expect(inPlace['level-a1']!.status, AchievementStatus.earned);
+    });
+
+    test('a word missed one evening and right the next morning is not known, '
+        'in the packed log as in the events (#2407)', () async {
+      final facts = courseFacts();
+      final log = FixtureLog(_start);
+      log.answer('zz-301', log.day(0, 20), grade: 0);
+      log.answer('zz-301', log.day(1, 7));
+      // Asked before the due hour, it counts as asked when it fell due.
+      final progress = RecentAnswers(log.events);
+      expect(progress.of('zz-301').level, MasteryLevel.learning);
+      final packed = PackedLog.of(log.events);
+      final repacked = RecentAnswers(packed.events);
+      expect(repacked.of('zz-301').level, MasteryLevel.learning);
+      final history = KnownHistory.of(packed.events);
+      expect(history.cardKnownAt('zz-301'), isNull);
+      final report = await achievementsInPlace(
+        AchievementJob(
+          language: 'zz',
+          facts: facts,
+          log: packed,
+          parameters: const <DrillMode, List<double>>{},
+        ),
+      );
+      List<Object?> shown(AchievementReport r) => <Object?>[
+        for (final x in r.results)
+          (x.def.id, x.status, x.have, x.need, x.earnedAt),
+      ];
+      expect(shown(report), shown(_evaluate(log, facts)));
+      expect(report['set-family']!.have, 0);
     });
   });
 }

@@ -11,6 +11,7 @@ import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../app/language_directory_loader.dart';
+import 'unit_search.dart' show courseScripts;
 
 /// What the search says about a query typed in a script the course does not
 /// read (#527, mockup section 7): the courses the learner has that use it
@@ -68,7 +69,7 @@ class _ScriptOffersState extends State<ScriptOffers> {
     final others = <LanguageInfo>[
       for (final language in state.languageChoices)
         if (language.code != widget.shown.code &&
-            scriptBelongsTo(script, language.allScripts))
+            scriptBelongsTo(script, courseScripts(state, language)))
           language,
     ];
     final learning = state.learningCodes;

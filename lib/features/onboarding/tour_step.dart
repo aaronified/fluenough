@@ -10,6 +10,7 @@ import '../../ui/widgets/expressive_shape.dart';
 import '../../ui/widgets/fluenough_mark.dart';
 import '../../ui/widgets/mode_pill.dart';
 import '../../ui/widgets/segmented.dart';
+import '../../ui/widgets/whole_words.dart';
 import 'onboarding_step.dart';
 
 /// One slide of the tour: a picture on a shape, a title, one sentence.
@@ -311,10 +312,12 @@ class _SlideViewState extends State<_SlideView> {
                       Semantics(
                         header: true,
                         namesRoute: true,
-                        child: Text(title, style: titleStyle),
+                        child: WholeWords(
+                          child: Text(title, style: titleStyle),
+                        ),
                       ),
                       const SizedBox(height: 12),
-                      Text(body, style: bodyStyle),
+                      WholeWords(child: Text(body, style: bodyStyle)),
                       const Spacer(),
                     ],
                   ),

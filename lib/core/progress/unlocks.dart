@@ -9,6 +9,13 @@ import 'recent_answers.dart';
 bool isSentenceCard(Card card) =>
     !card.isLetterOrDigit && (card.pos == 'phrase' || card.rearranges);
 
+/// The rule [card] is a cell of, or for a grammar table's cell its table, by
+/// its deck; null for a card that is no cell. A table is made from the words
+/// of the course and has far more cells than anyone is asked, so what counts
+/// cards counts it as one (#2485).
+String? tableOf(Card card) =>
+    card.rule?.ruleId ?? (card.isGrammarCell ? card.deckId : null);
+
 /// What a closed sentence waits for: a word or a rule.
 enum NeedKind { word, rule }
 

@@ -31,6 +31,10 @@ class _PathBuilder {
   final ValueChanged<UnitStep> onOpen;
   final Key? upNextKey;
 
+  /// The units shown as coming that are only still to download.
+  Set<ComingUnit> get _toDownload =>
+      unitsToDownload(state, view.plan, view.language.code, view.native.code);
+
   /// Where each node sits across the path, from its start (0) to its end
   /// (1), in turn: a gentle zigzag.
   static const List<double> _sway = <double>[0.1, 0.35, 0.65, 0.9, 0.65, 0.35];
@@ -46,6 +50,10 @@ class _PathBuilder {
     // Everything is behind the learner once every unit is done.
     final reached = upNext < 0 ? steps.length : upNext;
     final now = state.now();
+    final l10n = AppLocalizations.of(context)!;
+    final toDownload = _toDownload;
+    int toDownloadIn(CefrLevel level) =>
+        toDownload.where((u) => u.level == level).length;
     {
       {
         final nodeWidth = math.min(
@@ -99,14 +107,30 @@ class _PathBuilder {
               width: nodeWidth,
               onTap: () => onOpen(step),
             ),
-            ComingStep() => _ComingNode(step: step, width: nodeWidth),
+            ComingStep() => _ComingNode(
+              step: step,
+              line: comingUnitText(
+                l10n,
+                state,
+                step.unit,
+                language: language,
+                toDownload: toDownload.contains(step.unit),
+              ),
+              toDownload: toDownload.contains(step.unit),
+              width: nodeWidth,
+            ),
             MilestoneStep() => MilestoneMark(step: step, now: now),
-            AchievementStep() => AchievementMark(step: step, now: now),
+            AchievementStep() => AchievementMark(
+              step: step,
+              now: now,
+              toDownload: toDownloadIn(step.level),
+            ),
             LevelStep() => () {
               final level = step.level.label;
               final collapsed = settings.isLevelCollapsed(language, level);
               return LevelHeader(
                 step: step,
+                toDownload: toDownloadIn(step.level),
                 expanded: !collapsed,
                 onToggle: () =>
                     settings.setLevelCollapsed(language, level, !collapsed),
@@ -181,6 +205,15 @@ class CoursePathSliver extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final downloads = state.deckDownloads;
+    if (downloads == null) return _path(context);
+    return ListenableBuilder(
+      listenable: downloads,
+      builder: (context, _) => _path(context),
+    );
+  }
+
+  Widget _path(BuildContext context) {
     return SliverLayoutBuilder(
       builder: (context, constraints) {
         final path = _PathBuilder(
@@ -292,7 +325,8 @@ class _ConnectorPainter extends CustomPainter {
 }
 
 /// A unit on the path: done (a tick), up next (a play button, highlighted,
-/// under "Up next"), or ahead (its number, or a script unit's letter), with
+/// under "Up next"), in progress or ahead (its number, or a script unit's
+/// letter), or left out of the course's counts, which its line says, with
 /// its name, its line and the reviews due in it.
 class _UnitNode extends StatelessWidget {
   const _UnitNode({
@@ -315,6 +349,8 @@ class _UnitNode extends StatelessWidget {
     final scheme = theme.colorScheme;
     final meta = unitMeta(l10n, state, step.content);
     final status = step.status;
+    // Neither done nor up next: a quiet card with an outline.
+    final quiet = status != UnitStatus.done && status != UnitStatus.upNext;
     final (bg, fg, sub) = switch (status) {
       UnitStatus.done => (
         scheme.secondaryContainer,
@@ -322,7 +358,10 @@ class _UnitNode extends StatelessWidget {
         scheme.onSecondaryContainer,
       ),
       UnitStatus.upNext => (scheme.primary, scheme.onPrimary, scheme.onPrimary),
-      UnitStatus.ahead => (
+      UnitStatus.inProgress ||
+      UnitStatus.ahead ||
+      UnitStatus.off ||
+      UnitStatus.viewOnly => (
         scheme.surfaceContainerHigh,
         scheme.onSurface,
         scheme.onSurfaceVariant,
@@ -331,7 +370,16 @@ class _UnitNode extends StatelessWidget {
     final statusWord = switch (status) {
       UnitStatus.done => l10n.pathUnitDone,
       UnitStatus.upNext => l10n.pathUpNext,
+      UnitStatus.inProgress => l10n.pathUnitInProgress,
       UnitStatus.ahead => l10n.pathUnitAhead,
+      UnitStatus.off => l10n.pathUnitOff,
+      UnitStatus.viewOnly => l10n.pathUnitViewOnly,
+    };
+    // Said on the tile where its look alone would not say it.
+    final line = switch (status) {
+      UnitStatus.inProgress || UnitStatus.off || UnitStatus.viewOnly =>
+        joinParts(l10n, <String>[statusWord, if (meta.isNotEmpty) meta]),
+      _ => meta,
     };
     // In reviewer mode, a unit with a deck no native speaker has signed
     // off, in a language the reviewer reviews (docs/plans/deck-browser.md).
@@ -345,8 +393,27 @@ class _UnitNode extends StatelessWidget {
     final leading = switch (status) {
       UnitStatus.done => Icon(Icons.check_rounded, color: fg, size: 22),
       UnitStatus.upNext => Icon(Icons.play_arrow_rounded, color: fg, size: 26),
-      UnitStatus.ahead =>
-        step.content.isScript || !step.onPath
+      UnitStatus.off => Icon(
+        Icons.visibility_off_outlined,
+        color: fg,
+        size: 22,
+      ),
+      UnitStatus.inProgress || UnitStatus.ahead || UnitStatus.viewOnly =>
+        // One icon for culture and one for proverbs: the first letter of the
+        // deck's first line says nothing (#2475).
+        !step.onPath && step.decks.first.deck.genre != null
+            ? Icon(
+                switch (step.decks.first.deck.genre) {
+                  'culture' => Icons.theater_comedy_outlined,
+                  'proverbs' => Icons.format_quote_outlined,
+                  _ => Icons.style_outlined,
+                },
+                color: fg,
+                size: 22,
+              )
+            : status == UnitStatus.viewOnly
+            ? Icon(Icons.menu_book_outlined, color: fg, size: 22)
+            : step.content.isScript || !step.onPath
             ? DeckGlyph(
                 glyph: step.decks.first.glyph,
                 language: step.decks.first.language,
@@ -367,8 +434,13 @@ class _UnitNode extends StatelessWidget {
       elevation: status == UnitStatus.upNext ? 2 : 0,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(AppRadii.field),
-        side: status == UnitStatus.ahead
-            ? BorderSide(color: scheme.outlineVariant)
+        side: quiet
+            ? BorderSide(
+                color: status == UnitStatus.inProgress
+                    ? scheme.primary
+                    : scheme.outlineVariant,
+                width: status == UnitStatus.inProgress ? 2 : 1,
+              )
             : BorderSide.none,
       ),
       clipBehavior: Clip.antiAlias,
@@ -407,9 +479,9 @@ class _UnitNode extends StatelessWidget {
                           fontWeight: FontWeight.w700,
                         ),
                       ),
-                      if (meta.isNotEmpty)
+                      if (line.isNotEmpty)
                         Text(
-                          meta,
+                          line,
                           style: theme.textTheme.bodySmall!.copyWith(
                             color: sub,
                           ),
@@ -520,19 +592,29 @@ class _DueDot extends StatelessWidget {
   }
 }
 
-/// A unit still being written: outlined, its name and size, not opened.
+/// A unit still being written, or still to download: outlined, its name and
+/// size, not opened.
 class _ComingNode extends StatelessWidget {
-  const _ComingNode({required this.step, required this.width});
+  const _ComingNode({
+    required this.step,
+    required this.line,
+    required this.toDownload,
+    required this.width,
+  });
 
   final ComingStep step;
+
+  /// What it says under its name.
+  final String line;
+
+  /// Whether it is written, and only still to download.
+  final bool toDownload;
   final double width;
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final words = step.unit.words;
     return MergeSemantics(
       child: Container(
         width: width,
@@ -552,7 +634,7 @@ class _ComingNode extends StatelessWidget {
                 borderRadius: BorderRadius.circular(AppRadii.chip),
               ),
               child: Icon(
-                Icons.more_horiz,
+                toDownload ? Icons.download_outlined : Icons.more_horiz,
                 color: scheme.onSurfaceVariant,
                 size: 22,
               ),
@@ -569,9 +651,7 @@ class _ComingNode extends StatelessWidget {
                     ),
                   ),
                   Text(
-                    words == null
-                        ? l10n.pathComing
-                        : l10n.pathComingWords(words),
+                    line,
                     style: theme.textTheme.bodySmall!.copyWith(
                       color: scheme.onSurfaceVariant,
                     ),

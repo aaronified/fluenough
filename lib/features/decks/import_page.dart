@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
+import '../../app/app_state.dart';
 import '../../app/deck_import.dart';
 import '../../app/features.dart';
 import '../../core/data/deck_parser.dart';
@@ -158,10 +159,29 @@ class _ImportPageState extends State<ImportPage> {
     }
     if (picked == null || !mounted) return;
     final file = picked;
+    final check = await _checked(state, file.text, file.name);
+    if (!mounted) return;
     setState(() {
       _picked = file;
-      _check = state.checkDeck(file.text, file.name);
+      _check = check;
     });
+  }
+
+  /// What adding [text], the file [name], would do. A card the deck lists by
+  /// ref is looked for in the decks read so far; when one is missing and the
+  /// deck's language is not read yet, that is read first, so that a card on
+  /// the phone is never told as missing (#2497).
+  static Future<DeckCheck> _checked(
+    AppState state,
+    String text,
+    String name,
+  ) async {
+    final check = state.checkDeck(text, name);
+    if (check is! DeckAccepted || check.leftOut.isEmpty) return check;
+    final language = check.deck.language.code;
+    if (state.languageLoad(language).isLoaded) return check;
+    await state.ensureLoaded(language);
+    return state.checkDeck(text, name);
   }
 
   /// Downloads the deck at the address in the link field and checks it as a
@@ -204,10 +224,12 @@ class _ImportPageState extends State<ImportPage> {
       return;
     }
     final name = deckLinkName(uri);
+    final check = await _checked(state, text, name);
+    if (!mounted) return;
     setState(() {
       _fetching = false;
       _picked = (name: name, text: text);
-      _check = state.checkDeck(text, name);
+      _check = check;
     });
   }
 
@@ -448,9 +470,9 @@ class _ImportPageState extends State<ImportPage> {
   }
 }
 
-/// A file that passed its check: the deck's name, its cards and licence,
-/// and the button that adds it, or replaces the deck added before with its
-/// id.
+/// A file that passed its check: the deck's name, its cards and licence, each
+/// card that will be left out with the reason (#2497), and the button that
+/// adds it, or replaces the deck added before with its id.
 class _CheckedDeck extends StatelessWidget {
   const _CheckedDeck({required this.check, required this.onAdd});
 
@@ -465,6 +487,7 @@ class _CheckedDeck extends StatelessWidget {
     final muted = theme.textTheme.bodyMedium!.copyWith(
       color: scheme.onSurfaceVariant,
     );
+    final leftOut = check.leftOut;
     return Semantics(
       container: true,
       liveRegion: true,
@@ -479,9 +502,21 @@ class _CheckedDeck extends StatelessWidget {
           children: <Widget>[
             Row(
               children: <Widget>[
-                Icon(Icons.check_circle_outline, color: scheme.primary),
+                Icon(
+                  leftOut.isEmpty
+                      ? Icons.check_circle_outline
+                      : Icons.info_outline,
+                  color: scheme.primary,
+                ),
                 const SizedBox(width: 10),
-                Expanded(child: Text(l10n.importChecked, style: muted)),
+                Expanded(
+                  child: Text(
+                    leftOut.isEmpty
+                        ? l10n.importChecked
+                        : l10n.importLeftOut(leftOut.length),
+                    style: muted,
+                  ),
+                ),
               ],
             ),
             const SizedBox(height: 12),
@@ -496,6 +531,17 @@ class _CheckedDeck extends StatelessWidget {
               l10n.importDeckMeta(check.cardCount, check.deck.license),
               style: muted,
             ),
+            for (final card in leftOut) ...<Widget>[
+              const SizedBox(height: 10),
+              Text(switch (card.reason) {
+                LeftOutReason.notFound => l10n.importLeftOutNotFound(
+                  card.cardId,
+                ),
+                LeftOutReason.noMeaning => l10n.importLeftOutNoMeaning(
+                  card.cardId,
+                ),
+              }, style: muted),
+            ],
             if (check.replaces) ...<Widget>[
               const SizedBox(height: 10),
               Text(l10n.importReplaces, style: muted),

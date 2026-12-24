@@ -4,11 +4,13 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/routes.dart';
 import '../../app/session.dart';
+import '../../core/progress/tag_spelling.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/hint.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/theme.dart';
 import 'stats_numbers.dart';
+import 'tag_names.dart';
 
 /// How many words a tag's practice asks about at most.
 const int kTagPracticeCount = 20;
@@ -63,7 +65,7 @@ class _AllTagsPageState extends State<AllTagsPage> {
           in state
               .buildSession(DrillRequest(revise: true, language: language))
               .items) {
-        for (final tag in item.card.tags) {
+        for (final tag in item.card.tags.map(tagKey).toSet()) {
           counts[tag] = (counts[tag] ?? 0) + 1;
         }
       }
@@ -126,10 +128,21 @@ class _AllTagsPageState extends State<AllTagsPage> {
               for (final entry in decks)
                 if (state.currentProfile.learns(entry.language.code) &&
                     (language == null || entry.language.code == language))
-                  for (final card in entry.cards) ...card.tags,
+                  for (final card in entry.cards) ...card.tags.map(tagKey),
             }..removeAll(numbers.weakestTags.keys);
-            final rest = unanswered.toList()..sort();
-            if (numbers.weakestTags.isEmpty && rest.isEmpty) {
+            // Under the names a learner can read; a tag without one is a
+            // deck's own label, and is left out.
+            final names = <String, String>{
+              for (final tag in <String>{
+                ...numbers.weakestTags.keys,
+                ...unanswered,
+              })
+                tag: ?tagName(l10n, tag),
+            };
+            int byName(String a, String b) => names[a]!.compareTo(names[b]!);
+            final rest = unanswered.where(names.containsKey).toList()
+              ..sort(byName);
+            if (names.isEmpty) {
               return EmptyState(
                 icon: Icons.sell_outlined,
                 title: l10n.statsAllTagsEmpty,
@@ -139,6 +152,8 @@ class _AllTagsPageState extends State<AllTagsPage> {
             final scheme = Theme.of(context).colorScheme;
             final theme = Theme.of(context);
             Widget row(String tag, Tally? tally) {
+              final name = names[tag]!;
+              final about = tagAbout(l10n, tag);
               final words = practisable[tag] ?? 0;
               final canPractise = words > 0;
               return Padding(
@@ -156,7 +171,9 @@ class _AllTagsPageState extends State<AllTagsPage> {
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: <Widget>[
-                              Text(tag, style: theme.textTheme.titleMedium),
+                              Text(name, style: theme.textTheme.titleMedium),
+                              if (about != null)
+                                Text(about, style: theme.textTheme.bodySmall),
                               Text(
                                 canPractise
                                     ? l10n.statsTagWordsTaught(words)
@@ -170,8 +187,8 @@ class _AllTagsPageState extends State<AllTagsPage> {
                         ),
                         Semantics(
                           label: tally == null
-                              ? l10n.statsTagUnansweredLabel(tag)
-                              : l10n.statsBarSemantics(tag, tally.ratio),
+                              ? l10n.statsTagUnansweredLabel(name)
+                              : l10n.statsBarSemantics(name, tally.ratio),
                           excludeSemantics: true,
                           child: Text(
                             tally == null
@@ -185,7 +202,7 @@ class _AllTagsPageState extends State<AllTagsPage> {
                         Semantics(
                           button: true,
                           enabled: canPractise,
-                          label: l10n.statsTagPractiseLabel(tag),
+                          label: l10n.statsTagPractiseLabel(name),
                           excludeSemantics: true,
                           child: Hint(
                             message: l10n.hintPractise,
@@ -252,20 +269,20 @@ class _AllTagsPageState extends State<AllTagsPage> {
             final all = <(String, Tally?)>[
               for (final MapEntry(key: tag, value: tally)
                   in numbers.weakestTags.entries)
-                (tag, tally),
+                if (names.containsKey(tag)) (tag, tally),
               for (final tag in rest) (tag, null),
             ];
             switch (_sort) {
               case _TagSort.weakest:
                 break;
               case _TagSort.az:
-                all.sort((a, b) => a.$1.compareTo(b.$1));
+                all.sort((a, b) => byName(a.$1, b.$1));
               case _TagSort.words:
                 all.sort((a, b) {
                   final byWords = (practisable[b.$1] ?? 0).compareTo(
                     practisable[a.$1] ?? 0,
                   );
-                  return byWords != 0 ? byWords : a.$1.compareTo(b.$1);
+                  return byWords != 0 ? byWords : byName(a.$1, b.$1);
                 });
             }
             return ListView(

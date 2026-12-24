@@ -38,9 +38,11 @@ import '../scheduling/skill_parameters.dart';
 ///
 /// Pure Dart, no Flutter: this is in `lib/core` and stays so.
 abstract final class ReplaySnapshot {
-  /// The layout of the bytes. Raised when it changes, which makes every
-  /// snapshot written before it unusable.
-  static const int format = 2;
+  /// The layout of the bytes, and the meaning of the replay they hold. Raised
+  /// when either changes, which makes every snapshot written before it
+  /// unusable. 3: a pair answered on its due day, before the due hour, counts
+  /// as answered when it fell due (#2407).
+  static const int format = 3;
 
   static const List<int> _magic = <int>[0x46, 0x4c, 0x53, 0x4e]; // FLSN
 }

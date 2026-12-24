@@ -11,6 +11,7 @@ import '../private/private_widgets.dart';
 import 'language_views.dart';
 import 'languages_page.dart' show LanguageSection;
 import 'verification_mark.dart';
+import '../../ui/widgets/whole_words.dart';
 
 /// How many big tiles the first screen shows.
 const int languageTileCount = 8;
@@ -194,6 +195,8 @@ class _LanguagePickListState extends State<LanguagePickList> {
         autocorrect: false,
         decoration: InputDecoration(
           hintText: l10n.languagesAddSearch,
+          // A long hint keeps its last word, the verb in Tamil (#2461).
+          hintMaxLines: 2,
           prefixIcon: const Icon(Icons.search),
           filled: true,
           fillColor: scheme.surfaceContainerHigh,
@@ -218,9 +221,11 @@ class _LanguagePickListState extends State<LanguagePickList> {
             padding: const EdgeInsetsDirectional.only(top: 4, bottom: 12),
             child: Semantics(
               header: true,
-              child: Text(
-                l10n.languagesAddQuestion,
-                style: theme.textTheme.headlineSmall,
+              child: WholeWords(
+                child: Text(
+                  l10n.languagesAddQuestion,
+                  style: theme.textTheme.headlineSmall,
+                ),
               ),
             ),
           ),

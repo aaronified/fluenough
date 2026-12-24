@@ -14,6 +14,8 @@ import '../../ui/widgets/ipa_line.dart';
 import '../../ui/widgets/reading_first.dart';
 import '../../ui/widgets/speaker.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/widgets/whole_words.dart';
+import '../../ui/theme.dart';
 import 'cant_now.dart';
 import 'choice_tile.dart';
 import 'drill_session.dart';
@@ -124,7 +126,9 @@ class ChoiceDrill extends StatelessWidget {
                         label: (style) => ask == Ask.hearMeaning
                             ? _OptionMeaning(card: option, style: style)
                             : ask.choosesMeaning
-                            ? Text(option.native, style: style)
+                            ? WholeWords(
+                                child: Text(option.native, style: style),
+                              )
                             : _OptionWord(
                                 card: option,
                                 language: language,
@@ -307,6 +311,7 @@ class ChoiceDrill extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final prompt = session.ask.promptOf(card, session.item.mode);
     return <Widget>[
       Text(
         session.ask == Ask.chooseForm
@@ -321,11 +326,9 @@ class ChoiceDrill extends StatelessWidget {
       ),
       if (card.hasPicture) CardPicture(card, size: 88),
       Text(
-        session.ask.promptOf(card, session.item.mode),
+        prompt,
         textAlign: TextAlign.center,
-        style: theme.textTheme.displaySmall!.copyWith(
-          fontWeight: FontWeight.w600,
-        ),
+        style: theme.textTheme.promptOf(prompt),
       ),
       // Only once answered: hearing the word would give the answer away.
       // The meaning is the prompt above.
@@ -390,7 +393,8 @@ class ChoiceDrill extends StatelessWidget {
   }
 }
 
-/// A word to choose: in its script, or its reading over it.
+/// A word to choose: in its script, with its reading under it while the
+/// script is not expected of the learner (#2476).
 class _OptionWord extends StatelessWidget {
   const _OptionWord({
     required this.card,
@@ -418,10 +422,8 @@ class _OptionWord extends StatelessWidget {
       card.target,
       // An option may come from a deck written first in another script.
       language: cardLanguage(context, card, language),
-      fontSize: reading != null ? 14 : style.fontSize! + 4,
-      color: reading != null
-          ? style.color!.withValues(alpha: 0.75)
-          : style.color,
+      fontSize: style.fontSize! + 4,
+      color: style.color,
       textAlign: TextAlign.start,
       card: card,
     );
@@ -429,8 +431,12 @@ class _OptionWord extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
-        ReadingText(reading, swapped: lines.swapped, style: style),
         word,
+        ReadingText(
+          reading,
+          swapped: lines.swapped,
+          style: style.copyWith(fontSize: 14, fontWeight: FontWeight.w500),
+        ),
       ],
     );
   }
@@ -446,7 +452,7 @@ class _OptionMeaning extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final meaning = Text(card.native, style: style);
+    final meaning = WholeWords(child: Text(card.native, style: style));
     if (!card.hasPicture) return meaning;
     return Row(
       children: <Widget>[

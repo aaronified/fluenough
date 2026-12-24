@@ -28,6 +28,74 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Deleting a language is clearer.** Capitals no longer matter when you type its name, the box stays in view, and a line says what is still missing.
 - **Setting up fits small phones.** With large text, the button that adds a language is in view at once, long button labels no longer touch the edges, and the button on a language's skills sheet is no longer hidden behind the phone's navigation bar.
 - **Complete means complete.** A course is marked Complete only when all its bars are full, and a finished course no longer seems to miss one unit.
+- **Words from Find my level no longer count as today's work.** They add no new words, no streak day and no milestone; only your own answers do.
+- **The same number everywhere.** The skills on Today, the counts on Decks and the day's plan now agree on what is waiting, and "All caught up" shows only when nothing is.
+- **Spot-checks stay small.** After a high level, at most ten of the words you already knew are checked in a day.
+- **Hours left tells the truth.** It counts everything still to learn, instead of dropping to zero after Find my level.
+- **One level check everywhere.** Find my level is now the same short check after setup, in Languages and in the language list, and after setup you can skip it and start at the beginning.
+- **Find my level waits for your decks.** It is still offered after setup when the first words of a language take a moment to download.
+- **You can start over.** Choosing Beginner, or getting a lower result, now makes the words an earlier check marked as known new again, after asking you first.
+- **Your level names a unit you can find.** The result and the Languages page show the unit's number and name as on Decks, and changing it moves one unit at a time, with a way to cancel.
+- **What was not tested is said.** The Languages page shows where each skill starts and lists the ones your phone could not check.
+- **Questions in the script you chose.** If you learn only one of a language's scripts, such as Urdu's, Find my level now asks in that script.
+- **A level check without the letters.** If you cannot read the script yet and only Read and Write are checked, the words come with their romanisation.
+- **Digits are no longer asked as letters.** The letter questions in Find my level use letters only.
+- **Decks you add stay in the web version.** A deck you add from a file is still there after you reload the page.
+- **Backups show in the web version.** Back up now says it worked, and the backup is listed under Recent backups, also after a reload.
+- **Reporting a problem works in the web version.** The report page opens, and when no mail app can take the report the app gives the address to write to.
+- **See who wrote it.** The cards of a culture deck name the writer, the work and the year, and in the web version the people behind the works show too.
+- **No more updates for fonts you turned down.** The app no longer offers a large font again as a deck update after you chose not to download it.
+- **Backups show their time.** Recent backups gives the time beside the date, so two backups from one day can be told apart.
+- **The deck check names missing cards.** When a deck you add lists a card the app cannot find, the check says which card will be left out and why.
+- **The web version says what needs the Android app.** The dictionary popup and Your decks no longer point to dictionaries and packages the web version does not have.
+- **A course that is still downloading says so.** Today, Decks and the badges show the download and offer Try again if it stops, and lessons that have not arrived are no longer called coming or learnt.
+- **Reviews wait for you from the morning.** Cards promised for tomorrow are ready from the start of that day, whatever time you practised.
+- **A finished day shows your real minutes.** When nothing is left to do, Today says you are done with the time you really spent, stays done after you reopen the app, and Progress shows the same minutes.
+- **The day changes at midnight.** Today moves to the new day while the app is open, and a lesson that runs past midnight leaves you the next day's lesson.
+- **The end screen says what you finished.** A situation, a culture item or a lesson no longer claims you have completed the language for today.
+- **No lessons yet means no lessons yet.** A course with nothing to learn says so, instead of telling you the day is done.
+- **Switching culture off no longer finishes units.** Units you switch off, or that can only be read, are marked as such on the path and are not counted as done.
+- **Units you have started say so.** The path marks them In progress and shows how many of their words you have learnt.
+- **One count for each unit.** The path and the unit's page now show the same number of words and sentences, with the phrasebook included.
+- **Level badges you can reach.** A1, A2 and B1 now count each grammar table once instead of every form in it, so Japanese A1 no longer asks for tens of thousands of cards.
+- **One figure for hours left.** Decks and Progress show the same hours to the end of B1, grammar tables no longer inflate it, and it waits while a course is downloading.
+- **Word counts agree.** The word milestones on the path and the word badges count the same words you know, and Today counts new cards, since phrases are in it too.
+- **See your new badge.** The end screen names the badges you earned, See on Progress opens the page at the new badge, and Done stays in reach.
+- **After a break.** Today says how long your last streak was and your best one, and invites a fresh start.
+- **A key for Mastery by skill.** One line says what the two percentages beside each skill are.
+- **Cards you keep missing.** Tap one to read its note, its buttons stay clear after you use them, Undo takes back your last step, and cards already dealt with are listed apart.
+- **Choosing situations.** Tapping a seventh says to remove one first, and Reset, Cancel and Done share one row.
+- **Situations without a language.** With nothing to learn yet, Morse code or a sign language, the tiles say which languages to add, and the tick beside the heading says Works offline.
+- **Read and Write badges say words.** In a course that teaches no letters, such as Spanish, the Start badges say your first 5 words.
+- **Find my level for more learners.** It is offered before you add a language even if you speak none of the languages it is taught from.
+- **Search Japanese in kanji.** Typing a word in kanji on Decks now finds it, also when the course teaches the word in kana.
+- **Search the way you type.** Words are found by everyday spellings of their sound, such as sayonara, nihao, ni3hao3, neellu or lv.
+- **Typing mistakes find the right word.** Search now offers the nearest word in the course, and only when nothing matches what you typed.
+- **The word you search for comes first.** Search opens on Words when what you typed is a word of the course, and its suggestions are phrases the course really has.
+- **Find by type works.** Tapping Topics, Situations, Culture or another type in search lists everything of that type, and typing then looks only there.
+- **Search filters behave.** Enter applies a filter, you can type right after picking one, years find culture decks too, and Words lists words.
+- **Topics show their units.** A topic now lists the units that teach it, and leaves the line out when there are none.
+- **Reading decks can be started.** Learn, or a tap on a passage, starts its questions.
+- **See what to learn first.** A topic you cannot drill yet names the words to learn first and links to their unit.
+- **Only filters that find something.** Search no longer offers kinds the course has nothing of, and marks books, films and songs that are still to come.
+- **Words are never broken in the middle.** A long word is drawn a little smaller instead of being split over two lines, on cards, in lists, on buttons and in headings.
+- **Long questions fit.** A phrase or a sentence is set smaller than a word, so the question and its answers stay on the screen with large text.
+- **See the right answer after a mistake.** The marked answers come back into view when you are wrong, and the arrows no longer cover the card.
+- **Progress is easier to read with large text.** Titles, hours and dates wrap instead of shrinking, and chart dates no longer overlap.
+- **Letters are taught as letters.** A new letter is the largest thing on its card, is called a letter, and Today counts letters apart from words.
+- **Kana charts have the five vowel columns.** Each letter shows its sound under it, with gaps where a sound does not exist.
+- **Examples keep their reading.** After you answer, an example shows how it is read for as long as the word does.
+- **Other meanings only when they add something.** A card no longer repeats its own meaning in other words, and a tip about a similar word is shown whole.
+- **Put the words in order more easily.** The app says when you will not need every tile, and keeps the tiles you have left in view.
+- **Easier to read in dark and high contrast.** Chosen filters and buttons that are off now have labels you can read.
+- **Checking decks is harder to get wrong.** Your latest answer on a card is the one that counts, a suggestion you are typing is not lost by a stray swipe, and grey buttons say what is missing.
+- **Daily questions ask only what is new.** Cards you have already marked are not asked again, and a No asks what is wrong.
+- **Checking decks has a clearer name.** The Reviewing setting is now called Checking decks, so it is not mistaken for reviewing your words.
+- **Tags in your language.** The tags on Progress and the tabs in Search now have names in the app's language.
+- **Voice apps explained in your language.** The Voices page describes each voice app in the app's language.
+- **Pause and Languages say what they are for.** In Activities and memory they sit under the skill they belong to and name it.
+- **Earned badges say what you did.** They no longer tell you how to earn what you already have.
+- **Clearer words in the app's Indian languages.** Practice types, the daily goal, streaks, the wrong-answer message and several buttons read more naturally in Hindi, Bengali, Gujarati, Tamil and Telugu.
 
 ## [0.15.6] - 2026-12-13
 

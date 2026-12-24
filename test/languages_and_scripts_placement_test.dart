@@ -1,6 +1,7 @@
 // Split out of languages_and_scripts_test.dart so that CI can spread it over its shards;
-// the tests and their names are unchanged. This file holds: placement, placement in the review's screen, placement offered after Learn on the first launch, Start at the beginning, in the offer after Learn, placement asks nothing the pills have said, placement in the learner's scripts, placement's written questions, placement's form questions, placement's read-aloud question, the script check, the deck walk, Find my level, placement credits what it found.
+// the tests and their names are unchanged. This file holds: placement, placement in the review's screen, Find my level offered after the first setup, placement asks nothing the pills have said, placement in the learner's scripts, placement's written questions, placement's form questions, placement's read-aloud question, the script check, the deck walk, Find my level, placement credits what it found.
 
+import 'dart:async';
 import 'dart:math';
 
 import 'package:fluenough/app.dart';
@@ -20,10 +21,12 @@ import 'package:fluenough/core/scheduling/placed_review.dart';
 import 'package:fluenough/core/speech/speech_engine.dart';
 import 'package:fluenough/features/drill/choice_tile.dart';
 import 'package:fluenough/features/drill/rearrange_drill.dart' show WordTile;
+import 'package:fluenough/features/placement/find_level_declaration.dart';
 import 'package:fluenough/features/placement/language_picker_page.dart';
 import 'package:fluenough/features/placement/onboarding_placement.dart';
 import 'package:fluenough/features/placement/placement_page.dart';
 import 'package:fluenough/features/placement/placement_questions.dart';
+import 'package:fluenough/features/placement/v3_run_page.dart';
 import 'package:fluenough/features/stats/stats_numbers.dart';
 import 'package:fluenough/ui/widgets/drill_frame.dart';
 import 'package:fluenough/ui/widgets/feedback_banner.dart';
@@ -37,6 +40,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'support/harness.dart';
 import 'support/picker.dart';
 import 'support/two_script_course.dart';
+import 'support/v3_small_bank.dart';
 import 'support/languages_and_scripts_shared.dart';
 
 // From placement_flow_test.dart.
@@ -59,6 +63,52 @@ Future<AppState> pumpFirstLaunch(
   );
   await tester.pumpAndSettle();
   return state;
+}
+
+/// The earlier level check, [PlacementPage], over a blank page, for a learner
+/// of [languages] who knows English and reads the scripts of the languages in
+/// [reads]. No route of the app opens it any more (#2416): what it finds is
+/// added to the list returned as it finishes.
+Future<(AppState, List<PlacementFound>)> openPlacement(
+  WidgetTester tester, {
+  List<String> languages = const <String>['hi'],
+  Set<String> reads = const <String>{},
+}) async {
+  usePhone(tester);
+  final state = AppState.test(
+    settings: SettingsNotifier(spokenLanguages: const <String>['en'])
+      ..scriptsRead = <String, bool>{
+        'en': true,
+        for (final code in reads) code: true,
+      },
+  );
+  addTearDown(state.dispose);
+  await pumpScreen(tester, const Scaffold(body: SizedBox()), state: state);
+  final found = <PlacementFound>[];
+  unawaited(
+    tester
+        .state<NavigatorState>(find.byType(Navigator).first)
+        .push(
+          MaterialPageRoute<void>(
+            builder: (context) => PlacementPage(
+              languages: languages,
+              alphabet: <String, bool>{
+                for (final code in languages) code: true,
+              },
+              scripts: <String, Set<String>>{
+                if (languages.contains('hi'))
+                  'hi': <String>{devanagari, persoArabic},
+              },
+              onFinished: (f) {
+                found.add(f);
+                Navigator.of(context).pop();
+              },
+            ),
+          ),
+        ),
+  );
+  await tester.pumpAndSettle();
+  return (state, found);
 }
 
 /// Ends placement from the header's close button, keeping what it found.
@@ -257,12 +307,9 @@ Future<void> placeAll(
   expect(words, greaterThan(0), reason: 'placement asked a word');
 }
 
-/// The [word] on screen as written: a long word on a drill card is drawn
-/// with breaks between its aksharas (#515), and keeps the word as its
-/// semantics label.
-Finder shownWord(String word) => find.byWidgetPredicate(
-  (w) => w is Text && (w.data == word || w.semanticsLabel == word),
-);
+/// The [word] on screen as written.
+Finder shownWord(String word) =>
+    find.byWidgetPredicate((w) => w is Text && w.data == word);
 
 Future<void> pumpPlacement(WidgetTester tester, AppState state) async {
   usePhone(tester);
@@ -293,9 +340,9 @@ void main() {
 
   group('placement', () {
     testWidgets(
-      'first launch asks what to learn; Find my level asks nothing more: a '
-      'script the pills do not say is read is new, and the walk places the '
-      'decks known',
+      'first launch asks what to learn, and Start at the beginning opens the '
+      'app; in the earlier check a script the pills do not say is read is '
+      'new, and the walk places the decks known',
       (tester) async {
         usePhone(tester);
         final state = await pumpFirstLaunch(tester);
@@ -312,7 +359,7 @@ void main() {
         expect(isPicked(tester, 'hi'), isTrue);
         await tester.tap(go);
         await tester.pumpAndSettle();
-        expect(find.byType(PlacementPage), findsNothing);
+        expect(find.byType(OnboardingPlacementOffer), findsNothing);
         expect(find.byType(AppShell), findsOneWidget);
         expect(state.settings.learningLanguages, <String>['hi']);
         expect(state.settings.learningChosen, isTrue);
@@ -320,14 +367,11 @@ void main() {
         expect(state.currentProfile.learns('bn'), isFalse);
 
         {
-          usePhone(tester);
-          final state = await pumpFirstLaunch(tester);
+          final (state, found) = await openPlacement(tester);
           final l10n = l10nOf(tester);
           final decks = state.walkDecks('hi');
           final askable = DeckWalk(decks).askableDecks;
 
-          await pickLanguage(tester, 'hi');
-          await tapText(tester, l10n.commonContinue);
           // The learner has said they read neither script, so each is
           // placed as new with no question, and the walk begins at once.
           expect(find.byType(PlacementPage), findsOneWidget);
@@ -356,29 +400,27 @@ void main() {
             findsOneWidget,
           );
           await tapText(tester, l10n.placementDone);
-          expect(state.settings.placedDecks, <String>{
+          expect(found.single.placed['hi'], <String>{
             for (final e in decks.take(askable[1])) e.id,
           });
-          // The scripts chosen to learn stay learned, though new.
-          expect(
-            state.settings.scriptsLearned('hi', primary: devanagari),
-            <String>{devanagari, persoArabic},
-          );
+          expect(found.single.scripts['hi'], <String, ScriptStanding>{
+            devanagari: ScriptStanding.newTo,
+            persoArabic: ScriptStanding.newTo,
+          });
         }
       },
     );
 
     testWidgets('Stop here keeps what placement found; leaving part-way saves '
         'nothing', (tester) async {
-      usePhone(tester);
-      final state = await pumpFirstLaunch(tester);
+      // Devanagari is read, as its pill says.
+      final (state, found) = await openPlacement(
+        tester,
+        reads: const <String>{'hi'},
+      );
       final l10n = l10nOf(tester);
       final script = state.placementScripts('hi').first;
-      // Devanagari is read, as its pill says.
-      state.settings.scriptsRead = <String, bool>{'en': true, 'hi': true};
 
-      await pickLanguage(tester, 'hi');
-      await tapText(tester, l10n.commonContinue);
       await answerShown(tester);
       await stopPlacement(tester);
       expect(
@@ -388,25 +430,22 @@ void main() {
       expect(find.text(l10n.placementTryAgain), findsNothing);
       await tapText(tester, l10n.placementDone);
       expect(
-        state.settings.placedDecks,
+        found.single.placed['hi'],
         ScriptCheck.placedFor(script.decks, ScriptStanding.letters),
       );
-      expect(state.settings.placedDecks, isNotEmpty);
+      expect(found.single.placed['hi'], isNotEmpty);
 
       {
-        usePhone(tester);
-        final state = await pumpFirstLaunch(tester);
-        state.settings.scriptsRead = <String, bool>{'en': true, 'hi': true};
-        final l10n = l10nOf(tester);
-        await pickLanguage(tester, 'hi');
-        await tapText(tester, l10n.commonContinue);
+        final (state, found) = await openPlacement(
+          tester,
+          reads: const <String>{'hi'},
+        );
         await answerShown(tester);
         // The phone's Back: a question has no bar of its own to go back by.
         await tester.binding.handlePopRoute();
         await tester.pumpAndSettle();
-        expect(find.byType(LanguagePickerPage), findsOneWidget);
-        expect(state.settings.learningChosen, isFalse);
-        expect(state.settings.learningLanguages, isEmpty);
+        expect(find.byType(PlacementPage), findsNothing);
+        expect(found, isEmpty);
         expect(state.settings.placedDecks, isEmpty);
       }
     });
@@ -415,8 +454,7 @@ void main() {
         'offered again only while a try gets at least a deck further', (
       tester,
     ) async {
-      usePhone(tester);
-      final state = await pumpFirstLaunch(tester);
+      final (state, found) = await openPlacement(tester);
       final l10n = l10nOf(tester);
       final decks = state.walkDecks('hi');
       final askable = DeckWalk(decks).askableDecks;
@@ -424,8 +462,6 @@ void main() {
         for (final e in decks.take(deck)) e.id,
       };
 
-      await pickLanguage(tester, 'hi');
-      await tapText(tester, l10n.commonContinue);
       await answerShown(tester);
       await answerShown(tester, right: false);
       await answerShown(tester, right: false);
@@ -450,20 +486,19 @@ void main() {
       expect(find.text(l10n.placementNoFurther), findsOneWidget);
       expect(find.text(l10n.placementTryAgain), findsNothing);
       await tapText(tester, l10n.placementDone);
-      expect(state.settings.placedDecks, before(askable[2]));
+      expect(found.single.placed['hi'], before(askable[2]));
     });
 
     testWidgets('the end of placement asks how the placed words are reviewed, '
         'Spot-check picked, and keeps the choice for the course', (
       tester,
     ) async {
-      usePhone(tester);
-      final state = await pumpFirstLaunch(tester);
-      state.settings.scriptsRead = <String, bool>{'en': true, 'hi': true};
+      final (_, found) = await openPlacement(
+        tester,
+        reads: const <String>{'hi'},
+      );
       final l10n = l10nOf(tester);
 
-      await pickLanguage(tester, 'hi');
-      await tapText(tester, l10n.commonContinue);
       await answerShown(tester);
       await stopPlacement(tester);
       expect(find.text(l10n.placedReviewQuestion), findsOneWidget);
@@ -473,46 +508,36 @@ void main() {
       );
       // Nothing changed: the default is what is saved.
       await tapText(tester, l10n.placementDone);
-      expect(state.settings.placedReviewOf('hi'), PlacedReview.spotCheck);
-      expect(state.settings.placedAtOf('hi'), isNotEmpty);
+      expect(found.single.review['hi'], PlacedReview.spotCheck);
+      expect(found.single.placed['hi'], isNotEmpty);
 
       {
-        usePhone(tester);
-        final state = await pumpFirstLaunch(tester);
-        state.settings.scriptsRead = <String, bool>{'en': true, 'hi': true};
+        final (_, found) = await openPlacement(
+          tester,
+          reads: const <String>{'hi'},
+        );
         final l10n = l10nOf(tester);
-        await pickLanguage(tester, 'hi');
-        await tapText(tester, l10n.commonContinue);
         await answerShown(tester);
         await stopPlacement(tester);
         await tapText(tester, l10n.placedReviewSetInStone);
         await tapText(tester, l10n.placementDone);
-        expect(state.settings.placedReviewOf('hi'), PlacedReview.setInStone);
+        expect(found.single.review['hi'], PlacedReview.setInStone);
       }
     });
 
     testWidgets('two languages are placed one after the other', (tester) async {
-      usePhone(tester);
-      final state = await pumpFirstLaunch(tester);
+      final (_, found) = await openPlacement(
+        tester,
+        languages: const <String>['bn', 'hi'],
+      );
       final l10n = l10nOf(tester);
-
-      // Found by search, not by scrolling: where a row sits in the full list
-      // changes with every course written.
-      await searchPicker(tester, 'Hindustani');
-      await pickLanguage(tester, 'hi');
-      await searchPicker(tester, 'Bengali');
-      await pickLanguage(tester, 'bn');
-      await tapText(tester, l10n.commonContinue);
-      // In the catalog's order, starting at once: "Find my level" was chosen
-      // in each sheet.
-      expect(find.byType(PlacementPage), findsOneWidget);
       await giveUp(tester);
+      expect(found, isEmpty);
       await tapText(tester, l10n.placementNext);
       expect(find.byType(PlacementPage), findsOneWidget);
       await giveUp(tester);
       await tapText(tester, l10n.placementDone);
-      expect(state.settings.learningLanguages, <String>['bn', 'hi']);
-      expect(find.byType(AppShell), findsOneWidget);
+      expect(found.single.placed.keys, <String>['bn', 'hi']);
     });
 
     testWidgets(
@@ -783,138 +808,83 @@ void main() {
     });
   });
 
-  group('placement offered after Learn on the first launch', () {
-    AppState learnsHindi({bool reads = true}) {
-      final state = devanagariReader(const <String>{}, reads: reads);
-      state.settings.placementOffers = const <String>['hi'];
+  group('Find my level offered after the first setup (#2416)', () {
+    const findLevel = ValueKey<String>('offer-find-level');
+    const beginning = ValueKey<String>('offer-start-beginning');
+
+    /// The app of a learner who has just chosen Hindustani and Spanish, with
+    /// Find my level for both.
+    Future<AppState> pumpOffered(WidgetTester tester) async {
+      usePhone(tester, textScale: 1.4);
+      final state = AppState.test(
+        // The bank takes seconds and an isolate.
+        bankRunner: (_, _, _, _) async => smallV3Bank(),
+        settings: SettingsNotifier(
+          spokenLanguages: const <String>['en'],
+          learningLanguages: const <String>['hi', 'es'],
+          learningChosen: true,
+        )..placementOffers = const <String>['hi', 'es'],
+      );
+      addTearDown(state.dispose);
+      await tester.pumpWidget(
+        withLanguageList(FluenoughApp(key: UniqueKey(), state: state)),
+      );
+      await tester.pumpAndSettle();
       return state;
     }
 
-    testWidgets('it begins at once in the review\'s screen with no ask '
-        'screen; closing at the first question places nothing, and Done ends '
-        'the offer', (tester) async {
-      usePhone(tester);
-      final state = learnsHindi(reads: false);
-      await pumpScreen(
-        tester,
-        const OnboardingPlacementOffer(languages: <String>['hi']),
-        state: state,
-      );
-      final l10n = l10nOf(tester);
-      expect(find.byType(DrillFrame), findsOneWidget);
-      expect(find.text(l10n.placementQuestionNumber(1)), findsOneWidget);
+    Future<void> tapKey(WidgetTester tester, String key) async {
+      final button = find.byKey(ValueKey<String>(key));
+      await tester.ensureVisible(button);
+      await tester.tap(button);
+      await tester.pumpAndSettle();
+    }
 
-      await stopPlacement(tester);
-      // The result is in the same screen.
-      expect(find.byType(DrillFrame), findsOneWidget);
-      await tapText(tester, l10n.placementDone);
-      expect(state.settings.placementOffers, isEmpty);
+    testWidgets('it opens the same check as the Languages page; backing out '
+        'keeps the offer', (tester) async {
+      final state = await pumpOffered(tester);
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.offerLevelTitle('Hindustani')), findsOneWidget);
+
+      await tester.tap(find.byKey(findLevel));
+      await tester.pumpAndSettle();
+      expect(find.byType(FindLevelDeclarationPage), findsOneWidget);
+      expect(find.byType(PlacementPage), findsNothing);
+
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      expect(find.byKey(findLevel), findsOneWidget);
+      expect(state.settings.placementOffers, <String>['hi', 'es']);
+
+      // A check left part-way comes back here too, to be carried on.
+      await tester.tap(find.byKey(findLevel));
+      await tester.pumpAndSettle();
+      await tapKey(tester, 'find-level-expert');
+      expect(find.byType(V3RunPage), findsOneWidget);
+      await tester.tap(find.byTooltip(l10n.drillEndSession));
+      await tester.pumpAndSettle();
+      expect(find.byKey(findLevel), findsOneWidget);
+      expect(state.settings.placementOffers, <String>['hi', 'es']);
       expect(state.settings.placedDecks, isEmpty);
     });
 
-    testWidgets('the check runs, saves what it placed, and ends the offer', (
-      tester,
-    ) async {
-      usePhone(tester);
-      final state = learnsHindi();
-      await pumpScreen(
-        tester,
-        const OnboardingPlacementOffer(languages: <String>['hi']),
-        state: state,
-      );
+    testWidgets('Beginner, and Start at the beginning, place nothing and go '
+        'on to the next language, then the app', (tester) async {
+      final state = await pumpOffered(tester);
       final l10n = l10nOf(tester);
-      await placeAll(tester, (card) {
-        expect(find.byType(DrillFrame), findsOneWidget);
-      });
-      await tapText(tester, l10n.placementDone);
+      await tester.tap(find.byKey(findLevel));
+      await tester.pumpAndSettle();
+      await tapKey(tester, 'find-level-beginner');
+      expect(state.settings.placementOffers, <String>['es']);
+      expect(find.text(l10n.offerLevelTitle('Spanish')), findsOneWidget);
+
+      await tester.tap(find.byKey(beginning));
+      await tester.pumpAndSettle();
       expect(state.settings.placementOffers, isEmpty);
-      expect(state.settings.placedDecks, isNotEmpty);
-    });
-
-    testWidgets('each language is saved as it is done, and leaves the offer as '
-        'the learner goes on, so quitting between two does not offer the first '
-        'again', (tester) async {
-      usePhone(tester);
-      final state = devanagariReader(const <String>{});
-      state.settings.placementOffers = const <String>['hi', 'mr'];
-      await pumpScreen(
-        tester,
-        const OnboardingPlacementOffer(languages: <String>['hi', 'mr']),
-        state: state,
-      );
-      final l10n = l10nOf(tester);
-      await placeAll(tester, (card) {});
-      expect(
-        state.settings.placedDecks,
-        isNotEmpty,
-        reason: 'saved when its result shows',
-      );
-      expect(state.settings.placementOffers, <String>['hi', 'mr']);
-      await tapText(tester, l10n.placementNext);
-      expect(state.settings.placementOffers, <String>['mr']);
-    });
-  });
-
-  group('Start at the beginning, in the offer after Learn', () {
-    testWidgets('it is a button under the first question that places nothing, '
-        'saves nothing for the language, and goes on to the next, then the '
-        'app', (tester) async {
-      usePhone(tester);
-      final state = devanagariReader(const <String>{}, reads: false);
-      state.settings.placementOffers = const <String>['hi', 'mr'];
-      await pumpScreen(
-        tester,
-        const OnboardingPlacementOffer(languages: <String>['hi', 'mr']),
-        state: state,
-      );
-      final l10n = l10nOf(tester);
-      expect(find.text(l10n.placementStartAtBeginning), findsOneWidget);
-
-      await tapText(tester, l10n.placementStartAtBeginning);
       expect(state.settings.placedDecks, isEmpty);
       expect(state.settings.placedAtOf('hi'), isEmpty);
-      expect(state.settings.courseNative('hi'), isNull);
-      expect(state.settings.placementOffers, <String>['mr']);
-      expect(find.byType(PlacementTiles), findsNothing);
-      expect(find.text(l10n.placementQuestionNumber(1)), findsOneWidget);
-
-      await tapText(tester, l10n.placementStartAtBeginning);
-      expect(state.settings.placedDecks, isEmpty);
-      expect(state.settings.placementOffers, isEmpty);
-    });
-
-    testWidgets('it is offered under the first question only', (tester) async {
-      usePhone(tester);
-      final state = devanagariReader(const <String>{}, reads: false);
-      state.settings.placementOffers = const <String>['hi'];
-      await pumpScreen(
-        tester,
-        const OnboardingPlacementOffer(languages: <String>['hi']),
-        state: state,
-      );
-      final l10n = l10nOf(tester);
-      await answerShown(tester);
-      expect(find.text(l10n.placementStartAtBeginning), findsNothing);
-    });
-
-    testWidgets('the close button, unlike it, keeps what was found so far: '
-        'after a right answer the decks cleared are placed', (tester) async {
-      usePhone(tester);
-      final state = devanagariReader(const <String>{}, reads: false);
-      state.settings.placementOffers = const <String>['hi'];
-      await pumpScreen(
-        tester,
-        const OnboardingPlacementOffer(languages: <String>['hi']),
-        state: state,
-      );
-      final l10n = l10nOf(tester);
-      await answerShown(tester);
-      if (find.byType(PlacementFrame).evaluate().isNotEmpty) {
-        await stopPlacement(tester);
-      }
-      await tapText(tester, l10n.placementDone);
-      expect(state.settings.placedDecks, isNotEmpty);
-      expect(state.settings.placementOffers, isEmpty);
+      expect(find.byType(OnboardingPlacementOffer), findsNothing);
+      expect(find.byType(AppShell), findsOneWidget);
     });
   });
 
@@ -1660,10 +1630,10 @@ void main() {
   group('Find my level', () {
     group('a language the learner speaks', () {
       testWidgets(
-        'a language goes through placement when Find my level is chosen, '
-        'and starting at the beginning places nothing',
+        'a language is offered its level check when Find my level is chosen, '
+        'and not when starting at the beginning',
         (tester) async {
-          await pumpPickerLanguagesLearningFixes(
+          final state = await pumpPickerLanguagesLearningFixes(
             tester,
             spoken: const <String>['en', 'hi'],
           );
@@ -1671,7 +1641,9 @@ void main() {
           await pickLanguage(tester, 'hi');
           await tester.tap(find.text(l10n.commonContinue));
           await tester.pumpAndSettle();
-          expect(find.byType(PlacementPage), findsOneWidget);
+          expect(state.settings.placementOffers, <String>['hi']);
+          expect(state.settings.learningLanguages, contains('hi'));
+          expect(state.settings.placedDecks, isEmpty);
 
           {
             final state = await pumpPickerLanguagesLearningFixes(
@@ -1682,7 +1654,7 @@ void main() {
             await pickLanguage(tester, 'es', begin: true);
             await tester.tap(find.text(l10n.commonContinue));
             await tester.pumpAndSettle();
-            expect(find.byType(PlacementPage), findsNothing);
+            expect(state.settings.placementOffers, isEmpty);
             expect(state.settings.learningLanguages, contains('es'));
           }
         },

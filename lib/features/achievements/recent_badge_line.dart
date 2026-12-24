@@ -9,6 +9,7 @@ import '../../ui/theme.dart';
 import 'achievement_texts.dart';
 import 'badge_glyph.dart';
 import 'badge_view.dart';
+import '../../ui/widgets/whole_words.dart';
 
 /// The Achievements entry on Progress, under the Level tile (the approved
 /// mockup `achievements`, "Summary entry"): a heading with how many are
@@ -40,7 +41,11 @@ class RecentBadgeEntry extends StatelessWidget {
         return RecentBadgeLine(
           report: report,
           languageName: name,
-          onTap: () => AppNavigator.openAchievements(context, language: code),
+          onTap: () => AppNavigator.openAchievements(
+            context,
+            language: code,
+            badge: report.earned.lastOrNull?.def.id,
+          ),
         );
       },
     );
@@ -93,9 +98,11 @@ class RecentBadgeLine extends StatelessWidget {
                 Expanded(
                   child: Semantics(
                     header: true,
-                    child: Text(
-                      l10n.achvEntryTitle,
-                      style: theme.textTheme.titleSmall,
+                    child: WholeWords(
+                      child: Text(
+                        l10n.achvEntryTitle,
+                        style: theme.textTheme.titleSmall,
+                      ),
                     ),
                   ),
                 ),
@@ -144,7 +151,7 @@ class RecentBadgeLine extends StatelessWidget {
                               ),
                             ),
                             Text(
-                              latest.def.how(l10n),
+                              latest.def.done(l10n, cards: latest.need),
                               style: theme.textTheme.bodySmall!.copyWith(
                                 color: scheme.onSurfaceVariant,
                               ),

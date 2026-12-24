@@ -143,7 +143,7 @@ class AdmissionProfile {
   ]) {
     final entries = profiles[data.language];
     if (entries == null || entries.isEmpty) return null;
-    final key = admissionKey(data);
+    final key = data.verdictKey ?? admissionKey(data);
     for (final profile in entries) {
       if (profile.deckKey == key) return profile;
     }

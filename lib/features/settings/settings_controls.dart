@@ -6,6 +6,7 @@ import '../../app/app_scope.dart';
 import '../../app/features.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/incoming.dart';
+import '../../ui/widgets/whole_words.dart';
 
 // Settings rows are `GroupedTile`s. These are the two controls Settings and
 // Appearance draw that are not rows: a slider under its heading, and a
@@ -35,10 +36,12 @@ class SettingsHeading extends StatelessWidget {
       padding: const EdgeInsetsDirectional.symmetric(horizontal: 16),
       child: Semantics(
         header: true,
-        child: Text(
-          text,
-          style: theme.textTheme.groupLabel.copyWith(
-            color: theme.colorScheme.primary,
+        child: WholeWords(
+          child: Text(
+            text,
+            style: theme.textTheme.groupLabel.copyWith(
+              color: theme.colorScheme.primary,
+            ),
           ),
         ),
       ),
@@ -116,7 +119,11 @@ class SettingsSlider extends StatelessWidget {
             runSpacing: 6,
             crossAxisAlignment: WrapCrossAlignment.center,
             children: <Widget>[
-              dimmed(Text(title, style: theme.textTheme.titleMedium)),
+              dimmed(
+                WholeWords(
+                  child: Text(title, style: theme.textTheme.titleMedium),
+                ),
+              ),
               if (incoming) const IncomingBadge(),
             ],
           ),
@@ -244,10 +251,12 @@ class SettingsSection extends StatelessWidget {
                   // A section dimmed because something else governs it is
                   // not enabled, and a screen reader says so.
                   enabled: dimmed ? false : null,
-                  child: Text(
-                    heading,
-                    style: theme.textTheme.titleMedium!.copyWith(
-                      fontWeight: FontWeight.w600,
+                  child: WholeWords(
+                    child: Text(
+                      heading,
+                      style: theme.textTheme.titleMedium!.copyWith(
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                   ),
                 ),

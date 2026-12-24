@@ -8,6 +8,7 @@ import '../core/data/spoken_languages.dart';
 import '../core/decks/font_check.dart';
 import '../core/decks/culture_options.dart';
 import '../core/languages/language_skills.dart';
+import '../core/progress/practice_week.dart' show dayKeyOf;
 import '../core/review/deck_review.dart';
 import '../core/review/question_log.dart';
 import '../core/review/rater_code.dart';
@@ -459,10 +460,69 @@ class SettingsNotifier extends ChangeNotifier {
   /// Clock time no card took, by language and day: the milliseconds.
   Map<String, Map<String, int>> _clockTime = const <String, Map<String, int>>{};
 
-  static String _dayKey(DateTime day) =>
-      '${day.year.toString().padLeft(4, '0')}-'
-      '${day.month.toString().padLeft(2, '0')}-'
-      '${day.day.toString().padLeft(2, '0')}';
+  /// The days whose session ran to its end, by language and day: the minutes
+  /// the day was for. A day can end before its minutes are spent, with
+  /// nothing left to ask (#2403), and stays ended after a restart (#2404).
+  Map<String, Map<String, int>> _finishedDays =
+      const <String, Map<String, int>>{};
+
+  /// How many times the study time or the finished days have changed: what a
+  /// screen that shows them is kept by.
+  int get studyTimeVersion => _studyTimeVersion;
+  int _studyTimeVersion = 0;
+
+  static String _dayKey(DateTime day) => dayKeyOf(day);
+
+  /// Records that [language]'s session of [day], a day of [minutes], ran to
+  /// its end.
+  void finishDay(String language, DateTime day, int minutes) {
+    final days = _finishedDays[language] ?? const <String, int>{};
+    _finishedDays = Map<String, Map<String, int>>.unmodifiable(
+      <String, Map<String, int>>{
+        ..._finishedDays,
+        language: <String, int>{...days, _dayKey(day): minutes},
+      },
+    );
+    _studyTimeVersion++;
+    notifyListeners();
+  }
+
+  /// Whether [language]'s session of [day] ran to its end, for a day of
+  /// [minutes]: a day given more minutes since is open again.
+  bool isDayFinished(String language, DateTime day, int minutes) {
+    final finished = _finishedDays[language]?[_dayKey(day)];
+    return finished != null && minutes <= finished;
+  }
+
+  /// The days, as `yyyy-mm-dd`, whose session ran to its end, in [language]
+  /// or in any language when null.
+  Set<String> finishedDays({String? language}) => <String>{
+    for (final MapEntry(key: code, value: days) in _finishedDays.entries)
+      if (language == null || language == code) ...days.keys,
+  };
+
+  /// The time kept beside the review log, teach cards and the clock
+  /// together, by day as `yyyy-mm-dd`, in [language] or in every language
+  /// when null.
+  Map<String, Duration> studyTimeByDay({String? language}) {
+    final ms = <String, int>{};
+    for (final MapEntry(key: code, value: days) in _teachTime.entries) {
+      if (language != null && language != code) continue;
+      for (final MapEntry(key: day, value: tally) in days.entries) {
+        ms[day] = (ms[day] ?? 0) + tally[0];
+      }
+    }
+    for (final MapEntry(key: code, value: days) in _clockTime.entries) {
+      if (language != null && language != code) continue;
+      for (final MapEntry(key: day, value: time) in days.entries) {
+        ms[day] = (ms[day] ?? 0) + time;
+      }
+    }
+    return <String, Duration>{
+      for (final MapEntry(key: day, value: time) in ms.entries)
+        day: Duration(milliseconds: time),
+    };
+  }
 
   /// Records that a teach card of [language] took [time] on [day], capped
   /// as an answer is ([StudyHours.capped]).
@@ -486,6 +546,7 @@ class SettingsNotifier extends ChangeNotifier {
         },
       },
     );
+    _studyTimeVersion++;
     notifyListeners();
   }
 
@@ -513,6 +574,7 @@ class SettingsNotifier extends ChangeNotifier {
         },
       },
     );
+    _studyTimeVersion++;
     notifyListeners();
   }
 
@@ -1196,6 +1258,8 @@ class SettingsNotifier extends ChangeNotifier {
 
     _teachTime = trimmed(_teachTime);
     _clockTime = trimmed(_clockTime);
+    _finishedDays = trimmed(_finishedDays);
+    _studyTimeVersion++;
     final lesson = _lessonsDone[language];
     if (lesson != null && inside(_dayKey(lesson))) {
       _lessonsDone = _without(_lessonsDone, language);
@@ -1664,6 +1728,7 @@ class SettingsNotifier extends ChangeNotifier {
     }),
     'teach_time': jsonEncode(_teachTime),
     'clock_time': jsonEncode(_clockTime),
+    'finished_days': jsonEncode(_finishedDays),
     'review_decks': '$_reviewDecks',
     'adult_content': '$_adultContent',
     'catalog_mode': _catalogMode ?? '',
@@ -1842,16 +1907,27 @@ class SettingsNotifier extends ChangeNotifier {
       _teachTime = Map<String, Map<String, List<int>>>.unmodifiable(read);
       notifyListeners();
     }
-    if (pick('clock_time', _parseJsonMap) case final v?) {
+    // By language and day, a whole number each.
+    Map<String, Map<String, int>> byDay(Map<String, Object?> stored) {
       final read = <String, Map<String, int>>{};
-      for (final MapEntry(:key, :value) in v.entries) {
+      for (final MapEntry(:key, :value) in stored.entries) {
         if (!RegExp(r'^[a-z]{2,3}$').hasMatch(key) || value is! Map) continue;
         read[key] = <String, int>{
-          for (final MapEntry(key: day, value: ms) in value.entries)
-            if (day is String && ms is int) day: ms,
+          for (final MapEntry(key: day, value: count) in value.entries)
+            if (day is String && count is int) day: count,
         };
       }
-      _clockTime = Map<String, Map<String, int>>.unmodifiable(read);
+      return Map<String, Map<String, int>>.unmodifiable(read);
+    }
+
+    if (pick('clock_time', _parseJsonMap) case final v?) {
+      _clockTime = byDay(v);
+      _studyTimeVersion++;
+      notifyListeners();
+    }
+    if (pick('finished_days', _parseJsonMap) case final v?) {
+      _finishedDays = byDay(v);
+      _studyTimeVersion++;
       notifyListeners();
     }
     if (pick('spoken_languages', (t) => t) case final v?) {

@@ -1,4 +1,5 @@
 import '../core/private/private_ids.dart' show languageOfId;
+import '../core/progress/tag_spelling.dart';
 import '../core/scheduling/fsrs.dart';
 import '../core/scheduling/script_split.dart';
 import 'skill.dart';
@@ -24,6 +25,8 @@ class DrillRequest {
     this.script = ScriptScope.any,
     this.drillableOnly = false,
     this.keepGoing = false,
+    this.title,
+    this.passage,
   });
 
   /// Today's review: every deck the current profile learns, in every skill
@@ -52,13 +55,16 @@ class DrillRequest {
   /// [deckId] from that deck, or with [deckIds] from those, a unit's, taught,
   /// checked and practised. With [tags], only
   /// words carrying one of them: a deck page's "+ Learn" as its tag chips
-  /// filter it.
+  /// filter it. With [passage], only the questions of that passage of a reading
+  /// deck.
   DrillRequest.lesson({
     required String language,
     String? deckId,
     Set<String>? deckIds,
     Set<String> tags = const <String>{},
+    String? passage,
   }) : this(
+         passage: passage,
          deckIds: deckId == null ? deckIds : <String>{deckId},
          lesson: true,
          language: language,
@@ -131,11 +137,17 @@ class DrillRequest {
     : this(script: ScriptScope.only, revise: revise);
 
   /// Practice of one [tag] from Progress's All tags page: up to [count]
-  /// words the learner has been taught that carry it, picked at random, due
+  /// words the learner has been taught that carry it, in any of its spellings
+  /// ([tagSpellings]), picked at random, due
   /// or not. Only [language]'s, the one the bar at the top shows, or every
   /// language's when null. Every answer is recorded (ADR-0033).
   DrillRequest.tag(String tag, {required int count, String? language})
-    : this(revise: true, tags: <String>{tag}, limit: count, language: language);
+    : this(
+        revise: true,
+        tags: tagSpellings(tag),
+        limit: count,
+        language: language,
+      );
 
   /// The sounds of a word (ADR-0041): the IPA course's cards [cardIds], in
   /// their order, each taught, checked and practised as a lesson does. Every
@@ -156,7 +168,9 @@ class DrillRequest {
     bool revise = false,
     Set<Skill>? skills,
     int? limit,
+    String? title,
   }) : this(
+         title: title,
          cardIds: cardIds,
          sheet: true,
          language: language,
@@ -164,6 +178,11 @@ class DrillRequest {
          skills: skills,
          limit: limit,
        );
+
+  /// What the session practises, as its screen names it: a situation, a
+  /// culture item or a topic. The summary says it is finished (#2405). Null
+  /// for any other session.
+  final String? title;
 
   /// The decks to draw from, or null for every deck the current profile
   /// learns.
@@ -216,6 +235,10 @@ class DrillRequest {
 
   /// A lesson, in [language], from [deckIds] if given.
   final bool lesson;
+
+  /// The one passage of a reading deck a [lesson] is on, by its id; null for
+  /// the next one.
+  final String? passage;
 
   /// The day's mixed session in [language]: reviews, then new words, sized
   /// by the daily minutes ([AppState.nextDailyRound]).
@@ -293,6 +316,9 @@ class SessionResult {
     required this.startedAt,
     required this.endedAt,
     this.language,
+    this.dayDone = false,
+    this.lesson = false,
+    this.title,
   }) : answers = List<SessionAnswer>.unmodifiable(answers);
 
   final List<SessionAnswer> answers;
@@ -303,12 +329,25 @@ class SessionResult {
   /// can offer the next; null for a session over several or none.
   final String? language;
 
-  /// This result, as the session in [language] gave it.
-  SessionResult inLanguage(String? language) => SessionResult(
+  /// Whether this was the day's own session in [language] and it ran to its
+  /// end: only then is the language completed for today (#2405).
+  final bool dayDone;
+
+  /// Whether this was a lesson, new words asked for by themselves.
+  final bool lesson;
+
+  /// What the session practised, where it has a name ([DrillRequest.title]).
+  final String? title;
+
+  /// This result, as the session [request] asked for gave it.
+  SessionResult of(DrillRequest request) => SessionResult(
     answers: answers,
     startedAt: startedAt,
     endedAt: endedAt,
-    language: language,
+    language: request.language,
+    dayDone: request.daily,
+    lesson: request.lesson,
+    title: request.title,
   );
 
   int get total => answers.length;

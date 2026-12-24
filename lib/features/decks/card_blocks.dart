@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart' hide Card;
 
+import '../../core/decks/other_meanings.dart';
+import '../../app/letter_cards.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../core/models/card.dart';
@@ -40,6 +42,9 @@ enum SimilarKind {
 
   /// The same word has other meanings. The translate icon.
   meanings,
+
+  /// Other ways a letter's sound is written, such as si for shi (#2480).
+  spellings,
 }
 
 /// One similarity warning: a [kind], and what it says.
@@ -92,15 +97,16 @@ List<Similar> similarOf(
   }
   // Its other meanings: the layer's `alt_native` and the card's `senses`,
   // which `warning: "senses"` names (DECK-FORMAT.md), each once.
-  final meanings = <String>[
+  // Only those that add something to the meaning on the card (#2481).
+  final meanings = otherMeanings(card.native, <String>[
     ...card.altNative,
-    for (final sense in card.senses)
-      if (sense.native != card.native && !card.altNative.contains(sense.native))
-        sense.native,
-  ];
+    for (final sense in card.senses) sense.native,
+  ]);
   if (meanings.isNotEmpty) {
     out.add((
-      kind: SimilarKind.meanings,
+      kind: isLetterCard(state, card) && !isHanCharacter(card)
+          ? SimilarKind.spellings
+          : SimilarKind.meanings,
       partner: null,
       text: null,
       meanings: meanings,
@@ -245,6 +251,7 @@ class SimilarBlock extends StatelessWidget {
       SimilarKind.sound => (Icons.hearing, l10n.wordSheetSoundsLikeTitle),
       SimilarKind.look => (Icons.hearing_disabled, l10n.cardLooksLikeTitle),
       SimilarKind.meanings => (Icons.translate, l10n.cardOtherMeaningsTitle),
+      SimilarKind.spellings => (Icons.translate, null),
     };
     final overflow = maxLines == null ? null : TextOverflow.ellipsis;
     final partner = similar.partner;
@@ -286,6 +293,13 @@ class SimilarBlock extends StatelessWidget {
           l10n.cardOtherMeaningsText(
             similar.meanings.join(l10n.commonListSeparator),
           ),
+          maxLines: maxLines,
+          overflow: overflow,
+          style: style,
+        );
+      case SimilarKind.spellings:
+        body = Text(
+          l10n.cardAlsoWritten(similar.meanings.join(l10n.commonListSeparator)),
           maxLines: maxLines,
           overflow: overflow,
           style: style,

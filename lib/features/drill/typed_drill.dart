@@ -184,11 +184,10 @@ class _TypedDrillState extends State<TypedDrill> {
         // (DECK-FORMAT.md, Rules decks).
         card.promptFor(_session.item.mode),
         textAlign: TextAlign.center,
-        style:
-            (typing
-                    ? theme.textTheme.headlineSmall!
-                    : theme.textTheme.displaySmall!)
-                .copyWith(fontWeight: FontWeight.w600),
+        style: theme.textTheme.promptOf(
+          card.promptFor(_session.item.mode),
+          word: typing ? theme.textTheme.headlineSmall : null,
+        ),
       ),
       if (answered)
         // The meaning is the prompt above. Only now: hearing the word would

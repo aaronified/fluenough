@@ -23,6 +23,8 @@ class TodaySummary {
     required this.noVoice,
     required this.streak,
     required this.newWords,
+    this.pastStreak = (last: 0, best: 0),
+    this.newLetters = 0,
   });
 
   /// Whether the profile learned a language that has a deck.
@@ -49,8 +51,14 @@ class TodaySummary {
   /// Days in a row with a review.
   final int streak;
 
+  /// With no [streak], the one that ended last and the longest.
+  final ({int last, int best}) pastStreak;
+
   /// Words taught that day.
   final int newWords;
+
+  /// Of [newWords], those that are letters of a script.
+  final int newLetters;
 
   Map<String, Object?> toJson() => <String, Object?>{
     'decks': hasDecks,
@@ -63,7 +71,9 @@ class TodaySummary {
         : <int>[script!.count, script!.due, script!.revisable],
     'voice': noVoice,
     'streak': streak,
+    'past': <int>[pastStreak.last, pastStreak.best],
     'new': newWords,
+    if (newLetters > 0) 'letters': newLetters,
   };
 
   /// The summary [json] holds, or null if any part of it is missing or of
@@ -109,7 +119,13 @@ class TodaySummary {
       script: script,
       noVoice: voice,
       streak: streak,
+      pastStreak: switch (json['past']) {
+        [final int last, final int best] => (last: last, best: best),
+        _ => (last: 0, best: 0),
+      },
       newWords: fresh,
+      // Absent from a summary saved before letters were counted.
+      newLetters: json['letters'] is int ? json['letters'] as int : 0,
     );
   }
 

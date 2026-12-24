@@ -80,6 +80,51 @@ void main() {
     expect(state.deckById('hi-en-my-words'), isNotNull);
   });
 
+  testWidgets('a card the deck lists that no deck here has is told, with the '
+      'reason, and not counted (#2497)', (tester) async {
+    final text = (await _template()).replaceFirst('hi-0231', 'hi-9999');
+    final state = AppState.test(
+      deckLinks: _FakeLinks((uri) => LinkFetched(text)),
+    );
+    await state.load();
+    await _open(tester, state);
+    final l10n = l10nOf(tester);
+
+    await _fetch(tester, _link);
+    expect(find.text(l10n.importChecked), findsNothing);
+    expect(find.text(l10n.importLeftOut(1)), findsOneWidget);
+    expect(find.text(l10n.importLeftOutNotFound('hi-9999')), findsOneWidget);
+    expect(find.text(l10n.importDeckMeta(2, 'CC-BY-SA-4.0')), findsOneWidget);
+    expect(find.text(l10n.importAdd), findsOneWidget);
+  });
+
+  test('the check counts the cards the added deck then has, and says which '
+      'a deck taught from another language leaves out (#2497)', () async {
+    final template = await _template();
+    final french = template
+        .replaceFirst('hi-en-my-words', 'hi-fr-my-words')
+        .replaceFirst(
+          'code: en, iso639_3: eng, name: English',
+          'code: fr, iso639_3: fra, name: French',
+        );
+    for (final text in <String>[template, french]) {
+      final state = AppState.test();
+      addTearDown(state.dispose);
+      await state.load();
+      final check = state.checkDeck(text, 'my-words.yaml') as DeckAccepted;
+      expect(
+        check.leftOut,
+        text == template
+            ? isEmpty
+            : <LeftOutCard>[
+                (cardId: 'hi-0231', reason: LeftOutReason.noMeaning),
+              ],
+      );
+      await state.addDeck(check.deck, text);
+      expect(state.deckById(check.deck.id)!.cards, hasLength(check.cardCount));
+    }
+  });
+
   testWidgets('a deck added before offers Replace, not Add', (tester) async {
     final text = await _template();
     final state = AppState.test(

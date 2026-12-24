@@ -65,6 +65,21 @@ void main() {
     expect(ranked.map((s) => s.weakness), <double>[1, 0.5, 0]);
   });
 
+  test('two spellings of a tag are one tag, a card with both counted once', () {
+    final progress = MemoryProgress();
+    _known(progress, 'a');
+    _answer(progress, 'b', 1, 4);
+    _answer(progress, 'c', 1, 4);
+    final ranked = _strengths(progress, <String, List<String>>{
+      'a': <String>['place'],
+      'b': <String>['places'],
+      'c': <String>['place', 'places'],
+    }, now: _day(1));
+    expect(ranked.map((s) => (s.tag, s.known, s.taught)), <Object>[
+      ('place', 1, 3),
+    ]);
+  });
+
   test('a tag that was weak long ago and is known now is not weak', () {
     final progress = MemoryProgress();
     // Missed three days running, then right five times in a row.

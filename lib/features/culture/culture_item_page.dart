@@ -314,6 +314,7 @@ class _Practise extends StatelessWidget {
             <String>{...item.cardIds},
             language: language,
             revise: done,
+            title: l10n.cultureItemTitle(item.level.label),
           );
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,

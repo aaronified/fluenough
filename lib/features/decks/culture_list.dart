@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart' show AppState;
+import '../../app/course_download.dart';
 import '../../app/culture.dart';
 import '../../app/culture_list.dart';
 import '../../app/deck_catalog.dart' show DeckEntry;
@@ -14,6 +15,7 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../culture/culture_parts.dart' show cultureLanguage;
 import '../culture/culture_works.dart';
+import '../downloads/course_download_note.dart';
 import 'result_marks.dart';
 import 'search_tabs.dart' show ResultTab, ResultTabStrip, cultureTabPrefix;
 
@@ -162,6 +164,7 @@ class _CultureListState extends State<CultureList> {
         state.progress,
         state.settings,
         state.recommendationProgress,
+        ?state.deckDownloads,
       ]),
       builder: (context, _) {
         final sections = cultureSections(
@@ -176,12 +179,17 @@ class _CultureListState extends State<CultureList> {
             padding: const EdgeInsetsDirectional.symmetric(vertical: 32),
             child: Text(
               widget.query.trim().isEmpty && widget.filter.isEmpty
-                  ? l10n.decksCultureNone(
-                      l10n.languageNameOf(
-                        widget.language,
-                        cultureLanguage(state, widget.language).name,
-                      ),
-                    )
+                  ? state.shelvesToDownload(widget.language)
+                        ? deckToDownloadText(
+                            l10n,
+                            state.courseDownloadOf(widget.language),
+                          )
+                        : l10n.decksCultureNone(
+                            l10n.languageNameOf(
+                              widget.language,
+                              cultureLanguage(state, widget.language).name,
+                            ),
+                          )
                   : l10n.decksEmptySearch,
               textAlign: TextAlign.center,
               style: Theme.of(context).textTheme.bodyLarge!.copyWith(

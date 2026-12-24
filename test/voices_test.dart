@@ -34,6 +34,7 @@ import 'package:fluenough/features/drill/match_hear_toggle.dart';
 import 'package:fluenough/features/settings/speech_test_sheet.dart';
 import 'package:fluenough/features/settings/voices_page.dart';
 import 'package:fluenough/features/today/today_numbers.dart';
+import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/widgets/speaker.dart';
 import 'package:flutter/material.dart' hide Card;
 import 'package:flutter/services.dart';
@@ -1030,6 +1031,20 @@ void main() {
   });
 
   group('voice apps', () {
+    test('every app of the file is described in every app language', () {
+      for (final locale in AppLocalizations.supportedLocales) {
+        final l10n = lookupAppLocalizations(locale);
+        for (final app in _apps) {
+          final reason = '${app.id} in $locale';
+          expect(l10n.voiceAppNote(app.id), isNotEmpty, reason: reason);
+          expect(l10n.voiceAppVoices(app.id), isNotEmpty, reason: reason);
+          if (locale.languageCode != 'en') {
+            expect(l10n.voiceAppNote(app.id), isNot(app.note), reason: reason);
+          }
+        }
+      }
+    });
+
     testWidgets('a course lists every voice it uses, says the backup, suggests '
         'a download and lists the voice apps', (tester) async {
       _useTallPhone(tester);

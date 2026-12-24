@@ -26,6 +26,8 @@ import '../../ui/widgets/content_report.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/widgets/whole_words.dart';
+import '../../ui/widgets/word_and_meaning.dart';
 import 'deck_content.dart';
 import 'deck_facts.dart';
 import 'passage_preview.dart';
@@ -195,6 +197,9 @@ class _DeckDetailPageState extends State<DeckDetailPage> {
           tags: _tags,
         );
         final skills = deckSkills(entry, state.settings);
+        // A passage is learned through its questions, a lesson of its deck
+        // (ADR-0019).
+        final hasLesson = reading && state.lessonFor(learnRequest).isNotEmpty;
         final practiceCount = state
             .buildSession(DrillRequest.practice(entry.id, tags: _tags))
             .items
@@ -277,11 +282,16 @@ class _DeckDetailPageState extends State<DeckDetailPage> {
             onPractice: () => _practise(entry, skills),
             untaught: untaught,
             relearn: deckUntaught == 0 && words.isNotEmpty,
-            learnEnabled: words.isNotEmpty,
+            learnEnabled: reading ? hasLesson : words.isNotEmpty,
+            note: !reading || practiceCount > 0
+                ? null
+                : hasLesson
+                ? l10n.deckLearnPassageFirst
+                : l10n.topicNothingToDrill,
             // Learn runs the learn rule on the words in view not learned
             // yet; with none left to learn it is the walkthrough, a way to
             // look that records nothing.
-            onLearn: () => !reading && state.lessonFor(learnRequest).isNotEmpty
+            onLearn: () => state.lessonFor(learnRequest).isNotEmpty
                 ? AppNavigator.startDrill(context, learnRequest)
                 : AppNavigator.openWalkthrough(context, <String>[
                     entry.id,
@@ -486,48 +496,38 @@ class _WordRow extends StatelessWidget {
             decoration: BoxDecoration(
               border: Border(top: BorderSide(color: scheme.outlineVariant)),
             ),
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: <Widget>[
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: <Widget>[
-                      TargetText(
-                        card.target,
-                        language: language,
-                        fontSize: 20,
-                        fontWeight: FontWeight.w500,
-                        textAlign: TextAlign.start,
-                        card: card,
-                      ),
-                      if (reading != null)
-                        ReadingText(
-                          reading,
-                          swapped: lines.swapped,
-                          style: theme.textTheme.bodySmall!.copyWith(
-                            color: scheme.onSurfaceVariant,
-                          ),
-                        ),
-                    ],
+            child: WordAndMeaning(
+              word: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  TargetText(
+                    card.target,
+                    language: language,
+                    fontSize: 20,
+                    fontWeight: FontWeight.w500,
+                    textAlign: listTextAlign(context),
+                    card: card,
                   ),
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    spacing: 4,
-                    children: <Widget>[
-                      Text(
-                        card.native,
-                        textAlign: TextAlign.start,
-                        style: theme.textTheme.bodyMedium,
+                  if (reading != null)
+                    ReadingText(
+                      reading,
+                      swapped: lines.swapped,
+                      style: theme.textTheme.bodySmall!.copyWith(
+                        color: scheme.onSurfaceVariant,
                       ),
-                      MasteryChip(mastery: mastery, untaught: untaught),
-                    ],
+                    ),
+                ],
+              ),
+              meaning: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                spacing: 4,
+                children: <Widget>[
+                  WholeWords(
+                    child: Text(card.native, style: theme.textTheme.bodyMedium),
                   ),
-                ),
-              ],
+                  MasteryChip(mastery: mastery, untaught: untaught),
+                ],
+              ),
             ),
           ),
         ),
@@ -546,6 +546,7 @@ class _ActionBar extends StatelessWidget {
     required this.relearn,
     required this.learnEnabled,
     required this.onLearn,
+    this.note,
   });
 
   final bool practiceEnabled;
@@ -558,6 +559,9 @@ class _ActionBar extends StatelessWidget {
 
   /// Learn and Relearn walk the words in view, card by card.
   final VoidCallback onLearn;
+
+  /// A line under the buttons saying what opens one that is off (#2490).
+  final String? note;
 
   @override
   Widget build(BuildContext context) {
@@ -579,22 +583,38 @@ class _ActionBar extends StatelessWidget {
         onPressed: learnEnabled ? onLearn : null,
       ),
     );
-    return BottomActions(
-      child: Row(
-        spacing: 12,
-        children: <Widget>[
-          Expanded(
-            flex: 2,
-            child: FilledButton.tonal(
-              style: style,
-              onPressed: practiceEnabled ? onPractice : null,
-              child: Text(l10n.deckPractice),
-            ),
+    final buttons = Row(
+      spacing: 12,
+      children: <Widget>[
+        Expanded(
+          flex: 2,
+          child: FilledButton.tonal(
+            style: style,
+            onPressed: practiceEnabled ? onPractice : null,
+            child: Text(l10n.deckPractice),
           ),
-          // Learn gets the larger share, so "Relearn" is never cut off at 1.4x.
-          Expanded(flex: 3, child: learn),
-        ],
-      ),
+        ),
+        // Learn gets the larger share, so "Relearn" is never cut off at 1.4x.
+        Expanded(flex: 3, child: learn),
+      ],
+    );
+    final line = note;
+    return BottomActions(
+      child: line == null
+          ? buttons
+          : Column(
+              mainAxisSize: MainAxisSize.min,
+              children: <Widget>[
+                buttons,
+                const SizedBox(height: 6),
+                Text(
+                  line,
+                  textAlign: TextAlign.center,
+                  style: Theme.of(context).textTheme.bodySmall!
+                      .copyWith(color: scheme.onSurfaceVariant),
+                ),
+              ],
+            ),
     );
   }
 }

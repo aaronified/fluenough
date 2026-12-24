@@ -4,13 +4,12 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../core/decks/font_check.dart';
 import '../../core/decks/script_fonts.dart';
-import '../../core/models/aksharas.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../card_text_scale.dart';
 import '../theme.dart';
-import 'drill_frame.dart';
 import 'sign_image.dart';
+import 'whole_words.dart';
 
 /// Deck content in the deck's language: a card's target, a lemma, a leech.
 ///
@@ -31,16 +30,15 @@ import 'sign_image.dart';
 ///   the script. Until then, or without one, the phone's own font.
 ///
 /// Text in a drill follows the learner's card text size, live:
-/// [TargetText.hero] sizes it as the design does — 96, 64 or 48 by length —
-/// and [TargetText.card] from a size it is given, both times the scale.
+/// [TargetText.hero] sizes it as the design does (96, 64 or 48 by length, a
+/// phrase or a sentence smaller), and [TargetText.card] from a size it is
+/// given, both times the scale.
 /// Elsewhere, as in lists and menus, a plain [TargetText] keeps its size.
 ///
-/// On a drill card, a long word in a script that needs a reading breaks
-/// across lines only between its aksharas, never inside one (owner,
-/// 2026-10-16, #515: "Break between syllables"): [breakableWord] gives the
-/// line breaker those places and no others. A screen reader reads the word
-/// as written. A long word in a joined script, such as Urdu, is never
-/// broken: it shrinks until it fits the line ("Shrink Urdu instead").
+/// A word is never broken across lines (#2459): lines break between words, and
+/// a text whose longest word is wider than its line is drawn smaller until the
+/// word fits ([WholeWords]). A word of a script written without spaces, as
+/// Japanese is, is kept on one line in the same way.
 class TargetText extends StatelessWidget {
   const TargetText(
     this.text, {
@@ -279,45 +277,33 @@ class TargetText extends StatelessWidget {
 
   Widget _text(
     BuildContext context,
-    double base,
+    double size,
     String? family,
     List<String>? fallback,
   ) {
-    var size = base;
-    var shown = text;
-    if (_sizing != _Sizing.fixed && _isOneWord) {
-      final room = MediaQuery.sizeOf(context).width - _cardMargins;
-      final width = _width(context, size, family, fallback);
-      if (width > room) {
-        if (hasAksharas(text)) {
-          shown = breakableWord(text);
-        } else if (isJoinedScript(text)) {
-          // Shrunk to fit, a hair under, so that rounding never wraps it.
-          size = size * room / width * 0.98;
-        }
-      }
-    }
-    return Text(
-      shown,
-      semanticsLabel: shown == text ? null : text,
-      textAlign: textAlign,
-      textDirection: language.rightToLeft
-          ? TextDirection.rtl
-          : TextDirection.ltr,
-      locale: targetLocale(language),
-      style: TextStyle(
-        fontSize: size,
-        fontWeight: _styleWeight(family, fontWeight),
-        fontFamily: family,
-        fontFamilyFallback: fallback,
-        fontVariations: _variations(family, fontWeight),
-        color: color,
-        height: language.rightToLeft
-            ? TargetSizes.rtlHeight
-            : TargetSizes.ltrHeight,
-        leadingDistribution: language.rightToLeft
-            ? TextLeadingDistribution.even
-            : null,
+    return WholeWords(
+      oneLine: wordOnOneLine(text, least: _sizing == _Sizing.fixed ? 0.6 : 0.4),
+      child: Text(
+        text,
+        textAlign: textAlign,
+        textDirection: language.rightToLeft
+            ? TextDirection.rtl
+            : TextDirection.ltr,
+        locale: targetLocale(language),
+        style: TextStyle(
+          fontSize: size,
+          fontWeight: _styleWeight(family, fontWeight),
+          fontFamily: family,
+          fontFamilyFallback: fallback,
+          fontVariations: _variations(family, fontWeight),
+          color: color,
+          height: language.rightToLeft
+              ? TargetSizes.rtlHeight
+              : TargetSizes.ltrHeight,
+          leadingDistribution: language.rightToLeft
+              ? TextLeadingDistribution.even
+              : null,
+        ),
       ),
     );
   }
@@ -335,47 +321,18 @@ class TargetText extends StatelessWidget {
   /// the engine adds no synthetic bold on top of [_variations]' own.
   static FontWeight _styleWeight(String? family, FontWeight weight) =>
       family == null ? weight : FontWeight.normal;
-
-  /// Whether [text] is one word: a longer text breaks between its words.
-  bool get _isOneWord => !text.contains(RegExp(r'\s'));
-
-  /// How wide [text] is on one line at [size], scaled as the screen scales
-  /// text.
-  double _width(
-    BuildContext context,
-    double size,
-    String? family,
-    List<String>? fallback,
-  ) {
-    final painter = TextPainter(
-      text: TextSpan(
-        text: text,
-        style: TextStyle(
-          fontSize: size,
-          fontWeight: _styleWeight(family, fontWeight),
-          fontFamily: family,
-          fontFamilyFallback: fallback,
-          fontVariations: _variations(family, fontWeight),
-        ),
-        locale: targetLocale(language),
-      ),
-      textDirection: language.rightToLeft
-          ? TextDirection.rtl
-          : TextDirection.ltr,
-      textScaler: MediaQuery.textScalerOf(context),
-      maxLines: 1,
-    )..layout();
-    final width = painter.width;
-    painter.dispose();
-    return width;
-  }
-
-  /// The drill page's margins and the card's padding, both sides
-  /// ([DrillFrame]).
-  static const double _cardMargins = 2 * (16 + 20);
 }
 
 enum _Sizing { fixed, hero, card }
+
+/// The alignment of a deck's words in a list, down the edge the interface
+/// starts at: a word written from the other side, such as an Urdu word in an
+/// English app, begins at the same edge as every other row, however long it
+/// is (#2467). [TextAlign.start] would follow the word's own direction.
+TextAlign listTextAlign(BuildContext context) =>
+    Directionality.of(context) == TextDirection.rtl
+    ? TextAlign.right
+    : TextAlign.left;
 
 /// [card]'s word as [TargetText] shows it to this learner, in the script they
 /// learn and that script's language, for interface text that quotes it: a

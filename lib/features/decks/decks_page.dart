@@ -5,17 +5,21 @@ import 'package:flutter/rendering.dart' show RenderAbstractViewport;
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
-import '../../app/culture_list.dart' show CultureListSection;
+import '../../app/culture_list.dart';
 import '../../app/deck_catalog.dart';
+import '../../app/features.dart';
 import '../../app/routes.dart';
 import '../../core/data/spoken_languages.dart' show SpokenLanguage;
 import '../../core/models/deck.dart';
 import '../../core/search/query.dart';
+import '../../core/search/search_items.dart' show ResultKind;
+import '../downloads/course_download_note.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/deck_tile.dart';
 import '../../ui/widgets/grouped_list.dart';
+import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/language_bar.dart';
 import '../../ui/widgets/language_glyph.dart';
 import '../../ui/widgets/page_parts.dart';
@@ -29,6 +33,7 @@ import 'number_practice_tile.dart';
 import 'path_model.dart';
 import 'path_view.dart';
 import 'script_offers.dart';
+import 'search_item_rows.dart' show spokenFor;
 import 'search_tabs.dart';
 import 'skipped_script_section.dart';
 import 'unit_search.dart';
@@ -64,6 +69,18 @@ class DecksPage extends StatefulWidget {
 /// and a gap (#466, #475).
 const double fabClearance = kFloatingActionButtonMargin + 40 + 40;
 
+/// A value of a token, as the menu offers it.
+class _TokenValue {
+  const _TokenValue(this.value, this.label, {this.line, this.incoming});
+
+  final String value;
+  final String label;
+  final String? line;
+
+  /// The feature it waits for, when nothing can be found by it yet.
+  final Feature? incoming;
+}
+
 class _DecksPageState extends State<DecksPage> {
   late final TextEditingController _search = TextEditingController(
     text: widget.initialQuery ?? '',
@@ -83,6 +100,11 @@ class _DecksPageState extends State<DecksPage> {
   /// The token chips the bar holds (#527): typed as `kind:grammar ` or
   /// picked from the menu, each with its value.
   final Map<SearchToken, String> _chips = <SearchToken, String>{};
+
+  /// The type of result chosen under "Find by type" (#2445), a search kind of
+  /// the sections file: everything of that type is listed, and what is typed
+  /// looks in it alone. Never beside a token chip.
+  String? _type;
 
   /// The chip whose value is being changed, its menu open.
   SearchToken? _editing;
@@ -124,6 +146,7 @@ class _DecksPageState extends State<DecksPage> {
     }
     _search.clear();
     _chips.clear();
+    _type = null;
     _sync();
   }
 
@@ -206,7 +229,7 @@ class _DecksPageState extends State<DecksPage> {
   /// learner folded it (#465).
   void _toUpNext({bool animate = true}) {
     // Never into a path that is not on screen, as the results are.
-    if (!mounted || _search.text.isNotEmpty || _chips.isNotEmpty) return;
+    if (!mounted || _holding) return;
     if (_currentLevel case (final language, final level)) {
       final settings = AppScope.read(context).settings;
       if (settings.isLevelCollapsed(language, level)) {
@@ -268,12 +291,18 @@ class _DecksPageState extends State<DecksPage> {
     themes: <String>[for (final theme in state.themes) theme.id],
   );
 
+  /// Whether the bar holds a chip.
+  bool get _narrowed => _chips.isNotEmpty || _type != null;
+
+  /// Whether the bar holds anything, a token without a value included.
+  bool get _holding => _search.text.isNotEmpty || _narrowed;
+
   /// Whether there is anything to search for: text, or a chip.
   bool _isSearching(AppState state) =>
-      _parse(state).text.isNotEmpty || _chips.isNotEmpty;
+      _parse(state).text.isNotEmpty || _narrowed;
 
-  /// Whether the search is open: focused, or holding a search.
-  bool _isOpen(AppState state) => _focus.hasFocus || _isSearching(state);
+  /// Whether the search is open: focused, or holding anything to clear.
+  bool get _isOpen => _focus.hasFocus || _holding;
 
   /// The bar's text changed: a token typed whole, with a space after it,
   /// becomes a chip.
@@ -285,6 +314,7 @@ class _DecksPageState extends State<DecksPage> {
     );
     if (parsed.chips.isNotEmpty) {
       _chips.addAll(parsed.chips);
+      _type = null;
       final pending = parsed.pending == null
           ? ''
           : '${parsed.pending!.key}:${parsed.pendingPrefix}';
@@ -314,6 +344,51 @@ class _DecksPageState extends State<DecksPage> {
     setState(() {});
   }
 
+  /// Enter: the search is run as it stands. A token at the end of the text
+  /// becomes its chip without a space after it (#2446), one whose value is only
+  /// begun takes the one value of its menu that fits, and anything else is
+  /// searched for as text, so that there is always an answer.
+  void _onSubmitted(String value) {
+    final state = AppScope.read(context);
+    final parsed = _parse(state);
+    if (parsed.pending case final token?) {
+      final values = parsed.pendingPrefix.isEmpty
+          ? const <_TokenValue>[]
+          : _valuesFor(
+              AppLocalizations.of(context)!,
+              state,
+              token,
+              state.shownLanguage,
+              parsed.pendingPrefix,
+            ).where((v) => v.incoming == null).toList();
+      final whole = values.any((v) => v.value == parsed.pendingPrefix);
+      if (values.length == 1 && !whole) {
+        _pick(token, values.single.value, parsed);
+      } else {
+        _search.text = '$value ';
+        _onChanged(_search.text);
+      }
+    }
+    if (_parse(state).text.isNotEmpty) {
+      SearchSession.of(state).remember(_search.text);
+    }
+    setState(_sync);
+  }
+
+  /// A type tapped under "Find by type": its chip in the bar, and everything of
+  /// that type listed. Words are the ones `kind:words` lists.
+  void _findType(String kind) {
+    _chips.clear();
+    _editing = null;
+    if (kind == ResultKind.cards) {
+      _type = null;
+      _chips[SearchToken.kind] = SearchKind.words.slug;
+    } else {
+      _type = kind;
+    }
+    _setText('');
+  }
+
   void _setText(String text) {
     _search.value = TextEditingValue(
       text: text,
@@ -327,6 +402,7 @@ class _DecksPageState extends State<DecksPage> {
   /// A value picked for [token]: its chip, in place of what was typed.
   void _pick(SearchToken token, String value, ParsedSearch parsed) {
     _chips[token] = value;
+    _type = null;
     _editing = null;
     _setText(parsed.text);
   }
@@ -335,8 +411,9 @@ class _DecksPageState extends State<DecksPage> {
   /// on the empty bar closes the search (owner, 2026-10-16: "Clear, then
   /// close").
   void _clearOrClose(AppState state) {
-    if (_search.text.isNotEmpty || _chips.isNotEmpty) {
+    if (_holding) {
       _chips.clear();
+      _type = null;
       _editing = null;
       _search.clear();
       _sync();
@@ -348,6 +425,7 @@ class _DecksPageState extends State<DecksPage> {
 
   void _close() {
     _chips.clear();
+    _type = null;
     _editing = null;
     _search.clear();
     _focus.unfocus();
@@ -386,6 +464,7 @@ class _DecksPageState extends State<DecksPage> {
   /// A kind chip on a result was tapped: the search narrows to that kind.
   void _narrowTo(SearchKind kind) => setState(() {
     _chips[SearchToken.kind] = kind.slug;
+    _type = null;
     _editing = null;
   });
 
@@ -415,29 +494,99 @@ class _DecksPageState extends State<DecksPage> {
             tokenValueLabel(l10n, token, value, themeNames: names),
           ),
           editing: _editing,
+          typeLabel: switch (_type) {
+            final type? => searchKindName(
+              l10n,
+              state.catalogOf(state.shownLanguage ?? '').sections,
+              spokenFor(context, state),
+              type,
+            ),
+            null => null,
+          },
           onChanged: _onChanged,
+          onSubmitted: _onSubmitted,
           onChipTap: (token) =>
               setState(() => _editing = _editing == token ? null : token),
           onChipRemove: (token) => setState(() {
             _chips.remove(token);
             if (_editing == token) _editing = null;
           }),
+          onTypeRemove: () => setState(() => _type = null),
           onBackspaceEmpty: () => setState(() {
+            _type = null;
             final last = _chips.keys.toList()
               ..sort((a, b) => b.index.compareTo(a.index));
             if (last.isNotEmpty) _chips.remove(last.first);
           }),
-          showEnd: _isOpen(state),
-          endTooltip: _search.text.isNotEmpty || _chips.isNotEmpty
-              ? l10n.decksSearchClear
-              : l10n.decksSearchClose,
-          endLabel: _search.text.isNotEmpty || _chips.isNotEmpty
+          showEnd: _isOpen,
+          endTooltip: _holding ? l10n.decksSearchClear : l10n.decksSearchClose,
+          endLabel: _holding
               ? l10n.decksSearchClearLabel
               : l10n.decksSearchCloseLabel,
           onEnd: () => _clearOrClose(state),
         ),
       ),
     );
+  }
+
+  /// The values the menu offers for [token] in the course of [code], those that
+  /// start with [prefix]. A kind the course has nothing of is left out (#2450);
+  /// a book, a film or a song, which the end of the path shows as incoming, is
+  /// shown as incoming here too (ADR-0008).
+  List<_TokenValue> _valuesFor(
+    AppLocalizations l10n,
+    AppState state,
+    SearchToken token,
+    String? code,
+    String prefix,
+  ) {
+    final values = switch (token) {
+      SearchToken.kind => <_TokenValue>[
+        for (final k in SearchKind.values)
+          if (code == null || searchKindsOf(state, code).contains(k))
+            _TokenValue(
+              k.slug,
+              searchKindLabel(l10n, k),
+              line: kindLine(l10n, k),
+            ),
+        for (final slug in cultureKindSlugs)
+          if (code != null && state.cultureKindsIn(code).contains(slug))
+            _TokenValue(slug, cultureKindLabel(l10n, slug))
+          else if (beyondCourseKinds.contains(slug) &&
+              isIncoming(context, Feature.beyondCourse))
+            _TokenValue(
+              slug,
+              cultureKindLabel(l10n, slug),
+              incoming: Feature.beyondCourse,
+            ),
+      ],
+      SearchToken.status => <_TokenValue>[
+        for (final s in const <CardStatus>[
+          CardStatus.notLearnt,
+          CardStatus.learning,
+          CardStatus.learnt,
+          CardStatus.forgetting,
+          CardStatus.struggling,
+          CardStatus.setAside,
+        ])
+          _TokenValue(s.slug, statusLabel(l10n, s), line: statusLine(l10n, s)),
+        for (final slug in cultureStatusSlugs)
+          _TokenValue(slug, cultureStatusLabel(l10n, slug)),
+      ],
+      SearchToken.theme => <_TokenValue>[
+        if (code != null)
+          for (final theme in courseThemes(state, code))
+            _TokenValue(theme.id, theme.name),
+      ],
+      SearchToken.creator || SearchToken.year => const <_TokenValue>[],
+    };
+    final typed = prefix.toLowerCase();
+    return <_TokenValue>[
+      for (final v in values)
+        if (v.value.startsWith(typed) ||
+            v.label.toLowerCase().startsWith(typed))
+          v,
+    ];
   }
 
   /// The menu under the bar: the tokens on an empty, focused bar, or a
@@ -456,52 +605,19 @@ class _DecksPageState extends State<DecksPage> {
       final prefix = parsed.pending == null
           ? ''
           : parsed.pendingPrefix.toLowerCase();
-      final items = <(String, String, String?)>[
-        // (value, label, line)
-        ...switch (token) {
-          SearchToken.kind => <(String, String, String?)>[
-            for (final k in SearchKind.values)
-              (k.slug, searchKindLabel(l10n, k), kindLine(l10n, k)),
-            for (final slug in cultureKindSlugs)
-              (slug, cultureKindLabel(l10n, slug), null),
-          ],
-          SearchToken.status => <(String, String, String?)>[
-            for (final s in const <CardStatus>[
-              CardStatus.notLearnt,
-              CardStatus.learning,
-              CardStatus.learnt,
-              CardStatus.forgetting,
-              CardStatus.struggling,
-              CardStatus.setAside,
-            ])
-              (s.slug, statusLabel(l10n, s), statusLine(l10n, s)),
-            for (final slug in cultureStatusSlugs)
-              (slug, cultureStatusLabel(l10n, slug), null),
-          ],
-          SearchToken.theme => <(String, String, String?)>[
-            if (code != null)
-              for (final theme in courseThemes(state, code))
-                (theme.id, theme.name, null),
-          ],
-          SearchToken.creator ||
-          SearchToken.year => <(String, String, String?)>[],
-        },
-      ];
       return SearchMenu(
         items: <SearchMenuItem>[
-          for (final (value, label, line) in items)
-            if (prefix.isEmpty ||
-                value.startsWith(prefix) ||
-                label.toLowerCase().startsWith(prefix))
-              SearchMenuItem(
-                title: label,
-                line: line,
-                onTap: () => _pick(token, value, parsed),
-              ),
+          for (final v in _valuesFor(l10n, state, token, code, prefix))
+            SearchMenuItem(
+              title: v.label,
+              line: v.line,
+              incoming: v.incoming,
+              onTap: () => _pick(token, v.value, parsed),
+            ),
         ],
       );
     }
-    if (_focus.hasFocus && _chips.isEmpty && _search.text.trim().isEmpty) {
+    if (_focus.hasFocus && !_narrowed && _search.text.trim().isEmpty) {
       return SearchMenu(
         header: l10n.searchTokensHeader,
         items: <SearchMenuItem>[
@@ -544,7 +660,7 @@ class _DecksPageState extends State<DecksPage> {
     final code = state.shownLanguage;
     final ready = state.contentStatus == CatalogStatus.ready && code != null;
     // The buttons give way while the search is open (#527).
-    final open = _isOpen(state);
+    final open = _isOpen;
 
     return PopScope(
       // Back closes an open search at once, typed or not.
@@ -554,13 +670,15 @@ class _DecksPageState extends State<DecksPage> {
       },
       child: Scaffold(
         floatingActionButtonLocation: FloatingActionButtonLocation.endFloat,
-        floatingActionButton: open || !ready || _cultureShown(code)
+        floatingActionButton:
+            open || !ready || _cultureShown(code) || !state.hasLessons(code)
             ? null
             : _WhereIAmButton(label: l10n.decksWhereIAm, onPressed: _toUpNext),
         body: SafeArea(
           bottom: false,
           child: LanguageBarFrame(
             screen: LanguageBarScreen.decks,
+            below: CourseDownloadNote(language: code),
             child: _body(context, state, languages, code),
           ),
         ),
@@ -640,8 +758,8 @@ class _DecksPageState extends State<DecksPage> {
           _applied,
           themes: <String>[for (final theme in state.themes) theme.id],
         );
-        final searching = parsed.text.isNotEmpty || _chips.isNotEmpty;
-        final open = _focus.hasFocus || searching;
+        final searching = parsed.text.isNotEmpty || _narrowed;
+        final open = _isOpen;
         // The path may sit scrolled to the unit up next, the bar partly under
         // the language bar: opening the search brings the bar, its end
         // button and its menu back into view, and a bar already in view
@@ -691,6 +809,7 @@ class _DecksPageState extends State<DecksPage> {
         final cultureSecs =
             code != null &&
                 searching &&
+                _type == null &&
                 !hasDeckChip &&
                 (applied.text.isNotEmpty || hasCultureChip)
             ? cultureSections(state, l10n, code, applied.text, filter: filter)
@@ -712,7 +831,7 @@ class _DecksPageState extends State<DecksPage> {
             code != null &&
             outcome.chips.isEmpty &&
             outcome.foreign == null &&
-            outcome.parsed.text.isNotEmpty;
+            (outcome.parsed.text.isNotEmpty || _type != null);
         final menu = _menu(l10n, state, parsed, code);
         // The path stays under the search while nothing is typed, darkened.
         final dim = open && !searching ? 0.5 : 1.0;
@@ -771,9 +890,13 @@ class _DecksPageState extends State<DecksPage> {
                           ?menu,
                           if (outcome == null &&
                               _focus.hasFocus &&
-                              _chips.isEmpty &&
+                              !_narrowed &&
                               _search.text.trim().isEmpty)
-                            SearchStartHints(key: _hints, onSearch: _setText),
+                            SearchStartHints(
+                              key: _hints,
+                              onSearch: _setText,
+                              onType: _findType,
+                            ),
                           if (outcome != null) ...<Widget>[
                             if (outcome.foreign case final script?)
                               ScriptOffers(
@@ -783,6 +906,7 @@ class _DecksPageState extends State<DecksPage> {
                               ),
                             if (parsed.pending == null &&
                                 _editing == null &&
+                                _type == null &&
                                 applied.text.isNotEmpty &&
                                 outcome.foreign == null)
                               SuggestionRows(
@@ -810,7 +934,10 @@ class _DecksPageState extends State<DecksPage> {
                                 child: CourseCard(
                                   view: view,
                                   glyph: languageGlyph(view.language, state),
-                                  hours: courseHours(state, code!),
+                                  hours: (
+                                    spent: courseHours(state, code!).spent,
+                                    left: hoursLeftToB1(state, code),
+                                  ),
                                   onCulture: () => _toggleCulture(code),
                                   cultureShown: cultureMode,
                                 ),
@@ -828,6 +955,7 @@ class _DecksPageState extends State<DecksPage> {
                           outcome: outcome,
                           query: _search.text,
                           language: code,
+                          type: _type,
                           onSearch: _setText,
                           extraTabs: cultureTabs(l10n, cultureSecs),
                           extraContent: (context, kind) => CultureRows(
@@ -886,6 +1014,24 @@ class _DecksPageState extends State<DecksPage> {
                           opacity: dim,
                           sliver: SliverToBoxAdapter(
                             child: CultureList(language: code, query: ''),
+                          ),
+                        ),
+                      ),
+                    // A course with nothing to learn says so rather than
+                    // show a blank page (#2406).
+                    if (!open && !cultureMode && view == null)
+                      SliverToBoxAdapter(
+                        child: Padding(
+                          padding: const EdgeInsetsDirectional.symmetric(
+                            vertical: 32,
+                          ),
+                          child: NoLessonsText(
+                            language: code!,
+                            builder: (context, text) => EmptyState(
+                              icon: Icons.hourglass_empty,
+                              title: l10n.todayNoLessons,
+                              body: text,
+                            ),
                           ),
                         ),
                       ),

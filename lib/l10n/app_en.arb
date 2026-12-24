@@ -797,13 +797,23 @@
       }
     }
   },
-  "todayNewWords": "{count, plural, =0{No new words yet today} =1{1 new word today} other{{count} new words today}}",
+  "todayNewWords": "{count, plural, =0{No new cards yet today} =1{1 new card today} other{{count} new cards today}}",
   "@todayNewWords": {
-    "description": "Under the streak: the words taught today in lessons.",
+    "description": "Under the streak on Today: how many cards were taught for the first time today: words, phrases and forms alike, so it is not the count of words on Progress. Letters are counted apart (todayNewLetters).",
     "placeholders": {
       "count": {
         "type": "int",
         "example": "9"
+      }
+    }
+  },
+  "todayNewLetters": "{count, plural, =1{1 new letter today} other{{count} new letters today}}",
+  "@todayNewLetters": {
+    "description": "Under the streak: how many letters of a script were learnt today, beside or in place of the count of new cards (todayNewWords).",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
       }
     }
   },
@@ -818,6 +828,24 @@
       "count": {
         "type": "int",
         "example": "12"
+      }
+    }
+  },
+  "todayStreakEnded": "{count, plural, =1{Last streak: 1 day} other{Last streak: {count} days}}",
+  "@todayStreakEnded": {
+    "description": "On Today after a break: how long the streak that ended was.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayStreakRestart": "{count, plural, =1{Your best is 1 day. Start a new one today.} other{Your best is {count} days. Start a new one today.}}",
+  "@todayStreakRestart": {
+    "description": "Under the last streak on Today: the longest streak so far, and an invitation to start a new one. No pressure and no blame.",
+    "placeholders": {
+      "count": {
+        "type": "int"
       }
     }
   },
@@ -861,9 +889,21 @@
       }
     }
   },
+  "todayNoLessons": "No lessons yet",
+  "@todayNoLessons": {
+    "description": "In the ring on Today, and as the title of the Decks tab, for a course that has nothing to learn yet. Short: it must fit a round button."
+  },
+  "todayNoLessonsBody": "This course has nothing to learn yet.",
+  "@todayNoLessonsBody": {
+    "description": "Under todayNoLessons: what that means."
+  },
   "summaryAllCaughtUp": "All caught up: nothing is worth reviewing yet, and today’s new words are done.",
   "@summaryAllCaughtUp": {
     "description": "On the summary, in place of Keep going, when there is nothing left worth doing today: no card is close enough to due to be worth an early review, and the day's new words are all taught."
+  },
+  "summaryEnoughToday": "That’s enough for today. For more, tap a skill on Today.",
+  "@summaryEnoughToday": {
+    "description": "On the summary, in place of Keep going, when the day has nothing more to serve but the skill tiles on Today still count some words waiting. \"a skill\" is one of those tiles."
   },
   "summaryKeepGoing": "Keep going",
   "@summaryKeepGoing": {
@@ -1031,9 +1071,9 @@
   "@situationsEditReorder": {
     "description": "The one instruction in the situations editor, under On Today: a long press then a drag moves a tile to another place in the order."
   },
-  "situationsEditReset": "Reset to defaults",
+  "situationsEditReset": "Reset",
   "@situationsEditReset": {
-    "description": "Button in the situations editor: goes back to the situations each language starts with."
+    "description": "A button beside Cancel and Done in Choose situations: puts back the situations the app shows at first. Keep it to one short word: the three buttons share one row."
   },
   "situationsEditShown": "{title}, on Today, place {position}",
   "@situationsEditShown": {
@@ -1069,6 +1109,10 @@
       }
     }
   },
+  "situationsEditNoRoom": "Remove one first to add another.",
+  "@situationsEditNoRoom": {
+    "description": "Shown over the buttons of Choose situations when a situation is tapped while Today already has six."
+  },
   "situationsEditEarlier": "Move earlier",
   "@situationsEditEarlier": {
     "description": "Screen reader action on a chosen situation's tile in the editor: moves it one place earlier in the order, instead of dragging."
@@ -1081,9 +1125,9 @@
   "@todaySituationsTitle": {
     "description": "The Situations card on Today, under the buttons (#724)."
   },
-  "situationsOffline": "Offline",
+  "situationsOffline": "Works offline",
   "@situationsOffline": {
-    "description": "The small mark beside Situations on Today: every sheet works without a connection."
+    "description": "Beside the Situations heading on Today, with a tick: the situations are on the phone and work with no internet. Not that the app is offline now."
   },
   "situationTaxi": "Taxi",
   "@situationTaxi": {
@@ -1153,6 +1197,22 @@
         "type": "String"
       }
     }
+  },
+  "situationsNeedOneOf": "Add {first} or {second} to use these",
+  "@situationsNeedOneOf": {
+    "description": "On Today with no language being learnt that can have situations: two languages to add, and the same when a situation is tapped.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "situationsNeedAny": "Add a language to use these",
+  "@situationsNeedAny": {
+    "description": "On Today with no language being learnt that can have situations, when no language can be named."
   },
   "situationNewCount": "{count} new",
   "@situationNewCount": {
@@ -1642,6 +1702,54 @@
       }
     }
   },
+  "pathUnitWordsLearnt": "{learnt}/{total} words learnt",
+  "@pathUnitWordsLearnt": {
+    "description": "On a unit's tile on the path and in search: how many of its words have been learnt (taught at least once) out of all of them, phrasebook words included. The unit's own page shows the same count.",
+    "placeholders": {
+      "learnt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "pathUnitSentences": "{learnt}/{total} sentences learnt",
+  "@pathUnitSentences": {
+    "description": "On a unit's tile on the path and in search: how many of its sentences and phrases have been learnt (taught at least once) out of all of them.",
+    "placeholders": {
+      "learnt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "pathUnitLetters": "Script · {learnt}/{total} letters learnt",
+  "@pathUnitLetters": {
+    "description": "On the tile of a unit that teaches a script: how many of its letters have been learnt out of all of them.",
+    "placeholders": {
+      "learnt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "pathUnitCharacters": "Script · {learnt}/{total} characters learnt",
+  "@pathUnitCharacters": {
+    "description": "On the tile of a unit of Chinese characters: how many of them have been learnt out of all of them.",
+    "placeholders": {
+      "learnt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "pathUnitRules": "{count, plural, =1{1 rule} other{{count} rules}}",
   "@pathUnitRules": {
     "description": "Part of a unit's line: how many grammar rules (tables) it teaches.",
@@ -1649,30 +1757,6 @@
       "count": {
         "type": "int",
         "example": "2"
-      }
-    }
-  },
-  "pathUnitSentences": "{open}/{total} sentences",
-  "@pathUnitSentences": {
-    "description": "Part of a unit's line: how many of its sentences are open, out of all of them.",
-    "placeholders": {
-      "open": {
-        "type": "int",
-        "example": "1"
-      },
-      "total": {
-        "type": "int",
-        "example": "11"
-      }
-    }
-  },
-  "pathUnitLetters": "Script · {count, plural, =1{1 letter} other{{count} letters}}",
-  "@pathUnitLetters": {
-    "description": "A script unit's line on the path: how many letters it teaches.",
-    "placeholders": {
-      "count": {
-        "type": "int",
-        "example": "62"
       }
     }
   },
@@ -1718,6 +1802,18 @@
   "@pathUnitAhead": {
     "description": "What a screen reader hears of a unit on the path after the one the learner is on."
   },
+  "pathUnitInProgress": "In progress",
+  "@pathUnitInProgress": {
+    "description": "The status of a unit after the one up next on the path, of which some words have been learnt."
+  },
+  "pathUnitOff": "Switched off",
+  "@pathUnitOff": {
+    "description": "The status of a unit on the path that the learner switched off, as culture units are when Culture is off for the language. It counts neither as done nor as to do."
+  },
+  "pathUnitViewOnly": "Only to read",
+  "@pathUnitViewOnly": {
+    "description": "The status of a unit on the path whose cards can only be read: there is nothing to practise in it."
+  },
   "pathUnitSemantics": "{title}, unit {number}, {status}. {meta}",
   "@pathUnitSemantics": {
     "description": "What a screen reader hears for a unit on the path: its name, its number, where it stands (Done, Up next, Not started) and its line.",
@@ -1754,6 +1850,14 @@
       }
     }
   },
+  "pathDownloading": "Downloading",
+  "@pathDownloading": {
+    "description": "Under a unit of the path, or a situation, whose decks are still downloading."
+  },
+  "pathNotDownloaded": "Not downloaded yet",
+  "@pathNotDownloaded": {
+    "description": "Under a unit of the path, or a situation, that is written but whose decks are not on the device, as their download stopped."
+  },
   "pathFirstDeck": "First deck finished",
   "@pathFirstDeck": {
     "description": "A milestone on the path: every word of one deck learned."
@@ -1762,13 +1866,12 @@
   "@pathFirstDeckToGo": {
     "description": "Under the first-deck milestone before it is earned: how to earn it."
   },
-  "pathWordsLearned": "{count} words learned",
-  "@pathWordsLearned": {
-    "description": "A milestone on the path: this many of the course's words learned.",
+  "pathWordsKnown": "{count} words known",
+  "@pathWordsKnown": {
+    "description": "A milestone on the path: this many words of the course are known, as the achievements count them (phrases, letters and words placed by a level check are left out).",
     "placeholders": {
       "count": {
-        "type": "int",
-        "example": "100"
+        "type": "int"
       }
     }
   },
@@ -1881,6 +1984,15 @@
       "count": {
         "type": "int",
         "example": "7"
+      }
+    }
+  },
+  "pathLevelToDownload": "{count} to download",
+  "@pathLevelToDownload": {
+    "description": "On a level of the path: how many of its units are still to download.",
+    "placeholders": {
+      "count": {
+        "type": "int"
       }
     }
   },
@@ -2016,21 +2128,25 @@
   "@unitReview": {
     "description": "Button at the top end of a unit's screen: checks the unit's cards before they ship, for speakers who review decks."
   },
-  "unitLettersKnown": "letters known",
-  "@unitLettersKnown": {
-    "description": "Under a number on a script unit's screen: how many of its letters are known."
+  "unitLettersLearnt": "letters learnt",
+  "@unitLettersLearnt": {
+    "description": "Label under a fraction on a script unit's page: how many of its letters have been learnt (taught at least once)."
   },
-  "unitWordsKnown": "words known",
-  "@unitWordsKnown": {
-    "description": "Under a number on a unit's screen: how many of its words are known."
+  "unitCharactersLearnt": "characters learnt",
+  "@unitCharactersLearnt": {
+    "description": "Label under a fraction on the page of a unit of Chinese characters: how many of them have been learnt (taught at least once)."
+  },
+  "unitWordsLearnt": "words learnt",
+  "@unitWordsLearnt": {
+    "description": "Label under a fraction on a unit's page: how many of its words have been learnt (taught at least once), phrasebook words included. The unit's tile on the path shows the same count."
   },
   "unitRulesKnown": "rules known",
   "@unitRulesKnown": {
     "description": "Under a number on a unit's screen: how many of its rules are known."
   },
-  "unitSentencesOpen": "sentences open",
-  "@unitSentencesOpen": {
-    "description": "Under a number on a unit's screen: how many of its sentences are open, that is, taught or with every word and rule in them known."
+  "unitSentencesLearnt": "sentences learnt",
+  "@unitSentencesLearnt": {
+    "description": "Label under a fraction on a unit's page: how many of its sentences and phrases have been learnt (taught at least once)."
   },
   "unitFraction": "{count}/{total}",
   "@unitFraction": {
@@ -2059,6 +2175,16 @@
   "unitSectionLetters": "{number} · Letters",
   "@unitSectionLetters": {
     "description": "Heading of a script unit's letters.",
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "unitSectionCharacters": "{number} · Characters",
+  "@unitSectionCharacters": {
+    "description": "Heading over a unit's Chinese characters, with the section's number.",
     "placeholders": {
       "number": {
         "type": "int",
@@ -2719,9 +2845,14 @@
   "@reportInMailApp": {
     "description": "SnackBar after the report opens in the reporter's mail app."
   },
-  "reportNoMailApp": "No mail app on this phone could take the report.",
+  "reportNoMailApp": "No mail app here could take the report. You can write to {address} instead.",
   "@reportNoMailApp": {
-    "description": "Shown when no mail app can open the report."
+    "description": "Shown when no mail app can open the report, on a phone or in a browser. {address} is the app's own mail address.",
+    "placeholders": {
+      "address": {
+        "type": "String"
+      }
+    }
   },
   "reportIssuePrompt": "What happened, or what would help?",
   "@reportIssuePrompt": {
@@ -2887,6 +3018,35 @@
   "importChecked": "Checked: no problems found",
   "@importChecked": {
     "description": "Shown when a deck to import passed every check."
+  },
+  "importLeftOut": "Checked: {count, plural, =1{1 card will be left out} other{{count} cards will be left out}}",
+  "@importLeftOut": {
+    "description": "In place of importChecked, when the checked deck lists cards of other decks that cannot be put in it. Each is named under it, with the reason.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importLeftOutNotFound": "Card {cardId}: none of the decks you have here has it. Download that language’s decks first, or write the card out in your file.",
+  "@importLeftOutNotFound": {
+    "description": "Under importLeftOut: a card the deck lists by its id is in no deck on this device.",
+    "placeholders": {
+      "cardId": {
+        "type": "String",
+        "example": "hi-0231"
+      }
+    }
+  },
+  "importLeftOutNoMeaning": "Card {cardId}: it is taught from another language, and your file gives no meaning for it. Add its meaning under it as native.",
+  "@importLeftOutNoMeaning": {
+    "description": "Under importLeftOut: a card the deck lists by its id is taught from another language, and the deck gives no meaning of its own. native is the name of the field in the deck file: keep it as it is.",
+    "placeholders": {
+      "cardId": {
+        "type": "String",
+        "example": "hi-0231"
+      }
+    }
   },
   "importDeckMeta": "{count, plural, =1{1 card} other{{count} cards}} · {licence}",
   "@importDeckMeta": {
@@ -5025,6 +5185,10 @@
   "@drillRearrangeWords": {
     "description": "Screen-reader label of the shuffled words. Tapping one puts it next on the answer line."
   },
+  "drillRearrangeSpare": "You won't need all of these",
+  "@drillRearrangeSpare": {
+    "description": "Under the answer line of a \"Put the words in order\" question that has extra words or letters mixed in: some tiles will be left over."
+  },
   "drillRearrangeTakeBack": "Tap to take it back",
   "@drillRearrangeTakeBack": {
     "description": "Screen-reader hint on a word already placed on the answer line."
@@ -5087,9 +5251,9 @@
   "@learnLearned": {
     "description": "Small notice after the second question of a new word is answered right, when both of its questions were right: the word is learned."
   },
-  "learnNotYet": "Not yet",
+  "learnNotYet": "Not right this time",
   "@learnNotYet": {
-    "description": "Small notice after a new word's question is missed: the word is not learned yet and will come back."
+    "description": "In the toast after a question of a lesson answered wrong: the word is not learnt yet and comes again"
   },
   "feedbackCorrect": "Correct",
   "@feedbackCorrect": {
@@ -5349,6 +5513,19 @@
       }
     }
   },
+  "summaryItemDone": "{name}: finished",
+  "@summaryItemDone": {
+    "description": "Heading of the summary after practising one situation, culture item or topic: its name.",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "summaryLessonDone": "Lesson done",
+  "@summaryLessonDone": {
+    "description": "Heading of the summary after a lesson of new words that is not the whole day’s session."
+  },
   "summaryLesson": "Today’s lesson",
   "@summaryLesson": {
     "description": "Button on the summary that starts the day's lesson in the language just reviewed, while it is not done."
@@ -5447,6 +5624,24 @@
   "@statsAllTagsEmpty": {
     "description": "The All tags page when no card in the languages counted has a tag."
   },
+  "statsTagName": "{tag, select, aspiration{Breathy consonants} dental_retroflex{Two kinds of t and d} vowel_length{Long and short vowels} gemination{Double consonants} lateral{Two kinds of l} nasal{Sounds through the nose} hard_soft{Hard and soft consonants} hushing{Sh and zh sounds} final_devoicing{Last consonants} own_letter{Special letters} honorific{Words of respect} polite{Polite forms} gender{Gender} case_endings{Word endings} articles{A, an and the} classifiers{Counting words} postpositions{In, on, from} particle{Small linking words} negation{Saying no and not} word_order{Word order} grammar{Grammar} pronoun{I, you, he, she} adjective{Describing words} adverb{Adverbs} verb{Verbs} noun{Nouns} question{Questions} answer{Answers} number{Numbers} greeting{Greetings} courtesy{Please and thank you} help{Asking for help} emergency{Emergencies} people{People} family{Family} home{Home} place{Places} directions{Directions} clock{Time} food{Food} drink{Drinks} shopping{Shopping} travel{Travel} work{Work} body{The body} animals{Animals} clothes{Clothes} weather{Weather} nature{Nature} health{Health} feelings{Feelings} school{School} other{}}",
+  "@statsTagName": {
+    "description": "The name of a tag on the words of a course, on Progress and All tags: what the words with it have in common. tag is the tag’s id in the decks with _ for a hyphen; other is empty, for a tag the app has no name for, which is not shown",
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
+  "statsTagAbout": "{tag, select, aspiration{Said with a puff of air, like kh beside k} dental_retroflex{Tongue on the teeth, or curled back} vowel_length{How long a vowel is held changes the word} gemination{A consonant held twice as long, like the mm in amma} lateral{Plain l, and l with the tongue curled back} nasal{Vowels and consonants said partly through the nose} hard_soft{The same letter, said plain or with a y sound} hushing{Telling the sh, zh and ch sounds apart} final_devoicing{At the end of a word, d is said as t and b as p} own_letter{Letters that this language adds to a shared script} honorific{What to call elders and others you respect} polite{How to talk to strangers and elders} gender{Words that change for he, she and it} case_endings{Endings that say to, from, with or of} articles{How the language says a, an and the, or leaves them out} classifiers{Small words added when things are counted or pointed out} postpositions{Place words that come after the noun} particle{Words such as and, or and even} negation{Turning a sentence into a no} word_order{Which word comes where in a sentence} other{}}",
+  "@statsTagAbout": {
+    "description": "One short line under a tag’s name on All tags: what the tag covers. tag as in statsTagName; empty for a tag whose name says enough",
+    "placeholders": {
+      "tag": {
+        "type": "String"
+      }
+    }
+  },
   "statsTagUnansweredValue": "–",
   "@statsTagUnansweredValue": {
     "description": "Where a tag's share known would be, for a tag with nothing taught yet."
@@ -5461,9 +5656,9 @@
       }
     }
   },
-  "statsTagWordsTaught": "{count, plural, =1{1 word taught} other{{count} words taught}}",
+  "statsTagWordsTaught": "{count, plural, =1{1 card taught} other{{count} cards taught}}",
   "@statsTagWordsTaught": {
-    "description": "Second line of a row on the All tags page: how many taught words carry the tag.",
+    "description": "Under a tag's name on All tags: how many cards with the tag have been taught, words and phrases alike.",
     "placeholders": {
       "count": {"type": "int", "example": "64"}
     }
@@ -5484,9 +5679,9 @@
   "@statsTagSortAz": {
     "description": "A sort of the All tags page: by tag name."
   },
-  "statsTagSortWords": "Most words",
+  "statsTagSortWords": "Most cards",
   "@statsTagSortWords": {
-    "description": "A sort of the All tags page: the tag with the most taught words first."
+    "description": "A choice in the sort menu of All tags: the tags with the most taught cards first."
   },
   "statsTagPractiseLabel": "Practise {tag}",
   "@statsTagPractiseLabel": {
@@ -5553,13 +5748,31 @@
       }
     }
   },
-  "leechesIntro": "{count, plural, =1{Cards missed once or more.} other{Cards missed {count} or more times.}} Drilling them harder rarely helps: read the note, then reset or set them aside.",
+  "leechesIntro": "{count, plural, =1{Cards missed once or more.} other{Cards missed {count} or more times.}} Drilling them harder rarely helps: tap a card to read its note, then reset it or set it aside.",
   "@leechesIntro": {
     "description": "Explanation at the top of the leeches screen. count is the threshold.",
     "placeholders": {
       "count": {
         "type": "int",
         "example": "5"
+      }
+    }
+  },
+  "leechesOpen": "Still to look at ({count})",
+  "@leechesOpen": {
+    "description": "Heading over the leeches not reset or set aside yet, shown only when others already are.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "leechesHandled": "Dealt with ({count})",
+  "@leechesHandled": {
+    "description": "Heading over the leeches the learner has already reset or set aside.",
+    "placeholders": {
+      "count": {
+        "type": "int"
       }
     }
   },
@@ -6511,6 +6724,14 @@
   "@deckDownloadsGetRest": {
     "description": "Button on a language's row when some of its decks are still to download."
   },
+  "courseDownloadFailed": "Download failed. Only part of this course is here.",
+  "@courseDownloadFailed": {
+    "description": "At the top of Today, Decks and the badges when a course's download failed; beside a Try again button."
+  },
+  "courseDownloadPartial": "Only part of this course is downloaded.",
+  "@courseDownloadPartial": {
+    "description": "At the top of Today, Decks and the badges when some of a course was never downloaded; beside a \"Download the rest\" button."
+  },
   "deckDownloadsUpToDate": "Up to date · {size}",
   "@deckDownloadsUpToDate": {
     "description": "A downloaded language's line on its card in Languages I’m learning and on its course in Languages you review (#467). {size} is what it takes on the phone.",
@@ -6801,7 +7022,7 @@
   "@placedReviewSetInStone": {
     "description": "Choice: the words placement found known are never reviewed and count as known."
   },
-  "placedReviewSetInStoneBody": "Never reviewed. Counted as known on Progress.",
+  "placedReviewSetInStoneBody": "Never reviewed. Progress shows them as placed.",
   "@placedReviewSetInStoneBody": {
     "description": "Explanation of the Set in stone choice."
   },
@@ -7719,6 +7940,10 @@
       }
     }
   },
+  "settingsDeleteWarningYours": "Deletes your review log for good. Export it first if you might want it back.",
+  "@settingsDeleteWarningYours": {
+    "description": "settingsDeleteWarning for the profile that has no name of its own, so that no name is put in the sentence"
+  },
   "settingsProfileDeleted": "Profile deleted",
   "@settingsProfileDeleted": {
     "description": "SnackBar after a profile is deleted."
@@ -8459,7 +8684,7 @@
   "@localeOwnIso639_3": {
     "description": "The ISO 639-3 code of THIS translation's language: hin, urd. Shown beside localeOwnName in the language picker. Not translated."
   },
-  "reviewSettingsSection": "Reviewing",
+  "reviewSettingsSection": "Checking decks",
   "@reviewSettingsSection": {
     "description": "Settings heading over Review decks, the reviewer code and How reviewing works (docs/plans/deck-browser.md)."
   },
@@ -9377,6 +9602,15 @@
       }
     }
   },
+  "reviewFlaggedFor": "Flagged: {meaning}. Tap to open it",
+  "@reviewFlaggedFor": {
+    "description": "What a screen reader says for the button of a card with a part the reviewer flagged as wrong; it opens the card. meaning is the card’s meaning",
+    "placeholders": {
+      "meaning": {
+        "type": "String"
+      }
+    }
+  },
   "reviewRateFor": "Rate {meaning}",
   "@reviewRateFor": {
     "description": "Read by a screen reader for a rude word's Rate button on the review screen.",
@@ -9752,6 +9986,30 @@
   "reviewSuggestDiscard": "Discard",
   "@reviewSuggestDiscard": {
     "description": "Tooltip and screen-reader label of the close button at the top of Suggest a change, which closes it without saving."
+  },
+  "reviewSuggestDiscardTitle": "Discard your changes?",
+  "@reviewSuggestDiscardTitle": {
+    "description": "The title of the question asked when Suggest a change is closed with something typed or changed and not saved"
+  },
+  "reviewSuggestDiscardBody": "What you typed here is not saved.",
+  "@reviewSuggestDiscardBody": {
+    "description": "Under Discard your changes?"
+  },
+  "reviewSuggestKeepEditing": "Keep editing",
+  "@reviewSuggestKeepEditing": {
+    "description": "The button that goes back to Suggest a change with everything typed still there"
+  },
+  "reviewSuggestUnchanged": "Change something to save it.",
+  "@reviewSuggestUnchanged": {
+    "description": "Under the grey Save tick of Suggest a change while nothing has been changed"
+  },
+  "reviewSuggestWhyAlone": "Fill in “Your suggestion” too: “Why” alone can’t be saved.",
+  "@reviewSuggestWhyAlone": {
+    "description": "Under the grey Save tick of Suggest a change when only a Why field is filled in. Uses the labels of the two fields, Why and Your suggestion"
+  },
+  "reviewSuggestFixFirst": "Fix or remove the entry with the error first.",
+  "@reviewSuggestFixFirst": {
+    "description": "Under the grey Save tick of Suggest a change when an entry shows an error"
   },
   "reviewSuggestSaveAll": "Save",
   "@reviewSuggestSaveAll": {
@@ -11468,7 +11726,7 @@
   "@settingsRowLook": {
     "description": "A row of the Settings tab, and its page: theme, colours, card text size and the app language."
   },
-  "settingsRowReviewing": "Reviewing",
+  "settingsRowReviewing": "Checking decks",
   "@settingsRowReviewing": {
     "description": "A row of the Settings tab, and its page: reviewing decks for the project."
   },
@@ -11646,6 +11904,10 @@
   "@settingsDecksTemplateDesc": {
     "description": "Under Get a template."
   },
+  "settingsDecksTemplateDescOnly": "A single deck to fill in, as a file",
+  "@settingsDecksTemplateDescOnly": {
+    "description": "In place of settingsDecksTemplateDesc in the web version, where private languages, and so the starter package, are not offered."
+  },
   "settingsDecksGroup": "{language} › from {native}",
   "@settingsDecksGroup": {
     "description": "A heading on Your decks above the decks of one language taught from one other language.",
@@ -11682,6 +11944,10 @@
   "settingsDecksAbout": "Decks you add stay on this phone and in your backups. Nothing is sent anywhere.",
   "@settingsDecksAbout": {
     "description": "A line at the foot of Your decks: what happens to a deck the learner added."
+  },
+  "settingsDecksAboutWeb": "Decks you add stay in this browser and in your backups. Nothing is sent anywhere.",
+  "@settingsDecksAboutWeb": {
+    "description": "settingsDecksAbout in the web version, where the decks are kept in the browser's own storage."
   },
   "settingsRemindersLanguages": "Languages",
   "@settingsRemindersLanguages": {
@@ -11833,9 +12099,9 @@
   "@settingsProfilesPrivacy": {
     "description": "A heading on Profiles and privacy above the PIN lock."
   },
-  "settingsProfilesAbout": "Profiles, and the PIN that locks one, come in 0.6.0 (#204).",
+  "settingsProfilesAbout": "Profiles and a PIN lock are coming.",
   "@settingsProfilesAbout": {
-    "description": "A line on Profiles and privacy."
+    "description": "On the Profiles page, under the rows that are not switched on yet: what is coming. No version and no date"
   },
   "settingsLogActionsLabel": "App log actions",
   "@settingsLogActionsLabel": {
@@ -11883,7 +12149,7 @@
   },
   "settingsBackupMadeByYou": "Made by you, {date}",
   "@settingsBackupMadeByYou": {
-      "description": "A backup in Recent backups that the learner made with Back up now. date is a short date such as Dec 2.",
+      "description": "A backup in Recent backups that the learner made with Back up now. date is a short date and time such as Dec 2, 7:00 PM.",
       "placeholders": {
           "date": {
               "type": "String"
@@ -11892,7 +12158,7 @@
   },
   "settingsBackupBeforeUpdate": "Before updating to {version}, {date}",
   "@settingsBackupBeforeUpdate": {
-      "description": "A backup in Recent backups that the app made as the download of an app update began. version is the version being downloaded; date is a short date.",
+      "description": "A backup in Recent backups that the app made as the download of an app update began. version is the version being downloaded; date is a short date and time.",
       "placeholders": {
           "version": {
               "type": "String"
@@ -11904,7 +12170,7 @@
   },
   "settingsBackupBeforeRestore": "Before restoring, {date}",
   "@settingsBackupBeforeRestore": {
-      "description": "A backup in Recent backups: the copy of what a restore was about to replace. date is a short date.",
+      "description": "A backup in Recent backups: the copy of what a restore was about to replace. date is a short date and time.",
       "placeholders": {
           "date": {
               "type": "String"
@@ -11913,7 +12179,7 @@
   },
   "settingsBackupFromFile": "Restored from a file, {date}",
   "@settingsBackupFromFile": {
-      "description": "A backup in Recent backups: a file the learner restored from, kept as it was read. date is a short date.",
+      "description": "A backup in Recent backups: a file the learner restored from, kept as it was read. date is a short date and time.",
       "placeholders": {
           "date": {
               "type": "String"
@@ -11984,7 +12250,7 @@
   },
   "settingsRestoreMadeAt": "{date}, {time}",
   "@settingsRestoreMadeAt": {
-      "description": "In the restore sheet: when the backup was made.",
+      "description": "When a backup was made, in Recent backups and in the restore sheet.",
       "placeholders": {
           "date": {
               "type": "String"
@@ -12603,6 +12869,24 @@
       }
     }
   },
+  "voiceAppNote": "{app, select, google{Natural voices. Already on most phones; update it and download a language in its settings.} espeak{Robotic, but it covers every language here, small and fully offline.} voxsherpa{Natural-sounding voices that work offline; the model files are large. Choose it as the phone’s speech engine after installing.} sherpatts{Free and open source; it downloads each voice once, then works offline.} other{}}",
+  "@voiceAppNote": {
+    "description": "What a voice app offers, under its name on the Voices page. app is its id in assets/voice_apps.yaml; other is empty: an app not named here shows the file’s own English line",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceAppVoices": "{app, select, google{Google’s voices} espeak{eSpeak NG (robotic)} voxsherpa{Kokoro neural voices} sherpatts{Piper neural voices} other{}}",
+  "@voiceAppVoices": {
+    "description": "The voice family of a voice app, under its name on the Voices page. app as in voiceAppNote",
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
   "voiceAppArm64": "64-bit ARM phones only",
   "@voiceAppArm64": {
     "description": "Requirement shown under a voice app: it runs only on phones with a 64-bit ARM processor (arm64), which most phones made since 2017 have."
@@ -12630,6 +12914,16 @@
       "meanings": {
         "type": "String",
         "example": "“machine” and “ease”"
+      }
+    }
+  },
+  "cardAlsoWritten": "Also written {spellings}.",
+  "@cardAlsoWritten": {
+    "description": "On a letter's card: other ways its sound is written in the learner's alphabet, such as si for the kana shi. {spellings} is one or more of them, joined by the list separator.",
+    "placeholders": {
+      "spellings": {
+        "type": "String",
+        "example": "si"
       }
     }
   },
@@ -12779,9 +13073,9 @@
   "@ipaSymbolPractise": {
     "description": "The button on a sound of a word's IPA that opens the practice of that one sound in the IPA course."
   },
-  "deckWordCount": "{shown} of {total, plural, =1{1 word} other{{total} words}}",
+  "deckWordCount": "{shown} of {total, plural, =1{1 card} other{{total} cards}}",
   "@deckWordCount": {
-    "description": "On a deck's page, above its words: how many the tag chips leave in view, of how many it has.",
+    "description": "On a deck's page: how many of the deck's cards (words, phrases and sentences) are in view out of all of them.",
     "placeholders": {
       "shown": {
         "type": "int",
@@ -12855,6 +13149,18 @@
   "@teachNewPhrase": {
     "description": "The pill at the top of a teach card, beside the deck's name, for a phrase taught for the first time."
   },
+  "teachNewLetter": "New letter",
+  "@teachNewLetter": {
+    "description": "The pill on the card that teaches a letter of a script, where a word's card says \"New word\"."
+  },
+  "teachNewCharacter": "New character",
+  "@teachNewCharacter": {
+    "description": "The pill on the card that teaches a Chinese character (hanzi or kanji), where a word's card says \"New word\"."
+  },
+  "teachNewDigit": "New number",
+  "@teachNewDigit": {
+    "description": "The pill on the card that teaches a digit of a script, where a word's card says \"New word\"."
+  },
   "teachFormPlural": "Plural",
   "@teachFormPlural": {
     "description": "Label of a form in the short table of a word's forms on its teach card: the plural."
@@ -12906,6 +13212,10 @@
   "teachDictionaryBody": "Meanings, etymology and examples.",
   "@teachDictionaryBody": {
     "description": "The line under the title of the dictionary popup the meaning on a teach card opens."
+  },
+  "teachDictionaryBodyWeb": "The web version has no dictionary, so this is what the card itself says. The Android app can download one.",
+  "@teachDictionaryBodyWeb": {
+    "description": "In place of teachDictionaryBody in the web version, for a card with no dictionary entry of its own: dictionaries can only be downloaded in the Android app."
   },
   "progressHoursSpentTitle": "Hours spent",
   "@progressHoursSpentTitle": {
@@ -13179,7 +13489,7 @@
   "@progressLevelB1": {
     "description": "The third level a course's path reaches."
   },
-  "progressLevelNone": "None yet",
+  "progressLevelNone": "No level yet",
   "@progressLevelNone": {
     "description": "The Level tile before the first level, A1, is reached."
   },
@@ -13301,6 +13611,10 @@
         "format": "percentPattern"
       }
     }
+  },
+  "progressStarKey": "Known: % of B1 · % of taught",
+  "@progressStarKey": {
+    "description": "Under the title of Mastery by skill on Progress: the key to the two percentages beside each skill, in the order they are written. The first is what is known out of the whole course to B1, the second out of what has been taught so far."
   },
   "progressOverTime": "Over time",
   "@progressOverTime": {
@@ -14426,6 +14740,28 @@
   "@languagesLevelFoundSub": {
     "description": "Under Fit my level: what the found level covers."
   },
+  "languagesLevelNotTested": "Not tested: {skills}.",
+  "@languagesLevelNotTested": {
+    "description": "Under Find my level once a level was found, after the levels: the skills the check did not test. {skills} is a list such as \"Hear, Say\".",
+    "placeholders": {
+      "skills": {
+        "type": "String"
+      }
+    }
+  },
+  "offerLevelTitle": "Do you already know some {language}?",
+  "@offerLevelTitle": {
+    "description": "A page after the first setup, for each language the learner chose to learn: asks whether they know some of it already.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "offerLevelBody": "A short test, about five minutes, finds where you should start. You can also take it later from Settings.",
+  "@offerLevelBody": {
+    "description": "Under offerLevelTitle, over the buttons Find my level and Start at the beginning. \"Your languages\" is the row in Settings."
+  },
   "languagesLevelNotFoundSub": "Not found yet. One step checks all four skills.",
   "@languagesLevelNotFoundSub": {
     "description": "Under Find my level."
@@ -14778,7 +15114,7 @@
   },
   "settingsBackupBeforeDelete": "Before deleting data, {date}",
   "@settingsBackupBeforeDelete": {
-    "description": "A backup in Recent backups: the copy made before a language's data was deleted. date is a short date.",
+    "description": "A backup in Recent backups: the copy made before a language's data was deleted. date is a short date and time.",
     "placeholders": {
       "date": {
         "type": "String",
@@ -15066,11 +15402,11 @@
   "@reviewGuideQuestionsBody": {
     "description": "First paragraph of the daily questions step of How reviewing works (docs/REVIEWING.md says the same)."
   },
-  "reviewGuideQuestionsSend": "Answers wait on your phone until you send them. They go in the same mail as your reviews that wait: tap Send answers here, or send from Settings under Reviewing, and one mail carries everything, a file for each deck and for each language. A data point is settled when another speaker agrees. When one says a point is wrong, that opens a proposal, and the next reviewer decides it: the same answer merges it, a Yes closes it for good. A recording can only be flagged when it is bad, and the card then uses text-to-speech.",
+  "reviewGuideQuestionsSend": "Answers wait on your phone until you send them. They go in the same mail as your reviews that wait: tap Send answers here, or send from Settings under Checking decks, and one mail carries everything, a file for each deck and for each language. A data point is settled when another speaker agrees. When one says a point is wrong, that opens a proposal, and the next reviewer decides it: the same answer merges it, a Yes closes it for good. A recording can only be flagged when it is bad, and the card then uses text-to-speech.",
   "@reviewGuideQuestionsSend": {
     "description": "Second paragraph of the daily questions step of How reviewing works (docs/REVIEWING.md says the same). “Send answers” must match reviewQuestionsSend."
   },
-  "reviewGuideQuestionsCount": "How many a day is up to you. Pick it here and change it any time in Settings under Reviewing. What you do not answer waits for the next day.",
+  "reviewGuideQuestionsCount": "How many a day is up to you. Pick it here and change it any time in Settings under Checking decks. What you do not answer waits for the next day.",
   "@reviewGuideQuestionsCount": {
     "description": "Third paragraph of the daily questions step of How reviewing works, above the choice of how many a day (docs/REVIEWING.md says the same)."
   },
@@ -15116,7 +15452,7 @@
   "@builderAskOffenceOption": {"description": "Option of a builder question about the offence rating, in place of the label Offensive: the rating, not the word, is in doubt. The answer key stays offensive."},
   "reviewQuestionsPerDayTitle": "Questions a day",
   "@reviewQuestionsPerDayTitle": {
-    "description": "Title of the choice of how many daily questions a reviewer wants, in How reviewing works and in Settings under Reviewing."
+    "description": "Title of the choice of how many daily questions a reviewer wants, in How reviewing works and in Settings under Checking decks."
   },
   "reviewQuestionsPerDayOff": "Off",
   "@reviewQuestionsPerDayOff": {
@@ -15159,6 +15495,10 @@
   "reviewQuestionsSettingsOff": "Off. Choose how many a day under Questions a day.",
   "@reviewQuestionsSettingsOff": {
     "description": "Under Daily questions in Settings when the reviewer chose none a day."
+  },
+  "reviewQuestionsSettingsNoLanguage": "Choose a language to check first",
+  "@reviewQuestionsSettingsNoLanguage": {
+    "description": "The line of the Daily questions row in Settings while the reviewer has chosen no language to review"
   },
   "reviewQuestionsTitle": "Daily questions",
   "@reviewQuestionsTitle": {
@@ -15248,9 +15588,9 @@
   "@reviewQuestionFlag": {
     "description": "The answer that says a recording is bad: the card then uses text-to-speech. There is no recording option."
   },
-  "reviewQuestionSkip": "Skip for today",
+  "reviewQuestionSkip": "Skip this question",
   "@reviewQuestionSkip": {
-    "description": "Puts a daily question off until tomorrow."
+    "description": "The button that puts the one daily question on screen off to tomorrow; the next question follows"
   },
   "reviewQuestionWhyNo": "What is wrong with it?",
   "@reviewQuestionWhyNo": {
@@ -15260,9 +15600,13 @@
   "@reviewQuestionWhyFlag": {
     "description": "Title of the sheet that opens on Flag to a daily question about a recording."
   },
-  "reviewQuestionWhyHint": "Say more (optional; it goes in the mail only)",
+  "reviewQuestionWhyHint": "Say more (optional)",
   "@reviewQuestionWhyHint": {
     "description": "Hint of the optional text under the reasons of a No."
+  },
+  "reviewQuestionWhyPrivate": "This goes in the mail only.",
+  "@reviewQuestionWhyPrivate": {
+    "description": "Under the field where a reviewer writes more about an answer: where the text goes, so that they know it is not published"
   },
   "reviewQuestionSave": "Save answer",
   "@reviewQuestionSave": {
@@ -15649,6 +15993,10 @@
   "@shellNewWords": {
     "description": "The prefix of the skill pill on a set of words shown before they are asked."
   },
+  "shellNewLetters": "New letters",
+  "@shellNewLetters": {
+    "description": "The pill on a card that introduces a set of letters, where a set of words says \"New words\"."
+  },
   "drillAlreadyAnswered": "Already answered",
   "@drillAlreadyAnswered": {
     "description": "Title of the grey banner on a question the learner went back to: it was answered and cannot be changed."
@@ -15865,10 +16213,6 @@
   "@findLevelSkillScript": {
     "description": "Find my level: the name of the script skill in a list of levels."
   },
-  "findLevelSkillSecondScript": "Second script",
-  "@findLevelSkillSecondScript": {
-    "description": "Find my level: the name of the second script skill in a list of levels."
-  },
   "findLevelLabelNotSureYet": "Not sure yet",
   "@findLevelLabelNotSureYet": {
     "description": "Find my level: how sure the check is, under 50%."
@@ -15902,6 +16246,47 @@
         "example": "Sure"
       }
     }
+  },
+  "findLevelSheetPlace": "{skill}: {place} · {label}",
+  "@findLevelSheetPlace": {
+    "description": "Under a skill row in the Languages sheet: where the last level check starts the skill, and how sure it was. {place} is \"Beginner\", \"unit 14\" or \"unit 14, Food\".",
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      },
+      "place": {
+        "type": "String"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "findLevelSheetRange": "{skill}: {place}, {range} · {label}",
+  "@findLevelSheetRange": {
+    "description": "As findLevelSheetPlace, with {range}, \"likely 11 to 17\", the units the check thinks the true level is between.",
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      },
+      "place": {
+        "type": "String"
+      },
+      "range": {
+        "type": "String"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "findLevelSheetLettersKnown": "You know the letters",
+  "@findLevelSheetLettersKnown": {
+    "description": "Under a script row in the Languages sheet: the last level check found that the learner knows its letters."
+  },
+  "findLevelSheetLettersNew": "Letters still to learn",
+  "@findLevelSheetLettersNew": {
+    "description": "Under a script row in the Languages sheet: the last level check found that the learner does not know its letters yet."
   },
   "findLevelResumeTitle": "Carry on where you left off?",
   "@findLevelResumeTitle": {
@@ -16017,6 +16402,27 @@
       }
     }
   },
+  "findLevelUnitNamed": "unit {unit}, {name}",
+  "@findLevelUnitNamed": {
+    "description": "A unit of the path, with its name: \"unit 14, Food\".",
+    "placeholders": {
+      "unit": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "findLevelStartAt": "Start: {place}",
+  "@findLevelStartAt": {
+    "description": "On the result of a level check, under a skill: the unit of the path it starts at. {place} is \"unit 14, Food\".",
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
   "findLevelCompareStart": "from the start",
   "@findLevelCompareStart": {
     "description": "Check your level again: a level at the very start of the course."
@@ -16048,6 +16454,23 @@
         "example": "Spanish"
       }
     }
+  },
+  "findLevelLowerTitle": "Start lower than before?",
+  "@findLevelLowerTitle": {
+    "description": "Asked at the end of a level check that found a lower level than an earlier one: whether to use it."
+  },
+  "findLevelBeginnerTitle": "Start {language} from the beginning?",
+  "@findLevelBeginnerTitle": {
+    "description": "Asked when the learner picks Beginner in a language where an earlier level check marked words as known.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "findLevelTakeBackBody": "Words your earlier level check marked as known become new again. Words you have answered yourself keep their reviews.",
+  "@findLevelTakeBackBody": {
+    "description": "What happens on starting lower than an earlier level check: the words it marked as known become new again, and the learner's own answers stay."
   },
   "settingsRestoreNewerNote": "This backup is from a newer version. A level you corrected there with Check your level again comes back as it was here, and is flagged again until you check it.",
   "@settingsRestoreNewerNote": {
@@ -16392,16 +16815,6 @@
   "@findLevelCarryOnNoSound": {
     "description": "Find my level: after the sound failed twice in a row, leaves Hear and Say out."
   },
-  "findLevelChangeUnit": "Unit {unit}",
-  "@findLevelChangeUnit": {
-    "description": "Find my level result: what a screen reader says of the unit a learner is changing a start to.",
-    "placeholders": {
-      "unit": {
-        "type": "int",
-        "example": "14"
-      }
-    }
-  },
   "progressStarLegend": "Placed and earned {percent}",
   "@progressStarLegend": {
     "description": "Under the star, beside a hatched swatch: the share of the star that placement and earning together cover (the hatched layer reaches as far); the solid fill is earned alone.",
@@ -16434,29 +16847,12 @@
       "placed": {"type": "double", "example": "0.60", "format": "percentPattern"}
     }
   },
-  "findLevelSheetRange": "{skill}: unit {unit}, {range} · {label}",
-  "@findLevelSheetRange": {
-    "description": "Languages sheet, under a skill's row: where the last check started the skill, the range it is sure of, and how sure.",
-    "placeholders": {
-      "skill": {"type": "String", "example": "Read"},
-      "unit": {"type": "int", "example": "14"},
-      "range": {"type": "String", "example": "likely 11 to 17"},
-      "label": {"type": "String", "example": "Fairly sure"}
-    }
-  },
   "findLevelSheetRangeBetween": "likely {low} to {high}",
   "@findLevelSheetRangeBetween": {
     "description": "Languages sheet: the unit range a check is 80% sure of.",
     "placeholders": {
       "low": {"type": "int", "example": "11"},
       "high": {"type": "int", "example": "17"}
-    }
-  },
-  "findLevelSheetRangeOne": "likely unit {unit}",
-  "@findLevelSheetRangeOne": {
-    "description": "Languages sheet: a range of one unit.",
-    "placeholders": {
-      "unit": {"type": "int", "example": "3"}
     }
   },
   "settingsSharePlacement": "Share placement data",
@@ -16584,6 +16980,24 @@
       "phrases": {
         "type": "String",
         "example": "11 phrases"
+      }
+    }
+  },
+  "searchTopicSummaryNoUnits": "{language} · {cards}, {decks}",
+  "@searchTopicSummaryNoUnits": {
+    "description": "A topic in the search results that no unit of the path teaches: its language, how many cards and how many decks.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Spanish"
+      },
+      "cards": {
+        "type": "String",
+        "example": "12 cards"
+      },
+      "decks": {
+        "type": "String",
+        "example": "1 deck"
       }
     }
   },
@@ -16904,6 +17318,30 @@
   "topicChoose": "Choose…",
   "@topicChoose": {
     "description": "Button under the drill button: opens the sheet that chooses how many cards and which skills."
+  },
+  "learnTheseFirst": "Learn these first: {words}",
+  "@learnTheseFirst": {
+    "description": "Under a button that is off: the words and rules to learn before it can be used, up to three, such as 'casa, agua'.",
+    "placeholders": {
+      "words": {
+        "type": "String",
+        "example": "casa, agua"
+      }
+    }
+  },
+  "learnFirstOpenUnit": "Go to unit {number}",
+  "@learnFirstOpenUnit": {
+    "description": "A text button under it that opens the unit of the path teaching the first of those words.",
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "example": "17"
+      }
+    }
+  },
+  "deckLearnPassageFirst": "Learn a passage first, then practise it here.",
+  "@deckLearnPassageFirst": {
+    "description": "Under a reading deck's buttons while Practice is off because none of its passages has been learned."
   },
   "topicNothingToDrill": "Nothing to drill here yet.",
   "@topicNothingToDrill": {
@@ -17769,7 +18207,7 @@
   "@privateListHeading": {"description": "Heading above the private language groups on Your decks.", "placeholders": {"count": {"type": "int"}}},
   "privateUsage": "{active} of 3 active. {size} used on this phone.",
   "@privateUsage": {"description": "Line under the heading of the private languages: how many are active of the 3 allowed, and the disk they use.", "placeholders": {"active": {"type": "int"}, "size": {"type": "String"}}},
-  "privateUnavailable": "Private languages cannot be added on this device.",
+  "privateUnavailable": "Private languages need the Android app. They cannot be added in the web version.",
   "@privateUnavailable": {"description": "Shown on Your decks where private packages cannot be kept (the web)."},
   "privateEmptyTitle": "No private languages yet",
   "@privateEmptyTitle": {"description": "Empty state of the private languages on Your decks."},
@@ -18187,6 +18625,15 @@
   "@reviewNeedsAnother": {"description": "Line over a card in review that another speaker has checked and that still needs a check. Never says how many checks are needed."},
   "reviewAllGood": "All good",
   "@reviewAllGood": {"description": "The one button at the end of a card in review when nothing is flagged: marks what was not flagged right and goes to the next card."},
+  "reviewTickFirst": "Tick or flag these first: {facets}",
+  "@reviewTickFirst": {
+    "description": "Over the grey button of the card review: the parts of the card, such as Reading and IPA, that must be ticked or flagged before the button works. facets is a list of their names",
+    "placeholders": {
+      "facets": {
+        "type": "String"
+      }
+    }
+  },
   "hintFlag": "Flag",
   "@hintFlag": {"description": "Tooltip of the flag button of a facet of a card in review."},
   "hintRight": "Right",
@@ -18509,7 +18956,7 @@
       }
     }
   },
-  "achvHowLevel": "Know every card on the path up to the {level} mark.",
+  "achvHowLevel": "Know every card and grammar table on the path up to the {level} mark.",
   "@achvHowLevel": {
     "description": "How to earn a level badge.",
     "placeholders": {
@@ -18541,9 +18988,17 @@
   "@achvHowReadStart": {
     "description": "How to earn the Read Start badge."
   },
+  "achvHowReadStartWords": "Know your first 5 words by reading them.",
+  "@achvHowReadStartWords": {
+    "description": "How the Start badge of Read is earned in a course that teaches no letters, such as Spanish."
+  },
   "achvHowWriteStart": "Write your first 5 letters.",
   "@achvHowWriteStart": {
     "description": "How to earn the Write Start badge."
+  },
+  "achvHowWriteStartWords": "Write your first 5 words.",
+  "@achvHowWriteStartWords": {
+    "description": "How the Start badge of Write is earned in a course that teaches no letters, such as Spanish."
   },
   "achvHowGestureStart": "Recognise and make 10 signs.",
   "@achvHowGestureStart": {
@@ -18641,9 +19096,9 @@
       }
     }
   },
-  "achvWordsWait": "It fills as you review, and waits if you take a break.",
+  "achvWordsWait": "It fills as you review, and a word stays counted even if you forget it later. Phrases and words placed by a level check are not counted.",
   "@achvWordsWait": {
-    "description": "Note on a word-count badge sheet in progress."
+    "description": "On the sheet of a word-count badge not earned yet: what its count takes and leaves out."
   },
   "achvMasterWait": "A Master badge asks for a settled skill, so it waits if you take a break.",
   "@achvMasterWait": {
@@ -18717,7 +19172,7 @@
       }
     }
   },
-  "achvLevelCards": "{have} of {need} cards up to the {level} mark are known.",
+  "achvLevelCards": "{have} of {need} cards and grammar tables up to the {level} mark are known.",
   "@achvLevelCards": {
     "description": "Line under the bar of the next level.",
     "placeholders": {
@@ -18735,7 +19190,7 @@
       }
     }
   },
-  "achvLevelRule": "A card counts once you know it, so a level can wait while words are still settling.",
+  "achvLevelRule": "A card counts once you know it, and a grammar table once you know three of its forms, so a level can wait while words are still settling.",
   "@achvLevelRule": {
     "description": "Note on the levels sheet."
   },
@@ -18803,13 +19258,15 @@
   "@achvSeeOnProgress": {
     "description": "Button on the session summary that opens the badges."
   },
-  "achvPastFound": "{count, plural, =1{We found 1 achievement in your past reviews. It is dated when you first met it.} other{We found {count} achievements in your past reviews. Each is dated when you first met it.}}",
-  "@achvPastFound": {
-    "description": "Text of the one quiet card the first summary shows for badges earned by past reviews.",
+  "achvPastNamed": "{count, plural, =0{Earned in your reviews so far: {names}.} other{Earned in your reviews so far: {names} and {count} more.}}",
+  "@achvPastNamed": {
+    "description": "On the end screen of a session, the first time badges are shown: names the badges the learner's reviews before this session had already earned, three at most, and how many more there are.",
     "placeholders": {
+      "names": {
+        "type": "String"
+      },
       "count": {
-        "type": "int",
-        "example": "6"
+        "type": "int"
       }
     }
   },
@@ -18874,6 +19331,54 @@
   "achvDoneFirstLesson": "You finished your first lesson.",
   "@achvDoneFirstLesson": {
     "description": "Line of the new first-lesson badge on the summary."
+  },
+  "achvDoneHearStart": "You heard and answered 10 audio cards.",
+  "@achvDoneHearStart": {
+    "description": "What the learner did to earn the Hear Start badge."
+  },
+  "achvDoneSpeakStart": "You said an answer aloud and it was heard.",
+  "@achvDoneSpeakStart": {
+    "description": "What the learner did to earn the Speak Start badge."
+  },
+  "achvDoneReadStart": "You know your first 5 letters of the script.",
+  "@achvDoneReadStart": {
+    "description": "What the learner did to earn the Read Start badge."
+  },
+  "achvDoneReadStartWords": "You know your first 5 words by reading them.",
+  "@achvDoneReadStartWords": {
+    "description": "What the learner did to earn the Read Start badge in a course with no letters to learn."
+  },
+  "achvDoneWriteStart": "You wrote your first 5 letters.",
+  "@achvDoneWriteStart": {
+    "description": "What the learner did to earn the Write Start badge."
+  },
+  "achvDoneWriteStartWords": "You wrote your first 5 words.",
+  "@achvDoneWriteStartWords": {
+    "description": "What the learner did to earn the Write Start badge in a course with no letters to learn."
+  },
+  "achvDoneGestureStart": "You recognised and made 10 signs.",
+  "@achvDoneGestureStart": {
+    "description": "What the learner did to earn the Gesture Start badge."
+  },
+  "achvDoneHearMaster": "You know every listening card up to the A2 mark.",
+  "@achvDoneHearMaster": {
+    "description": "What the learner did to earn the Hear Master badge."
+  },
+  "achvDoneSpeakMaster": "You know every speaking card up to the A2 mark.",
+  "@achvDoneSpeakMaster": {
+    "description": "What the learner did to earn the Speak Master badge."
+  },
+  "achvDoneReadMaster": "You know every script and reading card up to the A1 mark.",
+  "@achvDoneReadMaster": {
+    "description": "What the learner did to earn the Read Master badge."
+  },
+  "achvDoneWriteMaster": "You know every writing card up to the A1 mark.",
+  "@achvDoneWriteMaster": {
+    "description": "What the learner did to earn the Write Master badge."
+  },
+  "achvDoneGestureMaster": "You know every gesture card up to the A2 mark.",
+  "@achvDoneGestureMaster": {
+    "description": "What the learner did to earn the Gesture Master badge."
   },
   "achvNewSemantics": "New badge: {name}. {line}",
   "@achvNewSemantics": {

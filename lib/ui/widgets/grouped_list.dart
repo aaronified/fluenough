@@ -7,6 +7,7 @@ import '../../app/features.dart';
 import '../card_text_scale.dart';
 import '../theme.dart';
 import 'incoming.dart';
+import 'whole_words.dart';
 
 /// How a [GroupedList]'s heading looks.
 enum GroupHeaderStyle {
@@ -116,13 +117,15 @@ class GroupedList extends StatelessWidget {
               Expanded(
                 child: Semantics(
                   header: true,
-                  child: Text(
-                    title,
-                    style: isLabel
-                        ? theme.textTheme.groupLabel.copyWith(
-                            color: theme.colorScheme.primary,
-                          )
-                        : theme.textTheme.titleMedium,
+                  child: WholeWords(
+                    child: Text(
+                      title,
+                      style: isLabel
+                          ? theme.textTheme.groupLabel.copyWith(
+                              color: theme.colorScheme.primary,
+                            )
+                          : theme.textTheme.titleMedium,
+                    ),
                   ),
                 ),
               ),
@@ -174,6 +177,7 @@ class GroupedTile extends StatelessWidget {
     this.subtitleMaxLines,
     this.leading,
     this.trailing,
+    this.action,
     this.onTap,
     this.feature,
     this.opensWhileIncoming = false,
@@ -210,6 +214,7 @@ class GroupedTile extends StatelessWidget {
        subtitleMaxLines = null,
        expanded = null,
        trailing = null,
+       action = null,
        onTap = null,
        opensWhileIncoming = false,
        selected = false,
@@ -256,6 +261,10 @@ class GroupedTile extends StatelessWidget {
   final Widget? leading;
 
   final Widget? trailing;
+
+  /// A button under the text, which keeps the row's whole width: beside a
+  /// long text it leaves a column a word wide, or a letter (#2464).
+  final Widget? action;
   final VoidCallback? onTap;
 
   /// The feature this row belongs to, or null for a row that is always live.
@@ -365,28 +374,34 @@ class GroupedTile extends StatelessWidget {
     final Widget text = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
-        Text(
-          title,
-          style: theme.textTheme.titleMedium!.copyWith(
-            color: titleColor ?? foreground,
+        WholeWords(
+          child: Text(
+            title,
+            style: theme.textTheme.titleMedium!.copyWith(
+              color: titleColor ?? foreground,
+            ),
           ),
         ),
         if (line case final line? when line.isNotEmpty)
-          Text(
-            line,
-            maxLines: subtitleMaxLines,
-            overflow: subtitleMaxLines == null ? null : TextOverflow.ellipsis,
-            style: theme.textTheme.bodyMedium!.copyWith(
-              color: foreground ?? scheme.onSurfaceVariant,
+          WholeWords(
+            child: Text(
+              line,
+              maxLines: subtitleMaxLines,
+              overflow: subtitleMaxLines == null ? null : TextOverflow.ellipsis,
+              style: theme.textTheme.bodyMedium!.copyWith(
+                color: foreground ?? scheme.onSurfaceVariant,
+              ),
             ),
           ),
         for (final (i, extra) in (subtitleLines ?? const <String>[]).indexed)
           Padding(
             padding: EdgeInsetsDirectional.only(top: i == 0 ? 0 : 6),
-            child: Text(
-              extra,
-              style: theme.textTheme.bodyMedium!.copyWith(
-                color: foreground ?? scheme.onSurfaceVariant,
+            child: WholeWords(
+              child: Text(
+                extra,
+                style: theme.textTheme.bodyMedium!.copyWith(
+                  color: foreground ?? scheme.onSurfaceVariant,
+                ),
               ),
             ),
           ),
@@ -457,9 +472,16 @@ class GroupedTile extends StatelessWidget {
                             ],
                           ),
                   )
-                : mergeText
-                ? MergeSemantics(child: text)
-                : dimmed(text),
+                : Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      mergeText ? MergeSemantics(child: text) : dimmed(text),
+                      if (action != null) ...<Widget>[
+                        const SizedBox(height: 12),
+                        action!,
+                      ],
+                    ],
+                  ),
           ),
           if (end != null) ...<Widget>[
             SizedBox(width: trailingGap),

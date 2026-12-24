@@ -50,8 +50,10 @@ extension AchievementTexts on AchievementDef {
     AchievementKind.skillStart => switch (skill!.kind) {
       SkillKind.hear => l10n.achvHowHearStart,
       SkillKind.speak => l10n.achvHowSpeakStart,
-      SkillKind.read => l10n.achvHowReadStart,
-      SkillKind.write => l10n.achvHowWriteStart,
+      SkillKind.read =>
+        countsWords ? l10n.achvHowReadStartWords : l10n.achvHowReadStart,
+      SkillKind.write =>
+        countsWords ? l10n.achvHowWriteStartWords : l10n.achvHowWriteStart,
       SkillKind.gesture => l10n.achvHowGestureStart,
     },
     AchievementKind.skillMaster => switch (skill!.kind) {
@@ -78,8 +80,22 @@ extension AchievementTexts on AchievementDef {
       LevelTile.levelName(l10n, level!),
     ),
     AchievementKind.wordCount => l10n.achvDoneWords(_count(l10n, target)),
-    AchievementKind.skillStart => how(l10n),
-    AchievementKind.skillMaster => how(l10n),
+    AchievementKind.skillStart => switch (skill!.kind) {
+      SkillKind.hear => l10n.achvDoneHearStart,
+      SkillKind.speak => l10n.achvDoneSpeakStart,
+      SkillKind.read =>
+        countsWords ? l10n.achvDoneReadStartWords : l10n.achvDoneReadStart,
+      SkillKind.write =>
+        countsWords ? l10n.achvDoneWriteStartWords : l10n.achvDoneWriteStart,
+      SkillKind.gesture => l10n.achvDoneGestureStart,
+    },
+    AchievementKind.skillMaster => switch (skill!.kind) {
+      SkillKind.hear => l10n.achvDoneHearMaster,
+      SkillKind.speak => l10n.achvDoneSpeakMaster,
+      SkillKind.read => l10n.achvDoneReadMaster,
+      SkillKind.write => l10n.achvDoneWriteMaster,
+      SkillKind.gesture => l10n.achvDoneGestureMaster,
+    },
     AchievementKind.deckSet => l10n.achvDoneSet(
       _count(l10n, cards),
       _setName(l10n, setId!, full: true).toLowerCase(),

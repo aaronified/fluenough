@@ -19,6 +19,7 @@ import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
 import 'review_page.dart' show ReviewFoot, ReviewInfo;
 import 'review_sheets.dart';
+import 'review_waiting.dart' show hasReviewsToSend;
 import 'review_words.dart';
 
 /// A language's "Offensive words" review (docs/plans/deck-browser.md,
@@ -218,7 +219,9 @@ class _OffensiveReviewPageState extends State<OffensiveReviewPage> {
                 showAppSnackBar(context, l10n.reviewSignedOffDone);
               }
             : null,
-        onSend: () => AppNavigator.openReviewedNotSent(context),
+        onSend: hasReviewsToSend(state)
+            ? () => AppNavigator.openReviewedNotSent(context)
+            : null,
       ),
     );
   }

@@ -1,10 +1,17 @@
+import '../../app/letter_cards.dart';
 import '../../app/app_state.dart';
 import '../../app/unlocks.dart';
 import '../../app/deck_catalog.dart';
+import '../../app/course_download.dart';
+import '../../l10n/app_localizations.dart';
+import '../downloads/course_download_note.dart';
 import '../../core/data/course_path.dart' show Milestone, PlanUnit;
+import '../../core/achievements/known_history.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../core/models/reading.dart' show QuestionCard;
+import '../../core/models/review_event.dart';
+import '../../core/private/private_ids.dart';
 import '../../core/progress/unlocks.dart' show isSentenceCard;
 import 'word_mastery.dart';
 
@@ -49,6 +56,7 @@ class CoursePlan {
   const CoursePlan({
     this.levelEnds = const <CefrLevel, String>{},
     this.coming = const <ComingUnit>[],
+    this.comingDecks = const <ComingUnit, List<String>>{},
   });
 
   /// No levels marked and nothing coming.
@@ -59,6 +67,10 @@ class CoursePlan {
 
   /// The units still being written, in order.
   final List<ComingUnit> coming;
+
+  /// The decks, by core id, that the path lists for a unit of [coming]: it
+  /// may be written, and only not downloaded yet (#2441).
+  final Map<ComingUnit, List<String>> comingDecks;
 
   bool get isEmpty => levelEnds.isEmpty && coming.isEmpty;
 }
@@ -109,21 +121,60 @@ CoursePlan coursePlanOf(AppState state, String language) {
     start = end + 1;
   }
 
-  final coming = <ComingUnit>[
-    for (final (i, unit) in plan.indexed)
-      if (unit.isComing)
-        (
-          title: _comingTitle(
-            state,
-            unit,
-            whole != null && i < whole.length ? whole[i] : null,
-            language,
-          ),
-          level: levelAt(i),
-          words: unit.words,
-        ),
-  ];
-  return CoursePlan(levelEnds: levelEnds, coming: coming);
+  final coming = <ComingUnit>[];
+  final comingDecks = <ComingUnit, List<String>>{};
+  for (final (i, unit) in plan.indexed) {
+    if (!unit.isComing) continue;
+    final written = whole != null && i < whole.length ? whole[i] : null;
+    final next = (
+      title: _comingTitle(state, unit, written, language),
+      level: levelAt(i),
+      words: unit.words,
+    );
+    coming.add(next);
+    if (written != null && written.decks.isNotEmpty) {
+      comingDecks[next] = written.decks;
+    }
+  }
+  return CoursePlan(
+    levelEnds: levelEnds,
+    coming: coming,
+    comingDecks: comingDecks,
+  );
+}
+
+/// The units of [plan]'s coming ones that are written and whose decks are
+/// still to download, for [language] taught from [native] (#2441). Read
+/// live, as a download goes on without the path changing.
+Set<ComingUnit> unitsToDownload(
+  AppState state,
+  CoursePlan plan,
+  String language,
+  String native,
+) {
+  if (plan.comingDecks.isEmpty) return const <ComingUnit>{};
+  final decks = state.decksToDownload(language, native);
+  if (decks.isEmpty) return const <ComingUnit>{};
+  return <ComingUnit>{
+    for (final MapEntry(key: unit, value: ids) in plan.comingDecks.entries)
+      if (ids.any(decks.contains)) unit,
+  };
+}
+
+/// A unit not to be opened yet, said in a line: still to download, or
+/// coming, with its planned size.
+String comingUnitText(
+  AppLocalizations l10n,
+  AppState state,
+  ComingUnit unit, {
+  required String language,
+  required bool toDownload,
+}) {
+  if (toDownload) {
+    return deckToDownloadText(l10n, state.courseDownloadOf(language));
+  }
+  final words = unit.words ?? 0;
+  return words == 0 ? l10n.pathComing : l10n.pathComingWords(words);
 }
 
 CefrLevel _levelOf(Milestone milestone) => switch (milestone) {
@@ -186,14 +237,30 @@ String _words(String id) {
 
 /// Where a unit stands for the learner.
 enum UnitStatus {
-  /// Every deck in it finished or placed.
+  /// Every deck in it that can be learned finished or placed.
   done,
 
   /// The first unit not done: where the learner is.
   upNext,
 
-  /// After the unit up next.
+  /// After the unit up next, with something of it learnt (#2399).
+  inProgress,
+
+  /// After the unit up next, with nothing of it learnt.
   ahead,
+
+  /// Switched off in the language's settings, as culture is: neither done
+  /// nor to do (#2398).
+  off,
+
+  /// Nothing in it can be drilled, only read: neither done nor to do.
+  viewOnly;
+
+  /// Whether the course's counts of units take it.
+  bool get counts => this != off && this != viewOnly;
+
+  /// Whether it is still to be finished.
+  bool get isToDo => counts && this != done;
 }
 
 /// Whether [card] is a sentence or a phrase rather than a single word: a
@@ -258,13 +325,68 @@ class UnitContent {
   int passages = 0;
 
   /// Whether the unit teaches a script: every deck in it is a script deck.
-  bool get isScript => decks.every((e) => e.isScript);
+  bool get isScript =>
+      decks.every((e) => e.isScript) ||
+      // A deck of letters need not say that it is a script's (#2480).
+      (words.isNotEmpty && words.every((card) => card.pos == 'letter'));
+
+  /// Whether what it teaches of a script is Chinese characters, which are not
+  /// called letters (#2480).
+  bool get isCharacters => words.isNotEmpty && words.every(isHanCharacter);
 
   /// Every card the unit drills, each once.
   Iterable<String> get cardIds => <String>{
     for (final entry in decks)
       for (final card in entry.cards) card.id,
   };
+}
+
+/// How much of a unit is learnt: the one count its tile on the path and its
+/// page both show (#2400). Every card of the unit's decks is in it, the
+/// phrasebook too. A card is learnt once it has been taught, or placed; how
+/// well it is remembered since is its chip's to say. A rule counts once it
+/// is known.
+typedef UnitCounts = ({
+  int words,
+  int wordsLearnt,
+  int sentences,
+  int sentencesLearnt,
+  int rules,
+  int rulesKnown,
+});
+
+/// The [UnitCounts] of [content]. A rule of a rules deck counts by its own
+/// answers, a grammar deck's table as one.
+UnitCounts unitCounts(AppState state, UnitContent content) {
+  final placed = <String>{
+    for (final entry in content.decks)
+      if (state.isPlaced(entry)) entry.id,
+  };
+  bool learnt(Card card) =>
+      placed.contains(card.deckId) || state.isTaught(card);
+  var rules = 0;
+  var rulesKnown = 0;
+  for (final entry in content.rules) {
+    if (entry.deck.kind == DeckKind.rules && entry.deck.rules.isNotEmpty) {
+      final gate = state.unlocksFor(entry.language.code);
+      for (final rule in entry.deck.rules) {
+        rules++;
+        if (gate.isRuleKnown(rule.id)) rulesKnown++;
+      }
+    } else {
+      rules++;
+      final standing = state.recentAnswers.ofAll(entry.cards.map((c) => c.id));
+      if (standing.level == MasteryLevel.known) rulesKnown++;
+    }
+  }
+  return (
+    words: content.words.length,
+    wordsLearnt: content.words.where(learnt).length,
+    sentences: content.sentences.length,
+    sentencesLearnt: content.sentences.where(learnt).length,
+    rules: rules,
+    rulesKnown: rulesKnown,
+  );
 }
 
 /// One unit's title: its theme deck's name, or else its first deck's.
@@ -337,7 +459,8 @@ final class LevelStep extends PathStep {
 
   final CefrLevel level;
 
-  /// Its written units, and how many of them are done.
+  /// Its written units, and how many of them are done: only those that can
+  /// be done ([UnitStatus.counts]).
   final int units;
   final int done;
 
@@ -381,7 +504,7 @@ enum MilestoneKind {
   /// Some deck of the course finished.
   firstDeck,
 
-  /// A number of the course's words learned.
+  /// A number of the course's words known, as the achievements count them.
   words,
 
   /// The script units done.
@@ -474,7 +597,8 @@ class CourseView {
 
   Iterable<UnitStep> get units => steps.whereType<UnitStep>();
 
-  int get unitCount => units.length;
+  /// The units that can be done, and how many are (#2398).
+  int get unitCount => units.where((u) => u.status.counts).length;
   int get doneCount => units.where((u) => u.status == UnitStatus.done).length;
 
   /// The unit the learner is on, or null when every unit is done.
@@ -575,13 +699,23 @@ CourseView? _courseView(
   final unitSteps = <UnitStep>[];
   var foundNext = false;
   for (final (i, decks) in units.indexed) {
-    final done = decks.every(state.isFinished);
-    final status = done
+    // A deck switched off, or that nothing can be drilled in, is never
+    // finished: it is left out, and a unit of such decks alone counts
+    // neither as done nor as to do.
+    final on = decks.where((e) => !state.isSwitchedOff(e)).toList();
+    final drilled = on.where(state.canDrill).toList();
+    final status = on.isEmpty
+        ? UnitStatus.off
+        : drilled.isEmpty
+        ? UnitStatus.viewOnly
+        : drilled.every(state.isFinished)
         ? UnitStatus.done
-        : foundNext
-        ? UnitStatus.ahead
-        : UnitStatus.upNext;
-    if (!done) foundNext = true;
+        : !foundNext
+        ? UnitStatus.upNext
+        : drilled.any((e) => state.isPlaced(e) || e.cards.any(state.isTaught))
+        ? UnitStatus.inProgress
+        : UnitStatus.ahead;
+    if (status == UnitStatus.upNext) foundNext = true;
     unitSteps.add(
       UnitStep(
         number: i + 1,
@@ -601,9 +735,13 @@ CourseView? _courseView(
   void place(int unit, MilestoneStep step) =>
       (after[unit] ??= <MilestoneStep>[]).add(step);
 
+  // Words placement credited were not learned here: no milestone counts them
+  // (#2411).
   final learned = <String>{
     for (final entry in state.progress.states.entries)
-      if (entry.value.repetitions > 0) entry.key.cardId,
+      if (entry.value.repetitions > 0 &&
+          recent.firstPassed(entry.key.cardId) != null)
+        entry.key.cardId,
   };
 
   // The first deck finished, after the first unit.
@@ -611,9 +749,17 @@ CourseView? _courseView(
   var anyFinished = false;
   for (final unit in units) {
     for (final entry in unit) {
-      if (!state.canDrill(entry) || !state.isFinished(entry)) continue;
+      if (state.isSwitchedOff(entry) ||
+          !state.canDrill(entry) ||
+          !state.isFinished(entry)) {
+        continue;
+      }
       final ids = entry.cards.map((c) => c.id).toList();
-      if (!state.isPlaced(entry) && !ids.any(learned.contains)) continue;
+      if (state.isPlaced(entry)
+          ? !ids.every(learned.contains)
+          : !ids.any(learned.contains)) {
+        continue;
+      }
       anyFinished = true;
       final dates = ids.map(recent.firstPassed).nonNulls.toList();
       if (dates.isEmpty) continue;
@@ -643,7 +789,7 @@ CourseView? _courseView(
       end++;
     }
     final run = unitSteps.sublist(scriptStart, end + 1);
-    final toGo = run.where((u) => u.status != UnitStatus.done).length;
+    final toGo = run.where((u) => u.status.isToDo).length;
     final dates = <DateTime>[
       for (final unit in run)
         ...unit.content.cardIds.map(recent.firstPassed).nonNulls,
@@ -661,37 +807,43 @@ CourseView? _courseView(
     );
   }
 
-  // Words learned, after the unit whose words reach each count. A script
-  // unit's letters are not words: its own line calls them letters, and the
-  // script has its own milestone.
+  // Words known, after the unit whose words reach each count, by the
+  // achievements' one rule (#2487): a word of the course (`countsAsWord`, so
+  // no phrase, form or letter) that the learner has ever known, not one
+  // placement credited.
+  final path = state.pathOf(first);
   final words = <String>[];
   final counted = <String>{};
   final reachedAt = <int>[];
   for (final (i, unit) in unitSteps.indexed) {
-    if (unit.content.isScript) continue;
-    for (final card in unit.content.words) {
-      if (counted.add(card.id)) {
-        words.add(card.id);
-        reachedAt.add(i);
+    if (path != null && !unit.onPath) continue;
+    for (final entry in unit.decks) {
+      if (state.needsAlphabet(entry)) continue;
+      for (final card in entry.cards) {
+        if (countsAsWord(card, entry.deck.kind) && counted.add(card.id)) {
+          words.add(card.id);
+          reachedAt.add(i);
+        }
       }
     }
   }
-  final learnedWords = words.where(learned.contains).toList();
-  final wordDates = learnedWords.map(recent.firstPassed).nonNulls.toList()
-    ..sort();
+  final parameters = state.progress.parameters;
+  final history = KnownHistory.of(<ReviewEvent>[
+    for (final event in state.progress.log)
+      if (languageOfId(event.cardId) == language) event,
+  ], parametersOf: (event) => parameters.of(language, event.mode));
+  final wordDates = words.map(history.cardKnownAt).nonNulls.toList()..sort();
   for (final count in wordMilestones) {
     if (count > words.length) break;
-    final earned = learnedWords.length >= count;
+    final earned = wordDates.length >= count;
     place(
       reachedAt[count - 1],
       MilestoneStep(
         kind: MilestoneKind.words,
         count: count,
         earned: earned,
-        earnedAt: earned && wordDates.length >= count
-            ? wordDates[count - 1]
-            : null,
-        toGo: earned ? 0 : count - learnedWords.length,
+        earnedAt: earned ? wordDates[count - 1] : null,
+        toGo: earned ? 0 : count - wordDates.length,
       ),
     );
   }
@@ -761,7 +913,7 @@ CourseView? _courseView(
     steps.add(
       LevelStep(
         level: level,
-        units: inLevel.length,
+        units: inLevel.where((u) => u.status.counts).length,
         done: inLevel.where((u) => u.status == UnitStatus.done).length,
         words: inLevel
             .where((u) => !u.content.isScript)
@@ -776,9 +928,7 @@ CourseView? _courseView(
     final coming = thePlan.coming.where((c) => c.level == level).toList();
     steps.addAll(coming.map(ComingStep.new));
     final inLevel = unitSteps.where((u) => u.level == level).toList();
-    final toGo =
-        inLevel.where((u) => u.status != UnitStatus.done).length +
-        coming.length;
+    final toGo = inLevel.where((u) => u.status.isToDo).length + coming.length;
     DateTime? at;
     if (toGo == 0) {
       for (final unit in inLevel) {

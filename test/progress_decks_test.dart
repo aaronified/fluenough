@@ -4,6 +4,7 @@
 import 'dart:io';
 import 'dart:math' as math;
 
+import 'package:fluenough/app/achievements_holder.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/memory_progress.dart';
@@ -11,6 +12,8 @@ import 'package:fluenough/app/repository_decks.dart';
 import 'package:fluenough/app/session.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/skill.dart';
+import 'package:fluenough/core/achievements/achievement.dart';
+import 'package:fluenough/core/achievements/achievement_evaluator.dart';
 import 'package:fluenough/core/models/card.dart';
 import 'package:fluenough/core/models/deck.dart' show DeckKind, LanguageInfo;
 import 'package:fluenough/core/models/drill_mode.dart';
@@ -29,7 +32,6 @@ import 'package:fluenough/features/decks/path_fixture.dart';
 import 'package:fluenough/features/decks/path_model.dart';
 import 'package:fluenough/features/decks/path_parts.dart';
 import 'package:fluenough/features/decks/unit_search.dart';
-import 'package:fluenough/features/decks/word_mastery.dart';
 import 'package:fluenough/features/decks/word_sheet.dart';
 import 'package:fluenough/features/drill/drill_page.dart';
 import 'package:fluenough/features/drill/teach_card.dart';
@@ -719,10 +721,7 @@ void main() {
           sawWork |= aheadWork.evaluate().isNotEmpty;
           // Milestones: the first deck finished, words learned, the script.
           sawFirstDeck |= find.text(l10n.pathFirstDeck).evaluate().isNotEmpty;
-          sawWords |= find
-              .text(l10n.pathWordsLearned(50))
-              .evaluate()
-              .isNotEmpty;
+          sawWords |= find.text(l10n.pathWordsKnown(50)).evaluate().isNotEmpty;
           sawScriptLearned |= find
               .text(l10n.pathScriptLearned)
               .evaluate()
@@ -847,6 +846,13 @@ void main() {
           await tester.pumpAndSettle();
           expect(state.status, CatalogStatus.ready);
           expect(find.text(l10n.commonDecksFailed), findsNothing);
+          // The path opens at the unit up next, which in the test's wide
+          // letters leaves the course's card above the screen: back up.
+          tester
+              .widget<CustomScrollView>(find.byType(CustomScrollView))
+              .controller!
+              .jumpTo(0);
+          await tester.pumpAndSettle();
           expect(find.byType(CourseCard), findsOneWidget);
         }
       },
@@ -914,26 +920,32 @@ void main() {
           (m) => m.kind == MilestoneKind.words && m.count == 50,
         );
         expect(fifty.earned, isTrue);
-        // The 50th word's first right answer.
-        final answers = RecentAnswers(state.progress.log);
-        final words = <String>{
-          for (final unit in units)
-            for (final card in unit.content.words) card.id,
-        };
-        // Of the words learned now, as the Learned counts take them.
-        final learned = <String>{
-          for (final entry in state.progress.states.entries)
-            if (entry.value.repetitions > 0) entry.key.cardId,
-        };
-        final passed =
-            words
-                .where(learned.contains)
-                .map(answers.firstPassed)
-                .nonNulls
-                .toList()
-              ..sort();
-        expect(fifty.earnedAt, passed[49]);
         expect(fifty.toGo, 0);
+        // The count, the date and what is left are the achievements' own
+        // (#2487).
+        final badges = evaluateAchievements(
+          log: state.progress.log,
+          facts: achievementFactsOf(state, 'te'),
+          now: state.now(),
+        );
+        final milestones = <int, MilestoneStep>{
+          for (final m in view.steps.whereType<MilestoneStep>())
+            if (m.kind == MilestoneKind.words) m.count: m,
+        };
+        var compared = 0;
+        for (final badge in badges.results) {
+          if (badge.def.kind != AchievementKind.wordCount) continue;
+          final milestone = milestones[badge.def.target];
+          if (milestone == null) continue;
+          compared++;
+          expect(milestone.earned, badge.isEarned);
+          expect(milestone.earnedAt, badge.earnedAt);
+          expect(
+            milestone.toGo,
+            badge.isEarned ? 0 : badge.def.target - badge.have,
+          );
+        }
+        expect(compared, greaterThan(0));
       }
     });
 

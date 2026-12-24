@@ -120,6 +120,8 @@ void main() {
       expect(find.text(tile), findsOneWidget, reason: tile);
     }
     expect(find.text('?'), findsOneWidget);
+    // More tiles than the answer takes: the board says so (#2470).
+    expect(find.text(l10nOf(tester).drillRearrangeSpare), findsOneWidget);
   });
 
   testWidgets('the needed tiles are shuffled out of the answer order, the '
@@ -180,6 +182,7 @@ void main() {
   ) async {
     await _pump(tester, 'tu casa pequeña');
     expect(find.byType(WordTile), findsNWidgets(3));
+    expect(find.text(l10nOf(tester).drillRearrangeSpare), findsNothing);
     for (final tile in <String>['tu', 'casa', 'pequeña']) {
       await _tap(tester, tile);
     }

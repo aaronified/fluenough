@@ -20,6 +20,7 @@ import '../../ui/widgets/segmented.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/widgets/whole_words.dart';
 import 'settings_controls.dart';
 
 /// "System", "Light" or "Dark".
@@ -420,12 +421,14 @@ class _Preview extends StatelessWidget {
             color: bg,
             borderRadius: BorderRadius.circular(AppRadii.field),
           ),
-          child: Text(
-            label,
-            textAlign: TextAlign.center,
-            style: theme.textTheme.labelLarge!.copyWith(
-              color: fg,
-              fontWeight: weight,
+          child: WholeWords(
+            child: Text(
+              label,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.labelLarge!.copyWith(
+                color: fg,
+                fontWeight: weight,
+              ),
             ),
           ),
         );
@@ -452,19 +455,28 @@ class _Preview extends StatelessWidget {
                     mainAxisSize: MainAxisSize.min,
                     children: <Widget>[
                       if (s != null)
-                        TargetText(
-                          s.card.target,
-                          language: s.language,
-                          fontSize: 40 * cardTextScaleOf(context, settings),
-                          color: scheme.onSurface,
+                        // One word on one line, however small the card: a
+                        // sign on a line of its own reads as another (#2462).
+                        WholeWords(
+                          oneLine: s.card.target.trim().contains(' ')
+                              ? null
+                              : 0,
+                          child: TargetText(
+                            s.card.target,
+                            language: s.language,
+                            fontSize: 40 * cardTextScaleOf(context, settings),
+                            color: scheme.onSurface,
+                          ),
                         ),
                       if (reading != null && settings.showRomanisation) ...[
                         const SizedBox(height: 4),
-                        Text(
-                          reading,
-                          textAlign: TextAlign.center,
-                          style: theme.textTheme.bodyMedium!.copyWith(
-                            color: scheme.onSurfaceVariant,
+                        WholeWords(
+                          child: Text(
+                            reading,
+                            textAlign: TextAlign.center,
+                            style: theme.textTheme.bodyMedium!.copyWith(
+                              color: scheme.onSurfaceVariant,
+                            ),
                           ),
                         ),
                       ],
@@ -553,13 +565,15 @@ class _SeedPicker extends StatelessWidget {
               children: <Widget>[
                 _Swatch(scheme: scheme, selected: isSelected),
                 const SizedBox(height: 6),
-                Text(
-                  seedLabel(l10n, seed),
-                  textAlign: TextAlign.center,
-                  style: theme.textTheme.bodySmall!.copyWith(
-                    fontSize: 13,
-                    fontWeight: FontWeight.w600,
-                    color: theme.colorScheme.onSurface,
+                WholeWords(
+                  child: Text(
+                    seedLabel(l10n, seed),
+                    textAlign: TextAlign.center,
+                    style: theme.textTheme.bodySmall!.copyWith(
+                      fontSize: 13,
+                      fontWeight: FontWeight.w600,
+                      color: theme.colorScheme.onSurface,
+                    ),
                   ),
                 ),
               ],

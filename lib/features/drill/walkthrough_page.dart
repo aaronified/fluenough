@@ -94,7 +94,7 @@ class _WalkthroughPageState extends State<WalkthroughPage> {
       // One swipe's state for each card.
       key: ValueKey<String>(card.id),
       skill: Skill.recognition,
-      pillLabel: card.pos == 'phrase' ? l10n.teachNewPhrase : l10n.teachNewWord,
+      pillLabel: newCardLabel(l10n, state, card),
       deckName: entry.deck.name,
       position: index + 1,
       total: cards.length,

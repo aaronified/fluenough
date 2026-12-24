@@ -30,7 +30,7 @@ import 'package:fluenough/core/updates/release_check.dart';
 import 'package:fluenough/features/decks/import_page.dart';
 import 'package:fluenough/features/downloads/download_page.dart';
 import 'package:fluenough/features/placement/language_picker_page.dart';
-import 'package:fluenough/features/placement/placement_page.dart';
+import 'package:fluenough/features/placement/onboarding_placement.dart';
 import 'package:fluenough/features/report/report_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/widgets/target_text.dart';
@@ -404,6 +404,8 @@ void main() {
     group('first launch', () {
       testWidgets('lists every language on GitHub, downloads the one chosen '
           'as it is chosen, then places', (tester) async {
+        // As the real index does, it says how much of each course is written.
+        remote.index = withUnits(indexFor(remote.files));
         final state = await pump(
           tester,
           downloadingApp(remote: remote, phone: phone),
@@ -422,8 +424,8 @@ void main() {
         expect(remote.asked, contains('decks/es/es-path.yaml'));
         await tapText(tester, l10n.commonContinue);
 
-        // Ready after the first decks: placement asks, on the decks now in.
-        expect(find.byType(PlacementPage), findsOneWidget);
+        // Ready after the first decks: the level check is offered.
+        expect(find.byType(OnboardingPlacementOffer), findsOneWidget);
         expect(find.byType(DownloadPage), findsNothing);
         expect(state.languages.map((l) => l.code), <String>['es']);
         expect(
@@ -1459,6 +1461,26 @@ void main() {
         expect(scripts, contains('devanagari'));
         expect(d.fontDownloading('hi'), isNull);
         expect(d.stateOf('hi', english), LanguageDownloadState.partial);
+      });
+
+      test('a font the learner chose not to download is no update; once '
+          'they want it, it is (#2437)', () async {
+        serve(<String, List<String>>{
+          'hi': <String>[_devanagari, _nastaliq],
+        });
+        final d = downloads()..wantsFont = (script) => script == 'devanagari';
+        await d.open();
+        expect(await d.downloadFirst('hi', english), isNull);
+        expect(await d.downloadRest('hi', english), isNull);
+        expect(phone.fontFiles.keys, <String>[_devanagari]);
+
+        await d.checkForUpdates(english, force: true);
+        expect(d.updates, isEmpty);
+        expect(d.stateOf('hi', english), LanguageDownloadState.upToDate);
+
+        d.wantsFont = (_) => true;
+        await d.checkForUpdates(english, force: true);
+        expect(d.updates.keys, <String>['hi']);
       });
 
       test('a font that does not match the index is thrown away and fails '

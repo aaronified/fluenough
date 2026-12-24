@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'whole_words.dart';
+
 /// A labelled horizontal bar: the summary's score per skill, Progress's
 /// "Correct, by skill" and "Weakest tags".
 ///
@@ -46,9 +48,11 @@ class BarRow extends StatelessWidget {
       children: <Widget>[
         SizedBox(
           width: labelWidth,
-          child: Text(
-            label,
-            style: theme.textTheme.bodyMedium!.merge(labelStyle),
+          child: WholeWords(
+            child: Text(
+              label,
+              style: theme.textTheme.bodyMedium!.merge(labelStyle),
+            ),
           ),
         ),
         const SizedBox(width: 12),

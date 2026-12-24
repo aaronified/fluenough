@@ -7,10 +7,13 @@ import 'app/app_log.dart';
 import 'app/app_scope.dart';
 import 'app/app_state.dart';
 import 'app/interface_locale.dart';
+import 'app/language_offer.dart';
 import 'app/routes.dart';
 import 'app/shell_tab.dart';
 import 'app/storage_persist.dart';
 import 'core/decks/script_fonts.dart';
+import 'core/placement/declaration_options.dart' show builtA1;
+import 'core/progress/streak.dart' show addDays, dateOnly;
 import 'features/decks/decks_page.dart';
 import 'features/downloads/deck_update_prompt.dart';
 import 'features/fonts/font_check_prompt.dart';
@@ -92,6 +95,22 @@ class _FluenoughAppState extends State<FluenoughApp>
       requestPersistentStorage().whenComplete(widget.state.webInstall.load),
     );
     if (widget.splash) _watchStartUp(_splash);
+    _watchDay();
+  }
+
+  /// Fires as the next day begins, so that a screen left open moves to it
+  /// (#2408).
+  Timer? _midnight;
+
+  void _watchDay() {
+    _midnight?.cancel();
+    final now = widget.state.now();
+    final next = addDays(dateOnly(now), 1);
+    _midnight = Timer(next.difference(now) + const Duration(seconds: 1), () {
+      widget.state.checkDay();
+      unawaited(widget.state.homeWidget.flush());
+      _watchDay();
+    });
   }
 
   /// What the splash waits for: the review log read, the catalog read, and
@@ -134,6 +153,7 @@ class _FluenoughAppState extends State<FluenoughApp>
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
+    _midnight?.cancel();
     _removeCatalogListener?.call();
     _disposed = true;
     _splash.dispose();
@@ -149,7 +169,10 @@ class _FluenoughAppState extends State<FluenoughApp>
     switch (lifecycle) {
       case AppLifecycleState.resumed:
         reminders.appResumed();
-        // A new day may have begun while the app was away.
+        // A new day may have begun while the app was away. The timer that
+        // waits for it stands still while the phone sleeps.
+        widget.state.checkDay();
+        _watchDay();
         unawaited(widget.state.homeWidget.flush());
         // Android's installer, if it was open, has been closed (#487).
         widget.state.updates.appResumed();
@@ -312,12 +335,12 @@ class _Home extends StatelessWidget {
             languages: missing,
           );
         }
-        // The languages chosen to Learn on the first launch are each placed
-        // in turn before the app (owner, 2026-11-02). Only one the catalogue
-        // has and that is still learned, whose first decks are on the phone
-        // as the picker waits for them: placing against a partial course
-        // would place wrong. Any other is dropped from the saved list, so
-        // that a language that cannot be offered never holds the app back.
+        // The languages chosen to Learn on the first launch are each offered
+        // Find my level in turn before the app (owner, 2026-11-02): one still
+        // learned, with a level to find. Its first decks are waited for; the
+        // catalogue takes a moment more to read them, and the offer waits for
+        // that too (#2425). Any other is dropped from the saved list, so that
+        // a language that cannot be offered never holds the app back.
         final loading = state.status == CatalogStatus.loading;
         final downloads = state.deckDownloads;
         final spoken = state.settings.spokenLanguages;
@@ -329,9 +352,16 @@ class _Home extends StatelessWidget {
             offers.add(code);
             continue;
           }
+          final listed = downloads?.index?.language(code);
+          final known = state.languages.any((l) => l.code == code);
           if (!state.learningCodes.contains(code) ||
-              !state.languages.any((l) => l.code == code) ||
-              (downloads?.index?.language(code)?.appTooOld ?? false)) {
+              (listed?.appTooOld ?? false) ||
+              // Neither on the phone nor on its way to it.
+              (!known &&
+                  (downloads == null ||
+                      (downloads.index != null && listed == null))) ||
+              ((known || listed != null) &&
+                  state.builtLevelOf(code) < builtA1)) {
             continue;
           }
           offers.add(code);
@@ -426,27 +456,27 @@ class AppShell extends StatelessWidget {
                     if (changed) AppScope.read(context).haptics.select();
                   },
                   destinations: <Widget>[
-                    NavigationDestination(
+                    _ShellDestination(
                       icon: const Icon(Icons.home_outlined),
                       selectedIcon: const Icon(Icons.home),
                       label: l10n.navToday,
                     ),
-                    NavigationDestination(
+                    _ShellDestination(
                       icon: const Icon(Icons.layers_outlined),
                       selectedIcon: const Icon(Icons.layers),
                       label: l10n.navDecks,
                     ),
-                    NavigationDestination(
+                    _ShellDestination(
                       icon: const Icon(Icons.book_outlined),
                       selectedIcon: const Icon(Icons.book),
                       label: l10n.navWords,
                     ),
-                    NavigationDestination(
+                    _ShellDestination(
                       icon: const Icon(Icons.insert_chart_outlined),
                       selectedIcon: const Icon(Icons.insert_chart),
                       label: l10n.navProgress,
                     ),
-                    NavigationDestination(
+                    _ShellDestination(
                       icon: const _SettingsIcon(Icons.settings_outlined),
                       selectedIcon: const _SettingsIcon(Icons.settings),
                       label: l10n.navSettings,
@@ -460,6 +490,70 @@ class AppShell extends StatelessWidget {
       ),
     );
   }
+}
+
+/// A tab of the bottom bar whose label keeps to one line: it is set smaller
+/// where the word is wider than its fifth of the bar, as Tamil's are at any
+/// size and "Progress" at large text (#2458).
+class _ShellDestination extends StatelessWidget {
+  const _ShellDestination({
+    required this.icon,
+    required this.selectedIcon,
+    required this.label,
+  });
+
+  final Widget icon;
+  final Widget selectedIcon;
+  final String label;
+
+  /// The largest text [NavigationDestination] draws its label at.
+  static const double _largestLabel = 1.3;
+
+  @override
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, constraints) {
+      final theme = NavigationBarTheme.of(context);
+      final style = theme.labelTextStyle;
+      // The theme's label style has a colour and no size: the size is the one
+      // the label inherits from the bar's Material.
+      final inherited = Theme.of(context).textTheme.bodyMedium!;
+      var scale = 1.0;
+      if (constraints.maxWidth.isFinite) {
+        final painter = TextPainter(
+          text: TextSpan(
+            text: label,
+            style: inherited.merge(
+              style?.resolve(const <WidgetState>{WidgetState.selected}),
+            ),
+          ),
+          textDirection: Directionality.of(context),
+          textScaler: MediaQuery.textScalerOf(context)
+              .clamp(maxScaleFactor: _largestLabel),
+          maxLines: 1,
+        )..layout();
+        // A little air, so that neighbours never touch.
+        final room = constraints.maxWidth - 6;
+        if (painter.width > room && room > 0) scale = room / painter.width;
+        painter.dispose();
+      }
+      return NavigationBarTheme(
+        data: theme.copyWith(
+          labelTextStyle: scale == 1
+              ? style
+              : WidgetStateProperty.resolveWith(
+                  (states) => inherited
+                      .merge(style?.resolve(states))
+                      .apply(fontSizeFactor: scale, letterSpacingFactor: scale),
+                ),
+        ),
+        child: NavigationDestination(
+          icon: icon,
+          selectedIcon: selectedIcon,
+          label: label,
+        ),
+      );
+    },
+  );
 }
 
 /// The Settings tab's [icon], with a dot while a newer version is out

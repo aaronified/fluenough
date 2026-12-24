@@ -471,7 +471,7 @@ void main() {
       expect(state.unlockedSince('bn', start)?.words, 1, reason: 'after load');
       expect(tester.takeException(), isNull);
       expect(find.byType(SummaryPage), findsOneWidget);
-      expect(find.text(l10n.summaryLanguageDone('Bengali')), findsOneWidget);
+      expect(find.text(l10n.summaryTitle), findsOneWidget);
       // The summary is a lazy list: scroll until the card is built.
       await tester.scrollUntilVisible(
         find.text(l10n.summaryUnlockedTitle),

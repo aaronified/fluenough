@@ -20,6 +20,7 @@ import '../../core/placement/item_registry.dart' show RegItem;
 import '../../core/placement/saved_run.dart' show placementDeckSetKey;
 import '../../core/placement/saved_v3_run.dart';
 import '../../core/placement/sentence_gate.dart' show SentenceFault;
+import '../../core/placement/v3_result.dart';
 import '../../core/placement/v3_session.dart';
 import '../../core/placement/skills_in_play.dart';
 import '../../l10n/app_localizations.dart';
@@ -27,6 +28,7 @@ import '../../ui/widgets/snack.dart';
 import 'find_level_labels.dart';
 import 'find_level_declaration.dart';
 import 'find_level_preparing.dart';
+import 'path_places.dart';
 import 'v3_run_page.dart';
 
 /// What a tap of Find my level checks and what it is called, for a language
@@ -85,6 +87,18 @@ Future<PlacementRunPlan?> _readThenPlan(
   return state.placementRunPlan(code, native: native);
 }
 
+/// How a tap of Find my level ended.
+enum FindLevelEnd {
+  /// Backed out, paused, or there was nothing to check: nothing was decided.
+  cancelled,
+
+  /// The learner said they start from nothing.
+  beginner,
+
+  /// The check was finished and its outcome kept.
+  done,
+}
+
 /// Find my level, after the decks are on the phone (wiki/Plan-Placement-V2.md,
 /// steps 3 and 4): a paused run is offered back; else the declaration
 /// ("How well do you know it?"), whose Back cancels everything and writes
@@ -93,7 +107,7 @@ Future<PlacementRunPlan?> _readThenPlan(
 ///
 /// [built] is how many levels the path is written to the end of
 /// (`B1Progress.builtLevel`): below A1 nothing is offered.
-Future<void> startFindLevel(
+Future<FindLevelEnd> startFindLevel(
   BuildContext context, {
   required AppState state,
   required String code,
@@ -104,7 +118,7 @@ Future<void> startFindLevel(
 }) async {
   final l10n = AppLocalizations.of(context)!;
   final navigator = Navigator.of(context);
-  if (built < builtA1) return;
+  if (built < builtA1) return FindLevelEnd.cancelled;
   final native = state.courseNative(code);
   final planned = state.placementRunPlan(code, native: native);
   // One language at a time (ADR-0062): a language whose decks are not read
@@ -113,10 +127,10 @@ Future<void> startFindLevel(
   final plan = reading
       ? await _readThenPlan(context, state, code, native)
       : planned;
-  if (!context.mounted) return;
+  if (!context.mounted) return FindLevelEnd.cancelled;
   if (plan == null) {
     showAppSnackBar(context, l10n.findLevelNoCourse(name));
-    return;
+    return FindLevelEnd.cancelled;
   }
   // The cards kept out of the sentence questions (a phrase, a template, a
   // reading deck's question) are logged with their cause, for the deck
@@ -152,7 +166,7 @@ Future<void> startFindLevel(
     code,
     bandOfBuilt(built),
   );
-  if (!context.mounted) return;
+  if (!context.mounted) return FindLevelEnd.cancelled;
   final settings = state.settings;
   final pick = findLevelSkillsOf(
     state,
@@ -174,6 +188,16 @@ Future<void> startFindLevel(
   final before = unconfirmed
       ? state.creditedLevelsOf(code, plan)
       : const <PlacementSkill, int>{};
+  // What any earlier check credited: a result below it asks before it takes
+  // the credit above it back (#2417).
+  final held = state.creditedLevelsOf(code, plan, all: true);
+  bool lowers(V3Result result, Map<PlacementSkill, int> overrides) =>
+      result.skills.any(
+        (s) =>
+            // Read and Write that wait for the script start from nothing.
+            (s.placed || s.status == V3Status.needsScript) &&
+            (overrides[s.skill] ?? s.startUnit) - 1 < (held[s.skill] ?? -1),
+      );
   final deckSet = placementDeckSetKey(plan.data);
   int nowSeconds() => state.now().millisecondsSinceEpoch ~/ 1000;
 
@@ -228,7 +252,7 @@ Future<void> startFindLevel(
         ],
       ),
     );
-    if (carryOn == null || !context.mounted) return;
+    if (carryOn == null || !context.mounted) return FindLevelEnd.cancelled;
     if (!carryOn) {
       settings.setPlacementRun(code, null);
       saved = null;
@@ -260,14 +284,14 @@ Future<void> startFindLevel(
     final wanted = <PlacementSkill>{...pick.skills, ...before.keys};
     if (wanted.isEmpty) {
       showAppSnackBar(context, l10n.findLevelNothingToCheck);
-      return;
+      return FindLevelEnd.cancelled;
     }
     inPlay = placementSkillsForDevice(wanted, voice: canPlay);
     // Hear was the only skill and there is no voice: nothing can be checked,
     // so nothing is asked and nothing is written.
     if (inPlay.isEmpty) {
       showAppSnackBar(context, l10n.findLevelNothingToCheckNoVoice(name));
-      return;
+      return FindLevelEnd.cancelled;
     }
     final answer = await navigator.push<PlacementDeclaration>(
       MaterialPageRoute<PlacementDeclaration>(
@@ -279,12 +303,18 @@ Future<void> startFindLevel(
       ),
     );
     // Back: the whole of Find my level is cancelled and nothing is written.
-    if (answer == null || !context.mounted) return;
-    // Beginner skips the run: nothing is asked, credited or stored, and the
-    // learner starts from the beginning with the skills as they are.
+    if (answer == null || !context.mounted) return FindLevelEnd.cancelled;
+    // Beginner skips the run: nothing is asked or credited, and the learner
+    // starts from the beginning with the skills as they are. What an earlier
+    // check credited is taken back first, once they say so (#2417).
     if (answer == PlacementDeclaration.beginner) {
+      if (state.holdsPlacement(code)) {
+        final sure = await _confirmBeginner(context, name);
+        if (sure != true || !context.mounted) return FindLevelEnd.cancelled;
+        state.withdrawPlacement(code);
+      }
       showAppSnackBar(context, l10n.findLevelBeginnerToast(name));
-      return;
+      return FindLevelEnd.beginner;
     }
     declaration = answer;
     seed = nowSeconds() & 0x7fffffff;
@@ -316,7 +346,7 @@ Future<void> startFindLevel(
       ),
     );
     // Back or Cancel: nothing is asked or written; the build goes on.
-    if (items == null || !context.mounted) return;
+    if (items == null || !context.mounted) return FindLevelEnd.cancelled;
   }
 
   var ready = items;
@@ -401,8 +431,9 @@ Future<void> startFindLevel(
         run: current,
         languageName: name,
         language: plan.language,
+        shown: plan.shown,
         native: plan.native,
-        cardOf: plan.data.cardById,
+        cardOf: plan.card ?? plan.data.cardById,
         // A new run: "I do read it" skips the script check, "Check the
         // letters again" asks it again.
         restart: (start) {
@@ -413,6 +444,17 @@ Future<void> startFindLevel(
           return current;
         },
         onProgress: save,
+        places: PathPlaces.of(state, code, native: native),
+        // The skills the learner has in play that this phone cannot check.
+        untested: <PlacementSkill>[
+          for (final skill in pick.skills)
+            if (!inPlay.contains(skill)) skill,
+        ],
+        lowers: lowers,
+        onKeepOld: () {
+          state.keepOldLevel(code);
+          toast = l10n.findLevelToastOldKept(name);
+        },
         // The outcome is written when Done is pressed, and the paused run
         // dropped once it is: a write that throws keeps the run to be
         // carried on.
@@ -426,6 +468,7 @@ Future<void> startFindLevel(
             toast = l10n.findLevelToastOldKept(name);
             return;
           }
+          final lower = lowers(result, overrides);
           state.logPlacementOutcome(
             code,
             current,
@@ -438,11 +481,16 @@ Future<void> startFindLevel(
             code,
             plan,
             result,
-            overrides: overrides,
+            overrides: <PlacementSkill, int>{
+              if (lower)
+                for (final s in result.skills)
+                  if (s.status == V3Status.needsScript) s.skill: 0,
+              ...overrides,
+            },
             native: native,
-            recheck: unconfirmed,
+            recheck: unconfirmed || lower,
           );
-          if (unconfirmed) toast = l10n.findLevelToastNewSet(name);
+          if (unconfirmed || lower) toast = l10n.findLevelToastNewSet(name);
         },
         recheck: unconfirmed
             ? FindLevelRecheck(
@@ -457,7 +505,32 @@ Future<void> startFindLevel(
       ),
     ),
   );
-  if (done == true && context.mounted) {
+  if (done != true) return FindLevelEnd.cancelled;
+  if (context.mounted) {
     showAppSnackBar(context, toast ?? l10n.languagesToastLevel(name));
   }
+  return FindLevelEnd.done;
+}
+
+/// Asks before Beginner takes back what an earlier check credited.
+Future<bool?> _confirmBeginner(BuildContext context, String name) {
+  final l10n = AppLocalizations.of(context)!;
+  return showDialog<bool>(
+    context: context,
+    builder: (context) => AlertDialog(
+      title: Text(l10n.findLevelBeginnerTitle(name)),
+      content: Text(l10n.findLevelTakeBackBody),
+      actions: <Widget>[
+        TextButton(
+          onPressed: () => Navigator.of(context).pop(false),
+          child: Text(l10n.commonCancel),
+        ),
+        TextButton(
+          key: const ValueKey<String>('find-level-beginner-sure'),
+          onPressed: () => Navigator.of(context).pop(true),
+          child: Text(l10n.placementStartAtBeginning),
+        ),
+      ],
+    ),
+  );
 }

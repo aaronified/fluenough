@@ -76,7 +76,7 @@ class InputModeChoice extends StatelessWidget {
             SegmentOption<String>(
               value: _translit,
               label: l10n.drillInputTranslit,
-              leading: const Icon(Icons.abc, size: 20),
+              leading: const Icon(Icons.abc, size: 28),
             ),
         ],
       ),

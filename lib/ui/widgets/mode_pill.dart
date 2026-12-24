@@ -5,6 +5,7 @@ import '../../l10n/app_localizations.dart';
 import '../skill_visuals.dart';
 import '../theme.dart';
 import 'hint.dart';
+import 'whole_words.dart';
 
 /// The three sizes the design draws a skill's pill in.
 enum ModePillSize {
@@ -74,12 +75,14 @@ class ModePill extends StatelessWidget {
             Icon(skill.icon, size: 16, color: fg),
             const SizedBox(width: 6),
             Flexible(
-              child: Text(
-                _label(AppLocalizations.of(context)!),
-                textAlign: TextAlign.start,
-                style: theme.textTheme.labelLarge!.copyWith(
-                  color: fg,
-                  fontSize: 13,
+              child: WholeWords(
+                child: Text(
+                  _label(AppLocalizations.of(context)!),
+                  textAlign: TextAlign.start,
+                  style: theme.textTheme.labelLarge!.copyWith(
+                    color: fg,
+                    fontSize: 13,
+                  ),
                 ),
               ),
             ),

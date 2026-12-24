@@ -11,11 +11,13 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/deck_downloads.dart';
 import 'package:fluenough/app/downloaded_decks.dart';
+import 'package:fluenough/app/item_search.dart';
 import 'package:fluenough/core/data/sections.dart';
 import 'package:fluenough/core/search/search_items.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/decks/search_tabs.dart';
 import 'package:fluenough/features/topics/topic_page.dart';
+import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/l10n/app_localizations_en.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -117,6 +119,25 @@ void main() {
       ]);
     });
 
+    test('are named in the app\'s language, the file\'s name in it first', () {
+      final hindi = lookupAppLocalizations(const Locale('hi'));
+      String name(DeckSections sections, String kind) =>
+          searchKindName(hindi, sections, const <String>['hi', 'en'], kind);
+      expect(name(sections, 'decks'), hindi.searchKindDecks);
+      expect(name(sections, 'later'), 'later');
+      const own = DeckSections(
+        searchKinds: <SearchKindInfo>[
+          SearchKindInfo(
+            id: 'decks',
+            names: <String, String>{'en': 'Decks', 'hi': 'गड्डी'},
+            row: 'deck',
+            order: 1,
+          ),
+        ],
+      );
+      expect(name(own, 'decks'), 'गड्डी');
+    });
+
     test('have no tab at all for no result', () {
       expect(tabs(const <ItemResult>[]), isEmpty);
     });
@@ -127,9 +148,22 @@ void main() {
       final results = <ItemResult>[
         _result('topics', 2, fields: <String>['house', 'te-form']),
       ];
-      expect(correctedQuery('hose', results), 'house');
-      expect(correctedQuery('house', results), isNull);
-      expect(correctedQuery('zzzzzz', results), isNull);
+      expect(correctionOfItems('hose', results)?.text, 'house');
+      expect(correctionOfItems('house', results), isNull);
+      expect(correctionOfItems('zzzzzz', results), isNull);
+    });
+
+    test('is never put right with an id the app keeps to itself', () {
+      const concept = ItemResult(
+        row: ItemRow(
+          type: SearchItemType.concept,
+          id: 'zz:conditional-nara',
+          kind: ResultKind.concepts,
+          fields: <String>['conditional-nara', 'conditional nara'],
+        ),
+        rank: 6,
+      );
+      expect(correctionOfItems('conditionel', <ItemResult>[concept]), isNull);
     });
   });
 
@@ -165,8 +199,13 @@ void main() {
       expect(_tab('Words'), findsOneWidget);
       expect(_tab('Units'), findsNothing);
       expect(_tab('Proverbs'), findsNothing);
-      // The best match opens first, with its dot.
+      // "house" is a word of the course: the word opens first, with its dot.
       expect(tester.widget<TabBar>(find.byType(TabBar)).controller!.index, 0);
+      expect(find.text('casa'), findsOneWidget);
+      await tester.ensureVisible(_tab('Situations'));
+      await tester.pumpAndSettle();
+      await tester.tap(_tab('Situations'));
+      await tester.pumpAndSettle();
       expect(find.text('House visit'), findsOneWidget);
     });
 
@@ -175,6 +214,8 @@ void main() {
     ) async {
       usePhone(tester);
       await _show(tester, state, 'house');
+      await tester.ensureVisible(_tab('Topics'));
+      await tester.pumpAndSettle();
       await tester.tap(_tab('Topics'));
       await tester.pumpAndSettle();
       expect(find.text('House words'), findsOneWidget);
@@ -205,6 +246,64 @@ void main() {
       await _show(tester, state, 'words');
       // Topics, Decks, Units: the remembered tab is the third.
       expect(tester.widget<TabBar>(find.byType(TabBar)).controller!.index, 2);
+      // A word of the course comes before the tab remembered.
+      SearchSession.of(state).lastKind = 'topics';
+      await _show(tester, state, 'house');
+      expect(find.text('casa'), findsOneWidget);
+    });
+
+    testWidgets('a type under "Find by type" lists everything of it', (
+      tester,
+    ) async {
+      usePhone(tester);
+      await _show(tester, state, '');
+      Future<void> open() async {
+        await tester.ensureVisible(find.byType(TextField));
+        await tester.pumpAndSettle();
+        await tester.tap(find.byType(TextField));
+        await tester.pumpAndSettle();
+      }
+
+      await open();
+      // Units, of which the course has three; multi-word verbs, of which it
+      // has none, are not offered.
+      expect(find.widgetWithText(ActionChip, 'Units'), findsOneWidget);
+      expect(find.widgetWithText(ActionChip, 'Multi-word verbs'), findsNothing);
+      final topics = find.widgetWithText(ActionChip, 'Topics');
+      await tester.ensureVisible(topics);
+      await tester.pumpAndSettle();
+      await tester.tap(topics);
+      await tester.pumpAndSettle();
+      expect(find.widgetWithText(InputChip, 'Topics'), findsOneWidget);
+      for (final name in <String>['House words', 'Library words']) {
+        expect(find.text(name), findsOneWidget, reason: name);
+      }
+      expect(find.text('House visit'), findsNothing);
+      // What is typed looks in the type alone.
+      await tester.enterText(find.byType(TextField), 'house');
+      // The search waits for a pause in the typing.
+      await tester.pump(const Duration(milliseconds: 200));
+      await tester.pumpAndSettle();
+      expect(find.text('House words'), findsOneWidget);
+      expect(find.text('Library words'), findsNothing);
+      expect(find.text('casa'), findsNothing);
+      // The end button takes the type off.
+      await tester.tap(find.byTooltip(_l10n.decksSearchClear));
+      await tester.pumpAndSettle();
+      expect(find.byType(InputChip), findsNothing);
+    });
+
+    testWidgets('kind: leaves out what the course has nothing of', (
+      tester,
+    ) async {
+      usePhone(tester);
+      await _show(tester, state, '');
+      await tester.enterText(find.byType(TextField), 'kind:');
+      await tester.pumpAndSettle();
+      expect(find.text(_l10n.searchKindWords), findsWidgets);
+      expect(find.text(_l10n.cultureKindProverb), findsOneWidget);
+      expect(find.text(_l10n.recMediumPodcast), findsNothing);
+      expect(find.text(_l10n.searchKindReading), findsNothing);
     });
 
     testWidgets('lists a unit and a topic of a higher level, which open', (
@@ -345,12 +444,14 @@ void main() {
         themeMode: mode,
       );
       if (tab != null) {
+        await tester.ensureVisible(_tab(tab));
+        await tester.pumpAndSettle();
         await tester.tap(_tab(tab));
         await tester.pumpAndSettle();
       }
     };
 
-    screen('situations tab', results('house'));
+    screen('situations tab', results('house', tab: 'Situations'));
     screen('topics tab', results('house', tab: 'Topics'));
     screen('words tab', results('house', tab: 'Words'));
     screen('a professional situation', results('medicine'));

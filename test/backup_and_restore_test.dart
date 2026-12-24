@@ -96,10 +96,11 @@ AppBackup make({
   Map<String, String> stored = settings,
   BackupKind kind = BackupKind.you,
   String? forVersion,
+  DateTime? on,
 }) => AppBackup(
   appVersion: '0.5.0',
   schemaVersion: 7,
-  createdAt: at,
+  createdAt: on ?? at,
   log: log ?? LogJsonl.encode(reviews, actions),
   settings: stored,
   downloads: const <String>['bn', 'hi'],
@@ -785,9 +786,36 @@ void main() {
       expect(files.saved.single.name, endsWith('.fnbackup'));
       expect(find.text(l10n.settingsDataBackedUp), findsOneWidget);
       expect(state.backups.recent, hasLength(1));
-      expect(find.text(l10n.settingsBackupMadeByYou('Sep 28')), findsOneWidget);
+      expect(
+        find.text(l10n.settingsBackupMadeByYou('Sep 28, 7:00 PM')),
+        findsOneWidget,
+      );
       expect(find.text(l10n.settingsBackupReviews(0)), findsOneWidget);
       expect(find.text(l10n.settingsDataRecentDesc), findsNothing);
+    });
+
+    testWidgets('two backups of one day are told apart by the time (#2496)', (
+      tester,
+    ) async {
+      usePhone(tester);
+      final store = MemoryBackupStore();
+      for (final hour in const <int>[9, 18]) {
+        await store.add(
+          make(on: DateTime(2026, 9, 28, hour, 5), kind: BackupKind.delete),
+        );
+      }
+      await pumpScreen(
+        tester,
+        const YourDataPage(),
+        state: AppState.test(backupStore: store),
+      );
+      final l10n = l10nOf(tester);
+      for (final when in const <String>['Sep 28, 9:05 AM', 'Sep 28, 6:05 PM']) {
+        expect(
+          find.text(l10n.settingsBackupBeforeDelete(when)),
+          findsOneWidget,
+        );
+      }
     });
 
     group('Restore', () {
@@ -806,7 +834,7 @@ void main() {
 
           expect(find.text(l10n.settingsRestoreTitle), findsOneWidget);
           expect(
-            find.text(l10n.settingsBackupMadeByYou('Sep 28')),
+            find.text(l10n.settingsBackupMadeByYou('Sep 28, 6:40 PM')),
             findsNWidgets(2),
           );
           expect(find.text(l10n.settingsRestoreByApp('0.5.0')), findsOneWidget);
@@ -857,7 +885,7 @@ void main() {
             );
             expect(app.state.settings.speechRate, 0.6);
             expect(
-              find.text(l10n.settingsBackupBeforeRestore('Sep 28')),
+              find.text(l10n.settingsBackupBeforeRestore('Sep 28, 6:45 PM')),
               findsOneWidget,
             );
           }
@@ -875,6 +903,9 @@ void main() {
             await pumpScreen(tester, const YourDataPage(), state: state);
             final l10n = l10nOf(tester);
             await tester.tap(find.text(l10n.settingsDataRestore));
+            await tester.pumpAndSettle();
+            // The sheet scrolls where it is taller than the phone.
+            await tester.ensureVisible(find.text(l10n.settingsRestoreConfirm));
             await tester.pumpAndSettle();
             await tester.tap(find.text(l10n.settingsRestoreConfirm));
             await tester.pumpAndSettle();

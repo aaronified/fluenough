@@ -5,6 +5,7 @@ import 'package:flutter/material.dart' hide Card;
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/features.dart';
+import '../../app/memory_progress.dart' show ProgressKey;
 import '../../app/skill.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
@@ -13,6 +14,7 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/target_text.dart';
+import '../decks/word_sheet.dart';
 import 'leeches.dart';
 import 'stats_numbers.dart';
 
@@ -22,7 +24,8 @@ import 'stats_numbers.dart';
 /// lapses, or only [language]'s when opened from that language's Progress.
 /// Reset and Set aside are appended to [LeechActions], never taken out of the
 /// review log; a card acted on stays listed, dimmed, so the action can be
-/// undone.
+/// undone, and is under Dealt with from the next time the page opens. A tap
+/// on a card opens its sheet, where its note is (#2495).
 ///
 /// One language at a time (ADR-0062), a language's page reads that language's
 /// unit first, and the list of every language names the languages whose
@@ -39,6 +42,10 @@ class LeechesPage extends StatefulWidget {
 }
 
 class _LeechesPageState extends State<LeechesPage> {
+  /// Which cards were still open when the page first listed them: a card
+  /// acted on now keeps its place, with its Undo under the finger.
+  final Map<ProgressKey, bool> _open = <ProgressKey, bool>{};
+
   @override
   void initState() {
     super.initState();
@@ -81,6 +88,15 @@ class _LeechesPageState extends State<LeechesPage> {
                     languageOf(leech.card.deckId) == language)
                   leech,
             ];
+            final open = <Leech>[];
+            final handled = <Leech>[];
+            for (final leech in leeches) {
+              final isOpen = _open.putIfAbsent(
+                leech.key,
+                () => actions.statusOf(leech.key) == LeechStatus.active,
+              );
+              (isOpen ? open : handled).add(leech);
+            }
             // Every language's list: those whose cards are not read yet.
             final unread = language == null
                 ? unreadLeeches(
@@ -132,12 +148,18 @@ class _LeechesPageState extends State<LeechesPage> {
                     count: entry.value,
                   ),
                 ],
-                for (final leech in leeches) ...<Widget>[
+                for (final (index, leech) in <Leech>[
+                  ...open,
+                  ...handled,
+                ].indexed) ...<Widget>[
+                  if (handled.isNotEmpty && open.isNotEmpty && index == 0)
+                    _GroupHeading(l10n.leechesOpen(open.length)),
+                  if (index == open.length)
+                    _GroupHeading(l10n.leechesHandled(handled.length)),
                   const SizedBox(height: 12),
                   LeechCard(
                     leech: leech,
                     status: actions.statusOf(leech.key),
-                    reset: actions.isReset(leech.key),
                     onReset: () =>
                         actions.toggleReset(leech.key, now: state.now()),
                     onSetAside: () =>
@@ -151,6 +173,22 @@ class _LeechesPageState extends State<LeechesPage> {
       ),
     );
   }
+}
+
+/// The heading over the cards still open, or over those dealt with.
+class _GroupHeading extends StatelessWidget {
+  const _GroupHeading(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsetsDirectional.fromSTEB(8, 20, 8, 0),
+    child: Semantics(
+      header: true,
+      child: Text(text, style: Theme.of(context).textTheme.titleMedium),
+    ),
+  );
 }
 
 /// The leeches of a language whose cards are not read yet: how many there
@@ -205,14 +243,15 @@ class _UnreadLeeches extends StatelessWidget {
 }
 
 /// One leech: its target, meaning, deck and skill, how often it was missed,
-/// and Reset / Set aside. Dimmed once either is done, with the button that
-/// was used becoming Undo or Bring back.
+/// and Reset / Set aside. Once either is done its words are dimmed, never the
+/// buttons, and what was done last is what a button takes back: Undo a reset,
+/// or Bring back a card set aside, which, if it was reset before, then offers
+/// its Undo again.
 class LeechCard extends StatelessWidget {
   const LeechCard({
     super.key,
     required this.leech,
     required this.status,
-    this.reset = false,
     required this.onReset,
     required this.onSetAside,
   });
@@ -220,9 +259,6 @@ class LeechCard extends StatelessWidget {
   final Leech leech;
   final LeechStatus status;
 
-  /// Whether a reset holds, which a pair set aside may also be: Undo is
-  /// offered for it either way.
-  final bool reset;
   final VoidCallback onReset;
   final VoidCallback onSetAside;
 
@@ -251,7 +287,7 @@ class LeechCard extends StatelessWidget {
           )
         : button;
 
-    final resetLabel = reset || status == LeechStatus.reset
+    final resetLabel = status == LeechStatus.reset
         ? l10n.commonUndo
         : l10n.leechesReset;
     final setAsideLabel = status == LeechStatus.setAside
@@ -280,87 +316,94 @@ class LeechCard extends StatelessWidget {
       ),
     );
 
-    return AnimatedOpacity(
-      opacity: status == LeechStatus.active ? 1 : 0.6,
-      duration: const Duration(milliseconds: 200),
-      child: Container(
-        padding: const EdgeInsetsDirectional.all(16),
-        decoration: BoxDecoration(
-          color: scheme.surfaceContainerLow,
-          borderRadius: BorderRadius.circular(AppRadii.card),
-        ),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: <Widget>[
-            MergeSemantics(
-              child: Row(
-                children: <Widget>[
-                  Expanded(
-                    flex: 2,
-                    child: ConstrainedBox(
-                      constraints: const BoxConstraints(minWidth: 64),
-                      child: TargetText(
-                        leech.card.target,
-                        language: entry.language,
-                        fontSize: 26,
-                        textAlign: TextAlign.start,
-                        card: leech.card,
+    return Material(
+      color: scheme.surfaceContainerLow,
+      borderRadius: BorderRadius.circular(AppRadii.card),
+      clipBehavior: Clip.antiAlias,
+      // hint-ok: shows text
+      child: InkWell(
+        onTap: () =>
+            showWordSheet(context, card: leech.card, language: entry.language),
+        child: Padding(
+          padding: const EdgeInsetsDirectional.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              // Its words are the card's own label, read with its tap: a
+              // node of their own would leave the card without one.
+              AnimatedOpacity(
+                opacity: status == LeechStatus.active ? 1 : 0.6,
+                duration: const Duration(milliseconds: 200),
+                child: Row(
+                  children: <Widget>[
+                    Expanded(
+                      flex: 2,
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(minWidth: 64),
+                        child: TargetText(
+                          leech.card.target,
+                          language: entry.language,
+                          fontSize: 26,
+                          textAlign: TextAlign.start,
+                          card: leech.card,
+                        ),
                       ),
                     ),
-                  ),
-                  const SizedBox(width: 16),
-                  Expanded(
-                    flex: 3,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: <Widget>[
-                        Text(
-                          leech.card.native,
-                          style: theme.textTheme.bodyLarge!.copyWith(
-                            fontSize: 15,
-                            fontWeight: FontWeight.w600,
+                    const SizedBox(width: 16),
+                    Expanded(
+                      flex: 3,
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: <Widget>[
+                          Text(
+                            leech.card.native,
+                            style: theme.textTheme.bodyLarge!.copyWith(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w600,
+                            ),
                           ),
-                        ),
-                        Text(
-                          meta,
-                          style: theme.textTheme.bodySmall!.copyWith(
-                            fontSize: 13,
-                            color: scheme.onSurfaceVariant,
+                          Text(
+                            meta,
+                            style: theme.textTheme.bodySmall!.copyWith(
+                              fontSize: 13,
+                              color: scheme.onSurfaceVariant,
+                            ),
                           ),
-                        ),
-                      ],
+                        ],
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    lapses,
+                  ],
+                ),
+              ),
+              const SizedBox(height: 12),
+              Wrap(
+                alignment: WrapAlignment.end,
+                spacing: 8,
+                runSpacing: 8,
+                children: <Widget>[
+                  if (status != LeechStatus.setAside)
+                    gate(
+                      resetLabel,
+                      OutlinedButton(
+                        style: AppButtonStyles.compact(context),
+                        onPressed: incoming ? null : onReset,
+                        child: Text(resetLabel),
+                      ),
+                    ),
+                  gate(
+                    setAsideLabel,
+                    FilledButton.tonal(
+                      style: AppButtonStyles.compact(context),
+                      onPressed: incoming ? null : onSetAside,
+                      child: Text(setAsideLabel),
                     ),
                   ),
-                  const SizedBox(width: 12),
-                  lapses,
                 ],
               ),
-            ),
-            const SizedBox(height: 12),
-            Wrap(
-              alignment: WrapAlignment.end,
-              spacing: 8,
-              runSpacing: 8,
-              children: <Widget>[
-                gate(
-                  resetLabel,
-                  OutlinedButton(
-                    style: AppButtonStyles.compact(context),
-                    onPressed: incoming ? null : onReset,
-                    child: Text(resetLabel),
-                  ),
-                ),
-                gate(
-                  setAsideLabel,
-                  FilledButton.tonal(
-                    style: AppButtonStyles.compact(context),
-                    onPressed: incoming ? null : onSetAside,
-                    child: Text(setAsideLabel),
-                  ),
-                ),
-              ],
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );

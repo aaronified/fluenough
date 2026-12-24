@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../../app/features.dart';
 import '../../core/search/query.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/hint.dart';
+import '../../ui/widgets/incoming.dart';
 import 'unit_search.dart' show SearchSuggestion, searchKindLabel;
 
 /// A token's value as its chip and its menu show it.
@@ -88,9 +90,12 @@ class DeckSearchBar extends StatelessWidget {
     required this.chips,
     required this.chipLabel,
     required this.editing,
+    this.typeLabel,
     required this.onChanged,
+    required this.onSubmitted,
     required this.onChipTap,
     required this.onChipRemove,
+    this.onTypeRemove,
     required this.onBackspaceEmpty,
     required this.showEnd,
     required this.endTooltip,
@@ -111,9 +116,17 @@ class DeckSearchBar extends StatelessWidget {
   /// The chip whose value is being changed, outlined.
   final SearchToken? editing;
 
+  /// The type of result chosen under "Find by type", as its chip shows it, or
+  /// null for none. It has no value to change, only to take off.
+  final String? typeLabel;
+
   final ValueChanged<String> onChanged;
+
+  /// Enter, or the keyboard's search key, was pressed.
+  final ValueChanged<String> onSubmitted;
   final ValueChanged<SearchToken> onChipTap;
   final ValueChanged<SearchToken> onChipRemove;
+  final VoidCallback? onTypeRemove;
 
   /// Backspace pressed in an empty text: the last chip goes.
   final VoidCallback onBackspaceEmpty;
@@ -194,7 +207,11 @@ class DeckSearchBar extends StatelessWidget {
                         if (chips[token] case final value?)
                           token: chipLabel(token, value),
                     };
-                    final field = _fieldWidth(context, labels.values, width);
+                    final type = typeLabel;
+                    final field = _fieldWidth(context, <String>[
+                      ?type,
+                      ...labels.values,
+                    ], width);
                     return Padding(
                       padding: const EdgeInsetsDirectional.symmetric(
                         vertical: 4,
@@ -207,6 +224,15 @@ class DeckSearchBar extends StatelessWidget {
                         runSpacing: 4,
                         crossAxisAlignment: WrapCrossAlignment.center,
                         children: <Widget>[
+                          if (type != null)
+                            InputChip(
+                              label: Text(type),
+                              visualDensity: VisualDensity.compact,
+                              onDeleted: onTypeRemove,
+                              deleteButtonTooltipMessage: l10n.searchChipRemove(
+                                type,
+                              ),
+                            ),
                           for (final entry in labels.entries)
                             Semantics(
                               label: l10n.searchChipChange(entry.value),
@@ -233,7 +259,7 @@ class DeckSearchBar extends StatelessWidget {
                                     event.logicalKey ==
                                         LogicalKeyboardKey.backspace &&
                                     controller.text.isEmpty &&
-                                    chips.isNotEmpty) {
+                                    (chips.isNotEmpty || type != null)) {
                                   onBackspaceEmpty();
                                   return KeyEventResult.handled;
                                 }
@@ -243,9 +269,20 @@ class DeckSearchBar extends StatelessWidget {
                                 controller: controller,
                                 focusNode: focusNode,
                                 onChanged: onChanged,
+                                onSubmitted: onSubmitted,
+                                // A filter picked from the menu puts the
+                                // cursor after its colon; a browser or a
+                                // computer would select it all, and the next
+                                // key would replace it (#2447).
+                                selectAllOnFocus: false,
                                 textInputAction: TextInputAction.search,
                                 decoration: InputDecoration(
-                                  hintText: chips.isEmpty ? hint : null,
+                                  hintText: chips.isEmpty && type == null
+                                      ? hint
+                                      : null,
+                                  // A long hint keeps its last word, the
+                                  // verb in Tamil (#2461).
+                                  hintMaxLines: 2,
                                   border: InputBorder.none,
                                   enabledBorder: InputBorder.none,
                                   focusedBorder: InputBorder.none,
@@ -281,10 +318,19 @@ class DeckSearchBar extends StatelessWidget {
 
 /// One row of the search's menu.
 class SearchMenuItem {
-  const SearchMenuItem({required this.title, this.line, required this.onTap});
+  const SearchMenuItem({
+    required this.title,
+    this.line,
+    this.incoming,
+    required this.onTap,
+  });
 
   final String title;
   final String? line;
+
+  /// The feature this row waits for, when there is nothing to choose yet: the
+  /// row is shown as incoming (ADR-0008).
+  final Feature? incoming;
   final VoidCallback onTap;
 }
 
@@ -328,11 +374,21 @@ class SearchMenu extends StatelessWidget {
                 padding: EdgeInsets.zero,
                 children: <Widget>[
                   for (final item in items)
-                    ListTile(
-                      title: Text(item.title),
-                      subtitle: item.line == null ? null : Text(item.line!),
-                      onTap: item.onTap,
-                    ),
+                    if (item.incoming case final feature?)
+                      Padding(
+                        padding: const EdgeInsetsDirectional.only(end: 16),
+                        child: IncomingFeature(
+                          feature: feature,
+                          label: item.title,
+                          child: ListTile(title: Text(item.title)),
+                        ),
+                      )
+                    else
+                      ListTile(
+                        title: Text(item.title),
+                        subtitle: item.line == null ? null : Text(item.line!),
+                        onTap: item.onTap,
+                      ),
                 ],
               ),
             ),

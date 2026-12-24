@@ -27,3 +27,17 @@ int streakOfTimes(Iterable<DateTime> times, DateTime now) {
   }
   return streak;
 }
+
+/// The runs of consecutive days with an answer over the moments [times]: how
+/// long the latest was, whether or not it still holds, and the longest. Both
+/// 0 with no answer.
+({int last, int best}) streakRuns(Iterable<DateTime> times) {
+  final days = <DateTime>{for (final t in times) dateOnly(t)}.toList()..sort();
+  var last = 0;
+  var best = 0;
+  for (var i = 0; i < days.length; i++) {
+    last = i > 0 && isSameDay(addDays(days[i - 1], 1), days[i]) ? last + 1 : 1;
+    if (last > best) best = last;
+  }
+  return (last: last, best: best);
+}

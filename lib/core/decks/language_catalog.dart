@@ -308,7 +308,7 @@ class CatalogLanguage {
 
   /// Whether the language has culture at all, so its course line draws a
   /// culture bar (`culture: false` in `assets/languages.yaml`, set only for
-  /// Toki Pona and Proto-Indo-European, #1629). Culture is then not
+  /// Proto-Indo-European and Morse code, #1629). Culture is then not
   /// applicable: the stage does not wait for it.
   final bool hasCulture;
 
@@ -361,6 +361,19 @@ class CatalogLanguage {
   List<CatalogNative> spokenNatives(List<String> spoken) => <CatalogNative>[
     for (final code in spoken) ...natives.where((n) => n.code == code),
   ];
+
+  /// How many levels are written to their end in the most written of the
+  /// courses a learner who speaks [spoken] could take: those taught from a
+  /// language they speak, or where there is none, the one it falls back to
+  /// ([nativeFor]).
+  int mostBuiltFor(List<String> spoken) {
+    final mine = spokenNatives(spoken);
+    var most = 0;
+    for (final native in mine.isEmpty ? [?nativeFor(spoken)] : mine) {
+      if (native.progress.builtLevel > most) most = native.progress.builtLevel;
+    }
+    return most;
+  }
 
   /// Its natives, those the learner speaks first in their order, the rest
   /// after by name, as [nameOf] shows it: the English one without it.

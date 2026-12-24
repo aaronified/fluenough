@@ -3,6 +3,8 @@ import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 
+import 'saved_file.dart';
+
 /// Where a review-log backup (#20) and the app log (#162) are saved to, and
 /// a backup read from: the phone's own file dialogs. An interface so that
 /// tests need no platform.
@@ -29,13 +31,13 @@ class PickerLogFiles implements LogFiles {
     String fileName,
     String contents, {
     String mimeType = 'application/jsonl',
-  }) async =>
-      await FilePicker.saveFile(
-        fileName: fileName,
-        bytes: Uint8List.fromList(utf8.encode(contents)),
-        mimeType: mimeType,
-      ) !=
-      null;
+  }) async => fileWasSaved(
+    await FilePicker.saveFile(
+      fileName: fileName,
+      bytes: Uint8List.fromList(utf8.encode(contents)),
+      mimeType: mimeType,
+    ),
+  );
 
   @override
   Future<String?> open({required String title}) async {

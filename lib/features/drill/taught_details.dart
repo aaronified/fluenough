@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart' hide Card;
 
+import '../../app/app_state.dart';
+import '../../app/letter_cards.dart';
 import '../../app/app_scope.dart';
 import '../../app/settings.dart';
 import '../../core/models/card.dart';
@@ -129,7 +131,7 @@ class TaughtDetails extends StatelessWidget {
         );
         final children = <Widget>[
           if (word) ...<Widget>[
-            ..._word(theme, lines.reading, lines.swapped),
+            ..._word(state, theme, lines.reading, lines.swapped),
             // How it is said, under the word and its reading (ADR-0025).
             if (lines.ipa case final ipa?)
               IpaWithInfo(ipa, card: card, fontSize: 16),
@@ -163,7 +165,12 @@ class TaughtDetails extends StatelessWidget {
           if (card.examples.isNotEmpty && language.isIpa)
             IpaExamples(card: card, language: language)
           else if (card.examples.isNotEmpty)
-            TaughtExample(example: card.examples.first, language: language),
+            // Read as the word above it is (#2479).
+            TaughtExample(
+              example: card.examples.first,
+              language: language,
+              showReading: _showsReading(settings),
+            ),
           ...warnings,
           if (compare != null)
             SimilarBlock(
@@ -198,10 +205,18 @@ class TaughtDetails extends StatelessWidget {
   };
 
   /// The word, or its reading first, and its reading under it when it shows.
-  List<Widget> _word(ThemeData theme, String? shownReading, bool swapped) {
+  List<Widget> _word(
+    AppState state,
+    ThemeData theme,
+    String? shownReading,
+    bool swapped,
+  ) {
     final reading = shownReading;
     final size = wordSize;
-    if (reading != null && this.reading == TaughtReading.first) {
+    // A letter stays the large line, as on the card that taught it (#2476).
+    if (reading != null &&
+        this.reading == TaughtReading.first &&
+        !isLetterCard(state, card)) {
       return <Widget>[
         ReadingFirst(
           reading: reading,

@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart' hide Card;
 
+import '../../core/decks/other_meanings.dart';
+import '../../app/letter_cards.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/browser_words.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
@@ -158,7 +161,10 @@ class TeachCard extends StatelessWidget {
     }
 
     final Widget word;
-    if (readingText != null && reading == TaughtReading.first) {
+    // A letter is what its card teaches, so it is the large line, whether or
+    // not the script is read yet (#2476).
+    final letter = isLetterCard(state, card);
+    if (readingText != null && reading == TaughtReading.first && !letter) {
       word = ReadingFirst(
         reading: readingText,
         target: card.target,
@@ -191,71 +197,80 @@ class TeachCard extends StatelessWidget {
       );
     }
 
+    // A letter's meaning is its sound: there is nothing to look up (#2480). A
+    // Chinese character has meanings of its own.
+    final lookUp = !letter || isHanCharacter(card);
     final meaning = Padding(
       padding: const EdgeInsetsDirectional.only(top: 4),
-      child: Semantics(
-        button: true,
-        label: l10n.teachDictionaryLabel(card.native),
-        excludeSemantics: true,
-        child: Material(
-          type: MaterialType.transparency,
-          // hint-ok: shows text
-          child: InkWell(
-            borderRadius: BorderRadius.circular(AppRadii.field),
-            onTap: () => showDictionary(context, card, language),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              spacing: 12,
-              children: <Widget>[
-                if (card.hasPicture)
-                  Container(
-                    width: 56,
-                    height: 56,
-                    alignment: Alignment.center,
-                    decoration: BoxDecoration(
-                      color: scheme.secondaryContainer,
-                      borderRadius: BorderRadius.circular(AppRadii.field),
-                    ),
-                    child: CardPicture(card, size: 32),
-                  ),
-                Flexible(
-                  child: Column(
+      child: !lookUp
+          ? Text(
+              card.native,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.headlineMedium,
+            )
+          : Semantics(
+              button: true,
+              label: l10n.teachDictionaryLabel(card.native),
+              excludeSemantics: true,
+              child: Material(
+                type: MaterialType.transparency,
+                // hint-ok: shows text
+                child: InkWell(
+                  borderRadius: BorderRadius.circular(AppRadii.field),
+                  onTap: () => showDictionary(context, card, language),
+                  child: Row(
                     mainAxisSize: MainAxisSize.min,
+                    spacing: 12,
                     children: <Widget>[
-                      Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: <Widget>[
-                          Flexible(
-                            child: Text(
-                              card.native,
-                              textAlign: TextAlign.center,
-                              style: theme.textTheme.headlineMedium,
-                            ),
+                      if (card.hasPicture)
+                        Container(
+                          width: 56,
+                          height: 56,
+                          alignment: Alignment.center,
+                          decoration: BoxDecoration(
+                            color: scheme.secondaryContainer,
+                            borderRadius: BorderRadius.circular(AppRadii.field),
                           ),
-                          const SizedBox(width: 8),
-                          Icon(
-                            Icons.menu_book_outlined,
-                            size: 22,
-                            color: scheme.primary,
-                          ),
-                        ],
-                      ),
-                      if (line.isNotEmpty)
-                        Text(
-                          line,
-                          textAlign: TextAlign.center,
-                          style: theme.textTheme.bodyMedium!.copyWith(
-                            color: scheme.onSurfaceVariant,
-                          ),
+                          child: CardPicture(card, size: 32),
                         ),
+                      Flexible(
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: <Widget>[
+                            Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: <Widget>[
+                                Flexible(
+                                  child: Text(
+                                    card.native,
+                                    textAlign: TextAlign.center,
+                                    style: theme.textTheme.headlineMedium,
+                                  ),
+                                ),
+                                const SizedBox(width: 8),
+                                Icon(
+                                  Icons.menu_book_outlined,
+                                  size: 22,
+                                  color: scheme.primary,
+                                ),
+                              ],
+                            ),
+                            if (line.isNotEmpty)
+                              Text(
+                                line,
+                                textAlign: TextAlign.center,
+                                style: theme.textTheme.bodyMedium!.copyWith(
+                                  color: scheme.onSurfaceVariant,
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
                     ],
                   ),
                 ),
-              ],
+              ),
             ),
-          ),
-        ),
-      ),
     );
 
     final content = <Widget>[
@@ -291,8 +306,8 @@ class TeachCard extends StatelessWidget {
         SimilarBlock(
           similar: similar,
           language: language,
+          // Whole: this is the card that teaches it (#2478).
           titled: false,
-          maxLines: 2,
           action: soundBlock
               ? PairCompareButton(
                   card: card,
@@ -338,11 +353,7 @@ class TeachCard extends StatelessWidget {
         children: <Widget>[
           Row(
             children: <Widget>[
-              Flexible(
-                child: _NewPill(
-                  label: isPhrase ? l10n.teachNewPhrase : l10n.teachNewWord,
-                ),
-              ),
+              Flexible(child: _NewPill(label: newCardLabel(l10n, state, card))),
               if (deckName != null) ...<Widget>[
                 const SizedBox(width: 8),
                 Expanded(
@@ -703,29 +714,36 @@ Future<void> showDictionary(
 ) {
   final l10n = AppLocalizations.of(context)!;
   final dictionary = card.dictionary;
+  // The web version has no dictionary to add to the card, and says so (#2482).
+  final cardAlone =
+      dictionary == null &&
+      browserWords &&
+      !AppScope.read(context).dictionaries.available;
   return showDialog<void>(
     context: context,
     builder: (_) => _Popup(
-      title: FittedBox(
-        fit: BoxFit.scaleDown,
-        alignment: AlignmentDirectional.centerStart,
-        child: TargetText(
-          card.target,
-          language: language,
-          card: card,
-          fontSize: 24,
-          fontWeight: FontWeight.w500,
-          textAlign: TextAlign.start,
-        ),
+      title: TargetText(
+        card.target,
+        language: language,
+        card: card,
+        fontSize: 24,
+        fontWeight: FontWeight.w500,
+        textAlign: TextAlign.start,
       ),
-      subtitle: l10n.teachDictionaryBody,
+      subtitle: cardAlone
+          ? l10n.teachDictionaryBodyWeb
+          : l10n.teachDictionaryBody,
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         spacing: 16,
         children: <Widget>[
           DictionaryView(
             senses:
-                dictionary?.senses ?? <String>[card.native, ...card.altNative],
+                dictionary?.senses ??
+                <String>[
+                  card.native,
+                  ...otherMeanings(card.native, card.altNative),
+                ],
             etymology: dictionary?.etymology,
             source: dictionary?.source,
           ),
@@ -779,7 +797,14 @@ Future<void> showDictionary(
   if (named == 'senses') {
     return (
       rude: const <RudeAlike>[],
-      similar: all.where((s) => s.kind == SimilarKind.meanings).firstOrNull,
+      // A letter's are its other spellings.
+      similar: all
+          .where(
+            (s) =>
+                s.kind == SimilarKind.meanings ||
+                s.kind == SimilarKind.spellings,
+          )
+          .firstOrNull,
     );
   }
   final note = card.notes
@@ -818,3 +843,14 @@ Future<void> showDictionary(
         .firstOrNull,
   );
 }
+
+/// What the pill over a card that teaches says is new: a word, a phrase, or
+/// a letter, a character or a digit of a script (#2480).
+String newCardLabel(AppLocalizations l10n, AppState state, Card card) =>
+    switch (card.pos) {
+      'phrase' => l10n.teachNewPhrase,
+      'digit' => l10n.teachNewDigit,
+      _ when !isLetterCard(state, card) => l10n.teachNewWord,
+      _ when isHanCharacter(card) => l10n.teachNewCharacter,
+      _ => l10n.teachNewLetter,
+    };

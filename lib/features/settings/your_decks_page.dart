@@ -3,7 +3,9 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
+import '../../app/browser_words.dart';
 import '../../app/own_decks.dart';
+import '../../app/private_languages.dart';
 import '../../app/routes.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
@@ -78,7 +80,10 @@ class _YourDecksPageState extends State<YourDecksPage> {
             GroupedTile(
               leading: const Icon(Icons.description_outlined),
               title: l10n.settingsDecksTemplate,
-              subtitle: l10n.settingsDecksTemplateDesc,
+              // The starter package is only where private languages are.
+              subtitle: state.canAddPrivate
+                  ? l10n.settingsDecksTemplateDesc
+                  : l10n.settingsDecksTemplateDescOnly,
               trailing: const Icon(Icons.chevron_right),
               onTap: () => unawaited(saveDeckTemplate(context)),
             ),
@@ -116,7 +121,7 @@ class _YourDecksPageState extends State<YourDecksPage> {
             horizontal: AppSizes.textInset,
           ),
           child: Text(
-            l10n.settingsDecksAbout,
+            decksAboutText(l10n),
             style: settingsHelpStyle(Theme.of(context)),
           ),
         ),

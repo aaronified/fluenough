@@ -18,9 +18,19 @@ class DailyPlan {
     required this.newAvailable,
     required this.split,
     this.secondsPerTeach = DailyBudget.defaultSecondsPerTeach,
+    this.finished = false,
+    this.hasLessons = true,
   });
 
   final LanguageInfo language;
+
+  /// The day's session ran to its end today ([SettingsNotifier.finishDay]),
+  /// with its minutes spent or with nothing left to ask before they were.
+  final bool finished;
+
+  /// Whether the course has anything to teach this learner. A course with
+  /// none has no day, so it is never [done] (#2406).
+  final bool hasLessons;
 
   /// The minutes a day the learner chose for this language (15 at first).
   final int goalMinutes;
@@ -75,38 +85,43 @@ class DailyPlan {
       math.max(DailyBudget.minMinutes, goalMinutes + extraMinutes);
 
   /// Whole minutes done, rounded down and never more than [minutes], for
-  /// "12 of 15 min". With the day [done] it reads the full time, "15 of
-  /// 15", whatever the clock counted: a day that has ended has no minutes
-  /// left to show (#1007).
-  int get minutesDone =>
-      done ? minutes : math.min(minutes, spent.inSeconds ~/ 60);
+  /// "12 of 15 min": the minutes really spent, also once the day is [done]
+  /// (#2403).
+  int get minutesDone => math.min(minutes, totalMinutes);
 
   /// How much of today's budget is spent, from 0 to 1: the ring. Full once
   /// the day is [done].
-  double get fraction =>
-      done ? 1.0 : math.min(1.0, spent.inSeconds / (minutes * 60));
+  double get fraction => !hasLessons
+      ? 0
+      : done
+      ? 1.0
+      : math.min(1.0, spent.inSeconds / (minutes * 60));
 
   /// Today's minutes are all spent.
   bool get budgetDone => spent.inSeconds >= minutes * 60;
 
   /// Some of today's minutes are spent, and some are left.
-  bool get inProgress => spent > Duration.zero && !budgetDone;
+  bool get inProgress => spent > Duration.zero && !done;
 
   /// Nothing waits, nothing can be taught, and no review would fill the
   /// time: the session's own plan is empty ([DailyPlanner.whole]).
   bool get nothingLeft => split.cards == 0;
 
-  /// The button reads "Done for today": the budget is spent, or there is
-  /// nothing left to ask.
-  bool get done => budgetDone || nothingLeft;
+  /// The button reads "Done for today": the budget is spent, the day's
+  /// session ran to its end, or there is nothing left to ask.
+  bool get done => hasLessons && (budgetDone || finished || nothingLeft);
 
   /// The day's whole time in minutes, rounded down: the goal's minutes and
   /// any Keep going time, which the clock adds to [spent] (#1009).
   int get totalMinutes => spent.inSeconds ~/ 60;
 
-  /// More time was spent than the day's [minutes]: Keep going time exists,
-  /// and Today reads the day's total rather than "15 of 15 min".
+  /// More time was spent than the day's [minutes]: Keep going time exists.
   bool get keptGoing => totalMinutes > minutes;
+
+  /// Today reads the day's total, "5 min today", rather than "5 of 15 min":
+  /// the day is [done] and its time is not the goal's, whether it went on
+  /// past it or ended early with nothing left to ask (#2403).
+  bool get showsTotal => done && totalMinutes != minutes;
 
   /// About how many minutes the waiting reviews take, for the catching-up
   /// line.
@@ -120,7 +135,7 @@ class DailyPlan {
   );
 
   /// Reviews and new words are shown only while there is something to do.
-  bool get showsSplit => !done;
+  bool get showsSplit => hasLessons && !done;
 }
 
 /// One day's session while it runs (#886): its clock, and what it has asked
@@ -130,6 +145,7 @@ class DailyRun {
     required this.language,
     required this.clock,
     this.spentAtStart = Duration.zero,
+    this.dayMinutes = DailyBudget.defaultMinutes,
     this.keepGoing = false,
     this.taughtBefore = 0,
     this.pairsBefore = 0,
@@ -158,6 +174,10 @@ class DailyRun {
   /// ([AppState.scriptWordsToday]), counted with those it teaches against
   /// [DailyBudget.catchUpScriptWords].
   final int scriptBefore;
+
+  /// The minutes the day was for when the session began
+  /// ([DailyPlan.minutes]).
+  final int dayMinutes;
 
   /// The time Today counted as spent when the session began.
   final Duration spentAtStart;

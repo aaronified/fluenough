@@ -1,11 +1,14 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 
+import '../decks/path_parts.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import 'today_numbers.dart';
 
-/// The streak, the words taught today, and the last seven
+/// The streak, the cards and the letters taught today, and the last seven
 /// days, each ticked if practised.
 ///
 /// Design screen `today`, the section named "Streak". The week is drawn in
@@ -22,6 +25,9 @@ class StreakCard extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    // After a break: how long the streak was, and a fresh start (#2410).
+    final ended = numbers.streak == 0 && numbers.pastStreak.last > 0;
+    final cards = math.max(0, numbers.newWords - numbers.newLetters);
     return Semantics(
       container: true,
       explicitChildNodes: true,
@@ -56,11 +62,26 @@ class StreakCard extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
                         Text(
-                          l10n.todayStreak(numbers.streak),
+                          ended
+                              ? l10n.todayStreakEnded(numbers.pastStreak.last)
+                              : l10n.todayStreak(numbers.streak),
                           style: theme.textTheme.sectionTitle,
                         ),
+                        if (ended)
+                          Text(
+                            l10n.todayStreakRestart(numbers.pastStreak.best),
+                            style: theme.textTheme.bodyMedium!.copyWith(
+                              color: scheme.onSurfaceVariant,
+                            ),
+                          ),
                         Text(
-                          l10n.todayNewWords(numbers.newWords),
+                          joinParts(l10n, <String>[
+                            // Letters are counted as letters (#2480).
+                            if (cards > 0 || numbers.newLetters == 0)
+                              l10n.todayNewWords(cards),
+                            if (numbers.newLetters > 0)
+                              l10n.todayNewLetters(numbers.newLetters),
+                          ]),
                           style: theme.textTheme.bodyMedium!.copyWith(
                             color: scheme.onSurfaceVariant,
                           ),

@@ -22,6 +22,7 @@ import 'progress_tiles.dart';
 import 'skill_star.dart';
 import 'stats_numbers.dart';
 import 'stats_section.dart';
+import 'tag_names.dart';
 
 /// The Progress tab (#678): the words mastered and the course's level, the
 /// last seven days, the six-skill star (which opens the charts over time),
@@ -153,7 +154,12 @@ class _StatsBody extends StatelessWidget {
         : state.unlockCountsFor(chosen);
     // The weakest tags are over all time: the star is not ranged.
     const range = StatsRange.all;
-    final weakest = numbers.weakestTags.entries.take(_weakestShown);
+    // Only the tags with a name a learner can read.
+    final weakest = <(String, Tally)>[
+      for (final MapEntry(key: tag, value: tally)
+          in numbers.weakestTags.entries)
+        if (tagName(l10n, tag) case final name?) (name, tally),
+    ].take(_weakestShown);
     final leeches = findLeeches(state.progress, cardOf: cardOf)
         .where(
           (l) =>
@@ -191,7 +197,12 @@ class _StatsBody extends StatelessWidget {
         // Under the star, so that the three counts, the Level tile and the
         // week leave the star on the screen at 1.4x text.
         const SizedBox(height: 8),
-        HoursTiles(hours: ProgressHours.of(state, language)),
+        // The hours left wait for a course that is downloading (#2486).
+        ListenableBuilder(
+          listenable: Listenable.merge(<Listenable?>[state.deckDownloads]),
+          builder: (context, _) =>
+              HoursTiles(hours: ProgressHours.of(state, language)),
+        ),
         if (weakest.isNotEmpty) ...<Widget>[
           const SizedBox(height: 16),
           StatsSection(
@@ -202,8 +213,8 @@ class _StatsBody extends StatelessWidget {
               child: Text(l10n.statsAllTags),
             ),
             children: <Widget>[
-              for (final MapEntry(key: tag, value: tally) in weakest)
-                bar(tag, tally, color: scheme.tertiary),
+              for (final (name, tally) in weakest)
+                bar(name, tally, color: scheme.tertiary),
             ],
           ),
         ],

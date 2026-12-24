@@ -1248,6 +1248,9 @@ class _VoiceAppTile extends StatelessWidget {
       if (app.minAndroid case final version?) l10n.voiceAppAndroid(version),
       if (app.arm64Only) l10n.voiceAppArm64,
     ];
+    // An app added to the file with no text of its own here yet keeps the
+    // file's English.
+    String orFile(String text, String file) => text.isEmpty ? file : text;
     String storeName(String store) => switch (store) {
       'fdroid' => l10n.voiceAppFdroid,
       'play' => l10n.voiceAppPlay,
@@ -1263,8 +1266,14 @@ class _VoiceAppTile extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
                 Text(app.name, style: theme.textTheme.titleSmall),
-                Text(app.voices, style: settingsHelpStyle(theme)),
-                Text(app.note, style: theme.textTheme.bodyMedium),
+                Text(
+                  orFile(l10n.voiceAppVoices(app.id), app.voices),
+                  style: settingsHelpStyle(theme),
+                ),
+                Text(
+                  orFile(l10n.voiceAppNote(app.id), app.note),
+                  style: theme.textTheme.bodyMedium,
+                ),
                 if (needs.isNotEmpty)
                   Text(
                     needs.join(l10n.commonListSeparator),

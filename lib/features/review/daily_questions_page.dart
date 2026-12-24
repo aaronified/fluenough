@@ -6,6 +6,7 @@ import '../../app/routes.dart';
 import '../../core/models/deck.dart';
 import '../../core/review/card_fields.dart' show withReading;
 import '../../core/review/facets.dart';
+import '../../core/review/review_pairs.dart' show ReviewPair;
 import '../../core/review/review_question.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
@@ -14,7 +15,9 @@ import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
 import 'daily_questions.dart';
 import 'facet_labels.dart';
+import 'review_languages_page.dart' show NoReviewLanguages;
 import 'review_loader.dart';
+import 'review_waiting.dart' show reviewPairsOf;
 
 /// Opens the daily questions (#519).
 Future<void> showDailyQuestions(BuildContext context) =>
@@ -76,9 +79,14 @@ class _DailyQuestionsPageState extends State<DailyQuestionsPage> {
     if (_queue != null) return;
     final state = AppScope.read(context);
     _madeFrom = state.decks;
+    _pairs = reviewPairsOf(state);
     _queue = dailyQuestionsOf(state);
     _readBuilderQuestions(state);
   }
+
+  /// The courses [_queue] was made for: none while no language to review is
+  /// chosen, and choosing one from this screen must bring its questions.
+  Set<ReviewPair> _pairs = const <ReviewPair>{};
 
   /// Works the queue out again when more decks have been read, as long as
   /// nothing has been answered or put off on this screen: what is asked
@@ -143,7 +151,7 @@ class _DailyQuestionsPageState extends State<DailyQuestionsPage> {
             ? (key) => builderOptionLabel(l10n, facet, key)
             : (key) => reasonLabel(l10n, key),
         // A builder question needs exactly one option (the last is Something
-        // else); the other kinds take a No without one.
+        // else); the other kinds also take a line written instead.
         reasonRequired: builder,
       ),
     );
@@ -187,6 +195,13 @@ class _DailyQuestionsPageState extends State<DailyQuestionsPage> {
         title: l10n.reviewQuestionsOffTitle,
         body: l10n.reviewQuestionsOffBody,
       );
+    }
+    final pairs = reviewPairsOf(state);
+    if (pairs.isEmpty) return const NoReviewLanguages();
+    if (_pairs.isEmpty) {
+      _pairs = pairs;
+      _madeFrom = state.decks;
+      _queue = dailyQuestionsOf(state);
     }
     final waiting = reviewing.unsentAnswers.length;
     final left = reviewing.questionsLeftToday;
@@ -598,7 +613,8 @@ class _ReasonSheet extends StatefulWidget {
   /// The words of a reason key.
   final String Function(String key) labelOf;
 
-  /// Whether Save waits for one reason to be picked.
+  /// Whether Save waits for one reason to be picked, however much is
+  /// written: otherwise a line of why is enough on its own.
   final bool reasonRequired;
 
   @override
@@ -621,7 +637,9 @@ class _ReasonSheetState extends State<_ReasonSheet> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    final canSave = !widget.reasonRequired || _reason != null;
+    final canSave =
+        _reason != null ||
+        (!widget.reasonRequired && _why.text.trim().isNotEmpty);
     return Padding(
       padding: EdgeInsets.only(bottom: MediaQuery.viewInsetsOf(context).bottom),
       child: SingleChildScrollView(
@@ -652,8 +670,11 @@ class _ReasonSheetState extends State<_ReasonSheet> {
               controller: _why,
               minLines: 1,
               maxLines: 3,
+              onChanged: (_) => setState(() {}),
               decoration: InputDecoration(
                 labelText: l10n.reviewQuestionWhyHint,
+                helperText: l10n.reviewQuestionWhyPrivate,
+                helperMaxLines: 3,
               ),
             ),
             FilledButton(

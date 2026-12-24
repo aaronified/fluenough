@@ -1,6 +1,7 @@
 import '../models/card.dart';
 import '../models/drill_mode.dart';
 import '../models/reading.dart';
+import '../private/private_ids.dart' show languageOfId;
 import 'ask.dart';
 import 'deck_sampling.dart';
 import 'placed_review.dart';
@@ -226,7 +227,16 @@ class SessionQueue {
   /// [placedOf] says how a pair placement credited is reviewed (#761): a
   /// [PlacedReview.setInStone] pair is never offered, and with [sampleKnown]
   /// a [PlacedReview.spotCheck] pair counts as known until the learner has
-  /// reviewed it.
+  /// reviewed it, and at most [kSpotChecksPerDay] of a language are asked a
+  /// day, those done today included.
+  ///
+  /// [spotChecked] says which pairs were a spot check answered today though
+  /// [placedOf] says nothing of them any more: credit in a deck that is not
+  /// placed is an ordinary pair once answered, and still one of the day's.
+  ///
+  /// [daySpots], for a session of one skill, says which pairs the whole
+  /// day's session picked as its spot checks: only those are offered, so that
+  /// the skills' sessions together hold what the day does.
   ///
   /// A card gives either its most overdue pair or its first new one, unless
   /// [newEvenIfDue]: then its first new pair is offered as well, for a
@@ -250,6 +260,8 @@ class SessionQueue {
     bool sampleKnown = false,
     Set<DrillMode>? sampleModes,
     PlacedLookup? placedOf,
+    PairFilter? spotChecked,
+    PairFilter? daySpots,
     Set<DrillMode> modes = const <DrillMode>{
       DrillMode.recognition,
       DrillMode.production,
@@ -349,6 +361,8 @@ class SessionQueue {
     if (sampleKnown) {
       // Each deck's pair states, to tell a deck already represented.
       final byDeck = <String, List<FsrsState>>{};
+      // The placed pairs of each language already spot-checked today.
+      final spotted = <String, int>{};
       for (final card in all) {
         final allowed = card.modesIn(
           ttsAvailable: hasVoice(card),
@@ -360,19 +374,35 @@ class SessionQueue {
             continue;
           }
           final state = stateOf(card, mode);
-          if (state != null) (byDeck[card.deckId] ??= <FsrsState>[]).add(state);
+          if (state == null) continue;
+          (byDeck[card.deckId] ??= <FsrsState>[]).add(state);
+          final last = state.lastReviewAt;
+          if (last.year == now.year &&
+              last.month == now.month &&
+              last.day == now.day &&
+              !isPlacementOnly(state) &&
+              (placedOf?.call(card, mode) == PlacedReview.spotCheck ||
+                  (spotChecked?.call(card, mode) ?? false))) {
+            final language = languageOfId(card.deckId);
+            spotted[language] = (spotted[language] ?? 0) + 1;
+          }
         }
       }
       final knownDue = <String, List<SessionItem>>{};
+      final spots = <SessionItem>{};
+      final held = <SessionItem>{};
       for (final item in shown) {
         final state = item.state!;
         final spot =
             placedOf?.call(item.card, item.mode) == PlacedReview.spotCheck;
-        if (spot ? isPlacedKnown(state) : isKnownState(state)) {
-          (knownDue[item.card.deckId] ??= <SessionItem>[]).add(item);
+        if (!(spot ? isPlacedKnown(state) : isKnownState(state))) continue;
+        if (spot && daySpots != null) {
+          if (!daySpots(item.card, item.mode)) held.add(item);
+          continue;
         }
+        if (spot) spots.add(item);
+        (knownDue[item.card.deckId] ??= <SessionItem>[]).add(item);
       }
-      final held = <SessionItem>{};
       for (final MapEntry(key: deck, value: items) in knownDue.entries) {
         final count = sampleCount(
           <FsrsState>[for (final i in items) i.state!],
@@ -388,6 +418,27 @@ class SessionQueue {
             (a, b) => a.state!.lastReviewAt.compareTo(b.state!.lastReviewAt),
           );
         held.addAll(ranked.skip(count));
+      }
+      // The day's spot checks are a handful over the whole course (#2414):
+      // those left longest first, the due order breaking ties.
+      final waiting =
+          <(int, SessionItem)>[
+            for (final (i, item) in shown.indexed)
+              if (spots.contains(item) && !held.contains(item)) (i, item),
+          ]..sort((a, b) {
+            final byLast = a.$2.state!.lastReviewAt.compareTo(
+              b.$2.state!.lastReviewAt,
+            );
+            return byLast != 0 ? byLast : a.$1.compareTo(b.$1);
+          });
+      for (final (_, item) in waiting) {
+        final language = languageOfId(item.card.deckId);
+        final done = spotted[language] ?? 0;
+        if (done >= kSpotChecksPerDay) {
+          held.add(item);
+        } else {
+          spotted[language] = done + 1;
+        }
       }
       shown = <SessionItem>[
         for (final item in shown)

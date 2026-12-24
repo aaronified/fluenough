@@ -6,6 +6,7 @@ import '../../core/progress/unlocks.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import 'level_badge.dart';
+import '../../ui/widgets/whole_words.dart';
 
 /// The top of Progress (#418, owner, 2026-10-23: "3 tiles of taught"; two
 /// tiles, owner, 2026-10-26): a row of two tiles, words and rules, counted
@@ -179,13 +180,13 @@ class UnlockTile extends StatelessWidget {
                   child: Icon(icon, size: 18, color: scheme.onPrimaryContainer),
                 ),
                 Flexible(
-                  child: Text(
-                    title,
-                    maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: theme.textTheme.titleSmall!.copyWith(
-                      fontWeight: FontWeight.w600,
-                      color: scheme.onSurface,
+                  child: WholeWords(
+                    child: Text(
+                      title,
+                      style: theme.textTheme.titleSmall!.copyWith(
+                        fontWeight: FontWeight.w600,
+                        color: scheme.onSurface,
+                      ),
                     ),
                   ),
                 ),
@@ -195,27 +196,28 @@ class UnlockTile extends StatelessWidget {
             FittedBox(
               fit: BoxFit.scaleDown,
               alignment: AlignmentDirectional.centerStart,
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.baseline,
-                textBaseline: TextBaseline.alphabetic,
-                spacing: 6,
-                children: <Widget>[
-                  Text(
-                    figure,
-                    maxLines: 1,
-                    style: theme.textTheme.headlineMedium!.copyWith(
-                      fontWeight: FontWeight.w800,
-                      color: scheme.onSurface,
+              // One text, not two on a baseline: a tile as tall as it says it
+              // is, in any script (#2463).
+              child: Text.rich(
+                TextSpan(
+                  children: <InlineSpan>[
+                    TextSpan(
+                      text: figure,
+                      style: theme.textTheme.headlineMedium!.copyWith(
+                        fontWeight: FontWeight.w800,
+                        color: scheme.onSurface,
+                      ),
                     ),
-                  ),
-                  Text(
-                    known,
-                    style: theme.textTheme.titleSmall!.copyWith(
-                      fontWeight: FontWeight.w600,
-                      color: scheme.onSurface,
+                    TextSpan(
+                      text: ' $known',
+                      style: theme.textTheme.titleSmall!.copyWith(
+                        fontWeight: FontWeight.w600,
+                        color: scheme.onSurface,
+                      ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
+                maxLines: 1,
               ),
             ),
             const SizedBox(height: 6),
@@ -328,73 +330,79 @@ class LevelTile extends StatelessWidget {
           gradient: badge?.gradient,
           borderRadius: BorderRadius.circular(AppRadii.group),
         ),
-        child: Row(
-          spacing: 12,
-          children: <Widget>[
-            if (notYet)
-              Container(
-                width: 40,
-                height: 40,
-                decoration: BoxDecoration(
-                  color: scheme.primary,
-                  shape: BoxShape.circle,
-                ),
-                child: Icon(
-                  Icons.emoji_events_outlined,
-                  size: 22,
-                  color: scheme.onPrimary,
-                ),
-              ),
-            Flexible(
-              child: fit(
-                Text(
-                  allLanguages
-                      ? date
-                      : shown == null
-                      ? l10n.progressLevelNone
-                      : levelName(l10n, shown),
-                  maxLines: 1,
-                  style: theme.textTheme.headlineMedium!.copyWith(
-                    fontWeight: FontWeight.w800,
-                    color: ink,
+        child: LayoutBuilder(
+          builder: (context, box) => Row(
+            spacing: 12,
+            children: <Widget>[
+              if (notYet)
+                Container(
+                  width: 40,
+                  height: 40,
+                  decoration: BoxDecoration(
+                    color: scheme.primary,
+                    shape: BoxShape.circle,
+                  ),
+                  child: Icon(
+                    Icons.emoji_events_outlined,
+                    size: 22,
+                    color: scheme.onPrimary,
                   ),
                 ),
-              ),
-            ),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: <Widget>[
+              // As wide as it is, up to half: the rest is for the lines
+              // beside it, which wrap and never shrink (#2463).
+              ConstrainedBox(
+                constraints: BoxConstraints(maxWidth: box.maxWidth / 2),
+                child: fit(
                   Text(
-                    title,
+                    allLanguages
+                        ? date
+                        : shown == null
+                        ? l10n.progressLevelNone
+                        : levelName(l10n, shown),
                     maxLines: 1,
-                    overflow: TextOverflow.ellipsis,
-                    style: theme.textTheme.labelLarge!.copyWith(color: soft),
-                  ),
-                  if (!allLanguages && placed && shown != null)
-                    Text(
-                      l10n.progressLevelPlaced,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: theme.textTheme.labelMedium!.copyWith(
-                        color: soft,
-                        fontStyle: FontStyle.italic,
-                      ),
+                    style: theme.textTheme.headlineMedium!.copyWith(
+                      fontWeight: FontWeight.w800,
+                      color: ink,
                     ),
-                  if (!allLanguages && started != null)
-                    fit(
-                      Text(
-                        l10n.progressLevelStarted(date),
-                        maxLines: 1,
-                        style: theme.textTheme.bodyMedium!.copyWith(
+                  ),
+                ),
+              ),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: <Widget>[
+                    WholeWords(
+                      child: Text(
+                        title,
+                        style: theme.textTheme.labelLarge!.copyWith(
                           color: soft,
                         ),
                       ),
                     ),
-                ],
+                    if (!allLanguages && placed && shown != null)
+                      WholeWords(
+                        child: Text(
+                          l10n.progressLevelPlaced,
+                          style: theme.textTheme.labelMedium!.copyWith(
+                            color: soft,
+                            fontStyle: FontStyle.italic,
+                          ),
+                        ),
+                      ),
+                    if (!allLanguages && started != null)
+                      WholeWords(
+                        child: Text(
+                          l10n.progressLevelStarted(date),
+                          style: theme.textTheme.bodyMedium!.copyWith(
+                            color: soft,
+                          ),
+                        ),
+                      ),
+                  ],
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
     );
@@ -454,12 +462,12 @@ class ProgressTile extends StatelessWidget {
                 ),
               ),
             Flexible(
-              child: Text(
-                title,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: Theme.of(context).textTheme.labelLarge!
-                    .copyWith(color: titleColor),
+              child: WholeWords(
+                child: Text(
+                  title,
+                  style: Theme.of(context).textTheme.labelLarge!
+                      .copyWith(color: titleColor),
+                ),
               ),
             ),
           ],

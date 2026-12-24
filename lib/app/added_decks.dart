@@ -1,7 +1,9 @@
 import 'dart:convert';
 import 'dart:io';
+import 'dart:typed_data';
 
 import '../core/decks/language_unit.dart';
+import 'blob_store.dart';
 import 'deck_catalog.dart';
 import 'deck_files.dart';
 
@@ -146,6 +148,62 @@ class FileDeckStore implements DeckStore, DiskLocated, AddedLanguages {
     if (await file.exists()) await file.delete();
     final index = await _index();
     if (index.remove('$deckId.yaml') != null) await _saveIndex(index);
+  }
+}
+
+/// [DeckStore] in a [BlobStore], the browser's IndexedDB on the web, one key
+/// per deck file, so that an added deck outlasts a reload (#2437).
+///
+/// A browser may refuse its storage at any time. Then [list] is empty, told
+/// to [onProblem], so that the app still opens with its other decks; a [save]
+/// that fails throws, for the page adding the deck to say so.
+class BlobDeckStore implements DeckStore, AddedLanguages {
+  BlobDeckStore(this._blobs, {this.onProblem});
+
+  final BlobStore _blobs;
+
+  /// Told what the browser's storage would not do.
+  final void Function(String problem)? onProblem;
+
+  static const String _extension = '.yaml';
+
+  @override
+  Future<List<String>> list() async {
+    try {
+      return <String>[
+        for (final key in await _blobs.keys())
+          if (key.endsWith(_extension)) '$addedDeckPrefix$key',
+      ]..sort();
+    } on Object catch (error) {
+      onProblem?.call('the decks added could not be listed: $error');
+      return const <String>[];
+    }
+  }
+
+  @override
+  Future<String> read(String path) async {
+    final bytes = await _blobs.read(path.substring(addedDeckPrefix.length));
+    if (bytes == null) throw StateError('no added deck at $path');
+    return utf8.decode(bytes);
+  }
+
+  @override
+  Future<void> save(String deckId, String text) =>
+      _blobs.keep(<String, Uint8List>{'$deckId$_extension': utf8.encode(text)});
+
+  @override
+  Future<void> remove(String deckId) => _blobs.keep(
+    const <String, Uint8List>{},
+    deletes: <String>['$deckId$_extension'],
+  );
+
+  @override
+  Future<String?> languageOf(String path) async {
+    try {
+      return languageCodeOfDeckText(await read(path));
+    } on Object {
+      return null;
+    }
   }
 }
 

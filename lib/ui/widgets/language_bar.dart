@@ -218,7 +218,23 @@ class _LanguageBarState extends State<LanguageBar>
   }
 
   @override
+  void initState() {
+    super.initState();
+    PaintingBinding.instance.systemFonts.addListener(_fontsChanged);
+  }
+
+  /// A font that arrives after the pill was measured, as the web's do, makes
+  /// the name wider than its pill, which cut it short with the bar empty
+  /// beside it (#2465): measured again, once the texts are.
+  void _fontsChanged() => WidgetsBinding.instance
+    ..addPostFrameCallback((_) {
+      if (mounted) _regrow(animate: false);
+    })
+    ..scheduleFrame();
+
+  @override
   void dispose() {
+    PaintingBinding.instance.systemFonts.removeListener(_fontsChanged);
     _run.dispose();
     _grow.dispose();
     _pulse.dispose();
@@ -368,13 +384,20 @@ class _LanguageBarState extends State<LanguageBar>
     final language = choices[i];
     final glyph = languageGlyph(language, AppScope.read(context));
     final l10n = AppLocalizations.of(context)!;
-    double width(String text, TextStyle style) => (TextPainter(
-      text: TextSpan(text: text, style: style),
-      textDirection: direction,
-      textScaler: scaler,
-      locale: Locale(language.code),
-      maxLines: 1,
-    )..layout()).width;
+    double width(String text, TextStyle style, Locale locale) {
+      final painter = TextPainter(
+        text: TextSpan(text: text, style: style),
+        textDirection: direction,
+        textScaler: scaler,
+        locale: locale,
+        maxLines: 1,
+      )..layout();
+      // Whole pixels: a fraction short cuts the name.
+      final width = painter.width.ceilToDouble();
+      painter.dispose();
+      return width;
+    }
+
     final label = theme.textTheme.labelLarge!.copyWith(
       fontSize: 14,
       fontWeight: FontWeight.w500,
@@ -387,9 +410,15 @@ class _LanguageBarState extends State<LanguageBar>
             fontWeight: FontWeight.w400,
             fontSize: 14 * glyphScaleOf(language),
           ),
+          Locale(language.code),
         ) +
         10 +
-        width(l10n.languageNameOf(language.code, language.name), label) +
+        // In the interface's language, as it is drawn.
+        width(
+          l10n.languageNameOf(language.code, language.name),
+          label,
+          Localizations.localeOf(context),
+        ) +
         16;
     // The wheel has the bar's whole width, less its own padding.
     final room = (context.size?.width ?? 390) - 8;

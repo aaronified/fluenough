@@ -8,6 +8,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/language_glyph.dart';
+import '../../ui/widgets/whole_words.dart';
 import '../decks/course_hours.dart';
 import 'progress_tiles.dart';
 
@@ -97,6 +98,48 @@ class HoursTiles extends StatelessWidget {
     final label = left == null
         ? l10n.progressHoursNoneSemantics
         : l10n.progressHoursLeftSemantics(left.ceil());
+    // One tile a row at large text, where half a row is too narrow for
+    // either's title (#2463).
+    final large = MediaQuery.textScalerOf(context).scale(10) > 12.5;
+    final soft = theme.textTheme.bodyMedium!.copyWith(
+      color: scheme.onSurfaceVariant,
+    );
+    final tiles = <Widget>[
+      ProgressTile(
+        icon: Icons.schedule,
+        color: scheme.surfaceContainerHigh,
+        title: l10n.progressHoursSpentTitle,
+        titleColor: scheme.onSurfaceVariant,
+        child: fit(Text(_spent(l10n, hours.spent), maxLines: 1, style: figure)),
+      ),
+      ProgressTile(
+        icon: Icons.hourglass_empty,
+        color: scheme.surfaceContainerHigh,
+        title: l10n.progressHoursLeftTitle,
+        titleColor: scheme.onSurfaceVariant,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: <Widget>[
+            fit(
+              Text.rich(
+                TextSpan(
+                  children: <InlineSpan>[
+                    if (left != null)
+                      TextSpan(
+                        text: '${l10n.progressHoursAbout} ',
+                        style: soft,
+                      ),
+                    TextSpan(text: leftText, style: figure),
+                  ],
+                ),
+                maxLines: 1,
+              ),
+            ),
+            WholeWords(child: Text(l10n.progressHoursToB1, style: soft)),
+          ],
+        ),
+      ),
+    ];
     return Semantics(
       container: true,
       button: true,
@@ -108,65 +151,21 @@ class HoursTiles extends StatelessWidget {
         key: const ValueKey<String>('hours-tiles'),
         borderRadius: BorderRadius.circular(AppRadii.group),
         onTap: () => showHoursPopup(context, hours),
-        child: IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: <Widget>[
-              Expanded(
-                flex: 1,
-                child: ProgressTile(
-                  icon: Icons.schedule,
-                  color: scheme.surfaceContainerHigh,
-                  title: l10n.progressHoursSpentTitle,
-                  titleColor: scheme.onSurfaceVariant,
-                  child: fit(
-                    Text(_spent(l10n, hours.spent), maxLines: 1, style: figure),
-                  ),
+        child: large
+            ? Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                spacing: 8,
+                children: tiles,
+              )
+            : IntrinsicHeight(
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  spacing: 8,
+                  children: <Widget>[
+                    for (final tile in tiles) Expanded(child: tile),
+                  ],
                 ),
               ),
-              const SizedBox(width: 8),
-              Expanded(
-                flex: 1,
-                child: ProgressTile(
-                  icon: Icons.hourglass_empty,
-                  color: scheme.surfaceContainerHigh,
-                  title: l10n.progressHoursLeftTitle,
-                  titleColor: scheme.onSurfaceVariant,
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: <Widget>[
-                      fit(
-                        Row(
-                          mainAxisSize: MainAxisSize.min,
-                          crossAxisAlignment: CrossAxisAlignment.baseline,
-                          textBaseline: TextBaseline.alphabetic,
-                          children: <Widget>[
-                            if (left != null) ...<Widget>[
-                              Text(
-                                l10n.progressHoursAbout,
-                                style: theme.textTheme.bodyMedium!.copyWith(
-                                  color: scheme.onSurfaceVariant,
-                                ),
-                              ),
-                              const SizedBox(width: 4),
-                            ],
-                            Text(leftText, maxLines: 1, style: figure),
-                          ],
-                        ),
-                      ),
-                      Text(
-                        l10n.progressHoursToB1,
-                        style: theme.textTheme.bodyMedium!.copyWith(
-                          color: scheme.onSurfaceVariant,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-            ],
-          ),
-        ),
       ),
     );
   }

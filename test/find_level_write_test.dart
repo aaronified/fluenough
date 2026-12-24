@@ -17,6 +17,7 @@ import 'package:fluenough/core/placement/placement_questions.dart';
 import 'package:fluenough/core/placement/script_gate.dart';
 import 'package:fluenough/core/placement/v3_result.dart';
 import 'package:fluenough/core/placement/v3_session.dart' show V3ScriptCheck;
+import 'package:fluenough/features/placement/path_places.dart';
 import 'package:fluenough/features/placement/skill_labels_line.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -47,6 +48,55 @@ void main() {
         <String>[for (final d in plan.data.decks) d.id],
         <String>[for (final d in plan.decks) d.id],
       );
+    });
+
+    test('a result is named by the units of the path, not by the word decks '
+        'counted (#2421)', () {
+      final places = PathPlaces.of(state, 'hi');
+      final units = state.courseUnits('hi');
+      for (final (known, deck) in plan.decks.indexed) {
+        final unit = units[places.at(known).number - 1];
+        expect(
+          <String>[for (final e in unit) e.id],
+          contains(deck.id),
+          reason: '$known',
+        );
+      }
+      final numbers = <int>[
+        for (final known in places.steps(plan.decks.length))
+          places.at(known).number,
+      ];
+      expect(numbers, orderedEquals(<int>{...numbers}.toList()..sort()));
+    });
+
+    test('is asked in the only script the learner learns (#2419)', () async {
+      final devanagari = RegExp(r'\p{Script=Devanagari}', unicode: true);
+      expect(plan.data.wordScript, isNull);
+      expect(plan.shown.script, 'devanagari');
+
+      final urdu = AppState.test(
+        settings: SettingsNotifier(
+          spokenLanguages: const <String>['en'],
+          learningLanguages: const <String>['hi'],
+          learningChosen: true,
+          scriptsLearned: const <String, Set<String>>{
+            'hi': <String>{'perso_arabic'},
+          },
+        ),
+      );
+      addTearDown(urdu.dispose);
+      await urdu.load();
+      final other = urdu.placementRunPlan('hi')!;
+      expect(other.data.wordScript, 'perso_arabic');
+      expect(other.shown.script, 'perso_arabic');
+      expect(other.shown.rightToLeft, isTrue);
+      final cards = <Card>[for (final deck in other.data.decks) ...deck.cards];
+      expect(cards, isNotEmpty);
+      for (final card in cards) {
+        expect(devanagari.hasMatch(card.target), isFalse, reason: card.id);
+      }
+      // A voice still says the word as the deck writes it.
+      expect(devanagari.hasMatch(other.card!(cards.first.id)!.target), isTrue);
     });
 
     test('marks where A1, A2 and B1 end, ascending', () {

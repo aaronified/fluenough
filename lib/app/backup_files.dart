@@ -2,6 +2,8 @@ import 'dart:typed_data';
 
 import 'package:file_picker/file_picker.dart';
 
+import 'saved_file.dart';
+
 /// Where a backup file (#470) is saved to, and one is read from: the
 /// phone's own file dialogs. An interface so that tests need no platform.
 abstract interface class BackupFiles {
@@ -20,13 +22,13 @@ class PickerBackupFiles implements BackupFiles {
   const PickerBackupFiles();
 
   @override
-  Future<bool> save(String fileName, Uint8List bytes) async =>
-      await FilePicker.saveFile(
-        fileName: fileName,
-        bytes: bytes,
-        mimeType: 'application/octet-stream',
-      ) !=
-      null;
+  Future<bool> save(String fileName, Uint8List bytes) async => fileWasSaved(
+    await FilePicker.saveFile(
+      fileName: fileName,
+      bytes: bytes,
+      mimeType: 'application/octet-stream',
+    ),
+  );
 
   @override
   Future<Uint8List?> open({required String title}) async {

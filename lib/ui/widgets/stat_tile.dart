@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../theme.dart';
+import 'whole_words.dart';
 
 /// Where a [StatTile] sits, which sets its size and colours.
 enum StatTileVariant {
@@ -70,17 +71,9 @@ class StatTile extends StatelessWidget {
       textAlign: centred ? TextAlign.center : TextAlign.start,
       style: theme.textTheme.bodyMedium!.copyWith(color: labelColour),
     );
-    // A one-word label that does not fit shrinks rather than breaking
-    // mid-word (#492); a label of several words wraps at the spaces.
-    final fittedLabel = label.contains(' ')
-        ? labelText
-        : FittedBox(
-            fit: BoxFit.scaleDown,
-            alignment: centred
-                ? AlignmentDirectional.center
-                : AlignmentDirectional.centerStart,
-            child: labelText,
-          );
+    // A label with a word that does not fit shrinks rather than breaking
+    // mid-word (#492); several words wrap at the spaces.
+    final fittedLabel = WholeWords(child: labelText);
 
     return MergeSemantics(
       child: Container(

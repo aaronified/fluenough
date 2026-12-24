@@ -29,7 +29,14 @@ class ProgressJob {
     required this.levelPlaced,
     required this.parameters,
     required this.tags,
+    this.besideLog = const <String, Duration>{},
+    this.finishedDays = const <String>{},
   });
+
+  /// The study time kept beside the log, and the days Today called done, by
+  /// day ([practiceWeek]).
+  final Map<String, Duration> besideLog;
+  final Set<String> finishedDays;
 
   /// The language counted, or null for every language together.
   final String? language;
@@ -142,6 +149,8 @@ ProgressNumbers computeProgress(ProgressJob job, {bool withSeries = false}) {
     level: job.level,
     levelPlaced: job.levelPlaced,
     withSeries: withSeries,
+    besideLog: job.besideLog,
+    finishedDays: job.finishedDays,
   );
   Iterable<String> tagsOf(ReviewEvent e) {
     final key = '${e.deckId}/${e.cardId}';
@@ -232,6 +241,8 @@ class ProgressNumbersHolder extends ChangeNotifier {
       // as they were.
       decks: state.decksKeyOf(language),
       day: calendarDay(now),
+      // The minutes the clock and the teach cards added.
+      studyTime: state.settings.studyTimeVersion,
       native: language == null ? null : state.courseNative(language),
     );
     final entry = _entries[language] ??= _Entry();
@@ -310,7 +321,8 @@ class ProgressNumbersHolder extends ChangeNotifier {
     final found = <String>{};
     var any = false;
     var unknown = false;
-    for (final e in progress.log.practised) {
+    for (final e in progress.log) {
+      if (e.isView) continue;
       any = true;
       final code = table.of(e.deckId);
       if (code == null) {
@@ -346,7 +358,10 @@ class ProgressNumbersHolder extends ChangeNotifier {
           if (counts(e.deckId)) e,
       ],
       allAnswered: language == null && unknown
-          ? <ReviewEvent>[...progress.log.practised]
+          ? <ReviewEvent>[
+              for (final e in progress.log)
+                if (!e.isView) e,
+            ]
           : null,
       codes: codes,
       inputs: inputs,
@@ -360,6 +375,8 @@ class ProgressNumbersHolder extends ChangeNotifier {
           },
       },
       tags: <CardTags>[for (final code in codes) cardTagsOf(state, code)],
+      besideLog: state.settings.studyTimeByDay(language: language),
+      finishedDays: state.settings.finishedDays(language: language),
     );
   }
 

@@ -117,55 +117,100 @@ class _DeleteLanguageDataDialogState extends State<DeleteLanguageDataDialog> {
     subtitle: Text(subtitle),
   );
 
+  // Everything but the box and the buttons scrolls, the title too, so that
+  // the box and what is missing stay in view with the keyboard up (#2518).
+  // Narrower margins than a dialog's own make room for them on a small phone
+  // at large text, where the hint wraps and the buttons stack.
+  static const EdgeInsets _margin = EdgeInsets.symmetric(
+    horizontal: 24,
+    vertical: 8,
+  );
+  static const EdgeInsets _padding = EdgeInsets.fromLTRB(24, 16, 24, 24);
+
+  /// The least height the box and the buttons can be kept in view in, with
+  /// some of the ticks above them.
+  static const double _pinnedRoom = 320;
+
+  Widget _nameBox(AppLocalizations l10n, String name) => TextField(
+    key: const ValueKey<String>('delete-name'),
+    controller: _typed,
+    autocorrect: false,
+    decoration: InputDecoration(
+      labelText: l10n.languagesDeleteType(name),
+      helper: switch (_hint(l10n)) {
+        final hint? => Semantics(
+          liveRegion: true,
+          child: Text(hint, key: const ValueKey<String>('delete-hint')),
+        ),
+        null => null,
+      },
+      border: const OutlineInputBorder(),
+    ),
+    onChanged: (_) => setState(() {}),
+  );
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final scheme = Theme.of(context).colorScheme;
     final name = widget.name;
-    return AlertDialog(
-      // Everything but the box scrolls, the title too, so that the box and
-      // what is missing stay in view with the keyboard up (#2518).
-      // Narrower margins than a dialog's own make room for them on a small
-      // phone at large text, where the hint wraps and the buttons stack.
-      insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
-      contentPadding: const EdgeInsets.fromLTRB(24, 16, 24, 12),
-      content: Column(
-        mainAxisSize: MainAxisSize.min,
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: <Widget>[
-          Flexible(child: SingleChildScrollView(child: _ticks(context))),
-          const SizedBox(height: 12),
-          TextField(
-            key: const ValueKey<String>('delete-name'),
-            controller: _typed,
-            autocorrect: false,
-            decoration: InputDecoration(
-              labelText: l10n.languagesDeleteType(name),
-              helper: switch (_hint(l10n)) {
-                final hint? => Semantics(
-                  liveRegion: true,
-                  child: Text(hint, key: const ValueKey<String>('delete-hint')),
-                ),
-                null => null,
-              },
-              border: const OutlineInputBorder(),
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        // What the keyboard and the dialog's own margins leave it.
+        final room =
+            constraints.maxHeight -
+            MediaQuery.viewInsetsOf(context).bottom -
+            _margin.vertical;
+        // On a phone held sideways with the keyboard up, the box and the
+        // buttons alone are taller than that: everything scrolls then. The
+        // tree is the same either way, so that the box keeps its focus and
+        // its text as the keyboard comes and goes.
+        final pinned = room >= _pinnedRoom;
+        return AlertDialog(
+          insetPadding: _margin,
+          contentPadding: _padding,
+          content: SingleChildScrollView(
+            key: const ValueKey<String>('delete-scroll'),
+            child: ConstrainedBox(
+              constraints: BoxConstraints(
+                maxHeight: pinned ? room - _padding.vertical : double.infinity,
+              ),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: <Widget>[
+                  Flexible(
+                    child: SingleChildScrollView(child: _ticks(context)),
+                  ),
+                  const SizedBox(height: 12),
+                  _nameBox(l10n, name),
+                  const SizedBox(height: 12),
+                  // As the dialog's own actions are laid out.
+                  OverflowBar(
+                    alignment: MainAxisAlignment.end,
+                    spacing: 8,
+                    overflowAlignment: OverflowBarAlignment.end,
+                    children: <Widget>[
+                      TextButton(
+                        onPressed: () => Navigator.of(context).pop(),
+                        child: Text(l10n.commonCancel),
+                      ),
+                      TextButton(
+                        key: const ValueKey<String>('delete-confirm'),
+                        onPressed: _canDelete ? _delete : null,
+                        style: TextButton.styleFrom(
+                          foregroundColor: scheme.error,
+                        ),
+                        child: Text(l10n.commonDelete),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
             ),
-            onChanged: (_) => setState(() {}),
           ),
-        ],
-      ),
-      actions: <Widget>[
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(),
-          child: Text(l10n.commonCancel),
-        ),
-        TextButton(
-          key: const ValueKey<String>('delete-confirm'),
-          onPressed: _canDelete ? _delete : null,
-          style: TextButton.styleFrom(foregroundColor: scheme.error),
-          child: Text(l10n.commonDelete),
-        ),
-      ],
+        );
+      },
     );
   }
 

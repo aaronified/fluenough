@@ -215,7 +215,9 @@ abstract final class AppRoutes {
       ),
       summary when args is SessionResult => SummaryPage(result: args),
       leeches => LeechesPage(language: args is String ? args : null),
-      achievements => AchievementsPage(language: args is String ? args : null),
+      achievements when args is ({String? language, String? badge}) =>
+        AchievementsPage(language: args.language, badge: args.badge),
+      achievements => const AchievementsPage(),
       allTags when args is StatsRange => AllTagsPage(range: args),
       progressOverTime => const OverTimePage(),
       howYouLearn => HowYouLearnPage(language: args is String ? args : null),
@@ -454,13 +456,16 @@ abstract final class AppNavigator {
   static Future<void> openLeeches(BuildContext context, {String? language}) =>
       Navigator.of(context).pushNamed(AppRoutes.leeches, arguments: language);
 
-  /// The badges, in [language] when given (#323).
+  /// The badges, in [language] when given (#323), at the badge with the id
+  /// [badge] when given (#2488).
   static Future<void> openAchievements(
     BuildContext context, {
     String? language,
-  }) =>
-      Navigator.of(context)
-          .pushNamed(AppRoutes.achievements, arguments: language);
+    String? badge,
+  }) => Navigator.of(context).pushNamed(
+    AppRoutes.achievements,
+    arguments: (language: language, badge: badge),
+  );
 
   /// The All tags page, counting [range].
   static Future<void> openAllTags(BuildContext context, StatsRange range) =>

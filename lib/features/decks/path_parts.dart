@@ -5,6 +5,7 @@ import '../../app/app_state.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/expressive_shape.dart';
+import '../../ui/widgets/whole_words.dart';
 import 'path_model.dart';
 import 'word_mastery.dart';
 
@@ -19,20 +20,21 @@ String joinParts(AppLocalizations l10n, List<String> parts) {
 }
 
 /// A unit's line: its letters for a script unit, else its words, rules,
-/// sentences open and passages, each where it has some.
+/// sentences and passages, each where it has some, by the count its page
+/// shows ([unitCounts]).
 String unitMeta(AppLocalizations l10n, AppState state, UnitContent content) {
-  if (content.isScript && content.words.isNotEmpty) {
-    return l10n.pathUnitLetters(content.words.length);
+  final counts = unitCounts(state, content);
+  if (content.isScript && counts.words > 0) {
+    return content.isCharacters
+        ? l10n.pathUnitCharacters(counts.wordsLearnt, counts.words)
+        : l10n.pathUnitLetters(counts.wordsLearnt, counts.words);
   }
-  final sentences = content.sentences;
   return joinParts(l10n, <String>[
-    if (content.words.isNotEmpty) l10n.pathUnitWords(content.words.length),
-    if (content.rules.isNotEmpty) l10n.pathUnitRules(content.rules.length),
-    if (sentences.isNotEmpty)
-      l10n.pathUnitSentences(
-        sentences.where(state.isTaught).length,
-        sentences.length,
-      ),
+    if (counts.words > 0)
+      l10n.pathUnitWordsLearnt(counts.wordsLearnt, counts.words),
+    if (counts.rules > 0) l10n.pathUnitRules(counts.rules),
+    if (counts.sentences > 0)
+      l10n.pathUnitSentences(counts.sentencesLearnt, counts.sentences),
     if (content.passages > 0) l10n.pathUnitPassages(content.passages),
   ]);
 }
@@ -133,11 +135,13 @@ class Pill extends StatelessWidget {
     child: Center(
       widthFactor: 1,
       heightFactor: 1,
-      child: Text(
-        text,
-        textAlign: TextAlign.center,
-        style: Theme.of(context).textTheme.labelMedium!
-            .copyWith(color: foreground, fontWeight: FontWeight.w700),
+      child: WholeWords(
+        child: Text(
+          text,
+          textAlign: TextAlign.center,
+          style: Theme.of(context).textTheme.labelMedium!
+              .copyWith(color: foreground, fontWeight: FontWeight.w700),
+        ),
       ),
     ),
   );
@@ -158,7 +162,7 @@ class MilestoneMark extends StatelessWidget {
     final scheme = theme.colorScheme;
     final title = switch (step.kind) {
       MilestoneKind.firstDeck => l10n.pathFirstDeck,
-      MilestoneKind.words => l10n.pathWordsLearned(step.count),
+      MilestoneKind.words => l10n.pathWordsKnown(step.count),
       MilestoneKind.script => l10n.pathScriptLearned,
       MilestoneKind.rules => l10n.pathRulesKnown(step.count),
       MilestoneKind.firstPassage => l10n.pathFirstPassage,
@@ -238,7 +242,15 @@ class MilestoneMark extends StatelessWidget {
 /// A level reached, or to reach: its code on a scalloped medallion, solid
 /// once earned, its name, and when or what is left.
 class AchievementMark extends StatelessWidget {
-  const AchievementMark({super.key, required this.step, required this.now});
+  const AchievementMark({
+    super.key,
+    required this.step,
+    required this.now,
+    this.toDownload = 0,
+  });
+
+  /// How many of [step]'s coming units are only still to download.
+  final int toDownload;
 
   final AchievementStep step;
   final DateTime now;
@@ -251,8 +263,8 @@ class AchievementMark extends StatelessWidget {
     final label = step.level.label;
     final line = step.earned
         ? earnedLine(context, step.earnedAt, now)
-        : step.coming > 0
-        ? l10n.pathUnitsToGoComing(step.unitsToGo, step.coming)
+        : step.coming > toDownload
+        ? l10n.pathUnitsToGoComing(step.unitsToGo, step.coming - toDownload)
         : l10n.pathUnitsToGo(step.unitsToGo);
     return MergeSemantics(
       child: Column(
@@ -317,11 +329,15 @@ class LevelHeader extends StatelessWidget {
   const LevelHeader({
     super.key,
     required this.step,
+    this.toDownload = 0,
     this.expanded = true,
     this.onToggle,
   });
 
   final LevelStep step;
+
+  /// How many of [step]'s coming units are only still to download.
+  final int toDownload;
   final bool expanded;
   final VoidCallback? onToggle;
 
@@ -336,7 +352,9 @@ class LevelHeader extends StatelessWidget {
       l10n.pathLevelUnits(step.units + step.coming),
       if (step.done > 0) l10n.pathLevelDone(step.done),
       if (step.words > 0) l10n.pathUnitWords(step.words),
-      if (step.coming > 0) l10n.pathLevelComing(step.coming),
+      if (toDownload > 0) l10n.pathLevelToDownload(toDownload),
+      if (step.coming > toDownload)
+        l10n.pathLevelComing(step.coming - toDownload),
     ]);
     final radius = BorderRadius.circular(AppRadii.group);
     return Semantics(

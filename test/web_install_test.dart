@@ -227,12 +227,41 @@ void main() {
       final l10n = l10nOf(tester);
       expect(find.text(l10n.webStorageIntro), findsOneWidget);
       expect(find.text(l10n.webStorageMayClear), findsOneWidget);
+      // To the middle of the screen: from its top edge, the text over the
+      // button would be above the screen, and stay there.
+      await Scrollable.ensureVisible(
+        tester.element(find.text(l10n.webStorageKeepButton)),
+        alignment: 0.5,
+      );
+      await tester.pumpAndSettle();
       await tester.tap(find.text(l10n.webStorageKeepButton));
       await tester.pumpAndSettle();
       expect(browser.kept, isTrue);
       expect(find.text(l10n.webStorageKept), findsOneWidget);
       expect(find.text(l10n.webStorageKeepButton), findsNothing);
       expect(status, findsOneWidget);
+    });
+
+    testWidgets('on a small phone at large text the button is under its text, '
+        'which keeps the row\'s width (#2464)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      tester.view.physicalSize = const Size(360 * 3, 640 * 3);
+      await pumpScreen(
+        tester,
+        const YourDataPage(),
+        state: _app(WebInstall(_Browser())),
+      );
+      final l10n = l10nOf(tester);
+      final button = find.widgetWithText(
+        FilledButton,
+        l10n.webStorageKeepButton,
+      );
+      await tester.ensureVisible(button);
+      await tester.pumpAndSettle();
+      final text = tester.getRect(find.text(l10n.webStorageMayClear));
+      expect(tester.getRect(button).top, greaterThanOrEqualTo(text.bottom));
+      expect(text.width, greaterThan(150));
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets('a refusal is said, not hidden', (tester) async {
@@ -242,6 +271,8 @@ void main() {
         state: _app(WebInstall(_Browser())),
       );
       final l10n = l10nOf(tester);
+      await tester.ensureVisible(find.text(l10n.webStorageKeepButton));
+      await tester.pump();
       await tester.tap(find.text(l10n.webStorageKeepButton));
       await tester.pump();
       await tester.pump();

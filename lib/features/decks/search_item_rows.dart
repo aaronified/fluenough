@@ -20,6 +20,7 @@ import '../downloads/download_text.dart';
 import '../situations/situation_page.dart' show SituationRequest;
 import 'deck_content.dart';
 import 'result_marks.dart';
+import 'search_tabs.dart' show searchKindName;
 import 'unit_labels.dart';
 import 'word_sheet.dart';
 
@@ -114,6 +115,9 @@ Widget _topicRow(
         .where((id) => answers.of(id).level == MasteryLevel.known)
         .length;
   }
+  final units = resolved == null
+      ? 0
+      : topicUnits(resolved, topics.world).length;
   final percent = cards == 0 ? 0 : (known * 100 / cards).round();
   final title = topic.term == null
       ? topic.nameFor(spoken)
@@ -123,12 +127,18 @@ Widget _topicRow(
     title: title,
     lines: <Widget>[
       RowLine(
-        l10n.searchTopicSummary(
-          _languageName(l10n, state, language),
-          l10n.commonCardCount(cards),
-          l10n.searchUnitsCount(resolved?.units.length ?? 0),
-          l10n.searchDecksCount(resolved?.decks.length ?? 0),
-        ),
+        units == 0
+            ? l10n.searchTopicSummaryNoUnits(
+                _languageName(l10n, state, language),
+                l10n.commonCardCount(cards),
+                l10n.searchDecksCount(resolved?.decks.length ?? 0),
+              )
+            : l10n.searchTopicSummary(
+                _languageName(l10n, state, language),
+                l10n.commonCardCount(cards),
+                l10n.searchUnitsCount(units),
+                l10n.searchDecksCount(resolved?.decks.length ?? 0),
+              ),
       ),
       if (cards > 0) ...<Widget>[
         Padding(
@@ -211,10 +221,12 @@ Widget _cultureRow(
   if (card == null || entry == null) return const SizedBox.shrink();
   final language = state.languageByCode(index.language) ?? entry.language;
   final sections = state.catalogOf(index.language).sections;
-  final kind = sections.searchKind(result.row.kind);
-  final kindName = kind == null
-      ? result.row.kind
-      : nameIn(kind.names, spokenFor(context, state));
+  final kindName = searchKindName(
+    AppLocalizations.of(context)!,
+    sections,
+    spokenFor(context, state),
+    result.row.kind,
+  );
   return ResultRow(
     title: card.target,
     titleWidget: TargetText(
@@ -222,7 +234,9 @@ Widget _cultureRow(
       language: language,
       fontSize: 18,
       fontWeight: FontWeight.w500,
-      textAlign: TextAlign.start,
+      // Every result's word starts at the same edge, whichever way it is
+      // written (#2467).
+      textAlign: listTextAlign(context),
       card: card,
     ),
     lines: <Widget>[
@@ -393,7 +407,12 @@ class _DeckResultRowState extends State<_DeckResultRow> {
       tags: <Widget>[
         if (genre != null)
           ResultTag(
-            text: nameIn(genre.names, spoken),
+            // A genre is named as its tab in the search is.
+            text:
+                genre.names[l10n.localeName] == null &&
+                    genre.id == genre.searchKind
+                ? searchKindName(l10n, sections, spoken, genre.id)
+                : nameIn(genre.names, spoken),
             style: ResultTagStyle.kind,
           )
         else if (entry != null)

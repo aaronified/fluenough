@@ -1122,11 +1122,17 @@ class DeckCatalog {
     final added = this.added;
     if (added != null) {
       for (final path in await added.list()) {
-        final at = defer ? locateOn(added, path) : null;
-        if (at != null) {
-          disk[path] = at;
-        } else {
-          files[path] = await added.read(path);
+        try {
+          final at = defer ? locateOn(added, path) : null;
+          if (at != null) {
+            disk[path] = at;
+          } else {
+            files[path] = await added.read(path);
+          }
+        } on Object catch (e, stack) {
+          // One that cannot be read is left out, and told: the rest of the
+          // catalog still loads.
+          log?.error(describeError('Added deck $path', e, stack));
         }
       }
     }
@@ -1985,20 +1991,7 @@ class DeckCatalog {
   /// another language that gives no native, is left out; the validator
   /// refuses both.
   static List<DeckEntry> _withRefs(List<DeckEntry> decks) {
-    // Each card as each native language's decks write it: a core card is
-    // written once per layer that translates it, and a ref resolves through
-    // the one of its own native language when there is one (DECK-FORMAT.md,
-    // Core and layer files).
-    final written = <String, Map<String, Card>>{};
-    for (final entry in decks) {
-      if (entry.deck.kind != DeckKind.vocab) continue;
-      for (final card in entry.deck.cards) {
-        (written[card.id] ??= <String, Card>{}).putIfAbsent(
-          entry.deck.native.code,
-          () => card,
-        );
-      }
-    }
+    final written = cardsWrittenIn(<Deck>[for (final e in decks) e.deck]);
     return <DeckEntry>[
       for (final entry in decks)
         if (entry.deck.refs.isEmpty)
@@ -2028,14 +2021,8 @@ class DeckCatalog {
         cards.add(deck.cards[next++]);
         continue;
       }
-      if (written[ref.id] case final homes?) {
-        final own = homes[deck.native.code];
-        final listed = ref.resolve(
-          own ?? homes.values.first,
-          deckId: deck.id,
-          sameNative: own != null,
-        );
-        if (listed != null) cards.add(listed);
+      if (resolveCardRef(ref, deck, written) case final listed?) {
+        cards.add(listed);
       }
     }
     return List<Card>.unmodifiable(cards);
@@ -2188,4 +2175,40 @@ class DeckCatalog {
   /// Whether [text] is a facts file (`kind: facts`), which is valid beside
   /// the decks but is read by the facts loader, not `DeckParser`.
   static bool isFactsFile(String text) => kindOf(text) == 'facts';
+}
+
+/// Each card of [decks] by its id, as each native language's decks write it: a
+/// core card is written once per layer that translates it, and a ref resolves
+/// through the one of its own native language when there is one
+/// (DECK-FORMAT.md, Core and layer files).
+Map<String, Map<String, Card>> cardsWrittenIn(Iterable<Deck> decks) {
+  final written = <String, Map<String, Card>>{};
+  for (final deck in decks) {
+    if (deck.kind != DeckKind.vocab) continue;
+    for (final card in deck.cards) {
+      (written[card.id] ??= <String, Card>{}).putIfAbsent(
+        deck.native.code,
+        () => card,
+      );
+    }
+  }
+  return written;
+}
+
+/// The card [ref] lists in [deck], from [written] ([cardsWrittenIn]), or null
+/// when it is left out: no deck writes it, or the ones that do are taught from
+/// another language and the ref gives no meaning.
+Card? resolveCardRef(
+  CardRef ref,
+  Deck deck,
+  Map<String, Map<String, Card>> written,
+) {
+  final homes = written[ref.id];
+  if (homes == null) return null;
+  final own = homes[deck.native.code];
+  return ref.resolve(
+    own ?? homes.values.first,
+    deckId: deck.id,
+    sameNative: own != null,
+  );
 }

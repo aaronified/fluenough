@@ -9,15 +9,12 @@ import '../../app/app_state.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/language_offer.dart';
 import '../../app/language_skills.dart';
-import '../../app/placement.dart' show ScriptStanding;
-import '../../app/placement_credit.dart';
 import '../../app/script_test.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/decks/deck_index.dart' show decksBeforeReady;
 import '../../core/decks/language_catalog.dart';
 import '../../core/decks/notation.dart';
-import '../../core/placement/placement_check.dart' show kOlderPlacementModel;
-import '../../core/scheduling/placed_review.dart';
+import '../../core/placement/declaration_options.dart' show builtA1;
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
@@ -34,7 +31,8 @@ import '../settings/daily_minutes.dart';
 import 'language_row.dart';
 import 'language_sheet.dart';
 import 'language_download.dart';
-import 'placement_page.dart';
+import 'find_level_entry.dart';
+import 'find_level_flow.dart' show FindLevelEnd;
 import 'script_test_page.dart';
 import '../../app/language_directory_loader.dart';
 
@@ -55,9 +53,9 @@ import '../../app/language_directory_loader.dart';
 /// then where to start. With deck downloads, a new language's download
 /// starts as it is chosen. From Settings, one button at the top checks for
 /// deck updates and then reads "Update all (N)". Continue waits only for each
-/// new language's first five decks, then runs placement for those that chose
-/// "Find my level" (ADR-0013) and saves; a language already learned needs
-/// none. Stopping a language the learner learns asks first: its progress is
+/// new language's first five decks, then saves, and the app offers the level
+/// check to those that chose "Find my level" (ADR-0013, `lib/app.dart`); a
+/// language already learned needs none. Stopping a language the learner learns asks first: its progress is
 /// kept, but its decks leave Today. Leaving without saving stops the
 /// downloads of the languages it chose.
 class LanguagePickerPage extends StatefulWidget {
@@ -373,8 +371,13 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
         onNative: chosen
             ? (picked) => setState(() => _native[code] = picked)
             : null,
-        // A notation has no level to find (ADR-0041, ADR-0043).
-        hasPlacement: !isNotationCode(code),
+        // A notation has no level to find (ADR-0041, ADR-0043), nor has a
+        // course not written to A1, in any language it could be taught from.
+        hasPlacement:
+            !isNotationCode(code) &&
+            (learns
+                ? state.builtLevelOf(code) >= builtA1
+                : language.mostBuiltFor(spoken) >= builtA1),
         findLanguage: _findLanguage[code] ?? true,
         findScripts: _findScripts[code] ?? const <String, bool>{},
         confirmStop: learns ? () => _confirmStop(state, language) : null,
@@ -399,7 +402,7 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
       case SheetAction.stop:
         _stop(state, language);
       case SheetAction.find:
-        _findLevel(state, language);
+        unawaited(_findLevel(state, language));
     }
   }
 
@@ -418,12 +421,6 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     final own = language.script;
     return own == null || own == 'latin' ? const <String>[] : <String>[own];
   }
-
-  /// The names of the languages a learner can speak, by code, for
-  /// placement's "You read Devanagari through Hindi" (#481).
-  Map<String, String> get _spokenNames => <String, String>{
-    for (final l in _spokenList) l.code: l.name,
-  };
 
   /// Whether the learner reads [script] through a language they know.
   bool _readsScript(CatalogLanguage language, String? script) {
@@ -601,52 +598,23 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
   }
 
   /// Find my level, on demand, for a language already learned (#626): the
-  /// placement check from its first question, then the decks it places as
-  /// known replace what placement found before. Nothing else changes.
-  void _findLevel(AppState state, CatalogLanguage language) {
+  /// same check as the Languages page's (#2416).
+  Future<void> _findLevel(AppState state, CatalogLanguage language) async {
     final code = language.code;
     final native = state.courseNative(code);
-    // A passed script test stays: the lessons it placed are among the decks
-    // replaced below.
+    // A passed script test stays, whatever a finished check finds.
     final skipped = state.scriptLessonsSkipped(code, native: native);
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        settings: const RouteSettings(name: '/placement'),
-        builder: (_) => PlacementPage(
-          languages: <String>[code],
-          alphabet: <String, bool>{
-            if (language.scriptDecks) code: state.settings.learnsAlphabet(code),
-          },
-          natives: <String, String>{code: ?native},
-          languageNames: _spokenNames,
-          onFinished: (found) {
-            final settings = state.settings;
-            final replaced = state.deckIdsOf(code);
-            Navigator.of(context).pop();
-            settings.placedDecks = <String>{
-              for (final id in settings.placedDecks)
-                if (!replaced.contains(id)) id,
-              ...?found.placed[code],
-            };
-            state.creditPlacement(
-              code,
-              placed: found.placed[code] ?? const <String>{},
-              standings:
-                  found.scripts[code] ?? const <String, ScriptStanding>{},
-              native: native,
-              model: kOlderPlacementModel,
-            );
-            settings.setPlacedReview(
-              code,
-              found.review[code] ?? settings.placedReviewOf(code),
-            );
-            if (skipped && settings.learnsAlphabet(code)) {
-              state.skipScriptLessons(code, true, native: native);
-            }
-          },
-        ),
-      ),
+    final end = await openFindLevel(
+      context,
+      state: state,
+      code: code,
+      name: AppLocalizations.of(context)!.languageNameOf(code, language.name),
     );
+    if (end == FindLevelEnd.done &&
+        skipped &&
+        state.settings.learnsAlphabet(code)) {
+      state.skipScriptLessons(code, true, native: native);
+    }
   }
 
   void _cancel(AppState state, CatalogLanguage language) {
@@ -798,57 +766,27 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
       for (final code in added)
         if (_checkFollows(byCode[code]!)) code,
     ];
-    if (place.isEmpty) {
-      _save(
-        state,
-        chosen,
-        const <String, Set<String>>{},
-        alphabet: alphabet,
-        scripts: scripts,
-        natives: natives,
-      );
-      return;
-    }
-    Navigator.of(context).push(
-      MaterialPageRoute<void>(
-        settings: const RouteSettings(name: '/placement'),
-        builder: (_) => PlacementPage(
-          languages: place,
-          languageNames: _spokenNames,
-          alphabet: <String, bool>{
-            for (final code in place) code: ?alphabet[code],
-          },
-          scripts: <String, Set<String>>{
-            for (final code in place) code: ?scripts[code],
-          },
-          natives: <String, String>{
-            for (final code in place) code: ?natives[code],
-          },
-          onFinished: (found) => _save(
-            state,
-            chosen,
-            found.placed,
-            standings: found.scripts,
-            review: found.review,
-            alphabet: <String, bool>{...alphabet, ...found.alphabet},
-            scripts: scripts,
-            natives: <String, String>{...natives, ...found.natives},
-          ),
-        ),
-      ),
+    // The check needs the course saved and its decks read, so it is offered
+    // once this page is gone (`lib/app.dart`), as after the first setup.
+    state.settings.placementOffers = <String>[
+      for (final code in state.settings.placementOffers)
+        if (!place.contains(code)) code,
+      ...place,
+    ];
+    _save(
+      state,
+      chosen,
+      alphabet: alphabet,
+      scripts: scripts,
+      natives: natives,
     );
   }
 
-  /// Saves [chosen], with [placed] replacing what placement found before for
-  /// each language in it, and goes back to where this page was opened from:
-  /// the app, on first launch.
+  /// Saves [chosen] and goes back to where this page was opened from: the
+  /// app, on first launch.
   void _save(
     AppState state,
-    List<String> chosen,
-    Map<String, Set<String>> placed, {
-    Map<String, Map<String, ScriptStanding>> standings =
-        const <String, Map<String, ScriptStanding>>{},
-    Map<String, PlacedReview> review = const <String, PlacedReview>{},
+    List<String> chosen, {
     Map<String, bool> alphabet = const <String, bool>{},
     Map<String, Set<String>> scripts = const <String, Set<String>>{},
     Map<String, String> natives = const <String, String>{},
@@ -864,29 +802,9 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     for (final MapEntry(:key, :value) in natives.entries) {
       state.chooseNative(key, value);
     }
-    final replaced = <String>{
-      for (final code in placed.keys) ...state.deckIdsOf(code),
-    };
     // Back to the first route first: from Settings that is the app; on
     // first launch it is this page, which saving then swaps for the app.
     Navigator.of(context).popUntil((route) => route.isFirst);
-    settings.placedDecks = <String>{
-      for (final id in settings.placedDecks)
-        if (!replaced.contains(id)) id,
-      for (final ids in placed.values) ...ids,
-    };
-    // What placement found is credited in the log, with first reviews spread
-    // over the weeks that follow (#677).
-    for (final MapEntry(:key, :value) in placed.entries) {
-      state.creditPlacement(
-        key,
-        placed: value,
-        standings: standings[key] ?? const <String, ScriptStanding>{},
-        native: state.courseNative(key),
-        model: kOlderPlacementModel,
-      );
-      settings.setPlacedReview(key, review[key] ?? PlacedReview.fallback);
-    }
     // A passed script test places the script lessons, whatever placement
     // found (#554).
     for (final code in chosen) {
@@ -1283,25 +1201,36 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
                         MergeSemantics(
                           child: Semantics(
                             label: query.isEmpty ? null : l10n.pickerSearchHint,
-                            child: SearchBar(
-                              controller: _search,
-                              hintText: l10n.pickerSearchHint,
-                              elevation: const WidgetStatePropertyAll<double>(
-                                0,
+                            child: Theme(
+                              // A long hint keeps its last word, the verb in
+                              // Tamil (#2461).
+                              data: theme.copyWith(
+                                inputDecorationTheme: theme.inputDecorationTheme
+                                    .copyWith(hintMaxLines: 2),
                               ),
-                              constraints: const BoxConstraints(minHeight: 56),
-                              padding:
-                                  const WidgetStatePropertyAll<
-                                    EdgeInsetsGeometry
-                                  >(
-                                    EdgeInsetsDirectional.symmetric(
-                                      horizontal: 16,
+                              child: SearchBar(
+                                controller: _search,
+                                hintText: l10n.pickerSearchHint,
+                                elevation: const WidgetStatePropertyAll<double>(
+                                  0,
+                                ),
+                                constraints: const BoxConstraints(
+                                  minHeight: 56,
+                                ),
+                                padding:
+                                    const WidgetStatePropertyAll<
+                                      EdgeInsetsGeometry
+                                    >(
+                                      EdgeInsetsDirectional.symmetric(
+                                        horizontal: 16,
+                                      ),
                                     ),
-                                  ),
-                              leading: const Icon(Icons.search),
-                              trailing: <Widget>[
-                                if (query.isNotEmpty) const SizedBox(width: 40),
-                              ],
+                                leading: const Icon(Icons.search),
+                                trailing: <Widget>[
+                                  if (query.isNotEmpty)
+                                    const SizedBox(width: 40),
+                                ],
+                              ),
                             ),
                           ),
                         ),

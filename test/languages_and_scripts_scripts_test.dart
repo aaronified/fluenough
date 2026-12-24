@@ -7,6 +7,7 @@ import 'dart:math';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/language_offer.dart';
+import 'package:fluenough/app/placement_recheck.dart';
 import 'package:fluenough/app/profile.dart';
 import 'package:fluenough/app/script_test.dart';
 import 'package:fluenough/app/session.dart';
@@ -457,6 +458,8 @@ void main() {
           expect(state.isPlaced(entry), isTrue);
         }
         expect(state.scriptLearned('as'), isTrue);
+        // No level check ran, so there is none to take back (#2417).
+        expect(state.holdsPlacement('as'), isFalse);
         state.skipScriptLessons('as', false, native: 'en');
         expect(state.scriptLessonsSkipped('as', native: 'en'), isFalse);
         expect(state.settings.placedDecks, isEmpty);

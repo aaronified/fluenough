@@ -117,12 +117,15 @@ class ReviewPage extends StatelessWidget {
       appBar: AppBar(
         leading: const CloseButton(),
         titleSpacing: 0,
+        // Room for a unit's name on two lines and the code, at any text size.
+        toolbarHeight: MediaQuery.textScalerOf(context).scale(68) + 4,
         title: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
             Text(
               l10n.reviewPageTitle(title),
-              style: theme.textTheme.titleLarge,
+              style: theme.textTheme.titleMedium,
+              maxLines: 2,
               overflow: TextOverflow.ellipsis,
             ),
             if (code != null)
@@ -140,7 +143,7 @@ class ReviewPage extends StatelessWidget {
             label: l10n.reviewPageProgressLabel(done, total),
             excludeSemantics: true,
             child: Padding(
-              padding: const EdgeInsetsDirectional.only(start: 8, end: 4),
+              padding: const EdgeInsetsDirectional.only(start: 8, end: 16),
               child: Text(
                 l10n.reviewPageProgress(done, total),
                 style: theme.textTheme.titleMedium,
@@ -194,7 +197,9 @@ class ReviewPage extends StatelessWidget {
                 showAppSnackBar(context, l10n.reviewSignedOffDone);
               }
             : null,
-        onSend: () => AppNavigator.openReviewedNotSent(context),
+        onSend: hasReviewsToSend(state)
+            ? () => AppNavigator.openReviewedNotSent(context)
+            : null,
       ),
     );
   }
@@ -408,6 +413,15 @@ class _ReviewRow extends StatelessWidget {
         onPressed: onSuggest,
         tonal: true,
       ),
+      // A part of the card is flagged: the card opens, where "Looks right"
+      // takes the flag back.
+      CardReview(flagged: true) => markButton(
+        icon: Icons.flag_outlined,
+        word: l10n.reviewFlaggedPillFlagged,
+        label: l10n.reviewFlaggedFor(meaning),
+        onPressed: onOpen,
+        tonal: true,
+      ),
       CardReview(right: true) => markButton(
         icon: Icons.check,
         word: l10n.reviewRight,
@@ -527,7 +541,9 @@ class ReviewFoot extends StatelessWidget {
   final bool signed;
   final int waiting;
   final VoidCallback? onSignOff;
-  final VoidCallback onSend;
+
+  /// Opens Reviews to send; null while nothing waits there.
+  final VoidCallback? onSend;
   final bool showSignOff;
 
   @override

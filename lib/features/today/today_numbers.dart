@@ -6,6 +6,7 @@ import '../../app/skill.dart';
 import '../../app/today_summary.dart';
 import '../../core/models/deck.dart';
 import '../../core/models/drill_mode.dart';
+import '../../core/progress/streak.dart' show streakRuns;
 import '../../core/scheduling/script_split.dart';
 import '../../core/scheduling/skill_fit.dart';
 import '../../ui/widgets/pace_parts.dart';
@@ -14,7 +15,7 @@ import '../../ui/widgets/pace_parts.dart';
 /// Grammar (ADR-0034), and after them the Script tile ([TodayScript]), which
 /// is not a [Skill]. Minimal pairs have none: they are drilled from their
 /// own decks (#31). Speaking has one only while it is switched on
-/// (ADR-0030).
+/// (ADR-0030), and Reading only while questions about passages wait.
 const List<Skill> todaySkills = <Skill>[
   Skill.recognition,
   Skill.listening,
@@ -131,7 +132,9 @@ class TodayNumbers {
     required this.noVoice,
     required this.streak,
     required this.newWords,
+    this.newLetters = 0,
     required this.week,
+    this.pastStreak = (last: 0, best: 0),
     this.languages = const <LanguageInfo>[],
     this.daily = const <DailyPlan>[],
     this.dueIn = const <Skill, int>{},
@@ -213,6 +216,10 @@ class TodayNumbers {
             (state.settings.isEnabled(skill) &&
                 state.features.isAvailable(skill.feature)))
           skill: state.skillTile(skill).length,
+      // The questions of reading passages have a tile only while some wait,
+      // so that the tiles hold every kind of review the plan counts (#2413).
+      if (state.skillTile(Skill.reading).length case final n when n > 0)
+        Skill.reading: n,
     };
     final hasScript = decks.any(
       (d) => split.scriptDecks.contains(d.id) && !state.leavesOut(d),
@@ -220,6 +227,7 @@ class TodayNumbers {
     final scriptDue = hasScript
         ? state.buildSession(const DrillRequest.script()).length
         : 0;
+    final streak = progress.streakAt(now);
     return TodayNumbers(
       hasDecks: decks.isNotEmpty,
       due: queue.length,
@@ -245,8 +253,14 @@ class TodayNumbers {
                   : 0,
             ),
       noVoice: noVoice,
-      streak: progress.streakAt(now),
+      streak: streak,
+      pastStreak: streak > 0
+          ? (last: 0, best: 0)
+          : streakRuns(<DateTime>[
+              for (final e in progress.log.practised) e.at,
+            ]),
       newWords: newWords,
+      newLetters: state.newLettersToday(now),
       week: <WeekDay>[for (var back = 6; back >= 0; back--) dayOf(back)],
       languages: state.todayLanguages,
       daily: daily,
@@ -266,7 +280,9 @@ class TodayNumbers {
     script: saved.script,
     noVoice: saved.noVoice,
     streak: saved.streak,
+    pastStreak: saved.pastStreak,
     newWords: saved.newWords,
+    newLetters: saved.newLetters,
     week: const <WeekDay>[],
   );
 
@@ -280,7 +296,9 @@ class TodayNumbers {
     script: script,
     noVoice: noVoice,
     streak: streak,
+    pastStreak: pastStreak,
     newWords: newWords,
+    newLetters: newLetters,
   );
 
   /// Whether the profile learns any language that has a deck.
@@ -314,6 +332,10 @@ class TodayNumbers {
   /// nothing for it to hold.
   final TodayScript? script;
 
+  /// Whether any tile still counts a card.
+  bool get anyWaiting =>
+      bySkill.values.any((count) => count > 0) || (script?.count ?? 0) > 0;
+
   /// Listening is on, but no language the profile learns has a voice on
   /// this phone.
   final bool noVoice;
@@ -321,8 +343,15 @@ class TodayNumbers {
   /// Days in a row with a review, ending today or yesterday.
   final int streak;
 
+  /// With no [streak], the one that ended last and the longest there was
+  /// (#2410); 0 for a learner who never had one.
+  final ({int last, int best}) pastStreak;
+
   /// Words taught today, in lessons.
   final int newWords;
+
+  /// Of [newWords], those that are letters of a script.
+  final int newLetters;
 
   /// Each language's day, in the order the learner chose them (#521).
   final List<DailyPlan> daily;

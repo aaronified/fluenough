@@ -39,14 +39,21 @@ class BackupSection extends StatefulWidget {
     l10n.settingsBackupNextcloud,
   ];
 
-  /// How a kept backup is named: how it was made, and when.
+  /// How a kept backup is named: how it was made, and when, to the minute, so
+  /// that two of one day are told apart (#2496).
   static String nameOf(
     BuildContext context,
     AppLocalizations l10n,
     StoredBackup backup,
   ) {
-    final date = MaterialLocalizations.of(context)
-        .formatShortMonthDay(backup.createdAt);
+    final words = MaterialLocalizations.of(context);
+    final date = l10n.settingsRestoreMadeAt(
+      words.formatShortMonthDay(backup.createdAt),
+      words.formatTimeOfDay(
+        TimeOfDay.fromDateTime(backup.createdAt),
+        alwaysUse24HourFormat: MediaQuery.alwaysUse24HourFormatOf(context),
+      ),
+    );
     return switch (backup.kind) {
       BackupKind.you => l10n.settingsBackupMadeByYou(date),
       BackupKind.update =>

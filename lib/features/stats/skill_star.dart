@@ -7,6 +7,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/skill_ink.dart';
 import '../../ui/theme.dart';
 import 'skill_lines.dart';
+import '../../ui/widgets/whole_words.dart';
 
 /// How long the star takes to grow from the centre, once, on open.
 const Duration kStarGrowTime = Duration(milliseconds: 400);
@@ -17,7 +18,8 @@ const Duration kStarGrowTime = Duration(milliseconds: 400);
 /// The filled shape is known ÷ the B1 total, with no edge; the solid blue
 /// outline is known ÷ taught, which sits at the centre for a skill with
 /// nothing taught. It grows once, in [kStarGrowTime], and not at all under
-/// reduced motion. Nothing is written under it.
+/// reduced motion. Over it, one line says what each skill's two numbers are
+/// (#2491); nothing is written under it.
 class SkillStarCard extends StatelessWidget {
   const SkillStarCard({super.key, required this.mastery, required this.onTap});
 
@@ -31,6 +33,7 @@ class SkillStarCard extends StatelessWidget {
     final scheme = theme.colorScheme;
     final hasPlaced = mastery.hasPlaced;
     final details = <String>[
+      l10n.progressStarKey,
       for (final skill in kStarSkills)
         mastery[skill].placed > 0
             ? l10n.progressStarSkillPlaced(
@@ -96,6 +99,12 @@ class SkillStarCard extends StatelessWidget {
                     color: scheme.onSurfaceVariant,
                   ),
                 ),
+                Text(
+                  l10n.progressStarKey,
+                  style: theme.textTheme.bodySmall!.copyWith(
+                    color: scheme.onSurfaceVariant,
+                  ),
+                ),
                 const SizedBox(height: 8),
                 _Star(mastery: mastery),
                 if (hasPlaced) _PlacedLegend(mastery: mastery),
@@ -138,7 +147,6 @@ class _Star extends StatelessWidget {
       height: 1.25,
     );
     final scaler = MediaQuery.textScalerOf(context);
-    // Bold at 14 sp or more is a large text: 3:1 is enough for it.
     final nameSize = math.max(14.0, style.fontSize!);
     final line = (scaler.scale(style.fontSize!) * style.height!).ceilToDouble();
     final direction = Directionality.of(context);
@@ -154,7 +162,7 @@ class _Star extends StatelessWidget {
         style: style,
         children: <InlineSpan>[
           // The name is always in its skill's colour (owner, 2026-10-26),
-          // bold, so the 3:1 of a large text holds.
+          // the same on every theme.
           TextSpan(
             text: masterySkillLabel(l10n, skill),
             style: TextStyle(
@@ -178,8 +186,13 @@ class _Star extends StatelessWidget {
         text: spanOf(i),
         textDirection: direction,
         textScaler: scaler,
-      )..layout(maxWidth: width);
-      final h = painter.height.ceilToDouble() + 1;
+      )..layout();
+      // Drawn smaller where a word is wider than its side of the star, as
+      // [WholeWords] does.
+      final word = painter.minIntrinsicWidth;
+      final scale = word > width ? width / word : 1.0;
+      painter.layout(maxWidth: width / scale);
+      final h = (painter.height * scale).ceilToDouble() + 1;
       painter.dispose();
       return h;
     }
@@ -257,11 +270,13 @@ class _Star extends StatelessWidget {
             height: h,
             child: Align(
               alignment: alignment,
-              child: Text.rich(
-                spanOf(i),
-                key: ValueKey<String>('star-label-$i'),
-                textAlign: align,
-                style: style,
+              child: WholeWords(
+                child: Text.rich(
+                  spanOf(i),
+                  key: ValueKey<String>('star-label-$i'),
+                  textAlign: align,
+                  style: style,
+                ),
               ),
             ),
           );

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' hide Card;
 
+import '../../core/languages/kana_chart.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/deck_catalog.dart';
@@ -13,8 +14,10 @@ import '../../core/decks/topic_resolver.dart';
 import '../../core/feedback/content_report.dart';
 import '../../core/models/deck.dart' show LanguageInfo;
 import '../../core/models/topic.dart';
+import '../../core/models/card.dart';
 import '../../core/progress/recent_answers.dart'
     show MasteryLevel, RecentAnswers;
+import '../../core/progress/unlocks.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
@@ -29,6 +32,7 @@ import '../decks/unit_labels.dart';
 import '../decks/unit_page.dart' show CardRow;
 import '../decks/word_sheet.dart';
 import '../situations/situation_page.dart' show SituationRequest;
+import 'learn_first.dart';
 import 'topic_drill_sheet.dart';
 
 /// What opens a topic's page: the topic's id and its language's code.
@@ -143,6 +147,10 @@ class _TopicPageState extends State<TopicPage> {
       TopicKind.other => l10n.topicKindOther,
     };
     final summary = topic.summaryFor(spoken);
+    final units = topicUnits(resolved, topics.world);
+    final first = drillable == 0
+        ? state.firstToLearn(language, <Card>[for (final c in cards) c.card])
+        : const <Need>[];
     final shown = _allCards ? cards : cards.take(topicFirstCards).toList();
     return Scaffold(
       appBar: AppBar(
@@ -212,10 +220,11 @@ class _TopicPageState extends State<TopicPage> {
                       text: l10n.commonCardCount(every.length),
                       style: ResultTagStyle.kind,
                     ),
-                    ResultTag(
-                      text: l10n.searchUnitsCount(resolved.units.length),
-                      style: ResultTagStyle.kind,
-                    ),
+                    if (units.isNotEmpty)
+                      ResultTag(
+                        text: l10n.searchUnitsCount(units.length),
+                        style: ResultTagStyle.kind,
+                      ),
                   ],
                 ),
                 if (summary.isNotEmpty) ...<Widget>[
@@ -246,7 +255,7 @@ class _TopicPageState extends State<TopicPage> {
               ],
             ),
           ),
-          ..._units(context, state, resolved),
+          ..._units(context, state, units),
           ..._decks(context, state, resolved, every),
           ..._cards(
             context,
@@ -279,15 +288,20 @@ class _TopicPageState extends State<TopicPage> {
                         ids,
                         language: language,
                         revise: !fresh,
+                        title: name,
                       ),
                     ),
               icon: const Icon(Icons.play_arrow),
               label: Text(
-                l10n.topicDrillCount(drillable),
+                drillable == 0
+                    ? l10n.topicDrill
+                    : l10n.topicDrillCount(drillable),
                 textAlign: TextAlign.center,
               ),
             ),
-            if (drillable == 0)
+            if (first.isNotEmpty)
+              LearnFirst(needs: first)
+            else if (drillable == 0)
               Padding(
                 padding: const EdgeInsetsDirectional.only(top: 6),
                 child: Text(
@@ -360,15 +374,11 @@ class _TopicPageState extends State<TopicPage> {
     ),
   );
 
-  List<Widget> _units(
-    BuildContext context,
-    AppState state,
-    ResolvedTopic resolved,
-  ) {
+  List<Widget> _units(BuildContext context, AppState state, List<int> units) {
     final l10n = AppLocalizations.of(context)!;
     final language = widget.request.language;
     final views = <PathUnitView>[
-      for (final i in resolved.units) ?pathUnitView(state, language, i),
+      for (final i in units) ?pathUnitView(state, language, i),
     ];
     if (views.isEmpty) return const <Widget>[];
     return <Widget>[
@@ -520,52 +530,81 @@ class _TopicPageState extends State<TopicPage> {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    // Kana by vowel, five to a row, as every chart of them is (#2477).
+    final chart = kanaChart(<String>[for (final c in topic.chars) c.text]);
+    Widget tile(TopicChar char) {
+      final reading =
+          char.reading ?? (chart == null ? null : kanaReading(char.text));
+      return Semantics(
+        label: reading == null ? char.text : '${char.text}, $reading',
+        excludeSemantics: true,
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 72),
+          padding: const EdgeInsetsDirectional.symmetric(
+            horizontal: 4,
+            vertical: 8,
+          ),
+          decoration: BoxDecoration(
+            color: scheme.surfaceContainerLow,
+            borderRadius: BorderRadius.circular(AppRadii.chip),
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: <Widget>[
+              info == null
+                  ? Text(char.text, style: theme.textTheme.titleLarge)
+                  : TargetText(char.text, language: info, fontSize: 26),
+              if (reading != null)
+                Text(
+                  reading,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodySmall!.copyWith(
+                    color: scheme.onSurfaceVariant,
+                  ),
+                ),
+            ],
+          ),
+        ),
+      );
+    }
+
     return <Widget>[
       _heading(context, l10n.topicCharacters),
       Padding(
         padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
-        child: Wrap(
-          spacing: 8,
-          runSpacing: 8,
-          children: <Widget>[
-            for (final char in topic.chars)
-              Semantics(
-                label: char.reading == null
-                    ? char.text
-                    : '${char.text}, ${char.reading}',
-                excludeSemantics: true,
-                child: Container(
-                  constraints: const BoxConstraints(
-                    minWidth: 72,
-                    minHeight: 72,
-                  ),
-                  padding: const EdgeInsetsDirectional.symmetric(
-                    horizontal: 10,
-                    vertical: 8,
-                  ),
-                  decoration: BoxDecoration(
-                    color: scheme.surfaceContainerLow,
-                    borderRadius: BorderRadius.circular(AppRadii.chip),
-                  ),
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: <Widget>[
-                      info == null
-                          ? Text(char.text, style: theme.textTheme.titleLarge)
-                          : TargetText(char.text, language: info, fontSize: 26),
-                      if (char.reading != null)
-                        Text(
-                          char.reading!,
-                          style: theme.textTheme.bodySmall!.copyWith(
-                            color: scheme.onSurfaceVariant,
-                          ),
-                        ),
-                    ],
-                  ),
-                ),
+        child: chart == null
+            ? Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: <Widget>[
+                  for (final char in topic.chars)
+                    ConstrainedBox(
+                      constraints: const BoxConstraints(minWidth: 72),
+                      child: tile(char),
+                    ),
+                ],
+              )
+            : Column(
+                spacing: 8,
+                children: <Widget>[
+                  for (final row in chart)
+                    IntrinsicHeight(
+                      child: Row(
+                        spacing: 8,
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: <Widget>[
+                          for (final i in row)
+                            Expanded(
+                              child: i == null
+                                  ? const SizedBox.shrink()
+                                  : tile(topic.chars[i]),
+                            ),
+                        ],
+                      ),
+                    ),
+                ],
               ),
-          ],
-        ),
       ),
     ];
   }

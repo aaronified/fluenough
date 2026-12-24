@@ -14,6 +14,8 @@ import 'package:fluenough/core/placement/assurance_model.dart'
 import 'package:fluenough/core/placement/item_bank.dart';
 import 'package:fluenough/core/placement/placement_data.dart';
 import 'package:fluenough/core/placement/placement_questions.dart';
+import 'package:fluenough/core/placement/saved_run.dart'
+    show placementDeckSetKey;
 import 'package:fluenough/core/placement/script_gate.dart';
 import 'package:fluenough/core/placement/v3_picker.dart'
     show kRunMaxItems, kRunMaxSeconds;
@@ -653,5 +655,121 @@ void main() {
       expect(a[PlacementSkill.script]!.placedClass, topOf(run));
       expect(a.containsKey(PlacementSkill.secondScript), isFalse);
     });
+  });
+
+  group('a course asked in its second script (#2419)', () {
+    late PlacementLanguageData data;
+    late ItemBank second;
+    setUpAll(() {
+      data = PlacementLanguageData(
+        language: 'hi',
+        wordScript: _perso,
+        decks: <PlacementDeck>[
+          for (final deck in twoScripts.decks)
+            PlacementDeck(
+              id: deck.id,
+              cards: <Card>[
+                for (final card in deck.cards) ?placementCardIn(card, _perso),
+              ],
+              grammarFamilies: deck.grammarFamilies,
+            ),
+        ],
+        sounds: twoScripts.sounds,
+        levelMarkDecks: twoScripts.levelMarkDecks,
+        scripts: twoScripts.scripts,
+      );
+      second = ItemBank.build(data);
+    });
+
+    V3Run beginSecond() => V3Run(
+      data: data,
+      skills: const <PlacementSkill>{
+        PlacementSkill.read,
+        PlacementSkill.write,
+        PlacementSkill.hear,
+        PlacementSkill.secondScript,
+      },
+      audio: true,
+      recogniser: false,
+      seed: 4,
+      scriptStart: V3ScriptStart.ask,
+      items: second.items,
+    );
+
+    test('no question shows a word in the first script', () {
+      final letters = RegExp(r'\p{Script=Devanagari}', unicode: true);
+      expect(second.items, isNotEmpty);
+      for (final item in second.items) {
+        for (final text in <String>[
+          item.prompt,
+          ...item.options,
+          ...item.tiles,
+        ]) {
+          expect(letters.hasMatch(text), isFalse, reason: '${item.id}: $text');
+        }
+      }
+    });
+
+    test('Read waits for that script when its letters are not known, and is '
+        'tested when they are', () {
+      final cannot = beginSecond();
+      expect(answerGates(cannot, const <String>{}).toSet(), <String?>{_perso});
+      expect(cannot.scriptResult!.readable, isFalse);
+      final can = beginSecond();
+      answerGates(can, const <String>{_perso});
+      expect(can.scriptResult!.readable, isTrue);
+    });
+
+    test('a paused run and a kept bank are of one script', () {
+      expect(
+        placementDeckSetKey(data),
+        isNot(
+          placementDeckSetKey(
+            PlacementLanguageData(
+              language: 'hi',
+              decks: data.decks,
+              scripts: data.scripts,
+            ),
+          ),
+        ),
+      );
+    });
+  });
+
+  test('a digit is never asked as a letter (#2424)', () {
+    final letters = oneScript.scripts.first.letters;
+    final data = PlacementLanguageData(
+      language: 'hi',
+      decks: oneScript.decks,
+      scripts: <PlacementScriptData>[
+        PlacementScriptData(
+          script: _deva,
+          letters: <Card>[
+            for (final (i, digit) in '०१२३४५६७८९'.split('').indexed)
+              Card(
+                id: 'digit-$i',
+                deckId: 'digits',
+                target: digit,
+                native: '$i',
+                reading: 'digit $i',
+                pos: 'digit',
+              ),
+            ...letters.take(12),
+          ],
+        ),
+      ],
+    );
+    final digits = RegExp(r'\p{Nd}', unicode: true);
+    for (var seed = 1; seed <= 12; seed++) {
+      final run = begin(data, seed: seed);
+      expect(run.inGate, isTrue);
+      while (run.inGate) {
+        final g = run.question!.gateItem!;
+        for (final text in <String>[g.prompt, ...g.options]) {
+          expect(digits.hasMatch(text), isFalse, reason: '${g.id}: $text');
+        }
+        run.answerPick(g.correct);
+      }
+    }
   });
 }

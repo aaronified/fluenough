@@ -18,6 +18,7 @@ import '../data/sections.dart';
 import '../decks/deck_index.dart' show IndexShelf;
 import '../decks/levels.dart' show levelOfUnit;
 import '../grading/diacritics.dart';
+import '../languages/name_search.dart';
 import '../models/card.dart';
 import '../models/creator.dart';
 import '../models/deck.dart';
@@ -27,6 +28,8 @@ import '../models/situation.dart';
 import '../models/topic.dart';
 import 'card_index.dart';
 import 'fuzzy.dart';
+import 'romanised.dart';
+import 'script_of.dart';
 
 /// Where an item comes from; its search kind is separate, and data.
 enum SearchItemType { card, deck, unit, concept, topic, situation }
@@ -42,8 +45,11 @@ abstract final class ResultKind {
   static const String units = 'units';
 }
 
-/// [text] as the search compares it: lower case, Latin diacritics folded away.
-String foldForSearch(String text) => foldDiacritics(text.toLowerCase());
+/// [text] as the search compares it: lower case, Latin diacritics folded away,
+/// so that `kalam` is found in `kalaṁ`, and folded as a language's name is
+/// ([NameSearch]): no joiners, no nukta, and a long vowel sign of an Indian
+/// script as its short one.
+String foldForSearch(String text) => foldDiacritics(NameSearch.fold(text));
 
 /// The words of [query], folded.
 List<String> searchWords(String query) => <String>[
@@ -52,16 +58,58 @@ List<String> searchWords(String query) => <String>[
 ];
 
 /// What a search can find a card by: its target, its spellings in the
-/// course's other scripts, its readings, its meaning and its other meanings
-/// (as `unit_search.dart` indexes them).
+/// course's other scripts, the kanji its notes give, its readings, its meaning
+/// and its other meanings.
 List<String> cardSearchFields(Card card) => <String>[
   card.target,
   ...card.targetScripts.values,
+  ..._kanjiInNotes(card),
   ...card.readings,
   card.native,
   ...card.altNative,
   for (final sense in card.senses) sense.native,
 ];
+
+/// A word in kanji, and the reading in the bracket after it, if there is one.
+final RegExp _kanjiWord = RegExp(
+  r'(\p{Script=Han}[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]*)'
+  r'(?:\s*\(([^),;]*))?',
+  unicode: true,
+);
+
+final RegExp _notLetters = RegExp(r'[^\p{L}\p{N}]+', unicode: true);
+
+/// The words in kanji in the notes of a word written in kana: "It is written
+/// 放送 (housou)". That is where a Japanese card says how its word is written
+/// in kanji (#2442). A word given with another reading is another word, only
+/// mentioned: "such as 先生 (sensei)" on the card for "you".
+Iterable<String> _kanjiInNotes(Card card) sync* {
+  if (scriptOf(card.target) != 'kana') return;
+  for (final note in card.notes) {
+    for (final match in _kanjiWord.allMatches(note.text)) {
+      final romaji = match.group(2);
+      if (romaji == null || _readsAs(card, romaji)) yield match.group(1)!;
+    }
+  }
+}
+
+/// Whether [romaji] is a reading of [card] or words of one, or begins with
+/// one, as 日本語 (nihongo) does on the card for "nihon". Spaces are not
+/// compared: 聞き出す (kikidasu) is read "kiki dasu".
+bool _readsAs(Card card, String romaji) {
+  String spaced(String text) =>
+      foldForSearch(text).replaceAll(_notLetters, ' ').trim();
+  final given = spaced(romaji);
+  if (given.isEmpty) return true;
+  for (final reading in card.readings.map(spaced)) {
+    if (reading.isEmpty) continue;
+    if (' $reading '.contains(' $given ')) return true;
+    if (given.replaceAll(' ', '').startsWith(reading.replaceAll(' ', ''))) {
+      return true;
+    }
+  }
+  return false;
+}
 
 /// The id of an item other than a card: its type and its own id, so that no
 /// item's id is another's, and a card keeps its plain id.
@@ -75,6 +123,7 @@ class ItemRow {
     required this.id,
     required this.kind,
     required this.fields,
+    this.readings = const <String>[],
     this.language = '',
     this.level,
     this.parent,
@@ -93,6 +142,9 @@ class ItemRow {
 
   /// Its text, one string per field, folded ([foldForSearch]).
   final List<String> fields;
+
+  /// For a card, its readings in their loose forms ([looseReadings]).
+  final List<String> readings;
   final String language;
   final Level? level;
 
@@ -230,19 +282,23 @@ class ItemCorpus {
   ///
   /// * [kinds] limits it to those search kinds; [languages] to rows of those
   ///   languages (a row with no language is in every one).
+  /// * [loose] also finds a word by its reading typed the everyday way
+  ///   ([matchLoose]).
   /// * [sections] orders the tabs.
   ItemSearchOutcome search(
     String query, {
     Set<String>? kinds,
     Set<String>? languages,
     bool typos = true,
+    bool loose = false,
     DeckSections sections = DeckSections.empty,
   }) {
     final words = searchWords(query);
     if (words.isEmpty) return ItemSearchOutcome.empty;
     Set<String>? narrowed;
     final index = _index;
-    if (index != null) {
+    // The index holds the text as it is, so a loose search scans every row.
+    if (index != null && !loose) {
       try {
         narrowed = index.candidates(words, typos: typos, kinds: kinds);
       } on Object {
@@ -262,7 +318,12 @@ class ItemCorpus {
         continue;
       }
       if (narrowed != null && !narrowed.contains(row.key)) continue;
-      final worst = _rank(words, row.fields, typos);
+      final worst = rankWords(
+        words,
+        row.fields,
+        typos: typos,
+        readings: loose ? row.readings : const <String>[],
+      );
       if (worst == null) continue;
       final rank = worst * 2;
       final isCard = row.type == SearchItemType.card;
@@ -324,18 +385,27 @@ class ItemCorpus {
       ],
     );
   }
+}
 
-  /// The worst [MatchQuality] index over every word, or null when one word is
-  /// not found.
-  static int? _rank(List<String> words, List<String> fields, bool typos) {
-    var worst = 0;
-    for (final word in words) {
-      final quality = matchWord(word, fields, typos: typos);
-      if (quality == null) return null;
-      if (quality.index > worst) worst = quality.index;
-    }
-    return worst;
+/// The worst [MatchQuality] index over every one of [words], found in [fields]
+/// or, by [matchLoose], in [readings]; null when one word is not found, or
+/// there is none.
+int? rankWords(
+  List<String> words,
+  List<String> fields, {
+  bool typos = true,
+  List<String> readings = const <String>[],
+}) {
+  if (words.isEmpty) return null;
+  var worst = 0;
+  for (final word in words) {
+    final quality =
+        matchWord(word, fields, typos: typos) ??
+        (readings.isEmpty ? null : matchLoose(word, readings));
+    if (quality == null) return null;
+    if (quality.index > worst) worst = quality.index;
   }
+  return worst;
 }
 
 /// Everything of one language the search is built from. All optional: a
@@ -443,6 +513,7 @@ List<ItemRow> deckCardRows(Deck deck, SearchSource source) {
         id: card.id,
         kind: deck.hidden ? deckKind(deck, sections) : kind,
         fields: _folded(<String?>[...cardSearchFields(card), ...extra]),
+        readings: looseReadings(_folded(card.readings)),
         language: source.language,
         level: card.level ?? deck.level,
         parent: deck.id,

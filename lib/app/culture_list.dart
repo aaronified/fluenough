@@ -58,6 +58,17 @@ extension CultureListState on AppState {
     }
   }
 
+  /// The culture kinds, as `kind:` names them, that [language] has something
+  /// of: the media of its recommended works, and proverbs (#2450).
+  Set<String> cultureKindsIn(String language) => <String>{
+    for (final work
+        in catalogOf(language).recommendations[language]?.recommendations ??
+            const <Recommendation>[])
+      work.medium.name,
+    if (cultureDecksIn(language).any((e) => e.deck.genre == 'proverbs'))
+      'proverb',
+  };
+
   /// The sections of [language]'s culture list that match [query] (every word
   /// of it, accents and case ignored, against the title, reading, deck name,
   /// kind and year); all of them for an empty query. A section with no match
@@ -95,14 +106,26 @@ extension CultureListState on AppState {
         return false;
       }
 
-      // A deck has no year and no completion: those chips leave decks out.
+      bool inYears(int? year) =>
+          filter.yearFrom == null ||
+          (year != null && year >= filter.yearFrom! && year <= filter.yearTo!);
+
+      // A deck has no completion: that chip leaves decks out. Its years are
+      // those of the works its cards are from (#2446).
       final decksAllowed =
-          filter.yearFrom == null &&
           filter.done == null &&
           (filter.kind == null || filter.kind == 'proverb');
       bool deckAllowed(DeckEntry entry) {
         if (!decksAllowed) return false;
         if (filter.kind == 'proverb' && entry.deck.genre != 'proverbs') {
+          return false;
+        }
+        if (filter.yearFrom != null &&
+            !<int?>[
+              for (final card in entry.deck.cards) card.sourceBlock?.year,
+              for (final passage in entry.deck.passages)
+                passage.sourceBlock?.year,
+            ].any((year) => year != null && inYears(year))) {
           return false;
         }
         return byCreator(<String>{
@@ -115,13 +138,7 @@ extension CultureListState on AppState {
         if (filter.kind != null && filter.kind != work.medium.name) {
           return false;
         }
-        final year = work.year;
-        if (filter.yearFrom != null &&
-            (year == null ||
-                year < filter.yearFrom! ||
-                year > filter.yearTo!)) {
-          return false;
-        }
+        if (!inYears(work.year)) return false;
         if (filter.done != null &&
             recommendationProgress.isCompleted(work.id) != filter.done) {
           return false;

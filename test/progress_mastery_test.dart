@@ -22,6 +22,7 @@ import 'package:fluenough/features/stats/progress_mastery.dart';
 import 'package:fluenough/features/stats/skill_star.dart';
 import 'package:fluenough/features/stats/stats_numbers.dart';
 import 'package:fluenough/features/stats/stats_page.dart';
+import 'package:fluenough/features/stats/tag_names.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/widgets/language_bar.dart';
 import 'package:fluenough/features/gallery/fixtures.dart';
@@ -474,7 +475,9 @@ void main() {
         expect(tester.takeException(), isNull, reason: 'no overflow at 1.4x');
 
         // The star is in reach without scrolling at 1.4x.
-        await tester.tap(find.byType(SkillStarCard));
+        await tester.tapAt(
+          tester.getTopLeft(find.byType(SkillStarCard)) + const Offset(24, 24),
+        );
         await tester.pumpAndSettle();
         expect(find.byType(OverTimePage), findsOneWidget);
         expect(find.text(l10n.progressMasteryChart), findsOneWidget);
@@ -725,7 +728,18 @@ void main() {
         of: find.byType(ProgressTiles),
         matching: find.byType(FittedBox),
       );
-      expect(fitted, findsNWidgets(4), reason: 'two counts, the level');
+      expect(fitted, findsNWidgets(3), reason: 'two counts, the level');
+      // The line that says when it started wraps, and is never shrunk
+      // (#2463).
+      final start = find.descendant(
+        of: find.byType(ProgressTiles),
+        matching: find.textContaining('Course started'),
+      );
+      expect(start, findsOneWidget);
+      expect(
+        find.ancestor(of: start, matching: find.byType(FittedBox)),
+        findsNothing,
+      );
       for (final box in fitted.evaluate()) {
         final render = box.renderObject! as RenderFittedBox;
         final child = render.child!.size;
@@ -736,6 +750,43 @@ void main() {
         expect(child.height, lessThan(70), reason: 'one line, never wrapped');
       }
       expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('the line between two days of a streak reaches both marks '
+        '(#2472)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      await pumpScreen(
+        tester,
+        Scaffold(
+          body: PracticeWeekCard(
+            week: <PracticeDay>[
+              for (var i = 0; i < 7; i++)
+                PracticeDay(
+                  day: DateTime(2026, 9, 1 + i),
+                  spent: const Duration(minutes: 16),
+                  mark: DayMark.met,
+                  joinsNext: i < 6,
+                ),
+            ],
+            quota: kDefaultDailyQuota,
+          ),
+        ),
+      );
+      final joins = find.byKey(const ValueKey<String>('streak-join'));
+      final marks = find.descendant(
+        of: find.byType(PracticeWeekCard),
+        matching: find.byType(Icon),
+      );
+      expect(joins, findsNWidgets(6));
+      expect(marks, findsNWidgets(7));
+      for (var i = 0; i < 6; i++) {
+        final join = tester.getRect(joins.at(i));
+        expect(join.left, lessThanOrEqualTo(tester.getRect(marks.at(i)).right));
+        expect(
+          join.right,
+          greaterThanOrEqualTo(tester.getRect(marks.at(i + 1)).left),
+        );
+      }
     });
 
     testWidgets('each day is a labelled image saying its state and minutes', (
@@ -828,12 +879,45 @@ void main() {
       tester.view.physicalSize = const Size(390 * 3, 4000 * 3);
       await tester.pumpAndSettle();
       expect(find.text(l10n.statsWeakestTags), findsOneWidget);
+      // By the names a learner can read, never a deck's own code.
+      final named = <String, String>{
+        for (final tag in numbers.weakestTags.keys) tag: ?tagName(l10n, tag),
+      };
+      expect(named, isNotEmpty);
+      for (final name in named.values.take(3)) {
+        expect(find.text(name), findsWidgets, reason: name);
+      }
       for (final tag in numbers.weakestTags.keys) {
-        expect(find.text(tag), findsWidgets, reason: tag);
+        expect(find.text(tag), findsNothing, reason: tag);
       }
       expect(find.text(l10n.statsLeeches(leeches)), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
+  });
+
+  test('a tag has a name in every app language, and an unknown one none', () {
+    for (final locale in AppLocalizations.supportedLocales) {
+      final l10n = lookupAppLocalizations(locale);
+      for (final tag in <String>['dental-retroflex', 'vowel-length']) {
+        expect(tagName(l10n, tag), isNot(contains(tag)), reason: '$locale');
+        expect(tagAbout(l10n, tag), isNotNull, reason: '$locale');
+      }
+      expect(tagName(l10n, 'verbs-3'), isNull);
+      // The other spellings decks use have the same name.
+      for (final (variant, tag) in <(String, String)>[
+        ('places', 'place'),
+        ('adverbs', 'adverb'),
+        ('adv', 'adverb'),
+        ('pronouns', 'pronoun'),
+        ('emergencies', 'emergency'),
+        ('questions', 'question'),
+        ('numbers', 'number'),
+        ('adj', 'adjective'),
+      ]) {
+        expect(tagName(l10n, variant), isNotNull, reason: '$locale $variant');
+        expect(tagName(l10n, variant), tagName(l10n, tag), reason: '$locale');
+      }
+    }
   });
 
   group('the star', () {
@@ -887,8 +971,8 @@ void main() {
         // height at that width is what shows it.
         final paragraph = tester.renderObject<RenderParagraph>(finder);
         expect(
-          paragraph.getMaxIntrinsicHeight(rect.width),
-          lessThanOrEqualTo(rect.height + 0.5),
+          paragraph.getMaxIntrinsicHeight(paragraph.size.width),
+          lessThanOrEqualTo(paragraph.size.height + 0.5),
           reason: 'label $i is not cut short',
         );
       }
@@ -996,6 +1080,19 @@ void main() {
       expectLabelsInside(tester);
       expect(tester.binding.transientCallbackCount, 0);
       expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('a line over the star says what the two numbers are '
+        '(#2491)', (tester) async {
+      await pumpStar(tester, mastery: full(10));
+      final key = find.text(l10nOf(tester).progressStarKey);
+      expect(key, findsOneWidget);
+      expect(
+        tester.getRect(key).bottom,
+        lessThanOrEqualTo(
+          tester.getRect(find.byKey(const ValueKey<String>('star'))).top,
+        ),
+      );
     });
 
     testWidgets('nothing is written under the star', (tester) async {

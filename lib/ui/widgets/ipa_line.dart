@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../l10n/app_localizations.dart';
+import 'whole_words.dart';
 
 /// How a word is said, in the IPA (ADR-0025): `/paːlu/`, muted, under the
 /// word or its answer, as the word sheet shows it. IPA pronunciations in Settings
@@ -37,14 +38,16 @@ class IpaLine extends StatelessWidget {
     return Semantics(
       label: l10n.ipaSemantics(ipa),
       excludeSemantics: true,
-      child: Text(
-        l10n.wordSheetIpa(ipa),
-        textAlign: textAlign,
-        textDirection: TextDirection.ltr,
-        style: theme.textTheme.bodyMedium!.copyWith(
-          fontSize: fontSize,
-          color: theme.colorScheme.onSurfaceVariant,
-          fontFamilyFallback: fontFallback,
+      child: WholeWords(
+        child: Text(
+          l10n.wordSheetIpa(ipa),
+          textAlign: textAlign,
+          textDirection: TextDirection.ltr,
+          style: theme.textTheme.bodyMedium!.copyWith(
+            fontSize: fontSize,
+            color: theme.colorScheme.onSurfaceVariant,
+            fontFamilyFallback: fontFallback,
+          ),
         ),
       ),
     );
@@ -120,7 +123,12 @@ class ReadingText extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    if (!swapped) return Text(text, style: style, textAlign: textAlign);
+    // Whole words: a reading is never broken inside one (#2459).
+    if (!swapped) {
+      return WholeWords(
+        child: Text(text, style: style, textAlign: textAlign),
+      );
+    }
     final l10n = AppLocalizations.of(context)!;
     // `/paːlu/` is how wordSheetIpa writes it; the label has no slashes. A
     // prompt with the IPA among other words keeps the rest as it is.
@@ -128,11 +136,13 @@ class ReadingText extends StatelessWidget {
     return Semantics(
       label: l10n.ipaSemantics(plain),
       excludeSemantics: true,
-      child: Text(
-        text,
-        textAlign: textAlign,
-        textDirection: TextDirection.ltr,
-        style: (style ?? const TextStyle()).forIpa(true),
+      child: WholeWords(
+        child: Text(
+          text,
+          textAlign: textAlign,
+          textDirection: TextDirection.ltr,
+          style: (style ?? const TextStyle()).forIpa(true),
+        ),
       ),
     );
   }

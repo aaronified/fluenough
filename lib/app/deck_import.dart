@@ -5,9 +5,11 @@ import 'package:file_picker/file_picker.dart';
 
 import '../core/data/deck_parser.dart';
 import '../core/data/pattern_expander.dart';
+import '../core/models/card.dart';
 import '../core/models/deck.dart';
 import '../core/private/private_ids.dart';
 import 'deck_catalog.dart';
+import 'saved_file.dart';
 
 /// What adding a deck file would do (#22): add it, replace a deck added
 /// before, or nothing, and why.
@@ -21,17 +23,34 @@ final class DeckAccepted extends DeckCheck {
     this.deck, {
     required this.cardCount,
     required this.replaces,
+    this.leftOut = const <LeftOutCard>[],
   });
 
   final Deck deck;
 
   /// Its cards, as its row will count them: a grammar deck's cells, and the
-  /// cards it lists by ref.
+  /// cards it lists by ref, without those [leftOut].
   final int cardCount;
+
+  /// The cards it lists by ref that it will not have, in file order (#2497).
+  final List<LeftOutCard> leftOut;
 
   /// Whether a deck added before has its id, and adding this replaces it.
   final bool replaces;
 }
+
+/// Why a card a deck lists by ref will not be in it.
+enum LeftOutReason {
+  /// No deck here has the card.
+  notFound,
+
+  /// The card is taught from another language than the deck, and the ref gives
+  /// no meaning in the deck's.
+  noMeaning,
+}
+
+/// A card a deck lists by ref that is left out of it.
+typedef LeftOutCard = ({String cardId, LeftOutReason reason});
 
 /// The file is not a deck the parser can read: its file, line and message.
 final class DeckUnreadable extends DeckCheck {
@@ -62,11 +81,15 @@ final class DeckCardTaken extends DeckCheck {
 ///
 /// A deck may list another deck's card by `ref`, but may not write a card
 /// with an id another deck has. An id a deck added before has replaces that
-/// deck; the id of a deck that comes with the app is refused.
+/// deck; the id of a deck that comes with the app is refused. A card listed by
+/// ref that no deck here can give is left out, and told in
+/// [DeckAccepted.leftOut]. Such a card is looked for in [refsFrom] when given:
+/// every deck the catalog reads, those the learner is not shown included.
 DeckCheck checkAddedDeck(
   String text, {
   required String fileName,
   required Iterable<DeckEntry> decks,
+  Iterable<DeckEntry>? refsFrom,
 }) {
   final Deck deck;
   try {
@@ -103,10 +126,28 @@ DeckCheck checkAddedDeck(
     final other = owner[card.id];
     if (other != null) return DeckCardTaken(card.id, other.deck.name);
   }
+  final written = deck.refs.isEmpty
+      ? const <String, Map<String, Card>>{}
+      : cardsWrittenIn(<Deck>[
+          for (final entry in refsFrom ?? decks)
+            if (entry.id != deck.id) entry.deck,
+          deck,
+        ]);
+  final leftOut = <LeftOutCard>[
+    for (final ref in deck.refs)
+      if (resolveCardRef(ref, deck, written) == null)
+        (
+          cardId: ref.id,
+          reason: written.containsKey(ref.id)
+              ? LeftOutReason.noMeaning
+              : LeftOutReason.notFound,
+        ),
+  ];
   return DeckAccepted(
     deck,
-    cardCount: cards.length + deck.refs.length,
+    cardCount: cards.length + deck.refs.length - leftOut.length,
     replaces: same != null,
+    leftOut: leftOut,
   );
 }
 
@@ -131,13 +172,13 @@ class PickerDeckFiles implements DeckFiles {
   const PickerDeckFiles();
 
   @override
-  Future<bool> save(String fileName, String contents) async =>
-      await FilePicker.saveFile(
-        fileName: fileName,
-        bytes: Uint8List.fromList(utf8.encode(contents)),
-        mimeType: 'application/yaml',
-      ) !=
-      null;
+  Future<bool> save(String fileName, String contents) async => fileWasSaved(
+    await FilePicker.saveFile(
+      fileName: fileName,
+      bytes: Uint8List.fromList(utf8.encode(contents)),
+      mimeType: 'application/yaml',
+    ),
+  );
 
   @override
   Future<({String name, String text})?> open({required String title}) async {

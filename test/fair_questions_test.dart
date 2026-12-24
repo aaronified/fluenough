@@ -167,6 +167,30 @@ void main() {
       expect(Ask.chooseMeaning.promptOf(card, DrillMode.recognition), 'dónde');
     });
 
+    testWidgets('the meaning a word is chosen by is sized by its own length, '
+        'not the word\'s (#2453)', (tester) async {
+      usePhone(tester);
+      final state = await _state();
+      final session = _ask(
+        state,
+        _card(state, 'zh-fixture-phrases', '我听不懂。'),
+        DrillMode.recognition,
+        ask: Ask.chooseWord,
+      );
+      await pumpScreen(
+        tester,
+        ChoiceDrill(session: session, onClose: () {}),
+        state: state,
+      );
+      final prompt = find.text('I don\'t understand.');
+      expect(
+        tester.widget<Text>(prompt).style!.fontSize,
+        lessThan(
+          Theme.of(tester.element(prompt)).textTheme.displaySmall!.fontSize!,
+        ),
+      );
+    });
+
     testWidgets('a letter\'s reading waits for the answer', (tester) async {
       usePhone(tester);
       final state = await _state();

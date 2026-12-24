@@ -5,6 +5,7 @@ import 'package:fluenough/core/data/deck_parser.dart' show DeckParseException;
 import 'package:fluenough/core/data/themes.dart';
 import 'package:fluenough/core/search/fuzzy.dart';
 import 'package:fluenough/core/search/query.dart';
+import 'package:fluenough/core/search/romanised.dart';
 import 'package:fluenough/core/search/script_of.dart';
 
 void main() {
@@ -46,9 +47,55 @@ void main() {
       expect(matchWord('पाना', <String>['पानी']), isNull);
     });
 
-    test('the closest known word is offered for a typo', () {
-      expect(closestWord('yuo', <String>['yes', 'you']), 'you');
-      expect(closestWord('you', <String>['you']), isNull);
+    test('a typo is put right with the nearest word, bare', () {
+      String? right(String typed, List<String> fields) =>
+          correctionOf(<String>[typed], <List<String>>[fields])?.text;
+      expect(right('yuo', <String>['yes', 'you']), 'you');
+      expect(right('you', <String>['you']), isNull);
+      expect(right('watter', <String>['later, soon', 'water']), 'water');
+      expect(right('hosue', <String>['jose', 'house (home)']), 'house');
+      expect(right('grasias', <String>['(muchas gracias)']), 'gracias');
+      expect(right('qzxvbnm', <String>['water']), isNull);
+    });
+
+    test('of several words as near, the one most things hold is meant', () {
+      expect(
+        correctionOf(
+          <String>['thank', 'yau'],
+          <List<String>>[
+            <String>['thank yaw'],
+            <String>['thank you'],
+            <String>['thank you'],
+          ],
+        )?.text,
+        'thank you',
+      );
+    });
+  });
+
+  group('a reading typed the everyday way (#2444)', () {
+    MatchQuality? of(String typed, String reading) =>
+        matchLoose(typed, looseReadings(<String>[reading]));
+
+    test('finds a long vowel written short or doubled', () {
+      expect(of('sayonara', 'sayounara'), isNotNull);
+      expect(of('neellu', 'nillu'), isNotNull);
+      expect(of('poolu', 'pulu'), isNotNull);
+      expect(of('onesan', 'oneesan'), isNotNull);
+      expect(of('okii', 'ookii'), isNotNull);
+    });
+
+    test('takes pinyin with tone numbers, run together, or v for u', () {
+      expect(of('nihao', 'ni hao'), isNotNull);
+      expect(of('ni3hao3', 'ni hao'), isNotNull);
+      expect(of('lv', 'lu'), isNotNull);
+      expect(of('lv', 'luse'), isNull);
+    });
+
+    test('is a weaker match than the word as it is, and never a guess', () {
+      expect(of('sayonara', 'sayounara'), isNot(MatchQuality.whole));
+      expect(of('sayonada', 'sayounara'), isNull);
+      expect(of('పాలు', 'palu'), isNull);
     });
   });
 

@@ -145,22 +145,58 @@ MatchQuality? _quality(String word, String field) {
   return MatchQuality.inside;
 }
 
-/// The known word closest to [word] by edit distance, for a "Close matches
-/// for ..." line: among [vocabulary], the nearest within [allowedTypos],
-/// the first of those given when several tie. Null for a word that is
-/// itself known, or too short, or not Latin.
-String? closestWord(String word, Iterable<String> vocabulary) {
-  if (word.length < 3 || !isLatinText(word)) return null;
-  final limit = allowedTypos(word.length);
-  String? best;
-  var bestDistance = limit + 1;
-  for (final known in vocabulary) {
-    if (known == word) return null;
-    final d = editDistance(word, known, max: limit);
-    if (d < bestDistance) {
-      best = known;
-      bestDistance = d;
+/// A query put right: the words meant, and how many typos that makes in all.
+class Correction {
+  const Correction(this.words, this.distance);
+
+  final List<String> words;
+  final int distance;
+
+  String get text => words.join(' ');
+}
+
+/// [typed], a query's words, with each that none of [rows] holds replaced by
+/// the nearest word they do hold (#2443), or null when a word has none near
+/// enough, or none needed one. [rows] are the fields of the things found
+/// despite a typo, folded. The nearest is the one with the fewest typos; of
+/// several, one that starts with the same letter, then the one most rows hold.
+Correction? correctionOf(List<String> typed, Iterable<Iterable<String>> rows) {
+  final counts = <String, int>{};
+  for (final row in rows) {
+    final words = <String>{for (final field in row) ...wordsOf(field)};
+    for (final word in words) {
+      counts[word] = (counts[word] ?? 0) + 1;
     }
   }
-  return best;
+  var total = 0;
+  final out = <String>[];
+  for (final word in typed) {
+    if (matchWord(word, counts.keys, typos: false) != null) {
+      out.add(word);
+      continue;
+    }
+    if (word.length < 3 || !isLatinText(word)) return null;
+    final limit = allowedTypos(word.length);
+    String? best;
+    var bestKey = (limit + 1, 0, 0);
+    for (final MapEntry(key: known, value: count) in counts.entries) {
+      if (!isLatinText(known)) continue;
+      final distance = editDistance(word, known, max: limit);
+      if (distance > limit) continue;
+      final key = (distance, known[0] == word[0] ? 0 : 1, -count);
+      final nearer = <int>[
+        key.$1.compareTo(bestKey.$1),
+        key.$2.compareTo(bestKey.$2),
+        key.$3.compareTo(bestKey.$3),
+      ].firstWhere((c) => c != 0, orElse: () => 0);
+      if (best == null || nearer < 0) {
+        best = known;
+        bestKey = key;
+      }
+    }
+    if (best == null) return null;
+    out.add(best);
+    total += bestKey.$1;
+  }
+  return total == 0 ? null : Correction(out, total);
 }

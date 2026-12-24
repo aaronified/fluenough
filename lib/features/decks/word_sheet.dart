@@ -2,9 +2,12 @@ import 'package:flutter/material.dart' hide Card;
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/culture.dart';
+import '../../app/letter_cards.dart';
 import '../../app/unlocks.dart';
 import '../../app/deck_catalog.dart';
 import '../../core/decks/adult_gate.dart';
+import '../../core/decks/other_meanings.dart';
 import '../../core/feedback/content_report.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
@@ -15,6 +18,9 @@ import '../../ui/widgets/ipa_line.dart';
 import '../../ui/widgets/content_report.dart';
 import '../../ui/widgets/speaker.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/theme.dart';
+import '../culture/creator_sheet.dart';
+import '../culture/culture_parts.dart';
 import '../drill/ipa_examples.dart';
 import '../review/alike_warning.dart';
 import '../review/review_flow_page.dart' show showReviewCard;
@@ -66,7 +72,7 @@ bool adultContentOn(AppState state) => state.settings.adultContent;
 /// IPA with an info dot, whose popup has each sound of the IPA, from the IPA
 /// course, with its practice; the
 /// meaning, its part of speech and gender, other meanings and accepted
-/// answers; its picture; its notes; the base words of its forms; the
+/// answers; its picture; whose words a culture card quotes; its notes; the base words of its forms; the
 /// warnings, each with its title; the dictionary entry; every example; the
 /// facts that name it; its tags; how hard it has been in each skill, for
 /// the learner; and last its id, where the learner stands with it, and
@@ -109,6 +115,34 @@ class WordSheet extends StatelessWidget {
     );
   }
 
+  /// Whose words a culture card quotes (#2438): its source line, author, work,
+  /// date and why it may be quoted, and under it the creator, who opens in
+  /// their card, unless the language's "Show creator and legacy" is off.
+  /// Nothing for a card that quotes no work.
+  List<Widget> _work(BuildContext context, AppState state) {
+    final line = cultureSourceLine(
+      AppLocalizations.of(context)!,
+      card.sourceBlock,
+    );
+    final creator =
+        card.creators.isEmpty ||
+            !state.settings.cultureFor(language.code).creators
+        ? null
+        : state.creatorsOf(language.code)?.byId(card.creators.first);
+    final theme = Theme.of(context);
+    return <Widget>[
+      if (line != null)
+        Text(
+          line,
+          style: theme.textTheme.bodySmall!.copyWith(
+            color: theme.colorScheme.onSurfaceVariant,
+          ),
+        ),
+      if (creator != null)
+        CreatorChip(language: language.code, creatorId: creator.id),
+    ];
+  }
+
   @override
   Widget build(BuildContext context) => ListenableBuilder(
     // Adult content is a setting: off again, the word hides at once.
@@ -142,6 +176,11 @@ class WordSheet extends StatelessWidget {
       untaught: untaughtSentence(state, card),
     );
     final line = joinParts(l10n, <String>[?card.pos, ?card.gender]);
+    // Only what adds to the meaning above it (#2481). A letter has none: its
+    // other spellings are said below (#2480).
+    final also = isLetterCard(state, card) && !isHanCharacter(card)
+        ? const <String>[]
+        : otherMeanings(card.native, card.altNative);
     final checked = checkedByOf(state.decksOf(language.code), card).length;
     final facts = state.factsNaming(card, language);
     final dictionary = card.dictionary;
@@ -157,19 +196,17 @@ class WordSheet extends StatelessWidget {
             Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
-                // One line: a word too wide for the sheet shrinks to fit.
-                FittedBox(
-                  fit: BoxFit.scaleDown,
-                  alignment: AlignmentDirectional.centerStart,
-                  child: TargetText(
-                    card.target,
-                    language: language,
-                    fontSize: 52,
-                    fontWeight: FontWeight.w500,
-                    textAlign: TextAlign.start,
-                    card: card,
-                    semanticLabel: card.native,
-                  ),
+                // A word too wide for the sheet shrinks to fit; a phrase is
+                // set smaller and wraps, never squeezed onto one line
+                // (#2454).
+                TargetText(
+                  card.target,
+                  language: language,
+                  fontSize: TargetSizes.forLength(card.target, 52),
+                  fontWeight: FontWeight.w500,
+                  textAlign: listTextAlign(context),
+                  card: card,
+                  semanticLabel: card.native,
                 ),
                 if (reading != null)
                   ReadingWithInfo(
@@ -216,11 +253,9 @@ class WordSheet extends StatelessWidget {
                       color: scheme.onSurfaceVariant,
                     ),
                   ),
-                if (card.altNative.isNotEmpty)
+                if (also.isNotEmpty)
                   Text(
-                    l10n.cardAlsoMeans(
-                      card.altNative.join(l10n.commonListSeparator),
-                    ),
+                    l10n.cardAlsoMeans(also.join(l10n.commonListSeparator)),
                     style: theme.textTheme.bodyMedium!.copyWith(
                       color: scheme.onSurfaceVariant,
                     ),
@@ -237,6 +272,7 @@ class WordSheet extends StatelessWidget {
               ],
             ),
             if (card.hasPicture) Center(child: CardPicture(card, size: 120)),
+            ..._work(context, state),
             for (final note in notes) NoteBlock(text: note, titled: true),
             if (bases.isNotEmpty) BaseLine(bases: bases, language: language),
             for (final alike in rudeAlikes)

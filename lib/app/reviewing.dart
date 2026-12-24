@@ -206,8 +206,9 @@ class Reviewing {
     );
   }
 
-  /// "Looks right", or with [right] false, the mark taken back. Takes the
-  /// place of a suggestion.
+  /// "Looks right", or with [right] false, the mark taken back. The latest
+  /// answer stands: marking a card right takes the place of a suggestion and
+  /// of any part flagged before, with its receipt.
   void markRight(DeckEntry deck, Card card, {bool right = true}) => _change(
     deck,
     card,
@@ -218,8 +219,15 @@ class Reviewing {
       alike: old?.alike,
       answers: old?.answers ?? const <String, ProposalAnswer>{},
       itemsRight: old?.itemsRight ?? const <String>{},
-      facets: old?.facets ?? const <Facet, FacetAnswer>{},
-      receipts: old?.receipts ?? const <ReviewReceipt>[],
+      facets: <Facet, FacetAnswer>{
+        for (final MapEntry(:key, :value)
+            in (old?.facets ?? const <Facet, FacetAnswer>{}).entries)
+          if (!right || !value.isFlagged) key: value,
+      },
+      receipts: <ReviewReceipt>[
+        for (final r in old?.receipts ?? const <ReviewReceipt>[])
+          if (!right || !(old?.facets[r.facet]?.isFlagged ?? false)) r,
+      ],
     ),
   );
 
@@ -291,7 +299,8 @@ class Reviewing {
   /// answer to the facet. A receipt of the text seen ([seenTextOf], hashed)
   /// and the [decision] goes with it, in place of the facet's earlier one.
   /// Both are sent in the review file (`facets`, `receipts`), beside
-  /// whatever the card's review already holds.
+  /// whatever the card's review already holds, except that a part flagged
+  /// takes back an earlier "Looks right" on the whole card.
   void answerFacet(
     DeckEntry deck,
     Card card,
@@ -316,7 +325,7 @@ class Reviewing {
     ];
     return CardReview(
       at: at,
-      right: old?.right ?? false,
+      right: !answer.isFlagged && (old?.right ?? false),
       suggestions: old?.suggestions ?? const <Suggestion>[],
       rating: old?.rating,
       alike: old?.alike,

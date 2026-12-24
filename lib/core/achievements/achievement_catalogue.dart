@@ -133,7 +133,10 @@ List<AchievementDef> courseAchievementDefs(AchievementFacts facts) {
   }
   final startOf = a1 ?? roundHalfUp(plan * _unmarkedA1);
   for (final skill in _inOrder(facts.skills, _startOrder)) {
-    final def = AchievementDef.skillStart(skill);
+    final def = AchievementDef.skillStart(
+      skill,
+      countsWords: skill.kind.isScript && facts.lettersOf(skill.script).isEmpty,
+    );
     startDefs.add(def);
     final at = roundHalfUp(_startShare[skill.kind]! * startOf);
     items.add(PaceItem(def.id, math.max(1, at), PaceMode.anchored));
@@ -206,7 +209,11 @@ AchievementDef _withPosition(AchievementDef def, int position) {
     case AchievementKind.wordCount:
       return AchievementDef.words(def.target, position: position);
     case AchievementKind.skillStart:
-      return AchievementDef.skillStart(def.skill!, position: position);
+      return AchievementDef.skillStart(
+        def.skill!,
+        countsWords: def.countsWords,
+        position: position,
+      );
     case AchievementKind.skillMaster:
       return AchievementDef.skillMaster(def.skill!, position: position);
     case AchievementKind.deckSet:

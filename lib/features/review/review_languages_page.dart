@@ -29,6 +29,25 @@ Future<void> showReviewLanguages(BuildContext context) =>
       ),
     );
 
+/// What a reviewer's page says while no language to review is chosen: to
+/// choose one first, with a button that opens Languages you review.
+class NoReviewLanguages extends StatelessWidget {
+  const NoReviewLanguages({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    return EmptyState(
+      icon: Icons.translate_outlined,
+      title: l10n.reviewWaitingNoLanguages,
+      action: FilledButton(
+        onPressed: () => showReviewLanguages(context),
+        child: Text(l10n.reviewWaitingChoose),
+      ),
+    );
+  }
+}
+
 /// Languages you review (#462): the courses in the deck index, a language
 /// and the one it is taught from, such as "Bengali from English",
 /// downloaded or not. A course is listed only when the reviewer knows both

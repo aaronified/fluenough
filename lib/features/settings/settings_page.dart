@@ -308,18 +308,28 @@ class _ProfileCard extends StatelessWidget {
           ),
       ],
     );
-    final button = IncomingFeature(
-      feature: Feature.profiles,
-      label: l10n.settingsSwitchProfile,
-      // The badge goes beside the button instead, so the name keeps room.
-      badge: IncomingBadgePlacement.none,
-      child: FilledButton.tonalIcon(
-        style: AppButtonStyles.compact(context),
-        onPressed: incoming ? null : () => AppNavigator.openProfiles(context),
-        icon: const Icon(Icons.swap_horiz, size: 18),
-        label: Text(l10n.settingsSwitchProfile),
+    final switchTo = FilledButton.tonalIcon(
+      // Off, the grey button alone says so, with a label that can be read:
+      // dimmed as well, it could not be on a dark card (#2469).
+      style: AppButtonStyles.compact(context).copyWith(
+        foregroundColor: incoming
+            ? WidgetStatePropertyAll(scheme.onSurfaceVariant)
+            : null,
+        iconColor: incoming
+            ? WidgetStatePropertyAll(scheme.onSurfaceVariant)
+            : null,
       ),
+      onPressed: incoming ? null : () => AppNavigator.openProfiles(context),
+      icon: const Icon(Icons.swap_horiz, size: 18),
+      label: Text(l10n.settingsSwitchProfile),
     );
+    // The badge goes beside the button, so the name keeps room.
+    final button = incoming
+        ? IncomingNode(
+            label: l10n.settingsSwitchProfile,
+            child: IgnorePointer(child: switchTo),
+          )
+        : switchTo;
     void open() =>
         AppNavigator.openSettingsPage(context, AppRoutes.settingsProfiles);
 

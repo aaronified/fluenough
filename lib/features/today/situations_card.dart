@@ -2,13 +2,18 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/course_download.dart';
 import '../../app/routes.dart';
 import '../../app/situations.dart';
 import '../../core/models/situation.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/hint.dart';
 import '../../ui/widgets/incoming.dart';
+import '../../ui/widgets/snack.dart';
+import '../../ui/widgets/whole_words.dart';
+import '../downloads/course_download_note.dart';
 import '../situations/fitted_label.dart';
 import '../situations/situation_page.dart';
 import '../situations/situation_visuals.dart';
@@ -22,7 +27,8 @@ import '../situations/situations_editor.dart';
 /// A course whose situations are not written shows the same buttons dimmed
 /// with an "Upcoming" pill and no counts (owner, 2026-10-30: "Other decks
 /// show the Situations card blank, with the upcoming pill"). Mockup
-/// `docs/mockups/situations.html`, screen 1.
+/// `docs/mockups/situations.html`, screen 1. With no language learned, or a
+/// notation or a sign language shown, they say which languages to add.
 class SituationsCard extends StatelessWidget {
   const SituationsCard({super.key});
 
@@ -30,11 +36,18 @@ class SituationsCard extends StatelessWidget {
   static const int perRow = 3;
 
   @override
-  Widget build(BuildContext context) => ListenableBuilder(
-    // The learner's pick is a setting: the card follows it.
-    listenable: AppScope.read(context).settings,
-    builder: (context, _) => _card(context),
-  );
+  Widget build(BuildContext context) {
+    final state = AppScope.read(context);
+    return ListenableBuilder(
+      // The learner's pick is a setting: the card follows it, and the
+      // download of its decks.
+      listenable: Listenable.merge(<Listenable?>[
+        state.settings,
+        state.deckDownloads,
+      ]),
+      builder: (context, _) => _card(context),
+    );
+  }
 
   Widget _card(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
@@ -43,15 +56,21 @@ class SituationsCard extends StatelessWidget {
     final state = AppScope.of(context);
     final language = state.situationsLanguage;
     final file = language == null ? null : state.situationsOf(language);
+    final download = language == null ? null : state.courseDownloadOf(language);
+    // Morse code, Braille, the IPA and sign languages have no situations of
+    // their own: like no language at all, they need one added (#2500).
+    final need = file == null && state.situationsNeedLanguage
+        ? _needLanguage(l10n, state)
+        : null;
     // Written sheets: those the learner picked, the first six. Unwritten:
     // the six dimmed placeholders.
     final buttons = <_ButtonSpec>[
       if (file != null && language != null)
         for (final sheet in state.cardSituations(language))
-          _spec(context, state, language, sheet, sheet.icon)
+          _spec(context, state, language, sheet, sheet.icon, download)
       else
         for (final key in firstSituationIcons)
-          _spec(context, state, language, null, key),
+          _spec(context, state, language, null, key, download, need: need),
     ];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -65,13 +84,16 @@ class SituationsCard extends StatelessWidget {
               Expanded(
                 child: Semantics(
                   header: true,
-                  child: Text(
-                    l10n.todaySituationsTitle,
-                    style: theme.textTheme.sectionTitle,
+                  child: WholeWords(
+                    child: Text(
+                      l10n.todaySituationsTitle,
+                      style: theme.textTheme.sectionTitle,
+                    ),
                   ),
                 ),
               ),
-              if (file != null) ...<Widget>[
+              // Only once every deck of the course is here.
+              if (file != null && download == null) ...<Widget>[
                 Icon(
                   Icons.offline_pin_outlined,
                   size: 16,
@@ -95,6 +117,18 @@ class SituationsCard extends StatelessWidget {
             ],
           ),
         ),
+        if (need != null)
+          Padding(
+            padding: const EdgeInsetsDirectional.symmetric(
+              horizontal: AppSizes.textInset,
+            ),
+            child: Text(
+              need,
+              style: theme.textTheme.bodyMedium!.copyWith(
+                color: scheme.onSurfaceVariant,
+              ),
+            ),
+          ),
         const SizedBox(height: 12),
         LayoutBuilder(
           builder: (context, box) {
@@ -135,26 +169,63 @@ class SituationsCard extends StatelessWidget {
     );
   }
 
+  /// "Add Spanish or Telugu to use these", with languages that have
+  /// situations.
+  String _needLanguage(AppLocalizations l10n, AppState state) {
+    final offers = <String>[
+      for (final language in state.situationLanguageOffers())
+        l10n.languageNameOf(language.code, language.name),
+    ];
+    return offers.length < 2
+        ? l10n.situationsNeedAny
+        : l10n.situationsNeedOneOf(offers[0], offers[1]);
+  }
+
   _ButtonSpec _spec(
     BuildContext context,
     AppState state,
     String? language,
     Situation? sheet,
     String key,
-  ) {
+    CourseDownload? download, {
+    String? need,
+  }) {
     final l10n = AppLocalizations.of(context)!;
+    final waiting = download == null
+        ? null
+        : deckToDownloadText(l10n, download);
+    if (sheet == null &&
+        waiting != null &&
+        state.situationsToDownload(language!)) {
+      // Its sheets are written, and only not here yet.
+      return _ButtonSpec(
+        icon: key,
+        title: key.situationName(l10n),
+        count: null,
+        waiting: waiting,
+        onTap: () => showAppSnackBar(context, waiting),
+      );
+    }
     if (sheet == null || language == null) {
       return _ButtonSpec(
         icon: key,
         title: key.situationName(l10n),
         count: null,
-        onTap: () => showIncomingSnackBar(context),
+        need: need,
+        onTap: () => need == null
+            ? showIncomingSnackBar(context)
+            : showAppSnackBar(context, need),
       );
     }
+    // Cards of decks still to download are neither new nor learnt.
+    final missing =
+        waiting != null &&
+        state.sheetCards(language, sheet.cardIds).length < sheet.cardIds.length;
     return _ButtonSpec(
       icon: key,
       title: sheet.titleFor(state.settings.spokenLanguages),
       count: state.newCardsIn(language, sheet),
+      waiting: missing ? waiting : null,
       onTap: () => Navigator.of(context).pushNamed(
         AppRoutes.situation,
         arguments: SituationRequest(language: language, situationId: sheet.id),
@@ -171,14 +242,23 @@ class _ButtonSpec {
     required this.title,
     required this.count,
     required this.onTap,
+    this.waiting,
+    this.need,
   });
+
+  /// What the button needs before it works, when that is a language.
+  final String? need;
 
   final String icon;
   final String title;
   final int? count;
   final VoidCallback onTap;
 
-  bool get live => count != null;
+  /// What stands for the count while its cards are still to download, all
+  /// or some: "Downloading", or "Not downloaded yet".
+  final String? waiting;
+
+  bool get live => count != null || waiting != null;
 }
 
 class _SituationButton extends StatelessWidget {
@@ -195,13 +275,16 @@ class _SituationButton extends StatelessWidget {
     final theme = Theme.of(context);
     final colors = spec.icon.situationColor(context);
     final count = spec.count;
+    final line =
+        spec.waiting ??
+        (count != null && count > 0 ? l10n.situationNewCount(count) : null);
     final content = Column(
       mainAxisSize: MainAxisSize.min,
       children: <Widget>[
         FittedLabel(text: spec.title, width: width, color: colors.onContainer),
-        if (count != null && count > 0)
+        if (line != null)
           Text(
-            l10n.situationNewCount(count),
+            line,
             textAlign: TextAlign.center,
             style: theme.textTheme.bodySmall!.copyWith(
               color: colors.onContainer,
@@ -216,10 +299,13 @@ class _SituationButton extends StatelessWidget {
         : Column(
             mainAxisSize: MainAxisSize.min,
             children: <Widget>[
-              Opacity(opacity: kIncomingOpacity, child: content),
-              const SizedBox(height: 6),
-              // Full contrast, so the state is not shown by dimming alone.
-              const _UpcomingPill(),
+              // The name keeps its contrast on the coloured tile: the icon
+              // is what is dimmed.
+              content,
+              if (spec.need == null) ...const <Widget>[
+                SizedBox(height: 6),
+                _UpcomingPill(),
+              ],
             ],
           );
     final face = ConstrainedBox(
@@ -231,14 +317,17 @@ class _SituationButton extends StatelessWidget {
         padding: const EdgeInsetsDirectional.symmetric(vertical: 12),
         child: Column(
           children: <Widget>[
-            Container(
-              width: 40,
-              height: 40,
-              decoration: BoxDecoration(
-                color: colors.onContainer.withValues(alpha: 0.12),
-                shape: BoxShape.circle,
+            Opacity(
+              opacity: spec.live ? 1 : kIncomingOpacity,
+              child: Container(
+                width: 40,
+                height: 40,
+                decoration: BoxDecoration(
+                  color: colors.onContainer.withValues(alpha: 0.12),
+                  shape: BoxShape.circle,
+                ),
+                child: Icon(spec.icon.situationIcon, color: colors.onContainer),
               ),
-              child: Icon(spec.icon.situationIcon, color: colors.onContainer),
             ),
             const SizedBox(height: 6),
             Expanded(child: Center(child: below)),
@@ -258,9 +347,14 @@ class _SituationButton extends StatelessWidget {
     );
     return Semantics(
       button: true,
-      label: spec.live
+      label: spec.waiting != null
+          ? l10n.pathMetaJoin(spec.title, spec.waiting!)
+          : spec.live
           ? l10n.situationButtonLabel(spec.title, count ?? 0)
-          : l10n.situationUpcomingLabel(spec.title),
+          : spec.need == null
+          ? l10n.situationUpcomingLabel(spec.title)
+          : spec.title,
+      hint: spec.need,
       excludeSemantics: true,
       onTap: spec.onTap,
       child: button,

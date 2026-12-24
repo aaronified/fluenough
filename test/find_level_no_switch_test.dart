@@ -12,12 +12,14 @@ import 'package:fluenough/app/deck_downloads.dart';
 import 'package:fluenough/app/app_info.dart';
 import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/language_skills.dart';
+import 'package:fluenough/app/memory_progress.dart' hide SkillKey;
 import 'package:fluenough/app/placement_run_setup.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/data/course_path.dart' show Milestone;
 import 'package:fluenough/core/data/spoken_languages.dart';
 import 'package:fluenough/core/decks/language_catalog.dart';
 import 'package:fluenough/core/languages/language_skills.dart';
+import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/placement/assurance_model.dart';
 import 'package:fluenough/core/placement/item_bank.dart';
 import 'package:fluenough/core/placement/saved_run.dart'
@@ -36,6 +38,7 @@ import 'support/deck_remote.dart';
 import 'support/harness.dart';
 import 'support/picker.dart';
 import 'support/v3_small_bank.dart';
+import 'support/v3_write.dart';
 
 /// Holds no decks until [download] is called, which waits on [gate].
 class _LateDecks extends DeckDownloads {
@@ -302,6 +305,93 @@ void main() {
       // Find my level can be opened again.
       expect(
         find.byKey(const ValueKey<String>('languages-level')),
+        findsOneWidget,
+      );
+    });
+  });
+
+  group('a level found before (#2417)', () {
+    /// A Read placed at the end of the course, and one word answered since.
+    Future<(AppState, String credited, String answered)> placed(
+      WidgetTester tester,
+    ) async {
+      final state = await _pumpSheet(tester, built: 3);
+      final plan = state.placementRunPlan(
+        'es',
+        native: state.courseNative('es'),
+      )!;
+      final deck = plan.decks.firstWhere((d) => d.cards.length > 1);
+      FinishedV3(plan, const <PlacementSkill>{
+        PlacementSkill.read,
+      }, true).write(state, 'es', plan);
+      final credited = <String>[
+        for (final card in deck.cards)
+          if (state.progress.stateOf(card.id, DrillMode.recognition) != null)
+            card.id,
+      ];
+      state.progress.record(
+        deckId: deck.id,
+        cardId: credited.last,
+        mode: DrillMode.recognition,
+        grade: 4,
+        now: state.now().add(const Duration(days: 1)),
+        elapsed: const Duration(seconds: 4),
+      );
+      await tester.pumpAndSettle();
+      return (state, credited.first, credited.last);
+    }
+
+    Future<void> chooseBeginner(WidgetTester tester) async {
+      await _tapLevel(tester);
+      await tester.tap(
+        find.byKey(const ValueKey<String>('find-level-beginner')),
+      );
+      await tester.pumpAndSettle();
+    }
+
+    testWidgets('Beginner asks first, and Cancel keeps it', (tester) async {
+      final (state, credited, _) = await placed(tester);
+      final l10n = l10nOf(tester);
+      final decks = state.settings.placedDecks;
+      expect(decks, isNotEmpty);
+      await chooseBeginner(tester);
+      expect(find.text(l10n.findLevelBeginnerTitle('Spanish')), findsOneWidget);
+      await tester.tap(find.text(l10n.commonCancel).last);
+      await tester.pumpAndSettle();
+      expect(state.settings.placedDecks, decks);
+      expect(state.progress.withdrawals, isEmpty);
+      expect(
+        state.progress.stateOf(credited, DrillMode.recognition),
+        isNotNull,
+      );
+    });
+
+    testWidgets('once confirmed, its words are new again; words answered '
+        'since keep their reviews, and the log loses nothing', (tester) async {
+      final (state, credited, answered) = await placed(tester);
+      final logged = (state.progress as MemoryProgress)
+          .exportJsonl()
+          .split('\n')
+          .length;
+      await chooseBeginner(tester);
+      await tester.tap(
+        find.byKey(const ValueKey<String>('find-level-beginner-sure')),
+      );
+      await tester.pumpAndSettle();
+      expect(state.settings.placedDecks, isEmpty);
+      expect(state.levelFound('es'), isFalse);
+      expect(state.progress.stateOf(credited, DrillMode.recognition), isNull);
+      expect(
+        state.progress.stateOf(answered, DrillMode.recognition)!.repetitions,
+        1,
+      );
+      expect(state.progress.withdrawals, isNotEmpty);
+      expect(
+        (state.progress as MemoryProgress).exportJsonl().split('\n').length,
+        greaterThanOrEqualTo(logged),
+      );
+      expect(
+        find.text(l10nOf(tester).findLevelBeginnerToast('Spanish')),
         findsOneWidget,
       );
     });

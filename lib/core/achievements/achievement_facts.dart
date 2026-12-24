@@ -11,7 +11,12 @@ import 'achievement_set.dart';
 
 /// One card, as the achievements see it.
 class AchievementCard {
-  const AchievementCard(this.id, this.modeMask, {this.isWord = false});
+  const AchievementCard(
+    this.id,
+    this.modeMask, {
+    this.isWord = false,
+    this.rule,
+  });
 
   /// A card asked in [modes] (the four vocabulary skills it may be drilled
   /// in; none for a card that is only read, such as a passage's question).
@@ -33,6 +38,11 @@ class AchievementCard {
   /// Whether it counts as a word of a level (`countsAsWord`): a root, not a
   /// phrase, a grammar cell or a question.
   final bool isWord;
+
+  /// The rule or grammar table the card is a cell of, made from the words
+  /// of the course; null for any other card. A level counts the rule, not
+  /// each of its cells (#2485).
+  final String? rule;
 
   /// Whether the card is asked in [mode].
   bool asks(DrillMode mode) => modeMask & (1 << mode.index) != 0;
@@ -121,15 +131,34 @@ class AchievementFacts {
   /// Whether the path marks B1, so that the pacing rule has a timeline.
   bool get hasPlan => marks.containsKey(Milestone.b1);
 
-  /// The ids of the cards of the decks of the first [units] units.
-  Set<String> cardIdsUpTo(int units) {
-    final ids = <String>{};
+  /// The ids of the cards of the decks of the first [units] units, without
+  /// the cells of the tables ([tablesUpTo]).
+  Set<String> cardIdsUpTo(int units) => <String>{
+    for (final deckId in decksUpTo(units))
+      for (final card in decks[deckId]?.cards ?? const <AchievementCard>[])
+        if (card.rule == null) card.id,
+  };
+
+  /// The ids of the letters the course teaches of [script]: the cards of its
+  /// script decks. Empty for a course that teaches none.
+  Set<String> lettersOf(String? script) => <String>{
+    for (final deck in decks.values)
+      if (deck.isScript && (deck.script == null || deck.script == script))
+        for (final card in deck.cards) card.id,
+  };
+
+  /// The rules and grammar tables of the first [units] units, each with the
+  /// ids of its cells.
+  Map<String, Set<String>> tablesUpTo(int units) {
+    final tables = <String, Set<String>>{};
     for (final deckId in decksUpTo(units)) {
       for (final card in decks[deckId]?.cards ?? const <AchievementCard>[]) {
-        ids.add(card.id);
+        if (card.rule case final rule?) {
+          (tables[rule] ??= <String>{}).add(card.id);
+        }
       }
     }
-    return ids;
+    return tables;
   }
 
   /// The decks of the first [units] units, in order, each once.

@@ -13,10 +13,12 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/skill_visuals.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/bottom_actions.dart';
 import '../../ui/widgets/expressive_shape.dart';
 import '../../ui/widgets/mode_pill.dart';
 import '../../ui/widgets/stat_tile.dart';
 import '../achievements/achievement_announcement.dart';
+import '../today/today_numbers.dart';
 
 /// The end of a session: a pill per skill with its right answers, the streak, what is due tomorrow.
 ///
@@ -72,12 +74,33 @@ class SummaryPage extends StatelessWidget {
     final total = plan?.totalMinutes ?? 0;
     // Keep going is offered while it has something to serve; else the summary
     // says so (#1010).
+    // After a sheet, a lesson or practice the day may not be done yet: then
+    // it goes on with the day's own session.
+    final dayDone = plan?.done ?? false;
     final keepGoingWork =
-        finished != null && state.keepGoingHasWork(finished.code);
+        finished != null &&
+        ((plan!.hasLessons && !dayDone) ||
+            state.keepGoingHasWork(finished.code));
+
+    // "All caught up" only when Today's tiles say so too (#2413).
+    final caughtUp =
+        finished != null &&
+        !keepGoingWork &&
+        !TodayNumbers.of(state, onScreen: false).anyWaiting;
 
     return _Reward(
       earned: !empty,
       child: Scaffold(
+        // Always in reach, whatever the badges and buttons above it need
+        // (#2488).
+        bottomNavigationBar: BottomActions(
+          child: FilledButton(
+            style: AppButtonStyles.closing(context),
+            onPressed: () =>
+                AppNavigator.backToShell(context, tab: ShellTab.today),
+            child: Text(l10n.commonDone),
+          ),
+        ),
         body: SafeArea(
           child: CustomScrollView(
             slivers: <Widget>[
@@ -90,14 +113,7 @@ class SummaryPage extends StatelessWidget {
                     Semantics(
                       header: true,
                       child: Text(
-                        finished == null
-                            ? l10n.summaryTitle
-                            : l10n.summaryLanguageDone(
-                                l10n.languageNameOf(
-                                  finished.code,
-                                  finished.name,
-                                ),
-                              ),
+                        _heading(l10n, result, finished),
                         textAlign: TextAlign.center,
                         style: theme.textTheme.headlineLarge!.copyWith(
                           fontWeight: FontWeight.w700,
@@ -195,17 +211,11 @@ class SummaryPage extends StatelessWidget {
                           ),
                         const SizedBox(height: 8),
                       ],
-                      FilledButton(
-                        style: AppButtonStyles.closing(context),
-                        onPressed: () => AppNavigator.backToShell(
-                          context,
-                          tab: ShellTab.today,
-                        ),
-                        child: Text(l10n.commonDone),
-                      ),
                       if (finished != null && !keepGoingWork)
                         Text(
-                          l10n.summaryAllCaughtUp,
+                          caughtUp
+                              ? l10n.summaryAllCaughtUp
+                              : l10n.summaryEnoughToday,
                           textAlign: TextAlign.center,
                           style: theme.textTheme.bodyMedium!.copyWith(
                             color: scheme.onSurfaceVariant,
@@ -218,7 +228,7 @@ class SummaryPage extends StatelessWidget {
                             context,
                             DrillRequest.daily(
                               language: finished.code,
-                              keepGoing: true,
+                              keepGoing: dayDone,
                             ),
                           ),
                           child: Text(l10n.summaryKeepGoing),
@@ -244,6 +254,23 @@ class SummaryPage extends StatelessWidget {
       ),
     );
   }
+}
+
+/// What the session finished (#2405): the language's day only when the day's
+/// own session ran to its end, else the situation, culture item or topic by
+/// its name, the lesson, or just the session.
+String _heading(
+  AppLocalizations l10n,
+  SessionResult result,
+  LanguageInfo? language,
+) {
+  if (result.dayDone && language != null) {
+    return l10n.summaryLanguageDone(
+      l10n.languageNameOf(language.code, language.name),
+    );
+  }
+  if (result.title case final title?) return l10n.summaryItemDone(title);
+  return result.lesson ? l10n.summaryLessonDone : l10n.summaryTitle;
 }
 
 /// Plays the one reward the app has, `success`, once, as the summary of a

@@ -7,6 +7,7 @@ import '../../ui/widgets/drill_frame.dart';
 import '../../ui/widgets/feedback_banner.dart';
 import '../../ui/widgets/speaker.dart';
 import '../../ui/widgets/target_text.dart';
+import '../../ui/theme.dart';
 import 'drill_session.dart';
 import 'going_on.dart';
 import 'input_mode_choice.dart';
@@ -80,20 +81,26 @@ class ClozeDrill extends StatelessWidget {
         Text(
           made.source.native,
           textAlign: TextAlign.center,
-          style: theme.textTheme.headlineSmall!.copyWith(
-            fontWeight: FontWeight.w600,
+          style: theme.textTheme.promptOf(
+            made.source.native,
+            word: theme.textTheme.headlineSmall!,
           ),
         ),
         if (writing == null)
           Text(
             sentence,
             textAlign: TextAlign.center,
-            style: theme.textTheme.headlineMedium!.copyWith(
-              fontWeight: FontWeight.w600,
+            style: theme.textTheme.promptOf(
+              sentence,
+              word: theme.textTheme.headlineMedium!,
             ),
           )
         else
-          TargetText.card(sentence, language: writing, fontSize: 28),
+          TargetText.card(
+            sentence,
+            language: writing,
+            fontSize: TargetSizes.forLength(sentence, 28),
+          ),
         if (answered)
           TaughtDetails(
             card: card,

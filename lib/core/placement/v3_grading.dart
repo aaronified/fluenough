@@ -77,8 +77,10 @@ bool matchesAccepted(String typed, Iterable<String> accepted) {
 }
 
 /// The outcome of a typed answer to an F7 item (the word) or an F21 item (the
-/// unit left out of it; the whole word typed is right as well).
-AnswerOutcome gradeTyped(RegItem item, String typed) {
+/// unit left out of it; the whole word typed is right as well). With
+/// [romanised], the word in Latin letters is right too: the learner cannot
+/// write the script yet.
+AnswerOutcome gradeTyped(RegItem item, String typed, {bool romanised = false}) {
   if (baseFormat(item.format) == 'F21') {
     if (matchesAccepted(typed, item.accepted)) return AnswerOutcome.right;
     // The whole word typed.
@@ -87,7 +89,9 @@ AnswerOutcome gradeTyped(RegItem item, String typed) {
         ? AnswerOutcome.right
         : AnswerOutcome.wrong;
   }
-  return matchesAccepted(typed, item.accepted)
+  return matchesAccepted(typed, item.accepted) ||
+          // The romanisation is kept as the one tile of a typed item.
+          (romanised && matchesAccepted(typed, item.answerTiles))
       ? AnswerOutcome.right
       : AnswerOutcome.wrong;
 }

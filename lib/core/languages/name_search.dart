@@ -29,6 +29,10 @@ abstract final class NameSearch {
     return (start: folded.from[at], end: folded.to[at + q.length - 1]);
   }
 
+  /// [text] as it is compared, for a search of something else than names (the
+  /// Decks tab's).
+  static String fold(String text) => _fold(text).text;
+
   /// [text] folded, and for each of its code units, where in [text] the
   /// characters it came from start and end.
   static ({String text, List<int> from, List<int> to}) _fold(String text) {

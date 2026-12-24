@@ -498,7 +498,7 @@ class CardReview {
   /// the whole card, and of the suggestions.
   final Set<String> itemsRight;
 
-  /// "Looks right". Never with [suggestions].
+  /// "Looks right". Never with [suggestions] or a [flagged] facet.
   final bool right;
 
   /// The answers to the card's facets, one a facet at most (ADR-0058, W1):
@@ -522,8 +522,11 @@ class CardReview {
   /// proposal id.
   final Map<String, ProposalAnswer> answers;
 
-  /// Whether the card is marked: right, or with a suggestion.
-  bool get marked => right || suggestions.isNotEmpty;
+  /// Whether a facet of the card is flagged as wrong.
+  bool get flagged => facets.values.any((a) => a.isFlagged);
+
+  /// Whether the card is marked: right, or with a suggestion or a flag.
+  bool get marked => right || suggestions.isNotEmpty || flagged;
 
   /// This review with its time set to [time]: what keeps a review held back
   /// from a mail waiting to send, since a review is unsent when it is newer
@@ -589,6 +592,7 @@ class CardReview {
     }
     final proposals = json['proposals'];
     final checked = json['items_right'];
+    final facets = _facetsFromJson(json['facets']);
     return CardReview(
       at: at,
       itemsRight: Set<String>.unmodifiable(<String>{
@@ -596,7 +600,12 @@ class CardReview {
           for (final k in checked)
             if (k is String && k.contains(':')) k,
       }),
-      right: json['looks_right'] == true && suggestions.isEmpty,
+      // A problem said of the card outweighs a "Looks right" kept beside it
+      // by an earlier version of the app.
+      right:
+          json['looks_right'] == true &&
+          suggestions.isEmpty &&
+          !facets.values.any((a) => a.isFlagged),
       suggestions: List<Suggestion>.unmodifiable(suggestions),
       rating: WordRating.fromJson(json['rating']),
       alike: AlikeCheck.fromJson(json['alike']),
@@ -607,7 +616,7 @@ class CardReview {
               a.id: a,
         },
       ),
-      facets: _facetsFromJson(json['facets']),
+      facets: facets,
       receipts: _receiptsFromJson(json['receipts'], cardId),
     );
   }
@@ -696,7 +705,8 @@ class DeckReview {
   /// Whether there is anything to send.
   bool get hasUnsent => unsentCards.isNotEmpty || unsentSignOff;
 
-  /// How many of the deck's cards are marked right or with a suggestion.
+  /// How many of the deck's cards are marked right, or with a suggestion or
+  /// a flag.
   int get markedCount => cards.values.where((c) => c.marked).length;
 
   DeckReview copyWith({

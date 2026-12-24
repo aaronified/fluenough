@@ -28,7 +28,8 @@ import 'facet_tags_sheet.dart';
 ///
 /// The one button reads "All good" while nothing is flagged and "Done" once a
 /// facet is, and waits until the reading, the IPA and the audio, where the
-/// card has them, are answered. It answers the rest right and calls
+/// card has them, are answered; a line over it names those still to be ticked
+/// or flagged. It answers the rest right and calls
 /// [onDone].
 ///
 /// The screen shows what this reviewer answered and nothing another
@@ -67,6 +68,7 @@ class ReviewCardView extends StatelessWidget {
       ValueKey<String>('review-flag-${facet.wire}');
 
   static const Key doneKey = ValueKey<String>('review-done');
+  static const Key waitsKey = ValueKey<String>('review-waits');
   static const Key needsKey = ValueKey<String>('review-needs-another');
 
   @override
@@ -87,7 +89,7 @@ class ReviewCardView extends StatelessWidget {
         reviewing.reviewOf(deck, card)?.facets ?? const <Facet, FacetAnswer>{};
     final applicable = facetsOf(card);
     final flagged = anyFlagged(answers);
-    final ready = canFinishCard(applicable, answers);
+    final waits = facetsToConfirm(applicable, answers);
     void answer(Facet facet, FacetAnswer a) =>
         reviewing.answerFacet(deck, card, facet, a);
     return ListView(
@@ -141,12 +143,26 @@ class ReviewCardView extends StatelessWidget {
               },
             ),
         const SizedBox(height: 18),
+        if (waits.isNotEmpty)
+          Padding(
+            key: ReviewCardView.waitsKey,
+            padding: const EdgeInsets.only(bottom: 8),
+            child: Text(
+              l10n.reviewTickFirst(
+                <String>[for (final f in waits) facetTitle(l10n, f)].join(', '),
+              ),
+              textAlign: TextAlign.center,
+              style: theme.textTheme.bodySmall!.copyWith(
+                color: scheme.onSurfaceVariant,
+              ),
+            ),
+          ),
         FilledButton(
           key: ReviewCardView.doneKey,
           style: FilledButton.styleFrom(
             minimumSize: const Size.fromHeight(AppSizes.primaryButton),
           ),
-          onPressed: ready
+          onPressed: waits.isEmpty
               ? () {
                   for (final MapEntry(:key, :value) in shortcutAnswers(
                     applicable,

@@ -155,10 +155,24 @@ void main() {
             tester.widget<FilledButton>(find.byKey(ReviewCardView.doneKey));
         expect(button().onPressed, isNull);
         expect(find.text(l10n.reviewAllGood), findsOneWidget);
+        // The grey button says what it waits for.
+        expect(
+          find.text(
+            l10n.reviewTickFirst(
+              '${l10n.reviewFacetReading}, ${l10n.reviewFacetIpa}',
+            ),
+          ),
+          findsOneWidget,
+        );
         await _tap(tester, ReviewCardView.tickKey(Facet.reading));
         expect(button().onPressed, isNull, reason: 'the IPA is not answered');
+        expect(
+          find.text(l10n.reviewTickFirst(l10n.reviewFacetIpa)),
+          findsOneWidget,
+        );
         await _tap(tester, ReviewCardView.tickKey(Facet.ipa));
         expect(button().onPressed, isNotNull);
+        expect(find.byKey(ReviewCardView.waitsKey), findsNothing);
         expect(find.text(l10n.reviewAllGood), findsOneWidget);
 
         // The flag opens the tags sheet; saving flags the facet.
@@ -296,6 +310,22 @@ void main() {
       expect(find.text(l10nOf(tester).reviewCardOf(2, 2)), findsOneWidget);
     });
 
+    testWidgets('the Reviewing page offers the session once a language is '
+        'chosen', (tester) async {
+      _narrow(tester);
+      final state = await _reviewer();
+      state.settings.reviewLanguages = const <String>{};
+      await pumpScreen(tester, const ReviewQueuePage(), state: state);
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.reviewWaitingNoLanguages), findsOneWidget);
+      expect(find.byKey(ReviewQueuePage.resumeKey), findsNothing);
+
+      state.settings.reviewLanguages = const <String>{'te'};
+      await tester.pumpAndSettle();
+      expect(find.text(l10n.reviewQueueEmpty), findsNothing);
+      expect(find.byKey(ReviewQueuePage.resumeKey), findsOneWidget);
+    });
+
     testWidgets('the Reviewing page: a unit line and one button, and the '
         'flagged tab with its Review all', (tester) async {
       _narrow(tester);
@@ -321,6 +351,10 @@ void main() {
         FacetAnswer.flagged(<PointerTag>{PointerTag.readingWrong}),
       );
       await tester.pump();
+      // The tabs scroll, each as wide as its name: in the test's wide letters
+      // the second starts at the edge of a narrow phone.
+      await tester.ensureVisible(find.byKey(ReviewQueuePage.flaggedTabKey));
+      await tester.pumpAndSettle();
       await tester.tap(find.byKey(ReviewQueuePage.flaggedTabKey));
       await tester.pumpAndSettle();
       expect(find.text(l10n.reviewFlaggedAll(1)), findsOneWidget);

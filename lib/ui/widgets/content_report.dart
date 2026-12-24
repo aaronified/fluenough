@@ -234,7 +234,7 @@ class _ContentReportSheetState extends State<ContentReportSheet> {
   String _failureText(AppLocalizations l10n, ReportFailure failure) =>
       switch (failure) {
         ReportFailure.notSetUp => l10n.reportNotSetUp,
-        ReportFailure.noMailApp => l10n.reportNoMailApp,
+        ReportFailure.noMailApp => l10n.reportNoMailApp(AppLinks.feedbackEmail),
       };
 
   Widget _form(AppLocalizations l10n) {

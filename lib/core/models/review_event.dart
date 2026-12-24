@@ -120,8 +120,11 @@ extension ReviewEventAnswers on Iterable<ReviewEvent> {
       where((event) => !event.isView && !event.attempt);
 
   /// Every answer the learner gave, learn attempts included: what time,
-  /// streaks, days and Your data count.
-  Iterable<ReviewEvent> get practised => where((event) => !event.isView);
+  /// streaks, days and the day's summary count. Placement credit is no answer
+  /// ([ReviewEvent.hasCreditShape]), so a day with nothing else is no day of
+  /// practice (#2411).
+  Iterable<ReviewEvent> get practised =>
+      where((event) => !event.isView && !event.hasCreditShape);
 }
 
 /// The smallest elapsed time a real answer is recorded with: one whole

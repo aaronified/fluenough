@@ -2,31 +2,28 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
-import '../../app/placement.dart' show ScriptStanding;
-import '../../app/placement_credit.dart';
-import '../../core/placement/placement_check.dart' show kOlderPlacementModel;
-import '../../core/scheduling/placed_review.dart';
-import 'placement_page.dart';
+import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
+import '../../ui/theme.dart';
+import 'find_level_entry.dart';
+import 'find_level_flow.dart' show FindLevelEnd;
 
 /// "Find my level" for each language the learner chose to Learn on the first
 /// launch, in turn, before the app opens (owner, 2026-11-02: "It should be
-/// offered, and skippable to start at the beginning"). It is the same
-/// placement as the languages page's, in the same review screen, and asks
-/// nothing the skills sheet did not ("Language choice itself is now unified.
-/// Use the new paradigm.").
+/// offered, and skippable to start at the beginning"). It opens the same check
+/// as the Languages page does (#2416).
 ///
-/// Under the first question of each language is **Start at the beginning**:
-/// it places nothing, saves nothing for that language, and goes on to the
-/// next, or the app. The header's close button is different: it stops the
-/// check where it is and keeps what was found so far: the levels and decks
-/// already passed, and nothing where none was. Each language's result is saved as soon as it
-/// is done, and the language leaves [SettingsNotifier.placementOffers] as the
+/// **Start at the beginning** places nothing and goes on to the next language,
+/// or the app. A check that is finished does the same with its result saved.
+/// One left part-way comes back here: it is paused, and Find my level offers
+/// to carry it on. A language leaves [SettingsNotifier.placementOffers] as the
 /// learner goes on from it, so leaving the app between two does not offer the
 /// first again. When the last has gone, `lib/app.dart` swaps this for the app.
 class OnboardingPlacementOffer extends StatefulWidget {
   const OnboardingPlacementOffer({super.key, required this.languages});
 
-  /// The language codes to offer, in the order the learner set them.
+  /// The language codes to offer, in the order the learner set them: the
+  /// first is asked about now.
   final List<String> languages;
 
   @override
@@ -35,61 +32,111 @@ class OnboardingPlacementOffer extends StatefulWidget {
 }
 
 class _OnboardingPlacementOfferState extends State<OnboardingPlacementOffer> {
-  /// The offer as it began: the settings' list shrinks as each is done, and
-  /// the page places the languages it was given.
-  late final List<String> _languages = widget.languages;
+  bool _busy = false;
+
+  void _goOn(AppState state, String code) {
+    state.settings.placementOffers = <String>[
+      for (final offered in state.settings.placementOffers)
+        if (offered != code) offered,
+    ];
+  }
+
+  Future<void> _find(AppState state, String code, String name) async {
+    if (_busy) return;
+    setState(() => _busy = true);
+    try {
+      final end = await openFindLevel(
+        context,
+        state: state,
+        code: code,
+        name: name,
+      );
+      if (end != FindLevelEnd.cancelled) _goOn(state, code);
+    } finally {
+      if (mounted) setState(() => _busy = false);
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
-    final state = AppScope.read(context);
-    return PlacementPage(
-      languages: _languages,
-      skippable: true,
-      // Answered already, on the skills sheet: Learn on Read or Write.
-      alphabet: <String, bool>{
-        for (final code in _languages)
-          if (state.hasAlphabet(code))
-            code: state.settings.learnsAlphabet(code),
-      },
-      onLanguageDone: (code, found, {required leaving}) {
-        saveLanguagePlacement(state, found);
-        if (leaving) {
-          state.settings.placementOffers = <String>[
-            for (final offered in state.settings.placementOffers)
-              if (offered != code) offered,
-          ];
-        }
-      },
-      onFinished: (_) {},
-    );
-  }
-}
-
-/// Saves what placement [found], as the languages page saves a level found:
-/// the decks placed as known replace any before, credited in the log, with
-/// the choice of how they are reviewed. A language that placed nothing, as
-/// one skipped, saves nothing: it starts at its beginning. The language the
-/// course is taught from is not touched: only the learner's own choice sets
-/// it.
-void saveLanguagePlacement(AppState state, PlacementFound found) {
-  final settings = state.settings;
-  for (final MapEntry(key: code, value: placed) in found.placed.entries) {
-    if (placed.isEmpty) continue;
-    // The ids of the language's decks come from the language directory: no
-    // unit has to be read to name them (ADR-0062).
-    final replaced = state.deckIdsOf(code);
-    settings.placedDecks = <String>{
-      for (final id in settings.placedDecks)
-        if (!replaced.contains(id)) id,
-      ...placed,
-    };
-    state.creditPlacement(
+    final state = AppScope.of(context);
+    final code = widget.languages.firstOrNull;
+    if (code == null) return const SizedBox.shrink();
+    // Its first decks may be on the phone with the catalogue still reading
+    // them: nothing can be checked until it has.
+    final ready =
+        state.status != CatalogStatus.loading &&
+        state.languages.any((l) => l.code == code);
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final name = l10n.languageNameOf(
       code,
-      placed: placed,
-      standings: found.scripts[code] ?? const <String, ScriptStanding>{},
-      native: state.courseNative(code),
-      model: kOlderPlacementModel,
+      state.summaryOf(code)?.info.name ?? code,
     );
-    settings.setPlacedReview(code, found.review[code] ?? PlacedReview.fallback);
+    return Scaffold(
+      body: SafeArea(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Expanded(
+              child: Center(
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.all(AppSizes.gutter),
+                  child: Column(
+                    children: <Widget>[
+                      Icon(
+                        Icons.flag_outlined,
+                        size: 48,
+                        color: theme.colorScheme.primary,
+                      ),
+                      const SizedBox(height: 16),
+                      Semantics(
+                        header: true,
+                        child: Text(
+                          l10n.offerLevelTitle(name),
+                          textAlign: TextAlign.center,
+                          style: theme.textTheme.headlineSmall,
+                        ),
+                      ),
+                      const SizedBox(height: 8),
+                      Text(
+                        l10n.offerLevelBody,
+                        textAlign: TextAlign.center,
+                        style: theme.textTheme.bodyMedium!.copyWith(
+                          color: theme.colorScheme.onSurfaceVariant,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsets.all(AppSizes.gutter),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: <Widget>[
+                  FilledButton(
+                    key: const ValueKey<String>('offer-find-level'),
+                    style: AppButtonStyles.tall(context),
+                    onPressed: _busy || !ready
+                        ? null
+                        : () => _find(state, code, name),
+                    child: Text(l10n.languagesFindLevel),
+                  ),
+                  const SizedBox(height: 8),
+                  OutlinedButton(
+                    key: const ValueKey<String>('offer-start-beginning'),
+                    style: AppButtonStyles.tall(context),
+                    onPressed: _busy ? null : () => _goOn(state, code),
+                    child: Text(l10n.placementStartAtBeginning),
+                  ),
+                ],
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
   }
 }

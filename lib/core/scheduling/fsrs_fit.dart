@@ -117,7 +117,10 @@ class FsrsFitGate {
 ///
 /// Elapsed days are [Fsrs.elapsedDays], whole periods of 24 hours, so that
 /// the fit is of the model the scheduler runs; `fsrs-rs`'s own converter
-/// counts calendar days instead. A same-day review is never predicted, but
+/// counts calendar days instead. The scheduler alone rounds a review given on
+/// its due day, before the due hour, up to the due moment: that moment depends
+/// on the parameters being fitted, so the choice of what is predicted does
+/// not use it. A same-day review is never predicted, but
 /// it stays in the history of the reviews after it.
 ///
 /// Everything is deterministic: the same histories always give the same

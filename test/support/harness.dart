@@ -304,10 +304,8 @@ Future<void> scrollListTo(WidgetTester tester, Finder finder) async {
   }
 }
 
-/// A drill card's target [text], as `find.text` finds it, but also where a
-/// long word is given its breaks between aksharas (`breakableWord`, #515),
-/// which a line may wrap at.
+/// A drill card's target [text], drawn whole and never given breaks.
 Finder findTarget(String text) => find.byWidgetPredicate(
-  (widget) => widget is Text && widget.data?.replaceAll('​', '') == text,
+  (widget) => widget is Text && widget.data == text,
   description: 'target "$text"',
 );

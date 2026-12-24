@@ -3,6 +3,11 @@ import '../models/drill_mode.dart';
 import 'deck_sampling.dart';
 import 'fsrs.dart';
 
+/// The most placed pairs of one course that are spot-checked in a day (#2414):
+/// a high placement covers hundreds of decks, so a sample of each deck is
+/// a backlog.
+const int kSpotChecksPerDay = 10;
+
 /// How the pairs placement credited for a course are reviewed (#761), chosen
 /// per course after placement and changeable at any time.
 enum PlacedReview {
@@ -11,7 +16,8 @@ enum PlacedReview {
 
   /// The default (owner, 2026-10-23): the placed pairs count as known for
   /// #680's sampling, so a few stand for their deck each day, and a miss
-  /// widens coverage as it does for any known card.
+  /// widens coverage as it does for any known card, up to
+  /// [kSpotChecksPerDay] in a course.
   spotCheck,
 
   /// Reviewed as usual, as any pair is.

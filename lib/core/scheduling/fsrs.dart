@@ -37,6 +37,8 @@ class FsrsState {
   /// Days from the last review to [dueAt].
   final int intervalDays;
 
+  /// The moment the interval ends. The pair is asked from the start of that
+  /// day on ([isDue]).
   final DateTime dueAt;
 
   final DateTime lastReviewAt;
@@ -57,7 +59,20 @@ class FsrsState {
   /// replaying the log, which fills it.
   final double recallAtReview;
 
-  bool isDue(DateTime now) => !dueAt.isAfter(now);
+  /// Whether the pair is due at [now]: from the start of the local day
+  /// [dueAt] falls on, so that the hour a learner opens the app does not
+  /// matter (#2407). Never on the day it was last reviewed before [dueAt]
+  /// itself: a day of 25 hours can hold both.
+  bool isDue(DateTime now) {
+    if (!dueAt.isAfter(now)) return true;
+    DateTime dayOf(DateTime at) {
+      final here = now.isUtc ? at.toUtc() : at.toLocal();
+      return DateTime.utc(here.year, here.month, here.day);
+    }
+
+    final today = dayOf(now);
+    return !dayOf(dueAt).isAfter(today) && dayOf(lastReviewAt).isBefore(today);
+  }
 
   @override
   String toString() =>
@@ -167,7 +182,7 @@ abstract final class Fsrs {
       stability = _initialStability(w, rating);
       difficulty = _clampDifficulty(_initialDifficulty(w, rating));
     } else {
-      final elapsed = elapsedDays(state.lastReviewAt, now);
+      final elapsed = _elapsedFor(state, now);
       stability = elapsed < 1
           ? _shortTermStability(w, state.stability, rating)
           : _nextStability(
@@ -183,16 +198,12 @@ abstract final class Fsrs {
     final missed = rating == Rating.again;
     final recall = state == null
         ? 0.0
-        : elapsedDays(state.lastReviewAt, now) < 1
+        : _elapsedFor(state, now) < 1
         // A same-day repeat is no test of memory and keeps the earlier value,
         // unless the earlier answer was a miss: a pair just forgotten is not
         // known by being answered right later the same day.
         ? (state.repetitions == 0 ? 0.0 : state.recallAtReview)
-        : _retrievability(
-            w,
-            elapsedDays(state.lastReviewAt, now),
-            state.stability,
-          );
+        : _retrievability(w, _elapsedFor(state, now), state.stability);
     return FsrsState(
       stability: stability,
       difficulty: difficulty,
@@ -217,7 +228,7 @@ abstract final class Fsrs {
       ? 0
       : _retrievability(
           _checked(parameters),
-          elapsedDays(state.lastReviewAt, now),
+          _elapsedFor(state, now),
           state.stability,
         );
 
@@ -392,6 +403,16 @@ abstract final class Fsrs {
     }
     return math.max(next, minStability);
   }
+
+  /// The days the formulas count from [state]'s last review to [now]. A pair
+  /// asked on the day it falls due, but before the hour it was last answered
+  /// at ([FsrsState.isDue]), counts as asked when it falls due: a word missed
+  /// one evening and answered the next morning is a day old, not a repeat
+  /// of the same day (#2407). Otherwise [elapsedDays].
+  static int _elapsedFor(FsrsState state, DateTime now) => elapsedDays(
+    state.lastReviewAt,
+    state.dueAt.isAfter(now) && state.isDue(now) ? state.dueAt : now,
+  );
 
   /// Whole days elapsed, as `py-fsrs` counts them: the duration's days,
   /// rounded down, never below zero. The due date is whole days of 24 hours

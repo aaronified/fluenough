@@ -300,6 +300,41 @@ extension UnlockState on AppState {
         : '${card.target} (${card.reading})';
   }
 
+  /// What the learner has to know before any of [cards] not taught yet can be
+  /// taught: the words of rules tables' cells and what sentences wait for
+  /// ([Unlocks.isOpen]), each once, the words before the rules. Only what the
+  /// course's decks have, so that each has a name ([needName]).
+  List<Need> firstToLearn(String language, Iterable<Card> cards) {
+    final gate = unlocksFor(language);
+    final seen = <String>{};
+    final words = <Need>[];
+    final rules = <Need>[];
+    for (final card in cards) {
+      if (isTaught(card) || gate.isOpen(card)) continue;
+      final word = card.rule?.word;
+      final needs = <Need>[
+        if (word != null && !gate.isWordKnown(word))
+          (
+            kind: NeedKind.word,
+            id: word,
+            level: gate.answers.of(word).level,
+            known: gate.answers.countOf(word).known,
+            total: gate.answers.countOf(word).total,
+          ),
+        if (gate.isClosed(card)) ...gate.waitingFor(card),
+      ];
+      for (final need in needs) {
+        if (!seen.add(need.id)) continue;
+        if (need.kind == NeedKind.word) {
+          if (cardById(need.id) != null) words.add(need);
+        } else if (ruleOf(need.id) != null) {
+          rules.add(need);
+        }
+      }
+    }
+    return <Need>[...words, ...rules];
+  }
+
   /// The session that practises the rule [id]: its cells taught so far
   /// revised, or, before any was taught, a lesson on its deck; null where
   /// there is nothing to practise or no deck gives the rule.

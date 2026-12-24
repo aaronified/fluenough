@@ -32,6 +32,7 @@ import 'package:fluenough/core/review/review_question.dart';
 import 'package:fluenough/core/review/review_queue.dart';
 import 'package:fluenough/core/review/facets.dart';
 import 'package:fluenough/features/review/facet_labels.dart';
+import 'package:fluenough/features/review/daily_questions.dart';
 import 'package:fluenough/features/review/daily_questions_page.dart';
 import 'package:fluenough/features/review/reviews_to_send_page.dart';
 import 'package:flutter/material.dart' hide Card;
@@ -759,6 +760,75 @@ cards:
       expect(
         find.text(l10n.reviewQuestionMeaning('అమ్మ (amma)')),
         findsOneWidget,
+      );
+    });
+
+    testWidgets('a card already marked, right or wrong, is not asked about '
+        'again', (tester) async {
+      final state = await open(tester);
+      final deck = state.deckById(wordsDeck)!;
+      final card = deck.cards.firstWhere((c) => c.id == plainCard);
+      List<String> asked() => <String>[
+        for (final q in dailyQuestionsOf(state)) q.card,
+      ];
+      expect(asked(), contains(plainCard));
+
+      state.reviewing.markRight(deck, card);
+      expect(asked(), isNot(contains(plainCard)));
+      expect(asked(), isNotEmpty, reason: 'the other card is still asked');
+      state.reviewing.markRight(deck, card, right: false);
+      expect(asked(), contains(plainCard));
+
+      state.reviewing.answerFacet(
+        deck,
+        card,
+        Facet.meaning,
+        FacetAnswer.flagged(<PointerTag>{PointerTag.meaningWrong}),
+      );
+      expect(asked(), isNot(contains(plainCard)));
+    });
+
+    testWidgets('with no language to review, it says to choose one', (
+      tester,
+    ) async {
+      usePhone(tester);
+      final state = await reviewState(
+        reviewing: true,
+        settings: SettingsNotifier(
+          spokenLanguages: const <String>['en', 'te'],
+          learningLanguages: const <String>['te'],
+          learningChosen: true,
+        )..scriptsRead = const <String, bool>{'en': true, 'te': true},
+      );
+      await pumpScreen(tester, const DailyQuestionsPage(), state: state);
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.reviewWaitingNoLanguages), findsOneWidget);
+      expect(find.text(l10n.reviewWaitingChoose), findsOneWidget);
+
+      // Chosen, its questions come without the page being opened again.
+      state.settings.reviewLanguages = const <String>{'te'};
+      await tester.pumpAndSettle();
+      expect(find.text(l10n.reviewWaitingNoLanguages), findsNothing);
+      expect(find.text(l10n.reviewQuestionYes), findsOneWidget);
+    });
+
+    testWidgets('a No waits for a reason or a line of why', (tester) async {
+      final state = await open(tester);
+      final l10n = l10nOf(tester);
+      await tester.tap(find.text(l10n.reviewQuestionNo));
+      await tester.pumpAndSettle();
+      FilledButton save() => tester.widget<FilledButton>(
+        find.widgetWithText(FilledButton, l10n.reviewQuestionSave),
+      );
+      expect(save().onPressed, isNull);
+      await tester.enterText(find.byType(TextField), 'nobody says this');
+      await tester.pumpAndSettle();
+      expect(save().onPressed, isNotNull);
+      await tester.tap(find.text(l10n.reviewQuestionSave));
+      await tester.pumpAndSettle();
+      expect(
+        state.reviewing.questions.answers['$alikeCard|meaning']!.why,
+        'nobody says this',
       );
     });
 

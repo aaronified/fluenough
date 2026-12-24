@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
@@ -99,15 +101,21 @@ class _Cards extends StatelessWidget {
             if (news.more > 0)
               TextButton(
                 style: AppButtonStyles.secondary(context),
-                onPressed: () =>
-                    AppNavigator.openAchievements(context, language: language),
+                onPressed: () => AppNavigator.openAchievements(
+                  context,
+                  language: language,
+                  badge: news.fresh[shown.length].def.id,
+                ),
                 child: Text(l10n.achvMore('${news.more}')),
               ),
             if (shown.isNotEmpty)
               TextButton(
                 style: AppButtonStyles.secondary(context),
-                onPressed: () =>
-                    AppNavigator.openAchievements(context, language: language),
+                onPressed: () => AppNavigator.openAchievements(
+                  context,
+                  language: language,
+                  badge: shown.first.def.id,
+                ),
                 child: Text(l10n.achvSeeOnProgress),
               ),
           ],
@@ -215,13 +223,22 @@ class _PastCard extends StatelessWidget {
             ],
           ),
           Text(
-            l10n.achvPastFound(news.past.length),
+            l10n.achvPastNamed(
+              <String>[
+                for (final result in news.past.take(kPastNamed))
+                  result.def.fullName(l10n),
+              ].join(', '),
+              math.max(0, news.past.length - kPastNamed),
+            ),
             style: theme.textTheme.bodyLarge,
           ),
           FilledButton.tonal(
             style: AppButtonStyles.secondary(context),
-            onPressed: () =>
-                AppNavigator.openAchievements(context, language: language),
+            onPressed: () => AppNavigator.openAchievements(
+              context,
+              language: language,
+              badge: news.past.first.def.id,
+            ),
             child: Text(l10n.achvSeeThem),
           ),
         ],
@@ -232,6 +249,9 @@ class _PastCard extends StatelessWidget {
 
 /// How many badges the past-reviews card draws in its row.
 const int kPastShown = 6;
+
+/// How many of them it names, before "and N more".
+const int kPastNamed = 3;
 
 /// Fades its child in over 0.2 s; nothing moves under reduced motion.
 class _FadeIn extends StatelessWidget {

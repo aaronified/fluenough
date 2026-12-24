@@ -561,4 +561,80 @@ void main() {
       expect(V3Result.of(run).of(PlacementSkill.read)!.placed, isTrue);
     });
   });
+
+  group('a learner who cannot read the script, with nothing to hear '
+      '(#2420)', () {
+    late PlacementLanguageData data;
+    late ItemBank bank;
+    setUpAll(() {
+      data = hindustaniWithScript();
+      bank = ItemBank.build(data);
+    });
+
+    test('is asked with the romanisation beside the words, and placed by '
+        'what they know', () {
+      final run = V3Run(
+        data: data,
+        skills: const <PlacementSkill>{
+          PlacementSkill.read,
+          PlacementSkill.write,
+        },
+        audio: false,
+        recogniser: false,
+        seed: 4,
+        scriptStart: V3ScriptStart.ask,
+        items: bank.items,
+      );
+      var words = 0;
+      var guard = 0;
+      while (!run.finished && guard++ < 100) {
+        if (run.atCheckpoint) {
+          run.stop();
+          continue;
+        }
+        final q = run.question!;
+        if (!q.script) {
+          words++;
+          // Nothing is asked in the script alone.
+          expect(
+            (q.reading ?? '').isNotEmpty ||
+                q.optionReadings.length == q.options.length &&
+                    q.options.isNotEmpty ||
+                q.acceptsReading,
+            isTrue,
+            reason: q.id,
+          );
+          expect(q.mode, isNot(V3Mode.tiles));
+          expect(q.mode, isNot(V3Mode.gap));
+        }
+        if (q.acceptsReading && q.item!.deck <= 40) {
+          // Typed in Latin letters.
+          run.answerTyped(q.item!.answerTiles.first);
+        } else {
+          answerV3(run, 40, readsScript: false);
+        }
+      }
+      expect(words, greaterThan(0));
+      final result = V3Result.of(run);
+      final read = result.of(PlacementSkill.read)!;
+      expect(read.placed, isTrue);
+      expect(read.startUnit, greaterThan(0));
+    });
+
+    test('romanisation is taken only where the run gives it', () {
+      final item = RegItem(
+        id: 'x:F7',
+        format: 'F7',
+        cardId: 'x',
+        deck: 0,
+        prompt: 'house',
+        accepted: const <String>['घर'],
+        answerTiles: const <String>['ghar'],
+      );
+      expect(gradeTyped(item, 'ghar').name, 'wrong');
+      expect(gradeTyped(item, 'ghar', romanised: true).name, 'right');
+      expect(gradeTyped(item, 'ghor', romanised: true).name, 'wrong');
+      expect(V3Run.questionOf(item).acceptsReading, isFalse);
+    });
+  });
 }

@@ -31,6 +31,7 @@ import '../core/notes/note_rotation.dart';
 import '../core/numbers/number_practice.dart';
 import '../core/scheduling/picture_choice.dart';
 import '../core/scheduling/placed_review.dart';
+import '../core/scheduling/placement_withdrawal.dart' show momentOf;
 import '../core/scheduling/daily_budget.dart';
 import '../core/scheduling/daily_timer.dart';
 import '../core/scheduling/script_split.dart';
@@ -273,6 +274,7 @@ class AppState extends ChangeNotifier {
        placementBanks = PlacementBanks(store: bankStore, runner: bankRunner),
        _profiles = List<Profile>.of(profiles),
        _currentProfileId = currentProfileId ?? profiles.first.id {
+    _day = dateOnly(now());
     homeWidget = HomeWidgetService(
       gateway: homeWidgetGateway,
       available: () => features.isAvailable(Feature.homeWidget),
@@ -871,6 +873,21 @@ class AppState extends ChangeNotifier {
     return value;
   }
 
+  /// The day the screens were last told of.
+  late DateTime _day;
+
+  /// Tells the screens once the calendar day has changed, for an app left
+  /// open past midnight or opened again the next day: the date, the ring,
+  /// the streak and what is due are the new day's (#2408). Nothing happens
+  /// while it is still the same day.
+  void checkDay() {
+    final today = dateOnly(now());
+    if (_disposed || today == _day) return;
+    _day = today;
+    _derived.clear();
+    _notifyKeepingStructure();
+  }
+
   final Map<String, (Object, Object?)> _courseMemo =
       <String, (Object, Object?)>{};
 
@@ -1315,7 +1332,7 @@ class AppState extends ChangeNotifier {
     }
     final list = List<DeckEntry>.unmodifiable(<DeckEntry>[
       for (final entry in <DeckEntry>[...decks, ...addedHiddenDecks])
-        if (!_cultureOff(entry)) entry,
+        if (!isSwitchedOff(entry)) entry,
       ...worksDecks,
     ]);
     _drillDecksMemo = (view, _settingsVersion, _structureVersion, list);
@@ -1325,8 +1342,8 @@ class AppState extends ChangeNotifier {
   (Catalog, int, int, List<DeckEntry>)? _drillDecksMemo;
 
   /// Whether [entry] is a culture or proverbs deck while culture items are
-  /// off for its language.
-  bool _cultureOff(DeckEntry entry) =>
+  /// off for its language: the path leaves it out of its counts (#2398).
+  bool isSwitchedOff(DeckEntry entry) =>
       !settings.cultureFor(entry.language.code).items &&
       cultureGenres.contains(entry.deck.genre);
 
@@ -1725,8 +1742,12 @@ class AppState extends ChangeNotifier {
   bool get canAddDecks => deckCatalog.added != null;
 
   /// What adding [text], the file [fileName], as a deck would do (#22).
-  DeckCheck checkDeck(String text, String fileName) =>
-      checkAddedDeck(text, fileName: fileName, decks: decks);
+  DeckCheck checkDeck(String text, String fileName) => checkAddedDeck(
+    text,
+    fileName: fileName,
+    decks: decks,
+    refsFrom: _catalog.decks.followedBy(_catalog.hidden),
+  );
 
   /// Keeps [text], the file of [deck], with the decks added before,
   /// replacing one with its id, and reads the catalog again. The path puts
@@ -3057,7 +3078,8 @@ class AppState extends ChangeNotifier {
         (learned.contains(key.cardId) ||
             (byLog.isNotEmpty && byLog.contains(languageOfId(key.cardId)))) &&
         modes.contains(key.mode) &&
-        !leeches.isSetAside(key);
+        !leeches.isSetAside(key) &&
+        !_restsAsPlaced(key);
   }
 
   /// The languages the profile learns that are on the phone and whose units
@@ -3088,7 +3110,8 @@ class AppState extends ChangeNotifier {
       counts: (key) =>
           languageOfId(key.cardId) == language &&
           modes.contains(key.mode) &&
-          !leeches.isSetAside(key),
+          !leeches.isSetAside(key) &&
+          !_restsAsPlaced(key),
     );
     return due.first > 0;
   }
@@ -3225,10 +3248,13 @@ class AppState extends ChangeNotifier {
       cache.queues.clear();
       cache.stamp = stamp;
     }
-    return cache.queues.putIfAbsent(key, () {
-      sessionBuilds[scope!] = (sessionBuilds[scope] ?? 0) + 1;
-      return _buildSession(request, ignorePauses: ignorePauses);
-    });
+    final kept = cache.queues[key];
+    if (kept != null) return kept;
+    sessionBuilds[scope] = (sessionBuilds[scope] ?? 0) + 1;
+    // Building a skill's tile may ask for the day's queue, so the map is not
+    // held open meanwhile.
+    final queue = _buildSession(request, ignorePauses: ignorePauses);
+    return cache.queues[key] = queue;
   }
 
   /// Whether the language [request] draws on is on the phone and not read
@@ -3584,7 +3610,8 @@ class AppState extends ChangeNotifier {
 
   /// Words first drilled today, counted from the log once and then from
   /// the answers added since, so an answer costs one event and not the
-  /// whole log. [now] is the clock.
+  /// whole log. A word placement credited today was not taught, so it is not
+  /// one of them (#2411). [now] is the clock.
   int newWordsToday(DateTime now) {
     final today = dateOnly(now);
     final log = progress.log;
@@ -3596,11 +3623,19 @@ class AppState extends ChangeNotifier {
       final e = log[i];
       // A word tried and not learned yet is no new word (Plan-Learned-Rule).
       if (e.attempt) continue;
+      final pair = (e.cardId, e.mode);
+      if (e.hasCreditShape) {
+        at.creditedPairs[pair] = momentOf(e.at);
+      } else if (e.at.isBefore(today)) {
+        at.answeredEarlier.add(pair);
+      } else if (isSameDay(e.at, now)) {
+        at.answeredToday.add(pair);
+      }
       if (e.at.isBefore(today)) {
         at.earlier.add(e.cardId);
         at.earlierPairs.add((e.cardId, e.mode));
       } else if (isSameDay(e.at, now)) {
-        at.todays.add(e.cardId);
+        (e.hasCreditShape ? at.credited : at.todays).add(e.cardId);
         at.todaysPairs.putIfAbsent((
           e.cardId,
           e.mode,
@@ -3614,7 +3649,19 @@ class AppState extends ChangeNotifier {
       }
     }
     at.read = log.length;
-    return at.todays.where((id) => !at!.earlier.contains(id)).length;
+    return at.todays
+        .where((id) => !at!.earlier.contains(id) && !at.credited.contains(id))
+        .length;
+  }
+
+  /// Of [newWordsToday], the letters: the cards of script decks, which Today
+  /// counts apart from words (#2480).
+  int newLettersToday(DateTime now) {
+    newWordsToday(now);
+    final at = _newWordsAt!;
+    return at.todaysScript.keys
+        .where((id) => !at.earlier.contains(id) && !at.credited.contains(id))
+        .length;
   }
 
   /// Script words first drilled today (a card of a script deck), for the
@@ -3655,6 +3702,20 @@ class AppState extends ChangeNotifier {
   }
 
   _NewWords? _newWordsAt;
+
+  /// Whether today's answer to the pair was the spot check of its credit: the
+  /// first answer since placement credited it. Read from the log, as the
+  /// pair's state no longer says so once it is answered (#2414).
+  bool _wasSpotCheckedToday(String cardId, DrillMode mode) {
+    newWordsToday(now());
+    final at = _newWordsAt!;
+    final pair = (cardId, mode);
+    final credited = at.creditedPairs[pair];
+    return credited != null &&
+        at.answeredToday.contains(pair) &&
+        !at.answeredEarlier.contains(pair) &&
+        settings.placedAtOf(languageOfId(cardId)).contains(credited);
+  }
 
   SessionQueue _buildSession(
     DrillRequest request, {
@@ -3747,6 +3808,19 @@ class AppState extends ChangeNotifier {
         !request.revise &&
         !request.lesson &&
         !request.numbers;
+    // A tile of Today: one skill's share of the day. It holds the spot checks
+    // the day picked and no others, and a placed word's skill never asked is
+    // not waiting: the day introduces a few at a time (#2413).
+    final tile = fromToday && (named != null || scope == ScriptScope.only);
+    final daySpots = tile && _hasPlacedWords
+        ? <(String, DrillMode)>{
+            for (final item in buildSession(
+              DrillRequest.today(language: language),
+              ignorePauses: ignorePauses,
+            ).due)
+              (item.card.id, item.mode),
+          }
+        : null;
     SessionQueue queueOf(
       List<Card> cards, {
       required int newCardLimit,
@@ -3778,6 +3852,12 @@ class AppState extends ChangeNotifier {
       // only in Today: from a deck page the learner can revise or practise
       // placed words, whatever the choice.
       placedOf: fromToday ? placedReviewOf : null,
+      spotChecked: fromToday && _hasPlacedWords
+          ? (card, mode) => _wasSpotCheckedToday(card.id, mode)
+          : null,
+      daySpots: daySpots == null
+          ? null
+          : (card, mode) => daySpots.contains((card.id, mode)),
       modes: modes,
       canIntroduce: canIntroduce,
       siblingsOf: siblingsOf,
@@ -3786,7 +3866,11 @@ class AppState extends ChangeNotifier {
     final queue = queueOf(
       cards,
       newCardLimit: newLimit,
-      canIntroduce: request.untaught ? null : isTaught,
+      canIntroduce: request.untaught
+          ? null
+          : tile
+          ? (card) => isTaught(card) && !_isPlacedCard(card)
+          : isTaught,
     );
     return request.newOnly ? queue.withoutDue() : queue;
   }
@@ -3833,15 +3917,50 @@ class AppState extends ChangeNotifier {
 
   /// How [card] is reviewed when its deck is placed (#761, #860): by its
   /// course's choice, [SettingsNotifier.placedReviewOf], whatever the card's
-  /// history, as placement is by deck. Null for a card of a deck that is not
-  /// placed, and for a course set to Keep reviewing, whose placed words are
+  /// history, as placement is by deck. A pair placement credited in a deck
+  /// that is not placed, because another skill was found lower, follows the
+  /// choice too, until the learner answers it (#2414). Null for any other
+  /// card, and for a course set to Keep reviewing, whose placed words are
   /// reviewed as any are.
   PlacedReview? placedReviewOf(Card card, DrillMode mode) {
     final entry = deckById(card.deckId);
-    if (entry == null || !isPlaced(entry)) return null;
+    if (entry == null) return null;
     final choice = settings.placedReviewOf(entry.language.code);
-    return choice == PlacedReview.keepReviewing ? null : choice;
+    if (choice == PlacedReview.keepReviewing) return null;
+    return isPlaced(entry) || _isCredited(card.id, mode) ? choice : null;
   }
+
+  /// Whether the pair still stands as placement credited it: its one review
+  /// is the credit, which the learner has not answered since.
+  bool _isCredited(String cardId, DrillMode mode) {
+    final moments = settings.placedAtOf(languageOfId(cardId));
+    if (moments.isEmpty) return false;
+    final state = progress.stateOf(cardId, mode);
+    return state != null &&
+        isPlacementOnly(state) &&
+        moments.contains(momentOf(state.lastReviewAt));
+  }
+
+  /// Whether placement found [card] known: its deck is placed, or one of its
+  /// skills still stands as credited.
+  bool _isPlacedCard(Card card) {
+    final entry = deckById(card.deckId);
+    return (entry != null && isPlaced(entry)) ||
+        DrillMode.drills.any((mode) => _isCredited(card.id, mode));
+  }
+
+  /// Whether a credited pair rests by its course's choice, so that no count
+  /// of reviews to come takes it for one: never reviewed, or spot-checked a
+  /// few a day ([kSpotChecksPerDay]).
+  bool _restsAsPlaced(ProgressKey key) =>
+      settings.placedReviewOf(languageOfId(key.cardId)) !=
+          PlacedReview.keepReviewing &&
+      _isCredited(key.cardId, key.mode);
+
+  /// Whether any course has placed words.
+  bool get _hasPlacedWords =>
+      settings.placedDecks.isNotEmpty ||
+      languages.any((l) => settings.placedAtOf(l.code).isNotEmpty);
 
   /// Whether answering [item] writes no review (#761): a pair placement
   /// credited in a course set to Set in stone, which the learner can still
@@ -3899,7 +4018,7 @@ class AppState extends ChangeNotifier {
   /// may teach is taught. A closed sentence does not count.
   bool _isTaughtOut(DeckEntry entry) =>
       isPlaced(entry) ||
-      _cultureOff(entry) ||
+      isSwitchedOff(entry) ||
       !canDrill(entry) ||
       notStudiedOpenIn(entry) == 0;
 
@@ -3910,7 +4029,7 @@ class AppState extends ChangeNotifier {
     ('isFinished', entry.id),
     () =>
         isPlaced(entry) ||
-        _cultureOff(entry) ||
+        isSwitchedOff(entry) ||
         !canDrill(entry) ||
         // A unit none of whose cards can be learned yet is never done: only
         // one the learner has begun is (it just never holds the path back,
@@ -4570,8 +4689,14 @@ class AppState extends ChangeNotifier {
     if (_timesRead == 0 && log.isNotEmpty) _timesFirst = log.first;
     for (var i = _timesRead; i < log.length; i++) {
       final e = log[i];
-      if (e.isView) continue;
-      final time = StudyHours.capped(e.elapsed);
+      // Placement's credit took the learner no time, so it says nothing of
+      // their pace.
+      if (e.isView || e.hasCreditShape) continue;
+      // Whole milliseconds, as the log is stored: the day must not lose a
+      // minute when it is read again after a restart (#2404).
+      final time = Duration(
+        milliseconds: StudyHours.capped(e.elapsed).inMilliseconds,
+      );
       final day = dateOnly(e.at);
       for (final key in <String?>{Abilities.languageOf(e.cardId), null}) {
         final tally = _answerTimes.putIfAbsent(key, _AnswerTimes.new);
@@ -4590,9 +4715,10 @@ class AppState extends ChangeNotifier {
   double secondsPerCardIn(String? language) =>
       _timesIn(language, now()).secondsPerCard;
 
-  /// The time spent today on [language]: answers and teach cards.
-  Duration dailySpent(String language) {
-    final at = now();
+  /// The time spent on [language] today, or on the day of [on]: answers,
+  /// teach cards and the session's clock.
+  Duration dailySpent(String language, {DateTime? on}) {
+    final at = on ?? now();
     return _timesIn(language, at).spent +
         settings.teachTimeOn(at, language: language) +
         settings.clockTimeOn(at, language: language);
@@ -4604,6 +4730,7 @@ class AppState extends ChangeNotifier {
   SessionResult dailyResult(String language) {
     final at = now();
     final today = dateOnly(at);
+    final decks = decksOf(language);
     final answers = <SessionAnswer>[
       for (final e in progress.log.practised)
         if (!e.at.isBefore(today) && Abilities.languageOf(e.cardId) == language)
@@ -4618,8 +4745,14 @@ class AppState extends ChangeNotifier {
       startedAt: today,
       endedAt: at,
       language: language,
+      dayDone: decks.isNotEmpty && dailyPlanFor(decks.first.language).done,
     );
   }
+
+  /// Whether [language]'s course has anything to teach this learner: a
+  /// sign language learned without SignWriting has no unit at all (#2406).
+  bool hasLessons(String language) =>
+      courseUnits(language).any((unit) => unit.any((e) => e.cards.isNotEmpty));
 
   /// What the daily planner is given for [language], and plans: the same
   /// for Today ([dailyPlanFor]) and for the session ([nextDailyRound]), so
@@ -4628,6 +4761,7 @@ class AppState extends ChangeNotifier {
     String language, {
     required Duration left,
     required int due,
+    required int backlog,
     required int closest,
     required int fresh,
     required DateTime at,
@@ -4644,7 +4778,7 @@ class AppState extends ChangeNotifier {
       secondsPerCard: times.secondsPerCard,
     );
     final plan = whole ? DailyPlanner.whole : DailyPlanner.next;
-    // [due] is the reviews really due, which alone make a backlog; [paced]
+    // [due] is the reviews really due, of which [backlog] can pile up; [paced]
     // are the new skills of taught words the day introduces (they are
     // reviewed like the rest but never counted as waiting).
     return plan(
@@ -4655,7 +4789,7 @@ class AppState extends ChangeNotifier {
       secondsPerReview: times.secondsPerCard,
       secondsPerTeach: DailyBudget.secondsPerTeach(teach.time, teach.cards),
       taughtSoFar: taught,
-      catchingUp: DailyBudget.isCatchingUp(due, dayCards),
+      catchingUp: DailyBudget.isCatchingUp(backlog, dayCards),
       catchUpNew: scriptFresh,
       cap: cap,
     );
@@ -4701,6 +4835,9 @@ class AppState extends ChangeNotifier {
         if (item.state != null &&
             !item.state!.isDue(at) &&
             item.state!.lastReviewAt.isBefore(today) &&
+            // A placed word is never a filler: it is never reviewed, or
+            // spot-checked a few a day (#2414).
+            placedReviewOf(item.card, item.mode) == null &&
             (!keepGoing ||
                 DailyBudget.canPullForward(
                   item.state!,
@@ -4713,8 +4850,19 @@ class AppState extends ChangeNotifier {
             !asked.contains(item.card.id))
           item,
     ]..sort((a, b) => a.state!.dueAt.compareTo(b.state!.dueAt));
-    return _DailyPools(due: due, closest: closest, fresh: fresh);
+    return _DailyPools(
+      due: due,
+      closest: closest,
+      fresh: fresh,
+      // Spot checks are no backlog, however many a day has (#2414).
+      backlog: due.where((item) => !_isSpotCheck(item)).length,
+    );
   }
+
+  /// Whether [item] is due only as a spot check of a placed word.
+  bool _isSpotCheck(SessionItem item) =>
+      placedReviewOf(item.card, item.mode) == PlacedReview.spotCheck &&
+      isPlacedKnown(item.state!);
 
   /// [items] in the course's path order (the unit their deck is in), then
   /// in the order given: so that the first deck listed does not take every
@@ -4790,12 +4938,10 @@ class AppState extends ChangeNotifier {
     final minutes = max(DailyBudget.minMinutes, goal + extra);
     final times = _timesIn(code, at);
     // Teach cards are timed like answers (#886), in the settings.
-    final spent =
-        times.spent +
-        settings.teachTimeOn(at, language: code) +
-        settings.clockTimeOn(at, language: code);
-    final left = minutes * 60 - spent.inSeconds;
-    // With the budget spent, the split is what "Keep going" would buy, from
+    final spent = dailySpent(code, on: at);
+    final finished = settings.isDayFinished(code, at, minutes);
+    final left = finished ? 0 : minutes * 60 - spent.inSeconds;
+    // With the day done, the split is what "Keep going" would buy, from
     // the pools and under the caps Keep going serves by (#1010).
     final going = left <= 0;
     final pools = _dailyPools(code, at, const <String>{}, keepGoing: going);
@@ -4808,7 +4954,7 @@ class AppState extends ChangeNotifier {
       code,
       at,
       pools.fresh,
-      due: pools.due.length,
+      due: pools.backlog,
       spent: newPairsToday(at, code),
     );
     final round = _planDaily(
@@ -4817,6 +4963,7 @@ class AppState extends ChangeNotifier {
           ? Duration(seconds: left)
           : const Duration(minutes: DailyBudget.stepMinutes),
       due: pools.due.length,
+      backlog: pools.backlog,
       closest: pools.closest.length,
       fresh: fresh,
       at: at,
@@ -4828,10 +4975,7 @@ class AppState extends ChangeNotifier {
       whole: true,
       taught: going ? newWordsToday(at) : 0,
       cap: going
-          ? DailyBudget.keepGoingNewCap(
-              due: pools.due.length,
-              dayCards: dayCards,
-            )
+          ? DailyBudget.keepGoingNewCap(due: pools.backlog, dayCards: dayCards)
           : DailyPlanner.newCap,
     );
     final teach = settings.teachTimeTotal(language: code);
@@ -4843,11 +4987,13 @@ class AppState extends ChangeNotifier {
       secondsPerCard: times.secondsPerCard,
       secondsPerTeach: DailyBudget.secondsPerTeach(teach.time, teach.cards),
       due: pools.due.length,
+      finished: finished,
+      hasLessons: hasLessons(code),
       newAvailable: min(dailyNewCap, fresh),
       split: DailySplit(
         reviews: round.reviews + round.fillers,
         newWords: round.newWords,
-        catchingUp: DailyBudget.isCatchingUp(pools.due.length, dayCards),
+        catchingUp: DailyBudget.isCatchingUp(pools.backlog, dayCards),
       ),
     );
   }
@@ -4882,7 +5028,7 @@ class AppState extends ChangeNotifier {
     final left = Duration(minutes: plan.minutes) - plan.spent;
     // The budget is spent, or Keep going was asked for: this stretch is
     // shown as the time taken (#1009).
-    final going = keepGoing || left <= Duration.zero;
+    final going = keepGoing || plan.finished || left <= Duration.zero;
     return DailyRun(
       language: language,
       clock: DailyCountdown(
@@ -4891,6 +5037,7 @@ class AppState extends ChangeNotifier {
         countsUp: going,
       ),
       spentAtStart: plan.spent,
+      dayMinutes: plan.minutes,
       keepGoing: going,
       taughtBefore: newWordsToday(now()),
       pairsBefore: newPairsToday(now(), language),
@@ -4948,7 +5095,7 @@ class AppState extends ChangeNotifier {
       language,
       at,
       pools.fresh,
-      due: due.length,
+      due: pools.backlog,
       spent: max(newPairsToday(at, language), run.pairsBefore + run.pairs),
     );
     // Keep going teaches against the whole day's taught total, not just this
@@ -4958,7 +5105,7 @@ class AppState extends ChangeNotifier {
       secondsPerCard: _timesIn(language, at).secondsPerCard,
     );
     final cap = going
-        ? DailyBudget.keepGoingNewCap(due: due.length, dayCards: dayCards)
+        ? DailyBudget.keepGoingNewCap(due: pools.backlog, dayCards: dayCards)
         : DailyPlanner.newCap;
     final taughtSoFar = going
         ? max(newWordsToday(at), run.taughtBefore + run.taught)
@@ -4968,6 +5115,7 @@ class AppState extends ChangeNotifier {
         language,
         left: run.clock.remainingAt(at),
         due: due.length,
+        backlog: pools.backlog,
         closest: closest.length,
         fresh: fresh,
         at: at,
@@ -4998,7 +5146,7 @@ class AppState extends ChangeNotifier {
           fillers: older,
           exclude: run.asked,
           // Catching up, only the script yet to be read is taught.
-          scriptOnly: DailyBudget.isCatchingUp(due.length, dayCards),
+          scriptOnly: DailyBudget.isCatchingUp(pools.backlog, dayCards),
         );
         if (learning.isEmpty) {
           // Nothing to teach after all: plan again without new words.
@@ -5270,7 +5418,7 @@ class AppState extends ChangeNotifier {
                 if (unit.first.language.code == language)
                   <DeckEntry>[
                     for (final entry in unit)
-                      if (!_cultureOff(entry)) entry,
+                      if (!isSwitchedOff(entry)) entry,
                   ],
             ]),
             // The questions of completed works come after the path's own
@@ -5335,6 +5483,8 @@ class AppState extends ChangeNotifier {
         tags: request.tags,
       ))
         if (!exclude.contains(card.id) &&
+            (request.passage == null ||
+                card is QuestionCard && card.passage.id == request.passage) &&
             (!scriptOnly || scripts.contains(card.deckId)))
           card,
     ];
@@ -5734,14 +5884,28 @@ class AppState extends ChangeNotifier {
     );
   }
 
-  /// How many reviews are due in [entries] together, every skill on: what
-  /// the session for those decks holds due. Nothing is due where no card of
-  /// them has been drilled, so a deck or a unit never started builds no
-  /// session at all; the path asks this for every unit of a course.
+  /// How many reviews are due in [entries] together, decks of one language,
+  /// every skill on: the words of them the day would ask, so that the Decks
+  /// tab counts what Today does, a placed word by its course's choice
+  /// (#2412). Nothing is due where no card of them has been drilled, so a
+  /// deck or a unit never started builds no session at all; the path asks
+  /// this for every unit of a course.
   int dueInDecks(List<DeckEntry> entries) {
     if (!entries.any((entry) => entry.cards.any(isTaught))) return 0;
-    final ids = <String>{for (final entry in entries) entry.id};
-    return buildSession(DrillRequest(deckIds: ids)).due.length;
+    final language = entries.first.language.code;
+    // Kept with the clock, as the day's queue is: what is due changes with no
+    // answer given.
+    final due = keptFor<Set<String>>(language, 'dueToday', () {
+      final request = DrillRequest.today(language: language);
+      return <String>{
+        for (final item in buildSession(request).due) item.card.id,
+      };
+    });
+    return <String>{
+      for (final entry in entries)
+        for (final card in entry.cards)
+          if (due.contains(card.id)) card.id,
+    }.length;
   }
 
   /// A deck's due reviews, words not taught yet (ADR-0024), and cards
@@ -5949,10 +6113,15 @@ class _DailyPools {
     required this.due,
     required this.closest,
     required this.fresh,
+    required this.backlog,
   });
 
   /// Pairs really due, the most forgotten first.
   final List<SessionItem> due;
+
+  /// How many of [due] can be a backlog: all but the spot checks of placed
+  /// words.
+  final int backlog;
 
   /// Pairs not due, the closest to due first.
   final List<SessionItem> closest;
@@ -5970,11 +6139,22 @@ class _NewWords {
   final Set<String> earlier = <String>{};
   final Set<String> todays = <String>{};
 
+  /// The words placement credited today.
+  final Set<String> credited = <String>{};
+
   /// The `(card, skill)` pairs answered before today and those answered
   /// today, for [AppState.newPairsToday].
   final Set<(String, DrillMode)> earlierPairs = <(String, DrillMode)>{};
   final Map<(String, DrillMode), int> todaysPairs =
       <(String, DrillMode), int>{};
+
+  /// The pairs placement credited, each with the second it did, and those
+  /// answered by the learner before today and today, for the day's spot
+  /// checks.
+  final Map<(String, DrillMode), int> creditedPairs =
+      <(String, DrillMode), int>{};
+  final Set<(String, DrillMode)> answeredEarlier = <(String, DrillMode)>{};
+  final Set<(String, DrillMode)> answeredToday = <(String, DrillMode)>{};
 
   /// The cards of script decks answered today.
   final Map<String, int> todaysScript = <String, int>{};

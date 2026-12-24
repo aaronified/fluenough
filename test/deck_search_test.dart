@@ -8,6 +8,7 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/core/models/deck.dart' show DeckKind, LanguageInfo;
 import 'package:fluenough/core/models/reading.dart' show QuestionCard;
 import 'package:fluenough/core/search/query.dart';
+import 'package:fluenough/core/search/search_items.dart' show cardSearchFields;
 import 'package:fluenough/features/decks/course_card.dart' show CourseCard;
 import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/decks/unit_search.dart';
@@ -87,15 +88,25 @@ void main() {
       );
     });
 
-    test('a chip with no text lists everything it allows, units first', () {
+    test('kind:words with no text lists the words, one row each', () {
       final hits = find(
         '',
         chips: <SearchToken, String>{SearchToken.kind: 'words'},
       );
-      expect(hits.whereType<UnitHit>(), isNotEmpty);
       expect(hits.whereType<CardHit>().length, greaterThan(60));
+      expect(hits.every((h) => h is CardHit), isTrue);
+    });
+
+    test('another chip with no text lists all it allows, units first', () {
+      final theme = courseThemes(state, 'te').first.id;
+      final hits = find(
+        '',
+        chips: <SearchToken, String>{SearchToken.theme: theme},
+      );
+      expect(hits.whereType<UnitHit>(), isNotEmpty);
       final firstCard = hits.indexWhere((h) => h is CardHit);
-      expect(hits.take(firstCard).every((h) => h is! CardHit), isTrue);
+      expect(firstCard, greaterThan(0));
+      expect(hits.skip(firstCard).every((h) => h is! UnitHit), isTrue);
     });
 
     test('status: a fresh learner has every card not learnt', () {
@@ -140,9 +151,10 @@ void main() {
     });
 
     test('a query in another script is not searched; it is named', () {
-      expect(foreignScript('पानी', telugu.first), 'devanagari');
-      expect(foreignScript('ఎందుకు', telugu.first), isNull);
-      expect(foreignScript('water', telugu.first), isNull);
+      final scripts = courseScripts(state, telugu.first);
+      expect(foreignScript('पानी', scripts), 'devanagari');
+      expect(foreignScript('ఎందుకు', scripts), isNull);
+      expect(foreignScript('water', scripts), isNull);
       final outcome = runSearch(state, l10n, text: 'পানী', languages: telugu);
       expect(outcome.foreign, 'bengali');
       expect(outcome.hits, isEmpty);
@@ -156,6 +168,33 @@ void main() {
       expect(words.every((s) => s.text != 'nam'), isTrue);
       expect(searchSuggestions(state, l10n, 'qzxvbnm', telugu.first), isEmpty);
     });
+
+    test(
+      'several words are completed only as the course goes on with them',
+      () {
+        final words = <String>{
+          for (final entry in state.decksOf('te'))
+            for (final card in entry.cards)
+              ...cardSearchFields(card).map(searchForm),
+        };
+        final phrase = words.firstWhere(
+          (w) => RegExp(r'^[a-z]{3,} [a-z]{4,}$').hasMatch(w),
+        );
+        final typed = phrase.substring(0, phrase.length - 1);
+        final offered = searchSuggestions(state, l10n, typed, telugu.first);
+        expect(offered, isNotEmpty);
+        for (final s in offered) {
+          expect(
+            words.any((w) => w.contains(searchForm(s.text))) ||
+                state
+                    .decksOf('te')
+                    .any((e) => searchForm(e.deck.name) == searchForm(s.text)),
+            isTrue,
+            reason: s.text,
+          );
+        }
+      },
+    );
 
     group('the FTS5 index and the matcher alone', () {
       tearDown(() => searchIndexEnabled = true);
@@ -263,7 +302,16 @@ void main() {
     }
 
     Future<void> type(WidgetTester tester, String text) async {
-      await tester.enterText(find.byType(TextField), text);
+      final field = find.byType(TextField);
+      if (field.evaluate().isEmpty) {
+        // The path opens at the unit up next, the bar scrolled away: back up.
+        tester
+            .widget<CustomScrollView>(find.byType(CustomScrollView))
+            .controller!
+            .jumpTo(0);
+        await tester.pumpAndSettle();
+      }
+      await tester.enterText(field, text);
       await tester.pumpAndSettle();
     }
 
@@ -279,6 +327,57 @@ void main() {
         isEmpty,
       );
     });
+
+    testWidgets('Enter runs a token typed without a space after it', (
+      tester,
+    ) async {
+      usePhone(tester);
+      await pumpTelugu(tester);
+      await type(tester, 'kind:gra');
+      await tester.testTextInput.receiveAction(TextInputAction.search);
+      await tester.pumpAndSettle();
+      expect(find.widgetWithText(InputChip, 'kind: Grammar'), findsOneWidget);
+    });
+
+    testWidgets('Enter on a token with no such value says nothing is found', (
+      tester,
+    ) async {
+      usePhone(tester);
+      await pumpTelugu(tester);
+      await type(tester, 'year:qzx');
+      await tester.testTextInput.receiveAction(TextInputAction.search);
+      await tester.pumpAndSettle();
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.searchNothing('year:qzx')), findsOneWidget);
+      expect(find.byTooltip(l10n.decksSearchClear), findsOneWidget);
+    });
+
+    testWidgets(
+      'a filter picked from the menu leaves the cursor after its colon',
+      (tester) async {
+        usePhone(tester);
+        await pumpTelugu(tester);
+        tester
+            .widget<CustomScrollView>(find.byType(CustomScrollView))
+            .controller!
+            .jumpTo(0);
+        await tester.pumpAndSettle();
+        await tester.tap(find.byType(TextField));
+        await tester.pumpAndSettle();
+        await tester.tap(find.text('kind:'));
+        await tester.pumpAndSettle();
+        final value = tester
+            .widget<TextField>(find.byType(TextField))
+            .controller!
+            .value;
+        expect(value.text, 'kind:');
+        expect(value.selection, const TextSelection.collapsed(offset: 5));
+      },
+      variant: const TargetPlatformVariant(<TargetPlatform>{
+        TargetPlatform.android,
+        TargetPlatform.linux,
+      }),
+    );
 
     testWidgets('the end button clears the search, then closes it', (
       tester,

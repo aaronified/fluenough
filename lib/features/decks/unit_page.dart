@@ -43,6 +43,8 @@ import 'word_mastery.dart';
 import 'word_sheet.dart';
 import '../../ui/card_text_scale.dart';
 import '../../ui/widgets/ipa_line.dart';
+import '../../ui/widgets/whole_words.dart';
+import '../../ui/widgets/word_and_meaning.dart';
 
 /// A unit of a course's path (the owner's design): its level and number,
 /// its name and description, how many of its words and rules are known and
@@ -211,8 +213,7 @@ class _UnitPageState extends State<UnitPage> {
             if (!card.phrasebook) card,
         ];
         final large = isLargeText(context);
-        final ids = <String>{for (final e in decks) e.id};
-        final due = state.buildSession(DrillRequest(deckIds: ids)).due.length;
+        final due = state.dueInDecks(decks);
         // Learn is a lesson on the unit's words not learned yet, as a deck
         // page's is (#2390). With none it is the walkthrough, which shows
         // every card of the unit and records nothing: Relearn, once all are
@@ -314,14 +315,7 @@ class _UnitPageState extends State<UnitPage> {
               UnitTopicChips(language: language.code, decks: decks),
               UnitCultureCard(language: language.code, decks: decks),
               const SizedBox(height: 20),
-              _Tiles(
-                content: content,
-                words: words,
-                sentences: sentences,
-                answers: answers,
-                gate: gate,
-                state: state,
-              ),
+              _Tiles(content: content, counts: unitCounts(state, content)),
               if (content.phrasebook.isNotEmpty) ...<Widget>[
                 const SizedBox(height: 24),
                 _SectionHeading(title: l10n.unitSectionPhrasebook(++section)),
@@ -349,7 +343,9 @@ class _UnitPageState extends State<UnitPage> {
                 const SizedBox(height: 24),
                 _SectionHeading(
                   title: content.isScript
-                      ? l10n.unitSectionLetters(++section)
+                      ? content.isCharacters
+                            ? l10n.unitSectionCharacters(++section)
+                            : l10n.unitSectionLetters(++section)
                       : l10n.unitSectionWords(++section),
                   aside: l10n.unitKnownMeans((kKnownRecall * 100).round()),
                 ),
@@ -600,26 +596,13 @@ class _Header extends StatelessWidget {
   }
 }
 
-/// Words known, rules known and sentences open, each where the unit has
-/// some, abreast. A rule of a rules deck counts by its own answers, a
-/// grammar deck's table as one; a sentence is open once taught or once its
-/// words and rules are known ([Unlocks.isOffered]).
+/// Words learnt, rules known and sentences learnt, each where the unit has
+/// some, abreast: the count its tile on the path shows ([unitCounts]).
 class _Tiles extends StatelessWidget {
-  const _Tiles({
-    required this.content,
-    required this.words,
-    required this.sentences,
-    required this.answers,
-    required this.gate,
-    required this.state,
-  });
+  const _Tiles({required this.content, required this.counts});
 
   final UnitContent content;
-  final List<Card> words;
-  final List<Card> sentences;
-  final RecentAnswers answers;
-  final Unlocks gate;
-  final AppState state;
+  final UnitCounts counts;
 
   @override
   Widget build(BuildContext context) {
@@ -628,39 +611,25 @@ class _Tiles extends StatelessWidget {
       formatCount(context, count),
       formatCount(context, total),
     );
-    final known = words
-        .where((c) => answers.of(c.id).level == MasteryLevel.known)
-        .length;
-    var rulesTotal = 0;
-    var rulesKnown = 0;
-    for (final entry in content.rules) {
-      if (entry.deck.kind == DeckKind.rules && entry.deck.rules.isNotEmpty) {
-        for (final rule in entry.deck.rules) {
-          rulesTotal++;
-          if (gate.isRuleKnown(rule.id)) rulesKnown++;
-        }
-      } else {
-        rulesTotal++;
-        final standing = answers.ofAll(entry.cards.map((c) => c.id));
-        if (standing.level == MasteryLevel.known) rulesKnown++;
-      }
-    }
-    final open = sentences.where(gate.isOffered).length;
     final tiles = <Widget>[
-      if (words.isNotEmpty)
+      if (counts.words > 0)
         StatTile(
-          value: fraction(known, words.length),
-          label: content.isScript ? l10n.unitLettersKnown : l10n.unitWordsKnown,
+          value: fraction(counts.wordsLearnt, counts.words),
+          label: !content.isScript
+              ? l10n.unitWordsLearnt
+              : content.isCharacters
+              ? l10n.unitCharactersLearnt
+              : l10n.unitLettersLearnt,
         ),
-      if (rulesTotal > 0)
+      if (counts.rules > 0)
         StatTile(
-          value: fraction(rulesKnown, rulesTotal),
+          value: fraction(counts.rulesKnown, counts.rules),
           label: l10n.unitRulesKnown,
         ),
-      if (sentences.isNotEmpty)
+      if (counts.sentences > 0)
         StatTile(
-          value: fraction(open, sentences.length),
-          label: l10n.unitSentencesOpen,
+          value: fraction(counts.sentencesLearnt, counts.sentences),
+          label: l10n.unitSentencesLearnt,
         ),
     ];
     if (tiles.isEmpty) return const SizedBox.shrink();
@@ -761,18 +730,20 @@ class CardRow extends StatelessWidget {
       card.target,
       language: language,
       fontSize: sentence ? 17 : 20,
-      textAlign: TextAlign.start,
+      textAlign: listTextAlign(context),
       color: closed ? muted : null,
       card: card,
     );
     final meaning = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
-        Text(
-          card.native,
-          style: theme.textTheme.bodyMedium!.copyWith(
-            fontWeight: FontWeight.w700,
-            color: closed ? muted : null,
+        WholeWords(
+          child: Text(
+            card.native,
+            style: theme.textTheme.bodyMedium!.copyWith(
+              fontWeight: FontWeight.w700,
+              color: closed ? muted : null,
+            ),
           ),
         ),
         if (reading != null)
@@ -812,7 +783,7 @@ class CardRow extends StatelessWidget {
             child: Padding(
               padding: const EdgeInsetsDirectional.fromSTEB(16, 10, 12, 10),
               // A sentence takes the row's width over its meaning; a word
-              // sits beside it.
+              // sits beside it where both have room for their words.
               child: sentence
                   ? Row(
                       children: <Widget>[
@@ -832,24 +803,25 @@ class CardRow extends StatelessWidget {
                         ],
                       ],
                     )
-                  : Row(
-                      children: <Widget>[
-                        Expanded(flex: 4, child: target),
-                        const SizedBox(width: 10),
-                        Expanded(flex: 5, child: meaning),
-                        if (status != null) ...<Widget>[
-                          const SizedBox(width: 8),
-                          // A slot as wide for every row, so the meaning
-                          // column starts at the same x whatever the mark.
-                          ConstrainedBox(
-                            constraints: const BoxConstraints(minWidth: 96),
-                            child: Align(
-                              alignment: AlignmentDirectional.centerEnd,
-                              child: status,
+                  : WordAndMeaning(
+                      share: 4 / 9,
+                      gap: 10,
+                      centred: true,
+                      word: target,
+                      meaning: meaning,
+                      // A slot as wide for every row, so the meaning
+                      // column starts at the same x whatever the mark.
+                      status: status == null
+                          ? null
+                          : ConstrainedBox(
+                              constraints: const BoxConstraints(minWidth: 96),
+                              child: Align(
+                                alignment: AlignmentDirectional.centerEnd,
+                                widthFactor: 1,
+                                heightFactor: 1,
+                                child: status,
+                              ),
                             ),
-                          ),
-                        ],
-                      ],
                     ),
             ),
           ),
@@ -952,6 +924,40 @@ class _RuleCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// A table as wide as its columns need, moved sideways where the page is
+/// narrower, with a bar that says there is more of it (#2466).
+class _WideTable extends StatefulWidget {
+  const _WideTable({required this.child});
+
+  final Widget child;
+
+  @override
+  State<_WideTable> createState() => _WideTableState();
+}
+
+class _WideTableState extends State<_WideTable> {
+  final ScrollController _scroll = ScrollController();
+
+  @override
+  void dispose() {
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => Scrollbar(
+    controller: _scroll,
+    thumbVisibility: true,
+    child: SingleChildScrollView(
+      controller: _scroll,
+      scrollDirection: Axis.horizontal,
+      // Room for the bar under the last row.
+      padding: const EdgeInsets.only(bottom: 12),
+      child: widget.child,
+    ),
+  );
 }
 
 /// A rule's table: a row per word, a column per form, each cell its form
@@ -1067,8 +1073,7 @@ class _RuleTable extends StatelessWidget {
       );
     }
 
-    return SingleChildScrollView(
-      scrollDirection: Axis.horizontal,
+    return _WideTable(
       child: Table(
         defaultColumnWidth: const IntrinsicColumnWidth(),
         border: TableBorder(

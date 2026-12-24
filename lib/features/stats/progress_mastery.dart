@@ -27,7 +27,8 @@ class ProgressMastery {
   /// [log] (those of the languages counted), as of [at]. With [withSeries]
   /// the weekly snapshots are worked out now and [parts] are let go, so
   /// that the result holds plain data only and can cross from an isolate
-  /// (#857); without, they wait for [overTime].
+  /// (#857); without, they wait for [overTime]. [besideLog] and
+  /// [finishedDays] are the calendar's ([practiceWeek]).
   factory ProgressMastery.fromParts(
     List<MasteryPart> parts, {
     required List<ReviewEvent> log,
@@ -35,13 +36,20 @@ class ProgressMastery {
     Milestone? level,
     bool levelPlaced = false,
     bool withSeries = false,
+    Map<String, Duration> besideLog = const <String, Duration>{},
+    Set<String> finishedDays = const <String>{},
   }) {
     final result = ProgressMastery._(
       words: _words(parts),
       level: level,
       levelPlaced: levelPlaced,
       started: startedOn(log),
-      week: practiceWeek(log, now: at),
+      week: practiceWeek(
+        log,
+        now: at,
+        beside: besideLog,
+        finished: finishedDays,
+      ),
       now: _combine(parts, null),
       parts: parts,
       series: null,

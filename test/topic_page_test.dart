@@ -168,6 +168,23 @@ void main() {
       expect(find.text('libro'), findsOneWidget);
       expect(find.text(_l10n.topicNothingToDrill), findsNothing);
     });
+
+    testWidgets('lists the units that hold its decks and cards', (
+      tester,
+    ) async {
+      usePhone(tester);
+      await pumpScreen(tester, _page('zz-library'), state: state);
+      expect(find.text(_l10n.searchUnitsCount(2)), findsOneWidget);
+      expect(find.text('Unit 2: more'), findsOneWidget);
+      expect(find.text('Unit 3: last'), findsOneWidget);
+    });
+
+    testWidgets('leaves the units out when no unit has it', (tester) async {
+      usePhone(tester);
+      await pumpScreen(tester, _page('zz-letters'), state: state);
+      expect(find.text(_l10n.searchUnitsCount(0)), findsNothing);
+      expect(find.text(_l10n.topicUnits), findsNothing);
+    });
   });
 
   group('a topic that is not there', () {
