@@ -195,6 +195,9 @@ class _DeckDetailPageState extends State<DeckDetailPage> {
           tags: _tags,
         );
         final skills = deckSkills(entry, state.settings);
+        // A passage is learned through its questions, a lesson of its deck
+        // (ADR-0019).
+        final hasLesson = reading && state.lessonFor(learnRequest).isNotEmpty;
         final practiceCount = state
             .buildSession(DrillRequest.practice(entry.id, tags: _tags))
             .items
@@ -277,11 +280,16 @@ class _DeckDetailPageState extends State<DeckDetailPage> {
             onPractice: () => _practise(entry, skills),
             untaught: untaught,
             relearn: deckUntaught == 0 && words.isNotEmpty,
-            learnEnabled: words.isNotEmpty,
+            learnEnabled: reading ? hasLesson : words.isNotEmpty,
+            note: !reading || practiceCount > 0
+                ? null
+                : hasLesson
+                ? l10n.deckLearnPassageFirst
+                : l10n.topicNothingToDrill,
             // Learn runs the learn rule on the words in view not learned
             // yet; with none left to learn it is the walkthrough, a way to
             // look that records nothing.
-            onLearn: () => !reading && state.lessonFor(learnRequest).isNotEmpty
+            onLearn: () => state.lessonFor(learnRequest).isNotEmpty
                 ? AppNavigator.startDrill(context, learnRequest)
                 : AppNavigator.openWalkthrough(context, <String>[
                     entry.id,
@@ -546,6 +554,7 @@ class _ActionBar extends StatelessWidget {
     required this.relearn,
     required this.learnEnabled,
     required this.onLearn,
+    this.note,
   });
 
   final bool practiceEnabled;
@@ -558,6 +567,9 @@ class _ActionBar extends StatelessWidget {
 
   /// Learn and Relearn walk the words in view, card by card.
   final VoidCallback onLearn;
+
+  /// A line under the buttons saying what opens one that is off (#2490).
+  final String? note;
 
   @override
   Widget build(BuildContext context) {
@@ -579,22 +591,38 @@ class _ActionBar extends StatelessWidget {
         onPressed: learnEnabled ? onLearn : null,
       ),
     );
-    return BottomActions(
-      child: Row(
-        spacing: 12,
-        children: <Widget>[
-          Expanded(
-            flex: 2,
-            child: FilledButton.tonal(
-              style: style,
-              onPressed: practiceEnabled ? onPractice : null,
-              child: Text(l10n.deckPractice),
-            ),
+    final buttons = Row(
+      spacing: 12,
+      children: <Widget>[
+        Expanded(
+          flex: 2,
+          child: FilledButton.tonal(
+            style: style,
+            onPressed: practiceEnabled ? onPractice : null,
+            child: Text(l10n.deckPractice),
           ),
-          // Learn gets the larger share, so "Relearn" is never cut off at 1.4x.
-          Expanded(flex: 3, child: learn),
-        ],
-      ),
+        ),
+        // Learn gets the larger share, so "Relearn" is never cut off at 1.4x.
+        Expanded(flex: 3, child: learn),
+      ],
+    );
+    final line = note;
+    return BottomActions(
+      child: line == null
+          ? buttons
+          : Column(
+              mainAxisSize: MainAxisSize.min,
+              children: <Widget>[
+                buttons,
+                const SizedBox(height: 6),
+                Text(
+                  line,
+                  textAlign: TextAlign.center,
+                  style: Theme.of(context).textTheme.bodySmall!
+                      .copyWith(color: scheme.onSurfaceVariant),
+                ),
+              ],
+            ),
     );
   }
 }

@@ -114,6 +114,9 @@ Widget _topicRow(
         .where((id) => answers.of(id).level == MasteryLevel.known)
         .length;
   }
+  final units = resolved == null
+      ? 0
+      : topicUnits(resolved, topics.world).length;
   final percent = cards == 0 ? 0 : (known * 100 / cards).round();
   final title = topic.term == null
       ? topic.nameFor(spoken)
@@ -123,12 +126,18 @@ Widget _topicRow(
     title: title,
     lines: <Widget>[
       RowLine(
-        l10n.searchTopicSummary(
-          _languageName(l10n, state, language),
-          l10n.commonCardCount(cards),
-          l10n.searchUnitsCount(resolved?.units.length ?? 0),
-          l10n.searchDecksCount(resolved?.decks.length ?? 0),
-        ),
+        units == 0
+            ? l10n.searchTopicSummaryNoUnits(
+                _languageName(l10n, state, language),
+                l10n.commonCardCount(cards),
+                l10n.searchDecksCount(resolved?.decks.length ?? 0),
+              )
+            : l10n.searchTopicSummary(
+                _languageName(l10n, state, language),
+                l10n.commonCardCount(cards),
+                l10n.searchUnitsCount(units),
+                l10n.searchDecksCount(resolved?.decks.length ?? 0),
+              ),
       ),
       if (cards > 0) ...<Widget>[
         Padding(

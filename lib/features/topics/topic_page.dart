@@ -13,8 +13,10 @@ import '../../core/decks/topic_resolver.dart';
 import '../../core/feedback/content_report.dart';
 import '../../core/models/deck.dart' show LanguageInfo;
 import '../../core/models/topic.dart';
+import '../../core/models/card.dart';
 import '../../core/progress/recent_answers.dart'
     show MasteryLevel, RecentAnswers;
+import '../../core/progress/unlocks.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
@@ -29,6 +31,7 @@ import '../decks/unit_labels.dart';
 import '../decks/unit_page.dart' show CardRow;
 import '../decks/word_sheet.dart';
 import '../situations/situation_page.dart' show SituationRequest;
+import 'learn_first.dart';
 import 'topic_drill_sheet.dart';
 
 /// What opens a topic's page: the topic's id and its language's code.
@@ -143,6 +146,10 @@ class _TopicPageState extends State<TopicPage> {
       TopicKind.other => l10n.topicKindOther,
     };
     final summary = topic.summaryFor(spoken);
+    final units = topicUnits(resolved, topics.world);
+    final first = drillable == 0
+        ? state.firstToLearn(language, <Card>[for (final c in cards) c.card])
+        : const <Need>[];
     final shown = _allCards ? cards : cards.take(topicFirstCards).toList();
     return Scaffold(
       appBar: AppBar(
@@ -212,10 +219,11 @@ class _TopicPageState extends State<TopicPage> {
                       text: l10n.commonCardCount(every.length),
                       style: ResultTagStyle.kind,
                     ),
-                    ResultTag(
-                      text: l10n.searchUnitsCount(resolved.units.length),
-                      style: ResultTagStyle.kind,
-                    ),
+                    if (units.isNotEmpty)
+                      ResultTag(
+                        text: l10n.searchUnitsCount(units.length),
+                        style: ResultTagStyle.kind,
+                      ),
                   ],
                 ),
                 if (summary.isNotEmpty) ...<Widget>[
@@ -246,7 +254,7 @@ class _TopicPageState extends State<TopicPage> {
               ],
             ),
           ),
-          ..._units(context, state, resolved),
+          ..._units(context, state, units),
           ..._decks(context, state, resolved, every),
           ..._cards(
             context,
@@ -284,11 +292,15 @@ class _TopicPageState extends State<TopicPage> {
                     ),
               icon: const Icon(Icons.play_arrow),
               label: Text(
-                l10n.topicDrillCount(drillable),
+                drillable == 0
+                    ? l10n.topicDrill
+                    : l10n.topicDrillCount(drillable),
                 textAlign: TextAlign.center,
               ),
             ),
-            if (drillable == 0)
+            if (first.isNotEmpty)
+              LearnFirst(needs: first)
+            else if (drillable == 0)
               Padding(
                 padding: const EdgeInsetsDirectional.only(top: 6),
                 child: Text(
@@ -361,15 +373,11 @@ class _TopicPageState extends State<TopicPage> {
     ),
   );
 
-  List<Widget> _units(
-    BuildContext context,
-    AppState state,
-    ResolvedTopic resolved,
-  ) {
+  List<Widget> _units(BuildContext context, AppState state, List<int> units) {
     final l10n = AppLocalizations.of(context)!;
     final language = widget.request.language;
     final views = <PathUnitView>[
-      for (final i in resolved.units) ?pathUnitView(state, language, i),
+      for (final i in units) ?pathUnitView(state, language, i),
     ];
     if (views.isEmpty) return const <Widget>[];
     return <Widget>[

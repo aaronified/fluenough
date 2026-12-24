@@ -5473,6 +5473,8 @@ class AppState extends ChangeNotifier {
         tags: request.tags,
       ))
         if (!exclude.contains(card.id) &&
+            (request.passage == null ||
+                card is QuestionCard && card.passage.id == request.passage) &&
             (!scriptOnly || scripts.contains(card.deckId)))
           card,
     ];

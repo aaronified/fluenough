@@ -25,6 +25,7 @@ class DrillRequest {
     this.drillableOnly = false,
     this.keepGoing = false,
     this.title,
+    this.passage,
   });
 
   /// Today's review: every deck the current profile learns, in every skill
@@ -53,13 +54,16 @@ class DrillRequest {
   /// [deckId] from that deck, or with [deckIds] from those, a unit's, taught,
   /// checked and practised. With [tags], only
   /// words carrying one of them: a deck page's "+ Learn" as its tag chips
-  /// filter it.
+  /// filter it. With [passage], only the questions of that passage of a reading
+  /// deck.
   DrillRequest.lesson({
     required String language,
     String? deckId,
     Set<String>? deckIds,
     Set<String> tags = const <String>{},
+    String? passage,
   }) : this(
+         passage: passage,
          deckIds: deckId == null ? deckIds : <String>{deckId},
          lesson: true,
          language: language,
@@ -224,6 +228,10 @@ class DrillRequest {
 
   /// A lesson, in [language], from [deckIds] if given.
   final bool lesson;
+
+  /// The one passage of a reading deck a [lesson] is on, by its id; null for
+  /// the next one.
+  final String? passage;
 
   /// The day's mixed session in [language]: reviews, then new words, sized
   /// by the daily minutes ([AppState.nextDailyRound]).

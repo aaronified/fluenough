@@ -9,6 +9,7 @@ import 'package:fluenough/app/topics.dart';
 import 'package:fluenough/core/data/deck_parser.dart' show DeckParseException;
 import 'package:fluenough/core/data/topics.dart';
 import 'package:fluenough/core/decks/deck_index.dart';
+import 'package:fluenough/core/decks/topic_resolver.dart';
 import 'package:fluenough/core/models/level.dart';
 import 'package:fluenough/core/models/topic.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -155,6 +156,34 @@ topics:
         );
       },
     );
+
+    test('is about the units it names and those that hold its decks and '
+        'cards', () {
+      final read = Topics.of(
+        DeckCatalog.parseAll(<String, String>{
+          ...files,
+          'decks/zz/zz-topics.yaml': '''
+schema: 1
+kind: "topics"
+language: "zz"
+topics:
+  - id: "zz-both"
+    name: { en: "Both" }
+    decks: ["zz-culture-ejemplo"]
+    cards: ["zz-9001"]
+  - id: "zz-off-path"
+    name: { en: "Off the path" }
+    decks: ["zz-multiword-ejemplo"]
+''',
+        }),
+        'zz',
+      );
+      final both = read.byId('zz-both')!;
+      expect(topicUnits(both, read.world), <int>[0, 1]);
+      // A drill still takes only what the topic names, not the whole unit.
+      expect(topicDrillCards(both, read.world), isNot(contains('zz-9002')));
+      expect(topicUnits(read.byId('zz-off-path')!, read.world), isEmpty);
+    });
 
     test('has none for a language with no topics file', () {
       expect(Topics.of(catalog, 'yy').resolved, isEmpty);

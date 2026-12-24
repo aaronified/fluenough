@@ -199,6 +199,28 @@ List<ResolvedTopic> resolveTopics(Iterable<Topic> topics, TopicWorld world) {
   return <ResolvedTopic>[for (final t in all) resolveTopic(t, full)];
 }
 
+/// The path's units [resolved] is about, by index and in the path's order: the
+/// units it names, and those that hold a deck or a card it names. A topics file
+/// seldom names a unit, since its decks and cards say as much (#2451). For
+/// showing only: a drill takes the topic's own cards ([topicDrillCards]), not
+/// all the unit has.
+List<int> topicUnits(ResolvedTopic resolved, TopicWorld world) {
+  final found = <int>{
+    ...resolved.units,
+    for (final core in resolved.decks) world.unitIndex(core),
+  };
+  final cards = resolved.cards.toSet();
+  if (cards.isNotEmpty) {
+    for (final deck in world.decks) {
+      if (deck.cards.any((card) => cards.contains(card.id))) {
+        found.add(world.unitIndex(deck.coreId));
+      }
+    }
+  }
+  found.remove(-1);
+  return List<int>.unmodifiable(found.toList()..sort());
+}
+
 /// The ids of the cards a drill on [resolved] uses, in order and each once:
 /// the cards of its `decks`, its `cards`, and the cards of the decks of its
 /// `units`. A hidden deck's cards are used only when it was added. No level

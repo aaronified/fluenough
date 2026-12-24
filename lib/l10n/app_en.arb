@@ -16836,6 +16836,24 @@
       }
     }
   },
+  "searchTopicSummaryNoUnits": "{language} · {cards}, {decks}",
+  "@searchTopicSummaryNoUnits": {
+    "description": "A topic in the search results that no unit of the path teaches: its language, how many cards and how many decks.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Spanish"
+      },
+      "cards": {
+        "type": "String",
+        "example": "12 cards"
+      },
+      "decks": {
+        "type": "String",
+        "example": "1 deck"
+      }
+    }
+  },
   "searchTopicSummary": "{language} · {cards}, {units}, {decks}",
   "@searchTopicSummary": {
     "description": "Line under a topic result: its language and how many cards, units and decks it names.",
@@ -17153,6 +17171,30 @@
   "topicChoose": "Choose…",
   "@topicChoose": {
     "description": "Button under the drill button: opens the sheet that chooses how many cards and which skills."
+  },
+  "learnTheseFirst": "Learn these first: {words}",
+  "@learnTheseFirst": {
+    "description": "Under a button that is off: the words and rules to learn before it can be used, up to three, such as 'casa, agua'.",
+    "placeholders": {
+      "words": {
+        "type": "String",
+        "example": "casa, agua"
+      }
+    }
+  },
+  "learnFirstOpenUnit": "Go to unit {number}",
+  "@learnFirstOpenUnit": {
+    "description": "A text button under it that opens the unit of the path teaching the first of those words.",
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "example": "17"
+      }
+    }
+  },
+  "deckLearnPassageFirst": "Learn a passage first, then practise it here.",
+  "@deckLearnPassageFirst": {
+    "description": "Under a reading deck's buttons while Practice is off because none of its passages has been learned."
   },
   "topicNothingToDrill": "Nothing to drill here yet.",
   "@topicNothingToDrill": {

@@ -74,6 +74,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **The word you search for comes first.** Search opens on Words when what you typed is a word of the course, and its suggestions are phrases the course really has.
 - **Find by type works.** Tapping Topics, Situations, Culture or another type in search lists everything of that type, and typing then looks only there.
 - **Search filters behave.** Enter applies a filter, you can type right after picking one, years find culture decks too, and Words lists words.
+- **Topics show their units.** A topic now lists the units that teach it, and leaves the line out when there are none.
+- **Reading decks can be started.** Learn, or a tap on a passage, starts its questions.
+- **See what to learn first.** A topic you cannot drill yet names the words to learn first and links to their unit.
 - **Only filters that find something.** Search no longer offers kinds the course has nothing of, and marks books, films and songs that are still to come.
 
 ## [0.15.6] - 2026-12-13
