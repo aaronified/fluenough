@@ -6,6 +6,7 @@ import '../../app/item_search.dart';
 import '../../app/topics.dart';
 import '../../core/data/sections.dart' show DeckSections, nameIn;
 import '../../core/search/fuzzy.dart';
+import '../../core/search/query.dart' show SearchKind;
 import '../../core/search/search_items.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
@@ -95,7 +96,8 @@ class ResultTab {
 /// The tabs of a search (#1140): only the kinds that have results, the best
 /// match's first, the rest in the sections file's order. [items] are the
 /// results of every kind but plain words; [words] is how many plain words were
-/// found, with [wordsRank] their best rank.
+/// found, with [wordsRank] their best rank. With [wordsFirst], what was typed
+/// is a word of the course, and that word comes before anything named after it.
 List<ResultTab> resultTabs({
   required AppLocalizations l10n,
   required DeckSections sections,
@@ -103,6 +105,7 @@ List<ResultTab> resultTabs({
   required List<ItemResult> items,
   required int words,
   int wordsRank = 0,
+  bool wordsFirst = false,
 }) {
   final counts = <String, int>{};
   final best = <String, int>{};
@@ -129,6 +132,7 @@ List<ResultTab> resultTabs({
   for (final k in kinds) {
     if (best[k]! < best[first]!) first = k;
   }
+  if (wordsFirst && words > 0) first = ResultKind.cards;
   return <ResultTab>[
     for (final k in <String>[first, ...kinds.where((k) => k != first)])
       ResultTab(
@@ -155,9 +159,14 @@ class TypedSearchResults extends StatefulWidget {
     required this.query,
     required this.language,
     required this.onSearch,
+    this.type,
     this.extraTabs = const <ResultTab>[],
     this.extraContent,
   });
+
+  /// The one search kind to list, chosen under "Find by type" (#2445), or null
+  /// for every kind in tabs. With nothing typed, all of that kind is listed.
+  final String? type;
 
   /// Tabs of results of another part of the search (the culture list), added
   /// after the deck tabs in the same strip, and what a chosen one shows. With
@@ -199,7 +208,11 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
       _text = _typed;
       _exact = false;
       _profession = null;
+      // A tab chosen for one search is remembered for the next by the session,
+      // which gives way to a word found as typed.
+      _kind = null;
     }
+    if (widget.type != old.type) _profession = null;
   }
 
   @override
@@ -212,8 +225,6 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
     final language = widget.language;
     final spoken = spokenFor(context, state);
     final sections = state.catalogOf(language).sections;
@@ -224,6 +235,8 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
     final asTyped =
         (outcome.hits.isNotEmpty && !outcome.closeOnly) ||
         widget.extraTabs.isNotEmpty;
+    final type = widget.type;
+    if (type != null) return _ofType(context, state, type);
     var found = state.searchItems(language, text, exact: _exact || asTyped);
     final showClose =
         !_exact && !asTyped && (found.close || found.outcome.results.isEmpty);
@@ -249,6 +262,9 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
         if ((hit is CardHit || hit is EntryHit) && (closeWords || !hit.isClose))
           hit,
     ];
+    final query = searchWords(text).join(' ');
+    final wordAsTyped =
+        !showClose && wordHits.any((hit) => isWordOf(hit, query));
     final tabs = resultTabs(
       l10n: l10n,
       sections: sections,
@@ -260,12 +276,13 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
           ? 0
           : wordHits.first.rank -
                 (corrected == null ? 0 : 2 * MatchQuality.close.index),
+      wordsFirst: wordAsTyped,
     );
     final session = SearchSession.of(state);
     final shown = <ResultTab>[...tabs, ...widget.extraTabs];
     final selected = shown.any((t) => t.kind == _kind)
         ? _kind!
-        : shown.any((t) => t.kind == session.lastKind)
+        : !wordAsTyped && shown.any((t) => t.kind == session.lastKind)
         ? session.lastKind!
         : shown.isEmpty
         ? null
@@ -282,28 +299,7 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
           )
         else if (shown.isNotEmpty) ...<Widget>[
           if (showClose && tabs.isNotEmpty)
-            SliverToBoxAdapter(
-              child: Padding(
-                padding: const EdgeInsetsDirectional.only(start: 8, bottom: 8),
-                child: Wrap(
-                  crossAxisAlignment: WrapCrossAlignment.center,
-                  children: <Widget>[
-                    Text(
-                      corrected == null
-                          ? l10n.searchCloseMatches(text)
-                          : l10n.searchShowingResultsFor(corrected.text),
-                      style: theme.textTheme.bodyMedium!.copyWith(
-                        color: scheme.onSurfaceVariant,
-                      ),
-                    ),
-                    TextButton(
-                      onPressed: () => setState(() => _exact = true),
-                      child: Text(l10n.searchOnlyFor(text)),
-                    ),
-                  ],
-                ),
-              ),
-            ),
+            _closeLine(context, text, corrected),
           SliverToBoxAdapter(
             child: ResultTabStrip(
               key: ValueKey<String>(shown.map((t) => t.kind).join(',')),
@@ -340,6 +336,81 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
               ),
             ),
           ),
+      ],
+    );
+  }
+
+  /// The line over results that are not of what was typed: the word searched
+  /// for in its place, and a way back to the one typed.
+  Widget _closeLine(BuildContext context, String text, Correction? corrected) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    return SliverToBoxAdapter(
+      child: Padding(
+        padding: const EdgeInsetsDirectional.only(start: 8, bottom: 8),
+        child: Wrap(
+          crossAxisAlignment: WrapCrossAlignment.center,
+          children: <Widget>[
+            Text(
+              corrected == null
+                  ? l10n.searchCloseMatches(text)
+                  : l10n.searchShowingResultsFor(corrected.text),
+              style: theme.textTheme.bodyMedium!.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+              ),
+            ),
+            TextButton(
+              onPressed: () => setState(() => _exact = true),
+              child: Text(l10n.searchOnlyFor(text)),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  /// The results of [type] alone: all there is of it, or what [text] finds.
+  Widget _ofType(BuildContext context, AppState state, String type) {
+    final text = widget.outcome.parsed.text;
+    final index = state.itemSearchFor(widget.language);
+    final found = text.isEmpty
+        ? ItemSearchResult(
+            outcome: ItemSearchOutcome(
+              results: <ItemResult>[
+                for (final row in index.corpus.rows)
+                  if (row.kind == type && row.collapseTo == null)
+                    ItemResult(row: row, rank: 0),
+              ],
+            ),
+          )
+        : state.searchItems(
+            widget.language,
+            text,
+            exact: _exact,
+            kinds: <String>{type},
+          );
+    final items = found.outcome.results;
+    return SliverMainAxisGroup(
+      slivers: <Widget>[
+        if (items.isEmpty)
+          SliverToBoxAdapter(
+            child: _NoResults(
+              query: text.isEmpty
+                  ? searchKindName(
+                      AppLocalizations.of(context)!,
+                      state.catalogOf(widget.language).sections,
+                      spokenFor(context, state),
+                      type,
+                    )
+                  : text,
+              language: widget.language,
+              onSearch: widget.onSearch,
+            ),
+          )
+        else ...<Widget>[
+          if (found.close) _closeLine(context, text, found.correction),
+          ..._content(context, state, index, type, items, const <SearchHit>[]),
+        ],
       ],
     );
   }
@@ -648,9 +719,16 @@ class _NoResults extends StatelessWidget {
 /// 6): the searches made recently, the types of result, and that tabs appear
 /// after typing. No tabs yet.
 class SearchStartHints extends StatelessWidget {
-  const SearchStartHints({super.key, required this.onSearch});
+  const SearchStartHints({
+    super.key,
+    required this.onSearch,
+    required this.onType,
+  });
 
   final ValueChanged<String> onSearch;
+
+  /// A type was tapped, by its search kind: everything of it is listed.
+  final ValueChanged<String> onType;
 
   @override
   Widget build(BuildContext context) {
@@ -658,19 +736,29 @@ class SearchStartHints extends StatelessWidget {
     final state = AppScope.of(context);
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final sections = state.catalogOf(state.shownLanguage ?? '').sections;
+    final language = state.shownLanguage ?? '';
+    final sections = state.catalogOf(language).sections;
+    // Only the types the course has something of.
+    final held = <String>{
+      for (final row in state.itemSearchFor(language).corpus.rows) row.kind,
+      if (searchKindsOf(state, language).contains(SearchKind.words))
+        ResultKind.cards,
+    };
     final spoken = spokenFor(context, state);
     final recent = SearchSession.of(state).recent;
-    final kinds = sections.searchKinds.isEmpty
-        ? const <String>[
-            ResultKind.situations,
-            ResultKind.topics,
-            ResultKind.concepts,
-            ResultKind.cards,
-            ResultKind.units,
-            'proverbs',
-          ]
-        : <String>[for (final k in sections.searchKinds) k.id];
+    final kinds =
+        (sections.searchKinds.isEmpty
+                ? const <String>[
+                    ResultKind.situations,
+                    ResultKind.topics,
+                    ResultKind.concepts,
+                    ResultKind.cards,
+                    ResultKind.units,
+                    'proverbs',
+                  ]
+                : <String>[for (final k in sections.searchKinds) k.id])
+            .where(held.contains)
+            .toList();
     return Padding(
       padding: const EdgeInsetsDirectional.only(bottom: 12),
       child: Column(
@@ -696,18 +784,19 @@ class SearchStartHints extends StatelessWidget {
                 onTap: () => onSearch(text),
               ),
           ],
-          Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(8, 12, 8, 6),
-            child: Semantics(
-              header: true,
-              child: Text(
-                l10n.searchFindByType,
-                style: theme.textTheme.titleSmall!.copyWith(
-                  color: scheme.primary,
+          if (kinds.isNotEmpty)
+            Padding(
+              padding: const EdgeInsetsDirectional.fromSTEB(8, 12, 8, 6),
+              child: Semantics(
+                header: true,
+                child: Text(
+                  l10n.searchFindByType,
+                  style: theme.textTheme.titleSmall!.copyWith(
+                    color: scheme.primary,
+                  ),
                 ),
               ),
             ),
-          ),
           Padding(
             padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
             child: Wrap(
@@ -715,8 +804,9 @@ class SearchStartHints extends StatelessWidget {
               runSpacing: 4,
               children: <Widget>[
                 for (final kind in kinds)
-                  Chip(
+                  ActionChip(
                     label: Text(searchKindName(l10n, sections, spoken, kind)),
+                    onPressed: () => onType(kind),
                   ),
               ],
             ),

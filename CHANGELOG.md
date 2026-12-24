@@ -71,6 +71,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Search Japanese in kanji.** Typing a word in kanji on Decks now finds it, also when the course teaches the word in kana.
 - **Search the way you type.** Words are found by everyday spellings of their sound, such as sayonara, nihao, ni3hao3, neellu or lv.
 - **Typing mistakes find the right word.** Search now offers the nearest word in the course, and only when nothing matches what you typed.
+- **The word you search for comes first.** Search opens on Words when what you typed is a word of the course, and its suggestions are phrases the course really has.
+- **Find by type works.** Tapping Topics, Situations, Culture or another type in search lists everything of that type, and typing then looks only there.
+- **Search filters behave.** Enter applies a filter, you can type right after picking one, years find culture decks too, and Words lists words.
+- **Only filters that find something.** Search no longer offers kinds the course has nothing of, and marks books, films and songs that are still to come.
 
 ## [0.15.6] - 2026-12-13
 

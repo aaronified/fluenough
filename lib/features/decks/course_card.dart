@@ -372,6 +372,9 @@ class _IncomingRow extends StatelessWidget {
   }
 }
 
+/// The kinds [BeyondTheCourse] shows as incoming, as the search names them.
+const Set<String> beyondCourseKinds = <String>{'song', 'film', 'book'};
+
 /// "Beyond the course", at the end of the path: songs, films and books to
 /// pick by interest, which hold nothing back. Not built yet (#215): shown
 /// with "Feature incoming".

@@ -350,6 +350,25 @@ void main() {
         expect(find.text(_novel), findsNothing);
       });
 
+      testWidgets('year: finds the decks whose texts are of those years', (
+        tester,
+      ) async {
+        await chip(tester, 'year:1550-1650 ');
+        expect(find.text('Proverbs: place'), findsOneWidget);
+        expect(find.text('Culture: verse'), findsNothing);
+      });
+
+      testWidgets('Enter applies a creator: typed without a space', (
+        tester,
+      ) async {
+        await chip(tester, 'creator:machado');
+        await tester.testTextInput.receiveAction(TextInputAction.search);
+        await tester.pumpAndSettle();
+        expect(find.byType(InputChip), findsOneWidget);
+        expect(find.text(_book), findsOneWidget);
+        expect(find.text(_novel), findsNothing);
+      });
+
       for (final done in <bool>[true, false]) {
         testWidgets('status:${done ? 'done' : 'todo'} splits the works', (
           tester,
