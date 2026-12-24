@@ -155,6 +155,15 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2389](https://github.com/aaronified/fluenough/issues/2389) "Which is it in {language}?" prints the answer as the question
 - [#2390](https://github.com/aaronified/fluenough/issues/2390) Learn on a unit page only shows the cards and records nothing
 - [#2391](https://github.com/aaronified/fluenough/issues/2391) Two options have the same meaning and only one of them is accepted
+- [#2392](https://github.com/aaronified/fluenough/issues/2392) Letter drills print the romanised answer under the letter, so letters become Learned without being read
+- [#2393](https://github.com/aaronified/fluenough/issues/2393) Typed romanisation ignores vowel length and tone even in the units that teach them
+- [#2394](https://github.com/aaronified/fluenough/issues/2394) A long vowel typed with a macron is marked wrong
+- [#2395](https://github.com/aaronified/fluenough/issues/2395) Correct romaji typed into the Kana box is just "Not quite", with no hint that kana are wanted
+- [#2396](https://github.com/aaronified/fluenough/issues/2396) The "e.g." typing hint can be the answer
+- [#2397](https://github.com/aaronified/fluenough/issues/2397) Word-order tiles stay in Hanzi while Transliteration is selected
+- [#2398](https://github.com/aaronified/fluenough/issues/2398) Switching Culture off marks the culture units Done
+- [#2399](https://github.com/aaronified/fluenough/issues/2399) A unit you are part way through is shown as "Not started" on the path
+- [#2400](https://github.com/aaronified/fluenough/issues/2400) The path, the unit page and the deck page give different counts for the same unit
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -235,8 +244,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#344](https://github.com/aaronified/fluenough/issues/344) Listening in context: content, in phases
 - [#345](https://github.com/aaronified/fluenough/issues/345) Release signing: developer console account and registration
 - [#346](https://github.com/aaronified/fluenough/issues/346) Release signing: prove ownership in the APK
-- [#346](https://github.com/aaronified/fluenough/issues/346) Release signing: prove ownership in the APK
-- [#349](https://github.com/aaronified/fluenough/issues/349) Word-order tiles: content for 1,098 cards
 - [#349](https://github.com/aaronified/fluenough/issues/349) Word-order tiles: content for 1,098 cards
 - [#350](https://github.com/aaronified/fluenough/issues/350) Language paths: new languages, one full course each
 - [#351](https://github.com/aaronified/fluenough/issues/351) New course: Punjabi
