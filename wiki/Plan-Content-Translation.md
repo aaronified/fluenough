@@ -19,7 +19,7 @@ Later the same day, replacing the last sentence:
 
 Step 2 was narrowed by the owner (2026-12-24: "Only do the indic languages (not ancient ones)."). "Indic" is read as the languages of India and its neighbours, whatever their family. Left out: every other course, the ancient ones (Classical Sanskrit, Vedic Sanskrit, Pali, Ashokan Prakrit) and Indian Sign Language.
 
-One Opus agent, in its own session, takes one course at a time and writes both its languages. It does not wait for the app review's fixes to merge: layers are on `decks-live`.
+Three Opus sessions (owner, 2026-12-24: "Put more agents into it"; it was one) each take one course at a time and write both its languages. The courses left are split by size: A has Hindustani from Bengali, then gu, bho, mag, awa, hne; B has pa, or, mai, kok, gom, raj, bgc; C has as, ne, ks, sd, tcy, sat, lus, mni, brx, kha, doi, kfy, gbm. It does not wait for the app review's fixes to merge: layers are on `decks-live`.
 
 The release the owner asked for is of the app, so it waits for the app's fixes, the translation ones included, and not for these layers: deck content is not part of a release.
 
