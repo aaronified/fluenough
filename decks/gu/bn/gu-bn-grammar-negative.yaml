@@ -1,0 +1,20 @@
+schema: 1
+id: "gu-bn-grammar-negative"
+kind: "layer"
+core: "gu-grammar-negative"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "না: નથી (nathi), નહીં (nahim̐), ન (na)"
+description: "আমি করি না, আমি করব না, কোরো না!: 'না'-এর তিনটে শব্দ আর কোনটা কোথায় বসে। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "না-বাচক"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "karvun": "করা"
+    "javun": "যাওয়া"
+    "aavvun": "আসা"
+    "khaavun": "খাওয়া"
+    "bolvun": "কথা বলা"
+  notes: "বর্তমানে মূলের সঙ্গে -તો (-to), -તી (-ti) বা -તું (বিশেষণের মতো, যে করে তার লিঙ্গ অনুযায়ী) আর তারপর નથી (nathi): હું જતો નથી (hum̐ jato nathi), আমি যাই না। નથી (nathi) আগেও বসতে পারে: હું નથી જતો (hum̐ nathi jato)। ভবিষ্যতে નહીં (nahim̐) বসে ক্রিয়ার ছোট রূপের আগে: હું નહીં જાઉં (hum̐ nahim̐ jāum̐)। অনুরোধে ન (na): ન જાઓ (na jāo), যাবেন না। অতীতে: મેં નથી ખાધું (mem̐ nathi khādhum̐), আমি খাইনি; હું ગયો નહીં (hum̐ gayo nahim̐), আমি যাইনি।"

@@ -1,0 +1,31 @@
+schema: 1
+id: "gu-bn-grammar-subjunctive"
+kind: "layer"
+core: "gu-grammar-subjunctive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করি, করুক: ইচ্ছের রূপ"
+description: "প্রতিটা ক্রিয়ার ইচ্ছের রূপ: 'করি', 'করা যাক', আর ভদ্র ও বহুবচনের রূপ, ক্রিয়ার মূল থেকে, সাহায্যকারী ক্রিয়া ছাড়া। ગમવું (gamvum̐), ভালো লাগা, এখানে নেই: ওটা મને (mane)-এর সঙ্গে বসে আর পুরুষ অনুযায়ী রূপ নেই, যেমন મને ગમે (mane game)। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+table:
+  slot_name: "পুরুষ (আমি, তুমি, ও)"
+  slots:
+    "hum": "আমি"
+    "tu": "তুই; তুমি"
+    "te": "ও; সে; এটা"
+    "ame": "আমরা"
+    "tame": "আপনি; তোমরা"
+    "teo": "ওরা"
+rules:
+  "gu-rule-subj-i":
+    name: "আমি"
+    explanation: "আমি-র বেলায় মূলের সঙ্গে {1} (karum̐): আমি করি।"
+  "gu-rule-subj-tu-te":
+    name: "তুই, ও, ওরা"
+    explanation: "তুই, ও আর ওরা-র বেলায় মূলের সঙ্গে {1} (kare); তিনটের একই রূপ।"
+  "gu-rule-subj-ame":
+    name: "আমরা"
+    explanation: "আমরা-র বেলায় মূলের সঙ্গে {1} (karie): চলো করি।"
+  "gu-rule-subj-tame":
+    name: "আপনি, তোমরা"
+    explanation: "আপনি বা তোমরা-র বেলায় মূলের সঙ্গে {1} (karo)।"

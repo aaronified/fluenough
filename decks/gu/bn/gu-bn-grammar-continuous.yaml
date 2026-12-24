@@ -1,0 +1,21 @@
+schema: 1
+id: "gu-bn-grammar-continuous"
+kind: "layer"
+core: "gu-grammar-continuous"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বর্তমান: আমি করি, আমি করছি"
+description: "গুজরাতির বর্তমান 'আমি যাই' আর 'আমি যাচ্ছি' দুটোরই কাজ করে: ক্রিয়া, তারপর છું (chum̐), છે (che) বা છો (cho)। 'ঠিক এই মুহূর্তে' বোঝাতে -ઈ રહ્યો છું (-i rahyo chum̐)। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "বর্তমান"
+  slot_name: "পুরুষ (আমি, তুমি, ও)"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "karvun": "করা"
+    "javun": "যাওয়া"
+    "aavvun": "আসা"
+    "khaavun": "খাওয়া"
+    "rahevun": "থাকা"
+    "karii-rahyo": "করতে থাকা, পুরুষের বেলায়"
+  notes: "মূল, পুরুষের বিভক্তি, তারপর 'হওয়া'-র বর্তমান: હું કરું છું (hum̐ karum̐ chum̐), તું કરે છે (tum̐ kare che), અમે કરીએ છીએ (ame karie chie), તમે કરો છો (tame karo cho)। একই রূপ 'আমি করি' আর 'আমি করছি'। 'ঠিক এই মুহূর্তে'-তে জোর দিতে মূলে -ઈ (-i) বসিয়ে રહ્યો (পুরুষ), રહી (মহিলা) বা રહ્યું (জিনিস) জুড়ুন: હું કરી રહ્યો છું (hum̐ kari rahyo chum̐)।"

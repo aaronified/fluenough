@@ -1,0 +1,22 @@
+schema: 1
+id: "gu-bn-grammar-indefinites"
+kind: "layer"
+core: "gu-grammar-indefinites"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কেউ, কিছু, কোথাও আর তাদের না-রূপ"
+description: "কেউ, কিছু, কোথাও আর কখনও: সাধারণ বাক্যের রূপ, আর প্রশ্নে বা na-র (না) সঙ্গের রূপ। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "কেউ, কিছু-র মতো শব্দ"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "statement": "সাধারণ বাক্যে"
+    "question or negative": "প্রশ্নে, বা na-র সঙ্গে (কেউ, কেউ না)"
+  entries:
+    "koi": "কেউ"
+    "kani": "কিছু"
+    "kya": "কোথাও"
+    "kyare": "কখনও কখনও; কখনও"
+  notes: "'কেউ', 'কিছু' বোঝাতে সাধারণ বাক্যের রূপ। প্রশ্নে, বা na (না) থাকলে, অন্য রূপটা: 'কেউ এল না' হলো প্রশ্নের রূপ আর na, 'কোথাও না'-ও তাই।"

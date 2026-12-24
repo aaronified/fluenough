@@ -1,0 +1,20 @@
+schema: 1
+id: "gu-hi-grammar-negative"
+kind: "layer"
+core: "gu-grammar-negative"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "नहीं: નથી (nathi), નહીં (nahim̐), ન (na)"
+description: "मैं नहीं करता, मैं नहीं करूँगा, मत करो!: 'नहीं' के तीन शब्द और कौन कहाँ आता है। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "नकारात्मक"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "karvun": "करना"
+    "javun": "जाना"
+    "aavvun": "आना"
+    "khaavun": "खाना"
+    "bolvun": "बोलना"
+  notes: "वर्तमान में मूल के साथ -તો (-to), -તી (-ti) या -તું (विशेषण की तरह, करने वाले के लिंग के हिसाब से) और फिर નથી (nathi): હું જતો નથી (hum̐ jato nathi), मैं नहीं जाता। નથી (nathi) पहले भी आ सकता है: હું નથી જતો (hum̐ nathi jato)। भविष्य में નહીં (nahim̐) क्रिया के छोटे रूप से पहले आता है: હું નહીં જાઉં (hum̐ nahim̐ jāum̐)। अनुरोध में ન (na): ન જાઓ (na jāo), मत जाइए। भूतकाल में: મેં નથી ખાધું (mem̐ nathi khādhum̐), मैंने नहीं खाया; હું ગયો નહીં (hum̐ gayo nahim̐), मैं नहीं गया।"

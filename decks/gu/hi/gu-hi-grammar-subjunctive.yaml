@@ -1,0 +1,31 @@
+schema: 1
+id: "gu-hi-grammar-subjunctive"
+kind: "layer"
+core: "gu-grammar-subjunctive"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "करूँ, करें, करे: इच्छा वाला रूप"
+description: "हर क्रिया का इच्छा वाला रूप: 'करूँ', 'करें', और विनम्र व बहुवचन रूप, क्रिया के मूल से, बिना सहायक क्रिया के, हिंदी की तरह। ગમવું (gamvum̐), पसंद आना, यहाँ नहीं है: वह મને (mane) के साथ आता है और उसके पुरुष वाले रूप नहीं होते, जैसे મને ગમે (mane game)। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+table:
+  slot_name: "पुरुष"
+  slots:
+    "hum": "मैं"
+    "tu": "तू"
+    "te": "वह"
+    "ame": "हम"
+    "tame": "आप; तुम सब"
+    "teo": "वे"
+rules:
+  "gu-rule-subj-i":
+    name: "मैं"
+    explanation: "मैं के लिए मूल के साथ {1} (karum̐): मैं करूँ।"
+  "gu-rule-subj-tu-te":
+    name: "तू, वह, वे"
+    explanation: "तू, वह और वे के लिए मूल के साथ {1} (kare); तीनों का एक ही रूप।"
+  "gu-rule-subj-ame":
+    name: "हम"
+    explanation: "हम के लिए मूल के साथ {1} (karie): हम करें।"
+  "gu-rule-subj-tame":
+    name: "आप, तुम सब"
+    explanation: "आप या तुम सब के लिए मूल के साथ {1} (karo)।"

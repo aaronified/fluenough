@@ -1,0 +1,22 @@
+schema: 1
+id: "gu-hi-grammar-indefinites"
+kind: "layer"
+core: "gu-grammar-indefinites"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "कोई, कुछ, कहीं और उनका 'नहीं' वाला रूप"
+description: "कोई, कुछ, कहीं और कभी: आम वाक्य वाला रूप, और सवाल में या na (नहीं) के साथ वाला रूप। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "कोई, कुछ जैसे शब्द"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "statement": "आम वाक्य में"
+    "question or negative": "सवाल में, या na के साथ (कोई भी, कोई नहीं)"
+  entries:
+    "koi": "कोई"
+    "kani": "कुछ"
+    "kya": "कहीं"
+    "kyare": "कभी-कभी; कभी"
+  notes: "'कोई', 'कुछ' के लिए आम वाक्य वाला रूप लगाइए। सवाल में, या na (नहीं) के साथ, दूसरा रूप: 'कोई नहीं आया' में सवाल वाला रूप और na आता है, और 'कहीं नहीं' भी इसी तरह।"

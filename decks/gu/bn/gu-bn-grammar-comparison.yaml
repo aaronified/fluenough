@@ -1,0 +1,18 @@
+schema: 1
+id: "gu-bn-grammar-comparison"
+kind: "layer"
+core: "gu-grammar-comparison"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "তুলনা: বেশি আর সবচেয়ে"
+description: "বাংলার মতো গুজরাতিতেও 'বেশি' আর 'সবচেয়ে'-র শব্দ বিশেষণের আগে বসে, আর 'চেয়ে' বসে যার সঙ্গে তুলনা তার পরে। পরিমাণের শব্দের তুলনা হয় না, তাই সারণিতে নেই: ઘણા (ghaṇā), થોડા (thoḍā), કેટલા (keṭlā), દરેક (darek), બંને (banne), આખું (ākhum̐), પૂરતું (pūrtum̐), અનેક (anek), અમુક (amuk) আর કેટલાક (keṭlāk)। যে বিশেষণ পাকা অবস্থা, আকার, ধরন বা ক্রিয়া থেকে তৈরি রূপ বোঝায়, সেগুলোও নেই: બંધ (bandh), ચાલુ (cālu), હાજર (hājar), બેભાન (bebhān), બેરોજગાર (berojgār), નિવૃત્ત (nivrutt), નિર્દોષ (nirdoś), ગેરકાયદે (gerkāyde), કાયદેસર (kāydesar), મફત (maphat), ઓનલાઇન (onlāin), સરકારી (sarkāri), વૈવાહિક (vaivāhik), રાષ્ટ્રીય (rāśṭriy), આંતરરાષ્ટ્રીય (āntarrāśṭriy), સ્થાનિક (sthānik), કાલ્પનિક (kālpanik), સંમત (sammat), અસંમત (asammat), ગોળ (goḷ), ચોરસ (coras), ભરેલું (bharelum̐), તૂટેલું (tuṭelum̐), ડરેલો (ḍarelo), હસતો (hasto) আর ચમકતું (camktum̐)। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+table:
+  slot_name: "মাত্রা"
+  slots:
+    "comparative": "বেশি (চেয়ে)"
+    "superlative": "সবচেয়ে"
+rules:
+  "gu-rule-comparison":
+    name: "বেশি আর সবচেয়ে"
+    explanation: "{1} (vadhāre) বিশেষণের আগে বসে 'বেশি' বোঝায়, আর {2} (sauthi) 'সবচেয়ে'; বিশেষণ তার সাধারণ রূপেই থাকে। {3} (karatām̐) বসে যার সঙ্গে তুলনা তার পরে, যেমন 'এর চেয়ে বেশি'।"

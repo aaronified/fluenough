@@ -1,0 +1,24 @@
+schema: 1
+id: "gu-hi-grammar-emphasis"
+kind: "layer"
+core: "gu-grammar-emphasis"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "ज़ोर देना: ही, भी"
+description: "જ (ja) यानी 'ही', और પણ (paṇ) यानी 'भी'; हिंदी की तरह दोनों उस शब्द के बाद आते हैं जिस पर ज़ोर हो। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ज़ोर देने वाला शब्द"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "plain": "बिना ज़ोर के"
+    "only": "ही, सिर्फ़ (शब्द के बाद જ (ja))"
+    "also or even": "भी (शब्द के बाद પણ (paṇ))"
+  entries:
+    "te": "वह"
+    "a": "यह"
+    "ek": "एक"
+    "hu": "मैं"
+    "koi": "कोई"
+  notes: "यह शब्द ठीक उसी के बाद आता है जिस पर ज़ोर हो। 'ही' के लिए ja और 'भी' के लिए pan। na (नहीं) के साथ pan यानी 'भी नहीं': ek pan nahi, एक भी नहीं।"

@@ -1,0 +1,21 @@
+schema: 1
+id: "gu-hi-grammar-before-after"
+kind: "layer"
+core: "gu-grammar-before-after"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "क्रिया से पहले और बाद: करने से पहले, करने के बाद"
+description: "क्रिया का -તાં (tām̐) वाला रूप और પહેલાં (pahelām) यानी करने से पहले; 'करके' वाला रूप, -ઈને (ine), यानी करने के बाद। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+table:
+  slot_name: "समय"
+  slots:
+    "before": "करने से पहले"
+    "after": "करने के बाद"
+rules:
+  "gu-rule-before-doing":
+    name: "करने से पहले"
+    explanation: "क्रिया का -તાં (tām̐) वाला रूप लीजिए, जिसका मतलब 'करते हुए' भी है, और પહેલાં (pahelām) जोड़िए: ખાતાં (khātām̐) પહેલાં (pahelām), खाने से पहले; જતાં (jatām̐) પહેલાં (pahelām), जाने से पहले। यह रूप पुरुष के साथ नहीं बदलता।"
+  "gu-rule-after-doing":
+    name: "करने के बाद"
+    explanation: "'करके' वाला रूप लगाइए, -ઈને (ine) या -ીને (ine): ખાઈને (khāine), खाकर। जिस क्रिया का रूप यहाँ नहीं है, उसका अभ्यास नहीं कराया जाता।"

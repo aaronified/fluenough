@@ -1,0 +1,25 @@
+schema: 1
+id: "gu-hi-grammar-irregular"
+kind: "layer"
+core: "gu-grammar-irregular"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "अनियमित क्रियाएँ"
+description: "आम क्रियाएँ जिनका भूतकाल नियम से अलग है, साथ में उनका भविष्य और विनम्र अनुरोध। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "अनियमित क्रियाएँ"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "javun": "जाना"
+    "karvun": "करना"
+    "levun": "लेना"
+    "devun": "देना"
+    "khaavun": "खाना"
+    "piivun": "पीना"
+    "besvun": "बैठना"
+    "kahevun": "कहना; बताना"
+    "thavun": "होना; हो जाना"
+    "suuvun": "सोना; लेटना"
+  notes: "नियमित क्रिया के मूल में -યું (-yum̐) लगाकर भूतकाल बनता है: બોલવું (bolvum̐), બોલ્યું (bolyum̐); આવવું (āvvum̐), આવ્યું (āvyum̐)। सबसे ज़्यादा चलने वाली क्रियाओं में ये ऐसा नहीं करतीं: જવું (javum̐) से ગયું (gayum̐), લેવું લીધું (levum̐ lidhum̐), ખાવું ખાધું (khāvum̐ khādhum̐)। इनका भविष्य और अनुरोध नियमित है। यहाँ भूतकाल नपुंसकलिंग में दिया है; वह हमेशा की तरह बदलता है: ગયો (gayo), ગઈ (gai), ગયું (gayum̐)।"

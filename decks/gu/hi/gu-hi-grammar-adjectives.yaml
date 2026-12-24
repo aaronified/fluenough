@@ -1,0 +1,23 @@
+schema: 1
+id: "gu-hi-grammar-adjectives"
+kind: "layer"
+core: "gu-grammar-adjectives"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "विशेषण: लिंग और संख्या"
+description: "-ઓ (-o) वाले विशेषण तीनों लिंगों में अपनी संज्ञा से मिलते हैं; बाक़ी कभी नहीं बदलते। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "विशेषण का मेल"
+  slot_name: "मेल"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "saaro": "अच्छा"
+    "moto": "बड़ा"
+    "naano": "छोटा"
+    "navo": "नया"
+    "juuno": "पुराना (चीज़)"
+    "thando": "ठंडा"
+    "kaalo": "काला"
+    "liilo": "हरा"
+  notes: "-ઓ (-o) वाला विशेषण संज्ञा से मिलता है: સારો છોકરો (sāro chokro), સારી છોકરી (sāri chokri), સારું ઘર (sārum̐ ghar), સારા છોકરા (sārā chokrā), સારાં કેળાં (sārām̐ keḷām̐)। प्रत्यय से पहले पुल्लिंग या नपुंसकलिंग विशेषण में -આ (-ā) आता है: સારા છોકરાને (sārā chokrāne)। बाक़ी विशेषण वैसे ही रहते हैं: ગરમ ચા (garam cā), ગરમ દૂધ (garam dudh); સુંદર (sundar), ખરાબ (kharāb), લાલ (lāl)। स्त्रीलिंग बहुवचन में -ઈ (-i) ही रहता है: સારી છોકરીઓ (sāri chokrio)।"

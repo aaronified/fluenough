@@ -10,30 +10,38 @@ language: "gu"
 license: "CC-BY-SA-4.0"
 eras:
   - id: "bhakti"
-    name: { en: "Bhakti poetry" }
+    name: { en: "Bhakti poetry", hi: "भक्ति कविता", bn: "ভক্তি কবিতা" }
     from: 1400
     to: 1850
   - id: "colonial"
-    name: { en: "Colonial period" }
+    name: { en: "Colonial period", hi: "औपनिवेशिक काल", bn: "ঔপনিবেশিক যুগ" }
     from: 1800
     to: 1947
 creators:
   - id: "gu-narsinh-mehta"
     name:
       en: { text: "Narsinh Mehta" }
+      hi: { text: "नरसिंह मेहता", reading: "narsiṁh mēhtā" }
+      bn: { text: "নরসিংহ মেহতা", reading: "norśiṅho mehtā" }
     born: { year: 1414, circa: true }
     died: { year: 1488, circa: true }
     era: "bhakti"
     bio:
       en: "Narsinh Mehta was a Gujarati devotional poet, known for his bhajans and songs about Krishna. His dates are approximate: his birth is believed to be about 1414, and his death is given as 1488."
+      hi: "नरसिंह मेहता गुजराती के भक्त कवि थे, जो अपने भजनों और कृष्ण के गीतों के लिए जाने जाते हैं। उनकी तारीख़ें पक्की नहीं हैं: जन्म लगभग 1414 माना जाता है, और मृत्यु 1488 बताई जाती है।"
+      bn: "নরসিংহ মেহতা ছিলেন গুজরাতি ভক্ত কবি, ভজন আর কৃষ্ণের গানের জন্য পরিচিত। তাঁর সাল-তারিখ আনুমানিক: জন্ম আন্দাজ 1414 বলে মনে করা হয়, আর মৃত্যু বলা হয় 1488।"
   - id: "gu-mirabai"
     name:
       en: { text: "Mirabai" }
+      hi: { text: "मीराबाई", reading: "mīrābāī" }
+      bn: { text: "মীরাবাই", reading: "mirābāi" }
     born: { year: 1498, circa: true }
     died: { year: 1546, circa: true }
     era: "bhakti"
     bio:
       en: "Mirabai was a devotional poet who wrote songs to Krishna. Gujarati songs printed under her name are attributed to her, and her dates are approximate."
+      hi: "मीराबाई भक्त कवयित्री थीं, जिन्होंने कृष्ण के गीत रचे। उनके नाम से छपे गुजराती गीत उन्हीं के माने जाते हैं, और उनकी तारीख़ें अंदाज़े की हैं।"
+      bn: "মীরাবাই ছিলেন ভক্ত কবি, কৃষ্ণকে নিয়ে গান লিখেছেন। তাঁর নামে ছাপা গুজরাতি গান তাঁর বলেই ধরা হয়, আর তাঁর সাল-তারিখ আনুমানিক।"
     wikidata: "Q466330"
     image:
       file: "decks/creators/images/gu-mirabai.webp"
@@ -46,11 +54,15 @@ creators:
   - id: "gu-akho"
     name:
       en: { text: "Akho" }
+      hi: { text: "अखो", reading: "akhō" }
+      bn: { text: "আখো", reading: "ākho" }
     born: { year: 1591, circa: true }
     died: { year: 1656, circa: true }
     era: "bhakti"
     bio:
       en: "Akho, also called Akha Bhagat, was a Gujarati poet of the seventeenth century, known for his chhappas (six-line verses) and the Akhegita. The exact dates are not known."
+      hi: "अखो, जिन्हें अखा भगत भी कहते हैं, सत्रहवीं सदी के गुजराती कवि थे, जो अपने छप्पों (छह पंक्तियों की कविता) और अखेगीता के लिए जाने जाते हैं। पक्की तारीख़ें मालूम नहीं हैं।"
+      bn: "আখো, যাঁকে আখা ভগতও বলে, সতেরো শতকের গুজরাতি কবি, ছপ্পা (ছয় লাইনের কবিতা) আর আখেগীতার জন্য পরিচিত। সঠিক সাল-তারিখ জানা নেই।"
     wikidata: "Q2721893"
     image:
       file: "decks/creators/images/gu-akho.webp"
@@ -63,11 +75,15 @@ creators:
   - id: "gu-dayaram"
     name:
       en: { text: "Dayaram" }
+      hi: { text: "दयाराम", reading: "dayārām" }
+      bn: { text: "দয়ারাম", reading: "doyārām" }
     born: 1777
     died: 1853
     era: "bhakti"
     bio:
       en: "Dayaram was the last major poet of medieval Gujarati literature, best known for his garbi lyrics."
+      hi: "दयाराम मध्यकाल के गुजराती साहित्य के आख़िरी बड़े कवि थे, जो अपनी गरबियों के लिए सबसे ज़्यादा जाने जाते हैं।"
+      bn: "দয়ারাম ছিলেন মধ্যযুগের গুজরাতি সাহিত্যের শেষ বড় কবি, গরবি গানের জন্য সবচেয়ে পরিচিত।"
     wikidata: "Q2721616"
     image:
       file: "decks/creators/images/gu-dayaram.webp"
@@ -79,11 +95,15 @@ creators:
   - id: "gu-narmad"
     name:
       en: { text: "Narmad" }
+      hi: { text: "नर्मद", reading: "narmad" }
+      bn: { text: "নর্মদ", reading: "normod" }
     born: 1833
     died: 1886
     era: "colonial"
     bio:
       en: "Narmad, also called Narmadashankar Lalshankar Dave, was a Gujarati poet, essayist and lexicographer. He wrote the song Jai Jai Garavi Gujarat in 1873 and compiled the Narmakosh, an early Gujarati dictionary."
+      hi: "नर्मद, यानी नर्मदाशंकर लालशंकर दवे, गुजराती के कवि, निबंधकार और कोशकार थे। उन्होंने 1873 में जय जय गरवी गुजरात गीत लिखा और नर्मकोश बनाया, जो गुजराती की शुरुआती डिक्शनरियों में है।"
+      bn: "নর্মদ, মানে নর্মদাশঙ্কর লালশঙ্কর দবে, ছিলেন গুজরাতি কবি, প্রাবন্ধিক আর অভিধানকার। 1873 সালে তিনি জয় জয় গরবী গুজরাত গানটা লেখেন, আর গোড়ার দিকের গুজরাতি অভিধান নর্মকোশ তৈরি করেন।"
     wikidata: "Q2723334"
     image:
       file: "decks/creators/images/gu-narmad.webp"
@@ -95,11 +115,15 @@ creators:
   - id: "gu-dalpatram"
     name:
       en: { text: "Dalpatram" }
+      hi: { text: "दलपतराम", reading: "dalpatrām" }
+      bn: { text: "দলপতরাম", reading: "dolpotrām" }
     born: 1820
     died: 1898
     era: "colonial"
     bio:
       en: "Dalpatram was a Gujarati poet of the nineteenth century, known for his satirical verse and tales, and for his prose on the history of Gujarati poets."
+      hi: "दलपतराम उन्नीसवीं सदी के गुजराती कवि थे, जो अपनी व्यंग्य कविताओं और कथाओं, और गुजराती कवियों के इतिहास पर लिखे गद्य के लिए जाने जाते हैं।"
+      bn: "দলপতরাম উনিশ শতকের গুজরাতি কবি, ব্যঙ্গ কবিতা আর কাহিনির জন্য, আর গুজরাতি কবিদের ইতিহাস নিয়ে লেখা গদ্যের জন্য পরিচিত।"
     wikidata: "Q2724159"
     image:
       file: "decks/creators/images/gu-dalpatram.webp"
@@ -111,27 +135,39 @@ creators:
   - id: "gu-meghani"
     name:
       en: { text: "Zaverchand Meghani" }
+      hi: { text: "झवेरचंद मेघाणी", reading: "jhavērcand mēghāṇī" }
+      bn: { text: "ঝবেরচন্দ মেঘাণী", reading: "jhobercondo meghāni" }
     born: 1896
     died: 1947
     era: "colonial"
     bio:
       en: "Zaverchand Meghani was a Gujarati poet, writer and collector of folk songs and tales, known for his collections of Saurashtra folk songs and his stories."
+      hi: "झवेरचंद मेघाणी गुजराती कवि, लेखक और लोकगीतों व लोककथाओं के संग्रहकर्ता थे, जो सौराष्ट्र के लोकगीतों के संग्रह और अपनी कहानियों के लिए जाने जाते हैं।"
+      bn: "ঝবেরচন্দ মেঘাণী ছিলেন গুজরাতি কবি, লেখক আর লোকগীতি ও লোককথার সংগ্রাহক, সৌরাষ্ট্রের লোকগীতির সংকলন আর নিজের গল্পের জন্য পরিচিত।"
   - id: "gu-kalapi"
     name:
       en: { text: "Kalapi" }
+      hi: { text: "कलापी", reading: "kalāpī" }
+      bn: { text: "কলাপী", reading: "kolāpi" }
     born: 1874
     died: 1900
     era: "colonial"
     bio:
       en: "Kalapi (Sursinhji Gohil) was a Gujarati poet and ruler of Lathi. His collection of poems is Kalapino Kekarav. Sources give his death as 1900; English Wikipedia says the exact date is uncertain."
+      hi: "कलापी (सुरसिंहजी गोहिल) गुजराती कवि और लाठी रियासत के शासक थे। उनका कविता संग्रह कलापीनो केकारव है। स्रोत उनकी मृत्यु 1900 में बताते हैं; अंग्रेज़ी विकिपीडिया के अनुसार पक्की तारीख़ मालूम नहीं।"
+      bn: "কলাপী (সুরসিংহজি গোহিল) ছিলেন গুজরাতি কবি আর লাঠী রাজ্যের শাসক। তাঁর কবিতার বই কলাপীনো কেকারব। সূত্রে তাঁর মৃত্যু 1900 সালে বলা হয়; ইংরেজি উইকিপিডিয়া বলে সঠিক তারিখ অনিশ্চিত।"
   - id: "gu-premanand"
     name:
       en: { text: "Premanand" }
+      hi: { text: "प्रेमानंद", reading: "prēmānand" }
+      bn: { text: "প্রেমানন্দ", reading: "premānondo" }
     born: { year: 1649, circa: true }
     died: { year: 1714, circa: true }
     era: "bhakti"
     bio:
       en: "Premanand was a Gujarati poet, known for narrative poems such as Sudama Charit, about Krishna and his friend Sudama. Sources give different years for his life, so both dates are approximate."
+      hi: "प्रेमानंद गुजराती कवि थे, जो सुदामा चरित्र जैसी कथा कविताओं के लिए जाने जाते हैं, जो कृष्ण और उनके मित्र सुदामा की कहानी है। अलग-अलग स्रोत अलग साल बताते हैं, इसलिए दोनों तारीख़ें अंदाज़े की हैं।"
+      bn: "প্রেমানন্দ ছিলেন গুজরাতি কবি, সুদামা চরিত্রের মতো আখ্যানকাব্যের জন্য পরিচিত, যা কৃষ্ণ আর তাঁর বন্ধু সুদামার কাহিনি। নানা সূত্রে নানা সাল, তাই দুটো তারিখই আনুমানিক।"
 
 # Added for GU-060 and GU-061 (recommendations, decks/recommendations/gu.yaml). Dates from en.wikipedia and Wikidata, read 2026-11-18.
 # Flags for review: Kantilal Rathod, en.wikipedia 12 Dec 1924 to 28 Sep 1988, Wikidata 1925 (year precision) and 1988 agree; birth year 1924 kept, 1925 disputed.
@@ -141,159 +177,215 @@ creators:
   - id: "gu-kantilal-rathod"
     name:
       en: { text: "Kantilal Rathod" }
+      hi: { text: "कांतिलाल राठौड़", reading: "kāntilāl rāṭhauṛ" }
+      bn: { text: "কান্তিলাল রাঠোড়", reading: "kāntilāl rāṭhoṛ" }
     born: 1924
     died: 1988
     bio:
       en: "Kantilal Rathod was an Indian film director and producer. He directed the Gujarati film Kanku in 1969, adapted from a short story by Pannalal Patel."
+      hi: "कांतिलाल राठौड़ भारतीय फ़िल्म निर्देशक और निर्माता थे। उन्होंने 1969 में गुजराती फ़िल्म कंकु बनाई, जो पन्नालाल पटेल की कहानी पर है।"
+      bn: "কান্তিলাল রাঠোড় ছিলেন ভারতীয় চলচ্চিত্র পরিচালক আর প্রযোজক। 1969 সালে তিনি গুজরাতি সিনেমা কংকু পরিচালনা করেন, পন্নালাল প্যাটেলের ছোটগল্প থেকে।"
     legacy:
-      text: { en: "His film Kanku is remembered as a Gujarati film that won a National Film Award." }
+      text: { en: "His film Kanku is remembered as a Gujarati film that won a National Film Award.", hi: "उनकी फ़िल्म कंकु को राष्ट्रीय फ़िल्म पुरस्कार पाने वाली गुजराती फ़िल्म के रूप में याद किया जाता है।", bn: "তাঁর সিনেমা কংকু জাতীয় চলচ্চিত্র পুরস্কার পাওয়া গুজরাতি সিনেমা হিসেবে মনে রাখা হয়।" }
       items:
-        - { kind: "film", year: 1969, text: { en: "The English Wikipedia article says he directed the 1969 Gujarati film Kanku, which won the National Film Award for Best Feature Film in Gujarati." }, source: { url: "https://en.wikipedia.org/wiki/Kantilal_Rathod", accessed: "2026-11-18" } }
+        - { kind: "film", year: 1969, text: { en: "The English Wikipedia article says he directed the 1969 Gujarati film Kanku, which won the National Film Award for Best Feature Film in Gujarati.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार उन्होंने 1969 की गुजराती फ़िल्म कंकु बनाई, जिसे सर्वश्रेष्ठ गुजराती फ़ीचर फ़िल्म का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "ইংরেজি উইকিপিডিয়া বলে তিনি 1969 সালের গুজরাতি সিনেমা কংকু পরিচালনা করেন, যা সেরা গুজরাতি কাহিনিচিত্রের জাতীয় চলচ্চিত্র পুরস্কার পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Kantilal_Rathod", accessed: "2026-11-18" } }
   - id: "gu-ketan-mehta"
     name:
       en: { text: "Ketan Mehta" }
+      hi: { text: "केतन मेहता", reading: "kētan mēhtā" }
+      bn: { text: "কেতন মেহতা", reading: "keton mehtā" }
     born: 1952
     living: true
     bio:
       en: "Ketan Mehta is an Indian film director, producer and screenwriter. His first film, the Gujarati film Bhavni Bhavai, came out in 1980."
+      hi: "केतन मेहता भारतीय फ़िल्म निर्देशक, निर्माता और पटकथा लेखक हैं। उनकी पहली फ़िल्म, गुजराती की भवनी भवाई, 1980 में आई।"
+      bn: "কেতন মেহতা ভারতীয় চলচ্চিত্র পরিচালক, প্রযোজক আর চিত্রনাট্যকার। তাঁর প্রথম সিনেমা, গুজরাতি ভবনী ভবাই, 1980 সালে মুক্তি পায়।"
     legacy:
-      text: { en: "His first film, Bhavni Bhavai, won him acclaim." }
+      text: { en: "His first film, Bhavni Bhavai, won him acclaim.", hi: "उनकी पहली फ़िल्म भवनी भवाई को ख़ूब सराहा गया।", bn: "তাঁর প্রথম সিনেমা ভবনী ভবাই খুব প্রশংসা পায়।" }
       items:
-        - { kind: "film", year: 1980, text: { en: "The English Wikipedia article says Bhavni Bhavai, his first film, won him acclaim and the Nargis Dutt Award for Best Feature Film on National Integration." }, source: { url: "https://en.wikipedia.org/wiki/Ketan_Mehta", accessed: "2026-11-18" } }
+        - { kind: "film", year: 1980, text: { en: "The English Wikipedia article says Bhavni Bhavai, his first film, won him acclaim and the Nargis Dutt Award for Best Feature Film on National Integration.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार उनकी पहली फ़िल्म भवनी भवाई को ख़ूब सराहा गया और राष्ट्रीय एकता पर सर्वश्रेष्ठ फ़ीचर फ़िल्म का नरगिस दत्त पुरस्कार मिला।", bn: "ইংরেজি উইকিপিডিয়া বলে তাঁর প্রথম সিনেমা ভবনী ভবাই প্রশংসা আর জাতীয় সংহতি নিয়ে সেরা কাহিনিচিত্রের নার্গিস দত্ত পুরস্কার পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Ketan_Mehta", accessed: "2026-11-18" } }
   - id: "gu-krishnadev-yagnik"
     name:
       en: { text: "Krishnadev Yagnik" }
+      hi: { text: "कृष्णदेव याज्ञिक", reading: "kruṣṇadēv yājñik" }
+      bn: { text: "কৃষ্ণদেব যাজ্ঞিক", reading: "kriśnodeb jājñik" }
     born: 1984
     living: true
     bio:
       en: "Krishnadev Yagnik is an Indian film director and screenwriter known for Gujarati films. He directed Chhello Divas in 2015 and Vash in 2023."
+      hi: "कृष्णदेव याज्ञिक भारतीय फ़िल्म निर्देशक और पटकथा लेखक हैं, जो गुजराती फ़िल्मों के लिए जाने जाते हैं। उन्होंने 2015 में छेल्लो दिवस और 2023 में वश बनाई।"
+      bn: "কৃষ্ণদেব যাজ্ঞিক ভারতীয় চলচ্চিত্র পরিচালক আর চিত্রনাট্যকার, গুজরাতি সিনেমার জন্য পরিচিত। তিনি 2015 সালে ছেল্লো দিবস আর 2023 সালে বশ পরিচালনা করেন।"
     legacy:
-      text: { en: "His Gujarati film Chhello Divas was remade in Hindi as Days of Tafree." }
+      text: { en: "His Gujarati film Chhello Divas was remade in Hindi as Days of Tafree.", hi: "उनकी गुजराती फ़िल्म छेल्लो दिवस हिंदी में डेज़ ऑफ़ तफ़री नाम से दोबारा बनी।", bn: "তাঁর গুজরাতি সিনেমা ছেল্লো দিবস হিন্দিতে ডেজ অফ তফরি নামে আবার তৈরি হয়।" }
       items:
-        - { kind: "film", year: 2016, text: { en: "The English Wikipedia article says he directed the Hindi remake of his film Chhello Divas, titled Days of Tafree, in 2016." }, source: { url: "https://en.wikipedia.org/wiki/Krishnadev_Yagnik", accessed: "2026-11-18" } }
+        - { kind: "film", year: 2016, text: { en: "The English Wikipedia article says he directed the Hindi remake of his film Chhello Divas, titled Days of Tafree, in 2016.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार उन्होंने अपनी फ़िल्म छेल्लो दिवस का हिंदी रीमेक डेज़ ऑफ़ तफ़री 2016 में बनाया।", bn: "ইংরেজি উইকিপিডিয়া বলে তিনি নিজের সিনেমা ছেল্লো দিবস-এর হিন্দি রিমেক ডেজ অফ তফরি 2016 সালে পরিচালনা করেন।" }, source: { url: "https://en.wikipedia.org/wiki/Krishnadev_Yagnik", accessed: "2026-11-18" } }
   - id: "gu-abhishek-shah"
     name:
       en: { text: "Abhishek Shah" }
+      hi: { text: "अभिषेक शाह", reading: "abhiṣēk śāh" }
+      bn: { text: "অভিষেক শাহ", reading: "obhiśek śāh" }
     born: 1982
     living: true
     bio:
       en: "Abhishek Shah is an Indian filmmaker, writer and producer known for Gujarati films and theatre. He directed Hellaro in 2019."
+      hi: "अभिषेक शाह भारतीय फ़िल्मकार, लेखक और निर्माता हैं, जो गुजराती फ़िल्मों और नाटकों के लिए जाने जाते हैं। उन्होंने 2019 में हेल्लारो बनाई।"
+      bn: "অভিষেক শাহ ভারতীয় চলচ্চিত্রকার, লেখক আর প্রযোজক, গুজরাতি সিনেমা আর নাটকের জন্য পরিচিত। তিনি 2019 সালে হেল্লারো পরিচালনা করেন।"
     legacy:
-      text: { en: "His films and plays deal with significant social issues." }
+      text: { en: "His films and plays deal with significant social issues.", hi: "उनकी फ़िल्में और नाटक समाज के बड़े मुद्दों पर हैं।", bn: "তাঁর সিনেমা আর নাটক সমাজের বড় বড় বিষয় নিয়ে।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says his movies and plays revolve around significant social issues." }, source: { url: "https://en.wikipedia.org/wiki/Abhishek_Shah", accessed: "2026-11-18" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says his movies and plays revolve around significant social issues.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार उनकी फ़िल्में और नाटक समाज के बड़े मुद्दों के इर्द-गिर्द हैं।", bn: "ইংরেজি উইকিপিডিয়া বলে তাঁর সিনেমা আর নাটক সমাজের বড় বড় বিষয় ঘিরে।" }, source: { url: "https://en.wikipedia.org/wiki/Abhishek_Shah", accessed: "2026-11-18" } }
   - id: "gu-abhishek-jain"
     name:
       en: { text: "Abhishek Jain" }
+      hi: { text: "अभिषेक जैन", reading: "abhiṣēk jain" }
+      bn: { text: "অভিষেক জৈন", reading: "obhiśek join" }
     born: 1986
     living: true
     bio:
       en: "Abhishek Jain is an Indian film director, writer and producer known for Gujarati films. He directed Kevi Rite Jaish in 2012 and Bey Yaar in 2014."
+      hi: "अभिषेक जैन भारतीय फ़िल्म निर्देशक, लेखक और निर्माता हैं, जो गुजराती फ़िल्मों के लिए जाने जाते हैं। उन्होंने 2012 में केवी रीते जईश और 2014 में बे यार बनाई।"
+      bn: "অভিষেক জৈন ভারতীয় চলচ্চিত্র পরিচালক, লেখক আর প্রযোজক, গুজরাতি সিনেমার জন্য পরিচিত। তিনি 2012 সালে কেবী রীতে জইশ আর 2014 সালে বে ইয়ার পরিচালনা করেন।"
     legacy:
-      text: { en: "He is credited with the revival of Gujarati cinema with Kevi Rite Jaish." }
+      text: { en: "He is credited with the revival of Gujarati cinema with Kevi Rite Jaish.", hi: "केवी रीते जईश से गुजराती सिनेमा को नई जान देने का श्रेय उन्हें दिया जाता है।", bn: "কেবী রীতে জইশ দিয়ে গুজরাতি সিনেমায় নতুন প্রাণ আনার কৃতিত্ব তাঁকে দেওয়া হয়।" }
       items:
-        - { kind: "film", year: 2012, text: { en: "The English Wikipedia article says he is credited with the revival of Gujarati cinema with his debut film Kevi Rite Jaish." }, source: { url: "https://en.wikipedia.org/wiki/Abhishek_Jain", accessed: "2026-11-18" } }
+        - { kind: "film", year: 2012, text: { en: "The English Wikipedia article says he is credited with the revival of Gujarati cinema with his debut film Kevi Rite Jaish.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार अपनी पहली फ़िल्म केवी रीते जईश से गुजराती सिनेमा को नई जान देने का श्रेय उन्हें दिया जाता है।", bn: "ইংরেজি উইকিপিডিয়া বলে প্রথম সিনেমা কেবী রীতে জইশ দিয়ে গুজরাতি সিনেমায় নতুন প্রাণ আনার কৃতিত্ব তাঁর।" }, source: { url: "https://en.wikipedia.org/wiki/Abhishek_Jain", accessed: "2026-11-18" } }
   - id: "gu-pannalal-patel"
     name:
       en: { text: "Pannalal Patel" }
+      hi: { text: "पन्नालाल पटेल", reading: "pannālāl paṭēl" }
+      bn: { text: "পন্নালাল প্যাটেল", reading: "ponnālāl pyāṭel" }
     born: 1912
     died: 1989
     bio:
       en: "Pannalal Patel was a Gujarati novelist and short story writer. His novel Malela Jeev appeared in 1941, and his short story Kanku was adapted into a film."
+      hi: "पन्नालाल पटेल गुजराती उपन्यासकार और कहानीकार थे। उनका उपन्यास मळेला जीव 1941 में आया, और उनकी कहानी कंकु पर फ़िल्म बनी।"
+      bn: "পন্নালাল প্যাটেল ছিলেন গুজরাতি ঔপন্যাসিক আর গল্পকার। তাঁর উপন্যাস মলেলা জীব 1941 সালে বেরোয়, আর তাঁর ছোটগল্প কংকু থেকে সিনেমা হয়।"
     legacy:
-      text: { en: "His novels are centred on village life in Gujarat, and several were adapted into films." }
+      text: { en: "His novels are centred on village life in Gujarat, and several were adapted into films.", hi: "उनके उपन्यास गुजरात के गाँवों के जीवन पर हैं, और कई पर फ़िल्में बनीं।", bn: "তাঁর উপন্যাস গুজরাতের গ্রামজীবন নিয়ে, আর কয়েকটা থেকে সিনেমা হয়েছে।" }
       items:
-        - { kind: "adaptation", year: 1969, text: { en: "The English Wikipedia article says his short story Kanku was adapted into the 1969 Gujarati film of the same name." }, source: { url: "https://en.wikipedia.org/wiki/Pannalal_Patel", accessed: "2026-11-18" } }
+        - { kind: "adaptation", year: 1969, text: { en: "The English Wikipedia article says his short story Kanku was adapted into the 1969 Gujarati film of the same name.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार उनकी कहानी कंकु पर 1969 में इसी नाम की गुजराती फ़िल्म बनी।", bn: "ইংরেজি উইকিপিডিয়া বলে তাঁর ছোটগল্প কংকু থেকে 1969 সালে একই নামের গুজরাতি সিনেমা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Pannalal_Patel", accessed: "2026-11-18" } }
   - id: "gu-govardhanram-tripathi"
     name:
       en: { text: "Govardhanram Tripathi" }
+      hi: { text: "गोवर्धनराम त्रिपाठी", reading: "gōvardhanrām tripāṭhī" }
+      bn: { text: "গোবর্ধনরাম ত্রিপাঠী", reading: "gobordhonrām tripāṭhi" }
     born: 1855
     died: 1907
     era: "colonial"
     bio:
       en: "Govardhanram Tripathi was a Gujarati novelist, lawyer and literary critic. He wrote the four-volume novel Saraswatichandra."
+      hi: "गोवर्धनराम त्रिपाठी गुजराती उपन्यासकार, वकील और साहित्य आलोचक थे। उन्होंने चार खंडों का उपन्यास सरस्वतीचंद्र लिखा।"
+      bn: "গোবর্ধনরাম ত্রিপাঠী ছিলেন গুজরাতি ঔপন্যাসিক, উকিল আর সাহিত্য সমালোচক। তিনি চার খণ্ডের উপন্যাস সরস্বতীচন্দ্র লেখেন।"
     legacy:
-      text: { en: "His novel Saraswatichandra is acclaimed as one of the masterpieces of Gujarati literature." }
+      text: { en: "His novel Saraswatichandra is acclaimed as one of the masterpieces of Gujarati literature.", hi: "उनका उपन्यास सरस्वतीचंद्र गुजराती साहित्य की सबसे बड़ी कृतियों में गिना जाता है।", bn: "তাঁর উপন্যাস সরস্বতীচন্দ্র গুজরাতি সাহিত্যের সেরা কীর্তিগুলোর একটা বলে মানা হয়।" }
       items:
-        - { kind: "other", year: 1901, text: { en: "The English Wikipedia article says his four-volume novel Saraswatichandra is acclaimed as one of the masterpieces of Gujarati literature." }, source: { url: "https://en.wikipedia.org/wiki/Govardhanram_Tripathi", accessed: "2026-11-18" } }
+        - { kind: "other", year: 1901, text: { en: "The English Wikipedia article says his four-volume novel Saraswatichandra is acclaimed as one of the masterpieces of Gujarati literature.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार उनका चार खंडों का उपन्यास सरस्वतीचंद्र गुजराती साहित्य की सबसे बड़ी कृतियों में गिना जाता है।", bn: "ইংরেজি উইকিপিডিয়া বলে তাঁর চার খণ্ডের উপন্যাস সরস্বতীচন্দ্র গুজরাতি সাহিত্যের সেরা কীর্তিগুলোর একটা বলে মানা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Govardhanram_Tripathi", accessed: "2026-11-18" } }
   - id: "gu-rasiklal-parikh"
     name:
       en: { text: "Rasiklal Parikh" }
+      hi: { text: "रसिकलाल परीख", reading: "rasiklāl parīkh" }
+      bn: { text: "রসিকলাল পরীখ", reading: "rośiklāl porikh" }
     born: 1897
     died: 1982
     era: "colonial"
     bio:
       en: "Rasiklal Parikh was a Gujarati poet, playwright, literary critic and historian. He wrote the Bhavai musical play Mena Gurjari."
+      hi: "रसिकलाल परीख गुजराती कवि, नाटककार, साहित्य आलोचक और इतिहासकार थे। उन्होंने भवाई शैली का संगीत नाटक मेना गुर्जरी लिखा।"
+      bn: "রসিকলাল পরীখ ছিলেন গুজরাতি কবি, নাট্যকার, সাহিত্য সমালোচক আর ইতিহাসবিদ। তিনি ভবাই ধরনের গীতিনাট্য মেনা গুর্জরী লেখেন।"
     legacy:
-      text: { en: "He was a Gujarati poet, playwright, literary critic, Indologist and historian." }
+      text: { en: "He was a Gujarati poet, playwright, literary critic, Indologist and historian.", hi: "वे गुजराती कवि, नाटककार, साहित्य आलोचक, भारतविद् और इतिहासकार थे।", bn: "তিনি ছিলেন গুজরাতি কবি, নাট্যকার, সাহিত্য সমালোচক, ভারততত্ত্ববিদ আর ইতিহাসবিদ।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says his musical play Mena Gurjari is written in the Bhavai folk form." }, source: { url: "https://en.wikipedia.org/wiki/Rasiklal_Parikh", accessed: "2026-11-18" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says his musical play Mena Gurjari is written in the Bhavai folk form.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार उनका संगीत नाटक मेना गुर्जरी भवाई की लोक शैली में लिखा है।", bn: "ইংরেজি উইকিপিডিয়া বলে তাঁর গীতিনাট্য মেনা গুর্জরী ভবাই লোকধারায় লেখা।" }, source: { url: "https://en.wikipedia.org/wiki/Rasiklal_Parikh", accessed: "2026-11-18" } }
   - id: "gu-manhar-raskapur"
     name:
       en: { text: "Manhar Raskapur" }
+      hi: { text: "मनहर रसकपूर", reading: "manhar rasakpūr" }
+      bn: { text: "মনহর রসকপুর", reading: "monhor rośokpur" }
     born: 1922
     died: 1980
     bio:
       en: "Manhar Raskapur was an Indian film director. He directed Gujarati films including Mulu Manek, Kalapi, Jogidas Khuman and Kadu Makrani."
+      hi: "मनहर रसकपूर भारतीय फ़िल्म निर्देशक थे। उन्होंने मुळु माणेक, कलापी, जोगीदास खुमाण और कादु मकराणी जैसी गुजराती फ़िल्में बनाईं।"
+      bn: "মনহর রসকপুর ছিলেন ভারতীয় চলচ্চিত্র পরিচালক। তিনি মুলু মাণেক, কলাপী, জোগীদাস খুমাণ আর কাদু মকরাণীর মতো গুজরাতি সিনেমা পরিচালনা করেন।"
     legacy:
-      text: { en: "He directed Rajput war sagas and a biopic of the poet Kalapi." }
+      text: { en: "He directed Rajput war sagas and a biopic of the poet Kalapi.", hi: "उन्होंने राजपूत वीर गाथाएँ और कवि कलापी के जीवन पर फ़िल्म बनाई।", bn: "তিনি রাজপুত যুদ্ধের কাহিনি আর কবি কলাপীর জীবন নিয়ে সিনেমা পরিচালনা করেন।" }
       items:
-        - { kind: "film", year: 1955, text: { en: "The English Wikipedia article says he made the Rajput war saga Mulu Manek in 1955, and the biopic Kalapi in 1966." }, source: { url: "https://en.wikipedia.org/wiki/Manhar_Raskapur", accessed: "2026-11-18" } }
+        - { kind: "film", year: 1955, text: { en: "The English Wikipedia article says he made the Rajput war saga Mulu Manek in 1955, and the biopic Kalapi in 1966.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार उन्होंने 1955 में राजपूत वीर गाथा मुळु माणेक और 1966 में जीवनी फ़िल्म कलापी बनाई।", bn: "ইংরেজি উইকিপিডিয়া বলে তিনি 1955 সালে রাজপুত যুদ্ধের কাহিনি মুলু মাণেক আর 1966 সালে জীবনীচিত্র কলাপী বানান।" }, source: { url: "https://en.wikipedia.org/wiki/Manhar_Raskapur", accessed: "2026-11-18" } }
   - id: "gu-upendra-trivedi"
     name:
       en: { text: "Upendra Trivedi" }
+      hi: { text: "उपेंद्र त्रिवेदी", reading: "upēndr trivēdī" }
+      bn: { text: "উপেন্দ্র ত্রিবেদী", reading: "upendro tribedi" }
     born: 1936
     died: 2015
     bio:
       en: "Upendra Trivedi was a Gujarati film and stage actor, director and producer. He directed the film Manvini Bhavai in 1993."
+      hi: "उपेंद्र त्रिवेदी गुजराती फ़िल्म और रंगमंच के अभिनेता, निर्देशक और निर्माता थे। उन्होंने 1993 में मानवीनी भवाई फ़िल्म बनाई।"
+      bn: "উপেন্দ্র ত্রিবেদী ছিলেন গুজরাতি সিনেমা আর মঞ্চের অভিনেতা, পরিচালক আর প্রযোজক। তিনি 1993 সালে মানবীনী ভবাই সিনেমাটা পরিচালনা করেন।"
     legacy:
-      text: { en: "He was one of the most prolific actors of Gujarati cinema." }
+      text: { en: "He was one of the most prolific actors of Gujarati cinema.", hi: "वे गुजराती सिनेमा में सबसे ज़्यादा काम करने वाले अभिनेताओं में थे।", bn: "তিনি গুজরাতি সিনেমায় সবচেয়ে বেশি কাজ করা অভিনেতাদের একজন।" }
       items:
-        - { kind: "film", text: { en: "The English Wikipedia article says he was one of the most prolific actors of Gujarati cinema, and that he also directed and produced films." }, source: { url: "https://en.wikipedia.org/wiki/Upendra_Trivedi", accessed: "2026-11-18" } }
+        - { kind: "film", text: { en: "The English Wikipedia article says he was one of the most prolific actors of Gujarati cinema, and that he also directed and produced films.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार वे गुजराती सिनेमा में सबसे ज़्यादा काम करने वाले अभिनेताओं में थे, और उन्होंने फ़िल्मों का निर्देशन और निर्माण भी किया।", bn: "ইংরেজি উইকিপিডিয়া বলে তিনি গুজরাতি সিনেমায় সবচেয়ে বেশি কাজ করা অভিনেতাদের একজন, আর সিনেমা পরিচালনা আর প্রযোজনাও করেছেন।" }, source: { url: "https://en.wikipedia.org/wiki/Upendra_Trivedi", accessed: "2026-11-18" } }
   - id: "gu-chunilal-madia"
     name:
       en: { text: "Chunilal Madia" }
+      hi: { text: "चुनीलाल मडिया", reading: "cunīlāl maḍiyā" }
+      bn: { text: "চুনীলাল মড়িয়া", reading: "cunilāl moṛiyā" }
     born: 1922
     died: 1968
     bio:
       en: "Chunilal Madia was a Gujarati novelist and short story writer, known for novels and stories set in rural Saurashtra. His novel Liludi Dharati came out in 1957."
+      hi: "चुनीलाल मडिया गुजराती उपन्यासकार और कहानीकार थे, जो सौराष्ट्र के गाँवों पर लिखे उपन्यासों और कहानियों के लिए जाने जाते हैं। उनका उपन्यास लीलुडी धरती 1957 में आया।"
+      bn: "চুনীলাল মড়িয়া ছিলেন গুজরাতি ঔপন্যাসিক আর গল্পকার, সৌরাষ্ট্রের গ্রাম নিয়ে লেখা উপন্যাস আর গল্পের জন্য পরিচিত। তাঁর উপন্যাস লীলুড়ী ধরতী 1957 সালে বেরোয়।"
     legacy:
-      text: { en: "He invented a realistic approach in his short stories, depicting the rural life of Saurashtra." }
+      text: { en: "He invented a realistic approach in his short stories, depicting the rural life of Saurashtra.", hi: "उन्होंने अपनी कहानियों में सौराष्ट्र के गाँवों का जीवन दिखाते हुए यथार्थ का नया ढंग निकाला।", bn: "ছোটগল্পে সৌরাষ্ট্রের গ্রামজীবন দেখিয়ে তিনি বাস্তবধর্মী লেখার নতুন ধরন আনেন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he invented a realistic approach in his short stories, depicting the rural life of the Saurashtra region." }, source: { url: "https://en.wikipedia.org/wiki/Chunilal_Madia", accessed: "2026-11-18" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he invented a realistic approach in his short stories, depicting the rural life of the Saurashtra region.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार उन्होंने अपनी कहानियों में सौराष्ट्र के गाँवों का जीवन दिखाते हुए यथार्थ का नया ढंग निकाला।", bn: "ইংরেজি উইকিপিডিয়া বলে ছোটগল্পে সৌরাষ্ট্র অঞ্চলের গ্রামজীবন দেখিয়ে তিনি বাস্তবধর্মী লেখার নতুন ধরন আনেন।" }, source: { url: "https://en.wikipedia.org/wiki/Chunilal_Madia", accessed: "2026-11-18" } }
   - id: "gu-kanti-madia"
     name:
       en: { text: "Kanti Madia" }
+      hi: { text: "कांति मडिया", reading: "kānti maḍiyā" }
+      bn: { text: "কান্তি মড়িয়া", reading: "kānti moṛiyā" }
     born: 1932
     died: 2004
     bio:
       en: "Kanti Madia was a Gujarati actor, director, producer and playwright. He directed the Gujarati film Kashino Dikro in 1979."
+      hi: "कांति मडिया गुजराती अभिनेता, निर्देशक, निर्माता और नाटककार थे। उन्होंने 1979 में गुजराती फ़िल्म काशीनो दीकरो बनाई।"
+      bn: "কান্তি মড়িয়া ছিলেন গুজরাতি অভিনেতা, পরিচালক, প্রযোজক আর নাট্যকার। তিনি 1979 সালে গুজরাতি সিনেমা কাশীনো দীকরো পরিচালনা করেন।"
     legacy:
-      text: { en: "He was an actor, director, playwright and producer from Gujarat." }
+      text: { en: "He was an actor, director, playwright and producer from Gujarat.", hi: "वे गुजरात के अभिनेता, निर्देशक, नाटककार और निर्माता थे।", bn: "তিনি ছিলেন গুজরাতের অভিনেতা, পরিচালক, নাট্যকার আর প্রযোজক।" }
       items:
-        - { kind: "film", year: 1979, text: { en: "The English Wikipedia article lists the 1979 Gujarati film Kashino Dikro among his works." }, source: { url: "https://en.wikipedia.org/wiki/Kanti_Madia", accessed: "2026-11-18" } }
+        - { kind: "film", year: 1979, text: { en: "The English Wikipedia article lists the 1979 Gujarati film Kashino Dikro among his works.", hi: "अंग्रेज़ी विकिपीडिया उनके कामों में 1979 की गुजराती फ़िल्म काशीनो दीकरो का नाम देता है।", bn: "ইংরেজি উইকিপিডিয়ায় তাঁর কাজের মধ্যে 1979 সালের গুজরাতি সিনেমা কাশীনো দীকরো-র নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Kanti_Madia", accessed: "2026-11-18" } }
 # Added for the 19th and 20th works (GU-060/061). Dates read on en.wikipedia and Wikidata, 2026-11-18; both agree.
   - id: "gu-nandshankar-mehta"
     name:
       en: { text: "Nandshankar Mehta" }
+      hi: { text: "नंदशंकर मेहता", reading: "nandaśaṅkar mēhtā" }
+      bn: { text: "নন্দশঙ্কর মেহতা", reading: "nondośoṅkor mehtā" }
     born: 1835
     died: 1905
     era: "colonial"
     bio:
       en: "Nandshankar Mehta was a Gujarati novelist. His historical novel Karan Ghelo, from 1866, is the first original novel in Gujarati."
+      hi: "नंदशंकर मेहता गुजराती उपन्यासकार थे। 1866 का उनका ऐतिहासिक उपन्यास करण घेलो गुजराती का पहला मौलिक उपन्यास है।"
+      bn: "নন্দশঙ্কর মেহতা ছিলেন গুজরাতি ঔপন্যাসিক। 1866 সালের তাঁর ঐতিহাসিক উপন্যাস করণ ঘেলো গুজরাতির প্রথম মৌলিক উপন্যাস।"
     legacy:
-      text: { en: "His novel Karan Ghelo is regarded as the first original novel in Gujarati." }
+      text: { en: "His novel Karan Ghelo is regarded as the first original novel in Gujarati.", hi: "उनका उपन्यास करण घेलो गुजराती का पहला मौलिक उपन्यास माना जाता है।", bn: "তাঁর উপন্যাস করণ ঘেলো গুজরাতির প্রথম মৌলিক উপন্যাস বলে মানা হয়।" }
       items:
-        - { kind: "other", year: 1866, text: { en: "The English Wikipedia article says his historical novel Karan Ghelo, published in 1866, was the first original novel in Gujarati." }, source: { url: "https://en.wikipedia.org/wiki/Nandshankar_Mehta", accessed: "2026-11-18" } }
+        - { kind: "other", year: 1866, text: { en: "The English Wikipedia article says his historical novel Karan Ghelo, published in 1866, was the first original novel in Gujarati.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार 1866 में छपा उनका ऐतिहासिक उपन्यास करण घेलो गुजराती का पहला मौलिक उपन्यास था।", bn: "ইংরেজি উইকিপিডিয়া বলে 1866 সালে বেরোনো তাঁর ঐতিহাসিক উপন্যাস করণ ঘেলো ছিল গুজরাতির প্রথম মৌলিক উপন্যাস।" }, source: { url: "https://en.wikipedia.org/wiki/Nandshankar_Mehta", accessed: "2026-11-18" } }
   - id: "gu-ramanbhai-neelkanth"
     name:
       en: { text: "Ramanbhai Neelkanth" }
+      hi: { text: "रमणभाई नीलकंठ", reading: "ramaṇbhāī nīlkaṇṭh" }
+      bn: { text: "রমণভাই নীলকণ্ঠ", reading: "romonbhāi nilkonṭho" }
     born: 1868
     died: 1928
     era: "colonial"
     bio:
       en: "Ramanbhai Neelkanth was a Gujarati novelist, essayist and literary critic. His humorous novel Bhadrambhadra appeared in 1900."
+      hi: "रमणभाई नीलकंठ गुजराती उपन्यासकार, निबंधकार और साहित्य आलोचक थे। उनका हास्य उपन्यास भद्रंभद्र 1900 में आया।"
+      bn: "রমণভাই নীলকণ্ঠ ছিলেন গুজরাতি ঔপন্যাসিক, প্রাবন্ধিক আর সাহিত্য সমালোচক। তাঁর হাসির উপন্যাস ভদ্রম্ভদ্র 1900 সালে বেরোয়।"
     legacy:
-      text: { en: "His humorous novel Bhadrambhadra is a satire on language and social puritans." }
+      text: { en: "His humorous novel Bhadrambhadra is a satire on language and social puritans.", hi: "उनका हास्य उपन्यास भद्रंभद्र भाषा और समाज के कट्टर शुद्धतावादियों पर व्यंग्य है।", bn: "তাঁর হাসির উপন্যাস ভদ্রম্ভদ্র ভাষা আর সমাজের গোঁড়া শুদ্ধতাবাদীদের নিয়ে ব্যঙ্গ।" }
       items:
-        - { kind: "other", year: 1900, text: { en: "The English Wikipedia article says his humorous novel Bhadrambhadra (1900) was a satire on language and social puritans." }, source: { url: "https://en.wikipedia.org/wiki/Ramanbhai_Neelkanth", accessed: "2026-11-18" } }
+        - { kind: "other", year: 1900, text: { en: "The English Wikipedia article says his humorous novel Bhadrambhadra (1900) was a satire on language and social puritans.", hi: "अंग्रेज़ी विकिपीडिया के अनुसार उनका हास्य उपन्यास भद्रंभद्र (1900) भाषा और समाज के कट्टर शुद्धतावादियों पर व्यंग्य था।", bn: "ইংরেজি উইকিপিডিয়া বলে তাঁর হাসির উপন্যাস ভদ্রম্ভদ্র (1900) ছিল ভাষা আর সমাজের গোঁড়া শুদ্ধতাবাদীদের নিয়ে ব্যঙ্গ।" }, source: { url: "https://en.wikipedia.org/wiki/Ramanbhai_Neelkanth", accessed: "2026-11-18" } }
