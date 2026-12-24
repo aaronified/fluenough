@@ -36,6 +36,14 @@ These are defaults, taken without asking; the owner can change any of them.
 | Checked | Tagged `unreviewed`; no native speaker |
 | Merging | Into `decks-live` once checks pass and the Sonnet review's findings are fixed, without an approving review (owner, 2026-12-24, asked whether to merge them that way: "Yes"). The orchestrating session merges |
 | Readings | Stay in Latin letters, as in the cores |
+| `wiktionary: true` | Left out of the new layers: the meanings are not Wiktionary's text |
+| Sounds and grammar | Compared with the learner's own language (Hindi or Bengali), not with English |
+| Digits and loanwords | Western digits; everyday loanwords (phone, bus, SMS, UPI) are kept |
+| Course words in notes | Keep a Latin reading beside them, in the course's own script |
+| Politeness | Follows the taught form (Malayalam -ൂ commands count as polite; Gujarati તમે is आप and আপনি) |
+| Wrong English | Where the English layer misreads the taught word, Hindi and Bengali follow the word; the errors are reported, not fixed in the same pull request |
+| Creator names | Written in the learner's script with a generated Latin reading |
+| Bengali and Hindustani | Bengali is taught only from Hindi, and Hindustani only from Bengali |
 
 ## What the audit found (2026-12-24)
 
