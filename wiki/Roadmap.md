@@ -239,6 +239,13 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2476](https://github.com/aaronified/fluenough/issues/2476) The script being learnt is drawn small and grey under a huge romanisation
 - [#2478](https://github.com/aaronified/fluenough/issues/2478) The tone comparison tip is cut off with an ellipsis on the introduction card
 - [#2479](https://github.com/aaronified/fluenough/issues/2479) Example sentences lose their romaji or pinyin after the answer
+- [#2481](https://github.com/aaronified/fluenough/issues/2481) "It also means" repeats the meaning already on the card
+- [#2482](https://github.com/aaronified/fluenough/issues/2482) Web: the dictionary popup only repeats the meaning and does not say dictionaries are unavailable
+- [#2483](https://github.com/aaronified/fluenough/issues/2483) Hiragana says "Learn these before anything else" but is unit 8 on the Japanese path
+- [#2484](https://github.com/aaronified/fluenough/issues/2484) Poems lose their line breaks
+- [#2485](https://github.com/aaronified/fluenough/issues/2485) The A1 badge asks for 48,487 cards in Japanese, and the course shows about 2,300 hours left
+- [#2486](https://github.com/aaronified/fluenough/issues/2486) Decks and Progress give very different hours left for the same course
+- [#2487](https://github.com/aaronified/fluenough/issues/2487) Word counts disagree between Today, Progress, the path milestones and Achievements
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -313,8 +320,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#325](https://github.com/aaronified/fluenough/issues/325) Audio drills: the audio service, controls and queue
 - [#326](https://github.com/aaronified/fluenough/issues/326) Audio drills: grading by the recogniser and the screen-off fallback
 - [#328](https://github.com/aaronified/fluenough/issues/328) Explain mistakes: rules a card can name
-- [#328](https://github.com/aaronified/fluenough/issues/328) Explain mistakes: rules a card can name
-- [#329](https://github.com/aaronified/fluenough/issues/329) Explain mistakes: known mistakes per sentence
 - [#329](https://github.com/aaronified/fluenough/issues/329) Explain mistakes: known mistakes per sentence
 - [#330](https://github.com/aaronified/fluenough/issues/330) Explain mistakes: in every grammar drill, with content
 - [#332](https://github.com/aaronified/fluenough/issues/332) Handwriting: stroke data
@@ -322,6 +327,8 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#334](https://github.com/aaronified/fluenough/issues/334) Handwriting: tracing and drawing blind, recorded as Write
 - [#341](https://github.com/aaronified/fluenough/issues/341) Listening in context: owner decisions before building
 - [#342](https://github.com/aaronified/fluenough/issues/342) Listening in context: a context field and the validator
+- [#342](https://github.com/aaronified/fluenough/issues/342) Listening in context: a context field and the validator
+- [#343](https://github.com/aaronified/fluenough/issues/343) Listening in context: scheduling and the drill
 - [#343](https://github.com/aaronified/fluenough/issues/343) Listening in context: scheduling and the drill
 - [#344](https://github.com/aaronified/fluenough/issues/344) Listening in context: content, in phases
 - [#345](https://github.com/aaronified/fluenough/issues/345) Release signing: developer console account and registration
