@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
@@ -12,7 +14,9 @@ import '../../ui/theme.dart';
 ///
 /// One connected row, 64 tall and 4 apart, round (28) at the group's outer
 /// ends and 10 inside, at every text size (owner, 2026-10-29: "four buttons
-/// in one row", where the Continue button sits on the other drills).
+/// in one row", where the Continue button sits on the other drills). The four
+/// labels are always one size and on one line, as are the four intervals:
+/// where the widest is wider than its button, all four are drawn smaller.
 class RatingButtons extends StatelessWidget {
   const RatingButtons({
     super.key,
@@ -31,9 +35,61 @@ class RatingButtons extends StatelessWidget {
   static const double _inner = AppRadii.chip;
   static const double _gap = 4;
 
+  /// Each side of a button's text.
+  static const double _side = 4;
+
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) =>
+      LayoutBuilder(builder: (context, box) => _row(context, box.maxWidth));
+
+  /// [style], smaller where the widest of [texts] is wider than [room].
+  TextStyle _fitted(
+    BuildContext context,
+    TextStyle style,
+    Iterable<String> texts,
+    double room,
+  ) {
+    var widest = 0.0;
+    for (final text in texts) {
+      final painter = TextPainter(
+        text: TextSpan(text: text, style: style),
+        textDirection: Directionality.of(context),
+        textScaler: MediaQuery.textScalerOf(context),
+        locale: Localizations.maybeLocaleOf(context),
+        maxLines: 1,
+      )..layout();
+      widest = math.max(widest, painter.width);
+      painter.dispose();
+    }
+    if (widest <= room) return style;
+    final scale = room / widest;
+    return style.apply(fontSizeFactor: scale, letterSpacingFactor: scale);
+  }
+
+  Widget _row(BuildContext context, double width) {
     final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context).textTheme;
+    const grades = SelfGrade.values;
+    // What a button leaves its text, less a pixel for rounding.
+    final room = math.max(
+      1.0,
+      (width - _gap * (grades.length - 1)) / grades.length - 2 * _side - 1,
+    );
+    final labelStyle = _fitted(
+      context,
+      theme.titleMedium!.copyWith(fontWeight: FontWeight.w700),
+      <String>[for (final grade in grades) _label(l10n, grade)],
+      room,
+    );
+    final intervalStyle = _fitted(
+      context,
+      theme.labelMedium!.copyWith(fontWeight: FontWeight.w400),
+      <String>[
+        if (intervalFor case final interval?)
+          for (final grade in grades) l10n.rateInterval(interval(grade)),
+      ],
+      room,
+    );
 
     Widget button(SelfGrade grade, BorderRadiusDirectional radius) => Expanded(
       child: _RatingButton(
@@ -43,6 +99,8 @@ class RatingButtons extends StatelessWidget {
           final interval? => l10n.rateInterval(interval(grade)),
           null => null,
         },
+        labelStyle: labelStyle,
+        intervalStyle: intervalStyle,
         radius: radius,
         onPressed: () => onRate(grade),
       ),
@@ -97,6 +155,8 @@ class _RatingButton extends StatelessWidget {
     required this.grade,
     required this.label,
     required this.interval,
+    required this.labelStyle,
+    required this.intervalStyle,
     required this.radius,
     required this.onPressed,
   });
@@ -106,14 +166,17 @@ class _RatingButton extends StatelessWidget {
 
   /// Null when nothing is scheduled: the button is its label alone.
   final String? interval;
+
+  /// The sizes the row's four buttons share.
+  final TextStyle labelStyle;
+  final TextStyle intervalStyle;
   final BorderRadiusDirectional radius;
   final VoidCallback onPressed;
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
+    final scheme = Theme.of(context).colorScheme;
     final (Color bg, Color fg) = switch (grade) {
       SelfGrade.again => (scheme.errorContainer, scheme.onErrorContainer),
       SelfGrade.hard => (
@@ -136,7 +199,7 @@ class _RatingButton extends StatelessWidget {
         foregroundColor: fg,
         minimumSize: const Size(0, 64),
         padding: const EdgeInsetsDirectional.symmetric(
-          horizontal: 4,
+          horizontal: RatingButtons._side,
           vertical: 8,
         ),
         shape: RoundedRectangleBorder(borderRadius: radius),
@@ -153,19 +216,15 @@ class _RatingButton extends StatelessWidget {
             Text(
               label,
               textAlign: TextAlign.center,
-              style: theme.textTheme.titleMedium!.copyWith(
-                color: fg,
-                fontWeight: FontWeight.w700,
-              ),
+              style: labelStyle.copyWith(color: fg),
             ),
             if (interval case final interval?) ...<Widget>[
               const SizedBox(height: 2),
               Text(
                 interval,
                 textAlign: TextAlign.center,
-                style: theme.textTheme.labelMedium!.copyWith(
+                style: intervalStyle.copyWith(
                   color: fg.withValues(alpha: 0.85),
-                  fontWeight: FontWeight.w400,
                 ),
               ),
             ],

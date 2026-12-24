@@ -93,6 +93,7 @@ class _PassageRow extends StatelessWidget {
     final reading = lines.reading;
     final source = passage.source ?? entry.deck.source;
     return MergeSemantics(
+      // hint-ok: shows text
       child: InkWell(
         onTap: onTap,
         child: Padding(

@@ -351,6 +351,10 @@ void main() {
         FacetAnswer.flagged(<PointerTag>{PointerTag.readingWrong}),
       );
       await tester.pump();
+      // The tabs scroll, each as wide as its name: in the test's wide letters
+      // the second starts at the edge of a narrow phone.
+      await tester.ensureVisible(find.byKey(ReviewQueuePage.flaggedTabKey));
+      await tester.pumpAndSettle();
       await tester.tap(find.byKey(ReviewQueuePage.flaggedTabKey));
       await tester.pumpAndSettle();
       expect(find.text(l10n.reviewFlaggedAll(1)), findsOneWidget);
