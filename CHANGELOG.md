@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.16.0] - 2026-12-24
+
 - **Five more app languages.** The app now speaks Hindi, Bengali, Gujarati, Tamil and Telugu, following your phone or the language you choose in Settings.
 - **Questions no longer give the answer away.** Choosing the word for a phrase now shows its meaning, not the phrase itself, the example under the typing box is never the answer, and a letter's sound stays hidden until you have answered.
 - **Two right answers are never marked wrong.** Choices no longer offer a second word with the same meaning, and typing another word of the course that means the same is accepted.
