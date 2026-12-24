@@ -310,6 +310,8 @@ adjectives, verbs) are full tables covering every word, as Bengali's are
   too. Never run `tools/deck_index.py` locally: it runs the full
   validator. On a conflict in `decks/index.json`, take `decks-live`'s side.
 
+**Courses taught from Hindi and Bengali** (owner, 2026-12-24: "Next we need content translations. Telugu, kannada, marathi, tamil, and malayalam from Hindi and Bengali. Then all languages from Hindi and Bengali. After the fixes. Put one opus session for each (3 together)."): after the app review's fixes, one Opus session per course, three at a time, writes its Hindi and Bengali layers; first those five courses, then every course. The plan is [Plan-Content-Translation](wiki/Plan-Content-Translation.md).
+
 ## Mockups, issues and dependencies
 
 - **Mockups** follow `docs/mockups/README.md`: build the approved specs

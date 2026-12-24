@@ -30,6 +30,7 @@
 **4. Translation guide**
 - [Translation Guide](Translation-Guide)
 - [Interface translation](Plan-Interface-Translation)
+- [Content translation](Plan-Content-Translation)
 
 **5. Building on iOS**
 - [iOS Build Guide](iOS-Build-Guide)
