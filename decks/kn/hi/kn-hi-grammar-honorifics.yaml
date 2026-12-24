@@ -6,4 +6,11 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "maadu": "करना"
+    "hoogu": "जाना"
+    "baru": "आना"
+    "tinnu": "खाना"
+    "kudi": "पीना"
+    "oodu": "पढ़ना"

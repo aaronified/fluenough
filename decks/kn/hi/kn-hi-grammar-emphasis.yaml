@@ -6,4 +6,9 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "pustaka": "किताब"
+    "mane": "घर"
+    "avanu": "वह (पुरुष)"
+    "avalu": "वह (महिला)"

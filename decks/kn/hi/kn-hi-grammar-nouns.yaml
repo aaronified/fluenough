@@ -3,7 +3,19 @@ id: "kn-hi-grammar-nouns"
 kind: "layer"
 core: "kn-grammar-nouns"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "संज्ञा: बहुवचन और कारक"
+description: "बहुवचन, और 'में', 'को', 'से' और 'का' के प्रत्यय, जो अक्सर y या -ಇನ- (-ina-) से जुड़ते हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "संज्ञा के प्रत्यय"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "mane": "घर"
+    "pustaka": "किताब"
+    "angadi": "दुकान"
+    "koone": "कमरा"
+    "bassu": "बस"
+    "uuru": "शहर"
+  notes: "-ಗಳು (-gaḷu) से बहुवचन बनता है। -e या -i वाली संज्ञा में प्रत्यय y से जुड़ते हैं: ಮನೆಯಲ್ಲಿ (maneyalli)। -a वाली संज्ञा में उनसे पहले -ದ- (-da-) आता है और 'को' के लिए -ಕ್ಕೆ (-kke): ಪುಸ್ತಕದಲ್ಲಿ (pustakadalli), ಪುಸ್ತಕಕ್ಕೆ (pustakakke)। -u वाली बहुत-सी संज्ञाओं में -ಇನ- (-ina-) आता है: ಊರಿನಲ್ಲಿ (ūrinalli)। जहाँ दो रूप दिए हैं, दूसरा रोज़ की बोलचाल का है।"

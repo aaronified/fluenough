@@ -3,7 +3,26 @@ id: "kn-bn-grammar-imperatives"
 kind: "layer"
 core: "kn-grammar-imperatives"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অনুজ্ঞা: কাউকে কিছু করতে বলা"
+description: "করো, করুন, চলো করি: বন্ধুকে, সম্মান দিয়ে বা একাধিক জনকে বলার রূপ, আর 'চলো করি'-র রূপ। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "অনুজ্ঞার রূপ"
+  slot_name: "পুরুষ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "ನೀನು (you, to a friend)": "বন্ধুকে (একজন)"
+    "ನೀವು (you, polite or more than one)": "সম্মান দিয়ে, বা একাধিক জনকে"
+    "ನಾವು (let us)": "চলো, আমরা একসঙ্গে"
+  entries:
+    "hogu": "যাওয়া"
+    "tinnu": "খাওয়া"
+    "maadu": "করা"
+    "bare": "লেখা"
+    "odu": "পড়া"
+    "kudi": "পান করা; খাওয়া (জল, চা)"
+    "baa": "আসা"
+    "nodu": "দেখা"
+    "kelu": "শোনা; জিজ্ঞেস করা"
+  notes: "বন্ধুকে বলতে ক্রিয়ার মূলটাই যথেষ্ট: ಹೋಗು (hōgu), যাও; ತಿನ್ನು (tinnu), খাও। সম্মান দিয়ে বা একাধিক জনকে বলতে -ಿ (-i) বা -ಿರಿ (-iri) জোড়ে: ಹೋಗಿ (hōgi), যান; ಬರೆಯಿರಿ (bareyiri), লিখুন। 'চলো করি' বলতে -ೋಣ (-ōṇa) জোড়ে: ಹೋಗೋಣ (hōgōṇa), চলো যাই। ಬಾ (bā) (এসো)-র সম্মানের রূপ ಬನ್ನಿ (banni)।"
