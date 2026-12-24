@@ -13,11 +13,11 @@ recommendations:
     creator: ["mag-phani-majumdar"]
     year: 1961
     level: "B1"
-    briefing: { en: "A Magahi film released in 1961 and directed by Phani Majumdar." }
+    briefing: { en: "A Magahi film released in 1961 and directed by Phani Majumdar.", hi: "1961 में आई मगही फ़िल्म, निर्देशक फणी मजूमदार।", bn: "1961 সালে মুক্তি পাওয়া মগহি সিনেমা, পরিচালক ফণী মজুমদার।" }
     questions:
-      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["Phani Majumdar", "Prakash Jha", "Goutam Ghose"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "In which year was it released?" }, options: { en: ["1933", "1961", "1984"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "In which language is the film?" }, options: { en: ["Maithili", "Bhojpuri", "Magahi"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who directed the film?", hi: "फ़िल्म का निर्देशन किसने किया?", bn: "ছবিটা কার পরিচালনা?" }, options: { en: ["Phani Majumdar", "Prakash Jha", "Goutam Ghose"], hi: ["फणी मजूमदार", "प्रकाश झा", "गौतम घोष"], bn: ["ফণী মজুমদার", "প্রকাশ ঝা", "গৌতম ঘোষ"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it released?", hi: "यह किस साल आई?", bn: "এটা কোন সালে মুক্তি পায়?" }, options: { en: ["1933", "1961", "1984"], hi: ["1933", "1961", "1984"], bn: ["1933", "1961", "1984"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which language is the film?", hi: "फ़िल्म किस भाषा में है?", bn: "সিনেমাটা কোন ভাষায়?" }, options: { en: ["Maithili", "Bhojpuri", "Magahi"], hi: ["मैथिली", "भोजपुरी", "मगही"], bn: ["মৈথিলি", "ভোজপুরি", "মগহি"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Phool_Bahadur
   - id: "mag-rec-fool-bahadur"
@@ -27,9 +27,9 @@ recommendations:
     year: 1928
     level: "B1"
     script: "devanagari"
-    briefing: { en: "Fool Bahadur is a comic novel in Magahi by Jayanath Pati, published in 1928 on April Fools' Day. English Wikipedia calls it the first novel written in Magahi." }
+    briefing: { en: "Fool Bahadur is a comic novel in Magahi by Jayanath Pati, published in 1928 on April Fools' Day. English Wikipedia calls it the first novel written in Magahi.", hi: "फूल बहादुर जयनाथ पति का मगही हास्य उपन्यास है, जो 1928 में अप्रैल फ़ूल के दिन छपा। अंग्रेज़ी विकिपीडिया इसे मगही का पहला उपन्यास कहता है।", bn: "ফুল বাহাদুর জয়নাথ পতির মগহি হাসির উপন্যাস, 1928 সালে এপ্রিল ফুলের দিন বেরোয়। ইংরেজি উইকিপিডিয়া একে মগহিতে লেখা প্রথম উপন্যাস বলে।" }
     questions:
-      - { id: "q1", prompt: { en: "Who wrote the novel?" }, options: { en: ["Jayanath Pati", "Mathura Prasad Naveen", "Phani Majumdar"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What kind of novel is it?" }, options: { en: ["A detective novel", "A comic novel", "A travel novel"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "On which day was it published?" }, options: { en: ["Independence Day", "New Year's Day", "April Fools' Day"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who wrote the novel?", hi: "उपन्यास किसने लिखा?", bn: "উপন্যাসটা কে লিখেছেন?" }, options: { en: ["Jayanath Pati", "Mathura Prasad Naveen", "Phani Majumdar"], hi: ["जयनाथ पति", "मथुरा प्रसाद नवीन", "फणी मजूमदार"], bn: ["জয়নাথ পতি", "মথুরা প্রসাদ নবীন", "ফণী মজুমদার"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What kind of novel is it?", hi: "यह किस तरह का उपन्यास है?", bn: "এটা কী ধরনের উপন্যাস?" }, options: { en: ["A detective novel", "A comic novel", "A travel novel"], hi: ["जासूसी उपन्यास", "हास्य उपन्यास", "सफ़र का उपन्यास"], bn: ["গোয়েন্দা উপন্যাস", "হাসির উপন্যাস", "ভ্রমণ উপন্যাস"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "On which day was it published?", hi: "यह किस दिन छपा?", bn: "এটা কোন দিন বেরোয়?" }, options: { en: ["Independence Day", "New Year's Day", "April Fools' Day"], hi: ["स्वतंत्रता दिवस", "नए साल का दिन", "अप्रैल फ़ूल का दिन"], bn: ["স্বাধীনতা দিবস", "নববর্ষের দিন", "এপ্রিল ফুলের দিন"] }, answer: 3 }
     tags: ["unreviewed"]
