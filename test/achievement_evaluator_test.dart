@@ -719,5 +719,35 @@ void main() {
       expect(shown(inPlace), shown(_evaluate(log, facts)));
       expect(inPlace['level-a1']!.status, AchievementStatus.earned);
     });
+
+    test('a word missed one evening and right the next morning is not known, '
+        'in the packed log as in the events (#2407)', () async {
+      final facts = courseFacts();
+      final log = FixtureLog(_start);
+      log.answer('zz-301', log.day(0, 20), grade: 0);
+      log.answer('zz-301', log.day(1, 7));
+      // Asked before the due hour, it counts as asked when it fell due.
+      final progress = RecentAnswers(log.events);
+      expect(progress.of('zz-301').level, MasteryLevel.learning);
+      final packed = PackedLog.of(log.events);
+      final repacked = RecentAnswers(packed.events);
+      expect(repacked.of('zz-301').level, MasteryLevel.learning);
+      final history = KnownHistory.of(packed.events);
+      expect(history.cardKnownAt('zz-301'), isNull);
+      final report = await achievementsInPlace(
+        AchievementJob(
+          language: 'zz',
+          facts: facts,
+          log: packed,
+          parameters: const <DrillMode, List<double>>{},
+        ),
+      );
+      List<Object?> shown(AchievementReport r) => <Object?>[
+        for (final x in r.results)
+          (x.def.id, x.status, x.have, x.need, x.earnedAt),
+      ];
+      expect(shown(report), shown(_evaluate(log, facts)));
+      expect(report['set-family']!.have, 0);
+    });
   });
 }

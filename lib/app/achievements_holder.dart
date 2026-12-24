@@ -432,7 +432,8 @@ int _modeMask(Card card) {
 /// a graph of events and their states, copied object by object on the UI
 /// isolate. Only what the rules read is kept: the card, its skill and
 /// script, the moment, the grade, whether it has the shape of placement
-/// credit, and the stability and last review of the state before it.
+/// credit, and the stability, last review and due moment of the state before
+/// it: all that [Fsrs.retrievability] reads.
 ///
 /// The web build packs too (in place, on the one isolate there), so every
 /// list must be one JavaScript has: no `Int64List` or `Uint64List`. The
@@ -450,6 +451,7 @@ class PackedLog {
     required this.at,
     required this.stability,
     required this.lastReviewAt,
+    required this.dueAt,
   });
 
   /// [events], packed at once.
@@ -475,10 +477,13 @@ class PackedLog {
   /// Microseconds since the epoch, as doubles (web-safe; exact).
   final Float64List at;
 
-  /// Of the state before, where [_before] is set; [lastReviewAt] in
-  /// microseconds since the epoch, as [at] is.
+  /// Of the state before, where [_before] is set; [lastReviewAt] and
+  /// [dueAt] in microseconds since the epoch, as [at] is. The due moment
+  /// counts: a pair answered on its due day, before the due hour, counts as
+  /// answered when it fell due (#2407).
   final Float64List stability;
   final Float64List lastReviewAt;
+  final Float64List dueAt;
 
   static const int _credit = 1;
   static const int _before = 2;
@@ -507,7 +512,10 @@ class PackedLog {
         stability: stability[i],
         difficulty: 0,
         intervalDays: 0,
-        dueAt: last,
+        dueAt: DateTime.fromMicrosecondsSinceEpoch(
+          dueAt[i].toInt(),
+          isUtc: last.isUtc,
+        ),
         lastReviewAt: last,
       );
     }
@@ -552,6 +560,7 @@ class PackedLogBuilder {
   final List<double> _at = <double>[];
   final List<double> _stability = <double>[];
   final List<double> _last = <double>[];
+  final List<double> _due = <double>[];
 
   int _cardAt(String id) => _cardIndex[id] ??= (_cards..add(id)).length - 1;
 
@@ -573,6 +582,7 @@ class PackedLogBuilder {
     _at.add(e.at.microsecondsSinceEpoch.toDouble());
     _stability.add(before?.stability ?? 0);
     _last.add(before?.lastReviewAt.microsecondsSinceEpoch.toDouble() ?? 0);
+    _due.add(before?.dueAt.microsecondsSinceEpoch.toDouble() ?? 0);
   }
 
   void addAll(Iterable<ReviewEvent> events) {
@@ -593,6 +603,7 @@ class PackedLogBuilder {
       _at,
       _stability,
       _last,
+      _due,
     ]) {
       list.clear();
     }
@@ -612,5 +623,6 @@ class PackedLogBuilder {
     at: Float64List.fromList(_at),
     stability: Float64List.fromList(_stability),
     lastReviewAt: Float64List.fromList(_last),
+    dueAt: Float64List.fromList(_due),
   );
 }
