@@ -1,0 +1,29 @@
+schema: 1
+id: "mr-bn-grammar-imperatives"
+kind: "layer"
+core: "mr-grammar-imperatives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "আদেশ: কাউকে কিছু করতে বলা"
+description: "করো, করুন, চলো করি: আদেশের রূপ, বন্ধুকে, অনেককে বা সম্মান দিয়ে, আর 'চলো'। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "আদেশের রূপ"
+  slot_name: "পুরুষ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "तू (you, to a friend)": "তুমি, বন্ধুকে (একজন)"
+    "तुम्ही (you, polite or more than one)": "আপনি, সম্মান দিয়ে বা অনেককে"
+    "आपण (let us)": "চলো, একসঙ্গে"
+  entries:
+    "jaane": "যাওয়া"
+    "karne": "করা"
+    "bolne": "বলা; কথা বলা"
+    "khaane": "খাওয়া"
+    "yene": "আসা"
+    "lihine": "লেখা"
+    "vaachne": "পড়া"
+    "pine": "খাওয়া (জল, চা)"
+    "aikne": "শোনা"
+    "thaambne": "থামা; দাঁড়ানো"
+  notes: "বন্ধুকে বলার রূপ শুধু মূলটা: बोल (bol), বলো, আর कर (kar), করো। একের বেশি লোককে বা সম্মানের 'আপনি'-কে বলতে -ा (-ā) জুড়ুন: करा (karā), করুন। ये (ye) (এসো) আর पी (pi) (খাও) মূল বদলায়: या (yā) আর प्या (pyā)। 'চলো' বোঝাতে মূলের সঙ্গে ऊ या (ū yā): करू या (karu yā), চলো করি।"

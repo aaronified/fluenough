@@ -1,0 +1,19 @@
+schema: 1
+id: "mr-bn-grammar-continuous"
+kind: "layer"
+core: "mr-grammar-continuous"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ঘটমান বর্তমান"
+description: "আমি যাচ্ছি, ও আসছে: এখন যা হচ্ছে, পুরো রূপে আর মুখের কথার ছোট রূপে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ঘটমান বর্তমান"
+  slot_name: "পুরুষ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "jaane": "যাওয়া"
+    "yene": "আসা"
+    "karne": "করা"
+    "shikne": "শেখা"
+  notes: "মূলের সঙ্গে -त (-ta), তারপর পুরুষ অনুযায়ী आहे (āhe): मी जात आहे (mi jāt āhe), আমি যাচ্ছি। পুরো রূপে লিঙ্গ বোঝা যায় না। মুখের কথায় দুটো জুড়ে যায়, আর তখন লিঙ্গ বোঝা যায়: ছেলে বলে जातोय (jātoy), মেয়ে जातेय (jātey); ছেলেকে तू जातोयस (tu jātoyas), মেয়েকে जातेयस (jāteyas)। এখানে পুরো রূপটা আগে, ছোট রূপগুলোও ঠিক ধরা হয়।"

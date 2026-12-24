@@ -1,0 +1,19 @@
+schema: 1
+id: "mr-bn-grammar-past"
+kind: "layer"
+core: "mr-grammar-past"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অতীত"
+description: "আমি গেলাম, ও এল: অকর্মক ক্রিয়ার সাধারণ অতীত, পুরুষ আর লিঙ্গ অনুযায়ী। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "সাধারণ অতীত, অকর্মক ক্রিয়া"
+  slot_name: "পুরুষ আর লিঙ্গ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "jaane": "যাওয়া"
+    "yene": "আসা"
+    "basne": "বসা"
+    "uthne": "ওঠা"
+  notes: "মূল, তারপর -ल- (-la-), তারপর কর্তার সঙ্গে মেলানো শেষাংশ: ছেলে বলে मी गेलो (mi gelo), মেয়ে मी गेले (mi gele); ছেলেকে तू गेलास (tu gelās), মেয়েকে तू गेलीस (tu gelis); तो गेला (to gelā), ती गेली (ti geli), ते (te) गेले (gele)। आम्ही (āmhi) নেয় -लो (-lo), আর तुम्ही (tumhi) নেয় -लात (-lāt), প্রায়ই ছোট হয়ে -ला (-lā)। जाणे (jāṇe) আর येणे (yeṇe)-এর নিজের মূল আছে: गेला (gelā), आला (ālā)। কর্ম থাকলে নিয়ম আলাদা: 'সাধারণ ভুল' দেখুন।"
