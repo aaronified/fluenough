@@ -1,0 +1,27 @@
+schema: 1
+id: "kn-bn-about-me"
+kind: "layer"
+core: "kn-about-me"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "kn-0196":
+    native: "নাম"
+    examples:
+      "ನನ್ನ ಹೆಸರು ರವಿ.":
+        native: "আমার নাম রবি।"
+        bases: { "ಹೆಸರು": "নাম", "ರವಿ": "রবি" }
+  "kn-0199":
+    bases: { "ನಾನು": "আমি", "ಬಂದಿದ್ದೇನೆ": "আসা" }
+  "kn-0200":
+    bases: { "ನಾನು": "আমি", "ಇದ್ದೇನೆ": "থাকা; আছে; বাস করা" }
+  "kn-0203":
+    examples:
+      "ಕೆಲಸ ಆಯಿತು.":
+        native: "কাজ হয়ে গেছে।"
+        bases: { "ಕೆಲಸ": "কাজ", "ಆಯಿತು": "হয়ে গেছে" }
+  "kn-0206":
+    examples:
+      "ಭಾರತದಲ್ಲಿ ಹಲವು ಭಾಷೆ ಇದೆ.":
+        bases: { "ಇದೆ": "আছে (বহুবচন)" }

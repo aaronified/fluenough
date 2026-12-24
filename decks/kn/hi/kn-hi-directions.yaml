@@ -1,0 +1,29 @@
+schema: 1
+id: "kn-hi-directions"
+kind: "layer"
+core: "kn-directions"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "kn-0371":
+    examples:
+      "ನನ್ನ ಮುಂದೆ ಕುಳಿತುಕೊಳ್ಳಿ.":
+        bases: { "ನನ್ನ": "मेरा" }
+      "ಮನೆಯ ಮುಂದೆ ಮರ ಇದೆ.":
+        bases: { "ಮರ": "पेड़", "ಇದೆ": "होना" }
+  "kn-0372":
+    examples:
+      "ಅವನು ಹಿಂದೆ ಇಲ್ಲಿ ಇದ್ದ.":
+        bases: { "ಇದ್ದ": "होना" }
+  "kn-0373":
+    examples:
+      "ಗಡಿ ಹತ್ತಿರ ಇದೆ.":
+        bases: { "ಇದೆ": "है" }
+  "kn-0377":
+    examples:
+      "ನಾನು ದಾರಿ ತಪ್ಪಿದ್ದೇನೆ.":
+        native: "मैं रास्ता भटक गया हूँ।"
+        bases: { "ನಾನು": "मैं", "ತಪ್ಪಿದ್ದೇನೆ": "भटकना; चूकना" }
+      "ಅವನು ನನಗೆ ದಾರಿ ತೋರಿಸುತ್ತಾನೆ.":
+        bases: { "ನನಗೆ": "मुझे; मुझको" }

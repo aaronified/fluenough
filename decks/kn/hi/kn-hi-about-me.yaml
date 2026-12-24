@@ -1,0 +1,27 @@
+schema: 1
+id: "kn-hi-about-me"
+kind: "layer"
+core: "kn-about-me"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "kn-0196":
+    native: "नाम"
+    examples:
+      "ನನ್ನ ಹೆಸರು ರವಿ.":
+        native: "मेरा नाम रवि है।"
+        bases: { "ಹೆಸರು": "नाम", "ರವಿ": "रवि" }
+  "kn-0199":
+    bases: { "ನಾನು": "मैं", "ಬಂದಿದ್ದೇನೆ": "आना" }
+  "kn-0200":
+    bases: { "ನಾನು": "मैं", "ಇದ್ದೇನೆ": "होना; पास होना; रहना" }
+  "kn-0203":
+    examples:
+      "ಕೆಲಸ ಆಯಿತು.":
+        native: "काम हो गया।"
+        bases: { "ಕೆಲಸ": "काम", "ಆಯಿತು": "हो गया" }
+  "kn-0206":
+    examples:
+      "ಭಾರತದಲ್ಲಿ ಹಲವು ಭಾಷೆ ಇದೆ.":
+        bases: { "ಇದೆ": "है (बहुवचन)" }
