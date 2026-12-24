@@ -1,0 +1,27 @@
+schema: 1
+id: "mai-bn-grammar-adjectives"
+kind: "layer"
+core: "mai-grammar-adjectives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বর্ণনার শব্দ"
+description: "মৈথিলী বিশেষণ কোথায় বসে: নিজের বিশেষ্যের আগে, বা বিশেষ্যের পরে \"হওয়া\"-র সঙ্গে। এটা কখনও বদলায় না। মৈথিলীভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "বর্ণনার শব্দ"
+  slot_name: "জায়গা"
+  slots:
+    "before-noun": "বিশেষ্যের আগে"
+    "predicate": "বিশেষ্যের পরে, अछि (achi)-র সঙ্গে"
+  entries:
+    "paigh": "বড়"
+    "chhot": "ছোট"
+    "nik": "ভালো"
+    "kharab": "খারাপ"
+    "nav": "নতুন"
+    "puran": "পুরনো (জিনিসের বেলায়)"
+    "sundar": "সুন্দর"
+    "saf": "পরিষ্কার"
+    "bhari": "ভারী"
+    "ujjar": "সাদা"
+  notes: "বিশেষণ তার বিশেষ্যের আগে বসে, লিঙ্গ বা বচনে বদলায় না: पैघ घर (paigh ghar)। বিশেষ্যের পরে বসলে, বাক্যের শেষে ক্রিয়া अछि (achi) আসে: ई घर पैघ अछि (ī ghar paigh achi)। \"খুব\" বলতে বিশেষণের আগে बहुत (bahut) বা खूब (khūb) বসান।"

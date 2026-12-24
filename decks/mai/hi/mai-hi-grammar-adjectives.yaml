@@ -1,0 +1,27 @@
+schema: 1
+id: "mai-hi-grammar-adjectives"
+kind: "layer"
+core: "mai-grammar-adjectives"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "विशेषण"
+description: "मैथिली का विशेषण कहाँ आता है: अपनी संज्ञा से पहले, या संज्ञा के बाद \"होना\" के साथ। यह कभी नहीं बदलता। अभी तक मैथिली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "विशेषण"
+  slot_name: "जगह"
+  slots:
+    "before-noun": "संज्ञा से पहले"
+    "predicate": "संज्ञा के बाद, अछि (achi) के साथ"
+  entries:
+    "paigh": "बड़ा"
+    "chhot": "छोटा"
+    "nik": "अच्छा"
+    "kharab": "ख़राब; बुरा"
+    "nav": "नया"
+    "puran": "पुराना (चीज़ों के लिए)"
+    "sundar": "सुंदर"
+    "saf": "साफ़"
+    "bhari": "भारी"
+    "ujjar": "सफ़ेद"
+  notes: "विशेषण अपनी संज्ञा से पहले आता है और लिंग या वचन के साथ नहीं बदलता: पैघ घर (paigh ghar)। संज्ञा के बाद, वाक्य के आख़िर में, क्रिया अछि (achi) आती है: ई घर पैघ अछि (ī ghar paigh achi)। \"बहुत\" कहने के लिए विशेषण से पहले बहुत (bahut) या खूब (khūb) लगाइए।"
