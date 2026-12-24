@@ -14,11 +14,11 @@ recommendations:
     creator: ["hne-habib-tanvir"]
     year: 1972
     level: "B1"
-    briefing: { en: "A play by Habib Tanvir in the Chhattisgarhi Nach style, staged in 1972. It is based on a comic folk tale in which an old man falls in love with a young woman, who later elopes with another young man." }
+    briefing: { en: "A play by Habib Tanvir in the Chhattisgarhi Nach style, staged in 1972. It is based on a comic folk tale in which an old man falls in love with a young woman, who later elopes with another young man.", hi: "हबीब तनवीर का छत्तीसगढ़ी नाच शैली का नाटक, जो 1972 में खेला गया। यह एक मज़ेदार लोककथा पर है, जिसमें एक बूढ़े को एक जवान औरत से प्यार हो जाता है, जो बाद में किसी और नौजवान के साथ भाग जाती है।", bn: "ছত্তিশগড়ি নাচ শৈলীতে হাবিব তনভিরের নাটক, 1972 সালে মঞ্চস্থ। একটা মজার লোককথা থেকে, যাতে এক বুড়ো এক তরুণীর প্রেমে পড়ে, আর সে পরে অন্য এক তরুণের সঙ্গে পালিয়ে যায়।" }
     questions:
-      - { id: "q1", prompt: { en: "Which folk style does the play use?" }, options: { en: ["Nach", "Kathakali", "Yakshagana"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who falls in love with the young woman?" }, options: { en: ["A young soldier", "An old man", "A merchant's son"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What kind of tale is it based on?" }, options: { en: ["A war epic", "A ghost story", "A comic folk tale"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Which folk style does the play use?", hi: "नाटक किस लोक शैली में है?", bn: "নাটকটা কোন লোকশৈলীতে?" }, options: { en: ["Nach", "Kathakali", "Yakshagana"], hi: ["नाच", "कथकली", "यक्षगान"], bn: ["নাচ", "কথাকলি", "যক্ষগান"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who falls in love with the young woman?", hi: "जवान औरत से किसे प्यार हो जाता है?", bn: "তরুণীর প্রেমে কে পড়ে?" }, options: { en: ["A young soldier", "An old man", "A merchant's son"], hi: ["एक जवान सिपाही", "एक बूढ़ा आदमी", "एक व्यापारी का बेटा"], bn: ["এক তরুণ সৈনিক", "এক বুড়ো লোক", "এক ব্যবসায়ীর ছেলে"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What kind of tale is it based on?", hi: "यह किस तरह की कथा पर है?", bn: "এটা কী ধরনের কাহিনি থেকে?" }, options: { en: ["A war epic", "A ghost story", "A comic folk tale"], hi: ["युद्ध का महाकाव्य", "भूत की कहानी", "मज़ेदार लोककथा"], bn: ["যুদ্ধের মহাকাব্য", "ভূতের গল্প", "মজার লোককথা"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Habib Tanvir
   - id: "hne-rec-charandas-chor"
@@ -27,9 +27,9 @@ recommendations:
     creator: ["hne-habib-tanvir"]
     year: 1975
     level: "B1"
-    briefing: { en: "Habib Tanvir's best known play, about a thief in the manner of Robin Hood. It uses the Chhattisgarhi Nach style, with a chorus that comments through song." }
+    briefing: { en: "Habib Tanvir's best known play, about a thief in the manner of Robin Hood. It uses the Chhattisgarhi Nach style, with a chorus that comments through song.", hi: "हबीब तनवीर का सबसे मशहूर नाटक, रॉबिन हुड जैसे एक चोर के बारे में। यह छत्तीसगढ़ी नाच शैली में है, जिसमें कोरस गीतों से टिप्पणी करता चलता है।", bn: "হাবিব তনভিরের সবচেয়ে পরিচিত নাটক, রবিন হুডের মতো এক চোরকে নিয়ে। ছত্তিশগড়ি নাচ শৈলীতে, যাতে কোরাস গান গেয়ে মন্তব্য করে।" }
     questions:
-      - { id: "q1", prompt: { en: "What is Charandas?" }, options: { en: ["A thief", "A king", "A priest"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What does the chorus do in this style?" }, options: { en: ["Sells tickets", "Comments through song", "Paints the set"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which award did the play win at Edinburgh in 1982?" }, options: { en: ["The Booker Prize", "The Jnanpith Award", "A Fringe First"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What is Charandas?", hi: "चरणदास क्या है?", bn: "চরণদাস কে?" }, options: { en: ["A thief", "A king", "A priest"], hi: ["एक चोर", "एक राजा", "एक पुजारी"], bn: ["একজন চোর", "এক রাজা", "এক পুরোহিত"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does the chorus do in this style?", hi: "इस शैली में कोरस क्या करता है?", bn: "এই শৈলীতে কোরাস কী করে?" }, options: { en: ["Sells tickets", "Comments through song", "Paints the set"], hi: ["टिकट बेचता है", "गीतों से टिप्पणी करता है", "मंच रँगता है"], bn: ["টিকিট বেচে", "গান গেয়ে মন্তব্য করে", "মঞ্চ রং করে"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the play win at Edinburgh in 1982?", hi: "1982 में एडिनबर्ग में नाटक को कौन-सा पुरस्कार मिला?", bn: "1982 সালে এডিনবরায় নাটকটা কোন পুরস্কার পায়?" }, options: { en: ["The Booker Prize", "The Jnanpith Award", "A Fringe First"], hi: ["बुकर पुरस्कार", "ज्ञानपीठ पुरस्कार", "फ़्रिंज फ़र्स्ट"], bn: ["বুকার পুরস্কার", "জ্ঞানপীঠ পুরস্কার", "ফ্রিঞ্জ ফার্স্ট"] }, answer: 3 }
     tags: ["unreviewed"]
