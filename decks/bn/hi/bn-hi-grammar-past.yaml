@@ -3,9 +3,12 @@ id: "bn-hi-grammar-past"
 kind: "layer"
 core: "bn-grammar-past"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "भूतकाल"
+description: "मैंने किया, तुम गए: सामान्य भूतकाल, पुरुष और आदर के हिसाब से।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
+  name: "सामान्य भूतकाल"
   slot_name: "पुरुष और आदर"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -13,3 +16,4 @@ pattern:
     "jaoa": "जाना"
     "khaoa": "खाना"
     "bola": "कहना"
+  notes: "क्रिया पुरुष और आदर से बदलती है, लिंग या वचन से कभी नहीं: আমি (āmi) और আমরা (āmorā) का रूप एक ही है। हिंदी के 'ने' जैसा कुछ नहीं लगता। प्रत्यय हैं -লাম (-lām), -লি (-li), -লে (-le), -লেন (-len), -ল (-lô), -লেন (-len)। যাওয়া (jāoyā) का धातु अलग है: গেলাম (gelām)। খাওয়া (khāoyā) का स्वर बदलता है: খেলাম (khelām)।"
