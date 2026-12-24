@@ -200,7 +200,7 @@ class SpokenLanguage {
   final bool popular;
 
   /// Whether the language has culture at all: `culture: false` marks one with
-  /// none (Toki Pona, Proto-Indo-European), whose course line then shows no
+  /// none (Proto-Indo-European, Morse code), whose course line then shows no
   /// culture bar (#1629). Absent means it has culture.
   final bool hasCulture;
 

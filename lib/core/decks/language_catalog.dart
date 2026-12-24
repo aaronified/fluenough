@@ -308,7 +308,7 @@ class CatalogLanguage {
 
   /// Whether the language has culture at all, so its course line draws a
   /// culture bar (`culture: false` in `assets/languages.yaml`, set only for
-  /// Toki Pona and Proto-Indo-European, #1629). Culture is then not
+  /// Proto-Indo-European and Morse code, #1629). Culture is then not
   /// applicable: the stage does not wait for it.
   final bool hasCulture;
 

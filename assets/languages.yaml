@@ -36,7 +36,7 @@
 #                   `latin`: the public-domain editions are English-printed.
 #                   It changes nothing else: no script is asked about or taught.
 #   culture         optional: `false` for a language with no culture at all
-#                   (Toki Pona, Proto-Indo-European): its course line shows
+#                   (Proto-Indo-European, Morse code): its course line shows
 #                   no culture bar (#1629). Absent means it has culture.
 #   aliases         optional: other names a search finds it by, such as
 #                   "Urdu" for Hindustani, which has no entry of its own
@@ -221,7 +221,7 @@ languages:
       script_question: "한글을 읽을 수 있나요?", script_can_read: "한글을 읽을 수 있습니다", script_text: "unchecked" }  # Claude-written, for a speaker to check
   - { code: "eo", dialect: "No dialects: one standard (Fundamento)", iso639_3: "epo", name: "Esperanto", own_name: "Esperanto", scripts: ["latin"], family: "constructed",
       script_question: "Ĉu vi povas legi la latinan skribon?", script_can_read: "Mi povas legi la latinan skribon", script_text: "unchecked" }  # Claude-written, for a speaker to check
-  - { code: "tok", culture: false, dialect: "No dialects: one standard", iso639_3: "tok", name: "Toki Pona", own_name: "toki pona", scripts: ["latin", "sitelen_pona"], family: "constructed",
+  - { code: "tok", dialect: "No dialects: one standard", iso639_3: "tok", name: "Toki Pona", own_name: "toki pona", scripts: ["latin", "sitelen_pona"], family: "constructed",
       scripts_question: "sina ken lukin e toki pona kepeken sitelen seme?",
       script_can_read: { latin: "mi ken lukin e sitelen Lasina", sitelen_pona: "mi ken lukin e sitelen pona" }, script_text: "unchecked" }  # sitelen pona with Latin (owner, 2026-11-16); Claude-written, for a speaker to check
   - { code: "jbo", iso639_3: "jbo", name: "Lojban", own_name: "la .lojban.", scripts: ["latin"], family: "constructed" }
