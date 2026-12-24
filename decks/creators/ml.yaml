@@ -11,418 +11,542 @@ language: "ml"
 license: "CC-BY-SA-4.0"
 eras:
   - id: "before-1800"
-    name: { en: "Before 1800" }
+    name: { en: "Before 1800", hi: "1800 से पहले", bn: "1800 সালের আগে" }
     from: 1450
     to: 1800
   - id: "1800-1900"
-    name: { en: "1800 to 1900" }
+    name: { en: "1800 to 1900", hi: "1800 से 1900", bn: "1800 থেকে 1900" }
     from: 1800
     to: 1900
   - id: "1900-1950"
-    name: { en: "1900 to 1950" }
+    name: { en: "1900 to 1950", hi: "1900 से 1950", bn: "1900 থেকে 1950" }
     from: 1900
     to: 1950
   - id: "1950-today"
-    name: { en: "1950 to today" }
+    name: { en: "1950 to today", hi: "1950 से आज तक", bn: "1950 থেকে আজ" }
     from: 1950
     to: 2026
 creators:
   - id: "ml-ezhuthachan"
     name:
       en: { text: "Thunchaththu Ezhuthachan" }
+      hi: { text: "तुंचत्तु एझुत्तच्छन", reading: "tuñcattu ējhuttacchan" }
+      bn: { text: "তুঞ্চত্তু এঝুত্তচ্ছন", reading: "tuñcottu ejhuttocchon" }
     born: { year: 1495, circa: true }
     died: { year: 1575, circa: true }
     era: "before-1800"
     wikidata: "Q2506919"
     bio:
       en: "Thunchaththu Ezhuthachan was a Malayalam devotional poet, translator and linguist of the sixteenth century. He was born at Thunchan Parambu in present-day Tirur."
+      hi: "तुंचत्तु एझुत्तच्छन सोलहवीं सदी के मलयालम भक्त कवि, अनुवादक और भाषाविद् थे। उनका जन्म आज के तिरूर के तुंचन परंपु में हुआ।"
+      bn: "তুঞ্চত্তু এঝুত্তচ্ছন ছিলেন ষোলো শতকের মালয়ালম ভক্তিকবি, অনুবাদক আর ভাষাবিদ। জন্ম আজকের তিরূরের তুঞ্চন পরম্পুতে।"
     legacy:
-      text: { en: "He is considered the father of modern Malayalam literature." }
+      text: { en: "He is considered the father of modern Malayalam literature.", hi: "उन्हें आधुनिक मलयालम साहित्य का जनक माना जाता है।", bn: "তাঁকে আধুনিক মালয়ালম সাহিত্যের জনক বলে ধরা হয়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he is considered the father of the Modern Malayalam Literature, and one of the old triad (prachina kavithrayam) with Kunchan Nambiar and Cherusseri." }, source: { url: "https://en.wikipedia.org/wiki/Thunchaththu_Ezhuthachan", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he is considered the father of the Modern Malayalam Literature, and one of the old triad (prachina kavithrayam) with Kunchan Nambiar and Cherusseri.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ उन्हें आधुनिक मलयालम साहित्य का जनक माना जाता है, और कुंचन नंबियार और चेरुश्शेरी के साथ पुरानी कवि-तिकड़ी (prachina kavithrayam) में से एक।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, তাঁকে আধুনিক মালয়ালম সাহিত্যের জনক ধরা হয়, আর কুঞ্চন নাম্বিয়ার ও চেরুশ্শেরির সঙ্গে প্রাচীন কবিত্রয়ীর (prachina kavithrayam) একজন।" }, source: { url: "https://en.wikipedia.org/wiki/Thunchaththu_Ezhuthachan", accessed: "2026-12-16" } }
   - id: "ml-kunchan-nambiar"
     name:
       en: { text: "Kunchan Nambiar" }
+      hi: { text: "कुंचन नंबियार", reading: "kuñcan nambiyār" }
+      bn: { text: "কুঞ্চন নাম্বিয়ার", reading: "kuñcon nāmbiyār" }
     born: 1705
     died: 1770
     era: "before-1800"
     wikidata: "Q6551989"
     bio:
       en: "Kunchan Nambiar was a prominent Malayalam poet of the eighteenth century. Most of his works were written for Thullal performances, a dance art form he originated."
+      hi: "कुंचन नंबियार अठारहवीं सदी के बड़े मलयालम कवि थे। उनकी ज़्यादातर रचनाएँ तुल्लल के लिए लिखी गईं, जो नाच की वह कला है जिसे उन्होंने ही शुरू किया।"
+      bn: "কুঞ্চন নাম্বিয়ার ছিলেন আঠারো শতকের বিশিষ্ট মালয়ালম কবি। তাঁর বেশিরভাগ লেখা তুল্লল-এর জন্য, যে নৃত্যশিল্প তিনি নিজেই শুরু করেন।"
     legacy:
-      text: { en: "Social criticism wrapped in humour is the hallmark of his works." }
+      text: { en: "Social criticism wrapped in humour is the hallmark of his works.", hi: "हँसी में लपेटी समाज की आलोचना उनकी रचनाओं की पहचान है।", bn: "হাসির মোড়কে সমাজের সমালোচনা তাঁর লেখার চিহ্ন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he is the originator of the dance art form Thullal and that social criticism wrapped in humour is the hallmark of his works." }, source: { url: "https://en.wikipedia.org/wiki/Kunchan_Nambiar", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he is the originator of the dance art form Thullal and that social criticism wrapped in humour is the hallmark of his works.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ तुल्लल नाच की कला उन्होंने शुरू की, और हँसी में लपेटी समाज की आलोचना उनकी रचनाओं की पहचान है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, তুল্লল নৃত্যশিল্প তাঁরই শুরু করা, আর হাসির মোড়কে সমাজের সমালোচনা তাঁর লেখার চিহ্ন।" }, source: { url: "https://en.wikipedia.org/wiki/Kunchan_Nambiar", accessed: "2026-12-16" } }
   - id: "ml-poonthanam"
     name:
       en: { text: "Poonthanam Namboothiri" }
+      hi: { text: "पून्तानम नंबूदिरी", reading: "pūntānam nambūdirī" }
+      bn: { text: "পূন্তানম নাম্বুদিরি", reading: "puntānom nāmbudiri" }
     born: 1547
     died: 1640
     era: "before-1800"
     wikidata: "Q3595334"
     bio:
       en: "Poonthanam Namboothiri was a poet and a devotee of Guruvayurappan who lived in Keezhattoor in present-day Malappuram district. He is remembered for his masterpiece Jnanappana, which means the song of divine wisdom."
+      hi: "पून्तानम नंबूदिरी कवि और गुरुवायूरप्पन के भक्त थे, जो आज के मलप्पुरम ज़िले के कीझाट्टूर में रहते थे। वे अपनी श्रेष्ठ रचना ज्ञानप्पाना के लिए याद किए जाते हैं, जिसका मतलब है ज्ञान का गीत।"
+      bn: "পূন্তানম নাম্বুদিরি ছিলেন কবি আর গুরুভায়ুরাপ্পনের ভক্ত, থাকতেন আজকের মলপ্পুরম জেলার কীঝাট্টূরে। তাঁকে মনে রাখা হয় সেরা রচনা জ্ঞানপ্পানা-র জন্য, যার মানে জ্ঞানের গান।"
     legacy:
-      text: { en: "Many hymns and prayer songs still popular in Kerala are attributed to him." }
+      text: { en: "Many hymns and prayer songs still popular in Kerala are attributed to him.", hi: "केरल में आज भी गाए जाने वाले कई भजन और प्रार्थना गीत उनके माने जाते हैं।", bn: "কেরালায় আজও জনপ্রিয় অনেক ভজন আর প্রার্থনাগান তাঁর লেখা বলে ধরা হয়।" }
       items:
-        - { kind: "music", text: { en: "The English Wikipedia article says many hymns and prayer songs which are still popular in Kerala have been attributed to Poonthanam." }, source: { url: "https://en.wikipedia.org/wiki/Poonthanam_Nambudiri", accessed: "2026-12-16" } }
+        - { kind: "music", text: { en: "The English Wikipedia article says many hymns and prayer songs which are still popular in Kerala have been attributed to Poonthanam.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ केरल में आज भी गाए जाने वाले कई भजन और प्रार्थना गीत पून्तानम के माने जाते हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, কেরালায় আজও জনপ্রিয় অনেক ভজন আর প্রার্থনাগান পূন্তানমের লেখা বলে ধরা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Poonthanam_Nambudiri", accessed: "2026-12-16" } }
   - id: "ml-irayimman-thampi"
     name:
       en: { text: "Irayimman Thampi" }
+      hi: { text: "इरयिम्मन तंपी", reading: "iryimman tampī" }
+      bn: { text: "ইরয়িম্মন তম্পি", reading: "iryimmon tompi" }
     born: 1782
     died: 1856
     era: "1800-1900"
     wikidata: "Q6068359"
     bio:
       en: "Irayimman Thampi was a Carnatic musician, music composer and poet from the Kingdom of Travancore. He was a vocalist in the court of Swathi Thirunal."
+      hi: "इरयिम्मन तंपी त्रावणकोर रियासत के कर्नाटक संगीतकार, रचनाकार और कवि थे। वे स्वाति तिरुनाळ के दरबार में गायक थे।"
+      bn: "ইরয়িম্মন তম্পি ছিলেন ত্রিবাঙ্কুর রাজ্যের কর্ণাটকী সংগীতশিল্পী, সুরকার আর কবি। তিনি স্বাতি তিরুনালের দরবারের গায়ক ছিলেন।"
     legacy:
-      text: { en: "His lullaby Omanathinkal Kidavo is one of the most popular lullabies in Malayalam." }
+      text: { en: "His lullaby Omanathinkal Kidavo is one of the most popular lullabies in Malayalam.", hi: "उनकी लोरी ओमनत्तिंकळ किडावो मलयालम की सबसे लोकप्रिय लोरियों में से है।", bn: "তাঁর ঘুমপাড়ানি গান ওমনত্তিঙ্কল কিডাবো মালয়ালমের সবচেয়ে জনপ্রিয় ঘুমপাড়ানি গানগুলোর একটা।" }
       items:
-        - { kind: "music", text: { en: "The English Wikipedia article names the lullaby Omanathinkal Kidavo among his compositions and calls it one of the most popular lullabies in Malayalam." }, source: { url: "https://en.wikipedia.org/wiki/Irayimman_Thampi", accessed: "2026-12-16" } }
+        - { kind: "music", text: { en: "The English Wikipedia article names the lullaby Omanathinkal Kidavo among his compositions and calls it one of the most popular lullabies in Malayalam.", hi: "अंग्रेज़ी विकिपीडिया के लेख में लोरी ओमनत्तिंकळ किडावो उनकी रचनाओं में गिनी गई है और उसे मलयालम की सबसे लोकप्रिय लोरियों में से एक कहा गया है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধে তাঁর রচনার মধ্যে ওমনত্তিঙ্কল কিডাবো-র নাম আছে, আর সেটাকে মালয়ালমের সবচেয়ে জনপ্রিয় ঘুমপাড়ানি গানগুলোর একটা বলা হয়েছে।" }, source: { url: "https://en.wikipedia.org/wiki/Irayimman_Thampi", accessed: "2026-12-16" } }
   - id: "ml-swathi-thirunal"
     name:
       en: { text: "Swathi Thirunal" }
+      hi: { text: "स्वाति तिरुनाळ", reading: "svāti tirunāḷ" }
+      bn: { text: "স্বাতি তিরুনাল", reading: "śbāti tirunāl" }
     born: 1813
     died: 1846
     era: "1800-1900"
     wikidata: "Q2283372"
     bio:
       en: "Swathi Thirunal Rama Varma III was the Maharaja of the Kingdom of Travancore. He was a musician and composer."
+      hi: "स्वाति तिरुनाळ राम वर्मा तृतीय त्रावणकोर रियासत के महाराजा थे। वे संगीतकार और रचनाकार थे।"
+      bn: "স্বাতি তিরুনাল রাম বর্মা তৃতীয় ছিলেন ত্রিবাঙ্কুর রাজ্যের মহারাজা। তিনি সংগীতশিল্পী আর সুরকার ছিলেন।"
     legacy:
-      text: { en: "He wrote over 400 classical compositions in the Carnatic and Hindustani styles." }
+      text: { en: "He wrote over 400 classical compositions in the Carnatic and Hindustani styles.", hi: "उन्होंने कर्नाटक और हिंदुस्तानी शैली में 400 से ज़्यादा शास्त्रीय रचनाएँ लिखीं।", bn: "তিনি কর্ণাটকী আর হিন্দুস্থানি ধারায় 400-র বেশি ধ্রুপদী রচনা লিখেছেন।" }
       items:
-        - { kind: "music", text: { en: "The English Wikipedia article says he wrote over 400 classical compositions in both Carnatic and Hindustani style." }, source: { url: "https://en.wikipedia.org/wiki/Swathi_Thirunal", accessed: "2026-12-16" } }
+        - { kind: "music", text: { en: "The English Wikipedia article says he wrote over 400 classical compositions in both Carnatic and Hindustani style.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ उन्होंने कर्नाटक और हिंदुस्तानी, दोनों शैलियों में 400 से ज़्यादा शास्त्रीय रचनाएँ लिखीं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, তিনি কর্ণাটকী আর হিন্দুস্থানি, দুই ধারাতেই 400-র বেশি ধ্রুপদী রচনা লিখেছেন।" }, source: { url: "https://en.wikipedia.org/wiki/Swathi_Thirunal", accessed: "2026-12-16" } }
   - id: "ml-kerala-varma"
     name:
       en: { text: "Kerala Varma Valiya Koil Thampuran" }
+      hi: { text: "केरल वर्मा वलिय कोयित्तंपुरान", reading: "kēral varmā valiy kōyittampurān" }
+      bn: { text: "কেরল বর্মা বলিয় কোয়িত্তম্পুরান", reading: "kerol bormā boliy koyittompurān" }
     born: 1845
     died: 1914
     era: "1800-1900"
     wikidata: "Q6393499"
     bio:
       en: "Kerala Varma Valiya Koil Thampuran was a Malayalam-language poet and translator who wrote with equal ease in English and Sanskrit. He was a prince of Parappanad."
+      hi: "केरल वर्मा वलिय कोयित्तंपुरान मलयालम के कवि और अनुवादक थे, जो अंग्रेज़ी और संस्कृत में भी उतनी ही आसानी से लिखते थे। वे परप्पनाड के राजकुमार थे।"
+      bn: "কেরল বর্মা বলিয় কোয়িত্তম্পুরান ছিলেন মালয়ালম কবি আর অনুবাদক, ইংরেজি আর সংস্কৃতেও সমান সহজে লিখতেন। তিনি পরপ্পনাডের রাজপুত্র ছিলেন।"
     legacy:
-      text: { en: "He is also known as the Kalidasa of Kerala." }
+      text: { en: "He is also known as the Kalidasa of Kerala.", hi: "उन्हें केरल का कालिदास भी कहते हैं।", bn: "তাঁকে কেরালার কালিদাসও বলা হয়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says Kerala Varma is also known as the Kalidasa of Kerala." }, source: { url: "https://en.wikipedia.org/wiki/Kerala_Varma_Valiya_Koil_Thampuran", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says Kerala Varma is also known as the Kalidasa of Kerala.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ केरल वर्मा को केरल का कालिदास भी कहते हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, কেরল বর্মাকে কেরালার কালিদাসও বলা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Kerala_Varma_Valiya_Koil_Thampuran", accessed: "2026-12-16" } }
   - id: "ml-chandu-menon"
     name:
       en: { text: "O. Chandu Menon" }
+      hi: { text: "ओ. चंदु मेनन", reading: "ō. candu mēnan" }
+      bn: { text: "ও. চন্দু মেনন", reading: "o. condu menon" }
     born: 1847
     died: 1899
     era: "1800-1900"
     wikidata: "Q7116396"
     bio:
       en: "O. Chandu Menon was a Malayalam novelist. He wrote Indulekha, published in 1889."
+      hi: "ओ. चंदु मेनन मलयालम के उपन्यासकार थे। उन्होंने इंदुलेखा लिखा, जो 1889 में छपा।"
+      bn: "ও. চন্দু মেনন ছিলেন মালয়ালম ঔপন্যাসিক। তাঁর লেখা ইন্দুলেখা 1889 সালে প্রকাশিত হয়।"
     legacy:
-      text: { en: "He wrote Indulekha, the first major novel in Malayalam." }
+      text: { en: "He wrote Indulekha, the first major novel in Malayalam.", hi: "उन्होंने इंदुलेखा लिखा, जो मलयालम का पहला बड़ा उपन्यास है।", bn: "তিনি লিখেছেন ইন্দুলেখা, মালয়ালমের প্রথম বড় উপন্যাস।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article calls Indulekha, published in 1889, the first major novel in Malayalam." }, year: 1889, source: { url: "https://en.wikipedia.org/wiki/O._Chandu_Menon", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls Indulekha, published in 1889, the first major novel in Malayalam.", hi: "अंग्रेज़ी विकिपीडिया का लेख 1889 में छपे इंदुलेखा को मलयालम का पहला बड़ा उपन्यास कहता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ 1889 সালে প্রকাশিত ইন্দুলেখা-কে মালয়ালমের প্রথম বড় উপন্যাস বলে।" }, year: 1889, source: { url: "https://en.wikipedia.org/wiki/O._Chandu_Menon", accessed: "2026-12-16" } }
   - id: "ml-raja-ravi-varma"
     name:
       en: { text: "Raja Ravi Varma" }
+      hi: { text: "राजा रवि वर्मा", reading: "rājā ravi varmā" }
+      bn: { text: "রাজা রবি বর্মা", reading: "rājā robi bormā" }
     born: 1848
     died: 1906
     era: "1800-1900"
     wikidata: "Q333453"
     bio:
       en: "Raja Ravi Varma was a painter and lithographer from the royal family of Parappanad. He made affordable lithographs of his paintings available to the public."
+      hi: "राजा रवि वर्मा परप्पनाड के राजपरिवार के चित्रकार और लिथोग्राफ़र थे। उन्होंने अपने चित्रों के सस्ते छपे हुए रूप आम लोगों तक पहुँचाए।"
+      bn: "রাজা রবি বর্মা ছিলেন পরপ্পনাডের রাজপরিবারের চিত্রকর আর লিথোগ্রাফার। তিনি নিজের ছবির সস্তা ছাপা কপি সাধারণ মানুষের হাতে পৌঁছে দেন।"
     legacy:
-      text: { en: "His paintings of Hindu deities and of scenes from Indian epic poetry and the Puranas have received critical acclaim." }
+      text: { en: "His paintings of Hindu deities and of scenes from Indian epic poetry and the Puranas have received critical acclaim.", hi: "हिंदू देवताओं और भारतीय महाकाव्यों और पुराणों के दृश्यों के उनके चित्रों को आलोचकों ने ख़ूब सराहा।", bn: "হিন্দু দেবদেবী আর ভারতীয় মহাকাব্য ও পুরাণের দৃশ্য নিয়ে তাঁর ছবি সমালোচকদের প্রশংসা পেয়েছে।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says his religious depictions of Hindu deities and works from Indian epic poetry and Puranas have received critical acclaim." }, source: { url: "https://en.wikipedia.org/wiki/Raja_Ravi_Varma", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says his religious depictions of Hindu deities and works from Indian epic poetry and Puranas have received critical acclaim.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ हिंदू देवताओं और भारतीय महाकाव्यों और पुराणों पर बने उनके चित्रों को आलोचकों ने ख़ूब सराहा।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, হিন্দু দেবদেবী আর ভারতীয় মহাকাব্য ও পুরাণ নিয়ে তাঁর ছবি সমালোচকদের প্রশংসা পেয়েছে।" }, source: { url: "https://en.wikipedia.org/wiki/Raja_Ravi_Varma", accessed: "2026-12-16" } }
   - id: "ml-c-v-raman-pillai"
     name:
       en: { text: "C. V. Raman Pillai" }
+      hi: { text: "सी. वी. रामन पिल्लै", reading: "sī. vī. rāman pillai" }
+      bn: { text: "সি. ভি. রামন পিল্লাই", reading: "śi. bhi. rāmon pillāi" }
     born: 1858
     died: 1922
     era: "1800-1900"
     wikidata: "Q5006916"
     bio:
       en: "C. V. Raman Pillai was a major novelist and playwright of Malayalam literature. He was known for historical novels such as Marthandavarma, Dharmaraja and Ramaraja Bahadur."
+      hi: "सी. वी. रामन पिल्लै मलयालम साहित्य के बड़े उपन्यासकार और नाटककार थे। वे मार्तांडवर्मा, धर्मराजा और रामराजा बहादुर जैसे ऐतिहासिक उपन्यासों के लिए जाने जाते हैं।"
+      bn: "সি. ভি. রামন পিল্লাই ছিলেন মালয়ালম সাহিত্যের বড় ঔপন্যাসিক আর নাট্যকার। তিনি মার্তাণ্ডবর্মা, ধর্মরাজা আর রামরাজা বাহাদুরের মতো ঐতিহাসিক উপন্যাসের জন্য পরিচিত।"
     legacy:
-      text: { en: "His historical novel Ramaraja Bahadur is considered one of the greatest novels written in Malayalam." }
+      text: { en: "His historical novel Ramaraja Bahadur is considered one of the greatest novels written in Malayalam.", hi: "उनका ऐतिहासिक उपन्यास रामराजा बहादुर मलयालम के सबसे महान उपन्यासों में गिना जाता है।", bn: "তাঁর ঐতিহাসিক উপন্যাস রামরাজা বাহাদুর মালয়ালমের সেরা উপন্যাসগুলোর একটা বলে ধরা হয়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says Ramaraja Bahadur is considered one of the greatest novels written in Malayalam." }, source: { url: "https://en.wikipedia.org/wiki/C._V._Raman_Pillai", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says Ramaraja Bahadur is considered one of the greatest novels written in Malayalam.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ रामराजा बहादुर मलयालम के सबसे महान उपन्यासों में गिना जाता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, রামরাজা বাহাদুর মালয়ালমের সেরা উপন্যাসগুলোর একটা বলে ধরা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/C._V._Raman_Pillai", accessed: "2026-12-16" } }
   - id: "ml-kumaran-asan"
     name:
       en: { text: "Kumaran Asan" }
+      hi: { text: "कुमारन आशान", reading: "kumāran āśān" }
+      bn: { text: "কুমারন আশান", reading: "kumāron āśān" }
     born: 1873
     died: 1924
     era: "1900-1950"
     wikidata: "Q2745385"
     bio:
       en: "Kumaran Asan was a Malayalam poet, social reformer and philosopher, and a disciple of Narayana Guru. He is one of the modern triumvirate poets of Kerala."
+      hi: "कुमारन आशान मलयालम के कवि, समाज सुधारक और दार्शनिक थे, और नारायण गुरु के शिष्य। वे केरल के आधुनिक कवियों की तिकड़ी में से एक हैं।"
+      bn: "কুমারন আশান ছিলেন মালয়ালম কবি, সমাজ সংস্কারক আর দার্শনিক, নারায়ণ গুরুর শিষ্য। তিনি কেরালার আধুনিক কবিত্রয়ীর একজন।"
     legacy:
-      text: { en: "He is credited with a revolution in Malayalam poetry in the early twentieth century." }
+      text: { en: "He is credited with a revolution in Malayalam poetry in the early twentieth century.", hi: "बीसवीं सदी की शुरुआत में मलयालम कविता में क्रांति लाने का श्रेय उन्हें दिया जाता है।", bn: "বিশ শতকের গোড়ায় মালয়ালম কবিতায় বিপ্লব আনার কৃতিত্ব তাঁকে দেওয়া হয়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he is known to have initiated a revolution in Malayalam poetry during the first quarter of the twentieth century, and that Madras University gave him the prefix Mahakavi in 1922." }, year: 1922, source: { url: "https://en.wikipedia.org/wiki/Kumaran_Asan", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he is known to have initiated a revolution in Malayalam poetry during the first quarter of the twentieth century, and that Madras University gave him the prefix Mahakavi in 1922.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ बीसवीं सदी के पहले पच्चीस सालों में मलयालम कविता में क्रांति उन्होंने शुरू की, और 1922 में मद्रास विश्वविद्यालय ने उन्हें महाकवि की उपाधि दी।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, বিশ শতকের প্রথম পঁচিশ বছরে মালয়ালম কবিতায় বিপ্লব তিনিই শুরু করেন, আর 1922 সালে মাদ্রাজ বিশ্ববিদ্যালয় তাঁকে মহাকবি উপাধি দেয়।" }, year: 1922, source: { url: "https://en.wikipedia.org/wiki/Kumaran_Asan", accessed: "2026-12-16" } }
   - id: "ml-ulloor"
     name:
       en: { text: "Ulloor S. Parameswara Iyer" }
+      hi: { text: "उल्लूर एस. परमेश्वर अय्यर", reading: "ullūr ēs. parmēśvar ayyar" }
+      bn: { text: "উল্লুর এস. পরমেশ্বর আইয়ার", reading: "ullur eś. pormeśbor āiyār" }
     born: 1877
     died: 1949
     era: "1900-1950"
     wikidata: "Q3520716"
     bio:
       en: "Ulloor S. Parameswara Iyer was a Malayalam poet and historian. He was one of the modern triumvirate poets of Kerala, with Kumaran Asan and Vallathol Narayana Menon."
+      hi: "उल्लूर एस. परमेश्वर अय्यर मलयालम के कवि और इतिहासकार थे। कुमारन आशान और वल्लत्तोल नारायण मेनन के साथ वे केरल के आधुनिक कवियों की तिकड़ी में थे।"
+      bn: "উল্লুর এস. পরমেশ্বর আইয়ার ছিলেন মালয়ালম কবি আর ইতিহাসবিদ। কুমারন আশান আর ভাল্লত্তোল নারায়ণ মেননের সঙ্গে তিনি কেরালার আধুনিক কবিত্রয়ীর একজন।"
     legacy:
-      text: { en: "His Kerala Sahitya Charitram is a comprehensive history of the Malayalam language." }
+      text: { en: "His Kerala Sahitya Charitram is a comprehensive history of the Malayalam language.", hi: "उनकी केरल साहित्य चरित्रम मलयालम भाषा का विस्तृत इतिहास है।", bn: "তাঁর কেরল সাহিত্য চরিত্রম মালয়ালম ভাষার বিশদ ইতিহাস।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article names Umakeralam, a mahakavya, and Kerala Sahitya Charitram, a comprehensive history of the Malayalam language, as two of his most important works." }, source: { url: "https://en.wikipedia.org/wiki/Ulloor_S._Parameswara_Iyer", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article names Umakeralam, a mahakavya, and Kerala Sahitya Charitram, a comprehensive history of the Malayalam language, as two of his most important works.", hi: "अंग्रेज़ी विकिपीडिया का लेख उनकी दो सबसे अहम रचनाओं में महाकाव्य उमाकेरलम और मलयालम भाषा का विस्तृत इतिहास केरल साहित्य चरित्रम गिनाता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁর সবচেয়ে গুরুত্বপূর্ণ দুটো লেখা হিসেবে মহাকাব্য উমাকেরলম আর মালয়ালম ভাষার বিশদ ইতিহাস কেরল সাহিত্য চরিত্রম-এর নাম করে।" }, source: { url: "https://en.wikipedia.org/wiki/Ulloor_S._Parameswara_Iyer", accessed: "2026-12-16" } }
   - id: "ml-vallathol"
     name:
       en: { text: "Vallathol Narayana Menon" }
+      hi: { text: "वल्लत्तोल नारायण मेनन", reading: "vallattōl nārāyaṇ mēnan" }
+      bn: { text: "ভাল্লত্তোল নারায়ণ মেনন", reading: "bhāllottol nārāyon menon" }
     born: 1878
     died: 1958
     era: "1900-1950"
     wikidata: "Q2355413"
     bio:
       en: "Vallathol Narayana Menon was a Malayalam poet and one of the triumvirate of modern Malayalam poetry. He was a nationalist poet who wrote on the Indian freedom movement."
+      hi: "वल्लत्तोल नारायण मेनन मलयालम के कवि और आधुनिक मलयालम कविता की तिकड़ी में से एक थे। वे राष्ट्रवादी कवि थे, जिन्होंने भारत की आज़ादी की लड़ाई पर लिखा।"
+      bn: "ভাল্লত্তোল নারায়ণ মেনন ছিলেন মালয়ালম কবি, আধুনিক মালয়ালম কবিতার ত্রয়ীর একজন। তিনি জাতীয়তাবাদী কবি, ভারতের স্বাধীনতা আন্দোলন নিয়ে লিখেছেন।"
     legacy:
-      text: { en: "He founded the Kerala Kalamandalam and revitalised the dance form Kathakali." }
+      text: { en: "He founded the Kerala Kalamandalam and revitalised the dance form Kathakali.", hi: "उन्होंने केरल कलामंडलम बनाया और कथकली नृत्य में नई जान डाली।", bn: "তিনি কেরালা কলামণ্ডলম প্রতিষ্ঠা করেন আর কথাকলি নাচে নতুন প্রাণ আনেন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he founded the Kerala Kalamandalam and is credited with revitalising the traditional Keralite dance form known as Kathakali." }, source: { url: "https://en.wikipedia.org/wiki/Vallathol_Narayana_Menon", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he founded the Kerala Kalamandalam and is credited with revitalising the traditional Keralite dance form known as Kathakali.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ उन्होंने केरल कलामंडलम बनाया, और केरल के पारंपरिक नृत्य कथकली में नई जान डालने का श्रेय उन्हें है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, তিনি কেরালা কলামণ্ডলম প্রতিষ্ঠা করেন, আর কেরালার সনাতন নাচ কথাকলিতে নতুন প্রাণ আনার কৃতিত্ব তাঁর।" }, source: { url: "https://en.wikipedia.org/wiki/Vallathol_Narayana_Menon", accessed: "2026-12-16" } }
   - id: "ml-changampuzha"
     name:
       en: { text: "Changampuzha Krishna Pillai" }
+      hi: { text: "चंगंपुझा कृष्ण पिल्लै", reading: "caṅgampujhā kruṣṇ pillai" }
+      bn: { text: "চঙ্গম্পুঝা কৃষ্ণ পিল্লাই", reading: "coṅgompujhā kriśno pillāi" }
     born: 1911
     died: 1948
     era: "1900-1950"
     wikidata: "Q2956035"
     bio:
       en: "Changampuzha Krishna Pillai was a celebrated Malayalam poet, known for his elegy Ramanan, written in 1936. He died of tuberculosis aged 36."
+      hi: "चंगंपुझा कृष्ण पिल्लै मशहूर मलयालम कवि थे, जो 1936 में लिखे अपने शोकगीत रमणन के लिए जाने जाते हैं। 36 साल की उम्र में टीबी से उनकी मौत हो गई।"
+      bn: "চঙ্গম্পুঝা কৃষ্ণ পিল্লাই ছিলেন বিখ্যাত মালয়ালম কবি, 1936 সালে লেখা শোকগাথা রমণন-এর জন্য পরিচিত। 36 বছর বয়সে টিবিতে মারা যান।"
     legacy:
-      text: { en: "His elegy Ramanan sold over 100,000 copies and was adapted into a film in 1967." }
+      text: { en: "His elegy Ramanan sold over 100,000 copies and was adapted into a film in 1967.", hi: "उनके शोकगीत रमणन की 1,00,000 से ज़्यादा प्रतियाँ बिकीं और 1967 में उस पर फ़िल्म बनी।", bn: "তাঁর শোকগাথা রমণন-এর 1,00,000-এর বেশি কপি বিক্রি হয়, আর 1967 সালে তা নিয়ে সিনেমা হয়।" }
       items:
-        - { kind: "adaptation", text: { en: "The English Wikipedia article says Ramanan, written in 1936, sold over 100,000 copies and was adapted into a movie in 1967." }, year: 1967, source: { url: "https://en.wikipedia.org/wiki/Changampuzha_Krishna_Pillai", accessed: "2026-12-16" } }
+        - { kind: "adaptation", text: { en: "The English Wikipedia article says Ramanan, written in 1936, sold over 100,000 copies and was adapted into a movie in 1967.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ 1936 में लिखे रमणन की 1,00,000 से ज़्यादा प्रतियाँ बिकीं और 1967 में उस पर फ़िल्म बनी।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, 1936 সালে লেখা রমণন-এর 1,00,000-এর বেশি কপি বিক্রি হয়, আর 1967 সালে তা নিয়ে সিনেমা হয়।" }, year: 1967, source: { url: "https://en.wikipedia.org/wiki/Changampuzha_Krishna_Pillai", accessed: "2026-12-16" } }
   - id: "ml-g-sankara-kurup"
     name:
       en: { text: "G. Sankara Kurup" }
+      hi: { text: "जी. शंकर कुरुप", reading: "jī. śaṅkar kurup" }
+      bn: { text: "জি. শঙ্কর কুরুপ", reading: "ji. śoṅkor kurup" }
     born: 1901
     died: 1978
     era: "1900-1950"
     wikidata: "Q2979882"
     bio:
       en: "G. Sankara Kurup was a poet, essayist and literary critic of Malayalam literature, also called Mahakavi G, the great poet G."
+      hi: "जी. शंकर कुरुप मलयालम साहित्य के कवि, निबंधकार और आलोचक थे, जिन्हें महाकवि जी भी कहते हैं।"
+      bn: "জি. শঙ্কর কুরুপ ছিলেন মালয়ালম সাহিত্যের কবি, প্রাবন্ধিক আর সমালোচক, মহাকবি জি নামেও পরিচিত।"
     legacy:
-      text: { en: "He was the first recipient of the Jnanpith Award, the highest Indian literary honour." }
+      text: { en: "He was the first recipient of the Jnanpith Award, the highest Indian literary honour.", hi: "भारत का सबसे बड़ा साहित्यिक सम्मान, ज्ञानपीठ पुरस्कार, सबसे पहले उन्हें मिला।", bn: "ভারতের সবচেয়ে বড় সাহিত্য সম্মান জ্ঞানপীঠ পুরস্কার সবার আগে তিনিই পান।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he was the first recipient of the Jnanpith Award, the highest Indian literary honor." }, source: { url: "https://en.wikipedia.org/wiki/G._Sankara_Kurup", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he was the first recipient of the Jnanpith Award, the highest Indian literary honor.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ भारत का सबसे बड़ा साहित्यिक सम्मान, ज्ञानपीठ पुरस्कार, सबसे पहले उन्हें मिला।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, ভারতের সবচেয়ে বড় সাহিত্য সম্মান জ্ঞানপীঠ পুরস্কার সবার আগে তিনিই পান।" }, source: { url: "https://en.wikipedia.org/wiki/G._Sankara_Kurup", accessed: "2026-12-16" } }
   - id: "ml-basheer"
     name:
       en: { text: "Vaikom Muhammad Basheer" }
+      hi: { text: "वैक्कम मुहम्मद बशीर", reading: "vaikkam muhammad baśīr" }
+      bn: { text: "ভাইকম মুহাম্মদ বশীর", reading: "bhāikom muhāmmod bośir" }
     born: 1908
     died: 1994
     era: "1900-1950"
     wikidata: "Q2737220"
     bio:
       en: "Vaikom Muhammad Basheer, popularly called the Beypore Sultan, was a Malayalam novelist and short story writer, a humanist and a freedom fighter."
+      hi: "वैक्कम मुहम्मद बशीर, जिन्हें बेपूर सुल्तान कहते थे, मलयालम के उपन्यासकार, कहानीकार, मानवतावादी और आज़ादी की लड़ाई के सेनानी थे।"
+      bn: "ভাইকম মুহাম্মদ বশীর, লোকে বলত বেপুর সুলতান, ছিলেন মালয়ালম ঔপন্যাসিক, গল্পকার, মানবতাবাদী আর স্বাধীনতা সংগ্রামী।"
     legacy:
-      text: { en: "He was known for a down-to-earth style of writing that was popular with critics and the public alike." }
+      text: { en: "He was known for a down-to-earth style of writing that was popular with critics and the public alike.", hi: "वे अपनी सीधी-सादी ज़मीनी शैली के लिए जाने जाते थे, जो आलोचकों और आम पाठकों, दोनों को पसंद आई।", bn: "তিনি পরিচিত ছিলেন সাদামাটা, মাটির কাছাকাছি লেখার জন্য, যা সমালোচক আর সাধারণ পাঠক দুজনেরই প্রিয় ছিল।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he was known for a path-breaking, down-to-earth style of writing that made him popular among the literary critics as well as the public, and that the Government of India gave him the Padma Shri in 1982." }, year: 1982, source: { url: "https://en.wikipedia.org/wiki/Vaikom_Muhammad_Basheer", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he was known for a path-breaking, down-to-earth style of writing that made him popular among the literary critics as well as the public, and that the Government of India gave him the Padma Shri in 1982.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ उनकी नई राह बनाने वाली, ज़मीनी शैली की वजह से वे आलोचकों और आम लोगों, दोनों में लोकप्रिय हुए, और 1982 में भारत सरकार ने उन्हें पद्मश्री दिया।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, নতুন পথ দেখানো, মাটির কাছাকাছি লেখার জন্য তিনি সমালোচক আর সাধারণ মানুষ দুজনের কাছেই জনপ্রিয় হন, আর 1982 সালে ভারত সরকার তাঁকে পদ্মশ্রী দেয়।" }, year: 1982, source: { url: "https://en.wikipedia.org/wiki/Vaikom_Muhammad_Basheer", accessed: "2026-12-16" } }
   - id: "ml-lalithambika-antharjanam"
     name:
       en: { text: "Lalithambika Antharjanam" }
+      hi: { text: "ललितांबिका अंतर्जनम", reading: "lalitāmbikā antarjanam" }
+      bn: { text: "ললিতাম্বিকা অন্তর্জনম", reading: "lolitāmbikā ontorjonom" }
     born: 1909
     died: 1987
     era: "1900-1950"
     wikidata: "Q6480418"
     bio:
       en: "Lalithambika Antharjanam was an author and social reformer, best known for her Malayalam literary works. Her writing reflects a sensitivity to the role of women in society, in the family and as individuals."
+      hi: "ललितांबिका अंतर्जनम लेखिका और समाज सुधारक थीं, जो मलयालम की अपनी रचनाओं के लिए जानी जाती हैं। उनके लेखन में समाज में, परिवार में और अपने आप में औरत की जगह की गहरी समझ है।"
+      bn: "ললিতাম্বিকা অন্তর্জনম ছিলেন লেখিকা আর সমাজ সংস্কারক, মালয়ালম লেখার জন্যই সবচেয়ে পরিচিত। সমাজে, পরিবারে আর একজন মানুষ হিসেবে মেয়েদের জায়গা নিয়ে তাঁর লেখা খুব সংবেদনশীল।"
     legacy:
-      text: { en: "Her novel Agnisakshi won the Kendra Sahitya Akademi Award." }
+      text: { en: "Her novel Agnisakshi won the Kendra Sahitya Akademi Award.", hi: "उनके उपन्यास अग्निसाक्षी को केंद्रीय साहित्य अकादमी पुरस्कार मिला।", bn: "তাঁর উপন্যাস অগ্নিসাক্ষী কেন্দ্রীয় সাহিত্য অকাদেমি পুরস্কার পায়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says her novel Agnisakshi (Fire, My Witness) won the Kendra Sahitya Akademi Award." }, source: { url: "https://en.wikipedia.org/wiki/Lalithambika_Antharjanam", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says her novel Agnisakshi (Fire, My Witness) won the Kendra Sahitya Akademi Award.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ उनके उपन्यास अग्निसाक्षी (आग मेरी गवाह) को केंद्रीय साहित्य अकादमी पुरस्कार मिला।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, তাঁর উপন্যাস অগ্নিসাক্ষী (আগুন আমার সাক্ষী) কেন্দ্রীয় সাহিত্য অকাদেমি পুরস্কার পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Lalithambika_Antharjanam", accessed: "2026-12-16" } }
   - id: "ml-thakazhi"
     name:
       en: { text: "Thakazhi Sivasankara Pillai" }
+      hi: { text: "तकझी शिवशंकर पिल्लै", reading: "takjhī śivśaṅkar pillai" }
+      bn: { text: "তাকাঝি শিবশঙ্কর পিল্লাই", reading: "tākājhi śibśoṅkor pillāi" }
     born: 1912
     died: 1999
     era: "1900-1950"
     wikidata: "Q546044"
     bio:
       en: "Thakazhi Sivasankara Pillai was a novelist and short story writer of Malayalam literature, known as Thakazhi after his place of birth. He wrote over 30 novels and novellas and over 600 short stories about the lives of the oppressed classes."
+      hi: "तकझी शिवशंकर पिल्लै मलयालम साहित्य के उपन्यासकार और कहानीकार थे, जो अपने जन्मस्थान के नाम पर तकझी कहलाए। उन्होंने दबे-कुचले तबक़ों की ज़िंदगी पर 30 से ज़्यादा उपन्यास और लघु उपन्यास और 600 से ज़्यादा कहानियाँ लिखीं।"
+      bn: "তাকাঝি শিবশঙ্কর পিল্লাই ছিলেন মালয়ালম সাহিত্যের ঔপন্যাসিক আর গল্পকার, জন্মস্থানের নামে তাকাঝি বলে পরিচিত। নিপীড়িত মানুষের জীবন নিয়ে তিনি 30-এর বেশি উপন্যাস ও নভেলা আর 600-র বেশি ছোটগল্প লিখেছেন।"
     legacy:
-      text: { en: "His best-known works include Chemmeen (Prawns) and Kayar (Coir)." }
+      text: { en: "His best-known works include Chemmeen (Prawns) and Kayar (Coir).", hi: "उनकी सबसे मशहूर रचनाओं में चेम्मीन (झींगे) और कयर (नारियल की रस्सी) हैं।", bn: "তাঁর সবচেয়ে পরিচিত লেখার মধ্যে আছে চেম্মীন (চিংড়ি) আর কয়র (নারকেল দড়ি)।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article names Kayar (Coir, 1978) and Chemmeen (Prawns, 1956) among his best-known works and says he received the Jnanpith Award in 1984." }, year: 1984, source: { url: "https://en.wikipedia.org/wiki/Thakazhi_Sivasankara_Pillai", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article names Kayar (Coir, 1978) and Chemmeen (Prawns, 1956) among his best-known works and says he received the Jnanpith Award in 1984.", hi: "अंग्रेज़ी विकिपीडिया का लेख कयर (नारियल की रस्सी, 1978) और चेम्मीन (झींगे, 1956) को उनकी सबसे मशहूर रचनाओं में गिनाता है, और बताता है कि 1984 में उन्हें ज्ञानपीठ पुरस्कार मिला।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁর সবচেয়ে পরিচিত লেখার মধ্যে কয়র (নারকেল দড়ি, 1978) আর চেম্মীন (চিংড়ি, 1956)-এর নাম করে, আর বলে 1984 সালে তিনি জ্ঞানপীঠ পুরস্কার পান।" }, year: 1984, source: { url: "https://en.wikipedia.org/wiki/Thakazhi_Sivasankara_Pillai", accessed: "2026-12-16" } }
   - id: "ml-vayalar"
     name:
       en: { text: "Vayalar Ramavarma" }
+      hi: { text: "वयलार रामवर्मा", reading: "vaylār rāmvarmā" }
+      bn: { text: "ভয়লার রামবর্মা", reading: "bhoylār rāmbormā" }
     born: 1928
     died: 1975
     era: "1950-today"
     wikidata: "Q7917551"
     bio:
       en: "Vayalar Ramavarma was a poet and lyricist of the Malayalam language. His poems include Sargasangeetham, Mulankaadu, Aayisha and Oru Judas janikkunnu."
+      hi: "वयलार रामवर्मा मलयालम के कवि और गीतकार थे। उनकी कविताओं में सर्गसंगीतम, मुळंकाडु, आयिषा और ओरु यूदास जनिक्कुन्नु शामिल हैं।"
+      bn: "ভয়লার রামবর্মা ছিলেন মালয়ালম ভাষার কবি আর গীতিকার। তাঁর কবিতার মধ্যে আছে সর্গসঙ্গীতম, মুলঙ্কাডু, আয়িষা আর ওরু যূদাস জনিক্কুন্নু।"
     legacy:
-      text: { en: "He wrote around 1,300 songs for 256 Malayalam films." }
+      text: { en: "He wrote around 1,300 songs for 256 Malayalam films.", hi: "उन्होंने 256 मलयालम फ़िल्मों के लिए क़रीब 1,300 गाने लिखे।", bn: "তিনি 256টা মালয়ালম সিনেমার জন্য প্রায় 1,300 গান লিখেছেন।" }
       items:
-        - { kind: "music", text: { en: "The English Wikipedia article says he penned around 1,300 songs for 256 Malayalam films." }, source: { url: "https://en.wikipedia.org/wiki/Vayalar_Ramavarma", accessed: "2026-12-16" } }
+        - { kind: "music", text: { en: "The English Wikipedia article says he penned around 1,300 songs for 256 Malayalam films.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ उन्होंने 256 मलयालम फ़िल्मों के लिए क़रीब 1,300 गाने लिखे।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, তিনি 256টা মালয়ালম সিনেমার জন্য প্রায় 1,300 গান লিখেছেন।" }, source: { url: "https://en.wikipedia.org/wiki/Vayalar_Ramavarma", accessed: "2026-12-16" } }
   - id: "ml-o-v-vijayan"
     name:
       en: { text: "O. V. Vijayan" }
+      hi: { text: "ओ. वी. विजयन", reading: "ō. vī. vijyan" }
+      bn: { text: "ও. ভি. বিজয়ন", reading: "o. bhi. bijyon" }
     born: 1930
     died: 2005
     era: "1950-today"
     wikidata: "Q7072179"
     bio:
       en: "O. V. Vijayan was an author and cartoonist and an important figure in modern Malayalam literature. He was born in Palakkad in 1930."
+      hi: "ओ. वी. विजयन लेखक और कार्टूनिस्ट थे और आधुनिक मलयालम साहित्य की एक बड़ी हस्ती। उनका जन्म 1930 में पालक्काड में हुआ।"
+      bn: "ও. ভি. বিজয়ন ছিলেন লেখক আর কার্টুনিস্ট, আধুনিক মালয়ালম সাহিত্যের একজন গুরুত্বপূর্ণ মানুষ। জন্ম 1930 সালে পালাক্কাডে।"
     legacy:
-      text: { en: "He is best known for his first novel Khasakkinte Itihasam, published in 1969." }
+      text: { en: "He is best known for his first novel Khasakkinte Itihasam, published in 1969.", hi: "वे 1969 में छपे अपने पहले उपन्यास खसाक्किंटे इतिहासम के लिए सबसे ज़्यादा जाने जाते हैं।", bn: "তিনি সবচেয়ে পরিচিত 1969 সালে প্রকাশিত প্রথম উপন্যাস খসাক্কিন্টে ইতিহাসম-এর জন্য।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he is best known for his first novel Khasakkinte Itihasam (1969) and wrote six novels, nine short-story collections and nine collections of essays, memoirs and reflections." }, year: 1969, source: { url: "https://en.wikipedia.org/wiki/O._V._Vijayan", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he is best known for his first novel Khasakkinte Itihasam (1969) and wrote six novels, nine short-story collections and nine collections of essays, memoirs and reflections.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ वे अपने पहले उपन्यास खसाक्किंटे इतिहासम (1969) के लिए सबसे ज़्यादा जाने जाते हैं, और उन्होंने छह उपन्यास, नौ कहानी संग्रह और निबंध, संस्मरण और विचारों के नौ संग्रह लिखे।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, তিনি সবচেয়ে পরিচিত প্রথম উপন্যাস খসাক্কিন্টে ইতিহাসম (1969)-এর জন্য, আর লিখেছেন ছটা উপন্যাস, নটা গল্পসংকলন আর প্রবন্ধ, স্মৃতিকথা ও ভাবনার নটা সংকলন।" }, year: 1969, source: { url: "https://en.wikipedia.org/wiki/O._V._Vijayan", accessed: "2026-12-16" } }
   - id: "ml-onv-kurup"
     name:
       en: { text: "O. N. V. Kurup" }
+      hi: { text: "ओ. एन. वी. कुरुप", reading: "ō. ēn. vī. kurup" }
+      bn: { text: "ও. এন. ভি. কুরুপ", reading: "o. en. bhi. kurup" }
     born: 1931
     died: 2016
     era: "1950-today"
     wikidata: "Q3521624"
     bio:
       en: "O. N. V. Kurup was a Malayalam poet and lyricist from Kerala. He was a leader of the All India Students Federation."
+      hi: "ओ. एन. वी. कुरुप केरल के मलयालम कवि और गीतकार थे। वे ऑल इंडिया स्टूडेंट्स फ़ेडरेशन के नेता थे।"
+      bn: "ও. এন. ভি. কুরুপ ছিলেন কেরালার মালয়ালম কবি আর গীতিকার। তিনি অল ইন্ডিয়া স্টুডেন্টস ফেডারেশনের নেতা ছিলেন।"
     legacy:
-      text: { en: "He won the Jnanpith Award, the highest literary award in India, for the year 2007." }
+      text: { en: "He won the Jnanpith Award, the highest literary award in India, for the year 2007.", hi: "उन्हें साल 2007 का ज्ञानपीठ पुरस्कार मिला, जो भारत का सबसे बड़ा साहित्यिक पुरस्कार है।", bn: "তিনি 2007 সালের জ্ঞানপীঠ পুরস্কার পান, যেটা ভারতের সবচেয়ে বড় সাহিত্য পুরস্কার।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he won the Jnanpith Award, the highest literary award in India, for the year 2007." }, year: 2007, source: { url: "https://en.wikipedia.org/wiki/O._N._V._Kurup", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he won the Jnanpith Award, the highest literary award in India, for the year 2007.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ उन्हें साल 2007 का ज्ञानपीठ पुरस्कार मिला, जो भारत का सबसे बड़ा साहित्यिक पुरस्कार है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, তিনি 2007 সালের জ্ঞানপীঠ পুরস্কার পান, যেটা ভারতের সবচেয়ে বড় সাহিত্য পুরস্কার।" }, year: 2007, source: { url: "https://en.wikipedia.org/wiki/O._N._V._Kurup", accessed: "2026-12-16" } }
   - id: "ml-m-t-vasudevan-nair"
     name:
       en: { text: "M. T. Vasudevan Nair" }
+      hi: { text: "एम. टी. वासुदेवन नायर", reading: "ēm. ṭī. vāsudēvan nāyar" }
+      bn: { text: "এম. টি. বাসুদেবন নায়ার", reading: "em. ṭi. bāśudebon nāyār" }
     born: 1933
     died: 2024
     era: "1950-today"
     wikidata: "Q3532812"
     bio:
       en: "M. T. Vasudevan Nair was an author, lecturer, screenplay writer and filmmaker, one of the masters of post-Independence Indian literature."
+      hi: "एम. टी. वासुदेवन नायर लेखक, लेक्चरर, पटकथा लेखक और फ़िल्मकार थे, आज़ादी के बाद के भारतीय साहित्य के उस्तादों में से एक।"
+      bn: "এম. টি. বাসুদেবন নায়ার ছিলেন লেখক, অধ্যাপক, চিত্রনাট্যকার আর চলচ্চিত্রকার, স্বাধীনতার পরের ভারতীয় সাহিত্যের ওস্তাদদের একজন।"
     legacy:
-      text: { en: "His novel Randamoozham, a retelling of the Mahabharata from Bhima's point of view, is widely credited as his masterpiece." }
+      text: { en: "His novel Randamoozham, a retelling of the Mahabharata from Bhima's point of view, is widely credited as his masterpiece.", hi: "भीम की नज़र से महाभारत सुनाने वाला उनका उपन्यास रंडामूझम उनकी सबसे बड़ी रचना माना जाता है।", bn: "ভীমের চোখ দিয়ে মহাভারত বলা তাঁর উপন্যাস রণ্ডামূঝম তাঁর সেরা লেখা বলে ধরা হয়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says Randamoozham, which retells the Mahabharata from the point of view of Bhimasena, is widely credited as his masterpiece." }, source: { url: "https://en.wikipedia.org/wiki/M._T._Vasudevan_Nair", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says Randamoozham, which retells the Mahabharata from the point of view of Bhimasena, is widely credited as his masterpiece.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ भीमसेन की नज़र से महाभारत सुनाने वाला रंडामूझम उनकी सबसे बड़ी रचना माना जाता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, ভীমসেনের চোখ দিয়ে মহাভারত বলা রণ্ডামূঝম তাঁর সেরা লেখা বলে ধরা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/M._T._Vasudevan_Nair", accessed: "2026-12-16" } }
   - id: "ml-sugathakumari"
     name:
       en: { text: "Sugathakumari" }
+      hi: { text: "सुगतकुमारी", reading: "sugatkumārī" }
+      bn: { text: "সুগতকুমারী", reading: "śugotkumāri" }
     born: 1934
     died: 2020
     era: "1950-today"
     wikidata: "Q7635072"
     bio:
       en: "Sugathakumari was a poet and activist in Kerala."
+      hi: "सुगतकुमारी केरल की कवयित्री और कार्यकर्ता थीं।"
+      bn: "সুগতকুমারী ছিলেন কেরালার কবি আর আন্দোলনকর্মী।"
     legacy:
-      text: { en: "She was at the forefront of the environmental and feminist movements in Kerala." }
+      text: { en: "She was at the forefront of the environmental and feminist movements in Kerala.", hi: "वे केरल के पर्यावरण और महिला आंदोलनों में सबसे आगे थीं।", bn: "তিনি কেরালার পরিবেশ আর নারী আন্দোলনের একেবারে সামনের সারিতে ছিলেন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says she was at the forefront of environmental and feminist movements in Kerala." }, source: { url: "https://en.wikipedia.org/wiki/Sugathakumari", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says she was at the forefront of environmental and feminist movements in Kerala.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ वे केरल के पर्यावरण और महिला आंदोलनों में सबसे आगे थीं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, তিনি কেরালার পরিবেশ আর নারী আন্দোলনের একেবারে সামনের সারিতে ছিলেন।" }, source: { url: "https://en.wikipedia.org/wiki/Sugathakumari", accessed: "2026-12-16" } }
   - id: "ml-kamala-surayya"
     name:
       en: { text: "Kamala Surayya" }
+      hi: { text: "कमला सुरय्या", reading: "kamlā surayyā" }
+      bn: { text: "কমলা সুরাইয়া", reading: "komlā śurāiyā" }
     born: 1934
     died: 2009
     era: "1950-today"
     wikidata: "Q594565"
     bio:
       en: "Kamala Surayya, also known as Madhavikutty and Kamala Das, was a poet in English and an author in Malayalam from Kerala."
+      hi: "कमला सुरय्या, जो माधविकुट्टी और कमला दास के नाम से भी जानी जाती हैं, केरल की अंग्रेज़ी कवयित्री और मलयालम लेखिका थीं।"
+      bn: "কমলা সুরাইয়া, মাধবিকুট্টি আর কমলা দাস নামেও পরিচিত, ছিলেন কেরালার ইংরেজি ভাষার কবি আর মালয়ালম লেখিকা।"
     legacy:
-      text: { en: "Her fame in Kerala rests mainly on her short stories and her autobiography My Story." }
+      text: { en: "Her fame in Kerala rests mainly on her short stories and her autobiography My Story.", hi: "केरल में उनकी शोहरत ज़्यादातर उनकी कहानियों और आत्मकथा माय स्टोरी से है।", bn: "কেরালায় তাঁর খ্যাতি মূলত ছোটগল্প আর আত্মজীবনী মাই স্টোরি-র জন্য।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says her fame in Kerala primarily stems from her short stories and autobiography, My Story." }, source: { url: "https://en.wikipedia.org/wiki/Kamala_Surayya", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says her fame in Kerala primarily stems from her short stories and autobiography, My Story.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ केरल में उनकी शोहरत ज़्यादातर उनकी कहानियों और आत्मकथा माय स्टोरी से है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, কেরালায় তাঁর খ্যাতি মূলত ছোটগল্প আর আত্মজীবনী মাই স্টোরি-র জন্য।" }, source: { url: "https://en.wikipedia.org/wiki/Kamala_Surayya", accessed: "2026-12-16" } }
   - id: "ml-sethu"
     name:
       en: { text: "Sethu" }
+      hi: { text: "सेतु", reading: "sētu" }
+      bn: { text: "সেতু", reading: "śetu" }
     born: 1942
     living: true
     era: "1950-today"
     wikidata: "Q7456663"
     bio:
       en: "Sethu, whose full name is A. Sethumadhavan, is a Malayalam fiction writer who has published more than 40 books."
+      hi: "सेतु, जिनका पूरा नाम ए. सेतुमाधवन है, मलयालम के कथाकार हैं, जिनकी 40 से ज़्यादा किताबें छप चुकी हैं।"
+      bn: "সেতু, পুরো নাম এ. সেতুমাধবন, মালয়ালম কথাসাহিত্যিক, 40টার বেশি বই প্রকাশিত হয়েছে।"
     legacy:
-      text: { en: "He won the Kendra Sahitya Akademi Award in 2007 for his work Adayalangal." }
+      text: { en: "He won the Kendra Sahitya Akademi Award in 2007 for his work Adayalangal.", hi: "2007 में उन्हें अडयाळंगळ के लिए केंद्रीय साहित्य अकादमी पुरस्कार मिला।", bn: "2007 সালে অডয়ালঙ্গল-এর জন্য তিনি কেন্দ্রীয় সাহিত্য অকাদেমি পুরস্কার পান।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he won the Kendra Sahitya Akademi Award in 2007 for the work Adayalangal." }, year: 2007, source: { url: "https://en.wikipedia.org/wiki/Sethu_(writer)", accessed: "2026-12-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he won the Kendra Sahitya Akademi Award in 2007 for the work Adayalangal.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ 2007 में उन्हें अडयाळंगळ के लिए केंद्रीय साहित्य अकादमी पुरस्कार मिला।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, 2007 সালে অডয়ালঙ্গল-এর জন্য তিনি কেন্দ্রীয় সাহিত্য অকাদেমি পুরস্কার পান।" }, year: 2007, source: { url: "https://en.wikipedia.org/wiki/Sethu_(writer)", accessed: "2026-12-16" } }
   - id: "ml-adoor-gopalakrishnan"
     name:
       en: { text: "Adoor Gopalakrishnan" }
+      hi: { text: "अडूर गोपालकृष्णन", reading: "aḍūr gōpālkruṣṇan" }
+      bn: { text: "আদুর গোপালকৃষ্ণন", reading: "ādur gopālkriśnon" }
     born: 1941
     living: true
     era: "1950-today"
     wikidata: "Q366242"
     bio:
       en: "Adoor Gopalakrishnan is a film director, screenwriter and producer who works in Malayalam cinema. His first feature film was Swayamvaram (1972)."
+      hi: "अडूर गोपालकृष्णन मलयालम सिनेमा के निर्देशक, पटकथा लेखक और निर्माता हैं। उनकी पहली फ़ीचर फ़िल्म स्वयंवरम (1972) थी।"
+      bn: "আদুর গোপালকৃষ্ণন মালয়ালম সিনেমার পরিচালক, চিত্রনাট্যকার আর প্রযোজক। তাঁর প্রথম কাহিনিচিত্র স্বয়ংবরম (1972)।"
     legacy:
-      text: { en: "He pioneered the new wave in Malayalam cinema during the 1970s." }
+      text: { en: "He pioneered the new wave in Malayalam cinema during the 1970s.", hi: "1970 के दशक में मलयालम सिनेमा की नई लहर उन्होंने शुरू की।", bn: "1970-এর দশকে মালয়ালম সিনেমার নতুন ধারা তিনিই শুরু করেন।" }
       items:
-        - { kind: "film", text: { en: "The English Wikipedia article says that with Swayamvaram (1972) he pioneered the new wave in Malayalam cinema during the 1970s." }, year: 1972, source: { url: "https://en.wikipedia.org/wiki/Adoor_Gopalakrishnan", accessed: "2026-12-16" } }
+        - { kind: "film", text: { en: "The English Wikipedia article says that with Swayamvaram (1972) he pioneered the new wave in Malayalam cinema during the 1970s.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ स्वयंवरम (1972) से उन्होंने 1970 के दशक में मलयालम सिनेमा की नई लहर शुरू की।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, স্বয়ংবরম (1972) দিয়ে তিনি 1970-এর দশকে মালয়ালম সিনেমার নতুন ধারা শুরু করেন।" }, year: 1972, source: { url: "https://en.wikipedia.org/wiki/Adoor_Gopalakrishnan", accessed: "2026-12-16" } }
   - id: "ml-g-aravindan"
     name:
       en: { text: "G. Aravindan" }
+      hi: { text: "जी. अरविंदन", reading: "jī. arvindan" }
+      bn: { text: "জি. অরবিন্দন", reading: "ji. orbindon" }
     born: 1935
     died: 1991
     era: "1950-today"
     wikidata: "Q5512132"
     bio:
       en: "G. Aravindan was a film director, cartoonist, screenwriter and musician."
+      hi: "जी. अरविंदन फ़िल्म निर्देशक, कार्टूनिस्ट, पटकथा लेखक और संगीतकार थे।"
+      bn: "জি. অরবিন্দন ছিলেন চলচ্চিত্র পরিচালক, কার্টুনিস্ট, চিত্রনাট্যকার আর সংগীতশিল্পী।"
     legacy:
-      text: { en: "He is counted among the pioneers of parallel cinema in Malayalam." }
+      text: { en: "He is counted among the pioneers of parallel cinema in Malayalam.", hi: "वे मलयालम के समानांतर सिनेमा की शुरुआत करने वालों में गिने जाते हैं।", bn: "মালয়ালমের সমান্তরাল সিনেমার পথিকৃৎদের মধ্যে তাঁকে ধরা হয়।" }
       items:
-        - { kind: "film", text: { en: "The English Wikipedia article calls him one of the pioneers of parallel cinema in Malayalam, known for an unorthodox way of filmmaking." }, source: { url: "https://en.wikipedia.org/wiki/G._Aravindan", accessed: "2026-12-16" } }
+        - { kind: "film", text: { en: "The English Wikipedia article calls him one of the pioneers of parallel cinema in Malayalam, known for an unorthodox way of filmmaking.", hi: "अंग्रेज़ी विकिपीडिया का लेख उन्हें मलयालम के समानांतर सिनेमा की शुरुआत करने वालों में गिनता है, जो फ़िल्म बनाने के अपने अलग अंदाज़ के लिए जाने जाते थे।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁকে মালয়ালমের সমান্তরাল সিনেমার একজন পথিকৃৎ বলে, ছবি বানানোর অন্যরকম ধরনের জন্য পরিচিত।" }, source: { url: "https://en.wikipedia.org/wiki/G._Aravindan", accessed: "2026-12-16" } }
   - id: "ml-yesudas"
     name:
       en: { text: "K. J. Yesudas" }
+      hi: { text: "के. जे. येसुदास", reading: "kē. jē. yēsudās" }
+      bn: { text: "কে. জে. যেসুদাস", reading: "ke. je. jeśudāś" }
     born: 1940
     living: true
     era: "1950-today"
     wikidata: "Q2051849"
     bio:
       en: "K. J. Yesudas is a playback singer and musician who sings Indian classical, devotional and film songs."
+      hi: "के. जे. येसुदास पार्श्वगायक और संगीतकार हैं, जो भारतीय शास्त्रीय, भक्ति और फ़िल्मी गाने गाते हैं।"
+      bn: "কে. জে. যেসুদাস নেপথ্যগায়ক আর সংগীতশিল্পী, ভারতীয় শাস্ত্রীয়, ভক্তিমূলক আর সিনেমার গান করেন।"
     legacy:
-      text: { en: "He is estimated to have recorded more than 50,000 songs in many Indian languages." }
+      text: { en: "He is estimated to have recorded more than 50,000 songs in many Indian languages.", hi: "माना जाता है कि उन्होंने कई भारतीय भाषाओं में 50,000 से ज़्यादा गाने रिकॉर्ड किए हैं।", bn: "ধরা হয়, তিনি অনেক ভারতীয় ভাষায় 50,000-এর বেশি গান রেকর্ড করেছেন।" }
       items:
-        - { kind: "music", text: { en: "The English Wikipedia article says he is estimated to have recorded more than 50,000 songs in several Indian languages over a career of six decades." }, source: { url: "https://en.wikipedia.org/wiki/K._J._Yesudas", accessed: "2026-12-16" } }
+        - { kind: "music", text: { en: "The English Wikipedia article says he is estimated to have recorded more than 50,000 songs in several Indian languages over a career of six decades.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ माना जाता है कि साठ साल के सफ़र में उन्होंने कई भारतीय भाषाओं में 50,000 से ज़्यादा गाने रिकॉर्ड किए हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, ধরা হয় ষাট বছরের জীবনে তিনি অনেক ভারতীয় ভাষায় 50,000-এর বেশি গান রেকর্ড করেছেন।" }, source: { url: "https://en.wikipedia.org/wiki/K._J._Yesudas", accessed: "2026-12-16" } }
   - id: "ml-p-bhaskaran"
     name:
       en: { text: "P. Bhaskaran" }
+      hi: { text: "पी. भास्करन", reading: "pī. bhāskaran" }
+      bn: { text: "পি. ভাস্করন", reading: "pi. bhāskoron" }
     born: 1924
     died: 2007
     era: "1950-today"
     wikidata: "Q2043560"
     bio:
       en: "P. Bhaskaran was a Malayalam poet, lyricist of film songs and filmmaker. He penned more than 3000 songs for about 250 films."
+      hi: "पी. भास्करन मलयालम के कवि, फ़िल्मी गीतकार और फ़िल्मकार थे। उन्होंने क़रीब 250 फ़िल्मों के लिए 3000 से ज़्यादा गाने लिखे।"
+      bn: "পি. ভাস্করন ছিলেন মালয়ালম কবি, সিনেমার গীতিকার আর চলচ্চিত্রকার। তিনি প্রায় 250টা সিনেমার জন্য 3000-এর বেশি গান লিখেছেন।"
     legacy:
-      text: { en: "He directed 44 Malayalam feature films and received the J. C. Daniel Award for his overall contributions to Malayalam cinema." }
+      text: { en: "He directed 44 Malayalam feature films and received the J. C. Daniel Award for his overall contributions to Malayalam cinema.", hi: "उन्होंने 44 मलयालम फ़ीचर फ़िल्में बनाईं, और मलयालम सिनेमा में कुल योगदान के लिए उन्हें जे. सी. डैनियल पुरस्कार मिला।", bn: "তিনি 44টা মালয়ালম কাহিনিচিত্র পরিচালনা করেন, আর মালয়ালম সিনেমায় সামগ্রিক অবদানের জন্য জে. সি. ড্যানিয়েল পুরস্কার পান।" }
       items:
-        - { kind: "film", text: { en: "The English Wikipedia article says he directed 44 Malayalam feature films and three documentaries, and was awarded the J. C. Daniel Award for his overall contributions to Malayalam cinema." }, source: { url: "https://en.wikipedia.org/wiki/P._Bhaskaran", accessed: "2026-12-16" } }
+        - { kind: "film", text: { en: "The English Wikipedia article says he directed 44 Malayalam feature films and three documentaries, and was awarded the J. C. Daniel Award for his overall contributions to Malayalam cinema.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ उन्होंने 44 मलयालम फ़ीचर फ़िल्में और तीन डॉक्यूमेंट्री बनाईं, और मलयालम सिनेमा में कुल योगदान के लिए उन्हें जे. सी. डैनियल पुरस्कार मिला।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, তিনি 44টা মালয়ালম কাহিনিচিত্র আর তিনটে তথ্যচিত্র পরিচালনা করেন, আর মালয়ালম সিনেমায় সামগ্রিক অবদানের জন্য জে. সি. ড্যানিয়েল পুরস্কার পান।" }, source: { url: "https://en.wikipedia.org/wiki/P._Bhaskaran", accessed: "2026-12-16" } }
   - id: "ml-padmarajan"
     name:
       en: { text: "P. Padmarajan" }
+      hi: { text: "पी. पद्मराजन", reading: "pī. padmarājan" }
+      bn: { text: "পি. পদ্মরাজন", reading: "pi. podmorājon" }
     born: 1945
     died: 1991
     era: "1950-today"
     wikidata: "Q3595146"
     bio:
       en: "P. Padmarajan was a film maker, screenwriter and author known for his work in Malayalam literature and Malayalam cinema."
+      hi: "पी. पद्मराजन फ़िल्मकार, पटकथा लेखक और लेखक थे, जो मलयालम साहित्य और सिनेमा के अपने काम के लिए जाने जाते हैं।"
+      bn: "পি. পদ্মরাজন ছিলেন চলচ্চিত্রকার, চিত্রনাট্যকার আর লেখক, মালয়ালম সাহিত্য আর সিনেমায় কাজের জন্য পরিচিত।"
     legacy:
-      text: { en: "He founded a new school of film making in Malayalam cinema in the 1980s, along with Bharathan and K. G. George." }
+      text: { en: "He founded a new school of film making in Malayalam cinema in the 1980s, along with Bharathan and K. G. George.", hi: "1980 के दशक में भरतन और के. जी. जॉर्ज के साथ उन्होंने मलयालम सिनेमा में फ़िल्म बनाने की एक नई धारा शुरू की।", bn: "1980-এর দশকে ভরতন আর কে. জি. জর্জের সঙ্গে তিনি মালয়ালম সিনেমায় ছবি বানানোর নতুন ঘরানা শুরু করেন।" }
       items:
-        - { kind: "film", text: { en: "The English Wikipedia article says he founded a new school of film making in Malayalam cinema, along with Bharathan and K. G. George, in the 1980s." }, source: { url: "https://en.wikipedia.org/wiki/Padmarajan", accessed: "2026-12-16" } }
+        - { kind: "film", text: { en: "The English Wikipedia article says he founded a new school of film making in Malayalam cinema, along with Bharathan and K. G. George, in the 1980s.", hi: "अंग्रेज़ी विकिपीडिया के लेख के मुताबिक़ 1980 के दशक में भरतन और के. जी. जॉर्ज के साथ उन्होंने मलयालम सिनेमा में फ़िल्म बनाने की एक नई धारा शुरू की।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে, 1980-এর দশকে ভরতন আর কে. জি. জর্জের সঙ্গে তিনি মালয়ালম সিনেমায় ছবি বানানোর নতুন ঘরানা শুরু করেন।" }, source: { url: "https://en.wikipedia.org/wiki/Padmarajan", accessed: "2026-12-16" } }
   - id: "ml-ramu-kariat"
     name:
       en: { text: "Ramu Kariat" }
+      hi: { text: "रामु कार्याट्ट", reading: "rāmu kāryāṭṭ" }
+      bn: { text: "রামু কারিয়াট", reading: "rāmu kāriyāṭ" }
     born: 1927
     died: 1979
     era: "1950-today"
     wikidata: "Q7290339"
     bio:
       en: "Ramu Kariat was a film director who directed a number of acclaimed films in Malayalam cinema from the 1950s to the 1970s."
+      hi: "रामु कार्याट्ट फ़िल्म निर्देशक थे, जिन्होंने 1950 से 1970 के दशक तक मलयालम सिनेमा की कई सराही गई फ़िल्में बनाईं।"
+      bn: "রামু কারিয়াট ছিলেন চলচ্চিত্র পরিচালক, 1950 থেকে 1970-এর দশক পর্যন্ত মালয়ালম সিনেমার অনেক প্রশংসিত ছবি বানিয়েছেন।"
     legacy:
-      text: { en: "His noted films include Neelakkuyil (1954), Minnaminungu (1957), Mudiyanaya Puthran (1961) and Moodupadam (1963)." }
+      text: { en: "His noted films include Neelakkuyil (1954), Minnaminungu (1957), Mudiyanaya Puthran (1961) and Moodupadam (1963).", hi: "उनकी जानी-मानी फ़िल्मों में नीलक्कुयिल (1954), मिन्नामिनुंगु (1957), मुडियनाय पुत्रन (1961) और मूडुपडम (1963) हैं।", bn: "তাঁর পরিচিত ছবির মধ্যে আছে নীলক্কুয়িল (1954), মিন্নামিনুঙ্গু (1957), মুডিয়নায় পুত্রন (1961) আর মূডুপডম (1963)।" }
       items:
-        - { kind: "film", text: { en: "The English Wikipedia article lists Neelakkuyil (1954), Minnaminungu (1957), Mudiyanaya Puthran (1961) and Moodupadam (1963) among his noted films." }, source: { url: "https://en.wikipedia.org/wiki/Ramu_Kariat", accessed: "2026-12-16" } }
+        - { kind: "film", text: { en: "The English Wikipedia article lists Neelakkuyil (1954), Minnaminungu (1957), Mudiyanaya Puthran (1961) and Moodupadam (1963) among his noted films.", hi: "अंग्रेज़ी विकिपीडिया का लेख उनकी जानी-मानी फ़िल्मों में नीलक्कुयिल (1954), मिन्नामिनुंगु (1957), मुडियनाय पुत्रन (1961) और मूडुपडम (1963) गिनाता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁর পরিচিত ছবির মধ্যে নীলক্কুয়িল (1954), মিন্নামিনুঙ্গু (1957), মুডিয়নায় পুত্রন (1961) আর মূডুপডম (1963)-এর নাম করে।" }, source: { url: "https://en.wikipedia.org/wiki/Ramu_Kariat", accessed: "2026-12-16" } }
   - id: "ml-toms"
     name:
       en: { text: "Toms" }
+      hi: { text: "टॉम्स", reading: "ṭŏms" }
+      bn: { text: "টমস", reading: "ṭomoś" }
     born: 1929
     died: 2016
     era: "1950-today"
     wikidata: "Q7820383"
     bio:
       en: "Vaadakkal Thoppil Thomas, popularly known as Toms, was an Indian cartoonist from Kerala. He created the cartoon characters Boban and Molly."
+      hi: "वाडक्कल तोप्पिल थॉमस, जो टॉम्स के नाम से मशहूर थे, केरल के कार्टूनिस्ट थे। कार्टून किरदार बोबन और मॉली उन्होंने बनाए।"
+      bn: "ভাডাক্কল তোপ্পিল টমাস, টমস নামেই পরিচিত, ছিলেন কেরালার কার্টুনিস্ট। কার্টুন চরিত্র বোবন আর মলি তাঁর সৃষ্টি।"
