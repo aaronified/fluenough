@@ -177,6 +177,13 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2412](https://github.com/aaronified/fluenough/issues/2412) Path and unit pages show hundreds of reviews due for placed words that Today never asks, even with Set in stone
 - [#2413](https://github.com/aaronified/fluenough/issues/2413) Today's plan, the skill tiles and the "All caught up" summary disagree about how much is due
 - [#2414](https://github.com/aaronified/fluenough/issues/2414) "Spot-check: a few tested now and then" turns into a backlog of hundreds that stops new words
+- [#2415](https://github.com/aaronified/fluenough/issues/2415) After placed words are set in stone, Progress says "0 hours left" and Decks "Nothing left to learn" while Today still teaches new words
+- [#2416](https://github.com/aaronified/fluenough/issues/2416) Find my level in onboarding and the language list places a learner at the end of the path after about eight answers
+- [#2417](https://github.com/aaronified/fluenough/issues/2417) A too-high placement cannot be undone: "Beginner" or an all-wrong retake changes nothing on the path
+- [#2418](https://github.com/aaronified/fluenough/issues/2418) A learner who chose only the Urdu script is taught and quizzed in Devanagari
+- [#2419](https://github.com/aaronified/fluenough/issues/2419) Find my level tests an Urdu-script learner on words written in Devanagari
+- [#2420](https://github.com/aaronified/fluenough/issues/2420) After every letter is answered "I don't know", Find my level still asks Hanzi and kana words with no reading
+- [#2421](https://github.com/aaronified/fluenough/issues/2421) The level result uses unit numbers that do not exist on the path ("unit 242" of 113, "unit 0")
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
