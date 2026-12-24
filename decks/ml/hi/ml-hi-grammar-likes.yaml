@@ -1,0 +1,18 @@
+schema: 1
+id: "ml-hi-grammar-likes"
+kind: "layer"
+core: "ml-grammar-likes"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मलयालम में 'पसंद': 'को' वाले रूप के साथ"
+description: "पसंद बताने के लिए, जैसे हिंदी के 'मुझे पसंद है' में, जिसे पसंद है उसका 'को' वाला रूप और ഇഷ്ടം (iṣṭaṁ, पसंद) आता है: എനിക്ക് (enikk) ഇഷ്ടമാണ് (iṣṭamāṇ), मुझे पसंद है। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "पसंद: जिसे पसंद है वह 'को' वाले रूप में"
+  slot_name: "रूप"
+  slots:
+    "statement": "सीधी बात"
+    "negative": "नकार"
+    "question": "सवाल"
+  entries:
+    "ishtam": "पसंद"

@@ -1,0 +1,22 @@
+schema: 1
+id: "ml-hi-grammar-imperatives"
+kind: "layer"
+core: "ml-grammar-imperatives"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मलयालम में विनम्र आदेश और मनाही"
+description: "एक क्रिया का विनम्र आदेश और 'मत करो' कहने के पाँच तरीक़े, अंग्रेज़ी विकिपीडिया लेख से। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "आदेश और मनाही"
+  slot_name: "रूप"
+  slots:
+    "polite": "विनम्र आदेश, \"कीजिए!\""
+    "dont-low": "मत कर, झिड़कने या ज़ोर देने वाला"
+    "dont-plain": "मत करो, विनम्र नहीं"
+    "dont-polite": "कृपया मत कीजिए"
+    "dont-advice": "नहीं करना चाहिए, सलाह के तौर पर"
+    "dont-forbid": "बिल्कुल नहीं करना है, मनाही"
+  entries:
+    "ceyyuka": "करना"
+  notes: "विनम्र आदेश -ക (-ka) से बनता है, जैसे ചെയ്യുക (ceyyuka), और पाँचों मनाहियों का लहजा अलग है, झिड़कने वाले ചെയ്യല്ലേ (ceyyallē) से लेकर मना करने वाले ചെയ്യണ്ട (ceyyaṇṭa) तक; स्रोत: अंग्रेज़ी विकिपीडिया, Malayalam grammar, Mood (Imperative) और Negation (Prohibitive)।"

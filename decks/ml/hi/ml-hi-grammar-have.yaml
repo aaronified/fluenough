@@ -1,0 +1,18 @@
+schema: 1
+id: "ml-hi-grammar-have"
+kind: "layer"
+core: "ml-grammar-have"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मलयालम में 'मौजूद है' और 'पास है'"
+description: "ഉണ്ട് (uṇṭ, है; पास है) शब्द, जिससे बताते हैं कि कहाँ क्या है या किसके पास क्या है, नकार और सवाल के साथ। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "यह बताना कि क्या मौजूद है या किसी के पास क्या है"
+  slot_name: "रूप"
+  slots:
+    "statement": "सीधी बात"
+    "negative": "नकार"
+    "question": "सवाल"
+  entries:
+    "unda": "है; पास है"

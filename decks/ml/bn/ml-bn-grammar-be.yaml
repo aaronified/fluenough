@@ -1,0 +1,18 @@
+schema: 1
+id: "ml-bn-grammar-be"
+kind: "layer"
+core: "ml-grammar-be"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমে 'হয়': কোনটা কী"
+description: "ആണ് (āṇ, হয়) শব্দটা, যা দিয়ে বলা হয় কোনটা কী, সঙ্গে না-বাচক আর প্রশ্ন। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "কোনটা কী তা বলা"
+  slot_name: "রূপ"
+  slots:
+    "statement": "সাধারণ কথা"
+    "negative": "না-বাচক"
+    "question": "প্রশ্ন"
+  entries:
+    "aanu": "হয় (কোনটা কী)"

@@ -1,0 +1,18 @@
+schema: 1
+id: "ml-hi-grammar-be"
+kind: "layer"
+core: "ml-grammar-be"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मलयालम में 'है': कोई चीज़ क्या है"
+description: "ആണ് (āṇ, है) शब्द, जिससे बताते हैं कि कोई चीज़ क्या है, नकार और सवाल के साथ। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "यह बताना कि कोई चीज़ क्या है"
+  slot_name: "रूप"
+  slots:
+    "statement": "सीधी बात"
+    "negative": "नकार"
+    "question": "सवाल"
+  entries:
+    "aanu": "है (क्या है, यह बताने के लिए)"
