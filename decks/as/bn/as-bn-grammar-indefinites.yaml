@@ -1,0 +1,22 @@
+schema: 1
+id: "as-bn-grammar-indefinites"
+kind: "layer"
+core: "as-grammar-indefinites"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কেউ, কিছু, কোথাও"
+description: "প্রশ্নের শব্দ থেকে অসমিয়ায় কেউ, কিছু বা কোথাও কীভাবে বলে: কোন (kun), কি (ki), ক'ত (kot), কেতিয়া (ketiyā)-এর সঙ্গে -বা (-bā) বসে, আর কেউ না বা কিছু না বোঝাতে নাই (nāi)। শুধু আগে শেখা প্রশ্নের শব্দ। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "কেউ, কিছু, কোথাও"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "some one (positive): -বা (-bā)": "কেউ বা কিছু"
+    "none (negative)": "কেউ না বা কিছু না (না-বাচক)"
+  entries:
+    "kon": "কে; কোন"
+    "ki": "কী"
+    "kot": "কোথায়"
+    "ketiya": "কখন; কবে"
+  notes: "প্রশ্নের শব্দে -বা (-bā) জুড়লে কেউ, কিছু বা কোথাও বোঝায়: কোনোবা আহিছে (konobā āhise), কেউ এসেছে। না-বাচকে প্রশ্নের শব্দ থাকে নাই (nāi)-এর সঙ্গে: কোনেও নাই (koneu nāi), কেউ নেই; একো নাই (eko nāi), কিছু নেই।"

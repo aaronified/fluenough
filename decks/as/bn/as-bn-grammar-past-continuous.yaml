@@ -1,0 +1,30 @@
+schema: 1
+id: "as-bn-grammar-past-continuous"
+kind: "layer"
+core: "as-grammar-past-continuous"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করছিলাম: ঘটমান অতীত"
+description: "অতীতে যা চলছিল, অসমিয়ায় তা কীভাবে বলে: ক্রিয়ার জোড়ার রূপ, তারপর আছিল (āsil), ছিল। শুধু আগে শেখা ক্রিয়া। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "করছিলাম: ঘটমান অতীত"
+  slot_name: "পুরুষ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "I: মই (moi)": "আমি"
+    "you: তুমি (tumi)": "তুমি"
+    "he or she: সি (xi)": "সে"
+    "we: আমি (āmi)": "আমরা"
+  entries:
+    "khua": "খাওয়া"
+    "kora": "করা"
+    "zua": "যাওয়া"
+    "porha": "পড়া"
+    "likha": "লেখা"
+    "xuna": "শোনা"
+    "dekha": "দেখা"
+    "aha": "আসা"
+    "xua": "শোয়া; ঘুমোনো"
+    "randha": "রান্না করা"
+  notes: "ক্রিয়ার জোড়ার রূপ (খাই (khāi), কৰি (kôri), গৈ (goi)), তারপর পুরুষের বিভক্তি সমেত আছিল (āsil): আমি-র জন্য -লোঁ (-lum̐), তুমি-র জন্য -লা (-lā), সে-র জন্য -ল (-l), আমরা-র জন্য -লো (-lu)। যোৱা (zuwā) (যাওয়া)-র জোড়ার রূপ গৈ (goi): গৈ আছিলোঁ (goi āsilum̐), আমি যাচ্ছিলাম।"

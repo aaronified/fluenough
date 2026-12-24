@@ -1,0 +1,23 @@
+schema: 1
+id: "as-bn-grammar-emphasis"
+kind: "layer"
+core: "as-grammar-emphasis"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "খুব, সত্যিই, একেবারে: বিশেষণে জোর"
+description: "অসমিয়ায় বিশেষণে জোর দেয় কীভাবে: তার আগে অতি (ôti), খুব, বা সঁচাকৈ (sôm̐sākôi), সত্যিই, বা একেবাৰে (ekebāre), একেবারে, বসান। শুধু আগে শেখা বিশেষণ। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "খুব, সত্যিই, একেবারে: বিশেষণে জোর"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "very: অতি (ôti) before the adjective": "খুব (অতি)"
+    "really: সঁচাকৈ (sôm̐sākôi) before the adjective": "সত্যিই (সঁচাকৈ)"
+  entries:
+    "dangor": "বড়"
+    "bhal": "ভালো"
+    "soru": "ছোট"
+    "beya": "খারাপ"
+    "dighol": "লম্বা; দীর্ঘ"
+  notes: "বিশেষণে জোর দিতে তার আগে ক্রিয়াবিশেষণ বসান: অতি ভাল (ôti bhāl), খুব ভালো; সঁচাকৈ ডাঙৰ (sôm̐sākôi dāṅôr), সত্যিই বড়; একেবাৰে বেয়া (ekebāre beyā), একেবারে খারাপ। বিশেষণটা নিজে বদলায় না।"

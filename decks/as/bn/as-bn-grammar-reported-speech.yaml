@@ -1,0 +1,23 @@
+schema: 1
+id: "as-bn-grammar-reported-speech"
+kind: "layer"
+core: "as-grammar-reported-speech"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সে বলল যে: অন্যের কথা জানানো"
+description: "কেউ যা বলল বা ভাবল, অসমিয়ায় তা কীভাবে জানায়: কথাটা বসে বুলি (buli), বলে, এর আগে, তারপর বলা, ভাবা বা জানার ক্রিয়া। শুধু আগে শেখা ক্রিয়া। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "সে বলল যে: অন্যের কথা জানানো"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "now or in general: বুলি (buli) and the present verb": "বলে; যে (বর্তমান)"
+    "in the past: বুলি (buli) and the past verb": "বলে; যে (অতীত)"
+  entries:
+    "kua": "বলা"
+    "bhaba": "ভাবা"
+    "zona": "জানা"
+    "buza": "বোঝা"
+    "xuna": "শোনা"
+  notes: "কারও বলা বা ভাবা কথা আগে আসে, তারপর বুলি (buli), বলে, আর তার পরে ক্রিয়া, বাংলার 'হবে বলে'র মতো: আজি বৰষুণ হ'ব বুলি সি কয় (āzi bôrôxun hôb buli xi kôy), সে বলে যে আজ বৃষ্টি হবে। বলার ক্রিয়ায় পুরুষের সাধারণ বিভক্তিই বসে।"

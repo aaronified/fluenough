@@ -1,0 +1,20 @@
+schema: 1
+id: "as-bn-grammar-continuous"
+kind: "layer"
+core: "as-grammar-continuous"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ঘটমান বর্তমান"
+description: "আমি করছি, সে আসছে: যা এখন হচ্ছে। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ঘটমান বর্তমান"
+  slot_name: "পুরুষ আর সম্মান"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "kora": "করা"
+    "juwa": "যাওয়া"
+    "oha": "আসা"
+    "khuwa": "খাওয়া"
+    "porha": "পড়া"
+  notes: "ক্রিয়া -ই (-i) রূপে, তারপর পুরুষের বিভক্তি সমেত আছ- (ās-): কৰি আছোঁ (kori āsum̐), আমি করছি। যোৱা (zuwā)-র মূল হয় গৈ (gôi): গৈ আছোঁ (gôi āsum̐), আমি যাচ্ছি। ক্রিয়া বদলায় পুরুষ আর সম্মান অনুযায়ী, লিঙ্গ বা বচনে নয়: মই (moi) আর আমি (āmi)-র রূপ এক, আর আপুনি (āpuni)-র রূপ সি (si), তাই (tāi) আর তেওঁ (teum̐)-এর মতোই। -ওঁ (-um̐) শেষটা ঁ (ôm̐) ছাড়া -ো (u)-ও লেখা হয়, দুটোই ঠিক ধরা হয়।"

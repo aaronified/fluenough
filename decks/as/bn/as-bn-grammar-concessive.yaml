@@ -1,0 +1,24 @@
+schema: 1
+id: "as-bn-grammar-concessive"
+kind: "layer"
+core: "as-grammar-concessive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "তবুও: হলেও, যদিও"
+description: "অসমিয়ায় 'হলেও' বা 'যদিও' কীভাবে বলে: ক্রিয়ায় -লেও (-leu) বসে, আর মূল বাক্যে আসে তথাপি (tôthāpi), তবুও। শুধু আগে শেখা ক্রিয়া। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "তবুও: হলেও, যদিও"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "even though: the verb with -লেও (-leu)": "হলেও (যদি তা ঘটেও থাকে)"
+    "still: তথাপি (tôthāpi) and the same form": "তবুও (তা সত্ত্বেও)"
+  entries:
+    "khua": "খাওয়া"
+    "kora": "করা"
+    "zua": "যাওয়া"
+    "aha": "আসা"
+    "porha": "পড়া"
+    "xuna": "শোনা"
+  notes: "'হলেও' বোঝাতে ক্রিয়া -লেও (-leu) রূপে রাখুন: বৰষুণ হ'লেও মই যাম (bôrôxun hôleu moi zām), বৃষ্টি হলেও আমি যাব। ফলটা তথাপি (tôthāpi), তবুও, বা যদিও (zodiu), যদিও, দিয়ে বলা যায়: যদিও বেয়া (zodiu beyā), যদিও খারাপ, তথাপি খাওঁ (tôthāpi khāum̐), তবুও খাই।"

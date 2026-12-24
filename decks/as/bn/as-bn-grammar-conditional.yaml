@@ -1,0 +1,26 @@
+schema: 1
+id: "as-bn-grammar-conditional"
+kind: "layer"
+core: "as-grammar-conditional"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "যদি … তাহলে"
+description: "অসমিয়ায় 'যদি' কীভাবে বলে: ক্রিয়ার শেষে -লে (-le) আর আগে যদি (zodi), আর ফলের আগে তেন্তে (tente), তাহলে। শুধু আগে শেখা ক্রিয়া। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "যদি … তাহলে"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "if: the verb with -লে (-le)": "যদি (শর্ত)"
+    "then: তেন্তে (tente) and the future": "তাহলে (ফল)"
+  entries:
+    "khua": "খাওয়া"
+    "kora": "করা"
+    "zua": "যাওয়া"
+    "aha": "আসা"
+    "porha": "পড়া"
+    "xuna": "শোনা"
+    "loa": "নেওয়া"
+    "diya": "দেওয়া"
+  notes: "'যদি' বলতে শর্তের আগে যদি (zodi) বসান, আর ক্রিয়ার শেষে -লে (-le): যদি বৰষুণ হয় (zodi bôrôxun hôy), যদি বৃষ্টি হয়। তারপর ফল, প্রায়ই তেন্তে (tente), তাহলে, দিয়ে: তেন্তে ঘৰত থাকিম (tente ghôrôt thākim), তাহলে বাড়িতে থাকব। গ'লে (gole) হল যোৱা (zuwā), যাওয়া, ক্রিয়ার 'যদি'-র রূপ।"

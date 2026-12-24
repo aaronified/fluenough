@@ -1,0 +1,27 @@
+schema: 1
+id: "as-bn-grammar-before-after"
+kind: "layer"
+core: "as-grammar-before-after"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কোনও কাজের আগে আর পরে"
+description: "অসমিয়ায় কাজের আগে বা পরে কীভাবে বলে: ক্রিয়ায় -ৰ (-r) বসে, তারপর আগতে (āgôte), আগে, বা পাছত (pāsôt), পরে। শুধু আগে শেখা ক্রিয়া। অসমিয়াভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "কোনও কাজের আগে আর পরে"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "before: -ৰ আগতে (-r āgôte)": "(করার) আগে"
+    "after: -ৰ পাছত (-r pāsôt)": "(করার) পরে"
+  entries:
+    "khua": "খাওয়া"
+    "zua": "যাওয়া"
+    "xua": "শোয়া; ঘুমোনো"
+    "kora": "করা"
+    "porha": "পড়া"
+    "aha": "আসা"
+    "loa": "নেওয়া"
+    "dhua": "ধোয়া"
+    "randha": "রান্না করা"
+  notes: "ক্রিয়ায় -ৰ (-r) জুড়ে সেটা বিশেষ্য হয়, তারপর আগতে (āgôte), আগে, বা পাছত (pāsôt), পরে, হুবহু বাংলার মতো: খোৱাৰ আগতে হাত ধোৱা (khuwār āgôte hāt dhuwā), খাওয়ার আগে হাত ধোও; খোৱাৰ পাছত (khuwār pāsôt), খাওয়ার পরে। ক্রিয়ার মূল একই থাকে।"
