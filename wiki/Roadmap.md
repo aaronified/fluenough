@@ -209,6 +209,12 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2445](https://github.com/aaronified/fluenough/issues/2445) The "Find by type" chips in search only close the search
 - [#2446](https://github.com/aaronified/fluenough/issues/2446) A creator: or year: search shows nothing, not even a message, when Enter is pressed
 - [#2447](https://github.com/aaronified/fluenough/issues/2447) Typing is ignored after choosing a search filter
+- [#2449](https://github.com/aaronified/fluenough/issues/2449) The filter "kind: Words" lists units, not words
+- [#2450](https://github.com/aaronified/fluenough/issues/2450) Search offers Book, Film and Song, which do not exist yet
+- [#2451](https://github.com/aaronified/fluenough/issues/2451) Topics say "0 units" although a unit teaches them
+- [#2452](https://github.com/aaronified/fluenough/issues/2452) Language search misses languages typed without accents, or with ordinary spellings in the interface language
+- [#2453](https://github.com/aaronified/fluenough/issues/2453) Sentence questions are set so large that answer options and fields are pushed off the screen
+- [#2454](https://github.com/aaronified/fluenough/issues/2454) Long verse and prose lines shrink to unreadable text in the word sheet
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -234,6 +240,7 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1677](https://github.com/aaronified/fluenough/issues/1677) Move decks-live to a separate public repo (fluenough decks), with whole-deck NC support
 - [#2410](https://github.com/aaronified/fluenough/issues/2410) A broken streak reads "No streak yet", as if there had never been one
 - [#2433](https://github.com/aaronified/fluenough/issues/2433) The main button when adding a language says only "Check"
+- [#2448](https://github.com/aaronified/fluenough/issues/2448) Searching for a word opens on the Decks tab instead of the word
 - [#25](https://github.com/aaronified/fluenough/issues/25) F-Droid metadata and submission
 - [#30](https://github.com/aaronified/fluenough/issues/30) Script decks: document their conventions; positional forms for Arabic-script languages
 - [#99](https://github.com/aaronified/fluenough/issues/99) Culture decks: beyond the basics (tracking)
