@@ -171,6 +171,12 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2405](https://github.com/aaronified/fluenough/issues/2405) A short side activity ends with "You've completed {language} for today"
 - [#2406](https://github.com/aaronified/fluenough/issues/2406) A course with no lessons (sign languages) says you have completed it for today
 - [#2407](https://github.com/aaronified/fluenough/issues/2407) Reviews fall due at the exact time of day, so practising a bit earlier than yesterday finds almost nothing
+- [#2408](https://github.com/aaronified/fluenough/issues/2408) Today does not move to the new day at midnight while the app is open
+- [#2409](https://github.com/aaronified/fluenough/issues/2409) A session that crosses midnight marks the new day "Done for today"
+- [#2411](https://github.com/aaronified/fluenough/issues/2411) Words placed by Find my level are counted as today's work ("2479 new words today", streak and badges)
+- [#2412](https://github.com/aaronified/fluenough/issues/2412) Path and unit pages show hundreds of reviews due for placed words that Today never asks, even with Set in stone
+- [#2413](https://github.com/aaronified/fluenough/issues/2413) Today's plan, the skill tiles and the "All caught up" summary disagree about how much is due
+- [#2414](https://github.com/aaronified/fluenough/issues/2414) "Spot-check: a few tested now and then" turns into a backlog of hundreds that stops new words
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -194,6 +200,7 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1235](https://github.com/aaronified/fluenough/issues/1235) topic_chars tool: robustness follow-ups and the marks/combos decision
 - [#1674](https://github.com/aaronified/fluenough/issues/1674) In-house text-to-speech engine: synthesised audio for cards and sounds (future)
 - [#1677](https://github.com/aaronified/fluenough/issues/1677) Move decks-live to a separate public repo (fluenough decks), with whole-deck NC support
+- [#2410](https://github.com/aaronified/fluenough/issues/2410) A broken streak reads "No streak yet", as if there had never been one
 - [#25](https://github.com/aaronified/fluenough/issues/25) F-Droid metadata and submission
 - [#30](https://github.com/aaronified/fluenough/issues/30) Script decks: document their conventions; positional forms for Arabic-script languages
 - [#99](https://github.com/aaronified/fluenough/issues/99) Culture decks: beyond the basics (tracking)
