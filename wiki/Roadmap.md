@@ -215,6 +215,11 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2452](https://github.com/aaronified/fluenough/issues/2452) Language search misses languages typed without accents, or with ordinary spellings in the interface language
 - [#2453](https://github.com/aaronified/fluenough/issues/2453) Sentence questions are set so large that answer options and fields are pushed off the screen
 - [#2454](https://github.com/aaronified/fluenough/issues/2454) Long verse and prose lines shrink to unreadable text in the word sheet
+- [#2455](https://github.com/aaronified/fluenough/issues/2455) After a wrong answer the learner's own answer is hidden behind the feedback
+- [#2456](https://github.com/aaronified/fluenough/issues/2456) The "Learned" / "Not yet" message covers the unit name and stays over the next card
+- [#2457](https://github.com/aaronified/fluenough/issues/2457) The previous and next tabs cover answers, tiles and notes
+- [#2458](https://github.com/aaronified/fluenough/issues/2458) Bottom bar labels wrap or break at larger text and in some languages
+- [#2459](https://github.com/aaronified/fluenough/issues/2459) Target words break in the middle on cards
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
