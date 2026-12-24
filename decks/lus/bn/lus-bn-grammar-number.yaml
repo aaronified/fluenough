@@ -1,0 +1,25 @@
+schema: 1
+id: "lus-bn-grammar-number"
+kind: "layer"
+core: "lus-grammar-number"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "একবচন আর বহুবচন"
+description: "দেখানোর শব্দ আর কিছু বিশেষ্য, তাদের বহুবচন সমেত, ইংরেজি Wiktionary আর Wikipedia থেকে। মিজোভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "একবচন আর বহুবচন"
+  slot_name: "বচন"
+  slots:
+    "singular": "একবচন"
+    "plural": "বহুবচন"
+  entries:
+    "kha": "ওটা; বহুবচন: ওগুলো (তোমার কাছে)"
+    "khi": "ওটা, উপরের দিকে; বহুবচন: ওগুলো"
+    "khu": "ওটা, নিচের দিকে; বহুবচন: ওগুলো"
+    "saw": "ওটা, ওদিকে; বহুবচন: ওগুলো"
+    "chu": "এটা, ওটা; বহুবচন: এগুলো, ওগুলো"
+    "mipa": "পুরুষ; বহুবচন: পুরুষেরা"
+    "naupang": "বাচ্চা; বহুবচন: বাচ্চারা"
+    "vok": "শুয়োর; বহুবচন: শুয়োরগুলো"
+  notes: "দেখানোর শব্দ বহুবচনে স্বর বা শেষটা বদলায় (kha, khâng); বিশেষ্যে -te বা -ho জোড়ে: mipa, mipate। রূপগুলো ইংরেজি Wiktionary থেকে, আর mipa ও naupang-এরগুলো ইংরেজি Wikipedia-র মিজো ভাষার নিবন্ধ থেকে (CC BY-SA)।"

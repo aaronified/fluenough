@@ -1,0 +1,23 @@
+schema: 1
+id: "lus-bn-grammar-case-markers"
+kind: "layer"
+core: "lus-grammar-case-markers"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কর্তৃ (ergative) আর তির্যক রূপ"
+description: "দেখানোর শব্দ আর তাদের কর্তৃ (ergative) বা তির্যক রূপ, ইংরেজি Wiktionary থেকে। মিজোভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+pattern:
+  name: "কর্তৃ (ergative) আর তির্যক রূপ"
+  slot_name: "কারক"
+  slots:
+    "plain": "সাধারণ"
+    "marked": "কর্তৃ (ergative) বা তির্যক"
+  entries:
+    "hi": "এই, এগুলো (বক্তার কাছে)"
+    "kha": "ওই (তোমার কাছে)"
+    "khi": "ওই, উপরের দিকে"
+    "khu": "ওই, নিচের দিকে"
+    "saw": "ওই, ওদিকে"
+    "chu": "এটা, ওটা"
+  notes: "দেখানোর শব্দ রূপ বদলায় যখন সেটা কাজ যে করছে তাকে বোঝায় (ergative) বা তির্যক জায়গায় বসে: hi হয় hian, chu হয় chuan। রূপগুলো ইংরেজি Wiktionary থেকে (CC BY-SA)।"

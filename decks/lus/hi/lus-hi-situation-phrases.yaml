@@ -1,0 +1,69 @@
+schema: 1
+id: "lus-hi-situation-phrases"
+kind: "layer"
+core: "lus-situation-phrases"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "रोज़ के मौक़ों के जुमले"
+description: "मौक़ों वाली शीट के लिए छोटे मिज़ो वाक्य, हर एक का अर्थ उसी अंग्रेज़ी से जो Wiktionary या 1912 की एक किताब में साथ छपी है। अभी तक मिज़ो बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "situations", "unreviewed"]
+cards:
+  "lus-5200":
+    native: "क्या तुम ठीक हो?"
+    notes: { "n1": "Shakespear, The Lushei Kuki Clans (1912), अध्याय VI, Project Gutenberg की ई-बुक 54160।" }
+    bases: { "I": "तुम (एक व्यक्ति)", "em": "हाँ-ना वाले सवाल का चिह्न" }
+  "lus-5201":
+    native: "मैं ठीक हूँ।"
+    notes:
+      "n1": "Shakespear, The Lushei Kuki Clans (1912), अध्याय VI, Project Gutenberg की ई-बुक 54160, I dam em? के जवाब में।"
+    bases: { "e": "वाक्य का अंत" }
+  "lus-5202":
+    native: "तुम कौन हो?"
+    notes: { "n1": "Wiktionary, शब्दलेख tu: एक उदाहरण वाक्य और उसका अनुवाद।" }
+    bases: { "nge": "सवाल का चिह्न, 'कौन' या 'क्या' के बाद", "i": "तुम (एक व्यक्ति)", "nih": "होना" }
+  "lus-5203":
+    native: "मुझे मिज़ो भाषा आती है।"
+    notes: { "n1": "Wiktionary, शब्दलेख thiam: एक उदाहरण वाक्य और उसका अनुवाद।" }
+    bases: { "Mizo": "मिज़ो" }
+  "lus-5204":
+    native: "कौन आया है?"
+    notes:
+      "n1": "Shakespear, The Lushei Kuki Clans (1912), अध्याय VI, Project Gutenberg की ई-बुक 54160, किताब की अपनी वर्तनी में।"
+    bases: { "nge": "सवाल का चिह्न, 'कौन' या 'क्या' के बाद", "lo": "बोलने वाले की तरफ़" }
+  "lus-5205":
+    native: "मुझे नहीं पता।"
+    notes: { "n1": "Shakespear, The Lushei Kuki Clans (1912), अध्याय VI, Project Gutenberg की ई-बुक 54160।" }
+    bases: { "lo": "नहीं" }
+  "lus-5206":
+    native: "तुम कहाँ हो?"
+    notes: { "n1": "Wiktionary, शब्दलेख khawnge: एक उदाहरण वाक्य और उसका अनुवाद।" }
+    bases: { "i": "तुम (एक व्यक्ति)" }
+  "lus-5207":
+    native: "तुम कहाँ जा रहे हो?"
+    notes: { "n1": "Wiktionary, शब्दलेख khawnge: एक उदाहरण वाक्य और उसका अनुवाद।" }
+    bases: { "i": "तुम (एक व्यक्ति)", "dâwn": "होने ही वाला" }
+  "lus-5208":
+    native: "क्या तुम आने वाले हो?"
+    notes: { "n1": "Wiktionary, शब्दलेख em: एक उदाहरण वाक्य और उसका अनुवाद।" }
+    bases: { "I": "तुम (एक व्यक्ति)", "dâwn": "होने ही वाला", "em": "हाँ-ना वाले सवाल का चिह्न" }
+  "lus-5209":
+    native: "क्या तुम जाओगे?"
+    notes: { "n1": "Shakespear, The Lushei Kuki Clans (1912), अध्याय VI, Project Gutenberg की ई-बुक 54160।" }
+    bases: { "I": "तुम (एक व्यक्ति)", "ang": "भविष्य का चिह्न: -गा, -गी", "em": "हाँ-ना वाले सवाल का चिह्न" }
+  "lus-5210":
+    native: "तुम्हें क्या चाहिए?"
+    notes: { "n1": "Wiktionary, शब्दलेख eng: एक उदाहरण वाक्य और उसका अनुवाद।" }
+    bases: { "nge": "सवाल का चिह्न, 'कौन' या 'क्या' के बाद", "i": "तुम (एक व्यक्ति)" }
+  "lus-5211":
+    native: "हम अभी भात खा रहे हैं।"
+    notes: { "n1": "Shakespear, The Lushei Kuki Clans (1912), अध्याय VI, Project Gutenberg की ई-बुक 54160।" }
+    bases: { "Keimani": "हम", "chaw": "भात, खाना", "mek": "चल रहे काम का चिह्न" }
+  "lus-5212":
+    native: "मेरे पास चावल ख़रीदने के लिए कुछ नहीं है।"
+    notes:
+      "n1": "Shakespear, The Lushei Kuki Clans (1912), अध्याय VI, Project Gutenberg की ई-बुक 54160। शब्द 1912 की किताब के ही हैं।"
+    bases: { "Chaw": "भात, खाना", "tur": "के लिए", "lo": "नहीं" }
+  "lus-5213":
+    native: "बैठो!"
+    notes: { "n1": "Wiktionary, शब्दलेख rawh: एक उदाहरण वाक्य और उसका अनुवाद।" }
+    bases: { "rawh": "आदेश बनाता है" }
