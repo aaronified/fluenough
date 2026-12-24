@@ -6,4 +6,6 @@ native: { code: "bn", iso639_3: "ben", name: "Bengali" }
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}) — {slot}"
+  slots:
+    "క్రమ (krama)": "বিশেষ্যের আগে"

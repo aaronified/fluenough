@@ -3,7 +3,22 @@ id: "te-bn-grammar-pronouns"
 kind: "layer"
 core: "te-grammar-pronouns"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সর্বনাম আর আমার-তোমার"
+description: "আমি, তুমি, ও; সঙ্গে আমার আর তোমার, আমাকে (সম্প্রদান), আর কর্মের আমাকে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
-
+  name: "পুরুষবাচক সর্বনাম"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "neenu": "আমি"
+    "nuvvu": "তুমি"
+    "miiru": "আপনি; আপনারা, তোমরা"
+    "atanu": "ও, সে (পুরুষ)"
+    "aame": "ও, সে (মহিলা)"
+    "adi": "ওটা"
+    "meemu": "আমরা, আপনি নন"
+    "manam": "আমরা, আপনি আর আমি"
+    "vaallu": "ওরা"
+  notes: "তেলুগুতে 'আমরা'-র দুটো শব্দ: మనం (manaṁ) বললে শ্রোতাও আছে, మేము (mēmu) বললে নেই। మీరు (mīru) হল সম্মানীয় একজন 'আপনি', আবার একাধিক জনও।"

@@ -3,7 +3,22 @@ id: "te-hi-grammar-pronouns"
 kind: "layer"
 core: "te-grammar-pronouns"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सर्वनाम और मेरा-तेरा"
+description: "मैं, तुम, वह; साथ में मेरा और तुम्हारा, मुझको, और कर्म वाला 'मुझे'। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
-
+  name: "पुरुषवाचक सर्वनाम"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "neenu": "मैं"
+    "nuvvu": "तुम"
+    "miiru": "आप; आप लोग"
+    "atanu": "वह (पुरुष)"
+    "aame": "वह (महिला)"
+    "adi": "वह (चीज़)"
+    "meemu": "हम, आप नहीं"
+    "manam": "हम, आप और मैं"
+    "vaallu": "वे"
+  notes: "तेलुगु में 'हम' के दो शब्द हैं: మనం (manaṁ) में सुनने वाला भी शामिल है, మేము (mēmu) में नहीं। మీరు (mīru) का मतलब 'आप' है: एक आदरणीय व्यक्ति के लिए भी और कई लोगों के लिए भी।"

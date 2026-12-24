@@ -6,4 +6,6 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
-
+  prompt: "{lemma} ({gloss}) — {slot}"
+  slots:
+    "క్రమ (krama)": "संज्ञा से पहले"
