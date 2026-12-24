@@ -23,6 +23,7 @@ class TodaySummary {
     required this.noVoice,
     required this.streak,
     required this.newWords,
+    this.pastStreak = (last: 0, best: 0),
   });
 
   /// Whether the profile learned a language that has a deck.
@@ -49,6 +50,9 @@ class TodaySummary {
   /// Days in a row with a review.
   final int streak;
 
+  /// With no [streak], the one that ended last and the longest.
+  final ({int last, int best}) pastStreak;
+
   /// Words taught that day.
   final int newWords;
 
@@ -63,6 +67,7 @@ class TodaySummary {
         : <int>[script!.count, script!.due, script!.revisable],
     'voice': noVoice,
     'streak': streak,
+    'past': <int>[pastStreak.last, pastStreak.best],
     'new': newWords,
   };
 
@@ -109,6 +114,10 @@ class TodaySummary {
       script: script,
       noVoice: voice,
       streak: streak,
+      pastStreak: switch (json['past']) {
+        [final int last, final int best] => (last: last, best: best),
+        _ => (last: 0, best: 0),
+      },
       newWords: fresh,
     );
   }

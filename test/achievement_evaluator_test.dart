@@ -341,6 +341,31 @@ void main() {
       expect(report[read]!.earnedAt, log.day(21));
     });
 
+    test('a course that teaches no letters counts words for the Read and '
+        'Write Starts, and the badge knows it (#2489)', () {
+      final base = courseFacts();
+      const read = 'skill-read-devanagari-start';
+      expect(
+        _evaluate(FixtureLog(_start), base)[read]!.def.countsWords,
+        isFalse,
+      );
+      final facts = AchievementFacts(
+        language: base.language,
+        unitDecks: base.unitDecks,
+        unitWritten: base.unitWritten,
+        marks: base.marks,
+        skills: base.skills,
+        decks: <String, AchievementDeck>{
+          for (final MapEntry(:key, :value) in base.decks.entries)
+            if (!value.isScript) key: value,
+        },
+      );
+      expect(
+        _evaluate(FixtureLog(_start), facts)[read]!.def.countsWords,
+        isTrue,
+      );
+    });
+
     test('Read Master: every script and word card up to the A1 mark known '
         'in Read; Write Master waits for Write', () {
       final facts = courseFacts();

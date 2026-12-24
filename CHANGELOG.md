@@ -61,6 +61,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **One figure for hours left.** Decks and Progress show the same hours to the end of B1, grammar tables no longer inflate it, and it waits while a course is downloading.
 - **Word counts agree.** The word milestones on the path and the word badges count the same words you know, and Today counts new cards, since phrases and letters are in it too.
 - **See your new badge.** The end screen names the badges you earned, See on Progress opens the page at the new badge, and Done stays in reach.
+- **After a break.** Today says how long your last streak was and your best one, and invites a fresh start.
+- **A key for Mastery by skill.** One line says what the two percentages beside each skill are.
+- **Cards you keep missing.** Tap one to read its note, its buttons stay clear after you use them, Undo takes back your last step, and cards already dealt with are listed apart.
+- **Choosing situations.** Tapping a seventh says to remove one first, and Reset, Cancel and Done share one row.
+- **Situations without a language.** With nothing to learn yet, Morse code or a sign language, the tiles say which languages to add, and the tick beside the heading says Works offline.
+- **Read and Write badges say words.** In a course that teaches no letters, such as Spanish, the Start badges say your first 5 words.
+- **Find my level for more learners.** It is offered before you add a language even if you speak none of the languages it is taught from.
 
 ## [0.15.6] - 2026-12-13
 

@@ -14,6 +14,7 @@ import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/data/course_path.dart' show Milestone;
 import 'package:fluenough/core/data/spoken_languages.dart';
 import 'package:fluenough/core/decks/language_catalog.dart';
+import 'package:fluenough/core/placement/declaration_options.dart' show builtA1;
 import 'package:fluenough/features/languages/language_pick_list.dart';
 import 'package:fluenough/features/languages/language_views.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
@@ -192,6 +193,27 @@ List<String> byPosition(WidgetTester tester, List<String> codes) {
 }
 
 void main() {
+  test('the level of a course nobody chose yet is that of the one a learner '
+      'who speaks none of its natives falls back to', () {
+    final built = course('zz', 'Zulu', <B1Unit>[written(Milestone.a1)]);
+    expect(built.mostBuiltFor(const <String>['en']), builtA1);
+    expect(built.mostBuiltFor(const <String>['ta']), builtA1);
+    final two = CatalogLanguage(
+      code: 'yy',
+      name: 'Yankee',
+      natives: <CatalogNative>[
+        ...built.natives,
+        (
+          code: 'ta',
+          name: 'Tamil',
+          progress: B1Progress.of(<B1Unit>[planned(Milestone.a1)]),
+        ),
+      ],
+    );
+    expect(two.mostBuiltFor(const <String>['ta']), 0);
+    expect(two.mostBuiltFor(const <String>['ta', 'en']), builtA1);
+  });
+
   group('the language list file', () {
     test('verification is none, some or full and is none when absent', () {
       final list = parseSpokenLanguages('''

@@ -50,8 +50,10 @@ extension AchievementTexts on AchievementDef {
     AchievementKind.skillStart => switch (skill!.kind) {
       SkillKind.hear => l10n.achvHowHearStart,
       SkillKind.speak => l10n.achvHowSpeakStart,
-      SkillKind.read => l10n.achvHowReadStart,
-      SkillKind.write => l10n.achvHowWriteStart,
+      SkillKind.read =>
+        countsWords ? l10n.achvHowReadStartWords : l10n.achvHowReadStart,
+      SkillKind.write =>
+        countsWords ? l10n.achvHowWriteStartWords : l10n.achvHowWriteStart,
       SkillKind.gesture => l10n.achvHowGestureStart,
     },
     AchievementKind.skillMaster => switch (skill!.kind) {

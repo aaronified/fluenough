@@ -11,8 +11,10 @@ import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/scheduling/skill_fit.dart';
 import 'package:fluenough/features/gallery/fixtures.dart';
 import 'package:fluenough/features/stats/how_you_learn_page.dart';
+import 'package:fluenough/features/decks/word_sheet.dart';
 import 'package:fluenough/features/stats/leeches.dart';
 import 'package:fluenough/features/stats/leeches_page.dart';
+import 'package:fluenough/features/stats/stats_numbers.dart' show cardLookupOf;
 import 'package:fluenough/features/today/due_card.dart';
 import 'package:fluenough/features/today/today_numbers.dart';
 import 'package:fluenough/features/today/today_page.dart';
@@ -310,7 +312,8 @@ void main() {
         inFirst(find.text(l10n.leechesMetaSetAside(deck, skill))),
         findsOneWidget,
       );
-      expect(inFirst(find.text(l10n.leechesReset)), findsOneWidget);
+      // The one button left takes back what was done last.
+      expect(inFirst(find.text(l10n.leechesReset)), findsNothing);
 
       await tap(l10n.leechesBringBack);
       expect(inFirst(find.text(l10n.leechesSetAside)), findsOneWidget);
@@ -323,6 +326,51 @@ void main() {
       ]);
       expect(state.progress.log, orderedEquals(before), reason: 'rule 9');
       expect(byValue(), statesBefore, reason: 'undone and brought back');
+    });
+
+    testWidgets('a tap opens the card, only its words are dimmed, and a card '
+        'dealt with is listed apart the next time (#2495)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      final state = await fixtureLeechesPage();
+      await pumpScreen(tester, const LeechesPage(), state: state);
+      final l10n = l10nOf(tester);
+      final leech = tester.widget<LeechCard>(firstCard()).leech;
+      final total = findLeeches(
+        state.progress,
+        cardOf: cardLookupOf(state),
+      ).length;
+      expect(total, greaterThan(1));
+
+      await tester.tap(inFirst(find.text(leech.card.native)));
+      await tester.pumpAndSettle();
+      expect(find.byType(WordSheet), findsOneWidget);
+      Navigator.of(tester.element(find.byType(WordSheet))).pop();
+      await tester.pumpAndSettle();
+
+      await tester.tap(inFirst(find.text(l10n.leechesReset)));
+      await tester.pumpAndSettle();
+      expect(
+        find.ancestor(
+          of: inFirst(find.text(l10n.commonUndo)),
+          matching: find.byType(AnimatedOpacity),
+        ),
+        findsNothing,
+        reason: 'a working button keeps its contrast',
+      );
+      // It keeps its place, with its Undo, while the page is open.
+      expect(tester.widget<LeechCard>(firstCard()).leech.key, leech.key);
+      expect(find.text(l10n.leechesHandled(1)), findsNothing);
+
+      await pumpScreen(tester, const SizedBox(), state: state);
+      await pumpScreen(tester, const LeechesPage(), state: state);
+      expect(find.text(l10n.leechesOpen(total - 1)), findsOneWidget);
+      expect(tester.widget<LeechCard>(firstCard()).leech.key, isNot(leech.key));
+      await tester.scrollUntilVisible(
+        find.text(l10n.leechesHandled(1)),
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(tester.takeException(), isNull);
     });
   });
 }

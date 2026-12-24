@@ -821,6 +821,24 @@
       }
     }
   },
+  "todayStreakEnded": "{count, plural, =1{Last streak: 1 day} other{Last streak: {count} days}}",
+  "@todayStreakEnded": {
+    "description": "On Today after a break: how long the streak that ended was.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "todayStreakRestart": "{count, plural, =1{Your best is 1 day. Start a new one today.} other{Your best is {count} days. Start a new one today.}}",
+  "@todayStreakRestart": {
+    "description": "Under the last streak on Today: the longest streak so far, and an invitation to start a new one. No pressure and no blame.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "todayWeekDay": "{day}: {status, select, done{practised} today{today, not yet practised} other{not practised}}",
   "@todayWeekDay": {
     "description": "Screen-reader label of one day in the week row. day is the weekday's name.",
@@ -1043,9 +1061,9 @@
   "@situationsEditReorder": {
     "description": "The one instruction in the situations editor, under On Today: a long press then a drag moves a tile to another place in the order."
   },
-  "situationsEditReset": "Reset to defaults",
+  "situationsEditReset": "Reset",
   "@situationsEditReset": {
-    "description": "Button in the situations editor: goes back to the situations each language starts with."
+    "description": "A button beside Cancel and Done in Choose situations: puts back the situations the app shows at first. Keep it to one short word: the three buttons share one row."
   },
   "situationsEditShown": "{title}, on Today, place {position}",
   "@situationsEditShown": {
@@ -1081,6 +1099,10 @@
       }
     }
   },
+  "situationsEditNoRoom": "Remove one first to add another.",
+  "@situationsEditNoRoom": {
+    "description": "Shown over the buttons of Choose situations when a situation is tapped while Today already has six."
+  },
   "situationsEditEarlier": "Move earlier",
   "@situationsEditEarlier": {
     "description": "Screen reader action on a chosen situation's tile in the editor: moves it one place earlier in the order, instead of dragging."
@@ -1093,9 +1115,9 @@
   "@todaySituationsTitle": {
     "description": "The Situations card on Today, under the buttons (#724)."
   },
-  "situationsOffline": "Offline",
+  "situationsOffline": "Works offline",
   "@situationsOffline": {
-    "description": "The small mark beside Situations on Today: every sheet works without a connection."
+    "description": "Beside the Situations heading on Today, with a tick: the situations are on the phone and work with no internet. Not that the app is offline now."
   },
   "situationTaxi": "Taxi",
   "@situationTaxi": {
@@ -1165,6 +1187,22 @@
         "type": "String"
       }
     }
+  },
+  "situationsNeedOneOf": "Add {first} or {second} to use these",
+  "@situationsNeedOneOf": {
+    "description": "On Today with no language being learnt that can have situations: two languages to add, and the same when a situation is tapped.",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "situationsNeedAny": "Add a language to use these",
+  "@situationsNeedAny": {
+    "description": "On Today with no language being learnt that can have situations, when no language can be named."
   },
   "situationNewCount": "{count} new",
   "@situationNewCount": {
@@ -5652,13 +5690,31 @@
       }
     }
   },
-  "leechesIntro": "{count, plural, =1{Cards missed once or more.} other{Cards missed {count} or more times.}} Drilling them harder rarely helps: read the note, then reset or set them aside.",
+  "leechesIntro": "{count, plural, =1{Cards missed once or more.} other{Cards missed {count} or more times.}} Drilling them harder rarely helps: tap a card to read its note, then reset it or set it aside.",
   "@leechesIntro": {
     "description": "Explanation at the top of the leeches screen. count is the threshold.",
     "placeholders": {
       "count": {
         "type": "int",
         "example": "5"
+      }
+    }
+  },
+  "leechesOpen": "Still to look at ({count})",
+  "@leechesOpen": {
+    "description": "Heading over the leeches not reset or set aside yet, shown only when others already are.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "leechesHandled": "Dealt with ({count})",
+  "@leechesHandled": {
+    "description": "Heading over the leeches the learner has already reset or set aside.",
+    "placeholders": {
+      "count": {
+        "type": "int"
       }
     }
   },
@@ -13421,6 +13477,10 @@
       }
     }
   },
+  "progressStarKey": "Known: % of B1 · % of taught",
+  "@progressStarKey": {
+    "description": "Under the title of Mastery by skill on Progress: the key to the two percentages beside each skill, in the order they are written. The first is what is known out of the whole course to B1, the second out of what has been taught so far."
+  },
   "progressOverTime": "Over time",
   "@progressOverTime": {
     "description": "Button at the end of the star's title, which opens the charts over time."
@@ -18730,9 +18790,17 @@
   "@achvHowReadStart": {
     "description": "How to earn the Read Start badge."
   },
+  "achvHowReadStartWords": "Know your first 5 words by reading them.",
+  "@achvHowReadStartWords": {
+    "description": "How the Start badge of Read is earned in a course that teaches no letters, such as Spanish."
+  },
   "achvHowWriteStart": "Write your first 5 letters.",
   "@achvHowWriteStart": {
     "description": "How to earn the Write Start badge."
+  },
+  "achvHowWriteStartWords": "Write your first 5 words.",
+  "@achvHowWriteStartWords": {
+    "description": "How the Start badge of Write is earned in a course that teaches no letters, such as Spanish."
   },
   "achvHowGestureStart": "Recognise and make 10 signs.",
   "@achvHowGestureStart": {

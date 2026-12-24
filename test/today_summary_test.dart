@@ -19,7 +19,10 @@ import 'package:fluenough/app/stored_settings.dart';
 import 'package:fluenough/app/today_summary.dart';
 import 'package:fluenough/core/data/database.dart';
 import 'package:fluenough/core/models/drill_mode.dart';
+import 'package:fluenough/core/progress/streak.dart' show streakRuns;
+import 'package:fluenough/core/tts/tts_engine.dart';
 import 'package:fluenough/features/today/due_card.dart';
+import 'package:fluenough/features/today/streak_card.dart';
 import 'package:fluenough/features/today/today_numbers.dart';
 import 'package:fluenough/features/today/today_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
@@ -137,6 +140,60 @@ void main() {
         isNull,
         reason: 'a language never saved has nothing',
       );
+    });
+
+    testWidgets('a streak that ended says how long it was and asks for a '
+        'fresh start (#2410)', (tester) async {
+      final start = DateTime(2026, 7, 1, 9);
+      expect(
+        streakRuns(<DateTime>[
+          for (final day in <int>[0, 1, 2, 3, 3, 10, 11])
+            DateTime(2026, 7, 1 + day, 9),
+        ]),
+        (last: 2, best: 4),
+      );
+      expect(streakRuns(<DateTime>[]), (last: 0, best: 0));
+
+      final progress = MemoryProgress();
+      for (var day = 0; day < 5; day++) {
+        progress.record(
+          deckId: 'hi-en-words',
+          cardId: 'hi-en-words-0001',
+          mode: DrillMode.recognition,
+          grade: 4,
+          now: addDays(start, day),
+        );
+      }
+      var now = addDays(start, 5);
+      final state = AppState(
+        catalog: DeckCatalog(MemoryDeckSource(twoScriptCourse())),
+        progress: progress,
+        settings: _settings(),
+        tts: const NullTtsEngine(),
+        clock: () => now,
+      );
+      addTearDown(state.dispose);
+      await state.load();
+      expect(TodayNumbers.of(state).streak, 5, reason: 'the day is not over');
+      now = addDays(start, 6);
+      state.checkDay();
+      final numbers = TodayNumbers.of(state);
+      expect((numbers.streak, numbers.pastStreak), (0, (last: 5, best: 5)));
+      // What Today draws at the next start says the same.
+      final saved = TodaySummary.fromJson(numbers.summary.toJson())!;
+      expect(saved.pastStreak, (last: 5, best: 5));
+
+      usePhone(tester, textScale: 1.4);
+      await pumpScreen(
+        tester,
+        Scaffold(body: StreakCard(numbers: numbers)),
+        state: state,
+      );
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.todayStreakEnded(5)), findsOneWidget);
+      expect(find.text(l10n.todayStreakRestart(5)), findsOneWidget);
+      expect(find.text(l10n.todayStreak(0)), findsNothing);
+      expect(tester.takeException(), isNull);
     });
 
     test('another stamp is ignored, and a write under a new stamp does not '

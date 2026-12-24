@@ -377,9 +377,7 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
             !isNotationCode(code) &&
             (learns
                 ? state.builtLevelOf(code) >= builtA1
-                : language
-                      .spokenNatives(spoken)
-                      .any((n) => n.progress.builtLevel >= builtA1)),
+                : language.mostBuiltFor(spoken) >= builtA1),
         findLanguage: _findLanguage[code] ?? true,
         findScripts: _findScripts[code] ?? const <String, bool>{},
         confirmStop: learns ? () => _confirmStop(state, language) : null,

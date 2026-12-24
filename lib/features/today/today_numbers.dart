@@ -6,6 +6,7 @@ import '../../app/skill.dart';
 import '../../app/today_summary.dart';
 import '../../core/models/deck.dart';
 import '../../core/models/drill_mode.dart';
+import '../../core/progress/streak.dart' show streakRuns;
 import '../../core/scheduling/script_split.dart';
 import '../../core/scheduling/skill_fit.dart';
 import '../../ui/widgets/pace_parts.dart';
@@ -132,6 +133,7 @@ class TodayNumbers {
     required this.streak,
     required this.newWords,
     required this.week,
+    this.pastStreak = (last: 0, best: 0),
     this.languages = const <LanguageInfo>[],
     this.daily = const <DailyPlan>[],
     this.dueIn = const <Skill, int>{},
@@ -224,6 +226,7 @@ class TodayNumbers {
     final scriptDue = hasScript
         ? state.buildSession(const DrillRequest.script()).length
         : 0;
+    final streak = progress.streakAt(now);
     return TodayNumbers(
       hasDecks: decks.isNotEmpty,
       due: queue.length,
@@ -249,7 +252,12 @@ class TodayNumbers {
                   : 0,
             ),
       noVoice: noVoice,
-      streak: progress.streakAt(now),
+      streak: streak,
+      pastStreak: streak > 0
+          ? (last: 0, best: 0)
+          : streakRuns(<DateTime>[
+              for (final e in progress.log.practised) e.at,
+            ]),
       newWords: newWords,
       week: <WeekDay>[for (var back = 6; back >= 0; back--) dayOf(back)],
       languages: state.todayLanguages,
@@ -270,6 +278,7 @@ class TodayNumbers {
     script: saved.script,
     noVoice: saved.noVoice,
     streak: saved.streak,
+    pastStreak: saved.pastStreak,
     newWords: saved.newWords,
     week: const <WeekDay>[],
   );
@@ -284,6 +293,7 @@ class TodayNumbers {
     script: script,
     noVoice: noVoice,
     streak: streak,
+    pastStreak: pastStreak,
     newWords: newWords,
   );
 
@@ -328,6 +338,10 @@ class TodayNumbers {
 
   /// Days in a row with a review, ending today or yesterday.
   final int streak;
+
+  /// With no [streak], the one that ended last and the longest there was
+  /// (#2410); 0 for a learner who never had one.
+  final ({int last, int best}) pastStreak;
 
   /// Words taught today, in lessons.
   final int newWords;

@@ -362,6 +362,19 @@ class CatalogLanguage {
     for (final code in spoken) ...natives.where((n) => n.code == code),
   ];
 
+  /// How many levels are written to their end in the most written of the
+  /// courses a learner who speaks [spoken] could take: those taught from a
+  /// language they speak, or where there is none, the one it falls back to
+  /// ([nativeFor]).
+  int mostBuiltFor(List<String> spoken) {
+    final mine = spokenNatives(spoken);
+    var most = 0;
+    for (final native in mine.isEmpty ? [?nativeFor(spoken)] : mine) {
+      if (native.progress.builtLevel > most) most = native.progress.builtLevel;
+    }
+    return most;
+  }
+
   /// Its natives, those the learner speaks first in their order, the rest
   /// after by name, as [nameOf] shows it: the English one without it.
   List<CatalogNative> nativesInOrder(

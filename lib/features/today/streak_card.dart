@@ -22,6 +22,8 @@ class StreakCard extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    // After a break: how long the streak was, and a fresh start (#2410).
+    final ended = numbers.streak == 0 && numbers.pastStreak.last > 0;
     return Semantics(
       container: true,
       explicitChildNodes: true,
@@ -56,9 +58,18 @@ class StreakCard extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
                         Text(
-                          l10n.todayStreak(numbers.streak),
+                          ended
+                              ? l10n.todayStreakEnded(numbers.pastStreak.last)
+                              : l10n.todayStreak(numbers.streak),
                           style: theme.textTheme.sectionTitle,
                         ),
+                        if (ended)
+                          Text(
+                            l10n.todayStreakRestart(numbers.pastStreak.best),
+                            style: theme.textTheme.bodyMedium!.copyWith(
+                              color: scheme.onSurfaceVariant,
+                            ),
+                          ),
                         Text(
                           l10n.todayNewWords(numbers.newWords),
                           style: theme.textTheme.bodyMedium!.copyWith(

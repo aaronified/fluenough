@@ -17,7 +17,8 @@ const Duration kStarGrowTime = Duration(milliseconds: 400);
 /// The filled shape is known ÷ the B1 total, with no edge; the solid blue
 /// outline is known ÷ taught, which sits at the centre for a skill with
 /// nothing taught. It grows once, in [kStarGrowTime], and not at all under
-/// reduced motion. Nothing is written under it.
+/// reduced motion. Over it, one line says what each skill's two numbers are
+/// (#2491); nothing is written under it.
 class SkillStarCard extends StatelessWidget {
   const SkillStarCard({super.key, required this.mastery, required this.onTap});
 
@@ -31,6 +32,7 @@ class SkillStarCard extends StatelessWidget {
     final scheme = theme.colorScheme;
     final hasPlaced = mastery.hasPlaced;
     final details = <String>[
+      l10n.progressStarKey,
       for (final skill in kStarSkills)
         mastery[skill].placed > 0
             ? l10n.progressStarSkillPlaced(
@@ -93,6 +95,12 @@ class SkillStarCard extends StatelessWidget {
                 Text(
                   l10n.progressStarOverall(mastery.overall),
                   style: theme.textTheme.bodyMedium!.copyWith(
+                    color: scheme.onSurfaceVariant,
+                  ),
+                ),
+                Text(
+                  l10n.progressStarKey,
+                  style: theme.textTheme.bodySmall!.copyWith(
                     color: scheme.onSurfaceVariant,
                   ),
                 ),

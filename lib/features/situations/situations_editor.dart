@@ -19,7 +19,8 @@ import 'situation_visuals.dart';
 /// "On Today" holds at most [situationsOnCard] filled tiles in their order
 /// (a long press drags one to a new place, a tap removes it) and dashed
 /// empty slots for what is left; "More situations" holds the rest as muted
-/// tiles a tap adds, disabled while Today is full. Done saves, per language.
+/// tiles a tap adds; while Today is full they are dimmed, and a tap says to
+/// remove one first (#2499). Done saves, per language.
 Future<void> showSituationsEditor(BuildContext context, String language) =>
     showDialog<void>(
       context: context,
@@ -60,12 +61,21 @@ class _SituationsEditorState extends State<SituationsEditor> {
 
   bool get _full => _chosen.length >= situationsOnCard;
 
+  /// Whether a tile was tapped with no room for it on Today.
+  bool _noRoom = false;
+
   void _toggle(String id) {
     final on = !_chosen.contains(id);
     // Never more than six on Today.
-    if (on && _full) return;
+    if (on && _full) {
+      setState(() => _noRoom = true);
+      return;
+    }
     _state.haptics.toggle(on);
-    setState(() => on ? _chosen.add(id) : _chosen.remove(id));
+    setState(() {
+      _noRoom = false;
+      on ? _chosen.add(id) : _chosen.remove(id);
+    });
   }
 
   /// Moves [id] to the place of [before] in the chosen order.
@@ -172,23 +182,66 @@ class _SituationsEditorState extends State<SituationsEditor> {
           ),
         ),
       ),
+      actionsPadding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
       actions: <Widget>[
-        TextButton(
-          onPressed: () => setState(() => _chosen = _defaults),
-          child: Text(l10n.situationsEditReset),
-        ),
-        TextButton(
-          onPressed: () => Navigator.of(context).pop(),
-          child: Text(l10n.commonCancel),
-        ),
-        FilledButton(
-          // At least one, or the card would be empty.
-          onPressed: _chosen.isEmpty ? null : _save,
-          child: Text(l10n.commonDone),
+        Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            if (_noRoom)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: Semantics(
+                  liveRegion: true,
+                  child: Text(
+                    l10n.situationsEditNoRoom,
+                    style: theme.textTheme.bodyMedium!.copyWith(
+                      color: scheme.error,
+                    ),
+                  ),
+                ),
+              ),
+            // One row at any width: a long word shrinks to its third.
+            Row(
+              spacing: 8,
+              children: <Widget>[
+                Expanded(
+                  child: TextButton(
+                    style: _narrow,
+                    onPressed: () => setState(() {
+                      _noRoom = false;
+                      _chosen = _defaults;
+                    }),
+                    child: _ButtonText(l10n.situationsEditReset),
+                  ),
+                ),
+                Expanded(
+                  child: TextButton(
+                    style: _narrow,
+                    onPressed: () => Navigator.of(context).pop(),
+                    child: _ButtonText(l10n.commonCancel),
+                  ),
+                ),
+                Expanded(
+                  child: FilledButton(
+                    style: _narrow,
+                    // At least one, or the card would be empty.
+                    onPressed: _chosen.isEmpty ? null : _save,
+                    child: _ButtonText(l10n.commonDone),
+                  ),
+                ),
+              ],
+            ),
+          ],
         ),
       ],
     );
   }
+
+  static const ButtonStyle _narrow = ButtonStyle(
+    padding: WidgetStatePropertyAll<EdgeInsetsGeometry>(
+      EdgeInsets.symmetric(horizontal: 8),
+    ),
+  );
 
   static const double _gap = 8;
   static const int _columns = 3;
@@ -288,8 +341,8 @@ class _SituationsEditorState extends State<SituationsEditor> {
     );
   }
 
-  /// A tile under More situations: a tap adds it, unless Today is full, when
-  /// it is disabled (no visible help; the screen reader is told).
+  /// A tile under More situations: a tap adds it, or, while Today is full,
+  /// says to remove one first.
   Widget _moreTile(
     AppLocalizations l10n,
     Situation s,
@@ -305,16 +358,28 @@ class _SituationsEditorState extends State<SituationsEditor> {
           ? l10n.situationsEditHidden(title)
           : l10n.situationsEditFull(title),
       excludeSemantics: true,
-      onTap: enabled ? () => _toggle(s.id) : null,
+      onTap: () => _toggle(s.id),
       child: _TileFace(
         situation: s,
         title: title,
         width: width,
         on: false,
-        onTap: enabled ? () => _toggle(s.id) : null,
+        disabled: !enabled,
+        onTap: () => _toggle(s.id),
       ),
     );
   }
+}
+
+/// A button's word on one line, shrunk where its button is too narrow.
+class _ButtonText extends StatelessWidget {
+  const _ButtonText(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) =>
+      FittedBox(fit: BoxFit.scaleDown, child: Text(text, maxLines: 1));
 }
 
 /// The learner's language the situations belong to (they are per language).
@@ -482,7 +547,11 @@ class _TileFace extends StatelessWidget {
     required this.width,
     required this.on,
     required this.onTap,
+    this.disabled = false,
   });
+
+  /// Whether it is drawn as one that cannot be added now.
+  final bool disabled;
 
   final Situation situation;
   final String title;
@@ -495,7 +564,6 @@ class _TileFace extends StatelessWidget {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final colors = situation.icon.situationColor(context);
-    final disabled = !on && onTap == null;
     final Color ink = on
         ? colors.onContainer
         : disabled

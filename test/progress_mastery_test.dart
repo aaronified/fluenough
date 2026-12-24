@@ -998,6 +998,19 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
+    testWidgets('a line over the star says what the two numbers are '
+        '(#2491)', (tester) async {
+      await pumpStar(tester, mastery: full(10));
+      final key = find.text(l10nOf(tester).progressStarKey);
+      expect(key, findsOneWidget);
+      expect(
+        tester.getRect(key).bottom,
+        lessThanOrEqualTo(
+          tester.getRect(find.byKey(const ValueKey<String>('star'))).top,
+        ),
+      );
+    });
+
     testWidgets('nothing is written under the star', (tester) async {
       await pumpStar(tester, mastery: full(10));
       final star = tester.getRect(find.byKey(const ValueKey<String>('star')));

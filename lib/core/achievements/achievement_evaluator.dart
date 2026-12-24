@@ -360,11 +360,7 @@ class _Evaluator {
   /// The letters a script's Start counts: the cards of its script decks, or,
   /// for a language with no such deck, its words.
   Iterable<String> _letters(AchievementFacts facts, String? script) {
-    final ids = <String>{
-      for (final deck in facts.decks.values)
-        if (deck.isScript && (deck.script == null || deck.script == script))
-          for (final card in deck.cards) card.id,
-    };
+    final ids = facts.lettersOf(script);
     return ids.isEmpty ? _words : ids;
   }
 

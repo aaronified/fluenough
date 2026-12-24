@@ -139,6 +139,14 @@ class AchievementFacts {
         if (card.rule == null) card.id,
   };
 
+  /// The ids of the letters the course teaches of [script]: the cards of its
+  /// script decks. Empty for a course that teaches none.
+  Set<String> lettersOf(String? script) => <String>{
+    for (final deck in decks.values)
+      if (deck.isScript && (deck.script == null || deck.script == script))
+        for (final card in deck.cards) card.id,
+  };
+
   /// The rules and grammar tables of the first [units] units, each with the
   /// ids of its cells.
   Map<String, Set<String>> tablesUpTo(int units) {

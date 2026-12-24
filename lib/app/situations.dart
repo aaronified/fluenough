@@ -1,3 +1,5 @@
+import '../core/decks/language_catalog.dart';
+import '../core/decks/notation.dart';
 import '../core/models/card.dart';
 import '../core/models/drill_mode.dart';
 import '../core/models/situation.dart';
@@ -6,6 +8,7 @@ import '../core/scheduling/lesson.dart';
 import '../core/scheduling/session_queue.dart';
 import 'app_state.dart';
 import 'deck_catalog.dart';
+import 'language_offer.dart';
 import 'session.dart';
 import 'unlocks.dart';
 
@@ -39,6 +42,35 @@ extension SituationState on AppState {
       if (situationsOf(code) != null) return code;
     }
     return learned.isEmpty ? null : learned.first;
+  }
+
+  /// Whether Today's situations wait for a language to be added: none is
+  /// learned, or the one shown is a notation or a sign language, which will
+  /// have no situations of its own.
+  bool get situationsNeedLanguage {
+    final code = situationsLanguage;
+    if (code == null || isNotationCode(code)) return true;
+    return languages.any((l) => l.code == code && l.script == 'signwriting');
+  }
+
+  /// Two languages to add for the sake of their situations: those with a
+  /// situations file that the learner does not learn yet, the most complete
+  /// courses first, as Popular lists them.
+  List<CatalogLanguage> situationLanguageOffers() {
+    final index = deckDownloads?.index;
+    bool has(String code) =>
+        situationsOf(code) != null ||
+        (index?.language(code)?.files.any((f) => f.kind == 'situations') ??
+            false);
+    return popularOf(
+      <CatalogLanguage>[
+        for (final language in catalogLanguages())
+          if (!currentProfile.learns(language.code) && has(language.code))
+            language,
+      ],
+      settings.spokenLanguages,
+      limit: 2,
+    );
   }
 
   /// The situations the learner has picked for [language], in their order;

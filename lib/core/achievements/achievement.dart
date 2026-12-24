@@ -80,6 +80,7 @@ class AchievementDef {
     this.skill,
     this.setId,
     this.grammarSet = false,
+    this.countsWords = false,
     this.other,
   });
 
@@ -101,13 +102,17 @@ class AchievementDef {
   );
 
   /// The Start of [skill].
-  factory AchievementDef.skillStart(SkillKey skill, {int? position}) =>
-      AchievementDef._(
-        id: 'skill-${_skillSlug(skill)}-start',
-        kind: AchievementKind.skillStart,
-        position: position,
-        skill: skill,
-      );
+  factory AchievementDef.skillStart(
+    SkillKey skill, {
+    bool countsWords = false,
+    int? position,
+  }) => AchievementDef._(
+    countsWords: countsWords,
+    id: 'skill-${_skillSlug(skill)}-start',
+    kind: AchievementKind.skillStart,
+    position: position,
+    skill: skill,
+  );
 
   /// The Master of [skill].
   factory AchievementDef.skillMaster(SkillKey skill, {int? position}) =>
@@ -180,6 +185,10 @@ class AchievementDef {
 
   /// Whether a set badge is a grammar table.
   final bool grammarSet;
+
+  /// Whether a Read or Write Start counts words, since the course teaches no
+  /// letters of the script: its text then says words (#2489).
+  final bool countsWords;
 
   /// What an Other badge is.
   final AchievementOther? other;
