@@ -220,6 +220,11 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2457](https://github.com/aaronified/fluenough/issues/2457) The previous and next tabs cover answers, tiles and notes
 - [#2458](https://github.com/aaronified/fluenough/issues/2458) Bottom bar labels wrap or break at larger text and in some languages
 - [#2459](https://github.com/aaronified/fluenough/issues/2459) Target words break in the middle on cards
+- [#2460](https://github.com/aaronified/fluenough/issues/2460) Words break in the middle in unit word lists
+- [#2461](https://github.com/aaronified/fluenough/issues/2461) Titles, buttons and labels break inside words at large text (Tamil, Telugu, deck names)
+- [#2462](https://github.com/aaronified/fluenough/issues/2462) The theme preview word is split, leaving a half letter or a lone sign
+- [#2463](https://github.com/aaronified/fluenough/issues/2463) Progress tiles cut their text off
+- [#2464](https://github.com/aaronified/fluenough/issues/2464) Web: the storage warning is squeezed into a narrow column
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -344,6 +349,8 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1194](https://github.com/aaronified/fluenough/issues/1194) Language: Lojban: full deck format
 - [#1195](https://github.com/aaronified/fluenough/issues/1195) Language: Interslavic: full deck format
 - [#1196](https://github.com/aaronified/fluenough/issues/1196) Language: Afrikaans: full deck format
+- [#1196](https://github.com/aaronified/fluenough/issues/1196) Language: Afrikaans: full deck format
+- [#1197](https://github.com/aaronified/fluenough/issues/1197) Language: Dutch: full deck format
 - [#1197](https://github.com/aaronified/fluenough/issues/1197) Language: Dutch: full deck format
 - [#1198](https://github.com/aaronified/fluenough/issues/1198) Language: Ukrainian: full deck format
 - [#1199](https://github.com/aaronified/fluenough/issues/1199) Language: Indonesian: full deck format
