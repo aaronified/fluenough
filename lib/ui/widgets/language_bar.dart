@@ -815,8 +815,8 @@ class _LanguageBarState extends State<LanguageBar>
       // The menu hangs from the bar's centre, where the pill is; its width is
       // given so that half of it can be taken back.
       final menuWidth = math.min(
-        MediaQuery.sizeOf(context).width - 32,
-        MediaQuery.textScalerOf(context).scale(232),
+        MediaQuery.sizeOf(context).width - 16,
+        MediaQuery.textScalerOf(context).scale(264),
       );
       zone = MenuAnchor(
         controller: _menu,

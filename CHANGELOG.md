@@ -18,6 +18,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Sentences say what they are waiting for.** A sentence that is open but new says "Not learnt yet"; only one still locked says "Not open yet".
 - **Every answer you give is kept.** Answers about words you have not learnt yet now count in Progress, in your day's minutes and in Your data, and Continue goes on with the time you had left.
 - **Tab names fit on small phones.** With large text, Progress and Settings stay on one line at the bottom of the screen.
+- **Your chosen script everywhere.** If you picked the Urdu script for Hindustani, or another script for a language written in several, words, choices and answers now show in it wherever a spelling exists.
+- **A language you pick to learn is set to learn.** Its skills start at Learn, you are no longer asked which script you already read, and the button says what is checked before the language is added.
+- **Knowing a script is not speaking the language.** Saying you read a script no longer lists you as a speaker of a language you are only learning.
+- **Find languages by everyday spellings.** Searching for Hindi or Urdu finds Hindustani in every app language, and accents, dots and common spellings no longer matter.
+- **Add a language is easier to reach.** Today and Decks offer it when you are learning nothing yet, and the language menu, now opening under the name you tapped, ends with it.
+- **Go back while setting up.** The page that asks what you want to learn now has a Back button, and the line above Continue says truly whether a check comes next.
+- **A clearer font check.** The app now asks whether the letters show properly, not whether you can read them.
+- **Deleting a language is clearer.** Capitals no longer matter when you type its name, the box stays in view, and a line says what is still missing.
+- **Setting up fits small phones.** With large text, the button that adds a language is in view at once and long button labels no longer touch the edges.
+- **Complete means complete.** A course is marked Complete only when all its bars are full, and a finished course no longer seems to miss one unit.
 
 ## [0.15.6] - 2026-12-13
 
