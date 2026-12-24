@@ -30,24 +30,40 @@ These are defaults, taken without asking; the owner can change any of them.
 | Where | `decks/<language>/hi/` and `decks/<language>/bn/` layers on `decks-live`; cores do not change ([Core and layer files](Deck-Format#core-and-layer-files)) |
 | Source | The English layer, read beside the word being taught. A card's meaning does not change |
 | Pull requests | One per course, both languages, one Sonnet review |
-| Partial courses | None. A card a layer does not translate is not taught, so a course is merged only when its layers are complete |
+| Partial courses | None. A card a layer does not translate is not taught, so a course is merged only when its layers are complete (reading decks aside, finding 1 below) |
 | Checked | Tagged `unreviewed`; no native speaker |
 | Readings | Stay in Latin letters, as in the cores |
 
-## Before the first course
+## What the audit found (2026-12-24)
 
-- List the text outside the layers that is keyed by language: reading decks, the path, situations, topics, the sentence bank. Facts files already have Bengali and Hindi.
-- Check that the released app offers a second language for a course as planned.
-- Before step 2 reaches them, split the single-file word decks of Gujarati (157) and Japanese (51) into cores and layers.
+Read from the code of `v0.15.6`, `main` and `decks-live`; nothing was run.
+
+| # | Finding | What is done about it |
+|---|---|---|
+| 1 | Reading decks are single files with one `native`, so they cannot carry Hindi or Bengali (te 69, kn 54, mr 74, ta 67 decks) | Left out: a Hindi or Bengali course has no reading passages until the format and the app change (the owner decides) |
+| 2 | `v0.15.6` shows topics, creators, recommendations, culture glosses and section names in English; they follow the interface language, which the next release adds | Written now anyway |
+| 3 | Script guides and sound tips always come from the English layer (`deck_catalog.dart`), on `main` too | Layers written now; the app change comes later |
+| 4 | Sentence fill-in from the sentence bank works only from English (Telugu only) | Left for later |
+| 5 | CI only warns about a missing note, example translation or base meaning | Each layer is compared with the English layer by a script: card ids, note ids, example targets, base words, pattern entries, slots, rules |
+| 6 | The first `hi` or `bn` layer of a course brings the course-wide rules (phrasebook, bases, pairs, refs) | One pull request per whole course |
+
+No deck needs splitting for the five courses, and the released app offers a second
+language once the layers and the index are on `decks-live`.
+
+Outside the layers, in the same pull request: situation titles, topics, facts
+(Tamil has no Hindi or Bengali yet), creators and recommendations.
 
 ## Size
 
-| Course | English words in its layers |
-|---|---|
-| Tamil | 130,000 |
-| Telugu | 106,000 |
-| Marathi | 101,000 |
-| Kannada | 69,000 |
-| Malayalam | 44,000 |
+Words of English to translate, for each of the two languages.
 
-The five come to about 450,000 words, so 900,000 to write in two languages. The layers of all courses are about 12 times as large as those of the five.
+| Course | In layers | Outside layers, without reading decks |
+|---|---|---|
+| Tamil | 130,000 | 5,200 |
+| Telugu | 105,000 | 2,800 |
+| Marathi | 101,000 | 5,000 |
+| Kannada | 69,000 | 4,700 |
+| Malayalam | 44,000 | 3,400 |
+
+The five come to about 940,000 words to write in the two languages. The layers of
+all courses are about 12 times as large as those of the five.
