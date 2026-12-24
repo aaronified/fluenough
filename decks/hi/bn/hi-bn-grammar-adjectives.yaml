@@ -3,8 +3,19 @@ id: "hi-bn-grammar-adjectives"
 kind: "layer"
 core: "hi-grammar-adjectives"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বিশেষণ: লিঙ্গ আর বচন"
+description: "-आ (-ā) দিয়ে শেষ হওয়া বিশেষণ বিশেষ্যের সঙ্গে বদলায়; অন্যগুলো কখনও না।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "বিশেষণের মিল"
   slot_name: "কার সঙ্গে মেলে"
   prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "achchhaa": "ভালো"
+    "badaa": "বড়"
+    "chhotaa": "ছোট"
+    "nayaa": "নতুন"
+    "sundar": "সুন্দর"
+    "laal": "লাল"
+  notes: "-आ (-ā) দিয়ে শেষ হওয়া বিশেষণ বদলায়: अच्छा लड़का (acchā laṛkā), अच्छी लड़की (acchī laṛkī), अच्छे लड़के (acchē laṛkē)। অন্য সব বিশেষণ একই থাকে: सुंदर लड़का (sundar laṛkā), सुंदर लड़की (sundar laṛkī)। স্ত্রীলিঙ্গ বহুবচনেও স্ত্রীলিঙ্গ রূপই বসে: अच्छी लड़कियाँ (acchī laṛkiyām̐)।"
