@@ -1,0 +1,14 @@
+schema: 1
+id: "mr-bn-grammar-gender-number"
+kind: "layer"
+core: "mr-grammar-gender-number"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "mr-0410":
+    examples:
+      "मला दोन्ही पुस्तके आवडतात.":
+        bases: { "मला": "আমি" }
+      "मला काही पुस्तके हवी आहेत.":
+        bases: { "मला": "আমি", "आहेत": "থাকা" }

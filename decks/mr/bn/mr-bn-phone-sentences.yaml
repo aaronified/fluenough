@@ -1,0 +1,31 @@
+schema: 1
+id: "mr-bn-phone-sentences"
+kind: "layer"
+core: "mr-phone-sentences"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "mr-6320":
+    bases: { "माझा": "আমার", "आहे": "আছে" }
+  "mr-6321":
+    bases: { "मला": "আমাকে; আমার" }
+  "mr-6323":
+    bases: { "मी": "আমি", "तुला": "তুমি" }
+  "mr-6326":
+    bases: { "कुठे": "কোথায়", "आहे": "আছে" }
+    confusables:
+      "f1": { "why": "आहेत (āhet) বহুবচন।" }
+      "w2": { "why": "कधी (kadhi) জিজ্ঞেস করে 'কখন'।" }
+  "mr-6328":
+    bases: { "डाउनलोड": "ডাউনলোড" }
+  "mr-6329":
+    bases: { "आहे": "আছে", "का": "কি (প্রশ্নের চিহ্ন)" }
+    confusables:
+      "f1": { "why": "आहेत (āhet) বহুবচন।" }
+  "mr-6330":
+    bases: { "मी": "আমি", "डाउनलोड": "ডাউনলোড", "करतो": "করা" }
+  "mr-6331":
+    bases: { "माझी": "আমার", "आहे": "আছে" }
+    confusables:
+      "f1": { "why": "आहेत (āhet) বহুবচন।" }

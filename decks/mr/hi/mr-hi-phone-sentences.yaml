@@ -1,0 +1,31 @@
+schema: 1
+id: "mr-hi-phone-sentences"
+kind: "layer"
+core: "mr-phone-sentences"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "mr-6320":
+    bases: { "माझा": "मेरा", "आहे": "है" }
+  "mr-6321":
+    bases: { "मला": "मुझे; मुझको" }
+  "mr-6323":
+    bases: { "मी": "मैं", "तुला": "तुम" }
+  "mr-6326":
+    bases: { "कुठे": "कहाँ", "आहे": "है" }
+    confusables:
+      "f1": { "why": "आहेत (āhet) बहुवचन है।" }
+      "w2": { "why": "कधी (kadhi) पूछता है 'कब'।" }
+  "mr-6328":
+    bases: { "डाउनलोड": "डाउनलोड" }
+  "mr-6329":
+    bases: { "आहे": "है", "का": "क्या (सवाल का निशान)" }
+    confusables:
+      "f1": { "why": "आहेत (āhet) बहुवचन है।" }
+  "mr-6330":
+    bases: { "मी": "मैं", "डाउनलोड": "डाउनलोड", "करतो": "करना" }
+  "mr-6331":
+    bases: { "माझी": "मेरा", "आहे": "है" }
+    confusables:
+      "f1": { "why": "आहेत (āhet) बहुवचन है।" }

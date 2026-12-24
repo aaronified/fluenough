@@ -1,0 +1,27 @@
+schema: 1
+id: "mr-hi-grammar-conjunctions"
+kind: "layer"
+core: "mr-grammar-conjunctions"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "mr-0575":
+    native: "और"
+    examples:
+      "काटा आणि चमचा ठेवा.":
+        bases: { "ठेवा": "रखना", "आणि": "और" }
+      "दही आणि भात खा.":
+        bases: { "खा": "खाना", "आणि": "और" }
+  "mr-0576":
+    examples:
+      "मी आलो, पण तो घरी नव्हता.":
+        bases: { "आलो": "आना" }
+  "mr-0581":
+    examples:
+      "घासाघीस केली तर स्वस्त होईल.":
+        bases: { "होईल": "होना; बनना" }
+      "सातत्य ठेवलं तर यश मिळतं.":
+        bases: { "मिळतं": "मिलना" }
+  "mr-0584":
+    bases: { "आलो": "आना" }

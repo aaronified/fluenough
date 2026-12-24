@@ -1,0 +1,27 @@
+schema: 1
+id: "mr-bn-transport"
+kind: "layer"
+core: "mr-transport"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "mr-0420":
+    examples:
+      "रिक्षाचं भाडं किती?":
+        bases: { "किती": "কত" }
+  "mr-0052":
+    native: "বাস"
+  "mr-0422":
+    examples:
+      "स्टेशन कुठे आहे?":
+        bases: { "आहे": "থাকা" }
+  "mr-0426":
+    native: "এখানে থামান।"
+    bases: { "इथे": "এখানে", "थांबा": "থামা; দাঁড়ানো" }
+  "mr-0427":
+    bases: { "जायचे": "যাওয়া", "आहे": "থাকা" }
+  "mr-0432":
+    bases: { "इथे": "এখানে", "आहे": "থাকা" }
+  "mr-8100":
+    bases: { "कृपया": "দয়া করে" }

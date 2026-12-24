@@ -1,0 +1,27 @@
+schema: 1
+id: "mr-hi-transport"
+kind: "layer"
+core: "mr-transport"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "mr-0420":
+    examples:
+      "रिक्षाचं भाडं किती?":
+        bases: { "किती": "कितना" }
+  "mr-0052":
+    native: "बस"
+  "mr-0422":
+    examples:
+      "स्टेशन कुठे आहे?":
+        bases: { "आहे": "होना" }
+  "mr-0426":
+    native: "यहाँ रोक दीजिए।"
+    bases: { "इथे": "यहाँ", "थांबा": "रुकना" }
+  "mr-0427":
+    bases: { "जायचे": "जाना", "आहे": "होना" }
+  "mr-0432":
+    bases: { "इथे": "यहाँ", "आहे": "होना" }
+  "mr-8100":
+    bases: { "कृपया": "कृपया" }
