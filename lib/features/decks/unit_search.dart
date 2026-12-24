@@ -248,16 +248,20 @@ List<_IndexedEntry> _entriesOf(DeckEntry entry) =>
 
 /// Whether [query], folded, is a whole word or phrase of [hit]: how it is
 /// written, how it sounds or what it means (#2448). False for a hit that is not
-/// a word.
-bool isWordOf(SearchHit hit, String query) => switch (hit) {
-  CardHit() => cardSearchFields(hit.card).any((f) => searchForm(f) == query),
-  EntryHit() => <String?>[
-    hit.entry.lemma,
-    hit.entry.reading,
-    hit.entry.gloss,
-  ].any((f) => f != null && searchForm(f) == query),
-  _ => false,
-};
+/// a word, and when nothing is typed.
+bool isWordOf(SearchHit hit, String query) =>
+    query.isNotEmpty &&
+    switch (hit) {
+      CardHit() => cardSearchFields(
+        hit.card,
+      ).any((f) => searchForm(f) == query),
+      EntryHit() => <String?>[
+        hit.entry.lemma,
+        hit.entry.reading,
+        hit.entry.gloss,
+      ].any((f) => f != null && searchForm(f) == query),
+      _ => false,
+    };
 
 /// Whether cards are looked up through the SQLite FTS5 index when the
 /// platform has one (#527, ADR-0049). Tests turn it off to run the pure-Dart

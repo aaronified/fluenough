@@ -70,21 +70,45 @@ List<String> cardSearchFields(Card card) => <String>[
   for (final sense in card.senses) sense.native,
 ];
 
+/// A word in kanji, and the reading in the bracket after it, if there is one.
 final RegExp _kanjiWord = RegExp(
-  r'\p{Script=Han}[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]*',
+  r'(\p{Script=Han}[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]*)'
+  r'(?:\s*\(([^),;]*))?',
   unicode: true,
 );
 
+final RegExp _notLetters = RegExp(r'[^\p{L}\p{N}]+', unicode: true);
+
 /// The words in kanji in the notes of a word written in kana: "It is written
 /// 放送 (housou)". That is where a Japanese card says how its word is written
-/// in kanji (#2442).
+/// in kanji (#2442). A word given with another reading is another word, only
+/// mentioned: "such as 先生 (sensei)" on the card for "you".
 Iterable<String> _kanjiInNotes(Card card) sync* {
   if (scriptOf(card.target) != 'kana') return;
   for (final note in card.notes) {
     for (final match in _kanjiWord.allMatches(note.text)) {
-      yield match.group(0)!;
+      final romaji = match.group(2);
+      if (romaji == null || _readsAs(card, romaji)) yield match.group(1)!;
     }
   }
+}
+
+/// Whether [romaji] is a reading of [card] or words of one, or begins with
+/// one, as 日本語 (nihongo) does on the card for "nihon". Spaces are not
+/// compared: 聞き出す (kikidasu) is read "kiki dasu".
+bool _readsAs(Card card, String romaji) {
+  String spaced(String text) =>
+      foldForSearch(text).replaceAll(_notLetters, ' ').trim();
+  final given = spaced(romaji);
+  if (given.isEmpty) return true;
+  for (final reading in card.readings.map(spaced)) {
+    if (reading.isEmpty) continue;
+    if (' $reading '.contains(' $given ')) return true;
+    if (given.replaceAll(' ', '').startsWith(reading.replaceAll(' ', ''))) {
+      return true;
+    }
+  }
+  return false;
 }
 
 /// The id of an item other than a card: its type and its own id, so that no

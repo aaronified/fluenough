@@ -91,6 +91,34 @@ final Map<String, String> _files = <String, String>{
       'broadcast',
       note: 'It is written 放送 (housou).',
     ),
+    _word(
+      'ja-0004',
+      'あなた',
+      'anata',
+      'you',
+      note: 'A title is often used instead, such as 先生 (sensei).',
+    ),
+    _word(
+      'ja-0005',
+      'せんせい',
+      'sensei',
+      'teacher',
+      note: 'It is written 先生 (sensei).',
+    ),
+    _word(
+      'ja-0006',
+      'ききだす',
+      'kiki dasu',
+      'to find out by asking',
+      note: 'It is written 聞き出す (kikidasu).',
+    ),
+    _word(
+      'ja-0007',
+      'はなびをみます。',
+      'hanabi o mimasu.',
+      'I watch the fireworks.',
+      note: 'Fireworks are 花火 (hanabi), from 火 (hi), fire.',
+    ),
   ]),
   ..._deck('ja', 'signs', _kanji, <_Word>[_word('ja-5001', '犬', 'inu', 'dog')]),
   ..._deck('zh', 'words', _chinese, <_Word>[
@@ -135,6 +163,10 @@ void main() {
       ('にほん', 'ja-0001'),
       ('日本', 'ja-0001'),
       ('放送', 'ja-0003'),
+      // Not the card whose note only mentions the word.
+      ('先生', 'ja-0005'),
+      ('聞き出す', 'ja-0006'),
+      ('花火', 'ja-0007'),
     ]) {
       final found = search('ja', typed);
       expect(found.foreign, isNull, reason: typed);
