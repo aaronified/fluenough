@@ -3,9 +3,12 @@ id: "kn-bn-grammar-negative"
 kind: "layer"
 core: "kn-grammar-negative"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করব না, করিনি, কোরো না"
+description: "আমি যাব না, ও আসেনি, খেয়ো না: কন্নড়ে 'না' সব পুরুষে একটাই বিভক্তি। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "নেতিবাচক রূপ"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -14,3 +17,4 @@ pattern:
     "baru": "আসা"
     "tinnu": "খাওয়া"
     "kudi": "পান করা; খাওয়া (জল, চা)"
+  notes: "নেতিবাচক রূপ সব পুরুষে এক: ನಾನು ಬರುವುದಿಲ್ಲ (nānu baruvudilla), ಅವಳು ಬರುವುದಿಲ್ಲ (avaḷu baruvudilla), আমি আসব না, ও আসবে না। ভবিষ্যৎ আর অভ্যেসে -ಉವುದಿಲ್ಲ (-uvudilla) বসে, মুখের কথায় -ಅಲ್ಲ (-alla); অতীতে -ಅಲಿಲ್ಲ (-alilla); এখন যা হচ্ছে না তাতে -ಉತ್ತಿಲ್ಲ (-uttilla)। 'কোরো না' হল -ಬೇಡ (-bēḍa), আর যাকে সম্মান করেন তাকে -ಬೇಡಿ (-bēḍi)। যেখানে কয়েকটা রূপ দেওয়া, প্রথমটা লেখার কন্নড়; সবগুলোই ঠিক ধরা হয়।"
