@@ -5,9 +5,12 @@ import '../../app/course_download.dart';
 import '../../l10n/app_localizations.dart';
 import '../downloads/course_download_note.dart';
 import '../../core/data/course_path.dart' show Milestone, PlanUnit;
+import '../../core/achievements/known_history.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../core/models/reading.dart' show QuestionCard;
+import '../../core/models/review_event.dart';
+import '../../core/private/private_ids.dart';
 import '../../core/progress/unlocks.dart' show isSentenceCard;
 import 'word_mastery.dart';
 
@@ -493,7 +496,7 @@ enum MilestoneKind {
   /// Some deck of the course finished.
   firstDeck,
 
-  /// A number of the course's words learned.
+  /// A number of the course's words known, as the achievements count them.
   words,
 
   /// The script units done.
@@ -796,37 +799,43 @@ CourseView? _courseView(
     );
   }
 
-  // Words learned, after the unit whose words reach each count. A script
-  // unit's letters are not words: its own line calls them letters, and the
-  // script has its own milestone.
+  // Words known, after the unit whose words reach each count, by the
+  // achievements' one rule (#2487): a word of the course (`countsAsWord`, so
+  // no phrase, form or letter) that the learner has ever known, not one
+  // placement credited.
+  final path = state.pathOf(first);
   final words = <String>[];
   final counted = <String>{};
   final reachedAt = <int>[];
   for (final (i, unit) in unitSteps.indexed) {
-    if (unit.content.isScript) continue;
-    for (final card in unit.content.words) {
-      if (counted.add(card.id)) {
-        words.add(card.id);
-        reachedAt.add(i);
+    if (path != null && !unit.onPath) continue;
+    for (final entry in unit.decks) {
+      if (state.needsAlphabet(entry)) continue;
+      for (final card in entry.cards) {
+        if (countsAsWord(card, entry.deck.kind) && counted.add(card.id)) {
+          words.add(card.id);
+          reachedAt.add(i);
+        }
       }
     }
   }
-  final learnedWords = words.where(learned.contains).toList();
-  final wordDates = learnedWords.map(recent.firstPassed).nonNulls.toList()
-    ..sort();
+  final parameters = state.progress.parameters;
+  final history = KnownHistory.of(<ReviewEvent>[
+    for (final event in state.progress.log)
+      if (languageOfId(event.cardId) == language) event,
+  ], parametersOf: (event) => parameters.of(language, event.mode));
+  final wordDates = words.map(history.cardKnownAt).nonNulls.toList()..sort();
   for (final count in wordMilestones) {
     if (count > words.length) break;
-    final earned = learnedWords.length >= count;
+    final earned = wordDates.length >= count;
     place(
       reachedAt[count - 1],
       MilestoneStep(
         kind: MilestoneKind.words,
         count: count,
         earned: earned,
-        earnedAt: earned && wordDates.length >= count
-            ? wordDates[count - 1]
-            : null,
-        toGo: earned ? 0 : count - learnedWords.length,
+        earnedAt: earned ? wordDates[count - 1] : null,
+        toGo: earned ? 0 : count - wordDates.length,
       ),
     );
   }

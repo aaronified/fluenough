@@ -191,7 +191,12 @@ class _StatsBody extends StatelessWidget {
         // Under the star, so that the three counts, the Level tile and the
         // week leave the star on the screen at 1.4x text.
         const SizedBox(height: 8),
-        HoursTiles(hours: ProgressHours.of(state, language)),
+        // The hours left wait for a course that is downloading (#2486).
+        ListenableBuilder(
+          listenable: Listenable.merge(<Listenable?>[state.deckDownloads]),
+          builder: (context, _) =>
+              HoursTiles(hours: ProgressHours.of(state, language)),
+        ),
         if (weakest.isNotEmpty) ...<Widget>[
           const SizedBox(height: 16),
           StatsSection(

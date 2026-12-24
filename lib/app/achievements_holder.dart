@@ -13,6 +13,7 @@ import '../core/models/card.dart';
 import '../core/models/deck.dart';
 import '../core/models/drill_mode.dart';
 import '../core/models/review_event.dart';
+import '../core/progress/unlocks.dart' show tableOf;
 import '../core/scheduling/fsrs.dart';
 import 'app_state.dart';
 import 'deck_catalog.dart';
@@ -413,6 +414,7 @@ AchievementDeck _deckFacts(DeckEntry entry, bool isScript) {
           card.id,
           reading ? 0 : _modeMask(card),
           isWord: !isScript && countsAsWord(card, deck.kind),
+          rule: tableOf(card),
         ),
     ],
   );

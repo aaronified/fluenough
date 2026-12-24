@@ -811,6 +811,32 @@ void main() {
       expect(find.text(l10n.achvMore('1')), findsOneWidget);
     });
 
+    testWidgets('See on Progress opens the tab that holds the new badge, with '
+        'the badge in view (#2488)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      final state = await answered(3);
+      looked(state);
+      await pumpScreen(
+        tester,
+        announcement(since),
+        state: state,
+        settle: false,
+      );
+      await tester.pump(const Duration(milliseconds: 300));
+      final l10n = l10nOf(tester);
+      await tester.tap(find.text(l10n.achvSeeOnProgress));
+      await tester.pumpAndSettle();
+      expect(find.byType(AchievementsView), findsOneWidget);
+      expect(find.text(l10n.achvGroupInARow), findsOneWidget);
+      expect(find.text(l10n.achvGroupWords), findsNothing);
+      final tile = find.byWidgetPredicate(
+        (w) => w is BadgeTile && w.view.result.def.id == 'other-streak-3',
+      );
+      expect(tile, findsOneWidget);
+      expect(tile.hitTestable(), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+
     testWidgets('badges from past reviews are celebrated once, in one quiet '
         'card', (tester) async {
       _tallPhone(tester);
@@ -824,7 +850,10 @@ void main() {
       );
       await tester.pump(const Duration(milliseconds: 300));
       final l10n = l10nOf(tester);
-      expect(find.text(l10n.achvPastFound(1)), findsOneWidget);
+      expect(
+        find.text(l10n.achvPastNamed(l10n.achvDays('3'), 0)),
+        findsOneWidget,
+      );
       expect(find.text(l10n.achvSeeThem), findsOneWidget);
       expect(find.text(l10n.achvNewBadge.toUpperCase()), findsNothing);
       expect(find.byType(BadgeGlyph), findsOneWidget);
@@ -837,7 +866,10 @@ void main() {
         settle: false,
       );
       await tester.pump(const Duration(milliseconds: 300));
-      expect(find.text(l10n.achvPastFound(1)), findsNothing);
+      expect(
+        find.text(l10n.achvPastNamed(l10n.achvDays('3'), 0)),
+        findsNothing,
+      );
       expect(find.byType(BadgeGlyph), findsNothing);
     });
 

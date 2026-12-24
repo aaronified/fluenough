@@ -57,6 +57,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Switching culture off no longer finishes units.** Units you switch off, or that can only be read, are marked as such on the path and are not counted as done.
 - **Units you have started say so.** The path marks them In progress and shows how many of their words you have learnt.
 - **One count for each unit.** The path and the unit's page now show the same number of words and sentences, with the phrasebook included.
+- **Level badges you can reach.** A1, A2 and B1 now count each grammar table once instead of every form in it, so Japanese A1 no longer asks for tens of thousands of cards.
+- **One figure for hours left.** Decks and Progress show the same hours to the end of B1, grammar tables no longer inflate it, and it waits while a course is downloading.
+- **Word counts agree.** The word milestones on the path and the word badges count the same words you know, and Today counts new cards, since phrases and letters are in it too.
+- **See your new badge.** The end screen names the badges you earned, See on Progress opens the page at the new badge, and Done stays in reach.
 
 ## [0.15.6] - 2026-12-13
 

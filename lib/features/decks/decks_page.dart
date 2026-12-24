@@ -813,7 +813,10 @@ class _DecksPageState extends State<DecksPage> {
                                 child: CourseCard(
                                   view: view,
                                   glyph: languageGlyph(view.language, state),
-                                  hours: courseHours(state, code!),
+                                  hours: (
+                                    spent: courseHours(state, code!).spent,
+                                    left: hoursLeftToB1(state, code),
+                                  ),
                                   onCulture: () => _toggleCulture(code),
                                   cultureShown: cultureMode,
                                 ),

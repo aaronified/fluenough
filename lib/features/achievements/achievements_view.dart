@@ -13,7 +13,20 @@ import 'badge_view.dart';
 
 /// The categories of the badges page, as tabs (the approved mockup
 /// `achievements`, revision 2).
-enum AchievementTab { levels, skills, sets, other }
+enum AchievementTab {
+  levels,
+  skills,
+  sets,
+  other;
+
+  /// The tab that holds [def].
+  static AchievementTab of(AchievementDef def) => switch (def.kind) {
+    AchievementKind.level || AchievementKind.wordCount => levels,
+    AchievementKind.skillStart || AchievementKind.skillMaster => skills,
+    AchievementKind.deckSet => sets,
+    AchievementKind.other => other,
+  };
+}
 
 /// The badges of one course and the app, in the mockup's four tabs: Levels
 /// (A1, A2 and B1, and the word counts), Skills (a Start and a Master for
@@ -28,6 +41,7 @@ class AchievementsView extends StatefulWidget {
     required this.onBadge,
     required this.onLevels,
     this.initialTab = AchievementTab.levels,
+    this.badge,
   });
 
   final AchievementReport report;
@@ -41,6 +55,10 @@ class AchievementsView extends StatefulWidget {
 
   final AchievementTab initialTab;
 
+  /// The id of the badge to open at, in place of [initialTab]: its tab,
+  /// scrolled to it (#2488). One the report does not have opens nothing.
+  final String? badge;
+
   @override
   State<AchievementsView> createState() => _AchievementsViewState();
 }
@@ -48,24 +66,58 @@ class AchievementsView extends StatefulWidget {
 class _AchievementsViewState extends State<AchievementsView> {
   late AchievementTab _tab = widget.initialTab;
 
+  /// The tile to scroll to on arrival.
+  final GlobalKey _shown = GlobalKey();
+
+  @override
+  void initState() {
+    super.initState();
+    final def = widget.report.results
+        .map((r) => r.def)
+        .where((d) => d.id == widget.badge)
+        .firstOrNull;
+    if (def == null) return;
+    _tab = AchievementTab.of(def);
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (_shown.currentContext case final context? when mounted) {
+        Scrollable.ensureVisible(context, alignment: 0.5);
+      }
+    });
+  }
+
+  Widget _grid(
+    List<BadgeView> views, {
+    required int columns,
+    required void Function(BadgeView view) onTap,
+  }) => _Grid(
+    views: views,
+    columns: columns,
+    onTap: onTap,
+    keyOf: (view) => view.result.def.id == widget.badge ? _shown : null,
+  );
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final report = widget.report;
     final hasCourse = report.results.any((r) => !r.def.isAppWide);
-    return ListView(
+    // All of a tab at once, so that a badge further down can be scrolled to.
+    return SingleChildScrollView(
       padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 24),
-      children: <Widget>[
-        _TabBar(
-          selected: _tab,
-          onSelected: (tab) => setState(() => _tab = tab),
-        ),
-        const SizedBox(height: 8),
-        if (!hasCourse && _tab != AchievementTab.other)
-          _Note(text: l10n.achvNone)
-        else
-          ..._body(context, l10n),
-      ],
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          _TabBar(
+            selected: _tab,
+            onSelected: (tab) => setState(() => _tab = tab),
+          ),
+          const SizedBox(height: 8),
+          if (!hasCourse && _tab != AchievementTab.other)
+            _Note(text: l10n.achvNone)
+          else
+            ..._body(context, l10n),
+        ],
+      ),
     );
   }
 
@@ -83,15 +135,11 @@ class _AchievementsViewState extends State<AchievementsView> {
         return <Widget>[
           if (levels.isNotEmpty) ...<Widget>[
             _Heading(l10n.achvGroupLevels),
-            _Grid(
-              views: levels,
-              columns: 3,
-              onTap: (view) => widget.onLevels(levels),
-            ),
+            _grid(levels, columns: 3, onTap: (view) => widget.onLevels(levels)),
           ],
           if (words.isNotEmpty) ...<Widget>[
             _Heading(l10n.achvGroupWords),
-            _Grid(views: words, columns: 3, onTap: widget.onBadge),
+            _grid(words, columns: 3, onTap: widget.onBadge),
           ],
         ];
       case AchievementTab.skills:
@@ -141,8 +189,8 @@ class _AchievementsViewState extends State<AchievementsView> {
       ),
       for (final key in keys) ...<Widget>[
         _SkillHeading(skillKey: key, language: widget.language),
-        _Grid(
-          views: chainViews(<AchievementResult>[
+        _grid(
+          chainViews(<AchievementResult>[
             for (final result in report.results)
               if (result.def.skill == key &&
                   (result.def.kind == AchievementKind.skillStart ||
@@ -178,11 +226,11 @@ class _AchievementsViewState extends State<AchievementsView> {
         ),
       if (words.isNotEmpty) ...<Widget>[
         _Heading(l10n.achvGroupWordSets),
-        _Grid(views: chainViews(words), columns: 3, onTap: widget.onBadge),
+        _grid(chainViews(words), columns: 3, onTap: widget.onBadge),
       ],
       if (grammar.isNotEmpty) ...<Widget>[
         _Heading(l10n.achvGroupGrammarTables),
-        _Grid(views: chainViews(grammar), columns: 3, onTap: widget.onBadge),
+        _grid(chainViews(grammar), columns: 3, onTap: widget.onBadge),
       ],
     ];
   }
@@ -201,13 +249,13 @@ class _AchievementsViewState extends State<AchievementsView> {
     return <Widget>[
       if (lesson.isNotEmpty) ...<Widget>[
         _Heading(l10n.achvGroupFirsts),
-        _Grid(views: chainViews(lesson), columns: 3, onTap: widget.onBadge),
+        _grid(chainViews(lesson), columns: 3, onTap: widget.onBadge),
       ],
       _Heading(l10n.achvGroupEveryLanguage),
       _Heading(l10n.achvGroupInARow),
-      _Grid(views: chainViews(streaks), columns: 3, onTap: widget.onBadge),
+      _grid(chainViews(streaks), columns: 3, onTap: widget.onBadge),
       _Heading(l10n.achvGroupAnswers),
-      _Grid(views: chainViews(answers), columns: 3, onTap: widget.onBadge),
+      _grid(chainViews(answers), columns: 3, onTap: widget.onBadge),
     ];
   }
 }
@@ -386,7 +434,11 @@ class _Grid extends StatelessWidget {
     required this.views,
     required this.columns,
     required this.onTap,
+    required this.keyOf,
   });
+
+  /// The key of a badge's tile, for the one to scroll to.
+  final Key? Function(BadgeView view) keyOf;
 
   final List<BadgeView> views;
   final int columns;
@@ -406,7 +458,11 @@ class _Grid extends StatelessWidget {
               for (var i = 0; i < columns; i++)
                 Expanded(
                   child: i < row.length
-                      ? BadgeTile(view: row[i], onTap: () => onTap(row[i]))
+                      ? BadgeTile(
+                          key: keyOf(row[i]),
+                          view: row[i],
+                          onTap: () => onTap(row[i]),
+                        )
                       : const SizedBox.shrink(),
                 ),
             ],

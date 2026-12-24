@@ -157,7 +157,7 @@ class MilestoneMark extends StatelessWidget {
     final scheme = theme.colorScheme;
     final title = switch (step.kind) {
       MilestoneKind.firstDeck => l10n.pathFirstDeck,
-      MilestoneKind.words => l10n.pathWordsLearned(step.count),
+      MilestoneKind.words => l10n.pathWordsKnown(step.count),
       MilestoneKind.script => l10n.pathScriptLearned,
       MilestoneKind.rules => l10n.pathRulesKnown(step.count),
       MilestoneKind.firstPassage => l10n.pathFirstPassage,

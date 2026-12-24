@@ -21,12 +21,16 @@ class AchievementsPage extends StatelessWidget {
     super.key,
     this.language,
     this.initialTab = AchievementTab.levels,
+    this.badge,
   });
 
   /// The language's code; the language the app shows when null.
   final String? language;
 
   final AchievementTab initialTab;
+
+  /// The id of the badge to open at: its tab, with it in view.
+  final String? badge;
 
   @override
   Widget build(BuildContext context) {
@@ -60,6 +64,7 @@ class AchievementsPage extends StatelessWidget {
         report: report,
         language: info,
         initialTab: initialTab,
+        badge: badge,
         onBadge: (view) => showBadgeSheet(
           context,
           view: view,

@@ -40,7 +40,11 @@ class RecentBadgeEntry extends StatelessWidget {
         return RecentBadgeLine(
           report: report,
           languageName: name,
-          onTap: () => AppNavigator.openAchievements(context, language: code),
+          onTap: () => AppNavigator.openAchievements(
+            context,
+            language: code,
+            badge: report.earned.lastOrNull?.def.id,
+          ),
         );
       },
     );

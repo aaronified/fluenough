@@ -797,9 +797,9 @@
       }
     }
   },
-  "todayNewWords": "{count, plural, =0{No new words yet today} =1{1 new word today} other{{count} new words today}}",
+  "todayNewWords": "{count, plural, =0{No new cards yet today} =1{1 new card today} other{{count} new cards today}}",
   "@todayNewWords": {
-    "description": "Under the streak: the words taught today in lessons.",
+    "description": "Under the streak on Today: how many cards were taught for the first time today: words, phrases, letters and forms alike, so it is not the count of words on Progress.",
     "placeholders": {
       "count": {
         "type": "int",
@@ -1806,13 +1806,12 @@
   "@pathFirstDeckToGo": {
     "description": "Under the first-deck milestone before it is earned: how to earn it."
   },
-  "pathWordsLearned": "{count} words learned",
-  "@pathWordsLearned": {
-    "description": "A milestone on the path: this many of the course's words learned.",
+  "pathWordsKnown": "{count} words known",
+  "@pathWordsKnown": {
+    "description": "A milestone on the path: this many words of the course are known, as the achievements count them (phrases, letters and words placed by a level check are left out).",
     "placeholders": {
       "count": {
-        "type": "int",
-        "example": "100"
+        "type": "int"
       }
     }
   },
@@ -5561,9 +5560,9 @@
       }
     }
   },
-  "statsTagWordsTaught": "{count, plural, =1{1 word taught} other{{count} words taught}}",
+  "statsTagWordsTaught": "{count, plural, =1{1 card taught} other{{count} cards taught}}",
   "@statsTagWordsTaught": {
-    "description": "Second line of a row on the All tags page: how many taught words carry the tag.",
+    "description": "Under a tag's name on All tags: how many cards with the tag have been taught, words and phrases alike.",
     "placeholders": {
       "count": {"type": "int", "example": "64"}
     }
@@ -5584,9 +5583,9 @@
   "@statsTagSortAz": {
     "description": "A sort of the All tags page: by tag name."
   },
-  "statsTagSortWords": "Most words",
+  "statsTagSortWords": "Most cards",
   "@statsTagSortWords": {
-    "description": "A sort of the All tags page: the tag with the most taught words first."
+    "description": "A choice in the sort menu of All tags: the tags with the most taught cards first."
   },
   "statsTagPractiseLabel": "Practise {tag}",
   "@statsTagPractiseLabel": {
@@ -18699,7 +18698,7 @@
       }
     }
   },
-  "achvHowLevel": "Know every card on the path up to the {level} mark.",
+  "achvHowLevel": "Know every card and grammar table on the path up to the {level} mark.",
   "@achvHowLevel": {
     "description": "How to earn a level badge.",
     "placeholders": {
@@ -18831,9 +18830,9 @@
       }
     }
   },
-  "achvWordsWait": "It fills as you review, and waits if you take a break.",
+  "achvWordsWait": "It fills as you review, and a word stays counted even if you forget it later. Phrases and words placed by a level check are not counted.",
   "@achvWordsWait": {
-    "description": "Note on a word-count badge sheet in progress."
+    "description": "On the sheet of a word-count badge not earned yet: what its count takes and leaves out."
   },
   "achvMasterWait": "A Master badge asks for a settled skill, so it waits if you take a break.",
   "@achvMasterWait": {
@@ -18907,7 +18906,7 @@
       }
     }
   },
-  "achvLevelCards": "{have} of {need} cards up to the {level} mark are known.",
+  "achvLevelCards": "{have} of {need} cards and grammar tables up to the {level} mark are known.",
   "@achvLevelCards": {
     "description": "Line under the bar of the next level.",
     "placeholders": {
@@ -18925,7 +18924,7 @@
       }
     }
   },
-  "achvLevelRule": "A card counts once you know it, so a level can wait while words are still settling.",
+  "achvLevelRule": "A card counts once you know it, and a grammar table once you know three of its forms, so a level can wait while words are still settling.",
   "@achvLevelRule": {
     "description": "Note on the levels sheet."
   },
@@ -18993,13 +18992,15 @@
   "@achvSeeOnProgress": {
     "description": "Button on the session summary that opens the badges."
   },
-  "achvPastFound": "{count, plural, =1{We found 1 achievement in your past reviews. It is dated when you first met it.} other{We found {count} achievements in your past reviews. Each is dated when you first met it.}}",
-  "@achvPastFound": {
-    "description": "Text of the one quiet card the first summary shows for badges earned by past reviews.",
+  "achvPastNamed": "{count, plural, =0{Earned in your reviews so far: {names}.} other{Earned in your reviews so far: {names} and {count} more.}}",
+  "@achvPastNamed": {
+    "description": "On the end screen of a session, the first time badges are shown: names the badges the learner's reviews before this session had already earned, three at most, and how many more there are.",
     "placeholders": {
+      "names": {
+        "type": "String"
+      },
       "count": {
-        "type": "int",
-        "example": "6"
+        "type": "int"
       }
     }
   },

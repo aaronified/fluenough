@@ -1,3 +1,5 @@
+import 'dart:math' show max;
+
 import '../models/drill_mode.dart';
 import '../models/review_event.dart';
 import 'fsrs.dart';
@@ -71,7 +73,9 @@ abstract final class StudyHours {
         : ((sorted[middle - 1] + sorted[middle]) / 2).round();
   }
 
-  /// The share of [reviews] missed, from 0 to [maxMissShare].
+  /// The share of [reviews] missed, from 0 to [maxMissShare]. With fewer than
+  /// [answersForOwnTime] answers it is taken out of that many, so that one
+  /// miss among the first few does not add hundreds of hours (#2485).
   static double missShare(Iterable<ReviewEvent> reviews) {
     var all = 0;
     var missed = 0;
@@ -80,7 +84,7 @@ abstract final class StudyHours {
       if (!review.passed) missed++;
     }
     if (all == 0) return 0;
-    final share = missed / all;
+    final share = missed / max(all, answersForOwnTime);
     return share > maxMissShare ? maxMissShare : share;
   }
 

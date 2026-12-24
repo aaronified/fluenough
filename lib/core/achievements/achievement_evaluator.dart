@@ -10,6 +10,8 @@
 /// `earnedBefore` even if the decks have since grown.
 library;
 
+import 'dart:math' show min;
+
 import '../data/course_path.dart' show Milestone;
 import '../languages/language_skills.dart';
 import '../models/drill_mode.dart';
@@ -18,6 +20,7 @@ import '../private/private_ids.dart';
 import '../progress/recent_answers.dart' show ParametersOfReview;
 import '../progress/streak.dart';
 import '../scheduling/fsrs.dart';
+import '../scheduling/lesson.dart' show ruleCellsPerLesson;
 import 'achievement.dart';
 import 'achievement_catalogue.dart';
 import 'achievement_facts.dart';
@@ -165,7 +168,11 @@ class _Evaluator {
     switch (def.kind) {
       case AchievementKind.level:
         final mark = facts!.marks[def.level!]!;
-        return _allKnown(def, facts.cardIdsUpTo(mark));
+        return _allKnown(
+          def,
+          facts.cardIdsUpTo(mark),
+          rules: facts.tablesUpTo(mark),
+        );
       case AchievementKind.wordCount:
         return _wordCount(def);
       case AchievementKind.skillStart:
@@ -186,8 +193,15 @@ class _Evaluator {
   }
 
   /// Earned when every card of [ids] has been known, a placed card from its
-  /// placement (owner, Q4: APP-CORE-012); dated when the last was.
-  AchievementResult _allKnown(AchievementDef def, Set<String> ids) {
+  /// placement (owner, Q4: APP-CORE-012), and every rule of [rules], given by
+  /// its cells, has [ruleCellsPerLesson] of them known, or all where it has
+  /// fewer; dated when the last was. A rule counts as one, as on the path: its
+  /// table grows with every word of the course (#2485).
+  AchievementResult _allKnown(
+    AchievementDef def,
+    Set<String> ids, {
+    Map<String, Set<String>> rules = const <String, Set<String>>{},
+  }) {
     DateTime? last;
     var have = 0;
     final rest = <String>[];
@@ -200,13 +214,23 @@ class _Evaluator {
       have++;
       if (last == null || at.isAfter(last)) last = at;
     }
-    return _result(
-      def,
-      have,
-      ids.length,
-      have == ids.length ? last : null,
-      cards: rest,
-    );
+    for (final cells in rules.values) {
+      final need = min(ruleCellsPerLesson, cells.length);
+      final times = <DateTime>[
+        for (final id in cells) ?history.cardReachedAt(id),
+      ]..sort();
+      if (times.length < need) {
+        if (rest.length < kShownCards) {
+          rest.add(cells.firstWhere((id) => history.cardReachedAt(id) == null));
+        }
+        continue;
+      }
+      have++;
+      final at = times[need - 1];
+      if (last == null || at.isAfter(last)) last = at;
+    }
+    final need = ids.length + rules.length;
+    return _result(def, have, need, have == need ? last : null, cards: rest);
   }
 
   /// Earned when [times], sorted here, holds [need] moments; dated at the

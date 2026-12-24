@@ -135,6 +135,42 @@ void main() {
       expect(report['level-a2']!.status, AchievementStatus.inProgress);
     });
 
+    test('a grammar table counts as one, known once three of its forms are, '
+        'however many words it has (#2485)', () {
+      final base = courseFacts();
+      final deck = base.decksUpTo(1).first;
+      final facts = AchievementFacts(
+        language: base.language,
+        unitDecks: base.unitDecks,
+        unitWritten: base.unitWritten,
+        marks: base.marks,
+        decks: <String, AchievementDeck>{
+          ...base.decks,
+          deck: AchievementDeck(
+            id: deck,
+            cards: <AchievementCard>[
+              ...base.decks[deck]!.cards,
+              for (var n = 0; n < 500; n++)
+                AchievementCard('zz-cell-$n', 0, rule: 'zz-plural'),
+            ],
+          ),
+        },
+      );
+      final ids = facts.cardIdsUpTo(20).toList();
+      final log = FixtureLog(_start);
+      _knowAll(log, ids);
+      log
+        ..know('zz-cell-7', 60)
+        ..know('zz-cell-90', 61);
+      final almost = _evaluate(log, facts)['level-a1']!;
+      expect((almost.have, almost.need), (ids.length, ids.length + 1));
+      expect(almost.status, AchievementStatus.inProgress);
+      log.know('zz-cell-400', 62);
+      final done = _evaluate(log, facts)['level-a1']!;
+      expect(done.status, AchievementStatus.earned);
+      expect(done.earnedAt, log.day(62));
+    });
+
     test('a card counts once it has been known: a later lapse never takes '
         'the level away, and its date stays', () {
       final facts = courseFacts();

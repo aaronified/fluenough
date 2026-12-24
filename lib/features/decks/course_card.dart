@@ -11,13 +11,12 @@ import '../../ui/widgets/deck_tile.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/snack.dart';
 import '../downloads/download_text.dart';
-import 'course_hours.dart';
 import 'path_model.dart';
 import '../private/private_notes.dart';
 
 /// The card at the top of a course's path: the course, how much of it is
 /// done, with the levels marked on the bar where the path has them, and one
-/// line for the hours left in the decks written so far, with the hours spent
+/// line for the hours left to the end of B1, with the hours spent
 /// (#227). Its sync button looks for deck updates for the course's language
 /// and downloads them (#464, owner, 2026-10-26); while that runs the bar
 /// shows the download, then the levels come back.
@@ -26,7 +25,7 @@ class CourseCard extends StatefulWidget {
     super.key,
     required this.view,
     required this.glyph,
-    this.hours = (spent: 0, left: 0),
+    this.hours = (spent: 0, left: null),
     this.onCulture,
     this.cultureShown = false,
   });
@@ -40,9 +39,10 @@ class CourseCard extends StatefulWidget {
   /// Whether the culture list is showing: the button then reads "Deck path".
   final bool cultureShown;
 
-  /// The language's hours spent, and about how many are left in the decks
-  /// its course has ([courseHours]).
-  final CourseHours hours;
+  /// The language's hours spent, and about how many are left to the end of
+  /// B1, as Progress gives them (`hoursLeftToB1`); null when that cannot be
+  /// told, and then the card shows the hours spent alone.
+  final ({double spent, double? left}) hours;
 
   /// The language's character, as its chip shows it.
   final String glyph;
@@ -166,10 +166,13 @@ class _CourseCardState extends State<CourseCard> {
         _IncomingRow(
           feature: Feature.hoursLeft,
           icon: Icons.schedule,
-          text: l10n.pathHoursBody(
-            l10n.pathHoursLeft(widget.hours.left.ceil()),
-            l10n.pathHoursSpent(widget.hours.spent),
-          ),
+          text: switch (widget.hours.left) {
+            final left? when !busy => l10n.pathHoursBody(
+              l10n.pathHoursLeft(left.ceil()),
+              l10n.pathHoursSpent(widget.hours.spent),
+            ),
+            _ => l10n.pathHoursSpent(widget.hours.spent),
+          },
         ),
         if (widget.onCulture != null) ...<Widget>[
           const SizedBox(height: 14),

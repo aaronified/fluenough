@@ -13,6 +13,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/skill_visuals.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/bottom_actions.dart';
 import '../../ui/widgets/expressive_shape.dart';
 import '../../ui/widgets/mode_pill.dart';
 import '../../ui/widgets/stat_tile.dart';
@@ -90,6 +91,16 @@ class SummaryPage extends StatelessWidget {
     return _Reward(
       earned: !empty,
       child: Scaffold(
+        // Always in reach, whatever the badges and buttons above it need
+        // (#2488).
+        bottomNavigationBar: BottomActions(
+          child: FilledButton(
+            style: AppButtonStyles.closing(context),
+            onPressed: () =>
+                AppNavigator.backToShell(context, tab: ShellTab.today),
+            child: Text(l10n.commonDone),
+          ),
+        ),
         body: SafeArea(
           child: CustomScrollView(
             slivers: <Widget>[
@@ -200,14 +211,6 @@ class SummaryPage extends StatelessWidget {
                           ),
                         const SizedBox(height: 8),
                       ],
-                      FilledButton(
-                        style: AppButtonStyles.closing(context),
-                        onPressed: () => AppNavigator.backToShell(
-                          context,
-                          tab: ShellTab.today,
-                        ),
-                        child: Text(l10n.commonDone),
-                      ),
                       if (finished != null && !keepGoingWork)
                         Text(
                           caughtUp
