@@ -9580,6 +9580,15 @@
       }
     }
   },
+  "reviewFlaggedFor": "Flagged: {meaning}. Tap to open it",
+  "@reviewFlaggedFor": {
+    "description": "What a screen reader says for the button of a card with a part the reviewer flagged as wrong; it opens the card. meaning is the card’s meaning",
+    "placeholders": {
+      "meaning": {
+        "type": "String"
+      }
+    }
+  },
   "reviewRateFor": "Rate {meaning}",
   "@reviewRateFor": {
     "description": "Read by a screen reader for a rude word's Rate button on the review screen.",
@@ -9955,6 +9964,30 @@
   "reviewSuggestDiscard": "Discard",
   "@reviewSuggestDiscard": {
     "description": "Tooltip and screen-reader label of the close button at the top of Suggest a change, which closes it without saving."
+  },
+  "reviewSuggestDiscardTitle": "Discard your changes?",
+  "@reviewSuggestDiscardTitle": {
+    "description": "The title of the question asked when Suggest a change is closed with something typed or changed and not saved"
+  },
+  "reviewSuggestDiscardBody": "What you typed here is not saved.",
+  "@reviewSuggestDiscardBody": {
+    "description": "Under Discard your changes?"
+  },
+  "reviewSuggestKeepEditing": "Keep editing",
+  "@reviewSuggestKeepEditing": {
+    "description": "The button that goes back to Suggest a change with everything typed still there"
+  },
+  "reviewSuggestUnchanged": "Change something to save it.",
+  "@reviewSuggestUnchanged": {
+    "description": "Under the grey Save tick of Suggest a change while nothing has been changed"
+  },
+  "reviewSuggestWhyAlone": "Fill in “Your suggestion” too: “Why” alone can’t be saved.",
+  "@reviewSuggestWhyAlone": {
+    "description": "Under the grey Save tick of Suggest a change when only a Why field is filled in. Uses the labels of the two fields, Why and Your suggestion"
+  },
+  "reviewSuggestFixFirst": "Fix or remove the entry with the error first.",
+  "@reviewSuggestFixFirst": {
+    "description": "Under the grey Save tick of Suggest a change when an entry shows an error"
   },
   "reviewSuggestSaveAll": "Save",
   "@reviewSuggestSaveAll": {
@@ -15423,6 +15456,10 @@
   "@reviewQuestionsSettingsOff": {
     "description": "Under Daily questions in Settings when the reviewer chose none a day."
   },
+  "reviewQuestionsSettingsNoLanguage": "Choose a language to check first",
+  "@reviewQuestionsSettingsNoLanguage": {
+    "description": "The line of the Daily questions row in Settings while the reviewer has chosen no language to review"
+  },
   "reviewQuestionsTitle": "Daily questions",
   "@reviewQuestionsTitle": {
     "description": "Title of the daily questions screen."
@@ -15511,9 +15548,9 @@
   "@reviewQuestionFlag": {
     "description": "The answer that says a recording is bad: the card then uses text-to-speech. There is no recording option."
   },
-  "reviewQuestionSkip": "Skip for today",
+  "reviewQuestionSkip": "Skip this question",
   "@reviewQuestionSkip": {
-    "description": "Puts a daily question off until tomorrow."
+    "description": "The button that puts the one daily question on screen off to tomorrow; the next question follows"
   },
   "reviewQuestionWhyNo": "What is wrong with it?",
   "@reviewQuestionWhyNo": {
@@ -15523,9 +15560,13 @@
   "@reviewQuestionWhyFlag": {
     "description": "Title of the sheet that opens on Flag to a daily question about a recording."
   },
-  "reviewQuestionWhyHint": "Say more (optional; it goes in the mail only)",
+  "reviewQuestionWhyHint": "Say more (optional)",
   "@reviewQuestionWhyHint": {
     "description": "Hint of the optional text under the reasons of a No."
+  },
+  "reviewQuestionWhyPrivate": "This goes in the mail only.",
+  "@reviewQuestionWhyPrivate": {
+    "description": "Under the field where a reviewer writes more about an answer: where the text goes, so that they know it is not published"
   },
   "reviewQuestionSave": "Save answer",
   "@reviewQuestionSave": {
@@ -18544,6 +18585,15 @@
   "@reviewNeedsAnother": {"description": "Line over a card in review that another speaker has checked and that still needs a check. Never says how many checks are needed."},
   "reviewAllGood": "All good",
   "@reviewAllGood": {"description": "The one button at the end of a card in review when nothing is flagged: marks what was not flagged right and goes to the next card."},
+  "reviewTickFirst": "Tick or flag these first: {facets}",
+  "@reviewTickFirst": {
+    "description": "Over the grey button of the card review: the parts of the card, such as Reading and IPA, that must be ticked or flagged before the button works. facets is a list of their names",
+    "placeholders": {
+      "facets": {
+        "type": "String"
+      }
+    }
+  },
   "hintFlag": "Flag",
   "@hintFlag": {"description": "Tooltip of the flag button of a facet of a card in review."},
   "hintRight": "Right",

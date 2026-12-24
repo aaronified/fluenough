@@ -237,6 +237,8 @@ class _HowReviewingWorksState extends State<HowReviewingWorks> {
       child: Scaffold(
         appBar: AppBar(
           automaticallyImplyLeading: false,
+          // In line with the step's text below.
+          titleSpacing: 24,
           title: Semantics(header: true, child: Text(l10n.reviewSettingsHow)),
           actions: <Widget>[
             if (!_last)

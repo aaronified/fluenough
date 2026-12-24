@@ -98,6 +98,12 @@ Set<ReviewPair> keyPairsOf(AppState state) {
   };
 }
 
+/// Whether Reviews to send has anything to send: a deck reviewed, or a daily
+/// question answered.
+bool hasReviewsToSend(AppState state) =>
+    state.reviewing.unsent.isNotEmpty ||
+    state.reviewing.unsentAnswers.isNotEmpty;
+
 /// The languages [state]'s reviewer reviews in one course or more, in the
 /// catalog's order.
 List<LanguageInfo> reviewLanguagesOf(AppState state) {
@@ -153,7 +159,8 @@ bool awaitsReview(AppState state, DeckEntry deck) =>
     state.reviewing.reviews.of(deck.id)?.signedOff == null;
 
 /// Whether [card] of [deck], a word of the ordinary review, needs nothing
-/// more from this reviewer there: marked right or with a suggestion.
+/// more from this reviewer there: marked right, or with a suggestion or a
+/// part flagged.
 ///
 /// A word like a rude one is checked here like any other: its pair names
 /// the rude word, so it is confirmed in the language's Offensive words

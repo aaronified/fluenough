@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/material.dart' hide Card;
@@ -181,6 +182,7 @@ String suggestionPartName(
 String reviewStateName(AppLocalizations l10n, CardReview? review) =>
     switch (review) {
       CardReview(suggestions: [_, ...]) => l10n.reviewStateSuggested,
+      CardReview(flagged: true) => l10n.reviewFlaggedPillFlagged,
       CardReview(right: true) => l10n.reviewStateRight,
       _ => l10n.reviewStateNot,
     };
@@ -616,21 +618,32 @@ class _FormSheet extends StatelessWidget {
         bottom: MediaQuery.viewInsetsOf(context).bottom,
       ),
       child: SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: <Widget>[
-              Semantics(
-                header: true,
-                child: Text(title, style: theme.textTheme.titleLarge),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Flexible(
+              child: SingleChildScrollView(
+                padding: const EdgeInsetsDirectional.fromSTEB(24, 0, 24, 8),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: <Widget>[
+                    Semantics(
+                      header: true,
+                      child: Text(title, style: theme.textTheme.titleLarge),
+                    ),
+                    const SizedBox(height: 4),
+                    about,
+                    const SizedBox(height: 16),
+                    ...children,
+                  ],
+                ),
               ),
-              const SizedBox(height: 4),
-              about,
-              const SizedBox(height: 16),
-              ...children,
-              const SizedBox(height: 16),
-              Wrap(
+            ),
+            // Under the form and not in it, so that Save is always in sight.
+            Padding(
+              padding: const EdgeInsetsDirectional.fromSTEB(24, 8, 24, 16),
+              child: Wrap(
                 alignment: WrapAlignment.end,
                 spacing: 8,
                 runSpacing: 8,
@@ -643,8 +656,8 @@ class _FormSheet extends StatelessWidget {
                   FilledButton(onPressed: onSave, child: Text(l10n.reviewSave)),
                 ],
               ),
-            ],
-          ),
+            ),
+          ],
         ),
       ),
     );
@@ -677,7 +690,10 @@ Future<void> showSuggestSheet(
   Proposal? from,
 }) => showModalBottomSheet<void>(
   context: context,
-  showDragHandle: true,
+  // Not dragged away: a drag closes a sheet without asking, and what was
+  // typed would be lost with it.
+  enableDrag: false,
+  showDragHandle: false,
   isScrollControlled: true,
   useSafeArea: true,
   builder: (_) => SuggestSheet(deck: deck, card: card, from: from),
@@ -689,8 +705,10 @@ Future<void> showSuggestSheet(
 /// reviewer's suggestion on it or from what it says now; nothing is shared
 /// between parts, so no text carries over from one to another. A part
 /// with a suggestion shows it under what it says now, marked, with a way
-/// to remove it. The tick saves every part edited at once; the cross
-/// discards them. Kept on the phone until the review is sent.
+/// to remove it. The tick saves every part edited at once, and a line under
+/// it says what is missing while it cannot; the cross discards them, after
+/// asking when anything has been typed or changed. Kept on the phone until
+/// the review is sent.
 ///
 /// Base words (#476, docs/mockups/reviewer-mode.html, section 2): each of
 /// the card's bases has a box whose pencil changes its form, reading and
@@ -750,6 +768,9 @@ class SuggestSheet extends StatefulWidget {
 
   /// The Place box's why field, once a unit is chosen.
   static const Key placeWhyKey = ValueKey<String>('suggest-place-why');
+
+  /// The line that says why the tick is grey.
+  static const Key missingKey = ValueKey<String>('suggest-missing');
 
   /// "Add a base".
   static const Key addBaseKey = ValueKey<String>('suggest-add-base');
@@ -1050,6 +1071,7 @@ class _SuggestSheetState extends State<SuggestSheet> {
         _edits[part] = _Edit(from.text, _savedOn(part)?.why ?? '');
       }
     }
+    _opened = _draft(l10n);
   }
 
   @override
@@ -1434,6 +1456,69 @@ class _SuggestSheetState extends State<SuggestSheet> {
         !right.containsAll(_checkedSaved);
   }
 
+  /// Whether a why was written on something with no suggestion beside it.
+  bool _whyAlone(AppLocalizations l10n) {
+    bool written(TextEditingController c, [String before = '']) =>
+        c.text.trim().isNotEmpty && c.text.trim() != before;
+    return _edits.entries.any(
+          (e) =>
+              _resultOn(e.key) == null &&
+              written(e.value.why, _savedOn(e.key)?.why ?? ''),
+        ) ||
+        _bases.any(
+          (b) => switch (_baseEdits[b.word]) {
+            final edit? => _baseResult(l10n, b) == null && written(edit.why),
+            null => false,
+          },
+        ) ||
+        _newItems.values
+            .expand((items) => items)
+            .any((e) => e.text.text.trim().isEmpty && written(e.why));
+  }
+
+  /// Everything the sheet holds that closing it would lose: the suggestions
+  /// it would save, the items checked, and what is typed but cannot be saved
+  /// yet. Compared with [_opened].
+  String _draft(AppLocalizations l10n) {
+    final result = _result(l10n);
+    return jsonEncode(<Object?>[
+      for (final s in result) s.toJson(),
+      _rightKeys(result).toList()..sort(),
+      _whyAlone(l10n),
+      for (final edit in _added)
+        if (_addResult(l10n, edit) == null)
+          <String>[for (final c in edit.all) c.text.trim()],
+    ]);
+  }
+
+  /// [_draft] as the sheet opened.
+  late final String _opened;
+
+  /// Closes the sheet, asking first when that would lose something.
+  Future<void> _close(AppLocalizations l10n) async {
+    if (_draft(l10n) != _opened) {
+      final discard = await showDialog<bool>(
+        context: context,
+        builder: (context) => AlertDialog(
+          title: Text(l10n.reviewSuggestDiscardTitle),
+          content: Text(l10n.reviewSuggestDiscardBody),
+          actions: <Widget>[
+            TextButton(
+              onPressed: () => Navigator.of(context).pop(false),
+              child: Text(l10n.reviewSuggestKeepEditing),
+            ),
+            TextButton(
+              onPressed: () => Navigator.of(context).pop(true),
+              child: Text(l10n.reviewSuggestDiscard),
+            ),
+          ],
+        ),
+      );
+      if (discard != true || !mounted) return;
+    }
+    Navigator.of(context).pop();
+  }
+
   void _save(AppLocalizations l10n) {
     final reviewing = AppScope.read(context).reviewing;
     final result = _result(l10n);
@@ -1497,6 +1582,14 @@ class _SuggestSheetState extends State<SuggestSheet> {
       color: scheme.onSurfaceVariant,
     );
     final changed = _changed(l10n);
+    // Why the tick is grey, while it is.
+    final missing = _hasProblem
+        ? l10n.reviewSuggestFixFirst
+        : changed
+        ? null
+        : _whyAlone(l10n)
+        ? l10n.reviewSuggestWhyAlone
+        : l10n.reviewSuggestUnchanged;
     final newWord = _newWord;
     final editingWord = _edits.containsKey(_wordPart);
     final free = _freeWords();
@@ -1511,147 +1604,169 @@ class _SuggestSheetState extends State<SuggestSheet> {
       for (final part in parts)
         if (_listShown(part)) ...spaced(_listBox(context, part, check: check)),
     ];
-    return Padding(
-      padding: EdgeInsetsDirectional.only(
-        bottom: MediaQuery.viewInsetsOf(context).bottom,
-      ),
-      child: SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsetsDirectional.fromSTEB(12, 0, 12, 16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: <Widget>[
-              Row(
-                children: <Widget>[
-                  IconButton(
-                    onPressed: () => Navigator.of(context).pop(),
-                    tooltip: l10n.reviewSuggestDiscard,
-                    icon: const Icon(Icons.close),
-                  ),
-                  const SizedBox(width: 4),
-                  Expanded(
-                    child: Semantics(
-                      header: true,
-                      child: Text(
-                        l10n.reviewSuggest,
-                        style: theme.textTheme.titleLarge,
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) unawaited(_close(l10n));
+      },
+      child: Padding(
+        padding: EdgeInsetsDirectional.only(
+          bottom: MediaQuery.viewInsetsOf(context).bottom,
+        ),
+        child: SafeArea(
+          child: SingleChildScrollView(
+            padding: const EdgeInsetsDirectional.fromSTEB(12, 12, 12, 16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: <Widget>[
+                Row(
+                  children: <Widget>[
+                    IconButton(
+                      onPressed: () => _close(l10n),
+                      tooltip: l10n.reviewSuggestDiscard,
+                      icon: const Icon(Icons.close),
+                    ),
+                    const SizedBox(width: 4),
+                    Expanded(
+                      child: Semantics(
+                        header: true,
+                        child: Text(
+                          l10n.reviewSuggest,
+                          style: theme.textTheme.titleLarge,
+                        ),
                       ),
                     ),
-                  ),
-                  const SizedBox(width: 4),
-                  IconButton(
-                    onPressed: changed && !_hasProblem
-                        ? () => _save(l10n)
-                        : null,
-                    tooltip: l10n.reviewSuggestSaveAll,
-                    icon: const Icon(Icons.check),
-                  ),
-                ],
-              ),
-              Padding(
-                padding: const EdgeInsetsDirectional.symmetric(horizontal: 12),
-                child: _about(context, widget.card, widget.deck.language),
-              ),
-              Padding(
-                padding: const EdgeInsetsDirectional.fromSTEB(12, 8, 12, 0),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  spacing: 8,
-                  children: <Widget>[
-                    Icon(
-                      Icons.info_outline,
-                      size: 18,
-                      color: scheme.onSurfaceVariant,
+                    const SizedBox(width: 4),
+                    IconButton(
+                      onPressed: changed && !_hasProblem
+                          ? () => _save(l10n)
+                          : null,
+                      tooltip: l10n.reviewSuggestSaveAll,
+                      icon: const Icon(Icons.check),
                     ),
-                    Expanded(child: Text(l10n.reviewSuggestRule, style: muted)),
                   ],
                 ),
-              ),
-              _group(context, l10n.reviewGroupWord),
-              ...scalar(CardPart.word),
-              if (editingWord && newWord != null) ...<Widget>[
-                IdentityPanel(
-                  card: widget.card,
-                  language: widget.deck.language,
-                  bases: <ShownBase>[
-                    for (final b in _bases)
-                      if (!_baseRemoved.containsKey(b.word)) b.shown,
-                  ],
-                  onReplace:
-                      _bases.every((b) => _baseRemoved.containsKey(b.word))
-                      ? null
-                      : _replaceBases,
-                  keepAlt: _keepAlt,
-                  onKeepAlt: (v) => setState(() => _keepAlt = v),
+                if (missing != null)
+                  Padding(
+                    padding: const EdgeInsetsDirectional.fromSTEB(12, 0, 12, 8),
+                    child: Text(
+                      missing,
+                      key: SuggestSheet.missingKey,
+                      textAlign: TextAlign.end,
+                      style: muted,
+                    ),
+                  ),
+                Padding(
+                  padding: const EdgeInsetsDirectional.symmetric(
+                    horizontal: 12,
+                  ),
+                  child: _about(context, widget.card, widget.deck.language),
                 ),
-                const SizedBox(height: 8),
-              ],
-              ...scalar(CardPart.reading),
-              ...scalar(CardPart.ipa),
-              if (widget.card.ipa != null || widget.card.phonetic != null)
-                ...spaced(_phoneticBox(context)),
-              if (!editingWord && newWord != null)
-                ...spaced(_altBox(context))
-              else if (widget.card.altTarget.isNotEmpty)
-                ...spaced(_altSeen(context)),
-              ...scalar(CardPart.gender),
-              ...scalar(CardPart.register),
-              ...scalar(CardPart.hears),
-              if (!_isPhrase || widget.card.frequency != null)
-                ...spaced(_frequencyBox(context)),
-              _group(context, l10n.reviewGroupMeaning),
-              ...scalar(CardPart.meaning),
-              ...lists(<CardPart>[CardPart.senses]),
-              for (final part in _addOnlyParts)
-                ...spaced(_addOnlyBox(context, part)),
-              _group(context, l10n.reviewGroupExamples),
-              ...lists(<CardPart>[CardPart.examples]),
-              _group(context, l10n.reviewSuggestBases),
-              for (final b in _bases) ...<Widget>[
-                _baseBox(context, b, check: newWord != null),
-                const SizedBox(height: 8),
-              ],
-              for (final (i, edit) in _added.indexed) ...<Widget>[
-                _newBaseBox(context, i, edit),
-                const SizedBox(height: 8),
-              ],
-              if (free.isNotEmpty)
-                Align(
-                  alignment: AlignmentDirectional.centerStart,
-                  child: TextButton.icon(
-                    key: SuggestSheet.addBaseKey,
-                    onPressed: _addBase,
-                    icon: const Icon(Icons.add),
-                    label: Text(l10n.reviewBaseAdd),
+                Padding(
+                  padding: const EdgeInsetsDirectional.fromSTEB(12, 8, 12, 0),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    spacing: 8,
+                    children: <Widget>[
+                      Icon(
+                        Icons.info_outline,
+                        size: 18,
+                        color: scheme.onSurfaceVariant,
+                      ),
+                      Expanded(
+                        child: Text(l10n.reviewSuggestRule, style: muted),
+                      ),
+                    ],
                   ),
                 ),
-              _group(context, l10n.reviewGroupRelated),
-              ...lists(<CardPart>[
-                CardPart.synonyms,
-                CardPart.antonyms,
-                CardPart.confusables,
-                CardPart.pairs,
-                CardPart.forms,
-                CardPart.collocations,
-              ]),
-              _group(context, l10n.reviewGroupNotes),
-              ...scalar(CardPart.notes),
-              ...spaced(_warningBox(context)),
-              _group(context, l10n.reviewGroupMedia),
-              ...scalar(CardPart.picture),
-              if (widget.card.hasPicture) ...spaced(_imageBox(context)),
-              ...spaced(_recordingBox(context)),
-              _group(context, l10n.reviewGroupFacts),
-              ...lists(<CardPart>[CardPart.facts, CardPart.dictionary]),
-              ...spaced(_setBox(context)),
-              _group(context, l10n.reviewPartPlace),
-              _placeBox(context),
-              const SizedBox(height: 8),
-              Padding(
-                padding: const EdgeInsetsDirectional.symmetric(horizontal: 12),
-                child: Text(l10n.reviewSuggestKept, style: muted),
-              ),
-            ],
+                _group(context, l10n.reviewGroupWord),
+                ...scalar(CardPart.word),
+                if (editingWord && newWord != null) ...<Widget>[
+                  IdentityPanel(
+                    card: widget.card,
+                    language: widget.deck.language,
+                    bases: <ShownBase>[
+                      for (final b in _bases)
+                        if (!_baseRemoved.containsKey(b.word)) b.shown,
+                    ],
+                    onReplace:
+                        _bases.every((b) => _baseRemoved.containsKey(b.word))
+                        ? null
+                        : _replaceBases,
+                    keepAlt: _keepAlt,
+                    onKeepAlt: (v) => setState(() => _keepAlt = v),
+                  ),
+                  const SizedBox(height: 8),
+                ],
+                ...scalar(CardPart.reading),
+                ...scalar(CardPart.ipa),
+                if (widget.card.ipa != null || widget.card.phonetic != null)
+                  ...spaced(_phoneticBox(context)),
+                if (!editingWord && newWord != null)
+                  ...spaced(_altBox(context))
+                else if (widget.card.altTarget.isNotEmpty)
+                  ...spaced(_altSeen(context)),
+                ...scalar(CardPart.gender),
+                ...scalar(CardPart.register),
+                ...scalar(CardPart.hears),
+                if (!_isPhrase || widget.card.frequency != null)
+                  ...spaced(_frequencyBox(context)),
+                _group(context, l10n.reviewGroupMeaning),
+                ...scalar(CardPart.meaning),
+                ...lists(<CardPart>[CardPart.senses]),
+                for (final part in _addOnlyParts)
+                  ...spaced(_addOnlyBox(context, part)),
+                _group(context, l10n.reviewGroupExamples),
+                ...lists(<CardPart>[CardPart.examples]),
+                _group(context, l10n.reviewSuggestBases),
+                for (final b in _bases) ...<Widget>[
+                  _baseBox(context, b, check: newWord != null),
+                  const SizedBox(height: 8),
+                ],
+                for (final (i, edit) in _added.indexed) ...<Widget>[
+                  _newBaseBox(context, i, edit),
+                  const SizedBox(height: 8),
+                ],
+                if (free.isNotEmpty)
+                  Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: TextButton.icon(
+                      key: SuggestSheet.addBaseKey,
+                      onPressed: _addBase,
+                      icon: const Icon(Icons.add),
+                      label: Text(l10n.reviewBaseAdd),
+                    ),
+                  ),
+                _group(context, l10n.reviewGroupRelated),
+                ...lists(<CardPart>[
+                  CardPart.synonyms,
+                  CardPart.antonyms,
+                  CardPart.confusables,
+                  CardPart.pairs,
+                  CardPart.forms,
+                  CardPart.collocations,
+                ]),
+                _group(context, l10n.reviewGroupNotes),
+                ...scalar(CardPart.notes),
+                ...spaced(_warningBox(context)),
+                _group(context, l10n.reviewGroupMedia),
+                ...scalar(CardPart.picture),
+                if (widget.card.hasPicture) ...spaced(_imageBox(context)),
+                ...spaced(_recordingBox(context)),
+                _group(context, l10n.reviewGroupFacts),
+                ...lists(<CardPart>[CardPart.facts, CardPart.dictionary]),
+                ...spaced(_setBox(context)),
+                _group(context, l10n.reviewPartPlace),
+                _placeBox(context),
+                const SizedBox(height: 8),
+                Padding(
+                  padding: const EdgeInsetsDirectional.symmetric(
+                    horizontal: 12,
+                  ),
+                  child: Text(l10n.reviewSuggestKept, style: muted),
+                ),
+              ],
+            ),
           ),
         ),
       ),
@@ -3096,8 +3211,8 @@ class _RateSheetState extends State<RateSheet> {
 
 /// The 1 to 9 of "Rate this word", as the design draws it: nine numbers,
 /// one of them chosen, none at first, so that no score is given before the
-/// rater picks one. Each is a 48 by 48 target, so on a phone the nine wrap
-/// onto a second line.
+/// rater picks one. They share one row, so that the words under its ends
+/// stand below 1 and 9; each is 48 high and as wide as the row allows.
 class _Scale extends StatelessWidget {
   const _Scale({required this.score, required this.onChosen});
 
@@ -3109,40 +3224,40 @@ class _Scale extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    return Wrap(
-      alignment: WrapAlignment.center,
-      spacing: 4,
-      runSpacing: 4,
+    return Row(
+      spacing: 2,
       children: <Widget>[
         for (var n = WordRating.minScore; n <= WordRating.maxScore; n++)
-          Semantics(
-            inMutuallyExclusiveGroup: true,
-            checked: score == n,
-            button: true,
-            label: l10n.reviewRateScore(n),
-            child: Material(
-              color: score == n
-                  ? scheme.primary
-                  : scheme.surfaceContainerHighest,
-              shape: RoundedRectangleBorder(
-                borderRadius: BorderRadius.circular(AppRadii.field),
-              ),
-              child: InkWell(
-                onTap: () => onChosen(n),
-                borderRadius: BorderRadius.circular(AppRadii.field),
-                child: SizedBox.square(
-                  dimension: 48,
-                  // The label above says "4 of 9"; the bare number is not
-                  // read as well. The tap stays the InkWell's own.
-                  child: ExcludeSemantics(
-                    child: Center(
-                      child: Text(
-                        '$n',
-                        style: theme.textTheme.titleMedium!.copyWith(
-                          color: score == n
-                              ? scheme.onPrimary
-                              : scheme.onSurface,
-                          fontWeight: FontWeight.w600,
+          Expanded(
+            child: Semantics(
+              inMutuallyExclusiveGroup: true,
+              checked: score == n,
+              button: true,
+              label: l10n.reviewRateScore(n),
+              child: Material(
+                color: score == n
+                    ? scheme.primary
+                    : scheme.surfaceContainerHighest,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(AppRadii.field),
+                ),
+                child: InkWell(
+                  onTap: () => onChosen(n),
+                  borderRadius: BorderRadius.circular(AppRadii.field),
+                  child: SizedBox(
+                    height: 48,
+                    // The label above says "4 of 9"; the bare number is not
+                    // read as well. The tap stays the InkWell's own.
+                    child: ExcludeSemantics(
+                      child: Center(
+                        child: Text(
+                          '$n',
+                          style: theme.textTheme.titleMedium!.copyWith(
+                            color: score == n
+                                ? scheme.onPrimary
+                                : scheme.onSurface,
+                            fontWeight: FontWeight.w600,
+                          ),
                         ),
                       ),
                     ),

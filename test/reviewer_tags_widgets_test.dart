@@ -271,7 +271,11 @@ void main() {
           decision: ReceiptDecision.offeredOther,
         );
         final review = reviewing.reviewOf(words, plain)!;
-        expect(review.right, isTrue, reason: 'the card review is kept');
+        expect(
+          review.right,
+          isFalse,
+          reason: 'a flag takes back Looks right on the card',
+        );
         expect(review.facets.keys.toSet(), <Facet>{Facet.word, Facet.reading});
         expect(review.facets[Facet.word]!.isRight, isTrue);
         expect(review.facets[Facet.reading]!.replacement, 'ammā');

@@ -306,23 +306,27 @@ void main() {
         Facet.meaning,
         Facet.audio,
       };
-      expect(canFinishCard(all, const <Facet, FacetAnswer>{}), isFalse);
+      expect(facetsToConfirm(all, const <Facet, FacetAnswer>{}), <Facet>[
+        Facet.reading,
+        Facet.ipa,
+        Facet.audio,
+      ]);
       expect(
-        canFinishCard(all, <Facet, FacetAnswer>{
+        facetsToConfirm(all, <Facet, FacetAnswer>{
           Facet.reading: const FacetAnswer.right(),
           Facet.ipa: const FacetAnswer.right(),
         }),
-        isFalse,
+        <Facet>[Facet.audio],
       );
       expect(
-        canFinishCard(all, <Facet, FacetAnswer>{
+        facetsToConfirm(all, <Facet, FacetAnswer>{
           Facet.reading: const FacetAnswer.right(),
           Facet.ipa: FacetAnswer.flagged(<PointerTag>{PointerTag.ipaWrong}),
           Facet.audio: const FacetAnswer.right(),
         }),
-        isTrue,
+        isEmpty,
       );
-      expect(canFinishCard(_all, const <Facet, FacetAnswer>{}), isTrue);
+      expect(facetsToConfirm(_all, const <Facet, FacetAnswer>{}), isEmpty);
     });
 
     test('answers the rest right and leaves a flag as it is', () {

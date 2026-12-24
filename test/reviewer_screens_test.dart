@@ -155,10 +155,24 @@ void main() {
             tester.widget<FilledButton>(find.byKey(ReviewCardView.doneKey));
         expect(button().onPressed, isNull);
         expect(find.text(l10n.reviewAllGood), findsOneWidget);
+        // The grey button says what it waits for.
+        expect(
+          find.text(
+            l10n.reviewTickFirst(
+              '${l10n.reviewFacetReading}, ${l10n.reviewFacetIpa}',
+            ),
+          ),
+          findsOneWidget,
+        );
         await _tap(tester, ReviewCardView.tickKey(Facet.reading));
         expect(button().onPressed, isNull, reason: 'the IPA is not answered');
+        expect(
+          find.text(l10n.reviewTickFirst(l10n.reviewFacetIpa)),
+          findsOneWidget,
+        );
         await _tap(tester, ReviewCardView.tickKey(Facet.ipa));
         expect(button().onPressed, isNotNull);
+        expect(find.byKey(ReviewCardView.waitsKey), findsNothing);
         expect(find.text(l10n.reviewAllGood), findsOneWidget);
 
         // The flag opens the tags sheet; saving flags the facet.

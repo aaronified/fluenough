@@ -10,6 +10,7 @@ import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'flagged_page.dart';
 import 'review_flow_page.dart';
+import 'review_languages_page.dart' show NoReviewLanguages;
 import 'review_loader.dart';
 import 'review_source.dart';
 import 'review_waiting.dart';
@@ -51,6 +52,10 @@ class ReviewQueuePage extends StatelessWidget {
             appBar: AppBar(
               title: Text(l10n.settingsRowReviewing),
               bottom: TabBar(
+                // Each tab as wide as its name: the second is too long for
+                // half a phone.
+                isScrollable: true,
+                tabAlignment: TabAlignment.start,
                 tabs: <Widget>[
                   Tab(
                     key: ReviewQueuePage.sessionTabKey,
@@ -65,12 +70,7 @@ class ReviewQueuePage extends StatelessWidget {
                         mainAxisSize: MainAxisSize.min,
                         spacing: 6,
                         children: <Widget>[
-                          Flexible(
-                            child: Text(
-                              l10n.reviewFlaggedTitle,
-                              overflow: TextOverflow.ellipsis,
-                            ),
-                          ),
+                          Text(l10n.reviewFlaggedTitle),
                           if (flagged > 0)
                             DecoratedBox(
                               decoration: BoxDecoration(
@@ -189,6 +189,7 @@ class _SessionTabState extends State<_SessionTab> {
           ),
         );
       }
+      if (reviewPairsOf(state).isEmpty) return const NoReviewLanguages();
       return EmptyState(
         icon: Icons.style_outlined,
         title: l10n.reviewQueueEmpty,

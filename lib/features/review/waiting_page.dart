@@ -8,7 +8,6 @@ import '../../ui/theme.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
-import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../decks/path_parts.dart' show joinParts;
 import 'review_languages_page.dart';
@@ -53,14 +52,7 @@ class WaitingForReviewPage extends StatelessWidget {
     final theme = Theme.of(context);
     final languages = reviewLanguagesOf(state);
     if (languages.isEmpty) {
-      return EmptyState(
-        icon: Icons.translate_outlined,
-        title: l10n.reviewWaitingNoLanguages,
-        action: FilledButton(
-          onPressed: () => showReviewLanguages(context),
-          child: Text(l10n.reviewWaitingChoose),
-        ),
-      );
+      return const NoReviewLanguages();
     }
     return ListView(
       padding: const EdgeInsetsDirectional.fromSTEB(
@@ -79,7 +71,7 @@ class WaitingForReviewPage extends StatelessWidget {
             ),
           ),
         ),
-        const _YourReviews(),
+        _YourReviews(state: state),
         Padding(
           padding: const EdgeInsetsDirectional.fromSTEB(16, 16, 16, 6),
           child: Semantics(
@@ -106,14 +98,17 @@ class WaitingForReviewPage extends StatelessWidget {
 }
 
 /// "Your reviews" (#471): what the reviewer has reviewed, not sent and
-/// sent, each a row with its count that opens its page.
+/// sent, each a row with its count that opens its page. Built anew with the
+/// page, whenever the reviews change: the reviews are in the settings, which
+/// [AppScope] does not listen to.
 class _YourReviews extends StatelessWidget {
-  const _YourReviews();
+  const _YourReviews({required this.state});
+
+  final AppState state;
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final state = AppScope.of(context);
     final unsent = state.reviewing.unsent;
     final sentDecks = state.reviewing.reviews.decks.values
         .where((d) => d.sent != null)

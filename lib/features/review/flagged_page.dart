@@ -11,6 +11,7 @@ import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/system_bar.dart';
 import 'facet_labels.dart';
 import 'review_flow_page.dart';
+import 'review_languages_page.dart' show NoReviewLanguages;
 import 'review_loader.dart';
 import 'review_source.dart' show otherChecksOf;
 import 'review_waiting.dart';
@@ -118,6 +119,7 @@ class FlaggedList extends StatelessWidget {
           ),
         );
       }
+      if (reviewPairsOf(state).isEmpty) return const NoReviewLanguages();
       return EmptyState(
         icon: Icons.flag_outlined,
         title: l10n.reviewFlaggedEmpty,

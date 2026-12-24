@@ -182,6 +182,8 @@ class ReviewSection extends StatelessWidget {
             title: l10n.reviewQuestionsSettings,
             subtitle: reviewing.questionsPerDay == 0
                 ? l10n.reviewQuestionsSettingsOff
+                : reviewed.isEmpty
+                ? l10n.reviewQuestionsSettingsNoLanguage
                 : l10n.reviewQuestionsSettingsLeft(
                     reviewing.questionsLeftToday,
                   ),

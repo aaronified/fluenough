@@ -36,6 +36,7 @@ import 'package:fluenough/features/review/review_sheets.dart';
 import 'package:fluenough/features/review/review_waiting.dart';
 import 'package:fluenough/features/review/reviews_to_send_page.dart';
 import 'package:fluenough/features/review/suggest_bases.dart';
+import 'package:fluenough/features/review/waiting_page.dart';
 import 'package:fluenough/features/settings/reviewing_page.dart';
 import 'package:flutter/material.dart' hide Card;
 import 'package:flutter/material.dart';
@@ -589,6 +590,19 @@ void main() {
       })!;
       expect(both.right, isFalse);
       expect(both.suggestions.single.text, 'b');
+      // And one with a part flagged keeps the flag.
+      final flagged = CardReview.fromJson(<String, Object?>{
+        'at': monday.toIso8601String(),
+        'looks_right': true,
+        'facets': <String, Object?>{
+          'meaning': <String, Object?>{
+            'tags': <String>['meaning_wrong'],
+          },
+        },
+      })!;
+      expect(flagged.flagged, isTrue);
+      expect(flagged.right, isFalse);
+      expect(flagged.marked, isTrue);
 
       {
         var reviews = marked().signOff('te-family', 'te', monday);
@@ -903,7 +917,15 @@ void main() {
         // A deck of offensive words only is signed off in their own review.
         expect(find.textContaining(l10n.reviewSignOffReady), findsNothing);
         expect(find.text(l10n.reviewSignedOff), findsNothing);
-        expect(find.text(l10n.reviewSend), findsOneWidget);
+        // Nothing is reviewed yet, so there is nothing to send.
+        expect(
+          tester
+              .widget<FilledButton>(
+                find.widgetWithText(FilledButton, l10n.reviewSend),
+              )
+              .onPressed,
+          isNull,
+        );
       }
     });
 
@@ -1028,7 +1050,21 @@ void main() {
           'అమ్మా',
         );
         await tester.pumpAndSettle();
+        // Closing asks first, and keeps what was typed when told to.
         await tester.tap(find.byTooltip(l10n.reviewSuggestDiscard));
+        await tester.pumpAndSettle();
+        expect(find.text(l10n.reviewSuggestDiscardTitle), findsOneWidget);
+        await tester.tap(find.text(l10n.reviewSuggestKeepEditing));
+        await tester.pumpAndSettle();
+        expect(find.byType(SuggestSheet), findsOneWidget);
+        expect(find.text('అమ్మా'), findsOneWidget);
+        // So does the system's back.
+        await tester.binding.handlePopRoute();
+        await tester.pumpAndSettle();
+        expect(find.text(l10n.reviewSuggestDiscardTitle), findsOneWidget);
+        await tester.tap(
+          find.widgetWithText(TextButton, l10n.reviewSuggestDiscard),
+        );
         await tester.pumpAndSettle();
         expect(find.byType(SuggestSheet), findsNothing);
         final saved = savedOn(state);
@@ -1036,6 +1072,40 @@ void main() {
         expect(saved.single.text, 'mum');
       }
     });
+  });
+
+  testWidgets('the grey tick says why, and a reason alone is asked about '
+      'before it is lost', (tester) async {
+    await openSheet(tester);
+    final l10n = l10nOf(tester);
+    expect(find.text(l10n.reviewSuggestUnchanged), findsOneWidget);
+    await pencil(tester, l10n.reviewPartMeaning);
+    await tester.enterText(
+      find.byKey(SuggestSheet.whyKey(CardPart.meaning)),
+      'Nobody says this',
+    );
+    await tester.pumpAndSettle();
+    expect(find.text(l10n.reviewSuggestWhyAlone), findsOneWidget);
+    await tester.tap(find.byTooltip(l10n.reviewSuggestDiscard));
+    await tester.pumpAndSettle();
+    expect(find.text(l10n.reviewSuggestDiscardTitle), findsOneWidget);
+    await tester.tap(find.text(l10n.reviewSuggestKeepEditing));
+    await tester.pumpAndSettle();
+    await tester.enterText(
+      find.byKey(SuggestSheet.textKey(CardPart.meaning)),
+      'mum',
+    );
+    await tester.pumpAndSettle();
+    expect(find.byKey(SuggestSheet.missingKey), findsNothing);
+  });
+
+  testWidgets('untouched, Suggest a change closes without asking', (
+    tester,
+  ) async {
+    await openSheet(tester);
+    await tester.tap(find.byTooltip(l10nOf(tester).reviewSuggestDiscard));
+    await tester.pumpAndSettle();
+    expect(find.byType(SuggestSheet), findsNothing);
   });
 
   group('where a card belongs', () {
@@ -1464,6 +1534,21 @@ void main() {
   });
 
   group('what waits', () {
+    testWidgets('Reviews to send counts a review as soon as it is made', (
+      tester,
+    ) async {
+      useTallPhone(tester);
+      final state = await reviewer();
+      await pumpScreen(tester, const WaitingForReviewPage(), state: state);
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.reviewUnsentNone), findsOneWidget);
+      final words = state.deckById(wordsDeck)!;
+      state.reviewing.markRight(words, words.cards.last);
+      await tester.pumpAndSettle();
+      expect(find.text(l10n.reviewUnsentNone), findsNothing);
+      expect(find.text(l10n.reviewUnsentCount(1, 1)), findsOneWidget);
+    });
+
     group('what waits in a language', () {
       test('what waits per language, fewer as the reviewer checks', () async {
         final state = await reviewer();
