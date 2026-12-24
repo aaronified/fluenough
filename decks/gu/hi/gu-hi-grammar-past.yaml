@@ -1,0 +1,15 @@
+schema: 1
+id: "gu-hi-grammar-past"
+kind: "layer"
+core: "gu-grammar-past"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  slot_name: "पुरुष और लिंग"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "javun": "जाना"
+    "aavvun": "आना"
+    "uuthvun": "उठना"
+    "besvun": "बैठना"

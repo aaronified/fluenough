@@ -1,0 +1,16 @@
+schema: 1
+id: "gu-hi-grammar-past-more"
+kind: "layer"
+core: "gu-grammar-past-more"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "khaavun": "खाना"
+    "piivun": "पीना"
+    "karvun": "करना"
+    "jovun": "देखना"
+    "aapvun": "देना"
+    "vaanchvun": "पढ़ना"

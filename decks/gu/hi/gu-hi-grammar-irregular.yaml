@@ -1,0 +1,19 @@
+schema: 1
+id: "gu-hi-grammar-irregular"
+kind: "layer"
+core: "gu-grammar-irregular"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "javun": "जाना"
+    "karvun": "करना"
+    "levun": "लेना"
+    "devun": "देना"
+    "khaavun": "खाना"
+    "piivun": "पीना"
+    "besvun": "बैठना"
+    "suuvun": "सोना; लेटना"

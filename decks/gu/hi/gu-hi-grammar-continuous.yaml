@@ -1,0 +1,21 @@
+schema: 1
+id: "gu-hi-grammar-continuous"
+kind: "layer"
+core: "gu-grammar-continuous"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वर्तमान: मैं करता हूँ, मैं कर रहा हूँ"
+description: "गुजराती का वर्तमान 'मैं जाता हूँ' और 'मैं जा रहा हूँ' दोनों का काम करता है: क्रिया, फिर છું (chum̐), છે (che) या છો (cho)। 'ठीक अभी' के लिए -ઈ રહ્યો છું (-i rahyo chum̐)। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "वर्तमान"
+  slot_name: "पुरुष"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "karvun": "करना"
+    "javun": "जाना"
+    "aavvun": "आना"
+    "khaavun": "खाना"
+    "rahevun": "रहना; ठहरना"
+    "karii-rahyo": "कर रहा होना, पुरुष के लिए"
+  notes: "मूल, पुरुष का प्रत्यय, फिर 'होना' का वर्तमान: હું કરું છું (hum̐ karum̐ chum̐), તું કરે છે (tum̐ kare che), અમે કરીએ છીએ (ame karie chie), તમે કરો છો (tame karo cho)। यही रूप 'मैं करता हूँ' भी है और 'मैं कर रहा हूँ' भी। 'ठीक अभी' पर ज़ोर देने के लिए मूल में -ઈ (-i) लगाकर રહ્યો (पुरुष), રહી (महिला) या રહ્યું (a thing) जोड़िए: હું કરી રહ્યો છું (hum̐ kari rahyo chum̐)।"

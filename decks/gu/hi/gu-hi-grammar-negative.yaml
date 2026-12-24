@@ -1,0 +1,16 @@
+schema: 1
+id: "gu-hi-grammar-negative"
+kind: "layer"
+core: "gu-grammar-negative"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "karvun": "करना"
+    "javun": "जाना"
+    "aavvun": "आना"
+    "khaavun": "खाना"
+    "bolvun": "बोलना"

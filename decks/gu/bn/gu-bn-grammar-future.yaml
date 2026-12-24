@@ -1,0 +1,15 @@
+schema: 1
+id: "gu-bn-grammar-future"
+kind: "layer"
+core: "gu-grammar-future"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  slot_name: "পুরুষ (আমি, তুমি, ও)"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "karvun": "করা"
+    "javun": "যাওয়া"
+    "aavvun": "আসা"
+    "khaavun": "খাওয়া"

@@ -1,0 +1,16 @@
+schema: 1
+id: "gu-bn-grammar-past-more"
+kind: "layer"
+core: "gu-grammar-past-more"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "khaavun": "খাওয়া"
+    "piivun": "পান করা; খাওয়া (জল, চা)"
+    "karvun": "করা"
+    "jovun": "দেখা"
+    "aapvun": "দেওয়া"
+    "vaanchvun": "পড়া"

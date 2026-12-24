@@ -1,0 +1,23 @@
+schema: 1
+id: "gu-bn-grammar-adjectives"
+kind: "layer"
+core: "gu-grammar-adjectives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বিশেষণ: লিঙ্গ আর বচন"
+description: "-ઓ (-o) দেওয়া বিশেষণ তিন লিঙ্গেই বিশেষ্যের সঙ্গে মেলে; বাকিগুলো কখনও বদলায় না। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "বিশেষণের মিল"
+  slot_name: "মিল"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "saaro": "ভালো"
+    "moto": "বড়"
+    "naano": "ছোট"
+    "navo": "নতুন"
+    "juuno": "পুরোনো (জিনিস)"
+    "thando": "ঠান্ডা"
+    "kaalo": "কালো"
+    "liilo": "সবুজ"
+  notes: "-ઓ (-o) দেওয়া বিশেষণ বিশেষ্যের সঙ্গে মেলে: સારો છોકરો (sāro chokro), સારી છોકરી (sāri chokri), સારું ઘર (sārum̐ ghar), સારા છોકરા (sārā chokrā), સારાં કેળાં (sārām̐ keḷām̐)। বিভক্তির আগে পুংলিঙ্গ বা ক্লীবলিঙ্গ বিশেষণে -આ (-ā) বসে: સારા છોકરાને (sārā chokrāne)। বাকি বিশেষণ একই থাকে: ગરમ ચા (garam cā), ગરમ દૂધ (garam dudh); સુંદર (sundar), ખરાબ (kharāb), લાલ (lāl)। স্ত্রীলিঙ্গ বহুবচনেও -ઈ (-i) থাকে: સારી છોકરીઓ (sāri chokrio)।"
