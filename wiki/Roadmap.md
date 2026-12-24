@@ -256,6 +256,12 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2497](https://github.com/aaronified/fluenough/issues/2497) A deck file checked as "3 cards, no problems" is added with 2 cards
 - [#2498](https://github.com/aaronified/fluenough/issues/2498) Web: "Your decks" opens with a refusal and mentions a starter package that is not on the page
 - [#2499](https://github.com/aaronified/fluenough/issues/2499) Tapping a seventh situation does nothing and gives no reason on screen
+- [#2500](https://github.com/aaronified/fluenough/issues/2500) Situations that only need a language say "Not in this version yet"
+- [#2502](https://github.com/aaronified/fluenough/issues/2502) One card can be sent as both "Looks right" and "Meaning wrong"
+- [#2503](https://github.com/aaronified/fluenough/issues/2503) "Suggest a change" throws away typed text when closed, without asking
+- [#2504](https://github.com/aaronified/fluenough/issues/2504) "Reviews to send" shows an old count until the page is reopened
+- [#2505](https://github.com/aaronified/fluenough/issues/2505) "All good" is grey during a card review with no explanation
+- [#2506](https://github.com/aaronified/fluenough/issues/2506) "Skip for today" skips only one question
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -286,6 +292,7 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2480](https://github.com/aaronified/fluenough/issues/2480) Letter cards are worded as if letters were words
 - [#2491](https://github.com/aaronified/fluenough/issues/2491) The pairs of percentages on the mastery chart are not explained
 - [#2496](https://github.com/aaronified/fluenough/issues/2496) Backups made on the same day cannot be told apart
+- [#2501](https://github.com/aaronified/fluenough/issues/2501) The "Offline" tick beside Situations looks like a connection problem
 - [#25](https://github.com/aaronified/fluenough/issues/25) F-Droid metadata and submission
 - [#30](https://github.com/aaronified/fluenough/issues/30) Script decks: document their conventions; positional forms for Arabic-script languages
 - [#99](https://github.com/aaronified/fluenough/issues/99) Culture decks: beyond the basics (tracking)
@@ -351,8 +358,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#357](https://github.com/aaronified/fluenough/issues/357) New course: Portuguese
 - [#360](https://github.com/aaronified/fluenough/issues/360) New course: Catalan
 - [#362](https://github.com/aaronified/fluenough/issues/362) New course: Swedish
-- [#362](https://github.com/aaronified/fluenough/issues/362) New course: Swedish
-- [#363](https://github.com/aaronified/fluenough/issues/363) New course: Norwegian
 - [#363](https://github.com/aaronified/fluenough/issues/363) New course: Norwegian
 - [#364](https://github.com/aaronified/fluenough/issues/364) New course: Yiddish
 - [#367](https://github.com/aaronified/fluenough/issues/367) New course: Serbian/Croatian
