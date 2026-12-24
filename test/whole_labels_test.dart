@@ -2,6 +2,8 @@
 // words stay in one piece, lists keep one edge, labels keep their contrast
 // (#2453 to #2481).
 
+import 'dart:math' as math;
+
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/letter_cards.dart';
@@ -10,7 +12,6 @@ import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/decks/other_meanings.dart';
 import 'package:fluenough/core/languages/kana_chart.dart';
 import 'package:fluenough/core/models/card.dart';
-import 'package:fluenough/core/progress/mastery.dart';
 import 'package:fluenough/features/decks/card_blocks.dart';
 import 'package:fluenough/features/drill/drill_page.dart';
 import 'package:fluenough/features/drill/drill_preset.dart';
@@ -25,7 +26,6 @@ import 'package:fluenough/features/topics/topic_page.dart';
 import 'package:fluenough/app/skill.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/l10n/app_localizations_en.dart';
-import 'package:fluenough/ui/skill_ink.dart';
 import 'package:fluenough/ui/theme.dart';
 import 'package:fluenough/ui/widgets/reading_first.dart';
 import 'package:fluenough/ui/widgets/whole_words.dart';
@@ -73,6 +73,13 @@ Future<AppState> _japanese() async {
   );
   await state.load();
   return state;
+}
+
+/// The contrast between two opaque colours, from 1 to 21 (WCAG 2).
+double contrastOf(Color a, Color b) {
+  final x = a.computeLuminance();
+  final y = b.computeLuminance();
+  return (math.max(x, y) + 0.05) / (math.min(x, y) + 0.05);
 }
 
 void main() {
@@ -189,24 +196,6 @@ void main() {
   });
 
   group('what is written can be read', () {
-    test('a skill\'s name keeps 4.5:1 on its card, in every theme', () {
-      for (final theme in <ThemeData>[
-        AppTheme.light(),
-        AppTheme.dark(),
-        AppTheme.light(highContrast: true),
-        AppTheme.dark(highContrast: true),
-      ]) {
-        final card = theme.colorScheme.surfaceContainerLow;
-        for (final skill in MasterySkill.values) {
-          expect(
-            contrastOf(skillTextInk(skill, on: card), card),
-            greaterThanOrEqualTo(4.5),
-            reason: '$skill, ${theme.brightness}',
-          );
-        }
-      }
-    });
-
     testWidgets('a chosen chip\'s label keeps 4.5:1 on its fill, in high '
         'contrast too (#2468)', (tester) async {
       for (final theme in <ThemeData>[

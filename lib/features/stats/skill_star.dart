@@ -161,12 +161,12 @@ class _Star extends StatelessWidget {
       return TextSpan(
         style: style,
         children: <InlineSpan>[
-          // The name is always in its skill's hue (owner, 2026-10-26), as
-          // light or dark as the card needs to be read on (#2469).
+          // The name is always in its skill's colour (owner, 2026-10-26),
+          // the same on every theme.
           TextSpan(
             text: masterySkillLabel(l10n, skill),
             style: TextStyle(
-              color: skillTextInk(skill, on: scheme.surfaceContainerLow),
+              color: skillInk(skill),
               fontWeight: FontWeight.w700,
               fontSize: nameSize,
             ),

@@ -81,7 +81,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Words are never broken in the middle.** A long word is drawn a little smaller instead of being split over two lines, on cards, in lists, on buttons and in headings.
 - **Long questions fit.** A phrase or a sentence is set smaller than a word, so the question and its answers stay on the screen with large text.
 - **See the right answer after a mistake.** The marked answers come back into view when you are wrong, and the arrows no longer cover the card.
-- **Progress is easier to read with large text.** Titles, hours and dates wrap instead of shrinking, chart dates no longer overlap, and the names on the skill star stand out more.
+- **Progress is easier to read with large text.** Titles, hours and dates wrap instead of shrinking, and chart dates no longer overlap.
 - **Letters are taught as letters.** A new letter is the largest thing on its card, is called a letter, and Today counts letters apart from words.
 - **Kana charts have the five vowel columns.** Each letter shows its sound under it, with gaps where a sound does not exist.
 - **Examples keep their reading.** After you answer, an example shows how it is read for as long as the word does.
