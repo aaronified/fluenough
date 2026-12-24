@@ -8,359 +8,471 @@ language: "kn"
 license: "CC-BY-SA-4.0"
 eras:
   - id: "old-kannada"
-    name: { en: "Old Kannada period" }
+    name: { en: "Old Kannada period", hi: "पुरानी कन्नड़ का काल", bn: "পুরোনো কন্নড়ের যুগ" }
     from: 850
     to: 1000
   - id: "western-chalukya"
-    name: { en: "Western Chalukya and Hoysala period" }
+    name: { en: "Western Chalukya and Hoysala period", hi: "पश्चिमी चालुक्य और होयसल काल", bn: "পশ্চিম চালুক্য আর হোয়সল যুগ" }
     from: 1000
     to: 1300
   - id: "vijayanagara"
-    name: { en: "Vijayanagara period" }
+    name: { en: "Vijayanagara period", hi: "विजयनगर काल", bn: "বিজয়নগর যুগ" }
     from: 1336
     to: 1646
   - id: "colonial"
-    name: { en: "Colonial period" }
+    name: { en: "Colonial period", hi: "औपनिवेशिक काल", bn: "ঔপনিবেশিক যুগ" }
     from: 1800
     to: 1947
   - id: "modern"
-    name: { en: "Modern period" }
+    name: { en: "Modern period", hi: "आधुनिक काल", bn: "আধুনিক যুগ" }
     from: 1900
     to: 2026
 creators:
   - id: "kn-pampa"
     name:
       en: { text: "Pampa" }
+      hi: { text: "पंप", reading: "pamp" }
+      bn: { text: "পম্প", reading: "pompo" }
     born: 902
     died: 955
     era: "old-kannada"
     bio:
       en: "Pampa was a Kannada poet of the Old Kannada period. He is known for the champu epic Vikramarjuna Vijaya, also called Pampa Bharata."
+      hi: "पंप पुरानी कन्नड़ के काल के कवि थे। वे चंपू महाकाव्य विक्रमार्जुन विजय के लिए जाने जाते हैं, जिसे पंप भारत भी कहते हैं।"
+      bn: "পম্প ছিলেন পুরোনো কন্নড় যুগের কবি। চম্পূ মহাকাব্য বিক্রমার্জুন বিজয়-এর জন্য তিনি পরিচিত, যাকে পম্প ভারতও বলে।"
     legacy:
-      text: { en: "His works served as the model for all future champu works in Kannada." }
+      text: { en: "His works served as the model for all future champu works in Kannada.", hi: "उनकी रचनाएँ कन्नड़ के आगे के सारे चंपू साहित्य का नमूना बनीं।", bn: "তাঁর রচনাই পরের সব কন্নড় চম্পূ রচনার আদর্শ হয়েছিল।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says his works served as the model for all future champu works in Kannada." }, source: { url: "https://en.wikipedia.org/wiki/Adikavi_Pampa", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says his works served as the model for all future champu works in Kannada.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उनकी रचनाएँ कन्नड़ के आगे के सारे चंपू साहित्य का नमूना बनीं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তাঁর রচনাই পরের সব কন্নড় চম্পূ রচনার আদর্শ হয়েছিল।" }, source: { url: "https://en.wikipedia.org/wiki/Adikavi_Pampa", accessed: "2026-11-16" } }
   - id: "kn-basavanna"
     name:
       en: { text: "Basavanna" }
+      hi: { text: "बसवण्णा", reading: "basvaṇṇā" }
+      bn: { text: "বসবন্না", reading: "bośbonnā" }
     born: 1131
     died: 1196
     era: "western-chalukya"
     bio:
       en: "Basavanna was a twelfth-century poet, philosopher and chief minister. He taught devotion to Shiva in vachanas, short poems in plain Kannada."
+      hi: "बसवण्णा बारहवीं सदी के कवि, दार्शनिक और मुख्यमंत्री थे। उन्होंने वचनों में, यानी सादी कन्नड़ की छोटी कविताओं में, शिव की भक्ति सिखाई।"
+      bn: "বসবন্না ছিলেন দ্বাদশ শতকের কবি, দার্শনিক আর প্রধান মন্ত্রী। বচনে, মানে সহজ কন্নড়ের ছোট কবিতায়, তিনি শিবভক্তি শেখাতেন।"
     legacy:
-      text: { en: "He rejected gender or social discrimination, superstitions and rituals." }
+      text: { en: "He rejected gender or social discrimination, superstitions and rituals.", hi: "उन्होंने लिंग और समाज के भेदभाव, अंधविश्वास और कर्मकांड को ठुकराया।", bn: "লিঙ্গ আর সমাজের ভেদাভেদ, কুসংস্কার আর আচার-অনুষ্ঠান তিনি মানেননি।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he spread social awareness through his vachanas and rejected gender or social discrimination, superstitions and rituals." }, source: { url: "https://en.wikipedia.org/wiki/Basava", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he spread social awareness through his vachanas and rejected gender or social discrimination, superstitions and rituals.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उन्होंने अपने वचनों से समाज को जगाया और लिंग और समाज के भेदभाव, अंधविश्वास और कर्मकांड को ठुकराया।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তিনি বচনের মাধ্যমে সমাজকে সচেতন করেছেন, আর লিঙ্গ আর সমাজের ভেদাভেদ, কুসংস্কার আর আচার-অনুষ্ঠান মানেননি।" }, source: { url: "https://en.wikipedia.org/wiki/Basava", accessed: "2026-11-16" } }
   - id: "kn-akka-mahadevi"
     name:
       en: { text: "Akka Mahadevi" }
+      hi: { text: "अक्का महादेवी", reading: "akkā mahādēvī" }
+      bn: { text: "অক্কা মহাদেবী", reading: "okkā mohādebi" }
     born: { year: 1130, circa: true }
     died: { year: 1160, circa: true }
     era: "western-chalukya"
     bio:
       en: "Akka Mahadevi was a twelfth-century Kannada poet and devotee of Shiva. She wrote vachanas that she signed with the name of her lord, Chennamallikarjuna."
+      hi: "अक्का महादेवी बारहवीं सदी की कन्नड़ कवयित्री और शिव की भक्त थीं। वे अपने वचनों में अपने स्वामी चेन्नमल्लिकार्जुन के नाम की छाप लगाती थीं।"
+      bn: "অক্কা মহাদেবী ছিলেন দ্বাদশ শতকের কন্নড় কবি আর শিবভক্ত। বচনে তিনি তাঁর প্রভু চেন্নমল্লিকার্জুনের নামে ভণিতা দিতেন।"
     legacy:
-      text: { en: "Modern scholars see her as a prominent figure in the field of women's freedom." }
+      text: { en: "Modern scholars see her as a prominent figure in the field of women's freedom.", hi: "आज के विद्वान उन्हें स्त्रियों की आज़ादी के क्षेत्र की बड़ी हस्ती मानते हैं।", bn: "আজকের পণ্ডিতেরা নারীর স্বাধীনতার ক্ষেত্রে তাঁকে বড় ব্যক্তিত্ব বলে মানেন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says modern scholars consider her a prominent figure in the field of female emancipation." }, source: { url: "https://en.wikipedia.org/wiki/Akka_Mahadevi", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says modern scholars consider her a prominent figure in the field of female emancipation.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि आज के विद्वान उन्हें स्त्री-मुक्ति के क्षेत्र की बड़ी हस्ती मानते हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে আজকের পণ্ডিতেরা নারীমুক্তির ক্ষেত্রে তাঁকে বড় ব্যক্তিত্ব বলে মানেন।" }, source: { url: "https://en.wikipedia.org/wiki/Akka_Mahadevi", accessed: "2026-11-16" } }
   - id: "kn-purandara-dasa"
     name:
       en: { text: "Purandara Dasa" }
+      hi: { text: "पुरंदर दास", reading: "purandar dās" }
+      bn: { text: "পুরন্দর দাস", reading: "purondor dāś" }
     born: { year: 1470, circa: true }
     died: 1564
     era: "vijayanagara"
     bio:
       en: "Purandara Dasa was a composer, singer and Haridasa poet from present-day Karnataka. He followed the Dvaita philosophy of Madhvacharya."
+      hi: "पुरंदर दास आज के कर्नाटक के रचनाकार, गायक और हरिदास कवि थे। वे मध्वाचार्य के द्वैत दर्शन को मानते थे।"
+      bn: "পুরন্দর দাস ছিলেন আজকের কর্ণাটকের সুরকার, গায়ক আর হরিদাস কবি। তিনি মধ্বাচার্যের দ্বৈত দর্শন মানতেন।"
     legacy:
-      text: { en: "He is counted among the chief founders of modern Carnatic music." }
+      text: { en: "He is counted among the chief founders of modern Carnatic music.", hi: "वे आधुनिक कर्नाटक संगीत के मुख्य संस्थापकों में गिने जाते हैं।", bn: "আধুনিক কর্ণাটকি সংগীতের প্রধান প্রতিষ্ঠাতাদের একজন বলে তাঁকে ধরা হয়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article calls him one of the chief founding proponents that shaped modern Carnatic music." }, source: { url: "https://en.wikipedia.org/wiki/Purandara_Dasa", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls him one of the chief founding proponents that shaped modern Carnatic music.", hi: "अंग्रेज़ी विकिपीडिया का लेख उन्हें आधुनिक कर्नाटक संगीत को रूप देने वाले मुख्य संस्थापकों में से एक बताता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁকে আধুনিক কর্ণাটকি সংগীত গড়ে তোলা প্রধান প্রতিষ্ঠাতাদের একজন বলে।" }, source: { url: "https://en.wikipedia.org/wiki/Purandara_Dasa", accessed: "2026-11-16" } }
   - id: "kn-kanaka-dasa"
     name:
       en: { text: "Kanaka Dasa" }
+      hi: { text: "कनक दास", reading: "kanak dās" }
+      bn: { text: "কনক দাস", reading: "konok dāś" }
     born: { year: 1509, circa: true }
     died: 1606
     era: "vijayanagara"
     bio:
       en: "Kanaka Dasa was a Haridasa saint, poet and composer from present-day Karnataka. He was a disciple of Vyasatirtha."
+      hi: "कनक दास आज के कर्नाटक के हरिदास संत, कवि और रचनाकार थे। वे व्यासतीर्थ के शिष्य थे।"
+      bn: "কনক দাস ছিলেন আজকের কর্ণাটকের হরিদাস সাধক, কবি আর সুরকার। তিনি ব্যাসতীর্থের শিষ্য ছিলেন।"
     legacy:
-      text: { en: "He was a poet, a reformer and a composer of Carnatic music." }
+      text: { en: "He was a poet, a reformer and a composer of Carnatic music.", hi: "वे कवि, सुधारक और कर्नाटक संगीत के रचनाकार थे।", bn: "তিনি ছিলেন কবি, সংস্কারক আর কর্ণাটকি সংগীতের সুরকার।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article calls him a Haridasa saint, poet, reformer and composer of Carnatic music." }, source: { url: "https://en.wikipedia.org/wiki/Kanaka_Dasa", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls him a Haridasa saint, poet, reformer and composer of Carnatic music.", hi: "अंग्रेज़ी विकिपीडिया का लेख उन्हें हरिदास संत, कवि, सुधारक और कर्नाटक संगीत का रचनाकार बताता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁকে হরিদাস সাধক, কবি, সংস্কারক আর কর্ণাটকি সংগীতের সুরকার বলে।" }, source: { url: "https://en.wikipedia.org/wiki/Kanaka_Dasa", accessed: "2026-11-16" } }
   - id: "kn-shishunala-sharifa"
     name:
       en: { text: "Shishunala Sharifa" }
+      hi: { text: "शिशुनाळ शरीफ़", reading: "śiśunāḷ śarīf" }
+      bn: { text: "শিশুনাল শরীফ", reading: "śiśunāl śoriph" }
     born: 1819
     died: 1889
     era: "colonial"
     bio:
       en: "Shishunala Sharifa was a saint, social reformer and poet from the Haveri district of Karnataka. His songs are known across Karnataka."
+      hi: "शिशुनाळ शरीफ़ कर्नाटक के हावेरी ज़िले के संत, समाज सुधारक और कवि थे। उनके गीत पूरे कर्नाटक में जाने जाते हैं।"
+      bn: "শিশুনাল শরীফ ছিলেন কর্ণাটকের হাবেরী জেলার সাধক, সমাজ সংস্কারক আর কবি। তাঁর গান গোটা কর্ণাটকে চেনা।"
     legacy:
-      text: { en: "He was a saint, a social reformer and a poet." }
+      text: { en: "He was a saint, a social reformer and a poet.", hi: "वे संत, समाज सुधारक और कवि थे।", bn: "তিনি ছিলেন সাধক, সমাজ সংস্কারক আর কবি।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article calls him an Indian saint, social reformer, philosopher and poet." }, source: { url: "https://en.wikipedia.org/wiki/Shishunala_Sharif", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls him an Indian saint, social reformer, philosopher and poet.", hi: "अंग्रेज़ी विकिपीडिया का लेख उन्हें भारतीय संत, समाज सुधारक, दार्शनिक और कवि बताता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁকে ভারতীয় সাধক, সমাজ সংস্কারক, দার্শনিক আর কবি বলে।" }, source: { url: "https://en.wikipedia.org/wiki/Shishunala_Sharif", accessed: "2026-11-16" } }
   - id: "kn-muddana"
     name:
       en: { text: "Muddana" }
+      hi: { text: "मुद्दण", reading: "muddaṇ" }
+      bn: { text: "মুদ্দণ", reading: "muddon" }
     born: 1870
     died: 1901
     era: "colonial"
     bio:
       en: "Muddana, full name Nandalike Lakshminaranappa, was a Kannada writer and Yakshagana poet. He died at the age of 31."
+      hi: "मुद्दण, पूरा नाम नंदळिके लक्ष्मीनारणप्पा, कन्नड़ लेखक और यक्षगान कवि थे। 31 साल की उम्र में उनका निधन हुआ।"
+      bn: "মুদ্দণ, পুরো নাম নন্দলিকে লক্ষ্মীনারণপ্পা, ছিলেন কন্নড় লেখক আর যক্ষগান কবি। 31 বছর বয়সে তিনি মারা যান।"
     legacy:
-      text: { en: "His works have been used extensively in Kannada school and college books." }
+      text: { en: "His works have been used extensively in Kannada school and college books.", hi: "उनकी रचनाएँ कन्नड़ की स्कूल और कॉलेज की किताबों में ख़ूब ली गई हैं।", bn: "কন্নড় স্কুল-কলেজের বইয়ে তাঁর রচনা প্রচুর ব্যবহার হয়েছে।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says his literary works have been used extensively in Kannada literary educational books." }, source: { url: "https://en.wikipedia.org/wiki/Muddana", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says his literary works have been used extensively in Kannada literary educational books.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उनकी साहित्यिक रचनाएँ कन्नड़ साहित्य की पाठ्यपुस्तकों में ख़ूब ली गई हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তাঁর সাহিত্যকর্ম কন্নড় সাহিত্যের পাঠ্যবইয়ে প্রচুর ব্যবহার হয়েছে।" }, source: { url: "https://en.wikipedia.org/wiki/Muddana", accessed: "2026-11-16" } }
   - id: "kn-panje-mangesh-rao"
     name:
       en: { text: "Panje Mangesh Rao" }
+      hi: { text: "पंजे मंगेश राव", reading: "pañjē maṅgēś rāv" }
+      bn: { text: "পঞ্জে মঙ্গেশ রাও", reading: "poñye moṅgeś rāo" }
     born: 1874
     died: 1937
     era: "colonial"
     bio:
       en: "Panje Mangesh Rao was a Kannada writer, poet and headmaster. He was born in Bantwal."
+      hi: "पंजे मंगेश राव कन्नड़ लेखक, कवि और हेडमास्टर थे। उनका जन्म बंट्वाल में हुआ था।"
+      bn: "পঞ্জে মঙ্গেশ রাও ছিলেন কন্নড় লেখক, কবি আর প্রধান শিক্ষক। তাঁর জন্ম বান্টওয়ালে।"
     legacy:
-      text: { en: "He is credited with creating Navodaya literature in Kannada." }
+      text: { en: "He is credited with creating Navodaya literature in Kannada.", hi: "कन्नड़ में नवोदय साहित्य की शुरुआत का श्रेय उन्हें दिया जाता है।", bn: "কন্নড়ে নবোদয় সাহিত্য শুরু করার কৃতিত্ব তাঁকে দেওয়া হয়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he is credited with the creation of Navodaya literature in Kannada." }, source: { url: "https://en.wikipedia.org/wiki/Panje_Mangesh_Rao", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he is credited with the creation of Navodaya literature in Kannada.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि कन्नड़ में नवोदय साहित्य की शुरुआत का श्रेय उन्हें दिया जाता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে কন্নড়ে নবোদয় সাহিত্য শুরু করার কৃতিত্ব তাঁকে দেওয়া হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Panje_Mangesh_Rao", accessed: "2026-11-16" } }
   - id: "kn-kumara-vyasa"
     name:
       en: { text: "Kumara Vyasa" }
+      hi: { text: "कुमार व्यास", reading: "kumār vyās" }
+      bn: { text: "কুমার ব্যাস", reading: "kumār byāś" }
     born: { year: 1419, circa: true }
     died: { year: 1446, circa: true }
     era: "vijayanagara"
     bio:
       en: "Kumara Vyasa, the pen name of Narayanappa, was an early fifteenth-century Kannada poet. He is best known for his Kannada retelling of the Mahabharata."
+      hi: "कुमार व्यास, जो नारणप्पा का उपनाम था, पंद्रहवीं सदी के शुरू के कन्नड़ कवि थे। वे कन्नड़ में महाभारत कहने के लिए सबसे ज़्यादा जाने जाते हैं।"
+      bn: "কুমার ব্যাস, নারণপ্পার ছদ্মনাম, ছিলেন পঞ্চদশ শতকের গোড়ার কন্নড় কবি। কন্নড়ে মহাভারত নতুন করে বলার জন্যই তিনি সবচেয়ে পরিচিত।"
     legacy:
-      text: { en: "His Kannada retelling of the Mahabharata is his best-known work." }
+      text: { en: "His Kannada retelling of the Mahabharata is his best-known work.", hi: "कन्नड़ में कहा गया उनका महाभारत उनकी सबसे मशहूर रचना है।", bn: "কন্নড়ে বলা তাঁর মহাভারতই তাঁর সবচেয়ে চেনা রচনা।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article calls his Kannada retelling of the Mahabharata his best-known work." }, source: { url: "https://en.wikipedia.org/wiki/Kumara_Vyasa", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls his Kannada retelling of the Mahabharata his best-known work.", hi: "अंग्रेज़ी विकिपीडिया का लेख उनके कन्नड़ महाभारत को उनकी सबसे मशहूर रचना बताता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁর কন্নড় মহাভারতকে তাঁর সবচেয়ে চেনা রচনা বলে।" }, source: { url: "https://en.wikipedia.org/wiki/Kumara_Vyasa", accessed: "2026-11-15" } }
   - id: "kn-b-r-panthulu"
     name:
       en: { text: "B. R. Panthulu" }
+      hi: { text: "बी. आर. पंतुलु", reading: "bī. ār. pantulu" }
+      bn: { text: "বি. আর. পন্তুলু", reading: "bi. ār. pontulu" }
     born: 1910
     died: 1974
     era: "modern"
     bio:
       en: "B. R. Panthulu was an Indian filmmaker who directed, produced and acted in films in Tamil, Kannada, Telugu and Hindi cinema."
+      hi: "बी. आर. पंतुलु भारतीय फ़िल्मकार थे, जिन्होंने तमिल, कन्नड़, तेलुगु और हिंदी सिनेमा में निर्देशन, निर्माण और अभिनय किया।"
+      bn: "বি. আর. পন্তুলু ছিলেন ভারতীয় চলচ্চিত্রকার, তামিল, কন্নড়, তেলুগু আর হিন্দি সিনেমায় পরিচালনা, প্রযোজনা আর অভিনয় করেছেন।"
     legacy:
-      text: { en: "He is best known for the films Karnan and Veerapandiya Kattabomman." }
+      text: { en: "He is best known for the films Karnan and Veerapandiya Kattabomman.", hi: "वे कर्णन और वीरपांडिय कट्टबोम्मन फ़िल्मों के लिए सबसे ज़्यादा जाने जाते हैं।", bn: "কর্ণন আর বীরপান্ডিয়া কট্টবোম্মন ছবি দুটোর জন্য তিনি সবচেয়ে পরিচিত।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article names Karnan and Veerapandiya Kattabomman as his best-known films." }, source: { url: "https://en.wikipedia.org/wiki/B._R._Panthulu", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article names Karnan and Veerapandiya Kattabomman as his best-known films.", hi: "अंग्रेज़ी विकिपीडिया का लेख कर्णन और वीरपांडिय कट्टबोम्मन को उनकी सबसे मशहूर फ़िल्में बताता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ কর্ণন আর বীরপান্ডিয়া কট্টবোম্মনকে তাঁর সবচেয়ে চেনা ছবি বলে।" }, source: { url: "https://en.wikipedia.org/wiki/B._R._Panthulu", accessed: "2026-11-15" } }
   - id: "kn-pattabhirama-reddy"
     name:
       en: { text: "Pattabhirama Reddy" }
+      hi: { text: "पट्टाभिराम रेड्डी", reading: "paṭṭābhirām rēḍḍī" }
+      bn: { text: "পট্টাভিরাম রেড্ডি", reading: "poṭṭābhirām reḍḍi" }
     born: 1919
     died: 2006
     era: "modern"
     bio:
       en: "Pattabhirama Reddy, full name Tikkavarapu Pattabhirama Reddy, was an Indian filmmaker, writer and social activist. He broke new ground in Telugu and Kannada cinema and directed the film Samskara."
+      hi: "पट्टाभिराम रेड्डी, पूरा नाम तिक्कवरपु पट्टाभिराम रेड्डी, भारतीय फ़िल्मकार, लेखक और सामाजिक कार्यकर्ता थे। उन्होंने तेलुगु और कन्नड़ सिनेमा में नई राह बनाई और संस्कार फ़िल्म का निर्देशन किया।"
+      bn: "পট্টাভিরাম রেড্ডি, পুরো নাম তিক্কবরপু পট্টাভিরাম রেড্ডি, ছিলেন ভারতীয় চলচ্চিত্রকার, লেখক আর সমাজকর্মী। তেলুগু আর কন্নড় সিনেমায় তিনি নতুন পথ দেখান, আর সংস্কার ছবিটা পরিচালনা করেন।"
     legacy:
-      text: { en: "He is best known for the award-winning film Samskara." }
+      text: { en: "He is best known for the award-winning film Samskara.", hi: "वे पुरस्कार जीतने वाली फ़िल्म संस्कार के लिए सबसे ज़्यादा जाने जाते हैं।", bn: "পুরস্কার পাওয়া ছবি সংস্কার-এর জন্য তিনি সবচেয়ে পরিচিত।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article calls Samskara his best-known film, an award-winning one." }, source: { url: "https://en.wikipedia.org/wiki/Pattabhirama_Reddy", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls Samskara his best-known film, an award-winning one.", hi: "अंग्रेज़ी विकिपीडिया का लेख संस्कार को उनकी सबसे मशहूर फ़िल्म बताता है, जिसे पुरस्कार मिला।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ সংস্কার-কে তাঁর সবচেয়ে চেনা ছবি বলে, যা পুরস্কার পেয়েছে।" }, source: { url: "https://en.wikipedia.org/wiki/Pattabhirama_Reddy", accessed: "2026-11-15" } }
   - id: "kn-u-r-ananthamurthy"
     name:
       en: { text: "U. R. Ananthamurthy" }
+      hi: { text: "यू. आर. अनंतमूर्ति", reading: "yū. ār. anantamūrti" }
+      bn: { text: "ইউ. আর. অনন্তমূর্তি", reading: "iu. ār. onontomurti" }
     born: 1932
     died: 2014
     era: "modern"
     bio:
       en: "U. R. Ananthamurthy, full name Udupi Rajagopalacharya Ananthamurthy, was a Kannada-language novelist, critic and essayist. He was an early figure in the Navya literary movement."
+      hi: "यू. आर. अनंतमूर्ति, पूरा नाम उडुपि राजगोपालाचार्य अनंतमूर्ति, कन्नड़ के उपन्यासकार, आलोचक और निबंधकार थे। वे नव्य साहित्य आंदोलन के शुरुआती लेखकों में थे।"
+      bn: "ইউ. আর. অনন্তমূর্তি, পুরো নাম উডুপি রাজগোপালাচার্য অনন্তমূর্তি, ছিলেন কন্নড় ঔপন্যাসিক, সমালোচক আর প্রাবন্ধিক। নব্য সাহিত্য আন্দোলনের গোড়ার দিকের লেখকদের একজন।"
     legacy:
-      text: { en: "He won the Jnanpith Award in 1994." }
+      text: { en: "He won the Jnanpith Award in 1994.", hi: "उन्हें 1994 में ज्ञानपीठ पुरस्कार मिला।", bn: "1994 সালে তিনি জ্ঞানপীঠ পুরস্কার পান।" }
       items:
-        - { kind: "other", year: 1994, text: { en: "The English Wikipedia article says he won the Jnanpith Award in 1994." }, source: { url: "https://en.wikipedia.org/wiki/U._R._Ananthamurthy", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1994, text: { en: "The English Wikipedia article says he won the Jnanpith Award in 1994.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उन्हें 1994 में ज्ञानपीठ पुरस्कार मिला।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তিনি 1994 সালে জ্ঞানপীঠ পুরস্কার পান।" }, source: { url: "https://en.wikipedia.org/wiki/U._R._Ananthamurthy", accessed: "2026-11-15" } }
   - id: "kn-b-v-karanth"
     name:
       en: { text: "B. V. Karanth" }
+      hi: { text: "बी. वी. कारंत", reading: "bī. vī. kārant" }
+      bn: { text: "বি. ভি. কারন্ত", reading: "bi. bhi. kāronto" }
     born: 1929
     died: 2002
     era: "modern"
     bio:
       en: "B. V. Karanth, full name Babukodi Venkataramana Karanth, was an Indian film director. He directed four feature films and four documentaries, including Vamsha Vriksha."
+      hi: "बी. वी. कारंत, पूरा नाम बाबुकोडि वेंकटरमण कारंत, भारतीय फ़िल्म निर्देशक थे। उन्होंने चार फ़ीचर फ़िल्में और चार डॉक्यूमेंट्री बनाईं, जिनमें वंशवृक्ष भी है।"
+      bn: "বি. ভি. কারন্ত, পুরো নাম বাবুকোডি বেঙ্কটরমণ কারন্ত, ছিলেন ভারতীয় চলচ্চিত্র পরিচালক। তিনি চারটে কাহিনিচিত্র আর চারটে তথ্যচিত্র পরিচালনা করেন, তার মধ্যে বংশবৃক্ষও আছে।"
     legacy:
-      text: { en: "His film Vamsha Vriksha won him the National Film Award for Best Direction in 1971." }
+      text: { en: "His film Vamsha Vriksha won him the National Film Award for Best Direction in 1971.", hi: "वंशवृक्ष के लिए उन्हें 1971 में सर्वश्रेष्ठ निर्देशन का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "বংশবৃক্ষ ছবির জন্য 1971 সালে তিনি সেরা পরিচালনার জাতীয় চলচ্চিত্র পুরস্কার পান।" }
       items:
-        - { kind: "other", year: 1971, text: { en: "The English Wikipedia article says Vamsha Vriksha won him the National Film Award for Best Direction in 1971." }, source: { url: "https://en.wikipedia.org/wiki/B._V._Karanth", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1971, text: { en: "The English Wikipedia article says Vamsha Vriksha won him the National Film Award for Best Direction in 1971.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि वंशवृक्ष के लिए उन्हें 1971 में सर्वश्रेष्ठ निर्देशन का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে বংশবৃক্ষ-এর জন্য 1971 সালে তিনি সেরা পরিচালনার জাতীয় চলচ্চিত্র পুরস্কার পান।" }, source: { url: "https://en.wikipedia.org/wiki/B._V._Karanth", accessed: "2026-11-15" } }
   - id: "kn-girish-karnad"
     name:
       en: { text: "Girish Karnad" }
+      hi: { text: "गिरीश कर्नाड", reading: "girīś karnāḍ" }
+      bn: { text: "গিরিশ কারনাড", reading: "giriś kārnāḍ" }
     born: 1938
     died: 2019
     era: "modern"
     bio:
       en: "Girish Karnad, full name Girish Raghunath Karnad, wrote Kannada plays that used history and mythology to examine contemporary problems. He also directed Kannada and Hindi films."
+      hi: "गिरीश कर्नाड, पूरा नाम गिरीश रघुनाथ कर्नाड, ने कन्नड़ में ऐसे नाटक लिखे जो इतिहास और पौराणिक कथाओं से आज की समस्याओं को परखते हैं। उन्होंने कन्नड़ और हिंदी फ़िल्में भी निर्देशित कीं।"
+      bn: "গিরিশ কারনাড, পুরো নাম গিরিশ রঘুনাথ কারনাড, কন্নড়ে এমন নাটক লিখেছেন যা ইতিহাস আর পুরাণ দিয়ে আজকের সমস্যাকে দেখে। তিনি কন্নড় আর হিন্দি ছবিও পরিচালনা করেছেন।"
     legacy:
-      text: { en: "He directed films such as Vamsha Vriksha and Godhuli, as well as writing Kannada plays." }
+      text: { en: "He directed films such as Vamsha Vriksha and Godhuli, as well as writing Kannada plays.", hi: "कन्नड़ नाटक लिखने के साथ उन्होंने वंशवृक्ष और गोधूलि जैसी फ़िल्में निर्देशित कीं।", bn: "কন্নড় নাটক লেখার পাশাপাশি তিনি বংশবৃক্ষ আর গোধূলির মতো ছবি পরিচালনা করেন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he later directed Kannada and Hindi films such as Vamsha Vriksha and Godhuli." }, source: { url: "https://en.wikipedia.org/wiki/Girish_Karnad", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he later directed Kannada and Hindi films such as Vamsha Vriksha and Godhuli.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि बाद में उन्होंने वंशवृक्ष और गोधूलि जैसी कन्नड़ और हिंदी फ़िल्में निर्देशित कीं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে পরে তিনি বংশবৃক্ষ আর গোধূলির মতো কন্নড় আর হিন্দি ছবি পরিচালনা করেন।" }, source: { url: "https://en.wikipedia.org/wiki/Girish_Karnad", accessed: "2026-11-15" } }
   - id: "kn-s-l-bhyrappa"
     name:
       en: { text: "S. L. Bhyrappa" }
+      hi: { text: "एस. एल. भैरप्पा", reading: "ēs. ēl. bhairappā" }
+      bn: { text: "এস. এল. ভৈরপ্পা", reading: "eś. el. bhoiroppā" }
     born: 1931
     died: 2025
     era: "modern"
     bio:
       en: "S. L. Bhyrappa, full name Santeshivara Lingannaiah Bhyrappa, was a Kannada novelist. Over more than five decades he wrote about twenty-four novels."
+      hi: "एस. एल. भैरप्पा, पूरा नाम संतेशिवर लिंगण्णय्या भैरप्पा, कन्नड़ उपन्यासकार थे। पाँच दशकों से ज़्यादा में उन्होंने क़रीब चौबीस उपन्यास लिखे।"
+      bn: "এস. এল. ভৈরপ্পা, পুরো নাম সন্তেশিবর লিঙ্গন্নইয়া ভৈরপ্পা, ছিলেন কন্নড় ঔপন্যাসিক। পাঁচ দশকের বেশি সময়ে তিনি প্রায় চব্বিশটা উপন্যাস লিখেছেন।"
     legacy:
-      text: { en: "Several of his novels were adapted into films, and his works often sparked public debate." }
+      text: { en: "Several of his novels were adapted into films, and his works often sparked public debate.", hi: "उनके कई उपन्यासों पर फ़िल्में बनीं, और उनकी रचनाओं पर अक्सर लोगों में बहस छिड़ी।", bn: "তাঁর কয়েকটা উপন্যাস থেকে ছবি হয়েছে, আর তাঁর লেখা নিয়ে প্রায়ই তর্ক উঠেছে।" }
       items:
-        - { kind: "adaptation", text: { en: "The English Wikipedia article says several of his novels were adapted into films." }, source: { url: "https://en.wikipedia.org/wiki/S._L._Bhyrappa", accessed: "2026-11-15" } }
+        - { kind: "adaptation", text: { en: "The English Wikipedia article says several of his novels were adapted into films.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उनके कई उपन्यासों पर फ़िल्में बनीं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তাঁর কয়েকটা উপন্যাস থেকে ছবি হয়েছে।" }, source: { url: "https://en.wikipedia.org/wiki/S._L._Bhyrappa", accessed: "2026-11-15" } }
   - id: "kn-s-siddalingaiah"
     name:
       en: { text: "S. Siddalingaiah" }
+      hi: { text: "एस. सिद्धलिंगय्या", reading: "ēs. siddhaliṅgayyā" }
+      bn: { text: "এস. সিদ্ধলিঙ্গইয়া", reading: "eś. śiddholiṅgoiyā" }
     born: 1936
     died: 2015
     era: "modern"
     bio:
       en: "S. Siddalingaiah was an Indian film director, scriptwriter and producer who worked mainly in Kannada cinema. He directed the film Bangarada Manushya."
+      hi: "एस. सिद्धलिंगय्या भारतीय फ़िल्म निर्देशक, पटकथा लेखक और निर्माता थे, जिन्होंने ज़्यादातर कन्नड़ सिनेमा में काम किया। उन्होंने बंगारद मनुष्य फ़िल्म का निर्देशन किया।"
+      bn: "এস. সিদ্ধলিঙ্গইয়া ছিলেন ভারতীয় চলচ্চিত্র পরিচালক, চিত্রনাট্যকার আর প্রযোজক, মূলত কন্নড় সিনেমায় কাজ করেছেন। তিনি বঙ্গারদ মনুষ্য ছবিটা পরিচালনা করেন।"
     legacy:
-      text: { en: "He directed more than twenty films between 1969 and 1999, known for social and rural themes." }
+      text: { en: "He directed more than twenty films between 1969 and 1999, known for social and rural themes.", hi: "उन्होंने 1969 से 1999 के बीच बीस से ज़्यादा फ़िल्में बनाईं, जो सामाजिक और गाँव के विषयों के लिए जानी जाती हैं।", bn: "1969 থেকে 1999 সালের মধ্যে তিনি কুড়িটার বেশি ছবি পরিচালনা করেন, সামাজিক আর গ্রামীণ বিষয়ের জন্য যেগুলো পরিচিত।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he directed over twenty films between 1969 and 1999, known for social and rural themes." }, source: { url: "https://en.wikipedia.org/wiki/S._Siddalingaiah", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he directed over twenty films between 1969 and 1999, known for social and rural themes.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उन्होंने 1969 से 1999 के बीच बीस से ज़्यादा फ़िल्में बनाईं, जो सामाजिक और गाँव के विषयों के लिए जानी जाती हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে 1969 থেকে 1999 সালের মধ্যে তিনি কুড়িটার বেশি ছবি পরিচালনা করেন, সামাজিক আর গ্রামীণ বিষয়ের জন্য যেগুলো পরিচিত।" }, source: { url: "https://en.wikipedia.org/wiki/S._Siddalingaiah", accessed: "2026-11-15" } }
   - id: "kn-k-shivaram-karanth"
     name:
       en: { text: "K. Shivaram Karanth" }
+      hi: { text: "के. शिवराम कारंत", reading: "kē. śivrām kārant" }
+      bn: { text: "কে. শিবরাম কারন্ত", reading: "ke. śibrām kāronto" }
     born: 1902
     died: 1997
     era: "modern"
     bio:
       en: "K. Shivaram Karanth, full name Kota Shivaram Karanth, was a Kannada-language novelist and playwright. He was active from 1924 to 1997."
+      hi: "के. शिवराम कारंत, पूरा नाम कोट शिवराम कारंत, कन्नड़ उपन्यासकार और नाटककार थे। वे 1924 से 1997 तक सक्रिय रहे।"
+      bn: "কে. শিবরাম কারন্ত, পুরো নাম কোট শিবরাম কারন্ত, ছিলেন কন্নড় ঔপন্যাসিক আর নাট্যকার। 1924 থেকে 1997 পর্যন্ত তিনি লিখেছেন।"
     legacy:
-      text: { en: "His novel Mookajjiya Kanasugalu won the Jnanpith Award." }
+      text: { en: "His novel Mookajjiya Kanasugalu won the Jnanpith Award.", hi: "उनके उपन्यास मूकज्जिय कनसुगळु को ज्ञानपीठ पुरस्कार मिला।", bn: "তাঁর উপন্যাস মূকজ্জিয় কনসুগলু জ্ঞানপীঠ পুরস্কার পায়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article calls Mookajjiya Kanasugalu a Jnanpith Award-winning novel." }, source: { url: "https://en.wikipedia.org/wiki/K._Shivaram_Karanth", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls Mookajjiya Kanasugalu a Jnanpith Award-winning novel.", hi: "अंग्रेज़ी विकिपीडिया का लेख मूकज्जिय कनसुगळु को ज्ञानपीठ पुरस्कार पाने वाला उपन्यास बताता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ মূকজ্জিয় কনসুগলুকে জ্ঞানপীঠ পুরস্কার পাওয়া উপন্যাস বলে।" }, source: { url: "https://en.wikipedia.org/wiki/K._Shivaram_Karanth", accessed: "2026-11-15" } }
   - id: "kn-girish-kasaravalli"
     name:
       en: { text: "Girish Kasaravalli" }
+      hi: { text: "गिरीश कासरवल्ली", reading: "girīś kāsarvallī" }
+      bn: { text: "গিরিশ কাসরবল্লি", reading: "giriś kāśorbolli" }
     born: 1950
     living: true
     era: "modern"
     bio:
       en: "Girish Kasaravalli is a Kannada-language filmmaker and screenwriter. He is often counted among the pioneers of India's parallel cinema."
+      hi: "गिरीश कासरवल्ली कन्नड़ फ़िल्मकार और पटकथा लेखक हैं। वे अक्सर भारत के समानांतर सिनेमा के अग्रदूतों में गिने जाते हैं।"
+      bn: "গিরিশ কাসরবল্লি কন্নড় চলচ্চিত্রকার আর চিত্রনাট্যকার। ভারতের সমান্তরাল সিনেমার পথিকৃৎদের একজন বলে তাঁকে প্রায়ই ধরা হয়।"
     legacy:
-      text: { en: "His films won four National Film Awards for Best Feature Film." }
+      text: { en: "His films won four National Film Awards for Best Feature Film.", hi: "उनकी फ़िल्मों को सर्वश्रेष्ठ फ़ीचर फ़िल्म के चार राष्ट्रीय फ़िल्म पुरस्कार मिले।", bn: "তাঁর ছবি চারবার সেরা কাহিনিচিত্রের জাতীয় চলচ্চিত্র পুরস্কার পেয়েছে।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says his films won four National Film Awards for Best Feature Film." }, source: { url: "https://en.wikipedia.org/wiki/Girish_Kasaravalli", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says his films won four National Film Awards for Best Feature Film.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उनकी फ़िल्मों को सर्वश्रेष्ठ फ़ीचर फ़िल्म के चार राष्ट्रीय फ़िल्म पुरस्कार मिले।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তাঁর ছবি চারবার সেরা কাহিনিচিত্রের জাতীয় চলচ্চিত্র পুরস্কার পেয়েছে।" }, source: { url: "https://en.wikipedia.org/wiki/Girish_Kasaravalli", accessed: "2026-11-15" } }
   - id: "kn-b-vijaya-reddy"
     name:
       en: { text: "B. Vijaya Reddy" }
+      hi: { text: "बी. विजय रेड्डी", reading: "bī. vijay rēḍḍī" }
+      bn: { text: "বি. বিজয় রেড্ডি", reading: "bi. bijoy reḍḍi" }
     born: 1936
     died: 2020
     era: "modern"
     bio:
       en: "B. Vijaya Reddy, known as Vijay, directed over fifty films, mostly in Kannada. He also worked in Hindi, Tamil, Telugu and Malayalam cinema."
+      hi: "बी. विजय रेड्डी, जिन्हें विजय कहा जाता था, ने पचास से ज़्यादा फ़िल्में बनाईं, ज़्यादातर कन्नड़ में। उन्होंने हिंदी, तमिल, तेलुगु और मलयालम सिनेमा में भी काम किया।"
+      bn: "বি. বিজয় রেড্ডি, যিনি বিজয় নামে পরিচিত, পঞ্চাশটার বেশি ছবি পরিচালনা করেছেন, বেশির ভাগই কন্নড়ে। হিন্দি, তামিল, তেলুগু আর মালয়ালম সিনেমাতেও কাজ করেছেন।"
     legacy:
-      text: { en: "He directed several classic films with the actor Dr. Rajkumar." }
+      text: { en: "He directed several classic films with the actor Dr. Rajkumar.", hi: "उन्होंने अभिनेता डॉ. राजकुमार के साथ कई यादगार फ़िल्में बनाईं।", bn: "অভিনেতা ডা. রাজকুমারকে নিয়ে তিনি কয়েকটা কালজয়ী ছবি পরিচালনা করেন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he directed several classics with the actor Rajkumar." }, source: { url: "https://en.wikipedia.org/wiki/Vijay_(director)", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he directed several classics with the actor Rajkumar.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उन्होंने अभिनेता राजकुमार के साथ कई यादगार फ़िल्में बनाईं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে অভিনেতা রাজকুমারকে নিয়ে তিনি কয়েকটা কালজয়ী ছবি পরিচালনা করেন।" }, source: { url: "https://en.wikipedia.org/wiki/Vijay_(director)", accessed: "2026-11-15" } }
   - id: "kn-ks-narasimhaswamy"
     name:
       en: { text: "K. S. Narasimhaswamy" }
+      hi: { text: "के. एस. नरसिंहस्वामी", reading: "kē. ēs. narsiṁhasvāmī" }
+      bn: { text: "কে. এস. নরসিংহস্বামী", reading: "ke. eś. norśiṅhośbāmi" }
     born: 1915
     died: 2003
     era: "modern"
     bio:
       en: "K. S. Narasimhaswamy, full name Kikkeri Subbarao Narasimhaswamy, was a Kannada-language poet. He is known for romantic verse such as Mysooru Mallige."
+      hi: "के. एस. नरसिंहस्वामी, पूरा नाम किक्केरि सुब्बराव नरसिंहस्वामी, कन्नड़ कवि थे। वे मैसूरु मल्लिगे जैसी प्रेम कविताओं के लिए जाने जाते हैं।"
+      bn: "কে. এস. নরসিংহস্বামী, পুরো নাম কিক্কেরি সুব্বারাও নরসিংহস্বামী, ছিলেন কন্নড় কবি। মৈসূরু মল্লিগের মতো প্রেমের কবিতার জন্য তিনি পরিচিত।"
     legacy:
-      text: { en: "He won the Sahitya Akademi Award and the National Film Award for Best Lyrics." }
+      text: { en: "He won the Sahitya Akademi Award and the National Film Award for Best Lyrics.", hi: "उन्हें साहित्य अकादमी पुरस्कार और सर्वश्रेष्ठ गीत का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "তিনি সাহিত্য অকাদেমি পুরস্কার আর সেরা গীতিকারের জাতীয় চলচ্চিত্র পুরস্কার পান।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he won the Sahitya Akademi Award and the National Film Award for Best Lyrics." }, source: { url: "https://en.wikipedia.org/wiki/K._S._Narasimhaswamy", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he won the Sahitya Akademi Award and the National Film Award for Best Lyrics.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उन्हें साहित्य अकादमी पुरस्कार और सर्वश्रेष्ठ गीत का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তিনি সাহিত্য অকাদেমি পুরস্কার আর সেরা গীতিকারের জাতীয় চলচ্চিত্র পুরস্কার পান।" }, source: { url: "https://en.wikipedia.org/wiki/K._S._Narasimhaswamy", accessed: "2026-11-15" } }
   - id: "kn-kuvempu"
     name:
       en: { text: "Kuvempu" }
+      hi: { text: "कुवेंपु", reading: "kuvēmpu" }
+      bn: { text: "কুবেম্পু", reading: "kubempu" }
     born: 1904
     died: 1994
     era: "modern"
     bio:
       en: "Kuvempu, the pen name of Kuppalli Venkatappa Puttappa, was an Indian poet, playwright, novelist and critic who wrote in Kannada."
+      hi: "कुवेंपु, जो कुप्पळ्ळि वेंकटप्पा पुट्टप्पा का उपनाम था, कन्नड़ में लिखने वाले भारतीय कवि, नाटककार, उपन्यासकार और आलोचक थे।"
+      bn: "কুবেম্পু, কুপ্পল্লি বেঙ্কটপ্পা পুট্টপ্পার ছদ্মনাম, ছিলেন ভারতীয় কবি, নাট্যকার, ঔপন্যাসিক আর সমালোচক, লিখতেন কন্নড়ে।"
     legacy:
-      text: { en: "He was the first Kannada writer to receive the Jnanpith Award." }
+      text: { en: "He was the first Kannada writer to receive the Jnanpith Award.", hi: "वे ज्ञानपीठ पुरस्कार पाने वाले पहले कन्नड़ लेखक थे।", bn: "তিনিই প্রথম কন্নড় লেখক যিনি জ্ঞানপীঠ পুরস্কার পান।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he was the first Kannada writer to receive the Jnanpith Award." }, source: { url: "https://en.wikipedia.org/wiki/Kuvempu", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he was the first Kannada writer to receive the Jnanpith Award.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि वे ज्ञानपीठ पुरस्कार पाने वाले पहले कन्नड़ लेखक थे।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তিনিই প্রথম কন্নড় লেখক যিনি জ্ঞানপীঠ পুরস্কার পান।" }, source: { url: "https://en.wikipedia.org/wiki/Kuvempu", accessed: "2026-11-15" } }
   - id: "kn-s-g-narasimhachar"
     name:
       en: { text: "S. G. Narasimhachar" }
+      hi: { text: "एस. जी. नरसिंहाचार", reading: "ēs. jī. narsiṁhācār" }
+      bn: { text: "এস. জি. নরসিংহাচার", reading: "eś. ji. norśiṅhācār" }
     born: 1862
     died: 1907
     era: "colonial"
     bio:
       en: "S. G. Narasimhachar was a Kannada scholar, translator and poet. He was among the first Kannadigas to edit and publish old Kannada poems."
+      hi: "एस. जी. नरसिंहाचार कन्नड़ विद्वान, अनुवादक और कवि थे। वे पुरानी कन्नड़ कविताओं का संपादन और प्रकाशन करने वाले पहले कन्नडिगों में थे।"
+      bn: "এস. জি. নরসিংহাচার ছিলেন কন্নড় পণ্ডিত, অনুবাদক আর কবি। পুরোনো কন্নড় কবিতা সম্পাদনা আর প্রকাশ করা প্রথম কন্নড়িগদের একজন।"
     legacy:
-      text: { en: "He published hundreds of old Kannada works in two monthly series." }
+      text: { en: "He published hundreds of old Kannada works in two monthly series.", hi: "उन्होंने दो मासिक मालाओं में सैकड़ों पुरानी कन्नड़ रचनाएँ छापीं।", bn: "দুটো মাসিক পত্রিকায় তিনি কয়েকশো পুরোনো কন্নড় রচনা প্রকাশ করেন।" }
       items:
-        - { kind: "other", text: { en: "The Mysore University encyclopedia entry on Kannada Wikisource says that with M. A. Ramanujayyangar he began the monthly Karnataka Kavyamanjari in 1892, in which hundreds of old works were printed, and later the monthly Karnataka Kavya Kalanidhi." }, source: { url: "https://kn.wikisource.org/wiki/%E0%B2%AE%E0%B3%88%E0%B2%B8%E0%B3%82%E0%B2%B0%E0%B3%81_%E0%B2%B5%E0%B2%BF%E0%B2%B6%E0%B3%8D%E0%B2%B5%E0%B2%B5%E0%B2%BF%E0%B2%A6%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%A8%E0%B2%BF%E0%B2%B2%E0%B2%AF_%E0%B2%B5%E0%B2%BF%E0%B2%B6%E0%B3%8D%E0%B2%B5%E0%B2%95%E0%B3%8B%E0%B2%B6/%E0%B2%A8%E0%B2%B0%E0%B2%B8%E0%B2%BF%E0%B2%82%E0%B2%B9%E0%B2%BE%E0%B2%9A%E0%B2%BE%E0%B2%B0%E0%B3%8D%2C_%E0%B2%8E%E0%B2%B8%E0%B3%8D_%E0%B2%9C%E0%B2%BF", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The Mysore University encyclopedia entry on Kannada Wikisource says that with M. A. Ramanujayyangar he began the monthly Karnataka Kavyamanjari in 1892, in which hundreds of old works were printed, and later the monthly Karnataka Kavya Kalanidhi.", hi: "कन्नड़ विकिस्रोत पर मैसूर विश्वविद्यालय के विश्वकोश की प्रविष्टि कहती है कि एम. ए. रामानुजय्यंगार के साथ उन्होंने 1892 में मासिक कर्नाटक काव्यमंजरी शुरू की, जिसमें सैकड़ों पुरानी रचनाएँ छपीं, और बाद में मासिक कर्नाटक काव्य कलानिधि।", bn: "কন্নড় উইকিসোর্সে মহীশূর বিশ্ববিদ্যালয়ের বিশ্বকোষের ভুক্তি বলে, এম. এ. রামানুজাইয়েঙ্গারের সঙ্গে তিনি 1892 সালে মাসিক কর্ণাটক কাব্যমঞ্জরী শুরু করেন, যাতে কয়েকশো পুরোনো রচনা ছাপা হয়, আর পরে মাসিক কর্ণাটক কাব্য কলানিধি।" }, source: { url: "https://kn.wikisource.org/wiki/%E0%B2%AE%E0%B3%88%E0%B2%B8%E0%B3%82%E0%B2%B0%E0%B3%81_%E0%B2%B5%E0%B2%BF%E0%B2%B6%E0%B3%8D%E0%B2%B5%E0%B2%B5%E0%B2%BF%E0%B2%A6%E0%B3%8D%E0%B2%AF%E0%B2%BE%E0%B2%A8%E0%B2%BF%E0%B2%B2%E0%B2%AF_%E0%B2%B5%E0%B2%BF%E0%B2%B6%E0%B3%8D%E0%B2%B5%E0%B2%95%E0%B3%8B%E0%B2%B6/%E0%B2%A8%E0%B2%B0%E0%B2%B8%E0%B2%BF%E0%B2%82%E0%B2%B9%E0%B2%BE%E0%B2%9A%E0%B2%BE%E0%B2%B0%E0%B3%8D%2C_%E0%B2%8E%E0%B2%B8%E0%B3%8D_%E0%B2%9C%E0%B2%BF", accessed: "2026-11-16" } }
   - id: "kn-s-k-bhagavan"
     name:
       en: { text: "S. K. Bhagavan" }
+      hi: { text: "एस. के. भगवान", reading: "ēs. kē. bhagvān" }
+      bn: { text: "এস. কে. ভগবান", reading: "eś. ke. bhogbān" }
     born: 1933
     died: 2023
     era: "modern"
     bio:
       en: "S. K. Bhagavan was a Kannada film director who worked with B. Dorai Raj as the duo Dorai-Bhagavan. The duo directed twenty-seven films."
+      hi: "एस. के. भगवान कन्नड़ फ़िल्म निर्देशक थे, जो बी. दोरै राज के साथ दोरै-भगवान जोड़ी के नाम से काम करते थे। इस जोड़ी ने सत्ताईस फ़िल्में बनाईं।"
+      bn: "এস. কে. ভগবান ছিলেন কন্নড় চলচ্চিত্র পরিচালক, বি. দোরাই রাজের সঙ্গে দোরাই-ভগবান জুটি হিসেবে কাজ করতেন। এই জুটি সাতাশটা ছবি পরিচালনা করেছে।"
     legacy:
-      text: { en: "Most of the duo's films starred Rajkumar and were box-office successes." }
+      text: { en: "Most of the duo's films starred Rajkumar and were box-office successes.", hi: "जोड़ी की ज़्यादातर फ़िल्मों में राजकुमार थे और वे बॉक्स ऑफ़िस पर ख़ूब चलीं।", bn: "জুটির বেশির ভাগ ছবিতেই রাজকুমার ছিলেন, আর সেগুলো বক্স অফিসে দারুণ চলেছিল।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says the duo directed twenty-seven films, most starring Rajkumar and highly successful, and fourteen based on Kannada novels." }, source: { url: "https://en.wikipedia.org/wiki/Dorai%E2%80%93Bhagavan", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says the duo directed twenty-seven films, most starring Rajkumar and highly successful, and fourteen based on Kannada novels.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि जोड़ी ने सत्ताईस फ़िल्में बनाईं, जिनमें ज़्यादातर में राजकुमार थे और जो ख़ूब सफल रहीं, और चौदह कन्नड़ उपन्यासों पर थीं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে জুটিটা সাতাশটা ছবি পরিচালনা করেছে, বেশির ভাগেই রাজকুমার ছিলেন আর সেগুলো খুব সফল হয়, আর চোদ্দোটা কন্নড় উপন্যাস থেকে তৈরি।" }, source: { url: "https://en.wikipedia.org/wiki/Dorai%E2%80%93Bhagavan", accessed: "2026-11-16" } }
   - id: "kn-p-sheshadri"
     name:
       en: { text: "P. Sheshadri" }
+      hi: { text: "पी. शेषाद्रि", reading: "pī. śēṣādri" }
+      bn: { text: "পি. শেষাদ্রি", reading: "pi. śeśādri" }
     born: 1963
     living: true
     era: "modern"
     bio:
       en: "P. Sheshadri is a Kannada film director. He directed the 2019 film Mookajjiya Kanasugalu."
+      hi: "पी. शेषाद्रि कन्नड़ फ़िल्म निर्देशक हैं। उन्होंने 2019 की फ़िल्म मूकज्जिय कनसुगळु का निर्देशन किया।"
+      bn: "পি. শেষাদ্রি কন্নড় চলচ্চিত্র পরিচালক। 2019 সালের ছবি মূকজ্জিয় কনসুগলু তাঁর পরিচালনা।"
     legacy:
-      text: { en: "He was the first director to win a National Film Award eight times in a row." }
+      text: { en: "He was the first director to win a National Film Award eight times in a row.", hi: "वे लगातार आठ बार राष्ट्रीय फ़िल्म पुरस्कार पाने वाले पहले निर्देशक थे।", bn: "পরপর আটবার জাতীয় চলচ্চিত্র পুরস্কার পাওয়া প্রথম পরিচালক তিনিই।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he became the first director to win a National Film Award eight times consecutively." }, source: { url: "https://en.wikipedia.org/wiki/P._Sheshadri", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he became the first director to win a National Film Award eight times consecutively.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि वे लगातार आठ बार राष्ट्रीय फ़िल्म पुरस्कार पाने वाले पहले निर्देशक बने।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তিনিই পরপর আটবার জাতীয় চলচ্চিত্র পুরস্কার পাওয়া প্রথম পরিচালক।" }, source: { url: "https://en.wikipedia.org/wiki/P._Sheshadri", accessed: "2026-11-16" } }
   - id: "kn-gorur-ramaswamy-iyengar"
     name:
       en: { text: "Gorur Ramaswamy Iyengar" }
+      hi: { text: "गोरूर रामस्वामी अय्यंगार", reading: "gōrūr rāmasvāmī ayyaṅgār" }
+      bn: { text: "গোরূর রামস্বামী আইয়েঙ্গার", reading: "gorur rāmośbāmi āiyeṅgār" }
     born: 1904
     died: 1991
     era: "modern"
     bio:
       en: "Gorur Ramaswamy Iyengar, popularly known as Goruraru, was an Indian writer who wrote in Kannada. He was well known for his humour and satire."
+      hi: "गोरूर रामस्वामी अय्यंगार, जो गोरूरु के नाम से मशहूर थे, कन्नड़ में लिखने वाले भारतीय लेखक थे। वे अपने हास्य और व्यंग्य के लिए जाने जाते थे।"
+      bn: "গোরূর রামস্বামী আইয়েঙ্গার, গোরূররু নামে জনপ্রিয়, ছিলেন ভারতীয় লেখক, লিখতেন কন্নড়ে। হাস্যরস আর ব্যঙ্গের জন্য তিনি পরিচিত ছিলেন।"
     legacy:
-      text: { en: "His satirical travelogue Amerikadalli Goruru won the Sahitya Akademi Award in 1981." }
+      text: { en: "His satirical travelogue Amerikadalli Goruru won the Sahitya Akademi Award in 1981.", hi: "उनके व्यंग्य भरे यात्रा-वृत्तांत अमेरिकादल्लि गोरूरु को 1981 में साहित्य अकादमी पुरस्कार मिला।", bn: "তাঁর ব্যঙ্গাত্মক ভ্রমণকাহিনি অমেরিকাদল্লি গোরূরু 1981 সালে সাহিত্য অকাদেমি পুরস্কার পায়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says his satirical travelogue Amerikadalli Goruru fetched him the Sahitya Akademi Award in 1981." }, source: { url: "https://en.wikipedia.org/wiki/Gorur_Ramaswamy_Iyengar", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says his satirical travelogue Amerikadalli Goruru fetched him the Sahitya Akademi Award in 1981.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उनके व्यंग्य भरे यात्रा-वृत्तांत अमेरिकादल्लि गोरूरु ने उन्हें 1981 में साहित्य अकादमी पुरस्कार दिलाया।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে ব্যঙ্গাত্মক ভ্রমণকাহিনি অমেরিকাদল্লি গোরূরু তাঁকে 1981 সালে সাহিত্য অকাদেমি পুরস্কার এনে দেয়।" }, source: { url: "https://en.wikipedia.org/wiki/Gorur_Ramaswamy_Iyengar", accessed: "2026-11-16" } }
   - id: "kn-puttanna-kanagal"
     name:
       en: { text: "Puttanna Kanagal" }
+      hi: { text: "पुट्टण्ण कणगाल", reading: "puṭṭaṇṇ kaṇgāl" }
+      bn: { text: "পুট্টন্ন কনগাল", reading: "puṭṭonno kongāl" }
     born: 1933
     died: 1985
     era: "modern"
     bio:
       en: "Puttanna Kanagal, born Shubraveshti Ramaswamiah Seetharama Sharma, was an Indian filmmaker known for his work in Kannada cinema."
+      hi: "पुट्टण्ण कणगाल, जन्म का नाम शुभ्रवेष्टि रामस्वामय्या सीताराम शर्मा, कन्नड़ सिनेमा में अपने काम के लिए मशहूर भारतीय फ़िल्मकार थे।"
+      bn: "পুট্টন্ন কনগাল, জন্মনাম শুভ্রবেষ্টি রামস্বামইয়া সীতারাম শর্মা, ছিলেন ভারতীয় চলচ্চিত্রকার, কন্নড় সিনেমার কাজের জন্য পরিচিত।"
     legacy:
-      text: { en: "He is often considered one of Indian cinema's most influential filmmakers." }
+      text: { en: "He is often considered one of Indian cinema's most influential filmmakers.", hi: "वे अक्सर भारतीय सिनेमा के सबसे असरदार फ़िल्मकारों में गिने जाते हैं।", bn: "ভারতীয় সিনেমার সবচেয়ে প্রভাবশালী চলচ্চিত্রকারদের একজন বলে তাঁকে প্রায়ই ধরা হয়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he is often considered one of Indian cinema's most influential filmmakers." }, source: { url: "https://en.wikipedia.org/wiki/Puttanna_Kanagal", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he is often considered one of Indian cinema's most influential filmmakers.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि वे अक्सर भारतीय सिनेमा के सबसे असरदार फ़िल्मकारों में गिने जाते हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে ভারতীয় সিনেমার সবচেয়ে প্রভাবশালী চলচ্চিত্রকারদের একজন বলে তাঁকে প্রায়ই ধরা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Puttanna_Kanagal", accessed: "2026-11-16" } }
   - id: "kn-triveni"
     name:
       en: { text: "Triveni" }
+      hi: { text: "त्रिवेणी", reading: "trivēṇī" }
+      bn: { text: "ত্রিবেণী", reading: "tribeni" }
     born: 1928
     died: 1963
     era: "modern"
     bio:
       en: "Triveni was the pen name of Anasuya Shankar, an Indian writer of modern fiction in Kannada."
+      hi: "त्रिवेणी अनसूया शंकर का उपनाम था, जो कन्नड़ में आधुनिक कथा-साहित्य लिखने वाली भारतीय लेखिका थीं।"
+      bn: "ত্রিবেণী ছিল অনসূয়া শঙ্করের ছদ্মনাম, তিনি কন্নড়ে আধুনিক কথাসাহিত্যের ভারতীয় লেখিকা।"
     legacy:
-      text: { en: "Many of her novels have been made into feature films." }
+      text: { en: "Many of her novels have been made into feature films.", hi: "उनके बहुत-से उपन्यासों पर फ़ीचर फ़िल्में बनी हैं।", bn: "তাঁর অনেক উপন্যাস থেকে কাহিনিচিত্র হয়েছে।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says many of her novels have been made into feature films, most prominently Belli Moda and Sharapanjara." }, source: { url: "https://en.wikipedia.org/wiki/Anasuya_Shankar", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says many of her novels have been made into feature films, most prominently Belli Moda and Sharapanjara.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उनके बहुत-से उपन्यासों पर फ़ीचर फ़िल्में बनी हैं, जिनमें सबसे मशहूर बेळ्ळि मोड और शरपंजर हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তাঁর অনেক উপন্যাস থেকে কাহিনিচিত্র হয়েছে, সবচেয়ে উল্লেখযোগ্য বেল্লি মোড আর শরপঞ্জর।" }, source: { url: "https://en.wikipedia.org/wiki/Anasuya_Shankar", accessed: "2026-11-16" } }
   - id: "kn-m-k-indira"
     name:
       en: { text: "M. K. Indira" }
+      hi: { text: "एम. के. इंदिरा", reading: "ēm. kē. indirā" }
+      bn: { text: "এম. কে. ইন্দিরা", reading: "em. ke. indirā" }
     born: 1917
     died: 1994
     era: "modern"
     bio:
       en: "Mandagadde Krishnarao Indira was a well-known Indian novelist in the Kannada language. She began writing novels at the age of forty-five."
+      hi: "मंडगद्दे कृष्णराव इंदिरा कन्नड़ की जानी-मानी भारतीय उपन्यासकार थीं। उन्होंने पैंतालीस साल की उम्र में उपन्यास लिखना शुरू किया।"
+      bn: "মণ্ডগদ্দে কৃষ্ণরাও ইন্দিরা ছিলেন কন্নড়ের নামকরা ভারতীয় ঔপন্যাসিক। পঁয়তাল্লিশ বছর বয়সে তিনি উপন্যাস লেখা শুরু করেন।"
     legacy:
-      text: { en: "Some of her novels were made into films." }
+      text: { en: "Some of her novels were made into films.", hi: "उनके कुछ उपन्यासों पर फ़िल्में बनीं।", bn: "তাঁর কয়েকটা উপন্যাস থেকে সিনেমা হয়েছে।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says some of her novels were made into movies, including Gejje Pooje and Phaniyamma." }, source: { url: "https://en.wikipedia.org/wiki/M._K._Indira", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says some of her novels were made into movies, including Gejje Pooje and Phaniyamma.", hi: "अंग्रेज़ी विकिपीडिया का लेख कहता है कि उनके कुछ उपन्यासों पर फ़िल्में बनीं, जिनमें गेज्जे पूजे और फणियम्म भी हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ বলে তাঁর কয়েকটা উপন্যাস থেকে সিনেমা হয়েছে, তার মধ্যে গেজ্জে পূজে আর ফণিয়ম্ম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/M._K._Indira", accessed: "2026-11-16" } }
