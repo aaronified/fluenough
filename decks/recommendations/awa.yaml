@@ -16,11 +16,11 @@ recommendations:
     level: "B1"
     script: "devanagari"
     wikidata: "Q2724561"
-    briefing: { en: "An epic poem in Awadhi by the bhakti poet Tulsidas, begun in Ayodhya in 1574. It retells the story of Rama, with the Ramayana of Valmiki as its main inspiration." }
+    briefing: { en: "An epic poem in Awadhi by the bhakti poet Tulsidas, begun in Ayodhya in 1574. It retells the story of Rama, with the Ramayana of Valmiki as its main inspiration.", hi: "भक्त कवि तुलसीदास का अवधी महाकाव्य, जो 1574 में अयोध्या में शुरू हुआ। इसमें राम की कथा फिर से कही गई है, और इसकी मुख्य प्रेरणा वाल्मीकि की रामायण है।", bn: "ভক্ত কবি তুলসীদাসের অবধি মহাকাব্য, 1574 সালে অযোধ্যায় শুরু। এতে রামের কাহিনি নতুন করে বলা, মূল প্রেরণা বাল্মীকির রামায়ণ।" }
     questions:
-      - { id: "q1", prompt: { en: "What does the title mean?" }, options: { en: ["Lake of the deeds of Rama", "Song of the river", "House of the poet"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "In which language is it written?" }, options: { en: ["Sanskrit", "Awadhi", "Persian"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which dramatic tradition grew from it?" }, options: { en: ["Kathak", "Nautanki", "Ramlila"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does the title mean?", hi: "नाम का मतलब क्या है?", bn: "নামটার মানে কী?" }, options: { en: ["Lake of the deeds of Rama", "Song of the river", "House of the poet"], hi: ["राम के चरित का सरोवर", "नदी का गीत", "कवि का घर"], bn: ["রামের কীর্তির সরোবর", "নদীর গান", "কবির বাড়ি"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which language is it written?", hi: "यह किस भाषा में लिखा है?", bn: "এটা কোন ভাষায় লেখা?" }, options: { en: ["Sanskrit", "Awadhi", "Persian"], hi: ["संस्कृत", "अवधी", "फ़ारसी"], bn: ["সংস্কৃত", "অবধি", "ফারসি"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which dramatic tradition grew from it?", hi: "इससे कौन-सी नाट्य परंपरा निकली?", bn: "এ থেকে কোন নাট্যধারা এসেছে?" }, options: { en: ["Kathak", "Nautanki", "Ramlila"], hi: ["कथक", "नौटंकी", "रामलीला"], bn: ["কত্থক", "নৌটঙ্কি", "রামলীলা"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Padmavat
   - id: "awa-rec-padmavat"
@@ -31,11 +31,11 @@ recommendations:
     level: "B1"
     script: "devanagari"
     wikidata: "Q2080955"
-    briefing: { en: "An epic poem written in 1540 by the Sufi poet Malik Muhammad Jayasi in Awadhi. It tells an allegorical story about the desire of the Delhi Sultan Alauddin Khalji for Padmavati, queen of Chittor." }
+    briefing: { en: "An epic poem written in 1540 by the Sufi poet Malik Muhammad Jayasi in Awadhi. It tells an allegorical story about the desire of the Delhi Sultan Alauddin Khalji for Padmavati, queen of Chittor.", hi: "सूफ़ी कवि मलिक मुहम्मद जायसी का 1540 में अवधी में लिखा महाकाव्य। इसमें रूपक के ढंग से दिल्ली के सुल्तान अलाउद्दीन ख़िलजी की चित्तौड़ की रानी पद्मावती को पाने की चाह की कहानी है।", bn: "1540 সালে সুফি কবি মালিক মুহাম্মদ জায়সির অবধি ভাষায় লেখা মহাকাব্য। এতে রূপকের ঢঙে দিল্লির সুলতান আলাউদ্দিন খিলজির চিতোরের রানি পদ্মাবতীকে পাওয়ার ইচ্ছের কাহিনি।" }
     questions:
-      - { id: "q1", prompt: { en: "Who wrote the poem?" }, options: { en: ["Malik Muhammad Jayasi", "Tulsidas", "Maulana Daud"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Which bird tells Ratansen about Padmavati?" }, options: { en: ["A crow", "A parrot", "A swan"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Where is Padmavati a princess?" }, options: { en: ["Chittor", "Delhi", "The Singhal kingdom"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who wrote the poem?", hi: "कविता किसने लिखी?", bn: "কাব্যটা কে লিখেছেন?" }, options: { en: ["Malik Muhammad Jayasi", "Tulsidas", "Maulana Daud"], hi: ["मलिक मुहम्मद जायसी", "तुलसीदास", "मौलाना दाऊद"], bn: ["মালিক মুহাম্মদ জায়সি", "তুলসীদাস", "মৌলানা দাউদ"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which bird tells Ratansen about Padmavati?", hi: "रतनसेन को पद्मावती के बारे में कौन-सा पक्षी बताता है?", bn: "রতনসেনকে পদ্মাবতীর কথা কোন পাখি বলে?" }, options: { en: ["A crow", "A parrot", "A swan"], hi: ["एक कौआ", "एक तोता", "एक हंस"], bn: ["একটা কাক", "একটা টিয়া", "একটা রাজহাঁস"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where is Padmavati a princess?", hi: "पद्मावती कहाँ की राजकुमारी है?", bn: "পদ্মাবতী কোথাকার রাজকন্যা?" }, options: { en: ["Chittor", "Delhi", "The Singhal kingdom"], hi: ["चित्तौड़", "दिल्ली", "सिंहल राज्य"], bn: ["চিতোর", "দিল্লি", "সিংহল রাজ্য"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Gunga Jumna
   - id: "awa-rec-gunga-jumna"
@@ -44,9 +44,9 @@ recommendations:
     creator: ["awa-dilip-kumar"]
     year: 1961
     level: "B1"
-    briefing: { en: "A 1961 crime drama film, written and produced by Dilip Kumar and directed by Nitin Bose, about two brothers who end up on opposite sides of the law. Its rural dialogue is in a dialect that the English article identifies as Awadhi." }
+    briefing: { en: "A 1961 crime drama film, written and produced by Dilip Kumar and directed by Nitin Bose, about two brothers who end up on opposite sides of the law. Its rural dialogue is in a dialect that the English article identifies as Awadhi.", hi: "1961 की अपराध कथा वाली फ़िल्म, लेखक और निर्माता दिलीप कुमार, निर्देशक नितिन बोस। कहानी दो भाइयों की है, जो क़ानून के दो अलग-अलग पाले में पहुँच जाते हैं। गाँव के संवाद जिस बोली में हैं, अंग्रेज़ी विकिपीडिया उसे अवधी बताता है।", bn: "1961 সালের অপরাধ-কাহিনির সিনেমা, লেখক আর প্রযোজক দিলীপ কুমার, পরিচালক নীতিন বসু। দুই ভাইয়ের গল্প, যারা আইনের দুই উলটো দিকে গিয়ে পড়ে। গ্রামের সংলাপ যে বুলিতে, ইংরেজি উইকিপিডিয়া তাকে অবধি বলে।" }
     questions:
-      - { id: "q1", prompt: { en: "Who wrote and produced the film?" }, options: { en: ["Dilip Kumar", "Nitin Bose", "Naushad"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What does the younger brother Jumna become?" }, options: { en: ["A teacher", "A police officer", "A landlord"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "In which year was it released?" }, options: { en: ["1955", "1972", "1961"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who wrote and produced the film?", hi: "फ़िल्म किसने लिखी और बनाई (निर्माता)?", bn: "সিনেমাটা কার লেখা আর প্রযোজনা?" }, options: { en: ["Dilip Kumar", "Nitin Bose", "Naushad"], hi: ["दिलीप कुमार", "नितिन बोस", "नौशाद"], bn: ["দিলীপ কুমার", "নীতিন বসু", "নৌশাদ"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does the younger brother Jumna become?", hi: "छोटा भाई जमुना क्या बनता है?", bn: "ছোট ভাই যমুনা কী হয়?" }, options: { en: ["A teacher", "A police officer", "A landlord"], hi: ["टीचर", "पुलिस अफ़सर", "एक ज़मींदार"], bn: ["শিক্ষক", "পুলিশ অফিসার", "একজন জমিদার"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it released?", hi: "यह किस साल आई?", bn: "এটা কোন সালে মুক্তি পায়?" }, options: { en: ["1955", "1972", "1961"], hi: ["1955", "1972", "1961"], bn: ["1955", "1972", "1961"] }, answer: 3 }
     tags: ["unreviewed"]
