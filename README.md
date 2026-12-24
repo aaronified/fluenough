@@ -207,7 +207,7 @@ below is written from `decks/index.json` each time the decks change.
 | Hungarian | Uralic | Ugric | Latin | in progress |
 | Indian Sign Language | Sign language | — | SignWriting | in progress |
 | Indonesian | Austronesian | Malayo-Polynesian | Latin | B1 |
-| Interslavic | Constructed | Slavic | Latin, Cyrillic | in progress |
+| Interslavic | Constructed | Slavic | Latin, Cyrillic | B1 |
 | Irish | Indo-European | Celtic | Latin | in progress |
 | Italian | Indo-European | Romance | Latin | B1 |
 | Japanese | Japonic | — | Kana, Kanji | B1 |
@@ -241,7 +241,7 @@ below is written from `decks/index.json` each time the decks change.
 | Portuguese | Indo-European | Romance | Latin | B1 |
 | Proto-Indo-European | Indo-European | — | Latin | in progress |
 | Punjabi | Indo-European | Indo-Aryan | Gurmukhi, Shahmukhi | A1 |
-| Quechua | Quechuan | — | Latin | in progress |
+| Quechua | Quechuan | — | Latin | A2 |
 | Rajasthani | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Russian | Indo-European | Slavic | Cyrillic | B1 |
 | Santali | Austroasiatic | Munda | Ol Chiki, Latin, Devanagari, Eastern Nagari | in progress |
