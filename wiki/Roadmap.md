@@ -184,7 +184,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2419](https://github.com/aaronified/fluenough/issues/2419) Find my level tests an Urdu-script learner on words written in Devanagari
 - [#2420](https://github.com/aaronified/fluenough/issues/2420) After every letter is answered "I don't know", Find my level still asks Hanzi and kana words with no reading
 - [#2421](https://github.com/aaronified/fluenough/issues/2421) The level result uses unit numbers that do not exist on the path ("unit 242" of 113, "unit 0")
-- [#2421](https://github.com/aaronified/fluenough/issues/2421) The level result uses unit numbers that do not exist on the path ("unit 242" of 113, "unit 0")
 - [#2422](https://github.com/aaronified/fluenough/issues/2422) After Find my level is finished the row still says "Not found yet"
 - [#2423](https://github.com/aaronified/fluenough/issues/2423) Find my level's typed question gives no feedback, and Check looks active on an empty field
 - [#2424](https://github.com/aaronified/fluenough/issues/2424) Find my level asks what sound the digit six makes, calling it a letter
@@ -275,6 +274,7 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2518](https://github.com/aaronified/fluenough/issues/2518) The delete-language dialog needs the name typed exactly and does not say why Delete is greyed out
 - [#2519](https://github.com/aaronified/fluenough/issues/2519) The Telugu and Gujarati names for Classical Sanskrit drop "Classical"
 - [#2520](https://github.com/aaronified/fluenough/issues/2520) Web: Hindi and Gujarati install instructions translate the iOS menu names
+- [#2521](https://github.com/aaronified/fluenough/issues/2521) Toki Pona's culture progress is hidden although it has culture decks
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
