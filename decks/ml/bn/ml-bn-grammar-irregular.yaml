@@ -1,0 +1,27 @@
+schema: 1
+id: "ml-bn-grammar-irregular"
+kind: "layer"
+core: "ml-grammar-irregular"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমের অনিয়মিত অতীত"
+description: "যে ক্রিয়ার অতীত নিজের শ্রেণির নিয়মে চলে না, ইংরেজি উইকিপিডিয়া নিবন্ধ থেকে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "অনিয়মিত অতীত"
+  slot_name: "রূপ"
+  slots:
+    "past": "অতীত কাল"
+  entries:
+    "irikkuka": "বসা"
+    "paniyuka": "গড়া (বাড়ি)"
+    "nilkkuka": "দাঁড়ানো"
+    "tinnuka": "খাওয়া"
+    "peruka": "জন্ম দেওয়া"
+    "aruka": "ছিঁড়ে যাওয়া; কেটে যাওয়া"
+    "vevuka": "সেদ্ধ হওয়া"
+    "novuka": "ব্যথা করা"
+    "cakuka": "মারা যাওয়া"
+    "akuka": "হওয়া"
+    "kanuka": "দেখা"
+  notes: "এই ক্রিয়াগুলো নিজের শ্রেণির নিয়ম ভাঙে, তাই ഇരിക്കുക (irikkuka) থেকে ഇരുന്നു (irunnu) আর കാണുക (kāṇuka) থেকে കണ്ടു (kaṇṭu); সূত্র: ইংরেজি উইকিপিডিয়া, Malayalam grammar, Past tense (Exceptions and Irregulars)।"

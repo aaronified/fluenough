@@ -1,0 +1,19 @@
+schema: 1
+id: "ml-bn-grammar-passive"
+kind: "layer"
+core: "ml-grammar-passive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমে -പ്പെടുക (-ppeṭuka): কার কী হল"
+description: "-പ്പെടുക (-ppeṭuka) দেওয়া ক্রিয়ার তিনটে বাক্য, Tatoeba-র মালয়ালম বাক্য থেকে (CC BY 2.0 FR), সেখানে জোড়া ইংরেজি অনুবাদ সহ। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "-പ്പെടുക (-ppeṭuka) দেওয়া ক্রিয়া"
+  slot_name: "রূপ"
+  slots:
+    "passive": "-പ്പെടുക (-ppeṭuka) দিয়ে তৈরি ক্রিয়া"
+  entries:
+    "killed": "দুর্ঘটনায় অনেক লোক মারা গেছে"
+    "said": "শোনা যায় ওর কাছে অনেক পুরোনো কয়েন আছে"
+    "surprised": "দৃশ্যটা দেখে ও খুব অবাক হল"
+  notes: "Tatoeba-র তিনটে বাক্যেই (নম্বর 720961, 759844 আর 759892) -പ്പെടുക (-ppeṭuka) দিয়ে শেষ ক্রিয়া আছে, মানে കൊല്ലപ്പെട്ടു (kollappeṭṭu), പറയപ്പെടുന്നു (paṟayappeṭunnu) আর അത്ഭുതപ്പെട്ടു (atbhutappeṭṭu)-এর প্রত্যয়, আর তাদের ইংরেজি অনুবাদ বলে মানুষটার সঙ্গে কী করা হল বা কী হল; ইংরেজি উইকিপিডিয়া, Malayalam grammar-এ kāṇappeṭuka রূপটাও আছে (শুধু রোমান হরফে লেখা); সূত্র: Tatoeba, বাক্য 720961, 759844 আর 759892, আর ইংরেজি উইকিপিডিয়া, Malayalam grammar।"

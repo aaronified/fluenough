@@ -16,11 +16,11 @@ recommendations:
     year: 1978
     level: "B1"
     wikidata: "Q7710057"
-    briefing: { en: "A 1978 film written and directed by G. Aravindan about the roving street circus of Kerala. A travelling circus troupe arrives in a village and changes its quiet life for a few days." }
+    briefing: { en: "A 1978 film written and directed by G. Aravindan about the roving street circus of Kerala. A travelling circus troupe arrives in a village and changes its quiet life for a few days.", hi: "जी. अरविंदन की लिखी और बनाई 1978 की फ़िल्म, केरल के घुमंतू सड़क सर्कस पर। एक सर्कस टोली गाँव में आती है और कुछ दिनों के लिए वहाँ की शांत ज़िंदगी बदल देती है।", bn: "জি. অরবিন্দনের লেখা আর পরিচালনায় 1978 সালের ছবি, কেরালার ভবঘুরে পথের সার্কাস নিয়ে। একটা সার্কাস দল গ্রামে আসে আর কয়েক দিনের জন্য সেখানকার শান্ত জীবন বদলে দেয়।" }
     questions:
-      - { id: "q1", prompt: { en: "In which village on the banks of the Bharathapuzha did Aravindan film the circus?" }, options: { en: ["Kozhikode", "Thirunavaya", "Alappuzha"] }, answer: 2 }
-      - { id: "q2", prompt: { en: "For how many days is the circus the centre of village life?" }, options: { en: ["One day", "Seven days", "Three days"] }, answer: 3 }
-      - { id: "q3", prompt: { en: "Who composed the music of the film?" }, options: { en: ["M. G. Radhakrishnan", "M. S. Baburaj", "V. Dakshinamoorthy"] }, answer: 1 }
+      - { id: "q1", prompt: { en: "In which village on the banks of the Bharathapuzha did Aravindan film the circus?", hi: "अरविंदन ने भारतप्पुझा के किनारे के किस गाँव में सर्कस की शूटिंग की?", bn: "ভারতাপ্পুঝার ধারে কোন গ্রামে অরবিন্দন সার্কাসের শুটিং করেছিলেন?" }, options: { en: ["Kozhikode", "Thirunavaya", "Alappuzha"], hi: ["कोझिकोड", "तिरुनावाया", "आलप्पुझा"], bn: ["কোঝিকোড়", "তিরুনাবায়া", "আলাপ্পুঝা"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "For how many days is the circus the centre of village life?", hi: "सर्कस कितने दिन गाँव की ज़िंदगी का केंद्र रहता है?", bn: "সার্কাসটা কত দিন গ্রামের জীবনের কেন্দ্র হয়ে থাকে?" }, options: { en: ["One day", "Seven days", "Three days"], hi: ["एक दिन", "सात दिन", "तीन दिन"], bn: ["এক দিন", "সাত দিন", "তিন দিন"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Who composed the music of the film?", hi: "फ़िल्म का संगीत किसने दिया?", bn: "ছবিটার সুর কে দিয়েছিলেন?" }, options: { en: ["M. G. Radhakrishnan", "M. S. Baburaj", "V. Dakshinamoorthy"], hi: ["एम. जी. राधाकृष्णन", "एम. एस. बाबुराज", "वी. दक्षिणामूर्ति"], bn: ["এম. জি. রাধাকৃষ্ণন", "এম. এস. বাবুরাজ", "ভি. দক্ষিণামূর্তি"] }, answer: 1 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Khasakkinte_Itihasam and https://www.wikidata.org/wiki/Q6400807, read 2026-12-16
   - id: "ml-rec-khasakkinte-itihasam"
@@ -31,11 +31,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q6400807"
-    briefing: { en: "O. V. Vijayan's first novel, first serialised in 1968 and published as one volume in 1969. A student haunted by guilt leaves his studies and ends up in the remote village of Khasak, where he teaches in a school." }
+    briefing: { en: "O. V. Vijayan's first novel, first serialised in 1968 and published as one volume in 1969. A student haunted by guilt leaves his studies and ends up in the remote village of Khasak, where he teaches in a school.", hi: "ओ. वी. विजयन का पहला उपन्यास, जो 1968 में किस्तों में और 1969 में एक किताब में छपा। अपराध-बोध से परेशान एक छात्र पढ़ाई छोड़कर दूर के गाँव खसाक पहुँच जाता है, जहाँ वह एक स्कूल में पढ़ाता है।", bn: "ও. ভি. বিজয়নের প্রথম উপন্যাস, 1968 সালে ধারাবাহিকভাবে আর 1969 সালে এক খণ্ডে প্রকাশিত। অপরাধবোধে তাড়িত এক ছাত্র পড়াশোনা ছেড়ে দূরের গ্রাম খসাকে গিয়ে পৌঁছয়, সেখানে একটা স্কুলে পড়ায়।" }
     questions:
-      - { id: "q1", prompt: { en: "What work does Ravi take up in the village of Khasak?" }, options: { en: ["He becomes a temple priest", "He opens a shop", "He works in a single-teacher government primary school"] }, answer: 3 }
-      - { id: "q2", prompt: { en: "What is the name of the girlfriend Ravi leaves behind?" }, options: { en: ["Padma", "Suhra", "Karuthamma"] }, answer: 1 }
-      - { id: "q3", prompt: { en: "What does Ravi watch at the end of the novel while waiting for his bus?" }, options: { en: ["A flooded river", "A snake that had struck him withdrawing into its hole", "A temple festival procession"] }, answer: 2 }
+      - { id: "q1", prompt: { en: "What work does Ravi take up in the village of Khasak?", hi: "रवि खसाक गाँव में क्या काम करने लगता है?", bn: "রবি খসাক গ্রামে কী কাজ নেয়?" }, options: { en: ["He becomes a temple priest", "He opens a shop", "He works in a single-teacher government primary school"], hi: ["वह मंदिर का पुजारी बन जाता है", "वह दुकान खोलता है", "वह एक टीचर वाले सरकारी प्राइमरी स्कूल में पढ़ाता है"], bn: ["মন্দিরের পুরোহিত হয়", "দোকান খোলে", "এক শিক্ষকের সরকারি প্রাথমিক স্কুলে কাজ করে"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What is the name of the girlfriend Ravi leaves behind?", hi: "रवि जिस प्रेमिका को छोड़ आता है उसका नाम क्या है?", bn: "রবি যে প্রেমিকাকে ছেড়ে আসে তার নাম কী?" }, options: { en: ["Padma", "Suhra", "Karuthamma"], hi: ["पद्मा", "सुहरा", "करुत्तम्मा"], bn: ["পদ্মা", "সুহরা", "করুত্তম্মা"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What does Ravi watch at the end of the novel while waiting for his bus?", hi: "उपन्यास के आख़िर में बस का इंतज़ार करते हुए रवि क्या देखता है?", bn: "উপন্যাসের শেষে বাসের অপেক্ষায় রবি কী দেখে?" }, options: { en: ["A flooded river", "A snake that had struck him withdrawing into its hole", "A temple festival procession"], hi: ["बाढ़ से भरी नदी", "उसे डसने वाला साँप अपने बिल में लौटता हुआ", "मंदिर के त्योहार का जुलूस"], bn: ["বানে ভরা নদী", "তাকে ছোবল মারা সাপটা গর্তে ঢুকে যাচ্ছে", "মন্দিরের উৎসবের মিছিল"] }, answer: 2 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Balyakalasakhi and https://www.wikidata.org/wiki/Q16137590, read 2026-12-16
   - id: "ml-rec-balyakalasakhi"
@@ -46,11 +46,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q16137590"
-    briefing: { en: "A Malayalam romantic tragedy by Vaikom Muhammad Basheer, published in 1944 and considered by many his best work. It follows Majeed and Suhra, two neighbours who have loved each other since childhood." }
+    briefing: { en: "A Malayalam romantic tragedy by Vaikom Muhammad Basheer, published in 1944 and considered by many his best work. It follows Majeed and Suhra, two neighbours who have loved each other since childhood.", hi: "वैक्कम मुहम्मद बशीर की दुखांत प्रेम कहानी, जो 1944 में छपी और जिसे बहुत लोग उनकी सबसे अच्छी रचना मानते हैं। यह दो पड़ोसियों, मजीद और सुहरा की कहानी है, जो बचपन से एक-दूसरे को चाहते हैं।", bn: "ভাইকম মুহাম্মদ বশীরের বিয়োগান্ত প্রেমের গল্প, 1944 সালে প্রকাশিত, অনেকের মতে তাঁর সেরা লেখা। দুই প্রতিবেশী মজীদ আর সুহরার গল্প, যারা ছোটবেলা থেকে একে অন্যকে ভালোবাসে।" }
     questions:
-      - { id: "q1", prompt: { en: "Who are the two neighbours whose childhood love is the heart of the story?" }, options: { en: ["Majeed and Suhra", "Pathumma and Khadeeja", "Karuthamma and Pareekutty"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What does Majeed lose in a bicycle accident?" }, options: { en: ["An eye", "A leg", "His voice"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What work does Majeed find in a hotel?" }, options: { en: ["He cooks", "He is the cashier", "He washes dishes"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who are the two neighbours whose childhood love is the heart of the story?", hi: "कहानी के केंद्र में किन दो पड़ोसियों का बचपन का प्यार है?", bn: "কোন দুই প্রতিবেশীর ছোটবেলার ভালোবাসা এই গল্পের কেন্দ্রে?" }, options: { en: ["Majeed and Suhra", "Pathumma and Khadeeja", "Karuthamma and Pareekutty"], hi: ["मजीद और सुहरा", "पात्तुम्मा और ख़दीजा", "करुत्तम्मा और परीकुट्टी"], bn: ["মজীদ আর সুহরা", "পাত্তুম্মা আর খাদিজা", "করুত্তম্মা আর পরীকুট্টি"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Majeed lose in a bicycle accident?", hi: "साइकिल के हादसे में मजीद क्या खो देता है?", bn: "সাইকেল দুর্ঘটনায় মজীদ কী হারায়?" }, options: { en: ["An eye", "A leg", "His voice"], hi: ["एक आँख", "एक पैर", "अपनी आवाज़"], bn: ["একটা চোখ", "একটা পা", "গলার স্বর"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What work does Majeed find in a hotel?", hi: "मजीद को होटल में क्या काम मिलता है?", bn: "মজীদ হোটেলে কী কাজ পায়?" }, options: { en: ["He cooks", "He is the cashier", "He washes dishes"], hi: ["वह खाना पकाता है", "वह कैशियर है", "वह बरतन धोता है"], bn: ["রান্না করে", "ক্যাশিয়ার হয়", "বাসন মাজে"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Pathummayude_Aadu and https://www.wikidata.org/wiki/Q7144865, read 2026-12-16
   - id: "ml-rec-pathummayude-aadu"
@@ -61,11 +61,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q7144865"
-    briefing: { en: "A 1959 novel by Vaikom Muhammad Basheer, whose characters are members of his own family. The action takes place at his home in Thalayolaparambu, where his sister's goat has the run of the house." }
+    briefing: { en: "A 1959 novel by Vaikom Muhammad Basheer, whose characters are members of his own family. The action takes place at his home in Thalayolaparambu, where his sister's goat has the run of the house.", hi: "वैक्कम मुहम्मद बशीर का 1959 का उपन्यास, जिसके किरदार उनके अपने परिवार के लोग हैं। कहानी तलयोलपरंपु में उनके घर की है, जहाँ उनकी बहन की बकरी पूरे घर में मनमर्ज़ी से घूमती है।", bn: "ভাইকম মুহাম্মদ বশীরের 1959 সালের উপন্যাস, চরিত্ররা তাঁর নিজের পরিবারের লোক। গল্পটা তলয়োলপরম্পুতে তাঁর বাড়ির, যেখানে বোনের ছাগলটা গোটা বাড়ি দাপিয়ে বেড়ায়।" }
     questions:
-      - { id: "q1", prompt: { en: "Whose goat is it?" }, options: { en: ["Basheer's mother", "Basheer's sister Pathumma", "A neighbour"] }, answer: 2 }
-      - { id: "q2", prompt: { en: "Where does the action of the novel take place?" }, options: { en: ["In a Kozhikode hotel", "On a ship", "At Basheer's home in Thalayolaparambu"] }, answer: 3 }
-      - { id: "q3", prompt: { en: "Which of Basheer's things does the goat eat, fresh from the press?" }, options: { en: ["Copies of his newest books", "His ink bottles", "His garden tools"] }, answer: 1 }
+      - { id: "q1", prompt: { en: "Whose goat is it?", hi: "बकरी किसकी है?", bn: "ছাগলটা কার?" }, options: { en: ["Basheer's mother", "Basheer's sister Pathumma", "A neighbour"], hi: ["बशीर की माँ की", "बशीर की बहन पात्तुम्मा की", "एक पड़ोसी की"], bn: ["বশীরের মায়ের", "বশীরের বোন পাত্তুম্মার", "এক প্রতিবেশীর"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Where does the action of the novel take place?", hi: "उपन्यास की कहानी कहाँ की है?", bn: "উপন্যাসের ঘটনা কোথায় ঘটে?" }, options: { en: ["In a Kozhikode hotel", "On a ship", "At Basheer's home in Thalayolaparambu"], hi: ["कोझिकोड के एक होटल में", "एक जहाज़ पर", "तलयोलपरंपु में बशीर के घर पर"], bn: ["কোঝিকোড়ের একটা হোটেলে", "একটা জাহাজে", "তলয়োলপরম্পুতে বশীরের বাড়িতে"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which of Basheer's things does the goat eat, fresh from the press?", hi: "बशीर की कौन-सी चीज़ बकरी खा जाती है, जो अभी-अभी छपकर आई थी?", bn: "সদ্য ছাপা হয়ে আসা বশীরের কোন জিনিস ছাগলটা খেয়ে ফেলে?" }, options: { en: ["Copies of his newest books", "His ink bottles", "His garden tools"], hi: ["उनकी सबसे नई किताबों की प्रतियाँ", "उनकी स्याही की शीशियाँ", "उनके बाग़बानी के औज़ार"], bn: ["তাঁর নতুন বইয়ের কপি", "তাঁর কালির শিশি", "তাঁর বাগানের যন্ত্রপাতি"] }, answer: 1 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Neelakuyil and https://www.wikidata.org/wiki/Q6986759, read 2026-12-16
   - id: "ml-rec-neelakuyil"
@@ -75,11 +75,11 @@ recommendations:
     year: 1954
     level: "B1"
     wikidata: "Q6986759"
-    briefing: { en: "A 1954 film jointly directed by P. Bhaskaran and Ramu Kariat, based on a story by Uroob. It is a neo-realistic melodrama about a Dalit peasant girl, Neeli, who falls in love with a high caste teacher." }
+    briefing: { en: "A 1954 film jointly directed by P. Bhaskaran and Ramu Kariat, based on a story by Uroob. It is a neo-realistic melodrama about a Dalit peasant girl, Neeli, who falls in love with a high caste teacher.", hi: "पी. भास्करन और रामु कार्याट्ट की साथ बनाई 1954 की फ़िल्म, उरूब की कहानी पर। यह नव-यथार्थवादी मेलोड्रामा है, जिसमें दलित किसान लड़की नीली को ऊँची जाति के टीचर से प्यार हो जाता है।", bn: "পি. ভাস্করন আর রামু কারিয়াটের একসঙ্গে পরিচালিত 1954 সালের ছবি, উরূবের গল্প থেকে। নব্য-বাস্তববাদী মেলোড্রামা, যাতে দলিত চাষি ঘরের মেয়ে নীলি উঁচু জাতের এক শিক্ষকের প্রেমে পড়ে।" }
     questions:
-      - { id: "q1", prompt: { en: "What is Sreedharan Nair's job?" }, options: { en: ["He is a fisherman", "He is a doctor", "He is a teacher"] }, answer: 3 }
-      - { id: "q2", prompt: { en: "Who wrote the story the film is based on?" }, options: { en: ["Uroob", "Basheer", "Thakazhi"] }, answer: 1 }
-      - { id: "q3", prompt: { en: "What was special about the film's win at the 2nd National Film Awards?" }, options: { en: ["It won every category", "It was the first South Indian film to win the award", "It was the first film in colour"] }, answer: 2 }
+      - { id: "q1", prompt: { en: "What is Sreedharan Nair's job?", hi: "श्रीधरन नायर क्या काम करता है?", bn: "শ্রীধরন নায়ার কী করেন?" }, options: { en: ["He is a fisherman", "He is a doctor", "He is a teacher"], hi: ["वह मछुआरा है", "वह डॉक्टर है", "वह टीचर है"], bn: ["তিনি জেলে", "তিনি ডাক্তার", "তিনি শিক্ষক"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Who wrote the story the film is based on?", hi: "जिस कहानी पर फ़िल्म बनी वह किसने लिखी?", bn: "ছবিটা যে গল্প থেকে, সেটা কার লেখা?" }, options: { en: ["Uroob", "Basheer", "Thakazhi"], hi: ["उरूब", "बशीर", "तकझी"], bn: ["উরূব", "বশীর", "তাকাঝি"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What was special about the film's win at the 2nd National Film Awards?", hi: "दूसरे राष्ट्रीय फ़िल्म पुरस्कारों में फ़िल्म की जीत में क्या ख़ास था?", bn: "দ্বিতীয় জাতীয় চলচ্চিত্র পুরস্কারে ছবিটার জয়ে বিশেষ কী ছিল?" }, options: { en: ["It won every category", "It was the first South Indian film to win the award", "It was the first film in colour"], hi: ["उसने हर श्रेणी में जीत हासिल की", "यह पुरस्कार जीतने वाली दक्षिण भारत की पहली फ़िल्म थी", "यह पहली रंगीन फ़िल्म थी"], bn: ["সব বিভাগে জিতেছিল", "পুরস্কার জেতা দক্ষিণ ভারতের প্রথম ছবি", "প্রথম রঙিন ছবি"] }, answer: 2 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Anantaram and https://www.wikidata.org/wiki/Q4751457, read 2026-12-16
   - id: "ml-rec-anantaram"
@@ -89,11 +89,11 @@ recommendations:
     year: 1987
     level: "B1"
     wikidata: "Q4751457"
-    briefing: { en: "A 1987 psychological drama written and directed by Adoor Gopalakrishnan, also known as Monologue. It is structured like a monologue and follows its protagonist Ajayan through fragmented memories." }
+    briefing: { en: "A 1987 psychological drama written and directed by Adoor Gopalakrishnan, also known as Monologue. It is structured like a monologue and follows its protagonist Ajayan through fragmented memories.", hi: "अडूर गोपालकृष्णन की लिखी और बनाई 1987 की मनोवैज्ञानिक फ़िल्म, जिसे मोनोलॉग भी कहते हैं। यह एकालाप की तरह बनी है और टूटी-बिखरी यादों से नायक अजयन की कहानी कहती है।", bn: "আডুর গোপালকৃষ্ণনের লেখা আর পরিচালনায় 1987 সালের মনস্তাত্ত্বিক ছবি, মনোলগ নামেও পরিচিত। একক সংলাপের মতো করে গড়া, ছেঁড়া ছেঁড়া স্মৃতির ভেতর দিয়ে নায়ক অজয়নের গল্প।" }
     questions:
-      - { id: "q1", prompt: { en: "Who tells his life story in three parts?" }, options: { en: ["Balu", "Ajayan", "Thommy"] }, answer: 2 }
-      - { id: "q2", prompt: { en: "Whose wife does Ajayan become obsessively attracted to?" }, options: { en: ["The wife of his teacher", "A neighbour's daughter", "Suma, the wife of his foster brother Balu"] }, answer: 3 }
-      - { id: "q3", prompt: { en: "What happens in Part III?" }, options: { en: ["The two women, Suma and Nalini, become a single entity in his mind", "He marries Nalini", "He leaves the country"] }, answer: 1 }
+      - { id: "q1", prompt: { en: "Who tells his life story in three parts?", hi: "अपनी ज़िंदगी की कहानी तीन हिस्सों में कौन सुनाता है?", bn: "কে নিজের জীবনের গল্প তিন ভাগে বলে?" }, options: { en: ["Balu", "Ajayan", "Thommy"], hi: ["बालु", "अजयन", "तोम्मी"], bn: ["বালু", "অজয়ন", "তোম্মি"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Whose wife does Ajayan become obsessively attracted to?", hi: "अजयन किसकी पत्नी की तरफ़ जुनून की हद तक खिंचता है?", bn: "অজয়ন কার স্ত্রীর প্রতি পাগলের মতো আকৃষ্ট হয়?" }, options: { en: ["The wife of his teacher", "A neighbour's daughter", "Suma, the wife of his foster brother Balu"], hi: ["अपने टीचर की पत्नी", "पड़ोसी की बेटी", "सुमा, उसके मुँहबोले भाई बालु की पत्नी"], bn: ["তার শিক্ষকের স্ত্রী", "প্রতিবেশীর মেয়ে", "সুমা, তার পালিত ভাই বালুর স্ত্রী"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What happens in Part III?", hi: "तीसरे हिस्से में क्या होता है?", bn: "তৃতীয় ভাগে কী হয়?" }, options: { en: ["The two women, Suma and Nalini, become a single entity in his mind", "He marries Nalini", "He leaves the country"], hi: ["दोनों औरतें, सुमा और नलिनी, उसके दिमाग़ में एक हो जाती हैं", "वह नलिनी से शादी कर लेता है", "वह देश छोड़ देता है"], bn: ["দুই মহিলা, সুমা আর নলিনী, তার মনে এক হয়ে যায়", "সে নলিনীকে বিয়ে করে", "সে দেশ ছেড়ে চলে যায়"] }, answer: 1 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Swayamvaram_(1972_film) and https://www.wikidata.org/wiki/Q7654086, read 2026-12-16
   - id: "ml-rec-swayamvaram"
@@ -103,11 +103,11 @@ recommendations:
     year: 1972
     level: "B1"
     wikidata: "Q7654086"
-    briefing: { en: "Adoor Gopalakrishnan's first feature film, from 1972. A newly wed couple who married against their families' wishes leave their hometown and struggle to start a new life." }
+    briefing: { en: "Adoor Gopalakrishnan's first feature film, from 1972. A newly wed couple who married against their families' wishes leave their hometown and struggle to start a new life.", hi: "अडूर गोपालकृष्णन की पहली फ़ीचर फ़िल्म, 1972 की। परिवार की मर्ज़ी के ख़िलाफ़ शादी करने वाला एक नया जोड़ा अपना शहर छोड़कर नई ज़िंदगी शुरू करने की जद्दोजहद करता है।", bn: "আডুর গোপালকৃষ্ণনের প্রথম কাহিনিচিত্র, 1972 সালের। বাড়ির অমতে বিয়ে করা নতুন দম্পতি নিজেদের শহর ছেড়ে নতুন জীবন শুরু করার লড়াই করে।" }
     questions:
-      - { id: "q1", prompt: { en: "What are the names of the newly wed couple?" }, options: { en: ["Majeed and Suhra", "Jayakrishnan and Radha", "Vishwam and Sita"] }, answer: 3 }
-      - { id: "q2", prompt: { en: "What does Vishwam dream of having published in a newspaper?" }, options: { en: ["His novel Nirvriti", "A book of poems", "His diary"] }, answer: 1 }
-      - { id: "q3", prompt: { en: "Why can Sita not accept the job as a sales girl?" }, options: { en: ["Her husband forbids it", "She cannot pay the required security deposit of 1,000 rupees", "The shop closes before she starts"] }, answer: 2 }
+      - { id: "q1", prompt: { en: "What are the names of the newly wed couple?", hi: "नए जोड़े के नाम क्या हैं?", bn: "নতুন দম্পতির নাম কী?" }, options: { en: ["Majeed and Suhra", "Jayakrishnan and Radha", "Vishwam and Sita"], hi: ["मजीद और सुहरा", "जयकृष्णन और राधा", "विश्वम और सीता"], bn: ["মজীদ আর সুহরা", "জয়কৃষ্ণন আর রাধা", "বিশ্বম আর সীতা"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "What does Vishwam dream of having published in a newspaper?", hi: "विश्वम अख़बार में क्या छपवाने का सपना देखता है?", bn: "বিশ্বম খবরের কাগজে কী ছাপানোর স্বপ্ন দেখে?" }, options: { en: ["His novel Nirvriti", "A book of poems", "His diary"], hi: ["अपना उपन्यास निर्वृति", "कविताओं की किताब", "अपनी डायरी"], bn: ["তার উপন্যাস নির্বৃতি", "কবিতার বই", "নিজের ডায়েরি"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Why can Sita not accept the job as a sales girl?", hi: "सीता सेल्स गर्ल की नौकरी क्यों नहीं ले पाती?", bn: "সীতা সেলস গার্লের কাজটা নিতে পারে না কেন?" }, options: { en: ["Her husband forbids it", "She cannot pay the required security deposit of 1,000 rupees", "The shop closes before she starts"], hi: ["उसका पति मना कर देता है", "वह 1,000 रुपये की ज़मानत राशि नहीं दे पाती", "उसके काम शुरू करने से पहले दुकान बंद हो जाती है"], bn: ["তার স্বামী মানা করে", "সে 1,000 টাকা জামানত জমা দিতে পারে না", "সে কাজ শুরুর আগেই দোকান বন্ধ হয়ে যায়"] }, answer: 2 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Omanathinkal_Kidavo and https://www.wikidata.org/wiki/Q7089566, read 2026-12-16
   - id: "ml-rec-omanathinkal-kidavo"
@@ -117,11 +117,11 @@ recommendations:
     year: 1813
     level: "B1"
     wikidata: "Q7089566"
-    briefing: { en: "A lullaby composed by Irayimman Thampi in 1813 on the birth of Swathi Thirunal, the future Maharajah of Travancore. It remains one of the most popular lullabies in Malayalam." }
+    briefing: { en: "A lullaby composed by Irayimman Thampi in 1813 on the birth of Swathi Thirunal, the future Maharajah of Travancore. It remains one of the most popular lullabies in Malayalam.", hi: "इरयिम्मन तंपी की 1813 में रची लोरी, त्रावणकोर के आगे चलकर महाराजा बने स्वाति तिरुनाळ के जन्म पर। यह आज भी मलयालम की सबसे लोकप्रिय लोरियों में से है।", bn: "ইরয়িম্মন তম্পির 1813 সালে লেখা ঘুমপাড়ানি গান, ত্রিবাঙ্কুরের ভাবী মহারাজা স্বাতি তিরুনালের জন্ম উপলক্ষে। আজও মালয়ালমের সবচেয়ে জনপ্রিয় ঘুমপাড়ানি গানগুলোর একটা।" }
     questions:
-      - { id: "q1", prompt: { en: "For whom was the lullaby composed?" }, options: { en: ["The baby Swathi Thirunal of Travancore", "A child of the Zamorin", "The poet's own daughter"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Which word does the lullaby not mention?" }, options: { en: ["Mother", "Sleep", "Night"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "In which raga was it originally composed?" }, options: { en: ["Nilambari", "Navaroj", "Kurinji"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "For whom was the lullaby composed?", hi: "यह लोरी किसके लिए रची गई थी?", bn: "ঘুমপাড়ানি গানটা কার জন্য লেখা হয়েছিল?" }, options: { en: ["The baby Swathi Thirunal of Travancore", "A child of the Zamorin", "The poet's own daughter"], hi: ["त्रावणकोर के शिशु स्वाति तिरुनाळ के लिए", "ज़मोरिन के एक बच्चे के लिए", "कवि की अपनी बेटी के लिए"], bn: ["ত্রিবাঙ্কুরের শিশু স্বাতি তিরুনালের জন্য", "জামোরিনের এক সন্তানের জন্য", "কবির নিজের মেয়ের জন্য"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which word does the lullaby not mention?", hi: "लोरी में कौन-सा शब्द नहीं आता?", bn: "গানটায় কোন শব্দটা নেই?" }, options: { en: ["Mother", "Sleep", "Night"], hi: ["माँ", "नींद", "रात"], bn: ["মা", "ঘুম", "রাত"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which raga was it originally composed?", hi: "यह मूल रूप से किस राग में रची गई थी?", bn: "গানটা আদতে কোন রাগে বাঁধা হয়েছিল?" }, options: { en: ["Nilambari", "Navaroj", "Kurinji"], hi: ["नीलांबरी", "नवरोज", "कुरिंजी"], bn: ["নীলাম্বরী", "নবরোজ", "কুরিঞ্জি"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Randamoozham and https://www.wikidata.org/wiki/Q7291639, read 2026-12-16
   - id: "ml-rec-randamoozham"
@@ -132,11 +132,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q7291639"
-    briefing: { en: "A novel by M. T. Vasudevan Nair that retells the Mahabharata from the point of view of Bhima, rejecting divine intervention in favour of a human-centred portrayal." }
+    briefing: { en: "A novel by M. T. Vasudevan Nair that retells the Mahabharata from the point of view of Bhima, rejecting divine intervention in favour of a human-centred portrayal.", hi: "एम. टी. वासुदेवन नायर का उपन्यास, जो भीम की नज़र से महाभारत सुनाता है, और दैवी चमत्कार छोड़कर इंसानी नज़रिया अपनाता है।", bn: "এম. টি. বাসুদেবন নায়ারের উপন্যাস, ভীমের চোখ দিয়ে মহাভারত বলা, দৈব হস্তক্ষেপ বাদ দিয়ে মানুষকে কেন্দ্রে রেখে।" }
     questions:
-      - { id: "q1", prompt: { en: "From whose point of view does the novel retell the Mahabharata?" }, options: { en: ["Arjuna", "Bhima", "Yudhishthira"] }, answer: 2 }
-      - { id: "q2", prompt: { en: "In which weekly was it first serialised?" }, options: { en: ["Mathrubhumi Weekly", "Mangalam Weekly", "Kalakaumudi Weekly"] }, answer: 3 }
-      - { id: "q3", prompt: { en: "Which award did it win in 1985?" }, options: { en: ["The Vayalar Award", "The Jnanpith Award", "The Booker Prize"] }, answer: 1 }
+      - { id: "q1", prompt: { en: "From whose point of view does the novel retell the Mahabharata?", hi: "उपन्यास महाभारत किसकी नज़र से सुनाता है?", bn: "উপন্যাসটা কার চোখ দিয়ে মহাভারত বলে?" }, options: { en: ["Arjuna", "Bhima", "Yudhishthira"], hi: ["अर्जुन", "भीम", "युधिष्ठिर"], bn: ["অর্জুন", "ভীম", "যুধিষ্ঠির"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "In which weekly was it first serialised?", hi: "यह सबसे पहले किस साप्ताहिक में किस्तों में छपा?", bn: "প্রথমে কোন সাপ্তাহিকে ধারাবাহিক বেরিয়েছিল?" }, options: { en: ["Mathrubhumi Weekly", "Mangalam Weekly", "Kalakaumudi Weekly"], hi: ["मातृभूमि साप्ताहिक", "मंगलम साप्ताहिक", "कलाकौमुदी साप्ताहिक"], bn: ["মাতৃভূমি সাপ্তাহিক", "মঙ্গলম সাপ্তাহিক", "কলাকৌমুদী সাপ্তাহিক"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which award did it win in 1985?", hi: "1985 में इसे कौन-सा पुरस्कार मिला?", bn: "1985 সালে এটা কোন পুরস্কার পায়?" }, options: { en: ["The Vayalar Award", "The Jnanpith Award", "The Booker Prize"], hi: ["वयलार पुरस्कार", "ज्ञानपीठ पुरस्कार", "बुकर पुरस्कार"], bn: ["ভায়ালার পুরস্কার", "জ্ঞানপীঠ পুরস্কার", "বুকার পুরস্কার"] }, answer: 1 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Marthandavarma_(novel) and https://www.wikidata.org/wiki/Q3536481, read 2026-12-16
   - id: "ml-rec-marthandavarma"
@@ -147,11 +147,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q3536481"
-    briefing: { en: "A historical romance by C. V. Raman Pillai, published in 1891. It follows three protagonists who protect Marthanda Varma's claim to the throne of Venad." }
+    briefing: { en: "A historical romance by C. V. Raman Pillai, published in 1891. It follows three protagonists who protect Marthanda Varma's claim to the throne of Venad.", hi: "सी. वी. रामन पिल्लै का ऐतिहासिक रोमांस, जो 1891 में छपा। इसमें तीन मुख्य किरदार वेणाड की गद्दी पर मार्तांड वर्मा के दावे को बचाते हैं।", bn: "সি. ভি. রামন পিল্লাইয়ের ঐতিহাসিক রোমান্স, 1891 সালে প্রকাশিত। তিনজন প্রধান চরিত্র বেনাডের সিংহাসনে মার্তাণ্ড বর্মার দাবি রক্ষা করে।" }
     questions:
-      - { id: "q1", prompt: { en: "Between which years does the story take place?" }, options: { en: ["1847 and 1852", "1913 and 1918", "1727 and 1732"] }, answer: 3 }
-      - { id: "q2", prompt: { en: "The heir Marthanda Varma claims the throne of which kingdom?" }, options: { en: ["Venad", "Cochin", "Kozhikode"] }, answer: 1 }
-      - { id: "q3", prompt: { en: "What is special about the novel?" }, options: { en: ["It is the first Malayalam novel written by a woman", "It is the first historical novel published in Malayalam and in south India", "It was first printed as a travel diary"] }, answer: 2 }
+      - { id: "q1", prompt: { en: "Between which years does the story take place?", hi: "कहानी किन सालों के बीच की है?", bn: "গল্পটা কোন সালের মধ্যেকার?" }, options: { en: ["1847 and 1852", "1913 and 1918", "1727 and 1732"], hi: ["1847 और 1852", "1913 और 1918", "1727 और 1732"], bn: ["1847 আর 1852", "1913 আর 1918", "1727 আর 1732"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "The heir Marthanda Varma claims the throne of which kingdom?", hi: "वारिस मार्तांड वर्मा किस राज्य की गद्दी का दावा करते हैं?", bn: "উত্তরাধিকারী মার্তাণ্ড বর্মা কোন রাজ্যের সিংহাসন দাবি করেন?" }, options: { en: ["Venad", "Cochin", "Kozhikode"], hi: ["वेणाड", "कोचीन", "कोझिकोड"], bn: ["বেনাড", "কোচিন", "কোঝিকোড়"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "What is special about the novel?", hi: "इस उपन्यास में क्या ख़ास है?", bn: "উপন্যাসটার বিশেষত্ব কী?" }, options: { en: ["It is the first Malayalam novel written by a woman", "It is the first historical novel published in Malayalam and in south India", "It was first printed as a travel diary"], hi: ["यह किसी औरत का लिखा पहला मलयालम उपन्यास है", "यह मलयालम और दक्षिण भारत में छपा पहला ऐतिहासिक उपन्यास है", "यह पहले सफ़र की डायरी के रूप में छपा था"], bn: ["মহিলার লেখা প্রথম মালয়ালম উপন্যাস", "মালয়ালমে আর দক্ষিণ ভারতে প্রকাশিত প্রথম ঐতিহাসিক উপন্যাস", "প্রথমে ভ্রমণের ডায়েরি হিসেবে ছাপা হয়েছিল"] }, answer: 2 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Indulekha_(novel) and https://www.wikidata.org/wiki/Q3595070, read 2026-12-16
   - id: "ml-rec-indulekha"
@@ -162,11 +162,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q3595070"
-    briefing: { en: "The first major novel in Malayalam, published in 1889. It is about a beautiful, well-educated Nair woman, Indulekha, and the man she loves." }
+    briefing: { en: "The first major novel in Malayalam, published in 1889. It is about a beautiful, well-educated Nair woman, Indulekha, and the man she loves.", hi: "मलयालम का पहला बड़ा उपन्यास, जो 1889 में छपा। यह सुंदर और पढ़ी-लिखी नायर युवती इंदुलेखा और उसके प्रेमी की कहानी है।", bn: "মালয়ালমের প্রথম বড় উপন্যাস, 1889 সালে প্রকাশিত। সুন্দরী, শিক্ষিতা নায়ার তরুণী ইন্দুলেখা আর সে যাকে ভালোবাসে, তাদের গল্প।" }
     questions:
-      - { id: "q1", prompt: { en: "Who is the hero Indulekha loves?" }, options: { en: ["Madhavan", "Appunni", "Ajayan"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Where does Madhavan run away to in haste?" }, options: { en: ["Mysore", "Bengal", "Colombo"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "In which month of 1890 did the first edition go out of print?" }, options: { en: ["June", "December", "March"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who is the hero Indulekha loves?", hi: "इंदुलेखा जिस नायक से प्यार करती है वह कौन है?", bn: "ইন্দুলেখা কোন নায়ককে ভালোবাসে?" }, options: { en: ["Madhavan", "Appunni", "Ajayan"], hi: ["माधवन", "अप्पुण्णी", "अजयन"], bn: ["মাধবন", "অপ্পুণ্ণি", "অজয়ন"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where does Madhavan run away to in haste?", hi: "माधवन जल्दबाज़ी में कहाँ भाग जाता है?", bn: "মাধবন হুট করে কোথায় পালিয়ে যায়?" }, options: { en: ["Mysore", "Bengal", "Colombo"], hi: ["मैसूर", "बंगाल", "कोलंबो"], bn: ["মহীশূর", "বাংলা", "কলম্বো"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which month of 1890 did the first edition go out of print?", hi: "1890 के किस महीने में पहला संस्करण बिककर ख़त्म हो गया?", bn: "1890 সালের কোন মাসে প্রথম সংস্করণ ফুরিয়ে যায়?" }, options: { en: ["June", "December", "March"], hi: ["जून", "दिसंबर", "मार्च"], bn: ["জুন", "ডিসেম্বর", "মার্চ"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Ramanan_(play_in_verse) and https://www.wikidata.org/wiki/Q7288915, read 2026-12-16
   - id: "ml-rec-ramanan"
@@ -177,11 +177,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q7288915"
-    briefing: { en: "A play written in verse by Changampuzha Krishna Pillai in 1936, a pastoral elegy written after the death of his friend. It is the bestseller of Malayalam literature." }
+    briefing: { en: "A play written in verse by Changampuzha Krishna Pillai in 1936, a pastoral elegy written after the death of his friend. It is the bestseller of Malayalam literature.", hi: "चंगंपुझा कृष्ण पिल्लै का 1936 का पद्य नाटक, जो दोस्त की मौत के बाद लिखा गया ग्रामीण शोकगीत है। यह मलयालम साहित्य की सबसे ज़्यादा बिकने वाली किताब है।", bn: "চঙ্গম্পুঝা কৃষ্ণ পিল্লাইয়ের 1936 সালের কাব্যনাট্য, বন্ধুর মৃত্যুর পর লেখা রাখালিয়া শোকগাথা। মালয়ালম সাহিত্যের সবচেয়ে বেশি বিক্রি হওয়া বই।" }
     questions:
-      - { id: "q1", prompt: { en: "After whose death did Changampuzha write the elegy?" }, options: { en: ["His father", "His friend Edappally Raghavan Pillai", "His teacher"] }, answer: 2 }
-      - { id: "q2", prompt: { en: "What happened to the 1967 film adaptation?" }, options: { en: ["It won a National Award", "It was never released", "It was a box office flop"] }, answer: 3 }
-      - { id: "q3", prompt: { en: "What did Kerala University prescribe it as?" }, options: { en: ["A textbook in Malayalam literature", "A prize essay", "A hymn book"] }, answer: 1 }
+      - { id: "q1", prompt: { en: "After whose death did Changampuzha write the elegy?", hi: "चंगंपुझा ने यह शोकगीत किसकी मौत के बाद लिखा?", bn: "চঙ্গম্পুঝা কার মৃত্যুর পর এই শোকগাথা লেখেন?" }, options: { en: ["His father", "His friend Edappally Raghavan Pillai", "His teacher"], hi: ["उनके पिता", "उनके दोस्त एडप्पल्ली राघवन पिल्लै", "उनके टीचर"], bn: ["তাঁর বাবার", "তাঁর বন্ধু এডপ্পল্লি রাঘবন পিল্লাইয়ের", "তাঁর শিক্ষকের"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What happened to the 1967 film adaptation?", hi: "1967 की फ़िल्म का क्या हुआ?", bn: "1967 সালের সিনেমাটার কী হয়েছিল?" }, options: { en: ["It won a National Award", "It was never released", "It was a box office flop"], hi: ["उसे राष्ट्रीय पुरस्कार मिला", "वह कभी रिलीज़ नहीं हुई", "वह बॉक्स ऑफ़िस पर फ़्लॉप रही"], bn: ["জাতীয় পুরস্কার পায়", "কখনও মুক্তি পায়নি", "বক্স অফিসে ফ্লপ হয়"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "What did Kerala University prescribe it as?", hi: "केरल विश्वविद्यालय ने इसे किस रूप में चुना?", bn: "কেরালা বিশ্ববিদ্যালয় এটাকে কী হিসেবে বেছেছিল?" }, options: { en: ["A textbook in Malayalam literature", "A prize essay", "A hymn book"], hi: ["मलयालम साहित्य की पाठ्यपुस्तक", "इनामी निबंध", "भजनों की किताब"], bn: ["মালয়ালম সাহিত্যের পাঠ্যবই", "পুরস্কারের প্রবন্ধ", "ভজনের বই"] }, answer: 1 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Kayar and https://www.wikidata.org/wiki/Q13110988, read 2026-12-16
   - id: "ml-rec-kayar"
@@ -192,11 +192,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q13110988"
-    briefing: { en: "Thakazhi Sivasankara Pillai's epic novel of 1978, whose title means Coir. It follows the changing life of central Travancore across several generations." }
+    briefing: { en: "Thakazhi Sivasankara Pillai's epic novel of 1978, whose title means Coir. It follows the changing life of central Travancore across several generations.", hi: "तकझी शिवशंकर पिल्लै का 1978 का महाकाव्य जैसा उपन्यास, जिसके नाम का मतलब है नारियल की रस्सी। इसमें कई पीढ़ियों तक मध्य त्रावणकोर की बदलती ज़िंदगी है।", bn: "তাকাঝি শিবশঙ্কর পিল্লাইয়ের 1978 সালের মহাকাব্যিক উপন্যাস, নামের মানে নারকেল দড়ি। কয়েক প্রজন্ম ধরে মধ্য ত্রিবাঙ্কুরের বদলে যাওয়া জীবনের গল্প।" }
     questions:
-      - { id: "q1", prompt: { en: "Where is the novel set?" }, options: { en: ["Wayanad", "Malabar", "Kuttanad"] }, answer: 3 }
-      - { id: "q2", prompt: { en: "How many generations of characters does it cover?" }, options: { en: ["Six", "Two", "Ten"] }, answer: 1 }
-      - { id: "q3", prompt: { en: "Which epic's episodic structure gave Thakazhi the form for the novel?" }, options: { en: ["The Ramayana", "The Mahabharata", "The Bible"] }, answer: 2 }
+      - { id: "q1", prompt: { en: "Where is the novel set?", hi: "उपन्यास की कहानी कहाँ की है?", bn: "উপন্যাসটা কোথাকার?" }, options: { en: ["Wayanad", "Malabar", "Kuttanad"], hi: ["वायनाड", "मालाबार", "कुट्टनाड"], bn: ["ওয়েনাড়", "মালাবার", "কুট্টনাড"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "How many generations of characters does it cover?", hi: "इसमें कितनी पीढ़ियों के किरदार हैं?", bn: "এতে কত প্রজন্মের চরিত্র আছে?" }, options: { en: ["Six", "Two", "Ten"], hi: ["छह", "दो", "दस"], bn: ["ছয়", "দুই", "দশ"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Which epic's episodic structure gave Thakazhi the form for the novel?", hi: "किस महाकाव्य की घटना-दर-घटना बनावट से तकझी को उपन्यास का ढाँचा मिला?", bn: "কোন মহাকাব্যের পর্বে পর্বে গড়া কাঠামো থেকে তাকাঝি উপন্যাসের গড়ন পান?" }, options: { en: ["The Ramayana", "The Mahabharata", "The Bible"], hi: ["रामायण", "महाभारत", "बाइबिल"], bn: ["রামায়ণ", "মহাভারত", "বাইবেল"] }, answer: 2 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Chemmeen_(novel) and https://www.wikidata.org/wiki/Q5090595, read 2026-12-16
   - id: "ml-rec-chemmeen"
@@ -207,11 +207,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q5090595"
-    briefing: { en: "Thakazhi Sivasankara Pillai's 1956 novel about Karuthamma, the daughter of a Hindu fisherman, and Pareekutti, a Muslim trader's son. It is built on a fishermen's myth about chastity." }
+    briefing: { en: "Thakazhi Sivasankara Pillai's 1956 novel about Karuthamma, the daughter of a Hindu fisherman, and Pareekutti, a Muslim trader's son. It is built on a fishermen's myth about chastity.", hi: "तकझी शिवशंकर पिल्लै का 1956 का उपन्यास, हिंदू मछुआरे की बेटी करुत्तम्मा और मुसलमान व्यापारी के बेटे परीकुट्टी की कहानी। यह पवित्रता को लेकर मछुआरों के एक मिथक पर बना है।", bn: "তাকাঝি শিবশঙ্কর পিল্লাইয়ের 1956 সালের উপন্যাস, হিন্দু জেলের মেয়ে করুত্তম্মা আর মুসলমান ব্যবসায়ীর ছেলে পরীকুট্টির গল্প। সতীত্ব নিয়ে জেলেদের এক লোকবিশ্বাসের ওপর গড়া।" }
     questions:
-      - { id: "q1", prompt: { en: "Who is Pareekutti?" }, options: { en: ["The son of a Muslim fish wholesaler", "A Hindu priest", "A boat builder"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What do the fishermen call the Sea Goddess?" }, options: { en: ["Bhagavathi", "Kadalamma, meaning Mother Sea", "Ammu"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which award did the novel win in 1957?" }, options: { en: ["The Jnanpith Award", "The Booker Prize", "The Kendra Sahitya Akademi Award"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who is Pareekutti?", hi: "परीकुट्टी कौन है?", bn: "পরীকুট্টি কে?" }, options: { en: ["The son of a Muslim fish wholesaler", "A Hindu priest", "A boat builder"], hi: ["मछली के मुसलमान थोक व्यापारी का बेटा", "एक हिंदू पुजारी", "नाव बनाने वाला"], bn: ["মুসলমান মাছের পাইকারের ছেলে", "একজন হিন্দু পুরোহিত", "নৌকোর কারিগর"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What do the fishermen call the Sea Goddess?", hi: "मछुआरे समुद्र की देवी को क्या कहते हैं?", bn: "জেলেরা সমুদ্রদেবীকে কী বলে?" }, options: { en: ["Bhagavathi", "Kadalamma, meaning Mother Sea", "Ammu"], hi: ["भगवती", "कडलम्मा, यानी समुद्र माँ", "अम्मु"], bn: ["ভগবতী", "কডলম্মা, মানে সমুদ্র-মা", "অম্মু"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the novel win in 1957?", hi: "1957 में उपन्यास को कौन-सा पुरस्कार मिला?", bn: "1957 সালে উপন্যাসটা কোন পুরস্কার পায়?" }, options: { en: ["The Jnanpith Award", "The Booker Prize", "The Kendra Sahitya Akademi Award"], hi: ["ज्ञानपीठ पुरस्कार", "बुकर पुरस्कार", "केंद्रीय साहित्य अकादमी पुरस्कार"], bn: ["জ্ঞানপীঠ পুরস্কার", "বুকার পুরস্কার", "কেন্দ্রীয় সাহিত্য অকাদেমি পুরস্কার"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Agnisakshi_(novel) and https://www.wikidata.org/wiki/Q13109799, read 2026-12-16
   - id: "ml-rec-agnisakshi"
@@ -222,11 +222,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q13109799"
-    briefing: { en: "Lalithambika Antharjanam's only novel, published as a book in 1976. It tells of a Nambudiri woman drawn into the struggle for social and political emancipation." }
+    briefing: { en: "Lalithambika Antharjanam's only novel, published as a book in 1976. It tells of a Nambudiri woman drawn into the struggle for social and political emancipation.", hi: "ललितांबिका अंतर्जनम का इकलौता उपन्यास, जो 1976 में किताब बनकर छपा। यह सामाजिक और राजनीतिक मुक्ति की लड़ाई में उतरी एक नंबूदिरी औरत की कहानी है।", bn: "ললিতাম্বিকা অন্তর্জনমের একমাত্র উপন্যাস, 1976 সালে বই হয়ে বেরোয়। সামাজিক আর রাজনৈতিক মুক্তির লড়াইয়ে জড়িয়ে পড়া এক নাম্বুদিরি মহিলার গল্প।" }
     questions:
-      - { id: "q1", prompt: { en: "What is the name of the heroine married to Unni Nambudiri?" }, options: { en: ["Indulekha", "Thethikutty", "Karuthamma"] }, answer: 2 }
-      - { id: "q2", prompt: { en: "Where does she finally meet her old friend Thankam?" }, options: { en: ["In Madras", "At a temple in Guruvayur", "In the Himalayas"] }, answer: 3 }
-      - { id: "q3", prompt: { en: "In which weekly was the novel first serialised?" }, options: { en: ["Mathrubhumi Illustrated Weekly", "Kalakaumudi Weekly", "Deepika Weekly"] }, answer: 1 }
+      - { id: "q1", prompt: { en: "What is the name of the heroine married to Unni Nambudiri?", hi: "उण्णी नंबूदिरी से ब्याही नायिका का नाम क्या है?", bn: "উণ্ণি নাম্বুদিরির স্ত্রী, নায়িকার নাম কী?" }, options: { en: ["Indulekha", "Thethikutty", "Karuthamma"], hi: ["इंदुलेखा", "तेतिक्कुट्टी", "करुत्तम्मा"], bn: ["ইন্দুলেখা", "তেতিক্কুট্টি", "করুত্তম্মা"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Where does she finally meet her old friend Thankam?", hi: "आख़िर में वह अपनी पुरानी सहेली तंकम से कहाँ मिलती है?", bn: "শেষে পুরোনো বান্ধবী তঙ্কমের সঙ্গে তার কোথায় দেখা হয়?" }, options: { en: ["In Madras", "At a temple in Guruvayur", "In the Himalayas"], hi: ["मद्रास में", "गुरुवायूर के एक मंदिर में", "हिमालय में"], bn: ["মাদ্রাজে", "গুরুভায়ুরের একটা মন্দিরে", "হিমালয়ে"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "In which weekly was the novel first serialised?", hi: "यह उपन्यास सबसे पहले किस साप्ताहिक में किस्तों में छपा?", bn: "উপন্যাসটা প্রথমে কোন সাপ্তাহিকে ধারাবাহিক বেরিয়েছিল?" }, options: { en: ["Mathrubhumi Illustrated Weekly", "Kalakaumudi Weekly", "Deepika Weekly"], hi: ["मातृभूमि इलस्ट्रेटेड वीकली", "कलाकौमुदी साप्ताहिक", "दीपिका साप्ताहिक"], bn: ["মাতৃভূমি ইলাস্ট্রেটেড উইকলি", "কলাকৌমুদী সাপ্তাহিক", "দীপিকা সাপ্তাহিক"] }, answer: 1 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Ntuppuppakkoranendarnnu and https://www.wikidata.org/wiki/Q17040352, read 2026-12-16
   - id: "ml-rec-ntuppuppakkoranendarnnu"
@@ -237,11 +237,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q17040352"
-    briefing: { en: "A novella by Vaikom Muhammad Basheer, published in 1951 and one of his most famous works. It is a love story with humour, centred on Kunjupattumma's mother, who boasts of the family's past glory." }
+    briefing: { en: "A novella by Vaikom Muhammad Basheer, published in 1951 and one of his most famous works. It is a love story with humour, centred on Kunjupattumma's mother, who boasts of the family's past glory.", hi: "वैक्कम मुहम्मद बशीर का 1951 का लघु उपन्यास, उनकी सबसे मशहूर रचनाओं में से एक। यह हँसी वाली प्रेम कहानी है, जिसके केंद्र में कुंजुपात्तुम्मा की माँ हैं, जो परिवार की पुरानी शान के क़िस्से सुनाती रहती हैं।", bn: "ভাইকম মুহাম্মদ বশীরের 1951 সালের নভেলা, তাঁর সবচেয়ে বিখ্যাত লেখাগুলোর একটা। মজা মেশানো প্রেমের গল্প, কেন্দ্রে আছেন কুঞ্জুপাত্তুম্মার মা, যিনি পরিবারের পুরোনো গৌরব নিয়ে বড়াই করেন।" }
     questions:
-      - { id: "q1", prompt: { en: "What does the title mean in English?" }, options: { en: ["My Goat Ate My Books", "Walls", "My Granddad Had an Elephant!"] }, answer: 3 }
-      - { id: "q2", prompt: { en: "Whom does Kunjupattumma love?" }, options: { en: ["Nisar Ahmed", "Majeed", "Madhavan"] }, answer: 1 }
-      - { id: "q3", prompt: { en: "Who is the dominant character of the story?" }, options: { en: ["Nisar Ahmed's father", "Kunjupattumma's mother", "The village headman"] }, answer: 2 }
+      - { id: "q1", prompt: { en: "What does the title mean in English?", hi: "नाम का मतलब क्या है?", bn: "নামটার মানে কী?" }, options: { en: ["My Goat Ate My Books", "Walls", "My Granddad Had an Elephant!"], hi: ["मेरी बकरी ने मेरी किताबें खा लीं", "दीवारें", "मेरे दादाजी के पास एक हाथी था!"], bn: ["আমার ছাগল আমার বই খেয়ে ফেলেছে", "দেওয়াল", "আমার দাদুর একটা হাতি ছিল!"] }, answer: 3 }
+      - { id: "q2", prompt: { en: "Whom does Kunjupattumma love?", hi: "कुंजुपात्तुम्मा किससे प्यार करती है?", bn: "কুঞ্জুপাত্তুম্মা কাকে ভালোবাসে?" }, options: { en: ["Nisar Ahmed", "Majeed", "Madhavan"], hi: ["निसार अहमद", "मजीद", "माधवन"], bn: ["নিসার আহমদ", "মজীদ", "মাধবন"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Who is the dominant character of the story?", hi: "कहानी का सबसे असरदार किरदार कौन है?", bn: "গল্পের সবচেয়ে জোরালো চরিত্র কে?" }, options: { en: ["Nisar Ahmed's father", "Kunjupattumma's mother", "The village headman"], hi: ["निसार अहमद के पिता", "कुंजुपात्तुम्मा की माँ", "गाँव का मुखिया"], bn: ["নিসার আহমদের বাবা", "কুঞ্জুপাত্তুম্মার মা", "গ্রামের মোড়ল"] }, answer: 2 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Naalukettu_(novel) and https://www.wikidata.org/wiki/Q16387238, read 2026-12-16
   - id: "ml-rec-naalukettu"
@@ -252,11 +252,11 @@ recommendations:
     level: "B1"
     script: "malayalam"
     wikidata: "Q16387238"
-    briefing: { en: "M. T. Vasudevan Nair's first major novel, published in 1958. It is set in a declining traditional joint family of Kerala, and its hero is a young man called Appunni." }
+    briefing: { en: "M. T. Vasudevan Nair's first major novel, published in 1958. It is set in a declining traditional joint family of Kerala, and its hero is a young man called Appunni.", hi: "एम. टी. वासुदेवन नायर का पहला बड़ा उपन्यास, जो 1958 में छपा। यह केरल के एक बिखरते पारंपरिक संयुक्त परिवार की कहानी है, और इसका नायक नौजवान अप्पुण्णी है।", bn: "এম. টি. বাসুদেবন নায়ারের প্রথম বড় উপন্যাস, 1958 সালে প্রকাশিত। কেরালার এক ভাঙনধরা সনাতন যৌথ পরিবারের গল্প, নায়ক অপ্পুণ্ণি নামে এক যুবক।" }
     questions:
-      - { id: "q1", prompt: { en: "What does the title name?" }, options: { en: ["The traditional ancestral home of a Nair joint family", "A kind of boat", "A temple festival"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What is the name of the hero?" }, options: { en: ["Ravi", "Appunni", "Madhavan"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which award did it receive in 1959?" }, options: { en: ["The Jnanpith Award", "The Padma Shri", "The Kerala Sahitya Akademi Award"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does the title name?", hi: "शीर्षक किस चीज़ का नाम है?", bn: "বইয়ের নামটা কীসের?" }, options: { en: ["The traditional ancestral home of a Nair joint family", "A kind of boat", "A temple festival"], hi: ["नायर संयुक्त परिवार का पारंपरिक पुश्तैनी घर", "एक तरह की नाव", "मंदिर का एक त्योहार"], bn: ["নায়ার যৌথ পরিবারের সনাতন পৈতৃক বাড়ি", "এক রকম নৌকো", "মন্দিরের একটা উৎসব"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of the hero?", hi: "नायक का नाम क्या है?", bn: "নায়কের নাম কী?" }, options: { en: ["Ravi", "Appunni", "Madhavan"], hi: ["रवि", "अप्पुण्णी", "माधवन"], bn: ["রবি", "অপ্পুণ্ণি", "মাধবন"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did it receive in 1959?", hi: "1959 में इसे कौन-सा पुरस्कार मिला?", bn: "1959 সালে এটা কোন পুরস্কার পায়?" }, options: { en: ["The Jnanpith Award", "The Padma Shri", "The Kerala Sahitya Akademi Award"], hi: ["ज्ञानपीठ पुरस्कार", "पद्मश्री", "केरल साहित्य अकादमी पुरस्कार"], bn: ["জ্ঞানপীঠ পুরস্কার", "পদ্মশ্রী", "কেরালা সাহিত্য অকাদেমি পুরস্কার"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Bobanum_Moliyum_(comics) and https://www.wikidata.org/wiki/Q4934573, read 2026-12-17
   - id: "ml-rec-bobanum-moliyum-comic"
@@ -266,9 +266,9 @@ recommendations:
     year: 1962
     level: "B1"
     wikidata: "Q4934573"
-    briefing: { en: "A weekly satirical comic series about the twin children Boban and Molly, created by the cartoonist Toms. It first appeared in 1962 and mixes childish pranks with social and political satire." }
+    briefing: { en: "A weekly satirical comic series about the twin children Boban and Molly, created by the cartoonist Toms. It first appeared in 1962 and mixes childish pranks with social and political satire.", hi: "जुड़वाँ बच्चों बोबन और मॉली की साप्ताहिक व्यंग्य कॉमिक, जिसे कार्टूनिस्ट टॉम्स ने बनाया। यह पहली बार 1962 में आई और इसमें बचपन की शरारतों के साथ सामाजिक और राजनीतिक व्यंग्य है।", bn: "যমজ ভাইবোন বোবন আর মলিকে নিয়ে সাপ্তাহিক ব্যঙ্গ কমিক, কার্টুনিস্ট টমসের তৈরি। প্রথম বেরোয় 1962 সালে, ছোটদের দুষ্টুমির সঙ্গে মেশানো সামাজিক আর রাজনৈতিক ব্যঙ্গ।" }
     questions:
-      - { id: "q1", prompt: { en: "Under which pen name did V. T. Thomas create the series?" }, options: { en: ["Toms", "Thampy", "Tomy"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Which weekly published the strip for almost four decades?" }, options: { en: ["Mathrubhumi", "Malayala Manorama", "Kerala Kaumudi"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Where is the fictional village of the series set?" }, options: { en: ["Malabar", "Kochi city", "Central Travancore"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Under which pen name did V. T. Thomas create the series?", hi: "वी. टी. थॉमस ने किस नाम से यह कॉमिक बनाई?", bn: "ভি. টি. টমাস কোন ছদ্মনামে এই কমিক বানান?" }, options: { en: ["Toms", "Thampy", "Tomy"], hi: ["टॉम्स", "तंपी", "टॉमी"], bn: ["টমস", "তম্পি", "টমি"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Which weekly published the strip for almost four decades?", hi: "क़रीब चालीस साल तक यह किस साप्ताहिक में छपी?", bn: "প্রায় চার দশক ধরে কোন সাপ্তাহিকে এটা বেরিয়েছে?" }, options: { en: ["Mathrubhumi", "Malayala Manorama", "Kerala Kaumudi"], hi: ["मातृभूमि", "मलयाला मनोरमा", "केरल कौमुदी"], bn: ["মাতৃভূমি", "মালয়ালা মনোরমা", "কেরল কৌমুদী"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Where is the fictional village of the series set?", hi: "कॉमिक का काल्पनिक गाँव कहाँ है?", bn: "কমিকের কাল্পনিক গ্রামটা কোথায়?" }, options: { en: ["Malabar", "Kochi city", "Central Travancore"], hi: ["मालाबार", "कोच्चि शहर में", "मध्य त्रावणकोर में"], bn: ["মালাবার", "কোচি শহরে", "মধ্য ত্রিবাঙ্কুরে"] }, answer: 3 }
     tags: ["unreviewed"]

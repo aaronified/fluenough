@@ -1,0 +1,20 @@
+schema: 1
+id: "ml-bn-grammar-continuous"
+kind: "layer"
+core: "ml-grammar-continuous"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমে চলতে থাকা কাজ"
+description: "যে কাজ চলছে তার ক্রিয়া: ক্রিয়ার অতীতের মূল আর കൊണ്ടിരിക്കുന്നു (koṇṭirikkunnu, চলছে)। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "যে কাজ এখন চলছে"
+  slot_name: "রূপ"
+  slots:
+    "statement": "সাধারণ কথা"
+    "negative": "না-বাচক"
+  entries:
+    "poka": "যাওয়া"
+    "kazhikka": "খাওয়া"
+    "varika": "আসা"
+    "kudikka": "খাওয়া (জল, চা)"

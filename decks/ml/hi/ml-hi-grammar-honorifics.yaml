@@ -1,0 +1,19 @@
+schema: 1
+id: "ml-hi-grammar-honorifics"
+kind: "layer"
+core: "ml-grammar-honorifics"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मलयालम में आदर वाले रूप"
+description: "'तुम' और 'वह' कहने का आदर वाला तरीक़ा, अंग्रेज़ी विकिपीडिया लेख के सर्वनाम वाले हिस्से से। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "सादा और आदर वाला"
+  slot_name: "रूप"
+  slots:
+    "respectful": "आदर वाला रूप"
+  entries:
+    "nee": "तुम (अनौपचारिक, एक व्यक्ति)"
+    "avan": "वह (लड़का, आदमी)"
+    "aval": "वह (लड़की, औरत)"
+  notes: "अनौपचारिक നീ (nī) का औपचारिक रूप നിങ്ങൾ (niṅṅaḷ) है और आदर या दफ़्तरी रूप താങ്കൾ (tāṅkaḷ), और आदर दिखाने के लिए बहुवचन അവർ (avar) एक व्यक्ति के लिए भी आता है; स्रोत: अंग्रेज़ी विकिपीडिया, Malayalam grammar, Nouns (Pronouns)।"

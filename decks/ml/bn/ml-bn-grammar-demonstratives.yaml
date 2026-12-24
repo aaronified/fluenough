@@ -1,0 +1,19 @@
+schema: 1
+id: "ml-bn-grammar-demonstratives"
+kind: "layer"
+core: "ml-grammar-demonstratives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমে এটা আর ওটা"
+description: "এটা আর ওটা: ഇത് (ith) আর അത് (ath) একা, বিশেষ্যের আগে, আর বহুবচনে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "এটা আর ওটা: একা, বিশেষ্যের আগে, আর বহুবচন"
+  slot_name: "রূপ"
+  slots:
+    "alone": "একা, সর্বনাম হিসেবে"
+    "before-noun": "বিশেষ্যের আগে"
+    "plural": "বহুবচন"
+  entries:
+    "ith": "এটা"
+    "ath": "ওটা"

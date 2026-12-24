@@ -1,0 +1,21 @@
+schema: 1
+id: "ml-bn-grammar-past-more"
+kind: "layer"
+core: "ml-grammar-past-more"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমের অতীত: আরও রূপ"
+description: "একটা ক্রিয়ার অতীতের রূপ: সাধারণ, চলছিল, হয়ে গিয়েছিল, চলে আসছিল আর অভ্যাস, ইংরেজি উইকিপিডিয়া নিবন্ধের সারণি থেকে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "অতীত কাল আর তার রকমফের"
+  slot_name: "রূপ"
+  slots:
+    "simple": "সাধারণ অতীত (করল)"
+    "continuous": "চলছিল (করছিল)"
+    "perfect": "তার আগেই হয়ে গিয়েছিল"
+    "perfect-continuous": "তার আগে থেকে চলে আসছিল"
+    "habitual": "আগেকার অভ্যাস (করত)"
+  entries:
+    "poka": "যাওয়া"
+  notes: "പോകുക (pōkuka)-এর অতীতে প্রতিটা রকমের একটা রূপ আছে, সাধারণ പോയി (pōyi) থেকে പോയിരുന്നു (pōyirunnu) পর্যন্ত, যেটা বলে কাজটা আগেই হয়ে গিয়েছিল; সূত্র: ইংরেজি উইকিপিডিয়া, Malayalam grammar, Aspect (പോകുക (pōkuka)-এর সারণি)।"

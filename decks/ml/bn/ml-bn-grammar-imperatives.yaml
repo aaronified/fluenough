@@ -1,0 +1,22 @@
+schema: 1
+id: "ml-bn-grammar-imperatives"
+kind: "layer"
+core: "ml-grammar-imperatives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমে ভদ্র অনুরোধ আর নিষেধ"
+description: "একটা ক্রিয়ার ভদ্র অনুরোধ আর 'কোরো না' বলার পাঁচটা উপায়, ইংরেজি উইকিপিডিয়া নিবন্ধ থেকে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "অনুরোধ আর নিষেধ"
+  slot_name: "রূপ"
+  slots:
+    "polite": "ভদ্র অনুরোধ, \"করুন!\""
+    "dont-low": "করিস না, তাচ্ছিল্য বা জোর করে"
+    "dont-plain": "কোরো না, ভদ্র নয়"
+    "dont-polite": "দয়া করে করবেন না"
+    "dont-advice": "করা উচিত নয়, পরামর্শ হিসেবে"
+    "dont-forbid": "একদম করা চলবে না, নিষেধ"
+  entries:
+    "ceyyuka": "করা"
+  notes: "ভদ্র অনুরোধ হয় -ക (-ka) দিয়ে, যেমন ചെയ്യുക (ceyyuka), আর পাঁচটা নিষেধের সুর আলাদা, তাচ্ছিল্যের ചെയ്യല്ലേ (ceyyallē) থেকে মানা করার ചെയ്യണ്ട (ceyyaṇṭa) পর্যন্ত; সূত্র: ইংরেজি উইকিপিডিয়া, Malayalam grammar, Mood (Imperative) আর Negation (Prohibitive)।"

@@ -1,0 +1,18 @@
+schema: 1
+id: "ml-bn-grammar-likes"
+kind: "layer"
+core: "ml-grammar-likes"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমে 'ভালো লাগা': 'আমার' রূপ দিয়ে"
+description: "ভালো লাগা বলতে, বাংলার 'আমার ভালো লাগে'-র মতোই, যার ভালো লাগে তার 'কে/র' রূপ আর ഇഷ്ടം (iṣṭaṁ, পছন্দ) বসে: എനിക്ക് (enikk) ഇഷ്ടമാണ് (iṣṭamāṇ), আমার ভালো লাগে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ভালো লাগা: যার ভালো লাগে সে 'কে/র' রূপে"
+  slot_name: "রূপ"
+  slots:
+    "statement": "সাধারণ কথা"
+    "negative": "না-বাচক"
+    "question": "প্রশ্ন"
+  entries:
+    "ishtam": "ভালো লাগা; পছন্দ"

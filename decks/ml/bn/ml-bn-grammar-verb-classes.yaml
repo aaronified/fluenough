@@ -1,0 +1,28 @@
+schema: 1
+id: "ml-bn-grammar-verb-classes"
+kind: "layer"
+core: "ml-grammar-verb-classes"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অতীত কালে ক্রিয়ার শ্রেণি"
+description: "অতীত কালে ক্রিয়ার আরও শ্রেণি, প্রতিটার একটা করে উদাহরণ, ইংরেজি উইকিপিডিয়া নিবন্ধের নিয়মের সারণি থেকে। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "শ্রেণি অনুযায়ী অতীত কাল"
+  slot_name: "রূপ"
+  slots:
+    "past": "অতীত কাল"
+  entries:
+    "kuttuka": "যোগ করা; বাড়ানো"
+    "niruka": "জ্বালা করা; ব্যথা করা"
+    "pattuka": "আটকে যাওয়া; লেগে থাকা"
+    "natattuka": "আয়োজন করা; চালানো"
+    "urukuka": "গলে যাওয়া"
+    "munnuka": "ডুবে যাওয়া"
+    "ennuka": "গোনা"
+    "tuppuka": "থুতু ফেলা"
+    "tonnuka": "মনে হওয়া; লাগা"
+    "padaruka": "ছড়িয়ে পড়া"
+    "uruluka": "গড়ানো"
+    "tanukkuka": "ঠান্ডা হওয়া"
+  notes: "বেশিরভাগ শ্রেণির অতীত -ഇ (-i)-এ শেষ হয়, যেমন കൂട്ടുക (kūṭṭuka) থেকে കൂട്ടി (kūṭṭi), তবে হ্রস্ব স্বরের পরে -രുക (-ruka) থাকা শ্রেণিতে -ർന്നു (-ṟnnu) লাগে, যেমন പടരുക (paṭaruka) থেকে പടർന്നു (paṭarnnu); সূত্র: ইংরেজি উইকিপিডিয়া, Malayalam grammar, Past tense (Common Past Tense Formations)।"

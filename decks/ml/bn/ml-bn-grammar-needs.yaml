@@ -1,0 +1,18 @@
+schema: 1
+id: "ml-bn-grammar-needs"
+kind: "layer"
+core: "ml-grammar-needs"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমে 'চাই, লাগবে'"
+description: "വേണം (vēṇaṁ, চাই) শব্দটা, যা দিয়ে বলা হয় কার কী দরকার, সঙ্গে না-বাচক আর প্রশ্ন। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "চাই: যা দরকার সেটাই কর্তা"
+  slot_name: "রূপ"
+  slots:
+    "statement": "সাধারণ কথা"
+    "negative": "না-বাচক"
+    "question": "প্রশ্ন"
+  entries:
+    "venam": "চাই; লাগবে"
