@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 - **Five more app languages.** The app now speaks Hindi, Bengali, Gujarati, Tamil and Telugu, following your phone or the language you choose in Settings.
+- **Set badges in your language.** On the badges page, every set, such as Weather or Present tense, is now named in the app's language instead of some staying in English.
 
 ## [0.15.6] - 2026-12-13
 
