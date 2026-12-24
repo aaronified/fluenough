@@ -218,6 +218,7 @@ CODE_RE = re.compile(r"[a-z]{2,3}")
 # a ref that names it is refused.
 MODES = {"recognition", "production", "listening", "grammar", "speaking",
          "grammarUnderstood"}
+VOCABULARY_MODES = ("recognition", "production", "listening", "speaking")
 POS = {"noun", "verb", "adj", "adv", "phrase", "particle", "other", "pronoun"}
 # A card of a script's decks may also be a letter or a digit (#522, step 7):
 # Hear asks for what was heard. Only a card has it, never a sense or a rules
@@ -7823,31 +7824,32 @@ KIND_HEADER_KEYS = ("genre", "level", "hidden", "professional", "section", "weav
 SHARED_DIRS = ("creators", "recommendations")
 
 # D1: the one place a genre's rules are written. `kinds` the header `kind` it
-# may have; `modes` the question types a card may carry (a genre only narrows
-# the fixed set of #107, never adds to it); `pos` the parts of speech a card
+# may have; `skills` the skills a card may be asked in (a genre only narrows the
+# fixed set of #107, never adds to it), so a card's `modes`, which lists what it
+# is left out of, names every other vocabulary skill (_check_genre_modes); `pos` the parts of speech a card
 # may have (None: any), `pos_required` whether a card must name one; `source`
 # and `creator` whether every card needs them (a creator not for an anonymous
 # author); `register` and `usage` what every card must carry; `review`
 # whether the deck is tagged "unreviewed" or "reviewed".
 GENRES: dict[str, dict] = {
     "culture": {"kinds": ("vocab", "reading"),
-                "modes": frozenset({"recognition", "listening"}),
+                "skills": frozenset({"recognition", "listening"}),
                 "pos": frozenset({"phrase", "noun"}), "pos_required": False,
                 "source": True, "creator": True, "register": False, "usage": False,
                 "review": True},
     "proverbs": {"kinds": ("vocab",),
-                 "modes": frozenset({"recognition", "listening"}),
+                 "skills": frozenset({"recognition", "listening"}),
                  "pos": frozenset({"phrase"}), "pos_required": True,
                  "source": True, "creator": False, "register": True, "usage": False,
                  "review": False},
     "multiword": {"kinds": ("vocab", "grammar"),
-                  "modes": frozenset({"recognition", "production", "listening",
-                                      "grammar"}),
+                  "skills": frozenset({"recognition", "production", "listening",
+                                       "grammar"}),
                   "pos": None, "pos_required": False,
                   "source": False, "creator": False, "register": False, "usage": True,
                   "review": False},
     "professional": {"kinds": ("vocab", "reading"),
-                     "modes": frozenset({"recognition", "production", "listening"}),
+                     "skills": frozenset({"recognition", "production", "listening"}),
                      "pos": None, "pos_required": False,
                      "source": False, "creator": False, "register": False, "usage": False,
                      "review": True},
@@ -8418,6 +8420,33 @@ def _check_character_level(r: Report, where: str, value: object,
                            f"({', '.join(str(v) for v in allowed)})")
 
 
+def _check_genre_modes(r: Report, where: str, card: dict, spec: dict,
+                       genre: str | None, kind: str | None, is_ref: bool) -> None:
+    """A genre card's `modes` lists the skills it is left out of, as on every
+    card (#2388): each vocabulary skill its genre does not ask, and never
+    recognition, which every genre asks."""
+    if is_ref and "modes" not in card:
+        return  # The word keeps the skills it is taught in where it is written.
+    modes = card.get("modes")
+    if modes is None:
+        modes = []
+    if not isinstance(modes, list):
+        return  # _check_modes says so.
+    if "grammar" in modes and "grammar" not in spec["skills"]:
+        r.error(where, f"mode 'grammar' is not allowed on a {genre} card, which "
+                       f"has no grammar skill to leave out")
+    if kind == "grammar":
+        return  # A pattern's cell leaves out all four vocabulary skills.
+    if "recognition" in modes:
+        r.error(where, f"modes lists the skills a card is left out of, and a "
+                       f"{genre} card is always asked recognition")
+    missing = [m for m in VOCABULARY_MODES
+               if m not in spec["skills"] and m not in modes]
+    if missing:
+        r.error(where, f"modes must leave out {' and '.join(missing)} on a {genre} "
+                       f"card: it lists the skills a card is not asked")
+
+
 def _check_kind_cards(r: Report, raw: dict, spec: dict | None, genre: str | None,
                       deck_level: str | None, kind: str | None) -> None:
     lang = r.lang_code
@@ -8445,11 +8474,8 @@ def _check_kind_cards(r: Report, raw: dict, spec: dict | None, genre: str | None
                 items.append((f"passage {pid}" if _is_str(pid) else f"passages[{i}]",
                               passage, False, text))
     for where, card, is_ref, target in items:
-        if "modes" in card and spec is not None and isinstance(card["modes"], list):
-            for m in card["modes"]:
-                if isinstance(m, str) and m in MODES and m not in spec["modes"]:
-                    r.error(where, f"mode {m!r} is not allowed on a {genre} card "
-                                   f"({', '.join(sorted(spec['modes']))})")
+        if spec is not None and not where.startswith("passage"):
+            _check_genre_modes(r, where, card, spec, genre, kind, is_ref)
         if is_ref:
             continue
         if "level" in card:

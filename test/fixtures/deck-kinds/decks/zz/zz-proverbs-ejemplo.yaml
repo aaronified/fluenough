@@ -12,7 +12,7 @@ cards:
     target: "Agua que no has de beber, déjala correr."
     pos: "phrase"
     register: "neutral"
-    modes: ["recognition", "listening"]
+    modes: ["production", "speaking"]
     notes:
       - { id: "literal", kind: "note" }
     source:
@@ -27,7 +27,7 @@ cards:
     target: "Quien madruga, encuentra."
     pos: "phrase"
     register: "informal"
-    modes: ["recognition"]
+    modes: ["production", "listening", "speaking"]
     source:
       author: "anonymous"
       collection: "Refranes de prueba"

@@ -64,8 +64,11 @@ change; it would need `min_app` for every genre deck, which D9 does anyway.)
 | `professional` | `vocab`, `reading` | The field's vocabulary and phrases | `recognition`, `production` (words), `listening`; `speaking` when #89 ships | `professional` (a profession id, D8); `hidden: true`; `level`; tag `unreviewed` or `reviewed`; a second reviewer for the field is recorded as `checked_by` with `role: field` |
 
 The question types stay the fixed set of #107; a genre only **narrows** which
-a card may carry, never adds one. The validator refuses a card whose `modes`
-names a type its deck's genre does not list. The app never checks genre to
+a card may be asked, never adds one. `modes` lists what a card is left out of
+(#522), so a genre card's `modes` names every vocabulary skill its genre does
+not ask (`["production", "speaking"]` on a culture card or proverb,
+`["speaking"]` on a multi-word verb or professional card), and the validator
+refuses a card that does not (#2388). The app never checks genre to
 decide a mode: it reads `modes` and `pos` as it does today.
 
 A **professional deck is one situation of one profession in one language**

@@ -60,7 +60,7 @@ cards:
     target: "Más vale tarde que nunca."
     pos: "phrase"
     register: "neutral"
-    modes: ["recognition", "listening"]
+    modes: ["production", "speaking"]
 $_sourceProverb
 ''',
   'decks/zz/en/zz-en-proverbs-lugar.yaml': '''
@@ -89,7 +89,7 @@ cards:
   - id: "zz-7201"
     target: "Caminante, no hay camino, se hace camino al andar."
     pos: "phrase"
-    modes: ["recognition", "listening"]
+    modes: ["production", "speaking"]
 $_sourceStanza
 ''',
   'decks/zz/en/zz-en-culture-verso.yaml': '''
@@ -165,13 +165,13 @@ cards:
     target: "A buen entendedor, pocas palabras bastan."
     pos: "phrase"
     register: "neutral"
-    modes: ["recognition", "listening"]
+    modes: ["production", "speaking"]
 $_sourceProverb
   - id: "zz-7103"
     target: "Quien mucho abarca, poco aprieta."
     pos: "phrase"
     register: "neutral"
-    modes: ["recognition", "listening"]
+    modes: ["production", "speaking"]
 $_sourceProverb
 ''',
   'decks/zz/en/zz-en-proverbs-mas.yaml': '''

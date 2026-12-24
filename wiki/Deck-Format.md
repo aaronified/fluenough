@@ -4197,17 +4197,24 @@ fact carries its own text in every language it is written in. It has
 Culture, proverb, multi-word-verb and professional decks arrive as data on
 `decks-live`; the design and the reasons are in
 [Plan-Deck-Kinds-And-Topics](Plan-Deck-Kinds-And-Topics). The question types
-stay the fixed set of #107: a genre only narrows which a card may carry.
+stay the fixed set of #107: a genre only narrows which a card may be asked.
 
 **Header.** `genre`, `level`, `hidden`, `professional`, `section` and `weave`
 (table above), all on the core or single file and never on a layer.
 
-| `genre` | Header `kind` | A card may carry `modes` | Also required |
-|---|---|---|---|
-| `culture` | `vocab` (`pos: phrase`), `reading` | `recognition`, `listening` (a reading deck's questions take `reading`); never `production` or `grammar` | `level`, a `source` block and a `creator` on every card |
-| `proverbs` | `vocab` | `recognition`, `listening` | `level`, a `source` block and a `register` on every card |
-| `multiword` | `vocab`, `grammar` | `recognition`, `production`, `listening`, `grammar` on a pattern's cells | `level`, a `usage` note on every card |
-| `professional` | `vocab`, `reading` | `recognition`, `production`, `listening` | `professional`, `hidden: true`, `level`; one deck is one situation of one profession in one language |
+| `genre` | Header `kind` | A card is asked | Its `modes` (what it is left out of) | Also required |
+|---|---|---|---|---|
+| `culture` | `vocab` (`pos: phrase`), `reading` | `recognition`, `listening` (a reading deck's questions take `reading`); never `production` or `grammar` | `["production", "speaking"]` | `level`, a `source` block and a `creator` on every card |
+| `proverbs` | `vocab` | `recognition`, `listening` | `["production", "speaking"]` | `level`, a `source` block and a `register` on every card |
+| `multiword` | `vocab`, `grammar` | `recognition`, `production`, `listening`, `grammar` on a pattern's cells | `["speaking"]` | `level`, a `usage` note on every card |
+| `professional` | `vocab`, `reading` | `recognition`, `production`, `listening` | `["speaking"]` | `professional`, `hidden: true`, `level`; one deck is one situation of one profession in one language |
+
+`modes` means here what it means on every card, the skills the card is left
+**out of**, so a `vocab` genre deck's card names each vocabulary skill its genre
+does not ask, and never `recognition`. The validator refuses a card that leaves
+one of them unnamed, no `modes` at all included. A card may name more, such as
+`listening` for a word the phone's voice cannot read. A `ref` that gives no
+`modes` keeps the word's own.
 
 **Levels.** `A1 < A2 < B1 < B2 < C1 < C2`. A deck's `level` is the lowest it
 suits; a card's `level` (optional) may not be lower. A learner's level in a

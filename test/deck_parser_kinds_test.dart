@@ -11,6 +11,7 @@ import 'package:fluenough/core/decks/levels.dart';
 import 'package:fluenough/core/models/card.dart';
 import 'package:fluenough/core/models/card_source.dart';
 import 'package:fluenough/core/models/deck.dart';
+import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/models/reading.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -40,6 +41,20 @@ license: "CC-BY-SA-4.0"
 ''';
 
 void main() {
+  // `modes` lists the skills a card is left out of (#2388).
+  test('a card of each genre is asked the skills its genre allows', () {
+    Set<DrillMode> asked(String core, String id) => _card(
+      _merged(core),
+      id,
+    ).modesIn(ttsAvailable: true, speechAvailable: true);
+    const heard = <DrillMode>{DrillMode.recognition, DrillMode.listening};
+    const written = <DrillMode>{...heard, DrillMode.production};
+    expect(asked('culture-ejemplo', 'zz-9201'), heard);
+    expect(asked('proverbs-ejemplo', 'zz-9401'), heard);
+    expect(asked('multiword-ejemplo', 'zz-9501'), written);
+    expect(asked('medicine-registro', 'zz-9601'), written);
+  });
+
   group('a culture deck', () {
     final deck = _merged('culture-ejemplo');
 
