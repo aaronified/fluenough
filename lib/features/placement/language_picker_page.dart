@@ -8,6 +8,7 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/language_offer.dart';
+import '../../app/language_skills.dart';
 import '../../app/placement.dart' show ScriptStanding;
 import '../../app/placement_credit.dart';
 import '../../app/script_test.dart';
@@ -340,7 +341,8 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
         spoken: spoken,
         learned: learns,
         chosen: chosen,
-        knows: spoken.contains(code),
+        knows: spoken.contains(code) && !state.readsOnly(code),
+        readsScripts: state.knownScriptsOf(code).toList(),
         // The words placement credited, for a course with some (#761).
         placedReview: learns && state.settings.placedAtOf(code).isNotEmpty
             ? state.settings.placedReviewOf(code)

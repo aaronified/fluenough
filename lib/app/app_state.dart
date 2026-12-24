@@ -1965,6 +1965,7 @@ class AppState extends ChangeNotifier {
   Future<void> _afterLaunch() async {
     ensureEnglishKnown();
     ensureLatinKnown();
+    dropUnspokenLanguages();
     final downloads = deckDownloads;
     if (downloads == null || _disposed) return;
     // The launch window is left alone: the clean-up and the check for

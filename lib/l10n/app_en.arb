@@ -12237,6 +12237,10 @@
   "@pickerSectionKnow": {
     "description": "Language sheet: heading above what the learner already knows of the language."
   },
+  "pickerSectionKnowScript": "You know the script",
+  "@pickerSectionKnowScript": {
+    "description": "Heading on the sheet of a language the learner reads the script of but does not speak, over pickerKnowScript."
+  },
   "pickerFindBody": "Check where you are in {language} again. Your progress is kept.",
   "@pickerFindBody": {
     "description": "Language sheet of a learned language: what Find my level does.",
@@ -12268,6 +12272,16 @@
       },
       "scripts": {
         "type": "String"
+      }
+    }
+  },
+  "pickerKnowScript": "You already read {scripts}",
+  "@pickerKnowScript": {
+    "description": "The sheet of a language the learner reads the script of but does not speak, when choosing what to learn: names the scripts read, joined by commas.",
+    "placeholders": {
+      "scripts": {
+        "type": "String",
+        "example": "Devanagari"
       }
     }
   },

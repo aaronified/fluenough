@@ -166,6 +166,47 @@ void main() {
     expect(state.settings.scriptsRead[es.code], isFalse);
   });
 
+  test('a script read alone does not make a language spoken, and stays '
+      'read', () {
+    final state = AppState.test(
+      settings: SettingsNotifier(spokenLanguages: const <String>['en']),
+    );
+    addTearDown(state.dispose);
+    final learning = LanguageSkills()
+        .withSpokenLevel(SpokenLevel.learn)
+        .withScriptLevel('latin', ScriptLevel.readWrite);
+    state.applySkills(es, learning);
+    expect(state.settings.spokenLanguages, <String>['en']);
+    expect(state.settings.scriptsRead[es.code], isTrue);
+    expect(state.readsOnly('es'), isTrue);
+    // The script to Leave and back changes nothing about who speaks what.
+    state
+      ..applySkills(es, learning.withScriptLevel('latin', ScriptLevel.leave))
+      ..applySkills(es, learning);
+    expect(state.settings.spokenLanguages, <String>['en']);
+
+    state.applySkills(es, learning.withSpokenLevel(SpokenLevel.hear));
+    expect(state.settings.spokenLanguages, contains('es'));
+    expect(state.readsOnly('es'), isFalse);
+  });
+
+  test('a language an earlier version listed as spoken for its script alone '
+      'is taken off the list, its script still read', () {
+    final state = AppState.test(
+      settings: SettingsNotifier(spokenLanguages: const <String>['es', 'en'])
+        ..scriptsRead = <String, bool>{es.code: true, 'en': true}
+        ..setLanguageSkills('es', const <String, String>{
+          'speak': 'learn',
+          'hear': 'learn',
+          'read:latin': 'know',
+        }),
+    );
+    addTearDown(state.dispose);
+    state.dropUnspokenLanguages();
+    expect(state.settings.spokenLanguages, <String>['en']);
+    expect(state.settings.scriptsRead[es.code], isTrue);
+  });
+
   test('English is fixed: sending it back to the pool changes nothing', () {
     final state = AppState.test(
       settings: SettingsNotifier(spokenLanguages: const <String>['en']),
