@@ -3,7 +3,14 @@ id: "ta-hi-grammar-inclusive-we"
 kind: "layer"
 core: "ta-grammar-inclusive-we"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "हम: आपके साथ या आपके बिना"
+description: "'हम' के दो तमिल शब्द, एक जिसमें सुनने वाला शामिल है और एक जिसमें नहीं, अपने प्रत्ययों के साथ। अंग्रेज़ी Wiktionary से मिलाया गया। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
-
+  name: "सुनने वाले के साथ और बिना 'हम'"
+  slot_name: "रूप"
+  entries:
+    "naangal": "हम, आपके बिना"
+    "naam": "हम, आप भी शामिल"
+  notes: "நாம் (nām) यानी आप और मैं (और शायद और लोग): किसी को साथ बुलाने के लिए कहिए, जैसे சரி (cari), போகலாம் (pōkalām), ठीक है, चलते हैं। நாங்கள் (nāṅkaḷ) यानी हम, पर सुनने वाला नहीं: நாங்கள் வீட்டுக்குப் போகிறோம் (nāṅkaḷ vīṭṭukkup pōkiṟōm), हम घर जा रहे हैं। दोनों में क्रिया का अंत एक ही है, -ஓம் (-ōm)। स्रोत: अंग्रेज़ी विकिपीडिया, Tamil grammar (inclusive and exclusive we); अंग्रेज़ी Wiktionary ('we' का पन्ना)।"
