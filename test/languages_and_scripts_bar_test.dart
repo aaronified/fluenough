@@ -510,6 +510,28 @@ void main() {
     });
 
     group('leaving and removing', () {
+      testWidgets(
+        'the line above Continue promises a check only for a language '
+        'that gets one (#2426)',
+        (tester) async {
+          final state = await pumpFresh(tester, textScale: 1.4);
+          final l10n = l10nOf(tester);
+          final spanish = nameOf(state, 'es');
+          final telugu = nameOf(state, 'te');
+          await pickLanguage(tester, 'es', begin: true);
+          expect(find.text(l10n.pickerHintBegin(1, spanish)), findsOneWidget);
+          await pickLanguage(tester, 'te');
+          expect(
+            find.text(
+              '${l10n.pickerHintNext(telugu)}\n'
+              '${l10n.pickerHintBegin(1, spanish)}',
+            ),
+            findsOneWidget,
+          );
+          expect(tester.takeException(), isNull);
+        },
+      );
+
       testWidgets('stopping a language whose download was asked for stops it, '
           'even before its files are known', (tester) async {
         useTallPhone(tester);

@@ -518,6 +518,43 @@ void main() {
       }
     });
 
+    testWidgets('Back on "What do you want to learn?" returns to the languages '
+        'known with their answers, also after the app is opened again '
+        '(#2431)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      final settings = SettingsNotifier(
+        spokenLanguages: const <String>['bn', 'en'],
+        scriptsRead: const <String, bool>{'bn': true, 'en': true},
+      );
+      final state = AppState.test(settings: settings);
+      addTearDown(state.dispose);
+      addTearDown(settings.dispose);
+      await tester.pumpWidget(FluenoughApp(state: state));
+      await tester.pumpAndSettle();
+      final l10n = l10nOf(tester);
+      final bengali = find.byKey(const ValueKey<String>('language-bn'));
+      final go = find.widgetWithText(FilledButton, l10n.commonContinue);
+
+      // The button on the page, then the phone's own Back.
+      for (final back in <Future<void> Function()>[
+        () => tester.tap(find.byType(BackButton)),
+        () async => tester.binding.handlePopRoute(),
+      ]) {
+        expect(find.byType(LanguagePickerPage), findsOneWidget);
+        await back();
+        await tester.pumpAndSettle();
+        expect(find.byType(LanguagePickerPage), findsNothing);
+        expect(find.text(l10n.onboardingLanguagesListTitle), findsOneWidget);
+        await scrollListTo(tester, bengali);
+        expect(bengali, findsOneWidget);
+        await tester.tap(go);
+        await tester.pumpAndSettle();
+        expect(settings.spokenLanguages, <String>['bn', 'en']);
+      }
+      expect(find.byType(LanguagePickerPage), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    });
+
     testWidgets(
       'the on-screen Back does what Android back does, and a double tap '
       'cannot skip a step',

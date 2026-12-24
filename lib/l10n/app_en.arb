@@ -11389,6 +11389,19 @@
       }
     }
   },
+  "pickerHintBegin": "{count, plural, =1{{languages} starts at the first unit.} other{{languages} start at the first unit.}}",
+  "@pickerHintBegin": {
+    "description": "Above Continue on the page of languages to learn: the languages just chosen that no check follows for, since the learner chose to start at the beginning. {languages} are their names, joined; {count} is how many.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "languages": {
+        "type": "String",
+        "example": "Spanish"
+      }
+    }
+  },
   "pickerHintWaiting": "{count, plural, =1{Waiting for the first deck of {languages}.} other{Waiting for the first {count} decks of {languages}.}}",
   "@pickerHintWaiting": {
     "description": "Above Continue, which is off while a newly chosen language's first decks download. {languages} is joined by commonListSeparator.",
