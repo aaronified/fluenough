@@ -3593,6 +3593,8 @@ class AppState extends ChangeNotifier {
     }
     for (var i = at.read; i < log.length; i++) {
       final e = log[i];
+      // A word tried and not learned yet is no new word (Plan-Learned-Rule).
+      if (e.attempt) continue;
       if (e.at.isBefore(today)) {
         at.earlier.add(e.cardId);
         at.earlierPairs.add((e.cardId, e.mode));
@@ -4557,7 +4559,7 @@ class AppState extends ChangeNotifier {
     final at = now();
     final today = dateOnly(at);
     final answers = <SessionAnswer>[
-      for (final e in progress.log.answered)
+      for (final e in progress.log.practised)
         if (!e.at.isBefore(today) && Abilities.languageOf(e.cardId) == language)
           SessionAnswer(
             skill: Skill.of(e.mode),
@@ -5718,6 +5720,9 @@ class AppState extends ChangeNotifier {
   /// A grade 5 with no [elapsed] time and no [answerGiven] has the shape of
   /// placement credit (`ReviewEvent.hasCreditShape`); this never writes it
   /// for a real answer (see below), and `creditPlacement` alone writes it.
+  ///
+  /// An [attempt] is an answer about an item not learned by it, given [at]:
+  /// logged, and skipped by the scheduler (`ReviewEvent.attempt`).
   ReviewEvent record(
     SessionItem item,
     int grade, {
@@ -5725,6 +5730,8 @@ class AppState extends ChangeNotifier {
     String? answerGiven,
     String? script,
     Ask? asked,
+    bool attempt = false,
+    DateTime? at,
   }) {
     _recordingLanguage = deckById(item.card.deckId)?.language.code;
     // A real answer is never written in the shape of placement credit
@@ -5737,33 +5744,22 @@ class AppState extends ChangeNotifier {
     );
     final ReviewEvent event;
     try {
-      event = _record(item, grade, elapsed, answerGiven, script, asked);
+      event = progress.record(
+        deckId: item.card.deckId,
+        cardId: item.card.id,
+        mode: item.mode,
+        grade: grade,
+        now: at ?? _batchAt ?? now(),
+        elapsed: elapsed,
+        answerGiven: answerGiven,
+        script: script,
+        asked: asked,
+        attempt: attempt,
+      );
     } finally {
       _recordingLanguage = null;
     }
     if (settings.autoAdjust) tuner.afterReview(event);
-    return event;
-  }
-
-  ReviewEvent _record(
-    SessionItem item,
-    int grade,
-    Duration elapsed,
-    String? answerGiven,
-    String? script,
-    Ask? asked,
-  ) {
-    final event = progress.record(
-      deckId: item.card.deckId,
-      cardId: item.card.id,
-      mode: item.mode,
-      grade: grade,
-      now: _batchAt ?? now(),
-      elapsed: elapsed,
-      answerGiven: answerGiven,
-      script: script,
-      asked: asked,
-    );
     return event;
   }
 

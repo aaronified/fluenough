@@ -37,10 +37,8 @@ abstract final class StudyHours {
       : elapsed;
 
   /// The time spent on [reviews]: the sum of each answer's time, capped.
-  static Duration spent(Iterable<ReviewEvent> reviews) => reviews.answered.fold(
-    Duration.zero,
-    (sum, review) => sum + capped(review.elapsed),
-  );
+  static Duration spent(Iterable<ReviewEvent> reviews) => reviews.practised
+      .fold(Duration.zero, (sum, review) => sum + capped(review.elapsed));
 
   /// The learner's time per answer in each mode of [reviews]: the median of
   /// their capped times, or [defaultAnswerTime] for a mode with fewer than

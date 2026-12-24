@@ -47,6 +47,9 @@ class ProgressIndex {
       language.latest = event.at;
     }
     (_byCard[event.cardId] ??= <int>[]).add(_count++);
+    // A learn attempt is an answer of its day, and no lapse: the scheduler
+    // never saw it.
+    if (event.attempt) return;
     _lastDeck[key] = event.deckId;
     // Lapses as a replay without resets counts them (`Fsrs.review`): a miss
     // after at least one right answer.

@@ -39,6 +39,7 @@ List<LoggedReview> _reviews() => <LoggedReview>[
       answerGiven: null,
       script: i % 4 == 0 ? 'latin' : null,
       asked: Ask.own,
+      attempt: false,
     ),
 ];
 

@@ -115,6 +115,7 @@ LoggedReview _review(
   answerGiven: 'typed',
   script: null,
   asked: null,
+  attempt: false,
 );
 
 /// [reviews] recorded into a fresh [MemoryProgress], in order.

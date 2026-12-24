@@ -42,6 +42,11 @@ class Reviews extends Table {
   /// 9: null on the rows written before it.
   TextColumn get asked => text().nullable()();
 
+  /// Whether the row is a learn attempt (`ReviewEvent.attempt`), which the
+  /// replay skips. Added by migration 13: false on the rows written before
+  /// it.
+  BoolColumn get attempt => boolean().withDefault(const Constant(false))();
+
   /// Null on the pair's first review.
   IntColumn get intervalBefore => integer().nullable()();
 

@@ -40,7 +40,7 @@ import '../scheduling/skill_parameters.dart';
 abstract final class ReplaySnapshot {
   /// The layout of the bytes. Raised when it changes, which makes every
   /// snapshot written before it unusable.
-  static const int format = 1;
+  static const int format = 2;
 
   static const List<int> _magic = <int>[0x46, 0x4c, 0x53, 0x4e]; // FLSN
 }
@@ -191,6 +191,7 @@ const int _hasAsked = 8;
 const int _hasBefore = 16;
 const int _beforeIsLast = 32;
 const int _hasShare = 64;
+const int _isAttempt = 128;
 
 void _writeEvents(
   _Out out,
@@ -215,6 +216,7 @@ void _writeEvents(
     if (before != null) flags |= _hasBefore;
     if (beforeIsLast) flags |= _beforeIsLast;
     if (e.share != 1) flags |= _hasShare;
+    if (e.attempt) flags |= _isAttempt;
     out
       ..u8(flags)
       ..time(e.at)
@@ -285,6 +287,7 @@ List<ReviewEvent> _readEvents(
         script: scriptName,
         asked: asked,
         share: share,
+        attempt: (flags & _isAttempt) != 0,
         before: before,
         after: after,
       ),

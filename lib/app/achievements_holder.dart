@@ -303,7 +303,7 @@ class AchievementsHolder extends ChangeNotifier {
     }
     for (var i = _packedSeen; i < log.length; i++) {
       final e = log[i];
-      if (e.isView) continue;
+      if (e.isView || e.attempt) continue;
       _packed.add(e);
       _packedEvents++;
     }

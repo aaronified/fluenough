@@ -261,6 +261,7 @@ void main() {
       answerGiven: null,
       script: script,
       asked: Ask.own,
+      attempt: false,
     );
 
     Mastery scripts(List<LoggedReview> reviews) {

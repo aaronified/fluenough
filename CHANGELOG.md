@@ -8,6 +8,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 - **Five more app languages.** The app now speaks Hindi, Bengali, Gujarati, Tamil and Telugu, following your phone or the language you choose in Settings.
+- **Questions no longer give the answer away.** Choosing the word for a phrase now shows its meaning, not the phrase itself, the example under the typing box is never the answer, and a letter's sound stays hidden until you have answered.
+- **Two right answers are never marked wrong.** Choices no longer offer a second word with the same meaning, and typing another word of the course that means the same is accepted.
+- **Long vowels and tones count.** In the lessons on sounds and tones, leaving out a long vowel or a tone is marked wrong; elsewhere the app accepts it and tells you to mind it.
+- **More ways to type a reading.** A long vowel can be typed with a line over it or doubled, and for Mandarin ma3 is accepted for mǎ.
+- **Clearer feedback on typed answers.** A wrong answer shows what you typed beside the right one, and an answer in the wrong letters lets you try again.
+- **Putting words in order works without the script.** You can arrange a sentence in English letters where the reading has more than one word.
+- **Learn on a unit page now teaches.** It starts a lesson on all of the unit's new words, with questions, instead of only showing the cards.
+- **Sentences say what they are waiting for.** A sentence that is open but new says "Not learnt yet"; only one still locked says "Not open yet".
+- **Every answer you give is kept.** Answers about words you have not learnt yet now count in Progress, in your day's minutes and in Your data, and Continue goes on with the time you had left.
+- **Tab names fit on small phones.** With large text, Progress and Settings stay on one line at the bottom of the screen.
 
 ## [0.15.6] - 2026-12-13
 

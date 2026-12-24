@@ -47,6 +47,7 @@ List<Object?> _event(ReviewEvent e) => <Object?>[
   e.script,
   e.asked,
   e.share,
+  e.attempt,
   ..._state(e.before),
   ..._state(e.after),
 ];
@@ -238,6 +239,7 @@ void main() {
             answerGiven: i == 3 ? 'ka' : null,
             script: i == 4 ? null : 'deva',
             asked: i == 0 ? null : Ask.own,
+            attempt: false,
           ),
       ];
       const skills = SkillMap(
@@ -277,6 +279,7 @@ void main() {
           answerGiven: null,
           script: null,
           asked: null,
+          attempt: false,
         ),
       ]);
       final bytes = encodeSnapshot(
@@ -411,9 +414,31 @@ void main() {
             answerGiven: null,
             script: null,
             asked: null,
+            attempt: false,
           ),
         ], const <LeechAction>[]);
         expect(added.added, 1);
+      });
+    });
+
+    test('a learn attempt', () async {
+      await expectReplay((db, log) async {
+        await log.record(
+          deckId: 'es-en-core',
+          cardId: 'es-0999',
+          mode: DrillMode.recognition,
+          grade: 1,
+          now: _at.add(const Duration(days: 80)),
+          elapsed: const Duration(seconds: 3),
+          answerGiven: 'x',
+          attempt: true,
+        );
+        // In the log, and in no state.
+        expect((await log.reviews()).last.attempt, isTrue);
+        expect(
+          (await db.cardStatesDao.all()).map((s) => s.cardId),
+          isNot(contains('es-0999')),
+        );
       });
     });
 
@@ -431,6 +456,7 @@ void main() {
                 answerGiven: null,
                 script: null,
                 asked: null,
+                attempt: false,
               ),
           ],
           const <LeechAction>[],
@@ -568,7 +594,7 @@ void main() {
       ]) {
         await expectLater(upgraded.customStatement(sql), throwsA(anything));
       }
-      expect(AppDatabase.currentSchemaVersion, 12);
+      expect(AppDatabase.currentSchemaVersion, 13);
 
       final stages = <String>[];
       final progress = await DatabaseProgress.open(

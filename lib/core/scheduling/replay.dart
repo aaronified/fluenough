@@ -15,6 +15,7 @@ typedef LoggedReview = ({
   String? answerGiven,
   String? script,
   Ask? asked,
+  bool attempt,
 });
 
 /// What [replayReviews] gives.
@@ -25,6 +26,16 @@ typedef Replayed = ({
   Map<ScriptKey, FsrsState> scriptStates,
 });
 
+/// The pairs of card and moment of [reviews] that count as studying, for
+/// [SkillParameters.lastStudiedIn]: a learn attempt schedules nothing, so it
+/// does not choose a language's parameters either.
+Iterable<({String cardId, DateTime at})> studiesOf(
+  Iterable<LoggedReview> reviews,
+) => <({String cardId, DateTime at})>[
+  for (final r in reviews)
+    if (!r.attempt) (cardId: r.key.cardId, at: r.at),
+];
+
 /// Replays [reviews], in the order given, through [Fsrs.next]: every review
 /// with its pair's state before and after it, and each pair's state at the
 /// end (ADR-0005).
@@ -33,6 +44,9 @@ typedef Replayed = ({
 /// replay as they happened, the first one after it starts from a fresh
 /// state, and a pair with no review since its reset has no state at the end.
 /// An undone reset is not in [effects], so it changes nothing.
+///
+/// A learn attempt ([ReviewEvent.attempt]) gives its event and changes no
+/// state (wiki, Plan-Learned-Rule).
 ///
 /// With [skills], a right answer also counts in part for the skills it
 /// implies, of the same card, where that pair has a state ([implyReview]).
@@ -64,7 +78,7 @@ Replayed replayReviews(
   // log; replaying it again gives the same states.
   final answered = <String>{
     for (final review in all)
-      if (review.asked != Ask.teach) review.key.cardId,
+      if (review.asked != Ask.teach && !review.attempt) review.key.cardId,
   };
   final states = <ProgressKey, FsrsState>{};
   final restarted = <ProgressKey>{};
@@ -85,10 +99,11 @@ Replayed replayReviews(
       rated: review.answerGiven == null,
       parameters: chosen.forPair(key),
     );
-    final viewOnly =
-        review.asked == Ask.teach && !answered.contains(key.cardId);
-    if (!viewOnly) states[key] = after;
-    if (skills != null && !viewOnly) {
+    final skipped =
+        review.attempt ||
+        (review.asked == Ask.teach && !answered.contains(key.cardId));
+    if (!skipped) states[key] = after;
+    if (skills != null && !skipped) {
       implyReview(states, skills, review, parameters: chosen);
       scriptReview(
         scriptStates,
@@ -109,6 +124,7 @@ Replayed replayReviews(
         answerGiven: review.answerGiven,
         script: review.script,
         asked: review.asked,
+        attempt: review.attempt,
         before: before,
         after: after,
       ),
@@ -213,6 +229,7 @@ LoggedReview logged(ReviewEvent event) => (
   answerGiven: event.answerGiven,
   script: event.script,
   asked: event.asked,
+  attempt: event.attempt,
 );
 
 /// [reviews] oldest first, keeping the order they were given in for a tie.

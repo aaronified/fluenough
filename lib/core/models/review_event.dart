@@ -28,6 +28,7 @@ class ReviewEvent {
     this.script,
     this.asked,
     this.share = 1,
+    this.attempt = false,
   });
 
   final DateTime at;
@@ -59,6 +60,13 @@ class ReviewEvent {
   /// (#653): 1 in a script deck, `SkillMap.implied` elsewhere. 1 for every
   /// other review.
   final double share;
+
+  /// Whether this is a learn attempt (wiki, Plan-Learned-Rule): the answer to
+  /// a question about an item that did not become learned by it. Kept so that
+  /// every answer is in the log, and counted as practice, but the scheduler
+  /// and every reader of how well a card is known skip it: [after] is never
+  /// the pair's state.
+  final bool attempt;
 
   /// The state going in, or null if this was the pair's first review.
   final FsrsState? before;
@@ -105,9 +113,15 @@ class ReviewEvent {
 
 /// Reading the log as what the learner answered.
 extension ReviewEventAnswers on Iterable<ReviewEvent> {
-  /// The reviews that are answers: those that are not a walkthrough's view of
-  /// a card ([ReviewEvent.isView]).
-  Iterable<ReviewEvent> get answered => where((event) => !event.isView);
+  /// The reviews that are answers the scheduler took: those that are not a
+  /// walkthrough's view of a card ([ReviewEvent.isView]) or a learn attempt
+  /// ([ReviewEvent.attempt]). What a card's standing is read from.
+  Iterable<ReviewEvent> get answered =>
+      where((event) => !event.isView && !event.attempt);
+
+  /// Every answer the learner gave, learn attempts included: what time,
+  /// streaks, days and Your data count.
+  Iterable<ReviewEvent> get practised => where((event) => !event.isView);
 }
 
 /// The smallest elapsed time a real answer is recorded with: one whole

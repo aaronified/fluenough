@@ -70,6 +70,7 @@ class _TouchingProgress extends MemoryProgress {
     String? answerGiven,
     String? script,
     Ask? asked,
+    bool attempt = false,
   }) {
     final event = super.record(
       deckId: deckId,
@@ -81,6 +82,7 @@ class _TouchingProgress extends MemoryProgress {
       answerGiven: answerGiven,
       script: script,
       asked: asked,
+      attempt: attempt,
     );
     if (touchOnRecord) {
       actOnLeech(

@@ -29,6 +29,7 @@ LoggedReview _review({
   answerGiven: answer,
   script: null,
   asked: asked,
+  attempt: false,
 );
 
 void main() {

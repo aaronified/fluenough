@@ -347,7 +347,11 @@ class _DrillPageState extends State<DrillPage> {
       builder: (context, _) => PopScope(
         canPop: !session.hasAnswers || session.finished,
         onPopInvokedWithResult: (didPop, _) {
-          if (!didPop) _confirmEnd();
+          if (didPop) {
+            session.leave();
+          } else {
+            _confirmEnd();
+          }
         },
         child: _clocked(
           session,

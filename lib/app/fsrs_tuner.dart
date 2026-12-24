@@ -152,8 +152,9 @@ class FsrsTuner extends ChangeNotifier {
   /// when last looked at, too, so that a fit that gives nothing, and so
   /// stores nothing, is not tried again after every answer.
   void afterReview(ReviewEvent event) {
-    // A walkthrough's view of a card is no answer to fit from (#694).
-    if (event.isView) return;
+    // A walkthrough's view of a card is no answer to fit from (#694), nor is
+    // a learn attempt.
+    if (event.isView || event.attempt) return;
     // Placement credit is no answer either (wiki, Plan-Placement-V2, 17.10):
     // not counted, so that a big placement does not look like growth. The
     // next answer counts the log again, as `_countedAt` no longer matches.

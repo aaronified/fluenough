@@ -41,6 +41,7 @@ LoggedReview _credit(
   answerGiven: null,
   script: null,
   asked: Ask.own,
+  attempt: false,
 );
 
 LoggedReview _real(
@@ -59,6 +60,7 @@ LoggedReview _real(
   answerGiven: answer,
   script: null,
   asked: Ask.own,
+  attempt: false,
 );
 
 PlacementWithdrawal _withdrawal(
@@ -242,6 +244,7 @@ void main() {
           answerGiven: null,
           script: null,
           asked: null,
+          attempt: false,
         )),
         isTrue,
         reason: 'credit from before schema 9 has no way of asking',
@@ -260,6 +263,7 @@ void main() {
           answerGiven: 'agua',
           script: null,
           asked: Ask.own,
+          attempt: false,
         )),
         isFalse,
       );
@@ -273,6 +277,7 @@ void main() {
           answerGiven: null,
           script: null,
           asked: Ask.own,
+          attempt: false,
         )),
         isFalse,
       );
@@ -312,6 +317,7 @@ void main() {
           answerGiven: null,
           script: null,
           asked: Ask.chooseMeaning,
+          attempt: false,
         )),
         isFalse,
       );
@@ -325,6 +331,7 @@ void main() {
           answerGiven: null,
           script: 'devanagari',
           asked: Ask.own,
+          attempt: false,
         )),
         isFalse,
         reason: 'the withdrawal is of the word skills, not a script',

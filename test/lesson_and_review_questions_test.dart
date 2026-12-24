@@ -765,6 +765,7 @@ cards:
               script: null,
               asked: null,
               key: r.key,
+              attempt: false,
             ),
         ], const []);
         expect(text, contains('"grammar"'));

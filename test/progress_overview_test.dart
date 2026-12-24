@@ -990,6 +990,7 @@ void main() {
       answerGiven: mode == DrillMode.recognition ? null : 'x',
       script: null,
       asked: null,
+      attempt: false,
     );
 
     group('rebuilt from the log', () {
@@ -1086,6 +1087,7 @@ void main() {
       answerGiven: mode == DrillMode.recognition ? null : 'x',
       script: script,
       asked: asked,
+      attempt: false,
     );
 
     group('replayed per script', () {

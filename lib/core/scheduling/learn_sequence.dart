@@ -102,12 +102,14 @@ class _Open<T> {
 /// it anywhere: only when the second is right too does [answer] hand both
 /// back, to be given to the scheduler. A wrong answer, a broken gap, an idle
 /// sitting, or leaving the drill ([end]) hands back nothing, so nothing of
-/// the item ever reaches FSRS.
+/// the item ever reaches FSRS: each answer that did not make its item learned
+/// goes to [onUnlearnt], once, to be logged as a learn attempt.
 class LearnTracker<T> {
   LearnTracker({
     required this.now,
     this.idle = learnIdleLimit,
     this.openMax = learnOpenMax,
+    this.onUnlearnt,
   });
 
   /// The clock the idle limit is read from.
@@ -118,6 +120,16 @@ class LearnTracker<T> {
 
   /// The most attempts open at once.
   final int openMax;
+
+  /// Given every answer whose attempt ended without its item learned, and
+  /// every answer to an attempt that was over already.
+  final void Function(T payload)? onUnlearnt;
+
+  /// Ends [id]'s attempt, not learned.
+  void _drop(String id) {
+    final first = _open.remove(id)?.first;
+    if (first != null) onUnlearnt?.call(first);
+  }
 
   final Map<String, _Open<T>> _open = <String, _Open<T>>{};
   DateTime? _last;
@@ -135,7 +147,7 @@ class LearnTracker<T> {
     final last = _last;
     _last = at;
     if (last != null && at.difference(last) > idle && _open.isNotEmpty) {
-      _open.clear();
+      end();
       return true;
     }
     return false;
@@ -146,7 +158,7 @@ class LearnTracker<T> {
   /// in this sitting).
   bool shown(String id, {int gap = learnGap}) {
     _activity();
-    _open.remove(id);
+    _drop(id);
     if (_open.length >= openMax) return false;
     _open[id] = _Open<T>(gap);
     return true;
@@ -154,7 +166,7 @@ class LearnTracker<T> {
 
   /// A question of [id]'s attempt was skipped, never shown: the attempt
   /// cannot keep its gap, so it ends.
-  void dropAttempt(String id) => _open.remove(id);
+  void dropAttempt(String id) => _drop(id);
 
   /// [id]'s question of [step] was answered, [correct] or not on its first
   /// attempt, with [payload] describing the answer.
@@ -162,6 +174,7 @@ class LearnTracker<T> {
     final dropped = _activity();
     final attempt = _open[id];
     if (attempt == null) {
+      onUnlearnt?.call(payload);
       return LearnResult<T>(
         dropped ? LearnOutcome.dropped : LearnOutcome.pending,
       );
@@ -175,11 +188,13 @@ class LearnTracker<T> {
       LearnStep.show => false,
     };
     if (!inOrder) {
-      _open.remove(id);
+      _drop(id);
+      onUnlearnt?.call(payload);
       return LearnResult<T>(LearnOutcome.dropped);
     }
     if (!correct) {
-      _open.remove(id);
+      _drop(id);
+      onUnlearnt?.call(payload);
       return LearnResult<T>(LearnOutcome.failed);
     }
     if (step == LearnStep.first) {
@@ -212,21 +227,23 @@ class LearnTracker<T> {
         // A second question is removed when answered, so one still open
         // here was not; a first one is open after its answer only in the
         // awaiting phase.
-        if (!answered) _open.remove(id);
+        if (!answered) _drop(id);
       }
     }
     for (final entry in _open.entries) {
       if (entry.key != id) entry.value.between++;
     }
     // An attempt whose gap is already broken ends now, so it never lingers.
-    _open.removeWhere(
-      (_, a) => a.phase == LearnPhase.shown ? a.between > 0 : a.between > a.gap,
-    );
+    final broken = <String>[
+      for (final MapEntry(key: id, value: a) in _open.entries)
+        if (a.phase == LearnPhase.shown ? a.between > 0 : a.between > a.gap) id,
+    ];
+    broken.forEach(_drop);
   }
 
   /// The sitting is over: the learner left the drill, or it ended. Every
   /// open attempt is dropped.
-  void end() => _open.clear();
+  void end() => _open.keys.toList().forEach(_drop);
 }
 
 /// One new item as a lesson lays it out: what shows it, its first question

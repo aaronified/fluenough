@@ -1161,7 +1161,7 @@ cards:
       expect(find.byType(SummaryPage), findsOneWidget);
       // Every word taught, each recorded in two skills but a grammar cell, which has
       // one, all right.
-      final log = state.progress.log;
+      final log = state.progress.log.answered.toList();
       expect(log.map((e) => e.cardId).toSet(), hasLength(taught));
       // One review for each skill of a learned word; none for a question
       // asked again after a miss or in a skill already written.

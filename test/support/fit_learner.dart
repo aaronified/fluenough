@@ -15,6 +15,7 @@ LoggedReview review(String card, DrillMode mode, DateTime at, int grade) => (
   answerGiven: 'typed',
   script: null,
   asked: null,
+  attempt: false,
 );
 
 /// A learner who remembers each word with chance [recall] when it comes

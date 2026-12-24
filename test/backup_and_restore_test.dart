@@ -55,6 +55,7 @@ final List<LoggedReview> reviews = <LoggedReview>[
     answerGiven: 'बाज़ार',
     script: null,
     asked: null,
+    attempt: false,
   ),
   (
     key: (cardId: 'bn-0012', mode: DrillMode.recognition),
@@ -65,6 +66,7 @@ final List<LoggedReview> reviews = <LoggedReview>[
     answerGiven: null,
     script: null,
     asked: null,
+    attempt: false,
   ),
 ];
 
@@ -506,7 +508,7 @@ void main() {
         expect(backup.settings, a.state.settings.toStored());
         expect(backup.settings['rater_code'], 'FL-7K3M-Q9TD-6');
         expect(backup.appVersion, isNotEmpty);
-        expect(backup.schemaVersion, 12);
+        expect(backup.schemaVersion, 13);
         final back = AppBackup.decode(backup.encode());
         expect(back.settings, a.state.settings.toStored());
         expect(back.reviews.single.key.cardId, 'hi-0231');
@@ -904,6 +906,7 @@ void main() {
       answerGiven: null,
       script: null,
       asked: null,
+      attempt: false,
     );
 
     RestoreRecord record() => RestoreRecord(
@@ -1110,6 +1113,7 @@ void main() {
         answerGiven: 'बाज़ार',
         script: null,
         asked: null,
+        attempt: false,
       ),
       (
         key: (cardId: 'bn-0246', mode: DrillMode.recognition),
@@ -1120,6 +1124,7 @@ void main() {
         answerGiven: null,
         script: null,
         asked: null,
+        attempt: false,
       ),
     ];
     final actions = <LeechAction>[

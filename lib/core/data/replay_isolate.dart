@@ -96,9 +96,7 @@ OpenedLog openLog(OpenJob job) {
   );
   final parameters = SkillParameters(
     fitted: job.fitted,
-    lastStudied: SkillParameters.lastStudiedIn(<({String cardId, DateTime at})>[
-      for (final r in reviews) (cardId: r.key.cardId, at: r.at),
-    ]),
+    lastStudied: SkillParameters.lastStudiedIn(studiesOf(reviews)),
   );
   // One replay of the log serves the state cache; memory is replayed from
   // its events, as `MemoryProgress.replaying` does.
@@ -108,11 +106,7 @@ OpenedLog openLog(OpenJob job) {
     parameters: parameters,
   );
   final fromEvents = cache.events.map(logged).toList();
-  final lastStudied = SkillParameters.lastStudiedIn(
-    <({String cardId, DateTime at})>[
-      for (final r in fromEvents) (cardId: r.key.cardId, at: r.at),
-    ],
-  );
+  final lastStudied = SkillParameters.lastStudiedIn(studiesOf(fromEvents));
   final memory = replayReviews(
     fromEvents,
     effects: LeechEffects(job.leechActions),
@@ -177,11 +171,7 @@ OpenedLog? openFromSnapshot(SnapshotJob job) {
       cacheStates: kept.cacheStates,
       memory: kept.memory,
       index: ProgressIndex()..rebuild(events),
-      lastStudied: SkillParameters.lastStudiedIn(
-        <({String cardId, DateTime at})>[
-          for (final e in events) (cardId: e.cardId, at: e.at),
-        ],
-      ),
+      lastStudied: SkillParameters.lastStudiedIn(studiesOf(events.map(logged))),
       leechActions: job.leechActions,
       withdrawals: job.withdrawals,
     );
@@ -258,11 +248,7 @@ class SkillsReplayed {
 /// Replays [job]'s log with its skill map, as `MemoryProgress` always has
 /// when the map changed: the same call, only where it runs differs. Pure.
 SkillsReplayed replayWithSkills(SkillsJob job) {
-  final lastStudied = SkillParameters.lastStudiedIn(
-    <({String cardId, DateTime at})>[
-      for (final r in job.reviews) (cardId: r.key.cardId, at: r.at),
-    ],
-  );
+  final lastStudied = SkillParameters.lastStudiedIn(studiesOf(job.reviews));
   final replayed = replayReviews(
     job.reviews,
     effects: LeechEffects(job.leechActions),

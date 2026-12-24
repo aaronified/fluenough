@@ -76,8 +76,11 @@ class _Held {
     required this.answerGiven,
     required this.script,
     required this.asked,
+    required this.at,
   });
 
+  /// When it was given.
+  final DateTime at;
   final SessionItem entry;
   final int grade;
   final Duration elapsed;
@@ -269,8 +272,8 @@ class DrillSession extends ChangeNotifier {
 
   /// The clock has run out: Today counts the minutes it ran, though a
   /// card's time is capped differently, so the day reads done.
-  void _settleClock(DailyRun run) {
-    final target = run.spentAtStart + run.clock.budget;
+  void _settleClock(DailyRun run, Duration used) {
+    final target = run.spentAtStart + used;
     final spent = _state.dailySpent(run.language);
     if (spent < target) {
       // Clock time is kept in whole milliseconds: rounded up, so that the
@@ -305,10 +308,12 @@ class DrillSession extends ChangeNotifier {
   final Stopwatch _watch = Stopwatch();
 
   /// The learn attempts of this sitting (owner, 2026-11-16): an item's two
-  /// answers are held here and reach the review log, and so FSRS, only when
-  /// both are right, in this one sitting.
+  /// answers are held here and reach FSRS only when both are right, in this
+  /// one sitting. The answers of an item not learned are logged as learn
+  /// attempts, which FSRS skips (#2402).
   late final LearnTracker<_Held> _learn = LearnTracker<_Held>(
     now: () => _state.now(),
+    onUnlearnt: _writeAttempt,
   );
 
   LearnNotice? _learnNotice;
@@ -1994,6 +1999,7 @@ class DrillSession extends ChangeNotifier {
         answerGiven: answerGiven,
         script: answerScript(entry, typed: answerGiven),
         asked: ask,
+        at: _state.now(),
       );
       final tag = entry.learn;
       if (tag == null || tag.step == LearnStep.show) {
@@ -2020,10 +2026,31 @@ class DrillSession extends ChangeNotifier {
     asked: held.asked,
   );
 
+  /// Logs an answer that did not make its item learned, as what it is.
+  void _writeAttempt(_Held held) => _state.record(
+    held.entry,
+    held.grade,
+    elapsed: held.elapsed,
+    answerGiven: held.answerGiven,
+    script: held.script,
+    asked: held.asked,
+    attempt: true,
+    at: held.at,
+  );
+
+  /// The learner leaves before the end: the answers still held are logged, and
+  /// the day's clock keeps the time used, so that Continue goes on from it.
+  void leave() {
+    _learn.end();
+    if (daily case final run? when !finished) {
+      _settleClock(run, run.clock.usedAt(_state.now()));
+    }
+  }
+
   /// A learn question's answer: held until both of the item's are right, then
   /// both are written together, so that its first FSRS review is from that
-  /// moment. A miss, or a gap or a sitting that broke the rule, writes
-  /// nothing: the item stays unlearnt.
+  /// moment. A miss, or a gap or a sitting that broke the rule, leaves the
+  /// item unlearnt, its answers only learn attempts ([_writeAttempt]).
   void _learnAnswer(LearnTag tag, _Held held) {
     final result = _learn.answer(
       tag.id,
@@ -2033,6 +2060,10 @@ class DrillSession extends ChangeNotifier {
     );
     switch (result.outcome) {
       case LearnOutcome.learned:
+        // One first review for each pair ([AppState.recordAll]): of two
+        // answers in one pair, the earlier is kept as an attempt.
+        final [first, second] = result.held;
+        if (first.entry.mode == second.entry.mode) _writeAttempt(first);
         _state.recordAll(<AnswerRecord>[
           for (final a in result.held)
             (
@@ -2194,7 +2225,9 @@ class DrillSession extends ChangeNotifier {
     if (run != null) {
       if (run.clock.expiredAt(_state.now())) {
         next = items.length;
-        _settleClock(run);
+        // Before the clock is settled, which counts the answers' own time.
+        _learn.end();
+        _settleClock(run, run.clock.budget);
       } else {
         // The round is done: the next is built on the time left. A round of
         // cards none can be drilled is passed over for the next. Each
@@ -2219,8 +2252,8 @@ class DrillSession extends ChangeNotifier {
     if (next >= items.length) {
       // The day's session has ended: its time reads full on Today, which
       // then offers nothing pending (#1007).
-      if (run != null) _settleClock(run);
       _learn.end();
+      if (run != null) _settleClock(run, run.clock.budget);
       _endedAt = _state.now();
       _watch.stop();
       notifyListeners();
@@ -2273,8 +2306,6 @@ class DrillSession extends ChangeNotifier {
     if (_hearing) _state.stopListening();
     if (_hearingSelf != SelfTake.idle || _replaying) _state.soundCheck.stop();
     _take = null;
-    // Leaving the drill drops every open attempt: nothing of it was written.
-    _learn.end();
     super.dispose();
   }
 }
