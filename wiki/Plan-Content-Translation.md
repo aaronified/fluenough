@@ -15,7 +15,9 @@ Later the same day, replacing the last sentence:
 | Step | What |
 |---|---|
 | 1 | Telugu, Kannada, Marathi, Tamil, Malayalam from Hindi and Bengali |
-| 2 | Every other course from Hindi and Bengali |
+| 2 | Every other Indic course that is not ancient, from Hindi and Bengali: Gujarati, Punjabi, Odia, Assamese, Maithili, Bhojpuri, Nepali, then Awadhi, Magahi, Chhattisgarhi, Rajasthani, Haryanvi, Kumaoni, Garhwali, Dogri, Kashmiri, Sindhi, Konkani, Goan Konkani, Tulu, Bodo, Manipuri, Santali, Khasi and Mizo |
+
+Step 2 was narrowed by the owner (2026-12-24: "Only do the indic languages (not ancient ones)."). "Indic" is read as the languages of India and its neighbours, whatever their family. Left out: every other course, the ancient ones (Classical Sanskrit, Vedic Sanskrit, Pali, Ashokan Prakrit) and Indian Sign Language.
 
 One Opus agent, in its own session, takes one course at a time and writes both its languages. It does not wait for the app review's fixes to merge: layers are on `decks-live`.
 
