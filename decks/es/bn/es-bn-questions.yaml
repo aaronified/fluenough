@@ -1,0 +1,311 @@
+schema: 1
+id: "es-bn-questions"
+kind: "layer"
+core: "es-questions"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "প্রশ্ন: কে, কী, কোথায়, কখন আর কত"
+description: "প্রশ্নের শব্দ, কে, কী, কোথায়, কখন, কীভাবে, কোন আর কত, আর এগুলো দিয়ে তৈরি কথা, যেমন a qué hora (কটায়)। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0054":
+    native: "কী"
+    notes:
+      "n1": "প্রশ্নে চিহ্ন দিয়ে লেখে: ¿Qué? (কী?)। চিহ্ন ছাড়া que মানে 'যে', দুটো বাক্য জোড়ে।"
+    examples:
+      "¿Qué es esto?":
+        native: "এটা কী?"
+        bases: { "Qué": "কী" }
+      "¿Qué dices?":
+        native: "কী বলছ?"
+        bases: { "Qué": "কী", "dices": "বলা" }
+  "es-0055":
+    native: "কে"
+    notes: { "n1": "বহুবচন quiénes, একজনের বেশি হলে: ¿Quiénes son? (ওরা কারা?)।" }
+    examples:
+      "¿Quién es ella?":
+        native: "ওই মেয়েটি কে?"
+        bases: { "Quién": "কে" }
+      "¿Quién tiene el libro?":
+        native: "বইটা কার কাছে?"
+        bases: { "Quién": "কে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0056":
+    native: "কোথায়"
+    notes:
+      "n1": "প্রশ্নে চিহ্ন দিয়ে: ¿Dónde? চিহ্ন ছাড়া donde বাক্য জোড়ে: la casa donde vivo (যে বাড়িতে আমি থাকি)।"
+    examples:
+      "¿Dónde está el baño?":
+        native: "বাথরুমটা কোথায়?"
+        bases: { "Dónde": "কোথায়", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "No sé dónde estoy.":
+        native: "আমি কোথায় আছি জানি না।"
+        bases: { "sé": "জানা", "dónde": "কোথায়" }
+  "es-0057":
+    native: "কখন; কবে"
+    notes:
+      "n1": "প্রশ্নে চিহ্ন দিয়ে: ¿Cuándo? চিহ্ন ছাড়া cuando মানে 'যখন': cuando llego (যখন আমি পৌঁছই)।"
+    examples:
+      "¿Cuándo es la cita?":
+        native: "অ্যাপয়েন্টমেন্টটা কখন?"
+        bases: { "Cuándo": "কখন; কবে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "¿Cuándo llegas a casa?":
+        native: "তুমি বাড়ি কখন পৌঁছও?"
+        bases: { "Cuándo": "কখন; কবে", "llegas": "পৌঁছনো", "a": "-কে; (কোথাও) দিকে" }
+  "es-0058":
+    native: "কীভাবে; কেমন"
+    notes:
+      "n1": "প্রশ্নে চিহ্ন দিয়ে: ¿Cómo? চিহ্ন ছাড়া como মানে 'মতো', বা 'আমি খাই': como un libro (বইয়ের মতো)।"
+    examples:
+      "¿Cómo estás?":
+        native: "কেমন আছ?"
+        bases: { "Cómo": "কীভাবে; কেমন" }
+      "¿Cómo va el trabajo?":
+        native: "কাজ কেমন চলছে?"
+        bases: { "Cómo": "কীভাবে; কেমন", "el": "(পুংলিঙ্গের আর্টিকেল)", "trabajo": "কাজ" }
+  "es-0059":
+    native: "কোনটা"
+    notes:
+      "n1": "বহুবচন cuáles (কোনগুলো)। কয়েকটার মধ্যে বাছতে হলে এটা: ¿Cuál prefieres? (তোমার কোনটা পছন্দ?)। নাম বা নম্বর জানতেও স্প্যানিশে এটাই বলে: ¿Cuál es tu nombre? (তোমার নাম কী?)।"
+    examples:
+      "¿Cuál es tu nombre?":
+        native: "তোমার নাম কী?"
+        bases: { "Cuál": "কোন" }
+      "¿Cuál prefieres?":
+        native: "তোমার কোনটা বেশি পছন্দ?"
+        bases: { "Cuál": "কোন", "prefieres": "বেশি পছন্দ করা" }
+  "es-0060":
+    native: "কত; কটা"
+    notes:
+      "n1": "এটা বিশেষ্যের সঙ্গে মেলে: cuánta (স্ত্রীলিঙ্গ), cuántos (পুংলিঙ্গ বহুবচন), cuántas (স্ত্রীলিঙ্গ বহুবচন)। ¿Cuántos años tienes? মানে 'তোমার বয়স কত?', আক্ষরিক অর্থে 'তোমার কত বছর আছে?'।"
+    examples:
+      "¿Cuánto cuesta?":
+        native: "দাম কত?"
+        bases: { "Cuánto": "কত" }
+      "¿Cuántos años tienes?":
+        native: "তোমার বয়স কত?"
+        bases: { "Cuántos": "কত, কটা" }
+  "es-0061":
+    native: "কেন"
+    notes:
+      "n1": "দুটো আলাদা শব্দ: por qué। উত্তর শুরু হয় porque (কারণ) দিয়ে, যা একটাই শব্দ।"
+    examples:
+      "¿Por qué estás triste?":
+        native: "তোমার মন খারাপ কেন?"
+        bases: { "Por": "জন্য", "triste": "মন খারাপ" }
+      "No sé por qué llora.":
+        native: "ও কেন কাঁদছে জানি না।"
+        bases: { "sé": "জানা", "por": "জন্য", "llora": "কাঁদা" }
+    bases: { "por": "জন্য" }
+  "es-0062":
+    native: "তাই না?; ঠিক তো?"
+    notes:
+      "n1": "নিজের কথায় সায় চাইতে বাক্যের শেষে জোড়ে: Hace calor, ¿verdad? (গরম, তাই না?)।"
+    examples:
+      "Es muy bonito, ¿verdad?":
+        native: "খুব সুন্দর, তাই না?"
+        bases: { "muy": "খুব", "bonito": "সুন্দর", "verdad": "সত্যি" }
+      "Hoy llueve, ¿verdad?":
+        native: "আজ বৃষ্টি হচ্ছে, তাই না?"
+        bases: { "Hoy": "আজ", "llueve": "বৃষ্টি হওয়া", "verdad": "সত্যি" }
+    bases: { "verdad": "সত্যি" }
+  "es-0063":
+    native: "কী খবর?; কেমন হলো?"
+    notes:
+      "n1": "খবর নেওয়ার প্রশ্ন: ¿Qué tal? উত্তরে bien (ভালো) বা regular (চলছে) বলে।"
+    examples:
+      "Hola, ¿qué tal?":
+        native: "হাই, কী খবর?"
+        bases: { "tal": "এমন" }
+      "¿Qué tal el viaje?":
+        native: "বেড়ানো কেমন হলো?"
+        bases: { "tal": "এমন", "el": "(পুংলিঙ্গের আর্টিকেল)", "viaje": "সফর; যাত্রা" }
+    bases: { "tal": "এমন" }
+  "es-0064":
+    native: "কোথা থেকে"
+    notes: { "n1": "কে কোথাকার লোক তা জানতে: ¿De dónde eres? (তুমি কোথাকার?)।" }
+    examples:
+      "¿De dónde eres?":
+        native: "তুমি কোথাকার?"
+        bases: { "De": "থেকে" }
+      "No sé de dónde es.":
+        native: "ও কোথাকার জানি না।"
+        bases: { "sé": "জানা", "de": "থেকে" }
+    bases: { "de": "থেকে" }
+  "es-0065":
+    native: "কটায়; কটার সময়"
+    notes: { "n1": "সময় জানতে চায়: ¿A qué hora abre? (কটায় খোলে?)।" }
+    examples:
+      "¿A qué hora empieza la película?":
+        native: "সিনেমা কটায় শুরু?"
+        bases: { "A": "বাজা (-টায়)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "película": "সিনেমা" }
+      "¿A qué hora cenamos?":
+        native: "আমরা রাতের খাবার কটায় খাব?"
+        bases: { "A": "বাজা (-টায়)", "cenamos": "রাতের খাবার খাওয়া" }
+    bases: { "a": "বাজা (-টায়)" }
+  "es-0066":
+    native: "কার সঙ্গে"
+    notes:
+      "n1": "কার সঙ্গে: ¿Con quién hablas? (তুমি কার সঙ্গে কথা বলছ?)। quién প্রশ্নের শব্দ; con মানে 'সঙ্গে'।"
+    examples:
+      "¿Con quién hablas?":
+        native: "তুমি কার সঙ্গে কথা বলছ?"
+        bases: { "Con": "সঙ্গে" }
+      "¿Con quién vas al cine?":
+        native: "তুমি কার সঙ্গে সিনেমা দেখতে যাচ্ছ?"
+        bases: { "Con": "সঙ্গে", "al": "-এ; -র দিকে (a + el)" }
+    bases: { "con": "সঙ্গে" }
+  "es-0067":
+    native: "কীসের জন্য"
+    notes: { "n1": "জিনিসটা কী কাজের: ¿Para qué sirve? (এটা কী কাজে লাগে?)।" }
+    examples:
+      "¿Para qué sirve esto?":
+        native: "এটা কী কাজে লাগে?"
+        bases: { "Para": "জন্য", "sirve": "কাজে লাগা" }
+      "¿Para qué es el papel?":
+        native: "কাগজটা কীসের জন্য?"
+        bases: { "Para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)", "papel": "কাগজ" }
+    bases: { "para": "জন্য" }
+  "es-0068":
+    native: "কটা বাজে?"
+    notes:
+      "n1": "কটা বাজে জানতে। উত্তর শুরু হয় Son las ... (... বাজে) বা Es la ... (একটা বাজে) দিয়ে।"
+    examples:
+      "Perdón, ¿qué hora es ahora?":
+        native: "শুনছেন, এখন কটা বাজে?"
+        bases: { "ahora": "এখন" }
+      "¿Sabes qué hora es?":
+        native: "তুমি জানো কটা বাজে?"
+        bases: { "Sabes": "জানা" }
+  "es-0069":
+    native: "প্রশ্নের শব্দ: কে, কী, কোথায়, কখন, কীভাবে, কোন, কটা"
+    explanation: "বেশির ভাগ প্রশ্ন এগুলোর একটা দিয়ে শুরু হয়। একসঙ্গে শিখুন, কারণ প্রতিটা আলাদা প্রশ্ন করে: কে, কী, কোথায়, কখন, কীভাবে, কোনটা, আর কত বা কটা।"
+  "es-4722":
+    native: "কত, কটা"
+    notes:
+      "n1": "cuánto-র বহুবচন, পুংলিঙ্গ বহুবচন বিশেষ্যের জন্য: ¿Cuántos libros tienes? (তোমার কটা বই আছে?)।"
+    examples:
+      "No sé cuántos hay.":
+        native: "কটা আছে জানি না।"
+        bases: { "sé": "জানা", "cuántos": "কত, কটা", "hay": "থাকা (আছে)" }
+      "¿Cuántos libros tienes?":
+        native: "তোমার কটা বই আছে?"
+        bases: { "Cuántos": "কত, কটা" }
+  "es-4723":
+    native: "কটা (স্ত্রীলিঙ্গ বহুবচন)"
+    notes:
+      "n1": "cuánto-র স্ত্রীলিঙ্গ বহুবচন, স্ত্রীলিঙ্গ বহুবচন বিশেষ্যের জন্য: ¿Cuántas horas duermes? (তুমি কত ঘণ্টা ঘুমোও?)।"
+    examples:
+      "¿Cuántas personas hay aquí?":
+        native: "এখানে কতজন আছে?"
+        bases: { "Cuántas": "কত, কটা", "hay": "থাকা (আছে)" }
+      "¿Cuántas horas duermes?":
+        native: "তুমি কত ঘণ্টা ঘুমোও?"
+        bases: { "Cuántas": "কত, কটা" }
+  "es-4724":
+    native: "কোনগুলো"
+    notes:
+      "n1": "cuál (কোনটা)-এর বহুবচন, চিহ্ন দিয়ে: ¿Cuáles prefieres? (তোমার কোনগুলো পছন্দ?)।"
+    examples:
+      "No sé cuáles son.":
+        native: "কোনগুলো তা জানি না।"
+        bases: { "sé": "জানা", "cuáles": "কোনটা" }
+      "¿Cuáles son tus zapatos?":
+        native: "তোমার জুতো কোনগুলো?"
+        bases: { "Cuáles": "কোনটা", "tus": "তোমার", "zapatos": "জুতো" }
+  "es-4725":
+    native: "কারা"
+    notes:
+      "n1": "quién-এর বহুবচন, একজনের বেশি হলে, চিহ্ন দিয়ে: ¿Quiénes son? (ওরা কারা?)।"
+    examples:
+      "¿Quiénes son ellos?":
+        native: "ওরা কারা?"
+        bases: { "Quiénes": "কে" }
+      "¿Quiénes vienen a la fiesta?":
+        native: "পার্টিতে কারা আসছে?"
+        bases: { "Quiénes": "কে", "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fiesta": "পার্টি; উৎসব" }
+  "es-4726":
+    native: "কোথায় (কোন দিকে)"
+    notes:
+      "n1": "adónde মানে 'কোথায়', যাওয়া-আসার ক্রিয়ার সঙ্গে: ¿Adónde vas? (তুমি কোথায় যাচ্ছ?)। কিছু কোথায় আছে জানতে dónde।"
+    examples:
+      "¿Adónde vas?":
+        native: "তুমি কোথায় যাচ্ছ?"
+        bases: { "Adónde": "কোথায় (কোন দিকে)" }
+      "No sé adónde va el tren.":
+        native: "ট্রেনটা কোথায় যাচ্ছে জানি না।"
+        bases: { "sé": "জানা", "adónde": "কোথায় (কোন দিকে)", "el": "(পুংলিঙ্গের আর্টিকেল)", "tren": "ট্রেন" }
+  "es-4727":
+    native: "কোন দিক দিয়ে; কোন পথে"
+    notes:
+      "n1": "জানতে চায় কোন পথে বা কোন জায়গা দিয়ে: ¿Por dónde pasamos? (আমরা কোন দিক দিয়ে যাব?)। শুধু 'কোথায়' হলে dónde।"
+    bases: { "por": "দিয়ে; হয়ে" }
+    examples:
+      "¿Por dónde se va al centro?":
+        native: "সেন্টারে কোন দিক দিয়ে যায়?"
+        bases:
+          "Por": "দিয়ে; হয়ে"
+          "se": "(যে কেউ, সাধারণভাবে)"
+          "al": "-এ; -র দিকে (a + el)"
+          "centro": "সেন্টার; মাঝের এলাকা"
+      "No sé por dónde empezar.":
+        native: "কোথা থেকে শুরু করব বুঝতে পারছি না।"
+        bases: { "sé": "জানা", "por": "দিয়ে; হয়ে" }
+  "es-4728":
+    native: "কতদিন পর্যন্ত; কখন পর্যন্ত"
+    notes:
+      "n1": "কখন বা কবে পর্যন্ত জানতে চায়। hasta মানে পর্যন্ত আর cuándo মানে কখন; উত্তরে hasta-র পরে দিন বা সময় বসে, যেমন hasta el lunes (সোমবার পর্যন্ত)।"
+    bases: { "hasta": "পর্যন্ত" }
+    examples:
+      "¿Hasta cuándo te quedas?":
+        native: "তুমি কতদিন থাকছ?"
+        bases: { "Hasta": "পর্যন্ত", "te": "(তুমি) নিজেকে" }
+      "¿Hasta cuándo está abierto el museo?":
+        native: "মিউজিয়াম কখন পর্যন্ত খোলা?"
+        bases: { "Hasta": "পর্যন্ত", "el": "(পুংলিঙ্গের আর্টিকেল)", "museo": "মিউজিয়াম; জাদুঘর" }
+  "es-4729":
+    native: "কবে থেকে"
+    notes:
+      "n1": "কবে থেকে জানতে চায়, যা আগে শুরু হয়েছে তার কথায়। উত্তরে desde আর সময়: desde 2020 (2020 থেকে)।"
+    bases: { "desde": "থেকে (কোনও সময়)" }
+    examples:
+      "¿Desde cuándo vives aquí?":
+        native: "তুমি এখানে কবে থেকে থাকো?"
+        bases: { "Desde": "থেকে (কোনও সময়)" }
+      "¿Desde cuándo estudias español?":
+        native: "তুমি কবে থেকে স্প্যানিশ শিখছ?"
+        bases: { "Desde": "থেকে (কোনও সময়)", "español": "স্প্যানিশ" }
+  "es-4744":
+    native: "কতটা (স্ত্রীলিঙ্গ)"
+    notes:
+      "n1": "cuánto-র স্ত্রীলিঙ্গ একবচন, স্ত্রীলিঙ্গ একবচন বিশেষ্যের জন্য: ¿Cuánta sal necesitas? (তোমার কতটা নুন লাগবে?)।"
+    examples:
+      "¿Cuánta sal necesitas?":
+        native: "তোমার কতটা নুন লাগবে?"
+        bases: { "Cuánta": "কত", "sal": "নুন" }
+      "No sé cuánta leche hay.":
+        native: "কতটা দুধ আছে জানি না।"
+        bases: { "sé": "জানা", "cuánta": "কত", "leche": "দুধ", "hay": "থাকা (আছে)" }
+  "es-4745":
+    native: "প্রশ্ন"
+    notes:
+      "n1": "স্ত্রীলিঙ্গ: la pregunta মানে কাউকে করা প্রশ্ন; জিজ্ঞেস করার ক্রিয়া preguntar।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pregunta": "প্রশ্ন" }
+    examples:
+      "Tengo una pregunta.":
+        native: "আমার একটা প্রশ্ন আছে।"
+        bases: { "una": "একটা", "pregunta": "প্রশ্ন" }
+      "La pregunta es muy fácil.":
+        native: "প্রশ্নটা খুব সহজ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pregunta": "প্রশ্ন", "fácil": "সহজ" }
+  "es-4746":
+    native: "ব্যাপার; বিষয়"
+    notes:
+      "n1": "স্ত্রীলিঙ্গ: la cuestión মানে মেটানোর মতো ব্যাপার, জিজ্ঞেস করার প্রশ্ন নয়; তার জন্য la pregunta।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cuestión": "ব্যাপার" }
+    examples:
+      "Es una cuestión importante.":
+        native: "এটা একটা জরুরি ব্যাপার।"
+        bases: { "una": "একটা", "cuestión": "ব্যাপার", "importante": "জরুরি; গুরুত্বপূর্ণ" }
+      "La cuestión es el precio.":
+        native: "ব্যাপারটা দামের।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cuestión": "ব্যাপার", "el": "(পুংলিঙ্গের আর্টিকেল)", "precio": "দাম" }

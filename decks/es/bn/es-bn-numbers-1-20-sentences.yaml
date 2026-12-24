@@ -1,0 +1,88 @@
+schema: 1
+id: "es-bn-numbers-1-20-sentences"
+kind: "layer"
+core: "es-numbers-1-20-sentences"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: সংখ্যা"
+description: "শূন্য থেকে কুড়ি পর্যন্ত সংখ্যা দিয়ে দশটা বাক্য, প্রতিটার সঙ্গে যে সংখ্যার সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0225":
+    notes:
+      "n1": "যোগের হিসেবে স্প্যানিশে বহুবচন son বসে: dos y dos son cuatro, দুই আর দুই চার।"
+    native: "দুই আর দুই চার।"
+    confusables:
+      "three": { "why": "tres মানে 'তিন', 'দুই' নয়।" }
+      "six": { "why": "seis মানে 'ছয়', 'চার' নয়।" }
+  "es-0226":
+    notes:
+      "n1": "বহুবচনেও hay বদলায় না: hay cinco sillas, পাঁচটা চেয়ার আছে।"
+    native: "রান্নাঘরে পাঁচটা চেয়ার আছে।"
+    bases: { "Hay": "থাকা (আছে)", "sillas": "চেয়ার", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "six": { "why": "seis মানে ছয়, পাঁচের চেয়ে এক বেশি।" }
+      "seven": { "why": "siete মানে 'সাত', 'পাঁচ' নয়।" }
+  "es-0227":
+    notes:
+      "n1": "সময় বলতে একটা বাদে সব ঘণ্টার সঙ্গে son বসে: son las ocho, কিন্তু es la una।"
+    native: "সকাল আটটা বাজে।"
+    bases:
+      "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+      "de": "-এর, -র"
+      "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+    confusables:
+      "two": { "why": "dos মানে 'দুই', 'আট' নয়।" }
+      "ten": { "why": "diez মানে 'দশ', 'আট' নয়।" }
+  "es-0228":
+    native: "সপ্তাহে সাত দিন।"
+    bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "días": "দিন" }
+    confusables:
+      "six": { "why": "seis মানে 'ছয়', 'সাত' নয়।" }
+      "nine": { "why": "nueve মানে 'নয়', 'সাত' নয়।" }
+  "es-0229":
+    native: "আমার কাজিনের বয়স আঠারো বছর।"
+    notes:
+      "tener": "বয়সের কথায় স্প্যানিশে tener (থাকা) বসে, ser নয়: tiene dieciocho años (বয়স আঠারো বছর)।"
+    bases: { "primo": "কাজিন (ছেলে); খুড়তুতো বা মামাতো ভাই", "años": "বছর" }
+    confusables:
+      "ten":
+        why: "diez মানে দশ: dieciocho-ও dieci- দিয়ে শুরু, কিন্তু সেটা আঠারো।"
+      "eight": { "why": "ocho মানে আট। dieciocho মানে আঠারো।" }
+  "es-0230":
+    notes:
+      "n1": "যোগের হিসেবে সাধারণত বহুবচন son বসে, যেমন uno más uno son dos।"
+    native: "এক আর এক দুই।"
+    bases: { "más": "যোগ; আর" }
+    confusables:
+      "three": { "why": "tres মানে 'তিন', 'দুই' নয়।" }
+      "ten": { "why": "diez মানে 'দশ', 'দুই' নয়।" }
+  "es-0231":
+    notes: { "n1": "পুংলিঙ্গ বিশেষ্যের আগে uno হয় un: un año, এক বছর।" }
+    native: "এক বছরে বারো মাস।"
+    bases: { "Un": "একটা", "año": "বছর", "meses": "মাস" }
+    confusables:
+      "ten": { "why": "diez মানে 'দশ', 'বারো' নয়।" }
+      "fourteen": { "why": "catorce মানে 'চোদ্দো', 'বারো' নয়।" }
+  "es-0232":
+    notes: { "n1": "বিয়োগেও son বসে, যেমন nueve menos cuatro son cinco।" }
+    native: "নয় থেকে চার বাদ দিলে পাঁচ।"
+    bases: { "menos": "বিয়োগ; কম" }
+    confusables:
+      "seven": { "why": "siete মানে 'সাত', 'নয়' নয়।" }
+      "three": { "why": "tres মানে 'তিন', 'পাঁচ' নয়।" }
+  "es-0233":
+    native: "এগারোজন খেলোয়াড় নিয়ে একটা দল হয়।"
+    notes:
+      "agree": "forman বহুবচন, কর্তা jugadores (খেলোয়াড়েরা)-এর সঙ্গে মেলে।"
+    bases: { "jugadores": "খেলোয়াড়", "forman": "তৈরি করা; গড়া", "un": "একটা", "equipo": "দল; টিম" }
+    confusables:
+      "twelve": { "why": "doce মানে বারো, এগারোর চেয়ে এক বেশি।" }
+      "fifteen": { "why": "quince মানে 'পনেরো', 'এগারো' নয়।" }
+  "es-0234":
+    notes: { "n1": "es একবচন, কারণ কর্তা veinte একটাই সংখ্যা।" }
+    native: "কুড়ি মানে দশের দুগুণ।"
+    bases: { "igual": "সমান", "a": "-কে; (কোথাও) দিকে", "veces": "বার" }
+    confusables:
+      "twelve": { "why": "doce মানে 'বারো', 'কুড়ি' নয়।" }
+      "fifteen": { "why": "quince মানে 'পনেরো', 'কুড়ি' নয়।" }

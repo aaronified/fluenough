@@ -1,0 +1,198 @@
+schema: 1
+id: "es-hi-shopping"
+kind: "layer"
+core: "es-shopping"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-1212":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Hay un descuento del diez por ciento.":
+        bases: { "un": "एक", "del": "का" }
+      "¿Tienen descuento para estudiantes?":
+        bases: { "para": "के लिए", "estudiantes": "छात्र; छात्रा" }
+  "es-1213":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1214":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "¿Me da el recibo, por favor?":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "Me": "मुझे" }
+      "Guarde el recibo para devolver la camisa.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1215":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Pongo la compra en el carrito.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Necesito un carrito grande.":
+        bases: { "un": "एक" }
+  "es-1216":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Llevo una cesta, no un carrito.":
+        bases: { "una": "एक", "un": "एक" }
+  "es-1217":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
+    examples:
+      "El centro comercial está cerca.":
+        bases: { "centro": "सेंटर; बीच का इलाक़ा" }
+      "Voy al centro comercial el sábado.":
+        bases: { "centro": "सेंटर; बीच का इलाक़ा" }
+  "es-1218":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Miro el escaparate de la tienda.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "El vestido está en el escaparate.":
+        bases: { "en": "में" }
+  "es-1219":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Pregunto a la cajera el precio.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1220":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "¿Puedo pagar en efectivo?":
+        bases: { "en": "में" }
+      "Prefiero pagar con efectivo.":
+        bases: { "con": "के साथ" }
+  "es-1221":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Es un regalo para mi madre.":
+        bases: { "un": "एक", "para": "के लिए" }
+      "Compro un regalo para mi padre.":
+        bases: { "un": "एक", "para": "के लिए" }
+  "es-1222":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La factura es de cien euros.":
+        bases: { "de": "का" }
+  "es-1223":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "El precio está en la etiqueta.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Mira la etiqueta: es de talla grande.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-1224":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Pago en el mostrador.":
+        bases: { "en": "में; पर", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1225":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay mucha cola en la caja.":
+        bases: { "en": "में; पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Espero en la cola.":
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1226":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay venta de ropa hoy.":
+        bases: { "de": "का" }
+  "es-1227":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El saldo de la cuenta es bajo.":
+        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1229":
+    examples:
+      "Quiero ahorrar para un viaje.":
+        bases: { "para": "के लिए", "un": "एक", "viaje": "सफ़र; यात्रा" }
+  "es-1230":
+    examples:
+      "Puedo devolverlo si no me gusta.":
+        bases: { "me": "मुझे" }
+  "es-1231":
+    examples:
+      "Elijo la camisa azul.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Es difícil elegir un regalo.":
+        bases: { "un": "एक" }
+  "es-1232":
+    examples:
+      "¿Cuánto me cobra?":
+        bases: { "me": "मुझे" }
+      "Me cobran diez euros.":
+        bases: { "Me": "मुझे" }
+  "es-1234":
+    examples:
+      "Compro un coche usado.":
+        bases: { "un": "एक" }
+  "es-4750":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-4751":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "¿Cuánto cuesta el envío?":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-4752":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Quiero hacer una devolución.":
+        bases: { "una": "एक" }
+      "Me devuelven el dinero en efectivo.":
+        bases: { "Me": "मुझे", "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+  "es-4753":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Compro siempre la misma marca.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "misma": "वही; एक ही" }
+  "es-4754":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "¿Hay este modelo en azul?":
+        bases: { "en": "में" }
+  "es-4755":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-4756":
+    examples:
+      "Le ofrezco un descuento.":
+        bases: { "un": "एक" }
+  "es-4757":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "¿Tiene un cupón de descuento?":
+        bases: { "un": "एक", "de": "का" }
+  "es-4758":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-4759":
+    examples:
+      "Tengo una talla mediana.":
+        bases: { "una": "एक" }
+      "¿Tiene la camisa en talla mediana?":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+  "es-4760":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+    examples:
+      "¿Aceptan tarjeta de crédito?":
+        bases: { "de": "का" }
+      "Pago con tarjeta de crédito.":
+        bases: { "de": "का" }
+  "es-4761":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El cartel dice que hay rebajas.":
+        bases: { "que": "कि", "hay": "होना (मौजूद)" }
+      "Hay un cartel en la puerta.":
+        bases: { "un": "एक", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-4762":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+    examples:
+      "Compro en una tienda de ropa.":
+        bases: { "en": "में", "una": "एक", "de": "का" }
+      "La tienda de ropa abre hoy.":
+        bases: { "de": "का" }
+  "es-4763":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El dependiente me ayuda.":
+        bases: { "me": "मुझे" }
+      "El dependiente tiene la talla.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }

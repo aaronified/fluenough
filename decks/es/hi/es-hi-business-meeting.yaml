@@ -1,0 +1,22 @@
+schema: 1
+id: "es-hi-business-meeting"
+kind: "layer"
+core: "es-business-meeting"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-4708":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Tengo una propuesta para el proyecto.":
+        bases: { "Tengo": "पास होना", "una": "एक", "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Esta propuesta es buena para nuestra empresa.":
+        bases: { "buena": "अच्छा", "para": "के लिए" }
+  "es-4709":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La presentación empieza a las diez.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "बजे", "las": "(पुल्लिंग का आर्टिकल)", "diez": "दस" }
+      "Hago una presentación sobre el nuevo producto.":
+        bases: { "una": "एक", "el": "(पुल्लिंग का आर्टिकल)" }

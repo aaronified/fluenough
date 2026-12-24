@@ -1,0 +1,22 @@
+schema: 1
+id: "es-bn-business-meeting"
+kind: "layer"
+core: "es-business-meeting"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-4708":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Tengo una propuesta para el proyecto.":
+        bases: { "Tengo": "থাকা", "una": "একটা", "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Esta propuesta es buena para nuestra empresa.":
+        bases: { "buena": "ভালো", "para": "জন্য" }
+  "es-4709":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La presentación empieza a las diez.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "a": "বাজা (-টায়)", "las": "(পুংলিঙ্গের আর্টিকেল)", "diez": "দশ" }
+      "Hago una presentación sobre el nuevo producto.":
+        bases: { "una": "একটা", "el": "(পুংলিঙ্গের আর্টিকেল)" }

@@ -1,0 +1,22 @@
+schema: 1
+id: "es-hi-medicine-clinic"
+kind: "layer"
+core: "es-medicine-clinic"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-4670":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Me toman la tensión.":
+        bases: { "Me": "मुझे", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La tensión está alta.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "está": "है" }
+  "es-4721":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Necesito una receta médica para este antibiótico.":
+        bases: { "una": "एक", "para": "के लिए" }
+      "El médico me escribió una receta médica.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "médico": "डॉक्टर", "me": "मुझे", "una": "एक" }

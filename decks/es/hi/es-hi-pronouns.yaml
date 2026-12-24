@@ -1,0 +1,241 @@
+schema: 1
+id: "es-hi-pronouns"
+kind: "layer"
+core: "es-pronouns"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सर्वनाम और लोगों के शब्द"
+description: "सर्वनाम yo, él, ella और उनके बहुवचन, 'यह' और 'वह', mi, tu और su, और la persona और el chico जैसे लोगों के शब्द। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0119":
+    native: "मैं"
+    notes:
+      "n1": "yo सिर्फ़ वाक्य की शुरुआत में बड़े अक्षर से लिखते हैं। स्पेनिश में इसे अक्सर छोड़ देते हैं, क्योंकि क्रिया का अंत ही बता देता है कि कौन: Soy de Lima (मैं लीमा से हूँ)।"
+    examples:
+      "Yo soy de Lima.":
+        native: "मैं लीमा से हूँ।"
+        bases: { "Yo": "मैं", "de": "से", "Lima": "लीमा" }
+      "Yo hablo un poco de inglés.":
+        native: "मैं थोड़ी अंग्रेज़ी बोलता हूँ।"
+        bases: { "Yo": "मैं", "un": "एक", "poco": "थोड़ा", "de": "का", "inglés": "अंग्रेज़ी" }
+  "es-0120":
+    native: "वह (पुरुष)"
+    notes:
+      "n1": "निशान के साथ él यानी 'वह' (पुरुष)। बिना निशान के el आर्टिकल है, जैसे el libro (किताब)।"
+    examples:
+      "Él es mi tío.":
+        native: "वे मेरे चाचा हैं।"
+        bases: { "Él": "वह (पुरुष)", "tío": "चाचा; मामा" }
+      "Él habla español.":
+        native: "वह स्पेनिश बोलता है।"
+        bases: { "Él": "वह (पुरुष)", "español": "स्पेनिश" }
+  "es-0121":
+    native: "वह (महिला)"
+    notes:
+      "n1": "ella यानी 'वह' (महिला)। बहुवचन ellas (वे, सब महिलाएँ) का अपना कार्ड है।"
+    examples:
+      "Ella es mi prima.":
+        native: "वह मेरी कज़िन है।"
+        bases: { "Ella": "वह (महिला)", "prima": "कज़िन (लड़की)" }
+      "Ella vive aquí.":
+        native: "वह यहाँ रहती है।"
+        bases: { "Ella": "वह (महिला)" }
+  "es-0122":
+    native: "हम (पुरुष, या पुरुष और महिलाएँ)"
+    notes:
+      "n1": "सिर्फ़ महिलाओं के समूह के लिए nosotras है। स्पेनिश में इसे अक्सर छोड़ देते हैं: Vivimos aquí (हम यहाँ रहते हैं)।"
+    examples:
+      "Nosotros vivimos aquí.":
+        native: "हम यहाँ रहते हैं।"
+        bases: { "Nosotros": "हम" }
+      "Nosotros somos amigos.":
+        native: "हम दोस्त हैं।"
+        bases: { "Nosotros": "हम" }
+  "es-0123":
+    native: "हम (सब महिलाएँ)"
+    notes:
+      "n1": "nosotros का स्त्रीलिंग रूप। तब कहिए जब समूह में सब महिलाएँ हों।"
+    examples:
+      "Nosotras somos estudiantes.":
+        native: "हम छात्राएँ हैं।"
+        bases: { "Nosotras": "हम (महिलाएँ)", "estudiantes": "छात्र; छात्रा" }
+      "Nosotras hablamos mucho.":
+        native: "हम बहुत बातें करती हैं।"
+        bases: { "Nosotras": "हम (महिलाएँ)" }
+  "es-0124":
+    native: "वे (पुरुष, या पुरुष और महिलाएँ)"
+    notes:
+      "n1": "सिर्फ़ महिलाओं के समूह के लिए ellas है। मिले-जुले समूह के लिए भी ellos ही है।"
+    examples:
+      "Ellos comen en casa.":
+        native: "वे घर पर खाते हैं।"
+        bases: { "Ellos": "वे", "en": "में; पर" }
+      "Ellos son mis amigos.":
+        native: "वे मेरे दोस्त हैं।"
+        bases: { "Ellos": "वे" }
+  "es-0125":
+    native: "वे (सब महिलाएँ)"
+    notes: { "n1": "ellos का स्त्रीलिंग बहुवचन। तभी कहिए जब सब महिलाएँ हों।" }
+    examples:
+      "Ellas son mis hermanas.":
+        native: "वे मेरी बहनें हैं।"
+        bases: { "Ellas": "वे (महिलाएँ)", "hermanas": "बहन" }
+      "Ellas viven en la ciudad.":
+        native: "वे शहर में रहती हैं।"
+        bases: { "Ellas": "वे (महिलाएँ)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0126":
+    native: "आप लोग"
+    notes:
+      "n1": "usted का बहुवचन, एक से ज़्यादा लोगों के लिए। लैटिन अमेरिका में यह 'तुम लोग' और 'आप लोग' दोनों है; स्पेन में 'तुम लोग' के लिए vosotros है।"
+    examples:
+      "Ustedes son muy amables.":
+        native: "आप लोग बहुत दयालु हैं।"
+        bases: { "Ustedes": "आप लोग", "muy": "बहुत", "amables": "दयालु" }
+      "¿Ustedes hablan inglés?":
+        native: "क्या आप लोग अंग्रेज़ी बोलते हैं?"
+        bases: { "Ustedes": "आप लोग", "inglés": "अंग्रेज़ी" }
+  "es-0127":
+    native: "यह"
+    notes:
+      "n1": "बोलने वाले के पास की चीज़ के लिए, जब बाद में संज्ञा न हो: Esto es un libro (यह किताब है)।"
+    examples:
+      "Esto es un libro.":
+        native: "यह किताब है।"
+        bases: { "Esto": "यह", "un": "एक" }
+      "Esto es muy bueno.":
+        native: "यह बहुत अच्छा है।"
+        bases: { "Esto": "यह", "muy": "बहुत" }
+  "es-0128":
+    native: "वह"
+    notes:
+      "n1": "बोलने वाले से दूर की चीज़ या पहले कही बात के लिए: Eso es cierto (वह सच है)।"
+    examples:
+      "Eso es cierto.":
+        native: "वह सच है।"
+        bases: { "Eso": "वह", "cierto": "सच" }
+      "¿Eso es tu libro?":
+        native: "क्या वह तुम्हारी किताब है?"
+        bases: { "Eso": "वह" }
+  "es-0129":
+    native: "मेरा"
+    notes:
+      "n1": "mi यानी 'मेरा'। बहुवचन mis। इस पर निशान नहीं लगता: mi casa (मेरा घर)। निशान वाला mí अलग शब्द है: para mí (मेरे लिए)।"
+    examples:
+      "Mi casa es grande.":
+        native: "मेरा घर बड़ा है।"
+        bases: { "Mi": "मेरा" }
+      "Mis amigos viven aquí.":
+        native: "मेरे दोस्त यहाँ रहते हैं।"
+        bases: { "Mis": "मेरा" }
+  "es-0130":
+    native: "तुम्हारा"
+    notes:
+      "n1": "बिना निशान के tu यानी 'तुम्हारा', जैसे tu nombre (तुम्हारा नाम)। निशान के साथ tú यानी 'तुम'।"
+    examples:
+      "Tu casa es bonita.":
+        native: "तुम्हारा घर सुंदर है।"
+        bases: { "Tu": "तुम्हारा", "bonita": "सुंदर" }
+      "¿Dónde está tu libro?":
+        native: "तुम्हारी किताब कहाँ है?"
+        bases: { "tu": "तुम्हारा" }
+  "es-0131":
+    native: "उसका; आपका; उनका"
+    notes:
+      "n1": "su यानी 'उसका', 'आपका' या 'उनका', इसलिए मतलब बात से समझते हैं: su casa उसका घर भी हो सकता है और उनका भी।"
+    examples:
+      "Su casa es grande.":
+        native: "उसका घर बड़ा है।"
+        bases: { "Su": "उसका" }
+      "Ellos hablan con su madre.":
+        native: "वे अपनी माँ से बात कर रहे हैं।"
+        bases: { "con": "के साथ; से", "su": "उनका", "madre": "माँ" }
+  "es-0132":
+    native: "कोई; कोई भी"
+    notes:
+      "n1": "alguien यानी 'कोई'। इसका उलटा nadie (कोई नहीं) है। इसका बहुवचन नहीं होता।"
+    examples:
+      "Alguien llama a la puerta.":
+        native: "कोई दरवाज़ा खटखटा रहा है।"
+        bases: { "Alguien": "कोई", "llama": "(दरवाज़ा) खटखटाना; बुलाना", "a": "बजे", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "¿Hay alguien aquí?":
+        native: "यहाँ कोई है?"
+        bases: { "Hay": "होना (मौजूद)", "alguien": "कोई भी" }
+  "es-0133":
+    native: "कोई नहीं"
+    notes:
+      "n1": "nadie क्रिया से पहले आ सकता है: Nadie llama। क्रिया के बाद आए तो no लगाना पड़ता है: No llama nadie (कोई नहीं बुलाता)।"
+    examples:
+      "Nadie está en casa.":
+        native: "घर पर कोई नहीं है।"
+        bases: { "Nadie": "कोई नहीं", "en": "में; पर" }
+      "No veo a nadie.":
+        native: "मुझे कोई नहीं दिख रहा।"
+        bases: { "veo": "देखना", "a": "को; (किसी जगह) की ओर", "nadie": "कोई नहीं; कोई भी" }
+  "es-0134":
+    native: "सब लोग"
+    notes:
+      "n1": "todos पुल्लिंग बहुवचन है; स्त्रीलिंग todas (सब महिलाएँ)। todos los días यानी हर दिन।"
+    examples:
+      "Todos están en la mesa.":
+        native: "सब लोग मेज़ पर हैं।"
+        bases: { "Todos": "सब लोग", "en": "में; पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Todos los días como pan.":
+        native: "मैं रोज़ ब्रेड खाता हूँ।"
+        bases: { "Todos": "हर", "los": "(पुल्लिंग का आर्टिकल)" }
+  "es-0135":
+    native: "व्यक्ति; इंसान"
+    notes:
+      "n1": "बहुवचन las personas। persona कोई भी व्यक्ति है। लड़का या लड़की के लिए chico और chica देखिए।"
+    examples:
+      "La persona en la puerta es mi amiga.":
+        native: "दरवाज़े पर खड़ी मेरी दोस्त है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "persona": "व्यक्ति", "en": "में; पर" }
+      "Hay muchas personas aquí.":
+        native: "यहाँ बहुत लोग हैं।"
+        bases: { "Hay": "होना (मौजूद)", "personas": "लोग; व्यक्ति" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "persona": "व्यक्ति" }
+  "es-0136":
+    native: "लड़का"
+    notes:
+      "n1": "स्त्रीलिंग la chica (लड़की) है। दोस्तों में आदमी को भी chico कहते हैं: ¡Hola, chico! (हाय, यार!)।"
+    examples:
+      "El chico juega en el parque.":
+        native: "लड़का पार्क में खेलता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "chico": "लड़का", "juega": "खेलना", "en": "में" }
+      "El chico es muy simpático.":
+        native: "लड़का बहुत मिलनसार है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "chico": "लड़का", "muy": "बहुत", "simpático": "मिलनसार; दोस्ताना" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "chico": "लड़का" }
+  "es-0137":
+    native: "लड़की"
+    notes:
+      "n1": "बहुवचन las chicas। chica जवान औरत को भी कहते हैं, और दोस्तों में भी चलता है: ¡Hola, chica! (हाय, यार!)।"
+    examples:
+      "La chica habla con la profesora.":
+        native: "लड़की टीचर से बात कर रही है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "chica": "लड़की", "con": "के साथ; से" }
+      "Las chicas son amigas.":
+        native: "लड़कियाँ दोस्त हैं।"
+        bases: { "Las": "(स्त्रीलिंग का आर्टिकल)", "chicas": "लड़की" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "chica": "लड़की" }
+  "es-0138":
+    native: "छोटा बच्चा"
+    notes: { "n1": "बहुवचन los bebés। लड़का हो या लड़की, शब्द यही रहता है।" }
+    examples:
+      "El bebé duerme.":
+        native: "बच्चा सो रहा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "bebé": "छोटा बच्चा", "duerme": "सोना" }
+      "Ella es la madre del bebé.":
+        native: "वह बच्चे की माँ है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "madre": "माँ", "del": "का (de + el)", "bebé": "छोटा बच्चा" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "bebé": "छोटा बच्चा" }
+  "es-0139":
+    native: "कर्ता वाले सर्वनाम: मैं, वह, हम, वे, आप लोग"
+    explanation: "स्पेनिश में इन्हें अक्सर छोड़ देते हैं, क्योंकि क्रिया का अंत ही बता देता है कि कौन। इन्हें एक साथ सीखिए: हर पुरुष का एक शब्द, और बहुवचन में पुरुषों और महिलाओं के अलग शब्द।"
+  "es-0140":
+    native: "यह और वह"
+    explanation: "esto बोलने वाले के पास की चीज़ के लिए, eso दूर की चीज़ या पहले कही बात के लिए।"
+  "es-0141":
+    native: "मेरा, तुम्हारा, उसका और उनका"
+    explanation: "ये शब्द संज्ञा से पहले आते हैं और उसके वचन से मिलते हैं: mi और mis, tu और tus, su और sus। su का मतलब 'उसका', 'आपका' या 'उनका' हो सकता है।"

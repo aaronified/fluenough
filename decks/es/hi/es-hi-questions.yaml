@@ -1,0 +1,314 @@
+schema: 1
+id: "es-hi-questions"
+kind: "layer"
+core: "es-questions"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सवाल: कौन, क्या, कहाँ, कब और कितना"
+description: "सवाल के शब्द, कौन, क्या, कहाँ, कब, कैसे, कौन-सा और कितना, और इनसे बने टुकड़े, जैसे a qué hora (कितने बजे)। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0054":
+    native: "क्या"
+    notes:
+      "n1": "सवाल में निशान के साथ लिखते हैं: ¿Qué? (क्या?)। बिना निशान के que यानी 'कि', जो दो वाक्य जोड़ता है।"
+    examples:
+      "¿Qué es esto?":
+        native: "यह क्या है?"
+        bases: { "Qué": "क्या" }
+      "¿Qué dices?":
+        native: "क्या कह रहे हो?"
+        bases: { "Qué": "क्या", "dices": "कहना" }
+  "es-0055":
+    native: "कौन"
+    notes:
+      "n1": "बहुवचन quiénes है, एक से ज़्यादा लोगों के लिए: ¿Quiénes son? (वे कौन हैं?)।"
+    examples:
+      "¿Quién es ella?":
+        native: "वह (महिला) कौन है?"
+        bases: { "Quién": "कौन" }
+      "¿Quién tiene el libro?":
+        native: "किताब किसके पास है?"
+        bases: { "Quién": "कौन", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0056":
+    native: "कहाँ"
+    notes:
+      "n1": "सवाल में निशान के साथ: ¿Dónde? बिना निशान के donde वाक्य जोड़ता है: la casa donde vivo (वह घर जहाँ मैं रहता हूँ)।"
+    examples:
+      "¿Dónde está el baño?":
+        native: "बाथरूम कहाँ है?"
+        bases: { "Dónde": "कहाँ", "el": "(पुल्लिंग का आर्टिकल)" }
+      "No sé dónde estoy.":
+        native: "मुझे नहीं पता मैं कहाँ हूँ।"
+        bases: { "sé": "जानना", "dónde": "कहाँ" }
+  "es-0057":
+    native: "कब"
+    notes:
+      "n1": "सवाल में निशान के साथ: ¿Cuándo? बिना निशान के cuando यानी 'जब': cuando llego (जब मैं पहुँचता हूँ)।"
+    examples:
+      "¿Cuándo es la cita?":
+        native: "अपॉइंटमेंट कब है?"
+        bases: { "Cuándo": "कब", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "¿Cuándo llegas a casa?":
+        native: "तुम घर कब पहुँचते हो?"
+        bases: { "Cuándo": "कब", "llegas": "पहुँचना", "a": "को; (किसी जगह) की ओर" }
+  "es-0058":
+    native: "कैसे"
+    notes:
+      "n1": "सवाल में निशान के साथ: ¿Cómo? बिना निशान के como यानी 'जैसे', या 'मैं खाता हूँ': como un libro (किताब जैसे)।"
+    examples:
+      "¿Cómo estás?":
+        native: "तुम कैसे हो?"
+        bases: { "Cómo": "कैसे" }
+      "¿Cómo va el trabajo?":
+        native: "काम कैसा चल रहा है?"
+        bases: { "Cómo": "कैसे", "el": "(पुल्लिंग का आर्टिकल)", "trabajo": "काम" }
+  "es-0059":
+    native: "कौन-सा"
+    notes:
+      "n1": "बहुवचन cuáles (कौन-से)। कई में से चुनना हो तो यही आता है: ¿Cuál prefieres? (तुम्हें कौन-सा पसंद है?)। नाम या नंबर पूछने में भी स्पेनिश यही लेती है: ¿Cuál es tu nombre? (तुम्हारा नाम क्या है?)।"
+    examples:
+      "¿Cuál es tu nombre?":
+        native: "तुम्हारा नाम क्या है?"
+        bases: { "Cuál": "कौन-सा" }
+      "¿Cuál prefieres?":
+        native: "तुम्हें कौन-सा ज़्यादा पसंद है?"
+        bases: { "Cuál": "कौन-सा", "prefieres": "ज़्यादा पसंद करना" }
+  "es-0060":
+    native: "कितना; कितने"
+    notes:
+      "n1": "यह अपनी संज्ञा से मिलता है: cuánta (स्त्रीलिंग), cuántos (पुल्लिंग बहुवचन), cuántas (स्त्रीलिंग बहुवचन)। ¿Cuántos años tienes? यानी 'तुम्हारी उम्र कितनी है?', शब्दशः 'तुम्हारे पास कितने साल हैं?'।"
+    examples:
+      "¿Cuánto cuesta?":
+        native: "कितने का है?"
+        bases: { "Cuánto": "कितना" }
+      "¿Cuántos años tienes?":
+        native: "तुम्हारी उम्र कितनी है?"
+        bases: { "Cuántos": "कितने" }
+  "es-0061":
+    native: "क्यों"
+    notes:
+      "n1": "दो शब्द, अलग-अलग लिखे: por qué। जवाब porque (क्योंकि) से शुरू होता है, जो एक ही शब्द है।"
+    examples:
+      "¿Por qué estás triste?":
+        native: "तुम उदास क्यों हो?"
+        bases: { "Por": "के लिए", "triste": "उदास" }
+      "No sé por qué llora.":
+        native: "मुझे नहीं पता वह क्यों रो रही है।"
+        bases: { "sé": "जानना", "por": "के लिए", "llora": "रोना" }
+    bases: { "por": "के लिए" }
+  "es-0062":
+    native: "है न?; सही है न?"
+    notes:
+      "n1": "अपनी बात पर हामी भरवाने के लिए वाक्य के आख़िर में जोड़ते हैं: Hace calor, ¿verdad? (गरमी है, है न?)।"
+    examples:
+      "Es muy bonito, ¿verdad?":
+        native: "बहुत सुंदर है, है न?"
+        bases: { "muy": "बहुत", "bonito": "सुंदर", "verdad": "सच" }
+      "Hoy llueve, ¿verdad?":
+        native: "आज बारिश हो रही है, है न?"
+        bases: { "Hoy": "आज", "llueve": "बारिश होना", "verdad": "सच" }
+    bases: { "verdad": "सच" }
+  "es-0063":
+    native: "क्या हाल है?; कैसा रहा?"
+    notes:
+      "n1": "हाल पूछने का सवाल: ¿Qué tal? जवाब में bien (ठीक) या regular (ठीक-ठाक) कहते हैं।"
+    examples:
+      "Hola, ¿qué tal?":
+        native: "हाय, क्या हाल है?"
+        bases: { "tal": "ऐसा" }
+      "¿Qué tal el viaje?":
+        native: "सफ़र कैसा रहा?"
+        bases: { "tal": "ऐसा", "el": "(पुल्लिंग का आर्टिकल)", "viaje": "सफ़र; यात्रा" }
+    bases: { "tal": "ऐसा" }
+  "es-0064":
+    native: "कहाँ से"
+    notes:
+      "n1": "कोई कहाँ का है, यह पूछने के लिए: ¿De dónde eres? (तुम कहाँ से हो?)।"
+    examples:
+      "¿De dónde eres?":
+        native: "तुम कहाँ से हो?"
+        bases: { "De": "से" }
+      "No sé de dónde es.":
+        native: "मुझे नहीं पता वह कहाँ से है।"
+        bases: { "sé": "जानना", "de": "से" }
+    bases: { "de": "से" }
+  "es-0065":
+    native: "कितने बजे"
+    notes: { "n1": "समय पूछता है: ¿A qué hora abre? (कितने बजे खुलता है?)।" }
+    examples:
+      "¿A qué hora empieza la película?":
+        native: "फ़िल्म कितने बजे शुरू होती है?"
+        bases: { "A": "बजे", "la": "(स्त्रीलिंग का आर्टिकल)", "película": "फ़िल्म" }
+      "¿A qué hora cenamos?":
+        native: "हम रात का खाना कितने बजे खाएँगे?"
+        bases: { "A": "बजे", "cenamos": "रात का खाना खाना" }
+    bases: { "a": "बजे" }
+  "es-0066":
+    native: "किसके साथ"
+    notes:
+      "n1": "किसके साथ: ¿Con quién hablas? (तुम किससे बात कर रहे हो?)। quién सवाल का शब्द है; con यानी 'के साथ'।"
+    examples:
+      "¿Con quién hablas?":
+        native: "तुम किससे बात कर रहे हो?"
+        bases: { "Con": "के साथ" }
+      "¿Con quién vas al cine?":
+        native: "तुम फ़िल्म देखने किसके साथ जा रहे हो?"
+        bases: { "Con": "के साथ", "al": "की ओर; को (a + el)" }
+    bases: { "con": "के साथ" }
+  "es-0067":
+    native: "किसलिए"
+    notes:
+      "n1": "कोई चीज़ किस काम की है: ¿Para qué sirve? (यह किस काम आता है?)।"
+    examples:
+      "¿Para qué sirve esto?":
+        native: "यह किस काम आता है?"
+        bases: { "Para": "के लिए", "sirve": "काम आना" }
+      "¿Para qué es el papel?":
+        native: "यह काग़ज़ किसलिए है?"
+        bases: { "Para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "papel": "काग़ज़" }
+    bases: { "para": "के लिए" }
+  "es-0068":
+    native: "कितने बजे हैं?"
+    notes:
+      "n1": "समय पूछने के लिए। जवाब Son las ... (... बजे हैं) या Es la ... (एक बजा है) से शुरू होता है।"
+    examples:
+      "Perdón, ¿qué hora es ahora?":
+        native: "सुनिए, अभी कितने बजे हैं?"
+        bases: { "ahora": "अब" }
+      "¿Sabes qué hora es?":
+        native: "तुम्हें पता है कितने बजे हैं?"
+        bases: { "Sabes": "जानना" }
+  "es-0069":
+    native: "सवाल के शब्द: कौन, क्या, कहाँ, कब, कैसे, कौन-सा, कितने"
+    explanation: "ज़्यादातर सवाल इन्हीं में से किसी से शुरू होते हैं। इन्हें एक साथ सीखिए, क्योंकि हर एक अलग सवाल का जवाब माँगता है: कौन, क्या, कहाँ, कब, कैसे, कौन-सा, और कितना या कितने।"
+  "es-4722":
+    native: "कितने"
+    notes:
+      "n1": "cuánto का बहुवचन, पुल्लिंग बहुवचन संज्ञाओं के लिए: ¿Cuántos libros tienes? (तुम्हारे पास कितनी किताबें हैं?)।"
+    examples:
+      "No sé cuántos hay.":
+        native: "मुझे नहीं पता कितने हैं।"
+        bases: { "sé": "जानना", "cuántos": "कितने", "hay": "होना (मौजूद)" }
+      "¿Cuántos libros tienes?":
+        native: "तुम्हारे पास कितनी किताबें हैं?"
+        bases: { "Cuántos": "कितने" }
+  "es-4723":
+    native: "कितनी (स्त्रीलिंग बहुवचन)"
+    notes:
+      "n1": "cuánto का स्त्रीलिंग बहुवचन, स्त्रीलिंग बहुवचन संज्ञाओं के लिए: ¿Cuántas horas duermes? (तुम कितने घंटे सोते हो?)।"
+    examples:
+      "¿Cuántas personas hay aquí?":
+        native: "यहाँ कितने लोग हैं?"
+        bases: { "Cuántas": "कितने", "hay": "होना (मौजूद)" }
+      "¿Cuántas horas duermes?":
+        native: "तुम कितने घंटे सोते हो?"
+        bases: { "Cuántas": "कितने" }
+  "es-4724":
+    native: "कौन-से"
+    notes:
+      "n1": "cuál (कौन-सा) का बहुवचन, निशान के साथ: ¿Cuáles prefieres? (तुम्हें कौन-से पसंद हैं?)।"
+    examples:
+      "No sé cuáles son.":
+        native: "मुझे नहीं पता कौन-से हैं।"
+        bases: { "sé": "जानना", "cuáles": "कौन-सा" }
+      "¿Cuáles son tus zapatos?":
+        native: "तुम्हारे जूते कौन-से हैं?"
+        bases: { "Cuáles": "कौन-सा", "tus": "तुम्हारा", "zapatos": "जूते" }
+  "es-4725":
+    native: "कौन (कई लोग)"
+    notes:
+      "n1": "quién का बहुवचन, एक से ज़्यादा लोगों के लिए, निशान के साथ: ¿Quiénes son? (वे कौन हैं?)।"
+    examples:
+      "¿Quiénes son ellos?":
+        native: "वे लोग कौन हैं?"
+        bases: { "Quiénes": "कौन" }
+      "¿Quiénes vienen a la fiesta?":
+        native: "पार्टी में कौन-कौन आ रहा है?"
+        bases: { "Quiénes": "कौन", "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "fiesta": "पार्टी; जश्न" }
+  "es-4726":
+    native: "कहाँ (किस ओर)"
+    notes:
+      "n1": "adónde यानी 'कहाँ', जाने-आने वाली क्रिया के साथ: ¿Adónde vas? (तुम कहाँ जा रहे हो?)। कोई चीज़ कहाँ है, यह पूछने के लिए dónde है।"
+    examples:
+      "¿Adónde vas?":
+        native: "तुम कहाँ जा रहे हो?"
+        bases: { "Adónde": "कहाँ (किस ओर)" }
+      "No sé adónde va el tren.":
+        native: "मुझे नहीं पता ट्रेन कहाँ जा रही है।"
+        bases: { "sé": "जानना", "adónde": "कहाँ (किस ओर)", "el": "(पुल्लिंग का आर्टिकल)", "tren": "ट्रेन" }
+  "es-4727":
+    native: "किधर से; किस रास्ते से"
+    notes:
+      "n1": "पूछता है कि किस रास्ते से या किस जगह से होकर: ¿Por dónde pasamos? (हम किधर से जाएँ?)। सिर्फ़ 'कहाँ' के लिए dónde है।"
+    bases: { "por": "से होकर" }
+    examples:
+      "¿Por dónde se va al centro?":
+        native: "सेंटर किधर से जाते हैं?"
+        bases:
+          "Por": "से होकर"
+          "se": "(कोई भी, आम तौर पर)"
+          "al": "की ओर; को (a + el)"
+          "centro": "सेंटर; बीच का इलाक़ा"
+      "No sé por dónde empezar.":
+        native: "समझ नहीं आ रहा कहाँ से शुरू करूँ।"
+        bases: { "sé": "जानना", "por": "से होकर" }
+  "es-4728":
+    native: "कब तक"
+    notes:
+      "n1": "कब तक, यह पूछता है। hasta यानी तक और cuándo यानी कब; जवाब में hasta के बाद दिन या समय आता है, जैसे hasta el lunes (सोमवार तक)।"
+    bases: { "hasta": "तक" }
+    examples:
+      "¿Hasta cuándo te quedas?":
+        native: "तुम कब तक रुक रहे हो?"
+        bases: { "Hasta": "तक", "te": "(तुम) ख़ुद को" }
+      "¿Hasta cuándo está abierto el museo?":
+        native: "म्यूज़ियम कब तक खुला है?"
+        bases: { "Hasta": "तक", "el": "(पुल्लिंग का आर्टिकल)", "museo": "म्यूज़ियम; संग्रहालय" }
+  "es-4729":
+    native: "कब से"
+    notes:
+      "n1": "कब से, यह पूछता है, जो चीज़ पहले शुरू हुई और चल रही है उसके लिए। जवाब desde और समय से: desde 2020 (2020 से)।"
+    bases: { "desde": "से (किसी समय से)" }
+    examples:
+      "¿Desde cuándo vives aquí?":
+        native: "तुम यहाँ कब से रह रहे हो?"
+        bases: { "Desde": "से (किसी समय से)" }
+      "¿Desde cuándo estudias español?":
+        native: "तुम स्पेनिश कब से सीख रहे हो?"
+        bases: { "Desde": "से (किसी समय से)", "español": "स्पेनिश" }
+  "es-4744":
+    native: "कितनी"
+    notes:
+      "n1": "cuánto का स्त्रीलिंग एकवचन, स्त्रीलिंग एकवचन संज्ञा के लिए: ¿Cuánta sal necesitas? (तुम्हें कितना नमक चाहिए?)।"
+    examples:
+      "¿Cuánta sal necesitas?":
+        native: "तुम्हें कितना नमक चाहिए?"
+        bases: { "Cuánta": "कितना", "sal": "नमक" }
+      "No sé cuánta leche hay.":
+        native: "मुझे नहीं पता कितना दूध है।"
+        bases: { "sé": "जानना", "cuánta": "कितना", "leche": "दूध", "hay": "होना (मौजूद)" }
+  "es-4745":
+    native: "सवाल"
+    notes:
+      "n1": "स्त्रीलिंग: la pregunta वह सवाल है जो किसी से पूछते हैं; पूछने की क्रिया preguntar है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pregunta": "सवाल" }
+    examples:
+      "Tengo una pregunta.":
+        native: "मेरा एक सवाल है।"
+        bases: { "una": "एक", "pregunta": "सवाल" }
+      "La pregunta es muy fácil.":
+        native: "सवाल बहुत आसान है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "pregunta": "सवाल", "fácil": "आसान" }
+  "es-4746":
+    native: "मसला; मामला"
+    notes:
+      "n1": "स्त्रीलिंग: la cuestión सुलझाने वाला मसला है, पूछने वाला सवाल नहीं; उसके लिए la pregunta है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cuestión": "मसला" }
+    examples:
+      "Es una cuestión importante.":
+        native: "यह एक ज़रूरी मामला है।"
+        bases: { "una": "एक", "cuestión": "मामला", "importante": "ज़रूरी; महत्वपूर्ण" }
+      "La cuestión es el precio.":
+        native: "मसला दाम का है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cuestión": "मसला", "el": "(पुल्लिंग का आर्टिकल)", "precio": "दाम" }

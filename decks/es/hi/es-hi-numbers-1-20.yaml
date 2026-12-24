@@ -1,0 +1,227 @@
+schema: 1
+id: "es-hi-numbers-1-20"
+kind: "layer"
+core: "es-numbers-1-20"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "गिनती 0 से 20"
+description: "शून्य से बीस तक की गिनती, हर संख्या कैसे बोलते और लिखते हैं, और एक से दस तक का सेट। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0204":
+    native: "शून्य; ज़ीरो"
+    notes: { "n1": "cero यानी शून्य। एक ही शब्द में लिखते हैं।" }
+    examples:
+      "El resultado es cero.":
+        native: "नतीजा शून्य है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "resultado": "नतीजा; रिज़ल्ट", "cero": "शून्य; ज़ीरो" }
+      "Cero es un número.":
+        native: "शून्य एक संख्या है।"
+        bases: { "Cero": "शून्य; ज़ीरो", "un": "एक", "número": "संख्या; नंबर" }
+  "es-0205":
+    native: "एक"
+    notes:
+      "n1": "पुल्लिंग संज्ञा से पहले uno बदलकर un होता है (un libro) और स्त्रीलिंग से पहले una (una casa)।"
+    examples:
+      "Uno más uno son dos.":
+        native: "एक और एक दो होते हैं।"
+        bases: { "Uno": "एक", "más": "जमा; और" }
+      "Tengo solo uno.":
+        native: "मेरे पास सिर्फ़ एक है।"
+        bases: { "solo": "सिर्फ़", "uno": "एक" }
+  "es-0206":
+    native: "दो"
+    notes: { "n1": "dos यानी दो। लिंग के साथ यह नहीं बदलता।" }
+    examples:
+      "Dos y dos son cuatro.":
+        native: "दो और दो चार होते हैं।"
+        bases: { "Dos": "दो" }
+      "Tengo dos hermanos.":
+        native: "मेरे दो भाई हैं।"
+        bases: { "dos": "दो", "hermanos": "भाई" }
+  "es-0207":
+    native: "तीन"
+    notes: { "n1": "tres यानी तीन। लिंग के साथ यह नहीं बदलता।" }
+    examples:
+      "Mi hijo tiene tres años.":
+        native: "मेरा बेटा तीन साल का है।"
+        bases: { "hijo": "बेटा", "tres": "तीन", "años": "साल" }
+      "Tres es un número impar.":
+        native: "तीन एक विषम संख्या है।"
+        bases: { "Tres": "तीन", "un": "एक", "número": "संख्या; नंबर", "impar": "विषम" }
+  "es-0208":
+    native: "चार"
+    notes: { "n1": "cuatro यानी चार। लिंग के साथ यह नहीं बदलता।" }
+    examples:
+      "Dos y dos son cuatro.":
+        native: "दो और दो चार होते हैं।"
+        bases: { "cuatro": "चार" }
+      "Hay cuatro sillas en la cocina.":
+        native: "रसोई में चार कुर्सियाँ हैं।"
+        bases: { "Hay": "होना (मौजूद)", "cuatro": "चार", "sillas": "कुर्सी", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0209":
+    native: "पाँच"
+    notes:
+      "n1": "cinco यानी पाँच। c से लिखते हैं; स्पेन में इसका c दाँतों के बीच जीभ रखकर बोलते हैं, लैटिन अमेरिका में 'स' की तरह।"
+    examples:
+      "Son cinco minutos.":
+        native: "पाँच मिनट हैं।"
+        bases: { "cinco": "पाँच", "minutos": "मिनट" }
+      "Mi sobrina tiene cinco años.":
+        native: "मेरी भतीजी पाँच साल की है।"
+        bases: { "sobrina": "भतीजी; भानजी", "cinco": "पाँच", "años": "साल" }
+  "es-0210":
+    native: "छह"
+    notes: { "n1": "seis यानी छह। इसका s हिंदी के 'स' जैसा है।" }
+    examples:
+      "Hay seis personas en la mesa.":
+        native: "मेज़ पर छह लोग हैं।"
+        bases: { "Hay": "होना (मौजूद)", "seis": "छह", "personas": "लोग; व्यक्ति", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "mesa": "मेज़" }
+      "Seis más cuatro son diez.":
+        native: "छह और चार दस होते हैं।"
+        bases: { "Seis": "छह", "más": "जमा; और" }
+  "es-0211":
+    native: "सात"
+    notes: { "n1": "siete यानी 'सात'।" }
+    examples:
+      "La semana tiene siete días.":
+        native: "हफ़्ते में सात दिन होते हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "siete": "सात", "días": "दिन" }
+      "Mi hija tiene siete años.":
+        native: "मेरी बेटी सात साल की है।"
+        bases: { "hija": "बेटी", "siete": "सात", "años": "साल" }
+  "es-0212":
+    native: "आठ"
+    notes: { "n1": "ocho यानी 'आठ'।" }
+    examples:
+      "Son las ocho de la mañana.":
+        native: "सुबह के आठ बजे हैं।"
+        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "ocho": "आठ", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Ocho más dos son diez.":
+        native: "आठ और दो दस होते हैं।"
+        bases: { "Ocho": "आठ", "más": "जमा; और" }
+  "es-0213":
+    native: "नौ"
+    notes: { "n1": "nueve यानी 'नौ'।" }
+    examples:
+      "Nueve menos cuatro son cinco.":
+        native: "नौ में से चार घटाएँ तो पाँच।"
+        bases: { "Nueve": "नौ", "menos": "घटा; कम" }
+      "Mi hermano tiene nueve años.":
+        native: "मेरा भाई नौ साल का है।"
+        bases: { "hermano": "भाई", "nueve": "नौ", "años": "साल" }
+  "es-0214":
+    native: "दस"
+    notes: { "n1": "diez यानी 'दस'।" }
+    examples:
+      "Diez es un número redondo.":
+        native: "दस एक पूरी संख्या है।"
+        bases: { "Diez": "दस", "un": "एक", "número": "संख्या; नंबर", "redondo": "गोल" }
+      "Mi hijo tiene diez años.":
+        native: "मेरा बेटा दस साल का है।"
+        bases: { "hijo": "बेटा", "diez": "दस", "años": "साल" }
+  "es-0215":
+    native: "ग्यारह"
+    notes: { "n1": "once यानी 'ग्यारह'।" }
+    examples:
+      "Once jugadores forman un equipo de fútbol.":
+        native: "फ़ुटबॉल की टीम में ग्यारह खिलाड़ी होते हैं।"
+        bases: { "Once": "ग्यारह", "jugadores": "खिलाड़ी", "forman": "बनाना", "un": "एक", "equipo": "टीम", "de": "का", "fútbol": "फ़ुटबॉल" }
+      "Mi sobrino tiene once años.":
+        native: "मेरा भतीजा ग्यारह साल का है।"
+        bases: { "sobrino": "भतीजा; भानजा", "once": "ग्यारह", "años": "साल" }
+  "es-0216":
+    native: "बारह"
+    notes: { "n1": "doce यानी 'बारह'।" }
+    examples:
+      "Un año tiene doce meses.":
+        native: "एक साल में बारह महीने होते हैं।"
+        bases: { "Un": "एक", "año": "साल", "doce": "बारह", "meses": "महीने" }
+      "Doce menos ocho son cuatro.":
+        native: "बारह में से आठ घटाएँ तो चार।"
+        bases: { "Doce": "बारह", "menos": "घटा; कम" }
+  "es-0217":
+    native: "तेरह"
+    notes: { "n1": "trece यानी 'तेरह'।" }
+    examples:
+      "Trece es un número impar.":
+        native: "तेरह एक विषम संख्या है।"
+        bases: { "Trece": "तेरह", "un": "एक", "número": "संख्या; नंबर", "impar": "विषम" }
+      "Mi abuela tiene trece nietos.":
+        native: "मेरी दादी के तेरह पोते-पोतियाँ हैं।"
+        bases: { "abuela": "दादी; नानी", "trece": "तेरह", "nietos": "पोता; नाती; (बहुवचन) पोते-पोतियाँ" }
+  "es-0218":
+    native: "चौदह"
+    notes: { "n1": "catorce यानी 'चौदह'।" }
+    examples:
+      "Catorce días son dos semanas.":
+        native: "चौदह दिन दो हफ़्ते होते हैं।"
+        bases: { "Catorce": "चौदह", "días": "दिन" }
+      "Mi hija tiene catorce años.":
+        native: "मेरी बेटी चौदह साल की है।"
+        bases: { "hija": "बेटी", "catorce": "चौदह", "años": "साल" }
+  "es-0219":
+    native: "पंद्रह"
+    notes: { "n1": "quince यानी 'पंद्रह'।" }
+    examples:
+      "Quince minutos son un cuarto de hora.":
+        native: "पंद्रह मिनट यानी पाव घंटा।"
+        bases: { "Quince": "पंद्रह", "minutos": "मिनट", "un": "एक", "cuarto": "चौथाई; पाव", "de": "का" }
+      "Ana tiene quince años.":
+        native: "एना पंद्रह साल की है।"
+        bases: { "Ana": "एना", "quince": "पंद्रह", "años": "साल" }
+  "es-0220":
+    native: "सोलह"
+    notes:
+      "n1": "dieciséis यानी सोलह। निशान बताता है कि ज़ोर आख़िरी हिस्से पर है।"
+    examples:
+      "Ana tiene dieciséis años.":
+        native: "एना सोलह साल की है।"
+        bases: { "Ana": "एना", "dieciséis": "सोलह", "años": "साल" }
+      "Dieciséis más cuatro son veinte.":
+        native: "सोलह और चार बीस होते हैं।"
+        bases: { "Dieciséis": "सोलह", "más": "जमा; और" }
+  "es-0221":
+    native: "सत्रह"
+    notes: { "n1": "diecisiete यानी 'सत्रह'।" }
+    examples:
+      "Mi hermana tiene diecisiete años.":
+        native: "मेरी बहन सत्रह साल की है।"
+        bases: { "hermana": "बहन", "diecisiete": "सत्रह", "años": "साल" }
+      "Diecisiete es un número impar.":
+        native: "सत्रह एक विषम संख्या है।"
+        bases: { "Diecisiete": "सत्रह", "un": "एक", "número": "संख्या; नंबर", "impar": "विषम" }
+  "es-0222":
+    native: "अठारह"
+    notes: { "n1": "dieciocho यानी 'अठारह'।" }
+    examples:
+      "Mi primo tiene dieciocho años.":
+        native: "मेरा कज़िन अठारह साल का है।"
+        bases: { "primo": "कज़िन (लड़का); चचेरा या ममेरा भाई", "dieciocho": "अठारह", "años": "साल" }
+      "Dieciocho menos dos son dieciséis.":
+        native: "अठारह में से दो घटाएँ तो सोलह।"
+        bases: { "Dieciocho": "अठारह", "menos": "घटा; कम" }
+  "es-0223":
+    native: "उन्नीस"
+    notes: { "n1": "diecinueve यानी 'उन्नीस'।" }
+    examples:
+      "Diecinueve es un número impar.":
+        native: "उन्नीस एक विषम संख्या है।"
+        bases: { "Diecinueve": "उन्नीस", "un": "एक", "número": "संख्या; नंबर", "impar": "विषम" }
+      "Diecinueve más uno son veinte.":
+        native: "उन्नीस और एक बीस होते हैं।"
+        bases: { "Diecinueve": "उन्नीस", "más": "जमा; और" }
+  "es-0224":
+    native: "बीस"
+    notes:
+      "n1": "veinte यानी बीस। सोलह से उन्नीस तक की संख्याएँ एक ही शब्द में लिखते हैं: dieci- और उसके बाद इकाई।"
+    examples:
+      "Veinte es igual a dos veces diez.":
+        native: "बीस यानी दस का दुगुना।"
+        bases: { "Veinte": "बीस", "igual": "बराबर, समान", "a": "को; (किसी जगह) की ओर", "veces": "बार" }
+      "Hay veinte alumnos en la clase.":
+        native: "क्लास में बीस छात्र हैं।"
+        bases: { "Hay": "होना (मौजूद)", "veinte": "बीस", "alumnos": "छात्र", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "clase": "कक्षा; क्लास" }
+  "es-0241":
+    native: "एक से दस तक की गिनती"
+    explanation: "एक से दस तक के अपने अलग शब्द हैं, इन्हें बाक़ी से पहले एक साथ सीख लीजिए। संज्ञा से पहले uno बदलकर un या una हो जाता है, बाक़ी नहीं बदलते।"

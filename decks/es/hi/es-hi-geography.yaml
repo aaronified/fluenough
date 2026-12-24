@@ -1,0 +1,195 @@
+schema: 1
+id: "es-hi-geography"
+kind: "layer"
+core: "es-geography"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-1895":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La capital de España es Madrid.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+      "Lima es la capital de Perú.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-1896":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Europa es un continente.":
+        bases: { "un": "एक" }
+      "El continente tiene muchos países.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-1897":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El sol sale por el este.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "por": "के लिए" }
+      "La ciudad está al este de Madrid.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "al": "की ओर; को (a + el)", "de": "का" }
+  "es-1898":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay una frontera entre Francia y España.":
+        bases: { "una": "एक" }
+      "Cruzamos la frontera en coche.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+  "es-1899":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La región tiene montañas y ríos.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1900":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El mundo es grande.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Viajo por el mundo.":
+        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1901":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Madrid tiene tres millones de habitantes.":
+        bases: { "de": "का" }
+      "Los habitantes de la isla son pocos.":
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1902":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La población de México es grande.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+      "La población del pueblo es pequeña.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1903":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Soy ciudadano de España.":
+        bases: { "de": "का" }
+      "Es un ciudadano de Chile.":
+        bases: { "un": "एक", "de": "का" }
+  "es-1904":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "España está en el hemisferio norte.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Argentina está en el hemisferio sur.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1905":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Es una zona tranquila.":
+        bases: { "una": "एक" }
+      "La zona norte es montañosa.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1906":
+    examples:
+      "Vivo en una zona rural.":
+        bases: { "en": "में", "una": "एक" }
+      "El pueblo es rural.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-1907":
+    examples:
+      "Vivo en un barrio urbano.":
+        bases: { "en": "में", "un": "एक" }
+      "La vida urbana es rápida.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1908":
+    examples:
+      "Europa es un continente.":
+        bases: { "un": "एक" }
+      "Viajo a Europa en verano.":
+        bases: { "a": "को; (किसी जगह) की ओर", "en": "में" }
+  "es-1909":
+    examples:
+      "Muchos países de América hablan español.":
+        bases: { "de": "का" }
+  "es-1910":
+    examples:
+      "Vivo en España.":
+        bases: { "en": "में" }
+      "España es un país europeo.":
+        bases: { "un": "एक" }
+  "es-1911":
+    examples:
+      "México es un país grande.":
+        bases: { "un": "एक" }
+      "Viajamos a México en invierno.":
+        bases: { "a": "को; (किसी जगह) की ओर", "en": "में" }
+  "es-1912":
+    examples:
+      "Argentina tiene una capital grande.":
+        bases: { "una": "एक" }
+      "Mi amiga es de Argentina.":
+        bases: { "de": "का" }
+  "es-1913":
+    examples:
+      "Colombia es un país bonito.":
+        bases: { "un": "एक" }
+      "Bogotá es la capital de Colombia.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-1914":
+    examples:
+      "Lima está en Perú.":
+        bases: { "en": "में" }
+  "es-1915":
+    examples:
+      "Santiago es la capital de Chile.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-1916":
+    examples:
+      "Cuba es una isla.":
+        bases: { "una": "एक" }
+      "La playa de Cuba es preciosa.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-1917":
+    examples:
+      "Mi tío trabaja en Venezuela.":
+        bases: { "en": "में" }
+  "es-1918":
+    examples:
+      "Ecuador está en América.":
+        bases: { "en": "में" }
+      "Quito es la capital de Ecuador.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-1919":
+    native: "मैड्रिड"
+    bases: { "Madrid": "मैड्रिड" }
+    examples:
+      "Madrid es una ciudad grande.":
+        bases: { "Madrid": "मैड्रिड", "una": "एक" }
+      "Vivo en Madrid desde hace un año.":
+        bases: { "en": "में", "Madrid": "मैड्रिड", "un": "एक" }
+  "es-1920":
+    examples:
+      "Barcelona está en la costa.":
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1921":
+    examples:
+      "Sevilla está en el sur de España.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+      "Sevilla es muy caliente en verano.":
+        bases: { "en": "में" }
+  "es-1922":
+    examples:
+      "Toledo es una ciudad antigua.":
+        bases: { "una": "एक" }
+      "Toledo está en el centro de España.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा", "de": "का" }
+  "es-1923":
+    examples:
+      "Granada es una ciudad bonita.":
+        bases: { "una": "एक" }
+      "Visitamos Granada en otoño.":
+        bases: { "en": "में" }
+  "es-1924":
+    examples:
+      "Bilbao está en el norte.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Bilbao es un puerto importante.":
+        bases: { "un": "एक" }
+  "es-1925":
+    examples:
+      "Santiago es la capital de Chile.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+      "Santiago tiene una catedral famosa.":
+        bases: { "una": "एक" }

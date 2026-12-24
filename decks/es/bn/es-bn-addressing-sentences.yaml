@@ -1,0 +1,89 @@
+schema: 1
+id: "es-bn-addressing-sentences"
+kind: "layer"
+core: "es-addressing-sentences"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: লোককে সম্বোধন"
+description: "সম্বোধনের ডেকের শব্দ দিয়ে লোককে সম্ভাষণ করা আর ডাকার দশটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0103":
+    notes:
+      "n1": "usted-এর সঙ্গে ক্রিয়া বসে 'ও'-র রূপে, se llama, মানে 'আপনি' হলেও। tú-এর সঙ্গে te llamas।"
+    native: "আপনার নাম কী?"
+    bases: { "se": "নিজেকে", "llama": "ডাকা; নাম হওয়া (llamarse)" }
+    confusables:
+      "informal-you":
+        why: "tú মানে 'তুমি': এখানে অচেনা মানুষকে 'আপনি' বলে জিজ্ঞেস করা হচ্ছে।"
+      "informal-your": { "why": "te 'তুমি'-র রূপ, বন্ধুর সঙ্গে চলে, অচেনা মানুষের সঙ্গে নয়।" }
+  "es-0104":
+    notes:
+      "n1": "señor বসে পদবির আগে, যেমন señor López। নামের আগে স্প্যানিশে don বা doña বসে।"
+    native: "শুভ অপরাহ্ণ, মিস্টার লোপেস।"
+    bases: { "tardes": "দুপুর; বিকেল", "López": "লোপেস" }
+    confusables:
+      "morning": { "why": "buenos días সকালে বলে।" }
+      "night": { "why": "buenas noches রাতে বলে, আর শুভরাত্রি জানাতে।" }
+  "es-0105":
+    notes:
+      "n1": "কে কী, তা ser দিয়ে বলে, তাই পরিচয় বোঝাতে এখানে eres (ser), estás নয়।"
+    native: "তুমি কি শিক্ষিকা?"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "formal": { "why": "usted মানে 'আপনি', অচেনা মানুষের সঙ্গে।" }
+      "third": { "why": "es মানে 'ও হয়'; eres মানে 'তুমি হও'।" }
+  "es-0106":
+    notes:
+      "n1": "encantado মেলে যে বলছে তার সঙ্গে: পুরুষ বলেন encantado, মহিলা encantada।"
+    native: "আপনার সঙ্গে আলাপ হয়ে ভালো লাগল, ম্যাডাম। (পুরুষ বলছেন)"
+    bases: { "de": "-এর; থেকে", "conocerla": "আলাপ হওয়া; চেনা" }
+    confusables:
+      "sorry": { "why": "perdón দিয়ে মাফ চায়; এটা সম্ভাষণ নয়।" }
+      "thanks": { "why": "gracias দিয়ে ধন্যবাদ দেয়; এটা সম্ভাষণ নয়।" }
+  "es-0107":
+    notes:
+      "n1": "llamarse মানে নাম হওয়া: me llamo মানে 'আমার নাম', আর se llama মানে 'ওর নাম' বা 'আপনার নাম'।"
+    native: "আমার সহপাঠীর নাম পেদ্রো।"
+    bases: { "se": "নিজেকে", "llama": "ডাকা; নাম হওয়া (llamarse)", "Pedro": "পেদ্রো" }
+    confusables:
+      "feminine": { "why": "স্ত্রীলিঙ্গ রূপ: মেয়ে সহপাঠী।" }
+      "i-am": { "why": "me llamo দিয়ে নিজের নাম বলে, অন্যের নয়।" }
+  "es-0108":
+    notes:
+      "n1": "apellido মানে পদবি। অনেক স্প্যানিশভাষীর দুটো পদবি, তাই ফর্মে দুটোই চাইতে পারে: apellidos।"
+    native: "তোমার পদবি কী?"
+    confusables:
+      "first-name": { "why": "nombre মানে নাম; পদবি হলো apellido।" }
+      "what": { "why": "qué মানে 'কী'; পদবি জানতে cuál বসে।" }
+  "es-0109":
+    native: "মিসেস রুইস ডিরেক্টর।"
+    notes:
+      "ser": "কে কী বা কী কাজ করে তা ser দিয়ে বলে, estar দিয়ে নয়, তাই এখানে es, está নয়।"
+    bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "Ruiz": "রুইস", "directora": "ডিরেক্টর" }
+    confusables:
+      "man": { "why": "señor পুরুষের জন্য।" }
+      "young": { "why": "señorita কমবয়সি মেয়ের জন্য, পুরোনো চলে।" }
+  "es-0110":
+    native: "স্যার, বইটা কোথায়?"
+    notes:
+      "estar": "কিছু কোথায় আছে তা estar দিয়ে বলে, ser দিয়ে নয়: está (আছে), dónde (কোথায়)-র সঙ্গে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "who": { "why": "quién মানে 'কে', 'কোথায়' নয়।" }
+      "when": { "why": "cuándo মানে 'কখন', 'কোথায়' নয়।" }
+  "es-0111":
+    native: "সুপ্রভাত, ম্যাডাম। কেমন আছেন?"
+    notes:
+      "usted": "usted মানে 'আপনি': তখন ক্রিয়া বসে 'ও'-র রূপে, está, estás নয়।"
+    confusables:
+      "informal": { "why": "tú মানে 'তুমি': এখানে 'আপনি' বলে জিজ্ঞেস করা হচ্ছে।" }
+      "thanks": { "why": "gracias দিয়ে ধন্যবাদ দেয়; এটা সম্ভাষণ নয়।" }
+  "es-0112":
+    notes:
+      "n1": "qué tal ঘরোয়া সম্ভাষণ, 'কী খবর'-এর মতো। বন্ধুদের বলুন, usted যাদের বলেন তাদের নয়।"
+    native: "কী খবর, বন্ধু?"
+    bases: { "tal": "এমন" }
+    confusables:
+      "hello": { "why": "hola মানে হ্যালো; qué tal দিয়ে খবর জিজ্ঞেস করে।" }
+      "goodbye": { "why": "adiós মানে বিদায়; এটা দিয়ে খবর জিজ্ঞেস করে না।" }

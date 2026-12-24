@@ -1,0 +1,259 @@
+schema: 1
+id: "es-hi-about-me"
+kind: "layer"
+core: "es-about-me"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मेरे बारे में"
+description: "अपने बारे में बताने के शब्द: उम्र, राष्ट्रीयता, भाषा, काम, जन्मदिन, फ़ोन, ईमेल और पता, साथ में क़द और शादी बताने वाले विशेषण, और अपना परिचय देने की बातें। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0242":
+    native: "उम्र"
+    notes:
+      "n1": "edad यानी उम्र। किसी की उम्र ¿Cuántos años tienes? (तुम्हारी उम्र कितनी है?) से पूछते हैं, edad से नहीं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "edad": "उम्र" }
+    examples:
+      "La edad de Ana es dieciséis años.":
+        native: "एना की उम्र सोलह साल है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "edad": "उम्र", "de": "का", "Ana": "एना", "años": "साल" }
+      "No sé la edad de Luis.":
+        native: "मुझे लुइस की उम्र नहीं पता।"
+        bases: { "sé": "जानना", "la": "(स्त्रीलिंग का आर्टिकल)", "edad": "उम्र", "de": "का", "Luis": "लुइस" }
+  "es-0243":
+    native: "राष्ट्रीयता; नागरिकता"
+    notes:
+      "n1": "nacionalidad यानी राष्ट्रीयता। इसका विशेषण बदलता है: peruano (पुल्लिंग), peruana (स्त्रीलिंग)।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "nacionalidad": "राष्ट्रीयता; नागरिकता" }
+    examples:
+      "La nacionalidad de Ana es peruana.":
+        native: "एना की राष्ट्रीयता पेरू की है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "nacionalidad": "राष्ट्रीयता; नागरिकता", "de": "का", "Ana": "एना", "peruana": "पेरू का" }
+      "¿Cuál es la nacionalidad de Luis?":
+        native: "लुइस की राष्ट्रीयता क्या है?"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "nacionalidad": "राष्ट्रीयता; नागरिकता", "de": "का", "Luis": "लुइस" }
+  "es-0244":
+    native: "भाषा"
+    notes:
+      "n1": "idioma वह भाषा है जो बोलते या सीखते हैं। lengua का मतलब भी यही है, और मुँह की जीभ भी।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "idioma": "भाषा" }
+    examples:
+      "El idioma de Ana es el español.":
+        native: "एना की भाषा स्पेनिश है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "idioma": "भाषा", "de": "का", "Ana": "एना", "español": "स्पेनिश" }
+      "¿Cuál es el idioma de Luis?":
+        native: "लुइस की भाषा क्या है?"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "idioma": "भाषा", "de": "का", "Luis": "लुइस" }
+  "es-0245":
+    native: "पेशा"
+    notes:
+      "n1": "profesión वह पेशा है जिसकी पढ़ाई की हो। काम के लिए रोज़ का शब्द trabajo है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "profesión": "पेशा" }
+    examples:
+      "La profesión de Luis es arquitecto.":
+        native: "लुइस का पेशा आर्किटेक्ट का है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "profesión": "पेशा", "de": "का", "Luis": "लुइस", "arquitecto": "आर्किटेक्ट" }
+      "Ana tiene la profesión de enfermera.":
+        native: "एना का पेशा नर्स का है।"
+        bases: { "Ana": "एना", "la": "(स्त्रीलिंग का आर्टिकल)", "profesión": "पेशा", "de": "का", "enfermera": "नर्स" }
+  "es-0246":
+    native: "जन्मदिन"
+    notes:
+      "n1": "cumpleaños यानी जन्मदिन, बहुवचन में भी नहीं बदलता। Feliz cumpleaños यानी 'जन्मदिन मुबारक'।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cumpleaños": "जन्मदिन" }
+    examples:
+      "El cumpleaños de Ana es en mayo.":
+        native: "एना का जन्मदिन मई में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cumpleaños": "जन्मदिन", "de": "का", "Ana": "एना", "en": "में", "mayo": "मई" }
+      "¿Cuándo es el cumpleaños de Luis?":
+        native: "लुइस का जन्मदिन कब है?"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "cumpleaños": "जन्मदिन", "de": "का", "Luis": "लुइस" }
+  "es-0247":
+    native: "टेलीफ़ोन; फ़ोन नंबर"
+    notes:
+      "n1": "teléfono यानी फ़ोन, और फ़ोन नंबर भी। स्पेन में मोबाइल को móvil कहते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "teléfono": "टेलीफ़ोन; फ़ोन नंबर" }
+    examples:
+      "¿Me das el teléfono de Ana?":
+        native: "मुझे एना का फ़ोन नंबर दोगे?"
+        bases: { "Me": "मुझे", "das": "देना", "el": "(पुल्लिंग का आर्टिकल)", "teléfono": "टेलीफ़ोन; फ़ोन नंबर", "de": "का", "Ana": "एना" }
+      "¿Cuál es el teléfono de Ana?":
+        native: "एना का फ़ोन नंबर क्या है?"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "teléfono": "टेलीफ़ोन; फ़ोन नंबर", "de": "का", "Ana": "एना" }
+  "es-0248":
+    native: "ईमेल; डाक"
+    notes:
+      "n1": "correo ईमेल भी है और डाक भी: ईमेल का पूरा नाम el correo electrónico है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "correo": "ईमेल; डाक" }
+    examples:
+      "Dame el correo de Luis.":
+        native: "मुझे लुइस का ईमेल पता दो।"
+        bases: { "Dame": "देना", "el": "(पुल्लिंग का आर्टिकल)", "correo": "ईमेल; डाक", "de": "का", "Luis": "लुइस" }
+      "¿Cuál es el correo de Ana?":
+        native: "एना का ईमेल पता क्या है?"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "correo": "ईमेल; डाक", "de": "का", "Ana": "एना" }
+  "es-0249":
+    native: "पता"
+    notes:
+      "n1": "dirección यानी पता, जहाँ कोई रहता है या कोई दुकान-दफ़्तर है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "dirección": "पता" }
+    examples:
+      "No sé la dirección de Ana.":
+        native: "मुझे एना का पता नहीं मालूम।"
+        bases: { "sé": "जानना", "la": "(स्त्रीलिंग का आर्टिकल)", "dirección": "पता", "de": "का", "Ana": "एना" }
+      "¿Cuál es la dirección de Luis?":
+        native: "लुइस का पता क्या है?"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "dirección": "पता", "de": "का", "Luis": "लुइस" }
+  "es-0250":
+    native: "नंबर; संख्या"
+    notes: { "n1": "número यानी संख्या, और घर या फ़ोन का नंबर भी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "número": "संख्या; नंबर" }
+    examples:
+      "Dame el número de Ana.":
+        native: "मुझे एना का नंबर दो।"
+        bases: { "Dame": "देना", "el": "(पुल्लिंग का आर्टिकल)", "número": "संख्या; नंबर", "de": "का", "Ana": "एना" }
+      "Ana tiene el número de Luis.":
+        native: "एना के पास लुइस का नंबर है।"
+        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)", "número": "संख्या; नंबर", "de": "का", "Luis": "लुइस" }
+  "es-0251":
+    native: "मोहल्ला"
+    notes: { "n1": "barrio शहर का वह हिस्सा है जहाँ लोग रहते हैं, मोहल्ला।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "barrio": "मोहल्ला" }
+    examples:
+      "El barrio de Ana es tranquilo.":
+        native: "एना का मोहल्ला शांत है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "barrio": "मोहल्ला", "de": "का", "Ana": "एना" }
+      "Me gusta el barrio donde vivo.":
+        native: "जिस मोहल्ले में मैं रहता हूँ, वह मुझे पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "el": "(पुल्लिंग का आर्टिकल)", "barrio": "मोहल्ला", "donde": "जहाँ" }
+  "es-0252":
+    native: "अविवाहित; कुँवारा"
+    notes: { "n1": "soltero अविवाहित पुरुष है। महिला के लिए soltera।" }
+    examples:
+      "Luis es soltero.":
+        native: "लुइस अविवाहित है।"
+        bases: { "Luis": "लुइस", "soltero": "अविवाहित; कुँवारा" }
+      "Pedro es soltero, pero Ana está casada.":
+        native: "पेद्रो अविवाहित है, लेकिन एना शादीशुदा है।"
+        bases: { "Pedro": "पेद्रो", "soltero": "अविवाहित; कुँवारा", "Ana": "एना", "casada": "शादीशुदा" }
+  "es-0253":
+    native: "शादीशुदा (पुरुष)"
+    notes: { "n1": "casado शादीशुदा पुरुष है। महिला के लिए casada।" }
+    examples:
+      "Mi padre está casado.":
+        native: "मेरे पिता शादीशुदा हैं।"
+        bases: { "padre": "पिता", "casado": "शादीशुदा (पुरुष)" }
+      "Mi padre está casado y tiene dos hijos.":
+        native: "मेरे पिता शादीशुदा हैं और उनके दो बच्चे हैं।"
+        bases: { "padre": "पिता", "casado": "शादीशुदा (पुरुष)", "hijos": "बच्चे" }
+  "es-0254":
+    native: "लंबा"
+    notes: { "n1": "alto यानी लंबा, आदमी या चीज़ के लिए। ऊँचा भी यही है।" }
+    examples:
+      "Luis es muy alto.":
+        native: "लुइस बहुत लंबा है।"
+        bases: { "Luis": "लुइस", "muy": "बहुत", "alto": "लंबा" }
+      "Mi hermano es alto.":
+        native: "मेरा भाई लंबा है।"
+        bases: { "hermano": "भाई", "alto": "लंबा" }
+  "es-0255":
+    native: "नाटा (क़द में)"
+    notes:
+      "n1": "bajo यानी क़द में छोटा, नाटा। 'नीचा' भी यही है; संज्ञा से पहले bajo यानी 'के नीचे'।"
+    examples:
+      "Pedro es bajo, pero muy fuerte.":
+        native: "पेद्रो नाटा है, लेकिन बहुत ताक़तवर।"
+        bases: { "Pedro": "पेद्रो", "bajo": "नाटा (क़द में)", "muy": "बहुत", "fuerte": "ताक़तवर" }
+      "Mi hijo es bajo para su edad.":
+        native: "मेरा बेटा अपनी उम्र के हिसाब से नाटा है।"
+        bases: { "hijo": "बेटा", "bajo": "नाटा (क़द में)", "para": "के लिए", "edad": "उम्र" }
+  "es-0256":
+    native: "जवान; युवा"
+    notes: { "n1": "joven यानी जवान। पुरुष और महिला दोनों के लिए एक ही शब्द है।" }
+    examples:
+      "Mi hermana es muy joven.":
+        native: "मेरी बहन अभी बहुत छोटी उम्र की है।"
+        bases: { "hermana": "बहन", "muy": "बहुत", "joven": "जवान; युवा" }
+      "Luis es joven.":
+        native: "लुइस जवान है।"
+        bases: { "Luis": "लुइस", "joven": "जवान; युवा" }
+  "es-0257":
+    native: "शांत"
+    notes: { "n1": "tranquilo यानी शांत, जगह भी और इंसान भी।" }
+    examples:
+      "El barrio es muy tranquilo.":
+        native: "मोहल्ला बहुत शांत है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "barrio": "मोहल्ला", "muy": "बहुत", "tranquilo": "शांत" }
+      "Ana dice que el barrio es tranquilo.":
+        native: "एना कहती है कि मोहल्ला शांत है।"
+        bases: { "Ana": "एना", "dice": "कहना", "que": "कि", "el": "(पुल्लिंग का आर्टिकल)", "barrio": "मोहल्ला", "tranquilo": "शांत" }
+  "es-0258":
+    native: "पढ़ाई करना"
+    notes:
+      "n1": "estudiar यानी पढ़ाई करना। यह -ar वाली नियमित क्रिया है: estudio, estudias, estudia।"
+    examples:
+      "Quiero estudiar medicina.":
+        native: "मैं डॉक्टरी पढ़ना चाहता हूँ।"
+        bases: { "estudiar": "पढ़ाई करना", "medicina": "डॉक्टरी; मेडिसिन" }
+      "Vamos a estudiar juntos.":
+        native: "हम साथ में पढ़ने वाले हैं।"
+        bases: { "a": "को; (किसी जगह) की ओर", "estudiar": "पढ़ाई करना", "juntos": "साथ में; मिलकर" }
+  "es-0259":
+    native: "काम करना"
+    notes:
+      "n1": "trabajar यानी काम करना। यह -ar वाली नियमित क्रिया है: trabajo, trabajas, trabaja।"
+    examples:
+      "Quiero trabajar en un hospital.":
+        native: "मैं अस्पताल में काम करना चाहता हूँ।"
+        bases: { "trabajar": "काम करना", "en": "में", "un": "एक" }
+      "Ana quiere trabajar con su padre.":
+        native: "एना अपने पिता के साथ काम करना चाहती है।"
+        bases: { "Ana": "एना", "trabajar": "काम करना", "con": "के साथ", "padre": "पिता" }
+  "es-0260":
+    native: "मैं ... से हूँ"
+    notes:
+      "n1": "soy de यानी मैं किसी जगह से हूँ। जगह के नाम से पहले de आता है: soy de Lima (मैं लीमा से हूँ)।"
+    bases: { "de": "का" }
+    examples:
+      "Soy de Lima.":
+        native: "मैं लीमा से हूँ।"
+        bases: { "de": "का", "Lima": "लीमा" }
+      "Yo soy de Quito y mi familia también.":
+        native: "मैं कीटो से हूँ और मेरा परिवार भी।"
+        bases: { "de": "का", "Quito": "कीटो", "familia": "परिवार" }
+  "es-0261":
+    native: "मैं ... में रहता हूँ"
+    notes:
+      "n1": "vivo en यानी मैं किसी जगह रहता हूँ: vivo en Madrid (मैं मैड्रिड में रहता हूँ)।"
+    bases: { "en": "में" }
+    examples:
+      "Vivo en Madrid con mi familia.":
+        native: "मैं अपने परिवार के साथ मैड्रिड में रहता हूँ।"
+        bases: { "en": "में", "Madrid": "मैड्रिड", "con": "के साथ", "familia": "परिवार" }
+      "¿Dónde vives? Vivo en el centro.":
+        native: "तुम कहाँ रहते हो? मैं सेंटर में रहता हूँ।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
+  "es-0262":
+    native: "मेरा नाम ... है"
+    notes:
+      "n1": "mi nombre es से अपना नाम बताते हैं: Mi nombre es Ana (मेरा नाम एना है)।"
+    bases: { "nombre": "नाम" }
+    examples:
+      "Mi nombre es Luis.":
+        native: "मेरा नाम लुइस है।"
+        bases: { "nombre": "नाम", "Luis": "लुइस" }
+      "Hola, mi nombre es Ana.":
+        native: "नमस्ते, मेरा नाम एना है।"
+        bases: { "nombre": "नाम", "Ana": "एना" }
+  "es-0263":
+    native: "तुम्हारी उम्र कितनी है?"
+    notes:
+      "n1": "किसी की उम्र का दोस्ताना सवाल। अजनबी से ¿Cuántos años tiene usted? कहिए।"
+    bases: { "cuántos": "कितने", "años": "साल" }
+    examples:
+      "Ana, ¿cuántos años tienes?":
+        native: "एना, तुम्हारी उम्र कितनी है?"
+        bases: { "Ana": "एना", "cuántos": "कितने", "años": "साल" }
+      "Oye, ¿cuántos años tienes? Tengo veinte.":
+        native: "अरे, तुम्हारी उम्र कितनी है? बीस साल।"
+        bases: { "Oye": "अरे; सुनो", "cuántos": "कितने", "años": "साल" }

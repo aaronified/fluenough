@@ -1,0 +1,140 @@
+schema: 1
+id: "es-hi-adverbs"
+kind: "layer"
+core: "es-adverbs"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0320":
+    examples:
+      "Siempre desayuno a las siete.":
+        bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+      "Ana siempre llega temprano.":
+        bases: { "Ana": "एना" }
+  "es-0321":
+    examples:
+      "Mi padre nunca llega tarde.":
+        bases: { "padre": "पिता", "tarde": "देर से" }
+  "es-0322":
+    bases: { "a": "को; (किसी जगह) की ओर", "veces": "बार" }
+    examples:
+      "A veces cocino con mi madre.":
+        bases: { "A": "को; (किसी जगह) की ओर", "veces": "बार", "con": "के साथ", "madre": "माँ" }
+      "Ana y yo estudiamos juntos a veces.":
+        bases: { "Ana": "एना", "juntos": "साथ में; मिलकर", "a": "को; (किसी जगह) की ओर", "veces": "बार" }
+  "es-0323":
+    examples:
+      "Normalmente ceno a las nueve.":
+        bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+      "Normalmente hablo con mi madre.":
+        bases: { "con": "के साथ", "madre": "माँ" }
+  "es-0324":
+    bases: { "a": "को; (किसी जगह) की ओर" }
+    examples:
+      "Mi hermana escribe a menudo.":
+        bases: { "hermana": "बहन", "a": "को; (किसी जगह) की ओर" }
+      "Visitamos a menudo a la abuela.":
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "abuela": "दादी; नानी" }
+  "es-0325":
+    examples:
+      "Casi nunca llego tarde.":
+        bases: { "tarde": "देर से" }
+      "Casi siempre compro pan.":
+        bases: { "pan": "ब्रेड" }
+  "es-0326":
+    examples:
+      "Ana habla bien el español.":
+        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)", "español": "स्पेनिश" }
+  "es-0327":
+    examples:
+      "Hablo mal el inglés.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "inglés": "अंग्रेज़ी" }
+      "Ana come mal cuando está triste.":
+        bases: { "Ana": "एना", "triste": "उदास" }
+  "es-0328":
+    native: "धीरे-धीरे"
+    examples:
+      "Ana camina despacio.":
+        bases: { "Ana": "एना", "despacio": "धीरे-धीरे" }
+      "Habla despacio, por favor.":
+        bases: { "despacio": "धीरे-धीरे", "por": "से होकर", "favor": "मेहरबानी" }
+  "es-0329":
+    examples:
+      "Mi hermano come rápido.":
+        bases: { "hermano": "भाई" }
+      "Escribo rápido en el teclado.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0330":
+    native: "बहुत"
+    examples:
+      "Esta casa es muy grande.":
+        bases: { "muy": "बहुत" }
+      "Ana es muy simpática.":
+        bases: { "Ana": "एना", "muy": "बहुत", "simpática": "मिलनसार; दोस्ताना" }
+  "es-0331":
+    native: "आज"
+    examples:
+      "Hoy hablo con mi madre.":
+        bases: { "Hoy": "आज", "con": "के साथ", "madre": "माँ" }
+      "Hoy es lunes.":
+        bases: { "Hoy": "आज" }
+  "es-0332":
+    native: "कल (बीता हुआ)"
+    examples:
+      "Ayer llegué tarde a casa.":
+        bases: { "Ayer": "कल (बीता हुआ)", "tarde": "देर से", "a": "को; (किसी जगह) की ओर" }
+      "Ayer compré pan.":
+        bases: { "Ayer": "कल (बीता हुआ)", "pan": "ब्रेड" }
+  "es-0333":
+    native: "अब"
+    examples:
+      "Ahora trabajo en Lima.":
+        bases: { "Ahora": "अब", "en": "में", "Lima": "लीमा" }
+      "Ahora estudio español.":
+        bases: { "Ahora": "अब", "español": "स्पेनिश" }
+  "es-0334":
+    examples:
+      "Luego trabajo en el jardín.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0335":
+    examples:
+      "Antes desayuno en casa.":
+        bases: { "en": "में" }
+      "Antes de salir, cenamos.":
+        bases: { "de": "का" }
+  "es-0336":
+    examples:
+      "Después limpio la casa.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Después de cenar, escucho música.":
+        bases: { "de": "का" }
+  "es-0337":
+    examples:
+      "Pronto llega el tren.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+      "Llego pronto a clase.":
+        bases: { "a": "को; (किसी जगह) की ओर", "clase": "कक्षा; क्लास" }
+  "es-0338":
+    examples:
+      "Ana llega temprano.":
+        bases: { "Ana": "एना" }
+      "Me levanto temprano.":
+        bases: { "Me": "मुझे" }
+  "es-0339":
+    examples:
+      "Todavía no sé la respuesta.":
+        bases: { "sé": "जानना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0340":
+    examples:
+      "Ya sé la respuesta.":
+        bases: { "sé": "जानना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Ya es tarde.":
+        bases: { "tarde": "देर से" }
+  "es-0341":
+    bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "días": "दिन" }
+    examples:
+      "Todos los días bebo café.":
+        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "días": "दिन" }
+      "Hago ejercicio todos los días.":
+        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "días": "दिन" }

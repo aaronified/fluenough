@@ -1,0 +1,183 @@
+schema: 1
+id: "es-hi-quantities"
+kind: "layer"
+core: "es-quantities"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0358":
+    examples:
+      "Tengo poco tiempo hoy.":
+        bases: { "poco": "थोड़ा" }
+      "Hay poco pan en la mesa.":
+        bases: { "poco": "थोड़ा", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0359":
+    examples:
+      "¿Quieres algo de beber?":
+        bases: { "de": "का" }
+      "Tengo algo para ti.":
+        bases: { "para": "के लिए" }
+  "es-0360":
+    native: "कुछ नहीं"
+    examples:
+      "No tengo nada.":
+        bases: { "nada": "कुछ नहीं" }
+      "Ana no come nada.":
+        bases: { "Ana": "एना", "nada": "कुछ नहीं" }
+  "es-0361":
+    examples:
+      "La comida es bastante buena.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "Hay bastante agua para todos.":
+        bases: { "para": "के लिए" }
+  "es-0363":
+    examples:
+      "Ana come más que yo.":
+        bases: { "Ana": "एना", "que": "कि" }
+  "es-0364":
+    examples:
+      "Trabajo menos los sábados.":
+        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+      "Bebo menos café que antes.":
+        bases: { "que": "कि" }
+  "es-0365":
+    examples:
+      "Tengo suficiente dinero para el viaje.":
+        bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "viaje": "सफ़र; यात्रा" }
+      "¿Es suficiente para cuatro?":
+        bases: { "para": "के लिए" }
+  "es-0366":
+    examples:
+      "Cada persona tiene un nombre.":
+        bases: { "un": "एक" }
+  "es-0367":
+    examples:
+      "Hay varias personas en la calle.":
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0368":
+    examples:
+      "Quiero medio kilo de queso.":
+        bases: { "de": "का" }
+  "es-0369":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Comí la mitad del pan.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Ana bebe la mitad del agua.":
+        bases: { "Ana": "एना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0370":
+    examples:
+      "Un café cuesta el doble.":
+        bases: { "Un": "एक", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Ahora gano el doble que antes.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "que": "कि" }
+  "es-0371":
+    examples:
+      "Comí una manzana entera.":
+        bases: { "una": "एक" }
+      "Ana leyó el libro entero.":
+        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0372":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay una cantidad grande de arroz.":
+        bases: { "una": "एक", "de": "का" }
+      "La cantidad de sal es pequeña.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-0373":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Necesito un par de huevos.":
+        bases: { "un": "एक", "de": "का" }
+      "Ana compró un par de zapatos.":
+        bases: { "Ana": "एना", "un": "एक", "de": "का" }
+  "es-0374":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Compré una docena de huevos.":
+        bases: { "una": "एक", "de": "का" }
+      "Hay una docena de rosas en el jarrón.":
+        bases: { "una": "एक", "de": "का", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0375":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Quiero un kilo de manzanas.":
+        bases: { "un": "एक", "de": "का" }
+      "El kilo de pan cuesta dos euros.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+  "es-0376":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Necesito cien gramos de queso.":
+        bases: { "de": "का" }
+      "Un gramo de sal es muy poco.":
+        bases: { "Un": "एक", "de": "का" }
+  "es-0377":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Bebo dos litros de agua al día.":
+        bases: { "de": "का", "al": "की ओर; को (a + el)" }
+      "Compro un litro de leche.":
+        bases: { "un": "एक", "de": "का" }
+  "es-0378":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Compré un paquete de galletas.":
+        bases: { "un": "एक", "de": "का" }
+      "El paquete de arroz es grande.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+  "es-0379":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay una botella de vino en la mesa.":
+        bases: { "una": "एक", "de": "का", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Ana abre la botella.":
+        bases: { "Ana": "एना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0380":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Ana lleva una bolsa grande.":
+        bases: { "Ana": "एना", "una": "एक" }
+      "Pongo la bolsa en el suelo.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0381":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Compré una lata de tomates.":
+        bases: { "una": "एक", "de": "का" }
+  "es-0382":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay una caja de galletas en el armario.":
+        bases: { "una": "एक", "de": "का", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "La caja está abierta.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0383":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Tomo una taza de café.":
+        bases: { "una": "एक", "de": "का" }
+      "Ana lava la taza.":
+        bases: { "Ana": "एना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0384":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Como un trozo de pan.":
+        bases: { "un": "एक", "de": "का" }
+      "Ana corta un trozo de queso.":
+        bases: { "Ana": "एना", "un": "एक", "de": "का" }
+  "es-0385":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Tengo un montón de trabajo.":
+        bases: { "un": "एक", "de": "का" }
+      "Hay un montón de gente en la calle.":
+        bases: { "un": "एक", "de": "का", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0386":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Como el resto del pan.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+      "Ana lee el resto del libro.":
+        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)" }

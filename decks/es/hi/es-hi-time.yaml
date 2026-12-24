@@ -1,0 +1,115 @@
+schema: 1
+id: "es-hi-time"
+kind: "layer"
+core: "es-time"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0838":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La cena es a esta hora.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर" }
+      "Tengo una hora libre.":
+        bases: { "una": "एक" }
+  "es-0839":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Espero un minuto.":
+        bases: { "un": "एक" }
+      "El tren sale en cinco minutos.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+  "es-0840":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Estudio cinco días a la semana.":
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La semana es larga.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0841":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Como pan por la mañana.":
+        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La mañana es buena.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0842":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Almorzamos al mediodía.":
+        bases: { "al": "की ओर; को (a + el)" }
+      "El mediodía es a las doce.":
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+  "es-0843":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Cenamos antes de la medianoche.":
+        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La medianoche es a las doce.":
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+  "es-0844":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Tengo una cita a las tres.":
+        bases: { "una": "एक", "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+      "La cita es hoy.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0845":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El reloj está en la pared.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Miro el reloj.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0846":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "¿Cuál es la fecha?":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La fecha es hoy.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0847":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Un momento, por favor.":
+        bases: { "Un": "एक", "por": "के लिए" }
+      "En este momento estoy aquí.":
+        bases: { "En": "में" }
+  "es-0848":
+    examples:
+      "El banco está abierto hoy.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "La tienda está abierta.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0849":
+    examples:
+      "El banco está cerrado.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "La tienda está cerrada hoy.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0850":
+    examples:
+      "El tren es puntual.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-0851":
+    examples:
+      "El almuerzo dura una hora.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "una": "एक" }
+      "La reunión dura dos horas.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0852":
+    examples:
+      "La reunión empieza a las nueve.":
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+      "Empiezo a las ocho.":
+        bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }

@@ -1,0 +1,178 @@
+schema: 1
+id: "es-hi-relationships"
+kind: "layer"
+core: "es-relationships"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-2730":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La amistad es un tesoro.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
+  "es-2731":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El vecino me ayuda con el jardín.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "me": "मुझे; मुझको", "con": "के साथ" }
+  "es-2732":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Mi colega trabaja en la oficina.":
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La colega me ayuda cada día.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "me": "मुझे; मुझको" }
+  "es-2733":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Es un conocido de mi madre.":
+        bases: { "un": "एक", "de": "का" }
+      "La conocida me saluda.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "me": "मुझे; मुझको" }
+  "es-2734":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El enemigo ataca el pueblo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2735":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El vecindario es tranquilo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Todo el vecindario viene a la fiesta.":
+        bases:
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+  "es-2736":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Tengo confianza en ti.":
+        bases: { "en": "में" }
+      "La confianza es importante.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2737":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Tengo mucho respeto por mi abuelo.":
+        bases: { "por": "के लिए" }
+      "El respeto es la base.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2738":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Siento agradecimiento por la ayuda.":
+        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2739":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Le doy un saludo a tu madre.":
+        bases: { "un": "एक", "a": "को; (किसी जगह) की ओर" }
+      "El saludo es amable.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2740":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Le doy un abrazo a mi amiga.":
+        bases: { "un": "एक", "a": "को; (किसी जगह) की ओर" }
+      "El abrazo es cálido.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2741":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Le doy un beso a mi madre.":
+        bases: { "un": "एक", "a": "को; (किसी जगह) की ओर" }
+      "El beso es de bienvenida.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+  "es-2742":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Tengo el apoyo de mi familia.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+      "El apoyo de los vecinos es grande.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+  "es-2743":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Te pido disculpas.":
+        bases: { "Te": "(तुम) ख़ुद को" }
+      "La disculpa es sincera.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2744":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Tengo una buena relación con mi vecino.":
+        bases: { "una": "एक", "con": "के साथ" }
+      "La relación es muy cercana.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2745":
+    examples:
+      "Confío en mi amigo.":
+        bases: { "en": "में" }
+      "Confían en el vecino.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-2746":
+    examples:
+      "Te agradezco la ayuda.":
+        bases: { "Te": "(तुम) ख़ुद को", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Agradecemos la visita.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2747":
+    examples:
+      "Te perdono el error.":
+        bases: { "Te": "(तुम) ख़ुद को", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Perdona la tardanza.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2748":
+    examples:
+      "Saludo a mi vecino.":
+        bases: { "a": "को; (किसी जगह) की ओर" }
+      "Nos saludamos con un beso.":
+        bases: { "Nos": "हमें; एक-दूसरे को", "con": "के साथ", "un": "एक" }
+  "es-2749":
+    examples:
+      "Pelean por la pelota.":
+        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "No quiero pelear con mi hermana.":
+        bases: { "con": "के साथ" }
+  "es-2750":
+    examples:
+      "Me reconcilio con mi amigo.":
+        bases: { "Me": "मुझे; मुझको", "con": "के साथ" }
+      "Se reconcilian después de la discusión.":
+        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2751":
+    examples:
+      "Me llevo bien con mis vecinos.":
+        bases: { "Me": "मुझे; मुझको", "con": "के साथ" }
+  "es-2752":
+    examples:
+      "Es un vecino amistoso.":
+        bases: { "un": "एक" }
+      "El ambiente es amistoso.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2753":
+    examples:
+      "Es una persona generosa.":
+        bases: { "una": "एक" }
+      "El vecino es generoso con su tiempo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "con": "के साथ" }
+  "es-2754":
+    examples:
+      "Es un amigo sincero.":
+        bases: { "un": "एक" }
+  "es-2755":
+    examples:
+      "Es una amiga leal.":
+        bases: { "una": "एक" }
+  "es-2756":
+    examples:
+      "El camarero es amable.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2757":
+    examples:
+      "Es un vecino encantador.":
+        bases: { "un": "एक" }
+      "La niña es encantadora.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }

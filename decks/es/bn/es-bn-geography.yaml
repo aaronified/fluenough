@@ -1,0 +1,195 @@
+schema: 1
+id: "es-bn-geography"
+kind: "layer"
+core: "es-geography"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-1895":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La capital de España es Madrid.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+      "Lima es la capital de Perú.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-1896":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Europa es un continente.":
+        bases: { "un": "একটা" }
+      "El continente tiene muchos países.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1897":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El sol sale por el este.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য" }
+      "La ciudad está al este de Madrid.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)", "de": "-এর, -র" }
+  "es-1898":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hay una frontera entre Francia y España.":
+        bases: { "una": "একটা" }
+      "Cruzamos la frontera en coche.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+  "es-1899":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La región tiene montañas y ríos.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1900":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El mundo es grande.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Viajo por el mundo.":
+        bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1901":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Madrid tiene tres millones de habitantes.":
+        bases: { "de": "-এর, -র" }
+      "Los habitantes de la isla son pocos.":
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1902":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La población de México es grande.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+      "La población del pueblo es pequeña.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1903":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Soy ciudadano de España.":
+        bases: { "de": "-এর, -র" }
+      "Es un ciudadano de Chile.":
+        bases: { "un": "একটা", "de": "-এর, -র" }
+  "es-1904":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "España está en el hemisferio norte.":
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Argentina está en el hemisferio sur.":
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1905":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Es una zona tranquila.":
+        bases: { "una": "একটা" }
+      "La zona norte es montañosa.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1906":
+    examples:
+      "Vivo en una zona rural.":
+        bases: { "en": "মধ্যে", "una": "একটা" }
+      "El pueblo es rural.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1907":
+    examples:
+      "Vivo en un barrio urbano.":
+        bases: { "en": "মধ্যে", "un": "একটা" }
+      "La vida urbana es rápida.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1908":
+    examples:
+      "Europa es un continente.":
+        bases: { "un": "একটা" }
+      "Viajo a Europa en verano.":
+        bases: { "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে" }
+  "es-1909":
+    examples:
+      "Muchos países de América hablan español.":
+        bases: { "de": "-এর, -র" }
+  "es-1910":
+    examples:
+      "Vivo en España.":
+        bases: { "en": "মধ্যে" }
+      "España es un país europeo.":
+        bases: { "un": "একটা" }
+  "es-1911":
+    examples:
+      "México es un país grande.":
+        bases: { "un": "একটা" }
+      "Viajamos a México en invierno.":
+        bases: { "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে" }
+  "es-1912":
+    examples:
+      "Argentina tiene una capital grande.":
+        bases: { "una": "একটা" }
+      "Mi amiga es de Argentina.":
+        bases: { "de": "-এর, -র" }
+  "es-1913":
+    examples:
+      "Colombia es un país bonito.":
+        bases: { "un": "একটা" }
+      "Bogotá es la capital de Colombia.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-1914":
+    examples:
+      "Lima está en Perú.":
+        bases: { "en": "মধ্যে" }
+  "es-1915":
+    examples:
+      "Santiago es la capital de Chile.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-1916":
+    examples:
+      "Cuba es una isla.":
+        bases: { "una": "একটা" }
+      "La playa de Cuba es preciosa.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-1917":
+    examples:
+      "Mi tío trabaja en Venezuela.":
+        bases: { "en": "মধ্যে" }
+  "es-1918":
+    examples:
+      "Ecuador está en América.":
+        bases: { "en": "মধ্যে" }
+      "Quito es la capital de Ecuador.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-1919":
+    native: "মাদ্রিদ"
+    bases: { "Madrid": "মাদ্রিদ" }
+    examples:
+      "Madrid es una ciudad grande.":
+        bases: { "Madrid": "মাদ্রিদ", "una": "একটা" }
+      "Vivo en Madrid desde hace un año.":
+        bases: { "en": "মধ্যে", "Madrid": "মাদ্রিদ", "un": "একটা" }
+  "es-1920":
+    examples:
+      "Barcelona está en la costa.":
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1921":
+    examples:
+      "Sevilla está en el sur de España.":
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+      "Sevilla es muy caliente en verano.":
+        bases: { "en": "মধ্যে" }
+  "es-1922":
+    examples:
+      "Toledo es una ciudad antigua.":
+        bases: { "una": "একটা" }
+      "Toledo está en el centro de España.":
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা", "de": "-এর, -র" }
+  "es-1923":
+    examples:
+      "Granada es una ciudad bonita.":
+        bases: { "una": "একটা" }
+      "Visitamos Granada en otoño.":
+        bases: { "en": "মধ্যে" }
+  "es-1924":
+    examples:
+      "Bilbao está en el norte.":
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Bilbao es un puerto importante.":
+        bases: { "un": "একটা" }
+  "es-1925":
+    examples:
+      "Santiago es la capital de Chile.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+      "Santiago tiene una catedral famosa.":
+        bases: { "una": "একটা" }

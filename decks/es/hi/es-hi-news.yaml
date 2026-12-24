@@ -1,0 +1,290 @@
+schema: 1
+id: "es-hi-news"
+kind: "layer"
+core: "es-news"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-2052":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Tengo una buena noticia.":
+        bases: { "una": "एक" }
+      "La noticia es de ayer.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-2053":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Leo el periódico cada mañana.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+      "El periódico cuesta un euro.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+  "es-2054":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El periodista hace una entrevista.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "una": "एक" }
+  "es-2055":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El titular dice que llueve.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "que": "कि" }
+      "Leo el titular y no el artículo.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-2056":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La portada es muy grande.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "Hay una foto en la portada.":
+        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2057":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El artículo es sobre el tiempo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Escribo un artículo para la revista.":
+        bases: { "un": "एक", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2058":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Las elecciones son en mayo.":
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "en": "में" }
+      "Hay una elección en la ciudad.":
+        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2059":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El político habla en la radio.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Los políticos discuten el tema.":
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-2060":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El presidente anuncia una ley.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "una": "एक" }
+      "Hablo con el presidente de la empresa.":
+        bases: { "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2061":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay una ley nueva.":
+        bases: { "una": "एक" }
+      "La ley protege a los trabajadores.":
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+  "es-2062":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay una crisis en el país.":
+        bases: { "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "La crisis afecta a muchas familias.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर" }
+  "es-2063":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Un incendio quema el bosque.":
+        bases: { "Un": "एक", "el": "(पुल्लिंग का आर्टिकल)" }
+      "El incendio está controlado.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2064":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay huelga de trenes el martes.":
+        bases: { "de": "का", "el": "(पुल्लिंग का आर्टिकल)" }
+      "La huelga dura una semana.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
+  "es-2065":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay una manifestación en el centro.":
+        bases: { "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
+      "La manifestación es pacífica.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2066":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La encuesta dice que gana el partido.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "que": "कि", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Hago una encuesta en la calle.":
+        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2067":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Pongo el canal de noticias.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+      "El canal de la televisión es nuevo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2068":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Veo la televisión por la noche.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए" }
+      "La televisión es muy grande.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2069":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Escucho la radio por la mañana.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए" }
+      "La radio tiene buenas noticias.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2070":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La emisión empieza a las ocho.":
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+  "es-2071":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Veo un programa de noticias.":
+        bases: { "un": "एक", "de": "का" }
+      "El programa es muy interesante.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2072":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Veo un anuncio en la televisión.":
+        bases: { "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "El anuncio es para el nuevo coche.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "para": "के लिए" }
+  "es-2073":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La publicidad es muy cara.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "Hay mucha publicidad en la calle.":
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2074":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Es un rumor, no es verdad.":
+        bases: { "un": "एक", "verdad": "सच" }
+      "Corre un rumor en la ciudad.":
+        bases: { "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2075":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Mi fuente es un amigo.":
+        bases: { "un": "एक" }
+      "La fuente de la plaza es bonita.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-2076":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2077":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Leo la columna de opinión.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+      "La columna es sobre el deporte.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-2078":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El editorial critica el gobierno.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Leo el editorial del diario.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-2079":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La redacción está en el centro.":
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "centro": "सेंटर; बीच का इलाक़ा"
+      "Trabajo en la redacción del diario.":
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2080":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hago una entrevista al alcalde.":
+        bases: { "una": "एक", "al": "की ओर; को (a + el)" }
+      "La entrevista es en la radio.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+  "es-2081":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El reportaje es sobre la pobreza.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Veo un reportaje de la guerra.":
+        bases: { "un": "एक", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2082":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El suceso ocurre de noche.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+      "Leo sobre el suceso en el periódico.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+  "es-2083":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Veo el noticiero a las nueve.":
+        bases:
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+      "El noticiero es muy corto.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2084":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Compro el diario en la esquina.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Leo el diario con el café.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ" }
+  "es-2085":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La prensa informa de la noticia.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+      "La prensa es libre.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2086":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El comunicado dice la verdad.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)", "verdad": "सच" }
+      "Hay un comunicado del gobierno.":
+        bases: { "un": "एक" }
+  "es-2087":
+    examples:
+      "Informo de la noticia.":
+        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "El periódico informa a los lectores.":
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+  "es-2088":
+    examples:
+      "El presidente anuncia la ley.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Anunciamos el resultado.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "resultado": "नतीजा; रिज़ल्ट" }
+  "es-2089":
+    examples:
+      "Publico un artículo hoy.":
+        bases: { "un": "एक" }
+      "El diario publica la noticia.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2090":
+    examples:
+      "La radio emite el programa.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Emitimos la noticia.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2091":
+    examples:
+      "Transmiten el partido en directo.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+      "Transmito el mensaje.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }

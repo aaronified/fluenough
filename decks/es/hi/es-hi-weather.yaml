@@ -1,0 +1,210 @@
+schema: 1
+id: "es-hi-weather"
+kind: "layer"
+core: "es-weather"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-1112":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El tiempo es bueno.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-1113":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Hoy hay sol.":
+        bases: { "hay": "होना (मौजूद)" }
+      "El sol brilla en verano.":
+        bases: { "en": "में" }
+  "es-1114":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hoy hay lluvia.":
+        bases: { "hay": "होना (मौजूद)" }
+      "Hay lluvia en la ciudad.":
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1115":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1116":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "En invierno hay nieve.":
+        bases: { "hay": "होना (मौजूद)" }
+  "es-1117":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hoy hay nubes.":
+        bases: { "hay": "होना (मौजूद)" }
+      "Una nube grande está en el cielo.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1118":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Por la mañana hay niebla.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
+      "Con niebla no veo bien.":
+        bases: { "veo": "देखना" }
+  "es-1119":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Esta noche hay una tormenta.":
+        bases: { "hay": "होना (मौजूद)", "una": "एक" }
+  "es-1120":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "calor": "गरमी" }
+    examples:
+      "Hace mucho calor en verano.":
+        bases: { "calor": "गरमी", "en": "में" }
+      "Tengo calor.":
+        bases: { "calor": "गरमी" }
+  "es-1121":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "¿Cuál es la temperatura?":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1122":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Hoy el cielo está gris.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1123":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Lleva el paraguas, va a llover.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर" }
+      "No olvides el paraguas.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1124":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Hoy hay veinte grados.":
+        bases: { "hay": "होना (मौजूद)" }
+      "Hay cinco grados en la calle.":
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1125":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Se oye un trueno.":
+        bases: { "Se": "(कोई भी, आम तौर पर)", "un": "एक" }
+  "es-1126":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1127":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1128":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El clima de Madrid es seco.":
+        bases: { "de": "का", "Madrid": "मैड्रिड" }
+  "es-1129":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Mira la previsión del tiempo.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "del": "का (de + el)" }
+      "La previsión es buena hoy.":
+        bases: { "buena": "अच्छा" }
+  "es-1130":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Hay un arcoíris en el cielo.":
+        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Después de la lluvia sale un arcoíris.":
+        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
+  "es-1131":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hace calor, busco la sombra.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Descansamos a la sombra del árbol.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "del": "का (de + el)" }
+  "es-1132":
+    examples:
+      "Mañana puede llover.":
+        bases: { "puede": "सकना" }
+  "es-1133":
+    examples:
+      "Hoy nieva en la montaña.":
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1135":
+    examples:
+      "Hoy sopla un viento fuerte.":
+        bases: { "un": "एक" }
+  "es-1137":
+    examples:
+      "Hoy es un día soleado.":
+        bases: { "un": "एक" }
+  "es-1139":
+    examples:
+      "Es un día lluvioso.":
+        bases: { "un": "एक" }
+      "En abril el tiempo es lluvioso.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1140":
+    examples:
+      "Hoy es un día muy ventoso.":
+        bases: { "un": "एक" }
+  "es-1141":
+    examples:
+      "El aire es húmedo en verano.":
+        bases: { "en": "में" }
+  "es-1142":
+    examples:
+      "En primavera el clima es templado.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+      "Hace un tiempo templado.":
+        bases: { "un": "एक" }
+  "es-1143":
+    examples:
+      "Mañana el cielo estará despejado.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-1144":
+    examples:
+      "Por la noche hace fresco.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-4730":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Hubo un chubasco por la tarde.":
+        bases: { "un": "एक", "la": "(स्त्रीलिंग का आर्टिकल)", "tarde": "दोपहर; शाम" }
+      "Un chubasco no dura mucho.":
+        bases: { "Un": "एक" }
+  "es-4731":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hace una brisa agradable.":
+        bases: { "una": "एक" }
+      "Por la noche sopla una brisa fresca.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
+  "es-4732":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hoy cae una llovizna fina.":
+        bases: { "una": "एक" }
+      "La llovizna moja, pero no mucho.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-4733":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Por la mañana hay helada.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
+      "Anoche hubo una helada fuerte.":
+        bases: { "una": "एक" }
+  "es-4734":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Hubo un aguacero fuerte.":
+        bases: { "un": "एक" }
+  "es-4735":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Hay un charco en la calle.":
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "calle": "गली; सड़क" }
+      "Salté el charco.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-4736":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Un huracán llegó a la costa.":
+        bases: { "Un": "एक", "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "El huracán es muy peligroso.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }

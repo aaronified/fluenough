@@ -1,0 +1,210 @@
+schema: 1
+id: "es-bn-weather"
+kind: "layer"
+core: "es-weather"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-1112":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El tiempo es bueno.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1113":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hoy hay sol.":
+        bases: { "hay": "থাকা (আছে)" }
+      "El sol brilla en verano.":
+        bases: { "en": "মধ্যে" }
+  "es-1114":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hoy hay lluvia.":
+        bases: { "hay": "থাকা (আছে)" }
+      "Hay lluvia en la ciudad.":
+        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1115":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1116":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "En invierno hay nieve.":
+        bases: { "hay": "থাকা (আছে)" }
+  "es-1117":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hoy hay nubes.":
+        bases: { "hay": "থাকা (আছে)" }
+      "Una nube grande está en el cielo.":
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1118":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Por la mañana hay niebla.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)" }
+      "Con niebla no veo bien.":
+        bases: { "veo": "দেখা" }
+  "es-1119":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Esta noche hay una tormenta.":
+        bases: { "hay": "থাকা (আছে)", "una": "একটা" }
+  "es-1120":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "calor": "গরম; তাপ" }
+    examples:
+      "Hace mucho calor en verano.":
+        bases: { "calor": "গরম; তাপ", "en": "মধ্যে" }
+      "Tengo calor.":
+        bases: { "calor": "গরম; তাপ" }
+  "es-1121":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "¿Cuál es la temperatura?":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1122":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hoy el cielo está gris.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1123":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Lleva el paraguas, va a llover.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "a": "-কে; (কোথাও) দিকে" }
+      "No olvides el paraguas.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1124":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hoy hay veinte grados.":
+        bases: { "hay": "থাকা (আছে)" }
+      "Hay cinco grados en la calle.":
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1125":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Se oye un trueno.":
+        bases: { "Se": "(যে কেউ, সাধারণভাবে)", "un": "একটা" }
+  "es-1126":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1127":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1128":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El clima de Madrid es seco.":
+        bases: { "de": "-এর, -র", "Madrid": "মাদ্রিদ" }
+  "es-1129":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Mira la previsión del tiempo.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
+      "La previsión es buena hoy.":
+        bases: { "buena": "ভালো" }
+  "es-1130":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hay un arcoíris en el cielo.":
+        bases: { "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Después de la lluvia sale un arcoíris.":
+        bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা" }
+  "es-1131":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hace calor, busco la sombra.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Descansamos a la sombra del árbol.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
+  "es-1132":
+    examples:
+      "Mañana puede llover.":
+        bases: { "puede": "পারা" }
+  "es-1133":
+    examples:
+      "Hoy nieva en la montaña.":
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1135":
+    examples:
+      "Hoy sopla un viento fuerte.":
+        bases: { "un": "একটা" }
+  "es-1137":
+    examples:
+      "Hoy es un día soleado.":
+        bases: { "un": "একটা" }
+  "es-1139":
+    examples:
+      "Es un día lluvioso.":
+        bases: { "un": "একটা" }
+      "En abril el tiempo es lluvioso.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1140":
+    examples:
+      "Hoy es un día muy ventoso.":
+        bases: { "un": "একটা" }
+  "es-1141":
+    examples:
+      "El aire es húmedo en verano.":
+        bases: { "en": "মধ্যে" }
+  "es-1142":
+    examples:
+      "En primavera el clima es templado.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Hace un tiempo templado.":
+        bases: { "un": "একটা" }
+  "es-1143":
+    examples:
+      "Mañana el cielo estará despejado.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1144":
+    examples:
+      "Por la noche hace fresco.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-4730":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hubo un chubasco por la tarde.":
+        bases: { "un": "একটা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarde": "দুপুর; বিকেল" }
+      "Un chubasco no dura mucho.":
+        bases: { "Un": "একটা" }
+  "es-4731":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hace una brisa agradable.":
+        bases: { "una": "একটা" }
+      "Por la noche sopla una brisa fresca.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "una": "একটা" }
+  "es-4732":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hoy cae una llovizna fina.":
+        bases: { "una": "একটা" }
+      "La llovizna moja, pero no mucho.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-4733":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Por la mañana hay helada.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)" }
+      "Anoche hubo una helada fuerte.":
+        bases: { "una": "একটা" }
+  "es-4734":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hubo un aguacero fuerte.":
+        bases: { "un": "একটা" }
+  "es-4735":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hay un charco en la calle.":
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "calle": "রাস্তা; গলি" }
+      "Salté el charco.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-4736":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Un huracán llegó a la costa.":
+        bases: { "Un": "একটা", "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "El huracán es muy peligroso.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }

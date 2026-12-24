@@ -1,0 +1,268 @@
+schema: 1
+id: "es-bn-about-me-sentences"
+kind: "layer"
+core: "es-about-me-sentences"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: আমার কথা"
+description: "নিজের কথা নিয়ে পঁয়ত্রিশটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0264":
+    notes: { "n1": "কে কোথাকার লোক তা ser দিয়ে বলে, যেমন soy de Lima।" }
+    native: "আমার নাম আনা, আমি লিমার।"
+    bases: { "nombre": "নাম", "Ana": "আনা", "de": "-এর, -র", "Lima": "লিমা" }
+    confusables:
+      "age": { "why": "edad মানে 'বয়স', 'নাম' নয়।" }
+      "nationality": { "why": "nacionalidad মানে জাতীয়তা, কোন শহরের লোক তা নয়।" }
+  "es-0265":
+    notes:
+      "n1": "বয়সের সঙ্গে tener বসে, ser নয়: tengo veinte años, আক্ষরিক অর্থে 'আমার কুড়ি বছর আছে'।"
+    native: "আমার বয়স কুড়ি আর আমি ছাত্র।"
+    bases: { "años": "বছর", "estudiante": "ছাত্র" }
+    confusables:
+      "single": { "why": "soltero মানে 'অবিবাহিত', 'ছাত্র' নয়।" }
+      "young": { "why": "joven মানে অল্পবয়সি; এতে বয়স কত তা জানা যায় না।" }
+  "es-0266":
+    notes:
+      "n1": "cuál অনেকের মধ্যে একটা জানতে চায়, যেমন ¿Cuál es tu profesión?"
+    native: "তোমার পেশা কী?"
+    bases: { "profesión": "পেশা" }
+    confusables:
+      "language": { "why": "idioma মানে 'ভাষা', 'পেশা' নয়।" }
+      "nationality": { "why": "nacionalidad মানে 'জাতীয়তা', 'পেশা' নয়।" }
+  "es-0267":
+    notes: { "n1": "মাসের সঙ্গে en বসে, আর্টিকেল ছাড়া: en mayo, মে মাসে।" }
+    native: "আমার জন্মদিন মে মাসে।"
+    bases: { "cumpleaños": "জন্মদিন", "en": "মধ্যে", "mayo": "মে" }
+    confusables:
+      "age": { "why": "edad মানে 'বয়স', 'জন্মদিন' নয়।" }
+      "number": { "why": "número মানে 'নম্বর', 'জন্মদিন' নয়।" }
+  "es-0268":
+    notes:
+      "n1": "চিহ্ন ছাড়া tu মানে 'তোমার', বিশেষ্যের আগে বসে: tu número; চিহ্ন দেওয়া tú মানে 'তুমি'।"
+    native: "তোমার ফোন নম্বর কত?"
+    bases: { "número": "সংখ্যা; নম্বর", "de": "-এর, -র", "teléfono": "টেলিফোন; ফোন নম্বর" }
+    confusables:
+      "address": { "why": "dirección মানে 'ঠিকানা', 'ফোন নম্বর' নয়।" }
+      "email": { "why": "correo মানে 'ইমেল', 'ফোন' নয়।" }
+  "es-0269":
+    notes:
+      "n1": "বিশেষণ সাধারণত বিশেষ্যের পরে বসে আর তার সঙ্গে মেলে: un barrio tranquilo, একটা নিরিবিলি পাড়া।"
+    native: "আমি একটা নিরিবিলি পাড়ায় থাকি।"
+    bases: { "en": "মধ্যে", "un": "একটা", "barrio": "পাড়া" }
+    confusables:
+      "address": { "why": "dirección মানে ঠিকানা, ঠিক জায়গাটা: barrio হলো গোটা এলাকা।" }
+      "city": { "why": "ciudad মানে শহর, barrio-র চেয়ে বড় জায়গা।" }
+  "es-0270":
+    notes:
+      "n1": "কেউ কেমন, মানে স্থায়ী গুণ, তা ser দিয়ে বলে, যেমন es alto আর es bajo।"
+    native: "পেদ্রো লম্বা, কিন্তু লুইস বেঁটে।"
+    bases: { "Pedro": "পেদ্রো", "Luis": "লুইস" }
+    confusables:
+      "young": { "why": "joven মানে 'অল্পবয়সি', 'লম্বা' নয়।" }
+      "married": { "why": "casado মানে 'বিবাহিত', 'লম্বা' নয়।" }
+  "es-0271":
+    notes:
+      "n1": "বিবাহিত হওয়া একটা অবস্থা, তাই estar বসে: está casada, es casada নয়।"
+    native: "আনা বিবাহিত, ওর বর শিক্ষক।"
+    bases: { "Ana": "আনা", "casada": "বিবাহিত", "marido": "স্বামী", "profesor": "শিক্ষক" }
+    confusables:
+      "single": { "why": "soltero মানে অবিবাহিত: বিবাহিত-র উলটো।" }
+      "wife": { "why": "esposa মানে স্ত্রী, কোনও পুরুষের সঙ্গিনী।" }
+  "es-0272":
+    notes:
+      "n1": "querer-এর পরে সোজা ক্রিয়ার মূল রূপ বসে: quiero estudiar, আমি পড়তে চাই, que লাগে না।"
+    native: "আমি ডাক্তারি পড়তে আর হাসপাতালে কাজ করতে চাই।"
+    bases: { "medicina": "ডাক্তারি; মেডিসিন", "en": "মধ্যে", "un": "একটা" }
+    confusables:
+      "live": { "why": "vivir মানে 'থাকা', 'পড়া' নয়।" }
+      "speak": { "why": "hablar মানে 'কথা বলা', 'পড়া' নয়।" }
+  "es-0273":
+    notes:
+      "n1": "বয়স জিজ্ঞেস করতেও tener বসে: cuántos años tienes, আক্ষরিক অর্থে 'তোমার কত বছর আছে'।"
+    native: "তোমার বয়স কত, আনা?"
+    bases: { "Cuántos": "কত, কটা", "años": "বছর", "Ana": "আনা" }
+    confusables:
+      "age": { "why": "edad মানে বয়স; প্রশ্নটা años দিয়ে করা।" }
+      "birthday": { "why": "cumpleaños মানে 'জন্মদিন', 'বয়স' নয়।" }
+  "es-3200":
+    notes:
+      "n1": "-or দিয়ে শেষ হওয়া পেশায় মহিলা হলে -a বসে: profesora, profesor নয়।"
+    native: "আমি লিমার আর আমার বোন শিক্ষিকা।"
+    bases: { "de": "-এর; থেকে", "Lima": "লিমা" }
+    confusables:
+      "nationality": { "why": "nacionalidad মানে জাতীয়তা, কোথাকার লোক তা নয়।" }
+      "job": { "why": "profesión মানে 'পেশা', 'শিক্ষিকা' নয়।" }
+  "es-3201":
+    notes: { "n1": "la profesora একজন নির্দিষ্ট মানুষ, তোমার ঠাকুমার শিক্ষিকা।" }
+    native: "উনি তোমার ঠাকুমার শিক্ষিকা।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+    confusables:
+      "job": { "why": "profesión মানে 'পেশা', 'শিক্ষিকা' নয়।" }
+      "family": { "why": "familia মানে 'পরিবার', 'শিক্ষিকা' নয়।" }
+  "es-3202":
+    notes: { "n1": "শান্ত থাকা একটা অবস্থা, তাই estar বসে: estás tranquila।" }
+    native: "তুমি শান্ত আছ, আনা?"
+    bases: { "Ana": "আনা" }
+    confusables:
+      "single": { "why": "soltero মানে 'অবিবাহিত', 'শান্ত' নয়।" }
+      "young": { "why": "joven মানে 'অল্পবয়সি', 'শান্ত' নয়।" }
+  "es-3203":
+    notes: { "n1": "কেউ কোথায় আছে তা estar দিয়ে বলে: está aquí, এখানে আছে।" }
+    native: "আমার ঠাকুমা এখানে আছেন, মাসিও।"
+    confusables:
+      "grandfather": { "why": "abuelo মানে 'দাদু', 'ঠাকুমা' নয়।" }
+      "uncle": { "why": "tío মানে 'কাকা', 'মাসি' নয়।" }
+  "es-3204":
+    notes:
+      "n1": "hijos মানে ছেলেমেয়ে সবাই: tener dos hijos, দুটি ছেলেমেয়ে থাকা।"
+    native: "পেদ্রোর দুটি ছেলেমেয়ে আর তিন ভাইপো।"
+    bases: { "Pedro": "পেদ্রো" }
+    confusables:
+      "brother": { "why": "hermano মানে 'ভাই', 'সন্তান' নয়।" }
+      "grandson": { "why": "nieto মানে 'নাতি', 'ভাইপো' নয়।" }
+  "es-3205":
+    notes:
+      "n1": "'না' দেওয়া tener-এর পরে বিশেষ্য আর্টিকেল ছাড়া বসে: no tiene hijos, ওর ছেলেমেয়ে নেই।"
+    native: "আমার মাসির ছেলেমেয়ে নেই, ম্যাডাম।"
+    confusables:
+      "uncle": { "why": "tío মানে 'কাকা', 'মাসি' নয়।" }
+      "daughter": { "why": "hija মানে মেয়ে, সাধারণভাবে সন্তান নয়।" }
+  "es-3206":
+    notes:
+      "n1": "hermanos মানে ভাই, বা ভাইবোন একসঙ্গে, তাই tres hermanos-এ বোনও থাকতে পারে।"
+    native: "আমার মায়ের তিন ভাই আর দুই মেয়ে।"
+    confusables:
+      "sister": { "why": "hermana মানে 'বোন', 'ভাই' নয়।" }
+      "aunt": { "why": "tía মানে 'মাসি', 'মা' নয়।" }
+  "es-3207":
+    notes:
+      "n1": "কর্তা সর্বনাম প্রায়ই বাদ যায়, কারণ ক্রিয়ার শেষটাই বলে দেয় কে: no comen aquí, ওরা এখানে খায় না।"
+    native: "ওরা এখানে খায় না।"
+    confusables:
+      "we": { "why": "nosotros মানে 'আমরা', 'ওরা' নয়।" }
+      "you-formal": { "why": "usted মানে 'আপনি', 'ওরা' নয়।" }
+  "es-3208":
+    notes: { "n1": "ক্রিয়ার আগে nadie বসলে no লাগে না: nadie come aquí।" }
+    native: "এখানে কেউ খায় না, ম্যাডাম।"
+    confusables:
+      "someone": { "why": "alguien মানে 'কেউ', nadie-র উলটো।" }
+      "everyone": { "why": "todos মানে 'সবাই', 'কেউ না' নয়।" }
+  "es-3209":
+    notes:
+      "n1": "চিহ্ন দেওয়া tú মানে 'তুমি'; চিহ্ন ছাড়া tu মানে 'তোমার': tu madre, তোমার মা।"
+    native: "তুমিও অনেক খাও।"
+    confusables:
+      "speak": { "why": "hablar মানে 'কথা বলা', 'খাওয়া' নয়।" }
+      "food": { "why": "la comida মানে খাবার, বিশেষ্য, খাওয়ার ক্রিয়া নয়।" }
+  "es-3210":
+    notes:
+      "n1": "স্প্যানিশে কর্তা সর্বনাম সাধারণত বাদ যায়, hablo থেকেই 'আমি' বোঝা যায়, তাই yo জোর বোঝায়।"
+    native: "আমি এখানে অনেক কথা বলি, স্যার।"
+    confusables:
+      "language": { "why": "idioma মানে ভাষা, কথা বলা নয়।" }
+      "eat": { "why": "comer মানে 'খাওয়া', 'কথা বলা' নয়।" }
+  "es-3211":
+    notes:
+      "n1": "কী নিয়ে কথা, তা বোঝাতে hablar-এর সঙ্গে de বসে: habla de su familia, পরিবারের কথা বলে।"
+    native: "পেদ্রো ওর পরিবার আর ভাইপোদের কথা খুব বলে।"
+    bases: { "Pedro": "পেদ্রো", "de": "নিয়ে; -এর" }
+    confusables:
+      "father": { "why": "padre মানে 'বাবা', 'পরিবার' নয়।" }
+      "cousin": { "why": "primo মানে 'কাজিন', 'ভাইপো' নয়।" }
+  "es-3212":
+    notes:
+      "n1": "ক্রিয়ার পরে mucho কখনও বদলায় না: habla mucho, অনেক কথা বলে।"
+    native: "আমার বোন অনেক কথা বলে।"
+    confusables:
+      "brother": { "why": "hermano মানে 'ভাই', 'বোন' নয়।" }
+      "language": { "why": "idioma মানে ভাষা, কথা বলা নয়।" }
+  "es-3213":
+    notes:
+      "n1": "usted-এর সঙ্গে ক্রিয়া বসে 'ও'-র রূপে, trabaja, মানে 'আপনি' হলেও।"
+    native: "আপনি পাড়াতেই কাজ করেন, স্যার।"
+    bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "job": { "why": "profesión মানে পেশা, বিশেষ্য, কাজ করার ক্রিয়া নয়।" }
+      "address": { "why": "dirección মানে 'ঠিকানা', 'পাড়া' নয়।" }
+  "es-3214":
+    notes:
+      "n1": "প্রশ্নে প্রায়ই ক্রিয়া কর্তার আগে বসে: dónde trabaja tu esposo, তোমার স্বামী কোথায় কাজ করে।"
+    native: "তোমার স্বামী কোথায় কাজ করে?"
+    confusables:
+      "who": { "why": "quién মানে 'কে', 'কোথায়' নয়।" }
+      "when": { "why": "cuándo মানে 'কখন', 'কোথায়' নয়।" }
+  "es-3215":
+    notes:
+      "n1": "ক্রিয়ার পরে mucho মানে 'অনেক', আর এটা কখনও বদলায় না: trabaja mucho।"
+    native: "আমার স্বামী অনেক কাজ করে।"
+    confusables:
+      "wife": { "why": "esposa মানে 'স্ত্রী', 'স্বামী' নয়।" }
+      "job": { "why": "profesión মানে পেশা, কাজ করার ক্রিয়া নয়।" }
+  "es-3216":
+    notes: { "n1": "en el দুটো শব্দই থাকে, কিন্তু a আর el মিলে হয় al।" }
+    native: "আমার স্ত্রী পাড়ায় অনেক পড়াশোনা করে।"
+    bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "husband": { "why": "esposo মানে 'স্বামী', 'স্ত্রী' নয়।" }
+      "address": { "why": "dirección মানে 'ঠিকানা', 'পাড়া' নয়।" }
+  "es-3217":
+    notes: { "n1": "aquí মানে এখানে, যে বলছে তার কাছে; allí মানে ওখানে, দূরে।" }
+    native: "লুইস এখানে অনেক পড়াশোনা করে।"
+    bases: { "Luis": "লুইস" }
+    confusables:
+      "work": { "why": "trabajar মানে 'কাজ করা', 'পড়াশোনা করা' নয়।" }
+      "language": { "why": "idioma মানে ভাষা, পড়াশোনা নয়।" }
+  "es-3218":
+    notes:
+      "n1": "también সাধারণত তার শেষে বসে যার সঙ্গে '-ও' যোগ হয়: aquí también।"
+    native: "তুমি এখানেও অনেক পড়াশোনা করো?"
+    confusables:
+      "work": { "why": "trabajar মানে 'কাজ করা', 'পড়াশোনা করা' নয়।" }
+      "speak": { "why": "hablar মানে 'কথা বলা', 'পড়া' নয়।" }
+  "es-3219":
+    notes:
+      "n1": "ir অনিয়মিত, তাই 'ও'-র রূপ va: mi hermano va, আমার ভাই যায়।"
+    native: "আমার ভাই এখানে যায়।"
+    confusables:
+      "sister": { "why": "hermana মানে 'বোন', 'ভাই' নয়।" }
+      "eat": { "why": "comer মানে 'খাওয়া', 'যাওয়া' নয়।" }
+  "es-3220":
+    notes:
+      "n1": "vas থেকেই 'তুমি' বোঝা যায়, তাই ক্রিয়ার পরে tú লাগে না, এখানে শুধু জোর দেয়।"
+    native: "তুমি এখানে যাও, আনা?"
+    bases: { "Ana": "আনা" }
+    confusables:
+      "who": { "why": "quién মানে 'কে', 'এখানে' নয়।" }
+      "how": { "why": "cómo মানে 'কীভাবে', 'এখানে' নয়।" }
+  "es-3221":
+    notes:
+      "n1": "a আর el মিলে হয় al, কিন্তু la-র আগে a একই থাকে: va a la calle, রাস্তায় যায়।"
+    native: "ও রাস্তায় যায়। (মহিলা)"
+    bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "he": { "why": "él পুরুষের 'ও', মহিলার নয়।" }
+      "food": { "why": "la comida মানে 'খাবার', 'রাস্তা' নয়।" }
+  "es-3222":
+    notes: { "n1": "জায়গার আগে vivir-এর সঙ্গে en বসে: vivo en Lima।" }
+    native: "আমি লিমায় থাকি আর আমার মেয়ে এখানে থাকে।"
+    bases: { "vivo": "থাকা", "en": "মধ্যে", "Lima": "লিমা", "vive": "থাকা" }
+    confusables:
+      "nationality": { "why": "nacionalidad মানে জাতীয়তা, কোথায় থাকেন তা নয়।" }
+      "neighbourhood": { "why": "barrio মানে 'পাড়া', 'শহর' নয়।" }
+  "es-3223":
+    notes:
+      "n1": "vives থেকেই 'তুমি' বোঝা যায়, তাই ক্রিয়ার পরে tú শুধু জোর দেয়।"
+    native: "তুমি কোথায় থাকো, লুইস?"
+    bases: { "vives": "থাকা", "Luis": "লুইস" }
+    confusables:
+      "when": { "why": "cuándo মানে 'কখন', 'কোথায়' নয়।" }
+      "address": { "why": "dirección মানে ঠিকানা; 'কোথায় থাকো'-তে ক্রিয়া vivir।" }
+  "es-3224":
+    notes:
+      "n1": "কেউ এখন কেমন আছে, মানে অবস্থা, তা estar দিয়ে বলে: estoy tranquilo, আমি এখানে শান্ত আছি।"
+    native: "আমি এখানে শান্ত আছি।"
+    confusables:
+      "single": { "why": "soltero মানে 'অবিবাহিত', 'শান্ত' নয়।" }
+      "tall": { "why": "alto মানে 'লম্বা', 'শান্ত' নয়।" }

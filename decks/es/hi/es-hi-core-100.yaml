@@ -1,0 +1,157 @@
+schema: 1
+id: "es-hi-core-100"
+kind: "layer"
+core: "es-core-100"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0001":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El hombre está herido.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Es un hombre atractivo.":
+        bases: { "un": "एक" }
+  "es-0002":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0003":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El niño anda bien.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "El niño es rubio.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-0004":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La niña es encantadora.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "La niña es flaca.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0005":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "amigo": "दोस्त" }
+    examples:
+      "Nosotros somos amigos.":
+        native: "हम दोस्त हैं।"
+        bases: { "Nosotros": "हम" }
+      "Confío en mi amigo.":
+        bases: { "en": "में" }
+  "es-0006":
+    examples:
+      "Alquilamos una casa.":
+        bases: { "una": "एक" }
+      "La casa es muy grande.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "muy": "बहुत" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0007":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Empujo la puerta.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Alguien llama a la puerta.":
+        native: "कोई दरवाज़ा खटखटा रहा है।"
+        bases: { "llama": "(दरवाज़ा) खटखटाना; बुलाना", "a": "बजे", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0008":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Escaparon por la ventana.":
+        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Gritan desde la ventana.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0009":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mesa": "मेज़" }
+    examples:
+      "Pongo la mesa.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0010":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La silla es incómoda.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "La silla es de metal.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-0011":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "libro": "किताब" }
+    examples:
+      "Pierdo el libro.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+      "Acabo el libro hoy.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0013":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pan": "ब्रेड" }
+  "es-0014":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "leche": "दूध" }
+    examples:
+      "Bebo té con leche.":
+        bases: { "con": "के साथ" }
+  "es-0016":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Conquistan la ciudad.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La ciudad se transforma.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0018":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Es un país montañoso.":
+        bases: { "un": "एक" }
+      "Es un país pobre.":
+        bases: { "un": "एक" }
+  "es-0019":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "buenos días": { "native": "सुप्रभात" }
+      "Buenos días, profesora.":
+        native: "सुप्रभात, मैडम। (टीचर से)"
+        bases: { "profesora": "टीचर (महिला)" }
+  "es-0020":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "noche": "रात" }
+    examples:
+      "buenas noches": { "native": "शुभ रात्रि" }
+      "Empeora por la noche.":
+        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0021":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "año": "साल" }
+  "es-0025":
+    examples:
+      "Hace mucho calor.":
+        native: "बहुत गरमी है।"
+        bases: { "Hace": "होना (मौसम); करना", "mucho": "बहुत; ज़्यादा", "calor": "गरमी" }
+  "es-0030":
+    examples:
+      "Ella vive aquí.":
+        native: "वह यहाँ रहती है।"
+        bases: { "Ella": "वह (महिला)" }
+  "es-0031":
+    examples:
+      "El aeropuerto es grande.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-0032":
+    examples:
+      "El baño es pequeño.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "El dedo es pequeño.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-0033":
+    native: "अच्छा"
+    examples:
+      "buenas tardes":
+        native: "नमस्कार (दोपहर से शाम तक)"
+        bases: { "tardes": "दोपहर; शाम", "buenas": "अच्छा" }
+      "Buenas tardes, profesora.":
+        native: "नमस्कार, मैडम। (दोपहर, टीचर से)"
+        bases: { "tardes": "दोपहर; शाम", "Buenas": "अच्छा" }
+  "es-0034":
+    examples:
+      "El aburrimiento es malo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Los prejuicios son malos.":
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+  "es-0035":
+    examples:
+      "Busco un empleo nuevo.":
+        bases: { "un": "एक" }
+      "Compro una raqueta nueva.":
+        bases: { "una": "एक" }

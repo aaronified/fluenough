@@ -1,0 +1,247 @@
+schema: 1
+id: "es-hi-services"
+kind: "layer"
+core: "es-services"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-2214":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El cajero del banco es amable.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "amable": "दयालु" }
+  "es-2215":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Envío una postal a mi madre.":
+        bases: { "una": "एक", "a": "को; (किसी जगह) की ओर" }
+      "La postal es de la playa.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-2216":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Necesito un sello para la carta.":
+        bases: { "un": "एक", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "El sello cuesta un euro.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+  "es-2217":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La peluquería está en la esquina.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+      "Voy a la peluquería los sábados.":
+        bases:
+          "a": "को; (किसी जगह) की ओर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+  "es-2218":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El peluquero corta el pelo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2219":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El sastre arregla el pantalón.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Necesito un sastre para el traje.":
+        bases: { "un": "एक", "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-2220":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El zapatero repara los zapatos.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+      "El zapatero está cerca del mercado.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2221":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Llevo el abrigo a la tintorería.":
+        bases:
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+      "La tintorería cierra a las siete.":
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+  "es-2222":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La lavandería lava la ropa.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "Llevo las sábanas a la lavandería.":
+        bases:
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+  "es-2223":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Hago un ingreso en el banco.":
+        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "El ingreso es de mil euros.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+  "es-2224":
+    examples:
+      "Retiran la publicidad.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2225":
+    examples:
+      "Deposito el cheque.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+      "Depositan el dinero en el banco.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+  "es-2226":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Pongo mi firma en el papel.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "La firma es necesaria.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2227":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Rellenar el formulario lleva diez minutos.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+      "Necesito un formulario para el banco.":
+        bases: { "un": "एक", "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-2228":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La solicitud es para el trabajo.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-2229":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Espero en la ventanilla número tres.":
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La ventanilla está abierta.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2230":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La tasa es de diez euros.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+      "La tasa de interés es baja.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+  "es-2231":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Pago los impuestos cada año.":
+        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+      "El impuesto es alto.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-2232":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Pido un préstamo al banco.":
+        bases: { "un": "एक", "al": "की ओर; को (a + el)" }
+      "El préstamo es a cinco años.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर" }
+  "es-2233":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La comisión es de dos euros.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+      "No hay comisión por el cambio.":
+        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-2234":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El servicio es rápido.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Hay un servicio de correo en el barrio.":
+        bases: { "un": "एक", "de": "का", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-2235":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La reparación cuesta cien euros.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "Pido una reparación del coche.":
+        bases: { "una": "एक" }
+  "es-2236":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El arreglo está listo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Necesito un arreglo en la camisa.":
+        bases: { "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2237":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El mecánico revisa el coche.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Llevo el coche al mecánico.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "al": "की ओर; को (a + el)" }
+  "es-2238":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El fontanero arregla el grifo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Llamo al fontanero por la fuga.":
+        bases: { "al": "की ओर; को (a + el)", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2239":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El electricista revisa el enchufe.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Necesito un electricista.":
+        bases: { "un": "एक" }
+  "es-2240":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El carpintero hace una mesa.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "una": "एक" }
+      "El carpintero trabaja con madera.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "con": "के साथ" }
+  "es-2241":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El cerrajero abre la puerta.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Llamo al cerrajero porque perdí la llave.":
+        bases: { "al": "की ओर; को (a + el)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2242":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El pintor pinta la pared.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Mi tío es pintor de casas.":
+        bases: { "de": "का" }
+  "es-2243":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Pongo la carta en el sobre.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "El sobre tiene la dirección.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2244":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "¿Cuál es el código postal?":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+      "Necesito el código de la tarjeta.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-2245":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El remitente escribe su nombre.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "El remitente está en el sobre.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+  "es-2246":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El destinatario firma el paquete.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "El destinatario vive en Lima.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+  "es-2247":
+    examples:
+      "Reparo la bicicleta.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "El zapatero repara los zapatos.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }

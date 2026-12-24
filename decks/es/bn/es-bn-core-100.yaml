@@ -1,0 +1,160 @@
+schema: 1
+id: "es-bn-core-100"
+kind: "layer"
+core: "es-core-100"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0001":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El hombre está herido.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Es un hombre atractivo.":
+        bases: { "un": "একটা" }
+  "es-0002":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0003":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El niño anda bien.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El niño es rubio.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0004":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La niña es encantadora.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La niña es flaca.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0005":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "amigo": "বন্ধু" }
+    examples:
+      "Nosotros somos amigos.":
+        native: "আমরা বন্ধু।"
+        bases: { "Nosotros": "আমরা" }
+      "Confío en mi amigo.":
+        bases: { "en": "মধ্যে" }
+  "es-0006":
+    examples:
+      "Alquilamos una casa.":
+        bases: { "una": "একটা" }
+      "La casa es muy grande.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "muy": "খুব" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0007":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Empujo la puerta.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Alguien llama a la puerta.":
+        native: "কেউ একজন দরজায় টোকা দিচ্ছে।"
+        bases:
+          "llama": "(দরজায়) টোকা দেওয়া; ডাকা"
+          "a": "বাজা (-টায়)"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+  "es-0008":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Escaparon por la ventana.":
+        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Gritan desde la ventana.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0009":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mesa": "টেবিল" }
+    examples:
+      "Pongo la mesa.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0010":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La silla es incómoda.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La silla es de metal.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-0011":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "libro": "বই" }
+    examples:
+      "Pierdo el libro.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Acabo el libro hoy.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0013":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pan": "পাউরুটি" }
+  "es-0014":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "leche": "দুধ" }
+    examples:
+      "Bebo té con leche.":
+        bases: { "con": "সঙ্গে" }
+  "es-0016":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Conquistan la ciudad.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La ciudad se transforma.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0018":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Es un país montañoso.":
+        bases: { "un": "একটা" }
+      "Es un país pobre.":
+        bases: { "un": "একটা" }
+  "es-0019":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "buenos días": { "native": "সুপ্রভাত" }
+      "Buenos días, profesora.":
+        native: "সুপ্রভাত, দিদিমণি।"
+        bases: { "profesora": "শিক্ষিকা" }
+  "es-0020":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "noche": "রাত" }
+    examples:
+      "buenas noches": { "native": "শুভরাত্রি" }
+      "Empeora por la noche.":
+        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0021":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "año": "বছর" }
+  "es-0025":
+    examples:
+      "Hace mucho calor.":
+        native: "খুব গরম।"
+        bases: { "Hace": "হওয়া (আবহাওয়া); করা", "mucho": "অনেক; বেশি", "calor": "গরম; তাপ" }
+  "es-0030":
+    examples:
+      "Ella vive aquí.":
+        native: "ও এখানে থাকে। (মহিলা)"
+        bases: { "Ella": "ও; সে (মহিলা)" }
+  "es-0031":
+    examples:
+      "El aeropuerto es grande.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0032":
+    examples:
+      "El baño es pequeño.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El dedo es pequeño.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0033":
+    native: "ভালো"
+    examples:
+      "buenas tardes":
+        native: "শুভ অপরাহ্ণ"
+        bases: { "tardes": "দুপুর; বিকেল", "buenas": "ভালো" }
+      "Buenas tardes, profesora.":
+        native: "শুভ অপরাহ্ণ, দিদিমণি।"
+        bases: { "tardes": "দুপুর; বিকেল", "Buenas": "ভালো" }
+  "es-0034":
+    examples:
+      "El aburrimiento es malo.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Los prejuicios son malos.":
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+  "es-0035":
+    examples:
+      "Busco un empleo nuevo.":
+        bases: { "un": "একটা" }
+      "Compro una raqueta nueva.":
+        bases: { "una": "একটা" }

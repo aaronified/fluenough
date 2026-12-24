@@ -1,0 +1,267 @@
+schema: 1
+id: "es-bn-opinions"
+kind: "layer"
+core: "es-opinions"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-2104":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Llegamos a un acuerdo.":
+        bases: { "a": "-কে; (কোথাও) দিকে", "un": "একটা" }
+      "Estoy de acuerdo contigo.":
+        bases: { "de": "-এর, -র" }
+  "es-2105":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hay un desacuerdo entre los amigos.":
+        bases: { "un": "একটা", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+      "No estoy de acuerdo, es un desacuerdo.":
+        bases: { "de": "-এর, -র", "un": "একটা" }
+  "es-2106":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El argumento de la película es triste.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "película": "সিনেমা" }
+  "es-2107":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "No veo la razón de esto.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-2108":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La crítica es muy dura.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Leo una crítica de la película.":
+        bases: { "una": "একটা", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "película": "সিনেমা" }
+  "es-2109":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Los prejuicios son malos.":
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+      "Tiene un prejuicio contra los extranjeros.":
+        bases: { "un": "একটা", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+  "es-2110":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Eso es una mentira.":
+        bases: { "una": "একটা" }
+  "es-2111":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdad": "সত্যি" }
+    examples:
+      "Te digo la verdad.":
+        bases: { "Te": "(তুমি) নিজেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdad": "সত্যি" }
+      "La verdad es que no sé.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdad": "সত্যি", "que": "যে" }
+  "es-2112":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Tengo una idea.":
+        bases: { "una": "একটা" }
+      "Es una buena idea.":
+        bases: { "una": "একটা" }
+  "es-2113":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El sentido de la palabra es claro.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2114":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Con gusto te ayudo.":
+        bases: { "Con": "সঙ্গে", "te": "(তুমি) নিজেকে" }
+  "es-2115":
+    examples:
+      "El jefe elogia al equipo.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)" }
+  "es-2116":
+    examples:
+      "No critico a nadie.":
+        bases: { "a": "-কে; (কোথাও) দিকে" }
+      "Critican la nueva ley.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2117":
+    examples:
+      "Defienden la justicia.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2118":
+    examples:
+      "Opino que es mejor.":
+        bases: { "que": "যে" }
+  "es-2119":
+    examples:
+      "Apoyo la idea.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Apoyamos a nuestro equipo.":
+        bases: { "a": "-কে; (কোথাও) দিকে" }
+  "es-2120":
+    examples:
+      "Rechazo la propuesta.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Rechazan el argumento.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2121":
+    examples:
+      "Reconoce a su amigo.":
+        bases: { "a": "-কে; (কোথাও) দিকে" }
+  "es-2122":
+    examples:
+      "Valoran el trabajo del equipo.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2123":
+    examples:
+      "No juzgo a nadie.":
+        bases: { "a": "-কে; (কোথাও) দিকে" }
+      "Juzgan la película por el título.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "película": "সিনেমা", "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2124":
+    examples:
+      "Argumento mi punto de vista.":
+        bases: { "de": "-এর, -র" }
+      "Argumentan con datos.":
+        bases: { "con": "সঙ্গে" }
+  "es-2125":
+    examples:
+      "Convenzo a mi amigo.":
+        bases: { "a": "-কে; (কোথাও) দিকে" }
+      "Me convence el argumento.":
+        bases: { "Me": "আমাকে; আমার", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2126":
+    examples:
+      "Lo considero un buen amigo.":
+        bases: { "Lo": "ওটা", "un": "একটা" }
+  "es-2127":
+    examples:
+      "Sugiero una pausa.":
+        bases: { "una": "একটা" }
+      "Sugieren ir al cine.":
+        bases: { "al": "-এ; -র দিকে (a + el)" }
+  "es-2128":
+    examples:
+      "Propongo un plan nuevo.":
+        bases: { "un": "একটা" }
+      "Proponen un cambio.":
+        bases: { "un": "একটা" }
+  "es-2129":
+    examples:
+      "Prefiero el té.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Preferimos quedarnos en casa.":
+        bases: { "en": "মধ্যে" }
+  "es-2130":
+    examples:
+      "Dudo de su historia.":
+        bases: { "de": "-এর, -র" }
+      "No dudo de tu palabra.":
+        bases: { "de": "-এর, -র" }
+  "es-2131":
+    examples:
+      "Es una decisión justa.":
+        bases: { "una": "একটা" }
+      "El precio es justo.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2132":
+    examples:
+      "Es una ley injusta.":
+        bases: { "una": "একটা" }
+      "El castigo es injusto.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2133":
+    examples:
+      "Es un esfuerzo inútil.":
+        bases: { "un": "একটা" }
+  "es-2134":
+    examples:
+      "Es el camino correcto.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2135":
+    examples:
+      "La respuesta es equivocada.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2136":
+    examples:
+      "Es una historia verdadera.":
+        bases: { "una": "একটা" }
+      "Es un amigo verdadero.":
+        bases: { "un": "একটা" }
+  "es-2137":
+    examples:
+      "Es una noticia falsa.":
+        bases: { "una": "একটা" }
+  "es-2138":
+    examples:
+      "Estoy seguro de eso.":
+        bases: { "de": "-এর, -র" }
+      "Es una decisión segura.":
+        bases: { "una": "একটা" }
+  "es-2139":
+    examples:
+      "Es probable que llueva.":
+        bases: { "que": "যে" }
+      "Es un resultado probable.":
+        bases: { "un": "একটা", "resultado": "ফল; রেজাল্ট" }
+  "es-2141":
+    examples:
+      "Es una solución posible.":
+        bases: { "una": "একটা" }
+  "es-2142":
+    examples:
+      "Un descanso es necesario.":
+        bases: { "Un": "একটা" }
+  "es-2143":
+    examples:
+      "Es una historia increíble.":
+        bases: { "una": "একটা" }
+  "es-2144":
+    examples:
+      "Es una idea absurda.":
+        bases: { "una": "একটা" }
+  "es-2145":
+    examples:
+      "Es un argumento ridículo.":
+        bases: { "un": "একটা" }
+      "La situación es ridícula.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2146":
+    examples:
+      "La comida es horrible.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "El tiempo es horrible.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2147":
+    examples:
+      "Es un trabajo excelente.":
+        bases: { "un": "একটা" }
+      "La película es excelente.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "película": "সিনেমা" }
+  "es-2148":
+    examples:
+      "Es un razonamiento lógico.":
+        bases: { "un": "একটা" }
+      "Es lógico que estés cansado.":
+        bases: { "que": "যে" }
+  "es-2149":
+    examples:
+      "Es evidente que tienes razón.":
+        bases: { "que": "যে" }
+      "El error es evidente.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2150":
+    examples:
+      "Es un resultado dudoso.":
+        bases: { "un": "একটা", "resultado": "ফল; রেজাল্ট" }
+  "es-2151":
+    examples:
+      "Es cierto que hace frío.":
+        bases: { "que": "যে" }
+      "No es una historia cierta.":
+        bases: { "una": "একটা" }
+  "es-2152":
+    examples:
+      "Estoy convencido de la idea.":
+        bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Estoy convencida de que es así.":
+        bases: { "de": "-এর, -র", "que": "যে" }

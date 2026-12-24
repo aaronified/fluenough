@@ -1,0 +1,192 @@
+schema: 1
+id: "es-hi-addressing"
+kind: "layer"
+core: "es-addressing"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "लोगों को पुकारना: tú, usted और संबोधन"
+description: "tú और usted, señor, señora और señorita जैसे संबोधन, और अपना नाम बताना और किसी से मिलना। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0086":
+    native: "तुम"
+    notes:
+      "n1": "हिंदी के 'तुम' जैसा: दोस्त, बच्चे या हमउम्र के लिए। usted 'आप' जैसा है। बिना निशान के tu यानी 'तुम्हारा'।"
+    examples:
+      "Tú eres mi amigo.":
+        native: "तुम मेरे दोस्त हो।"
+        bases: { "Tú": "तुम" }
+      "¿Tú hablas inglés?":
+        native: "तुम अंग्रेज़ी बोलते हो?"
+        bases: { "Tú": "तुम", "inglés": "अंग्रेज़ी" }
+  "es-0087":
+    native: "आप"
+    notes:
+      "n1": "हिंदी के 'आप' जैसा: अजनबी, बड़े या आदरणीय व्यक्ति के लिए। इसके साथ क्रिया 'वह' वाले रूप में आती है: usted habla (आप बोलते हैं)। छोटे रूप में Ud. या Vd. लिखते हैं।"
+    examples:
+      "Usted es muy amable, señora.":
+        native: "आप बहुत दयालु हैं, मैडम।"
+        bases: { "Usted": "आप", "muy": "बहुत", "amable": "दयालु" }
+      "Perdone, ¿usted es el profesor?":
+        native: "सुनिए, क्या आप टीचर हैं?"
+        bases: { "Perdone": "माफ़ करना", "usted": "आप", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0088":
+    native: "श्रीमान; सर; सज्जन"
+    notes:
+      "n1": "उपनाम से पहले señor यानी 'श्री' (el señor García), और अकेले 'सर', अनजान आदमी को पुकारने के लिए। छोटा रूप Sr. है।"
+    examples:
+      "El señor es médico.":
+        native: "ये सज्जन डॉक्टर हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "señor": "सज्जन", "médico": "डॉक्टर" }
+      "Buenos días, señor.":
+        native: "सुप्रभात, सर।"
+        bases: { "señor": "सर" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "señor": "सज्जन" }
+  "es-0089":
+    native: "श्रीमती; मैडम; महिला"
+    notes:
+      "n1": "उपनाम से पहले señora यानी 'श्रीमती' (la señora Ruiz), और अकेले 'मैडम'। जिस बड़ी महिला को ठीक से न जानते हों, उसके लिए यही विनम्र शब्द है।"
+    examples:
+      "La señora Ruiz vive aquí.":
+        native: "श्रीमती रुइस यहाँ रहती हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "señora": "श्रीमती; मैडम", "Ruiz": "रुइस" }
+      "Buenas tardes, señora.":
+        native: "नमस्कार, मैडम। (दोपहर)"
+        bases: { "tardes": "दोपहर; शाम", "señora": "मैडम" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "señora": "महिला; मैडम" }
+  "es-0090":
+    native: "मिस; युवती"
+    notes:
+      "n1": "उपनाम से पहले señorita यानी 'मिस', और यह जवान लड़की के लिए ही है। आजकल बहुत लोग हर महिला को señora कहते हैं, इसलिए पक्का न हो तो señora कहना बेहतर है।"
+    examples:
+      "La señorita Lee es nueva aquí.":
+        native: "मिस ली यहाँ नई हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "señorita": "मिस", "Lee": "ली" }
+      "Gracias, señorita.":
+        native: "धन्यवाद, मिस।"
+        bases: { "señorita": "मिस" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "señorita": "मिस" }
+  "es-0091":
+    native: "नाम"
+    notes: { "n1": "फ़ॉर्म में nombre पहला नाम है; उपनाम apellido है।" }
+    examples:
+      "Mi nombre es Ana.":
+        native: "मेरा नाम एना है।"
+        bases: { "nombre": "नाम", "Ana": "एना" }
+      "Escribe tu nombre aquí.":
+        native: "अपना नाम यहाँ लिखो।"
+        bases: { "Escribe": "लिखना", "nombre": "नाम" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "nombre": "नाम" }
+  "es-0092":
+    native: "उपनाम; सरनेम"
+    notes:
+      "n1": "बहुत-से स्पेनिश बोलने वालों के दो उपनाम होते हैं: पहले पिता का, फिर माँ का। ज़्यादातर फ़ॉर्म में सिर्फ़ पहला माँगते हैं।"
+    examples:
+      "¿Cuál es tu apellido?":
+        native: "तुम्हारा उपनाम क्या है?"
+        bases: { "apellido": "उपनाम" }
+      "Mi apellido es Martín.":
+        native: "मेरा उपनाम मार्तीन है।"
+        bases: { "apellido": "उपनाम", "Martín": "मार्तीन" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "apellido": "उपनाम" }
+  "es-0093":
+    native: "टीचर (पुरुष)"
+    notes:
+      "n1": "स्त्रीलिंग रूप la profesora है। बहुवचन los profesores में सिर्फ़ पुरुष भी हो सकते हैं, या पुरुष और महिलाएँ दोनों।"
+    examples:
+      "El profesor habla despacio.":
+        native: "टीचर धीरे बोलते हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "profesor": "अध्यापक; टीचर", "despacio": "धीरे-धीरे" }
+      "Hola, profesor.":
+        native: "नमस्ते, सर।"
+        bases: { "profesor": "अध्यापक; टीचर" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "profesor": "अध्यापक; टीचर" }
+  "es-0094":
+    native: "टीचर (महिला)"
+    notes:
+      "n1": "पुल्लिंग रूप el profesor है। महिला टीचर से या उनके बारे में बात करते समय profesora कहिए।"
+    examples:
+      "La profesora es muy simpática.":
+        native: "टीचर बहुत मिलनसार हैं। (महिला)"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "profesora": "टीचर (महिला)", "muy": "बहुत", "simpática": "मिलनसार; दोस्ताना" }
+      "Buenos días, profesora.":
+        native: "सुप्रभात, मैडम। (टीचर से)"
+        bases: { "profesora": "टीचर (महिला)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "profesora": "टीचर (महिला)" }
+  "es-0095":
+    native: "सहपाठी; साथी"
+    notes:
+      "n1": "स्त्रीलिंग रूप la compañera है। क्लास में मतलब सहपाठी, और जोड़ी वाले अभ्यास में साथी।"
+    examples:
+      "Mi compañero de clase es alto.":
+        native: "मेरा सहपाठी लंबा है।"
+        bases: { "compañero": "सहपाठी; साथी", "de": "का", "clase": "कक्षा; क्लास", "alto": "लंबा" }
+      "Ella es mi compañera de trabajo.":
+        native: "वह मेरी सहकर्मी है।"
+        bases: { "compañera": "सहकर्मी", "de": "का", "trabajo": "काम" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "compañero": "सहपाठी; साथी" }
+  "es-0096":
+    native: "मेरा नाम ... है"
+    notes:
+      "n1": "अपना नाम बताने के लिए। किसी का नाम पूछने के लिए ¿cómo te llamas? (तुम्हारा नाम क्या है?) देखिए।"
+    examples:
+      "Me llamo Carmen.":
+        native: "मेरा नाम कारमेन है।"
+        bases: { "Me": "(मैं) ख़ुद को", "llamo": "बुलाना; नाम होना (llamarse)", "Carmen": "कारमेन" }
+      "Hola, me llamo Javier.":
+        native: "नमस्ते, मेरा नाम हावियेर है।"
+        bases: { "me": "(मैं) ख़ुद को", "llamo": "बुलाना; नाम होना (llamarse)", "Javier": "हावियेर" }
+    bases: { "me": "(मैं) ख़ुद को", "llamo": "बुलाना; नाम होना (llamarse)" }
+  "es-0097":
+    native: "तुम्हारा नाम क्या है?"
+    notes:
+      "n1": "दोस्त या बच्चे का नाम पूछने के लिए। अजनबी से ¿Cómo se llama usted? (आपका नाम क्या है?) कहिए।"
+    examples:
+      "Hola, ¿cómo te llamas?":
+        native: "हाय, तुम्हारा नाम क्या है?"
+        bases: { "te": "(तुम) ख़ुद को", "llamas": "बुलाना; नाम होना (llamarse)" }
+      "Perdón, ¿cómo te llamas?":
+        native: "सॉरी, तुम्हारा नाम क्या है?"
+        bases: { "te": "(तुम) ख़ुद को", "llamas": "बुलाना; नाम होना (llamarse)" }
+    bases: { "te": "(तुम) ख़ुद को", "llamas": "बुलाना; नाम होना (llamarse)" }
+  "es-0098":
+    native: "मिलकर ख़ुशी हुई"
+    notes:
+      "n1": "किसी से पहली बार मिलने पर कहते हैं। जवाब igualmente (मुझे भी) है, या फिर से mucho gusto।"
+    examples:
+      "Mucho gusto, señora.":
+        native: "मिलकर ख़ुशी हुई, मैडम।"
+        bases: { "gusto": "ख़ुशी; आनंद" }
+      "Mucho gusto en conocerte.":
+        native: "तुमसे मिलकर ख़ुशी हुई।"
+        bases: { "gusto": "ख़ुशी; आनंद", "en": "में", "conocerte": "(पहली बार) मिलना; जानना" }
+    bases: { "gusto": "ख़ुशी; आनंद" }
+  "es-0099":
+    native: "मिलकर ख़ुशी हुई (पुरुष कहता है)"
+    notes:
+      "n1": "किसी से पहली बार मिलने पर कहते हैं। महिला encantada कहती है। यह बोलने वाले से मिलता है, सामने वाले से नहीं: Encantado de conocerte यानी 'तुमसे मिलकर ख़ुशी हुई'।"
+    examples:
+      "Encantado de conocerte.":
+        native: "तुमसे मिलकर ख़ुशी हुई।"
+        bases: { "Encantado": "प्रसन्न", "de": "से; का", "conocerte": "(पहली बार) मिलना; जानना" }
+      "Encantada, señora Ruiz.":
+        native: "मिलकर ख़ुशी हुई, श्रीमती रुइस। (महिला कहती है)"
+        bases: { "Encantada": "प्रसन्न", "Ruiz": "रुइस" }
+  "es-0100":
+    native: "नमस्कार (दोपहर से शाम तक)"
+    notes:
+      "n1": "दोपहर के खाने से लेकर अँधेरा होने तक कहते हैं। अँधेरा होने के बाद buenas noches कहते हैं, और शुभ रात्रि के लिए भी।"
+    examples:
+      "Buenas tardes, señor.":
+        native: "नमस्कार, सर। (दोपहर)"
+        bases: { "tardes": "दोपहर; शाम" }
+      "Buenas tardes, profesora.":
+        native: "नमस्कार, मैडम। (दोपहर, टीचर से)"
+        bases: { "tardes": "दोपहर; शाम" }
+    bases: { "tardes": "दोपहर; शाम" }
+  "es-0101":
+    native: "'तुम' और 'आप' के दो शब्द"
+    explanation: "tú दोस्त, बच्चे या हमउम्र के लिए है, 'तुम' जैसा। usted बड़े, अजनबी या आदरणीय व्यक्ति के लिए, 'आप' जैसा। usted के साथ क्रिया वही आती है जो 'वह' के साथ।"
+  "es-0102":
+    native: "संबोधन: श्री, श्रीमती और मिस"
+    explanation: "señor, señora और señorita उपनाम से पहले आते हैं, या किसी को पुकारने के लिए अकेले: Buenos días, señor (सुप्रभात, सर)।"

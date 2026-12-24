@@ -1,0 +1,145 @@
+schema: 1
+id: "es-hi-first-words"
+kind: "layer"
+core: "es-first-words"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "पहले शब्द"
+description: "हाँ और नहीं, वाक्य जोड़ने वाले छोटे शब्द, और विदा लेने और माफ़ी माँगने के कुछ शब्द। नमस्ते और धन्यवाद फ़्रेज़बुक में हैं।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0042":
+    native: "हाँ"
+    notes:
+      "n1": "sí सीधा-सादा 'हाँ' है। 'नहीं' वाले सवाल के जवाब में भी यही आता है: ¿No vienes? Sí, vengo (तुम नहीं आ रहे? आ रहा हूँ)।"
+    examples:
+      "Sí, gracias.":
+        native: "हाँ, धन्यवाद।"
+        bases: { "Sí": "हाँ", "gracias": "धन्यवाद" }
+      "Sí, tengo hambre.":
+        native: "हाँ, मुझे भूख लगी है।"
+        bases: { "Sí": "हाँ", "tengo": "पास होना", "hambre": "भूख" }
+  "es-0043":
+    native: "नहीं"
+    notes:
+      "n1": "no हिंदी का 'नहीं' है। क्रिया के साथ यह उससे पहले आता है: No hablo inglés (मैं अंग्रेज़ी नहीं बोलता)।"
+    examples:
+      "No, gracias.":
+        native: "नहीं, धन्यवाद।"
+        bases: { "No": "नहीं", "gracias": "धन्यवाद" }
+      "No hablo inglés.":
+        native: "मैं अंग्रेज़ी नहीं बोलता।"
+        bases: { "No": "नहीं", "hablo": "बोलना", "inglés": "अंग्रेज़ी" }
+  "es-0044":
+    native: "कोई बात नहीं (धन्यवाद के जवाब में)"
+    notes:
+      "n1": "gracias का जवाब। शब्दशः 'कुछ नहीं का'। अजनबी से भी कह सकते हैं और दोस्त से भी।"
+    examples:
+      "Gracias por la comida. De nada.":
+        native: "खाने के लिए धन्यवाद। कोई बात नहीं।"
+        bases: { "Gracias": "शुक्रिया", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)", "comida": "खाना", "De": "का", "nada": "कुछ नहीं" }
+      "De nada, señora.":
+        native: "कोई बात नहीं, मैडम।"
+        bases: { "De": "का", "nada": "कुछ नहीं", "señora": "मैडम" }
+    bases: { "de": "का", "nada": "कुछ नहीं" }
+  "es-0045":
+    native: "माफ़ कीजिए"
+    alt_native: ["क्षमा कीजिए"]
+    notes:
+      "n1": "perdón से किसी का ध्यान खींचते हैं या छोटी-सी ग़लती की माफ़ी माँगते हैं। बड़ी माफ़ी के लिए फ़्रेज़बुक का lo siento है।"
+    examples:
+      "Perdón, ¿dónde está el baño?":
+        native: "सुनिए, बाथरूम कहाँ है?"
+        bases: { "Perdón": "सुनिए", "dónde": "कहाँ", "está": "है", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Perdón por llegar tarde.":
+        native: "देर से आने के लिए माफ़ कीजिए।"
+        bases: { "Perdón": "सॉरी", "por": "के लिए", "llegar": "पहुँचना", "tarde": "देर से" }
+  "es-0046":
+    native: "अलविदा"
+    alt_native: ["बाय"]
+    notes:
+      "n1": "adiós यानी अलविदा। थोड़ी देर की विदाई में hasta luego ज़्यादा चलता है।"
+    examples:
+      "Adiós, hasta mañana.":
+        native: "अलविदा, कल मिलते हैं।"
+        bases: { "Adiós": "अलविदा", "hasta": "तक", "mañana": "कल (आने वाला)" }
+      "Adiós, amigo.":
+        native: "अलविदा, दोस्त।"
+        bases: { "Adiós": "अलविदा", "amigo": "दोस्त" }
+  "es-0047":
+    native: "फिर मिलेंगे"
+    notes: { "n1": "शब्दशः 'बाद तक'। दोस्तों में भी चलता है और क्लास में भी।" }
+    examples:
+      "Hasta luego, Ana.":
+        native: "फिर मिलेंगे, एना।"
+        bases: { "Hasta": "तक", "luego": "बाद में", "Ana": "एना" }
+      "Nos vemos luego.":
+        native: "बाद में मिलते हैं।"
+        bases: { "Nos": "हमें; एक-दूसरे को", "vemos": "देखना", "luego": "बाद में" }
+    bases: { "hasta": "तक", "luego": "बाद में" }
+  "es-0048":
+    native: "और"
+    notes:
+      "n1": "i या hi से शुरू होने वाले शब्द से पहले y बदलकर e हो जाता है, जैसे padre e hijo (पिता और बेटा)। hie- या ie- से पहले y ही रहता है: agua y hielo।"
+    examples:
+      "Pan y leche.":
+        native: "ब्रेड और दूध।"
+        bases: { "Pan": "ब्रेड", "y": "और", "leche": "दूध" }
+      "Tengo un libro y una mesa.":
+        native: "मेरे पास एक किताब और एक मेज़ है।"
+        bases: { "Tengo": "पास होना", "un": "एक", "libro": "किताब", "y": "और", "una": "एक", "mesa": "मेज़" }
+  "es-0049":
+    native: "या"
+    notes:
+      "n1": "o या ho से शुरू होने वाले शब्द से पहले o बदलकर u हो जाता है, जैसे siete u ocho (सात या आठ)। बाक़ी जगह o ही रहता है।"
+    examples:
+      "¿Café o té?":
+        native: "कॉफ़ी या चाय?"
+        bases: { "o": "या" }
+      "¿Hoy o mañana?":
+        native: "आज या कल?"
+        bases: { "Hoy": "आज", "o": "या", "mañana": "कल (आने वाला)" }
+  "es-0050":
+    native: "लेकिन"
+    notes:
+      "n1": "pero दो उलटी बातों को जोड़ता है। peor का मतलब 'और बुरा' है, वह अलग शब्द है। दूसरे उदाहरण का es क्रिया ser (होना) का रूप है।"
+    examples:
+      "Quiero ir, pero no puedo.":
+        native: "मैं जाना चाहता हूँ, लेकिन जा नहीं सकता।"
+        bases: { "ir": "जाना", "pero": "लेकिन", "no": "नहीं", "puedo": "सकना" }
+      "Es caro, pero bueno.":
+        native: "महँगा है, लेकिन अच्छा है।"
+        bases: { "Es": "होना", "caro": "महँगा", "pero": "लेकिन", "bueno": "अच्छा" }
+  "es-0051":
+    native: "यहाँ"
+    notes:
+      "n1": "aquí यानी यहाँ; allí यानी वहाँ, बोलने और सुनने वाले दोनों से दूर।"
+    examples:
+      "Estoy aquí.":
+        native: "मैं यहाँ हूँ।"
+        bases: { "Estoy": "होना (जगह, हालत)", "aquí": "यहाँ" }
+      "Ven aquí, hija.":
+        native: "यहाँ आओ, बेटी।"
+        bases: { "Ven": "आना", "aquí": "यहाँ", "hija": "बेटी" }
+  "es-0052":
+    native: "भी"
+    notes:
+      "n1": "también उस शब्द के बाद आता है जिसके साथ 'भी' जुड़ता है: yo también (मैं भी)। 'भी नहीं' के लिए tampoco है।"
+    examples:
+      "Yo también.":
+        native: "मैं भी।"
+        bases: { "Yo": "मैं", "también": "भी" }
+      "Mi madre también lee.":
+        native: "मेरी माँ भी पढ़ती हैं।"
+        bases: { "Mi": "मेरा", "madre": "माँ", "también": "भी", "lee": "पढ़ना" }
+  "es-0053":
+    native: "बहुत; ज़्यादा"
+    notes:
+      "n1": "mucho का मतलब 'बहुत' या 'ज़्यादा' है और यह अपनी संज्ञा से मिलता है: mucho calor। विशेषण से पहले muy आता है: muy bueno, बहुत अच्छा।"
+    examples:
+      "Hace mucho calor.":
+        native: "बहुत गरमी है।"
+        bases: { "Hace": "होना (मौसम); करना", "mucho": "बहुत; ज़्यादा", "calor": "गरमी" }
+      "Me gusta mucho el café.":
+        native: "मुझे कॉफ़ी बहुत पसंद है।"
+        bases: { "Me": "मुझे; मुझको", "gusta": "पसंद आना", "mucho": "बहुत; ज़्यादा", "el": "(पुल्लिंग का आर्टिकल)" }

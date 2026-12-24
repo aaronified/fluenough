@@ -1,0 +1,269 @@
+schema: 1
+id: "es-hi-about-me-sentences"
+kind: "layer"
+core: "es-about-me-sentences"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: मेरे बारे में"
+description: "अपने बारे में पैंतीस वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0264":
+    notes: { "n1": "कोई कहाँ का है, यह ser बताता है, जैसे soy de Lima।" }
+    native: "मेरा नाम एना है और मैं लीमा से हूँ।"
+    bases: { "nombre": "नाम", "Ana": "एना", "de": "का", "Lima": "लीमा" }
+    confusables:
+      "age": { "why": "edad यानी 'उम्र', 'नाम' नहीं।" }
+      "nationality":
+        why: "nacionalidad यानी राष्ट्रीयता, यह नहीं कि आप किस शहर से हैं।"
+  "es-0265":
+    notes:
+      "n1": "उम्र के साथ tener आता है, ser नहीं: tengo veinte años, शब्दशः 'मेरे पास बीस साल हैं'।"
+    native: "मैं बीस साल का हूँ और पढ़ता हूँ।"
+    bases: { "años": "साल", "estudiante": "छात्र" }
+    confusables:
+      "single": { "why": "soltero यानी 'अविवाहित', 'छात्र' नहीं।" }
+      "young": { "why": "joven यानी जवान; इससे उम्र के साल नहीं पता चलते।" }
+  "es-0266":
+    notes:
+      "n1": "cuál कई में से एक चुनने को पूछता है, जैसे ¿Cuál es tu profesión?"
+    native: "तुम्हारा पेशा क्या है?"
+    bases: { "profesión": "पेशा" }
+    confusables:
+      "language": { "why": "idioma यानी 'भाषा', 'पेशा' नहीं।" }
+      "nationality": { "why": "nacionalidad यानी 'राष्ट्रीयता', 'पेशा' नहीं।" }
+  "es-0267":
+    notes: { "n1": "महीनों के साथ en आता है, बिना आर्टिकल के: en mayo, मई में।" }
+    native: "मेरा जन्मदिन मई में है।"
+    bases: { "cumpleaños": "जन्मदिन", "en": "में", "mayo": "मई" }
+    confusables:
+      "age": { "why": "edad यानी 'उम्र', 'जन्मदिन' नहीं।" }
+      "number": { "why": "número यानी 'नंबर', 'जन्मदिन' नहीं।" }
+  "es-0268":
+    notes:
+      "n1": "बिना निशान का tu यानी 'तुम्हारा', संज्ञा से पहले आता है: tu número; निशान वाला tú यानी 'तुम'।"
+    native: "तुम्हारा फ़ोन नंबर क्या है?"
+    bases: { "número": "संख्या; नंबर", "de": "का", "teléfono": "टेलीफ़ोन; फ़ोन नंबर" }
+    confusables:
+      "address": { "why": "dirección यानी 'पता', 'फ़ोन नंबर' नहीं।" }
+      "email": { "why": "correo यानी 'ईमेल', 'फ़ोन' नहीं।" }
+  "es-0269":
+    notes:
+      "n1": "विशेषण आम तौर पर संज्ञा के बाद आता है और उससे मिलता है: un barrio tranquilo, एक शांत मोहल्ला।"
+    native: "मैं एक शांत मोहल्ले में रहता हूँ।"
+    bases: { "en": "में", "un": "एक", "barrio": "मोहल्ला" }
+    confusables:
+      "address": { "why": "dirección यानी पता, ठीक वही जगह: barrio पूरा इलाक़ा है।" }
+      "city": { "why": "ciudad यानी शहर, barrio से बड़ी जगह।" }
+  "es-0270":
+    notes:
+      "n1": "कोई कैसा है, यानी टिकने वाला गुण, ser बताता है, जैसे es alto और es bajo।"
+    native: "पेद्रो लंबा है, लेकिन लुइस नाटा है।"
+    bases: { "Pedro": "पेद्रो", "Luis": "लुइस" }
+    confusables:
+      "young": { "why": "joven यानी 'जवान', 'लंबा' नहीं।" }
+      "married": { "why": "casado यानी 'शादीशुदा', 'लंबा' नहीं।" }
+  "es-0271":
+    notes:
+      "n1": "शादीशुदा होना एक हालत है, इसलिए estar आता है: está casada, es casada नहीं।"
+    native: "एना शादीशुदा है और उसका पति टीचर है।"
+    bases: { "Ana": "एना", "casada": "शादीशुदा", "marido": "पति", "profesor": "टीचर (पुरुष)" }
+    confusables:
+      "single": { "why": "soltero यानी अविवाहित: शादीशुदा का उलटा।" }
+      "wife": { "why": "esposa यानी पत्नी, किसी पुरुष की जीवनसाथी।" }
+  "es-0272":
+    notes:
+      "n1": "querer के बाद सीधे क्रिया का मूल रूप आता है: quiero estudiar, मैं पढ़ना चाहता हूँ, que नहीं लगता।"
+    native: "मैं डॉक्टरी पढ़ना और अस्पताल में काम करना चाहता हूँ।"
+    bases: { "medicina": "डॉक्टरी; मेडिसिन", "en": "में", "un": "एक" }
+    confusables:
+      "live": { "why": "vivir यानी 'रहना', 'पढ़ना' नहीं।" }
+      "speak": { "why": "hablar यानी 'बोलना', 'पढ़ना' नहीं।" }
+  "es-0273":
+    notes:
+      "n1": "उम्र पूछने में भी tener आता है: cuántos años tienes, शब्दशः 'तुम्हारे पास कितने साल हैं'।"
+    native: "तुम्हारी उम्र कितनी है, एना?"
+    bases: { "Cuántos": "कितने", "años": "साल", "Ana": "एना" }
+    confusables:
+      "age": { "why": "edad यानी उम्र; यह सवाल años से पूछता है।" }
+      "birthday": { "why": "cumpleaños यानी 'जन्मदिन', 'उम्र' नहीं।" }
+  "es-3200":
+    notes:
+      "n1": "-or पर ख़त्म होने वाला पेशा महिला के लिए -a लेता है: profesora, profesor नहीं।"
+    native: "मैं लीमा से हूँ और मेरी बहन टीचर है।"
+    bases: { "de": "का; से", "Lima": "लीमा" }
+    confusables:
+      "nationality": { "why": "nacionalidad यानी राष्ट्रीयता, वह जगह नहीं जहाँ से आप हैं।" }
+      "job": { "why": "profesión यानी 'पेशा', 'टीचर' नहीं।" }
+  "es-3201":
+    notes: { "n1": "la profesora एक ख़ास व्यक्ति है, तुम्हारी दादी की टीचर।" }
+    native: "वे तुम्हारी दादी की टीचर हैं। (महिला)"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+    confusables:
+      "job": { "why": "profesión यानी 'पेशा', 'टीचर' नहीं।" }
+      "family": { "why": "familia यानी 'परिवार', 'टीचर' नहीं।" }
+  "es-3202":
+    notes: { "n1": "शांत होना एक हालत है, इसलिए estar आता है: estás tranquila।" }
+    native: "तुम शांत हो, एना?"
+    bases: { "Ana": "एना" }
+    confusables:
+      "single": { "why": "soltero यानी 'अविवाहित', 'शांत' नहीं।" }
+      "young": { "why": "joven यानी 'जवान', 'शांत' नहीं।" }
+  "es-3203":
+    notes: { "n1": "कोई कहाँ है, इसके लिए estar आता है: está aquí, यहाँ है।" }
+    native: "मेरी दादी यहाँ हैं और मेरी मौसी भी।"
+    confusables:
+      "grandfather": { "why": "abuelo यानी 'दादा', 'दादी' नहीं।" }
+      "uncle": { "why": "tío यानी 'चाचा', 'मौसी' नहीं।" }
+  "es-3204":
+    notes:
+      "n1": "hijos यानी बच्चे, बेटे-बेटियाँ सब: tener dos hijos, दो बच्चे होना।"
+    native: "पेद्रो के दो बच्चे और तीन भतीजे हैं।"
+    bases: { "Pedro": "पेद्रो" }
+    confusables:
+      "brother": { "why": "hermano यानी 'भाई', 'बच्चा' नहीं।" }
+      "grandson": { "why": "nieto यानी 'पोता', 'भतीजा' नहीं।" }
+  "es-3205":
+    notes:
+      "n1": "'नहीं' वाले tener के बाद संज्ञा बिना आर्टिकल के आती है: no tiene hijos, उसके बच्चे नहीं हैं।"
+    native: "मेरी मौसी के बच्चे नहीं हैं, मैडम।"
+    confusables:
+      "uncle": { "why": "tío यानी 'चाचा', 'मौसी' नहीं।" }
+      "daughter": { "why": "hija यानी बेटी, कोई भी बच्चा नहीं।" }
+  "es-3206":
+    notes:
+      "n1": "hermanos यानी भाई, या भाई-बहन दोनों, इसलिए tres hermanos में बहनें भी हो सकती हैं।"
+    native: "मेरी माँ के तीन भाई और दो बेटियाँ हैं।"
+    confusables:
+      "sister": { "why": "hermana यानी 'बहन', 'भाई' नहीं।" }
+      "aunt": { "why": "tía यानी 'मौसी', 'माँ' नहीं।" }
+  "es-3207":
+    notes:
+      "n1": "कर्ता वाला सर्वनाम अक्सर छोड़ देते हैं, क्योंकि क्रिया का अंत बता देता है कि कौन: no comen aquí, वे यहाँ नहीं खाते।"
+    native: "वे यहाँ नहीं खाते।"
+    confusables:
+      "we": { "why": "nosotros यानी 'हम', 'वे' नहीं।" }
+      "you-formal": { "why": "usted यानी 'आप', 'वे' नहीं।" }
+  "es-3208":
+    notes: { "n1": "क्रिया से पहले nadie आए तो no नहीं लगता: nadie come aquí।" }
+    native: "यहाँ कोई नहीं खाता, मैडम।"
+    confusables:
+      "someone": { "why": "alguien यानी 'कोई', nadie का उलटा।" }
+      "everyone": { "why": "todos यानी 'सब लोग', 'कोई नहीं' नहीं।" }
+  "es-3209":
+    notes:
+      "n1": "निशान वाला tú यानी 'तुम'; बिना निशान का tu यानी 'तुम्हारा': tu madre, तुम्हारी माँ।"
+    native: "तुम भी बहुत खाते हो।"
+    confusables:
+      "speak": { "why": "hablar यानी 'बोलना', 'खाना' नहीं।" }
+      "food": { "why": "la comida यानी खाने की चीज़, संज्ञा, खाने की क्रिया नहीं।" }
+  "es-3210":
+    notes:
+      "n1": "स्पेनिश में कर्ता वाला सर्वनाम आम तौर पर छोड़ देते हैं, hablo से ही 'मैं' पता चलता है, इसलिए yo ज़ोर देता है।"
+    native: "मैं यहाँ बहुत बोलता हूँ, सर।"
+    confusables:
+      "language": { "why": "idioma यानी भाषा, बोलना नहीं।" }
+      "eat": { "why": "comer यानी 'खाना खाना', 'बोलना' नहीं।" }
+  "es-3211":
+    notes:
+      "n1": "किस बारे में बात है, इसके लिए hablar के साथ de आता है: habla de su familia, अपने परिवार के बारे में बात करता है।"
+    native: "पेद्रो अपने परिवार और भतीजों के बारे में बहुत बात करता है।"
+    bases: { "Pedro": "पेद्रो", "de": "के बारे में; का" }
+    confusables:
+      "father": { "why": "padre यानी 'पिता', 'परिवार' नहीं।" }
+      "cousin": { "why": "primo यानी 'कज़िन', 'भतीजा' नहीं।" }
+  "es-3212":
+    notes:
+      "n1": "क्रिया के बाद mucho कभी नहीं बदलता: habla mucho, बहुत बोलती है।"
+    native: "मेरी बहन बहुत बोलती है।"
+    confusables:
+      "brother": { "why": "hermano यानी 'भाई', 'बहन' नहीं।" }
+      "language": { "why": "idioma यानी भाषा, बोलना नहीं।" }
+  "es-3213":
+    notes:
+      "n1": "usted के साथ क्रिया 'वह' वाले रूप में आती है, trabaja, चाहे मतलब 'आप' हो।"
+    native: "आप मोहल्ले में काम करते हैं, सर।"
+    bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "job": { "why": "profesión यानी पेशा, संज्ञा, काम करने की क्रिया नहीं।" }
+      "address": { "why": "dirección यानी 'पता', 'मोहल्ला' नहीं।" }
+  "es-3214":
+    notes:
+      "n1": "सवाल में अक्सर क्रिया कर्ता से पहले आती है: dónde trabaja tu esposo, तुम्हारे पति कहाँ काम करते हैं।"
+    native: "तुम्हारे पति कहाँ काम करते हैं?"
+    confusables:
+      "who": { "why": "quién यानी 'कौन', 'कहाँ' नहीं।" }
+      "when": { "why": "cuándo यानी 'कब', 'कहाँ' नहीं।" }
+  "es-3215":
+    notes:
+      "n1": "क्रिया के बाद mucho यानी 'बहुत', और यह कभी नहीं बदलता: trabaja mucho।"
+    native: "मेरे पति बहुत काम करते हैं।"
+    confusables:
+      "wife": { "why": "esposa यानी 'पत्नी', 'पति' नहीं।" }
+      "job": { "why": "profesión यानी पेशा, काम करने की क्रिया नहीं।" }
+  "es-3216":
+    notes: { "n1": "en el दो शब्द ही रहते हैं, जबकि a और el मिलकर al बनते हैं।" }
+    native: "मेरी पत्नी मोहल्ले में बहुत पढ़ती है।"
+    bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "husband": { "why": "esposo यानी 'पति', 'पत्नी' नहीं।" }
+      "address": { "why": "dirección यानी 'पता', 'मोहल्ला' नहीं।" }
+  "es-3217":
+    notes: { "n1": "aquí यानी यहाँ, बोलने वाले के पास; allí यानी वहाँ, दूर।" }
+    native: "लुइस यहाँ बहुत पढ़ता है।"
+    bases: { "Luis": "लुइस" }
+    confusables:
+      "work": { "why": "trabajar यानी 'काम करना', 'पढ़ना' नहीं।" }
+      "language": { "why": "idioma यानी भाषा, पढ़ाई नहीं।" }
+  "es-3218":
+    notes:
+      "n1": "también आम तौर पर उस टुकड़े के बाद आता है जिससे 'भी' जुड़ता है: aquí también।"
+    native: "क्या तुम यहाँ भी बहुत पढ़ते हो?"
+    confusables:
+      "work": { "why": "trabajar यानी 'काम करना', 'पढ़ना' नहीं।" }
+      "speak": { "why": "hablar यानी 'बोलना', 'पढ़ना' नहीं।" }
+  "es-3219":
+    notes:
+      "n1": "ir अनियमित है, इसलिए 'वह' वाला रूप va है: mi hermano va, मेरा भाई जाता है।"
+    native: "मेरा भाई यहाँ जाता है।"
+    confusables:
+      "sister": { "why": "hermana यानी 'बहन', 'भाई' नहीं।" }
+      "eat": { "why": "comer यानी 'खाना खाना', 'जाना' नहीं।" }
+  "es-3220":
+    notes:
+      "n1": "vas से ही 'तुम' पता चलता है, इसलिए क्रिया के बाद tú ज़रूरी नहीं, यहाँ सिर्फ़ ज़ोर देता है।"
+    native: "तुम यहाँ जाती हो, एना?"
+    bases: { "Ana": "एना" }
+    confusables:
+      "who": { "why": "quién यानी 'कौन', 'यहाँ' नहीं।" }
+      "how": { "why": "cómo यानी 'कैसे', 'यहाँ' नहीं।" }
+  "es-3221":
+    notes:
+      "n1": "a और el मिलकर al बनते हैं, पर la से पहले a वैसा ही रहता है: va a la calle, सड़क पर जाती है।"
+    native: "वह सड़क पर जाती है।"
+    bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "he": { "why": "él पुरुष के लिए 'वह' है, महिला के लिए नहीं।" }
+      "food": { "why": "la comida यानी 'खाना', 'सड़क' नहीं।" }
+  "es-3222":
+    notes: { "n1": "जगह से पहले vivir के साथ en आता है: vivo en Lima।" }
+    native: "मैं लीमा में रहता हूँ और मेरी बेटी यहाँ रहती है।"
+    bases: { "vivo": "रहना", "en": "में", "Lima": "लीमा", "vive": "रहना" }
+    confusables:
+      "nationality": { "why": "nacionalidad यानी राष्ट्रीयता, रहने की जगह नहीं।" }
+      "neighbourhood": { "why": "barrio यानी 'मोहल्ला', 'शहर' नहीं।" }
+  "es-3223":
+    notes:
+      "n1": "vives से ही 'तुम' पता चलता है, इसलिए क्रिया के बाद tú सिर्फ़ ज़ोर देता है।"
+    native: "तुम कहाँ रहते हो, लुइस?"
+    bases: { "vives": "रहना", "Luis": "लुइस" }
+    confusables:
+      "when": { "why": "cuándo यानी 'कब', 'कहाँ' नहीं।" }
+      "address": { "why": "dirección यानी पता; 'कहाँ रहते हो' में क्रिया vivir है।" }
+  "es-3224":
+    notes:
+      "n1": "कोई अभी कैसा है, यानी हालत, estar बताता है: estoy tranquilo, मैं यहाँ शांत हूँ।"
+    native: "मैं यहाँ शांत हूँ।"
+    confusables:
+      "single": { "why": "soltero यानी 'अविवाहित', 'शांत' नहीं।" }
+      "tall": { "why": "alto यानी 'लंबा', 'शांत' नहीं।" }

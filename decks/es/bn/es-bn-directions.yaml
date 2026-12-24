@@ -1,0 +1,128 @@
+schema: 1
+id: "es-bn-directions"
+kind: "layer"
+core: "es-directions"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0706":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hay una tienda en la esquina.":
+        bases: { "Hay": "থাকা (আছে)", "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La esquina está aquí.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0707":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El semáforo está lejos.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El semáforo está cerca.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0708":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El puente es grande.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Cruzamos el puente.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0709":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hay un cruce aquí.":
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা" }
+      "El cruce está en la calle grande.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0710":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Tengo un mapa.":
+        bases: { "un": "একটা" }
+      "El mapa es grande.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0711":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El norte está lejos.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Vivo en el norte de la ciudad.":
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0712":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El sur está cerca.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Vivo en el sur.":
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0713":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El oeste está lejos.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Vivo en el oeste.":
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0714":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El puente está a la derecha.":
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "a": "-কে; (কোথাও) দিকে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+      "Giro a la derecha.":
+        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0715":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El mercado está a la izquierda.":
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "a": "-কে; (কোথাও) দিকে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+      "Giramos a la izquierda.":
+        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0717":
+    examples:
+      "El semáforo está cerca de la esquina.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La estación está cerca.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0718":
+    examples:
+      "El puente está lejos.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El aeropuerto está lejos.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0719":
+    examples:
+      "El mercado está entre dos calles.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "La esquina está entre dos calles.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0720":
+    examples:
+      "Giro a la derecha en el cruce.":
+        bases:
+          "a": "-কে; (কোথাও) দিকে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+      "Giramos a la izquierda.":
+        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0721":
+    examples:
+      "Cruzo la calle.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Cruzamos el puente.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0722":
+    examples:
+      "Seguimos la calle.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0723":
+    examples:
+      "Encuentro el mapa.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "¿Encuentras la estación?":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }

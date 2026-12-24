@@ -1,0 +1,242 @@
+schema: 1
+id: "es-bn-pronouns"
+kind: "layer"
+core: "es-pronouns"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সর্বনাম আর মানুষের শব্দ"
+description: "সর্বনাম yo, él, ella আর তাদের বহুবচন, 'এটা' আর 'ওটা', mi, tu আর su, আর la persona আর el chico-র মতো মানুষের শব্দ। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0119":
+    native: "আমি"
+    notes:
+      "n1": "yo বড় হাতের অক্ষরে লেখে শুধু বাক্যের শুরুতে। স্প্যানিশে প্রায়ই বাদ যায়, কারণ ক্রিয়ার শেষটাই বলে দেয় কে: Soy de Lima (আমি লিমার)।"
+    examples:
+      "Yo soy de Lima.":
+        native: "আমি লিমার।"
+        bases: { "Yo": "আমি", "de": "থেকে", "Lima": "লিমা" }
+      "Yo hablo un poco de inglés.":
+        native: "আমি একটু ইংরেজি বলি।"
+        bases: { "Yo": "আমি", "un": "একটা", "poco": "একটু; কম", "de": "-এর, -র", "inglés": "ইংরেজি" }
+  "es-0120":
+    native: "ও; সে (পুরুষ)"
+    notes:
+      "n1": "চিহ্ন দিয়ে él মানে 'ও' (পুরুষ)। চিহ্ন ছাড়া el হলো আর্টিকেল, যেমন el libro (বইটা)।"
+    examples:
+      "Él es mi tío.":
+        native: "উনি আমার কাকা।"
+        bases: { "Él": "ও; সে (পুরুষ)", "tío": "কাকা; মামা" }
+      "Él habla español.":
+        native: "ও স্প্যানিশ বলে। (পুরুষ)"
+        bases: { "Él": "ও; সে (পুরুষ)", "español": "স্প্যানিশ" }
+  "es-0121":
+    native: "ও; সে (মহিলা)"
+    notes:
+      "n1": "ella মানে 'ও' (মহিলা)। বহুবচন ellas (ওরা, সবাই মহিলা)-র আলাদা কার্ড আছে।"
+    examples:
+      "Ella es mi prima.":
+        native: "ও আমার কাজিন। (মহিলা)"
+        bases: { "Ella": "ও; সে (মহিলা)", "prima": "কাজিন (মেয়ে)" }
+      "Ella vive aquí.":
+        native: "ও এখানে থাকে। (মহিলা)"
+        bases: { "Ella": "ও; সে (মহিলা)" }
+  "es-0122":
+    native: "আমরা (পুরুষ, বা পুরুষ আর মহিলা)"
+    notes:
+      "n1": "শুধু মহিলাদের দলের জন্য nosotras। স্প্যানিশে প্রায়ই বাদ যায়: Vivimos aquí (আমরা এখানে থাকি)।"
+    examples:
+      "Nosotros vivimos aquí.":
+        native: "আমরা এখানে থাকি।"
+        bases: { "Nosotros": "আমরা" }
+      "Nosotros somos amigos.":
+        native: "আমরা বন্ধু।"
+        bases: { "Nosotros": "আমরা" }
+  "es-0123":
+    native: "আমরা (সবাই মহিলা)"
+    notes: { "n1": "nosotros-এর স্ত্রীলিঙ্গ রূপ। দলের সবাই মহিলা হলে বলুন।" }
+    examples:
+      "Nosotras somos estudiantes.":
+        native: "আমরা ছাত্রী।"
+        bases: { "Nosotras": "আমরা (মহিলা)", "estudiantes": "ছাত্র; ছাত্রী" }
+      "Nosotras hablamos mucho.":
+        native: "আমরা অনেক কথা বলি। (মহিলা)"
+        bases: { "Nosotras": "আমরা (মহিলা)" }
+  "es-0124":
+    native: "ওরা (পুরুষ, বা পুরুষ আর মহিলা)"
+    notes: { "n1": "শুধু মহিলাদের দলের জন্য ellas। মেশানো দলের জন্যও ellos।" }
+    examples:
+      "Ellos comen en casa.":
+        native: "ওরা বাড়িতে খায়।"
+        bases: { "Ellos": "ওরা", "en": "-এ, -তে" }
+      "Ellos son mis amigos.":
+        native: "ওরা আমার বন্ধু।"
+        bases: { "Ellos": "ওরা" }
+  "es-0125":
+    native: "ওরা (সবাই মহিলা)"
+    notes: { "n1": "ellos-এর স্ত্রীলিঙ্গ বহুবচন। সবাই মহিলা হলে তবেই বলুন।" }
+    examples:
+      "Ellas son mis hermanas.":
+        native: "ওরা আমার বোন।"
+        bases: { "Ellas": "ওরা (মহিলা)", "hermanas": "বোন" }
+      "Ellas viven en la ciudad.":
+        native: "ওরা শহরে থাকে। (মহিলা)"
+        bases: { "Ellas": "ওরা (মহিলা)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0126":
+    native: "আপনারা"
+    notes:
+      "n1": "usted-এর বহুবচন, একজনের বেশি হলে। লাতিন আমেরিকায় 'তোমরা' আর 'আপনারা' দুটোই এটা; স্পেনে 'তোমরা' হলো vosotros।"
+    examples:
+      "Ustedes son muy amables.":
+        native: "আপনারা খুব ভালো মানুষ।"
+        bases: { "Ustedes": "আপনারা", "muy": "খুব", "amables": "দয়ালু" }
+      "¿Ustedes hablan inglés?":
+        native: "আপনারা কি ইংরেজি বলেন?"
+        bases: { "Ustedes": "আপনারা", "inglés": "ইংরেজি" }
+  "es-0127":
+    native: "এটা"
+    notes:
+      "n1": "যে বলছে তার কাছের জিনিসের জন্য, পরে বিশেষ্য না থাকলে: Esto es un libro (এটা একটা বই)।"
+    examples:
+      "Esto es un libro.":
+        native: "এটা একটা বই।"
+        bases: { "Esto": "এটা", "un": "একটা" }
+      "Esto es muy bueno.":
+        native: "এটা খুব ভালো।"
+        bases: { "Esto": "এটা", "muy": "খুব" }
+  "es-0128":
+    native: "ওটা"
+    notes:
+      "n1": "যে বলছে তার থেকে দূরের জিনিস বা আগে বলা কথার জন্য: Eso es cierto (কথাটা সত্যি)।"
+    examples:
+      "Eso es cierto.":
+        native: "কথাটা সত্যি।"
+        bases: { "Eso": "ওটা", "cierto": "সত্যি" }
+      "¿Eso es tu libro?":
+        native: "ওটা কি তোমার বই?"
+        bases: { "Eso": "ওটা" }
+  "es-0129":
+    native: "আমার"
+    notes:
+      "n1": "mi মানে 'আমার'। বহুবচন mis। এতে চিহ্ন বসে না: mi casa (আমার বাড়ি)। চিহ্ন দেওয়া mí আলাদা শব্দ: para mí (আমার জন্য)।"
+    examples:
+      "Mi casa es grande.":
+        native: "আমার বাড়িটা বড়।"
+        bases: { "Mi": "আমার" }
+      "Mis amigos viven aquí.":
+        native: "আমার বন্ধুরা এখানে থাকে।"
+        bases: { "Mis": "আমার" }
+  "es-0130":
+    native: "তোমার"
+    notes:
+      "n1": "চিহ্ন ছাড়া tu মানে 'তোমার', যেমন tu nombre (তোমার নাম)। চিহ্ন দিয়ে tú মানে 'তুমি'।"
+    examples:
+      "Tu casa es bonita.":
+        native: "তোমার বাড়িটা সুন্দর।"
+        bases: { "Tu": "তোমার", "bonita": "সুন্দর" }
+      "¿Dónde está tu libro?":
+        native: "তোমার বইটা কোথায়?"
+        bases: { "tu": "তোমার" }
+  "es-0131":
+    native: "ওর; আপনার; ওদের"
+    notes:
+      "n1": "su মানে 'ওর', 'আপনার' বা 'ওদের', তাই কথা থেকে বুঝতে হয়: su casa ওর বাড়িও হতে পারে, ওদেরও।"
+    examples:
+      "Su casa es grande.":
+        native: "ওর বাড়িটা বড়।"
+        bases: { "Su": "ওর" }
+      "Ellos hablan con su madre.":
+        native: "ওরা ওদের মায়ের সঙ্গে কথা বলছে।"
+        bases: { "con": "সঙ্গে", "su": "ওদের", "madre": "মা" }
+  "es-0132":
+    native: "কেউ; যে কেউ"
+    notes: { "n1": "alguien মানে 'কেউ'। উলটো nadie (কেউ না)। এর বহুবচন নেই।" }
+    examples:
+      "Alguien llama a la puerta.":
+        native: "কেউ একজন দরজায় টোকা দিচ্ছে।"
+        bases:
+          "Alguien": "কেউ একজন"
+          "llama": "(দরজায়) টোকা দেওয়া; ডাকা"
+          "a": "বাজা (-টায়)"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+      "¿Hay alguien aquí?":
+        native: "এখানে কেউ আছেন?"
+        bases: { "Hay": "থাকা (আছে)", "alguien": "কেউ" }
+  "es-0133":
+    native: "কেউ না"
+    notes:
+      "n1": "nadie ক্রিয়ার আগে বসতে পারে: Nadie llama। ক্রিয়ার পরে বসলে no লাগে: No llama nadie (কেউ ডাকে না)।"
+    examples:
+      "Nadie está en casa.":
+        native: "বাড়িতে কেউ নেই।"
+        bases: { "Nadie": "কেউ না", "en": "-এ, -তে" }
+      "No veo a nadie.":
+        native: "আমি কাউকে দেখতে পাচ্ছি না।"
+        bases: { "veo": "দেখা", "a": "-কে; (কোথাও) দিকে", "nadie": "কেউ না; কেউ" }
+  "es-0134":
+    native: "সবাই"
+    notes:
+      "n1": "todos পুংলিঙ্গ বহুবচন; স্ত্রীলিঙ্গ todas (সবাই মহিলা)। todos los días মানে রোজ।"
+    examples:
+      "Todos están en la mesa.":
+        native: "সবাই টেবিলে বসে আছে।"
+        bases: { "Todos": "সবাই", "en": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Todos los días como pan.":
+        native: "আমি রোজ পাউরুটি খাই।"
+        bases: { "Todos": "প্রতি", "los": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0135":
+    native: "লোক; মানুষ"
+    notes:
+      "n1": "বহুবচন las personas। persona মানে যে কোনও মানুষ। ছেলে বা মেয়ের জন্য chico আর chica দেখুন।"
+    examples:
+      "La persona en la puerta es mi amiga.":
+        native: "দরজায় যে আছে সে আমার বন্ধু।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "persona": "লোক; মানুষ", "en": "-এ, -তে" }
+      "Hay muchas personas aquí.":
+        native: "এখানে অনেক লোক।"
+        bases: { "Hay": "থাকা (আছে)", "personas": "লোক; মানুষ" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "persona": "লোক; মানুষ" }
+  "es-0136":
+    native: "ছেলে"
+    notes:
+      "n1": "স্ত্রীলিঙ্গ la chica (মেয়ে)। বন্ধুদের মধ্যে পুরুষকেও chico বলে: ¡Hola, chico! (হাই, ভাই!)।"
+    examples:
+      "El chico juega en el parque.":
+        native: "ছেলেটা পার্কে খেলে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "chico": "ছেলে", "juega": "খেলা", "en": "মধ্যে" }
+      "El chico es muy simpático.":
+        native: "ছেলেটা খুব মিশুকে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "chico": "ছেলে", "muy": "খুব", "simpático": "মিশুকে; বন্ধুসুলভ" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "chico": "ছেলে" }
+  "es-0137":
+    native: "মেয়ে"
+    notes:
+      "n1": "বহুবচন las chicas। chica মানে তরুণীও, আর বন্ধুদের মধ্যেও চলে: ¡Hola, chica! (হাই রে!)।"
+    examples:
+      "La chica habla con la profesora.":
+        native: "মেয়েটা শিক্ষিকার সঙ্গে কথা বলছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "chica": "মেয়ে", "con": "সঙ্গে" }
+      "Las chicas son amigas.":
+        native: "মেয়েরা বন্ধু।"
+        bases: { "Las": "(স্ত্রীলিঙ্গের আর্টিকেল)", "chicas": "মেয়ে" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "chica": "মেয়ে" }
+  "es-0138":
+    native: "ছোট বাচ্চা"
+    notes: { "n1": "বহুবচন los bebés। ছেলে হোক বা মেয়ে, শব্দ একই।" }
+    examples:
+      "El bebé duerme.":
+        native: "বাচ্চাটা ঘুমোচ্ছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "bebé": "ছোট বাচ্চা", "duerme": "ঘুমোনো" }
+      "Ella es la madre del bebé.":
+        native: "উনি বাচ্চাটার মা।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "madre": "মা", "del": "-এর, -র (de + el)", "bebé": "ছোট বাচ্চা" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "bebé": "ছোট বাচ্চা" }
+  "es-0139":
+    native: "কর্তা সর্বনাম: আমি, ও, আমরা, ওরা, আপনারা"
+    explanation: "স্প্যানিশে এগুলো প্রায়ই বাদ যায়, কারণ ক্রিয়ার শেষটাই বলে দেয় কে। একসঙ্গে শিখুন: প্রতিটার একটা শব্দ, আর বহুবচনে পুরুষ আর মহিলার আলাদা শব্দ।"
+  "es-0140":
+    native: "এটা আর ওটা"
+    explanation: "esto কাছের জিনিসের জন্য, eso দূরের জিনিস বা আগে বলা কথার জন্য।"
+  "es-0141":
+    native: "আমার, তোমার, ওর আর ওদের"
+    explanation: "এগুলো বিশেষ্যের আগে বসে আর তার বচনের সঙ্গে মেলে: mi আর mis, tu আর tus, su আর sus। su মানে 'ওর', 'আপনার' বা 'ওদের' হতে পারে।"

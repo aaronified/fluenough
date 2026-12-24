@@ -1,0 +1,230 @@
+schema: 1
+id: "es-bn-numbers-1-20"
+kind: "layer"
+core: "es-numbers-1-20"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "0 থেকে 20 সংখ্যা"
+description: "শূন্য থেকে কুড়ি, প্রতিটা সংখ্যা কীভাবে বলে আর লেখে, আর এক থেকে দশের একটা সেট। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0204":
+    native: "শূন্য; জিরো"
+    notes: { "n1": "cero মানে শূন্য। একটাই শব্দে লেখে।" }
+    examples:
+      "El resultado es cero.":
+        native: "ফল শূন্য।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "resultado": "ফল; রেজাল্ট", "cero": "শূন্য; জিরো" }
+      "Cero es un número.":
+        native: "শূন্য একটা সংখ্যা।"
+        bases: { "Cero": "শূন্য; জিরো", "un": "একটা", "número": "সংখ্যা; নম্বর" }
+  "es-0205":
+    native: "এক"
+    notes:
+      "n1": "পুংলিঙ্গ বিশেষ্যের আগে uno হয় un (un libro), আর স্ত্রীলিঙ্গের আগে una (una casa)।"
+    examples:
+      "Uno más uno son dos.":
+        native: "এক আর এক দুই।"
+        bases: { "Uno": "এক", "más": "যোগ; আর" }
+      "Tengo solo uno.":
+        native: "আমার শুধু একটা আছে।"
+        bases: { "solo": "শুধু", "uno": "এক" }
+  "es-0206":
+    native: "দুই"
+    notes: { "n1": "dos মানে দুই। লিঙ্গ বদলালেও এটা বদলায় না।" }
+    examples:
+      "Dos y dos son cuatro.":
+        native: "দুই আর দুই চার।"
+        bases: { "Dos": "দুই" }
+      "Tengo dos hermanos.":
+        native: "আমার দুই ভাই।"
+        bases: { "dos": "দুই", "hermanos": "ভাই" }
+  "es-0207":
+    native: "তিন"
+    notes: { "n1": "tres মানে তিন। লিঙ্গ বদলালেও এটা বদলায় না।" }
+    examples:
+      "Mi hijo tiene tres años.":
+        native: "আমার ছেলের বয়স তিন বছর।"
+        bases: { "hijo": "ছেলে", "tres": "তিন", "años": "বছর" }
+      "Tres es un número impar.":
+        native: "তিন একটা বিজোড় সংখ্যা।"
+        bases: { "Tres": "তিন", "un": "একটা", "número": "সংখ্যা; নম্বর", "impar": "বিজোড়" }
+  "es-0208":
+    native: "চার"
+    notes: { "n1": "cuatro মানে চার। লিঙ্গ বদলালেও এটা বদলায় না।" }
+    examples:
+      "Dos y dos son cuatro.":
+        native: "দুই আর দুই চার।"
+        bases: { "cuatro": "চার" }
+      "Hay cuatro sillas en la cocina.":
+        native: "রান্নাঘরে চারটে চেয়ার আছে।"
+        bases: { "Hay": "থাকা (আছে)", "cuatro": "চার", "sillas": "চেয়ার", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0209":
+    native: "পাঁচ"
+    notes:
+      "n1": "cinco মানে পাঁচ। c দিয়ে লেখে; স্পেনে এর c দাঁতের মাঝে জিভ রেখে বলে, লাতিন আমেরিকায় 'স'-এর মতো।"
+    examples:
+      "Son cinco minutos.":
+        native: "পাঁচ মিনিট।"
+        bases: { "cinco": "পাঁচ", "minutos": "মিনিট" }
+      "Mi sobrina tiene cinco años.":
+        native: "আমার ভাইঝির বয়স পাঁচ বছর।"
+        bases: { "sobrina": "ভাইঝি; ভাগ্নি", "cinco": "পাঁচ", "años": "বছর" }
+  "es-0210":
+    native: "ছয়"
+    notes: { "n1": "seis মানে ছয়। এর s ইংরেজি 's'-এর মতো, বাংলার 'শ' নয়।" }
+    examples:
+      "Hay seis personas en la mesa.":
+        native: "টেবিলে ছজন আছে।"
+        bases: { "Hay": "থাকা (আছে)", "seis": "ছয়", "personas": "লোক; মানুষ", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mesa": "টেবিল" }
+      "Seis más cuatro son diez.":
+        native: "ছয় আর চার দশ।"
+        bases: { "Seis": "ছয়", "más": "যোগ; আর" }
+  "es-0211":
+    native: "সাত"
+    notes: { "n1": "siete মানে 'সাত'।" }
+    examples:
+      "La semana tiene siete días.":
+        native: "সপ্তাহে সাত দিন।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "siete": "সাত", "días": "দিন" }
+      "Mi hija tiene siete años.":
+        native: "আমার মেয়ের বয়স সাত বছর।"
+        bases: { "hija": "মেয়ে", "siete": "সাত", "años": "বছর" }
+  "es-0212":
+    native: "আট"
+    notes: { "n1": "ocho মানে 'আট'।" }
+    examples:
+      "Son las ocho de la mañana.":
+        native: "সকাল আটটা বাজে।"
+        bases:
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "ocho": "আট"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+      "Ocho más dos son diez.":
+        native: "আট আর দুই দশ।"
+        bases: { "Ocho": "আট", "más": "যোগ; আর" }
+  "es-0213":
+    native: "নয়"
+    notes: { "n1": "nueve মানে 'নয়'।" }
+    examples:
+      "Nueve menos cuatro son cinco.":
+        native: "নয় থেকে চার বাদ দিলে পাঁচ।"
+        bases: { "Nueve": "নয়", "menos": "বিয়োগ; কম" }
+      "Mi hermano tiene nueve años.":
+        native: "আমার ভাইয়ের বয়স নয় বছর।"
+        bases: { "hermano": "ভাই", "nueve": "নয়", "años": "বছর" }
+  "es-0214":
+    native: "দশ"
+    notes: { "n1": "diez মানে 'দশ'।" }
+    examples:
+      "Diez es un número redondo.":
+        native: "দশ একটা গোটা সংখ্যা।"
+        bases: { "Diez": "দশ", "un": "একটা", "número": "সংখ্যা; নম্বর", "redondo": "গোল" }
+      "Mi hijo tiene diez años.":
+        native: "আমার ছেলের বয়স দশ বছর।"
+        bases: { "hijo": "ছেলে", "diez": "দশ", "años": "বছর" }
+  "es-0215":
+    native: "এগারো"
+    notes: { "n1": "once মানে 'এগারো'।" }
+    examples:
+      "Once jugadores forman un equipo de fútbol.":
+        native: "এগারোজন খেলোয়াড় নিয়ে একটা ফুটবল দল হয়।"
+        bases: { "Once": "এগারো", "jugadores": "খেলোয়াড়", "forman": "তৈরি করা; গড়া", "un": "একটা", "equipo": "দল; টিম", "de": "-এর, -র", "fútbol": "ফুটবল" }
+      "Mi sobrino tiene once años.":
+        native: "আমার ভাইপোর বয়স এগারো বছর।"
+        bases: { "sobrino": "ভাইপো; ভাগ্নে", "once": "এগারো", "años": "বছর" }
+  "es-0216":
+    native: "বারো"
+    notes: { "n1": "doce মানে 'বারো'।" }
+    examples:
+      "Un año tiene doce meses.":
+        native: "এক বছরে বারো মাস।"
+        bases: { "Un": "একটা", "año": "বছর", "doce": "বারো", "meses": "মাস" }
+      "Doce menos ocho son cuatro.":
+        native: "বারো থেকে আট বাদ দিলে চার।"
+        bases: { "Doce": "বারো", "menos": "বিয়োগ; কম" }
+  "es-0217":
+    native: "তেরো"
+    notes: { "n1": "trece মানে 'তেরো'।" }
+    examples:
+      "Trece es un número impar.":
+        native: "তেরো একটা বিজোড় সংখ্যা।"
+        bases: { "Trece": "তেরো", "un": "একটা", "número": "সংখ্যা; নম্বর", "impar": "বিজোড়" }
+      "Mi abuela tiene trece nietos.":
+        native: "আমার ঠাকুমার তেরোজন নাতি-নাতনি।"
+        bases: { "abuela": "ঠাকুমা; দিদিমা", "trece": "তেরো", "nietos": "নাতি; (বহুবচন) নাতি-নাতনি" }
+  "es-0218":
+    native: "চোদ্দো"
+    notes: { "n1": "catorce মানে 'চোদ্দো'।" }
+    examples:
+      "Catorce días son dos semanas.":
+        native: "চোদ্দো দিনে দু সপ্তাহ।"
+        bases: { "Catorce": "চোদ্দো", "días": "দিন" }
+      "Mi hija tiene catorce años.":
+        native: "আমার মেয়ের বয়স চোদ্দো বছর।"
+        bases: { "hija": "মেয়ে", "catorce": "চোদ্দো", "años": "বছর" }
+  "es-0219":
+    native: "পনেরো"
+    notes: { "n1": "quince মানে 'পনেরো'।" }
+    examples:
+      "Quince minutos son un cuarto de hora.":
+        native: "পনেরো মিনিটে সিকি ঘণ্টা।"
+        bases: { "Quince": "পনেরো", "minutos": "মিনিট", "un": "একটা", "cuarto": "চার ভাগের এক ভাগ; পোয়া", "de": "-এর, -র" }
+      "Ana tiene quince años.":
+        native: "আনার বয়স পনেরো বছর।"
+        bases: { "Ana": "আনা", "quince": "পনেরো", "años": "বছর" }
+  "es-0220":
+    native: "ষোলো"
+    notes: { "n1": "dieciséis মানে ষোলো। চিহ্নটা বোঝায় জোর শেষ অংশে।" }
+    examples:
+      "Ana tiene dieciséis años.":
+        native: "আনার বয়স ষোলো বছর।"
+        bases: { "Ana": "আনা", "dieciséis": "ষোলো", "años": "বছর" }
+      "Dieciséis más cuatro son veinte.":
+        native: "ষোলো আর চার কুড়ি।"
+        bases: { "Dieciséis": "ষোলো", "más": "যোগ; আর" }
+  "es-0221":
+    native: "সতেরো"
+    notes: { "n1": "diecisiete মানে 'সতেরো'।" }
+    examples:
+      "Mi hermana tiene diecisiete años.":
+        native: "আমার বোনের বয়স সতেরো বছর।"
+        bases: { "hermana": "বোন", "diecisiete": "সতেরো", "años": "বছর" }
+      "Diecisiete es un número impar.":
+        native: "সতেরো একটা বিজোড় সংখ্যা।"
+        bases: { "Diecisiete": "সতেরো", "un": "একটা", "número": "সংখ্যা; নম্বর", "impar": "বিজোড়" }
+  "es-0222":
+    native: "আঠারো"
+    notes: { "n1": "dieciocho মানে 'আঠারো'।" }
+    examples:
+      "Mi primo tiene dieciocho años.":
+        native: "আমার কাজিনের বয়স আঠারো বছর।"
+        bases: { "primo": "কাজিন (ছেলে); খুড়তুতো বা মামাতো ভাই", "dieciocho": "আঠারো", "años": "বছর" }
+      "Dieciocho menos dos son dieciséis.":
+        native: "আঠারো থেকে দুই বাদ দিলে ষোলো।"
+        bases: { "Dieciocho": "আঠারো", "menos": "বিয়োগ; কম" }
+  "es-0223":
+    native: "উনিশ"
+    notes: { "n1": "diecinueve মানে 'উনিশ'।" }
+    examples:
+      "Diecinueve es un número impar.":
+        native: "উনিশ একটা বিজোড় সংখ্যা।"
+        bases: { "Diecinueve": "উনিশ", "un": "একটা", "número": "সংখ্যা; নম্বর", "impar": "বিজোড়" }
+      "Diecinueve más uno son veinte.":
+        native: "উনিশ আর এক কুড়ি।"
+        bases: { "Diecinueve": "উনিশ", "más": "যোগ; আর" }
+  "es-0224":
+    native: "কুড়ি"
+    notes:
+      "n1": "veinte মানে কুড়ি। ষোলো থেকে উনিশ পর্যন্ত সংখ্যা এক শব্দে লেখে: dieci- আর তার পরে একক।"
+    examples:
+      "Veinte es igual a dos veces diez.":
+        native: "কুড়ি মানে দশের দুগুণ।"
+        bases: { "Veinte": "কুড়ি", "igual": "সমান", "a": "-কে; (কোথাও) দিকে", "veces": "বার" }
+      "Hay veinte alumnos en la clase.":
+        native: "ক্লাসে কুড়িজন ছাত্রছাত্রী।"
+        bases: { "Hay": "থাকা (আছে)", "veinte": "কুড়ি", "alumnos": "ছাত্র", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "clase": "ক্লাস" }
+  "es-0241":
+    native: "এক থেকে দশ"
+    explanation: "এক থেকে দশের নিজের আলাদা শব্দ, বাকিগুলোর আগে এগুলো একসঙ্গে শিখে নিন। বিশেষ্যের আগে uno হয় un বা una, বাকিগুলো বদলায় না।"

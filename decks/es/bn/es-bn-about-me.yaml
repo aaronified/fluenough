@@ -1,0 +1,265 @@
+schema: 1
+id: "es-bn-about-me"
+kind: "layer"
+core: "es-about-me"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "আমার কথা"
+description: "নিজের কথা বলার শব্দ: বয়স, জাতীয়তা, ভাষা, কাজ, জন্মদিন, ফোন, ইমেল আর ঠিকানা, সঙ্গে উচ্চতা আর বিয়ের কথা বলার বিশেষণ, আর নিজের পরিচয় দেওয়ার কথা। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0242":
+    native: "বয়স"
+    notes:
+      "n1": "edad মানে বয়স। কারও বয়স জিজ্ঞেস করে ¿Cuántos años tienes? (তোমার বয়স কত?) দিয়ে, edad দিয়ে নয়।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "edad": "বয়স" }
+    examples:
+      "La edad de Ana es dieciséis años.":
+        native: "আনার বয়স ষোলো বছর।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "edad": "বয়স", "de": "-এর, -র", "Ana": "আনা", "años": "বছর" }
+      "No sé la edad de Luis.":
+        native: "লুইসের বয়স জানি না।"
+        bases: { "sé": "জানা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "edad": "বয়স", "de": "-এর, -র", "Luis": "লুইস" }
+  "es-0243":
+    native: "জাতীয়তা; নাগরিকত্ব"
+    notes:
+      "n1": "nacionalidad মানে জাতীয়তা। এর বিশেষণ বদলায়: peruano (পুংলিঙ্গ), peruana (স্ত্রীলিঙ্গ)।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nacionalidad": "জাতীয়তা; নাগরিকত্ব" }
+    examples:
+      "La nacionalidad de Ana es peruana.":
+        native: "আনার জাতীয়তা পেরুর।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nacionalidad": "জাতীয়তা; নাগরিকত্ব", "de": "-এর, -র", "Ana": "আনা", "peruana": "পেরুর" }
+      "¿Cuál es la nacionalidad de Luis?":
+        native: "লুইসের জাতীয়তা কী?"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nacionalidad": "জাতীয়তা; নাগরিকত্ব", "de": "-এর, -র", "Luis": "লুইস" }
+  "es-0244":
+    native: "ভাষা"
+    notes:
+      "n1": "idioma মানে যে ভাষা বলা বা শেখা হয়। lengua-র মানেও তাই, আর মুখের জিভও।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "idioma": "ভাষা" }
+    examples:
+      "El idioma de Ana es el español.":
+        native: "আনার ভাষা স্প্যানিশ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "idioma": "ভাষা", "de": "-এর, -র", "Ana": "আনা", "español": "স্প্যানিশ" }
+      "¿Cuál es el idioma de Luis?":
+        native: "লুইসের ভাষা কী?"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "idioma": "ভাষা", "de": "-এর, -র", "Luis": "লুইস" }
+  "es-0245":
+    native: "পেশা"
+    notes:
+      "n1": "profesión মানে যে পেশার জন্য কেউ শিখেছে। কাজের রোজকার শব্দ trabajo।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "profesión": "পেশা" }
+    examples:
+      "La profesión de Luis es arquitecto.":
+        native: "লুইস পেশায় আর্কিটেক্ট।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "profesión": "পেশা", "de": "-এর, -র", "Luis": "লুইস", "arquitecto": "আর্কিটেক্ট" }
+      "Ana tiene la profesión de enfermera.":
+        native: "আনা পেশায় নার্স।"
+        bases: { "Ana": "আনা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "profesión": "পেশা", "de": "-এর, -র", "enfermera": "নার্স" }
+  "es-0246":
+    native: "জন্মদিন"
+    notes:
+      "n1": "cumpleaños মানে জন্মদিন, বহুবচনেও বদলায় না। Feliz cumpleaños মানে 'শুভ জন্মদিন'।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cumpleaños": "জন্মদিন" }
+    examples:
+      "El cumpleaños de Ana es en mayo.":
+        native: "আনার জন্মদিন মে মাসে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cumpleaños": "জন্মদিন", "de": "-এর, -র", "Ana": "আনা", "en": "মধ্যে", "mayo": "মে" }
+      "¿Cuándo es el cumpleaños de Luis?":
+        native: "লুইসের জন্মদিন কবে?"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cumpleaños": "জন্মদিন", "de": "-এর, -র", "Luis": "লুইস" }
+  "es-0247":
+    native: "টেলিফোন; ফোন নম্বর"
+    notes:
+      "n1": "teléfono মানে ফোন, আর ফোন নম্বরও। স্পেনে মোবাইলকে móvil বলে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "teléfono": "টেলিফোন; ফোন নম্বর" }
+    examples:
+      "¿Me das el teléfono de Ana?":
+        native: "আনার ফোন নম্বরটা দেবে?"
+        bases:
+          "Me": "আমাকে"
+          "das": "দেওয়া"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "teléfono": "টেলিফোন; ফোন নম্বর"
+          "de": "-এর, -র"
+          "Ana": "আনা"
+      "¿Cuál es el teléfono de Ana?":
+        native: "আনার ফোন নম্বর কত?"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "teléfono": "টেলিফোন; ফোন নম্বর", "de": "-এর, -র", "Ana": "আনা" }
+  "es-0248":
+    native: "ইমেল; ডাক"
+    notes:
+      "n1": "correo মানে ইমেল, ডাকও: ইমেলের পুরো নাম el correo electrónico।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "correo": "ইমেল; ডাক" }
+    examples:
+      "Dame el correo de Luis.":
+        native: "লুইসের ইমেলটা দাও।"
+        bases: { "Dame": "দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "correo": "ইমেল; ডাক", "de": "-এর, -র", "Luis": "লুইস" }
+      "¿Cuál es el correo de Ana?":
+        native: "আনার ইমেল কী?"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "correo": "ইমেল; ডাক", "de": "-এর, -র", "Ana": "আনা" }
+  "es-0249":
+    native: "ঠিকানা"
+    notes:
+      "n1": "dirección মানে ঠিকানা, যেখানে কেউ থাকে বা কোনও দোকান-অফিস আছে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "dirección": "ঠিকানা" }
+    examples:
+      "No sé la dirección de Ana.":
+        native: "আনার ঠিকানা জানি না।"
+        bases: { "sé": "জানা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "dirección": "ঠিকানা", "de": "-এর, -র", "Ana": "আনা" }
+      "¿Cuál es la dirección de Luis?":
+        native: "লুইসের ঠিকানা কী?"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "dirección": "ঠিকানা", "de": "-এর, -র", "Luis": "লুইস" }
+  "es-0250":
+    native: "নম্বর; সংখ্যা"
+    notes: { "n1": "número মানে সংখ্যা, বাড়ি বা ফোনের নম্বরও।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "número": "সংখ্যা; নম্বর" }
+    examples:
+      "Dame el número de Ana.":
+        native: "আনার নম্বরটা দাও।"
+        bases: { "Dame": "দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "número": "সংখ্যা; নম্বর", "de": "-এর, -র", "Ana": "আনা" }
+      "Ana tiene el número de Luis.":
+        native: "আনার কাছে লুইসের নম্বর আছে।"
+        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)", "número": "সংখ্যা; নম্বর", "de": "-এর, -র", "Luis": "লুইস" }
+  "es-0251":
+    native: "পাড়া"
+    notes: { "n1": "barrio মানে শহরের যে অংশে লোকে থাকে, পাড়া।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "barrio": "পাড়া" }
+    examples:
+      "El barrio de Ana es tranquilo.":
+        native: "আনার পাড়াটা শান্ত।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "barrio": "পাড়া", "de": "-এর, -র", "Ana": "আনা" }
+      "Me gusta el barrio donde vivo.":
+        native: "আমি যে পাড়ায় থাকি সেটা আমার ভালো লাগে।"
+        bases: { "Me": "আমাকে", "gusta": "ভালো লাগা", "el": "(পুংলিঙ্গের আর্টিকেল)", "barrio": "পাড়া", "donde": "যেখানে" }
+  "es-0252":
+    native: "অবিবাহিত"
+    notes: { "n1": "soltero মানে অবিবাহিত, পুরুষের জন্য। মহিলা হলে soltera।" }
+    examples:
+      "Luis es soltero.":
+        native: "লুইস অবিবাহিত।"
+        bases: { "Luis": "লুইস", "soltero": "অবিবাহিত" }
+      "Pedro es soltero, pero Ana está casada.":
+        native: "পেদ্রো অবিবাহিত, কিন্তু আনা বিবাহিত।"
+        bases: { "Pedro": "পেদ্রো", "soltero": "অবিবাহিত", "Ana": "আনা", "casada": "বিবাহিত" }
+  "es-0253":
+    native: "বিবাহিত (পুরুষ)"
+    notes: { "n1": "casado মানে বিবাহিত, পুরুষের জন্য। মহিলা হলে casada।" }
+    examples:
+      "Mi padre está casado.":
+        native: "আমার বাবা বিবাহিত।"
+        bases: { "padre": "বাবা", "casado": "বিবাহিত (পুরুষ)" }
+      "Mi padre está casado y tiene dos hijos.":
+        native: "আমার বাবা বিবাহিত, দুটি ছেলেমেয়ে আছে।"
+        bases: { "padre": "বাবা", "casado": "বিবাহিত (পুরুষ)", "hijos": "বাচ্চারা; ছেলেমেয়ে" }
+  "es-0254":
+    native: "লম্বা"
+    notes: { "n1": "alto মানে লম্বা, মানুষ বা জিনিসের জন্য। উঁচুও এটাই।" }
+    examples:
+      "Luis es muy alto.":
+        native: "লুইস খুব লম্বা।"
+        bases: { "Luis": "লুইস", "muy": "খুব", "alto": "লম্বা" }
+      "Mi hermano es alto.":
+        native: "আমার ভাই লম্বা।"
+        bases: { "hermano": "ভাই", "alto": "লম্বা" }
+  "es-0255":
+    native: "বেঁটে (উচ্চতায়)"
+    notes:
+      "n1": "bajo মানে উচ্চতায় ছোট, বেঁটে। 'নিচু'-ও এটাই; বিশেষ্যের আগে bajo মানে 'নিচে'।"
+    examples:
+      "Pedro es bajo, pero muy fuerte.":
+        native: "পেদ্রো বেঁটে, কিন্তু খুব জোরালো।"
+        bases: { "Pedro": "পেদ্রো", "bajo": "বেঁটে (উচ্চতায়)", "muy": "খুব", "fuerte": "জোরালো; শক্তিশালী" }
+      "Mi hijo es bajo para su edad.":
+        native: "আমার ছেলে বয়সের তুলনায় বেঁটে।"
+        bases: { "hijo": "ছেলে", "bajo": "বেঁটে (উচ্চতায়)", "para": "জন্য", "edad": "বয়স" }
+  "es-0256":
+    native: "তরুণ; অল্পবয়সি"
+    notes: { "n1": "joven মানে অল্পবয়সি। পুরুষ আর মহিলা দুজনের জন্যই একই শব্দ।" }
+    examples:
+      "Mi hermana es muy joven.":
+        native: "আমার বোনের বয়স খুব কম।"
+        bases: { "hermana": "বোন", "muy": "খুব", "joven": "তরুণ; অল্পবয়সি" }
+      "Luis es joven.":
+        native: "লুইসের বয়স কম।"
+        bases: { "Luis": "লুইস", "joven": "তরুণ; অল্পবয়সি" }
+  "es-0257":
+    native: "শান্ত; নিরিবিলি"
+    notes: { "n1": "tranquilo মানে শান্ত, জায়গাও হতে পারে, মানুষও।" }
+    examples:
+      "El barrio es muy tranquilo.":
+        native: "পাড়াটা খুব নিরিবিলি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "barrio": "পাড়া", "muy": "খুব", "tranquilo": "চুপচাপ; শান্ত" }
+      "Ana dice que el barrio es tranquilo.":
+        native: "আনা বলে পাড়াটা নিরিবিলি।"
+        bases: { "Ana": "আনা", "dice": "বলা", "que": "যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "barrio": "পাড়া", "tranquilo": "চুপচাপ; শান্ত" }
+  "es-0258":
+    native: "পড়াশোনা করা"
+    notes:
+      "n1": "estudiar মানে পড়াশোনা করা। এটা -ar ধরনের নিয়মিত ক্রিয়া: estudio, estudias, estudia।"
+    examples:
+      "Quiero estudiar medicina.":
+        native: "আমি ডাক্তারি পড়তে চাই।"
+        bases: { "estudiar": "পড়াশোনা করা", "medicina": "ডাক্তারি; মেডিসিন" }
+      "Vamos a estudiar juntos.":
+        native: "আমরা একসঙ্গে পড়ব।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "estudiar": "পড়াশোনা করা", "juntos": "একসঙ্গে" }
+  "es-0259":
+    native: "কাজ করা"
+    notes:
+      "n1": "trabajar মানে কাজ করা। এটা -ar ধরনের নিয়মিত ক্রিয়া: trabajo, trabajas, trabaja।"
+    examples:
+      "Quiero trabajar en un hospital.":
+        native: "আমি হাসপাতালে কাজ করতে চাই।"
+        bases: { "trabajar": "কাজ করা", "en": "মধ্যে", "un": "একটা" }
+      "Ana quiere trabajar con su padre.":
+        native: "আনা ওর বাবার সঙ্গে কাজ করতে চায়।"
+        bases: { "Ana": "আনা", "trabajar": "কাজ করা", "con": "সঙ্গে", "padre": "বাবা" }
+  "es-0260":
+    native: "আমি ...-এর লোক"
+    notes:
+      "n1": "soy de মানে আমি কোনও জায়গার লোক। জায়গার নামের আগে de বসে: soy de Lima (আমি লিমার)।"
+    bases: { "de": "-এর, -র" }
+    examples:
+      "Soy de Lima.":
+        native: "আমি লিমার।"
+        bases: { "de": "-এর, -র", "Lima": "লিমা" }
+      "Yo soy de Quito y mi familia también.":
+        native: "আমি কিতোর, আমার পরিবারও।"
+        bases: { "de": "-এর, -র", "Quito": "কিতো", "familia": "পরিবার" }
+  "es-0261":
+    native: "আমি ...-এ থাকি"
+    notes:
+      "n1": "vivo en মানে আমি কোথাও থাকি: vivo en Madrid (আমি মাদ্রিদে থাকি)।"
+    bases: { "en": "মধ্যে" }
+    examples:
+      "Vivo en Madrid con mi familia.":
+        native: "আমি পরিবারের সঙ্গে মাদ্রিদে থাকি।"
+        bases: { "en": "মধ্যে", "Madrid": "মাদ্রিদ", "con": "সঙ্গে", "familia": "পরিবার" }
+      "¿Dónde vives? Vivo en el centro.":
+        native: "তুমি কোথায় থাকো? আমি সেন্টারে থাকি।"
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা" }
+  "es-0262":
+    native: "আমার নাম ..."
+    notes:
+      "n1": "mi nombre es দিয়ে নিজের নাম বলে: Mi nombre es Ana (আমার নাম আনা)।"
+    bases: { "nombre": "নাম" }
+    examples:
+      "Mi nombre es Luis.":
+        native: "আমার নাম লুইস।"
+        bases: { "nombre": "নাম", "Luis": "লুইস" }
+      "Hola, mi nombre es Ana.":
+        native: "হ্যালো, আমার নাম আনা।"
+        bases: { "nombre": "নাম", "Ana": "আনা" }
+  "es-0263":
+    native: "তোমার বয়স কত?"
+    notes:
+      "n1": "বয়স জানার ঘরোয়া প্রশ্ন। অচেনা মানুষকে বলুন ¿Cuántos años tiene usted?"
+    bases: { "cuántos": "কত, কটা", "años": "বছর" }
+    examples:
+      "Ana, ¿cuántos años tienes?":
+        native: "আনা, তোমার বয়স কত?"
+        bases: { "Ana": "আনা", "cuántos": "কত, কটা", "años": "বছর" }
+      "Oye, ¿cuántos años tienes? Tengo veinte.":
+        native: "এই, তোমার বয়স কত? কুড়ি।"
+        bases: { "Oye": "এই; শোনো", "cuántos": "কত, কটা", "años": "বছর" }

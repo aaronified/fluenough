@@ -1,0 +1,115 @@
+schema: 1
+id: "es-bn-time"
+kind: "layer"
+core: "es-time"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0838":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La cena es a esta hora.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "a": "-কে; (কোথাও) দিকে" }
+      "Tengo una hora libre.":
+        bases: { "una": "একটা" }
+  "es-0839":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Espero un minuto.":
+        bases: { "un": "একটা" }
+      "El tren sale en cinco minutos.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+  "es-0840":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Estudio cinco días a la semana.":
+        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La semana es larga.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0841":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Como pan por la mañana.":
+        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La mañana es buena.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0842":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Almorzamos al mediodía.":
+        bases: { "al": "-এ; -র দিকে (a + el)" }
+      "El mediodía es a las doce.":
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "a": "-কে; (কোথাও) দিকে"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+  "es-0843":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Cenamos antes de la medianoche.":
+        bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La medianoche es a las doce.":
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "a": "-কে; (কোথাও) দিকে"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+  "es-0844":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Tengo una cita a las tres.":
+        bases: { "una": "একটা", "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+      "La cita es hoy.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0845":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El reloj está en la pared.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Miro el reloj.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0846":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "¿Cuál es la fecha?":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La fecha es hoy.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0847":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Un momento, por favor.":
+        bases: { "Un": "একটা", "por": "জন্য" }
+      "En este momento estoy aquí.":
+        bases: { "En": "মধ্যে" }
+  "es-0848":
+    examples:
+      "El banco está abierto hoy.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "La tienda está abierta.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0849":
+    examples:
+      "El banco está cerrado.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "La tienda está cerrada hoy.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0850":
+    examples:
+      "El tren es puntual.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0851":
+    examples:
+      "El almuerzo dura una hora.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "una": "একটা" }
+      "La reunión dura dos horas.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0852":
+    examples:
+      "La reunión empieza a las nueve.":
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "a": "-কে; (কোথাও) দিকে"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+      "Empiezo a las ocho.":
+        bases: { "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }

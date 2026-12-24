@@ -1,0 +1,27 @@
+schema: 1
+id: "es-hi-business-email"
+kind: "layer"
+core: "es-business-email"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-4718":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Escriba un asunto claro.":
+        bases: { "Escriba": "लिखना", "un": "एक" }
+      "El asunto es urgente.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-4719":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Le envío el adjunto con este correo.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ" }
+      "Revise el adjunto antes de responder.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+  "es-4720":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "La respuesta llegó ayer.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "ayer": "कल (बीता हुआ)" }

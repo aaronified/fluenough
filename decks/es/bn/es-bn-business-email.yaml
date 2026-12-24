@@ -1,0 +1,27 @@
+schema: 1
+id: "es-bn-business-email"
+kind: "layer"
+core: "es-business-email"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-4718":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Escriba un asunto claro.":
+        bases: { "Escriba": "লেখা", "un": "একটা" }
+      "El asunto es urgente.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-4719":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Le envío el adjunto con este correo.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
+      "Revise el adjunto antes de responder.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-4720":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La respuesta llegó ayer.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ayer": "গতকাল" }

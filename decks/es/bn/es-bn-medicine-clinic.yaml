@@ -1,0 +1,22 @@
+schema: 1
+id: "es-bn-medicine-clinic"
+kind: "layer"
+core: "es-medicine-clinic"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-4670":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Me toman la tensión.":
+        bases: { "Me": "আমাকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La tensión está alta.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "está": "আছে" }
+  "es-4721":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Necesito una receta médica para este antibiótico.":
+        bases: { "una": "একটা", "para": "জন্য" }
+      "El médico me escribió una receta médica.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "médico": "ডাক্তার", "me": "আমাকে", "una": "একটা" }

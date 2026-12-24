@@ -1,0 +1,146 @@
+schema: 1
+id: "es-bn-first-words"
+kind: "layer"
+core: "es-first-words"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "প্রথম শব্দ"
+description: "হ্যাঁ আর না, বাক্য জোড়ার ছোট ছোট শব্দ, আর বিদায় নেওয়া আর ক্ষমা চাওয়ার কয়েকটা শব্দ। নমস্কার আর ধন্যবাদ ফ্রেজবুকে আছে।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0042":
+    native: "হ্যাঁ"
+    notes:
+      "n1": "sí সাধারণ 'হ্যাঁ'। 'না' দেওয়া প্রশ্নের উত্তরেও এটাই চলে: ¿No vienes? Sí, vengo (তুমি আসছ না? হ্যাঁ, আসছি)।"
+    examples:
+      "Sí, gracias.":
+        native: "হ্যাঁ, ধন্যবাদ।"
+        bases: { "Sí": "হ্যাঁ", "gracias": "ধন্যবাদ" }
+      "Sí, tengo hambre.":
+        native: "হ্যাঁ, আমার খিদে পেয়েছে।"
+        bases: { "Sí": "হ্যাঁ", "tengo": "থাকা", "hambre": "খিদে" }
+  "es-0043":
+    native: "না"
+    notes:
+      "n1": "no মানে 'না'। বাংলায় 'না' ক্রিয়ার পরে বসে, স্প্যানিশে আগে: No hablo inglés (আমি ইংরেজি বলি না)।"
+    examples:
+      "No, gracias.":
+        native: "না, ধন্যবাদ।"
+        bases: { "No": "না", "gracias": "ধন্যবাদ" }
+      "No hablo inglés.":
+        native: "আমি ইংরেজি বলি না।"
+        bases: { "No": "না; নয়", "hablo": "কথা বলা; বলা", "inglés": "ইংরেজি" }
+  "es-0044":
+    native: "ঠিক আছে, ধন্যবাদের কিছু নেই"
+    notes:
+      "n1": "gracias-এর উত্তর। আক্ষরিক অর্থে 'কিছু না-র'। অচেনা লোক আর বন্ধু দুজনকেই বলা যায়।"
+    examples:
+      "Gracias por la comida. De nada.":
+        native: "খাবারের জন্য ধন্যবাদ। ঠিক আছে, কিছু না।"
+        bases: { "Gracias": "ধন্যবাদ", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "comida": "খাবার", "De": "-এর, -র", "nada": "কিছু না" }
+      "De nada, señora.":
+        native: "ঠিক আছে, ম্যাডাম।"
+        bases: { "De": "-এর, -র", "nada": "কিছু না", "señora": "ম্যাডাম" }
+    bases: { "de": "-এর, -র", "nada": "কিছু না" }
+  "es-0045":
+    native: "মাফ করবেন"
+    alt_native: ["ক্ষমা করবেন"]
+    notes:
+      "n1": "perdón দিয়ে কাউকে ডাকা যায় বা ছোটখাটো ভুলের জন্য মাফ চাওয়া যায়। বড় ক্ষমা চাইতে ফ্রেজবুকের lo siento।"
+    examples:
+      "Perdón, ¿dónde está el baño?":
+        native: "শুনছেন, বাথরুমটা কোথায়?"
+        bases: { "Perdón": "শুনছেন", "dónde": "কোথায়", "está": "আছে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Perdón por llegar tarde.":
+        native: "দেরি করে আসার জন্য দুঃখিত।"
+        bases: { "Perdón": "সরি", "por": "জন্য", "llegar": "পৌঁছনো", "tarde": "দেরি করে" }
+  "es-0046":
+    native: "বিদায়; আসি"
+    alt_native: ["বাই"]
+    notes:
+      "n1": "adiós মানে বিদায়। অল্প সময়ের বিদায়ে hasta luego বেশি চলে।"
+    examples:
+      "Adiós, hasta mañana.":
+        native: "আসি, কাল দেখা হবে।"
+        bases: { "Adiós": "বিদায়; আসি", "hasta": "পর্যন্ত", "mañana": "কাল, আগামীকাল" }
+      "Adiós, amigo.":
+        native: "বিদায়, বন্ধু।"
+        bases: { "Adiós": "বিদায়; আসি", "amigo": "বন্ধু" }
+  "es-0047":
+    native: "আবার দেখা হবে"
+    notes:
+      "n1": "আক্ষরিক অর্থে 'পরে পর্যন্ত'। বন্ধুদের মধ্যেও চলে, ক্লাসেও চলে।"
+    examples:
+      "Hasta luego, Ana.":
+        native: "আবার দেখা হবে, আনা।"
+        bases: { "Hasta": "পর্যন্ত", "luego": "পরে", "Ana": "আনা" }
+      "Nos vemos luego.":
+        native: "পরে দেখা হবে।"
+        bases: { "Nos": "আমাদের; একে অন্যকে", "vemos": "দেখা", "luego": "পরে" }
+    bases: { "hasta": "পর্যন্ত", "luego": "পরে" }
+  "es-0048":
+    native: "আর"
+    notes:
+      "n1": "i বা hi দিয়ে শুরু শব্দের আগে y হয়ে যায় e, যেমন padre e hijo (বাবা আর ছেলে)। hie- বা ie-র আগে y-ই থাকে: agua y hielo।"
+    examples:
+      "Pan y leche.":
+        native: "পাউরুটি আর দুধ।"
+        bases: { "Pan": "পাউরুটি", "y": "আর", "leche": "দুধ" }
+      "Tengo un libro y una mesa.":
+        native: "আমার একটা বই আর একটা টেবিল আছে।"
+        bases: { "Tengo": "থাকা", "un": "একটা", "libro": "বই", "y": "আর", "una": "একটা", "mesa": "টেবিল" }
+  "es-0049":
+    native: "বা; নাকি"
+    notes:
+      "n1": "o বা ho দিয়ে শুরু শব্দের আগে o হয়ে যায় u, যেমন siete u ocho (সাত বা আট)। বাকি সময় o-ই থাকে।"
+    examples:
+      "¿Café o té?":
+        native: "কফি না চা?"
+        bases: { "o": "বা; নাকি" }
+      "¿Hoy o mañana?":
+        native: "আজ না কাল?"
+        bases: { "Hoy": "আজ", "o": "বা; নাকি", "mañana": "কাল, আগামীকাল" }
+  "es-0050":
+    native: "কিন্তু"
+    notes:
+      "n1": "pero দুটো উলটো কথা জোড়ে। peor মানে 'আরও খারাপ', ওটা আলাদা শব্দ। দ্বিতীয় উদাহরণের es হলো ser (হওয়া) ক্রিয়ার রূপ।"
+    examples:
+      "Quiero ir, pero no puedo.":
+        native: "আমি যেতে চাই, কিন্তু পারছি না।"
+        bases: { "ir": "যাওয়া", "pero": "কিন্তু", "no": "না; নয়", "puedo": "পারা" }
+      "Es caro, pero bueno.":
+        native: "দামি, কিন্তু ভালো।"
+        bases: { "Es": "হওয়া", "caro": "দামি", "pero": "কিন্তু", "bueno": "ভালো" }
+  "es-0051":
+    native: "এখানে"
+    notes:
+      "n1": "aquí মানে এখানে; allí মানে ওখানে, যে বলছে আর যে শুনছে দুজনের থেকেই দূরে।"
+    examples:
+      "Estoy aquí.":
+        native: "আমি এখানে আছি।"
+        bases: { "Estoy": "থাকা", "aquí": "এখানে" }
+      "Ven aquí, hija.":
+        native: "এখানে এসো, মা।"
+        bases: { "Ven": "আসা", "aquí": "এখানে", "hija": "মেয়ে" }
+  "es-0052":
+    native: "-ও; এছাড়াও"
+    notes:
+      "n1": "también বসে তার পরে যার সঙ্গে '-ও' যোগ হয়: yo también (আমিও)। '-ও না' বোঝাতে tampoco।"
+    examples:
+      "Yo también.":
+        native: "আমিও।"
+        bases: { "Yo": "আমি", "también": "-ও" }
+      "Mi madre también lee.":
+        native: "আমার মা-ও পড়েন।"
+        bases: { "Mi": "আমার", "madre": "মা", "también": "-ও", "lee": "পড়া" }
+  "es-0053":
+    native: "অনেক; খুব"
+    notes:
+      "n1": "mucho মানে 'অনেক' বা 'খুব', আর এটা বিশেষ্যের সঙ্গে মেলে: mucho calor। বিশেষণের আগে বসে muy: muy bueno, খুব ভালো।"
+    examples:
+      "Hace mucho calor.":
+        native: "খুব গরম।"
+        bases: { "Hace": "হওয়া (আবহাওয়া); করা", "mucho": "অনেক; বেশি", "calor": "গরম; তাপ" }
+      "Me gusta mucho el café.":
+        native: "আমার কফি খুব ভালো লাগে।"
+        bases: { "Me": "আমাকে; আমার", "gusta": "ভালো লাগা", "mucho": "অনেক; বেশি", "el": "(পুংলিঙ্গের আর্টিকেল)" }

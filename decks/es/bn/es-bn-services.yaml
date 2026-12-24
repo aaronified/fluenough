@@ -1,0 +1,247 @@
+schema: 1
+id: "es-bn-services"
+kind: "layer"
+core: "es-services"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-2214":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El cajero del banco es amable.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "amable": "দয়ালু" }
+  "es-2215":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Envío una postal a mi madre.":
+        bases: { "una": "একটা", "a": "-কে; (কোথাও) দিকে" }
+      "La postal es de la playa.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-2216":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Necesito un sello para la carta.":
+        bases: { "un": "একটা", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "El sello cuesta un euro.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
+  "es-2217":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La peluquería está en la esquina.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+      "Voy a la peluquería los sábados.":
+        bases:
+          "a": "-কে; (কোথাও) দিকে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+  "es-2218":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El peluquero corta el pelo.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2219":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El sastre arregla el pantalón.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Necesito un sastre para el traje.":
+        bases: { "un": "একটা", "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2220":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El zapatero repara los zapatos.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+      "El zapatero está cerca del mercado.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2221":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Llevo el abrigo a la tintorería.":
+        bases:
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "a": "-কে; (কোথাও) দিকে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+      "La tintorería cierra a las siete.":
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "a": "-কে; (কোথাও) দিকে"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+  "es-2222":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La lavandería lava la ropa.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Llevo las sábanas a la lavandería.":
+        bases:
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "a": "-কে; (কোথাও) দিকে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+  "es-2223":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Hago un ingreso en el banco.":
+        bases: { "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El ingreso es de mil euros.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-2224":
+    examples:
+      "Retiran la publicidad.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2225":
+    examples:
+      "Deposito el cheque.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Depositan el dinero en el banco.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+  "es-2226":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Pongo mi firma en el papel.":
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "La firma es necesaria.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2227":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Rellenar el formulario lleva diez minutos.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Necesito un formulario para el banco.":
+        bases: { "un": "একটা", "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2228":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La solicitud es para el trabajo.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2229":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Espero en la ventanilla número tres.":
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "La ventanilla está abierta.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2230":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La tasa es de diez euros.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+      "La tasa de interés es baja.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+  "es-2231":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Pago los impuestos cada año.":
+        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+      "El impuesto es alto.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2232":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Pido un préstamo al banco.":
+        bases: { "un": "একটা", "al": "-এ; -র দিকে (a + el)" }
+      "El préstamo es a cinco años.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "a": "-কে; (কোথাও) দিকে" }
+  "es-2233":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La comisión es de dos euros.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+      "No hay comisión por el cambio.":
+        bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2234":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El servicio es rápido.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Hay un servicio de correo en el barrio.":
+        bases: { "un": "একটা", "de": "-এর, -র", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-2235":
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "La reparación cuesta cien euros.":
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Pido una reparación del coche.":
+        bases: { "una": "একটা" }
+  "es-2236":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El arreglo está listo.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Necesito un arreglo en la camisa.":
+        bases: { "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2237":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El mecánico revisa el coche.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Llevo el coche al mecánico.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)" }
+  "es-2238":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El fontanero arregla el grifo.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Llamo al fontanero por la fuga.":
+        bases: { "al": "-এ; -র দিকে (a + el)", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2239":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El electricista revisa el enchufe.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Necesito un electricista.":
+        bases: { "un": "একটা" }
+  "es-2240":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El carpintero hace una mesa.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "una": "একটা" }
+      "El carpintero trabaja con madera.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
+  "es-2241":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El cerrajero abre la puerta.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Llamo al cerrajero porque perdí la llave.":
+        bases: { "al": "-এ; -র দিকে (a + el)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2242":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El pintor pinta la pared.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Mi tío es pintor de casas.":
+        bases: { "de": "-এর, -র" }
+  "es-2243":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Pongo la carta en el sobre.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El sobre tiene la dirección.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2244":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "¿Cuál es el código postal?":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Necesito el código de la tarjeta.":
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-2245":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El remitente escribe su nombre.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El remitente está en el sobre.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+  "es-2246":
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El destinatario firma el paquete.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El destinatario vive en Lima.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+  "es-2247":
+    examples:
+      "Reparo la bicicleta.":
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "El zapatero repara los zapatos.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }

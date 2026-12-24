@@ -1,0 +1,192 @@
+schema: 1
+id: "es-bn-addressing"
+kind: "layer"
+core: "es-addressing"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "লোককে সম্বোধন: tú, usted আর উপাধি"
+description: "tú আর usted, señor, señora আর señorita-র মতো সম্বোধন, আর নিজের নাম বলা আর কারও সঙ্গে আলাপ করা। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0086":
+    native: "তুমি"
+    notes:
+      "n1": "বাংলার 'তুমি'-র মতো: বন্ধু, বাচ্চা বা সমবয়সির জন্য। usted 'আপনি'-র মতো। চিহ্ন ছাড়া tu মানে 'তোমার'।"
+    examples:
+      "Tú eres mi amigo.":
+        native: "তুমি আমার বন্ধু।"
+        bases: { "Tú": "তুমি" }
+      "¿Tú hablas inglés?":
+        native: "তুমি ইংরেজি বলো?"
+        bases: { "Tú": "তুমি", "inglés": "ইংরেজি" }
+  "es-0087":
+    native: "আপনি"
+    notes:
+      "n1": "বাংলার 'আপনি'-র মতো: অচেনা, বয়সে বড় বা সম্মানের মানুষের জন্য। ক্রিয়া বসে 'ও'-র রূপে: usted habla (আপনি বলেন)। ছোট করে Ud. বা Vd. লেখে।"
+    examples:
+      "Usted es muy amable, señora.":
+        native: "আপনি খুব দয়ালু, ম্যাডাম।"
+        bases: { "Usted": "আপনি", "muy": "খুব", "amable": "দয়ালু" }
+      "Perdone, ¿usted es el profesor?":
+        native: "শুনছেন, আপনি কি শিক্ষক?"
+        bases: { "Perdone": "মাফ করা", "usted": "আপনি", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0088":
+    native: "শ্রী; স্যার; ভদ্রলোক"
+    notes:
+      "n1": "পদবির আগে señor মানে 'শ্রী' বা 'মিস্টার' (el señor García), আর একা 'স্যার', অচেনা পুরুষকে ডাকতে। ছোট করে Sr.।"
+    examples:
+      "El señor es médico.":
+        native: "ভদ্রলোক ডাক্তার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "señor": "ভদ্রলোক", "médico": "ডাক্তার" }
+      "Buenos días, señor.":
+        native: "সুপ্রভাত, স্যার।"
+        bases: { "señor": "স্যার" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "señor": "ভদ্রলোক" }
+  "es-0089":
+    native: "শ্রীমতী; ম্যাডাম; ভদ্রমহিলা"
+    notes:
+      "n1": "পদবির আগে señora মানে 'শ্রীমতী' বা 'মিসেস' (la señora Ruiz), আর একা 'ম্যাডাম'। ভালো করে চেনেন না এমন প্রাপ্তবয়স্ক মহিলার জন্য এটাই ভদ্র শব্দ।"
+    examples:
+      "La señora Ruiz vive aquí.":
+        native: "মিসেস রুইস এখানে থাকেন।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "señora": "মিসেস; ম্যাডাম", "Ruiz": "রুইস" }
+      "Buenas tardes, señora.":
+        native: "শুভ অপরাহ্ণ, ম্যাডাম।"
+        bases: { "tardes": "দুপুর; বিকেল", "señora": "ম্যাডাম" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "señora": "ভদ্রমহিলা" }
+  "es-0090":
+    native: "মিস; তরুণী"
+    notes:
+      "n1": "পদবির আগে señorita মানে 'মিস', আর কমবয়সি মেয়ের জন্যই চলে। এখন অনেকে সব মহিলাকেই señora বলে, তাই নিশ্চিত না হলে señora বলাই নিরাপদ।"
+    examples:
+      "La señorita Lee es nueva aquí.":
+        native: "মিস লি এখানে নতুন।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "señorita": "মিস", "Lee": "লি" }
+      "Gracias, señorita.":
+        native: "ধন্যবাদ, মিস।"
+        bases: { "señorita": "মিস" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "señorita": "মিস" }
+  "es-0091":
+    native: "নাম"
+    notes: { "n1": "ফর্মে nombre মানে নাম; পদবি হলো apellido।" }
+    examples:
+      "Mi nombre es Ana.":
+        native: "আমার নাম আনা।"
+        bases: { "nombre": "নাম", "Ana": "আনা" }
+      "Escribe tu nombre aquí.":
+        native: "তোমার নাম এখানে লেখো।"
+        bases: { "Escribe": "লেখা", "nombre": "নাম" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "nombre": "নাম" }
+  "es-0092":
+    native: "পদবি"
+    notes:
+      "n1": "অনেক স্প্যানিশভাষীর দুটো পদবি: আগে বাবার, তারপর মায়ের। বেশির ভাগ ফর্মে শুধু প্রথমটা চায়।"
+    examples:
+      "¿Cuál es tu apellido?":
+        native: "তোমার পদবি কী?"
+        bases: { "apellido": "পদবি" }
+      "Mi apellido es Martín.":
+        native: "আমার পদবি মার্তিন।"
+        bases: { "apellido": "পদবি", "Martín": "মার্তিন" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "apellido": "পদবি" }
+  "es-0093":
+    native: "শিক্ষক"
+    notes:
+      "n1": "স্ত্রীলিঙ্গ la profesora। বহুবচন los profesores মানে শুধু পুরুষ, বা পুরুষ আর মহিলা একসঙ্গে।"
+    examples:
+      "El profesor habla despacio.":
+        native: "স্যার আস্তে কথা বলেন।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "profesor": "শিক্ষক", "despacio": "আস্তে আস্তে; ধীরে" }
+      "Hola, profesor.":
+        native: "নমস্কার, স্যার।"
+        bases: { "profesor": "শিক্ষক" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "profesor": "শিক্ষক" }
+  "es-0094":
+    native: "শিক্ষিকা"
+    notes:
+      "n1": "পুংলিঙ্গ el profesor। শিক্ষিকার সঙ্গে বা তাঁর কথা বলার সময় profesora বলুন।"
+    examples:
+      "La profesora es muy simpática.":
+        native: "শিক্ষিকা খুব মিশুকে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "profesora": "শিক্ষিকা", "muy": "খুব", "simpática": "মিশুকে; বন্ধুসুলভ" }
+      "Buenos días, profesora.":
+        native: "সুপ্রভাত, দিদিমণি।"
+        bases: { "profesora": "শিক্ষিকা" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "profesora": "শিক্ষিকা" }
+  "es-0095":
+    native: "সহপাঠী; সঙ্গী"
+    notes:
+      "n1": "স্ত্রীলিঙ্গ la compañera। ক্লাসে মানে সহপাঠী, আর দুজনের অনুশীলনে সঙ্গী।"
+    examples:
+      "Mi compañero de clase es alto.":
+        native: "আমার সহপাঠী লম্বা।"
+        bases: { "compañero": "সহপাঠী; সঙ্গী", "de": "-এর, -র", "clase": "ক্লাস", "alto": "লম্বা" }
+      "Ella es mi compañera de trabajo.":
+        native: "ও আমার সহকর্মী। (মহিলা)"
+        bases: { "compañera": "সহকর্মী", "de": "-এর, -র", "trabajo": "কাজ" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "compañero": "সহপাঠী; সঙ্গী" }
+  "es-0096":
+    native: "আমার নাম ..."
+    notes:
+      "n1": "নিজের নাম বলতে। কারও নাম জিজ্ঞেস করতে ¿cómo te llamas? (তোমার নাম কী?) দেখুন।"
+    examples:
+      "Me llamo Carmen.":
+        native: "আমার নাম কারমেন।"
+        bases: { "Me": "(আমি) নিজেকে", "llamo": "ডাকা; নাম হওয়া (llamarse)", "Carmen": "কারমেন" }
+      "Hola, me llamo Javier.":
+        native: "হ্যালো, আমার নাম হাভিয়ের।"
+        bases: { "me": "(আমি) নিজেকে", "llamo": "ডাকা; নাম হওয়া (llamarse)", "Javier": "হাভিয়ের" }
+    bases: { "me": "(আমি) নিজেকে", "llamo": "ডাকা; নাম হওয়া (llamarse)" }
+  "es-0097":
+    native: "তোমার নাম কী?"
+    notes:
+      "n1": "বন্ধু বা বাচ্চার নাম জানতে। অচেনা মানুষকে বলুন ¿Cómo se llama usted? (আপনার নাম কী?)।"
+    examples:
+      "Hola, ¿cómo te llamas?":
+        native: "হাই, তোমার নাম কী?"
+        bases: { "te": "(তুমি) নিজেকে", "llamas": "ডাকা; নাম হওয়া (llamarse)" }
+      "Perdón, ¿cómo te llamas?":
+        native: "সরি, তোমার নাম কী?"
+        bases: { "te": "(তুমি) নিজেকে", "llamas": "ডাকা; নাম হওয়া (llamarse)" }
+    bases: { "te": "(তুমি) নিজেকে", "llamas": "ডাকা; নাম হওয়া (llamarse)" }
+  "es-0098":
+    native: "আলাপ হয়ে ভালো লাগল"
+    notes:
+      "n1": "প্রথম আলাপে বলে। উত্তর igualmente (আমারও), বা আবার mucho gusto।"
+    examples:
+      "Mucho gusto, señora.":
+        native: "আলাপ হয়ে ভালো লাগল, ম্যাডাম।"
+        bases: { "gusto": "আনন্দ" }
+      "Mucho gusto en conocerte.":
+        native: "তোমার সঙ্গে আলাপ হয়ে ভালো লাগল।"
+        bases: { "gusto": "আনন্দ", "en": "মধ্যে", "conocerte": "আলাপ হওয়া; চেনা" }
+    bases: { "gusto": "আনন্দ" }
+  "es-0099":
+    native: "আলাপ হয়ে ভালো লাগল (পুরুষ বলছেন)"
+    notes:
+      "n1": "প্রথম আলাপে বলে। মহিলারা বলেন encantada। এটা মেলে যে বলছে তার সঙ্গে, যার সঙ্গে আলাপ হলো তার সঙ্গে নয়: Encantado de conocerte মানে 'তোমার সঙ্গে আলাপ হয়ে ভালো লাগল'।"
+    examples:
+      "Encantado de conocerte.":
+        native: "তোমার সঙ্গে আলাপ হয়ে ভালো লাগল।"
+        bases: { "Encantado": "আনন্দিত", "de": "-এর; থেকে", "conocerte": "আলাপ হওয়া; চেনা" }
+      "Encantada, señora Ruiz.":
+        native: "আলাপ হয়ে ভালো লাগল, মিসেস রুইস। (মহিলা বলছেন)"
+        bases: { "Encantada": "আনন্দিত", "Ruiz": "রুইস" }
+  "es-0100":
+    native: "শুভ অপরাহ্ণ"
+    notes:
+      "n1": "দুপুরের খাওয়ার সময় থেকে সন্ধে পর্যন্ত বলে। সন্ধের পর থেকে buenas noches, শুভরাত্রি জানাতেও তাই।"
+    examples:
+      "Buenas tardes, señor.":
+        native: "শুভ অপরাহ্ণ, স্যার।"
+        bases: { "tardes": "দুপুর; বিকেল" }
+      "Buenas tardes, profesora.":
+        native: "শুভ অপরাহ্ণ, দিদিমণি।"
+        bases: { "tardes": "দুপুর; বিকেল" }
+    bases: { "tardes": "দুপুর; বিকেল" }
+  "es-0101":
+    native: "'তুমি' আর 'আপনি'-র দুটো শব্দ"
+    explanation: "tú বন্ধু, বাচ্চা বা সমবয়সির জন্য, 'তুমি'-র মতো। usted বয়সে বড়, অচেনা বা সম্মানের মানুষের জন্য, 'আপনি'-র মতো। usted-এর সঙ্গে সেই ক্রিয়াই বসে যা 'ও'-র সঙ্গে বসে।"
+  "es-0102":
+    native: "সম্বোধন: মিস্টার, মিসেস আর মিস"
+    explanation: "señor, señora আর señorita বসে পদবির আগে, বা কাউকে ডাকতে একা: Buenos días, señor (সুপ্রভাত, স্যার)।"

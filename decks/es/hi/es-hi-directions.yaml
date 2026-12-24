@@ -1,0 +1,128 @@
+schema: 1
+id: "es-hi-directions"
+kind: "layer"
+core: "es-directions"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "es-0706":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Hay una tienda en la esquina.":
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La esquina está aquí.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0707":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El semáforo está lejos.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "El semáforo está cerca.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-0708":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El puente es grande.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Cruzamos el puente.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0709":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Hay un cruce aquí.":
+        bases: { "Hay": "होना (मौजूद)", "un": "एक" }
+      "El cruce está en la calle grande.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0710":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "Tengo un mapa.":
+        bases: { "un": "एक" }
+      "El mapa es grande.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-0711":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El norte está lejos.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Vivo en el norte de la ciudad.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0712":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El sur está cerca.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Vivo en el sur.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0713":
+    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El oeste está lejos.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Vivo en el oeste.":
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0714":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "El puente está a la derecha.":
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+      "Giro a la derecha.":
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0715":
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "El mercado está a la izquierda.":
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "a": "को; (किसी जगह) की ओर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+      "Giramos a la izquierda.":
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0717":
+    examples:
+      "El semáforo está cerca de la esquina.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "La estación está cerca.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0718":
+    examples:
+      "El puente está lejos.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "El aeropuerto está lejos.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-0719":
+    examples:
+      "El mercado está entre dos calles.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "La esquina está entre dos calles.":
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0720":
+    examples:
+      "Giro a la derecha en el cruce.":
+        bases:
+          "a": "को; (किसी जगह) की ओर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+      "Giramos a la izquierda.":
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0721":
+    examples:
+      "Cruzo la calle.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Cruzamos el puente.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0722":
+    examples:
+      "Seguimos la calle.":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-0723":
+    examples:
+      "Encuentro el mapa.":
+        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+      "¿Encuentras la estación?":
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
