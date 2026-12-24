@@ -3,7 +3,23 @@ id: "mr-bn-grammar-adjectives"
 kind: "layer"
 core: "mr-grammar-adjectives"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বর্ণনার শব্দ"
+description: "বড়, ভালো, নতুন: -आ (-ā)-এ শেষ বিশেষণ তিন লিঙ্গেই বিশেষ্যের সঙ্গে মেলে। বাকিগুলো কখনও বদলায় না। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "বিশেষণের মিল"
+  slot_name: "মিল"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "mothaa": "বড়"
+    "chhotaa": "ছোট"
+    "chaanglaa": "ভালো"
+    "navaa": "নতুন"
+    "junaa": "পুরোনো (জিনিস)"
+    "kaalaa": "কালো"
+    "paandhraa": "সাদা"
+    "pivlaa": "হলুদ"
+    "hirvaa": "সবুজ"
+    "taajaa": "টাটকা"
+  notes: "-आ (-ā)-এ শেষ বিশেষণ বিশেষ্যের সঙ্গে বদলায়: मोठा मुलगा (moṭhā mulgā), বড় ছেলে; मोठी मुलगी (moṭhi mulgi), বড় মেয়ে; मोठे घर (moṭhe ghar), বড় বাড়ি; मोठे मुलगे (moṭhe mulge), বড় ছেলেরা; मोठ्या मुली (moṭhyā muli), বড় মেয়েরা। বিভক্তি-জোড়া বিশেষ্যের আগে সব লিঙ্গেই -्या (-yā) বসে: मोठ्या घरात (moṭhyā gharāt), বড় বাড়িতে। ক্লীবলিঙ্গ বহুবচনে -ई (-i): मोठी घरे (moṭhi ghare)। যেসব শব্দ -आ (-ā)-এ শেষ নয় সেগুলো কখনও বদলায় না: लाल (red), सुंदर (beautiful), छान (nice), गरम (hot), थंड (cold), महाग (expensive)।"

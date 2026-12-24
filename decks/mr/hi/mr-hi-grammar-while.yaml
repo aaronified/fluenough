@@ -6,4 +6,13 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}), {slot}"
+  entries:
+    "jaane": "जाना"
+    "yene": "आना"
+    "karne": "करना"
+    "khaane": "खाना"
+    "pine": "पीना"
+    "vachne": "पढ़ना"
+    "bolne": "बोलना"

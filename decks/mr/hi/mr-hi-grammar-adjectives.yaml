@@ -3,7 +3,23 @@ id: "mr-hi-grammar-adjectives"
 kind: "layer"
 core: "mr-grammar-adjectives"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वर्णन के शब्द"
+description: "बड़ा, अच्छा, नया: -आ (-ā) पर ख़त्म होने वाला विशेषण तीनों लिंगों में अपनी संज्ञा से मेल खाता है। बाक़ी कभी नहीं बदलते। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "विशेषण का मेल"
+  slot_name: "मेल"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "mothaa": "बड़ा"
+    "chhotaa": "छोटा"
+    "chaanglaa": "अच्छा"
+    "navaa": "नया"
+    "junaa": "पुराना (चीज़ें)"
+    "kaalaa": "काला"
+    "paandhraa": "सफ़ेद"
+    "pivlaa": "पीला"
+    "hirvaa": "हरा"
+    "taajaa": "ताज़ा"
+  notes: "-आ (-ā) वाला विशेषण अपनी संज्ञा के साथ बदलता है: मोठा मुलगा (moṭhā mulgā), बड़ा लड़का; मोठी मुलगी (moṭhi mulgi), बड़ी लड़की; मोठे घर (moṭhe ghar), बड़ा घर; मोठे मुलगे (moṭhe mulge), बड़े लड़के; मोठ्या मुली (moṭhyā muli), बड़ी लड़कियाँ। प्रत्यय वाली संज्ञा से पहले हर लिंग में -्या (-yā) आता है: मोठ्या घरात (moṭhyā gharāt), बड़े घर में। नपुंसकलिंग बहुवचन में -ई (-i): मोठी घरे (moṭhi ghare)। जो शब्द -आ (-ā) पर ख़त्म नहीं होते वे कभी नहीं बदलते: लाल (red), सुंदर (beautiful), छान (nice), गरम (hot), थंड (cold), महाग (expensive)।"

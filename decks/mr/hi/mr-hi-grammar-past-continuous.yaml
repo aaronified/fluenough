@@ -6,4 +6,15 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  slot_name: "पुरुष और लिंग"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "तो": "वह (पुरुष)"
+    "ती": "वह (महिला)"
+    "ते": "वे"
+  entries:
+    "jaane": "जाना"
+    "yene": "आना"
+    "karne": "करना"
+    "khaane": "खाना"
+    "vachne": "पढ़ना"

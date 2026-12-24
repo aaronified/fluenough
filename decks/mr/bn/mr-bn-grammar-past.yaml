@@ -6,4 +6,8 @@ native: { code: "bn", iso639_3: "ben", name: "Bengali" }
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  slot_name: "পুরুষ আর লিঙ্গ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "jaane": "যাওয়া"
+    "yene": "আসা"
