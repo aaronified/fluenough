@@ -15,11 +15,11 @@ recommendations:
     year: 1912
     level: "B1"
     wikidata: "Q85746962"
-    briefing: { en: "A Bhojpuri play by Bhikhari Thakur, also called Bahara Bahar, first staged in 1912 and published as a book in 1917. It is about the separation of a husband who leaves for Calcutta to earn and his wife at home." }
+    briefing: { en: "A Bhojpuri play by Bhikhari Thakur, also called Bahara Bahar, first staged in 1912 and published as a book in 1917. It is about the separation of a husband who leaves for Calcutta to earn and his wife at home.", hi: "भिखारी ठाकुर का भोजपुरी नाटक, जिसे बहरा बहार भी कहते हैं। यह पहली बार 1912 में खेला गया और 1917 में किताब के रूप में छपा। कहानी कमाने कलकत्ता गए पति और घर पर रह गई पत्नी के बिछोह की है।", bn: "ভিখারি ঠাকুরের ভোজপুরি নাটক, যাকে বহরা বহারও বলে। প্রথম অভিনয় 1912 সালে, বই হয়ে বেরোয় 1917 সালে। রোজগারের জন্য কলকাতা চলে যাওয়া স্বামী আর বাড়িতে থাকা স্ত্রীর বিচ্ছেদের কাহিনি।" }
     questions:
-      - { id: "q1", prompt: { en: "Where does the husband go to earn?" }, options: { en: ["Calcutta", "Bombay", "Delhi"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who carries the wife's message to him?" }, options: { en: ["His brother", "A traveller, Batohiya", "A priest"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "In which year was the play published as a book?" }, options: { en: ["1912", "1925", "1917"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Where does the husband go to earn?", hi: "पति कमाने कहाँ जाता है?", bn: "স্বামী রোজগার করতে কোথায় যায়?" }, options: { en: ["Calcutta", "Bombay", "Delhi"], hi: ["कलकत्ता", "बंबई", "दिल्ली"], bn: ["কলকাতা", "বোম্বাই", "দিল্লি"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who carries the wife's message to him?", hi: "पत्नी का संदेश उस तक कौन ले जाता है?", bn: "স্ত্রীর খবর তার কাছে কে নিয়ে যায়?" }, options: { en: ["His brother", "A traveller, Batohiya", "A priest"], hi: ["उसका भाई", "एक राहगीर, बटोही", "एक पुजारी"], bn: ["তার ভাই", "এক পথিক, বটোহিয়া", "এক পুরোহিত"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was the play published as a book?", hi: "नाटक किताब के रूप में किस साल छपा?", bn: "নাটকটা বই হয়ে কোন সালে বেরোয়?" }, options: { en: ["1912", "1925", "1917"], hi: ["1912", "1925", "1917"], bn: ["1912", "1925", "1917"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Beti Bechwa
   - id: "bho-rec-beti-bechwa"
@@ -29,11 +29,11 @@ recommendations:
     year: 1925
     level: "B1"
     wikidata: "Q96417821"
-    briefing: { en: "A Bhojpuri play by Bhikhari Thakur, also called Beti Biyog, about the sale of daughters in marriage to old men for money." }
+    briefing: { en: "A Bhojpuri play by Bhikhari Thakur, also called Beti Biyog, about the sale of daughters in marriage to old men for money.", hi: "भिखारी ठाकुर का भोजपुरी नाटक, जिसे बेटी बियोग भी कहते हैं। यह पैसे लेकर बेटियों को बूढ़ों से ब्याह देने के बारे में है।", bn: "ভিখারি ঠাকুরের ভোজপুরি নাটক, যাকে বেটি বিয়োগও বলে। টাকা নিয়ে বুড়ো লোকের সঙ্গে মেয়ের বিয়ে দেওয়া নিয়ে।" }
     questions:
-      - { id: "q1", prompt: { en: "What does the play's title mean?" }, options: { en: ["The daughter seller", "The traveller", "The son's return"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What is the daughter's name?" }, options: { en: ["Saloni", "Upato", "Pyari Sundari"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Who is the bridegroom?" }, options: { en: ["A young soldier", "A traveller", "An old man"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does the play's title mean?", hi: "नाटक के नाम का मतलब क्या है?", bn: "নাটকের নামের মানে কী?" }, options: { en: ["The daughter seller", "The traveller", "The son's return"], hi: ["बेटी बेचने वाला", "राहगीर", "बेटे का लौटना"], bn: ["মেয়ে বেচে যে", "পথিক", "ছেলের ফেরা"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the daughter's name?", hi: "बेटी का नाम क्या है?", bn: "মেয়েটার নাম কী?" }, options: { en: ["Saloni", "Upato", "Pyari Sundari"], hi: ["सलोनी", "उपातो", "प्यारी सुंदरी"], bn: ["সলোনি", "উপাতো", "প্যারী সুন্দরী"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who is the bridegroom?", hi: "दूल्हा कौन है?", bn: "বর কে?" }, options: { en: ["A young soldier", "A traveller", "An old man"], hi: ["एक जवान सिपाही", "एक राहगीर", "एक बूढ़ा आदमी"], bn: ["এক তরুণ সৈনিক", "এক পথিক", "এক বুড়ো লোক"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Batohiya
   - id: "bho-rec-batohiya"
@@ -43,11 +43,11 @@ recommendations:
     year: 1911
     level: "B1"
     wikidata: "Q96417769"
-    briefing: { en: "A Bhojpuri poem by Raghuveer Narayan, written in 1911 and sung as a song. In it an indentured labourer in a British colony tells a traveller about India as a heaven on earth." }
+    briefing: { en: "A Bhojpuri poem by Raghuveer Narayan, written in 1911 and sung as a song. In it an indentured labourer in a British colony tells a traveller about India as a heaven on earth.", hi: "रघुवीर नारायण की 1911 में लिखी भोजपुरी कविता, जिसे गीत की तरह गाते हैं। इसमें अंग्रेज़ों के एक उपनिवेश का गिरमिटिया मज़दूर एक राहगीर को बताता है कि भारत धरती पर स्वर्ग है।", bn: "1911 সালে রঘুবীর নারায়ণের লেখা ভোজপুরি কবিতা, গান হিসেবে গায়। এতে ব্রিটিশ উপনিবেশের এক চুক্তিবদ্ধ মজুর এক পথিককে বলে ভারত পৃথিবীর বুকে স্বর্গ।" }
     questions:
-      - { id: "q1", prompt: { en: "What does the title mean?" }, options: { en: ["A traveller", "A river", "A wedding"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who speaks in the song?" }, options: { en: ["A king", "An indentured labourer in a British colony", "A schoolteacher"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "In which year was it written?" }, options: { en: ["1875", "1930", "1911"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does the title mean?", hi: "नाम का मतलब क्या है?", bn: "নামটার মানে কী?" }, options: { en: ["A traveller", "A river", "A wedding"], hi: ["एक राहगीर", "एक नदी", "एक शादी"], bn: ["এক পথিক", "একটা নদী", "একটা বিয়ে"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who speaks in the song?", hi: "गीत में कौन बोल रहा है?", bn: "গানে কে কথা বলছে?" }, options: { en: ["A king", "An indentured labourer in a British colony", "A schoolteacher"], hi: ["एक राजा", "अंग्रेज़ों के उपनिवेश का गिरमिटिया मज़दूर", "एक स्कूल टीचर"], bn: ["এক রাজা", "ব্রিটিশ উপনিবেশের এক চুক্তিবদ্ধ মজুর", "এক স্কুলশিক্ষক"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it written?", hi: "यह किस साल लिखी गई?", bn: "এটা কোন সালে লেখা?" }, options: { en: ["1875", "1930", "1911"], hi: ["1875", "1930", "1911"], bn: ["1875", "1930", "1911"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Loha Singh (play)
   - id: "bho-rec-loha-singh"
@@ -56,11 +56,11 @@ recommendations:
     creator: ["bho-rameshwar-singh-kashyap"]
     year: 1954
     level: "B1"
-    briefing: { en: "A Bhojpuri play by Rameshwar Singh Kashyap about a retired British Army veteran, broadcast every week on All India Radio, Patna, from 1954." }
+    briefing: { en: "A Bhojpuri play by Rameshwar Singh Kashyap about a retired British Army veteran, broadcast every week on All India Radio, Patna, from 1954.", hi: "रामेश्वर सिंह कश्यप का भोजपुरी नाटक, अंग्रेज़ी फ़ौज के एक रिटायर्ड सिपाही के बारे में, जो 1954 से हर हफ़्ते आकाशवाणी पटना पर आता था।", bn: "রামেশ্বর সিং কশ্যপের ভোজপুরি নাটক, ব্রিটিশ ফৌজের এক অবসর নেওয়া সৈনিককে নিয়ে, 1954 থেকে প্রতি সপ্তাহে আকাশবাণী পাটনায় হতো।" }
     questions:
-      - { id: "q1", prompt: { en: "Who is Loha Singh?" }, options: { en: ["A retired army veteran", "A shopkeeper", "A boatman"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "On which station was it broadcast?" }, options: { en: ["Radio Ceylon", "All India Radio, Patna", "BBC"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Who wrote the play?" }, options: { en: ["Bhikhari Thakur", "Mahendar Misir", "Rameshwar Singh Kashyap"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who is Loha Singh?", hi: "लोहा सिंह कौन है?", bn: "লোহা সিং কে?" }, options: { en: ["A retired army veteran", "A shopkeeper", "A boatman"], hi: ["फ़ौज का रिटायर्ड सिपाही", "एक दुकानदार", "एक मल्लाह"], bn: ["অবসর নেওয়া সৈনিক", "এক দোকানদার", "এক মাঝি"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "On which station was it broadcast?", hi: "यह किस रेडियो स्टेशन पर आता था?", bn: "এটা কোন রেডিয়ো স্টেশনে হতো?" }, options: { en: ["Radio Ceylon", "All India Radio, Patna", "BBC"], hi: ["रेडियो सीलोन", "आकाशवाणी पटना", "बीबीसी"], bn: ["রেডিয়ো সিলোন", "আকাশবাণী পাটনা", "বিবিসি"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who wrote the play?", hi: "नाटक किसने लिखा?", bn: "নাটকটা কে লিখেছেন?" }, options: { en: ["Bhikhari Thakur", "Mahendar Misir", "Rameshwar Singh Kashyap"], hi: ["भिखारी ठाकुर", "महेंदर मिसिर", "रामेश्वर सिंह कश्यप"], bn: ["ভিখারি ঠাকুর", "মহেন্দর মিসির", "রামেশ্বর সিং কশ্যপ"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Bidesiya (film); Bidesiya (play)
   - id: "bho-rec-bidesiya-film"
@@ -70,9 +70,9 @@ recommendations:
     year: 1963
     level: "B1"
     wikidata: "Q4904120"
-    briefing: { en: "A Bhojpuri film released in 1963, directed by S. N. Tripathi and produced by Bachubhai Shah, adapted from Bhikhari Thakur's play of the same name." }
+    briefing: { en: "A Bhojpuri film released in 1963, directed by S. N. Tripathi and produced by Bachubhai Shah, adapted from Bhikhari Thakur's play of the same name.", hi: "1963 में आई भोजपुरी फ़िल्म, निर्देशक एस. एन. त्रिपाठी और निर्माता बच्चूभाई शाह, जो भिखारी ठाकुर के इसी नाम के नाटक पर बनी है।", bn: "1963 সালে মুক্তি পাওয়া ভোজপুরি সিনেমা, পরিচালক এস. এন. ত্রিপাঠী আর প্রযোজক বচ্চুভাই শাহ, ভিখারি ঠাকুরের একই নামের নাটক থেকে।" }
     questions:
-      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["S. N. Tripathi", "Kundan Kumar", "Govind Moonis"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What is it adapted from?" }, options: { en: ["A novel", "Bhikhari Thakur's play Bidesiya", "A folk song"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "In which year was it released?" }, options: { en: ["1955", "1977", "1963"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who directed the film?", hi: "फ़िल्म का निर्देशन किसने किया?", bn: "ছবিটা কার পরিচালনা?" }, options: { en: ["S. N. Tripathi", "Kundan Kumar", "Govind Moonis"], hi: ["एस. एन. त्रिपाठी", "कुंदन कुमार", "गोविंद मूनिस"], bn: ["এস. এন. ত্রিপাঠী", "কুন্দন কুমার", "গোবিন্দ মুনিস"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is it adapted from?", hi: "यह किस पर बनी है?", bn: "এটা কী থেকে তৈরি?" }, options: { en: ["A novel", "Bhikhari Thakur's play Bidesiya", "A folk song"], hi: ["एक उपन्यास", "भिखारी ठाकुर का नाटक बिदेसिया", "एक लोकगीत"], bn: ["একটা উপন্যাস", "ভিখারি ঠাকুরের নাটক বিদেসিয়া", "একটা লোকগীতি"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "In which year was it released?", hi: "यह किस साल आई?", bn: "এটা কোন সালে মুক্তি পায়?" }, options: { en: ["1955", "1977", "1963"], hi: ["1955", "1977", "1963"], bn: ["1955", "1977", "1963"] }, answer: 3 }
     tags: ["unreviewed"]
