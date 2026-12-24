@@ -2897,6 +2897,35 @@
   "@importChecked": {
     "description": "Shown when a deck to import passed every check."
   },
+  "importLeftOut": "Checked: {count, plural, =1{1 card will be left out} other{{count} cards will be left out}}",
+  "@importLeftOut": {
+    "description": "In place of importChecked, when the checked deck lists cards of other decks that cannot be put in it. Each is named under it, with the reason.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importLeftOutNotFound": "Card {cardId}: none of the decks you have here has it. Download that language’s decks first, or write the card out in your file.",
+  "@importLeftOutNotFound": {
+    "description": "Under importLeftOut: a card the deck lists by its id is in no deck on this device.",
+    "placeholders": {
+      "cardId": {
+        "type": "String",
+        "example": "hi-0231"
+      }
+    }
+  },
+  "importLeftOutNoMeaning": "Card {cardId}: it is taught from another language, and your file gives no meaning for it. Add its meaning under it as native.",
+  "@importLeftOutNoMeaning": {
+    "description": "Under importLeftOut: a card the deck lists by its id is taught from another language, and the deck gives no meaning of its own. native is the name of the field in the deck file: keep it as it is.",
+    "placeholders": {
+      "cardId": {
+        "type": "String",
+        "example": "hi-0231"
+      }
+    }
+  },
   "importDeckMeta": "{count, plural, =1{1 card} other{{count} cards}} · {licence}",
   "@importDeckMeta": {
     "description": "Under the name of a deck about to be imported.",
