@@ -1,0 +1,24 @@
+schema: 1
+id: "ne-hi-grammar-passive"
+kind: "layer"
+core: "ne-grammar-passive"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "जब काम किया जाता है: कर्मवाच्य"
+description: "चार क्रियाओं का कर्मवाच्य, बिना कर्ता वाले रूप में। अभी तक नेपाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "जब काम किया जाता है: कर्मवाच्य"
+  slot_name: "समय"
+  slots:
+    "now": "अभी होता है"
+    "past": "हुआ"
+    "future": "होगा"
+    "not-now": "नहीं होता"
+    "not-past": "नहीं हुआ"
+  entries:
+    "lekhinu": "लिखा जाना"
+    "painu": "मिलना; पाया जाना"
+    "dekhinu": "दिखना; देखा जाना"
+    "bhaninu": "कहा जाना; कहलाना"
+  notes: "-इनु (-inu) वाली क्रिया कर्मवाच्य है: लेख्नु (lekhnu), लिखना, से लेखिनु (lekhinu), लिखा जाना। -न्छ (-ncha) वाला रूप बताता है कि क्या किया जाता है या किया जा सकता है: पाइन्छ (pāincha), मिलता है।"
