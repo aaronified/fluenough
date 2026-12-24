@@ -1,0 +1,18 @@
+schema: 1
+id: "pa-bn-grammar-conjunctive"
+kind: "layer"
+core: "pa-grammar-conjunctive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রিয়া: করে নিয়ে"
+description: "কোর্সের প্রতিটা ক্রিয়া: করে নিয়ে। পাঞ্জাবিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "রূপ"
+  slots:
+    "stem": "ক্রিয়ার মূল"
+    "ke": "করে নিয়ে (মূল আর ਕੇ (ke))"
+rules:
+  "pa-rule-conjunctive":
+    name: "করে নিয়ে: মূল আর ਕੇ (ke)"
+    explanation: "একই লোকের দুটো কাজ জুড়তে হলে প্রথম ক্রিয়ার মূল নিন আর {1} জুড়ুন।"

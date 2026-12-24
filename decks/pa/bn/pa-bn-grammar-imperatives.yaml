@@ -1,0 +1,18 @@
+schema: 1
+id: "pa-bn-grammar-imperatives"
+kind: "layer"
+core: "pa-grammar-imperatives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রিয়া: অনুরোধ আর আদেশ"
+description: "কোর্সের প্রতিটা ক্রিয়া: অনুরোধ আর আদেশ। পাঞ্জাবিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "রূপ"
+  slots:
+    "tu": "আদেশ, একজনকে ('তুই')"
+    "tusi": "অনুরোধ, সম্মান দিয়ে বা অনেককে ('আপনি')"
+rules:
+  "pa-rule-imperatives":
+    name: "আদেশ: মূল, বা -ਓ (-o)"
+    explanation: "কাছের কাউকে আদেশ সাধারণত শুধু মূলটাই, যেমন {1}; সম্মান দিয়ে বা অনেককে বললে -ਓ (-o) জোড়ে, যেমন {2}।"

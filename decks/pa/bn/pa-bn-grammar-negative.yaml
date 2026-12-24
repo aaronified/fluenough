@@ -1,0 +1,20 @@
+schema: 1
+id: "pa-bn-grammar-negative"
+kind: "layer"
+core: "pa-grammar-negative"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রিয়া: না"
+description: "কোর্সের প্রতিটা ক্রিয়া: না-বাচক। পাঞ্জাবিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "রূপ"
+  slots:
+    "m-sg": "করে না: একজন পুরুষ বা পুংলিঙ্গ জিনিস"
+    "f-sg": "করে না: একজন মহিলা বা স্ত্রীলিঙ্গ জিনিস"
+    "m-pl": "করে না: পুরুষেরা বা মেশানো দল"
+    "f-pl": "করে না: মহিলারা বা স্ত্রীলিঙ্গ জিনিস"
+rules:
+  "pa-rule-negative":
+    name: "না-বাচক: ক্রিয়ার আগে ਨਹੀਂ (nahīṁ)"
+    explanation: "কিছু হয় না বলতে অভ্যাসের রূপের আগে {1} বসান; ਹੋਣਾ (hoṇā)-এর রূপটা সাধারণত বাদ যায়।"
