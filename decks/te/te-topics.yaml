@@ -7,106 +7,106 @@ language: "te"
 license: "CC-BY-SA-4.0"
 topics:
   - id: "te-vowels-script"
-    name: { en: "Telugu vowels" }
-    summary: { en: "The Telugu vowel letters, written on their own, from the short a to the long vowels and the diphthongs ai and au." }
+    name: { en: "Telugu vowels", hi: "तेलुगु स्वर", bn: "তেলুগু স্বরবর্ণ" }
+    summary: { en: "The Telugu vowel letters, written on their own, from the short a to the long vowels and the diphthongs ai and au.", hi: "तेलुगु के स्वर अक्षर, अकेले लिखे हुए: ह्रस्व a से लेकर दीर्घ स्वरों और संयुक्त स्वर ai, au तक।", bn: "তেলুগুর স্বরবর্ণ, আলাদা করে লেখা: হ্রস্ব a থেকে দীর্ঘ স্বর আর যৌগিক স্বর ai, au পর্যন্ত।" }
     kind: "script"
     level: "A1"
     decks: ["te-script-vowels"]
     chars: ["అ", "ఆ", "ఇ", "ఈ", "ఉ", "ఊ", "ఋ", "ఎ", "ఏ", "ఐ", "ఒ", "ఓ", "ఔ"]
   - id: "te-consonants-script"
-    name: { en: "Telugu consonants" }
-    summary: { en: "The Telugu consonant letters, each written with the a vowel built in, in their groups from ka to ha, including the retroflex and sibilant letters." }
+    name: { en: "Telugu consonants", hi: "तेलुगु व्यंजन", bn: "তেলুগু ব্যঞ্জনবর্ণ" }
+    summary: { en: "The Telugu consonant letters, each written with the a vowel built in, in their groups from ka to ha, including the retroflex and sibilant letters.", hi: "तेलुगु के व्यंजन अक्षर, जिनमें a स्वर पहले से शामिल रहता है: ka से ha तक, अपने-अपने वर्ग में, मूर्धन्य और ऊष्म अक्षरों समेत।", bn: "তেলুগুর ব্যঞ্জনবর্ণ, যেগুলোর মধ্যে a স্বর ধরাই থাকে: ka থেকে ha পর্যন্ত, বর্গ ধরে ধরে, মূর্ধন্য আর উষ্ম বর্ণ সমেত।" }
     kind: "script"
     level: "A1"
     decks: ["te-script-consonants"]
     chars: ["క", "ఖ", "గ", "ఘ", "ఙ", "చ", "ఛ", "జ", "ఝ", "ఞ", "ట", "ఠ", "డ", "ఢ", "ణ", "త", "థ", "ద", "ధ", "న", "ప", "ఫ", "బ", "భ", "మ", "య", "ర", "ల", "వ", "శ", "ష", "స", "హ", "ళ"]
   - id: "te-vowel-signs-script"
-    name: { en: "Telugu vowel signs" }
-    summary: { en: "The vowel signs, the marks written around a consonant to change its vowel, such as the sign for a long a in kā, and the bare consonant that has no vowel." }
+    name: { en: "Telugu vowel signs", hi: "तेलुगु मात्राएँ", bn: "তেলুগু স্বরচিহ্ন" }
+    summary: { en: "The vowel signs, the marks written around a consonant to change its vowel, such as the sign for a long a in kā, and the bare consonant that has no vowel.", hi: "मात्राएँ, यानी वे चिह्न जो व्यंजन के साथ लगकर उसका स्वर बदलते हैं, जैसे kā में दीर्घ a की मात्रा; साथ में बिना स्वर वाला व्यंजन भी।", bn: "স্বরচিহ্ন, মানে ব্যঞ্জনের গায়ে যে চিহ্ন বসে তার স্বর বদলে দেয়, যেমন kā-তে দীর্ঘ a-র চিহ্ন; সঙ্গে স্বর ছাড়া ব্যঞ্জনও।" }
     kind: "script"
     level: "A1"
     decks: ["te-script-vowel-signs"]
     chars: ["కా", "కి", "కీ", "కు", "కూ", "కృ", "కె", "కే", "కై", "కొ", "కో", "కౌ", "కం", "క్", "మా", "మి", "మీ", "ము", "మూ", "మె", "మే", "మొ", "మో"]
   - id: "te-conjuncts-script"
-    name: { en: "Conjunct consonants (ottulu)" }
-    summary: { en: "Two consonants written together as one shape, called ottulu, such as the doubled k in kka and clusters such as kra and sta." }
+    name: { en: "Conjunct consonants (ottulu)", hi: "संयुक्ताक्षर (ottulu)", bn: "যুক্তাক্ষর (ottulu)" }
+    summary: { en: "Two consonants written together as one shape, called ottulu, such as the doubled k in kka and clusters such as kra and sta.", hi: "दो व्यंजन जो मिलकर एक ही आकार में लिखे जाते हैं; इन्हें ottulu कहते हैं, जैसे kka में दोहरा k, या kra और sta जैसे संयुक्ताक्षर।", bn: "দুটো ব্যঞ্জন জুড়ে একটাই আকারে লেখা; এদের বলে ottulu, যেমন kka-তে জোড়া k, কিংবা kra আর sta-র মতো যুক্তাক্ষর।" }
     kind: "script"
     level: "A1"
     decks: ["te-script-conjuncts"]
     chars: ["క్క", "గ్గ", "చ్చ", "ట్ట", "డ్డ", "త్త", "ద్ద", "న్న", "ప్ప", "మ్మ", "ల్ల", "ళ్ళ", "య్య", "వ్వ", "క్ర", "ప్ర", "త్ర", "శ్ర", "వ్య", "ద్య", "క్ష", "స్త", "స్థ", "ష్ట"]
   - id: "te-digits-script"
-    name: { en: "Telugu digits" }
-    summary: { en: "The ten Telugu digits, 0 to 9, with the spoken number word for each, such as okaṭi for one." }
+    name: { en: "Telugu digits", hi: "तेलुगु अंक", bn: "তেলুগু সংখ্যাচিহ্ন" }
+    summary: { en: "The ten Telugu digits, 0 to 9, with the spoken number word for each, such as okaṭi for one.", hi: "तेलुगु के दस अंक, 0 से 9, और हर एक के लिए बोला जाने वाला शब्द, जैसे एक के लिए okaṭi।", bn: "তেলুগুর দশটা অঙ্ক, 0 থেকে 9, আর প্রতিটার মুখে বলার শব্দ, যেমন একের জন্য okaṭi।" }
     kind: "script"
     level: "A1"
     decks: ["te-script-digits"]
     chars: ["౦", "౧", "౨", "౩", "౪", "౫", "౬", "౭", "౮", "౯"]
   - id: "te-kinship"
-    name: { en: "Kinship terms" }
-    summary: { en: "The Telugu words for family members, such as parents and siblings, as the family deck teaches them." }
+    name: { en: "Kinship terms", hi: "रिश्तों के शब्द", bn: "সম্পর্কের ডাক" }
+    summary: { en: "The Telugu words for family members, such as parents and siblings, as the family deck teaches them.", hi: "परिवार के लोगों के लिए तेलुगु शब्द, जैसे माँ-बाप और भाई-बहन, जैसा परिवार वाला डेक सिखाता है।", bn: "পরিবারের লোকজনের তেলুগু শব্দ, যেমন মা-বাবা আর ভাই-বোন, পরিবারের ডেকে যেমন শেখানো হয়।" }
     kind: "words"
     level: "A1"
     decks: ["te-family"]
   - id: "te-food-dishes"
-    name: { en: "Food and dishes" }
-    summary: { en: "Common Telugu words for food and the names of dishes, with short sentences about food." }
+    name: { en: "Food and dishes", hi: "खाना और पकवान", bn: "খাবারদাবার" }
+    summary: { en: "Common Telugu words for food and the names of dishes, with short sentences about food.", hi: "खाने की चीज़ों और पकवानों के आम तेलुगु नाम, और खाने के बारे में छोटे वाक्य।", bn: "খাবার আর রান্নার পদের চেনা তেলুগু নাম, সঙ্গে খাবার নিয়ে ছোট ছোট বাক্য।" }
     kind: "words"
     level: "A1"
     decks: ["te-food", "te-food-sentences", "te-dishes"]
   - id: "te-numbers-counting"
-    name: { en: "Numbers and counting" }
-    summary: { en: "Counting from one to twenty and on to bigger numbers, with short sentences that use them." }
+    name: { en: "Numbers and counting", hi: "संख्याएँ और गिनती", bn: "সংখ্যা আর গোনা" }
+    summary: { en: "Counting from one to twenty and on to bigger numbers, with short sentences that use them.", hi: "एक से बीस तक की गिनती, फिर बड़ी संख्याएँ, और उनके साथ छोटे वाक्य।", bn: "এক থেকে কুড়ি পর্যন্ত গোনা, তারপর বড় সংখ্যা, সঙ্গে সেগুলো দিয়ে ছোট ছোট বাক্য।" }
     kind: "words"
     level: "A1"
     decks: ["te-numbers-1-20", "te-numbers-big", "te-numbers-big-sentences"]
   - id: "te-conjunct-verbs"
-    name: { en: "Conjunct verbs" }
-    summary: { en: "Verb phrases made from a noun and a light verb such as do, become, fall, hit or give, which together act as one verb." }
+    name: { en: "Conjunct verbs", hi: "संज्ञा से बनी क्रियाएँ", bn: "বিশেষ্য জুড়ে ক্রিয়া" }
+    summary: { en: "Verb phrases made from a noun and a light verb such as do, become, fall, hit or give, which together act as one verb.", hi: "संज्ञा के साथ करना, होना, गिरना, मारना या देना जैसी क्रिया जोड़कर बनी क्रियाएँ; दोनों मिलकर एक ही क्रिया का काम करते हैं।", bn: "বিশেষ্যের সঙ্গে করা, হওয়া, পড়া, মারা বা দেওয়ার মতো ক্রিয়া জুড়ে তৈরি ক্রিয়া; দুটো মিলে একটাই ক্রিয়ার কাজ করে।" }
     kind: "verbs"
     level: "A1"
     decks: ["te-multiword-conjunct-verbs", "te-grammar-conjunct-verbs"]
   - id: "te-aspectual-compounds"
-    name: { en: "Compound verbs" }
-    summary: { en: "Two verbs joined into one, where the second verb is an auxiliary that adds completion, departure or preparation to the action." }
+    name: { en: "Compound verbs", hi: "संयुक्त क्रियाएँ", bn: "যৌগিক ক্রিয়া" }
+    summary: { en: "Two verbs joined into one, where the second verb is an auxiliary that adds completion, departure or preparation to the action.", hi: "दो क्रियाएँ जुड़कर एक: दूसरी क्रिया सहायक होती है और बताती है कि काम पूरा हुआ, कोई चला गया, या काम पहले से कर रखा है।", bn: "দুটো ক্রিয়া জুড়ে একটা: দ্বিতীয়টা সহায়ক, সেটা বোঝায় কাজটা শেষ হয়েছে, কেউ চলে গেছে, কিংবা কাজটা আগে থেকে সেরে রাখা হয়েছে।" }
     kind: "verbs"
     level: "A2"
     decks: ["te-multiword-compound-verbs", "te-grammar-compound-verbs"]
   - id: "te-proverbs"
-    name: { en: "Proverbs (samethalu)" }
-    summary: { en: "Short sayings from a printed 1868 collection of Telugu proverbs, each with its literal meaning and what it is taken to mean." }
+    name: { en: "Proverbs (samethalu)", hi: "कहावतें (samethalu)", bn: "প্রবাদ (samethalu)" }
+    summary: { en: "Short sayings from a printed 1868 collection of Telugu proverbs, each with its literal meaning and what it is taken to mean.", hi: "1868 में छपे तेलुगु कहावतों के एक संग्रह से छोटी कहावतें, हर एक का शब्दशः अर्थ और असली मतलब।", bn: "1868 সালে ছাপা তেলুগু প্রবাদের এক সংকলন থেকে ছোট ছোট প্রবাদ, প্রতিটার আক্ষরিক অর্থ আর আসল মানে সমেত।" }
     kind: "other"
     level: "A2"
     decks: ["te-proverbs-1", "te-proverbs-2", "te-proverbs-3"]
   - id: "te-dative-subject"
-    name: { en: "Verbs with a dative subject" }
-    summary: { en: "Phrases where the person who likes, needs, knows or feels something is put in the dative case, as in 'to me' sentences, rather than as the subject." }
+    name: { en: "Verbs with a dative subject", hi: "संप्रदान कर्ता वाली क्रियाएँ", bn: "যে ক্রিয়ায় কর্তা 'আমার', 'আমাকে'" }
+    summary: { en: "Phrases where the person who likes, needs, knows or feels something is put in the dative case, as in 'to me' sentences, rather than as the subject.", hi: "ऐसे वाक्य जिनमें पसंद करने, चाहने, जानने या महसूस करने वाला कर्ता नहीं बनता, बल्कि संप्रदान कारक में आता है, जैसे हिंदी में 'मुझे' वाले वाक्य।", bn: "এমন বাক্য যেখানে যার ভালো লাগে, দরকার, জানা আছে বা কিছু মনে হয়, সে কর্তা হয় না, বসে সম্প্রদান কারকে, বাংলার 'আমার ভালো লাগে'-র মতো।" }
     kind: "verbs"
     level: "A1"
     decks: ["te-multiword-dative-subject"]
   - id: "te-classical-poetry"
-    name: { en: "Classical verse" }
-    summary: { en: "Four short passages of classical Telugu verse by Bammera Pothana and Errapragada, each with an English rendering." }
+    name: { en: "Classical verse", hi: "प्राचीन काव्य", bn: "ধ্রুপদী কবিতা" }
+    summary: { en: "Four short passages of classical Telugu verse by Bammera Pothana and Errapragada, each with an English rendering.", hi: "बम्मेर पोतना और एर्राप्रगड के प्राचीन तेलुगु काव्य से चार छोटे अंश, अनुवाद के साथ।", bn: "বম্মের পোতনা আর এর্রাপ্রগডর ধ্রুপদী তেলুগু কাব্য থেকে চারটে ছোট অংশ, অনুবাদ সমেত।" }
     kind: "other"
     level: "A2"
     decks: ["te-culture-1"]
     cards: ["te-8750", "te-8751", "te-8752", "te-8753"]
   - id: "te-devotional-songs"
-    name: { en: "Devotional songs and verse" }
-    summary: { en: "Opening lines of devotional songs and verse by Annamacharya, Tyagaraja, Bhadrachala Ramadasu and Kshetrayya, each with an English rendering." }
+    name: { en: "Devotional songs and verse", hi: "भक्ति गीत और पद", bn: "ভক্তিগীতি আর পদ" }
+    summary: { en: "Opening lines of devotional songs and verse by Annamacharya, Tyagaraja, Bhadrachala Ramadasu and Kshetrayya, each with an English rendering.", hi: "अन्नमाचार्य, त्यागराज, भद्राचल रामदासु और क्षेत्रय्या के भक्ति गीतों और पदों की शुरुआती पंक्तियाँ, अनुवाद के साथ।", bn: "অন্নমাচার্য, ত্যাগরাজ, ভদ্রাচল রামদাসু আর ক্ষেত্রয়্যার ভক্তিগীতি আর পদের প্রথম কয়েক লাইন, অনুবাদ সমেত।" }
     kind: "other"
     level: "A2"
     decks: ["te-culture-2"]
     cards: ["te-8800", "te-8801", "te-8802", "te-8803", "te-8804"]
   - id: "te-modern-prose"
-    name: { en: "Modern prose and verse" }
-    summary: { en: "Short passages from Telugu poems, a play and a novel by Gurajada Apparao, Basavaraju Apparao and Chilakamarti Lakshmi Narasimham, each with its author and source." }
+    name: { en: "Modern prose and verse", hi: "आधुनिक गद्य और कविता", bn: "আধুনিক গদ্য আর কবিতা" }
+    summary: { en: "Short passages from Telugu poems, a play and a novel by Gurajada Apparao, Basavaraju Apparao and Chilakamarti Lakshmi Narasimham, each with its author and source.", hi: "गुरजाडा अप्पाराव, बसवराजु अप्पाराव और चिलकमर्ति लक्ष्मीनरसिंहम की तेलुगु कविताओं, एक नाटक और एक उपन्यास से छोटे अंश, लेखक और स्रोत के साथ।", bn: "গুরজাডা আপ্পারাও, বসবরাজু আপ্পারাও আর চিলকমর্তি লক্ষ্মীনরসিংহমের তেলুগু কবিতা, একটা নাটক আর একটা উপন্যাস থেকে ছোট ছোট অংশ, লেখক আর উৎস সমেত।" }
     kind: "other"
     level: "A2"
     decks: ["te-culture-3"]
     cards: ["te-8850", "te-8851", "te-8852", "te-8853"]
   - id: "te-vemana-verses"
-    name: { en: "Vemana's verses" }
-    summary: { en: "Five short verses of moral teaching attributed to Yogi Vemana, each with a literal English rendering. The attribution is traditional." }
+    name: { en: "Vemana's verses", hi: "वेमना के पद", bn: "বেমনার পদ" }
+    summary: { en: "Five short verses of moral teaching attributed to Yogi Vemana, each with a literal English rendering. The attribution is traditional.", hi: "योगी वेमना के नाम से मशहूर नीति के पाँच छोटे पद, हर एक का शब्दशः अनुवाद। परंपरा इन्हें वेमना का मानती है।", bn: "যোগী বেমনার নামে চলে আসা নীতিকথার পাঁচটা ছোট পদ, প্রতিটার আক্ষরিক অনুবাদ সমেত। পরম্পরায় এগুলো বেমনার বলেই ধরা হয়।" }
     kind: "other"
     level: "B1"
     decks: ["te-culture-4"]

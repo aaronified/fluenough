@@ -1,0 +1,21 @@
+schema: 1
+id: "te-bn-grammar-relative-participle"
+kind: "layer"
+core: "te-grammar-relative-participle"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "যে করেছে সে: -ిన (-ina) আর -ే (-ē)"
+description: "ক্রিয়ার -ిన (-ina)-রূপ এমন বিশেষ্যের কথা বলে যে কাজটা আগে করেছে: 'যে লোকটা এসেছিল'। -ే (-ē)-রূপ এমন বিশেষ্যের কথা বলে যে কাজটা এখন, অভ্যাসে বা ভবিষ্যতে করে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "রূপ"
+  slots:
+    "past": "যে করেছে (অতীত)"
+    "nonpast": "যে করে বা করবে"
+rules:
+  "te-rule-relative-past":
+    name: "-ిన (-ina): যে করেছে"
+    explanation: "{1} ক্রিয়ার অতীতের মূলে বসে এমন বিশেষ্যের কথা বলে যে কাজটা করেছে: {2} মানে 'যে লোকটা এসেছিল', আর {3} মানে 'যে খাবার খাওয়া হয়েছে'।"
+  "te-rule-relative-nonpast":
+    name: "-ే (-ē): যে করে বা করবে"
+    explanation: "{1} ক্রিয়ার মূলে বসে এমন বিশেষ্যের কথা বলে যে কাজটা এখন, অভ্যাসে বা ভবিষ্যতে করে: {2} মানে 'যে ট্রেন আসে বা আসবে', আর {3} মানে 'যারা খায়'।"

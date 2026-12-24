@@ -1,0 +1,28 @@
+schema: 1
+id: "te-bn-grammar-demonstratives"
+kind: "layer"
+core: "te-grammar-demonstratives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "এই আর ওই"
+description: "ఈ (ī) আর ఆ (ā), আর এগুলো দিয়ে তৈরি শব্দ: এটা, এখানে, এভাবে, এতটা। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "grammar"]
+pattern:
+  name: "কাছে আর দূরে"
+  slot_name: "কাছে না দূরে"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "adj": "বিশেষ্যের আগে"
+    "thing": "একটা জিনিস"
+    "things": "অনেক জিনিস"
+    "man": "একজন পুরুষ"
+    "woman": "একজন মহিলা"
+    "man-resp": "একজন পুরুষ, সম্মান দিয়ে"
+    "woman-resp": "একজন মহিলা, সম্মান দিয়ে"
+    "people": "মানুষজন"
+    "place": "জায়গা"
+    "direction": "দিক"
+    "manner": "ধরন"
+    "amount": "পরিমাণ"
+    "time": "সময়"
+  notes: "কাছের জিনিসের শব্দ শুরু হয় ఇ- (i-) বা ఈ- (ī-) দিয়ে, দূরেরগুলো అ- (a-) বা ఆ- (people দিয়ে: వీళ్ళు (vīḷḷu) আর వాళ్ళు (vāḷḷu))। ఈ (ī) আর ఆ (ā) বসে বিশেষ্যের আগে, কখনও বদলায় না: ఈ పుస్తకం (ī pustakaṁ), এই বই; ఆ ఇల్లు (ā illu), ওই বাড়ি।"

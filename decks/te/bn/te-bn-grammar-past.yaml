@@ -1,0 +1,18 @@
+schema: 1
+id: "te-bn-grammar-past"
+kind: "layer"
+core: "te-grammar-past"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অতীত কাল"
+description: "আমি করলাম, ও গেল: অতীত কাল, পুরুষ, বচন আর লিঙ্গ অনুযায়ী। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "অতীত"
+  slot_name: "পুরুষ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "cheeyadam": "করা"
+    "velladam": "যাওয়া"
+    "raavadam": "আসা"
+  notes: "ক্রিয়া চলে কর্তার পুরুষ আর বচন মেনে। প্রথম পুরুষে ছেলেদের জন্য -డు (-ḍu), আর মেয়ে ও জিনিস দুয়ের জন্যই -ది (-di): ఆమె వచ్చింది (āme vaccindi), అది వచ్చింది (adi vaccindi)। বহুবচন বা সম্মানের మీరు (mīru)-এর সঙ্গে বহুবচনের ক্রিয়া বসে। রোজকার কথায় শেষের -u প্রায়ই পড়ে যায়: చేశాను (cēśānu) থেকে చేశా (cēśā)।"

@@ -13,11 +13,11 @@ recommendations:
     creator: ["te-k-viswanath"]
     year: 1980
     level: "B1"
-    briefing: { en: "A musical drama about Shankara Sastri, a classical musician, and Tulasi, a young woman he shelters after she escapes from a landlord. The music is at the centre of the story." }
+    briefing: { en: "A musical drama about Shankara Sastri, a classical musician, and Tulasi, a young woman he shelters after she escapes from a landlord. The music is at the centre of the story.", hi: "शास्त्रीय संगीतकार शंकर शास्त्री और तुलसी की संगीत भरी कहानी; तुलसी ज़मींदार के चंगुल से भागी युवती है, जिसे शास्त्री सहारा देते हैं। कहानी के केंद्र में संगीत ही है।", bn: "ধ্রুপদী সংগীতশিল্পী শঙ্কর শাস্ত্রী আর তুলসীর গানে ভরা কাহিনি; তুলসী জমিদারের হাত থেকে পালিয়ে আসা এক তরুণী, শাস্ত্রী তাকে আশ্রয় দেন। গল্পের কেন্দ্রে গানই।" }
     questions:
-      - { id: "q1", prompt: { en: "Why does Tulasi escape by train?" }, options: { en: ["Her mother tries to sell her to a wealthy landlord", "She wants to join a dance troupe", "She is running from the police"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who stabs the landlord to death after he assaults her?" }, options: { en: ["Sastri", "Tulasi", "Madhava"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Whose marriage does Tulasi arrange using her late mother's wealth?" }, options: { en: ["Madhava and Sarada", "Sastri and Tulasi", "Sarada and Kameswara Rao"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Why does Tulasi escape by train?", hi: "तुलसी ट्रेन से क्यों भागती है?", bn: "তুলসী ট্রেনে করে পালায় কেন?" }, options: { en: ["Her mother tries to sell her to a wealthy landlord", "She wants to join a dance troupe", "She is running from the police"], hi: ["उसकी माँ उसे एक अमीर ज़मींदार को बेचना चाहती है", "वह एक नृत्य मंडली में शामिल होना चाहती है", "वह पुलिस से भाग रही है"], bn: ["ওর মা ওকে এক বড়লোক জমিদারের কাছে বেচে দিতে চায়", "ও একটা নাচের দলে যোগ দিতে চায়", "ও পুলিশের হাত থেকে পালাচ্ছে"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who stabs the landlord to death after he assaults her?", hi: "ज़मींदार जब उसके साथ ज़बरदस्ती करता है, उसके बाद उसे चाकू मारकर कौन मार डालता है?", bn: "জমিদার ওর ওপর অত্যাচার করার পর তাকে ছুরি মেরে খুন করে কে?" }, options: { en: ["Sastri", "Tulasi", "Madhava"], hi: ["शास्त्री", "तुलसी", "माधव"], bn: ["শাস্ত্রী", "তুলসী", "মাধব"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Whose marriage does Tulasi arrange using her late mother's wealth?", hi: "अपनी गुज़री हुई माँ की दौलत से तुलसी किसकी शादी करवाती है?", bn: "মৃত মায়ের টাকা দিয়ে তুলসী কাদের বিয়ে দেয়?" }, options: { en: ["Madhava and Sarada", "Sastri and Tulasi", "Sarada and Kameswara Rao"], hi: ["माधव और शारदा की", "शास्त्री और तुलसी की", "शारदा और कामेश्वर राव की"], bn: ["মাধব আর শারদার", "শাস্ত্রী আর তুলসীর", "শারদা আর কামেশ্বর রাওয়ের"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-sagara-sangamam"
     medium: "film"
@@ -25,11 +25,11 @@ recommendations:
     creator: ["te-k-viswanath"]
     year: 1983
     level: "B1"
-    briefing: { en: "A dance film about a gifted classical dancer who will not lower his art to suit commercial films, and the people whose lives change around him." }
+    briefing: { en: "A dance film about a gifted classical dancer who will not lower his art to suit commercial films, and the people whose lives change around him.", hi: "एक हुनरमंद शास्त्रीय नर्तक की नृत्य फ़िल्म, जो कमर्शियल फ़िल्मों के लिए अपनी कला से समझौता नहीं करता, और उन लोगों की कहानी जिनकी ज़िंदगी उसके इर्द-गिर्द बदलती है।", bn: "নাচের ছবি: এক গুণী ধ্রুপদী নৃত্যশিল্পী, যে কমার্শিয়াল সিনেমার জন্য নিজের শিল্পকে খাটো করতে রাজি নয়, আর তাকে ঘিরে যাদের জীবন বদলে যায় তাদের গল্প।" }
     questions:
-      - { id: "q1", prompt: { en: "What is the dancer's name?" }, options: { en: ["Balakrishna, called Balu", "Kishore", "Prasanth"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What does Madhavi keep from Balu?" }, options: { en: ["Her real name", "Her widowhood", "Her job"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What happens to Balu after Kishore fires him?" }, options: { en: ["He moves to Delhi", "He becomes a film star", "He is diagnosed with liver cirrhosis"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What is the dancer's name?", hi: "नर्तक का नाम क्या है?", bn: "নৃত্যশিল্পীর নাম কী?" }, options: { en: ["Balakrishna, called Balu", "Kishore", "Prasanth"], hi: ["बालकृष्ण, जिसे बालू बुलाते हैं", "किशोर", "प्रशांत"], bn: ["বালকৃষ্ণ, ডাকনাম বালু", "কিশোর", "প্রশান্ত"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does Madhavi keep from Balu?", hi: "माधवी बालू से क्या छिपाती है?", bn: "মাধবী বালুর কাছে কী লুকোয়?" }, options: { en: ["Her real name", "Her widowhood", "Her job"], hi: ["अपना असली नाम", "कि वह विधवा है", "अपनी नौकरी"], bn: ["নিজের আসল নাম", "ও যে বিধবা, সেটা", "নিজের চাকরির কথা"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What happens to Balu after Kishore fires him?", hi: "किशोर के काम से निकालने के बाद बालू के साथ क्या होता है?", bn: "কিশোর কাজ থেকে ছাড়িয়ে দেওয়ার পর বালুর কী হয়?" }, options: { en: ["He moves to Delhi", "He becomes a film star", "He is diagnosed with liver cirrhosis"], hi: ["वह दिल्ली चला जाता है", "वह फ़िल्म स्टार बन जाता है", "पता चलता है कि उसे लिवर सिरोसिस है"], bn: ["ও দিল্লি চলে যায়", "ও ফিল্মস্টার হয়ে যায়", "ধরা পড়ে ওর লিভার সিরোসিস হয়েছে"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-pelli-choopulu"
     medium: "film"
@@ -37,11 +37,11 @@ recommendations:
     creator: ["te-tharun-bhascker"]
     year: 2016
     level: "A2"
-    briefing: { en: "A romantic comedy about two young people who are stuck in a room together, and a food truck business that their plans turn into." }
+    briefing: { en: "A romantic comedy about two young people who are stuck in a room together, and a food truck business that their plans turn into.", hi: "दो नौजवानों की रोमांटिक कॉमेडी, जो एक कमरे में साथ फँस जाते हैं, और फ़ूड ट्रक का वह धंधा जो उनके इरादों से खड़ा होता है।", bn: "একটা ঘরে একসঙ্গে আটকে পড়া দুই তরুণ-তরুণীর রোমান্টিক কমেডি, আর তাদের পরিকল্পনা থেকে গড়ে ওঠা একটা ফুড ট্রাকের ব্যবসা।" }
     questions:
-      - { id: "q1", prompt: { en: "Why are Prasanth and Chitra stuck in a room?" }, options: { en: ["Her younger cousin locks a door that often jams", "There is a power cut", "Her father locks them in"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who had planned a food truck business with Chitra?" }, options: { en: ["Prasanth", "Vikram", "Her father"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What job does Prasanth take in the food truck?" }, options: { en: ["He keeps the accounts", "He drives the truck", "He is the chef"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Why are Prasanth and Chitra stuck in a room?", hi: "प्रशांत और चित्रा कमरे में क्यों फँस जाते हैं?", bn: "প্রশান্ত আর চিত্রা ঘরে আটকে পড়ে কেন?" }, options: { en: ["Her younger cousin locks a door that often jams", "There is a power cut", "Her father locks them in"], hi: ["उसका छोटा कज़न वह दरवाज़ा बंद कर देता है जो अक्सर अटक जाता है", "बिजली चली जाती है", "उसके पिता उन्हें बंद कर देते हैं"], bn: ["মেয়েটার ছোট কাজিন এমন একটা দরজা বন্ধ করে দেয় যেটা প্রায়ই আটকে যায়", "লোডশেডিং হয়ে যায়", "মেয়েটার বাবা ওদের আটকে রাখেন"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who had planned a food truck business with Chitra?", hi: "चित्रा के साथ फ़ूड ट्रक का धंधा शुरू करने की योजना किसने बनाई थी?", bn: "চিত্রার সঙ্গে ফুড ট্রাকের ব্যবসা করার কথা কার ছিল?" }, options: { en: ["Prasanth", "Vikram", "Her father"], hi: ["प्रशांत", "विक्रम", "उसके पिता"], bn: ["প্রশান্ত", "বিক্রম", "ওর বাবা"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What job does Prasanth take in the food truck?", hi: "फ़ूड ट्रक में प्रशांत कौन-सा काम सँभालता है?", bn: "ফুড ট্রাকে প্রশান্ত কোন কাজটা করে?" }, options: { en: ["He keeps the accounts", "He drives the truck", "He is the chef"], hi: ["वह हिसाब-किताब रखता है", "वह ट्रक चलाता है", "वह शेफ़ है"], bn: ["ও হিসেব রাখে", "ও ট্রাক চালায়", "ও শেফ"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-baahubali-the-beginning"
     medium: "film"
@@ -49,11 +49,11 @@ recommendations:
     creator: ["te-s-s-rajamouli"]
     year: 2015
     level: "B1"
-    briefing: { en: "An epic action film about a baby rescued from a river and raised by a hill tribe, and the royal court of Mahishmati where his life changes." }
+    briefing: { en: "An epic action film about a baby rescued from a river and raised by a hill tribe, and the royal court of Mahishmati where his life changes.", hi: "नदी से बचाए गए और एक पहाड़ी क़बीले में पले बच्चे की विशाल एक्शन फ़िल्म, और माहिष्मती का राजदरबार, जहाँ उसकी ज़िंदगी बदल जाती है।", bn: "নদী থেকে বাঁচানো একটা বাচ্চা পাহাড়ি উপজাতির কাছে বড় হয়; সে আর মাহিষ্মতীর রাজসভা, যেখানে তার জীবন বদলে যায়, এই নিয়ে এক মহাকাব্যিক অ্যাকশন ছবি।" }
     questions:
-      - { id: "q1", prompt: { en: "Who adopts the baby who is rescued from the river?" }, options: { en: ["Sanga, the wife of the Amburi chieftain", "Sivagami, the regent", "Devasena"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "For how long has Bhallaladeva kept Devasena imprisoned?" }, options: { en: ["Five years", "Twenty-five years", "Ten years"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What does Sivagami say about the throne after King Vikramadeva dies?" }, options: { en: ["The eldest prince will inherit it", "The court's chief minister will take it", "The more worthy prince will inherit it"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who adopts the baby who is rescued from the river?", hi: "नदी से बचाए गए बच्चे को कौन गोद लेता है?", bn: "নদী থেকে বাঁচানো বাচ্চাটাকে কে দত্তক নেয়?" }, options: { en: ["Sanga, the wife of the Amburi chieftain", "Sivagami, the regent", "Devasena"], hi: ["अंबुरी मुखिया की पत्नी संगा", "राजमाता शिवगामी", "देवसेना"], bn: ["অম্বুরি সর্দারের বউ সঙ্গা", "রাজমাতা শিবগামী", "দেবসেনা"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "For how long has Bhallaladeva kept Devasena imprisoned?", hi: "भल्लालदेव ने देवसेना को कितने समय से क़ैद कर रखा है?", bn: "ভল্লালদেব কত দিন ধরে দেবসেনাকে বন্দি করে রেখেছে?" }, options: { en: ["Five years", "Twenty-five years", "Ten years"], hi: ["पाँच साल", "पच्चीस साल", "दस साल"], bn: ["পাঁচ বছর", "পঁচিশ বছর", "দশ বছর"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does Sivagami say about the throne after King Vikramadeva dies?", hi: "राजा विक्रमदेव की मौत के बाद शिवगामी गद्दी के बारे में क्या कहती है?", bn: "রাজা বিক্রমদেব মারা যাওয়ার পর সিংহাসন নিয়ে শিবগামী কী বলেন?" }, options: { en: ["The eldest prince will inherit it", "The court's chief minister will take it", "The more worthy prince will inherit it"], hi: ["वह सबसे बड़े राजकुमार को मिलेगी", "उसे दरबार का महामंत्री ले लेगा", "वह ज़्यादा योग्य राजकुमार को मिलेगी"], bn: ["সেটা বড় রাজকুমার পাবে", "সেটা রাজসভার প্রধানমন্ত্রী নেবেন", "যে রাজকুমার বেশি যোগ্য, সে-ই পাবে"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-rrr"
     medium: "film"
@@ -61,11 +61,11 @@ recommendations:
     creator: ["te-s-s-rajamouli"]
     year: 2022
     level: "B1"
-    briefing: { en: "An epic period action film set in 1920 under British rule, about a police officer and a rebel from a forest community who first meet as opponents." }
+    briefing: { en: "An epic period action film set in 1920 under British rule, about a police officer and a rebel from a forest community who first meet as opponents.", hi: "अंग्रेज़ी राज में 1920 के दौर की विशाल एक्शन फ़िल्म: एक पुलिस अफ़सर और जंगल में रहने वाले समुदाय का एक बाग़ी, जो पहले एक-दूसरे के विरोधी हैं।", bn: "ব্রিটিশ আমলের 1920 সালের পটভূমিতে এক মহাকাব্যিক অ্যাকশন ছবি: এক পুলিশ অফিসার আর জঙ্গলের এক জনগোষ্ঠীর বিদ্রোহী, যাদের প্রথম পরিচয় প্রতিপক্ষ হিসেবে।" }
     questions:
-      - { id: "q1", prompt: { en: "Who does Catherine recruit to capture Komaram Bheem?" }, options: { en: ["Alluri Sitarama Raju", "Scott Buxton", "Malli"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Where do Scott Buxton and Catherine take Malli?" }, options: { en: ["To London", "To Delhi", "To Hyderabad"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "How do Ram and Bheem first form a bond?" }, options: { en: ["They win a wrestling match", "They share a prison cell", "Each rescues a boy trapped under a burning train wreck"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who does Catherine recruit to capture Komaram Bheem?", hi: "कोमरम भीम को पकड़ने के लिए कैथरीन किसे चुनती है?", bn: "কোমরম ভীমকে ধরার জন্য ক্যাথরিন কাকে লাগায়?" }, options: { en: ["Alluri Sitarama Raju", "Scott Buxton", "Malli"], hi: ["अल्लूरि सीताराम राजु को", "स्कॉट बक्सटन को", "मल्लि को"], bn: ["অল্লূরি সীতারাম রাজুকে", "স্কট বাক্সটনকে", "মল্লিকে"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where do Scott Buxton and Catherine take Malli?", hi: "स्कॉट बक्सटन और कैथरीन मल्लि को कहाँ ले जाते हैं?", bn: "স্কট বাক্সটন আর ক্যাথরিন মল্লিকে কোথায় নিয়ে যায়?" }, options: { en: ["To London", "To Delhi", "To Hyderabad"], hi: ["लंदन", "दिल्ली", "हैदराबाद"], bn: ["লন্ডনে", "দিল্লিতে", "হায়দরাবাদে"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How do Ram and Bheem first form a bond?", hi: "राम और भीम में दोस्ती की शुरुआत कैसे होती है?", bn: "রাম আর ভীমের বন্ধুত্বের শুরু কীভাবে?" }, options: { en: ["They win a wrestling match", "They share a prison cell", "Each rescues a boy trapped under a burning train wreck"], hi: ["वे कुश्ती का मुक़ाबला जीतते हैं", "वे जेल की एक ही कोठरी में रहते हैं", "दोनों मिलकर जलती ट्रेन के मलबे के नीचे फँसे एक लड़के को बचाते हैं"], bn: ["ওরা একটা কুস্তির লড়াই জেতে", "ওরা জেলের একই সেলে থাকে", "দুজনে মিলে জ্বলন্ত ট্রেনের ধ্বংসস্তূপের নিচে আটকে পড়া একটা ছেলেকে বাঁচায়"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-mahanati"
     medium: "film"
@@ -73,11 +73,11 @@ recommendations:
     creator: ["te-nag-ashwin"]
     year: 2018
     level: "B1"
-    briefing: { en: "A biographical drama based on the life of the film actress Savitri, told through a reporter who looks into her story." }
+    briefing: { en: "A biographical drama based on the life of the film actress Savitri, told through a reporter who looks into her story.", hi: "फ़िल्म अभिनेत्री सावित्री की ज़िंदगी पर बनी फ़िल्म, जो उनकी कहानी खोजने वाली एक रिपोर्टर के ज़रिए कही गई है।", bn: "অভিনেত্রী সাবিত্রীর জীবন নিয়ে ছবি; তাঁর কাহিনি খুঁজে বের করা এক রিপোর্টারের মধ্যে দিয়ে গল্পটা বলা।" }
     questions:
-      - { id: "q1", prompt: { en: "Who finds the actress unconscious in 1980?" }, options: { en: ["Her son", "A reporter", "Her husband"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who is given the job of covering her case?" }, options: { en: ["Shankarayya and Savitri", "Madhuravani and Vijay Anthony", "Vijay Anthony alone"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What turns out to be Shankarayya?" }, options: { en: ["A doctor", "Her father", "A roadside statue"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who finds the actress unconscious in 1980?", hi: "1980 में अभिनेत्री को बेहोश हालत में कौन पाता है?", bn: "1980 সালে অভিনেত্রীকে অজ্ঞান অবস্থায় কে দেখতে পায়?" }, options: { en: ["Her son", "A reporter", "Her husband"], hi: ["उनका बेटा", "एक रिपोर्टर", "उनके पति"], bn: ["ওঁর ছেলে", "একজন রিপোর্টার", "ওঁর স্বামী"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who is given the job of covering her case?", hi: "उनके मामले की ख़बर करने का काम किसे मिलता है?", bn: "ওঁর ঘটনাটা কভার করার কাজ কাদের দেওয়া হয়?" }, options: { en: ["Shankarayya and Savitri", "Madhuravani and Vijay Anthony", "Vijay Anthony alone"], hi: ["शंकरय्या और सावित्री को", "मधुरवाणी और विजय एंथनी को", "सिर्फ़ विजय एंथनी को"], bn: ["শঙ্করয়্যা আর সাবিত্রীকে", "মধুরবাণী আর বিজয় অ্যান্টনিকে", "শুধু বিজয় অ্যান্টনিকে"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What turns out to be Shankarayya?", hi: "शंकरय्या असल में क्या निकलता है?", bn: "শঙ্করয়্যা আসলে কী বেরোয়?" }, options: { en: ["A doctor", "Her father", "A roadside statue"], hi: ["एक डॉक्टर", "उसके पिता", "सड़क किनारे की एक मूर्ति"], bn: ["একজন ডাক্তার", "ওর বাবা", "রাস্তার ধারের একটা মূর্তি"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-eega"
     medium: "film"
@@ -85,11 +85,11 @@ recommendations:
     creator: ["te-s-s-rajamouli"]
     year: 2012
     level: "A2"
-    briefing: { en: "A fantasy action film about a man who is murdered and returns as a housefly to take revenge on his killer." }
+    briefing: { en: "A fantasy action film about a man who is murdered and returns as a housefly to take revenge on his killer.", hi: "फ़ैंटेसी एक्शन फ़िल्म: एक आदमी की हत्या हो जाती है, और वह अपने क़ातिल से बदला लेने के लिए मक्खी बनकर लौटता है।", bn: "ফ্যান্টাসি অ্যাকশন ছবি: খুন হওয়া এক যুবক মাছি হয়ে ফিরে আসে, খুনির ওপর বদলা নিতে।" }
     questions:
-      - { id: "q1", prompt: { en: "What does Nani make for a living?" }, options: { en: ["Fireworks", "Furniture", "Films"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who strangles Nani?" }, options: { en: ["Bindu", "Sudeep", "Vijay"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What does Nani come back as?" }, options: { en: ["A bird", "A ghost", "A housefly"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does Nani make for a living?", hi: "नानी रोज़ी-रोटी के लिए क्या बनाता है?", bn: "নানি কী বানিয়ে রোজগার করে?" }, options: { en: ["Fireworks", "Furniture", "Films"], hi: ["आतिशबाज़ी", "फ़र्नीचर", "फ़िल्में"], bn: ["আতশবাজি", "ফার্নিচার", "সিনেমা"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who strangles Nani?", hi: "नानी का गला कौन घोंटता है?", bn: "নানির গলা টিপে ধরে কে?" }, options: { en: ["Bindu", "Sudeep", "Vijay"], hi: ["बिंदु", "सुदीप", "विजय"], bn: ["বিন্দু", "সুদীপ", "বিজয়"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does Nani come back as?", hi: "नानी किस रूप में लौटता है?", bn: "নানি কী হয়ে ফিরে আসে?" }, options: { en: ["A bird", "A ghost", "A housefly"], hi: ["चिड़िया", "भूत", "मक्खी"], bn: ["পাখি", "ভূত", "মাছি"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-swathi-muthyam"
     medium: "film"
@@ -97,11 +97,11 @@ recommendations:
     creator: ["te-k-viswanath"]
     year: 1986
     level: "A2"
-    briefing: { en: "A romantic drama about an elderly man with a cognitive disability who ties a thaali around the neck of a young widow, and the village that is scandalised by it." }
+    briefing: { en: "A romantic drama about an elderly man with a cognitive disability who ties a thaali around the neck of a young widow, and the village that is scandalised by it.", hi: "एक रोमांटिक ड्रामा: मानसिक रूप से कमज़ोर एक उम्रदराज़ आदमी एक जवान विधवा के गले में ताली, यानी मंगलसूत्र, बाँध देता है, और पूरे गाँव में हंगामा मच जाता है।", bn: "রোমান্টিক ড্রামা: বুদ্ধির বিকাশ কম এমন এক বয়স্ক মানুষ এক তরুণী বিধবার গলায় তালি, মানে মঙ্গলসূত্র, বেঁধে দেয়, আর গ্রামে ছিছি পড়ে যায়।" }
     questions:
-      - { id: "q1", prompt: { en: "Who is Sivayya?" }, options: { en: ["An elderly man with a cognitive disability", "A village priest", "A landlord"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who is Lalitha?" }, options: { en: ["Sivayya's sister", "A young widow with a five-year-old son", "A schoolteacher"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "During which festival does Sivayya tie the thaali?" }, options: { en: ["Diwali", "Sankranti", "Sri Rama Navami"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who is Sivayya?", hi: "शिवय्या कौन है?", bn: "শিবয়্যা কে?" }, options: { en: ["An elderly man with a cognitive disability", "A village priest", "A landlord"], hi: ["मानसिक रूप से कमज़ोर एक उम्रदराज़ आदमी", "गाँव का पुजारी", "एक ज़मींदार"], bn: ["বুদ্ধির বিকাশ কম এমন এক বয়স্ক মানুষ", "গ্রামের পুরোহিত", "একজন জমিদার"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who is Lalitha?", hi: "ललिता कौन है?", bn: "ললিতা কে?" }, options: { en: ["Sivayya's sister", "A young widow with a five-year-old son", "A schoolteacher"], hi: ["शिवय्या की बहन", "पाँच साल के बेटे वाली एक जवान विधवा", "स्कूल की टीचर"], bn: ["শিবয়্যার বোন", "পাঁচ বছরের ছেলে আছে এমন এক তরুণী বিধবা", "স্কুলের দিদিমণি"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "During which festival does Sivayya tie the thaali?", hi: "शिवय्या किस त्योहार पर ताली बाँधता है?", bn: "শিবয়্যা কোন উৎসবে তালি বাঁধে?" }, options: { en: ["Diwali", "Sankranti", "Sri Rama Navami"], hi: ["दिवाली", "संक्रांति", "श्रीराम नवमी"], bn: ["দীপাবলি", "সংক্রান্তি", "শ্রীরাম নবমী"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-chivaraku-migiledi"
     medium: "book"
@@ -110,11 +110,11 @@ recommendations:
     year: 1946
     level: "B1"
     script: "telugu"
-    briefing: { en: "A novel by Butchi Babu, serialised from 1946 and published as a book in 1952. Its protagonist's quest brings him into conflict with society and leads him to self-knowledge, acceptance and peace." }
+    briefing: { en: "A novel by Butchi Babu, serialised from 1946 and published as a book in 1952. Its protagonist's quest brings him into conflict with society and leads him to self-knowledge, acceptance and peace.", hi: "बुच्चिबाबु का उपन्यास, जो 1946 से धारावाहिक छपा और 1952 में किताब के रूप में आया। नायक की तलाश उसे समाज से टकराती है और आख़िर में आत्मज्ञान, स्वीकार और शांति तक ले जाती है।", bn: "বুচ্চিবাবুর উপন্যাস, 1946 থেকে ধারাবাহিক ছাপা, বই হয়ে বেরোয় 1952 সালে। নায়কের খোঁজ তাকে সমাজের সঙ্গে সংঘাতে নিয়ে যায়, শেষে পৌঁছে দেয় আত্মজ্ঞান, মেনে নেওয়া আর শান্তিতে।" }
     questions:
-      - { id: "q1", prompt: { en: "Where was the novel first published in serial form?" }, options: { en: ["In the magazine Navodaya", "In the newspaper Andhra Patrika", "In a radio broadcast"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What does the protagonist's quest finally lead him to?" }, options: { en: ["Wealth and a new job", "Self-knowledge, acceptance and peace", "Exile in a foreign city"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Who translated the novel into English?" }, options: { en: ["Katyayani Vidmahe", "Butchi Babu himself", "Kakani Chakrapani"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Where was the novel first published in serial form?", hi: "यह उपन्यास पहली बार धारावाहिक रूप में कहाँ छपा?", bn: "উপন্যাসটা ধারাবাহিক হয়ে প্রথম কোথায় বেরোয়?" }, options: { en: ["In the magazine Navodaya", "In the newspaper Andhra Patrika", "In a radio broadcast"], hi: ["नवोदय पत्रिका में", "आंध्र पत्रिका अख़बार में", "रेडियो प्रसारण में"], bn: ["নবোদয় পত্রিকায়", "অন্ধ্র পত্রিকা খবরের কাগজে", "রেডিওর অনুষ্ঠানে"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What does the protagonist's quest finally lead him to?", hi: "नायक की तलाश आख़िर में उसे किस तक ले जाती है?", bn: "নায়কের খোঁজ শেষে তাকে কোথায় পৌঁছে দেয়?" }, options: { en: ["Wealth and a new job", "Self-knowledge, acceptance and peace", "Exile in a foreign city"], hi: ["दौलत और नई नौकरी तक", "आत्मज्ञान, स्वीकार और शांति तक", "किसी विदेशी शहर में निर्वासन तक"], bn: ["টাকাপয়সা আর নতুন চাকরিতে", "আত্মজ্ঞান, মেনে নেওয়া আর শান্তিতে", "বিদেশের কোনও শহরে নির্বাসনে"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who translated the novel into English?", hi: "उपन्यास का अंग्रेज़ी अनुवाद किसने किया?", bn: "উপন্যাসটা ইংরেজিতে কে অনুবাদ করেছেন?" }, options: { en: ["Katyayani Vidmahe", "Butchi Babu himself", "Kakani Chakrapani"], hi: ["कात्यायनी विद्महे", "ख़ुद बुच्चिबाबु", "काकानि चक्रपाणि"], bn: ["কাত্যায়নী বিদ্মহে", "বুচ্চিবাবু নিজে", "কাকানি চক্রপাণি"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-maidanam"
     medium: "book"
@@ -123,11 +123,11 @@ recommendations:
     year: 1927
     level: "B1"
     script: "telugu"
-    briefing: { en: "A novel by Chalam from 1927 about the life of a woman. It is known for its frank style and for its treatment of women's freedom." }
+    briefing: { en: "A novel by Chalam from 1927 about the life of a woman. It is known for its frank style and for its treatment of women's freedom.", hi: "चलम का 1927 का उपन्यास, एक औरत की ज़िंदगी के बारे में। यह अपनी बेबाक शैली और औरतों की आज़ादी के चित्रण के लिए जाना जाता है।", bn: "চলমের 1927 সালের উপন্যাস, এক নারীর জীবন নিয়ে। খোলামেলা লেখার ভঙ্গি আর নারীর স্বাধীনতার কথা বলার জন্য বইটা পরিচিত।" }
     questions:
-      - { id: "q1", prompt: { en: "In which year was the novel written?" }, options: { en: ["1927", "1952", "1964"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What is the novel chiefly about?" }, options: { en: ["Village politics", "Women's freedom", "The life of a sailor"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "How does the novel treat the relationship between a man and a woman?" }, options: { en: ["Shaped by caste and creed", "Seen only through a family's eyes", "Free of caste and creed"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "In which year was the novel written?", hi: "यह उपन्यास किस साल लिखा गया?", bn: "উপন্যাসটা কোন সালে লেখা?" }, options: { en: ["1927", "1952", "1964"], hi: ["1927", "1952", "1964"], bn: ["1927", "1952", "1964"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the novel chiefly about?", hi: "उपन्यास मुख्य रूप से किस बारे में है?", bn: "উপন্যাসটা মূলত কী নিয়ে?" }, options: { en: ["Village politics", "Women's freedom", "The life of a sailor"], hi: ["गाँव की राजनीति", "औरतों की आज़ादी", "एक नाविक की ज़िंदगी"], bn: ["গ্রামের রাজনীতি", "নারীর স্বাধীনতা", "এক নাবিকের জীবন"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How does the novel treat the relationship between a man and a woman?", hi: "उपन्यास औरत और मर्द के रिश्ते को कैसे दिखाता है?", bn: "উপন্যাসে নারী-পুরুষের সম্পর্ক কীভাবে দেখানো হয়েছে?" }, options: { en: ["Shaped by caste and creed", "Seen only through a family's eyes", "Free of caste and creed"], hi: ["जाति और धर्म के साँचे में ढला", "सिर्फ़ परिवार की नज़र से", "जाति और धर्म से आज़ाद"], bn: ["জাত আর ধর্মের ছাঁচে গড়া", "শুধু পরিবারের চোখ দিয়ে দেখা", "জাত আর ধর্ম থেকে মুক্ত"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-amaravati-kathalu"
     medium: "book"
@@ -136,11 +136,11 @@ recommendations:
     year: 1975
     level: "A2"
     script: "telugu"
-    briefing: { en: "A collection of one hundred short stories about the village of Amaravati near Guntur and the people who live there. The stories were first published in a weekly magazine over about two years." }
+    briefing: { en: "A collection of one hundred short stories about the village of Amaravati near Guntur and the people who live there. The stories were first published in a weekly magazine over about two years.", hi: "गुंटूर के पास के अमरावती गाँव और वहाँ के लोगों की सौ छोटी कहानियों का संग्रह। ये कहानियाँ पहले लगभग दो साल तक एक साप्ताहिक पत्रिका में छपीं।", bn: "গুন্টুরের কাছের অমরাবতী গ্রাম আর সেখানকার মানুষদের নিয়ে একশোটা ছোটগল্পের সংকলন। গল্পগুলো প্রথমে প্রায় দু'বছর ধরে একটা সাপ্তাহিক পত্রিকায় বেরিয়েছিল।" }
     questions:
-      - { id: "q1", prompt: { en: "How many stories are in the collection?" }, options: { en: ["100", "50", "200"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Where were the stories first published?" }, options: { en: ["In the magazine Navodaya", "In the weekly Andhra Jyothi", "On All India Radio"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Near which city is the village of Amaravati?" }, options: { en: ["Tenali", "Vijayawada", "Guntur"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "How many stories are in the collection?", hi: "संग्रह में कितनी कहानियाँ हैं?", bn: "সংকলনে কটা গল্প আছে?" }, options: { en: ["100", "50", "200"], hi: ["100", "50", "200"], bn: ["100", "50", "200"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where were the stories first published?", hi: "कहानियाँ पहली बार कहाँ छपीं?", bn: "গল্পগুলো প্রথম কোথায় বেরোয়?" }, options: { en: ["In the magazine Navodaya", "In the weekly Andhra Jyothi", "On All India Radio"], hi: ["नवोदय पत्रिका में", "साप्ताहिक आंध्र ज्योति में", "ऑल इंडिया रेडियो पर"], bn: ["নবোদয় পত্রিকায়", "সাপ্তাহিক অন্ধ্র জ্যোতিতে", "অল ইন্ডিয়া রেডিওতে"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Near which city is the village of Amaravati?", hi: "अमरावती गाँव किस शहर के पास है?", bn: "অমরাবতী গ্রাম কোন শহরের কাছে?" }, options: { en: ["Tenali", "Vijayawada", "Guntur"], hi: ["तेनालि", "विजयवाड़ा", "गुंटूर"], bn: ["তেনালি", "বিজয়ওয়াড়া", "গুন্টুর"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-veyipadagalu"
     medium: "book"
@@ -149,11 +149,11 @@ recommendations:
     year: 1937
     level: "B1"
     script: "telugu"
-    briefing: { en: "A long novel about village life, written in 1934 for a competition and later published as a serial. Its title refers to the hoods of a serpent god who protects the village." }
+    briefing: { en: "A long novel about village life, written in 1934 for a competition and later published as a serial. Its title refers to the hoods of a serpent god who protects the village.", hi: "गाँव की ज़िंदगी पर लंबा उपन्यास, 1934 में एक प्रतियोगिता के लिए लिखा गया और बाद में धारावाहिक छपा। शीर्षक गाँव की रक्षा करने वाले नाग देवता के फनों की ओर इशारा करता है।", bn: "গ্রামজীবন নিয়ে লম্বা উপন্যাস, 1934 সালে একটা প্রতিযোগিতার জন্য লেখা, পরে ধারাবাহিক হয়ে বেরোয়। নামটা গ্রামের রক্ষাকর্তা নাগদেবতার ফণার কথা বলে।" }
     questions:
-      - { id: "q1", prompt: { en: "Which competition was the novel written for?" }, options: { en: ["An Andhra University competition", "A film script contest", "A Sahitya Akademi prize"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who wrote the novel down as Viswanatha dictated it?" }, options: { en: ["His son", "His younger brother Venkateswarlu", "His teacher Chellapilla Venkata Sastry"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What do the hoods in the title refer to?" }, options: { en: ["Cloaks worn by village priests", "Umbrellas carried at a festival", "The hoods of a thousand-hooded serpent god"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Which competition was the novel written for?", hi: "यह उपन्यास किस प्रतियोगिता के लिए लिखा गया था?", bn: "উপন্যাসটা কোন প্রতিযোগিতার জন্য লেখা?" }, options: { en: ["An Andhra University competition", "A film script contest", "A Sahitya Akademi prize"], hi: ["आंध्र विश्वविद्यालय की प्रतियोगिता", "फ़िल्म की पटकथा की प्रतियोगिता", "साहित्य अकादमी का एक पुरस्कार"], bn: ["অন্ধ্র বিশ্ববিদ্যালয়ের প্রতিযোগিতা", "সিনেমার চিত্রনাট্যের প্রতিযোগিতা", "সাহিত্য অকাদেমির একটা পুরস্কার"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who wrote the novel down as Viswanatha dictated it?", hi: "विश्वनाथ बोलते गए, तो उपन्यास लिखा किसने?", bn: "বিশ্বনাথ মুখে বলে গেছেন, উপন্যাসটা লিখে নিয়েছেন কে?" }, options: { en: ["His son", "His younger brother Venkateswarlu", "His teacher Chellapilla Venkata Sastry"], hi: ["उनके बेटे ने", "उनके छोटे भाई वेंकटेश्वरलु ने", "उनके गुरु चेल्लपिल्ल वेंकट शास्त्री ने"], bn: ["তাঁর ছেলে", "তাঁর ছোট ভাই বেঙ্কটেশ্বরলু", "তাঁর গুরু চেল্লপিল্ল বেঙ্কট শাস্ত্রী"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What do the hoods in the title refer to?", hi: "शीर्षक में 'पडगलु' (फन) किसके हैं?", bn: "নামের 'পডগলু' (ফণা) বলতে কী বোঝানো হয়েছে?" }, options: { en: ["Cloaks worn by village priests", "Umbrellas carried at a festival", "The hoods of a thousand-hooded serpent god"], hi: ["गाँव के पुजारियों के ओढ़े हुए लबादे", "त्योहार में उठाए जाने वाले छत्र", "हज़ार फन वाले नाग देवता के फन"], bn: ["গ্রামের পুরোহিতদের গায়ের চাদর", "উৎসবে বয়ে নিয়ে যাওয়া ছাতা", "হাজার ফণাওয়ালা নাগদেবতার ফণা"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "te-rec-pathala-bhairavi"
     medium: "film"
@@ -161,12 +161,12 @@ recommendations:
     creator: ["te-k-v-reddy"]
     year: 1951
     level: "A2"
-    briefing: { en: "A 1951 fantasy film about a gardener's son who must gain great wealth before he can marry, and a sorcerer who seeks a statuette that grants any wish." }
+    briefing: { en: "A 1951 fantasy film about a gardener's son who must gain great wealth before he can marry, and a sorcerer who seeks a statuette that grants any wish.", hi: "1951 की फ़ैंटेसी फ़िल्म: माली के बेटे को शादी से पहले बहुत सारी दौलत कमानी है, और एक जादूगर ऐसी मूर्ति की तलाश में है जो हर इच्छा पूरी कर दे।", bn: "1951 সালের ফ্যান্টাসি ছবি: বিয়ের আগে মালির ছেলেকে প্রচুর ধনসম্পদ জোগাড় করতে হবে, আর এক জাদুকর খুঁজছে এমন একটা মূর্তি যা যে কোনও ইচ্ছে পূরণ করে।" }
     questions:
-      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["K. V. Reddy", "N. T. Rama Rao", "Nagi Reddi"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "How much wealth must the gardener's son amass before he can marry?" }, options: { en: ["Wealth equal to the sorcerer", "Wealth equal to the king of Ujjain", "Wealth equal to a whole village"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What must the sorcerer sacrifice to gain access to the statuette?" }, options: { en: ["A black goat", "His own daughter", "An intelligent and brave young man"] }, answer: 3 }
-      - { id: "q4", prompt: { en: "What can the statuette grant?" }, options: { en: ["Any wish", "Eternal youth", "Victory in war"] }, answer: 1 }
+      - { id: "q1", prompt: { en: "Who directed the film?", hi: "फ़िल्म का निर्देशन किसने किया?", bn: "ছবিটা কার পরিচালনা?" }, options: { en: ["K. V. Reddy", "N. T. Rama Rao", "Nagi Reddi"], hi: ["के. वी. रेड्डी", "एन. टी. रामाराव", "नागी रेड्डी"], bn: ["কে. ভি. রেড্ডি", "এন. টি. রামা রাও", "নাগি রেড্ডি"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "How much wealth must the gardener's son amass before he can marry?", hi: "शादी से पहले माली के बेटे को कितनी दौलत जुटानी है?", bn: "বিয়ে করতে হলে মালির ছেলেকে কত সম্পদ জোগাড় করতে হবে?" }, options: { en: ["Wealth equal to the sorcerer", "Wealth equal to the king of Ujjain", "Wealth equal to a whole village"], hi: ["जादूगर जितनी दौलत", "उज्जैन के राजा जितनी दौलत", "पूरे गाँव जितनी दौलत"], bn: ["জাদুকরের সমান সম্পদ", "উজ্জয়িনীর রাজার সমান সম্পদ", "গোটা গ্রামের সমান সম্পদ"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What must the sorcerer sacrifice to gain access to the statuette?", hi: "मूर्ति पाने के लिए जादूगर को किसकी बलि देनी है?", bn: "মূর্তিটা পেতে জাদুকরকে কী বলি দিতে হবে?" }, options: { en: ["A black goat", "His own daughter", "An intelligent and brave young man"], hi: ["काले बकरे की", "अपनी ही बेटी की", "एक समझदार और बहादुर नौजवान की"], bn: ["একটা কালো ছাগল", "নিজের মেয়েকে", "একজন বুদ্ধিমান, সাহসী যুবককে"] }, answer: 3 }
+      - { id: "q4", prompt: { en: "What can the statuette grant?", hi: "मूर्ति क्या दे सकती है?", bn: "মূর্তিটা কী দিতে পারে?" }, options: { en: ["Any wish", "Eternal youth", "Victory in war"], hi: ["कोई भी इच्छा पूरी कर सकती है", "हमेशा की जवानी", "जंग में जीत"], bn: ["যে কোনও ইচ্ছে পূরণ", "চিরযৌবন", "যুদ্ধে জয়"] }, answer: 1 }
     tags: ["unreviewed"]
   - id: "te-rec-kanyasulkam"
     medium: "play"
@@ -174,11 +174,11 @@ recommendations:
     creator: ["te-gurajada-apparao"]
     year: 1892
     level: "B1"
-    briefing: { en: "A play from 1892 about the custom of bride price among priestly Brahmins. It is one of the earliest modern Telugu plays to deal with social issues." }
+    briefing: { en: "A play from 1892 about the custom of bride price among priestly Brahmins. It is one of the earliest modern Telugu plays to deal with social issues.", hi: "1892 का नाटक, पुरोहित ब्राह्मणों में दुल्हन की क़ीमत लेने की प्रथा के बारे में। यह सामाजिक मुद्दे उठाने वाले शुरुआती आधुनिक तेलुगु नाटकों में से एक है।", bn: "1892 সালের নাটক, পুরোহিত ব্রাহ্মণদের মধ্যে কন্যাপণের রেওয়াজ নিয়ে। সামাজিক সমস্যা নিয়ে লেখা একেবারে গোড়ার দিকের আধুনিক তেলুগু নাটকগুলোর একটা।" }
     questions:
-      - { id: "q1", prompt: { en: "What practice does the play portray?" }, options: { en: ["Widow remarriage", "Bride price", "Child labour"] }, answer: 2 }
-      - { id: "q2", prompt: { en: "Among which community was this practice common, in the play?" }, options: { en: ["Farmers in coastal villages", "Merchants of Madras", "Priestly Brahmins in Telugu-speaking areas"] }, answer: 3 }
-      - { id: "q3", prompt: { en: "In which year was the first version of the play written?" }, options: { en: ["1892", "1909", "1915"] }, answer: 1 }
+      - { id: "q1", prompt: { en: "What practice does the play portray?", hi: "नाटक किस प्रथा को दिखाता है?", bn: "নাটকে কোন প্রথা দেখানো হয়েছে?" }, options: { en: ["Widow remarriage", "Bride price", "Child labour"], hi: ["विधवा विवाह", "कन्या शुल्क, यानी दुल्हन की क़ीमत", "बाल मज़दूरी"], bn: ["বিধবা বিবাহ", "কন্যাপণ", "শিশুশ্রম"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Among which community was this practice common, in the play?", hi: "नाटक में यह प्रथा किस समुदाय में आम थी?", bn: "নাটকে এই প্রথা কোন সমাজে চালু ছিল?" }, options: { en: ["Farmers in coastal villages", "Merchants of Madras", "Priestly Brahmins in Telugu-speaking areas"], hi: ["तटीय गाँवों के किसानों में", "मद्रास के व्यापारियों में", "तेलुगु भाषी इलाक़ों के पुरोहित ब्राह्मणों में"], bn: ["উপকূলের গ্রামের চাষিদের মধ্যে", "মাদ্রাজের ব্যবসায়ীদের মধ্যে", "তেলুগুভাষী এলাকার পুরোহিত ব্রাহ্মণদের মধ্যে"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "In which year was the first version of the play written?", hi: "नाटक का पहला रूप किस साल लिखा गया?", bn: "নাটকটার প্রথম পাঠ কোন সালে লেখা?" }, options: { en: ["1892", "1909", "1915"], hi: ["1892", "1909", "1915"], bn: ["1892", "1909", "1915"] }, answer: 1 }
     tags: ["unreviewed"]
   - id: "te-rec-maa-telugu-talliki"
     medium: "song"
@@ -186,10 +186,10 @@ recommendations:
     creator: ["te-shankarambadi-sundarachari"]
     year: 1942
     level: "A2"
-    briefing: { en: "The state song of Andhra Pradesh. It honours Mother Telugu as a sacred symbol of the Telugu people and names the rivers, culture and literature of the region." }
+    briefing: { en: "The state song of Andhra Pradesh. It honours Mother Telugu as a sacred symbol of the Telugu people and names the rivers, culture and literature of the region.", hi: "आंध्र प्रदेश का राज्य गीत। यह तेलुगु माँ को तेलुगु लोगों के पावन प्रतीक के रूप में मान देता है और इस इलाक़े की नदियों, संस्कृति और साहित्य के नाम लेता है।", bn: "অন্ধ্রপ্রদেশের রাজ্য সংগীত। তেলুগু মাকে তেলুগু মানুষের পবিত্র প্রতীক হিসেবে সম্মান জানায় এই গান, আর এখানকার নদী, সংস্কৃতি আর সাহিত্যের কথা বলে।" }
     questions:
-      - { id: "q1", prompt: { en: "Which state's official song is this?" }, options: { en: ["Tamil Nadu", "Andhra Pradesh", "Karnataka"] }, answer: 2 }
-      - { id: "q2", prompt: { en: "Who wrote the words of the song?" }, options: { en: ["Gurajada Apparao", "Viswanatha Satyanarayana", "Shankarambadi Sundarachari"] }, answer: 3 }
-      - { id: "q3", prompt: { en: "Which 1942 film was the song first composed for?" }, options: { en: ["Deena Bandhu", "Pathala Bhairavi", "Maya Bazaar"] }, answer: 1 }
-      - { id: "q4", prompt: { en: "Who composed and sang the first version of the song?" }, options: { en: ["Ghantasala", "Tanguturi Suryakumari", "S. Rajeswara Rao"] }, answer: 2 }
+      - { id: "q1", prompt: { en: "Which state's official song is this?", hi: "यह किस राज्य का आधिकारिक गीत है?", bn: "এটা কোন রাজ্যের সরকারি গান?" }, options: { en: ["Tamil Nadu", "Andhra Pradesh", "Karnataka"], hi: ["तमिलनाडु", "आंध्र प्रदेश", "कर्नाटक"], bn: ["তামিলনাড়ু", "অন্ধ্রপ্রদেশ", "কর্ণাটক"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Who wrote the words of the song?", hi: "गीत के बोल किसने लिखे?", bn: "গানটার কথা কার লেখা?" }, options: { en: ["Gurajada Apparao", "Viswanatha Satyanarayana", "Shankarambadi Sundarachari"], hi: ["गुरजाडा अप्पाराव", "विश्वनाथ सत्यनारायण", "शंकरंबाडि सुंदराचारि"], bn: ["গুরজাডা আপ্পারাও", "বিশ্বনাথ সত্যনারায়ণ", "শঙ্করম্বাডি সুন্দরাচারি"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which 1942 film was the song first composed for?", hi: "यह गीत सबसे पहले 1942 की किस फ़िल्म के लिए रचा गया था?", bn: "গানটা প্রথমে 1942 সালের কোন ছবির জন্য বাঁধা হয়েছিল?" }, options: { en: ["Deena Bandhu", "Pathala Bhairavi", "Maya Bazaar"], hi: ["दीन बंधु", "पाताल भैरवी", "माया बाज़ार"], bn: ["দীনবন্ধু", "পাতাল ভৈরবী", "মায়া বাজার"] }, answer: 1 }
+      - { id: "q4", prompt: { en: "Who composed and sang the first version of the song?", hi: "गीत को सबसे पहले किसने सुर में पिरोया और गाया?", bn: "গানটার প্রথম সুর দিয়ে গেয়েছিলেন কে?" }, options: { en: ["Ghantasala", "Tanguturi Suryakumari", "S. Rajeswara Rao"], hi: ["घंटसाल", "टंगुटूरि सूर्यकुमारी", "एस. राजेश्वर राव"], bn: ["ঘণ্টসালা", "টঙ্গুটূরি সূর্যকুমারী", "এস. রাজেশ্বর রাও"] }, answer: 2 }
     tags: ["unreviewed"]

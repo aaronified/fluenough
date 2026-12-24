@@ -1,0 +1,20 @@
+schema: 1
+id: "te-hi-grammar-nouns"
+kind: "layer"
+core: "te-grammar-nouns"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "संज्ञा: बहुवचन और कारक"
+description: "बहुवचन, और 'में', 'को' और 'से' वाले प्रत्यय, जो अक्सर बदले हुए मूल पर लगते हैं। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "संज्ञा के रूप"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "illu": "घर"
+    "pustakam": "किताब"
+    "dukaanam": "दुकान"
+    "gadi": "कमरा"
+    "bassu": "बस"
+  notes: "-లు (-lu) से बहुवचन बनता है। प्रत्यय से पहले बहुत-सी संज्ञाओं का मूल बदल जाता है: ఇల్లు (illu) से ఇంటి- (iṇṭi-) (ఇంటికి (iṇṭiki), घर को), और -ం (am) वाली संज्ञा में -ఆని- (-āni-) आता है (పుస్తకానికి (pustakāniki))।"

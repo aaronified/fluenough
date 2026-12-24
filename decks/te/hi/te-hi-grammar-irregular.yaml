@@ -1,0 +1,21 @@
+schema: 1
+id: "te-hi-grammar-irregular"
+kind: "layer"
+core: "te-grammar-irregular"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "अनियमित क्रियाएँ"
+description: "आम क्रियाएँ जिनका मूल एक काल से दूसरे में बदल जाता है। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "अनियमित क्रियाएँ"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "raavadam": "आना"
+    "ivvadam": "देना"
+    "tinadam": "खाना"
+    "tiisukoovadam": "लेना"
+    "chuudadam": "देखना"
+    "velladam": "जाना"
+  notes: "इनका मूल बदल जाता है: రావడం (आना) से వచ్చాను (vaccānu), వస్తాను (vastānu) और రండి (raṇḍi); ఇవ్వడం (देना) से ఇచ్చాను (iccānu), ఇస్తాను (istānu)।"
