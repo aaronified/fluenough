@@ -6,15 +6,20 @@ Deck meanings, notes and titles in Hindi and Bengali, so a course can be learnt 
 
 > "Next we need content translations. Telugu, kannada, marathi, tamil, and malayalam from Hindi and Bengali. Then all languages from Hindi and Bengali. After the fixes. Put one opus session for each (3 together)."
 
+Later the same day, replacing the last sentence:
+
+> "put one single agent on the content translations. and once the app translations are done, do a release"
+
 ## Order
 
 | Step | What |
 |---|---|
-| 0 | The app review's fixes are merged |
 | 1 | Telugu, Kannada, Marathi, Tamil, Malayalam from Hindi and Bengali |
 | 2 | Every other course from Hindi and Bengali |
 
-One Opus session per course, three at a time. A session writes both languages of its course.
+One Opus agent, in its own session, takes one course at a time and writes both its languages. It does not wait for the app review's fixes to merge: layers are on `decks-live`.
+
+The release the owner asked for is of the app, so it waits for the app's fixes, the translation ones included, and not for these layers: deck content is not part of a release.
 
 ## How
 
