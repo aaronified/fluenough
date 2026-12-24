@@ -1,0 +1,66 @@
+schema: 1
+id: "gom-bn-phrasebook"
+kind: "layer"
+core: "gom-phrasebook"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ফ্রেজবুক: প্রথম কথাবার্তা"
+description: "গোয়ার কোঙ্কণির প্রথম কথাবার্তা, শব্দ শেখার আগেই বলার জন্য: নমস্কার, ধন্যবাদ, হ্যাঁ আর না, সাহায্য চাওয়া, আস্তে বলতে বলা, আর নিজের নাম বলা। গোয়ার কোঙ্কণিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "gom-9001":
+    native: "নমস্কার"
+    bases: { "Dev": "ভগবান" }
+  "gom-9002":
+    native: "সুপ্রভাত"
+    bases: { "Dev": "ভগবান", "dis": "দিন" }
+  "gom-9003":
+    native: "শুভরাত্রি"
+    bases: { "Shubh": "শুভ", "ratti": "রাত" }
+  "gom-9004":
+    native: "আবার দেখা হবে"
+    bases: { "Bhetam": "আবার দেখা হবে" }
+  "gom-9005":
+    native: "দয়া করে"
+    bases: { "Mhoji": "দয়া করে", "dea": "দেওয়া" }
+  "gom-9006":
+    native: "ধন্যবাদ"
+    bases: { "Dhonvad": "ধন্যবাদ" }
+  "gom-9007":
+    native: "না না, ঠিক আছে"
+    bases: { "Kai": "কিছু; ব্যাপার", "na": "না; নয়" }
+  "gom-9008":
+    native: "মাফ করো; সরি"
+    bases: { "Kxmo": "মাফ", "kor": "করা" }
+  "gom-9009":
+    native: "হ্যাঁ"
+  "gom-9010":
+    native: "না"
+    bases: { "Nhoy": "না" }
+  "gom-9011":
+    native: "আমি বুঝি না"
+    bases: { "samzona": "বোঝা", "nhoy": "না; নয়" }
+  "gom-9013":
+    native: "একটু আস্তে আস্তে বলুন"
+    bases: { "Mhoji": "দয়া করে", "hallu": "আস্তে আস্তে; ধীরে", "bola": "কথা বলা" }
+  "gom-9014":
+    native: "তুমি ইংরেজি বলো?"
+    bases: { "Inglez": "ইংরেজি", "bolta": "বলো" }
+  "gom-9015":
+    native: "আপনি কেমন আছেন?"
+    bases: { "Kaśẽ": "কীভাবে; কেমন", "āsati": "আছেন", "tumhi": "আপনি; আপনারা (সম্মানের, বহুবচন)" }
+  "gom-9016":
+    native: "আমি ভালো আছি"
+    bases: { "bore": "ভালো", "asa": "আছি" }
+  "gom-9017":
+    native: "তোমার নাম কী?"
+    bases: { "Tujem": "তোমার", "kitem": "কী" }
+  "gom-9018":
+    native: "আমার নাম"
+    bases: { "Mhojem": "আমার" }
+  "gom-9019":
+    native: "বাথরুমটা কোথায়?"
+    bases: { "Toilet": "শৌচালয়; টয়লেট", "khoy": "কোথায়", "asa": "আছে" }
+  "gom-9020":
+    native: "আমাকে সাহায্য করো!"
+    bases: { "Mhaka": "আমাকে", "modh": "সাহায্য", "kor": "করা" }
