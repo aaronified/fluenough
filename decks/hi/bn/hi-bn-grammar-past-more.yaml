@@ -3,12 +3,16 @@ id: "hi-bn-grammar-past-more"
 kind: "layer"
 core: "hi-grammar-past-more"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করছিলাম, করতাম, গিয়েছিলাম"
+description: "আরও তিন রকম অতীত: কী হচ্ছিল, কী হতো, আর কী আগেই হয়ে গিয়েছিল। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "ঘটমান অতীত, অভ্যাসের অতীত আর পুরাঘটিত অতীত"
   slot_name: "পুরুষ আর লিঙ্গ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
     "karnaa-rahaa": "করা"
     "karnaa-taa": "করা"
     "jaanaa-gayaa": "যাওয়া"
+  notes: "প্রতিটায় চেনা রূপের সঙ্গে था (thā), थी (thī), थे (thē) বা थीं (thīm̐) বসে: कर रहा था (kar rahā thā), করছিল; करता था (kartā thā), করত; गया था (gayā thā), গিয়েছিল। বেশ কিছুদিন আগের কথায় गया था (gayā thā) সাধারণ অতীতের কাজও করে: पिछले साल मैं दिल्ली गया था (pichlē sāl maim̐ dillī gayā thā), আমি গত বছর দিল্লি গিয়েছিলাম।"

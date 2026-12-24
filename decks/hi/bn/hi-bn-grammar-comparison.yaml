@@ -3,11 +3,25 @@ id: "hi-bn-grammar-comparison"
 kind: "layer"
 core: "hi-grammar-comparison"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "তুলনা: চেয়ে, আরও আর সবচেয়ে"
+description: "একটা জিনিস আরেকটার চেয়ে বেশি, বা সবচেয়ে বেশি, তা কীভাবে বলে: যার সঙ্গে তুলনা তার পরে से (se), আর বিশেষণের আগে सबसे (sabse)। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "তুলনা: চেয়ে, আরও আর সবচেয়ে"
+  slot_name: "তুলনা"
   prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "more, with ज़्यादा (zyādā)": "আরও, ज़्यादा (zyādā) দিয়ে"
+    "than, with से (se)": "চেয়ে, से (se) দিয়ে"
+    "most, with सबसे (sabse)": "সবচেয়ে, सबसे (sabse) দিয়ে"
   entries:
     "badaa": "বড়"
     "chhotaa": "ছোট"
+    "lambaa": "লম্বা"
     "achchhaa": "ভালো"
+    "garam": "গরম"
+    "thandaa": "ঠান্ডা"
+    "tez": "দ্রুত; ধারালো"
+    "meetha": "মিষ্টি"
+  notes: "যার সঙ্গে তুলনা তার পরে से (se) বসান: राम श्याम से लंबा है (rām śyām se lambā hai), রাম শ্যামের চেয়ে লম্বা। বিশেষণ পুংলিঙ্গ একবচনেই থাকে। আগে सबसे (sabse) বসলে 'সবচেয়ে': सबसे बड़ा (sabse baṛā), সবচেয়ে বড়। রোজকার কথায় 'আরও' বা 'বেশি' বোঝাতে আগে ज़्यादा (zyādā) বসে।"
