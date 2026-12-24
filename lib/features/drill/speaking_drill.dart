@@ -85,6 +85,7 @@ class SpeakingDrill extends StatelessWidget {
                   language: language,
                   spoken: true,
                 ),
+      wrong: answer?.isWrong ?? false,
       actions: _actions(context, l10n),
     );
   }

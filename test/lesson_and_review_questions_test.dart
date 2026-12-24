@@ -528,6 +528,18 @@ cards:
       },
     );
 
+    testWidgets('wrong at large text, what was heard is brought into view '
+        '(#2455)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      final handle = tester.ensureSemantics();
+      final speech = FixedSpeechEngine(onDevice: <String>{'es'});
+      await pumpSpeaking(tester, speech);
+      speech.next = const <SpeechAlternative>[SpeechAlternative('zxq wvk')];
+      await speak(tester);
+      expect(find.text('zxq wvk').hitTestable(), findsOneWidget);
+      handle.dispose();
+    });
+
     testWidgets('nothing heard asks again and records nothing', (tester) async {
       usePhone(tester);
       final handle = tester.ensureSemantics();

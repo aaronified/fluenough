@@ -194,6 +194,9 @@ class TypedAnswer {
 
   bool get gaveUp => graded == null;
 
+  /// Whether the answer is marked wrong, as one given up is.
+  bool get isWrong => gaveUp || graded!.outcome == AnswerOutcome.wrong;
+
   bool get awaitsJudgement => grade == null;
 }
 

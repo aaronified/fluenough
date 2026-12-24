@@ -298,6 +298,7 @@ class DrillFrame extends StatefulWidget {
     this.progress,
     this.belowCard,
     this.feedback,
+    this.wrong = false,
     this.actions = const <Widget>[],
     this.report,
     this.needsSound = false,
@@ -366,6 +367,10 @@ class DrillFrame extends StatefulWidget {
   /// A `FeedbackBanner`, once the answer is in.
   final Widget? feedback;
 
+  /// Whether [feedback] marks the answer wrong, where it is not itself a
+  /// `FeedbackBanner` that says so.
+  final bool wrong;
+
   /// The buttons at the foot, stacked 10 apart: "Show answer", the rating
   /// row, "Don't know" and "Check", "Continue".
   final List<Widget> actions;
@@ -375,11 +380,14 @@ class DrillFrame extends StatefulWidget {
 }
 
 class _DrillFrameState extends State<DrillFrame> {
-  /// The first of [DrillFrame.belowCard], where the answers are.
+  /// [DrillFrame.belowCard], where the answers are.
   final GlobalKey _answers = GlobalKey();
 
-  static bool _isWrong(Widget? feedback) =>
-      feedback is FeedbackBanner && feedback.kind == FeedbackKind.wrong;
+  bool get _isWrong {
+    final feedback = widget.feedback;
+    return widget.wrong ||
+        (feedback is FeedbackBanner && feedback.kind == FeedbackKind.wrong);
+  }
 
   @override
   void didUpdateWidget(DrillFrame old) {
@@ -387,7 +395,7 @@ class _DrillFrameState extends State<DrillFrame> {
     // Marked wrong, the card grows with what its lesson showed, which would
     // push the marked answers under the foot: they are brought back into
     // view, together (#2455).
-    if (old.feedback == null && _isWrong(widget.feedback)) {
+    if (old.feedback == null && widget.feedback != null && _isWrong) {
       WidgetsBinding.instance.addPostFrameCallback((_) => _showAnswers());
     }
   }
@@ -482,11 +490,22 @@ class _DrillFrameState extends State<DrillFrame> {
             compact: compact,
             snug: widget.snugCard,
           ),
-          if (belowCard != null)
-            for (final (i, below) in belowCard.indexed) ...<Widget>[
-              SizedBox(height: gap),
-              if (i == 0) KeyedSubtree(key: _answers, child: below) else below,
-            ],
+          if (belowCard != null && belowCard.isNotEmpty) ...<Widget>[
+            SizedBox(height: gap),
+            // One column for all of them, so that a keyed answer field stays
+            // in it, with its focus and text, as what is above it comes and
+            // goes with the keyboard.
+            Column(
+              key: _answers,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: <Widget>[
+                for (final (i, below) in belowCard.indexed) ...<Widget>[
+                  if (i > 0) SizedBox(height: gap),
+                  below,
+                ],
+              ],
+            ),
+          ],
         ],
       ),
     );
