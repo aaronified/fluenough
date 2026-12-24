@@ -1,0 +1,31 @@
+schema: 1
+id: "ta-bn-directions"
+kind: "layer"
+core: "ta-directions"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ta-0230":
+    examples:
+      "இது வலது கை.":
+        bases: { "கை": "হাত" }
+  "ta-0231":
+    examples:
+      "இது இடது கை.":
+        bases: { "கை": "হাত" }
+  "ta-0235":
+    native: "পূর্ব; পুব"
+    examples:
+      "கிழக்கு பக்கம் போ.":
+        bases: { "கிழக்கு": "পূর্ব; পুব" }
+      "இது கிழக்கு.":
+        bases: { "கிழக்கு": "পূর্ব; পুব" }
+  "ta-0237":
+    examples:
+      "தெரு அருகில் இருக்கிறது.":
+        bases: { "இருக்கிறது": "আছে; இரு (iru) (থাকা) থেকে" }
+  "ta-6464":
+    bases: { "கோயிலுக்கு": "মন্দির", "எப்படிப்": "কীভাবে; কেমন", "போகலாம்": "যাওয়া" }
+  "ta-6465":
+    bases: { "போங்கள்": "যাওয়া" }

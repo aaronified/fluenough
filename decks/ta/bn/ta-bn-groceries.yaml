@@ -1,0 +1,19 @@
+schema: 1
+id: "ta-bn-groceries"
+kind: "layer"
+core: "ta-groceries"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ta-0219":
+    native: "নুন"
+    examples:
+      "உப்பு அதிகம்.":
+        bases: { "உப்பு": "নুন" }
+      "கொஞ்சம் உப்பு வை.":
+        bases: { "உப்பு": "নুন" }
+  "ta-0221":
+    examples:
+      "காய்கறி மேலே இருக்கிறது.":
+        bases: { "இருக்கிறது": "আছে; இரு (iru) (থাকা) থেকে" }

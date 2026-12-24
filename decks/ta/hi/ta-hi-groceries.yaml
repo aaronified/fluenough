@@ -1,0 +1,19 @@
+schema: 1
+id: "ta-hi-groceries"
+kind: "layer"
+core: "ta-groceries"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ta-0219":
+    native: "नमक"
+    examples:
+      "உப்பு அதிகம்.":
+        bases: { "உப்பு": "नमक" }
+      "கொஞ்சம் உப்பு வை.":
+        bases: { "உப்பு": "नमक" }
+  "ta-0221":
+    examples:
+      "காய்கறி மேலே இருக்கிறது.":
+        bases: { "இருக்கிறது": "है; இரு (iru) (होना) से" }

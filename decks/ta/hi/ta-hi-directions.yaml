@@ -1,0 +1,31 @@
+schema: 1
+id: "ta-hi-directions"
+kind: "layer"
+core: "ta-directions"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "ta-0230":
+    examples:
+      "இது வலது கை.":
+        bases: { "கை": "हाथ" }
+  "ta-0231":
+    examples:
+      "இது இடது கை.":
+        bases: { "கை": "हाथ" }
+  "ta-0235":
+    native: "पूरब"
+    examples:
+      "கிழக்கு பக்கம் போ.":
+        bases: { "கிழக்கு": "पूरब" }
+      "இது கிழக்கு.":
+        bases: { "கிழக்கு": "पूरब" }
+  "ta-0237":
+    examples:
+      "தெரு அருகில் இருக்கிறது.":
+        bases: { "இருக்கிறது": "है; இரு (iru) (होना) से" }
+  "ta-6464":
+    bases: { "கோயிலுக்கு": "मंदिर", "எப்படிப்": "कैसे", "போகலாம்": "जाना" }
+  "ta-6465":
+    bases: { "போங்கள்": "जाना" }
