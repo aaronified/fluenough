@@ -9,15 +9,15 @@ language: "ks"
 license: "CC-BY-SA-4.0"
 eras:
   - id: "medieval"
-    name: { en: "Fourteenth to sixteenth centuries" }
+    name: { en: "Fourteenth to sixteenth centuries", hi: "चौदहवीं से सोलहवीं सदी", bn: "চতুর্দশ থেকে ষোড়শ শতক" }
     from: 1300
     to: 1600
   - id: "xix"
-    name: { en: "Eighteenth and nineteenth centuries" }
+    name: { en: "Eighteenth and nineteenth centuries", hi: "अठारहवीं और उन्नीसवीं सदी", bn: "অষ্টাদশ আর ঊনবিংশ শতক" }
     from: 1750
     to: 1900
   - id: "xx"
-    name: { en: "Twentieth century and after" }
+    name: { en: "Twentieth century and after", hi: "बीसवीं सदी और उसके बाद", bn: "বিংশ শতক আর তার পরে" }
     from: 1900
     to: null
 creators:
@@ -25,206 +25,294 @@ creators:
   - id: "ks-aamir-bashir"
     name:
       en: { text: "Aamir Bashir" }
+      hi: { text: "आमिर बशीर", reading: "āmir baśīr" }
+      bn: { text: "আমির বশির", reading: "āmir bośir" }
     born: 1970
     living: true
     era: "xx"
     bio:
       en: "Aamir Bashir is an Indian actor, film producer and director who works in Hindi films, born and raised in Kashmir. For his directorial debut Harud he won the National Film Award for Best Urdu Feature Film at the 60th National Film Awards."
+      hi: "आमिर बशीर हिंदी फ़िल्मों के भारतीय अभिनेता, निर्माता और निर्देशक हैं; उनका जन्म और पालन-पोषण कश्मीर में हुआ। निर्देशक के रूप में उनकी पहली फ़िल्म \"हारुद\" को 60वें राष्ट्रीय फ़िल्म पुरस्कारों में सर्वश्रेष्ठ उर्दू फ़ीचर फ़िल्म का पुरस्कार मिला।"
+      bn: "আমির বশির হিন্দি ছবির ভারতীয় অভিনেতা, প্রযোজক ও পরিচালক; তাঁর জন্ম আর বড় হওয়া কাশ্মীরে। পরিচালক হিসেবে তাঁর প্রথম ছবি \"হারুদ\" 60তম জাতীয় চলচ্চিত্র পুরস্কারে সেরা উর্দু কাহিনিচিত্রের পুরস্কার পায়।"
   # Wikipedia: Lalleshwari
   - id: "ks-lal-ded"
     name:
       ks: { text: "لَل دؠد", reading: "lal dyad", ipa: "lal d̪ʲad̪" }
       en: { text: "Lal Ded" }
+      hi: { text: "लल द्यद", reading: "lal dyad" }
+      bn: { text: "লাল দেদ", reading: "lāl ded" }
     born: { year: 1320, circa: true }
     died: { year: 1392, circa: true }
     era: "medieval"
     bio:
       en: "Lalleshwari, also commonly known as Lal Ded, was a Kashmiri mystic of the Kashmir Shaivism school of Hindu philosophy. She was the creator of the style of mystic poetry called vatsun or Vakhs."
+      hi: "लल्लेश्वरी, जिन्हें लल द्यद भी कहते हैं, हिंदू दर्शन की कश्मीरी शैव परंपरा की संत-कवयित्री थीं। \"वत्सुन\" या \"वाख\" कही जाने वाली रहस्यवादी कविता की शैली उन्हीं की देन है।"
+      bn: "লল্লেশ্বরী, লাল দেদ নামেও যাঁকে সবাই চেনে, ছিলেন হিন্দু দর্শনের কাশ্মীরি শৈব ধারার এক সাধিকা। \"ওয়াৎসুন\" বা \"বাখ\" নামের মরমি কবিতার ধারা তাঁরই সৃষ্টি।"
   # Wikipedia: Nund_Rishi
   - id: "ks-nund-rishi"
     name:
       ks: { text: "نُنٛدٕ ریٛۆش", reading: "num̐dụ ryoś", ipa: "nũd̪ɨ rʲoʃ" }
       en: { text: "Nund Rishi" }
+      hi: { text: "नुंद ऋषि", reading: "nund r̥ṣi" }
+      bn: { text: "নুন্দ ঋষি", reading: "nundo riśi" }
     born: { year: 1377, circa: true }
     died: { year: 1438, circa: true }
     era: "medieval"
     bio:
       en: "Nund Rishi was a Kashmiri Sufi saint, mystic, poet and Islamic preacher. He is regarded among the founders of the Rishi order."
+      hi: "नुंद ऋषि कश्मीरी सूफ़ी संत, रहस्यवादी, कवि और इस्लामी उपदेशक थे। उन्हें ऋषि सिलसिले के संस्थापकों में गिना जाता है।"
+      bn: "নুন্দ ঋষি ছিলেন কাশ্মীরি সুফি সন্ত, মরমি সাধক, কবি ও ইসলাম প্রচারক। তাঁকে ঋষি সিলসিলার প্রতিষ্ঠাতাদের একজন ধরা হয়।"
   # Wikipedia: Habba_Khatoon
   - id: "ks-habba-khatoon"
     name:
       ks: { text: "حَبہٕ خوتوٗن", reading: "habụ k͟hōtūn", ipa: "habɨ xoːt̪uːn" }
       en: { text: "Habba Khatoon" }
+      hi: { text: "हब्बा ख़ातून", reading: "habbā k͟hātūn" }
+      bn: { text: "হাব্বা খাতুন", reading: "hābbā khātun" }
     born: 1554
     died: 1609
     era: "medieval"
     bio:
       en: "Habba Khatoon, also known by the honorary title The Nightingale of Kashmir, was a Kashmiri Muslim poet and ascetic in the 16th century."
+      hi: "हब्बा ख़ातून, जिन्हें \"कश्मीर की बुलबुल\" भी कहा जाता है, 16वीं सदी की कश्मीरी मुस्लिम कवयित्री और तपस्विनी थीं।"
+      bn: "হাব্বা খাতুন, যাঁকে সম্মান করে \"কাশ্মীরের বুলবুল\" বলা হয়, ছিলেন 16 শতকের কাশ্মীরি মুসলিম কবি ও তপস্বিনী।"
   # Wikipedia: Mahmud_Gami
   - id: "ks-mahmud-gami"
     name:
       ks: { text: "مَحموٗد گٲمی", reading: "mahmūd gạ̄mī", ipa: "mahmuːd̪ ɡəːmiː" }
       en: { text: "Mahmud Gami" }
+      hi: { text: "महमूद गामी", reading: "mahmūd gāmī" }
+      bn: { text: "মাহমুদ গামি", reading: "māhmud gāmi" }
     born: { year: 1765, circa: true }
     died: { year: 1855, circa: true }
     era: "xix"
     bio:
       en: "Mahmud Gami was a nineteenth-century Kashmiri poet from Doru Shahabad. He is well known for introducing the Persian forms of masnavi and ghazal to the Kashmiri language."
+      hi: "महमूद गामी डूरू शाहाबाद के, 19वीं सदी के कश्मीरी कवि थे। कश्मीरी में मसनवी और ग़ज़ल जैसे फ़ारसी काव्य-रूप लाने के लिए वे जाने जाते हैं।"
+      bn: "মাহমুদ গামি ছিলেন দুরু শাহাবাদের, 19 শতকের কাশ্মীরি কবি। মসনবি আর গজলের মতো ফারসি কাব্যরূপ কাশ্মীরিতে আনার জন্য তিনি বিখ্যাত।"
   # Wikipedia: Rasul_Mir
   - id: "ks-rasul-mir"
     name:
       ks: { text: "رَسوٗل میٖر", reading: "rasūl mīr", ipa: "rasuːl miːr" }
       en: { text: "Rasul Mir" }
+      hi: { text: "रसूल मीर", reading: "rasūl mīr" }
+      bn: { text: "রসুল মীর", reading: "rosul mir" }
     born: 1840
     died: 1870
     era: "xix"
     bio:
       en: "Rasul Mir, also known as Rasul Mir Shahabadi, was a Kashmiri romantic poet born in Doru Shahabad."
+      hi: "रसूल मीर, जिन्हें रसूल मीर शाहाबादी भी कहते हैं, डूरू शाहाबाद में जन्मे कश्मीरी रोमानी कवि थे।"
+      bn: "রসুল মীর, রসুল মীর শাহাবাদী নামেও পরিচিত, ছিলেন দুরু শাহাবাদে জন্মানো কাশ্মীরি রোমান্টিক কবি।"
   # Wikipedia: Mahjoor
   - id: "ks-mahjoor"
     name:
       ks: { text: "مَہجوٗر", reading: "mahjūr", ipa: "mahd͡ʒuːr" }
       en: { text: "Mahjoor" }
+      hi: { text: "महजूर", reading: "mahjūr" }
+      bn: { text: "মাহজুর", reading: "māhjur" }
     born: 1885
     died: 1952
     era: "xx"
     bio:
       en: "Peerzada Ghulam Ahmad, known by his pen name as Mahjoor, was a poet of the Kashmir Valley. He is recognized as father of Kashmiri poetry."
+      hi: "पीरज़ादा ग़ुलाम अहमद, जो अपने क़लमी नाम महजूर से जाने जाते हैं, कश्मीर घाटी के कवि थे। उन्हें कश्मीरी कविता का जनक माना जाता है।"
+      bn: "পীরজাদা গুলাম আহমদ, যিনি মাহজুর ছদ্মনামে পরিচিত, ছিলেন কাশ্মীর উপত্যকার কবি। তাঁকে কাশ্মীরি কবিতার জনক বলা হয়।"
   # Wikipedia: Zinda_Kaul
   - id: "ks-zinda-kaul"
     name:
       ks: { text: "زِندَہ کول", reading: "zindah kōl", ipa: "zind̪ah koːl" }
       en: { text: "Zinda Kaul" }
+      hi: { text: "ज़िंदा कौल", reading: "zindā kaul" }
+      bn: { text: "জিন্দা কৌল", reading: "jindā koul" }
     born: 1884
     died: 1965
     era: "xx"
     bio:
       en: "Zinda Kaul was a Kashmiri poet, writer and teacher. He composed in Persian, Hindi, Urdu and Kashmiri."
+      hi: "ज़िंदा कौल कश्मीरी कवि, लेखक और शिक्षक थे। उन्होंने फ़ारसी, हिंदी, उर्दू और कश्मीरी में रचनाएँ कीं।"
+      bn: "জিন্দা কৌল ছিলেন কাশ্মীরি কবি, লেখক ও শিক্ষক। তিনি ফারসি, হিন্দি, উর্দু আর কাশ্মীরিতে লিখেছেন।"
   # Wikipedia: Abdul_Ahad_Azad
   - id: "ks-abdul-ahad-azad"
     name:
       en: { text: "Abdul Ahad Azad" }
+      hi: { text: "अब्दुल अहद आज़ाद", reading: "abdul ahad āzād" }
+      bn: { text: "আব্দুল আহাদ আজাদ", reading: "ābdul āhād ājād" }
     born: 1903
     died: 1948
     era: "xx"
     bio:
       en: "Abdul Ahad Azad was a Kashmiri poet, historian and literary critic, born in the Rangar village of Chadoora in Budgam district."
+      hi: "अब्दुल अहद आज़ाद कश्मीरी कवि, इतिहासकार और साहित्य-आलोचक थे; उनका जन्म बडगाम ज़िले में चाडूरा के रंगर गाँव में हुआ।"
+      bn: "আব্দুল আহাদ আজাদ ছিলেন কাশ্মীরি কবি, ইতিহাসবিদ ও সাহিত্য সমালোচক; তাঁর জন্ম বুদগাম জেলায় চাদুরার রাঙ্গার গ্রামে।"
   # Wikipedia: Dinanath_Nadim
   - id: "ks-dinanath-nadim"
     name:
       ks: { text: "ديٖنا ناتھ نٲدِم", reading: "dīnā nāth nạ̄dim", ipa: "d̪iːnaː naːt̪ʰ nəːd̪im" }
       en: { text: "Dinanath Nadim" }
+      hi: { text: "दीनानाथ नादिम", reading: "dīnānāth nādim" }
+      bn: { text: "দীনানাথ নাদিম", reading: "dinānāth nādim" }
     born: 1916
     died: 1988
     era: "xx"
     bio:
       en: "Dinanath Kaul Nadim was a prominent Kashmiri poet of the 20th century."
+      hi: "दीनानाथ कौल नादिम 20वीं सदी के जाने-माने कश्मीरी कवि थे।"
+      bn: "দীনানাথ কৌল নাদিম ছিলেন 20 শতকের এক বিশিষ্ট কাশ্মীরি কবি।"
   # Wikipedia: Rehman_Rahi
   - id: "ks-rehman-rahi"
     name:
       ks: { text: "رَحمان راہی", reading: "rahmān rāhī", ipa: "rahmaːn raːhiː" }
       en: { text: "Rehman Rahi" }
+      hi: { text: "रहमान राही", reading: "rahmān rāhī" }
+      bn: { text: "রহমান রাহি", reading: "rohomān rāhi" }
     born: 1925
     died: 2023
     era: "xx"
     bio:
       en: "Abdur Rehman Rahi was a Kashmiri poet, translator and critic. He is the first Kashmiri writer to be awarded the Jnanpith."
+      hi: "अब्दुर रहमान राही कश्मीरी कवि, अनुवादक और आलोचक थे। ज्ञानपीठ पाने वाले वे पहले कश्मीरी लेखक हैं।"
+      bn: "আব্দুর রহমান রাহি ছিলেন কাশ্মীরি কবি, অনুবাদক ও সমালোচক। জ্ঞানপীঠ পাওয়া প্রথম কাশ্মীরি লেখক তিনিই।"
   # Wikipedia: Amin_Kamil
   - id: "ks-amin-kamil"
     name:
       en: { text: "Amin Kamil" }
+      hi: { text: "अमीन कामिल", reading: "amīn kāmil" }
+      bn: { text: "আমিন কামিল", reading: "āmin kāmil" }
     born: 1924
     died: 2014
     era: "xx"
     bio:
       en: "Amin Kamil was a Kashmiri poet, literary critic, researcher and editor. He is also known for his short stories."
+      hi: "अमीन कामिल कश्मीरी कवि, साहित्य-आलोचक, शोधकर्ता और संपादक थे। वे अपनी कहानियों के लिए भी जाने जाते हैं।"
+      bn: "আমিন কামিল ছিলেন কাশ্মীরি কবি, সাহিত্য সমালোচক, গবেষক ও সম্পাদক। ছোটগল্পের জন্যও তিনি পরিচিত।"
   # Wikipedia: Ghulam_Nabi_Firaq
   - id: "ks-ghulam-nabi-firaq"
     name:
       en: { text: "Ghulam Nabi Firaq" }
+      hi: { text: "ग़ुलाम नबी फ़िराक़", reading: "ġulām nabī firāq" }
+      bn: { text: "গুলাম নবি ফিরাক", reading: "gulām nobi firāk" }
     born: 1927
     died: 2016
     era: "xx"
     bio:
       en: "Ghulam Nabi Firaq was a Kashmiri poet, writer and an educationist."
+      hi: "ग़ुलाम नबी फ़िराक़ कश्मीरी कवि, लेखक और शिक्षाविद् थे।"
+      bn: "গুলাম নবি ফিরাক ছিলেন কাশ্মীরি কবি, লেখক ও শিক্ষাবিদ।"
   # Wikipedia: Raj_Begum
   - id: "ks-raj-begum"
     name:
       en: { text: "Raj Begum" }
+      hi: { text: "राज बेगम", reading: "rāj begam" }
+      bn: { text: "রাজ বেগম", reading: "rāj begom" }
     born: 1927
     died: 2016
     era: "xx"
     bio:
       en: "Raj Begum was an Indian playback and folk singer from Kashmir. She was often called the Nightingale or Melody Queen of Kashmir."
+      hi: "राज बेगम कश्मीर की भारतीय पार्श्व और लोक गायिका थीं। उन्हें अक्सर \"कश्मीर की बुलबुल\" या \"मेलोडी क्वीन\" कहा जाता था।"
+      bn: "রাজ বেগম ছিলেন কাশ্মীরের ভারতীয় নেপথ্য ও লোকগায়িকা। তাঁকে প্রায়ই \"কাশ্মীরের বুলবুল\" বা \"মেলোডি কুইন\" বলা হত।"
   # Wikipedia: Moti_Lal_Kemmu
   - id: "ks-moti-lal-kemmu"
     name:
       en: { text: "Moti Lal Kemmu" }
+      hi: { text: "मोती लाल क्यमू", reading: "motī lāl kyamū" }
+      bn: { text: "মোতিলাল কেম্মু", reading: "motilāl kemmu" }
     born: 1933
     died: 2018
     era: "xx"
     bio:
       en: "Moti Lal Kemmu was an Indian contemporary playwright from Jammu and Kashmir."
+      hi: "मोती लाल क्यमू जम्मू और कश्मीर के समकालीन भारतीय नाटककार थे।"
+      bn: "মোতিলাল কেম্মু ছিলেন জম্মু ও কাশ্মীরের সমকালীন ভারতীয় নাট্যকার।"
   # Wikipedia: Marghoob_Banihali
   - id: "ks-marghoob-banihali"
     name:
       en: { text: "Marghoob Banihali" }
+      hi: { text: "मरग़ूब बनिहाली", reading: "marġūb banihālī" }
+      bn: { text: "মারগুব বানিহালি", reading: "mārgub bānihāli" }
     born: 1937
     died: 2021
     era: "xx"
     bio:
       en: "Marghoob Banihali was a Kashmiri poet from Bankoot, Banihal."
+      hi: "मरग़ूब बनिहाली बनिहाल के बांकूट के कश्मीरी कवि थे।"
+      bn: "মারগুব বানিহালি ছিলেন বানিহালের বাঙ্কুটের কাশ্মীরি কবি।"
   # Wikipedia: Ghulam_Nabi_Khayal
   - id: "ks-ghulam-nabi-khayal"
     name:
       en: { text: "Ghulam Nabi Khayal" }
+      hi: { text: "ग़ुलाम नबी ख़याल", reading: "ġulām nabī k͟hayāl" }
+      bn: { text: "গুলাম নবি খেয়াল", reading: "gulām nobi kheyāl" }
     born: 1939
     died: 2023
     era: "xx"
     bio:
       en: "Ghulam Nabi Khayal was an Indian Kashmiri poet and essayist. He authored 30 books in Kashmiri, Urdu and English."
+      hi: "ग़ुलाम नबी ख़याल भारतीय कश्मीरी कवि और निबंधकार थे। उन्होंने कश्मीरी, उर्दू और अंग्रेज़ी में 30 किताबें लिखीं।"
+      bn: "গুলাম নবি খেয়াল ছিলেন ভারতীয় কাশ্মীরি কবি ও প্রাবন্ধিক। কাশ্মীরি, উর্দু আর ইংরেজিতে তিনি 30টি বই লিখেছেন।"
   # Wikipedia: Farooq_Nazki
   - id: "ks-farooq-nazki"
     name:
       en: { text: "Farooq Nazki" }
+      hi: { text: "फ़ारूक़ नाज़की", reading: "fārūq nāzkī" }
+      bn: { text: "ফারুক নাজকি", reading: "phāruk nājki" }
     born: 1940
     died: 2024
     era: "xx"
     bio:
       en: "Farooq Nazki was an Indian poet, broadcaster and media personality from Jammu and Kashmir."
+      hi: "फ़ारूक़ नाज़की जम्मू और कश्मीर के भारतीय कवि, प्रसारक और मीडिया की जानी-मानी हस्ती थे।"
+      bn: "ফারুক নাজকি ছিলেন জম্মু ও কাশ্মীরের ভারতীয় কবি, সম্প্রচারক ও মিডিয়া ব্যক্তিত্ব।"
   # Wikipedia: Zareef_Ahmad_Zareef
   - id: "ks-zareef-ahmad-zareef"
     name:
       en: { text: "Zareef Ahmad Zareef" }
+      hi: { text: "ज़रीफ़ अहमद ज़रीफ़", reading: "zarīf ahmad zarīf" }
+      bn: { text: "জরিফ আহমদ জরিফ", reading: "jorif āhmod jorif" }
     born: 1943
     living: true
     era: "xx"
     bio:
       en: "Zareef Ahmad Zareef is a Kashmiri poet, writer, social activist and environmentalist. He is best known for his satirical poetry."
+      hi: "ज़रीफ़ अहमद ज़रीफ़ कश्मीरी कवि, लेखक, समाजसेवी और पर्यावरण कार्यकर्ता हैं। वे अपनी व्यंग्य कविता के लिए सबसे ज़्यादा जाने जाते हैं।"
+      bn: "জরিফ আহমদ জরিফ কাশ্মীরি কবি, লেখক, সমাজকর্মী ও পরিবেশকর্মী। ব্যঙ্গ কবিতার জন্যই তিনি সবচেয়ে বেশি পরিচিত।"
   # Wikipedia: Naseem_Shafaie
   - id: "ks-naseem-shafaie"
     name:
       en: { text: "Naseem Shafaie" }
+      hi: { text: "नसीम शफ़ाई", reading: "nasīm śafāī" }
+      bn: { text: "নাসিম শাফাই", reading: "nāsim śāphāi" }
     born: 1952
     living: true
     era: "xx"
     bio:
       en: "Naseem Shafaie is a Kashmiri language poet. Her collection Na Thsay Na Aks won the 2011 Sahitya Akademi Award for Kashmiri."
+      hi: "नसीम शफ़ाई कश्मीरी भाषा की कवयित्री हैं। उनके संग्रह \"न छाय न अक्स\" को 2011 का कश्मीरी का साहित्य अकादमी पुरस्कार मिला।"
+      bn: "নাসিম শাফাই কাশ্মীরি ভাষার কবি। তাঁর কবিতার বই \"না ছায় না আক্স\" 2011 সালে কাশ্মীরির জন্য সাহিত্য অকাদেমি পুরস্কার পায়।"
   # Wikipedia: Prabhat_Mukherjee
   - id: "ks-prabhat-mukherjee"
     name:
       en: { text: "Prabhat Mukherjee" }
+      hi: { text: "प्रभात मुखर्जी", reading: "prabhāt mukharjī" }
+      bn: { text: "প্রভাত মুখোপাধ্যায়", reading: "probhāt mukhopāddhāy" }
     born: 1917
     died: 1997
     era: "xx"
     bio:
       en: "Prabhat Mukherjee was an Indian film director, actor and writer."
+      hi: "प्रभात मुखर्जी भारतीय फ़िल्म निर्देशक, अभिनेता और लेखक थे।"
+      bn: "প্রভাত মুখোপাধ্যায় ছিলেন ভারতীয় চলচ্চিত্র পরিচালক, অভিনেতা ও লেখক।"
   # Wikipedia: Ezra_Mir
   - id: "ks-ezra-mir"
     name:
       en: { text: "Ezra Mir" }
+      hi: { text: "एज़रा मीर", reading: "ezrā mīr" }
+      bn: { text: "এজরা মীর", reading: "ejrā mir" }
     born: 1903
     died: 1993
     era: "xx"
     bio:
       en: "Ezra Mir was an Indian film-maker, known for his documentary films."
+      hi: "एज़रा मीर भारतीय फ़िल्मकार थे, जो अपनी डॉक्यूमेंट्री फ़िल्मों के लिए जाने जाते हैं।"
+      bn: "এজরা মীর ছিলেন ভারতীয় চলচ্চিত্রকার, তথ্যচিত্রের জন্য পরিচিত।"

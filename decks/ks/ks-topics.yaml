@@ -7,97 +7,97 @@ language: "ks"
 license: "CC-BY-SA-4.0"
 topics:
   - id: "ks-letters"
-    name: { en: "The Kashmiri letters" }
-    summary: { en: "The letters of the Perso-Arabic alphabet as Kashmiri writes it, and the shapes a letter takes at the start, middle and end of a word." }
+    name: { en: "The Kashmiri letters", hi: "कश्मीरी अक्षर", bn: "কাশ্মীরি অক্ষর" }
+    summary: { en: "The letters of the Perso-Arabic alphabet as Kashmiri writes it, and the shapes a letter takes at the start, middle and end of a word.", hi: "फ़ारसी-अरबी वर्णमाला के अक्षर, जैसे कश्मीरी में लिखे जाते हैं, और शब्द के शुरू, बीच और अंत में हर अक्षर का रूप।", bn: "ফারসি-আরবি বর্ণমালার অক্ষর, কাশ্মীরিতে যেমন লেখা হয়, আর শব্দের শুরু, মাঝ আর শেষে অক্ষরের রূপ।" }
     kind: "script"
     level: "A1"
     decks: ["ks-script-letters", "ks-script-letter-forms"]
     chars: ["ا", "ب", "پ", "ت", "ٹ", "ث", "ج", "چ", "ح", "خ", "د", "ڈ", "ذ", "ر", "ڑ", "ز", "ژ", "س", "ش", "ص", "ض", "ط", "ظ", "غ", "ف", "ق", "ک", "گ", "ل", "م", "ن", "و", "ہ", "ی", "ے"]
   - id: "ks-vowel-marks"
-    name: { en: "Vowel marks" }
-    summary: { en: "The marks and letters that write the vowels of Kashmiri, including those for its central and open vowels and for nasal vowels." }
+    name: { en: "Vowel marks", hi: "स्वर-चिह्न", bn: "স্বরচিহ্ন" }
+    summary: { en: "The marks and letters that write the vowels of Kashmiri, including those for its central and open vowels and for nasal vowels.", hi: "कश्मीरी के स्वर लिखने वाले चिह्न और अक्षर, बीच के, खुले और नासिक्य स्वरों वाले भी।", bn: "কাশ্মীরির স্বর লেখার চিহ্ন আর অক্ষর, মধ্য, খোলা আর নাসিক্য স্বরেরগুলো সমেত।" }
     kind: "script"
     level: "A1"
     decks: ["ks-script-vowel-marks"]
     chars: ["بَ", "بٔ", "بِ", "بٕ", "بٟ", "بُ"]
   - id: "ks-sounds"
-    name: { en: "Sounds English lacks" }
-    summary: { en: "Words that differ by one sound: short and long a, central vowels, plain and breathy consonants, and softened consonants." }
+    name: { en: "Sounds English lacks", hi: "ध्यान देने लायक़ आवाज़ें", bn: "খেয়াল করার মতো আওয়াজ" }
+    summary: { en: "Words that differ by one sound: short and long a, central vowels, plain and breathy consonants, and softened consonants.", hi: "ऐसे शब्द जिनमें बस एक ध्वनि का फ़र्क़ है: छोटा और लंबा a, बीच के स्वर, अल्पप्राण और महाप्राण व्यंजन, और तालव्य व्यंजन।", bn: "এমন শব্দ যেগুলোর তফাত মাত্র একটা ধ্বনিতে: হ্রস্ব আর দীর্ঘ a, মধ্য স্বর, অল্পপ্রাণ আর মহাপ্রাণ ব্যঞ্জন, আর তালব্য ব্যঞ্জন।" }
     kind: "words"
     level: "A1"
     decks: ["ks-sound-differences"]
   - id: "ks-be"
-    name: { en: "To be" }
-    summary: { en: "The present forms of the verb to be, which change with the person and gender." }
+    name: { en: "To be", hi: "होना", bn: "হওয়া" }
+    summary: { en: "The present forms of the verb to be, which change with the person and gender.", hi: "'होना' क्रिया के वर्तमान रूप, जो पुरुष (मैं, तुम, वह) और लिंग के साथ बदलते हैं।", bn: "'হওয়া' ক্রিয়ার বর্তমান রূপ, যা পুরুষ (আমি, তুমি, সে) আর লিঙ্গ অনুযায়ী বদলায়।" }
     kind: "grammar"
     level: "A1"
     decks: ["ks-grammar-be-verb", "ks-grammar-be-verb-sentences"]
     grammar: ["be-verb"]
   - id: "ks-postpositions"
-    name: { en: "Postpositions" }
-    summary: { en: "Words placed after a noun to do the work of an English preposition." }
+    name: { en: "Postpositions", hi: "परसर्ग", bn: "অনুসর্গ" }
+    summary: { en: "Words placed after a noun to do the work of an English preposition.", hi: "संज्ञा के बाद आने वाले शब्द, हिंदी के 'में' और 'के साथ' की तरह।", bn: "বিশেষ্যের পরে বসা শব্দ, বাংলার 'মধ্যে' আর 'সঙ্গে'-র মতো।" }
     kind: "grammar"
     level: "A1"
     decks: ["ks-grammar-postpositions", "ks-grammar-postpositions-sentences"]
     grammar: ["postpositions"]
   - id: "ks-gender"
-    name: { en: "Masculine and feminine" }
-    summary: { en: "How a describing word changes with the gender and number of its noun." }
+    name: { en: "Masculine and feminine", hi: "पुल्लिंग और स्त्रीलिंग", bn: "পুংলিঙ্গ আর স্ত্রীলিঙ্গ" }
+    summary: { en: "How a describing word changes with the gender and number of its noun.", hi: "संज्ञा के लिंग और वचन के साथ विशेषण कैसे बदलता है।", bn: "বিশেষ্যের লিঙ্গ আর বচন অনুযায়ী বিশেষণ কীভাবে বদলায়।" }
     kind: "grammar"
     level: "A1"
     decks: ["ks-grammar-gender-agreement", "ks-grammar-gender-agreement-sentences"]
     grammar: ["gender-agreement"]
   - id: "ks-present"
-    name: { en: "The present tense" }
-    summary: { en: "I am doing: the verb to be, then the verb with the ending -ān." }
+    name: { en: "The present tense", hi: "वर्तमान काल", bn: "বর্তমান কাল" }
+    summary: { en: "I am doing: the verb to be, then the verb with the ending -ān.", hi: "मैं कर रहा हूँ: पहले 'होना' क्रिया, फिर -ān वाली क्रिया।", bn: "আমি করছি: আগে 'হওয়া' ক্রিয়া, তারপর -ān লাগানো ক্রিয়া।" }
     kind: "verbs"
     level: "A1"
     decks: ["ks-grammar-present", "ks-grammar-present-sentences"]
     grammar: ["present"]
   - id: "ks-commands"
-    name: { en: "Commands" }
-    summary: { en: "Telling someone to do something, plainly and politely." }
+    name: { en: "Commands", hi: "आदेश", bn: "আদেশ" }
+    summary: { en: "Telling someone to do something, plainly and politely.", hi: "किसी से कुछ करने को कहना, सीधे और आदर के साथ।", bn: "কাউকে কিছু করতে বলা, সোজাসুজি আর সম্মান দিয়ে।" }
     kind: "verbs"
     level: "A1"
     decks: ["ks-grammar-imperatives", "ks-grammar-imperatives-sentences"]
     grammar: ["imperatives"]
   - id: "ks-past"
-    name: { en: "The past tense" }
-    summary: { en: "I was doing, and the simple past, where the verb of an action on something agrees with that thing." }
+    name: { en: "The past tense", hi: "भूतकाल", bn: "অতীত কাল" }
+    summary: { en: "I was doing, and the simple past, where the verb of an action on something agrees with that thing.", hi: "मैं कर रहा था, और सामान्य भूतकाल, जिसमें क्रिया उस चीज़ से मेल खाती है जिस पर काम हुआ।", bn: "আমি করছিলাম, আর সাধারণ অতীত, যেখানে ক্রিয়া মেলে যে জিনিসের উপর কাজ হল তার সঙ্গে।" }
     kind: "verbs"
     level: "A2"
     decks: ["ks-grammar-past-tense", "ks-grammar-past-tense-sentences", "ks-grammar-ergative-agreement"]
     grammar: ["past-tense", "ergative-agreement"]
   - id: "ks-future"
-    name: { en: "The future" }
-    summary: { en: "I will do: one word, with an ending for each person." }
+    name: { en: "The future", hi: "भविष्य काल", bn: "ভবিষ্যৎ কাল" }
+    summary: { en: "I will do: one word, with an ending for each person.", hi: "मैं करूँगा: एक ही शब्द, हर पुरुष (मैं, तुम, वह) के लिए अलग प्रत्यय।", bn: "আমি করব: একটাই শব্দ, প্রতিটা পুরুষের (আমি, তুমি, সে) জন্য আলাদা প্রত্যয়।" }
     kind: "verbs"
     level: "A2"
     decks: ["ks-grammar-future"]
     grammar: ["future"]
   - id: "ks-oblique"
-    name: { en: "Case forms of describing words" }
-    summary: { en: "The dative, ergative and ablative forms a describing word takes before a noun." }
+    name: { en: "Case forms of describing words", hi: "विशेषणों के कारक रूप", bn: "বিশেষণের কারক রূপ" }
+    summary: { en: "The dative, ergative and ablative forms a describing word takes before a noun.", hi: "संज्ञा से पहले विशेषण के संप्रदान, कर्तृ (ने वाले) और अपादान रूप।", bn: "বিশেষ্যের আগে বিশেষণের সম্প্রদান, কর্তৃ (ergative) আর অপাদান রূপ।" }
     kind: "grammar"
     level: "A2"
     decks: ["ks-grammar-oblique-case"]
     grammar: ["oblique-case"]
   - id: "ks-conditional"
-    name: { en: "Would do" }
-    summary: { en: "The conditional forms of a verb: what someone would do." }
+    name: { en: "Would do", hi: "करता (शर्त)", bn: "করতাম (শর্ত)" }
+    summary: { en: "The conditional forms of a verb: what someone would do.", hi: "क्रिया का शर्त वाला रूप: कोई क्या करता।", bn: "ক্রিয়ার শর্তের রূপ: কে কী করত।" }
     kind: "verbs"
     level: "B1"
     decks: ["ks-grammar-conditional-clauses"]
     grammar: ["conditional-clauses"]
   - id: "ks-questions-topic"
-    name: { en: "Question words" }
-    summary: { en: "What, who, why and when, and yes and no." }
+    name: { en: "Question words", hi: "सवाल के शब्द", bn: "প্রশ্নের শব্দ" }
+    summary: { en: "What, who, why and when, and yes and no.", hi: "क्या, कौन, क्यों और कब, और हाँ और नहीं।", bn: "কী, কে, কেন আর কখন, আর হ্যাঁ আর না।" }
     kind: "words"
     level: "A1"
     decks: ["ks-questions"]
   - id: "ks-numbers"
-    name: { en: "Numbers" }
-    summary: { en: "Counting from zero to twenty, the tens and the large counting units." }
+    name: { en: "Numbers", hi: "संख्याएँ", bn: "সংখ্যা" }
+    summary: { en: "Counting from zero to twenty, the tens and the large counting units.", hi: "शून्य से बीस तक की गिनती, दहाइयाँ और गिनती की बड़ी इकाइयाँ।", bn: "শূন্য থেকে কুড়ি পর্যন্ত গোনা, দশকের সংখ্যা আর গোনার বড় একক।" }
     kind: "words"
     level: "A1"
     decks: ["ks-numbers-1-20", "ks-numbers-big"]
