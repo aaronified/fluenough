@@ -1,0 +1,24 @@
+schema: 1
+id: "brx-hi-grammar-pronouns"
+kind: "layer"
+core: "brx-grammar-pronouns"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "पुरुषवाचक सर्वनाम: एक और कई"
+description: "एक व्यक्ति और कई लोगों के लिए बोडो के सर्वनाम, Wiktionary की सर्वनाम तालिका से। अभी तक बोडो बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "पुरुषवाचक सर्वनाम: एक और कई"
+  slot_name: "वचन"
+  slots:
+    "singular": "एक (एकवचन)"
+    "plural": "एक से ज़्यादा (बहुवचन)"
+  entries:
+    "i": "मैं"
+    "you": "तुम (आदर वाला रूप नहीं)"
+    "you-honorific": "आप"
+    "he-near": "वह (पास)"
+    "he-far": "वह (दूर)"
+    "he-near-honorific": "वे (आदर से, एक व्यक्ति, पास)"
+    "he-far-honorific": "वे (आदर से, एक व्यक्ति, दूर)"
+  notes: "आं (aŋ) \"मैं\" का बहुवचन जों (zwŋ) \"हम\" है। Wiktionary की तालिका में \"वह\" के लिए पास और दूर के अलग-अलग रूप हैं, और \"तुम\" और \"वह\" के लिए आदर वाले रूप भी।"

@@ -1,0 +1,34 @@
+schema: 1
+id: "brx-hi-grammar-case-markers"
+kind: "layer"
+core: "brx-grammar-case-markers"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "विभक्ति के साथ सर्वनाम"
+description: "बोडो के पुरुषवाचक सर्वनामों के पाँच कारक-रूप, Wiktionary की सर्वनाम तालिका से। अभी तक बोडो बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "विभक्ति के साथ सर्वनाम"
+  slot_name: "कारक"
+  slots:
+    "accusative": "\"को\" (कर्म), खौ (kwu) के साथ"
+    "dative": "\"को, के लिए\" (संप्रदान), नो (nw) के साथ"
+    "genitive": "\"का, के, की\" (संबंध), नि (ni) के साथ"
+    "instrumental": "\"से, के साथ\" (करण), जों (zwŋ) के साथ"
+    "locative": "\"में, पर\" (अधिकरण), नाव (nao) के साथ"
+  entries:
+    "i": "मैं"
+    "we": "हम"
+    "you": "तुम (आदर वाला रूप नहीं)"
+    "you-honorific": "आप"
+    "you-plural": "तुम लोग (आदर वाला रूप नहीं)"
+    "you-plural-honorific": "आप लोग"
+    "he-near": "वह (पास)"
+    "he-far": "वह (दूर)"
+    "he-near-honorific": "वे (आदर से, एक व्यक्ति, पास)"
+    "he-far-honorific": "वे (आदर से, एक व्यक्ति, दूर)"
+    "they-near": "ये लोग (आदर वाला रूप नहीं, पास)"
+    "they-far": "वे लोग (आदर वाला रूप नहीं, दूर)"
+    "they-near-honorific": "ये लोग (आदर से, पास)"
+    "they-far-honorific": "वे लोग (आदर से, दूर)"
+  notes: "विभक्ति सर्वनाम से जोड़कर लिखी जाती है: आं (aŋ) \"मैं\" से आंखौ (aŋkwu) \"मुझे\" और आंनि (aŋni) \"मेरा\" बनता है।"

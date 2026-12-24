@@ -1,0 +1,34 @@
+schema: 1
+id: "brx-bn-grammar-case-markers"
+kind: "layer"
+core: "brx-grammar-case-markers"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বিভক্তি সমেত সর্বনাম"
+description: "বোড়ো ব্যক্তিবাচক সর্বনামের পাঁচটা কারকের রূপ, Wiktionary-র সর্বনামের সারণি থেকে। বোড়োভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "বিভক্তি সমেত সর্বনাম"
+  slot_name: "কারক"
+  slots:
+    "accusative": "\"কে\" (কর্ম), खौ (kwu) দিয়ে"
+    "dative": "\"কে, জন্য\" (সম্প্রদান), नो (nw) দিয়ে"
+    "genitive": "\"র, এর\" (সম্বন্ধ), नि (ni) দিয়ে"
+    "instrumental": "\"দিয়ে, সঙ্গে\" (করণ), जों (zwŋ) দিয়ে"
+    "locative": "\"এ, তে\" (অধিকরণ), नाव (nao) দিয়ে"
+  entries:
+    "i": "আমি"
+    "we": "আমরা"
+    "you": "তুমি (সম্মানসূচক নয়)"
+    "you-honorific": "আপনি"
+    "you-plural": "তোমরা (সম্মানসূচক নয়)"
+    "you-plural-honorific": "আপনারা"
+    "he-near": "সে, এটা (কাছের)"
+    "he-far": "সে, ওটা (দূরের)"
+    "he-near-honorific": "ইনি (সম্মান দিয়ে, কাছের)"
+    "he-far-honorific": "উনি (সম্মান দিয়ে, দূরের)"
+    "they-near": "এরা (সম্মানসূচক নয়, কাছের)"
+    "they-far": "ওরা (সম্মানসূচক নয়, দূরের)"
+    "they-near-honorific": "এঁরা (সম্মান দিয়ে, কাছের)"
+    "they-far-honorific": "ওঁরা (সম্মান দিয়ে, দূরের)"
+  notes: "বিভক্তি সর্বনামের সঙ্গে জুড়ে লেখা হয়: आं (aŋ) \"আমি\" থেকে आंखौ (aŋkwu) \"আমাকে\" আর आंनि (aŋni) \"আমার\" হয়।"
