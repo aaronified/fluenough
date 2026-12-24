@@ -1,10 +1,15 @@
-# Sources: none reachable for Khasi (Wiktionary and Wikipedia carry no Khasi phrases); forms built from first-words vocabulary and recalled usage. 19 of 19 cards doubtful.
+# Sources: phrases marked below come from Tatoeba's Khasi sentences (CC BY 2.0 FR); the rest were
+# built from first-words vocabulary and recalled usage. All cards stay doubtful until a speaker checks them.
+# Tatoeba: 9003 7728177, 9005 4658265, 9007 3941349, 9008 3968653, 9011 3968643, 9014 3968450,
+# 9017 3941410, 9018 3941407 (the name left out), 9020 4658349. 9012 and 9013 are put together from
+# attested patterns (11188045 and 3941391; 4658265's please with 4054407's "Kren suki").
 schema: 1
 id: "kha-phrasebook"
 part: "core"
 kind: "vocab"
 language: { code: "kha", iso639_3: "kha", name: "Khasi", script: "latin", icon: "K" }
 license: "CC-BY-SA-4.0"
+source: "Some phrases from Tatoeba's Khasi sentences (CC BY 2.0 FR, https://tatoeba.org)"
 tags: ["beginner", "unreviewed"]
 cards:
   - id: "kha-9001"
@@ -20,11 +25,11 @@ cards:
     phrasebook: true
     bases: [{ word: "Khublei", ref: "kha-0124" }, { word: "sngi", base: "sngi" }]
   - id: "kha-9003"
-    target: "Khublei shwa"
+    target: "Thiah suk"
     pos: "phrase"
     tags: ["greeting", "doubtful"]
     phrasebook: true
-    bases: [{ word: "Khublei", ref: "kha-0124" }, { word: "shwa", base: "shwa" }]
+    bases: [{ word: "Thiah", ref: "kha-0229" }, { word: "suk", ref: "kha-0219" }]
   - id: "kha-9004"
     target: "Phi leit"
     pos: "phrase"
@@ -32,11 +37,11 @@ cards:
     phrasebook: true
     bases: [{ word: "phi", ref: "kha-0102" }, { word: "leit", base: "leit" }]
   - id: "kha-9005"
-    target: "Lah ban"
+    target: "Sngewbha"
     pos: "phrase"
     tags: ["courtesy", "doubtful"]
     phrasebook: true
-    bases: [{ word: "Lah", base: "Lah" }, { word: "ban", base: "ban" }]
+    bases: [{ word: "Sngewbha", base: "sngewbha" }]
   - id: "kha-9006"
     target: "Khublei shibun"
     pos: "phrase"
@@ -44,17 +49,17 @@ cards:
     phrasebook: true
     bases: [{ word: "Khublei", ref: "kha-0124" }, { word: "shibun", base: "shibun" }]
   - id: "kha-9007"
-    target: "Ym dei"
+    target: "Ym lei lei"
     pos: "phrase"
     tags: ["courtesy", "doubtful"]
     phrasebook: true
-    bases: [{ word: "Ym", base: "Ym" }, { word: "dei", base: "dei" }]
+    bases: [{ word: "Ym", base: "ym" }, { word: "lei", base: "lei" }]
   - id: "kha-9008"
-    target: "Khmat ban"
+    target: "Map"
     pos: "phrase"
     tags: ["courtesy", "doubtful"]
     phrasebook: true
-    bases: [{ word: "Khmat", base: "Khmat" }, { word: "ban", base: "ban" }]
+    bases: [{ word: "Map", base: "map" }]
   - id: "kha-9009"
     target: "Ee"
     pos: "phrase"
@@ -68,29 +73,29 @@ cards:
     phrasebook: true
     bases: [{ word: "Em", ref: "kha-0125" }]
   - id: "kha-9011"
-    target: "Nga kren ba em"
+    target: "Ngam sngewthuh"
     pos: "phrase"
     tags: ["survival", "doubtful"]
     phrasebook: true
-    bases: [{ word: "Nga", ref: "kha-0101" }, { word: "kren", base: "kren" }, { word: "ba", base: "ba" }, { word: "em", base: "em" }]
+    bases: [{ word: "Ngam", base: "nga" }, { word: "sngewthuh", base: "sngewthuh" }]
   - id: "kha-9012"
-    target: "Nga ai ba Khasi em"
+    target: "Ngam nang ban kren ktien Khasi"
     pos: "phrase"
     tags: ["survival", "doubtful"]
     phrasebook: true
-    bases: [{ word: "Nga", ref: "kha-0101" }, { word: "ai", base: "ai" }, { word: "ba", base: "ba" }, { word: "Khasi", base: "Khasi" }, { word: "em", base: "em" }]
+    bases: [{ word: "Ngam", base: "nga" }, { word: "nang", base: "nang" }, { word: "ban", base: "ban" }, { word: "kren", ref: "kha-0222" }, { word: "ktien", ref: "kha-0196" }, { word: "Khasi", base: "Khasi" }]
   - id: "kha-9013"
-    target: "Lah ban pyrshah ia"
+    target: "Sngewbha kren suki"
     pos: "phrase"
     tags: ["survival", "doubtful"]
     phrasebook: true
-    bases: [{ word: "Lah", base: "Lah" }, { word: "ban", base: "ban" }, { word: "pyrshah", base: "pyrshah" }, { word: "ia", base: "ia" }]
+    bases: [{ word: "Sngewbha", base: "sngewbha" }, { word: "kren", ref: "kha-0222" }, { word: "suki", base: "suki" }]
   - id: "kha-9014"
-    target: "Phi pyrshah English em?"
+    target: "Phi kren English?"
     pos: "phrase"
     tags: ["question", "doubtful"]
     phrasebook: true
-    bases: [{ word: "phi", ref: "kha-0102" }, { word: "pyrshah", base: "pyrshah" }, { word: "English", base: "English" }, { word: "em", base: "em" }]
+    bases: [{ word: "Phi", ref: "kha-0102" }, { word: "kren", ref: "kha-0222" }, { word: "English", base: "English" }]
   - id: "kha-9015"
     target: "Kumno phi?"
     pos: "phrase"
@@ -104,20 +109,20 @@ cards:
     phrasebook: true
     bases: [{ word: "nga", ref: "kha-0101" }, { word: "lah", base: "lah" }]
   - id: "kha-9017"
-    target: "kyrteng phi ia aiuh?"
+    target: "Phi kyrteng aiu?"
     pos: "phrase"
     tags: ["question", "doubtful"]
     phrasebook: true
-    bases: [{ word: "kyrteng", base: "kyrteng" }, { word: "phi", ref: "kha-0102" }, { word: "ia", base: "ia" }, { word: "aiuh", ref: "kha-0126" }]
+    bases: [{ word: "Phi", ref: "kha-0102" }, { word: "kyrteng", ref: "kha-0195" }, { word: "aiu", ref: "kha-0140" }]
   - id: "kha-9018"
-    target: "kyrteng nga"
+    target: "Nga kyrteng"
     pos: "phrase"
     tags: ["greeting", "doubtful"]
     phrasebook: true
-    bases: [{ word: "kyrteng", base: "kyrteng" }, { word: "nga", ref: "kha-0101" }]
+    bases: [{ word: "Nga", ref: "kha-0101" }, { word: "kyrteng", ref: "kha-0195" }]
   - id: "kha-9020"
-    target: "Pynhep!"
+    target: "Iarap!"
     pos: "phrase"
     tags: ["survival", "doubtful"]
     phrasebook: true
-    bases: [{ word: "Pynhep", base: "Pynhep" }]
+    bases: [{ word: "Iarap", base: "iarap" }]
