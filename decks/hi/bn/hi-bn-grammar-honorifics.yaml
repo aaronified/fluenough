@@ -3,14 +3,22 @@ id: "hi-bn-grammar-honorifics"
 kind: "layer"
 core: "hi-grammar-honorifics"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সম্মান দেখানো"
+description: "সম্মান দেখানো: বাচ্চা, বন্ধু আর বড়দের জন্য ক্রিয়ার রূপ, যেমন tu jaata hai, tum jaate ho আর aap jaate hain। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "সম্মান দেখানো"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "तू (intimate)": "বাচ্চা বা খুব কাছের বন্ধুকে"
+    "तुम (familiar)": "চেনা লোককে"
+    "आप (honorific)": "বড়, অচেনা বা ওপরওয়ালাকে"
   entries:
     "jana": "যাওয়া"
     "ana": "আসা"
     "karna": "করা"
     "bolna": "বলা"
     "khana": "খাওয়া"
+  notes: "হিন্দিতে সর্বনাম আর ক্রিয়া দুটো দিয়েই সম্মান বোঝায়, বাংলার 'তুই, তুমি, আপনি'-র মতো। কাছের तू (tū)-এর সঙ্গে ता है (tā hai), চেনা तुम (tum)-এর সঙ্গে ते हो (tē hō), আর সম্মানের आप (āp)-এর সঙ্গে ते हैं (tē haim̐), মানে একজন হলেও বহুবচন রূপ। নাম বা পদবির পরে সম্মান দেখাতে जी (jī)-ও বসে, যেমন पंडित जी (paṇḍit jī)। আদেশে आप (āp)-এর সঙ্গে इए (iē) দেওয়া রূপ, যেমন आइए (āiē): আসুন।"

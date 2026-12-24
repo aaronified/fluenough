@@ -3,6 +3,8 @@ id: "hi-bn-phonology-syllables"
 kind: "layer"
 core: "hi-phonology-syllables"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "হিন্দুস্তানির সিলেবল আর যুক্তব্যঞ্জন (IPA)"
+description: "সিলেবলের ওজন, ə বাদ যাওয়া, শেষের স্পর্শধ্বনি, আর সংস্কৃত, হিন্দি, ফারসি ও আরবি শব্দের যুক্তব্যঞ্জন: প্রতিটার একটা কার্ড। যাঁরা IPA জানেন বা শিখতে চান, তাঁদের জন্য। যে রূপ শেখানো হচ্ছে: দিল্লির মান্য হিন্দুস্তানি, হিন্দি আর উর্দু একসঙ্গে। এটা একটা প্রস্তাব; প্রকল্পের মালিক, কোনও হিন্দি বা উর্দুভাষী বা ধ্বনিবিদ এখনও মেনে নেননি। যেখানে কোনও ধ্বনি শুধু উর্দুর বা ফারসি-আরবি থেকে আসা শব্দের, কার্ডে তা বলা আছে, আর দুই লিপিতে তফাত থাকলে দেবনাগরীর পাশে উর্দু লিপিও দেওয়া আছে।"
 license: "CC-BY-SA-4.0"
 authors:
   - { name: "Fluenough contributors" }
@@ -10,11 +12,27 @@ authors:
 source: "Ohala (1999), 'Hindi', in the Handbook of the International Phonetic Association, Cambridge University Press, pp. 100-103 (the IPA's own Handbook; Wikipedia names no 'Illustration of the IPA' in the Journal of the International Phonetic Association for Hindi or Urdu, and none could be checked); also as cited by Wikipedia: Shapiro (2003), 'Hindi', and Schmidt (2003), 'Urdu', in Cardona and Jain (eds), The Indo-Aryan Languages, Routledge; Masica (1991), The Indo-Aryan Languages, Cambridge University Press; Kachru (2006), Hindi; Hussein (1997), Phonetic Correlates of Lexical Stress in Urdu. Text adapted from Wikipedia, 'Hindustani phonology' and 'Help:IPA/Hindi and Urdu', CC BY-SA 4.0, https://en.wikipedia.org/wiki/Hindustani_phonology"
 tags: ["ipa", "phonology", "unreviewed"]
 cards:
+  "hi-1217":
+    native: "সিলেবলের ওজন: হালকা, ভারী আর অতি ভারী"
+    notes:
+      "n1": "হালকা সিলেবল (এক মাত্রা) শেষ হয় ছোট স্বরে: V। ভারী সিলেবল (দুই মাত্রা) শেষ হয় লম্বা স্বরে, বা ছোট স্বর আর এক ব্যঞ্জনে: VV, VC। অতি ভারী সিলেবল (তিন মাত্রা) শেষ হয় লম্বা স্বর আর ব্যঞ্জনে, বা ছোট স্বর আর দুই ব্যঞ্জনে: VVC, VCC। ঝোঁক এগুলো গুনেই পড়ে (ঝোঁক আর তালের ডেক দেখুন)।"
   "hi-1218":
+    native: "ঝোঁক না পড়া সিলেবলে ə প্রায়ই বাদ যায়"
+    notes:
+      "n1": "সিলেবলে ঝোঁক না পড়লে ə প্রায়ই মিলিয়ে যায়, আর শব্দের ভেতরে কখনও কখনও বাদ যায়। কোর্সের লিপির ডেকেও তাই বলা আছে: घर (ghar)-এর শেষের a শোনা যায় না, বাংলার 'ঘর'-এর মতোই, আর লম্বা শব্দের ভেতরেও এমন হতে পারে, তাই প্রতিটা শব্দ যেমন বলা হয় তেমনই শিখতে হয়।"
     examples: { "कल": "কাল (আগামীকাল বা গতকাল)", "शहर": "শহর" }
   "hi-1219":
+    native: "সংস্কৃত আর হিন্দি শব্দের যুক্তব্যঞ্জন"
+    notes:
+      "n1": "শ্মিট (2003) দুই ব্যঞ্জনের এই জোড়গুলোকে বিশেষ করে সংস্কৃত বা হিন্দির বলেছেন: kj, kr, kl, kʃ, sk, st, sʋ, ʃr, ʃʋ, sn, sp, sm, sj, nj, tj, tʋ, dj, dʋ, lj, rj, mj, nʋ, lʋ, rʋ, mʋ, dʒj, dʒʋ, tʃj, tʃʋ, ʂk, ʂʈ, ʂɳ, ʂp, ʂm, ʂj আর ʂʋ। কোর্সের লিপির ডেকে অনেকগুলো আছে: क्ष (kśa), स्त (sta), स्क (ska), प्य (pya)।"
     examples: { "प्रतीक्षा": "অপেক্ষা; রোজকার শব্দ इंतज़ार (intazār)", "रास्ता": "পথ" }
   "hi-1220":
+    native: "ফারসি আর আরবি শব্দের যুক্তব্যঞ্জন, মূলত উর্দুতে"
+    notes:
+      "n1": "শ্মিট (2003) এগুলোকে বিশেষ করে ফারসি-আরবি বা উর্দুর বলেছেন: ʃt, ʃk, ʒd, ʒɡ, fʃ, ʃf, ft, tf, fr, lx, xl, rf, xf, mt, ms, mz, bl, nz, zf, fz, zq, qz, xr, rx, xt, qt, tq, nf, fn, nx, xn, mx, xm, xʃ, ɣz আর rɣ। এই কোর্সে तनख़्वाह (tank͟hvāh), মাইনে, -তে nx আছে।"
     examples: { "तनख़्वाह": "মাইনে; বেতন" }
   "hi-1221":
+    native: "শব্দের শেষের স্পর্শধ্বনি: হাওয়া ছাড়ে না, তবু চার রকম"
+    notes:
+      "n1": "শব্দের শেষে স্পর্শধ্বনির হাওয়া ছাড়া হয় না, তবু অঘোষ-সঘোষ আর অল্পপ্রাণ-মহাপ্রাণের চার রকম তফাত থাকে। বাংলায় শব্দের শেষে মহাপ্রাণ প্রায়ই অল্পপ্রাণ হয়ে যায়; হিন্দিতে যত্ন করে রাখুন। সিলেবলের শেষে একা মহাপ্রাণের শ্বাস কমে যেতে পারে, বিশেষ করে পরে আরেকটা ব্যঞ্জন থাকলে (ধ্বনির রকমফেরের ডেক দেখুন)।"
     examples: { "दूध": "দুধ", "साथ": "একসঙ্গে" }
