@@ -846,6 +846,13 @@ void main() {
           await tester.pumpAndSettle();
           expect(state.status, CatalogStatus.ready);
           expect(find.text(l10n.commonDecksFailed), findsNothing);
+          // The path opens at the unit up next, which in the test's wide
+          // letters leaves the course's card above the screen: back up.
+          tester
+              .widget<CustomScrollView>(find.byType(CustomScrollView))
+              .controller!
+              .jumpTo(0);
+          await tester.pumpAndSettle();
           expect(find.byType(CourseCard), findsOneWidget);
         }
       },

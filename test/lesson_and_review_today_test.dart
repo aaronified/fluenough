@@ -1133,11 +1133,11 @@ void main() {
         );
       }
       // The day is not done, so Keep going starts the day's own session.
-      final keepGoing = find.text(l10nOf(tester).summaryKeepGoing);
-      await tester.ensureVisible(keepGoing);
-      await tester.pumpAndSettle();
-      await tester.tap(keepGoing);
-      await tester.pumpAndSettle();
+      // At large text the button starts below the screen.
+      await tapVisibleSummaryPage(
+        tester,
+        find.text(l10nOf(tester).summaryKeepGoing),
+      );
       final request = tester.widget<DrillPage>(find.byType(DrillPage)).request;
       expect(request.daily, isTrue);
       expect(request.keepGoing, isFalse);

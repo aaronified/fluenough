@@ -186,7 +186,12 @@ void main() {
         expect(word, 52);
         expect(phrase, lessThan(word));
         expect(sentence, lessThanOrEqualTo(phrase));
-        final text = AppTheme.light().textTheme;
+        // The sizes come with the text geometry a MaterialApp adds.
+        final theme = AppTheme.light();
+        final text = ThemeData.localize(
+          theme,
+          theme.typography.englishLike,
+        ).textTheme;
         expect(
           text.promptOf('I would like to pay the bill now').fontSize,
           lessThan(text.promptOf('house').fontSize!),
