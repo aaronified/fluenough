@@ -4,7 +4,7 @@ import '../l10n/app_localizations.dart';
 
 /// Whether the words about the microphone and the speech recogniser say
 /// "browser" and name a browser's way to allow the microphone, rather than
-/// "phone" and Android's Settings. True in the web build. A test sets it to
+/// "phone" and Android's Settings, and so with the few other words that differ. True in the web build. A test sets it to
 /// check both.
 bool browserWords = kIsWeb;
 
@@ -40,3 +40,7 @@ String soundCheckRefusedForGoodText(AppLocalizations l10n) => browserWords
 String onlineAskText(AppLocalizations l10n, String language) => browserWords
     ? l10n.drillOnlineAskWeb(language)
     : l10n.drillOnlineAsk(language);
+
+/// Your decks: where the decks a learner adds are kept.
+String decksAboutText(AppLocalizations l10n) =>
+    browserWords ? l10n.settingsDecksAboutWeb : l10n.settingsDecksAbout;

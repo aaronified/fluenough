@@ -2,6 +2,7 @@ import 'package:flutter/material.dart' hide Card;
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/browser_words.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
@@ -703,6 +704,11 @@ Future<void> showDictionary(
 ) {
   final l10n = AppLocalizations.of(context)!;
   final dictionary = card.dictionary;
+  // The web version has no dictionary to add to the card, and says so (#2482).
+  final cardAlone =
+      dictionary == null &&
+      browserWords &&
+      !AppScope.read(context).dictionaries.available;
   return showDialog<void>(
     context: context,
     builder: (_) => _Popup(
@@ -718,7 +724,9 @@ Future<void> showDictionary(
           textAlign: TextAlign.start,
         ),
       ),
-      subtitle: l10n.teachDictionaryBody,
+      subtitle: cardAlone
+          ? l10n.teachDictionaryBodyWeb
+          : l10n.teachDictionaryBody,
       body: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         spacing: 16,

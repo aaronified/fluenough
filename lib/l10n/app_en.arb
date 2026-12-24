@@ -11684,6 +11684,10 @@
   "@settingsDecksTemplateDesc": {
     "description": "Under Get a template."
   },
+  "settingsDecksTemplateDescOnly": "A single deck to fill in, as a file",
+  "@settingsDecksTemplateDescOnly": {
+    "description": "In place of settingsDecksTemplateDesc in the web version, where private languages, and so the starter package, are not offered."
+  },
   "settingsDecksGroup": "{language} › from {native}",
   "@settingsDecksGroup": {
     "description": "A heading on Your decks above the decks of one language taught from one other language.",
@@ -11720,6 +11724,10 @@
   "settingsDecksAbout": "Decks you add stay on this phone and in your backups. Nothing is sent anywhere.",
   "@settingsDecksAbout": {
     "description": "A line at the foot of Your decks: what happens to a deck the learner added."
+  },
+  "settingsDecksAboutWeb": "Decks you add stay in this browser and in your backups. Nothing is sent anywhere.",
+  "@settingsDecksAboutWeb": {
+    "description": "settingsDecksAbout in the web version, where the decks are kept in the browser's own storage."
   },
   "settingsRemindersLanguages": "Languages",
   "@settingsRemindersLanguages": {
@@ -12944,6 +12952,10 @@
   "teachDictionaryBody": "Meanings, etymology and examples.",
   "@teachDictionaryBody": {
     "description": "The line under the title of the dictionary popup the meaning on a teach card opens."
+  },
+  "teachDictionaryBodyWeb": "The web version has no dictionary, so this is what the card itself says. The Android app can download one.",
+  "@teachDictionaryBodyWeb": {
+    "description": "In place of teachDictionaryBody in the web version, for a card with no dictionary entry of its own: dictionaries can only be downloaded in the Android app."
   },
   "progressHoursSpentTitle": "Hours spent",
   "@progressHoursSpentTitle": {
@@ -17877,7 +17889,7 @@
   "@privateListHeading": {"description": "Heading above the private language groups on Your decks.", "placeholders": {"count": {"type": "int"}}},
   "privateUsage": "{active} of 3 active. {size} used on this phone.",
   "@privateUsage": {"description": "Line under the heading of the private languages: how many are active of the 3 allowed, and the disk they use.", "placeholders": {"active": {"type": "int"}, "size": {"type": "String"}}},
-  "privateUnavailable": "Private languages cannot be added on this device.",
+  "privateUnavailable": "Private languages need the Android app. They cannot be added in the web version.",
   "@privateUnavailable": {"description": "Shown on Your decks where private packages cannot be kept (the web)."},
   "privateEmptyTitle": "No private languages yet",
   "@privateEmptyTitle": {"description": "Empty state of the private languages on Your decks."},

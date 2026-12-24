@@ -7,7 +7,10 @@ import 'dart:async';
 
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/browser_words.dart';
+import 'package:fluenough/app/dictionary_service.dart';
 import 'package:fluenough/app/features.dart';
+import 'package:fluenough/features/drill/teach_card.dart';
+import 'package:fluenough/features/settings/your_decks_page.dart';
 import 'package:fluenough/core/speech/speech_engine.dart';
 import 'package:fluenough/core/speech/web_speech_browser.dart';
 import 'package:fluenough/core/speech/web_speech_engine.dart';
@@ -18,7 +21,7 @@ import 'package:fluenough/core/models/deck.dart';
 import 'package:fluenough/app/placement.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/features/placement/placement_questions.dart';
-import 'package:flutter/material.dart' show Scaffold;
+import 'package:flutter/material.dart' show Scaffold, TextButton;
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -294,6 +297,56 @@ void main() {
         const FeatureRegistry.shipped().isAvailable(Feature.reminder),
         isTrue,
       );
+    });
+  });
+
+  group('what the web version has not', () {
+    setUp(() => browserWords = true);
+    tearDown(() => browserWords = false);
+
+    testWidgets('Your decks says private languages need the Android app, and '
+        'names no starter package (#2498)', (tester) async {
+      usePhone(tester);
+      await pumpScreen(tester, const YourDecksPage(), state: AppState.test());
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.privateUnavailable), findsOneWidget);
+      expect(find.text(l10n.settingsDecksTemplateDescOnly), findsOneWidget);
+      expect(find.textContaining('starter package'), findsNothing);
+      await tester.scrollUntilVisible(
+        find.text(l10n.settingsDecksAboutWeb),
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      expect(find.textContaining('phone'), findsNothing);
+    });
+
+    testWidgets('the popup of a new word says there is no dictionary, rather '
+        'than promise one (#2482)', (tester) async {
+      usePhone(tester);
+      final state = AppState.test(
+        dictionaries: DictionaryService.unavailable(),
+      );
+      await state.load();
+      final entry = state.decks.firstWhere((e) => e.id == 'hi-en-market');
+      final card = entry.cards.firstWhere((c) => c.dictionary == null);
+      await pumpScreen(
+        tester,
+        Scaffold(
+          body: Builder(
+            builder: (context) => TextButton(
+              onPressed: () => showDictionary(context, card, entry.language),
+              child: const Text('open'),
+            ),
+          ),
+        ),
+        state: state,
+      );
+      final l10n = l10nOf(tester);
+      await tester.tap(find.text('open'));
+      await tester.pumpAndSettle();
+      expect(find.text(l10n.teachDictionaryBodyWeb), findsOneWidget);
+      expect(find.text(l10n.teachDictionaryBody), findsNothing);
+      expect(find.text(card.native), findsOneWidget);
     });
   });
 

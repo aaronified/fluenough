@@ -47,6 +47,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **No more updates for fonts you turned down.** The app no longer offers a large font again as a deck update after you chose not to download it.
 - **Backups show their time.** Recent backups gives the time beside the date, so two backups from one day can be told apart.
 - **The deck check names missing cards.** When a deck you add lists a card the app cannot find, the check says which card will be left out and why.
+- **The web version says what needs the Android app.** The dictionary popup and Your decks no longer point to dictionaries and packages the web version does not have.
 
 ## [0.15.6] - 2026-12-13
 
