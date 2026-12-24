@@ -2,16 +2,21 @@
 // milestone (#2411); what is due, the tiles and the plan follow the course's
 // choice for them (#2412, #2413); spot checks are a few a day (#2414); and
 // the hours left count what Today still teaches (#2415).
+import 'package:fluenough/app/achievements_holder.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/fsrs_tuner.dart';
 import 'package:fluenough/app/memory_progress.dart';
+import 'package:fluenough/app/pacing.dart';
 import 'package:fluenough/app/session.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/skill.dart';
 import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/progress/recent_answers.dart';
 import 'package:fluenough/core/scheduling/placed_review.dart';
+import 'package:fluenough/core/tts/tts_engine.dart';
 import 'package:fluenough/features/decks/course_hours.dart';
+import 'package:fluenough/features/stats/progress_numbers.dart';
 import 'package:fluenough/features/today/today_numbers.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -65,7 +70,12 @@ ${<String>[for (var n = 1; n <= _perDeck; n++) '  - { id: ${_cardId(deck, n)}, t
 /// A learner whose first [_placedDecks] units placement credited [daysAgo]
 /// days ago in Recognition, one unit still to learn. The credit is recorded
 /// as placement writes it: grade 5, no time, no answer.
-Future<AppState> _placed({int daysAgo = 0, bool byDeck = true}) async {
+/// The app's clock is [clock], or stands at [_now].
+Future<AppState> _placed({
+  int daysAgo = 0,
+  bool byDeck = true,
+  DateTime Function()? clock,
+}) async {
   final at = _now.subtract(Duration(days: daysAgo));
   final progress = MemoryProgress();
   for (var d = 0; d < _placedDecks; d++) {
@@ -79,12 +89,13 @@ Future<AppState> _placed({int daysAgo = 0, bool byDeck = true}) async {
       );
     }
   }
-  final state = AppState.test(
-    decks: MemoryDeckSource(<String, String>{
-      for (var d = 0; d <= _placedDecks; d++)
-        'decks/hi/hi-en-u$d.yaml': _deck(d),
-      'decks/hi/hi-path.yaml':
-          '''
+  final state = AppState(
+    catalog: DeckCatalog(
+      MemoryDeckSource(<String, String>{
+        for (var d = 0; d <= _placedDecks; d++)
+          'decks/hi/hi-en-u$d.yaml': _deck(d),
+        'decks/hi/hi-path.yaml':
+            '''
 schema: 1
 kind: path
 id: hi-path
@@ -92,9 +103,15 @@ language: hi
 units:
 ${<String>[for (var d = 0; d <= _placedDecks; d++) '  - [hi-u$d]'].join('\n')}
 ''',
-    }),
+      }),
+    ),
     progress: progress,
-    now: _now,
+    tts: const NullTtsEngine(),
+    clock: clock ?? () => _now,
+    fitRunner: fitInPlace,
+    paceRunner: paceInPlace,
+    progressRunner: progressInPlace,
+    achievementsRunner: achievementsInPlace,
     settings: SettingsNotifier(
       spokenLanguages: const <String>['en'],
       learningLanguages: const <String>['hi'],
@@ -201,6 +218,44 @@ void main() {
         expect(state.buildSession(_today).due, isEmpty);
       },
     );
+
+    test('in decks that are not placed, the words asked today still count '
+        'toward the ten, and later reviews of a word do not (#2414)', () async {
+      final state = await _placed(daysAgo: 400, byDeck: false);
+      for (final item in state.buildSession(_today).due.take(4)) {
+        state.record(item, 4, elapsed: const Duration(seconds: 4));
+      }
+      expect(state.buildSession(_today).due, hasLength(kSpotChecksPerDay - 4));
+
+      // A word asked long ago is the learner's own: reviewed again today, it
+      // is no spot check.
+      final other = await _placed(daysAgo: 400, byDeck: false);
+      for (final at in <DateTime>[
+        _now.subtract(const Duration(days: 300)),
+        _now,
+      ]) {
+        other.progress.record(
+          deckId: 'hi-en-u0',
+          cardId: _cardId(0, 1),
+          mode: DrillMode.recognition,
+          grade: 4,
+          now: at,
+          elapsed: const Duration(seconds: 4),
+        );
+      }
+      expect(other.buildSession(_today).due, hasLength(kSpotChecksPerDay));
+    });
+
+    test('the badges follow the clock, as the day does, with no answer '
+        'between (#2412)', () async {
+      var at = _now;
+      final state = await _placed(clock: () => at);
+      state.settings.setPlacedReview('hi', PlacedReview.keepReviewing);
+      final deck = state.deckById('hi-en-u0')!;
+      expect(state.countsFor(deck).due, 0);
+      at = _now.add(const Duration(days: 400));
+      expect(state.countsFor(deck).due, _perDeck);
+    });
 
     test('Set in stone leaves no badge, tile or widget count, and the deck '
         'can still be practised (#2412)', () async {

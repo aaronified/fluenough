@@ -230,6 +230,10 @@ class SessionQueue {
   /// reviewed it, and at most [kSpotChecksPerDay] of a language are asked a
   /// day, those done today included.
   ///
+  /// [spotChecked] says which pairs were a spot check answered today though
+  /// [placedOf] says nothing of them any more: credit in a deck that is not
+  /// placed is an ordinary pair once answered, and still one of the day's.
+  ///
   /// [daySpots], for a session of one skill, says which pairs the whole
   /// day's session picked as its spot checks: only those are offered, so that
   /// the skills' sessions together hold what the day does.
@@ -256,6 +260,7 @@ class SessionQueue {
     bool sampleKnown = false,
     Set<DrillMode>? sampleModes,
     PlacedLookup? placedOf,
+    PairFilter? spotChecked,
     PairFilter? daySpots,
     Set<DrillMode> modes = const <DrillMode>{
       DrillMode.recognition,
@@ -376,7 +381,8 @@ class SessionQueue {
               last.month == now.month &&
               last.day == now.day &&
               !isPlacementOnly(state) &&
-              placedOf?.call(card, mode) == PlacedReview.spotCheck) {
+              (placedOf?.call(card, mode) == PlacedReview.spotCheck ||
+                  (spotChecked?.call(card, mode) ?? false))) {
             final language = languageOfId(card.deckId);
             spotted[language] = (spotted[language] ?? 0) + 1;
           }

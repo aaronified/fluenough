@@ -3603,6 +3603,14 @@ class AppState extends ChangeNotifier {
       final e = log[i];
       // A word tried and not learned yet is no new word (Plan-Learned-Rule).
       if (e.attempt) continue;
+      final pair = (e.cardId, e.mode);
+      if (e.hasCreditShape) {
+        at.creditedPairs[pair] = momentOf(e.at);
+      } else if (e.at.isBefore(today)) {
+        at.answeredEarlier.add(pair);
+      } else if (isSameDay(e.at, now)) {
+        at.answeredToday.add(pair);
+      }
       if (e.at.isBefore(today)) {
         at.earlier.add(e.cardId);
         at.earlierPairs.add((e.cardId, e.mode));
@@ -3664,6 +3672,20 @@ class AppState extends ChangeNotifier {
   }
 
   _NewWords? _newWordsAt;
+
+  /// Whether today's answer to the pair was the spot check of its credit: the
+  /// first answer since placement credited it. Read from the log, as the
+  /// pair's state no longer says so once it is answered (#2414).
+  bool _wasSpotCheckedToday(String cardId, DrillMode mode) {
+    newWordsToday(now());
+    final at = _newWordsAt!;
+    final pair = (cardId, mode);
+    final credited = at.creditedPairs[pair];
+    return credited != null &&
+        at.answeredToday.contains(pair) &&
+        !at.answeredEarlier.contains(pair) &&
+        settings.placedAtOf(languageOfId(cardId)).contains(credited);
+  }
 
   SessionQueue _buildSession(
     DrillRequest request, {
@@ -3800,6 +3822,9 @@ class AppState extends ChangeNotifier {
       // only in Today: from a deck page the learner can revise or practise
       // placed words, whatever the choice.
       placedOf: fromToday ? placedReviewOf : null,
+      spotChecked: fromToday && _hasPlacedWords
+          ? (card, mode) => _wasSpotCheckedToday(card.id, mode)
+          : null,
       daySpots: daySpots == null
           ? null
           : (card, mode) => daySpots.contains((card.id, mode)),
@@ -5823,7 +5848,9 @@ class AppState extends ChangeNotifier {
   int dueInDecks(List<DeckEntry> entries) {
     if (!entries.any((entry) => entry.cards.any(isTaught))) return 0;
     final language = entries.first.language.code;
-    final due = derived<Set<String>>(('dueToday', language), () {
+    // Kept with the clock, as the day's queue is: what is due changes with no
+    // answer given.
+    final due = keptFor<Set<String>>(language, 'dueToday', () {
       final request = DrillRequest.today(language: language);
       return <String>{
         for (final item in buildSession(request).due) item.card.id,
@@ -6075,6 +6102,14 @@ class _NewWords {
   final Set<(String, DrillMode)> earlierPairs = <(String, DrillMode)>{};
   final Map<(String, DrillMode), int> todaysPairs =
       <(String, DrillMode), int>{};
+
+  /// The pairs placement credited, each with the second it did, and those
+  /// answered by the learner before today and today, for the day's spot
+  /// checks.
+  final Map<(String, DrillMode), int> creditedPairs =
+      <(String, DrillMode), int>{};
+  final Set<(String, DrillMode)> answeredEarlier = <(String, DrillMode)>{};
+  final Set<(String, DrillMode)> answeredToday = <(String, DrillMode)>{};
 
   /// The cards of script decks answered today.
   final Map<String, int> todaysScript = <String, int>{};
