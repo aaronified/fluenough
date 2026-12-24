@@ -17,11 +17,11 @@ recommendations:
     level: "B2"
     script: "devanagari"
     wikidata: "Q7128692"
-    briefing: { en: "A 2005 novel about Drishya, an artist from Kathmandu, during the Nepalese Civil War. It is partly a love story between him and Palpasa, a Nepali-American woman who has come back to her parents' homeland, and it is often called an anti-war novel." }
+    briefing: { en: "A 2005 novel about Drishya, an artist from Kathmandu, during the Nepalese Civil War. It is partly a love story between him and Palpasa, a Nepali-American woman who has come back to her parents' homeland, and it is often called an anti-war novel.", hi: "2005 का उपन्यास, नेपाल के गृहयुद्ध के दौर में काठमांडू के कलाकार दृश्य की कहानी। कुछ हद तक यह उसकी और पल्पसा की प्रेमकथा है, जो अपने माता-पिता के देश लौटी नेपाली-अमेरिकी युवती है, और इसे अक्सर युद्ध-विरोधी उपन्यास कहा जाता है।", bn: "2005-এর উপন্যাস, নেপালের গৃহযুদ্ধের সময়ে কাঠমান্ডুর শিল্পী দৃশ্যের গল্প। খানিকটা তার আর পল্পসার প্রেমের গল্প, যে বাবা-মায়ের দেশে ফিরে আসা নেপালি-আমেরিকান তরুণী; একে প্রায়ই যুদ্ধবিরোধী উপন্যাস বলা হয়।" }
     questions:
-      - { id: "q1", prompt: { en: "What is Drishya's work?" }, options: { en: ["He is an artist", "He is a journalist", "He is a doctor"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "In which period of Nepal's history is the novel set?" }, options: { en: ["The Rana era", "The Nepalese Civil War", "The 2015 earthquake"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which award did the novel win?" }, options: { en: ["The Sahitya Akademi Award", "The Booker Prize", "The Madan Puraskar"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What is Drishya's work?", hi: "दृश्य क्या काम करता है?", bn: "দৃশ্য কী কাজ করে?" }, options: { en: ["He is an artist", "He is a journalist", "He is a doctor"], hi: ["वह कलाकार है", "वह पत्रकार है", "वह डॉक्टर है"], bn: ["সে শিল্পী", "সে সাংবাদিক", "সে ডাক্তার"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which period of Nepal's history is the novel set?", hi: "उपन्यास नेपाल के इतिहास के किस दौर में चलता है?", bn: "উপন্যাসটা নেপালের ইতিহাসের কোন সময়ে ঘটে?" }, options: { en: ["The Rana era", "The Nepalese Civil War", "The 2015 earthquake"], hi: ["राणा काल", "नेपाल का गृहयुद्ध", "2015 का भूकंप"], bn: ["রাণা আমল", "নেপালের গৃহযুদ্ধ", "2015-র ভূমিকম্প"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the novel win?", hi: "उपन्यास को कौन-सा पुरस्कार मिला?", bn: "উপন্যাসটা কোন পুরস্কার পেয়েছে?" }, options: { en: ["The Sahitya Akademi Award", "The Booker Prize", "The Madan Puraskar"], hi: ["साहित्य अकादेमी पुरस्कार", "बुकर पुरस्कार", "मदन पुरस्कार"], bn: ["সাহিত্য অকাদেমি পুরস্কার", "বুকার পুরস্কার", "মদন পুরস্কার"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Mayur_Times and https://en.wikipedia.org/wiki/Narayan_Wagle, read 2026-12-17
   - id: "ne-rec-mayur-times"
@@ -32,11 +32,11 @@ recommendations:
     level: "B2"
     script: "devanagari"
     wikidata: "Q21161064"
-    briefing: { en: "A novel by Narayan Wagle, published in 2010 and set in the Terai region after the civil war. It follows two friends of different ethnicity who work for a small-town newspaper called Mayur Times, told from the point of view of one of them." }
+    briefing: { en: "A novel by Narayan Wagle, published in 2010 and set in the Terai region after the civil war. It follows two friends of different ethnicity who work for a small-town newspaper called Mayur Times, told from the point of view of one of them.", hi: "नारायण वाग्ले का 2010 में छपा उपन्यास, गृहयुद्ध के बाद के तराई इलाक़े में। अलग-अलग जाति के दो दोस्त छोटे शहर के अख़बार मयूर टाइम्स में काम करते हैं, और कहानी उनमें से एक की ज़ुबानी है।", bn: "নারায়ণ ওয়াগলের 2010-এ প্রকাশিত উপন্যাস, গৃহযুদ্ধের পরের তরাই অঞ্চলে। আলাদা জাতির দুই বন্ধু ছোট শহরের কাগজ ময়ূর টাইমসে কাজ করে, গল্পটা তাদের একজনের মুখে।" }
     questions:
-      - { id: "q1", prompt: { en: "Who wrote Mayur Times?" }, options: { en: ["Buddhisagar", "Narayan Wagle", "Lil Bahadur Chettri"] }, answer: 2 }
-      - { id: "q2", prompt: { en: "What is the name of the newspaper the two friends work for?" }, options: { en: ["Mayur Times", "Kantipur", "Nagarik"] }, answer: 1 }
-      - { id: "q3", prompt: { en: "Whose point of view tells the story?" }, options: { en: ["Lisara's", "Drishya's", "Parag's"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who wrote Mayur Times?", hi: "मयूर टाइम्स किसने लिखा?", bn: "ময়ূর টাইমস কে লিখেছেন?" }, options: { en: ["Buddhisagar", "Narayan Wagle", "Lil Bahadur Chettri"], hi: ["बुद्धिसागर", "नारायण वाग्ले", "लीलबहादुर क्षेत्री"], bn: ["বুদ্ধিসাগর", "নারায়ণ ওয়াগলে", "লীলবাহাদুর ক্ষেত্রী"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "What is the name of the newspaper the two friends work for?", hi: "दोनों दोस्त जिस अख़बार में काम करते हैं उसका नाम क्या है?", bn: "দুই বন্ধু যে কাগজে কাজ করে তার নাম কী?" }, options: { en: ["Mayur Times", "Kantipur", "Nagarik"], hi: ["मयूर टाइम्स", "कांतिपुर", "नागरिक"], bn: ["ময়ূর টাইমস", "কান্তিপুর", "নাগরিক"] }, answer: 1 }
+      - { id: "q3", prompt: { en: "Whose point of view tells the story?", hi: "कहानी किसकी ज़ुबानी है?", bn: "গল্পটা কার মুখে বলা?" }, options: { en: ["Lisara's", "Drishya's", "Parag's"], hi: ["लिसारा की", "दृश्य की", "पराग की"], bn: ["লিসারার", "দৃশ্যের", "পরাগের"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Basain and https://www.wikidata.org/wiki/Q13183844, read 2026-12-17
   - id: "ne-rec-basain"
@@ -47,11 +47,11 @@ recommendations:
     level: "B2"
     script: "devanagari"
     wikidata: "Q13183844"
-    briefing: { en: "A 1957 novel whose title means 'settlement'. It follows a poor farmer and his family in a hilly village of eastern Nepal and the circumstances that push them to move away to India." }
+    briefing: { en: "A 1957 novel whose title means 'settlement'. It follows a poor farmer and his family in a hilly village of eastern Nepal and the circumstances that push them to move away to India.", hi: "1957 का उपन्यास, जिसके नाम का मतलब 'बसाहट' है। पूर्वी नेपाल के पहाड़ी गाँव के एक ग़रीब किसान और उसके परिवार की कहानी, और वे हालात जो उन्हें भारत जाने पर मजबूर करते हैं।", bn: "1957-র উপন্যাস, নামের মানে 'বসত'। পূর্ব নেপালের পাহাড়ি গ্রামের এক গরিব চাষি আর তার পরিবারের গল্প, আর যে পরিস্থিতি তাদের ভারতে চলে যেতে বাধ্য করে।" }
     questions:
-      - { id: "q1", prompt: { en: "Who is the main character of the novel?" }, options: { en: ["Dhan Bahadur Basnet, a poor farmer", "A rich landlord", "A village teacher"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Where do poor villagers in the novel have to go for work?" }, options: { en: ["Tibet", "Bhutan", "India"] }, answer: 3 }
-      - { id: "q3", prompt: { en: "Which university includes the novel in its curriculum?" }, options: { en: ["Tribhuvan University", "Kathmandu University", "Delhi University"] }, answer: 1 }
+      - { id: "q1", prompt: { en: "Who is the main character of the novel?", hi: "उपन्यास का मुख्य पात्र कौन है?", bn: "উপন্যাসের প্রধান চরিত্র কে?" }, options: { en: ["Dhan Bahadur Basnet, a poor farmer", "A rich landlord", "A village teacher"], hi: ["धनबहादुर बस्नेत, एक ग़रीब किसान", "एक अमीर ज़मींदार", "गाँव का एक शिक्षक"], bn: ["ধনবাহাদুর বস্নেত, এক গরিব চাষি", "এক ধনী জমিদার", "গ্রামের এক শিক্ষক"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where do poor villagers in the novel have to go for work?", hi: "उपन्यास में ग़रीब गाँव वालों को काम के लिए कहाँ जाना पड़ता है?", bn: "উপন্যাসে গরিব গ্রামবাসীদের কাজের জন্য কোথায় যেতে হয়?" }, options: { en: ["Tibet", "Bhutan", "India"], hi: ["तिब्बत", "भूटान", "भारत"], bn: ["তিব্বত", "ভুটান", "ভারত"] }, answer: 3 }
+      - { id: "q3", prompt: { en: "Which university includes the novel in its curriculum?", hi: "किस विश्वविद्यालय के पाठ्यक्रम में यह उपन्यास है?", bn: "কোন বিশ্ববিদ্যালয়ের পাঠ্যে উপন্যাসটা আছে?" }, options: { en: ["Tribhuvan University", "Kathmandu University", "Delhi University"], hi: ["त्रिभुवन विश्वविद्यालय", "काठमांडू विश्वविद्यालय", "दिल्ली विश्वविद्यालय"], bn: ["ত্রিভুবন বিশ্ববিদ্যালয়", "কাঠমান্ডু বিশ্ববিদ্যালয়", "দিল্লি বিশ্ববিদ্যালয়"] }, answer: 1 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Karnali_Blues and https://www.wikidata.org/wiki/Q16255565, read 2026-12-17
   - id: "ne-rec-karnali-blues"
@@ -62,11 +62,11 @@ recommendations:
     level: "B2"
     script: "devanagari"
     wikidata: "Q16255565"
-    briefing: { en: "Buddhisagar's first novel, published in 2010, about a father and son from the mid-western region of Nepal. The narrator, Brisha Bahadur, looks after his sick father in a hospital and remembers his past with his parents." }
+    briefing: { en: "Buddhisagar's first novel, published in 2010, about a father and son from the mid-western region of Nepal. The narrator, Brisha Bahadur, looks after his sick father in a hospital and remembers his past with his parents.", hi: "बुद्धिसागर का पहला उपन्यास, 2010 में छपा, मध्य-पश्चिमी नेपाल के एक पिता और पुत्र पर। कहानी सुनाने वाला बृषबहादुर अस्पताल में बीमार पिता की देखभाल करते हुए माँ-बाप के साथ बीते दिन याद करता है।", bn: "বুদ্ধিসাগরের প্রথম উপন্যাস, 2010-এ প্রকাশিত, মধ্য-পশ্চিম নেপালের এক বাবা আর ছেলেকে নিয়ে। কথক বৃষবাহাদুর হাসপাতালে অসুস্থ বাবার দেখাশোনা করতে করতে বাবা-মায়ের সঙ্গে কাটানো দিনের কথা ভাবে।" }
     questions:
-      - { id: "q1", prompt: { en: "Who narrates the novel?" }, options: { en: ["Harsha Bahadur", "Brisha Bahadur", "Chandre"] }, answer: 2 }
-      - { id: "q2", prompt: { en: "Over how many days is the novel divided?" }, options: { en: ["Seven", "Eleven", "Thirty"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Who translated the novel into English?" }, options: { en: ["Michael Hutt", "Narayan Wagle", "Anne Born"] }, answer: 1 }
+      - { id: "q1", prompt: { en: "Who narrates the novel?", hi: "उपन्यास की कहानी कौन सुनाता है?", bn: "উপন্যাসের কথক কে?" }, options: { en: ["Harsha Bahadur", "Brisha Bahadur", "Chandre"], hi: ["हर्षबहादुर", "बृषबहादुर", "चन्द्रे"], bn: ["হর্ষবাহাদুর", "বৃষবাহাদুর", "চন্দ্রে"] }, answer: 2 }
+      - { id: "q2", prompt: { en: "Over how many days is the novel divided?", hi: "उपन्यास कितने दिनों में बँटा है?", bn: "উপন্যাসটা কত দিনে ভাগ করা?" }, options: { en: ["Seven", "Eleven", "Thirty"], hi: ["सात", "ग्यारह", "तीस"], bn: ["সাত", "এগারো", "তিরিশ"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who translated the novel into English?", hi: "उपन्यास का अंग्रेज़ी अनुवाद किसने किया?", bn: "উপন্যাসটা ইংরেজিতে কে অনুবাদ করেছেন?" }, options: { en: ["Michael Hutt", "Narayan Wagle", "Anne Born"], hi: ["माइकल हट", "नारायण वाग्ले", "ऐन बॉर्न"], bn: ["মাইকেল হাট", "নারায়ণ ওয়াগলে", "অ্যান বর্ন"] }, answer: 1 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Seto_Dharti and https://www.wikidata.org/wiki/Q65397893, read 2026-12-17
   - id: "ne-rec-seto-dharti"
@@ -77,11 +77,11 @@ recommendations:
     level: "B2"
     script: "devanagari"
     wikidata: "Q65397893"
-    briefing: { en: "A novel whose title means 'white earth', following Tara, a girl married at the age of seven who becomes a child widow. It shows how child marriage and widowhood affected women in Nepalese society between 1933 and 2011." }
+    briefing: { en: "A novel whose title means 'white earth', following Tara, a girl married at the age of seven who becomes a child widow. It shows how child marriage and widowhood affected women in Nepalese society between 1933 and 2011.", hi: "उपन्यास जिसके नाम का मतलब 'सफ़ेद धरती' है; सात साल की उम्र में ब्याही और बचपन में ही विधवा हुई तारा की कहानी। यह दिखाता है कि 1933 से 2011 के बीच नेपाली समाज में बाल विवाह और विधवा होने का औरतों पर क्या असर हुआ।", bn: "উপন্যাস, নামের মানে 'সাদা মাটি'; সাত বছরে বিয়ে হওয়া আর ছোটবেলাতেই বিধবা হওয়া তারার গল্প। 1933 থেকে 2011-র মধ্যে নেপালি সমাজে বাল্যবিবাহ আর বৈধব্য মেয়েদের জীবনে কী করেছে, তা দেখায়।" }
     questions:
-      - { id: "q1", prompt: { en: "How old is Tara when she is married?" }, options: { en: ["Seven", "Fifteen", "Twenty"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Where does Tara move as an adult to live in a small hut?" }, options: { en: ["Banaras", "Devghat", "Lhasa"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which major Nepali literary award did the novel win?" }, options: { en: ["The Sahitya Akademi Award", "The Jnanpith Award", "The Madan Puraskar"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "How old is Tara when she is married?", hi: "शादी के समय तारा की उम्र कितनी होती है?", bn: "বিয়ের সময় তারার বয়স কত?" }, options: { en: ["Seven", "Fifteen", "Twenty"], hi: ["सात", "पंद्रह", "बीस"], bn: ["সাত", "পনেরো", "কুড়ি"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Where does Tara move as an adult to live in a small hut?", hi: "बड़ी होकर तारा छोटी झोंपड़ी में रहने कहाँ जाती है?", bn: "বড় হয়ে তারা ছোট কুঁড়েঘরে থাকতে কোথায় যায়?" }, options: { en: ["Banaras", "Devghat", "Lhasa"], hi: ["बनारस", "देवघाट", "ल्हासा"], bn: ["বেনারস", "দেবঘাট", "লাসা"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which major Nepali literary award did the novel win?", hi: "उपन्यास को नेपाली का कौन-सा बड़ा साहित्य पुरस्कार मिला?", bn: "উপন্যাসটা নেপালির কোন বড় সাহিত্য পুরস্কার পেয়েছে?" }, options: { en: ["The Sahitya Akademi Award", "The Jnanpith Award", "The Madan Puraskar"], hi: ["साहित्य अकादेमी पुरस्कार", "ज्ञानपीठ पुरस्कार", "मदन पुरस्कार"], bn: ["সাহিত্য অকাদেমি পুরস্কার", "জ্ঞানপীঠ পুরস্কার", "মদন পুরস্কার"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Loot_(2012_film) and https://www.wikidata.org/wiki/Q6676053, read 2026-12-17
   - id: "ne-rec-loot"
@@ -91,11 +91,11 @@ recommendations:
     year: 2012
     level: "B1"
     wikidata: "Q6676053"
-    briefing: { en: "A 2012 Nepali crime thriller and the first film directed by Nischal Basnet. A poor man named Haku Kale plans to rob a bank in Kathmandu with four other criminals, and the film became a cult favourite." }
+    briefing: { en: "A 2012 Nepali crime thriller and the first film directed by Nischal Basnet. A poor man named Haku Kale plans to rob a bank in Kathmandu with four other criminals, and the film became a cult favourite.", hi: "2012 की नेपाली क्राइम थ्रिलर, निश्चल बस्नेत की पहली फ़िल्म। ग़रीब हाकु काले चार और अपराधियों के साथ काठमांडू का एक बैंक लूटने की योजना बनाता है; फ़िल्म लोगों की ख़ास पसंद बन गई।", bn: "2012-র নেপালি ক্রাইম থ্রিলার, নিশ্চল বস্নেতের প্রথম ছবি। গরিব হাকু কালে আরও চার অপরাধীর সঙ্গে কাঠমান্ডুর একটা ব্যাঙ্ক লুটের ছক কষে; ছবিটা দর্শকদের বিশেষ প্রিয় হয়ে ওঠে।" }
     questions:
-      - { id: "q1", prompt: { en: "What does Haku Kale plan to do?" }, options: { en: ["Rob a bank", "Sell a house", "Escape the country"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "In which city is the film set?" }, options: { en: ["Pokhara", "Kathmandu", "Biratnagar"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "How many National Film Awards did Loot win?" }, options: { en: ["One", "Five", "Three"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does Haku Kale plan to do?", hi: "हाकु काले क्या करने की योजना बनाता है?", bn: "হাকু কালে কী করার ছক কষে?" }, options: { en: ["Rob a bank", "Sell a house", "Escape the country"], hi: ["बैंक लूटने की", "घर बेचने की", "देश से भागने की"], bn: ["ব্যাঙ্ক লুট করার", "বাড়ি বেচার", "দেশ ছেড়ে পালানোর"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which city is the film set?", hi: "फ़िल्म किस शहर की कहानी है?", bn: "ছবিটা কোন শহরের?" }, options: { en: ["Pokhara", "Kathmandu", "Biratnagar"], hi: ["पोखरा", "काठमांडू", "विराटनगर"], bn: ["পোখরা", "কাঠমান্ডু", "বিরাটনগর"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How many National Film Awards did Loot win?", hi: "लूट ने कितने राष्ट्रीय फ़िल्म पुरस्कार जीते?", bn: "লুট কটা জাতীয় চলচ্চিত্র পুরস্কার পেয়েছে?" }, options: { en: ["One", "Five", "Three"], hi: ["एक", "पाँच", "तीन"], bn: ["এক", "পাঁচ", "তিন"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Seto_Bagh and https://www.wikidata.org/wiki/Q24807399, read 2026-12-17
   - id: "ne-rec-seto-bagh"
@@ -105,9 +105,9 @@ recommendations:
     year: 2015
     level: "B2"
     wikidata: "Q24807399"
-    briefing: { en: "A 2015 historical film whose title means 'White Tiger', directed by Neer Shah. It is set in the last days of Jung Bahadur Rana and shows the plots inside the Rana family over who would hold power." }
+    briefing: { en: "A 2015 historical film whose title means 'White Tiger', directed by Neer Shah. It is set in the last days of Jung Bahadur Rana and shows the plots inside the Rana family over who would hold power.", hi: "2015 की ऐतिहासिक फ़िल्म, जिसके नाम का मतलब 'सफ़ेद बाघ' है; निर्देशक नीर शाह। जंगबहादुर राणा के आख़िरी दिनों में राणा परिवार के अंदर सत्ता के लिए चली साज़िशों की कहानी।", bn: "2015-র ঐতিহাসিক ছবি, নামের মানে 'সাদা বাঘ'; পরিচালক নীর শাহ। জঙ্গবাহাদুর রাণার শেষ দিনগুলোয় রাণা পরিবারের ভেতরে ক্ষমতা নিয়ে ষড়যন্ত্রের গল্প।" }
     questions:
-      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["Neer Shah", "Nischal Basnet", "Ram Babu Gurung"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who wrote the novel the film is based on?" }, options: { en: ["Narayan Wagle", "Diamond Shumsher Rana", "Lil Bahadur Chettri"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which Rana ruler's death opens the period shown in the film?" }, options: { en: ["Chandra Shumsher", "Juddha Shumsher", "Jung Bahadur Rana"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who directed the film?", hi: "फ़िल्म का निर्देशन किसने किया?", bn: "ছবিটা কার পরিচালনা?" }, options: { en: ["Neer Shah", "Nischal Basnet", "Ram Babu Gurung"], hi: ["नीर शाह", "निश्चल बस्नेत", "रामबाबु गुरुङ"], bn: ["নীর শাহ", "নিশ্চল বস্নেত", "রামবাবু গুরুং"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who wrote the novel the film is based on?", hi: "जिस उपन्यास पर फ़िल्म बनी, वह किसने लिखा?", bn: "যে উপন্যাস থেকে ছবিটা, সেটা কার লেখা?" }, options: { en: ["Narayan Wagle", "Diamond Shumsher Rana", "Lil Bahadur Chettri"], hi: ["नारायण वाग्ले", "डायमंड शमशेर राणा", "लीलबहादुर क्षेत्री"], bn: ["নারায়ণ ওয়াগলে", "ডায়মন্ড শমশের রাণা", "লীলবাহাদুর ক্ষেত্রী"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which Rana ruler's death opens the period shown in the film?", hi: "फ़िल्म का दौर किस राणा शासक की मौत से शुरू होता है?", bn: "ছবির সময়টা কোন রাণা শাসকের মৃত্যু দিয়ে শুরু?" }, options: { en: ["Chandra Shumsher", "Juddha Shumsher", "Jung Bahadur Rana"], hi: ["चंद्र शमशेर", "जुद्ध शमशेर", "जंगबहादुर राणा"], bn: ["চন্দ্র শমশের", "জুদ্ধ শমশের", "জঙ্গবাহাদুর রাণা"] }, answer: 3 }
     tags: ["unreviewed"]

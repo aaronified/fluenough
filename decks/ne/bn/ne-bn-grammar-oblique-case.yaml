@@ -1,0 +1,29 @@
+schema: 1
+id: "ne-bn-grammar-oblique-case"
+kind: "layer"
+core: "ne-grammar-oblique-case"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বিভক্তি সমেত সর্বনাম"
+description: "ले (le), लाई (lāī), को (ko) আর मा (mā)-এর আগে সর্বনাম কীভাবে বদলায়। নেপালিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "বিভক্তি সমেত সর্বনাম"
+  slot_name: "বিভক্তি"
+  slots:
+    "direct": "যে (সাধারণ রূপ)"
+    "ले": "কর্তা (অতীতে যে কাজ করে)"
+    "लाई": "কে; যার ওপর কাজ"
+    "को": "র (আমার, তোমার)"
+    "मा": "তে; এ"
+  entries:
+    "ma": "আমি"
+    "haami": "আমরা"
+    "ta": "তুই"
+    "timi": "তুমি"
+    "tapaain": "আপনি (বেশি সম্মান)"
+    "u": "সে"
+    "uniharu": "ওরা"
+    "ko": "কে"
+    "jo": "যে"
+  notes: "বিভক্তি সর্বনামের সঙ্গে জোড়ে, আর অনেক সর্বনাম আগে বদলে যায়: म (ma) থেকে मेरो (mero) আর मैले (maile); ऊ (ū) থেকে उसको (usko); को (ko), কে, থেকে कसको (kasko), কার।"
