@@ -3,7 +3,21 @@ id: "hi-bn-grammar-nouns"
 kind: "layer"
 core: "hi-grammar-nouns"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বিশেষ্য: বহুবচন আর তির্যক রূপ"
+description: "বহুবচনে আর অনুসর্গের আগে বিশেষ্য কীভাবে বদলায়।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "বিশেষ্যের রূপ"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "ladkaa": "ছেলে, পুং"
+    "kamraa": "ঘর, পুং"
+    "ghar": "বাড়ি, পুং"
+    "aadmii": "লোক, পুং"
+    "ladkii": "মেয়ে, স্ত্রী"
+    "kitaab": "বই, স্ত্রী"
+    "bahan": "বোন, স্ত্রী"
+    "bhaashaa": "ভাষা, স্ত্রী"
+  notes: "में (mēm̐), से (sē) বা को (kō)-এর মতো অনুসর্গের আগে বিশেষ্য তির্যক রূপ নেয়: कमरा (kamrā) → कमरे में (kamrē mēm̐), ঘরে। -आ (-ā) দিয়ে শেষ হওয়া পুংলিঙ্গ শব্দ বদলায়; অন্য পুংলিঙ্গ শব্দ বদলায় শুধু তির্যক বহুবচনে, যার শেষে সবসময় -ओं (-ōm̐)। স্ত্রীলিঙ্গ শব্দ বদলায় শুধু বহুবচনে।"
