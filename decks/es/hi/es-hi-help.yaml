@@ -3,104 +3,186 @@ id: "es-hi-help"
 kind: "layer"
 core: "es-help"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मदद"
+description: "मदद माँगना: मदद, पुलिस, एंबुलेंस, दुर्घटना और इमरजेंसी, खोना, समझना और दोहराना, और सँभालकर रखने की चीज़ें। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0865":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मदद"
+    notes: { "n1": "ayuda यानी मदद। ayudar क्रिया है: मदद करना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "ayuda": "मदद" }
     examples:
+      "Necesito ayuda.":
+        native: "मुझे मदद चाहिए।"
+        bases: { "ayuda": "मदद" }
       "Gracias por la ayuda.":
-        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मदद के लिए धन्यवाद।"
+        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)", "ayuda": "मदद" }
   "es-0866":
+    native: "खोया हुआ; रास्ता भूला हुआ"
+    notes:
+      "n1": "perdido यानी खोया हुआ, जिसे पता न हो कि कहाँ है। बदलता है: perdida।"
     examples:
+      "Estoy perdido.":
+        native: "मैं रास्ता भूल गया हूँ।"
+        bases: { "perdido": "खोया हुआ; रास्ता भूला हुआ" }
       "Estoy perdido en la ciudad.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं शहर में रास्ता भूल गया हूँ।"
+        bases: { "perdido": "खोया हुआ; रास्ता भूला हुआ", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0867":
+    native: "बहुत ज़रूरी; अर्जेंट"
+    notes: { "n1": "urgente यानी अर्जेंट, जो अभी करना हो।" }
     examples:
       "Es urgente, por favor.":
-        bases: { "por": "के लिए", "favor": "मेहरबानी" }
+        native: "बहुत ज़रूरी है, प्लीज़।"
+        bases: { "urgente": "बहुत ज़रूरी; अर्जेंट", "por": "के लिए", "favor": "मेहरबानी" }
       "La ayuda es urgente.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मदद तुरंत चाहिए।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "urgente": "बहुत ज़रूरी; अर्जेंट" }
   "es-0868":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पुलिस"
+    notes:
+      "n1": "policía यानी पुलिस। llamar a la policía यानी पुलिस को बुलाना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "policía": "पुलिस" }
     examples:
       "Llamo a la policía.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं पुलिस को बुलाता हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "policía": "पुलिस" }
       "La policía está cerca.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "पुलिस पास में है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "policía": "पुलिस" }
   "es-0869":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "इमरजेंसी"
+    notes:
+      "n1": "emergencia यानी इमरजेंसी, अचानक आया ख़तरा जिसमें तुरंत मदद चाहिए।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "emergencia": "इमरजेंसी" }
     examples:
       "Es una emergencia, por favor.":
-        bases: { "una": "एक", "por": "के लिए", "favor": "मेहरबानी" }
+        native: "इमरजेंसी है, प्लीज़।"
+        bases: { "una": "एक", "emergencia": "इमरजेंसी", "por": "के लिए", "favor": "मेहरबानी" }
       "La emergencia está en el hospital.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "इमरजेंसी अस्पताल में है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "emergencia": "इमरजेंसी", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0870":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "एंबुलेंस"
+    notes: { "n1": "ambulancia यानी एंबुलेंस, जो घायल को अस्पताल ले जाती है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "ambulancia": "एंबुलेंस" }
     examples:
       "Llamo a una ambulancia.":
-        bases: { "a": "को; (किसी जगह) की ओर", "una": "एक" }
+        native: "मैं एंबुलेंस बुलाता हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "una": "एक", "ambulancia": "एंबुलेंस" }
       "La ambulancia llega rápido.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एंबुलेंस जल्दी पहुँचती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "ambulancia": "एंबुलेंस" }
   "es-0871":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दुर्घटना"
+    notes: { "n1": "accidente यानी दुर्घटना, अचानक हुई घटना जिसमें चोट लगे।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "accidente": "दुर्घटना" }
     examples:
       "Hay un accidente aquí.":
-        bases: { "Hay": "होना (मौजूद)", "un": "एक" }
+        native: "यहाँ दुर्घटना हुई है।"
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "accidente": "दुर्घटना" }
       "El accidente está cerca.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "दुर्घटना पास ही हुई है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "accidente": "दुर्घटना" }
   "es-0872":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दमकलकर्मी"
+    notes: { "n1": "bombero यानी दमकलकर्मी। स्त्रीलिंग la bombera।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "bombero": "दमकलकर्मी" }
     examples:
       "El bombero trabaja en la calle.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दमकलकर्मी सड़क पर काम कर रहा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "bombero": "दमकलकर्मी", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El bombero es alto.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "दमकलकर्मी लंबा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "bombero": "दमकलकर्मी" }
   "es-0873":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दर्द"
+    notes:
+      "n1": "dolor यानी दर्द। Tengo dolor de cabeza: मेरे सिर में दर्द है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "dolor": "दर्द" }
     examples:
       "Tengo dolor de cabeza.":
-        bases: { "de": "का" }
+        native: "मेरे सिर में दर्द है।"
+        bases: { "dolor": "दर्द", "de": "का" }
       "El dolor es fuerte.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "दर्द तेज़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "dolor": "दर्द" }
   "es-0874":
+    native: "खोना; हारना"
+    notes:
+      "n1": "perder यानी कुछ खोना, या बस-ट्रेन छूट जाना। मूल बदलता है: pierdo, pierdes, pierde, pierden।"
     examples:
       "Pierdo el libro.":
         native: "मैं किताब खो देता हूँ।"
         bases: { "Pierdo": "खोना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Perdemos el tren.":
+        native: "हमारी ट्रेन छूट जाती है।"
         bases: { "Perdemos": "खोना", "el": "(पुल्लिंग का आर्टिकल)" }
+  "es-0875":
+    native: "समझना"
+    notes:
+      "n1": "entender यानी समझना। मूल बदलता है: entiendo, entiendes, entiende, entienden।"
+    examples:
+      "No entiendo.":
+        native: "मुझे समझ नहीं आया।"
+        bases: { "entiendo": "समझना" }
+      "¿Entiendes?":
+        native: "समझे तुम?"
+        bases: { "Entiendes": "समझना" }
   "es-0876":
+    native: "दोहराना"
+    notes:
+      "n1": "repetir यानी दोहराना। मूल बदलता है: repito, repites, repite, repiten।"
     examples:
       "Repito el número.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं नंबर दोहराता हूँ।"
+        bases: { "Repito": "दोहराना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Repite, por favor.":
-        bases: { "por": "के लिए", "favor": "मेहरबानी" }
+        native: "दोबारा कहो, प्लीज़।"
+        bases: { "Repite": "दोहराना", "por": "के लिए", "favor": "मेहरबानी" }
   "es-0877":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "चाबी"
+    notes: { "n1": "llave यानी चाबी, दरवाज़े या कार की।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "llave": "चाबी" }
     examples:
       "Tengo la llave.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "चाबी मेरे पास है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "llave": "चाबी" }
       "Pierdo la llave.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं चाबी खो देता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "llave": "चाबी" }
   "es-0878":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पासपोर्ट"
+    notes: { "n1": "pasaporte यानी पासपोर्ट, विदेश जाने का काग़ज़।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pasaporte": "पासपोर्ट" }
     examples:
       "Necesito el pasaporte.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे पासपोर्ट चाहिए।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "pasaporte": "पासपोर्ट" }
       "El pasaporte está en la mesa.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "पासपोर्ट मेज़ पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pasaporte": "पासपोर्ट", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0879":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कार्ड"
+    notes: { "n1": "tarjeta यानी कार्ड, जैसे बैंक का कार्ड।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tarjeta": "कार्ड" }
     examples:
       "Pago con tarjeta.":
-        bases: { "con": "के साथ" }
+        native: "मैं कार्ड से पैसे देता हूँ।"
+        bases: { "con": "के साथ", "tarjeta": "कार्ड" }
       "La tarjeta es nueva.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कार्ड नया है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tarjeta": "कार्ड" }
   "es-0880":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बैग; हैंडबैग"
+    notes: { "n1": "bolso यानी हैंडबैग, या हाथ में रखने वाला बैग।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "bolso": "बैग" }
     examples:
       "Mi bolso está en el coche.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरा बैग कार में है।"
+        bases: { "bolso": "बैग", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "El bolso es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बैग बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "bolso": "बैग" }

@@ -12,12 +12,12 @@ cards:
       "El tiempo es bueno.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1113":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "sol": "রোদ; সূর্য" }
     examples:
       "Hoy hay sol.":
-        bases: { "hay": "থাকা (আছে)" }
+        bases: { "hay": "থাকা (আছে)", "sol": "রোদ; সূর্য" }
       "El sol brilla en verano.":
-        bases: { "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sol": "রোদ; সূর্য", "en": "মধ্যে" }
   "es-1114":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -27,11 +27,14 @@ cards:
         bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1115":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El viento es fuerte.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1116":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "En invierno hay nieve.":
-        bases: { "hay": "থাকা (আছে)" }
+        bases: { "En": "-এ, -তে", "hay": "থাকা (আছে)" }
       "La nieve es blanca.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1117":
@@ -45,7 +48,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Por la mañana hay niebla.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)" }
+        bases: { "Por": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)" }
       "Con niebla no veo bien.":
         bases: { "veo": "দেখা" }
   "es-1119":
@@ -73,7 +76,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
     examples:
       "El cielo está azul.":
-        bases: { "cielo": "আকাশ" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
       "Hoy el cielo está gris.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
   "es-1123":
@@ -95,6 +98,8 @@ cards:
     examples:
       "Se oye un trueno.":
         bases: { "Se": "(যে কেউ, সাধারণভাবে)", "un": "একটা" }
+      "El trueno suena muy fuerte.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1126":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1127":
@@ -106,7 +111,9 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El clima de Madrid es seco.":
-        bases: { "de": "-এর, -র", "Madrid": "মাদ্রিদ" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Madrid": "মাদ্রিদ" }
+      "El clima cambia mucho.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1129":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -138,6 +145,8 @@ cards:
         bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1134":
     examples:
+      "El sol brilla.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "La luna brilla de noche.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1135":
@@ -145,17 +154,25 @@ cards:
       "Hoy sopla un viento fuerte.":
         bases: { "un": "একটা" }
       "El viento sopla desde el norte.":
-        bases: { "desde": "থেকে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "desde": "থেকে" }
+  "es-1136":
+    examples:
+      "En invierno hiela.":
+        bases: { "En": "-এ, -তে" }
   "es-1137":
     examples:
       "Hoy es un día soleado.":
         bases: { "un": "একটা" }
+  "es-1138":
+    examples:
+      "El cielo está nublado.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1139":
     examples:
       "Es un día lluvioso.":
         bases: { "un": "একটা" }
       "En abril el tiempo es lluvioso.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1140":
     examples:
       "La playa es ventosa hoy.":
@@ -165,17 +182,19 @@ cards:
   "es-1141":
     examples:
       "El aire es húmedo en verano.":
-        bases: { "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
       "La ropa está húmeda.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1142":
     examples:
       "En primavera el clima es templado.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Hace un tiempo templado.":
         bases: { "un": "একটা" }
   "es-1143":
     examples:
+      "El cielo está despejado.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Mañana el cielo estará despejado.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1144":
@@ -186,7 +205,11 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Hubo un chubasco por la tarde.":
-        bases: { "un": "একটা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarde": "দুপুর; বিকেল" }
+        bases:
+          "un": "একটা"
+          "por": "-এ (দিনের ভাগের সঙ্গে)"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "tarde": "দুপুর; বিকেল"
       "Un chubasco no dura mucho.":
         bases: { "Un": "একটা" }
   "es-4731":
@@ -207,7 +230,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Por la mañana hay helada.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)" }
+        bases: { "Por": "-এ (দিনের ভাগের সঙ্গে)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)" }
       "Anoche hubo una helada fuerte.":
         bases: { "una": "একটা" }
   "es-4734":
@@ -216,7 +239,7 @@ cards:
       "Hubo un aguacero fuerte.":
         bases: { "un": "একটা" }
       "Con este aguacero no salgo.":
-        bases: { "este": "এই" }
+        bases: { "Con": "সঙ্গে; দিয়ে", "este": "এই" }
   "es-4735":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:

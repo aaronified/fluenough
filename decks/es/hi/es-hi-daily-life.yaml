@@ -3,238 +3,536 @@ id: "es-hi-daily-life"
 kind: "layer"
 core: "es-daily-life"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "एक दिन"
+description: "दिन भर के शब्द: उठना, नहाना-धोना, खाना, काम करना, आराम करना और सोने जाना, साथ में रोज़ के कामों की -se वाली क्रियाएँ और उनके मूल के बदलाव। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0899":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "दिनचर्या; रूटीन"
+    notes:
+      "n1": "rutina यानी दिनचर्या: रोज़ जो काम लगभग एक ही क्रम में करते हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "rutina": "दिनचर्या; रूटीन" }
     examples:
       "Mi rutina empieza a las siete.":
-        bases: { "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "siete": "सात" }
+        native: "मेरा दिन सात बजे शुरू होता है।"
+        bases: { "rutina": "दिनचर्या; रूटीन", "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "siete": "सात" }
+      "Mi rutina cambia cada día.":
+        native: "मेरी दिनचर्या हर दिन बदलती है।"
+        bases: { "rutina": "दिनचर्या; रूटीन", "cambia": "बदलना" }
   "es-0900":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पलंग; बिस्तर"
+    notes: { "n1": "cama यानी पलंग, जहाँ सोते हैं। ir a la cama यानी सोने जाना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cama": "पलंग; बिस्तर" }
     examples:
       "Me acuesto en la cama a las once.":
+        native: "मैं ग्यारह बजे बिस्तर पर जाता हूँ।"
         bases:
           "Me": "(मैं) ख़ुद को"
           "en": "में"
           "la": "(स्त्रीलिंग का आर्टिकल)"
+          "cama": "पलंग; बिस्तर"
           "a": "बजे"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "La cama de Ana es muy cómoda.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Ana": "एना", "cómoda": "आरामदायक" }
+        native: "एना का पलंग बहुत आरामदायक है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cama": "पलंग; बिस्तर", "de": "का", "Ana": "एना", "cómoda": "आरामदायक" }
   "es-0902":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नींद; सपना"
+    notes:
+      "n1": "el sueño यानी नींद, या सपना। tener sueño यानी नींद आना, और tener el sueño ligero यानी कच्ची नींद होना।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "sueño": "नींद" }
     examples:
+      "Tengo mucho sueño hoy.":
+        native: "आज मुझे बहुत नींद आ रही है।"
+        bases: { "sueño": "नींद" }
       "Ana tiene el sueño ligero.":
-        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "एना की नींद कच्ची है।"
+        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)", "sueño": "नींद", "ligero": "हल्का" }
   "es-0903":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "अलार्म घड़ी"
+    notes: { "n1": "despertador यानी अलार्म घड़ी। despertar (जगाना) से बना है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "despertador": "अलार्म घड़ी" }
     examples:
       "El despertador suena a las siete.":
-        bases: { "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "siete": "सात" }
+        native: "अलार्म सात बजे बजता है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "despertador": "अलार्म घड़ी"
+          "suena": "बजना"
+          "a": "बजे"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "siete": "सात"
       "Pongo el despertador antes de dormir.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं सोने से पहले अलार्म लगाता हूँ।"
+        bases:
+          "Pongo": "लगाना; रखना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "despertador": "अलार्म घड़ी"
+          "de": "(जोड़ने वाला शब्द)"
   "es-0905":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "दोपहर की झपकी"
+    notes: { "n1": "la siesta यानी दोपहर के खाने के बाद की झपकी।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "siesta": "झपकी" }
     examples:
       "Después de comer, duermo la siesta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "खाने के बाद मैं झपकी लेता हूँ।"
+        bases: { "de": "(जोड़ने वाला शब्द)", "la": "(स्त्रीलिंग का आर्टिकल)", "siesta": "झपकी" }
       "En verano, Ana toma una siesta corta.":
-        bases: { "Ana": "एना", "una": "एक", "corta": "छोटा (लंबाई में)" }
+        native: "गर्मियों में एना थोड़ी देर झपकी लेती है।"
+        bases: { "En": "में", "verano": "गर्मी का मौसम", "Ana": "एना", "una": "एक", "siesta": "झपकी", "corta": "छोटा (लंबाई में)" }
   "es-0907":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "होमवर्क; काम"
+    notes:
+      "n1": "tarea यानी कोई काम या होमवर्क। hacer la tarea यानी होमवर्क करना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tarea": "होमवर्क" }
     examples:
       "Hago la tarea después de cenar.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं रात के खाने के बाद होमवर्क करता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tarea": "होमवर्क", "de": "(जोड़ने वाला शब्द)" }
       "La tarea de hoy es fácil.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "आज का होमवर्क आसान है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tarea": "होमवर्क", "de": "(जोड़ने वाला शब्द)" }
   "es-0908":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "आराम; ब्रेक"
+    notes: { "n1": "descanso यानी आराम या ब्रेक। क्रिया descansar है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "descanso": "आराम" }
     examples:
       "Necesito un descanso.":
-        bases: { "un": "एक" }
+        native: "मुझे ब्रेक चाहिए।"
+        bases: { "un": "एक", "descanso": "ब्रेक; आराम" }
       "Tomo un descanso a mitad del día.":
-        bases: { "un": "एक", "a": "बजे", "del": "का (de + el)" }
+        native: "मैं दिन के बीच में ब्रेक लेता हूँ।"
+        bases: { "un": "एक", "descanso": "ब्रेक; आराम", "a": "बजे", "mitad": "बीच; आधा", "del": "का (de + el)" }
   "es-0909":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बार; दफ़ा"
+    notes:
+      "n1": "la vez यानी एक बार: una vez एक बार, la primera vez पहली बार, और a veces कभी-कभी।"
+      "seseo": "लैटिन अमेरिका के ज़्यादातर हिस्सों में z को 'स' बोलते हैं, इसलिए vez, ves जैसा लगता है। स्पेन में इसे जीभ दाँतों के बीच रखकर बोलते हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "vez": "बार; दफ़ा" }
     examples:
       "Es la primera vez que visito Madrid.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "primera": "पहला", "que": "कि", "Madrid": "मैड्रिड" }
+        native: "मैं पहली बार मैड्रिड आया हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "primera": "पहला", "vez": "बार; दफ़ा", "que": "कि", "visito": "घूमने जाना", "Madrid": "मैड्रिड" }
       "Una vez al día, bebo agua.":
-        bases: { "agua": "पानी" }
+        native: "मैं दिन में एक बार पानी पीता हूँ।"
+        bases: { "Una": "एक", "vez": "बार; दफ़ा", "al": "में (हर ... में)", "agua": "पानी" }
   "es-0910":
+    native: "दोपहर; शाम"
+    notes:
+      "n1": "la tarde दोपहर के खाने से शाम तक का समय है। अँधेरा होने तक buenas tardes कहते हैं।"
+      "h1": "tarde (देर से) भी ऐसे ही लिखते हैं। फ़र्क़ सिर्फ़ मतलब में है: la tarde यानी दोपहर बाद का समय।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tarde": "दोपहर; शाम" }
     examples:
       "Por la tarde estudio inglés.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tarde": "दोपहर; शाम", "inglés": "अंग्रेज़ी" }
+        native: "दोपहर बाद मैं अंग्रेज़ी पढ़ता हूँ।"
+        bases: { "Por": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "tarde": "दोपहर; शाम", "inglés": "अंग्रेज़ी" }
       "Hace sol toda la tarde.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tarde": "दोपहर; शाम" }
+        native: "सारी दोपहर धूप रहती है।"
+        bases: { "sol": "धूप; सूरज", "toda": "सारी; पूरी", "la": "(स्त्रीलिंग का आर्टिकल)", "tarde": "दोपहर; शाम" }
   "es-0911":
     native: "देर से"
+    notes:
+      "n1": "tarde यानी देर से, temprano का उलटा। llegar tarde यानी देर से पहुँचना।"
+      "h1": "la tarde (दोपहर बाद) भी ऐसे ही लिखते हैं। यह वाला क्रियाविशेषण है: देर से।"
     examples:
       "Llego tarde al trabajo.":
-        bases: { "tarde": "देर से" }
+        native: "मैं काम पर देर से पहुँचता हूँ।"
+        bases: { "tarde": "देर से", "al": "की ओर; को (a + el)" }
       "Hoy me acuesto tarde.":
+        native: "आज मैं देर से सोने जाता हूँ।"
         bases: { "me": "(मैं) ख़ुद को", "tarde": "देर से" }
   "es-0912":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "जिम"
+    notes: { "n1": "gimnasio यानी जिम। ir al gimnasio यानी जिम जाना।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "gimnasio": "जिम" }
     examples:
       "Voy al gimnasio tres veces a la semana.":
-        bases: { "veces": "बार", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं हफ़्ते में तीन बार जिम जाता हूँ।"
+        bases:
+          "al": "की ओर; को (a + el)"
+          "gimnasio": "जिम"
+          "veces": "बार"
+          "a": "में (हर ... में)"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+      "El gimnasio está cerca de mi casa.":
+        native: "जिम मेरे घर के पास है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "gimnasio": "जिम", "de": "(जोड़ने वाला शब्द)" }
   "es-0913":
+    native: "कसरत"
+    notes:
+      "n1": "ejercicio यानी कसरत। किताब का अभ्यास भी ejercicio है। hacer ejercicio यानी कसरत करना।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "ejercicio": "कसरत" }
     examples:
       "Hago ejercicio por la mañana.":
-        bases: { "ejercicio": "कसरत", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं सुबह कसरत करता हूँ।"
+        bases: { "ejercicio": "कसरत", "por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Necesito más ejercicio.":
+        native: "मुझे और कसरत की ज़रूरत है।"
         bases: { "más": "ज़्यादा", "ejercicio": "कसरत" }
   "es-0914":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ख़रीदारी"
+    notes:
+      "n1": "la compra यानी ख़रीदारी, या जो ख़रीदा हो। hacer la compra यानी राशन-सब्ज़ी लाना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "compra": "ख़रीदारी" }
     examples:
       "Hago la compra los sábados.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं शनिवार को ख़रीदारी करता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "compra": "ख़रीदारी", "los": "(हर) को", "sábados": "शनिवार" }
       "La compra está en la bolsa.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "bolsa": "बैग" }
+        native: "ख़रीदा हुआ सामान थैले में है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "compra": "ख़रीदारी", "en": "में", "bolsa": "बैग" }
   "es-0915":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सैर; टहलना"
+    notes:
+      "n1": "un paseo यानी मन बहलाने या ताज़ी हवा के लिए टहलना। dar un paseo यानी टहलने जाना।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "paseo": "सैर; टहलना" }
     examples:
       "Doy un paseo por el parque después de cenar.":
-        bases: { "un": "एक", "por": "से होकर", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं रात के खाने के बाद पार्क में टहलने जाता हूँ।"
+        bases:
+          "Doy": "देना"
+          "un": "एक"
+          "paseo": "सैर; टहलना"
+          "por": "से होकर"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "de": "(जोड़ने वाला शब्द)"
       "Hacemos un paseo los domingos.":
-        bases: { "un": "एक", "domingos": "इतवार" }
+        native: "हम इतवार को सैर पर जाते हैं।"
+        bases: { "un": "एक", "paseo": "सैर; टहलना", "los": "(हर) को", "domingos": "इतवार" }
   "es-0916":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पीठ वाला बैग; बैकपैक"
+    notes: { "n1": "mochila यानी पीठ वाला बैग, स्कूल या घूमने के लिए।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mochila": "पीठ वाला बैग; बैकपैक" }
     examples:
       "Llevo la mochila al colegio.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं स्कूल बैकपैक लेकर जाता हूँ।"
+        bases:
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "mochila": "पीठ वाला बैग; बैकपैक"
+          "al": "की ओर; को (a + el)"
+          "colegio": "स्कूल"
+      "Mi mochila es azul.":
+        native: "मेरा बैकपैक नीला है।"
+        bases: { "mochila": "पीठ वाला बैग; बैकपैक", "azul": "नीला" }
   "es-0917":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सोफ़ा"
+    notes: { "n1": "el sofá यानी सोफ़ा, जहाँ घर में बैठते या आराम करते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "sofá": "सोफ़ा" }
     examples:
       "Ana lee en el sofá.":
-        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "एना सोफ़े पर बैठकर पढ़ती है।"
+        bases: { "Ana": "एना", "en": "पर", "el": "(पुल्लिंग का आर्टिकल)", "sofá": "सोफ़ा" }
       "Mi padre duerme en el sofá.":
-        bases: { "padre": "पिता", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरे पिता सोफ़े पर सोते हैं।"
+        bases: { "padre": "पिता", "en": "पर", "el": "(पुल्लिंग का आर्टिकल)", "sofá": "सोफ़ा" }
   "es-0918":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "रसोई"
+    notes:
+      "n1": "la cocina यानी रसोई, और खाना पकाने का ढंग भी: la cocina española, स्पेनिश खाना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cocina": "रसोई" }
     examples:
       "Desayuno en la cocina.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं रसोई में नाश्ता करता हूँ।"
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "cocina": "रसोई" }
       "La cocina está al lado del salón.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का (de + el)" }
+        native: "रसोई बैठक के बग़ल में है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "cocina": "रसोई"
+          "al": "की ओर; को (a + el)"
+          "lado": "बग़ल; तरफ़"
+          "del": "का (de + el)"
   "es-0919":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बैठक; ड्रॉइंग रूम"
+    notes:
+      "n1": "el salón यानी बैठक, जहाँ घर वाले बैठकर टीवी देखते हैं।"
+      "sala": "लैटिन अमेरिका के ज़्यादातर हिस्सों में इस कमरे को la sala कहते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "salón": "बैठक; ड्रॉइंग रूम" }
     examples:
       "Miramos la tele en el salón.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम बैठक में टीवी देखते हैं।"
+        bases:
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "tele": "टीवी"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "salón": "बैठक; ड्रॉइंग रूम"
+      "El salón es grande y luminoso.":
+        native: "बैठक बड़ी और रोशन है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "salón": "बैठक; ड्रॉइंग रूम", "luminoso": "रोशन; चमकीला" }
   "es-0920":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मोबाइल फ़ोन"
+    notes:
+      "n1": "móvil यानी साथ रखने वाला मोबाइल फ़ोन।"
+      "celular": "लैटिन अमेरिका में मोबाइल को आम तौर पर el celular कहते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "móvil": "मोबाइल फ़ोन" }
     examples:
       "Mi móvil está en la mesa.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mesa": "मेज़" }
+        native: "मेरा मोबाइल मेज़ पर है।"
+        bases: { "móvil": "मोबाइल फ़ोन", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)", "mesa": "मेज़" }
       "Llamo a Ana por el móvil.":
-        bases: { "Ana": "एना", "por": "के कारण; से", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं एना को मोबाइल से फ़ोन करता हूँ।"
+        bases: { "a": "को", "Ana": "एना", "por": "के कारण; से", "el": "(पुल्लिंग का आर्टिकल)", "móvil": "मोबाइल फ़ोन" }
   "es-0921":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "आधी रात के बाद का समय; तड़का"
+    notes:
+      "n1": "la madrugada आधी रात के बाद से सूरज निकलने से पहले तक का समय है। de madrugada यानी उसी समय में।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "madrugada": "आधी रात के बाद का समय; तड़का" }
     examples:
       "Ana trabaja hasta la madrugada.":
-        bases: { "Ana": "एना", "hasta": "तक", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एना तड़के तक काम करती है।"
+        bases: { "Ana": "एना", "hasta": "तक", "la": "(स्त्रीलिंग का आर्टिकल)", "madrugada": "आधी रात के बाद का समय; तड़का" }
       "Me despierto de madrugada.":
-        bases: { "Me": "(मैं) ख़ुद को" }
+        native: "मेरी नींद तड़के खुल जाती है।"
+        bases: { "Me": "(मैं) ख़ुद को", "de": "में", "madrugada": "आधी रात के बाद का समय; तड़का" }
   "es-0923":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ब्रश"
+    notes: { "n1": "el cepillo यानी ब्रश। el cepillo de dientes यानी टूथब्रश।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cepillo": "ब्रश" }
     examples:
       "Uso el cepillo de dientes por la noche.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "por": "के समय; में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं रात को टूथब्रश इस्तेमाल करता हूँ।"
+        bases:
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "cepillo": "ब्रश"
+          "de": "का; के लिए"
+          "dientes": "दाँत"
+          "por": "के समय; में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+      "El cepillo es nuevo.":
+        native: "ब्रश नया है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cepillo": "ब्रश" }
   "es-0922":
+    native: "जागना"
+    notes:
+      "n1": "-se वाली क्रिया: सर्वनाम (me, te, se, nos, os) क्रिया से पहले आता है, जैसे me llamo।"
+      "stem": "मूल का बदलाव: yo, tú, él/ella और ellos में e बदलकर ie: me despierto, te despiertas, se despierta, se despiertan। nosotros और vosotros में e ही रहता है: nos despertamos, os despertáis।"
     examples:
       "Me despierto a las siete.":
-        bases: { "Me": "(मैं) ख़ुद को", "a": "बजे", "siete": "सात" }
+        native: "मैं सात बजे जागता हूँ।"
+        bases: { "Me": "(मैं) ख़ुद को", "despierto": "जागना", "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "siete": "सात" }
       "Nos despertamos tarde los domingos.":
-        bases: { "domingos": "इतवार" }
+        native: "इतवार को हम देर से जागते हैं।"
+        bases: { "Nos": "(हम) ख़ुद को", "despertamos": "जागना", "los": "(हर) को", "domingos": "इतवार" }
   "es-0924":
+    native: "उठना (बिस्तर से)"
+    notes:
+      "n1": "levantarse यानी बिस्तर या कुर्सी से उठना। अकेला levantar यानी कोई चीज़ उठाना।"
     examples:
       "Me levanto temprano los días de trabajo.":
-        bases: { "Me": "(मैं) ख़ुद को", "días": "दिन" }
+        native: "काम के दिन मैं जल्दी उठता हूँ।"
+        bases: { "Me": "(मैं) ख़ुद को", "levanto": "उठना", "los": "(हर) को", "días": "दिन", "de": "(जोड़ने वाला शब्द)" }
       "Ana se levanta a las seis.":
-        bases: { "Ana": "एना", "a": "बजे" }
+        native: "एना छह बजे उठती है।"
+        bases: { "Ana": "एना", "se": "ख़ुद को", "levanta": "उठना", "a": "बजे", "las": "(बजे वाला आर्टिकल)" }
   "es-0925":
+    native: "शावर लेना; नहाना"
+    notes:
+      "n1": "नियमित क्रिया: me ducho, te duchas, se ducha। संज्ञा la ducha है: शावर।"
     examples:
       "Me ducho después del gimnasio.":
-        bases: { "Me": "(मैं) ख़ुद को", "del": "का (de + el)" }
+        native: "मैं जिम के बाद नहाता हूँ।"
+        bases: { "Me": "(मैं) ख़ुद को", "ducho": "शावर लेना; नहाना", "del": "का (de + el)" }
       "Mi hermano se ducha por la noche.":
-        bases: { "hermano": "भाई", "se": "ख़ुद को", "por": "के समय; में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरा भाई रात को नहाता है।"
+        bases:
+          "hermano": "भाई"
+          "se": "ख़ुद को"
+          "ducha": "शावर लेना; नहाना"
+          "por": "के समय; में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-0926":
+    native: "(अपने हाथ-मुँह) धोना"
+    notes:
+      "n1": "lavarse यानी अपने हाथ, मुँह या शरीर धोना। अकेला lavar यानी चीज़ें धोना, जैसे कपड़े।"
     examples:
       "Me lavo las manos antes de comer.":
-        bases: { "Me": "(मैं) ख़ुद को", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं खाने से पहले हाथ धोता हूँ।"
+        bases:
+          "Me": "(मैं) ख़ुद को"
+          "lavo": "(अपने हाथ-मुँह) धोना"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "manos": "हाथ"
+          "de": "(जोड़ने वाला शब्द)"
       "Los niños se lavan la cara por la mañana.":
-        bases: { "niños": "बच्चा; लड़का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बच्चे सुबह मुँह धोते हैं।"
+        bases:
+          "Los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "niños": "बच्चा; लड़का"
+          "se": "ख़ुद को"
+          "lavan": "(अपने हाथ-मुँह) धोना"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "cara": "चेहरा"
+          "por": "में (दिन के पहर के साथ)"
   "es-0927":
+    native: "कपड़े पहनना; तैयार होना"
+    notes:
+      "n1": "vestirse यानी ख़ुद कपड़े पहनना। अकेला vestir यानी किसी को कपड़े पहनाना, या कुछ पहने होना।"
+      "stem": "मूल का बदलाव: yo, tú, él/ella और ellos में e बदलकर i: me visto, te vistes, se viste, se visten। nosotros और vosotros में e ही रहता है: nos vestimos, os vestís।"
     examples:
       "Me visto rápido por la mañana.":
-        bases: { "Me": "(मैं) ख़ुद को", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं सुबह जल्दी-जल्दी कपड़े पहनता हूँ।"
+        bases:
+          "Me": "(मैं) ख़ुद को"
+          "visto": "कपड़े पहनना"
+          "por": "में (दिन के पहर के साथ)"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Ana se viste con ropa cómoda.":
-        bases: { "Ana": "एना", "ropa": "कपड़े", "cómoda": "आरामदायक" }
+        native: "एना आरामदायक कपड़े पहनती है।"
+        bases: { "Ana": "एना", "se": "ख़ुद को", "viste": "कपड़े पहनना", "con": "के साथ; से", "ropa": "कपड़े", "cómoda": "आरामदायक" }
   "es-0901":
+    native: "सोने जाना; लेटना"
+    notes:
+      "n1": "acostarse यानी सोने जाना या लेटना। अकेला acostar यानी किसी को सुलाना।"
+      "stem": "मूल का बदलाव: yo, tú, él/ella और ellos में o बदलकर ue: me acuesto, te acuestas, se acuesta, se acuestan। nosotros और vosotros में o ही रहता है: nos acostamos, os acostáis।"
     examples:
       "Me acuesto a las once.":
-        bases: { "Me": "(मैं) ख़ुद को", "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं ग्यारह बजे सोने जाता हूँ।"
+        bases:
+          "Me": "(मैं) ख़ुद को"
+          "acuesto": "सोने जाना; लेटना"
+          "a": "बजे"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "Nos acostamos tarde en verano.":
-        bases: { "en": "में" }
+        native: "गर्मियों में हम देर से सोने जाते हैं।"
+        bases: { "Nos": "(हम) ख़ुद को", "acostamos": "सोने जाना; लेटना", "en": "में", "verano": "गर्मी का मौसम" }
   "es-0904":
+    native: "सोना"
+    notes:
+      "n1": "dormir यानी सोना। dormirse यानी आँख लग जाना।"
+      "stem": "मूल का बदलाव: yo, tú, él/ella और ellos में o बदलकर ue: duermo, duermes, duerme, duermen। nosotros और vosotros में o ही रहता है: dormimos, dormís।"
     examples:
+      "Duermo ocho horas cada noche.":
+        native: "मैं हर रात आठ घंटे सोता हूँ।"
+        bases: { "Duermo": "सोना", "horas": "घंटा" }
       "Los niños duermen en la misma cama.":
-        bases: { "niños": "बच्चा; लड़का", "duermen": "सोना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "misma": "वही; एक ही" }
+        native: "बच्चे एक ही पलंग पर सोते हैं।"
+        bases:
+          "Los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "niños": "बच्चा; लड़का"
+          "duermen": "सोना"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "misma": "वही; एक ही"
   "es-0928":
+    native: "आराम करना"
+    notes:
+      "n1": "descansar यानी आराम करना। नियमित क्रिया: descanso, descansas, descansa। संज्ञा el descanso है।"
     examples:
+      "Descanso los fines de semana.":
+        native: "मैं वीकेंड पर आराम करता हूँ।"
+        bases: { "Descanso": "आराम करना", "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "fines": "अंत", "de": "(जोड़ने वाला शब्द)" }
       "Ana descansa en el parque.":
-        bases: { "Ana": "एना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "एना पार्क में आराम करती है।"
+        bases: { "Ana": "एना", "descansa": "आराम करना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0929":
+    native: "लौटना"
+    notes:
+      "n1": "volver यानी लौटना। volver a के बाद क्रिया का मूल रूप यानी फिर से करना: volver a leer, दोबारा पढ़ना।"
+      "stem": "मूल का बदलाव: yo, tú, él/ella और ellos में o बदलकर ue: vuelvo, vuelves, vuelve, vuelven। nosotros और vosotros में o ही रहता है: volvemos, volvéis।"
     examples:
       "Vuelvo a casa después del trabajo.":
-        bases: { "a": "को; (किसी जगह) की ओर", "del": "का (de + el)" }
+        native: "मैं काम के बाद घर लौटता हूँ।"
+        bases: { "Vuelvo": "लौटना", "a": "को; (किसी जगह) की ओर", "del": "का (de + el)" }
       "Mi madre vuelve de la tienda.":
-        bases: { "madre": "माँ", "de": "से", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरी माँ दुकान से लौटती हैं।"
+        bases: { "madre": "माँ", "vuelve": "लौटना", "de": "से", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0906":
+    native: "लेना; पीना"
+    notes:
+      "n1": "tomar यानी कुछ खाना-पीना, जैसे tomar café। गाड़ी के साथ मतलब उससे जाना: tomar el autobús।"
     examples:
       "Tomo un café con leche.":
-        bases: { "un": "एक", "con": "के साथ" }
+        native: "मैं दूध वाली कॉफ़ी पीता हूँ।"
+        bases: { "Tomo": "लेना; पीना", "un": "एक", "con": "के साथ" }
       "Ana toma el autobús al trabajo.":
-        bases: { "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "एना काम पर बस से जाती है।"
+        bases: { "Ana": "एना", "toma": "लेना", "el": "(पुल्लिंग का आर्टिकल)", "autobús": "बस", "al": "की ओर; को (a + el)" }
   "es-0930":
+    native: "इंतज़ार करना"
+    notes:
+      "n1": "esperar यानी किसी चीज़ का इंतज़ार करना। व्यक्ति से पहले a आता है: esperar a Ana।"
     examples:
       "Espero el autobús en la calle.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं सड़क पर बस का इंतज़ार करता हूँ।"
+        bases:
+          "Espero": "इंतज़ार करना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "autobús": "बस"
+          "en": "पर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Ana espera a su hermana en la estación.":
-        bases: { "Ana": "एना", "hermana": "बहन", "en": "में; पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एना स्टेशन पर अपनी बहन का इंतज़ार करती है।"
+        bases:
+          "Ana": "एना"
+          "espera": "इंतज़ार करना"
+          "a": "को (व्यक्ति से पहले)"
+          "hermana": "बहन"
+          "en": "में; पर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-0931":
+    native: "टहलना"
+    notes:
+      "n1": "pasear यानी मज़े के लिए टहलना। caminar यानी पैदल चलना, आम तौर पर।"
     examples:
       "Paseamos por el centro los sábados.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
+        native: "शनिवार को हम सेंटर में टहलते हैं।"
+        bases:
+          "Paseamos": "टहलना"
+          "por": "में; के आस-पास"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "centro": "सेंटर; बीच का इलाक़ा"
+          "los": "(हर) को"
+          "sábados": "शनिवार"
       "Mi abuelo pasea al perro cada tarde.":
-        bases: { "abuelo": "दादा; नाना", "perro": "कुत्ता" }
+        native: "मेरे दादा हर शाम कुत्ते को टहलाते हैं।"
+        bases: { "abuelo": "दादा; नाना", "pasea": "टहलना; टहलाना", "al": "की ओर; को (a + el)", "perro": "कुत्ता" }
   "es-0932":
+    native: "तैयार"
+    notes:
+      "n1": "listo यानी तैयार, और होशियार भी: es muy listo। estar listo यानी तैयार होना। बदलता है: listo, lista, listos, listas।"
     examples:
       "¿Estás listo para el trabajo?":
-        bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "काम के लिए तैयार हो?"
+        bases: { "listo": "तैयार", "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
       "La cena está lista a las nueve.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "बजे", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "रात का खाना नौ बजे तैयार है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "lista": "तैयार"
+          "a": "बजे"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
   "es-0933":
+    native: "फिर; इसलिए"
+    notes:
+      "n1": "entonces यानी फिर, इसके बाद, या इसलिए, नतीजे में। luego (बाद में) से मिलाइए।"
     examples:
       "Me despierto temprano y entonces desayuno.":
-        bases: { "Me": "(मैं) ख़ुद को" }
+        native: "मैं जल्दी जागता हूँ और फिर नाश्ता करता हूँ।"
+        bases: { "Me": "(मैं) ख़ुद को", "entonces": "फिर" }
+      "Estoy cansado, entonces descanso.":
+        native: "मैं थका हुआ हूँ, इसलिए आराम कर रहा हूँ।"
+        bases: { "entonces": "इसलिए; तो" }
   "es-0934":
+    notes: { "n1": "por दिन का पहर बताता है: por la mañana, सुबह।" }
+    native: "सुबह"
     examples:
       "Estudio por la mañana.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं सुबह पढ़ाई करता हूँ।"
+        bases: { "por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Por la mañana tomo un café.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सुबह मैं कॉफ़ी पीता हूँ।"
+        bases: { "Por": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
+    bases: { "por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0935":
+    notes: { "n1": "दिन के पहर के साथ por आता है: por la tarde, दोपहर बाद।" }
+    native: "दोपहर बाद; शाम को"
     examples:
       "Trabajo por la tarde.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं दोपहर बाद काम करता हूँ।"
+        bases: { "por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Por la tarde descanso en el sofá.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दोपहर बाद मैं सोफ़े पर आराम करता हूँ।"
+        bases: { "Por": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "en": "पर", "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)" }

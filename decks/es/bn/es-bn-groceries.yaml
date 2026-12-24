@@ -3,146 +3,278 @@ id: "es-bn-groceries"
 kind: "layer"
 core: "es-groceries"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মুদিখানার জিনিস"
+description: "মুদিখানার জিনিস আর বাজারের ফর্দ: রোজকার জিনিস, দুধের জিনিস, মাছ-মাংস, পানীয়, সঙ্গে সুপারমার্কেট আর নিয়ে যাওয়া আর নেওয়ার ক্রিয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0601":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "সুপারমার্কেট"
+    notes:
+      "n1": "supermercado মানে সুপারমার্কেট, খাবার আর অন্য জিনিসের বড় দোকান।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "supermercado": "সুপারমার্কেট" }
     examples:
       "El supermercado está en la calle grande.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সুপারমার্কেটটা বড় রাস্তায়।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "supermercado": "সুপারমার্কেট"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Compro leche en el supermercado.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি সুপারমার্কেট থেকে দুধ কিনি।"
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "supermercado": "সুপারমার্কেট" }
   "es-0602":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "তালিকা; লিস্ট"
+    notes: { "n1": "lista মানে তালিকা। বাজারের ফর্দও una lista।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lista": "তালিকা; লিস্ট" }
     examples:
       "Tengo una lista.":
-        bases: { "una": "একটা" }
+        native: "আমার একটা ফর্দ আছে।"
+        bases: { "una": "একটা", "lista": "তালিকা; লিস্ট" }
       "La lista es larga.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "তালিকাটা লম্বা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lista": "তালিকা; লিস্ট" }
   "es-0603":
+    native: "চিজ"
+    notes: { "n1": "queso মানে চিজ। বহুবচন quesos।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "queso": "চিজ" }
     examples:
       "Compro queso y leche.":
         native: "আমি চিজ আর দুধ কিনি।"
         bases: { "queso": "চিজ" }
       "El queso es caro.":
+        native: "চিজটা দামি।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "queso": "চিজ" }
   "es-0604":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ডিম"
+    notes:
+      "n1": "huevo মানে ডিম। বহুবচন huevos: una docena de huevos, এক ডজন ডিম।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "huevo": "ডিম" }
     examples:
       "Compro una docena de huevos.":
-        bases: { "una": "একটা", "de": "-এর, -র" }
+        native: "আমি এক ডজন ডিম কিনি।"
+        bases: { "una": "একটা", "de": "-এর, -র", "huevos": "ডিম" }
       "Los huevos son baratos.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ডিম সস্তা।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "huevos": "ডিম" }
   "es-0605":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চাল; ভাত"
+    notes: { "n1": "arroz মানে চাল, ভাতও।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "arroz": "চাল; ভাত" }
     examples:
+      "Compro arroz.":
+        native: "আমি চাল কিনি।"
+        bases: { "arroz": "চাল; ভাত" }
       "El arroz es barato.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "চাল সস্তা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "arroz": "চাল; ভাত" }
   "es-0606":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চিনি"
+    notes: { "n1": "azúcar মানে চিনি। পুংলিঙ্গ: el azúcar।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "azúcar": "চিনি" }
     examples:
+      "Necesito azúcar.":
+        native: "আমার চিনি চাই।"
+        bases: { "azúcar": "চিনি" }
       "El azúcar cuesta poco.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "চিনির দাম কম।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "azúcar": "চিনি" }
   "es-0607":
+    native: "নুন"
+    notes: { "n1": "sal মানে নুন। -l দিয়ে শেষ, তবু স্ত্রীলিঙ্গ: la sal।" }
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sal": "নুন" }
     examples:
       "Necesito sal y pan.":
+        native: "আমার নুন আর পাউরুটি লাগবে।"
         bases: { "sal": "নুন" }
       "La sal está en una mesa.":
+        native: "নুনটা একটা টেবিলে আছে।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sal": "নুন", "en": "মধ্যে", "una": "একটা" }
   "es-0608":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "তেল"
+    notes: { "n1": "aceite মানে তেল, রান্নার আর স্যালাডের।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "aceite": "তেল" }
     examples:
+      "Compro aceite.":
+        native: "আমি তেল কিনি।"
+        bases: { "aceite": "তেল" }
       "El aceite está en la mesa.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "তেলটা টেবিলে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "aceite": "তেল", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0609":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মাখন"
+    notes: { "n1": "mantequilla মানে মাখন।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mantequilla": "মাখন" }
     examples:
+      "Compro mantequilla.":
+        native: "আমি মাখন কিনি।"
+        bases: { "mantequilla": "মাখন" }
       "La mantequilla es cara.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মাখন দামি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mantequilla": "মাখন" }
   "es-0610":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বিস্কুট"
+    notes: { "n1": "galleta মানে বিস্কুট। বহুবচন galletas।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "galleta": "বিস্কুট" }
     examples:
+      "Compro galletas.":
+        native: "আমি বিস্কুট কিনি।"
+        bases: { "galletas": "বিস্কুট" }
       "Las galletas son ricas.":
-        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "বিস্কুটগুলো ভালো খেতে।"
+        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "galletas": "বিস্কুট" }
   "es-0611":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কফি"
+    notes: { "n1": "café মানে কফি, আর ক্যাফেও, যেখানে বসে কফি খায়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "café": "কফি" }
     examples:
+      "Bebo café cada día.":
+        native: "আমি রোজ কফি খাই।"
+        bases: { "café": "কফি" }
       "El café está frío.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কফিটা ঠান্ডা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "café": "কফি" }
   "es-0612":
+    native: "চা"
+    notes: { "n1": "té মানে চা। té con leche মানে দুধ চা।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "té": "চা" }
     examples:
       "Bebo té con leche.":
         native: "আমি দুধ দেওয়া চা খাই।"
         bases: { "té": "চা", "con": "সঙ্গে" }
       "El té está caliente.":
+        native: "চা গরম।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "té": "চা" }
   "es-0613":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "জুস; রস"
+    notes: { "n1": "zumo মানে জুস, বেশির ভাগ ফলের: zumo de naranja।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "zumo": "জুস; রস" }
     examples:
       "Compro zumo de naranja.":
-        bases: { "de": "-এর, -র" }
+        native: "আমি কমলালেবুর জুস কিনি।"
+        bases: { "zumo": "জুস; রস", "de": "-এর, -র" }
       "El zumo es bueno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "জুসটা ভালো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "zumo": "জুস; রস" }
   "es-0614":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মাংস"
+    notes: { "n1": "carne মানে মাংস, পশুর।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "carne": "মাংস" }
     examples:
+      "Compro carne.":
+        native: "আমি মাংস কিনি।"
+        bases: { "carne": "মাংস" }
       "La carne es cara.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মাংস দামি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "carne": "মাংস" }
   "es-0615":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মুরগি; চিকেন"
+    notes: { "n1": "pollo মানে মুরগি, পাখিটাও, তার মাংসও।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pollo": "মুরগি; চিকেন" }
     examples:
+      "Cocino pollo.":
+        native: "আমি মুরগি রান্না করি।"
+        bases: { "pollo": "মুরগি; চিকেন" }
       "El pollo está caliente.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "মুরগিটা গরম।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pollo": "মুরগি; চিকেন" }
   "es-0616":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মাছ"
+    notes: { "n1": "pescado মানে খাওয়ার মাছ। জলের জ্যান্ত মাছ হলো un pez।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pescado": "মাছ" }
     examples:
+      "Compro pescado.":
+        native: "আমি মাছ কিনি।"
+        bases: { "pescado": "মাছ" }
       "El pescado es caro.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "মাছ দামি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pescado": "মাছ" }
   "es-0617":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "দই; ইয়োগার্ট"
+    notes: { "n1": "yogur মানে দই, ইয়োগার্ট। বহুবচন yogures।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "yogur": "দই; ইয়োগার্ট" }
     examples:
+      "Compro yogur.":
+        native: "আমি দই কিনি।"
+        bases: { "yogur": "দই; ইয়োগার্ট" }
       "El yogur es bueno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "দইটা ভালো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "yogur": "দই; ইয়োগার্ট" }
   "es-0618":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "জ্যাম"
+    notes: { "n1": "mermelada মানে জ্যাম, সাধারণত ফলের।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mermelada": "জ্যাম" }
     examples:
+      "Compro mermelada.":
+        native: "আমি জ্যাম কিনি।"
+        bases: { "mermelada": "জ্যাম" }
       "La mermelada es buena.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "জ্যামটা ভালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mermelada": "জ্যাম" }
   "es-0619":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ময়দা; আটা"
+    notes: { "n1": "harina মানে ময়দা বা আটা, পাউরুটি আর কেকের জন্য।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "harina": "ময়দা; আটা" }
     examples:
+      "Necesito harina.":
+        native: "আমার ময়দা লাগবে।"
+        bases: { "harina": "ময়দা; আটা" }
       "La harina está en una mesa.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "una": "একটা" }
+        native: "ময়দাটা একটা টেবিলে আছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "harina": "ময়দা; আটা", "en": "মধ্যে", "una": "একটা" }
   "es-0620":
+    native: "ওয়াইন"
+    notes: { "n1": "vino মানে ওয়াইন।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "vino": "ওয়াইন" }
     examples:
       "Bebo vino.":
         native: "আমি ওয়াইন খাই।"
         bases: { "vino": "ওয়াইন" }
       "El vino es bueno.":
+        native: "ওয়াইনটা ভালো।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "vino": "ওয়াইন" }
   "es-0621":
+    native: "বিয়ার"
+    notes: { "n1": "cerveza মানে বিয়ার।" }
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cerveza": "বিয়ার" }
     examples:
       "Bebo cerveza.":
         native: "আমি বিয়ার খাই।"
         bases: { "cerveza": "বিয়ার" }
       "La cerveza está fría.":
+        native: "বিয়ারটা ঠান্ডা।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cerveza": "বিয়ার" }
   "es-0622":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চকোলেট"
+    notes: { "n1": "chocolate মানে চকোলেট, খাওয়ারও, পান করারও।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "chocolate": "চকোলেট" }
     examples:
+      "Compro chocolate.":
+        native: "আমি চকোলেট কিনি।"
+        bases: { "chocolate": "চকোলেট" }
       "El chocolate es rico.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "চকোলেটটা ভালো খেতে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "chocolate": "চকোলেট" }
   "es-0623":
+    native: "নিয়ে যাওয়া; পরা"
+    notes:
+      "n1": "llevar মানে বয়ে নিয়ে যাওয়া, বা কিছু কোথাও নিয়ে যাওয়া। এটা -ar ধরনের নিয়মিত ক্রিয়া।"
     examples:
       "Llevo la lista.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি ফর্দটা সঙ্গে নিয়ে যাই।"
+        bases: { "Llevo": "নিয়ে যাওয়া", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "¿Llevas dinero?":
+        native: "তোমার সঙ্গে টাকা আছে?"
+        bases: { "Llevas": "নিয়ে যাওয়া" }
   "es-0624":
+    native: "নেওয়া; খাওয়া (পানীয়)"
+    notes:
+      "n1": "tomar মানে নেওয়া, বা কিছু খাওয়া। এটা -ar ধরনের নিয়মিত ক্রিয়া।"
     examples:
+      "Tomo café cada día.":
+        native: "আমি প্রতিদিন কফি খাই।"
+        bases: { "Tomo": "নেওয়া; খাওয়া (পানীয়)" }
       "Tomamos zumo en una mesa.":
-        bases: { "en": "মধ্যে", "una": "একটা" }
+        native: "আমরা একটা টেবিলে বসে জুস খাই।"
+        bases: { "Tomamos": "নেওয়া; খাওয়া (পানীয়)", "en": "মধ্যে", "una": "একটা" }

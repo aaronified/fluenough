@@ -3,19 +3,55 @@ id: "es-hi-market-sentences"
 kind: "layer"
 core: "es-market-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: बाज़ार"
+description: "बाज़ार पर छह वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0589":
+    notes:
+      "n1": "manzana स्त्रीलिंग है, इसलिए un नहीं, una: una manzana, एक सेब।"
+    native: "मैं बाज़ार से एक सेब ख़रीदता हूँ।"
     bases: { "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "tienda":
+        why: "tienda दीवारों और दरवाज़े वाली दुकान है, बाज़ार का स्टॉल नहीं।"
+      "fruta": { "why": "fruta यानी फल, कोई भी, एक सेब नहीं।" }
   "es-0590":
+    notes:
+      "n1": "costar का o बदलकर ue होता है, और cuestan बहुवचन fresas से मिलता है।"
+    native: "स्ट्रॉबेरी कितने की हैं?"
     bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+    confusables:
+      "precio": { "why": "precio यानी दाम, संज्ञा; cuesta क्रिया है।" }
+      "pagar": { "why": "pagar यानी पैसे देना, जो ख़रीदने वाला करता है, दाम नहीं।" }
   "es-0591":
+    notes:
+      "n1": "fruta और verdura यहाँ आम तौर पर खाने की चीज़ें हैं, इसलिए आर्टिकल नहीं लगता।"
+    native: "बेचने वाला फल-सब्ज़ी बेचता है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "comprar": { "why": "comprar यानी ख़रीदना, ग्राहक का काम।" }
+      "cambiar": { "why": "cambiar यानी 'बदलना', 'बेचना' नहीं।" }
   "es-0592":
+    notes:
+      "n1": "'है' और 'हैं' दोनों के लिए hay ही है: hay una oferta, hay ofertas।"
+    native: "आज दुकान में ऑफ़र है।"
     bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "precio": { "why": "precio यानी 'दाम', 'ऑफ़र' नहीं।" }
+      "cambio": { "why": "cambio यानी वापस मिलने वाले खुल्ले पैसे।" }
   "es-0593":
+    notes: { "n1": "barata के अंत में -a है क्योंकि la patata स्त्रीलिंग है।" }
     native: "आलू सस्ता है।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "caro": { "why": "caro यानी महँगा, barato का उलटा।" }
+      "pequeno": { "why": "pequeño यानी 'छोटा', 'सस्ता' नहीं।" }
   "es-0594":
+    notes: { "n1": "यहाँ el cambio यानी वापस मिलने वाले पैसे, 'बदलाव' नहीं।" }
+    native: "मुझे बाक़ी पैसे चाहिए, मेरे पास पैसे नहीं हैं।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "precio": { "why": "precio यानी 'दाम', 'बाक़ी पैसे' नहीं।" }
+      "pagar": { "why": "pagar यानी पैसे देना, वापस लेना नहीं।" }

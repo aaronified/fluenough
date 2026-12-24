@@ -12,12 +12,12 @@ cards:
       "El tiempo es bueno.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1113":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "sol": "धूप; सूरज" }
     examples:
       "Hoy hay sol.":
-        bases: { "hay": "होना (मौजूद)" }
+        bases: { "hay": "होना (मौजूद)", "sol": "धूप; सूरज" }
       "El sol brilla en verano.":
-        bases: { "en": "में" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sol": "धूप; सूरज", "en": "में" }
   "es-1114":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -27,11 +27,14 @@ cards:
         bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1115":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    examples:
+      "El viento es fuerte.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1116":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "En invierno hay nieve.":
-        bases: { "hay": "होना (मौजूद)" }
+        bases: { "En": "में", "hay": "होना (मौजूद)" }
       "La nieve es blanca.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1117":
@@ -45,7 +48,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Por la mañana hay niebla.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
+        bases: { "Por": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
       "Con niebla no veo bien.":
         bases: { "veo": "देखना" }
   "es-1119":
@@ -73,7 +76,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
     examples:
       "El cielo está azul.":
-        bases: { "cielo": "आसमान" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
       "Hoy el cielo está gris.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
   "es-1123":
@@ -95,6 +98,8 @@ cards:
     examples:
       "Se oye un trueno.":
         bases: { "Se": "(कोई भी, आम तौर पर)", "un": "एक" }
+      "El trueno suena muy fuerte.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1126":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1127":
@@ -106,7 +111,9 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El clima de Madrid es seco.":
-        bases: { "de": "का", "Madrid": "मैड्रिड" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "Madrid": "मैड्रिड" }
+      "El clima cambia mucho.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1129":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -138,6 +145,8 @@ cards:
         bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1134":
     examples:
+      "El sol brilla.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "La luna brilla de noche.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1135":
@@ -145,17 +154,25 @@ cards:
       "Hoy sopla un viento fuerte.":
         bases: { "un": "एक" }
       "El viento sopla desde el norte.":
-        bases: { "desde": "से" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "desde": "से" }
+  "es-1136":
+    examples:
+      "En invierno hiela.":
+        bases: { "En": "में" }
   "es-1137":
     examples:
       "Hoy es un día soleado.":
         bases: { "un": "एक" }
+  "es-1138":
+    examples:
+      "El cielo está nublado.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1139":
     examples:
       "Es un día lluvioso.":
         bases: { "un": "एक" }
       "En abril el tiempo es lluvioso.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1140":
     examples:
       "La playa es ventosa hoy.":
@@ -165,17 +182,19 @@ cards:
   "es-1141":
     examples:
       "El aire es húmedo en verano.":
-        bases: { "en": "में" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
       "La ropa está húmeda.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1142":
     examples:
       "En primavera el clima es templado.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Hace un tiempo templado.":
         bases: { "un": "एक" }
   "es-1143":
     examples:
+      "El cielo está despejado.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Mañana el cielo estará despejado.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1144":
@@ -186,7 +205,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Hubo un chubasco por la tarde.":
-        bases: { "un": "एक", "la": "(स्त्रीलिंग का आर्टिकल)", "tarde": "दोपहर; शाम" }
+        bases: { "un": "एक", "por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)", "tarde": "दोपहर; शाम" }
       "Un chubasco no dura mucho.":
         bases: { "Un": "एक" }
   "es-4731":
@@ -207,7 +226,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Por la mañana hay helada.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
+        bases: { "Por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
       "Anoche hubo una helada fuerte.":
         bases: { "una": "एक" }
   "es-4734":
@@ -216,7 +235,7 @@ cards:
       "Hubo un aguacero fuerte.":
         bases: { "un": "एक" }
       "Con este aguacero no salgo.":
-        bases: { "este": "यह" }
+        bases: { "Con": "के साथ; से", "este": "यह" }
   "es-4735":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:

@@ -3,114 +3,193 @@ id: "es-hi-time"
 kind: "layer"
 core: "es-time"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "समय और दिन"
+description: "समय: घंटा और मिनट, हफ़्ता, सुबह, दोपहर और आधी रात, अपॉइंटमेंट और तारीख़, खुला और बंद, समय पर, और शुरू होना और चलना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0838":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "घंटा; समय"
+    notes:
+      "n1": "hora यानी घंटा, और घड़ी का समय भी: ¿Qué hora es? यानी कितने बजे हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hora": "घंटा" }
     examples:
       "La cena es a esta hora.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर", "esta": "यह" }
+        native: "रात का खाना इसी समय होता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर", "esta": "यह", "hora": "घंटा" }
       "Tengo una hora libre.":
-        bases: { "una": "एक" }
+        native: "मेरे पास एक घंटा ख़ाली है।"
+        bases: { "una": "एक", "hora": "घंटा" }
   "es-0839":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मिनट"
+    notes: { "n1": "minuto यानी मिनट, घंटे का हिस्सा।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "minuto": "मिनट" }
     examples:
       "Espero un minuto.":
-        bases: { "un": "एक" }
+        native: "मैं एक मिनट इंतज़ार करता हूँ।"
+        bases: { "un": "एक", "minuto": "मिनट" }
       "El tren sale en cinco minutos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "ट्रेन पाँच मिनट में निकलती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "minutos": "मिनट" }
   "es-0840":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "हफ़्ता"
+    notes:
+      "n1": "semana यानी हफ़्ता। Estudio cinco días a la semana: मैं हफ़्ते में पाँच दिन पढ़ता हूँ।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "semana": "हफ़्ता" }
     examples:
       "Estudio cinco días a la semana.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं हफ़्ते में पाँच दिन पढ़ता हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "semana": "हफ़्ता" }
       "La semana es larga.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हफ़्ता लंबा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "semana": "हफ़्ता" }
   "es-0841":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सुबह"
+    notes:
+      "n1": "la mañana यानी सुबह। बिना आर्टिकल के mañana का मतलब आने वाला कल भी है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mañana": "सुबह" }
     examples:
       "Como pan por la mañana.":
-        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं सुबह ब्रेड खाता हूँ।"
+        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)", "mañana": "सुबह" }
       "La mañana es buena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सुबह अच्छी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "mañana": "सुबह" }
   "es-0842":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दोपहर (बारह बजे)"
+    notes: { "n1": "mediodía यानी दोपहर के बारह बजे।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mediodía": "दोपहर (बारह बजे)" }
     examples:
       "Almorzamos al mediodía.":
-        bases: { "al": "की ओर; को (a + el)" }
+        native: "हम दोपहर बारह बजे खाना खाते हैं।"
+        bases: { "al": "की ओर; को (a + el)", "mediodía": "दोपहर (बारह बजे)" }
       "El mediodía es a las doce.":
+        native: "mediodía बारह बजे होता है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "mediodía": "दोपहर (बारह बजे)"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
   "es-0843":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "आधी रात"
+    notes: { "n1": "medianoche यानी रात के बारह बजे।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "medianoche": "आधी रात" }
     examples:
       "Cenamos antes de la medianoche.":
-        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम आधी रात से पहले खाना खा लेते हैं।"
+        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)", "medianoche": "आधी रात" }
       "La medianoche es a las doce.":
+        native: "आधी रात बारह बजे होती है।"
         bases:
           "La": "(स्त्रीलिंग का आर्टिकल)"
+          "medianoche": "आधी रात"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
   "es-0844":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "अपॉइंटमेंट"
+    notes: { "n1": "cita यानी अपॉइंटमेंट, किसी से मिलने का तय समय।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cita": "अपॉइंटमेंट" }
     examples:
       "Tengo una cita a las tres.":
-        bases: { "una": "एक", "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "तीन बजे मेरा अपॉइंटमेंट है।"
+        bases:
+          "una": "एक"
+          "cita": "अपॉइंटमेंट"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "La cita es hoy.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "अपॉइंटमेंट आज है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cita": "अपॉइंटमेंट" }
   "es-0845":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "घड़ी"
+    notes: { "n1": "reloj यानी घड़ी, दीवार की भी और हाथ की भी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "reloj": "घड़ी" }
     examples:
       "El reloj está en la pared.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घड़ी दीवार पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "reloj": "घड़ी", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Miro el reloj.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं घड़ी देखता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "reloj": "घड़ी" }
   "es-0846":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "तारीख़"
+    notes: { "n1": "fecha यानी तारीख़: दिन, महीना और साल।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "fecha": "तारीख़" }
     examples:
       "¿Cuál es la fecha?":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "क्या तारीख़ है?"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "fecha": "तारीख़" }
       "La fecha es hoy.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "तारीख़ आज की है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "fecha": "तारीख़" }
   "es-0847":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पल"
+    notes: { "n1": "momento यानी पल, थोड़ा-सा समय।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "momento": "पल" }
     examples:
       "Un momento, por favor.":
-        bases: { "Un": "एक", "por": "के लिए", "favor": "मेहरबानी" }
+        native: "एक मिनट, प्लीज़।"
+        bases: { "Un": "एक", "momento": "पल", "por": "के लिए", "favor": "मेहरबानी" }
       "En este momento estoy aquí.":
-        bases: { "En": "में", "este": "यह" }
+        native: "इस समय मैं यहाँ हूँ।"
+        bases: { "En": "में", "este": "यह", "momento": "पल" }
   "es-0848":
+    native: "खुला"
+    notes:
+      "n1": "abierto यानी खुला, cerrado का उलटा। संज्ञा से मिलता है: abierta।"
     examples:
       "El banco está abierto hoy.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बैंक आज खुला है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "abierto": "खुला" }
       "La tienda está abierta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दुकान खुली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "abierta": "खुला" }
   "es-0849":
+    native: "बंद"
+    notes:
+      "n1": "cerrado यानी बंद, abierto का उलटा। संज्ञा से मिलता है: cerrada।"
     examples:
       "El banco está cerrado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बैंक बंद है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cerrado": "बंद" }
       "La tienda está cerrada hoy.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दुकान आज बंद है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cerrada": "बंद" }
   "es-0850":
+    native: "समय का पाबंद"
+    notes: { "n1": "puntual यानी ठीक समय पर, देर से नहीं।" }
     examples:
+      "Llego puntual.":
+        native: "मैं समय पर पहुँचता हूँ।"
+        bases: { "puntual": "समय पर" }
       "El tren es puntual.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ट्रेन समय पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "puntual": "समय पर" }
   "es-0851":
+    native: "(समय तक) चलना"
+    notes: { "n1": "durar यानी कुछ समय तक चलना। यह -ar वाली नियमित क्रिया है।" }
     examples:
       "El almuerzo dura una hora.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "una": "एक" }
+        native: "दोपहर का खाना एक घंटा चलता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "dura": "(समय तक) चलना", "una": "एक" }
       "La reunión dura dos horas.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मीटिंग दो घंटे चलती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "dura": "(समय तक) चलना" }
   "es-0852":
+    native: "शुरू करना; शुरू होना"
+    notes:
+      "n1": "empezar यानी शुरू करना या होना। मूल बदलता है: empiezo, empiezas, empieza, empiezan।"
     examples:
       "La reunión empieza a las nueve.":
         native: "मीटिंग नौ बजे शुरू होती है।"
         bases:
           "La": "(स्त्रीलिंग का आर्टिकल)"
+          "empieza": "शुरू करना; शुरू होना"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "Empiezo a las ocho.":
-        bases: { "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं आठ बजे शुरू करता हूँ।"
+        bases:
+          "Empiezo": "शुरू करना; शुरू होना"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"

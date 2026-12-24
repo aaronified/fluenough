@@ -10,14 +10,14 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "lunes": "সোমবার" }
     examples:
       "El lunes tengo clase de inglés.":
-        bases: { "lunes": "সোমবার", "clase": "ক্লাস", "inglés": "ইংরেজি" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "lunes": "সোমবার", "clase": "ক্লাস", "de": "(জোড়ার শব্দ)", "inglés": "ইংরেজি" }
       "Llego a casa el lunes por la noche.":
         bases: { "a": "-কে; (কোথাও) দিকে", "lunes": "সোমবার", "por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0959":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El martes voy al mercado.":
-        bases: { "mercado": "বাজার" }
+        bases: { "al": "-এ; -র দিকে (a + el)", "mercado": "বাজার" }
   "es-0960":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -27,9 +27,9 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El jueves hay una fiesta en casa de Ana.":
-        bases: { "hay": "থাকা (আছে)", "una": "একটা", "en": "-এ, -তে", "Ana": "আনা" }
+        bases: { "hay": "থাকা (আছে)", "una": "একটা", "en": "-এ, -তে", "de": "(জোড়ার শব্দ)", "Ana": "আনা" }
       "El jueves termino el trabajo a las cinco.":
-        bases: { "a": "বাজা (-টায়)" }
+        bases: { "a": "বাজা (-টায়)", "las": "(ঘড়ির সময়ের আর্টিকেল)" }
   "es-0962":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -39,34 +39,36 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "sábado": "শনিবার" }
     examples:
       "El sábado voy al cine.":
-        bases: { "sábado": "শনিবার" }
+        bases: { "sábado": "শনিবার", "al": "-এ; -র দিকে (a + el)", "cine": "সিনেমা হল" }
       "Los sábados hago la compra.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "sábados": "শনিবার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0964":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "La tienda está cerrada los domingos.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "domingos": "রবিবার" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cerrada": "বন্ধ", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
   "es-0966":
     examples:
+      "En enero hace frío.":
+        bases: { "En": "-এ, -তে" }
       "Enero es el primer mes del año.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "primer": "প্রথম", "del": "-এর, -র (de + el)" }
   "es-0967":
     examples:
       "En febrero hace menos frío.":
-        bases: { "menos": "কম" }
+        bases: { "En": "-এ, -তে", "menos": "কম" }
       "Febrero tiene veintiocho días.":
         bases: { "días": "দিন" }
   "es-0968":
     examples:
       "En marzo empieza la primavera.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "En": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El examen es en marzo.":
-        bases: { "examen": "পরীক্ষা", "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "examen": "পরীক্ষা", "en": "মধ্যে" }
   "es-0969":
     examples:
       "En abril llueve mucho.":
-        bases: { "llueve": "বৃষ্টি হওয়া" }
+        bases: { "En": "-এ, -তে", "llueve": "বৃষ্টি হওয়া" }
       "Mi reunión es en abril.":
         bases: { "en": "মধ্যে" }
   "es-0970":
@@ -75,59 +77,59 @@ cards:
       "Mayo es un mes bonito.":
         bases: { "Mayo": "মে", "un": "একটা" }
       "En mayo hace buen tiempo.":
-        bases: { "mayo": "মে", "buen": "ভালো" }
+        bases: { "En": "-এ, -তে", "mayo": "মে", "buen": "ভালো" }
   "es-0971":
     examples:
       "En junio empieza el verano.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Junio es el sexto mes del año.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
   "es-0972":
     examples:
       "En julio hace mucho calor.":
-        bases: { "calor": "গরম; তাপ" }
+        bases: { "En": "-এ, -তে", "calor": "গরম; তাপ" }
       "Julio es un mes de vacaciones.":
         bases: { "un": "একটা", "de": "-এর, -র" }
   "es-0973":
     examples:
       "En agosto mucha gente viaja.":
-        bases: { "gente": "লোক; মানুষ" }
+        bases: { "En": "-এ, -তে", "gente": "লোক; মানুষ" }
       "Mi cumpleaños no es en agosto.":
         bases: { "en": "মধ্যে" }
   "es-0974":
     examples:
       "En septiembre empieza el curso.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Septiembre tiene treinta días.":
         bases: { "treinta": "তিরিশ", "días": "দিন" }
   "es-0975":
     examples:
       "En octubre cambia el tiempo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "En": "-এ, -তে", "cambia": "বদলানো", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Octubre es un mes de otoño.":
         bases: { "un": "একটা", "de": "-এর, -র" }
   "es-0976":
     examples:
       "En noviembre hace frío y llueve.":
-        bases: { "llueve": "বৃষ্টি হওয়া" }
+        bases: { "En": "-এ, -তে", "llueve": "বৃষ্টি হওয়া" }
       "La fiesta es en noviembre.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-0977":
     examples:
       "En diciembre hay muchas fiestas.":
-        bases: { "hay": "থাকা (আছে)" }
+        bases: { "En": "-এ, -তে", "hay": "থাকা (আছে)" }
       "Mi hermano cumple años en diciembre.":
         bases: { "hermano": "ভাই", "en": "মধ্যে" }
   "es-0980":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El mes que viene voy a Lima.":
-        bases: { "que": "যে", "viene": "আসা", "a": "-কে; (কোথাও) দিকে", "Lima": "লিমা" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "que": "যে", "viene": "আসা", "a": "-কে; (কোথাও) দিকে", "Lima": "লিমা" }
   "es-0984":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El calendario está en la cocina.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Miro el calendario cada mañana.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0985":
@@ -141,7 +143,7 @@ cards:
     native: "কাল, আগামীকাল"
     examples:
       "Mañana tengo una cita.":
-        bases: { "Mañana": "কাল, আগামীকাল" }
+        bases: { "Mañana": "কাল, আগামীকাল", "una": "একটা" }
       "Hasta mañana, Ana.":
         bases: { "mañana": "কাল, আগামীকাল", "Ana": "আনা" }
   "es-0987":
@@ -151,7 +153,7 @@ cards:
   "es-0988":
     examples:
       "El próximo lunes voy al médico.":
-        bases: { "médico": "ডাক্তার" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)", "médico": "ডাক্তার" }
       "La próxima cita es el jueves.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0979":
@@ -165,30 +167,32 @@ cards:
       "Mañana es el aniversario de mis padres.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "mis": "আমার" }
       "El aniversario de boda es en mayo.":
-        bases: { "de": "-এর, -র", "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "en": "মধ্যে" }
   "es-0982":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "verano": "গরমকাল" }
     examples:
       "En verano hace calor.":
-        bases: { "calor": "গরম; তাপ" }
+        bases: { "En": "-এ, -তে", "verano": "গরমকাল", "calor": "গরম; তাপ" }
+      "El verano es mi estación favorita.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "verano": "গরমকাল" }
   "es-0983":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "En otoño llueve mucho.":
-        bases: { "llueve": "বৃষ্টি হওয়া" }
+        bases: { "En": "-এ, -তে", "llueve": "বৃষ্টি হওয়া" }
       "El otoño empieza en septiembre.":
-        bases: { "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-0990":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "invierno": "শীতকাল" }
     examples:
       "En invierno hace frío.":
-        bases: { "invierno": "শীতকাল" }
+        bases: { "En": "-এ, -তে", "invierno": "শীতকাল" }
       "Mi cumpleaños es en invierno.":
         bases: { "en": "মধ্যে", "invierno": "শীতকাল" }
   "es-0981":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "En primavera hace buen tiempo.":
-        bases: { "buen": "ভালো" }
+        bases: { "En": "-এ, -তে", "buen": "ভালো" }
       "Me gusta la primavera.":
         bases: { "gusta": "ভালো লাগা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }

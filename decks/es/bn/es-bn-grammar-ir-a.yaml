@@ -3,9 +3,12 @@ id: "es-bn-grammar-ir-a"
 kind: "layer"
 core: "es-grammar-ir-a"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করতে যাচ্ছি: ir a আর ক্রিয়ার মূল রূপ"
+description: "কী করতে যাচ্ছেন তা বলতে ir (যাওয়া)-র বর্তমান, তারপর a, তারপর ক্রিয়ার মূল রূপ: voy a comer, আমি খেতে যাচ্ছি। প্রতিটা ক্রিয়ার সঙ্গে ir-এর ছটা রূপ শিখুন। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "করতে যাচ্ছি: ir a আর ক্রিয়ার মূল রূপ"
   slot_name: "লোক; মানুষ"
   prompt: "{lemma} ({gloss}): {slot}"
   entries:
@@ -17,3 +20,4 @@ pattern:
     "llegar": "পৌঁছনো"
     "cenar": "রাতের খাবার খাওয়া"
     "cocinar": "রান্না করা"
+  notes: "ir-এর বর্তমান অনিয়মিত: voy, vas, va, vamos, vais, van। a সব সময় থাকে, আর পরের ক্রিয়ার মূল রূপ বদলায় না।"

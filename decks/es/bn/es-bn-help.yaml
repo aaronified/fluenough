@@ -3,104 +3,190 @@ id: "es-bn-help"
 kind: "layer"
 core: "es-help"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সাহায্য"
+description: "সাহায্য চাওয়া: সাহায্য, পুলিশ, অ্যাম্বুলেন্স, দুর্ঘটনা আর ইমার্জেন্সি, হারানো, বোঝা আর আবার বলা, আর সাবধানে রাখার জিনিস। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0865":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "সাহায্য"
+    notes: { "n1": "ayuda মানে সাহায্য। ক্রিয়া ayudar: সাহায্য করা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ayuda": "সাহায্য" }
     examples:
+      "Necesito ayuda.":
+        native: "আমার সাহায্য চাই।"
+        bases: { "ayuda": "সাহায্য" }
       "Gracias por la ayuda.":
-        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সাহায্যের জন্য ধন্যবাদ।"
+        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ayuda": "সাহায্য" }
   "es-0866":
+    native: "হারিয়ে যাওয়া; পথ হারানো"
+    notes:
+      "n1": "perdido মানে পথ হারানো, কোথায় আছে জানে না। বদলায়: perdida।"
     examples:
+      "Estoy perdido.":
+        native: "আমি পথ হারিয়ে ফেলেছি।"
+        bases: { "perdido": "হারিয়ে যাওয়া; পথ হারানো" }
       "Estoy perdido en la ciudad.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি শহরে পথ হারিয়ে ফেলেছি।"
+        bases: { "perdido": "হারিয়ে যাওয়া; পথ হারানো", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0867":
+    native: "জরুরি; আর্জেন্ট"
+    notes: { "n1": "urgente মানে আর্জেন্ট, এখনই করতে হবে।" }
     examples:
       "Es urgente, por favor.":
-        bases: { "por": "জন্য", "favor": "অনুগ্রহ" }
+        native: "খুব জরুরি, প্লিজ।"
+        bases: { "urgente": "জরুরি; আর্জেন্ট", "por": "জন্য", "favor": "অনুগ্রহ" }
       "La ayuda es urgente.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সাহায্যটা খুব জরুরি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "urgente": "জরুরি; আর্জেন্ট" }
   "es-0868":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পুলিশ"
+    notes: { "n1": "policía মানে পুলিশ। llamar a la policía মানে পুলিশ ডাকা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "policía": "পুলিশ" }
     examples:
       "Llamo a la policía.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি পুলিশ ডাকছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "policía": "পুলিশ" }
       "La policía está cerca.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পুলিশ কাছেই আছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "policía": "পুলিশ" }
   "es-0869":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ইমার্জেন্সি; জরুরি অবস্থা"
+    notes:
+      "n1": "emergencia মানে ইমার্জেন্সি, হঠাৎ বিপদ, যাতে এখনই সাহায্য লাগে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "emergencia": "ইমার্জেন্সি; জরুরি অবস্থা" }
     examples:
       "Es una emergencia, por favor.":
-        bases: { "una": "একটা", "por": "জন্য", "favor": "অনুগ্রহ" }
+        native: "ইমার্জেন্সি, প্লিজ।"
+        bases: { "una": "একটা", "emergencia": "ইমার্জেন্সি; জরুরি অবস্থা", "por": "জন্য", "favor": "অনুগ্রহ" }
       "La emergencia está en el hospital.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ইমার্জেন্সিটা হাসপাতালে।"
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "emergencia": "ইমার্জেন্সি; জরুরি অবস্থা"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
   "es-0870":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "অ্যাম্বুলেন্স"
+    notes:
+      "n1": "ambulancia মানে অ্যাম্বুলেন্স, আহত মানুষকে হাসপাতালে নিয়ে যায়।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ambulancia": "অ্যাম্বুলেন্স" }
     examples:
       "Llamo a una ambulancia.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "una": "একটা" }
+        native: "আমি অ্যাম্বুলেন্স ডাকছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "una": "একটা", "ambulancia": "অ্যাম্বুলেন্স" }
       "La ambulancia llega rápido.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "অ্যাম্বুলেন্স তাড়াতাড়ি আসে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ambulancia": "অ্যাম্বুলেন্স" }
   "es-0871":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "দুর্ঘটনা"
+    notes: { "n1": "accidente মানে দুর্ঘটনা, হঠাৎ এমন কিছু যাতে কারও চোট লাগে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "accidente": "দুর্ঘটনা" }
     examples:
       "Hay un accidente aquí.":
-        bases: { "Hay": "থাকা (আছে)", "un": "একটা" }
+        native: "এখানে দুর্ঘটনা হয়েছে।"
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "accidente": "দুর্ঘটনা" }
       "El accidente está cerca.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "দুর্ঘটনাটা কাছেই হয়েছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "accidente": "দুর্ঘটনা" }
   "es-0872":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "দমকলকর্মী"
+    notes: { "n1": "bombero মানে দমকলকর্মী। স্ত্রীলিঙ্গ la bombera।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "bombero": "দমকলকর্মী" }
     examples:
       "El bombero trabaja en la calle.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "দমকলকর্মী রাস্তায় কাজ করছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "bombero": "দমকলকর্মী", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El bombero es alto.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "দমকলকর্মী লম্বা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "bombero": "দমকলকর্মী" }
   "es-0873":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ব্যথা"
+    notes:
+      "n1": "dolor মানে ব্যথা। Tengo dolor de cabeza: আমার মাথা ব্যথা করছে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "dolor": "ব্যথা" }
     examples:
       "Tengo dolor de cabeza.":
-        bases: { "de": "-এর, -র" }
+        native: "আমার মাথা ব্যথা করছে।"
+        bases: { "dolor": "ব্যথা", "de": "-এর, -র" }
       "El dolor es fuerte.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ব্যথাটা খুব জোর।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "dolor": "ব্যথা" }
   "es-0874":
+    native: "হারানো; হারা"
+    notes:
+      "n1": "perder মানে কিছু হারানো, বা বাস-ট্রেন মিস করা। মূল বদলায়: pierdo, pierdes, pierde, pierden।"
     examples:
       "Pierdo el libro.":
         native: "আমি বইটা হারিয়ে ফেলি।"
         bases: { "Pierdo": "হারানো", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Perdemos el tren.":
+        native: "আমরা ট্রেনটা মিস করি।"
         bases: { "Perdemos": "হারানো", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0875":
+    native: "বোঝা"
+    notes:
+      "n1": "entender মানে বোঝা। মূল বদলায়: entiendo, entiendes, entiende, entienden।"
+    examples:
+      "No entiendo.":
+        native: "আমি বুঝতে পারছি না।"
+        bases: { "entiendo": "বোঝা" }
+      "¿Entiendes?":
+        native: "তুমি বুঝলে?"
+        bases: { "Entiendes": "বোঝা" }
   "es-0876":
+    native: "আবার বলা বা করা"
+    notes:
+      "n1": "repetir মানে আবার বলা বা করা। মূল বদলায়: repito, repites, repite, repiten।"
     examples:
       "Repito el número.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি নম্বরটা আবার বলি।"
+        bases: { "Repito": "আবার বলা বা করা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Repite, por favor.":
-        bases: { "por": "জন্য", "favor": "অনুগ্রহ" }
+        native: "আবার বলো, প্লিজ।"
+        bases: { "Repite": "আবার বলা বা করা", "por": "জন্য", "favor": "অনুগ্রহ" }
   "es-0877":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "চাবি"
+    notes: { "n1": "llave মানে চাবি, দরজা বা গাড়ির।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "llave": "চাবি" }
     examples:
       "Tengo la llave.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "চাবিটা আমার কাছে।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "llave": "চাবি" }
       "Pierdo la llave.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি চাবি হারাই।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "llave": "চাবি" }
   "es-0878":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পাসপোর্ট"
+    notes: { "n1": "pasaporte মানে পাসপোর্ট, বিদেশ যাওয়ার কাগজ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pasaporte": "পাসপোর্ট" }
     examples:
       "Necesito el pasaporte.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার পাসপোর্টটা লাগবে।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pasaporte": "পাসপোর্ট" }
       "El pasaporte está en la mesa.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পাসপোর্টটা টেবিলে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pasaporte": "পাসপোর্ট", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0879":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কার্ড"
+    notes: { "n1": "tarjeta মানে কার্ড, যেমন ব্যাঙ্কের কার্ড।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarjeta": "কার্ড" }
     examples:
       "Pago con tarjeta.":
-        bases: { "con": "সঙ্গে" }
+        native: "আমি কার্ডে টাকা দিই।"
+        bases: { "con": "সঙ্গে", "tarjeta": "কার্ড" }
       "La tarjeta es nueva.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কার্ডটা নতুন।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarjeta": "কার্ড" }
   "es-0880":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ব্যাগ; হ্যান্ডব্যাগ"
+    notes: { "n1": "bolso মানে হ্যান্ডব্যাগ, বা সঙ্গে নেওয়ার ব্যাগ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "bolso": "ব্যাগ" }
     examples:
       "Mi bolso está en el coche.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার ব্যাগটা গাড়িতে।"
+        bases: { "bolso": "ব্যাগ", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "El bolso es grande.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ব্যাগটা বড়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "bolso": "ব্যাগ" }

@@ -3,16 +3,52 @@ id: "es-bn-groceries-sentences"
 kind: "layer"
 core: "es-groceries-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: মুদিখানার জিনিস"
+description: "খাবারের কেনাকাটা নিয়ে ছটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0625":
+    notes:
+      "n1": "স্প্যানিশে yo প্রায়ই বাদ যায়, কারণ compro-র শেষ থেকেই 'আমি' বোঝা যায়।"
+    native: "আমি সুপারমার্কেট থেকে চিজ আর দুধ কিনি।"
     bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "tienda": { "why": "tienda মানে দোকান, ছোট আর বেশি সাধারণ শব্দ।" }
+      "mercado": { "why": "mercado মানে বাজার, যেখানে বাইরে স্টল বসে।" }
   "es-0626":
+    notes: { "n1": "lista স্ত্রীলিঙ্গ, তাই un নয়, una: una lista।" }
+    native: "আমার একটা ফর্দ আছে।"
     bases: { "una": "একটা" }
+    confusables:
+      "cambio": { "why": "cambio মানে 'খুচরো', 'তালিকা' নয়।" }
+      "precio": { "why": "precio মানে 'দাম', 'তালিকা' নয়।" }
+  "es-0627":
+    notes:
+      "n1": "necesito-র পরে বিশেষ্য আর্টিকেল ছাড়া বসতে পারে: huevos y arroz, ডিম আর চাল।"
+    native: "আমার ডিম আর চাল লাগবে।"
+    confusables:
+      "pollo": { "why": "pollo মানে 'মুরগি', 'ডিম' নয়।" }
+      "aceite": { "why": "aceite মানে তেল, রান্নায় লাগে।" }
   "es-0628":
+    notes: { "n1": "con মানে 'সঙ্গে', তাই café con azúcar হলো চিনি দেওয়া কফি।" }
+    native: "আমি চিনি দেওয়া কফি খাই।"
     bases: { "con": "সঙ্গে" }
+    confusables:
+      "te": { "why": "té মানে চা, আলাদা জিনিস।" }
+      "zumo": { "why": "zumo মানে 'জুস', 'কফি' নয়।" }
   "es-0629":
+    notes:
+      "n1": "cara হলো caro (দামি)-র স্ত্রীলিঙ্গ, তাই la carne-র সঙ্গে মেলে।"
+    native: "মাংস দামি।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "pescado": { "why": "pescado মানে 'মাছ', 'মাংস' নয়।" }
+      "pollo": { "why": "pollo মানে মুরগি, এক রকমের মাংস।" }
   "es-0630":
+    notes: { "n1": "a casa-য় আর্টিকেল নেই: a casa মানে বাড়ি, যেখানে যাচ্ছেন।" }
+    native: "আমি বাড়িতে চকোলেট আর বিস্কুট নিয়ে যাই।"
     bases: { "a": "-কে; (কোথাও) দিকে" }
+    confusables:
+      "tomar": { "why": "tomar মানে নেওয়া বা পান করা, আলাদা ক্রিয়া।" }
+      "comprar": { "why": "comprar মানে 'কেনা', 'নিয়ে যাওয়া' নয়।" }

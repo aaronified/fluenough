@@ -3,143 +3,239 @@ id: "es-bn-body"
 kind: "layer"
 core: "es-body"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "শরীর"
+description: "শরীরের অংশ, কোথায় ব্যথা আর me duele দিয়ে তা কীভাবে বলে, আর শ্বাস নেওয়া আর স্ট্রেচ করার ক্রিয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0736":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মাথা"
+    notes: { "n1": "cabeza মানে মাথা। Me duele la cabeza: আমার মাথা ব্যথা করছে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cabeza": "মাথা" }
     examples:
       "Me duele la cabeza.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার মাথা ব্যথা করছে।"
+        bases: { "Me": "আমাকে; আমার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cabeza": "মাথা" }
       "La cabeza es grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মাথাটা বড়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cabeza": "মাথা" }
   "es-0737":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "হাত; বাহু"
+    notes: { "n1": "brazo মানে বাহু, কাঁধ থেকে কবজি পর্যন্ত।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "brazo": "হাত; বাহু" }
     examples:
       "El brazo es fuerte.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "হাতে জোর আছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "brazo": "হাত; বাহু" }
       "Tengo el brazo cansado.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার হাতটা ক্লান্ত।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "brazo": "হাত; বাহু" }
   "es-0738":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "হাত"
+    notes:
+      "n1": "mano মানে হাত। -o দিয়ে শেষ, তবু স্ত্রীলিঙ্গ: la mano। বহুবচন manos।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mano": "হাত" }
     examples:
       "Tengo las manos sucias.":
-        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমার হাত নোংরা।"
+        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "manos": "হাত" }
       "La mano es pequeña.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "হাতটা ছোট।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mano": "হাত" }
   "es-0739":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পায়ের পাতা"
+    notes: { "n1": "pie মানে পায়ের পাতা। বহুবচন pies।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pie": "পায়ের পাতা" }
     examples:
       "El pie está cansado.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পায়ের পাতাটা ক্লান্ত।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pie": "পায়ের পাতা" }
       "Tengo un pie grande.":
-        bases: { "un": "একটা" }
+        native: "আমার পায়ের পাতা বড়।"
+        bases: { "un": "একটা", "pie": "পায়ের পাতা" }
   "es-0740":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পা"
+    notes: { "n1": "pierna মানে পা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pierna": "পা" }
     examples:
       "La pierna es larga.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পা-টা লম্বা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pierna": "পা" }
+      "Mi pierna está cansada.":
+        native: "আমার পা ক্লান্ত।"
+        bases: { "pierna": "পা" }
   "es-0741":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চোখ"
+    notes: { "n1": "ojo মানে চোখ। বহুবচন ojos।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ojo": "চোখ" }
     examples:
       "Tengo los ojos cansados.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমার চোখ ক্লান্ত।"
+        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "ojos": "চোখ" }
       "El ojo es pequeño.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "চোখটা ছোট।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ojo": "চোখ" }
   "es-0742":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কান"
+    notes: { "n1": "oreja মানে কান, বাইরের অংশটা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oreja": "কান" }
     examples:
       "La oreja es pequeña.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কানটা ছোট।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oreja": "কান" }
       "Tengo una oreja fría.":
-        bases: { "una": "একটা" }
+        native: "আমার একটা কান ঠান্ডা।"
+        bases: { "una": "একটা", "oreja": "কান" }
   "es-0743":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "নাক"
+    notes: { "n1": "nariz মানে নাক। বহুবচন narices।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nariz": "নাক" }
     examples:
       "La nariz es grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "নাকটা বড়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nariz": "নাক" }
+      "Mi nariz está fría.":
+        native: "আমার নাক ঠান্ডা।"
+        bases: { "nariz": "নাক" }
   "es-0744":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মুখ"
+    notes: { "n1": "boca মানে মুখ।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "boca": "মুখ" }
     examples:
       "La boca es grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মুখটা বড়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "boca": "মুখ" }
       "Hablo con la boca llena.":
-        bases: { "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি মুখে খাবার নিয়ে কথা বলি।"
+        bases: { "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "boca": "মুখ" }
   "es-0745":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পেট"
+    notes: { "n1": "estómago মানে পেট।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "estómago": "পেট" }
     examples:
       "Me duele el estómago.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার পেট ব্যথা করছে।"
+        bases: { "Me": "আমাকে; আমার", "el": "(পুংলিঙ্গের আর্টিকেল)", "estómago": "পেট" }
       "El estómago está vacío.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পেট খালি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "estómago": "পেট" }
   "es-0746":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পিঠ"
+    notes: { "n1": "espalda মানে শরীরের পিঠ।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "espalda": "পিঠ" }
     examples:
       "Me duele la espalda.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার পিঠ ব্যথা করছে।"
+        bases: { "Me": "আমাকে; আমার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "espalda": "পিঠ" }
       "La espalda es fuerte.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পিঠটা মজবুত।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "espalda": "পিঠ" }
   "es-0747":
+    native: "আঙুল"
+    notes: { "n1": "dedo মানে আঙুল, হাতেরও, পায়েরও।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "dedo": "আঙুল" }
     examples:
       "Tengo un dedo sucio.":
+        native: "আমার একটা আঙুল নোংরা।"
         bases: { "un": "একটা", "dedo": "আঙুল" }
       "El dedo es pequeño.":
         native: "আঙুলটা ছোট।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "dedo": "আঙুল" }
   "es-0748":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চুল"
+    notes: { "n1": "pelo মানে চুল, গায়ের লোমও।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pelo": "চুল" }
     examples:
       "Tengo el pelo largo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার চুল লম্বা।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pelo": "চুল" }
       "El pelo es corto.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "চুল ছোট।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pelo": "চুল" }
   "es-0749":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "গলা; ঘাড়"
+    notes: { "n1": "cuello মানে ঘাড় বা গলা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cuello": "গলা; ঘাড়" }
     examples:
       "Me duele el cuello.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার ঘাড় ব্যথা করছে।"
+        bases: { "Me": "আমাকে; আমার", "el": "(পুংলিঙ্গের আর্টিকেল)", "cuello": "গলা; ঘাড়" }
       "El cuello es largo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "গলাটা লম্বা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cuello": "গলা; ঘাড়" }
   "es-0750":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "হৃদয়; হার্ট"
+    notes: { "n1": "corazón মানে হৃদয়, শরীরের অঙ্গও, অনুভূতিও।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "corazón": "হৃদয়; হার্ট" }
     examples:
       "El corazón es fuerte.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "হার্ট মজবুত।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "corazón": "হৃদয়; হার্ট" }
+      "Mi corazón está contento.":
+        native: "আমার মন খুশি।"
+        bases: { "corazón": "হৃদয়; হার্ট" }
   "es-0751":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "গলা (ভেতরের)"
+    notes: { "n1": "garganta মানে গলা, ভেতরের দিক।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "garganta": "গলা (ভেতরের)" }
     examples:
       "Me duele la garganta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার গলা ব্যথা করছে।"
+        bases: { "Me": "আমাকে; আমার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "garganta": "গলা (ভেতরের)" }
       "Tengo la garganta seca.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার গলা শুকিয়ে গেছে।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "garganta": "গলা (ভেতরের)" }
   "es-0752":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "দাঁত"
+    notes: { "n1": "diente মানে দাঁত। বহুবচন dientes।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "diente": "দাঁত" }
     examples:
       "Tengo un diente malo.":
-        bases: { "un": "একটা" }
+        native: "আমার একটা দাঁত খারাপ।"
+        bases: { "un": "একটা", "diente": "দাঁত" }
       "El diente está sucio.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "দাঁতটা নোংরা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "diente": "দাঁত" }
   "es-0753":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "হাঁটু"
+    notes: { "n1": "rodilla মানে হাঁটু।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "rodilla": "হাঁটু" }
     examples:
       "Me duele la rodilla.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার হাঁটু ব্যথা করছে।"
+        bases: { "Me": "আমাকে; আমার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "rodilla": "হাঁটু" }
       "La rodilla está fría.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "হাঁটুটা ঠান্ডা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "rodilla": "হাঁটু" }
   "es-0754":
+    native: "ব্যথা করা"
+    notes:
+      "n1": "doler মানে ব্যথা করা। এর সঙ্গে me, te, le বসে: me duele। মূল বদলায়: duele, duelen।"
     examples:
       "Me duele la cabeza.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার মাথা ব্যথা করছে।"
+        bases: { "Me": "আমাকে; আমার", "duele": "ব্যথা করা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Me duelen los ojos.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমার চোখ ব্যথা করছে।"
+        bases: { "Me": "আমাকে; আমার", "duelen": "ব্যথা করা", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-0755":
+    native: "শ্বাস নেওয়া"
+    notes: { "n1": "respirar মানে শ্বাস নেওয়া। এটা -ar ধরনের নিয়মিত ক্রিয়া।" }
     examples:
       "Respiro con la nariz.":
-        bases: { "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি নাক দিয়ে শ্বাস নিই।"
+        bases: { "Respiro": "শ্বাস নেওয়া", "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Respiro bien.":
+        native: "আমি ভালোভাবে শ্বাস নিই।"
+        bases: { "Respiro": "শ্বাস নেওয়া" }
   "es-0756":
+    native: "টানটান করা; স্ট্রেচ করা"
+    notes:
+      "n1": "estirar মানে শরীরের কোনও অংশ টানটান করা, স্ট্রেচ করা। এটা -ar ধরনের নিয়মিত ক্রিয়া।"
     examples:
       "Estiro el brazo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি হাতটা টানটান করি।"
+        bases: { "Estiro": "টানটান করা; স্ট্রেচ করা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Estiro las piernas.":
-        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি পা টানটান করি।"
+        bases: { "Estiro": "টানটান করা; স্ট্রেচ করা", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }

@@ -3,20 +3,63 @@ id: "es-bn-help-sentences"
 kind: "layer"
 core: "es-help-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: সাহায্য"
+description: "সাহায্য চাওয়া আর কী হারিয়েছে তা বলার সাতটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0881":
+    notes:
+      "n1": "por favor একটা বাঁধা কথা, 'প্লিজ', এখানে por মানে 'জন্য' নয়।"
+    native: "আমার সাহায্য দরকার, প্লিজ।"
     bases: { "por": "জন্য", "favor": "অনুগ্রহ" }
+    confusables:
+      "policia": { "why": "policía মানে পুলিশ, সাহায্য নয়।" }
+      "emergencia": { "why": "emergencia মানে ইমার্জেন্সি, পরিস্থিতিটা।" }
   "es-0882":
+    notes:
+      "n1": "যাকে ডাকা হয় তার আগে llamar-এর সঙ্গে a বসে: llamo a la policía, আমি পুলিশ ডাকছি।"
+    native: "আমি পুলিশ ডাকছি।"
     bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "ambulancia": { "why": "ambulancia মানে অ্যাম্বুলেন্স, আহত মানুষের জন্য।" }
+      "bombero": { "why": "bombero মানে 'দমকলকর্মী', 'পুলিশ' নয়।" }
   "es-0883":
+    notes:
+      "n1": "repite হলো tú আদেশ, বন্ধুকে; অচেনা মানুষকে বলুন repita, usted রূপ।"
+    native: "আমি বুঝতে পারছি না, আবার বলো, প্লিজ।"
     bases: { "por": "জন্য", "favor": "অনুগ্রহ" }
+    confusables:
+      "perder": { "why": "perder মানে 'হারানো', 'আবার বলা' নয়।" }
+      "pedir": { "why": "pedir মানে 'চাওয়া', 'আবার বলা' নয়।" }
   "es-0884":
+    notes: { "n1": "hay মানে 'আছে', একটা জিনিস হোক বা অনেক, এটা বদলায় না।" }
+    native: "স্টেশনের কাছে একটা দুর্ঘটনা হয়েছে।"
     bases: { "Hay": "থাকা (আছে)", "un": "একটা", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "emergencia": { "why": "emergencia মানে ইমার্জেন্সি, পরিস্থিতি, ঘটনাটা নয়।" }
+      "urgente": { "why": "urgente মানে আর্জেন্ট, বিশেষণ, ঘটনা নয়।" }
   "es-0885":
+    notes:
+      "n1": "pierdo এসেছে perder থেকে, যার মূলের e হয় ie: yo pierdo, আমি হারাই।"
+    native: "আমি চাবি আর পাসপোর্ট হারিয়ে ফেলি।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "tarjeta": { "why": "tarjeta মানে কার্ড, যেমন ব্যাঙ্কের কার্ড।" }
+      "bolso": { "why": "bolso মানে ব্যাগ, যাতে জিনিস রাখে।" }
   "es-0886":
+    notes:
+      "n1": "tengo অনিয়মিত tener-এর 'আমি' রূপ: tengo dolor de cabeza, আমার মাথা ব্যথা করছে।"
+    native: "আমার মাথা ব্যথা করছে।"
     bases: { "de": "-এর, -র" }
+    confusables:
+      "doler": { "why": "doler মানে ব্যথা করা, ক্রিয়া: me duele।" }
+      "garganta": { "why": "garganta মানে গলা, শরীরের অন্য অংশ।" }
   "es-4609":
+    notes:
+      "n1": "tiene হলো usted রূপ, অফিসার বা ক্লার্ককে ভদ্র করে; বন্ধুকে বলে aquí tienes।"
+    native: "এই নিন পাসপোর্ট।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "tarjeta": { "why": "tarjeta মানে কার্ড, যেমন ব্যাঙ্কের কার্ড।" }
+      "llave": { "why": "llave মানে 'চাবি', 'কাগজপত্র' নয়।" }

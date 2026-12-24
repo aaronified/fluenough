@@ -3,146 +3,275 @@ id: "es-hi-groceries"
 kind: "layer"
 core: "es-groceries"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "किराने का सामान"
+description: "किराना और ख़रीदारी की सूची: रोज़ का राशन, दूध की चीज़ें, मांस-मछली, पीने की चीज़ें, साथ में सुपरमार्केट और ले जाना और लेना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0601":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सुपरमार्केट"
+    notes:
+      "n1": "supermercado यानी सुपरमार्केट, खाने और बाक़ी सामान की बड़ी दुकान।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "supermercado": "सुपरमार्केट" }
     examples:
       "El supermercado está en la calle grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सुपरमार्केट बड़ी सड़क पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "supermercado": "सुपरमार्केट", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Compro leche en el supermercado.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं सुपरमार्केट से दूध ख़रीदता हूँ।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "supermercado": "सुपरमार्केट" }
   "es-0602":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सूची; लिस्ट"
+    notes: { "n1": "lista यानी सूची। ख़रीदारी की सूची भी una lista है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "lista": "सूची; लिस्ट" }
     examples:
       "Tengo una lista.":
-        bases: { "una": "एक" }
+        native: "मेरे पास एक सूची है।"
+        bases: { "una": "एक", "lista": "सूची; लिस्ट" }
       "La lista es larga.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सूची लंबी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "lista": "सूची; लिस्ट" }
   "es-0603":
+    native: "चीज़ (पनीर जैसा)"
+    notes: { "n1": "queso यानी चीज़। बहुवचन quesos।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "queso": "चीज़ (पनीर जैसा)" }
     examples:
       "Compro queso y leche.":
         native: "मैं चीज़ और दूध ख़रीदता हूँ।"
         bases: { "queso": "चीज़ (पनीर जैसा)" }
       "El queso es caro.":
+        native: "चीज़ महँगा है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "queso": "चीज़ (पनीर जैसा)" }
   "es-0604":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "अंडा"
+    notes:
+      "n1": "huevo यानी अंडा। बहुवचन huevos: una docena de huevos, एक दर्जन अंडे।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "huevo": "अंडा" }
     examples:
       "Compro una docena de huevos.":
-        bases: { "una": "एक", "de": "का" }
+        native: "मैं एक दर्जन अंडे ख़रीदता हूँ।"
+        bases: { "una": "एक", "de": "का", "huevos": "अंडा" }
       "Los huevos son baratos.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "अंडे सस्ते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "huevos": "अंडा" }
   "es-0605":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चावल"
+    notes: { "n1": "arroz यानी चावल, कच्चा हो या पका।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "arroz": "चावल" }
     examples:
+      "Compro arroz.":
+        native: "मैं चावल ख़रीदता हूँ।"
+        bases: { "arroz": "चावल" }
       "El arroz es barato.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चावल सस्ता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "arroz": "चावल" }
   "es-0606":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चीनी; शक्कर"
+    notes: { "n1": "azúcar यानी चीनी। पुल्लिंग है: el azúcar।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "azúcar": "चीनी; शक्कर" }
     examples:
+      "Necesito azúcar.":
+        native: "मुझे चीनी चाहिए।"
+        bases: { "azúcar": "चीनी; शक्कर" }
       "El azúcar cuesta poco.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चीनी सस्ती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "azúcar": "चीनी; शक्कर" }
   "es-0607":
+    native: "नमक"
+    notes:
+      "n1": "sal यानी नमक। -l पर ख़त्म होता है, फिर भी स्त्रीलिंग है: la sal।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "sal": "नमक" }
     examples:
       "Necesito sal y pan.":
+        native: "मुझे नमक और ब्रेड चाहिए।"
         bases: { "sal": "नमक" }
       "La sal está en una mesa.":
+        native: "नमक एक मेज़ पर है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "sal": "नमक", "en": "में", "una": "एक" }
   "es-0608":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "तेल"
+    notes: { "n1": "aceite यानी तेल, पकाने का और सलाद का।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "aceite": "तेल" }
     examples:
+      "Compro aceite.":
+        native: "मैं तेल ख़रीदता हूँ।"
+        bases: { "aceite": "तेल" }
       "El aceite está en la mesa.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "तेल मेज़ पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aceite": "तेल", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0609":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मक्खन"
+    notes: { "n1": "mantequilla यानी मक्खन।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mantequilla": "मक्खन" }
     examples:
+      "Compro mantequilla.":
+        native: "मैं मक्खन ख़रीदता हूँ।"
+        bases: { "mantequilla": "मक्खन" }
       "La mantequilla es cara.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मक्खन महँगा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "mantequilla": "मक्खन" }
   "es-0610":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बिस्कुट"
+    notes: { "n1": "galleta यानी बिस्कुट। बहुवचन galletas।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "galleta": "बिस्कुट" }
     examples:
+      "Compro galletas.":
+        native: "मैं बिस्कुट ख़रीदता हूँ।"
+        bases: { "galletas": "बिस्कुट" }
       "Las galletas son ricas.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "बिस्कुट स्वादिष्ट हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "galletas": "बिस्कुट" }
   "es-0611":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कॉफ़ी"
+    notes: { "n1": "café यानी कॉफ़ी, और कैफ़े भी, जहाँ बैठकर उसे पीते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "café": "कॉफ़ी" }
     examples:
+      "Bebo café cada día.":
+        native: "मैं रोज़ कॉफ़ी पीता हूँ।"
+        bases: { "café": "कॉफ़ी" }
       "El café está frío.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कॉफ़ी ठंडी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "café": "कॉफ़ी" }
   "es-0612":
+    native: "चाय"
+    notes: { "n1": "té यानी चाय। té con leche यानी दूध वाली चाय।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "té": "चाय" }
     examples:
       "Bebo té con leche.":
         native: "मैं दूध वाली चाय पीता हूँ।"
         bases: { "té": "चाय", "con": "के साथ" }
       "El té está caliente.":
+        native: "चाय गरम है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "té": "चाय" }
   "es-0613":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "जूस"
+    notes: { "n1": "zumo यानी जूस, ज़्यादातर फलों का: zumo de naranja।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "zumo": "जूस" }
     examples:
       "Compro zumo de naranja.":
-        bases: { "de": "का" }
+        native: "मैं संतरे का जूस ख़रीदता हूँ।"
+        bases: { "zumo": "जूस", "de": "का" }
       "El zumo es bueno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "जूस अच्छा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "zumo": "जूस" }
   "es-0614":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मांस"
+    notes: { "n1": "carne यानी मांस, जानवर का।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "carne": "मांस" }
     examples:
+      "Compro carne.":
+        native: "मैं मांस ख़रीदता हूँ।"
+        bases: { "carne": "मांस" }
       "La carne es cara.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मांस महँगा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "carne": "मांस" }
   "es-0615":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चिकन; मुर्ग़ा"
+    notes: { "n1": "pollo यानी मुर्ग़ा, पक्षी भी और उसका मांस भी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pollo": "चिकन; मुर्ग़ा" }
     examples:
+      "Cocino pollo.":
+        native: "मैं चिकन पकाता हूँ।"
+        bases: { "pollo": "चिकन; मुर्ग़ा" }
       "El pollo está caliente.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चिकन गरम है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pollo": "चिकन; मुर्ग़ा" }
   "es-0616":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मछली"
+    notes: { "n1": "pescado यानी खाने वाली मछली। पानी में रहने वाली un pez है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pescado": "मछली" }
     examples:
+      "Compro pescado.":
+        native: "मैं मछली ख़रीदता हूँ।"
+        bases: { "pescado": "मछली" }
       "El pescado es caro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "मछली महँगी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pescado": "मछली" }
   "es-0617":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दही; योगर्ट"
+    notes: { "n1": "yogur यानी दही जैसा योगर्ट। बहुवचन yogures।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "yogur": "दही; योगर्ट" }
     examples:
+      "Compro yogur.":
+        native: "मैं योगर्ट ख़रीदता हूँ।"
+        bases: { "yogur": "दही; योगर्ट" }
       "El yogur es bueno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "योगर्ट अच्छा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "yogur": "दही; योगर्ट" }
   "es-0618":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "जैम"
+    notes: { "n1": "mermelada यानी जैम, ज़्यादातर फलों का।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mermelada": "जैम" }
     examples:
+      "Compro mermelada.":
+        native: "मैं जैम ख़रीदता हूँ।"
+        bases: { "mermelada": "जैम" }
       "La mermelada es buena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "जैम अच्छा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "mermelada": "जैम" }
   "es-0619":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "आटा; मैदा"
+    notes: { "n1": "harina यानी आटा या मैदा, ब्रेड और केक के लिए।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "harina": "आटा; मैदा" }
     examples:
+      "Necesito harina.":
+        native: "मुझे आटा चाहिए।"
+        bases: { "harina": "आटा; मैदा" }
       "La harina está en una mesa.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "una": "एक" }
+        native: "आटा एक मेज़ पर है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "harina": "आटा; मैदा", "en": "में", "una": "एक" }
   "es-0620":
+    native: "वाइन"
+    notes: { "n1": "vino यानी वाइन।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "vino": "वाइन" }
     examples:
       "Bebo vino.":
         native: "मैं वाइन पीता हूँ।"
         bases: { "vino": "वाइन" }
       "El vino es bueno.":
+        native: "वाइन अच्छी है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "vino": "वाइन" }
   "es-0621":
+    native: "बीयर"
+    notes: { "n1": "cerveza यानी बीयर।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cerveza": "बीयर" }
     examples:
       "Bebo cerveza.":
         native: "मैं बीयर पीता हूँ।"
         bases: { "cerveza": "बीयर" }
       "La cerveza está fría.":
+        native: "बीयर ठंडी है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cerveza": "बीयर" }
   "es-0622":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चॉकलेट"
+    notes: { "n1": "chocolate यानी चॉकलेट, खाने वाली भी और पीने वाली भी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "chocolate": "चॉकलेट" }
     examples:
+      "Compro chocolate.":
+        native: "मैं चॉकलेट ख़रीदता हूँ।"
+        bases: { "chocolate": "चॉकलेट" }
       "El chocolate es rico.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चॉकलेट स्वादिष्ट है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "chocolate": "चॉकलेट" }
   "es-0623":
+    native: "ले जाना; पहनना"
+    notes:
+      "n1": "llevar यानी उठाकर ले जाना, या कुछ कहीं ले जाना। यह -ar वाली नियमित क्रिया है।"
     examples:
       "Llevo la lista.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं सूची साथ ले जाता हूँ।"
+        bases: { "Llevo": "ले जाना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "¿Llevas dinero?":
+        native: "तुम्हारे पास पैसे हैं?"
+        bases: { "Llevas": "ले जाना" }
   "es-0624":
+    native: "लेना; पीना"
+    notes:
+      "n1": "tomar यानी लेना, या कुछ खाना-पीना। यह -ar वाली नियमित क्रिया है।"
     examples:
+      "Tomo café cada día.":
+        native: "मैं हर दिन कॉफ़ी पीता हूँ।"
+        bases: { "Tomo": "लेना; पीना" }
       "Tomamos zumo en una mesa.":
-        bases: { "en": "में", "una": "एक" }
+        native: "हम एक मेज़ पर जूस पीते हैं।"
+        bases: { "Tomamos": "लेना; पीना", "en": "में", "una": "एक" }

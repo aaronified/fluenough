@@ -35,13 +35,15 @@ cards:
     examples:
       "Escribo en el cuaderno.":
         bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "El cuaderno es azul.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1170":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Necesito un lápiz.":
         bases: { "un": "एक" }
       "El lápiz está en la mesa.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1171":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -56,7 +58,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El ordenador está en la mesa.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Trabajo con el ordenador.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1174":
@@ -70,9 +72,12 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Uso el peine por la mañana.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases:
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "por": "में (दिन के पहर के साथ)"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "El peine es de plástico.":
-        bases: { "de": "का" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
   "es-1176":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -86,7 +91,7 @@ cards:
       "Me lavo las manos con jabón.":
         bases: { "Me": "(मैं) ख़ुद को", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "con": "के साथ" }
       "El jabón está en la ducha.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1178":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -107,14 +112,14 @@ cards:
       "Necesito un tenedor.":
         bases: { "un": "एक" }
       "El tenedor está a la izquierda.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1181":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Corta el pan con el cuchillo.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ", "Corta": "काटना" }
       "El cuchillo está en la mesa.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1182":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -189,10 +194,24 @@ cards:
         bases: { "Me": "मुझे", "el": "(पुल्लिंग का आर्टिकल)" }
       "Te presto mi bolígrafo.":
         bases: { "Te": "(तुम) ख़ुद को" }
+  "es-1194":
+    examples:
+      "El paquete es pesado.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-1195":
+    native: "हल्का"
+    bases: { "ligero": "हल्का" }
+    examples:
+      "Mi mochila es ligera.":
+        bases: { "ligera": "हल्का" }
+      "Un bolso ligero es mejor.":
+        bases: { "ligero": "हल्का" }
   "es-1196":
     examples:
       "La pantalla está rota.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "El reloj está roto.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1197":
     examples:
       "Es útil tener una cámara.":
@@ -220,7 +239,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La manta está en el sofá.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "पर", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-4741":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:

@@ -3,52 +3,228 @@ id: "es-bn-food-sentences"
 kind: "layer"
 core: "es-food-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: খাওয়াদাওয়া"
+description: "খাওয়া আর খাবার অর্ডার করা নিয়ে তিরিশটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0662":
+    notes: { "n1": "পাত্রে কী আছে তা de দিয়ে বলে: un plato de sopa।" }
+    native: "আমি একটা স্যালাড আর এক বাটি স্যুপ চাই।"
     bases: { "una": "একটা", "un": "একটা", "de": "-এর, -র" }
+    confusables:
+      "pedir": { "why": "pedir মানে অর্ডার করা, রেস্তোরাঁয়।" }
+      "postre": { "why": "postre মানে ডেজার্ট, আসল খাবার নয়।" }
   "es-0663":
+    notes: { "n1": "রেস্তোরাঁয় cuenta মানে বিল; অ্যাকাউন্ট বা হিসেবও একই শব্দ।" }
+    native: "বিলটা ওয়েটারের কাছে।"
     bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "propina": { "why": "propina মানে বকশিশ, বাড়তি দেওয়া টাকা।" }
+      "menu": { "why": "menú মানে 'মেনু', 'বিল' নয়।" }
   "es-0664":
+    notes:
+      "n1": "স্পেনে tortilla মানে অমলেট, তবে মেক্সিকো আর মধ্য আমেরিকায় ভুট্টার পাতলা রুটি।"
+    native: "অমলেটটা ভালো খেতে, কিন্তু মুরগিটা ঝাল নয়।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "dulce": { "why": "dulce মানে মিষ্টি, ঝালের উলটো স্বাদ।" }
+      "salado": { "why": "salado মানে নোনতা, আরেকটা স্বাদ।" }
   "es-0665":
+    notes: { "n1": "শুধু a la una-তে একবচন আর্টিকেল; বাকি ঘণ্টার সঙ্গে las বসে।" }
+    native: "আমরা একটায় দুপুরের খাবার খাই আর রাতে মুরগি খাই।"
     bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "una": "একটা" }
+    confusables:
+      "desayuno": { "why": "desayuno মানে সকালের জলখাবার, প্রথম খাওয়া।" }
+      "postre": { "why": "postre মানে ডেজার্ট, খাওয়ার শেষ অংশ।" }
   "es-0666":
+    notes:
+      "n1": "খাওয়া আর পান করা দুইয়ের জন্যই tomar চলে, বাংলার 'খাওয়া'-র মতো: tomo un helado, আমি আইসক্রিম খাই।"
+    native: "আমি রাতের খাবারের পরে আইসক্রিম খাই।"
     bases: { "un": "একটা", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "tarta": { "why": "tarta মানে 'কেক', 'আইসক্রিম' নয়।" }
+      "bebida": { "why": "bebida মানে 'পানীয়', 'খাবার' নয়।" }
   "es-0667":
+    notes: { "n1": "simpático মানে মিশুকে, ভালো স্বভাবের; 'সরল' হলো sencillo।" }
+    native: "ওয়েট্রেস মিশুকে।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "camarero": { "why": "camarero মানে ওয়েটার, পুংলিঙ্গ রূপ।" }
+      "cliente": { "why": "cliente মানে 'খদ্দের', 'ওয়েট্রেস' নয়।" }
   "es-3240":
+    notes:
+      "n1": "cuesta এসেছে costar থেকে, যার মূলের o বদলে ue হয়: cuesta, এর দাম।"
+    native: "চিজের দাম কত?"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "precio": { "why": "precio মানে দাম, বিশেষ্য; 'কত' জিজ্ঞেস করার শব্দ নয়।" }
+      "barato": { "why": "barato মানে সস্তা, বিশেষণ; প্রশ্নের শব্দ নয়।" }
+  "es-3241":
+    notes:
+      "n1": "জিনিসটা কী বা কী দিয়ে তৈরি তা ser দিয়ে বলে: es agua, এটা জল।"
+    native: "আমার পানীয় হলো জল।"
+    confusables:
+      "zumo": { "why": "zumo মানে জুস, অন্য পানীয়।" }
+      "es-0611": { "why": "café মানে কফি, গরম পানীয়।" }
   "es-3242":
+    notes:
+      "n1": "compras হলো tú রূপ, বন্ধুর জন্য; অচেনা হলে usted: ¿Dónde compra usted la leche?"
+    native: "তুমি দুধ কোথা থেকে কেনো?"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "tienda": { "why": "tienda মানে দোকান, যেখান থেকে জিনিস কেনে।" }
+      "supermercado": { "why": "supermercado মানে সুপারমার্কেট, বড় দোকান।" }
   "es-3243":
+    notes: { "n1": "yo রূপে querer-এর e হয় ie: quiero, আমি চাই।" }
+    native: "আমি চিনি দেওয়া কফি চাই না।"
     bases: { "con": "সঙ্গে" }
+    confusables:
+      "es-0612": { "why": "té মানে চা, কফি নয়, আরেকটা গরম পানীয়।" }
+      "zumo": { "why": "zumo মানে জুস, ঠান্ডা পানীয়।" }
+  "es-3244":
+    notes:
+      "n1": "জিনিস এখন কেমন তা estar দিয়ে বলে, ser দিয়ে নয়: está fría, ঠান্ডা।"
+    native: "বিয়ারটা ঠান্ডা, কিন্তু স্যুপটা গরম।"
+    bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "vino": { "why": "vino মানে ওয়াইন, আরেক রকম মদ।" }
+      "bebida": { "why": "bebida মানে যে কোনও পানীয়।" }
   "es-3245":
+    notes:
+      "n1": "জিনিসটা কার জন্য তা para দিয়ে বলে: una propina para el camarero।"
+    native: "ওয়েটারের জন্য আমার কাছে বকশিশ আছে।"
     bases: { "una": "একটা", "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "cuenta": { "why": "cuenta মানে বিল, খাবারের দাম, বকশিশ নয়।" }
+      "es-0640": { "why": "menú মানে মেনু, খাবারের তালিকা।" }
   "es-3246":
+    notes:
+      "n1": "ir a-র পরে ক্রিয়ার মূল রূপ একটু পরের ভবিষ্যৎ বোঝায়: voy a almorzar।"
+    native: "আমি আমার বোনের সঙ্গে দুপুরের খাবার খেতে যাচ্ছি।"
     bases: { "a": "-কে; (কোথাও) দিকে", "con": "সঙ্গে" }
+    confusables:
+      "desayunar": { "why": "desayunar মানে সকালের জলখাবার খাওয়া, দিনের প্রথম খাওয়া।" }
+      "cenar": { "why": "cenar মানে রাতের খাবার খাওয়া, দিনের শেষ খাওয়া।" }
+  "es-3247":
+    notes: { "n1": "querer-এর পরে সোজা ক্রিয়ার মূল রূপ বসে: quiero comer।" }
+    native: "আমি পাউরুটি আর চিজ খেতে চাই।"
+    confusables:
+      "mantequilla": { "why": "mantequilla মানে 'মাখন', 'চিজ' নয়।" }
+      "arroz": { "why": "arroz মানে ভাত বা চাল, অন্য খাবার।" }
   "es-3248":
+    notes: { "n1": "pagar-এর পরে জিনিসটা সোজা বসে: paga la cuenta, বিল মেটায়।" }
+    native: "বিলটা কে দেবে?"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "propina": { "why": "propina মানে বকশিশ, বাড়তি টাকা।" }
+      "dinero": { "why": "dinero মানে টাকা, বিল নয়।" }
   "es-3249":
+    notes:
+      "n1": "এখানে vino সাধারণভাবে একটা পানীয়, তাই আর্টিকেল নেই: bebemos vino।"
+    native: "আমরা ডেজার্টের সঙ্গে ওয়াইন খাই।"
     bases: { "con": "সঙ্গে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "cerveza": { "why": "cerveza মানে বিয়ার, আলাদা জিনিস।" }
+      "agua": { "why": "agua মানে জল।" }
   "es-3250":
+    notes: { "n1": "necesitar-এর পরে জিনিসটা সোজা বসে: necesito el menú।" }
+    native: "এখন আমার মেনুটা লাগবে।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "plato": { "why": "plato মানে একটা পদ, মেনুর একটা খাবার।" }
+      "postre": { "why": "postre মানে ডেজার্ট, গোটা তালিকা নয়।" }
   "es-3251":
+    notes: { "n1": "plato মানে পদ বা প্লেট; lavar los platos মানে বাসন মাজা।" }
+    native: "আমি রাতের খাবারের পরে বাসন মাজি।"
     bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "limpiar": { "why": "limpiar মানে পরিষ্কার করা, আলাদা কাজ।" }
+      "helado": { "why": "helado মানে আইসক্রিম, মাজার বাসন নয়।" }
   "es-3252":
+    notes:
+      "n1": "para উদ্দেশ্য বোঝায়: para el almuerzo, দুপুরের খাবারের জন্য।"
+    native: "দুপুরের খাবারে তুমি কী খাও?"
     bases: { "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "desayuno": { "why": "desayuno মানে সকালের জলখাবার, প্রথম খাওয়া।" }
+      "cena": { "why": "cena মানে রাতের খাবার।" }
+  "es-3253":
+    notes: { "n1": "এখানে rico মানে সুস্বাদু; 'বড়লোক'-ও একই শব্দ।" }
+    native: "আইসক্রিমটা খুব ভালো খেতে।"
+    bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "tarta": { "why": "tarta মানে 'কেক', 'আইসক্রিম' নয়।" }
+      "postre": { "why": "postre মানে যে কোনও ডেজার্ট।" }
+  "es-3254":
+    notes:
+      "n1": "desayunar মানে সকালের জলখাবার খাওয়া, খাবারটা সোজা এর পরে বসে: desayunan tortilla।"
+    native: "ওরা সকালে অমলেট আর চা খায়।"
+    confusables:
+      "pizza": { "why": "pizza আলাদা খাবার, চিজ দেওয়া।" }
+      "ensalada": { "why": "ensalada মানে স্যালাড, সবজির।" }
+  "es-3255":
+    notes: { "n1": "pedir-এর মূলের e হয় i: piden, ওরা অর্ডার করে।" }
+    native: "ওরা ডেজার্ট অর্ডার করে না।"
+    confusables:
+      "helado": { "why": "helado মানে আইসক্রিম, এক রকম ডেজার্ট।" }
+      "tarta": { "why": "tarta মানে কেক, আরেকটা ডেজার্ট।" }
   "es-3256":
+    notes: { "n1": "nosotros রূপে pedir-এর e একই থাকে: pedimos।" }
+    native: "আমার বাবা আর আমি স্যুপ আর পাউরুটি অর্ডার করি।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "ensalada": { "why": "ensalada মানে স্যালাড, শুরুর আরেকটা পদ।" }
+      "tortilla": { "why": "tortilla মানে অমলেট, ডিমের পদ।" }
   "es-3257":
+    notes:
+      "n1": "ক্রিয়ার আগে nunca বসলে no লাগে না: nunca cocino, no nunca cocino নয়।"
+    native: "আমি আমার কাজিন আর মাসির সঙ্গে কখনও পিৎজা বানাই না।"
     bases: { "con": "সঙ্গে" }
+    confusables:
+      "bocadillo": { "why": "bocadillo মানে স্যান্ডউইচ, চটজলদি আরেকটা খাবার।" }
+      "hamburguesa": { "why": "hamburguesa মানে বার্গার, আরেকটা ফাস্ট ফুড।" }
   "es-3258":
+    notes: { "n1": "চিহ্ন ছাড়া tu মানে 'তোমার'; চিহ্ন দিয়ে tú মানে 'তুমি'।" }
+    native: "তুমি কি মাসির সঙ্গে রাতের খাবার খাচ্ছ?"
     bases: { "con": "সঙ্গে" }
+    confusables:
+      "almuerzo": { "why": "almuerzo মানে দুপুরের খাবার।" }
+      "desayuno": { "why": "desayuno মানে সকালের জলখাবার।" }
+  "es-3259":
+    notes:
+      "n1": "cuesta এসেছে costar থেকে, যার মূলের o বদলে ue হয়: cuesta, এর দাম।"
+    native: "স্যান্ডউইচের দাম পাঁচ ইউরো।"
+    bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "hamburguesa": { "why": "hamburguesa মানে 'বার্গার', 'স্যান্ডউইচ' নয়।" }
+      "pizza": { "why": "pizza চ্যাপটা, চিজ দেওয়া, স্যান্ডউইচ নয়।" }
   "es-3260":
+    notes: { "n1": "a casa মানে বাড়ি, a-র পরে আর্টিকেল বসে না।" }
+    native: "আমি একটা বার্গার বাড়ি নিয়ে যাই।"
     bases: { "una": "একটা", "a": "-কে; (কোথাও) দিকে" }
+    confusables:
+      "bocadillo": { "why": "bocadillo মানে 'স্যান্ডউইচ', 'বার্গার' নয়।" }
+      "pizza": { "why": "pizza আলাদা খাবার।" }
   "es-3261":
+    notes:
+      "n1": "tarta স্ত্রীলিঙ্গ তাই una, আর helado পুংলিঙ্গ তাই un: আর্টিকেল বিশেষ্যের লিঙ্গ মেনে চলে।"
+    native: "আজ কেক খাবে না আইসক্রিম?"
     bases: { "una": "একটা", "un": "একটা" }
+    confusables:
+      "postre": { "why": "postre মানে যে কোনও ডেজার্ট।" }
+      "bebida": { "why": "bebida মানে 'পানীয়', 'কেক' নয়।" }
   "es-3262":
+    notes: { "n1": "এখানে ellos না দিলেও চলে, কারণ -an থেকেই 'ওরা' বোঝা যায়।" }
+    native: "ওরা স্যালাড বানায়।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "sopa": { "why": "sopa মানে স্যুপ, শুরুর গরম পদ।" }
+      "verdura": { "why": "verdura মানে শাকসবজি, সাধারণভাবে।" }
   "es-3263":
+    notes: { "n1": "yo রূপে tener অনিয়মিত: tengo, teno নয়।" }
+    native: "আজ আমি একটা স্যান্ডউইচ খাচ্ছি, তবে আমার কাছে একটা কেক আছে।"
     bases: { "un": "একটা", "una": "একটা" }
+    confusables:
+      "hamburguesa": { "why": "hamburguesa মানে বার্গার, আলাদা জিনিস।" }
+      "helado": { "why": "helado মানে 'আইসক্রিম', 'কেক' নয়।" }

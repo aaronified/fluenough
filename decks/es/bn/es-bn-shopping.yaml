@@ -15,6 +15,11 @@ cards:
         bases: { "para": "জন্য", "estudiantes": "ছাত্র; ছাত্রী" }
   "es-1213":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    examples:
+      "Las rebajas empiezan el lunes.":
+        bases: { "empiezan": "শুরু করা; শুরু হওয়া" }
+      "Esta camisa está en rebaja.":
+        bases: { "en": "-এ; ওপরে" }
   "es-1214":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -40,16 +45,16 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা" }
     examples:
       "El centro comercial está cerca.":
-        bases: { "centro": "সেন্টার; মাঝের এলাকা" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা" }
       "Voy al centro comercial el sábado.":
-        bases: { "centro": "সেন্টার; মাঝের এলাকা" }
+        bases: { "al": "-এ; -র দিকে (a + el)", "centro": "সেন্টার; মাঝের এলাকা" }
   "es-1218":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Miro el escaparate de la tienda.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El vestido está en el escaparate.":
-        bases: { "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-1219":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -80,7 +85,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "El precio está en la etiqueta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Mira la etiqueta: es de talla grande.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-1224":
@@ -88,6 +93,8 @@ cards:
     examples:
       "Pago en el mostrador.":
         bases: { "en": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El mostrador está al fondo.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1225":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -106,7 +113,11 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El saldo de la cuenta es bajo.":
-        bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1228":
+    examples:
+      "Gasto mucho en ropa.":
+        bases: { "en": "-এ; ওপরে" }
   "es-1229":
     examples:
       "Quiero ahorrar para un viaje.":
@@ -139,6 +150,12 @@ cards:
     examples:
       "La entrada es gratis.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "El envío es gratis hoy.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1236":
+    examples:
+      "El modelo está agotado.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-4750":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -149,6 +166,8 @@ cards:
   "es-4751":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
+      "El envío tarda tres días.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "¿Cuánto cuesta el envío?":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-4752":
@@ -184,6 +203,8 @@ cards:
     examples:
       "¿Tiene un cupón de descuento?":
         bases: { "un": "একটা", "de": "-এর, -র" }
+      "El cupón caduca mañana.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-4758":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -206,9 +227,9 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El cartel dice que hay rebajas.":
-        bases: { "que": "যে", "hay": "থাকা (আছে)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "que": "যে", "hay": "থাকা (আছে)" }
       "Hay un cartel en la puerta.":
-        bases: { "un": "একটা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "un": "একটা", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-4762":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
     examples:
@@ -220,6 +241,10 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El dependiente me ayuda.":
-        bases: { "me": "আমাকে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "me": "আমাকে" }
       "El dependiente tiene la talla.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-4764":
+    examples:
+      "El precio rebajado es bueno.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }

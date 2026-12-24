@@ -3,16 +3,54 @@ id: "es-hi-groceries-sentences"
 kind: "layer"
 core: "es-groceries-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: किराने का सामान"
+description: "खाने की ख़रीदारी पर छह वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0625":
+    notes:
+      "n1": "स्पेनिश में yo अक्सर छोड़ देते हैं, क्योंकि compro के अंत से ही 'मैं' पता चलता है।"
+    native: "मैं सुपरमार्केट से चीज़ और दूध ख़रीदता हूँ।"
     bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "tienda": { "why": "tienda यानी दुकान, छोटी और ज़्यादा आम शब्द।" }
+      "mercado": { "why": "mercado यानी बाज़ार, जहाँ बाहर स्टॉल लगते हैं।" }
   "es-0626":
+    notes: { "n1": "lista स्त्रीलिंग है, इसलिए un नहीं, una: una lista।" }
+    native: "मेरे पास एक सूची है।"
     bases: { "una": "एक" }
+    confusables:
+      "cambio": { "why": "cambio यानी 'खुल्ले पैसे', 'सूची' नहीं।" }
+      "precio": { "why": "precio यानी 'दाम', 'सूची' नहीं।" }
+  "es-0627":
+    notes:
+      "n1": "necesito के बाद संज्ञा बिना आर्टिकल के आ सकती है: huevos y arroz, अंडे और चावल।"
+    native: "मुझे अंडे और चावल चाहिए।"
+    confusables:
+      "pollo": { "why": "pollo यानी 'चिकन', 'अंडे' नहीं।" }
+      "aceite": { "why": "aceite यानी तेल, पकाने में काम आता है।" }
   "es-0628":
+    notes:
+      "n1": "con यानी 'के साथ', इसलिए café con azúcar चीनी वाली कॉफ़ी है।"
+    native: "मैं चीनी वाली कॉफ़ी पीता हूँ।"
     bases: { "con": "के साथ" }
+    confusables:
+      "te": { "why": "té यानी चाय, अलग चीज़ है।" }
+      "zumo": { "why": "zumo यानी 'जूस', 'कॉफ़ी' नहीं।" }
   "es-0629":
+    notes:
+      "n1": "cara, caro (महँगा) का स्त्रीलिंग रूप है, इसलिए la carne से मिलता है।"
+    native: "मांस महँगा है।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "pescado": { "why": "pescado यानी 'मछली', 'मांस' नहीं।" }
+      "pollo": { "why": "pollo यानी चिकन, मांस की एक क़िस्म।" }
   "es-0630":
+    notes:
+      "n1": "a casa में आर्टिकल नहीं लगता: a casa यानी घर, जहाँ आप जा रहे हैं।"
+    native: "मैं घर चॉकलेट और बिस्कुट ले जाता हूँ।"
     bases: { "a": "को; (किसी जगह) की ओर" }
+    confusables:
+      "tomar": { "why": "tomar यानी लेना या पीना, अलग क्रिया है।" }
+      "comprar": { "why": "comprar यानी 'ख़रीदना', 'ले जाना' नहीं।" }

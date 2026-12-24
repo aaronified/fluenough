@@ -15,6 +15,11 @@ cards:
         bases: { "para": "के लिए", "estudiantes": "छात्र; छात्रा" }
   "es-1213":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    examples:
+      "Las rebajas empiezan el lunes.":
+        bases: { "empiezan": "शुरू करना; शुरू होना" }
+      "Esta camisa está en rebaja.":
+        bases: { "en": "पर" }
   "es-1214":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -40,16 +45,16 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
     examples:
       "El centro comercial está cerca.":
-        bases: { "centro": "सेंटर; बीच का इलाक़ा" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
       "Voy al centro comercial el sábado.":
-        bases: { "centro": "सेंटर; बीच का इलाक़ा" }
+        bases: { "al": "की ओर; को (a + el)", "centro": "सेंटर; बीच का इलाक़ा" }
   "es-1218":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Miro el escaparate de la tienda.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El vestido está en el escaparate.":
-        bases: { "en": "में" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
   "es-1219":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -80,7 +85,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "El precio está en la etiqueta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Mira la etiqueta: es de talla grande.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-1224":
@@ -88,6 +93,8 @@ cards:
     examples:
       "Pago en el mostrador.":
         bases: { "en": "में; पर", "el": "(पुल्लिंग का आर्टिकल)" }
+      "El mostrador está al fondo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1225":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -106,7 +113,11 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El saldo de la cuenta es bajo.":
-        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1228":
+    examples:
+      "Gasto mucho en ropa.":
+        bases: { "en": "पर" }
   "es-1229":
     examples:
       "Quiero ahorrar para un viaje.":
@@ -139,6 +150,12 @@ cards:
     examples:
       "La entrada es gratis.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+      "El envío es gratis hoy.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+  "es-1236":
+    examples:
+      "El modelo está agotado.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-4750":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -149,6 +166,8 @@ cards:
   "es-4751":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
+      "El envío tarda tres días.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "¿Cuánto cuesta el envío?":
         bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-4752":
@@ -184,6 +203,8 @@ cards:
     examples:
       "¿Tiene un cupón de descuento?":
         bases: { "un": "एक", "de": "का" }
+      "El cupón caduca mañana.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-4758":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -206,9 +227,9 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El cartel dice que hay rebajas.":
-        bases: { "que": "कि", "hay": "होना (मौजूद)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "que": "कि", "hay": "होना (मौजूद)" }
       "Hay un cartel en la puerta.":
-        bases: { "un": "एक", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "un": "एक", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-4762":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
     examples:
@@ -220,6 +241,10 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El dependiente me ayuda.":
-        bases: { "me": "मुझे" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "me": "मुझे" }
       "El dependiente tiene la talla.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-4764":
+    examples:
+      "El precio rebajado es bueno.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }

@@ -3,171 +3,300 @@ id: "es-hi-food"
 kind: "layer"
 core: "es-food"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "खाना-पीना"
+description: "खाने, पकवान और पीने की चीज़ें, मेन्यू, वेटर और बिल, तीखा, मीठा और नमकीन, और ऑर्डर करना, चाहना और दोपहर का खाना खाना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0637":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नाश्ता"
+    notes:
+      "n1": "desayuno यानी नाश्ता, दिन का पहला खाना। क्रिया desayunar है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "desayuno": "नाश्ता" }
     examples:
       "Tomo un café en el desayuno.":
-        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं नाश्ते में कॉफ़ी पीता हूँ।"
+        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "desayuno": "नाश्ता" }
       "El desayuno es a las siete.":
+        native: "नाश्ता सात बजे है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "desayuno": "नाश्ता"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
   "es-0638":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दोपहर का खाना"
+    notes: { "n1": "almuerzo यानी दोपहर का खाना।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "almuerzo": "दोपहर का खाना" }
     examples:
       "El almuerzo es a la una.":
+        native: "दोपहर का खाना एक बजे है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "almuerzo": "दोपहर का खाना"
           "a": "को; (किसी जगह) की ओर"
           "la": "(स्त्रीलिंग का आर्टिकल)"
           "una": "एक"
+      "Mi almuerzo es pan y queso.":
+        native: "मेरा दोपहर का खाना ब्रेड और चीज़ है।"
+        bases: { "almuerzo": "दोपहर का खाना" }
   "es-0639":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "रात का खाना"
+    notes: { "n1": "cena यानी शाम या रात का खाना। क्रिया cenar है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cena": "रात का खाना" }
     examples:
       "La cena es a las nueve.":
+        native: "रात का खाना नौ बजे है।"
         bases:
           "La": "(स्त्रीलिंग का आर्टिकल)"
+          "cena": "रात का खाना"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+      "Cenamos pollo.": { "native": "हम रात के खाने में चिकन खाते हैं।" }
   "es-0640":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मेन्यू; सेट मेन्यू"
+    notes: { "n1": "menú यानी पकवानों की सूची, या तय दाम वाला पूरा खाना।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "menú": "मेन्यू" }
     examples:
       "El menú cuesta diez euros.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "सेट मेन्यू दस यूरो का है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "menú": "मेन्यू" }
       "¿Tiene el menú?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेन्यू है आपके पास?"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "menú": "मेन्यू" }
   "es-0641":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "प्लेट; पकवान"
+    notes: { "n1": "plato यानी प्लेट, या एक पकवान: un plato de sopa।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "plato": "प्लेट" }
     examples:
       "El plato es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "प्लेट बड़ी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "plato": "प्लेट" }
       "Pido un plato de sopa.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मैं एक प्लेट सूप मँगाता हूँ।"
+        bases: { "un": "एक", "plato": "प्लेट", "de": "का" }
   "es-0642":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मीठा; डेज़र्ट"
+    notes: { "n1": "postre यानी खाने के बाद का मीठा।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "postre": "मीठा; डेज़र्ट" }
     examples:
       "¿Hay postre?":
-        bases: { "Hay": "होना (मौजूद)" }
+        native: "मीठे में कुछ है?"
+        bases: { "Hay": "होना (मौजूद)", "postre": "मीठा; डेज़र्ट" }
       "El postre es rico.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "मीठा स्वादिष्ट है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "postre": "मीठा; डेज़र्ट" }
   "es-0643":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सलाद"
+    notes: { "n1": "ensalada यानी सलाद, ज़्यादातर कच्ची सब्ज़ियों का।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "ensalada": "सलाद" }
     examples:
       "Pido una ensalada.":
-        bases: { "una": "एक" }
+        native: "मैं सलाद मँगाता हूँ।"
+        bases: { "una": "एक", "ensalada": "सलाद" }
       "La ensalada es buena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सलाद अच्छा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "ensalada": "सलाद" }
   "es-0644":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सूप"
+    notes: { "n1": "sopa यानी सूप। गरम सूप sopa caliente है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "sopa": "सूप" }
     examples:
       "La sopa está caliente.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सूप गरम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "sopa": "सूप" }
       "Tomo sopa en la cena.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं रात के खाने में सूप पीता हूँ।"
+        bases: { "sopa": "सूप", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0645":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "स्पेनिश ऑमलेट"
+    notes:
+      "n1": "tortilla यानी ऑमलेट। स्पेन में आलू-अंडे का; मेक्सिको में यह पतली रोटी है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tortilla": "स्पेनिश ऑमलेट" }
     examples:
       "La tortilla es rica.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "ऑमलेट स्वादिष्ट है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tortilla": "स्पेनिश ऑमलेट" }
       "Como tortilla con pan.":
-        bases: { "con": "के साथ" }
+        native: "मैं ब्रेड के साथ ऑमलेट खाता हूँ।"
+        bases: { "tortilla": "स्पेनिश ऑमलेट", "con": "के साथ" }
   "es-0646":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पिज़्ज़ा"
+    notes: { "n1": "pizza यानी पिज़्ज़ा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pizza": "पिज़्ज़ा" }
     examples:
       "Pido una pizza.":
-        bases: { "una": "एक" }
+        native: "मैं एक पिज़्ज़ा मँगाता हूँ।"
+        bases: { "una": "एक", "pizza": "पिज़्ज़ा" }
       "La pizza está caliente.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "पिज़्ज़ा गरम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "pizza": "पिज़्ज़ा" }
   "es-0647":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सैंडविच"
+    notes: { "n1": "bocadillo लंबी ब्रेड वाला सैंडविच है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "bocadillo": "सैंडविच" }
     examples:
       "Como un bocadillo.":
-        bases: { "un": "एक" }
+        native: "मैं एक सैंडविच खाता हूँ।"
+        bases: { "un": "एक", "bocadillo": "सैंडविच" }
       "El bocadillo es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "सैंडविच बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "bocadillo": "सैंडविच" }
   "es-0648":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "हैमबर्गर; बर्गर"
+    notes: { "n1": "hamburguesa यानी बर्गर।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hamburguesa": "हैमबर्गर; बर्गर" }
     examples:
       "Como una hamburguesa.":
-        bases: { "una": "एक" }
+        native: "मैं एक बर्गर खाता हूँ।"
+        bases: { "una": "एक", "hamburguesa": "हैमबर्गर; बर्गर" }
       "La hamburguesa cuesta cinco euros.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बर्गर पाँच यूरो का है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "hamburguesa": "हैमबर्गर; बर्गर" }
   "es-0649":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "आइसक्रीम"
+    notes: { "n1": "helado यानी आइसक्रीम।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "helado": "आइसक्रीम" }
     examples:
       "Tomo un helado.":
-        bases: { "un": "एक" }
+        native: "मैं एक आइसक्रीम खाता हूँ।"
+        bases: { "un": "एक", "helado": "आइसक्रीम" }
       "El helado es frío.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "आइसक्रीम ठंडी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "helado": "आइसक्रीम" }
   "es-0650":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "केक; टार्ट"
+    notes: { "n1": "tarta यानी केक या टार्ट।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tarta": "केक" }
     examples:
       "La tarta es rica.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "केक स्वादिष्ट है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tarta": "केक" }
       "Compro una tarta.":
-        bases: { "una": "एक" }
+        native: "मैं एक केक ख़रीदता हूँ।"
+        bases: { "una": "एक", "tarta": "केक" }
   "es-0651":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "वेटर"
+    notes: { "n1": "camarero यानी वेटर। स्त्रीलिंग la camarera।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "camarero": "वेटर" }
     examples:
       "El camarero es alto.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "वेटर लंबा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "camarero": "वेटर" }
       "El camarero trabaja por la noche.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वेटर रात में काम करता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "camarero": "वेटर", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0652":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "वेट्रेस"
+    notes:
+      "n1": "camarera यानी वेट्रेस, जो कैफ़े या रेस्टोरेंट में परोसती है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "camarera": "वेट्रेस" }
     examples:
       "La camarera es simpática.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वेट्रेस मिलनसार है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "camarera": "वेट्रेस" }
       "La camarera tiene un plato.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
+        native: "वेट्रेस के हाथ में एक प्लेट है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "camarera": "वेट्रेस", "un": "एक" }
   "es-0653":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बिल"
+    notes: { "n1": "रेस्टोरेंट में cuenta यानी बिल। कहिए La cuenta, por favor।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cuenta": "बिल" }
     examples:
       "La cuenta, por favor.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए", "favor": "मेहरबानी" }
+        native: "बिल दीजिए।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cuenta": "बिल", "por": "के लिए", "favor": "मेहरबानी" }
       "La cuenta es cara.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बिल ज़्यादा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cuenta": "बिल" }
   "es-0654":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "टिप"
+    notes: { "n1": "propina यानी टिप, वेटर के लिए छोड़े गए ऊपर के पैसे।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "propina": "टिप" }
     examples:
       "La propina es pequeña.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "टिप कम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "propina": "टिप" }
+      "No tengo propina.":
+        native: "मेरे पास टिप के पैसे नहीं हैं।"
+        bases: { "propina": "टिप" }
   "es-0655":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पीने की चीज़; ड्रिंक"
+    notes: { "n1": "bebida यानी पीने की चीज़। क्रिया beber है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "bebida": "पीने की चीज़; ड्रिंक" }
     examples:
+      "¿Qué bebida tomas?":
+        native: "तुम क्या पियोगे?"
+        bases: { "bebida": "पीने की चीज़; ड्रिंक" }
       "La bebida está fría.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "ड्रिंक ठंडी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "bebida": "पीने की चीज़; ड्रिंक" }
   "es-0656":
+    native: "तीखा"
+    notes:
+      "n1": "picante यानी तीखा, मिर्च वाला। संज्ञा के साथ बदलता है: picantes।"
     examples:
       "La sopa es picante.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सूप तीखा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "picante": "तीखा" }
       "El pollo no es picante.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चिकन तीखा नहीं है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "picante": "तीखा" }
   "es-0657":
+    native: "मीठा"
+    notes: { "n1": "dulce यानी मीठा।" }
     examples:
       "El postre es dulce.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "डेज़र्ट मीठा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "dulce": "मीठा" }
       "El café no es dulce.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कॉफ़ी मीठी नहीं है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "dulce": "मीठा" }
   "es-0658":
+    native: "नमकीन; खारा"
+    notes:
+      "n1": "salado यानी नमकीन। संज्ञा के साथ बदलता है: salada, salados, saladas।"
     examples:
       "La sopa está salada.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सूप में नमक ज़्यादा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "salada": "नमकीन; खारा" }
       "El pan no es salado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ब्रेड नमकीन नहीं है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "salado": "नमकीन; खारा" }
   "es-0659":
+    native: "माँगना; ऑर्डर करना"
+    notes:
+      "n1": "pedir यानी खाना ऑर्डर करना या कुछ माँगना। मूल बदलता है: pido, pides, pide, piden।"
     examples:
+      "Pido pollo.":
+        native: "मैं चिकन मँगाता हूँ।"
+        bases: { "Pido": "ऑर्डर करना; माँगना" }
       "Pedimos una pizza.":
-        bases: { "una": "एक" }
+        native: "हम एक पिज़्ज़ा मँगाते हैं।"
+        bases: { "Pedimos": "ऑर्डर करना; माँगना", "una": "एक" }
   "es-0660":
+    native: "दोपहर का खाना खाना"
+    notes:
+      "n1": "almorzar यानी दोपहर का खाना खाना। मूल बदलता है: almuerzo, almuerzas, almuerza, almuerzan।"
     examples:
       "Almorzamos a la una.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
+        native: "हम एक बजे दोपहर का खाना खाते हैं।"
+        bases:
+          "Almorzamos": "दोपहर का खाना खाना"
+          "a": "को; (किसी जगह) की ओर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "una": "एक"
+      "Mi hermana almuerza pan.":
+        native: "मेरी बहन दोपहर में ब्रेड खाती है।"
+        bases: { "almuerza": "दोपहर का खाना खाना" }
   "es-0661":
+    native: "चाहना; प्यार करना"
+    notes:
+      "n1": "querer यानी चाहना, या किसी से प्यार करना। मूल बदलता है: quiero, quieres, quiere, quieren।"
     examples:
       "Quiero un café.":
-        bases: { "un": "एक" }
+        native: "मुझे एक कॉफ़ी चाहिए।"
+        bases: { "Quiero": "चाहना", "un": "एक" }
+      "¿Qué quieres?":
+        native: "तुम्हें क्या चाहिए?"
+        bases: { "quieres": "चाहना" }

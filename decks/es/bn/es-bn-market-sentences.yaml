@@ -3,19 +3,53 @@ id: "es-bn-market-sentences"
 kind: "layer"
 core: "es-market-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: বাজার"
+description: "বাজার নিয়ে ছটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0589":
+    notes:
+      "n1": "manzana স্ত্রীলিঙ্গ, তাই un নয়, una: una manzana, একটা আপেল।"
+    native: "আমি বাজার থেকে একটা আপেল কিনি।"
     bases: { "una": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "tienda": { "why": "tienda মানে দেওয়াল-দরজা দেওয়া দোকান, বাজারের স্টল নয়।" }
+      "fruta": { "why": "fruta মানে যে কোনও ফল, একটা আপেল নয়।" }
   "es-0590":
+    notes: { "n1": "costar-এর o হয় ue, আর cuestan মেলে বহুবচন fresas-এর সঙ্গে।" }
+    native: "স্ট্রবেরির দাম কত?"
     bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+    confusables:
+      "precio": { "why": "precio মানে দাম, বিশেষ্য; cuesta হলো ক্রিয়া।" }
+      "pagar": { "why": "pagar মানে টাকা দেওয়া, যে কেনে তার কাজ, দাম নয়।" }
   "es-0591":
+    notes:
+      "n1": "fruta আর verdura এখানে সাধারণভাবে খাবার জিনিস, তাই আর্টিকেল বসে না।"
+    native: "বিক্রেতা ফল আর সবজি বিক্রি করে।"
     bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "comprar": { "why": "comprar মানে কেনা, খদ্দেরের কাজ।" }
+      "cambiar": { "why": "cambiar মানে 'বদলানো', 'বিক্রি করা' নয়।" }
   "es-0592":
+    notes:
+      "n1": "একটা হোক বা অনেক, 'আছে' বোঝাতে hay-ই বসে: hay una oferta, hay ofertas।"
+    native: "আজ দোকানে একটা অফার আছে।"
     bases: { "Hay": "থাকা (আছে)", "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "precio": { "why": "precio মানে 'দাম', 'অফার' নয়।" }
+      "cambio": { "why": "cambio মানে ফেরত পাওয়া খুচরো।" }
   "es-0593":
+    notes: { "n1": "barata-র শেষে -a, কারণ la patata স্ত্রীলিঙ্গ।" }
     native: "আলু সস্তা।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "caro": { "why": "caro মানে দামি, barato-র উলটো।" }
+      "pequeno": { "why": "pequeño মানে 'ছোট', 'সস্তা' নয়।" }
   "es-0594":
+    notes: { "n1": "এখানে el cambio মানে ফেরত পাওয়া টাকা, 'বদল' নয়।" }
+    native: "আমার ফেরত টাকাটা লাগবে, আমার কাছে টাকা নেই।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "precio": { "why": "precio মানে 'দাম', 'ফেরত টাকা' নয়।" }
+      "pagar": { "why": "pagar মানে টাকা দেওয়া, ফেরত নেওয়া নয়।" }

@@ -3,34 +3,111 @@ id: "es-hi-time-sentences"
 kind: "layer"
 core: "es-time-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: समय"
+description: "दिन के समय, अपॉइंटमेंट और रोज़ के कामों पर तेरह वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0853":
+    notes:
+      "n1": "empieza क्रिया empezar से है, जिसके मूल का e बदलकर ie होता है: empieza, शुरू होता है।"
     native: "मीटिंग नौ बजे शुरू होती है।"
     bases:
       "La": "(स्त्रीलिंग का आर्टिकल)"
       "a": "को; (किसी जगह) की ओर"
       "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+    confusables:
+      "cita": { "why": "cita यानी अपॉइंटमेंट, किसी के साथ तय समय।" }
+      "durar": { "why": "durar यानी चलना, कितनी देर लगती है।" }
   "es-0854":
     notes:
       "n1": "tengo अनियमित tener का 'मैं' वाला रूप है: yo tengo, मेरे पास है।"
+    native: "तीन बजे मेरा अपॉइंटमेंट है।"
     bases: { "una": "एक", "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+    confusables:
+      "hora": { "why": "hora यानी घंटा, घड़ी का समय।" }
+      "minuto": { "why": "minuto यानी मिनट, उससे छोटा समय।" }
   "es-0855":
+    notes:
+      "n1": "बदल सकने वाली हालत के लिए estar आता है, ser नहीं: está cerrado, बंद है।"
+    native: "बैंक आज बंद है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "abierto": { "why": "abierto यानी खुला, cerrado का उलटा।" }
+      "cerrar": { "why": "cerrar यानी बंद करना, क्रिया।" }
   "es-0856":
+    notes:
+      "n1": "al यानी a और el मिलकर, पुल्लिंग संज्ञा से पहले: al mediodía, दोपहर को।"
+    native: "मैं दोपहर को ठीक समय पर पहुँचता हूँ।"
     bases: { "al": "की ओर; को (a + el)" }
+    confusables:
+      "medianoche": { "why": "medianoche यानी 'आधी रात', 'दोपहर' नहीं।" }
+      "temprano": { "why": "temprano यानी समय से पहले, ठीक समय पर नहीं।" }
   "es-0857":
+    notes: { "n1": "hora स्त्रीलिंग है, इसलिए un नहीं, una: una hora, एक घंटा।" }
+    native: "दोपहर का खाना एक घंटा चलता है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)", "una": "एक" }
+    confusables:
+      "reloj": { "why": "reloj यानी घड़ी, एक चीज़।" }
+      "minuto": { "why": "minuto यानी मिनट, छोटा समय।" }
   "es-0858":
+    notes:
+      "n1": "antes de यानी 'से पहले', और इसके बाद संज्ञा आती है: antes de la medianoche, आधी रात से पहले।"
+    native: "हम आधी रात से पहले खाना खा लेते हैं।"
     bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "manana": { "why": "mañana यानी 'सुबह', 'रात' नहीं।" }
+      "noche": { "why": "noche यानी रात, आधी रात के क़रीब।" }
   "es-3520":
-    bases: { "nombre": "नाम", "Carmen": "कारमेन" }
+    notes:
+      "n1": "नाम या पहचान के लिए ser: mi nombre es Carmen, मेरा नाम कारमेन है।"
+    native: "मेरा नाम कारमेन है और मेरा अपॉइंटमेंट है।"
+    bases: { "nombre": "नाम", "Carmen": "कारमेन", "una": "एक" }
+    confusables:
+      "hora": { "why": "hora यानी घंटा या घड़ी का समय, अपॉइंटमेंट नहीं।" }
+      "minuto": { "why": "minuto यानी मिनट, थोड़ा-सा समय।" }
   "es-3521":
+    notes: { "n1": "todos los días यानी हर दिन, और todos के बाद los ज़रूरी है।" }
+    native: "मैं रोज़ जल्दी नाश्ता करता हूँ।"
     bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+    confusables:
+      "comer": { "why": "comer यानी खाना; नाश्ते के लिए desayunar है।" }
+      "cena": { "why": "la cena यानी रात का खाना, नाश्ता नहीं।" }
   "es-3522":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+    notes:
+      "n1": "empieza क्रिया empezar से है, जिसके मूल का e बदलकर ie होता है: empieza, शुरू होता है।"
+    native: "आज की मीटिंग कितने बजे शुरू होती है?"
+    bases: { "A": "बजे; पर", "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+    confusables:
+      "minuto": { "why": "minuto यानी मिनट, थोड़ा-सा समय, शुरू होने का वक़्त नहीं।" }
+      "reloj": { "why": "reloj यानी घड़ी, एक चीज़।" }
   "es-3523":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes: { "n1": "por दिन का पहर बताता है: por la mañana, सुबह।" }
+    native: "मैं सुबह कॉफ़ी पीता हूँ।"
+    bases: { "por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "tomar": { "why": "tomar यानी लेना, जैसे कोई ड्रिंक लेना; beber यानी पीना।" }
+      "comer": { "why": "comer यानी 'खाना खाना', 'पीना' नहीं।" }
   "es-3524":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes: { "n1": "por दिन का पहर बताता है: por la mañana, सुबह।" }
+    native: "मैं सुबह काम नहीं करता।"
+    bases: { "por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "estudiar": { "why": "estudiar यानी 'पढ़ना', 'काम करना' नहीं।" }
+      "noche": { "why": "la noche यानी 'रात', 'सुबह' नहीं।" }
+  "es-3525":
+    notes:
+      "n1": "cenas क्रिया cenar (रात का खाना खाना) का tú वाला रूप है, दोस्त से पूछने के लिए।"
+    native: "तुम रात का खाना कितने बजे खाते हो?"
+    bases: { "A": "बजे; पर" }
+    confusables:
+      "comer": { "why": "comer यानी खाना, आम क्रिया; रात के खाने के लिए cenar है।" }
+      "desayunar": { "why": "desayunar यानी 'नाश्ता करना', 'रात का खाना खाना' नहीं।" }
+  "es-3527":
+    notes:
+      "n1": "soy अनियमित ser का 'मैं' वाला रूप है: soy Tomás, मैं टोमास हूँ।"
+    native: "मैं टोमास हूँ और दोपहर को खाना खाता हूँ।"
+    bases: { "Tomás": "टोमास", "al": "को; पर (a + el)" }
+    confusables:
+      "desayunar": { "why": "desayunar यानी नाश्ता करना, दोपहर का खाना नहीं।" }
+      "medianoche": { "why": "la medianoche यानी 'आधी रात', 'दोपहर' नहीं।" }

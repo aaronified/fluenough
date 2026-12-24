@@ -3,52 +3,235 @@ id: "es-hi-food-sentences"
 kind: "layer"
 core: "es-food-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: खाना-पीना"
+description: "खाने और ऑर्डर करने पर तीस वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0662":
+    notes: { "n1": "बर्तन में क्या है, यह de बताता है: un plato de sopa।" }
+    native: "मुझे एक सलाद और एक प्लेट सूप चाहिए।"
     bases: { "una": "एक", "un": "एक", "de": "का" }
+    confusables:
+      "pedir": { "why": "pedir यानी ऑर्डर करना, रेस्टोरेंट में।" }
+      "postre": { "why": "postre यानी मीठा, मुख्य खाना नहीं।" }
   "es-0663":
+    notes:
+      "n1": "रेस्टोरेंट में cuenta यानी बिल; खाता या गिनती के लिए भी यही शब्द है।"
+    native: "बिल वेटर के पास है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "propina": { "why": "propina यानी टिप, ऊपर से दिए गए पैसे।" }
+      "menu": { "why": "menú यानी 'मेन्यू', 'बिल' नहीं।" }
   "es-0664":
+    notes:
+      "n1": "स्पेन में tortilla ऑमलेट है, पर मेक्सिको और मध्य अमेरिका में मक्के की पतली रोटी।"
+    native: "ऑमलेट स्वादिष्ट है, लेकिन चिकन तीखा नहीं है।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "dulce": { "why": "dulce यानी मीठा, तीखे से उलटा स्वाद।" }
+      "salado": { "why": "salado यानी नमकीन, एक और स्वाद।" }
   "es-0665":
+    notes:
+      "n1": "सिर्फ़ a la una में एकवचन आर्टिकल है; बाक़ी घंटों के साथ las आता है।"
+    native: "हम एक बजे दोपहर का खाना खाते हैं और रात को चिकन।"
     bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
+    confusables:
+      "desayuno": { "why": "desayuno यानी नाश्ता, पहला खाना।" }
+      "postre": { "why": "postre यानी मीठा, खाने का आख़िरी हिस्सा।" }
   "es-0666":
+    notes:
+      "n1": "खाने और पीने दोनों के लिए tomar चलता है: tomo un helado, मैं आइसक्रीम खाता हूँ।"
+    native: "मैं रात के खाने के बाद आइसक्रीम खाता हूँ।"
     bases: { "un": "एक", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "tarta": { "why": "tarta यानी 'केक', 'आइसक्रीम' नहीं।" }
+      "bebida": { "why": "bebida यानी 'पीने की चीज़', 'खाना' नहीं।" }
   "es-0667":
+    notes:
+      "n1": "simpático यानी मिलनसार, अच्छे स्वभाव का; 'सरल' के लिए sencillo है।"
+    native: "वेट्रेस मिलनसार है।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "camarero": { "why": "camarero यानी वेटर, पुल्लिंग रूप।" }
+      "cliente": { "why": "cliente यानी 'ग्राहक', 'परोसने वाली' नहीं।" }
   "es-3240":
+    notes:
+      "n1": "cuesta क्रिया costar से है, जिसके मूल का o बदलकर ue हो जाता है: cuesta, इसका दाम है।"
+    native: "चीज़ कितने का है?"
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "precio": { "why": "precio यानी दाम, संज्ञा; 'कितना' पूछने का शब्द नहीं।" }
+      "barato": { "why": "barato यानी सस्ता, विशेषण; सवाल का शब्द नहीं।" }
+  "es-3241":
+    notes:
+      "n1": "कोई चीज़ क्या है या किससे बनी है, यह ser बताता है: es agua, पानी है।"
+    native: "मेरी ड्रिंक पानी है।"
+    confusables:
+      "zumo": { "why": "zumo यानी जूस, दूसरी पीने की चीज़।" }
+      "es-0611": { "why": "café यानी कॉफ़ी, गरम पीने की चीज़।" }
   "es-3242":
+    notes:
+      "n1": "compras tú वाला रूप है, दोस्त के लिए; अजनबी से usted: ¿Dónde compra usted la leche?"
+    native: "तुम दूध कहाँ से ख़रीदते हो?"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "tienda": { "why": "tienda यानी दुकान, जहाँ से चीज़ें ख़रीदते हैं।" }
+      "supermercado": { "why": "supermercado यानी सुपरमार्केट, बड़ी दुकान।" }
   "es-3243":
+    notes:
+      "n1": "yo वाले रूप में querer का e बदलकर ie होता है: quiero, मैं चाहता हूँ।"
+    native: "मुझे चीनी वाली कॉफ़ी नहीं चाहिए।"
     bases: { "con": "के साथ" }
+    confusables:
+      "es-0612": { "why": "té यानी चाय, बिना कॉफ़ी की गरम चीज़।" }
+      "zumo": { "why": "zumo यानी जूस, ठंडी पीने की चीज़।" }
+  "es-3244":
+    notes:
+      "n1": "चीज़ अभी कैसी है, इसके लिए estar आता है, ser नहीं: está fría, ठंडी है।"
+    native: "बीयर ठंडी है, लेकिन सूप गरम है।"
+    bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "vino": { "why": "vino यानी वाइन, दूसरी शराब।" }
+      "bebida": { "why": "bebida यानी कोई भी पीने की चीज़।" }
   "es-3245":
+    notes:
+      "n1": "चीज़ किसके लिए है, यह para बताता है: una propina para el camarero।"
+    native: "मेरे पास वेटर के लिए टिप है।"
     bases: { "una": "एक", "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "cuenta": { "why": "cuenta यानी बिल, खाने के पैसे, टिप नहीं।" }
+      "es-0640": { "why": "menú यानी पकवानों की सूची।" }
   "es-3246":
+    notes:
+      "n1": "ir a के बाद क्रिया का मूल रूप जल्द होने वाली बात बताता है: voy a almorzar।"
+    native: "मैं अपनी बहन के साथ दोपहर का खाना खाने जा रहा हूँ।"
     bases: { "a": "को; (किसी जगह) की ओर", "con": "के साथ" }
+    confusables:
+      "desayunar": { "why": "desayunar यानी नाश्ता करना, पहला खाना।" }
+      "cenar": { "why": "cenar यानी रात का खाना खाना, दिन का आख़िरी।" }
+  "es-3247":
+    notes: { "n1": "querer के बाद सीधे क्रिया का मूल रूप आता है: quiero comer।" }
+    native: "मैं ब्रेड और चीज़ खाना चाहता हूँ।"
+    confusables:
+      "mantequilla": { "why": "mantequilla यानी 'मक्खन', 'चीज़' नहीं।" }
+      "arroz": { "why": "arroz यानी चावल, खाने की दूसरी चीज़।" }
   "es-3248":
+    notes:
+      "n1": "pagar के बाद चीज़ सीधे आती है: paga la cuenta, बिल चुकाता है।"
+    native: "बिल कौन दे रहा है?"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "propina": { "why": "propina यानी टिप, ऊपर के पैसे।" }
+      "dinero": { "why": "dinero यानी पैसे, आम तौर पर, बिल नहीं।" }
   "es-3249":
+    notes:
+      "n1": "vino यहाँ आम तौर पर पीने की चीज़ है, इसलिए आर्टिकल नहीं: bebemos vino।"
+    native: "हम मीठे के साथ वाइन पीते हैं।"
     bases: { "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "cerveza": { "why": "cerveza यानी बीयर, अलग चीज़ है।" }
+      "agua": { "why": "agua यानी पानी।" }
   "es-3250":
+    notes: { "n1": "necesitar के बाद चीज़ सीधे आती है: necesito el menú।" }
+    native: "अब मुझे मेन्यू चाहिए।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "plato": { "why": "plato यानी पकवान, मेन्यू की एक चीज़।" }
+      "postre": { "why": "postre यानी मीठा, पूरी सूची नहीं।" }
   "es-3251":
+    notes:
+      "n1": "plato यानी पकवान या प्लेट; lavar los platos यानी बर्तन धोना।"
+    native: "मैं रात के खाने के बाद बर्तन धोता हूँ।"
     bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "limpiar": { "why": "limpiar यानी साफ़ करना, अलग काम।" }
+      "helado": { "why": "helado यानी आइसक्रीम, धोने वाली प्लेट नहीं।" }
   "es-3252":
+    notes:
+      "n1": "para मक़सद बताता है: para el almuerzo, दोपहर के खाने के लिए।"
+    native: "दोपहर के खाने में तुम क्या लेते हो?"
     bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "desayuno": { "why": "desayuno यानी नाश्ता, पहला खाना।" }
+      "cena": { "why": "cena यानी रात का खाना।" }
+  "es-3253":
+    notes: { "n1": "यहाँ rico यानी स्वादिष्ट; 'अमीर' के लिए भी यही शब्द है।" }
+    native: "आइसक्रीम बहुत स्वादिष्ट है।"
+    bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "tarta": { "why": "tarta यानी 'केक', 'आइसक्रीम' नहीं।" }
+      "postre": { "why": "postre यानी खाने के बाद का कोई भी मीठा।" }
+  "es-3254":
+    notes:
+      "n1": "desayunar यानी नाश्ता करना, और खाने की चीज़ सीधे इसके बाद आती है: desayunan tortilla।"
+    native: "वे नाश्ते में ऑमलेट और चाय लेते हैं।"
+    confusables:
+      "pizza": { "why": "pizza अलग पकवान है, चीज़ वाला।" }
+      "ensalada": { "why": "ensalada यानी सलाद, सब्ज़ियों का।" }
+  "es-3255":
+    notes: { "n1": "pedir के मूल का e बदलकर i होता है: piden, वे मँगाते हैं।" }
+    native: "वे मीठा नहीं मँगाते।"
+    confusables:
+      "helado": { "why": "helado यानी आइसक्रीम, एक तरह का मीठा।" }
+      "tarta": { "why": "tarta यानी केक, दूसरा मीठा।" }
   "es-3256":
+    notes: { "n1": "nosotros वाले रूप में pedir का e वैसा ही रहता है: pedimos।" }
+    native: "मेरे पिता और मैं सूप और ब्रेड मँगाते हैं।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "ensalada": { "why": "ensalada यानी सलाद, शुरू में खाने की दूसरी चीज़।" }
+      "tortilla": { "why": "tortilla यानी ऑमलेट, अंडे का पकवान।" }
   "es-3257":
+    notes:
+      "n1": "क्रिया से पहले nunca आए तो no नहीं लगता: nunca cocino, no nunca cocino नहीं।"
+    native: "मैं अपनी कज़िन और मौसी के साथ कभी पिज़्ज़ा नहीं बनाता।"
     bases: { "con": "के साथ" }
+    confusables:
+      "bocadillo": { "why": "bocadillo यानी सैंडविच, झटपट खाने की दूसरी चीज़।" }
+      "hamburguesa": { "why": "hamburguesa यानी बर्गर, दूसरा फ़ास्ट फ़ूड।" }
   "es-3258":
+    notes:
+      "n1": "बिना निशान के tu यानी 'तुम्हारा'; निशान के साथ tú यानी 'तुम'।"
+    native: "तुम अपनी मौसी के साथ रात का खाना खा रहे हो?"
     bases: { "con": "के साथ" }
+    confusables:
+      "almuerzo": { "why": "almuerzo यानी दोपहर का खाना।" }
+      "desayuno": { "why": "desayuno यानी नाश्ता, सुबह का।" }
+  "es-3259":
+    notes:
+      "n1": "cuesta क्रिया costar से है, जिसके मूल का o बदलकर ue हो जाता है: cuesta, इसका दाम है।"
+    native: "सैंडविच पाँच यूरो का है।"
+    bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "hamburguesa": { "why": "hamburguesa यानी 'बर्गर', 'सैंडविच' नहीं।" }
+      "pizza": { "why": "pizza चपटी और चीज़ वाली होती है, सैंडविच नहीं।" }
   "es-3260":
+    notes: { "n1": "a casa यानी घर, a के बाद आर्टिकल नहीं लगता।" }
+    native: "मैं एक बर्गर घर ले जाता हूँ।"
     bases: { "una": "एक", "a": "को; (किसी जगह) की ओर" }
+    confusables:
+      "bocadillo": { "why": "bocadillo यानी 'सैंडविच', 'बर्गर' नहीं।" }
+      "pizza": { "why": "pizza अलग पकवान है।" }
   "es-3261":
+    notes:
+      "n1": "tarta स्त्रीलिंग है इसलिए una, और helado पुल्लिंग है इसलिए un: आर्टिकल संज्ञा के लिंग पर चलता है।"
+    native: "आज केक लोगे या आइसक्रीम?"
     bases: { "una": "एक", "un": "एक" }
+    confusables:
+      "postre": { "why": "postre यानी खाने के बाद का कोई भी मीठा।" }
+      "bebida": { "why": "bebida यानी 'पीने की चीज़', 'केक' नहीं।" }
   "es-3262":
+    notes: { "n1": "यहाँ ellos ज़रूरी नहीं, क्योंकि -an से ही 'वे' पता चलता है।" }
+    native: "वे सलाद बनाते हैं।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "sopa": { "why": "sopa यानी सूप, शुरू में पीने की गरम चीज़।" }
+      "verdura": { "why": "verdura यानी सब्ज़ियाँ, आम तौर पर।" }
   "es-3263":
+    notes: { "n1": "yo वाले रूप में tener अनियमित है: tengo, teno नहीं।" }
+    native: "आज मैं सैंडविच खा रहा हूँ, लेकिन मेरे पास एक केक है।"
     bases: { "un": "एक", "una": "एक" }
+    confusables:
+      "hamburguesa": { "why": "hamburguesa यानी बर्गर, अलग चीज़ है।" }
+      "helado": { "why": "helado यानी 'आइसक्रीम', 'केक' नहीं।" }

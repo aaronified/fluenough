@@ -3,126 +3,221 @@ id: "es-hi-directions"
 kind: "layer"
 core: "es-directions"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "रास्ता बताना"
+description: "रास्ता ढूँढना: मोड़, ट्रैफ़िक लाइट, पुल, नक़्शा, उत्तर, दक्षिण और पश्चिम, बायाँ और दायाँ, पास और दूर, और मुड़ना, पार करना, सीधे जाना और पाना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0706":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मोड़; नुक्कड़"
+    notes: { "n1": "esquina यानी नुक्कड़, जहाँ दो सड़कें मिलती हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "esquina": "मोड़; नुक्कड़" }
     examples:
       "Hay una tienda en la esquina.":
-        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "नुक्कड़ पर एक दुकान है।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "esquina": "मोड़; नुक्कड़" }
       "La esquina está aquí.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "नुक्कड़ यहाँ है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "esquina": "मोड़; नुक्कड़" }
   "es-0707":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ट्रैफ़िक लाइट"
+    notes: { "n1": "semáforo यानी ट्रैफ़िक लाइट।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "semáforo": "ट्रैफ़िक लाइट" }
     examples:
       "El semáforo está lejos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ट्रैफ़िक लाइट दूर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "semáforo": "ट्रैफ़िक लाइट" }
       "El semáforo está cerca.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ट्रैफ़िक लाइट पास है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "semáforo": "ट्रैफ़िक लाइट" }
   "es-0708":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पुल"
+    notes: { "n1": "puente यानी पुल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "puente": "पुल" }
     examples:
       "El puente es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "पुल बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "puente": "पुल" }
       "Cruzamos el puente.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम पुल पार करते हैं।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "puente": "पुल" }
   "es-0709":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चौराहा; क्रॉसिंग"
+    notes: { "n1": "cruce यानी चौराहा, जहाँ सड़कें मिलती हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cruce": "चौराहा; क्रॉसिंग" }
     examples:
       "Hay un cruce aquí.":
-        bases: { "Hay": "होना (मौजूद)", "un": "एक" }
+        native: "यहाँ एक चौराहा है।"
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "cruce": "चौराहा; क्रॉसिंग" }
       "El cruce está en la calle grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "चौराहा बड़ी सड़क पर है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "cruce": "चौराहा; क्रॉसिंग"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-0710":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नक़्शा"
+    notes:
+      "n1": "mapa यानी नक़्शा। -a पर ख़त्म होता है, फिर भी पुल्लिंग है: el mapa।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mapa": "नक़्शा" }
     examples:
       "Tengo un mapa.":
-        bases: { "un": "एक" }
+        native: "मेरे पास नक़्शा है।"
+        bases: { "un": "एक", "mapa": "नक़्शा" }
       "El mapa es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "नक़्शा बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "mapa": "नक़्शा" }
   "es-0711":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "उत्तर"
+    notes: { "n1": "norte यानी उत्तर। बाक़ी दिशाएँ sur, este और oeste हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "norte": "उत्तर" }
     examples:
       "El norte está lejos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "उत्तर दूर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "norte": "उत्तर" }
       "Vivo en el norte de la ciudad.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं शहर के उत्तर में रहता हूँ।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "norte": "उत्तर", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0712":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दक्षिण"
+    notes: { "n1": "sur यानी दक्षिण।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "sur": "दक्षिण" }
     examples:
       "El sur está cerca.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "दक्षिण पास है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sur": "दक्षिण" }
       "Vivo en el sur.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं दक्षिण में रहता हूँ।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "sur": "दक्षिण" }
   "es-0713":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पश्चिम"
+    notes: { "n1": "oeste यानी पश्चिम।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "oeste": "पश्चिम" }
     examples:
       "El oeste está lejos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "पश्चिम दूर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "oeste": "पश्चिम" }
       "Vivo en el oeste.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं पश्चिम में रहता हूँ।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "oeste": "पश्चिम" }
   "es-0714":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "दायाँ; दाहिना"
+    notes:
+      "n1": "derecha यानी दाहिनी तरफ़। girar a la derecha यानी दाएँ मुड़ना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "derecha": "दायाँ; दाहिना" }
     examples:
       "El puente está a la derecha.":
+        native: "पुल दाईं तरफ़ है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
           "a": "को; (किसी जगह) की ओर"
           "la": "(स्त्रीलिंग का आर्टिकल)"
+          "derecha": "दायाँ; दाहिना"
       "Giro a la derecha.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं दाएँ मुड़ता हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "derecha": "दायाँ; दाहिना" }
   "es-0715":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बायाँ"
+    notes:
+      "n1": "izquierda यानी बाईं तरफ़। girar a la izquierda यानी बाएँ मुड़ना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "izquierda": "बायाँ" }
     examples:
       "El mercado está a la izquierda.":
+        native: "बाज़ार बाईं तरफ़ है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
           "a": "को; (किसी जगह) की ओर"
           "la": "(स्त्रीलिंग का आर्टिकल)"
+          "izquierda": "बायाँ"
       "Giramos a la izquierda.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम बाएँ मुड़ते हैं।"
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "izquierda": "बायाँ" }
+  "es-0716":
+    native: "सीधे"
+    notes: { "n1": "recto यानी सीधे, बिना मुड़े: seguir recto।" }
+    examples:
+      "Sigo recto.":
+        native: "मैं सीधे जाता हूँ।"
+        bases: { "recto": "सीधे" }
+      "Vamos recto.":
+        native: "हम सीधे जाते हैं।"
+        bases: { "recto": "सीधे" }
   "es-0717":
+    native: "पास; नज़दीक"
+    notes: { "n1": "cerca यानी पास। उलटा lejos।" }
     examples:
       "El semáforo está cerca de la esquina.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "ट्रैफ़िक लाइट नुक्कड़ के पास है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cerca": "पास; नज़दीक", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La estación está cerca.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "स्टेशन पास है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cerca": "पास; नज़दीक" }
   "es-0718":
+    native: "दूर"
+    notes: { "n1": "lejos यानी दूर। उलटा cerca।" }
     examples:
       "El puente está lejos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "पुल दूर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "lejos": "दूर" }
       "El aeropuerto está lejos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "हवाई अड्डा दूर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "lejos": "दूर" }
   "es-0719":
+    native: "के बीच"
+    notes: { "n1": "entre यानी दो चीज़ों के बीच: entre dos calles।" }
     examples:
       "El mercado está entre dos calles.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बाज़ार दो सड़कों के बीच है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "entre": "के बीच" }
       "La esquina está entre dos calles.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "नुक्कड़ दो सड़कों के बीच है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "entre": "के बीच" }
   "es-0720":
+    native: "मुड़ना"
+    notes: { "n1": "girar यानी मुड़ना। यह -ar वाली नियमित क्रिया है।" }
     examples:
       "Giro a la derecha en el cruce.":
+        native: "मैं चौराहे पर दाएँ मुड़ता हूँ।"
         bases:
+          "Giro": "मुड़ना"
           "a": "को; (किसी जगह) की ओर"
           "la": "(स्त्रीलिंग का आर्टिकल)"
           "en": "में"
           "el": "(पुल्लिंग का आर्टिकल)"
       "Giramos a la izquierda.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम बाएँ मुड़ते हैं।"
+        bases: { "Giramos": "मुड़ना", "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0721":
+    native: "पार करना"
+    notes:
+      "n1": "cruzar यानी सड़क या पुल पार करना। यह -ar वाली नियमित क्रिया है।"
     examples:
       "Cruzo la calle.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं सड़क पार करता हूँ।"
+        bases: { "Cruzo": "पार करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Cruzamos el puente.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम पुल पार करते हैं।"
+        bases: { "Cruzamos": "पार करना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0722":
+    native: "पीछे चलना; आगे बढ़ते रहना"
+    notes:
+      "n1": "seguir यानी पीछे चलना या आगे बढ़ते रहना। मूल बदलता है: sigo, sigues, sigue, siguen।"
     examples:
+      "Sigo recto.":
+        native: "मैं सीधे चलता रहता हूँ।"
+        bases: { "Sigo": "पीछे चलना; आगे बढ़ते रहना" }
       "Seguimos la calle.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम सड़क के साथ-साथ चलते हैं।"
+        bases: { "Seguimos": "पीछे चलना; आगे बढ़ते रहना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0723":
+    native: "मिलना; पा लेना"
+    notes:
+      "n1": "encontrar यानी ढूँढकर पाना। मूल बदलता है: encuentro, encuentras, encuentra, encuentran।"
     examples:
       "Encuentro el mapa.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे नक़्शा मिल जाता है।"
+        bases: { "Encuentro": "मिलना; पा लेना", "el": "(पुल्लिंग का आर्टिकल)" }
       "¿Encuentras la estación?":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "तुम्हें स्टेशन मिल रहा है?"
+        bases: { "Encuentras": "मिलना; पा लेना", "la": "(स्त्रीलिंग का आर्टिकल)" }

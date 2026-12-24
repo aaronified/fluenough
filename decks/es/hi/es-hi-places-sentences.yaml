@@ -3,21 +3,56 @@ id: "es-hi-places-sentences"
 kind: "layer"
 core: "es-places-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: शहर की जगहें"
+description: "शहर की जगहों पर छह वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0790":
+    notes: { "n1": "चीज़ कहाँ है, यह estar बताता है: está cerca, पास है।" }
+    native: "दवा की दुकान बैंक के पास है।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का (de + el)" }
+    confusables:
+      "hospital": { "why": "hospital इलाज की बड़ी जगह है।" }
+      "colegio": { "why": "colegio यानी 'स्कूल', 'दवा की दुकान' नहीं।" }
   "es-0791":
+    notes:
+      "n1": "visitar के बाद जगह सीधे आती है, बीच में कोई शब्द नहीं: visitamos el museo, हम म्यूज़ियम देखने जाते हैं।"
+    native: "हम म्यूज़ियम और कैथेड्रल देखने जाते हैं।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "teatro": { "why": "teatro यानी थिएटर, नाटक के लिए।" }
+      "iglesia": { "why": "iglesia यानी चर्च, छोटी इमारत।" }
   "es-0792":
+    notes: { "n1": "voy अनियमित ir का 'मैं' वाला रूप है: yo voy, मैं जाता हूँ।" }
+    native: "मैं अपने दोस्त के साथ फ़िल्म देखने जाता हूँ।"
     bases: { "al": "की ओर; को (a + el)", "con": "के साथ" }
+    confusables:
+      "teatro": { "why": "teatro यानी थिएटर, नाटक के लिए, फ़िल्म के लिए नहीं।" }
+      "restaurante": { "why": "restaurante यानी रेस्टोरेंट, खाने के लिए।" }
   "es-0793":
+    notes: { "n1": "a las seis घड़ी का समय है: a के साथ las, छह बजे।" }
+    native: "लाइब्रेरी छह बजे बंद होती है।"
     bases:
       "La": "(स्त्रीलिंग का आर्टिकल)"
       "a": "को; (किसी जगह) की ओर"
       "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+    confusables:
+      "abrir": { "why": "abrir यानी खोलना, cerrar का उलटा।" }
+      "entrar": { "why": "entrar यानी 'अंदर जाना', 'बंद करना' नहीं।" }
   "es-0794":
+    notes:
+      "n1": "trabajar en यानी किसी जगह काम करना: en el hospital, अस्पताल में।"
+    native: "मेरी बहन अस्पताल में काम करती है।"
     bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "farmacia": { "why": "farmacia यानी 'दवा की दुकान', 'अस्पताल' नहीं।" }
+      "colegio": { "why": "colegio यानी स्कूल, जहाँ बच्चे पढ़ते हैं।" }
   "es-0795":
+    notes:
+      "n1": "जगह कहाँ है, इसके लिए estar आता है, ser नहीं: está lejos de la playa, बीच से दूर है।"
+    native: "गाँव समुद्र के किनारे से दूर है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "cerca": { "why": "cerca यानी पास, lejos का उलटा।" }
+      "ciudad": { "why": "ciudad यानी शहर, गाँव से बड़ा।" }

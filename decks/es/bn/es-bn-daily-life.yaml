@@ -3,241 +3,554 @@ id: "es-bn-daily-life"
 kind: "layer"
 core: "es-daily-life"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "একটা দিন"
+description: "সারা দিনের শব্দ: ওঠা, হাত-মুখ ধোয়া, খাওয়া, কাজ করা, বিশ্রাম নেওয়া আর শুতে যাওয়া, সঙ্গে রোজকার কাজের -se দেওয়া ক্রিয়া আর তাদের মূলের বদল। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0899":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "রুটিন"
+    notes: { "n1": "rutina মানে রুটিন: রোজ মোটামুটি একই ক্রমে যা করা হয়।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "rutina": "রুটিন" }
     examples:
       "Mi rutina empieza a las siete.":
-        bases: { "a": "বাজা (-টায়)", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "siete": "সাত" }
+        native: "আমার রুটিন সাতটায় শুরু হয়।"
+        bases: { "rutina": "রুটিন", "a": "বাজা (-টায়)", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "siete": "সাত" }
+      "Mi rutina cambia cada día.":
+        native: "আমার রুটিন প্রতিদিন বদলায়।"
+        bases: { "rutina": "রুটিন", "cambia": "বদলানো" }
   "es-0900":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "খাট; বিছানা"
+    notes: { "n1": "cama মানে খাট, যেখানে শোয়। ir a la cama মানে শুতে যাওয়া।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cama": "খাট; বিছানা" }
     examples:
       "Me acuesto en la cama a las once.":
+        native: "আমি এগারোটায় শুতে যাই।"
         bases:
           "Me": "(আমি) নিজেকে"
           "en": "মধ্যে"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "cama": "খাট; বিছানা"
           "a": "বাজা (-টায়)"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
       "La cama de Ana es muy cómoda.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Ana": "আনা", "cómoda": "আরামদায়ক" }
+        native: "আনার খাটটা খুব আরামের।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cama": "খাট; বিছানা", "de": "-এর, -র", "Ana": "আনা", "cómoda": "আরামদায়ক" }
   "es-0902":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ঘুম; স্বপ্ন"
+    notes:
+      "n1": "el sueño মানে ঘুম, বা স্বপ্ন। tener sueño মানে ঘুম পাওয়া, আর tener el sueño ligero মানে ঘুম পাতলা হওয়া।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "sueño": "ঘুম" }
     examples:
+      "Tengo mucho sueño hoy.":
+        native: "আজ আমার খুব ঘুম পাচ্ছে।"
+        bases: { "sueño": "ঘুম" }
       "Ana tiene el sueño ligero.":
-        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আনার ঘুম পাতলা।"
+        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)", "sueño": "ঘুম", "ligero": "হালকা; পাতলা" }
   "es-0903":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "অ্যালার্ম ঘড়ি"
+    notes:
+      "n1": "despertador মানে অ্যালার্ম ঘড়ি। এসেছে despertar (জাগানো) থেকে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "despertador": "অ্যালার্ম ঘড়ি" }
     examples:
       "El despertador suena a las siete.":
-        bases: { "a": "বাজা (-টায়)", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "siete": "সাত" }
+        native: "অ্যালার্ম সাতটায় বাজে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "despertador": "অ্যালার্ম ঘড়ি"
+          "suena": "বাজা"
+          "a": "বাজা (-টায়)"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "siete": "সাত"
       "Pongo el despertador antes de dormir.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি ঘুমোনোর আগে অ্যালার্ম দিই।"
+        bases:
+          "Pongo": "লাগানো; রাখা"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "despertador": "অ্যালার্ম ঘড়ি"
+          "de": "(জোড়ার শব্দ)"
   "es-0905":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "দুপুরের ঘুম"
+    notes: { "n1": "la siesta মানে দুপুরের খাবারের পরের ঘুম, ভাতঘুম।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "siesta": "দুপুরের ঘুম" }
     examples:
       "Después de comer, duermo la siesta.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "খাওয়ার পরে আমি একটু ঘুমিয়ে নিই।"
+        bases: { "de": "(জোড়ার শব্দ)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "siesta": "দুপুরের ঘুম" }
       "En verano, Ana toma una siesta corta.":
-        bases: { "Ana": "আনা", "una": "একটা", "corta": "ছোট (লম্বায়)" }
+        native: "গরমকালে আনা দুপুরে একটু ঘুমোয়।"
+        bases: { "En": "-এ, -তে", "verano": "গরমকাল", "Ana": "আনা", "una": "একটা", "siesta": "দুপুরের ঘুম", "corta": "ছোট (লম্বায়)" }
   "es-0907":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "হোমওয়ার্ক; কাজ"
+    notes:
+      "n1": "tarea মানে কোনও কাজ বা হোমওয়ার্ক। hacer la tarea মানে হোমওয়ার্ক করা।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarea": "হোমওয়ার্ক" }
     examples:
       "Hago la tarea después de cenar.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি রাতের খাবারের পরে হোমওয়ার্ক করি।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarea": "হোমওয়ার্ক", "de": "(জোড়ার শব্দ)" }
       "La tarea de hoy es fácil.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আজকের হোমওয়ার্ক সহজ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarea": "হোমওয়ার্ক", "de": "(জোড়ার শব্দ)" }
   "es-0908":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বিশ্রাম; বিরতি"
+    notes: { "n1": "descanso মানে বিশ্রাম বা বিরতি। ক্রিয়া descansar।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "descanso": "বিশ্রাম" }
     examples:
       "Necesito un descanso.":
-        bases: { "un": "একটা" }
+        native: "আমার একটু বিরতি দরকার।"
+        bases: { "un": "একটা", "descanso": "বিরতি; বিশ্রাম" }
       "Tomo un descanso a mitad del día.":
-        bases: { "un": "একটা", "a": "বাজা (-টায়)", "del": "-এর, -র (de + el)" }
+        native: "আমি দিনের মাঝখানে একটু বিরতি নিই।"
+        bases:
+          "un": "একটা"
+          "descanso": "বিরতি; বিশ্রাম"
+          "a": "বাজা (-টায়)"
+          "mitad": "মাঝখান; অর্ধেক"
+          "del": "-এর, -র (de + el)"
   "es-0909":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বার"
+    notes:
+      "n1": "la vez মানে একবার: una vez একবার, la primera vez প্রথমবার, আর a veces মাঝে মাঝে।"
+      "seseo": "লাতিন আমেরিকার বেশির ভাগ জায়গায় z-কে 'স' বলে, তাই vez শোনায় ves-এর মতো। স্পেনে জিভ দাঁতের মাঝে রেখে বলে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vez": "বার" }
     examples:
       "Es la primera vez que visito Madrid.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "primera": "প্রথম", "que": "যে", "Madrid": "মাদ্রিদ" }
+        native: "আমি এই প্রথমবার মাদ্রিদে এলাম।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "primera": "প্রথম", "vez": "বার", "que": "যে", "visito": "ঘুরতে যাওয়া", "Madrid": "মাদ্রিদ" }
       "Una vez al día, bebo agua.":
-        bases: { "agua": "জল" }
+        native: "আমি দিনে একবার জল খাই।"
+        bases: { "Una": "এক", "vez": "বার", "al": "প্রতি", "agua": "জল" }
   "es-0910":
+    native: "দুপুর; বিকেল"
+    notes:
+      "n1": "la tarde মানে দুপুরের খাওয়া থেকে সন্ধে পর্যন্ত সময়। অন্ধকার হওয়া পর্যন্ত buenas tardes বলে।"
+      "h1": "tarde (দেরি করে)-ও একই বানান। তফাত শুধু মানেতে: la tarde মানে বিকেল।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarde": "দুপুর; বিকেল" }
     examples:
       "Por la tarde estudio inglés.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarde": "দুপুর; বিকেল", "inglés": "ইংরেজি" }
+        native: "বিকেলে আমি ইংরেজি পড়ি।"
+        bases: { "Por": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarde": "দুপুর; বিকেল", "inglés": "ইংরেজি" }
       "Hace sol toda la tarde.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarde": "দুপুর; বিকেল" }
+        native: "সারা বিকেল রোদ।"
+        bases: { "sol": "রোদ; সূর্য", "toda": "সারা; গোটা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tarde": "দুপুর; বিকেল" }
   "es-0911":
     native: "দেরি করে"
+    notes:
+      "n1": "tarde মানে দেরি করে, temprano-র উলটো। llegar tarde মানে দেরিতে পৌঁছনো।"
+      "h1": "la tarde (বিকেল)-ও একই বানান। এটা ক্রিয়া-বিশেষণ: দেরি করে।"
     examples:
       "Llego tarde al trabajo.":
-        bases: { "tarde": "দেরি করে" }
+        native: "আমি কাজে দেরি করে পৌঁছই।"
+        bases: { "tarde": "দেরি করে", "al": "-এ; -র দিকে (a + el)" }
       "Hoy me acuesto tarde.":
+        native: "আজ আমি দেরি করে শুতে যাই।"
         bases: { "me": "(আমি) নিজেকে", "tarde": "দেরি করে" }
   "es-0912":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "জিম"
+    notes: { "n1": "gimnasio মানে জিম। ir al gimnasio মানে জিমে যাওয়া।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "gimnasio": "জিম" }
     examples:
       "Voy al gimnasio tres veces a la semana.":
-        bases: { "veces": "বার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি সপ্তাহে তিনবার জিমে যাই।"
+        bases: { "al": "-এ; -র দিকে (a + el)", "gimnasio": "জিম", "veces": "বার", "a": "প্রতি", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "El gimnasio está cerca de mi casa.":
+        native: "জিমটা আমার বাড়ির কাছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "gimnasio": "জিম", "de": "(জোড়ার শব্দ)" }
   "es-0913":
+    native: "ব্যায়াম"
+    notes:
+      "n1": "ejercicio মানে ব্যায়াম। বইয়ের অনুশীলনীও ejercicio। hacer ejercicio মানে ব্যায়াম করা।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ejercicio": "ব্যায়াম" }
     examples:
       "Hago ejercicio por la mañana.":
-        bases: { "ejercicio": "ব্যায়াম", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি সকালে ব্যায়াম করি।"
+        bases: { "ejercicio": "ব্যায়াম", "por": "-এ (দিনের ভাগের সঙ্গে)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Necesito más ejercicio.":
+        native: "আমার আরও ব্যায়াম দরকার।"
         bases: { "más": "বেশি", "ejercicio": "ব্যায়াম" }
   "es-0914":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কেনাকাটা; বাজার"
+    notes:
+      "n1": "la compra মানে কেনাকাটা, বা যা কেনা হলো। hacer la compra মানে বাজার করা।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "compra": "কেনাকাটা; বাজার" }
     examples:
       "Hago la compra los sábados.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি শনিবার শনিবার বাজার করি।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "compra": "কেনাকাটা; বাজার", "los": "(প্রতি) -এ", "sábados": "শনিবার" }
       "La compra está en la bolsa.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "bolsa": "ব্যাগ" }
+        native: "বাজারটা ব্যাগে আছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "compra": "কেনাকাটা; বাজার", "en": "মধ্যে", "bolsa": "ব্যাগ" }
   "es-0915":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "হাঁটা; বেড়ানো"
+    notes:
+      "n1": "un paseo মানে ভালো লাগার জন্য বা খোলা হাওয়ায় হাঁটা। dar un paseo মানে হাঁটতে বেরোনো।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "paseo": "হাঁটা; বেড়ানো" }
     examples:
       "Doy un paseo por el parque después de cenar.":
-        bases: { "un": "একটা", "por": "দিয়ে; হয়ে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি রাতের খাবারের পরে পার্কে হাঁটতে যাই।"
+        bases:
+          "Doy": "দেওয়া"
+          "un": "একটা"
+          "paseo": "হাঁটা; বেড়ানো"
+          "por": "দিয়ে; হয়ে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "de": "(জোড়ার শব্দ)"
       "Hacemos un paseo los domingos.":
-        bases: { "un": "একটা", "domingos": "রবিবার" }
+        native: "আমরা রবিবার রবিবার বেড়াতে বেরোই।"
+        bases: { "un": "একটা", "paseo": "হাঁটা; বেড়ানো", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
   "es-0916":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পিঠের ব্যাগ; ব্যাকপ্যাক"
+    notes: { "n1": "mochila মানে পিঠের ব্যাগ, স্কুল বা ঘুরতে যাওয়ার জন্য।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mochila": "পিঠের ব্যাগ; ব্যাকপ্যাক" }
     examples:
       "Llevo la mochila al colegio.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি স্কুলে পিঠের ব্যাগ নিয়ে যাই।"
+        bases:
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "mochila": "পিঠের ব্যাগ; ব্যাকপ্যাক"
+          "al": "-এ; -র দিকে (a + el)"
+          "colegio": "স্কুল"
+      "Mi mochila es azul.":
+        native: "আমার পিঠের ব্যাগটা নীল।"
+        bases: { "mochila": "পিঠের ব্যাগ; ব্যাকপ্যাক", "azul": "নীল" }
   "es-0917":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "সোফা"
+    notes: { "n1": "el sofá মানে সোফা, বাড়িতে যেখানে বসে বা গা এলায়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "sofá": "সোফা" }
     examples:
       "Ana lee en el sofá.":
-        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আনা সোফায় বসে পড়ে।"
+        bases: { "Ana": "আনা", "en": "-এ; ওপরে", "el": "(পুংলিঙ্গের আর্টিকেল)", "sofá": "সোফা" }
       "Mi padre duerme en el sofá.":
-        bases: { "padre": "বাবা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার বাবা সোফায় ঘুমোন।"
+        bases: { "padre": "বাবা", "en": "-এ; ওপরে", "el": "(পুংলিঙ্গের আর্টিকেল)", "sofá": "সোফা" }
   "es-0918":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "রান্নাঘর"
+    notes:
+      "n1": "la cocina মানে রান্নাঘর, রান্নাও: la cocina española মানে স্প্যানিশ রান্না।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cocina": "রান্নাঘর" }
     examples:
       "Desayuno en la cocina.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি রান্নাঘরে জলখাবার খাই।"
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cocina": "রান্নাঘর" }
       "La cocina está al lado del salón.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
-  "es-0919":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Miramos la tele en el salón.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
-  "es-0920":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Mi móvil está en la mesa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mesa": "টেবিল" }
-      "Llamo a Ana por el móvil.":
-        bases: { "Ana": "আনা", "por": "-এর জন্য; কারণে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
-  "es-0921":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Ana trabaja hasta la madrugada.":
-        bases: { "Ana": "আনা", "hasta": "পর্যন্ত", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-      "Me despierto de madrugada.":
-        bases: { "Me": "(আমি) নিজেকে" }
-  "es-0923":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Uso el cepillo de dientes por la noche.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-0922":
-    examples:
-      "Me despierto a las siete.":
-        bases: { "Me": "(আমি) নিজেকে", "a": "বাজা (-টায়)", "siete": "সাত" }
-      "Nos despertamos tarde los domingos.":
-        bases: { "domingos": "রবিবার" }
-  "es-0924":
-    examples:
-      "Me levanto temprano los días de trabajo.":
-        bases: { "Me": "(আমি) নিজেকে", "días": "দিন" }
-      "Ana se levanta a las seis.":
-        bases: { "Ana": "আনা", "a": "বাজা (-টায়)" }
-  "es-0925":
-    examples:
-      "Me ducho después del gimnasio.":
-        bases: { "Me": "(আমি) নিজেকে", "del": "-এর, -র (de + el)" }
-      "Mi hermano se ducha por la noche.":
-        bases: { "hermano": "ভাই", "se": "নিজেকে", "por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-0926":
-    examples:
-      "Me lavo las manos antes de comer.":
-        bases: { "Me": "(আমি) নিজেকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
-      "Los niños se lavan la cara por la mañana.":
-        bases: { "niños": "বাচ্চা; ছেলে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-0927":
-    examples:
-      "Me visto rápido por la mañana.":
-        bases: { "Me": "(আমি) নিজেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-      "Ana se viste con ropa cómoda.":
-        bases: { "Ana": "আনা", "ropa": "জামাকাপড়", "cómoda": "আরামদায়ক" }
-  "es-0901":
-    examples:
-      "Me acuesto a las once.":
-        bases: { "Me": "(আমি) নিজেকে", "a": "বাজা (-টায়)", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
-      "Nos acostamos tarde en verano.":
-        bases: { "en": "মধ্যে" }
-  "es-0904":
-    examples:
-      "Los niños duermen en la misma cama.":
-        bases: { "niños": "বাচ্চা; ছেলে", "duermen": "ঘুমোনো", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "misma": "একই" }
-  "es-0928":
-    examples:
-      "Ana descansa en el parque.":
-        bases: { "Ana": "আনা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
-  "es-0929":
-    examples:
-      "Vuelvo a casa después del trabajo.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "del": "-এর, -র (de + el)" }
-      "Mi madre vuelve de la tienda.":
-        bases: { "madre": "মা", "de": "থেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-0906":
-    examples:
-      "Tomo un café con leche.":
-        bases: { "un": "একটা", "con": "সঙ্গে" }
-      "Ana toma el autobús al trabajo.":
-        bases: { "Ana": "আনা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
-  "es-0930":
-    examples:
-      "Espero el autobús en la calle.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-      "Ana espera a su hermana en la estación.":
-        bases: { "Ana": "আনা", "hermana": "বোন", "en": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-0931":
-    examples:
-      "Paseamos por el centro los sábados.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা" }
-      "Mi abuelo pasea al perro cada tarde.":
-        bases: { "abuelo": "দাদু; ঠাকুরদা", "perro": "কুকুর" }
-  "es-0932":
-    examples:
-      "¿Estás listo para el trabajo?":
-        bases: { "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
-      "La cena está lista a las nueve.":
+        native: "রান্নাঘরটা বসার ঘরের পাশে।"
         bases:
           "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "cocina": "রান্নাঘর"
+          "al": "-এ; -র দিকে (a + el)"
+          "lado": "পাশ; দিক"
+          "del": "-এর, -র (de + el)"
+  "es-0919":
+    native: "বসার ঘর"
+    notes:
+      "n1": "el salón মানে বসার ঘর, যেখানে বাড়ির লোক বসে টিভি দেখে।"
+      "sala": "লাতিন আমেরিকার বেশির ভাগ জায়গায় এই ঘরকে la sala বলে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "salón": "বসার ঘর" }
+    examples:
+      "Miramos la tele en el salón.":
+        native: "আমরা বসার ঘরে টিভি দেখি।"
+        bases:
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "tele": "টিভি"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "salón": "বসার ঘর"
+      "El salón es grande y luminoso.":
+        native: "বসার ঘরটা বড় আর আলোয় ভরা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "salón": "বসার ঘর", "luminoso": "আলোয় ভরা; উজ্জ্বল" }
+  "es-0920":
+    native: "মোবাইল ফোন"
+    notes:
+      "n1": "móvil মানে সঙ্গে রাখার মোবাইল ফোন।"
+      "celular": "লাতিন আমেরিকায় মোবাইলকে সাধারণত el celular বলে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "móvil": "মোবাইল ফোন" }
+    examples:
+      "Mi móvil está en la mesa.":
+        native: "আমার মোবাইলটা টেবিলে।"
+        bases: { "móvil": "মোবাইল ফোন", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mesa": "টেবিল" }
+      "Llamo a Ana por el móvil.":
+        native: "আমি আনাকে মোবাইলে ফোন করি।"
+        bases: { "a": "-কে", "Ana": "আনা", "por": "-এর জন্য; কারণে", "el": "(পুংলিঙ্গের আর্টিকেল)", "móvil": "মোবাইল ফোন" }
+  "es-0921":
+    native: "ভোররাত"
+    notes:
+      "n1": "la madrugada মানে মাঝরাতের পর থেকে ভোরের আগে পর্যন্ত সময়। de madrugada মানে সেই সময়ে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "madrugada": "ভোররাত" }
+    examples:
+      "Ana trabaja hasta la madrugada.":
+        native: "আনা ভোররাত পর্যন্ত কাজ করে।"
+        bases: { "Ana": "আনা", "hasta": "পর্যন্ত", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "madrugada": "ভোররাত" }
+      "Me despierto de madrugada.":
+        native: "ভোররাতে আমার ঘুম ভেঙে যায়।"
+        bases: { "Me": "(আমি) নিজেকে", "de": "-এ, -তে", "madrugada": "ভোররাত" }
+  "es-0923":
+    native: "ব্রাশ"
+    notes: { "n1": "el cepillo মানে ব্রাশ। el cepillo de dientes মানে টুথব্রাশ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cepillo": "ব্রাশ" }
+    examples:
+      "Uso el cepillo de dientes por la noche.":
+        native: "আমি রাতে টুথব্রাশ ব্যবহার করি।"
+        bases:
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "cepillo": "ব্রাশ"
+          "de": "-এর; জন্য"
+          "dientes": "দাঁত"
+          "por": "-এ; সময়ে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+      "El cepillo es nuevo.":
+        native: "ব্রাশটা নতুন।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cepillo": "ব্রাশ" }
+  "es-0922":
+    native: "ঘুম থেকে ওঠা"
+    notes:
+      "n1": "-se দেওয়া ক্রিয়া: সর্বনাম (me, te, se, nos, os) ক্রিয়ার আগে বসে, যেমন me llamo।"
+      "stem": "মূলের বদল: yo, tú, él/ella আর ellos-এ e হয় ie: me despierto, te despiertas, se despierta, se despiertan। nosotros আর vosotros-এ e-ই থাকে: nos despertamos, os despertáis।"
+    examples:
+      "Me despierto a las siete.":
+        native: "আমার সাতটায় ঘুম ভাঙে।"
+        bases:
+          "Me": "(আমি) নিজেকে"
+          "despierto": "ঘুম ভাঙা"
+          "a": "বাজা (-টায়)"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "siete": "সাত"
+      "Nos despertamos tarde los domingos.":
+        native: "রবিবার আমরা দেরি করে ঘুম থেকে উঠি।"
+        bases: { "Nos": "(আমরা) নিজেদের", "despertamos": "ঘুম ভাঙা", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
+  "es-0924":
+    native: "ওঠা (বিছানা থেকে)"
+    notes:
+      "n1": "levantarse মানে বিছানা বা চেয়ার থেকে ওঠা। একা levantar মানে কিছু তোলা।"
+    examples:
+      "Me levanto temprano los días de trabajo.":
+        native: "কাজের দিনে আমি তাড়াতাড়ি উঠি।"
+        bases: { "Me": "(আমি) নিজেকে", "levanto": "ওঠা", "los": "(প্রতি) -এ", "días": "দিন", "de": "(জোড়ার শব্দ)" }
+      "Ana se levanta a las seis.":
+        native: "আনা ছটায় ওঠে।"
+        bases: { "Ana": "আনা", "se": "নিজেকে", "levanta": "ওঠা", "a": "বাজা (-টায়)", "las": "(ঘড়ির সময়ের আর্টিকেল)" }
+  "es-0925":
+    native: "শাওয়ারে স্নান করা"
+    notes:
+      "n1": "নিয়মিত ক্রিয়া: me ducho, te duchas, se ducha। বিশেষ্য la ducha: শাওয়ার।"
+    examples:
+      "Me ducho después del gimnasio.":
+        native: "আমি জিমের পরে স্নান করি।"
+        bases: { "Me": "(আমি) নিজেকে", "ducho": "শাওয়ারে স্নান করা", "del": "-এর, -র (de + el)" }
+      "Mi hermano se ducha por la noche.":
+        native: "আমার ভাই রাতে স্নান করে।"
+        bases:
+          "hermano": "ভাই"
+          "se": "নিজেকে"
+          "ducha": "শাওয়ারে স্নান করা"
+          "por": "-এ; সময়ে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+  "es-0926":
+    native: "(নিজের হাত-মুখ) ধোয়া"
+    notes:
+      "n1": "lavarse মানে নিজের হাত, মুখ বা গা ধোয়া। একা lavar মানে জিনিস ধোয়া, যেমন জামাকাপড়।"
+    examples:
+      "Me lavo las manos antes de comer.":
+        native: "আমি খাওয়ার আগে হাত ধুই।"
+        bases:
+          "Me": "(আমি) নিজেকে"
+          "lavo": "(নিজের হাত-মুখ) ধোয়া"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "manos": "হাত"
+          "de": "(জোড়ার শব্দ)"
+      "Los niños se lavan la cara por la mañana.":
+        native: "বাচ্চারা সকালে মুখ ধোয়।"
+        bases:
+          "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "niños": "বাচ্চা; ছেলে"
+          "se": "নিজেদের"
+          "lavan": "(নিজের হাত-মুখ) ধোয়া"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "cara": "মুখ (চেহারা)"
+          "por": "-এ (দিনের ভাগের সঙ্গে)"
+  "es-0927":
+    native: "জামাকাপড় পরা"
+    notes:
+      "n1": "vestirse মানে নিজে জামাকাপড় পরা। একা vestir মানে কাউকে পরানো, বা কিছু পরে থাকা।"
+      "stem": "মূলের বদল: yo, tú, él/ella আর ellos-এ e হয় i: me visto, te vistes, se viste, se visten। nosotros আর vosotros-এ e-ই থাকে: nos vestimos, os vestís।"
+    examples:
+      "Me visto rápido por la mañana.":
+        native: "আমি সকালে তাড়াতাড়ি জামাকাপড় পরি।"
+        bases:
+          "Me": "(আমি) নিজেকে"
+          "visto": "জামাকাপড় পরা"
+          "por": "-এ (দিনের ভাগের সঙ্গে)"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+      "Ana se viste con ropa cómoda.":
+        native: "আনা আরামের জামাকাপড় পরে।"
+        bases: { "Ana": "আনা", "se": "নিজেকে", "viste": "জামাকাপড় পরা", "con": "সঙ্গে; দিয়ে", "ropa": "জামাকাপড়", "cómoda": "আরামদায়ক" }
+  "es-0901":
+    native: "শুতে যাওয়া; শোওয়া"
+    notes:
+      "n1": "acostarse মানে শুতে যাওয়া বা শোওয়া। একা acostar মানে কাউকে শোওয়ানো।"
+      "stem": "মূলের বদল: yo, tú, él/ella আর ellos-এ o হয় ue: me acuesto, te acuestas, se acuesta, se acuestan। nosotros আর vosotros-এ o-ই থাকে: nos acostamos, os acostáis।"
+    examples:
+      "Me acuesto a las once.":
+        native: "আমি এগারোটায় শুতে যাই।"
+        bases:
+          "Me": "(আমি) নিজেকে"
+          "acuesto": "শুতে যাওয়া; শোওয়া"
+          "a": "বাজা (-টায়)"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+      "Nos acostamos tarde en verano.":
+        native: "গরমকালে আমরা দেরি করে শুতে যাই।"
+        bases: { "Nos": "(আমরা) নিজেদের", "acostamos": "শুতে যাওয়া; শোওয়া", "en": "মধ্যে", "verano": "গরমকাল" }
+  "es-0904":
+    native: "ঘুমোনো"
+    notes:
+      "n1": "dormir মানে ঘুমোনো। dormirse মানে ঘুমিয়ে পড়া।"
+      "stem": "মূলের বদল: yo, tú, él/ella আর ellos-এ o হয় ue: duermo, duermes, duerme, duermen। nosotros আর vosotros-এ o-ই থাকে: dormimos, dormís।"
+    examples:
+      "Duermo ocho horas cada noche.":
+        native: "আমি প্রতি রাতে আট ঘণ্টা ঘুমোই।"
+        bases: { "Duermo": "ঘুমোনো", "horas": "ঘণ্টা" }
+      "Los niños duermen en la misma cama.":
+        native: "বাচ্চারা একই খাটে ঘুমোয়।"
+        bases:
+          "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "niños": "বাচ্চা; ছেলে"
+          "duermen": "ঘুমোনো"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "misma": "একই"
+  "es-0928":
+    native: "বিশ্রাম নেওয়া"
+    notes:
+      "n1": "descansar মানে বিশ্রাম নেওয়া। নিয়মিত ক্রিয়া: descanso, descansas, descansa। বিশেষ্য el descanso।"
+    examples:
+      "Descanso los fines de semana.":
+        native: "আমি উইকেন্ডে বিশ্রাম নিই।"
+        bases: { "Descanso": "বিশ্রাম নেওয়া", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "fines": "শেষ", "de": "(জোড়ার শব্দ)" }
+      "Ana descansa en el parque.":
+        native: "আনা পার্কে বিশ্রাম নেয়।"
+        bases: { "Ana": "আনা", "descansa": "বিশ্রাম নেওয়া", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-0929":
+    native: "ফেরা"
+    notes:
+      "n1": "volver মানে ফেরা। volver a-র পরে ক্রিয়ার মূল রূপ মানে আবার করা: volver a leer, আবার পড়া।"
+      "stem": "মূলের বদল: yo, tú, él/ella আর ellos-এ o হয় ue: vuelvo, vuelves, vuelve, vuelven। nosotros আর vosotros-এ o-ই থাকে: volvemos, volvéis।"
+    examples:
+      "Vuelvo a casa después del trabajo.":
+        native: "আমি কাজের পরে বাড়ি ফিরি।"
+        bases: { "Vuelvo": "ফেরা", "a": "-কে; (কোথাও) দিকে", "del": "-এর, -র (de + el)" }
+      "Mi madre vuelve de la tienda.":
+        native: "আমার মা দোকান থেকে ফেরেন।"
+        bases: { "madre": "মা", "vuelve": "ফেরা", "de": "থেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-0906":
+    native: "নেওয়া; খাওয়া (পানীয়)"
+    notes:
+      "n1": "tomar মানে কিছু খাওয়া, যেমন tomar café। গাড়ির সঙ্গে মানে তাতে যাওয়া: tomar el autobús।"
+    examples:
+      "Tomo un café con leche.":
+        native: "আমি দুধ দেওয়া কফি খাই।"
+        bases: { "Tomo": "নেওয়া; খাওয়া (পানীয়)", "un": "একটা", "con": "সঙ্গে" }
+      "Ana toma el autobús al trabajo.":
+        native: "আনা বাসে কাজে যায়।"
+        bases:
+          "Ana": "আনা"
+          "toma": "নেওয়া; ধরা (বাস)"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "autobús": "বাস"
+          "al": "-এ; -র দিকে (a + el)"
+  "es-0930":
+    native: "অপেক্ষা করা"
+    notes:
+      "n1": "esperar মানে কিছুর জন্য অপেক্ষা করা। মানুষ হলে আগে a বসে: esperar a Ana।"
+    examples:
+      "Espero el autobús en la calle.":
+        native: "আমি রাস্তায় বাসের জন্য অপেক্ষা করি।"
+        bases:
+          "Espero": "অপেক্ষা করা"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "autobús": "বাস"
+          "en": "-এ; ওপরে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+      "Ana espera a su hermana en la estación.":
+        native: "আনা স্টেশনে ওর বোনের জন্য অপেক্ষা করে।"
+        bases:
+          "Ana": "আনা"
+          "espera": "অপেক্ষা করা"
+          "a": "-কে (মানুষের আগে)"
+          "hermana": "বোন"
+          "en": "-এ, -তে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+  "es-0931":
+    native: "হাঁটতে বেরোনো; বেড়ানো"
+    notes:
+      "n1": "pasear মানে ভালো লাগার জন্য হাঁটতে বেরোনো। caminar মানে সাধারণভাবে হাঁটা।"
+    examples:
+      "Paseamos por el centro los sábados.":
+        native: "শনিবার শনিবার আমরা সেন্টারে হেঁটে বেড়াই।"
+        bases:
+          "Paseamos": "হেঁটে বেড়ানো"
+          "por": "দিয়ে; আশপাশে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "centro": "সেন্টার; মাঝের এলাকা"
+          "los": "(প্রতি) -এ"
+          "sábados": "শনিবার"
+      "Mi abuelo pasea al perro cada tarde.":
+        native: "আমার দাদু রোজ বিকেলে কুকুরকে হাঁটাতে নিয়ে যান।"
+        bases:
+          "abuelo": "দাদু; ঠাকুরদা"
+          "pasea": "হাঁটতে বেরোনো; হাঁটাতে নিয়ে যাওয়া"
+          "al": "-এ; -র দিকে (a + el)"
+          "perro": "কুকুর"
+  "es-0932":
+    native: "তৈরি"
+    notes:
+      "n1": "listo মানে তৈরি, চালাকও: es muy listo। estar listo মানে তৈরি থাকা। বদলায়: listo, lista, listos, listas।"
+    examples:
+      "¿Estás listo para el trabajo?":
+        native: "কাজের জন্য তৈরি?"
+        bases: { "listo": "তৈরি", "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "La cena está lista a las nueve.":
+        native: "রাতের খাবার নটায় তৈরি।"
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "lista": "তৈরি"
           "a": "বাজা (-টায়)"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
   "es-0933":
+    native: "তখন; তাই"
+    notes:
+      "n1": "entonces মানে তখন, এর পরে, বা তাই, ফলে। luego (পরে)-র সঙ্গে মিলিয়ে দেখুন।"
     examples:
       "Me despierto temprano y entonces desayuno.":
-        bases: { "Me": "(আমি) নিজেকে" }
+        native: "আমার তাড়াতাড়ি ঘুম ভাঙে, তারপর জলখাবার খাই।"
+        bases: { "Me": "(আমি) নিজেকে", "entonces": "তারপর" }
+      "Estoy cansado, entonces descanso.":
+        native: "আমি ক্লান্ত, তাই বিশ্রাম নিচ্ছি।"
+        bases: { "entonces": "তাই; তাহলে" }
   "es-0934":
+    notes: { "n1": "por দিয়ে দিনের কোন সময় তা বোঝায়: por la mañana, সকালে।" }
+    native: "সকালে"
     examples:
       "Estudio por la mañana.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি সকালে পড়াশোনা করি।"
+        bases: { "por": "-এ (দিনের ভাগের সঙ্গে)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Por la mañana tomo un café.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা" }
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সকালে আমি একটা কফি খাই।"
+        bases: { "Por": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা" }
+    bases: { "por": "-এ (দিনের ভাগের সঙ্গে)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0935":
+    notes: { "n1": "দিনের ভাগের সঙ্গে por বসে: por la tarde, বিকেলে।" }
+    native: "বিকেলে; দুপুরে"
     examples:
       "Trabajo por la tarde.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি বিকেলে কাজ করি।"
+        bases: { "por": "-এ (দিনের ভাগের সঙ্গে)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Por la tarde descanso en el sofá.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বিকেলে আমি সোফায় বিশ্রাম নিই।"
+        bases:
+          "Por": "-এ, -তে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "en": "-এ; ওপরে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+    bases: { "por": "-এ (দিনের ভাগের সঙ্গে)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }

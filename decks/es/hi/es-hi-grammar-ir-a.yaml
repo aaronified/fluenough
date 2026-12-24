@@ -3,9 +3,12 @@ id: "es-hi-grammar-ir-a"
 kind: "layer"
 core: "es-grammar-ir-a"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "करने वाला हूँ: ir a और क्रिया का मूल रूप"
+description: "आप क्या करने वाले हैं, यह कहने के लिए ir (जाना) का वर्तमान, फिर a, फिर क्रिया का मूल रूप: voy a comer, मैं खाने जा रहा हूँ। हर क्रिया के साथ ir के छह रूप सीखिए। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "करने वाला हूँ: ir a और क्रिया का मूल रूप"
   slot_name: "व्यक्ति"
   prompt: "{lemma} ({gloss}): {slot}"
   entries:
@@ -17,3 +20,4 @@ pattern:
     "llegar": "पहुँचना"
     "cenar": "रात का खाना खाना"
     "cocinar": "पकाना"
+  notes: "ir का वर्तमान अनियमित है: voy, vas, va, vamos, vais, van। a हमेशा रहता है, और बाद वाली क्रिया का मूल रूप नहीं बदलता।"

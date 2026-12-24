@@ -35,13 +35,15 @@ cards:
     examples:
       "Escribo en el cuaderno.":
         bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El cuaderno es azul.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1170":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Necesito un lápiz.":
         bases: { "un": "একটা" }
       "El lápiz está en la mesa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1171":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -56,7 +58,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El ordenador está en la mesa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Trabajo con el ordenador.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1174":
@@ -70,9 +72,12 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Uso el peine por la mañana.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases:
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "por": "-এ (দিনের ভাগের সঙ্গে)"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "El peine es de plástico.":
-        bases: { "de": "-এর, -র" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-1176":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -86,7 +91,7 @@ cards:
       "Me lavo las manos con jabón.":
         bases: { "Me": "(আমি) নিজেকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "con": "সঙ্গে" }
       "El jabón está en la ducha.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1178":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -107,14 +112,14 @@ cards:
       "Necesito un tenedor.":
         bases: { "un": "একটা" }
       "El tenedor está a la izquierda.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1181":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Corta el pan con el cuchillo.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "Corta": "কাটা" }
       "El cuchillo está en la mesa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1182":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -192,10 +197,24 @@ cards:
         bases: { "Me": "আমাকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Te presto mi bolígrafo.":
         bases: { "Te": "(তুমি) নিজেকে" }
+  "es-1194":
+    examples:
+      "El paquete es pesado.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+  "es-1195":
+    native: "হালকা; পাতলা"
+    bases: { "ligero": "হালকা; পাতলা" }
+    examples:
+      "Mi mochila es ligera.":
+        bases: { "ligera": "হালকা; পাতলা" }
+      "Un bolso ligero es mejor.":
+        bases: { "ligero": "হালকা; পাতলা" }
   "es-1196":
     examples:
       "La pantalla está rota.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "El reloj está roto.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1197":
     examples:
       "Es útil tener una cámara.":
@@ -223,7 +242,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La manta está en el sofá.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-4741":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:

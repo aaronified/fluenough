@@ -10,30 +10,41 @@ cards:
     examples:
       "Ana lleva una camisa roja.":
         bases: { "Ana": "एना", "una": "एक" }
+      "El semáforo es rojo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1008":
+    native: "नीला"
     examples:
       "Mi bolsa es azul.":
-        bases: { "bolsa": "बैग" }
+        bases: { "bolsa": "बैग", "azul": "नीला" }
       "El cielo es azul hoy.":
-        bases: { "cielo": "आसमान" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान", "azul": "नीला" }
   "es-1009":
     examples:
       "Ana tiene un vestido verde.":
         bases: { "Ana": "एना", "un": "एक" }
+      "Los árboles son verdes.":
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-1010":
     examples:
+      "El sol es amarillo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sol": "धूप; सूरज" }
       "La camisa amarilla es de Luis.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Luis": "लुइस" }
+  "es-1011":
+    examples:
+      "El pantalón negro es nuevo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1012":
     examples:
       "La camiseta blanca es bonita.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "El papel es blanco.":
-        bases: { "papel": "काग़ज़" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "papel": "काग़ज़" }
   "es-1013":
     examples:
       "Los zapatos grises son caros.":
-        bases: { "caros": "महँगा" }
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "caros": "महँगा" }
       "Hoy el cielo está gris.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
   "es-1014":
@@ -53,6 +64,8 @@ cards:
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "naranja": "संतरा" }
   "es-1016":
     examples:
+      "El vestido es morado.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Mi color favorito es el morado.":
         bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1027":
@@ -82,7 +95,7 @@ cards:
       "Necesito un pantalón nuevo.":
         bases: { "un": "एक" }
       "Los pantalones están en el armario.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "armario": "अलमारी" }
   "es-1024":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "falda": "स्कर्ट" }
     examples:
@@ -93,6 +106,8 @@ cards:
   "es-1018":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
+      "El vestido azul es muy bonito.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Quiero un vestido para la fiesta.":
         bases: { "un": "एक", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1020":
@@ -106,14 +121,16 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "En invierno llevo el abrigo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "El abrigo es caro.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1028":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Llevo un jersey verde.":
         bases: { "un": "एक" }
       "El jersey está en la silla.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1025":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -146,7 +163,7 @@ cards:
       "Ana lleva un sombrero.":
         bases: { "Ana": "एना", "un": "एक" }
       "En verano llevo un sombrero.":
-        bases: { "un": "एक" }
+        bases: { "En": "में", "un": "एक" }
   "es-1032":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -157,6 +174,8 @@ cards:
     examples:
       "Llevo un cinturón negro.":
         bases: { "un": "एक" }
+      "El cinturón es muy largo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1034":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -167,6 +186,8 @@ cards:
     examples:
       "Mi hermano lleva un traje para la boda.":
         bases: { "hermano": "भाई", "un": "एक", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "El traje es caro.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1036":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -175,13 +196,17 @@ cards:
   "es-1037":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
+      "El probador está al fondo.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "El probador de la tienda es grande.":
-        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1038":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "Estas botas están de moda.":
+        bases: { "de": "में" }
       "La moda cambia cada año.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cambia": "बदलना" }
   "es-1026":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -196,14 +221,20 @@ cards:
   "es-1040":
     examples:
       "Me pruebo la falda antes de comprarla.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "(जोड़ने वाला शब्द)" }
       "¿Puedo probarme esta blusa?":
         bases: { "esta": "यह" }
   "es-1041":
     examples:
       "Esta chaqueta me queda bien.":
         bases: { "me": "मुझे; मुझको" }
+      "El vestido te queda grande.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
   "es-1042":
     examples:
       "Ana lleva un vestido elegante.":
         bases: { "Ana": "एना" }
+  "es-1043":
+    examples:
+      "El pantalón es muy ancho.":
+        bases: { "El": "(पुल्लिंग का आर्टिकल)" }

@@ -3,20 +3,64 @@ id: "es-hi-help-sentences"
 kind: "layer"
 core: "es-help-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: मदद"
+description: "मदद माँगने और क्या खो गया यह बताने के सात वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0881":
+    notes:
+      "n1": "por favor बँधा हुआ टुकड़ा है, 'कृपया', यहाँ por का मतलब 'के लिए' नहीं।"
+    native: "मुझे मदद चाहिए, प्लीज़।"
     bases: { "por": "के लिए", "favor": "मेहरबानी" }
+    confusables:
+      "policia": { "why": "policía यानी पुलिस, मदद नहीं।" }
+      "emergencia": { "why": "emergencia यानी इमरजेंसी, हालत।" }
   "es-0882":
+    notes:
+      "n1": "जिसे बुलाते हैं उससे पहले llamar के साथ a आता है: llamo a la policía, मैं पुलिस को बुलाता हूँ।"
+    native: "मैं पुलिस को बुलाता हूँ।"
     bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "ambulancia": { "why": "ambulancia यानी एंबुलेंस, घायल के लिए।" }
+      "bombero": { "why": "bombero यानी 'दमकलकर्मी', 'पुलिस' नहीं।" }
   "es-0883":
+    notes:
+      "n1": "repite tú वाला आदेश है, दोस्त से; अजनबी से repita कहिए, usted वाला रूप।"
+    native: "मुझे समझ नहीं आया, दोबारा कहो, प्लीज़।"
     bases: { "por": "के लिए", "favor": "मेहरबानी" }
+    confusables:
+      "perder": { "why": "perder यानी 'खोना', 'दोहराना' नहीं।" }
+      "pedir": { "why": "pedir यानी 'माँगना', 'दोहराना' नहीं।" }
   "es-0884":
+    notes:
+      "n1": "hay का मतलब 'है' या 'हैं' है, और एक चीज़ हो या कई, यह नहीं बदलता।"
+    native: "स्टेशन के पास दुर्घटना हुई है।"
     bases: { "Hay": "होना (मौजूद)", "un": "एक", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "emergencia": { "why": "emergencia यानी इमरजेंसी, हालत है, घटना नहीं।" }
+      "urgente": { "why": "urgente यानी अर्जेंट, विशेषण, घटना नहीं।" }
   "es-0885":
+    notes:
+      "n1": "pierdo क्रिया perder से है, जिसके मूल का e बदलकर ie होता है: yo pierdo, मैं खोता हूँ।"
+    native: "मैं चाबी और पासपोर्ट खो देता हूँ।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "tarjeta": { "why": "tarjeta यानी कार्ड, जैसे बैंक का कार्ड।" }
+      "bolso": { "why": "bolso यानी बैग, जिसमें चीज़ें रखते हैं।" }
   "es-0886":
+    notes:
+      "n1": "tengo अनियमित tener का 'मैं' वाला रूप है: tengo dolor de cabeza, मेरे सिर में दर्द है।"
+    native: "मेरे सिर में दर्द है।"
     bases: { "de": "का" }
+    confusables:
+      "doler": { "why": "doler यानी दुखना, क्रिया: me duele।" }
+      "garganta": { "why": "garganta यानी गला, शरीर का दूसरा हिस्सा।" }
   "es-4609":
+    notes:
+      "n1": "tiene usted वाला रूप है, अफ़सर या क्लर्क से अदब से; दोस्त से aquí tienes कहते हैं।"
+    native: "यह लीजिए पासपोर्ट।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "tarjeta": { "why": "tarjeta यानी कार्ड, जैसे बैंक का कार्ड।" }
+      "llave": { "why": "llave यानी 'चाबी', 'काग़ज़' नहीं।" }

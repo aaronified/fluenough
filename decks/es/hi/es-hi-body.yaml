@@ -3,143 +3,239 @@ id: "es-hi-body"
 kind: "layer"
 core: "es-body"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "शरीर"
+description: "शरीर के हिस्से, क्या दुख रहा है और उसे me duele से कैसे कहें, और साँस लेना और स्ट्रेच करना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0736":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सिर"
+    notes: { "n1": "cabeza यानी सिर। Me duele la cabeza: मेरा सिर दुख रहा है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cabeza": "सिर" }
     examples:
       "Me duele la cabeza.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरा सिर दुख रहा है।"
+        bases: { "Me": "मुझे", "la": "(स्त्रीलिंग का आर्टिकल)", "cabeza": "सिर" }
       "La cabeza es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सिर बड़ा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cabeza": "सिर" }
   "es-0737":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बाँह"
+    notes: { "n1": "brazo यानी बाँह, कंधे से हाथ तक।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "brazo": "बाँह" }
     examples:
       "El brazo es fuerte.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बाँह मज़बूत है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "brazo": "बाँह" }
       "Tengo el brazo cansado.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरी बाँह थक गई है।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "brazo": "बाँह" }
   "es-0738":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "हाथ"
+    notes:
+      "n1": "mano यानी हाथ। -o पर ख़त्म होता है, फिर भी स्त्रीलिंग है: la mano। बहुवचन manos।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mano": "हाथ" }
     examples:
       "Tengo las manos sucias.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मेरे हाथ गंदे हैं।"
+        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "manos": "हाथ" }
       "La mano es pequeña.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हाथ छोटा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "mano": "हाथ" }
   "es-0739":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पैर (नीचे वाला हिस्सा)"
+    notes: { "n1": "pie यानी पैर, टख़ने से नीचे। बहुवचन pies।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pie": "पैर (नीचे वाला हिस्सा)" }
     examples:
       "El pie está cansado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "पैर थका हुआ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pie": "पैर (नीचे वाला हिस्सा)" }
       "Tengo un pie grande.":
-        bases: { "un": "एक" }
+        native: "मेरा पैर बड़ा है।"
+        bases: { "un": "एक", "pie": "पैर (नीचे वाला हिस्सा)" }
   "es-0740":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "टाँग"
+    notes: { "n1": "pierna यानी टाँग।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pierna": "टाँग" }
     examples:
       "La pierna es larga.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "टाँग लंबी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "pierna": "टाँग" }
+      "Mi pierna está cansada.":
+        native: "मेरी टाँग थक गई है।"
+        bases: { "pierna": "टाँग" }
   "es-0741":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "आँख"
+    notes: { "n1": "ojo यानी आँख। बहुवचन ojos।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ojo": "आँख" }
     examples:
       "Tengo los ojos cansados.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "मेरी आँखें थकी हुई हैं।"
+        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "ojos": "आँख" }
       "El ojo es pequeño.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "आँख छोटी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ojo": "आँख" }
   "es-0742":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कान"
+    notes: { "n1": "oreja यानी कान, बाहर वाला हिस्सा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "oreja": "कान" }
     examples:
       "La oreja es pequeña.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कान छोटा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "oreja": "कान" }
       "Tengo una oreja fría.":
-        bases: { "una": "एक" }
+        native: "मेरा एक कान ठंडा है।"
+        bases: { "una": "एक", "oreja": "कान" }
   "es-0743":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "नाक"
+    notes: { "n1": "nariz यानी नाक। बहुवचन narices।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "nariz": "नाक" }
     examples:
       "La nariz es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "नाक बड़ी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "nariz": "नाक" }
+      "Mi nariz está fría.":
+        native: "मेरी नाक ठंडी है।"
+        bases: { "nariz": "नाक" }
   "es-0744":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मुँह"
+    notes: { "n1": "boca यानी मुँह।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "boca": "मुँह" }
     examples:
       "La boca es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुँह बड़ा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "boca": "मुँह" }
       "Hablo con la boca llena.":
-        bases: { "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं भरे मुँह से बोलता हूँ।"
+        bases: { "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)", "boca": "मुँह" }
   "es-0745":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पेट"
+    notes: { "n1": "estómago यानी पेट।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "estómago": "पेट" }
     examples:
       "Me duele el estómago.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरा पेट दुख रहा है।"
+        bases: { "Me": "मुझे", "el": "(पुल्लिंग का आर्टिकल)", "estómago": "पेट" }
       "El estómago está vacío.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "पेट ख़ाली है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "estómago": "पेट" }
   "es-0746":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पीठ"
+    notes: { "n1": "espalda यानी शरीर की पीठ।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "espalda": "पीठ" }
     examples:
       "Me duele la espalda.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरी पीठ दुख रही है।"
+        bases: { "Me": "मुझे", "la": "(स्त्रीलिंग का आर्टिकल)", "espalda": "पीठ" }
       "La espalda es fuerte.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "पीठ मज़बूत है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "espalda": "पीठ" }
   "es-0747":
+    native: "उँगली"
+    notes: { "n1": "dedo यानी उँगली, हाथ की भी और पैर की भी।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "dedo": "उँगली" }
     examples:
       "Tengo un dedo sucio.":
+        native: "मेरी एक उँगली गंदी है।"
         bases: { "un": "एक", "dedo": "उँगली" }
       "El dedo es pequeño.":
         native: "उँगली छोटी है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "dedo": "उँगली" }
   "es-0748":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बाल"
+    notes: { "n1": "pelo यानी बाल, सिर के भी और शरीर के भी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pelo": "बाल" }
     examples:
       "Tengo el pelo largo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरे बाल लंबे हैं।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "pelo": "बाल" }
       "El pelo es corto.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बाल छोटे हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pelo": "बाल" }
   "es-0749":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "गरदन"
+    notes: { "n1": "cuello यानी गरदन।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cuello": "गरदन" }
     examples:
       "Me duele el cuello.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरी गरदन दुख रही है।"
+        bases: { "Me": "मुझे", "el": "(पुल्लिंग का आर्टिकल)", "cuello": "गरदन" }
       "El cuello es largo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "गरदन लंबी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cuello": "गरदन" }
   "es-0750":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दिल"
+    notes: { "n1": "corazón यानी दिल, अंग भी और भावना भी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "corazón": "दिल" }
     examples:
       "El corazón es fuerte.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "दिल मज़बूत है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "corazón": "दिल" }
+      "Mi corazón está contento.":
+        native: "मेरा दिल ख़ुश है।"
+        bases: { "corazón": "दिल" }
   "es-0751":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "गला"
+    notes: { "n1": "garganta यानी गला।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "garganta": "गला" }
     examples:
       "Me duele la garganta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरा गला दुख रहा है।"
+        bases: { "Me": "मुझे", "la": "(स्त्रीलिंग का आर्टिकल)", "garganta": "गला" }
       "Tengo la garganta seca.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरा गला सूख रहा है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "garganta": "गला" }
   "es-0752":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दाँत"
+    notes: { "n1": "diente यानी दाँत। बहुवचन dientes।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "diente": "दाँत" }
     examples:
       "Tengo un diente malo.":
-        bases: { "un": "एक" }
+        native: "मेरा एक दाँत ख़राब है।"
+        bases: { "un": "एक", "diente": "दाँत" }
       "El diente está sucio.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "दाँत गंदा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "diente": "दाँत" }
   "es-0753":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "घुटना"
+    notes: { "n1": "rodilla यानी घुटना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "rodilla": "घुटना" }
     examples:
       "Me duele la rodilla.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरा घुटना दुख रहा है।"
+        bases: { "Me": "मुझे", "la": "(स्त्रीलिंग का आर्टिकल)", "rodilla": "घुटना" }
       "La rodilla está fría.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घुटना ठंडा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "rodilla": "घुटना" }
   "es-0754":
+    native: "दुखना; दर्द होना"
+    notes:
+      "n1": "doler यानी दुखना। इसके साथ me, te, le आते हैं: me duele। मूल बदलता है: duele, duelen।"
     examples:
       "Me duele la cabeza.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरा सिर दुख रहा है।"
+        bases: { "Me": "मुझे", "duele": "दुखना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Me duelen los ojos.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "मेरी आँखें दुख रही हैं।"
+        bases: { "Me": "मुझे", "duelen": "दुखना", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-0755":
+    native: "साँस लेना"
+    notes: { "n1": "respirar यानी साँस लेना। यह -ar वाली नियमित क्रिया है।" }
     examples:
       "Respiro con la nariz.":
-        bases: { "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं नाक से साँस लेता हूँ।"
+        bases: { "Respiro": "साँस लेना", "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Respiro bien.":
+        native: "मैं ठीक से साँस ले रहा हूँ।"
+        bases: { "Respiro": "साँस लेना" }
   "es-0756":
+    native: "फैलाना; स्ट्रेच करना"
+    notes:
+      "n1": "estirar यानी शरीर का कोई हिस्सा फैलाना, स्ट्रेच करना। यह -ar वाली नियमित क्रिया है।"
     examples:
       "Estiro el brazo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बाँह फैलाता हूँ।"
+        bases: { "Estiro": "फैलाना; स्ट्रेच करना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Estiro las piernas.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं टाँगें फैलाता हूँ।"
+        bases: { "Estiro": "फैलाना; स्ट्रेच करना", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }

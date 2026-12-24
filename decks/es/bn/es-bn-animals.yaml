@@ -10,37 +10,44 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Los animales necesitan agua.":
-        bases: { "agua": "জল" }
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "agua": "জল" }
       "El animal duerme en el jardín.":
-        bases: { "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-1061":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "perro": "কুকুর" }
     examples:
       "El perro de Ana come carne.":
-        bases: { "perro": "কুকুর", "de": "-এর, -র", "Ana": "আনা" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "perro": "কুকুর", "de": "-এর, -র", "Ana": "আনা" }
       "Mi perro duerme mucho.":
         bases: { "perro": "কুকুর" }
   "es-1062":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El gato duerme en el sofá.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে" }
+      "Los gatos beben leche.":
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1063":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El pájaro canta en el árbol.":
-        bases: { "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
       "Un pájaro vuela sobre la casa.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1065":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El pez nada en el agua.":
-        bases: { "en": "মধ্যে", "agua": "জল" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "agua": "জল" }
       "Los peces viven en el mar.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1067":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
+      "El caballo corre rápido.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Ana monta a caballo los domingos.":
-        bases: { "Ana": "আনা", "domingos": "রবিবার" }
+        bases: { "Ana": "আনা", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
   "es-1069":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -51,6 +58,8 @@ cards:
   "es-1071":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
+      "El cerdo come mucho.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "La carne de cerdo es barata.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-1072":
@@ -69,31 +78,44 @@ cards:
         bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1074":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    examples:
+      "El conejo come zanahorias.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Los conejos saltan mucho.":
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1076":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
+      "El ratón come queso.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Un ratón corre por la cocina.":
         bases: { "por": "দিয়ে; হয়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1077":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El león es un animal salvaje.":
-        bases: { "un": "একটা" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
       "Los leones viven en África.":
-        bases: { "en": "মধ্যে" }
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে" }
   "es-1079":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
+      "El tigre es muy fuerte.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Un tigre duerme casi todo el día.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1080":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
+      "El elefante es muy grande.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Los elefantes beben mucha agua.":
-        bases: { "agua": "জল" }
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "agua": "জল" }
   "es-1081":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
+      "El oso come miel.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Un oso vive en el bosque.":
         bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1082":
@@ -133,7 +155,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La jirafa tiene el cuello largo.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)", "cuello": "গলা; ঘাড়" }
       "La jirafa come hojas.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1088":
@@ -147,7 +169,9 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El lobo vive en el bosque.":
-        bases: { "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+      "Los lobos aúllan de noche.":
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1090":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -159,7 +183,9 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El delfín nada en el mar.":
-        bases: { "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+      "Los delfines son muy inteligentes.":
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1092":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -180,9 +206,11 @@ cards:
       "La granja tiene vacas y cerdos.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Pasamos el día en la granja.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1064":
     examples:
+      "Los pájaros vuelan muy alto.":
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Vuelo a Lima el sábado.":
         bases: { "a": "-কে; (কোথাও) দিকে", "Lima": "লিমা" }
   "es-1066":
@@ -194,30 +222,43 @@ cards:
   "es-1068":
     examples:
       "Corro en el parque los domingos.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "domingos": "রবিবার" }
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
       "Los niños corren en la calle.":
-        bases: { "niños": "বাচ্চা; ছেলে", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases:
+          "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "niños": "বাচ্চা; ছেলে"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1075":
     examples:
       "El conejo salta en el jardín.":
-        bases: { "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
       "Saltamos al agua desde la roca.":
         bases: { "agua": "জল", "desde": "থেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1094":
     examples:
       "El perro ladra cuando llega alguien.":
-        bases: { "cuando": "যখন" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cuando": "যখন" }
       "Los perros ladran por la noche.":
-        bases: { "por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases:
+          "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "por": "-এ; সময়ে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1078":
     examples:
       "En la selva viven animales salvajes.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "En": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "Los lobos son animales salvajes.":
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1095":
     examples:
       "El perro es un animal doméstico.":
-        bases: { "un": "একটা" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
+      "Los gatos y los perros son domésticos.":
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1096":
     examples:
+      "El oso es peligroso.":
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Una serpiente puede ser peligrosa.":
         bases: { "puede": "পারা" }

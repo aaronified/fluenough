@@ -3,21 +3,55 @@ id: "es-bn-places-sentences"
 kind: "layer"
 core: "es-places-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: শহরের জায়গা"
+description: "শহরের জায়গা নিয়ে ছটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0790":
+    notes: { "n1": "জিনিস কোথায় তা estar দিয়ে বলে: está cerca, কাছে।" }
+    native: "ওষুধের দোকানটা ব্যাঙ্কের কাছে।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
+    confusables:
+      "hospital": { "why": "hospital মানে চিকিৎসার বড় জায়গা।" }
+      "colegio": { "why": "colegio মানে 'স্কুল', 'ওষুধের দোকান' নয়।" }
   "es-0791":
+    notes:
+      "n1": "visitar-এর পরে জায়গাটা সোজা বসে, মাঝে কিছু লাগে না: visitamos el museo, আমরা মিউজিয়াম দেখতে যাই।"
+    native: "আমরা মিউজিয়াম আর ক্যাথিড্রাল দেখতে যাই।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "teatro": { "why": "teatro মানে থিয়েটার, নাটকের জন্য।" }
+      "iglesia": { "why": "iglesia মানে গির্জা, আরও ছোট।" }
   "es-0792":
+    notes: { "n1": "voy অনিয়মিত ir-এর 'আমি' রূপ: yo voy, আমি যাই।" }
+    native: "আমি আমার বন্ধুর সঙ্গে সিনেমায় যাই।"
     bases: { "al": "-এ; -র দিকে (a + el)", "con": "সঙ্গে" }
+    confusables:
+      "teatro": { "why": "teatro মানে থিয়েটার, নাটকের জন্য, সিনেমার নয়।" }
+      "restaurante": { "why": "restaurante মানে রেস্তোরাঁ, খাওয়ার জন্য।" }
   "es-0793":
+    notes: { "n1": "a las seis ঘড়ির সময়: a-র সঙ্গে las, ছটায়।" }
+    native: "লাইব্রেরি ছটায় বন্ধ হয়।"
     bases:
       "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "a": "-কে; (কোথাও) দিকে"
       "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+    confusables:
+      "abrir": { "why": "abrir মানে খোলা, cerrar-এর উলটো।" }
+      "entrar": { "why": "entrar মানে 'ঢোকা', 'বন্ধ করা' নয়।" }
   "es-0794":
+    notes: { "n1": "trabajar en মানে কোথাও কাজ করা: en el hospital, হাসপাতালে।" }
+    native: "আমার বোন হাসপাতালে কাজ করে।"
     bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "farmacia": { "why": "farmacia মানে 'ওষুধের দোকান', 'হাসপাতাল' নয়।" }
+      "colegio": { "why": "colegio মানে স্কুল, যেখানে বাচ্চারা পড়ে।" }
   "es-0795":
+    notes:
+      "n1": "জায়গা কোথায় তা estar দিয়ে বলে, ser দিয়ে নয়: está lejos de la playa, সমুদ্রতীর থেকে দূরে।"
+    native: "গ্রামটা সমুদ্রতীর থেকে দূরে।"
     bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "cerca": { "why": "cerca মানে কাছে, lejos-এর উলটো।" }
+      "ciudad": { "why": "ciudad মানে শহর, গ্রামের চেয়ে বড়।" }
