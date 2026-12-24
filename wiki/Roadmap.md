@@ -266,7 +266,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2509](https://github.com/aaronified/fluenough/issues/2509) Reviewing switched on without a language leads to empty pages with no way on
 - [#2511](https://github.com/aaronified/fluenough/issues/2511) Deck search result tabs and type chips are in English in other interface languages
 - [#2512](https://github.com/aaronified/fluenough/issues/2512) Progress shows raw tag codes such as dental-retroflex and vowel-length
-- [#2513](https://github.com/aaronified/fluenough/issues/2513) Badge set names mix English and Hindi in one list
 - [#2514](https://github.com/aaronified/fluenough/issues/2514) Voice descriptions on the Voices page are in English on a translated interface
 - [#2515](https://github.com/aaronified/fluenough/issues/2515) Hindi interface: several strings are unclear or wrong
 - [#2516](https://github.com/aaronified/fluenough/issues/2516) Bengali interface: "after this" for Up next, a unit-less daily goal and an odd "Not yet"
