@@ -3,9 +3,19 @@ id: "te-bn-grammar-verbal-participle"
 kind: "layer"
 core: "te-grammar-verbal-participle"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করে, না করে: -ి (-i) আর -కుండా (-kuṇḍā)"
+description: "ক্রিয়ার -ి (-i)-রূপ দুটো কাজ জোড়ে: প্রথমটা করে, তারপর পরেরটা। -కుండా (-kuṇḍā) মানে 'না করে'। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["grammar", "unreviewed"]
 table:
   slot_name: "রূপ"
+  slots:
+    "having": "সেটা করে, তারপর পরের কাজ"
+    "without": "সেটা না করে"
 rules:
-
+  "te-rule-verbal-participle":
+    name: "-ి (-i): করে"
+    explanation: "{1} ক্রিয়ার অতীতের মূলে বসে আর বোঝায় যে একটা কাজ পরেরটার আগে হয়ে গেছে: {2} মানে 'খেয়ে আমি বাড়ি গেলাম', আর {3} মানে 'জিজ্ঞেস করে জেনে নাও'। কাল বা আদেশের বিভক্তি বসে শুধু শেষ ক্রিয়ায়।"
+  "te-rule-verbal-participle-without":
+    name: "-కుండా (-kuṇḍā): না করে"
+    explanation: "{1} ক্রিয়ার না-বাচক মূলে বসে: {2} হল 'না খেয়ে', {3} হল 'না করে' আর {4} হল 'না এসে'। {5} মানে 'ও কিছু না খেয়ে বেরিয়ে গেল'।"
