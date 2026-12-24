@@ -246,6 +246,16 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2485](https://github.com/aaronified/fluenough/issues/2485) The A1 badge asks for 48,487 cards in Japanese, and the course shows about 2,300 hours left
 - [#2486](https://github.com/aaronified/fluenough/issues/2486) Decks and Progress give very different hours left for the same course
 - [#2487](https://github.com/aaronified/fluenough/issues/2487) Word counts disagree between Today, Progress, the path milestones and Achievements
+- [#2488](https://github.com/aaronified/fluenough/issues/2488) "See on Progress" for a new badge opens a tab where everything is locked
+- [#2489](https://github.com/aaronified/fluenough/issues/2489) Badges for reading and writing letters are awarded for ordinary words
+- [#2490](https://github.com/aaronified/fluenough/issues/2490) Reading decks and topics show greyed buttons without saying how to open them
+- [#2492](https://github.com/aaronified/fluenough/issues/2492) The "Placed words" sheet is titled with a language code ("Placed words in es")
+- [#2493](https://github.com/aaronified/fluenough/issues/2493) The Profiles page still promises profiles and the PIN "in 0.6.0"
+- [#2494](https://github.com/aaronified/fluenough/issues/2494) The default profile name "You" is put into sentences and reads wrong ("Deletes You's review log")
+- [#2495](https://github.com/aaronified/fluenough/issues/2495) The leech page shows no note, fades its working buttons and hides what Undo undid
+- [#2497](https://github.com/aaronified/fluenough/issues/2497) A deck file checked as "3 cards, no problems" is added with 2 cards
+- [#2498](https://github.com/aaronified/fluenough/issues/2498) Web: "Your decks" opens with a refusal and mentions a starter package that is not on the page
+- [#2499](https://github.com/aaronified/fluenough/issues/2499) Tapping a seventh situation does nothing and gives no reason on screen
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -274,6 +284,8 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2448](https://github.com/aaronified/fluenough/issues/2448) Searching for a word opens on the Decks tab instead of the word
 - [#2477](https://github.com/aaronified/fluenough/issues/2477) The kana chart does not follow the vowel columns
 - [#2480](https://github.com/aaronified/fluenough/issues/2480) Letter cards are worded as if letters were words
+- [#2491](https://github.com/aaronified/fluenough/issues/2491) The pairs of percentages on the mastery chart are not explained
+- [#2496](https://github.com/aaronified/fluenough/issues/2496) Backups made on the same day cannot be told apart
 - [#25](https://github.com/aaronified/fluenough/issues/25) F-Droid metadata and submission
 - [#30](https://github.com/aaronified/fluenough/issues/30) Script decks: document their conventions; positional forms for Arabic-script languages
 - [#99](https://github.com/aaronified/fluenough/issues/99) Culture decks: beyond the basics (tracking)
@@ -327,8 +339,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#334](https://github.com/aaronified/fluenough/issues/334) Handwriting: tracing and drawing blind, recorded as Write
 - [#341](https://github.com/aaronified/fluenough/issues/341) Listening in context: owner decisions before building
 - [#342](https://github.com/aaronified/fluenough/issues/342) Listening in context: a context field and the validator
-- [#342](https://github.com/aaronified/fluenough/issues/342) Listening in context: a context field and the validator
-- [#343](https://github.com/aaronified/fluenough/issues/343) Listening in context: scheduling and the drill
 - [#343](https://github.com/aaronified/fluenough/issues/343) Listening in context: scheduling and the drill
 - [#344](https://github.com/aaronified/fluenough/issues/344) Listening in context: content, in phases
 - [#345](https://github.com/aaronified/fluenough/issues/345) Release signing: developer console account and registration
@@ -341,6 +351,8 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#357](https://github.com/aaronified/fluenough/issues/357) New course: Portuguese
 - [#360](https://github.com/aaronified/fluenough/issues/360) New course: Catalan
 - [#362](https://github.com/aaronified/fluenough/issues/362) New course: Swedish
+- [#362](https://github.com/aaronified/fluenough/issues/362) New course: Swedish
+- [#363](https://github.com/aaronified/fluenough/issues/363) New course: Norwegian
 - [#363](https://github.com/aaronified/fluenough/issues/363) New course: Norwegian
 - [#364](https://github.com/aaronified/fluenough/issues/364) New course: Yiddish
 - [#367](https://github.com/aaronified/fluenough/issues/367) New course: Serbian/Croatian
