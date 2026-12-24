@@ -1,0 +1,22 @@
+schema: 1
+id: "pa-bn-grammar-subjunctive"
+kind: "layer"
+core: "pa-grammar-subjunctive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রিয়া: করি, করুক"
+description: "কোর্সের প্রতিটা ক্রিয়া: করি, করুক। পাঞ্জাবিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "রূপ"
+  slots:
+    "main": "আমি করি (যেন)"
+    "tu": "তুই করিস (যেন)"
+    "oh": "ও করুক"
+    "asi": "আমরা করি (চলো)"
+    "tusi": "আপনি করুন (সম্মান দিয়ে বা অনেকে)"
+    "ohpl": "ওরা করুক"
+rules:
+  "pa-rule-subjunctive":
+    name: "করি, করুক: ইচ্ছের রূপ"
+    explanation: "ইচ্ছে, প্রস্তাব আর যা হতে পারে, তা বলতে এই রূপ লাগে। 'আমরা'-র সঙ্গে এটা প্রস্তাব, যেমন {1}।"

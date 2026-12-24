@@ -1,0 +1,22 @@
+schema: 1
+id: "pa-hi-grammar-subjunctive"
+kind: "layer"
+core: "pa-grammar-subjunctive"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "क्रियाएँ: करूँ, करे, करें"
+description: "कोर्स की हर क्रिया: करूँ, करे, करें। अभी तक पंजाबी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "रूप"
+  slots:
+    "main": "मैं करूँ"
+    "tu": "तू करे"
+    "oh": "वह करे"
+    "asi": "हम करें"
+    "tusi": "आप करें (आदर से या कई लोग)"
+    "ohpl": "वे करें"
+rules:
+  "pa-rule-subjunctive":
+    name: "करूँ, करे, करें: इच्छा वाला रूप"
+    explanation: "यह रूप इच्छा, सुझाव और जो हो सकता है, उसके लिए आता है। 'हम' के साथ यह सुझाव होता है, जैसे {1}।"

@@ -1,0 +1,20 @@
+schema: 1
+id: "pa-hi-grammar-habitual-past"
+kind: "layer"
+core: "pa-grammar-habitual-past"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "क्रियाएँ: करता था"
+description: "कोर्स की हर क्रिया: करता था। अभी तक पंजाबी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "रूप"
+  slots:
+    "m-sg": "करता था: एक पुरुष या पुल्लिंग चीज़"
+    "f-sg": "करती थी: एक स्त्री या स्त्रीलिंग चीज़"
+    "m-pl": "करते थे: पुरुष या मिला-जुला समूह"
+    "f-pl": "करती थीं: स्त्रियाँ या स्त्रीलिंग चीज़ें"
+rules:
+  "pa-rule-habitual-past":
+    name: "करता था: -ਦਾ (-dā) और ਸੀ (sī)"
+    explanation: "जो पहले हुआ करता था, उसके लिए क्रिया का आदत वाला रूप, फिर एक के लिए {1} या एक से ज़्यादा के लिए {2}।"
