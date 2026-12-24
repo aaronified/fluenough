@@ -591,6 +591,8 @@ void main() {
 
       testWidgets('Cancel, before or after the first decks, keeps whole decks; a '
           'failure says why and Try again resumes', (tester) async {
+        // The index says the course has levels to find, so they are offered.
+        remote.index = withUnits(indexFor(remote.files));
         final state = await start(tester);
         final l10n = l10nOf(tester);
         final downloads = state.deckDownloads!;

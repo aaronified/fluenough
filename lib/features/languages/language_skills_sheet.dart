@@ -537,12 +537,23 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       state: _state,
       code: _code,
       name: _name,
-      built: _state.builtLevelOf(_code),
+      built: _builtLevel,
       skills: _skills,
       shape: _shape,
     );
     if (mounted) setState(() {});
   }
+
+  /// How many levels of the course are written to their end, from the same
+  /// course the sheet's level bars are drawn from.
+  int get _builtLevel =>
+      _view.course
+          ?.progressFor(
+            _state.settings.spokenLanguages,
+            native: _state.courseNative(_code),
+          )
+          ?.builtLevel ??
+      0;
 
   Future<void> _delete() async {
     final l10n = AppLocalizations.of(context)!;
@@ -755,7 +766,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                     !_locked &&
                     !_view.language.isNotation) ...<Widget>[
                   // Below A1 no placement is offered (owner, 2026-11-05).
-                  if (_state.builtLevelOf(_code) >= builtA1) _levelRow(context),
+                  if (_builtLevel >= builtA1) _levelRow(context),
                   _placedRow(context),
                   ?_nativeRow(context),
                 ],
