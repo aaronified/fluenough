@@ -1,0 +1,21 @@
+schema: 1
+id: "kn-bn-grammar-nouns"
+kind: "layer"
+core: "kn-grammar-nouns"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বিশেষ্য: বহুবচন আর কারক"
+description: "বহুবচন, আর 'এ', 'কে', 'থেকে' আর 'র'-এর বিভক্তি, যেগুলো প্রায়ই y বা -ಇನ- (-ina-) দিয়ে জোড়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "বিশেষ্যের বিভক্তি"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "mane": "বাড়ি"
+    "pustaka": "বই"
+    "angadi": "দোকান"
+    "koone": "ঘর"
+    "bassu": "বাস"
+    "uuru": "শহর"
+  notes: "-ಗಳು (-gaḷu) দিয়ে বহুবচন হয়। -e বা -i দিয়ে শেষ বিশেষ্যে বিভক্তি জোড়ে y দিয়ে: ಮನೆಯಲ್ಲಿ (maneyalli)। -a দিয়ে শেষ হলে তার আগে -ದ- (-da-) বসে, আর 'কে, তে'-র জন্য -ಕ್ಕೆ (-kke): ಪುಸ್ತಕದಲ್ಲಿ (pustakadalli), ಪುಸ್ತಕಕ್ಕೆ (pustakakke)। -u দিয়ে শেষ অনেক বিশেষ্যে -ಇನ- (-ina-) বসে: ಊರಿನಲ್ಲಿ (ūrinalli)। যেখানে দুটো রূপ দেওয়া, দ্বিতীয়টা রোজকার মুখের কথা।"

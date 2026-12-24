@@ -1,0 +1,20 @@
+schema: 1
+id: "kn-hi-grammar-indefinites"
+kind: "layer"
+core: "kn-grammar-indefinites"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "कोई, कुछ, कहीं और उनके उलटे"
+description: "कोई, कुछ, कहीं, और उनके उलटे: कोई नहीं, कुछ नहीं, कहीं नहीं, सब सवाल के शब्दों से बने। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "अनिश्चित शब्द"
+  slot_name: "मतलब"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "yaaru": "कौन"
+    "enu": "क्या"
+    "elli": "कहाँ"
+    "yavaaga": "कब"
+    "yavudu": "कौन-सा"
+  notes: "सवाल के शब्द में ಓ (ō) जोड़ने से 'कोई' वाला अर्थ बनता है: ಯಾರೋ (yārō), कोई, और ಏನೋ (ēnō), कुछ। 'नहीं' वाले अर्थ के लिए ಊ (ū) और ಇಲ್ಲ (illa): ಯಾರೂ ಇಲ್ಲ (yārū illa), कोई नहीं, और ಏನೂ ಇಲ್ಲ (ēnū illa), कुछ नहीं।"

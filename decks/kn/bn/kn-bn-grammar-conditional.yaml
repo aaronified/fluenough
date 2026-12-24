@@ -1,0 +1,24 @@
+schema: 1
+id: "kn-bn-grammar-conditional"
+kind: "layer"
+core: "kn-grammar-conditional"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "শর্ত: বৃষ্টি হলে"
+description: "কেউ কিছু করলে তবে: 'যদি'-র অংশ, ক্রিয়া আর 'যদি'-র বিভক্তি সমেত, যা হতে পারে তার জন্য। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "শর্তের রূপ"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "maadu": "করা"
+    "hoogu": "যাওয়া"
+    "baru": "আসা"
+    "noodu": "দেখা"
+    "tinnu": "খাওয়া"
+    "kudi": "পান করা; খাওয়া (জল, চা)"
+    "bare": "লেখা"
+    "oodu": "পড়া"
+    "kodu": "দেওয়া"
+  notes: "শর্তের অংশে ক্রিয়ার অতীত রূপে 'যদি'-র বিভক্তি বসে: ಬಂದರೆ (bandare), এলে; ಮಾಡಿದರೆ (māḍidare), করলে। না বোঝাতে ক্রিয়ার না-বাচক অতীত আর ಇದ್ದರೆ (iddare): ಬರದಿದ್ದರೆ (baradiddare), না এলে। মূল বাক্য পরে আসে, যেমন ಮಳೆ ಬಂದರೆ ಛತ್ರಿ ಬೇಕು (maḷe bandare chatri bēku): বৃষ্টি হলে ছাতা লাগবে।"

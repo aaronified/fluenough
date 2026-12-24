@@ -1,0 +1,24 @@
+schema: 1
+id: "kn-bn-grammar-concessive"
+kind: "layer"
+core: "kn-grammar-concessive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "তবুও: 'হলেও', 'তা সত্ত্বেও'"
+description: "একটা কিছু হলেও আরেকটা হয়: বৃষ্টি হলেও আমরা যাই। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "'হলেও'-র রূপ"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "maadu": "করা"
+    "hoogu": "যাওয়া"
+    "baru": "আসা"
+    "noodu": "দেখা"
+    "tinnu": "খাওয়া"
+    "kudi": "পান করা; খাওয়া (জল, চা)"
+    "bare": "লেখা"
+    "oodu": "পড়া"
+    "kodu": "দেওয়া"
+  notes: "'হলেও' বোঝাতে ক্রিয়ার অতীত রূপে ರೂ (rū) বসে: ಮಳೆ ಬಂದರೂ (maḷe bandarū), বৃষ্টি হলেও। তারপর আসে মূল বাক্য: ಮಳೆ ಬಂದರೂ ನಾವು ಹೋದೆವು (maḷe bandarū nāvu hōdevu), বৃষ্টি হলেও আমরা গেলাম। ಆದರೂ (ādarū) মানে 'কিন্তু' বা 'তবুও'।"

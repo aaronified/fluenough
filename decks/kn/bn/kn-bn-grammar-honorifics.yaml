@@ -1,0 +1,24 @@
+schema: 1
+id: "kn-bn-grammar-honorifics"
+kind: "layer"
+core: "kn-grammar-honorifics"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সম্মান: বড়দের সঙ্গে ভদ্রভাবে কথা বলা"
+description: "বড়দের, অচেনা লোক বা বন্ধুর সঙ্গে কথা বলা: সম্মানের আদেশ, সম্মানের 'আপনি', আর শ্রদ্ধা দেখানোর শব্দ। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "সম্মান"
+  slot_name: "কাকে"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "maadu": "করা"
+    "hoogu": "যাওয়া"
+    "baru": "আসা"
+    "noodu": "দেখা"
+    "tinnu": "খাওয়া"
+    "kudi": "পান করা; খাওয়া (জল, চা)"
+    "oodu": "পড়া"
+    "kodu": "দেওয়া"
+    "kooru": "বসা"
+  notes: "বন্ধু বা বাচ্চাকে সোজা আদেশ: ಬಾ (bā), এসো। বড়দের, অচেনা লোককে বা কয়েকজনকে সম্মানের রূপ: ಬನ್ನಿ (banni), আসুন, আর 'আপনি'-র জন্য ನೀವು (nīvu)। ದಯವಿಟ್ಟು (dayaviṭṭu) (দয়া করে) আর ಸ್ವಾಮಿ (svāmi) (মশাই, স্যার)-ও শ্রদ্ধা দেখায়।"
