@@ -3,7 +3,19 @@ id: "kn-bn-grammar-comparison"
 kind: "layer"
 core: "kn-grammar-comparison"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "তুলনা: চেয়ে বড়, সবচেয়ে বড়"
+description: "দুটো জিনিসের তুলনা: এটা ওটার চেয়ে বড়, আর সবচেয়ে বড়। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "তুলনা"
+  slot_name: "মাত্রা"
   prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "dodda": "বড়"
+    "chikka": "ছোট"
+    "dubari": "দামি"
+    "agga": "সস্তা"
+    "tampu": "ঠান্ডা"
+    "bisi": "গরম"
+  notes: "তুলনা করতে বিশেষণের আগে ಇದಕ್ಕಿಂತ (idakkinta, এটার চেয়ে) বসান, যেমন ಇದಕ್ಕಿಂತ ದೊಡ್ಡದು (idakkinta doḍḍadu), এটার চেয়ে বড়; দুটো জিনিস হলে ಇದು ಅದಕ್ಕಿಂತ ದೊಡ್ಡದು (idu adakkinta doḍḍadu), এটা ওটার চেয়ে বড়। 'সবচেয়ে' বলতে বিশেষণের আগে ಎಲ್ಲಕ್ಕಿಂತ (ellakkinta, সবচেয়ে): ಎಲ್ಲಕ್ಕಿಂತ ದೊಡ್ಡ (ellakkinta doḍḍa), সবচেয়ে বড়। ತುಂಬಾ (tumbā) মানে শুধু 'খুব'।"

@@ -3,8 +3,18 @@ id: "kn-hi-grammar-ordinals"
 kind: "layer"
 core: "kn-grammar-ordinals"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "क्रम: पहला, दूसरा"
+description: "पहला, दूसरा और तीसरा: संज्ञा से पहले का रूप, और बोलचाल का छोटा रूप। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "क्रम बताने वाली संख्याएँ"
   slot_name: "रूप"
   prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "ondu": "एक: पहला"
+    "eradu": "दो: दूसरा"
+    "mooru": "तीन: तीसरा"
+    "naalku": "चार: चौथा"
+    "aidu": "पाँच: पाँचवाँ"
+  notes: "संज्ञा से पहले क्रम वाली संख्या ಅ (a) पर ख़त्म होती है, जैसे ಎರಡನೆಯ ದಿನ (eraḍaneya dina), दूसरा दिन। बोलचाल में छोटी होकर ನೇ (nē) हो जाती है, जैसे ಎರಡನೇ ದಿನ (eraḍanē dina)। 'पहला' ಒಂದು (ondu) से नहीं बनता: वह ಮೊದಲನೆಯ (modalaneya) है, ಮೊದಲು (modalu) (पहले) से।"

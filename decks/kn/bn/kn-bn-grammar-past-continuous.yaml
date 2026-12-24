@@ -3,12 +3,17 @@ id: "kn-bn-grammar-past-continuous"
 kind: "layer"
 core: "kn-grammar-past-continuous"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ঘটমান অতীত: আমি করছিলাম"
+description: "আমি করছিলাম, ও যাচ্ছিল: অতীতে কোনও সময়ে যা চলছিল, পুরুষ আর বচন অনুযায়ী। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "ঘটমান অতীত"
   slot_name: "পুরুষ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
     "maadu": "করা"
     "hoogu": "যাওয়া"
     "baru": "আসা"
+    "noodu": "দেখা"
+  notes: "এই রূপ তৈরি হয় ক্রিয়ার মূল থেকে, যেমন ಮಾಡುತ್ತಿದ್ದೆ (māḍuttidde), আমি করছিলাম। জিনিসের (ಅದು (adu)) বেলায় ಮಾಡುತ್ತಿತ್ತು (māḍuttittu), ওটা করছিল। ಬಾ (bā) (আসা)-য় ಬರು (baru)-এর মূল বসে: ಬರುತ್ತಿದ್ದೆ (baruttidde), আমি আসছিলাম।"

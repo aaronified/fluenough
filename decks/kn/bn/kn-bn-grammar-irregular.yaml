@@ -3,12 +3,19 @@ id: "kn-bn-grammar-irregular"
 kind: "layer"
 core: "kn-grammar-irregular"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অনিয়মিত ক্রিয়া"
+description: "চেনা কিছু ক্রিয়া, অতীতে যাদের মূল বদলায়। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "অনিয়মিত ক্রিয়া"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
     "baru": "আসা"
     "hoogu": "যাওয়া"
     "tinnu": "খাওয়া"
+    "kodu": "দেওয়া"
+    "tegedukollu": "নেওয়া"
+    "idu": "রাখা"
+  notes: "অতীতে এদের মূল বদলায়: ಬರು (আসা) থেকে ಬಂದೆ (bande), কিন্তু ಬರುತ್ತೇನೆ (baruttēne) আর ಬನ್ನಿ (banni); ಕೊಡು (দেওয়া) থেকে ಕೊಟ್ಟೆ (koṭṭe)। যেখানে দুটো রূপ দেওয়া, দ্বিতীয়টা রোজকার মুখের।"
