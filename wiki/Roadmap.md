@@ -151,7 +151,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 
 ## Approved, not scheduled
 
-- [#2388](https://github.com/aaronified/fluenough/issues/2388) Culture, proverb, multi-word verb and professional decks switch off the very skills they were meant to ask
 - [#2389](https://github.com/aaronified/fluenough/issues/2389) "Which is it in {language}?" prints the answer as the question
 - [#2390](https://github.com/aaronified/fluenough/issues/2390) Learn on a unit page only shows the cards and records nothing
 - [#2391](https://github.com/aaronified/fluenough/issues/2391) Two options have the same meaning and only one of them is accepted
@@ -241,7 +240,6 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2479](https://github.com/aaronified/fluenough/issues/2479) Example sentences lose their romaji or pinyin after the answer
 - [#2481](https://github.com/aaronified/fluenough/issues/2481) "It also means" repeats the meaning already on the card
 - [#2482](https://github.com/aaronified/fluenough/issues/2482) Web: the dictionary popup only repeats the meaning and does not say dictionaries are unavailable
-- [#2483](https://github.com/aaronified/fluenough/issues/2483) Hiragana says "Learn these before anything else" but is unit 8 on the Japanese path
 - [#2484](https://github.com/aaronified/fluenough/issues/2484) Poems lose their line breaks
 - [#2485](https://github.com/aaronified/fluenough/issues/2485) The A1 badge asks for 48,487 cards in Japanese, and the course shows about 2,300 hours left
 - [#2486](https://github.com/aaronified/fluenough/issues/2486) Decks and Progress give very different hours left for the same course
