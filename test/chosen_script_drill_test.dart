@@ -46,7 +46,7 @@ cards:
     native: "my"
     reading: "mērī"
     bases:
-      - { word: "मेरी", base: "मेरा", reading: "mērā" }
+      - { word: "मेरी", base: "मेरा", reading: "mērā", meaning: "my" }
 ''',
 };
 

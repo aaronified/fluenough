@@ -968,9 +968,12 @@ void main() {
 
           await openMenu(tester);
           await tester.tap(items.last);
-          // Not settled: the page waits for the list of languages.
+          // Not settled: the page waits for the list of languages. The menu
+          // closes in the first frame and opens the page after it, which is
+          // laid out offstage (for heroes) in the second.
           await tester.pump();
           await tester.pump(const Duration(seconds: 1));
+          await tester.pump();
           expect(find.byType(LanguagesPage), findsOneWidget);
         }
 

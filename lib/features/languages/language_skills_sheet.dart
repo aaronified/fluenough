@@ -897,33 +897,38 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
           decoration: BoxDecoration(
             border: Border(top: BorderSide(color: scheme.outlineVariant)),
           ),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 12),
-            child: Row(
-              children: <Widget>[
-                if (!_isDraft && (hasDecks || _skills.anyLearn))
-                  LabelledIconButton(
-                    label: l10n.languagesDeleteData,
-                    hint: l10n.hintDelete,
-                    onPressed: _delete,
-                    icon: Icon(Icons.delete_outline, color: scheme.error),
-                  ),
-                Expanded(
-                  child: FilledButton(
-                    onPressed: checks
-                        ? _runChecks
-                        : widget.draft
-                        ? (_skills.isAllLeave ? null : _commit)
-                        : widget.onSet != null
-                        ? _commit
-                        : () => Navigator.of(context).pop(),
-                    child: Text(
-                      _buttonLabel(l10n),
-                      textAlign: TextAlign.center,
+          // Clear of the phone's navigation bar, which the sheet is drawn
+          // under.
+          child: SafeArea(
+            top: false,
+            child: Padding(
+              padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 12),
+              child: Row(
+                children: <Widget>[
+                  if (!_isDraft && (hasDecks || _skills.anyLearn))
+                    LabelledIconButton(
+                      label: l10n.languagesDeleteData,
+                      hint: l10n.hintDelete,
+                      onPressed: _delete,
+                      icon: Icon(Icons.delete_outline, color: scheme.error),
+                    ),
+                  Expanded(
+                    child: FilledButton(
+                      onPressed: checks
+                          ? _runChecks
+                          : widget.draft
+                          ? (_skills.isAllLeave ? null : _commit)
+                          : widget.onSet != null
+                          ? _commit
+                          : () => Navigator.of(context).pop(),
+                      child: Text(
+                        _buttonLabel(l10n),
+                        textAlign: TextAlign.center,
+                      ),
                     ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         ),

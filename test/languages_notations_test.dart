@@ -461,11 +461,23 @@ void main() {
         ),
       );
       expect(row('ipa'), findsOneWidget);
-      expect(row('qbe'), findsOneWidget);
       expect(
         find.text(l10n(tester).languagesSectionLearning(2)),
         findsOneWidget,
       );
+      // The list builds only the rows near the screen (#2434), and at large
+      // text the second is further down.
+      await tester.scrollUntilVisible(
+        row('qbe'),
+        200,
+        scrollable: find
+            .descendant(
+              of: find.byType(OnboardingLanguages),
+              matching: find.byType(Scrollable),
+            )
+            .first,
+      );
+      expect(row('qbe'), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
   });

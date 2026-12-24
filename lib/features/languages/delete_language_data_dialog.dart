@@ -125,6 +125,10 @@ class _DeleteLanguageDataDialogState extends State<DeleteLanguageDataDialog> {
     return AlertDialog(
       // Everything but the box scrolls, the title too, so that the box and
       // what is missing stay in view with the keyboard up (#2518).
+      // Narrower margins than a dialog's own make room for them on a small
+      // phone at large text, where the hint wraps and the buttons stack.
+      insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
+      contentPadding: const EdgeInsets.fromLTRB(24, 16, 24, 12),
       content: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
