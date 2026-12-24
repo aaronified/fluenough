@@ -415,6 +415,40 @@ void main() {
       });
     }
 
+    testWidgets('an earned skill badge says what was done, not how', (
+      tester,
+    ) async {
+      final day = DateTime.utc(2026, 10, 14, 12);
+      await _pumpSheet(
+        tester,
+        BadgeSheet(
+          view: BadgeView(
+            earned(
+              AchievementDef.skillStart(const SkillKey(SkillKind.hear)),
+              day,
+              need: 10,
+            ),
+            BadgeShown.earned,
+          ),
+          language: hindustani,
+          cards: const <BadgeCardRow>[],
+        ),
+      );
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.achvDoneHearStart), findsOneWidget);
+      expect(find.text(l10n.achvHowHearStart), findsNothing);
+      for (final kind in SkillKind.values) {
+        final skill = SkillKey(kind, kind.isScript ? 'devanagari' : null);
+        for (final def in <AchievementDef>[
+          AchievementDef.skillStart(skill),
+          AchievementDef.skillStart(skill, countsWords: true),
+          AchievementDef.skillMaster(skill),
+        ]) {
+          expect(def.done(l10n, cards: 10), isNot(def.how(l10n)));
+        }
+      }
+    });
+
     testWidgets('a word count in progress shows a bar and waits for a break', (
       tester,
     ) async {

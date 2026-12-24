@@ -1486,7 +1486,8 @@ class _SuggestSheetState extends State<SuggestSheet> {
       _rightKeys(result).toList()..sort(),
       _whyAlone(l10n),
       for (final edit in _added)
-        if (_addResult(l10n, edit) == null)
+        if (_addResult(l10n, edit) == null &&
+            edit.all.any((c) => c.text.trim().isNotEmpty))
           <String>[for (final c in edit.all) c.text.trim()],
     ]);
   }

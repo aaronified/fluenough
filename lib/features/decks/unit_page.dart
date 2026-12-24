@@ -315,10 +315,7 @@ class _UnitPageState extends State<UnitPage> {
               UnitTopicChips(language: language.code, decks: decks),
               UnitCultureCard(language: language.code, decks: decks),
               const SizedBox(height: 20),
-              _Tiles(
-                content: content,
-                counts: unitCounts(state, content),
-              ),
+              _Tiles(content: content, counts: unitCounts(state, content)),
               if (content.phrasebook.isNotEmpty) ...<Widget>[
                 const SizedBox(height: 24),
                 _SectionHeading(title: l10n.unitSectionPhrasebook(++section)),
