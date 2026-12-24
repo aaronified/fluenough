@@ -3,6 +3,7 @@
 // are boxes' stand-in until the font is downloaded and the script's family
 // after, and a failed sound test never stops the font check.
 
+import 'dart:async' show unawaited;
 import 'dart:convert';
 import 'dart:typed_data';
 
@@ -10,6 +11,7 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_downloads.dart';
 import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/script_fonts.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/decks/deck_index.dart';
@@ -371,16 +373,21 @@ void main() {
       );
       addTearDown(s.dispose);
       usePhone(tester);
-      await pumpScreen(
-        tester,
-        Scaffold(
-          body: LanguageSkillsSheet(
-            view: LanguageView(tokLanguage(), course()),
-            draft: true,
+      await pumpScreen(tester, const Scaffold(), state: s);
+      // On a page of its own, as adding the language closes the sheet.
+      unawaited(
+        Navigator.of(tester.element(find.byType(Scaffold))).push(
+          MaterialPageRoute<bool>(
+            builder: (_) => Scaffold(
+              body: LanguageSkillsSheet(
+                view: LanguageView(tokLanguage(), course()),
+                draft: true,
+              ),
+            ),
           ),
         ),
-        state: s,
       );
+      await tester.pumpAndSettle();
       return s;
     }
 
@@ -401,10 +408,14 @@ void main() {
         'on: no sound test is owed', (tester) async {
       await pumpDraft(tester);
       final l10n = l10nOf(tester);
-      // Leave, Learn, Hear: at each, Add is offered and no test is owed.
+      // Its script is looked at below, so it is off here. Spoken at Learn, then
+      // at Hear: Add is offered and no test is owed.
+      for (var i = 0; i < 3; i++) {
+        await tap(tester, 'skill-script:sitelen_pona');
+      }
       for (var i = 0; i < 2; i++) {
-        await tap(tester, 'skill-spoken');
-        expect(find.text(l10n.languagesCheck), findsNothing);
+        if (i > 0) await tap(tester, 'skill-spoken');
+        expect(find.text(l10n.languagesTestSoundAdd), findsNothing);
         expect(add(l10n), findsOneWidget);
         expect(tester.widget<FilledButton>(add(l10n)).onPressed, isNotNull);
       }
@@ -414,23 +425,22 @@ void main() {
       'dismissing the font check with Later does not block adding the '
       'language',
       (tester) async {
-        await pumpDraft(tester);
+        final state = await pumpDraft(tester);
         final l10n = l10nOf(tester);
-        // Cycle the sitelen pona pill until it is Learn: Check appears.
-        for (var i = 0; i < 4; i++) {
-          if (find.text(l10n.languagesCheck).evaluate().isNotEmpty) break;
-          await tap(tester, 'skill-script:sitelen_pona');
-        }
-        expect(find.text(l10n.languagesCheck), findsOneWidget);
-        await tester.tap(find.text(l10n.languagesCheck));
+        // No sound test is owed, so the button names the letters alone.
+        // The sitelen pona pill starts at Learn: its letters are checked.
+        expect(find.text(l10n.languagesCheckScriptAdd), findsOneWidget);
+        await tester.tap(find.text(l10n.languagesCheckScriptAdd));
         await tester.pumpAndSettle();
         expect(find.text(l10n.fontCheckLater), findsOneWidget);
         await tester.tap(find.text(l10n.fontCheckLater));
         await tester.pumpAndSettle();
-        // Skipped, not owed: the button is Add again, and enabled.
-        expect(find.text(l10n.languagesCheck), findsNothing);
-        expect(add(l10n), findsOneWidget);
-        expect(tester.widget<FilledButton>(add(l10n)).onPressed, isNotNull);
+        // Skipped, not owed: the language is added all the same.
+        expect(find.byType(LanguageSkillsSheet), findsNothing);
+        expect(
+          state.skillsOf(tokLanguage()).scriptLevelOf('sitelen_pona'),
+          ScriptLevel.learn,
+        );
       },
     );
   });

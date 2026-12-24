@@ -360,9 +360,10 @@ void main() {
       );
       await tester.pumpAndSettle();
       await tapKey(tester, 'add-ipa');
-      // Leave, Learn, Hear: two taps on the Spoken pill reach Hear.
+      // It starts at Learn: Hear is one tap on, and the script goes to Leave.
       await tapKey(tester, 'skill-spoken');
-      await tapKey(tester, 'skill-spoken');
+      await tapKey(tester, 'skill-script:ipa');
+      await tapKey(tester, 'skill-script:ipa');
       await tester.tap(find.text(l10n(tester).languagesAddLanguage('IPA')));
       await tester.pumpAndSettle();
       expect(state.skillsOf(language('ipa')).spokenLevel, SpokenLevel.hear);
@@ -384,8 +385,7 @@ void main() {
       );
       await tester.pumpAndSettle();
       await tapKey(tester, 'add-qbe');
-      // Leave, Learn, Read, Read and Write: three taps on the script pill.
-      await tapKey(tester, 'skill-script:braille');
+      // From Learn: Read, then Read and Write.
       await tapKey(tester, 'skill-script:braille');
       await tapKey(tester, 'skill-script:braille');
       await tester.tap(
@@ -404,8 +404,6 @@ void main() {
   group('the first launch shares the list', () {
     testWidgets('the IPA and braille are offered, and a pick goes straight '
         'to the skills sheet', (tester) async {
-      expect(asksWhichScripts(language('ipa')), isFalse);
-      expect(asksWhichScripts(language('qbe')), isFalse);
       usePhone(tester, textScale: 1.4);
       await pumpScreen(
         tester,

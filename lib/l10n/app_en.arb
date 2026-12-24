@@ -6139,16 +6139,6 @@
       }
     }
   },
-  "knownReadsScript": "Do you read the {script} script?",
-  "@knownReadsScript": {
-    "description": "The sheet's question in Languages you know (#462, #490, #551) for a language written in one script, with no question of its own in that script yet: an English fallback. {script} is the script's own name, scriptName, never the language's: Eastern Nagari for Bengali and Assamese. Reviewing a course needs both its scripts read.",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Eastern Nagari"
-      }
-    }
-  },
   "spokenTitle": "Languages you know",
   "@spokenTitle": {
     "description": "Title of the screen opened from Settings where the learner picks and ranks the languages they know, and says whether they read each one's script (#462). The first launch asks the same question as onboardingSpokenTitle. Was “Languages you speak”."
@@ -6156,20 +6146,6 @@
   "spokenBody": "They decide your daily facts and which decks you can review.",
   "@spokenBody": {
     "description": "Under the title of the Languages you know screen opened from Settings: what the answer changes."
-  },
-  "spokenOption": "{name} · {ownName}",
-  "@spokenOption": {
-    "description": "One language in the list: its English name and its name for itself, such as 'Bengali · বাংলা'.",
-    "placeholders": {
-      "name": {
-        "type": "String",
-        "example": "Bengali"
-      },
-      "ownName": {
-        "type": "String",
-        "example": "বাংলা"
-      }
-    }
   },
   "knownSearchHint": "Search languages",
   "@knownSearchHint": {
@@ -6267,40 +6243,6 @@
       }
     }
   },
-  "knownSpeakOnly": "I can only speak {language}",
-  "@knownSpeakOnly": {
-    "description": "Languages you know, the sheet: the answer of someone who speaks the language but does not read its script. Always in English, never Yes or No.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Hindi"
-      }
-    }
-  },
-  "knownCanReadFallback": "I can read the {script} script",
-  "@knownCanReadFallback": {
-    "description": "Languages you know, the sheet: the answer of someone who reads a script, for a language with no sentence of its own in its script yet, and for each script of a language written in several (#551). {script} is the script's own name, scriptName, the same as in the question.",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Eastern Nagari"
-      }
-    }
-  },
-  "knownReadsWhichScripts": "Which scripts do you read {language} in?",
-  "@knownReadsWhichScripts": {
-    "description": "The sheet's question in Languages you know for a language written in several scripts, such as Punjabi in Gurmukhi and Shahmukhi (#551). Under it, an answer per script to tick, knownCanReadFallback, then knownSpeakOnly.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Punjabi"
-      }
-    }
-  },
-  "knownScriptsDone": "Done",
-  "@knownScriptsDone": {
-    "description": "Button on the sheet of a language written in several scripts (#551): keeps the scripts ticked as those read. Waits for one to be ticked."
-  },
   "knownAnswerRead": "Can read the {script} script",
   "@knownAnswerRead": {
     "description": "Languages you know: under a chosen language, its answer. {script} is the script's own name, scriptName (#551).",
@@ -6328,16 +6270,6 @@
       "language": {
         "type": "String",
         "example": "Hindi"
-      }
-    }
-  },
-  "knownRemove": "Remove {language}",
-  "@knownRemove": {
-    "description": "Languages you know, the sheet of a chosen language: takes it out of the list.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Bengali"
       }
     }
   },
@@ -14471,10 +14403,6 @@
   "@languagesDone": {
     "description": "Bottom button of the sheet."
   },
-  "languagesCheck": "Check",
-  "@languagesCheck": {
-    "description": "Bottom button of the sheet while a skill changed to Learn has not been checked yet."
-  },
   "languagesAddLanguage": "Add {language}",
   "@languagesAddLanguage": {
     "description": "Bottom button of the sheet of a language not added yet.",
@@ -14484,6 +14412,22 @@
         "example": "Hindustani"
       }
     }
+  },
+  "languagesTestSoundAdd": "Test sound and add",
+  "@languagesTestSoundAdd": {
+    "description": "Bottom button of the sheet of a language not added yet, while Speak and Hear are Learn and the sound has not been tried: it plays a sample, then adds the language."
+  },
+  "languagesCheckScriptAdd": "Check the letters and add",
+  "@languagesCheckScriptAdd": {
+    "description": "Bottom button of the sheet of a language not added yet, while a script is Learn and it has not been checked that the phone shows its letters: it checks, then adds the language."
+  },
+  "languagesTestSound": "Test the sound",
+  "@languagesTestSound": {
+    "description": "Bottom button of the sheet of a language already added, after Speak and Hear changed to Learn: plays a sample."
+  },
+  "languagesCheckScript": "Check the letters",
+  "@languagesCheckScript": {
+    "description": "Bottom button of the sheet of a language already added, after a script changed to Learn: checks that the phone shows its letters."
   },
   "languagesSetOne": "Set at least one skill",
   "@languagesSetOne": {

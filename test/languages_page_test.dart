@@ -402,7 +402,7 @@ void main() {
   });
 
   testWidgets('Learn on a skill downloads nothing here but leaves the button '
-      'reading Check; a failed sound test is skipped, not owed', (
+      'testing the sound; a failed sound test is skipped, not owed', (
     tester,
   ) async {
     final state = await pumpLanguages(tester);
@@ -418,15 +418,15 @@ void main() {
           .anyLearn,
       isTrue,
     );
-    expect(find.text(text.languagesCheck), findsOneWidget);
-    await tester.tap(find.text(text.languagesCheck));
+    expect(find.text(text.languagesTestSound), findsOneWidget);
+    await tester.tap(find.text(text.languagesTestSound));
     await tester.pumpAndSettle();
     // The test phone has no Spanish voice.
     expect(find.text(text.languagesCheckSoundBad), findsOneWidget);
     await tester.tap(find.text(text.commonClose));
     await tester.pumpAndSettle();
     // Skipped: it never blocks Done, and the Voices page tests it again.
-    expect(find.text(text.languagesCheck), findsNothing);
+    expect(find.text(text.languagesTestSound), findsNothing);
     expect(find.text(text.languagesDone), findsOneWidget);
   });
 

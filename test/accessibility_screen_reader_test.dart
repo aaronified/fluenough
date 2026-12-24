@@ -16,13 +16,11 @@ import 'package:fluenough/features/drill/drill_page.dart';
 import 'package:fluenough/features/drill/drill_preset.dart';
 import 'package:fluenough/features/drill/recognition_drill.dart';
 import 'package:fluenough/features/drill/typed_drill.dart';
-import 'package:fluenough/features/onboarding/onboarding_flow.dart';
 import 'package:fluenough/ui/theme.dart';
 import 'package:fluenough/ui/widgets/snack.dart';
 import 'package:fluenough/ui/widgets/target_text.dart';
 
 import 'support/harness.dart';
-import 'support/accessibility_shared.dart';
 
 /// The parts of [finder]'s screen-reader label marked as another language,
 /// by locale.
@@ -191,26 +189,6 @@ void main() {
       // What was typed is under the answer.
       <String, String>{'el niño': 'es', 'la mesa': 'es'},
     );
-
-    await pumpScreen(
-      tester,
-      OnboardingFlow(startAt: 'languages', choices: choices),
-    );
-    await tapShown(
-      tester,
-      find.byKey(const ValueKey<String>('onboarding-add-language')),
-    );
-    await tester.pumpAndSettle();
-    await tester.enterText(
-      find.byKey(const ValueKey<String>('languages-add-search')),
-      'Bengali',
-    );
-    await tester.pumpAndSettle();
-    await tester.tap(find.byKey(const ValueKey<String>('add-bn')));
-    await tester.pumpAndSettle();
-    // The Know sheet names the language by its own name, read in its voice.
-    final bengali = find.text(l10n.spokenOption('Bengali', 'বাংলা'));
-    expect(quotedIn(tester, bengali), <String, String>{'বাংলা': 'bn'});
 
     final settings = SettingsNotifier()
       ..setSkillEnabled(Skill.recognition, false)

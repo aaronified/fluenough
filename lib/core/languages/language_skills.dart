@@ -338,6 +338,19 @@ class LanguageSkills {
       if (e.value == state && kinds.contains(e.key.kind)) e.key.script!,
   };
 
+  /// What a language picked under "What do you want to learn?" starts with
+  /// (#2427): every one of its skills ([shape]) that is not known already is
+  /// Learn. A script known to read only stays that: its Write is not asked
+  /// for on its own.
+  LanguageSkills learningTheRest(Iterable<SkillKey> shape) =>
+      LanguageSkills(<SkillKey, SkillState>{
+        for (final key in shape)
+          if (!key.kind.isScript ||
+              scriptLevelOf(key.script!) == ScriptLevel.leave)
+            key: SkillState.learn,
+        ..._states,
+      });
+
   /// The skills held (not Leave).
   Iterable<SkillKey> get held => _states.keys;
 

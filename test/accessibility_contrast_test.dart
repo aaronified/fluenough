@@ -45,7 +45,7 @@ void main() {
           await tester.tap(find.byType(FilledButton));
           await tester.pumpAndSettle();
           // What Know and Learn mean (owner, 2026-11-01), then the list, the
-          // list of languages to add from, the Know sheet, the skills sheet.
+          // list of languages to add from, the skills sheet.
           await expectLater(tester, meetsGuideline(textContrastGuideline));
           await tester.tap(find.byType(FilledButton));
           await tester.pumpAndSettle();
@@ -62,9 +62,6 @@ void main() {
           await tester.pumpAndSettle();
           await expectLater(tester, meetsGuideline(textContrastGuideline));
           await tester.tap(find.byKey(const ValueKey<String>('add-bn')));
-          await tester.pumpAndSettle();
-          await expectLater(tester, meetsGuideline(textContrastGuideline));
-          await tester.tap(find.byKey(const ValueKey<String>('know-read')));
           await tester.pumpAndSettle();
           await expectLater(tester, meetsGuideline(textContrastGuideline));
         }
