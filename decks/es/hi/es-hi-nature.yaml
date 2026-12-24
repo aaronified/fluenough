@@ -7,12 +7,12 @@ license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1748":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "árbol": "पेड़" }
     examples:
       "Hay un árbol grande en el parque.":
-        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "árbol": "पेड़", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Las hojas del árbol son verdes.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "árbol": "पेड़" }
   "es-1749":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -21,12 +21,12 @@ cards:
       "En el bosque hay muchos pájaros.":
         bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
   "es-1750":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "montaña": "पर्वत; पहाड़" }
     examples:
       "La montaña es muy alta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "montaña": "पर्वत; पहाड़", "alta": "ऊँचाई पर; ऊँचा" }
       "Subimos a la montaña.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "montaña": "पर्वत; पहाड़" }
   "es-1751":
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "río": "नदी" }
     examples:
@@ -42,12 +42,12 @@ cards:
       "Hay peces en el lago.":
         bases: { "Hay": "होना (मौजूद)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "lago": "झील" }
   "es-1753":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mar": "समुद्र" }
     examples:
       "El mar es azul.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "mar": "समुद्र" }
       "Vemos el mar desde la ventana.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "desde": "से", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "mar": "समुद्र", "desde": "से", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1754":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -96,12 +96,12 @@ cards:
       "Plantamos en la tierra.":
         bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1761":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "roca": "चट्टान" }
     examples:
       "La roca es muy dura.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "roca": "चट्टान" }
       "Subimos a la roca.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "roca": "चट्टान" }
   "es-1762":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -115,14 +115,15 @@ cards:
       "La arena de la playa es suave.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
       "Caminamos sobre la arena.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "sobre": "के ऊपर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1764":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "luna": "चाँद" }
     examples:
       "La luna brilla de noche.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "चाँद रात को चमकता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "luna": "चाँद", "de": "का" }
       "Hay luna llena.":
-        bases: { "Hay": "होना (मौजूद)" }
+        bases: { "Hay": "होना (मौजूद)", "luna": "चाँद" }
   "es-1765":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -192,7 +193,7 @@ cards:
       "Subimos la colina.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La colina es alta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "alta": "ऊँचाई पर; ऊँचा" }
   "es-1775":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -201,12 +202,12 @@ cards:
       "La cueva es oscura.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1776":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "costa": "समुद्र तट" }
     examples:
       "Vivimos en la costa.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "costa": "समुद्र तट" }
       "La costa es bonita.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "costa": "समुद्र तट" }
   "es-1777":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -232,7 +233,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La cascada es muy alta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "alta": "ऊँचाई पर; ऊँचा" }
       "Vemos una cascada.":
         bases: { "una": "एक" }
   "es-1781":

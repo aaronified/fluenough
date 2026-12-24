@@ -3,25 +3,80 @@ id: "es-bn-daily-life-sentences"
 kind: "layer"
 core: "es-daily-life-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: একটা দিন"
+description: "একটা দিন নিয়ে নটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0942":
+    notes:
+      "n1": "me, te, se-র মতো সর্বনাম ক্রিয়ার আগে বসে: me levanto, আমি উঠি।"
+    native: "আমি উঠি, স্নান করি আর জলখাবার খাই।"
     bases: { "Me": "(আমি) নিজেকে" }
+    confusables:
+      "wake-up":
+        why: "despertarse মানে ঘুম ভাঙা; levantarse মানে বিছানা ছেড়ে ওঠা।"
+      "go-to-bed": { "why": "acostarse মানে শুতে যাওয়া, দিনের অন্য প্রান্ত।" }
   "es-0943":
+    notes:
+      "n1": "বিশেষ্যের আগে después-এর সঙ্গে de বসে: después de la cena, রাতের খাবারের পরে।"
+    native: "আনা রাতের খাবারের পরে বিশ্রাম নেয়।"
     bases: { "Ana": "আনা", "de": "(জোড়ার শব্দ)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "sleep":
+        why: "dormir মানে ঘুমোনো; descansar মানে বিশ্রাম নেওয়া, দুটো এক নয়।"
+      "walk": { "why": "pasear মানে হাঁটতে বেরোনো; descansar মানে বিশ্রাম নেওয়া।" }
   "es-0944":
     notes: { "n1": "por দিয়ে দিনের কোন সময় তা বোঝায়: por la mañana, সকালে।" }
+    native: "সকালে আমি রান্নাঘরে কফি খাই।"
     bases: { "Por": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা", "en": "মধ্যে" }
+    confusables:
+      "afternoon": { "why": "la tarde মানে বিকেল, দিনের অন্য সময়।" }
+      "breakfast": { "why": "el desayuno মানে জলখাবার, খাওয়াটাই।" }
   "es-0945":
+    notes:
+      "n1": "al মানে a আর el একসঙ্গে, পুংলিঙ্গ বিশেষ্যের আগে: al gimnasio, জিমে।"
+    native: "আজ আমি জিমে দেরি করে পৌঁছই।"
     bases: { "al": "-এ; -র দিকে (a + el)" }
+    confusables:
+      "return": { "why": "volver মানে ফেরা, কোথাও ফিরে যাওয়া।" }
+      "wait": { "why": "esperar মানে অপেক্ষা করা; বাক্যে দেরিতে পৌঁছনোর কথা।" }
   "es-0946":
+    notes: { "n1": "vuelve এসেছে volver থেকে, যার মূলের o হয় ue: vuelve, ফেরে।" }
+    native: "আমার বোন ছটায় বাড়ি ফেরে।"
     bases: { "hermana": "বোন", "a": "-কে; (কোথাও) দিকে", "las": "(ঘড়ির সময়ের আর্টিকেল)" }
+    confusables:
+      "take": { "why": "tomar মানে কিছু নেওয়া, ফেরা নয়।" }
+      "rest": { "why": "descansar মানে বিশ্রাম নেওয়া; এখানে ও বাড়ি ফেরে।" }
   "es-0947":
-    bases: { "que": "যে", "me": "(আমি) নিজেকে" }
+    notes:
+      "n1": "acuesto এসেছে acostarse থেকে, যার মূলের o হয় ue: me acuesto, আমি শুতে যাই।"
+    native: "আমার ঘুম পাচ্ছে, তাই তাড়াতাড়ি শুতে যাই।"
+    bases: { "así": "এভাবে; এমন", "que": "যে", "me": "(আমি) নিজেকে" }
+    confusables:
+      "bed": { "why": "la cama মানে খাট; বাক্যটা শুতে যাওয়ার কথা।" }
+      "sleep-verb": { "why": "dormir মানে 'ঘুমোনো', 'শুতে যাওয়া' নয়।" }
   "es-0948":
+    notes:
+      "n1": "বহুবচন আর্টিকেল দিয়ে বার মানে প্রতি সপ্তাহে: los domingos, প্রতি রবিবার।"
+    native: "রবিবার রবিবার আমরা পার্কে হাঁটি।"
     bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
+    confusables:
+      "walk-noun": { "why": "un paseo বিশেষ্য, 'হাঁটা'; এই বাক্যে ক্রিয়া আছে।" }
+      "rest": { "why": "descansar মানে 'বিশ্রাম নেওয়া', 'হাঁটা' নয়।" }
   "es-0949":
+    notes:
+      "n1": "comida মানে খাবারও, দিনের প্রধান খাওয়াও, কথা থেকে বোঝা যায়।"
+    native: "আমি খাবার সুপারমার্কেট থেকে কিনি।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "shopping": { "why": "la compra মানে কেনাকাটা, যা কেনা হলো, শুধু খাবার নয়।" }
+      "kitchen": { "why": "la cocina মানে রান্নাঘর, বাড়ির একটা ঘর।" }
   "es-0950":
+    notes:
+      "n1": "'বড়' মানে grande সাধারণত বিশেষ্যের পরে বসে: un sofá grande; আগে বসলে মানে 'দারুণ': un gran sofá।"
+    native: "বসার ঘরে একটা বড় সোফা আছে।"
     bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
+    confusables:
+      "bed": { "why": "la cama মানে 'খাট', 'সোফা' নয়।" }
+      "kitchen": { "why": "la cocina মানে রান্নাঘর, বাড়ির অন্য ঘর।" }

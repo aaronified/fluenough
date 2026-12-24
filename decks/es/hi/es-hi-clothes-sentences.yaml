@@ -3,22 +3,76 @@ id: "es-hi-clothes-sentences"
 kind: "layer"
 core: "es-clothes-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: कपड़े"
+description: "कपड़ों, ख़रीदारी और रंगों पर आठ वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1051":
-    bases: { "Ana": "एना", "una": "एक" }
+    notes:
+      "n1": "blanca स्त्रीलिंग है, camisa से मिलने के लिए: una camisa blanca, सफ़ेद शर्ट।"
+    native: "एना ने सफ़ेद शर्ट और नीली स्कर्ट पहनी है।"
+    bases: { "Ana": "एना", "una": "एक", "lleva": "पहनना" }
+    confusables:
+      "dress": { "why": "un vestido यानी ड्रेस, एक ही कपड़ा, शर्ट और स्कर्ट नहीं।" }
+      "blouse": { "why": "una blusa यानी 'ब्लाउज़', 'शर्ट' नहीं।" }
   "es-1052":
+    notes: { "n1": "para मक़सद बताता है: para el invierno, सर्दियों के लिए।" }
+    native: "मुझे सर्दियों के लिए कोट चाहिए।"
     bases: { "un": "एक", "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "jacket": { "why": "una chaqueta हल्की जैकेट है, गरम कोट नहीं।" }
+      "jumper": { "why": "un jersey यानी स्वेटर, शर्ट के ऊपर पहनते हैं।" }
+  "es-1053":
+    notes:
+      "n1": "हालत के लिए estar आता है, ser नहीं: están apretados, तंग हैं।"
+    native: "ये जूते बहुत तंग हैं।"
+    bases: { "Estos": "यह" }
+    confusables:
+      "boot": { "why": "una bota यानी बूट, जो टख़ने को ढकता है।" }
+      "sock": { "why": "un calcetín यानी मोज़ा, जूते के अंदर पहनते हैं।" }
   "es-1054":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+    notes:
+      "n1": "-se वाला सर्वनाम क्रिया से पहले आता है: me pongo, मैं पहनता हूँ।"
+    native: "मैं मफ़लर और टोपी पहनता हूँ।"
+    bases: { "Me": "मुझे", "la": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "tie": { "why": "la corbata यानी टाई, गले में पहनते हैं, सिर पर नहीं।" }
+      "belt": { "why": "el cinturón यानी बेल्ट, कमर में पहनते हैं।" }
   "es-1055":
+    notes: { "n1": "संज्ञा से पहले qué: qué talla, कौन-सा साइज़।" }
+    native: "इस ड्रेस का साइज़ क्या है?"
     bases: { "este": "यह" }
+    confusables:
+      "suit": { "why": "el traje यानी सूट, जैकेट और पैंट साथ में।" }
+      "fitting": { "why": "el probador यानी ट्रायल रूम, जहाँ कपड़े पहनकर देखते हैं।" }
   "es-1056":
-    bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+    notes:
+      "n1": "जगह कहाँ है, इसके लिए estar आता है, ser नहीं: está al fondo, पीछे की तरफ़ है।"
+    native: "ट्रायल रूम पीछे की तरफ़ है।"
+    bases: { "El": "(पुल्लिंग का आर्टिकल)", "al": "पर; की ओर", "fondo": "पिछला सिरा; अंदर का कोना" }
+    confusables:
+      "size": { "why": "la talla यानी कपड़ों का साइज़, कमरा नहीं।" }
+      "fashion": { "why": "la moda यानी फ़ैशन, कपड़े पहनकर देखने की जगह नहीं।" }
   "es-1057":
-    bases: { "me": "मुझे; मुझको" }
+    notes:
+      "n1": "quedar यानी फ़िट आना, और जिसने पहना है उसके लिए me: me queda bien, मुझे अच्छा आता है।"
+    native: "यह जैकेट मुझे अच्छी आती है।"
+    bases: { "Esta": "यह", "me": "मुझे; मुझको" }
+    confusables:
+      "coat": { "why": "el abrigo यानी कोट, जैकेट से भारी।" }
+      "jumper": { "why": "el jersey यानी बुना हुआ स्वेटर, जैकेट नहीं।" }
   "es-1058":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    notes: { "n1": "रंग संज्ञा की तरह आए तो आर्टिकल लगता है: el verde, हरा रंग।" }
+    native: "मेरा पसंदीदा रंग हरा है।"
+    bases: { "favorito": "पसंदीदा; मनपसंद", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "red": { "why": "rojo यानी लाल, दूसरा रंग।" }
+      "black": { "why": "negro यानी काला, दूसरा रंग।" }
   "es-1059":
+    notes: { "n1": "de moda यानी फ़ैशन वाला, de और moda से।" }
+    native: "फ़ैशन वाले कपड़े शानदार हैं।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+    confusables:
+      "wide": { "why": "ancho यानी चौड़ा या ढीला, आकार की बात, स्टाइल की नहीं।" }
+      "suit": { "why": "el traje एक सूट है; la ropa यानी सब कपड़े।" }

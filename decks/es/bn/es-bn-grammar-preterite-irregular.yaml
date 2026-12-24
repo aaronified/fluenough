@@ -8,7 +8,11 @@ tags: ["unreviewed"]
 pattern:
   slot_name: "লোক; মানুষ"
   prompt: "{lemma} ({gloss}): {slot}"
+  slots:
+    "yo": "আমি"
+    "nosotros": "আমরা"
   entries:
     "ir": "যাওয়া"
     "tener": "(কারও) থাকা"
     "hacer": "করা; বানানো"
+    "dormir": "ঘুমোনো"

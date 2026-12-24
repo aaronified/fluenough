@@ -3,262 +3,443 @@ id: "es-bn-animals"
 kind: "layer"
 core: "es-animals"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জীবজন্তু"
+description: "খামারের, পোষা, বুনো আর সমুদ্রের প্রাণী, প্রাণীরা যা করে সেই ক্রিয়া, আর ওদের কথা বলার শব্দ। প্রতিটা বিশেষ্যের নিজের লিঙ্গ আছে। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1060":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "জন্তু; পশু"
+    notes: { "n1": "animal মানে যে কোনও জন্তু। পোষা জন্তু হলো una mascota।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "animal": "জন্তু; পশু" }
     examples:
       "Los animales necesitan agua.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "agua": "জল" }
+        native: "জীবজন্তুর জল দরকার।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "animales": "জন্তু; পশু", "agua": "জল" }
       "El animal duerme en el jardín.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "জন্তুটা বাগানে ঘুমোয়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "animal": "জন্তু; পশু", "en": "মধ্যে" }
   "es-1061":
+    native: "কুকুর"
+    notes: { "n1": "perro মানে কুকুর। মেয়ে কুকুর la perra।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "perro": "কুকুর" }
     examples:
       "El perro de Ana come carne.":
+        native: "আনার কুকুর মাংস খায়।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "perro": "কুকুর", "de": "-এর, -র", "Ana": "আনা" }
       "Mi perro duerme mucho.":
+        native: "আমার কুকুরটা খুব ঘুমোয়।"
         bases: { "perro": "কুকুর" }
   "es-1062":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বেড়াল"
+    notes: { "n1": "gato মানে বেড়াল। মেয়ে বেড়াল la gata।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "gato": "বেড়াল" }
     examples:
       "El gato duerme en el sofá.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে" }
+        native: "বেড়ালটা সোফায় ঘুমোয়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "gato": "বেড়াল", "en": "-এ; ওপরে" }
       "Los gatos beben leche.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "বেড়াল দুধ খায়।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "gatos": "বেড়াল" }
   "es-1063":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পাখি"
+    notes: { "n1": "pájaro মানে পাখি। ছোট্ট পাখি un pajarito।" }
+    bases: { "pájaro": "পাখি", "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El pájaro canta en el árbol.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "পাখিটা গাছে গান গায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pájaro": "পাখি", "canta": "গান গাওয়া", "en": "মধ্যে", "árbol": "গাছ" }
       "Un pájaro vuela sobre la casa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "একটা পাখি বাড়ির ওপর দিয়ে ওড়ে।"
+        bases: { "Un": "একটা", "pájaro": "পাখি", "sobre": "ওপরে; ওপর দিয়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1065":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মাছ"
+    notes:
+      "n1": "pez মানে জলের জ্যান্ত মাছ। খাওয়ার মাছ হলো el pescado।"
+      "plural": "বহুবচন peces, z নয়, c দিয়ে: los peces।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pez": "মাছ" }
     examples:
       "El pez nada en el agua.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "agua": "জল" }
+        native: "মাছটা জলে সাঁতার কাটে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pez": "মাছ", "en": "মধ্যে", "agua": "জল" }
       "Los peces viven en el mar.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "মাছ সমুদ্রে থাকে।"
+        bases:
+          "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "peces": "মাছ"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "mar": "সমুদ্র"
   "es-1067":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ঘোড়া"
+    notes: { "n1": "caballo মানে ঘোড়া। মাদি ঘোড়া la yegua।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "caballo": "ঘোড়া" }
     examples:
       "El caballo corre rápido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ঘোড়া জোরে দৌড়োয়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "caballo": "ঘোড়া" }
       "Ana monta a caballo los domingos.":
-        bases: { "Ana": "আনা", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
+        native: "আনা রবিবার রবিবার ঘোড়ায় চড়ে।"
+        bases: { "Ana": "আনা", "monta": "চড়া", "a": "-এ; ওপরে", "caballo": "ঘোড়া", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
   "es-1069":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "গরু"
+    notes: { "n1": "vaca মানে গরু। দুধ দেয়, la leche।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vaca": "গরু" }
     examples:
       "La vaca da leche.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "গরু দুধ দেয়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "vaca": "গরু", "da": "দেওয়া" }
       "En la granja hay muchas vacas.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)" }
+        native: "খামারে অনেক গরু আছে।"
+        bases: { "En": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)", "muchas": "অনেক", "vacas": "গরু" }
   "es-1071":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "শুয়োর"
+    notes: { "n1": "cerdo মানে শুয়োর। তার মাংসও: la carne de cerdo।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cerdo": "শুয়োর" }
     examples:
       "El cerdo come mucho.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "শুয়োরটা অনেক খায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cerdo": "শুয়োর" }
       "La carne de cerdo es barata.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "শুয়োরের মাংস সস্তা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "cerdo": "শুয়োর" }
   "es-1072":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ভেড়া"
+    notes: { "n1": "oveja মানে ভেড়া। এর পশম la lana।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oveja": "ভেড়া" }
     examples:
       "La oveja tiene lana.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ভেড়ার গায়ে পশম থাকে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "oveja": "ভেড়া", "lana": "উল; পশম" }
       "Las ovejas comen en el campo.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ভেড়াগুলো মাঠে চরে।"
+        bases:
+          "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "ovejas": "ভেড়া"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "campo": "মাঠ; খেত"
   "es-1073":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মুরগি"
+    notes: { "n1": "gallina মানে মুরগি, যে ডিম পাড়ে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "gallina": "মুরগি" }
     examples:
       "La gallina pone huevos.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মুরগি ডিম পাড়ে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "gallina": "মুরগি", "pone": "পাড়া (ডিম); রাখা", "huevos": "ডিম" }
       "Hay tres gallinas en el corral.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "উঠোনে তিনটে মুরগি আছে।"
+        bases: { "Hay": "থাকা (আছে)", "gallinas": "মুরগি", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "corral": "খোঁয়াড়; উঠোন" }
   "es-1074":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "খরগোশ"
+    notes: { "n1": "conejo মানে খরগোশ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "conejo": "খরগোশ" }
     examples:
       "El conejo come zanahorias.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "খরগোশ গাজর খায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "conejo": "খরগোশ", "zanahorias": "গাজর" }
       "Los conejos saltan mucho.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "খরগোশ খুব লাফায়।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "conejos": "খরগোশ" }
   "es-1076":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ইঁদুর"
+    notes: { "n1": "ratón মানে ইঁদুর। কম্পিউটারের মাউসও el ratón।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ratón": "ইঁদুর" }
     examples:
       "El ratón come queso.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ইঁদুর চিজ খায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ratón": "ইঁদুর" }
       "Un ratón corre por la cocina.":
-        bases: { "por": "দিয়ে; হয়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "একটা ইঁদুর রান্নাঘর দিয়ে দৌড়োয়।"
+        bases: { "Un": "একটা", "ratón": "ইঁদুর", "por": "দিয়ে; হয়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1077":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "সিংহ"
+    notes: { "n1": "león মানে সিংহ। সিংহী la leona।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "león": "সিংহ" }
     examples:
       "El león es un animal salvaje.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
+        native: "সিংহ বুনো জন্তু।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "león": "সিংহ", "un": "একটা" }
       "Los leones viven en África.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে" }
+        native: "সিংহ আফ্রিকায় থাকে।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "leones": "সিংহ", "en": "মধ্যে", "África": "আফ্রিকা" }
   "es-1079":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বাঘ"
+    notes: { "n1": "tigre মানে বাঘ।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "tigre": "বাঘ" }
     examples:
       "El tigre es muy fuerte.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বাঘের গায়ে খুব জোর।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "tigre": "বাঘ" }
       "Un tigre duerme casi todo el día.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বাঘ প্রায় সারা দিন ঘুমোয়।"
+        bases: { "Un": "একটা", "tigre": "বাঘ", "todo": "সারা; গোটা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1080":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "হাতি"
+    notes: { "n1": "elefante মানে হাতি, ডাঙার সবচেয়ে বড় প্রাণীদের একটা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "elefante": "হাতি" }
     examples:
       "El elefante es muy grande.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "হাতি খুব বড়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "elefante": "হাতি" }
       "Los elefantes beben mucha agua.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "agua": "জল" }
+        native: "হাতি অনেক জল খায়।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "elefantes": "হাতি", "mucha": "অনেক", "agua": "জল" }
   "es-1081":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ভালুক"
+    notes: { "n1": "oso মানে ভালুক। el oso pardo মানে বাদামি ভালুক।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "oso": "ভালুক" }
     examples:
       "El oso come miel.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ভালুক মধু খায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "oso": "ভালুক", "miel": "মধু" }
       "Un oso vive en el bosque.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "একটা ভালুক জঙ্গলে থাকে।"
+        bases: { "Un": "একটা", "oso": "ভালুক", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "bosque": "জঙ্গল" }
   "es-1082":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "সাপ"
+    notes:
+      "n1": "serpiente মানে সাপ।"
+      "culebra": "স্পেনে রোজকার কথায় সাপকে প্রায়ই la culebra বলে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "serpiente": "সাপ" }
     examples:
       "La serpiente se mueve despacio.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সাপটা আস্তে আস্তে চলে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "serpiente": "সাপ", "se": "নিজেকে", "mueve": "নড়া; নড়ানো" }
       "Hay serpientes en el bosque.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "জঙ্গলে সাপ আছে।"
+        bases: { "Hay": "থাকা (আছে)", "serpientes": "সাপ", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "bosque": "জঙ্গল" }
   "es-1083":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ব্যাং"
+    notes: { "n1": "rana মানে ব্যাং। জলের কাছে থাকে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "rana": "ব্যাং" }
     examples:
       "La rana salta al agua.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "agua": "জল" }
+        native: "ব্যাং জলে লাফ দেয়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "rana": "ব্যাং", "al": "-এ; দিকে", "agua": "জল" }
       "Las ranas viven cerca del agua.":
-        bases: { "del": "-এর, -র (de + el)", "agua": "জল" }
+        native: "ব্যাং জলের কাছে থাকে।"
+        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "ranas": "ব্যাং", "del": "-এর, -র (de + el)", "agua": "জল" }
   "es-1084":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "প্রজাপতি"
+    notes: { "n1": "mariposa মানে প্রজাপতি।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mariposa": "প্রজাপতি" }
     examples:
       "La mariposa vuela en el jardín.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "প্রজাপতিটা বাগানে ওড়ে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mariposa": "প্রজাপতি", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Una mariposa es bonita.":
+        native: "প্রজাপতি সুন্দর।"
+        bases: { "Una": "একটা", "mariposa": "প্রজাপতি" }
   "es-1085":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মৌমাছি"
+    notes: { "n1": "abeja মানে মৌমাছি। মৌমাছি মধু বানায়, la miel।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "abeja": "মৌমাছি" }
     examples:
       "La abeja hace miel.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মৌমাছি মধু বানায়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "abeja": "মৌমাছি", "miel": "মধু" }
       "Las abejas viven en grupo.":
-        bases: { "en": "মধ্যে" }
+        native: "মৌমাছি দল বেঁধে থাকে।"
+        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "abejas": "মৌমাছি", "en": "মধ্যে", "grupo": "দল" }
   "es-1086":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পিঁপড়ে"
+    notes: { "n1": "hormiga মানে পিঁপড়ে। পিঁপড়েরা প্রায়ই সারি বেঁধে কাজ করে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hormiga": "পিঁপড়ে" }
     examples:
       "Una hormiga camina por la mesa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "একটা পিঁপড়ে টেবিলের ওপর দিয়ে হাঁটে।"
+        bases: { "Una": "একটা", "hormiga": "পিঁপড়ে", "por": "ওপর দিয়ে; দিয়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Las hormigas son muy pequeñas.":
-        bases: { "pequeñas": "ছোট" }
+        native: "পিঁপড়ে খুব ছোট।"
+        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "hormigas": "পিঁপড়ে", "pequeñas": "ছোট" }
   "es-1087":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "জিরাফ"
+    notes: { "n1": "jirafa মানে জিরাফ। এর গলা লম্বা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "jirafa": "জিরাফ" }
     examples:
       "La jirafa tiene el cuello largo.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)", "cuello": "গলা; ঘাড়" }
+        native: "জিরাফের গলা লম্বা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "jirafa": "জিরাফ", "el": "(পুংলিঙ্গের আর্টিকেল)", "cuello": "গলা; ঘাড়" }
       "La jirafa come hojas.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "জিরাফ পাতা খায়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "jirafa": "জিরাফ", "hojas": "পাতা" }
   "es-1088":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "জেব্রা"
+    notes: { "n1": "cebra মানে জেব্রা, সাদা-কালো ডোরা দেওয়া।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cebra": "জেব্রা" }
     examples:
       "La cebra tiene rayas.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "জেব্রার গায়ে ডোরা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cebra": "জেব্রা", "rayas": "ডোরা" }
       "Una cebra vive en África.":
-        bases: { "en": "মধ্যে" }
+        native: "জেব্রা আফ্রিকায় থাকে।"
+        bases: { "Una": "একটা", "cebra": "জেব্রা", "en": "মধ্যে", "África": "আফ্রিকা" }
   "es-1089":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "নেকড়ে"
+    notes: { "n1": "lobo মানে নেকড়ে, জঙ্গলের বুনো জন্তু।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "lobo": "নেকড়ে" }
     examples:
       "El lobo vive en el bosque.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "নেকড়ে জঙ্গলে থাকে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "lobo": "নেকড়ে", "en": "মধ্যে", "bosque": "জঙ্গল" }
       "Los lobos aúllan de noche.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "নেকড়েরা রাতে ডাকে।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "lobos": "নেকড়ে", "aúllan": "(নেকড়ের) ডাকা", "de": "-এ (সময়)" }
   "es-1090":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কচ্ছপ"
+    notes: { "n1": "tortuga মানে কচ্ছপ। আস্তে চলে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tortuga": "কচ্ছপ" }
     examples:
       "La tortuga camina muy despacio.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কচ্ছপ খুব আস্তে হাঁটে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tortuga": "কচ্ছপ" }
       "Una tortuga vive muchos años.":
-        bases: { "años": "বছর" }
+        native: "কচ্ছপ অনেক বছর বাঁচে।"
+        bases: { "Una": "একটা", "tortuga": "কচ্ছপ", "muchos": "অনেক", "años": "বছর" }
   "es-1091":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ডলফিন"
+    notes: { "n1": "delfín মানে ডলফিন। সমুদ্রে থাকে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "delfín": "ডলফিন" }
     examples:
       "El delfín nada en el mar.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "ডলফিন সমুদ্রে সাঁতার কাটে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "delfín": "ডলফিন", "en": "মধ্যে", "mar": "সমুদ্র" }
       "Los delfines son muy inteligentes.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ডলফিন খুব বুদ্ধিমান।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "delfines": "ডলফিন", "inteligentes": "বুদ্ধিমান" }
   "es-1092":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মাকড়সা"
+    notes: { "n1": "araña মানে মাকড়সা। এটা পোকা নয়।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "araña": "মাকড়সা" }
     examples:
       "La araña hace una tela.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "una": "একটা" }
+        native: "মাকড়সা জাল বোনে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "araña": "মাকড়সা", "una": "একটা", "tela": "জাল; কাপড়" }
       "Tengo miedo de las arañas.":
-        bases: { "de": "-এর, -র", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমার মাকড়সায় ভয় করে।"
+        bases: { "miedo": "ভয়", "de": "-এর, -র", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "arañas": "মাকড়সা" }
   "es-1093":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পোষা জন্তু"
+    notes: { "n1": "mascota মানে পোষা জন্তু, যা বাড়িতে রাখে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mascota": "পোষা জন্তু" }
     examples:
       "Mi mascota es un gato.":
-        bases: { "un": "একটা" }
+        native: "আমার পোষা জন্তু একটা বেড়াল।"
+        bases: { "mascota": "পোষা জন্তু", "un": "একটা" }
       "¿Tienes una mascota?":
-        bases: { "una": "একটা" }
+        native: "তোমার কোনও পোষা জন্তু আছে?"
+        bases: { "una": "একটা", "mascota": "পোষা জন্তু" }
   "es-1070":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "খামার"
+    notes: { "n1": "granja মানে খামার, যেখানে পশু থাকে আর ফসল ফলে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "granja": "খামার" }
     examples:
       "La granja tiene vacas y cerdos.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "খামারে গরু আর শুয়োর আছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "granja": "খামার" }
       "Pasamos el día en la granja.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমরা দিনটা খামারে কাটাই।"
+        bases:
+          "Pasamos": "কাটানো; পেরোনো"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "en": "-এ; ওপরে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "granja": "খামার"
   "es-1064":
+    native: "ওড়া"
+    notes:
+      "n1": "volar মানে ওড়া।"
+      "stem": "মূলের বদল: yo, tú, él/ella আর ellos-এ o হয় ue: vuelo, vuelas, vuela, vuelan। nosotros আর vosotros-এ o-ই থাকে: volamos, voláis।"
     examples:
       "Los pájaros vuelan muy alto.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "পাখিরা অনেক উঁচুতে ওড়ে।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "vuelan": "ওড়া", "alto": "উঁচুতে; উঁচু" }
       "Vuelo a Lima el sábado.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "Lima": "লিমা" }
+        native: "আমি শনিবার প্লেনে লিমা যাচ্ছি।"
+        bases:
+          "Vuelo": "ওড়া; প্লেনে যাওয়া"
+          "a": "-কে; (কোথাও) দিকে"
+          "Lima": "লিমা"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
   "es-1066":
+    native: "সাঁতার কাটা"
+    notes: { "n1": "nadar মানে সাঁতার কাটা, নিয়মিত ক্রিয়া: nado, nadas, nada।" }
     examples:
       "Nado todas las mañanas.":
-        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি রোজ সকালে সাঁতার কাটি।"
+        bases: { "Nado": "সাঁতার কাটা", "todas": "প্রতি", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "mañanas": "সকাল" }
       "Mi hermana nada bien.":
-        bases: { "hermana": "বোন" }
+        native: "আমার বোন ভালো সাঁতার কাটে।"
+        bases: { "hermana": "বোন", "nada": "সাঁতার কাটা" }
   "es-1068":
+    native: "দৌড়নো"
+    notes: { "n1": "correr মানে দৌড়োনো। নিয়মিত ক্রিয়া: corro, corres, corre।" }
     examples:
       "Corro en el parque los domingos.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
+        native: "আমি রবিবার রবিবার পার্কে দৌড়োই।"
+        bases: { "Corro": "দৌড়োনো", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
       "Los niños corren en la calle.":
+        native: "বাচ্চারা রাস্তায় দৌড়োয়।"
         bases:
           "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
           "niños": "বাচ্চা; ছেলে"
+          "corren": "দৌড়নো"
           "en": "মধ্যে"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1075":
+    native: "লাফানো"
+    notes: { "n1": "saltar মানে লাফানো। নিয়মিত ক্রিয়া: salto, saltas, salta।" }
     examples:
       "El conejo salta en el jardín.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "খরগোশটা বাগানে লাফায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "salta": "লাফানো", "en": "মধ্যে" }
       "Saltamos al agua desde la roca.":
-        bases: { "agua": "জল", "desde": "থেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমরা পাথর থেকে জলে লাফ দিই।"
+        bases: { "Saltamos": "লাফানো", "al": "-এ; দিকে", "agua": "জল", "desde": "থেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "roca": "পাথর; শিলা" }
   "es-1094":
+    native: "(কুকুর) ডাকা"
+    notes:
+      "n1": "ladrar মানে কুকুরের ডাকা। নিয়মিত ক্রিয়া: ladro, ladras, ladra।"
     examples:
       "El perro ladra cuando llega alguien.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cuando": "যখন" }
+        native: "কেউ এলে কুকুরটা ডাকে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ladra": "(কুকুর) ডাকা", "cuando": "যখন" }
       "Los perros ladran por la noche.":
+        native: "কুকুরগুলো রাতে ডাকে।"
         bases:
           "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "ladran": "(কুকুর) ডাকা"
           "por": "-এ; সময়ে"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1078":
+    native: "বুনো"
+    notes: { "n1": "salvaje মানে বুনো, পোষা নয়। দুই লিঙ্গেই এক।" }
     examples:
       "En la selva viven animales salvajes.":
-        bases: { "En": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "জঙ্গলে বুনো জন্তু থাকে।"
+        bases: { "En": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "selva": "ঘন জঙ্গল", "salvajes": "বুনো" }
       "Los lobos son animales salvajes.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "নেকড়ে বুনো জন্তু।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "salvajes": "বুনো" }
   "es-1095":
+    native: "পোষা; গৃহপালিত"
+    notes:
+      "n1": "doméstico মানে পোষা, বাড়িতে রাখা: un animal doméstico, যেমন কুকুর বা বেড়াল।"
     examples:
       "El perro es un animal doméstico.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
+        native: "কুকুর গৃহপালিত জন্তু।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা", "doméstico": "পোষা; গৃহপালিত" }
       "Los gatos y los perros son domésticos.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "বেড়াল আর কুকুর গৃহপালিত।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "domésticos": "পোষা; গৃহপালিত" }
   "es-1096":
+    native: "বিপজ্জনক"
+    notes: { "n1": "peligroso মানে বিপজ্জনক। বিশেষ্য el peligro।" }
     examples:
       "El oso es peligroso.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ভালুক বিপজ্জনক।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "peligroso": "বিপজ্জনক" }
       "Una serpiente puede ser peligrosa.":
-        bases: { "puede": "পারা" }
+        native: "সাপ বিপজ্জনক হতে পারে।"
+        bases: { "Una": "একটা", "puede": "পারা", "peligrosa": "বিপজ্জনক" }

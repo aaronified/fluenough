@@ -12,11 +12,16 @@ cards:
       "Tengo una propuesta para el proyecto.":
         bases: { "Tengo": "पास होना", "una": "एक", "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
       "Esta propuesta es buena para nuestra empresa.":
-        bases: { "Esta": "यह", "buena": "अच्छा", "para": "के लिए", "empresa": "कंपनी" }
+        bases: { "Esta": "यह", "es": "होना", "buena": "अच्छा", "para": "के लिए", "empresa": "कंपनी" }
   "es-4709":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La presentación empieza a las diez.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "a": "बजे", "las": "(पुल्लिंग का आर्टिकल)", "diez": "दस" }
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "empieza": "शुरू करना; शुरू होना"
+          "a": "बजे"
+          "las": "(पुल्लिंग का आर्टिकल)"
+          "diez": "दस"
       "Hago una presentación sobre el nuevo producto.":
         bases: { "una": "एक", "el": "(पुल्लिंग का आर्टिकल)", "nuevo": "नया" }

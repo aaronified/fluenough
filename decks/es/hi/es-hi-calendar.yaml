@@ -3,13 +3,25 @@ id: "es-hi-calendar"
 kind: "layer"
 core: "es-calendar"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "कैलेंडर"
+description: "हफ़्ते के दिन, महीने, मौसम, और तारीख़ और अपॉइंटमेंट के शब्द। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
+  "es-0957":
+    native: "हफ़्ते के दिन"
+    explanation: "हफ़्ते के सात दिन। सब पुल्लिंग हैं, el के साथ, और छोटे अक्षर से लिखे जाते हैं: el lunes, el martes। इनका अभ्यास एक साथ कीजिए।"
+  "es-0965":
+    native: "साल के महीने"
+    explanation: "बारह महीने। सब पुल्लिंग हैं, छोटे अक्षर से लिखे जाते हैं, और en के बाद आर्टिकल नहीं लगता: en enero यानी जनवरी में।"
   "es-0958":
+    native: "सोमवार"
+    notes:
+      "n1": "lunes यानी सोमवार, स्पेनिश बोलने वाले ज़्यादातर देशों में हफ़्ते का पहला काम का दिन।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "lunes": "सोमवार" }
     examples:
       "El lunes tengo clase de inglés.":
+        native: "सोमवार को मेरी अंग्रेज़ी की क्लास है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
           "lunes": "सोमवार"
@@ -17,191 +29,349 @@ cards:
           "de": "(जोड़ने वाला शब्द)"
           "inglés": "अंग्रेज़ी"
       "Llego a casa el lunes por la noche.":
+        native: "मैं सोमवार रात को घर पहुँचता हूँ।"
         bases:
           "a": "को; (किसी जगह) की ओर"
+          "el": "(पुल्लिंग का आर्टिकल)"
           "lunes": "सोमवार"
           "por": "के समय; में"
           "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-0959":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मंगलवार"
+    notes:
+      "n1": "martes यानी मंगलवार। सब दिनों की तरह छोटे अक्षर से लिखते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "martes": "मंगलवार" }
     examples:
       "El martes voy al mercado.":
-        bases: { "al": "की ओर; को (a + el)", "mercado": "बाज़ार" }
+        native: "मंगलवार को मैं बाज़ार जाता हूँ।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "martes": "मंगलवार", "al": "की ओर; को (a + el)", "mercado": "बाज़ार" }
+      "Hoy es martes.":
+        native: "आज मंगलवार है।"
+        bases: { "martes": "मंगलवार" }
   "es-0960":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बुधवार"
+    notes: { "n1": "miércoles यानी बुधवार। पहले e पर निशान है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "miércoles": "बुधवार" }
     examples:
       "El miércoles hay reunión.":
-        bases: { "hay": "होना (मौजूद)" }
+        native: "बुधवार को मीटिंग है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "miércoles": "बुधवार", "hay": "होना (मौजूद)" }
+      "Mañana es miércoles.":
+        native: "कल बुधवार है।"
+        bases: { "miércoles": "बुधवार" }
   "es-0961":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "गुरुवार"
+    notes: { "n1": "jueves यानी गुरुवार।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "jueves": "गुरुवार" }
     examples:
       "El jueves hay una fiesta en casa de Ana.":
-        bases: { "hay": "होना (मौजूद)", "una": "एक", "en": "में; पर", "de": "(जोड़ने वाला शब्द)", "Ana": "एना" }
+        native: "गुरुवार को एना के घर पार्टी है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "jueves": "गुरुवार"
+          "hay": "होना (मौजूद)"
+          "una": "एक"
+          "en": "में; पर"
+          "de": "(जोड़ने वाला शब्द)"
+          "Ana": "एना"
       "El jueves termino el trabajo a las cinco.":
-        bases: { "a": "बजे", "las": "(बजे वाला आर्टिकल)" }
+        native: "गुरुवार को मैं पाँच बजे काम ख़त्म करता हूँ।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "jueves": "गुरुवार", "a": "बजे", "las": "(बजे वाला आर्टिकल)" }
   "es-0962":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "शुक्रवार"
+    notes: { "n1": "viernes यानी शुक्रवार।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "viernes": "शुक्रवार" }
     examples:
+      "El viernes descanso.":
+        native: "शुक्रवार को मैं आराम करता हूँ।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "viernes": "शुक्रवार" }
       "Nos vemos el viernes.":
-        bases: { "Nos": "हमें; एक-दूसरे को", "vemos": "देखना" }
+        native: "शुक्रवार को मिलते हैं।"
+        bases: { "Nos": "हमें; एक-दूसरे को", "vemos": "देखना", "el": "(पुल्लिंग का आर्टिकल)", "viernes": "शुक्रवार" }
   "es-0963":
+    native: "शनिवार"
+    notes: { "n1": "sábado यानी शनिवार, a पर निशान के साथ।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "sábado": "शनिवार" }
     examples:
       "El sábado voy al cine.":
-        bases: { "sábado": "शनिवार", "al": "की ओर; को (a + el)", "cine": "सिनेमा हॉल" }
+        native: "शनिवार को मैं फ़िल्म देखने जाता हूँ।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sábado": "शनिवार", "al": "की ओर; को (a + el)", "cine": "सिनेमा हॉल" }
       "Los sábados hago la compra.":
-        bases: { "sábados": "शनिवार", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं हर शनिवार ख़रीदारी करता हूँ।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "sábados": "शनिवार", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-0964":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "रविवार"
+    notes: { "n1": "domingo यानी रविवार, इतवार।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "domingo": "रविवार" }
     examples:
+      "El domingo no trabajo.":
+        native: "रविवार को मैं काम नहीं करता।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "domingo": "रविवार" }
       "La tienda está cerrada los domingos.":
+        native: "दुकान रविवार को बंद रहती है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cerrada": "बंद", "los": "(हर) को", "domingos": "इतवार" }
   "es-0966":
+    native: "जनवरी"
+    notes: { "n1": "enero यानी जनवरी, साल का पहला महीना।" }
     examples:
       "En enero hace frío.":
-        bases: { "En": "में" }
+        native: "जनवरी में ठंड होती है।"
+        bases: { "En": "में", "enero": "जनवरी" }
       "Enero es el primer mes del año.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "primer": "पहला", "del": "का (de + el)" }
+        native: "जनवरी साल का पहला महीना है।"
+        bases: { "Enero": "जनवरी", "el": "(पुल्लिंग का आर्टिकल)", "primer": "पहला", "del": "का (de + el)" }
   "es-0967":
+    native: "फ़रवरी"
+    notes: { "n1": "febrero यानी फ़रवरी। आम तौर पर इसमें अट्ठाईस दिन होते हैं।" }
     examples:
       "En febrero hace menos frío.":
-        bases: { "En": "में", "menos": "कम" }
+        native: "फ़रवरी में ठंड कम होती है।"
+        bases: { "En": "में", "febrero": "फ़रवरी", "menos": "कम" }
       "Febrero tiene veintiocho días.":
-        bases: { "días": "दिन" }
+        native: "फ़रवरी में अट्ठाईस दिन होते हैं।"
+        bases: { "Febrero": "फ़रवरी", "veintiocho": "अट्ठाईस", "días": "दिन" }
   "es-0968":
+    native: "मार्च"
+    notes: { "n1": "marzo यानी मार्च।" }
     examples:
       "En marzo empieza la primavera.":
-        bases: { "En": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मार्च में वसंत शुरू होता है।"
+        bases: { "En": "में", "marzo": "मार्च", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El examen es en marzo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "examen": "परीक्षा", "en": "में" }
+        native: "परीक्षा मार्च में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "examen": "परीक्षा", "en": "में", "marzo": "मार्च" }
   "es-0969":
+    native: "अप्रैल"
+    notes: { "n1": "abril यानी अप्रैल।" }
     examples:
       "En abril llueve mucho.":
-        bases: { "En": "में", "llueve": "बारिश होना" }
+        native: "अप्रैल में बहुत बारिश होती है।"
+        bases: { "En": "में", "abril": "अप्रैल", "llueve": "बारिश होना" }
       "Mi reunión es en abril.":
-        bases: { "en": "में" }
+        native: "मेरी मीटिंग अप्रैल में है।"
+        bases: { "en": "में", "abril": "अप्रैल" }
   "es-0970":
     native: "मई"
+    notes: { "n1": "mayo यानी मई।" }
     examples:
       "Mayo es un mes bonito.":
+        native: "मई अच्छा महीना है।"
         bases: { "Mayo": "मई", "un": "एक" }
       "En mayo hace buen tiempo.":
-        bases: { "En": "में", "mayo": "मई", "buen": "अच्छा" }
+        native: "मई में मौसम अच्छा होता है।"
+        bases: { "En": "में", "mayo": "मई", "buen": "अच्छा", "tiempo": "मौसम" }
   "es-0971":
+    native: "जून"
+    notes: { "n1": "junio यानी जून।" }
     examples:
       "En junio empieza el verano.":
-        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "जून में गर्मी का मौसम शुरू होता है।"
+        bases: { "En": "में", "junio": "जून", "el": "(पुल्लिंग का आर्टिकल)" }
       "Junio es el sexto mes del año.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "del": "का (de + el)" }
+        native: "जून साल का छठा महीना है।"
+        bases: { "Junio": "जून", "el": "(पुल्लिंग का आर्टिकल)", "sexto": "छठा", "del": "का (de + el)" }
   "es-0972":
+    native: "जुलाई"
+    notes: { "n1": "julio यानी जुलाई।" }
     examples:
       "En julio hace mucho calor.":
-        bases: { "En": "में", "calor": "गरमी" }
+        native: "जुलाई में बहुत गरमी होती है।"
+        bases: { "En": "में", "julio": "जुलाई", "calor": "गरमी" }
       "Julio es un mes de vacaciones.":
-        bases: { "un": "एक", "de": "का" }
+        native: "जुलाई छुट्टियों का महीना है।"
+        bases: { "Julio": "जुलाई", "un": "एक", "de": "का", "vacaciones": "छुट्टियाँ" }
   "es-0973":
+    native: "अगस्त"
+    notes: { "n1": "agosto यानी अगस्त।" }
     examples:
       "En agosto mucha gente viaja.":
-        bases: { "En": "में", "gente": "लोग; व्यक्ति" }
+        native: "अगस्त में बहुत लोग सफ़र करते हैं।"
+        bases: { "En": "में", "agosto": "अगस्त", "mucha": "बहुत; कई", "gente": "लोग; व्यक्ति", "viaja": "सफ़र करना" }
       "Mi cumpleaños no es en agosto.":
-        bases: { "en": "में" }
+        native: "मेरा जन्मदिन अगस्त में नहीं है।"
+        bases: { "en": "में", "agosto": "अगस्त" }
   "es-0974":
+    native: "सितंबर"
+    notes: { "n1": "septiembre यानी सितंबर।" }
     examples:
       "En septiembre empieza el curso.":
-        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "सितंबर में पढ़ाई का साल शुरू होता है।"
+        bases: { "En": "में", "septiembre": "सितंबर", "el": "(पुल्लिंग का आर्टिकल)", "curso": "पढ़ाई का साल; कोर्स" }
       "Septiembre tiene treinta días.":
-        bases: { "treinta": "तीस", "días": "दिन" }
+        native: "सितंबर में तीस दिन होते हैं।"
+        bases: { "Septiembre": "सितंबर", "treinta": "तीस", "días": "दिन" }
   "es-0975":
+    native: "अक्टूबर"
+    notes: { "n1": "octubre यानी अक्टूबर।" }
     examples:
       "En octubre cambia el tiempo.":
-        bases: { "En": "में", "cambia": "बदलना", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "अक्टूबर में मौसम बदलता है।"
+        bases: { "En": "में", "octubre": "अक्टूबर", "cambia": "बदलना", "el": "(पुल्लिंग का आर्टिकल)", "tiempo": "मौसम" }
       "Octubre es un mes de otoño.":
-        bases: { "un": "एक", "de": "का" }
+        native: "अक्टूबर पतझड़ का महीना है।"
+        bases: { "Octubre": "अक्टूबर", "un": "एक", "de": "का" }
   "es-0976":
+    native: "नवंबर"
+    notes: { "n1": "noviembre यानी नवंबर।" }
     examples:
       "En noviembre hace frío y llueve.":
-        bases: { "En": "में", "llueve": "बारिश होना" }
+        native: "नवंबर में ठंड होती है और बारिश भी।"
+        bases: { "En": "में", "noviembre": "नवंबर", "llueve": "बारिश होना" }
       "La fiesta es en noviembre.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "पार्टी नवंबर में है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "noviembre": "नवंबर" }
   "es-0977":
+    native: "दिसंबर"
+    notes: { "n1": "diciembre यानी दिसंबर।" }
     examples:
       "En diciembre hay muchas fiestas.":
-        bases: { "En": "में", "hay": "होना (मौजूद)" }
+        native: "दिसंबर में बहुत त्योहार होते हैं।"
+        bases: { "En": "में", "diciembre": "दिसंबर", "hay": "होना (मौजूद)", "muchas": "बहुत; कई", "fiestas": "त्योहार; छुट्टी" }
       "Mi hermano cumple años en diciembre.":
-        bases: { "hermano": "भाई", "en": "में" }
+        native: "मेरे भाई का जन्मदिन दिसंबर में होता है।"
+        bases: { "hermano": "भाई", "cumple": "पूरा करना", "años": "साल", "en": "में", "diciembre": "दिसंबर" }
   "es-0980":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "महीना"
+    notes: { "n1": "mes यानी महीना। el mes que viene यानी अगला महीना।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mes": "महीना" }
     examples:
       "El mes que viene voy a Lima.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "que": "कि", "viene": "आना", "a": "को; (किसी जगह) की ओर", "Lima": "लीमा" }
+        native: "अगले महीने मैं लीमा जा रहा हूँ।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "mes": "महीना", "que": "कि", "viene": "आना", "a": "को; (किसी जगह) की ओर", "Lima": "लीमा" }
+      "Este mes trabajo mucho.":
+        native: "इस महीने मैं बहुत काम कर रहा हूँ।"
+        bases: { "Este": "यह", "mes": "महीना" }
   "es-0984":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कैलेंडर"
+    notes: { "n1": "calendario यानी कैलेंडर, दीवार का, काग़ज़ का या फ़ोन में।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "calendario": "कैलेंडर" }
     examples:
       "El calendario está en la cocina.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कैलेंडर रसोई में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "calendario": "कैलेंडर", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Miro el calendario cada mañana.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं हर सुबह कैलेंडर देखता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "calendario": "कैलेंडर" }
   "es-0985":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "डायरी; प्लानर"
+    notes:
+      "n1": "la agenda यानी अपॉइंटमेंट लिखने की डायरी, काग़ज़ पर या फ़ोन में।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "agenda": "डायरी" }
     examples:
       "Escribo la cita en la agenda.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "मैं अपॉइंटमेंट डायरी में लिखता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "agenda": "डायरी", "en": "में" }
       "La agenda de Ana está llena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Ana": "एना", "llena": "भरा हुआ" }
+        native: "एना की डायरी भरी हुई है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "agenda": "डायरी", "de": "का", "Ana": "एना", "llena": "भरा हुआ" }
+  "es-0986":
+    native: "परसों (बीता हुआ)"
+    notes: { "n1": "anteayer यानी बीता हुआ परसों। ayer यानी बीता हुआ कल।" }
+    examples:
+      "Hoy es jueves. Ayer, miércoles, y anteayer, martes.":
+        native: "आज गुरुवार है। कल बुधवार था और परसों मंगलवार।"
+        bases: { "anteayer": "परसों (बीता हुआ)" }
+      "¿Qué día es anteayer?":
+        native: "परसों कौन-सा दिन था?"
+        bases: { "anteayer": "परसों (बीता हुआ)" }
   "es-0978":
     native: "कल (आने वाला)"
+    notes:
+      "n1": "अकेला mañana यानी आने वाला कल। la mañana यानी सुबह, और pasado mañana यानी आने वाला परसों।"
+      "h1": "la mañana (सुबह) भी ऐसे ही लिखते हैं। यह वाला यानी आने वाला कल।"
     examples:
       "Mañana tengo una cita.":
+        native: "कल मेरा अपॉइंटमेंट है।"
         bases: { "Mañana": "कल (आने वाला)", "una": "एक" }
       "Hasta mañana, Ana.":
-        bases: { "mañana": "कल (आने वाला)", "Ana": "एना" }
+        native: "कल मिलते हैं, एना।"
+        bases: { "Hasta": "तक", "mañana": "कल (आने वाला)", "Ana": "एना" }
   "es-0987":
+    native: "बीता हुआ; पिछला"
+    notes:
+      "n1": "pasado यानी बीता हुआ या पिछला: el año pasado, पिछला साल। pasado mañana यानी आने वाला परसों।"
     examples:
       "Pasado mañana tengo una reunión.":
-        bases: { "una": "एक" }
+        native: "परसों मेरी मीटिंग है।"
+        bases: { "Pasado": "बीता हुआ (यहाँ: ... के बाद)", "una": "एक" }
+      "Pasado mañana es sábado.":
+        native: "परसों शनिवार है।"
+        bases: { "Pasado": "बीता हुआ (यहाँ: ... के बाद)" }
   "es-0988":
+    native: "अगला"
+    notes: { "n1": "próximo यानी अगला। la próxima semana यानी अगला हफ़्ता।" }
     examples:
       "El próximo lunes voy al médico.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "al": "की ओर; को (a + el)", "médico": "डॉक्टर" }
+        native: "अगले सोमवार मैं डॉक्टर के पास जा रहा हूँ।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "próximo": "अगला", "al": "की ओर; को (a + el)", "médico": "डॉक्टर" }
       "La próxima cita es el jueves.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "अगला अपॉइंटमेंट गुरुवार को है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "próxima": "अगला", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-0979":
+    native: "पार्टी; त्योहार की छुट्टी"
+    notes:
+      "n1": "fiesta यानी पार्टी, या सरकारी छुट्टी। hoy es fiesta यानी आज छुट्टी है।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "fiesta": "पार्टी; जश्न" }
     examples:
       "Hay una fiesta en casa de Ana el sábado.":
-        bases: { "una": "एक", "fiesta": "पार्टी; जश्न", "en": "में; पर", "de": "का", "Ana": "एना" }
+        native: "शनिवार को एना के घर पार्टी है।"
+        bases: { "Hay": "होना (मौजूद)", "una": "एक", "fiesta": "पार्टी; जश्न", "en": "में; पर", "de": "का", "Ana": "एना", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Hoy no es fiesta.":
+        native: "आज छुट्टी नहीं है।"
+        bases: { "fiesta": "त्योहार की छुट्टी; पार्टी" }
   "es-0989":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सालगिरह"
+    notes:
+      "n1": "aniversario यानी सालगिरह, हर साल आने वाली तारीख़। el aniversario de boda यानी शादी की सालगिरह।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "aniversario": "सालगिरह" }
     examples:
       "Mañana es el aniversario de mis padres.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का", "mis": "मेरा" }
+        native: "कल मेरे माता-पिता की सालगिरह है।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "aniversario": "सालगिरह", "de": "का", "mis": "मेरा", "padres": "माता-पिता" }
       "El aniversario de boda es en mayo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "en": "में" }
+        native: "शादी की सालगिरह मई में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aniversario": "सालगिरह", "de": "का", "boda": "शादी", "en": "में" }
   "es-0982":
+    native: "गर्मी का मौसम"
+    notes: { "n1": "verano यानी गर्मी का मौसम। en verano यानी गर्मियों में।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "verano": "गर्मी का मौसम" }
     examples:
       "En verano hace calor.":
+        native: "गर्मियों में गरमी होती है।"
         bases: { "En": "में", "verano": "गर्मी का मौसम", "calor": "गरमी" }
       "El verano es mi estación favorita.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "verano": "गर्मी का मौसम" }
+        native: "गर्मी मेरा पसंदीदा मौसम है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "verano": "गर्मी का मौसम", "favorita": "पसंदीदा; मनपसंद", "estación": "ऋतु; मौसम" }
   "es-0983":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "शरद ऋतु; पतझड़"
+    notes: { "n1": "otoño यानी पतझड़, गर्मी और सर्दी के बीच का मौसम।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "otoño": "शरद ऋतु; पतझड़" }
     examples:
       "En otoño llueve mucho.":
-        bases: { "En": "में", "llueve": "बारिश होना" }
+        native: "पतझड़ में बहुत बारिश होती है।"
+        bases: { "En": "में", "otoño": "शरद ऋतु; पतझड़", "llueve": "बारिश होना" }
       "El otoño empieza en septiembre.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "पतझड़ सितंबर में शुरू होता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "otoño": "शरद ऋतु; पतझड़", "en": "में" }
   "es-0990":
+    native: "सर्दी का मौसम"
+    notes: { "n1": "invierno यानी सर्दी का मौसम।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "invierno": "सर्दी का मौसम" }
     examples:
       "En invierno hace frío.":
+        native: "सर्दियों में ठंड होती है।"
         bases: { "En": "में", "invierno": "सर्दी का मौसम" }
       "Mi cumpleaños es en invierno.":
+        native: "मेरा जन्मदिन सर्दियों में है।"
         bases: { "en": "में", "invierno": "सर्दी का मौसम" }
   "es-0981":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "वसंत; बहार का मौसम"
+    notes: { "n1": "primavera यानी वसंत।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "primavera": "वसंत; बहार का मौसम" }
     examples:
       "En primavera hace buen tiempo.":
-        bases: { "En": "में", "buen": "अच्छा" }
+        native: "वसंत में मौसम अच्छा होता है।"
+        bases: { "En": "में", "primavera": "वसंत; बहार का मौसम", "buen": "अच्छा", "tiempo": "मौसम" }
       "Me gusta la primavera.":
-        bases: { "gusta": "पसंद आना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुझे वसंत पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "la": "(स्त्रीलिंग का आर्टिकल)", "primavera": "वसंत; बहार का मौसम" }

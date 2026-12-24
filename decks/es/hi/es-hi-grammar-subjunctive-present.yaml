@@ -8,6 +8,9 @@ tags: ["unreviewed"]
 pattern:
   slot_name: "व्यक्ति"
   prompt: "{lemma} ({gloss}): {slot}"
+  slots:
+    "yo": "मैं"
+    "nosotros": "हम"
   entries:
     "hablar": "बोलना"
     "comer": "खाना खाना"

@@ -3,262 +3,448 @@ id: "es-hi-animals"
 kind: "layer"
 core: "es-animals"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "जानवर"
+description: "फ़ार्म के, पालतू, जंगली और समुद्री जानवर, जानवर जो करते हैं वे क्रियाएँ, और उन्हें बताने वाले शब्द। हर संज्ञा का अपना लिंग है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1060":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "जानवर"
+    notes: { "n1": "animal कोई भी जानवर है। पालतू जानवर una mascota है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "animal": "जानवर" }
     examples:
       "Los animales necesitan agua.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "agua": "पानी" }
+        native: "जानवरों को पानी चाहिए।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "animales": "जानवर", "agua": "पानी" }
       "El animal duerme en el jardín.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "जानवर बग़ीचे में सो रहा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "animal": "जानवर", "en": "में" }
   "es-1061":
+    native: "कुत्ता"
+    notes: { "n1": "perro यानी कुत्ता। मादा la perra है।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "perro": "कुत्ता" }
     examples:
       "El perro de Ana come carne.":
+        native: "एना का कुत्ता मांस खाता है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "perro": "कुत्ता", "de": "का", "Ana": "एना" }
       "Mi perro duerme mucho.":
+        native: "मेरा कुत्ता बहुत सोता है।"
         bases: { "perro": "कुत्ता" }
   "es-1062":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बिल्ली"
+    notes: { "n1": "gato यानी बिल्ली, बिल्ला। मादा la gata है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "gato": "बिल्ली" }
     examples:
       "El gato duerme en el sofá.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर" }
+        native: "बिल्ली सोफ़े पर सोती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "gato": "बिल्ली", "en": "पर" }
       "Los gatos beben leche.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "बिल्लियाँ दूध पीती हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "gatos": "बिल्ली" }
   "es-1063":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चिड़िया; पक्षी"
+    notes: { "n1": "pájaro यानी चिड़िया। छोटी-सी un pajarito है।" }
+    bases: { "pájaro": "चिड़िया; पक्षी", "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El pájaro canta en el árbol.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "चिड़िया पेड़ पर गा रही है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pájaro": "चिड़िया; पक्षी", "canta": "गाना", "en": "में", "árbol": "पेड़" }
       "Un pájaro vuela sobre la casa.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एक चिड़िया घर के ऊपर उड़ रही है।"
+        bases: { "Un": "एक", "pájaro": "चिड़िया; पक्षी", "sobre": "के ऊपर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1065":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मछली"
+    notes:
+      "n1": "pez पानी में रहने वाली मछली है। खाने वाली el pescado है।"
+      "plural": "बहुवचन peces, z नहीं, c के साथ: los peces।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pez": "मछली" }
     examples:
       "El pez nada en el agua.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "agua": "पानी" }
+        native: "मछली पानी में तैरती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pez": "मछली", "en": "में", "agua": "पानी" }
       "Los peces viven en el mar.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मछलियाँ समुद्र में रहती हैं।"
+        bases:
+          "Los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "peces": "मछली"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "mar": "समुद्र"
   "es-1067":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "घोड़ा"
+    notes: { "n1": "caballo यानी घोड़ा। मादा la yegua है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "caballo": "घोड़ा" }
     examples:
       "El caballo corre rápido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "घोड़ा तेज़ दौड़ता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "caballo": "घोड़ा" }
       "Ana monta a caballo los domingos.":
-        bases: { "Ana": "एना", "los": "(हर) को", "domingos": "इतवार" }
+        native: "एना इतवार को घुड़सवारी करती है।"
+        bases: { "Ana": "एना", "monta": "सवारी करना; चढ़ना", "a": "पर", "caballo": "घोड़ा", "los": "(हर) को", "domingos": "इतवार" }
   "es-1069":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "गाय"
+    notes: { "n1": "vaca यानी गाय। यह दूध देती है, la leche।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "vaca": "गाय" }
     examples:
       "La vaca da leche.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "गाय दूध देती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vaca": "गाय", "da": "देना" }
       "En la granja hay muchas vacas.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
+        native: "फ़ार्म पर बहुत-सी गायें हैं।"
+        bases: { "En": "में; पर", "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)", "muchas": "बहुत; कई", "vacas": "गाय" }
   "es-1071":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सूअर"
+    notes: { "n1": "cerdo यानी सूअर। उसका मांस भी: la carne de cerdo।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cerdo": "सूअर" }
     examples:
       "El cerdo come mucho.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "सूअर बहुत खाता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cerdo": "सूअर" }
       "La carne de cerdo es barata.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "सूअर का मांस सस्ता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "cerdo": "सूअर" }
   "es-1072":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "भेड़"
+    notes: { "n1": "oveja यानी भेड़। इसकी ऊन la lana है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "oveja": "भेड़" }
     examples:
       "La oveja tiene lana.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "भेड़ पर ऊन होती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "oveja": "भेड़", "lana": "ऊन" }
       "Las ovejas comen en el campo.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "भेड़ें मैदान में चरती हैं।"
+        bases:
+          "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "ovejas": "भेड़"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "campo": "खेत; मैदान"
   "es-1073":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मुर्ग़ी"
+    notes: { "n1": "gallina यानी मुर्ग़ी, जो अंडे देती है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "gallina": "मुर्ग़ी" }
     examples:
       "La gallina pone huevos.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुर्ग़ी अंडे देती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "gallina": "मुर्ग़ी", "pone": "देना (अंडे); रखना", "huevos": "अंडा" }
       "Hay tres gallinas en el corral.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "आँगन में तीन मुर्ग़ियाँ हैं।"
+        bases: { "Hay": "होना (मौजूद)", "gallinas": "मुर्ग़ी", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "corral": "बाड़ा; आँगन" }
   "es-1074":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ख़रगोश"
+    notes: { "n1": "conejo यानी ख़रगोश।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "conejo": "ख़रगोश" }
     examples:
       "El conejo come zanahorias.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ख़रगोश गाजर खाता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "conejo": "ख़रगोश", "zanahorias": "गाजर" }
       "Los conejos saltan mucho.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "ख़रगोश ख़ूब कूदते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "conejos": "ख़रगोश" }
   "es-1076":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चूहा"
+    notes: { "n1": "ratón यानी चूहा। कंप्यूटर का माउस भी el ratón है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ratón": "चूहा" }
     examples:
       "El ratón come queso.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चूहा चीज़ खाता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ratón": "चूहा" }
       "Un ratón corre por la cocina.":
-        bases: { "por": "से होकर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एक चूहा रसोई में दौड़ रहा है।"
+        bases: { "Un": "एक", "ratón": "चूहा", "por": "से होकर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1077":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "शेर; सिंह"
+    notes: { "n1": "león यानी शेर। मादा la leona है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "león": "शेर; सिंह" }
     examples:
       "El león es un animal salvaje.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        native: "शेर जंगली जानवर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "león": "शेर; सिंह", "un": "एक" }
       "Los leones viven en África.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में" }
+        native: "शेर अफ़्रीका में रहते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "leones": "शेर; सिंह", "en": "में", "África": "अफ़्रीका" }
   "es-1079":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बाघ"
+    notes: { "n1": "tigre यानी बाघ।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "tigre": "बाघ" }
     examples:
       "El tigre es muy fuerte.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बाघ बहुत ताक़तवर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "tigre": "बाघ" }
       "Un tigre duerme casi todo el día.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "बाघ लगभग सारा दिन सोता है।"
+        bases: { "Un": "एक", "tigre": "बाघ", "todo": "सारा; पूरा", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1080":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "हाथी"
+    notes: { "n1": "elefante यानी हाथी, ज़मीन के सबसे बड़े जानवरों में से एक।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "elefante": "हाथी" }
     examples:
       "El elefante es muy grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "हाथी बहुत बड़ा होता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "elefante": "हाथी" }
       "Los elefantes beben mucha agua.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "agua": "पानी" }
+        native: "हाथी बहुत पानी पीते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "elefantes": "हाथी", "mucha": "बहुत", "agua": "पानी" }
   "es-1081":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "भालू"
+    notes: { "n1": "oso यानी भालू। el oso pardo भूरा भालू है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "oso": "भालू" }
     examples:
       "El oso come miel.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "भालू शहद खाता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "oso": "भालू", "miel": "शहद" }
       "Un oso vive en el bosque.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "एक भालू जंगल में रहता है।"
+        bases: { "Un": "एक", "oso": "भालू", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "bosque": "जंगल" }
   "es-1082":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "साँप"
+    notes:
+      "n1": "serpiente यानी साँप।"
+      "culebra": "स्पेन में रोज़ की बोलचाल में साँप को अक्सर la culebra कहते हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "serpiente": "साँप" }
     examples:
       "La serpiente se mueve despacio.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "साँप धीरे-धीरे चलता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "serpiente": "साँप", "se": "ख़ुद को", "mueve": "हिलना; चलाना" }
       "Hay serpientes en el bosque.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "जंगल में साँप हैं।"
+        bases: { "Hay": "होना (मौजूद)", "serpientes": "साँप", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "bosque": "जंगल" }
   "es-1083":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मेंढक"
+    notes: { "n1": "rana यानी मेंढक। पानी के पास रहता है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "rana": "मेंढक" }
     examples:
       "La rana salta al agua.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "agua": "पानी" }
+        native: "मेंढक पानी में कूदता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "rana": "मेंढक", "al": "में; की ओर", "agua": "पानी" }
       "Las ranas viven cerca del agua.":
-        bases: { "del": "का (de + el)", "agua": "पानी" }
+        native: "मेंढक पानी के पास रहते हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "ranas": "मेंढक", "del": "का (de + el)", "agua": "पानी" }
   "es-1084":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "तितली"
+    notes: { "n1": "mariposa यानी तितली।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mariposa": "तितली" }
     examples:
       "La mariposa vuela en el jardín.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "तितली बग़ीचे में उड़ रही है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "mariposa": "तितली", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Una mariposa es bonita.":
+        native: "तितली सुंदर होती है।"
+        bases: { "Una": "एक", "mariposa": "तितली" }
   "es-1085":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मधुमक्खी"
+    notes: { "n1": "abeja यानी मधुमक्खी। ये शहद बनाती हैं, la miel।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "abeja": "मधुमक्खी" }
     examples:
       "La abeja hace miel.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मधुमक्खी शहद बनाती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "abeja": "मधुमक्खी", "miel": "शहद" }
       "Las abejas viven en grupo.":
-        bases: { "en": "में" }
+        native: "मधुमक्खियाँ झुंड में रहती हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "abejas": "मधुमक्खी", "en": "में", "grupo": "झुंड; समूह" }
   "es-1086":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "चींटी"
+    notes:
+      "n1": "hormiga यानी चींटी। चींटियाँ अक्सर लाइन में मिलकर काम करती हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hormiga": "चींटी" }
     examples:
       "Una hormiga camina por la mesa.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एक चींटी मेज़ पर चल रही है।"
+        bases: { "Una": "एक", "hormiga": "चींटी", "por": "पर से; से होकर", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Las hormigas son muy pequeñas.":
-        bases: { "pequeñas": "छोटा" }
+        native: "चींटियाँ बहुत छोटी होती हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "hormigas": "चींटी", "pequeñas": "छोटा" }
   "es-1087":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "जिराफ़"
+    notes: { "n1": "jirafa यानी जिराफ़। इसकी गरदन लंबी होती है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "jirafa": "जिराफ़" }
     examples:
       "La jirafa tiene el cuello largo.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)", "cuello": "गरदन" }
+        native: "जिराफ़ की गरदन लंबी होती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "jirafa": "जिराफ़", "el": "(पुल्लिंग का आर्टिकल)", "cuello": "गरदन" }
       "La jirafa come hojas.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "जिराफ़ पत्ते खाता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "jirafa": "जिराफ़", "hojas": "पत्ता" }
   "es-1088":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ज़ेबरा"
+    notes: { "n1": "cebra यानी ज़ेबरा, काली और सफ़ेद धारियों वाला।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cebra": "ज़ेबरा" }
     examples:
       "La cebra tiene rayas.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "ज़ेबरा पर धारियाँ होती हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cebra": "ज़ेबरा", "rayas": "धारी" }
       "Una cebra vive en África.":
-        bases: { "en": "में" }
+        native: "ज़ेबरा अफ़्रीका में रहता है।"
+        bases: { "Una": "एक", "cebra": "ज़ेबरा", "en": "में", "África": "अफ़्रीका" }
   "es-1089":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "भेड़िया"
+    notes: { "n1": "lobo यानी भेड़िया, जंगल का जानवर।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "lobo": "भेड़िया" }
     examples:
       "El lobo vive en el bosque.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "भेड़िया जंगल में रहता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "lobo": "भेड़िया", "en": "में", "bosque": "जंगल" }
       "Los lobos aúllan de noche.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "भेड़िये रात को हुआँ-हुआँ करते हैं।"
+        bases:
+          "Los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "lobos": "भेड़िया"
+          "aúllan": "(भेड़िये का) चिल्लाना; हुआँ-हुआँ करना"
+          "de": "को; में (समय)"
   "es-1090":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कछुआ"
+    notes: { "n1": "tortuga यानी कछुआ। धीरे चलता है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tortuga": "कछुआ" }
     examples:
       "La tortuga camina muy despacio.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कछुआ बहुत धीरे चलता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tortuga": "कछुआ" }
       "Una tortuga vive muchos años.":
-        bases: { "años": "साल" }
+        native: "कछुआ बहुत साल जीता है।"
+        bases: { "Una": "एक", "tortuga": "कछुआ", "muchos": "बहुत; कई", "años": "साल" }
   "es-1091":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "डॉल्फ़िन"
+    notes: { "n1": "delfín यानी डॉल्फ़िन। समुद्र में रहती है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "delfín": "डॉल्फ़िन" }
     examples:
       "El delfín nada en el mar.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "डॉल्फ़िन समुद्र में तैरती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "delfín": "डॉल्फ़िन", "en": "में", "mar": "समुद्र" }
       "Los delfines son muy inteligentes.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "डॉल्फ़िन बहुत होशियार होती हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "delfines": "डॉल्फ़िन", "inteligentes": "होशियार; बुद्धिमान" }
   "es-1092":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मकड़ी"
+    notes: { "n1": "araña यानी मकड़ी। यह कीड़ा नहीं है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "araña": "मकड़ी" }
     examples:
       "La araña hace una tela.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
+        native: "मकड़ी जाला बनाती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "araña": "मकड़ी", "una": "एक", "tela": "जाला; कपड़ा" }
       "Tengo miedo de las arañas.":
-        bases: { "de": "का", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मुझे मकड़ियों से डर लगता है।"
+        bases: { "miedo": "डर", "de": "का", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "arañas": "मकड़ी" }
   "es-1093":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पालतू जानवर"
+    notes: { "n1": "mascota यानी पालतू जानवर, जो घर में रखते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mascota": "पालतू जानवर" }
     examples:
       "Mi mascota es un gato.":
-        bases: { "un": "एक" }
+        native: "मेरा पालतू जानवर बिल्ली है।"
+        bases: { "mascota": "पालतू जानवर", "un": "एक" }
       "¿Tienes una mascota?":
-        bases: { "una": "एक" }
+        native: "तुम्हारे पास कोई पालतू जानवर है?"
+        bases: { "una": "एक", "mascota": "पालतू जानवर" }
   "es-1070":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "फ़ार्म"
+    notes: { "n1": "granja यानी फ़ार्म, जहाँ जानवर रहते हैं और अनाज उगता है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "granja": "फ़ार्म" }
     examples:
       "La granja tiene vacas y cerdos.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "फ़ार्म में गायें और सूअर हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "granja": "फ़ार्म" }
       "Pasamos el día en la granja.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम दिन फ़ार्म पर बिताते हैं।"
+        bases:
+          "Pasamos": "बिताना; गुज़रना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "en": "पर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "granja": "फ़ार्म"
   "es-1064":
+    native: "उड़ना"
+    notes:
+      "n1": "volar यानी उड़ना।"
+      "stem": "मूल का बदलाव: yo, tú, él/ella और ellos में o बदलकर ue: vuelo, vuelas, vuela, vuelan। nosotros और vosotros में o ही रहता है: volamos, voláis।"
     examples:
       "Los pájaros vuelan muy alto.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "चिड़ियाँ बहुत ऊँचा उड़ती हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "vuelan": "उड़ना", "alto": "ऊँचाई पर; ऊँचा" }
       "Vuelo a Lima el sábado.":
-        bases: { "a": "को; (किसी जगह) की ओर", "Lima": "लीमा" }
+        native: "मैं शनिवार को लीमा की फ़्लाइट ले रहा हूँ।"
+        bases:
+          "Vuelo": "उड़ना; हवाई जहाज़ से जाना"
+          "a": "को; (किसी जगह) की ओर"
+          "Lima": "लीमा"
+          "el": "(पुल्लिंग का आर्टिकल)"
   "es-1066":
+    native: "तैरना"
+    notes: { "n1": "nadar यानी तैरना, नियमित क्रिया: nado, nadas, nada।" }
     examples:
       "Nado todas las mañanas.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं हर सुबह तैरता हूँ।"
+        bases: { "Nado": "तैरना", "todas": "हर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "mañanas": "सुबह" }
       "Mi hermana nada bien.":
-        bases: { "hermana": "बहन" }
+        native: "मेरी बहन अच्छा तैरती है।"
+        bases: { "hermana": "बहन", "nada": "तैरना" }
   "es-1068":
+    native: "दौड़ना"
+    notes: { "n1": "correr यानी दौड़ना। नियमित क्रिया: corro, corres, corre।" }
     examples:
       "Corro en el parque los domingos.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "los": "(हर) को", "domingos": "इतवार" }
+        native: "मैं इतवार को पार्क में दौड़ता हूँ।"
+        bases: { "Corro": "दौड़ना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "los": "(हर) को", "domingos": "इतवार" }
       "Los niños corren en la calle.":
+        native: "बच्चे सड़क पर दौड़ रहे हैं।"
         bases:
           "Los": "(पुल्लिंग बहुवचन का आर्टिकल)"
           "niños": "बच्चा; लड़का"
+          "corren": "दौड़ना"
           "en": "में"
           "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-1075":
+    native: "कूदना"
+    notes: { "n1": "saltar यानी कूदना। नियमित क्रिया: salto, saltas, salta।" }
     examples:
       "El conejo salta en el jardín.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "ख़रगोश बग़ीचे में कूद रहा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "salta": "कूदना", "en": "में" }
       "Saltamos al agua desde la roca.":
-        bases: { "agua": "पानी", "desde": "से", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम चट्टान से पानी में कूदते हैं।"
+        bases: { "Saltamos": "कूदना", "al": "में; की ओर", "agua": "पानी", "desde": "से", "la": "(स्त्रीलिंग का आर्टिकल)", "roca": "चट्टान" }
   "es-1094":
+    native: "भौंकना"
+    notes:
+      "n1": "ladrar यानी कुत्ते का भौंकना। नियमित क्रिया: ladro, ladras, ladra।"
     examples:
       "El perro ladra cuando llega alguien.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cuando": "जब" }
+        native: "कोई आता है तो कुत्ता भौंकता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ladra": "भौंकना", "cuando": "जब" }
       "Los perros ladran por la noche.":
+        native: "कुत्ते रात को भौंकते हैं।"
         bases:
           "Los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "ladran": "भौंकना"
           "por": "के समय; में"
           "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-1078":
+    native: "जंगली"
+    notes: { "n1": "salvaje यानी जंगली, पालतू नहीं। दोनों लिंगों में एक जैसा।" }
     examples:
       "En la selva viven animales salvajes.":
-        bases: { "En": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "जंगल में जंगली जानवर रहते हैं।"
+        bases: { "En": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "selva": "घना जंगल", "salvajes": "जंगली" }
       "Los lobos son animales salvajes.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "भेड़िये जंगली जानवर हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "salvajes": "जंगली" }
   "es-1095":
+    native: "पालतू; घरेलू"
+    notes:
+      "n1": "doméstico यानी पालतू, घर में रहने वाला: un animal doméstico, जैसे कुत्ता या बिल्ली।"
     examples:
       "El perro es un animal doméstico.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        native: "कुत्ता पालतू जानवर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक", "doméstico": "पालतू; घरेलू" }
       "Los gatos y los perros son domésticos.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "बिल्लियाँ और कुत्ते पालतू होते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "domésticos": "पालतू; घरेलू" }
   "es-1096":
+    native: "ख़तरनाक"
+    notes: { "n1": "peligroso यानी ख़तरनाक। संज्ञा el peligro है।" }
     examples:
       "El oso es peligroso.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "भालू ख़तरनाक है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "peligroso": "ख़तरनाक" }
       "Una serpiente puede ser peligrosa.":
-        bases: { "puede": "सकना" }
+        native: "साँप ख़तरनाक हो सकता है।"
+        bases: { "Una": "एक", "puede": "सकना", "peligrosa": "ख़तरनाक" }

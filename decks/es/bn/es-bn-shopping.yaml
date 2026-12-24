@@ -3,248 +3,518 @@ id: "es-bn-shopping"
 kind: "layer"
 core: "es-shopping"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কেনাকাটা"
+description: "দোকান আর কেনাকাটার শব্দ: দাম, ছাড়, রসিদ, টাকা দেওয়া আর জিনিস ফেরত দেওয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1212":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ছাড়"
+    notes:
+      "n1": "descuento মানে ছাড়, পুংলিঙ্গ: el descuento। del diez por ciento মানে দশ শতাংশের।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "descuento": "ছাড়" }
     examples:
       "Hay un descuento del diez por ciento.":
-        bases: { "un": "একটা", "del": "-এর, -র" }
+        native: "দশ শতাংশ ছাড় আছে।"
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "descuento": "ছাড়", "del": "-এর, -র", "por": "প্রতি", "ciento": "একশো" }
       "¿Tienen descuento para estudiantes?":
-        bases: { "para": "জন্য", "estudiantes": "ছাত্র; ছাত্রী" }
+        native: "ছাত্রছাত্রীদের জন্য ছাড় আছে?"
+        bases: { "descuento": "ছাড়", "para": "জন্য", "estudiantes": "ছাত্র; ছাত্রী" }
   "es-1213":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "দাম কমানো; সেল"
+    notes:
+      "n1": "rebaja মানে দাম কমানো, স্ত্রীলিঙ্গ। বহুবচন las rebajas মানে সেলের সময়, যখন গোটা দোকানে দাম কম।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "rebaja": "দাম কমানো" }
     examples:
       "Las rebajas empiezan el lunes.":
-        bases: { "empiezan": "শুরু করা; শুরু হওয়া" }
+        native: "সেল সোমবার থেকে শুরু।"
+        bases:
+          "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "rebajas": "সেল; ছাড়"
+          "empiezan": "শুরু করা; শুরু হওয়া"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
       "Esta camisa está en rebaja.":
-        bases: { "en": "-এ; ওপরে" }
+        native: "এই শার্টটা সেলে আছে।"
+        bases: { "en": "-এ; ওপরে", "rebaja": "সেল; ছাড়", "Esta": "এই" }
   "es-1214":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "রসিদ"
+    notes:
+      "n1": "recibo মানে দেওয়া টাকার রসিদ, পুংলিঙ্গ: el recibo। পরে মেটানোর বিল হলো factura।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "recibo": "রসিদ" }
     examples:
       "¿Me da el recibo, por favor?":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য", "Me": "আমাকে", "favor": "অনুগ্রহ" }
+        native: "রসিদটা দেবেন, প্লিজ?"
+        bases: { "da": "দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "recibo": "রসিদ", "por": "জন্য", "Me": "আমাকে", "favor": "অনুগ্রহ" }
       "Guarde el recibo para devolver la camisa.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শার্টটা ফেরত দেওয়ার জন্য রসিদটা রেখে দিন।"
+        bases:
+          "Guarde": "তুলে রাখা"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "recibo": "রসিদ"
+          "para": "জন্য"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1215":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ট্রলি"
+    notes:
+      "n1": "carrito মানে ছোট ঠেলাগাড়ি, ট্রলি, পুংলিঙ্গ: el carrito। সুপারমার্কেটে un carrito নেয়, আর ঝুড়ি হলো cesta।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "carrito": "ট্রলি" }
     examples:
       "Pongo la compra en el carrito.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি বাজারটা ট্রলিতে রাখি।"
+        bases: { "Pongo": "রাখা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "carrito": "ট্রলি" }
       "Necesito un carrito grande.":
-        bases: { "un": "একটা" }
+        native: "আমার একটা বড় ট্রলি লাগবে।"
+        bases: { "un": "একটা", "carrito": "ট্রলি" }
   "es-1216":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ঝুড়ি"
+    notes:
+      "n1": "cesta মানে হাতে নেওয়ার ঝুড়ি, স্ত্রীলিঙ্গ: la cesta। চাকা দেওয়া ট্রলি হলো el carrito।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cesta": "ঝুড়ি" }
     examples:
       "Llevo una cesta, no un carrito.":
-        bases: { "una": "একটা", "un": "একটা" }
+        native: "আমার হাতে ঝুড়ি, ট্রলি নয়।"
+        bases: { "una": "একটা", "cesta": "ঝুড়ি", "un": "একটা" }
       "La cesta es pequeña.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ঝুড়িটা ছোট।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cesta": "ঝুড়ি" }
   "es-1217":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা" }
+    native: "শপিং মল"
+    notes:
+      "n1": "centro comercial মানে শপিং মল, পুংলিঙ্গ: el centro comercial।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা", "comercial": "ব্যবসার; বাণিজ্যিক" }
     examples:
       "El centro comercial está cerca.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা" }
+        native: "মলটা কাছেই।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "centro": "সেন্টার; মাঝের এলাকা", "comercial": "ব্যবসার; বাণিজ্যিক" }
       "Voy al centro comercial el sábado.":
-        bases: { "al": "-এ; -র দিকে (a + el)", "centro": "সেন্টার; মাঝের এলাকা" }
+        native: "আমি শনিবার মলে যাই।"
+        bases:
+          "al": "-এ; -র দিকে (a + el)"
+          "centro": "সেন্টার; মাঝের এলাকা"
+          "comercial": "ব্যবসার; বাণিজ্যিক"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
   "es-1218":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "দোকানের শোকেস"
+    notes:
+      "n1": "escaparate মানে দোকানের শোকেস, পুংলিঙ্গ: el escaparate। বাইরে থেকে দেখানোর জন্য জিনিস সাজানো থাকে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "escaparate": "দোকানের শোকেস" }
     examples:
       "Miro el escaparate de la tienda.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি দোকানের শোকেসটা দেখি।"
+        bases:
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "escaparate": "দোকানের শোকেস"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "El vestido está en el escaparate.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "ড্রেসটা শোকেসে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "escaparate": "দোকানের শোকেস" }
   "es-1219":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ক্যাশিয়ার"
+    notes:
+      "n1": "cajera মানে মহিলা ক্যাশিয়ার, স্ত্রীলিঙ্গ: la cajera। পুরুষ হলে cajero।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cajera": "ক্যাশিয়ার" }
     examples:
       "La cajera cobra la compra.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ক্যাশিয়ার জিনিসের দাম নেয়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cajera": "ক্যাশিয়ার" }
       "Pregunto a la cajera el precio.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি ক্যাশিয়ারকে দাম জিজ্ঞেস করি।"
+        bases:
+          "Pregunto": "জিজ্ঞেস করা"
+          "a": "-কে (মানুষের আগে)"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "cajera": "ক্যাশিয়ার"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
   "es-1220":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "নগদ; ক্যাশ"
+    notes:
+      "n1": "efectivo মানে নগদ, নোট আর কয়েন, পুংলিঙ্গ: el efectivo। pagar en efectivo মানে নগদে দেওয়া।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "efectivo": "নগদ; ক্যাশ" }
     examples:
       "¿Puedo pagar en efectivo?":
-        bases: { "en": "মধ্যে" }
+        native: "নগদে দিতে পারি?"
+        bases: { "Puedo": "পারা", "en": "মধ্যে", "efectivo": "নগদ; ক্যাশ" }
       "Prefiero pagar con efectivo.":
-        bases: { "con": "সঙ্গে" }
+        native: "আমার নগদে দেওয়াই বেশি পছন্দ।"
+        bases: { "Prefiero": "বেশি পছন্দ করা", "con": "সঙ্গে", "efectivo": "নগদ; ক্যাশ" }
   "es-1221":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "উপহার; গিফট"
+    notes:
+      "n1": "regalo মানে উপহার, পুংলিঙ্গ: el regalo। para মানে 'জন্য': para mi madre, আমার মায়ের জন্য।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "regalo": "উপহার" }
     examples:
       "Es un regalo para mi madre.":
-        bases: { "un": "একটা", "para": "জন্য" }
+        native: "এটা আমার মায়ের জন্য উপহার।"
+        bases: { "un": "একটা", "regalo": "উপহার", "para": "জন্য" }
       "Compro un regalo para mi padre.":
-        bases: { "un": "একটা", "para": "জন্য" }
+        native: "আমি বাবার জন্য একটা উপহার কিনি।"
+        bases: { "un": "একটা", "regalo": "উপহার", "para": "জন্য" }
   "es-1222":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বিল; ইনভয়েস"
+    notes:
+      "n1": "factura মানে বিল, কত দিতে হবে তা লেখা থাকে, স্ত্রীলিঙ্গ: la factura। দোকানের রসিদ হলো el recibo।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "factura": "বিল" }
     examples:
       "La factura es de cien euros.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "বিলটা একশো ইউরোর।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "factura": "বিল", "de": "-এর, -র", "euros": "ইউরো" }
+      "¿Necesita factura?":
+        native: "আপনার কি বিল লাগবে?"
+        bases: { "factura": "ইনভয়েস" }
   "es-1223":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "দামের ট্যাগ; লেবেল"
+    notes:
+      "n1": "etiqueta মানে লেবেল বা দামের ট্যাগ, স্ত্রীলিঙ্গ: la etiqueta। দাম এতেই লেখা থাকে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "etiqueta": "লেবেল" }
     examples:
       "El precio está en la etiqueta.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "দাম লেবেলে লেখা আছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "etiqueta": "লেবেল" }
       "Mira la etiqueta: es de talla grande.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "লেবেলটা দেখো: বড় সাইজ।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "etiqueta": "লেবেল", "de": "-এর, -র" }
   "es-1224":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কাউন্টার"
+    notes:
+      "n1": "mostrador মানে দোকান বা ব্যাঙ্কের কাউন্টার, পুংলিঙ্গ: el mostrador। টাকা কাউন্টারে দেয়।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "mostrador": "কাউন্টার" }
     examples:
       "Pago en el mostrador.":
-        bases: { "en": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি কাউন্টারে টাকা দিই।"
+        bases: { "en": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)", "mostrador": "কাউন্টার" }
       "El mostrador está al fondo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কাউন্টারটা পেছনের দিকে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "mostrador": "কাউন্টার"
+          "al": "-এ; দিকে"
+          "fondo": "পেছনের দিক; একেবারে শেষ"
   "es-1225":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "লাইন"
+    notes:
+      "n1": "cola মানে লাইন, স্ত্রীলিঙ্গ: la cola। hacer cola মানে লাইনে দাঁড়ানো।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cola": "লাইন" }
     examples:
       "Hay mucha cola en la caja.":
-        bases: { "en": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ক্যাশ কাউন্টারে লম্বা লাইন।"
+        bases: { "Hay": "থাকা (আছে)", "cola": "লাইন", "en": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Espero en la cola.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি লাইনে অপেক্ষা করি।"
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cola": "লাইন" }
   "es-1226":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বিক্রি; সেল"
+    notes:
+      "n1": "venta মানে বিক্রি, স্ত্রীলিঙ্গ: la venta। কম দামের সেল হলো rebajas।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "venta": "বিক্রি; সেল" }
     examples:
       "Hay venta de ropa hoy.":
-        bases: { "de": "-এর, -র" }
+        native: "আজ জামাকাপড়ের বিক্রি আছে।"
+        bases: { "Hay": "থাকা (আছে)", "venta": "বিক্রি; সেল", "de": "-এর, -র" }
       "La venta empieza el viernes.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বিক্রি শুক্রবার শুরু।"
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "venta": "বিক্রি; সেল"
+          "empieza": "শুরু করা; শুরু হওয়া"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
   "es-1227":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ব্যালেন্স"
+    notes:
+      "n1": "saldo মানে অ্যাকাউন্টে থাকা টাকা, ব্যালেন্স, পুংলিঙ্গ: el saldo।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "saldo": "ব্যালেন্স" }
     examples:
+      "¿Cuál es mi saldo?":
+        native: "আমার ব্যালেন্স কত?"
+        bases: { "saldo": "ব্যালেন্স" }
       "El saldo de la cuenta es bajo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "অ্যাকাউন্টের ব্যালেন্স কম।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "saldo": "ব্যালেন্স"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1228":
+    native: "খরচ করা"
+    notes:
+      "n1": "gastar মানে টাকা খরচ করা বা কিছু শেষ করে ফেলা। gastar mucho মানে অনেক খরচ করা।"
     examples:
+      "No quiero gastar mucho dinero.":
+        native: "আমি বেশি টাকা খরচ করতে চাই না।"
+        bases: { "gastar": "খরচ করা" }
       "Gasto mucho en ropa.":
-        bases: { "en": "-এ; ওপরে" }
+        native: "আমি জামাকাপড়ে অনেক খরচ করি।"
+        bases: { "Gasto": "খরচ করা", "en": "-এ; ওপরে" }
   "es-1229":
+    native: "বাঁচানো; সাশ্রয় করা"
+    notes:
+      "n1": "ahorrar মানে টাকা জমানো, পরের জন্য রাখা। ahorrar tiempo মানে সময় বাঁচানো।"
     examples:
       "Quiero ahorrar para un viaje.":
-        bases: { "para": "জন্য", "un": "একটা", "viaje": "সফর; যাত্রা" }
+        native: "আমি বেড়ানোর জন্য টাকা জমাতে চাই।"
+        bases: { "ahorrar": "বাঁচানো; সাশ্রয় করা", "para": "জন্য", "un": "একটা", "viaje": "সফর; যাত্রা" }
+      "Ahorro dinero cada mes.":
+        native: "আমি প্রতি মাসে টাকা জমাই।"
+        bases: { "Ahorro": "জমানো; বাঁচানো" }
   "es-1230":
+    native: "ফেরত দেওয়া"
+    notes:
+      "n1": "devolver মানে কিছু ফেরত দেওয়া, বা কেনা জিনিস ফেরত দেওয়া। বর্তমানে মূলের o হয় ue: devuelvo, devuelves।"
     examples:
       "Quiero devolver esta camisa.":
-        bases: { "esta": "এই" }
+        native: "আমি এই শার্টটা ফেরত দিতে চাই।"
+        bases: { "devolver": "ফেরত দেওয়া", "esta": "এই" }
       "Puedo devolverlo si no me gusta.":
-        bases: { "Puedo": "পারা", "me": "আমাকে" }
+        native: "পছন্দ না হলে আমি এটা ফেরত দিতে পারি।"
+        bases: { "Puedo": "পারা", "devolverlo": "ফেরত দেওয়া", "si": "যদি", "me": "আমাকে", "gusta": "ভালো লাগা" }
   "es-1231":
+    native: "বেছে নেওয়া"
+    notes:
+      "n1": "elegir মানে বেছে নেওয়া। মূলের e হয় i: elijo, eliges, elige।"
     examples:
       "Elijo la camisa azul.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি নীল শার্টটা বেছে নিই।"
+        bases: { "Elijo": "বেছে নেওয়া", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Es difícil elegir un regalo.":
-        bases: { "un": "একটা" }
+        native: "উপহার বাছা কঠিন।"
+        bases: { "elegir": "বেছে নেওয়া", "un": "একটা" }
   "es-1232":
+    native: "(দাম) নেওয়া"
+    notes:
+      "n1": "cobrar মানে কারও থেকে দাম নেওয়া, বা টাকা পাওয়া। costar আর cobrar দুটোই দামের কথা: costar মানে জিনিসের দাম, cobrar মানে যা নেওয়া হয়।"
     examples:
       "¿Cuánto me cobra?":
-        bases: { "me": "আমাকে" }
+        native: "আপনি কত নেবেন?"
+        bases: { "me": "আমাকে", "cobra": "(দাম) নেওয়া" }
       "Me cobran diez euros.":
-        bases: { "Me": "আমাকে" }
+        native: "ওরা আমার থেকে দশ ইউরো নেয়।"
+        bases: { "Me": "আমাকে", "cobran": "(দাম) নেওয়া", "euros": "ইউরো" }
+  "es-1233":
+    native: "মেনে নেওয়া; গ্রহণ করা"
+    notes:
+      "n1": "aceptar মানে গ্রহণ করা, যেমন কার্ডে টাকা নেওয়া বা প্রস্তাবে রাজি হওয়া।"
+    examples:
+      "Aceptamos tarjeta y efectivo.":
+        native: "আমরা কার্ড আর নগদ দুই-ই নিই।"
+        bases: { "Aceptamos": "নেওয়া; গ্রহণ করা" }
+      "No aceptan billetes grandes.":
+        native: "ওরা বড় নোট নেয় না।"
+        bases: { "aceptan": "নেওয়া; গ্রহণ করা" }
   "es-1234":
+    native: "সেকেন্ড হ্যান্ড; ব্যবহার করা"
+    notes:
+      "n1": "usado মানে ব্যবহার করা, আগে অন্য কারও ছিল। un coche usado মানে সেকেন্ড হ্যান্ড গাড়ি।"
+    bases: { "usado": "সেকেন্ড হ্যান্ড; ব্যবহার করা" }
     examples:
       "Compro un coche usado.":
-        bases: { "un": "একটা" }
+        native: "আমি একটা সেকেন্ড হ্যান্ড গাড়ি কিনি।"
+        bases: { "un": "একটা", "usado": "সেকেন্ড হ্যান্ড; ব্যবহার করা" }
       "La tienda vende libros usados.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "দোকানটা সেকেন্ড হ্যান্ড বই বেচে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "libros": "বই", "usados": "সেকেন্ড হ্যান্ড; ব্যবহার করা" }
   "es-1235":
+    native: "বিনা পয়সায়; ফ্রি"
+    notes:
+      "n1": "gratis মানে ফ্রি, টাকা লাগে না। স্ত্রীলিঙ্গ বা বহুবচনে বদলায় না।"
+    bases: { "gratis": "বিনা পয়সায়; ফ্রি" }
     examples:
       "La entrada es gratis.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ঢুকতে টাকা লাগে না।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "entrada": "ঢোকা; প্রবেশ", "gratis": "বিনা পয়সায়; ফ্রি" }
       "El envío es gratis hoy.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আজ ডেলিভারি ফ্রি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "envío": "ডেলিভারি", "gratis": "বিনা পয়সায়; ফ্রি" }
   "es-1236":
+    native: "শেষ; সোল্ড আউট"
+    notes:
+      "n1": "agotado মানে বিক্রি হয়ে শেষ। স্ত্রীলিঙ্গে agotada: esta talla está agotada।"
+    bases: { "agotado": "শেষ; সোল্ড আউট" }
     examples:
+      "Esta talla está agotada.":
+        native: "এই সাইজটা শেষ।"
+        bases: { "Esta": "এই", "agotada": "শেষ; সোল্ড আউট" }
       "El modelo está agotado.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "মডেলটা শেষ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "modelo": "মডেল", "agotado": "শেষ; সোল্ড আউট" }
   "es-4750":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ওয়ারেন্টি"
+    notes:
+      "n1": "garantía মানে কেনা জিনিসের ওয়ারেন্টি, সারানো বা বদলে দেওয়া সমেত; সাধারণ কথা দেওয়া হলো promesa।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "garantía": "ওয়ারেন্টি" }
     examples:
       "La garantía cubre dos años.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওয়ারেন্টি দু বছরের।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "garantía": "ওয়ারেন্টি", "cubre": "ঢাকা; আওতায় রাখা" }
       "¿Tiene garantía este móvil?":
-        bases: { "este": "এই" }
+        native: "এই মোবাইলটার ওয়ারেন্টি আছে?"
+        bases: { "garantía": "ওয়ারেন্টি", "este": "এই" }
   "es-4751":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ডেলিভারি"
+    notes:
+      "n1": "envío মানে অর্ডারের ডেলিভারি, পুংলিঙ্গ: el envío; পাঠানো পার্সেলও un envío।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "envío": "ডেলিভারি" }
     examples:
       "El envío tarda tres días.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ডেলিভারিতে তিন দিন লাগে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "envío": "ডেলিভারি" }
       "¿Cuánto cuesta el envío?":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ডেলিভারির খরচ কত?"
+        bases: { "Cuánto": "কত", "el": "(পুংলিঙ্গের আর্টিকেল)", "envío": "ডেলিভারি" }
   "es-4752":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ফেরত; রিফান্ড"
+    notes:
+      "n1": "devolución মানে কেনা জিনিস ফেরত, বা তার টাকা ফেরত; ক্রিয়া devolver।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "devolución": "ফেরত; রিফান্ড" }
     examples:
       "Quiero hacer una devolución.":
-        bases: { "una": "একটা" }
+        native: "আমি একটা জিনিস ফেরত দিতে চাই।"
+        bases: { "una": "একটা", "devolución": "ফেরত; রিফান্ড" }
       "Me devuelven el dinero en efectivo.":
+        native: "ওরা আমাকে টাকা নগদে ফেরত দেয়।"
         bases: { "Me": "আমাকে", "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-4753":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ব্র্যান্ড"
+    notes:
+      "n1": "marca মানে জিনিসের ব্র্যান্ড, স্ত্রীলিঙ্গ; দাগ বা চিহ্নকেও marca বলে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "marca": "ব্র্যান্ড" }
     examples:
       "¿Qué marca es este reloj?":
-        bases: { "este": "এই" }
+        native: "এই ঘড়িটা কোন ব্র্যান্ডের?"
+        bases: { "marca": "ব্র্যান্ড", "este": "এই" }
       "Compro siempre la misma marca.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "misma": "একই" }
+        native: "আমি সব সময় একই ব্র্যান্ড কিনি।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "misma": "একই", "marca": "ব্র্যান্ড" }
   "es-4754":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মডেল"
+    notes:
+      "n1": "modelo মানে জিনিসের মডেল বা ডিজাইন, পুংলিঙ্গ: el modelo; ফ্যাশন মডেল মহিলা হলে la modelo, পুরুষ হলে el modelo।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "modelo": "মডেল" }
     examples:
+      "Este modelo es nuevo.":
+        native: "এই মডেলটা নতুন।"
+        bases: { "Este": "এই", "modelo": "মডেল" }
       "¿Hay este modelo en azul?":
-        bases: { "este": "এই", "en": "মধ্যে" }
+        native: "এই মডেলটা নীলে আছে?"
+        bases: { "Hay": "থাকা (আছে)", "este": "এই", "modelo": "মডেল", "en": "মধ্যে" }
   "es-4755":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "গুণমান; কোয়ালিটি"
+    notes:
+      "n1": "calidad মানে গুণমান, স্ত্রীলিঙ্গ: la calidad; de buena calidad মানে ভালো কোয়ালিটির।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "calidad": "গুণমান; কোয়ালিটি" }
     examples:
       "La calidad es muy buena.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কোয়ালিটি খুব ভালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "calidad": "গুণমান; কোয়ালিটি" }
+      "Busco calidad, no precio.":
+        native: "আমি কোয়ালিটি খুঁজি, দাম নয়।"
+        bases: { "calidad": "গুণমান; কোয়ালিটি" }
   "es-4756":
+    native: "দিতে চাওয়া; অফার করা"
+    notes:
+      "n1": "ofrecer মানে দিতে চাওয়া; 'আমি'-র রূপ অনিয়মিত: ofrezco, মূলে c-র আগে z এসে যায়।"
+    bases: { "ofrecer": "দিতে চাওয়া; অফার করা" }
     examples:
       "Le ofrezco un descuento.":
-        bases: { "un": "একটা" }
+        native: "আমি আপনাকে ছাড় দিচ্ছি।"
+        bases: { "Le": "আপনাকে; ওকে", "ofrezco": "দিতে চাওয়া; অফার করা", "un": "একটা" }
+      "¿Qué le ofrezco?":
+        native: "আপনাকে কী দেব?"
+        bases: { "le": "আপনাকে; ওকে", "ofrezco": "দিতে চাওয়া; অফার করা" }
   "es-4757":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কুপন"
+    notes: { "n1": "cupón মানে ছাড়ের কুপন, পুংলিঙ্গ; জোর শেষ অংশে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cupón": "কুপন" }
     examples:
       "¿Tiene un cupón de descuento?":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আপনার কাছে ছাড়ের কুপন আছে?"
+        bases: { "un": "একটা", "cupón": "কুপন", "de": "-এর, -র" }
       "El cupón caduca mañana.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কুপনটার মেয়াদ কাল শেষ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cupón": "কুপন", "caduca": "মেয়াদ শেষ হওয়া" }
   "es-4758":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পিস; একক"
+    notes:
+      "n1": "unidad মানে একটা পিস, স্ত্রীলিঙ্গ: la unidad; por unidad মানে প্রতিটা, যেমন পিস হিসেবে দাম।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "unidad": "পিস; একক" }
     examples:
+      "Cuesta un euro por unidad.":
+        native: "প্রতি পিস এক ইউরো।"
+        bases: { "un": "এক", "por": "প্রতি", "unidad": "পিস; একক" }
       "La unidad cuesta dos euros.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "এক পিসের দাম দু ইউরো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "unidad": "পিস; একক" }
   "es-4759":
+    native: "মাঝারি"
+    notes:
+      "n1": "mediano মানে মাঝারি, pequeño আর grande-র মাঝের সাইজ; স্ত্রীলিঙ্গ বিশেষ্যের সঙ্গে mediana: la talla mediana।"
+    bases: { "mediano": "মাঝারি" }
     examples:
       "Tengo una talla mediana.":
-        bases: { "una": "একটা" }
+        native: "আমার মাঝারি সাইজ লাগে।"
+        bases: { "una": "একটা", "mediana": "মাঝারি" }
       "¿Tiene la camisa en talla mediana?":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "শার্টটা মাঝারি সাইজে আছে?"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "mediana": "মাঝারি" }
   "es-4760":
+    native: "ক্রেডিট কার্ড"
+    notes:
+      "n1": "tarjeta de crédito মানে ক্রেডিট কার্ড, স্ত্রীলিঙ্গ; ডেবিট কার্ড হলো tarjeta de débito, প্রথম দুটো শব্দ এক।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
     examples:
       "¿Aceptan tarjeta de crédito?":
+        native: "আপনারা ক্রেডিট কার্ড নেন?"
         bases: { "de": "-এর, -র" }
       "Pago con tarjeta de crédito.":
-        bases: { "de": "-এর, -র" }
+        native: "আমি ক্রেডিট কার্ডে টাকা দিই।"
+        bases: { "con": "দিয়ে", "de": "-এর, -র" }
   "es-4761":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "সাইনবোর্ড; পোস্টার"
+    notes:
+      "n1": "cartel মানে সাইনবোর্ড বা পোস্টার, পুংলিঙ্গ: el cartel। দেখতে ইংরেজি cartel (অপরাধী দল)-এর মতো, মানে আলাদা।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cartel": "সাইনবোর্ড" }
     examples:
       "El cartel dice que hay rebajas.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "que": "যে", "hay": "থাকা (আছে)" }
+        native: "বোর্ডে লেখা আছে সেল চলছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cartel": "সাইনবোর্ড", "que": "যে", "hay": "থাকা (আছে)" }
       "Hay un cartel en la puerta.":
-        bases: { "un": "একটা", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "দরজায় একটা বোর্ড আছে।"
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "cartel": "সাইনবোর্ড", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-4762":
+    native: "জামাকাপড়ের দোকান"
+    notes:
+      "n1": "tienda de ropa মানে জামাকাপড়ের দোকান, স্ত্রীলিঙ্গ; কী বিক্রি হয় তা de ropa বলে, যেমন tienda de muebles মানে আসবাবের দোকান।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
     examples:
       "Compro en una tienda de ropa.":
+        native: "আমি একটা জামাকাপড়ের দোকানে কিনি।"
         bases: { "en": "মধ্যে", "una": "একটা", "de": "-এর, -র" }
       "La tienda de ropa abre hoy.":
+        native: "জামাকাপড়ের দোকানটা আজ খোলে।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-4763":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "দোকানের কর্মচারী"
+    notes:
+      "n1": "dependiente মানে দোকানের কর্মচারী, পুংলিঙ্গ: el dependiente; মহিলা হলে la dependienta।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "dependiente": "দোকানের কর্মচারী" }
     examples:
       "El dependiente me ayuda.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "me": "আমাকে" }
+        native: "দোকানের কর্মচারী আমাকে সাহায্য করে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "dependiente": "দোকানের কর্মচারী", "me": "আমাকে" }
       "El dependiente tiene la talla.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "দোকানের কর্মচারীর কাছে সাইজটা আছে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "dependiente": "দোকানের কর্মচারী"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-4764":
+    native: "দাম কমানো"
+    notes:
+      "n1": "rebajado মানে দাম কমানো, rebajar (দাম কমানো) থেকে; সেলের ট্যাগে এটাই লেখা থাকে: precio rebajado।"
+    bases: { "rebajado": "দাম কমানো" }
     examples:
+      "Esta camisa está rebajada.":
+        native: "এই শার্টটার দাম কমানো হয়েছে।"
+        bases: { "Esta": "এই", "rebajada": "দাম কমানো" }
       "El precio rebajado es bueno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কমানো দামটা ভালো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "rebajado": "দাম কমানো" }

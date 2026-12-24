@@ -3,196 +3,384 @@ id: "es-bn-calendar"
 kind: "layer"
 core: "es-calendar"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্যালেন্ডার"
+description: "সপ্তাহের বার, মাস, ঋতু, আর তারিখ আর অ্যাপয়েন্টমেন্টের শব্দ। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
+  "es-0957":
+    native: "সপ্তাহের বার"
+    explanation: "সপ্তাহের সাত বার। সবগুলো পুংলিঙ্গ, el-এর সঙ্গে, আর ছোট হাতের অক্ষরে লেখে: el lunes, el martes। একসঙ্গে অভ্যাস করুন।"
+  "es-0965":
+    native: "বছরের মাস"
+    explanation: "বারো মাস। সবগুলো পুংলিঙ্গ, ছোট হাতের অক্ষরে লেখে, আর en-এর পরে আর্টিকেল বসে না: en enero মানে জানুয়ারিতে।"
   "es-0958":
+    native: "সোমবার"
+    notes:
+      "n1": "lunes মানে সোমবার, বেশির ভাগ স্প্যানিশভাষী দেশে সপ্তাহের প্রথম কাজের দিন।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "lunes": "সোমবার" }
     examples:
       "El lunes tengo clase de inglés.":
+        native: "সোমবার আমার ইংরেজির ক্লাস আছে।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "lunes": "সোমবার", "clase": "ক্লাস", "de": "(জোড়ার শব্দ)", "inglés": "ইংরেজি" }
       "Llego a casa el lunes por la noche.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "lunes": "সোমবার", "por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি সোমবার রাতে বাড়ি পৌঁছই।"
+        bases:
+          "a": "-কে; (কোথাও) দিকে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "lunes": "সোমবার"
+          "por": "-এ; সময়ে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-0959":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মঙ্গলবার"
+    notes: { "n1": "martes মানে মঙ্গলবার। সব বারের মতোই ছোট হাতের অক্ষরে লেখে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "martes": "মঙ্গলবার" }
     examples:
       "El martes voy al mercado.":
-        bases: { "al": "-এ; -র দিকে (a + el)", "mercado": "বাজার" }
+        native: "মঙ্গলবার আমি বাজারে যাই।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "martes": "মঙ্গলবার", "al": "-এ; -র দিকে (a + el)", "mercado": "বাজার" }
+      "Hoy es martes.":
+        native: "আজ মঙ্গলবার।"
+        bases: { "martes": "মঙ্গলবার" }
   "es-0960":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বুধবার"
+    notes: { "n1": "miércoles মানে বুধবার। প্রথম e-তে চিহ্ন আছে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "miércoles": "বুধবার" }
     examples:
       "El miércoles hay reunión.":
-        bases: { "hay": "থাকা (আছে)" }
+        native: "বুধবার মিটিং আছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "miércoles": "বুধবার", "hay": "থাকা (আছে)" }
+      "Mañana es miércoles.":
+        native: "কাল বুধবার।"
+        bases: { "miércoles": "বুধবার" }
   "es-0961":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বৃহস্পতিবার"
+    notes: { "n1": "jueves মানে বৃহস্পতিবার।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "jueves": "বৃহস্পতিবার" }
     examples:
       "El jueves hay una fiesta en casa de Ana.":
-        bases: { "hay": "থাকা (আছে)", "una": "একটা", "en": "-এ, -তে", "de": "(জোড়ার শব্দ)", "Ana": "আনা" }
+        native: "বৃহস্পতিবার আনার বাড়িতে পার্টি আছে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "jueves": "বৃহস্পতিবার"
+          "hay": "থাকা (আছে)"
+          "una": "একটা"
+          "en": "-এ, -তে"
+          "de": "(জোড়ার শব্দ)"
+          "Ana": "আনা"
       "El jueves termino el trabajo a las cinco.":
-        bases: { "a": "বাজা (-টায়)", "las": "(ঘড়ির সময়ের আর্টিকেল)" }
+        native: "বৃহস্পতিবার আমি পাঁচটায় কাজ শেষ করি।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "jueves": "বৃহস্পতিবার"
+          "a": "বাজা (-টায়)"
+          "las": "(ঘড়ির সময়ের আর্টিকেল)"
   "es-0962":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "শুক্রবার"
+    notes: { "n1": "viernes মানে শুক্রবার।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "viernes": "শুক্রবার" }
     examples:
+      "El viernes descanso.":
+        native: "শুক্রবার আমি বিশ্রাম নিই।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "viernes": "শুক্রবার" }
       "Nos vemos el viernes.":
-        bases: { "Nos": "আমাদের; একে অন্যকে", "vemos": "দেখা" }
+        native: "শুক্রবার দেখা হবে।"
+        bases: { "Nos": "আমাদের; একে অন্যকে", "vemos": "দেখা", "el": "(পুংলিঙ্গের আর্টিকেল)", "viernes": "শুক্রবার" }
   "es-0963":
+    native: "শনিবার"
+    notes: { "n1": "sábado মানে শনিবার, a-তে চিহ্ন দিয়ে।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "sábado": "শনিবার" }
     examples:
       "El sábado voy al cine.":
-        bases: { "sábado": "শনিবার", "al": "-এ; -র দিকে (a + el)", "cine": "সিনেমা হল" }
+        native: "শনিবার আমি সিনেমায় যাই।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sábado": "শনিবার", "al": "-এ; -র দিকে (a + el)", "cine": "সিনেমা হল" }
       "Los sábados hago la compra.":
-        bases: { "sábados": "শনিবার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি শনিবার শনিবার বাজার করি।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "sábados": "শনিবার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-0964":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "রবিবার"
+    notes: { "n1": "domingo মানে রবিবার।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "domingo": "রবিবার" }
     examples:
+      "El domingo no trabajo.":
+        native: "রবিবার আমি কাজ করি না।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "domingo": "রবিবার" }
       "La tienda está cerrada los domingos.":
+        native: "দোকানটা রবিবার বন্ধ থাকে।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cerrada": "বন্ধ", "los": "(প্রতি) -এ", "domingos": "রবিবার" }
   "es-0966":
+    native: "জানুয়ারি"
+    notes: { "n1": "enero মানে জানুয়ারি, বছরের প্রথম মাস।" }
     examples:
       "En enero hace frío.":
-        bases: { "En": "-এ, -তে" }
+        native: "জানুয়ারিতে ঠান্ডা পড়ে।"
+        bases: { "En": "-এ, -তে", "enero": "জানুয়ারি" }
       "Enero es el primer mes del año.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "primer": "প্রথম", "del": "-এর, -র (de + el)" }
+        native: "জানুয়ারি বছরের প্রথম মাস।"
+        bases: { "Enero": "জানুয়ারি", "el": "(পুংলিঙ্গের আর্টিকেল)", "primer": "প্রথম", "del": "-এর, -র (de + el)" }
   "es-0967":
+    native: "ফেব্রুয়ারি"
+    notes: { "n1": "febrero মানে ফেব্রুয়ারি। সাধারণত আঠাশ দিন।" }
     examples:
       "En febrero hace menos frío.":
-        bases: { "En": "-এ, -তে", "menos": "কম" }
+        native: "ফেব্রুয়ারিতে ঠান্ডা কম।"
+        bases: { "En": "-এ, -তে", "febrero": "ফেব্রুয়ারি", "menos": "কম" }
       "Febrero tiene veintiocho días.":
-        bases: { "días": "দিন" }
+        native: "ফেব্রুয়ারিতে আঠাশ দিন।"
+        bases: { "Febrero": "ফেব্রুয়ারি", "veintiocho": "আঠাশ", "días": "দিন" }
   "es-0968":
+    native: "মার্চ"
+    notes: { "n1": "marzo মানে মার্চ।" }
     examples:
       "En marzo empieza la primavera.":
-        bases: { "En": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মার্চে বসন্ত শুরু হয়।"
+        bases: { "En": "-এ, -তে", "marzo": "মার্চ", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El examen es en marzo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "examen": "পরীক্ষা", "en": "মধ্যে" }
+        native: "পরীক্ষাটা মার্চে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "examen": "পরীক্ষা", "en": "মধ্যে", "marzo": "মার্চ" }
   "es-0969":
+    native: "এপ্রিল"
+    notes: { "n1": "abril মানে এপ্রিল।" }
     examples:
       "En abril llueve mucho.":
-        bases: { "En": "-এ, -তে", "llueve": "বৃষ্টি হওয়া" }
+        native: "এপ্রিলে অনেক বৃষ্টি হয়।"
+        bases: { "En": "-এ, -তে", "abril": "এপ্রিল", "llueve": "বৃষ্টি হওয়া" }
       "Mi reunión es en abril.":
-        bases: { "en": "মধ্যে" }
+        native: "আমার মিটিং এপ্রিলে।"
+        bases: { "en": "মধ্যে", "abril": "এপ্রিল" }
   "es-0970":
     native: "মে"
+    notes: { "n1": "mayo মানে মে।" }
     examples:
       "Mayo es un mes bonito.":
+        native: "মে সুন্দর মাস।"
         bases: { "Mayo": "মে", "un": "একটা" }
       "En mayo hace buen tiempo.":
-        bases: { "En": "-এ, -তে", "mayo": "মে", "buen": "ভালো" }
+        native: "মে মাসে আবহাওয়া ভালো থাকে।"
+        bases: { "En": "-এ, -তে", "mayo": "মে", "buen": "ভালো", "tiempo": "আবহাওয়া" }
   "es-0971":
+    native: "জুন"
+    notes: { "n1": "junio মানে জুন।" }
     examples:
       "En junio empieza el verano.":
-        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "জুনে গরমকাল শুরু হয়।"
+        bases: { "En": "-এ, -তে", "junio": "জুন", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Junio es el sexto mes del año.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
+        native: "জুন বছরের ষষ্ঠ মাস।"
+        bases: { "Junio": "জুন", "el": "(পুংলিঙ্গের আর্টিকেল)", "sexto": "ষষ্ঠ", "del": "-এর, -র (de + el)" }
   "es-0972":
+    native: "জুলাই"
+    notes: { "n1": "julio মানে জুলাই।" }
     examples:
       "En julio hace mucho calor.":
-        bases: { "En": "-এ, -তে", "calor": "গরম; তাপ" }
+        native: "জুলাইয়ে খুব গরম।"
+        bases: { "En": "-এ, -তে", "julio": "জুলাই", "calor": "গরম; তাপ" }
       "Julio es un mes de vacaciones.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "জুলাই ছুটির মাস।"
+        bases: { "Julio": "জুলাই", "un": "একটা", "de": "-এর, -র", "vacaciones": "ছুটি" }
   "es-0973":
+    native: "আগস্ট"
+    notes: { "n1": "agosto মানে আগস্ট।" }
     examples:
       "En agosto mucha gente viaja.":
-        bases: { "En": "-এ, -তে", "gente": "লোক; মানুষ" }
+        native: "আগস্টে অনেকে বেড়াতে যায়।"
+        bases: { "En": "-এ, -তে", "agosto": "আগস্ট", "mucha": "অনেক", "gente": "লোক; মানুষ", "viaja": "বেড়াতে যাওয়া; যাতায়াত করা" }
       "Mi cumpleaños no es en agosto.":
-        bases: { "en": "মধ্যে" }
+        native: "আমার জন্মদিন আগস্টে নয়।"
+        bases: { "en": "মধ্যে", "agosto": "আগস্ট" }
   "es-0974":
+    native: "সেপ্টেম্বর"
+    notes: { "n1": "septiembre মানে সেপ্টেম্বর।" }
     examples:
       "En septiembre empieza el curso.":
-        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "সেপ্টেম্বরে পড়ার বছর শুরু হয়।"
+        bases: { "En": "-এ, -তে", "septiembre": "সেপ্টেম্বর", "el": "(পুংলিঙ্গের আর্টিকেল)", "curso": "পড়ার বছর; কোর্স" }
       "Septiembre tiene treinta días.":
-        bases: { "treinta": "তিরিশ", "días": "দিন" }
+        native: "সেপ্টেম্বরে তিরিশ দিন।"
+        bases: { "Septiembre": "সেপ্টেম্বর", "treinta": "তিরিশ", "días": "দিন" }
   "es-0975":
+    native: "অক্টোবর"
+    notes: { "n1": "octubre মানে অক্টোবর।" }
     examples:
       "En octubre cambia el tiempo.":
-        bases: { "En": "-এ, -তে", "cambia": "বদলানো", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "অক্টোবরে আবহাওয়া বদলায়।"
+        bases: { "En": "-এ, -তে", "octubre": "অক্টোবর", "cambia": "বদলানো", "el": "(পুংলিঙ্গের আর্টিকেল)", "tiempo": "আবহাওয়া" }
       "Octubre es un mes de otoño.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "অক্টোবর শরতের মাস।"
+        bases: { "Octubre": "অক্টোবর", "un": "একটা", "de": "-এর, -র" }
   "es-0976":
+    native: "নভেম্বর"
+    notes: { "n1": "noviembre মানে নভেম্বর।" }
     examples:
       "En noviembre hace frío y llueve.":
-        bases: { "En": "-এ, -তে", "llueve": "বৃষ্টি হওয়া" }
+        native: "নভেম্বরে ঠান্ডা পড়ে আর বৃষ্টি হয়।"
+        bases: { "En": "-এ, -তে", "noviembre": "নভেম্বর", "llueve": "বৃষ্টি হওয়া" }
       "La fiesta es en noviembre.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "পার্টিটা নভেম্বরে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "noviembre": "নভেম্বর" }
   "es-0977":
+    native: "ডিসেম্বর"
+    notes: { "n1": "diciembre মানে ডিসেম্বর।" }
     examples:
       "En diciembre hay muchas fiestas.":
-        bases: { "En": "-এ, -তে", "hay": "থাকা (আছে)" }
+        native: "ডিসেম্বরে অনেক উৎসব।"
+        bases: { "En": "-এ, -তে", "diciembre": "ডিসেম্বর", "hay": "থাকা (আছে)", "muchas": "অনেক", "fiestas": "উৎসব; ছুটি" }
       "Mi hermano cumple años en diciembre.":
-        bases: { "hermano": "ভাই", "en": "মধ্যে" }
+        native: "আমার ভাইয়ের জন্মদিন ডিসেম্বরে।"
+        bases: { "hermano": "ভাই", "cumple": "পূর্ণ করা", "años": "বছর", "en": "মধ্যে", "diciembre": "ডিসেম্বর" }
   "es-0980":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মাস"
+    notes: { "n1": "mes মানে মাস। el mes que viene মানে সামনের মাস।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "mes": "মাস" }
     examples:
       "El mes que viene voy a Lima.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "que": "যে", "viene": "আসা", "a": "-কে; (কোথাও) দিকে", "Lima": "লিমা" }
+        native: "সামনের মাসে আমি লিমা যাচ্ছি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "mes": "মাস", "que": "যে", "viene": "আসা", "a": "-কে; (কোথাও) দিকে", "Lima": "লিমা" }
+      "Este mes trabajo mucho.":
+        native: "এই মাসে আমি অনেক কাজ করছি।"
+        bases: { "Este": "এই", "mes": "মাস" }
   "es-0984":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ক্যালেন্ডার"
+    notes: { "n1": "calendario মানে ক্যালেন্ডার, দেওয়ালের, কাগজের বা ফোনের।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "calendario": "ক্যালেন্ডার" }
     examples:
       "El calendario está en la cocina.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ক্যালেন্ডারটা রান্নাঘরে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "calendario": "ক্যালেন্ডার"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Miro el calendario cada mañana.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি রোজ সকালে ক্যালেন্ডার দেখি।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "calendario": "ক্যালেন্ডার" }
   "es-0985":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ডায়েরি; প্ল্যানার"
+    notes:
+      "n1": "la agenda মানে অ্যাপয়েন্টমেন্ট লেখার ডায়েরি, কাগজে বা ফোনে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "agenda": "ডায়েরি" }
     examples:
       "Escribo la cita en la agenda.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "আমি অ্যাপয়েন্টমেন্টটা ডায়েরিতে লিখি।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "agenda": "ডায়েরি", "en": "মধ্যে" }
       "La agenda de Ana está llena.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Ana": "আনা", "llena": "ভরা" }
+        native: "আনার ডায়েরি ভর্তি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "agenda": "ডায়েরি", "de": "-এর, -র", "Ana": "আনা", "llena": "ভরা" }
+  "es-0986":
+    native: "গত পরশু"
+    notes: { "n1": "anteayer মানে গত পরশু। ayer মানে গতকাল।" }
+    examples:
+      "Hoy es jueves. Ayer, miércoles, y anteayer, martes.":
+        native: "আজ বৃহস্পতিবার। গতকাল বুধবার ছিল, আর গত পরশু মঙ্গলবার।"
+        bases: { "anteayer": "গত পরশু" }
+      "¿Qué día es anteayer?":
+        native: "গত পরশু কী বার ছিল?"
+        bases: { "anteayer": "গত পরশু" }
   "es-0978":
     native: "কাল, আগামীকাল"
+    notes:
+      "n1": "একা mañana মানে আগামীকাল। la mañana মানে সকাল, আর pasado mañana মানে আগামী পরশু।"
+      "h1": "la mañana (সকাল)-ও একই বানান। এটা মানে আগামীকাল।"
     examples:
       "Mañana tengo una cita.":
+        native: "কাল আমার অ্যাপয়েন্টমেন্ট আছে।"
         bases: { "Mañana": "কাল, আগামীকাল", "una": "একটা" }
       "Hasta mañana, Ana.":
-        bases: { "mañana": "কাল, আগামীকাল", "Ana": "আনা" }
+        native: "কাল দেখা হবে, আনা।"
+        bases: { "Hasta": "পর্যন্ত", "mañana": "কাল, আগামীকাল", "Ana": "আনা" }
   "es-0987":
+    native: "গত; আগের"
+    notes:
+      "n1": "pasado মানে গত বা আগের: el año pasado, গত বছর। pasado mañana মানে আগামী পরশু।"
     examples:
       "Pasado mañana tengo una reunión.":
-        bases: { "una": "একটা" }
+        native: "পরশু আমার মিটিং আছে।"
+        bases: { "Pasado": "গত (এখানে: ...-এর পরে)", "una": "একটা" }
+      "Pasado mañana es sábado.":
+        native: "পরশু শনিবার।"
+        bases: { "Pasado": "গত (এখানে: ...-এর পরে)" }
   "es-0988":
+    native: "পরের"
+    notes: { "n1": "próximo মানে পরের। la próxima semana মানে সামনের সপ্তাহ।" }
     examples:
       "El próximo lunes voy al médico.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)", "médico": "ডাক্তার" }
+        native: "সামনের সোমবার আমি ডাক্তারের কাছে যাচ্ছি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "próximo": "পরের", "al": "-এ; -র দিকে (a + el)", "médico": "ডাক্তার" }
       "La próxima cita es el jueves.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পরের অ্যাপয়েন্টমেন্ট বৃহস্পতিবার।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "próxima": "পরের", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-0979":
+    native: "পার্টি; উৎসবের ছুটি"
+    notes:
+      "n1": "fiesta মানে পার্টি, বা সরকারি ছুটি। hoy es fiesta মানে আজ ছুটি।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fiesta": "পার্টি; উৎসব" }
     examples:
       "Hay una fiesta en casa de Ana el sábado.":
-        bases: { "una": "একটা", "fiesta": "পার্টি; উৎসব", "en": "-এ, -তে", "de": "-এর, -র", "Ana": "আনা" }
+        native: "শনিবার আনার বাড়িতে পার্টি আছে।"
+        bases:
+          "Hay": "থাকা (আছে)"
+          "una": "একটা"
+          "fiesta": "পার্টি; উৎসব"
+          "en": "-এ, -তে"
+          "de": "-এর, -র"
+          "Ana": "আনা"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+      "Hoy no es fiesta.":
+        native: "আজ ছুটি নয়।"
+        bases: { "fiesta": "উৎসবের ছুটি; পার্টি" }
   "es-0989":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বার্ষিকী"
+    notes:
+      "n1": "aniversario মানে বার্ষিকী, প্রতি বছর ফিরে আসা দিন। el aniversario de boda মানে বিবাহবার্ষিকী।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "aniversario": "বার্ষিকী" }
     examples:
       "Mañana es el aniversario de mis padres.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "mis": "আমার" }
+        native: "কাল আমার বাবা-মায়ের বিবাহবার্ষিকী।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "aniversario": "বার্ষিকী", "de": "-এর, -র", "mis": "আমার", "padres": "বাবা-মা" }
       "El aniversario de boda es en mayo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "en": "মধ্যে" }
+        native: "বিবাহবার্ষিকী মে মাসে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "aniversario": "বার্ষিকী", "de": "-এর, -র", "boda": "বিয়ে", "en": "মধ্যে" }
   "es-0982":
+    native: "গরমকাল"
+    notes: { "n1": "verano মানে গরমকাল। en verano মানে গরমকালে।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "verano": "গরমকাল" }
     examples:
       "En verano hace calor.":
+        native: "গরমকালে গরম পড়ে।"
         bases: { "En": "-এ, -তে", "verano": "গরমকাল", "calor": "গরম; তাপ" }
       "El verano es mi estación favorita.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "verano": "গরমকাল" }
+        native: "গরমকাল আমার প্রিয় ঋতু।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "verano": "গরমকাল", "favorita": "প্রিয়; পছন্দের", "estación": "ঋতু" }
   "es-0983":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "শরৎকাল"
+    notes: { "n1": "otoño মানে শরৎকাল, গরম আর শীতের মাঝের ঋতু।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "otoño": "শরৎকাল" }
     examples:
       "En otoño llueve mucho.":
-        bases: { "En": "-এ, -তে", "llueve": "বৃষ্টি হওয়া" }
+        native: "শরৎকালে অনেক বৃষ্টি হয়।"
+        bases: { "En": "-এ, -তে", "otoño": "শরৎকাল", "llueve": "বৃষ্টি হওয়া" }
       "El otoño empieza en septiembre.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "শরৎকাল সেপ্টেম্বরে শুরু হয়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "otoño": "শরৎকাল", "en": "মধ্যে" }
   "es-0990":
+    native: "শীতকাল"
+    notes: { "n1": "invierno মানে শীতকাল।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "invierno": "শীতকাল" }
     examples:
       "En invierno hace frío.":
+        native: "শীতকালে ঠান্ডা পড়ে।"
         bases: { "En": "-এ, -তে", "invierno": "শীতকাল" }
       "Mi cumpleaños es en invierno.":
+        native: "আমার জন্মদিন শীতকালে।"
         bases: { "en": "মধ্যে", "invierno": "শীতকাল" }
   "es-0981":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বসন্তকাল"
+    notes: { "n1": "primavera মানে বসন্তকাল।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "primavera": "বসন্তকাল" }
     examples:
       "En primavera hace buen tiempo.":
-        bases: { "En": "-এ, -তে", "buen": "ভালো" }
+        native: "বসন্তকালে আবহাওয়া ভালো থাকে।"
+        bases: { "En": "-এ, -তে", "primavera": "বসন্তকাল", "buen": "ভালো", "tiempo": "আবহাওয়া" }
       "Me gusta la primavera.":
-        bases: { "gusta": "ভালো লাগা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার বসন্তকাল ভালো লাগে।"
+        bases: { "Me": "আমার; আমাকে", "gusta": "ভালো লাগা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "primavera": "বসন্তকাল" }

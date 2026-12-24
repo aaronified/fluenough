@@ -43,7 +43,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El artículo es sobre el tiempo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sobre": "ওপরে; ওপর দিয়ে" }
       "Escribo un artículo para la revista.":
         bases: { "un": "একটা", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2058":
@@ -189,7 +189,10 @@ cards:
       "Leo la columna de opinión.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
       "La columna es sobre el deporte.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases:
+          "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "sobre": "ওপরে; ওপর দিয়ে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
   "es-2078":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -219,7 +222,10 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El reportaje es sobre la pobreza.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "sobre": "ওপরে; ওপর দিয়ে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Veo un reportaje de la guerra.":
         bases: { "un": "একটা", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2082":
@@ -228,7 +234,7 @@ cards:
       "El suceso ocurre de noche.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
       "Leo sobre el suceso en el periódico.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        bases: { "sobre": "ওপরে; ওপর দিয়ে", "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-2083":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:

@@ -3,8 +3,26 @@ id: "es-hi-grammar-reflexives"
 kind: "layer"
 core: "es-grammar-reflexives"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "स्पेनिश की -se वाली क्रियाएँ"
+description: "इन क्रियाओं में काम करने वाले पर ही लौटता है: me lavo, मैं ख़ुद को धोता हूँ। सर्वनाम क्रिया से पहले आता है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "वर्तमान में -se वाली क्रियाएँ"
   slot_name: "व्यक्ति"
   prompt: "{lemma} ({gloss}): {slot}"
+  slots:
+    "yo": "मैं"
+    "tú": "तुम (एक)"
+    "él/ella": "वह (और usted, आप)"
+    "nosotros": "हम"
+    "vosotros": "तुम लोग (स्पेन में)"
+    "ellos": "वे (और ustedes, आप लोग)"
+  entries:
+    "lavarse": "(अपने हाथ-मुँह) धोना"
+    "levantarse": "उठना (बिस्तर से)"
+    "ducharse": "शावर लेना; नहाना"
+    "despertarse": "जागना"
+    "vestirse": "कपड़े पहनना"
+    "acostarse": "सोने जाना; लेटना"
+  notes: "सर्वनाम me, te, se, nos, os, se हैं और क्रिया से पहले आते हैं। se 'वह', usted और 'वे' सबके लिए है, इसलिए se levanta का मतलब 'वह उठता है' भी है और 'आप उठते हैं' भी। तीन क्रियाएँ yo, tú, él/ella और ellos में मूल बदलती हैं: me despierto, me visto, me acuesto; nos despertamos, nos vestimos और nos acostamos में मूल वही रहता है। स्पेन में vosotros के साथ os आता है: os laváis। लैटिन अमेरिका में vosotros की जगह ustedes है, se के साथ: ustedes se levantan।"

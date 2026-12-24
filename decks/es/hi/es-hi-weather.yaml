@@ -3,250 +3,498 @@ id: "es-hi-weather"
 kind: "layer"
 core: "es-weather"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मौसम"
+description: "मौसम: आसमान, बारिश, बर्फ़, हवा, गरमी और ठंड, और मौसम कैसा है यह बताने के शब्द। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1112":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मौसम"
+    notes:
+      "n1": "tiempo यानी मौसम, आज आसमान और हवा कैसी है। 'समय' भी यही है: no tengo tiempo; ¿Qué tiempo hace? यानी मौसम कैसा है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "tiempo": "मौसम" }
     examples:
+      "¿Qué tiempo hace hoy?":
+        native: "आज मौसम कैसा है?"
+        bases: { "tiempo": "मौसम" }
       "El tiempo es bueno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "मौसम अच्छा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "tiempo": "मौसम" }
   "es-1113":
+    native: "धूप; सूरज"
+    notes: { "n1": "sol यानी सूरज, पुल्लिंग: el sol। hace sol यानी धूप है।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "sol": "धूप; सूरज" }
     examples:
       "Hoy hay sol.":
+        native: "आज धूप है।"
         bases: { "hay": "होना (मौजूद)", "sol": "धूप; सूरज" }
       "El sol brilla en verano.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sol": "धूप; सूरज", "en": "में" }
+        native: "गर्मियों में सूरज चमकता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sol": "धूप; सूरज", "brilla": "चमकना", "en": "में" }
   "es-1114":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बारिश"
+    notes:
+      "n1": "lluvia यानी बारिश। बारिश होना की क्रिया llover है: llueve, बारिश होती है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "lluvia": "बारिश" }
     examples:
       "Hoy hay lluvia.":
-        bases: { "hay": "होना (मौजूद)" }
+        native: "आज बारिश है।"
+        bases: { "hay": "होना (मौजूद)", "lluvia": "बारिश" }
       "Hay lluvia en la ciudad.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "शहर में बारिश हो रही है।"
+        bases: { "Hay": "होना (मौजूद)", "lluvia": "बारिश", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1115":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "हवा"
+    notes:
+      "n1": "viento यानी हवा, पुल्लिंग: el viento। hace viento यानी हवा चल रही है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "viento": "हवा" }
     examples:
+      "Hace viento hoy.":
+        native: "आज हवा चल रही है।"
+        bases: { "viento": "हवा" }
       "El viento es fuerte.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "हवा तेज़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "viento": "हवा" }
   "es-1116":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बर्फ़"
+    notes:
+      "n1": "nieve यानी आसमान से गिरने वाली बर्फ़, स्त्रीलिंग: la nieve। क्रिया nevar है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "nieve": "बर्फ़" }
     examples:
       "En invierno hay nieve.":
-        bases: { "En": "में", "hay": "होना (मौजूद)" }
+        native: "सर्दियों में बर्फ़ पड़ती है।"
+        bases: { "En": "में", "hay": "होना (मौजूद)", "nieve": "बर्फ़" }
       "La nieve es blanca.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बर्फ़ सफ़ेद होती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "nieve": "बर्फ़", "blanca": "सफ़ेद" }
   "es-1117":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बादल"
+    notes:
+      "n1": "nube यानी बादल, स्त्रीलिंग: la nube। hay nubes यानी बादल हैं, बहुवचन nubes।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "nube": "बादल" }
     examples:
       "Hoy hay nubes.":
-        bases: { "hay": "होना (मौजूद)" }
+        native: "आज बादल हैं।"
+        bases: { "hay": "होना (मौजूद)", "nubes": "बादल" }
       "Una nube grande está en el cielo.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
+        native: "आसमान में एक बड़ा बादल है।"
+        bases: { "Una": "एक", "nube": "बादल", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
   "es-1118":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कोहरा; धुंध"
+    notes:
+      "n1": "niebla यानी कोहरा, स्त्रीलिंग: la niebla। ज़मीन के पास बादल जैसा होता है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "niebla": "कोहरा; धुंध" }
     examples:
       "Por la mañana hay niebla.":
-        bases: { "Por": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
+        native: "सुबह कोहरा होता है।"
+        bases: { "Por": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)", "niebla": "कोहरा; धुंध" }
       "Con niebla no veo bien.":
-        bases: { "veo": "देखना" }
+        native: "कोहरे में मुझे ठीक से नहीं दिखता।"
+        bases: { "Con": "के साथ", "niebla": "कोहरा; धुंध", "veo": "देखना" }
   "es-1119":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "तूफ़ान"
+    notes:
+      "n1": "tormenta यानी तूफ़ान, बारिश, हवा या गरज के साथ, स्त्रीलिंग: la tormenta।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tormenta": "तूफ़ान" }
     examples:
       "Esta noche hay una tormenta.":
-        bases: { "hay": "होना (मौजूद)", "una": "एक" }
+        native: "आज रात तूफ़ान है।"
+        bases: { "Esta": "यह", "hay": "होना (मौजूद)", "una": "एक", "tormenta": "तूफ़ान" }
       "La tormenta es muy fuerte.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "तूफ़ान बहुत तेज़ है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tormenta": "तूफ़ान" }
   "es-1120":
+    native: "गरमी"
+    notes:
+      "n1": "calor यानी गरमी, पुल्लिंग। hace calor यानी बाहर गरमी है; tener calor यानी किसी को गरमी लग रही है।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "calor": "गरमी" }
     examples:
       "Hace mucho calor en verano.":
+        native: "गर्मियों में बहुत गरमी होती है।"
         bases: { "calor": "गरमी", "en": "में" }
       "Tengo calor.":
+        native: "मुझे गरमी लग रही है।"
         bases: { "calor": "गरमी" }
   "es-1121":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "तापमान"
+    notes:
+      "n1": "temperatura यानी तापमान, स्त्रीलिंग: la temperatura। grados (डिग्री) में बताते हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "temperatura": "तापमान" }
     examples:
       "La temperatura hoy es alta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "आज तापमान ज़्यादा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "temperatura": "तापमान" }
       "¿Cuál es la temperatura?":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "तापमान कितना है?"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "temperatura": "तापमान" }
   "es-1122":
+    native: "आसमान"
+    notes:
+      "n1": "cielo यानी आसमान, पुल्लिंग: el cielo। वह azul, gris या nublado हो सकता है।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
     examples:
       "El cielo está azul.":
+        native: "आसमान नीला है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
       "Hoy el cielo está gris.":
+        native: "आज आसमान धूसर है।"
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
   "es-1123":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "छाता"
+    notes:
+      "n1": "paraguas यानी छाता, पुल्लिंग, और बहुवचन में भी वही: el paraguas, los paraguas। यह बारिश का छाता है, धूप वाला नहीं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "paraguas": "छाता" }
     examples:
       "Lleva el paraguas, va a llover.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर" }
+        native: "छाता ले जाओ, बारिश होने वाली है।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "paraguas": "छाता", "llover": "बारिश होना", "a": "को; (किसी जगह) की ओर" }
       "No olvides el paraguas.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "छाता मत भूलना।"
+        bases: { "olvides": "भूलना", "el": "(पुल्लिंग का आर्टिकल)", "paraguas": "छाता" }
   "es-1124":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "डिग्री"
+    notes:
+      "n1": "grado यानी तापमान की डिग्री, पुल्लिंग: veinte grados, बीस डिग्री। hay cinco grados यानी बाहर पाँच डिग्री है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "grado": "डिग्री" }
     examples:
       "Hoy hay veinte grados.":
-        bases: { "hay": "होना (मौजूद)" }
+        native: "आज बीस डिग्री है।"
+        bases: { "hay": "होना (मौजूद)", "grados": "डिग्री" }
       "Hay cinco grados en la calle.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बाहर पाँच डिग्री है।"
+        bases: { "Hay": "होना (मौजूद)", "grados": "डिग्री", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1125":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बादलों की गरज"
+    notes:
+      "n1": "trueno यानी बादलों की गरज, पुल्लिंग: el trueno। बिजली की चमक rayo है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "trueno": "बादलों की गरज" }
     examples:
       "Se oye un trueno.":
-        bases: { "Se": "(कोई भी, आम तौर पर)", "un": "एक" }
+        native: "बादल की गरज सुनाई देती है।"
+        bases: { "Se": "(कोई भी, आम तौर पर)", "oye": "सुनना", "un": "एक", "trueno": "बादलों की गरज" }
       "El trueno suena muy fuerte.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "गरज बहुत ज़ोर की है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "trueno": "बादलों की गरज", "suena": "बजना; आवाज़ करना" }
   "es-1126":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-  "es-1127":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ओले"
+    notes:
+      "n1": "granizo यानी ओले, पुल्लिंग: el granizo। तूफ़ान में बर्फ़ की छोटी सख़्त गोलियों की तरह गिरते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "granizo": "ओले" }
     examples:
+      "Hoy cae granizo.":
+        native: "आज ओले गिर रहे हैं।"
+        bases: { "cae": "गिरना", "granizo": "ओले" }
+      "Con granizo no salgo.":
+        native: "ओले पड़ रहे हों तो मैं बाहर नहीं जाता।"
+        bases: { "Con": "के साथ", "granizo": "ओले" }
+  "es-1127":
+    native: "नमी"
+    notes:
+      "n1": "humedad यानी हवा की नमी, स्त्रीलिंग: la humedad। उमस वाला मौसम calor y humedad है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "humedad": "नमी" }
+    examples:
+      "Hay mucha humedad hoy.":
+        native: "आज बहुत नमी है।"
+        bases: { "Hay": "होना (मौजूद)", "humedad": "नमी" }
       "La humedad es alta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "नमी ज़्यादा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "humedad": "नमी" }
   "es-1128":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "जलवायु"
+    notes:
+      "n1": "clima यानी जलवायु, किसी जगह का सालों का आम मौसम। आज का मौसम tiempo है, इसलिए el clima de una ciudad, पर el tiempo de hoy।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "clima": "जलवायु" }
     examples:
       "El clima de Madrid es seco.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "Madrid": "मैड्रिड" }
+        native: "मैड्रिड की जलवायु सूखी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "clima": "जलवायु", "de": "का", "Madrid": "मैड्रिड" }
       "El clima cambia mucho.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "जलवायु बहुत बदलती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "clima": "जलवायु" }
   "es-1129":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पूर्वानुमान"
+    notes:
+      "n1": "previsión यानी पूर्वानुमान, स्त्रीलिंग: la previsión del tiempo, मौसम का पूर्वानुमान। del यानी de और el मिलकर।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "previsión": "पूर्वानुमान" }
     examples:
       "Mira la previsión del tiempo.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "del": "का (de + el)" }
+        native: "मौसम का पूर्वानुमान देखो।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "previsión": "पूर्वानुमान", "del": "का (de + el)", "tiempo": "मौसम" }
       "La previsión es buena hoy.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "buena": "अच्छा" }
+        native: "आज का पूर्वानुमान अच्छा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "previsión": "पूर्वानुमान", "buena": "अच्छा" }
   "es-1130":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "इंद्रधनुष"
+    notes:
+      "n1": "arcoíris यानी इंद्रधनुष, पुल्लिंग। बहुवचन में नहीं बदलता: los arcoíris।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "arcoíris": "इंद्रधनुष" }
     examples:
       "Hay un arcoíris en el cielo.":
-        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
+        native: "आसमान में इंद्रधनुष है।"
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "arcoíris": "इंद्रधनुष", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
       "Después de la lluvia sale un arcoíris.":
-        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
+        native: "बारिश के बाद इंद्रधनुष निकलता है।"
+        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)", "un": "एक", "arcoíris": "इंद्रधनुष" }
   "es-1131":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "छाया"
+    notes:
+      "n1": "sombra यानी छाया, स्त्रीलिंग: la sombra। estar a la sombra यानी छाया में होना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "sombra": "छाया" }
     examples:
       "Hace calor, busco la sombra.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "गरमी है, मैं छाया ढूँढ रहा हूँ।"
+        bases: { "calor": "गरमी", "la": "(स्त्रीलिंग का आर्टिकल)", "sombra": "छाया" }
       "Descansamos a la sombra del árbol.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "del": "का (de + el)" }
+        native: "हम पेड़ की छाया में आराम करते हैं।"
+        bases: { "a": "में; पर", "la": "(स्त्रीलिंग का आर्टिकल)", "sombra": "छाया", "del": "का (de + el)", "árbol": "पेड़" }
   "es-1132":
+    native: "बारिश होना"
+    notes:
+      "n1": "llover यानी बारिश होना, और ज़्यादातर एक ही रूप में आता है: llueve। मूल में o बदलकर ue होता है।"
     examples:
+      "Hoy llueve mucho.":
+        native: "आज बहुत बारिश हो रही है।"
+        bases: { "llueve": "बारिश होना" }
       "Mañana puede llover.":
-        bases: { "puede": "सकना" }
+        native: "कल बारिश हो सकती है।"
+        bases: { "puede": "सकना", "llover": "बारिश होना" }
   "es-1133":
+    native: "बर्फ़ पड़ना"
+    notes:
+      "n1": "nevar यानी बर्फ़ पड़ना, और ज़्यादातर एक ही रूप में आता है: nieva। मूल में e बदलकर ie होता है।"
     examples:
       "Hoy nieva en la montaña.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "आज पहाड़ों पर बर्फ़ पड़ रही है।"
+        bases: { "nieva": "बर्फ़ पड़ना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "montaña": "पर्वत; पहाड़" }
+      "Ayer no nevó.":
+        native: "कल बर्फ़ नहीं पड़ी।"
+        bases: { "nevó": "बर्फ़ पड़ना" }
   "es-1134":
+    native: "चमकना"
+    notes: { "n1": "brillar यानी चमकना, जैसे सूरज या चाँद।" }
     examples:
       "El sol brilla.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "सूरज चमक रहा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "brilla": "चमकना" }
       "La luna brilla de noche.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "चाँद रात को चमकता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "luna": "चाँद", "brilla": "चमकना", "de": "को; में (समय)" }
   "es-1135":
+    native: "(हवा का) चलना"
+    notes:
+      "n1": "soplar यानी हवा का चलना: el viento sopla। यह -ar वाली नियमित क्रिया है।"
     examples:
       "Hoy sopla un viento fuerte.":
-        bases: { "un": "एक" }
+        native: "आज तेज़ हवा चल रही है।"
+        bases: { "sopla": "(हवा का) चलना", "un": "एक" }
       "El viento sopla desde el norte.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "desde": "से" }
+        native: "हवा उत्तर से चल रही है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sopla": "(हवा का) चलना", "desde": "से" }
   "es-1136":
+    native: "पाला पड़ना; जमना"
+    notes:
+      "n1": "helar यानी पाला पड़ना, जमना, और ज़्यादातर एक ही रूप में आता है: hiela। मूल में e बदलकर ie होता है। heló बीते काल का रूप है।"
     examples:
+      "Anoche heló.":
+        native: "कल रात पाला पड़ा।"
+        bases: { "Anoche": "कल रात (बीती)", "heló": "पाला पड़ना; जमना" }
       "En invierno hiela.":
-        bases: { "En": "में" }
+        native: "सर्दियों में पाला पड़ता है।"
+        bases: { "En": "में", "hiela": "पाला पड़ना; जमना" }
   "es-1137":
+    native: "धूप वाला (मौसम)"
+    notes: { "n1": "soleado यानी धूप वाला। मौसम और धूप वाली जगह, दोनों के लिए।" }
+    bases: { "soleado": "धूप वाला (मौसम)" }
     examples:
       "Hoy es un día soleado.":
-        bases: { "un": "एक" }
+        native: "आज धूप वाला दिन है।"
+        bases: { "un": "एक", "soleado": "धूप वाला (मौसम)" }
+      "Mañana será soleado.":
+        native: "कल धूप रहेगी।"
+        bases: { "será": "होना", "soleado": "धूप वाला (मौसम)" }
   "es-1138":
+    native: "बादल छाए हुए"
+    notes:
+      "n1": "nublado यानी जब आसमान बादलों से ढका हो। इसका उलटा soleado है।"
+    bases: { "nublado": "बादल छाए हुए" }
     examples:
       "El cielo está nublado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "आसमान में बादल छाए हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "nublado": "बादल छाए हुए" }
+      "Hoy está nublado.":
+        native: "आज बादल छाए हैं।"
+        bases: { "nublado": "बादल छाए हुए" }
   "es-1139":
+    native: "बारिश वाला"
+    notes: { "n1": "lluvioso यानी बारिश वाला, दिन या मौसम जिसमें ख़ूब बारिश हो।" }
+    bases: { "lluvioso": "बारिश वाला" }
     examples:
       "Es un día lluvioso.":
-        bases: { "un": "एक" }
+        native: "बारिश वाला दिन है।"
+        bases: { "un": "एक", "lluvioso": "बारिश वाला" }
       "En abril el tiempo es lluvioso.":
-        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "अप्रैल में मौसम बारिश वाला रहता है।"
+        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)", "lluvioso": "बारिश वाला" }
   "es-1140":
+    native: "तेज़ हवा वाला"
+    notes:
+      "n1": "ventoso यानी जहाँ या जब ख़ूब हवा चले। hace viento से भी यही कहते हैं।"
+    bases: { "ventoso": "तेज़ हवा वाला" }
     examples:
       "La playa es ventosa hoy.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "आज बीच पर तेज़ हवा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "ventosa": "तेज़ हवा वाला" }
       "Hoy es un día muy ventoso.":
-        bases: { "un": "एक" }
+        native: "आज बहुत हवा वाला दिन है।"
+        bases: { "un": "एक", "ventoso": "तेज़ हवा वाला" }
   "es-1141":
+    native: "नम; उमस भरा"
+    notes:
+      "n1": "húmedo यानी नम, हवा में या किसी चीज़ में नमी। mojado यानी पानी से गीला।"
+    bases: { "húmedo": "नम; उमस भरा" }
     examples:
       "El aire es húmedo en verano.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "गर्मियों में हवा में नमी रहती है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aire": "हवा", "húmedo": "नम; उमस भरा", "en": "में" }
       "La ropa está húmeda.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कपड़े नम हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "húmeda": "नम" }
   "es-1142":
+    native: "सुहावना"
+    notes:
+      "n1": "templado यानी न बहुत गरम न बहुत ठंडा, जैसे वसंत का अच्छा दिन।"
+    bases: { "templado": "सुहावना" }
     examples:
       "En primavera el clima es templado.":
-        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "वसंत में मौसम सुहावना रहता है।"
+        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)", "templado": "सुहावना" }
       "Hace un tiempo templado.":
-        bases: { "un": "एक" }
+        native: "मौसम सुहावना है।"
+        bases: { "un": "एक", "templado": "सुहावना" }
   "es-1143":
+    native: "साफ़ (बिना बादल)"
+    notes: { "n1": "despejado यानी साफ़ आसमान, बिना बादल के। nublado का उलटा।" }
+    bases: { "despejado": "साफ़ (बिना बादल)" }
     examples:
       "El cielo está despejado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "आसमान साफ़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "despejado": "साफ़ (बिना बादल)" }
       "Mañana el cielo estará despejado.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "कल आसमान साफ़ रहेगा।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "estará": "होना", "despejado": "साफ़ (बिना बादल)" }
   "es-1144":
+    native: "ठंडक वाला; ताज़ा"
+    notes:
+      "n1": "fresco यानी हल्का ठंडा, पर अच्छा लगने वाला। hace fresco यानी बाहर ठंडक है। गरम के लिए caliente है।"
+    bases: { "fresco": "ठंडक वाला; ताज़ा" }
     examples:
+      "Hoy hace fresco.":
+        native: "आज ठंडक है।"
+        bases: { "fresco": "ठंडक वाला; ताज़ा" }
       "Por la noche hace fresco.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "रात को ठंडक रहती है।"
+        bases: { "Por": "में; के समय", "la": "(स्त्रीलिंग का आर्टिकल)", "fresco": "ठंडक वाला; ताज़ा" }
   "es-4730":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बौछार; अचानक की बारिश"
+    notes:
+      "n1": "chubasco यानी अचानक की, थोड़ी देर की तेज़ बारिश; हल्की फुहार llovizna है। पुल्लिंग: el chubasco।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "chubasco": "बौछार; अचानक की बारिश" }
     examples:
       "Hubo un chubasco por la tarde.":
-        bases: { "un": "एक", "por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)", "tarde": "दोपहर; शाम" }
+        native: "दोपहर बाद एक बौछार पड़ी।"
+        bases:
+          "Hubo": "होना (मौजूद)"
+          "un": "एक"
+          "chubasco": "बौछार; अचानक की बारिश"
+          "por": "में (दिन के पहर के साथ)"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "tarde": "दोपहर; शाम"
       "Un chubasco no dura mucho.":
-        bases: { "Un": "एक" }
+        native: "ऐसी बारिश देर तक नहीं चलती।"
+        bases: { "Un": "एक", "chubasco": "बौछार; अचानक की बारिश" }
   "es-4731":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "हल्की ठंडी हवा का झोंका"
+    notes: { "n1": "हल्की ठंडी हवा, el viento से धीमी। स्त्रीलिंग: la brisa।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "brisa": "हल्की ठंडी हवा का झोंका" }
     examples:
       "Hace una brisa agradable.":
-        bases: { "una": "एक" }
+        native: "अच्छी-सी हवा चल रही है।"
+        bases: { "una": "एक", "brisa": "हल्की ठंडी हवा का झोंका", "agradable": "सुहाना; अच्छा लगने वाला" }
       "Por la noche sopla una brisa fresca.":
-        bases: { "Por": "के समय; में", "la": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
+        native: "रात को ठंडी हवा चलती है।"
+        bases: { "Por": "के समय; में", "la": "(स्त्रीलिंग का आर्टिकल)", "una": "एक", "brisa": "हल्की ठंडी हवा का झोंका" }
   "es-4732":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "फुहार; बूँदाबाँदी"
+    notes:
+      "n1": "हल्की महीन बारिश, lluvia से बहुत कम। स्त्रीलिंग: la llovizna।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "llovizna": "फुहार; बूँदाबाँदी" }
     examples:
       "Hoy cae una llovizna fina.":
-        bases: { "una": "एक" }
+        native: "आज महीन फुहार पड़ रही है।"
+        bases: { "una": "एक", "llovizna": "फुहार; बूँदाबाँदी", "fina": "महीन; बारीक" }
       "La llovizna moja, pero no mucho.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "फुहार भिगोती है, पर ज़्यादा नहीं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "llovizna": "फुहार; बूँदाबाँदी", "moja": "भिगोना" }
   "es-4733":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पाला"
+    notes:
+      "n1": "रात को ज़मीन और पौधों पर जमने वाला पाला। स्त्रीलिंग: la helada। hay helada यानी पाला पड़ा है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "helada": "पाला" }
     examples:
       "Por la mañana hay helada.":
-        bases: { "Por": "में (दिन के पहर के साथ)", "la": "(स्त्रीलिंग का आर्टिकल)", "hay": "होना (मौजूद)" }
+        native: "सुबह पाला पड़ा होता है।"
+        bases:
+          "Por": "में (दिन के पहर के साथ)"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "hay": "होना (मौजूद)"
+          "helada": "पाला"
       "Anoche hubo una helada fuerte.":
-        bases: { "una": "एक" }
+        native: "कल रात ज़ोर का पाला पड़ा।"
+        bases: { "Anoche": "कल रात (बीती)", "hubo": "होना (मौजूद)", "una": "एक", "helada": "पाला" }
   "es-4734":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मूसलाधार बारिश"
+    notes:
+      "n1": "अचानक की बहुत तेज़ बारिश, थोड़ी देर की; हल्की बारिश llovizna है। पुल्लिंग: el aguacero।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "aguacero": "मूसलाधार बारिश" }
     examples:
       "Hubo un aguacero fuerte.":
-        bases: { "un": "एक" }
+        native: "मूसलाधार बारिश हुई।"
+        bases: { "Hubo": "होना (मौजूद)", "un": "एक", "aguacero": "मूसलाधार बारिश" }
       "Con este aguacero no salgo.":
-        bases: { "Con": "के साथ; से", "este": "यह" }
+        native: "इस मूसलाधार बारिश में मैं बाहर नहीं जा रहा।"
+        bases: { "Con": "के साथ; से", "este": "यह", "aguacero": "मूसलाधार बारिश" }
   "es-4735":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पानी का गड्ढा; डबरा"
+    notes:
+      "n1": "ज़मीन पर जमा पानी, ज़्यादातर बारिश के बाद। पुल्लिंग: el charco।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "charco": "पानी का गड्ढा; डबरा" }
     examples:
       "Hay un charco en la calle.":
-        bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "calle": "गली; सड़क" }
+        native: "सड़क पर पानी जमा है।"
+        bases:
+          "Hay": "होना (मौजूद)"
+          "un": "एक"
+          "charco": "पानी का गड्ढा; डबरा"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "calle": "गली; सड़क"
       "Salté el charco.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं जमा पानी के ऊपर से कूद गया।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "charco": "पानी का गड्ढा; डबरा" }
   "es-4736":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "तूफ़ान (समुद्री); हरिकेन"
+    notes:
+      "n1": "बहुत ताक़तवर समुद्री तूफ़ान, जिसकी हवा tormenta से तेज़ होती है। पुल्लिंग: el huracán।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "huracán": "तूफ़ान (समुद्री); हरिकेन" }
     examples:
       "Un huracán llegó a la costa.":
-        bases: { "Un": "एक", "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एक समुद्री तूफ़ान तट पर पहुँचा।"
+        bases:
+          "Un": "एक"
+          "huracán": "तूफ़ान (समुद्री); हरिकेन"
+          "a": "को; (किसी जगह) की ओर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "costa": "समुद्र तट"
       "El huracán es muy peligroso.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "समुद्री तूफ़ान बहुत ख़तरनाक होता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "huracán": "तूफ़ान (समुद्री); हरिकेन", "peligroso": "ख़तरनाक" }

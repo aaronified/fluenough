@@ -3,261 +3,501 @@ id: "es-hi-things"
 kind: "layer"
 core: "es-things"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "चीज़ें"
+description: "रोज़ साथ रखने, इस्तेमाल करने और घर में रखने की चीज़ें, और वे किस हालत में हैं यह बताने के शब्द। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1165":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "वस्तु; चीज़"
+    notes:
+      "n1": "objeto यानी वस्तु, cosa से थोड़ा औपचारिक। पुल्लिंग: el objeto।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "objeto": "वस्तु; चीज़" }
     examples:
+      "Este objeto es muy útil.":
+        native: "यह चीज़ बहुत काम की है।"
+        bases: { "Este": "यह", "objeto": "वस्तु; चीज़" }
       "¿Qué es este objeto?":
-        bases: { "este": "यह" }
+        native: "यह चीज़ क्या है?"
+        bases: { "este": "यह", "objeto": "वस्तु; चीज़" }
   "es-1166":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "चीज़"
+    notes:
+      "n1": "cosa यानी चीज़, बोलचाल में, स्त्रीलिंग: la cosa। muchas cosas यानी बहुत-सी चीज़ें।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cosa": "चीज़" }
     examples:
       "Tengo muchas cosas en la maleta.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सूटकेस में मेरी बहुत-सी चीज़ें हैं।"
+        bases: { "cosas": "चीज़", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Es una cosa pequeña.":
-        bases: { "una": "एक" }
+        native: "यह छोटी-सी चीज़ है।"
+        bases: { "una": "एक", "cosa": "चीज़" }
   "es-1167":
+    native: "सूटकेस"
+    notes:
+      "n1": "maleta यानी सूटकेस, स्त्रीलिंग: la maleta। छोटे सफ़र का बैग bolsa या mochila है।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "maleta": "सूटकेस" }
     examples:
       "Mi maleta es grande.":
+        native: "मेरा सूटकेस बड़ा है।"
         bases: { "maleta": "सूटकेस" }
       "Necesito una maleta más grande.":
+        native: "मुझे इससे बड़ा सूटकेस चाहिए।"
         bases: { "una": "एक", "maleta": "सूटकेस" }
   "es-1168":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बटुआ; पर्स"
+    notes:
+      "n1": "cartera यानी पैसे और कार्ड रखने का बटुआ। कुछ देशों में हैंडबैग को भी कहते हैं, इसलिए बात पर ध्यान दीजिए।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cartera": "बटुआ; पर्स" }
     examples:
       "Tengo la cartera en el bolso.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरा बटुआ हैंडबैग में है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cartera": "बटुआ; पर्स", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+      "¿Dónde está mi cartera?":
+        native: "मेरा बटुआ कहाँ है?"
+        bases: { "cartera": "बटुआ; पर्स" }
   "es-1169":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नोटबुक; कॉपी"
+    notes: { "n1": "cuaderno यानी कॉपी, पुल्लिंग: el cuaderno। किताब libro है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cuaderno": "नोटबुक; कॉपी" }
     examples:
       "Escribo en el cuaderno.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं कॉपी में लिखता हूँ।"
+        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "cuaderno": "नोटबुक; कॉपी" }
       "El cuaderno es azul.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कॉपी नीली है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cuaderno": "नोटबुक; कॉपी" }
   "es-1170":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पेंसिल"
+    notes: { "n1": "lápiz यानी पेंसिल, पुल्लिंग: el lápiz। बहुवचन lápices।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "lápiz": "पेंसिल" }
     examples:
       "Necesito un lápiz.":
-        bases: { "un": "एक" }
+        native: "मुझे पेंसिल चाहिए।"
+        bases: { "un": "एक", "lápiz": "पेंसिल" }
       "El lápiz está en la mesa.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "पेंसिल मेज़ पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "lápiz": "पेंसिल", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1171":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पेन; क़लम"
+    notes:
+      "n1": "bolígrafo यानी बॉलपेन, पुल्लिंग: el bolígrafo। स्याही वाला पेन pluma है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "bolígrafo": "पेन; क़लम" }
     examples:
+      "Este bolígrafo no escribe.":
+        native: "यह पेन नहीं चलता।"
+        bases: { "Este": "यह", "bolígrafo": "पेन; क़लम" }
       "¿Tienes un bolígrafo?":
-        bases: { "un": "एक" }
+        native: "तुम्हारे पास पेन है?"
+        bases: { "un": "एक", "bolígrafo": "पेन; क़लम" }
   "es-1172":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कैमरा"
+    notes:
+      "n1": "cámara यानी कैमरा, स्त्रीलिंग: la cámara। कैमरे वाला फ़ोन el móvil ही है, la cámara नहीं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cámara": "कैमरा" }
     examples:
+      "Mi cámara es nueva.":
+        native: "मेरा कैमरा नया है।"
+        bases: { "cámara": "कैमरा" }
       "Tomo una foto con la cámara.":
-        bases: { "una": "एक", "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं कैमरे से फ़ोटो खींचता हूँ।"
+        bases: { "una": "एक", "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)", "cámara": "कैमरा" }
   "es-1173":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कंप्यूटर"
+    notes:
+      "n1": "ordenador यानी कंप्यूटर, पुल्लिंग: el ordenador। लैटिन अमेरिका में computadora कहते हैं। दोनों हर जगह समझे जाते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ordenador": "कंप्यूटर" }
     examples:
       "El ordenador está en la mesa.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कंप्यूटर मेज़ पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ordenador": "कंप्यूटर", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Trabajo con el ordenador.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं कंप्यूटर पर काम करता हूँ।"
+        bases: { "con": "से; के साथ", "el": "(पुल्लिंग का आर्टिकल)", "ordenador": "कंप्यूटर" }
   "es-1174":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चार्जर"
+    notes:
+      "n1": "cargador यानी चार्जर, पुल्लिंग: el cargador। क्रिया cargar है: चार्ज करना।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cargador": "चार्जर" }
     examples:
       "¿Dónde está el cargador?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "चार्जर कहाँ है?"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "cargador": "चार्जर" }
       "Necesito el cargador del móvil.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे मोबाइल का चार्जर चाहिए।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "cargador": "चार्जर", "del": "का (de + el)" }
   "es-1175":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कंघी"
+    notes: { "n1": "peine यानी कंघी, पुल्लिंग: el peine। ब्रश el cepillo है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "peine": "कंघी" }
     examples:
       "Uso el peine por la mañana.":
+        native: "मैं सुबह कंघी करता हूँ।"
         bases:
           "el": "(पुल्लिंग का आर्टिकल)"
+          "peine": "कंघी"
           "por": "में (दिन के पहर के साथ)"
           "la": "(स्त्रीलिंग का आर्टिकल)"
       "El peine es de plástico.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "कंघी प्लास्टिक की है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "peine": "कंघी", "de": "का", "plástico": "प्लास्टिक" }
   "es-1176":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "तौलिया"
+    notes:
+      "n1": "toalla यानी तौलिया, स्त्रीलिंग: la toalla। नहाने के बाद काम आता है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "toalla": "तौलिया" }
     examples:
       "La toalla está húmeda.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "तौलिया नम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "toalla": "तौलिया" }
       "Necesito una toalla limpia.":
-        bases: { "una": "एक" }
+        native: "मुझे साफ़ तौलिया चाहिए।"
+        bases: { "una": "एक", "toalla": "तौलिया" }
   "es-1177":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "साबुन"
+    notes:
+      "n1": "jabón यानी साबुन, पुल्लिंग: el jabón। पानी के साथ हाथ धोने में काम आता है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "jabón": "साबुन" }
     examples:
       "Me lavo las manos con jabón.":
-        bases: { "Me": "(मैं) ख़ुद को", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "con": "के साथ" }
+        native: "मैं साबुन से हाथ धोता हूँ।"
+        bases: { "Me": "(मैं) ख़ुद को", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "con": "के साथ", "jabón": "साबुन" }
       "El jabón está en la ducha.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "साबुन शावर में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "jabón": "साबुन", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1178":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बल्ब"
+    notes:
+      "n1": "bombilla यानी बल्ब, स्त्रीलिंग: la bombilla। लैंप lámpara है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "bombilla": "बल्ब" }
     examples:
       "La bombilla no funciona.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बल्ब नहीं जल रहा।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "bombilla": "बल्ब", "funciona": "काम करना" }
       "Cambia la bombilla, por favor.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए", "favor": "मेहरबानी" }
+        native: "बल्ब बदल दो, प्लीज़।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "bombilla": "बल्ब", "por": "के लिए", "favor": "मेहरबानी" }
   "es-1179":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "चम्मच"
+    notes:
+      "n1": "cuchara यानी चम्मच, स्त्रीलिंग: la cuchara। चम्मच-काँटा-छुरी साथ में cubiertos हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cuchara": "चम्मच" }
     examples:
       "Como la sopa con una cuchara.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "con": "के साथ", "una": "एक" }
+        native: "मैं चम्मच से सूप पीता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "con": "के साथ", "una": "एक", "cuchara": "चम्मच" }
       "La cuchara está sucia.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "चम्मच गंदी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cuchara": "चम्मच" }
   "es-1180":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "काँटा (खाने का)"
+    notes:
+      "n1": "tenedor यानी काँटा, पुल्लिंग: el tenedor। छुरी और चम्मच के साथ काम आता है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "tenedor": "काँटा (खाने का)" }
     examples:
       "Necesito un tenedor.":
-        bases: { "un": "एक" }
+        native: "मुझे काँटा चाहिए।"
+        bases: { "un": "एक", "tenedor": "काँटा (खाने का)" }
       "El tenedor está a la izquierda.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "काँटा बाईं तरफ़ है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "tenedor": "काँटा (खाने का)"
+          "a": "पर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-1181":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चाकू; छुरी"
+    notes:
+      "n1": "cuchillo यानी छुरी, पुल्लिंग: el cuchillo। ब्रेड और मांस काटने के लिए।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cuchillo": "चाकू; छुरी" }
     examples:
       "Corta el pan con el cuchillo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ", "Corta": "काटना" }
+        native: "ब्रेड छुरी से काटो।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ", "cuchillo": "चाकू; छुरी", "Corta": "काटना" }
       "El cuchillo está en la mesa.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "छुरी मेज़ पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cuchillo": "चाकू; छुरी", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1182":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बैटरी"
+    notes:
+      "n1": "pila यानी बैटरी, सेल, स्त्रीलिंग: la pila। ढेर को भी pila कहते हैं, इसलिए वाक्य देखिए।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pila": "बैटरी" }
     examples:
+      "Esta pila está vacía.":
+        native: "यह बैटरी ख़त्म हो गई है।"
+        bases: { "Esta": "यह", "pila": "बैटरी" }
       "Necesito una pila nueva.":
-        bases: { "una": "एक" }
+        native: "मुझे नई बैटरी चाहिए।"
+        bases: { "una": "एक", "pila": "बैटरी" }
   "es-1183":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "रिमोट"
+    notes: { "n1": "mando यानी रिमोट, पुल्लिंग: el mando। टीवी के लिए।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mando": "रिमोट" }
     examples:
       "¿Dónde está el mando?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "रिमोट कहाँ है?"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "mando": "रिमोट" }
       "Dame el mando, por favor.":
-        bases: { "Dame": "देना", "el": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "favor": "मेहरबानी" }
+        native: "रिमोट देना, प्लीज़।"
+        bases: { "Dame": "देना", "el": "(पुल्लिंग का आर्टिकल)", "mando": "रिमोट", "por": "के लिए", "favor": "मेहरबानी" }
   "es-1184":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "फ़ोटो"
+    notes:
+      "n1": "foto, fotografía का छोटा रूप है और स्त्रीलिंग है: la foto। hacer una foto यानी फ़ोटो खींचना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "foto": "फ़ोटो" }
     examples:
+      "Esta foto es bonita.":
+        native: "यह फ़ोटो सुंदर है।"
+        bases: { "Esta": "यह", "foto": "फ़ोटो" }
       "Quiero ver tus fotos.":
-        bases: { "ver": "देखना", "tus": "तुम्हारा" }
+        native: "मैं तुम्हारी फ़ोटो देखना चाहता हूँ।"
+        bases: { "ver": "देखना", "tus": "तुम्हारा", "fotos": "फ़ोटो" }
   "es-1185":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "स्क्रीन"
+    notes:
+      "n1": "pantalla यानी स्क्रीन, स्त्रीलिंग: la pantalla। फ़ोन, कंप्यूटर या टीवी की।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pantalla": "स्क्रीन" }
     examples:
       "La pantalla del móvil es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का (de + el)" }
+        native: "मोबाइल की स्क्रीन बड़ी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "pantalla": "स्क्रीन", "del": "का (de + el)" }
       "Mira la pantalla.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "स्क्रीन देखो।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pantalla": "स्क्रीन" }
   "es-1186":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "सिक्का"
+    notes: { "n1": "moneda यानी सिक्का, स्त्रीलिंग: la moneda। नोट billete है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "moneda": "सिक्का" }
     examples:
       "Tengo una moneda en el bolsillo.":
-        bases: { "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरी जेब में एक सिक्का है।"
+        bases: { "una": "एक", "moneda": "सिक्का", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "bolsillo": "जेब" }
       "Esta moneda es de un euro.":
-        bases: { "de": "का", "un": "एक" }
+        native: "यह सिक्का एक यूरो का है।"
+        bases: { "Esta": "यह", "moneda": "सिक्का", "de": "का", "un": "एक" }
   "es-1187":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "झाड़ू"
+    notes:
+      "n1": "escoba यानी झाड़ू, स्त्रीलिंग: la escoba। फ़र्श बुहारने के लिए।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "escoba": "झाड़ू" }
     examples:
       "Barro el suelo con la escoba.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं झाड़ू से फ़र्श बुहारता हूँ।"
+        bases:
+          "Barro": "झाड़ू लगाना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "con": "के साथ"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "escoba": "झाड़ू"
       "La escoba está detrás de la puerta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "झाड़ू दरवाज़े के पीछे है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "escoba": "झाड़ू", "detrás": "पीछे", "de": "का" }
   "es-1188":
+    native: "सँभालकर रखना"
+    notes:
+      "n1": "guardar यानी रखना, सँभालना: guardar las cosas, चीज़ें उनकी जगह पर रखना।"
     examples:
       "Guardo las cosas en la caja.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं चीज़ें डिब्बे में रखता हूँ।"
+        bases:
+          "Guardo": "सँभालकर रखना"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "cosas": "चीज़"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Guardar el dinero es importante.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "पैसे बचाकर रखना ज़रूरी है।"
+        bases: { "Guardar": "सँभालकर रखना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1189":
+    native: "तोड़ना"
+    notes:
+      "n1": "romper यानी तोड़ना। टूटा हुआ roto है: la pantalla está rota।"
     examples:
       "Rompí la taza.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुझसे कप टूट गया।"
+        bases: { "Rompí": "तोड़ना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "No rompas el plato.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "प्लेट मत तोड़ना।"
+        bases: { "rompas": "तोड़ना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1190":
+    native: "छोड़ना; रख देना"
+    notes:
+      "n1": "dejar यानी कुछ छोड़ जाना, या रख देना। किसी को कुछ करने देना भी dejar है।"
     examples:
       "Dejo el paraguas en casa.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में; पर" }
+        native: "मैं छाता घर पर छोड़ता हूँ।"
+        bases: { "Dejo": "छोड़ना; रख देना", "el": "(पुल्लिंग का आर्टिकल)", "en": "में; पर" }
       "Deja la maleta aquí.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सूटकेस यहाँ छोड़ दो।"
+        bases: { "Deja": "छोड़ना; रख देना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1191":
+    native: "उठाना; समेटना"
+    notes: { "n1": "recoger यानी फ़र्श से चीज़ें उठाना, या कमरा समेटना।" }
     examples:
       "Recojo las cosas del suelo.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं फ़र्श से चीज़ें उठाता हूँ।"
+        bases: { "Recojo": "उठाना; समेटना", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "cosas": "चीज़", "del": "से (de + el)" }
       "Tengo que recoger el cuarto.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे कमरा समेटना है।"
+        bases:
+          "que": "(tener que का हिस्सा: करना पड़ना)"
+          "recoger": "उठाना; समेटना"
+          "el": "(पुल्लिंग का आर्टिकल)"
   "es-1192":
+    native: "चार्ज करना; लादना"
+    notes:
+      "n1": "cargar यानी बैटरी या फ़ोन चार्ज करना, और सामान लादना या उठाकर ले जाना भी।"
     examples:
       "Cargo el móvil por la noche.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "por": "के समय; में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं रात को मोबाइल चार्ज करता हूँ।"
+        bases:
+          "Cargo": "चार्ज करना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "por": "के समय; में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "¿Cargas el ordenador?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "कंप्यूटर चार्ज कर रहे हो?"
+        bases: { "Cargas": "चार्ज करना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1193":
+    native: "उधार देना"
+    notes:
+      "n1": "prestar यानी किसी को कुछ उधार देना। उधार माँगना pedir prestado है।"
     examples:
       "¿Me prestas el lápiz?":
-        bases: { "Me": "मुझे", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे पेंसिल दोगे, थोड़ी देर के लिए?"
+        bases: { "Me": "मुझे", "prestas": "उधार देना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Te presto mi bolígrafo.":
-        bases: { "Te": "(तुम) ख़ुद को" }
+        native: "मैं तुम्हें अपना पेन देता हूँ, बाद में लौटा देना।"
+        bases: { "Te": "(तुम) ख़ुद को", "presto": "उधार देना" }
   "es-1194":
+    native: "भारी"
+    notes:
+      "n1": "pesado यानी भारी, वज़न में। उबाऊ इंसान को भी कहते हैं, इसलिए सोच-समझकर कहिए।"
+    bases: { "pesado": "भारी" }
     examples:
+      "Esta maleta es muy pesada.":
+        native: "यह सूटकेस बहुत भारी है।"
+        bases: { "Esta": "यह", "pesada": "भारी" }
       "El paquete es pesado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "पार्सल भारी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pesado": "भारी" }
   "es-1195":
     native: "हल्का"
+    notes: { "n1": "ligero यानी वज़न में हल्का। इसका उलटा pesado है।" }
     bases: { "ligero": "हल्का" }
+    antonyms: { "heavy": "भारी" }
     examples:
       "Mi mochila es ligera.":
+        native: "मेरा बैकपैक हल्का है।"
         bases: { "ligera": "हल्का" }
       "Un bolso ligero es mejor.":
-        bases: { "ligero": "हल्का" }
+        native: "हल्का हैंडबैग बेहतर है।"
+        bases: { "Un": "एक", "ligero": "हल्का", "mejor": "बेहतर" }
   "es-1196":
+    native: "टूटा हुआ"
+    notes: { "n1": "roto यानी टूटा हुआ। क्रिया romper है।" }
+    bases: { "roto": "टूटा हुआ" }
     examples:
       "La pantalla está rota.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "स्क्रीन टूटी हुई है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "rota": "टूटा हुआ" }
       "El reloj está roto.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "घड़ी टूटी हुई है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "roto": "टूटा हुआ" }
   "es-1197":
+    native: "काम का; उपयोगी"
+    notes: { "n1": "útil यानी काम का। इसका उलटा inútil है: बेकार।" }
+    bases: { "útil": "काम का; उपयोगी" }
     examples:
+      "Un cargador es muy útil.":
+        native: "चार्जर बहुत काम की चीज़ है।"
+        bases: { "Un": "एक", "útil": "काम का; उपयोगी" }
       "Es útil tener una cámara.":
-        bases: { "una": "एक" }
+        native: "कैमरा पास होना काम आता है।"
+        bases: { "útil": "काम का; उपयोगी", "una": "एक" }
   "es-4737":
-    bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+    native: "कैंची"
+    notes:
+      "n1": "स्पेनिश में हमेशा बहुवचन: las tijeras। एक कैंची un par de tijeras है।"
+    bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "tijeras": "कैंची" }
     examples:
+      "Necesito unas tijeras.":
+        native: "मुझे कैंची चाहिए।"
+        bases: { "unas": "कुछ", "tijeras": "कैंची" }
       "Las tijeras están en el cajón.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "कैंची दराज़ में है।"
+        bases:
+          "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "tijeras": "कैंची"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "cajón": "दराज़"
   "es-4738":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "रूमाल"
+    notes: { "n1": "पुल्लिंग: el pañuelo। टिश्यू un pañuelo de papel है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pañuelo": "रूमाल" }
     examples:
       "Tengo un pañuelo en el bolsillo.":
-        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरी जेब में रूमाल है।"
+        bases: { "un": "एक", "pañuelo": "रूमाल", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "bolsillo": "जेब" }
       "Necesito un pañuelo de papel.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मुझे टिश्यू चाहिए।"
+        bases: { "un": "एक", "pañuelo": "रूमाल; टिश्यू", "de": "का" }
   "es-4739":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "तकिया"
+    notes:
+      "n1": "स्त्रीलिंग: la almohada, सोते समय सिर के नीचे रखने का तकिया।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "almohada": "तकिया" }
     examples:
       "Duermo con dos almohadas.":
-        bases: { "con": "के साथ" }
+        native: "मैं दो तकिए लगाकर सोता हूँ।"
+        bases: { "con": "के साथ", "almohadas": "तकिया" }
       "Esta almohada es muy blanda.":
-        bases: { "Esta": "यह" }
+        native: "यह तकिया बहुत नरम है।"
+        bases: { "Esta": "यह", "almohada": "तकिया" }
   "es-4740":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कंबल"
+    notes: { "n1": "स्त्रीलिंग: la manta। चादर una sábana है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "manta": "कंबल" }
     examples:
+      "Necesito otra manta.":
+        native: "मुझे एक और कंबल चाहिए।"
+        bases: { "otra": "दूसरा; एक और", "manta": "कंबल" }
       "La manta está en el sofá.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "पर", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "कंबल सोफ़े पर है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "manta": "कंबल", "en": "पर", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-4741":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "डस्टर; मसौदा"
+    notes:
+      "n1": "पुल्लिंग: el borrador, बोर्ड का डस्टर या किसी लेख का मसौदा; स्पेन में पेंसिल का रबर la goma de borrar है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "borrador": "डस्टर" }
     examples:
       "Necesito un borrador.":
-        bases: { "un": "एक" }
+        native: "मुझे डस्टर चाहिए।"
+        bases: { "un": "एक", "borrador": "डस्टर" }
       "Borra la palabra con el borrador.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "डस्टर से शब्द मिटा दो।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "palabra": "शब्द", "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)", "borrador": "डस्टर" }
   "es-4742":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पंखा"
+    notes:
+      "n1": "पुल्लिंग: el ventilador, हवा देने वाली मशीन। हाथ का पंखा un abanico है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ventilador": "पंखा" }
     examples:
       "Enciende el ventilador.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "पंखा चला दो।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "ventilador": "पंखा" }
       "Hace calor y el ventilador está encendido.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "गरमी है और पंखा चल रहा है।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "ventilador": "पंखा", "encendido": "चालू" }
   "es-4743":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "गद्दा"
+    notes: { "n1": "पुल्लिंग: el colchón। पलंग la cama है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "colchón": "गद्दा" }
     examples:
       "El colchón es muy cómodo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "गद्दा बहुत आरामदायक है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "colchón": "गद्दा" }
       "Este colchón es nuevo.":
-        bases: { "Este": "यह" }
+        native: "यह गद्दा नया है।"
+        bases: { "Este": "यह", "colchón": "गद्दा" }

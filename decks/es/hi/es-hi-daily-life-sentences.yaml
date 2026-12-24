@@ -3,25 +3,82 @@ id: "es-hi-daily-life-sentences"
 kind: "layer"
 core: "es-daily-life-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: एक दिन"
+description: "एक दिन पर नौ वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-0942":
+    notes:
+      "n1": "me, te, se जैसा सर्वनाम क्रिया से पहले आता है: me levanto, मैं उठता हूँ।"
+    native: "मैं उठता हूँ, नहाता हूँ और नाश्ता करता हूँ।"
     bases: { "Me": "(मैं) ख़ुद को" }
+    confusables:
+      "wake-up":
+        why: "despertarse यानी नींद खुलना; levantarse यानी बिस्तर से उठना।"
+      "go-to-bed": { "why": "acostarse यानी सोने जाना, दिन का दूसरा सिरा।" }
   "es-0943":
+    notes:
+      "n1": "संज्ञा से पहले después के साथ de आता है: después de la cena, रात के खाने के बाद।"
+    native: "एना रात के खाने के बाद आराम करती है।"
     bases: { "Ana": "एना", "de": "(जोड़ने वाला शब्द)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "sleep": { "why": "dormir यानी सोना; descansar यानी आराम करना, दोनों एक नहीं।" }
+      "walk": { "why": "pasear यानी टहलना; descansar यानी आराम करना।" }
   "es-0944":
     notes: { "n1": "por दिन का पहर बताता है: por la mañana, सुबह।" }
+    native: "सुबह मैं रसोई में कॉफ़ी पीता हूँ।"
     bases: { "Por": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "un": "एक", "en": "में" }
+    confusables:
+      "afternoon": { "why": "la tarde यानी दोपहर बाद, दिन का दूसरा पहर।" }
+      "breakfast": { "why": "el desayuno यानी नाश्ता, खाना।" }
   "es-0945":
+    notes:
+      "n1": "al यानी a और el मिलकर, पुल्लिंग संज्ञा से पहले: al gimnasio, जिम को।"
+    native: "आज मैं जिम देर से पहुँचता हूँ।"
     bases: { "al": "की ओर; को (a + el)" }
+    confusables:
+      "return": { "why": "volver यानी लौटना, कहीं वापस जाना।" }
+      "wait":
+        why: "esperar यानी इंतज़ार करना; वाक्य में देर से पहुँचने की बात है।"
   "es-0946":
+    notes:
+      "n1": "vuelve क्रिया volver से है, जिसके मूल का o बदलकर ue होता है: vuelve, लौटती है।"
+    native: "मेरी बहन छह बजे घर लौटती है।"
     bases: { "hermana": "बहन", "a": "को; (किसी जगह) की ओर", "las": "(बजे वाला आर्टिकल)" }
+    confusables:
+      "take": { "why": "tomar यानी कुछ लेना, लौटना नहीं।" }
+      "rest": { "why": "descansar यानी आराम करना; यहाँ वह घर लौटती है।" }
   "es-0947":
-    bases: { "que": "कि", "me": "(मैं) ख़ुद को" }
+    notes:
+      "n1": "acuesto क्रिया acostarse से है, जिसके मूल का o बदलकर ue होता है: me acuesto, मैं सोने जाता हूँ।"
+    native: "मुझे नींद आ रही है, इसलिए मैं जल्दी सोने जाता हूँ।"
+    bases: { "así": "ऐसे; इस तरह", "que": "कि", "me": "(मैं) ख़ुद को" }
+    confusables:
+      "bed": { "why": "la cama यानी पलंग; वाक्य सोने जाने के बारे में है।" }
+      "sleep-verb": { "why": "dormir यानी 'सोना', 'सोने जाना' नहीं।" }
   "es-0948":
+    notes:
+      "n1": "बहुवचन आर्टिकल के साथ दिन यानी हर हफ़्ते: los domingos, हर इतवार।"
+    native: "इतवार को हम पार्क में टहलते हैं।"
     bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "los": "(हर) को", "domingos": "इतवार" }
+    confusables:
+      "walk-noun": { "why": "un paseo संज्ञा है, 'सैर'; इस वाक्य में क्रिया है।" }
+      "rest": { "why": "descansar यानी 'आराम करना', 'टहलना' नहीं।" }
   "es-0949":
+    notes:
+      "n1": "comida का मतलब खाने की चीज़ भी है और दिन का मुख्य खाना भी, बात से पता चलता है।"
+    native: "मैं खाने की चीज़ें सुपरमार्केट से ख़रीदता हूँ।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में; पर", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "shopping":
+        why: "la compra यानी ख़रीदारी, जो भी ख़रीदा हो, ज़रूरी नहीं कि खाना।"
+      "kitchen": { "why": "la cocina यानी रसोई, घर का एक कमरा।" }
   "es-0950":
+    notes:
+      "n1": "'बड़ा' के मतलब में grande आम तौर पर संज्ञा के बाद आता है: un sofá grande; पहले आए तो मतलब 'शानदार': un gran sofá।"
+    native: "बैठक में एक बड़ा सोफ़ा है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+    confusables:
+      "bed": { "why": "la cama यानी 'पलंग', 'सोफ़ा' नहीं।" }
+      "kitchen": { "why": "la cocina यानी रसोई, घर का दूसरा कमरा।" }

@@ -3,254 +3,499 @@ id: "es-bn-weather"
 kind: "layer"
 core: "es-weather"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "আবহাওয়া"
+description: "আবহাওয়া: আকাশ, বৃষ্টি, বরফ, হাওয়া, গরম আর ঠান্ডা, আর আবহাওয়া কেমন তা বলার শব্দ। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1112":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "আবহাওয়া"
+    notes:
+      "n1": "tiempo মানে আবহাওয়া, আজ আকাশ আর হাওয়া কেমন। 'সময়'-ও এটাই: no tengo tiempo; ¿Qué tiempo hace? মানে আবহাওয়া কেমন।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "tiempo": "আবহাওয়া" }
     examples:
+      "¿Qué tiempo hace hoy?":
+        native: "আজ আবহাওয়া কেমন?"
+        bases: { "tiempo": "আবহাওয়া" }
       "El tiempo es bueno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আবহাওয়া ভালো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "tiempo": "আবহাওয়া" }
   "es-1113":
+    native: "রোদ; সূর্য"
+    notes: { "n1": "sol মানে সূর্য, পুংলিঙ্গ: el sol। hace sol মানে রোদ উঠেছে।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "sol": "রোদ; সূর্য" }
     examples:
       "Hoy hay sol.":
+        native: "আজ রোদ উঠেছে।"
         bases: { "hay": "থাকা (আছে)", "sol": "রোদ; সূর্য" }
       "El sol brilla en verano.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sol": "রোদ; সূর্য", "en": "মধ্যে" }
+        native: "গরমকালে সূর্য ঝলমল করে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sol": "রোদ; সূর্য", "brilla": "ঝলমল করা", "en": "মধ্যে" }
   "es-1114":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বৃষ্টি"
+    notes:
+      "n1": "lluvia মানে বৃষ্টি। বৃষ্টি হওয়ার ক্রিয়া llover: llueve, বৃষ্টি হয়।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lluvia": "বৃষ্টি" }
     examples:
       "Hoy hay lluvia.":
-        bases: { "hay": "থাকা (আছে)" }
+        native: "আজ বৃষ্টি আছে।"
+        bases: { "hay": "থাকা (আছে)", "lluvia": "বৃষ্টি" }
       "Hay lluvia en la ciudad.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "শহরে বৃষ্টি হচ্ছে।"
+        bases: { "Hay": "থাকা (আছে)", "lluvia": "বৃষ্টি", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1115":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "হাওয়া"
+    notes:
+      "n1": "viento মানে হাওয়া, পুংলিঙ্গ: el viento। hace viento মানে হাওয়া দিচ্ছে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "viento": "হাওয়া" }
     examples:
+      "Hace viento hoy.":
+        native: "আজ হাওয়া দিচ্ছে।"
+        bases: { "viento": "হাওয়া" }
       "El viento es fuerte.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "হাওয়ার খুব জোর।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "viento": "হাওয়া" }
   "es-1116":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বরফ; তুষার"
+    notes:
+      "n1": "nieve মানে আকাশ থেকে পড়া বরফ, স্ত্রীলিঙ্গ: la nieve। ক্রিয়া nevar।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nieve": "বরফ; তুষার" }
     examples:
       "En invierno hay nieve.":
-        bases: { "En": "-এ, -তে", "hay": "থাকা (আছে)" }
+        native: "শীতকালে বরফ পড়ে।"
+        bases: { "En": "-এ, -তে", "hay": "থাকা (আছে)", "nieve": "বরফ; তুষার" }
       "La nieve es blanca.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বরফ সাদা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nieve": "বরফ; তুষার", "blanca": "সাদা" }
   "es-1117":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মেঘ"
+    notes:
+      "n1": "nube মানে মেঘ, স্ত্রীলিঙ্গ: la nube। hay nubes মানে মেঘ করেছে, বহুবচন nubes।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nube": "মেঘ" }
     examples:
       "Hoy hay nubes.":
-        bases: { "hay": "থাকা (আছে)" }
+        native: "আজ মেঘ করেছে।"
+        bases: { "hay": "থাকা (আছে)", "nubes": "মেঘ" }
       "Una nube grande está en el cielo.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
+        native: "আকাশে একটা বড় মেঘ।"
+        bases: { "Una": "একটা", "nube": "মেঘ", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
   "es-1118":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কুয়াশা"
+    notes:
+      "n1": "niebla মানে কুয়াশা, স্ত্রীলিঙ্গ: la niebla। মাটির কাছে মেঘের মতো।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "niebla": "কুয়াশা" }
     examples:
       "Por la mañana hay niebla.":
-        bases: { "Por": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)" }
+        native: "সকালে কুয়াশা হয়।"
+        bases: { "Por": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)", "niebla": "কুয়াশা" }
       "Con niebla no veo bien.":
-        bases: { "veo": "দেখা" }
+        native: "কুয়াশায় আমি ভালো দেখতে পাই না।"
+        bases: { "Con": "সঙ্গে", "niebla": "কুয়াশা", "veo": "দেখা" }
   "es-1119":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ঝড়"
+    notes:
+      "n1": "tormenta মানে ঝড়, বৃষ্টি, হাওয়া বা বাজ সমেত, স্ত্রীলিঙ্গ: la tormenta।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tormenta": "ঝড়" }
     examples:
       "Esta noche hay una tormenta.":
-        bases: { "hay": "থাকা (আছে)", "una": "একটা" }
+        native: "আজ রাতে ঝড় আছে।"
+        bases: { "Esta": "এই", "hay": "থাকা (আছে)", "una": "একটা", "tormenta": "ঝড়" }
       "La tormenta es muy fuerte.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ঝড়টা খুব জোর।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tormenta": "ঝড়" }
   "es-1120":
+    native: "গরম; তাপ"
+    notes:
+      "n1": "calor মানে গরম, পুংলিঙ্গ। hace calor মানে বাইরে গরম; tener calor মানে কারও গরম লাগছে।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "calor": "গরম; তাপ" }
     examples:
       "Hace mucho calor en verano.":
+        native: "গরমকালে খুব গরম পড়ে।"
         bases: { "calor": "গরম; তাপ", "en": "মধ্যে" }
       "Tengo calor.":
+        native: "আমার গরম লাগছে।"
         bases: { "calor": "গরম; তাপ" }
   "es-1121":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "তাপমাত্রা"
+    notes:
+      "n1": "temperatura মানে তাপমাত্রা, স্ত্রীলিঙ্গ: la temperatura। grados (ডিগ্রি) দিয়ে বলে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "temperatura": "তাপমাত্রা" }
     examples:
       "La temperatura hoy es alta.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আজ তাপমাত্রা বেশি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "temperatura": "তাপমাত্রা" }
       "¿Cuál es la temperatura?":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "তাপমাত্রা কত?"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "temperatura": "তাপমাত্রা" }
   "es-1122":
+    native: "আকাশ"
+    notes:
+      "n1": "cielo মানে আকাশ, পুংলিঙ্গ: el cielo। সেটা azul, gris বা nublado হতে পারে।"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
     examples:
       "El cielo está azul.":
+        native: "আকাশ নীল।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
       "Hoy el cielo está gris.":
+        native: "আজ আকাশ ধূসর।"
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
   "es-1123":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ছাতা"
+    notes:
+      "n1": "paraguas মানে ছাতা, পুংলিঙ্গ, বহুবচনেও এক: el paraguas, los paraguas। বৃষ্টির ছাতা, রোদের নয়।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "paraguas": "ছাতা" }
     examples:
       "Lleva el paraguas, va a llover.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "a": "-কে; (কোথাও) দিকে" }
+        native: "ছাতাটা নাও, বৃষ্টি আসছে।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "paraguas": "ছাতা", "llover": "বৃষ্টি হওয়া", "a": "-কে; (কোথাও) দিকে" }
       "No olvides el paraguas.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ছাতাটা ভুলো না।"
+        bases: { "olvides": "ভুলে যাওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "paraguas": "ছাতা" }
   "es-1124":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ডিগ্রি"
+    notes:
+      "n1": "grado মানে তাপমাত্রার ডিগ্রি, পুংলিঙ্গ: veinte grados, কুড়ি ডিগ্রি। hay cinco grados মানে বাইরে পাঁচ ডিগ্রি।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "grado": "ডিগ্রি" }
     examples:
       "Hoy hay veinte grados.":
-        bases: { "hay": "থাকা (আছে)" }
+        native: "আজ কুড়ি ডিগ্রি।"
+        bases: { "hay": "থাকা (আছে)", "grados": "ডিগ্রি" }
       "Hay cinco grados en la calle.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাস্তায় পাঁচ ডিগ্রি।"
+        bases: { "Hay": "থাকা (আছে)", "grados": "ডিগ্রি", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1125":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মেঘের ডাক; বাজ"
+    notes:
+      "n1": "trueno মানে মেঘের ডাক, পুংলিঙ্গ: el trueno। বিদ্যুতের ঝলক হলো rayo।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "trueno": "মেঘের ডাক; বাজ" }
     examples:
       "Se oye un trueno.":
-        bases: { "Se": "(যে কেউ, সাধারণভাবে)", "un": "একটা" }
+        native: "মেঘের ডাক শোনা যায়।"
+        bases: { "Se": "(যে কেউ, সাধারণভাবে)", "oye": "শোনা", "un": "একটা", "trueno": "মেঘের ডাক; বাজ" }
       "El trueno suena muy fuerte.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "মেঘটা খুব জোরে ডাকে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "trueno": "মেঘের ডাক; বাজ", "suena": "বাজা; আওয়াজ করা" }
   "es-1126":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-  "es-1127":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "শিলাবৃষ্টি"
+    notes:
+      "n1": "granizo মানে শিল, পুংলিঙ্গ: el granizo। ঝড়ে বরফের ছোট শক্ত টুকরো হয়ে পড়ে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "granizo": "শিলাবৃষ্টি" }
     examples:
+      "Hoy cae granizo.":
+        native: "আজ শিল পড়ছে।"
+        bases: { "cae": "পড়া", "granizo": "শিলাবৃষ্টি" }
+      "Con granizo no salgo.":
+        native: "শিলাবৃষ্টি হলে আমি বেরোই না।"
+        bases: { "Con": "সঙ্গে", "granizo": "শিলাবৃষ্টি" }
+  "es-1127":
+    native: "আর্দ্রতা"
+    notes:
+      "n1": "humedad মানে হাওয়ায় জলের ভাগ, আর্দ্রতা, স্ত্রীলিঙ্গ: la humedad। ভ্যাপসা গরম হলো calor y humedad।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "humedad": "আর্দ্রতা" }
+    examples:
+      "Hay mucha humedad hoy.":
+        native: "আজ খুব আর্দ্রতা।"
+        bases: { "Hay": "থাকা (আছে)", "humedad": "আর্দ্রতা" }
       "La humedad es alta.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আর্দ্রতা বেশি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "humedad": "আর্দ্রতা" }
   "es-1128":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "জলবায়ু"
+    notes:
+      "n1": "clima মানে জলবায়ু, কোনও জায়গার অনেক বছরের সাধারণ আবহাওয়া। আজকের আবহাওয়া হলো tiempo, তাই el clima de una ciudad, কিন্তু el tiempo de hoy।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "clima": "জলবায়ু" }
     examples:
       "El clima de Madrid es seco.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Madrid": "মাদ্রিদ" }
+        native: "মাদ্রিদের জলবায়ু শুকনো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "clima": "জলবায়ু", "de": "-এর, -র", "Madrid": "মাদ্রিদ" }
       "El clima cambia mucho.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "জলবায়ু অনেক বদলায়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "clima": "জলবায়ু" }
   "es-1129":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পূর্বাভাস"
+    notes:
+      "n1": "previsión মানে পূর্বাভাস, স্ত্রীলিঙ্গ: la previsión del tiempo, আবহাওয়ার পূর্বাভাস। del মানে de আর el একসঙ্গে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "previsión": "পূর্বাভাস" }
     examples:
       "Mira la previsión del tiempo.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
+        native: "আবহাওয়ার পূর্বাভাসটা দেখো।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "previsión": "পূর্বাভাস", "del": "-এর, -র (de + el)", "tiempo": "আবহাওয়া" }
       "La previsión es buena hoy.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "buena": "ভালো" }
+        native: "আজকের পূর্বাভাস ভালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "previsión": "পূর্বাভাস", "buena": "ভালো" }
   "es-1130":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "রামধনু"
+    notes:
+      "n1": "arcoíris মানে রামধনু, পুংলিঙ্গ। বহুবচনে বদলায় না: los arcoíris।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "arcoíris": "রামধনু" }
     examples:
       "Hay un arcoíris en el cielo.":
-        bases: { "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
+        native: "আকাশে রামধনু উঠেছে।"
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "arcoíris": "রামধনু", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
       "Después de la lluvia sale un arcoíris.":
-        bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা" }
+        native: "বৃষ্টির পরে রামধনু ওঠে।"
+        bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা", "arcoíris": "রামধনু" }
   "es-1131":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ছায়া"
+    notes:
+      "n1": "sombra মানে ছায়া, স্ত্রীলিঙ্গ: la sombra। estar a la sombra মানে ছায়ায় থাকা।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sombra": "ছায়া" }
     examples:
       "Hace calor, busco la sombra.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "গরম, আমি ছায়া খুঁজছি।"
+        bases: { "calor": "গরম", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sombra": "ছায়া" }
       "Descansamos a la sombra del árbol.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
+        native: "আমরা গাছের ছায়ায় বিশ্রাম নিই।"
+        bases: { "a": "-এ, -তে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sombra": "ছায়া", "del": "-এর, -র (de + el)", "árbol": "গাছ" }
   "es-1132":
+    native: "বৃষ্টি হওয়া"
+    notes:
+      "n1": "llover মানে বৃষ্টি হওয়া, বেশির ভাগ সময় একটা রূপেই চলে: llueve। মূলের o হয় ue।"
     examples:
+      "Hoy llueve mucho.":
+        native: "আজ খুব বৃষ্টি হচ্ছে।"
+        bases: { "llueve": "বৃষ্টি হওয়া" }
       "Mañana puede llover.":
-        bases: { "puede": "পারা" }
+        native: "কাল বৃষ্টি হতে পারে।"
+        bases: { "puede": "পারা", "llover": "বৃষ্টি হওয়া" }
   "es-1133":
+    native: "বরফ পড়া"
+    notes:
+      "n1": "nevar মানে বরফ পড়া, বেশির ভাগ সময় একটা রূপেই চলে: nieva। মূলের e হয় ie।"
     examples:
       "Hoy nieva en la montaña.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আজ পাহাড়ে বরফ পড়ছে।"
+        bases: { "nieva": "বরফ পড়া", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "montaña": "পর্বত; পাহাড়" }
+      "Ayer no nevó.":
+        native: "গতকাল বরফ পড়েনি।"
+        bases: { "nevó": "বরফ পড়া" }
   "es-1134":
+    native: "ঝলমল করা"
+    notes: { "n1": "brillar মানে ঝলমল করা, যেমন সূর্য বা চাঁদ।" }
     examples:
       "El sol brilla.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "সূর্য ঝলমল করছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "brilla": "ঝলমল করা" }
       "La luna brilla de noche.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "চাঁদ রাতে আলো দেয়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "luna": "চাঁদ", "brilla": "ঝলমল করা", "de": "-এ (সময়)" }
   "es-1135":
+    native: "(হাওয়া) বওয়া"
+    notes:
+      "n1": "soplar মানে হাওয়া বওয়া: el viento sopla। এটা -ar ধরনের নিয়মিত ক্রিয়া।"
     examples:
       "Hoy sopla un viento fuerte.":
-        bases: { "un": "একটা" }
+        native: "আজ জোরে হাওয়া বইছে।"
+        bases: { "sopla": "(হাওয়া) বওয়া", "un": "একটা" }
       "El viento sopla desde el norte.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "desde": "থেকে" }
+        native: "উত্তর দিক থেকে হাওয়া বইছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sopla": "(হাওয়া) বওয়া", "desde": "থেকে" }
   "es-1136":
+    native: "জমে যাওয়া; বরফ জমা"
+    notes:
+      "n1": "helar মানে বরফ জমা, বেশির ভাগ সময় একটা রূপেই চলে: hiela। মূলের e হয় ie। heló অতীতের রূপ।"
     examples:
+      "Anoche heló.":
+        native: "কাল রাতে বরফ জমেছিল।"
+        bases: { "Anoche": "গত রাতে", "heló": "জমে যাওয়া; বরফ জমা" }
       "En invierno hiela.":
-        bases: { "En": "-এ, -তে" }
+        native: "শীতকালে বরফ জমে।"
+        bases: { "En": "-এ, -তে", "hiela": "জমে যাওয়া; বরফ জমা" }
   "es-1137":
+    native: "রোদ ঝলমলে"
+    notes:
+      "n1": "soleado মানে রোদ ঝলমলে। আবহাওয়া আর যেখানে অনেক রোদ, দুইয়ের জন্যই।"
+    bases: { "soleado": "রোদ ঝলমলে" }
     examples:
       "Hoy es un día soleado.":
-        bases: { "un": "একটা" }
+        native: "আজ রোদ ঝলমলে দিন।"
+        bases: { "un": "একটা", "soleado": "রোদ ঝলমলে" }
+      "Mañana será soleado.":
+        native: "কাল রোদ থাকবে।"
+        bases: { "será": "হওয়া", "soleado": "রোদ ঝলমলে" }
   "es-1138":
+    native: "মেঘলা"
+    notes: { "n1": "nublado মানে মেঘলা, আকাশ মেঘে ঢাকা। উলটো soleado।" }
+    bases: { "nublado": "মেঘলা" }
     examples:
       "El cielo está nublado.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আকাশ মেঘলা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "nublado": "মেঘলা" }
+      "Hoy está nublado.":
+        native: "আজ মেঘলা।"
+        bases: { "nublado": "মেঘলা" }
   "es-1139":
+    native: "বৃষ্টিভেজা; বাদলা"
+    notes: { "n1": "lluvioso মানে বাদলা, যে দিন বা ঋতুতে অনেক বৃষ্টি হয়।" }
+    bases: { "lluvioso": "বৃষ্টিভেজা; বাদলা" }
     examples:
       "Es un día lluvioso.":
-        bases: { "un": "একটা" }
+        native: "বাদলা দিন।"
+        bases: { "un": "একটা", "lluvioso": "বৃষ্টিভেজা; বাদলা" }
       "En abril el tiempo es lluvioso.":
-        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "এপ্রিলে আবহাওয়া বাদলা থাকে।"
+        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)", "lluvioso": "বৃষ্টিভেজা; বাদলা" }
   "es-1140":
+    native: "ঝোড়ো; হাওয়ার"
+    notes:
+      "n1": "ventoso মানে যেখানে বা যখন খুব হাওয়া। hace viento-র মানেও তাই।"
+    bases: { "ventoso": "ঝোড়ো; হাওয়ার" }
     examples:
       "La playa es ventosa hoy.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আজ সমুদ্রতীরে খুব হাওয়া।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ventosa": "ঝোড়ো; হাওয়ার" }
       "Hoy es un día muy ventoso.":
-        bases: { "un": "একটা" }
+        native: "আজ খুব হাওয়ার দিন।"
+        bases: { "un": "একটা", "ventoso": "ঝোড়ো; হাওয়ার" }
   "es-1141":
+    native: "আর্দ্র; ভ্যাপসা"
+    notes:
+      "n1": "húmedo মানে স্যাঁতসেঁতে বা ভ্যাপসা, হাওয়ায় বা জিনিসে জলের ভাগ বেশি। mojado মানে জলে ভেজা।"
+    bases: { "húmedo": "আর্দ্র; ভ্যাপসা" }
     examples:
       "El aire es húmedo en verano.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "গরমকালে বাতাস ভ্যাপসা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "aire": "বাতাস", "húmedo": "আর্দ্র; ভ্যাপসা", "en": "মধ্যে" }
       "La ropa está húmeda.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "জামাকাপড় ভেজা ভেজা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "húmeda": "স্যাঁতসেঁতে; ভেজা ভেজা" }
   "es-1142":
+    native: "নাতিশীতোষ্ণ; মনোরম"
+    notes:
+      "n1": "templado মানে খুব গরমও নয়, খুব ঠান্ডাও নয়, বসন্তের সুন্দর দিনের মতো।"
+    bases: { "templado": "নাতিশীতোষ্ণ; মনোরম" }
     examples:
       "En primavera el clima es templado.":
-        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বসন্তকালে আবহাওয়া মনোরম।"
+        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)", "templado": "নাতিশীতোষ্ণ; মনোরম" }
       "Hace un tiempo templado.":
-        bases: { "un": "একটা" }
+        native: "আবহাওয়াটা মনোরম।"
+        bases: { "un": "একটা", "templado": "নাতিশীতোষ্ণ; মনোরম" }
   "es-1143":
+    native: "পরিষ্কার (মেঘ ছাড়া)"
+    notes: { "n1": "despejado মানে পরিষ্কার আকাশ, মেঘ নেই। nublado-র উলটো।" }
+    bases: { "despejado": "পরিষ্কার (মেঘ ছাড়া)" }
     examples:
       "El cielo está despejado.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আকাশ পরিষ্কার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "despejado": "পরিষ্কার (মেঘ ছাড়া)" }
       "Mañana el cielo estará despejado.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কাল আকাশ পরিষ্কার থাকবে।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "estará": "হওয়া; থাকা", "despejado": "পরিষ্কার (মেঘ ছাড়া)" }
   "es-1144":
+    native: "ঠান্ডা ঠান্ডা; টাটকা"
+    notes:
+      "n1": "fresco মানে একটু ঠান্ডা কিন্তু আরামের। hace fresco মানে বাইরে ঠান্ডা ঠান্ডা। উলটো caliente।"
+    bases: { "fresco": "ঠান্ডা ঠান্ডা; টাটকা" }
     examples:
+      "Hoy hace fresco.":
+        native: "আজ ঠান্ডা ঠান্ডা।"
+        bases: { "fresco": "ঠান্ডা ঠান্ডা; টাটকা" }
       "Por la noche hace fresco.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রাতে ঠান্ডা ঠান্ডা থাকে।"
+        bases: { "Por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fresco": "ঠান্ডা ঠান্ডা; টাটকা" }
   "es-4730":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "এক পশলা বৃষ্টি"
+    notes:
+      "n1": "chubasco মানে হঠাৎ অল্প সময়ের জোর বৃষ্টি; হালকা বৃষ্টি হলো llovizna। পুংলিঙ্গ: el chubasco।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "chubasco": "এক পশলা বৃষ্টি" }
     examples:
       "Hubo un chubasco por la tarde.":
+        native: "বিকেলে এক পশলা বৃষ্টি হলো।"
         bases:
+          "Hubo": "থাকা (আছে)"
           "un": "একটা"
+          "chubasco": "এক পশলা বৃষ্টি"
           "por": "-এ (দিনের ভাগের সঙ্গে)"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
           "tarde": "দুপুর; বিকেল"
       "Un chubasco no dura mucho.":
-        bases: { "Un": "একটা" }
+        native: "এক পশলা বৃষ্টি বেশিক্ষণ থাকে না।"
+        bases: { "Un": "একটা", "chubasco": "এক পশলা বৃষ্টি" }
   "es-4731":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ফুরফুরে হাওয়া"
+    notes:
+      "n1": "হালকা ঠান্ডা হাওয়া, el viento-র চেয়ে কম জোর। স্ত্রীলিঙ্গ: la brisa।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "brisa": "ফুরফুরে হাওয়া" }
     examples:
       "Hace una brisa agradable.":
-        bases: { "una": "একটা" }
+        native: "বেশ ফুরফুরে হাওয়া দিচ্ছে।"
+        bases: { "una": "একটা", "brisa": "ফুরফুরে হাওয়া", "agradable": "মনোরম; ভালো লাগার মতো" }
       "Por la noche sopla una brisa fresca.":
-        bases: { "Por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "una": "একটা" }
+        native: "রাতে ঠান্ডা হাওয়া বয়।"
+        bases: { "Por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "una": "একটা", "brisa": "ফুরফুরে হাওয়া" }
   "es-4732":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ঝিরঝিরে বৃষ্টি"
+    notes:
+      "n1": "হালকা মিহি বৃষ্টি, lluvia-র চেয়ে অনেক কম। স্ত্রীলিঙ্গ: la llovizna।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "llovizna": "ঝিরঝিরে বৃষ্টি" }
     examples:
       "Hoy cae una llovizna fina.":
-        bases: { "una": "একটা" }
+        native: "আজ ঝিরঝির করে বৃষ্টি পড়ছে।"
+        bases: { "una": "একটা", "llovizna": "ঝিরঝিরে বৃষ্টি", "fina": "মিহি; সরু" }
       "La llovizna moja, pero no mucho.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ঝিরঝিরে বৃষ্টিতে ভেজে, তবে বেশি নয়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "llovizna": "ঝিরঝিরে বৃষ্টি", "moja": "ভেজানো" }
   "es-4733":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "তুষারপাত; জমা শিশির"
+    notes:
+      "n1": "রাতে মাটি আর গাছের ওপর জমে যাওয়া শিশির। স্ত্রীলিঙ্গ: la helada। hay helada মানে শিশির জমে বরফ হয়েছে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "helada": "তুষারপাত; জমা শিশির" }
     examples:
       "Por la mañana hay helada.":
-        bases: { "Por": "-এ (দিনের ভাগের সঙ্গে)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hay": "থাকা (আছে)" }
+        native: "সকালে মাটিতে বরফ জমে থাকে।"
+        bases:
+          "Por": "-এ (দিনের ভাগের সঙ্গে)"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "hay": "থাকা (আছে)"
+          "helada": "তুষারপাত; জমা শিশির"
       "Anoche hubo una helada fuerte.":
-        bases: { "una": "একটা" }
+        native: "কাল রাতে খুব বরফ জমেছিল।"
+        bases: { "Anoche": "গত রাতে", "hubo": "থাকা (আছে)", "una": "একটা", "helada": "তুষারপাত; জমা শিশির" }
   "es-4734":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মুষলধারে বৃষ্টি"
+    notes:
+      "n1": "হঠাৎ খুব জোর বৃষ্টি, অল্প সময়ের; হালকা বৃষ্টি হলো llovizna। পুংলিঙ্গ: el aguacero।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "aguacero": "মুষলধারে বৃষ্টি" }
     examples:
       "Hubo un aguacero fuerte.":
-        bases: { "un": "একটা" }
+        native: "মুষলধারে বৃষ্টি হলো।"
+        bases: { "Hubo": "থাকা (আছে)", "un": "একটা", "aguacero": "মুষলধারে বৃষ্টি" }
       "Con este aguacero no salgo.":
-        bases: { "Con": "সঙ্গে; দিয়ে", "este": "এই" }
+        native: "এই বৃষ্টিতে আমি বেরোচ্ছি না।"
+        bases: { "Con": "সঙ্গে; দিয়ে", "este": "এই", "aguacero": "মুষলধারে বৃষ্টি" }
   "es-4735":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "জমা জল"
+    notes:
+      "n1": "মাটিতে জমে থাকা জল, সাধারণত বৃষ্টির পরে। পুংলিঙ্গ: el charco।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "charco": "জমা জল" }
     examples:
       "Hay un charco en la calle.":
-        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "calle": "রাস্তা; গলি" }
+        native: "রাস্তায় জল জমে আছে।"
+        bases:
+          "Hay": "থাকা (আছে)"
+          "un": "একটা"
+          "charco": "জমা জল"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "calle": "রাস্তা; গলি"
       "Salté el charco.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি জমা জলটা লাফিয়ে পেরোলাম।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "charco": "জমা জল" }
   "es-4736":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ঘূর্ণিঝড়; হারিকেন"
+    notes:
+      "n1": "খুব জোরালো ঘূর্ণিঝড়, হাওয়া tormenta-র চেয়েও জোর। পুংলিঙ্গ: el huracán।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "huracán": "ঘূর্ণিঝড়; হারিকেন" }
     examples:
       "Un huracán llegó a la costa.":
-        bases: { "Un": "একটা", "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "একটা ঘূর্ণিঝড় উপকূলে পৌঁছল।"
+        bases:
+          "Un": "একটা"
+          "huracán": "ঘূর্ণিঝড়; হারিকেন"
+          "a": "-কে; (কোথাও) দিকে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "costa": "উপকূল"
       "El huracán es muy peligroso.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ঘূর্ণিঝড় খুব বিপজ্জনক।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "huracán": "ঘূর্ণিঝড়; হারিকেন", "peligroso": "বিপজ্জনক" }

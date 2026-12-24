@@ -3,8 +3,26 @@ id: "es-bn-grammar-reflexives"
 kind: "layer"
 core: "es-grammar-reflexives"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "স্প্যানিশের -se দেওয়া ক্রিয়া"
+description: "এই ক্রিয়াগুলোতে কাজটা যে করে তার নিজের ওপরেই হয়: me lavo, আমি নিজের হাত-মুখ ধুই। সর্বনাম ক্রিয়ার আগে বসে। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "বর্তমান কালে -se দেওয়া ক্রিয়া"
   slot_name: "লোক; মানুষ"
   prompt: "{lemma} ({gloss}): {slot}"
+  slots:
+    "yo": "আমি"
+    "tú": "তুমি (একজন)"
+    "él/ella": "ও (আর usted, আপনি)"
+    "nosotros": "আমরা"
+    "vosotros": "তোমরা (স্পেনে)"
+    "ellos": "ওরা (আর ustedes, আপনারা)"
+  entries:
+    "lavarse": "(নিজের হাত-মুখ) ধোয়া"
+    "levantarse": "ওঠা (বিছানা থেকে)"
+    "ducharse": "শাওয়ারে স্নান করা"
+    "despertarse": "ঘুম ভাঙা"
+    "vestirse": "জামাকাপড় পরা"
+    "acostarse": "শুতে যাওয়া; শোওয়া"
+  notes: "সর্বনামগুলো me, te, se, nos, os, se, ক্রিয়ার আগে বসে। se 'ও', usted আর 'ওরা' সবার জন্য, তাই se levanta মানে 'ও ওঠে' আর 'আপনি ওঠেন' দুই-ই। তিনটে ক্রিয়া yo, tú, él/ella আর ellos-এ মূল বদলায়: me despierto, me visto, me acuesto; nos despertamos, nos vestimos আর nos acostamos-এ মূল একই থাকে। স্পেনে vosotros-এর সঙ্গে os বসে: os laváis। লাতিন আমেরিকায় vosotros-এর জায়গায় ustedes, se-র সঙ্গে: ustedes se levantan।"

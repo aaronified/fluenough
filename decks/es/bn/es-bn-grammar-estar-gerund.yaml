@@ -3,9 +3,12 @@ id: "es-bn-grammar-estar-gerund"
 kind: "layer"
 core: "es-grammar-estar-gerund"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "এখন কী হচ্ছে: estar আর gerund"
+description: "এই মুহূর্তে কী হচ্ছে তা estar আর gerund দিয়ে বলে: estoy hablando, আমি কথা বলছি। পুরুষ অনুযায়ী শুধু estar বদলায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "estar আর gerund"
   slot_name: "লোক; মানুষ"
   entries:
     "hablar": "কথা বলা"
@@ -13,4 +16,8 @@ pattern:
     "vivir": "থাকা; বাঁচা"
     "leer": "পড়া"
     "escribir": "লেখা"
+    "dormir": "ঘুমোনো"
+    "pedir": "চাওয়া; অর্ডার করা"
+    "hacer": "করা; বানানো"
     "ir": "যাওয়া"
+  notes: "আগে ঠিক পুরুষে estar, তারপর gerund। -ar ক্রিয়ার gerund শেষ হয় -ando দিয়ে (hablando, বলতে বলতে), আর -er আর -ir ক্রিয়ার -iendo দিয়ে (comiendo, খেতে খেতে)। পুরুষ দেখে বদলায় না। তিনটে ক্রিয়া রূপ বদলায়: leer থেকে leyendo, dormir থেকে durmiendo আর pedir থেকে pidiendo। ir অনিয়মিত: yendo। এটা এখন চলছে এমন কাজের জন্য, অভ্যাসের জন্য নয়: como pan (রোজ খাই), কিন্তু estoy comiendo (এখন খাচ্ছি)।"

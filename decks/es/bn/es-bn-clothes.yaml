@@ -3,242 +3,454 @@ id: "es-bn-clothes"
 kind: "layer"
 core: "es-clothes"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জামাকাপড় আর রং"
+description: "জামাকাপড়, রং, দোকানে জামাকাপড় কেনা, আর পরা আর পরে দেখার ক্রিয়া। প্রতিটা বিশেষ্যের নিজের লিঙ্গ আছে। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
+  "es-1006":
+    native: "রং"
+    explanation: "দশটা মূল রং। রং হলো বিশেষণ, বিশেষ্যের সঙ্গে মেলে: la camisa-র সঙ্গে rojo হয় roja, তবে azul আর verde বদলায় না।"
   "es-1007":
+    native: "লাল"
+    notes: { "n1": "স্ত্রীলিঙ্গ বিশেষ্যের সঙ্গে rojo হয় roja: la camisa roja।" }
     examples:
       "Ana lleva una camisa roja.":
-        bases: { "Ana": "আনা", "una": "একটা" }
+        native: "আনা লাল শার্ট পরে আছে।"
+        bases: { "Ana": "আনা", "una": "একটা", "roja": "লাল", "lleva": "পরা" }
       "El semáforo es rojo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "সিগন্যাল লাল।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "rojo": "লাল" }
   "es-1008":
     native: "নীল"
+    notes: { "n1": "azul লিঙ্গ দেখে বদলায় না: un vestido azul, una falda azul।" }
     examples:
       "Mi bolsa es azul.":
+        native: "আমার ব্যাগটা নীল।"
         bases: { "bolsa": "ব্যাগ", "azul": "নীল" }
       "El cielo es azul hoy.":
+        native: "আজ আকাশ নীল।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ", "azul": "নীল" }
   "es-1009":
+    native: "সবুজ"
+    notes: { "n1": "verde লিঙ্গ দেখে বদলায় না। বহুবচন verdes।" }
     examples:
       "Ana tiene un vestido verde.":
-        bases: { "Ana": "আনা", "un": "একটা" }
+        native: "আনার একটা সবুজ ড্রেস আছে।"
+        bases: { "Ana": "আনা", "un": "একটা", "verde": "সবুজ" }
       "Los árboles son verdes.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "গাছগুলো সবুজ।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "árboles": "গাছ", "verdes": "সবুজ" }
   "es-1010":
+    native: "হলুদ"
+    notes: { "n1": "স্ত্রীলিঙ্গ বিশেষ্যের সঙ্গে amarillo হয় amarilla।" }
     examples:
       "El sol es amarillo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sol": "রোদ; সূর্য" }
+        native: "সূর্য হলুদ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "sol": "রোদ; সূর্য", "amarillo": "হলুদ" }
       "La camisa amarilla es de Luis.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Luis": "লুইস" }
+        native: "হলুদ শার্টটা লুইসের।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "amarilla": "হলুদ", "de": "-এর, -র", "Luis": "লুইস" }
   "es-1011":
+    native: "কালো"
+    notes:
+      "n1": "স্ত্রীলিঙ্গ বিশেষ্যের সঙ্গে negro হয় negra: la chaqueta negra।"
     examples:
       "El pantalón negro es nuevo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কালো প্যান্টটা নতুন।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "negro": "কালো" }
+      "Mi chaqueta es negra.":
+        native: "আমার জ্যাকেটটা কালো।"
+        bases: { "negra": "কালো" }
   "es-1012":
+    native: "সাদা"
+    notes: { "n1": "স্ত্রীলিঙ্গ বিশেষ্যের সঙ্গে blanco হয় blanca।" }
     examples:
       "La camiseta blanca es bonita.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সাদা টি-শার্টটা সুন্দর।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "blanca": "সাদা" }
       "El papel es blanco.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "papel": "কাগজ" }
+        native: "কাগজটা সাদা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "papel": "কাগজ", "blanco": "সাদা" }
   "es-1013":
+    native: "ধূসর; ছাই রঙের"
+    notes: { "n1": "gris লিঙ্গ দেখে বদলায় না। বহুবচন grises।" }
     examples:
       "Los zapatos grises son caros.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "caros": "দামি" }
+        native: "ধূসর জুতোগুলো দামি।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "grises": "ধূসর; ছাই রঙের", "caros": "দামি" }
       "Hoy el cielo está gris.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ" }
+        native: "আজ আকাশ ধূসর।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cielo": "আকাশ", "gris": "ধূসর; ছাই রঙের" }
   "es-1014":
     native: "বাদামি"
+    notes: { "n1": "একবচনে marrón লিঙ্গ দেখে বদলায় না। বহুবচন marrones।" }
     examples:
       "Llevo un abrigo marrón.":
-        bases: { "un": "একটা", "marrón": "বাদামি" }
+        native: "আমি বাদামি কোট পরেছি।"
+        bases: { "un": "একটা", "marrón": "বাদামি", "Llevo": "পরা" }
       "La mesa es marrón.":
         native: "টেবিলটা বাদামি।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "marrón": "বাদামি" }
   "es-1015":
     native: "কমলালেবু"
+    notes: { "n1": "naranja লিঙ্গ দেখে বদলায় না। ফলটাও এটা, la naranja।" }
     examples:
       "Me gusta la falda naranja.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "naranja": "কমলালেবু" }
+        native: "আমার কমলা স্কার্টটা পছন্দ।"
+        bases: { "Me": "আমার; আমাকে", "gusta": "ভালো লাগা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "naranja": "কমলালেবু" }
       "La blusa naranja es muy bonita.":
+        native: "কমলা ব্লাউজটা খুব সুন্দর।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "naranja": "কমলালেবু" }
   "es-1016":
+    native: "বেগুনি"
+    notes: { "n1": "স্ত্রীলিঙ্গ বিশেষ্যের সঙ্গে morado হয় morada।" }
     examples:
       "El vestido es morado.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ড্রেসটা বেগুনি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "morado": "বেগুনি" }
       "Mi color favorito es el morado.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার প্রিয় রং বেগুনি।"
+        bases: { "favorito": "প্রিয়; পছন্দের", "el": "(পুংলিঙ্গের আর্টিকেল)", "morado": "বেগুনি" }
   "es-1027":
+    native: "জামাকাপড়"
+    notes:
+      "n1": "la ropa মানে জামাকাপড়, সব মিলিয়ে। একটা জামাকাপড় হলো una prenda।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ropa": "জামাকাপড়" }
     examples:
       "Compro ropa en la tienda.":
+        native: "আমি দোকান থেকে জামাকাপড় কিনি।"
         bases: { "ropa": "জামাকাপড়", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La ropa es cara.":
+        native: "জামাকাপড় দামি।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ropa": "জামাকাপড়", "cara": "দামি" }
   "es-1017":
+    native: "শার্ট; জামা"
+    notes:
+      "n1": "camisa মানে বোতাম দেওয়া শার্ট। টি-শার্ট হলো la camiseta।"
+      "llevar": "llevar মানে সঙ্গে নিয়ে যাওয়া: llevo la mochila (ব্যাগ)। জামাকাপড়ের সঙ্গে মানে পরা: llevo una camisa, আমি শার্ট পরি।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "camisa": "শার্ট; জামা" }
     examples:
       "Esta camisa es muy grande.":
-        bases: { "camisa": "শার্ট; জামা" }
+        native: "এই শার্টটা খুব বড়।"
+        bases: { "Esta": "এই", "camisa": "শার্ট; জামা" }
       "Necesito una camisa nueva.":
+        native: "আমার একটা নতুন শার্ট লাগবে।"
         bases: { "una": "একটা", "camisa": "শার্ট; জামা", "nueva": "নতুন" }
   "es-1021":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "টি-শার্ট"
+    notes: { "n1": "la camiseta মানে টি-শার্ট, বা খেলার জার্সি।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "camiseta": "টি-শার্ট" }
     examples:
       "La camiseta de Ana es azul.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "Ana": "আনা" }
+        native: "আনার টি-শার্টটা নীল।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "camiseta": "টি-শার্ট", "de": "-এর, -র", "Ana": "আনা" }
       "Llevo una camiseta de algodón.":
-        bases: { "una": "একটা" }
+        native: "আমি সুতির টি-শার্ট পরি।"
+        bases: { "una": "একটা", "camiseta": "টি-শার্ট", "de": "-র, -এর (দিয়ে তৈরি)", "algodón": "সুতি; তুলো", "Llevo": "পরা" }
   "es-1019":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "প্যান্ট"
+    notes:
+      "n1": "el pantalón মানে একটা প্যান্ট। বহুবচন los pantalones-ও চলে।"
+      "plural": "pantalón-এর বহুবচন pantalones: los pantalones, প্যান্ট।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pantalón": "প্যান্ট" }
     examples:
       "Necesito un pantalón nuevo.":
-        bases: { "un": "একটা" }
+        native: "আমার একটা নতুন প্যান্ট লাগবে।"
+        bases: { "un": "একটা", "pantalón": "প্যান্ট" }
       "Los pantalones están en el armario.":
+        native: "প্যান্টগুলো আলমারিতে।"
         bases:
           "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "pantalones": "প্যান্ট"
           "en": "মধ্যে"
           "el": "(পুংলিঙ্গের আর্টিকেল)"
           "armario": "আলমারি"
   "es-1024":
+    native: "স্কার্ট"
+    notes: { "n1": "falda মানে স্কার্ট।" }
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "falda": "স্কার্ট" }
     examples:
       "Ana lleva una falda larga.":
-        bases: { "Ana": "আনা", "una": "একটা", "falda": "স্কার্ট", "larga": "লম্বা" }
+        native: "আনা লম্বা স্কার্ট পরেছে।"
+        bases: { "Ana": "আনা", "una": "একটা", "falda": "স্কার্ট", "larga": "লম্বা", "lleva": "পরা" }
       "La falda roja es de mi hermana.":
+        native: "লাল স্কার্টটা আমার বোনের।"
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "falda": "স্কার্ট", "de": "-এর, -র", "hermana": "বোন" }
   "es-1018":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ড্রেস; জামা (মেয়েদের)"
+    notes: { "n1": "vestido মানে ড্রেস। vestirse (জামাকাপড় পরা) একই মূল থেকে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "vestido": "ড্রেস; জামা (মেয়েদের)" }
     examples:
       "El vestido azul es muy bonito.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "নীল ড্রেসটা খুব সুন্দর।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "vestido": "ড্রেস; জামা (মেয়েদের)" }
       "Quiero un vestido para la fiesta.":
-        bases: { "un": "একটা", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পার্টির জন্য আমার একটা ড্রেস চাই।"
+        bases: { "un": "একটা", "vestido": "ড্রেস; জামা (মেয়েদের)", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1020":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "জ্যাকেট"
+    notes: { "n1": "chaqueta মানে জ্যাকেট, abrigo (কোট)-র চেয়ে হালকা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "chaqueta": "জ্যাকেট" }
     examples:
       "Llevo una chaqueta porque hace frío.":
-        bases: { "una": "একটা", "porque": "কারণ" }
+        native: "ঠান্ডা বলে আমি জ্যাকেট পরেছি।"
+        bases: { "una": "একটা", "chaqueta": "জ্যাকেট", "porque": "কারণ", "Llevo": "পরা" }
       "Esta chaqueta es cómoda.":
-        bases: { "cómoda": "আরামদায়ক" }
+        native: "এই জ্যাকেটটা আরামের।"
+        bases: { "Esta": "এই", "chaqueta": "জ্যাকেট", "cómoda": "আরামদায়ক" }
   "es-1023":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কোট"
+    notes: { "n1": "abrigo মানে শীতের গরম কোট।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "abrigo": "কোট" }
     examples:
       "En invierno llevo el abrigo.":
-        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "শীতকালে আমি কোট পরি।"
+        bases: { "En": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)", "abrigo": "কোট", "llevo": "পরা" }
       "El abrigo es caro.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কোটটা দামি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "abrigo": "কোট" }
   "es-1028":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "সোয়েটার"
+    notes:
+      "n1": "jersey মানে সোয়েটার, খেলার জার্সি নয়।"
+      "suter": "লাতিন আমেরিকায় একে সাধারণত el suéter বলে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "jersey": "সোয়েটার" }
     examples:
       "Llevo un jersey verde.":
-        bases: { "un": "একটা" }
+        native: "আমি সবুজ সোয়েটার পরি।"
+        bases: { "un": "একটা", "jersey": "সোয়েটার", "Llevo": "পরা" }
       "El jersey está en la silla.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সোয়েটারটা চেয়ারে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "jersey": "সোয়েটার"
+          "en": "-এ; ওপরে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1025":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ব্লাউজ"
+    notes: { "n1": "blusa মানে মেয়েদের টপ; শাড়ির ব্লাউজ নয়।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "blusa": "ব্লাউজ" }
     examples:
       "La blusa cuesta veinte euros.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ব্লাউজটার দাম কুড়ি ইউরো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "blusa": "ব্লাউজ", "euros": "ইউরো" }
       "Compro una blusa en la tienda.":
-        bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি দোকান থেকে একটা ব্লাউজ কিনি।"
+        bases: { "una": "একটা", "blusa": "ব্লাউজ", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1022":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "জুতো"
+    notes:
+      "n1": "zapato মানে একপাটি জুতো। জোড়া হলো los zapatos।"
+      "seseo": "লাতিন আমেরিকার বেশির ভাগ জায়গায় z-কে 'স' বলে, তাই zapato শোনায় sapato-র মতো। স্পেনে জিভ দাঁতের মাঝে রেখে বলে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "zapato": "জুতো" }
     examples:
       "Mis zapatos son negros.":
-        bases: { "zapatos": "জুতো" }
+        native: "আমার জুতো কালো।"
+        bases: { "Mis": "আমার", "zapatos": "জুতো", "negros": "কালো" }
       "Necesito unos zapatos nuevos.":
-        bases: { "zapatos": "জুতো", "nuevos": "নতুন" }
+        native: "আমার নতুন জুতো লাগবে।"
+        bases: { "unos": "কয়েকটা; কিছু", "zapatos": "জুতো", "nuevos": "নতুন" }
   "es-1029":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বুট"
+    notes: { "n1": "bota মানে বুট, শীতকালে বেশি পরে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bota": "বুট" }
     examples:
       "Las botas son para el invierno.":
-        bases: { "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বুটগুলো শীতকালের জন্য।"
+        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "botas": "বুট", "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Ana lleva botas marrones.":
-        bases: { "Ana": "আনা", "marrones": "বাদামি" }
+        native: "আনা বাদামি বুট পরেছে।"
+        bases: { "Ana": "আনা", "botas": "বুট", "marrones": "বাদামি", "lleva": "পরা" }
   "es-1030":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মোজা"
+    notes:
+      "n1": "calcetín মানে একপাটি মোজা। একজোড়া হলো un par de calcetines।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "calcetín": "মোজা" }
     examples:
+      "Llevo calcetines blancos.":
+        native: "আমি সাদা মোজা পরি।"
+        bases: { "calcetines": "মোজা", "blancos": "সাদা", "Llevo": "পরা" }
       "Necesito un calcetín.":
-        bases: { "un": "একটা" }
+        native: "আমার একপাটি মোজা লাগবে।"
+        bases: { "un": "একটা", "calcetín": "মোজা" }
   "es-1031":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "টুপি"
+    notes:
+      "n1": "sombrero মানে চারধারে কানা দেওয়া টুপি। ক্যাপ হলো una gorra।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "sombrero": "টুপি" }
     examples:
       "Ana lleva un sombrero.":
-        bases: { "Ana": "আনা", "un": "একটা" }
+        native: "আনা টুপি পরেছে।"
+        bases: { "Ana": "আনা", "un": "একটা", "sombrero": "টুপি", "lleva": "পরা" }
       "En verano llevo un sombrero.":
-        bases: { "En": "-এ, -তে", "un": "একটা" }
+        native: "গরমকালে আমি টুপি পরি।"
+        bases: { "En": "-এ, -তে", "llevo": "পরা", "un": "একটা", "sombrero": "টুপি" }
   "es-1032":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মাফলার"
+    notes: { "n1": "bufanda মানে মাফলার, ঠান্ডার জন্য।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bufanda": "মাফলার" }
     examples:
       "La bufanda es de lana.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "মাফলারটা উলের।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bufanda": "মাফলার", "de": "-এর, -র", "lana": "উল; পশম" }
+      "Mi bufanda es gris.":
+        native: "আমার মাফলারটা ধূসর।"
+        bases: { "bufanda": "মাফলার" }
   "es-1033":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বেল্ট"
+    notes: { "n1": "cinturón মানে বেল্ট।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cinturón": "বেল্ট" }
     examples:
       "Llevo un cinturón negro.":
-        bases: { "un": "একটা" }
+        native: "আমি কালো বেল্ট পরি।"
+        bases: { "un": "একটা", "cinturón": "বেল্ট", "Llevo": "পরা" }
       "El cinturón es muy largo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বেল্টটা খুব লম্বা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cinturón": "বেল্ট" }
   "es-1034":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "টাই"
+    notes: { "n1": "corbata মানে টাই, স্যুটের সঙ্গে পরে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "corbata": "টাই" }
     examples:
       "Mi padre lleva corbata en el trabajo.":
-        bases: { "padre": "বাবা", "en": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার বাবা কাজে টাই পরেন।"
+        bases: { "padre": "বাবা", "corbata": "টাই", "en": "-এ, -তে", "el": "(পুংলিঙ্গের আর্টিকেল)", "lleva": "পরা" }
+      "Esta corbata es azul.":
+        native: "এই টাইটা নীল।"
+        bases: { "Esta": "এই", "corbata": "টাই" }
   "es-1035":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "স্যুট"
+    notes: { "n1": "traje মানে স্যুট: জ্যাকেটের সঙ্গে প্যান্ট বা স্কার্ট।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "traje": "স্যুট" }
     examples:
       "Mi hermano lleva un traje para la boda.":
-        bases: { "hermano": "ভাই", "un": "একটা", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার ভাই বিয়েতে স্যুট পরে।"
+        bases: { "hermano": "ভাই", "un": "একটা", "traje": "স্যুট", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "boda": "বিয়ে", "lleva": "পরা" }
       "El traje es caro.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "স্যুটটা দামি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "traje": "স্যুট" }
   "es-1036":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "সাইজ; মাপ"
+    notes: { "n1": "talla মানে জামাকাপড়ের সাইজ। জুতোর সাইজ হলো el número।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "talla": "সাইজ; মাপ" }
     examples:
+      "¿Qué talla tienes?":
+        native: "তোমার সাইজ কত?"
+        bases: { "talla": "সাইজ; মাপ" }
       "Tengo la talla pequeña.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pequeña": "ছোট" }
+        native: "আমার ছোট সাইজ লাগে।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "talla": "সাইজ; মাপ", "pequeña": "ছোট" }
   "es-1037":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ট্রায়াল রুম"
+    notes:
+      "n1": "el probador মানে দোকানের ট্রায়াল রুম, যেখানে জামাকাপড় পরে দেখে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "probador": "ট্রায়াল রুম" }
     examples:
       "El probador está al fondo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ট্রায়াল রুম পেছনের দিকে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "probador": "ট্রায়াল রুম"
+          "al": "-এ; দিকে"
+          "fondo": "পেছনের দিক; একেবারে শেষ"
       "El probador de la tienda es grande.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "দোকানের ট্রায়াল রুমটা বড়।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "probador": "ট্রায়াল রুম"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1038":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ফ্যাশন"
+    notes: { "n1": "la moda মানে ফ্যাশন। estar de moda মানে ফ্যাশনে থাকা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "moda": "ফ্যাশন" }
     examples:
       "Estas botas están de moda.":
-        bases: { "de": "-এ, -তে" }
+        native: "এই বুটগুলো এখন ফ্যাশন।"
+        bases: { "Estas": "এই", "de": "-এ, -তে", "moda": "ফ্যাশন" }
       "La moda cambia cada año.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cambia": "বদলানো" }
+        native: "ফ্যাশন প্রতি বছর বদলায়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "moda": "ফ্যাশন", "cambia": "বদলানো" }
   "es-1026":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "রং"
+    notes: { "n1": "el color বিশেষ্য, 'রং'। রঙের নামগুলো বিশেষণ: el color azul।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "color": "রং" }
     examples:
+      "¿Cuál es tu color favorito?":
+        native: "তোমার প্রিয় রং কী?"
+        bases: { "color": "রং", "favorito": "প্রিয়; পছন্দের" }
       "Me gusta el color verde.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার সবুজ রং ভালো লাগে।"
+        bases: { "Me": "আমার; আমাকে", "gusta": "ভালো লাগা", "el": "(পুংলিঙ্গের আর্টিকেল)", "color": "রং" }
   "es-1039":
+    native: "পরা (জামাকাপড়)"
+    notes:
+      "n1": "ponerse মানে জামাকাপড় পরা। এর সঙ্গে -se-র সর্বনাম বসে: me pongo।"
+      "irreg": "yo রূপটা অনিয়মিত: me pongo। বাকিগুলো ছাঁদ মেনে চলে: te pones, se pone, nos ponemos, os ponéis, se ponen।"
     examples:
       "Me pongo el abrigo porque hace frío.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "porque": "কারণ" }
+        native: "ঠান্ডা বলে আমি কোট পরি।"
+        bases: { "Me": "আমার; আমাকে", "pongo": "পরা", "el": "(পুংলিঙ্গের আর্টিকেল)", "porque": "কারণ" }
       "¿Te pones la bufanda?":
-        bases: { "Te": "(তুমি) নিজেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "তুমি মাফলার পরছ?"
+        bases: { "Te": "(তুমি) নিজেকে", "pones": "পরা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1040":
+    native: "পরে দেখা"
+    notes:
+      "n1": "probarse মানে পরে দেখা। একা probar মানে চেখে দেখা বা পরীক্ষা করা।"
+      "stem": "মূলের বদল: yo, tú, él/ella আর ellos-এ o হয় ue: me pruebo, te pruebas, se prueba, se prueban। nosotros আর vosotros-এ o-ই থাকে: nos probamos, os probáis।"
     examples:
       "Me pruebo la falda antes de comprarla.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "(জোড়ার শব্দ)" }
+        native: "কেনার আগে আমি স্কার্টটা পরে দেখি।"
+        bases:
+          "Me": "আমার; আমাকে"
+          "pruebo": "পরে দেখা"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "de": "(জোড়ার শব্দ)"
+          "comprarla": "কেনা"
       "¿Puedo probarme esta blusa?":
-        bases: { "esta": "এই" }
+        native: "এই ব্লাউজটা একটু পরে দেখতে পারি?"
+        bases: { "Puedo": "পারা", "probarme": "পরে দেখা", "esta": "এই" }
   "es-1041":
+    native: "(জামাকাপড়) মাপে হওয়া; মানানো"
+    notes:
+      "n1": "জামাকাপড়ের কথায় quedar মানে মাপে হওয়া: me queda bien, আমাকে ভালো ফিট করে।"
     examples:
       "Esta chaqueta me queda bien.":
-        bases: { "me": "আমাকে; আমার" }
+        native: "এই জ্যাকেটটা আমাকে ভালো ফিট করে।"
+        bases: { "Esta": "এই", "me": "আমাকে; আমার", "queda": "মাপে হওয়া" }
       "El vestido te queda grande.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ড্রেসটা তোমার বড় হচ্ছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "te": "তোমাকে", "queda": "মাপে হওয়া" }
   "es-1042":
+    native: "মার্জিত; স্মার্ট"
+    notes:
+      "n1": "elegante দুই লিঙ্গেই এক: un traje elegante, una blusa elegante।"
     examples:
       "Ana lleva un vestido elegante.":
-        bases: { "Ana": "আনা" }
+        native: "আনা একটা দারুণ সুন্দর ড্রেস পরেছে।"
+        bases: { "Ana": "আনা", "un": "একটা", "elegante": "মার্জিত; স্মার্ট", "lleva": "পরা" }
+      "Este abrigo es muy elegante.":
+        native: "এই কোটটা খুব স্মার্ট।"
+        bases: { "Este": "এই", "elegante": "মার্জিত; স্মার্ট" }
   "es-1043":
+    native: "চওড়া; ঢিলে"
+    notes: { "n1": "ancho মানে চওড়া বা ঢিলে: una falda ancha, ঢিলে স্কার্ট।" }
     examples:
+      "Esta falda es ancha.":
+        native: "এই স্কার্টটা ঢিলে।"
+        bases: { "Esta": "এই", "ancha": "ঢিলে" }
       "El pantalón es muy ancho.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "প্যান্টটা খুব ঢিলে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ancho": "ঢিলে" }
+  "es-1044":
+    native: "টাইট; আঁটসাঁট"
+    notes: { "n1": "apretado মানে টাইট, যেমন টাইট জুতো।" }
+    examples:
+      "Estos zapatos están apretados.":
+        native: "এই জুতোগুলো টাইট।"
+        bases: { "Estos": "এই", "apretados": "টাইট; আঁটসাঁট" }
+      "Este jersey es muy apretado.":
+        native: "এই সোয়েটারটা খুব টাইট।"
+        bases: { "Este": "এই", "apretado": "টাইট; আঁটসাঁট" }

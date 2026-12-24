@@ -3,248 +3,513 @@ id: "es-hi-shopping"
 kind: "layer"
 core: "es-shopping"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "ख़रीदारी"
+description: "दुकान और ख़रीदारी के शब्द: दाम, छूट, रसीद, पैसे देना और चीज़ लौटाना। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1212":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "छूट"
+    notes:
+      "n1": "descuento यानी छूट, पुल्लिंग: el descuento। del diez por ciento यानी दस प्रतिशत की।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "descuento": "छूट" }
     examples:
       "Hay un descuento del diez por ciento.":
-        bases: { "un": "एक", "del": "का" }
+        native: "दस प्रतिशत छूट है।"
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "descuento": "छूट", "del": "का", "por": "में (हर ... में)", "ciento": "सौ" }
       "¿Tienen descuento para estudiantes?":
-        bases: { "para": "के लिए", "estudiantes": "छात्र; छात्रा" }
+        native: "क्या आप छात्रों को छूट देते हैं?"
+        bases: { "descuento": "छूट", "para": "के लिए", "estudiantes": "छात्र; छात्रा" }
   "es-1213":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "छूट; सेल"
+    notes:
+      "n1": "rebaja यानी दाम में कमी, स्त्रीलिंग। बहुवचन las rebajas सेल का मौसम है, जब पूरी दुकान सस्ती होती है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "rebaja": "छूट; दाम में कमी" }
     examples:
       "Las rebajas empiezan el lunes.":
-        bases: { "empiezan": "शुरू करना; शुरू होना" }
+        native: "सेल सोमवार से शुरू है।"
+        bases:
+          "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "rebajas": "सेल; छूट"
+          "empiezan": "शुरू करना; शुरू होना"
+          "el": "(पुल्लिंग का आर्टिकल)"
       "Esta camisa está en rebaja.":
-        bases: { "en": "पर" }
+        native: "यह शर्ट सेल में है।"
+        bases: { "en": "पर", "rebaja": "सेल; छूट", "Esta": "यह" }
   "es-1214":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "रसीद"
+    notes:
+      "n1": "recibo यानी दिए हुए पैसों की रसीद, पुल्लिंग: el recibo। जो बिल बाद में चुकाना हो वह factura है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "recibo": "रसीद" }
     examples:
       "¿Me da el recibo, por favor?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "Me": "मुझे", "favor": "मेहरबानी" }
+        native: "रसीद दीजिए, प्लीज़।"
+        bases: { "da": "देना", "el": "(पुल्लिंग का आर्टिकल)", "recibo": "रसीद", "por": "के लिए", "Me": "मुझे", "favor": "मेहरबानी" }
       "Guarde el recibo para devolver la camisa.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "शर्ट लौटानी हो तो रसीद सँभालकर रखिए।"
+        bases:
+          "Guarde": "सँभालकर रखना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "recibo": "रसीद"
+          "para": "के लिए"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-1215":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ट्रॉली"
+    notes:
+      "n1": "carrito यानी छोटी गाड़ी, ट्रॉली, पुल्लिंग: el carrito। सुपरमार्केट में un carrito लेते हैं, और टोकरी cesta है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "carrito": "ट्रॉली" }
     examples:
       "Pongo la compra en el carrito.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं सामान ट्रॉली में रखता हूँ।"
+        bases: { "Pongo": "रखना", "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "carrito": "ट्रॉली" }
       "Necesito un carrito grande.":
-        bases: { "un": "एक" }
+        native: "मुझे बड़ी ट्रॉली चाहिए।"
+        bases: { "un": "एक", "carrito": "ट्रॉली" }
   "es-1216":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "टोकरी"
+    notes:
+      "n1": "cesta हाथ में उठाने वाली टोकरी है, स्त्रीलिंग: la cesta। पहियों वाली ट्रॉली el carrito है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cesta": "टोकरी" }
     examples:
       "Llevo una cesta, no un carrito.":
-        bases: { "una": "एक", "un": "एक" }
+        native: "मेरे पास टोकरी है, ट्रॉली नहीं।"
+        bases: { "una": "एक", "cesta": "टोकरी", "un": "एक" }
       "La cesta es pequeña.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "टोकरी छोटी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cesta": "टोकरी" }
   "es-1217":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
+    native: "शॉपिंग मॉल"
+    notes:
+      "n1": "centro comercial यानी शॉपिंग मॉल, पुल्लिंग: el centro comercial।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा", "comercial": "व्यापार का" }
     examples:
       "El centro comercial está cerca.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा" }
+        native: "मॉल पास में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "centro": "सेंटर; बीच का इलाक़ा", "comercial": "व्यापार का" }
       "Voy al centro comercial el sábado.":
-        bases: { "al": "की ओर; को (a + el)", "centro": "सेंटर; बीच का इलाक़ा" }
+        native: "मैं शनिवार को मॉल जाता हूँ।"
+        bases:
+          "al": "की ओर; को (a + el)"
+          "centro": "सेंटर; बीच का इलाक़ा"
+          "comercial": "व्यापार का"
+          "el": "(पुल्लिंग का आर्टिकल)"
   "es-1218":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दुकान का शोकेस"
+    notes:
+      "n1": "escaparate यानी दुकान का शोकेस, पुल्लिंग: el escaparate। बाहर से दिखाने के लिए चीज़ें वहाँ सजाते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "escaparate": "दुकान का शोकेस" }
     examples:
       "Miro el escaparate de la tienda.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं दुकान का शोकेस देखता हूँ।"
+        bases:
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "escaparate": "दुकान का शोकेस"
+          "de": "का"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "El vestido está en el escaparate.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "ड्रेस शोकेस में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "escaparate": "दुकान का शोकेस" }
   "es-1219":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कैशियर"
+    notes:
+      "n1": "cajera यानी महिला कैशियर, स्त्रीलिंग: la cajera। पुरुष के लिए cajero।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cajera": "कैशियर" }
     examples:
       "La cajera cobra la compra.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कैशियर ख़रीदारी के पैसे लेती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cajera": "कैशियर" }
       "Pregunto a la cajera el precio.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं कैशियर से दाम पूछता हूँ।"
+        bases:
+          "Pregunto": "पूछना"
+          "a": "को; से (व्यक्ति से पहले)"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "cajera": "कैशियर"
+          "el": "(पुल्लिंग का आर्टिकल)"
   "es-1220":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नक़द; कैश"
+    notes:
+      "n1": "efectivo यानी नक़द, नोट और सिक्के, पुल्लिंग: el efectivo। pagar en efectivo यानी नक़द देना।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "efectivo": "नक़द; कैश" }
     examples:
       "¿Puedo pagar en efectivo?":
-        bases: { "en": "में" }
+        native: "क्या मैं नक़द दे सकता हूँ?"
+        bases: { "Puedo": "सकना", "en": "में", "efectivo": "नक़द; कैश" }
       "Prefiero pagar con efectivo.":
-        bases: { "con": "के साथ" }
+        native: "मुझे नक़द देना ज़्यादा पसंद है।"
+        bases: { "Prefiero": "ज़्यादा पसंद करना", "con": "के साथ", "efectivo": "नक़द; कैश" }
   "es-1221":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "तोहफ़ा; गिफ़्ट"
+    notes:
+      "n1": "regalo यानी तोहफ़ा, पुल्लिंग: el regalo। para यानी 'के लिए': para mi madre, मेरी माँ के लिए।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "regalo": "तोहफ़ा; उपहार" }
     examples:
       "Es un regalo para mi madre.":
-        bases: { "un": "एक", "para": "के लिए" }
+        native: "यह मेरी माँ के लिए तोहफ़ा है।"
+        bases: { "un": "एक", "regalo": "तोहफ़ा; उपहार", "para": "के लिए" }
       "Compro un regalo para mi padre.":
-        bases: { "un": "एक", "para": "के लिए" }
+        native: "मैं अपने पिता के लिए तोहफ़ा ख़रीदता हूँ।"
+        bases: { "un": "एक", "regalo": "तोहफ़ा; उपहार", "para": "के लिए" }
   "es-1222":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बिल; इनवॉइस"
+    notes:
+      "n1": "factura यानी बिल, जिसमें लिखा है कि कितना देना है, स्त्रीलिंग: la factura। दुकान की रसीद el recibo है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "factura": "बिल" }
     examples:
       "La factura es de cien euros.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "बिल सौ यूरो का है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "factura": "बिल", "de": "का", "euros": "यूरो" }
+      "¿Necesita factura?":
+        native: "आपको बिल चाहिए?"
+        bases: { "factura": "इनवॉइस" }
   "es-1223":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "प्राइस टैग; लेबल"
+    notes:
+      "n1": "etiqueta यानी लेबल या प्राइस टैग, स्त्रीलिंग: la etiqueta। दाम इसी पर लिखा होता है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "etiqueta": "लेबल" }
     examples:
       "El precio está en la etiqueta.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दाम लेबल पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)", "etiqueta": "लेबल" }
       "Mira la etiqueta: es de talla grande.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "लेबल देखो: बड़ा साइज़ है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "etiqueta": "लेबल", "de": "का" }
   "es-1224":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "काउंटर"
+    notes:
+      "n1": "mostrador यानी दुकान या बैंक का काउंटर, पुल्लिंग: el mostrador। पैसे काउंटर पर देते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mostrador": "काउंटर" }
     examples:
       "Pago en el mostrador.":
-        bases: { "en": "में; पर", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं काउंटर पर पैसे देता हूँ।"
+        bases: { "en": "में; पर", "el": "(पुल्लिंग का आर्टिकल)", "mostrador": "काउंटर" }
       "El mostrador está al fondo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "काउंटर पीछे की तरफ़ है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "mostrador": "काउंटर"
+          "al": "पर; की ओर"
+          "fondo": "पिछला सिरा; अंदर का कोना"
   "es-1225":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "लाइन; क़तार"
+    notes:
+      "n1": "cola यानी लाइन, स्त्रीलिंग: la cola। hacer cola यानी लाइन में लगना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cola": "लाइन; क़तार" }
     examples:
       "Hay mucha cola en la caja.":
-        bases: { "en": "में; पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कैश काउंटर पर लंबी लाइन है।"
+        bases: { "Hay": "होना (मौजूद)", "cola": "लाइन; क़तार", "en": "में; पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Espero en la cola.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं लाइन में इंतज़ार करता हूँ।"
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "cola": "लाइन; क़तार" }
   "es-1226":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बिक्री; सेल"
+    notes:
+      "n1": "venta यानी बिक्री, बेचना, स्त्रीलिंग: la venta। कम दाम वाली सेल rebajas है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "venta": "बिक्री; सेल" }
     examples:
       "Hay venta de ropa hoy.":
-        bases: { "de": "का" }
+        native: "आज कपड़ों की बिक्री है।"
+        bases: { "Hay": "होना (मौजूद)", "venta": "बिक्री; सेल", "de": "का" }
       "La venta empieza el viernes.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बिक्री शुक्रवार को शुरू होती है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "venta": "बिक्री; सेल"
+          "empieza": "शुरू करना; शुरू होना"
+          "el": "(पुल्लिंग का आर्टिकल)"
   "es-1227":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बैलेंस"
+    notes: { "n1": "saldo यानी खाते में पड़ा पैसा, बैलेंस, पुल्लिंग: el saldo।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "saldo": "बैलेंस" }
     examples:
+      "¿Cuál es mi saldo?":
+        native: "मेरा बैलेंस कितना है?"
+        bases: { "saldo": "बैलेंस" }
       "El saldo de la cuenta es bajo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "खाते का बैलेंस कम है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "saldo": "बैलेंस", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1228":
+    native: "ख़र्च करना"
+    notes:
+      "n1": "gastar यानी पैसे ख़र्च करना या कुछ ख़त्म कर देना। gastar mucho यानी बहुत ख़र्च करना।"
     examples:
+      "No quiero gastar mucho dinero.":
+        native: "मैं ज़्यादा पैसे ख़र्च नहीं करना चाहता।"
+        bases: { "gastar": "ख़र्च करना" }
       "Gasto mucho en ropa.":
-        bases: { "en": "पर" }
+        native: "मैं कपड़ों पर बहुत ख़र्च करता हूँ।"
+        bases: { "Gasto": "ख़र्च करना", "en": "पर" }
   "es-1229":
+    native: "बचाना"
+    notes:
+      "n1": "ahorrar यानी पैसे बचाना, बाद के लिए रखना। ahorrar tiempo यानी समय बचाना।"
     examples:
       "Quiero ahorrar para un viaje.":
-        bases: { "para": "के लिए", "un": "एक", "viaje": "सफ़र; यात्रा" }
+        native: "मैं सफ़र के लिए पैसे बचाना चाहता हूँ।"
+        bases: { "ahorrar": "बचाना", "para": "के लिए", "un": "एक", "viaje": "सफ़र; यात्रा" }
+      "Ahorro dinero cada mes.":
+        native: "मैं हर महीने पैसे बचाता हूँ।"
+        bases: { "Ahorro": "बचाना" }
   "es-1230":
+    native: "लौटाना; वापस करना"
+    notes:
+      "n1": "devolver यानी कुछ वापस देना, या ख़रीदी चीज़ लौटाना। वर्तमान में मूल का o बदलकर ue होता है: devuelvo, devuelves।"
     examples:
       "Quiero devolver esta camisa.":
-        bases: { "esta": "यह" }
+        native: "मुझे यह शर्ट लौटानी है।"
+        bases: { "devolver": "लौटाना; वापस करना", "esta": "यह" }
       "Puedo devolverlo si no me gusta.":
-        bases: { "Puedo": "सकना", "me": "मुझे" }
+        native: "पसंद न आए तो मैं इसे लौटा सकता हूँ।"
+        bases: { "Puedo": "सकना", "devolverlo": "लौटाना; वापस करना", "si": "अगर", "me": "मुझे", "gusta": "पसंद आना" }
   "es-1231":
+    native: "चुनना"
+    notes:
+      "n1": "elegir यानी चुनना। मूल का e बदलकर i होता है: elijo, eliges, elige।"
     examples:
       "Elijo la camisa azul.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं नीली शर्ट चुनता हूँ।"
+        bases: { "Elijo": "चुनना", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Es difícil elegir un regalo.":
-        bases: { "un": "एक" }
+        native: "तोहफ़ा चुनना मुश्किल है।"
+        bases: { "elegir": "चुनना", "un": "एक" }
   "es-1232":
+    native: "(दाम) लेना"
+    notes:
+      "n1": "cobrar यानी किसी से दाम लेना, या पैसे मिलना। costar और cobrar दोनों दाम के बारे में हैं: costar यानी चीज़ का दाम, cobrar यानी जितना लिया जाए।"
     examples:
       "¿Cuánto me cobra?":
-        bases: { "me": "मुझे" }
+        native: "आप मुझसे कितना लेंगे?"
+        bases: { "me": "मुझे", "cobra": "(दाम) लेना" }
       "Me cobran diez euros.":
-        bases: { "Me": "मुझे" }
+        native: "वे मुझसे दस यूरो लेते हैं।"
+        bases: { "Me": "मुझे", "cobran": "(दाम) लेना", "euros": "यूरो" }
+  "es-1233":
+    native: "मान लेना; स्वीकार करना"
+    notes:
+      "n1": "aceptar यानी स्वीकार करना, जैसे कार्ड से पैसे लेना या कोई प्रस्ताव मानना।"
+    examples:
+      "Aceptamos tarjeta y efectivo.":
+        native: "हम कार्ड और नक़द दोनों लेते हैं।"
+        bases: { "Aceptamos": "लेना; स्वीकार करना" }
+      "No aceptan billetes grandes.":
+        native: "वे बड़े नोट नहीं लेते।"
+        bases: { "aceptan": "लेना; स्वीकार करना" }
   "es-1234":
+    native: "सेकंड-हैंड; इस्तेमाल किया हुआ"
+    notes:
+      "n1": "usado यानी इस्तेमाल किया हुआ, जो पहले किसी और का था। un coche usado यानी सेकंड-हैंड कार।"
+    bases: { "usado": "सेकंड-हैंड; इस्तेमाल किया हुआ" }
     examples:
       "Compro un coche usado.":
-        bases: { "un": "एक" }
+        native: "मैं सेकंड-हैंड कार ख़रीदता हूँ।"
+        bases: { "un": "एक", "usado": "सेकंड-हैंड; इस्तेमाल किया हुआ" }
       "La tienda vende libros usados.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दुकान पुरानी किताबें बेचती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "libros": "किताब", "usados": "सेकंड-हैंड; इस्तेमाल किया हुआ" }
   "es-1235":
+    native: "मुफ़्त; फ़्री"
+    notes:
+      "n1": "gratis यानी मुफ़्त, बिना पैसे के। स्त्रीलिंग या बहुवचन में नहीं बदलता।"
+    bases: { "gratis": "मुफ़्त; फ़्री" }
     examples:
       "La entrada es gratis.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एंट्री फ़्री है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "entrada": "एंट्री; अंदर जाना", "gratis": "मुफ़्त; फ़्री" }
       "El envío es gratis hoy.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "आज डिलीवरी फ़्री है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "envío": "डिलीवरी", "gratis": "मुफ़्त; फ़्री" }
   "es-1236":
+    native: "सोल्ड आउट; ख़त्म"
+    notes:
+      "n1": "agotado यानी बिककर ख़त्म। स्त्रीलिंग में agotada: esta talla está agotada।"
+    bases: { "agotado": "सोल्ड आउट; ख़त्म" }
     examples:
+      "Esta talla está agotada.":
+        native: "यह साइज़ ख़त्म हो गया है।"
+        bases: { "Esta": "यह", "agotada": "सोल्ड आउट; ख़त्म" }
       "El modelo está agotado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "यह मॉडल ख़त्म हो गया है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "modelo": "मॉडल", "agotado": "सोल्ड आउट; ख़त्म" }
   "es-4750":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "वारंटी"
+    notes:
+      "n1": "garantía ख़रीदी हुई चीज़ की वारंटी है, जिसमें मरम्मत या बदलना शामिल है; आम वादे के लिए promesa है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "garantía": "वारंटी" }
     examples:
       "La garantía cubre dos años.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वारंटी दो साल की है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "garantía": "वारंटी", "cubre": "ढकना; शामिल करना" }
       "¿Tiene garantía este móvil?":
-        bases: { "este": "यह" }
+        native: "इस मोबाइल की वारंटी है?"
+        bases: { "garantía": "वारंटी", "este": "यह" }
   "es-4751":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "डिलीवरी"
+    notes:
+      "n1": "envío यानी ऑर्डर की डिलीवरी, पुल्लिंग: el envío; भेजा हुआ पार्सल भी un envío है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "envío": "डिलीवरी" }
     examples:
       "El envío tarda tres días.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "डिलीवरी में तीन दिन लगते हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "envío": "डिलीवरी" }
       "¿Cuánto cuesta el envío?":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "डिलीवरी का कितना लगेगा?"
+        bases: { "Cuánto": "कितना", "el": "(पुल्लिंग का आर्टिकल)", "envío": "डिलीवरी" }
   "es-4752":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "वापसी; रिफ़ंड"
+    notes:
+      "n1": "devolución यानी ख़रीदी चीज़ की वापसी, या उसके पैसे वापस मिलना; क्रिया devolver है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "devolución": "वापसी; रिफ़ंड" }
     examples:
       "Quiero hacer una devolución.":
-        bases: { "una": "एक" }
+        native: "मुझे एक चीज़ लौटानी है।"
+        bases: { "una": "एक", "devolución": "वापसी; रिफ़ंड" }
       "Me devuelven el dinero en efectivo.":
+        native: "वे मुझे पैसे नक़द लौटाते हैं।"
         bases: { "Me": "मुझे", "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
   "es-4753":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ब्रांड"
+    notes:
+      "n1": "marca यानी सामान का ब्रांड, स्त्रीलिंग; निशान को भी marca कहते हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "marca": "ब्रांड" }
     examples:
       "¿Qué marca es este reloj?":
-        bases: { "este": "यह" }
+        native: "यह घड़ी किस ब्रांड की है?"
+        bases: { "marca": "ब्रांड", "este": "यह" }
       "Compro siempre la misma marca.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "misma": "वही; एक ही" }
+        native: "मैं हमेशा एक ही ब्रांड ख़रीदता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "misma": "वही; एक ही", "marca": "ब्रांड" }
   "es-4754":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मॉडल"
+    notes:
+      "n1": "modelo यानी सामान का मॉडल या डिज़ाइन, पुल्लिंग: el modelo; फ़ैशन मॉडल महिला हो तो la modelo और पुरुष हो तो el modelo।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "modelo": "मॉडल" }
     examples:
+      "Este modelo es nuevo.":
+        native: "यह मॉडल नया है।"
+        bases: { "Este": "यह", "modelo": "मॉडल" }
       "¿Hay este modelo en azul?":
-        bases: { "este": "यह", "en": "में" }
+        native: "यह मॉडल नीले में है?"
+        bases: { "Hay": "होना (मौजूद)", "este": "यह", "modelo": "मॉडल", "en": "में" }
   "es-4755":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "क्वालिटी; गुणवत्ता"
+    notes:
+      "n1": "calidad यानी क्वालिटी, स्त्रीलिंग: la calidad; de buena calidad यानी अच्छी क्वालिटी का।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "calidad": "क्वालिटी; गुणवत्ता" }
     examples:
       "La calidad es muy buena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "क्वालिटी बहुत अच्छी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "calidad": "क्वालिटी; गुणवत्ता" }
+      "Busco calidad, no precio.":
+        native: "मुझे क्वालिटी चाहिए, कम दाम नहीं।"
+        bases: { "calidad": "क्वालिटी; गुणवत्ता" }
   "es-4756":
+    native: "पेश करना; देना चाहना"
+    notes:
+      "n1": "ofrecer यानी पेश करना; 'मैं' वाला रूप अनियमित है: ofrezco, मूल में c से पहले z आ जाता है।"
+    bases: { "ofrecer": "पेश करना; देना चाहना" }
     examples:
       "Le ofrezco un descuento.":
-        bases: { "un": "एक" }
+        native: "मैं आपको छूट दे सकता हूँ।"
+        bases: { "Le": "आपको; उसे", "ofrezco": "पेश करना; देना चाहना", "un": "एक" }
+      "¿Qué le ofrezco?":
+        native: "आपको क्या दूँ?"
+        bases: { "le": "आपको; उसे", "ofrezco": "पेश करना; देना चाहना" }
   "es-4757":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कूपन"
+    notes: { "n1": "cupón यानी छूट का कूपन, पुल्लिंग; ज़ोर आख़िरी हिस्से पर है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cupón": "कूपन" }
     examples:
       "¿Tiene un cupón de descuento?":
-        bases: { "un": "एक", "de": "का" }
+        native: "आपके पास छूट का कूपन है?"
+        bases: { "un": "एक", "cupón": "कूपन", "de": "का" }
       "El cupón caduca mañana.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कूपन कल ख़त्म हो जाएगा।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cupón": "कूपन", "caduca": "मियाद ख़त्म होना" }
   "es-4758":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "नग; इकाई"
+    notes:
+      "n1": "unidad यानी एक नग, स्त्रीलिंग: la unidad; por unidad यानी एक का, जैसे प्रति पीस दाम।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "unidad": "नग; इकाई" }
     examples:
+      "Cuesta un euro por unidad.":
+        native: "एक पीस एक यूरो का है।"
+        bases: { "un": "एक", "por": "में (हर ... में)", "unidad": "नग; इकाई" }
       "La unidad cuesta dos euros.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एक पीस दो यूरो का है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "unidad": "नग; इकाई" }
   "es-4759":
+    native: "मीडियम; मँझोला"
+    notes:
+      "n1": "mediano यानी मीडियम, pequeño और grande के बीच का साइज़; स्त्रीलिंग संज्ञा के साथ mediana: la talla mediana।"
+    bases: { "mediano": "मीडियम; मँझोला" }
     examples:
       "Tengo una talla mediana.":
-        bases: { "una": "एक" }
+        native: "मेरा साइज़ मीडियम है।"
+        bases: { "una": "एक", "mediana": "मीडियम; मँझोला" }
       "¿Tiene la camisa en talla mediana?":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "यह शर्ट मीडियम साइज़ में है?"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "mediana": "मीडियम; मँझोला" }
   "es-4760":
+    native: "क्रेडिट कार्ड"
+    notes:
+      "n1": "tarjeta de crédito यानी क्रेडिट कार्ड, स्त्रीलिंग; डेबिट कार्ड tarjeta de débito है, पहले दो शब्द वही।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
     examples:
       "¿Aceptan tarjeta de crédito?":
+        native: "आप क्रेडिट कार्ड लेते हैं?"
         bases: { "de": "का" }
       "Pago con tarjeta de crédito.":
-        bases: { "de": "का" }
+        native: "मैं क्रेडिट कार्ड से पैसे देता हूँ।"
+        bases: { "con": "से", "de": "का" }
   "es-4761":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "साइन बोर्ड; पोस्टर"
+    notes:
+      "n1": "cartel यानी साइन बोर्ड या पोस्टर, पुल्लिंग: el cartel। अंग्रेज़ी के cartel (अपराधी गिरोह) जैसा दिखता है, पर मतलब अलग है।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cartel": "साइन बोर्ड" }
     examples:
       "El cartel dice que hay rebajas.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "que": "कि", "hay": "होना (मौजूद)" }
+        native: "बोर्ड पर लिखा है कि सेल लगी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cartel": "साइन बोर्ड", "que": "कि", "hay": "होना (मौजूद)" }
       "Hay un cartel en la puerta.":
-        bases: { "un": "एक", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दरवाज़े पर एक बोर्ड है।"
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "cartel": "साइन बोर्ड", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-4762":
+    native: "कपड़ों की दुकान"
+    notes:
+      "n1": "tienda de ropa यानी कपड़ों की दुकान, स्त्रीलिंग; de ropa बताता है कि क्या बिकता है, जैसे tienda de muebles फ़र्नीचर की दुकान है।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
     examples:
       "Compro en una tienda de ropa.":
+        native: "मैं कपड़ों की एक दुकान से ख़रीदता हूँ।"
         bases: { "en": "में", "una": "एक", "de": "का" }
       "La tienda de ropa abre hoy.":
+        native: "कपड़ों की दुकान आज खुलती है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-4763":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दुकान का कर्मचारी"
+    notes:
+      "n1": "dependiente यानी दुकान का कर्मचारी, पुल्लिंग: el dependiente; महिला के लिए la dependienta।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "dependiente": "दुकान का कर्मचारी" }
     examples:
       "El dependiente me ayuda.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "me": "मुझे" }
+        native: "दुकान का कर्मचारी मेरी मदद करता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "dependiente": "दुकान का कर्मचारी", "me": "मुझे" }
       "El dependiente tiene la talla.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दुकान के कर्मचारी के पास वह साइज़ है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "dependiente": "दुकान का कर्मचारी"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-4764":
+    native: "घटे दाम का"
+    notes:
+      "n1": "rebajado यानी घटे दाम का, rebajar (दाम घटाना) से; सेल के टैग पर यही लिखा होता है: precio rebajado।"
+    bases: { "rebajado": "घटे दाम का" }
     examples:
+      "Esta camisa está rebajada.":
+        native: "इस शर्ट का दाम घटाया गया है।"
+        bases: { "Esta": "यह", "rebajada": "घटे दाम का" }
       "El precio rebajado es bueno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "घटा हुआ दाम अच्छा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "rebajado": "घटे दाम का" }

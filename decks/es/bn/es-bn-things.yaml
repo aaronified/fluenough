@@ -3,264 +3,514 @@ id: "es-bn-things"
 kind: "layer"
 core: "es-things"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জিনিসপত্র"
+description: "রোজ সঙ্গে রাখার, ব্যবহার করার আর বাড়িতে রাখার জিনিস, আর সেগুলো কেমন অবস্থায় তা বলার শব্দ। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1165":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বস্তু; জিনিস"
+    notes:
+      "n1": "objeto মানে বস্তু, cosa-র চেয়ে একটু আনুষ্ঠানিক। পুংলিঙ্গ: el objeto।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "objeto": "বস্তু; জিনিস" }
     examples:
+      "Este objeto es muy útil.":
+        native: "এই জিনিসটা খুব কাজের।"
+        bases: { "Este": "এই", "objeto": "বস্তু; জিনিস" }
       "¿Qué es este objeto?":
-        bases: { "este": "এই" }
+        native: "এই জিনিসটা কী?"
+        bases: { "este": "এই", "objeto": "বস্তু; জিনিস" }
   "es-1166":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "জিনিস"
+    notes:
+      "n1": "cosa মানে জিনিস, রোজকার কথায়, স্ত্রীলিঙ্গ: la cosa। muchas cosas মানে অনেক জিনিস।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cosa": "জিনিস" }
     examples:
       "Tengo muchas cosas en la maleta.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সুটকেসে আমার অনেক জিনিস আছে।"
+        bases: { "cosas": "জিনিস", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Es una cosa pequeña.":
-        bases: { "una": "একটা" }
+        native: "এটা একটা ছোট জিনিস।"
+        bases: { "una": "একটা", "cosa": "জিনিস" }
   "es-1167":
+    native: "সুটকেস"
+    notes:
+      "n1": "maleta মানে সুটকেস, স্ত্রীলিঙ্গ: la maleta। ছোট সফরের ব্যাগ হলো bolsa বা mochila।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "maleta": "সুটকেস" }
     examples:
       "Mi maleta es grande.":
+        native: "আমার সুটকেসটা বড়।"
         bases: { "maleta": "সুটকেস" }
       "Necesito una maleta más grande.":
+        native: "আমার আরও বড় সুটকেস লাগবে।"
         bases: { "una": "একটা", "maleta": "সুটকেস" }
   "es-1168":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মানিব্যাগ"
+    notes:
+      "n1": "cartera মানে টাকা আর কার্ড রাখার মানিব্যাগ। কোনও কোনও দেশে হ্যান্ডব্যাগকেও বলে, তাই কথাটা খেয়াল করুন।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cartera": "মানিব্যাগ" }
     examples:
       "Tengo la cartera en el bolso.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার মানিব্যাগটা হ্যান্ডব্যাগে।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cartera": "মানিব্যাগ", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "¿Dónde está mi cartera?":
+        native: "আমার মানিব্যাগটা কোথায়?"
+        bases: { "cartera": "মানিব্যাগ" }
   "es-1169":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "খাতা"
+    notes: { "n1": "cuaderno মানে খাতা, পুংলিঙ্গ: el cuaderno। বই হলো libro।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cuaderno": "খাতা" }
     examples:
       "Escribo en el cuaderno.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি খাতায় লিখি।"
+        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "cuaderno": "খাতা" }
       "El cuaderno es azul.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "খাতাটা নীল।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cuaderno": "খাতা" }
   "es-1170":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পেনসিল"
+    notes: { "n1": "lápiz মানে পেনসিল, পুংলিঙ্গ: el lápiz। বহুবচন lápices।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "lápiz": "পেনসিল" }
     examples:
       "Necesito un lápiz.":
-        bases: { "un": "একটা" }
+        native: "আমার পেনসিল লাগবে।"
+        bases: { "un": "একটা", "lápiz": "পেনসিল" }
       "El lápiz está en la mesa.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পেনসিলটা টেবিলে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "lápiz": "পেনসিল", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1171":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পেন; কলম"
+    notes:
+      "n1": "bolígrafo মানে ডটপেন, পুংলিঙ্গ: el bolígrafo। কালির পেন হলো pluma।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "bolígrafo": "পেন; কলম" }
     examples:
+      "Este bolígrafo no escribe.":
+        native: "এই পেনটায় লেখা পড়ছে না।"
+        bases: { "Este": "এই", "bolígrafo": "পেন; কলম" }
       "¿Tienes un bolígrafo?":
-        bases: { "un": "একটা" }
+        native: "তোমার কাছে পেন আছে?"
+        bases: { "un": "একটা", "bolígrafo": "পেন; কলম" }
   "es-1172":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ক্যামেরা"
+    notes:
+      "n1": "cámara মানে ক্যামেরা, স্ত্রীলিঙ্গ: la cámara। ক্যামেরাওয়ালা ফোনও el móvil, la cámara নয়।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cámara": "ক্যামেরা" }
     examples:
+      "Mi cámara es nueva.":
+        native: "আমার ক্যামেরাটা নতুন।"
+        bases: { "cámara": "ক্যামেরা" }
       "Tomo una foto con la cámara.":
-        bases: { "una": "একটা", "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি ক্যামেরা দিয়ে ছবি তুলি।"
+        bases: { "una": "একটা", "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cámara": "ক্যামেরা" }
   "es-1173":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কম্পিউটার"
+    notes:
+      "n1": "ordenador মানে কম্পিউটার, পুংলিঙ্গ: el ordenador। লাতিন আমেরিকায় computadora। দুটোই সবাই বোঝে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ordenador": "কম্পিউটার" }
     examples:
       "El ordenador está en la mesa.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কম্পিউটারটা টেবিলে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "ordenador": "কম্পিউটার"
+          "en": "-এ; ওপরে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Trabajo con el ordenador.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি কম্পিউটারে কাজ করি।"
+        bases: { "con": "দিয়ে; সঙ্গে", "el": "(পুংলিঙ্গের আর্টিকেল)", "ordenador": "কম্পিউটার" }
   "es-1174":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চার্জার"
+    notes:
+      "n1": "cargador মানে চার্জার, পুংলিঙ্গ: el cargador। ক্রিয়া cargar: চার্জ দেওয়া।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cargador": "চার্জার" }
     examples:
       "¿Dónde está el cargador?":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "চার্জারটা কোথায়?"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cargador": "চার্জার" }
       "Necesito el cargador del móvil.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার মোবাইলের চার্জারটা লাগবে।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cargador": "চার্জার", "del": "-এর, -র (de + el)" }
   "es-1175":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চিরুনি"
+    notes:
+      "n1": "peine মানে চিরুনি, পুংলিঙ্গ: el peine। ব্রাশ হলো el cepillo।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "peine": "চিরুনি" }
     examples:
       "Uso el peine por la mañana.":
+        native: "আমি সকালে চিরুনি ব্যবহার করি।"
         bases:
           "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "peine": "চিরুনি"
           "por": "-এ (দিনের ভাগের সঙ্গে)"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "El peine es de plástico.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "চিরুনিটা প্লাস্টিকের।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "peine": "চিরুনি", "de": "-এর, -র", "plástico": "প্লাস্টিক" }
   "es-1176":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "তোয়ালে"
+    notes:
+      "n1": "toalla মানে তোয়ালে, স্ত্রীলিঙ্গ: la toalla। স্নানের পরে লাগে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "toalla": "তোয়ালে" }
     examples:
       "La toalla está húmeda.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "তোয়ালেটা ভেজা ভেজা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "toalla": "তোয়ালে" }
       "Necesito una toalla limpia.":
-        bases: { "una": "একটা" }
+        native: "আমার একটা পরিষ্কার তোয়ালে লাগবে।"
+        bases: { "una": "একটা", "toalla": "তোয়ালে" }
   "es-1177":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "সাবান"
+    notes:
+      "n1": "jabón মানে সাবান, পুংলিঙ্গ: el jabón। জল দিয়ে হাত ধুতে লাগে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "jabón": "সাবান" }
     examples:
       "Me lavo las manos con jabón.":
-        bases: { "Me": "(আমি) নিজেকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "con": "সঙ্গে" }
+        native: "আমি সাবান দিয়ে হাত ধুই।"
+        bases: { "Me": "(আমি) নিজেকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "con": "সঙ্গে", "jabón": "সাবান" }
       "El jabón está en la ducha.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সাবানটা শাওয়ারের কাছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "jabón": "সাবান", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1178":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বাল্ব"
+    notes:
+      "n1": "bombilla মানে বাল্ব, স্ত্রীলিঙ্গ: la bombilla। বাতি হলো lámpara।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bombilla": "বাল্ব" }
     examples:
       "La bombilla no funciona.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাল্বটা জ্বলছে না।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bombilla": "বাল্ব", "funciona": "কাজ করা" }
       "Cambia la bombilla, por favor.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য", "favor": "অনুগ্রহ" }
+        native: "বাল্বটা বদলে দাও, প্লিজ।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "bombilla": "বাল্ব", "por": "জন্য", "favor": "অনুগ্রহ" }
   "es-1179":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "চামচ"
+    notes:
+      "n1": "cuchara মানে চামচ, স্ত্রীলিঙ্গ: la cuchara। চামচ, কাঁটা আর ছুরি একসঙ্গে cubiertos।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cuchara": "চামচ" }
     examples:
       "Como la sopa con una cuchara.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "una": "একটা" }
+        native: "আমি চামচ দিয়ে স্যুপ খাই।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "una": "একটা", "cuchara": "চামচ" }
       "La cuchara está sucia.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "চামচটা নোংরা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cuchara": "চামচ" }
   "es-1180":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কাঁটাচামচ"
+    notes:
+      "n1": "tenedor মানে কাঁটাচামচ, পুংলিঙ্গ: el tenedor। ছুরি আর চামচের সঙ্গে লাগে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "tenedor": "কাঁটাচামচ" }
     examples:
       "Necesito un tenedor.":
-        bases: { "un": "একটা" }
+        native: "আমার একটা কাঁটাচামচ লাগবে।"
+        bases: { "un": "একটা", "tenedor": "কাঁটাচামচ" }
       "El tenedor está a la izquierda.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কাঁটাচামচটা বাঁ দিকে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "tenedor": "কাঁটাচামচ"
+          "a": "-এ; ওপরে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1181":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ছুরি"
+    notes:
+      "n1": "cuchillo মানে ছুরি, পুংলিঙ্গ: el cuchillo। পাউরুটি আর মাংস কাটতে লাগে।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cuchillo": "ছুরি" }
     examples:
       "Corta el pan con el cuchillo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "Corta": "কাটা" }
+        native: "ছুরি দিয়ে পাউরুটিটা কাটো।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "cuchillo": "ছুরি", "Corta": "কাটা" }
       "El cuchillo está en la mesa.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ছুরিটা টেবিলে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cuchillo": "ছুরি", "en": "-এ; ওপরে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1182":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ব্যাটারি"
+    notes:
+      "n1": "pila মানে ব্যাটারি, স্ত্রীলিঙ্গ: la pila। স্তূপকেও pila বলে, তাই বাক্যটা খেয়াল করুন।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pila": "ব্যাটারি" }
     examples:
+      "Esta pila está vacía.":
+        native: "এই ব্যাটারিটা শেষ।"
+        bases: { "Esta": "এই", "pila": "ব্যাটারি" }
       "Necesito una pila nueva.":
-        bases: { "una": "একটা" }
+        native: "আমার নতুন ব্যাটারি লাগবে।"
+        bases: { "una": "একটা", "pila": "ব্যাটারি" }
   "es-1183":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "রিমোট"
+    notes: { "n1": "mando মানে রিমোট, পুংলিঙ্গ: el mando। টিভির জন্য।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "mando": "রিমোট" }
     examples:
       "¿Dónde está el mando?":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "রিমোটটা কোথায়?"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "mando": "রিমোট" }
       "Dame el mando, por favor.":
-        bases: { "Dame": "দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য", "favor": "অনুগ্রহ" }
+        native: "রিমোটটা দাও, প্লিজ।"
+        bases: { "Dame": "দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "mando": "রিমোট", "por": "জন্য", "favor": "অনুগ্রহ" }
   "es-1184":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ফটো"
+    notes:
+      "n1": "foto হলো fotografía-র ছোট রূপ, স্ত্রীলিঙ্গ: la foto। hacer una foto মানে ছবি তোলা।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "foto": "ফটো" }
     examples:
+      "Esta foto es bonita.":
+        native: "এই ছবিটা সুন্দর।"
+        bases: { "Esta": "এই", "foto": "ফটো" }
       "Quiero ver tus fotos.":
-        bases: { "ver": "দেখা", "tus": "তোমার" }
+        native: "আমি তোমার ছবিগুলো দেখতে চাই।"
+        bases: { "ver": "দেখা", "tus": "তোমার", "fotos": "ফটো; ছবি" }
   "es-1185":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "স্ক্রিন"
+    notes:
+      "n1": "pantalla মানে স্ক্রিন, স্ত্রীলিঙ্গ: la pantalla। ফোন, কম্পিউটার বা টিভির।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pantalla": "স্ক্রিন" }
     examples:
       "La pantalla del móvil es grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র (de + el)" }
+        native: "মোবাইলের স্ক্রিনটা বড়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pantalla": "স্ক্রিন", "del": "-এর, -র (de + el)" }
       "Mira la pantalla.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "স্ক্রিনের দিকে তাকাও।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pantalla": "স্ক্রিন" }
   "es-1186":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কয়েন; মুদ্রা"
+    notes: { "n1": "moneda মানে কয়েন, স্ত্রীলিঙ্গ: la moneda। নোট হলো billete।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "moneda": "কয়েন; মুদ্রা" }
     examples:
       "Tengo una moneda en el bolsillo.":
-        bases: { "una": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার পকেটে একটা কয়েন আছে।"
+        bases: { "una": "একটা", "moneda": "কয়েন; মুদ্রা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "bolsillo": "পকেট" }
       "Esta moneda es de un euro.":
-        bases: { "de": "-এর, -র", "un": "একটা" }
+        native: "এই কয়েনটা এক ইউরোর।"
+        bases: { "Esta": "এই", "moneda": "কয়েন; মুদ্রা", "de": "-এর, -র", "un": "একটা" }
   "es-1187":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ঝাঁটা"
+    notes:
+      "n1": "escoba মানে ঝাঁটা, স্ত্রীলিঙ্গ: la escoba। মেঝে ঝাঁট দিতে লাগে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "escoba": "ঝাঁটা" }
     examples:
       "Barro el suelo con la escoba.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি ঝাঁটা দিয়ে মেঝে ঝাঁট দিই।"
+        bases:
+          "Barro": "ঝাঁট দেওয়া"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "con": "সঙ্গে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "escoba": "ঝাঁটা"
       "La escoba está detrás de la puerta.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "ঝাঁটাটা দরজার পেছনে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "escoba": "ঝাঁটা", "detrás": "পিছনে", "de": "-এর, -র" }
   "es-1188":
+    native: "তুলে রাখা"
+    notes:
+      "n1": "guardar মানে রাখা, তুলে রাখা: guardar las cosas, জিনিসপত্র গুছিয়ে রাখা।"
     examples:
       "Guardo las cosas en la caja.":
+        native: "আমি জিনিসগুলো বাক্সে তুলে রাখি।"
         bases:
+          "Guardo": "তুলে রাখা"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "cosas": "জিনিস"
           "en": "মধ্যে"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Guardar el dinero es importante.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "টাকা জমিয়ে রাখা জরুরি।"
+        bases: { "Guardar": "তুলে রাখা; জমানো", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1189":
+    native: "ভাঙা"
+    notes:
+      "n1": "romper মানে ভাঙা। যা ভেঙে গেছে তা roto: la pantalla está rota।"
     examples:
       "Rompí la taza.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি কাপটা ভেঙে ফেললাম।"
+        bases: { "Rompí": "ভাঙা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "No rompas el plato.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "প্লেটটা ভেঙো না।"
+        bases: { "rompas": "ভাঙা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1190":
+    native: "ফেলে আসা; রেখে দেওয়া"
+    notes:
+      "n1": "dejar মানে কিছু ফেলে আসা, বা রেখে দেওয়া। কাউকে কিছু করতে দেওয়াও dejar।"
     examples:
       "Dejo el paraguas en casa.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ, -তে" }
+        native: "আমি ছাতাটা বাড়িতে রেখে যাই।"
+        bases: { "Dejo": "ফেলে আসা; রেখে দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "-এ, -তে" }
       "Deja la maleta aquí.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "সুটকেসটা এখানে রেখে দাও।"
+        bases: { "Deja": "ফেলে আসা; রেখে দেওয়া", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1191":
+    native: "তোলা; গোছানো"
+    notes: { "n1": "recoger মানে মেঝে থেকে জিনিস তোলা, বা ঘর গোছানো।" }
     examples:
       "Recojo las cosas del suelo.":
-        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি মেঝে থেকে জিনিসগুলো তুলি।"
+        bases:
+          "Recojo": "তোলা; গোছানো"
+          "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "cosas": "জিনিস"
+          "del": "থেকে (de + el)"
       "Tengo que recoger el cuarto.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমাকে ঘরটা গোছাতে হবে।"
+        bases:
+          "que": "(tener que-র অংশ: করতে হওয়া)"
+          "recoger": "তোলা; গোছানো"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
   "es-1192":
+    native: "চার্জ দেওয়া; বোঝাই করা"
+    notes:
+      "n1": "cargar মানে ব্যাটারি বা ফোন চার্জ দেওয়া, আর মাল বোঝাই করা বা বয়ে নেওয়াও।"
     examples:
       "Cargo el móvil por la noche.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "-এ; সময়ে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি রাতে মোবাইল চার্জ দিই।"
+        bases:
+          "Cargo": "চার্জ দেওয়া"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "por": "-এ; সময়ে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "¿Cargas el ordenador?":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "তুমি কম্পিউটারটা চার্জ দিচ্ছ?"
+        bases: { "Cargas": "চার্জ দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1193":
+    native: "ধার দেওয়া"
+    notes:
+      "n1": "prestar মানে কাউকে কিছু ধার দেওয়া। ধার নেওয়া হলো pedir prestado।"
     examples:
       "¿Me prestas el lápiz?":
-        bases: { "Me": "আমাকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পেনসিলটা একটু ধার দেবে?"
+        bases: { "Me": "আমাকে", "prestas": "ধার দেওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Te presto mi bolígrafo.":
-        bases: { "Te": "(তুমি) নিজেকে" }
+        native: "আমি তোমাকে আমার পেনটা ধার দিচ্ছি।"
+        bases: { "Te": "(তুমি) নিজেকে", "presto": "ধার দেওয়া" }
   "es-1194":
+    native: "ভারী"
+    notes:
+      "n1": "pesado মানে ভারী, ওজনে। বিরক্তিকর মানুষকেও বলে, তাই বুঝে ব্যবহার করুন।"
+    bases: { "pesado": "ভারী" }
     examples:
+      "Esta maleta es muy pesada.":
+        native: "এই সুটকেসটা খুব ভারী।"
+        bases: { "Esta": "এই", "pesada": "ভারী" }
       "El paquete es pesado.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পার্সেলটা ভারী।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pesado": "ভারী" }
   "es-1195":
     native: "হালকা; পাতলা"
+    notes: { "n1": "ligero মানে ওজনে হালকা। উলটো pesado।" }
     bases: { "ligero": "হালকা; পাতলা" }
+    antonyms: { "heavy": "ভারী" }
     examples:
       "Mi mochila es ligera.":
+        native: "আমার পিঠের ব্যাগটা হালকা।"
         bases: { "ligera": "হালকা; পাতলা" }
       "Un bolso ligero es mejor.":
-        bases: { "ligero": "হালকা; পাতলা" }
+        native: "হালকা হ্যান্ডব্যাগই ভালো।"
+        bases: { "Un": "একটা", "ligero": "হালকা; পাতলা", "mejor": "আরও ভালো" }
   "es-1196":
+    native: "ভাঙা"
+    notes: { "n1": "roto মানে ভাঙা, যা আর গোটা নেই। ক্রিয়া romper।" }
+    bases: { "roto": "ভাঙা" }
     examples:
       "La pantalla está rota.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "স্ক্রিনটা ভাঙা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "rota": "ভাঙা" }
       "El reloj está roto.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ঘড়িটা ভাঙা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "roto": "ভাঙা" }
   "es-1197":
+    native: "কাজের; উপকারী"
+    notes: { "n1": "útil মানে কাজের। উলটো inútil, কোনও কাজের নয়।" }
+    bases: { "útil": "কাজের; উপকারী" }
     examples:
+      "Un cargador es muy útil.":
+        native: "চার্জার খুব কাজের জিনিস।"
+        bases: { "Un": "একটা", "útil": "কাজের; উপকারী" }
       "Es útil tener una cámara.":
-        bases: { "una": "একটা" }
+        native: "ক্যামেরা থাকলে কাজে লাগে।"
+        bases: { "útil": "কাজের; উপকারী", "una": "একটা" }
   "es-4737":
-    bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+    native: "কাঁচি"
+    notes:
+      "n1": "স্প্যানিশে সব সময় বহুবচন: las tijeras। একটা কাঁচি হলো un par de tijeras।"
+    bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "tijeras": "কাঁচি" }
     examples:
+      "Necesito unas tijeras.":
+        native: "আমার একটা কাঁচি লাগবে।"
+        bases: { "unas": "কয়েকটা; কিছু", "tijeras": "কাঁচি" }
       "Las tijeras están en el cajón.":
-        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কাঁচিটা ড্রয়ারে।"
+        bases:
+          "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "tijeras": "কাঁচি"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "cajón": "ড্রয়ার"
   "es-4738":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "রুমাল"
+    notes: { "n1": "পুংলিঙ্গ: el pañuelo। টিস্যু হলো un pañuelo de papel।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pañuelo": "রুমাল" }
     examples:
       "Tengo un pañuelo en el bolsillo.":
-        bases: { "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার পকেটে একটা রুমাল আছে।"
+        bases: { "un": "একটা", "pañuelo": "রুমাল", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "bolsillo": "পকেট" }
       "Necesito un pañuelo de papel.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমার একটা টিস্যু লাগবে।"
+        bases: { "un": "একটা", "pañuelo": "রুমাল; টিস্যু", "de": "-এর, -র" }
   "es-4739":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বালিশ"
+    notes: { "n1": "স্ত্রীলিঙ্গ: la almohada, শোওয়ার সময় মাথার নিচের বালিশ।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "almohada": "বালিশ" }
     examples:
       "Duermo con dos almohadas.":
-        bases: { "con": "সঙ্গে" }
+        native: "আমি দুটো বালিশ নিয়ে শুই।"
+        bases: { "con": "সঙ্গে", "almohadas": "বালিশ" }
       "Esta almohada es muy blanda.":
-        bases: { "Esta": "এই" }
+        native: "এই বালিশটা খুব নরম।"
+        bases: { "Esta": "এই", "almohada": "বালিশ" }
   "es-4740":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কম্বল"
+    notes: { "n1": "স্ত্রীলিঙ্গ: la manta। বিছানার চাদর হলো una sábana।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "manta": "কম্বল" }
     examples:
+      "Necesito otra manta.":
+        native: "আমার আরেকটা কম্বল লাগবে।"
+        bases: { "otra": "আরেকটা; অন্য", "manta": "কম্বল" }
       "La manta está en el sofá.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "-এ; ওপরে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "কম্বলটা সোফায়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "manta": "কম্বল", "en": "-এ; ওপরে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-4741":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ডাস্টার; খসড়া"
+    notes:
+      "n1": "পুংলিঙ্গ: el borrador, বোর্ডের ডাস্টার বা লেখার খসড়া; স্পেনে পেনসিলের রবার হলো la goma de borrar।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "borrador": "ডাস্টার" }
     examples:
       "Necesito un borrador.":
-        bases: { "un": "একটা" }
+        native: "আমার ডাস্টারটা লাগবে।"
+        bases: { "un": "একটা", "borrador": "ডাস্টার" }
       "Borra la palabra con el borrador.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ডাস্টার দিয়ে শব্দটা মুছে দাও।"
+        bases:
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "palabra": "শব্দ"
+          "con": "সঙ্গে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "borrador": "ডাস্টার"
   "es-4742":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পাখা; ফ্যান"
+    notes:
+      "n1": "পুংলিঙ্গ: el ventilador, হাওয়া দেওয়ার যন্ত্র। হাতপাখা হলো un abanico।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ventilador": "পাখা; ফ্যান" }
     examples:
       "Enciende el ventilador.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পাখাটা চালাও।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ventilador": "পাখা; ফ্যান" }
       "Hace calor y el ventilador está encendido.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "গরম পড়েছে, পাখা চলছে।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ventilador": "পাখা; ফ্যান", "encendido": "চালু" }
   "es-4743":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "তোশক; গদি"
+    notes: { "n1": "পুংলিঙ্গ: el colchón। খাট হলো la cama।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "colchón": "তোশক; গদি" }
     examples:
       "El colchón es muy cómodo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "গদিটা খুব আরামের।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "colchón": "তোশক; গদি" }
       "Este colchón es nuevo.":
-        bases: { "Este": "এই" }
+        native: "এই গদিটা নতুন।"
+        bases: { "Este": "এই", "colchón": "তোশক; গদি" }

@@ -3,238 +3,450 @@ id: "es-hi-clothes"
 kind: "layer"
 core: "es-clothes"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "कपड़े और रंग"
+description: "कपड़े, रंग, दुकान से कपड़े ख़रीदना, और पहनना और पहनकर देखना वाली क्रियाएँ। हर संज्ञा का अपना लिंग है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
+  "es-1006":
+    native: "रंग"
+    explanation: "दस मुख्य रंग। रंग विशेषण हैं और संज्ञा से मिलते हैं: la camisa के साथ rojo बदलकर roja होता है, पर azul और verde नहीं बदलते।"
   "es-1007":
+    native: "लाल"
+    notes:
+      "n1": "स्त्रीलिंग संज्ञा के साथ rojo बदलकर roja होता है: la camisa roja।"
     examples:
       "Ana lleva una camisa roja.":
-        bases: { "Ana": "एना", "una": "एक" }
+        native: "एना ने लाल शर्ट पहनी है।"
+        bases: { "Ana": "एना", "una": "एक", "roja": "लाल", "lleva": "पहनना" }
       "El semáforo es rojo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ट्रैफ़िक लाइट लाल है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "rojo": "लाल" }
   "es-1008":
     native: "नीला"
+    notes:
+      "n1": "azul लिंग के साथ नहीं बदलता: un vestido azul, una falda azul।"
     examples:
       "Mi bolsa es azul.":
+        native: "मेरा बैग नीला है।"
         bases: { "bolsa": "बैग", "azul": "नीला" }
       "El cielo es azul hoy.":
+        native: "आज आसमान नीला है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान", "azul": "नीला" }
   "es-1009":
+    native: "हरा"
+    notes: { "n1": "verde लिंग के साथ नहीं बदलता। बहुवचन verdes।" }
     examples:
       "Ana tiene un vestido verde.":
-        bases: { "Ana": "एना", "un": "एक" }
+        native: "एना के पास हरी ड्रेस है।"
+        bases: { "Ana": "एना", "un": "एक", "verde": "हरा" }
       "Los árboles son verdes.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "पेड़ हरे हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "árboles": "पेड़", "verdes": "हरा" }
   "es-1010":
+    native: "पीला"
+    notes: { "n1": "स्त्रीलिंग संज्ञा के साथ amarillo बदलकर amarilla होता है।" }
     examples:
       "El sol es amarillo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sol": "धूप; सूरज" }
+        native: "सूरज पीला है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sol": "धूप; सूरज", "amarillo": "पीला" }
       "La camisa amarilla es de Luis.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Luis": "लुइस" }
+        native: "पीली शर्ट लुइस की है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "amarilla": "पीला", "de": "का", "Luis": "लुइस" }
   "es-1011":
+    native: "काला"
+    notes:
+      "n1": "स्त्रीलिंग संज्ञा के साथ negro बदलकर negra होता है: la chaqueta negra।"
     examples:
       "El pantalón negro es nuevo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "काली पैंट नई है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "negro": "काला" }
+      "Mi chaqueta es negra.":
+        native: "मेरी जैकेट काली है।"
+        bases: { "negra": "काला" }
   "es-1012":
+    native: "सफ़ेद"
+    notes: { "n1": "स्त्रीलिंग संज्ञा के साथ blanco बदलकर blanca होता है।" }
     examples:
       "La camiseta blanca es bonita.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सफ़ेद टी-शर्ट अच्छी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "blanca": "सफ़ेद" }
       "El papel es blanco.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "papel": "काग़ज़" }
+        native: "काग़ज़ सफ़ेद है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "papel": "काग़ज़", "blanco": "सफ़ेद" }
   "es-1013":
+    native: "सलेटी; ग्रे"
+    notes: { "n1": "gris लिंग के साथ नहीं बदलता। बहुवचन grises।" }
     examples:
       "Los zapatos grises son caros.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "caros": "महँगा" }
+        native: "ग्रे जूते महँगे हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "grises": "सलेटी; ग्रे", "caros": "महँगा" }
       "Hoy el cielo está gris.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान" }
+        native: "आज आसमान धूसर है।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "cielo": "आसमान", "gris": "सलेटी; ग्रे" }
   "es-1014":
     native: "भूरा"
+    notes: { "n1": "एकवचन में marrón लिंग के साथ नहीं बदलता। बहुवचन marrones।" }
     examples:
       "Llevo un abrigo marrón.":
-        bases: { "un": "एक", "marrón": "भूरा" }
+        native: "मैंने भूरा कोट पहना है।"
+        bases: { "un": "एक", "marrón": "भूरा", "Llevo": "पहनना" }
       "La mesa es marrón.":
         native: "मेज़ भूरी है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "marrón": "भूरा" }
   "es-1015":
     native: "संतरा"
+    notes: { "n1": "naranja लिंग के साथ नहीं बदलता। फल भी यही है, la naranja।" }
     examples:
       "Me gusta la falda naranja.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "naranja": "संतरा" }
+        native: "मुझे नारंगी स्कर्ट पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "la": "(स्त्रीलिंग का आर्टिकल)", "naranja": "संतरा" }
       "La blusa naranja es muy bonita.":
+        native: "नारंगी ब्लाउज़ बहुत सुंदर है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "naranja": "संतरा" }
   "es-1016":
+    native: "बैंगनी"
+    notes: { "n1": "स्त्रीलिंग संज्ञा के साथ morado बदलकर morada होता है।" }
     examples:
       "El vestido es morado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ड्रेस बैंगनी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "morado": "बैंगनी" }
       "Mi color favorito es el morado.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरा पसंदीदा रंग बैंगनी है।"
+        bases: { "favorito": "पसंदीदा; मनपसंद", "el": "(पुल्लिंग का आर्टिकल)", "morado": "बैंगनी" }
   "es-1027":
+    native: "कपड़े"
+    notes: { "n1": "la ropa यानी कपड़े, सब मिलाकर। एक कपड़ा una prenda है।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "ropa": "कपड़े" }
     examples:
       "Compro ropa en la tienda.":
+        native: "मैं दुकान से कपड़े ख़रीदता हूँ।"
         bases: { "ropa": "कपड़े", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La ropa es cara.":
+        native: "कपड़े महँगे हैं।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "ropa": "कपड़े", "cara": "महँगा" }
   "es-1017":
+    native: "क़मीज़; शर्ट"
+    notes:
+      "n1": "camisa यानी बटन वाली शर्ट। टी-शर्ट la camiseta है।"
+      "llevar": "llevar यानी साथ ले जाना: llevo la mochila (बैग)। कपड़ों के साथ मतलब पहनना: llevo una camisa, मैंने शर्ट पहनी है।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "camisa": "क़मीज़; शर्ट" }
     examples:
       "Esta camisa es muy grande.":
-        bases: { "camisa": "क़मीज़; शर्ट" }
+        native: "यह शर्ट बहुत बड़ी है।"
+        bases: { "Esta": "यह", "camisa": "क़मीज़; शर्ट" }
       "Necesito una camisa nueva.":
+        native: "मुझे नई शर्ट चाहिए।"
         bases: { "una": "एक", "camisa": "क़मीज़; शर्ट", "nueva": "नया" }
   "es-1021":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "टी-शर्ट"
+    notes: { "n1": "la camiseta यानी टी-शर्ट, या खेल वाली शर्ट।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "camiseta": "टी-शर्ट" }
     examples:
       "La camiseta de Ana es azul.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "Ana": "एना" }
+        native: "एना की टी-शर्ट नीली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "camiseta": "टी-शर्ट", "de": "का", "Ana": "एना" }
       "Llevo una camiseta de algodón.":
-        bases: { "una": "एक" }
+        native: "मैंने सूती टी-शर्ट पहनी है।"
+        bases: { "una": "एक", "camiseta": "टी-शर्ट", "de": "का (से बना)", "algodón": "सूती कपड़ा; कपास", "Llevo": "पहनना" }
   "es-1019":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पैंट"
+    notes:
+      "n1": "el pantalón यानी एक पैंट। बहुवचन los pantalones भी चलता है।"
+      "plural": "pantalón का बहुवचन pantalones है: los pantalones, पैंट।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pantalón": "पैंट" }
     examples:
       "Necesito un pantalón nuevo.":
-        bases: { "un": "एक" }
+        native: "मुझे नई पैंट चाहिए।"
+        bases: { "un": "एक", "pantalón": "पैंट" }
       "Los pantalones están en el armario.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "armario": "अलमारी" }
+        native: "पैंट अलमारी में है।"
+        bases:
+          "Los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "pantalones": "पैंट"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "armario": "अलमारी"
   "es-1024":
+    native: "स्कर्ट"
+    notes: { "n1": "falda यानी स्कर्ट।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "falda": "स्कर्ट" }
     examples:
       "Ana lleva una falda larga.":
-        bases: { "Ana": "एना", "una": "एक", "falda": "स्कर्ट", "larga": "लंबा" }
+        native: "एना ने लंबी स्कर्ट पहनी है।"
+        bases: { "Ana": "एना", "una": "एक", "falda": "स्कर्ट", "larga": "लंबा", "lleva": "पहनना" }
       "La falda roja es de mi hermana.":
+        native: "लाल स्कर्ट मेरी बहन की है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "falda": "स्कर्ट", "de": "का", "hermana": "बहन" }
   "es-1018":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ड्रेस"
+    notes: { "n1": "vestido यानी ड्रेस। vestirse (कपड़े पहनना) इसी से जुड़ा है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "vestido": "ड्रेस" }
     examples:
       "El vestido azul es muy bonito.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "नीली ड्रेस बहुत सुंदर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vestido": "ड्रेस" }
       "Quiero un vestido para la fiesta.":
-        bases: { "un": "एक", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुझे पार्टी के लिए एक ड्रेस चाहिए।"
+        bases: { "un": "एक", "vestido": "ड्रेस", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1020":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "जैकेट"
+    notes: { "n1": "chaqueta यानी जैकेट, abrigo (कोट) से हल्की।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "chaqueta": "जैकेट" }
     examples:
       "Llevo una chaqueta porque hace frío.":
-        bases: { "una": "एक", "porque": "क्योंकि" }
+        native: "मैंने जैकेट पहनी है क्योंकि ठंड है।"
+        bases: { "una": "एक", "chaqueta": "जैकेट", "porque": "क्योंकि", "Llevo": "पहनना" }
       "Esta chaqueta es cómoda.":
-        bases: { "cómoda": "आरामदायक" }
+        native: "यह जैकेट आरामदायक है।"
+        bases: { "Esta": "यह", "chaqueta": "जैकेट", "cómoda": "आरामदायक" }
   "es-1023":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कोट"
+    notes: { "n1": "abrigo सर्दियों का गरम कोट है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "abrigo": "कोट" }
     examples:
       "En invierno llevo el abrigo.":
-        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "सर्दियों में मैं कोट पहनता हूँ।"
+        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)", "abrigo": "कोट", "llevo": "पहनना" }
       "El abrigo es caro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "कोट महँगा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "abrigo": "कोट" }
   "es-1028":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "स्वेटर"
+    notes:
+      "n1": "jersey यानी स्वेटर।"
+      "suter": "लैटिन अमेरिका में इसे आम तौर पर el suéter कहते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "jersey": "स्वेटर" }
     examples:
       "Llevo un jersey verde.":
-        bases: { "un": "एक" }
+        native: "मैंने हरा स्वेटर पहना है।"
+        bases: { "un": "एक", "jersey": "स्वेटर", "Llevo": "पहनना" }
       "El jersey está en la silla.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "स्वेटर कुर्सी पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "jersey": "स्वेटर", "en": "पर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1025":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ब्लाउज़"
+    notes: { "n1": "blusa यानी ब्लाउज़, औरतों का टॉप; साड़ी वाला ब्लाउज़ नहीं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "blusa": "ब्लाउज़" }
     examples:
       "La blusa cuesta veinte euros.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "ब्लाउज़ बीस यूरो का है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "blusa": "ब्लाउज़", "euros": "यूरो" }
       "Compro una blusa en la tienda.":
-        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं दुकान से एक ब्लाउज़ ख़रीदती हूँ।"
+        bases: { "una": "एक", "blusa": "ब्लाउज़", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1022":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "जूता"
+    notes:
+      "n1": "zapato यानी एक जूता। जोड़ी los zapatos है।"
+      "seseo": "लैटिन अमेरिका के ज़्यादातर हिस्सों में z को 'स' बोलते हैं, इसलिए zapato, sapato जैसा लगता है। स्पेन में जीभ दाँतों के बीच रखकर बोलते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "zapato": "जूता" }
     examples:
       "Mis zapatos son negros.":
-        bases: { "zapatos": "जूते" }
+        native: "मेरे जूते काले हैं।"
+        bases: { "Mis": "मेरा", "zapatos": "जूते", "negros": "काला" }
       "Necesito unos zapatos nuevos.":
-        bases: { "zapatos": "जूते", "nuevos": "नया" }
+        native: "मुझे नए जूते चाहिए।"
+        bases: { "unos": "कुछ", "zapatos": "जूते", "nuevos": "नया" }
   "es-1029":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बूट"
+    notes: { "n1": "bota यानी बूट, अक्सर सर्दियों में पहनते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "bota": "बूट" }
     examples:
       "Las botas son para el invierno.":
-        bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "बूट सर्दियों के लिए हैं।"
+        bases:
+          "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "botas": "बूट"
+          "para": "के लिए"
+          "el": "(पुल्लिंग का आर्टिकल)"
       "Ana lleva botas marrones.":
-        bases: { "Ana": "एना", "marrones": "भूरा" }
+        native: "एना ने भूरे बूट पहने हैं।"
+        bases: { "Ana": "एना", "botas": "बूट", "marrones": "भूरा", "lleva": "पहनना" }
   "es-1030":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मोज़ा"
+    notes: { "n1": "calcetín यानी एक मोज़ा। एक जोड़ी un par de calcetines है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "calcetín": "मोज़ा" }
     examples:
+      "Llevo calcetines blancos.":
+        native: "मैंने सफ़ेद मोज़े पहने हैं।"
+        bases: { "calcetines": "मोज़ा", "blancos": "सफ़ेद", "Llevo": "पहनना" }
       "Necesito un calcetín.":
-        bases: { "un": "एक" }
+        native: "मुझे एक मोज़ा चाहिए।"
+        bases: { "un": "एक", "calcetín": "मोज़ा" }
   "es-1031":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "टोपी"
+    notes: { "n1": "sombrero यानी किनारे वाली टोपी, हैट। कैप una gorra है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "sombrero": "टोपी" }
     examples:
       "Ana lleva un sombrero.":
-        bases: { "Ana": "एना", "un": "एक" }
+        native: "एना ने टोपी पहनी है।"
+        bases: { "Ana": "एना", "un": "एक", "sombrero": "टोपी", "lleva": "पहनना" }
       "En verano llevo un sombrero.":
-        bases: { "En": "में", "un": "एक" }
+        native: "गर्मियों में मैं टोपी पहनता हूँ।"
+        bases: { "En": "में", "llevo": "पहनना", "un": "एक", "sombrero": "टोपी" }
   "es-1032":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मफ़लर"
+    notes: { "n1": "bufanda यानी मफ़लर, ठंड के लिए।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "bufanda": "मफ़लर" }
     examples:
       "La bufanda es de lana.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "मफ़लर ऊनी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "bufanda": "मफ़लर", "de": "का", "lana": "ऊन" }
+      "Mi bufanda es gris.":
+        native: "मेरा मफ़लर ग्रे है।"
+        bases: { "bufanda": "मफ़लर" }
   "es-1033":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बेल्ट"
+    notes: { "n1": "cinturón यानी बेल्ट।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cinturón": "बेल्ट" }
     examples:
       "Llevo un cinturón negro.":
-        bases: { "un": "एक" }
+        native: "मैंने काली बेल्ट पहनी है।"
+        bases: { "un": "एक", "cinturón": "बेल्ट", "Llevo": "पहनना" }
       "El cinturón es muy largo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बेल्ट बहुत लंबी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cinturón": "बेल्ट" }
   "es-1034":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "टाई"
+    notes: { "n1": "corbata यानी टाई, सूट के साथ पहनते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "corbata": "टाई" }
     examples:
       "Mi padre lleva corbata en el trabajo.":
-        bases: { "padre": "पिता", "en": "में; पर", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरे पिता काम पर टाई पहनते हैं।"
+        bases: { "padre": "पिता", "corbata": "टाई", "en": "में; पर", "el": "(पुल्लिंग का आर्टिकल)", "lleva": "पहनना" }
+      "Esta corbata es azul.":
+        native: "यह टाई नीली है।"
+        bases: { "Esta": "यह", "corbata": "टाई" }
   "es-1035":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सूट"
+    notes: { "n1": "traje यानी सूट: जैकेट के साथ पैंट या स्कर्ट।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "traje": "सूट" }
     examples:
       "Mi hermano lleva un traje para la boda.":
-        bases: { "hermano": "भाई", "un": "एक", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरा भाई शादी के लिए सूट पहनता है।"
+        bases: { "hermano": "भाई", "un": "एक", "traje": "सूट", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)", "boda": "शादी", "lleva": "पहनना" }
       "El traje es caro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "सूट महँगा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "traje": "सूट" }
   "es-1036":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "साइज़; नाप"
+    notes: { "n1": "talla कपड़ों का साइज़ है। जूते का साइज़ el número है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "talla": "साइज़; नाप" }
     examples:
+      "¿Qué talla tienes?":
+        native: "तुम्हारा साइज़ क्या है?"
+        bases: { "talla": "साइज़; नाप" }
       "Tengo la talla pequeña.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pequeña": "छोटा" }
+        native: "मुझे छोटा साइज़ आता है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "talla": "साइज़; नाप", "pequeña": "छोटा" }
   "es-1037":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ट्रायल रूम"
+    notes:
+      "n1": "el probador दुकान का ट्रायल रूम है, जहाँ कपड़े पहनकर देखते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "probador": "ट्रायल रूम" }
     examples:
       "El probador está al fondo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ट्रायल रूम पीछे की तरफ़ है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "probador": "ट्रायल रूम"
+          "al": "पर; की ओर"
+          "fondo": "पिछला सिरा; अंदर का कोना"
       "El probador de la tienda es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दुकान का ट्रायल रूम बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "probador": "ट्रायल रूम", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1038":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "फ़ैशन"
+    notes: { "n1": "la moda यानी फ़ैशन। estar de moda यानी फ़ैशन में होना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "moda": "फ़ैशन" }
     examples:
       "Estas botas están de moda.":
-        bases: { "de": "में" }
+        native: "ये बूट फ़ैशन में हैं।"
+        bases: { "Estas": "यह", "de": "में", "moda": "फ़ैशन" }
       "La moda cambia cada año.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cambia": "बदलना" }
+        native: "फ़ैशन हर साल बदलता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "moda": "फ़ैशन", "cambia": "बदलना" }
   "es-1026":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "रंग"
+    notes:
+      "n1": "el color संज्ञा है, 'रंग'। रंगों के नाम विशेषण हैं: el color azul।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "color": "रंग" }
     examples:
+      "¿Cuál es tu color favorito?":
+        native: "तुम्हारा पसंदीदा रंग कौन-सा है?"
+        bases: { "color": "रंग", "favorito": "पसंदीदा; मनपसंद" }
       "Me gusta el color verde.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे हरा रंग पसंद है।"
+        bases: { "Me": "मुझे", "gusta": "पसंद आना", "el": "(पुल्लिंग का आर्टिकल)", "color": "रंग" }
   "es-1039":
+    native: "पहनना (कपड़े)"
+    notes:
+      "n1": "ponerse यानी कपड़ा पहनना। इसके साथ -se वाला सर्वनाम आता है: me pongo।"
+      "irreg": "yo वाला रूप अनियमित है: me pongo। बाक़ी रूप ढाँचे पर चलते हैं: te pones, se pone, nos ponemos, os ponéis, se ponen।"
     examples:
       "Me pongo el abrigo porque hace frío.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "porque": "क्योंकि" }
+        native: "मैं कोट पहनता हूँ क्योंकि ठंड है।"
+        bases: { "Me": "मुझे", "pongo": "पहनना", "el": "(पुल्लिंग का आर्टिकल)", "porque": "क्योंकि" }
       "¿Te pones la bufanda?":
-        bases: { "Te": "(तुम) ख़ुद को", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मफ़लर पहन रहे हो?"
+        bases: { "Te": "(तुम) ख़ुद को", "pones": "पहनना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1040":
+    native: "पहनकर देखना"
+    notes:
+      "n1": "probarse यानी पहनकर देखना। अकेला probar यानी चखना या आज़माना।"
+      "stem": "मूल का बदलाव: yo, tú, él/ella और ellos में o बदलकर ue: me pruebo, te pruebas, se prueba, se prueban। nosotros और vosotros में o ही रहता है: nos probamos, os probáis।"
     examples:
       "Me pruebo la falda antes de comprarla.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "(जोड़ने वाला शब्द)" }
+        native: "ख़रीदने से पहले मैं स्कर्ट पहनकर देखती हूँ।"
+        bases:
+          "Me": "मुझे"
+          "pruebo": "पहनकर देखना"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "de": "(जोड़ने वाला शब्द)"
+          "comprarla": "ख़रीदना"
       "¿Puedo probarme esta blusa?":
-        bases: { "esta": "यह" }
+        native: "क्या मैं यह ब्लाउज़ पहनकर देख सकती हूँ?"
+        bases: { "Puedo": "सकना", "probarme": "पहनकर देखना", "esta": "यह" }
   "es-1041":
+    native: "(कपड़ा) फ़िट आना; जँचना"
+    notes:
+      "n1": "कपड़ों के साथ quedar यानी फ़िट आना: me queda bien, मुझे अच्छे से आता है।"
     examples:
       "Esta chaqueta me queda bien.":
-        bases: { "me": "मुझे; मुझको" }
+        native: "यह जैकेट मुझे अच्छी आती है।"
+        bases: { "Esta": "यह", "me": "मुझे; मुझको", "queda": "फ़िट आना" }
       "El vestido te queda grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "यह ड्रेस तुम्हें बड़ी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "te": "तुम्हें", "queda": "फ़िट आना" }
   "es-1042":
+    native: "शानदार; स्मार्ट"
+    notes:
+      "n1": "elegante दोनों लिंगों में एक जैसा है: un traje elegante, una blusa elegante।"
     examples:
       "Ana lleva un vestido elegante.":
-        bases: { "Ana": "एना" }
+        native: "एना ने शानदार ड्रेस पहनी है।"
+        bases: { "Ana": "एना", "un": "एक", "elegante": "शानदार; स्मार्ट", "lleva": "पहनना" }
+      "Este abrigo es muy elegante.":
+        native: "यह कोट बहुत स्मार्ट है।"
+        bases: { "Este": "यह", "elegante": "शानदार; स्मार्ट" }
   "es-1043":
+    native: "चौड़ा; ढीला"
+    notes: { "n1": "ancho यानी चौड़ा या ढीला: una falda ancha, ढीली स्कर्ट।" }
     examples:
+      "Esta falda es ancha.":
+        native: "यह स्कर्ट ढीली है।"
+        bases: { "Esta": "यह", "ancha": "ढीला" }
       "El pantalón es muy ancho.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "पैंट बहुत ढीली है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ancho": "ढीला" }
+  "es-1044":
+    native: "तंग; टाइट"
+    notes: { "n1": "apretado यानी तंग, जैसे तंग जूते।" }
+    examples:
+      "Estos zapatos están apretados.":
+        native: "ये जूते तंग हैं।"
+        bases: { "Estos": "यह", "apretados": "तंग; टाइट" }
+      "Este jersey es muy apretado.":
+        native: "यह स्वेटर बहुत तंग है।"
+        bases: { "Este": "यह", "apretado": "तंग; टाइट" }
