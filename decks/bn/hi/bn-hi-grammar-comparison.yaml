@@ -3,7 +3,27 @@ id: "bn-hi-grammar-comparison"
 kind: "layer"
 core: "bn-grammar-comparison"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "तुलना"
+description: "চেয়ে (ceye, से), আরও (āro, और) और সবচেয়ে (śôbceye, सबसे) से तुलना। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
+  name: "तुलना"
   slot_name: "रूप"
+  slots:
+    "ওটার চেয়ে": "उससे (oṭār ceye)"
+    "আরও": "और (āro)"
+    "সবচেয়ে": "सबसे (śôbceye)"
+  entries:
+    "bor": "बड़ा"
+    "choto": "छोटा"
+    "bhalo": "अच्छा"
+    "kharap": "बुरा; ख़राब"
+    "lomba": "लंबा"
+    "sundor": "सुंदर"
+    "notun": "नया"
+    "purono": "पुराना"
+    "bhari": "भारी"
+    "thanda": "ठंडा"
+    "gorom": "गरम"
+  notes: "हिंदी की तरह विशेषण के आगे शब्द जुड़ता है, और विशेषण कभी नहीं बदलता: ওটার চেয়ে বড় (oṭār ceye bôṛo) उससे बड़ा है, আরও বড় (āro bôṛo) और बड़ा है, और সবচেয়ে বড় (śôbceye bôṛo) सबसे बड़ा। जिससे तुलना हो वह पहले आता है, और চেয়ে (ceye) उसके बाद: ওটার চেয়ে (oṭār ceye) यानी 'उससे'।"

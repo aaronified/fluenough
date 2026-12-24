@@ -6,9 +6,17 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "unreviewed"]
 cards:
+  "bn-3460":
+    native: "गेहूँ"
+    examples:
+      "গমের রুটি ভালো।":
+        native: "गेहूँ की रोटी अच्छी होती है।"
+        bases: { "গমের": "गेहूँ" }
   "bn-3463":
     native: "ज़मीन; खेत"
     examples:
+      "আমার একটা জমি আছে।":
+        bases: { "আছে": "है" }
       "জমিটা উর্বর।":
         native: "ज़मीन उपजाऊ है।"
         bases: { "জমিটা": "ज़मीन; खेत" }
