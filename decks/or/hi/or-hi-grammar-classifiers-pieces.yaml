@@ -1,0 +1,28 @@
+schema: 1
+id: "or-hi-grammar-classifiers-pieces"
+kind: "layer"
+core: "or-grammar-classifiers-pieces"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "टुकड़े गिनना"
+description: "टुकड़े कैसे गिनें। अभी तक ओड़िया बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "टुकड़े गिनना"
+  slot_name: "संख्या"
+  slots:
+    "one": "एक टुकड़ा: संज्ञा से पहले ଏକ ଖଣ୍ଡ (eka khaṇḍa)"
+    "two": "दो टुकड़े: संज्ञा से पहले ଦୁଇ ଖଣ୍ଡ (dui khaṇḍa)"
+    "three": "तीन टुकड़े: संज्ञा से पहले ତିନି ଖଣ୍ଡ (tini khaṇḍa)"
+  entries:
+    "kagaja": "काग़ज़"
+    "ruti": "रोटी"
+    "katha": "लकड़ी"
+    "macha": "मछली"
+    "mamsa": "मांस; गोश्त"
+    "akhu": "गन्ना; ईख"
+    "luha": "लोहा"
+    "pathara": "पत्थर"
+    "luga": "कपड़ा"
+    "gura": "गुड़"
+  notes: "कटी या टूटी चीज़ टुकड़ों में ଖଣ୍ଡ (khaṇḍa) से गिनी जाती है: ଏକ ଖଣ୍ଡ କାଗଜ (eka khaṇḍa kāgaja), काग़ज़ का एक टुकड़ा। संख्या कोई भी हो, ଖଣ୍ଡ (khaṇḍa) वही रहता है और संज्ञा नहीं बदलती। ଗୋଟା (goṭā) इसका उलटा है, यानी पूरा, साबुत: ଗୋଟା ମାଛ (goṭā mācha), पूरी मछली।"

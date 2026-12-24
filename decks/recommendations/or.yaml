@@ -16,11 +16,11 @@ recommendations:
     year: 1966
     level: "B2"
     wikidata: "Q6787604"
-    briefing: { en: "A 1966 Odia film, titled 'Man of the Soil' in English, directed by Mrinal Sen from a novel by Kalindi Charan Panigrahi. After their father's death, two brothers disagree over the family house and land." }
+    briefing: { en: "A 1966 Odia film, titled 'Man of the Soil' in English, directed by Mrinal Sen from a novel by Kalindi Charan Panigrahi. After their father's death, two brothers disagree over the family house and land.", hi: "1966 की ओड़िया फ़िल्म, जिसका अंग्रेज़ी नाम 'Man of the Soil' है; निर्देशक मृणाल सेन, कहानी कालिंदी चरण पाणिग्राही के उपन्यास से। पिता की मौत के बाद दो भाइयों में घर और ज़मीन को लेकर अनबन होती है।", bn: "1966 সালের ওড়িয়া ছবি, ইংরেজি নাম 'Man of the Soil'; পরিচালক মৃণাল সেন, কাহিনি কালিন্দীচরণ পাণিগ্রাহীর উপন্যাস থেকে। বাবার মৃত্যুর পর বাড়ি আর জমি নিয়ে দুই ভাইয়ের মতের অমিল হয়।" }
     questions:
-      - { id: "q1", prompt: { en: "Who directed the film?" }, options: { en: ["Mrinal Sen", "Nirad N. Mohapatra", "Parbati Ghose"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What do the two brothers, Baraju and Chakadi, disagree about?" }, options: { en: ["A marriage", "The family house and land", "A debt to a moneylender"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What does Baraju do to settle the dispute?" }, options: { en: ["He moves to the city", "He sells the land", "He hands the house and land to Chakadi and leaves"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who directed the film?", hi: "फ़िल्म का निर्देशन किसने किया?", bn: "ছবিটা কে পরিচালনা করেছেন?" }, options: { en: ["Mrinal Sen", "Nirad N. Mohapatra", "Parbati Ghose"], hi: ["मृणाल सेन", "निरद एन. महापात्र", "पार्वती घोष"], bn: ["মৃণাল সেন", "নীরদ এন. মহাপাত্র", "পার্বতী ঘোষ"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What do the two brothers, Baraju and Chakadi, disagree about?", hi: "दोनों भाई, बरजु और छकड़ि, किस बात पर झगड़ते हैं?", bn: "দুই ভাই, বরজু আর ছকড়ি-র, কী নিয়ে মতের অমিল?" }, options: { en: ["A marriage", "The family house and land", "A debt to a moneylender"], hi: ["एक शादी", "परिवार का घर और ज़मीन", "साहूकार का क़र्ज़"], bn: ["একটা বিয়ে", "পরিবারের বাড়ি আর জমি", "মহাজনের ধার"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What does Baraju do to settle the dispute?", hi: "झगड़ा सुलझाने के लिए बरजु क्या करता है?", bn: "ঝগড়া মেটাতে বরজু কী করে?" }, options: { en: ["He moves to the city", "He sells the land", "He hands the house and land to Chakadi and leaves"], hi: ["वह शहर चला जाता है", "वह ज़मीन बेच देता है", "वह घर और ज़मीन छकड़ि को सौंपकर चला जाता है"], bn: ["সে শহরে চলে যায়", "সে জমি বেচে দেয়", "সে বাড়ি আর জমি ছকড়ির হাতে দিয়ে চলে যায়"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Gopinath_Mohanty, read 2026-12-17
   - id: "or-rec-amrutara-santana"
@@ -30,11 +30,11 @@ recommendations:
     year: 1947
     level: "C1"
     script: "odia"
-    briefing: { en: "A novel by Gopinath Mohanty, published in 1947. It earned him the first National Sahitya Akademi Award given for Odia, in 1955." }
+    briefing: { en: "A novel by Gopinath Mohanty, published in 1947. It earned him the first National Sahitya Akademi Award given for Odia, in 1955.", hi: "गोपीनाथ मोहंती का उपन्यास, जो 1947 में छपा। इसके लिए उन्हें 1955 में ओड़िया का पहला राष्ट्रीय साहित्य अकादमी पुरस्कार मिला।", bn: "গোপীনাথ মহান্তির উপন্যাস, 1947 সালে প্রকাশিত। এর জন্য তিনি 1955 সালে ওড়িয়ার প্রথম জাতীয় সাহিত্য অকাদেমি পুরস্কার পান।" }
     questions:
-      - { id: "q1", prompt: { en: "Who wrote Amrutara Santana?" }, options: { en: ["Gopinath Mohanty", "Fakir Mohan Senapati", "Kalindi Charan Panigrahi"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "In which year was the novel first published?" }, options: { en: ["1927", "1947", "1967"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What honour did the novel bring its author in 1955?" }, options: { en: ["The Jnanpith Award", "The Padma Bhushan", "The first Sahitya Akademi Award for Odia"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who wrote Amrutara Santana?", hi: "अमृतर संतान किसने लिखा?", bn: "অমৃতর সন্তান কে লিখেছেন?" }, options: { en: ["Gopinath Mohanty", "Fakir Mohan Senapati", "Kalindi Charan Panigrahi"], hi: ["गोपीनाथ मोहंती", "फकीर मोहन सेनापति", "कालिंदी चरण पाणिग्राही"], bn: ["গোপীনাথ মহান্তি", "ফকিরমোহন সেনাপতি", "কালিন্দীচরণ পাণিগ্রাহী"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was the novel first published?", hi: "यह उपन्यास पहली बार किस साल छपा?", bn: "উপন্যাসটা প্রথম কোন সালে প্রকাশিত হয়?" }, options: { en: ["1927", "1947", "1967"], hi: ["1927", "1947", "1967"], bn: ["1927", "1947", "1967"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What honour did the novel bring its author in 1955?", hi: "1955 में इस उपन्यास से लेखक को कौन सा सम्मान मिला?", bn: "1955 সালে এই উপন্যাসের জন্য লেখক কোন সম্মান পান?" }, options: { en: ["The Jnanpith Award", "The Padma Bhushan", "The first Sahitya Akademi Award for Odia"], hi: ["ज्ञानपीठ पुरस्कार", "पद्म भूषण", "ओड़िया का पहला साहित्य अकादमी पुरस्कार"], bn: ["জ্ঞানপীঠ পুরস্কার", "পদ্মভূষণ", "ওড়িয়ার প্রথম সাহিত্য অকাদেমি পুরস্কার"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Maya_Miriga, read 2026-12-17
   - id: "or-rec-maya-miriga"
@@ -43,11 +43,11 @@ recommendations:
     creator: ["or-nirad-mohapatra"]
     year: 1984
     level: "B2"
-    briefing: { en: "A 1984 Odia film whose English title is 'The Mirage'. It follows three generations of a family under one roof, led by a headmaster who hopes his sons will rise through education." }
+    briefing: { en: "A 1984 Odia film whose English title is 'The Mirage'. It follows three generations of a family under one roof, led by a headmaster who hopes his sons will rise through education.", hi: "1984 की ओड़िया फ़िल्म, जिसका अंग्रेज़ी नाम 'The Mirage' (मृगतृष्णा) है। यह एक ही छत के नीचे रहने वाले परिवार की तीन पीढ़ियों की कहानी है, जिसके मुखिया एक हेडमास्टर हैं और चाहते हैं कि बेटे पढ़-लिखकर आगे बढ़ें।", bn: "1984 সালের ওড়িয়া ছবি, ইংরেজি নাম 'The Mirage' (মরীচিকা)। এক ছাদের নিচে থাকা একটা পরিবারের তিন প্রজন্মের গল্প; কর্তা একজন হেডমাস্টার, যিনি চান ছেলেরা লেখাপড়া করে বড় হোক।" }
     questions:
-      - { id: "q1", prompt: { en: "What does the English title of the film mean?" }, options: { en: ["The Mirage", "The Harvest", "The Journey"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What is Raj Kishore Babu's job?" }, options: { en: ["A farmer", "A headmaster", "A lawyer"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "At which festival's Critics' Week was the film shown in 1984?" }, options: { en: ["Berlin", "Venice", "Cannes"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does the English title of the film mean?", hi: "फ़िल्म के अंग्रेज़ी नाम का क्या मतलब है?", bn: "ছবিটার ইংরেজি নামের মানে কী?" }, options: { en: ["The Mirage", "The Harvest", "The Journey"], hi: ["मृगतृष्णा", "फ़सल", "सफ़र"], bn: ["মরীচিকা", "ফসল", "যাত্রা"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is Raj Kishore Babu's job?", hi: "राज किशोर बाबू क्या काम करते हैं?", bn: "রাজকিশোর বাবু কী কাজ করেন?" }, options: { en: ["A farmer", "A headmaster", "A lawyer"], hi: ["किसान", "हेडमास्टर", "वकील"], bn: ["চাষি", "হেডমাস্টার", "উকিল"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "At which festival's Critics' Week was the film shown in 1984?", hi: "1984 में यह फ़िल्म किस फ़ेस्टिवल के क्रिटिक्स वीक में दिखाई गई?", bn: "1984 সালে ছবিটা কোন উৎসবের ক্রিটিক্স উইকে দেখানো হয়?" }, options: { en: ["Berlin", "Venice", "Cannes"], hi: ["बर्लिन", "वेनिस", "कान (Cannes)"], bn: ["বার্লিন", "ভেনিস", "কান (Cannes)"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Chha_Mana_Atha_Guntha, read 2026-12-17
   - id: "or-rec-chha-mana-atha-guntha"
@@ -57,11 +57,11 @@ recommendations:
     year: 1986
     level: "B2"
     wikidata: "Q15724107"
-    briefing: { en: "A 1986 Odia film directed and produced by Parbati Ghose, based on Fakir Mohan Senapati's novel Six Acres and a Third. A landlord schemes to take a fertile piece of land from a married couple." }
+    briefing: { en: "A 1986 Odia film directed and produced by Parbati Ghose, based on Fakir Mohan Senapati's novel Six Acres and a Third. A landlord schemes to take a fertile piece of land from a married couple.", hi: "1986 की ओड़िया फ़िल्म, निर्देशक और निर्माता पार्वती घोष, कहानी फकीर मोहन सेनापति के उपन्यास छ माण आठ गुंठ से। एक ज़मींदार एक पति-पत्नी की उपजाऊ ज़मीन हड़पने की चाल चलता है।", bn: "1986 সালের ওড়িয়া ছবি, পরিচালক আর প্রযোজক পার্বতী ঘোষ, কাহিনি ফকিরমোহন সেনাপতির উপন্যাস ছ মাণ আঠ গুণ্ঠ থেকে। এক জমিদার এক স্বামী-স্ত্রীর উর্বর জমি হাতানোর ফন্দি আঁটে।" }
     questions:
-      - { id: "q1", prompt: { en: "Whose novel is the film based on?" }, options: { en: ["Fakir Mohan Senapati", "Gopinath Mohanty", "Kalindi Charan Panigrahi"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What is the name of the landlord in the film?" }, options: { en: ["Baraju", "Ram Chandra Mangaraj", "Raj Kishore"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What did Parbati Ghose do on this film for the first time?" }, options: { en: ["Acted", "Composed the music", "Directed"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Whose novel is the film based on?", hi: "फ़िल्म किसके उपन्यास पर बनी है?", bn: "ছবিটা কার উপন্যাস থেকে তৈরি?" }, options: { en: ["Fakir Mohan Senapati", "Gopinath Mohanty", "Kalindi Charan Panigrahi"], hi: ["फकीर मोहन सेनापति", "गोपीनाथ मोहंती", "कालिंदी चरण पाणिग्राही"], bn: ["ফকিরমোহন সেনাপতি", "গোপীনাথ মহান্তি", "কালিন্দীচরণ পাণিগ্রাহী"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of the landlord in the film?", hi: "फ़िल्म में ज़मींदार का नाम क्या है?", bn: "ছবিতে জমিদারের নাম কী?" }, options: { en: ["Baraju", "Ram Chandra Mangaraj", "Raj Kishore"], hi: ["बरजु", "रामचंद्र मंगराज", "राज किशोर"], bn: ["বরজু", "রামচন্দ্র মঙ্গরাজ", "রাজকিশোর"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What did Parbati Ghose do on this film for the first time?", hi: "पार्वती घोष ने इस फ़िल्म में पहली बार क्या किया?", bn: "পার্বতী ঘোষ এই ছবিতে প্রথমবার কী করেন?" }, options: { en: ["Acted", "Composed the music", "Directed"], hi: ["अभिनय", "संगीत देना", "निर्देशन"], bn: ["অভিনয়", "সুর দেওয়া", "পরিচালনা"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Kathantara, read 2026-12-17
   - id: "or-rec-kathantara"
@@ -71,11 +71,11 @@ recommendations:
     year: 2007
     level: "B2"
     wikidata: "Q6376113"
-    briefing: { en: "A film in Odia whose title means 'Another Story'. It tells of the hardships of survivors of the 1999 super cyclone in Odisha, with a young widow named Kalpana at its centre." }
+    briefing: { en: "A film in Odia whose title means 'Another Story'. It tells of the hardships of survivors of the 1999 super cyclone in Odisha, with a young widow named Kalpana at its centre.", hi: "ओड़िया की एक फ़िल्म, जिसके नाम का मतलब है 'एक और कहानी'। यह ओड़िशा के 1999 के महाचक्रवात से बचे लोगों की मुश्किलों की कहानी है, जिसके केंद्र में कल्पना नाम की एक जवान विधवा है।", bn: "ওড়িয়া ভাষার একটা ছবি, নামের মানে 'আর এক গল্প'। 1999 সালে ওড়িশার সুপার সাইক্লোনে বেঁচে যাওয়া মানুষের কষ্টের কথা, মাঝখানে কল্পনা নামে এক অল্পবয়সি বিধবা।" }
     questions:
-      - { id: "q1", prompt: { en: "What event does the film look back on?" }, options: { en: ["The 1999 super cyclone", "A flood in 1960", "The 2004 tsunami"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who is the young widow at the centre of the story?" }, options: { en: ["Saria", "Kalpana", "Harabou"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Who directed the film?" }, options: { en: ["Nila Madhab Panda", "Mrinal Sen", "Himansu Khatua"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What event does the film look back on?", hi: "फ़िल्म किस घटना को याद करती है?", bn: "ছবিটা কোন ঘটনার দিকে ফিরে তাকায়?" }, options: { en: ["The 1999 super cyclone", "A flood in 1960", "The 2004 tsunami"], hi: ["1999 का महाचक्रवात", "1960 की बाढ़", "2004 की सुनामी"], bn: ["1999 সালের সুপার সাইক্লোন", "1960 সালের বন্যা", "2004 সালের সুনামি"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who is the young widow at the centre of the story?", hi: "कहानी के केंद्र में जो जवान विधवा है, वह कौन है?", bn: "গল্পের মাঝখানে যে অল্পবয়সি বিধবা, সে কে?" }, options: { en: ["Saria", "Kalpana", "Harabou"], hi: ["सारिआ", "कल्पना", "हराबोउ"], bn: ["সারিয়া", "কল্পনা", "হরাবউ"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who directed the film?", hi: "फ़िल्म का निर्देशन किसने किया?", bn: "ছবিটা কে পরিচালনা করেছেন?" }, options: { en: ["Nila Madhab Panda", "Mrinal Sen", "Himansu Khatua"], hi: ["नील माधब पंडा", "मृणाल सेन", "हिमांशु खटुआ"], bn: ["নীল মাধব পণ্ডা", "মৃণাল সেন", "হিমাংশু খটুয়া"] }, answer: 3 }
     tags: ["unreviewed"]
   # https://en.wikipedia.org/wiki/Kalira_Atita, read 2026-12-17
   - id: "or-rec-kalira-atita"
@@ -85,9 +85,9 @@ recommendations:
     year: 2020
     level: "B1"
     wikidata: "Q115978818"
-    briefing: { en: "A 2020 Odia family film about climate change and its effects, directed by Nila Madhab Panda. A young man from Satavaya village travels towards an approaching cyclone, hoping to find his lost family." }
+    briefing: { en: "A 2020 Odia family film about climate change and its effects, directed by Nila Madhab Panda. A young man from Satavaya village travels towards an approaching cyclone, hoping to find his lost family.", hi: "2020 की ओड़िया पारिवारिक फ़िल्म, जो जलवायु परिवर्तन और उसके असर के बारे में है; निर्देशक नील माधब पंडा। सातभाया गाँव का एक नौजवान आते हुए चक्रवात की तरफ़ सफ़र करता है, इस उम्मीद में कि उसका खोया हुआ परिवार मिल जाए।", bn: "2020 সালের ওড়িয়া পারিবারিক ছবি, জলবায়ু পরিবর্তন আর তার প্রভাব নিয়ে; পরিচালক নীল মাধব পণ্ডা। সাতভায়া গ্রামের এক যুবক হারানো পরিবারকে খুঁজে পাওয়ার আশায় ধেয়ে আসা ঘূর্ণিঝড়ের দিকে এগোয়।" }
     questions:
-      - { id: "q1", prompt: { en: "What theme does the film talk about?" }, options: { en: ["Climate change", "Child marriage", "Land ownership"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What is the name of the young man at the centre of the story?" }, options: { en: ["Kalpana", "Gunu", "Baraju"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which award did the film win?" }, options: { en: ["The Cannes Critics' Week prize", "The Madan Puraskar", "The National Film Award for Best Feature Film in Odia"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What theme does the film talk about?", hi: "फ़िल्म किस विषय पर बात करती है?", bn: "ছবিটা কোন বিষয় নিয়ে?" }, options: { en: ["Climate change", "Child marriage", "Land ownership"], hi: ["जलवायु परिवर्तन", "बाल विवाह", "ज़मीन की मिल्कियत"], bn: ["জলবায়ু পরিবর্তন", "বাল্যবিবাহ", "জমির মালিকানা"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is the name of the young man at the centre of the story?", hi: "कहानी के मुख्य नौजवान का नाम क्या है?", bn: "গল্পের মূল যুবকের নাম কী?" }, options: { en: ["Kalpana", "Gunu", "Baraju"], hi: ["कल्पना", "गुनु", "बरजु"], bn: ["কল্পনা", "গুনু", "বরজু"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which award did the film win?", hi: "फ़िल्म को कौन सा पुरस्कार मिला?", bn: "ছবিটা কোন পুরস্কার পেয়েছে?" }, options: { en: ["The Cannes Critics' Week prize", "The Madan Puraskar", "The National Film Award for Best Feature Film in Odia"], hi: ["कान फ़ेस्टिवल के क्रिटिक्स वीक का पुरस्कार", "मदन पुरस्कार", "सबसे अच्छी ओड़िया फ़िल्म का राष्ट्रीय फ़िल्म पुरस्कार"], bn: ["কান উৎসবের ক্রিটিক্স উইকের পুরস্কার", "মদন পুরস্কার", "সেরা ওড়িয়া ছবির জাতীয় চলচ্চিত্র পুরস্কার"] }, answer: 3 }
     tags: ["unreviewed"]
