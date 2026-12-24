@@ -1,0 +1,22 @@
+schema: 1
+id: "awa-bn-grammar-gender-agreement"
+kind: "layer"
+core: "awa-grammar-gender-agreement"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "লিঙ্গ আর বচনে মেলা শব্দ"
+description: "অবধিতে লিঙ্গ আর বচনে মেলা শব্দ। অবধিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "লিঙ্গ আর বচনে মেলা শব্দ"
+  slot_name: "লিঙ্গ আর বচন"
+  slots:
+    "m": "পুংলিঙ্গ"
+    "f": "স্ত্রীলিঙ্গ"
+    "pl": "বহুবচন"
+  entries:
+    "bara": "বড়"
+    "mor": "আমার"
+    "tohar": "তোমার"
+    "raha": "ছিল"
+  notes: "इ मछरी बड़ी ह (i machrī baṛī ha) 'এই মাছটা বড়' আর उ घर बड़ा ह (u ghar baṛā ha) 'ওই বাড়িটা বড়'। मोर (mōr)-এর রূপগুলো ইংরেজি উইকিপিডিয়ার অবধি নিবন্ধ অনুযায়ী (mōrā, mōrī, mōrē)। উচ্চারণগুলো দেবনাগরীর অক্ষরে অক্ষরে ISO 15919 পাঠ (tools/transcribe.py hi), সূত্রের নয়। অবধিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"

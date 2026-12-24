@@ -1,0 +1,19 @@
+schema: 1
+id: "awa-bn-grammar-future"
+kind: "layer"
+core: "awa-grammar-future"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ভবিষ্যৎ কাল"
+description: "অবধিতে ভবিষ্যৎ কাল। অবধিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ভবিষ্যৎ কাল"
+  slot_name: "পুরুষ (আমি, ও)"
+  slots:
+    "1sg": "আমি (ভবিষ্যতে)"
+    "3pl": "ওরা (ভবিষ্যতে)"
+  entries:
+    "deb": "দেওয়া"
+    "khavab": "খাওয়া"
+  notes: "तू मोका रकत द्या (tū mōkā rakat dyā), मइँ तोका आज़ादी देबउँ (maim̐ tōkā āzādī dēbaum̐) 'তোমরা আমাকে রক্ত দাও, আমি তোমাদের স্বাধীনতা দেব'; जो जइहैं सो मारउ खइहैं (jō jaihaim̐ sō mārau khaihaim̐) 'যারা যাবে তারা মার খাবে' (ইংরেজি উইকিপিডিয়ার অবধি নিবন্ধ থেকে)। উচ্চারণগুলো দেবনাগরীর অক্ষরে অক্ষরে ISO 15919 পাঠ (tools/transcribe.py hi), সূত্রের নয়। অবধিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"

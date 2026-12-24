@@ -1,0 +1,21 @@
+schema: 1
+id: "awa-bn-grammar-be-verb"
+kind: "layer"
+core: "awa-grammar-be-verb"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "'হওয়া' ক্রিয়া"
+description: "অবধিতে 'হওয়া' ক্রিয়া। অবধিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "'হওয়া' ক্রিয়া"
+  slot_name: "রূপ"
+  slots:
+    "1sg": "আমি আছি; আমি"
+    "3sg": "ও আছে; ও"
+    "past-m": "ছিল (পুংলিঙ্গ)"
+    "past-f": "ছিল (স্ত্রীলিঙ্গ)"
+    "past-pl": "ছিল (বহুবচন)"
+  entries:
+    "hob": "হওয়া; থাকা"
+  notes: "होब (hōb), 'হওয়া', ক্রিয়ার রূপ, Tatoeba-র অবধি বাক্যে যেমন আছে: मइँ खुस अहउँ (maim̐ khus ahaum̐) 'আমি খুশি', टाम खुस ह (ṭām khus ha) 'টম খুশি', टाम खुस रहा (ṭām khus rahā) 'টম খুশি ছিল', टाम क एक बिटिया रही (ṭām ka ēk biṭiyā rahī) 'টমের একটা মেয়ে ছিল', कछू सिकारी रहेन (kachū sikārī rahēn) 'কেউ কেউ শিকারি ছিল'। উচ্চারণগুলো দেবনাগরীর অক্ষরে অক্ষরে ISO 15919 পাঠ (tools/transcribe.py hi), সূত্রের নয়। অবধিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"

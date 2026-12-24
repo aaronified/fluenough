@@ -1,0 +1,19 @@
+schema: 1
+id: "awa-hi-grammar-future"
+kind: "layer"
+core: "awa-grammar-future"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "भविष्य काल"
+description: "अवधी में भविष्य काल। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "भविष्य काल"
+  slot_name: "पुरुष"
+  slots:
+    "1sg": "मैं (आगे)"
+    "3pl": "वे (आगे)"
+  entries:
+    "deb": "देना"
+    "khavab": "खाना"
+  notes: "तू मोका रकत द्या (tū mōkā rakat dyā), मइँ तोका आज़ादी देबउँ (maim̐ tōkā āzādī dēbaum̐) 'तुम मुझे ख़ून दो, मैं तुम्हें आज़ादी दूँगा'; जो जइहैं सो मारउ खइहैं (jō jaihaim̐ sō mārau khaihaim̐) 'जो जाएँगे वे मार खाएँगे' (अंग्रेज़ी विकिपीडिया के अवधी लेख से)। उच्चारण देवनागरी के अक्षर-अक्षर ISO 15919 पाठ हैं (tools/transcribe.py hi), स्रोत के नहीं। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"

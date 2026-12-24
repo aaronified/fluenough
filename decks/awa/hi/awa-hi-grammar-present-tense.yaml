@@ -1,0 +1,20 @@
+schema: 1
+id: "awa-hi-grammar-present-tense"
+kind: "layer"
+core: "awa-grammar-present-tense"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वर्तमान काल"
+description: "अवधी में वर्तमान काल। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "वर्तमान काल"
+  slot_name: "पुरुष"
+  slots:
+    "1sg": "मैं"
+    "3sg": "वह"
+  entries:
+    "karab": "करना"
+    "khavab": "खाना"
+    "hob": "होना"
+  notes: "वर्तमान में क्रिया का -त (-ta) वाला रूप 'होना' के साथ आता है: मइँ तोहसे पिरेम करत हउँ (maim̐ tōhsē pirēm karat haum̐) 'मैं तुमसे प्यार करता हूँ', ऊ सेब खात है (ū sēb khāt hai) 'वह सेब खा रहा है'। सिर्फ़ वही पुरुष भरे गए हैं जो मिले। उच्चारण देवनागरी के अक्षर-अक्षर ISO 15919 पाठ हैं (tools/transcribe.py hi), स्रोत के नहीं। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"

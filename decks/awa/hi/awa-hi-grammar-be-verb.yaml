@@ -1,0 +1,21 @@
+schema: 1
+id: "awa-hi-grammar-be-verb"
+kind: "layer"
+core: "awa-grammar-be-verb"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "'होना' क्रिया"
+description: "अवधी में 'होना' क्रिया। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "'होना' क्रिया"
+  slot_name: "रूप"
+  slots:
+    "1sg": "मैं हूँ"
+    "3sg": "वह है"
+    "past-m": "था"
+    "past-f": "थी"
+    "past-pl": "थे"
+  entries:
+    "hob": "होना"
+  notes: "होब (hōb), 'होना', के रूप, जैसे Tatoeba के अवधी वाक्यों में आते हैं: मइँ खुस अहउँ (maim̐ khus ahaum̐) 'मैं ख़ुश हूँ', टाम खुस ह (ṭām khus ha) 'टॉम ख़ुश है', टाम खुस रहा (ṭām khus rahā) 'टॉम ख़ुश था', टाम क एक बिटिया रही (ṭām ka ēk biṭiyā rahī) 'टॉम की एक बेटी थी', कछू सिकारी रहेन (kachū sikārī rahēn) 'कुछ शिकारी थे'। उच्चारण देवनागरी के अक्षर-अक्षर ISO 15919 पाठ हैं (tools/transcribe.py hi), स्रोत के नहीं। अभी तक अवधी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
