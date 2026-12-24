@@ -138,7 +138,10 @@ class PracticeWeekCard extends StatelessWidget {
                               );
                       }(),
                       excludeSemantics: true,
+                      // The day's whole width: the line is placed from it, and
+                      // a stack left to itself is only as wide as its mark.
                       child: SizedBox(
+                        width: double.infinity,
                         height: 32,
                         child: LayoutBuilder(
                           builder: (context, box) => Stack(

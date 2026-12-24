@@ -329,52 +329,52 @@ class LeechCard extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: <Widget>[
-              MergeSemantics(
-                child: AnimatedOpacity(
-                  opacity: status == LeechStatus.active ? 1 : 0.6,
-                  duration: const Duration(milliseconds: 200),
-                  child: Row(
-                    children: <Widget>[
-                      Expanded(
-                        flex: 2,
-                        child: ConstrainedBox(
-                          constraints: const BoxConstraints(minWidth: 64),
-                          child: TargetText(
-                            leech.card.target,
-                            language: entry.language,
-                            fontSize: 26,
-                            textAlign: TextAlign.start,
-                            card: leech.card,
+              // Its words are the card's own label, read with its tap: a
+              // node of their own would leave the card without one.
+              AnimatedOpacity(
+                opacity: status == LeechStatus.active ? 1 : 0.6,
+                duration: const Duration(milliseconds: 200),
+                child: Row(
+                  children: <Widget>[
+                    Expanded(
+                      flex: 2,
+                      child: ConstrainedBox(
+                        constraints: const BoxConstraints(minWidth: 64),
+                        child: TargetText(
+                          leech.card.target,
+                          language: entry.language,
+                          fontSize: 26,
+                          textAlign: TextAlign.start,
+                          card: leech.card,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 16),
+                    Expanded(
+                      flex: 3,
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: <Widget>[
+                          Text(
+                            leech.card.native,
+                            style: theme.textTheme.bodyLarge!.copyWith(
+                              fontSize: 15,
+                              fontWeight: FontWeight.w600,
+                            ),
                           ),
-                        ),
-                      ),
-                      const SizedBox(width: 16),
-                      Expanded(
-                        flex: 3,
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: <Widget>[
-                            Text(
-                              leech.card.native,
-                              style: theme.textTheme.bodyLarge!.copyWith(
-                                fontSize: 15,
-                                fontWeight: FontWeight.w600,
-                              ),
+                          Text(
+                            meta,
+                            style: theme.textTheme.bodySmall!.copyWith(
+                              fontSize: 13,
+                              color: scheme.onSurfaceVariant,
                             ),
-                            Text(
-                              meta,
-                              style: theme.textTheme.bodySmall!.copyWith(
-                                fontSize: 13,
-                                color: scheme.onSurfaceVariant,
-                              ),
-                            ),
-                          ],
-                        ),
+                          ),
+                        ],
                       ),
-                      const SizedBox(width: 12),
-                      lapses,
-                    ],
-                  ),
+                    ),
+                    const SizedBox(width: 12),
+                    lapses,
+                  ],
                 ),
               ),
               const SizedBox(height: 12),
