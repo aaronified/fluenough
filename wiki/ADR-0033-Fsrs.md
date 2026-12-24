@@ -35,7 +35,10 @@ The owner's answers to #245:
   them to 1e-9.
 - **No learning steps, and no fuzzing.** A session asks each item once, so
   every pair is in review from its first answer, and a second answer the
-  same day takes FSRS-6's same-day formula. Without fuzzing, replaying the
+  same day takes FSRS-6's same-day formula. A pair is due from the start of
+  its due day (#2407), and one answered that day before the due hour counts
+  as answered at that hour, so an evening's word reviewed the next morning is
+  a day old, not a same-day repeat. Without fuzzing, replaying the
   log always gives the same dates.
 - **Grades stay 0–5** in the log, and are read as ratings: below 3 Again,
   3 Hard, 4 Good. 5 is Good when an answer was given (typed exactly) and

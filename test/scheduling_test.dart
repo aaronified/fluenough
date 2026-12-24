@@ -225,6 +225,36 @@ void main() {
       expect(longDay.isDue(late.add(const Duration(hours: 2))), isFalse);
     });
 
+    test('a review on its due day, earlier in the day than the last, counts '
+        'the whole interval; a repeat the same day does not', () {
+      final evening = DateTime(2026, 3, 14, 20);
+      for (final (grade, days) in <(int, int)>[(1, 1), (4, 2)]) {
+        final state = Fsrs.next(null, grade, now: evening);
+        expect(state.intervalDays, days);
+        final morning = DateTime(2026, 3, 14 + days, 7);
+        expect(state.isDue(morning), isTrue);
+        final early = Fsrs.next(state, 4, now: morning);
+        final onTime = Fsrs.next(state, 4, now: state.dueAt);
+        expect(early.stability, onTime.stability, reason: 'after $grade');
+        expect(early.recallAtReview, onTime.recallAtReview);
+        expect(early.recallAtReview, greaterThan(0));
+        expect(early.dueAt, morning.add(Duration(days: early.intervalDays)));
+        expect(
+          Fsrs.retrievability(state, morning),
+          Fsrs.retrievability(state, state.dueAt),
+        );
+
+        final sameDay = Fsrs.next(state, 4, now: DateTime(2026, 3, 14, 22));
+        expect(sameDay.recallAtReview, 0);
+        expect(sameDay.stability, lessThan(early.stability));
+      }
+      // The morning after, but not due until the day after that.
+      final good = Fsrs.next(null, 4, now: evening);
+      final ahead = Fsrs.next(good, 4, now: DateTime(2026, 3, 15, 7));
+      expect(ahead.stability, good.stability);
+      expect(ahead.recallAtReview, 0);
+    });
+
     test('a first review is due the next day, in whole days of 24 hours '
         'across daylight saving', () {
       final first = Fsrs.next(null, 1, now: start);

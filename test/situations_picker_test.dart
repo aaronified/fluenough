@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/profile.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/situations.dart';
 import 'package:fluenough/features/situations/fitted_label.dart';
@@ -120,6 +121,8 @@ void main() {
         learningLanguages: const <String>[],
         learningChosen: true,
       ),
+      // A profile with no set of its own learns every language.
+      profiles: const <Profile>[Profile(id: 'default', languages: <String>{})],
     );
     addTearDown(state.dispose);
     await _pumpCard(tester, state: state);

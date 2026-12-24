@@ -168,7 +168,7 @@ void main() {
       log.know('zz-cell-400', 62);
       final done = _evaluate(log, facts)['level-a1']!;
       expect(done.status, AchievementStatus.earned);
-      expect(done.earnedAt, log.day(62));
+      expect(done.earnedAt, log.day(63));
     });
 
     test('a card counts once it has been known: a later lapse never takes '
