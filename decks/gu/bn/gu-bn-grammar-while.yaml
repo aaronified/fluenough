@@ -3,9 +3,15 @@ id: "gu-bn-grammar-while"
 kind: "layer"
 core: "gu-grammar-while"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "করতে করতে: -તાં (-tā̃) দেওয়া রূপ"
+description: "ক্রিয়ার মূলে -તાં (tām̐) বসালে 'করতে করতে' হয়, যেমন ખાતાં (khātām̐), খেতে খেতে। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 table:
   slot_name: "সময়"
+  slots:
+    "while": "সেটা করতে করতে"
 rules:
-
+  "gu-rule-while-doing":
+    name: "করতে করতে"
+    explanation: "ক্রিয়ার মূল নিয়ে તાં (tām̐) জুড়ুন: ખાતાં (khātām̐), খেতে খেতে। সব পুরুষের জন্য একই রূপ, যেমন ચાલતાં (cāltām̐) વાત (vāt) કરવી (karvi), হাঁটতে হাঁটতে কথা বলা।"

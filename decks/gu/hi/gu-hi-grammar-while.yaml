@@ -3,9 +3,15 @@ id: "gu-hi-grammar-while"
 kind: "layer"
 core: "gu-grammar-while"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "करते हुए: -તાં (-tā̃) वाला रूप"
+description: "क्रिया के मूल में -તાં (tām̐) लगाने से 'करते हुए' बनता है, जैसे ખાતાં (khātām̐), खाते हुए। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 table:
   slot_name: "समय"
+  slots:
+    "while": "वह करते हुए"
 rules:
-
+  "gu-rule-while-doing":
+    name: "करते हुए"
+    explanation: "क्रिया का मूल लीजिए और તાં (tām̐) जोड़िए: ખાતાં (khātām̐), खाते हुए। हर पुरुष के लिए यही रूप चलता है, जैसे ચાલતાં (cāltām̐) વાત (vāt) કરવી (karvi), चलते हुए बात करना।"
