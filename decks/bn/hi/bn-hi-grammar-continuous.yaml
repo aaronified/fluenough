@@ -3,9 +3,12 @@ id: "bn-hi-grammar-continuous"
 kind: "layer"
 core: "bn-grammar-continuous"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "जारी वर्तमान"
+description: "मैं कर रहा हूँ, वह जा रही है: अभी क्या हो रहा है।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
+  name: "जारी वर्तमान"
   slot_name: "पुरुष और आदर"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -13,3 +16,4 @@ pattern:
     "jaoa": "जाना"
     "khaoa": "खाना"
     "bola": "कहना"
+  notes: "क्रिया पुरुष और आदर से बदलती है, लिंग या वचन से कभी नहीं: আমি (āmi) और আমরা (āmorā) का रूप एक ही है। प्रत्यय हैं -ছি (-chi), -ছিস (-chis), -ছো (-cho), -ছেন (-chen), -ছে (-che); स्वर पर ख़त्म होने वाले धातु में -চ্ছ- (-cch-) लगता है: যাচ্ছি (jācchi)। করছো (kôrocho) को করছ (kôroch) भी लिखते हैं, और दोनों सही माने जाते हैं।"
