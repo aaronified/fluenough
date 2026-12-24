@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../theme.dart';
+import 'whole_words.dart';
 
 /// One choice in a [Segmented] group.
 class SegmentOption<T> {
@@ -130,10 +131,12 @@ class _Segment<T> extends StatelessWidget {
             end: last ? pill : square,
           );
     final fg = selected ? scheme.onPrimary : scheme.onSurface;
-    final label = Text(
-      option.label,
-      textAlign: TextAlign.center,
-      style: theme.textTheme.labelLarge!.copyWith(color: fg),
+    final label = WholeWords(
+      child: Text(
+        option.label,
+        textAlign: TextAlign.center,
+        style: theme.textTheme.labelLarge!.copyWith(color: fg),
+      ),
     );
 
     final Widget content = option.icon != null
@@ -149,9 +152,12 @@ class _Segment<T> extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: <Widget>[
               if (option.leading != null) ...<Widget>[
-                DefaultTextStyle.merge(
-                  style: TextStyle(color: fg),
-                  child: ExcludeSemantics(child: option.leading!),
+                IconTheme.merge(
+                  data: IconThemeData(color: fg),
+                  child: DefaultTextStyle.merge(
+                    style: TextStyle(color: fg),
+                    child: ExcludeSemantics(child: option.leading!),
+                  ),
                 ),
                 const SizedBox(width: 8),
               ],

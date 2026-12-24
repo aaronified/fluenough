@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../theme.dart';
 import 'system_bar.dart';
+import 'whole_words.dart';
 
 /// The large title at the top of a tab: "Decks", "Progress", "Settings".
 /// 32/40 semibold, 24 from the start edge, marked as a heading.
@@ -28,9 +29,11 @@ class TabHeader extends StatelessWidget {
         Expanded(
           child: Semantics(
             header: true,
-            child: Text(
-              title,
-              style: Theme.of(context).textTheme.headlineLarge,
+            child: WholeWords(
+              child: Text(
+                title,
+                style: Theme.of(context).textTheme.headlineLarge,
+              ),
             ),
           ),
         ),

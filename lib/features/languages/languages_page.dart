@@ -15,6 +15,7 @@ import '../../ui/widgets/faded_row.dart';
 import '../../ui/widgets/hint.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/grouped_list.dart';
+import '../../ui/widgets/whole_words.dart';
 import '../downloads/deck_update_controls.dart';
 import '../downloads/download_text.dart';
 import '../private/private_widgets.dart';
@@ -425,7 +426,11 @@ class _Key extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 4),
-          Text(text, style: theme.textTheme.bodySmall, softWrap: false),
+          Flexible(
+            child: WholeWords(
+              child: Text(text, style: theme.textTheme.bodySmall),
+            ),
+          ),
         ],
       );
     }
@@ -435,23 +440,30 @@ class _Key extends StatelessWidget {
       label: l10n.languagesKeyLabel,
       child: Padding(
         padding: const EdgeInsetsDirectional.only(top: 8),
-        child: FadedScrollRow(
-          gap: 12,
-          children: <Widget>[
-            entry(SkillMark.know, l10n.languagesStateKnow),
-            entry(
-              SkillMark.knowBoth,
-              l10n.languagesKeyBoth,
-              extra: <SkillKind>[SkillKind.write, SkillKind.speak],
-            ),
-            entry(SkillMark.knowCovered, l10n.languagesKeyLevel),
-            entry(
-              SkillMark.learn,
-              l10n.languagesStateLearn,
-              extra: <SkillKind>[SkillKind.read, SkillKind.write],
-            ),
-            entry(SkillMark.leave, l10n.languagesStateLeave),
-          ],
+        // Wrapped: a row that scrolls cut the key off with no sign that there
+        // was more of it (#2466).
+        child: Padding(
+          padding: const EdgeInsetsDirectional.symmetric(horizontal: 16),
+          child: Wrap(
+            spacing: 12,
+            runSpacing: 6,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: <Widget>[
+              entry(SkillMark.know, l10n.languagesStateKnow),
+              entry(
+                SkillMark.knowBoth,
+                l10n.languagesKeyBoth,
+                extra: <SkillKind>[SkillKind.write, SkillKind.speak],
+              ),
+              entry(SkillMark.knowCovered, l10n.languagesKeyLevel),
+              entry(
+                SkillMark.learn,
+                l10n.languagesStateLearn,
+                extra: <SkillKind>[SkillKind.read, SkillKind.write],
+              ),
+              entry(SkillMark.leave, l10n.languagesStateLeave),
+            ],
+          ),
         ),
       ),
     );
@@ -528,11 +540,13 @@ class LanguageSection extends StatelessWidget {
     final theme = Theme.of(context);
     return Padding(
       padding: const EdgeInsetsDirectional.only(top: 12, bottom: 2),
-      child: Text(
-        text,
-        style: theme.textTheme.titleSmall!.copyWith(
-          color: theme.colorScheme.primary,
-          fontWeight: FontWeight.w700,
+      child: WholeWords(
+        child: Text(
+          text,
+          style: theme.textTheme.titleSmall!.copyWith(
+            color: theme.colorScheme.primary,
+            fontWeight: FontWeight.w700,
+          ),
         ),
       ),
     );
@@ -619,10 +633,12 @@ class LanguageRow extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        Text(
-                          view.titleIn(l10n),
-                          style: theme.textTheme.titleMedium!.copyWith(
-                            fontWeight: FontWeight.w600,
+                        WholeWords(
+                          child: Text(
+                            view.titleIn(l10n),
+                            style: theme.textTheme.titleMedium!.copyWith(
+                              fontWeight: FontWeight.w600,
+                            ),
                           ),
                         ),
                         if (dialect != null)

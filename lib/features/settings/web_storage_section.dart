@@ -68,7 +68,7 @@ class _WebStorageSectionState extends State<WebStorageSection> {
                   subtitle: kept
                       ? l10n.webStorageKeptDesc
                       : l10n.webStorageMayClearDesc,
-                  trailing: kept
+                  action: kept
                       ? null
                       : FilledButton.tonal(
                           onPressed: () => _keep(context),
@@ -81,7 +81,7 @@ class _WebStorageSectionState extends State<WebStorageSection> {
                     leading: const Icon(Icons.install_mobile_outlined),
                     title: l10n.webInstallTitlePrompt,
                     subtitle: l10n.webInstallBodyPrompt,
-                    trailing: FilledButton.tonal(
+                    action: FilledButton.tonal(
                       onPressed: install.install,
                       child: Text(l10n.webInstallButton),
                     ),

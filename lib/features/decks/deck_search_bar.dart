@@ -280,6 +280,9 @@ class DeckSearchBar extends StatelessWidget {
                                   hintText: chips.isEmpty && type == null
                                       ? hint
                                       : null,
+                                  // A long hint keeps its last word, the
+                                  // verb in Tamil (#2461).
+                                  hintMaxLines: 2,
                                   border: InputBorder.none,
                                   enabledBorder: InputBorder.none,
                                   focusedBorder: InputBorder.none,

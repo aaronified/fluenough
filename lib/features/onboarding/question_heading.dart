@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../../ui/widgets/whole_words.dart';
+
 /// A question's title and what the answer is for, on the 24 px line. It
 /// scrolls with the answers. The title grows at most one and a half times,
 /// as Android's own scaling does for large type, so the first answers stay
@@ -25,20 +27,24 @@ class QuestionHeading extends StatelessWidget {
           Semantics(
             header: true,
             namesRoute: true,
-            child: Text(
-              title,
-              style: tight
-                  ? theme.textTheme.titleLarge
-                  : theme.textTheme.headlineMedium,
-              textScaler: MediaQuery.textScalerOf(context)
-                  .clamp(maxScaleFactor: 1.5),
+            child: WholeWords(
+              child: Text(
+                title,
+                style: tight
+                    ? theme.textTheme.titleLarge
+                    : theme.textTheme.headlineMedium,
+                textScaler: MediaQuery.textScalerOf(context)
+                    .clamp(maxScaleFactor: 1.5),
+              ),
             ),
           ),
           SizedBox(height: tight ? 4 : 12),
-          Text(
-            body,
-            style: theme.textTheme.bodyLarge!.copyWith(
-              color: theme.colorScheme.onSurfaceVariant,
+          WholeWords(
+            child: Text(
+              body,
+              style: theme.textTheme.bodyLarge!.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+              ),
             ),
           ),
         ],

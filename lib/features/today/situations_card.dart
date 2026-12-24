@@ -12,6 +12,7 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/hint.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/snack.dart';
+import '../../ui/widgets/whole_words.dart';
 import '../downloads/course_download_note.dart';
 import '../situations/fitted_label.dart';
 import '../situations/situation_page.dart';
@@ -83,9 +84,11 @@ class SituationsCard extends StatelessWidget {
               Expanded(
                 child: Semantics(
                   header: true,
-                  child: Text(
-                    l10n.todaySituationsTitle,
-                    style: theme.textTheme.sectionTitle,
+                  child: WholeWords(
+                    child: Text(
+                      l10n.todaySituationsTitle,
+                      style: theme.textTheme.sectionTitle,
+                    ),
                   ),
                 ),
               ),

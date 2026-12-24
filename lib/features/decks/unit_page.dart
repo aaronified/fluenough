@@ -924,6 +924,40 @@ class _RuleCard extends StatelessWidget {
   }
 }
 
+/// A table as wide as its columns need, moved sideways where the page is
+/// narrower, with a bar that says there is more of it (#2466).
+class _WideTable extends StatefulWidget {
+  const _WideTable({required this.child});
+
+  final Widget child;
+
+  @override
+  State<_WideTable> createState() => _WideTableState();
+}
+
+class _WideTableState extends State<_WideTable> {
+  final ScrollController _scroll = ScrollController();
+
+  @override
+  void dispose() {
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => Scrollbar(
+    controller: _scroll,
+    thumbVisibility: true,
+    child: SingleChildScrollView(
+      controller: _scroll,
+      scrollDirection: Axis.horizontal,
+      // Room for the bar under the last row.
+      padding: const EdgeInsets.only(bottom: 12),
+      child: widget.child,
+    ),
+  );
+}
+
 /// A rule's table: a row per word, a column per form, each cell its form
 /// and reading. Scrolls sideways when it is wider than the screen. A
 /// grammar deck's comes from its pattern; a rules deck's from its cells,
@@ -1037,8 +1071,7 @@ class _RuleTable extends StatelessWidget {
       );
     }
 
-    return SingleChildScrollView(
-      scrollDirection: Axis.horizontal,
+    return _WideTable(
       child: Table(
         defaultColumnWidth: const IntrinsicColumnWidth(),
         border: TableBorder(

@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../app/settings.dart';
 import '../core/decks/script_fonts.dart';
 import '../app/skill.dart';
+import 'widgets/whole_words.dart';
 
 /// The family all interface text is drawn in: Roboto, bundled in `pubspec.yaml`
 /// so that no phone can answer the request for it with another font.
@@ -151,6 +152,7 @@ abstract final class AppTheme {
       ),
       filledButtonTheme: FilledButtonThemeData(
         style: ButtonStyle(
+          foregroundBuilder: _wholeWords,
           minimumSize: const WidgetStatePropertyAll(
             Size(64, AppSizes.primaryButton),
           ),
@@ -165,6 +167,7 @@ abstract final class AppTheme {
       ),
       outlinedButtonTheme: OutlinedButtonThemeData(
         style: ButtonStyle(
+          foregroundBuilder: _wholeWords,
           minimumSize: const WidgetStatePropertyAll(
             Size(64, AppSizes.primaryButton),
           ),
@@ -191,6 +194,7 @@ abstract final class AppTheme {
       ),
       textButtonTheme: TextButtonThemeData(
         style: ButtonStyle(
+          foregroundBuilder: _wholeWords,
           minimumSize: const WidgetStatePropertyAll(
             Size(48, AppSizes.compactButton),
           ),
@@ -212,7 +216,18 @@ abstract final class AppTheme {
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(AppRadii.chip),
         ),
-        labelStyle: text.labelLarge!.copyWith(fontWeight: FontWeight.w600),
+        // A chosen chip's label is the colour made for its fill: the text
+        // theme's own is dark on dark in high contrast (#2468).
+        labelStyle: text.labelLarge!.copyWith(
+          fontWeight: FontWeight.w600,
+          color: WidgetStateColor.resolveWith(
+            (states) => states.contains(WidgetState.disabled)
+                ? scheme.onSurface.withValues(alpha: 0.38)
+                : states.contains(WidgetState.selected)
+                ? scheme.onSecondaryContainer
+                : scheme.onSurface,
+          ),
+        ),
         side: WidgetStateBorderSide.resolveWith(
           (states) => states.contains(WidgetState.selected)
               ? BorderSide(color: scheme.secondaryContainer)
@@ -273,6 +288,14 @@ abstract final class AppTheme {
       dividerTheme: DividerThemeData(color: scheme.outlineVariant, space: 1),
     );
   }
+
+  /// A button's label wraps between words, and is drawn smaller where one word
+  /// is wider than the button: it never breaks inside a word (#2461).
+  static Widget _wholeWords(
+    BuildContext context,
+    Set<WidgetState> states,
+    Widget? child,
+  ) => child == null ? const SizedBox.shrink() : WholeWords(child: child);
 
   /// M3's type scale with the design's heavier weights: headings at 600
   /// where M3 has 400, labels at 600 where M3 has 500.

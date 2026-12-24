@@ -858,13 +858,27 @@ languages:
       });
     }
 
-    testWidgets('the Languages rows carry no flag, both pill rows scroll '
-        'edge masked and start at 16, where the rows do', (tester) async {
+    testWidgets('the Languages rows carry no flag, the filters scroll edge '
+        'masked and start at 16, where the rows and the skill key do', (
+      tester,
+    ) async {
       await pumpLanguages(tester, listWith(NativeVerification.full));
       expect(find.byType(VerificationFlagButton), findsNothing);
       expect(find.byType(VerificationFlag), findsNothing);
-      // The skill key and the Learning, Know, Speak chips.
-      expect(find.byType(FadedScrollRow), findsNWidgets(2));
+      // The Learning, Know, Speak chips; the key wraps, all of it on the
+      // screen.
+      expect(find.byType(FadedScrollRow), findsOneWidget);
+      final text = l10nOf(tester);
+      final width =
+          tester.view.physicalSize.width / tester.view.devicePixelRatio;
+      for (final entry in <String>[
+        text.languagesKeyBoth,
+        text.languagesKeyLevel,
+      ]) {
+        final rect = tester.getRect(find.text(entry));
+        expect(rect.left, greaterThanOrEqualTo(16), reason: entry);
+        expect(rect.right, lessThanOrEqualTo(width - 16), reason: entry);
+      }
       final chip = tester.getTopLeft(key('filter-learning')).dx;
       final row = tester.getTopLeft(key('language-es')).dx;
       expect(chip, 16);

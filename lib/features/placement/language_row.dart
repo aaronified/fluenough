@@ -5,6 +5,7 @@ import '../../core/languages/name_search.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/whole_words.dart';
 
 /// A course's stage as the Alpha, Beta or Complete tag says it, with what a
 /// screen reader reads for it; null for no course. A course whose path has no
@@ -51,10 +52,12 @@ class StageTag extends StatelessWidget {
             color: scheme.tertiaryContainer,
             borderRadius: BorderRadius.circular(AppRadii.control),
           ),
-          child: Text(
-            tag.text,
-            style: theme.textTheme.labelLarge!.copyWith(
-              color: scheme.onTertiaryContainer,
+          child: WholeWords(
+            child: Text(
+              tag.text,
+              style: theme.textTheme.labelLarge!.copyWith(
+                color: scheme.onTertiaryContainer,
+              ),
             ),
           ),
         ),
@@ -197,13 +200,15 @@ class LanguageRow extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: <Widget>[
-                        Text.rich(
-                          languageNames(context, language, query: query),
-                          style: needsApp == null
-                              ? theme.textTheme.titleMedium
-                              : theme.textTheme.titleMedium!.copyWith(
-                                  color: scheme.onSurfaceVariant,
-                                ),
+                        WholeWords(
+                          child: Text.rich(
+                            languageNames(context, language, query: query),
+                            style: needsApp == null
+                                ? theme.textTheme.titleMedium
+                                : theme.textTheme.titleMedium!.copyWith(
+                                    color: scheme.onSurfaceVariant,
+                                  ),
+                          ),
                         ),
                         if (needsApp case final version?) ...<Widget>[
                           const SizedBox(height: 4),

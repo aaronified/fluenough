@@ -7,6 +7,7 @@ import '../../l10n/app_localizations.dart';
 import '../language_name.dart';
 import '../theme.dart';
 import 'incoming.dart';
+import 'whole_words.dart';
 
 /// A deck's one character on a rounded `secondaryContainer` tile.
 ///
@@ -182,11 +183,13 @@ class DeckBadge extends StatelessWidget {
       child: Center(
         widthFactor: 1,
         heightFactor: 1,
-        child: Text(
-          text,
-          textAlign: TextAlign.center,
-          style: Theme.of(context).textTheme.labelLarge!
-              .copyWith(color: fg, fontWeight: FontWeight.w700),
+        child: WholeWords(
+          child: Text(
+            text,
+            textAlign: TextAlign.center,
+            style: Theme.of(context).textTheme.labelLarge!
+                .copyWith(color: fg, fontWeight: FontWeight.w700),
+          ),
         ),
       ),
     );
@@ -260,12 +263,19 @@ class DeckTile extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: <Widget>[
-                    Text(entry.deck.name, style: theme.textTheme.titleMedium),
+                    WholeWords(
+                      child: Text(
+                        entry.deck.name,
+                        style: theme.textTheme.titleMedium,
+                      ),
+                    ),
                     const SizedBox(height: 2),
-                    Text(
-                      meta ?? metaFor(l10n, entry),
-                      style: theme.textTheme.bodyMedium!.copyWith(
-                        color: theme.colorScheme.onSurfaceVariant,
+                    WholeWords(
+                      child: Text(
+                        meta ?? metaFor(l10n, entry),
+                        style: theme.textTheme.bodyMedium!.copyWith(
+                          color: theme.colorScheme.onSurfaceVariant,
+                        ),
                       ),
                     ),
                     if (incoming) ...<Widget>[const SizedBox(height: 8), badge],

@@ -7,6 +7,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/whole_words.dart';
 
 /// One language in the language picker (#211, the approved mockup
 /// `docs/mockups/language-picker.html`): its icon and names, how much of
@@ -139,10 +140,12 @@ class _Summary extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[
                   const SizedBox(height: 4),
-                  Text.rich(
-                    _names(context, l10n, language, card.query),
-                    style: theme.textTheme.titleMedium!.copyWith(
-                      fontWeight: FontWeight.w600,
+                  WholeWords(
+                    child: Text.rich(
+                      _names(context, l10n, language, card.query),
+                      style: theme.textTheme.titleMedium!.copyWith(
+                        fontWeight: FontWeight.w600,
+                      ),
                     ),
                   ),
                   if (script.isNotEmpty) Text(script, style: small),

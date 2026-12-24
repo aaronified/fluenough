@@ -27,6 +27,7 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/hint.dart';
 import '../../ui/widgets/snack.dart';
+import '../../ui/widgets/whole_words.dart';
 import '../downloads/download_text.dart';
 import '../fonts/font_check_sheet.dart';
 import '../placement/course_line.dart';
@@ -662,10 +663,12 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
           child: Row(
             children: <Widget>[
               Expanded(
-                child: Text(
-                  _title,
-                  style: theme.textTheme.titleLarge!.copyWith(
-                    fontWeight: FontWeight.w700,
+                child: WholeWords(
+                  child: Text(
+                    _title,
+                    style: theme.textTheme.titleLarge!.copyWith(
+                      fontWeight: FontWeight.w700,
+                    ),
                   ),
                 ),
               ),
