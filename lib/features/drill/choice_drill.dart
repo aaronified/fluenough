@@ -126,7 +126,9 @@ class ChoiceDrill extends StatelessWidget {
                             : _OptionWord(
                                 card: option,
                                 language: language,
-                                readingFirst: !session.expectsScript,
+                                readingFirst:
+                                    !session.expectsScript &&
+                                    !session.hidesReading(option),
                                 style: style,
                               ),
                       ),
@@ -217,10 +219,13 @@ class ChoiceDrill extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    // A letter's sound is its meaning: how it is read and its voice wait for
+    // the answer (#2392).
+    final hidden = session.hidesReading(card);
     final lines = readingLines(
       context,
-      reading: card.reading,
-      ipa: card.ipa,
+      reading: hidden ? null : card.reading,
+      ipa: hidden ? null : card.ipa,
       target: card.target,
     );
     final reading = lines.reading;
@@ -262,7 +267,7 @@ class ChoiceDrill extends StatelessWidget {
       // How it is said: the word is shown, so this gives nothing away.
       if (lines.ipa case final ipa?) IpaWithInfo(ipa, card: card, fontSize: 16),
       // From the start: the word is shown anyway.
-      ?_speaker(),
+      if (!hidden) ?_speaker(),
       // The word is on the card already: what its lesson showed under it.
       if (answered)
         TaughtDetails(
@@ -309,7 +314,7 @@ class ChoiceDrill extends StatelessWidget {
       ),
       if (card.hasPicture) CardPicture(card, size: 88),
       Text(
-        card.promptFor(session.item.mode),
+        session.ask.promptOf(card, session.item.mode),
         textAlign: TextAlign.center,
         style: theme.textTheme.displaySmall!.copyWith(
           fontWeight: FontWeight.w600,

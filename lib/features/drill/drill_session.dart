@@ -165,6 +165,7 @@ class TypedAnswer {
     required this.grade,
     this.contrast,
     this.heardCard,
+    this.marksOff,
   });
 
   /// What the learner typed; empty after "Don't know".
@@ -183,6 +184,10 @@ class TypedAnswer {
 
   /// The card whose target is the word heard instead, to say what it means.
   final Card? heardCard;
+
+  /// For an answer in Latin letters that is the reading but for its vowel
+  /// lengths or its tones (#2393): which of them. Null otherwise.
+  final MarksOff? marksOff;
 
   bool get gaveUp => graded == null;
 
@@ -563,13 +568,41 @@ class DrillSession extends ChangeNotifier {
     final language = deck.language;
     return _spellings.putIfAbsent(
       language.code,
-      () => RomanisedSpelling(_state.romanisationFor(language)),
+      () => RomanisedSpelling(
+        _state.romanisationFor(language),
+        language: language.code,
+      ),
     );
   }
 
-  /// [reading] as a learner types it, without ISO 15919's marks (ADR-0025):
-  /// what the Latin-letters hint shows.
-  String asTyped(String reading) => _spelling.asTyped(reading);
+  /// Whether the current card's deck teaches vowel length or tone, where a
+  /// Latin-letter answer must show them (#2393): the sound differences and
+  /// the tones units, by their theme or the id every course gives them.
+  bool get requiresMarks =>
+      _markThemes.contains(deck.deck.theme) ||
+      _markThemes.any((theme) => deck.id.endsWith('-$theme'));
+
+  static const Set<String> _markThemes = <String>{'sound-differences', 'tones'};
+
+  /// A reading from another card of the deck, as it is typed, to show what
+  /// typing in Latin letters looks like (#2396). Never one that would be
+  /// taken for this card's answer, nor one a letter away from it; null where
+  /// the deck has no other. Where the marks are asked for, it shows them, and
+  /// how a plain keyboard types them.
+  String? get exampleReading {
+    final card = item.card;
+    for (final other in deck.cards) {
+      final reading = other.reading;
+      if (other.id == card.id || reading == null || reading.trim().isEmpty) {
+        continue;
+      }
+      if (_spelling.isNear(reading, card.readings)) continue;
+      return requiresMarks
+          ? _spelling.markedExample(reading)
+          : _spelling.asTyped(reading);
+    }
+    return null;
+  }
 
   /// Whether the current card's language is learned with its alphabet.
   bool get learnsAlphabet => _state.settings.learnsAlphabet(deck.language.code);
@@ -653,6 +686,7 @@ class DrillSession extends ChangeNotifier {
     if (mode == inputMode || _phase != DrillPhase.prompt) return;
     if (!_state.features.isAvailable(Feature.translitInput)) return;
     _chosenMode = mode;
+    _askedForScript = false;
     // Words to put in order come in the other letters.
     _tiles = null;
     _placed.clear();
@@ -717,6 +751,11 @@ class DrillSession extends ChangeNotifier {
     if (_phase != DrillPhase.prompt || typed.trim().isEmpty) return;
     if (item.mode == DrillMode.recognition || question != null) return;
     if (ask != Ask.own) return;
+    if (_wrongLetters(typed)) {
+      _askedForScript = true;
+      notifyListeners();
+      return;
+    }
     final accepted = _writtenAnswers;
     final grader = typesDigits
         ? const AnswerGrader(typoDistance: 0, longTypoDistance: 0)
@@ -737,11 +776,27 @@ class DrillSession extends ChangeNotifier {
     // In Latin letters, the reading in the language's scheme (#47). The
     // script is still accepted, and counts in full.
     var romanised = false;
+    MarksOff? marksOff;
     if (transliterating && graded.outcome != AnswerOutcome.exact) {
       final roman = _spelling.grade(typed, item.card.readings);
       if (roman.outcome.index < graded.outcome.index) {
         graded = roman;
         romanised = true;
+        if (roman.outcome == AnswerOutcome.exact) {
+          marksOff = _spelling.marksOff(typed, item.card.readings);
+        }
+      }
+    }
+    // The length or the tone is what these units teach (#2393).
+    if (marksOff != null && requiresMarks) {
+      graded = const GradedAnswer(AnswerOutcome.wrong, matched: null);
+    } else if (graded.outcome == AnswerOutcome.closeTypo ||
+        graded.outcome == AnswerOutcome.wrong) {
+      // Another word of the same meaning answers the prompt too (#2391).
+      final other = _gradeSameMeaning(typed, grader);
+      if (other != null) {
+        graded = other.graded;
+        romanised = other.romanised;
       }
     }
     // A near miss that is word for word another card's answer is that
@@ -755,11 +810,77 @@ class DrillSession extends ChangeNotifier {
         : romanised && graded.outcome.isCorrect && expectsScript
         ? romanisedGrade
         : graded.outcome.toGrade();
-    _answer = TypedAnswer(typed: typed, graded: graded, grade: grade);
+    _answer = TypedAnswer(
+      typed: typed,
+      graded: graded,
+      grade: grade,
+      marksOff: marksOff,
+    );
     _typedRomanised = romanised;
     if (grade != null) _record(grade, answerGiven: typed);
     _phase = DrillPhase.feedback;
     notifyListeners();
+  }
+
+  /// Whether [typed] is in Latin letters where the answer is asked in
+  /// another script (#2395): not a mistake about the word, so not graded.
+  bool _wrongLetters(String typed) =>
+      !transliterating &&
+      !hearsMeaning &&
+      !typesDigits &&
+      deck.language.needsReading &&
+      _latinLetter.hasMatch(typed) &&
+      !_otherLetter.hasMatch(typed) &&
+      !_writtenAnswers.any(_latinLetter.hasMatch);
+
+  bool _askedForScript = false;
+
+  /// Whether the learner has just typed the current answer in Latin letters
+  /// where its script is wanted, and is asked to type it again.
+  bool get asksForScript => _askedForScript && _phase == DrillPhase.prompt;
+
+  /// [typed] as the word of another card that means what the current card's
+  /// prompt says ([AppState.sameMeaningAs]), or null. Only where the meaning
+  /// is what is shown: a word heard is one word.
+  ({GradedAnswer graded, bool romanised})? _gradeSameMeaning(
+    String typed,
+    AnswerGrader grader,
+  ) {
+    if (item.mode != DrillMode.production && item.mode != DrillMode.grammar) {
+      return null;
+    }
+    bool right(GradedAnswer g) =>
+        g.outcome == AnswerOutcome.exact ||
+        g.outcome == AnswerOutcome.closeDiacritics;
+    // Right, with the card's own answer shown and the other named.
+    GradedAnswer named(GradedAnswer g) => g.outcome == AnswerOutcome.exact
+        ? GradedAnswer(
+            AnswerOutcome.exact,
+            matched: writtenTarget,
+            viaSynonym: true,
+            synonym: g.matched,
+          )
+        : g;
+    for (final other in _state.sameMeaningAs(item.card)) {
+      final answers = <String>[
+        other.targetIn(inputScript, firstScript: deck.language.script) ??
+            other.target,
+        ...other.acceptedAnswers(item.mode),
+      ];
+      final written = grader.grade(
+        typed,
+        answers.first,
+        alternates: answers.sublist(1),
+      );
+      if (right(written)) return (graded: named(written), romanised: false);
+      if (transliterating) {
+        final roman = _spelling.grade(typed, other.readings);
+        if (roman.outcome == AnswerOutcome.exact) {
+          return (graded: named(roman), romanised: true);
+        }
+      }
+    }
+    return null;
   }
 
   /// Whether [typed] is exactly what another card of this deck accepts in
@@ -1582,8 +1703,12 @@ class DrillSession extends ChangeNotifier {
     );
     final shown = <String>{ask.optionOf(card)};
     final picked = <Card>[card];
+    // Two options of one meaning would both be right (#2391).
+    final same = SameMeaning(card);
     final partner = ask == Ask.hearMeaning ? _state.pairOf(card) : null;
-    if (partner != null && shown.add(ask.optionOf(partner))) {
+    if (partner != null &&
+        !same.overlaps(partner) &&
+        shown.add(ask.optionOf(partner))) {
       picked.add(partner);
     }
     final curated = <Card>[
@@ -1592,6 +1717,7 @@ class DrillSession extends ChangeNotifier {
     ]..shuffle(_random);
     for (final other in <Card>[...curated, ...pool]) {
       if (picked.length == optionCount) break;
+      if (same.overlaps(other)) continue;
       if (shown.add(ask.optionOf(other))) picked.add(other);
     }
     return picked..shuffle(_random);
@@ -1635,6 +1761,15 @@ class DrillSession extends ChangeNotifier {
   /// Whether [entry] of the current match is matched.
   bool isMatched(SessionItem entry) => _matched.contains(entry.card.id);
 
+  /// Whether how [card] is read is kept from the learner now: a letter's or
+  /// a digit's reading is what a question about it asks, so it shows only
+  /// once the question is answered or, in a match, the letter is matched
+  /// (#2392).
+  bool hidesReading(Card card) =>
+      card.isLetterOrDigit &&
+      _phase == DrillPhase.prompt &&
+      !_matched.contains(card.id);
+
   /// Whether [entry]'s target was matched with a wrong meaning before.
   bool wasMissed(SessionItem entry) => _missed.contains(entry.card.id);
 
@@ -1671,12 +1806,15 @@ class DrillSession extends ChangeNotifier {
   }
 
   /// Whether the current card's words are put in order in Latin letters:
-  /// while [transliterating], when its reading has as many words as it.
-  bool get rearrangesReading {
+  /// while [transliterating], when they can be ([canRearrangeReading]).
+  bool get rearrangesReading => transliterating && canRearrangeReading;
+
+  /// Whether the current card's reading has words to put in order: two or
+  /// more, whether or not they are as many as its script's (#2397), since
+  /// 听不懂 is one word and its pinyin three.
+  bool get canRearrangeReading {
     final reading = item.card.reading;
-    return transliterating &&
-        reading != null &&
-        wordsOf(reading).length == item.card.wordCount;
+    return canTransliterate && reading != null && wordsOf(reading).length >= 2;
   }
 
   List<String> get _words => rearrangesReading
@@ -1923,6 +2061,12 @@ class DrillSession extends ChangeNotifier {
     r'[A-Za-z\u00C0-\u024F\u1E00-\u1EFF]',
   );
 
+  /// A letter of any other script.
+  static final RegExp _otherLetter = RegExp(
+    r'(?![A-Za-z\u00C0-\u024F\u1E00-\u1EFF])\p{L}',
+    unicode: true,
+  );
+
   /// The script [entry] was shown in, or its answer [typed] or put in
   /// order in, for the script skills (#653): one the learner learns, in
   /// which the language needs a reading. Null for an answer typed, or put
@@ -2096,6 +2240,7 @@ class DrillSession extends ChangeNotifier {
     _index = next;
     _phase = DrillPhase.prompt;
     _answer = null;
+    _askedForScript = false;
     _typedRomanised = false;
     _choice = null;
     _choiceOrder = null;

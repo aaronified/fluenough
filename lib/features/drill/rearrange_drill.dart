@@ -95,8 +95,15 @@ class RearrangeDrill extends StatelessWidget {
         ...answeredSetList(context, session, answered: answer != null),
       ],
       belowCard: <Widget>[
-        if (answer == null && session.canTransliterate)
-          InputModeChoice(session: session, onChanged: () {}),
+        // Latin letters are offered only where the tiles can be in them.
+        if (answer == null &&
+            (session.canRearrangeReading ||
+                session.canTransliterate && session.writeScripts.length > 1))
+          InputModeChoice(
+            session: session,
+            latin: session.canRearrangeReading,
+            onChanged: () {},
+          ),
         ...rearrangeBoard(
           context,
           tiles: tiles,

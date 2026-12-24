@@ -187,8 +187,9 @@ void main() {
     );
     final l10n = l10nOf(tester);
     expect(
-      quotedIn(tester, find.text(l10n.feedbackAnswer('el niño'))),
-      <String, String>{'el niño': 'es'},
+      quotedIn(tester, find.textContaining(l10n.feedbackAnswer('el niño'))),
+      // What was typed is under the answer.
+      <String, String>{'el niño': 'es', 'la mesa': 'es'},
     );
 
     await pumpScreen(
@@ -232,7 +233,7 @@ void main() {
     await tester.tap(find.text(l10n.drillCheck));
     await tester.pumpAndSettle();
     expect(
-      quotedIn(tester, find.text(l10n.feedbackAnswer(card.native))),
+      quotedIn(tester, find.textContaining(l10n.feedbackAnswer(card.native))),
       isEmpty,
     );
     semantics.dispose();

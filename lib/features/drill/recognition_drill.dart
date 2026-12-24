@@ -52,10 +52,11 @@ class RecognitionDrill extends StatelessWidget {
     final card = session.item.card;
     final language = session.deck.language;
     final revealed = session.phase == DrillPhase.revealed;
+    final hidden = session.hidesReading(card);
     final lines = readingLines(
       context,
-      reading: card.reading,
-      ipa: card.ipa,
+      reading: hidden ? null : card.reading,
+      ipa: hidden ? null : card.ipa,
       target: card.target,
       showReading: session.readsFirst || settings.showRomanisation,
     );
@@ -114,7 +115,7 @@ class RecognitionDrill extends StatelessWidget {
           IpaWithInfo(ipa, card: card, fontSize: 16),
         // From the start: hearing the word gives nothing away. Keyed, so
         // that showing the answer does not play it again.
-        if (session.canPlay)
+        if (session.canPlay && !hidden)
           Speaker(
             key: const ValueKey<String>('speaker'),
             onPlay: session.play,

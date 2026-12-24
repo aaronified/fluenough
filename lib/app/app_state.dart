@@ -4381,7 +4381,14 @@ class AppState extends ChangeNotifier {
   List<Card> _choicePool(Card card, Ask ask) {
     final entry = deckOf(card);
     if (entry == null) return const <Card>[];
-    if (ask.choosesAmongForms) return formChoices(card, ask, entry.cards);
+    // Never a second right answer: another card of the same meaning (#2391).
+    final same = SameMeaning(card);
+    if (ask.choosesAmongForms) {
+      return <Card>[
+        for (final c in formChoices(card, ask, entry.cards))
+          if (!same.overlaps(c)) c,
+      ];
+    }
     final right = ask.optionOf(card);
     final cell = card.isGrammarCell;
     bool alike(Card c) =>
@@ -4389,7 +4396,8 @@ class AppState extends ChangeNotifier {
         c is! QuestionCard &&
         !c.practiceOnly &&
         c.isGrammarCell == cell &&
-        ask.optionOf(c) != right;
+        ask.optionOf(c) != right &&
+        !same.overlaps(c);
     final own = entry.cards.where(alike).toList();
     if (own.map(ask.optionOf).toSet().length >= 3) return own;
     return <Card>[
@@ -4400,6 +4408,28 @@ class AppState extends ChangeNotifier {
             other.deck.native.code == entry.deck.native.code)
           ...other.cards.where(alike),
     ];
+  }
+
+  /// The other cards of [card]'s course whose word answers [card]'s meaning as
+  /// well as its own does (#2391): cuántas for "how many".
+  Iterable<Card> sameMeaningAs(Card card) sync* {
+    final entry = deckOf(card);
+    if (entry == null) return;
+    final same = SameMeaning(card);
+    for (final other in decksOf(entry.language.code)) {
+      if (other.language.code != entry.language.code ||
+          other.deck.native.code != entry.deck.native.code) {
+        continue;
+      }
+      for (final c in other.cards) {
+        if (c.id != card.id &&
+            c is! QuestionCard &&
+            !c.practiceOnly &&
+            same.answeredBy(c)) {
+          yield c;
+        }
+      }
+    }
   }
 
   /// [card]'s minimal-pair partner (ADR-0034), as a deck of its language and

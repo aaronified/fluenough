@@ -109,6 +109,12 @@ enum Ask {
       ? card.native
       : card.target;
 
+  /// What a question of this kind about [card] in [mode] shows: the meaning
+  /// where its word is chosen, whichever skill it counts for, since a word
+  /// shown as the prompt would be its own answer; else [Card.promptFor].
+  String promptOf(Card card, DrillMode mode) =>
+      this == chooseWord ? card.native : card.promptFor(mode);
+
   /// The grade a right answer to this kind of question records in [mode]
   /// (ADR-0034, DECK-FORMAT.md, Rules decks): Good (4) for a meaning seen and
   /// chosen, in Recognition or of a rule's form, since choosing what a seen

@@ -207,8 +207,10 @@ class _MatchDrillState extends State<MatchDrill> {
       showReading: !_session.expectsScript,
     );
     // A drill that asks for the script shows no reading, nor the IPA in its
-    // place.
-    final reading = _session.expectsScript ? null : lines.reading;
+    // place; nor does a letter, until it is matched.
+    final reading = _session.expectsScript || _session.hidesReading(entry.card)
+        ? null
+        : lines.reading;
     final showReading = reading != null;
     Widget face(Color color) => Column(
       mainAxisSize: MainAxisSize.min,
