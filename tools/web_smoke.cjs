@@ -7,7 +7,8 @@
  * Serves the build under the base path it was built for, opens it as a new
  * visitor and walks: the first frame and title, the first-launch pages
  * (the sound check names the browser, not "your phone"), a language to
- * learn, then the four tabs (Today, Decks, Progress, Settings, which draws
+ * learn, the offer to find its level (answered "Start at the beginning"),
+ * then the four tabs (Today, Decks, Progress, Settings, which draws
  * no Reminders or Updates row in a browser), and a reload, which opens the
  * app on Today because progress and settings are kept in the browser. The
  * page must raise no uncaught error and log no console error, and the
@@ -255,8 +256,17 @@ async function main() {
       await press('Continue');
     });
 
+    await step('the offer to find the level, answered "Start at the beginning"', async () => {
+      // Bengali has levels to find, so the offer always comes before the app,
+      // once its first decks are downloaded from GitHub.
+      await waitFor('Start at the beginning', 'the Find my level offer', 150000);
+      if (!(await has('Find my level'))) throw new Error('the offer has no "Find my level"');
+      await shot('find-level-offer');
+      await press('Start at the beginning', ['button']);
+    });
+
     await step('Today, Decks, Progress and Settings are reachable', async () => {
-      // The first decks are downloaded from GitHub first.
+      // The catalogue may still be reading the decks.
       await waitForToday('the tab bar', 150000);
       await page.waitForTimeout(1000);
       const tabs = [
