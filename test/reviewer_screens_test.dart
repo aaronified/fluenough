@@ -310,6 +310,22 @@ void main() {
       expect(find.text(l10nOf(tester).reviewCardOf(2, 2)), findsOneWidget);
     });
 
+    testWidgets('the Reviewing page offers the session once a language is '
+        'chosen', (tester) async {
+      _narrow(tester);
+      final state = await _reviewer();
+      state.settings.reviewLanguages = const <String>{};
+      await pumpScreen(tester, const ReviewQueuePage(), state: state);
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.reviewWaitingNoLanguages), findsOneWidget);
+      expect(find.byKey(ReviewQueuePage.resumeKey), findsNothing);
+
+      state.settings.reviewLanguages = const <String>{'te'};
+      await tester.pumpAndSettle();
+      expect(find.text(l10n.reviewQueueEmpty), findsNothing);
+      expect(find.byKey(ReviewQueuePage.resumeKey), findsOneWidget);
+    });
+
     testWidgets('the Reviewing page: a unit line and one button, and the '
         'flagged tab with its Review all', (tester) async {
       _narrow(tester);

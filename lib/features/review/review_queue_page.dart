@@ -129,6 +129,7 @@ class _SessionTabState extends State<_SessionTab> {
   Object? _memoReviews;
   Object? _memoDecks;
   String? _memoRuns;
+  String? _memoPairs;
   String? _memoCourse;
   List<ReviewSource> _sources = const <ReviewSource>[];
   ReviewSource? _source;
@@ -149,15 +150,19 @@ class _SessionTabState extends State<_SessionTab> {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final reviewing = state.reviewing;
+    final pairs = reviewPairsOf(state);
+    final pairKeys = (<String>[for (final p in pairs) p.key]..sort()).join(' ');
     // The sources and the session line are worked out again only when what
     // they read changes, not on every settings change.
     if (!identical(_memoReviews, reviewing.reviews) ||
         !identical(_memoDecks, state.decks) ||
         _memoRuns != state.settings.reviewRun ||
+        _memoPairs != pairKeys ||
         _memoCourse != _course) {
       _memoReviews = reviewing.reviews;
       _memoDecks = state.decks;
       _memoRuns = state.settings.reviewRun;
+      _memoPairs = pairKeys;
       _memoCourse = _course;
       _sources = reviewSourcesOf(state);
       if (_sources.isNotEmpty) {
@@ -189,7 +194,7 @@ class _SessionTabState extends State<_SessionTab> {
           ),
         );
       }
-      if (reviewPairsOf(state).isEmpty) return const NoReviewLanguages();
+      if (pairs.isEmpty) return const NoReviewLanguages();
       return EmptyState(
         icon: Icons.style_outlined,
         title: l10n.reviewQueueEmpty,
