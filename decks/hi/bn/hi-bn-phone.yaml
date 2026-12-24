@@ -1,0 +1,37 @@
+schema: 1
+id: "hi-bn-phone"
+kind: "layer"
+core: "hi-phone"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "hi-1845":
+    examples:
+      "मैसेज पढ़ो।": { "native": "মেসেজটা পড়ো।" }
+  "hi-1850":
+    examples:
+      "नई ऐप डाउनलोड करो।":
+        native: "একটা নতুন অ্যাপ ডাউনলোড করো।"
+        bases: { "डाउनलोड": "ডাউনলোড" }
+  "hi-1853":
+    examples:
+      "ईमेल भेजो।": { "native": "ইমেল পাঠাও।" }
+  "hi-1854":
+    examples:
+      "पासवर्ड मत भूलो।":
+        bases: { "मत": "কোরো না; না" }
+      "पासवर्ड किसी को मत बताओ।":
+        bases: { "मत": "কোরো না; না" }
+  "hi-1865":
+    examples:
+      "कंप्यूटर चालू है।": { "native": "কম্পিউটারটা চালু আছে।" }
+  "hi-1873":
+    examples:
+      "फ़ाइल भेजो।": { "native": "ফাইলটা পাঠাও।" }
+  "hi-1878":
+    examples:
+      "फोन बज रहा है।":
+        bases: { "बज": "বাজা" }
+      "घंटी बजती है।":
+        bases: { "बजती": "বাজা" }

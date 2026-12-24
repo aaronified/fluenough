@@ -1,0 +1,23 @@
+schema: 1
+id: "hi-bn-weather"
+kind: "layer"
+core: "hi-weather"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "hi-1283":
+    examples:
+      "बसंत में फूल खिलते हैं।":
+        bases: { "खिलते": "ফোটা" }
+  "hi-1293":
+    native: "কড়কড় করা; গর্জানো"
+    examples:
+      "बादल कड़कते हैं।":
+        bases: { "कड़कते": "কড়কড় করা; গর্জানো" }
+      "बिजली कड़की।":
+        native: "বাজ পড়ার শব্দ হলো।"
+        bases: { "कड़की": "কড়কড় করা; গর্জানো" }
+  "hi-1295":
+    examples:
+      "आज उमस है।": { "native": "আজ ভ্যাপসা গরম।" }
