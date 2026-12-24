@@ -3,9 +3,12 @@ id: "kn-bn-grammar-relative"
 kind: "layer"
 core: "kn-grammar-relative"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "'যে এসেছে'-র রূপ"
+description: "কোনও মানুষ বা জিনিসকে তার কাজ দিয়ে বোঝানো: যে এসেছে, যে আসবে, যে আসেনি। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "বিশেষণের মতো ক্রিয়ারূপ"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -18,3 +21,4 @@ pattern:
     "bare": "লেখা"
     "oodu": "পড়া"
     "kodu": "দেওয়া"
+  notes: "এই রূপ বিশেষ্যের আগে বসে তার বর্ণনা দেয়: ಬಂದ (banda) মানে 'যে এসেছে', ಬರುವ (baruva) মানে 'যে আসে বা আসবে', আর ಬರದ (barada) মানে 'যে আসেনি'। 'যে (ছেলে) এসেছে' হল ಬಂದವನು (bandavanu), আর মেয়ে হলে ಬಂದವಳು (bandavaḷu)।"

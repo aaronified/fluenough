@@ -3,9 +3,12 @@ id: "kn-bn-grammar-conjunctive"
 kind: "layer"
 core: "kn-grammar-conjunctive"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "'করে'-র রূপ: একটা কাজ, তারপর আরেকটা"
+description: "-i বা -u বিভক্তি দিয়ে দুটো কাজ জোড়া (বাংলার 'করে'), আর 'করার পরে'। এক বাক্যে পরপর কাজ বোঝাতে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "অসমাপিকা রূপ"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -18,3 +21,4 @@ pattern:
     "bare": "লেখা"
     "oodu": "পড়া"
     "kodu": "দেওয়া"
+  notes: "এই রূপ একটা কাজকে পরেরটার সঙ্গে জোড়ে, যেমন ಮಾಡಿ ಹೋಗು (māḍi hōgu), করে যাও। মূলের সঙ্গে -i বা -u জোড়ে, আর অনিয়মিত ক্রিয়া বদলে যায়: ಬಾ (bā) থেকে ಬಂದು (bandu), ಕೊಡು (koḍu) থেকে ಕೊಟ್ಟು (koṭṭu)। 'করার পরে' বলতে অতীতের রূপ আর ಮೇಲೆ (mēle), যেমন ಓದಿದ ಮೇಲೆ (ōdida mēle), পড়ার পরে।"
