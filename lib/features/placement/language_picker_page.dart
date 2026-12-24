@@ -1067,13 +1067,19 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     );
     final query = _search.text;
     final searching = query.trim().isNotEmpty;
+    final aliases = <String, List<String>>{
+      for (final l in _spokenList) l.code: l.aliases,
+    };
     String shownName(CatalogLanguage l) => l10n.languageNameOf(l.code, l.name);
     final shown = <CatalogLanguage>[
       for (final language in all)
         if (LanguageSearch.matches(
           language,
           query,
-          shownName: shownName(language),
+          names: <String>[
+            ...languageNamesEverywhere(language.code, language.name),
+            ...?aliases[language.code],
+          ],
         ))
           language,
     ];

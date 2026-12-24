@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../core/decks/language_catalog.dart';
+import '../../core/languages/name_search.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
@@ -69,7 +70,7 @@ TextSpan languageNames(
   final l10n = AppLocalizations.of(context)!;
   final scheme = Theme.of(context).colorScheme;
   List<TextSpan> marked(String text, {Locale? locale}) {
-    final match = LanguageSearch.find(text, query);
+    final match = NameSearch.find(text, query);
     if (match == null) return <TextSpan>[TextSpan(text: text, locale: locale)];
     return <TextSpan>[
       TextSpan(text: text.substring(0, match.start), locale: locale),

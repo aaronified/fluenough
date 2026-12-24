@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
 import '../data/course_path.dart' show Milestone;
-import '../grading/diacritics.dart';
+import '../languages/name_search.dart';
 import 'deck_index.dart';
 import 'notation.dart';
 
@@ -421,59 +421,24 @@ class CatalogLanguage {
   );
 }
 
-/// A match of a search in a name: where it starts and ends.
-typedef NameMatch = ({int start, int end});
-
 /// Searching the languages: by the name shown, English name, own name and
-/// code, ignoring case and accents. "espanol" finds Español, "hi" Hindi and
+/// code, as [NameSearch] reads them. "espanol" finds Español, "hi" Hindi and
 /// Marathi.
 abstract final class LanguageSearch {
-  /// Whether [language] matches [query], [shownName] being its name in the
-  /// interface language. An empty query matches all.
+  /// Whether [language] matches [query], [names] being its other names: those
+  /// in the interface languages, and its aliases. An empty query matches all.
   static bool matches(
     CatalogLanguage language,
     String query, {
-    String? shownName,
-  }) {
-    final q = _fold(query.trim()).text;
-    if (q.isEmpty) return true;
-    return (shownName != null && _fold(shownName).text.contains(q)) ||
-        _fold(language.name).text.contains(q) ||
-        (language.ownName != null &&
-            _fold(language.ownName!).text.contains(q)) ||
-        _fold(language.code).text.contains(q);
-  }
-
-  /// Where [query] is found in [name], in [name]'s own positions, to mark
-  /// it; null when it is not, or the query is empty.
-  static NameMatch? find(String name, String query) {
-    final q = _fold(query.trim()).text;
-    if (q.isEmpty) return null;
-    final folded = _fold(name);
-    final at = folded.text.indexOf(q);
-    if (at < 0) return null;
-    return (start: folded.from[at], end: folded.to[at + q.length - 1]);
-  }
-
-  /// [text] lower-cased and folded, and for each of its code units, where
-  /// in [text] the character it came from starts and ends.
-  static ({String text, List<int> from, List<int> to}) _fold(String text) {
-    final out = StringBuffer();
-    final from = <int>[];
-    final to = <int>[];
-    var i = 0;
-    for (final rune in text.runes) {
-      final char = String.fromCharCode(rune);
-      final folded = foldCharacter(char.toLowerCase());
-      for (var k = 0; k < folded.length; k++) {
-        from.add(i);
-        to.add(i + char.length);
-      }
-      out.write(folded);
-      i += char.length;
-    }
-    return (text: out.toString(), from: from, to: to);
-  }
+    Iterable<String> names = const <String>[],
+  }) =>
+      query.trim().isEmpty ||
+      NameSearch.matches(query, <String?>[
+        language.name,
+        language.ownName,
+        language.code,
+        ...names,
+      ]);
 }
 
 /// How a list of languages names each, to sort by: the name the learner

@@ -1,5 +1,13 @@
 import '../l10n/app_localizations.dart';
 
+/// The names of the language [code], whose English name is [name], in every
+/// interface language, for a search: whoever uses the app in one may type a
+/// name in another (#2452).
+Iterable<String> languageNamesEverywhere(String code, String name) =>
+    AppLocalizations.supportedLocales
+        .map((locale) => lookupAppLocalizations(locale))
+        .map((l10n) => l10n.languageNameOf(code, name));
+
 /// A language or dialect named in the interface language.
 ///
 /// The data (`assets/languages.yaml`, the decks, the dictionaries) names each

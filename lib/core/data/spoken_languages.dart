@@ -1,6 +1,7 @@
 import 'package:yaml/yaml.dart';
 
 import '../decks/notation.dart';
+import '../languages/name_search.dart';
 
 /// Where the languages a learner can name are listed.
 const String spokenLanguagesAsset = 'assets/languages.yaml';
@@ -213,16 +214,11 @@ class SpokenLanguage {
   /// Hindustani (#623).
   final List<String> aliases;
 
-  /// Whether [query] is in its English name, its own name, an alias or
-  /// [shownName] (its name in the interface language), ignoring case.
-  bool matches(String query, {String? shownName}) {
-    final q = query.trim().toLowerCase();
-    return q.isNotEmpty &&
-        (name.toLowerCase().contains(q) ||
-            (shownName != null && shownName.toLowerCase().contains(q)) ||
-            ownName.toLowerCase().contains(q) ||
-            aliases.any((a) => a.toLowerCase().contains(q)));
-  }
+  /// Whether [query] is in its English name, its own name, an alias or one of
+  /// [names] (its names in the interface languages), as [NameSearch] reads
+  /// them.
+  bool matches(String query, {Iterable<String> names = const <String>[]}) =>
+      NameSearch.matches(query, <String>[name, ownName, ...aliases, ...names]);
 }
 
 /// The scripts [answers] says the learner reads, each with the languages,
