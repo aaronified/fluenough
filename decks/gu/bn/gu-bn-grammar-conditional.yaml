@@ -3,10 +3,29 @@ id: "gu-bn-grammar-conditional"
 kind: "layer"
 core: "gu-grammar-conditional"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "যদি ... তাহলে: শর্তের বাক্য"
+description: "যদি কিছু হয়, তাহলে কী হবে: ভবিষ্যতের সঙ্গে jo (যদি), তারপর to (তাহলে)। প্রতিটা ক্রিয়ায় পুরুষ অনুযায়ী ভবিষ্যতের রূপ বসে। ગમવું (gamvum̐), ভালো লাগা, এখানে নেই: ওটা મને (mane)-এর সঙ্গে বসে আর পুরুষ অনুযায়ী রূপ নেই, যেমন મને ગમશે (mane gamśe)। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 table:
   slot_name: "পুরুষ (আমি, তুমি, ও)"
+  slots:
+    "hum": "আমি (hu)"
+    "tu": "তুই; তুমি"
+    "te": "ও, এটা (te)"
+    "ame": "আমরা (ame)"
+    "tame": "আপনি, তোমরা (tame)"
+    "teo": "ওরা, ওঁরা (teo)"
 rules:
   "gu-rule-cond-i":
     name: "আমি"
+    explanation: "আমি-র বেলায় {1} (kariś) দেওয়া ভবিষ্যৎ: jo hu {1}, to ... (যদি আমি করি, তাহলে ...)।"
+  "gu-rule-cond-tu-te":
+    name: "তুই, ও, ওরা"
+    explanation: "ও আর ওরা-র বেলায় {1} (karśe) দেওয়া ভবিষ্যৎ, আর তুই-এর বেলায় {2} (kariś), যেখানে দুটো রূপই চলে।"
+  "gu-rule-cond-ame":
+    name: "আমরা"
+    explanation: "আমরা-র বেলায় {1} (kariśum) দেওয়া ভবিষ্যৎ: যদি আমরা করি, তাহলে ..."
+  "gu-rule-cond-tame":
+    name: "আপনি, তোমরা"
+    explanation: "আপনি বা তোমরা-র বেলায় {1} (karśo) দেওয়া ভবিষ্যৎ: যদি আপনি করেন, তাহলে ..."

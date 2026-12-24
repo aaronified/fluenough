@@ -3,9 +3,19 @@ id: "gu-bn-grammar-before-after"
 kind: "layer"
 core: "gu-grammar-before-after"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রিয়ার আগে আর পরে: করার আগে, করার পরে"
+description: "ক্রিয়ার -તાં (tām̐) দেওয়া রূপ আর પહેલાં (pahelām) মানে করার আগে; 'করে'-র রূপ, -ઈને (ine), মানে করার পরে। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 table:
-
+  slot_name: "সময়"
+  slots:
+    "before": "করার আগে"
+    "after": "করার পরে"
 rules:
-
+  "gu-rule-before-doing":
+    name: "করার আগে"
+    explanation: "ক্রিয়ার -તાં (tām̐) দেওয়া রূপ নিন, যার মানে 'করতে করতে'-ও হয়, আর પહેલાં (pahelām) জুড়ুন: ખાતાં (khātām̐) પહેલાં (pahelām), খাওয়ার আগে; જતાં (jatām̐) પહેલાં (pahelām), যাওয়ার আগে। রূপটা পুরুষ অনুযায়ী বদলায় না।"
+  "gu-rule-after-doing":
+    name: "করার পরে"
+    explanation: "'করে'-র রূপ বসান, -ઈને (ine) বা -ીને (ine): ખાઈને (khāine), খেয়ে। যে ক্রিয়ার রূপ এখানে নেই তার চর্চা করানো হয় না।"
