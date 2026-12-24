@@ -7,12 +7,12 @@ language: "mr"
 license: "CC-BY-SA-4.0"
 eras:
   - id: "sant-kavya"
-    name: { mr: "संतकाव्य काळ", en: "Age of the saint-poets" }
+    name: { mr: "संतकाव्य काळ", en: "Age of the saint-poets", hi: "संत कवियों का युग", bn: "সন্ত কবিদের যুগ" }
     reading: { mr: "santakāvya" }
     from: 1250
     to: 1700
   - id: "modern-period"
-    name: { mr: "आधुनिक काळ", en: "Modern period" }
+    name: { mr: "आधुनिक काळ", en: "Modern period", hi: "आधुनिक काल", bn: "আধুনিক যুগ" }
     reading: { mr: "ādhunik kāḷ" }
     from: 1800
     to: 1955
@@ -21,514 +21,666 @@ creators:
     name:
       mr: { text: "ज्ञानेश्वर", reading: "dnyāneśvar", ipa: "d̪ɲaneʃʋər" }
       en: { text: "Dnyaneshwar" }
+      hi: { text: "ज्ञानेश्वर", reading: "jñānēśvar" }
+      bn: { text: "জ্ঞানেশ্বর", reading: "jñāneśbor" }
     born: { year: 1275, circa: true }
     died: 1296
     era: "sant-kavya"
     bio:
       en: "Dnyaneshwar was a 13th-century Marathi saint, poet and philosopher, who wrote the Dnyaneshwari, a commentary on the Bhagavad Gita in Marathi, in 1290."
+      hi: "ज्ञानेश्वर 13वीं सदी के मराठी संत, कवि और दार्शनिक थे, जिन्होंने 1290 में भगवद्गीता पर मराठी में ज्ञानेश्वरी नाम की टीका लिखी।"
+      bn: "জ্ঞানেশ্বর ছিলেন 13 শতকের মারাঠি সন্ত, কবি আর দার্শনিক, 1290 সালে মারাঠিতে ভগবদ্গীতার টীকা জ্ঞানেশ্বরী লেখেন।"
     legacy:
-      text: { en: "Varkari devotees still carry his padukas in a palanquin each year, and the Dnyaneshwari is a central text of the Varkari sect." }
+      text: { en: "Varkari devotees still carry his padukas in a palanquin each year, and the Dnyaneshwari is a central text of the Varkari sect.", hi: "वारकरी भक्त आज भी हर साल उनकी पादुकाएँ पालकी में ले जाते हैं, और ज्ञानेश्वरी वारकरी संप्रदाय का मुख्य ग्रंथ है।", bn: "ওয়ারকরী ভক্তেরা আজও প্রতি বছর তাঁর পাদুকা পালকিতে বয়ে নিয়ে যান, আর জ্ঞানেশ্বরী ওয়ারকরী সম্প্রদায়ের মূল গ্রন্থ।" }
       items:
-        - { kind: "festival", text: { en: "Varkari devotees carry the padukas (sandals) of Dnyaneshwar in a palanquin from Alandi to Pandharpur on the annual Wari pilgrimage in Ashadh." }, source: { url: "https://en.wikipedia.org/wiki/Dnyaneshwar", accessed: "2026-11-15" } }
-        - { kind: "film", year: 1940, text: { en: "A 1940 Marathi film, Sant Dnyaneshwar, was a biopic of his life." }, source: { url: "https://en.wikipedia.org/wiki/Dnyaneshwar", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "The Dnyaneshwari became a fundamental text of the Varkari sect." }, source: { url: "https://en.wikipedia.org/wiki/Dnyaneshwar", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "The Dnyaneshwari has been translated into Sanskrit, Hindi, Kannada, Tamil and English, and into 21 other languages." }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%80", accessed: "2026-11-15" } }
+        - { kind: "festival", text: { en: "Varkari devotees carry the padukas (sandals) of Dnyaneshwar in a palanquin from Alandi to Pandharpur on the annual Wari pilgrimage in Ashadh.", hi: "वारकरी भक्त आषाढ़ की सालाना वारी यात्रा में ज्ञानेश्वर की पादुकाएँ (खड़ाऊँ) पालकी में आळंदी से पंढरपुर ले जाते हैं।", bn: "ওয়ারকরী ভক্তেরা আষাঢ় মাসের বার্ষিক ওয়ারী যাত্রায় জ্ঞানেশ্বরের পাদুকা (খড়ম) পালকিতে করে আলন্দী থেকে পণ্ঢরপুর নিয়ে যান।" }, source: { url: "https://en.wikipedia.org/wiki/Dnyaneshwar", accessed: "2026-11-15" } }
+        - { kind: "film", year: 1940, text: { en: "A 1940 Marathi film, Sant Dnyaneshwar, was a biopic of his life.", hi: "1940 की मराठी फ़िल्म 'संत ज्ञानेश्वर' उनके जीवन पर बनी थी।", bn: "1940 সালের মারাঠি সিনেমা 'সন্ত জ্ঞানেশ্বর' তাঁর জীবন নিয়ে।" }, source: { url: "https://en.wikipedia.org/wiki/Dnyaneshwar", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The Dnyaneshwari became a fundamental text of the Varkari sect.", hi: "ज्ञानेश्वरी वारकरी संप्रदाय का मूल ग्रंथ बन गई।", bn: "জ্ঞানেশ্বরী ওয়ারকরী সম্প্রদায়ের মূল গ্রন্থ হয়ে ওঠে।" }, source: { url: "https://en.wikipedia.org/wiki/Dnyaneshwar", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The Dnyaneshwari has been translated into Sanskrit, Hindi, Kannada, Tamil and English, and into 21 other languages.", hi: "ज्ञानेश्वरी का अनुवाद संस्कृत, हिंदी, कन्नड़, तमिल और अंग्रेज़ी में, और 21 और भाषाओं में हुआ है।", bn: "জ্ঞানেশ্বরীর অনুবাদ হয়েছে সংস্কৃত, হিন্দি, কন্নড়, তামিল আর ইংরেজিতে, আর আরও 21টা ভাষায়।" }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A5%87%E0%A4%B6%E0%A5%8D%E0%A4%B5%E0%A4%B0%E0%A5%80", accessed: "2026-11-15" } }
   - id: "mr-tukaram"
     name:
       mr: { text: "तुकाराम", reading: "tukārām", ipa: "t̪ukaram" }
       en: { text: "Tukaram" }
+      hi: { text: "तुकाराम", reading: "tukārām" }
+      bn: { text: "তুকারাম", reading: "tukārām" }
     born: { year: 1598, circa: true }
     died: { year: 1650, circa: true }
     era: "sant-kavya"
     bio:
       en: "Tukaram was a Marathi saint-poet whose devotional abhangs are collected in the Tukaram Gatha."
+      hi: "तुकाराम मराठी संत कवि थे, जिनके भक्ति के अभंग तुकाराम गाथा में जमा हैं।"
+      bn: "তুকারাম ছিলেন মারাঠি সন্ত কবি, তাঁর ভক্তির অভঙ্গ তুকারাম গাথায় জড়ো করা আছে।"
     legacy:
-      text: { en: "His abhangs are read as guidance for everyday life, and the first modern printed edition of the Gatha appeared in 1869." }
+      text: { en: "His abhangs are read as guidance for everyday life, and the first modern printed edition of the Gatha appeared in 1869.", hi: "उनके अभंग रोज़ की ज़िंदगी की सीख की तरह पढ़े जाते हैं, और गाथा का पहला आधुनिक छपा संस्करण 1869 में आया।", bn: "তাঁর অভঙ্গ রোজকার জীবনের উপদেশ হিসেবে পড়া হয়, আর গাথার প্রথম আধুনিক ছাপা সংস্করণ বেরোয় 1869 সালে।" }
       items:
-        - { kind: "other", text: { en: "The Gatha is guidance given in aphoristic form on the many dealings of daily life, and a great commentary on life, according to its Wikisource page." }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%AE_%E0%A4%97%E0%A4%BE%E0%A4%A5%E0%A4%BE", accessed: "2026-11-15" } }
-        - { kind: "other", year: 1869, text: { en: "The first modern printed edition of the Gatha appeared in 1869, in the Indu Prakash." }, source: { url: "https://en.wikipedia.org/wiki/Tukaram", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The Gatha is guidance given in aphoristic form on the many dealings of daily life, and a great commentary on life, according to its Wikisource page.", hi: "विकिस्रोत के पन्ने के अनुसार गाथा रोज़ के व्यवहार पर सूक्तियों के रूप में दी गई सीख है, और जीवन पर एक बड़ी टीका।", bn: "উইকিসংকলনের পাতা অনুযায়ী গাথা রোজকার নানা ব্যবহার নিয়ে সূক্তির আকারে উপদেশ, আর জীবনের এক মহৎ ভাষ্য।" }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%AE_%E0%A4%97%E0%A4%BE%E0%A4%A5%E0%A4%BE", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1869, text: { en: "The first modern printed edition of the Gatha appeared in 1869, in the Indu Prakash.", hi: "गाथा का पहला आधुनिक छपा संस्करण 1869 में 'इंदु प्रकाश' में आया।", bn: "গাথার প্রথম আধুনিক ছাপা সংস্করণ 1869 সালে 'ইন্দু প্রকাশ'-এ বেরোয়।" }, source: { url: "https://en.wikipedia.org/wiki/Tukaram", accessed: "2026-11-15" } }
   - id: "mr-samarth-ramdas"
     name:
       mr: { text: "समर्थ रामदास", reading: "samarth rāmdās", ipa: "səmərt̪ʰ ramd̪as" }
       en: { text: "Samarth Ramdas" }
+      hi: { text: "समर्थ रामदास", reading: "samarth rāmdās" }
+      bn: { text: "সমর্থ রামদাস", reading: "śomortho rāmdāś" }
     born: { year: 1608, circa: true }
     died: { year: 1682, circa: true }
     era: "sant-kavya"
     bio:
       en: "Samarth Ramdas, born Narayan Suryaji Thosar, was a Marathi poet and the founder of the Samarth sect; the Manache Shlok is among his works."
+      hi: "समर्थ रामदास, जन्म का नाम नारायण सूर्याजी ठोसर, मराठी कवि और समर्थ संप्रदाय के संस्थापक थे; 'मनाचे श्लोक' उनकी रचनाओं में से है।"
+      bn: "সমর্থ রামদাস, জন্মের নাম নারায়ণ সূর্যাজি ঠোসর, মারাঠি কবি আর সমর্থ সম্প্রদায়ের প্রতিষ্ঠাতা; 'মনাচে শ্লোক' তাঁর লেখা।"
     legacy:
-      text: { en: "He is remembered as the founder of the Samarth sect and as a contemporary of Tukaram." }
+      text: { en: "He is remembered as the founder of the Samarth sect and as a contemporary of Tukaram.", hi: "उन्हें समर्थ संप्रदाय के संस्थापक और तुकाराम के समकालीन के रूप में याद किया जाता है।", bn: "সমর্থ সম্প্রদায়ের প্রতিষ্ঠাতা আর তুকারামের সমসাময়িক হিসেবে তাঁকে মনে রাখা হয়।" }
       items:
-        - { kind: "other", text: { en: "The Marathi Wikisource author page names him as the founder of the Samarth sect." }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BF%E0%A4%95%3A%E0%A4%B8%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%A5_%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%A6%E0%A4%BE%E0%A4%B8_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%AE%E0%A5%80", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "The Marathi Wikisource author page calls him a contemporary of the saint-poet Tukaram." }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BF%E0%A4%95%3A%E0%A4%B8%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%A5_%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%A6%E0%A4%BE%E0%A4%B8_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%AE%E0%A5%80", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The Marathi Wikisource author page names him as the founder of the Samarth sect.", hi: "मराठी विकिस्रोत का लेखक पन्ना उन्हें समर्थ संप्रदाय का संस्थापक बताता है।", bn: "মারাঠি উইকিসংকলনের লেখক পাতা তাঁকে সমর্থ সম্প্রদায়ের প্রতিষ্ঠাতা বলে।" }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BF%E0%A4%95%3A%E0%A4%B8%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%A5_%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%A6%E0%A4%BE%E0%A4%B8_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%AE%E0%A5%80", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The Marathi Wikisource author page calls him a contemporary of the saint-poet Tukaram.", hi: "मराठी विकिस्रोत का लेखक पन्ना उन्हें संत कवि तुकाराम का समकालीन बताता है।", bn: "মারাঠি উইকিসংকলনের লেখক পাতা তাঁকে সন্ত কবি তুকারামের সমসাময়িক বলে।" }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%BF%E0%A4%95%3A%E0%A4%B8%E0%A4%AE%E0%A4%B0%E0%A5%8D%E0%A4%A5_%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%A6%E0%A4%BE%E0%A4%B8_%E0%A4%B8%E0%A5%8D%E0%A4%B5%E0%A4%BE%E0%A4%AE%E0%A5%80", accessed: "2026-11-15" } }
   - id: "mr-sane-guruji"
     name:
       mr: { text: "साने गुरुजी", reading: "sāne guruji", ipa: "sane ɡurudʒi" }
       en: { text: "Sane Guruji" }
+      hi: { text: "साने गुरुजी", reading: "sānē gurujī" }
+      bn: { text: "সানে গুরুজি", reading: "śāne guruji" }
     born: 1899
     died: 1950
     era: "modern-period"
     bio:
       en: "Sane Guruji, Pandurang Sadashiv Sane, was a Marathi writer whose compilation Stri-Jeevan, printed in 1940, gathers women's ovi songs."
+      hi: "साने गुरुजी, पांडुरंग सदाशिव साने, मराठी लेखक थे; 1940 में छपे उनके संग्रह 'स्त्री-जीवन' में औरतों के ओवी गीत हैं।"
+      bn: "সানে গুরুজি, পাণ্ডুরঙ্গ সদাশিব সানে, ছিলেন মারাঠি লেখক; 1940 সালে ছাপা তাঁর সংকলন 'স্ত্রী-জীবন'-এ মেয়েদের ওবি গান আছে।"
     legacy:
-      text: { en: "His compilation Stri-Jeevan, printed in 1940, gathers women's ovi songs in four sections." }
+      text: { en: "His compilation Stri-Jeevan, printed in 1940, gathers women's ovi songs in four sections.", hi: "1940 में छपे उनके संग्रह 'स्त्री-जीवन' में औरतों के ओवी गीत चार भागों में हैं।", bn: "1940 সালে ছাপা তাঁর সংকলন 'স্ত্রী-জীবন'-এ মেয়েদের ওবি গান চার ভাগে আছে।" }
       items:
-        - { kind: "other", year: 1940, text: { en: "Stri-Jeevan, printed in 1940, is transcribed on Marathi Wikisource from the book of women's ovi songs he compiled." }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%9C%E0%A5%80%E0%A4%B5%E0%A4%A8", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "The English Wikipedia article gives his lifetime as 1899 to 1950." }, source: { url: "https://en.wikipedia.org/wiki/Sane_Guruji", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1940, text: { en: "Stri-Jeevan, printed in 1940, is transcribed on Marathi Wikisource from the book of women's ovi songs he compiled.", hi: "1940 में छपा 'स्त्री-जीवन', औरतों के ओवी गीतों की उनकी किताब, मराठी विकिस्रोत पर है।", bn: "1940 সালে ছাপা 'স্ত্রী-জীবন', মেয়েদের ওবি গানের তাঁর সংকলন, মারাঠি উইকিসংকলনে আছে।" }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A5%80-%E0%A4%9C%E0%A5%80%E0%A4%B5%E0%A4%A8", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The English Wikipedia article gives his lifetime as 1899 to 1950.", hi: "अंग्रेज़ी विकिपीडिया के लेख में उनका जीवनकाल 1899 से 1950 दिया है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধে তাঁর জীবনকাল 1899 থেকে 1950।" }, source: { url: "https://en.wikipedia.org/wiki/Sane_Guruji", accessed: "2026-11-15" } }
   - id: "mr-jyotirao-phule"
     name:
       mr: { text: "जोतिराव फुले", reading: "jotirāv phule", ipa: "dzot̪iraʋ pʰule" }
       en: { text: "Jyotirao Phule" }
+      hi: { text: "ज्योतिराव फुले", reading: "jyōtirāv phulē" }
+      bn: { text: "জ্যোতিরাও ফুলে", reading: "jyotirāo phule" }
     born: 1827
     died: 1890
     era: "modern-period"
     bio:
       en: "Jyotirao Phule (1827 to 1890) was a Marathi writer whose powada on Shivaji dates from June 1869."
+      hi: "ज्योतिराव फुले (1827 से 1890) मराठी लेखक थे, जिनका शिवाजी पर पोवाड़ा जून 1869 का है।"
+      bn: "জ্যোতিরাও ফুলে (1827 থেকে 1890) ছিলেন মারাঠি লেখক, শিবাজিকে নিয়ে তাঁর পোওয়াড়া 1869 সালের জুনের।"
     legacy:
-      text: { en: "His powada on Shivaji, in the traditional ballad form, is printed on Marathi Wikisource." }
+      text: { en: "His powada on Shivaji, in the traditional ballad form, is printed on Marathi Wikisource.", hi: "पारंपरिक पोवाड़ा शैली में शिवाजी पर उनका पोवाड़ा मराठी विकिस्रोत पर छपा है।", bn: "পুরোনো গাথাগানের ধরনে শিবাজিকে নিয়ে তাঁর পোওয়াড়া মারাঠি উইকিসংকলনে ছাপা আছে।" }
       items:
-        - { kind: "other", year: 1869, text: { en: "The English Wikipedia article lists his powada on Shivaji, dated June 1869." }, source: { url: "https://en.wikipedia.org/wiki/Jyotirao_Phule", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "The Marathi Wikisource page for the powada attributes it to him by category only." }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%9B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%A4%E0%A4%BF_%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%9C%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%87_%E0%A4%AD%E0%A5%8B%E0%A4%B8%E0%A4%B2%E0%A5%87_%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%9A%E0%A4%BE_%E0%A4%AA%E0%A4%B5%E0%A4%BE%E0%A4%A1%E0%A4%BE", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1869, text: { en: "The English Wikipedia article lists his powada on Shivaji, dated June 1869.", hi: "अंग्रेज़ी विकिपीडिया के लेख में शिवाजी पर उनका पोवाड़ा दर्ज है, तारीख़ जून 1869।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধে শিবাজিকে নিয়ে তাঁর পোওয়াড়ার উল্লেখ আছে, তারিখ জুন 1869।" }, source: { url: "https://en.wikipedia.org/wiki/Jyotirao_Phule", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The Marathi Wikisource page for the powada attributes it to him by category only.", hi: "मराठी विकिस्रोत का पोवाड़े वाला पन्ना सिर्फ़ श्रेणी से बताता है कि यह उनका है।", bn: "মারাঠি উইকিসংকলনে পোওয়াড়ার পাতা শুধু বিষয়শ্রেণি দিয়ে জানায় যে এটা তাঁর।" }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%9B%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%A4%E0%A4%BF_%E0%A4%B6%E0%A4%BF%E0%A4%B5%E0%A4%BE%E0%A4%9C%E0%A5%80_%E0%A4%B0%E0%A4%BE%E0%A4%9C%E0%A5%87_%E0%A4%AD%E0%A5%8B%E0%A4%B8%E0%A4%B2%E0%A5%87_%E0%A4%AF%E0%A4%BE%E0%A4%82%E0%A4%9A%E0%A4%BE_%E0%A4%AA%E0%A4%B5%E0%A4%BE%E0%A4%A1%E0%A4%BE", accessed: "2026-11-15" } }
   - id: "mr-bahinabai-chaudhari"
     name:
       mr: { text: "बहिणाबाई चौधरी", reading: "bahiṇābāi caudhri", ipa: "bəɦiɳabai tsəud̪ʱri" }
       en: { text: "Bahinabai Chaudhari" }
+      hi: { text: "बहिणाबाई चौधरी", reading: "bahiṇābāī caudhrī" }
+      bn: { text: "বহিণাবাই চৌধুরী", reading: "bohinābāi coudhuri" }
     born: 1880
     died: 1951
     era: "modern-period"
     bio:
       en: "Bahinabai Chaudhari (1880 to 1951) was a Marathi poet who wrote in the ovi metre."
+      hi: "बहिणाबाई चौधरी (1880 से 1951) मराठी कवयित्री थीं, जो ओवी छंद में लिखती थीं।"
+      bn: "বহিণাবাই চৌধুরী (1880 থেকে 1951) ছিলেন মারাঠি কবি, ওবি ছন্দে লিখতেন।"
     legacy:
-      text: { en: "Her poems were first published in 1952 as Bahinabainchi Gani." }
+      text: { en: "Her poems were first published in 1952 as Bahinabainchi Gani.", hi: "उनकी कविताएँ पहली बार 1952 में 'बहिणाबाईंची गाणी' नाम से छपीं।", bn: "তাঁর কবিতা প্রথম ছাপা হয় 1952 সালে, 'বহিণাবাইঞ্চী গাণী' নামে।" }
       items:
-        - { kind: "other", year: 1952, text: { en: "Her poems were first published in 1952 as Bahinabainchi Gani, according to the English Wikipedia article." }, source: { url: "https://en.wikipedia.org/wiki/Bahinabai_Chaudhari", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1952, text: { en: "Her poems were first published in 1952 as Bahinabainchi Gani, according to the English Wikipedia article.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उनकी कविताएँ पहली बार 1952 में 'बहिणाबाईंची गाणी' नाम से छपीं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তাঁর কবিতা প্রথম ছাপা হয় 1952 সালে, 'বহিণাবাইঞ্চী গাণী' নামে।" }, source: { url: "https://en.wikipedia.org/wiki/Bahinabai_Chaudhari", accessed: "2026-11-15" } }
   - id: "mr-keshavsut"
     name:
       mr: { text: "केशवसुत", reading: "keśvsut", ipa: "keʃʋsut̪" }
       en: { text: "Keshavsut" }
+      hi: { text: "केशवसुत", reading: "kēśavsut" }
+      bn: { text: "কেশবসুত", reading: "keśobśut" }
     born: 1866
     died: 1905
     era: "modern-period"
     bio:
       en: "Keshavsut, Krishnaji Keshav Damle (1866 to 1905), was a Marathi poet whose poems are printed on Marathi Wikisource."
+      hi: "केशवसुत, कृष्णाजी केशव दामले (1866 से 1905), मराठी कवि थे, जिनकी कविताएँ मराठी विकिस्रोत पर छपी हैं।"
+      bn: "কেশবসুত, কৃষ্ণাজি কেশব দামলে (1866 থেকে 1905), ছিলেন মারাঠি কবি, তাঁর কবিতা মারাঠি উইকিসংকলনে ছাপা আছে।"
     legacy:
-      text: { en: "His collections date from 1893 to 1905, and his poems are printed on Marathi Wikisource." }
+      text: { en: "His collections date from 1893 to 1905, and his poems are printed on Marathi Wikisource.", hi: "उनके संग्रह 1893 से 1905 के हैं, और उनकी कविताएँ मराठी विकिस्रोत पर छपी हैं।", bn: "তাঁর সংকলনগুলো 1893 থেকে 1905 সালের, আর তাঁর কবিতা মারাঠি উইকিসংকলনে ছাপা আছে।" }
       items:
-        - { kind: "other", year: 1893, text: { en: "The collection Tutari was published in 1893, according to the English Wikipedia article." }, source: { url: "https://en.wikipedia.org/wiki/Keshavsut", accessed: "2026-11-15" } }
-        - { kind: "other", year: 1898, text: { en: "The collection Nava Shipai was published in 1898, according to the English Wikipedia article." }, source: { url: "https://en.wikipedia.org/wiki/Keshavsut", accessed: "2026-11-15" } }
-        - { kind: "other", year: 1905, text: { en: "The collection Gofan Keli Chan was published in 1905, according to the English Wikipedia article." }, source: { url: "https://en.wikipedia.org/wiki/Keshavsut", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1893, text: { en: "The collection Tutari was published in 1893, according to the English Wikipedia article.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार 'तुतारी' संग्रह 1893 में छपा।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী 'তুতারী' সংকলন 1893 সালে বেরোয়।" }, source: { url: "https://en.wikipedia.org/wiki/Keshavsut", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1898, text: { en: "The collection Nava Shipai was published in 1898, according to the English Wikipedia article.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार 'नवा शिपाई' संग्रह 1898 में छपा।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী 'নবা শিপাই' সংকলন 1898 সালে বেরোয়।" }, source: { url: "https://en.wikipedia.org/wiki/Keshavsut", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1905, text: { en: "The collection Gofan Keli Chan was published in 1905, according to the English Wikipedia article.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार 'गोफण केली छान' संग्रह 1905 में छपा।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী 'গোফণ কেলী ছান' সংকলন 1905 সালে বেরোয়।" }, source: { url: "https://en.wikipedia.org/wiki/Keshavsut", accessed: "2026-11-15" } }
   - id: "mr-bhaskar-ramchandra-tambe"
     name:
       mr: { text: "भास्कर रामचंद्र तांबे", reading: "bhāskar rāmcandra tāmbe", ipa: "bʱaskər ramtsənd̪rə t̪ambe" }
       en: { text: "Bhaskar Ramchandra Tambe" }
+      hi: { text: "भास्कर रामचंद्र तांबे", reading: "bhāskar rāmcandr tāmbē" }
+      bn: { text: "ভাস্কর রামচন্দ্র তাম্বে", reading: "bhāskor rāmcondro tāmbe" }
     born: {year: 1873, circa: true}
     died: 1941
     era: "modern-period"
     bio:
       en: "Bhaskar Ramchandra Tambe (died 1941) was a Marathi poet whose poem Jan Palbhar Mhanatil, Haay Haay is printed on Marathi Wikisource."
+      hi: "भास्कर रामचंद्र तांबे (निधन 1941) मराठी कवि थे, जिनकी कविता 'जन पळभर म्हणतील, हाय हाय' मराठी विकिस्रोत पर छपी है।"
+      bn: "ভাস্কর রামচন্দ্র তাম্বে (মৃত্যু 1941) ছিলেন মারাঠি কবি, তাঁর কবিতা 'জন পলভর ম্হণতীল, হায় হায়' মারাঠি উইকিসংকলনে ছাপা আছে।"
     legacy:
-      text: { en: "His poem Jan Palbhar Mhanatil, Haay Haay is printed on Marathi Wikisource." }
+      text: { en: "His poem Jan Palbhar Mhanatil, Haay Haay is printed on Marathi Wikisource.", hi: "उनकी कविता 'जन पळभर म्हणतील, हाय हाय' मराठी विकिस्रोत पर छपी है।", bn: "তাঁর কবিতা 'জন পলভর ম্হণতীল, হায় হায়' মারাঠি উইকিসংকলনে ছাপা আছে।" }
       items:
-        - { kind: "other", text: { en: "The Marathi Wikisource page prints the opening couplet of the poem." }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%9C%E0%A4%A8_%E0%A4%AA%E0%A4%B3%E0%A4%AD%E0%A4%B0_%E0%A4%AE%E0%A5%8D%E0%A4%B9%E0%A4%A3%E0%A4%A4%E0%A5%80%E0%A4%B2%2C_%E0%A4%B9%E0%A4%BE%E0%A4%AF_%E0%A4%B9%E0%A4%BE%E0%A4%AF", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "The Marathi Wikisource page prints the opening couplet of the poem.", hi: "मराठी विकिस्रोत के पन्ने पर कविता की शुरुआती जोड़ी छपी है।", bn: "মারাঠি উইকিসংকলনের পাতায় কবিতার শুরুর জোড়া লাইন ছাপা আছে।" }, source: { url: "https://mr.wikisource.org/wiki/%E0%A4%9C%E0%A4%A8_%E0%A4%AA%E0%A4%B3%E0%A4%AD%E0%A4%B0_%E0%A4%AE%E0%A5%8D%E0%A4%B9%E0%A4%A3%E0%A4%A4%E0%A5%80%E0%A4%B2%2C_%E0%A4%B9%E0%A4%BE%E0%A4%AF_%E0%A4%B9%E0%A4%BE%E0%A4%AF", accessed: "2026-11-15" } }
   - id: "mr-nagraj-manjule"
     name:
       mr: { text: "नागराज मंजुळे", reading: "nāgrāj mañjuḷe", ipa: "naɡradz məɲdzuɭe" }
       en: { text: "Nagraj Manjule" }
+      hi: { text: "नागराज मंजुळे", reading: "nāgrāj mañjuḷē" }
+      bn: { text: "নাগরাজ মঞ্জুলে", reading: "nāgrāj moñyule" }
     born: 1978
     living: true
     bio:
       en: "Nagraj Manjule is a Marathi actor, director, producer, poet and scriptwriter, known for the films Sairat and Fandry."
+      hi: "नागराज मंजुळे मराठी अभिनेता, निर्देशक, निर्माता, कवि और पटकथा लेखक हैं, जो 'सैराट' और 'फँड्री' फ़िल्मों के लिए जाने जाते हैं।"
+      bn: "নাগরাজ মঞ্জুলে মারাঠি অভিনেতা, পরিচালক, প্রযোজক, কবি আর চিত্রনাট্যকার, 'সৈরাট' আর 'ফ্যান্ড্রি' সিনেমার জন্য পরিচিত।"
     legacy:
-      text: { en: "His debut feature Fandry won a National Film Award, and his later film Pistulya earned him another." }
+      text: { en: "His debut feature Fandry won a National Film Award, and his later film Pistulya earned him another.", hi: "उनकी पहली फ़ीचर फ़िल्म 'फँड्री' को राष्ट्रीय फ़िल्म पुरस्कार मिला, और इससे पहले की छोटी फ़िल्म 'पिस्तुल्या' के लिए भी उन्हें एक मिला था।", bn: "তাঁর প্রথম কাহিনিচিত্র 'ফ্যান্ড্রি' জাতীয় চলচ্চিত্র পুরস্কার পায়, আর তার আগের ছোট সিনেমা 'পিস্তুল্যা'-ও তাঁকে একটা এনে দিয়েছিল।" }
       items:
-        - { kind: "film", year: 2013, text: { en: "His debut feature, Fandry, won the Indira Gandhi Award for Best Debut Film of a Director at the 61st National Film Awards." }, source: { url: "https://en.wikipedia.org/wiki/Nagraj_Manjule", accessed: "2026-11-15" } }
-        - { kind: "other", year: 2018, text: { en: "His Marathi poetry book Unhachya Katavirudhha won the Bhairuratan Damani Sahitya Puraskar." }, source: { url: "https://en.wikipedia.org/wiki/Nagraj_Manjule", accessed: "2026-11-15" } }
-        - { kind: "film", text: { en: "He is best known for the films Sairat and Pistulya, and Pistulya earned him a National Film Award." }, source: { url: "https://en.wikipedia.org/wiki/Nagraj_Manjule", accessed: "2026-11-15" } }
+        - { kind: "film", year: 2013, text: { en: "His debut feature, Fandry, won the Indira Gandhi Award for Best Debut Film of a Director at the 61st National Film Awards.", hi: "उनकी पहली फ़ीचर फ़िल्म 'फँड्री' को 61वें राष्ट्रीय फ़िल्म पुरस्कारों में निर्देशक की सर्वश्रेष्ठ पहली फ़िल्म का इंदिरा गांधी पुरस्कार मिला।", bn: "তাঁর প্রথম কাহিনিচিত্র 'ফ্যান্ড্রি' 61তম জাতীয় চলচ্চিত্র পুরস্কারে পরিচালকের সেরা প্রথম সিনেমার ইন্দিরা গান্ধী পুরস্কার পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Nagraj_Manjule", accessed: "2026-11-15" } }
+        - { kind: "other", year: 2018, text: { en: "His Marathi poetry book Unhachya Katavirudhha won the Bhairuratan Damani Sahitya Puraskar.", hi: "उनकी मराठी कविता की किताब 'उन्हाच्या कटाविरुद्ध' को भैरुरतन दमाणी साहित्य पुरस्कार मिला।", bn: "তাঁর মারাঠি কবিতার বই 'উন্হাচ্যা কটাবিরুদ্ধ' ভৈরুরতন দমাণী সাহিত্য পুরস্কার পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Nagraj_Manjule", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He is best known for the films Sairat and Pistulya, and Pistulya earned him a National Film Award.", hi: "वे 'सैराट' और 'पिस्तुल्या' फ़िल्मों के लिए सबसे ज़्यादा जाने जाते हैं, और 'पिस्तुल्या' के लिए उन्हें राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "তিনি সবচেয়ে পরিচিত 'সৈরাট' আর 'পিস্তুল্যা' সিনেমার জন্য, আর 'পিস্তুল্যা' তাঁকে জাতীয় চলচ্চিত্র পুরস্কার এনে দেয়।" }, source: { url: "https://en.wikipedia.org/wiki/Nagraj_Manjule", accessed: "2026-11-15" } }
   - id: "mr-ravi-jadhav"
     name:
       mr: { text: "रवी जाधव", reading: "ravi jādhav", ipa: "rəʋi dzad̪ʱəʋ" }
       en: { text: "Ravi Jadhav" }
+      hi: { text: "रवी जाधव", reading: "ravī jādhav" }
+      bn: { text: "রবি যাধব", reading: "robi jādhob" }
     born: 1971
     living: true
     bio:
       en: "Ravi Jadhav is a Marathi film director, actor, screenwriter and producer, known for the musical drama Natarang."
+      hi: "रवी जाधव मराठी फ़िल्म निर्देशक, अभिनेता, पटकथा लेखक और निर्माता हैं, जो संगीतमय फ़िल्म 'नटरंग' के लिए जाने जाते हैं।"
+      bn: "রবি যাধব মারাঠি সিনেমার পরিচালক, অভিনেতা, চিত্রনাট্যকার আর প্রযোজক, গানের সিনেমা 'নটরঙ্গ'-এর জন্য পরিচিত।"
     legacy:
-      text: { en: "His film Balgandharva won three Silver Lotus Awards at the 59th National Film Awards." }
+      text: { en: "His film Balgandharva won three Silver Lotus Awards at the 59th National Film Awards.", hi: "उनकी फ़िल्म 'बालगंधर्व' को 59वें राष्ट्रीय फ़िल्म पुरस्कारों में तीन रजत कमल मिले।", bn: "তাঁর সিনেমা 'বালগন্ধর্ব' 59তম জাতীয় চলচ্চিত্র পুরস্কারে তিনটে রজত কমল পায়।" }
       items:
-        - { kind: "film", year: 2010, text: { en: "He made his directorial debut with the Marathi musical drama Natarang in 2010." }, source: { url: "https://en.wikipedia.org/wiki/Ravi_Jadhav", accessed: "2026-11-15" } }
-        - { kind: "film", text: { en: "His film Balgandharva won three Silver Lotus Awards at the 59th National Film Awards." }, source: { url: "https://en.wikipedia.org/wiki/Ravi_Jadhav", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "His short film Mitraa won a Silver Lotus Award for Best Short Fiction Film at the 62nd National Film Awards." }, source: { url: "https://en.wikipedia.org/wiki/Ravi_Jadhav", accessed: "2026-11-15" } }
+        - { kind: "film", year: 2010, text: { en: "He made his directorial debut with the Marathi musical drama Natarang in 2010.", hi: "निर्देशक के रूप में उनकी पहली फ़िल्म 2010 की मराठी संगीतमय फ़िल्म 'नटरंग' थी।", bn: "পরিচালক হিসেবে তাঁর প্রথম সিনেমা 2010 সালের মারাঠি গানের সিনেমা 'নটরঙ্গ'।" }, source: { url: "https://en.wikipedia.org/wiki/Ravi_Jadhav", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "His film Balgandharva won three Silver Lotus Awards at the 59th National Film Awards.", hi: "उनकी फ़िल्म 'बालगंधर्व' को 59वें राष्ट्रीय फ़िल्म पुरस्कारों में तीन रजत कमल मिले।", bn: "তাঁর সিনেমা 'বালগন্ধর্ব' 59তম জাতীয় চলচ্চিত্র পুরস্কারে তিনটে রজত কমল পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Ravi_Jadhav", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "His short film Mitraa won a Silver Lotus Award for Best Short Fiction Film at the 62nd National Film Awards.", hi: "उनकी छोटी फ़िल्म 'मित्रा' को 62वें राष्ट्रीय फ़िल्म पुरस्कारों में सर्वश्रेष्ठ लघु कथा फ़िल्म का रजत कमल मिला।", bn: "তাঁর ছোট সিনেমা 'মিত্রা' 62তম জাতীয় চলচ্চিত্র পুরস্কারে সেরা ছোট কাহিনিচিত্রের রজত কমল পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Ravi_Jadhav", accessed: "2026-11-15" } }
   - id: "mr-chaitanya-tamhane"
     name:
       mr: { text: "चैतन्य तम्हाने", reading: "caitanya tamhāne", ipa: "tʃəit̪ənjə t̪əmɦane" }
       en: { text: "Chaitanya Tamhane" }
+      hi: { text: "चैतन्य ताम्हाणे", reading: "caitanya tāmhāṇē" }
+      bn: { text: "চৈতন্য তামহানে", reading: "coitonyo tāmhāne" }
     born: 1987
     living: true
     bio:
       en: "Chaitanya Tamhane is an Indian writer, producer and director, known for the Marathi courtroom drama Court."
+      hi: "चैतन्य ताम्हाणे भारतीय लेखक, निर्माता और निर्देशक हैं, जो अदालत पर बनी मराठी फ़िल्म 'कोर्ट' के लिए जाने जाते हैं।"
+      bn: "চৈতন্য তামহানে ভারতীয় লেখক, প্রযোজক আর পরিচালক, আদালত নিয়ে মারাঠি সিনেমা 'কোর্ট'-এর জন্য পরিচিত।"
     legacy:
-      text: { en: "His film Court was India's official submission for the 88th Academy Awards." }
+      text: { en: "His film Court was India's official submission for the 88th Academy Awards.", hi: "उनकी फ़िल्म 'कोर्ट' 88वें ऑस्कर के लिए भारत की आधिकारिक प्रविष्टि थी।", bn: "তাঁর সিনেমা 'কোর্ট' 88তম অস্কারে ভারতের সরকারি মনোনয়ন ছিল।" }
       items:
-        - { kind: "film", year: 2014, text: { en: "Court (2014), a Marathi courtroom drama, was India's official submission for the 88th Academy Awards in the Best Foreign Language Film category." }, source: { url: "https://en.wikipedia.org/wiki/Chaitanya_Tamhane", accessed: "2026-11-15" } }
-        - { kind: "film", year: 2020, text: { en: "The Disciple (2020) premiered at the 77th Venice International Film Festival, where it won the FIPRESCI award and the Best Screenplay award." }, source: { url: "https://en.wikipedia.org/wiki/Chaitanya_Tamhane", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "He was a protégé of Alfonso Cuarón during the filming of Roma through the Rolex Mentor and Protégé Arts Initiative." }, source: { url: "https://en.wikipedia.org/wiki/Chaitanya_Tamhane", accessed: "2026-11-15" } }
+        - { kind: "film", year: 2014, text: { en: "Court (2014), a Marathi courtroom drama, was India's official submission for the 88th Academy Awards in the Best Foreign Language Film category.", hi: "'कोर्ट' (2014), अदालत पर बनी मराठी फ़िल्म, 88वें ऑस्कर में सर्वश्रेष्ठ विदेशी भाषा फ़िल्म वर्ग के लिए भारत की आधिकारिक प्रविष्टि थी।", bn: "'কোর্ট' (2014), আদালত নিয়ে মারাঠি সিনেমা, 88তম অস্কারে সেরা বিদেশি ভাষার সিনেমা বিভাগে ভারতের সরকারি মনোনয়ন ছিল।" }, source: { url: "https://en.wikipedia.org/wiki/Chaitanya_Tamhane", accessed: "2026-11-15" } }
+        - { kind: "film", year: 2020, text: { en: "The Disciple (2020) premiered at the 77th Venice International Film Festival, where it won the FIPRESCI award and the Best Screenplay award.", hi: "'द डिसाइपल' (2020) पहली बार 77वें वेनिस अंतरराष्ट्रीय फ़िल्म समारोह में दिखाई गई, जहाँ इसे FIPRESCI पुरस्कार और सर्वश्रेष्ठ पटकथा का पुरस्कार मिला।", bn: "'দ্য ডিসাইপল' (2020) প্রথম দেখানো হয় 77তম ভেনিস আন্তর্জাতিক চলচ্চিত্র উৎসবে, সেখানে FIPRESCI পুরস্কার আর সেরা চিত্রনাট্যের পুরস্কার পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Chaitanya_Tamhane", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He was a protégé of Alfonso Cuarón during the filming of Roma through the Rolex Mentor and Protégé Arts Initiative.", hi: "Rolex Mentor and Protégé Arts Initiative के तहत वे 'रोमा' की शूटिंग के दौरान अल्फ़ोंसो कुआरोन के शिष्य रहे।", bn: "Rolex Mentor and Protégé Arts Initiative-এর মাধ্যমে তিনি 'রোমা'-র শুটিংয়ের সময় আলফোনসো কুয়ারনের কাছে শিক্ষানবিশ ছিলেন।" }, source: { url: "https://en.wikipedia.org/wiki/Chaitanya_Tamhane", accessed: "2026-11-15" } }
   - id: "mr-paresh-mokashi"
     name:
       mr: { text: "परेश मोकाशी", reading: "pareś mokāśi", ipa: "pəreʃ mokaʃi" }
       en: { text: "Paresh Mokashi" }
+      hi: { text: "परेश मोकाशी", reading: "parēś mōkāśī" }
+      bn: { text: "পরেশ মোকাশি", reading: "poreś mokāśi" }
     born: 1969
     living: true
     bio:
       en: "Paresh Mokashi is a Marathi film director, producer, actor and screenwriter, and a theatre director, known for Harishchandrachi Factory."
+      hi: "परेश मोकाशी मराठी फ़िल्म निर्देशक, निर्माता, अभिनेता और पटकथा लेखक, और नाटक निर्देशक हैं, जो 'हरिश्चंद्राची फॅक्टरी' के लिए जाने जाते हैं।"
+      bn: "পরেশ মোকাশি মারাঠি সিনেমার পরিচালক, প্রযোজক, অভিনেতা আর চিত্রনাট্যকার, আর নাট্য পরিচালক, 'হরিশ্চন্দ্রাচী ফ্যাক্টরী'-র জন্য পরিচিত।"
     legacy:
-      text: { en: "His film Harishchandrachi Factory was India's official entry for the 82nd Academy Awards." }
+      text: { en: "His film Harishchandrachi Factory was India's official entry for the 82nd Academy Awards.", hi: "उनकी फ़िल्म 'हरिश्चंद्राची फॅक्टरी' 82वें ऑस्कर के लिए भारत की आधिकारिक प्रविष्टि थी।", bn: "তাঁর সিনেমা 'হরিশ্চন্দ্রাচী ফ্যাক্টরী' 82তম অস্কারে ভারতের সরকারি মনোনয়ন ছিল।" }
       items:
-        - { kind: "film", year: 2009, text: { en: "His feature debut, Harishchandrachi Factory (2009), depicts the making of India's first full-length feature film, and was India's official entry for the 82nd Academy Awards." }, source: { url: "https://en.wikipedia.org/wiki/Paresh_Mokashi", accessed: "2026-11-15" } }
-        - { kind: "film", year: 2014, text: { en: "Elizabeth Ekadashi (2014) won the National Film Award for Best Children's Film at the 62nd National Film Awards." }, source: { url: "https://en.wikipedia.org/wiki/Paresh_Mokashi", accessed: "2026-11-15" } }
-        - { kind: "other", year: 1999, text: { en: "He made his theatre directing debut in 1999 with the Marathi play Sangeet Debuchya Mulee, after starting as a backstage worker." }, source: { url: "https://en.wikipedia.org/wiki/Paresh_Mokashi", accessed: "2026-11-15" } }
+        - { kind: "film", year: 2009, text: { en: "His feature debut, Harishchandrachi Factory (2009), depicts the making of India's first full-length feature film, and was India's official entry for the 82nd Academy Awards.", hi: "उनकी पहली फ़ीचर फ़िल्म 'हरिश्चंद्राची फॅक्टरी' (2009) भारत की पहली पूरी लंबाई की फ़िल्म बनने की कहानी है, और 82वें ऑस्कर के लिए भारत की आधिकारिक प्रविष्टि थी।", bn: "তাঁর প্রথম কাহিনিচিত্র 'হরিশ্চন্দ্রাচী ফ্যাক্টরী' (2009) ভারতের প্রথম পূর্ণদৈর্ঘ্য সিনেমা তৈরির গল্প, আর 82তম অস্কারে ভারতের সরকারি মনোনয়ন ছিল।" }, source: { url: "https://en.wikipedia.org/wiki/Paresh_Mokashi", accessed: "2026-11-15" } }
+        - { kind: "film", year: 2014, text: { en: "Elizabeth Ekadashi (2014) won the National Film Award for Best Children's Film at the 62nd National Film Awards.", hi: "'एलिझाबेथ एकादशी' (2014) को 62वें राष्ट्रीय फ़िल्म पुरस्कारों में सर्वश्रेष्ठ बाल फ़िल्म का पुरस्कार मिला।", bn: "'এলিজাবেথ একাদশী' (2014) 62তম জাতীয় চলচ্চিত্র পুরস্কারে সেরা ছোটদের সিনেমার পুরস্কার পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Paresh_Mokashi", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1999, text: { en: "He made his theatre directing debut in 1999 with the Marathi play Sangeet Debuchya Mulee, after starting as a backstage worker.", hi: "मंच के पीछे काम करने से शुरू करके उन्होंने 1999 में मराठी नाटक 'संगीत डेबूच्या मुली' से नाटक निर्देशन शुरू किया।", bn: "মঞ্চের পিছনের কর্মী হিসেবে শুরু করে তিনি 1999 সালে মারাঠি নাটক 'সঙ্গীত ডেবূচ্যা মুলী' দিয়ে নাট্য পরিচালনা শুরু করেন।" }, source: { url: "https://en.wikipedia.org/wiki/Paresh_Mokashi", accessed: "2026-11-15" } }
   - id: "mr-avinash-arun"
     name:
       mr: { text: "अविनाश अरुण", reading: "avināś aruṇ", ipa: "əʋinaʃ əruɳ" }
       en: { text: "Avinash Arun" }
+      hi: { text: "अविनाश अरुण", reading: "avināś aruṇ" }
+      bn: { text: "অবিনাশ অরুণ", reading: "obināś orun" }
     born: 1985
     living: true
     bio:
       en: "Avinash Arun is an Indian cinematographer and film director, known for the Marathi film Killa."
+      hi: "अविनाश अरुण भारतीय सिनेमैटोग्राफ़र और फ़िल्म निर्देशक हैं, जो मराठी फ़िल्म 'किल्ला' के लिए जाने जाते हैं।"
+      bn: "অবিনাশ অরুণ ভারতীয় চিত্রগ্রাহক আর পরিচালক, মারাঠি সিনেমা 'কিল্লা'-র জন্য পরিচিত।"
     legacy:
-      text: { en: "His first directorial Marathi film, Killa, won a Crystal Bear from the children's jury at the Berlin International Film Festival." }
+      text: { en: "His first directorial Marathi film, Killa, won a Crystal Bear from the children's jury at the Berlin International Film Festival.", hi: "निर्देशक के रूप में उनकी पहली मराठी फ़िल्म 'किल्ला' को बर्लिन अंतरराष्ट्रीय फ़िल्म समारोह में बच्चों की जूरी से क्रिस्टल बेयर मिला।", bn: "পরিচালক হিসেবে তাঁর প্রথম মারাঠি সিনেমা 'কিল্লা' বার্লিন আন্তর্জাতিক চলচ্চিত্র উৎসবে ছোটদের জুরির কাছ থেকে ক্রিস্টাল বেয়ার পায়।" }
       items:
-        - { kind: "film", year: 2014, text: { en: "His first directorial Marathi film, Killa (2014), won a Crystal Bear from the children's jury at the 64th Berlin International Film Festival and Best Feature Film in Marathi at the 62nd National Film Awards." }, source: { url: "https://en.wikipedia.org/wiki/Avinash_Arun", accessed: "2026-11-15" } }
-        - { kind: "film", text: { en: "As a cinematographer, he has worked on Hindi films including Masaan, Drishyam, Madaari and Hichki." }, source: { url: "https://en.wikipedia.org/wiki/Avinash_Arun", accessed: "2026-11-15" } }
-        - { kind: "other", year: 2020, text: { en: "He directed the 2020 web series Paatal Lok, produced by Anushka Sharma." }, source: { url: "https://en.wikipedia.org/wiki/Avinash_Arun", accessed: "2026-11-15" } }
+        - { kind: "film", year: 2014, text: { en: "His first directorial Marathi film, Killa (2014), won a Crystal Bear from the children's jury at the 64th Berlin International Film Festival and Best Feature Film in Marathi at the 62nd National Film Awards.", hi: "निर्देशक के रूप में उनकी पहली मराठी फ़िल्म 'किल्ला' (2014) को 64वें बर्लिन अंतरराष्ट्रीय फ़िल्म समारोह में बच्चों की जूरी से क्रिस्टल बेयर, और 62वें राष्ट्रीय फ़िल्म पुरस्कारों में सर्वश्रेष्ठ मराठी फ़ीचर फ़िल्म का पुरस्कार मिला।", bn: "পরিচালক হিসেবে তাঁর প্রথম মারাঠি সিনেমা 'কিল্লা' (2014) 64তম বার্লিন আন্তর্জাতিক চলচ্চিত্র উৎসবে ছোটদের জুরির ক্রিস্টাল বেয়ার, আর 62তম জাতীয় চলচ্চিত্র পুরস্কারে সেরা মারাঠি কাহিনিচিত্রের পুরস্কার পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Avinash_Arun", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "As a cinematographer, he has worked on Hindi films including Masaan, Drishyam, Madaari and Hichki.", hi: "सिनेमैटोग्राफ़र के रूप में उन्होंने 'मसान', 'दृश्यम', 'मदारी' और 'हिचकी' जैसी हिंदी फ़िल्मों में काम किया है।", bn: "চিত্রগ্রাহক হিসেবে তিনি 'মাসান', 'দৃশ্যম', 'মাদারি' আর 'হিচকি'-র মতো হিন্দি সিনেমায় কাজ করেছেন।" }, source: { url: "https://en.wikipedia.org/wiki/Avinash_Arun", accessed: "2026-11-15" } }
+        - { kind: "other", year: 2020, text: { en: "He directed the 2020 web series Paatal Lok, produced by Anushka Sharma.", hi: "उन्होंने 2020 की वेब सीरीज़ 'पाताल लोक' का निर्देशन किया, जिसकी निर्माता अनुष्का शर्मा हैं।", bn: "তিনি 2020 সালের ওয়েব সিরিজ 'পাতাল লোক' পরিচালনা করেন, প্রযোজক অনুষ্কা শর্মা।" }, source: { url: "https://en.wikipedia.org/wiki/Avinash_Arun", accessed: "2026-11-15" } }
   - id: "mr-umesh-vinayak-kulkarni"
     name:
       mr: { text: "उमेश विनायक कुलकर्णी", reading: "umeś vināyak kulkarṇi", ipa: "umeʃ ʋinajək kulkərɳi" }
       en: { text: "Umesh Vinayak Kulkarni" }
+      hi: { text: "उमेश विनायक कुलकर्णी", reading: "umēś vināyak kulkarṇī" }
+      bn: { text: "উমেশ বিনায়ক কুলকার্নি", reading: "umeś bināyok kulkārni" }
     born: 1976
     living: true
     bio:
       en: "Umesh Vinayak Kulkarni is a Marathi film director, known for Vihir, Valu and Deool."
+      hi: "उमेश विनायक कुलकर्णी मराठी फ़िल्म निर्देशक हैं, जो 'विहीर', 'वळू' और 'देऊळ' के लिए जाने जाते हैं।"
+      bn: "উমেশ বিনায়ক কুলকার্নি মারাঠি সিনেমার পরিচালক, 'বিহীর', 'বলূ' আর 'দেঊল'-এর জন্য পরিচিত।"
     legacy:
-      text: { en: "His feature film Deool received a National Film Award for Best Feature Film." }
+      text: { en: "His feature film Deool received a National Film Award for Best Feature Film.", hi: "उनकी फ़िल्म 'देऊळ' को सर्वश्रेष्ठ फ़ीचर फ़िल्म का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "তাঁর সিনেমা 'দেঊল' সেরা কাহিনিচিত্রের জাতীয় চলচ্চিত্র পুরস্কার পায়।" }
       items:
-        - { kind: "film", year: 2011, text: { en: "His feature film Deool (2011) received a National Film Award for Best Feature Film." }, source: { url: "https://en.wikipedia.org/wiki/Umesh_Vinayak_Kulkarni", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "He received a National Film Award for Best Debut Director for his short film Girni." }, source: { url: "https://en.wikipedia.org/wiki/Umesh_Vinayak_Kulkarni", accessed: "2026-11-15" } }
-        - { kind: "film", text: { en: "He is known for Marathi films including Valu, Vihir, Deool and Highway." }, source: { url: "https://en.wikipedia.org/wiki/Umesh_Vinayak_Kulkarni", accessed: "2026-11-15" } }
+        - { kind: "film", year: 2011, text: { en: "His feature film Deool (2011) received a National Film Award for Best Feature Film.", hi: "उनकी फ़िल्म 'देऊळ' (2011) को सर्वश्रेष्ठ फ़ीचर फ़िल्म का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "তাঁর সিনেমা 'দেঊল' (2011) সেরা কাহিনিচিত্রের জাতীয় চলচ্চিত্র পুরস্কার পায়।" }, source: { url: "https://en.wikipedia.org/wiki/Umesh_Vinayak_Kulkarni", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He received a National Film Award for Best Debut Director for his short film Girni.", hi: "उन्हें छोटी फ़िल्म 'गिरणी' के लिए सर्वश्रेष्ठ नए निर्देशक का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "ছোট সিনেমা 'গিরণী'-র জন্য তিনি সেরা নতুন পরিচালকের জাতীয় চলচ্চিত্র পুরস্কার পান।" }, source: { url: "https://en.wikipedia.org/wiki/Umesh_Vinayak_Kulkarni", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He is known for Marathi films including Valu, Vihir, Deool and Highway.", hi: "वे 'वळू', 'विहीर', 'देऊळ' और 'हायवे' जैसी मराठी फ़िल्मों के लिए जाने जाते हैं।", bn: "'বলূ', 'বিহীর', 'দেঊল' আর 'হাইওয়ে'-র মতো মারাঠি সিনেমার জন্য তিনি পরিচিত।" }, source: { url: "https://en.wikipedia.org/wiki/Umesh_Vinayak_Kulkarni", accessed: "2026-11-15" } }
   - id: "mr-sanjay-jadhav"
     name:
       mr: { text: "संजय जाधव", reading: "sañjay jādhav", ipa: "səɲdzəj dzad̪ʱəʋ" }
       en: { text: "Sanjay Jadhav" }
+      hi: { text: "संजय जाधव", reading: "sañjay jādhav" }
+      bn: { text: "সঞ্জয় যাধব", reading: "śoñyoy jādhob" }
     born: 1970
     living: true
     bio:
       en: "Sanjay Jadhav is a Marathi cinematographer, film director and producer, known for Duniyadari."
+      hi: "संजय जाधव मराठी सिनेमैटोग्राफ़र, फ़िल्म निर्देशक और निर्माता हैं, जो 'दुनियादारी' के लिए जाने जाते हैं।"
+      bn: "সঞ্জয় যাধব মারাঠি চিত্রগ্রাহক, পরিচালক আর প্রযোজক, 'দুনিয়াদারি'-র জন্য পরিচিত।"
     legacy:
-      text: { en: "He is best known for directing Duniyadari, a Marathi film released in 2013." }
+      text: { en: "He is best known for directing Duniyadari, a Marathi film released in 2013.", hi: "वे 2013 में आई मराठी फ़िल्म 'दुनियादारी' के निर्देशन के लिए सबसे ज़्यादा जाने जाते हैं।", bn: "তিনি সবচেয়ে পরিচিত 2013 সালে মুক্তি পাওয়া মারাঠি সিনেমা 'দুনিয়াদারি' পরিচালনার জন্য।" }
       items:
-        - { kind: "film", year: 2013, text: { en: "He is best known for directing Duniyadari (2013), a Marathi film." }, source: { url: "https://en.wikipedia.org/wiki/Sanjay_Jadhav", accessed: "2026-11-15" } }
-        - { kind: "film", year: 2014, text: { en: "He directed Pyaar Vali Love Story (2014) and Tu Hi Re (2015)." }, source: { url: "https://en.wikipedia.org/wiki/Sanjay_Jadhav", accessed: "2026-11-15" } }
-        - { kind: "other", year: 2023, text: { en: "In November 2023 he served as a jury member for the Indian Panorama Feature Films section at the 54th International Film Festival of India." }, source: { url: "https://en.wikipedia.org/wiki/Sanjay_Jadhav", accessed: "2026-11-15" } }
+        - { kind: "film", year: 2013, text: { en: "He is best known for directing Duniyadari (2013), a Marathi film.", hi: "वे मराठी फ़िल्म 'दुनियादारी' (2013) के निर्देशन के लिए सबसे ज़्यादा जाने जाते हैं।", bn: "তিনি সবচেয়ে পরিচিত মারাঠি সিনেমা 'দুনিয়াদারি' (2013) পরিচালনার জন্য।" }, source: { url: "https://en.wikipedia.org/wiki/Sanjay_Jadhav", accessed: "2026-11-15" } }
+        - { kind: "film", year: 2014, text: { en: "He directed Pyaar Vali Love Story (2014) and Tu Hi Re (2015).", hi: "उन्होंने 'प्यार वाली लव्ह स्टोरी' (2014) और 'तू ही रे' (2015) का निर्देशन किया।", bn: "তিনি 'প্যার ওয়ালি লাভ স্টোরি' (2014) আর 'তু হি রে' (2015) পরিচালনা করেন।" }, source: { url: "https://en.wikipedia.org/wiki/Sanjay_Jadhav", accessed: "2026-11-15" } }
+        - { kind: "other", year: 2023, text: { en: "In November 2023 he served as a jury member for the Indian Panorama Feature Films section at the 54th International Film Festival of India.", hi: "नवंबर 2023 में वे भारत के 54वें अंतरराष्ट्रीय फ़िल्म समारोह में इंडियन पैनोरमा फ़ीचर फ़िल्म वर्ग की जूरी में थे।", bn: "2023 সালের নভেম্বরে তিনি ভারতের 54তম আন্তর্জাতিক চলচ্চিত্র উৎসবে ইন্ডিয়ান প্যানোরামা কাহিনিচিত্র বিভাগের জুরি সদস্য ছিলেন।" }, source: { url: "https://en.wikipedia.org/wiki/Sanjay_Jadhav", accessed: "2026-11-15" } }
   - id: "mr-mahesh-manjrekar"
     name:
       mr: { text: "महेश मांजरेकर", reading: "maheś māñjrekar", ipa: "məɦeʃ maɲdzrekər" }
       en: { text: "Mahesh Manjrekar" }
+      hi: { text: "महेश मांजरेकर", reading: "mahēś māñjarēkar" }
+      bn: { text: "মহেশ মাঞ্জরেকর", reading: "moheś māñyorekor" }
     born: 1958
     living: true
     bio:
       en: "Mahesh Manjrekar is an Indian actor, film director, screenwriter and producer, who works mainly in Marathi cinema."
+      hi: "महेश मांजरेकर भारतीय अभिनेता, निर्देशक, पटकथा लेखक और निर्माता हैं, जो ज़्यादातर मराठी सिनेमा में काम करते हैं।"
+      bn: "মহেশ মাঞ্জরেকর ভারতীয় অভিনেতা, পরিচালক, চিত্রনাট্যকার আর প্রযোজক, প্রধানত মারাঠি সিনেমায় কাজ করেন।"
     legacy:
-      text: { en: "He is best known for directing Vaastav: The Reality, Astitva and Viruddh... Family Comes First." }
+      text: { en: "He is best known for directing Vaastav: The Reality, Astitva and Viruddh... Family Comes First.", hi: "वे 'वास्तव', 'अस्तित्व' और 'विरुद्ध' के निर्देशन के लिए सबसे ज़्यादा जाने जाते हैं।", bn: "তিনি সবচেয়ে পরিচিত 'বাস্তব', 'অস্তিত্ব' আর 'বিরুদ্ধ' পরিচালনার জন্য।" }
       items:
-        - { kind: "film", year: 1999, text: { en: "He is best known for directing Vaastav: The Reality (1999), Astitva (2000), and Viruddh... Family Comes First (2005)." }, source: { url: "https://en.wikipedia.org/wiki/Mahesh_Manjrekar", accessed: "2026-11-15" } }
-        - { kind: "other", text: { en: "He has won a National Film Award and numerous state and regional honours." }, source: { url: "https://en.wikipedia.org/wiki/Mahesh_Manjrekar", accessed: "2026-11-15" } }
-        - { kind: "other", year: 2023, text: { en: "In 2023 he received the V. Shantaram Award, Maharashtra's top cinema honour." }, source: { url: "https://en.wikipedia.org/wiki/Mahesh_Manjrekar", accessed: "2026-11-15" } }
+        - { kind: "film", year: 1999, text: { en: "He is best known for directing Vaastav: The Reality (1999), Astitva (2000), and Viruddh... Family Comes First (2005).", hi: "वे 'वास्तव' (1999), 'अस्तित्व' (2000) और 'विरुद्ध' (2005) के निर्देशन के लिए सबसे ज़्यादा जाने जाते हैं।", bn: "তিনি সবচেয়ে পরিচিত 'বাস্তব' (1999), 'অস্তিত্ব' (2000) আর 'বিরুদ্ধ' (2005) পরিচালনার জন্য।" }, source: { url: "https://en.wikipedia.org/wiki/Mahesh_Manjrekar", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He has won a National Film Award and numerous state and regional honours.", hi: "उन्हें एक राष्ट्रीय फ़िल्म पुरस्कार और कई राज्य और क्षेत्रीय सम्मान मिले हैं।", bn: "তিনি একটা জাতীয় চলচ্চিত্র পুরস্কার আর অনেক রাজ্য ও আঞ্চলিক সম্মান পেয়েছেন।" }, source: { url: "https://en.wikipedia.org/wiki/Mahesh_Manjrekar", accessed: "2026-11-15" } }
+        - { kind: "other", year: 2023, text: { en: "In 2023 he received the V. Shantaram Award, Maharashtra's top cinema honour.", hi: "2023 में उन्हें व्ही. शांताराम पुरस्कार मिला, महाराष्ट्र का सबसे बड़ा सिनेमा सम्मान।", bn: "2023 সালে তিনি ভি. শান্তারাম পুরস্কার পান, মহারাষ্ট্রের সেরা সিনেমা সম্মান।" }, source: { url: "https://en.wikipedia.org/wiki/Mahesh_Manjrekar", accessed: "2026-11-15" } }
   - id: "mr-vijay-tendulkar"
     name:
       mr: { text: "विजय तेंडुलकर", reading: "vijay teṇḍulkar", ipa: "ʋidzəj t̪eɳɖulkər" }
       en: { text: "Vijay Tendulkar" }
+      hi: { text: "विजय तेंडुलकर", reading: "vijay tēṇḍulkar" }
+      bn: { text: "বিজয় তেণ্ডুলকর", reading: "bijoy tenḍulkor" }
     born: 1928
     died: 2008
     era: "modern-period"
     bio:
       en: "Vijay Tendulkar (1928 to 2008) was a Marathi playwright, screenwriter and social commentator, best known for the play Ghashiram Kotwal."
+      hi: "विजय तेंडुलकर (1928 से 2008) मराठी नाटककार, पटकथा लेखक और समाज पर लिखने वाले थे, जो 'घाशीराम कोतवाल' नाटक के लिए सबसे ज़्यादा जाने जाते हैं।"
+      bn: "বিজয় তেণ্ডুলকর (1928 থেকে 2008) ছিলেন মারাঠি নাট্যকার, চিত্রনাট্যকার আর সমাজ-সমালোচক, 'ঘাশীরাম কোতোয়াল' নাটকের জন্য সবচেয়ে পরিচিত।"
     legacy:
-      text: { en: "His best-known plays, including Ghashiram Kotwal, have been performed over 6,000 times." }
+      text: { en: "His best-known plays, including Ghashiram Kotwal, have been performed over 6,000 times.", hi: "'घाशीराम कोतवाल' समेत उनके सबसे मशहूर नाटक 6,000 से ज़्यादा बार खेले गए हैं।", bn: "'ঘাশীরাম কোতোয়াল' সমেত তাঁর সবচেয়ে বিখ্যাত নাটকগুলো 6,000 বারের বেশি অভিনয় হয়েছে।" }
       items:
-        - { kind: "other", text: { en: "His best-known plays, including Ghashiram Kotwal, have been performed over 6,000 times in their original and translated versions." }, source: { url: "https://en.wikipedia.org/wiki/Vijay_Tendulkar", accessed: "2026-11-15" } }
-        - { kind: "film", year: 1977, text: { en: "He won the National Film Award for Best Screenplay in 1977 for the Hindi film Manthan." }, source: { url: "https://en.wikipedia.org/wiki/Vijay_Tendulkar", accessed: "2026-11-15" } }
-        - { kind: "other", year: 1984, text: { en: "He received the Padma Bhushan in 1984." }, source: { url: "https://en.wikipedia.org/wiki/Vijay_Tendulkar", accessed: "2026-11-15" } }
-        - { kind: "other", year: 1998, text: { en: "He received the Sangeet Natak Akademi Fellowship, the academy's highest award, in 1998." }, source: { url: "https://en.wikipedia.org/wiki/Vijay_Tendulkar", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "His best-known plays, including Ghashiram Kotwal, have been performed over 6,000 times in their original and translated versions.", hi: "'घाशीराम कोतवाल' समेत उनके सबसे मशहूर नाटक मूल और अनुवाद मिलाकर 6,000 से ज़्यादा बार खेले गए हैं।", bn: "'ঘাশীরাম কোতোয়াল' সমেত তাঁর সবচেয়ে বিখ্যাত নাটকগুলো মূল আর অনুবাদ মিলিয়ে 6,000 বারের বেশি অভিনয় হয়েছে।" }, source: { url: "https://en.wikipedia.org/wiki/Vijay_Tendulkar", accessed: "2026-11-15" } }
+        - { kind: "film", year: 1977, text: { en: "He won the National Film Award for Best Screenplay in 1977 for the Hindi film Manthan.", hi: "1977 में उन्हें हिंदी फ़िल्म 'मंथन' के लिए सर्वश्रेष्ठ पटकथा का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "1977 সালে হিন্দি সিনেমা 'মন্থন'-এর জন্য তিনি সেরা চিত্রনাট্যের জাতীয় চলচ্চিত্র পুরস্কার পান।" }, source: { url: "https://en.wikipedia.org/wiki/Vijay_Tendulkar", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1984, text: { en: "He received the Padma Bhushan in 1984.", hi: "1984 में उन्हें पद्म भूषण मिला।", bn: "1984 সালে তিনি পদ্মভূষণ পান।" }, source: { url: "https://en.wikipedia.org/wiki/Vijay_Tendulkar", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1998, text: { en: "He received the Sangeet Natak Akademi Fellowship, the academy's highest award, in 1998.", hi: "1998 में उन्हें संगीत नाटक अकादमी फ़ेलोशिप मिली, अकादमी का सबसे बड़ा सम्मान।", bn: "1998 সালে তিনি সঙ্গীত নাটক আকাদেমি ফেলোশিপ পান, আকাদেমির সর্বোচ্চ সম্মান।" }, source: { url: "https://en.wikipedia.org/wiki/Vijay_Tendulkar", accessed: "2026-11-15" } }
   - id: "mr-v-s-khandekar"
     name:
       mr: { text: "विष्णु सखाराम खांडेकर", reading: "viṣṇu sakhārām khāṇḍekar", ipa: "ʋiʂɳu səkʰaram kʰaɳɖekər" }
       en: { text: "V. S. Khandekar" }
+      hi: { text: "वि. स. खांडेकर", reading: "vi. sa. khāṇḍēkar" }
+      bn: { text: "বি. স. খাণ্ডেকর", reading: "bi. śo. khānḍekor" }
     born: 1898
     died: 1976
     era: "modern-period"
     bio:
       en: "V. S. Khandekar (1898 to 1976) was a Marathi novelist, best known for the novel Yayati."
+      hi: "वि. स. खांडेकर (1898 से 1976) मराठी उपन्यासकार थे, जो 'ययाति' उपन्यास के लिए सबसे ज़्यादा जाने जाते हैं।"
+      bn: "বি. স. খাণ্ডেকর (1898 থেকে 1976) ছিলেন মারাঠি ঔপন্যাসিক, 'যযাতি' উপন্যাসের জন্য সবচেয়ে পরিচিত।"
     legacy:
-      text: { en: "He was the first Marathi author to win the Jnanpith Award, in 1974, for his novel Yayati." }
+      text: { en: "He was the first Marathi author to win the Jnanpith Award, in 1974, for his novel Yayati.", hi: "1974 में 'ययाति' उपन्यास के लिए ज्ञानपीठ पुरस्कार पाने वाले वे पहले मराठी लेखक थे।", bn: "1974 সালে 'যযাতি' উপন্যাসের জন্য জ্ঞানপীঠ পুরস্কার পাওয়া তিনিই প্রথম মারাঠি লেখক।" }
       items:
-        - { kind: "other", year: 1974, text: { en: "He was the first Marathi author to win the Jnanpith Award, which he received in 1974 for his novel Yayati." }, source: { url: "https://en.wikipedia.org/wiki/V._S._Khandekar", accessed: "2026-11-15" } }
-        - { kind: "other", year: 1968, text: { en: "The Government of India awarded him the Padma Bhushan in 1968." }, source: { url: "https://en.wikipedia.org/wiki/V._S._Khandekar", accessed: "2026-11-15" } }
-        - { kind: "other", year: 1941, text: { en: "In 1941 he was elected president of the annual Marathi Sahitya Sammelan in Solapur." }, source: { url: "https://en.wikipedia.org/wiki/V._S._Khandekar", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1974, text: { en: "He was the first Marathi author to win the Jnanpith Award, which he received in 1974 for his novel Yayati.", hi: "वे ज्ञानपीठ पुरस्कार पाने वाले पहले मराठी लेखक थे; यह उन्हें 1974 में 'ययाति' उपन्यास के लिए मिला।", bn: "তিনিই প্রথম মারাঠি লেখক যিনি জ্ঞানপীঠ পুরস্কার পান, 1974 সালে, 'যযাতি' উপন্যাসের জন্য।" }, source: { url: "https://en.wikipedia.org/wiki/V._S._Khandekar", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1968, text: { en: "The Government of India awarded him the Padma Bhushan in 1968.", hi: "भारत सरकार ने 1968 में उन्हें पद्म भूषण दिया।", bn: "ভারত সরকার 1968 সালে তাঁকে পদ্মভূষণ দেয়।" }, source: { url: "https://en.wikipedia.org/wiki/V._S._Khandekar", accessed: "2026-11-15" } }
+        - { kind: "other", year: 1941, text: { en: "In 1941 he was elected president of the annual Marathi Sahitya Sammelan in Solapur.", hi: "1941 में वे सोलापुर के सालाना मराठी साहित्य सम्मेलन के अध्यक्ष चुने गए।", bn: "1941 সালে তিনি সোলাপুরের বার্ষিক মারাঠি সাহিত্য সম্মেলনের সভাপতি নির্বাচিত হন।" }, source: { url: "https://en.wikipedia.org/wiki/V._S._Khandekar", accessed: "2026-11-15" } }
   # Culture 4 (MR-013): creators added for the anonymous and traditional verse.
   - id: "mr-honaji-bala"
     name:
       mr: { text: "होनाजी बाळा", reading: "honāji bāḷā", ipa: "ɦonadʒi baɭa" }
       en: { text: "Honaji Bala" }
+      hi: { text: "होनाजी बाळा", reading: "hōnājī bāḷā" }
+      bn: { text: "হোনাজি বালা", reading: "honāji bālā" }
     born: 1754
     died: 1844
     bio:
       en: "Honaji Bala was a Marathi poet and shahir, known for lavani and powada songs (1754 to 1844)."
+      hi: "होनाजी बाळा मराठी कवि और शाहीर थे, जो लावणी और पोवाड़ों के लिए जाने जाते हैं (1754 से 1844)।"
+      bn: "হোনাজি বালা ছিলেন মারাঠি কবি আর শাহীর, লাবণী আর পোওয়াড়া গানের জন্য পরিচিত (1754 থেকে 1844)।"
     legacy:
-      text: { en: "He is known for his contributions to lavani music, and he composed over 200 lavani and powada songs." }
+      text: { en: "He is known for his contributions to lavani music, and he composed over 200 lavani and powada songs.", hi: "वे लावणी संगीत में अपने योगदान के लिए जाने जाते हैं, और उन्होंने 200 से ज़्यादा लावणी और पोवाड़े रचे।", bn: "লাবণী গানে অবদানের জন্য তিনি পরিচিত, আর 200-র বেশি লাবণী ও পোওয়াড়া রচনা করেন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says Honaji composed over 200 lavani and powada songs." }, source: { url: "https://en.wikipedia.org/wiki/Honaji_Bala", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article says he introduced the tabla in place of the dholki in lavani performance." }, source: { url: "https://en.wikipedia.org/wiki/Honaji_Bala", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says Honaji composed over 200 lavani and powada songs.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार होनाजी ने 200 से ज़्यादा लावणी और पोवाड़े रचे।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী হোনাজি 200-র বেশি লাবণী আর পোওয়াড়া রচনা করেন।" }, source: { url: "https://en.wikipedia.org/wiki/Honaji_Bala", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he introduced the tabla in place of the dholki in lavani performance.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उन्होंने लावणी में ढोलकी की जगह तबला शुरू किया।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি লাবণীতে ঢোলকির বদলে তবলা আনেন।" }, source: { url: "https://en.wikipedia.org/wiki/Honaji_Bala", accessed: "2026-11-16" } }
   - id: "mr-amrutrai"
     name:
       mr: { text: "अमृतराय", reading: "amrutrāy", ipa: "əmrut̪raj" }
       en: { text: "Amrutrai" }
+      hi: { text: "अमृतराय", reading: "amrutrāy" }
+      bn: { text: "অমৃতরায়", reading: "omritrāy" }
     born: 1698
     died: { year: 1753, circa: true }
     era: "sant-kavya"
     bio:
       en: "Amrutrai was a saint of Paithan whose padas are printed in an 1883 anthology of verse by several poets on Marathi Wikisource."
+      hi: "अमृतराय पैठण के संत थे, जिनके पद 1883 के कई कवियों के संग्रह में छपे हैं, मराठी विकिस्रोत पर।"
+      bn: "অমৃতরায় ছিলেন পৈঠণের সন্ত, তাঁর পদ 1883 সালের নানা কবির সংকলনে ছাপা, মারাঠি উইকিসংকলনে।"
     legacy:
-      text: { en: "The Marathi Wikipedia article calls him a saint of Paithan." }
+      text: { en: "The Marathi Wikipedia article calls him a saint of Paithan.", hi: "मराठी विकिपीडिया का लेख उन्हें पैठण का संत बताता है।", bn: "মারাঠি উইকিপিডিয়ার নিবন্ধ তাঁকে পৈঠণের সন্ত বলে।" }
       items:
-        - { kind: "other", text: { en: "The Marathi Wikipedia article says he was a saint of Paithan, where it gives his death, on the Godavari." }, source: { url: "https://mr.wikipedia.org/wiki/अमृतराय", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The Marathi Wikipedia article says he was a saint of Paithan, where it gives his death, on the Godavari.", hi: "मराठी विकिपीडिया के लेख के अनुसार वे गोदावरी के किनारे पैठण के संत थे, और उनकी मृत्यु भी वहीं हुई।", bn: "মারাঠি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি গোদাবরীর তীরে পৈঠণের সন্ত ছিলেন, আর তাঁর মৃত্যুও সেখানেই।" }, source: { url: "https://mr.wikipedia.org/wiki/अमृतराय", accessed: "2026-11-16" } }
   - id: "mr-vaman-pandit"
     name:
       mr: { text: "वामन पंडित", reading: "vāman paṇḍit", ipa: "ʋamən pəɳɖit̪" }
       en: { text: "Vaman Pandit" }
+      hi: { text: "वामन पंडित", reading: "vāman paṇḍit" }
+      bn: { text: "বামন পণ্ডিত", reading: "bāmon ponḍit" }
     born: 1608
     died: 1695
     era: "sant-kavya"
     bio:
       en: "Vaman Pandit (1608 to 1695) was a Marathi scholar and poet; his Yatharthadipika is a commentary on the Bhagavadgita."
+      hi: "वामन पंडित (1608 से 1695) मराठी विद्वान और कवि थे; उनकी 'यथार्थदीपिका' भगवद्गीता की टीका है।"
+      bn: "বামন পণ্ডিত (1608 থেকে 1695) ছিলেন মারাঠি পণ্ডিত আর কবি; তাঁর 'যথার্থদীপিকা' ভগবদ্গীতার টীকা।"
     legacy:
-      text: { en: "His most significant work is a commentary on the Bhagavadgita." }
+      text: { en: "His most significant work is a commentary on the Bhagavadgita.", hi: "उनका सबसे अहम काम भगवद्गीता की टीका है।", bn: "তাঁর সবচেয়ে গুরুত্বপূর্ণ কাজ ভগবদ্গীতার একটা টীকা।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article calls his Yatharthadipika his most significant work, a commentary on the Bhagavadgita." }, source: { url: "https://en.wikipedia.org/wiki/Vaman_Pandit", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls his Yatharthadipika his most significant work, a commentary on the Bhagavadgita.", hi: "अंग्रेज़ी विकिपीडिया का लेख भगवद्गीता की टीका 'यथार्थदीपिका' को उनका सबसे अहम काम बताता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ ভগবদ্গীতার টীকা 'যথার্থদীপিকা'-কে তাঁর সবচেয়ে গুরুত্বপূর্ণ কাজ বলে।" }, source: { url: "https://en.wikipedia.org/wiki/Vaman_Pandit", accessed: "2026-11-16" } }
   - id: "mr-namdev"
     name:
       mr: { text: "नामदेव", reading: "nāmdev", ipa: "namd̪eʋ" }
       en: { text: "Namdev" }
+      hi: { text: "नामदेव", reading: "nāmdēv" }
+      bn: { text: "নামদেব", reading: "nāmdeb" }
     born: { year: 1270, circa: true }
     died: { year: 1350, circa: true }
     era: "sant-kavya"
     bio:
       en: "Namdev is a traditionally dated Varkari saint-poet (c. 1270 to c. 1350), known for devotional songs set to music."
+      hi: "नामदेव वारकरी संत कवि थे (परंपरा के अनुसार लगभग 1270 से लगभग 1350), जो संगीत में बँधे भक्ति गीतों के लिए जाने जाते हैं।"
+      bn: "নামদেব ছিলেন ওয়ারকরী সন্ত কবি (প্রথা অনুযায়ী আনুমানিক 1270 থেকে 1350), সুর দেওয়া ভক্তিগানের জন্য পরিচিত।"
     legacy:
-      text: { en: "Some of his hymns are included in the Guru Granth Sahib." }
+      text: { en: "Some of his hymns are included in the Guru Granth Sahib.", hi: "उनके कुछ भजन गुरु ग्रंथ साहिब में शामिल हैं।", bn: "তাঁর কিছু ভজন গুরু গ্রন্থ সাহিবে আছে।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says some hymns of Namdev are included in the Guru Granth Sahib." }, source: { url: "https://en.wikipedia.org/wiki/Namdev", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says some hymns of Namdev are included in the Guru Granth Sahib.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार नामदेव के कुछ भजन गुरु ग्रंथ साहिब में शामिल हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী নামদেবের কিছু ভজন গুরু গ্রন্থ সাহিবে আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Namdev", accessed: "2026-11-16" } }
   # Recommendations (MR-061): creators of the films, plays and books recommended.
   - id: "mr-kusumagraj"
     name:
       en: { text: "Vishnu Vaman Shirwadkar" }
+      hi: { text: "विष्णु वामन शिरवाडकर", reading: "viṣṇu vāman śirvāḍkar" }
+      bn: { text: "বিষ্ণু বামন শিরওয়াড়কর", reading: "biśnu bāmon śirooyāṛkor" }
     born: 1912
     died: 1999
     bio:
       en: "Vishnu Vaman Shirwadkar, known by his pen name Kusumagraj, was a Marathi poet, playwright and novelist (1912 to 1999)."
+      hi: "विष्णु वामन शिरवाडकर, जो 'कुसुमाग्रज' नाम से लिखते थे, मराठी कवि, नाटककार और उपन्यासकार थे (1912 से 1999)।"
+      bn: "বিষ্ণু বামন শিরওয়াড়কর, যিনি 'কুসুমাগ্রজ' ছদ্মনামে লিখতেন, ছিলেন মারাঠি কবি, নাট্যকার আর ঔপন্যাসিক (1912 থেকে 1999)।"
     legacy:
-      text: { en: "He wrote 18 plays and six one-act plays, according to the English Wikipedia article." }
+      text: { en: "He wrote 18 plays and six one-act plays, according to the English Wikipedia article.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उन्होंने 18 नाटक और छह एकांकी लिखे।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি 18টা নাটক আর ছটা একাঙ্ক নাটক লেখেন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he wrote 18 plays and six one-act plays." }, source: { url: "https://en.wikipedia.org/wiki/Kusumagraj", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he wrote 18 plays and six one-act plays.", hi: "अंग्रेज़ी विकिपीडिया के लेख में लिखा है कि उन्होंने 18 नाटक और छह एकांकी लिखे।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধে আছে, তিনি 18টা নাটক আর ছটা একাঙ্ক নাটক লেখেন।" }, source: { url: "https://en.wikipedia.org/wiki/Kusumagraj", accessed: "2026-11-16" } }
   - id: "mr-purushottam-darvhekar"
     name:
       en: { text: "Purushottam Darvhekar" }
+      hi: { text: "पुरुषोत्तम दारव्हेकर", reading: "puruṣōttam dāravhēkar" }
+      bn: { text: "পুরুষোত্তম দারভেকর", reading: "puruśottom dārbhekor" }
     born: 1926
     died: 1999
     bio:
       en: "Purushottam Darvhekar (1926 to 1999) was an Indian writer and producer of classical and semi-classical musical plays."
+      hi: "पुरुषोत्तम दारव्हेकर (1926 से 1999) शास्त्रीय और उपशास्त्रीय संगीत नाटकों के भारतीय लेखक और निर्माता थे।"
+      bn: "পুরুষোত্তম দারভেকর (1926 থেকে 1999) ছিলেন শাস্ত্রীয় আর উপশাস্ত্রীয় সংগীতনাটকের ভারতীয় লেখক ও প্রযোজক।"
     legacy:
-      text: { en: "He is credited with a revival of Marathi musical theatre in the 1960s, according to the English Wikipedia article." }
+      text: { en: "He is credited with a revival of Marathi musical theatre in the 1960s, according to the English Wikipedia article.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार 1960 के दशक में मराठी संगीत नाटक को फिर से ज़िंदा करने का श्रेय उन्हें जाता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী 1960-এর দশকে মারাঠি সংগীতনাটক ফিরিয়ে আনার কৃতিত্ব তাঁর।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he is credited with a revival of the Marathi musical theatre (sangeet natya) in the 1960s." }, source: { url: "https://en.wikipedia.org/wiki/Purushottam_Darvhekar", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he is credited with a revival of the Marathi musical theatre (sangeet natya) in the 1960s.", hi: "अंग्रेज़ी विकिपीडिया के लेख में लिखा है कि 1960 के दशक में मराठी संगीत नाट्य को फिर से ज़िंदा करने का श्रेय उन्हें जाता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধে আছে, 1960-এর দশকে মারাঠি সংগীতনাট্য ফিরিয়ে আনার কৃতিত্ব তাঁকে দেওয়া হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Purushottam_Darvhekar", accessed: "2026-11-16" } }
   - id: "mr-shivaji-sawant"
     name:
       en: { text: "Shivaji Sawant" }
+      hi: { text: "शिवाजी सावंत", reading: "śivājī sāvant" }
+      bn: { text: "শিবাজি সাবন্ত", reading: "śibāji śābonto" }
     born: 1940
     died: 2002
     bio:
       en: "Shivaji Sawant (1940 to 2002) was a Marathi novelist and dramatist, known for the novel Mrutyunjay."
+      hi: "शिवाजी सावंत (1940 से 2002) मराठी उपन्यासकार और नाटककार थे, जो 'मृत्युंजय' उपन्यास के लिए जाने जाते हैं।"
+      bn: "শিবাজি সাবন্ত (1940 থেকে 2002) ছিলেন মারাঠি ঔপন্যাসিক আর নাট্যকার, 'মৃত্যুঞ্জয়' উপন্যাসের জন্য পরিচিত।"
     legacy:
-      text: { en: "He is known as the author of the novel Mrutyunjay, and his other noted works include the novel Chhava." }
+      text: { en: "He is known as the author of the novel Mrutyunjay, and his other noted works include the novel Chhava.", hi: "वे 'मृत्युंजय' उपन्यास के लेखक के रूप में जाने जाते हैं, और उनकी दूसरी मशहूर रचनाओं में 'छावा' उपन्यास है।", bn: "তিনি 'মৃত্যুঞ্জয়' উপন্যাসের লেখক হিসেবে পরিচিত, আর তাঁর অন্য বিখ্যাত লেখার মধ্যে আছে 'ছাবা' উপন্যাস।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he is known as Mrutyunjaykaar, the author of the novel Mrutyunjay, and that his other noted works are Chhava and Yugandhar." }, source: { url: "https://en.wikipedia.org/wiki/Shivaji_Sawant", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he is known as Mrutyunjaykaar, the author of the novel Mrutyunjay, and that his other noted works are Chhava and Yugandhar.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार वे 'मृत्युंजय' के लेखक होने के नाते 'मृत्युंजयकार' कहलाते हैं, और उनकी दूसरी मशहूर रचनाएँ 'छावा' और 'युगंधर' हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী 'মৃত্যুঞ্জয়' উপন্যাসের লেখক বলে তাঁকে 'মৃত্যুঞ্জয়কার' বলা হয়, আর তাঁর অন্য বিখ্যাত লেখা 'ছাবা' আর 'যুগন্ধর'।" }, source: { url: "https://en.wikipedia.org/wiki/Shivaji_Sawant", accessed: "2026-11-16" } }
   - id: "mr-jabbar-patel"
     name:
       en: { text: "Jabbar Patel" }
+      hi: { text: "जब्बार पटेल", reading: "jabbār paṭēl" }
+      bn: { text: "জব্বার পটেল", reading: "jobbār poṭel" }
     born: 1942
     living: true
     bio:
       en: "Jabbar Patel is an Indian film director and former paediatrician, born in 1942."
+      hi: "जब्बार पटेल भारतीय फ़िल्म निर्देशक हैं, पहले बच्चों के डॉक्टर थे, जन्म 1942।"
+      bn: "জব্বার পটেল ভারতীয় সিনেমার পরিচালক, আগে শিশু চিকিৎসক ছিলেন, জন্ম 1942 সালে।"
     legacy:
-      text: { en: "He has received several accolades, including seven National Film Awards." }
+      text: { en: "He has received several accolades, including seven National Film Awards.", hi: "उन्हें कई सम्मान मिले हैं, जिनमें सात राष्ट्रीय फ़िल्म पुरस्कार हैं।", bn: "তিনি অনেক সম্মান পেয়েছেন, তার মধ্যে সাতটা জাতীয় চলচ্চিত্র পুরস্কার।" }
       items:
-        - { kind: "film", text: { en: "The English Wikipedia article says he has received several accolades, including seven National Film Awards." }, source: { url: "https://en.wikipedia.org/wiki/Jabbar_Patel", accessed: "2026-11-16" } }
+        - { kind: "film", text: { en: "The English Wikipedia article says he has received several accolades, including seven National Film Awards.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उन्हें कई सम्मान मिले हैं, जिनमें सात राष्ट्रीय फ़िल्म पुरस्कार हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি অনেক সম্মান পেয়েছেন, তার মধ্যে সাতটা জাতীয় চলচ্চিত্র পুরস্কার।" }, source: { url: "https://en.wikipedia.org/wiki/Jabbar_Patel", accessed: "2026-11-16" } }
   - id: "mr-v-shantaram"
     name:
       en: { text: "V. Shantaram" }
+      hi: { text: "व्ही. शांताराम", reading: "vhī. śāntārām" }
+      bn: { text: "ভি. শান্তারাম", reading: "bhi. śāntārām" }
     born: 1901
     died: 1990
     bio:
       en: "V. Shantaram (1901 to 1990) was an Indian film director, producer, screenwriter and actor."
+      hi: "व्ही. शांताराम (1901 से 1990) भारतीय फ़िल्म निर्देशक, निर्माता, पटकथा लेखक और अभिनेता थे।"
+      bn: "ভি. শান্তারাম (1901 থেকে 1990) ছিলেন ভারতীয় সিনেমার পরিচালক, প্রযোজক, চিত্রনাট্যকার আর অভিনেতা।"
     legacy:
-      text: { en: "His films include Pinjara (1972), according to the English Wikipedia article." }
+      text: { en: "His films include Pinjara (1972), according to the English Wikipedia article.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उनकी फ़िल्मों में 'पिंजरा' (1972) शामिल है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তাঁর সিনেমার মধ্যে আছে 'পিঞ্জরা' (1972)।" }
       items:
-        - { kind: "film", year: 1972, text: { en: "The English Wikipedia article lists his films, including Pinjara (1972)." }, source: { url: "https://en.wikipedia.org/wiki/V._Shantaram", accessed: "2026-11-16" } }
+        - { kind: "film", year: 1972, text: { en: "The English Wikipedia article lists his films, including Pinjara (1972).", hi: "अंग्रेज़ी विकिपीडिया के लेख में उनकी फ़िल्मों की सूची है, जिसमें 'पिंजरा' (1972) है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধে তাঁর সিনেমার তালিকা আছে, তাতে 'পিঞ্জরা' (1972)-ও আছে।" }, source: { url: "https://en.wikipedia.org/wiki/V._Shantaram", accessed: "2026-11-16" } }
   - id: "mr-nishikant-kamat"
     name:
       en: { text: "Nishikant Kamat" }
+      hi: { text: "निशिकांत कामत", reading: "niśikānt kāmat" }
+      bn: { text: "নিশিকান্ত কামত", reading: "niśikānto kāmot" }
     born: 1970
     died: 2020
     bio:
       en: "Nishikant Kamat (1970 to 2020) was an Indian filmmaker and actor."
+      hi: "निशिकांत कामत (1970 से 2020) भारतीय फ़िल्मकार और अभिनेता थे।"
+      bn: "নিশিকান্ত কামত (1970 থেকে 2020) ছিলেন ভারতীয় চলচ্চিত্রকার আর অভিনেতা।"
     legacy:
-      text: { en: "The English Wikipedia article reports his death in August 2020." }
+      text: { en: "The English Wikipedia article reports his death in August 2020.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उनका निधन अगस्त 2020 में हुआ।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি 2020 সালের অগস্টে মারা যান।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article reports that he died on 17 August 2020." }, source: { url: "https://en.wikipedia.org/wiki/Nishikant_Kamat", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article reports that he died on 17 August 2020.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उनका निधन 17 अगस्त 2020 को हुआ।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি 2020 সালের 17 অগস্ট মারা যান।" }, source: { url: "https://en.wikipedia.org/wiki/Nishikant_Kamat", accessed: "2026-11-16" } }
   # Culture 3 addendum 1 (MR-R1, 2026-11-16): creators added for the modern verse.
   - id: "mr-balkavi"
     name:
       mr: { text: "बालकवी", reading: "bālkavi", ipa: "balkəʋi" }
       en: { text: "Balkavi" }
+      hi: { text: "बालकवी", reading: "bālakvī" }
+      bn: { text: "বালকবি", reading: "bālokbi" }
     born: 1890
     died: 1918
     era: "modern-period"
     bio:
       en: "Balkavi, Trimbak Bapuji Thombre (1890 to 1918), was a Marathi poet from Jalgaon district, known for exuberant verse such as Phulrani."
+      hi: "बालकवी, त्र्यंबक बापूजी ठोंबरे (1890 से 1918), जळगाव ज़िले के मराठी कवि थे, जो 'फुलराणी' जैसी उमंग भरी कविताओं के लिए जाने जाते हैं।"
+      bn: "বালকবি, ত্র্যম্বক বাপূজি ঠোম্বরে (1890 থেকে 1918), ছিলেন জলগাঁও জেলার মারাঠি কবি, 'ফুলরাণী'-র মতো উচ্ছল কবিতার জন্য পরিচিত।"
     legacy:
-      text: { en: "His poems were incorporated in Balbharati school textbooks, according to the English Wikipedia article." }
+      text: { en: "His poems were incorporated in Balbharati school textbooks, according to the English Wikipedia article.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उनकी कविताएँ 'बालभारती' की स्कूली किताबों में शामिल की गईं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তাঁর কবিতা 'বালভারতী' স্কুলপাঠ্য বইয়ে রাখা হয়।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says his poems were incorporated in Balbharati school textbooks." }, source: { url: "https://en.wikipedia.org/wiki/Trimbak_Bapuji_Thombre", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article lists Phulrani and Audumber among his notable works." }, source: { url: "https://en.wikipedia.org/wiki/Trimbak_Bapuji_Thombre", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article says Kanhoba Ranchoddas Kirtikar gave him the title Balkavi at a poetic assembly in Jalgaon, when he was 17." }, source: { url: "https://en.wikipedia.org/wiki/Trimbak_Bapuji_Thombre", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says his poems were incorporated in Balbharati school textbooks.", hi: "अंग्रेज़ी विकिपीडिया के लेख में लिखा है कि उनकी कविताएँ 'बालभारती' की स्कूली किताबों में शामिल की गईं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধে আছে, তাঁর কবিতা 'বালভারতী' স্কুলপাঠ্য বইয়ে রাখা হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Trimbak_Bapuji_Thombre", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article lists Phulrani and Audumber among his notable works.", hi: "अंग्रेज़ी विकिपीडिया का लेख 'फुलराणी' और 'औदुंबर' को उनकी मशहूर रचनाओं में गिनता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ 'ফুলরাণী' আর 'ঔদুম্বর'-কে তাঁর বিখ্যাত লেখার মধ্যে রাখে।" }, source: { url: "https://en.wikipedia.org/wiki/Trimbak_Bapuji_Thombre", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says Kanhoba Ranchoddas Kirtikar gave him the title Balkavi at a poetic assembly in Jalgaon, when he was 17.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार जब वे 17 साल के थे, जळगाव के कवि सम्मेलन में कान्होबा रणछोडदास कीर्तिकर ने उन्हें 'बालकवी' की उपाधि दी।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী, তাঁর বয়স যখন 17, জলগাঁওয়ের কবি সম্মেলনে কান্হোবা রণছোড়দাস কীর্তিকর তাঁকে 'বালকবি' উপাধি দেন।" }, source: { url: "https://en.wikipedia.org/wiki/Trimbak_Bapuji_Thombre", accessed: "2026-11-16" } }
 
   - id: "mr-ram-ganesh-gadkari"
     name:
       mr: { text: "राम गणेश गडकरी", reading: "rām gaṇeś gaḍkari", ipa: "ram ɡəɳeʃ ɡəɖkəri" }
       en: { text: "Ram Ganesh Gadkari" }
+      hi: { text: "राम गणेश गडकरी", reading: "rām gaṇēś gaḍakrī" }
+      bn: { text: "রাম গণেশ গড়করী", reading: "rām goneś goṛokri" }
     born: 1885
     died: 1919
     era: "modern-period"
     bio:
       en: "Ram Ganesh Gadkari (1885 to 1919) was a Marathi poet, playwright and humorist, who wrote poetry under the pen name Govindagraj."
+      hi: "राम गणेश गडकरी (1885 से 1919) मराठी कवि, नाटककार और हास्य लेखक थे, जो 'गोविंदाग्रज' नाम से कविता लिखते थे।"
+      bn: "রাম গণেশ গড়করী (1885 থেকে 1919) ছিলেন মারাঠি কবি, নাট্যকার আর রসরচনাকার, 'গোবিন্দাগ্রজ' ছদ্মনামে কবিতা লিখতেন।"
     legacy:
-      text: { en: "He completed four plays, and Vijay Tendulkar considered him the greatest poet-dramatist in an Indian language after Kalidas." }
+      text: { en: "He completed four plays, and Vijay Tendulkar considered him the greatest poet-dramatist in an Indian language after Kalidas.", hi: "उन्होंने चार नाटक पूरे किए, और विजय तेंडुलकर उन्हें कालिदास के बाद किसी भारतीय भाषा का सबसे बड़ा कवि-नाटककार मानते थे।", bn: "তিনি চারটে নাটক শেষ করেন, আর বিজয় তেণ্ডুলকর তাঁকে কালিদাসের পরে ভারতীয় ভাষার সেরা কবি-নাট্যকার মনে করতেন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he wrote poetry under the pen name Govindagraj and humorous articles under the name Balakram." }, source: { url: "https://en.wikipedia.org/wiki/Ram_Ganesh_Gadkari", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article says he completed four plays, including Ekach Pyala and Bhava Bandhan." }, source: { url: "https://en.wikipedia.org/wiki/Ram_Ganesh_Gadkari", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article says Vijay Tendulkar considers him the greatest poet-dramatist in any Indian language after Kalidas." }, source: { url: "https://en.wikipedia.org/wiki/Ram_Ganesh_Gadkari", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article says the Gadkari Rangayatan drama theatre in Thane, built in 1979, is named after him." }, source: { url: "https://en.wikipedia.org/wiki/Ram_Ganesh_Gadkari", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he wrote poetry under the pen name Govindagraj and humorous articles under the name Balakram.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार वे 'गोविंदाग्रज' नाम से कविता और 'बाळकराम' नाम से हास्य लेख लिखते थे।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি 'গোবিন্দাগ্রজ' নামে কবিতা আর 'বালকরাম' নামে রসরচনা লিখতেন।" }, source: { url: "https://en.wikipedia.org/wiki/Ram_Ganesh_Gadkari", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he completed four plays, including Ekach Pyala and Bhava Bandhan.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उन्होंने चार नाटक पूरे किए, जिनमें 'एकच प्याला' और 'भावबंधन' हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি চারটে নাটক শেষ করেন, তার মধ্যে 'একচ প্যালা' আর 'ভাববন্ধন'।" }, source: { url: "https://en.wikipedia.org/wiki/Ram_Ganesh_Gadkari", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says Vijay Tendulkar considers him the greatest poet-dramatist in any Indian language after Kalidas.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार विजय तेंडुलकर उन्हें कालिदास के बाद किसी भी भारतीय भाषा का सबसे बड़ा कवि-नाटककार मानते हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী বিজয় তেণ্ডুলকর তাঁকে কালিদাসের পরে যে কোনও ভারতীয় ভাষার সেরা কবি-নাট্যকার মনে করেন।" }, source: { url: "https://en.wikipedia.org/wiki/Ram_Ganesh_Gadkari", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says the Gadkari Rangayatan drama theatre in Thane, built in 1979, is named after him.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार ठाणे का 'गडकरी रंगायतन' थिएटर, जो 1979 में बना, उन्हीं के नाम पर है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী ঠাণের 'গড়করী রঙ্গায়তন' নাট্যশালা, 1979 সালে তৈরি, তাঁর নামে।" }, source: { url: "https://en.wikipedia.org/wiki/Ram_Ganesh_Gadkari", accessed: "2026-11-16" } }
 
   # Culture 4 addendum 1 (MR-R1, 2026-11-16): Eknath added for the verse of his Bhavartha Ramayan.
   - id: "mr-eknath"
     name:
       mr: { text: "एकनाथ", reading: "eknāth", ipa: "eknat̪ʰ" }
       en: { text: "Eknath" }
+      hi: { text: "एकनाथ", reading: "ēknāth" }
+      bn: { text: "একনাথ", reading: "eknāth" }
     born: { year: 1533, circa: true }
     died: { year: 1599, circa: true }
     era: "sant-kavya"
     bio:
       en: "Eknath (c. 1533 to c. 1599) was a Marathi saint, philosopher and poet from Paithan, known for the Eknathi Bhagavata and the Bhavartha Ramayana."
+      hi: "एकनाथ (लगभग 1533 से लगभग 1599) पैठण के मराठी संत, दार्शनिक और कवि थे, जो 'एकनाथी भागवत' और 'भावार्थ रामायण' के लिए जाने जाते हैं।"
+      bn: "একনাথ (আনুমানিক 1533 থেকে 1599) ছিলেন পৈঠণের মারাঠি সন্ত, দার্শনিক আর কবি, 'একনাথী ভাগবত' আর 'ভাবার্থ রামায়ণ'-এর জন্য পরিচিত।"
     legacy:
-      text: { en: "He composed the Bhavartha Ramayana and the Eknathi Bhagavata, and he argued for the worth of Marathi as a literary language." }
+      text: { en: "He composed the Bhavartha Ramayana and the Eknathi Bhagavata, and he argued for the worth of Marathi as a literary language.", hi: "उन्होंने 'भावार्थ रामायण' और 'एकनाथी भागवत' रचे, और साहित्य की भाषा के रूप में मराठी की क़द्र के लिए आवाज़ उठाई।", bn: "তিনি 'ভাবার্থ রামায়ণ' আর 'একনাথী ভাগবত' রচনা করেন, আর সাহিত্যের ভাষা হিসেবে মারাঠির মর্যাদার পক্ষে সওয়াল করেন।" }
       items:
-        - { kind: "other", text: { en: "The English Wikipedia article says he composed Rukmini Swayamwar Hastamalak, a literary piece of 764 owee (poetic metre)." }, source: { url: "https://en.wikipedia.org/wiki/Eknath", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article says he tried to shift the emphasis of Marathi literature from a spiritual to a narrative style of composition." }, source: { url: "https://en.wikipedia.org/wiki/Eknath", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article says he introduced a new form of devotional melodies called Bharood." }, source: { url: "https://en.wikipedia.org/wiki/Eknath", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article says he claimed that Marathi is worthy of expressing the highest sentiments." }, source: { url: "https://en.wikipedia.org/wiki/Eknath", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he composed Rukmini Swayamwar Hastamalak, a literary piece of 764 owee (poetic metre).", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उन्होंने 'रुक्मिणी स्वयंवर हस्तामलक' रचा, 764 ओवी (एक छंद) की रचना।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি 'রুক্মিণী স্বয়ম্বর হস্তামলক' রচনা করেন, 764টা ওবির (এক ছন্দ) সাহিত্য।" }, source: { url: "https://en.wikipedia.org/wiki/Eknath", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he tried to shift the emphasis of Marathi literature from a spiritual to a narrative style of composition.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उन्होंने मराठी साहित्य का ज़ोर आध्यात्मिक से कथात्मक शैली की ओर ले जाने की कोशिश की।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি মারাঠি সাহিত্যের ঝোঁক আধ্যাত্মিক থেকে গল্প বলার ধরনের দিকে নিতে চেয়েছিলেন।" }, source: { url: "https://en.wikipedia.org/wiki/Eknath", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he introduced a new form of devotional melodies called Bharood.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उन्होंने 'भारूड' नाम के भक्ति गीतों की नई शैली शुरू की।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি 'ভারূড়' নামে নতুন ধরনের ভক্তিগান শুরু করেন।" }, source: { url: "https://en.wikipedia.org/wiki/Eknath", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article says he claimed that Marathi is worthy of expressing the highest sentiments.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार उनका कहना था कि मराठी ऊँचे से ऊँचे भाव कहने के लायक़ है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী তিনি বলতেন, সবচেয়ে উঁচু ভাব প্রকাশের যোগ্যতা মারাঠির আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Eknath", accessed: "2026-11-16" } }
   # Recommendations wave 5 (addendum 4, section A, 2026-11-16): creators with dates from the addendum's pages.
   - id: "mr-ajay-atul"
     name:
       en: { text: "Ajay-Atul" }
+      hi: { text: "अजय-अतुल", reading: "ajay-atul" }
+      bn: { text: "অজয়-অতুল", reading: "ojoy-otul" }
     born: 1976
     living: true
     bio:
       en: "Ajay-Atul is a Marathi music composer duo of the brothers Ajay Ashok Gogavale (born 1976) and Atul Ashok Gogavale (born 1974)."
+      hi: "अजय-अतुल दो भाइयों, अजय अशोक गोगावले (जन्म 1976) और अतुल अशोक गोगावले (जन्म 1974), की मराठी संगीतकार जोड़ी है।"
+      bn: "অজয়-অতুল হল দুই ভাই অজয় অশোক গোগাবলে (জন্ম 1976) আর অতুল অশোক গোগাবলে (জন্ম 1974)-র মারাঠি সুরকার জুটি।"
     legacy:
-      text: { en: "The duo composed the title songs of Sairat (2016) and Chandramukhi (2022)." }
+      text: { en: "The duo composed the title songs of Sairat (2016) and Chandramukhi (2022).", hi: "इस जोड़ी ने 'सैराट' (2016) और 'चंद्रमुखी' (2022) के शीर्षक गीतों का संगीत दिया।", bn: "এই জুটি 'সৈরাট' (2016) আর 'চন্দ্রমুখী' (2022)-র শীর্ষসংগীতে সুর দিয়েছে।" }
       items:
-        - { kind: "film", year: 2016, text: { en: "They composed Sairat Zaala Ji, the title song of the 2016 Marathi film Sairat." }, source: { url: "https://en.wikipedia.org/wiki/Sairat_Zaala_Ji", accessed: "2026-11-16" } }
-        - { kind: "music", year: 2022, text: { en: "They composed Chandra, the title song of the 2022 Marathi film Chandramukhi." }, source: { url: "https://en.wikipedia.org/wiki/Chandra_(song)", accessed: "2026-11-16" } }
-        - { kind: "music", text: { en: "They composed Kombadi Palali, from the soundtrack of the comedy film Jatra: Hyalagaad Re Tyalagaad." }, source: { url: "https://en.wikipedia.org/wiki/Kombadi_Palali", accessed: "2026-11-16" } }
+        - { kind: "film", year: 2016, text: { en: "They composed Sairat Zaala Ji, the title song of the 2016 Marathi film Sairat.", hi: "उन्होंने 2016 की मराठी फ़िल्म 'सैराट' के शीर्षक गीत 'सैराट झालं जी' का संगीत दिया।", bn: "2016 সালের মারাঠি সিনেমা 'সৈরাট'-এর শীর্ষসংগীত 'সৈরাট ঝালং জী'-তে সুর তাঁদের।" }, source: { url: "https://en.wikipedia.org/wiki/Sairat_Zaala_Ji", accessed: "2026-11-16" } }
+        - { kind: "music", year: 2022, text: { en: "They composed Chandra, the title song of the 2022 Marathi film Chandramukhi.", hi: "उन्होंने 2022 की मराठी फ़िल्म 'चंद्रमुखी' के शीर्षक गीत 'चंद्रा' का संगीत दिया।", bn: "2022 সালের মারাঠি সিনেমা 'চন্দ্রমুখী'-র শীর্ষসংগীত 'চন্দ্রা'-তে সুর তাঁদের।" }, source: { url: "https://en.wikipedia.org/wiki/Chandra_(song)", accessed: "2026-11-16" } }
+        - { kind: "music", text: { en: "They composed Kombadi Palali, from the soundtrack of the comedy film Jatra: Hyalagaad Re Tyalagaad.", hi: "उन्होंने कॉमेडी फ़िल्म 'जत्रा: ह्यालागाड रे त्यालागाड' के गाने 'कोंबडी पळाली' का संगीत दिया।", bn: "হাসির সিনেমা 'জত্রা: হ্যালাগাড রে ত্যালাগাড'-এর গান 'কোম্বডী পলালী'-তে সুর তাঁদের।" }, source: { url: "https://en.wikipedia.org/wiki/Kombadi_Palali", accessed: "2026-11-16" } }
   - id: "mr-suresh-bhat"
     name:
       en: { text: "Suresh Bhat" }
+      hi: { text: "सुरेश भट", reading: "surēś bhaṭ" }
+      bn: { text: "সুরেশ ভট", reading: "śureś bhoṭ" }
     born: 1932
     died: 2003
     bio:
       en: "Suresh Bhat (1932 to 2003) was a Marathi poet from the state of Maharashtra."
+      hi: "सुरेश भट (1932 से 2003) महाराष्ट्र के मराठी कवि थे।"
+      bn: "সুরেশ ভট (1932 থেকে 2003) ছিলেন মহারাষ্ট্রের মারাঠি কবি।"
     legacy:
-      text: { en: "He wrote the poem of the Marathi Abhimaangeet, a song in praise of the Marathi language." }
+      text: { en: "He wrote the poem of the Marathi Abhimaangeet, a song in praise of the Marathi language.", hi: "मराठी भाषा की तारीफ़ के गीत 'मराठी अभिमानगीत' की कविता उन्होंने लिखी।", bn: "মারাঠি ভাষার প্রশংসার গান 'মারাঠি অভিমানগীত'-এর কবিতা তাঁর লেখা।" }
       items:
-        - { kind: "music", year: 2010, text: { en: "He wrote Marathi Abhimaangeet, which Kaushal Inamdar set to music, and which was sung by 112 established singers and a chorus of 356." }, source: { url: "https://en.wikipedia.org/wiki/Marathi_Abhimaangeet", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article gives his dates as 15 April 1932 to 14 March 2003." }, source: { url: "https://en.wikipedia.org/wiki/Suresh_Bhat", accessed: "2026-11-16" } }
+        - { kind: "music", year: 2010, text: { en: "He wrote Marathi Abhimaangeet, which Kaushal Inamdar set to music, and which was sung by 112 established singers and a chorus of 356.", hi: "उन्होंने 'मराठी अभिमानगीत' लिखा, जिसका संगीत कौशल इनामदार ने दिया और जिसे 112 जाने-माने गायकों और 356 लोगों के कोरस ने गाया।", bn: "তিনি 'মারাঠি অভিমানগীত' লেখেন, সুর দেন কৌশল ইনামদার, আর গেয়েছেন 112 জন প্রতিষ্ঠিত গায়ক ও 356 জনের কোরাস।" }, source: { url: "https://en.wikipedia.org/wiki/Marathi_Abhimaangeet", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article gives his dates as 15 April 1932 to 14 March 2003.", hi: "अंग्रेज़ी विकिपीडिया के लेख में उनकी तारीख़ें 15 अप्रैल 1932 से 14 मार्च 2003 दी हैं।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধে তাঁর জন্ম-মৃত্যু 15 এপ্রিল 1932 থেকে 14 মার্চ 2003।" }, source: { url: "https://en.wikipedia.org/wiki/Suresh_Bhat", accessed: "2026-11-16" } }
   - id: "mr-kaushal-inamdar"
     name:
       en: { text: "Kaushal Inamdar" }
+      hi: { text: "कौशल इनामदार", reading: "kauśal ināmdār" }
+      bn: { text: "কৌশল ইনামদার", reading: "kouśol ināmdār" }
     born: 1971
     living: true
     bio:
       en: "Kaushal Inamdar is an Indian music composer and singer, born in 1971."
+      hi: "कौशल इनामदार भारतीय संगीतकार और गायक हैं, जन्म 1971।"
+      bn: "কৌশল ইনামদার ভারতীয় সুরকার আর গায়ক, জন্ম 1971 সালে।"
     legacy:
-      text: { en: "He composed the music of the Marathi Abhimaangeet." }
+      text: { en: "He composed the music of the Marathi Abhimaangeet.", hi: "उन्होंने 'मराठी अभिमानगीत' का संगीत दिया।", bn: "'মারাঠি অভিমানগীত'-এ সুর তাঁর।" }
       items:
-        - { kind: "music", year: 2010, text: { en: "He set Marathi Abhimaangeet, written by Suresh Bhat, to music; it was released in Thane on 27 February 2010, on Marathi Bhasha Diwas." }, source: { url: "https://en.wikipedia.org/wiki/Marathi_Abhimaangeet", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article calls him an Indian music composer and singer." }, source: { url: "https://en.wikipedia.org/wiki/Kaushal_Inamdar", accessed: "2026-11-16" } }
+        - { kind: "music", year: 2010, text: { en: "He set Marathi Abhimaangeet, written by Suresh Bhat, to music; it was released in Thane on 27 February 2010, on Marathi Bhasha Diwas.", hi: "उन्होंने सुरेश भट के लिखे 'मराठी अभिमानगीत' का संगीत दिया; यह 27 फ़रवरी 2010 को, मराठी भाषा दिवस पर, ठाणे में जारी हुआ।", bn: "সুরেশ ভটের লেখা 'মারাঠি অভিমানগীত'-এ তিনি সুর দেন; 2010 সালের 27 ফেব্রুয়ারি, মারাঠি ভাষা দিবসে, ঠাণেতে প্রকাশিত হয়।" }, source: { url: "https://en.wikipedia.org/wiki/Marathi_Abhimaangeet", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls him an Indian music composer and singer.", hi: "अंग्रेज़ी विकिपीडिया का लेख उन्हें भारतीय संगीतकार और गायक बताता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁকে ভারতীয় সুরকার আর গায়ক বলে।" }, source: { url: "https://en.wikipedia.org/wiki/Kaushal_Inamdar", accessed: "2026-11-16" } }
   - id: "mr-hridaynath-mangeshkar"
     name:
       en: { text: "Hridaynath Mangeshkar" }
+      hi: { text: "हृदयनाथ मंगेशकर", reading: "hrudaynāth maṅgēśkar" }
+      bn: { text: "হৃদয়নাথ মঙ্গেশকর", reading: "hridoynāth moṅgeśkor" }
     born: 1937
     living: true
     bio:
       en: "Hridaynath Mangeshkar is an Indian music director and singer, born in 1937."
+      hi: "हृदयनाथ मंगेशकर भारतीय संगीतकार और गायक हैं, जन्म 1937।"
+      bn: "হৃদয়নাথ মঙ্গেশকর ভারতীয় সংগীত পরিচালক আর গায়ক, জন্ম 1937 সালে।"
     legacy:
-      text: { en: "He composed the popular songs of the 1977 Marathi film Jait Re Jait." }
+      text: { en: "He composed the popular songs of the 1977 Marathi film Jait Re Jait.", hi: "उन्होंने 1977 की मराठी फ़िल्म 'जैत रे जैत' के लोकप्रिय गानों का संगीत दिया।", bn: "1977 সালের মারাঠি সিনেমা 'জৈত রে জৈত'-এর জনপ্রিয় গানের সুর তাঁর।" }
       items:
-        - { kind: "music", year: 1977, text: { en: "The popular songs of Jait Re Jait are composed by him, with most of the lyrics by N. D. Mahanor." }, source: { url: "https://en.wikipedia.org/wiki/Jait_Re_Jait", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article calls him an Indian music director and singer." }, source: { url: "https://en.wikipedia.org/wiki/Hridaynath_Mangeshkar", accessed: "2026-11-16" } }
+        - { kind: "music", year: 1977, text: { en: "The popular songs of Jait Re Jait are composed by him, with most of the lyrics by N. D. Mahanor.", hi: "'जैत रे जैत' के लोकप्रिय गानों का संगीत उनका है, और ज़्यादातर बोल ना. धों. महानोर के।", bn: "'জৈত রে জৈত'-এর জনপ্রিয় গানের সুর তাঁর, বেশিরভাগ কথা না. ধোঁ. মহানোরের।" }, source: { url: "https://en.wikipedia.org/wiki/Jait_Re_Jait", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls him an Indian music director and singer.", hi: "अंग्रेज़ी विकिपीडिया का लेख उन्हें भारतीय संगीत निर्देशक और गायक बताता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁকে ভারতীয় সংগীত পরিচালক আর গায়ক বলে।" }, source: { url: "https://en.wikipedia.org/wiki/Hridaynath_Mangeshkar", accessed: "2026-11-16" } }
   - id: "mr-kedar-shinde"
     name:
       en: { text: "Kedar Shinde" }
+      hi: { text: "केदार शिंदे", reading: "kēdār śindē" }
+      bn: { text: "কেদার শিন্ডে", reading: "kedār śinḍe" }
     born: 1973
     living: true
     bio:
       en: "Kedar Shinde is an Indian film director and screenwriter from Mumbai, born in 1973."
+      hi: "केदार शिंदे मुंबई के भारतीय फ़िल्म निर्देशक और पटकथा लेखक हैं, जन्म 1973।"
+      bn: "কেদার শিন্ডে মুম্বইয়ের ভারতীয় পরিচালক আর চিত্রনাট্যকার, জন্ম 1973 সালে।"
     legacy:
-      text: { en: "He directed the comedy film Jatra: Hyalagaad Re Tyalagaad." }
+      text: { en: "He directed the comedy film Jatra: Hyalagaad Re Tyalagaad.", hi: "उन्होंने कॉमेडी फ़िल्म 'जत्रा: ह्यालागाड रे त्यालागाड' का निर्देशन किया।", bn: "তিনি হাসির সিনেমা 'জত্রা: হ্যালাগাড রে ত্যালাগাড' পরিচালনা করেন।" }
       items:
-        - { kind: "film", text: { en: "He directed the comedy film Jatra: Hyalagaad Re Tyalagaad, whose soundtrack includes Kombadi Palali." }, source: { url: "https://en.wikipedia.org/wiki/Kombadi_Palali", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The English Wikipedia article calls him an Indian film director and screenwriter from Mumbai." }, source: { url: "https://en.wikipedia.org/wiki/Kedar_Shinde", accessed: "2026-11-16" } }
+        - { kind: "film", text: { en: "He directed the comedy film Jatra: Hyalagaad Re Tyalagaad, whose soundtrack includes Kombadi Palali.", hi: "उन्होंने कॉमेडी फ़िल्म 'जत्रा: ह्यालागाड रे त्यालागाड' का निर्देशन किया, जिसमें 'कोंबडी पळाली' गाना है।", bn: "তিনি হাসির সিনেমা 'জত্রা: হ্যালাগাড রে ত্যালাগাড' পরিচালনা করেন, যাতে 'কোম্বডী পলালী' গানটা আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Kombadi_Palali", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The English Wikipedia article calls him an Indian film director and screenwriter from Mumbai.", hi: "अंग्रेज़ी विकिपीडिया का लेख उन्हें मुंबई का भारतीय फ़िल्म निर्देशक और पटकथा लेखक बताता है।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ তাঁকে মুম্বইয়ের ভারতীয় পরিচালক আর চিত্রনাট্যকার বলে।" }, source: { url: "https://en.wikipedia.org/wiki/Kedar_Shinde", accessed: "2026-11-16" } }
   - id: "mr-rajesh-mapuskar"
     name:
       en: { text: "Rajesh Mapuskar" }
+      hi: { text: "राजेश मापुस्कर", reading: "rājēś māpuskar" }
+      bn: { text: "রাজেশ মাপুসকর", reading: "rājeś māpuśkor" }
     born: 1968
     living: true
     bio:
       en: "Rajesh Mapuskar is an Indian film writer, director and producer, born in 1968."
+      hi: "राजेश मापुस्कर भारतीय फ़िल्म लेखक, निर्देशक और निर्माता हैं, जन्म 1968।"
+      bn: "রাজেশ মাপুসকর ভারতীয় সিনেমার লেখক, পরিচালক আর প্রযোজক, জন্ম 1968 সালে।"
     legacy:
-      text: { en: "He wrote and directed the 2016 Marathi comedy drama Ventilator." }
+      text: { en: "He wrote and directed the 2016 Marathi comedy drama Ventilator.", hi: "उन्होंने 2016 की मराठी कॉमेडी-ड्रामा 'व्हेंटिलेटर' लिखी और निर्देशित की।", bn: "2016 সালের মারাঠি হাসি-কান্নার সিনেমা 'ভেন্টিলেটর' তাঁর লেখা আর পরিচালনা।" }
       items:
-        - { kind: "film", year: 2016, text: { en: "He wrote and directed the 2016 Marathi-language comedy drama film Ventilator." }, source: { url: "https://en.wikipedia.org/wiki/Ventilator_(2016_film)", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "He was born on 26 September 1968 in Shrivardhan, a village in coastal Maharashtra." }, source: { url: "https://en.wikipedia.org/wiki/Rajesh_Mapuskar", accessed: "2026-11-16" } }
+        - { kind: "film", year: 2016, text: { en: "He wrote and directed the 2016 Marathi-language comedy drama film Ventilator.", hi: "उन्होंने 2016 की मराठी भाषा की कॉमेडी-ड्रामा फ़िल्म 'व्हेंटिलेटर' लिखी और निर्देशित की।", bn: "2016 সালের মারাঠি ভাষার হাসি-কান্নার সিনেমা 'ভেন্টিলেটর' তিনি লেখেন আর পরিচালনা করেন।" }, source: { url: "https://en.wikipedia.org/wiki/Ventilator_(2016_film)", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "He was born on 26 September 1968 in Shrivardhan, a village in coastal Maharashtra.", hi: "उनका जन्म 26 सितंबर 1968 को महाराष्ट्र के तटीय गाँव श्रीवर्धन में हुआ।", bn: "তাঁর জন্ম 1968 সালের 26 সেপ্টেম্বর, মহারাষ্ট্রের উপকূলের গ্রাম শ্রীবর্ধনে।" }, source: { url: "https://en.wikipedia.org/wiki/Rajesh_Mapuskar", accessed: "2026-11-16" } }
   - id: "mr-v-g-damle"
     name:
       mr: { text: "विष्णूपंत गोविंद दामले", reading: "viṣṇupant govind dāmle", ipa: "ʋiʂɳupənt̪ ɡoʋind̪ d̪amle" }
       en: { text: "Vishnupant Govind Damle" }
+      hi: { text: "विष्णुपंत गोविंद दामले", reading: "viṣṇupant gōvind dāmlē" }
+      bn: { text: "বিষ্ণুপন্ত গোবিন্দ দামলে", reading: "biśnuponto gobindo dāmle" }
     born: 1892
     died: 1945
     bio:
       en: "Vishnupant Govind Damle (1892 to 1945) co-directed the 1936 film Sant Tukaram and the 1940 film Sant Dnyaneshwar with Sheikh Fattelal."
+      hi: "विष्णुपंत गोविंद दामले (1892 से 1945) ने शेख़ फ़त्तेलाल के साथ 1936 की फ़िल्म 'संत तुकाराम' और 1940 की फ़िल्म 'संत ज्ञानेश्वर' का निर्देशन किया।"
+      bn: "বিষ্ণুপন্ত গোবিন্দ দামলে (1892 থেকে 1945) শেখ ফত্তেলালের সঙ্গে 1936 সালের 'সন্ত তুকারাম' আর 1940 সালের 'সন্ত জ্ঞানেশ্বর' সিনেমা পরিচালনা করেন।"
     legacy:
-      text: { en: "He co-directed the devotional films Sant Tukaram (1936) and Sant Dnyaneshwar (1940)." }
+      text: { en: "He co-directed the devotional films Sant Tukaram (1936) and Sant Dnyaneshwar (1940).", hi: "उन्होंने भक्ति फ़िल्मों 'संत तुकाराम' (1936) और 'संत ज्ञानेश्वर' (1940) का सह-निर्देशन किया।", bn: "তিনি ভক্তির সিনেমা 'সন্ত তুকারাম' (1936) আর 'সন্ত জ্ঞানেশ্বর' (1940)-এর সহ-পরিচালক।" }
       items:
-        - { kind: "film", year: 1940, text: { en: "The English Wikipedia article says Sant Dnyaneshwar was directed by him and Sheikh Fattelal, and produced by Prabhat Film Company." }, source: { url: "https://en.wikipedia.org/wiki/Sant_Dnyaneshwar_(film)", accessed: "2026-11-16" } }
-        - { kind: "film", year: 1936, text: { en: "The Marathi Wikipedia article says Sant Tukaram was made in 1936 under the Prabhat Film Company banner by him and Sheikh Fattelal." }, source: { url: "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%A4_%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%AE_(%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%9F)", accessed: "2026-11-16" } }
-        - { kind: "other", text: { en: "The Marathi Wikipedia article gives his dates as 14 October 1892 to 5 July 1945." }, source: { url: "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%82%E0%A4%AA%E0%A4%82%E0%A4%A4_%E0%A4%97%E0%A5%8B%E0%A4%B5%E0%A4%BF%E0%A4%82%E0%A4%A6_%E0%A4%A6%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87", accessed: "2026-11-16" } }
+        - { kind: "film", year: 1940, text: { en: "The English Wikipedia article says Sant Dnyaneshwar was directed by him and Sheikh Fattelal, and produced by Prabhat Film Company.", hi: "अंग्रेज़ी विकिपीडिया के लेख के अनुसार 'संत ज्ञानेश्वर' का निर्देशन उन्होंने और शेख़ फ़त्तेलाल ने किया, और निर्माता प्रभात फ़िल्म कंपनी थी।", bn: "ইংরেজি উইকিপিডিয়ার নিবন্ধ অনুযায়ী 'সন্ত জ্ঞানেশ্বর' পরিচালনা করেন তিনি আর শেখ ফত্তেলাল, প্রযোজক প্রভাত ফিল্ম কোম্পানি।" }, source: { url: "https://en.wikipedia.org/wiki/Sant_Dnyaneshwar_(film)", accessed: "2026-11-16" } }
+        - { kind: "film", year: 1936, text: { en: "The Marathi Wikipedia article says Sant Tukaram was made in 1936 under the Prabhat Film Company banner by him and Sheikh Fattelal.", hi: "मराठी विकिपीडिया के लेख के अनुसार 'संत तुकाराम' 1936 में प्रभात फ़िल्म कंपनी के बैनर तले उन्होंने और शेख़ फ़त्तेलाल ने बनाई।", bn: "মারাঠি উইকিপিডিয়ার নিবন্ধ অনুযায়ী 'সন্ত তুকারাম' 1936 সালে প্রভাত ফিল্ম কোম্পানির ব্যানারে তিনি আর শেখ ফত্তেলাল বানান।" }, source: { url: "https://mr.wikipedia.org/wiki/%E0%A4%B8%E0%A4%82%E0%A4%A4_%E0%A4%A4%E0%A5%81%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BE%E0%A4%AE_(%E0%A4%9A%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%9F)", accessed: "2026-11-16" } }
+        - { kind: "other", text: { en: "The Marathi Wikipedia article gives his dates as 14 October 1892 to 5 July 1945.", hi: "मराठी विकिपीडिया के लेख में उनकी तारीख़ें 14 अक्टूबर 1892 से 5 जुलाई 1945 दी हैं।", bn: "মারাঠি উইকিপিডিয়ার নিবন্ধে তাঁর জন্ম-মৃত্যু 14 অক্টোবর 1892 থেকে 5 জুলাই 1945।" }, source: { url: "https://mr.wikipedia.org/wiki/%E0%A4%B5%E0%A4%BF%E0%A4%B7%E0%A5%8D%E0%A4%A3%E0%A5%82%E0%A4%AA%E0%A4%82%E0%A4%A4_%E0%A4%97%E0%A5%8B%E0%A4%B5%E0%A4%BF%E0%A4%82%E0%A4%A6_%E0%A4%A6%E0%A4%BE%E0%A4%AE%E0%A4%B2%E0%A5%87", accessed: "2026-11-16" } }

@@ -1,0 +1,19 @@
+schema: 1
+id: "te-bn-grammar-past-continuous"
+kind: "layer"
+core: "te-grammar-past-continuous"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ঘটমান অতীত: আমি করছিলাম"
+description: "আমি খাচ্ছিলাম, ও আসছিল: অতীতের কোনও সময়ে যা চলছিল। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "ঘটমান অতীত"
+  slot_name: "পুরুষ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "cheeyadam": "করা"
+    "velladam": "যাওয়া"
+    "raavadam": "আসা"
+    "tinadam": "খাওয়া"
+  notes: "এতে ক্রিয়ার -తూ (-tū)-যুক্ত রূপ বসে, তারপর ఉండు (uṇḍu, থাকা), পুরাঘটিতের মতো একই রূপে: అప్పుడు నేను తింటూ ఉన్నాను (appuḍu nēnu tiṇṭū unnānu), আমি তখন খাচ্ছিলাম। সময়ের শব্দ అప్పుడు (appuḍu), 'তখন', বাক্যটাকে অতীত করে; সেটা না থাকলে একই শব্দ বর্তমানও মনে হতে পারে, তাই অতীতের বাক্যে সময়টা বলে দেওয়া হয়। ঘটমান বর্তমানে এর বদলে -తున్నాను (-tunnānu) বসে। చేస్తూ (cēstū)-তে মূল বদলায় చేయడం (cēyaḍaṁ) থেকে, వస్తూ (vastū)-তে రావడం (rāvaḍaṁ) থেকে আর తింటూ (tiṇṭū)-তে తినడం (tinaḍaṁ) থেকে; వెళ్ళడం (veḷḷaḍaṁ) থেকে হয় వెళ్తూ (veḷtū)।"

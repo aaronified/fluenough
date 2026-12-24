@@ -1,0 +1,27 @@
+schema: 1
+id: "kn-bn-grammar-demonstratives"
+kind: "layer"
+core: "kn-grammar-demonstratives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "এটা আর ওটা"
+description: "ಈ (ī) আর ಆ (ā), আর এদের থেকে তৈরি শব্দ: এটা, এখানে, এভাবে, এতটা। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "কাছে আর দূরে"
+  slot_name: "কাছে না দূরে"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "before-noun": "বিশেষ্যের আগে"
+    "thing": "একটা জিনিস"
+    "things": "অনেক জিনিস"
+    "man": "পুরুষ"
+    "woman": "মহিলা"
+    "people": "অনেক লোক, বা সম্মান দিয়ে একজন"
+    "place": "জায়গা"
+    "direction": "দিক"
+    "manner": "ধরন"
+    "amount": "পরিমাণ"
+    "time": "সময়"
+    "kind": "রকম"
+  notes: "কাছের জিনিসের শব্দ শুরু হয় ಇ- (i-) বা ಈ- (ī-) দিয়ে, দূরের জিনিসের ಅ- (a-) বা ಆ- (ā-) দিয়ে; 'এভাবে' আর 'ওভাবে'-তে h জোড়ে: ಹೀಗೆ (hīge), ಹಾಗೆ (hāge)। ಈ (ī) আর ಆ (ā) বিশেষ্যের আগে বসে, কখনও বদলায় না: ಈ ಪುಸ್ತಕ (ī pustaka), এই বই; ಆ ಮನೆ (ā mane), ওই বাড়ি। দূরের শব্দগুলোই রোজকার 'ও', 'ওটা' আর 'ওঁরা'।"

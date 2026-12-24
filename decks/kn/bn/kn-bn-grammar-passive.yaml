@@ -1,0 +1,22 @@
+schema: 1
+id: "kn-bn-grammar-passive"
+kind: "layer"
+core: "kn-grammar-passive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কর্মবাচ্য: করা হল"
+description: "কী করা হল বা কী করা হয় তা বলা, কে করল তা না বলে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "কর্মবাচ্য"
+  slot_name: "কাল"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "maadu": "করা"
+    "bare": "লেখা"
+    "oodu": "পড়া"
+    "tinnu": "খাওয়া"
+    "kudi": "পান করা; খাওয়া (জল, চা)"
+    "noodu": "দেখা"
+    "kodu": "দেওয়া"
+  notes: "কর্মবাচ্যে ক্রিয়ার মূল রূপ বসে, তারপর অতীতে ಆಯಿತು (āyitu) বা বর্তমানে ಆಗುತ್ತದೆ (āguttade): ಮಾಡಲಾಯಿತು (māḍalāyitu), করা হল, আর ಮಾಡಲಾಗುತ್ತದೆ (māḍalāguttade), করা হয়। কে করল তা বলা হয় না: ಪುಸ್ತಕ ಓದಲಾಯಿತು (pustaka ōdalāyitu), বইটা পড়া হল।"

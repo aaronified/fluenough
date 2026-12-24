@@ -1,0 +1,18 @@
+schema: 1
+id: "te-bn-grammar-continuous"
+kind: "layer"
+core: "te-grammar-continuous"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ঘটমান বর্তমান"
+description: "আমি করছি, ও আসছে: এখন যা চলছে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "ঘটমান বর্তমান"
+  slot_name: "পুরুষ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "cheeyadam": "করা"
+    "velladam": "যাওয়া"
+    "raavadam": "আসা"
+  notes: "ক্রিয়া চলে কর্তার পুরুষ আর বচন মেনে। প্রথম পুরুষে ছেলেদের জন্য -డు (-ḍu), আর মেয়ে ও জিনিস দুয়ের জন্যই -ది (-di): ఆమె వచ్చింది (āme vaccindi), అది వచ్చింది (adi vaccindi)। বহুবচন বা সম্মানের మీరు (mīru)-এর সঙ্গে বহুবচনের ক্রিয়া বসে। মেয়ে ও জিনিসের রূপটা -తున్నది (-tunnadi)-ও লেখা হয়: చేస్తున్నది (cēstunnadi)।"

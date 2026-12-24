@@ -1,0 +1,27 @@
+schema: 1
+id: "kn-hi-grammar-demonstratives"
+kind: "layer"
+core: "kn-grammar-demonstratives"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "यह और वह"
+description: "ಈ (ī) और ಆ (ā), और इनसे बने शब्द: यह वाला, यहाँ, ऐसे, इतना। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "पास और दूर"
+  slot_name: "पास या दूर"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "before-noun": "संज्ञा से पहले"
+    "thing": "एक चीज़"
+    "things": "कई चीज़ें"
+    "man": "आदमी"
+    "woman": "औरत"
+    "people": "कई लोग, या आदर से एक व्यक्ति"
+    "place": "जगह"
+    "direction": "दिशा"
+    "manner": "तरीक़ा"
+    "amount": "मात्रा"
+    "time": "समय"
+    "kind": "क़िस्म"
+  notes: "पास की चीज़ों के शब्द ಇ- (i-) या ಈ- (ī-) से शुरू होते हैं, दूर की चीज़ों के ಅ- (a-) या ಆ- (ā-) से; 'ऐसे' और 'वैसे' में h जुड़ता है: ಹೀಗೆ (hīge), ಹಾಗೆ (hāge)। ಈ (ī) और ಆ (ā) संज्ञा से पहले आते हैं और कभी नहीं बदलते: ಈ ಪುಸ್ತಕ (ī pustaka), यह किताब; ಆ ಮನೆ (ā mane), वह घर। दूर वाले शब्द ही रोज़मर्रा के 'वह' और 'वे' भी हैं।"

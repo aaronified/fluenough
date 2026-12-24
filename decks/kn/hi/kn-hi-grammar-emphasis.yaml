@@ -1,0 +1,21 @@
+schema: 1
+id: "kn-hi-grammar-emphasis"
+kind: "layer"
+core: "kn-grammar-emphasis"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "ज़ोर देना: सिर्फ़, भी"
+description: "सिर्फ़ एक चीज़, या साथ में दूसरी भी: सिर्फ़ पानी, पानी भी। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ज़ोर"
+  slot_name: "मतलब"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "neeru": "पानी"
+    "haalu": "दूध"
+    "pustaka": "किताब"
+    "mane": "घर"
+    "avanu": "वह (पुरुष)"
+    "avalu": "वह (महिला)"
+  notes: "'सिर्फ़' के लिए शब्द के बाद ಮಾತ್ರ (mātra) लगाते हैं: ನೀರು ಮಾತ್ರ (nīru mātra), सिर्फ़ पानी। 'भी' के लिए उसके बाद ಕೂಡ (kūḍa): ನೀರು ಕೂಡ (nīru kūḍa), पानी भी। ज़ोर वाले शब्द से पहले का शब्द नहीं बदलता।"

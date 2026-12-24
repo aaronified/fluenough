@@ -1,0 +1,29 @@
+schema: 1
+id: "te-bn-grammar-pronoun-forms"
+kind: "layer"
+core: "te-grammar-pronoun-forms"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সর্বনাম: আমার, -কে, সঙ্গে"
+description: "বিশেষ্যের আগে, আর '-কে', কর্ম আর 'সঙ্গে' বোঝাতে আমি, তুমি, ও, ওটা আর ওরা কীভাবে বদলায়। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "রূপ"
+  slots:
+    "gen": "{meaning}: বিশেষ্যের আগের রূপ (-র)"
+    "ki": "{meaning}: -কে, জন্য"
+    "ni": "{meaning}: কর্মের রূপ"
+    "to": "{meaning}: সঙ্গে"
+rules:
+  "te-rule-pronoun-gen":
+    name: "-র: আমার, তোমার, ওর (বিশেষ্যের আগে)"
+    explanation: "বিশেষ্যের আগে সর্বনাম বদলে যায়: {1}, 'আমি', থেকে {2}, {3} থেকে {4}, {5} থেকে {6}, আর {7} থেকে {8}: {9}, আমার নাম। {10} আর {11} একই থাকে।"
+  "te-rule-pronoun-dat":
+    name: "-కు (-ku): -কে, জন্য"
+    explanation: "{1} থেকে {2}, 'আমাকে', আর {3} থেকে {4}। কার কী আছে বা কী ভালো লাগে, তেলুগুতে এই রূপেই বলে: {5}, আমার গাড়ি আছে।"
+  "te-rule-pronoun-acc":
+    name: "-ను (-nu): কর্মের রূপ"
+    explanation: "{1} থেকে {2}, {3} থেকে {4}, আর {5} থেকে {6}: {7}, আমাকে দেখো।"
+  "te-rule-pronoun-with":
+    name: "-తో (-tō): সঙ্গে, দিয়ে"
+    explanation: "{1} থেকে {2}, 'আমার সঙ্গে', {3} থেকে {4} আর {5} থেকে {6}: {7}, আমার সঙ্গে আসুন।"

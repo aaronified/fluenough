@@ -1,0 +1,20 @@
+schema: 1
+id: "kn-bn-grammar-ordinals"
+kind: "layer"
+core: "kn-grammar-ordinals"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ক্রম: প্রথম, দ্বিতীয়"
+description: "প্রথম, দ্বিতীয়, তৃতীয়: বিশেষ্যের আগের রূপ, আর মুখের ছোট রূপ। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ক্রমবাচক সংখ্যা"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "ondu": "এক: প্রথম"
+    "eradu": "দুই: দ্বিতীয়"
+    "mooru": "তিন: তৃতীয়"
+    "naalku": "চার: চতুর্থ"
+    "aidu": "পাঁচ: পঞ্চম"
+  notes: "বিশেষ্যের আগে ক্রমবাচক সংখ্যা শেষ হয় ಅ (a) দিয়ে, যেমন ಎರಡನೆಯ ದಿನ (eraḍaneya dina), দ্বিতীয় দিন। মুখের কথায় ছোট হয়ে ನೇ (nē), যেমন ಎರಡನೇ ದಿನ (eraḍanē dina)। 'প্রথম' ಒಂದು (ondu) থেকে আসে না: সেটা ಮೊದಲನೆಯ (modalaneya), এসেছে ಮೊದಲು (modalu) (আগে) থেকে।"

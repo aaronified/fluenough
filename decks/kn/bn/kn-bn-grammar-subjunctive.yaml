@@ -1,0 +1,24 @@
+schema: 1
+id: "kn-bn-grammar-subjunctive"
+kind: "layer"
+core: "kn-grammar-subjunctive"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "'চলো যাই' আর 'আসুক'-এর রূপ"
+description: "প্রস্তাব আর ইচ্ছে: চলো যাই, ও আসুক। একটা রূপ 'আমরা'-র জন্য, আরেকটা 'ও' আর 'ওরা'-র জন্য। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ইচ্ছে আর প্রস্তাবের রূপ"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "maadu": "করা"
+    "hoogu": "যাওয়া"
+    "baru": "আসা"
+    "noodu": "দেখা"
+    "tinnu": "খাওয়া"
+    "kudi": "পান করা; খাওয়া (জল, চা)"
+    "bare": "লেখা"
+    "oodu": "পড়া"
+    "kodu": "দেওয়া"
+  notes: "সবার জন্য প্রস্তাব হলে ক্রিয়ার 'আমরা'-র রূপ: ಹೋಗೋಣ (hōgōṇa), চলো যাই। ইচ্ছে, বা অন্য কারও জন্য আদেশ হলে অন্য রূপ: ಬರಲಿ (barali), ও আসুক। প্রথম রূপ শুধু 'আমরা'-র জন্য; দ্বিতীয়টা 'ও' আর 'ওরা'-র জন্য।"

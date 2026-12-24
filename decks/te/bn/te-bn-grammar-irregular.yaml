@@ -1,0 +1,21 @@
+schema: 1
+id: "te-bn-grammar-irregular"
+kind: "layer"
+core: "te-grammar-irregular"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অনিয়মিত ক্রিয়া"
+description: "যে চলতি ক্রিয়াগুলোর মূল এক কাল থেকে আরেক কালে বদলায়। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "অনিয়মিত ক্রিয়া"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "raavadam": "আসা"
+    "ivvadam": "দেওয়া"
+    "tinadam": "খাওয়া"
+    "tiisukoovadam": "নেওয়া"
+    "chuudadam": "দেখা"
+    "velladam": "যাওয়া"
+  notes: "এগুলোর মূল বদলায়: రావడం (আসা) থেকে వచ్చాను (vaccānu), వస్తాను (vastānu) আর రండి (raṇḍi); ఇవ్వడం (দেওয়া) থেকে ఇచ్చాను (iccānu), ఇస్తాను (istānu)।"

@@ -1,0 +1,19 @@
+schema: 1
+id: "kn-bn-grammar-perfect"
+kind: "layer"
+core: "kn-grammar-perfect"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "পুরাঘটিত: আমি করেছি"
+description: "আমি করেছি, ও গেছে: যা হয়ে গেছে, পুরুষ আর বচন অনুযায়ী। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "পুরাঘটিত কাল"
+  slot_name: "পুরুষ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "maadu": "করা"
+    "hoogu": "যাওয়া"
+    "baru": "আসা"
+    "noodu": "দেখা"
+  notes: "পুরাঘটিতে অতীতের মূলের সঙ্গে ದ್ದ (dda), তারপর ಇರು (iru)-এর বর্তমান বসে: ಮಾಡಿದ್ದೇನೆ (māḍiddēne), আমি করেছি। জিনিসের (ಅದು (adu)) বেলায় ক্রিয়া শেষ হয় ದೆ (de) দিয়ে: ಮಾಡಿದೆ (māḍide), ওটা করেছে। ಬಾ (bā) (আসা)-র বেলায় ಬಂದಿದ್ದೇನೆ (bandiddēne), আমি এসেছি।"

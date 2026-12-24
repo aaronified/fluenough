@@ -1,0 +1,22 @@
+schema: 1
+id: "kn-hi-grammar-passive"
+kind: "layer"
+core: "kn-grammar-passive"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "कर्मवाच्य: किया गया"
+description: "यह बताना कि क्या किया गया या क्या किया जाता है, बिना यह कहे कि किसने। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "कर्मवाच्य"
+  slot_name: "काल"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "maadu": "करना"
+    "bare": "लिखना"
+    "oodu": "पढ़ना"
+    "tinnu": "खाना"
+    "kudi": "पीना"
+    "noodu": "देखना"
+    "kodu": "देना"
+  notes: "कर्मवाच्य में क्रिया का मूल रूप आता है, फिर भूतकाल के लिए ಆಯಿತು (āyitu) या वर्तमान के लिए ಆಗುತ್ತದೆ (āguttade): ಮಾಡಲಾಯಿತು (māḍalāyitu), किया गया, और ಮಾಡಲಾಗುತ್ತದೆ (māḍalāguttade), किया जाता है। करने वाले का नाम नहीं आता: ಪುಸ್ತಕ ಓದಲಾಯಿತು (pustaka ōdalāyitu), किताब पढ़ी गई।"

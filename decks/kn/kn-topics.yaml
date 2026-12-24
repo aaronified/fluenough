@@ -7,325 +7,325 @@ language: "kn"
 license: "CC-BY-SA-4.0"
 topics:
   - id: "kn-vowels-script"
-    name: { en: "Kannada vowels" }
-    summary: { en: "The Kannada vowel letters, written on their own, from the short a to the long vowels, including the vocalic r and the diphthongs ai and au." }
+    name: { en: "Kannada vowels", hi: "कन्नड़ के स्वर", bn: "কন্নড় স্বরবর্ণ" }
+    summary: { en: "The Kannada vowel letters, written on their own, from the short a to the long vowels, including the vocalic r and the diphthongs ai and au.", hi: "कन्नड़ के स्वर अक्षर, अकेले लिखे हुए, ह्रस्व a से दीर्घ स्वरों तक, जिनमें ऋ और संयुक्त स्वर ai और au भी हैं।", bn: "কন্নড় স্বরবর্ণ, আলাদা করে লেখা, হ্রস্ব a থেকে দীর্ঘ স্বর পর্যন্ত, সঙ্গে ঋ আর যৌগিক স্বর ai আর au।" }
     kind: "script"
     level: "A1"
     decks: ["kn-script-vowels"]
     chars: ["ಅ", "ಆ", "ಇ", "ಈ", "ಉ", "ಊ", "ಋ", "ಎ", "ಏ", "ಐ", "ಒ", "ಓ", "ಔ"]
   - id: "kn-consonants-script"
-    name: { en: "Kannada consonants" }
-    summary: { en: "The Kannada consonant letters, each written with the a vowel built in, in their groups from ka to la, including the retroflex letters and the nasals." }
+    name: { en: "Kannada consonants", hi: "कन्नड़ के व्यंजन", bn: "কন্নড় ব্যঞ্জনবর্ণ" }
+    summary: { en: "The Kannada consonant letters, each written with the a vowel built in, in their groups from ka to la, including the retroflex letters and the nasals.", hi: "कन्नड़ के व्यंजन अक्षर, हर एक में a स्वर के साथ, ka से la तक अपने वर्गों में, मूर्धन्य और नासिक्य अक्षर भी।", bn: "কন্নড় ব্যঞ্জনবর্ণ, প্রতিটায় a স্বর ধরা, ka থেকে la পর্যন্ত নিজের নিজের বর্গে, মূর্ধন্য আর নাসিক্য অক্ষর সমেত।" }
     kind: "script"
     level: "A1"
     decks: ["kn-script-consonants"]
     chars: ["ಕ", "ಖ", "ಗ", "ಘ", "ಙ", "ಚ", "ಛ", "ಜ", "ಝ", "ಞ", "ಟ", "ಠ", "ಡ", "ಢ", "ಣ", "ತ", "ಥ", "ದ", "ಧ", "ನ", "ಪ", "ಫ", "ಬ", "ಭ", "ಮ", "ಯ", "ರ", "ಲ", "ವ", "ಶ", "ಷ", "ಸ", "ಹ", "ಳ"]
   - id: "kn-vowel-signs-script"
-    name: { en: "Vowel signs: ಕಾಗುಣಿತ (kāguṇita)" }
-    summary: { en: "The vowel signs, the marks written around a consonant to change its vowel, such as the sign for a long a in kā, and the consonant with the halanta mark that has no vowel." }
+    name: { en: "Vowel signs: ಕಾಗುಣಿತ (kāguṇita)", hi: "मात्राएँ: ಕಾಗುಣಿತ (kāguṇita)", bn: "কার-চিহ্ন: ಕಾಗುಣಿತ (kāguṇita)" }
+    summary: { en: "The vowel signs, the marks written around a consonant to change its vowel, such as the sign for a long a in kā, and the consonant with the halanta mark that has no vowel.", hi: "मात्राएँ, यानी व्यंजन का स्वर बदलने वाले निशान, जैसे kā में दीर्घ a की मात्रा, और हलंत वाला व्यंजन, जिसमें स्वर नहीं होता।", bn: "কার-চিহ্ন, মানে ব্যঞ্জনের স্বর বদলানোর চিহ্ন, যেমন kā-তে দীর্ঘ a-র চিহ্ন, আর হসন্ত দেওয়া ব্যঞ্জন, যাতে স্বর নেই।" }
     kind: "script"
     level: "A1"
     decks: ["kn-script-vowel-signs"]
     chars: ["ಕಾ", "ಕಿ", "ಕೀ", "ಕು", "ಕೂ", "ಕೃ", "ಕೆ", "ಕೇ", "ಕೈ", "ಕೊ", "ಕೋ", "ಕೌ", "ಕಂ", "ಕ್", "ಮಾ", "ಮಿ", "ಮೀ", "ಮು", "ಮೂ", "ಮೆ", "ಮೇ", "ಮೊ", "ಮೋ"]
   - id: "kn-conjuncts-script"
-    name: { en: "Conjunct consonants: ಒತ್ತಕ್ಷರ (ottakṣara)" }
-    summary: { en: "Two consonants written together as one shape, called ottakṣara, such as the doubled k in kka and clusters such as kra and kṣa." }
+    name: { en: "Conjunct consonants: ಒತ್ತಕ್ಷರ (ottakṣara)", hi: "संयुक्त अक्षर: ಒತ್ತಕ್ಷರ (ottakṣara)", bn: "যুক্তাক্ষর: ಒತ್ತಕ್ಷರ (ottakṣara)" }
+    summary: { en: "Two consonants written together as one shape, called ottakṣara, such as the doubled k in kka and clusters such as kra and kṣa.", hi: "दो व्यंजन एक ही आकार में साथ लिखे हुए, जिन्हें ottakṣara कहते हैं, जैसे kka में दोहरा k, और kra और kṣa जैसे संयोग।", bn: "দুটো ব্যঞ্জন একসঙ্গে এক আকারে লেখা, যাকে ottakṣara বলে, যেমন kka-তে দ্বিত্ব k, আর kra আর kṣa-র মতো যুক্তাক্ষর।" }
     kind: "script"
     level: "A1"
     decks: ["kn-script-conjuncts"]
     chars: ["ಕ್ಕ", "ಗ್ಗ", "ಚ್ಚ", "ಟ್ಟ", "ಡ್ಡ", "ತ್ತ", "ದ್ದ", "ನ್ನ", "ಣ್ಣ", "ಪ್ಪ", "ಬ್ಬ", "ಮ್ಮ", "ಲ್ಲ", "ಳ್ಳ", "ಯ್ಯ", "ಕ್ರ", "ಪ್ರ", "ತ್ರ", "ಶ್ರ", "ವ್ಯ", "ದ್ಯ", "ಕ್ಷ", "ಸ್ತ", "ಸ್ಥ", "ಷ್ಟ", "ರ್ಕ"]
   - id: "kn-digits-script"
-    name: { en: "Kannada digits" }
-    summary: { en: "The ten Kannada digits, 0 to 9, written in the Kannada numerals." }
+    name: { en: "Kannada digits", hi: "कन्नड़ के अंक", bn: "কন্নড় সংখ্যা" }
+    summary: { en: "The ten Kannada digits, 0 to 9, written in the Kannada numerals.", hi: "कन्नड़ के दस अंक, 0 से 9, कन्नड़ लिपि में।", bn: "কন্নড়ের দশটা সংখ্যা, 0 থেকে 9, কন্নড় হরফে।" }
     kind: "script"
     level: "A1"
     decks: ["kn-script-digits"]
     chars: ["೦", "೧", "೨", "೩", "೪", "೫", "೬", "೭", "೮", "೯"]
   - id: "kn-kinship"
-    name: { en: "Kinship terms" }
-    summary: { en: "The Kannada words for family members, such as parents and siblings, as the family deck teaches them." }
+    name: { en: "Kinship terms", hi: "रिश्तों के शब्द", bn: "সম্পর্কের ডাক" }
+    summary: { en: "The Kannada words for family members, such as parents and siblings, as the family deck teaches them.", hi: "परिवार के लोगों के कन्नड़ शब्द, जैसे माँ-बाप और भाई-बहन, जैसे परिवार वाला डेक सिखाता है।", bn: "পরিবারের লোকজনের কন্নড় শব্দ, যেমন বাবা-মা আর ভাইবোন, পরিবারের ডেকে যেমন শেখানো হয়।" }
     kind: "words"
     level: "A1"
     decks: ["kn-family"]
   - id: "kn-food-dishes"
-    name: { en: "Food and dishes" }
-    summary: { en: "Common Kannada words for food and cooking, and for buying food at the grocer and the market." }
+    name: { en: "Food and dishes", hi: "खाना और पकवान", bn: "খাবারদাবার" }
+    summary: { en: "Common Kannada words for food and cooking, and for buying food at the grocer and the market.", hi: "खाने और पकाने के, और किराने की दुकान और बाज़ार से खाने की चीज़ें ख़रीदने के आम कन्नड़ शब्द।", bn: "খাবার আর রান্নার, আর মুদির দোকান আর বাজার থেকে খাবার কেনার চলতি কন্নড় শব্দ।" }
     kind: "words"
     level: "A1"
     decks: ["kn-food", "kn-cooking", "kn-groceries", "kn-market"]
   - id: "kn-numbers-counting"
-    name: { en: "Numbers and counting" }
-    summary: { en: "Counting from one to twenty and on to bigger numbers." }
+    name: { en: "Numbers and counting", hi: "संख्याएँ और गिनती", bn: "সংখ্যা আর গোনা" }
+    summary: { en: "Counting from one to twenty and on to bigger numbers.", hi: "एक से बीस तक और आगे बड़ी संख्याओं तक गिनना।", bn: "এক থেকে কুড়ি আর তার পরে আরও বড় সংখ্যা পর্যন্ত গোনা।" }
     kind: "words"
     level: "A1"
     decks: ["kn-numbers-1-20", "kn-numbers-big"]
   - id: "kn-body-health"
-    name: { en: "Body and health" }
-    summary: { en: "Parts of the body, common illnesses and the words used at the doctor." }
+    name: { en: "Body and health", hi: "शरीर और सेहत", bn: "শরীর আর স্বাস্থ্য" }
+    summary: { en: "Parts of the body, common illnesses and the words used at the doctor.", hi: "शरीर के अंग, आम बीमारियाँ और डॉक्टर के यहाँ काम आने वाले शब्द।", bn: "শরীরের নানা অঙ্গ, সাধারণ অসুখ আর ডাক্তারের কাছে লাগে এমন শব্দ।" }
     kind: "words"
     level: "A1"
     decks: ["kn-body", "kn-health", "kn-illness"]
   - id: "kn-clothes-appearance"
-    name: { en: "Clothes and appearance" }
-    summary: { en: "Words for clothes and for how a person looks." }
+    name: { en: "Clothes and appearance", hi: "कपड़े और रूप-रंग", bn: "জামাকাপড় আর চেহারা" }
+    summary: { en: "Words for clothes and for how a person looks.", hi: "कपड़ों के शब्द, और कोई कैसा दिखता है उसके शब्द।", bn: "জামাকাপড়ের শব্দ, আর কাকে কেমন দেখতে তার শব্দ।" }
     kind: "words"
     level: "A1"
     decks: ["kn-clothes", "kn-appearance"]
   - id: "kn-animals-nature"
-    name: { en: "Animals and nature" }
-    summary: { en: "Words for animals and for the natural world around us." }
+    name: { en: "Animals and nature", hi: "जानवर और प्रकृति", bn: "পশুপাখি আর প্রকৃতি" }
+    summary: { en: "Words for animals and for the natural world around us.", hi: "जानवरों और हमारे आस-पास की प्रकृति के शब्द।", bn: "পশুপাখি আর আমাদের চারপাশের প্রকৃতির শব্দ।" }
     kind: "words"
     level: "A1"
     decks: ["kn-animals", "kn-nature"]
   - id: "kn-weather"
-    name: { en: "Weather" }
-    summary: { en: "Words for the weather and the seasons, with short sentences about it." }
+    name: { en: "Weather", hi: "मौसम", bn: "আবহাওয়া" }
+    summary: { en: "Words for the weather and the seasons, with short sentences about it.", hi: "मौसम और ऋतुओं के शब्द, और उन पर छोटे वाक्य।", bn: "আবহাওয়া আর ঋতুর শব্দ, সঙ্গে তা নিয়ে ছোট ছোট বাক্য।" }
     kind: "words"
     level: "A2"
     decks: ["kn-weather"]
   - id: "kn-time-calendar"
-    name: { en: "Time and the calendar" }
-    summary: { en: "Words for the time of day, the days, the months and the calendar." }
+    name: { en: "Time and the calendar", hi: "समय और कैलेंडर", bn: "সময় আর ক্যালেন্ডার" }
+    summary: { en: "Words for the time of day, the days, the months and the calendar.", hi: "दिन के समय, वारों, महीनों और कैलेंडर के शब्द।", bn: "দিনের নানা সময়, বার, মাস আর ক্যালেন্ডারের শব্দ।" }
     kind: "words"
     level: "A1"
     decks: ["kn-time", "kn-calendar"]
   - id: "kn-travel"
-    name: { en: "Travel and transport" }
-    summary: { en: "Words for getting around, for vehicles, journeys and directions." }
+    name: { en: "Travel and transport", hi: "सफ़र और आना-जाना", bn: "যাত্রা আর যাতায়াত" }
+    summary: { en: "Words for getting around, for vehicles, journeys and directions.", hi: "आने-जाने, गाड़ियों, सफ़र और रास्ता बताने के शब्द।", bn: "যাতায়াত, গাড়িঘোড়া, যাত্রা আর রাস্তা বলার শব্দ।" }
     kind: "words"
     level: "A1"
     decks: ["kn-travel", "kn-transport", "kn-journey", "kn-directions"]
   - id: "kn-home-housing"
-    name: { en: "Home and housing" }
-    summary: { en: "Words for the home, its rooms and the places people live." }
+    name: { en: "Home and housing", hi: "घर और मकान", bn: "ঘর আর বাড়ি" }
+    summary: { en: "Words for the home, its rooms and the places people live.", hi: "घर, उसके कमरों और रहने की जगहों के शब्द।", bn: "বাড়ি, তার নানা ঘর আর থাকার জায়গার শব্দ।" }
     kind: "words"
     level: "A1"
     decks: ["kn-home", "kn-housing"]
   - id: "kn-money-shopping"
-    name: { en: "Money and shopping" }
-    summary: { en: "Words for money, prices and buying things." }
+    name: { en: "Money and shopping", hi: "पैसे और ख़रीदारी", bn: "টাকাপয়সা আর কেনাকাটা" }
+    summary: { en: "Words for money, prices and buying things.", hi: "पैसे, दाम और चीज़ें ख़रीदने के शब्द।", bn: "টাকা, দাম আর জিনিস কেনার শব্দ।" }
     kind: "words"
     level: "A2"
     decks: ["kn-money", "kn-shopping"]
   - id: "kn-work-careers"
-    name: { en: "Work and careers" }
-    summary: { en: "Words for jobs, careers and the workplace." }
+    name: { en: "Work and careers", hi: "काम और करियर", bn: "কাজ আর কেরিয়ার" }
+    summary: { en: "Words for jobs, careers and the workplace.", hi: "नौकरी, करियर और काम की जगह के शब्द।", bn: "চাকরি, কেরিয়ার আর কাজের জায়গার শব্দ।" }
     kind: "words"
     level: "A1"
     decks: ["kn-work", "kn-careers", "kn-workplace"]
   - id: "kn-school"
-    name: { en: "School" }
-    summary: { en: "Words for school, lessons and studying." }
+    name: { en: "School", hi: "स्कूल", bn: "স্কুল" }
+    summary: { en: "Words for school, lessons and studying.", hi: "स्कूल, पाठ और पढ़ाई के शब्द।", bn: "স্কুল, পাঠ আর পড়াশোনার শব্দ।" }
     kind: "words"
     level: "A2"
     decks: ["kn-school"]
   - id: "kn-festivals-weddings"
-    name: { en: "Festivals and weddings" }
-    summary: { en: "Words for festivals and for weddings and the celebrations around them." }
+    name: { en: "Festivals and weddings", hi: "त्योहार और शादियाँ", bn: "উৎসব আর বিয়ে" }
+    summary: { en: "Words for festivals and for weddings and the celebrations around them.", hi: "त्योहारों, शादियों और उनके जश्न के शब्द।", bn: "উৎসব, বিয়ে আর তার আনন্দ-অনুষ্ঠানের শব্দ।" }
     kind: "words"
     level: "A2"
     decks: ["kn-festivals", "kn-weddings"]
   - id: "kn-feelings"
-    name: { en: "Feelings" }
-    summary: { en: "Words for how a person feels, and for talking about feelings." }
+    name: { en: "Feelings", hi: "भावनाएँ", bn: "অনুভূতি" }
+    summary: { en: "Words for how a person feels, and for talking about feelings.", hi: "कोई कैसा महसूस करता है उसके शब्द, और भावनाओं पर बात करने के।", bn: "কার মনের অবস্থা কেমন তার শব্দ, আর অনুভূতি নিয়ে কথা বলার।" }
     kind: "words"
     level: "B1"
     decks: ["kn-feelings"]
   - id: "kn-government-law"
-    name: { en: "Government and law" }
-    summary: { en: "Words for government, public services and the law." }
+    name: { en: "Government and law", hi: "सरकार और क़ानून", bn: "সরকার আর আইন" }
+    summary: { en: "Words for government, public services and the law.", hi: "सरकार, सरकारी सेवाओं और क़ानून के शब्द।", bn: "সরকার, সরকারি পরিষেবা আর আইনের শব্দ।" }
     kind: "words"
     level: "B1"
     decks: ["kn-government", "kn-law"]
   - id: "kn-arts-literature"
-    name: { en: "Arts, cinema and literature" }
-    summary: { en: "Words for the arts, films and books." }
+    name: { en: "Arts, cinema and literature", hi: "कला, सिनेमा और साहित्य", bn: "শিল্প, সিনেমা আর সাহিত্য" }
+    summary: { en: "Words for the arts, films and books.", hi: "कलाओं, फ़िल्मों और किताबों के शब्द।", bn: "শিল্পকলা, সিনেমা আর বইয়ের শব্দ।" }
     kind: "words"
     level: "B1"
     decks: ["kn-arts", "kn-cinema", "kn-literature"]
   - id: "kn-technology-phone"
-    name: { en: "Technology and the phone" }
-    summary: { en: "Words for technology and for using a phone." }
+    name: { en: "Technology and the phone", hi: "टेक्नोलॉजी और फ़ोन", bn: "প্রযুক্তি আর ফোন" }
+    summary: { en: "Words for technology and for using a phone.", hi: "टेक्नोलॉजी और फ़ोन चलाने के शब्द।", bn: "প্রযুক্তি আর ফোন ব্যবহারের শব্দ।" }
     kind: "words"
     level: "A2"
     decks: ["kn-technology", "kn-phone"]
   - id: "kn-emergencies"
-    name: { en: "Emergencies" }
-    summary: { en: "Words for asking for help in an emergency and for what to say when something goes wrong." }
+    name: { en: "Emergencies", hi: "इमरजेंसी", bn: "বিপদ-আপদ" }
+    summary: { en: "Words for asking for help in an emergency and for what to say when something goes wrong.", hi: "इमरजेंसी में मदद माँगने के शब्द, और कुछ गड़बड़ हो तो क्या कहें।", bn: "বিপদে সাহায্য চাওয়ার শব্দ, আর কিছু গোলমাল হলে কী বলবেন।" }
     kind: "words"
     level: "A2"
     decks: ["kn-emergencies", "kn-help"]
   - id: "kn-abstract-ideas"
-    name: { en: "Abstract words and opinions" }
-    summary: { en: "Words for ideas, and for giving an opinion." }
+    name: { en: "Abstract words and opinions", hi: "अमूर्त शब्द और राय", bn: "ভাবনার শব্দ আর মতামত" }
+    summary: { en: "Words for ideas, and for giving an opinion.", hi: "विचारों के शब्द, और अपनी राय देने के।", bn: "নানা ভাবনার শব্দ, আর মত জানানোর।" }
     kind: "words"
     level: "B1"
     decks: ["kn-abstract-words", "kn-opinions"]
   - id: "kn-verbs-common"
-    name: { en: "Common verbs" }
-    summary: { en: "The everyday verbs, in their basic forms, as the verb decks teach them." }
+    name: { en: "Common verbs", hi: "आम क्रियाएँ", bn: "চলতি ক্রিয়া" }
+    summary: { en: "The everyday verbs, in their basic forms, as the verb decks teach them.", hi: "रोज़मर्रा की क्रियाएँ, अपने मूल रूप में, जैसे क्रियाओं वाले डेक सिखाते हैं।", bn: "রোজকার ক্রিয়া, মূল রূপে, ক্রিয়ার ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "verbs"
     level: "A1"
     decks: ["kn-verbs", "kn-verbs-3", "kn-verbs-4", "kn-verbs-5", "kn-more-verbs"]
   - id: "kn-conjunct-verbs"
-    name: { en: "Conjunct verbs" }
-    summary: { en: "Verb phrases made from a noun and a light verb, which together act as one verb." }
+    name: { en: "Conjunct verbs", hi: "संज्ञा से बनी क्रियाएँ", bn: "বিশেষ্য জুড়ে ক্রিয়া" }
+    summary: { en: "Verb phrases made from a noun and a light verb, which together act as one verb.", hi: "संज्ञा और एक हल्की क्रिया से बने क्रिया-समूह, जो मिलकर एक क्रिया का काम करते हैं।", bn: "বিশেষ্য আর একটা হালকা ক্রিয়া মিলে তৈরি ক্রিয়া, যা একসঙ্গে একটাই ক্রিয়ার কাজ করে।" }
     kind: "verbs"
     level: "A2"
     decks: ["kn-grammar-conjunct-verbs"]
   - id: "kn-compound-verbs"
-    name: { en: "Compound verbs" }
-    summary: { en: "Two verbs joined into one, where the second verb adds its own sense to the action." }
+    name: { en: "Compound verbs", hi: "संयुक्त क्रियाएँ", bn: "যৌগিক ক্রিয়া" }
+    summary: { en: "Two verbs joined into one, where the second verb adds its own sense to the action.", hi: "दो क्रियाएँ जुड़कर एक, जिसमें दूसरी क्रिया काम में अपना भाव जोड़ती है।", bn: "দুটো ক্রিয়া জুড়ে একটা, যেখানে দ্বিতীয়টা কাজে নিজের ভাব যোগ করে।" }
     kind: "verbs"
     level: "A2"
     decks: ["kn-grammar-compound-verbs"]
   - id: "kn-be"
-    name: { en: "The verb to be" }
-    summary: { en: "How to say that something is or is not something, as the be deck teaches it." }
+    name: { en: "The verb to be", hi: "'होना' क्रिया", bn: "'হওয়া, থাকা' ক্রিয়া" }
+    summary: { en: "How to say that something is or is not something, as the be deck teaches it.", hi: "कैसे कहें कि कुछ है या नहीं है, जैसे 'होना' वाला डेक सिखाता है।", bn: "কিছু হয় বা নয়, আছে বা নেই, তা কীভাবে বলে, 'হওয়া, থাকা'-র ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-be"]
   - id: "kn-present-tense"
-    name: { en: "Present tense and continuous" }
-    summary: { en: "How to say what happens now and what is going on, as the present and continuous decks teach them." }
+    name: { en: "Present tense and continuous", hi: "वर्तमान और जारी काम", bn: "বর্তমান আর চলতে থাকা কাজ" }
+    summary: { en: "How to say what happens now and what is going on, as the present and continuous decks teach them.", hi: "अभी क्या होता है और क्या चल रहा है, यह कैसे कहें, जैसे वर्तमान और जारी काम वाले डेक सिखाते हैं।", bn: "এখন কী হয় আর কী চলছে তা কীভাবে বলে, বর্তমান আর চলতে থাকা কাজের ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-present", "kn-grammar-continuous"]
   - id: "kn-past-tense"
-    name: { en: "Past tense" }
-    summary: { en: "How to talk about what has happened, from the simple past to the perfect and past continuous." }
+    name: { en: "Past tense", hi: "भूतकाल", bn: "অতীত কাল" }
+    summary: { en: "How to talk about what has happened, from the simple past to the perfect and past continuous.", hi: "जो हो चुका उसकी बात कैसे करें, सामान्य भूतकाल से 'कर चुका' और 'कर रहा था' तक।", bn: "যা হয়ে গেছে তা নিয়ে কীভাবে কথা বলে, সাধারণ অতীত থেকে 'করেছে' আর 'করছিল' পর্যন্ত।" }
     kind: "grammar"
     level: "A2"
     decks: ["kn-grammar-past", "kn-grammar-past-more", "kn-grammar-past-continuous", "kn-grammar-perfect"]
   - id: "kn-future-tense"
-    name: { en: "Future tense" }
-    summary: { en: "How to talk about what will happen, as the future deck teaches it." }
+    name: { en: "Future tense", hi: "भविष्य काल", bn: "ভবিষ্যৎ কাল" }
+    summary: { en: "How to talk about what will happen, as the future deck teaches it.", hi: "जो होगा उसकी बात कैसे करें, जैसे भविष्य काल वाला डेक सिखाता है।", bn: "যা হবে তা নিয়ে কীভাবে কথা বলে, ভবিষ্যৎ কালের ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-future"]
   - id: "kn-imperatives"
-    name: { en: "Commands and requests" }
-    summary: { en: "How to give commands and make requests, as the imperatives deck teaches them." }
+    name: { en: "Commands and requests", hi: "आज्ञा और अनुरोध", bn: "আদেশ আর অনুরোধ" }
+    summary: { en: "How to give commands and make requests, as the imperatives deck teaches them.", hi: "आज्ञा कैसे दें और अनुरोध कैसे करें, जैसे आज्ञा वाला डेक सिखाता है।", bn: "আদেশ কীভাবে দেয় আর অনুরোধ কীভাবে করে, আদেশের ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-imperatives"]
   - id: "kn-negation"
-    name: { en: "Negation" }
-    summary: { en: "How to say that something is not so, or does not happen, as the negative deck teaches it." }
+    name: { en: "Negation", hi: "नकारना", bn: "না বলা" }
+    summary: { en: "How to say that something is not so, or does not happen, as the negative deck teaches it.", hi: "कैसे कहें कि कुछ ऐसा नहीं है या नहीं होता, जैसे 'नहीं' वाला डेक सिखाता है।", bn: "কিছু তেমন নয় বা হয় না, তা কীভাবে বলে, না-বাচকের ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A2"
     decks: ["kn-grammar-negative"]
   - id: "kn-questions"
-    name: { en: "Questions" }
-    summary: { en: "How to ask questions, as the questions decks teach them." }
+    name: { en: "Questions", hi: "सवाल", bn: "প্রশ্ন" }
+    summary: { en: "How to ask questions, as the questions decks teach them.", hi: "सवाल कैसे पूछें, जैसे सवालों वाले डेक सिखाते हैं।", bn: "প্রশ্ন কীভাবে করে, প্রশ্নের ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-questions", "kn-questions"]
   - id: "kn-nouns-gender-number"
-    name: { en: "Nouns, gender and number" }
-    summary: { en: "The rules for nouns, their gender and number, and the articles, as the noun decks teach them." }
+    name: { en: "Nouns, gender and number", hi: "संज्ञा, लिंग और वचन", bn: "বিশেষ্য, লিঙ্গ আর বচন" }
+    summary: { en: "The rules for nouns, their gender and number, and the articles, as the noun decks teach them.", hi: "संज्ञाओं के नियम, उनका लिंग और वचन, और 'एक' या 'वह' का भाव, जैसे संज्ञाओं वाले डेक सिखाते हैं।", bn: "বিশেষ্যের নিয়ম, তার লিঙ্গ আর বচন, আর '-টা' বা 'একটা'-র ভাব, বিশেষ্যের ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-nouns", "kn-grammar-gender-number", "kn-grammar-articles"]
   - id: "kn-pronouns"
-    name: { en: "Pronouns" }
-    summary: { en: "The words for I, you, he, she and the others, and how they change, as the pronoun decks teach them." }
+    name: { en: "Pronouns", hi: "सर्वनाम", bn: "সর্বনাম" }
+    summary: { en: "The words for I, you, he, she and the others, and how they change, as the pronoun decks teach them.", hi: "मैं, आप, वह और बाक़ी शब्द, और वे कैसे बदलते हैं, जैसे सर्वनाम वाले डेक सिखाते हैं।", bn: "আমি, আপনি, ও আর বাকি শব্দ, আর সেগুলো কীভাবে বদলায়, সর্বনামের ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-pronouns", "kn-pronouns"]
   - id: "kn-demonstratives-adjectives"
-    name: { en: "Demonstratives and adjectives" }
-    summary: { en: "Words for this and that, and words that describe nouns, as the decks teach them." }
+    name: { en: "Demonstratives and adjectives", hi: "यह-वह और विशेषण", bn: "এই-ওই আর বিশেষণ" }
+    summary: { en: "Words for this and that, and words that describe nouns, as the decks teach them.", hi: "यह और वह के शब्द, और संज्ञा का वर्णन करने वाले शब्द, जैसे डेक सिखाते हैं।", bn: "এই আর ওই-এর শব্দ, আর বিশেষ্যের বর্ণনা দেওয়া শব্দ, ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-demonstratives", "kn-grammar-adjectives", "kn-adjectives-2"]
   - id: "kn-postpositions"
-    name: { en: "Postpositions" }
-    summary: { en: "Words that follow a noun to show place, direction and relation, as the postpositions deck teaches them." }
+    name: { en: "Postpositions", hi: "परसर्ग", bn: "অনুসর্গ" }
+    summary: { en: "Words that follow a noun to show place, direction and relation, as the postpositions deck teaches them.", hi: "संज्ञा के बाद आने वाले शब्द, जो जगह, दिशा और संबंध बताते हैं, जैसे परसर्ग वाला डेक सिखाता है।", bn: "বিশেষ্যের পরে বসা শব্দ, যা জায়গা, দিক আর সম্পর্ক বোঝায়, অনুসর্গের ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-postpositions"]
   - id: "kn-likes-needs"
-    name: { en: "Likes and needs" }
-    summary: { en: "How to say what someone likes or needs, as the likes and needs decks teach them." }
+    name: { en: "Likes and needs", hi: "पसंद और ज़रूरत", bn: "পছন্দ আর দরকার" }
+    summary: { en: "How to say what someone likes or needs, as the likes and needs decks teach them.", hi: "किसी को क्या पसंद है या क्या चाहिए, यह कैसे कहें, जैसे पसंद और ज़रूरत वाले डेक सिखाते हैं।", bn: "কার কী পছন্দ বা কী দরকার তা কীভাবে বলে, পছন্দ আর দরকারের ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-likes", "kn-grammar-needs"]
   - id: "kn-ordinals-comparison"
-    name: { en: "Ordinals and comparison" }
-    summary: { en: "Words for first, second and the rest, and how to compare two things." }
+    name: { en: "Ordinals and comparison", hi: "क्रम और तुलना", bn: "ক্রম আর তুলনা" }
+    summary: { en: "Words for first, second and the rest, and how to compare two things.", hi: "पहला, दूसरा और आगे के शब्द, और दो चीज़ों की तुलना कैसे करें।", bn: "প্রথম, দ্বিতীয় আর তার পরের শব্দ, আর দুটো জিনিসের তুলনা কীভাবে করে।" }
     kind: "grammar"
     level: "A2"
     decks: ["kn-grammar-ordinals", "kn-grammar-comparison"]
   - id: "kn-conjunctions"
-    name: { en: "Conjunctions" }
-    summary: { en: "Words that join words and sentences, as the conjunction decks teach them." }
+    name: { en: "Conjunctions", hi: "जोड़ने वाले शब्द", bn: "জোড়ার শব্দ" }
+    summary: { en: "Words that join words and sentences, as the conjunction decks teach them.", hi: "शब्दों और वाक्यों को जोड़ने वाले शब्द, जैसे जोड़ने वाले शब्दों के डेक सिखाते हैं।", bn: "শব্দ আর বাক্য জোড়ার শব্দ, জোড়ার শব্দের ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-conjunctions", "kn-grammar-conjunctive"]
   - id: "kn-can-must"
-    name: { en: "Can and must" }
-    summary: { en: "How to say what someone can, may or must do, as the can and must deck teaches it." }
+    name: { en: "Can and must", hi: "सकना और पड़ना", bn: "পারা আর করতেই হওয়া" }
+    summary: { en: "How to say what someone can, may or must do, as the can and must deck teaches it.", hi: "कैसे कहें कि कोई क्या कर सकता है, किसकी इजाज़त है और क्या करना ही है, जैसे इसका डेक सिखाता है।", bn: "কে কী পারে, কীসের অনুমতি আছে আর কী করতেই হবে তা কীভাবে বলে, এর ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "B1"
     decks: ["kn-grammar-can-must"]
   - id: "kn-conditional-subjunctive"
-    name: { en: "Conditional and subjunctive" }
-    summary: { en: "How to say if something happened or might happen, and the subjunctive mood, as the decks teach them." }
+    name: { en: "Conditional and subjunctive", hi: "शर्त और इच्छा", bn: "শর্ত আর ইচ্ছে" }
+    summary: { en: "How to say if something happened or might happen, and the subjunctive mood, as the decks teach them.", hi: "'अगर' वाली बातें, जो हुईं या हो सकती हैं, और इच्छा वाले रूप, जैसे डेक सिखाते हैं।", bn: "'যদি'-র কথা, যা হয়েছে বা হতে পারে, আর ইচ্ছের রূপ, ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "B1"
     decks: ["kn-grammar-conditional", "kn-grammar-subjunctive"]
   - id: "kn-relative-clauses"
-    name: { en: "Relative clauses" }
-    summary: { en: "How to add a clause that describes a noun, as the relative deck teaches it." }
+    name: { en: "Relative clauses", hi: "'जो' वाले हिस्से", bn: "'যে, যা'-র অংশ" }
+    summary: { en: "How to add a clause that describes a noun, as the relative deck teaches it.", hi: "संज्ञा का वर्णन करने वाला हिस्सा कैसे जोड़ें, जैसे 'जो आया' वाला डेक सिखाता है।", bn: "বিশেষ্যের বর্ণনা দেওয়া অংশ কীভাবে জোড়ে, 'যে এসেছে'-র ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "B1"
     decks: ["kn-grammar-relative"]
   - id: "kn-purpose-time"
-    name: { en: "Purpose and time clauses" }
-    summary: { en: "How to say why, and when, something happens, as the purpose, before-after and while decks teach them." }
+    name: { en: "Purpose and time clauses", hi: "मक़सद और समय", bn: "উদ্দেশ্য আর সময়" }
+    summary: { en: "How to say why, and when, something happens, as the purpose, before-after and while decks teach them.", hi: "कुछ क्यों और कब होता है, यह कैसे कहें, जैसे मक़सद, पहले-बाद और करते-करते वाले डेक सिखाते हैं।", bn: "কিছু কেন আর কখন হয় তা কীভাবে বলে, উদ্দেশ্য, আগে-পরে আর করতে-করতের ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "B1"
     decks: ["kn-grammar-purpose", "kn-grammar-before-after", "kn-grammar-while"]
   - id: "kn-concessive"
-    name: { en: "Concessive clauses" }
-    summary: { en: "How to say although something is so, as the concessive deck teaches it." }
+    name: { en: "Concessive clauses", hi: "'फिर भी' वाले हिस्से", bn: "'হলেও'-র অংশ" }
+    summary: { en: "How to say although something is so, as the concessive deck teaches it.", hi: "'हालाँकि ऐसा है' कैसे कहें, जैसे 'फिर भी' वाला डेक सिखाता है।", bn: "'যদিও এমন' কীভাবে বলে, 'হলেও'-র ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "B1"
     decks: ["kn-grammar-concessive"]
   - id: "kn-indefinites-emphasis"
-    name: { en: "Indefinite words and emphasis" }
-    summary: { en: "Words such as some and any, and how to add emphasis, as the decks teach them." }
+    name: { en: "Indefinite words and emphasis", hi: "अनिश्चित शब्द और ज़ोर", bn: "অনির্দিষ্ট শব্দ আর জোর" }
+    summary: { en: "Words such as some and any, and how to add emphasis, as the decks teach them.", hi: "कुछ और कोई जैसे शब्द, और बात पर ज़ोर कैसे दें, जैसे डेक सिखाते हैं।", bn: "কিছু আর কোনও-র মতো শব্দ, আর কথায় জোর কীভাবে দেয়, ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "B1"
     decks: ["kn-grammar-indefinites", "kn-grammar-emphasis"]
   - id: "kn-passive-causative"
-    name: { en: "Passive and causative verbs" }
-    summary: { en: "How to say that something is done to a subject, or that someone makes another do it, as the decks teach them." }
+    name: { en: "Passive and causative verbs", hi: "कर्मवाच्य और 'करवाना'", bn: "কর্মবাচ্য আর 'করানো'" }
+    summary: { en: "How to say that something is done to a subject, or that someone makes another do it, as the decks teach them.", hi: "कैसे कहें कि कुछ किया गया, या कोई दूसरे से कराता है, जैसे डेक सिखाते हैं।", bn: "কিছু করা হল, বা কেউ অন্যকে দিয়ে করায়, তা কীভাবে বলে, ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "B1"
     decks: ["kn-grammar-passive", "kn-grammar-causative"]
   - id: "kn-reported-speech"
-    name: { en: "Reported speech" }
-    summary: { en: "How to report what someone else said, as the reported speech deck teaches it." }
+    name: { en: "Reported speech", hi: "कही हुई बात", bn: "বলা কথা" }
+    summary: { en: "How to report what someone else said, as the reported speech deck teaches it.", hi: "किसी और की कही बात कैसे बताएँ, जैसे कही हुई बात वाला डेक सिखाता है।", bn: "অন্যের বলা কথা কীভাবে জানায়, বলা কথার ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "B1"
     decks: ["kn-grammar-reported-speech"]
   - id: "kn-honorifics"
-    name: { en: "Honorific speech" }
-    summary: { en: "How to speak respectfully to elders and strangers, as the honorifics deck teaches it." }
+    name: { en: "Honorific speech", hi: "आदर वाली बोली", bn: "সম্মানের ভাষা" }
+    summary: { en: "How to speak respectfully to elders and strangers, as the honorifics deck teaches it.", hi: "बड़ों और अनजान लोगों से आदर से कैसे बोलें, जैसे आदर वाला डेक सिखाता है।", bn: "বড়দের আর অচেনা লোকের সঙ্গে সম্মান দিয়ে কীভাবে কথা বলে, সম্মানের ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "B1"
     decks: ["kn-grammar-honorifics"]
   - id: "kn-sentence-patterns"
-    name: { en: "Sentence patterns" }
-    summary: { en: "Common sentence shapes, with the words in order, as the sentences deck teaches them." }
+    name: { en: "Sentence patterns", hi: "वाक्यों के ढाँचे", bn: "বাক্যের ছাঁচ" }
+    summary: { en: "Common sentence shapes, with the words in order, as the sentences deck teaches them.", hi: "आम वाक्यों के ढाँचे, शब्दों के क्रम के साथ, जैसे वाक्यों वाला डेक सिखाता है।", bn: "চলতি বাক্যের ছাঁচ, শব্দের ক্রম সমেত, বাক্যের ডেকে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-sentences"]
   - id: "kn-common-mistakes"
-    name: { en: "Common mistakes" }
-    summary: { en: "The common pitfalls, as the pitfalls, differences and irregular decks teach them." }
+    name: { en: "Common mistakes", hi: "आम ग़लतियाँ", bn: "সাধারণ ভুল" }
+    summary: { en: "The common pitfalls, as the pitfalls, differences and irregular decks teach them.", hi: "आम तौर पर होने वाली चूकें, जैसे ग़लतियों, फ़र्क़ों और अनियमित क्रियाओं वाले डेक सिखाते हैं।", bn: "সচরাচর যেখানে ভুল হয়, ভুলভ্রান্তি, তফাত আর অনিয়মিত ক্রিয়ার ডেকগুলোতে যেমন শেখানো হয়।" }
     kind: "grammar"
     level: "A1"
     decks: ["kn-grammar-pitfalls", "kn-grammar-differences", "kn-grammar-irregular"]

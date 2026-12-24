@@ -1,0 +1,24 @@
+schema: 1
+id: "kn-bn-grammar-purpose"
+kind: "layer"
+core: "kn-grammar-purpose"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "উদ্দেশ্য: করার জন্য"
+description: "কেউ কিছু কেন করে তা বলা: সেটা করতে, বা সেটা করার উদ্দেশ্যে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "উদ্দেশ্য"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "maadu": "করা"
+    "hoogu": "যাওয়া"
+    "baru": "আসা"
+    "noodu": "দেখা"
+    "tinnu": "খাওয়া"
+    "kudi": "পান করা; খাওয়া (জল, চা)"
+    "bare": "লেখা"
+    "oodu": "পড়া"
+    "kodu": "দেওয়া"
+  notes: "কেন বোঝাতে ক্রিয়ার মূল রূপ বসে দরকারের শব্দ বা বাক্যের ক্রিয়ার আগে: ಪುಸ್ತಕ ಓದಲು ಬೇಕು (pustaka ōdalu bēku), পড়তে বই লাগে। উদ্দেশ্যে জোর দিতে লম্বা রূপ: ಓದುವುದಕ್ಕಾಗಿ (ōduvudakkāgi), পড়ার উদ্দেশ্যে।"

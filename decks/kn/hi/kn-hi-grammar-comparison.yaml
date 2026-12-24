@@ -1,0 +1,21 @@
+schema: 1
+id: "kn-hi-grammar-comparison"
+kind: "layer"
+core: "kn-grammar-comparison"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "तुलना: से बड़ा, सबसे बड़ा"
+description: "दो चीज़ों की तुलना: यह उससे बड़ा है, और सबसे बड़ा। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "तुलना"
+  slot_name: "दर्जा"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "dodda": "बड़ा"
+    "chikka": "छोटा"
+    "dubari": "महँगा"
+    "agga": "सस्ता"
+    "tampu": "ठंडा"
+    "bisi": "गरम"
+  notes: "तुलना के लिए विशेषण से पहले ಇದಕ್ಕಿಂತ (idakkinta, इससे) लगाएँ, जैसे ಇದಕ್ಕಿಂತ ದೊಡ್ಡದು (idakkinta doḍḍadu), इससे बड़ा; दो चीज़ें हों तो ಇದು ಅದಕ್ಕಿಂತ ದೊಡ್ಡದು (idu adakkinta doḍḍadu), यह उससे बड़ा है। 'सबसे' के लिए विशेषण से पहले ಎಲ್ಲಕ್ಕಿಂತ (ellakkinta, सबसे): ಎಲ್ಲಕ್ಕಿಂತ ದೊಡ್ಡ (ellakkinta doḍḍa), सबसे बड़ा। ತುಂಬಾ (tumbā) का मतलब बस 'बहुत' है।"

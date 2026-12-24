@@ -1,0 +1,21 @@
+schema: 1
+id: "kn-hi-grammar-irregular"
+kind: "layer"
+core: "kn-grammar-irregular"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "अनियमित क्रियाएँ"
+description: "आम क्रियाएँ, जिनका मूल भूतकाल में बदल जाता है। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "अनियमित क्रियाएँ"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "baru": "आना"
+    "hoogu": "जाना"
+    "tinnu": "खाना"
+    "kodu": "देना"
+    "tegedukollu": "लेना"
+    "idu": "रखना"
+  notes: "इनका मूल भूतकाल में बदलता है: ಬರು (आना) से ಬಂದೆ (bande), पर ಬರುತ್ತೇನೆ (baruttēne) और ಬನ್ನಿ (banni); ಕೊಡು (देना) से ಕೊಟ್ಟೆ (koṭṭe)। जहाँ दो रूप हैं, दूसरा रोज़ की बोलचाल का है।"

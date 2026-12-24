@@ -1,0 +1,17 @@
+schema: 1
+id: "te-bn-grammar-conditional"
+kind: "layer"
+core: "te-grammar-conditional"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "এলে: -తే (-tē)"
+description: "-తే (-tē)-ওয়ালা ক্রিয়া শর্ত বোঝায়: 'ও এলে', 'আপনি খেলে'। সব পুরুষেই একই প্রত্যয়। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["grammar", "unreviewed"]
+table:
+  slot_name: "রূপ"
+  slots:
+    "conditional": "(কেউ) করলে"
+rules:
+  "te-rule-conditional":
+    name: "-తే (-tē): যদি, -লে"
+    explanation: "{1} ক্রিয়ার মূলে বসে 'যদি' বোঝায়: {2} মানে '(ও বা ওরা) এলে', {3} মানে 'টাকা থাকলে'। মুখের কথায় অনেক ক্রিয়া ছোট হয়ে যায়: 'গেলে' হল వెళ్తే (veḷtē) আর 'দেখলে' হল చూస్తే (cūstē)। রোজকার কথায় এই ছোট রূপই চলে, আর -ితే (-itē)-রূপ একই শর্ত আরও আনুষ্ঠানিকভাবে বলে।"

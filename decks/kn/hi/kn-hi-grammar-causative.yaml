@@ -1,0 +1,23 @@
+schema: 1
+id: "kn-hi-grammar-causative"
+kind: "layer"
+core: "kn-grammar-causative"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "करवाना: काम करवाना, किसी से कुछ कराना"
+description: "किसी और से काम कराना: काम करवाना, बच्चे को खिलाना, किसी से पढ़वाना। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "प्रेरणार्थक (करवाना)"
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "maadu": "करना"
+    "tinnu": "खाना"
+    "kudi": "पीना"
+    "bare": "लिखना"
+    "oodu": "पढ़ना"
+    "kodu": "देना"
+    "tooru": "दिखाई देना"
+    "baru": "आना"
+  notes: "किसी और से काम कराने के लिए मूल में ಇಸು (isu) या ಸು (su) जोड़ते हैं: ತಿನ್ನಿಸು (tinnisu), खिलाना, और ಬರೆಸು (baresu), लिखवाना। भूतकाल: ಅಮ್ಮ ಮಗುವಿಗೆ ತಿನ್ನಿಸಿದರು (amma maguvige tinnisidaru), माँ ने बच्चे को खिलाया। ತೋರು (tōru) (दिखाई देना) से ತೋರಿಸು (tōrisu) (दिखाना) बनता है।"

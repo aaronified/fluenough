@@ -1,0 +1,20 @@
+schema: 1
+id: "te-bn-grammar-nouns"
+kind: "layer"
+core: "te-grammar-nouns"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বিশেষ্য: বহুবচন আর কারক"
+description: "বহুবচন, আর '-এ', '-কে' ও 'থেকে'-র বিভক্তি, প্রায়ই বদলে যাওয়া মূলের সঙ্গে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "বিশেষ্যের রূপ"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "illu": "বাড়ি"
+    "pustakam": "বই"
+    "dukaanam": "দোকান"
+    "gadi": "ঘর"
+    "bassu": "বাস"
+  notes: "-లు (-lu) দিয়ে বহুবচন হয়। বিভক্তির আগে অনেক বিশেষ্যের মূল বদলে যায়: ఇల్లు (illu) থেকে ఇంటి- (iṇṭi-) (ఇంటికి (iṇṭiki), বাড়িতে), আর -ం (am) দিয়ে শেষ হলে -ఆని- (-āni-) বসে (పుస్తకానికి (pustakāniki))।"

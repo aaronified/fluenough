@@ -1,0 +1,28 @@
+schema: 1
+id: "te-hi-grammar-demonstratives"
+kind: "layer"
+core: "te-grammar-demonstratives"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "यह और वह"
+description: "ఈ (ī) और ఆ (ā), और इनसे बने शब्द: यह वाला, यहाँ, इस तरह, इतना। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed", "grammar"]
+pattern:
+  name: "पास और दूर"
+  slot_name: "पास या दूर"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "adj": "संज्ञा से पहले"
+    "thing": "एक चीज़"
+    "things": "कई चीज़ें"
+    "man": "एक पुरुष"
+    "woman": "एक महिला"
+    "man-resp": "एक पुरुष, आदर से"
+    "woman-resp": "एक महिला, आदर से"
+    "people": "लोग"
+    "place": "जगह"
+    "direction": "दिशा"
+    "manner": "तरीक़ा"
+    "amount": "मात्रा"
+    "time": "समय"
+  notes: "पास की चीज़ों के शब्द ఇ- (i-) या ఈ- (ī-) से शुरू होते हैं, दूर वालों के అ- (a-) या ఆ- (people से: వీళ్ళు (vīḷḷu) और వాళ్ళు (vāḷḷu))। ఈ (ī) और ఆ (ā) संज्ञा से पहले आते हैं और कभी नहीं बदलते: ఈ పుస్తకం (ī pustakaṁ), यह किताब; ఆ ఇల్లు (ā illu), वह घर।"
