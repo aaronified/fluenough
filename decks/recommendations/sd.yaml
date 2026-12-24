@@ -19,11 +19,11 @@ recommendations:
     creator: ["sd-arjun-hingorani"]
     year: 1958
     level: "B1"
-    briefing: { en: "A Sindhi drama film whose title means native land. It was the first Sindhi film to be released in independent India. Sadhana Shivdasani, a well-known actress in Indian films, played the lead role and received only one rupee for it." }
+    briefing: { en: "A Sindhi drama film whose title means native land. It was the first Sindhi film to be released in independent India. Sadhana Shivdasani, a well-known actress in Indian films, played the lead role and received only one rupee for it.", hi: "एक सिंधी ड्रामा फ़िल्म, जिसके नाम का मतलब है \"अपना वतन\"। आज़ाद भारत में रिलीज़ होने वाली यह पहली सिंधी फ़िल्म थी। भारतीय फ़िल्मों की मशहूर अभिनेत्री साधना शिवदासानी इसकी नायिका थीं और उन्होंने इसके लिए सिर्फ़ एक रुपया लिया।", bn: "একটা সিন্ধি নাটকীয় ছবি, যার নামের মানে \"নিজের দেশ\"। স্বাধীন ভারতে মুক্তি পাওয়া প্রথম সিন্ধি ছবি এটাই। ভারতীয় ছবির নামী অভিনেত্রী সাধনা শিবদাসানি ছিলেন নায়িকা, আর এর জন্য নিয়েছিলেন মাত্র এক টাকা।" }
     questions:
-      - { id: "q1", prompt: { en: "What does the title Abana mean?" }, options: { en: ["Native land", "The river", "A wedding"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What is special about this film?" }, options: { en: ["It was the first Sindhi film in colour", "It was the first Sindhi film released in independent India", "It was the last Sindhi silent film"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "How much did the lead actress receive for the role?" }, options: { en: ["Ten rupees", "A thousand rupees", "One rupee"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What does the title Abana mean?", hi: "\"अबाना\" नाम का मतलब क्या है?", bn: "\"আবানা\" নামের মানে কী?" }, options: { en: ["Native land", "The river", "A wedding"], hi: ["अपना वतन", "नदी", "शादी"], bn: ["নিজের দেশ", "নদী", "বিয়ে"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What is special about this film?", hi: "इस फ़िल्म में ख़ास क्या है?", bn: "এই ছবির বিশেষত্ব কী?" }, options: { en: ["It was the first Sindhi film in colour", "It was the first Sindhi film released in independent India", "It was the last Sindhi silent film"], hi: ["यह सिंधी की पहली रंगीन फ़िल्म थी", "यह आज़ाद भारत में रिलीज़ हुई पहली सिंधी फ़िल्म थी", "यह सिंधी की आख़िरी मूक फ़िल्म थी"], bn: ["এটা প্রথম রঙিন সিন্ধি ছবি", "এটা স্বাধীন ভারতে মুক্তি পাওয়া প্রথম সিন্ধি ছবি", "এটা শেষ নির্বাক সিন্ধি ছবি"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "How much did the lead actress receive for the role?", hi: "नायिका को इस किरदार के लिए कितने पैसे मिले?", bn: "নায়িকা এই চরিত্রের জন্য কত টাকা পেয়েছিলেন?" }, options: { en: ["Ten rupees", "A thousand rupees", "One rupee"], hi: ["दस रुपये", "एक हज़ार रुपये", "एक रुपया"], bn: ["দশ টাকা", "এক হাজার টাকা", "এক টাকা"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikipedia: Shah_Jo_Risalo
   - id: "sd-rec-shah-jo-risalo"
@@ -33,11 +33,11 @@ recommendations:
     year: 1866
     level: "B2"
     script: "perso_arabic"
-    briefing: { en: "The book of poems of the Sindhi Sufi poet Shah Abdul Latif Bhittai. His poetry was passed on orally in his lifetime and compiled after his death. Ernest Trumpp edited it and published it from Leipzig in 1866. The traditional compilations hold 30 Surs, or chapters." }
+    briefing: { en: "The book of poems of the Sindhi Sufi poet Shah Abdul Latif Bhittai. His poetry was passed on orally in his lifetime and compiled after his death. Ernest Trumpp edited it and published it from Leipzig in 1866. The traditional compilations hold 30 Surs, or chapters.", hi: "सिंधी सूफ़ी कवि शाह अब्दुल लतीफ़ भिटाई की कविताओं की किताब। उनके जीते-जी उनकी कविता ज़बानी चलती रही और उनके देहांत के बाद इकट्ठी की गई। अर्नेस्ट ट्रंप ने इसका संपादन किया और 1866 में लाइप्ज़िग से छपवाया। पुराने संकलनों में 30 सुर, यानी अध्याय, हैं।", bn: "সিন্ধি সুফি কবি শাহ আব্দুল লতিফ ভিটাইয়ের কবিতার বই। তাঁর জীবদ্দশায় কবিতাগুলো মুখে মুখে চলত, মৃত্যুর পরে সংকলন করা হয়। আর্নেস্ট ট্রাম্প সম্পাদনা করে 1866 সালে লাইপজিগ থেকে প্রকাশ করেন। পুরোনো সংকলনগুলোতে 30টা সুর, অর্থাৎ অধ্যায়, আছে।" }
     questions:
-      - { id: "q1", prompt: { en: "How many Surs do the traditional compilations contain?" }, options: { en: ["30", "7", "100"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "Who edited the Risalo and published it from Leipzig in 1866?" }, options: { en: ["Elsa Kazi", "Ernest Trumpp", "Nabi Bakhsh Baloch"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "What are the heroines of the Risalo's romantic tales known as?" }, options: { en: ["The Twelve Wives", "The Three Graces", "The Seven Queens"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "How many Surs do the traditional compilations contain?", hi: "पुराने संकलनों में कितने सुर हैं?", bn: "পুরোনো সংকলনগুলোতে কটা সুর আছে?" }, options: { en: ["30", "7", "100"], hi: ["30", "7", "100"], bn: ["30", "7", "100"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "Who edited the Risalo and published it from Leipzig in 1866?", hi: "रिसालो का संपादन करके 1866 में उसे लाइप्ज़िग से किसने छपवाया?", bn: "রিসালো সম্পাদনা করে 1866 সালে লাইপজিগ থেকে কে প্রকাশ করেন?" }, options: { en: ["Elsa Kazi", "Ernest Trumpp", "Nabi Bakhsh Baloch"], hi: ["एल्सा काज़ी", "अर्नेस्ट ट्रंप", "नबी बख़्श बलोच"], bn: ["এলসা কাজি", "আর্নেস্ট ট্রাম্প", "নবি বখশ বালোচ"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "What are the heroines of the Risalo's romantic tales known as?", hi: "रिसालो की प्रेम कहानियों की नायिकाओं को क्या कहा जाता है?", bn: "রিসালোর প্রেমকাহিনির নায়িকাদের কী বলা হয়?" }, options: { en: ["The Twelve Wives", "The Three Graces", "The Seven Queens"], hi: ["बारह पत्नियाँ", "तीन ग्रेस देवियाँ", "सात रानियाँ"], bn: ["বারোজন স্ত্রী", "তিন গ্রেস দেবী", "সাত রানি"] }, answer: 3 }
     tags: ["unreviewed"]
   # Wikisource: زينت (header: author and year; contents: the chapters); Wikipedia: Mirza_Qaleech_Baig (the Latin title "Zeenat (novel)")
   - id: "sd-rec-zeenat"
@@ -47,11 +47,11 @@ recommendations:
     year: 1890
     level: "B2"
     script: "perso_arabic"
-    briefing: { en: "A Sindhi novel by Mirza Qaleech Baig, dated 1890. Its text, with a foreword and twenty chapters, is on multilingual Wikisource, marked there as public domain in Pakistan." }
+    briefing: { en: "A Sindhi novel by Mirza Qaleech Baig, dated 1890. Its text, with a foreword and twenty chapters, is on multilingual Wikisource, marked there as public domain in Pakistan.", hi: "मिर्ज़ा क़लीच बेग का सिंधी उपन्यास, सन् 1890 का। भूमिका और बीस अध्यायों समेत इसका पाठ बहुभाषी विकिस्रोत पर है, जहाँ इसे पाकिस्तान में पब्लिक डोमेन बताया गया है।", bn: "মির্জা কালিচ বেগের সিন্ধি উপন্যাস, 1890 সালের। ভূমিকা আর কুড়িটা অধ্যায় সমেত এর পাঠ বহুভাষিক উইকিসংকলনে আছে, সেখানে একে পাকিস্তানে পাবলিক ডোমেন বলা হয়েছে।" }
     questions:
-      - { id: "q1", prompt: { en: "Who wrote Zeenat?" }, options: { en: ["Mirza Qaleech Baig", "Shaikh Ayaz", "Sachal Sarmast"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "What kind of work is Zeenat?" }, options: { en: ["A book of poems", "A novel", "A dictionary"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "From which year is Zeenat dated?" }, options: { en: ["1925", "1965", "1890"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Who wrote Zeenat?", hi: "\"ज़ीनत\" किसने लिखी?", bn: "\"জিনাত\" কে লিখেছেন?" }, options: { en: ["Mirza Qaleech Baig", "Shaikh Ayaz", "Sachal Sarmast"], hi: ["मिर्ज़ा क़लीच बेग", "शेख़ अयाज़", "सचल सरमस्त"], bn: ["মির্জা কালিচ বেগ", "শেখ আয়াজ", "সচল সরমস্ত"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "What kind of work is Zeenat?", hi: "\"ज़ीनत\" किस तरह की किताब है?", bn: "\"জিনাত\" কী ধরনের বই?" }, options: { en: ["A book of poems", "A novel", "A dictionary"], hi: ["कविताओं की किताब", "उपन्यास", "शब्दकोश"], bn: ["কবিতার বই", "উপন্যাস", "অভিধান"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "From which year is Zeenat dated?", hi: "\"ज़ीनत\" किस साल की है?", bn: "\"জিনাত\" কোন সালের?" }, options: { en: ["1925", "1965", "1890"], hi: ["1925", "1965", "1890"], bn: ["1925", "1965", "1890"] }, answer: 3 }
     legal:
       - { kind: "public-domain", url: "https://wikisource.org/wiki/%D8%B2%D9%8A%D9%86%D8%AA" }
     tags: ["unreviewed"]
