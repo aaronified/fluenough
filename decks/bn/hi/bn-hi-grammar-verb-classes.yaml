@@ -6,4 +6,12 @@ native: { code: "hi", iso639_3: "hin", name: "Hindi" }
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "unreviewed", "grammar"]
 pattern:
-
+  slot_name: "रूप"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "thaka": "रहना"
+    "lekha": "लिखना"
+    "dekha": "देखना"
+    "bojha": "समझना"
+    "deoa": "देना"
+    "jaoa": "जाना"
