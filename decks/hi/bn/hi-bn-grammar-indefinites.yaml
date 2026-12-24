@@ -3,8 +3,21 @@ id: "hi-bn-grammar-indefinites"
 kind: "layer"
 core: "hi-grammar-indefinites"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "কেউ, কিছু, কোথাও"
+description: "কেউ, কিছু, কোথাও আর কখনও, সঙ্গে 'যেকোনও' আর 'কেউ না'-র রূপ। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "কেউ, কিছু, কোথাও"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "someone (person)": "মানুষ"
+    "something (thing)": "জিনিস"
+    "somewhere (place)": "জায়গা"
+    "sometime (time)": "সময়"
+  entries:
+    "koi": "কেউ; কোনও"
+    "koibhi": "যে কেউ, যা কিছু, যেখানে খুশি, যখন খুশি"
+    "koinahin": "কেউ না, কিছু না, কোথাও না, কখনও না"
+  notes: "कोई (kōī) অজানা মানুষ বা জিনিসের শব্দ, আর বাকি তিনটে একই ছাঁচের: कुछ (kuch) জিনিসের জন্য, कहीं (kahīm̐) জায়গার জন্য আর कभी (kabhī) সময়ের জন্য। পরে भी (bhī) থাকলে মানে 'যেকোনও', যেমন कोई भी (kōī bhī), যে কেউ। পরে नहीं (nahīm̐) থাকলে 'না' বোঝায়, যেমন कोई नहीं आया (kōī nahīm̐ āyā), কেউ এল না।"

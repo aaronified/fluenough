@@ -3,11 +3,19 @@ id: "hi-bn-grammar-concessive"
 kind: "layer"
 core: "hi-grammar-concessive"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "'হলেও … তবু'"
+description: "'হলেও' আর 'যদিও', মূল বাক্যে জবাব 'তবু', যেমন chaahe barish ho, phir bhi hum jaayenge (বৃষ্টি হলেও আমরা যাব)। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "'হলেও … তবু'"
   slot_name: "রূপ"
   prompt: "{lemma} ({gloss}), {slot}"
   slots:
     "concessive clause (even if, although)": "যে শব্দে অংশটা শুরু হয়"
     "main clause (still, nevertheless)": "মূল বাক্যে যে শব্দ তার জবাব দেয়"
+  entries:
+    "chahe": "হলেও; যা-ই হোক"
+    "bhalehi": "যদিও; হলেও"
+    "halanki": "যদিও"
+  notes: "এমন অংশে একটা শর্ত বা ঘটনা থাকে যা মূল কাজটা আটকায় না, আর মূল বাক্যে তার জবাব फिर भी (phir bhī), তবু। যেমন चाहे बारिश हो (cāhē bāriś hō) फिर भी (phir bhī) हम जाएँगे (ham jāēm̐gē): বৃষ্টি হলেও আমরা যাব। भले ही (bhalē hī) আর हालाँकि (hālām̐ki) একইভাবে চলে, মূল বাক্যে फिर भी (phir bhī)। चाहे (cāhē) আর भले ही (bhalē hī)-এর সঙ্গে ক্রিয়ার ইচ্ছার রূপ বসে।"
