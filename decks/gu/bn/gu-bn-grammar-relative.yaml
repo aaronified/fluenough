@@ -3,7 +3,23 @@ id: "gu-bn-grammar-relative"
 kind: "layer"
 core: "gu-grammar-relative"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "যে-সে বাক্য: যে, যেখানে, যখন, যেমন"
+description: "'যে'-র মতো শব্দ দিয়ে মানুষ বা জিনিসের বর্ণনা শুরু হয়, আর মূল অংশে তার জোড়া শব্দ আসে, বাংলার মতোই: je ... te, jyare ... tyare। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "'যে'-র মতো শব্দ আর তার জোড়া"
+  slot_name: "বাক্যের অংশ"
   prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "relative clause": "বর্ণনার অংশ"
+    "main clause": "তার জোড়া মূল অংশ"
+  entries:
+    "je": "যে; যা"
+    "jenu": "যার"
+    "jene": "যাকে"
+    "jyan": "যেখানে"
+    "jyare": "যখন"
+    "jem": "যেমন; তেমন"
+    "jetlu": "যতটা; ততটা"
+  notes: "'যে'-র মতো শব্দ আগে আসে, বর্ণনার অংশে, আর মূল অংশে তার জোড়া: je man aavyo te (যে লোকটা এল সে)। ক্রিয়া সাধারণ রূপেই থাকে।"
