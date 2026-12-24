@@ -436,6 +436,44 @@ cards:
     expect(isLetterCard(state, cards.last), isTrue);
   });
 
+  test('a letter whose meaning describes its sound is a letter', () async {
+    final state = AppState.test(
+      decks: MemoryDeckSource(const <String, String>{
+        'decks/ko/ko-en-hangul-consonants.yaml': '''
+schema: 1
+id: ko-en-hangul-consonants
+name: "Hangul consonants"
+language: { code: ko, iso639_3: kor, name: Korean, script: hangul }
+native: { code: en, iso639_3: eng, name: English }
+license: CC0-1.0
+tags: [script]
+cards:
+  - { id: ko-9001, target: "가", native: "ga, between the 'g' of 'go' and the 'k' of 'sky'", reading: "ga" }
+''',
+        'decks/vsn/vsn-en-script-reading.yaml': '''
+schema: 1
+id: vsn-en-script-reading
+name: "Script reading"
+language: { code: vsn, iso639_3: vsn, name: Vedic Sanskrit, script: devanagari }
+native: { code: en, iso639_3: eng, name: English }
+license: CC0-1.0
+tags: [script]
+cards:
+  - { id: vsn-9001, target: "ते", native: "té, the acute, which has no sign", reading: "te" }
+  - { id: vsn-9002, target: "सः", native: "he, that", reading: "saḥ" }
+''',
+      }),
+    );
+    addTearDown(state.dispose);
+    await state.load();
+    final hangul = state.deckById('ko-en-hangul-consonants')!.cards.single;
+    final vedic = state.deckById('vsn-en-script-reading')!.cards;
+    expect(isLetterCard(state, hangul), isTrue);
+    expect(newCardLabel(_l10n, state, hangul), _l10n.teachNewLetter);
+    expect(isLetterCard(state, vedic.first), isTrue);
+    expect(isLetterCard(state, vedic.last), isFalse);
+  });
+
   testWidgets('a typed answer\'s field keeps its focus and text as the '
       'keyboard opens and closes', (tester) async {
     usePhone(tester);
