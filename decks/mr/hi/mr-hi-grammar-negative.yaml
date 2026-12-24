@@ -3,8 +3,18 @@ id: "mr-hi-grammar-negative"
 kind: "layer"
 core: "mr-grammar-negative"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "'नहीं' वाले वाक्य"
+description: "मैं नहीं जाता, वह नहीं आएगी: क्रिया के बाद नाही (nāhi), जो पुरुष के हिसाब से बदलता है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "इनकार"
   slot_name: "पुरुष"
   prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "jaat-naahii": "न जाना (आदत)"
+    "karat-naahii": "न करना (आदत)"
+    "khaat-naahii": "न खाना (आदत)"
+    "jaanaar-naahii": "न जाना (आगे)"
+    "yenaar-naahii": "न आना (आगे)"
+  notes: "आदत के इनकार में मूल में -त (-ta), फिर नाही (nāhi): मी जात नाही (mi jāt nāhi), मैं नहीं जाता। आगे के इनकार में -णार (-ṇār) वाला रूप, फिर नाही (nāhi): मी जाणार नाही (mi jāṇār nāhi), मैं नहीं जाऊँगा। दोनों में लिंग नहीं दिखता। नाही (nāhi) में तू (tu) के साथ -स (-sa) जुड़ता है और 'वे' के साथ -त (-ta): तू जात नाहीस (tu jāt nāhis), ते जात नाहीत (te jāt nāhit)। अनुरोध में नको (nako) और नका (nakā) आते हैं: जाऊ नका (jāu nakā), मत जाइए। भूतकाल का इनकार भूतकाल और नाही (nāhi) से बनता है: मी गेलो नाही (mi gelo nāhi), मैं नहीं गया।"

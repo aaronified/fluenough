@@ -3,9 +3,12 @@ id: "mr-bn-grammar-past-more"
 kind: "layer"
 core: "mr-grammar-past-more"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "আগেকার অভ্যাস"
+description: "আমি যেতাম, ও আসত: অতীতের অভ্যাস, পুরুষ আর লিঙ্গ অনুযায়ী। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "অতীতের অভ্যাস"
   slot_name: "পুরুষ আর লিঙ্গ"
   prompt: "{lemma} ({gloss}) — {slot}"
   entries:
@@ -13,3 +16,4 @@ pattern:
     "yene": "আসা"
     "raahne": "থাকা"
     "karne": "করা"
+  notes: "মূলের সঙ্গে -आयचा (-āycā), অতীতের মতো কর্তার সঙ্গে মেলে, কর্ম থাকলেও: मी लहानपणी पुण्यात राहायचो (mi lahānpṇi puṇyāt rāhāyco), ছোটবেলায় আমি পুনেতে থাকতাম; ती रोज स्वयंपाक करायची (ti roj svayampāk karāyci), ও রোজ রান্না করত। বইয়ে এর জায়গায় -त असे (-ta ase): मी जात असे (mi jāt ase), আমি যেতাম।"

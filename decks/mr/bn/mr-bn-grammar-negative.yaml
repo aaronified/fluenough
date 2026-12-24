@@ -3,8 +3,18 @@ id: "mr-bn-grammar-negative"
 kind: "layer"
 core: "mr-grammar-negative"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "না-বাচক বাক্য"
+description: "আমি যাই না, ও আসবে না: ক্রিয়ার পরে नाही (nāhi), পুরুষ অনুযায়ী বদলায়। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "না-বাচক"
   slot_name: "পুরুষ"
   prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "jaat-naahii": "না যাওয়া (অভ্যাস)"
+    "karat-naahii": "না করা (অভ্যাস)"
+    "khaat-naahii": "না খাওয়া (অভ্যাস)"
+    "jaanaar-naahii": "না যাওয়া (পরে)"
+    "yenaar-naahii": "না আসা (পরে)"
+  notes: "অভ্যাসের না-বাচকে মূলের সঙ্গে -त (-ta), তারপর नाही (nāhi): मी जात नाही (mi jāt nāhi), আমি যাই না। ভবিষ্যতের না-বাচকে -णार (-ṇār) রূপ, তারপর नाही (nāhi): मी जाणार नाही (mi jāṇār nāhi), আমি যাব না। কোনওটাতেই লিঙ্গ বোঝা যায় না। नाही (nāhi) নেয় तू (tu)-এর সঙ্গে -स (-sa), আর 'ওরা'-র সঙ্গে -त (-ta): तू जात नाहीस (tu jāt nāhis), ते जात नाहीत (te jāt nāhit)। অনুরোধে नको (nako) আর नका (nakā) বসে: जाऊ नका (jāu nakā), যাবেন না। অতীতের না-বাচক হল অতীত আর नाही (nāhi): मी गेलो नाही (mi gelo nāhi), আমি যাইনি।"
