@@ -3,7 +3,16 @@ id: "ml-bn-grammar-have"
 kind: "layer"
 core: "ml-grammar-have"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "মালয়ালমে 'আছে'"
+description: "ഉണ്ട് (uṇṭ, আছে) শব্দটা, যা দিয়ে বলা হয় কোথায় কী আছে বা কার কী আছে, সঙ্গে না-বাচক আর প্রশ্ন। মালয়ালমভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "কী আছে বা কার কী আছে তা বলা"
+  slot_name: "রূপ"
+  slots:
+    "statement": "সাধারণ কথা"
+    "negative": "না-বাচক"
+    "question": "প্রশ্ন"
+  entries:
+    "unda": "আছে"

@@ -3,7 +3,17 @@ id: "ml-hi-grammar-demonstratives"
 kind: "layer"
 core: "ml-grammar-demonstratives"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "मलयालम में यह और वह"
+description: "यह और वह: ഇത് (ith) और അത് (ath) अकेले, संज्ञा से पहले, और बहुवचन में। अभी तक मलयालम बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
-
+  name: "यह और वह: अकेले, संज्ञा से पहले, और बहुवचन"
+  slot_name: "रूप"
+  slots:
+    "alone": "अकेले, सर्वनाम की तरह"
+    "before-noun": "संज्ञा से पहले"
+    "plural": "बहुवचन"
+  entries:
+    "ith": "यह"
+    "ath": "वह"
