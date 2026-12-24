@@ -1,0 +1,27 @@
+schema: 1
+id: "kha-hi-grammar-prepositions"
+kind: "layer"
+core: "kha-grammar-prepositions"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "lum के साथ कारक के शब्द"
+description: "lum 'पहाड़ी' के सभी कारक-रूप, कारक बताने वाले शब्दों के साथ, Gurdon की The Khasis (दूसरा संस्करण, 1914; Project Gutenberg eBook 12786, सार्वजनिक डोमेन) की तालिका से। अभी तक खासी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "lum के साथ कारक के शब्द"
+  slot_name: "कारक"
+  slots:
+    "nom-s": "कर्ता, एक"
+    "nom-p": "कर्ता, कई"
+    "acc-s": "कर्म (को), एक"
+    "acc-p": "कर्म (को), कई"
+    "ins-s": "करण (से), एक"
+    "ins-p": "करण (से), कई"
+    "abl-s": "अपादान (से, वहाँ से), एक"
+    "abl-p": "अपादान (से, वहाँ से), कई"
+    "gen-s": "संबंध (का, के, की), एक"
+    "gen-p": "संबंध (का, के, की), कई"
+    "loc-s": "अधिकरण (में, पर), एक"
+    "loc-p": "अधिकरण (में, पर), कई"
+  entries:
+    "lum": "पहाड़ी"

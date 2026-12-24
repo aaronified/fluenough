@@ -1,0 +1,36 @@
+schema: 1
+id: "sat-hi-directions"
+kind: "layer"
+core: "sat-directions"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "दिशाएँ"
+description: "दिशाएँ: पश्चिम, पूर्व, दायाँ, उत्तर, दक्षिण, बायाँ, सीधा और दिशा। अभी तक संताली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+cards:
+  "sat-2200":
+    native: "पश्चिम"
+    notes: { "n1": "स्रोत: Wiktionary का संताली शब्दलेख ᱯᱟᱪᱮ (pace), जिसमें सिर्फ़ अर्थ दिया है।" }
+  "sat-2201":
+    native: "पूर्व"
+    notes: { "n1": "स्रोत: Wiktionary का संताली शब्दलेख ᱥᱟᱢᱟᱝ (samaṅ), जिसमें सिर्फ़ अर्थ दिया है।" }
+  "sat-2202":
+    native: "दायाँ"
+    dictionary: { senses: ["उत्तर"], source: "https://en.wiktionary.org/wiki/ᱮᱛᱚᱢ" }
+    notes: { "n1": "Wiktionary में ᱮᱛᱚᱢ (eto̠m) का अर्थ 'उत्तर' भी है; सिर्फ़ उत्तर के लिए अलग शब्द ᱩᱛᱟᱹᱨ (utār) है।" }
+  "sat-2203":
+    native: "उत्तर"
+    notes: { "n1": "हिंद-आर्य भाषाओं से आया है, जो संस्कृत 'uttara' ('उत्तर') से आया।" }
+  "sat-2204":
+    native: "दक्षिण"
+    notes: { "n1": "स्रोत: Wiktionary का संताली शब्दलेख ᱠᱚᱧᱮ (ko̠ñe), जिसमें सिर्फ़ अर्थ दिया है।" }
+  "sat-2205":
+    native: "बायाँ"
+    notes: { "n1": "स्रोत: Wiktionary का संताली शब्दलेख ᱞᱮᱸᱜᱟ (lẽga), जिसमें सिर्फ़ अर्थ दिया है।" }
+  "sat-2206":
+    native: "दिशा; तरफ़"
+    dictionary: { senses: ["की तरफ़ (निपात)"], source: "https://en.wiktionary.org/wiki/ᱥᱮᱱ" }
+    notes: { "n1": "Wiktionary में ᱥᱮᱱ (sen) का अर्थ 'दिशा, तरफ़' है। इसी वर्तनी का निपात 'की तरफ़' का मतलब देता है।" }
+  "sat-2207":
+    native: "सीधा"
+    notes: { "n1": "स्रोत: Wiktionary का संताली शब्दलेख ᱥᱟᱸᱣᱟᱸᱨ (sãwãr), जिसमें सिर्फ़ अर्थ दिया है।" }

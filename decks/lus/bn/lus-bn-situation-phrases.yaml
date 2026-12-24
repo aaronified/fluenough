@@ -1,0 +1,69 @@
+schema: 1
+id: "lus-bn-situation-phrases"
+kind: "layer"
+core: "lus-situation-phrases"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "রোজকার পরিস্থিতির কথা"
+description: "পরিস্থিতির পাতার জন্য ছোট মিজো বাক্য, প্রতিটার মানে Wiktionary বা 1912 সালের একটা বইয়ে সঙ্গে ছাপা ইংরেজি ধরে। মিজোভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "situations", "unreviewed"]
+cards:
+  "lus-5200":
+    native: "তুমি ভালো আছ?"
+    notes: { "n1": "Shakespear, The Lushei Kuki Clans (1912), অধ্যায় VI, Project Gutenberg-এর ই-বুক 54160।" }
+    bases: { "I": "তুমি (একজন)", "em": "হ্যাঁ-না প্রশ্ন বোঝানোর শব্দ" }
+  "lus-5201":
+    native: "আমি ভালো আছি।"
+    notes:
+      "n1": "Shakespear, The Lushei Kuki Clans (1912), অধ্যায় VI, Project Gutenberg-এর ই-বুক 54160, I dam em?-এর উত্তরে।"
+    bases: { "e": "বাক্যের শেষ" }
+  "lus-5202":
+    native: "তুমি কে?"
+    notes: { "n1": "Wiktionary, ভুক্তি tu: একটা উদাহরণ বাক্য আর তার অনুবাদ।" }
+    bases: { "nge": "প্রশ্ন বোঝানোর শব্দ, 'কে' বা 'কী'-র পরে", "i": "তুমি (একজন)", "nih": "হওয়া" }
+  "lus-5203":
+    native: "আমি মিজো ভাষা জানি।"
+    notes: { "n1": "Wiktionary, ভুক্তি thiam: একটা উদাহরণ বাক্য আর তার অনুবাদ।" }
+    bases: { "Mizo": "মিজো" }
+  "lus-5204":
+    native: "কে এসেছে?"
+    notes:
+      "n1": "Shakespear, The Lushei Kuki Clans (1912), অধ্যায় VI, Project Gutenberg-এর ই-বুক 54160, বইয়ের নিজের বানানে।"
+    bases: { "nge": "প্রশ্ন বোঝানোর শব্দ, 'কে' বা 'কী'-র পরে", "lo": "বক্তার দিকে" }
+  "lus-5205":
+    native: "আমি জানি না।"
+    notes: { "n1": "Shakespear, The Lushei Kuki Clans (1912), অধ্যায় VI, Project Gutenberg-এর ই-বুক 54160।" }
+    bases: { "lo": "না" }
+  "lus-5206":
+    native: "তুমি কোথায়?"
+    notes: { "n1": "Wiktionary, ভুক্তি khawnge: একটা উদাহরণ বাক্য আর তার অনুবাদ।" }
+    bases: { "i": "তুমি (একজন)" }
+  "lus-5207":
+    native: "তুমি কোথায় যাচ্ছ?"
+    notes: { "n1": "Wiktionary, ভুক্তি khawnge: একটা উদাহরণ বাক্য আর তার অনুবাদ।" }
+    bases: { "i": "তুমি (একজন)", "dâwn": "হতে চলেছে" }
+  "lus-5208":
+    native: "তুমি কি আসবে?"
+    notes: { "n1": "Wiktionary, ভুক্তি em: একটা উদাহরণ বাক্য আর তার অনুবাদ।" }
+    bases: { "I": "তুমি (একজন)", "dâwn": "হতে চলেছে", "em": "হ্যাঁ-না প্রশ্ন বোঝানোর শব্দ" }
+  "lus-5209":
+    native: "তুমি কি যাবে?"
+    notes: { "n1": "Shakespear, The Lushei Kuki Clans (1912), অধ্যায় VI, Project Gutenberg-এর ই-বুক 54160।" }
+    bases: { "I": "তুমি (একজন)", "ang": "ভবিষ্যৎ বোঝানোর শব্দ: -ব, -বে", "em": "হ্যাঁ-না প্রশ্ন বোঝানোর শব্দ" }
+  "lus-5210":
+    native: "তুমি কী চাও?"
+    notes: { "n1": "Wiktionary, ভুক্তি eng: একটা উদাহরণ বাক্য আর তার অনুবাদ।" }
+    bases: { "nge": "প্রশ্ন বোঝানোর শব্দ, 'কে' বা 'কী'-র পরে", "i": "তুমি (একজন)" }
+  "lus-5211":
+    native: "আমরা এখন ভাত খাচ্ছি।"
+    notes: { "n1": "Shakespear, The Lushei Kuki Clans (1912), অধ্যায় VI, Project Gutenberg-এর ই-বুক 54160।" }
+    bases: { "Keimani": "আমরা", "chaw": "ভাত, খাবার", "mek": "কাজ চলছে বোঝানোর শব্দ" }
+  "lus-5212":
+    native: "চাল কেনার মতো আমার কাছে কিছু নেই।"
+    notes:
+      "n1": "Shakespear, The Lushei Kuki Clans (1912), অধ্যায় VI, Project Gutenberg-এর ই-বুক 54160। কথাগুলো 1912-র বইয়েরই।"
+    bases: { "Chaw": "ভাত, খাবার", "tur": "জন্য", "lo": "না" }
+  "lus-5213":
+    native: "বোসো!"
+    notes: { "n1": "Wiktionary, ভুক্তি rawh: একটা উদাহরণ বাক্য আর তার অনুবাদ।" }
+    bases: { "rawh": "আদেশ বানায়" }
