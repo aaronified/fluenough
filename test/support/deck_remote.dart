@@ -254,6 +254,27 @@ String indexFor(Map<String, String> files, {int version = 1}) {
   });
 }
 
+/// [index], with each language's `units` as the committed `decks/index.json`
+/// has them, which [indexFor] leaves out: how far the course is written, so
+/// whether there is a level to find.
+String withUnits(String index) {
+  List<Object?> languagesOf(Map<String, Object?> json) =>
+      json['languages']! as List<Object?>;
+  final committed = jsonDecode(
+    File('decks/index.json').readAsStringSync(),
+  ) as Map<String, Object?>;
+  final units = <Object?, Object?>{
+    for (final language in languagesOf(committed))
+      (language! as Map<String, Object?>)['code']: (language as Map)['units'],
+  };
+  final json = jsonDecode(index) as Map<String, Object?>;
+  for (final language in languagesOf(json)) {
+    final map = language! as Map<String, Object?>;
+    map['units'] = units[map['code']];
+  }
+  return jsonEncode(json);
+}
+
 /// [text], a deck file, with its proposals taken out, as
 /// `tools/deck_index.py` hashes it for `content_sha256` (#444): each
 /// `proposed:` line and the items indented under it, and blank lines

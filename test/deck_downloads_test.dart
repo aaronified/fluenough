@@ -404,6 +404,8 @@ void main() {
     group('first launch', () {
       testWidgets('lists every language on GitHub, downloads the one chosen '
           'as it is chosen, then places', (tester) async {
+        // As the real index does, it says how much of each course is written.
+        remote.index = withUnits(indexFor(remote.files));
         final state = await pump(
           tester,
           downloadingApp(remote: remote, phone: phone),
