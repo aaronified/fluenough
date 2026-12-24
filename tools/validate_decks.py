@@ -2818,7 +2818,8 @@ def check_romanised(r: Report, raw: dict, path: Path, *, lang: str | None = None
     for reading in sorted(set(_readings_in(raw))):
         if reading != unicodedata.normalize("NFC", reading):
             r.error("reading", f"{reading!r} is not NFC-normalised")
-        elif not pattern.fullmatch(reading):
+        # A verse's reading breaks where its lines do (#2484).
+        elif not all(pattern.fullmatch(line) for line in reading.split("\n")):
             what = (f"lowercase {standard} letters, no capitals" if iso
                     else "lowercase ASCII, no diacritics or capitals")
             r.error("reading", f"{reading!r} is not in the {code} romanisation: "

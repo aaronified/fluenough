@@ -4251,6 +4251,13 @@ The validator requires `date`, `basis`, `jurisdiction`, `rights_checked`,
 public-domain floor; limits `quotation` to 25 words and 5 cards a deck; and
 allows `oral-tradition` for proverbs and folk items only.
 
+**Verse.** A verse of two or more lines is written with its line breaks, `\n`
+in the quoted string, in `target`, in `reading` at the same words, and in the
+layer's `native` where the translation is verse too:
+`target: "Twinkle, twinkle, little star,\nHow I wonder what you are!"`. Never a
+` / ` between lines, and never a break in `ipa` or `phonetic`. The app shows the
+lines as lines and reads them aloud as one text.
+
 **Creators.** A culture card names its creator, `creator: "te-gurajada"`. A
 creator appears once, in `decks/creators/<code>.yaml` (`kind: creators`), a
 deck-owned file listed in the index `shared` list: `id`, `name` per language
