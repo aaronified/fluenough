@@ -1,0 +1,23 @@
+schema: 1
+id: "kha-hi-grammar-causatives"
+kind: "layer"
+core: "kha-grammar-causatives"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "pyn- से \"करवाना, कराना\" वाली क्रियाएँ"
+description: "क्रियाएँ और pyn- जोड़कर बने उनके प्रेरणार्थक रूप। पहली छह पंक्तियाँ अंग्रेज़ी Wikipedia के लेख Khasi language (संस्करण 1386202295, CC BY-SA 4.0) से, जो Roberts की Grammar of the Khassi Language (1891) का हवाला देता है; iap और pyniap Gurdon की The Khasis (दूसरा संस्करण, 1914; Project Gutenberg eBook 12786, सार्वजनिक डोमेन) से हैं। अभी तक खासी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "pyn- से \"करवाना, कराना\" वाली क्रियाएँ"
+  slot_name: "रूप"
+  slots:
+    "base": "मूल क्रिया"
+    "causative": "वह काम करवाना"
+  entries:
+    "hiar": "नीचे आना (प्रेरणार्थक: नीचे उतारना, निर्यात करना)"
+    "tip": "जानना (प्रेरणार्थक: बताना)"
+    "phuh": "खिलना (फूल) (प्रेरणार्थक: सुंदर बनाना)"
+    "iaid": "चलना (प्रेरणार्थक: चलाना, चालू करना)"
+    "jot": "फटा हुआ (प्रेरणार्थक: बरबाद करना)"
+    "poi": "पहुँचना (प्रेरणार्थक: पहुँचाना)"
+    "iap": "मरना (प्रेरणार्थक: मार डालना)"

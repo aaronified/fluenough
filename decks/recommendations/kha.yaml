@@ -13,11 +13,11 @@ recommendations:
     year: 1989
     level: "B1"
     script: "latin"
-    briefing: { en: "A collection of short stories in Khasi by Paul Lyngdoh, written while the author was a high-school student and now part of the Higher Secondary curriculum of the Meghalaya Board of School Education." }
+    briefing: { en: "A collection of short stories in Khasi by Paul Lyngdoh, written while the author was a high-school student and now part of the Higher Secondary curriculum of the Meghalaya Board of School Education.", hi: "पॉल लिंगदोह की खासी कहानियों का संग्रह, जो उन्होंने हाई स्कूल में पढ़ते हुए लिखा था और जो अब मेघालय बोर्ड ऑफ़ स्कूल एजुकेशन के हायर सेकेंडरी पाठ्यक्रम में है।", bn: "পল লিংডোর খাসি ছোটগল্পের বই, হাই স্কুলে পড়ার সময় লেখা, এখন মেঘালয় বোর্ড অফ স্কুল এডুকেশনের উচ্চ মাধ্যমিকের পাঠ্যক্রমে আছে।" }
     questions:
-      - { id: "q1", prompt: { en: "What kind of book is it?" }, options: { en: ["A collection of short stories", "A dictionary", "A grammar"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "In which year was it published?" }, options: { en: ["1921", "1989", "2021"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Who studies it as part of their curriculum?" }, options: { en: ["University teachers", "Medical students", "Higher Secondary students in Meghalaya"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What kind of book is it?", hi: "यह किस तरह की किताब है?", bn: "এটা কী ধরনের বই?" }, options: { en: ["A collection of short stories", "A dictionary", "A grammar"], hi: ["कहानियों का संग्रह", "शब्दकोश", "व्याकरण"], bn: ["ছোটগল্পের বই", "অভিধান", "ব্যাকরণ"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it published?", hi: "यह किस साल छपी?", bn: "এটা কোন সালে বেরোয়?" }, options: { en: ["1921", "1989", "2021"], hi: ["1921", "1989", "2021"], bn: ["1921", "1989", "2021"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who studies it as part of their curriculum?", hi: "इसे अपने पाठ्यक्रम में कौन पढ़ता है?", bn: "কারা এটা পাঠ্যক্রমে পড়ে?" }, options: { en: ["University teachers", "Medical students", "Higher Secondary students in Meghalaya"], hi: ["यूनिवर्सिटी के शिक्षक", "मेडिकल के छात्र", "मेघालय के हायर सेकेंडरी के छात्र"], bn: ["বিশ্ববিদ্যালয়ের শিক্ষকরা", "ডাক্তারির ছাত্ররা", "মেঘালয়ের উচ্চ মাধ্যমিকের ছাত্ররা"] }, answer: 3 }
     tags: ["unreviewed"]
   - id: "kha-rec-gurdon-the-khasis"
     medium: "book"
@@ -26,11 +26,11 @@ recommendations:
     year: 1914
     level: "C1"
     script: "latin"
-    briefing: { en: "An English account of the Khasi people by P. R. T. Gurdon: their customs, laws, religion, folklore and language. The second edition is in the public domain." }
+    briefing: { en: "An English account of the Khasi people by P. R. T. Gurdon: their customs, laws, religion, folklore and language. The second edition is in the public domain.", hi: "खासी लोगों के बारे में पी. आर. टी. गर्डन की अंग्रेज़ी किताब: उनके रीति-रिवाज, क़ानून, धर्म, लोककथाएँ और भाषा। दूसरा संस्करण सार्वजनिक डोमेन में है।", bn: "খাসিদের নিয়ে পি. আর. টি. গার্ডনের ইংরেজি বই: তাদের রীতিনীতি, আইন, ধর্ম, লোককথা আর ভাষা। দ্বিতীয় সংস্করণ পাবলিক ডোমেনে আছে।" }
     questions:
-      - { id: "q1", prompt: { en: "Which people is the book about?" }, options: { en: ["The Khasis", "The Garos", "The Mizos"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "In which language is the book written?" }, options: { en: ["Khasi", "English", "Welsh"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Which of these does it cover?" }, options: { en: ["Modern computing", "Space travel", "Religious beliefs and folklore"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "Which people is the book about?", hi: "यह किताब किन लोगों के बारे में है?", bn: "বইটা কাদের নিয়ে?" }, options: { en: ["The Khasis", "The Garos", "The Mizos"], hi: ["खासी", "गारो", "मिज़ो"], bn: ["খাসি", "গারো", "মিজো"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which language is the book written?", hi: "यह किताब किस भाषा में लिखी है?", bn: "বইটা কোন ভাষায় লেখা?" }, options: { en: ["Khasi", "English", "Welsh"], hi: ["खासी", "अंग्रेज़ी", "वेल्श"], bn: ["খাসি", "ইংরেজি", "ওয়েলশ"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Which of these does it cover?", hi: "इनमें से किसके बारे में इसमें बताया गया है?", bn: "এর মধ্যে কোনটার কথা বইটায় আছে?" }, options: { en: ["Modern computing", "Space travel", "Religious beliefs and folklore"], hi: ["आधुनिक कंप्यूटर", "अंतरिक्ष यात्रा", "धार्मिक मान्यताएँ और लोककथाएँ"], bn: ["আধুনিক কম্পিউটার", "মহাকাশ যাত্রা", "ধর্মবিশ্বাস আর লোককথা"] }, answer: 3 }
     legal:
       - { kind: "public-domain", url: "https://www.gutenberg.org/ebooks/12786" }
     tags: ["unreviewed"]
@@ -41,9 +41,9 @@ recommendations:
     year: 2021
     level: "C1"
     script: "latin"
-    briefing: { en: "An epic novel of 1024 pages by Kynpham Sing Nongkynrih, which The Guardian reviewed as an enchanting and revealing epic ensemble about the Khasis." }
+    briefing: { en: "An epic novel of 1024 pages by Kynpham Sing Nongkynrih, which The Guardian reviewed as an enchanting and revealing epic ensemble about the Khasis.", hi: "किनफाम सिंग नोंगकिनरिह का 1024 पन्नों का महाकाव्य जैसा उपन्यास, जिसे The Guardian की समीक्षा ने खासी लोगों के बारे में एक मोहक और आँखें खोलने वाली महागाथा कहा।", bn: "কিনফাম সিং নংকিনরিহ-র 1024 পাতার মহাকাব্যিক উপন্যাস। The Guardian-এর সমালোচনায় একে বলা হয়েছে খাসিদের নিয়ে এক মনকাড়া, চোখ-খোলা মহাগাথা।" }
     questions:
-      - { id: "q1", prompt: { en: "What kind of work is Funeral Nights?" }, options: { en: ["An epic novel", "A cookery book", "A phrasebook"] }, answer: 1 }
-      - { id: "q2", prompt: { en: "In which year was it published?" }, options: { en: ["1989", "2021", "1940"] }, answer: 2 }
-      - { id: "q3", prompt: { en: "Who wrote it?" }, options: { en: ["U Soso Tham", "Paul Lyngdoh", "Kynpham Sing Nongkynrih"] }, answer: 3 }
+      - { id: "q1", prompt: { en: "What kind of work is Funeral Nights?", hi: "Funeral Nights किस तरह की रचना है?", bn: "Funeral Nights কী ধরনের রচনা?" }, options: { en: ["An epic novel", "A cookery book", "A phrasebook"], hi: ["महाकाव्य जैसा उपन्यास", "पकवानों की किताब", "वार्तालाप पुस्तिका"], bn: ["মহাকাব্যিক উপন্যাস", "রান্নার বই", "কথাবার্তার বই"] }, answer: 1 }
+      - { id: "q2", prompt: { en: "In which year was it published?", hi: "यह किस साल छपी?", bn: "এটা কোন সালে বেরোয়?" }, options: { en: ["1989", "2021", "1940"], hi: ["1989", "2021", "1940"], bn: ["1989", "2021", "1940"] }, answer: 2 }
+      - { id: "q3", prompt: { en: "Who wrote it?", hi: "इसे किसने लिखा?", bn: "এটা কে লিখেছেন?" }, options: { en: ["U Soso Tham", "Paul Lyngdoh", "Kynpham Sing Nongkynrih"], hi: ["उ सोसो थाम", "पॉल लिंगदोह", "किनफाम सिंग नोंगकिनरिह"], bn: ["উ সোসো থাম", "পল লিংডো", "কিনফাম সিং নংকিনরিহ"] }, answer: 3 }
     tags: ["unreviewed"]

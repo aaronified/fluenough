@@ -1,0 +1,19 @@
+schema: 1
+id: "kha-bn-grammar-verb-particles"
+kind: "layer"
+core: "kha-grammar-verb-particles"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "'না' বোঝানোর সহায়ক শব্দ"
+description: "thoh 'লেখা'-র 'না' বোঝানো রূপ, ইংরেজি Wikipedia-র Khasi language নিবন্ধ (সংস্করণ 1386202295, CC BY-SA 4.0) থেকে, যা Roberts-এর Grammar of the Khassi Language (1891) উদ্ধৃত করে। খাসিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "'না' বোঝানোর সহায়ক শব্দ"
+  slot_name: "না-বাচক রূপ"
+  slots:
+    "does": "সে করে না"
+    "did": "সে করেনি"
+    "will": "সে করবে না"
+    "should": "তার করা উচিত নয়"
+  entries:
+    "thoh": "লেখা"

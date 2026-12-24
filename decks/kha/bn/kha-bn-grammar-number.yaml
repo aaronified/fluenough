@@ -1,0 +1,17 @@
+schema: 1
+id: "kha-bn-grammar-number"
+kind: "layer"
+core: "kha-grammar-number"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "এক আর অনেক"
+description: "lum 'পাহাড়'-এর আগে একবচনের u আর বহুবচনের ki, Gurdon-এর The Khasis (দ্বিতীয় সংস্করণ, 1914; Project Gutenberg eBook 12786, পাবলিক ডোমেন)-এর শব্দরূপের সারণি থেকে। খাসিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "এক আর অনেক"
+  slot_name: "বচন"
+  slots:
+    "one": "এক (u দিয়ে)"
+    "many": "অনেক (ki দিয়ে)"
+  entries:
+    "lum": "পাহাড়, টিলা"

@@ -1,0 +1,20 @@
+schema: 1
+id: "kha-hi-grammar-relative-clauses"
+kind: "layer"
+core: "kha-grammar-relative-clauses"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "जो, यह"
+description: "ba से बने संबंधवाचक सर्वनाम और ne से बने पास दिखाने वाले शब्द, Gurdon की The Khasis (दूसरा संस्करण, 1914; Project Gutenberg eBook 12786, सार्वजनिक डोमेन) से। अभी तक खासी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "जो, यह"
+  slot_name: "लिंग का शब्द"
+  slots:
+    "u": "u के साथ (पुरुष)"
+    "ka": "ka के साथ (औरत)"
+    "i": "i के साथ (छोटे या प्यारे के लिए)"
+    "ki": "ki के साथ (बहुवचन)"
+  entries:
+    "ba": "जो"
+    "ne": "यह (पास)"

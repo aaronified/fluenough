@@ -1,0 +1,19 @@
+schema: 1
+id: "kha-bn-grammar-gender-articles"
+kind: "layer"
+core: "kha-grammar-gender-articles"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "লিঙ্গ বোঝানোর শব্দ u আর ka"
+description: "একই বিশেষ্যের আগে u (পুংলিঙ্গ) আর ka (স্ত্রীলিঙ্গ), ইংরেজি Wikipedia-র Khasi language নিবন্ধ (সংস্করণ 1386202295, CC BY-SA 4.0) থেকে, যা Roberts-এর Grammar of the Khassi Language (1891) উদ্ধৃত করে। খাসিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "লিঙ্গ বোঝানোর শব্দ u আর ka"
+  slot_name: "লিঙ্গের শব্দ"
+  slots:
+    "u": "u দিয়ে"
+    "ka": "ka দিয়ে"
+  entries:
+    "syiar": "মুরগি: u দিয়ে মোরগ, ka দিয়ে মুরগি"
+    "dieng": "u দিয়ে গাছ, ka দিয়ে কাঠ"
+    "ngap": "u দিয়ে মৌমাছি, ka দিয়ে মধু"
