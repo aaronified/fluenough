@@ -1,3 +1,4 @@
+import '../../app/letter_cards.dart';
 import '../../app/app_state.dart';
 import '../../app/unlocks.dart';
 import '../../app/deck_catalog.dart';
@@ -324,7 +325,14 @@ class UnitContent {
   int passages = 0;
 
   /// Whether the unit teaches a script: every deck in it is a script deck.
-  bool get isScript => decks.every((e) => e.isScript);
+  bool get isScript =>
+      decks.every((e) => e.isScript) ||
+      // A deck of letters need not say that it is a script's (#2480).
+      (words.isNotEmpty && words.every((card) => card.pos == 'letter'));
+
+  /// Whether what it teaches of a script is Chinese characters, which are not
+  /// called letters (#2480).
+  bool get isCharacters => words.isNotEmpty && words.every(isHanCharacter);
 
   /// Every card the unit drills, each once.
   Iterable<String> get cardIds => <String>{

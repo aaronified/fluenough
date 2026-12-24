@@ -316,7 +316,7 @@ class _UnitPageState extends State<UnitPage> {
               UnitCultureCard(language: language.code, decks: decks),
               const SizedBox(height: 20),
               _Tiles(
-                script: content.isScript,
+                content: content,
                 counts: unitCounts(state, content),
               ),
               if (content.phrasebook.isNotEmpty) ...<Widget>[
@@ -346,7 +346,9 @@ class _UnitPageState extends State<UnitPage> {
                 const SizedBox(height: 24),
                 _SectionHeading(
                   title: content.isScript
-                      ? l10n.unitSectionLetters(++section)
+                      ? content.isCharacters
+                            ? l10n.unitSectionCharacters(++section)
+                            : l10n.unitSectionLetters(++section)
                       : l10n.unitSectionWords(++section),
                   aside: l10n.unitKnownMeans((kKnownRecall * 100).round()),
                 ),
@@ -600,10 +602,9 @@ class _Header extends StatelessWidget {
 /// Words learnt, rules known and sentences learnt, each where the unit has
 /// some, abreast: the count its tile on the path shows ([unitCounts]).
 class _Tiles extends StatelessWidget {
-  const _Tiles({required this.script, required this.counts});
+  const _Tiles({required this.content, required this.counts});
 
-  /// Whether the unit teaches a script: its words are letters.
-  final bool script;
+  final UnitContent content;
   final UnitCounts counts;
 
   @override
@@ -617,7 +618,11 @@ class _Tiles extends StatelessWidget {
       if (counts.words > 0)
         StatTile(
           value: fraction(counts.wordsLearnt, counts.words),
-          label: script ? l10n.unitLettersLearnt : l10n.unitWordsLearnt,
+          label: !content.isScript
+              ? l10n.unitWordsLearnt
+              : content.isCharacters
+              ? l10n.unitCharactersLearnt
+              : l10n.unitLettersLearnt,
         ),
       if (counts.rules > 0)
         StatTile(

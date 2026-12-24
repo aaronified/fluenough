@@ -59,7 +59,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **One count for each unit.** The path and the unit's page now show the same number of words and sentences, with the phrasebook included.
 - **Level badges you can reach.** A1, A2 and B1 now count each grammar table once instead of every form in it, so Japanese A1 no longer asks for tens of thousands of cards.
 - **One figure for hours left.** Decks and Progress show the same hours to the end of B1, grammar tables no longer inflate it, and it waits while a course is downloading.
-- **Word counts agree.** The word milestones on the path and the word badges count the same words you know, and Today counts new cards, since phrases and letters are in it too.
+- **Word counts agree.** The word milestones on the path and the word badges count the same words you know, and Today counts new cards, since phrases are in it too.
 - **See your new badge.** The end screen names the badges you earned, See on Progress opens the page at the new badge, and Done stays in reach.
 - **After a break.** Today says how long your last streak was and your best one, and invites a fresh start.
 - **A key for Mastery by skill.** One line says what the two percentages beside each skill are.

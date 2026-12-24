@@ -398,13 +398,22 @@ class _UnitNode extends StatelessWidget {
         color: fg,
         size: 22,
       ),
-      UnitStatus.viewOnly => Icon(
-        Icons.menu_book_outlined,
-        color: fg,
-        size: 22,
-      ),
-      UnitStatus.inProgress || UnitStatus.ahead =>
-        step.content.isScript || !step.onPath
+      UnitStatus.inProgress || UnitStatus.ahead || UnitStatus.viewOnly =>
+        // One icon for culture and one for proverbs: the first letter of the
+        // deck's first line says nothing (#2475).
+        !step.onPath && step.decks.first.deck.genre != null
+            ? Icon(
+                switch (step.decks.first.deck.genre) {
+                  'culture' => Icons.theater_comedy_outlined,
+                  'proverbs' => Icons.format_quote_outlined,
+                  _ => Icons.style_outlined,
+                },
+                color: fg,
+                size: 22,
+              )
+            : status == UnitStatus.viewOnly
+            ? Icon(Icons.menu_book_outlined, color: fg, size: 22)
+            : step.content.isScript || !step.onPath
             ? DeckGlyph(
                 glyph: step.decks.first.glyph,
                 language: step.decks.first.language,

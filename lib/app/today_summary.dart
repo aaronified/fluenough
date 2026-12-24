@@ -24,6 +24,7 @@ class TodaySummary {
     required this.streak,
     required this.newWords,
     this.pastStreak = (last: 0, best: 0),
+    this.newLetters = 0,
   });
 
   /// Whether the profile learned a language that has a deck.
@@ -56,6 +57,9 @@ class TodaySummary {
   /// Words taught that day.
   final int newWords;
 
+  /// Of [newWords], those that are letters of a script.
+  final int newLetters;
+
   Map<String, Object?> toJson() => <String, Object?>{
     'decks': hasDecks,
     'due': due,
@@ -69,6 +73,7 @@ class TodaySummary {
     'streak': streak,
     'past': <int>[pastStreak.last, pastStreak.best],
     'new': newWords,
+    if (newLetters > 0) 'letters': newLetters,
   };
 
   /// The summary [json] holds, or null if any part of it is missing or of
@@ -119,6 +124,8 @@ class TodaySummary {
         _ => (last: 0, best: 0),
       },
       newWords: fresh,
+      // Absent from a summary saved before letters were counted.
+      newLetters: json['letters'] is int ? json['letters'] as int : 0,
     );
   }
 

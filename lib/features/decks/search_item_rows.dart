@@ -231,7 +231,9 @@ Widget _cultureRow(
       language: language,
       fontSize: 18,
       fontWeight: FontWeight.w500,
-      textAlign: TextAlign.start,
+      // Every result's word starts at the same edge, whichever way it is
+      // written (#2467).
+      textAlign: listTextAlign(context),
       card: card,
     ),
     lines: <Widget>[

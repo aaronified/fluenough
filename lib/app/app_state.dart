@@ -3654,6 +3654,14 @@ class AppState extends ChangeNotifier {
         .length;
   }
 
+  /// Of [newWordsToday], the letters: the cards of script decks, which Today
+  /// counts apart from words (#2480).
+  int newLettersToday(DateTime now) {
+    newWordsToday(now);
+    final at = _newWordsAt!;
+    return at.todaysScript.keys.where((id) => !at.earlier.contains(id)).length;
+  }
+
   /// Script words first drilled today (a card of a script deck), for the
   /// day's [DailyBudget.catchUpScriptWords]. Letters placement credited
   /// today are not taught by the day's session, so they do not count.

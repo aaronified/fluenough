@@ -799,11 +799,21 @@
   },
   "todayNewWords": "{count, plural, =0{No new cards yet today} =1{1 new card today} other{{count} new cards today}}",
   "@todayNewWords": {
-    "description": "Under the streak on Today: how many cards were taught for the first time today: words, phrases, letters and forms alike, so it is not the count of words on Progress.",
+    "description": "Under the streak on Today: how many cards were taught for the first time today: words, phrases and forms alike, so it is not the count of words on Progress. Letters are counted apart (todayNewLetters).",
     "placeholders": {
       "count": {
         "type": "int",
         "example": "9"
+      }
+    }
+  },
+  "todayNewLetters": "{count, plural, =1{1 new letter today} other{{count} new letters today}}",
+  "@todayNewLetters": {
+    "description": "Under the streak: how many letters of a script were learnt today, beside or in place of the count of new cards (todayNewWords).",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "5"
       }
     }
   },
@@ -1728,6 +1738,18 @@
       }
     }
   },
+  "pathUnitCharacters": "Script · {learnt}/{total} characters learnt",
+  "@pathUnitCharacters": {
+    "description": "On the tile of a unit of Chinese characters: how many of them have been learnt out of all of them.",
+    "placeholders": {
+      "learnt": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "pathUnitRules": "{count, plural, =1{1 rule} other{{count} rules}}",
   "@pathUnitRules": {
     "description": "Part of a unit's line: how many grammar rules (tables) it teaches.",
@@ -2110,6 +2132,10 @@
   "@unitLettersLearnt": {
     "description": "Label under a fraction on a script unit's page: how many of its letters have been learnt (taught at least once)."
   },
+  "unitCharactersLearnt": "characters learnt",
+  "@unitCharactersLearnt": {
+    "description": "Label under a fraction on the page of a unit of Chinese characters: how many of them have been learnt (taught at least once)."
+  },
   "unitWordsLearnt": "words learnt",
   "@unitWordsLearnt": {
     "description": "Label under a fraction on a unit's page: how many of its words have been learnt (taught at least once), phrasebook words included. The unit's tile on the path shows the same count."
@@ -2149,6 +2175,16 @@
   "unitSectionLetters": "{number} · Letters",
   "@unitSectionLetters": {
     "description": "Heading of a script unit's letters.",
+    "placeholders": {
+      "number": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "unitSectionCharacters": "{number} · Characters",
+  "@unitSectionCharacters": {
+    "description": "Heading over a unit's Chinese characters, with the section's number.",
     "placeholders": {
       "number": {
         "type": "int",
@@ -12808,6 +12844,16 @@
       }
     }
   },
+  "cardAlsoWritten": "Also written {spellings}.",
+  "@cardAlsoWritten": {
+    "description": "On a letter's card: other ways its sound is written in the learner's alphabet, such as si for the kana shi. {spellings} is one or more of them, joined by the list separator.",
+    "placeholders": {
+      "spellings": {
+        "type": "String",
+        "example": "si"
+      }
+    }
+  },
   "cardPartner": "{word} ({reading}), {meaning}",
   "@cardPartner": {
     "description": "A word that sounds or looks like the card's, in a warning: the word in its script, its reading and its meaning.",
@@ -13029,6 +13075,18 @@
   "teachNewPhrase": "New phrase",
   "@teachNewPhrase": {
     "description": "The pill at the top of a teach card, beside the deck's name, for a phrase taught for the first time."
+  },
+  "teachNewLetter": "New letter",
+  "@teachNewLetter": {
+    "description": "The pill on the card that teaches a letter of a script, where a word's card says \"New word\"."
+  },
+  "teachNewCharacter": "New character",
+  "@teachNewCharacter": {
+    "description": "The pill on the card that teaches a Chinese character (hanzi or kanji), where a word's card says \"New word\"."
+  },
+  "teachNewDigit": "New number",
+  "@teachNewDigit": {
+    "description": "The pill on the card that teaches a digit of a script, where a word's card says \"New word\"."
   },
   "teachFormPlural": "Plural",
   "@teachFormPlural": {
@@ -15853,6 +15911,10 @@
   "shellNewWords": "New words",
   "@shellNewWords": {
     "description": "The prefix of the skill pill on a set of words shown before they are asked."
+  },
+  "shellNewLetters": "New letters",
+  "@shellNewLetters": {
+    "description": "The pill on a card that introduces a set of letters, where a set of words says \"New words\"."
   },
   "drillAlreadyAnswered": "Already answered",
   "@drillAlreadyAnswered": {

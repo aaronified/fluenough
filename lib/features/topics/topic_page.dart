@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' hide Card;
 
+import '../../core/languages/kana_chart.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/deck_catalog.dart';
@@ -529,52 +530,81 @@ class _TopicPageState extends State<TopicPage> {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    // Kana by vowel, five to a row, as every chart of them is (#2477).
+    final chart = kanaChart(<String>[for (final c in topic.chars) c.text]);
+    Widget tile(TopicChar char) {
+      final reading =
+          char.reading ?? (chart == null ? null : kanaReading(char.text));
+      return Semantics(
+        label: reading == null ? char.text : '${char.text}, $reading',
+        excludeSemantics: true,
+        child: Container(
+          constraints: const BoxConstraints(minHeight: 72),
+          padding: const EdgeInsetsDirectional.symmetric(
+            horizontal: 4,
+            vertical: 8,
+          ),
+          decoration: BoxDecoration(
+            color: scheme.surfaceContainerLow,
+            borderRadius: BorderRadius.circular(AppRadii.chip),
+          ),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: <Widget>[
+              info == null
+                  ? Text(char.text, style: theme.textTheme.titleLarge)
+                  : TargetText(char.text, language: info, fontSize: 26),
+              if (reading != null)
+                Text(
+                  reading,
+                  textAlign: TextAlign.center,
+                  style: theme.textTheme.bodySmall!.copyWith(
+                    color: scheme.onSurfaceVariant,
+                  ),
+                ),
+            ],
+          ),
+        ),
+      );
+    }
+
     return <Widget>[
       _heading(context, l10n.topicCharacters),
       Padding(
         padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
-        child: Wrap(
-          spacing: 8,
-          runSpacing: 8,
-          children: <Widget>[
-            for (final char in topic.chars)
-              Semantics(
-                label: char.reading == null
-                    ? char.text
-                    : '${char.text}, ${char.reading}',
-                excludeSemantics: true,
-                child: Container(
-                  constraints: const BoxConstraints(
-                    minWidth: 72,
-                    minHeight: 72,
-                  ),
-                  padding: const EdgeInsetsDirectional.symmetric(
-                    horizontal: 10,
-                    vertical: 8,
-                  ),
-                  decoration: BoxDecoration(
-                    color: scheme.surfaceContainerLow,
-                    borderRadius: BorderRadius.circular(AppRadii.chip),
-                  ),
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    children: <Widget>[
-                      info == null
-                          ? Text(char.text, style: theme.textTheme.titleLarge)
-                          : TargetText(char.text, language: info, fontSize: 26),
-                      if (char.reading != null)
-                        Text(
-                          char.reading!,
-                          style: theme.textTheme.bodySmall!.copyWith(
-                            color: scheme.onSurfaceVariant,
-                          ),
-                        ),
-                    ],
-                  ),
-                ),
+        child: chart == null
+            ? Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: <Widget>[
+                  for (final char in topic.chars)
+                    ConstrainedBox(
+                      constraints: const BoxConstraints(minWidth: 72),
+                      child: tile(char),
+                    ),
+                ],
+              )
+            : Column(
+                spacing: 8,
+                children: <Widget>[
+                  for (final row in chart)
+                    IntrinsicHeight(
+                      child: Row(
+                        spacing: 8,
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: <Widget>[
+                          for (final i in row)
+                            Expanded(
+                              child: i == null
+                                  ? const SizedBox.shrink()
+                                  : tile(topic.chars[i]),
+                            ),
+                        ],
+                      ),
+                    ),
+                ],
               ),
-          ],
-        ),
       ),
     ];
   }

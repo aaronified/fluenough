@@ -25,7 +25,9 @@ String joinParts(AppLocalizations l10n, List<String> parts) {
 String unitMeta(AppLocalizations l10n, AppState state, UnitContent content) {
   final counts = unitCounts(state, content);
   if (content.isScript && counts.words > 0) {
-    return l10n.pathUnitLetters(counts.wordsLearnt, counts.words);
+    return content.isCharacters
+        ? l10n.pathUnitCharacters(counts.wordsLearnt, counts.words)
+        : l10n.pathUnitLetters(counts.wordsLearnt, counts.words);
   }
   return joinParts(l10n, <String>[
     if (counts.words > 0)

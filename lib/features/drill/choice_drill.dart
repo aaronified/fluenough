@@ -389,7 +389,8 @@ class ChoiceDrill extends StatelessWidget {
   }
 }
 
-/// A word to choose: in its script, or its reading over it.
+/// A word to choose: in its script, with its reading under it while the
+/// script is not expected of the learner (#2476).
 class _OptionWord extends StatelessWidget {
   const _OptionWord({
     required this.card,
@@ -417,10 +418,8 @@ class _OptionWord extends StatelessWidget {
       card.target,
       // An option may come from a deck written first in another script.
       language: cardLanguage(context, card, language),
-      fontSize: reading != null ? 14 : style.fontSize! + 4,
-      color: reading != null
-          ? style.color!.withValues(alpha: 0.75)
-          : style.color,
+      fontSize: style.fontSize! + 4,
+      color: style.color,
       textAlign: TextAlign.start,
       card: card,
     );
@@ -428,8 +427,12 @@ class _OptionWord extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
-        ReadingText(reading, swapped: lines.swapped, style: style),
         word,
+        ReadingText(
+          reading,
+          swapped: lines.swapped,
+          style: style.copyWith(fontSize: 14, fontWeight: FontWeight.w500),
+        ),
       ],
     );
   }

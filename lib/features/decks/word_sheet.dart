@@ -3,9 +3,11 @@ import 'package:flutter/material.dart' hide Card;
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/culture.dart';
+import '../../app/letter_cards.dart';
 import '../../app/unlocks.dart';
 import '../../app/deck_catalog.dart';
 import '../../core/decks/adult_gate.dart';
+import '../../core/decks/other_meanings.dart';
 import '../../core/feedback/content_report.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
@@ -174,6 +176,11 @@ class WordSheet extends StatelessWidget {
       untaught: untaughtSentence(state, card),
     );
     final line = joinParts(l10n, <String>[?card.pos, ?card.gender]);
+    // Only what adds to the meaning above it (#2481). A letter has none: its
+    // other spellings are said below (#2480).
+    final also = isLetterCard(state, card) && !isHanCharacter(card)
+        ? const <String>[]
+        : otherMeanings(card.native, card.altNative);
     final checked = checkedByOf(state.decksOf(language.code), card).length;
     final facts = state.factsNaming(card, language);
     final dictionary = card.dictionary;
@@ -246,11 +253,9 @@ class WordSheet extends StatelessWidget {
                       color: scheme.onSurfaceVariant,
                     ),
                   ),
-                if (card.altNative.isNotEmpty)
+                if (also.isNotEmpty)
                   Text(
-                    l10n.cardAlsoMeans(
-                      card.altNative.join(l10n.commonListSeparator),
-                    ),
+                    l10n.cardAlsoMeans(also.join(l10n.commonListSeparator)),
                     style: theme.textTheme.bodyMedium!.copyWith(
                       color: scheme.onSurfaceVariant,
                     ),

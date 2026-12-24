@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' hide Card;
 
+import '../../app/letter_cards.dart';
 import '../../app/app_scope.dart';
 import '../../app/card_sets.dart';
 import '../../core/feedback/content_report.dart';
@@ -40,6 +41,7 @@ class SetDrill extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final state = AppScope.read(context);
     final part = session.item.setPart!;
     final language = session.deck.language;
     final label = Text(
@@ -55,7 +57,9 @@ class SetDrill extends StatelessWidget {
       // The pill is the colour of the skill the set leads into: "New words ·
       // Recognition" (owner, 2026-10-31, #509).
       skill: Skill.recognition,
-      pillLabel: l10n.shellNewWords,
+      pillLabel: part.members.every((card) => isLetterCard(state, card))
+          ? l10n.shellNewLetters
+          : l10n.shellNewWords,
       deckName: session.deck.deck.name,
       position: session.position,
       total: session.total,

@@ -132,6 +132,7 @@ class TodayNumbers {
     required this.noVoice,
     required this.streak,
     required this.newWords,
+    this.newLetters = 0,
     required this.week,
     this.pastStreak = (last: 0, best: 0),
     this.languages = const <LanguageInfo>[],
@@ -259,6 +260,7 @@ class TodayNumbers {
               for (final e in progress.log.practised) e.at,
             ]),
       newWords: newWords,
+      newLetters: state.newLettersToday(now),
       week: <WeekDay>[for (var back = 6; back >= 0; back--) dayOf(back)],
       languages: state.todayLanguages,
       daily: daily,
@@ -280,6 +282,7 @@ class TodayNumbers {
     streak: saved.streak,
     pastStreak: saved.pastStreak,
     newWords: saved.newWords,
+    newLetters: saved.newLetters,
     week: const <WeekDay>[],
   );
 
@@ -295,6 +298,7 @@ class TodayNumbers {
     streak: streak,
     pastStreak: pastStreak,
     newWords: newWords,
+    newLetters: newLetters,
   );
 
   /// Whether the profile learns any language that has a deck.
@@ -345,6 +349,9 @@ class TodayNumbers {
 
   /// Words taught today, in lessons.
   final int newWords;
+
+  /// Of [newWords], those that are letters of a script.
+  final int newLetters;
 
   /// Each language's day, in the order the learner chose them (#521).
   final List<DailyPlan> daily;
