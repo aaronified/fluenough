@@ -53,6 +53,21 @@ extension LanguageOffer on AppState {
     ];
   }
 
+  /// How many levels of [code]'s course, in the language it is taught from
+  /// here, are written to their end ([B1Progress.builtLevel]): what Find my
+  /// level can check. 0 when nothing is known of the course.
+  int builtLevelOf(String code) {
+    final spoken = settings.spokenLanguages;
+    final entry = deckDownloads?.index?.language(code);
+    final language = entry == null
+        ? catalogLanguageFromDirectory(code)
+        : CatalogLanguage.fromIndex(entry, spoken: spoken);
+    return language
+            .progressFor(spoken, native: courseNative(code))
+            ?.builtLevel ??
+        0;
+  }
+
   CatalogLanguage _withPhoneSize(CatalogLanguage language, bool onPhone) =>
       onPhone
       ? CatalogLanguage(

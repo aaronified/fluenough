@@ -12,6 +12,7 @@ import 'package:fluenough/core/scheduling/placement_withdrawal.dart'
 import 'package:fluenough/core/placement/assurance_readout.dart';
 import 'package:fluenough/core/placement/placement_check.dart';
 import 'package:fluenough/core/placement/placement_questions.dart';
+import 'package:fluenough/features/placement/path_places.dart';
 import 'package:fluenough/features/placement/skill_labels_line.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -133,14 +134,35 @@ void main() {
       usePhone(tester, textScale: 1.4);
       await pumpScreen(
         tester,
-        const Scaffold(
+        Scaffold(
           body: SkillLabelsLine(
-            labels: <PlacementSkill, AssuranceLabel>{
+            // One letters unit first, so 14 decks known is unit 16.
+            places: PathPlaces(<PathPlace>[
+              for (var known = 0; known <= 30; known++)
+                (number: known + 2, name: 'Food'),
+            ]),
+            labels: const <PlacementSkill, AssuranceLabel>{
               PlacementSkill.read: AssuranceLabel.fairlySure,
               PlacementSkill.write: AssuranceLabel.verified,
               PlacementSkill.hear: AssuranceLabel.sure,
+              PlacementSkill.say: AssuranceLabel.sure,
+              PlacementSkill.script: AssuranceLabel.sure,
+              PlacementSkill.secondScript: AssuranceLabel.sure,
             },
-            ranges: <String, PlacementRange>{
+            ranges: const <String, PlacementRange>{
+              'say': PlacementRange(start: 0, low: 0, high: 2, label: 'sure'),
+              'script': PlacementRange(
+                start: 1,
+                low: 1,
+                high: 1,
+                label: 'sure',
+              ),
+              'secondScript': PlacementRange(
+                start: 0,
+                low: 0,
+                high: 0,
+                label: 'sure',
+              ),
               'read': PlacementRange(
                 start: 14,
                 low: 11,
@@ -153,9 +175,13 @@ void main() {
         ),
       );
       expect(
-        find.text('Read: unit 14, likely 11 to 17 · Fairly sure'),
+        find.text('Read: unit 16, Food, likely 13 to 19 · Fairly sure'),
         findsOneWidget,
       );
+      expect(find.text('Say: Beginner · Sure'), findsOneWidget);
+      final l10n = l10nOf(tester);
+      expect(find.text(l10n.findLevelSheetLettersKnown), findsOneWidget);
+      expect(find.text(l10n.findLevelSheetLettersNew), findsOneWidget);
       expect(find.text('Write: Earlier check (not verified)'), findsOneWidget);
       // An older run's skill has no range: its word alone.
       expect(find.text('Hear: Sure'), findsOneWidget);

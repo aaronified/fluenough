@@ -30,6 +30,10 @@ String placementDeckSetKey(PlacementLanguageData data) {
     }
     mix(0x3b);
   }
+  // The same decks asked in another script are other questions.
+  for (final unit in (data.wordScript ?? '').codeUnits) {
+    mix(unit);
+  }
   // Cards the learner has since come to know well are left out of the
   // questions, so they are part of the key too.
   for (final id in data.stableCardIds.toList()..sort()) {

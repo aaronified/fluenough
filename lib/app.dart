@@ -7,10 +7,12 @@ import 'app/app_log.dart';
 import 'app/app_scope.dart';
 import 'app/app_state.dart';
 import 'app/interface_locale.dart';
+import 'app/language_offer.dart';
 import 'app/routes.dart';
 import 'app/shell_tab.dart';
 import 'app/storage_persist.dart';
 import 'core/decks/script_fonts.dart';
+import 'core/placement/declaration_options.dart' show builtA1;
 import 'features/decks/decks_page.dart';
 import 'features/downloads/deck_update_prompt.dart';
 import 'features/fonts/font_check_prompt.dart';
@@ -312,12 +314,12 @@ class _Home extends StatelessWidget {
             languages: missing,
           );
         }
-        // The languages chosen to Learn on the first launch are each placed
-        // in turn before the app (owner, 2026-11-02). Only one the catalogue
-        // has and that is still learned, whose first decks are on the phone
-        // as the picker waits for them: placing against a partial course
-        // would place wrong. Any other is dropped from the saved list, so
-        // that a language that cannot be offered never holds the app back.
+        // The languages chosen to Learn on the first launch are each offered
+        // Find my level in turn before the app (owner, 2026-11-02): one still
+        // learned, with a level to find. Its first decks are waited for; the
+        // catalogue takes a moment more to read them, and the offer waits for
+        // that too (#2425). Any other is dropped from the saved list, so that
+        // a language that cannot be offered never holds the app back.
         final loading = state.status == CatalogStatus.loading;
         final downloads = state.deckDownloads;
         final spoken = state.settings.spokenLanguages;
@@ -329,9 +331,16 @@ class _Home extends StatelessWidget {
             offers.add(code);
             continue;
           }
+          final listed = downloads?.index?.language(code);
+          final known = state.languages.any((l) => l.code == code);
           if (!state.learningCodes.contains(code) ||
-              !state.languages.any((l) => l.code == code) ||
-              (downloads?.index?.language(code)?.appTooOld ?? false)) {
+              (listed?.appTooOld ?? false) ||
+              // Neither on the phone nor on its way to it.
+              (!known &&
+                  (downloads == null ||
+                      (downloads.index != null && listed == null))) ||
+              ((known || listed != null) &&
+                  state.builtLevelOf(code) < builtA1)) {
             continue;
           }
           offers.add(code);

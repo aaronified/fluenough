@@ -61,6 +61,9 @@ class V3Question {
     this.gapAfter = '',
     this.gapBlanks = 1,
     this.script = false,
+    this.reading,
+    this.optionReadings = const <String>[],
+    this.acceptsReading = false,
     this.item,
     this.gateItem,
   });
@@ -102,6 +105,14 @@ class V3Question {
 
   /// A question of the script gate.
   final bool script;
+
+  /// [shown] romanised, and each of [options]: given to a learner the gate
+  /// found cannot read the script (#2420); else null and empty.
+  final String? reading;
+  final List<String> optionReadings;
+
+  /// Whether the word may be typed in Latin letters, for the same learner.
+  final bool acceptsReading;
 
   /// The bank item (null for a gate question).
   final RegItem? item;
@@ -317,7 +328,10 @@ class V3Run {
     }
     _items = items;
     _picker?.replacePool(
-      CandidatePool(PickerCandidate.fromItems(items, profile: profile), levels),
+      CandidatePool(
+        PickerCandidate.fromItems(_usable(items), profile: profile),
+        levels,
+      ),
     );
   }
 
@@ -372,7 +386,7 @@ class V3Run {
   void answerTyped(String text) {
     final q = _question;
     if (q?.item == null || _checkpoint) return;
-    _apply(gradeTyped(q!.item!, text));
+    _apply(gradeTyped(q!.item!, text, romanised: _romanised));
   }
 
   /// The learner said "yes, I know this word" ([yes]) or "no".
@@ -583,9 +597,43 @@ class V3Run {
       return;
     }
     _candidate = c;
-    _question = questionOf(c.payload! as RegItem, selfRated: c.selfRated);
+    _question = questionOf(
+      c.payload! as RegItem,
+      selfRated: c.selfRated,
+      romanised: _romanised,
+    );
     if (!_keptGoing && _picker!.softStop) _checkpoint = true;
   }
+
+  /// Whether the words are asked with their romanisation, after a script check
+  /// that found the learner cannot read them.
+  bool _romanised = false;
+
+  /// The items of [items] this run can ask. In a romanised run, those that can
+  /// be answered from the romanisation alone: no tiles or gaps of the script.
+  /// In a course asked in another script than it is written in, no made-up
+  /// word to hear: the voice reads the first script.
+  List<RegItem> _usable(List<RegItem> items) =>
+      !_romanised && data.wordScript == null
+      ? items
+      : <RegItem>[
+          for (final item in items)
+            if ((data.wordScript == null || item.format != 'F14') &&
+                (!_romanised || _hasRomanisation(item)))
+              item,
+        ];
+
+  static bool _hasRomanisation(RegItem item) => switch (baseFormat(
+    item.format,
+  )) {
+    'F2' || 'F27' || 'F5' =>
+      (item.promptRoman ?? '').isNotEmpty && item.promptRoman != item.prompt,
+    'F3' =>
+      item.optionsRoman.length == item.options.length &&
+          item.optionsRoman.every((r) => r.isNotEmpty),
+    'F7' => item.answerTiles.isNotEmpty,
+    _ => false,
+  };
 
   void _startPicker() {
     _gating = false;
@@ -610,6 +658,13 @@ class V3Run {
     final skills = result.skillsInPlay(
       base.isEmpty ? <PlacementSkill>[PlacementSkill.read] : base,
     );
+    // With nothing to hear, Read and Write are all there is: the words are
+    // then asked with their romanisation, so that someone who learned them by
+    // ear or in Latin letters is not placed as knowing none (#2420).
+    _romanised =
+        !result.readable &&
+        (skills.contains(PlacementSkill.read) ||
+            skills.contains(PlacementSkill.write));
     final model = JointPlacement(
       levels: levels,
       skills: skills,
@@ -620,7 +675,7 @@ class V3Run {
     );
     _model = model;
     final pool = CandidatePool(
-      PickerCandidate.fromItems(_items, profile: profile),
+      PickerCandidate.fromItems(_usable(_items), profile: profile),
       levels,
     );
     _picker = V3Picker(
@@ -660,7 +715,13 @@ class V3Run {
 
   /// The screen's view of a bank [item]. A self-rated Say is asked as
   /// [V3Mode.rateSay].
-  static V3Question questionOf(RegItem item, {bool selfRated = false}) {
+  /// [romanised] gives the words their readings.
+  static V3Question questionOf(
+    RegItem item, {
+    bool selfRated = false,
+    bool romanised = false,
+  }) {
+    final reading = romanised ? item.promptRoman : null;
     // A reverse format (English spoken) is drawn as the format it reverses;
     // the screen speaks the English it shows.
     switch (baseFormat(item.format)) {
@@ -671,6 +732,7 @@ class V3Run {
           mode: V3Mode.pick,
           shown: item.prompt,
           shownIsTarget: true,
+          reading: reading,
           options: item.options,
           item: item,
         );
@@ -691,6 +753,7 @@ class V3Run {
           shown: item.prompt,
           options: item.options,
           optionsAreTarget: true,
+          optionReadings: romanised ? item.optionsRoman : const <String>[],
           item: item,
         );
       case 'F5':
@@ -700,6 +763,7 @@ class V3Run {
           mode: V3Mode.pick,
           shown: item.prompt,
           shownIsTarget: true,
+          reading: reading,
           options: item.options,
           item: item,
         );
@@ -739,6 +803,7 @@ class V3Run {
           format: item.format,
           mode: V3Mode.type,
           shown: item.prompt,
+          acceptsReading: romanised,
           item: item,
         );
       case 'F21':
@@ -874,25 +939,32 @@ class V3Run {
   }
 
   /// The one result the run's other readers (the skills in play, "needs the
-  /// script first") take from the gates: the result of the course's first
-  /// script, the one its word items are written in (`card.target`; the other
-  /// scripts are only accepted spellings). When that script was not asked (the
+  /// script first") take from the gates: the result of the script the word
+  /// items are written in ([PlacementLanguageData.wordScript], else the
+  /// course's first; the other scripts are only accepted spellings). When that script was not asked (the
   /// learner has verified it, or it is not in the run) the result is skipped
   /// and Read and Write are tested; when it was asked and ended `none` they
   /// wait for the script, whatever the other scripts found. One gate gives its
   /// own result.
-  static ScriptGateResult _combined(List<V3ScriptCheck> checks) {
+  ScriptGateResult _combined(List<V3ScriptCheck> checks) {
+    for (final check in checks) {
+      if (data.wordScript != null && check.script == data.wordScript) {
+        return check.result;
+      }
+    }
     return checks.first.result;
   }
 
   /// The letters of one script, as the script gate reads them (plain letters,
-  /// then joined forms).
+  /// then joined forms). A digit is no letter with a sound, so it is not asked
+  /// (#2424).
   static List<ScriptLetter> _lettersOfScript(PlacementScriptData s) {
     return <ScriptLetter>[
       for (final c in s.letters)
-        if ((c.reading ?? '').isNotEmpty) ScriptLetter(c.target, c.reading!),
+        if (c.pos != 'digit' && (c.reading ?? '').isNotEmpty)
+          ScriptLetter(c.target, c.reading!),
       for (final c in s.joined)
-        if ((c.reading ?? '').isNotEmpty)
+        if (c.pos != 'digit' && (c.reading ?? '').isNotEmpty)
           ScriptLetter(c.target, c.reading!, joined: true),
     ];
   }

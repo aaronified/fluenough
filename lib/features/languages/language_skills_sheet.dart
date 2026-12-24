@@ -33,7 +33,10 @@ import '../placement/course_line.dart';
 import '../placement/language_row.dart';
 import '../placement/native_choice.dart';
 import '../placement/placed_review_choice.dart';
+import '../placement/find_level_entry.dart';
 import '../placement/find_level_flow.dart';
+import '../placement/find_level_labels.dart';
+import '../placement/path_places.dart';
 import '../placement/skill_labels_line.dart';
 import 'delete_language_data_dialog.dart';
 import 'language_views.dart';
@@ -526,64 +529,18 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
   /// then the declaration and the run open (wiki, Plan-Placement-V2, steps 3
   /// and 4). Tapping it never changes a skill's status (owner, 2026-11-05).
   Future<void> _findLevel() async {
-    final downloads = _state.deckDownloads;
-    if (downloads != null &&
-        (!downloads.hasDecks(_code) ||
-            downloads.isDownloading(_code) ||
-            downloads
-                .missing(_code, _state.settings.spokenLanguages)
-                .isNotEmpty)) {
-      if (!await _downloadForLevel(downloads)) return;
-      if (!mounted) return;
-    }
+    if (!await downloadForLevel(context, _state, _code)) return;
+    if (!mounted) return;
     await startFindLevel(
       context,
       state: _state,
       code: _code,
       name: _name,
-      built: _builtLevel,
+      built: _state.builtLevelOf(_code),
       skills: _skills,
       shape: _shape,
     );
     if (mounted) setState(() {});
-  }
-
-  /// How many levels of the course are written to their end.
-  int get _builtLevel =>
-      _view.course
-          ?.progressFor(
-            _state.settings.spokenLanguages,
-            native: _state.courseNative(_code),
-          )
-          ?.builtLevel ??
-      0;
-
-  /// Downloads the language's decks, all of them, showing the progress.
-  /// False when the download failed, after saying why.
-  Future<bool> _downloadForLevel(DeckDownloads downloads) async {
-    final l10n = AppLocalizations.of(context)!;
-    final navigator = Navigator.of(context, rootNavigator: true);
-    final spoken = _state.settings.spokenLanguages;
-    unawaited(
-      showDialog<void>(
-        context: context,
-        barrierDismissible: false,
-        builder: (_) => _LevelDownloadDialog(downloads: downloads, code: _code),
-      ),
-    );
-    var failure = downloads.hasDecks(_code)
-        ? null
-        : await _state.downloadLanguage(_code);
-    // The rest of the course follows the first decks; placement waits for it.
-    if (failure == null && downloads.missing(_code, spoken).isNotEmpty) {
-      failure = await downloads.downloadRest(_code, spoken);
-    }
-    if (navigator.canPop()) navigator.pop();
-    if (failure != null) {
-      if (mounted) _toast(downloadFailureText(l10n, failure));
-      return false;
-    }
-    return true;
   }
 
   Future<void> _delete() async {
@@ -795,7 +752,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                     !_locked &&
                     !_view.language.isNotation) ...<Widget>[
                   // Below A1 no placement is offered (owner, 2026-11-05).
-                  if (_builtLevel >= builtA1) _levelRow(context),
+                  if (_state.builtLevelOf(_code) >= builtA1) _levelRow(context),
                   _placedRow(context),
                   ?_nativeRow(context),
                 ],
@@ -965,11 +922,62 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
           : verifying
           ? l10n.languagesVerifyKnownSub
           : found
-          ? l10n.languagesLevelFoundSub
+          ? _levelFoundText(l10n)
           : l10n.languagesLevelNotFoundSub,
       onTap: _findLevel,
     );
   }
+
+  /// What the last level check found, a word skill at a time, and the word
+  /// skills it did not test. The older check, which kept no result, credited
+  /// all four.
+  String _levelFoundText(AppLocalizations l10n) {
+    final settings = _state.settings;
+    final ranges = settings.placementRangesOf(_code);
+    final labels = settings.skillLabelsOf(_code);
+    final verified = settings.verifiedSkillsOf(_code);
+    if (ranges.isEmpty && labels.isEmpty && verified.isEmpty) {
+      return l10n.languagesLevelFoundSub;
+    }
+    final found = <String>[];
+    final untested = <String>[];
+    for (final (skill, kind) in const <(PlacementSkill, SkillKind)>[
+      (PlacementSkill.read, SkillKind.read),
+      (PlacementSkill.write, SkillKind.write),
+      (PlacementSkill.hear, SkillKind.hear),
+      (PlacementSkill.say, SkillKind.speak),
+    ]) {
+      if (!_shape.any((key) => key.kind == kind)) continue;
+      final name = findLevelSkillName(l10n, skill);
+      final label = placedLabelsOf(settings, _code, <PlacementSkill>[skill]);
+      if (label.isEmpty) {
+        untested.add(name);
+      } else {
+        found.add(
+          l10n.findLevelSheetLabel(
+            name,
+            switch (ranges[skill.name]) {
+                  final range? when !verified.contains(skill.name) =>
+                    findLevelPlace(l10n, _places, range.start),
+                  _ => null,
+                } ??
+                findLevelLabelName(l10n, label.values.single),
+          ),
+        );
+      }
+    }
+    return <String>[
+      if (found.isNotEmpty) found.join(', '),
+      if (untested.isNotEmpty)
+        l10n.languagesLevelNotTested(untested.join(', ')),
+    ].join('\n');
+  }
+
+  /// Where the last check's result starts on the path. Read again whenever
+  /// the sheet is, as decks can arrive while it is open; only asked for once
+  /// there is a result to show.
+  PathPlaces get _places =>
+      PathPlaces.of(_state, _code, native: _state.courseNative(_code));
 
   /// "Learn Telugu from", for a course more than one of the languages the
   /// learner speaks teaches (ADR-0036): the choice is the course's own, so
@@ -1018,7 +1026,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       subtitle: choice.title(l10n),
       onTap: () => showPlacedReviewSheet(
         context,
-        language: _code,
+        language: _name,
         current: choice,
         onChanged: (picked) => settings.setPlacedReview(_code, picked),
       ),
@@ -1121,6 +1129,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
               child: SkillLabelsLine(
                 labels: placedLabels,
                 ranges: _state.settings.placementRangesOf(_code),
+                places: _places,
               ),
             ),
         ],
@@ -1867,46 +1876,6 @@ class _InfoDialog extends StatelessWidget {
               ],
             ],
           ],
-        ),
-      ),
-    );
-  }
-}
-
-/// The progress shown while Find my level waits for a language's decks.
-class _LevelDownloadDialog extends StatelessWidget {
-  const _LevelDownloadDialog({required this.downloads, required this.code});
-
-  final DeckDownloads downloads;
-  final String code;
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
-    return PopScope(
-      canPop: false,
-      child: AlertDialog(
-        content: ListenableBuilder(
-          listenable: downloads,
-          builder: (context, _) {
-            final progress = downloads.progressOf(code);
-            return Row(
-              children: <Widget>[
-                const SizedBox.square(
-                  dimension: 24,
-                  child: CircularProgressIndicator(strokeWidth: 3),
-                ),
-                const SizedBox(width: 16),
-                Expanded(
-                  child: Text(
-                    progress == null
-                        ? l10n.languagesLevelDownloading
-                        : downloadProgressText(l10n, downloads, code, progress),
-                  ),
-                ),
-              ],
-            );
-          },
         ),
       ),
     );

@@ -600,8 +600,7 @@ void main() {
         // The course starts with what arrived.
         await tester.tap(continueButton(l10n));
         await tester.pumpAndSettle();
-        await giveUp(tester);
-        await tester.tap(find.text(l10n.placementDone));
+        await tester.tap(find.text(l10n.placementStartAtBeginning));
         await tester.pumpAndSettle();
         expect(state.settings.learningLanguages, <String>['hi']);
 
@@ -807,15 +806,6 @@ void main() {
         }
         await tapText(tester, l10n.commonContinue);
         expect(find.text(l10n.nativeChoiceTitle('Hindi')), findsNothing);
-        expect(find.text(l10n.placementQuestion), findsOneWidget);
-        expect(
-          state.settings.courseNative('hi'),
-          isNull,
-          reason: 'not yet saved',
-        );
-
-        await giveUp(tester);
-        await tapText(tester, l10n.placementDone);
         expect(state.settings.courseNative('hi'), 'bn');
         expect(state.settings.nativesOffered('hi'), <String>{'bn', 'en'});
         expect(state.needsNativeChoice('hi'), isFalse);

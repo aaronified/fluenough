@@ -14430,6 +14430,28 @@
   "@languagesLevelFoundSub": {
     "description": "Under Fit my level: what the found level covers."
   },
+  "languagesLevelNotTested": "Not tested: {skills}.",
+  "@languagesLevelNotTested": {
+    "description": "Under Find my level once a level was found, after the levels: the skills the check did not test. {skills} is a list such as \"Hear, Say\".",
+    "placeholders": {
+      "skills": {
+        "type": "String"
+      }
+    }
+  },
+  "offerLevelTitle": "Do you already know some {language}?",
+  "@offerLevelTitle": {
+    "description": "A page after the first setup, for each language the learner chose to learn: asks whether they know some of it already.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "offerLevelBody": "A short test, about five minutes, finds where you should start. You can also take it later from Settings.",
+  "@offerLevelBody": {
+    "description": "Under offerLevelTitle, over the buttons Find my level and Start at the beginning. \"Your languages\" is the row in Settings."
+  },
   "languagesLevelNotFoundSub": "Not found yet. One step checks all four skills.",
   "@languagesLevelNotFoundSub": {
     "description": "Under Find my level."
@@ -15869,10 +15891,6 @@
   "@findLevelSkillScript": {
     "description": "Find my level: the name of the script skill in a list of levels."
   },
-  "findLevelSkillSecondScript": "Second script",
-  "@findLevelSkillSecondScript": {
-    "description": "Find my level: the name of the second script skill in a list of levels."
-  },
   "findLevelLabelNotSureYet": "Not sure yet",
   "@findLevelLabelNotSureYet": {
     "description": "Find my level: how sure the check is, under 50%."
@@ -15906,6 +15924,47 @@
         "example": "Sure"
       }
     }
+  },
+  "findLevelSheetPlace": "{skill}: {place} · {label}",
+  "@findLevelSheetPlace": {
+    "description": "Under a skill row in the Languages sheet: where the last level check starts the skill, and how sure it was. {place} is \"Beginner\", \"unit 14\" or \"unit 14, Food\".",
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      },
+      "place": {
+        "type": "String"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "findLevelSheetRange": "{skill}: {place}, {range} · {label}",
+  "@findLevelSheetRange": {
+    "description": "As findLevelSheetPlace, with {range}, \"likely 11 to 17\", the units the check thinks the true level is between.",
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      },
+      "place": {
+        "type": "String"
+      },
+      "range": {
+        "type": "String"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "findLevelSheetLettersKnown": "You know the letters",
+  "@findLevelSheetLettersKnown": {
+    "description": "Under a script row in the Languages sheet: the last level check found that the learner knows its letters."
+  },
+  "findLevelSheetLettersNew": "Letters still to learn",
+  "@findLevelSheetLettersNew": {
+    "description": "Under a script row in the Languages sheet: the last level check found that the learner does not know its letters yet."
   },
   "findLevelResumeTitle": "Carry on where you left off?",
   "@findLevelResumeTitle": {
@@ -16021,6 +16080,27 @@
       }
     }
   },
+  "findLevelUnitNamed": "unit {unit}, {name}",
+  "@findLevelUnitNamed": {
+    "description": "A unit of the path, with its name: \"unit 14, Food\".",
+    "placeholders": {
+      "unit": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "findLevelStartAt": "Start: {place}",
+  "@findLevelStartAt": {
+    "description": "On the result of a level check, under a skill: the unit of the path it starts at. {place} is \"unit 14, Food\".",
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
   "findLevelCompareStart": "from the start",
   "@findLevelCompareStart": {
     "description": "Check your level again: a level at the very start of the course."
@@ -16052,6 +16132,23 @@
         "example": "Spanish"
       }
     }
+  },
+  "findLevelLowerTitle": "Start lower than before?",
+  "@findLevelLowerTitle": {
+    "description": "Asked at the end of a level check that found a lower level than an earlier one: whether to use it."
+  },
+  "findLevelBeginnerTitle": "Start {language} from the beginning?",
+  "@findLevelBeginnerTitle": {
+    "description": "Asked when the learner picks Beginner in a language where an earlier level check marked words as known.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "findLevelTakeBackBody": "Words your earlier level check marked as known become new again. Words you have answered yourself keep their reviews.",
+  "@findLevelTakeBackBody": {
+    "description": "What happens on starting lower than an earlier level check: the words it marked as known become new again, and the learner's own answers stay."
   },
   "settingsRestoreNewerNote": "This backup is from a newer version. A level you corrected there with Check your level again comes back as it was here, and is flagged again until you check it.",
   "@settingsRestoreNewerNote": {
@@ -16396,16 +16493,6 @@
   "@findLevelCarryOnNoSound": {
     "description": "Find my level: after the sound failed twice in a row, leaves Hear and Say out."
   },
-  "findLevelChangeUnit": "Unit {unit}",
-  "@findLevelChangeUnit": {
-    "description": "Find my level result: what a screen reader says of the unit a learner is changing a start to.",
-    "placeholders": {
-      "unit": {
-        "type": "int",
-        "example": "14"
-      }
-    }
-  },
   "progressStarLegend": "Placed and earned {percent}",
   "@progressStarLegend": {
     "description": "Under the star, beside a hatched swatch: the share of the star that placement and earning together cover (the hatched layer reaches as far); the solid fill is earned alone.",
@@ -16438,29 +16525,12 @@
       "placed": {"type": "double", "example": "0.60", "format": "percentPattern"}
     }
   },
-  "findLevelSheetRange": "{skill}: unit {unit}, {range} · {label}",
-  "@findLevelSheetRange": {
-    "description": "Languages sheet, under a skill's row: where the last check started the skill, the range it is sure of, and how sure.",
-    "placeholders": {
-      "skill": {"type": "String", "example": "Read"},
-      "unit": {"type": "int", "example": "14"},
-      "range": {"type": "String", "example": "likely 11 to 17"},
-      "label": {"type": "String", "example": "Fairly sure"}
-    }
-  },
   "findLevelSheetRangeBetween": "likely {low} to {high}",
   "@findLevelSheetRangeBetween": {
     "description": "Languages sheet: the unit range a check is 80% sure of.",
     "placeholders": {
       "low": {"type": "int", "example": "11"},
       "high": {"type": "int", "example": "17"}
-    }
-  },
-  "findLevelSheetRangeOne": "likely unit {unit}",
-  "@findLevelSheetRangeOne": {
-    "description": "Languages sheet: a range of one unit.",
-    "placeholders": {
-      "unit": {"type": "int", "example": "3"}
     }
   },
   "settingsSharePlacement": "Share placement data",

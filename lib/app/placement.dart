@@ -497,7 +497,11 @@ class ScriptCheck {
     for (final entry in decks)
       if (entry.isScript && scriptDeckKind(entry) == kind)
         for (final card in entry.cards)
-          if (card.target.trim().isNotEmpty && card.native.isNotEmpty) card,
+          // A digit is no letter with a sound (#2424).
+          if (card.pos != 'digit' &&
+              card.target.trim().isNotEmpty &&
+              card.native.isNotEmpty)
+            card,
   ];
 
   PlacementAsk? _build(ScriptLevel level) => switch (level) {

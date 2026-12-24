@@ -2,11 +2,14 @@ import '../core/data/course_path.dart' show Milestone, PlanUnit;
 import '../core/models/card.dart';
 import '../core/models/deck.dart' show LanguageInfo;
 import '../core/models/drill_mode.dart';
+import '../core/placement/admission.dart' show admissionKey;
 import '../core/placement/assurance_readout.dart';
 import '../core/placement/placed_outcome.dart';
 import '../core/placement/joint_model.dart' show JointReadout;
 import '../core/placement/assurance_model.dart' show PlacementLevels;
 import '../core/placement/v3_result.dart';
+import '../core/placement/v3_session.dart' show kScriptSkills;
+import '../core/placement/placement_check.dart' show kOlderPlacementModel;
 import '../core/placement/placement_data.dart';
 import '../core/placement/placement_questions.dart';
 import '../core/scheduling/placement_withdrawal.dart';
@@ -35,8 +38,10 @@ class PlacementRunPlan {
     required this.decks,
     required this.scripts,
     required this.language,
+    LanguageInfo? shown,
     required this.native,
-  });
+    this.card,
+  }) : shown = shown ?? language;
 
   /// What the question builder reads.
   final PlacementLanguageData data;
@@ -49,6 +54,13 @@ class PlacementRunPlan {
 
   /// The language learned, as its first deck writes it.
   final LanguageInfo language;
+
+  /// [language] in the script the questions are written in: [language]'s own,
+  /// or the only one the learner learns.
+  final LanguageInfo shown;
+
+  /// A card of the course by its id, as the deck writes it: what a voice says.
+  final Card? Function(String id)? card;
 
   /// The language the course is taught from: the "English" a long sentence is
   /// said back in.
@@ -64,22 +76,10 @@ extension PlacementRunSetup on AppState {
   /// The decks stop at the unit marked B1 (section 1: "from the first A1
   /// deck to the unit marked B1"); a path with no B1 mark gives every deck.
   PlacementRunPlan? placementRunPlan(String code, {String? native}) {
-    final words = walkDecks(code, native: native);
-    if (words.isEmpty) return null;
-    final path = pathOf(words.first);
+    final decks = placementDecks(code, native: native);
+    if (decks.isEmpty) return null;
+    final path = pathOf(decks.first);
     final plan = path?.plan ?? const <PlanUnit>[];
-    var decks = words;
-    final b1 = path?.milestoneIndex(Milestone.b1);
-    if (b1 != null) {
-      final upTo = <String>{
-        for (final unit in plan.take(b1 + 1)) ...unit.decks,
-      };
-      final cut = <DeckEntry>[
-        for (final entry in words)
-          if (upTo.contains(entry.id)) entry,
-      ];
-      if (cut.isNotEmpty) decks = cut;
-    }
     final marks = <int>[];
     for (final milestone in Milestone.values) {
       final end = path?.milestoneIndex(milestone);
@@ -106,14 +106,35 @@ extension PlacementRunSetup on AppState {
           ))
             card.id,
     };
+    // A learner of only another of the course's scripts is asked in it, as
+    // the drills show it (#2419).
+    final script = _otherScriptOf(decks);
+    final data = PlacementLanguageData(
+      language: code,
+      decks: <PlacementDeck>[
+        for (final entry in decks)
+          PlacementDeck(
+            id: entry.id,
+            cards: entry.cards,
+            grammarFamilies: families[entry.id] ?? const <String>[],
+          ),
+      ],
+    );
     return PlacementRunPlan(
       data: PlacementLanguageData(
         language: code,
+        wordScript: script,
+        verdictKey: script == null ? null : admissionKey(data),
         decks: <PlacementDeck>[
           for (final entry in decks)
             PlacementDeck(
               id: entry.id,
-              cards: entry.cards,
+              cards: script == null || entry.language.script == script
+                  ? entry.cards
+                  : <Card>[
+                      for (final card in entry.cards)
+                        ?placementCardIn(card, script),
+                    ],
               grammarFamilies: families[entry.id] ?? const <String>[],
             ),
         ],
@@ -136,8 +157,42 @@ extension PlacementRunSetup on AppState {
       decks: decks,
       scripts: scripts,
       language: language,
+      shown: script == null ? language : language.inScript(script),
+      card: data.cardById,
       native: decks.first.deck.native,
     );
+  }
+
+  /// The script [decks]' cards are shown in to this learner, when it is not
+  /// the one they are written in; null otherwise.
+  String? _otherScriptOf(List<DeckEntry> decks) {
+    for (final entry in decks) {
+      for (final card in entry.cards) {
+        if (card.targetScripts.isEmpty) continue;
+        final shown = targetShown(card, entry.language).language.script;
+        if (shown != entry.language.script) return shown;
+      }
+    }
+    return null;
+  }
+
+  /// The word decks a run asks about, in path order: [walkDecks] up to the
+  /// unit marked B1, or all of them on a path with no such mark. A stored
+  /// [PlacementRange] counts in these decks.
+  List<DeckEntry> placementDecks(String code, {String? native}) {
+    final words = walkDecks(code, native: native);
+    if (words.isEmpty) return words;
+    final path = pathOf(words.first);
+    final b1 = path?.milestoneIndex(Milestone.b1);
+    if (path == null || b1 == null) return words;
+    final upTo = <String>{
+      for (final unit in path.plan.take(b1 + 1)) ...unit.decks,
+    };
+    final cut = <DeckEntry>[
+      for (final entry in words)
+        if (upTo.contains(entry.id)) entry,
+    ];
+    return cut.isEmpty ? words : cut;
   }
 
   List<Card> _cardsOfKind(PlacementScript script, ScriptDeckKind kind) =>
@@ -169,7 +224,8 @@ extension PlacementRunSetup on AppState {
   /// then confirmed. Every real review stays.
   /// The write of a V3 run's result (build step 7): each placed skill up to
   /// its start, never above what its items proved, with the learner's changes
-  /// ([overrides], a class per skill); a skill left out writes nothing.
+  /// ([overrides], how many word decks each skill starts after); a skill left
+  /// out writes nothing.
   void writePlacementV3(
     String code,
     PlacementRunPlan plan,
@@ -200,11 +256,9 @@ extension PlacementRunSetup on AppState {
         if (!assurances.keys.any((skill) => skill.name == key)) key: value,
     };
     for (final s in result.skills) {
-      if (!s.placed) continue;
       final changed = overrides[s.skill];
-      final unit = changed == null
-          ? s.startUnit
-          : (changed == 0 ? 0 : result.levels.levelOf(changed) + 1);
+      if (!s.placed && changed == null) continue;
+      final unit = changed ?? s.startUnit;
       ranges[s.skill.name] = PlacementRange(
         start: unit,
         low: changed == null ? s.lowUnit : unit,
@@ -216,6 +270,19 @@ extension PlacementRunSetup on AppState {
                 PlacementConfidence.medium => AssuranceLabel.fairlySure.name,
                 _ => AssuranceLabel.notSureYet.name,
               },
+      );
+    }
+    // A script checked by its letters has no unit: 1 is "read", 0 is "still
+    // to learn", for the line under its row.
+    for (final skill in kScriptSkills) {
+      final found = assurances[skill];
+      if (found == null || found.label == AssuranceLabel.notTested) continue;
+      final reads = found.placedClass == result.levels.topClass ? 1 : 0;
+      ranges[skill.name] = PlacementRange(
+        start: reads,
+        low: reads,
+        high: reads,
+        label: found.label.name,
       );
     }
     settings.setPlacementRanges(code, ranges);
@@ -334,7 +401,15 @@ extension PlacementRunSetup on AppState {
       );
     }
 
-    final wordDecks = <String>{for (final entry in plan.decks) entry.id};
+    // A level below the end of the run's decks says nothing past them is
+    // known either: a word deck beyond them is no longer placed.
+    final belowEnd = lowest != null && lowest < plan.decks.length - 1;
+    final wordDecks = <String>{
+      for (final entry in plan.decks) entry.id,
+      if (belowEnd)
+        for (final id in settings.placedDecks)
+          if (!(deckById(id)?.isScript ?? false)) id,
+    };
     final testedScriptDecks = <String>{
       for (final (i, skill) in <PlacementSkill>[
         PlacementSkill.script,
@@ -438,21 +513,42 @@ extension PlacementCreditWithdrawal on AppState {
         if (e.grade == 5 && deckLanguage(e.deckId) == code) logged(e),
     ];
     final found = <PlacementWithdrawal>[];
-    for (final MapEntry(key: skill, value: result) in tested.entries) {
-      final modes = placementModesOf(skill);
-      if (modes.isEmpty) continue;
-      final level = result.placedLevel;
+    void takeBack(PlacementSkill skill, int level, Set<int> moments) {
+      // A word deck past the run's decks is above every level but the last.
+      final beyond = level < plan.decks.length - 1 ? plan.decks.length : -1;
       found.addAll(
         withdrawalsAbove(
           language: code,
           reviews: credited,
           moments: moments,
-          modes: modes,
+          modes: placementModesOf(skill),
           script: null,
-          above: (id) => (index[id] ?? -1) > level,
+          above: (id) => (index[id] ?? beyond) > level,
           at: at,
         ),
       );
+    }
+
+    int? highest;
+    for (final MapEntry(key: skill, value: result) in tested.entries) {
+      if (placementModesOf(skill).isEmpty) continue;
+      takeBack(skill, result.placedLevel, moments);
+      if (highest == null || result.placedLevel > highest) {
+        highest = result.placedLevel;
+      }
+    }
+    // The older check credited every drill from the few words it asked, Hear
+    // and Speak included, so its credit in a skill this run did not test goes
+    // back to the highest level this run found.
+    final models = settings.placedModelsOf(code);
+    final older = <int>{
+      for (final moment in moments)
+        if (models[moment] == kOlderPlacementModel) moment,
+    };
+    if (highest != null && older.isNotEmpty) {
+      for (final skill in PlacementRunSetup._wordSkills) {
+        if (!tested.containsKey(skill)) takeBack(skill, highest, older);
+      }
     }
     for (final (i, skill) in <PlacementSkill>[
       PlacementSkill.script,

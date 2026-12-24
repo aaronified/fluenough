@@ -32,6 +32,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **The same number everywhere.** The skills on Today, the counts on Decks and the day's plan now agree on what is waiting, and "All caught up" shows only when nothing is.
 - **Spot-checks stay small.** After a high level, at most ten of the words you already knew are checked in a day.
 - **Hours left tells the truth.** It counts everything still to learn, instead of dropping to zero after Find my level.
+- **One level check everywhere.** Find my level is now the same short check after setup, in Languages and in the language list, and after setup you can skip it and start at the beginning.
+- **Find my level waits for your decks.** It is still offered after setup when the first words of a language take a moment to download.
+- **You can start over.** Choosing Beginner, or getting a lower result, now makes the words an earlier check marked as known new again, after asking you first.
+- **Your level names a unit you can find.** The result and the Languages page show the unit's number and name as on Decks, and changing it moves one unit at a time, with a way to cancel.
+- **What was not tested is said.** The Languages page shows where each skill starts and lists the ones your phone could not check.
+- **Questions in the script you chose.** If you learn only one of a language's scripts, such as Urdu's, Find my level now asks in that script.
+- **A level check without the letters.** If you cannot read the script yet and only Read and Write are checked, the words come with their romanisation.
+- **Digits are no longer asked as letters.** The letter questions in Find my level use letters only.
 
 ## [0.15.6] - 2026-12-13
 

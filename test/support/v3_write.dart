@@ -43,9 +43,10 @@ class FinishedV3 {
   late final int top;
   late final V3Result result;
 
+  /// The learner's own start for each skill: how many word decks they know.
   Map<PlacementSkill, int> get overrides => <PlacementSkill, int>{
     for (final s in skills)
-      if (s != PlacementSkill.say) s: top,
+      if (s != PlacementSkill.say) s: top == 0 ? 0 : levels.levelOf(top) + 1,
   };
 
   /// What the write reads, by skill.

@@ -12,7 +12,7 @@ String findLevelSkillName(AppLocalizations l10n, PlacementSkill skill) =>
       PlacementSkill.say => l10n.findLevelSkillSay,
       PlacementSkill.write => l10n.findLevelSkillWrite,
       PlacementSkill.script => l10n.findLevelSkillScript,
-      PlacementSkill.secondScript => l10n.findLevelSkillSecondScript,
+      PlacementSkill.secondScript => l10n.findLevelSkillScript,
     };
 
 /// The word for a stored confidence label, with no number. `verified` is an

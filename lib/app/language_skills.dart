@@ -162,8 +162,12 @@ extension LanguageSkillsOnState on AppState {
     settings.languageSkillsOf(code) ?? const <String, String>{},
   ).scriptsIn(SkillState.know, kinds: const <SkillKind>{SkillKind.read});
 
-  /// Whether a level was found for [code] (placement credited its words).
-  bool levelFound(String code) => settings.placedAtOf(code).isNotEmpty;
+  /// Whether a level was found for [code]: placement credited its words, or a
+  /// finished check found it at the very beginning, which credits nothing.
+  bool levelFound(String code) =>
+      settings.placedAtOf(code).isNotEmpty ||
+      settings.placementRangesOf(code).isNotEmpty ||
+      settings.skillLabelsOf(code).isNotEmpty;
 
   /// Saves [next] as [language]'s skills and brings the older lists in step:
   /// a language with a Learn skill is learned, in the scripts whose Read or

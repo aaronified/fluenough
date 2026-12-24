@@ -30,7 +30,7 @@ import 'package:fluenough/core/updates/release_check.dart';
 import 'package:fluenough/features/decks/import_page.dart';
 import 'package:fluenough/features/downloads/download_page.dart';
 import 'package:fluenough/features/placement/language_picker_page.dart';
-import 'package:fluenough/features/placement/placement_page.dart';
+import 'package:fluenough/features/placement/onboarding_placement.dart';
 import 'package:fluenough/features/report/report_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/widgets/target_text.dart';
@@ -422,8 +422,8 @@ void main() {
         expect(remote.asked, contains('decks/es/es-path.yaml'));
         await tapText(tester, l10n.commonContinue);
 
-        // Ready after the first decks: placement asks, on the decks now in.
-        expect(find.byType(PlacementPage), findsOneWidget);
+        // Ready after the first decks: the level check is offered.
+        expect(find.byType(OnboardingPlacementOffer), findsOneWidget);
         expect(find.byType(DownloadPage), findsNothing);
         expect(state.languages.map((l) => l.code), <String>['es']);
         expect(

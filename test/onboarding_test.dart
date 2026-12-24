@@ -29,7 +29,7 @@ import 'package:fluenough/features/onboarding/onboarding_step.dart';
 import 'package:fluenough/features/onboarding/sound_check_step.dart';
 import 'package:fluenough/features/onboarding/tour_step.dart';
 import 'package:fluenough/features/placement/language_picker_page.dart';
-import 'package:fluenough/features/placement/placement_page.dart';
+import 'package:fluenough/features/placement/onboarding_placement.dart';
 import 'package:fluenough/features/settings/settings_page.dart';
 import 'package:fluenough/features/stats/stats_page.dart';
 import 'package:fluenough/features/words/words_page.dart';
@@ -1010,9 +1010,8 @@ void main() {
     });
 
     testWidgets('the app offers Find my level for a language learned on the '
-        'first launch before it opens, and closing it goes on to the app', (
-      tester,
-    ) async {
+        'first launch before it opens, and starting at the beginning goes on '
+        'to the app', (tester) async {
       usePhone(tester);
       final settings = SettingsNotifier(
         spokenLanguages: const <String>['en'],
@@ -1024,15 +1023,12 @@ void main() {
         state: AppState.test(settings: settings),
       );
       final l10n = l10nOf(tester);
-      expect(find.byType(PlacementPage), findsOneWidget);
+      expect(find.byType(OnboardingPlacementOffer), findsOneWidget);
       expect(find.byType(NavigationBar), findsNothing);
 
-      // Closing the first question skips; Done on the result goes on.
-      await tester.tap(find.byTooltip(l10n.drillEndSession));
+      await tester.tap(find.text(l10n.placementStartAtBeginning));
       await tester.pumpAndSettle();
-      await tester.tap(find.text(l10n.placementDone));
-      await tester.pumpAndSettle();
-      expect(find.byType(PlacementPage), findsNothing);
+      expect(find.byType(OnboardingPlacementOffer), findsNothing);
       expect(showing(tester, TodayPage), isTrue);
       expect(state.settings.placementOffers, isEmpty);
       expect(state.settings.placedDecks, isEmpty);
@@ -1047,7 +1043,7 @@ void main() {
         learningChosen: true,
       )..placementOffers = const <String>['zz'];
       await pumpApp(tester, state: AppState.test(settings: settings));
-      expect(find.byType(PlacementPage), findsNothing);
+      expect(find.byType(OnboardingPlacementOffer), findsNothing);
       expect(showing(tester, TodayPage), isTrue);
     });
 

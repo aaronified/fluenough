@@ -11,6 +11,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/snack.dart';
 import '../review/reviewer_check_page.dart';
 import 'find_level_labels.dart' show FindLevelRecheck;
+import 'path_places.dart';
 import 'placement_questions.dart' show PlacementShell;
 import 'v3_question_view.dart';
 import 'v3_result_page.dart';
@@ -37,11 +38,16 @@ class V3RunPage extends StatefulWidget {
     required this.restart,
     required this.languageName,
     required this.language,
+    this.shown,
     required this.native,
     required this.onProgress,
     required this.onFinish,
     this.cardOf,
     this.recheck,
+    this.places = PathPlaces.none,
+    this.untested = const <PlacementSkill>[],
+    this.lowers,
+    this.onKeepOld,
   });
 
   final V3Run run;
@@ -51,17 +57,33 @@ class V3RunPage extends StatefulWidget {
 
   final String languageName;
   final LanguageInfo language;
+
+  /// [language] in the script the questions are written in, when that is not
+  /// its own.
+  final LanguageInfo? shown;
   final LanguageInfo native;
 
   /// Told after every answer and change: saves the paused run.
   final ValueChanged<V3Run> onProgress;
 
-  /// Writes the result, with the learner's changed starts (a class per
-  /// skill). Throws when the write fails.
+  /// Writes the result, with the learner's changed starts (how many word
+  /// decks each skill starts after). Throws when the write fails.
   final void Function(V3Result result, Map<PlacementSkill, int> overrides)
   onFinish;
 
   final Card? Function(String id)? cardOf;
+
+  /// The units of the path the result is shown in.
+  final PathPlaces places;
+
+  /// The skills the learner has in play that this phone cannot check.
+  final List<PlacementSkill> untested;
+
+  /// Whether a result starts the learner below what an earlier check
+  /// credited. Done then asks before it is written: use it, or [onKeepOld].
+  final bool Function(V3Result result, Map<PlacementSkill, int> overrides)?
+  lowers;
+  final VoidCallback? onKeepOld;
 
   /// A Check again over credit nobody confirmed: the result offers its two
   /// choices in place of Done.
@@ -112,7 +134,14 @@ class _V3RunPageState extends State<V3RunPage> {
     });
   }
 
-  void _done(Map<PlacementSkill, int> overrides) {
+  Future<void> _done(Map<PlacementSkill, int> overrides) async {
+    // A Check again has its own two choices on the page.
+    if (widget.recheck == null &&
+        (widget.lowers?.call(_result!, overrides) ?? false)) {
+      final use = await _askLower();
+      if (use == null || !mounted) return;
+      if (!use) return _keepOld(widget.onKeepOld ?? () {});
+    }
     try {
       // At the soft stop, Done ends the run with what it holds.
       if (_run.atCheckpoint) _run.stop();
@@ -123,6 +152,30 @@ class _V3RunPageState extends State<V3RunPage> {
       return;
     }
     Navigator.of(context).pop(true);
+  }
+
+  /// Whether to use a level lower than the earlier one; null when put off.
+  Future<bool?> _askLower() {
+    final l10n = AppLocalizations.of(context)!;
+    return showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text(l10n.findLevelLowerTitle),
+        content: Text(l10n.findLevelTakeBackBody),
+        actions: <Widget>[
+          TextButton(
+            key: const ValueKey<String>('find-level-lower-keep'),
+            onPressed: () => Navigator.of(context).pop(false),
+            child: Text(l10n.findLevelKeepOld),
+          ),
+          TextButton(
+            key: const ValueKey<String>('find-level-lower-use'),
+            onPressed: () => Navigator.of(context).pop(true),
+            child: Text(l10n.findLevelUseNew),
+          ),
+        ],
+      ),
+    );
   }
 
   void _keepOld(VoidCallback keep) {
@@ -153,6 +206,8 @@ class _V3RunPageState extends State<V3RunPage> {
         },
         child: V3ResultPage(
           result: result,
+          places: widget.places,
+          untested: widget.untested,
           failed: _failed,
           onKeepGoing: _run.atCheckpoint
               ? () {
@@ -207,6 +262,7 @@ class _V3RunPageState extends State<V3RunPage> {
                 question: question,
                 number: _run.number,
                 language: widget.language,
+                shown: widget.shown,
                 native: widget.native,
                 run: _run,
                 cardOf: widget.cardOf,

@@ -1,8 +1,9 @@
 import '../core/languages/language_skills.dart';
+import '../core/models/drill_mode.dart';
 import '../core/placement/placement_check.dart';
 import '../core/placement/placement_questions.dart' show PlacementSkill;
 import '../core/scheduling/placement_withdrawal.dart';
-import '../core/scheduling/replay.dart' show logged;
+import '../core/scheduling/replay.dart' show LoggedReview, logged;
 import 'app_state.dart';
 import 'placement_run_setup.dart';
 
@@ -53,11 +54,18 @@ extension PlacementRecheck on AppState {
   /// after earlier withdrawals (point 17.4). Worked out from the log, never
   /// stored; a skill with no such credit is not in the map (-1 is "from the
   /// start" on the screen, but there is nothing to compare for it).
+  ///
+  /// With [all], from every moment of the language, confirmed or not: what a
+  /// new run is compared with, to ask before it starts the learner lower. A
+  /// word deck past the end of [plan] then counts as its last.
   Map<PlacementSkill, int> creditedLevelsOf(
     String code,
-    PlacementRunPlan plan,
-  ) {
-    final moments = unconfirmedMomentsOf(code);
+    PlacementRunPlan plan, {
+    bool all = false,
+  }) {
+    final moments = all
+        ? settings.placedAtOf(code)
+        : unconfirmedMomentsOf(code);
     if (moments.isEmpty) return const <PlacementSkill, int>{};
     final index = <String, int>{
       for (final (i, entry) in plan.decks.indexed) entry.id: i,
@@ -71,7 +79,7 @@ extension PlacementRecheck on AppState {
     final out = <PlacementSkill, int>{};
     for (final e in progress.log) {
       if (e.grade != 5 || e.answerGiven != null || e.script != null) continue;
-      final at = index[e.deckId];
+      final at = index[e.deckId] ?? (all ? plan.decks.length - 1 : null);
       if (at == null || !moments.contains(momentOf(e.at))) continue;
       if (deckLanguage(e.deckId) != code || !hasCreditShape(logged(e))) {
         continue;
@@ -91,6 +99,50 @@ extension PlacementRecheck on AppState {
   void keepOldLevel(String code) {
     settings.keepPlacementMoments(code, unconfirmedMomentsOf(code));
     settings.setPlacementRun(code, null);
+  }
+
+  /// Whether placement holds anything of [code]: a deck it placed, or credit
+  /// still in the log.
+  bool holdsPlacement(String code) {
+    if (settings.placedDecks.any((id) => deckLanguage(id) == code)) return true;
+    final moments = settings.placedAtOf(code);
+    if (moments.isEmpty) return false;
+    return progress.log.any(
+      (e) =>
+          e.grade == 5 &&
+          moments.contains(momentOf(e.at)) &&
+          deckLanguage(e.deckId) == code &&
+          hasCreditShape(logged(e)),
+    );
+  }
+
+  /// Starts [code] from the beginning again (#2417): every credit placement
+  /// wrote for it is withdrawn, in every drill and script, and what placement
+  /// kept in the settings goes with it. Nothing leaves the review log
+  /// (AGENTS.md rule 9), and every real review stays and counts as before.
+  void withdrawPlacement(String code) {
+    final moments = settings.placedAtOf(code);
+    final credited = <LoggedReview>[
+      for (final e in progress.log)
+        if (e.grade == 5 && deckLanguage(e.deckId) == code) logged(e),
+    ];
+    final at = now();
+    final found = <PlacementWithdrawal>[
+      for (final script in <String?>{for (final r in credited) r.script})
+        ...withdrawalsAbove(
+          language: code,
+          reviews: credited,
+          moments: moments,
+          modes: DrillMode.values.toSet(),
+          script: script,
+          above: (_) => true,
+          at: at,
+        ),
+    ];
+    for (final w in found) {
+      progress.withdrawCredit(w);
+    }
+    settings.clearPlacement(code);
   }
 
   /// The keys a script known from another language started as Know in

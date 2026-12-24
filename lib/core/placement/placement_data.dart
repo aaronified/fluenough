@@ -59,6 +59,32 @@ class PlacementScriptData {
   final List<PlacementScriptWord> words;
 }
 
+/// [card] as a run asks it of a learner whose script is [script], another than
+/// the one its target is written in (#2419): spelled in [script], with the
+/// first spelling still accepted as an answer. Null when the deck gives no
+/// spelling in [script]: a word the learner cannot read is not asked. It
+/// holds only what the question builder reads, and is never shown or stored.
+Card? placementCardIn(Card card, String script) {
+  final spelling = card.targetScripts[script];
+  if (spelling == null || spelling.trim().isEmpty) return null;
+  return Card(
+    id: card.id,
+    deckId: card.deckId,
+    target: spelling,
+    native: card.native,
+    reading: card.reading,
+    altTarget: <String>[...card.altTarget, card.target],
+    words: card.wordsOfSpelling(spelling),
+    pos: card.pos,
+    hears: card.hears,
+    gender: card.gender,
+    bases: card.bases,
+    rule: card.rule,
+    practiceOnly: card.practiceOnly,
+    modes: card.modes,
+  );
+}
+
 /// Everything the builder needs of one learner's language.
 class PlacementLanguageData {
   PlacementLanguageData({
@@ -71,6 +97,8 @@ class PlacementLanguageData {
     this.pairAudioTrusted = false,
     this.pairsFromDecks = true,
     this.deckPairSwaps,
+    this.wordScript,
+    this.verdictKey,
   }) : decks = List<PlacementDeck>.unmodifiable(decks) {
     for (final (i, deck) in this.decks.indexed) {
       for (final card in deck.cards) {
@@ -90,6 +118,15 @@ class PlacementLanguageData {
   /// The scripts the course checks, in path order; empty for a language
   /// written in Latin letters.
   final List<PlacementScriptData> scripts;
+
+  /// The script the cards are spelled in here, when it is not the one the
+  /// course is written in first ([placementCardIn]); null otherwise.
+  final String? wordScript;
+
+  /// The `admissionKey` of the same decks as they are written, when the cards
+  /// are respelled in [wordScript]: the audit's verdict is of the words and
+  /// their meanings, and holds in either script.
+  final String? verdictKey;
 
   /// `decks/<lang>/<lang>-sounds.yaml`; null where the language has none.
   final SoundContrasts? sounds;

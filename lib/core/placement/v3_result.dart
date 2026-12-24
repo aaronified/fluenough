@@ -161,8 +161,9 @@ class V3Result {
   bool get needsScript => skills.any((s) => s.status == V3Status.needsScript);
 
   /// What the placement write reads: [assurancesFromJoint] with the skills
-  /// the run left out as not tested, and a learner's [overrides] (a class
-  /// per skill) replacing a skill's start.
+  /// the run left out as not tested, and a learner's [overrides] (how many
+  /// decks of the path the skill starts after, 0 for the very beginning)
+  /// replacing a skill's start.
   Map<PlacementSkill, SkillAssurance> assurances({
     Map<PlacementSkill, int> overrides = const <PlacementSkill, int>{},
     int scripts = 0,
@@ -220,7 +221,12 @@ class V3Result {
       }
     }
     for (final e in overrides.entries) {
-      final c = e.value.clamp(0, levels.topClass);
+      final decks = e.value.clamp(0, levels.deckCount);
+      // The class that knows no more than those decks.
+      var c = levels.topClass;
+      while (c > 0 && levels.levelOf(c) >= decks) {
+        c--;
+      }
       final was = out[e.key];
       out[e.key] = SkillAssurance(
         skill: e.key,
@@ -230,7 +236,7 @@ class V3Result {
         mass: was?.mass ?? 0,
         leadingClass: c,
         placedClass: c,
-        placedLevel: levels.levelOf(c),
+        placedLevel: decks - 1,
         questions: was?.questions ?? 0,
       );
     }

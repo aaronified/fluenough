@@ -8,6 +8,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
 import 'find_level_labels.dart' show FindLevelRecheck;
 import 'find_level_labels.dart' show findLevelSkillName;
+import 'path_places.dart';
 
 /// The name of a level (Beginner to Expert).
 String findLevelLevelName(AppLocalizations l10n, V3LevelName level) =>
@@ -109,7 +110,16 @@ class V3ResultPage extends StatefulWidget {
     this.failed = false,
     this.onKeepGoing,
     this.extra,
+    this.places = PathPlaces.none,
+    this.untested = const <PlacementSkill>[],
   });
+
+  /// The units of the path, to name where a skill starts.
+  final PathPlaces places;
+
+  /// The skills the learner has in play that this phone cannot check: said to
+  /// be not tested, under the ones the run asked about.
+  final List<PlacementSkill> untested;
 
   /// Something quiet under the result, such as the reviewer check's offer.
   final Widget? extra;
@@ -120,7 +130,8 @@ class V3ResultPage extends StatefulWidget {
 
   final V3Result result;
 
-  /// Writes the result with the learner's changes (a class per skill).
+  /// Writes the result with the learner's changes (how many word decks
+  /// each skill starts after).
   final void Function(Map<PlacementSkill, int> overrides) onDone;
 
   /// "I do read it" and "Check the letters again": a new run.
@@ -138,82 +149,89 @@ class V3ResultPage extends StatefulWidget {
 }
 
 class _V3ResultPageState extends State<V3ResultPage> {
-  /// The learner's changed starts, as a class of the path.
+  /// The learner's changed starts, as how many word decks they start after.
   final Map<PlacementSkill, int> _overrides = <PlacementSkill, int>{};
 
   V3Result get _r => widget.result;
 
-  int _unitOfClass(int c) => c == 0 ? 0 : _r.levels.levelOf(c) + 1;
-
-  /// The highest class whose unit is at most [unit].
-  int _classOfUnit(int unit) {
-    for (var c = _r.levels.topClass; c > 0; c--) {
-      if (_unitOfClass(c) <= unit) return c;
-    }
-    return 0;
-  }
-
   Future<void> _change(V3SkillResult s) async {
     final l10n = AppLocalizations.of(context)!;
-    final top = _unitOfClass(_r.levels.topClass);
-    var unit = _unitOfClass(_overrides[s.skill] ?? s.startClass);
+    // One step is one unit of the path.
+    final steps = widget.places.steps(_r.totalUnits);
+    final start = _overrides[s.skill] ?? s.startUnit;
+    var first = 0;
+    for (final (i, known) in steps.indexed) {
+      if (known <= start) first = i;
+    }
+    var at = first;
     final chosen = await showDialog<int>(
       context: context,
       builder: (context) => StatefulBuilder(
-        builder: (context, setState) => AlertDialog(
-          title: Text(
-            l10n.findLevelChangeTitle(findLevelSkillName(l10n, s.skill)),
-          ),
-          content: Row(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: <Widget>[
-              IconButton(
-                key: const ValueKey<String>('find-level-change-less'),
-                tooltip: l10n.findLevelChangeLess,
-                onPressed: unit > 0
-                    ? () => setState(
-                        () => unit = _unitOfClass(_classOfUnit(unit - 1)),
-                      )
-                    : null,
-                icon: const Icon(Icons.remove),
-              ),
-              SizedBox(
-                width: 72,
-                // Said again at each step.
-                child: Semantics(
-                  liveRegion: true,
-                  label: l10n.findLevelChangeUnit(unit),
-                  child: ExcludeSemantics(
-                    child: Text(
-                      '$unit',
-                      textAlign: TextAlign.center,
-                      style: Theme.of(context).textTheme.headlineMedium,
+        builder: (context, setState) {
+          final place = widget.places.at(steps[at]);
+          final theme = Theme.of(context);
+          return AlertDialog(
+            title: Text(
+              l10n.findLevelChangeTitle(findLevelSkillName(l10n, s.skill)),
+            ),
+            content: Row(
+              children: <Widget>[
+                IconButton(
+                  key: const ValueKey<String>('find-level-change-less'),
+                  tooltip: l10n.findLevelChangeLess,
+                  onPressed: at > 0 ? () => setState(() => at--) : null,
+                  icon: const Icon(Icons.remove),
+                ),
+                Expanded(
+                  // Said again at each step.
+                  child: Semantics(
+                    liveRegion: true,
+                    label: widget.places.text(l10n, steps[at]),
+                    child: ExcludeSemantics(
+                      child: Column(
+                        mainAxisSize: MainAxisSize.min,
+                        children: <Widget>[
+                          Text(
+                            '${place.number}',
+                            textAlign: TextAlign.center,
+                            style: theme.textTheme.headlineMedium,
+                          ),
+                          if (place.name case final name?)
+                            Text(
+                              name,
+                              textAlign: TextAlign.center,
+                              style: theme.textTheme.bodyMedium,
+                            ),
+                        ],
+                      ),
                     ),
                   ),
                 ),
+                IconButton(
+                  key: const ValueKey<String>('find-level-change-more'),
+                  tooltip: l10n.findLevelChangeMore,
+                  onPressed: at < steps.length - 1
+                      ? () => setState(() => at++)
+                      : null,
+                  icon: const Icon(Icons.add),
+                ),
+              ],
+            ),
+            actions: <Widget>[
+              TextButton(
+                onPressed: () => Navigator.of(context).pop(),
+                child: Text(l10n.commonCancel),
               ),
-              IconButton(
-                key: const ValueKey<String>('find-level-change-more'),
-                tooltip: l10n.findLevelChangeMore,
-                onPressed: unit < top
-                    ? () => setState(() {
-                        var c = _classOfUnit(unit);
-                        c = (c + 1).clamp(0, _r.levels.topClass);
-                        unit = _unitOfClass(c);
-                      })
-                    : null,
-                icon: const Icon(Icons.add),
+              TextButton(
+                key: const ValueKey<String>('find-level-change-use'),
+                // The same unit is no change: the start inside it stays.
+                onPressed: () =>
+                    Navigator.of(context).pop(at == first ? null : steps[at]),
+                child: Text(l10n.findLevelChangeUse),
               ),
             ],
-          ),
-          actions: <Widget>[
-            TextButton(
-              key: const ValueKey<String>('find-level-change-use'),
-              onPressed: () => Navigator.of(context).pop(_classOfUnit(unit)),
-              child: Text(l10n.findLevelChangeUse),
-            ),
-          ],
-        ),
+          );
+        },
       ),
     );
     if (chosen != null && mounted) {
@@ -231,10 +249,9 @@ class _V3ResultPageState extends State<V3ResultPage> {
         : V3SkillResult(
             skill: s.skill,
             status: V3Status.placed,
-            startUnit: _unitOfClass(changed),
-            lowUnit: _unitOfClass(changed),
-            highUnit: _unitOfClass(changed),
-            startClass: changed,
+            startUnit: changed,
+            lowUnit: changed,
+            highUnit: changed,
             confidence: PlacementConfidence.high,
           );
     final headline = findLevelResultHeadline(l10n, shown);
@@ -244,6 +261,8 @@ class _V3ResultPageState extends State<V3ResultPage> {
         : findLevelLevelName(l10n, range.level);
     final lines = <String>[
       if (range != null) findLevelPercentText(l10n, range),
+      if (range != null && !widget.places.isEmpty)
+        l10n.findLevelStartAt(widget.places.text(l10n, shown.startUnit)),
       if (s.status == V3Status.selfRated) l10n.findLevelResultSelfRatedBody,
       if (s.status == V3Status.needsScript) l10n.findLevelResultNeedsScriptBody,
     ];
@@ -342,6 +361,16 @@ class _V3ResultPageState extends State<V3ResultPage> {
                   ),
                   const SizedBox(height: 16),
                   for (final s in _r.skills) _skill(context, s),
+                  for (final skill in widget.untested)
+                    if (_r.of(skill) == null)
+                      _skill(
+                        context,
+                        V3SkillResult(
+                          skill: skill,
+                          status: V3Status.notTested,
+                          why: V3Why.noDevice,
+                        ),
+                      ),
                   if (recheck != null)
                     for (final s in _r.skills)
                       if (recheck.before[s.skill] case final before?)
@@ -350,10 +379,14 @@ class _V3ResultPageState extends State<V3ResultPage> {
                           child: Text(
                             l10n.findLevelCompareLine(
                               findLevelSkillName(l10n, s.skill),
-                              l10n.findLevelCompareUnit(before + 1),
+                              l10n.findLevelCompareUnit(
+                                widget.places.at(before + 1).number,
+                              ),
                               s.startUnit <= 0
                                   ? l10n.findLevelCompareStart
-                                  : l10n.findLevelCompareUnit(s.startUnit),
+                                  : l10n.findLevelCompareUnit(
+                                      widget.places.at(s.startUnit).number,
+                                    ),
                               s.placed
                                   ? findLevelLevelName(
                                       l10n,
