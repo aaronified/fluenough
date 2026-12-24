@@ -8,7 +8,8 @@ import '../../ui/theme.dart';
 
 /// A course's stage as the Alpha, Beta or Complete tag says it, with what a
 /// screen reader reads for it; null for no course. A course whose path has no
-/// B1 plan is Alpha without claiming that A1 is unfinished ([planned]).
+/// B1 plan is Alpha without claiming that A1 is unfinished ([planned]), and
+/// Complete, for a notation, without speaking of levels.
 ({String text, String label})? stageTag(
   AppLocalizations l10n,
   CourseStage? stage, {
@@ -21,7 +22,9 @@ import '../../ui/theme.dart';
   CourseStage.beta => (text: l10n.pickerBeta, label: l10n.pickerBetaLabel),
   CourseStage.complete => (
     text: l10n.pickerComplete,
-    label: l10n.pickerCompleteLabel,
+    label: planned
+        ? l10n.pickerCompleteLabel
+        : l10n.pickerCompleteNotationLabel,
   ),
   null => null,
 };

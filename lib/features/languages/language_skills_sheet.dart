@@ -758,7 +758,8 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                     ),
                   ],
                 ),
-                if (progress != null) ...<Widget>[
+                // A notation has no levels to draw (#2435).
+                if (progress != null && !_view.language.isNotation) ...<Widget>[
                   const SizedBox(height: 12),
                   CourseLine(
                     levels: progress.levels,
@@ -1804,7 +1805,7 @@ class _InfoDialog extends StatelessWidget {
                   ),
               ],
             ),
-            if (progress != null) ...<Widget>[
+            if (progress != null && !view.language.isNotation) ...<Widget>[
               const SizedBox(height: 12),
               CourseLine(
                 levels: progress.levels,

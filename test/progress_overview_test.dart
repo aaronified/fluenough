@@ -961,6 +961,42 @@ void main() {
             expect(p.stage, CourseStage.beta);
           }
 
+          // Complete is every planned word, all the grammar and the culture
+          // part, so that it never stands beside a bar that is not full
+          // (#2435).
+          CourseStage stage(
+            int b1Words, {
+            int cultureCards = cultureCardTarget,
+            bool hasCulture = true,
+          }) => B1Progress.of(
+            <B1Unit>[
+              written(10, words: 10, milestone: Milestone.a1),
+              written(10, words: 10, milestone: Milestone.a2),
+              written(b1Words, words: 10, milestone: Milestone.b1),
+            ],
+            cultureCards: cultureCards,
+            hasCulture: hasCulture,
+          ).stage;
+          expect(stage(10), CourseStage.complete);
+          expect(stage(5), CourseStage.beta, reason: 'B1 half written');
+          expect(
+            stage(10, cultureCards: cultureCardTarget - 1),
+            CourseStage.beta,
+          );
+          expect(
+            stage(10, cultureCards: 0, hasCulture: false),
+            CourseStage.complete,
+            reason: 'a language with no culture',
+          );
+
+          // The open last unit, for decks a learner adds, is no unit missing.
+          final open = B1Progress.of(<B1Unit>[
+            written(10, words: 10, milestone: Milestone.b1),
+            const B1Unit(),
+          ]);
+          expect(open.unitsWritten, 1);
+          expect(open.unitCount, 1);
+
           expect(
             B1Progress.of(<B1Unit>[
               written(5),
