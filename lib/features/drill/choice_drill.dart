@@ -311,6 +311,7 @@ class ChoiceDrill extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final prompt = session.ask.promptOf(card, session.item.mode);
     return <Widget>[
       Text(
         session.ask == Ask.chooseForm
@@ -325,9 +326,9 @@ class ChoiceDrill extends StatelessWidget {
       ),
       if (card.hasPicture) CardPicture(card, size: 88),
       Text(
-        session.ask.promptOf(card, session.item.mode),
+        prompt,
         textAlign: TextAlign.center,
-        style: theme.textTheme.promptOf(card.promptFor(session.item.mode)),
+        style: theme.textTheme.promptOf(prompt),
       ),
       // Only once answered: hearing the word would give the answer away.
       // The meaning is the prompt above.

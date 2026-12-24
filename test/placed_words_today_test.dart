@@ -171,6 +171,16 @@ cards:
   - { id: hi-en-letters-0001, target: "क", native: "ka", reading: "ka" }
   - { id: hi-en-letters-0002, target: "ख", native: "kha", reading: "kha" }
 ''',
+            'decks/hi/hi-path.yaml': '''
+schema: 1
+kind: path
+id: hi-path
+language: hi
+alphabet:
+  - hi-letters
+units:
+  - [hi-letters]
+''',
           }),
           progress: progress,
           now: _now,
