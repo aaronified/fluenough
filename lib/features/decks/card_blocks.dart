@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' hide Card;
 
+import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
@@ -248,7 +249,12 @@ class SimilarBlock extends StatelessWidget {
     final overflow = maxLines == null ? null : TextOverflow.ellipsis;
     final partner = similar.partner;
     final text = similar.text;
-    final named = partner == null ? null : _named(context, l10n, partner);
+    final shown = partner == null
+        ? null
+        : shownTarget(context, partner, language);
+    final named = partner == null
+        ? null
+        : _named(context, l10n, partner, shown!.text);
     final Widget body;
     switch (similar.kind) {
       case SimilarKind.sound:
@@ -257,7 +263,7 @@ class SimilarBlock extends StatelessWidget {
           children: <Widget>[
             if (named != null)
               Text.rich(
-                quotingTarget(named, <String>[partner!.target], language),
+                quotingTarget(named, <String>[shown!.text], shown.language),
                 maxLines: maxLines,
                 overflow: overflow,
                 style: style,
@@ -270,7 +276,7 @@ class SimilarBlock extends StatelessWidget {
         body = text != null
             ? Text(text, maxLines: maxLines, overflow: overflow, style: style)
             : Text.rich(
-                quotingTarget(named!, <String>[partner!.target], language),
+                quotingTarget(named!, <String>[shown!.text], shown.language),
                 maxLines: maxLines,
                 overflow: overflow,
                 style: style,
@@ -308,6 +314,7 @@ class SimilarBlock extends StatelessWidget {
     BuildContext context,
     AppLocalizations l10n,
     Card partner,
+    String word,
   ) {
     final reading = quotedReading(
       context,
@@ -316,8 +323,8 @@ class SimilarBlock extends StatelessWidget {
       target: partner.target,
     );
     return reading == null
-        ? l10n.cardPartnerNoReading(partner.target, partner.native)
-        : l10n.cardPartner(partner.target, reading, partner.native);
+        ? l10n.cardPartnerNoReading(word, partner.native)
+        : l10n.cardPartner(word, reading, partner.native);
   }
 }
 
@@ -367,6 +374,10 @@ class ExampleBlock extends StatelessWidget {
       target: example.target,
     );
     final reading = lines.reading;
+    // In the learner's script, where the example has it (#2418).
+    final shown = example.targetScripts.isEmpty
+        ? (text: example.target, language: language)
+        : AppScope.of(context).exampleShown(example, language);
     return Semantics(
       container: true,
       label: l10n.drillExample,
@@ -381,8 +392,8 @@ class ExampleBlock extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[
             TargetText(
-              example.target,
-              language: language,
+              shown.text,
+              language: shown.language,
               fontSize: 18,
               fontWeight: FontWeight.w400,
               color: scheme.onSurface,

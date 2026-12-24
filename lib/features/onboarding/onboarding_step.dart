@@ -122,6 +122,31 @@ class OnboardingAnswers extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// The languages an earlier pass saved, taken up again by [resume].
+  final Map<String, SpokenLanguage> _resumed = <String, SpokenLanguage>{};
+
+  /// Takes up what [state] holds of an earlier pass, for a learner who came
+  /// back to this question from the page after it (#2431): each of [choices]
+  /// with a skill set, those spoken first, in the learner's order.
+  void resume(AppState state, List<SpokenLanguage> choices) {
+    final byCode = <String, SpokenLanguage>{
+      for (final language in choices) language.code: language,
+    };
+    final codes = <String>{
+      ...state.settings.spokenLanguages,
+      ...state.settings.languagesWithSkills,
+    }..remove(englishCode);
+    for (final code in codes) {
+      final language = byCode[code];
+      if (language == null) continue;
+      final skills = state.skillsOf(language);
+      if (skills.isAllLeave) continue;
+      _resumed[code] = language;
+      _chosen[code] = ChosenLanguage(language, skills);
+    }
+    notifyListeners();
+  }
+
   /// What the sound check found (#89), or null if it was not run, which
   /// leaves both switches as they are.
   SoundCheckResult? get soundCheck => _soundCheck;
@@ -147,6 +172,12 @@ class OnboardingAnswers extends ChangeNotifier {
       state.settings.setSkillEnabled(Skill.speaking, check.speaks);
       if (check.hears case final on?) {
         state.settings.setSkillEnabled(Skill.listening, on);
+      }
+    }
+    // One saved before and since taken off the list.
+    for (final language in _resumed.values) {
+      if (!_chosen.containsKey(language.code)) {
+        state.applySkills(language, LanguageSkills());
       }
     }
     for (final c in _chosen.values) {

@@ -597,7 +597,9 @@ class _DecksPageState extends State<DecksPage> {
     }
     final searchingNow = _isSearching(state);
     if (code == null && !searchingNow) {
-      // No deck parsed: only broken files, if any.
+      // No deck parsed: only broken files, if any. With no language to
+      // learn, the page offers one (#2430).
+      final none = state.learningCodes.isEmpty;
       return ListView(
         padding: const EdgeInsetsDirectional.fromSTEB(16, 4, 16, 96),
         children: <Widget>[
@@ -605,13 +607,20 @@ class _DecksPageState extends State<DecksPage> {
           Padding(
             padding: const EdgeInsetsDirectional.symmetric(vertical: 32),
             child: Text(
-              l10n.decksEmpty,
+              none ? l10n.todayNoLanguage : l10n.decksEmpty,
               textAlign: TextAlign.center,
               style: Theme.of(context).textTheme.bodyLarge!.copyWith(
                 color: Theme.of(context).colorScheme.onSurfaceVariant,
               ),
             ),
           ),
+          if (none)
+            Center(
+              child: FilledButton(
+                onPressed: () => AppNavigator.openAddLanguage(context),
+                child: Text(l10n.languagesAdd, textAlign: TextAlign.center),
+              ),
+            ),
           _BrokenFiles(files: state.brokenDecks),
         ],
       );

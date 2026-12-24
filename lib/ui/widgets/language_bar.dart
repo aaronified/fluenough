@@ -9,6 +9,7 @@ import 'package:flutter/services.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/language_work.dart';
+import '../../app/routes.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
 import '../language_name.dart';
@@ -99,7 +100,8 @@ class _LanguageBarFrameState extends State<LanguageBarFrame> {
 ///   label under the bar, which names the language at the centre while the
 ///   wheel moves, fades out as it does. A touch collapses it.
 ///
-/// A tap opens the menu of every language with its chip. Where the phone
+/// A tap opens the menu of every language with its chip, under the pill, and
+/// "Add a language" last (#2436). Where the phone
 /// asks for reduced motion, the wheel lands on its detent at once and the
 /// pill grows without animation. For a screen reader the languages are one
 /// button, with the swipe as two actions; the arrow keys move one detent.
@@ -810,8 +812,19 @@ class _LanguageBarState extends State<LanguageBar>
         ).createShader(rect),
         child: wheel,
       );
+      // The menu hangs from the bar's centre, where the pill is; its width is
+      // given so that half of it can be taken back.
+      final menuWidth = math.min(
+        MediaQuery.sizeOf(context).width - 16,
+        MediaQuery.textScalerOf(context).scale(264),
+      );
       zone = MenuAnchor(
         controller: _menu,
+        style: MenuStyle(
+          alignment: AlignmentDirectional.bottomCenter,
+          fixedSize: WidgetStatePropertyAll<Size>(Size.fromWidth(menuWidth)),
+        ),
+        alignmentOffset: Offset(-menuWidth / 2, 0),
         menuChildren: <Widget>[
           for (final language in choices)
             MenuItemButton(
@@ -831,6 +844,12 @@ class _LanguageBarState extends State<LanguageBar>
                 ),
               ),
             ),
+          MenuItemButton(
+            key: const ValueKey<String>('language-bar-add'),
+            leadingIcon: const Icon(Icons.add),
+            onPressed: () => AppNavigator.openAddLanguage(context),
+            child: Text(l10n.languagesAdd),
+          ),
         ],
         builder: (context, _, _) => Semantics(
           container: true,

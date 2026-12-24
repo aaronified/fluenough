@@ -28,7 +28,8 @@ class DeleteLanguageDataDialog extends StatefulWidget {
     super.key,
   });
 
-  /// The language's name, which must be typed exactly.
+  /// The language's name, which must be typed: in any case, and without the
+  /// joiners no ordinary keyboard types (#2518).
   final String name;
 
   /// Today, the last day a range can reach and where it starts.
@@ -62,9 +63,21 @@ class _DeleteLanguageDataDialogState extends State<DeleteLanguageDataDialog> {
   bool get _anything => _reviews || _placement || _settings || _decks;
 
   // The name is in the interface language, which a keyboard may type
-  // composed or not.
-  bool get _canDelete =>
-      nfc(_typed.text) == nfc(widget.name) && _anything && _rangeOk;
+  // composed or not, and a phone's keyboard adds a space after a word.
+  static final RegExp _joiners = RegExp('[\u200b-\u200d\u2060\ufeff]');
+  static String _plain(String name) =>
+      nfc(name.replaceAll(_joiners, '').trim().toLowerCase());
+
+  bool get _named => _plain(_typed.text) == _plain(widget.name);
+
+  bool get _canDelete => _named && _anything && _rangeOk;
+
+  /// Why Delete is off, or null; a wrong range says so by its days.
+  String? _hint(AppLocalizations l10n) => !_anything
+      ? l10n.languagesDeleteHintTick
+      : _named
+      ? null
+      : l10n.languagesDeleteHintName(widget.name);
 
   Future<void> _pick({required bool first}) async {
     final picked = await showDatePicker(
@@ -107,127 +120,20 @@ class _DeleteLanguageDataDialogState extends State<DeleteLanguageDataDialog> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
-    final material = MaterialLocalizations.of(context);
+    final scheme = Theme.of(context).colorScheme;
     final name = widget.name;
     return AlertDialog(
-      title: Text(l10n.languagesDeleteTitle(name)),
-      scrollable: true,
+      // Everything but the box scrolls, the title too, so that the box and
+      // what is missing stay in view with the keyboard up (#2518).
+      // Narrower margins than a dialog's own make room for them on a small
+      // phone at large text, where the hint wraps and the buttons stack.
+      insetPadding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
+      contentPadding: const EdgeInsets.fromLTRB(24, 16, 24, 12),
       content: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          Text(l10n.languagesDeleteBody),
-          const SizedBox(height: 8),
-          _tick(
-            key: const ValueKey<String>('delete-reviews'),
-            value: _reviews,
-            title: l10n.languagesDeleteReviews,
-            subtitle: l10n.languagesDeleteReviewsSub(name),
-            onChanged: (v) => _reviews = v,
-          ),
-          if (_reviews)
-            Padding(
-              padding: const EdgeInsetsDirectional.only(start: 40, bottom: 8),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: <Widget>[
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 4,
-                    children: <Widget>[
-                      ChoiceChip(
-                        key: const ValueKey<String>('delete-all-dates'),
-                        label: Text(l10n.languagesDeleteAllDates),
-                        selected: !_someDates,
-                        onSelected: (_) => setState(() => _someDates = false),
-                      ),
-                      ChoiceChip(
-                        key: const ValueKey<String>('delete-some-dates'),
-                        label: Text(l10n.languagesDeleteSomeDates),
-                        selected: _someDates,
-                        onSelected: (_) => setState(() => _someDates = true),
-                      ),
-                    ],
-                  ),
-                  if (_someDates)
-                    Wrap(
-                      spacing: 8,
-                      children: <Widget>[
-                        Semantics(
-                          label: l10n.languagesDeleteFromLabel(
-                            material.formatMediumDate(_from),
-                          ),
-                          excludeSemantics: true,
-                          button: true,
-                          child: TextButton(
-                            key: const ValueKey<String>('delete-from'),
-                            onPressed: () => _pick(first: true),
-                            child: Text(
-                              l10n.languagesDeleteFrom(
-                                material.formatMediumDate(_from),
-                              ),
-                            ),
-                          ),
-                        ),
-                        Semantics(
-                          label: l10n.languagesDeleteToLabel(
-                            material.formatMediumDate(_to),
-                          ),
-                          excludeSemantics: true,
-                          button: true,
-                          child: TextButton(
-                            key: const ValueKey<String>('delete-to'),
-                            onPressed: () => _pick(first: false),
-                            child: Text(
-                              l10n.languagesDeleteTo(
-                                material.formatMediumDate(_to),
-                              ),
-                            ),
-                          ),
-                        ),
-                      ],
-                    ),
-                  if (!_rangeOk)
-                    Text(
-                      l10n.languagesDeleteRangeOrder,
-                      key: const ValueKey<String>('delete-range-order'),
-                      style: theme.textTheme.bodySmall!.copyWith(
-                        color: scheme.error,
-                      ),
-                    ),
-                ],
-              ),
-            ),
-          _tick(
-            key: const ValueKey<String>('delete-placement'),
-            value: _placement,
-            title: l10n.languagesDeletePlacement,
-            subtitle: l10n.languagesDeletePlacementSub(name),
-            onChanged: (v) => _placement = v,
-          ),
-          _tick(
-            key: const ValueKey<String>('delete-settings'),
-            value: _settings,
-            title: l10n.languagesDeleteSettings,
-            subtitle: l10n.languagesDeleteSettingsSub(name),
-            onChanged: (v) => _settings = v,
-          ),
-          _tick(
-            key: const ValueKey<String>('delete-decks'),
-            value: _decks,
-            title: l10n.languagesDeleteDecks,
-            subtitle: l10n.languagesDeleteDecksSub(name),
-            onChanged: (v) => _decks = v,
-          ),
-          const SizedBox(height: 8),
-          Text(
-            l10n.languagesDeleteBackupNote,
-            style: theme.textTheme.bodySmall!.copyWith(
-              color: scheme.onSurfaceVariant,
-            ),
-          ),
+          Flexible(child: SingleChildScrollView(child: _ticks(context))),
           const SizedBox(height: 12),
           TextField(
             key: const ValueKey<String>('delete-name'),
@@ -235,6 +141,13 @@ class _DeleteLanguageDataDialogState extends State<DeleteLanguageDataDialog> {
             autocorrect: false,
             decoration: InputDecoration(
               labelText: l10n.languagesDeleteType(name),
+              helper: switch (_hint(l10n)) {
+                final hint? => Semantics(
+                  liveRegion: true,
+                  child: Text(hint, key: const ValueKey<String>('delete-hint')),
+                ),
+                null => null,
+              },
               border: const OutlineInputBorder(),
             ),
             onChanged: (_) => setState(() {}),
@@ -251,6 +164,139 @@ class _DeleteLanguageDataDialogState extends State<DeleteLanguageDataDialog> {
           onPressed: _canDelete ? _delete : null,
           style: TextButton.styleFrom(foregroundColor: scheme.error),
           child: Text(l10n.commonDelete),
+        ),
+      ],
+    );
+  }
+
+  /// The title, and what can be deleted.
+  Widget _ticks(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final material = MaterialLocalizations.of(context);
+    final name = widget.name;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: <Widget>[
+        Semantics(
+          header: true,
+          child: Text(
+            l10n.languagesDeleteTitle(name),
+            style: theme.textTheme.headlineSmall,
+          ),
+        ),
+        const SizedBox(height: 16),
+        Text(l10n.languagesDeleteBody),
+        const SizedBox(height: 8),
+        _tick(
+          key: const ValueKey<String>('delete-reviews'),
+          value: _reviews,
+          title: l10n.languagesDeleteReviews,
+          subtitle: l10n.languagesDeleteReviewsSub(name),
+          onChanged: (v) => _reviews = v,
+        ),
+        if (_reviews)
+          Padding(
+            padding: const EdgeInsetsDirectional.only(start: 40, bottom: 8),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 4,
+                  children: <Widget>[
+                    ChoiceChip(
+                      key: const ValueKey<String>('delete-all-dates'),
+                      label: Text(l10n.languagesDeleteAllDates),
+                      selected: !_someDates,
+                      onSelected: (_) => setState(() => _someDates = false),
+                    ),
+                    ChoiceChip(
+                      key: const ValueKey<String>('delete-some-dates'),
+                      label: Text(l10n.languagesDeleteSomeDates),
+                      selected: _someDates,
+                      onSelected: (_) => setState(() => _someDates = true),
+                    ),
+                  ],
+                ),
+                if (_someDates)
+                  Wrap(
+                    spacing: 8,
+                    children: <Widget>[
+                      Semantics(
+                        label: l10n.languagesDeleteFromLabel(
+                          material.formatMediumDate(_from),
+                        ),
+                        excludeSemantics: true,
+                        button: true,
+                        child: TextButton(
+                          key: const ValueKey<String>('delete-from'),
+                          onPressed: () => _pick(first: true),
+                          child: Text(
+                            l10n.languagesDeleteFrom(
+                              material.formatMediumDate(_from),
+                            ),
+                          ),
+                        ),
+                      ),
+                      Semantics(
+                        label: l10n.languagesDeleteToLabel(
+                          material.formatMediumDate(_to),
+                        ),
+                        excludeSemantics: true,
+                        button: true,
+                        child: TextButton(
+                          key: const ValueKey<String>('delete-to'),
+                          onPressed: () => _pick(first: false),
+                          child: Text(
+                            l10n.languagesDeleteTo(
+                              material.formatMediumDate(_to),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                if (!_rangeOk)
+                  Text(
+                    l10n.languagesDeleteRangeOrder,
+                    key: const ValueKey<String>('delete-range-order'),
+                    style: theme.textTheme.bodySmall!.copyWith(
+                      color: scheme.error,
+                    ),
+                  ),
+              ],
+            ),
+          ),
+        _tick(
+          key: const ValueKey<String>('delete-placement'),
+          value: _placement,
+          title: l10n.languagesDeletePlacement,
+          subtitle: l10n.languagesDeletePlacementSub(name),
+          onChanged: (v) => _placement = v,
+        ),
+        _tick(
+          key: const ValueKey<String>('delete-settings'),
+          value: _settings,
+          title: l10n.languagesDeleteSettings,
+          subtitle: l10n.languagesDeleteSettingsSub(name),
+          onChanged: (v) => _settings = v,
+        ),
+        _tick(
+          key: const ValueKey<String>('delete-decks'),
+          value: _decks,
+          title: l10n.languagesDeleteDecks,
+          subtitle: l10n.languagesDeleteDecksSub(name),
+          onChanged: (v) => _decks = v,
+        ),
+        const SizedBox(height: 8),
+        Text(
+          l10n.languagesDeleteBackupNote,
+          style: theme.textTheme.bodySmall!.copyWith(
+            color: scheme.onSurfaceVariant,
+          ),
         ),
       ],
     );

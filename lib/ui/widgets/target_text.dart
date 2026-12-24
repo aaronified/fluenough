@@ -377,6 +377,36 @@ class TargetText extends StatelessWidget {
 
 enum _Sizing { fixed, hero, card }
 
+/// [card]'s word as [TargetText] shows it to this learner, in the script they
+/// learn and that script's language, for interface text that quotes it: a
+/// banner's answer, a base word, a list of words (#2418). [language] is the
+/// deck's on screen; a card of another deck of the course is read by its own.
+/// The card's own text where its script's font is not on the phone.
+({String text, LanguageInfo language}) shownTarget(
+  BuildContext context,
+  Card card,
+  LanguageInfo language,
+) {
+  final state = AppScope.maybeRead(context);
+  final own = cardLanguage(context, card, language);
+  if (state == null || card.isSign) return (text: card.target, language: own);
+  final shown = state.targetShown(card, own);
+  return TargetText._boxed(state, shown.language)
+      ? (text: card.target, language: own)
+      : shown;
+}
+
+/// The language block of the deck [card] comes from, whose first script its
+/// target is written in; [language] where that deck is not known.
+LanguageInfo cardLanguage(
+  BuildContext context,
+  Card card,
+  LanguageInfo language,
+) {
+  final own = AppScope.maybeRead(context)?.deckOf(card)?.language;
+  return own != null && own.code == language.code ? own : language;
+}
+
 /// The locale [language]'s text is drawn and read in: its own code, except
 /// that text in the Perso-Arabic script of Urdu (Hindustani's second script,
 /// and Punjabi's Shahmukhi) is marked Urdu, so that the phone draws it in its

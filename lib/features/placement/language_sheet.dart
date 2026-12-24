@@ -125,6 +125,7 @@ class LanguageSheet extends StatefulWidget {
     required this.learned,
     required this.chosen,
     required this.knows,
+    this.readsScripts = const <String>[],
     required this.scripts,
     required this.initialScripts,
     required this.storage,
@@ -158,6 +159,10 @@ class LanguageSheet extends StatefulWidget {
   /// Whether the learner knows the language: then learning it can be for a
   /// script alone.
   final bool knows;
+
+  /// The scripts the learner said they read in it, said on its own where
+  /// they do not speak it (#2429).
+  final List<String> readsScripts;
 
   /// The scripts it has to learn, one option each; none for a language
   /// without script decks.
@@ -501,14 +506,26 @@ class _LanguageSheetState extends State<LanguageSheet> {
               ),
             ),
           ),
-        ] else if (!widget.learned && widget.knows) ...<Widget>[
-          PickerHeading(l10n.pickerSectionKnow),
+        ] else if (!widget.learned &&
+            (widget.knows || widget.readsScripts.isNotEmpty)) ...<Widget>[
+          PickerHeading(
+            widget.knows
+                ? l10n.pickerSectionKnow
+                : l10n.pickerSectionKnowScript,
+          ),
           _Block(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
                 Text(
-                  readsNames.isEmpty
+                  !widget.knows
+                      ? l10n.pickerKnowScript(
+                          <String>[
+                            for (final script in widget.readsScripts)
+                              l10n.scriptNameOr(script, _languageName(l10n)),
+                          ].join(l10n.commonListSeparator),
+                        )
+                      : readsNames.isEmpty
                       ? l10n.pickerKnowSpeaks(_languageName(l10n))
                       : l10n.pickerKnowReads(
                           _languageName(l10n),

@@ -206,6 +206,7 @@ class TaughtDetails extends StatelessWidget {
         ReadingFirst(
           reading: reading,
           target: card.target,
+          card: card,
           language: language,
           fontSize: size ?? 48,
           color: wordColor,

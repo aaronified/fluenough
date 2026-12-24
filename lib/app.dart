@@ -16,6 +16,7 @@ import 'features/downloads/deck_update_prompt.dart';
 import 'features/fonts/font_check_prompt.dart';
 import 'features/whats_new/whats_new_prompt.dart';
 import 'features/downloads/download_page.dart';
+import 'features/onboarding/languages_step.dart' show languagesStep;
 import 'features/onboarding/onboarding_flow.dart';
 import 'features/placement/language_picker_page.dart';
 import 'features/placement/onboarding_placement.dart';
@@ -125,6 +126,10 @@ class _FluenoughAppState extends State<FluenoughApp>
   }
 
   VoidCallback? _removeCatalogListener;
+
+  /// Back was pressed on "What do you want to learn?": the languages known
+  /// are asked again, with what was answered (#2431).
+  bool _askLanguagesAgain = false;
 
   @override
   void dispose() {
@@ -247,7 +252,17 @@ class _FluenoughAppState extends State<FluenoughApp>
           home: settings.spokenLanguages.isEmpty
               ? const OnboardingFlow()
               : !settings.learningChosen
-              ? const LanguagePickerPage(firstRun: true)
+              ? _askLanguagesAgain
+                    ? OnboardingFlow(
+                        startAt: languagesStep.id,
+                        resumes: true,
+                        onSaved: () =>
+                            setState(() => _askLanguagesAgain = false),
+                      )
+                    : LanguagePickerPage(
+                        firstRun: true,
+                        onBack: () => setState(() => _askLanguagesAgain = true),
+                      )
               : const _Home(),
         ),
       ),

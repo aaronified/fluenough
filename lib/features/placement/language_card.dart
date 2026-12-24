@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../app/language_offer.dart';
 import '../../core/decks/language_catalog.dart';
+import '../../core/languages/name_search.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/script_name.dart';
@@ -261,7 +262,7 @@ class _Summary extends StatelessWidget {
   ) {
     final scheme = Theme.of(context).colorScheme;
     List<TextSpan> marked(String text, {Locale? locale}) {
-      final match = LanguageSearch.find(text, query);
+      final match = NameSearch.find(text, query);
       if (match == null) {
         return <TextSpan>[TextSpan(text: text, locale: locale)];
       }

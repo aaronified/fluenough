@@ -62,6 +62,8 @@ class ChoiceDrill extends StatelessWidget {
     final picked = session.picked;
     final answered = picked != null;
     final right = picked != null && session.isRight(picked);
+    // The word as the card shows it, in the learner's script.
+    final answer = shownTarget(context, card, language);
 
     return DrillFrame(
       skill: session.skill,
@@ -151,12 +153,16 @@ class ChoiceDrill extends StatelessWidget {
                         // A sign's FSW text is never shown: its meaning is
                         // the answer, and its picture is on the card.
                         detail: l10n.feedbackAnswer(
-                          card.isSign ? card.native : ask.optionOf(card),
+                          card.isSign
+                              ? card.native
+                              : ask.choosesMeaning
+                              ? ask.optionOf(card)
+                              : answer.text,
                         ),
                         quotes: <String>[
-                          if (!ask.choosesMeaning && !card.isSign) card.target,
+                          if (!ask.choosesMeaning && !card.isSign) answer.text,
                         ],
-                        language: ask.choosesMeaning ? null : language,
+                        language: ask.choosesMeaning ? null : answer.language,
                       )),
       // Nothing is left to do once answered: going on is the swipe and the
       // chevron.
@@ -241,6 +247,7 @@ class ChoiceDrill extends StatelessWidget {
         ReadingFirst(
           reading: reading,
           target: card.target,
+          card: card,
           language: language,
           fontSize: 48,
           ipaFont: lines.swapped,
@@ -409,7 +416,8 @@ class _OptionWord extends StatelessWidget {
     final reading = lines.reading;
     final word = TargetText(
       card.target,
-      language: language,
+      // An option may come from a deck written first in another script.
+      language: cardLanguage(context, card, language),
       fontSize: reading != null ? 14 : style.fontSize! + 4,
       color: reading != null
           ? style.color!.withValues(alpha: 0.75)

@@ -22,6 +22,8 @@ import 'package:fluenough/core/tts/tts_engine.dart';
 import 'package:fluenough/features/decks/course_card.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/gallery/fixtures.dart';
+import 'package:fluenough/features/languages/languages_page.dart'
+    show LanguagesPage;
 import 'package:fluenough/features/placement/language_picker_page.dart';
 import 'package:fluenough/features/placement/language_row.dart';
 import 'package:fluenough/features/placement/picker_fixtures.dart';
@@ -508,6 +510,28 @@ void main() {
     });
 
     group('leaving and removing', () {
+      testWidgets(
+        'the line above Continue promises a check only for a language '
+        'that gets one (#2426)',
+        (tester) async {
+          final state = await pumpFresh(tester, textScale: 1.4);
+          final l10n = l10nOf(tester);
+          final spanish = nameOf(state, 'es');
+          final telugu = nameOf(state, 'te');
+          await pickLanguage(tester, 'es', begin: true);
+          expect(find.text(l10n.pickerHintBegin(1, spanish)), findsOneWidget);
+          await pickLanguage(tester, 'te');
+          expect(
+            find.text(
+              '${l10n.pickerHintNext(telugu)}\n'
+              '${l10n.pickerHintBegin(1, spanish)}',
+            ),
+            findsOneWidget,
+          );
+          expect(tester.takeException(), isNull);
+        },
+      );
+
       testWidgets('stopping a language whose download was asked for stops it, '
           'even before its files are known', (tester) async {
         useTallPhone(tester);
@@ -892,7 +916,20 @@ void main() {
           final spanish = nameOf(state, 'es');
           await openMenu(tester);
           final items = find.byType(MenuItemButton);
-          expect(items, findsNWidgets(2));
+          // The two languages, then Add a language, in a menu centred under
+          // the pill (#2436).
+          expect(items, findsNWidgets(3));
+          expect(
+            find.descendant(
+              of: items.last,
+              matching: find.text(l10nOf(tester).languagesAdd),
+            ),
+            findsOneWidget,
+          );
+          expect(
+            tester.getCenter(items.first).dx,
+            moreOrLessEquals(tester.getCenter(zone()).dx, epsilon: 1),
+          );
           for (final name in <String>[hindi, spanish]) {
             expect(
               find.descendant(
@@ -928,6 +965,16 @@ void main() {
           await tester.pumpAndSettle();
           expect(state.shownLanguage, 'es');
           expect(find.byType(MenuItemButton), findsNothing);
+
+          await openMenu(tester);
+          await tester.tap(items.last);
+          // Not settled: the page waits for the list of languages. The menu
+          // closes in the first frame and opens the page after it, which is
+          // laid out offstage (for heroes) in the second.
+          await tester.pump();
+          await tester.pump(const Duration(seconds: 1));
+          await tester.pump();
+          expect(find.byType(LanguagesPage), findsOneWidget);
         }
 
         {

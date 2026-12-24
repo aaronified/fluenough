@@ -40,6 +40,8 @@ class OnboardingFlow extends StatefulWidget {
     this.page = 0,
     this.chosen = const <String, ChosenLanguage>{},
     this.choices,
+    this.resumes = false,
+    this.onSaved,
   });
 
   /// For tests. Null: [onboardingSteps].
@@ -58,6 +60,13 @@ class OnboardingFlow extends StatefulWidget {
   /// so the question never waits for it.
   final List<SpokenLanguage>? choices;
 
+  /// Whether the answers saved before are taken up again: the learner came
+  /// back from the page after this one (#2431).
+  final bool resumes;
+
+  /// Called once the answers are saved.
+  final VoidCallback? onSaved;
+
   @override
   State<OnboardingFlow> createState() => _OnboardingFlowState();
 }
@@ -72,7 +81,7 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
   late final OnboardingAnswers _answers = OnboardingAnswers(
     chosen: widget.chosen,
   );
-  late List<SpokenLanguage>? _choices = widget.choices;
+  List<SpokenLanguage>? _choices;
 
   /// Which way the last step change went, for the transition.
   bool _forward = true;
@@ -89,12 +98,18 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
   void didChangeDependencies() {
     super.didChangeDependencies();
     if (_choices != null) return;
+    if (widget.choices case final choices?) return _setChoices(choices);
     loadLanguageDirectory(
       DefaultAssetBundle.of(context),
       AppScope.maybeRead(context),
     ).then((choices) {
-      if (mounted) setState(() => _choices = choices);
+      if (mounted && _choices == null) setState(() => _setChoices(choices));
     });
+  }
+
+  void _setChoices(List<SpokenLanguage> choices) {
+    _choices = choices;
+    if (widget.resumes) _answers.resume(AppScope.read(context), choices);
   }
 
   @override
@@ -143,6 +158,7 @@ class _OnboardingFlowState extends State<OnboardingFlow> {
 
   void _save() {
     _answers.saveTo(AppScope.read(context));
+    widget.onSaved?.call();
     // The app replaces this home with the learn page on its next frame. Where
     // nothing replaces it — the gallery, a test — fade back in.
     if (mounted) setState(() => _leaving = false);

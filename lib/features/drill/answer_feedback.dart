@@ -6,6 +6,7 @@ import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/feedback_banner.dart';
+import '../../ui/widgets/target_text.dart';
 import 'drill_session.dart';
 
 /// The feedback banner for a typed answer: which of the design's five
@@ -56,11 +57,16 @@ class AnswerFeedback extends StatelessWidget {
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final graded = answer.graded;
+    final language = this.language;
+    // The word in the learner's script, beside the reading they typed.
+    final written = language == null
+        ? (text: card.target, language: language)
+        : shownTarget(context, card, language);
 
     String shown(String? matched) {
       final reading = card.reading;
       if (transliterating && reading != null) {
-        return l10n.feedbackReadingWithTarget(reading, card.target);
+        return l10n.feedbackReadingWithTarget(reading, written.text);
       }
       return matched ?? expected;
     }
@@ -68,6 +74,7 @@ class AnswerFeedback extends StatelessWidget {
     // Latin letters typed for a transliteration are not the deck's script.
     final quotes = <String>[
       card.target,
+      written.text,
       expected,
       ?graded?.matched,
       if (!transliterating) answer.typed,
@@ -78,7 +85,7 @@ class AnswerFeedback extends StatelessWidget {
           title: title,
           detail: detail,
           quotes: quotes,
-          language: language,
+          language: transliterating ? written.language : language,
         );
 
     if (graded == null) {

@@ -238,18 +238,20 @@ async function main() {
       await waitFor('Add a language', 'the languages page');
       await press('Add a language');
       await press('Bengali');
-      await press('I can only speak Bengali');
-      // A skill cycles know, neither, learn.
-      await press('Spoken');
-      await press('Spoken');
-      // Learning a language first checks that its voice plays, and says
-      // how it went; either way the dialog is dismissed.
-      if (!(await has('Add Bengali'))) {
-        await press('Check', ['button']);
-        await waitFor('Done', 'the voice check', 30000);
+      // Picked to learn, Bengali starts at Learn: its one button tests the
+      // voice, then checks the letters, then adds the language by itself.
+      await press('Test sound and add', ['button']);
+      await waitFor('Done', 'the voice check', 30000);
+      await press('Done');
+      // The letters are asked about unless this browser's answer is known.
+      const end = Date.now() + 15000;
+      while (Date.now() < end && !(await has('Yes, they show')) && !(await has('Continue'))) {
+        await page.waitForTimeout(250);
+      }
+      if (await has('Yes, they show')) {
+        await press('Yes, they show', ['button']);
         await press('Done');
       }
-      await press('Add Bengali');
       await press('Continue');
     });
 

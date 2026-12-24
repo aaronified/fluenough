@@ -81,8 +81,8 @@ sample. Otherwise download. Same for everything." The font check, approved
 2026-10-24, changes decision 3 and 1 and leaves the rest:
 
 - A course no longer downloads a font by itself. For each script the learner
-  reads, the app shows a sample in the phone's own font. "Yes, I can read it"
-  keeps it; "No, it shows boxes" downloads the script's font from
+  reads, the app shows a sample in the phone's own font. "Yes, they show"
+  keeps it; "No, I see boxes" downloads the script's font from
   `decks/fonts` as before, and shows the sample again in it. Fonts already on
   a phone from before stay and are drawn with; Settings, Look and language,
   Script fonts, checks again, or removes a downloaded font.

@@ -11,7 +11,6 @@ import '../languages/language_pick_list.dart';
 import '../languages/language_skills_sheet.dart';
 import '../languages/language_views.dart';
 import '../languages/languages_page.dart' show LanguageRow, LanguageSection;
-import '../profiles/spoken_languages_picker.dart';
 import 'onboarding_step.dart';
 import 'question_heading.dart';
 
@@ -31,31 +30,6 @@ final OnboardingStep languagesStep = OnboardingStep(
   content: (context, at) =>
       OnboardingLanguages(answers: at.answers, choices: at.choices),
 );
-
-/// Whether a language is first asked what script the learner reads
-/// ([KnownLanguageSheet]): not a sign language, not a script-only course, not
-/// a notation (the IPA), not one written in Latin letters alone (everyone who
-/// knows English reads them), and one the list names a script for.
-bool asksWhichScripts(SpokenLanguage language) =>
-    !language.isSign &&
-    !language.scriptOnly &&
-    !language.isNotation &&
-    language.scripts.isNotEmpty &&
-    !(language.scripts.length == 1 && language.scripts.first == latinScript);
-
-/// What the Know sheet's [reply] says of [language]: reading a script
-/// or speaking it means hearing and speaking it (as the older lists have
-/// always read), and each script read is Read known. Nothing to Learn: the
-/// skills sheet that follows asks that.
-LanguageSkills skillsFromKnownReply(SpokenLanguage language, KnownReply reply) {
-  if (reply.answer == KnownAnswer.remove) return LanguageSkills();
-  var skills = LanguageSkills().withSpokenLevel(SpokenLevel.hearSpeak);
-  for (final script in reply.scripts) {
-    if (script.isEmpty) continue;
-    skills = skills.withScriptLevel(script, ScriptLevel.read);
-  }
-  return skills;
-}
 
 /// The list of the languages set so far, in sections (Learning, Know), and
 /// the button that adds one.
@@ -118,44 +92,56 @@ class _OnboardingLanguagesState extends State<OnboardingLanguages> {
           for (final r in rows)
             if (!r.$2.anyLearn) r,
         ];
+        Widget indent(Widget child) => Padding(
+          padding: const EdgeInsetsDirectional.symmetric(horizontal: 24),
+          child: child,
+        );
         Widget row((LanguageView, LanguageSkills) r) => LanguageRow(
           key: ValueKey<String>('language-${r.$1.code}'),
           view: r.$1,
           skills: r.$2,
           onTap: () => _edit(context, all, r.$1, r.$2),
         );
-        return ListView(
-          padding: const EdgeInsetsDirectional.only(bottom: 24),
+        // The button follows the list, and stays in view under it when the
+        // list, or the heading at large text, fills the screen (#2434).
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
-            QuestionHeading(
-              title: l10n.onboardingLanguagesListTitle,
-              body: l10n.onboardingLanguagesListBody,
-            ),
-            Padding(
-              padding: const EdgeInsetsDirectional.symmetric(horizontal: 24),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
+            Flexible(
+              child: ListView(
+                shrinkWrap: true,
+                padding: EdgeInsets.zero,
                 children: <Widget>[
+                  QuestionHeading(
+                    title: l10n.onboardingLanguagesListTitle,
+                    body: l10n.onboardingLanguagesListBody,
+                  ),
                   if (learning.isNotEmpty) ...<Widget>[
-                    LanguageSection(
-                      text: l10n.languagesSectionLearning(learning.length),
+                    indent(
+                      LanguageSection(
+                        text: l10n.languagesSectionLearning(learning.length),
+                      ),
                     ),
-                    for (final r in learning) row(r),
+                    for (final r in learning) indent(row(r)),
                   ],
                   if (know.isNotEmpty) ...<Widget>[
-                    LanguageSection(
-                      text: l10n.languagesSectionKnow(know.length),
+                    indent(
+                      LanguageSection(
+                        text: l10n.languagesSectionKnow(know.length),
+                      ),
                     ),
-                    for (final r in know) row(r),
+                    for (final r in know) indent(row(r)),
                   ],
-                  const SizedBox(height: 12),
-                  OutlinedButton.icon(
-                    key: const ValueKey<String>('onboarding-add-language'),
-                    onPressed: () => _add(context, all),
-                    icon: const Icon(Icons.add),
-                    label: Text(l10n.languagesAdd),
-                  ),
                 ],
+              ),
+            ),
+            Padding(
+              padding: const EdgeInsetsDirectional.fromSTEB(24, 12, 24, 12),
+              child: OutlinedButton.icon(
+                key: const ValueKey<String>('onboarding-add-language'),
+                onPressed: () => _add(context, all),
+                icon: const Icon(Icons.add),
+                label: Text(l10n.languagesAdd),
               ),
             ),
           ],
@@ -189,8 +175,8 @@ class _OnboardingLanguagesState extends State<OnboardingLanguages> {
   );
 }
 
-/// Opens [view]'s skills sheet: as a draft, [initial] what the Know sheet
-/// answered, for a language being added; else with the skills it has. Its
+/// Opens [view]'s skills sheet: as a draft, for a language being added; else
+/// with [initial], the skills it has. Its
 /// button hands the skills to [answers]; returns whether it did.
 Future<bool> showSkillsSheet(
   BuildContext context, {
@@ -227,10 +213,10 @@ Future<bool> showSkillsSheet(
 }
 
 /// "Add a language" on the first launch: the Add page's list
-/// ([LanguagePickList]), where a pick asks the Know sheet first (which script
-/// is read, for a language written in more than one or in a script of its
-/// own), then the skills sheet as a draft. Nothing is saved by the settings
-/// until the last step. Adding goes back to the list.
+/// ([LanguagePickList]), where a pick opens the skills sheet as a draft, set
+/// to learn what is not known already (#2427): a language picked under "What
+/// do you want to learn?" is not first asked which script the learner reads
+/// (#2428). Nothing is saved by the settings until the last step. Adding goes back to the list.
 class OnboardingAddLanguagePage extends StatefulWidget {
   const OnboardingAddLanguagePage({
     super.key,
@@ -248,33 +234,13 @@ class OnboardingAddLanguagePage extends StatefulWidget {
 
 class _OnboardingAddLanguagePageState extends State<OnboardingAddLanguagePage> {
   Future<void> _pick(LanguageView view) async {
-    final language = view.language;
     final existing = widget.answers.skillsFor(view.code);
-    LanguageSkills? initial = existing;
-    if (existing == null && asksWhichScripts(language)) {
-      final reply = await showModalBottomSheet<KnownReply>(
-        context: context,
-        isScrollControlled: true,
-        useSafeArea: true,
-        showDragHandle: true,
-        builder: (_) => KnownLanguageSheet(
-          language: language,
-          current: null,
-          chosen: false,
-        ),
-      );
-      if (!mounted) return;
-      // Left unanswered, the skills sheet starts empty: a learner who knows
-      // nothing of the language still gets there.
-      if (reply != null) initial = skillsFromKnownReply(language, reply);
-    }
-    if (!mounted) return;
     final added = await showSkillsSheet(
       context,
       answers: widget.answers,
       all: widget.all,
       view: view,
-      initial: initial,
+      initial: existing,
       draft: existing == null,
     );
     if (added && mounted) Navigator.of(context).pop();

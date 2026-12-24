@@ -402,7 +402,7 @@ void main() {
   });
 
   testWidgets('Learn on a skill downloads nothing here but leaves the button '
-      'reading Check; a failed sound test is skipped, not owed', (
+      'testing the sound; a failed sound test is skipped, not owed', (
     tester,
   ) async {
     final state = await pumpLanguages(tester);
@@ -418,15 +418,15 @@ void main() {
           .anyLearn,
       isTrue,
     );
-    expect(find.text(text.languagesCheck), findsOneWidget);
-    await tester.tap(find.text(text.languagesCheck));
+    expect(find.text(text.languagesTestSound), findsOneWidget);
+    await tester.tap(find.text(text.languagesTestSound));
     await tester.pumpAndSettle();
     // The test phone has no Spanish voice.
     expect(find.text(text.languagesCheckSoundBad), findsOneWidget);
     await tester.tap(find.text(text.commonClose));
     await tester.pumpAndSettle();
     // Skipped: it never blocks Done, and the Voices page tests it again.
-    expect(find.text(text.languagesCheck), findsNothing);
+    expect(find.text(text.languagesTestSound), findsNothing);
     expect(find.text(text.languagesDone), findsOneWidget);
   });
 
@@ -564,6 +564,54 @@ void main() {
     expect(state.settings.spokenLanguages, contains('mr'));
   });
 
+  /// Ticks "Remove this language" on [code]'s sheet and confirms it.
+  Future<void> remove(WidgetTester tester, String code, String name) async {
+    await tapKey(tester, 'language-$code');
+    await tester.tap(find.byTooltip(l10n(tester).hintDelete));
+    await tester.pumpAndSettle();
+    await tapKey(tester, 'delete-decks');
+    await tester.enterText(
+      find.byKey(const ValueKey<String>('delete-name')),
+      name,
+    );
+    await tester.pumpAndSettle();
+    await tapKey(tester, 'delete-confirm');
+  }
+
+  testWidgets('Remove this language takes a language in Latin letters off the '
+      'page, though its script is known from English (#2518)', (tester) async {
+    final state = learner()
+      ..settings.setLanguageSkills('es', <String, String>{
+        'speak': 'learn',
+        'hear': 'learn',
+        'read:latin': 'know',
+        'write:latin': 'know',
+      });
+    await pumpLanguages(tester, state: state);
+    await remove(tester, 'es', 'Spanish');
+    expect(find.byType(LanguageSkillsSheet), findsNothing);
+    expect(find.byKey(const ValueKey<String>('language-es')), findsNothing);
+    expect(state.settings.learningLanguages, isNot(contains('es')));
+  });
+
+  testWidgets('Remove this language keeps what the learner said they know '
+      'themselves', (tester) async {
+    final state = learner()
+      ..settings.setLanguageSkills('es', <String, String>{
+        'speak': 'learn',
+        'hear': 'know',
+        'read:latin': 'know',
+        'write:latin': 'know',
+      });
+    await pumpLanguages(tester, state: state);
+    await remove(tester, 'es', 'Spanish');
+    expect(state.settings.languageSkillsOf('es'), <String, String>{
+      'hear': 'know',
+      'read:latin': 'know',
+      'write:latin': 'know',
+    });
+  });
+
   testWidgets('opened with a course name (the deck search shortcut), Add a '
       'language shows that course (#918)', (tester) async {
     usePhone(tester, textScale: 1.4);
@@ -579,6 +627,21 @@ void main() {
     expect(search.controller!.text, 'Marathi');
     expect(find.byKey(const ValueKey<String>('add-mr')), findsOneWidget);
     expect(find.byKey(const ValueKey<String>('add-hi')), findsNothing);
+  });
+
+  testWidgets('opened to add a language, it opens Add a language with an '
+      'empty search (#2430)', (tester) async {
+    usePhone(tester, textScale: 1.4);
+    await pumpScreen(
+      tester,
+      LanguagesPage(spokenList: pickerSpokenList, initialQuery: ''),
+      state: learner(),
+    );
+    await tester.pumpAndSettle();
+    final search = tester.widget<TextField>(
+      find.byKey(const ValueKey<String>('languages-add-search')),
+    );
+    expect(search.controller!.text, isEmpty);
   });
 
   testWidgets('a filter pill keeps only the languages with that state', (

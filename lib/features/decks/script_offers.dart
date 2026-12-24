@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
+import '../../app/language_skills.dart';
 import '../../app/routes.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/models/deck.dart';
@@ -170,10 +171,7 @@ class _ScriptOffersState extends State<ScriptOffers> {
                       scriptName,
                     ),
                     button: l10n.searchAdd,
-                    onPressed: () => state.settings.spokenLanguages = <String>[
-                      ...state.settings.spokenLanguages,
-                      language.code,
-                    ],
+                    onPressed: () => state.addSpokenLanguage(language),
                   ),
               ],
             ),

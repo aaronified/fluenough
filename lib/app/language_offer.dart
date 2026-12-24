@@ -97,6 +97,7 @@ extension LanguageOffer on AppState {
               course.units,
               isNotation: info?.isNotation ?? false,
               cultureCards: course.cultureCards,
+              hasCulture: hasCulture,
             ),
           ),
       ],

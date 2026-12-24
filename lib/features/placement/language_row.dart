@@ -1,13 +1,15 @@
 import 'package:flutter/material.dart';
 
 import '../../core/decks/language_catalog.dart';
+import '../../core/languages/name_search.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 
 /// A course's stage as the Alpha, Beta or Complete tag says it, with what a
 /// screen reader reads for it; null for no course. A course whose path has no
-/// B1 plan is Alpha without claiming that A1 is unfinished ([planned]).
+/// B1 plan is Alpha without claiming that A1 is unfinished ([planned]), and
+/// Complete, for a notation, without speaking of levels.
 ({String text, String label})? stageTag(
   AppLocalizations l10n,
   CourseStage? stage, {
@@ -20,7 +22,9 @@ import '../../ui/theme.dart';
   CourseStage.beta => (text: l10n.pickerBeta, label: l10n.pickerBetaLabel),
   CourseStage.complete => (
     text: l10n.pickerComplete,
-    label: l10n.pickerCompleteLabel,
+    label: planned
+        ? l10n.pickerCompleteLabel
+        : l10n.pickerCompleteNotationLabel,
   ),
   null => null,
 };
@@ -69,7 +73,7 @@ TextSpan languageNames(
   final l10n = AppLocalizations.of(context)!;
   final scheme = Theme.of(context).colorScheme;
   List<TextSpan> marked(String text, {Locale? locale}) {
-    final match = LanguageSearch.find(text, query);
+    final match = NameSearch.find(text, query);
     if (match == null) return <TextSpan>[TextSpan(text: text, locale: locale)];
     return <TextSpan>[
       TextSpan(text: text.substring(0, match.start), locale: locale),

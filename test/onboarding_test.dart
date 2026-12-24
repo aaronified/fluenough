@@ -3,10 +3,9 @@
 // only what ships; a double tap cannot skip a step; the sound check asks for
 // the microphone only on Record and saves speaking and listening as it
 // found them; the first launch explains what Know and Learn mean, then lists
-// the languages, finds one by its English or its own name or an alias, asks
-// which script is read in the language's own script (the English under the
-// question only), takes Know and Learn on the Languages page's skills sheet,
-// saves them as skills with the older lists in step, and reads saves from
+// the languages, finds one by its English or its own name or an alias, sets
+// one picked to learn at Learn, takes Know and Learn on the Languages page's
+// skills sheet, saves them as skills with the older lists in step, and reads saves from
 // before skills as skills.
 
 import 'dart:io';
@@ -25,14 +24,12 @@ import 'package:fluenough/core/sound/sound_check.dart';
 import 'package:fluenough/core/speech/speech_engine.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/languages/skill_widgets.dart';
-import 'package:fluenough/features/onboarding/languages_step.dart';
 import 'package:fluenough/features/onboarding/onboarding_flow.dart';
 import 'package:fluenough/features/onboarding/onboarding_step.dart';
 import 'package:fluenough/features/onboarding/sound_check_step.dart';
 import 'package:fluenough/features/onboarding/tour_step.dart';
 import 'package:fluenough/features/placement/language_picker_page.dart';
 import 'package:fluenough/features/placement/placement_page.dart';
-import 'package:fluenough/features/profiles/spoken_languages_picker.dart';
 import 'package:fluenough/features/settings/settings_page.dart';
 import 'package:fluenough/features/stats/stats_page.dart';
 import 'package:fluenough/features/words/words_page.dart';
@@ -42,11 +39,11 @@ import 'package:fluenough/ui/widgets/fluenough_mark.dart';
 import 'package:fluenough/ui/widgets/language_bar.dart';
 import 'package:fluenough/ui/widgets/wave_progress.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart' show RenderParagraph;
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 
 import 'support/harness.dart';
+import 'support/picker.dart';
 
 // From app_shell_test.dart.
 /// Whether [page] is the tab on screen, rather than kept alive offstage.
@@ -476,8 +473,6 @@ void main() {
       expect(find.text(l10n.onboardingSpokenNeedOne), findsOneWidget);
       final go = find.widgetWithText(FilledButton, l10n.commonContinue);
       expect(tester.widget<FilledButton>(go).onPressed, isNull);
-      // Choosing Hindustani asks which of its scripts are read (#462,
-      // #490), which nothing assumes.
       await knowLanguage(tester, 'hi', 'Hindustani');
       expect(find.text(l10n.onboardingSpokenNeedOne), findsNothing);
       expect(settings.spokenLanguages, isEmpty, reason: 'nothing saved yet');
@@ -522,6 +517,74 @@ void main() {
         expect(scope.canPop, isTrue, reason: 'back on the welcome leaves');
         expect(settings.spokenLanguages, isEmpty);
       }
+    });
+
+    testWidgets('on a small phone at large text, Add a language is in view on '
+        'arrival and the button before it holds its words (#2434)', (
+      tester,
+    ) async {
+      usePhone(tester, textScale: 1.4);
+      tester.view.physicalSize = const Size(320 * 3, 640 * 3);
+      await pumpScreen(
+        tester,
+        OnboardingFlow(startAt: 'languages-intro', choices: pickerSpokenList),
+      );
+      final l10n = l10nOf(tester);
+      final choose = find.widgetWithText(
+        FilledButton,
+        l10n.onboardingLanguagesAction,
+      );
+      final label = tester.getRect(find.text(l10n.onboardingLanguagesAction));
+      final button = tester.getRect(choose);
+      expect(label.top - button.top, greaterThanOrEqualTo(8));
+      expect(button.bottom - label.bottom, greaterThanOrEqualTo(8));
+      await tester.tap(choose);
+      await tester.pumpAndSettle();
+      final add = find.byKey(const ValueKey<String>('onboarding-add-language'));
+      expect(add.hitTestable(), findsOneWidget);
+      await tester.tap(add);
+      await tester.pumpAndSettle();
+      expect(
+        find.byKey(const ValueKey<String>('languages-add-search')),
+        findsOneWidget,
+      );
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('Back on "What do you want to learn?" returns to the languages '
+        'known with their answers, also after the app is opened again '
+        '(#2431)', (tester) async {
+      usePhone(tester, textScale: 1.4);
+      final settings = SettingsNotifier(
+        spokenLanguages: const <String>['bn', 'en'],
+      )..scriptsRead = const <String, bool>{'bn': true, 'en': true};
+      final state = AppState.test(settings: settings);
+      addTearDown(state.dispose);
+      addTearDown(settings.dispose);
+      await tester.pumpWidget(withLanguageList(FluenoughApp(state: state)));
+      await tester.pumpAndSettle();
+      final l10n = l10nOf(tester);
+      final bengali = find.byKey(const ValueKey<String>('language-bn'));
+      final go = find.widgetWithText(FilledButton, l10n.commonContinue);
+
+      // The button on the page, then the phone's own Back.
+      for (final back in <Future<void> Function()>[
+        () => tester.tap(find.byType(BackButton)),
+        () async => tester.binding.handlePopRoute(),
+      ]) {
+        expect(find.byType(LanguagePickerPage), findsOneWidget);
+        await back();
+        await tester.pumpAndSettle();
+        expect(find.byType(LanguagePickerPage), findsNothing);
+        expect(find.text(l10n.onboardingLanguagesListTitle), findsOneWidget);
+        await scrollListTo(tester, bengali);
+        expect(bengali, findsOneWidget);
+        await tester.tap(go);
+        await tester.pumpAndSettle();
+        expect(settings.spokenLanguages, <String>['bn', 'en']);
+      }
+      expect(find.byType(LanguagePickerPage), findsOneWidget);
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets(
@@ -764,8 +827,8 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    /// Add a language, the search and the row of [code]: opens the Know sheet
-    /// of a language that asks one, else its skills sheet.
+    /// Add a language, the search and the row of [code]: opens its skills
+    /// sheet.
     Future<void> openAdd(WidgetTester tester, String code, String name) async {
       await tapKey(tester, 'onboarding-add-language');
       await tester.enterText(
@@ -784,25 +847,6 @@ void main() {
       await scrollToFind(tester, heading);
       expect(heading, findsOneWidget);
     }
-
-    /// The language [text] is marked as, for a screen reader, or null.
-    Locale? markedAs(WidgetTester tester, Finder text) {
-      Locale? found;
-      final paragraph = tester.renderObject<RenderParagraph>(
-        find.descendant(of: text, matching: find.byType(RichText)).first,
-      );
-      paragraph.text.visitChildren((span) {
-        if (span is TextSpan && span.locale != null) found = span.locale;
-        return true;
-      });
-      return found;
-    }
-
-    TextDirection directionOf(WidgetTester tester, Finder text) => tester
-        .renderObject<RenderParagraph>(
-          find.descendant(of: text, matching: find.byType(RichText)).first,
-        )
-        .textDirection;
 
     SkillMark markOfPill(WidgetTester tester, String key) =>
         tester.widget<SkillBadge>(find.byKey(ValueKey<String>(key))).mark;
@@ -893,20 +937,20 @@ void main() {
       final settings = SettingsNotifier();
       final state = await atList(tester, settings: settings);
       final l10n = l10nOf(tester);
-      // Bengali: the Know sheet reads its script, the sheet adds it as known.
+      // Bengali: spoken and read, added as known.
       await knowLanguage(tester, 'bn', 'Bengali');
-      // Spanish is written in Latin letters, which everyone who knows English
-      // reads: no script question, the skills sheet at once, the Latin
-      // script already known from English. Learn it (a check that needs no
-      // voice), then Add.
+      // Spanish starts at Learn, but its Latin script is known from English.
+      // Leave Spoken and learn the script (nothing to check).
       await openAdd(tester, 'es', 'Spanish');
-      expect(find.byKey(const ValueKey<String>('know-read')), findsNothing);
+      expect(markOfPill(tester, 'skill-spoken'), SkillMark.learn);
       expect(markOfPill(tester, 'skill-script:latin'), SkillMark.knowBoth);
+      await tapKey(tester, 'skill-spoken');
+      await tapKey(tester, 'skill-spoken');
+      await tapKey(tester, 'skill-spoken');
+      expect(markOfPill(tester, 'skill-spoken'), SkillMark.leave);
       await tapKey(tester, 'skill-script:latin');
       await tapKey(tester, 'skill-script:latin');
       expect(markOfPill(tester, 'skill-script:latin'), SkillMark.learn);
-      await tester.tap(find.text(l10n.languagesCheck));
-      await tester.pumpAndSettle();
       await tester.tap(find.text(l10n.languagesAddLanguage('Spanish')));
       await tester.pumpAndSettle();
 
@@ -1008,104 +1052,43 @@ void main() {
     });
 
     for (final mode in <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {
-      testWidgets('the Know sheet of a language in several scripts asks in its '
-          'own script, with English under the question only, and the '
-          'Perso-Arabic answer reads right to left (${mode.name}, 1.4x)', (
-        tester,
-      ) async {
-        await atList(tester, mode: mode);
+      testWidgets('a language picked under "What do you want to learn?" is '
+          'asked nothing first, starts at Learn, and is listed under Learning '
+          '(${mode.name}, 1.4x)', (tester) async {
+        final state = await atList(tester, mode: mode);
         final l10n = l10nOf(tester);
         await openAdd(tester, 'hi', 'Hindustani');
-
-        // The question: own script, with its English under it.
-        expect(
-          find.text('आप हिन्दुस्तानी किन लिपियों में पढ़ सकते हैं?'),
-          findsOneWidget,
-        );
-        expect(
-          find.text(l10n.knownReadsWhichScripts('Hindustani')),
-          findsOneWidget,
-        );
-        // Every answer line is its own script alone.
-        expect(find.text('I can read the Devanagari script'), findsNothing);
-        expect(find.text('I can read the Perso-Arabic script'), findsNothing);
-        expect(find.text(devanagariAnswer), findsOneWidget);
-        expect(
-          markedAs(tester, find.text(devanagariAnswer)),
-          const Locale('hi'),
-        );
-        expect(
-          directionOf(tester, find.text(devanagariAnswer)),
-          TextDirection.ltr,
-        );
-        // The Perso-Arabic answer is in Perso-Arabic script: Urdu, right to
-        // left.
-        expect(find.text(urduAnswer), findsOneWidget);
-        expect(markedAs(tester, find.text(urduAnswer)), const Locale('ur'));
-        expect(directionOf(tester, find.text(urduAnswer)), TextDirection.rtl);
-        // Not checked by a speaker yet: the bug icon is there.
-        expect(find.byKey(const ValueKey<String>('know-report')), findsOne);
-        // "Only speak" is English only.
-        expect(find.text('I can only speak Hindustani'), findsOneWidget);
+        // The skills sheet at once, with no question about scripts read.
+        expect(markOfPill(tester, 'skill-spoken'), SkillMark.learn);
+        expect(markOfPill(tester, 'skill-script:devanagari'), SkillMark.learn);
+        // The button names the test it runs, and one tap also adds.
+        final add = find.text(l10n.languagesTestSoundAdd);
+        expect(add, findsOneWidget);
         expect(tester.takeException(), isNull);
-
-        // Done waits for a script; Perso-Arabic ticked and the skills sheet
-        // opens with it known and Devanagari not.
-        final done = find.byKey(const ValueKey<String>('know-done'));
-        expect(tester.widget<FilledButton>(done).onPressed, isNull);
-        await tester.tap(
-          find.byKey(const ValueKey<String>('know-script-perso_arabic')),
+        await tester.tap(add);
+        await tester.pumpAndSettle();
+        // The sound test, then each script's font check, each left as it is.
+        final leave = find.byWidgetPredicate(
+          (w) =>
+              w is Text &&
+              <String>{
+                l10n.commonDone,
+                l10n.commonClose,
+                l10n.fontCheckLater,
+              }.contains(w.data),
         );
+        for (var i = 0; i < 4 && leave.evaluate().isNotEmpty; i++) {
+          await tester.tap(leave);
+          await tester.pumpAndSettle();
+        }
+        await expectHeading(tester, l10n.languagesSectionLearning(1));
+        await tester.tap(continueButton(tester));
         await tester.pumpAndSettle();
-        await tester.tap(done);
-        await tester.pumpAndSettle();
-        expect(markOfPill(tester, 'skill-script:perso_arabic'), SkillMark.know);
-        expect(markOfPill(tester, 'skill-script:devanagari'), SkillMark.leave);
-        expect(markOfPill(tester, 'skill-spoken'), SkillMark.knowBoth);
-        await tester.tap(find.text(l10n.languagesAddLanguage('Hindustani')));
-        await tester.pumpAndSettle();
-        expect(find.byKey(const ValueKey<String>('language-hi')), findsOne);
+        expect(state.learningCodes, contains('hi'));
+        expect(state.settings.spokenLanguages, <String>['en']);
         expect(tester.takeException(), isNull);
       });
     }
-
-    testWidgets('the Know sheet of a language in one script asks in it, with '
-        'English under the question only', (tester) async {
-      await atList(tester);
-      await openAdd(tester, 'bn', 'Bengali');
-      expect(
-        find.text('আপনি কি পূর্ব নাগরী লিপি পড়তে পারেন?'),
-        findsOneWidget,
-      );
-      expect(find.text('Do you read the Eastern Nagari script?'), findsOne);
-      expect(find.text('আমি পূর্ব নাগরী লিপি পড়তে পারি'), findsOneWidget);
-      expect(find.text('I can read the Eastern Nagari script'), findsNothing);
-      expect(
-        markedAs(tester, find.text('আমি পূর্ব নাগরী লিপি পড়তে পারি')),
-        const Locale('bn'),
-      );
-      expect(find.text('I can only speak Bengali'), findsOneWidget);
-      // Never Yes or No.
-      expect(find.text('Yes'), findsNothing);
-      expect(find.text('No'), findsNothing);
-    });
-
-    testWidgets('leaving the Know sheet unanswered goes on to an empty '
-        'skills sheet, which waits for a skill', (tester) async {
-      await atList(tester);
-      final l10n = l10nOf(tester);
-      await openAdd(tester, 'bn', 'Bengali');
-      await tapKey(tester, 'know-cancel');
-      expect(find.text(l10n.languagesSetOne), findsOneWidget);
-      expect(
-        tester
-            .widget<FilledButton>(
-              find.widgetWithText(FilledButton, l10n.languagesSetOne),
-            )
-            .onPressed,
-        isNull,
-      );
-    });
 
     testWidgets('a language already on the list opens its skills sheet with '
         'what was set, and setting every skill to Leave takes it off', (
@@ -1144,30 +1127,6 @@ void main() {
       expect(find.byKey(const ValueKey<String>('add-en')), findsNothing);
     });
 
-    test('a language asks which script is read only where that is a question: '
-        'not Latin letters alone, a sign language or a script-only course', () {
-      expect(asksWhichScripts(language('es')), isFalse);
-      expect(asksWhichScripts(language('hi')), isTrue);
-      expect(asksWhichScripts(language('bn')), isTrue);
-      expect(asksWhichScripts(language('ase')), isFalse);
-    });
-
-    test('the Know sheet\'s reply becomes skills: hearing and speaking, and '
-        'Read for each script read', () {
-      final hi = language('hi');
-      final reads = skillsFromKnownReply(
-        hi,
-        const KnownReply.reads(<String>['devanagari']),
-      );
-      expect(reads.spokenLevel, SpokenLevel.hearSpeak);
-      expect(reads.scriptLevelOf('devanagari'), ScriptLevel.read);
-      expect(reads.scriptLevelOf('perso_arabic'), ScriptLevel.leave);
-      final speaks = skillsFromKnownReply(hi, const KnownReply.speaksOnly());
-      expect(speaks.spokenLevel, SpokenLevel.hearSpeak);
-      expect(speaks.scriptLevelOf('devanagari'), ScriptLevel.leave);
-      expect(speaks.anyLearn, isFalse);
-    });
-
     test('an answer is marked and drawn by its own script: Perso-Arabic is '
         'Urdu and right to left where it is a second script', () {
       expect(SpokenLanguage.isRtlText(urduAnswer), isTrue);
@@ -1194,10 +1153,9 @@ void main() {
         'lists the other screens read are kept right', () async {
       final bn = language('bn');
       final es = language('es');
-      final known = skillsFromKnownReply(
-        bn,
-        const KnownReply.reads(<String>['bengali']),
-      );
+      final known = LanguageSkills()
+          .withSpokenLevel(SpokenLevel.hearSpeak)
+          .withScriptLevel('bengali', ScriptLevel.read);
       final learn = LanguageSkills().withScriptLevel(
         'latin',
         ScriptLevel.learn,

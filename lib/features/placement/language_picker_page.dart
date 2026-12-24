@@ -8,6 +8,7 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/language_offer.dart';
+import '../../app/language_skills.dart';
 import '../../app/placement.dart' show ScriptStanding;
 import '../../app/placement_credit.dart';
 import '../../app/script_test.dart';
@@ -63,6 +64,7 @@ class LanguagePickerPage extends StatefulWidget {
   const LanguagePickerPage({
     super.key,
     this.firstRun = false,
+    this.onBack,
     this.ownNames,
     this.initialQuery = '',
     this.initialChosen = const <String>{},
@@ -70,9 +72,12 @@ class LanguagePickerPage extends StatefulWidget {
     this.spokenList,
   });
 
-  /// On first launch there is nothing to go back to, and finishing goes on
-  /// to the app.
+  /// On first launch, finishing goes on to the app.
   final bool firstRun;
+
+  /// On first launch, goes back to the step before: the page is the app's
+  /// home, with no route under it (#2431). Null shows no Back.
+  final VoidCallback? onBack;
 
   /// Each language's own name, by code, for those the deck index does not
   /// name. Null reads them from `assets/languages.yaml`.
@@ -340,7 +345,8 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
         spoken: spoken,
         learned: learns,
         chosen: chosen,
-        knows: spoken.contains(code),
+        knows: spoken.contains(code) && !state.readsOnly(code),
+        readsScripts: state.knownScriptsOf(code).toList(),
         // The words placement credited, for a course with some (#761).
         placedReview: learns && state.settings.placedAtOf(code).isNotEmpty
             ? state.settings.placedReviewOf(code)
@@ -754,13 +760,16 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
   bool _placed(CatalogLanguage language) =>
       _findLanguage[language.code] ?? true;
 
+  /// Whether Continue checks [language]'s level: one [_placed], but not a
+  /// notation, the IPA or braille, which has no level to find.
+  bool _checkFollows(CatalogLanguage language) =>
+      !isNotationCode(language.code) && _placed(language);
+
   void _continue(AppState state, List<CatalogLanguage> all) {
     final chosen = <String>{
       for (final language in all)
         if (_ticked.contains(language.code)) language.code,
     }.toList();
-    // A notation, the IPA or braille, is placed by nothing: it has no
-    // level to find.
     final added = <String>[
       for (final code in _added(all))
         if (!isNotationCode(code)) code,
@@ -787,7 +796,7 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     };
     final place = <String>[
       for (final code in added)
-        if (_placed(byCode[code]!)) code,
+        if (_checkFollows(byCode[code]!)) code,
     ];
     if (place.isEmpty) {
       _save(
@@ -896,7 +905,8 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
   Widget build(BuildContext context) {
     final state = AppScope.of(context);
     final downloads = state.deckDownloads;
-    return Scaffold(
+    final onBack = widget.onBack;
+    final page = Scaffold(
       appBar: widget.firstRun
           ? null
           : AppBar(
@@ -908,6 +918,15 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
+            if (onBack != null)
+              Align(
+                alignment: AlignmentDirectional.centerStart,
+                child: Padding(
+                  // Where the steps before it have theirs.
+                  padding: const EdgeInsetsDirectional.only(start: 8, top: 8),
+                  child: BackButton(onPressed: onBack),
+                ),
+              ),
             Expanded(
               child: downloads == null
                   ? _body(context, state)
@@ -920,6 +939,14 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
           ],
         ),
       ),
+    );
+    if (onBack == null) return page;
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) onBack();
+      },
+      child: page,
     );
   }
 
@@ -1040,13 +1067,19 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     );
     final query = _search.text;
     final searching = query.trim().isNotEmpty;
+    final aliases = <String, List<String>>{
+      for (final l in _spokenList) l.code: l.aliases,
+    };
     String shownName(CatalogLanguage l) => l10n.languageNameOf(l.code, l.name);
     final shown = <CatalogLanguage>[
       for (final language in all)
         if (LanguageSearch.matches(
           language,
           query,
-          shownName: shownName(language),
+          names: <String>[
+            ...languageNamesEverywhere(language.code, language.name),
+            ...?aliases[language.code],
+          ],
         ))
           language,
     ];
@@ -1082,12 +1115,26 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     String join(List<String> codes) =>
         <String>[for (final code in codes) names[code] ?? code]
             .join(l10n.commonListSeparator);
+    // What Continue does next with each: the check, or straight to the first
+    // unit (#2426).
+    final checked = <String>[
+      for (final code in added)
+        if (all.any((l) => l.code == code && _checkFollows(l))) code,
+    ];
+    final begun = <String>[
+      for (final code in added)
+        if (!checked.contains(code)) code,
+    ];
     final hint = _ticked.isEmpty
         ? l10n.pickerHintChoose
         : waiting.isNotEmpty
         ? l10n.pickerHintWaiting(decksBeforeReady, join(waiting))
         : added.isNotEmpty
-        ? l10n.pickerHintNext(join(added))
+        ? <String>[
+            if (checked.isNotEmpty) l10n.pickerHintNext(join(checked)),
+            if (begun.isNotEmpty)
+              l10n.pickerHintBegin(begun.length, join(begun)),
+          ].join('\n')
         : null;
     final canGo = _ticked.isNotEmpty && waiting.isEmpty;
     // A chosen language whose decks will not come: on first launch nothing

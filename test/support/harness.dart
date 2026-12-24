@@ -11,6 +11,8 @@ import 'package:fluenough/app/memory_progress.dart';
 import 'package:fluenough/app/repository_decks.dart';
 import 'package:fluenough/app/routes.dart';
 import 'package:fluenough/core/models/drill_mode.dart';
+import 'package:fluenough/core/languages/language_skills.dart';
+import 'package:fluenough/features/languages/skill_widgets.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/theme.dart';
 
@@ -210,11 +212,11 @@ Future<AppState> withDeckTaught(
   return build(progress);
 }
 
-/// Adds [name] (language [code]) on the first launch's list of languages, as
-/// a learner does: Add a language, the search, the row, the Know sheet's
-/// answer where the language asks one ([reads] its script, or speaks only),
-/// then the skills sheet's "Add" with what the Know sheet filled in. A
-/// language that asks no script question goes straight to the skills sheet.
+/// Adds [name] (language [code]) on the first launch's list of languages as
+/// one the learner already knows: Add a language, the search, the row, then
+/// the skills sheet, whose pills start at Learn, tapped on to Hear and Speak
+/// and, where it [reads], to Read for its first script ([reads] false takes
+/// every script to Leave).
 Future<void> knowLanguage(
   WidgetTester tester,
   String code,
@@ -234,26 +236,34 @@ Future<void> knowLanguage(
   await tester.pumpAndSettle();
   await tester.tap(find.byKey(ValueKey<String>('add-$code')));
   await tester.pumpAndSettle();
-  final oneScript = find.byKey(const ValueKey<String>('know-read'));
-  final severalScripts = find.byKey(const ValueKey<String>('know-done'));
-  if (oneScript.evaluate().isNotEmpty || severalScripts.evaluate().isNotEmpty) {
-    if (!reads) {
-      await tester.tap(find.byKey(const ValueKey<String>('know-speak')));
-    } else if (oneScript.evaluate().isNotEmpty) {
-      await tester.tap(oneScript);
-    } else {
-      // A language written in several scripts: tick its first, then Done.
-      await tester.tap(
-        find
-            .byWidgetPredicate(
-              (w) => w.key.toString().contains("'know-script-"),
-            )
-            .first,
-      );
+  Future<void> tapTo(Finder pill, Set<SkillMark> marks) async {
+    for (var i = 0; i < 4; i++) {
+      if (marks.contains(tester.widget<SkillBadge>(pill).mark)) return;
+      await tester.ensureVisible(pill);
       await tester.pumpAndSettle();
-      await tester.tap(severalScripts);
+      await tester.tap(pill);
+      await tester.pumpAndSettle();
     }
-    await tester.pumpAndSettle();
+  }
+
+  await tapTo(
+    find.byKey(const ValueKey<String>('skill-spoken')),
+    const <SkillMark>{SkillMark.knowBoth},
+  );
+  final scripts = find
+      .byWidgetPredicate(
+        (w) => w is SkillBadge && w.key.toString().contains("'skill-script:"),
+      )
+      .evaluate()
+      .map((e) => find.byKey(e.widget.key!))
+      .toList();
+  for (final (i, script) in scripts.indexed) {
+    await tapTo(
+      script,
+      reads && i == 0
+          ? const <SkillMark>{SkillMark.know, SkillMark.knowBoth}
+          : const <SkillMark>{SkillMark.leave},
+    );
   }
   await tester.tap(
     find.widgetWithText(

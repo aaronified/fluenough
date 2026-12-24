@@ -82,12 +82,13 @@ Future<void> showLanguageSkills(
 /// `languages-merged`, approved 2026-10-30): its dialect, one pill for each
 /// skill (Speak and Hear, then Read and Write for each script) that cycles
 /// Leave, Know, Learn, the minutes a day, Find my level and Placed words.
-/// A skill changed to Learn leaves the bottom button as Check, which tests
-/// the sound or whether the script shows on the phone.
+/// A skill changed to Learn leaves the bottom button testing the sound, or
+/// whether the script shows on the phone, first.
 ///
 /// For a language already on the page every change is saved at once and
 /// toasted; for [draft], a language being added, nothing is saved until
-/// "Add". Pops `true` when a draft was added.
+/// "Add", and what is not known already starts at Learn, since it was picked
+/// under "What do you want to learn?" (#2427). Pops `true` when a draft was added.
 ///
 /// On the first launch (owner, 2026-11-01) the same sheet is shown with
 /// [onSet]: nothing is saved either way, and the skills are handed to
@@ -109,9 +110,7 @@ class LanguageSkillsSheet extends StatefulWidget {
   final LanguageView view;
   final bool draft;
 
-  /// The skills to start from: for a [draft], what the Know sheet answered
-  /// (the scripts known from other languages are added to it); with [onSet]
-  /// and no [draft], the skills the language has so far.
+  /// With [onSet] and no [draft], the skills the language has so far.
   final LanguageSkills? initial;
 
   /// The first launch: called with the skills when the sheet is confirmed,
@@ -182,12 +181,15 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     _state = AppScope.read(context);
     if (widget.draft) {
       _auto = autoKnownFrom(scripts: _scripts, others: widget.others);
-      final initial = widget.initial;
       _skills = LanguageSkills(<SkillKey, SkillState>{
         for (final key in _auto.keys) key: SkillState.know,
-        if (initial != null)
-          for (final key in initial.held) key: initial.stateOf(key),
       });
+      if (_view.canLearn) _skills = _skills.learningTheRest(_shape);
+      _pending.addAll(
+        _skills.held.where(
+          (key) => _skills.stateOf(key) == SkillState.learn && _isChecked(key),
+        ),
+      );
     } else if (widget.initial case final initial?) {
       _skills = initial;
     } else {
@@ -313,14 +315,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     setState(() {
       _skills = next;
       for (final key in keys) {
-        // A gesture skill has nothing to check, and neither has a notation:
-        // the IPA and braille have no voice and no font to try.
-        toLearn &&
-                !key.kind.isGesture &&
-                !_view.language.isNotation &&
-                (key.kind.isScript || _soundCheckApplies)
-            ? _pending.add(key)
-            : _pending.remove(key);
+        toLearn && _isChecked(key) ? _pending.add(key) : _pending.remove(key);
       }
       _auto = <SkillKey, String>{
         for (final e in _auto.entries)
@@ -342,6 +337,17 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       Navigator.of(context).pop();
     }
   }
+
+  /// Whether learning [key] tests the sound or the script's font first. A
+  /// gesture skill has nothing to check, and neither has a notation (the IPA
+  /// and braille have no voice and no font to try) or a script every phone
+  /// draws, such as Latin.
+  bool _isChecked(SkillKey key) =>
+      !key.kind.isGesture &&
+      !_view.language.isNotation &&
+      (key.kind.isScript
+          ? scriptSamples.containsKey(fontScriptFor(_code, key.script!))
+          : _soundCheckApplies);
 
   /// Whether the sound test means anything for this language: not for a
   /// constructed language whose decks, on the phone, declare no voice (no
@@ -402,6 +408,23 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     } finally {
       if (mounted) setState(() => _busy = false);
     }
+    // The button said "and add": whatever the checks found, a second tap is
+    // not asked for.
+    if (mounted && widget.draft) await _commit();
+  }
+
+  /// What the bottom button does, in words (#2433).
+  String _buttonLabel(AppLocalizations l10n) {
+    if (_pending.isNotEmpty) {
+      final sound = _pending.any((key) => !key.kind.isScript);
+      return widget.draft
+          ? (sound ? l10n.languagesTestSoundAdd : l10n.languagesCheckScriptAdd)
+          : (sound ? l10n.languagesTestSound : l10n.languagesCheckScript);
+    }
+    if (!widget.draft) return l10n.languagesDone;
+    return _skills.isAllLeave
+        ? l10n.languagesSetOne
+        : l10n.languagesAddLanguage(_name);
   }
 
   Future<bool> _soundCheck() async {
@@ -586,6 +609,10 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
           next = next.withState(key, SkillState.leave);
         }
       }
+      // Scripts known from another language, English's Latin included, do
+      // not keep a removed language on the page.
+      final auto = _state.autoKnownKeysOf(_code, _shape);
+      if (next.held.every(auto.contains)) next = LanguageSkills();
       _state.applySkills(_view.language, next);
       try {
         await _state.deckDownloads?.remove(_code);
@@ -735,7 +762,8 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                     ),
                   ],
                 ),
-                if (progress != null) ...<Widget>[
+                // A notation has no levels to draw (#2435).
+                if (progress != null && !_view.language.isNotation) ...<Widget>[
                   const SizedBox(height: 12),
                   CourseLine(
                     levels: progress.levels,
@@ -869,38 +897,38 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
           decoration: BoxDecoration(
             border: Border(top: BorderSide(color: scheme.outlineVariant)),
           ),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 12),
-            child: Row(
-              children: <Widget>[
-                if (!_isDraft && (hasDecks || _skills.anyLearn))
-                  LabelledIconButton(
-                    label: l10n.languagesDeleteData,
-                    hint: l10n.hintDelete,
-                    onPressed: _delete,
-                    icon: Icon(Icons.delete_outline, color: scheme.error),
-                  ),
-                Expanded(
-                  child: FilledButton(
-                    onPressed: checks
-                        ? _runChecks
-                        : widget.draft
-                        ? (_skills.isAllLeave ? null : _commit)
-                        : widget.onSet != null
-                        ? _commit
-                        : () => Navigator.of(context).pop(),
-                    child: Text(
-                      checks
-                          ? l10n.languagesCheck
+          // Clear of the phone's navigation bar, which the sheet is drawn
+          // under.
+          child: SafeArea(
+            top: false,
+            child: Padding(
+              padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 12),
+              child: Row(
+                children: <Widget>[
+                  if (!_isDraft && (hasDecks || _skills.anyLearn))
+                    LabelledIconButton(
+                      label: l10n.languagesDeleteData,
+                      hint: l10n.hintDelete,
+                      onPressed: _delete,
+                      icon: Icon(Icons.delete_outline, color: scheme.error),
+                    ),
+                  Expanded(
+                    child: FilledButton(
+                      onPressed: checks
+                          ? _runChecks
                           : widget.draft
-                          ? (_skills.isAllLeave
-                                ? l10n.languagesSetOne
-                                : l10n.languagesAddLanguage(_name))
-                          : l10n.languagesDone,
+                          ? (_skills.isAllLeave ? null : _commit)
+                          : widget.onSet != null
+                          ? _commit
+                          : () => Navigator.of(context).pop(),
+                      child: Text(
+                        _buttonLabel(l10n),
+                        textAlign: TextAlign.center,
+                      ),
                     ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         ),
@@ -1786,7 +1814,7 @@ class _InfoDialog extends StatelessWidget {
                   ),
               ],
             ),
-            if (progress != null) ...<Widget>[
+            if (progress != null && !view.language.isNotation) ...<Widget>[
               const SizedBox(height: 12),
               CourseLine(
                 levels: progress.levels,

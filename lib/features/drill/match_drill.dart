@@ -185,13 +185,16 @@ class _MatchDrillState extends State<MatchDrill> {
                         detail: <String>[
                           for (final entry in session.item.group)
                             if (session.wasMissed(entry))
-                              '${entry.card.target} – ${entry.card.native}',
+                              '${shownTarget(context, entry.card, language).text}'
+                                  ' – ${entry.card.native}',
                         ].join('\n'),
                         quotes: <String>[
                           for (final entry in session.item.group)
-                            if (session.wasMissed(entry)) entry.card.target,
+                            if (session.wasMissed(entry))
+                              shownTarget(context, entry.card, language).text,
                         ],
-                        language: language,
+                        language: AppScope.read(context)
+                            .languageShown(language),
                       )),
     );
   }
@@ -225,7 +228,8 @@ class _MatchDrillState extends State<MatchDrill> {
           ),
         TargetText.card(
           entry.card.target,
-          language: language,
+          language: cardLanguage(context, entry.card, language),
+          card: entry.card,
           fontSize: showReading ? 14 : 20,
           color: color,
         ),

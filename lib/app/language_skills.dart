@@ -118,13 +118,57 @@ extension LanguageSkillsOnState on AppState {
     }
   }
 
+  /// Takes out of the languages spoken each one whose skills, as set on the
+  /// Languages page, say it is only read: an earlier version listed a language
+  /// as spoken for its script alone (#2429). The scripts read stay.
+  void dropUnspokenLanguages() {
+    final spoken = settings.spokenLanguages;
+    final kept = <String>[
+      for (final code in spoken)
+        if (!readsOnly(code)) code,
+    ];
+    if (kept.isEmpty || kept.length == spoken.length) return;
+    settings.spokenLanguages = kept;
+  }
+
+  /// Adds [language] to the languages the learner speaks, as they asked. One
+  /// whose skills are set on the Languages page is said to be spoken there
+  /// too, so that [dropUnspokenLanguages] keeps it.
+  void addSpokenLanguage(SpokenLanguage language) {
+    if (settings.languageSkillsOf(language.code) != null) {
+      applySkills(
+        language,
+        skillsOf(language).withSpokenLevel(SpokenLevel.hearSpeak),
+      );
+    }
+    final spoken = settings.spokenLanguages;
+    if (spoken.contains(language.code)) return;
+    settings.spokenLanguages = <String>[...spoken, language.code];
+  }
+
+  /// Whether the skills set for [code] know a script of it, but neither
+  /// Speak, Hear nor Gestures.
+  bool readsOnly(String code) {
+    final stored = settings.languageSkillsOf(code);
+    if (stored == null) return false;
+    final skills = LanguageSkills.fromStored(stored);
+    return knownScriptsOf(code).isNotEmpty &&
+        !skills.spokenLevel.isKnow &&
+        skills.stateOf(const SkillKey(SkillKind.gesture)) != SkillState.know;
+  }
+
+  /// The scripts of [code] whose Read is known, as set on the Languages page.
+  Set<String> knownScriptsOf(String code) => LanguageSkills.fromStored(
+    settings.languageSkillsOf(code) ?? const <String, String>{},
+  ).scriptsIn(SkillState.know, kinds: const <SkillKind>{SkillKind.read});
+
   /// Whether a level was found for [code] (placement credited its words).
   bool levelFound(String code) => settings.placedAtOf(code).isNotEmpty;
 
   /// Saves [next] as [language]'s skills and brings the older lists in step:
   /// a language with a Learn skill is learned, in the scripts whose Read or
   /// Write is Learn; one with Speak or Hear known is spoken; Read known is
-  /// a script read. A language with every skill Leave is back in the pool.
+  /// a script read, which alone does not make the language spoken (#2429). A language with every skill Leave is back in the pool.
   void applySkills(SpokenLanguage language, LanguageSkills next) {
     final code = language.code;
     // English is fixed and never changed.
@@ -162,19 +206,20 @@ extension LanguageSkillsOnState on AppState {
       // A notation (the IPA, braille) is not a language the learner speaks or
       // reads through: it stays out of both lists, and its skills are kept as
       // set. An older list that holds it is left as it was.
-    } else if (speaks || reads.isNotEmpty) {
-      if (!spoken.contains(code)) spoken.add(code);
-      for (final script in _answered(language)) {
-        answers[_readKey(language, script)] = reads.contains(script);
+    } else {
+      if (speaks) {
+        if (!spoken.contains(code)) spoken.add(code);
+      } else if (spoken.length > 1) {
+        spoken.remove(code);
       }
-    } else if (spoken.contains(code) && spoken.length > 1) {
-      spoken.remove(code);
-      answers.removeWhere((key, _) => readKeyLanguage(key) == code);
-    } else if (spoken.contains(code)) {
-      // The sole spoken language stays listed, but reads nothing, as the
-      // page (back in the pool) says.
-      for (final script in _answered(language)) {
-        answers[_readKey(language, script)] = false;
+      // The sole spoken language stays listed, but reads only what the page
+      // says.
+      if (reads.isNotEmpty || spoken.contains(code)) {
+        for (final script in _answered(language)) {
+          answers[_readKey(language, script)] = reads.contains(script);
+        }
+      } else {
+        answers.removeWhere((key, _) => readKeyLanguage(key) == code);
       }
     }
     settings.spokenLanguages = spoken;

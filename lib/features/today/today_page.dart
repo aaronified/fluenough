@@ -320,7 +320,7 @@ class _NotSavedBanner extends StatelessWidget {
 }
 
 /// In place of the due card, when no deck teaches a language the profile
-/// learns.
+/// learns, or it learns none: then the button adds one (#2430).
 class _NoDecks extends StatelessWidget {
   const _NoDecks();
 
@@ -329,6 +329,7 @@ class _NoDecks extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final none = AppScope.of(context).learningCodes.isEmpty;
     return Container(
       padding: const EdgeInsetsDirectional.all(24),
       decoration: BoxDecoration(
@@ -339,7 +340,7 @@ class _NoDecks extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
           Text(
-            l10n.todayNoDecks,
+            none ? l10n.todayNoLanguage : l10n.todayNoDecks,
             style: theme.textTheme.titleMedium!.copyWith(
               color: scheme.onPrimaryContainer,
             ),
@@ -349,8 +350,13 @@ class _NoDecks extends StatelessWidget {
             style: FilledButton.styleFrom(
               minimumSize: const Size.fromHeight(AppSizes.primaryButton),
             ),
-            onPressed: () => AppNavigator.selectTab(context, ShellTab.decks),
-            child: Text(l10n.todayBrowseDecks),
+            onPressed: () => none
+                ? AppNavigator.openAddLanguage(context)
+                : AppNavigator.selectTab(context, ShellTab.decks),
+            child: Text(
+              none ? l10n.languagesAdd : l10n.todayBrowseDecks,
+              textAlign: TextAlign.center,
+            ),
           ),
         ],
       ),

@@ -1334,6 +1334,10 @@
   "@todayNoDecks": {
     "description": "Shown on Today when the profile's languages have no decks."
   },
+  "todayNoLanguage": "You are not learning a language yet.",
+  "@todayNoLanguage": {
+    "description": "Today and Decks, in place of their cards, while the learner has no language set to learn. Above the button that adds one (languagesAdd)."
+  },
   "todayBrowseDecks": "Browse decks",
   "@todayBrowseDecks": {
     "description": "Button under todayNoDecks."
@@ -6139,16 +6143,6 @@
       }
     }
   },
-  "knownReadsScript": "Do you read the {script} script?",
-  "@knownReadsScript": {
-    "description": "The sheet's question in Languages you know (#462, #490, #551) for a language written in one script, with no question of its own in that script yet: an English fallback. {script} is the script's own name, scriptName, never the language's: Eastern Nagari for Bengali and Assamese. Reviewing a course needs both its scripts read.",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Eastern Nagari"
-      }
-    }
-  },
   "spokenTitle": "Languages you know",
   "@spokenTitle": {
     "description": "Title of the screen opened from Settings where the learner picks and ranks the languages they know, and says whether they read each one's script (#462). The first launch asks the same question as onboardingSpokenTitle. Was “Languages you speak”."
@@ -6156,20 +6150,6 @@
   "spokenBody": "They decide your daily facts and which decks you can review.",
   "@spokenBody": {
     "description": "Under the title of the Languages you know screen opened from Settings: what the answer changes."
-  },
-  "spokenOption": "{name} · {ownName}",
-  "@spokenOption": {
-    "description": "One language in the list: its English name and its name for itself, such as 'Bengali · বাংলা'.",
-    "placeholders": {
-      "name": {
-        "type": "String",
-        "example": "Bengali"
-      },
-      "ownName": {
-        "type": "String",
-        "example": "বাংলা"
-      }
-    }
   },
   "knownSearchHint": "Search languages",
   "@knownSearchHint": {
@@ -6267,40 +6247,6 @@
       }
     }
   },
-  "knownSpeakOnly": "I can only speak {language}",
-  "@knownSpeakOnly": {
-    "description": "Languages you know, the sheet: the answer of someone who speaks the language but does not read its script. Always in English, never Yes or No.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Hindi"
-      }
-    }
-  },
-  "knownCanReadFallback": "I can read the {script} script",
-  "@knownCanReadFallback": {
-    "description": "Languages you know, the sheet: the answer of someone who reads a script, for a language with no sentence of its own in its script yet, and for each script of a language written in several (#551). {script} is the script's own name, scriptName, the same as in the question.",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Eastern Nagari"
-      }
-    }
-  },
-  "knownReadsWhichScripts": "Which scripts do you read {language} in?",
-  "@knownReadsWhichScripts": {
-    "description": "The sheet's question in Languages you know for a language written in several scripts, such as Punjabi in Gurmukhi and Shahmukhi (#551). Under it, an answer per script to tick, knownCanReadFallback, then knownSpeakOnly.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Punjabi"
-      }
-    }
-  },
-  "knownScriptsDone": "Done",
-  "@knownScriptsDone": {
-    "description": "Button on the sheet of a language written in several scripts (#551): keeps the scripts ticked as those read. Waits for one to be ticked."
-  },
   "knownAnswerRead": "Can read the {script} script",
   "@knownAnswerRead": {
     "description": "Languages you know: under a chosen language, its answer. {script} is the script's own name, scriptName (#551).",
@@ -6328,16 +6274,6 @@
       "language": {
         "type": "String",
         "example": "Hindi"
-      }
-    }
-  },
-  "knownRemove": "Remove {language}",
-  "@knownRemove": {
-    "description": "Languages you know, the sheet of a chosen language: takes it out of the list.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Bengali"
       }
     }
   },
@@ -11453,6 +11389,19 @@
       }
     }
   },
+  "pickerHintBegin": "{count, plural, =1{{languages} starts at the first unit.} other{{languages} start at the first unit.}}",
+  "@pickerHintBegin": {
+    "description": "Above Continue on the page of languages to learn: the languages just chosen that no check follows for, since the learner chose to start at the beginning. {languages} are their names, joined; {count} is how many.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "languages": {
+        "type": "String",
+        "example": "Spanish"
+      }
+    }
+  },
   "pickerHintWaiting": "{count, plural, =1{Waiting for the first deck of {languages}.} other{Waiting for the first {count} decks of {languages}.}}",
   "@pickerHintWaiting": {
     "description": "Above Continue, which is off while a newly chosen language's first decks download. {languages} is joined by commonListSeparator.",
@@ -12157,6 +12106,10 @@
   "@pickerCompleteLabel": {
     "description": "What a screen reader says for the Complete tag."
   },
+  "pickerCompleteNotationLabel": "Complete: every unit is written",
+  "@pickerCompleteNotationLabel": {
+    "description": "What a screen reader reads for the Complete tag (pickerComplete) of a course with no levels, such as the IPA, braille or Morse code."
+  },
   "pickerYouShort": "You: {percent}%",
   "@pickerYouShort": {
     "description": "Languages I’m learning: the learner’s own progress on a language’s row, short.",
@@ -12305,6 +12258,10 @@
   "@pickerSectionKnow": {
     "description": "Language sheet: heading above what the learner already knows of the language."
   },
+  "pickerSectionKnowScript": "You know the script",
+  "@pickerSectionKnowScript": {
+    "description": "Heading on the sheet of a language the learner reads the script of but does not speak, over pickerKnowScript."
+  },
   "pickerFindBody": "Check where you are in {language} again. Your progress is kept.",
   "@pickerFindBody": {
     "description": "Language sheet of a learned language: what Find my level does.",
@@ -12336,6 +12293,16 @@
       },
       "scripts": {
         "type": "String"
+      }
+    }
+  },
+  "pickerKnowScript": "You already read {scripts}",
+  "@pickerKnowScript": {
+    "description": "The sheet of a language the learner reads the script of but does not speak, when choosing what to learn: names the scripts read, joined by commas.",
+    "placeholders": {
+      "scripts": {
+        "type": "String",
+        "example": "Devanagari"
       }
     }
   },
@@ -13475,7 +13442,7 @@
       }
     }
   },
-  "fontCheckAsk": "Can you read this?",
+  "fontCheckAsk": "Do these letters show properly?",
   "@fontCheckAsk": {
     "description": "The font check's question, over a sample of the script drawn in the phone's own font."
   },
@@ -13503,11 +13470,11 @@
       }
     }
   },
-  "fontCheckYes": "Yes, I can read it",
+  "fontCheckYes": "Yes, they show",
   "@fontCheckYes": {
     "description": "Font check answer: the phone's own font draws the script."
   },
-  "fontCheckNo": "No, it shows boxes",
+  "fontCheckNo": "No, I see boxes",
   "@fontCheckNo": {
     "description": "Font check answer: the phone's own font does not draw the script, so its font is downloaded."
   },
@@ -13543,11 +13510,11 @@
   "@fontCheckBackground": {
     "description": "Font check, while the font downloads: closes the sheet and leaves the download going."
   },
-  "fontCheckReadNow": "Can you read it now?",
+  "fontCheckReadNow": "Do the letters show properly now?",
   "@fontCheckReadNow": {
     "description": "Font check, after the font downloaded: the sample is drawn again, in the downloaded font."
   },
-  "fontCheckStillBoxes": "No, it still shows boxes",
+  "fontCheckStillBoxes": "No, I still see boxes",
   "@fontCheckStillBoxes": {
     "description": "Font check answer after the download: even the downloaded font does not draw the script."
   },
@@ -14471,10 +14438,6 @@
   "@languagesDone": {
     "description": "Bottom button of the sheet."
   },
-  "languagesCheck": "Check",
-  "@languagesCheck": {
-    "description": "Bottom button of the sheet while a skill changed to Learn has not been checked yet."
-  },
   "languagesAddLanguage": "Add {language}",
   "@languagesAddLanguage": {
     "description": "Bottom button of the sheet of a language not added yet.",
@@ -14484,6 +14447,22 @@
         "example": "Hindustani"
       }
     }
+  },
+  "languagesTestSoundAdd": "Test sound and add",
+  "@languagesTestSoundAdd": {
+    "description": "Bottom button of the sheet of a language not added yet, while Speak and Hear are Learn and the sound has not been tried: it plays a sample, then adds the language."
+  },
+  "languagesCheckScriptAdd": "Check the letters and add",
+  "@languagesCheckScriptAdd": {
+    "description": "Bottom button of the sheet of a language not added yet, while a script is Learn and it has not been checked that the phone shows its letters: it checks, then adds the language."
+  },
+  "languagesTestSound": "Test the sound",
+  "@languagesTestSound": {
+    "description": "Bottom button of the sheet of a language already added, after Speak and Hear changed to Learn: plays a sample."
+  },
+  "languagesCheckScript": "Check the letters",
+  "@languagesCheckScript": {
+    "description": "Bottom button of the sheet of a language already added, after a script changed to Learn: checks that the phone shows its letters."
   },
   "languagesSetOne": "Set at least one skill",
   "@languagesSetOne": {
@@ -14667,6 +14646,20 @@
       }
     }
   },
+  "languagesDeleteHintName": "Delete turns on once you type {language} here.",
+  "@languagesDeleteHintName": {
+    "description": "Under the box of the dialog that deletes a language's data, while the name typed there is missing or is not the language's: why Delete is off.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Telugu"
+      }
+    }
+  },
+  "languagesDeleteHintTick": "Tick at least one thing to delete.",
+  "@languagesDeleteHintTick": {
+    "description": "Under the box of the dialog that deletes a language's data, while nothing is ticked: why Delete is off."
+  },
   "languagesDeleteReviews": "Reviews",
   "@languagesDeleteReviews": {
     "description": "Tick box of the delete dialog: the language's reviews."
@@ -14761,13 +14754,13 @@
       }
     }
   },
-  "languagesDeleteDecks": "Deck data",
+  "languagesDeleteDecks": "Remove this language",
   "@languagesDeleteDecks": {
-    "description": "Tick box of the delete dialog: the decks on the phone."
+    "description": "Tick box of the delete dialog: stops learning the language and removes its decks from the phone."
   },
-  "languagesDeleteDecksSub": "The decks of {language} on this phone, now. What you are learning stops; what you already know stays. They download again when you need them.",
+  "languagesDeleteDecksSub": "You stop learning {language}, and its decks leave this phone. What you already know stays. The decks download again when you need them.",
   "@languagesDeleteDecksSub": {
-    "description": "Explains what deleting the deck data does.",
+    "description": "Explains what removing the language does (languagesDeleteDecks).",
     "placeholders": {
       "language": {
         "type": "String",

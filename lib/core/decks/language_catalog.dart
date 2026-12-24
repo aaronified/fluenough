@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 
 import '../data/course_path.dart' show Milestone;
-import '../grading/diacritics.dart';
+import '../languages/name_search.dart';
 import 'deck_index.dart';
 import 'notation.dart';
 
@@ -56,8 +56,10 @@ class B1Unit {
 }
 
 /// A course's stage of writing (owner, 2026-10-09): **Alpha** until every
-/// A1 unit of its plan is written, **Beta** until every B1 unit is, and
-/// [complete] after, which carries no tag. A course whose path has no B1
+/// A1 unit of its plan is written, **Beta** until the course is complete, and
+/// [complete] once every word planned up to B1 is written, with all its grammar
+/// and its culture part (owner, 2026-11-17), so that the tag never says more
+/// than the bars beside it (#2435). A course whose path has no B1
 /// plan cannot show that its A1 units are written, so it is Alpha; the
 /// picker then says only that its levels are not mapped out, not that A1 is
 /// unfinished ([B1Progress.hasPlan]). The IPA course has no levels (CEFR
@@ -106,11 +108,13 @@ class B1Progress {
   ///
   /// [cultureCards] is how many cards the language's culture decks have
   /// (genre `culture`); they fill the culture part, up to
-  /// [cultureCardTarget].
+  /// [cultureCardTarget]. A language with no culture at all ([hasCulture])
+  /// has no such part to complete.
   factory B1Progress.of(
     List<B1Unit> units, {
     bool isNotation = false,
     int cultureCards = 0,
+    bool hasCulture = true,
   }) {
     int? at(Milestone m) {
       for (final (i, unit) in units.indexed) {
@@ -158,7 +162,10 @@ class B1Progress {
               : CourseStage.alpha)
         : !hasPlan || a1 == null || !allWritten(a1)
         ? CourseStage.alpha
-        : !allWritten(b1)
+        : !allWritten(b1) ||
+              written < planned ||
+              !taught.containsAll(topics) ||
+              (hasCulture && cultureCards < cultureCardTarget)
         ? CourseStage.beta
         : CourseStage.complete;
     return B1Progress._(
@@ -166,7 +173,7 @@ class B1Progress {
       culture: (cultureCards / cultureCardTarget).clamp(0.0, 1.0),
       builtLevel: built,
       unitsWritten: units.where((u) => u.written).length,
-      unitCount: units.length,
+      unitCount: units.where((u) => !_unwritable(u)).length,
       hasPlan: hasPlan,
       plannedWords: planned,
       writtenWords: written,
@@ -245,7 +252,9 @@ class B1Progress {
   /// this supports (wiki, Plan-Placement-V2, section 4.5).
   final int builtLevel;
 
-  /// The units of the path written, planned ones counted in [unitCount].
+  /// The units of the path written, planned ones counted in [unitCount]. The
+  /// path's open last unit, for decks a learner adds, is in neither: there is
+  /// nothing to write in it.
   final int unitsWritten;
   final int unitCount;
 
@@ -300,7 +309,7 @@ class CatalogLanguage {
   /// Whether the language has culture at all, so its course line draws a
   /// culture bar (`culture: false` in `assets/languages.yaml`, set only for
   /// Toki Pona and Proto-Indo-European, #1629). Culture is then not
-  /// applicable: it is no part of the stage, which never waited on it.
+  /// applicable: the stage does not wait for it.
   final bool hasCulture;
 
   /// Names the entry in the list: its [code].
@@ -411,6 +420,7 @@ class CatalogLanguage {
             cultureCards: index.shelves
                 .where((s) => s.isCore && s.genre == 'culture')
                 .fold(0, (sum, s) => sum + s.cards),
+            hasCulture: hasCulture,
           ),
         ),
     ],
@@ -421,59 +431,24 @@ class CatalogLanguage {
   );
 }
 
-/// A match of a search in a name: where it starts and ends.
-typedef NameMatch = ({int start, int end});
-
 /// Searching the languages: by the name shown, English name, own name and
-/// code, ignoring case and accents. "espanol" finds Español, "hi" Hindi and
+/// code, as [NameSearch] reads them. "espanol" finds Español, "hi" Hindi and
 /// Marathi.
 abstract final class LanguageSearch {
-  /// Whether [language] matches [query], [shownName] being its name in the
-  /// interface language. An empty query matches all.
+  /// Whether [language] matches [query], [names] being its other names: those
+  /// in the interface languages, and its aliases. An empty query matches all.
   static bool matches(
     CatalogLanguage language,
     String query, {
-    String? shownName,
-  }) {
-    final q = _fold(query.trim()).text;
-    if (q.isEmpty) return true;
-    return (shownName != null && _fold(shownName).text.contains(q)) ||
-        _fold(language.name).text.contains(q) ||
-        (language.ownName != null &&
-            _fold(language.ownName!).text.contains(q)) ||
-        _fold(language.code).text.contains(q);
-  }
-
-  /// Where [query] is found in [name], in [name]'s own positions, to mark
-  /// it; null when it is not, or the query is empty.
-  static NameMatch? find(String name, String query) {
-    final q = _fold(query.trim()).text;
-    if (q.isEmpty) return null;
-    final folded = _fold(name);
-    final at = folded.text.indexOf(q);
-    if (at < 0) return null;
-    return (start: folded.from[at], end: folded.to[at + q.length - 1]);
-  }
-
-  /// [text] lower-cased and folded, and for each of its code units, where
-  /// in [text] the character it came from starts and ends.
-  static ({String text, List<int> from, List<int> to}) _fold(String text) {
-    final out = StringBuffer();
-    final from = <int>[];
-    final to = <int>[];
-    var i = 0;
-    for (final rune in text.runes) {
-      final char = String.fromCharCode(rune);
-      final folded = foldCharacter(char.toLowerCase());
-      for (var k = 0; k < folded.length; k++) {
-        from.add(i);
-        to.add(i + char.length);
-      }
-      out.write(folded);
-      i += char.length;
-    }
-    return (text: out.toString(), from: from, to: to);
-  }
+    Iterable<String> names = const <String>[],
+  }) =>
+      query.trim().isEmpty ||
+      NameSearch.matches(query, <String?>[
+        language.name,
+        language.ownName,
+        language.code,
+        ...names,
+      ]);
 }
 
 /// How a list of languages names each, to sort by: the name the learner

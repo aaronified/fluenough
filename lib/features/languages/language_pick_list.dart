@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../core/decks/language_catalog.dart' show B1Progress;
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
 import '../downloads/app_update_needed.dart';
 import '../placement/course_line.dart';
@@ -144,7 +145,11 @@ class _LanguagePickListState extends State<LanguagePickList> {
     final searching = query.isNotEmpty;
     var matching = <LanguageView>[
       for (final v in widget.views)
-        if (!searching || v.language.matches(query, shownName: v.nameIn(l10n)))
+        if (!searching ||
+            v.language.matches(
+              query,
+              names: languageNamesEverywhere(v.code, v.name),
+            ))
           v,
     ]..sort((a, b) => _byName(l10n, a, b));
     // A search lists the popular languages first, as it always has.

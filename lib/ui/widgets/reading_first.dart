@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'ipa_line.dart';
 
+import '../../core/models/card.dart' as model;
 import '../../core/models/deck.dart';
 import 'target_text.dart';
 
@@ -15,6 +16,7 @@ class ReadingFirst extends StatelessWidget {
     required this.target,
     required this.language,
     required this.fontSize,
+    this.card,
     this.color,
     this.alignment = CrossAxisAlignment.center,
     this.ipaFont = false,
@@ -24,6 +26,10 @@ class ReadingFirst extends StatelessWidget {
   final String reading;
   final String target;
   final LanguageInfo language;
+
+  /// The card [target] is the word of, which shows it in the script the
+  /// learner learns, as [TargetText.card] does. Null shows it as given.
+  final model.Card? card;
 
   /// The reading's size; the script is shown at two thirds of it.
   final double fontSize;
@@ -65,6 +71,7 @@ class ReadingFirst extends StatelessWidget {
         TargetText.card(
           target,
           language: language,
+          card: card,
           fontSize: fontSize * 2 / 3,
           color: theme.colorScheme.onSurfaceVariant,
           textAlign: alignment == CrossAxisAlignment.start

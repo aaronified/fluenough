@@ -433,8 +433,14 @@ void main() {
   });
 
   group('the dialog', () {
-    Future<void> open(WidgetTester tester) async {
-      usePhone(tester);
+    Future<void> open(
+      WidgetTester tester, {
+      String name = 'Telugu',
+      Size? size,
+      double textScale = 1.0,
+    }) async {
+      usePhone(tester, textScale: textScale);
+      if (size != null) tester.view.physicalSize = size * 3;
       await pumpScreen(
         tester,
         Builder(
@@ -442,7 +448,7 @@ void main() {
             body: TextButton(
               onPressed: () => showDeleteLanguageDataDialog(
                 context,
-                name: 'Telugu',
+                name: name,
                 today: _now,
               ),
               child: const Text('open'),
@@ -462,42 +468,82 @@ void main() {
             .onPressed !=
         null;
 
-    testWidgets('Delete stays disabled until the name is typed exactly and '
-        'something is ticked', (tester) async {
-      await open(tester);
-      expect(enabled(tester), isFalse);
+    testWidgets(
+      'Delete stays disabled until the name is typed and something is '
+      'ticked, and says what is missing',
+      (tester) async {
+        await open(tester);
+        final l10n = l10nOf(tester);
+        expect(enabled(tester), isFalse);
+        expect(find.text(l10n.languagesDeleteHintTick), findsOneWidget);
 
-      await tapKey(tester, 'delete-reviews');
-      await tester.pump();
-      expect(enabled(tester), isFalse, reason: 'no name yet');
-
-      for (final wrong in <String>[
-        'telugu',
-        'Telug',
-        'Telugu ',
-        'Hindustani',
-      ]) {
-        await tester.enterText(
-          find.byKey(const ValueKey<String>('delete-name')),
-          wrong,
-        );
+        await tapKey(tester, 'delete-reviews');
         await tester.pump();
-        expect(enabled(tester), isFalse, reason: wrong);
-      }
+        expect(enabled(tester), isFalse, reason: 'no name yet');
+        expect(
+          find.text(l10n.languagesDeleteHintName('Telugu')),
+          findsOneWidget,
+        );
+
+        for (final wrong in <String>['Telug', 'Telugus', 'Hindustani']) {
+          await tester.enterText(
+            find.byKey(const ValueKey<String>('delete-name')),
+            wrong,
+          );
+          await tester.pump();
+          expect(enabled(tester), isFalse, reason: wrong);
+        }
+        // Capitals and the space a keyboard adds do not matter (#2518).
+        for (final right in <String>['telugu', 'TELUGU ', 'Telugu']) {
+          await tester.enterText(
+            find.byKey(const ValueKey<String>('delete-name')),
+            right,
+          );
+          await tester.pump();
+          expect(enabled(tester), isTrue, reason: right);
+          expect(
+            find.byKey(const ValueKey<String>('delete-hint')),
+            findsNothing,
+          );
+        }
+
+        tester
+            .widget<CheckboxListTile>(
+              find.byKey(const ValueKey<String>('delete-reviews')),
+            )
+            .onChanged!(false);
+        await tester.pump();
+        expect(enabled(tester), isFalse, reason: 'nothing ticked');
+      },
+    );
+
+    testWidgets('a name with a joiner in it is typed without one (#2518)', (
+      tester,
+    ) async {
+      await open(tester, name: 'ఛత్తీస్\u200cగఢీ');
+      await tapKey(tester, 'delete-reviews');
       await tester.enterText(
         find.byKey(const ValueKey<String>('delete-name')),
-        'Telugu',
+        'ఛత్తీస్గఢీ',
       );
       await tester.pump();
       expect(enabled(tester), isTrue);
+    });
 
-      tester
-          .widget<CheckboxListTile>(
-            find.byKey(const ValueKey<String>('delete-reviews')),
-          )
-          .onChanged!(false);
-      await tester.pump();
-      expect(enabled(tester), isFalse, reason: 'nothing ticked');
+    testWidgets('on a small phone at large text the box and the hint are in '
+        'view on opening and with the keyboard up (#2518)', (tester) async {
+      await open(tester, size: const Size(360, 640), textScale: 1.4);
+      final box = find.byKey(const ValueKey<String>('delete-name'));
+      final hint = find.byKey(const ValueKey<String>('delete-hint'));
+      expect(box.hitTestable(), findsOneWidget);
+      expect(tester.getRect(hint).bottom, lessThan(640));
+
+      tester.view.viewInsets = const FakeViewPadding(bottom: 280 * 3);
+      addTearDown(tester.view.resetViewInsets);
+      await tester.pumpAndSettle();
+      expect(box.hitTestable(), findsOneWidget);
+      expect(tester.getRect(hint).bottom, lessThan(640 - 280));
+      expect(tester.takeException(), isNull);
     });
 
     testWidgets('a range with the first day after the last says so and '
