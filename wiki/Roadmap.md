@@ -76,11 +76,13 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 
 ### 0.6.0
 
-4 approved open issues.
+6 approved open issues.
 
 **Enhancements**
 
 - [#617](https://github.com/aaronified/fluenough/issues/617) Courses with no audio: listening passages are required on every unit
+- [#617](https://github.com/aaronified/fluenough/issues/617) Courses with no audio: listening passages are required on every unit
+- [#618](https://github.com/aaronified/fluenough/issues/618) Format gaps for planning: script units, one core id per unit, nothing after B1, empty regions
 - [#618](https://github.com/aaronified/fluenough/issues/618) Format gaps for planning: script units, one core id per unit, nothing after B1, empty regions
 - [#692](https://github.com/aaronified/fluenough/issues/692) Deck tool: similarity warnings, and a Wiktionary import of meanings, dictionary and example sentences
 
@@ -193,6 +195,13 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2428](https://github.com/aaronified/fluenough/issues/2428) The script question has no answer for a beginner who cannot read or speak the language
 - [#2429](https://github.com/aaronified/fluenough/issues/2429) Reading a language's script alone makes the app say "You speak X" and switch situation names into it
 - [#2430](https://github.com/aaronified/fluenough/issues/2430) "Browse decks" on an empty Today leads to a page with no way to add a language
+- [#2431](https://github.com/aaronified/fluenough/issues/2431) The second "What do you want to learn?" page in the first run has no way back
+- [#2432](https://github.com/aaronified/fluenough/issues/2432) The font check asks a beginner "Can you read this?" when it means "Does it show properly?"
+- [#2434](https://github.com/aaronified/fluenough/issues/2434) On a small phone with large text, "Add a language" is below the fold on the first-run language page
+- [#2435](https://github.com/aaronified/fluenough/issues/2435) The "Complete" badge contradicts the figures beside it
+- [#2436](https://github.com/aaronified/fluenough/issues/2436) The language menu on Today opens at the left edge, away from its button
+- [#2437](https://github.com/aaronified/fluenough/issues/2437) Web: decks you add (and private decks) are gone after a reload
+- [#2438](https://github.com/aaronified/fluenough/issues/2438) Web: deck-owned files are downloaded but never read, so culture items show no creator
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
@@ -217,6 +226,7 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#1674](https://github.com/aaronified/fluenough/issues/1674) In-house text-to-speech engine: synthesised audio for cards and sounds (future)
 - [#1677](https://github.com/aaronified/fluenough/issues/1677) Move decks-live to a separate public repo (fluenough decks), with whole-deck NC support
 - [#2410](https://github.com/aaronified/fluenough/issues/2410) A broken streak reads "No streak yet", as if there had never been one
+- [#2433](https://github.com/aaronified/fluenough/issues/2433) The main button when adding a language says only "Check"
 - [#25](https://github.com/aaronified/fluenough/issues/25) F-Droid metadata and submission
 - [#30](https://github.com/aaronified/fluenough/issues/30) Script decks: document their conventions; positional forms for Arabic-script languages
 - [#99](https://github.com/aaronified/fluenough/issues/99) Culture decks: beyond the basics (tracking)
