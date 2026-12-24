@@ -134,7 +134,6 @@ const Map<String, String> _setAliases = <String, String>{
   'conditionals': 'conditional',
   'nouns-and-postpositions': 'nouns',
   'food-and-drink': 'food',
-  'past-tenses': 'past',
   'imparfait': 'imperfect',
 };
 
@@ -267,6 +266,7 @@ String? _oneSetName(AppLocalizations l10n, String id) => switch (id) {
   'object-pronouns' => l10n.achvSetObjectPronouns,
   'passe-compose-etre' => l10n.achvSetPasseComposeEtre,
   'negatives' => l10n.achvSetNegatives,
+  'past-tenses' => l10n.achvSetPastTenses,
   'past-tenses-together' => l10n.achvSetPastTensesTogether,
   'passive-and-gerund' => l10n.achvSetPassiveAndGerund,
   'relative-pronouns' => l10n.achvSetRelativePronouns,

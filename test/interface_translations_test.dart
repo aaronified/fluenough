@@ -69,6 +69,17 @@ void main() {
     }
   });
 
+  test('a set name reads well inside the sentences about its badge', () {
+    final l10n = lookupAppLocalizations(const Locale('en'));
+    final keigo = AchievementDef.deckSet('keigo', grammar: true);
+    for (final line in <String>[keigo.how(l10n), keigo.done(l10n, cards: 40)]) {
+      expect(line, contains('keigo (respectful speech)'));
+    }
+    // Several past-tense decks, not the one table.
+    final past = AchievementDef.deckSet('past-tenses', grammar: true);
+    expect(past.fullName(l10n), 'Past tenses');
+  });
+
   test('a set the app has no name for is its id as words', () {
     final badge = AchievementDef.deckSet('sea-songs', grammar: false);
     expect(badge.name(lookupAppLocalizations(const Locale('en'))), 'Sea songs');
