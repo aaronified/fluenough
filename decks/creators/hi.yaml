@@ -8,23 +8,23 @@ language: "hi"
 license: "CC-BY-SA-4.0"
 eras:
   - id: "post-independence"
-    name: { hi: "स्वतंत्रता के बाद", en: "After independence" }
+    name: { hi: "स्वतंत्रता के बाद", en: "After independence", bn: "স্বাধীনতার পরে" }
     from: 1947
     to: null
   - id: "delhi-sultanate"
-    name: { hi: "दिल्ली सल्तनत", en: "Delhi Sultanate" }
+    name: { hi: "दिल्ली सल्तनत", en: "Delhi Sultanate", bn: "দিল্লি সুলতানি আমল" }
     from: 1206
     to: 1526
   - id: "bhakti"
-    name: { hi: "भक्ति काल", en: "Bhakti period" }
+    name: { hi: "भक्ति काल", en: "Bhakti period", bn: "ভক্তি যুগ" }
     from: 1350
     to: 1700
   - id: "mughal"
-    name: { hi: "मुग़ल काल", en: "Mughal period" }
+    name: { hi: "मुग़ल काल", en: "Mughal period", bn: "মুঘল আমল" }
     from: 1526
     to: 1857
   - id: "adhunik-kal"
-    name: { hi: "आधुनिक काल", en: "Modern period" }
+    name: { hi: "आधुनिक काल", en: "Modern period", bn: "আধুনিক যুগ" }
     from: 1850
     to: 1950
 creators:
@@ -32,132 +32,152 @@ creators:
     name:
       hi: { text: "कबीर", reading: "kabīr", ipa: "kəbiːr" }
       en: { text: "Kabir" }
+      bn: { text: "কবীর", reading: "kobir" }
     born: { year: 1398, circa: true }
     died: { year: 1518, circa: true }
     era: "bhakti"
     bio:
       en: "Kabir was a poet of Kashi (Varanasi). The Hindi Wikipedia page quotes his couplet on caste. The years of his birth and death are not certain."
+      bn: "কবীর ছিলেন কাশীর (বারাণসী) কবি। হিন্দি উইকিপিডিয়ার পাতায় জাত নিয়ে তাঁর দোহা উদ্ধৃত আছে। তাঁর জন্ম আর মৃত্যুর সাল নিশ্চিত নয়।"
     legacy:
-      text: { en: "A couplet of his is quoted as a saying on the Hindi Wikipedia page about him." }
+      text: { en: "A couplet of his is quoted as a saying on the Hindi Wikipedia page about him.", bn: "হিন্দি উইকিপিডিয়ায় তাঁর পাতায় তাঁর একটা দোহা প্রবচন হিসেবে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Jati na puchho sadhu ki, which says not to ask a holy man his caste, is quoted on the Hindi Wikipedia page about him." }, source: { url: "https://hi.wikipedia.org/wiki/कबीर", accessed: "2026-11-15" } }
+        - { kind: "saying", text: { en: "His couplet Jati na puchho sadhu ki, which says not to ask a holy man his caste, is quoted on the Hindi Wikipedia page about him.", bn: "তাঁর দোহা 'জাতি না পুছো সাধু কী', যাতে সাধুর জাত জিজ্ঞেস করতে মানা করা হয়েছে, হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://hi.wikipedia.org/wiki/कबीर", accessed: "2026-11-15" } }
   - id: "hi-keshavdas"
     name:
       hi: { text: "केशवदास", reading: "kēśvdās", ipa: "keːʃʋd̪aːs" }
       en: { text: "Keshavdas" }
+      bn: { text: "কেশবদাস", reading: "keśobdāś" }
     born: { year: 1555, circa: true }
     died: { year: 1618, circa: true }
     era: "mughal"
     bio:
       en: "Keshavdas was a Hindi poet. The Hindi Wikipedia page gives his years as about 1555 and 1618, in Vikram Samvat and in CE."
+      bn: "কেশবদাস ছিলেন হিন্দি কবি। হিন্দি উইকিপিডিয়ার পাতায় তাঁর সাল দেওয়া আছে আনুমানিক 1555 আর 1618, বিক্রম সংবত আর খ্রিস্টাব্দ দুইয়েই।"
     legacy:
-      text: { en: "A witty couplet of his about his white hair is quoted on the Hindi Wikipedia page about him." }
+      text: { en: "A witty couplet of his about his white hair is quoted on the Hindi Wikipedia page about him.", bn: "নিজের পাকা চুল নিয়ে তাঁর একটা মজার দোহা হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Keshav kesani asi kari, about being called old man by women, is quoted on the Hindi Wikipedia page about him." }, source: { url: "https://hi.wikipedia.org/wiki/केशवदास", accessed: "2026-11-15" } }
+        - { kind: "saying", text: { en: "His couplet Keshav kesani asi kari, about being called old man by women, is quoted on the Hindi Wikipedia page about him.", bn: "তাঁর দোহা 'কেশব কেসনি অসি করী', যাতে মেয়েরা তাঁকে বুড়ো বলে ডাকে, হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://hi.wikipedia.org/wiki/केशवदास", accessed: "2026-11-15" } }
   - id: "hi-rahim"
     name:
       hi: { text: "रहीम", reading: "rahīm", ipa: "rəɦiːm" }
       en: { text: "Rahim" }
+      bn: { text: "রহীম", reading: "rohim" }
     born: 1556
     died: 1627
     era: "mughal"
     bio:
       en: "Rahim was a Hindi poet. The Hindi Wikipedia page gives his birth as 1556 and his death as 1627."
+      bn: "রহীম ছিলেন হিন্দি কবি। হিন্দি উইকিপিডিয়ার পাতায় তাঁর জন্ম 1556 আর মৃত্যু 1627 দেওয়া আছে।"
     legacy:
-      text: { en: "A couplet of his on forgiveness is quoted as a saying on the Hindi Wikipedia page about him." }
+      text: { en: "A couplet of his on forgiveness is quoted as a saying on the Hindi Wikipedia page about him.", bn: "ক্ষমা নিয়ে তাঁর একটা দোহা হিন্দি উইকিপিডিয়ায় তাঁর পাতায় প্রবচন হিসেবে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Chhima badan ko chahiye, about forgiveness suiting the great, is quoted on the Hindi Wikipedia page about him." }, source: { url: "https://hi.wikipedia.org/wiki/रहीम", accessed: "2026-11-15" } }
+        - { kind: "saying", text: { en: "His couplet Chhima badan ko chahiye, about forgiveness suiting the great, is quoted on the Hindi Wikipedia page about him.", bn: "তাঁর দোহা 'ছিমা বড়ন কো চাহিয়ে', বড়দের ক্ষমা মানায়, এই কথা নিয়ে, হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://hi.wikipedia.org/wiki/रहीम", accessed: "2026-11-15" } }
   - id: "hi-tulsidas"
     name:
       hi: { text: "तुलसीदास", reading: "tulsīdās", ipa: "t̪ʊlsiːd̪aːs" }
       en: { text: "Tulsidas" }
+      bn: { text: "তুলসীদাস", reading: "tulśidāś" }
     born: { year: 1511, circa: true }
     died: 1623
     era: "bhakti"
     bio:
       en: "Tulsidas was a Hindi poet. The Hindi Wikipedia page gives his birth as 1497 or 1511 and his death as 1623."
+      bn: "তুলসীদাস ছিলেন হিন্দি কবি। হিন্দি উইকিপিডিয়ার পাতায় তাঁর জন্ম 1497 বা 1511 আর মৃত্যু 1623 দেওয়া আছে।"
     legacy:
-      text: { en: "A couplet of his is quoted as a saying on the Hindi Wikipedia page about him." }
+      text: { en: "A couplet of his is quoted as a saying on the Hindi Wikipedia page about him.", bn: "হিন্দি উইকিপিডিয়ায় তাঁর পাতায় তাঁর একটা দোহা প্রবচন হিসেবে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Tulsi sampati chhaanh jyon, about wealth that slips away like a shadow, is quoted on the Hindi Wikipedia page about him." }, source: { url: "https://hi.wikipedia.org/wiki/तुलसीदास", accessed: "2026-11-15" } }
+        - { kind: "saying", text: { en: "His couplet Tulsi sampati chhaanh jyon, about wealth that slips away like a shadow, is quoted on the Hindi Wikipedia page about him.", bn: "তাঁর দোহা 'তুলসী সম্পতি ছাঁহ জ্যোঁ', ছায়ার মতো হাতছাড়া হওয়া ধন নিয়ে, হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://hi.wikipedia.org/wiki/तुलसीदास", accessed: "2026-11-15" } }
   - id: "hi-raskhan"
     name:
       hi: { text: "रसखान", reading: "raskhān", ipa: "rəskʰaːn" }
       en: { text: "Raskhan" }
+      bn: { text: "রসখান", reading: "rośkhān" }
     born: { year: 1548, circa: true }
     died: 1628
     era: "mughal"
     bio:
       en: "Raskhan was a Hindi poet of Krishna devotion. The Hindi Wikipedia page gives his birth as 1548 and his death as 1628."
+      bn: "রসখান ছিলেন কৃষ্ণভক্তির হিন্দি কবি। হিন্দি উইকিপিডিয়ার পাতায় তাঁর জন্ম 1548 আর মৃত্যু 1628 দেওয়া আছে।"
     legacy:
-      text: { en: "A doha of his is quoted in the history of Hindi literature on Hindi Wikisource." }
+      text: { en: "A doha of his is quoted in the history of Hindi literature on Hindi Wikisource.", bn: "হিন্দি উইকিসংকলনের হিন্দি সাহিত্যের ইতিহাসে তাঁর একটা দোহা উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His doha Tori maanini ten hiyo, from Prem-vatika, is quoted in the history of Hindi literature on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/हिंदी_साहित्य_का_इतिहास/भक्तिकाल/प्रकरण_५_सगुण_धारा/कृष्णभक्ति_शाखा", accessed: "2026-11-15" } }
+        - { kind: "saying", text: { en: "His doha Tori maanini ten hiyo, from Prem-vatika, is quoted in the history of Hindi literature on Hindi Wikisource.", bn: "প্রেমবাটিকা থেকে তাঁর দোহা 'তোরি মানিনী তেঁ হিয়ো' হিন্দি উইকিসংকলনের হিন্দি সাহিত্যের ইতিহাসে উদ্ধৃত আছে।" }, source: { url: "https://hi.wikisource.org/wiki/हिंदी_साहित्य_का_इतिहास/भक्तिकाल/प्रकरण_५_सगुण_धारा/कृष्णभक्ति_शाखा", accessed: "2026-11-15" } }
   - id: "hi-mir-taqi-mir"
     name:
       hi: { text: "मीर तक़ी मीर", reading: "mīr taqī mīr", ipa: "miːr t̪aqiː miːr" }
       en: { text: "Mir Taqi Mir" }
+      bn: { text: "মীর তকী মীর", reading: "mir toki mir" }
     born: 1723
     died: 1810
     era: "mughal"
     bio:
       en: "Mir Taqi Mir was an Urdu poet. The Hindi Wikipedia page gives his birth as 1723 and his death as 1810."
+      bn: "মীর তকী মীর ছিলেন উর্দু কবি। হিন্দি উইকিপিডিয়ার পাতায় তাঁর জন্ম 1723 আর মৃত্যু 1810 দেওয়া আছে।"
     legacy:
-      text: { en: "A couplet of his is quoted on the Hindi Wikipedia page about him." }
+      text: { en: "A couplet of his is quoted on the Hindi Wikipedia page about him.", bn: "তাঁর একটা শের হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Dekh to dil ke jaan se uthta hai, about the smoke of the heart, is quoted on the Hindi Wikipedia page about him." }, source: { url: "https://hi.wikipedia.org/wiki/मीर_तक़ी_मीर", accessed: "2026-11-15" } }
+        - { kind: "saying", text: { en: "His couplet Dekh to dil ke jaan se uthta hai, about the smoke of the heart, is quoted on the Hindi Wikipedia page about him.", bn: "তাঁর শের 'দেখ তো দিল কে জাঁ সে উঠতা হ্যায়', মনের ধোঁয়া নিয়ে, হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://hi.wikipedia.org/wiki/मीर_तक़ी_मीर", accessed: "2026-11-15" } }
   - id: "hi-ghalib"
     name:
       hi: { text: "मिर्ज़ा ग़ालिब", reading: "mirzā ġālib", ipa: "mɪrzaː ɣaːlɪb" }
       en: { text: "Mirza Ghalib" }
+      bn: { text: "মির্জা গালিব", reading: "mirjā gālib" }
     born: 1797
     died: 1869
     era: "mughal"
     bio:
       en: "Mirza Ghalib was an Urdu poet. The Hindi Wikipedia page gives his birth as 1797 and his death as 1869."
+      bn: "মির্জা গালিব ছিলেন উর্দু কবি। হিন্দি উইকিপিডিয়ার পাতায় তাঁর জন্ম 1797 আর মৃত্যু 1869 দেওয়া আছে।"
     legacy:
-      text: { en: "A couplet of his on his own style is quoted on the Hindi Wikipedia page about him." }
+      text: { en: "A couplet of his on his own style is quoted on the Hindi Wikipedia page about him.", bn: "নিজের বলার ধরন নিয়ে তাঁর একটা শের হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Hain aur bhi duniya mein suKhanvar, on his own style, is quoted on the Hindi Wikipedia page about him." }, source: { url: "https://hi.wikipedia.org/wiki/मिर्ज़ा_ग़ालिब", accessed: "2026-11-15" } }
+        - { kind: "saying", text: { en: "His couplet Hain aur bhi duniya mein suKhanvar, on his own style, is quoted on the Hindi Wikipedia page about him.", bn: "তাঁর শের 'হ্যাঁয় অওর ভি দুনিয়া মেঁ সুখনবর', নিজের বলার ধরন নিয়ে, হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://hi.wikipedia.org/wiki/मिर्ज़ा_ग़ालिब", accessed: "2026-11-15" } }
   - id: "hi-zauq"
     name:
       hi: { text: "ज़ौक़", reading: "zauq", ipa: "zauq" }
       en: { text: "Zauq" }
+      bn: { text: "জওক", reading: "jook" }
     born: { year: 1789, circa: true }
     died: 1854
     era: "mughal"
     bio:
       en: "Zauq was an Urdu poet. The Hindi Wikipedia page gives his birth as 1789 or 1790 and his death as 1854."
+      bn: "জওক ছিলেন উর্দু কবি। হিন্দি উইকিপিডিয়ার পাতায় তাঁর জন্ম 1789 বা 1790 আর মৃত্যু 1854 দেওয়া আছে।"
     legacy:
-      text: { en: "Two of his couplets are quoted on the Hindi Wikipedia page about him." }
+      text: { en: "Two of his couplets are quoted on the Hindi Wikipedia page about him.", bn: "তাঁর দুটো শের হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Marz-e-ishq jise ho, on the sickness of love, is quoted on the Hindi Wikipedia page about him." }, source: { url: "https://hi.wikipedia.org/wiki/ज़ौक़", accessed: "2026-11-15" } }
+        - { kind: "saying", text: { en: "His couplet Marz-e-ishq jise ho, on the sickness of love, is quoted on the Hindi Wikipedia page about him.", bn: "তাঁর শের 'মর্জ-এ-ইশ্ক জিসে হো', প্রেমের অসুখ নিয়ে, হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://hi.wikipedia.org/wiki/ज़ौक़", accessed: "2026-11-15" } }
   - id: "hi-zafar"
     name:
       hi: { text: "बहादुर शाह ज़फ़र", reading: "bahādur śāh zaphar", ipa: "bəɦaːdur ʃaːɦ zəpʰər" }
       en: { text: "Bahadur Shah Zafar" }
+      bn: { text: "বাহাদুর শাহ জফর", reading: "bāhādur śāh jophor" }
     born: 1775
     died: 1862
     era: "mughal"
     bio:
       en: "Bahadur Shah Zafar was an Urdu poet. The Hindi Wikipedia page gives his years as 1775 to 1862."
+      bn: "বাহাদুর শাহ জফর ছিলেন উর্দু কবি। হিন্দি উইকিপিডিয়ার পাতায় তাঁর সাল 1775 থেকে 1862 দেওয়া আছে।"
     legacy:
-      text: { en: "A couplet of his on his burial is quoted on the Hindi Wikipedia page about him." }
+      text: { en: "A couplet of his on his burial is quoted on the Hindi Wikipedia page about him.", bn: "নিজের কবর নিয়ে তাঁর একটা শের হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Kitna hai badnaseeb Zafar, about not finding two yards of ground, is quoted on the Hindi Wikipedia page about him." }, source: { url: "https://hi.wikipedia.org/wiki/बहादुर_शाह_ज़फ़र", accessed: "2026-11-15" } }
+        - { kind: "saying", text: { en: "His couplet Kitna hai badnaseeb Zafar, about not finding two yards of ground, is quoted on the Hindi Wikipedia page about him.", bn: "তাঁর শের 'কিতনা হ্যায় বদনসীব জফর', দু গজ জমি না পাওয়া নিয়ে, হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://hi.wikipedia.org/wiki/बहादुर_शाह_ज़फ़र", accessed: "2026-11-15" } }
   - id: "hi-sauda"
     name:
       hi: { text: "मिर्ज़ा रफ़ी सौदा", reading: "mirzā rafī saudā", ipa: "mɪrzaː rəfiː sɔːdaː" }
       en: { text: "Sauda" }
+      bn: { text: "সওদা", reading: "śoodā" }
     born: 1713
     died: 1781
     era: "mughal"
     bio:
       en: "Sauda was an Urdu poet. The Hindi Wikipedia page gives his years as 1713 to 1781."
+      bn: "সওদা ছিলেন উর্দু কবি। হিন্দি উইকিপিডিয়ার পাতায় তাঁর সাল 1713 থেকে 1781 দেওয়া আছে।"
     legacy:
-      text: { en: "A couplet of his on the falcon and its prey is quoted on the Hindi Wikipedia page about him." }
+      text: { en: "A couplet of his on the falcon and its prey is quoted on the Hindi Wikipedia page about him.", bn: "বাজপাখি আর তার শিকার নিয়ে তাঁর একটা শের হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Kisi ka dard-e-dil, on the falcon and the prey, is quoted on the Hindi Wikipedia page about him." }, source: { url: "https://hi.wikipedia.org/wiki/मिर्ज़ा_रफ़ी_सौदा", accessed: "2026-11-15" } }
+        - { kind: "saying", text: { en: "His couplet Kisi ka dard-e-dil, on the falcon and the prey, is quoted on the Hindi Wikipedia page about him.", bn: "তাঁর শের 'কিসী কা দর্দ-এ-দিল', বাজপাখি আর শিকার নিয়ে, হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://hi.wikipedia.org/wiki/मिर्ज़ा_रफ़ी_सौदा", accessed: "2026-11-15" } }
   - id: hi-premchand
     name:
       hi:
@@ -255,555 +275,641 @@ creators:
     name:
       hi: { text: "गुरु दत्त", reading: "guru datt", ipa: "ɡʊrʊ dət̪t̪" }
       en: { text: "Guru Dutt" }
+      bn: { text: "গুরু দত্ত", reading: "guru dotto" }
     born: 1925
     died: 1964
     era: "post-independence"
     bio:
       en: "Guru Dutt was an Indian film director and actor. Many people now see him as one of the best directors in Indian cinema. He was born in 1925 and died in 1964."
+      bn: "গুরু দত্ত ছিলেন ভারতীয় চলচ্চিত্র পরিচালক আর অভিনেতা। এখন অনেকেই তাঁকে ভারতীয় সিনেমার সেরা পরিচালকদের একজন মনে করেন। জন্ম 1925 সালে, মৃত্যু 1964 সালে।"
     legacy:
-      text: { en: "He directed Pyaasa, a film about a poet, which the English Wikipedia article on him lists among his works." }
+      text: { en: "He directed Pyaasa, a film about a poet, which the English Wikipedia article on him lists among his works.", bn: "এক কবিকে নিয়ে তাঁর পরিচালিত সিনেমা 'প্যাসা'-র নাম ইংরেজি উইকিপিডিয়ায় তাঁর কাজের তালিকায় আছে।" }
       items:
-        - { kind: "film", text: { en: "He directed Pyaasa (1957), listed in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Guru_Dutt", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He directed Pyaasa (1957), listed in the English Wikipedia article on him.", bn: "তিনি 'প্যাসা' (1957) পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Guru_Dutt", accessed: "2026-11-15" } }
   - id: "hi-k-asif"
     name:
       hi: { text: "के. आसिफ", reading: "kē. āsif", ipa: "keː aːsɪf" }
       en: { text: "K. Asif" }
+      bn: { text: "কে আসিফ", reading: "ke āśiph" }
     born: 1922
     died: 1971
     era: "post-independence"
     bio:
       en: "K. Asif was an Indian film director, producer and writer. He is known for the big film Mughal-e-Azam. He was born in 1922 and died in 1971."
+      bn: "কে আসিফ ছিলেন ভারতীয় চলচ্চিত্র পরিচালক, প্রযোজক আর লেখক। বিরাট মাপের সিনেমা 'মুঘল-এ-আজম'-এর জন্য তাঁর নাম। জন্ম 1922 সালে, মৃত্যু 1971 সালে।"
     legacy:
-      text: { en: "He directed Mughal-e-Azam (1960), a large historical film, which the English Wikipedia article on him names." }
+      text: { en: "He directed Mughal-e-Azam (1960), a large historical film, which the English Wikipedia article on him names.", bn: "তিনি 'মুঘল-এ-আজম' (1960) পরিচালনা করেছেন, একটা বিরাট ঐতিহাসিক সিনেমা, যার নাম ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় আছে।" }
       items:
-        - { kind: "film", text: { en: "He directed Mughal-e-Azam (1960), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/K._Asif", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He directed Mughal-e-Azam (1960), named in the English Wikipedia article on him.", bn: "তিনি 'মুঘল-এ-আজম' (1960) পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/K._Asif", accessed: "2026-11-15" } }
   - id: "hi-kamal-amrohi"
     name:
       hi: { text: "कमाल अमरोही", reading: "kamāl amrōhī", ipa: "kəmaːl əmroːɦiː" }
       en: { text: "Kamal Amrohi" }
+      bn: { text: "কামাল আমরোহী", reading: "kāmāl āmrohi" }
     born: 1918
     died: 1993
     era: "post-independence"
     bio:
       en: "Kamal Amrohi was an Indian film director and screenwriter. He also wrote poetry in Urdu and Hindi. He was born in 1918 and died in 1993."
+      bn: "কামাল আমরোহী ছিলেন ভারতীয় চলচ্চিত্র পরিচালক আর চিত্রনাট্যকার। উর্দু আর হিন্দিতে কবিতাও লিখতেন। জন্ম 1918 সালে, মৃত্যু 1993 সালে।"
     legacy:
-      text: { en: "He directed Pakeezah, a film about a courtesan in Lucknow, which the English Wikipedia article on him names." }
+      text: { en: "He directed Pakeezah, a film about a courtesan in Lucknow, which the English Wikipedia article on him names.", bn: "লখনউয়ের এক তওয়ায়িফকে নিয়ে তাঁর পরিচালিত সিনেমা 'পাকীজা'-র নাম ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় আছে।" }
       items:
-        - { kind: "film", text: { en: "He directed Pakeezah (1972), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Kamal_Amrohi", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He directed Pakeezah (1972), named in the English Wikipedia article on him.", bn: "তিনি 'পাকীজা' (1972) পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Kamal_Amrohi", accessed: "2026-11-15" } }
   - id: "hi-muzaffar-ali"
     name:
       hi: { text: "मुज़फ़्फ़र अली", reading: "muzaffar alī", ipa: "mʊzəffər əliː" }
       en: { text: "Muzaffar Ali" }
+      bn: { text: "মুজফ্ফর আলী", reading: "mujophphor āli" }
     born: 1944
     living: true
     era: "post-independence"
     bio:
       en: "Muzaffar Ali is an Indian filmmaker. He is also a fashion designer and a poet. He was born in 1944."
+      bn: "মুজফ্ফর আলী ভারতীয় চলচ্চিত্রকার। তিনি ফ্যাশন ডিজাইনার আর কবিও। জন্ম 1944 সালে।"
     legacy:
-      text: { en: "He directed Umrao Jaan (1981), a film about a courtesan in Lucknow." }
+      text: { en: "He directed Umrao Jaan (1981), a film about a courtesan in Lucknow.", bn: "তিনি লখনউয়ের এক তওয়ায়িফকে নিয়ে সিনেমা 'উমরাও জান' (1981) পরিচালনা করেছেন।" }
       items:
-        - { kind: "film", text: { en: "He directed Umrao Jaan (1981), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Muzaffar_Ali", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He directed Umrao Jaan (1981), named in the English Wikipedia article on him.", bn: "তিনি 'উমরাও জান' (1981) পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Muzaffar_Ali", accessed: "2026-11-15" } }
   - id: "hi-aditya-chopra"
     name:
       hi: { text: "आदित्य चोपड़ा", reading: "āditya cōpṛā", ipa: "aːd̪ɪt̪jə tʃoːpɽaː" }
       en: { text: "Aditya Chopra" }
+      bn: { text: "আদিত্য চোপড়া", reading: "ādityo copṛā" }
     born: 1971
     living: true
     era: "post-independence"
     bio:
       en: "Aditya Chopra is an Indian film director, producer and studio executive. He works in Hindi cinema. He was born in 1971."
+      bn: "আদিত্য চোপড়া ভারতীয় চলচ্চিত্র পরিচালক, প্রযোজক আর স্টুডিও কর্তা। হিন্দি সিনেমায় কাজ করেন। জন্ম 1971 সালে।"
     legacy:
-      text: { en: "He directed Dilwale Dulhania Le Jayenge (1995), one of the best-known Hindi films." }
+      text: { en: "He directed Dilwale Dulhania Le Jayenge (1995), one of the best-known Hindi films.", bn: "তিনি 'দিলওয়ালে দুলহানিয়া লে যায়েঙ্গে' (1995) পরিচালনা করেছেন, সবচেয়ে নামকরা হিন্দি সিনেমাগুলোর একটা।" }
       items:
-        - { kind: "film", text: { en: "He directed Dilwale Dulhania Le Jayenge (1995), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Aditya_Chopra", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He directed Dilwale Dulhania Le Jayenge (1995), named in the English Wikipedia article on him.", bn: "তিনি 'দিলওয়ালে দুলহানিয়া লে যায়েঙ্গে' (1995) পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Aditya_Chopra", accessed: "2026-11-15" } }
   - id: "hi-rajkumar-hirani"
     name:
       hi: { text: "राजकुमार हिरानी", reading: "rājkumār hirānī", ipa: "raːdʒkʊmaːr ɦɪraːniː" }
       en: { text: "Rajkumar Hirani" }
+      bn: { text: "রাজকুমার হিরানি", reading: "rājkumār hirāni" }
     born: 1962
     living: true
     era: "post-independence"
     bio:
       en: "Rajkumar Hirani is an Indian filmmaker who makes Hindi films. His films mix humour with social issues. He was born in 1962 in Nagpur."
+      bn: "রাজকুমার হিরানি ভারতীয় চলচ্চিত্রকার, হিন্দি সিনেমা বানান। তাঁর সিনেমায় হাসির সঙ্গে সমাজের কথাও থাকে। জন্ম 1962 সালে, নাগপুরে।"
     legacy:
-      text: { en: "He directed 3 Idiots (2009), a film about three engineering students at a college." }
+      text: { en: "He directed 3 Idiots (2009), a film about three engineering students at a college.", bn: "তিনি '3 ইডিয়টস' (2009) পরিচালনা করেছেন, কলেজের তিন ইঞ্জিনিয়ারিং ছাত্রকে নিয়ে সিনেমা।" }
       items:
-        - { kind: "film", text: { en: "He directed 3 Idiots (2009), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Rajkumar_Hirani", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He directed 3 Idiots (2009), named in the English Wikipedia article on him.", bn: "তিনি '3 ইডিয়টস' (2009) পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Rajkumar_Hirani", accessed: "2026-11-15" } }
   - id: "hi-ashutosh-gowariker"
     name:
       hi: { text: "आशुतोष गोवारीकर", reading: "āśutōś gōvārīkar", ipa: "aːʃʊt̪oːʃ ɡoːʋaːriːkər" }
       en: { text: "Ashutosh Gowariker" }
+      bn: { text: "আশুতোষ গোয়ারিকর", reading: "āśutoś goyārikor" }
     born: 1964
     living: true
     era: "post-independence"
     bio:
       en: "Ashutosh Gowariker is an Indian film director, actor and producer. He works in Hindi cinema. He was born in 1964."
+      bn: "আশুতোষ গোয়ারিকর ভারতীয় চলচ্চিত্র পরিচালক, অভিনেতা আর প্রযোজক। হিন্দি সিনেমায় কাজ করেন। জন্ম 1964 সালে।"
     legacy:
-      text: { en: "He directed Lagaan (2001), a film about a village that plays cricket against the British." }
+      text: { en: "He directed Lagaan (2001), a film about a village that plays cricket against the British.", bn: "তিনি 'লগান' (2001) পরিচালনা করেছেন, ব্রিটিশদের বিরুদ্ধে ক্রিকেট খেলা এক গ্রামের সিনেমা।" }
       items:
-        - { kind: "film", text: { en: "He directed Lagaan (2001), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Ashutosh_Gowariker", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He directed Lagaan (2001), named in the English Wikipedia article on him.", bn: "তিনি 'লগান' (2001) পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Ashutosh_Gowariker", accessed: "2026-11-15" } }
   - id: "hi-kundan-shah"
     name:
       hi: { text: "कुंदन शाह", reading: "kundan śāh", ipa: "kʊnd̪ən ʃaːɦ" }
       en: { text: "Kundan Shah" }
+      bn: { text: "কুন্দন শাহ", reading: "kundon śāh" }
     born: 1947
     died: 2017
     era: "post-independence"
     bio:
       en: "Kundan Shah was an Indian film director and writer. He is known for a comedy from 1983. He was born in 1947 and died in 2017."
+      bn: "কুন্দন শাহ ছিলেন ভারতীয় চলচ্চিত্র পরিচালক আর লেখক। 1983 সালের একটা হাসির সিনেমার জন্য তাঁর নাম। জন্ম 1947 সালে, মৃত্যু 2017 সালে।"
     legacy:
-      text: { en: "He directed Jaane Bhi Do Yaaro (1983), a comedy about two photographers who find a crime." }
+      text: { en: "He directed Jaane Bhi Do Yaaro (1983), a comedy about two photographers who find a crime.", bn: "তিনি 'জানে ভি দো ইয়ারো' (1983) পরিচালনা করেছেন, একটা অপরাধ ধরে ফেলা দুই ফটোগ্রাফারের হাসির সিনেমা।" }
       items:
-        - { kind: "film", text: { en: "He directed Jaane Bhi Do Yaaro (1983), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Kundan_Shah", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He directed Jaane Bhi Do Yaaro (1983), named in the English Wikipedia article on him.", bn: "তিনি 'জানে ভি দো ইয়ারো' (1983) পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Kundan_Shah", accessed: "2026-11-15" } }
   - id: "hi-haseena-moin"
     name:
       hi: { text: "हसीना मोईन", reading: "hasīnā mōīn", ipa: "ɦəsiːnaː moːiːn" }
       en: { text: "Haseena Moin" }
+      bn: { text: "হাসিনা মোইন", reading: "hāśinā moin" }
     born: 1941
     died: 2021
     era: "post-independence"
     bio:
       en: "Haseena Moin was a Pakistani writer of plays, radio and television. She was born in 1941 in Kanpur and died in 2021 in Karachi."
+      bn: "হাসিনা মোইন ছিলেন পাকিস্তানের নাট্যকার, রেডিও আর টেলিভিশনের জন্যও লিখতেন। জন্ম 1941 সালে কানপুরে, মৃত্যু 2021 সালে করাচিতে।"
     legacy:
-      text: { en: "She wrote Dhoop Kinare, a television series about doctors in Karachi, shown on PTV." }
+      text: { en: "She wrote Dhoop Kinare, a television series about doctors in Karachi, shown on PTV.", bn: "তিনি করাচির ডাক্তারদের নিয়ে টিভি ধারাবাহিক 'ধূপ কিনারে' লিখেছেন, যা পিটিভিতে দেখানো হয়েছিল।" }
       items:
-        - { kind: "other", text: { en: "She wrote several plays for stage, radio and television, named in the English Wikipedia article on her." }, source: { url: "https://en.wikipedia.org/wiki/Haseena_Moin", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "She wrote several plays for stage, radio and television, named in the English Wikipedia article on her.", bn: "তিনি মঞ্চ, রেডিও আর টেলিভিশনের জন্য অনেক নাটক লিখেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Haseena_Moin", accessed: "2026-11-15" } }
   - id: "hi-shankar-nag"
     name:
       hi: { text: "शंकर नाग", reading: "śaṅkar nāg", ipa: "ʃəŋkər naːɡ" }
       en: { text: "Shankar Nag" }
+      bn: { text: "শঙ্কর নাগ", reading: "śoṅkor nāg" }
     born: 1954
     died: 1990
     era: "post-independence"
     bio:
       en: "Shankar Nag was an Indian actor, writer, director and producer. He worked mainly in Kannada films and television. He was born in 1954 and died in 1990."
+      bn: "শঙ্কর নাগ ছিলেন ভারতীয় অভিনেতা, লেখক, পরিচালক আর প্রযোজক। মূলত কন্নড় সিনেমা আর টেলিভিশনে কাজ করতেন। জন্ম 1954 সালে, মৃত্যু 1990 সালে।"
     legacy:
-      text: { en: "He directed the first three seasons of the television series Malgudi Days, based on R. K. Narayan's stories." }
+      text: { en: "He directed the first three seasons of the television series Malgudi Days, based on R. K. Narayan's stories.", bn: "তিনি আর কে নারায়ণের গল্প নিয়ে টিভি ধারাবাহিক 'মালগুড়ি ডেজ'-এর প্রথম তিনটে সিজন পরিচালনা করেছেন।" }
       items:
-        - { kind: "film", text: { en: "He directed the first three seasons of Malgudi Days, named in the English Wikipedia article on the series." }, source: { url: "https://en.wikipedia.org/wiki/Malgudi_Days_(TV_series)", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He directed the first three seasons of Malgudi Days, named in the English Wikipedia article on the series.", bn: "তিনি 'মালগুড়ি ডেজ'-এর প্রথম তিনটে সিজন পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় ধারাবাহিকটার পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Malgudi_Days_(TV_series)", accessed: "2026-11-15" } }
   - id: "hi-kavitha-lankesh"
     name:
       hi: { text: "कविता लंकेश", reading: "kavitā laṅkēś", ipa: "kəʋɪt̪aː ləŋkeːʃ" }
       en: { text: "Kavitha Lankesh" }
+      bn: { text: "কবিতা লঙ্কেশ", reading: "kobitā loṅkeś" }
     born: 1974
     living: true
     era: "post-independence"
     bio:
       en: "Kavitha Lankesh is an Indian filmmaker, screenwriter and lyricist. She works in Kannada cinema. She was born in 1974 in Bangalore."
+      bn: "কবিতা লঙ্কেশ ভারতীয় চলচ্চিত্রকার, চিত্রনাট্যকার আর গীতিকার। কন্নড় সিনেমায় কাজ করেন। জন্ম 1974 সালে, বেঙ্গালুরুতে।"
     legacy:
-      text: { en: "She directed the fourth season of the television series Malgudi Days." }
+      text: { en: "She directed the fourth season of the television series Malgudi Days.", bn: "তিনি টিভি ধারাবাহিক 'মালগুড়ি ডেজ'-এর চতুর্থ সিজন পরিচালনা করেছেন।" }
       items:
-        - { kind: "film", text: { en: "She directed the fourth season of Malgudi Days, named in the English Wikipedia article on the series." }, source: { url: "https://en.wikipedia.org/wiki/Malgudi_Days_(TV_series)", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "She directed the fourth season of Malgudi Days, named in the English Wikipedia article on the series.", bn: "তিনি 'মালগুড়ি ডেজ'-এর চতুর্থ সিজন পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় ধারাবাহিকটার পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Malgudi_Days_(TV_series)", accessed: "2026-11-15" } }
   - id: "hi-shrilal-shukla"
     name:
       hi: { text: "श्रीलाल शुक्ल", reading: "śrīlāl śukla", ipa: "ʃriːlaːl ʃʊklə" }
       en: { text: "Shrilal Shukla" }
+      bn: { text: "শ্রীলাল শুক্ল", reading: "srilāl śuklo" }
     born: 1925
     died: 2011
     era: "post-independence"
     bio:
       en: "Shrilal Shukla was a Hindi writer and satirist. He worked in the civil service of Uttar Pradesh. He was born in 1925 and died in 2011."
+      bn: "শ্রীলাল শুক্ল ছিলেন হিন্দি লেখক আর ব্যঙ্গকার। উত্তরপ্রদেশের সরকারি প্রশাসনে চাকরি করতেন। জন্ম 1925 সালে, মৃত্যু 2011 সালে।"
     legacy:
-      text: { en: "He wrote Raag Darbari (1968), a satirical novel about village politics." }
+      text: { en: "He wrote Raag Darbari (1968), a satirical novel about village politics.", bn: "তিনি 'রাগ দরবারী' (1968) লিখেছেন, গ্রামের রাজনীতি নিয়ে ব্যঙ্গ উপন্যাস।" }
       items:
-        - { kind: "other", text: { en: "He wrote the novel Raag Darbari (1968), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Shrilal_Shukla", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He wrote the novel Raag Darbari (1968), named in the English Wikipedia article on him.", bn: "তিনি 'রাগ দরবারী' (1968) উপন্যাস লিখেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Shrilal_Shukla", accessed: "2026-11-15" } }
   - id: "hi-dharamvir-bharati"
     name:
       hi: { text: "धर्मवीर भारती", reading: "dharmvīr bhāratī", ipa: "d̪ʱərmʋiːr bʱaːrət̪iː" }
       en: { text: "Dharamvir Bharati" }
+      bn: { text: "ধর্মবীর ভারতী", reading: "dhormobir bhārti" }
     born: 1926
     died: 1997
     era: "post-independence"
     bio:
       en: "Dharamvir Bharati was a Hindi poet, writer and playwright. He edited the Hindi weekly Dharmayug. He was born in 1926 and died in 1997."
+      bn: "ধর্মবীর ভারতী ছিলেন হিন্দি কবি, লেখক আর নাট্যকার। হিন্দি সাপ্তাহিক 'ধর্মযুগ'-এর সম্পাদক ছিলেন। জন্ম 1926 সালে, মৃত্যু 1997 সালে।"
     legacy:
-      text: { en: "He wrote the novel Gunahon Ka Devta (1949), a love story set in Allahabad." }
+      text: { en: "He wrote the novel Gunahon Ka Devta (1949), a love story set in Allahabad.", bn: "তিনি 'গুনাহোঁ কা দেবতা' (1949) উপন্যাস লিখেছেন, এলাহাবাদের এক প্রেমের গল্প।" }
       items:
-        - { kind: "other", text: { en: "He wrote the novel Gunahon Ka Devta (1949), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Dharamvir_Bharati", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He wrote the novel Gunahon Ka Devta (1949), named in the English Wikipedia article on him.", bn: "তিনি 'গুনাহোঁ কা দেবতা' (1949) উপন্যাস লিখেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Dharamvir_Bharati", accessed: "2026-11-15" } }
   - id: "hi-qurratulain-hyder"
     name:
       hi: { text: "कुर्रतुल-ऐन-हैदर", reading: "kurratul-ain-haidar", ipa: "kʊrrət̪ʊlɛːnɦɛːd̪ər" }
       en: { text: "Qurratulain Hyder" }
+      bn: { text: "কুররাতুলাইন হায়দার", reading: "kurrātulāin hāydār" }
     born: { year: 1927, circa: true }
     died: 2007
     era: "adhunik-kal"
     bio:
       en: "Qurratulain Hyder was an Urdu writer, novelist and short story writer. She is best known for the novel Aag Ka Darya. She was born in 1927 and died in 2007."
+      bn: "কুররাতুলাইন হায়দার ছিলেন উর্দু লেখক, ঔপন্যাসিক আর গল্পকার। 'আগ কা দরিয়া' উপন্যাসের জন্যই তাঁর সবচেয়ে বেশি নাম। জন্ম 1927 সালে, মৃত্যু 2007 সালে।"
     legacy:
-      text: { en: "She wrote the novel Aag Ka Darya (1959), which covers more than two thousand years of Indian history." }
+      text: { en: "She wrote the novel Aag Ka Darya (1959), which covers more than two thousand years of Indian history.", bn: "তিনি 'আগ কা দরিয়া' (1959) উপন্যাস লিখেছেন, যাতে ভারতের দু হাজার বছরেরও বেশি ইতিহাস আছে।" }
       items:
-        - { kind: "other", text: { en: "She wrote the novel Aag Ka Darya (1959), named in the English Wikipedia article on her." }, source: { url: "https://en.wikipedia.org/wiki/Qurratulain_Hyder", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "She wrote the novel Aag Ka Darya (1959), named in the English Wikipedia article on her.", bn: "তিনি 'আগ কা দরিয়া' (1959) উপন্যাস লিখেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Qurratulain_Hyder", accessed: "2026-11-15" } }
   - id: "hi-harivansh-rai-bachchan"
     name:
       hi: { text: "हरिवंशराय बच्चन", reading: "harivaṁśrāy baccan", ipa: "ɦərɪʋə̃ʃraːj bətʃtʃən" }
       en: { text: "Harivansh Rai Bachchan" }
+      bn: { text: "হরিবংশ রাই বচ্চন", reading: "horiboṅśo rāi boccon" }
     born: 1907
     died: 2003
     era: "adhunik-kal"
     bio:
       en: "Harivansh Rai Bachchan was a Hindi poet. He was part of the Nayi Kavita movement of Hindi poetry. He was born in 1907 and died in 2003."
+      bn: "হরিবংশ রাই বচ্চন ছিলেন হিন্দি কবি। হিন্দি কবিতার 'নয়ী কবিতা' আন্দোলনের একজন। জন্ম 1907 সালে, মৃত্যু 2003 সালে।"
     legacy:
-      text: { en: "He wrote Madhushala (1935), a long poem of quatrains about a tavern." }
+      text: { en: "He wrote Madhushala (1935), a long poem of quatrains about a tavern.", bn: "তিনি 'মধুশালা' (1935) লিখেছেন, পানশালা নিয়ে চার লাইনের স্তবকের লম্বা কবিতা।" }
       items:
-        - { kind: "other", text: { en: "He wrote the poem Madhushala (1935), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Harivansh_Rai_Bachchan", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He wrote the poem Madhushala (1935), named in the English Wikipedia article on him.", bn: "তিনি 'মধুশালা' (1935) কবিতা লিখেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Harivansh_Rai_Bachchan", accessed: "2026-11-15" } }
   - id: "hi-madan-mohan"
     name:
       hi: { text: "मदन मोहन", reading: "madan mōhan", ipa: "məd̪ən moːɦən" }
       en: { text: "Madan Mohan" }
+      bn: { text: "মদন মোহন", reading: "modon mohon" }
     born: 1924
     died: 1975
     era: "post-independence"
     bio:
       en: "Madan Mohan was an Indian music director for Hindi films. He is known for his ghazals. He was born in 1924 and died in 1975."
+      bn: "মদন মোহন ছিলেন হিন্দি সিনেমার সংগীত পরিচালক। গজলের জন্য তাঁর নাম। জন্ম 1924 সালে, মৃত্যু 1975 সালে।"
     legacy:
-      text: { en: "He composed the music for the song Lag Jaa Gale in the film Woh Kaun Thi? (1964)." }
+      text: { en: "He composed the music for the song Lag Jaa Gale in the film Woh Kaun Thi? (1964).", bn: "'ওহ কৌন থি?' (1964) সিনেমার 'লগ যা গলে' গানের সুর তাঁর।" }
       items:
-        - { kind: "music", text: { en: "He is remembered for his ghazals, named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Madan_Mohan_(composer)", accessed: "2026-11-15" } }
+        - { kind: "music", text: { en: "He is remembered for his ghazals, named in the English Wikipedia article on him.", bn: "লোকে তাঁকে গজলের জন্য মনে রেখেছে, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় সে কথা আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Madan_Mohan_(composer)", accessed: "2026-11-15" } }
   - id: "hi-raja-mehdi-ali-khan"
     name:
       hi: { text: "राजा मेहदी अली ख़ान", reading: "rājā mēhdī alī khān", ipa: "raːdʒaː meːɦd̪iː əliː xaːn" }
       en: { text: "Raja Mehdi Ali Khan" }
+      bn: { text: "রাজা মেহদি আলী খান", reading: "rājā mehdi āli khān" }
     born: 1915
     died: 1966
     era: "post-independence"
     bio:
       en: "Raja Mehdi Ali Khan was an Indian poet and lyricist. He wrote songs for Hindi films from 1946 to 1966. He was born in 1915 and died in 1966."
+      bn: "রাজা মেহদি আলী খান ছিলেন ভারতীয় কবি আর গীতিকার। 1946 থেকে 1966 পর্যন্ত হিন্দি সিনেমার গান লিখেছেন। জন্ম 1915 সালে, মৃত্যু 1966 সালে।"
     legacy:
-      text: { en: "He wrote the lyrics of many popular songs, including those of Woh Kaun Thi? (1964)." }
+      text: { en: "He wrote the lyrics of many popular songs, including those of Woh Kaun Thi? (1964).", bn: "অনেক জনপ্রিয় গানের কথা তাঁর লেখা, 'ওহ কৌন থি?' (1964)-র গানও।" }
       items:
-        - { kind: "music", text: { en: "He wrote the songs of Woh Kaun Thi? (1964), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Raja_Mehdi_Ali_Khan", accessed: "2026-11-15" } }
+        - { kind: "music", text: { en: "He wrote the songs of Woh Kaun Thi? (1964), named in the English Wikipedia article on him.", bn: "তিনি 'ওহ কৌন থি?' (1964)-র গান লিখেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Raja_Mehdi_Ali_Khan", accessed: "2026-11-15" } }
   - id: "hi-lata-mangeshkar"
     name:
       hi: { text: "लता मंगेशकर", reading: "latā maṅgēśkar", ipa: "lət̪aː məŋɡeːʃkər" }
       en: { text: "Lata Mangeshkar" }
+      bn: { text: "লতা মঙ্গেশকর", reading: "lotā moṅgeśkor" }
     born: 1929
     died: 2022
     era: "post-independence"
     bio:
       en: "Lata Mangeshkar was an Indian playback singer. Many people call her one of the greatest singers of the subcontinent. She was born in 1929 and died in 2022."
+      bn: "লতা মঙ্গেশকর ছিলেন ভারতীয় নেপথ্য গায়িকা। অনেকেই তাঁকে উপমহাদেশের সেরা গায়িকাদের একজন বলেন। জন্ম 1929 সালে, মৃত্যু 2022 সালে।"
     legacy:
-      text: { en: "She sang the song Lag Jaa Gale in the film Woh Kaun Thi? (1964)." }
+      text: { en: "She sang the song Lag Jaa Gale in the film Woh Kaun Thi? (1964).", bn: "তিনি 'ওহ কৌন থি?' (1964) সিনেমার 'লগ যা গলে' গানটা গেয়েছেন।" }
       items:
-        - { kind: "music", text: { en: "She was a playback singer for many Hindi films, named in the English Wikipedia article on her." }, source: { url: "https://en.wikipedia.org/wiki/Lata_Mangeshkar", accessed: "2026-11-15" } }
+        - { kind: "music", text: { en: "She was a playback singer for many Hindi films, named in the English Wikipedia article on her.", bn: "তিনি অনেক হিন্দি সিনেমায় গান গেয়েছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় সে কথা আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Lata_Mangeshkar", accessed: "2026-11-15" } }
   - id: "hi-faiz-ahmad-faiz"
     name:
       hi: { text: "फ़ैज़ अहमद फ़ैज़", reading: "faiz ahmad faiz", ipa: "fɛːz əɦməd̪ fɛːz" }
       en: { text: "Faiz Ahmad Faiz" }
+      bn: { text: "ফয়েজ আহমদ ফয়েজ", reading: "phoyej āhmod phoyej" }
     born: 1911
     died: 1984
     era: "adhunik-kal"
     bio:
       en: "Faiz Ahmad Faiz was a poet who wrote in Urdu and Punjabi. He also worked as a journalist and in broadcasting. He was born in 1911 and died in 1984."
+      bn: "ফয়েজ আহমদ ফয়েজ ছিলেন উর্দু আর পাঞ্জাবি ভাষার কবি। সাংবাদিকতা আর বেতারেও কাজ করেছেন। জন্ম 1911 সালে, মৃত্যু 1984 সালে।"
     legacy:
-      text: { en: "He wrote the poem Hum Dekhenge (1979), which became a song of resistance." }
+      text: { en: "He wrote the poem Hum Dekhenge (1979), which became a song of resistance.", bn: "তিনি 'হম দেখেঙ্গে' (1979) কবিতা লিখেছেন, যা পরে প্রতিবাদের গান হয়ে ওঠে।" }
       items:
-        - { kind: "other", text: { en: "He wrote the poem Hum Dekhenge (1979), named in the English Wikipedia article on the poem." }, source: { url: "https://en.wikipedia.org/wiki/Hum_Dekhenge", accessed: "2026-11-15" } }
+        - { kind: "other", text: { en: "He wrote the poem Hum Dekhenge (1979), named in the English Wikipedia article on the poem.", bn: "তিনি 'হম দেখেঙ্গে' (1979) কবিতা লিখেছেন, ইংরেজি উইকিপিডিয়ায় কবিতাটার পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Hum_Dekhenge", accessed: "2026-11-15" } }
   - id: "hi-iqbal-bano"
     name:
       hi: { text: "इक़बाल बानो", reading: "iqbāl bānō", ipa: "ɪqbaːl baːnoː" }
       en: { text: "Iqbal Bano" }
+      bn: { text: "ইকবাল বানো", reading: "ikbāl bāno" }
     born: 1928
     died: 2009
     era: "post-independence"
     bio:
       en: "Iqbal Bano was a Pakistani singer, known for her ghazals and thumris. She was born in 1928 and died in 2009."
+      bn: "ইকবাল বানো ছিলেন পাকিস্তানের গায়িকা, গজল আর ঠুমরির জন্য তাঁর নাম। জন্ম 1928 সালে, মৃত্যু 2009 সালে।"
     legacy:
-      text: { en: "She sang the poem Hum Dekhenge at the Alhamra Arts Council in 1986." }
+      text: { en: "She sang the poem Hum Dekhenge at the Alhamra Arts Council in 1986.", bn: "তিনি 1986 সালে আলহামরা আর্টস কাউন্সিলে 'হম দেখেঙ্গে' গেয়েছিলেন।" }
       items:
-        - { kind: "music", text: { en: "She performed Hum Dekhenge in 1986, named in the English Wikipedia article on the poem." }, source: { url: "https://en.wikipedia.org/wiki/Hum_Dekhenge", accessed: "2026-11-15" } }
+        - { kind: "music", text: { en: "She performed Hum Dekhenge in 1986, named in the English Wikipedia article on the poem.", bn: "তিনি 1986 সালে 'হম দেখেঙ্গে' গেয়েছিলেন, ইংরেজি উইকিপিডিয়ায় কবিতাটার পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Hum_Dekhenge", accessed: "2026-11-15" } }
   - id: "hi-mehboob-khan"
     name:
       hi: { text: "महबूब ख़ान", reading: "mahbūb khān", ipa: "məɦbuːb xaːn" }
       en: { text: "Mehboob Khan" }
+      bn: { text: "মেহবুব খান", reading: "mehbub khān" }
     born: 1907
     died: 1964
     era: "post-independence"
     bio:
       en: "Mehboob Khan was an Indian film director and producer. He is best known for Mother India. He was born in 1907 and died in 1964."
+      bn: "মেহবুব খান ছিলেন ভারতীয় চলচ্চিত্র পরিচালক আর প্রযোজক। 'মাদার ইন্ডিয়া'-র জন্যই তাঁর সবচেয়ে বেশি নাম। জন্ম 1907 সালে, মৃত্যু 1964 সালে।"
     legacy:
-      text: { en: "He directed Mother India (1957), a social epic about a village woman." }
+      text: { en: "He directed Mother India (1957), a social epic about a village woman.", bn: "তিনি 'মাদার ইন্ডিয়া' (1957) পরিচালনা করেছেন, গ্রামের এক মাকে নিয়ে বড় মাপের সামাজিক সিনেমা।" }
       items:
-        - { kind: "film", text: { en: "He directed Mother India (1957), named in the English Wikipedia article on him." }, source: { url: "https://en.wikipedia.org/wiki/Mehboob_Khan", accessed: "2026-11-15" } }
+        - { kind: "film", text: { en: "He directed Mother India (1957), named in the English Wikipedia article on him.", bn: "তিনি 'মাদার ইন্ডিয়া' (1957) পরিচালনা করেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Mehboob_Khan", accessed: "2026-11-15" } }
   - id: "hi-momin-khan-momin"
     name:
       hi: { text: "मोमिन ख़ाँ मोमिन", reading: "mōmin k͟hām̐ mōmin", ipa: "moːmɪn xãː moːmɪn" }
       en: { text: "Momin Khan Momin" }
+      bn: { text: "মোমিন খান মোমিন", reading: "momin khān momin" }
     born: { year: 1800, circa: true }
     died: 1852
     era: "mughal"
     bio:
       en: "Momin Khan Momin was an Urdu poet from Delhi, known for his ghazals. The English Wikipedia page gives his years as 1800 to 1852; the Hindi Wikipedia page gives 1801 and 1852."
+      bn: "মোমিন খান মোমিন ছিলেন দিল্লির উর্দু কবি, গজলের জন্য তাঁর নাম। ইংরেজি উইকিপিডিয়ায় তাঁর সাল 1800 থেকে 1852, হিন্দি উইকিপিডিয়ায় 1801 আর 1852।"
     legacy:
-      text: { en: "A couplet of his, about being close to the beloved, is quoted on the English Wikipedia page about him." }
+      text: { en: "A couplet of his, about being close to the beloved, is quoted on the English Wikipedia page about him.", bn: "প্রিয়জনকে কাছে পাওয়া নিয়ে তাঁর একটা শের ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Tum mere paas hote ho goya is quoted on the English Wikipedia page about him, with its English translation." }, source: { url: "https://en.wikipedia.org/wiki/Momin_Khan_Momin", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His couplet Tum mere paas hote ho goya is quoted on the English Wikipedia page about him, with its English translation.", bn: "তাঁর শের 'তুম মেরে পাস হোতে হো গোয়া' ইংরেজি অনুবাদ সমেত ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Momin_Khan_Momin", accessed: "2026-11-17" } }
   - id: "hi-daagh-dehlvi"
     name:
       hi: { text: "नवाब मिर्ज़ा खान दाग़", reading: "navāb mirzā k͟hān dāġ", ipa: "nəʋaːb mɪrzaː kʰaːn d̪aːɣ" }
       en: { text: "Daagh Dehlvi" }
+      bn: { text: "দাগ দেহলভী", reading: "dāg deholbhi" }
     born: 1831
     died: 1905
     era: "adhunik-kal"
     bio:
       en: "Daagh Dehlvi was an Urdu poet from Delhi. He became the court poet of the Nizam of Hyderabad. The English and Hindi Wikipedia pages both give his years as 1831 to 1905."
+      bn: "দাগ দেহলভী ছিলেন দিল্লির উর্দু কবি। পরে হায়দরাবাদের নিজামের সভাকবি হন। ইংরেজি আর হিন্দি উইকিপিডিয়া দুটোতেই তাঁর সাল 1831 থেকে 1905।"
     legacy:
-      text: { en: "A couplet of his on the Urdu language is quoted on the English Wikipedia page about him." }
+      text: { en: "A couplet of his on the Urdu language is quoted on the English Wikipedia page about him.", bn: "উর্দু ভাষা নিয়ে তাঁর একটা শের ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet Urdu hai jiska naam, on the fame of the Urdu language, is quoted on the English Wikipedia page about him, with its English translation." }, source: { url: "https://en.wikipedia.org/wiki/Daagh_Dehlvi", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His couplet Urdu hai jiska naam, on the fame of the Urdu language, is quoted on the English Wikipedia page about him, with its English translation.", bn: "তাঁর শের 'উর্দু হ্যায় জিসকা নাম', উর্দু ভাষার খ্যাতি নিয়ে, ইংরেজি অনুবাদ সমেত ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Daagh_Dehlvi", accessed: "2026-11-17" } }
   - id: "hi-hasrat-mohani"
     name:
       hi: { text: "हसरत मोहानी", reading: "hasrat mōhānī", ipa: "ɦəsrət̪ moːɦaːniː" }
       en: { text: "Hasrat Mohani" }
+      bn: { text: "হসরত মোহানী", reading: "hośrot mohāni" }
     born: 1875
     died: 1951
     era: "adhunik-kal"
     bio:
       en: "Hasrat Mohani was an Urdu poet and a freedom fighter from the town of Mohan. The English and Hindi Wikipedia pages both give his years as 1875 to 1951."
+      bn: "হসরত মোহানী ছিলেন মোহান শহরের উর্দু কবি আর স্বাধীনতা সংগ্রামী। ইংরেজি আর হিন্দি উইকিপিডিয়া দুটোতেই তাঁর সাল 1875 থেকে 1951।"
     legacy:
-      text: { en: "He wrote ghazals and is remembered as a poet and a freedom fighter, according to the English Wikipedia page about him." }
+      text: { en: "He wrote ghazals and is remembered as a poet and a freedom fighter, according to the English Wikipedia page about him.", bn: "তিনি গজল লিখতেন; ইংরেজি উইকিপিডিয়ায় তাঁর পাতা অনুযায়ী লোকে তাঁকে কবি আর স্বাধীনতা সংগ্রামী হিসেবে মনে রেখেছে।" }
       items:
-        - { kind: "saying", text: { en: "He is remembered as a ghazal poet and a politician, according to the English Wikipedia page about him." }, source: { url: "https://en.wikipedia.org/wiki/Hasrat_Mohani", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "He is remembered as a ghazal poet and a politician, according to the English Wikipedia page about him.", bn: "ইংরেজি উইকিপিডিয়ায় তাঁর পাতা অনুযায়ী লোকে তাঁকে গজলের কবি আর রাজনীতিক হিসেবে মনে রেখেছে।" }, source: { url: "https://en.wikipedia.org/wiki/Hasrat_Mohani", accessed: "2026-11-17" } }
   - id: "hi-brij-narayan-chakbast"
     name:
       hi: { text: "बृज नारायण चकबस्त", reading: "brij nārāyaṇ cakbast", ipa: "brɪdʒ naːraːjəɳ tʃəkbəst̪" }
       en: { text: "Brij Narayan Chakbast" }
+      bn: { text: "ব্রিজ নারায়ণ চকবস্ত", reading: "brij nārāyon cokbosto" }
     born: 1882
     died: 1926
     era: "adhunik-kal"
     bio:
       en: "Brij Narayan Chakbast was an Urdu poet born in Faizabad, in a Kashmiri Pandit family. The English and Hindi Wikipedia pages both give his years as 1882 to 1926."
+      bn: "ব্রিজ নারায়ণ চকবস্ত ছিলেন উর্দু কবি, জন্ম ফৈজাবাদে এক কাশ্মীরি পণ্ডিত পরিবারে। ইংরেজি আর হিন্দি উইকিপিডিয়া দুটোতেই তাঁর সাল 1882 থেকে 1926।"
     legacy:
-      text: { en: "He wrote Urdu poetry, according to the English Wikipedia page about him." }
+      text: { en: "He wrote Urdu poetry, according to the English Wikipedia page about him.", bn: "ইংরেজি উইকিপিডিয়ায় তাঁর পাতা অনুযায়ী তিনি উর্দু কবিতা লিখতেন।" }
       items:
-        - { kind: "saying", text: { en: "The English Wikipedia page about him calls him an Indian Urdu poet, with the years 1882 to 1926." }, source: { url: "https://en.wikipedia.org/wiki/Brij_Narayan_Chakbast", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "The English Wikipedia page about him calls him an Indian Urdu poet, with the years 1882 to 1926.", bn: "ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় তাঁকে ভারতীয় উর্দু কবি বলা হয়েছে, সাল 1882 থেকে 1926।" }, source: { url: "https://en.wikipedia.org/wiki/Brij_Narayan_Chakbast", accessed: "2026-11-17" } }
   - id: "hi-mushafi"
     name:
       hi: { text: "ग़ुलाम हमदानी मुसहफ़ी", reading: "ġulām hamdānī mushfī", ipa: "ɣʊlaːm ɦəmd̪aːniː mʊsɦfiː" }
       en: { text: "Mushafi" }
+      bn: { text: "মুসহফী", reading: "muśohphi" }
     born: { year: 1751, circa: true }
     died: { year: 1844, circa: true }
     era: "mughal"
     bio:
       en: "Mushafi was an Urdu poet of Delhi in the Mughal period, and a rival of the poet Insha. The English Wikipedia page gives his years as 1751 to 1844, while Wikidata gives 1748 to 1824, so both years are written as circa."
+      bn: "মুসহফী ছিলেন মুঘল আমলের দিল্লির উর্দু কবি, কবি ইনশার প্রতিদ্বন্দ্বী। ইংরেজি উইকিপিডিয়ায় তাঁর সাল 1751 থেকে 1844, উইকিডেটায় 1748 থেকে 1824, তাই দুটো সালই আনুমানিক লেখা হয়েছে।"
     legacy:
-      text: { en: "The Hindi Wikipedia page about him names him as a major Urdu poet of his time, and a rival of Insha." }
+      text: { en: "The Hindi Wikipedia page about him names him as a major Urdu poet of his time, and a rival of Insha.", bn: "হিন্দি উইকিপিডিয়ায় তাঁর পাতায় তাঁকে নিজের সময়ের বড় উর্দু কবি আর ইনশার প্রতিদ্বন্দ্বী বলা হয়েছে।" }
       items:
-        - { kind: "saying", text: { en: "He is named on the Hindi Wikipedia page about him as a major Urdu poet of his time." }, source: { url: "https://hi.wikipedia.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%AE_%E0%A4%B9%E0%A4%AE%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A5%80_%E0%A4%AE%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%AB%E0%A4%BC%E0%A5%80", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "He is named on the Hindi Wikipedia page about him as a major Urdu poet of his time.", bn: "হিন্দি উইকিপিডিয়ায় তাঁর পাতায় তাঁকে নিজের সময়ের বড় উর্দু কবি বলা হয়েছে।" }, source: { url: "https://hi.wikipedia.org/wiki/%E0%A4%97%E0%A5%81%E0%A4%B2%E0%A4%BE%E0%A4%AE_%E0%A4%B9%E0%A4%AE%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A5%80_%E0%A4%AE%E0%A5%81%E0%A4%B8%E0%A4%B9%E0%A4%AB%E0%A4%BC%E0%A5%80", accessed: "2026-11-17" } }
   - id: "hi-mir-dard"
     name:
       hi: { text: "ख़्वाजा मीर दर्द", reading: "k͟hvājā mīr dard", ipa: "xʋaːdʒaː miːr d̪ərd̪" }
       en: { text: "Mir Dard" }
+      bn: { text: "মীর দর্দ", reading: "mir dordo" }
     born: 1720
     died: 1785
     era: "mughal"
     bio:
       en: "Mir Dard was an Urdu poet from Delhi, who wrote Sufi poetry. The English and Hindi Wikipedia pages both give his years as 1720 to 1785."
+      bn: "মীর দর্দ ছিলেন দিল্লির উর্দু কবি, সুফি কবিতা লিখতেন। ইংরেজি আর হিন্দি উইকিপিডিয়া দুটোতেই তাঁর সাল 1720 থেকে 1785।"
     legacy:
-      text: { en: "The English Wikipedia page about him lists him among the Sufi poets, and gives his birthplace as Delhi." }
+      text: { en: "The English Wikipedia page about him lists him among the Sufi poets, and gives his birthplace as Delhi.", bn: "ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় তাঁকে সুফি কবিদের মধ্যে ধরা হয়েছে, আর জন্মস্থান দিল্লি দেওয়া আছে।" }
       items:
-        - { kind: "saying", text: { en: "The English Wikipedia page about him is in the category of Sufi poets." }, source: { url: "https://en.wikipedia.org/wiki/Khwaja_Mir_Dard", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "The English Wikipedia page about him is in the category of Sufi poets.", bn: "ইংরেজি উইকিপিডিয়ায় তাঁর পাতাটা সুফি কবিদের শ্রেণিতে আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Khwaja_Mir_Dard", accessed: "2026-11-17" } }
   - id: "hi-surdas"
     name:
       hi: { text: "सूरदास", reading: "sūrdās", ipa: "suːrd̪aːs" }
       en: { text: "Surdas" }
+      bn: { text: "সুরদাস", reading: "śurdāś" }
     born: { year: 1483, circa: true }
     died: 1563
     era: "bhakti"
     bio:
       en: "Surdas was a blind poet who wrote devotional songs in praise of Krishna, in the Braj language. The English Wikipedia page gives his birth as about 1483, and Wikidata gives 1479; his death is 1563 on both."
+      bn: "সুরদাস ছিলেন দৃষ্টিহীন কবি, ব্রজ ভাষায় কৃষ্ণের ভক্তিগীতি লিখতেন। ইংরেজি উইকিপিডিয়ায় তাঁর জন্ম আনুমানিক 1483, উইকিডেটায় 1479; মৃত্যু দুটোতেই 1563।"
     legacy:
-      text: { en: "A pad of his, on the gopis' reply to Uddhav, is printed on Hindi Wikisource." }
+      text: { en: "A pad of his, on the gopis' reply to Uddhav, is printed on Hindi Wikisource.", bn: "উদ্ধবকে গোপীদের উত্তর নিয়ে তাঁর একটা পদ হিন্দি উইকিসংকলনে ছাপা আছে।" }
       items:
-        - { kind: "saying", text: { en: "His pad 219 in the Bhramar-Geet Sar, in which the gopis of Braj answer Uddhav, is printed on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%AD%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%B0%E0%A4%97%E0%A5%80%E0%A4%A4-%E0%A4%B8%E0%A4%BE%E0%A4%B0", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His pad 219 in the Bhramar-Geet Sar, in which the gopis of Braj answer Uddhav, is printed on Hindi Wikisource.", bn: "ভ্রমরগীত সারে তাঁর 219 নম্বর পদ, যাতে ব্রজের গোপীরা উদ্ধবকে উত্তর দেন, হিন্দি উইকিসংকলনে ছাপা আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%AD%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%B0%E0%A4%97%E0%A5%80%E0%A4%A4-%E0%A4%B8%E0%A4%BE%E0%A4%B0", accessed: "2026-11-17" } }
   - id: "hi-jayasi"
     name:
       hi: { text: "मलिक मुहम्मद जायसी", reading: "malik muhammad jāysī", ipa: "məlɪk mʊɦəmməd̪ dʒaːjsiː" }
       en: { text: "Malik Muhammad Jayasi" }
+      bn: { text: "মালিক মুহম্মদ জায়সী", reading: "mālik muhommod jāyśi" }
     born: 1477
     died: 1542
     era: "bhakti"
     bio:
       en: "Malik Muhammad Jayasi was a Sufi poet, best known for his epic Padmavat (1540). The English Wikipedia page and Wikidata both give his years as 1477 and 1542."
+      bn: "মালিক মুহম্মদ জায়সী ছিলেন সুফি কবি, মহাকাব্য 'পদ্মাবত' (1540)-এর জন্যই তাঁর সবচেয়ে বেশি নাম। ইংরেজি উইকিপিডিয়া আর উইকিডেটা দুটোতেই তাঁর সাল 1477 আর 1542।"
     legacy:
-      text: { en: "A passage on spring from his Padmavat is printed on Hindi Wikisource." }
+      text: { en: "A passage on spring from his Padmavat is printed on Hindi Wikisource.", bn: "তাঁর পদ্মাবতের বসন্ত নিয়ে একটা অংশ হিন্দি উইকিসংকলনে ছাপা আছে।" }
       items:
-        - { kind: "saying", text: { en: "His two lines on the joy of the new season, in the Vasant Khand of Padmavat, are printed in the Jayasi Granthavali on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%9C%E0%A4%BE%E0%A4%AF%E0%A4%B8%E0%A5%80%20%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%82%E0%A4%A5%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80/%E0%A4%AA%E0%A4%A6%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%A4/%E0%A5%A8%E0%A5%A6.%20%E0%A4%B5%E0%A4%B8%E0%A4%82%E0%A4%A4%20%E0%A4%96%E0%A4%82%E0%A4%A1", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His two lines on the joy of the new season, in the Vasant Khand of Padmavat, are printed in the Jayasi Granthavali on Hindi Wikisource.", bn: "পদ্মাবতের বসন্ত খণ্ডে নতুন ঋতুর আনন্দ নিয়ে তাঁর দুটো লাইন হিন্দি উইকিসংকলনের জায়সী গ্রন্থাবলীতে ছাপা আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%9C%E0%A4%BE%E0%A4%AF%E0%A4%B8%E0%A5%80%20%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A4%82%E0%A4%A5%E0%A4%BE%E0%A4%B5%E0%A4%B2%E0%A5%80/%E0%A4%AA%E0%A4%A6%E0%A4%AE%E0%A4%BE%E0%A4%B5%E0%A4%A4/%E0%A5%A8%E0%A5%A6.%20%E0%A4%B5%E0%A4%B8%E0%A4%82%E0%A4%A4%20%E0%A4%96%E0%A4%82%E0%A4%A1", accessed: "2026-11-17" } }
   - id: "hi-mirabai"
     name:
       hi: { text: "मीराबाई", reading: "mīrābāī", ipa: "miːraːbaːiː" }
       en: { text: "Mirabai" }
+      bn: { text: "মীরাবাঈ", reading: "mirābāi" }
     born: { year: 1499, circa: true }
     died: { year: 1546, circa: true }
     era: "bhakti"
     bio:
       en: "Mirabai was a Hindu mystic poet and devotee of Krishna, known for her pads. The English Wikipedia page gives her years as 1499 and 1546; Wikidata differs by a year or more, so the years are circa."
+      bn: "মীরাবাঈ ছিলেন হিন্দু ভক্ত কবি, কৃষ্ণের ভক্ত, নিজের পদের জন্য তাঁর নাম। ইংরেজি উইকিপিডিয়ায় তাঁর সাল 1499 আর 1546; উইকিডেটায় এক বছর বা তার বেশি তফাত, তাই সালগুলো আনুমানিক।"
     legacy:
-      text: { en: "Her opening pad, on Giridhar Gopal as her only beloved, is quoted on Hindi Wikisource." }
+      text: { en: "Her opening pad, on Giridhar Gopal as her only beloved, is quoted on Hindi Wikisource.", bn: "গিরিধর গোপালই তাঁর একমাত্র প্রিয়, এই নিয়ে তাঁর প্রথম পদ হিন্দি উইকিসংকলনে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "Her pad Mere to Giridhar Gopal, on Krishna as her only beloved, is quoted in the history of Hindi literature on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%20%E0%A4%95%E0%A4%BE%20%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8/%E0%A5%A8/%E0%A5%A9%20%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80%20%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%20%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A4%95%E0%A4%BE%E0%A4%B2/%E0%A4%AE%E0%A5%80%E0%A4%B0%E0%A4%BE", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "Her pad Mere to Giridhar Gopal, on Krishna as her only beloved, is quoted in the history of Hindi literature on Hindi Wikisource.", bn: "তাঁর পদ 'মেরে তো গিরিধর গোপাল', একমাত্র প্রিয় কৃষ্ণকে নিয়ে, হিন্দি উইকিসংকলনের হিন্দি সাহিত্যের ইতিহাসে উদ্ধৃত আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE%20%E0%A4%94%E0%A4%B0%20%E0%A4%89%E0%A4%B8%E0%A4%95%E0%A5%87%20%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%20%E0%A4%95%E0%A4%BE%20%E0%A4%B5%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B8/%E0%A5%A8/%E0%A5%A9%20%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80%20%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%20%E0%A4%95%E0%A4%BE%20%E0%A4%AE%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%BF%E0%A4%95%E0%A4%95%E0%A4%BE%E0%A4%B2/%E0%A4%AE%E0%A5%80%E0%A4%B0%E0%A4%BE", accessed: "2026-11-17" } }
   - id: "hi-dadu-dayal"
     name:
       hi: { text: "दादू दयाल", reading: "dādū dayāl", ipa: "d̪aːd̪uː d̪əjaːl" }
       en: { text: "Dadu Dayal" }
+      bn: { text: "দাদূ দয়াল", reading: "dādu doyāl" }
     born: 1544
     died: 1603
     era: "bhakti"
     bio:
       en: "Dadu Dayal was a poet-saint who founded a path called the Dadu Panth. The English Wikipedia page and Wikidata both give his years as 1544 and 1603."
+      bn: "দাদূ দয়াল ছিলেন কবি আর সন্ত, দাদূপন্থ নামে একটা পথের প্রতিষ্ঠাতা। ইংরেজি উইকিপিডিয়া আর উইকিডেটা দুটোতেই তাঁর সাল 1544 আর 1603।"
     legacy:
-      text: { en: "A couplet of his on God being near, quoted in the history of Hindi literature on Hindi Wikisource." }
+      text: { en: "A couplet of his on God being near, quoted in the history of Hindi literature on Hindi Wikisource.", bn: "ঈশ্বর কাছেই আছেন, এই নিয়ে তাঁর একটা দোহা হিন্দি উইকিসংকলনের হিন্দি সাহিত্যের ইতিহাসে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His couplet that God pervades every pore is quoted in the Gyanashrayi chapter of the history of Hindi literature on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%20%E0%A4%95%E0%A4%BE%20%E0%A4%87%E0%A4%A4%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B8/%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B2/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A5%A8%20%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A5%81%E0%A4%A3%20%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%BE/%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A4%AF%E0%A5%80%20%E0%A4%B6%E0%A4%BE%E0%A4%96%E0%A4%BE", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His couplet that God pervades every pore is quoted in the Gyanashrayi chapter of the history of Hindi literature on Hindi Wikisource.", bn: "ঈশ্বর প্রতিটা রোমে মিশে আছেন, এই নিয়ে তাঁর দোহা হিন্দি উইকিসংকলনের হিন্দি সাহিত্যের ইতিহাসের জ্ঞানাশ্রয়ী অধ্যায়ে উদ্ধৃত আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80%20%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF%20%E0%A4%95%E0%A4%BE%20%E0%A4%87%E0%A4%A4%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B8/%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B2/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%20%E0%A5%A8%20%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8D%E0%A4%97%E0%A5%81%E0%A4%A3%20%E0%A4%A7%E0%A4%BE%E0%A4%B0%E0%A4%BE/%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%E0%A4%BE%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A4%AF%E0%A5%80%20%E0%A4%B6%E0%A4%BE%E0%A4%96%E0%A4%BE", accessed: "2026-11-17" } }
   - id: "hi-bihari"
     name:
       hi: { text: "बिहारी", reading: "bihārī", ipa: "bɪɦaːriː" }
       en: { text: "Bihari" }
+      bn: { text: "বিহারী", reading: "bihāri" }
     born: 1595
     died: 1663
     era: "mughal"
     bio:
       en: "Bihari was a Hindi poet, famous for the Bihari Satsai, a collection of short couplets. The English Wikipedia page and Wikidata both give his years as 1595 and 1663."
+      bn: "বিহারী ছিলেন হিন্দি কবি, ছোট ছোট দোহার সংকলন 'বিহারী সতসঈ'-এর জন্য বিখ্যাত। ইংরেজি উইকিপিডিয়া আর উইকিডেটা দুটোতেই তাঁর সাল 1595 আর 1663।"
     legacy:
-      text: { en: "A doha of the Bihari Satsai on Krishna's dress is quoted on Hindi Wikisource." }
+      text: { en: "A doha of the Bihari Satsai on Krishna's dress is quoted on Hindi Wikisource.", bn: "কৃষ্ণের সাজ নিয়ে বিহারী সতসঈয়ের একটা দোহা হিন্দি উইকিসংকলনে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His doha on Krishna in a crown, loincloth, flute and garland is quoted in the Kavi-Rahasya text on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%95%E0%A4%B5%E0%A4%BF-%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF/17%20%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%AF", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His doha on Krishna in a crown, loincloth, flute and garland is quoted in the Kavi-Rahasya text on Hindi Wikisource.", bn: "মুকুট, কাছনি, মুরলী আর মালা পরা কৃষ্ণকে নিয়ে তাঁর দোহা হিন্দি উইকিসংকলনের কবি-রহস্যে উদ্ধৃত আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%95%E0%A4%B5%E0%A4%BF-%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF/17%20%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%AF", accessed: "2026-11-17" } }
   - id: "hi-amir-khusrau"
     name:
       hi: { text: "अमीर ख़ुसरो", reading: "amīr k͟husrō", ipa: "əmiːr xʊsroː" }
       en: { text: "Amir Khusrau" }
+      bn: { text: "আমির খুসরো", reading: "āmir khuśro" }
     born: 1253
     died: 1325
     era: "delhi-sultanate"
     bio:
       en: "Amir Khusrau was a poet, singer and musician at the Delhi Sultanate court, who wrote in Hindavi and Persian. The Hindi and English Wikipedia pages give his years as 1253 and 1325. The dohas attributed to him have no early source, and the Hindi wording is modern."
+      bn: "আমির খুসরো ছিলেন দিল্লি সুলতানির দরবারের কবি, গায়ক আর সংগীতজ্ঞ, হিন্দভী আর ফারসিতে লিখতেন। হিন্দি আর ইংরেজি উইকিপিডিয়ায় তাঁর সাল 1253 আর 1325। তাঁর নামে চলা দোহাগুলোর কোনও পুরোনো সূত্র নেই, আর দোহাগুলোর হিন্দি ভাষাটা আধুনিক।"
     legacy:
-      text: { en: "Dohas are attributed to him on the Hindi Wikipedia page about him; no early source is known." }
+      text: { en: "Dohas are attributed to him on the Hindi Wikipedia page about him; no early source is known.", bn: "হিন্দি উইকিপিডিয়ায় তাঁর পাতায় কয়েকটা দোহা তাঁর নামে দেওয়া আছে; কোনও পুরোনো সূত্র জানা নেই।" }
       items:
-        - { kind: "saying", text: { en: "Dohas attributed to him are quoted on the Hindi Wikipedia page about him; attributed to Amir Khusrau, no early source, the Hindi wording is modern." }, source: { url: "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%AE%E0%A5%80%E0%A4%B0_%E0%A4%96%E0%A4%BC%E0%A5%81%E0%A4%B8%E0%A4%B0%E0%A5%8B", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "Dohas attributed to him are quoted on the Hindi Wikipedia page about him; attributed to Amir Khusrau, no early source, the Hindi wording is modern.", bn: "তাঁর নামে চলা দোহা হিন্দি উইকিপিডিয়ায় তাঁর পাতায় উদ্ধৃত আছে; আমির খুসরোর বলে ধরা হয়, কোনও পুরোনো সূত্র নেই, আর দোহাগুলোর হিন্দি ভাষাটা আধুনিক।" }, source: { url: "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%AE%E0%A5%80%E0%A4%B0_%E0%A4%96%E0%A4%BC%E0%A5%81%E0%A4%B8%E0%A4%B0%E0%A5%8B", accessed: "2026-11-17" } }
   - id: "hi-subhadra-kumari-chauhan"
     name:
       hi: { text: "सुभद्रा कुमारी चौहान", reading: "subhadrā kumārī cauhān", ipa: "sʊbʱəd̪raː kʊmaːriː tʃɔːɦaːn" }
       en: { text: "Subhadra Kumari Chauhan" }
+      bn: { text: "সুভদ্রা কুমারী চৌহান", reading: "śubhodrā kumāri couhān" }
     born: 1904
     died: 1948
     era: "adhunik-kal"
     bio:
       en: "Subhadra Kumari Chauhan was a Hindi poet and writer. The Hindi Wikipedia page gives her years as 1904 to 1948."
+      bn: "সুভদ্রা কুমারী চৌহান ছিলেন হিন্দি কবি আর লেখক। হিন্দি উইকিপিডিয়ার পাতায় তাঁর সাল 1904 থেকে 1948 দেওয়া আছে।"
     legacy:
-      text: { en: "She wrote the poem Jhansi Ki Rani, about the Rani of Jhansi." }
+      text: { en: "She wrote the poem Jhansi Ki Rani, about the Rani of Jhansi.", bn: "তিনি ঝাঁসির রানিকে নিয়ে 'ঝাঁসি কী রানী' কবিতা লিখেছেন।" }
       items:
-        - { kind: "other", text: { en: "She wrote the poem Jhansi Ki Rani, named in the English Wikipedia article on her." }, source: { url: "https://en.wikipedia.org/wiki/Subhadra_Kumari_Chauhan", accessed: "2026-11-17" } }
+        - { kind: "other", text: { en: "She wrote the poem Jhansi Ki Rani, named in the English Wikipedia article on her.", bn: "তিনি 'ঝাঁসি কী রানী' কবিতা লিখেছেন, ইংরেজি উইকিপিডিয়ায় তাঁর পাতায় নাম আছে।" }, source: { url: "https://en.wikipedia.org/wiki/Subhadra_Kumari_Chauhan", accessed: "2026-11-17" } }
   - id: "hi-muhammad-iqbal"
     name:
       hi: { text: "मुहम्मद इक़बाल", reading: "muhammad iqbāl", ipa: "mʊɦəmməd̪ ɪqbaːl" }
       en: { text: "Muhammad Iqbal" }
+      bn: { text: "মুহম্মদ ইকবাল", reading: "muhommod ikbāl" }
     born: 1877
     died: 1938
     era: "adhunik-kal"
     bio:
       en: "Muhammad Iqbal was a poet and philosopher who wrote in Urdu. The English Wikipedia page gives his years as 1877 to 1938."
+      bn: "মুহম্মদ ইকবাল ছিলেন কবি আর দার্শনিক, উর্দুতে লিখতেন। ইংরেজি উইকিপিডিয়ায় তাঁর সাল 1877 থেকে 1938।"
     legacy:
-      text: { en: "He wrote the song Saare Jahan Se Achha, which the Hindi Wikipedia page dates to 1904." }
+      text: { en: "He wrote the song Saare Jahan Se Achha, which the Hindi Wikipedia page dates to 1904.", bn: "তিনি 'সারে জহাঁ সে অচ্ছা' গান লিখেছেন, হিন্দি উইকিপিডিয়ার মতে 1904 সালে।" }
       items:
-        - { kind: "music", text: { en: "He wrote the song Saare Jahan Se Achha in 1904, as the Hindi Wikipedia article on it says." }, source: { url: "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%87_%E0%A4%9C%E0%A4%B9%E0%A4%BE%E0%A4%81_%E0%A4%B8%E0%A5%87_%E0%A4%85%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE", accessed: "2026-11-17" } }
+        - { kind: "music", text: { en: "He wrote the song Saare Jahan Se Achha in 1904, as the Hindi Wikipedia article on it says.", bn: "তিনি 1904 সালে 'সারে জহাঁ সে অচ্ছা' গান লিখেছেন, হিন্দি উইকিপিডিয়ায় গানটার পাতায় সে কথা আছে।" }, source: { url: "https://hi.wikipedia.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%B0%E0%A5%87_%E0%A4%9C%E0%A4%B9%E0%A4%BE%E0%A4%81_%E0%A4%B8%E0%A5%87_%E0%A4%85%E0%A4%9A%E0%A5%8D%E0%A4%9B%E0%A4%BE", accessed: "2026-11-17" } }
   - id: "hi-ayodhya-singh-upadhyay-hariaudh"
     name:
       hi: { text: "अयोध्यासिंह उपाध्याय 'हरिऔध'", reading: "ayōdhyāsiṁh upādhyāy hariaudh", ipa: "əjoːd̪ʱjaːsɪ̃ɦ ʊpaːd̪ʱjaːj ɦərɪɔːd̪ʱ" }
       en: { text: "Ayodhya Singh Upadhyay Hariaudh" }
+      bn: { text: "অযোধ্যা সিং উপাধ্যায় হরিঔধ", reading: "ojodhyā śiṅ upādhyāy horioudh" }
     born: 1865
     died: 1947
     era: "adhunik-kal"
     bio:
       en: "Ayodhya Singh Upadhyay Hariaudh was a Hindi writer and poet. The Hindi Wikipedia page and the English Wikipedia page both give his years as 1865 to 1947."
+      bn: "অযোধ্যা সিং উপাধ্যায় হরিঔধ ছিলেন হিন্দি লেখক আর কবি। হিন্দি আর ইংরেজি উইকিপিডিয়া দুটোতেই তাঁর সাল 1865 থেকে 1947।"
     legacy:
-      text: { en: "He wrote the epic Priya Pravas, the first epic in Khari Boli Hindi." }
+      text: { en: "He wrote the epic Priya Pravas, the first epic in Khari Boli Hindi.", bn: "তিনি 'প্রিয়প্রবাস' লিখেছেন, খড়ি বোলি হিন্দির প্রথম মহাকাব্য।" }
       items:
-        - { kind: "other", text: { en: "He wrote the epic Priya Pravas, named on the Hindi Wikipedia page about him as the first epic in Khari Boli Hindi." }, source: { url: "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%AF%E0%A5%8B%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%89%E0%A4%AA%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF_%27%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%94%E0%A4%A7%27", accessed: "2026-11-17" } }
+        - { kind: "other", text: { en: "He wrote the epic Priya Pravas, named on the Hindi Wikipedia page about him as the first epic in Khari Boli Hindi.", bn: "তিনি 'প্রিয়প্রবাস' মহাকাব্য লিখেছেন, হিন্দি উইকিপিডিয়ায় তাঁর পাতায় যাকে খড়ি বোলি হিন্দির প্রথম মহাকাব্য বলা হয়েছে।" }, source: { url: "https://hi.wikipedia.org/wiki/%E0%A4%85%E0%A4%AF%E0%A5%8B%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%BF%E0%A4%82%E0%A4%B9_%E0%A4%89%E0%A4%AA%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF_%27%E0%A4%B9%E0%A4%B0%E0%A4%BF%E0%A4%94%E0%A4%A7%27", accessed: "2026-11-17" } }
   - id: "hi-raidas"
     name:
       hi: { text: "रैदास", reading: "raidās", ipa: "rɛːd̪aːs" }
       en: { text: "Raidas" }
+      bn: { text: "রৈদাস", reading: "roidāś" }
     born: { year: 1450, circa: true }
     died: { year: 1520, circa: true }
     era: "bhakti"
     bio:
       en: "Raidas was a mystic poet-saint of the Bhakti movement, in the 15th and 16th centuries. The English Wikipedia page gives only the century, and Wikidata gives 1450 and 1520 with century precision."
+      bn: "রৈদাস ছিলেন ভক্তি আন্দোলনের কবি আর সন্ত, 15 আর 16 শতকের। ইংরেজি উইকিপিডিয়ায় শুধু শতক দেওয়া আছে, আর উইকিডেটায় 1450 আর 1520, তা-ও শুধু শতকের হিসেবে।"
     legacy:
-      text: { en: "A doha of his on giving up God for the hope of others is quoted in the Kavita-Kaumudi on Hindi Wikisource." }
+      text: { en: "A doha of his on giving up God for the hope of others is quoted in the Kavita-Kaumudi on Hindi Wikisource.", bn: "অন্যের আশায় ঈশ্বরকে ছাড়া নিয়ে তাঁর একটা দোহা হিন্দি উইকিসংকলনের কবিতা-কৌমুদীতে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His doha on Hari, the diamond, is quoted in the Kavita-Kaumudi on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%95%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%BE-%E0%A4%95%E0%A5%8C%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%80", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His doha on Hari, the diamond, is quoted in the Kavita-Kaumudi on Hindi Wikisource.", bn: "হিরের মতো হরিকে নিয়ে তাঁর দোহা হিন্দি উইকিসংকলনের কবিতা-কৌমুদীতে উদ্ধৃত আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%95%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A4%BE-%E0%A4%95%E0%A5%8C%E0%A4%AE%E0%A5%81%E0%A4%A6%E0%A5%80", accessed: "2026-11-17" } }
   - id: "hi-bhushan"
     name:
       hi: { text: "भूषण", reading: "bhūśaṇ", ipa: "bʱuːʃəɳ" }
       en: { text: "Bhushan" }
+      bn: { text: "ভূষণ", reading: "bhuśon" }
     born: { year: 1613, circa: true }
     died: { year: 1715, circa: true }
     era: "mughal"
     bio:
       en: "Bhushan was a Hindi poet of the Riti period, known for kavitts in praise of heroes. The Hindi Wikipedia page gives his years as 1613 and 1715."
+      bn: "ভূষণ ছিলেন রীতিকালের হিন্দি কবি, বীরদের প্রশংসায় লেখা কবিত্তের জন্য তাঁর নাম। হিন্দি উইকিপিডিয়ার পাতায় তাঁর সাল 1613 আর 1715।"
     legacy:
-      text: { en: "A kavitt of his on Indra, the undersea fire and the Raghu king is quoted on Hindi Wikisource." }
+      text: { en: "A kavitt of his on Indra, the undersea fire and the Raghu king is quoted on Hindi Wikisource.", bn: "ইন্দ্র, বাড়বাগ্নি আর রঘুকুলের রাজাকে নিয়ে তাঁর একটা কবিত্ত হিন্দি উইকিসংকলনে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His kavitt comparing a strong power with its enemy, as Indra over Jambha, is quoted in the history of Hindi literature on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF_%E0%A4%95%E0%A4%BE_%E0%A4%87%E0%A4%A4%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B8/%E0%A4%B0%E0%A5%80%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B2", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His kavitt comparing a strong power with its enemy, as Indra over Jambha, is quoted in the history of Hindi literature on Hindi Wikisource.", bn: "প্রবল শক্তিকে তার শত্রুর সঙ্গে তুলনা করা তাঁর কবিত্ত, যেমন জম্ভের ওপর ইন্দ্র, হিন্দি উইকিসংকলনের হিন্দি সাহিত্যের ইতিহাসে উদ্ধৃত আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF_%E0%A4%95%E0%A4%BE_%E0%A4%87%E0%A4%A4%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B8/%E0%A4%B0%E0%A5%80%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B2", accessed: "2026-11-17" } }
   - id: "hi-ghananand"
     name:
       hi: { text: "घनानंद", reading: "ghanānand", ipa: "ɡʱənaːnənd̪" }
       en: { text: "Ghananand" }
+      bn: { text: "ঘনানন্দ", reading: "ghonānondo" }
     born: { year: 1673, circa: true }
     died: { year: 1760, circa: true }
     era: "mughal"
     bio:
       en: "Ghananand was a Braj poet of the Riti period, known for his lyrics of love. The Hindi Wikipedia page gives his years as 1673 and 1760; the English page gives no years."
+      bn: "ঘনানন্দ ছিলেন রীতিকালের ব্রজভাষার কবি, প্রেমের কবিতার জন্য তাঁর নাম। হিন্দি উইকিপিডিয়ার পাতায় তাঁর সাল 1673 আর 1760; ইংরেজি পাতায় কোনও সাল নেই।"
     legacy:
-      text: { en: "Two savaiyas of his on the path of love are quoted in the history of Hindi literature on Hindi Wikisource." }
+      text: { en: "Two savaiyas of his on the path of love are quoted in the history of Hindi literature on Hindi Wikisource.", bn: "ভালোবাসার পথ নিয়ে তাঁর দুটো সবৈয়া হিন্দি উইকিসংকলনের হিন্দি সাহিত্যের ইতিহাসে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His savaiya on the straight path of love, where the deceitful hesitate, is quoted on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF_%E0%A4%95%E0%A4%BE_%E0%A4%87%E0%A4%A4%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B8/%E0%A4%B0%E0%A5%80%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B2", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His savaiya on the straight path of love, where the deceitful hesitate, is quoted on Hindi Wikisource.", bn: "ভালোবাসার সোজা পথ নিয়ে, যেখানে কপটরা থমকে যায়, তাঁর সবৈয়া হিন্দি উইকিসংকলনে উদ্ধৃত আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF_%E0%A4%95%E0%A4%BE_%E0%A4%87%E0%A4%A4%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B8/%E0%A4%B0%E0%A5%80%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B2", accessed: "2026-11-17" } }
   - id: "hi-padmakar"
     name:
       hi: { text: "पद्माकर", reading: "padmākar", ipa: "pəd̪maːkər" }
       en: { text: "Padmakar" }
+      bn: { text: "পদ্মাকর", reading: "podmākor" }
     born: { year: 1753, circa: true }
     died: { year: 1833, circa: true }
     era: "mughal"
     bio:
       en: "Padmakar was a Hindi poet of the Riti period, known for his descriptions of spring in Braj. The Hindi Wikipedia page gives his years as 1753 and 1833."
+      bn: "পদ্মাকর ছিলেন রীতিকালের হিন্দি কবি, ব্রজের বসন্তের বর্ণনার জন্য তাঁর নাম। হিন্দি উইকিপিডিয়ার পাতায় তাঁর সাল 1753 আর 1833।"
     legacy:
-      text: { en: "A kavitt of his on spring in Braj is quoted in Kavi-Rahasya on Hindi Wikisource." }
+      text: { en: "A kavitt of his on spring in Braj is quoted in Kavi-Rahasya on Hindi Wikisource.", bn: "ব্রজের বসন্ত নিয়ে তাঁর একটা কবিত্ত হিন্দি উইকিসংকলনের কবি-রহস্যে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His kavitt on spring, with its repeated sounds, is quoted in Kavi-Rahasya on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%95%E0%A4%B5%E0%A4%BF-%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF/11%20%E0%A4%95%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B5-%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His kavitt on spring, with its repeated sounds, is quoted in Kavi-Rahasya on Hindi Wikisource.", bn: "বসন্ত নিয়ে তাঁর কবিত্ত, যাতে একই ধ্বনি ফিরে ফিরে আসে, হিন্দি উইকিসংকলনের কবি-রহস্যে উদ্ধৃত আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%95%E0%A4%B5%E0%A4%BF-%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF/11%20%E0%A4%95%E0%A4%B5%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%B5-%E0%A4%B6%E0%A4%BF%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE", accessed: "2026-11-17" } }
   - id: "hi-nanddas"
     name:
       hi: { text: "नंददास", reading: "nandadās", ipa: "nənd̪əd̪aːs" }
       en: { text: "Nanddas" }
+      bn: { text: "নন্দদাস", reading: "nondodāś" }
     born: { year: 1515, circa: true }
     died: { year: 1583, circa: true }
     era: "bhakti"
     bio:
       en: "Nanddas was a poet of the Ashtachhap group of Krishna devotees. The Hindi Wikipedia page gives his years in the Vikram Samvat calendar, 1572 and 1640, which are about 1515 and 1583 in the Common Era."
+      bn: "নন্দদাস ছিলেন কৃষ্ণভক্ত অষ্টছাপ গোষ্ঠীর কবি। হিন্দি উইকিপিডিয়ার পাতায় তাঁর সাল বিক্রম সংবতে 1572 আর 1640, মানে খ্রিস্টাব্দে আনুমানিক 1515 আর 1583।"
     legacy:
-      text: { en: "A passage from his Rasapanchadhyayi is quoted in Kavi-Rahasya on Hindi Wikisource." }
+      text: { en: "A passage from his Rasapanchadhyayi is quoted in Kavi-Rahasya on Hindi Wikisource.", bn: "তাঁর রাসপঞ্চাধ্যায়ীর একটা অংশ হিন্দি উইকিসংকলনের কবি-রহস্যে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His passage on the dance of Krishna with the women of Braj is quoted in Kavi-Rahasya on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%95%E0%A4%B5%E0%A4%BF-%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF/17%20%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%AF", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His passage on the dance of Krishna with the women of Braj is quoted in Kavi-Rahasya on Hindi Wikisource.", bn: "ব্রজের মেয়েদের সঙ্গে কৃষ্ণের নাচ নিয়ে তাঁর লেখা অংশ হিন্দি উইকিসংকলনের কবি-রহস্যে উদ্ধৃত আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%95%E0%A4%B5%E0%A4%BF-%E0%A4%B0%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%AF/17%20%E0%A4%A8%E0%A4%BE%E0%A4%A8%E0%A4%BE%20%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%20%E0%A4%AA%E0%A4%B0%E0%A4%BF%E0%A4%9A%E0%A4%AF", accessed: "2026-11-17" } }
   - id: "hi-narottam"
     name:
       hi: { text: "नरोत्तमदास", reading: "narōttamdās", ipa: "nəroːt̪t̪əmd̪aːs" }
       en: { text: "Narottam" }
+      bn: { text: "নরোত্তম", reading: "norottom" }
     born: { year: 1493, circa: true }
     died: { year: 1542, circa: true }
     era: "bhakti"
     bio:
       en: "Narottam was a Hindi poet who wrote the Sudama-charit, about the poor Brahmin Sudama. The Hindi Wikipedia page gives Common Era years of 1493 and 1542."
+      bn: "নরোত্তম ছিলেন হিন্দি কবি, গরিব ব্রাহ্মণ সুদামাকে নিয়ে 'সুদামাচরিত' লিখেছেন। হিন্দি উইকিপিডিয়ার পাতায় তাঁর সাল 1493 আর 1542 খ্রিস্টাব্দ।"
     legacy:
-      text: { en: "A savaiya of his from the Sudama-charit is quoted in the history of Hindi literature on Hindi Wikisource." }
+      text: { en: "A savaiya of his from the Sudama-charit is quoted in the history of Hindi literature on Hindi Wikisource.", bn: "সুদামাচরিত থেকে তাঁর একটা সবৈয়া হিন্দি উইকিসংকলনের হিন্দি সাহিত্যের ইতিহাসে উদ্ধৃত আছে।" }
       items:
-        - { kind: "saying", text: { en: "His savaiya on Sudama, a poor Brahmin at Krishna's door, is quoted on Hindi Wikisource." }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF_%E0%A4%95%E0%A4%BE_%E0%A4%87%E0%A4%A4%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B8/%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B2/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%80%E0%A4%B0%E0%A5%8D%E0%A4%A3", accessed: "2026-11-17" } }
+        - { kind: "saying", text: { en: "His savaiya on Sudama, a poor Brahmin at Krishna's door, is quoted on Hindi Wikisource.", bn: "কৃষ্ণের দরজায় দাঁড়ানো গরিব ব্রাহ্মণ সুদামাকে নিয়ে তাঁর সবৈয়া হিন্দি উইকিসংকলনে উদ্ধৃত আছে।" }, source: { url: "https://hi.wikisource.org/wiki/%E0%A4%B9%E0%A4%BF%E0%A4%82%E0%A4%A6%E0%A5%80_%E0%A4%B8%E0%A4%BE%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A5%8D%E0%A4%AF_%E0%A4%95%E0%A4%BE_%E0%A4%87%E0%A4%A4%E0%A4%BF%E0%A4%B9%E0%A4%BE%E0%A4%B8/%E0%A4%AD%E0%A4%95%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%95%E0%A4%BE%E0%A4%B2/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A5%80%E0%A4%B0%E0%A5%8D%E0%A4%A3", accessed: "2026-11-17" } }
   - id: "hi-pran-kumar-sharma"
     name:
       hi: { text: "प्राण कुमार शर्मा", reading: "prāṇ kumār śarmā", ipa: "praːɳ kʊmaːr ʃərmaː" }
       en: { text: "Pran Kumar Sharma" }
+      bn: { text: "প্রাণ কুমার শর্মা", reading: "prān kumār śormā" }
     born: 1938
     died: 2014
     era: "post-independence"
     wikidata: "Q7238289"
     bio:
       en: "Pran Kumar Sharma, better known as Pran, was an Indian cartoonist. He is best known as the creator of Chacha Chaudhary, and also created characters such as Shrimatiji, Pinki and Billoo."
+      bn: "প্রাণ কুমার শর্মা, যাঁকে লোকে প্রাণ নামেই বেশি চেনে, ছিলেন ভারতীয় কার্টুনিস্ট। চাচা চৌধুরীর স্রষ্টা হিসেবেই তাঁর সবচেয়ে বেশি নাম, শ্রীমতীজি, পিঙ্কি আর বিল্লুও তাঁরই তৈরি।"

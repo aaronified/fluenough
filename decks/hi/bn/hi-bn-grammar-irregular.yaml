@@ -1,0 +1,21 @@
+schema: 1
+id: "hi-bn-grammar-irregular"
+kind: "layer"
+core: "hi-grammar-irregular"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অনিয়মিত ক্রিয়া"
+description: "রোজকার যে ক্রিয়াগুলোর অতীত আর ভদ্র অনুরোধের রূপ নিয়ম মানে না।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "অনিয়মিত ক্রিয়া"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "karnaa": "করা"
+    "denaa": "দেওয়া"
+    "lenaa": "নেওয়া"
+    "piinaa": "পান করা"
+    "jaanaa": "যাওয়া"
+    "honaa": "হওয়া"
+  notes: "হিন্দিতে এই ক্রিয়াগুলো সবচেয়ে বেশি চলে, তাই মুখস্থ করে নেওয়াই ভালো। নিয়মিত ক্রিয়ার অতীত হয় মূল থেকে (बोलना (bōlnā) → बोला (bōlā)) আর ভদ্র অনুরোধ -इए (-iē) দিয়ে (बोलिए (bōliē))।"

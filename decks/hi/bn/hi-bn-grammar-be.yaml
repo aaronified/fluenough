@@ -1,0 +1,18 @@
+schema: 1
+id: "hi-bn-grammar-be"
+kind: "layer"
+core: "hi-grammar-be"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "হওয়া বা থাকা: है (hai), था (thā), होगा (hōgā)"
+description: "আছি, ছিলাম, থাকব: होना (hōnā) বর্তমানে, অতীতে আর ভবিষ্যতে। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "কাল অনুযায়ী होना (hōnā)"
+  slot_name: "পুরুষ আর লিঙ্গ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "hai": "হওয়া, বর্তমান"
+    "thaa": "হওয়া, অতীত"
+    "hogaa": "হওয়া, ভবিষ্যৎ"
+  notes: "বর্তমানের রূপে (हूँ (hūm̐), हो (hō), है (hai), हैं (haim̐)) লিঙ্গ বোঝা যায় না; অতীত আর ভবিষ্যতে যায়। नहीं (nahīm̐) বসে ক্রিয়ার আগে: मैं घर पर नहीं हूँ (maim̐ ghar par nahīm̐ hūm̐), আমি বাড়িতে নেই। नहीं (nahīm̐) থাকলে বর্তমানের है (hai) প্রায়ই বাদ যায়: वह यहाँ नहीं (vah yahām̐ nahīm̐)।"

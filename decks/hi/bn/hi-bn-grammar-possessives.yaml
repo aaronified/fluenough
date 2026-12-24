@@ -1,0 +1,24 @@
+schema: 1
+id: "hi-bn-grammar-possessives"
+kind: "layer"
+core: "hi-grammar-possessives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "আমার, তোমার"
+description: "আমার, তোমার, ওর। যাঁর জিনিস তাঁর সঙ্গে নয়, জিনিসটার সঙ্গে মেলে।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "সম্বন্ধের সর্বনাম"
+  slot_name: "কার সঙ্গে মেলে"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "main": "আমার"
+    "tuu": "তোর"
+    "tum": "তোমার"
+    "aap": "আপনার"
+    "yah": "ওর, এর: কাছের"
+    "vah": "ওর: দূরের"
+    "ham": "আমাদের"
+    "ye": "এদের: কাছের"
+    "ve": "ওদের: দূরের"
+  notes: "সম্বন্ধের সর্বনাম মেলে জিনিসের সঙ্গে, মালিকের সঙ্গে নয়: मेरा घर (mērā ghar, আমার বাড়ি), কারণ घर (ghar) পুংলিঙ্গ; मेरी किताब (mērī kitāb, আমার বই), কারণ किताब (kitāb) স্ত্রীলিঙ্গ, যে-ই বলুক। তাই उसका (uskā) শুনে ছেলে না মেয়ে বোঝা যায় না, বাংলার 'ওর'-এর মতোই।"

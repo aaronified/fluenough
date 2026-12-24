@@ -1,0 +1,18 @@
+schema: 1
+id: "hi-bn-grammar-present"
+kind: "layer"
+core: "hi-grammar-present"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বর্তমান কাল"
+description: "আমি যাই, ও বলে: রোজকার বর্তমান, পুরুষ আর লিঙ্গ অনুযায়ী।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "অভ্যাসের বর্তমান"
+  slot_name: "পুরুষ আর লিঙ্গ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "jaanaa": "যাওয়া"
+    "bolnaa": "বলা"
+    "khaanaa": "খাওয়া"
+  notes: "ক্রিয়ার মূল, তারপর কর্তার লিঙ্গ আর বচন অনুযায়ী -ता (-tā), -ती (-tī) বা -ते (-tē), তারপর हूँ (hūm̐), हो (hō), है (hai) বা हैं (haim̐)। वह (vah), हम (ham), आप (āp) আর वे (vē) শুনে লিঙ্গ বোঝা যায় না; ক্রিয়া শুনে যায়।"

@@ -1,0 +1,22 @@
+schema: 1
+id: "hi-bn-grammar-arabic-plurals"
+kind: "layer"
+core: "hi-grammar-arabic-plurals"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "আরবি বহুবচন"
+description: "-āt দেওয়া আরবি বহুবচন, আর ভেতরে বদলানো বহুবচন। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "আরবি বহুবচন"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "singular": "এক"
+    "plural in -āt": "-ات (-āt) দিয়ে শেষ হওয়া বহুবচন"
+    "broken plural": "ভেতরে বদলানো বহুবচন, যেখানে মূলটাই বদলায়"
+  entries:
+    "kagaz": "কাগজ"
+    "masala": "সমস্যা; ব্যাপার"
+    "shakhs": "ব্যক্তি; লোক"
+  notes: "আরবি বহুবচনের -āt একবচনের সঙ্গে জোড়ে: कागज़ (kāgaz) থেকে कागज़ात (kāgzāt), কাগজপত্র। ভেতরে বদলানো বহুবচনে শব্দের মূলটাই বদলায়, যেমন मसला (maslā) থেকে मसाइल (masāil) আর शख़्स (śak͟hs) থেকে अश्ख़ास (aśk͟hās)। কিছু শব্দের একটাই বহুবচন হয়, তখন অন্য ঘরটা খালি।"

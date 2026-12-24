@@ -1,0 +1,20 @@
+schema: 1
+id: "hi-bn-grammar-reported-speech"
+kind: "layer"
+core: "hi-grammar-reported-speech"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অন্যের কথা বলা"
+description: "কে কী বলেছে বা জিজ্ঞেস করেছে, 'যে' (ki) আর 'কি না' (kya) দিয়ে বলা। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "অন্যের কথা বলা"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "reported statement (said that)": "অন্যের বলা কথা (বলল যে)"
+  entries:
+    "kahna": "বলা"
+    "batana": "বলা; জানানো"
+    "sochna": "ভাবা"
+  notes: "অন্যের কথা জানাতে বলার ক্রিয়ার পরে कि (ki) (যে) বসে, যেমন उसने कहा कि वह आएगा (usnē kahā ki vah āēgā): ও বলল যে ও আসবে। প্রশ্ন হলে कि (ki)-এর পরে क्या (kyā) বসে, যেমন उसने पूछा कि क्या तुम आओगे (usnē pūchā ki kyā tum āōgē): ও জিজ্ঞেস করল তুমি আসবে কি না। ছকে বলা আর ভাবার তিনটে ক্রিয়ায় এমন বাক্য দেখানো আছে।"

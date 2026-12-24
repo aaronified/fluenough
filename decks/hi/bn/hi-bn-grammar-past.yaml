@@ -1,0 +1,18 @@
+schema: 1
+id: "hi-bn-grammar-past"
+kind: "layer"
+core: "hi-grammar-past"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অতীত কাল"
+description: "আমি এলাম, ও গেল: কর্ম নেই এমন ক্রিয়ার সাধারণ অতীত।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "সাধারণ অতীত, অকর্মক ক্রিয়া"
+  slot_name: "পুরুষ আর লিঙ্গ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "aanaa": "আসা"
+    "jaanaa": "যাওয়া"
+    "baithnaa": "বসা"
+  notes: "কর্ম না থাকলে অতীতের ক্রিয়া কর্তার সঙ্গে মেলে: -आ (-ā), -ई (-ī), -ए (-ē), -ईं (-īm̐)। जाना (jānā) অনিয়মিত: गया (gayā)। কেউ কেউ आए (āē) আর गई (gaī)-কে आये (āyē) আর गयी (gayī) বানানে লেখেন। কর্ম থাকলে নিয়ম আলাদা: 'যেখানে ভুল হয়' দেখুন।"

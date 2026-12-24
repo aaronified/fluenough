@@ -1,0 +1,24 @@
+schema: 1
+id: "hi-bn-grammar-relative"
+kind: "layer"
+core: "hi-grammar-relative"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "'যে … সে' বাক্য"
+description: "जो (jo), যে বা যা, দিয়ে শুরু হওয়া অংশ, আর মূল বাক্যে যে শব্দ তার জবাব দেয়। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "'যে … সে' বাক্য"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "relative (in the clause)": "যে শব্দে অংশটা শুরু হয়"
+    "correlative (in the main clause)": "মূল বাক্যে যে শব্দ তার জবাব দেয়"
+  entries:
+    "jo": "যে; যা"
+    "jahaan": "যেখানে"
+    "jab": "যখন"
+    "jaisa": "যেমন"
+    "jitna": "যত"
+    "jidhar": "যেদিকে"
+  notes: "এমন বাক্য শুরু হয় जो (jō) (যে, যা) দিয়ে, আর মূল বাক্যে তার জবাব वह (vah), বাংলার 'যে … সে'-র মতো। যেমন जो लड़का आया (jō laṛkā āyā) वह (vah) मेरा भाई (mērā bhāī) है (hai), যে ছেলেটা এল সে আমার ভাই। একই ছাঁচে जहाँ (jahām̐) আর वहाँ (vahām̐), যেখানে; जब (jab) আর तब (tab), যখন; जैसा (jaisā) আর वैसा (vaisā), যেমন; जितना (jitnā) আর उतना (utnā), যত। পরে অনুসর্গ থাকলে जो (jō) হয় जिस (jis), যেমন जिस (jis) घर (ghar) में (mēm̐), যে বাড়িতে, আর জবাবের শব্দও তির্যক রূপ নেয়, যেমন उस (us)।"

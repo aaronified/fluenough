@@ -1,0 +1,24 @@
+schema: 1
+id: "hi-bn-grammar-pronouns"
+kind: "layer"
+core: "hi-grammar-pronouns"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সর্বনাম"
+description: "আমি, আপনি, ও, আর को (kō), से (sē) আর ने (nē)-এর সঙ্গে তাদের রূপ।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ব্যক্তিবাচক সর্বনাম"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "main": "আমি"
+    "tuu": "তুই"
+    "tum": "তুমি"
+    "aap": "আপনি"
+    "yah": "ও, এটা: কাছের"
+    "vah": "ও, ওটা: দূরের"
+    "ham": "আমরা"
+    "ye": "এরা: কাছের"
+    "ve": "ওরা: দূরের"
+  notes: "বাংলার মতোই হিন্দিতে তিনটে শব্দ: आप (āp, আপনি), तुम (tum, তুমি) আর तू (tū, তুই)। यह (yah) আর वह (vah) মানে ও বা এটা-ওটা: কাছের জন্য यह (yah), দূরের জন্য वह (vah)। मुझे (mujhē) আর मुझको (mujhkō)-এর একই মানে; मुझे (mujhē) বেশি চলে।"

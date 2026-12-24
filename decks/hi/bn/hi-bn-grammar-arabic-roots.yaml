@@ -1,0 +1,21 @@
+schema: 1
+id: "hi-bn-grammar-arabic-roots"
+kind: "layer"
+core: "hi-grammar-arabic-roots"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "আরবি শব্দের মূল"
+description: "আরবি মূল ʿ-l-m, জানা, আর হিন্দুস্তানিতে তার শব্দের পরিবার। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "আরবি শব্দের মূল"
+  slot_name: "রূপ"
+  prompt: "{lemma} ({gloss}), {slot}"
+  slots:
+    "knowledge (the noun)": "মূলের বিশেষ্য"
+    "one who knows (the doer)": "মূল থেকে তৈরি মানুষ (কর্তা)"
+    "known (the adjective)": "মূলের বিশেষণ"
+    "teaching (the causal noun)": "শেখানোর বিশেষ্য"
+  entries:
+    "ilm": "জানার মূল: ʿ-l-m"
+  notes: "আরবি মূল इल्म (ilm)-এ তিনটে ব্যঞ্জন, ʿ-l-m, আর তার পরিবারের প্রতিটা শব্দে স্বরের আলাদা ছাঁচ। इल्म (ilm) বিশেষ্য, জ্ঞান; आलिम (ālim) যে জানে, পণ্ডিত; मालूम (mālūm) জানা; तालीम (tālīm) শিক্ষা, 'করানো' অর্থের ছাঁচ থেকে। প্রতিটা শব্দ নিজের কার্ডে শেখানো হয়েছে, इल्म (ilm), आलिम (ālim), मालूम (mālūm) আর तालीम (tālīm)।"

@@ -1,0 +1,17 @@
+schema: 1
+id: "hi-bn-grammar-future"
+kind: "layer"
+core: "hi-grammar-future"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "ভবিষ্যৎ কাল"
+description: "আমি যাব, ওরা বলবে।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "ভবিষ্যৎ"
+  slot_name: "পুরুষ আর লিঙ্গ"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "jaanaa": "যাওয়া"
+    "bolnaa": "বলা"
+  notes: "ক্রিয়ার মূল, পুরুষ অনুযায়ী একটা স্বর (-ऊँ (-ūm̐), -ओ (-ō), -ए (-ē), -एँ (-ēm̐)), তারপর লিঙ্গ আর বচন অনুযায়ী -गा (-gā), -गी (-gī) বা -गे (-gē)। কেউ কেউ जाएगा (jāēgā)-কে जायेगा (jāyēgā) বানানে লেখেন।"

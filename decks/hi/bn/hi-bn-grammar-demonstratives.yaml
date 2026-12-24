@@ -1,0 +1,24 @@
+schema: 1
+id: "hi-bn-grammar-demonstratives"
+kind: "layer"
+core: "hi-grammar-demonstratives"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "এটা আর ওটা"
+description: "यह (yah) আর वह (vah), আর এগুলো থেকে তৈরি শব্দ: এখানে আর ওখানে, এভাবে আর ওভাবে, এতটা। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["unreviewed"]
+pattern:
+  name: "কাছে আর দূরে"
+  slot_name: "কাছে না দূরে"
+  prompt: "{lemma} ({gloss}) — {slot}"
+  entries:
+    "person": "মানুষ বা জিনিস"
+    "people": "অনেক মানুষ বা জিনিস"
+    "oblique": "में (mēm̐), से (sē), को (kō)-এর আগে"
+    "possessive": "মালিক"
+    "object": "কর্ম"
+    "place": "জায়গা"
+    "direction": "দিক"
+    "manner": "ধরন"
+    "amount": "পরিমাণ"
+  notes: "কাছের জিনিসের শব্দ শুরু হয় य- (ya-) বা इ- (i-) দিয়ে (বা ऐ- (ai-): ऐसा (aisā)), দূরের শব্দ व- (va-) বা उ- (u-) দিয়ে (বা वै- (vai-): वैसा (vaisā)), বাংলার 'এ-' আর 'ও-'-র মতো। অনুসর্গের আগে यह (yah) আর वह (vah) হয়ে যায় इस (is) আর उस (us): इस कमरे में (is kamrē mēm̐), এই ঘরে। মুখের কথায় यह (yah)-কে প্রায়ই ये (yē) বলে, আর वह वो (vah vō)।"
