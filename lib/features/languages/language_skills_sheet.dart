@@ -609,6 +609,10 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
           next = next.withState(key, SkillState.leave);
         }
       }
+      // Scripts known from another language, English's Latin included, do
+      // not keep a removed language on the page.
+      final auto = _state.autoKnownKeysOf(_code, _shape);
+      if (next.held.every(auto.contains)) next = LanguageSkills();
       _state.applySkills(_view.language, next);
       try {
         await _state.deckDownloads?.remove(_code);

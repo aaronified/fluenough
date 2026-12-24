@@ -564,6 +564,54 @@ void main() {
     expect(state.settings.spokenLanguages, contains('mr'));
   });
 
+  /// Ticks "Remove this language" on [code]'s sheet and confirms it.
+  Future<void> remove(WidgetTester tester, String code, String name) async {
+    await tapKey(tester, 'language-$code');
+    await tester.tap(find.byTooltip(l10n(tester).hintDelete));
+    await tester.pumpAndSettle();
+    await tapKey(tester, 'delete-decks');
+    await tester.enterText(
+      find.byKey(const ValueKey<String>('delete-name')),
+      name,
+    );
+    await tester.pumpAndSettle();
+    await tapKey(tester, 'delete-confirm');
+  }
+
+  testWidgets('Remove this language takes a language in Latin letters off the '
+      'page, though its script is known from English (#2518)', (tester) async {
+    final state = learner()
+      ..settings.setLanguageSkills('es', <String, String>{
+        'speak': 'learn',
+        'hear': 'learn',
+        'read:latin': 'know',
+        'write:latin': 'know',
+      });
+    await pumpLanguages(tester, state: state);
+    await remove(tester, 'es', 'Spanish');
+    expect(find.byType(LanguageSkillsSheet), findsNothing);
+    expect(find.byKey(const ValueKey<String>('language-es')), findsNothing);
+    expect(state.settings.learningLanguages, isNot(contains('es')));
+  });
+
+  testWidgets('Remove this language keeps what the learner said they know '
+      'themselves', (tester) async {
+    final state = learner()
+      ..settings.setLanguageSkills('es', <String, String>{
+        'speak': 'learn',
+        'hear': 'know',
+        'read:latin': 'know',
+        'write:latin': 'know',
+      });
+    await pumpLanguages(tester, state: state);
+    await remove(tester, 'es', 'Spanish');
+    expect(state.settings.languageSkillsOf('es'), <String, String>{
+      'hear': 'know',
+      'read:latin': 'know',
+      'write:latin': 'know',
+    });
+  });
+
   testWidgets('opened with a course name (the deck search shortcut), Add a '
       'language shows that course (#918)', (tester) async {
     usePhone(tester, textScale: 1.4);
