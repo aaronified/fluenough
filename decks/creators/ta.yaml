@@ -8,177 +8,253 @@ language: "ta"
 license: "CC-BY-SA-4.0"
 eras:
   - id: "sangam"
-    name: { en: "Sangam period" }
+    name: { en: "Sangam period", hi: "संगम काल", bn: "সঙ্গম যুগ" }
     from: -300
     to: 300
   - id: "pallava-chola"
-    name: { en: "Pallava and Chola period" }
+    name: { en: "Pallava and Chola period", hi: "पल्लव और चोल काल", bn: "পল্লব আর চোল যুগ" }
     from: 600
     to: 1300
   - id: "vijayanagara-nayak"
-    name: { en: "Vijayanagara and Nayak period" }
+    name: { en: "Vijayanagara and Nayak period", hi: "विजयनगर और नायक काल", bn: "বিজয়নগর আর নায়ক যুগ" }
     from: 1300
     to: 1700
   - id: "colonial"
-    name: { en: "Colonial period" }
+    name: { en: "Colonial period", hi: "औपनिवेशिक काल", bn: "ঔপনিবেশিক যুগ" }
     from: 1700
     to: 1947
   - id: "modern"
-    name: { en: "Modern period" }
+    name: { en: "Modern period", hi: "आधुनिक काल", bn: "আধুনিক যুগ" }
     from: 1947
     to: null
 creators:
   - id: "ta-arunagirinathar"
     name:
       en: { text: "Arunagirinathar" }
+      hi: { text: "अरुणगिरिनाथर", reading: "aruṇgirināthar" }
+      bn: { text: "অরুণগিরিনাথর", reading: "orungirināthor" }
     born: { year: 1370, circa: true }
     died: { year: 1450, circa: true }
     era: "vijayanagara-nayak"
     bio:
       en: "Arunagirinathar was a Tamil Shaiva saint-poet of the 14th century. The Czech scholar Kamil Zvelebil places his life between about 1370 and about 1450, according to English Wikipedia. He wrote the Tiruppugazh, a book of poems in praise of Murugan."
+      hi: "अरुणगिरिनाथर 14वीं शताब्दी के तमिल शैव संत-कवि थे। अंग्रेज़ी विकिपीडिया के मुताबिक़ चेक विद्वान Kamil Zvelebil उनका जीवन क़रीब 1370 से क़रीब 1450 के बीच मानते हैं। उन्होंने तिरुप्पुगळ लिखा, जो मुरुगन की स्तुति में कविताओं की किताब है।"
+      bn: "অরুণগিরিনাথর ছিলেন 14 শতকের তামিল শৈব সাধক-কবি। ইংরেজি উইকিপিডিয়া অনুযায়ী চেক পণ্ডিত Kamil Zvelebil তাঁর জীবনকাল ধরেন প্রায় 1370 থেকে প্রায় 1450। তিনি লিখেছেন তিরুপ্পুগড়, মুরুগনের স্তুতিতে কবিতার বই।"
     legacy:
-      text: { en: "English Wikipedia says the Tiruppugazh songs lay forgotten in manuscript until the nineteenth century, and that musicians have set them to music since." }
+      text: { en: "English Wikipedia says the Tiruppugazh songs lay forgotten in manuscript until the nineteenth century, and that musicians have set them to music since.", hi: "अंग्रेज़ी विकिपीडिया कहता है कि तिरुप्पुगळ के गीत उन्नीसवीं शताब्दी तक पांडुलिपियों में भुलाए पड़े रहे, और उसके बाद संगीतकारों ने उन्हें सुर में बाँधा है।", bn: "ইংরেজি উইকিপিডিয়া বলে, তিরুপ্পুগড়-এর গানগুলো উনিশ শতক পর্যন্ত পুঁথিতে বিস্মৃত হয়ে ছিল, তারপর সংগীতশিল্পীরা সেগুলোতে সুর দিয়েছেন।" }
       items:
-        - { kind: "other", text: { en: "V. T. Subramania Pillai gathered the songs from manuscripts and published them in two volumes, the first in 1894 and the second in 1901." }, year: 1894, source: { url: "https://en.wikipedia.org/wiki/Arunagirinathar", accessed: "2026-11-23" } }
-        - { kind: "music", text: { en: "Musicians such as Kancheepuram Naina Pillai set Tiruppugazh songs to music, and A. S. Raghavan set more than 500 of them in over 100 ragas." }, source: { url: "https://en.wikipedia.org/wiki/Arunagirinathar", accessed: "2026-11-23" } }
+        - { kind: "other", text: { en: "V. T. Subramania Pillai gathered the songs from manuscripts and published them in two volumes, the first in 1894 and the second in 1901.", hi: "V. T. Subramania Pillai ने पांडुलिपियों से गीत इकट्ठा करके दो खंडों में छापे, पहला 1894 में और दूसरा 1901 में।", bn: "V. T. Subramania Pillai পুঁথি থেকে গানগুলো জোগাড় করে দুই খণ্ডে ছাপান, প্রথমটা 1894 সালে আর দ্বিতীয়টা 1901 সালে।" }, year: 1894, source: { url: "https://en.wikipedia.org/wiki/Arunagirinathar", accessed: "2026-11-23" } }
+        - { kind: "music", text: { en: "Musicians such as Kancheepuram Naina Pillai set Tiruppugazh songs to music, and A. S. Raghavan set more than 500 of them in over 100 ragas.", hi: "Kancheepuram Naina Pillai जैसे संगीतकारों ने तिरुप्पुगळ के गीतों को सुर दिए, और A. S. Raghavan ने इनमें से 500 से ज़्यादा गीत 100 से ज़्यादा रागों में बाँधे।", bn: "Kancheepuram Naina Pillai-এর মতো সংগীতশিল্পীরা তিরুপ্পুগড়-এর গানে সুর দিয়েছেন, আর A. S. Raghavan তার 500-টার বেশি গান 100-র বেশি রাগে বেঁধেছেন।" }, source: { url: "https://en.wikipedia.org/wiki/Arunagirinathar", accessed: "2026-11-23" } }
   - id: "ta-samuel-vedanayagam-pillai"
     name:
       en: { text: "Samuel Vedanayagam Pillai" }
+      hi: { text: "सैमुअल वेदनायगम पिळ्ळै", reading: "saimual vēdnāygam piḷḷai" }
+      bn: { text: "স্যামুয়েল বেদনায়গম পিল্লৈ", reading: "śyāmuyel bednāygom pilloi" }
     born: 1826
     died: 1889
     era: "colonial"
     bio:
       en: "Samuel Vedanayagam Pillai was an Indian civil servant, Tamil poet, novelist and social worker. He is remembered for Prathapa Mudaliar Charithram, published in 1879 and called the first modern Tamil novel on English Wikipedia."
+      hi: "सैमुअल वेदनायगम पिळ्ळै भारतीय सरकारी अधिकारी, तमिल कवि, उपन्यासकार और समाजसेवी थे। उन्हें 1879 में छपे प्रताप मुदलियार चरित्रम के लिए याद किया जाता है, जिसे अंग्रेज़ी विकिपीडिया पहला आधुनिक तमिल उपन्यास कहता है।"
+      bn: "স্যামুয়েল বেদনায়গম পিল্লৈ ছিলেন ভারতীয় সরকারি আধিকারিক, তামিল কবি, ঔপন্যাসিক আর সমাজসেবী। 1879 সালে ছাপা প্রতাপ মুদলিয়ার চরিত্রম-এর জন্য তাঁকে মনে রাখা হয়, যাকে ইংরেজি উইকিপিডিয়া প্রথম আধুনিক তামিল উপন্যাস বলে।"
     legacy:
-      text: { en: "English Wikipedia says his works were nationalised in 2007, singers still choose his songs for concerts, and a hall and statue in his honour are being built at Mayiladuthurai." }
+      text: { en: "English Wikipedia says his works were nationalised in 2007, singers still choose his songs for concerts, and a hall and statue in his honour are being built at Mayiladuthurai.", hi: "अंग्रेज़ी विकिपीडिया के मुताबिक़ 2007 में उनकी रचनाओं का राष्ट्रीयकरण हुआ, गायक आज भी कॉन्सर्ट में उनके गीत चुनते हैं, और मयिलाडुदुरै में उनके सम्मान में एक हॉल और मूर्ति बन रही है।", bn: "ইংরেজি উইকিপিডিয়া অনুযায়ী 2007 সালে তাঁর রচনা জাতীয়করণ হয়, গায়কেরা আজও আসরে তাঁর গান বাছেন, আর মায়িলাডুদুরৈ-তে তাঁর সম্মানে একটা হল আর মূর্তি তৈরি হচ্ছে।" }
       items:
-        - { kind: "other", text: { en: "The Government of Tamil Nadu nationalised his works in 2007." }, year: 2007, source: { url: "https://en.wikipedia.org/wiki/Samuel_Vedanayagam_Pillai", accessed: "2026-11-23" } }
-        - { kind: "music", text: { en: "His songs are still a popular choice among singers in concerts, and he is known for his contribution to Carnatic music." }, source: { url: "https://en.wikipedia.org/wiki/Samuel_Vedanayagam_Pillai", accessed: "2026-11-23" } }
-        - { kind: "commemoration", text: { en: "The foundation stone of an auditorium and statue in his honour at Mayiladuthurai was laid on 5 October 2023." }, year: 2023, source: { url: "https://en.wikipedia.org/wiki/Samuel_Vedanayagam_Pillai", accessed: "2026-11-23" } }
+        - { kind: "other", text: { en: "The Government of Tamil Nadu nationalised his works in 2007.", hi: "तमिलनाडु सरकार ने 2007 में उनकी रचनाओं का राष्ट्रीयकरण किया।", bn: "তামিলনাড়ু সরকার 2007 সালে তাঁর রচনা জাতীয়করণ করে।" }, year: 2007, source: { url: "https://en.wikipedia.org/wiki/Samuel_Vedanayagam_Pillai", accessed: "2026-11-23" } }
+        - { kind: "music", text: { en: "His songs are still a popular choice among singers in concerts, and he is known for his contribution to Carnatic music.", hi: "उनके गीत आज भी कॉन्सर्ट में गायकों की पसंद हैं, और वे कर्नाटक संगीत में अपने योगदान के लिए जाने जाते हैं।", bn: "তাঁর গান আজও আসরে গায়কদের পছন্দ, আর কর্ণাটকি সংগীতে অবদানের জন্য তিনি পরিচিত।" }, source: { url: "https://en.wikipedia.org/wiki/Samuel_Vedanayagam_Pillai", accessed: "2026-11-23" } }
+        - { kind: "commemoration", text: { en: "The foundation stone of an auditorium and statue in his honour at Mayiladuthurai was laid on 5 October 2023.", hi: "मयिलाडुदुरै में उनके सम्मान में बनने वाले ऑडिटोरियम और मूर्ति की नींव 5 अक्टूबर 2023 को रखी गई।", bn: "মায়িলাডুদুরৈ-তে তাঁর সম্মানে অডিটোরিয়াম আর মূর্তির ভিত্তিপ্রস্তর বসানো হয় 5 অক্টোবর 2023-এ।" }, year: 2023, source: { url: "https://en.wikipedia.org/wiki/Samuel_Vedanayagam_Pillai", accessed: "2026-11-23" } }
   - id: "ta-subramania-bharati"
     name:
       en: { text: "Subramania Bharati" }
+      hi: { text: "सुब्रमण्यम भारती", reading: "subramaṇyam bhārtī" }
+      bn: { text: "সুব্রহ্মণ্য ভারতী", reading: "śubrohmonyo bhārti" }
     born: 1882
     died: 1921
     era: "colonial"
     bio:
       en: "Subramania Bharati, also called Bharathiyar, was a Tamil poet, social reformer and fighter for Indian freedom and women's rights, as the Wikidata description says. He was born in 1882 and died in 1921 (Wikidata). The Tamil Wikisource pages give Kuyil Pattu, Pappa Pattu and Kannan Pattu as his works."
+      hi: "सुब्रमण्यम भारती, जिन्हें भारतियार भी कहते हैं, तमिल कवि, समाज सुधारक और भारत की आज़ादी और महिलाओं के अधिकारों के सेनानी थे, जैसा Wikidata का विवरण कहता है। उनका जन्म 1882 में और निधन 1921 में हुआ (Wikidata)। तमिल विकिस्रोत के पन्ने कुयिल पाट्टु, पाप्पा पाट्टु और कण्णन पाट्टु को उनकी रचनाएँ बताते हैं।"
+      bn: "সুব্রহ্মণ্য ভারতী, যাঁকে ভারতিয়ারও বলে, ছিলেন তামিল কবি, সমাজ সংস্কারক আর ভারতের স্বাধীনতা ও নারীর অধিকারের লড়াকু, Wikidata-র বিবরণ যেমন বলে। জন্ম 1882 সালে, মৃত্যু 1921 সালে (Wikidata)। তামিল উইকিসংকলনের পাতা কুয়িল পাট্টু, পাপ্পা পাট্টু আর কণ্ণন পাট্টু-কে তাঁর রচনা বলে।"
     legacy:
-      text: { en: "English Wikipedia lists a stamp, an award, a restored house and a film among the ways Bharati is remembered." }
+      text: { en: "English Wikipedia lists a stamp, an award, a restored house and a film among the ways Bharati is remembered.", hi: "अंग्रेज़ी विकिपीडिया भारती की याद में एक डाक टिकट, एक पुरस्कार, एक सँवारा हुआ घर और एक फ़िल्म गिनाता है।", bn: "ভারতীকে মনে রাখার উপায় হিসেবে ইংরেজি উইকিপিডিয়া একটা ডাকটিকিট, একটা পুরস্কার, একটা সারানো বাড়ি আর একটা সিনেমার কথা বলে।" }
       items:
-        - { kind: "commemoration", text: { en: "India Post issued a commemorative stamp on Bharati in 1960." }, year: 1960, source: { url: "https://en.wikipedia.org/wiki/Subramania_Bharati", accessed: "2026-11-23" } }
-        - { kind: "commemoration", text: { en: "The Subramanyam Bharti Award for contributions to literature was constituted in 1987 and is given each year by the Ministry of Human Resource Development of the Government of India." }, year: 1987, source: { url: "https://en.wikipedia.org/wiki/Subramania_Bharati", accessed: "2026-11-23" } }
-        - { kind: "place", text: { en: "The Government of Tamil Nadu bought and renovated the house in Chennai where he spent his last years in 1993 and named it Bharati Illam." }, year: 1993, source: { url: "https://en.wikipedia.org/wiki/Subramania_Bharati", accessed: "2026-11-23" } }
-        - { kind: "film", text: { en: "The Tamil film Bharathi, made in 2000 by Gnana Rajasekaran on his life, won the National Film Award for Best Feature Film in Tamil." }, year: 2000, source: { url: "https://en.wikipedia.org/wiki/Subramania_Bharati", accessed: "2026-11-23" } }
+        - { kind: "commemoration", text: { en: "India Post issued a commemorative stamp on Bharati in 1960.", hi: "भारतीय डाक ने 1960 में भारती पर स्मारक डाक टिकट जारी किया।", bn: "ভারতীয় ডাক 1960 সালে ভারতীর নামে স্মারক ডাকটিকিট বের করে।" }, year: 1960, source: { url: "https://en.wikipedia.org/wiki/Subramania_Bharati", accessed: "2026-11-23" } }
+        - { kind: "commemoration", text: { en: "The Subramanyam Bharti Award for contributions to literature was constituted in 1987 and is given each year by the Ministry of Human Resource Development of the Government of India.", hi: "साहित्य में योगदान के लिए सुब्रमण्यम भारती पुरस्कार 1987 में शुरू हुआ, और इसे हर साल भारत सरकार का मानव संसाधन विकास मंत्रालय देता है।", bn: "সাহিত্যে অবদানের জন্য সুব্রহ্মণ্য ভারতী পুরস্কার চালু হয় 1987 সালে, আর প্রতি বছর এটা দেয় ভারত সরকারের মানবসম্পদ উন্নয়ন মন্ত্রক।" }, year: 1987, source: { url: "https://en.wikipedia.org/wiki/Subramania_Bharati", accessed: "2026-11-23" } }
+        - { kind: "place", text: { en: "The Government of Tamil Nadu bought and renovated the house in Chennai where he spent his last years in 1993 and named it Bharati Illam.", hi: "चेन्नई का वह घर जहाँ उन्होंने अपने आख़िरी साल बिताए, तमिलनाडु सरकार ने 1993 में ख़रीदकर सँवारा और उसका नाम भारती इल्लम रखा।", bn: "চেন্নাইয়ের যে বাড়িতে তিনি শেষ বছরগুলো কাটিয়েছেন, তামিলনাড়ু সরকার 1993 সালে সেটা কিনে সারায় আর নাম দেয় ভারতী ইল্লম।" }, year: 1993, source: { url: "https://en.wikipedia.org/wiki/Subramania_Bharati", accessed: "2026-11-23" } }
+        - { kind: "film", text: { en: "The Tamil film Bharathi, made in 2000 by Gnana Rajasekaran on his life, won the National Film Award for Best Feature Film in Tamil.", hi: "उनके जीवन पर Gnana Rajasekaran की 2000 में बनी तमिल फ़िल्म भारती को सर्वश्रेष्ठ तमिल फ़ीचर फ़िल्म का राष्ट्रीय फ़िल्म पुरस्कार मिला।", bn: "তাঁর জীবন নিয়ে Gnana Rajasekaran-এর 2000 সালে বানানো তামিল সিনেমা ভারতী সেরা তামিল কাহিনিচিত্রের জাতীয় চলচ্চিত্র পুরস্কার পায়।" }, year: 2000, source: { url: "https://en.wikipedia.org/wiki/Subramania_Bharati", accessed: "2026-11-23" } }
   - id: "ta-r-krishnan"
     name:
       en: { text: "R. Krishnan" }
+      hi: { text: "आर. कृष्णन", reading: "ār. kruṣṇan" }
+      bn: { text: "আর. কৃষ্ণন", reading: "ār. kriśnon" }
     born: 1909
     died: 1997
     bio:
       en: "R. Krishnan was an Indian film director who made films in South Indian languages and Hindi. With S. Panju he formed the directing pair Krishnan–Panju, who directed Parasakthi."
+      hi: "आर. कृष्णन भारतीय फ़िल्म निर्देशक थे, जिन्होंने दक्षिण भारतीय भाषाओं और हिंदी में फ़िल्में बनाईं। एस. पंजू के साथ उनकी निर्देशक जोड़ी कृष्णन–पंजू ने पराशक्ति का निर्देशन किया।"
+      bn: "আর. কৃষ্ণন ছিলেন ভারতীয় চলচ্চিত্র পরিচালক, যিনি দক্ষিণ ভারতীয় ভাষা আর হিন্দিতে সিনেমা বানিয়েছেন। এস. পাঞ্জুর সঙ্গে তাঁর পরিচালক জুটি কৃষ্ণন–পাঞ্জু পরাশক্তি পরিচালনা করে।"
   - id: "ta-s-panju"
     name:
       en: { text: "S. Panju" }
+      hi: { text: "एस. पंजू", reading: "ēs. pañjū" }
+      bn: { text: "এস. পাঞ্জু", reading: "eś. pāñyu" }
     born: 1915
     died: 1984
     bio:
       en: "S. Panju, born Panchapakesan, was an Indian film director who made films in South Indian languages and Hindi. With R. Krishnan he formed the directing pair Krishnan–Panju, who directed Parasakthi."
+      hi: "एस. पंजू, जिनका जन्म का नाम पंचपकेशन था, भारतीय फ़िल्म निर्देशक थे, जिन्होंने दक्षिण भारतीय भाषाओं और हिंदी में फ़िल्में बनाईं। आर. कृष्णन के साथ उनकी निर्देशक जोड़ी कृष्णन–पंजू ने पराशक्ति का निर्देशन किया।"
+      bn: "এস. পাঞ্জু, জন্মনাম পঞ্চপকেশন, ছিলেন ভারতীয় চলচ্চিত্র পরিচালক, যিনি দক্ষিণ ভারতীয় ভাষা আর হিন্দিতে সিনেমা বানিয়েছেন। আর. কৃষ্ণনের সঙ্গে তাঁর পরিচালক জুটি কৃষ্ণন–পাঞ্জু পরাশক্তি পরিচালনা করে।"
   - id: "ta-m-karunanidhi"
     name:
       en: { text: "M. Karunanidhi" }
+      hi: { text: "एम. करुणानिधि", reading: "ēm. karuṇānidhi" }
+      bn: { text: "এম. করুণানিধি", reading: "em. korunānidhi" }
     born: 1924
     died: 2018
     bio:
       en: "M. Karunanidhi was an Indian author and screenwriter. He wrote the script of the film Parasakthi."
+      hi: "एम. करुणानिधि भारतीय लेखक और पटकथा लेखक थे। उन्होंने पराशक्ति फ़िल्म की पटकथा लिखी।"
+      bn: "এম. করুণানিধি ছিলেন ভারতীয় লেখক ও চিত্রনাট্যকার। তিনি পরাশক্তি সিনেমার চিত্রনাট্য লেখেন।"
   - id: "ta-b-r-panthulu"
     name:
       en: { text: "B. R. Panthulu" }
+      hi: { text: "बी. आर. पंतुलु", reading: "bī. ār. pantulu" }
+      bn: { text: "বি. আর. পন্তুলু", reading: "bi. ār. pontulu" }
     born: 1910
     died: 1974
     bio:
       en: "B. R. Panthulu was an Indian film director, producer and actor, best known for films in Tamil, Kannada, Telugu and Hindi. He directed Veerapandiya Kattabomman."
+      hi: "बी. आर. पंतुलु भारतीय फ़िल्म निर्देशक, निर्माता और अभिनेता थे, जो तमिल, कन्नड़, तेलुगु और हिंदी फ़िल्मों के लिए जाने जाते हैं। उन्होंने वीरपांडिय कट्टबोम्मन का निर्देशन किया।"
+      bn: "বি. আর. পান্তুলু ছিলেন ভারতীয় চলচ্চিত্র পরিচালক, প্রযোজক ও অভিনেতা, তামিল, কন্নড়, তেলুগু আর হিন্দি সিনেমার জন্য সবচেয়ে পরিচিত। তিনি বীরপাণ্ডিয় কট্টবোম্মন পরিচালনা করেন।"
   - id: "ta-c-v-sridhar"
     name:
       en: { text: "C. V. Sridhar" }
+      hi: { text: "सी. वी. श्रीधर", reading: "sī. vī. śrīdhar" }
+      bn: { text: "সি. ভি. শ্রীধর", reading: "śi. bhi. sridhor" }
     born: 1933
     died: 2008
     bio:
       en: "C. V. Sridhar was an Indian screenwriter and film director who directed nearly 60 films in Tamil, Hindi and Telugu. He directed Kadhalikka Neramillai."
+      hi: "सी. वी. श्रीधर भारतीय पटकथा लेखक और फ़िल्म निर्देशक थे, जिन्होंने तमिल, हिंदी और तेलुगु में क़रीब 60 फ़िल्मों का निर्देशन किया। उन्होंने कादलिक्क नेरमिल्लै का निर्देशन किया।"
+      bn: "সি. ভি. শ্রীধর ছিলেন ভারতীয় চিত্রনাট্যকার ও চলচ্চিত্র পরিচালক, যিনি তামিল, হিন্দি আর তেলুগুতে প্রায় 60-টা সিনেমা পরিচালনা করেছেন। তিনি কাদলিক্ক নেরমিল্লৈ পরিচালনা করেন।"
   - id: "ta-bharathiraja"
     name:
       en: { text: "Bharathiraja" }
+      hi: { text: "भारतीराजा", reading: "bhārtīrājā" }
+      bn: { text: "ভারতীরাজা", reading: "bhārtirājā" }
     born: 1941
     died: 2026
     bio:
       en: "Bharathiraja, born Chinnasaamy Periyamaya Thevar, was an Indian film director, producer, screenwriter and actor who worked mainly in Tamil cinema. He directed Muthal Mariyathai."
+      hi: "भारतीराजा, जिनका जन्म का नाम चिन्नसामी पेरियमाय तेवर था, भारतीय फ़िल्म निर्देशक, निर्माता, पटकथा लेखक और अभिनेता थे, जिन्होंने ज़्यादातर तमिल सिनेमा में काम किया। उन्होंने मुदल मरियादै का निर्देशन किया।"
+      bn: "ভারতীরাজা, জন্মনাম চিন্নসামি পেরিয়মায় তেবর, ছিলেন ভারতীয় চলচ্চিত্র পরিচালক, প্রযোজক, চিত্রনাট্যকার ও অভিনেতা, মূলত তামিল সিনেমায় কাজ করেছেন। তিনি মুদল মরিয়াদৈ পরিচালনা করেন।"
   - id: "ta-mani-ratnam"
     name:
       en: { text: "Mani Ratnam" }
+      hi: { text: "मणिरत्नम", reading: "maṇiratnam" }
+      bn: { text: "মণিরত্নম", reading: "monirotnom" }
     born: 1956
     living: true
     bio:
       en: "Mani Ratnam is an Indian film director, producer and screenwriter who works mainly in Tamil cinema. He directed Mouna Ragam, Anjali, Nayakan and Roja."
+      hi: "मणिरत्नम भारतीय फ़िल्म निर्देशक, निर्माता और पटकथा लेखक हैं, जो ज़्यादातर तमिल सिनेमा में काम करते हैं। उन्होंने मौन रागम, अंजलि, नायकन और रोजा का निर्देशन किया।"
+      bn: "মণিরত্নম ভারতীয় চলচ্চিত্র পরিচালক, প্রযোজক ও চিত্রনাট্যকার, মূলত তামিল সিনেমায় কাজ করেন। তিনি মৌন রাগম, অঞ্জলি, নায়কন আর রোজা পরিচালনা করেছেন।"
   - id: "ta-bharathan"
     name:
       en: { text: "Bharathan" }
+      hi: { text: "भरतन", reading: "bhartan" }
+      bn: { text: "ভরতন", reading: "bhorton" }
     born: 1946
     died: 1998
     bio:
       en: "Bharathan was a Kerala-born Indian filmmaker, artist and art director who helped found a new school of meaningful mainstream filmmaking in Malayalam cinema. He directed the Tamil film Thevar Magan."
+      hi: "भरतन केरल में जन्मे भारतीय फ़िल्मकार, चित्रकार और कला निर्देशक थे, जिन्होंने मलयालम सिनेमा में सार्थक मुख्यधारा फ़िल्मों की नई धारा शुरू करने में मदद की। उन्होंने तमिल फ़िल्म देवर मगन का निर्देशन किया।"
+      bn: "ভরতন ছিলেন কেরালায় জন্মানো ভারতীয় চলচ্চিত্রকার, শিল্পী ও শিল্প নির্দেশক, যিনি মালয়ালম সিনেমায় অর্থপূর্ণ মূলধারার ছবির নতুন ধারা গড়তে সাহায্য করেন। তিনি তামিল সিনেমা দেবর মগন পরিচালনা করেন।"
   - id: "ta-m-sasikumar"
     name:
       en: { text: "M. Sasikumar" }
+      hi: { text: "एम. शशिकुमार", reading: "ēm. śaśikumār" }
+      bn: { text: "এম. শশিকুমার", reading: "em. śośikumār" }
     born: 1974
     living: true
     bio:
       en: "M. Sasikumar is an Indian actor, film director, film producer, screenwriter and playback singer, best known for his work in Tamil cinema. He directed Subramaniapuram."
+      hi: "एम. शशिकुमार भारतीय अभिनेता, फ़िल्म निर्देशक, निर्माता, पटकथा लेखक और पार्श्वगायक हैं, जो तमिल सिनेमा में अपने काम के लिए जाने जाते हैं। उन्होंने सुब्रमणियपुरम का निर्देशन किया।"
+      bn: "এম. শশিকুমার ভারতীয় অভিনেতা, চলচ্চিত্র পরিচালক, প্রযোজক, চিত্রনাট্যকার ও নেপথ্য গায়ক, তামিল সিনেমায় কাজের জন্য সবচেয়ে পরিচিত। তিনি সুব্রমণিয়পুরম পরিচালনা করেন।"
   - id: "ta-vetrimaaran"
     name:
       en: { text: "Vetrimaaran" }
+      hi: { text: "वेट्रिमारन", reading: "vēṭrimāran" }
+      bn: { text: "বেট্রিমারন", reading: "beṭrimāron" }
     born: 1975
     living: true
     bio:
       en: "Vetrimaaran is an Indian film director, film producer and screenwriter who works mainly in Tamil cinema. He directed Aadukalam, Visaranai and Asuran."
+      hi: "वेट्रिमारन भारतीय फ़िल्म निर्देशक, निर्माता और पटकथा लेखक हैं, जो ज़्यादातर तमिल सिनेमा में काम करते हैं। उन्होंने आडुकळम, विसारणै और असुरन का निर्देशन किया।"
+      bn: "বেট্রিমারন ভারতীয় চলচ্চিত্র পরিচালক, প্রযোজক ও চিত্রনাট্যকার, মূলত তামিল সিনেমায় কাজ করেন। তিনি আডুকলম, বিসারণৈ আর অসুরন পরিচালনা করেছেন।"
   - id: "ta-mari-selvaraj"
     name:
       en: { text: "Mari Selvaraj" }
+      hi: { text: "मारी सेल्वराज", reading: "mārī sēlvarāj" }
+      bn: { text: "মারি সেলবরাজ", reading: "māri śelobrāj" }
     born: 1984
     living: true
     bio:
       en: "Mariselvam Selvaraj is an Indian film director, screenwriter, producer and lyricist who works mainly in Tamil cinema. He directed Pariyerum Perumal and Karnan."
+      hi: "मारीसेल्वम सेल्वराज भारतीय फ़िल्म निर्देशक, पटकथा लेखक, निर्माता और गीतकार हैं, जो ज़्यादातर तमिल सिनेमा में काम करते हैं। उन्होंने परियेरुम पेरुमाळ और कर्णन का निर्देशन किया।"
+      bn: "মারিসেলবম সেলবরাজ ভারতীয় চলচ্চিত্র পরিচালক, চিত্রনাট্যকার, প্রযোজক ও গীতিকার, মূলত তামিল সিনেমায় কাজ করেন। তিনি পরিয়েরুম পেরুমাল আর কর্ণন পরিচালনা করেছেন।"
   - id: "ta-c-prem-kumar"
     name:
       en: { text: "C. Prem Kumar" }
+      hi: { text: "सी. प्रेम कुमार", reading: "sī. prēm kumār" }
+      bn: { text: "সি. প্রেম কুমার", reading: "śi. prem kumār" }
     born: 1976
     living: true
     bio:
       en: "C. Prem Kumar is a Tamil-language filmmaker who works as a director, screenwriter and cinematographer. He is known for directing the 2018 film 96."
+      hi: "सी. प्रेम कुमार तमिल के फ़िल्मकार हैं, जो निर्देशक, पटकथा लेखक और सिनेमैटोग्राफ़र का काम करते हैं। वे 2018 की फ़िल्म 96 के निर्देशन के लिए जाने जाते हैं।"
+      bn: "সি. প্রেম কুমার তামিল ভাষার চলচ্চিত্রকার, পরিচালক, চিত্রনাট্যকার ও সিনেমাটোগ্রাফার হিসেবে কাজ করেন। 2018 সালের সিনেমা 96 পরিচালনার জন্য তিনি পরিচিত।"
   - id: "ta-sudha-kongara"
     name:
       en: { text: "Sudha Kongara" }
+      hi: { text: "सुधा कोंगरा", reading: "sudhā kōṅgarā" }
+      bn: { text: "সুধা কোঙ্গরা", reading: "śudhā koṅgorā" }
     born: 1971
     living: true
     bio:
       en: "Sudha Kongara is an Indian film director and screenwriter who works mainly in Tamil. She directed Soorarai Pottru."
+      hi: "सुधा कोंगरा भारतीय फ़िल्म निर्देशक और पटकथा लेखक हैं, जो ज़्यादातर तमिल में काम करती हैं। उन्होंने सूररै पोट्रु का निर्देशन किया।"
+      bn: "সুধা কোঙ্গরা ভারতীয় চলচ্চিত্র পরিচালক ও চিত্রনাট্যকার, মূলত তামিলে কাজ করেন। তিনি সূররৈ পোট্রু পরিচালনা করেছেন।"
   - id: "ta-perumal-murugan"
     name:
       en: { text: "Perumal Murugan" }
+      hi: { text: "पेरुमाळ मुरुगन", reading: "pērumāḷ murugan" }
+      bn: { text: "পেরুমাল মুরুগন", reading: "perumāl murugon" }
     born: 1966
     living: true
     bio:
       en: "Perumal Murugan is an Indian writer, scholar and literary chronicler who writes in Tamil. His novel Mathorubhagan was published in English as One Part Woman."
+      hi: "पेरुमाळ मुरुगन भारतीय लेखक, विद्वान और साहित्य के इतिहासकार हैं, जो तमिल में लिखते हैं। उनका उपन्यास मादोरुबागन अंग्रेज़ी में One Part Woman नाम से छपा।"
+      bn: "পেরুমাল মুরুগন ভারতীয় লেখক, পণ্ডিত ও সাহিত্যের ইতিহাসকার, তামিলে লেখেন। তাঁর উপন্যাস মাদোরুবাগন ইংরেজিতে One Part Woman নামে ছাপা হয়েছে।"
   - id: "ta-kalki-krishnamurthy"
     name:
       en: { text: "Kalki Krishnamurthy" }
+      hi: { text: "कल्कि कृष्णमूर्ति", reading: "kalki kruṣṇamūrti" }
+      bn: { text: "কল্কি কৃষ্ণমূর্তি", reading: "kolki kriśnomurti" }
     born: 1899
     died: 1954
     bio:
       en: "Kalki Krishnamurthy was an Indian writer, journalist, poet, critic and independence activist who wrote in Tamil. His novel Sivagamiyin Sapatham ran in the magazine Kalki from 1944 to 1946."
+      hi: "कल्कि कृष्णमूर्ति भारतीय लेखक, पत्रकार, कवि, आलोचक और स्वतंत्रता सेनानी थे, जो तमिल में लिखते थे। उनका उपन्यास सिवगामियिन सबदम 1944 से 1946 तक कल्कि पत्रिका में छपा।"
+      bn: "কল্কি কৃষ্ণমূর্তি ছিলেন ভারতীয় লেখক, সাংবাদিক, কবি, সমালোচক ও স্বাধীনতা সংগ্রামী, তামিলে লিখতেন। তাঁর উপন্যাস সিবগামিয়িন সবদম 1944 থেকে 1946 পর্যন্ত কল্কি পত্রিকায় বেরোয়।"
   - id: "ta-a-p-nagarajan"
     name:
       en: { text: "A. P. Nagarajan" }
+      hi: { text: "ए. पी. नागराजन", reading: "ē. pī. nāgrājan" }
+      bn: { text: "এ. পি. নাগরাজন", reading: "e. pi. nāgrājon" }
     born: 1928
     died: 1977
     bio:
       en: "A. P. Nagarajan was an Indian film director, producer, actor and writer who set a trend in film making in Tamil cinema. He directed Thillana Mohanambal."
+      hi: "ए. पी. नागराजन भारतीय फ़िल्म निर्देशक, निर्माता, अभिनेता और लेखक थे, जिन्होंने तमिल सिनेमा में एक नया चलन शुरू किया। उन्होंने तिल्लाना मोहनांबाळ का निर्देशन किया।"
+      bn: "এ. পি. নাগরাজন ছিলেন ভারতীয় চলচ্চিত্র পরিচালক, প্রযোজক, অভিনেতা ও লেখক, যিনি তামিল সিনেমায় একটা নতুন ধারা চালু করেন। তিনি তিল্লানা মোহনাম্বাল পরিচালনা করেন।"
