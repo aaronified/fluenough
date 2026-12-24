@@ -101,7 +101,7 @@ class AnswerFeedback extends StatelessWidget {
       // reading as it is written (#2393).
       AnswerOutcome.exact when answer.marksOff != null => banner(
         FeedbackKind.close,
-        _marksLine(l10n, answer.marksOff!),
+        marksLine(l10n, answer.marksOff!),
         l10n.feedbackTypedWritten(answer.typed, shown(graded.matched)),
       ),
       AnswerOutcome.exact => banner(
@@ -147,17 +147,17 @@ class AnswerFeedback extends StatelessWidget {
             : <String>[
                 l10n.feedbackAnswer(shown(null)),
                 l10n.feedbackYouTyped(answer.typed.trim()),
-                if (answer.marksOff case final off?) _marksLine(l10n, off),
+                if (answer.marksOff case final off?) marksLine(l10n, off),
               ].join('\n'),
       ),
     };
   }
 
-  static String _marksLine(AppLocalizations l10n, MarksOff off) =>
-      switch (off) {
-        MarksOff.length => l10n.feedbackLengthClose,
-        MarksOff.tone => l10n.feedbackToneClose,
-      };
+  /// What to mind in a Latin-letter answer whose length or tone is [off].
+  static String marksLine(AppLocalizations l10n, MarksOff off) => switch (off) {
+    MarksOff.length => l10n.feedbackLengthClose,
+    MarksOff.tone => l10n.feedbackToneClose,
+  };
 
   /// "Also: take care" for one or two words, "Also right" for more
   /// (ADR-0050): a hint is a word or two, so a long answer is not repeated.

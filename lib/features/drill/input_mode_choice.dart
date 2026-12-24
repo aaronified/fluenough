@@ -97,3 +97,32 @@ class InputModeChoice extends StatelessWidget {
     return trimmed.isEmpty ? session.deck.glyph : trimmed.characters.first;
   }
 }
+
+/// Under a typed answer refused for its Latin letters
+/// ([DrillSession.asksForScript], #2395): which script it is wanted in.
+class WrongLettersLine extends StatelessWidget {
+  const WrongLettersLine({super.key, required this.session});
+
+  final DrillSession session;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final language = session.deck.language;
+    return Semantics(
+      liveRegion: true,
+      child: Text(
+        l10n.drillWrongLetters(
+          l10n.scriptNameOr(
+            session.inputLanguage.script,
+            l10n.languageNameOf(language.code, language.name),
+          ),
+        ),
+        style: theme.textTheme.bodyMedium!.copyWith(
+          color: theme.colorScheme.error,
+        ),
+      ),
+    );
+  }
+}

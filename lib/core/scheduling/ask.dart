@@ -288,12 +288,22 @@ List<SessionItem> reviewAsks(
   ];
 }
 
-/// Whether [group] can be matched: no two of its cards share a meaning or
-/// a target, which would make two matches right.
+/// Whether [group] can be matched: no two of its cards share a target, or a
+/// meaning, whole or as one of the other's meanings ([SameMeaning]), which
+/// would make two matches right.
 bool _matchable(List<SessionItem> group) {
   // A sign has no text to match with its meaning (ADR-0056).
   if (group.any((item) => item.card.isSign)) return false;
   final natives = <String>{for (final item in group) item.card.native};
   final targets = <String>{for (final item in group) item.card.target};
-  return natives.length == group.length && targets.length == group.length;
+  if (natives.length != group.length || targets.length != group.length) {
+    return false;
+  }
+  for (final a in group) {
+    final same = SameMeaning(a.card);
+    for (final b in group) {
+      if (!identical(a, b) && same.overlaps(b.card)) return false;
+    }
+  }
+  return true;
 }

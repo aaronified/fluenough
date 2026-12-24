@@ -140,20 +140,7 @@ class _TypedDrillState extends State<TypedDrill> {
                 onChanged: (_) => setState(() {}),
                 onSubmitted: (_) => _check(),
               ),
-              if (session.asksForScript)
-                Semantics(
-                  liveRegion: true,
-                  child: Text(
-                    l10n.drillWrongLetters(
-                      l10n.scriptNameOr(
-                        writing.script,
-                        l10n.languageNameOf(language.code, language.name),
-                      ),
-                    ),
-                    style: Theme.of(context).textTheme.bodyMedium!
-                        .copyWith(color: Theme.of(context).colorScheme.error),
-                  ),
-                ),
+              if (session.asksForScript) WrongLettersLine(session: session),
               if (!listening && language.needsReading && !translit && !typing)
                 KeyboardHint(language: writing),
             ],

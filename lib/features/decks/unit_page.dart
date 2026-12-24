@@ -216,10 +216,14 @@ class _UnitPageState extends State<UnitPage> {
         // Learn is a lesson on the unit's words not learned yet, as a deck
         // page's is (#2390). With none it is the walkthrough, which shows
         // every card of the unit and records nothing: Relearn, once all are
-        // taught. The counts are information only.
+        // taught. The counts are information only. A reading deck is in none
+        // of them: its passages are read from its own page.
         final lesson = DrillRequest.lesson(
           language: language.code,
-          deckIds: ids,
+          deckIds: <String>{
+            for (final e in decks)
+              if (e.deck.kind != DeckKind.reading) e.id,
+          },
         );
         final walk = state.walkCards(decks);
         final fresh = state.newToWalk(<Card>[for (final w in walk) w.card]);

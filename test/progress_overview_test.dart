@@ -134,9 +134,30 @@ void useTallPhone(WidgetTester tester) {
 }
 
 /// A course of one unit: a word whose partner sounds almost the same and
-/// is rude, the partner, and a phrase.
-MemoryDeckSource tinyCourse() => MemoryDeckSource(const <String, String>{
-  'decks/es/es-en-tiny.yaml': '''
+/// is rude, the partner, and a phrase; with [reading], a passage too.
+MemoryDeckSource tinyCourse({bool reading = false}) =>
+    MemoryDeckSource(<String, String>{
+      if (reading)
+        'decks/es/es-en-reading-tiny.yaml': '''
+schema: 1
+id: es-en-reading-tiny
+name: Tiny reading
+kind: reading
+language: { code: es, iso639_3: spa, name: Spanish, script: latin }
+native:   { code: en, iso639_3: eng, name: English }
+license: CC0-1.0
+passages:
+  - id: es-tiny-01
+    title: "The cat"
+    sentences:
+      - { text: "Hola, gato." }
+    questions:
+      - id: es-9010
+        prompt: { en: "Who is greeted?" }
+        options: [{ en: "A cat" }, { en: "A dog" }]
+        answer: 1
+''',
+      'decks/es/es-en-tiny.yaml': '''
 schema: 1
 id: es-en-tiny
 name: Tiny
@@ -160,15 +181,16 @@ cards:
     native: "good morning, everyone"
     pos: "phrase"
 ''',
-  'decks/es/es-path.yaml': '''
+      'decks/es/es-path.yaml':
+          '''
 schema: 1
 kind: path
 id: es-path
 language: es
 units:
-  - [es-tiny]
+  - [es-tiny${reading ? ', es-reading-tiny' : ''}]
 ''',
-});
+    });
 
 // From deck_status_test.dart.
 const String tiny = 'es-en-tiny';
@@ -713,6 +735,47 @@ void main() {
           findsOneWidget,
         );
         expect(progress.log, hasLength(logged));
+      },
+    );
+
+    testWidgets(
+      'questions still to be read do not keep a unit whose words are all '
+      'taught from its walkthrough',
+      (tester) async {
+        usePhone(tester);
+        final progress = MemoryProgress();
+        final state = AppState.test(
+          decks: tinyCourse(reading: true),
+          progress: progress,
+        );
+        await state.load();
+        expect(<String>[
+          for (final e in unitOfDeck(state, 'es-en-tiny')!.decks) e.id,
+        ], contains('es-en-reading-tiny'));
+        for (final card in state.deckById('es-en-tiny')!.cards) {
+          for (final mode in card.modesIn(ttsAvailable: false)) {
+            progress.record(
+              deckId: 'es-en-tiny',
+              cardId: card.id,
+              mode: mode,
+              grade: 4,
+              now: state.now(),
+            );
+          }
+        }
+        expect(
+          state.untaughtCards('es', deckId: 'es-en-reading-tiny'),
+          isNotEmpty,
+        );
+        await pumpScreen(
+          tester,
+          const UnitPage(deckId: 'es-en-tiny'),
+          state: state,
+        );
+        await tester.tap(find.text(l10nOf(tester).deckRelearn));
+        await tester.pumpAndSettle();
+        expect(find.byType(WalkthroughPage), findsOneWidget);
+        expect(find.byType(DrillPage), findsNothing);
       },
     );
 

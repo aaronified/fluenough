@@ -584,10 +584,14 @@ class DrillSession extends ChangeNotifier {
   /// Latin-letter answer must show them (#2393): the sound differences and
   /// the tones units, by their theme or the id every course gives them.
   bool get requiresMarks =>
-      _markThemes.contains(deck.deck.theme) ||
-      _markThemes.any((theme) => deck.id.endsWith('-$theme'));
+      _markThemes.contains(deck.deck.theme) || _marksDeck.hasMatch(deck.id);
 
   static const Set<String> _markThemes = <String>{'sound-differences', 'tones'};
+
+  /// The unit's word, grammar or sentence deck.
+  static final RegExp _marksDeck = RegExp(
+    r'-(sound-differences|tones)(-sentences)?$',
+  );
 
   /// A reading from another card of the deck, as it is typed, to show what
   /// typing in Latin letters looks like (#2396). Never one that would be

@@ -14,6 +14,7 @@ import 'package:fluenough/core/models/romanisation.dart';
 import 'package:fluenough/core/scheduling/session_queue.dart';
 import 'package:fluenough/features/drill/choice_drill.dart';
 import 'package:fluenough/features/drill/drill_session.dart';
+import 'package:fluenough/features/drill/grammar_drill.dart';
 import 'package:fluenough/features/drill/match_drill.dart';
 import 'package:fluenough/features/drill/rearrange_drill.dart';
 import 'package:fluenough/features/drill/typed_drill.dart';
@@ -51,6 +52,27 @@ const String _milk = '''
   - { id: te-ID-3, target: "నీరు", native: "water", reading: "nīru" }
 ''';
 
+const String _teluguVerb =
+    '''
+schema: 1
+id: te-en-grammar-fixture
+name: "Fixture verb"
+kind: grammar
+language: $_telugu
+native: { code: en, iso639_3: eng, name: English }
+license: CC0-1.0
+pattern:
+  name: "Present"
+  slot_name: "person"
+  slots: ["నేను", "మేము"]
+  prompt: "{lemma} ({gloss}), {slot}"
+  entries:
+    - lemma: "తినడం"
+      key: "tinadam"
+      gloss: "to eat"
+      forms: { "నేను": "తింటాను", "మేము": "తింటాము" }
+''';
+
 Future<AppState> _state() async {
   final state = AppState.test(
     decks: MemoryDeckSource(<String, String>{
@@ -77,6 +99,12 @@ Future<AppState> _state() async {
         _telugu,
         _milk.replaceAll('ID', 'fixture-2'),
       ),
+      'decks/te/te-fixture-sound-differences-sentences.yaml': _deck(
+        'te-fixture-sound-differences-sentences',
+        _telugu,
+        _milk.replaceAll('ID', 'fixture-3'),
+      ),
+      'decks/te/te-en-grammar-fixture.yaml': _teluguVerb,
       'decks/ja/ja-fixture-letters.yaml': _deck(
         'ja-fixture-letters',
         _japanese,
@@ -235,6 +263,34 @@ void main() {
       }
     });
 
+    test('are never matched together, and are asked one by one', () async {
+      final state = await _state();
+      List<Ask> asks(List<String> targets) => <Ask>[
+        for (final item in reviewAsks(<SessionItem>[
+          for (final target in targets)
+            SessionItem(
+              card: _card(state, 'es-fixture-questions', target),
+              mode: DrillMode.recognition,
+              state: null,
+            ),
+        ], canChoose: (_) => true))
+          item.ask,
+      ];
+      expect(asks(<String>['irse', 'dónde', 'cómo', 'cuándo']), <Ask>[
+        Ask.matchPairs,
+      ]);
+      // "to leave" is one of the meanings of "to go, to leave".
+      for (final pair in <List<String>>[
+        <String>['irse', 'marcharse'],
+        <String>['marcharse', 'irse'],
+      ]) {
+        expect(
+          asks(<String>[...pair, 'dónde', 'cómo']),
+          everyElement(Ask.chooseMeaning),
+        );
+      }
+    });
+
     test(
       'either is right when typed, and a word of another meaning is not',
       () async {
@@ -278,6 +334,10 @@ void main() {
       final taught = milk('te-fixture-sound-differences')..check('palu');
       expect(taught.answer!.graded!.outcome, AnswerOutcome.wrong);
       expect(taught.answer!.marksOff, MarksOff.length);
+
+      final sentence = milk('te-fixture-sound-differences-sentences')
+        ..check('palu');
+      expect(sentence.answer!.graded!.outcome, AnswerOutcome.wrong);
 
       for (final typed in <String>['pālu', 'paalu']) {
         final right = milk('te-fixture-sound-differences')..check(typed);
@@ -359,6 +419,46 @@ void main() {
 
       session.check('పాలు');
       expect(session.answer!.graded!.outcome, AnswerOutcome.exact);
+    });
+
+    testWidgets('nor in a grammar question, which says so', (tester) async {
+      usePhone(tester);
+      final state = await _state();
+      final card = _card(state, 'te-en-grammar-fixture', 'తింటాను');
+      final session = _ask(
+        state,
+        card,
+        DrillMode.grammar,
+        inputMode: InputMode.script,
+      );
+      await pumpScreen(
+        tester,
+        ListenableBuilder(
+          listenable: session,
+          builder: (context, _) =>
+              GrammarDrill.live(session: session, onClose: () {}),
+        ),
+        state: state,
+      );
+      final l10n = l10nOf(tester);
+      final wrongLetters = find.text(
+        l10n.drillWrongLetters(l10n.scriptNameOr('telugu', '')),
+      );
+      await tester.enterText(find.byType(TextField), 'tintanu');
+      await tester.pump();
+      expect(wrongLetters, findsNothing);
+      await tester.tap(find.text(l10n.drillCheck));
+      await tester.pumpAndSettle();
+      expect(session.answer, isNull);
+      expect(state.progress.log, isEmpty);
+      expect(wrongLetters, findsOneWidget);
+
+      await tester.enterText(find.byType(TextField), 'తింటాను');
+      await tester.pump();
+      await tester.tap(find.text(l10n.drillCheck));
+      await tester.pumpAndSettle();
+      expect(session.answer!.graded!.outcome, AnswerOutcome.exact);
+      expect(wrongLetters, findsNothing);
     });
 
     test(

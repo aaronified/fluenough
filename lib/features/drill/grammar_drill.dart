@@ -6,6 +6,7 @@ import '../../app/features.dart';
 import '../../app/skill.dart';
 import '../../core/feedback/content_report.dart';
 import '../../core/grading/answer_grader.dart';
+import '../../core/grading/romanised.dart' show MarksOff;
 import '../../core/grading/self_grade.dart';
 import '../../core/grading/table_mistake.dart';
 import '../../core/models/deck.dart';
@@ -21,6 +22,7 @@ import '../../ui/widgets/speaker.dart';
 import '../../ui/widgets/target_text.dart';
 import '../gallery/fixtures.dart';
 import '../gallery/gallery_entry.dart';
+import 'answer_feedback.dart';
 import 'drill_session.dart';
 import 'going_on.dart';
 import 'grammar_cells.dart';
@@ -96,7 +98,7 @@ class GrammarDrill extends StatefulWidget {
   State<GrammarDrill> createState() => _GrammarDrillState();
 }
 
-typedef _Answer = ({String typed, GradedAnswer? graded});
+typedef _Answer = ({String typed, GradedAnswer? graded, MarksOff? marksOff});
 
 /// What each button of the foot does: locally for the gallery's fixture,
 /// through the session for a live card.
@@ -142,6 +144,7 @@ class _GrammarDrillState extends State<GrammarDrill> {
       cell.answer,
       alternates: cell.alternatives,
     ),
+    marksOff: null,
   );
 
   void _check(GrammarCell cell) {
@@ -188,7 +191,8 @@ class _GrammarDrillState extends State<GrammarDrill> {
       incoming: isIncoming(context, Feature.drillGrammar),
       onClose: () => Navigator.maybePop(context),
       moves: (
-        dontKnow: () => setState(() => _answer = (typed: '', graded: null)),
+        dontKnow: () =>
+            setState(() => _answer = (typed: '', graded: null, marksOff: null)),
         check: () => _check(cell),
         next: () => _next(total),
         countWrong: () => _next(total),
@@ -211,10 +215,19 @@ class _GrammarDrillState extends State<GrammarDrill> {
       cell: cell,
       position: session.position,
       total: session.total,
-      answer: given == null ? null : (typed: given.typed, graded: given.graded),
+      answer: given == null
+          ? null
+          : (
+              typed: given.typed,
+              graded: given.graded,
+              marksOff: given.marksOff,
+            ),
       incoming: false,
       inputChoice: session.canTransliterate
           ? InputModeChoice(session: session, onChanged: _controller.clear)
+          : null,
+      wrongLetters: session.asksForScript
+          ? WrongLettersLine(session: session)
           : null,
       latin: session.transliterating,
       reading: session.transliterating ? reading : null,
@@ -254,6 +267,7 @@ class _GrammarDrillState extends State<GrammarDrill> {
     Widget? feedbackOverride,
     bool locked = false,
     Widget? inputChoice,
+    Widget? wrongLetters,
     bool latin = false,
     String? reading,
     bool readingFirst = false,
@@ -303,6 +317,7 @@ class _GrammarDrillState extends State<GrammarDrill> {
                   if (_controller.text.trim().isNotEmpty) moves.check();
                 },
               ),
+              ?wrongLetters,
             ],
       feedback: answer == null
           ? null
@@ -483,7 +498,14 @@ class _GrammarDrillState extends State<GrammarDrill> {
         detail: l10n.feedbackAnswer(shown),
       );
     }
+    final off = answer.marksOff;
     return switch (graded.outcome) {
+      // Right, but the length or the tone was not typed (#2393).
+      AnswerOutcome.exact when off != null => FeedbackBanner(
+        kind: FeedbackKind.close,
+        title: AnswerFeedback.marksLine(l10n, off),
+        detail: l10n.feedbackTypedWritten(answer.typed, shown),
+      ),
       AnswerOutcome.exact => FeedbackBanner(
         kind: FeedbackKind.correct,
         title: l10n.feedbackCorrect,
@@ -503,14 +525,16 @@ class _GrammarDrillState extends State<GrammarDrill> {
         kind: FeedbackKind.wrong,
         title: l10n.feedbackWrong,
         detail:
-            '${l10n.feedbackAnswer(shown)}'
+            '${l10n.feedbackAnswer(shown)}\n'
+            '${l10n.feedbackYouTyped(answer.typed.trim())}'
+            '${off == null ? '' : '\n${AnswerFeedback.marksLine(l10n, off)}'}'
             '${_mistakeLine(l10n, cell, answer.typed)}',
       ),
     };
   }
 
-  /// A line after the answer saying what the wrong answer was, read from the
-  /// cell's own table (#327): another cell's form, or the uninflected word.
+  /// A line after what was typed saying what the wrong answer was, read from
+  /// the cell's own table (#327): another cell's form, or the uninflected word.
   /// Empty, with no line break, for any other wrong answer.
   String _mistakeLine(AppLocalizations l10n, GrammarCell cell, String typed) {
     final mistake = readTableMistake(
