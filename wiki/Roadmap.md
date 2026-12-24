@@ -76,13 +76,11 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 
 ### 0.6.0
 
-6 approved open issues.
+4 approved open issues.
 
 **Enhancements**
 
 - [#617](https://github.com/aaronified/fluenough/issues/617) Courses with no audio: listening passages are required on every unit
-- [#617](https://github.com/aaronified/fluenough/issues/617) Courses with no audio: listening passages are required on every unit
-- [#618](https://github.com/aaronified/fluenough/issues/618) Format gaps for planning: script units, one core id per unit, nothing after B1, empty regions
 - [#618](https://github.com/aaronified/fluenough/issues/618) Format gaps for planning: script units, one core id per unit, nothing after B1, empty regions
 - [#692](https://github.com/aaronified/fluenough/issues/692) Deck tool: similarity warnings, and a Wiktionary import of meanings, dictionary and example sentences
 
@@ -202,6 +200,15 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 - [#2436](https://github.com/aaronified/fluenough/issues/2436) The language menu on Today opens at the left edge, away from its button
 - [#2437](https://github.com/aaronified/fluenough/issues/2437) Web: decks you add (and private decks) are gone after a reload
 - [#2438](https://github.com/aaronified/fluenough/issues/2438) Web: deck-owned files are downloaded but never read, so culture items show no creator
+- [#2439](https://github.com/aaronified/fluenough/issues/2439) Web: "Report a problem" and "Send a bug report" do nothing
+- [#2440](https://github.com/aaronified/fluenough/issues/2440) Web: "Back up now" gives no confirmation and keeps nothing under Recent backups
+- [#2441](https://github.com/aaronified/fluenough/issues/2441) While a course is downloading, or after a download fails, units read "still being written", "about 0 words" or "all learnt"
+- [#2442](https://github.com/aaronified/fluenough/issues/2442) Searching in kanji in the Japanese course says the script is not part of the course
+- [#2443](https://github.com/aaronified/fluenough/issues/2443) Search "corrects" words to unrelated ones, with stray punctuation
+- [#2444](https://github.com/aaronified/fluenough/issues/2444) Search does not find words typed in everyday romanisation (sayonara, lv, ni3hao3)
+- [#2445](https://github.com/aaronified/fluenough/issues/2445) The "Find by type" chips in search only close the search
+- [#2446](https://github.com/aaronified/fluenough/issues/2446) A creator: or year: search shows nothing, not even a message, when Enter is pressed
+- [#2447](https://github.com/aaronified/fluenough/issues/2447) Typing is ignored after choosing a search filter
 - [#169](https://github.com/aaronified/fluenough/issues/169) Lessons that start from songs and films learners already know
 - [#411](https://github.com/aaronified/fluenough/issues/411) Shareable progress image or summary, built from the review log
 - [#520](https://github.com/aaronified/fluenough/issues/520) Regional flavours: a deck per language after A2, noting major regional variations
