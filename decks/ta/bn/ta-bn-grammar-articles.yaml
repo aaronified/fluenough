@@ -3,7 +3,18 @@ id: "ta-bn-grammar-articles"
 kind: "layer"
 core: "ta-grammar-articles"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "\"একটা\" আর শুধু বিশেষ্য: ஒரு (oru)"
+description: "বাংলার \"-টা\"-র মতো কিছু তামিলে নেই; \"একটা\" বোঝাতে ஒரு (oru) বসে। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "grammar", "unreviewed"]
 pattern:
+  name: "শুধু বিশেষ্য"
   slot_name: "রূপ"
+  entries:
+    "veedu": "বাড়ি"
+    "kaar": "গাড়ি"
+    "pena": "কলম"
+    "naay": "কুকুর"
+    "arai": "ঘর"
+    "aasiriyar": "শিক্ষক"
+  notes: "তামিলে বাংলার \"-টা\"-র মতো কিছু নেই। শুধু বিশেষ্য বললে বোঝায় যেটা দুজনেই জানে সেটা, বা সাধারণভাবে জিনিসটা: கார் (kār)। ஒரு (oru) (এক) বসে \"একটা\"-র মতো: ஒரு கார் (oru kār)। স্বর দিয়ে শুরু শব্দের আগে এটা ஓர் (ōr) হয়: ஓர் அறை (ōr aṟai), একটা ঘর। উৎস: ইংরেজি উইকিপিডিয়া, Tamil grammar; ইংরেজি Wiktionary (স্বরের আগের রূপ)।"
