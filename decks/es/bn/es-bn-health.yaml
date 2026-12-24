@@ -24,12 +24,12 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El cansancio es normal después del trabajo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "normal": "স্বাভাবিক" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "normal": "স্বাভাবিক", "del": "-এর, -র" }
   "es-1941":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La energía del sol es limpia.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
   "es-1942":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -98,6 +98,8 @@ cards:
   "es-1951":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
+      "Esta carne tiene mucha grasa.":
+        bases: { "Esta": "এই" }
       "Evito la grasa en la comida.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-1952":
@@ -127,7 +129,7 @@ cards:
       "Quiero un masaje en la espalda.":
         bases: { "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El masaje es muy relajante.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "relajante": "আরাম দেয় এমন" }
   "es-1956":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -139,7 +141,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "Me rompí un hueso del brazo.":
-        bases: { "Me": "আমাকে; আমার", "un": "একটা" }
+        bases: { "Me": "আমাকে; আমার", "un": "একটা", "del": "-এর, -র" }
       "Los huesos son fuertes.":
         bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1958":
@@ -167,11 +169,16 @@ cards:
       "Hago un entrenamiento de media hora.":
         bases: { "un": "একটা", "de": "-এর, -র" }
   "es-1961":
+    native: "প্র্যাকটিস করা; ট্রেনিং করা"
+    bases: { "entrenar": "প্র্যাকটিস করা; ট্রেনিং করা" }
     examples:
       "Entreno tres días a la semana.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases:
+          "Entreno": "প্র্যাকটিস করা; ট্রেনিং করা"
+          "a": "-কে; (কোথাও) দিকে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Entrenamos para la carrera.":
-        bases: { "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Entrenamos": "প্র্যাকটিস করা; ট্রেনিং করা", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1962":
     examples:
       "Me canso mucho en el gimnasio.":
@@ -207,7 +214,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El ritmo del corazón es rápido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
       "Camino a un ritmo tranquilo.":
         bases: { "a": "-কে; (কোথাও) দিকে", "un": "একটা" }
   "es-1969":
@@ -220,12 +227,14 @@ cards:
   "es-1970":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
+      "Siento fatiga después del viaje.":
+        bases: { "del": "-এর, -র" }
       "La fatiga es un síntoma.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা" }
   "es-1971":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El sudor cae por la frente.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cae": "পড়া", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Tengo sudor en la espalda.":
         bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }

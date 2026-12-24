@@ -63,7 +63,7 @@ cards:
       "El cuadro es muy grande.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Pinto un cuadro del mar.":
-        bases: { "un": "একটা" }
+        bases: { "un": "একটা", "del": "-এর, -র" }
   "es-2511":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -82,12 +82,17 @@ cards:
       "La danza es elegante.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2514":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "coro": "গানের দল; কয়্যার" }
     examples:
       "Canto en el coro de la iglesia.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases:
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "coro": "গানের দল; কয়্যার"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "El coro es muy bueno.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "coro": "গানের দল; কয়্যার" }
   "es-2515":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -96,12 +101,12 @@ cards:
       "Mi hermana toca en la orquesta.":
         bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2516":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "instrumento": "বাজনা" }
     examples:
       "El instrumento es de madera.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "instrumento": "বাজনা", "de": "-এর, -র" }
       "Toco un instrumento nuevo.":
-        bases: { "un": "একটা" }
+        bases: { "un": "একটা", "instrumento": "বাজনা" }
   "es-2517":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -137,7 +142,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El espectáculo es esta noche.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "esta": "এই" }
       "Es un espectáculo de luz.":
         bases: { "un": "একটা", "de": "-এর, -র" }
   "es-2522":
@@ -189,7 +194,7 @@ cards:
       "El pincel está sucio.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Pinto con un pincel fino.":
-        bases: { "con": "সঙ্গে", "un": "একটা" }
+        bases: { "con": "সঙ্গে", "un": "একটা", "fino": "মিহি; সরু" }
   "es-2530":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -240,7 +245,7 @@ cards:
   "es-2537":
     examples:
       "Interpreto el papel del rey.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
       "Interpretan la sinfonía con emoción.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
   "es-2538":

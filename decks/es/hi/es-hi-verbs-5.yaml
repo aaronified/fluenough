@@ -12,7 +12,7 @@ cards:
       "La primera etapa es la más difícil.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Pasamos una etapa del viaje en tren.":
-        bases: { "una": "एक", "en": "में" }
+        bases: { "una": "एक", "del": "का", "en": "में" }
   "es-3074":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -24,30 +24,30 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El inicio del curso es en septiembre.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का", "en": "में" }
       "Desde el inicio fue difícil.":
         bases: { "Desde": "से", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-3076":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "fin": "अंत" }
     examples:
       "El fin de semana es largo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "fin": "अंत", "de": "का" }
       "Al fin llegamos a casa.":
-        bases: { "Al": "की ओर; को (a + el)", "a": "को; (किसी जगह) की ओर" }
+        bases: { "Al": "की ओर; को (a + el)", "fin": "अंत", "a": "को; (किसी जगह) की ओर" }
   "es-3077":
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "resultado": "नतीजा; रिज़ल्ट" }
     examples:
       "El resultado es bueno.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "resultado": "नतीजा; रिज़ल्ट" }
       "Esperamos el resultado del examen.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "resultado": "नतीजा; रिज़ल्ट" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "resultado": "नतीजा; रिज़ल्ट", "del": "का" }
   "es-3078":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El fracaso enseña mucho.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Es un fracaso del plan.":
-        bases: { "un": "एक" }
+        bases: { "un": "एक", "del": "का" }
   "es-3079":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -66,7 +66,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La evolución del barrio es lenta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
       "Estudio la evolución de las especies.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
   "es-3082":
@@ -194,11 +194,13 @@ cards:
       "Notan que llueve.":
         bases: { "que": "कि" }
   "es-3104":
+    native: "दिखाई देना"
+    bases: { "aparecer": "दिखाई देना" }
     examples:
       "Aparece un pájaro.":
-        bases: { "un": "एक" }
+        bases: { "Aparece": "दिखाई देना", "un": "एक" }
       "Aparezco en la foto.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Aparezco": "दिखाई देना", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-3105":
     examples:
       "El dinero desaparece.":

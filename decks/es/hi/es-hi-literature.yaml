@@ -17,7 +17,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El poema habla del amor.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
       "Escribo un poema para ti.":
         bases: { "un": "एक", "para": "के लिए", "ti": "तुम" }
   "es-3033":
@@ -52,7 +52,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El párrafo tiene cinco líneas.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "líneas": "पंक्ति; लाइन" }
       "Subrayo un párrafo importante.":
         bases: { "un": "एक" }
   "es-3038":
@@ -123,14 +123,14 @@ cards:
       "El lector cierra el libro.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "La lectora habla del libro.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
   "es-3049":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "lectura": "पढ़ना (शौक़ के तौर पर)" }
     examples:
       "La lectura es un placer.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "lectura": "पढ़ना (शौक़ के तौर पर)", "un": "एक" }
       "Tengo una lectura para hoy.":
-        bases: { "una": "एक", "para": "के लिए" }
+        bases: { "una": "एक", "lectura": "पढ़ना (शौक़ के तौर पर)", "para": "के लिए" }
   "es-3050":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -199,6 +199,6 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El tema del libro es la familia.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El tema es interesante.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }

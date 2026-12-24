@@ -3,238 +3,449 @@ id: "es-hi-illness"
 kind: "layer"
 core: "es-illness"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "बीमारी और डॉक्टर"
+description: "बीमार होने के शब्द: ज़ुकाम, फ़्लू और बुख़ार, दवा की दुकान और दवा, क्या दुख रहा है, और खाँसना, छींकना, ठीक होना और ख़याल रखना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1456":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बीमारी; रोग"
+    notes:
+      "n1": "enfermedad यानी बीमारी, थोड़े दिन की या लंबी। enfermo विशेषण है: बीमार।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "enfermedad": "बीमारी; रोग" }
     examples:
       "Es una enfermedad grave.":
-        bases: { "una": "एक" }
+        native: "यह गंभीर बीमारी है।"
+        bases: { "una": "एक", "enfermedad": "बीमारी; रोग", "grave": "गंभीर" }
       "La enfermedad dura una semana.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
+        native: "बीमारी एक हफ़्ता रहती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "enfermedad": "बीमारी; रोग", "una": "एक" }
   "es-1457":
+    native: "बीमार पड़ना"
+    notes: { "n1": "enfermar यानी बीमार पड़ना। yo वाला रूप enfermo है।" }
+    bases: { "enfermar": "बीमार पड़ना" }
     examples:
       "Me enfermo en invierno.":
-        bases: { "Me": "मुझे; मुझको", "en": "में" }
+        native: "मैं सर्दियों में बीमार पड़ता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "enfermo": "बीमार पड़ना", "en": "में" }
+      "Mi hijo enfermó ayer.":
+        native: "मेरा बेटा कल बीमार पड़ गया।"
+        bases: { "enfermó": "बीमार पड़ना" }
   "es-1458":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ज़ुकाम; सर्दी"
+    notes: { "n1": "el resfriado आम ज़ुकाम है, नाक बहना और गला ख़राब।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "resfriado": "ज़ुकाम; सर्दी" }
     examples:
       "Tengo un resfriado.":
-        bases: { "un": "एक" }
+        native: "मुझे ज़ुकाम हो गया है।"
+        bases: { "un": "एक", "resfriado": "ज़ुकाम; सर्दी" }
       "El resfriado dura tres días.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ज़ुकाम तीन दिन रहता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "resfriado": "ज़ुकाम; सर्दी" }
   "es-1459":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "फ़्लू"
+    notes:
+      "n1": "la gripe यानी फ़्लू, ज़ुकाम से तेज़, बुख़ार और बदन दर्द के साथ।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "gripe": "फ़्लू" }
     examples:
+      "Tiene gripe.":
+        native: "उसे फ़्लू है।"
+        bases: { "gripe": "फ़्लू" }
       "La gripe es muy común en invierno.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "सर्दियों में फ़्लू बहुत आम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "gripe": "फ़्लू", "común": "आम", "en": "में" }
   "es-1460":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बुख़ार"
+    notes: { "n1": "la fiebre यानी बुख़ार। tener fiebre यानी बुख़ार होना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "fiebre": "बुख़ार" }
     examples:
+      "Tengo fiebre y frío.":
+        native: "मुझे बुख़ार है और ठंड लग रही है।"
+        bases: { "fiebre": "बुख़ार" }
       "La fiebre sube por la noche.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए" }
+        native: "रात को बुख़ार बढ़ता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "fiebre": "बुख़ार", "por": "के लिए" }
   "es-1461":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "खाँसी"
+    notes: { "n1": "la tos यानी खाँसी। tener tos यानी खाँसी होना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tos": "खाँसी" }
     examples:
+      "Tengo mucha tos.":
+        native: "मुझे बहुत खाँसी है।"
+        bases: { "tos": "खाँसी" }
       "La tos no para":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "खाँसी रुक नहीं रही।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tos": "खाँसी", "para": "रुकना; रोकना" }
   "es-1462":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "दाढ़ (दाँत)"
+    notes:
+      "n1": "la muela यानी पीछे का दाँत, दाढ़। dolor de muela यानी दाँत का दर्द।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "muela": "दाढ़ (दाँत)" }
     examples:
       "Me duele la muela.":
-        bases: { "Me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरा दाँत दुख रहा है।"
+        bases: { "Me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)", "muela": "दाढ़ (दाँत)" }
       "Voy al dentista por la muela.":
-        bases: { "al": "की ओर; को (a + el)", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं दाँत के लिए डॉक्टर के पास जाता हूँ।"
+        bases:
+          "al": "की ओर; को (a + el)"
+          "dentista": "दाँतों का डॉक्टर"
+          "por": "के लिए"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "muela": "दाढ़ (दाँत)"
   "es-1463":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "चिकित्सा; दवा"
+    notes:
+      "n1": "la medicina यानी चिकित्सा विज्ञान, और दवा भी। दवा के लिए ज़्यादा medicamento कहते हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "medicina": "चिकित्सा; दवा" }
     examples:
       "La medicina es para la tos.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "para": "के लिए" }
+        native: "यह दवा खाँसी की है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "medicina": "चिकित्सा; दवा", "para": "के लिए" }
+      "¿Tomas alguna medicina?":
+        native: "तुम कोई दवा लेते हो?"
+        bases: { "alguna": "कोई", "medicina": "चिकित्सा; दवा" }
   "es-1464":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "दवा"
+    notes: { "n1": "el medicamento यानी दवा की दुकान से मिली दवा।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "medicamento": "दवा" }
     examples:
       "El medicamento está en la farmacia.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दवा, दवा की दुकान में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "medicamento": "दवा", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Tomo el medicamento dos veces.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं दवा दो बार लेता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "medicamento": "दवा" }
   "es-1465":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "गोली; टैबलेट"
+    notes: { "n1": "la pastilla यानी गोली, पानी के साथ निगलते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pastilla": "गोली; टैबलेट" }
     examples:
       "Tomo una pastilla con agua.":
-        bases: { "una": "एक", "con": "के साथ" }
+        native: "मैं पानी के साथ गोली लेता हूँ।"
+        bases: { "una": "एक", "pastilla": "गोली; टैबलेट", "con": "के साथ" }
       "La pastilla es amarilla.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "गोली पीली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "pastilla": "गोली; टैबलेट" }
   "es-1466":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सिरप"
+    notes: { "n1": "el jarabe यानी पीने वाली दवा, अक्सर मीठी, खाँसी की।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "jarabe": "सिरप" }
     examples:
       "Tomo jarabe para la tos.":
-        bases: { "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं खाँसी का सिरप लेता हूँ।"
+        bases: { "jarabe": "सिरप", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El jarabe es dulce.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "सिरप मीठा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "jarabe": "सिरप" }
   "es-1467":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "फ़ार्मासिस्ट"
+    notes: { "n1": "el farmacéutico दवा की दुकान में काम करता है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "farmacéutico": "फ़ार्मासिस्ट" }
     examples:
       "El farmacéutico me da el jarabe.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "me": "मुझे; मुझको" }
+        native: "फ़ार्मासिस्ट मुझे सिरप देता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "farmacéutico": "फ़ार्मासिस्ट", "me": "मुझे; मुझको", "da": "देना" }
       "El farmacéutico habla inglés.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "फ़ार्मासिस्ट अंग्रेज़ी बोलता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "farmacéutico": "फ़ार्मासिस्ट" }
   "es-1468":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "डॉक्टर"
+    notes:
+      "n1": "el doctor यानी इलाज करने वाला डॉक्टर। महिला के लिए la doctora।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "doctor": "डॉक्टर" }
     examples:
       "El doctor me examina":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "me": "मुझे; मुझको" }
+        native: "डॉक्टर मुझे जाँचते हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "doctor": "डॉक्टर", "me": "मुझे; मुझको", "examina": "जाँचना" }
       "Llamo al doctor.":
-        bases: { "al": "की ओर; को (a + el)" }
+        native: "मैं डॉक्टर को फ़ोन करता हूँ।"
+        bases: { "al": "की ओर; को (a + el)", "doctor": "डॉक्टर" }
   "es-1469":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "इमरजेंसी"
+    notes:
+      "n1": "la urgencia यानी इमरजेंसी। urgencias यानी अस्पताल का इमरजेंसी विभाग।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "urgencia": "इमरजेंसी" }
     examples:
       "Voy a urgencias.":
-        bases: { "a": "को; (किसी जगह) की ओर" }
+        native: "मैं इमरजेंसी में जाता हूँ।"
+        bases: { "a": "को; (किसी जगह) की ओर", "urgencias": "इमरजेंसी" }
       "Es una urgencia.":
-        bases: { "una": "एक" }
+        native: "यह इमरजेंसी है।"
+        bases: { "una": "एक", "urgencia": "इमरजेंसी" }
   "es-1470":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "लक्षण"
+    notes: { "n1": "el síntoma यानी बीमारी का लक्षण, जैसे बुख़ार या खाँसी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "síntoma": "लक्षण" }
     examples:
       "El síntoma principal es la fiebre.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुख्य लक्षण बुख़ार है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "síntoma": "लक्षण", "principal": "मुख्य", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Los síntomas son tos y dolor.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "लक्षण खाँसी और दर्द हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "síntomas": "लक्षण" }
   "es-1471":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "घाव; चोट"
+    notes: { "n1": "la herida यानी घाव, चमड़ी का कटना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "herida": "घाव; चोट" }
     examples:
       "Tengo una herida en la mano.":
-        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरे हाथ में चोट लगी है।"
+        bases: { "una": "एक", "herida": "घाव; चोट", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La herida es pequeña.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घाव छोटा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "herida": "घाव; चोट" }
   "es-1472":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पट्टी; बैंडेज"
+    notes: { "n1": "la venda यानी घाव पर लपेटने की पट्टी।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "venda": "पट्टी; बैंडेज" }
     examples:
       "Pongo una venda en la herida.":
-        bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं घाव पर पट्टी बाँधता हूँ।"
+        bases: { "Pongo": "रखना; डालना", "una": "एक", "venda": "पट्टी; बैंडेज", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La venda está floja.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "पट्टी ढीली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "venda": "पट्टी; बैंडेज", "floja": "ढीला" }
   "es-1473":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "टीका; वैक्सीन"
+    notes: { "n1": "la vacuna यानी टीका, बीमारी से बचाने वाला इंजेक्शन।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "vacuna": "टीका; वैक्सीन" }
     examples:
       "Me pongo la vacuna.":
-        bases: { "Me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं टीका लगवाता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "pongo": "रखना; डालना", "la": "(स्त्रीलिंग का आर्टिकल)", "vacuna": "टीका; वैक्सीन" }
       "La vacuna es gratis.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "टीका मुफ़्त है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "vacuna": "टीका; वैक्सीन" }
   "es-1474":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "चक्कर; मितली"
+    notes: { "n1": "el mareo यानी चक्कर आना, या कार या नाव में जी मिचलाना।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "mareo": "चक्कर; मितली" }
     examples:
       "Tengo un mareo.":
-        bases: { "un": "एक" }
+        native: "मुझे चक्कर आ रहा है।"
+        bases: { "un": "एक", "mareo": "चक्कर; मितली" }
       "El mareo pasa pronto.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चक्कर जल्दी ठीक हो जाता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "mareo": "चक्कर; मितली", "pasa": "देना (बढ़ाना)" }
   "es-1475":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मितली"
+    notes: { "n1": "la náusea यानी जी मिचलाना, उलटी जैसा लगना। बहुवचन náuseas।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "náusea": "मितली" }
     examples:
+      "Siento náuseas.":
+        native: "मेरा जी मिचला रहा है।"
+        bases: { "Siento": "लगना; महसूस होना", "náuseas": "मितली" }
       "Tengo náuseas después de comer.":
-        bases: { "de": "का" }
+        native: "खाने के बाद मेरा जी मिचलाता है।"
+        bases: { "náuseas": "मितली", "de": "का" }
   "es-1476":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "उलटी"
+    notes: { "n1": "el vómito यानी उलटी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "vómito": "उलटी" }
     examples:
       "Tuve un vómito.":
-        bases: { "un": "एक" }
+        native: "मुझे उलटी हुई।"
+        bases: { "un": "एक", "vómito": "उलटी" }
       "El vómito es un síntoma.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        native: "उलटी एक लक्षण है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "vómito": "उलटी", "un": "एक" }
   "es-1477":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "एलर्जी"
+    notes: { "n1": "la alergia यानी एलर्जी, हवा या खाने की किसी चीज़ से।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "alergia": "एलर्जी" }
     examples:
       "Tengo alergia al polen.":
-        bases: { "al": "की ओर; को (a + el)" }
+        native: "मुझे पराग से एलर्जी है।"
+        bases: { "alergia": "एलर्जी", "al": "की ओर; को (a + el)", "polen": "पराग" }
       "La alergia es fuerte.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "एलर्जी तेज़ है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "alergia": "एलर्जी" }
   "es-1478":
+    native: "जिसे एलर्जी हो"
+    notes: { "n1": "alérgico यानी जिसे एलर्जी हो। संज्ञा से मिलता है: alérgica।" }
+    bases: { "alérgico": "जिसे एलर्जी हो" }
     examples:
       "Soy alérgica al huevo.":
-        bases: { "al": "की ओर; को (a + el)" }
+        native: "मुझे अंडे से एलर्जी है। (महिला)"
+        bases: { "alérgica": "जिसे एलर्जी हो", "al": "की ओर; को (a + el)" }
       "Es alérgico a la leche.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "उसे दूध से एलर्जी है।"
+        bases: { "alérgico": "जिसे एलर्जी हो", "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1479":
+    native: "खाँसना"
+    notes: { "n1": "toser यानी खाँसना। संज्ञा tos है।" }
+    bases: { "toser": "खाँसना" }
     examples:
       "Toso mucho por la noche.":
-        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं रात को बहुत खाँसता हूँ।"
+        bases: { "Toso": "खाँसना", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Toses mucho.":
+        native: "तुम बहुत खाँसते हो।"
+        bases: { "Toses": "खाँसना" }
   "es-1480":
+    native: "छींकना"
+    notes: { "n1": "estornudar यानी छींकना।" }
+    bases: { "estornudar": "छींकना" }
     examples:
       "Estornudo siempre con el polen.":
-        bases: { "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "पराग से मुझे हमेशा छींक आती है।"
+        bases: { "Estornudo": "छींकना", "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)", "polen": "पराग" }
+      "Estornudo mucho.":
+        native: "मुझे बहुत छींकें आती हैं।"
+        bases: { "Estornudo": "छींकना" }
   "es-1481":
+    native: "पसीना आना"
+    notes: { "n1": "sudar यानी गरमी या बुख़ार से पसीना आना।" }
+    bases: { "sudar": "पसीना आना" }
     examples:
       "Sudo mucho en verano.":
-        bases: { "en": "में" }
+        native: "गर्मियों में मुझे बहुत पसीना आता है।"
+        bases: { "Sudo": "पसीना आना", "en": "में" }
       "Sudo con la fiebre.":
-        bases: { "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "बुख़ार में मुझे पसीना आता है।"
+        bases: { "Sudo": "पसीना आना", "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1482":
+    native: "काँपना"
+    notes:
+      "n1": "temblar का मूल बदलता है: tiemblo, tiembla। मतलब ठंड या डर से काँपना।"
+    bases: { "temblar": "काँपना" }
     examples:
       "Tiemblo de frío.":
-        bases: { "de": "का" }
+        native: "मैं ठंड से काँप रहा हूँ।"
+        bases: { "Tiemblo": "काँपना", "de": "का" }
       "La mano tiembla":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हाथ काँपता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tiembla": "काँपना" }
   "es-1483":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "आराम"
+    notes: { "n1": "el reposo यानी ठीक होने के लिए बिस्तर पर या घर में आराम।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "reposo": "आराम" }
     examples:
+      "Necesito reposo.":
+        native: "मुझे आराम की ज़रूरत है।"
+        bases: { "reposo": "आराम" }
       "El médico dice reposo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "डॉक्टर आराम करने को कहते हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "dice": "कहना; बताना", "reposo": "आराम" }
   "es-1484":
+    native: "ठीक करना; चंगा करना"
+    notes: { "n1": "curar यानी बीमारी या घाव ठीक करना।" }
+    bases: { "curar": "ठीक करना; चंगा करना" }
     examples:
       "El jarabe cura la tos.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सिरप से खाँसी ठीक होती है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "cura": "ठीक करना; चंगा करना"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "El médico cura a mi hijo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर" }
+        native: "डॉक्टर मेरे बेटे का इलाज करते हैं।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "cura": "ठीक करना; चंगा करना"
+          "a": "को; (किसी जगह) की ओर"
   "es-1485":
+    native: "ठीक होना; सुधारना"
+    notes: { "n1": "mejorar यानी ठीक होना, या कुछ बेहतर करना।" }
+    bases: { "mejorar": "ठीक होना; सुधारना" }
     examples:
       "Mejoro con el reposo.":
-        bases: { "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "आराम से मैं ठीक हो रहा हूँ।"
+        bases: { "Mejoro": "ठीक होना; सुधारना", "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)" }
       "La salud mejora cada día.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सेहत हर दिन सुधर रही है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "mejora": "ठीक होना; सुधारना" }
   "es-1486":
     native: "और बिगड़ना"
+    notes: { "n1": "empeorar यानी और बिगड़ना। mejorar का उलटा।" }
     bases: { "empeorar": "और बिगड़ना" }
     examples:
       "Empeora por la noche.":
         native: "रात को हालत और बिगड़ जाती है।"
         bases: { "Empeora": "और बिगड़ना", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Mi tos empeora":
+        native: "मेरी खाँसी बढ़ रही है।"
         bases: { "empeora": "और बिगड़ना" }
   "es-1487":
+    native: "ख़याल रखना; देखभाल करना"
+    notes: { "n1": "cuidar यानी बीमार का या किसी चीज़ का ख़याल रखना।" }
+    bases: { "cuidar": "ख़याल रखना; देखभाल करना" }
     examples:
       "Cuido a mi madre.":
-        bases: { "a": "को; (किसी जगह) की ओर" }
+        native: "मैं माँ का ख़याल रखता हूँ।"
+        bases: { "Cuido": "ख़याल रखना; देखभाल करना", "a": "को; (किसी जगह) की ओर" }
       "Cuidar la salud es importante.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सेहत का ख़याल रखना ज़रूरी है।"
+        bases: { "Cuidar": "ख़याल रखना; देखभाल करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1488":
+    native: "सेहत; स्वास्थ्य"
+    notes: { "n1": "la salud यानी सेहत, शरीर और मन की हालत।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "salud": "सेहत; स्वास्थ्य" }
     examples:
       "La salud es lo primero.":
+        native: "सेहत सबसे पहले है।"
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "salud": "सेहत; स्वास्थ्य", "lo": "वह (चीज़)" }
       "Cuido mi salud.":
+        native: "मैं अपनी सेहत का ख़याल रखता हूँ।"
         bases: { "salud": "सेहत; स्वास्थ्य" }
   "es-1489":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "डॉक्टर से मिलना; क्लिनिक"
+    notes: { "n1": "la consulta यानी पहले से तय करके डॉक्टर से मिलना।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "consulta": "डॉक्टर से मिलना; क्लिनिक" }
     examples:
       "Tengo una consulta a las diez.":
-        bases: { "una": "एक", "a": "को; (किसी जगह) की ओर", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "दस बजे मुझे डॉक्टर को दिखाना है।"
+        bases:
+          "una": "एक"
+          "consulta": "डॉक्टर से मिलना; क्लिनिक"
+          "a": "को; (किसी जगह) की ओर"
+          "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "La consulta es con el doctor.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "con": "के साथ", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "यह मुलाक़ात डॉक्टर के साथ है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "consulta": "डॉक्टर से मिलना; क्लिनिक"
+          "con": "के साथ"
+          "el": "(पुल्लिंग का आर्टिकल)"
   "es-1490":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ख़ून"
+    notes: { "n1": "la sangre यानी शरीर का लाल ख़ून।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "sangre": "ख़ून" }
     examples:
       "Hay sangre en la herida.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घाव पर ख़ून है।"
+        bases: { "Hay": "होना (मौजूद)", "sangre": "ख़ून", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "La sangre es roja.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "ख़ून लाल होता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "sangre": "ख़ून" }
   "es-1491":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ब्लड प्रेशर"
+    notes:
+      "n1": "la tensión यानी ब्लड प्रेशर, जो डॉक्टर नापते हैं; 'टेंशन' यानी चिंता नहीं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tensión": "ब्लड प्रेशर" }
     examples:
       "Tengo la tensión alta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "alta": "ऊँचाई पर; ऊँचा" }
+        native: "मेरा ब्लड प्रेशर ज़्यादा है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "tensión": "ब्लड प्रेशर", "alta": "ऊँचाई पर; ऊँचा" }
       "El doctor mide la tensión.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "डॉक्टर ब्लड प्रेशर नापते हैं।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "mide": "नापना"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "tensión": "ब्लड प्रेशर"
   "es-1492":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कान (अंदर का); सुनने की शक्ति"
+    notes: { "n1": "el oído यानी अंदर का कान, और सुनने की शक्ति भी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "oído": "कान (अंदर का); सुनने की शक्ति" }
     examples:
       "Me duele el oído.":
-        bases: { "Me": "मुझे; मुझको", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरा कान दुख रहा है।"
+        bases:
+          "Me": "मुझे; मुझको"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "oído": "कान (अंदर का); सुनने की शक्ति"
+      "Tengo buen oído.":
+        native: "मेरे कान तेज़ हैं।"
+        bases: { "oído": "कान (अंदर का); सुनने की शक्ति" }

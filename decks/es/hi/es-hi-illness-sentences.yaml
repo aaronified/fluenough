@@ -3,20 +3,75 @@ id: "es-hi-illness-sentences"
 kind: "layer"
 core: "es-illness-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: बीमारी और डॉक्टर"
+description: "बीमार होने और डॉक्टर के पास जाने पर नौ वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1493":
+    notes:
+      "n1": "doler, gustar की तरह चलता है: जो हिस्सा दुखता है वही कर्ता है, इसलिए me duele la cabeza यानी मेरा सिर दुख रहा है।"
+    native: "मुझे बुख़ार है और सिर दुख रहा है।"
     bases: { "me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "resfriado": { "why": "resfriado यानी ज़ुकाम, आम बीमारी।" }
+      "gripe": { "why": "gripe यानी फ़्लू, ज़्यादा तेज़ बीमारी।" }
   "es-1494":
-    bases: { "El": "(पुल्लिंग का आर्टिकल)", "me": "मुझे; मुझको", "una": "एक" }
+    notes: { "n1": "यहाँ me यानी 'मुझे': el médico me da, डॉक्टर मुझे देते हैं।" }
+    native: "डॉक्टर मुझे पर्ची देते हैं।"
+    bases: { "El": "(पुल्लिंग का आर्टिकल)", "me": "मुझे; मुझको", "da": "देना", "una": "एक", "receta": "डॉक्टर की पर्ची" }
+    confusables:
+      "farmacia": { "why": "farmacia यानी दवा की दुकान, जहाँ से दवा ख़रीदते हैं।" }
+      "medicamento": { "why": "medicamento यानी दवा।" }
   "es-1495":
+    notes:
+      "n1": "गोली या ड्रिंक के साथ tomar यानी लेना: tomo una pastilla, मैं गोली लेता हूँ।"
+    native: "मैं पानी के साथ गोली लेता हूँ।"
     bases: { "una": "एक", "con": "के साथ" }
+    confusables:
+      "jarabe": { "why": "jarabe पीने वाली दवा है, गोली नहीं।" }
+      "vacuna": { "why": "vacuna यानी बीमारी से बचाने वाला टीका।" }
+  "es-1496":
+    notes:
+      "n1": "यहाँ mucho क्रिया के बाद है, इसलिए -o ही रहता है: estornudo mucho।"
+    native: "मुझे खाँसी है और बहुत छींकें आ रही हैं।"
+    confusables:
+      "alergia": { "why": "alergia यानी एलर्जी, छींकों की वजह।" }
+      "toser": { "why": "toser यानी खाँसना, क्रिया।" }
   "es-1497":
+    notes: { "n1": "बदल सकने वाली हालत के लिए estar: está limpia, साफ़ है।" }
+    native: "घाव साफ़ है और उस पर पट्टी है।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "una": "एक" }
+    confusables:
+      "sangre": { "why": "sangre यानी 'ख़ून', 'घाव' नहीं।" }
+      "mareo": { "why": "mareo यानी चक्कर आना, अलग तकलीफ़।" }
   "es-1498":
+    notes:
+      "n1": "urgencias (इमरजेंसी विभाग) बहुवचन में आता है और बिना आर्टिकल के।"
+    native: "मैं इमरजेंसी में जा रहा हूँ क्योंकि मैं ठीक नहीं हो रहा।"
     bases: { "a": "को; (किसी जगह) की ओर", "porque": "क्योंकि" }
+    confusables:
+      "consulta": { "why": "consulta यानी पहले से तय डॉक्टर की मुलाक़ात।" }
+      "cita": { "why": "cita यानी पहले से लिया अपॉइंटमेंट।" }
+  "es-4606":
+    notes: { "n1": "tener fiebre में आर्टिकल नहीं लगता।" }
+    native: "मुझे बुख़ार है।"
+    confusables:
+      "tos": { "why": "tos यानी खाँसी, दूसरा लक्षण।" }
+      "gripe": { "why": "gripe यानी फ़्लू, वह बीमारी जिसमें बुख़ार हो सकता है।" }
   "es-4607":
-    bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes: { "n1": "महिला alérgica कहती है; अंत बोलने वाले से मिलता है।" }
+    native: "मुझे पेनिसिलिन से एलर्जी है।"
+    bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "penicilina": "पेनिसिलिन" }
+    confusables:
+      "alergia": { "why": "alergia यानी एलर्जी, संज्ञा; alérgico विशेषण है।" }
+      "enfermedad": { "why": "enfermedad यानी बीमारी, जो एलर्जी से अलग है।" }
   "es-4608":
+    notes:
+      "n1": "necesito un médico में पुल्लिंग रूप है; महिला डॉक्टर una médica है।"
+    native: "मुझे डॉक्टर की ज़रूरत है।"
     bases: { "un": "एक" }
+    confusables:
+      "doctor": { "why": "doctor भी डॉक्टर है, पर médico ज़्यादा चलता है।" }
+      "farmaceutico":
+        why: "farmacéutico यानी फ़ार्मासिस्ट, जो दवा देता है, जाँच नहीं करता।"

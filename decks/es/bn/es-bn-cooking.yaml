@@ -3,230 +3,436 @@ id: "es-bn-cooking"
 kind: "layer"
 core: "es-cooking"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "রান্না"
+description: "রান্নাঘর আর রেসিপির শব্দ: হাঁড়ি, কড়াই আর ওভেন, উপকরণ আর চামচের মাপ, আর খোসা ছাড়ানো, কুচোনো, ফোটানো, মেশানো আর গরম করার ক্রিয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1302":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "রেসিপি"
+    notes: { "n1": "receta মানে রেসিপি, রান্নার উপকরণ আর নিয়ম।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "receta": "রেসিপি" }
     examples:
       "Esta receta es de mi abuela.":
-        bases: { "de": "-এর, -র" }
+        native: "এই রেসিপিটা আমার ঠাকুমার।"
+        bases: { "Esta": "এই", "receta": "রেসিপি", "de": "-এর, -র" }
       "Leo la receta antes de cocinar.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "রান্না করার আগে আমি রেসিপিটা পড়ি।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "receta": "রেসিপি", "de": "-এর, -র" }
   "es-1303":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "উপকরণ"
+    notes:
+      "n1": "ingrediente মানে রান্নায় দেওয়ার একটা জিনিস। বহুবচন ingredientes।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ingrediente": "উপকরণ" }
     examples:
       "El ingrediente principal es el ajo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "প্রধান উপকরণ হলো রসুন।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ingrediente": "উপকরণ", "principal": "প্রধান" }
       "Falta un ingrediente.":
-        bases: { "un": "একটা" }
+        native: "একটা উপকরণ নেই।"
+        bases: { "Falta": "কম পড়া; না থাকা", "un": "একটা", "ingrediente": "উপকরণ" }
   "es-1304":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বড় এক চামচ (মাপ)"
+    notes:
+      "n1": "cucharada মানে ভরা বড় চামচ, রেসিপির মাপ। ছোটটা হলো cucharadita।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cucharada": "বড় এক চামচ (মাপ)" }
     examples:
       "Una cucharada de aceite, por favor.":
-        bases: { "Una": "একটা", "de": "-এর, -র", "por": "জন্য", "favor": "অনুগ্রহ" }
+        native: "এক চামচ তেল, প্লিজ।"
+        bases: { "Una": "একটা", "cucharada": "বড় এক চামচ (মাপ)", "de": "-এর, -র", "por": "জন্য", "favor": "অনুগ্রহ" }
       "Añado dos cucharadas de sal.":
-        bases: { "de": "-এর, -র" }
+        native: "আমি দু চামচ নুন দিই।"
+        bases: { "cucharadas": "বড় এক চামচ (মাপ)", "de": "-এর, -র" }
   "es-1305":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "চা চামচ (মাপ)"
+    notes: { "n1": "cucharadita মানে চা চামচ, cucharada-র চেয়ে ছোট মাপ।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cucharadita": "চা চামচ (মাপ)" }
     examples:
       "Una cucharadita de azúcar es suficiente.":
-        bases: { "Una": "একটা", "de": "-এর, -র" }
+        native: "এক চা চামচ চিনিই যথেষ্ট।"
+        bases: { "Una": "একটা", "cucharadita": "চা চামচ (মাপ)", "de": "-এর, -র" }
       "Pongo media cucharadita de sal.":
-        bases: { "de": "-এর, -র" }
+        native: "আমি আধ চা চামচ নুন দিই।"
+        bases: { "Pongo": "রাখা; দেওয়া", "cucharadita": "চা চামচ (মাপ)", "de": "-এর, -র" }
   "es-1306":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "রসুন"
+    notes:
+      "n1": "el ajo মানে রসুন, কোয়া দেওয়া। un diente de ajo মানে এক কোয়া।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ajo": "রসুন" }
     examples:
       "Pelo el ajo y lo pico":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "lo": "ওটা" }
+        native: "আমি রসুনের খোসা ছাড়িয়ে কুচোই।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ajo": "রসুন", "lo": "ওটা" }
       "El ajo es muy fuerte.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "রসুনের খুব ঝাঁঝ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ajo": "রসুন" }
   "es-1307":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "লেবু"
+    notes: { "n1": "el limón মানে লেবু, টক, পানীয় আর স্যালাডে দেয়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "limón": "লেবু" }
     examples:
       "Pongo limón en la ensalada.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি স্যালাডে লেবু দিই।"
+        bases: { "Pongo": "রাখা; দেওয়া", "limón": "লেবু", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El limón es ácido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "লেবুটা টক।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "limón": "লেবু" }
   "es-1308":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ক্যাপসিকাম"
+    notes:
+      "n1": "el pimiento মানে ক্যাপসিকাম। pimienta হলো গোলমরিচ, আলাদা শব্দ।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pimiento": "ক্যাপসিকাম" }
     examples:
       "El pimiento es verde.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ক্যাপসিকামটা সবুজ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "pimiento": "ক্যাপসিকাম" }
       "Cortamos el pimiento en tiras.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "আমরা ক্যাপসিকাম লম্বা ফালি করে কাটি।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pimiento": "ক্যাপসিকাম", "en": "মধ্যে", "tiras": "ফালি" }
   "es-1309":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মাশরুম"
+    notes: { "n1": "el champiñón মানে মাশরুম। বহুবচন champiñones।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "champiñón": "মাশরুম" }
     examples:
       "Los champiñones son buenos con ajo.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "con": "সঙ্গে" }
+        native: "রসুন দিয়ে মাশরুম ভালো লাগে।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "champiñones": "মাশরুম", "con": "সঙ্গে" }
       "Compro champiñones en el mercado.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি বাজার থেকে মাশরুম কিনি।"
+        bases: { "champiñones": "মাশরুম", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1310":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ফ্রাইং প্যান"
+    notes:
+      "n1": "la sartén মানে ডিম আর মাংস ভাজার চ্যাপটা, হাতল দেওয়া প্যান।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sartén": "ফ্রাইং প্যান" }
     examples:
       "Pongo el aceite en la sartén.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি ফ্রাইং প্যানে তেল দিই।"
+        bases:
+          "Pongo": "রাখা; দেওয়া"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "sartén": "ফ্রাইং প্যান"
       "La sartén está caliente.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ফ্রাইং প্যানটা গরম।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sartén": "ফ্রাইং প্যান" }
   "es-1311":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "হাঁড়ি; ডেকচি"
+    notes: { "n1": "la olla মানে জল, স্যুপ বা ভাতের গভীর হাঁড়ি।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "olla": "হাঁড়ি; ডেকচি" }
     examples:
       "La sopa está en la olla.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "স্যুপটা হাঁড়িতে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "olla": "হাঁড়ি; ডেকচি" }
       "Pongo el agua en la olla.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি হাঁড়িতে জল দিই।"
+        bases:
+          "Pongo": "রাখা; দেওয়া"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "olla": "হাঁড়ি; ডেকচি"
   "es-1312":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ক্যাসেরোল; মাটির পাত্র"
+    notes: { "n1": "la cazuela মানে ওভেন বা উনুনে ঝোলের রান্নার পাত্র।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cazuela": "ক্যাসেরোল; মাটির পাত্র" }
     examples:
       "Cocino el pollo en una cazuela.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "una": "একটা" }
+        native: "আমি ক্যাসেরোলে মুরগি রান্না করি।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "una": "একটা", "cazuela": "ক্যাসেরোল; মাটির পাত্র" }
       "La cazuela es grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ক্যাসেরোলটা বড়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cazuela": "ক্যাসেরোল; মাটির পাত্র" }
   "es-1313":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "মাইক্রোওয়েভ"
+    notes: { "n1": "el microondas মানে মাইক্রোওয়েভ, চটপট গরম করতে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "microondas": "মাইক্রোওয়েভ" }
     examples:
       "Caliento la sopa en el microondas.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি মাইক্রোওয়েভে স্যুপ গরম করি।"
+        bases:
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "microondas": "মাইক্রোওয়েভ"
       "El microondas está en la cocina.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মাইক্রোওয়েভটা রান্নাঘরে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "microondas": "মাইক্রোওয়েভ"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1314":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ফ্রিজ"
+    notes: { "n1": "la nevera মানে ফ্রিজ, খাবার ঠান্ডা রাখে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nevera": "ফ্রিজ" }
     examples:
       "La leche está en la nevera.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "দুধটা ফ্রিজে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "nevera": "ফ্রিজ" }
       "Pongo el pastel en la nevera.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি কেকটা ফ্রিজে রাখি।"
+        bases:
+          "Pongo": "রাখা; দেওয়া"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "nevera": "ফ্রিজ"
   "es-1315":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "সিঙ্ক"
+    notes: { "n1": "el fregadero মানে রান্নাঘরের সিঙ্ক, যেখানে বাসন মাজে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "fregadero": "সিঙ্ক" }
     examples:
       "Los platos están en el fregadero.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বাসনগুলো সিঙ্কে।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "fregadero": "সিঙ্ক" }
       "Lavo los platos en el fregadero.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি সিঙ্কে বাসন মাজি।"
+        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "fregadero": "সিঙ্ক" }
   "es-1316":
+    native: "ফোটানো; ফোটা"
+    notes:
+      "n1": "hervir মানে ফোটানো বা ফোটা। মূল বদলায়: hierve, hiervo। agua hirviendo মানে ফুটন্ত জল।"
+    bases: { "hervir": "ফোটানো; ফোটা" }
     examples:
       "El agua hierve a cien grados.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "a": "-কে; (কোথাও) দিকে" }
+        native: "জল একশো ডিগ্রিতে ফোটে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "hierve": "ফোটানো; ফোটা", "a": "-কে; (কোথাও) দিকে" }
       "Hiervo el agua para la pasta.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি পাস্তার জন্য জল ফোটাই।"
+        bases:
+          "Hiervo": "ফোটানো; ফোটা"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "para": "জন্য"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1317":
+    native: "রোস্ট করা; ঝলসানো"
+    notes: { "n1": "asar মানে জল ছাড়া ওভেনে বা আগুনে রান্না করা।" }
+    bases: { "asar": "রোস্ট করা; ঝলসানো" }
     examples:
       "Asamos la carne en el horno.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমরা ওভেনে মাংস রোস্ট করি।"
+        bases:
+          "Asamos": "রোস্ট করা; ঝলসানো"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "en": "মধ্যে"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
       "Asan el pollo con limón.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
+        native: "ওরা লেবু দিয়ে মুরগি রোস্ট করে।"
+        bases: { "Asan": "রোস্ট করা; ঝলসানো", "el": "(পুংলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
   "es-1318":
+    native: "কুচোনো"
+    notes:
+      "n1": "picar মানে ছোট ছোট করে কুচোনো। হুল ফোটানো বা কামড়ানোও picar।"
+    bases: { "picar": "কুচোনো" }
     examples:
       "Pico la cebolla muy fina.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি পেঁয়াজ খুব মিহি করে কুচোই।"
+        bases: { "Pico": "কুচোনো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fina": "মিহি; সরু" }
       "Pica el ajo y la cebolla.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "রসুন আর পেঁয়াজ কুচিয়ে নাও।"
+        bases: { "Pica": "কুচোনো", "el": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1319":
+    native: "খোসা ছাড়ানো"
+    notes: { "n1": "pelar মানে ফল বা সবজির খোসা ছাড়ানো।" }
+    bases: { "pelar": "খোসা ছাড়ানো" }
     examples:
       "Pelo las patatas.":
-        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি আলুর খোসা ছাড়াই।"
+        bases: { "Pelo": "খোসা ছাড়ানো", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Pelamos la naranja.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমরা কমলালেবুর খোসা ছাড়াই।"
+        bases: { "Pelamos": "খোসা ছাড়ানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1320":
+    native: "কাটা"
+    notes: { "n1": "cortar মানে কাটা, সাধারণভাবে। কুচোনোর জন্য picar।" }
+    bases: { "cortar": "কাটা" }
     examples:
       "Corto el pan en rebanadas.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "আমি পাউরুটি ফালি করে কাটি।"
+        bases: { "Corto": "কাটা", "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "rebanadas": "ফালি; স্লাইস" }
       "Cortamos el queso.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমরা চিজ কাটি।"
+        bases: { "Cortamos": "কাটা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1321":
+    native: "মেশানো"
+    notes: { "n1": "mezclar মানে দুটো বা তার বেশি জিনিস মেশানো।" }
+    bases: { "mezclar": "মেশানো" }
     examples:
       "Mezclo la harina con la leche.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
+        native: "আমি ময়দার সঙ্গে দুধ মেশাই।"
+        bases: { "Mezclo": "মেশানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
       "Mezclan los ingredientes.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ওরা উপকরণগুলো মেশায়।"
+        bases: { "Mezclan": "মেশানো", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1322":
+    native: "ফেটানো"
+    notes: { "n1": "batir মানে ডিম বা ক্রিম হালকা আর নরম হওয়া পর্যন্ত ফেটানো।" }
+    bases: { "batir": "ফেটানো" }
     examples:
       "Bato los huevos con azúcar.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "con": "সঙ্গে" }
+        native: "আমি চিনি দিয়ে ডিম ফেটাই।"
+        bases: { "Bato": "ফেটানো", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "con": "সঙ্গে" }
       "Bate la nata con un tenedor.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "con": "সঙ্গে", "un": "একটা" }
+        native: "কাঁটাচামচ দিয়ে ক্রিমটা ফেটাও।"
+        bases: { "Bate": "ফেটানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "nata": "ক্রিম", "con": "সঙ্গে", "un": "একটা" }
   "es-1323":
+    native: "দেওয়া"
+    notes: { "n1": "añadir মানে রান্নায় আরও একটা জিনিস দেওয়া। yo রূপ añado।" }
+    bases: { "añadir": "দেওয়া" }
     examples:
       "Añado sal al agua.":
-        bases: { "al": "-এ; -র দিকে (a + el)" }
+        native: "আমি জলে নুন দিই।"
+        bases: { "Añado": "দেওয়া", "al": "-এ; -র দিকে (a + el)" }
       "Añaden limón al pescado.":
-        bases: { "al": "-এ; -র দিকে (a + el)" }
+        native: "ওরা মাছে লেবু দেয়।"
+        bases: { "Añaden": "দেওয়া", "al": "-এ; -র দিকে (a + el)" }
   "es-1324":
+    native: "গরম করা"
+    notes: { "n1": "calentar মানে গরম করা। মূল বদলায়: caliento, calientas।" }
+    bases: { "calentar": "গরম করা" }
     examples:
       "Caliento el aceite.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি তেল গরম করি।"
+        bases: { "Caliento": "গরম করা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Calientan la sopa en la olla.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "ওরা হাঁড়িতে স্যুপ গরম করে।"
+        bases: { "Calientan": "গরম করা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
   "es-1325":
+    native: "ঠান্ডা করা; ঠান্ডা হওয়া"
+    notes: { "n1": "enfriar মানে ঠান্ডা করা। মূলে চিহ্ন বসে: enfrío, enfrías।" }
+    bases: { "enfriar": "ঠান্ডা করা; ঠান্ডা হওয়া" }
     examples:
       "Dejo enfriar el pastel.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি কেকটা ঠান্ডা হতে দিই।"
+        bases: { "enfriar": "ঠান্ডা করা; ঠান্ডা হওয়া", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Enfrío la sopa antes de comer.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "আমি খাওয়ার আগে স্যুপটা ঠান্ডা করি।"
+        bases: { "Enfrío": "ঠান্ডা করা; ঠান্ডা হওয়া", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
   "es-1326":
+    native: "সেদ্ধ করা"
+    notes: { "n1": "cocer মানে জলে সেদ্ধ করা। মূল বদলায়: cuezo, cueces।" }
+    bases: { "cocer": "সেদ্ধ করা" }
     examples:
       "Cuezo las verduras diez minutos.":
-        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি সবজি দশ মিনিট সেদ্ধ করি।"
+        bases: { "Cuezo": "সেদ্ধ করা", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "Cuecen los huevos en agua.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে" }
+        native: "ওরা জলে ডিম সেদ্ধ করে।"
+        bases: { "Cuecen": "সেদ্ধ করা", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "en": "মধ্যে" }
   "es-1327":
+    native: "পোড়ানো"
+    notes:
+      "n1": "quemar মানে তাপে বা আগুনে কিছু পোড়ানো। quemarse মানে নিজে পুড়ে যাওয়া।"
+    bases: { "quemar": "পোড়ানো" }
     examples:
       "El arroz está quemado.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ভাতটা পুড়ে গেছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "quemado": "পোড়ানো" }
       "No quemo la cebolla.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি পেঁয়াজ পোড়াই না।"
+        bases: { "quemo": "পোড়ানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1328":
+    native: "কুসুম গরম; ঈষদুষ্ণ"
+    notes:
+      "n1": "tibio মানে গরমও নয়, ঠান্ডাও নয়। বিশেষ্যের সঙ্গে মেলে: tibio, tibia।"
+    bases: { "tibio": "কুসুম গরম; ঈষদুষ্ণ" }
     examples:
       "El té está tibio.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "চাটা কুসুম গরম।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "tibio": "কুসুম গরম; ঈষদুষ্ণ" }
       "La leche está tibia.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "দুধটা কুসুম গরম।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "tibia": "কুসুম গরম; ঈষদুষ্ণ" }
   "es-1329":
+    native: "সেদ্ধ; রান্না করা"
+    notes: { "n1": "cocido মানে জলে বা হাঁড়িতে সেদ্ধ। cocer থেকে এসেছে।" }
+    bases: { "cocido": "সেদ্ধ; রান্না করা" }
     examples:
       "El arroz ya está cocido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ভাত সেদ্ধ হয়ে গেছে।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cocido": "সেদ্ধ; রান্না করা" }
       "Los huevos cocidos están listos.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ডিম সেদ্ধ তৈরি।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "cocidos": "সেদ্ধ; রান্না করা" }
   "es-1330":
+    native: "কাঁচা"
+    notes: { "n1": "crudo মানে কাঁচা, রান্না হয়নি। cocido-র উলটো।" }
+    bases: { "crudo": "কাঁচা" }
     examples:
       "El pollo está crudo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "মুরগিটা কাঁচা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "crudo": "কাঁচা" }
       "Como el pescado crudo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি কাঁচা মাছ খাই।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "crudo": "কাঁচা" }
   "es-1331":
+    native: "নরম"
+    notes:
+      "n1": "blando মানে ছুঁতে বা খেতে নরম। বিশেষ্যের সঙ্গে মেলে: blando, blanda।"
+    bases: { "blando": "নরম" }
     examples:
       "La pasta está blanda.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পাস্তাটা নরম।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "blanda": "নরম" }
       "El pan es blando.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "পাউরুটিটা নরম।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "blando": "নরম" }
   "es-1332":
+    native: "শক্ত"
+    notes: { "n1": "duro মানে শক্ত। huevo duro মানে পুরো সেদ্ধ ডিম।" }
+    bases: { "duro": "শক্ত" }
     examples:
       "El huevo está duro.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ডিমটা পুরো সেদ্ধ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "duro": "শক্ত" }
       "La carne es dura.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মাংসটা শক্ত।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "dura": "শক্ত" }
   "es-1333":
+    native: "ভালো করে রান্না হওয়া"
+    notes:
+      "n1": "hecho মানে ভেতর পর্যন্ত রান্না হওয়া। বিশেষ্যের সঙ্গে মেলে: hecha।"
+    bases: { "hecho": "ভালো করে রান্না হওয়া" }
     examples:
       "La carne está muy hecha.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "মাংসটা খুব ভালো রান্না হয়েছে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "hecha": "ভালো করে রান্না হওয়া" }
       "Quiero el pescado bien hecho.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি মাছটা ভালো করে রান্না করা চাই।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "hecho": "ভালো করে রান্না হওয়া" }
   "es-1334":
+    native: "নিরামিষ; নিরামিষাশী"
+    notes:
+      "n1": "vegetariano মানে নিরামিষাশী মানুষ বা নিরামিষ খাবার, মাছ-মাংস নেই। বিশেষ্যের সঙ্গে মেলে।"
+    bases: { "vegetariano": "নিরামিষ; নিরামিষাশী" }
     examples:
       "Quiero un plato vegetariano.":
-        bases: { "un": "একটা" }
+        native: "আমি একটা নিরামিষ পদ চাই।"
+        bases: { "un": "একটা", "vegetariano": "নিরামিষ; নিরামিষাশী" }
       "Es un menú vegetariano.":
-        bases: { "un": "একটা" }
+        native: "এটা নিরামিষ মেনু।"
+        bases: { "un": "একটা", "vegetariano": "নিরামিষ; নিরামিষাশী" }
   "es-1335":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পাস্তা"
+    notes: { "n1": "la pasta মানে পাস্তা, জলে সেদ্ধ করে সস দিয়ে খায়।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pasta": "পাস্তা" }
     examples:
       "La pasta con tomate es rica.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "con": "সঙ্গে" }
+        native: "টমেটো দেওয়া পাস্তা ভালো খেতে।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pasta": "পাস্তা", "con": "সঙ্গে" }
+      "No como pasta.":
+        native: "আমি পাস্তা খাই না।"
+        bases: { "pasta": "পাস্তা" }
   "es-1336":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ডায়েট; রোজকার খাবার"
+    notes: { "n1": "la dieta মানে রোজ যা খান, বা ওজন কমানোর ডায়েট।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "dieta": "ডায়েট; রোজকার খাবার" }
     examples:
       "Sigo una dieta sin azúcar.":
-        bases: { "una": "একটা", "sin": "ছাড়া" }
+        native: "আমি চিনি ছাড়া ডায়েট করি।"
+        bases: { "una": "একটা", "dieta": "ডায়েট; রোজকার খাবার", "sin": "ছাড়া" }
       "La dieta es buena para la salud.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "para": "জন্য", "salud": "স্বাস্থ্য" }
+        native: "ডায়েট স্বাস্থ্যের জন্য ভালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "dieta": "ডায়েট; রোজকার খাবার", "para": "জন্য", "salud": "স্বাস্থ্য" }

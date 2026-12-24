@@ -10,7 +10,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La contaminación del aire es grave.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র", "grave": "গুরুতর" }
       "Hay mucha contaminación en la ciudad.":
         bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2411":
@@ -32,7 +32,7 @@ cards:
       "El calentamiento global es real.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Hay un calentamiento del planeta.":
-        bases: { "Hay": "থাকা (আছে)", "un": "একটা" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "del": "-এর, -র" }
   "es-2414":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -46,12 +46,12 @@ cards:
       "La deforestación destruye la selva.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "La deforestación es un problema grave.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "un": "একটা", "grave": "গুরুতর" }
   "es-2416":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "Esta especie de pájaro es rara.":
-        bases: { "de": "-এর, -র" }
+        bases: { "Esta": "এই", "de": "-এর, -র" }
       "Hay muchas especies en la selva.":
         bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2417":
@@ -65,7 +65,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La protección del parque es importante.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
       "Hay protección para los animales.":
         bases: { "Hay": "থাকা (আছে)", "para": "জন্য", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-2419":
@@ -79,7 +79,7 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El humo sale del coche.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
       "Hay mucho humo en la ciudad.":
         bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2421":
@@ -100,12 +100,12 @@ cards:
       "Hay una inundación en el pueblo.":
         bases: { "Hay": "থাকা (আছে)", "una": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2423":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ruido": "আওয়াজ; শব্দ" }
     examples:
       "Hay mucho ruido en la calle.":
-        bases: { "Hay": "থাকা (আছে)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Hay": "থাকা (আছে)", "ruido": "আওয়াজ; শব্দ", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El ruido es insoportable.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ruido": "আওয়াজ; শব্দ" }
   "es-2424":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -133,7 +133,7 @@ cards:
       "La suciedad está en el suelo.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Quito la suciedad del coche.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Quito": "সরানো; খোলা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
   "es-2428":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "aire": "বাতাস" }
     examples:
@@ -159,9 +159,9 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El efecto es grave.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "grave": "গুরুতর" }
       "El efecto del calor es fuerte.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
   "es-2432":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -180,16 +180,20 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La luz del sol es fuerte.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
       "Apago la luz al salir.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)" }
   "es-2435":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "contenedor": "ডাস্টবিন; কন্টেনার" }
     examples:
       "El contenedor está en la calle.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "contenedor": "ডাস্টবিন; কন্টেনার"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Echo el vidrio en el contenedor.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "contenedor": "ডাস্টবিন; কন্টেনার" }
   "es-2436":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -224,6 +228,8 @@ cards:
     examples:
       "El agua potable es necesaria.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Esta agua es potable.":
+        bases: { "Esta": "এই" }
   "es-2442":
     examples:
       "Protejo los bosques.":
@@ -239,7 +245,7 @@ cards:
   "es-2444":
     examples:
       "Reduzco el uso del coche.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
       "Reducimos la basura.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2445":

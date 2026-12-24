@@ -3,255 +3,463 @@ id: "es-bn-hobbies"
 kind: "layer"
 core: "es-hobbies"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "শখ"
+description: "অবসরের শব্দ: খেলাধুলো, গান আর ছবি আঁকা, ক্লাব আর দল, খেলা, আর খেলা, আঁকা, গান গাওয়া, চড়া আর উপভোগ করার ক্রিয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1400":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "শখ"
+    notes:
+      "n1": "afición মানে শখ। tener afición a মানে কোনও কিছুর শখ থাকা। বহুবচন aficiones।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "afición": "শখ" }
     examples:
       "Mi afición es la lectura.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমার শখ পড়া।"
+        bases: { "afición": "শখ", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lectura": "বই পড়া" }
+      "Tengo muchas aficiones.":
+        native: "আমার অনেক শখ।"
+        bases: { "aficiones": "শখ" }
   "es-1401":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "অবসরের শখ; টাইম পাস"
+    notes: { "n1": "pasatiempo মানে অবসরে মজার জন্য যা করা হয়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "pasatiempo": "অবসরের শখ; টাইম পাস" }
     examples:
       "Mi pasatiempo favorito es pintar.":
-        bases: { "favorito": "প্রিয়; পছন্দের" }
+        native: "আমার সবচেয়ে প্রিয় শখ ছবি আঁকা।"
+        bases: { "pasatiempo": "অবসরের শখ; টাইম পাস", "favorito": "প্রিয়; পছন্দের" }
       "Los pasatiempos son divertidos.":
-        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "শখ মজার জিনিস।"
+        bases: { "Los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "pasatiempos": "অবসরের শখ; টাইম পাস" }
   "es-1402":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "খেলাধুলো; ক্রীড়া"
+    notes: { "n1": "deporte মানে খেলাধুলো। hacer deporte মানে খেলাধুলো করা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "deporte": "খেলাধুলো; ক্রীড়া" }
     examples:
       "Hago deporte los sábados.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি শনিবার শনিবার খেলাধুলো করি।"
+        bases: { "deporte": "খেলাধুলো; ক্রীড়া", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
       "El deporte es bueno para la salud.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "salud": "স্বাস্থ্য" }
+        native: "খেলাধুলো স্বাস্থ্যের জন্য ভালো।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "deporte": "খেলাধুলো; ক্রীড়া"
+          "para": "জন্য"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "salud": "স্বাস্থ্য"
   "es-1403":
+    native: "খেলা"
+    notes:
+      "n1": "jugar-এর মূল বদলায়: juego, juegas। jugar a মানে কোনও খেলা খেলা।"
+    bases: { "jugar": "খেলা" }
     examples:
       "Juego al fútbol con mis amigos.":
-        bases: { "al": "-এ; -র দিকে (a + el)", "con": "সঙ্গে" }
+        native: "আমি বন্ধুদের সঙ্গে ফুটবল খেলি।"
+        bases: { "Juego": "খেলা", "al": "-এ; -র দিকে (a + el)", "con": "সঙ্গে" }
       "Jugamos al tenis los domingos.":
-        bases: { "al": "-এ; -র দিকে (a + el)", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমরা রবিবার রবিবার টেনিস খেলি।"
+        bases: { "Jugamos": "খেলা", "al": "-এ; -র দিকে (a + el)", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
   "es-1404":
+    native: "ছবি আঁকা; রং করা"
+    notes: { "n1": "pintar মানে ছবি আঁকা, বা দেওয়াল রং করা।" }
+    bases: { "pintar": "ছবি আঁকা; রং করা" }
     examples:
       "Pinto un cuadro.":
-        bases: { "un": "একটা" }
+        native: "আমি একটা ছবি আঁকি।"
+        bases: { "Pinto": "ছবি আঁকা; রং করা", "un": "একটা", "cuadro": "ছবি" }
       "Me gusta pintar en casa.":
-        bases: { "Me": "আমাকে; আমার", "en": "মধ্যে" }
+        native: "আমার বাড়িতে ছবি আঁকতে ভালো লাগে।"
+        bases: { "Me": "আমাকে; আমার", "pintar": "ছবি আঁকা; রং করা", "en": "মধ্যে" }
   "es-1405":
     native: "গান গাওয়া"
+    notes: { "n1": "cantar মানে গান গাওয়া।" }
     bases: { "cantar": "গান গাওয়া" }
     examples:
       "Canto en el coro.":
-        bases: { "Canto": "গান গাওয়া", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি গানের দলে গাই।"
+        bases: { "Canto": "গান গাওয়া", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "coro": "গানের দল; কয়্যার" }
       "Mi hermana canta muy bien.":
+        native: "আমার বোন খুব ভালো গায়।"
         bases: { "canta": "গান গাওয়া" }
   "es-1406":
+    native: "বাজানো (যন্ত্র)"
+    notes: { "n1": "tocar মানে বাজনা বাজানো, বা কিছু ছোঁয়া।" }
+    bases: { "tocar": "বাজানো (যন্ত্র)" }
     examples:
       "Toco la guitarra por la tarde.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য" }
+        native: "আমি বিকেলে গিটার বাজাই।"
+        bases: { "Toco": "বাজানো (যন্ত্র)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য" }
       "Ella toca el piano.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ও পিয়ানো বাজায়। (মহিলা)"
+        bases: { "toca": "বাজানো (যন্ত্র)", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1407":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "গিটার"
+    notes: { "n1": "la guitarra মানে গিটার, তারের বাজনা।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "guitarra": "গিটার" }
     examples:
       "La guitarra es mi instrumento.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "গিটার আমার বাজনা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "guitarra": "গিটার", "instrumento": "বাজনা" }
       "Toco la guitarra en el salón.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি বসার ঘরে গিটার বাজাই।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "guitarra": "গিটার", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1408":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "পিয়ানো"
+    notes: { "n1": "el piano মানে পিয়ানো, সাদা-কালো চাবি দেওয়া।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "piano": "পিয়ানো" }
     examples:
       "El piano está en la sala.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "পিয়ানোটা বসার ঘরে।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "piano": "পিয়ানো"
+          "en": "মধ্যে"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+          "sala": "বসার ঘর"
       "Estudio piano dos veces por semana.":
-        bases: { "por": "জন্য" }
+        native: "আমি সপ্তাহে দুবার পিয়ানো শিখি।"
+        bases: { "piano": "পিয়ানো", "por": "জন্য" }
   "es-1409":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বেহালা"
+    notes: { "n1": "el violín মানে বেহালা, থুতনির নিচে ধরে বাজায়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "violín": "বেহালা" }
     examples:
       "El violín es difícil.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বেহালা কঠিন।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "violín": "বেহালা" }
       "Mi hijo toca el violín.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার ছেলে বেহালা বাজায়।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "violín": "বেহালা" }
   "es-1410":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ফটো; ফটোগ্রাফি"
+    notes:
+      "n1": "la fotografía মানে ফটো, বা ছবি তোলার শিল্প। foto তার ছোট রূপ।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fotografía": "ফটো; ফটোগ্রাফি" }
     examples:
       "La fotografía es mi afición.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ফটোগ্রাফি আমার শখ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "fotografía": "ফটো; ফটোগ্রাফি" }
       "Hago fotografías en la playa.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি সমুদ্রতীরে ছবি তুলি।"
+        bases: { "fotografías": "ফটো; ফটোগ্রাফি", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1411":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ক্লাব"
+    notes: { "n1": "el club মানে ক্লাব, যেখানে শখ বা খেলার জন্য লোকে মেলে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "club": "ক্লাব" }
     examples:
       "Soy miembro de un club de lectura.":
-        bases: { "de": "-এর, -র", "un": "একটা" }
+        native: "আমি একটা বই পড়ার ক্লাবের সদস্য।"
+        bases: { "miembro": "সদস্য", "de": "-এর, -র", "un": "একটা", "club": "ক্লাব", "lectura": "বই পড়া" }
       "El club es muy divertido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ক্লাবটা খুব মজার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "club": "ক্লাব" }
   "es-1412":
+    native: "দল; টিম"
+    notes: { "n1": "el equipo মানে দল, খেলার বা কাজের।" }
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "equipo": "দল; টিম" }
     examples:
       "Mi equipo gana el partido.":
-        bases: { "equipo": "দল; টিম", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার দল ম্যাচটা জেতে।"
+        bases: { "equipo": "দল; টিম", "el": "(পুংলিঙ্গের আর্টিকেল)", "partido": "ম্যাচ" }
       "El equipo entrena los lunes.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "equipo": "দল; টিম", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
-  "es-1413":
-    examples:
-      "Monto en bicicleta por el parque.":
-        bases: { "en": "মধ্যে", "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
-      "Montamos a caballo en el campo.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "campo": "মাঠ; খেত" }
-  "es-1414":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Tengo una colección de sellos.":
-        bases: { "una": "একটা", "de": "-এর, -র" }
-      "La colección es muy grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-1415":
-    examples:
-      "Tejo un jersey para mi hijo.":
-        bases: { "un": "একটা", "para": "জন্য" }
-  "es-1416":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Me gustan los videojuegos.":
-        bases: { "Me": "আমাকে; আমার", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
-      "Este videojuego es muy difícil.":
-        bases: { "Este": "এই" }
-  "es-1417":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Veo una serie cada noche.":
-        bases: { "Veo": "দেখা", "una": "একটা" }
-      "La serie es muy buena.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-1418":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Juego al ajedrez los domingos.":
-        bases: { "al": "-এ; -র দিকে (a + el)", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
-      "El ajedrez es un juego difícil.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
-  "es-1419":
-    examples:
-      "Pesco en el río.":
-        bases: { "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "río": "নদী" }
-      "Pescan con su padre.":
-        bases: { "con": "সঙ্গে" }
-  "es-1420":
-    examples:
-      "Escalo montañas en verano.":
-        bases: { "montañas": "পর্বত; পাহাড়", "en": "মধ্যে" }
-      "Escalan la pared.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-1421":
-    examples:
-      "Esquío en invierno.":
-        bases: { "en": "মধ্যে" }
-      "Esquiamos en las montañas.":
-        bases: { "en": "মধ্যে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "montañas": "পর্বত; পাহাড়" }
-  "es-1422":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Hago yoga por la mañana.":
-        bases: { "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-      "El yoga es relajante.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
-  "es-1423":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Nado en la piscina.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-      "La piscina está cerrada hoy.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
-  "es-1424":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
-    examples:
-      "Vamos a un concierto el sábado.":
-        bases: { "a": "-কে; (কোথাও) দিকে", "un": "একটা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
-      "El concierto empieza a las diez.":
+        native: "দলটা সোমবার সোমবার প্র্যাকটিস করে।"
         bases:
           "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "equipo": "দল; টিম"
+          "entrena": "প্র্যাকটিস করা; ট্রেনিং করা"
+          "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+  "es-1413":
+    native: "চড়া"
+    notes: { "n1": "montar মানে সাইকেল বা ঘোড়ায় চড়া, বা কিছুর ওপর ওঠা।" }
+    bases: { "montar": "চড়া" }
+    examples:
+      "Monto en bicicleta por el parque.":
+        native: "আমি পার্কে সাইকেল চালাই।"
+        bases: { "Monto": "চড়া", "en": "মধ্যে", "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "Montamos a caballo en el campo.":
+        native: "আমরা গ্রামের দিকে ঘোড়ায় চড়ি।"
+        bases: { "Montamos": "চড়া", "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "campo": "মাঠ; খেত" }
+  "es-1414":
+    native: "সংগ্রহ"
+    notes: { "n1": "la colección মানে শখ করে জমানো জিনিস, যেমন ডাকটিকিট।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "colección": "সংগ্রহ" }
+    examples:
+      "Tengo una colección de sellos.":
+        native: "আমার ডাকটিকিটের সংগ্রহ আছে।"
+        bases: { "una": "একটা", "colección": "সংগ্রহ", "de": "-এর, -র", "sellos": "ডাকটিকিট" }
+      "La colección es muy grande.":
+        native: "সংগ্রহটা খুব বড়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "colección": "সংগ্রহ" }
+  "es-1415":
+    native: "বোনা"
+    notes: { "n1": "tejer মানে উল বোনা।" }
+    bases: { "tejer": "বোনা" }
+    examples:
+      "Mi madre teje bufandas.":
+        native: "আমার মা মাফলার বোনেন।"
+        bases: { "teje": "বোনা" }
+      "Tejo un jersey para mi hijo.":
+        native: "আমি আমার ছেলের জন্য একটা সোয়েটার বুনি।"
+        bases: { "Tejo": "বোনা", "un": "একটা", "para": "জন্য" }
+  "es-1416":
+    native: "ভিডিও গেম"
+    notes: { "n1": "el videojuego মানে ভিডিও গেম, স্ক্রিনে খেলে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "videojuego": "ভিডিও গেম" }
+    examples:
+      "Me gustan los videojuegos.":
+        native: "আমার ভিডিও গেম ভালো লাগে।"
+        bases: { "Me": "আমাকে; আমার", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "videojuegos": "ভিডিও গেম" }
+      "Este videojuego es muy difícil.":
+        native: "এই ভিডিও গেমটা খুব কঠিন।"
+        bases: { "Este": "এই", "videojuego": "ভিডিও গেম" }
+  "es-1417":
+    native: "(টিভি) সিরিজ"
+    notes: { "n1": "la serie মানে টিভি সিরিজ, অনেক পর্বে দেখায়।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "serie": "(টিভি) সিরিজ" }
+    examples:
+      "Veo una serie cada noche.":
+        native: "আমি রোজ রাতে একটা সিরিজ দেখি।"
+        bases: { "Veo": "দেখা", "una": "একটা", "serie": "(টিভি) সিরিজ" }
+      "La serie es muy buena.":
+        native: "সিরিজটা খুব ভালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "serie": "(টিভি) সিরিজ" }
+  "es-1418":
+    native: "দাবা"
+    notes: { "n1": "el ajedrez মানে দাবা, রাজা-মন্ত্রীর খেলা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "ajedrez": "দাবা" }
+    examples:
+      "Juego al ajedrez los domingos.":
+        native: "আমি রবিবার রবিবার দাবা খেলি।"
+        bases: { "al": "-এ; -র দিকে (a + el)", "ajedrez": "দাবা", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+      "El ajedrez es un juego difícil.":
+        native: "দাবা কঠিন খেলা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ajedrez": "দাবা", "un": "একটা", "juego": "খেলা" }
+  "es-1419":
+    native: "মাছ ধরা"
+    notes: { "n1": "pescar মানে মাছ ধরা। বিশেষ্য pesca।" }
+    bases: { "pescar": "মাছ ধরা" }
+    examples:
+      "Pesco en el río.":
+        native: "আমি নদীতে মাছ ধরি।"
+        bases: { "Pesco": "মাছ ধরা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "río": "নদী" }
+      "Pescan con su padre.":
+        native: "ওরা ওদের বাবার সঙ্গে মাছ ধরে।"
+        bases: { "Pescan": "মাছ ধরা", "con": "সঙ্গে" }
+  "es-1420":
+    native: "(পাহাড়, দেওয়াল) বেয়ে ওঠা"
+    notes: { "n1": "escalar মানে পাহাড় বা দেওয়াল বেয়ে ওঠা।" }
+    bases: { "escalar": "(পাহাড়, দেওয়াল) বেয়ে ওঠা" }
+    examples:
+      "Escalo montañas en verano.":
+        native: "আমি গরমকালে পাহাড়ে চড়ি।"
+        bases: { "Escalo": "(পাহাড়, দেওয়াল) বেয়ে ওঠা", "montañas": "পর্বত; পাহাড়", "en": "মধ্যে" }
+      "Escalan la pared.":
+        native: "ওরা দেওয়াল বেয়ে ওঠে।"
+        bases: { "Escalan": "(পাহাড়, দেওয়াল) বেয়ে ওঠা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+  "es-1421":
+    native: "স্কি করা"
+    notes: { "n1": "esquiar মানে স্কি করা। মূলে চিহ্ন বসে: esquío, esquías।" }
+    bases: { "esquiar": "স্কি করা" }
+    examples:
+      "Esquío en invierno.":
+        native: "আমি শীতকালে স্কি করি।"
+        bases: { "Esquío": "স্কি করা", "en": "মধ্যে" }
+      "Esquiamos en las montañas.":
+        native: "আমরা পাহাড়ে স্কি করি।"
+        bases: { "Esquiamos": "স্কি করা", "en": "মধ্যে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "montañas": "পর্বত; পাহাড়" }
+  "es-1422":
+    native: "যোগব্যায়াম"
+    notes: { "n1": "el yoga মানে যোগব্যায়াম, ভারত থেকেই গেছে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "yoga": "যোগব্যায়াম" }
+    examples:
+      "Hago yoga por la mañana.":
+        native: "আমি সকালে যোগব্যায়াম করি।"
+        bases: { "yoga": "যোগব্যায়াম", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+      "El yoga es relajante.":
+        native: "যোগব্যায়ামে মন শান্ত হয়।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "yoga": "যোগব্যায়াম", "relajante": "আরাম দেয় এমন" }
+  "es-1423":
+    native: "সুইমিং পুল"
+    notes: { "n1": "la piscina মানে সুইমিং পুল, ঘরের ভেতরে বা বাইরে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "piscina": "সুইমিং পুল" }
+    examples:
+      "Nado en la piscina.":
+        native: "আমি পুলে সাঁতার কাটি।"
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "piscina": "সুইমিং পুল" }
+      "La piscina está cerrada hoy.":
+        native: "পুলটা আজ বন্ধ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "piscina": "সুইমিং পুল" }
+  "es-1424":
+    native: "কনসার্ট"
+    notes:
+      "n1": "el concierto মানে কনসার্ট, যেখানে দর্শকের সামনে গানবাজনা হয়।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "concierto": "কনসার্ট" }
+    examples:
+      "Vamos a un concierto el sábado.":
+        native: "শনিবার আমরা একটা কনসার্টে যাচ্ছি।"
+        bases: { "a": "-কে; (কোথাও) দিকে", "un": "একটা", "concierto": "কনসার্ট", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+      "El concierto empieza a las diez.":
+        native: "কনসার্ট দশটায় শুরু।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "concierto": "কনসার্ট"
           "a": "-কে; (কোথাও) দিকে"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
   "es-1425":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "গান"
+    notes: { "n1": "la canción মানে গান, কথা আর সুর সমেত।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "canción": "গান" }
     examples:
+      "Esta canción es bonita.":
+        native: "এই গানটা সুন্দর।"
+        bases: { "Esta": "এই", "canción": "গান" }
       "Me gusta cantar esta canción.":
-        bases: { "Me": "আমাকে; আমার" }
+        native: "আমার এই গানটা গাইতে ভালো লাগে।"
+        bases: { "Me": "আমাকে; আমার", "esta": "এই", "canción": "গান" }
   "es-1426":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "নাচ"
+    notes: { "n1": "el baile মানে নাচ, বা নাচের পার্টি।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "baile": "নাচ" }
     examples:
       "El baile es divertido.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "নাচ মজার।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "baile": "নাচ" }
       "Me gusta el baile.":
-        bases: { "Me": "আমাকে; আমার", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার নাচ ভালো লাগে।"
+        bases: { "Me": "আমাকে; আমার", "el": "(পুংলিঙ্গের আর্টিকেল)", "baile": "নাচ" }
   "es-1427":
+    native: "স্বেচ্ছাসেবী"
+    notes:
+      "n1": "voluntario মানে স্বেচ্ছাসেবী, যে টাকা না নিয়ে কাজ করে। বিশেষ্যের সঙ্গে মেলে: voluntaria।"
+    bases: { "voluntario": "স্বেচ্ছাসেবী" }
     examples:
       "Soy voluntaria en una escuela.":
-        bases: { "en": "মধ্যে", "una": "একটা" }
+        native: "আমি একটা স্কুলে স্বেচ্ছাসেবী। (মহিলা)"
+        bases: { "voluntaria": "স্বেচ্ছাসেবী", "en": "মধ্যে", "una": "একটা" }
       "Trabajo como voluntario los fines de semana.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "de": "-এর, -র" }
+        native: "আমি উইকেন্ডে স্বেচ্ছাসেবীর কাজ করি।"
+        bases:
+          "voluntario": "স্বেচ্ছাসেবী"
+          "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)"
+          "fines": "শেষ"
+          "de": "-এর, -র"
+          "como": "হিসেবে; মতো"
   "es-1428":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "পত্রিকা; ম্যাগাজিন"
+    notes: { "n1": "la revista মানে ম্যাগাজিন, প্রতি সপ্তাহে বা মাসে ছাপা হয়।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "revista": "পত্রিকা; ম্যাগাজিন" }
     examples:
       "Leo una revista de cine.":
-        bases: { "una": "একটা", "de": "-এর, -র" }
+        native: "আমি একটা সিনেমার ম্যাগাজিন পড়ি।"
+        bases: { "una": "একটা", "revista": "পত্রিকা; ম্যাগাজিন", "de": "-এর, -র" }
       "La revista es semanal.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ম্যাগাজিনটা সাপ্তাহিক।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "revista": "পত্রিকা; ম্যাগাজিন", "semanal": "সাপ্তাহিক" }
   "es-1429":
+    native: "মজা করা"
+    notes:
+      "n1": "divertirse-র মূল বদলায়: me divierto। এর সঙ্গে me, te, se, nos বসে।"
+    bases: { "divertirse": "মজা করা" }
     examples:
       "Me divierto mucho con mis amigos.":
-        bases: { "Me": "আমাকে; আমার", "con": "সঙ্গে" }
+        native: "বন্ধুদের সঙ্গে আমার খুব মজা হয়।"
+        bases: { "Me": "আমাকে; আমার", "divierto": "মজা করা", "con": "সঙ্গে" }
       "Nos divertimos en el club.":
-        bases: { "Nos": "আমাদের; একে অন্যকে", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ক্লাবে আমাদের মজা হয়।"
+        bases: { "Nos": "আমাদের; একে অন্যকে", "divertimos": "মজা করা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1430":
+    native: "খুব শৌখিন; পাগল (কিছুর জন্য)"
+    notes:
+      "n1": "apasionado মানে কোনও কিছুর জন্য পাগল। বিশেষ্যের সঙ্গে মেলে: apasionada।"
+    bases: { "apasionado": "খুব শৌখিন; পাগল (কিছুর জন্য)" }
     examples:
       "Soy apasionada por el baile.":
-        bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি নাচের জন্য পাগল। (মহিলা)"
+        bases: { "apasionada": "খুব শৌখিন; পাগল (কিছুর জন্য)", "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "Mi hermano está apasionado por el fútbol.":
-        bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার ভাই ফুটবলের জন্য পাগল।"
+        bases: { "apasionado": "খুব শৌখিন; পাগল (কিছুর জন্য)", "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1431":
+    native: "উপভোগ করা"
+    notes:
+      "n1": "disfrutar মানে উপভোগ করা। যা উপভোগ করা হয় তার আগে de বা con বসে।"
+    bases: { "disfrutar": "উপভোগ করা" }
     examples:
       "Disfruto del tiempo libre.":
-        bases: { "tiempo": "সময়" }
+        native: "আমি অবসর সময়টা উপভোগ করি।"
+        bases: { "Disfruto": "উপভোগ করা", "del": "-এর, -র", "tiempo": "সময়" }
       "Disfrutamos de la música.":
-        bases: { "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "música": "গান; সংগীত" }
+        native: "আমরা গান উপভোগ করি।"
+        bases: { "Disfrutamos": "উপভোগ করা", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "música": "গান; সংগীত" }
   "es-1432":
+    native: "ভালো লাগা"
+    notes:
+      "n1": "gustar বাংলার 'ভালো লাগা'-র মতো: me gusta, te gustan। যা ভালো লাগে সেটাই কর্তা।"
+    bases: { "gustar": "ভালো লাগা" }
     examples:
       "Me gusta leer.":
-        bases: { "Me": "আমাকে; আমার" }
+        native: "আমার পড়তে ভালো লাগে।"
+        bases: { "Me": "আমাকে; আমার", "gusta": "ভালো লাগা" }
       "¿Te gusta el fútbol?":
-        bases: { "Te": "(তুমি) নিজেকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "তোমার ফুটবল ভালো লাগে?"
+        bases: { "Te": "(তুমি) নিজেকে", "gusta": "ভালো লাগা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1433":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ফুটবল"
+    notes: { "n1": "el fútbol মানে ফুটবল, দল আর বলের খেলা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "fútbol": "ফুটবল" }
     examples:
       "Juego al fútbol los domingos.":
-        bases: { "al": "-এ; -র দিকে (a + el)", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "আমি রবিবার রবিবার ফুটবল খেলি।"
+        bases: { "al": "-এ; -র দিকে (a + el)", "fútbol": "ফুটবল", "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
       "El fútbol es el deporte más popular.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ফুটবল সবচেয়ে জনপ্রিয় খেলা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "fútbol": "ফুটবল", "popular": "জনপ্রিয়" }
   "es-1434":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "সাঁতার"
+    notes: { "n1": "la natación মানে সাঁতার, খেলা হিসেবে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "natación": "সাঁতার" }
     examples:
       "La natación es buena para la espalda.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "para": "জন্য" }
+        native: "সাঁতার পিঠের জন্য ভালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "natación": "সাঁতার", "para": "জন্য" }
+      "Practico natación dos días.":
+        native: "আমি দু দিন সাঁতার প্র্যাকটিস করি।"
+        bases: { "Practico": "অনুশীলন করা; প্র্যাকটিস করা", "natación": "সাঁতার" }
   "es-1435":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "বাস্কেটবল"
+    notes: { "n1": "el baloncesto মানে বাস্কেটবল, বল আর ঝুড়ির খেলা।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "baloncesto": "বাস্কেটবল" }
     examples:
       "Veo el baloncesto por la noche.":
-        bases: { "Veo": "দেখা", "el": "(পুংলিঙ্গের আর্টিকেল)", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "আমি রাতে বাস্কেটবল দেখি।"
+        bases:
+          "Veo": "দেখা"
+          "el": "(পুংলিঙ্গের আর্টিকেল)"
+          "baloncesto": "বাস্কেটবল"
+          "por": "জন্য"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
       "Juego al baloncesto en el gimnasio.":
-        bases: { "al": "-এ; -র দিকে (a + el)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি জিমে বাস্কেটবল খেলি।"
+        bases: { "al": "-এ; -র দিকে (a + el)", "baloncesto": "বাস্কেটবল", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1436":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "টেনিস"
+    notes: { "n1": "el tenis মানে টেনিস, র‍্যাকেট দিয়ে খেলে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "tenis": "টেনিস" }
     examples:
       "Juego al tenis en el club.":
-        bases: { "al": "-এ; -র দিকে (a + el)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি ক্লাবে টেনিস খেলি।"
+        bases: { "al": "-এ; -র দিকে (a + el)", "tenis": "টেনিস", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "El tenis es un deporte difícil.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "un": "একটা" }
+        native: "টেনিস কঠিন খেলা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "tenis": "টেনিস", "un": "একটা" }
   "es-1437":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ড্রয়িং; আঁকা"
+    notes: { "n1": "el dibujo মানে পেনসিল বা পেন দিয়ে আঁকা ছবি।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "dibujo": "ড্রয়িং; আঁকা" }
     examples:
       "El dibujo es mi afición.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ড্রয়িং আমার শখ।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "dibujo": "আঁকা" }
       "Hago un dibujo de mi casa.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "আমি আমার বাড়ির একটা ছবি আঁকি।"
+        bases: { "un": "একটা", "dibujo": "আঁকা", "de": "-এর, -র" }

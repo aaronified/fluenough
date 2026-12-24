@@ -29,7 +29,7 @@ cards:
       "Es un secreto.":
         bases: { "un": "একটা" }
       "Descubro el secreto del bosque.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
   "es-2895":
     examples:
       "El final es triste.":
@@ -83,7 +83,7 @@ cards:
       "El camino es largo.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Seguimos el camino del río.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
   "es-2904":
     examples:
       "Hay silencio en el bosque.":
@@ -95,7 +95,7 @@ cards:
       "Doy un paso hacia la puerta.":
         bases: { "un": "একটা", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "El paso del río es peligroso.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
   "es-2906":
     examples:
       "Es un hombre misterioso.":
@@ -119,7 +119,7 @@ cards:
     bases: { "escapar": "পালানো" }
     examples:
       "Escapo del castillo.":
-        bases: { "Escapo": "পালানো" }
+        bases: { "Escapo": "পালানো", "del": "-এর, -র" }
       "Escaparon por la ventana.":
         native: "ওরা জানলা দিয়ে পালাল।"
         bases: { "Escaparon": "পালানো", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
@@ -134,7 +134,7 @@ cards:
       "Escondo la llave.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Ella se esconde detrás del árbol.":
-        bases: { "se": "নিজেকে (reflexive)", "detrás": "পিছনে" }
+        bases: { "se": "নিজেকে (reflexive)", "detrás": "পিছনে", "del": "-এর, -র" }
   "es-2912":
     examples:
       "Abrazo a mi madre.":
@@ -157,11 +157,13 @@ cards:
       "Susurran en la noche.":
         bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2915":
+    native: "পড়া"
+    bases: { "caer": "পড়া" }
     examples:
       "La hoja cae del árbol.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cae": "পড়া", "del": "-এর, -র" }
       "Caigo al suelo.":
-        bases: { "al": "-এ; -র দিকে (a + el)" }
+        bases: { "Caigo": "পড়া", "al": "-এ; -র দিকে (a + el)" }
   "es-2916":
     examples:
       "No pegues al perro.":
@@ -195,6 +197,8 @@ cards:
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2921":
     examples:
+      "Huyo del peligro.":
+        bases: { "del": "-এর, -র" }
       "Huyen por el bosque.":
         bases: { "por": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-2922":

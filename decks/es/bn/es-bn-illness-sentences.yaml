@@ -3,20 +3,73 @@ id: "es-bn-illness-sentences"
 kind: "layer"
 core: "es-illness-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: অসুখ আর ডাক্তার"
+description: "অসুখ আর ডাক্তারের কাছে যাওয়া নিয়ে নটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1493":
+    notes:
+      "n1": "doler চলে gustar-এর মতো: যেখানে ব্যথা সেটাই কর্তা, তাই me duele la cabeza মানে আমার মাথা ব্যথা করছে।"
+    native: "আমার জ্বর হয়েছে আর মাথা ব্যথা করছে।"
     bases: { "me": "আমাকে; আমার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "resfriado": { "why": "resfriado মানে সর্দি, সাধারণ অসুখ।" }
+      "gripe": { "why": "gripe মানে ফ্লু, আরও জোর অসুখ।" }
   "es-1494":
-    bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "me": "আমাকে; আমার", "una": "একটা" }
+    notes: { "n1": "এখানে me মানে 'আমাকে': el médico me da, ডাক্তার আমাকে দেন।" }
+    native: "ডাক্তার আমাকে একটা প্রেসক্রিপশন দেন।"
+    bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "me": "আমাকে; আমার", "da": "দেওয়া", "una": "একটা", "receta": "প্রেসক্রিপশন" }
+    confusables:
+      "farmacia": { "why": "farmacia মানে ওষুধের দোকান, যেখানে ওষুধ কেনে।" }
+      "medicamento": { "why": "medicamento মানে ওষুধটাই।" }
   "es-1495":
+    notes:
+      "n1": "ট্যাবলেট বা পানীয়ের সঙ্গে tomar মানে খাওয়া: tomo una pastilla, আমি একটা ট্যাবলেট খাই।"
+    native: "আমি জল দিয়ে একটা ট্যাবলেট খাই।"
     bases: { "una": "একটা", "con": "সঙ্গে" }
+    confusables:
+      "jarabe": { "why": "jarabe মানে তরল ওষুধ, ট্যাবলেট নয়।" }
+      "vacuna": { "why": "vacuna মানে অসুখ আটকানোর টিকা।" }
+  "es-1496":
+    notes: { "n1": "এখানে mucho ক্রিয়ার পরে, তাই -o-ই থাকে: estornudo mucho।" }
+    native: "আমার কাশি হচ্ছে আর খুব হাঁচি পাচ্ছে।"
+    confusables:
+      "alergia": { "why": "alergia মানে অ্যালার্জি, হাঁচির কারণ।" }
+      "toser": { "why": "toser মানে কাশা, ক্রিয়া।" }
   "es-1497":
+    notes: { "n1": "বদলাতে পারে এমন অবস্থার জন্য estar: está limpia, পরিষ্কার।" }
+    native: "ক্ষতটা পরিষ্কার আর ব্যান্ডেজ বাঁধা।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "una": "একটা" }
+    confusables:
+      "sangre": { "why": "sangre মানে 'রক্ত', 'ক্ষত' নয়।" }
+      "mareo": { "why": "mareo মানে মাথা ঘোরা, আলাদা কষ্ট।" }
   "es-1498":
+    notes: { "n1": "urgencias (ইমার্জেন্সি বিভাগ) বহুবচনে বসে, আর্টিকেল ছাড়া।" }
+    native: "আমি ইমার্জেন্সিতে যাচ্ছি কারণ আমি সারছি না।"
     bases: { "a": "-কে; (কোথাও) দিকে", "porque": "কারণ" }
+    confusables:
+      "consulta": { "why": "consulta মানে আগে থেকে ঠিক করা ডাক্তার দেখানো।" }
+      "cita": { "why": "cita মানে আগে থেকে নেওয়া অ্যাপয়েন্টমেন্ট।" }
+  "es-4606":
+    notes: { "n1": "tener fiebre-তে আর্টিকেল বসে না।" }
+    native: "আমার জ্বর হয়েছে।"
+    confusables:
+      "tos": { "why": "tos মানে কাশি, অন্য লক্ষণ।" }
+      "gripe": { "why": "gripe মানে ফ্লু, যে অসুখে জ্বর হতে পারে।" }
   "es-4607":
-    bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    notes: { "n1": "মহিলারা বলেন alérgica; শেষটা যে বলছে তার সঙ্গে মেলে।" }
+    native: "পেনিসিলিনে আমার অ্যালার্জি।"
+    bases: { "a": "-কে; (কোথাও) দিকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "penicilina": "পেনিসিলিন" }
+    confusables:
+      "alergia": { "why": "alergia মানে অ্যালার্জি, বিশেষ্য; alérgico বিশেষণ।" }
+      "enfermedad": { "why": "enfermedad মানে অসুখ, অ্যালার্জি আলাদা।" }
   "es-4608":
+    notes:
+      "n1": "necesito un médico-তে পুংলিঙ্গ রূপ; মহিলা ডাক্তার una médica।"
+    native: "আমার ডাক্তার দরকার।"
     bases: { "un": "একটা" }
+    confusables:
+      "doctor": { "why": "doctor মানেও ডাক্তার, তবে médico বেশি চলে।" }
+      "farmaceutico":
+        why: "farmacéutico মানে ফার্মাসিস্ট, ওষুধ দেয় কিন্তু পরীক্ষা করে না।"

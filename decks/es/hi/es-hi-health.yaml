@@ -24,12 +24,12 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El cansancio es normal después del trabajo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "normal": "सामान्य; आम" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "normal": "सामान्य; आम", "del": "का" }
   "es-1941":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La energía del sol es limpia.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
   "es-1942":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -95,6 +95,8 @@ cards:
   "es-1951":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "Esta carne tiene mucha grasa.":
+        bases: { "Esta": "यह" }
       "Evito la grasa en la comida.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
   "es-1952":
@@ -124,7 +126,7 @@ cards:
       "Quiero un masaje en la espalda.":
         bases: { "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El masaje es muy relajante.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "relajante": "सुकून देने वाला" }
   "es-1956":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -136,7 +138,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Me rompí un hueso del brazo.":
-        bases: { "Me": "मुझे; मुझको", "un": "एक" }
+        bases: { "Me": "मुझे; मुझको", "un": "एक", "del": "का" }
       "Los huesos son fuertes.":
         bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-1958":
@@ -164,11 +166,16 @@ cards:
       "Hago un entrenamiento de media hora.":
         bases: { "un": "एक", "de": "का" }
   "es-1961":
+    native: "प्रैक्टिस करना; ट्रेनिंग करना"
+    bases: { "entrenar": "प्रैक्टिस करना; ट्रेनिंग करना" }
     examples:
       "Entreno tres días a la semana.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases:
+          "Entreno": "प्रैक्टिस करना; ट्रेनिंग करना"
+          "a": "को; (किसी जगह) की ओर"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Entrenamos para la carrera.":
-        bases: { "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Entrenamos": "प्रैक्टिस करना; ट्रेनिंग करना", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1962":
     examples:
       "Me canso mucho en el gimnasio.":
@@ -204,7 +211,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El ritmo del corazón es rápido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
       "Camino a un ritmo tranquilo.":
         bases: { "a": "को; (किसी जगह) की ओर", "un": "एक" }
   "es-1969":
@@ -217,12 +224,18 @@ cards:
   "es-1970":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "Siento fatiga después del viaje.":
+        bases: { "del": "का" }
       "La fatiga es un síntoma.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
   "es-1971":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El sudor cae por la frente.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "cae": "गिरना; पड़ना"
+          "por": "के लिए"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Tengo sudor en la espalda.":
         bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }

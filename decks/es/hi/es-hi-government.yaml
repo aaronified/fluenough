@@ -38,7 +38,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El concejal habla del parque.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
       "Hay un concejal en la reunión.":
         bases: { "Hay": "होना (मौजूद)", "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2265":
@@ -46,6 +46,8 @@ cards:
     examples:
       "El parlamento aprueba la ley.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Trabajo cerca del parlamento.":
+        bases: { "del": "का" }
   "es-2266":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -71,7 +73,7 @@ cards:
       "Mi partido gana la elección.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Soy miembro de un partido.":
-        bases: { "de": "का", "un": "एक" }
+        bases: { "miembro": "सदस्य", "de": "का", "un": "एक" }
   "es-2270":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -91,6 +93,8 @@ cards:
     examples:
       "El funcionario revisa el formulario.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Trabajo como funcionario.":
+        bases: { "como": "के तौर पर; जैसे" }
   "es-2273":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -139,7 +143,7 @@ cards:
       "Estoy en el padrón de Madrid.":
         bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
       "Pido un certificado del padrón.":
-        bases: { "un": "एक" }
+        bases: { "un": "एक", "del": "का" }
   "es-2280":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:

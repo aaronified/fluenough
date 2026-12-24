@@ -3,32 +3,73 @@ id: "es-hi-eating-out-sentences"
 kind: "layer"
 core: "es-eating-out-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: बाहर खाना"
+description: "ऑर्डर और बुकिंग के आठ वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1290":
     notes:
       "n1": "quiero क्रिया querer से है, जिसके मूल का e बदलकर ie होता है: quiero, मैं चाहता हूँ।"
+    native: "मैं दो लोगों के लिए मेज़ बुक करना चाहता हूँ।"
     bases: { "una": "एक", "para": "के लिए" }
+    confusables:
+      "pedir": { "why": "pedir यानी खाना ऑर्डर करना, मेज़ बुक करना नहीं।" }
+      "cuenta": { "why": "la cuenta यानी बिल, जो आख़िर में माँगते हैं।" }
   "es-1291":
+    notes:
+      "n1": "trae usted वाला रूप है, वेटर से: ¿Me trae...?; दोस्त से ¿Me traes...?"
+    native: "मेन्यू लाएँगे, प्लीज़?"
     bases: { "Me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए", "favor": "मेहरबानी" }
+    confusables:
+      "pedir": { "why": "pedir यानी ऑर्डर करना, मेन्यू देखने के बाद।" }
+      "cuenta": { "why": "la cuenta यानी 'बिल', 'मेन्यू' नहीं।" }
   "es-1292":
+    notes:
+      "n1": "traer सिर्फ़ 'मैं' वाले रूप में अनियमित है, इसलिए 'वह' वाला रूप trae है।"
+    native: "वेटर ऑर्डर मेज़ पर लाता है।"
     bases:
       "El": "(पुल्लिंग का आर्टिकल)"
       "a": "को; (किसी जगह) की ओर"
       "la": "(स्त्रीलिंग का आर्टिकल)"
+    confusables:
+      "propina": { "why": "la propina यानी टिप, ऊपर के पैसे।" }
+      "cuenta": { "why": "la cuenta यानी बिल, जो चुकाना है।" }
   "es-1293":
+    notes:
+      "n1": "हालत के लिए estar आता है, ser नहीं: está muy caliente, बहुत गरम है।"
+    native: "मैं सूप चखता हूँ, बहुत गरम है।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "rico": { "why": "rico यानी स्वादिष्ट, जो चखने पर पता चलता है।" }
+      "frio": { "why": "frío यानी ठंडा, गरम का उलटा।" }
   "es-1294":
     notes:
       "n1": "quiero क्रिया querer से है, जिसके मूल का e बदलकर ie होता है: quiero, मैं चाहता हूँ।"
+    native: "मुझे बर्फ़ के साथ एक गिलास पानी चाहिए।"
     bases: { "un": "एक", "de": "का", "con": "के साथ" }
+    confusables:
+      "botella": { "why": "botella यानी बोतल, गिलास से बड़ी।" }
+      "jarra": { "why": "jarra यानी जग, कई गिलास पानी का।" }
   "es-1295":
+    notes: { "n1": "por favor बात के बाद आ सकता है: la cuenta, por favor।" }
+    native: "बिल दीजिए, प्लीज़, और यह टिप।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए", "favor": "मेहरबानी", "una": "एक" }
     confusables:
       "menu": { "why": "menú यानी 'मेन्यू', 'बिल' नहीं।" }
+      "pagar": { "why": "pagar यानी पैसे देना, बिल आने के बाद।" }
   "es-4604":
+    notes:
+      "n1": "रेस्टोरेंट में cuenta यानी बिल, हालाँकि खाते को भी cuenta कहते हैं।"
     native: "बिल दीजिए।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए", "favor": "मेहरबानी" }
     confusables:
       "menu": { "why": "menú यानी 'मेन्यू', 'बिल' नहीं।" }
+      "pagar": { "why": "pagar यानी पैसे देना, बिल आने के बाद।" }
+  "es-4605":
+    notes:
+      "n1": "स्वाद जैसी हालत के लिए estar आता है, ser नहीं: está delicioso।"
+    native: "लाजवाब है, धन्यवाद।"
+    confusables:
+      "sabor": { "why": "sabor यानी स्वाद, संज्ञा, तारीफ़ नहीं।" }
+      "probar": { "why": "probar यानी चखना, तारीफ़ करने से पहले।" }

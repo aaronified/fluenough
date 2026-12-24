@@ -3,237 +3,479 @@ id: "es-bn-appearance"
 kind: "layer"
 core: "es-appearance"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "চেহারা: দেখতে কেমন, উচ্চতা আর বয়স"
+description: "মানুষের বর্ণনার শব্দ: মুখ আর তার অংশ, চুল, গড়ন আর উচ্চতা, বয়স, আর মুচকি হাসা, হাসা, কারও মতো দেখতে হওয়া আর পোশাক পরার ক্রিয়া। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1548":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চেহারা; দেখতে কেমন"
+    notes:
+      "n1": "aspecto মানে কেউ বা কিছু দেখতে কেমন। tener buen aspecto মানে দেখতে ভালো লাগা।"
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "aspecto": "চেহারা; দেখতে কেমন" }
     examples:
+      "Su aspecto es muy elegante.":
+        native: "ওকে দেখতে খুব মার্জিত।"
+        bases: { "aspecto": "চেহারা; দেখতে কেমন" }
       "El aspecto de la casa es bonito.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাড়িটা দেখতে সুন্দর।"
+        bases:
+          "El": "(পুংলিঙ্গের আর্টিকেল)"
+          "aspecto": "চেহারা; দেখতে কেমন"
+          "de": "-এর, -র"
+          "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1549":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বাইরের চেহারা"
+    notes:
+      "n1": "apariencia মানে বাইরে থেকে কেমন মনে হয়। মানুষের কথায় aspecto বেশি চলে।"
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "apariencia": "বাইরের চেহারা" }
     examples:
       "La apariencia no es lo importante.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lo": "ওটা" }
+        native: "বাইরের চেহারাটা আসল নয়।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "apariencia": "বাইরের চেহারা", "lo": "ওটা" }
       "Tiene una apariencia joven.":
-        bases: { "una": "একটা" }
+        native: "ওকে দেখতে কমবয়সি।"
+        bases: { "una": "একটা", "apariencia": "বাইরের চেহারা" }
   "es-1550":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "চুল"
+    notes: { "n1": "cabello মানে মাথার চুল। মুখের কথায় pelo বেশি চলে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cabello": "চুল" }
     examples:
       "Tiene el cabello largo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ওর লম্বা চুল আছে।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cabello": "চুল" }
+      "Su cabello es negro.":
+        native: "ওর চুল কালো।"
+        bases: { "cabello": "চুল" }
   "es-1551":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "দাড়ি"
+    notes: { "n1": "la barba মানে দাড়ি।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "barba": "দাড়ি" }
     examples:
+      "Mi padre tiene barba.":
+        native: "আমার বাবার দাড়ি আছে।"
+        bases: { "barba": "দাড়ি" }
       "La barba es gris.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "দাড়িটা কাঁচাপাকা।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "barba": "দাড়ি" }
   "es-1552":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "গোঁফ"
+    notes: { "n1": "el bigote মানে গোঁফ, মুখের ওপরে।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "bigote": "গোঁফ" }
     examples:
+      "Él tiene bigote.":
+        native: "ওর গোঁফ আছে।"
+        bases: { "bigote": "গোঁফ" }
       "El bigote es negro.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "গোঁফটা কালো।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "bigote": "গোঁফ" }
   "es-1553":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ঠোঁট"
+    notes: { "n1": "el labio মানে ঠোঁট। বহুবচন labios।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "labio": "ঠোঁট" }
     examples:
       "Tiene los labios rojos.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ওর ঠোঁট লাল।"
+        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "labios": "ঠোঁট" }
       "Se muerde el labio.":
-        bases: { "Se": "নিজেকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ও ঠোঁট কামড়ায়।"
+        bases: { "Se": "নিজেকে", "muerde": "কামড়ানো", "el": "(পুংলিঙ্গের আর্টিকেল)", "labio": "ঠোঁট" }
   "es-1554":
+    native: "মুখ (চেহারা)"
+    notes: { "n1": "la cara মানে মানুষের মুখ।" }
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cara": "মুখ (চেহারা)" }
     examples:
       "Tiene una cara bonita.":
+        native: "ওর মুখটা সুন্দর।"
         bases: { "una": "একটা", "cara": "মুখ (চেহারা)" }
       "Su cara es redonda.":
+        native: "ওর মুখটা গোল।"
         bases: { "redonda": "গোল", "cara": "মুখ (চেহারা)" }
   "es-1555":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কপাল"
+    notes: { "n1": "la frente মানে কপাল, চোখের ওপরে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "frente": "কপাল" }
     examples:
       "Tiene una frente alta.":
-        bases: { "una": "একটা", "alta": "উঁচুতে; উঁচু" }
+        native: "ওর কপালটা চওড়া।"
+        bases: { "una": "একটা", "frente": "কপাল", "alta": "উঁচুতে; উঁচু" }
       "Me pongo la mano en la frente.":
-        bases: { "Me": "আমাকে; আমার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "আমি কপালে হাত দিই।"
+        bases: { "Me": "আমাকে; আমার", "pongo": "রাখা; দেওয়া", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "frente": "কপাল" }
   "es-1556":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "কাঁধ"
+    notes: { "n1": "el hombro মানে কাঁধ, হাত আর শরীরের জোড়।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "hombro": "কাঁধ" }
     examples:
       "Lleva la mochila en el hombro.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ও কাঁধে ব্যাগ নেয়।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "hombro": "কাঁধ" }
       "Me duele el hombro.":
-        bases: { "Me": "আমাকে; আমার", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমার কাঁধ ব্যথা করছে।"
+        bases: { "Me": "আমাকে; আমার", "el": "(পুংলিঙ্গের আর্টিকেল)", "hombro": "কাঁধ" }
   "es-1557":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "কোমর"
+    notes: { "n1": "la cintura মানে কোমর, শরীরের সরু অংশ।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cintura": "কোমর" }
     examples:
       "Tiene la cintura delgada.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওর কোমর সরু।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cintura": "কোমর" }
       "La cintura es pequeña.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "কোমরটা সরু।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cintura": "কোমর" }
   "es-1558":
+    native: "মোটা"
+    notes:
+      "n1": "gordo মানে মোটা। বিশেষ্যের সঙ্গে মেলে: gorda। কথাটা একটু রূঢ়, বুঝে ব্যবহার করুন।"
+    bases: { "gordo": "মোটা" }
     examples:
       "El gato es gordo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "বেড়ালটা মোটা।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "gordo": "মোটা" }
+      "Mi tío no es gordo.":
+        native: "আমার কাকা মোটা নন।"
+        bases: { "gordo": "মোটা" }
   "es-1559":
+    native: "(বয়সে) বড়"
+    notes:
+      "n1": "mayor মানে বয়সে বড়। mayor que মানে কারও চেয়ে বড়। লিঙ্গ বদলালেও এটা বদলায় না।"
+    bases: { "mayor": "(বয়সে) বড়" }
     examples:
       "Mi hermana es mayor que yo.":
-        bases: { "que": "যে" }
+        native: "আমার বোন আমার চেয়ে বড়।"
+        bases: { "mayor": "(বয়সে) বড়", "que": "যে" }
       "Es la persona mayor de la familia.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "উনি পরিবারের সবচেয়ে বড়।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mayor": "(বয়সে) বড়", "de": "-এর, -র" }
   "es-1560":
     native: "আকর্ষণীয়"
+    notes: { "n1": "atractivo মানে আকর্ষণীয়। বিশেষ্যের সঙ্গে মেলে: atractiva।" }
     bases: { "atractivo": "আকর্ষণীয়" }
     examples:
       "Es un hombre atractivo.":
         native: "ও আকর্ষণীয় পুরুষ।"
         bases: { "un": "একটা", "atractivo": "আকর্ষণীয়" }
       "Su sonrisa es muy atractiva":
+        native: "ওর হাসিটা খুব আকর্ষণীয়।"
         bases: { "atractiva": "আকর্ষণীয়" }
+  "es-1561":
+    native: "লাল চুলের"
+    notes: { "n1": "pelirrojo মানে লাল চুলের। বিশেষ্যের সঙ্গে মেলে: pelirroja।" }
+    bases: { "pelirrojo": "লাল চুলের" }
+    examples:
+      "Mi amigo es pelirrojo.":
+        native: "আমার বন্ধুর চুল লাল।"
+        bases: { "pelirrojo": "লাল চুলের" }
+      "Ella es pelirroja.":
+        native: "ওর চুল লাল। (মহিলা)"
+        bases: { "pelirroja": "লাল চুলের" }
   "es-1562":
     native: "সোনালি চুলের"
+    notes: { "n1": "rubio মানে সোনালি চুলের। বিশেষ্যের সঙ্গে মেলে: rubia।" }
     bases: { "rubio": "সোনালি চুলের" }
     examples:
       "El niño es rubio.":
         native: "বাচ্চাটার চুল সোনালি।"
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "rubio": "সোনালি চুলের" }
       "Tiene el pelo rubio.":
+        native: "ওর চুল সোনালি।"
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "rubio": "সোনালি চুলের" }
+  "es-1563":
+    native: "কালো চুলের; শ্যামলা"
+    notes:
+      "n1": "moreno মানে কালো চুলের, বা রোদে শ্যামলা। বিশেষ্যের সঙ্গে মেলে: morena।"
+    bases: { "moreno": "কালো চুলের; শ্যামলা" }
+    examples:
+      "Es moreno y alto.":
+        native: "ও লম্বা, চুল কালো।"
+        bases: { "moreno": "কালো চুলের; শ্যামলা" }
+      "Mi madre es morena.":
+        native: "আমার মায়ের চুল কালো।"
+        bases: { "morena": "কালো চুলের; শ্যামলা" }
   "es-1564":
+    native: "বাদামি (চুল বা চোখ)"
+    notes:
+      "n1": "castaño মানে চুল বা চোখের বাদামি রং। বিশেষ্যের সঙ্গে মেলে: castaña।"
+    bases: { "castaño": "বাদামি (চুল বা চোখ)" }
     examples:
       "Tiene los ojos castaños.":
-        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ওর চোখ বাদামি।"
+        bases: { "los": "(পুংলিঙ্গ বহুবচনের আর্টিকেল)", "castaños": "বাদামি (চুল বা চোখ)" }
+      "Su pelo es castaño.":
+        native: "ওর চুল বাদামি।"
+        bases: { "castaño": "বাদামি (চুল বা চোখ)" }
+  "es-1565":
+    native: "টাক মাথা"
+    notes:
+      "n1": "calvo মানে টাক মাথা, মাথায় চুল নেই। বিশেষ্যের সঙ্গে মেলে: calva।"
+    bases: { "calvo": "টাক মাথা" }
+    examples:
+      "Mi abuelo es calvo.":
+        native: "আমার দাদুর মাথায় টাক।"
+        bases: { "calvo": "টাক মাথা" }
+      "Ella no es calva.":
+        native: "ওর মাথায় টাক নেই। (মহিলা)"
+        bases: { "calva": "টাক মাথা" }
   "es-1566":
+    native: "কোঁকড়া"
+    notes:
+      "n1": "rizado মানে কোঁকড়া। বিশেষ্যের সঙ্গে মেলে: rizada। উলটো liso।"
+    bases: { "rizado": "কোঁকড়া" }
     examples:
       "Tiene el pelo rizado.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ওর চুল কোঁকড়া।"
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "rizado": "কোঁকড়া" }
+      "Sus rizos son bonitos.":
+        native: "ওর কোঁকড়া চুলগুলো সুন্দর।"
+        bases: { "rizos": "চুলের কোঁকড়া গোছা" }
   "es-1567":
+    native: "সোজা (চুল); মসৃণ"
+    notes:
+      "n1": "liso মানে সোজা চুল, বা ছুঁতে মসৃণ। বিশেষ্যের সঙ্গে মেলে: lisa।"
+    bases: { "liso": "সোজা (চুল); মসৃণ" }
     examples:
+      "Mi pelo es liso.":
+        native: "আমার চুল সোজা।"
+        bases: { "liso": "সোজা (চুল); মসৃণ" }
       "La piel es lisa.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ত্বকটা মসৃণ।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "lisa": "সোজা (চুল); মসৃণ" }
   "es-1568":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "উচ্চতা"
+    notes: { "n1": "la altura মানে উচ্চতা, মানুষ, বাড়ি বা পাহাড়ের।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "altura": "উচ্চতা" }
     examples:
       "La altura del edificio es grande.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "বাড়িটার উচ্চতা অনেক।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "altura": "উচ্চতা", "del": "-এর, -র" }
       "Mide un metro ochenta de altura.":
-        bases: { "un": "একটা", "de": "-এর, -র" }
+        native: "ওর উচ্চতা এক মিটার আশি।"
+        bases: { "Mide": "মাপা", "un": "একটা", "de": "-এর, -র", "altura": "উচ্চতা" }
   "es-1569":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ওজন"
+    notes: { "n1": "el peso মানে ওজন, মানুষ বা জিনিসের।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "peso": "ওজন" }
     examples:
       "El peso es importante para la salud.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "স্বাস্থ্যের জন্য ওজনটা জরুরি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "peso": "ওজন", "para": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Tengo que controlar el peso.":
-        bases: { "que": "যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমাকে ওজন সামলে রাখতে হবে।"
+        bases: { "que": "যে", "controlar": "নিয়ন্ত্রণ করা", "el": "(পুংলিঙ্গের আর্টিকেল)", "peso": "ওজন" }
   "es-1570":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "উচ্চতা (মানুষের)"
+    notes: { "n1": "la estatura মানে মানুষের উচ্চতা, মাথা থেকে পা পর্যন্ত।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "estatura": "উচ্চতা (মানুষের)" }
     examples:
       "Tiene una estatura media.":
-        bases: { "una": "একটা" }
+        native: "ওর উচ্চতা মাঝারি।"
+        bases: { "una": "একটা", "estatura": "উচ্চতা (মানুষের)" }
       "La estatura de mi padre es alta.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        native: "আমার বাবার উচ্চতা বেশি।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "estatura": "উচ্চতা (মানুষের)", "de": "-এর, -র" }
   "es-1571":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "(মুখের) বৈশিষ্ট্য"
+    notes: { "n1": "el rasgo মানে মুখের বা স্বভাবের বৈশিষ্ট্য।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "rasgo": "(মুখের) বৈশিষ্ট্য" }
     examples:
       "Su rasgo más claro es la sonrisa.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওর সবচেয়ে চোখে পড়ার মতো জিনিস ওর হাসি।"
+        bases: { "rasgo": "(মুখের) বৈশিষ্ট্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Es un rasgo de la familia.":
-        bases: { "un": "একটা", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "এটা পরিবারের বৈশিষ্ট্য।"
+        bases: { "un": "একটা", "rasgo": "(মুখের) বৈশিষ্ট্য", "de": "-এর, -র", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1572":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "ভুরু"
+    notes: { "n1": "la ceja মানে ভুরু, চোখের ওপরে। বহুবচন cejas।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ceja": "ভুরু" }
     examples:
       "Tiene las cejas gruesas.":
-        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ওর ভুরু মোটা।"
+        bases: { "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "cejas": "ভুরু", "gruesas": "মোটা; ঘন" }
       "Se pinta la ceja.":
-        bases: { "Se": "নিজেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ও ভুরু আঁকে।"
+        bases: { "Se": "নিজেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "ceja": "ভুরু" }
   "es-1573":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "চোখের পাতার লোম"
+    notes: { "n1": "la pestaña মানে চোখের পাতার লোম।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "pestaña": "চোখের পাতার লোম" }
     examples:
+      "Tiene pestañas largas.":
+        native: "ওর চোখের পাতা লম্বা।"
+        bases: { "pestañas": "চোখের পাতার লোম" }
       "Una pestaña cae en el ojo.":
-        bases: { "Una": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "চোখে একটা পাতার লোম পড়ে।"
+        bases: { "Una": "একটা", "pestaña": "চোখের পাতার লোম", "cae": "পড়া", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-1574":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "গাল"
+    notes: { "n1": "la mejilla মানে গাল, চোখের নিচের নরম অংশ।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mejilla": "গাল" }
     examples:
+      "Ella tiene mejillas rojas.":
+        native: "ওর গাল লাল। (মহিলা)"
+        bases: { "mejillas": "গাল" }
       "Me da un beso en la mejilla.":
-        bases: { "Me": "আমাকে; আমার", "un": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ও আমার গালে চুমু খায়।"
+        bases: { "Me": "আমাকে; আমার", "da": "দেওয়া", "un": "একটা", "beso": "চুমু", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "mejilla": "গাল" }
   "es-1575":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "থুতনি"
+    notes: { "n1": "la barbilla মানে থুতনি, মুখের একেবারে নিচে।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "barbilla": "থুতনি" }
     examples:
       "Se pone la mano en la barbilla.":
-        bases: { "Se": "নিজেকে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        native: "ও থুতনিতে হাত দেয়।"
+        bases: { "Se": "নিজেকে", "pone": "রাখা; দেওয়া", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে", "barbilla": "থুতনি" }
       "La barbilla es fuerte.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "থুতনিটা জোরালো।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "barbilla": "থুতনি" }
   "es-1576":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "চামড়া; ত্বক"
+    notes: { "n1": "la piel মানে শরীরের চামড়া।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "piel": "চামড়া; ত্বক" }
     examples:
       "Tiene la piel muy clara.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওর গায়ের রং খুব ফরসা।"
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "piel": "চামড়া; ত্বক" }
       "La piel es sensible.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ত্বকটা সংবেদনশীল।"
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "piel": "চামড়া; ত্বক", "sensible": "সংবেদনশীল" }
   "es-1577":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "বলিরেখা"
+    notes: { "n1": "la arruga মানে বয়সের সঙ্গে চামড়ার ভাঁজ। বহুবচন arrugas।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "arruga": "বলিরেখা" }
     examples:
       "Tiene arrugas en la cara.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cara": "মুখ (চেহারা)" }
+        native: "ওর মুখে বলিরেখা আছে।"
+        bases: { "arrugas": "বলিরেখা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "cara": "মুখ (চেহারা)" }
       "Las arrugas aparecen con la edad.":
+        native: "বয়সের সঙ্গে বলিরেখা দেখা দেয়।"
         bases:
           "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+          "arrugas": "বলিরেখা"
+          "aparecen": "দেখা দেওয়া"
           "con": "সঙ্গে"
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
   "es-1578":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মেচেতা; ছিটে দাগ"
+    notes: { "n1": "la peca মানে চামড়ার ওপর ছোট বাদামি দাগ। বহুবচন pecas।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "peca": "মেচেতা; ছিটে দাগ" }
     examples:
       "Tiene pecas en la nariz.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        native: "ওর নাকে ছিটে দাগ আছে।"
+        bases: { "pecas": "মেচেতা; ছিটে দাগ", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Las pecas son muy bonitas.":
-        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
+        native: "ছিটে দাগগুলো খুব সুন্দর।"
+        bases: { "Las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "pecas": "মেচেতা; ছিটে দাগ" }
   "es-1579":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "ট্যাটু; উল্কি"
+    notes: { "n1": "el tatuaje মানে ট্যাটু, কালি দিয়ে চামড়ায় আঁকা ছবি।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "tatuaje": "ট্যাটু; উল্কি" }
     examples:
       "Tiene un tatuaje en el brazo.":
-        bases: { "un": "একটা", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ওর হাতে একটা ট্যাটু আছে।"
+        bases: { "un": "একটা", "tatuaje": "ট্যাটু; উল্কি", "en": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "El tatuaje es azul.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "ট্যাটুটা নীল।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "tatuaje": "ট্যাটু; উল্কি" }
   "es-1580":
+    native: "মুচকি হাসা"
+    notes:
+      "n1": "sonreír মানে মুচকি হাসা (বিশেষ্য sonrisa)। মূল বদলায়: sonrío, sonríes।"
+    bases: { "sonreír": "মুচকি হাসা" }
     examples:
+      "Sonríe siempre.":
+        native: "ও সব সময় হাসে।"
+        bases: { "Sonríe": "মুচকি হাসা" }
       "Me sonríe":
-        bases: { "Me": "আমাকে; আমার" }
+        native: "ও আমার দিকে তাকিয়ে হাসে।"
+        bases: { "Me": "আমাকে; আমার", "sonríe": "মুচকি হাসা" }
   "es-1581":
-    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    native: "মুচকি হাসি"
+    notes: { "n1": "la sonrisa মানে মুচকি হাসি।" }
+    bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "sonrisa": "মুচকি হাসি" }
     examples:
       "Tiene una sonrisa bonita.":
-        bases: { "una": "একটা" }
+        native: "ওর হাসিটা মিষ্টি।"
+        bases: { "una": "একটা", "sonrisa": "মুচকি হাসি" }
+      "Su sonrisa es grande.":
+        native: "ওর হাসিটা চওড়া।"
+        bases: { "sonrisa": "মুচকি হাসি" }
   "es-1582":
+    native: "হাসা"
+    notes: { "n1": "reír মানে হাসা। মূল বদলায়: río, ríes।" }
+    bases: { "reír": "হাসা" }
     examples:
       "Ríe mucho con sus amigos.":
-        bases: { "con": "সঙ্গে" }
+        native: "ও বন্ধুদের সঙ্গে খুব হাসে।"
+        bases: { "Ríe": "হাসা", "con": "সঙ্গে" }
       "Nos reímos juntos.":
-        bases: { "Nos": "আমাদের; একে অন্যকে", "juntos": "একসঙ্গে" }
+        native: "আমরা একসঙ্গে হাসি।"
+        bases: { "Nos": "আমাদের; একে অন্যকে", "reímos": "হাসা", "juntos": "একসঙ্গে" }
   "es-1583":
+    native: "(কারও) মতো দেখতে হওয়া"
+    notes: { "n1": "parecerse a মানে কারও মতো দেখতে হওয়া। yo রূপ me parezco।" }
+    bases: { "parecerse": "(কারও) মতো দেখতে হওয়া" }
     examples:
       "Me parezco a mi madre.":
-        bases: { "Me": "আমাকে; আমার", "a": "-কে; (কোথাও) দিকে" }
+        native: "আমি আমার মায়ের মতো দেখতে।"
+        bases: { "Me": "আমাকে; আমার", "parezco": "(কারও) মতো দেখতে হওয়া", "a": "-কে; (কোথাও) দিকে" }
+      "Os parecéis mucho.":
+        native: "তোমরা দেখতে একদম একরকম।"
+        bases: { "Os": "(তোমরা) একে অন্যকে", "parecéis": "(কারও) মতো দেখতে হওয়া" }
+  "es-1584":
+    native: "মনে হওয়া; দেখানো"
+    notes: { "n1": "parecer মানে মনে হওয়া। yo রূপ parezco।" }
+    bases: { "parecer": "মনে হওয়া; দেখানো" }
+    examples:
+      "Parece muy joven.":
+        native: "ওকে খুব কমবয়সি মনে হয়।"
+        bases: { "Parece": "মনে হওয়া; দেখানো" }
+      "Parece cansado.":
+        native: "ওকে ক্লান্ত দেখাচ্ছে।"
+        bases: { "Parece": "মনে হওয়া; দেখানো" }
   "es-1585":
+    native: "নাম হওয়া"
+    notes: { "n1": "llamarse মানে নাম হওয়া। yo রূপ me llamo।" }
+    bases: { "llamarse": "নাম হওয়া" }
     examples:
       "Me llamo Ana.":
-        bases: { "Me": "আমাকে; আমার", "Ana": "আনা" }
+        native: "আমার নাম আনা।"
+        bases: { "Me": "আমাকে; আমার", "llamo": "নাম হওয়া", "Ana": "আনা" }
       "¿Cómo te llamas?":
+        native: "তোমার নাম কী?"
         bases: { "te": "(তুমি) নিজেকে" }
   "es-1586":
+    native: "পোশাক পরা; পরানো"
+    notes:
+      "n1": "vestir-এর মূল বদলায়: visto, vistes। vestirse মানে নিজে জামাকাপড় পরা।"
+    bases: { "vestir": "পোশাক পরা; পরানো" }
     examples:
       "Viste de azul.":
-        bases: { "de": "-এর, -র" }
+        native: "ও নীল পোশাক পরে।"
+        bases: { "Viste": "পোশাক পরা; পরানো", "de": "-এর, -র" }
       "Visto a mi hijo.":
-        bases: { "a": "-কে; (কোথাও) দিকে" }
+        native: "আমি আমার ছেলেকে জামাকাপড় পরাই।"
+        bases: { "Visto": "পোশাক পরা; পরানো", "a": "-কে; (কোথাও) দিকে" }
   "es-1587":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    native: "শরীর"
+    notes: { "n1": "el cuerpo মানে মানুষ বা পশুর শরীর।" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "cuerpo": "শরীর" }
     examples:
       "El cuerpo es importante.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "শরীরটা জরুরি।"
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "cuerpo": "শরীর" }
       "Hago ejercicio para el cuerpo.":
-        bases: { "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        native: "আমি শরীরের জন্য ব্যায়াম করি।"
+        bases: { "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)", "cuerpo": "শরীর" }
   "es-1588":
     native: "রোগা"
+    notes:
+      "n1": "flaco মানে রোগা, প্রায়ই বড্ড রোগা। বিশেষ্যের সঙ্গে মেলে: flaca।"
     bases: { "flaco": "রোগা" }
     examples:
       "Es muy flaco.":
+        native: "ও খুব রোগা।"
         bases: { "flaco": "রোগা" }
       "La niña es flaca.":
         native: "মেয়েটা রোগা।"

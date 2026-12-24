@@ -3,18 +3,55 @@ id: "es-bn-school-sentences"
 kind: "layer"
 core: "es-school-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: স্কুল"
+description: "স্কুল আর পড়াশোনা নিয়ে ছটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1388":
+    notes: { "n1": "para উদ্দেশ্য বোঝায়: para el examen, পরীক্ষার জন্য।" }
+    native: "আমি ইংরেজি পরীক্ষার জন্য পড়ি।"
     bases: { "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+    confusables:
+      "aprobar": { "why": "aprobar মানে পাশ করা, যা আমরা চাই।" }
+      "suspender": { "why": "suspender মানে ফেল করা, উলটো ফল।" }
   "es-1389":
+    notes:
+      "n1": "profesora হলো profesor-এর স্ত্রীলিঙ্গ: -a দেখে বোঝা যায় শিক্ষক মহিলা।"
+    native: "শিক্ষিকা বোর্ডে লেখেন।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+    confusables:
+      "ensenar": { "why": "enseñar মানে পড়ানো, শিক্ষকের কাজ।" }
+      "libro": { "why": "libro মানে 'বই', 'বোর্ড' নয়।" }
   "es-1390":
+    notes:
+      "n1": "recordar-এর পরে জিনিসটা সোজা বসে: recuerdo la respuesta, উত্তরটা আমার মনে আছে।"
+    native: "প্রশ্নটার উত্তর আমার মনে নেই।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "respuesta": "উত্তর", "de": "-এর, -র", "pregunta": "প্রশ্ন" }
+    confusables:
+      "olvidar": { "why": "olvidar মানে ভুলে যাওয়া, কাছাকাছি তবে এক নয়।" }
+      "responder": { "why": "responder মানে উত্তর দেওয়া, মনে পড়ার পরে।" }
   "es-1391":
-    bases: { "En": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "jugar en মানে কোথাও খেলা, যেমন en el patio; খেলার নামের সঙ্গে jugar a বসে।"
+    native: "টিফিনে আমরা মাঠে খেলি।"
+    bases: { "En": "মধ্যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "jugamos": "খেলা" }
+    confusables:
+      "aula": { "why": "aula মানে ক্লাসঘর, ভেতরে, খেলার মাঠ নয়।" }
+      "escuela": { "why": "escuela মানে গোটা স্কুল।" }
   "es-1392":
+    notes:
+      "n1": "tengo অনিয়মিত tener-এর 'আমি' রূপ: tengo una beca, আমার স্কলারশিপ আছে।"
+    native: "কোর্সের জন্য আমার একটা স্কলারশিপ আছে।"
     bases: { "una": "একটা", "para": "জন্য", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "examen": { "why": "examen মানে পরীক্ষা, যা শেখা হলো তার যাচাই।" }
+      "nota": { "why": "nota মানে নম্বর, টাকা নয়।" }
   "es-1393":
-    bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    notes:
+      "n1": "sacar una buena nota মানে ভালো নম্বর পাওয়া; নম্বরের ক্রিয়া sacar।"
+    native: "ওই বিষয়ে আমি ভালো নম্বর পাই।"
+    bases: { "Saco": "(নম্বর) পাওয়া; বের করা", "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "clase": { "why": "clase মানে ক্লাস, পড়ার সময়টা।" }
+      "examen": { "why": "examen মানে পরীক্ষা, বিষয়টা নয়।" }

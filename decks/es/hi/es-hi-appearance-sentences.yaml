@@ -3,14 +3,53 @@ id: "es-hi-appearance-sentences"
 kind: "layer"
 core: "es-appearance-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: शक्ल-सूरत"
+description: "लोगों के बारे में बताने वाले छह वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
+  "es-1589":
+    notes: { "n1": "शरीर के टिकने वाले गुण के लिए ser: es alto, वह लंबा है।" }
+    native: "मेरा भाई लंबा, काले बालों वाला और हैंडसम है।"
+    confusables:
+      "rubio": { "why": "rubio यानी सुनहरे बालों वाला, काले बालों का उलटा।" }
+      "calvo": { "why": "calvo यानी गंजा, जिसके बाल न हों।" }
   "es-1590":
+    notes:
+      "n1": "pelo पुल्लिंग है, इसलिए rizado और largo पुल्लिंग रूप में हैं।"
+    native: "उसके बाल लंबे और घुँघराले हैं।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "liso": { "why": "liso यानी सीधे बाल, घुँघराले का उलटा।" }
+      "cabello": { "why": "cabello भी बाल ही है, pelo जैसा।" }
   "es-1591":
+    notes:
+      "n1": "किसी की शक्ल की कोई बात बताने के लिए tener आता है: tiene una sonrisa grande।"
+    native: "बच्चे की मुस्कान चौड़ी है।"
     bases: { "El": "(पुल्लिंग का आर्टिकल)", "una": "एक" }
+    confusables:
+      "reir": { "why": "reír यानी हँसना, क्रिया, चेहरे की बात नहीं।" }
+      "cara": { "why": "cara यानी चेहरा, जिस पर मुस्कान है।" }
   "es-1592":
+    notes:
+      "n1": "जिस जैसे दिखते हैं उससे पहले parecerse के साथ a आता है: me parezco a mi padre, मैं पिता जैसा दिखता हूँ।"
+    native: "मैं अपने पिता जैसा दिखता हूँ, हम बहुत लंबे हैं।"
     bases: { "Me": "मुझे; मुझको", "a": "को; (किसी जगह) की ओर" }
+    confusables:
+      "parecer": { "why": "parecer यानी लगना, अलग बात है।" }
+      "estatura": { "why": "estatura यानी क़द।" }
   "es-1593":
+    notes:
+      "n1": "शरीर के हिस्सों के साथ 'मेरा, उसका' नहीं, el या la आता है: en la frente, माथे पर।"
+    native: "उसके माथे पर झुर्रियाँ हैं।"
     bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "piel": { "why": "piel यानी त्वचा, जिस पर झुर्रियाँ हैं।" }
+      "mejilla": { "why": "mejilla यानी गाल, चेहरे का दूसरा हिस्सा।" }
+  "es-1594":
+    notes:
+      "n1": "atractiva के अंत में -a है, स्त्रीलिंग abuela से मिलने के लिए।"
+    native: "मेरी दादी बहुत आकर्षक हैं।"
+    confusables:
+      "joven": { "why": "joven यानी जवान, बूढ़े का उलटा।" }
+      "viejo": { "why": "viejo यानी बूढ़ा, जवान का उलटा।" }

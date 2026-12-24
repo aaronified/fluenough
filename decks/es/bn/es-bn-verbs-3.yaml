@@ -12,13 +12,13 @@ cards:
         native: "আমার সাতটায় ঘুম ভাঙে।"
         bases: { "Me": "আমাকে; আমার", "a": "-কে; (কোথাও) দিকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)" }
       "El ruido despierta al bebé.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "al": "-এ; -র দিকে (a + el)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "ruido": "আওয়াজ; শব্দ", "al": "-এ; -র দিকে (a + el)" }
   "es-1608":
     examples:
       "Levanto la mano.":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Levanto la caja del suelo.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
   "es-1609":
     examples:
       "Me peino cada mañana.":
@@ -42,11 +42,11 @@ cards:
       "Cuento hasta diez.":
         bases: { "hasta": "পর্যন্ত" }
       "Cuenta una historia.":
-        bases: { "una": "একটা" }
+        bases: { "una": "একটা", "historia": "ইতিহাস" }
   "es-1613":
     examples:
       "Oigo un ruido.":
-        bases: { "un": "একটা" }
+        bases: { "un": "একটা", "ruido": "আওয়াজ; শব্দ" }
       "¿Oyes la música?":
         bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "música": "গান; সংগীত" }
   "es-1614":
@@ -103,7 +103,7 @@ cards:
   "es-1623":
     examples:
       "Saco el dinero del banco.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
       "Saco fotos en la playa.":
         bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1624":
@@ -125,9 +125,13 @@ cards:
       "Sueña con viajar.":
         bases: { "con": "সঙ্গে" }
   "es-1627":
+    native: "বলা; জানানো"
+    bases: { "decir": "বলা; জানানো" }
     examples:
       "Digo la verdad.":
-        bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdad": "সত্যি" }
+        bases: { "Digo": "বলা; জানানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdad": "সত্যি" }
+      "¿Qué dices":
+        bases: { "dices": "বলা; জানানো" }
   "es-1628":
     native: "রাখা; সাজানো; চালানো"
     bases: { "poner": "রাখা; সাজানো; চালানো" }
@@ -138,11 +142,13 @@ cards:
       "Pongo la radio.":
         bases: { "Pongo": "রাখা; সাজানো; চালানো", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-1629":
+    native: "দেওয়া"
+    bases: { "dar": "দেওয়া" }
     examples:
       "Doy un paseo por la tarde.":
-        bases: { "un": "একটা", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Doy": "দেওয়া", "un": "একটা", "por": "জন্য", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Te doy las gracias.":
-        bases: { "Te": "(তুমি) নিজেকে", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "gracias": "ধন্যবাদ" }
+        bases: { "Te": "(তুমি) নিজেকে", "doy": "দেওয়া", "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)", "gracias": "ধন্যবাদ" }
   "es-1630":
     examples:
       "Sé la respuesta.":
@@ -159,6 +165,14 @@ cards:
         bases: { "a": "-কে; (কোথাও) দিকে", "en": "মধ্যে" }
       "¿Vienes con nosotros?":
         bases: { "con": "সঙ্গে" }
+  "es-1633":
+    native: "পারা"
+    bases: { "poder": "পারা" }
+    examples:
+      "Puedo hablar contigo.":
+        bases: { "Puedo": "পারা" }
+      "No puedo dormir.":
+        bases: { "puedo": "পারা" }
   "es-1634":
     examples:
       "Entrego el trabajo el lunes.":

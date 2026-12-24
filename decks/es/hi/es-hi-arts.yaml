@@ -63,7 +63,7 @@ cards:
       "El cuadro es muy grande.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Pinto un cuadro del mar.":
-        bases: { "un": "एक" }
+        bases: { "un": "एक", "del": "का" }
   "es-2511":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -82,12 +82,17 @@ cards:
       "La danza es elegante.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2514":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "coro": "कोरस; गायन मंडली" }
     examples:
       "Canto en el coro de la iglesia.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases:
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "coro": "कोरस; गायन मंडली"
+          "de": "का"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "El coro es muy bueno.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "coro": "कोरस; गायन मंडली" }
   "es-2515":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -96,12 +101,12 @@ cards:
       "Mi hermana toca en la orquesta.":
         bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2516":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "instrumento": "वाद्य; बाजा" }
     examples:
       "El instrumento es de madera.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "instrumento": "वाद्य; बाजा", "de": "का" }
       "Toco un instrumento nuevo.":
-        bases: { "un": "एक" }
+        bases: { "un": "एक", "instrumento": "वाद्य; बाजा" }
   "es-2517":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -137,7 +142,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El espectáculo es esta noche.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "esta": "यह" }
       "Es un espectáculo de luz.":
         bases: { "un": "एक", "de": "का" }
   "es-2522":
@@ -189,7 +194,7 @@ cards:
       "El pincel está sucio.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Pinto con un pincel fino.":
-        bases: { "con": "के साथ", "un": "एक" }
+        bases: { "con": "के साथ", "un": "एक", "fino": "बारीक; पतला" }
   "es-2530":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -240,7 +245,7 @@ cards:
   "es-2537":
     examples:
       "Interpreto el papel del rey.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "del": "का" }
       "Interpretan la sinfonía con emoción.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "con": "के साथ" }
   "es-2538":

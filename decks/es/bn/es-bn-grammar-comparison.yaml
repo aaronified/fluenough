@@ -3,12 +3,27 @@ id: "es-bn-grammar-comparison"
 kind: "layer"
 core: "es-grammar-comparison"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "তুলনা: más, menos, tan"
+description: "দুটো জিনিসের তুলনা হয় más বা menos আর que দিয়ে: más caro que, ...-এর চেয়ে দামি। সমান হলে tan ... como: tan caro como, ...-এর মতোই দামি। সবচেয়ে বেশি হলে el más। bueno আর malo বদলায়: mejor আর peor। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "বিশেষণ দিয়ে তুলনা"
+  slot_name: "রূপ"
   prompt: "{lemma} ({gloss}): {slot}"
+  slots:
+    "más": "...-এর চেয়ে বেশি"
+    "menos": "...-এর চেয়ে কম"
+    "tan": "...-এর মতোই"
+    "el más": "সবচেয়ে বেশি"
   entries:
+    "caro": "দামি"
     "barato": "সস্তা"
+    "grande": "বড়"
     "pequeno": "ছোট"
+    "rapido": "তাড়াতাড়ি; দ্রুত"
     "bueno": "ভালো"
     "malo": "খারাপ"
+    "alto": "লম্বা; উঁচু"
+    "joven": "অল্পবয়সি"
+  notes: "más আর menos বিশেষণের আগে বসে, আর que তার পরে, যার সঙ্গে তুলনা তার আগে: Madrid es más grande que Toledo, মাদ্রিদ তোলেদোর চেয়ে বড়। সমান জিনিসের জন্য tan ... como। 'সবচেয়ে' বোঝাতে el, la, los বা las, তারপর más, তারপর বিশেষণ, বিশেষ্যের সঙ্গে মিলিয়ে: la ciudad más cara, সবচেয়ে দামি শহর। bueno আর malo হয় mejor আর peor (más bueno বা más malo নয়)।"

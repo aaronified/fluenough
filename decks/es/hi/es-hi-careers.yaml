@@ -49,9 +49,9 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "Tengo un título en historia.":
-        bases: { "un": "एक", "en": "में" }
+        bases: { "un": "एक", "en": "में", "historia": "इतिहास" }
       "El título del libro es largo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
   "es-2366":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -88,7 +88,7 @@ cards:
       "Tengo capacidad para el trabajo.":
         bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
       "La capacidad del teatro es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
   "es-2372":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -117,7 +117,11 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "arquitecto": "आर्किटेक्ट" }
     examples:
       "El arquitecto dibuja la casa.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "arquitecto": "आर्किटेक्ट", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "arquitecto": "आर्किटेक्ट"
+          "dibuja": "चित्र बनाना"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Quiero ser arquitecto.":
         bases: { "arquitecto": "आर्किटेक्ट" }
   "es-2376":
@@ -143,7 +147,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El artista pinta un cuadro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक", "cuadro": "चित्र" }
   "es-2380":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -192,7 +196,7 @@ cards:
       "Soy una persona responsable.":
         bases: { "una": "एक" }
       "El jefe es responsable del equipo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
   "es-2388":
     examples:
       "Es un trabajador ambicioso.":

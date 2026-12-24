@@ -3,14 +3,50 @@ id: "es-bn-appearance-sentences"
 kind: "layer"
 core: "es-appearance-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: চেহারা"
+description: "মানুষের বর্ণনার ছটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
+  "es-1589":
+    notes: { "n1": "শরীরের স্থায়ী গুণের জন্য ser: es alto, ও লম্বা।" }
+    native: "আমার ভাই লম্বা, চুল কালো আর দেখতে সুন্দর।"
+    confusables:
+      "rubio": { "why": "rubio মানে সোনালি চুলের, কালো চুলের উলটো।" }
+      "calvo": { "why": "calvo মানে টাক মাথা, চুলই নেই।" }
   "es-1590":
+    notes: { "n1": "pelo পুংলিঙ্গ, তাই rizado আর largo পুংলিঙ্গ রূপে।" }
+    native: "ওর চুল লম্বা আর কোঁকড়া। (মহিলা)"
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "liso": { "why": "liso মানে সোজা, কোঁকড়ার উলটো।" }
+      "cabello": { "why": "cabello মানেও চুল, pelo-র মতোই।" }
   "es-1591":
+    notes: { "n1": "কারও চেহারার কিছু বলতে tener বসে: tiene una sonrisa grande।" }
+    native: "বাচ্চাটার মুখে চওড়া হাসি।"
     bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "una": "একটা" }
+    confusables:
+      "reir": { "why": "reír মানে হাসা, ক্রিয়া, চেহারার কথা নয়।" }
+      "cara": { "why": "cara মানে মুখ, যেখানে হাসিটা আছে।" }
   "es-1592":
+    notes:
+      "n1": "যার মতো দেখতে তার আগে parecerse-এর সঙ্গে a বসে: me parezco a mi padre, আমি বাবার মতো দেখতে।"
+    native: "আমি আমার বাবার মতো দেখতে, আমরা খুব লম্বা।"
     bases: { "Me": "আমাকে; আমার", "a": "-কে; (কোথাও) দিকে" }
+    confusables:
+      "parecer": { "why": "parecer মানে মনে হওয়া, আলাদা ব্যবহার।" }
+      "estatura": { "why": "estatura মানে মানুষের উচ্চতা।" }
   "es-1593":
+    notes:
+      "n1": "শরীরের অংশের সঙ্গে 'আমার, ওর' নয়, el বা la বসে: en la frente, কপালে।"
+    native: "ওর কপালে বলিরেখা আছে।"
     bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "piel": { "why": "piel মানে চামড়া, যেখানে বলিরেখা।" }
+      "mejilla": { "why": "mejilla মানে গাল, মুখের অন্য অংশ।" }
+  "es-1594":
+    notes: { "n1": "atractiva-র শেষে -a, স্ত্রীলিঙ্গ abuela-র সঙ্গে মিলতে।" }
+    native: "আমার ঠাকুমা দেখতে খুব সুন্দর।"
+    confusables:
+      "joven": { "why": "joven মানে অল্পবয়সি, বুড়োর উলটো।" }
+      "viejo": { "why": "viejo মানে বুড়ো, অল্পবয়সির উলটো।" }

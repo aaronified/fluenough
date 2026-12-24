@@ -9,8 +9,10 @@ cards:
   "es-2214":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
+      "Saco dinero del cajero.":
+        bases: { "del": "का" }
       "El cajero del banco es amable.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "amable": "दयालु" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का", "amable": "दयालु" }
   "es-2215":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -19,12 +21,12 @@ cards:
       "La postal es de la playa.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-2216":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "sello": "डाक टिकट" }
     examples:
       "Necesito un sello para la carta.":
-        bases: { "un": "एक", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)", "carta": "चिट्ठी" }
+        bases: { "un": "एक", "sello": "डाक टिकट", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)", "carta": "चिट्ठी" }
       "El sello cuesta un euro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "sello": "डाक टिकट", "un": "एक" }
   "es-2217":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -53,7 +55,7 @@ cards:
       "El zapatero repara los zapatos.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
       "El zapatero está cerca del mercado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
   "es-2221":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
@@ -75,6 +77,7 @@ cards:
       "Llevo las sábanas a la lavandería.":
         bases:
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "sábanas": "चादर"
           "a": "को; (किसी जगह) की ओर"
           "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-2223":
@@ -86,6 +89,8 @@ cards:
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का" }
   "es-2224":
     examples:
+      "Retiro dinero del cajero.":
+        bases: { "del": "का" }
       "Retiran la publicidad.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2225":
@@ -161,7 +166,7 @@ cards:
       "La reparación cuesta cien euros.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "Pido una reparación del coche.":
-        bases: { "una": "एक" }
+        bases: { "una": "एक", "del": "का" }
   "es-2236":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:

@@ -3,230 +3,434 @@ id: "es-hi-school"
 kind: "layer"
 core: "es-school"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "स्कूल"
+description: "स्कूल के दिन के शब्द: क्लास, परीक्षा और नंबर, बोर्ड, खेल का मैदान और छुट्टी, विषय, और पूछना, जवाब देना, याद रखना और पास होना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1355":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "स्कूल"
+    notes:
+      "n1": "escuela बच्चों का स्कूल है; colegio भी चलता है। बहुवचन escuelas।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "escuela": "स्कूल" }
     examples:
       "Mi hijo va a la escuela en bicicleta.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "मेरा बेटा साइकिल से स्कूल जाता है।"
+        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "escuela": "स्कूल", "en": "में" }
       "La escuela empieza a las ocho.":
+        native: "स्कूल आठ बजे शुरू होता है।"
         bases:
           "La": "(स्त्रीलिंग का आर्टिकल)"
+          "escuela": "स्कूल"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
   "es-1356":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "क्लास"
+    notes: { "n1": "clase यानी पाठ, और वह कमरा भी जहाँ पढ़ाते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "clase": "क्लास" }
     examples:
       "La clase de inglés es los martes.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "अंग्रेज़ी की क्लास मंगलवार को होती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "clase": "क्लास", "de": "का", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
       "Hay veinte alumnos en la clase.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "क्लास में बीस बच्चे हैं।"
+        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "clase": "क्लास" }
   "es-1357":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "विद्यार्थी; छात्र"
+    notes: { "n1": "alumno यानी विद्यार्थी। लड़की के लिए alumna।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "alumno": "विद्यार्थी; छात्र" }
     examples:
       "El alumno lee un libro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        native: "छात्र किताब पढ़ता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "alumno": "विद्यार्थी; छात्र", "un": "एक" }
       "Los alumnos hablan en clase.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में" }
+        native: "छात्र क्लास में बातें करते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "alumnos": "विद्यार्थी; छात्र", "en": "में" }
   "es-1358":
+    native: "छात्र; छात्रा"
+    notes:
+      "n1": "estudiante यानी स्कूल या यूनिवर्सिटी का छात्र। यह पुरुष और स्त्री दोनों के लिए चलता है।"
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "estudiante": "छात्र" }
     examples:
       "El estudiante escribe una carta.":
+        native: "छात्र चिट्ठी लिखता है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "estudiante": "छात्र", "una": "एक", "carta": "चिट्ठी" }
       "Mi hermana es estudiante.":
+        native: "मेरी बहन छात्रा है।"
         bases: { "estudiante": "छात्र" }
   "es-1359":
+    native: "परीक्षा"
+    notes: { "n1": "examen यानी परीक्षा या टेस्ट। बहुवचन exámenes।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "examen": "परीक्षा" }
     examples:
       "El examen es el viernes.":
+        native: "परीक्षा शुक्रवार को है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "examen": "परीक्षा" }
       "Estudio para el examen.":
+        native: "मैं परीक्षा के लिए पढ़ता हूँ।"
         bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "examen": "परीक्षा" }
   "es-1360":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "नंबर; ग्रेड"
+    notes:
+      "n1": "nota यानी परीक्षा के नंबर या ग्रेड। sacar una nota यानी नंबर लाना।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "nota": "नंबर; ग्रेड" }
     examples:
       "Saco una buena nota.":
-        bases: { "una": "एक" }
+        native: "मेरे अच्छे नंबर आते हैं।"
+        bases: { "Saco": "(नंबर) लाना; निकालना", "una": "एक", "nota": "नंबर; ग्रेड" }
+      "¿Qué nota tienes?":
+        native: "तुम्हारे कितने नंबर आए?"
+        bases: { "nota": "नंबर; ग्रेड" }
   "es-1361":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बोर्ड; ब्लैकबोर्ड"
+    notes: { "n1": "la pizarra क्लास के आगे लगा बोर्ड है, जिस पर लिखते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pizarra": "बोर्ड; ब्लैकबोर्ड" }
     examples:
       "La profesora escribe en la pizarra.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "टीचर बोर्ड पर लिखती हैं।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "pizarra": "बोर्ड; ब्लैकबोर्ड" }
       "Borro la pizarra después de clase.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "क्लास के बाद मैं बोर्ड पोंछता हूँ।"
+        bases: { "Borro": "मिटाना; पोंछना", "la": "(स्त्रीलिंग का आर्टिकल)", "pizarra": "बोर्ड; ब्लैकबोर्ड", "de": "का" }
   "es-1362":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "शब्दकोश; डिक्शनरी"
+    notes: { "n1": "el diccionario शब्दों और उनके मतलब की किताब है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "diccionario": "शब्दकोश; डिक्शनरी" }
     examples:
       "Busco una palabra en el diccionario.":
-        bases: { "una": "एक", "palabra": "शब्द", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं डिक्शनरी में एक शब्द ढूँढता हूँ।"
+        bases: { "una": "एक", "palabra": "शब्द", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "diccionario": "शब्दकोश; डिक्शनरी" }
       "El diccionario está en la mochila.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-1363":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-    examples:
-      "En el recreo jugamos en el patio.":
-        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
-      "El recreo es a las once.":
+        native: "डिक्शनरी बैकपैक में है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "diccionario": "शब्दकोश; डिक्शनरी"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+  "es-1363":
+    native: "(स्कूल की) छुट्टी; इंटरवल"
+    notes: { "n1": "el recreo स्कूल में क्लासों के बीच की छुट्टी है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "recreo": "(स्कूल की) छुट्टी; इंटरवल" }
+    examples:
+      "En el recreo jugamos en el patio.":
+        native: "इंटरवल में हम मैदान में खेलते हैं।"
+        bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)", "recreo": "(स्कूल की) छुट्टी; इंटरवल", "jugamos": "खेलना" }
+      "El recreo es a las once.":
+        native: "इंटरवल ग्यारह बजे होता है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "recreo": "(स्कूल की) छुट्टी; इंटरवल"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
   "es-1364":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "खेल का मैदान; आँगन"
+    notes: { "n1": "el patio स्कूल या घर की खुली जगह है, जहाँ बच्चे खेलते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "patio": "खेल का मैदान; आँगन" }
     examples:
       "Los niños juegan en el patio.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "बच्चे मैदान में खेलते हैं।"
+        bases:
+          "Los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "juegan": "खेलना"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "patio": "खेल का मैदान; आँगन"
       "El patio es grande.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "खेल का मैदान बड़ा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "patio": "खेल का मैदान; आँगन" }
   "es-1365":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "क्लासरूम; कक्षा का कमरा"
+    notes:
+      "n1": "el aula यानी क्लासरूम। आर्टिकल el है, पर शब्द स्त्रीलिंग है: la aula नहीं कहते।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "aula": "क्लासरूम; कक्षा का कमरा" }
     examples:
       "El aula está en el primer piso.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "क्लासरूम पहली मंज़िल पर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aula": "क्लासरूम; कक्षा का कमरा", "en": "में" }
       "El aula tiene veinte mesas.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "क्लासरूम में बीस मेज़ें हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aula": "क्लासरूम; कक्षा का कमरा" }
   "es-1366":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "(स्कूल का) विषय"
+    notes: { "n1": "asignatura यानी स्कूल का विषय, जैसे गणित या साइंस।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "asignatura": "(स्कूल का) विषय" }
     examples:
       "¿Cuál es tu asignatura favorita?":
-        bases: { "favorita": "पसंदीदा; मनपसंद" }
+        native: "तुम्हारा पसंदीदा विषय कौन-सा है?"
+        bases: { "asignatura": "(स्कूल का) विषय", "favorita": "पसंदीदा; मनपसंद" }
       "La asignatura de historia es difícil.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "इतिहास का विषय मुश्किल है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "asignatura": "(स्कूल का) विषय", "de": "का", "historia": "इतिहास" }
   "es-1367":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "विज्ञान; साइंस"
+    notes: { "n1": "la ciencia यानी विज्ञान, प्रकृति और चीज़ों का अध्ययन।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "ciencia": "विज्ञान; साइंस" }
     examples:
       "Me gusta la ciencia.":
-        bases: { "Me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मुझे साइंस पसंद है।"
+        bases: { "Me": "मुझे; मुझको", "gusta": "पसंद आना", "la": "(स्त्रीलिंग का आर्टिकल)", "ciencia": "विज्ञान; साइंस" }
       "La ciencia es interesante.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "विज्ञान दिलचस्प है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "ciencia": "विज्ञान; साइंस" }
   "es-1368":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "भाषा"
+    notes:
+      "n1": "la lengua यानी भाषा, जैसे स्पेनिश या अंग्रेज़ी। मुँह की जीभ भी lengua है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "lengua": "भाषा" }
     examples:
       "Estudio una lengua nueva.":
-        bases: { "una": "एक" }
+        native: "मैं एक नई भाषा सीख रहा हूँ।"
+        bases: { "una": "एक", "lengua": "भाषा" }
       "La lengua oficial es el español.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "आधिकारिक भाषा स्पेनिश है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "lengua": "भाषा", "oficial": "आधिकारिक", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1369":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "अंग्रेज़ी (भाषा)"
+    notes:
+      "n1": "el inglés यानी अंग्रेज़ी भाषा। hablar inglés यानी अंग्रेज़ी बोलना।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "inglés": "अंग्रेज़ी (भाषा)" }
     examples:
       "Estudio inglés en la escuela.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं स्कूल में अंग्रेज़ी पढ़ता हूँ।"
+        bases: { "inglés": "अंग्रेज़ी (भाषा)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "Mi profesora habla inglés.":
+        native: "मेरी टीचर अंग्रेज़ी बोलती हैं।"
+        bases: { "inglés": "अंग्रेज़ी (भाषा)" }
   "es-1370":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "स्पेनिश (भाषा)"
+    notes:
+      "n1": "el español यानी स्पेनिश भाषा। स्पेन के आदमी को भी español कहते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "español": "स्पेनिश (भाषा)" }
     examples:
       "El profesor habla español.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "टीचर स्पेनिश बोलते हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "español": "स्पेनिश (भाषा)" }
       "Aprendo español con mi hermana.":
-        bases: { "con": "के साथ" }
+        native: "मैं अपनी बहन के साथ स्पेनिश सीखता हूँ।"
+        bases: { "español": "स्पेनिश (भाषा)", "con": "के साथ" }
   "es-1371":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "शिक्षा; पढ़ाई"
+    notes: { "n1": "la educación यानी शिक्षा, बच्चे या बड़े की पढ़ाई।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "educación": "शिक्षा; पढ़ाई" }
     examples:
       "La educación es importante.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "शिक्षा ज़रूरी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "educación": "शिक्षा; पढ़ाई" }
       "Tiene una buena educación.":
-        bases: { "una": "एक" }
+        native: "उसे अच्छी शिक्षा मिली है।"
+        bases: { "una": "एक", "educación": "शिक्षा; पढ़ाई" }
   "es-1372":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पीटी; जिमनास्टिक्स"
+    notes: { "n1": "la gimnasia यानी स्कूल में शारीरिक शिक्षा, या जिमनास्टिक्स।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "gimnasia": "पीटी; जिमनास्टिक्स" }
     examples:
+      "Hoy tenemos gimnasia.":
+        native: "आज हमारी पीटी है।"
+        bases: { "gimnasia": "पीटी; जिमनास्टिक्स" }
       "La gimnasia es mi clase favorita.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "favorita": "पसंदीदा; मनपसंद" }
+        native: "पीटी मेरी पसंदीदा क्लास है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "gimnasia": "पीटी; जिमनास्टिक्स", "favorita": "पसंदीदा; मनपसंद" }
   "es-1373":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "यूनिफ़ॉर्म; वर्दी"
+    notes: { "n1": "el uniforme यानी स्कूल में पहनने की वर्दी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "uniforme": "यूनिफ़ॉर्म; वर्दी" }
     examples:
       "El uniforme es azul.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "यूनिफ़ॉर्म नीली है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "uniforme": "यूनिफ़ॉर्म; वर्दी" }
       "Llevo el uniforme todos los días.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "मैं रोज़ यूनिफ़ॉर्म पहनता हूँ।"
+        bases:
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "uniforme": "यूनिफ़ॉर्म; वर्दी"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
   "es-1374":
+    native: "(क्लास में) जाना; हाज़िर होना"
+    notes: { "n1": "asistir a यानी क्लास या कार्यक्रम में जाना।" }
+    bases: { "asistir": "(क्लास में) जाना; हाज़िर होना" }
     examples:
       "Asisto a clase todos los días.":
-        bases: { "a": "को; (किसी जगह) की ओर", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
-      "Asisten a la escuela desde los seis años.":
+        native: "मैं रोज़ क्लास में जाता हूँ।"
         bases:
+          "Asisto": "(क्लास में) जाना; हाज़िर होना"
+          "a": "को; (किसी जगह) की ओर"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+      "Asisten a la escuela desde los seis años.":
+        native: "वे छह साल की उम्र से स्कूल जाते हैं।"
+        bases:
+          "Asisten": "(क्लास में) जाना; हाज़िर होना"
           "a": "को; (किसी जगह) की ओर"
           "la": "(स्त्रीलिंग का आर्टिकल)"
           "desde": "से"
           "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
   "es-1375":
+    native: "पढ़ाना; सिखाना"
+    notes: { "n1": "enseñar यानी किसी को विषय या हुनर सिखाना।" }
+    bases: { "enseñar": "पढ़ाना; सिखाना" }
     examples:
+      "Mi madre enseña inglés.":
+        native: "मेरी माँ अंग्रेज़ी पढ़ाती हैं।"
+        bases: { "enseña": "पढ़ाना; सिखाना" }
       "Enseño la lección a mis hijos.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "lección": "पाठ", "a": "को; (किसी जगह) की ओर" }
+        native: "मैं अपने बच्चों को पाठ पढ़ाता हूँ।"
+        bases:
+          "Enseño": "पढ़ाना; सिखाना"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "lección": "पाठ"
+          "a": "को; (किसी जगह) की ओर"
   "es-1376":
+    native: "पूछना"
+    notes: { "n1": "preguntar यानी सवाल पूछना। pedir यानी कुछ माँगना।" }
+    bases: { "preguntar": "पूछना" }
     examples:
       "Pregunto al profesor.":
-        bases: { "al": "की ओर; को (a + el)" }
+        native: "मैं टीचर से पूछता हूँ।"
+        bases: { "Pregunto": "पूछना", "al": "की ओर; को (a + el)" }
+      "¿Puedo preguntar algo?":
+        native: "क्या मैं कुछ पूछ सकता हूँ?"
+        bases: { "Puedo": "सकना", "preguntar": "पूछना" }
   "es-1377":
+    native: "जवाब देना"
+    notes: { "n1": "responder यानी सवाल या चिट्ठी का जवाब देना।" }
+    bases: { "responder": "जवाब देना" }
     examples:
       "Respondo a la pregunta.":
-        bases: { "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "pregunta": "सवाल" }
+        native: "मैं सवाल का जवाब देता हूँ।"
+        bases: { "Respondo": "जवाब देना", "a": "को; (किसी जगह) की ओर", "la": "(स्त्रीलिंग का आर्टिकल)", "pregunta": "सवाल" }
       "Responde con una palabra.":
-        bases: { "con": "के साथ", "una": "एक", "palabra": "शब्द" }
+        native: "वह एक शब्द में जवाब देती है।"
+        bases: { "Responde": "जवाब देना", "con": "के साथ", "una": "एक", "palabra": "शब्द" }
   "es-1378":
+    native: "भूलना"
+    notes: { "n1": "olvidar यानी कुछ भूल जाना, जैसे घर पर किताब।" }
+    bases: { "olvidar": "भूलना" }
     examples:
       "Olvido el libro en casa.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "मैं घर पर किताब भूल जाता हूँ।"
+        bases: { "Olvido": "भूलना", "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
       "No olvides la tarea.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "होमवर्क मत भूलना।"
+        bases: { "olvides": "भूलना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1379":
+    native: "याद आना; याद रखना"
+    notes:
+      "n1": "recordar का मूल बदलता है: recuerdo, recuerdas। यह olvidar का उलटा है।"
+    bases: { "recordar": "याद आना; याद रखना" }
     examples:
       "No recuerdo la respuesta.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "respuesta": "जवाब" }
+        native: "मुझे जवाब याद नहीं।"
+        bases: { "recuerdo": "याद आना; याद रखना", "la": "(स्त्रीलिंग का आर्टिकल)", "respuesta": "जवाब" }
       "Recuerdo el primer día de clase.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+        native: "मुझे क्लास का पहला दिन याद है।"
+        bases: { "Recuerdo": "याद आना; याद रखना", "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
   "es-1380":
+    native: "पास होना (परीक्षा में)"
+    notes:
+      "n1": "aprobar यानी परीक्षा में पास होना। मूल बदलता है: apruebo, apruebas।"
+    bases: { "aprobar": "पास होना (परीक्षा में)" }
     examples:
       "Apruebo el examen.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं परीक्षा में पास होता हूँ।"
+        bases: { "Apruebo": "पास होना (परीक्षा में)", "el": "(पुल्लिंग का आर्टिकल)" }
       "Aprueban a todos los alumnos.":
-        bases: { "a": "को; (किसी जगह) की ओर", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "वे सब छात्रों को पास कर देते हैं।"
+        bases:
+          "Aprueban": "पास होना (परीक्षा में)"
+          "a": "को; (किसी जगह) की ओर"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
   "es-1381":
+    native: "फ़ेल होना (परीक्षा में)"
+    notes: { "n1": "suspender यानी परीक्षा में फ़ेल होना। aprobar का उलटा।" }
+    bases: { "suspender": "फ़ेल होना (परीक्षा में)" }
     examples:
       "Suspendo el examen.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं परीक्षा में फ़ेल होता हूँ।"
+        bases: { "Suspendo": "फ़ेल होना (परीक्षा में)", "el": "(पुल्लिंग का आर्टिकल)" }
       "Suspenden la asignatura.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वे उस विषय में फ़ेल होते हैं।"
+        bases: { "Suspenden": "फ़ेल होना (परीक्षा में)", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1382":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "छात्रवृत्ति; स्कॉलरशिप"
+    notes: { "n1": "la beca यानी पढ़ने के लिए छात्र को मिलने वाले पैसे।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "beca": "छात्रवृत्ति; स्कॉलरशिप" }
     examples:
       "Tengo una beca para estudiar.":
-        bases: { "una": "एक", "para": "के लिए" }
+        native: "मुझे पढ़ने के लिए स्कॉलरशिप मिली है।"
+        bases: { "una": "एक", "beca": "छात्रवृत्ति; स्कॉलरशिप", "para": "के लिए" }
       "La beca paga los libros.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "स्कॉलरशिप से किताबों का ख़र्च निकलता है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "beca": "छात्रवृत्ति; स्कॉलरशिप"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
   "es-1383":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कोर्स; पढ़ाई का साल"
+    notes: { "n1": "el curso यानी कोर्स, या सितंबर से जून तक पढ़ाई का साल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "curso": "कोर्स; पढ़ाई का साल" }
     examples:
       "El curso empieza en septiembre.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "पढ़ाई का साल सितंबर में शुरू होता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "curso": "कोर्स; पढ़ाई का साल", "en": "में" }
       "Hago un curso de español.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मैं स्पेनिश का कोर्स कर रहा हूँ।"
+        bases: { "un": "एक", "curso": "कोर्स; पढ़ाई का साल", "de": "का" }
   "es-1384":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "डेस्क (स्कूल की)"
+    notes: { "n1": "el pupitre यानी क्लास में छात्र की डेस्क।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pupitre": "डेस्क (स्कूल की)" }
     examples:
       "El pupitre está junto a la ventana.":
+        native: "डेस्क खिड़की के पास है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "pupitre": "डेस्क (स्कूल की)"
+          "junto": "पास; बग़ल में"
           "a": "को; (किसी जगह) की ओर"
           "la": "(स्त्रीलिंग का आर्टिकल)"
+      "Mi pupitre es azul.":
+        native: "मेरी डेस्क नीली है।"
+        bases: { "pupitre": "डेस्क (स्कूल की)" }
   "es-1385":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "स्केल; नियम"
+    notes:
+      "n1": "la regla यानी लाइन खींचने का स्केल। नियम को भी regla कहते हैं।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "regla": "स्केल; नियम" }
     examples:
       "Dibujo una línea con la regla.":
-        bases: { "una": "एक", "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं स्केल से लाइन खींचता हूँ।"
+        bases:
+          "Dibujo": "चित्र बनाना"
+          "una": "एक"
+          "línea": "पंक्ति; लाइन"
+          "con": "के साथ"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "regla": "स्केल; नियम"
       "La regla es clara.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "नियम साफ़ है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "regla": "स्केल; नियम" }
   "es-1386":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "काग़ज़ (एक पन्ना); पत्ता"
+    notes: { "n1": "la hoja यानी काग़ज़ का पन्ना, या पेड़ का पत्ता।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "hoja": "काग़ज़ (एक पन्ना); पत्ता" }
     examples:
       "Escribo en una hoja de papel.":
-        bases: { "en": "में", "una": "एक", "de": "का" }
+        native: "मैं एक काग़ज़ पर लिखता हूँ।"
+        bases: { "en": "में", "una": "एक", "hoja": "काग़ज़ (एक पन्ना); पत्ता", "de": "का" }
       "La hoja está en blanco.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "पन्ना कोरा है।"
+        bases:
+          "La": "(स्त्रीलिंग का आर्टिकल)"
+          "hoja": "काग़ज़ (एक पन्ना); पत्ता"
+          "en": "में"
+          "blanco": "कोरा; सफ़ेद"
   "es-1387":
+    native: "काग़ज़"
+    notes: { "n1": "el papel यानी लिखने या छापने का काग़ज़।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "papel": "काग़ज़" }
     examples:
       "Necesito papel y un lápiz.":
+        native: "मुझे काग़ज़ और पेंसिल चाहिए।"
         bases: { "papel": "काग़ज़", "un": "एक" }
       "El papel es muy caro.":
+        native: "काग़ज़ बहुत महँगा है।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "papel": "काग़ज़" }

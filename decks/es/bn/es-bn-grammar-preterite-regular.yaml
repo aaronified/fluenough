@@ -3,14 +3,21 @@ id: "es-bn-grammar-preterite-regular"
 kind: "layer"
 core: "es-grammar-preterite-regular"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "অতীত কাল (preterite): নিয়মিত ক্রিয়া"
+description: "preterite দিয়ে বলে অতীতে যা হয়ে শেষ হয়ে গেছে: ayer hablé con mi madre, গতকাল মায়ের সঙ্গে কথা বললাম। -ar ক্রিয়ায় -é, -aste, -ó, -amos, -asteis, -aron; -er আর -ir ক্রিয়ায় -í, -iste, -ió, -imos, -isteis, -ieron। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "নিয়মিত ক্রিয়ার preterite"
   slot_name: "লোক; মানুষ"
   prompt: "{lemma} ({gloss}): {slot}"
   slots:
     "yo": "আমি"
+    "tú": "তুমি"
+    "él/ella": "ও; আপনি"
     "nosotros": "আমরা"
+    "vosotros": "তোমরা (স্পেন)"
+    "ellos": "ওরা"
   entries:
     "hablar": "কথা বলা"
     "trabajar": "কাজ করা"
@@ -20,3 +27,4 @@ pattern:
     "comer": "খাওয়া"
     "vivir": "থাকা; বাঁচা"
     "escribir": "লেখা"
+  notes: "মূল একই থাকে, শেষাংশই সব বলে দেয়। -ar ক্রিয়া: -é, -aste, -ó, -amos, -asteis, -aron। -er আর -ir ক্রিয়া: -í, -iste, -ió, -imos, -isteis, -ieron। llegar-এর মতো ক্রিয়ায় yo রূপের বানান বদলায় যাতে আওয়াজ একই থাকে: llegué; cocinar সোজা চলে: cociné। নির্দিষ্ট সময়ে শেষ হওয়া কাজের জন্য এই রূপ: ayer, anoche, el lunes।"

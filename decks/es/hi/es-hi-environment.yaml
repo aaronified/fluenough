@@ -10,7 +10,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La contaminación del aire es grave.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का", "grave": "गंभीर" }
       "Hay mucha contaminación en la ciudad.":
         bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2411":
@@ -32,7 +32,7 @@ cards:
       "El calentamiento global es real.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Hay un calentamiento del planeta.":
-        bases: { "Hay": "होना (मौजूद)", "un": "एक" }
+        bases: { "Hay": "होना (मौजूद)", "un": "एक", "del": "का" }
   "es-2414":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -46,12 +46,12 @@ cards:
       "La deforestación destruye la selva.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
       "La deforestación es un problema grave.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "un": "एक" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "un": "एक", "grave": "गंभीर" }
   "es-2416":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "Esta especie de pájaro es rara.":
-        bases: { "de": "का" }
+        bases: { "Esta": "यह", "de": "का" }
       "Hay muchas especies en la selva.":
         bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2417":
@@ -65,7 +65,7 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La protección del parque es importante.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
       "Hay protección para los animales.":
         bases: { "Hay": "होना (मौजूद)", "para": "के लिए", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-2419":
@@ -79,7 +79,7 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El humo sale del coche.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
       "Hay mucho humo en la ciudad.":
         bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2421":
@@ -100,12 +100,12 @@ cards:
       "Hay una inundación en el pueblo.":
         bases: { "Hay": "होना (मौजूद)", "una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-2423":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ruido": "शोर; आवाज़" }
     examples:
       "Hay mucho ruido en la calle.":
-        bases: { "Hay": "होना (मौजूद)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Hay": "होना (मौजूद)", "ruido": "शोर; आवाज़", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El ruido es insoportable.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ruido": "शोर; आवाज़" }
   "es-2424":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -133,7 +133,7 @@ cards:
       "La suciedad está en el suelo.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "Quito la suciedad del coche.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Quito": "हटाना; उतारना", "la": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
   "es-2428":
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "aire": "हवा" }
     examples:
@@ -159,9 +159,9 @@ cards:
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
       "El efecto es grave.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "grave": "गंभीर" }
       "El efecto del calor es fuerte.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
   "es-2432":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -180,16 +180,20 @@ cards:
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
       "La luz del sol es fuerte.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
       "Apago la luz al salir.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "al": "की ओर; को (a + el)" }
   "es-2435":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "contenedor": "डिब्बा; कंटेनर" }
     examples:
       "El contenedor está en la calle.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "contenedor": "डिब्बा; कंटेनर"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Echo el vidrio en el contenedor.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "contenedor": "डिब्बा; कंटेनर" }
   "es-2436":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -224,6 +228,8 @@ cards:
     examples:
       "El agua potable es necesaria.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+      "Esta agua es potable.":
+        bases: { "Esta": "यह" }
   "es-2442":
     examples:
       "Protejo los bosques.":
@@ -239,7 +245,7 @@ cards:
   "es-2444":
     examples:
       "Reduzco el uso del coche.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "del": "का" }
       "Reducimos la basura.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2445":

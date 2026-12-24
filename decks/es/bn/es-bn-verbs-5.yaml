@@ -12,7 +12,7 @@ cards:
       "La primera etapa es la más difícil.":
         bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
       "Pasamos una etapa del viaje en tren.":
-        bases: { "una": "একটা", "en": "মধ্যে" }
+        bases: { "una": "একটা", "del": "-এর, -র", "en": "মধ্যে" }
   "es-3074":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -24,30 +24,30 @@ cards:
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El inicio del curso es en septiembre.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র", "en": "মধ্যে" }
       "Desde el inicio fue difícil.":
         bases: { "Desde": "থেকে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
   "es-3076":
-    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+    bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "fin": "শেষ" }
     examples:
       "El fin de semana es largo.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "de": "-এর, -র" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "fin": "শেষ", "de": "-এর, -র" }
       "Al fin llegamos a casa.":
-        bases: { "Al": "-এ; -র দিকে (a + el)", "a": "-কে; (কোথাও) দিকে" }
+        bases: { "Al": "-এ; -র দিকে (a + el)", "fin": "শেষ", "a": "-কে; (কোথাও) দিকে" }
   "es-3077":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "resultado": "ফল; রেজাল্ট" }
     examples:
       "El resultado es bueno.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "resultado": "ফল; রেজাল্ট" }
       "Esperamos el resultado del examen.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "resultado": "ফল; রেজাল্ট" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "resultado": "ফল; রেজাল্ট", "del": "-এর, -র" }
   "es-3078":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
       "El fracaso enseña mucho.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Es un fracaso del plan.":
-        bases: { "un": "একটা" }
+        bases: { "un": "একটা", "del": "-এর, -র" }
   "es-3079":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -66,7 +66,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La evolución del barrio es lenta.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
       "Estudio la evolución de las especies.":
         bases:
           "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
@@ -200,11 +200,13 @@ cards:
       "Notan que llueve.":
         bases: { "que": "যে" }
   "es-3104":
+    native: "দেখা দেওয়া"
+    bases: { "aparecer": "দেখা দেওয়া" }
     examples:
       "Aparece un pájaro.":
-        bases: { "un": "একটা" }
+        bases: { "Aparece": "দেখা দেওয়া", "un": "একটা" }
       "Aparezco en la foto.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "Aparezco": "দেখা দেওয়া", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-3105":
     examples:
       "El dinero desaparece.":

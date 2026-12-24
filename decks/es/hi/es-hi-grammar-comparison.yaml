@@ -3,12 +3,27 @@ id: "es-hi-grammar-comparison"
 kind: "layer"
 core: "es-grammar-comparison"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "तुलना: más, menos, tan"
+description: "दो चीज़ों की तुलना más या menos और que से होती है: más caro que, ... से महँगा। बराबर हों तो tan ... como: tan caro como, ... जितना महँगा। सबसे ज़्यादा के लिए el más। bueno और malo बदलते हैं: mejor और peor। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "विशेषण से तुलना"
+  slot_name: "रूप"
   prompt: "{lemma} ({gloss}): {slot}"
+  slots:
+    "más": "... से ज़्यादा"
+    "menos": "... से कम"
+    "tan": "... जितना"
+    "el más": "सबसे ज़्यादा"
   entries:
+    "caro": "महँगा"
     "barato": "सस्ता"
+    "grande": "बड़ा"
     "pequeno": "छोटा"
+    "rapido": "तेज़"
     "bueno": "अच्छा"
     "malo": "बुरा"
+    "alto": "लंबा; ऊँचा"
+    "joven": "जवान"
+  notes: "más और menos विशेषण से पहले आते हैं, और que उसके बाद, जिससे तुलना हो उससे पहले: Madrid es más grande que Toledo, मैड्रिड तोलेदो से बड़ा है। बराबर चीज़ों के लिए tan ... como। 'सबसे' के लिए el, la, los या las, फिर más, फिर विशेषण, संज्ञा से मिलता हुआ: la ciudad más cara, सबसे महँगा शहर। bueno और malo बदलकर mejor और peor होते हैं (más bueno या más malo नहीं)।"

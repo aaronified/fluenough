@@ -15,13 +15,13 @@ cards:
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
       "El ruido despierta al bebé.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "al": "की ओर; को (a + el)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ruido": "शोर; आवाज़", "al": "की ओर; को (a + el)" }
   "es-1608":
     examples:
       "Levanto la mano.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Levanto la caja del suelo.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
   "es-1609":
     examples:
       "Me peino cada mañana.":
@@ -45,11 +45,11 @@ cards:
       "Cuento hasta diez.":
         bases: { "hasta": "तक" }
       "Cuenta una historia.":
-        bases: { "una": "एक" }
+        bases: { "una": "एक", "historia": "इतिहास" }
   "es-1613":
     examples:
       "Oigo un ruido.":
-        bases: { "un": "एक" }
+        bases: { "un": "एक", "ruido": "शोर; आवाज़" }
       "¿Oyes la música?":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत" }
   "es-1614":
@@ -106,7 +106,7 @@ cards:
   "es-1623":
     examples:
       "Saco el dinero del banco.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "del": "का" }
       "Saco fotos en la playa.":
         bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1624":
@@ -128,9 +128,13 @@ cards:
       "Sueña con viajar.":
         bases: { "con": "के साथ" }
   "es-1627":
+    native: "कहना; बताना"
+    bases: { "decir": "कहना; बताना" }
     examples:
       "Digo la verdad.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "verdad": "सच" }
+        bases: { "Digo": "कहना; बताना", "la": "(स्त्रीलिंग का आर्टिकल)", "verdad": "सच" }
+      "¿Qué dices":
+        bases: { "dices": "कहना; बताना" }
   "es-1628":
     native: "रखना; लगाना; चालू करना"
     bases: { "poner": "रखना; लगाना; चालू करना" }
@@ -141,11 +145,13 @@ cards:
       "Pongo la radio.":
         bases: { "Pongo": "रखना; लगाना; चालू करना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1629":
+    native: "देना"
+    bases: { "dar": "देना" }
     examples:
       "Doy un paseo por la tarde.":
-        bases: { "un": "एक", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "Doy": "देना", "un": "एक", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Te doy las gracias.":
-        bases: { "Te": "(तुम) ख़ुद को", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "gracias": "धन्यवाद" }
+        bases: { "Te": "(तुम) ख़ुद को", "doy": "देना", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "gracias": "धन्यवाद" }
   "es-1630":
     examples:
       "Sé la respuesta.":
@@ -162,6 +168,14 @@ cards:
         bases: { "a": "को; (किसी जगह) की ओर", "en": "में" }
       "¿Vienes con nosotros?":
         bases: { "con": "के साथ" }
+  "es-1633":
+    native: "सकना"
+    bases: { "poder": "सकना" }
+    examples:
+      "Puedo hablar contigo.":
+        bases: { "Puedo": "सकना" }
+      "No puedo dormir.":
+        bases: { "puedo": "सकना" }
   "es-1634":
     examples:
       "Entrego el trabajo el lunes.":

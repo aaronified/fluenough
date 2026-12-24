@@ -3,32 +3,69 @@ id: "es-bn-eating-out-sentences"
 kind: "layer"
 core: "es-eating-out-sentences"
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বাক্য: বাইরে খাওয়া"
+description: "অর্ডার আর বুকিং করার আটটা বাক্য, প্রতিটার সঙ্গে যে শব্দগুলোর সঙ্গে প্রায়ই গুলিয়ে যায়। স্প্যানিশভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1290":
     notes:
       "n1": "quiero এসেছে querer থেকে, যার মূলের e হয় ie: quiero, আমি চাই।"
+    native: "আমি দুজনের জন্য একটা টেবিল বুক করতে চাই।"
     bases: { "una": "একটা", "para": "জন্য" }
+    confusables:
+      "pedir": { "why": "pedir মানে খাবার অর্ডার করা, টেবিল বুক করা নয়।" }
+      "cuenta": { "why": "la cuenta মানে বিল, শেষে চায়।" }
   "es-1291":
+    notes:
+      "n1": "trae হলো usted রূপ, ওয়েটারকে: ¿Me trae...?; বন্ধুকে ¿Me traes...?"
+    native: "মেনুটা দেবেন, প্লিজ?"
     bases: { "Me": "আমাকে; আমার", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য", "favor": "অনুগ্রহ" }
+    confusables:
+      "pedir": { "why": "pedir মানে অর্ডার করা, মেনু দেখার পরে।" }
+      "cuenta": { "why": "la cuenta মানে 'বিল', 'মেনু' নয়।" }
   "es-1292":
+    notes: { "n1": "traer শুধু 'আমি'-র রূপে অনিয়মিত, তাই 'ও'-র রূপ trae।" }
+    native: "ওয়েটার অর্ডারটা টেবিলে আনে।"
     bases:
       "El": "(পুংলিঙ্গের আর্টিকেল)"
       "a": "-কে; (কোথাও) দিকে"
       "la": "(স্ত্রীলিঙ্গের আর্টিকেল)"
+    confusables:
+      "propina": { "why": "la propina মানে বকশিশ, বাড়তি টাকা।" }
+      "cuenta": { "why": "la cuenta মানে বিল, যা মেটাতে হবে।" }
   "es-1293":
+    notes: { "n1": "অবস্থার জন্য estar, ser নয়: está muy caliente, খুব গরম।" }
+    native: "আমি স্যুপটা চেখে দেখি, খুব গরম।"
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+    confusables:
+      "rico": { "why": "rico মানে সুস্বাদু, যা চাখলে বোঝা যায়।" }
+      "frio": { "why": "frío মানে ঠান্ডা, গরমের উলটো।" }
   "es-1294":
     notes:
       "n1": "quiero এসেছে querer থেকে, যার মূলের e হয় ie: quiero, আমি চাই।"
+    native: "আমার বরফ দিয়ে এক গ্লাস জল চাই।"
     bases: { "un": "একটা", "de": "-এর, -র", "con": "সঙ্গে" }
+    confusables:
+      "botella": { "why": "botella মানে বোতল, গ্লাসের চেয়ে বড়।" }
+      "jarra": { "why": "jarra মানে জগ, কয়েক গ্লাসের জন্য।" }
   "es-1295":
+    notes: { "n1": "por favor কথাটার পরে বসতে পারে: la cuenta, por favor।" }
+    native: "বিলটা দিন, প্লিজ, আর একটা বকশিশ।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য", "favor": "অনুগ্রহ", "una": "একটা" }
     confusables:
       "menu": { "why": "menú মানে 'মেনু', 'বিল' নয়।" }
+      "pagar": { "why": "pagar মানে টাকা দেওয়া, বিল আসার পরে।" }
   "es-4604":
+    notes: { "n1": "রেস্তোরাঁয় cuenta মানে বিল, যদিও অ্যাকাউন্টকেও cuenta বলে।" }
     native: "বিলটা দিন।"
     bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "por": "জন্য", "favor": "অনুগ্রহ" }
     confusables:
       "menu": { "why": "menú মানে 'মেনু', 'বিল' নয়।" }
+      "pagar": { "why": "pagar মানে টাকা দেওয়া, বিল আসার পরে।" }
+  "es-4605":
+    notes: { "n1": "স্বাদের মতো অবস্থার জন্য estar, ser নয়: está delicioso।" }
+    native: "দারুণ খেতে, ধন্যবাদ।"
+    confusables:
+      "sabor": { "why": "sabor মানে স্বাদ, বিশেষ্য, প্রশংসা নয়।" }
+      "probar": { "why": "probar মানে চেখে দেখা, প্রশংসা করার আগে।" }

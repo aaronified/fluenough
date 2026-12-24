@@ -37,6 +37,8 @@ cards:
   "es-1899":
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
     examples:
+      "Esta región es muy bonita.":
+        bases: { "Esta": "यह" }
       "La región tiene montañas y ríos.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1900":
@@ -59,7 +61,7 @@ cards:
       "La población de México es grande.":
         bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
       "La población del pueblo es pequeña.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "del": "का" }
   "es-1903":
     bases: { "el": "(पुल्लिंग का आर्टिकल)" }
     examples:
@@ -155,7 +157,7 @@ cards:
       "Ecuador está en América.":
         bases: { "en": "में" }
       "Quito es la capital de Ecuador.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        bases: { "Quito": "हटाना; उतारना", "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-1919":
     native: "मैड्रिड"
     bases: { "Madrid": "मैड्रिड" }

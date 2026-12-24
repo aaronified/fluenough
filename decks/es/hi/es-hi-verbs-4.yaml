@@ -29,7 +29,7 @@ cards:
       "Es un secreto.":
         bases: { "un": "एक" }
       "Descubro el secreto del bosque.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "del": "का" }
   "es-2895":
     examples:
       "El final es triste.":
@@ -83,7 +83,7 @@ cards:
       "El camino es largo.":
         bases: { "El": "(पुल्लिंग का आर्टिकल)" }
       "Seguimos el camino del río.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "del": "का" }
   "es-2904":
     examples:
       "Hay silencio en el bosque.":
@@ -95,7 +95,7 @@ cards:
       "Doy un paso hacia la puerta.":
         bases: { "un": "एक", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El paso del río es peligroso.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "del": "का" }
   "es-2906":
     examples:
       "Es un hombre misterioso.":
@@ -119,7 +119,7 @@ cards:
     bases: { "escapar": "भाग निकलना" }
     examples:
       "Escapo del castillo.":
-        bases: { "Escapo": "भाग निकलना" }
+        bases: { "Escapo": "भाग निकलना", "del": "का" }
       "Escaparon por la ventana.":
         native: "वे खिड़की से भाग गए।"
         bases: { "Escaparon": "भाग निकलना", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
@@ -134,7 +134,7 @@ cards:
       "Escondo la llave.":
         bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Ella se esconde detrás del árbol.":
-        bases: { "se": "ख़ुद को (reflexive)", "detrás": "पीछे" }
+        bases: { "se": "ख़ुद को (reflexive)", "detrás": "पीछे", "del": "का" }
   "es-2912":
     examples:
       "Abrazo a mi madre.":
@@ -157,11 +157,13 @@ cards:
       "Susurran en la noche.":
         bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-2915":
+    native: "गिरना; पड़ना"
+    bases: { "caer": "गिरना; पड़ना" }
     examples:
       "La hoja cae del árbol.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cae": "गिरना; पड़ना", "del": "का" }
       "Caigo al suelo.":
-        bases: { "al": "की ओर; को (a + el)" }
+        bases: { "Caigo": "गिरना; पड़ना", "al": "की ओर; को (a + el)" }
   "es-2916":
     examples:
       "No pegues al perro.":
@@ -195,6 +197,8 @@ cards:
         bases: { "el": "(पुल्लिंग का आर्टिकल)" }
   "es-2921":
     examples:
+      "Huyo del peligro.":
+        bases: { "del": "का" }
       "Huyen por el bosque.":
         bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-2922":

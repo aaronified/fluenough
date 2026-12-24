@@ -3,234 +3,478 @@ id: "es-hi-appearance"
 kind: "layer"
 core: "es-appearance"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "शक्ल-सूरत: रूप, क़द और उम्र"
+description: "किसी व्यक्ति के बारे में बताने के शब्द: चेहरा और उसके हिस्से, बाल, बदन और क़द, उम्र, और मुस्कुराना, हँसना, मिलता-जुलता होना और पहनना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1548":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "रूप; दिखावट"
+    notes:
+      "n1": "aspecto यानी कोई या कुछ कैसा दिखता है। tener buen aspecto यानी अच्छा दिखना।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "aspecto": "रूप; दिखावट" }
     examples:
+      "Su aspecto es muy elegante.":
+        native: "वह बहुत सलीक़ेदार दिखता है।"
+        bases: { "aspecto": "रूप; दिखावट" }
       "El aspecto de la casa es bonito.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "घर दिखने में सुंदर है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "aspecto": "रूप; दिखावट", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1549":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ऊपरी दिखावट"
+    notes:
+      "n1": "apariencia यानी कोई चीज़ बाहर से कैसी लगती है। लोगों के लिए aspecto ज़्यादा चलता है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "apariencia": "ऊपरी दिखावट" }
     examples:
       "La apariencia no es lo importante.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "lo": "वह (चीज़)" }
+        native: "दिखावट ज़रूरी नहीं है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "apariencia": "ऊपरी दिखावट", "lo": "वह (चीज़)" }
       "Tiene una apariencia joven.":
-        bases: { "una": "एक" }
+        native: "वह जवान दिखता है।"
+        bases: { "una": "एक", "apariencia": "ऊपरी दिखावट" }
   "es-1550":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बाल"
+    notes: { "n1": "cabello यानी सिर के बाल। बोलचाल में pelo ज़्यादा चलता है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cabello": "बाल" }
     examples:
       "Tiene el cabello largo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "उसके लंबे बाल हैं।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "cabello": "बाल" }
+      "Su cabello es negro.":
+        native: "उसके बाल काले हैं।"
+        bases: { "cabello": "बाल" }
   "es-1551":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "दाढ़ी"
+    notes: { "n1": "la barba यानी दाढ़ी।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "barba": "दाढ़ी" }
     examples:
+      "Mi padre tiene barba.":
+        native: "मेरे पिता की दाढ़ी है।"
+        bases: { "barba": "दाढ़ी" }
       "La barba es gris.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दाढ़ी सफ़ेद-काली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "barba": "दाढ़ी" }
   "es-1552":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मूँछ"
+    notes: { "n1": "el bigote यानी मूँछ, मुँह के ऊपर।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "bigote": "मूँछ" }
     examples:
+      "Él tiene bigote.":
+        native: "उसकी मूँछ है।"
+        bases: { "bigote": "मूँछ" }
       "El bigote es negro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "मूँछ काली है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "bigote": "मूँछ" }
   "es-1553":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "होंठ"
+    notes: { "n1": "el labio यानी होंठ। बहुवचन labios।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "labio": "होंठ" }
     examples:
       "Tiene los labios rojos.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "उसके होंठ लाल हैं।"
+        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "labios": "होंठ" }
       "Se muerde el labio.":
-        bases: { "Se": "ख़ुद को", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "वह अपना होंठ काटता है।"
+        bases: { "Se": "ख़ुद को", "muerde": "काटना (दाँत से)", "el": "(पुल्लिंग का आर्टिकल)", "labio": "होंठ" }
   "es-1554":
+    native: "चेहरा"
+    notes: { "n1": "la cara यानी व्यक्ति का चेहरा।" }
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cara": "चेहरा" }
     examples:
       "Tiene una cara bonita.":
+        native: "उसका चेहरा सुंदर है।"
         bases: { "una": "एक", "cara": "चेहरा" }
       "Su cara es redonda.":
+        native: "उसका चेहरा गोल है।"
         bases: { "redonda": "गोल", "cara": "चेहरा" }
   "es-1555":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "माथा"
+    notes: { "n1": "la frente यानी माथा, आँखों के ऊपर।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "frente": "माथा" }
     examples:
       "Tiene una frente alta.":
-        bases: { "una": "एक", "alta": "ऊँचाई पर; ऊँचा" }
+        native: "उसका माथा चौड़ा है।"
+        bases: { "una": "एक", "frente": "माथा", "alta": "ऊँचाई पर; ऊँचा" }
       "Me pongo la mano en la frente.":
-        bases: { "Me": "मुझे; मुझको", "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "मैं माथे पर हाथ रखता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "pongo": "रखना; डालना", "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "frente": "माथा" }
   "es-1556":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "कंधा"
+    notes: { "n1": "el hombro यानी कंधा, बाँह और शरीर का जोड़।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "hombro": "कंधा" }
     examples:
       "Lleva la mochila en el hombro.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "वह बैकपैक कंधे पर लटकाता है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "hombro": "कंधा" }
       "Me duele el hombro.":
-        bases: { "Me": "मुझे; मुझको", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरा कंधा दुख रहा है।"
+        bases: { "Me": "मुझे; मुझको", "el": "(पुल्लिंग का आर्टिकल)", "hombro": "कंधा" }
   "es-1557":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "कमर"
+    notes: { "n1": "la cintura यानी कमर, शरीर का पतला हिस्सा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cintura": "कमर" }
     examples:
       "Tiene la cintura delgada.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "उसकी कमर पतली है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cintura": "कमर" }
       "La cintura es pequeña.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "कमर पतली है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cintura": "कमर" }
   "es-1558":
+    native: "मोटा"
+    notes:
+      "n1": "gordo यानी मोटा। संज्ञा से मिलता है: gorda। शब्द थोड़ा चुभने वाला है, सोच-समझकर कहिए।"
+    bases: { "gordo": "मोटा" }
     examples:
       "El gato es gordo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "बिल्ली मोटी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "gordo": "मोटा" }
+      "Mi tío no es gordo.":
+        native: "मेरे चाचा मोटे नहीं हैं।"
+        bases: { "gordo": "मोटा" }
   "es-1559":
+    native: "(उम्र में) बड़ा"
+    notes:
+      "n1": "mayor यानी उम्र में बड़ा। mayor que यानी किसी से बड़ा। लिंग के साथ यह नहीं बदलता।"
+    bases: { "mayor": "(उम्र में) बड़ा" }
     examples:
       "Mi hermana es mayor que yo.":
-        bases: { "que": "कि" }
+        native: "मेरी बहन मुझसे बड़ी है।"
+        bases: { "mayor": "(उम्र में) बड़ा", "que": "कि" }
       "Es la persona mayor de la familia.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "वे परिवार में सबसे बड़े हैं।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mayor": "(उम्र में) बड़ा", "de": "का" }
   "es-1560":
     native: "आकर्षक"
+    notes: { "n1": "atractivo यानी आकर्षक। संज्ञा से मिलता है: atractiva।" }
     bases: { "atractivo": "आकर्षक" }
     examples:
       "Es un hombre atractivo.":
         native: "वह आकर्षक आदमी है।"
         bases: { "un": "एक", "atractivo": "आकर्षक" }
       "Su sonrisa es muy atractiva":
+        native: "उसकी मुस्कान बहुत आकर्षक है।"
         bases: { "atractiva": "आकर्षक" }
+  "es-1561":
+    native: "लाल बालों वाला"
+    notes:
+      "n1": "pelirrojo यानी लाल बालों वाला। संज्ञा से मिलता है: pelirroja।"
+    bases: { "pelirrojo": "लाल बालों वाला" }
+    examples:
+      "Mi amigo es pelirrojo.":
+        native: "मेरे दोस्त के बाल लाल हैं।"
+        bases: { "pelirrojo": "लाल बालों वाला" }
+      "Ella es pelirroja.":
+        native: "उसके बाल लाल हैं। (महिला)"
+        bases: { "pelirroja": "लाल बालों वाला" }
   "es-1562":
     native: "सुनहरे बालों वाला"
+    notes: { "n1": "rubio यानी सुनहरे बालों वाला। संज्ञा से मिलता है: rubia।" }
     bases: { "rubio": "सुनहरे बालों वाला" }
     examples:
       "El niño es rubio.":
         native: "बच्चे के बाल सुनहरे हैं।"
         bases: { "El": "(पुल्लिंग का आर्टिकल)", "rubio": "सुनहरे बालों वाला" }
       "Tiene el pelo rubio.":
+        native: "उसके बाल सुनहरे हैं।"
         bases: { "el": "(पुल्लिंग का आर्टिकल)", "rubio": "सुनहरे बालों वाला" }
+  "es-1563":
+    native: "काले बालों वाला; साँवला"
+    notes:
+      "n1": "moreno यानी काले बालों वाला, या धूप से साँवला। संज्ञा से मिलता है: morena।"
+    bases: { "moreno": "काले बालों वाला; साँवला" }
+    examples:
+      "Es moreno y alto.":
+        native: "वह लंबा और काले बालों वाला है।"
+        bases: { "moreno": "काले बालों वाला; साँवला" }
+      "Mi madre es morena.":
+        native: "मेरी माँ के बाल काले हैं।"
+        bases: { "morena": "काले बालों वाला; साँवला" }
   "es-1564":
+    native: "भूरा (बाल या आँखें)"
+    notes:
+      "n1": "castaño बालों या आँखों का भूरा रंग है। संज्ञा से मिलता है: castaña।"
+    bases: { "castaño": "भूरा (बाल या आँखें)" }
     examples:
       "Tiene los ojos castaños.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "उसकी आँखें भूरी हैं।"
+        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "castaños": "भूरा (बाल या आँखें)" }
+      "Su pelo es castaño.":
+        native: "उसके बाल भूरे हैं।"
+        bases: { "castaño": "भूरा (बाल या आँखें)" }
+  "es-1565":
+    native: "गंजा"
+    notes:
+      "n1": "calvo यानी गंजा, जिसके सिर पर बाल न हों। संज्ञा से मिलता है: calva।"
+    bases: { "calvo": "गंजा" }
+    examples:
+      "Mi abuelo es calvo.":
+        native: "मेरे दादा गंजे हैं।"
+        bases: { "calvo": "गंजा" }
+      "Ella no es calva.":
+        native: "वह गंजी नहीं है।"
+        bases: { "calva": "गंजा" }
   "es-1566":
+    native: "घुँघराले"
+    notes:
+      "n1": "rizado यानी घुँघराले। संज्ञा से मिलता है: rizada। उलटा liso।"
+    bases: { "rizado": "घुँघराले" }
     examples:
       "Tiene el pelo rizado.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "उसके बाल घुँघराले हैं।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "rizado": "घुँघराले" }
+      "Sus rizos son bonitos.":
+        native: "उसके घुँघर सुंदर हैं।"
+        bases: { "rizos": "बालों का छल्ला; घुँघर" }
   "es-1567":
+    native: "सीधे (बाल); चिकना"
+    notes:
+      "n1": "liso यानी सीधे बाल, या छूने में चिकना। संज्ञा से मिलता है: lisa।"
+    bases: { "liso": "सीधे (बाल); चिकना" }
     examples:
+      "Mi pelo es liso.":
+        native: "मेरे बाल सीधे हैं।"
+        bases: { "liso": "सीधे (बाल); चिकना" }
       "La piel es lisa.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "त्वचा चिकनी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "lisa": "सीधे (बाल); चिकना" }
   "es-1568":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ऊँचाई"
+    notes: { "n1": "la altura यानी ऊँचाई, व्यक्ति, इमारत या पहाड़ की।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "altura": "ऊँचाई" }
     examples:
       "La altura del edificio es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "इमारत बहुत ऊँची है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "altura": "ऊँचाई", "del": "का" }
       "Mide un metro ochenta de altura.":
-        bases: { "un": "एक", "de": "का" }
+        native: "उसका क़द एक मीटर अस्सी है।"
+        bases: { "Mide": "नापना", "un": "एक", "de": "का", "altura": "ऊँचाई" }
   "es-1569":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "वज़न"
+    notes: { "n1": "el peso यानी वज़न, व्यक्ति या चीज़ का।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "peso": "वज़न" }
     examples:
       "El peso es importante para la salud.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "सेहत के लिए वज़न मायने रखता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "peso": "वज़न", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Tengo que controlar el peso.":
-        bases: { "que": "कि", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे वज़न पर ध्यान रखना है।"
+        bases: { "que": "कि", "controlar": "काबू में रखना", "el": "(पुल्लिंग का आर्टिकल)", "peso": "वज़न" }
   "es-1570":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "क़द"
+    notes: { "n1": "la estatura यानी व्यक्ति का क़द, सिर से पैर तक।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "estatura": "क़द" }
     examples:
       "Tiene una estatura media.":
-        bases: { "una": "एक" }
+        native: "उसका क़द औसत है।"
+        bases: { "una": "एक", "estatura": "क़द" }
       "La estatura de mi padre es alta.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "मेरे पिता का क़द ऊँचा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "estatura": "क़द", "de": "का" }
   "es-1571":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "(चेहरे की) ख़ास बात; लक्षण"
+    notes: { "n1": "el rasgo यानी चेहरे की ख़ास बात, या स्वभाव की।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "rasgo": "(चेहरे की) ख़ास बात; लक्षण" }
     examples:
       "Su rasgo más claro es la sonrisa.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "उसकी सबसे ख़ास बात उसकी मुस्कान है।"
+        bases: { "rasgo": "(चेहरे की) ख़ास बात; लक्षण", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Es un rasgo de la familia.":
-        bases: { "un": "एक", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "यह हमारे परिवार की ख़ास बात है।"
+        bases: { "un": "एक", "rasgo": "(चेहरे की) ख़ास बात; लक्षण", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1572":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "भौंह"
+    notes: { "n1": "la ceja यानी भौंह, आँख के ऊपर। बहुवचन cejas।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "ceja": "भौंह" }
     examples:
       "Tiene las cejas gruesas.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "उसकी भौंहें घनी हैं।"
+        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "cejas": "भौंह", "gruesas": "मोटा; घना" }
       "Se pinta la ceja.":
-        bases: { "Se": "ख़ुद को", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वह अपनी भौंह बनाती है।"
+        bases: { "Se": "ख़ुद को", "la": "(स्त्रीलिंग का आर्टिकल)", "ceja": "भौंह" }
   "es-1573":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पलक का बाल; बरौनी"
+    notes: { "n1": "la pestaña यानी आँख के किनारे के बाल।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pestaña": "पलक का बाल; बरौनी" }
     examples:
+      "Tiene pestañas largas.":
+        native: "उसकी पलकें लंबी हैं।"
+        bases: { "pestañas": "पलक का बाल; बरौनी" }
       "Una pestaña cae en el ojo.":
-        bases: { "Una": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "आँख में पलक का एक बाल गिरता है।"
+        bases: { "Una": "एक", "pestaña": "पलक का बाल; बरौनी", "cae": "गिरना; पड़ना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1574":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "गाल"
+    notes: { "n1": "la mejilla यानी गाल, आँख के नीचे का नरम हिस्सा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "mejilla": "गाल" }
     examples:
+      "Ella tiene mejillas rojas.":
+        native: "उसके गाल लाल हैं।"
+        bases: { "mejillas": "गाल" }
       "Me da un beso en la mejilla.":
-        bases: { "Me": "मुझे; मुझको", "un": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "वह मेरे गाल पर चूमती है।"
+        bases: { "Me": "मुझे; मुझको", "da": "देना", "un": "एक", "beso": "चुंबन", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "mejilla": "गाल" }
   "es-1575":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "ठुड्डी"
+    notes: { "n1": "la barbilla यानी ठुड्डी, चेहरे के सबसे नीचे।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "barbilla": "ठुड्डी" }
     examples:
       "Se pone la mano en la barbilla.":
-        bases: { "Se": "ख़ुद को", "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "वह ठुड्डी पर हाथ रखता है।"
+        bases: { "Se": "ख़ुद को", "pone": "रखना; डालना", "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "barbilla": "ठुड्डी" }
       "La barbilla es fuerte.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "ठुड्डी मज़बूत है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "barbilla": "ठुड्डी" }
   "es-1576":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "त्वचा; चमड़ी"
+    notes: { "n1": "la piel यानी शरीर की त्वचा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "piel": "त्वचा; चमड़ी" }
     examples:
       "Tiene la piel muy clara.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "उसका रंग बहुत गोरा है।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "piel": "त्वचा; चमड़ी" }
       "La piel es sensible.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "त्वचा नाज़ुक है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "piel": "त्वचा; चमड़ी", "sensible": "नाज़ुक; संवेदनशील" }
   "es-1577":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "झुर्री"
+    notes:
+      "n1": "la arruga यानी उम्र के साथ पड़ने वाली झुर्री। बहुवचन arrugas।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "arruga": "झुर्री" }
     examples:
       "Tiene arrugas en la cara.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "cara": "चेहरा" }
+        native: "उसके चेहरे पर झुर्रियाँ हैं।"
+        bases: { "arrugas": "झुर्री", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "cara": "चेहरा" }
       "Las arrugas aparecen con la edad.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "con": "के साथ", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "उम्र के साथ झुर्रियाँ आती हैं।"
+        bases:
+          "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
+          "arrugas": "झुर्री"
+          "aparecen": "दिखाई देना"
+          "con": "के साथ"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-1578":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "झाईं"
+    notes: { "n1": "la peca यानी त्वचा पर छोटा भूरा निशान। बहुवचन pecas।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "peca": "झाईं" }
     examples:
       "Tiene pecas en la nariz.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "उसकी नाक पर झाइयाँ हैं।"
+        bases: { "pecas": "झाईं", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "Las pecas son muy bonitas.":
-        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "झाइयाँ बहुत प्यारी लगती हैं।"
+        bases: { "Las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "pecas": "झाईं" }
   "es-1579":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "टैटू"
+    notes: { "n1": "el tatuaje यानी टैटू, स्याही से त्वचा पर बना चित्र।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "tatuaje": "टैटू" }
     examples:
       "Tiene un tatuaje en el brazo.":
-        bases: { "un": "एक", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "उसकी बाँह पर टैटू है।"
+        bases: { "un": "एक", "tatuaje": "टैटू", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "El tatuaje es azul.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "टैटू नीला है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "tatuaje": "टैटू" }
   "es-1580":
+    native: "मुस्कुराना"
+    notes:
+      "n1": "sonreír यानी मुस्कुराना (संज्ञा sonrisa)। मूल बदलता है: sonrío, sonríes।"
+    bases: { "sonreír": "मुस्कुराना" }
     examples:
+      "Sonríe siempre.":
+        native: "वह हमेशा मुस्कुराती है।"
+        bases: { "Sonríe": "मुस्कुराना" }
       "Me sonríe":
-        bases: { "Me": "मुझे; मुझको" }
+        native: "वह मेरी ओर मुस्कुराता है।"
+        bases: { "Me": "मुझे; मुझको", "sonríe": "मुस्कुराना" }
   "es-1581":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "मुस्कान"
+    notes: { "n1": "la sonrisa यानी मुस्कान।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "sonrisa": "मुस्कान" }
     examples:
       "Tiene una sonrisa bonita.":
-        bases: { "una": "एक" }
+        native: "उसकी मुस्कान प्यारी है।"
+        bases: { "una": "एक", "sonrisa": "मुस्कान" }
+      "Su sonrisa es grande.":
+        native: "उसकी मुस्कान चौड़ी है।"
+        bases: { "sonrisa": "मुस्कान" }
   "es-1582":
+    native: "हँसना"
+    notes: { "n1": "reír यानी हँसना। मूल बदलता है: río, ríes।" }
+    bases: { "reír": "हँसना" }
     examples:
       "Ríe mucho con sus amigos.":
-        bases: { "con": "के साथ" }
+        native: "वह अपने दोस्तों के साथ बहुत हँसता है।"
+        bases: { "Ríe": "हँसना", "con": "के साथ" }
       "Nos reímos juntos.":
-        bases: { "Nos": "हमें; एक-दूसरे को", "juntos": "साथ में; मिलकर" }
+        native: "हम साथ में हँसते हैं।"
+        bases: { "Nos": "हमें; एक-दूसरे को", "reímos": "हँसना", "juntos": "साथ में; मिलकर" }
   "es-1583":
+    native: "(किसी जैसा) दिखना"
+    notes:
+      "n1": "parecerse a यानी किसी जैसा दिखना। yo वाला रूप me parezco है।"
+    bases: { "parecerse": "(किसी जैसा) दिखना" }
     examples:
       "Me parezco a mi madre.":
-        bases: { "Me": "मुझे; मुझको", "a": "को; (किसी जगह) की ओर" }
+        native: "मैं अपनी माँ जैसा दिखता हूँ।"
+        bases: { "Me": "मुझे; मुझको", "parezco": "(किसी जैसा) दिखना", "a": "को; (किसी जगह) की ओर" }
+      "Os parecéis mucho.":
+        native: "तुम दोनों बहुत मिलते-जुलते हो।"
+        bases: { "Os": "(तुम लोग) एक-दूसरे को", "parecéis": "(किसी जैसा) दिखना" }
+  "es-1584":
+    native: "लगना; दिखना"
+    notes: { "n1": "parecer यानी लगना। yo वाला रूप parezco है।" }
+    bases: { "parecer": "लगना; दिखना" }
+    examples:
+      "Parece muy joven.":
+        native: "वह बहुत जवान लगती है।"
+        bases: { "Parece": "लगना; दिखना" }
+      "Parece cansado.":
+        native: "वह थका हुआ लगता है।"
+        bases: { "Parece": "लगना; दिखना" }
   "es-1585":
+    native: "नाम होना"
+    notes: { "n1": "llamarse यानी नाम होना। yo वाला रूप me llamo है।" }
+    bases: { "llamarse": "नाम होना" }
     examples:
       "Me llamo Ana.":
-        bases: { "Me": "मुझे; मुझको", "Ana": "एना" }
+        native: "मेरा नाम एना है।"
+        bases: { "Me": "मुझे; मुझको", "llamo": "नाम होना", "Ana": "एना" }
       "¿Cómo te llamas?":
+        native: "तुम्हारा नाम क्या है?"
         bases: { "te": "(तुम) ख़ुद को" }
   "es-1586":
+    native: "कपड़े पहनना; पहनाना"
+    notes:
+      "n1": "vestir का मूल बदलता है: visto, vistes। vestirse यानी ख़ुद कपड़े पहनना।"
+    bases: { "vestir": "कपड़े पहनना; पहनाना" }
     examples:
       "Viste de azul.":
-        bases: { "de": "का" }
+        native: "वह नीले कपड़े पहनती है।"
+        bases: { "Viste": "कपड़े पहनना; पहनाना", "de": "का" }
       "Visto a mi hijo.":
-        bases: { "a": "को; (किसी जगह) की ओर" }
+        native: "मैं अपने बेटे को कपड़े पहनाता हूँ।"
+        bases: { "Visto": "कपड़े पहनना; पहनाना", "a": "को; (किसी जगह) की ओर" }
   "es-1587":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "शरीर"
+    notes: { "n1": "el cuerpo यानी व्यक्ति या जानवर का शरीर।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "cuerpo": "शरीर" }
     examples:
       "El cuerpo es importante.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "शरीर ज़रूरी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cuerpo": "शरीर" }
       "Hago ejercicio para el cuerpo.":
-        bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं शरीर के लिए कसरत करता हूँ।"
+        bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "cuerpo": "शरीर" }
   "es-1588":
     native: "दुबला-पतला"
+    notes:
+      "n1": "flaco यानी दुबला, अक्सर ज़रूरत से ज़्यादा। संज्ञा से मिलता है: flaca।"
     bases: { "flaco": "दुबला-पतला" }
     examples:
       "Es muy flaco.":
+        native: "वह बहुत दुबला है।"
         bases: { "flaco": "दुबला-पतला" }
       "La niña es flaca.":
         native: "लड़की पतली है।"

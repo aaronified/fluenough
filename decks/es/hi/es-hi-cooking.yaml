@@ -3,230 +3,429 @@ id: "es-hi-cooking"
 kind: "layer"
 core: "es-cooking"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "खाना पकाना"
+description: "रसोई और रेसिपी के शब्द: बर्तन, तवा और ओवन, चीज़ें और चम्मच की नाप, और छीलना, काटना, उबालना, मिलाना और गरम करना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1302":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "रेसिपी"
+    notes: { "n1": "receta यानी रेसिपी, पकवान की चीज़ें और तरीक़ा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "receta": "रेसिपी" }
     examples:
       "Esta receta es de mi abuela.":
-        bases: { "de": "का" }
+        native: "यह मेरी दादी की रेसिपी है।"
+        bases: { "Esta": "यह", "receta": "रेसिपी", "de": "का" }
       "Leo la receta antes de cocinar.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "पकाने से पहले मैं रेसिपी पढ़ता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "receta": "रेसिपी", "de": "का" }
   "es-1303":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सामग्री (एक चीज़)"
+    notes:
+      "n1": "ingrediente यानी पकवान में डालने की एक चीज़। बहुवचन ingredientes।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ingrediente": "सामग्री (एक चीज़)" }
     examples:
       "El ingrediente principal es el ajo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुख्य चीज़ लहसुन है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ingrediente": "सामग्री (एक चीज़)", "principal": "मुख्य" }
       "Falta un ingrediente.":
-        bases: { "un": "एक" }
+        native: "एक चीज़ कम है।"
+        bases: { "Falta": "कम होना; न होना", "un": "एक", "ingrediente": "सामग्री (एक चीज़)" }
   "es-1304":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "बड़ा चम्मच (नाप)"
+    notes:
+      "n1": "cucharada यानी भरा हुआ बड़ा चम्मच, रेसिपी की नाप। छोटी नाप cucharadita है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cucharada": "बड़ा चम्मच (नाप)" }
     examples:
       "Una cucharada de aceite, por favor.":
-        bases: { "Una": "एक", "de": "का", "por": "के लिए", "favor": "मेहरबानी" }
+        native: "एक बड़ा चम्मच तेल, प्लीज़।"
+        bases: { "Una": "एक", "cucharada": "बड़ा चम्मच (नाप)", "de": "का", "por": "के लिए", "favor": "मेहरबानी" }
       "Añado dos cucharadas de sal.":
-        bases: { "de": "का" }
+        native: "मैं दो बड़े चम्मच नमक डालता हूँ।"
+        bases: { "cucharadas": "बड़ा चम्मच (नाप)", "de": "का" }
   "es-1305":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "छोटा चम्मच (नाप)"
+    notes: { "n1": "cucharadita यानी छोटा चम्मच, cucharada से छोटी नाप।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cucharadita": "छोटा चम्मच (नाप)" }
     examples:
       "Una cucharadita de azúcar es suficiente.":
-        bases: { "Una": "एक", "de": "का" }
+        native: "एक छोटा चम्मच चीनी काफ़ी है।"
+        bases: { "Una": "एक", "cucharadita": "छोटा चम्मच (नाप)", "de": "का" }
       "Pongo media cucharadita de sal.":
-        bases: { "de": "का" }
+        native: "मैं आधा छोटा चम्मच नमक डालता हूँ।"
+        bases: { "Pongo": "रखना; डालना", "cucharadita": "छोटा चम्मच (नाप)", "de": "का" }
   "es-1306":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "लहसुन"
+    notes:
+      "n1": "el ajo यानी लहसुन, कलियों वाला। un diente de ajo यानी एक कली।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ajo": "लहसुन" }
     examples:
       "Pelo el ajo y lo pico":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "lo": "वह (चीज़)" }
+        native: "मैं लहसुन छीलकर काटता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "ajo": "लहसुन", "lo": "वह (चीज़)" }
       "El ajo es muy fuerte.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "लहसुन का स्वाद बहुत तेज़ होता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ajo": "लहसुन" }
   "es-1307":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नींबू"
+    notes: { "n1": "el limón यानी नींबू, खट्टा, ड्रिंक और सलाद में डालते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "limón": "नींबू" }
     examples:
       "Pongo limón en la ensalada.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं सलाद में नींबू डालता हूँ।"
+        bases: { "Pongo": "रखना; डालना", "limón": "नींबू", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
       "El limón es ácido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "नींबू खट्टा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "limón": "नींबू" }
   "es-1308":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "शिमला मिर्च"
+    notes:
+      "n1": "el pimiento यानी शिमला मिर्च। pimienta काली मिर्च है, अलग शब्द।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pimiento": "शिमला मिर्च" }
     examples:
       "El pimiento es verde.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "शिमला मिर्च हरी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "pimiento": "शिमला मिर्च" }
       "Cortamos el pimiento en tiras.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "हम शिमला मिर्च की पतली फाँकें काटते हैं।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "pimiento": "शिमला मिर्च", "en": "में", "tiras": "पट्टी; लंबी फाँक" }
   "es-1309":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "मशरूम"
+    notes: { "n1": "el champiñón यानी मशरूम। बहुवचन champiñones।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "champiñón": "मशरूम" }
     examples:
       "Los champiñones son buenos con ajo.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "con": "के साथ" }
+        native: "मशरूम लहसुन के साथ अच्छे लगते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "champiñones": "मशरूम", "con": "के साथ" }
       "Compro champiñones en el mercado.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बाज़ार से मशरूम ख़रीदता हूँ।"
+        bases: { "champiñones": "मशरूम", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1310":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "फ़्राइंग पैन"
+    notes: { "n1": "la sartén यानी अंडे और मांस पकाने का चपटा, हत्थे वाला पैन।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "sartén": "फ़्राइंग पैन" }
     examples:
       "Pongo el aceite en la sartén.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं फ़्राइंग पैन में तेल डालता हूँ।"
+        bases:
+          "Pongo": "रखना; डालना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "sartén": "फ़्राइंग पैन"
       "La sartén está caliente.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "फ़्राइंग पैन गरम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "sartén": "फ़्राइंग पैन" }
   "es-1311":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पतीला"
+    notes: { "n1": "la olla यानी पानी, सूप या चावल का गहरा बर्तन।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "olla": "पतीला" }
     examples:
       "La sopa está en la olla.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "सूप पतीले में है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "olla": "पतीला" }
       "Pongo el agua en la olla.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं पतीले में पानी डालता हूँ।"
+        bases:
+          "Pongo": "रखना; डालना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "olla": "पतीला"
   "es-1312":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "हाँडी; कैसरोल"
+    notes:
+      "n1": "la cazuela यानी ओवन या चूल्हे पर रसेदार खाना पकाने का बर्तन।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "cazuela": "हाँडी; कैसरोल" }
     examples:
       "Cocino el pollo en una cazuela.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "una": "एक" }
+        native: "मैं चिकन हाँडी में पकाता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "una": "एक", "cazuela": "हाँडी; कैसरोल" }
       "La cazuela es grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हाँडी बड़ी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "cazuela": "हाँडी; कैसरोल" }
   "es-1313":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "माइक्रोवेव"
+    notes: { "n1": "el microondas यानी माइक्रोवेव, झटपट गरम करने के लिए।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "microondas": "माइक्रोवेव" }
     examples:
       "Caliento la sopa en el microondas.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं माइक्रोवेव में सूप गरम करता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "microondas": "माइक्रोवेव" }
       "El microondas está en la cocina.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "माइक्रोवेव रसोई में है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "microondas": "माइक्रोवेव", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1314":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "फ़्रिज"
+    notes: { "n1": "la nevera यानी फ़्रिज, जो खाना ठंडा रखता है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "nevera": "फ़्रिज" }
     examples:
       "La leche está en la nevera.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "दूध फ़्रिज में है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "nevera": "फ़्रिज" }
       "Pongo el pastel en la nevera.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं केक फ़्रिज में रखता हूँ।"
+        bases:
+          "Pongo": "रखना; डालना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "nevera": "फ़्रिज"
   "es-1315":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "सिंक"
+    notes: { "n1": "el fregadero यानी रसोई का सिंक, जहाँ बर्तन धोते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "fregadero": "सिंक" }
     examples:
       "Los platos están en el fregadero.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "बर्तन सिंक में हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "fregadero": "सिंक" }
       "Lavo los platos en el fregadero.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं सिंक में बर्तन धोता हूँ।"
+        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "fregadero": "सिंक" }
   "es-1316":
+    native: "उबालना; उबलना"
+    notes:
+      "n1": "hervir यानी उबालना या उबलना। मूल बदलता है: hierve, hiervo। agua hirviendo यानी उबलता पानी।"
+    bases: { "hervir": "उबालना; उबलना" }
     examples:
       "El agua hierve a cien grados.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "a": "को; (किसी जगह) की ओर" }
+        native: "पानी सौ डिग्री पर उबलता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "hierve": "उबालना; उबलना", "a": "को; (किसी जगह) की ओर" }
       "Hiervo el agua para la pasta.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "para": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं पास्ता के लिए पानी उबालता हूँ।"
+        bases:
+          "Hiervo": "उबालना; उबलना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "para": "के लिए"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
   "es-1317":
+    native: "भूनना; रोस्ट करना"
+    notes: { "n1": "asar यानी बिना पानी के ओवन में या आग पर पकाना।" }
+    bases: { "asar": "भूनना; रोस्ट करना" }
     examples:
       "Asamos la carne en el horno.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम ओवन में मांस रोस्ट करते हैं।"
+        bases:
+          "Asamos": "भूनना; रोस्ट करना"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
       "Asan el pollo con limón.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ" }
+        native: "वे नींबू के साथ चिकन रोस्ट करते हैं।"
+        bases: { "Asan": "भूनना; रोस्ट करना", "el": "(पुल्लिंग का आर्टिकल)", "con": "के साथ" }
   "es-1318":
+    native: "बारीक काटना"
+    notes:
+      "n1": "picar यानी खाना बारीक काटना। डंक मारना या काटना भी picar है।"
+    bases: { "picar": "बारीक काटना" }
     examples:
       "Pico la cebolla muy fina.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं प्याज़ बहुत बारीक काटता हूँ।"
+        bases: { "Pico": "बारीक काटना", "la": "(स्त्रीलिंग का आर्टिकल)", "fina": "बारीक; पतला" }
       "Pica el ajo y la cebolla.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "लहसुन और प्याज़ काट लो।"
+        bases: { "Pica": "बारीक काटना", "el": "(पुल्लिंग का आर्टिकल)", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1319":
+    native: "छीलना"
+    notes: { "n1": "pelar यानी फल या सब्ज़ी का छिलका उतारना।" }
+    bases: { "pelar": "छीलना" }
     examples:
       "Pelo las patatas.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं आलू छीलता हूँ।"
+        bases: { "Pelo": "छीलना", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "Pelamos la naranja.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "हम संतरा छीलते हैं।"
+        bases: { "Pelamos": "छीलना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1320":
+    native: "काटना"
+    notes: { "n1": "cortar यानी काटना, आम तौर पर। बारीक काटने के लिए picar है।" }
+    bases: { "cortar": "काटना" }
     examples:
       "Corto el pan en rebanadas.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)", "en": "में" }
+        native: "मैं ब्रेड के स्लाइस काटता हूँ।"
+        bases: { "Corto": "काटना", "el": "(पुल्लिंग का आर्टिकल)", "en": "में", "rebanadas": "स्लाइस" }
       "Cortamos el queso.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "हम चीज़ काटते हैं।"
+        bases: { "Cortamos": "काटना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1321":
+    native: "मिलाना"
+    notes: { "n1": "mezclar यानी दो या ज़्यादा चीज़ें मिलाना।" }
+    bases: { "mezclar": "मिलाना" }
     examples:
       "Mezclo la harina con la leche.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "con": "के साथ" }
+        native: "मैं आटे में दूध मिलाता हूँ।"
+        bases: { "Mezclo": "मिलाना", "la": "(स्त्रीलिंग का आर्टिकल)", "con": "के साथ" }
       "Mezclan los ingredientes.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "वे सारी चीज़ें मिलाते हैं।"
+        bases: { "Mezclan": "मिलाना", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-1322":
+    native: "फेंटना"
+    notes: { "n1": "batir यानी अंडे या क्रीम को हल्का और नरम होने तक फेंटना।" }
+    bases: { "batir": "फेंटना" }
     examples:
       "Bato los huevos con azúcar.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "con": "के साथ" }
+        native: "मैं चीनी के साथ अंडे फेंटता हूँ।"
+        bases: { "Bato": "फेंटना", "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "con": "के साथ" }
       "Bate la nata con un tenedor.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "con": "के साथ", "un": "एक" }
+        native: "काँटे से क्रीम फेंटो।"
+        bases: { "Bate": "फेंटना", "la": "(स्त्रीलिंग का आर्टिकल)", "nata": "क्रीम; मलाई", "con": "के साथ", "un": "एक" }
   "es-1323":
+    native: "डालना"
+    notes:
+      "n1": "añadir यानी पकवान में एक और चीज़ डालना। yo वाला रूप añado है।"
+    bases: { "añadir": "डालना" }
     examples:
       "Añado sal al agua.":
-        bases: { "al": "की ओर; को (a + el)" }
+        native: "मैं पानी में नमक डालता हूँ।"
+        bases: { "Añado": "डालना", "al": "की ओर; को (a + el)" }
       "Añaden limón al pescado.":
-        bases: { "al": "की ओर; को (a + el)" }
+        native: "वे मछली में नींबू डालते हैं।"
+        bases: { "Añaden": "डालना", "al": "की ओर; को (a + el)" }
   "es-1324":
+    native: "गरम करना"
+    notes: { "n1": "calentar यानी गरम करना। मूल बदलता है: caliento, calientas।" }
+    bases: { "calentar": "गरम करना" }
     examples:
       "Caliento el aceite.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं तेल गरम करता हूँ।"
+        bases: { "Caliento": "गरम करना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Calientan la sopa en la olla.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+        native: "वे पतीले में सूप गरम करते हैं।"
+        bases: { "Calientan": "गरम करना", "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
   "es-1325":
+    native: "ठंडा करना; ठंडा होना"
+    notes:
+      "n1": "enfriar यानी ठंडा करना। मूल पर निशान आता है: enfrío, enfrías।"
+    bases: { "enfriar": "ठंडा करना; ठंडा होना" }
     examples:
       "Dejo enfriar el pastel.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं केक को ठंडा होने देता हूँ।"
+        bases: { "enfriar": "ठंडा करना; ठंडा होना", "el": "(पुल्लिंग का आर्टिकल)" }
       "Enfrío la sopa antes de comer.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
+        native: "मैं खाने से पहले सूप ठंडा करता हूँ।"
+        bases: { "Enfrío": "ठंडा करना; ठंडा होना", "la": "(स्त्रीलिंग का आर्टिकल)", "de": "का" }
   "es-1326":
+    native: "पानी में पकाना; उबालना"
+    notes:
+      "n1": "cocer यानी पानी में पकाना, उबालना। मूल बदलता है: cuezo, cueces।"
+    bases: { "cocer": "पानी में पकाना; उबालना" }
     examples:
       "Cuezo las verduras diez minutos.":
-        bases: { "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
+        native: "मैं सब्ज़ियाँ दस मिनट उबालता हूँ।"
+        bases: { "Cuezo": "पानी में पकाना; उबालना", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)" }
       "Cuecen los huevos en agua.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में" }
+        native: "वे पानी में अंडे उबालते हैं।"
+        bases: { "Cuecen": "पानी में पकाना; उबालना", "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "en": "में" }
   "es-1327":
+    native: "जलाना"
+    notes:
+      "n1": "quemar यानी आँच या आग से कुछ जलाना। quemarse यानी ख़ुद जल जाना।"
+    bases: { "quemar": "जलाना" }
     examples:
       "El arroz está quemado.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चावल जल गए हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "quemado": "जलाना" }
       "No quemo la cebolla.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं प्याज़ नहीं जलाता।"
+        bases: { "quemo": "जलाना", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1328":
+    native: "गुनगुना"
+    notes: { "n1": "tibio यानी न गरम न ठंडा। संज्ञा से मिलता है: tibio, tibia।" }
+    bases: { "tibio": "गुनगुना" }
     examples:
       "El té está tibio.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चाय गुनगुनी है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "tibio": "गुनगुना" }
       "La leche está tibia.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "दूध गुनगुना है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "tibia": "गुनगुना" }
   "es-1329":
+    native: "पका हुआ; उबला हुआ"
+    notes: { "n1": "cocido यानी पानी में या पतीले में पका हुआ। cocer से बना है।" }
+    bases: { "cocido": "पका हुआ; उबला हुआ" }
     examples:
       "El arroz ya está cocido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चावल पक चुके हैं।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "cocido": "पका हुआ; उबला हुआ" }
       "Los huevos cocidos están listos.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "उबले अंडे तैयार हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "cocidos": "पका हुआ; उबला हुआ" }
   "es-1330":
+    native: "कच्चा"
+    notes: { "n1": "crudo यानी कच्चा, बिना पका। cocido का उलटा।" }
+    bases: { "crudo": "कच्चा" }
     examples:
       "El pollo está crudo.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "चिकन कच्चा है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "crudo": "कच्चा" }
       "Como el pescado crudo.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं कच्ची मछली खाता हूँ।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "crudo": "कच्चा" }
   "es-1331":
+    native: "मुलायम; नरम"
+    notes:
+      "n1": "blando यानी छूने या खाने में नरम। संज्ञा से मिलता है: blando, blanda।"
+    bases: { "blando": "मुलायम; नरम" }
     examples:
       "La pasta está blanda.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "पास्ता नरम है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "blanda": "मुलायम; नरम" }
       "El pan es blando.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ब्रेड नरम है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "blando": "मुलायम; नरम" }
   "es-1332":
+    native: "सख़्त; कड़ा"
+    notes: { "n1": "duro यानी सख़्त। huevo duro यानी पूरा उबला अंडा।" }
+    bases: { "duro": "सख़्त; कड़ा" }
     examples:
       "El huevo está duro.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "अंडा पूरा उबल चुका है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "duro": "सख़्त; कड़ा" }
       "La carne es dura.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मांस सख़्त है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "dura": "सख़्त; कड़ा" }
   "es-1333":
+    native: "अच्छे से पका हुआ"
+    notes: { "n1": "hecho यानी अंदर तक पका हुआ। संज्ञा से मिलता है: hecha।" }
+    bases: { "hecho": "अच्छे से पका हुआ" }
     examples:
       "La carne está muy hecha.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मांस बहुत अच्छे से पका है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "hecha": "अच्छे से पका हुआ" }
       "Quiero el pescado bien hecho.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे मछली अच्छे से पकी हुई चाहिए।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "hecho": "अच्छे से पका हुआ" }
   "es-1334":
+    native: "शाकाहारी"
+    notes:
+      "n1": "vegetariano यानी शाकाहारी, व्यक्ति या खाना, बिना मांस-मछली का। संज्ञा से मिलता है।"
+    bases: { "vegetariano": "शाकाहारी" }
     examples:
       "Quiero un plato vegetariano.":
-        bases: { "un": "एक" }
+        native: "मुझे शाकाहारी खाना चाहिए।"
+        bases: { "un": "एक", "vegetariano": "शाकाहारी" }
       "Es un menú vegetariano.":
-        bases: { "un": "एक" }
+        native: "यह शाकाहारी मेन्यू है।"
+        bases: { "un": "एक", "vegetariano": "शाकाहारी" }
   "es-1335":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पास्ता"
+    notes: { "n1": "la pasta यानी पास्ता, पानी में उबालकर सॉस के साथ खाते हैं।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "pasta": "पास्ता" }
     examples:
       "La pasta con tomate es rica.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "con": "के साथ" }
+        native: "टमाटर वाला पास्ता स्वादिष्ट होता है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "pasta": "पास्ता", "con": "के साथ" }
+      "No como pasta.":
+        native: "मैं पास्ता नहीं खाता।"
+        bases: { "pasta": "पास्ता" }
   "es-1336":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "आहार; डाइट"
+    notes: { "n1": "la dieta यानी रोज़ जो खाते हैं, या वज़न घटाने की डाइट।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "dieta": "आहार; डाइट" }
     examples:
       "Sigo una dieta sin azúcar.":
-        bases: { "una": "एक", "sin": "बिना" }
+        native: "मैं बिना चीनी की डाइट पर हूँ।"
+        bases: { "una": "एक", "dieta": "आहार; डाइट", "sin": "बिना" }
       "La dieta es buena para la salud.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "para": "के लिए", "salud": "सेहत; स्वास्थ्य" }
+        native: "डाइट सेहत के लिए अच्छी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "dieta": "आहार; डाइट", "para": "के लिए", "salud": "सेहत; स्वास्थ्य" }

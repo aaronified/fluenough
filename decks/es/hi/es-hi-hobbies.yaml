@@ -3,259 +3,470 @@ id: "es-hi-hobbies"
 kind: "layer"
 core: "es-hobbies"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "शौक़"
+description: "ख़ाली समय के शब्द: खेलकूद, संगीत और कला, क्लब और टीम, खेल, और खेलना, चित्र बनाना, गाना, सवारी करना और मज़ा लेना वाली क्रियाएँ। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1400":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "शौक़"
+    notes:
+      "n1": "afición यानी शौक़। tener afición a यानी किसी चीज़ का शौक़ होना। बहुवचन aficiones।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "afición": "शौक़" }
     examples:
       "Mi afición es la lectura.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मेरा शौक़ पढ़ना है।"
+        bases: { "afición": "शौक़", "la": "(स्त्रीलिंग का आर्टिकल)", "lectura": "पढ़ना (शौक़ के तौर पर)" }
+      "Tengo muchas aficiones.":
+        native: "मेरे बहुत-से शौक़ हैं।"
+        bases: { "aficiones": "शौक़" }
   "es-1401":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "टाइमपास; शौक़"
+    notes: { "n1": "pasatiempo यानी ख़ाली समय में मज़े के लिए किया काम।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "pasatiempo": "टाइमपास; शौक़" }
     examples:
       "Mi pasatiempo favorito es pintar.":
-        bases: { "favorito": "पसंदीदा; मनपसंद" }
+        native: "मेरा पसंदीदा शौक़ चित्र बनाना है।"
+        bases: { "pasatiempo": "टाइमपास; शौक़", "favorito": "पसंदीदा; मनपसंद" }
       "Los pasatiempos son divertidos.":
-        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "शौक़ मज़ेदार होते हैं।"
+        bases: { "Los": "(पुल्लिंग बहुवचन का आर्टिकल)", "pasatiempos": "टाइमपास; शौक़" }
   "es-1402":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "खेलकूद; स्पोर्ट्स"
+    notes: { "n1": "deporte यानी खेलकूद। hacer deporte यानी खेलना, कसरत करना।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "deporte": "खेलकूद; स्पोर्ट्स" }
     examples:
       "Hago deporte los sábados.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "मैं शनिवार को खेलकूद करता हूँ।"
+        bases: { "deporte": "खेलकूद; स्पोर्ट्स", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
       "El deporte es bueno para la salud.":
+        native: "खेलकूद सेहत के लिए अच्छा है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "deporte": "खेलकूद; स्पोर्ट्स"
           "para": "के लिए"
           "la": "(स्त्रीलिंग का आर्टिकल)"
           "salud": "सेहत; स्वास्थ्य"
   "es-1403":
+    native: "खेलना"
+    notes:
+      "n1": "jugar का मूल बदलता है: juego, juegas। jugar a यानी कोई खेल खेलना।"
+    bases: { "jugar": "खेलना" }
     examples:
       "Juego al fútbol con mis amigos.":
-        bases: { "al": "की ओर; को (a + el)", "con": "के साथ" }
+        native: "मैं अपने दोस्तों के साथ फ़ुटबॉल खेलता हूँ।"
+        bases: { "Juego": "खेलना", "al": "की ओर; को (a + el)", "con": "के साथ" }
       "Jugamos al tenis los domingos.":
-        bases: { "al": "की ओर; को (a + el)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "हम इतवार को टेनिस खेलते हैं।"
+        bases: { "Jugamos": "खेलना", "al": "की ओर; को (a + el)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
   "es-1404":
+    native: "चित्र बनाना; रंगना"
+    notes: { "n1": "pintar यानी चित्र बनाना, या दीवार रंगना।" }
+    bases: { "pintar": "चित्र बनाना; रंगना" }
     examples:
       "Pinto un cuadro.":
-        bases: { "un": "एक" }
+        native: "मैं एक चित्र बनाता हूँ।"
+        bases: { "Pinto": "चित्र बनाना; रंगना", "un": "एक", "cuadro": "चित्र" }
       "Me gusta pintar en casa.":
-        bases: { "Me": "मुझे; मुझको", "en": "में" }
+        native: "मुझे घर पर चित्र बनाना पसंद है।"
+        bases: { "Me": "मुझे; मुझको", "pintar": "चित्र बनाना; रंगना", "en": "में" }
   "es-1405":
     native: "गाना"
+    notes: { "n1": "cantar यानी गाना गाना।" }
     bases: { "cantar": "गाना" }
     examples:
       "Canto en el coro.":
-        bases: { "Canto": "गाना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं कोरस में गाता हूँ।"
+        bases: { "Canto": "गाना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "coro": "कोरस; गायन मंडली" }
       "Mi hermana canta muy bien.":
+        native: "मेरी बहन बहुत अच्छा गाती है।"
         bases: { "canta": "गाना" }
   "es-1406":
+    native: "बजाना (वाद्य)"
+    notes: { "n1": "tocar यानी बाजा बजाना, या कुछ छूना।" }
+    bases: { "tocar": "बजाना (वाद्य)" }
     examples:
       "Toco la guitarra por la tarde.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए" }
+        native: "मैं दोपहर बाद गिटार बजाता हूँ।"
+        bases: { "Toco": "बजाना (वाद्य)", "la": "(स्त्रीलिंग का आर्टिकल)", "por": "के लिए" }
       "Ella toca el piano.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "वह पियानो बजाती है।"
+        bases: { "toca": "बजाना (वाद्य)", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1407":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "गिटार"
+    notes: { "n1": "la guitarra यानी गिटार, तारों वाला बाजा।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "guitarra": "गिटार" }
     examples:
       "La guitarra es mi instrumento.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "गिटार मेरा बाजा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "guitarra": "गिटार", "instrumento": "वाद्य; बाजा" }
       "Toco la guitarra en el salón.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं बैठक में गिटार बजाता हूँ।"
+        bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "guitarra": "गिटार", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1408":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "पियानो"
+    notes: { "n1": "el piano यानी पियानो, काली-सफ़ेद कीज़ वाला।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "piano": "पियानो" }
     examples:
       "El piano está en la sala.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "पियानो बैठक में है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "piano": "पियानो"
+          "en": "में"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
+          "sala": "बैठक; ड्रॉइंग रूम"
       "Estudio piano dos veces por semana.":
-        bases: { "por": "के लिए" }
+        native: "मैं हफ़्ते में दो बार पियानो सीखता हूँ।"
+        bases: { "piano": "पियानो", "por": "के लिए" }
   "es-1409":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "वायलिन"
+    notes: { "n1": "el violín यानी वायलिन, ठुड्डी के नीचे रखकर बजाते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "violín": "वायलिन" }
     examples:
       "El violín es difícil.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "वायलिन मुश्किल है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "violín": "वायलिन" }
       "Mi hijo toca el violín.":
-        bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरा बेटा वायलिन बजाता है।"
+        bases: { "el": "(पुल्लिंग का आर्टिकल)", "violín": "वायलिन" }
   "es-1410":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "फ़ोटो; फ़ोटोग्राफ़ी"
+    notes:
+      "n1": "la fotografía यानी फ़ोटो, या फ़ोटो खींचने की कला। foto इसी का छोटा रूप है।"
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "fotografía": "फ़ोटो; फ़ोटोग्राफ़ी" }
     examples:
       "La fotografía es mi afición.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "फ़ोटोग्राफ़ी मेरा शौक़ है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "fotografía": "फ़ोटो; फ़ोटोग्राफ़ी" }
       "Hago fotografías en la playa.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं बीच पर फ़ोटो खींचता हूँ।"
+        bases: { "fotografías": "फ़ोटो; फ़ोटोग्राफ़ी", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
   "es-1411":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "क्लब"
+    notes: { "n1": "el club यानी क्लब, जहाँ लोग शौक़ या खेल के लिए मिलते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "club": "क्लब" }
     examples:
       "Soy miembro de un club de lectura.":
-        bases: { "de": "का", "un": "एक" }
+        native: "मैं एक रीडिंग क्लब का सदस्य हूँ।"
+        bases: { "miembro": "सदस्य", "de": "का", "un": "एक", "club": "क्लब", "lectura": "पढ़ना (शौक़ के तौर पर)" }
       "El club es muy divertido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "क्लब बहुत मज़ेदार है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "club": "क्लब" }
   "es-1412":
+    native: "टीम"
+    notes: { "n1": "el equipo यानी टीम, खेल की या काम की।" }
     bases: { "el": "(पुल्लिंग का आर्टिकल)", "equipo": "टीम" }
     examples:
       "Mi equipo gana el partido.":
-        bases: { "equipo": "टीम", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरी टीम मैच जीतती है।"
+        bases: { "equipo": "टीम", "el": "(पुल्लिंग का आर्टिकल)", "partido": "मैच" }
       "El equipo entrena los lunes.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "equipo": "टीम", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
-  "es-1413":
-    examples:
-      "Monto en bicicleta por el parque.":
-        bases: { "en": "में", "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
-      "Montamos a caballo en el campo.":
-        bases: { "a": "को; (किसी जगह) की ओर", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "campo": "खेत; मैदान" }
-  "es-1414":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
-    examples:
-      "Tengo una colección de sellos.":
-        bases: { "una": "एक", "de": "का" }
-      "La colección es muy grande.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-1415":
-    examples:
-      "Tejo un jersey para mi hijo.":
-        bases: { "un": "एक", "para": "के लिए" }
-  "es-1416":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-    examples:
-      "Me gustan los videojuegos.":
-        bases: { "Me": "मुझे; मुझको", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
-      "Este videojuego es muy difícil.":
-        bases: { "Este": "यह" }
-  "es-1417":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
-    examples:
-      "Veo una serie cada noche.":
-        bases: { "Veo": "देखना", "una": "एक" }
-      "La serie es muy buena.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-1418":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-    examples:
-      "Juego al ajedrez los domingos.":
-        bases: { "al": "की ओर; को (a + el)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
-      "El ajedrez es un juego difícil.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
-  "es-1419":
-    examples:
-      "Pesco en el río.":
-        bases: { "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "río": "नदी" }
-      "Pescan con su padre.":
-        bases: { "con": "के साथ" }
-  "es-1420":
-    examples:
-      "Escalo montañas en verano.":
-        bases: { "montañas": "पर्वत; पहाड़", "en": "में" }
-      "Escalan la pared.":
-        bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-1421":
-    examples:
-      "Esquío en invierno.":
-        bases: { "en": "में" }
-      "Esquiamos en las montañas.":
-        bases: { "en": "में", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "montañas": "पर्वत; पहाड़" }
-  "es-1422":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-    examples:
-      "Hago yoga por la mañana.":
-        bases: { "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
-      "El yoga es relajante.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
-  "es-1423":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
-    examples:
-      "Nado en la piscina.":
-        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
-      "La piscina está cerrada hoy.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
-  "es-1424":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
-    examples:
-      "Vamos a un concierto el sábado.":
-        bases: { "a": "को; (किसी जगह) की ओर", "un": "एक", "el": "(पुल्लिंग का आर्टिकल)" }
-      "El concierto empieza a las diez.":
+        native: "टीम सोमवार को प्रैक्टिस करती है।"
         bases:
           "El": "(पुल्लिंग का आर्टिकल)"
+          "equipo": "टीम"
+          "entrena": "प्रैक्टिस करना; ट्रेनिंग करना"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+  "es-1413":
+    native: "सवारी करना"
+    notes:
+      "n1": "montar यानी साइकिल या घोड़े की सवारी करना, या किसी पर चढ़ना।"
+    bases: { "montar": "सवारी करना" }
+    examples:
+      "Monto en bicicleta por el parque.":
+        native: "मैं पार्क में साइकिल चलाता हूँ।"
+        bases: { "Monto": "सवारी करना", "en": "में", "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+      "Montamos a caballo en el campo.":
+        native: "हम गाँव की तरफ़ घुड़सवारी करते हैं।"
+        bases:
+          "Montamos": "सवारी करना"
+          "a": "को; (किसी जगह) की ओर"
+          "en": "में"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "campo": "खेत; मैदान"
+  "es-1414":
+    native: "संग्रह"
+    notes: { "n1": "la colección यानी शौक़ से जमा की हुई चीज़ें, जैसे डाक टिकट।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "colección": "संग्रह" }
+    examples:
+      "Tengo una colección de sellos.":
+        native: "मेरे पास डाक टिकटों का संग्रह है।"
+        bases: { "una": "एक", "colección": "संग्रह", "de": "का", "sellos": "डाक टिकट" }
+      "La colección es muy grande.":
+        native: "संग्रह बहुत बड़ा है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "colección": "संग्रह" }
+  "es-1415":
+    native: "बुनना"
+    notes: { "n1": "tejer यानी ऊन से बुनना।" }
+    bases: { "tejer": "बुनना" }
+    examples:
+      "Mi madre teje bufandas.":
+        native: "मेरी माँ मफ़लर बुनती हैं।"
+        bases: { "teje": "बुनना" }
+      "Tejo un jersey para mi hijo.":
+        native: "मैं अपने बेटे के लिए स्वेटर बुनता हूँ।"
+        bases: { "Tejo": "बुनना", "un": "एक", "para": "के लिए" }
+  "es-1416":
+    native: "वीडियो गेम"
+    notes: { "n1": "el videojuego यानी स्क्रीन पर खेलने वाला वीडियो गेम।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "videojuego": "वीडियो गेम" }
+    examples:
+      "Me gustan los videojuegos.":
+        native: "मुझे वीडियो गेम पसंद हैं।"
+        bases: { "Me": "मुझे; मुझको", "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "videojuegos": "वीडियो गेम" }
+      "Este videojuego es muy difícil.":
+        native: "यह वीडियो गेम बहुत मुश्किल है।"
+        bases: { "Este": "यह", "videojuego": "वीडियो गेम" }
+  "es-1417":
+    native: "(टीवी) सीरीज़"
+    notes: { "n1": "la serie यानी टीवी सीरीज़, जो कई हिस्सों में आती है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "serie": "(टीवी) सीरीज़" }
+    examples:
+      "Veo una serie cada noche.":
+        native: "मैं हर रात एक सीरीज़ देखता हूँ।"
+        bases: { "Veo": "देखना", "una": "एक", "serie": "(टीवी) सीरीज़" }
+      "La serie es muy buena.":
+        native: "सीरीज़ बहुत अच्छी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "serie": "(टीवी) सीरीज़" }
+  "es-1418":
+    native: "शतरंज"
+    notes: { "n1": "el ajedrez यानी शतरंज, राजा और वज़ीर वाला खेल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "ajedrez": "शतरंज" }
+    examples:
+      "Juego al ajedrez los domingos.":
+        native: "मैं इतवार को शतरंज खेलता हूँ।"
+        bases: { "al": "की ओर; को (a + el)", "ajedrez": "शतरंज", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+      "El ajedrez es un juego difícil.":
+        native: "शतरंज मुश्किल खेल है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "ajedrez": "शतरंज", "un": "एक", "juego": "खेल" }
+  "es-1419":
+    native: "मछली पकड़ना"
+    notes: { "n1": "pescar यानी मछली पकड़ना। संज्ञा pesca है।" }
+    bases: { "pescar": "मछली पकड़ना" }
+    examples:
+      "Pesco en el río.":
+        native: "मैं नदी में मछली पकड़ता हूँ।"
+        bases: { "Pesco": "मछली पकड़ना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)", "río": "नदी" }
+      "Pescan con su padre.":
+        native: "वे अपने पिता के साथ मछली पकड़ते हैं।"
+        bases: { "Pescan": "मछली पकड़ना", "con": "के साथ" }
+  "es-1420":
+    native: "(पहाड़, दीवार) चढ़ना"
+    notes: { "n1": "escalar यानी पहाड़ या दीवार पर चढ़ना।" }
+    bases: { "escalar": "(पहाड़, दीवार) चढ़ना" }
+    examples:
+      "Escalo montañas en verano.":
+        native: "मैं गर्मियों में पहाड़ चढ़ता हूँ।"
+        bases: { "Escalo": "(पहाड़, दीवार) चढ़ना", "montañas": "पर्वत; पहाड़", "en": "में" }
+      "Escalan la pared.":
+        native: "वे दीवार पर चढ़ते हैं।"
+        bases: { "Escalan": "(पहाड़, दीवार) चढ़ना", "la": "(स्त्रीलिंग का आर्टिकल)" }
+  "es-1421":
+    native: "स्की करना"
+    notes:
+      "n1": "esquiar यानी स्की करना। मूल पर निशान आता है: esquío, esquías।"
+    bases: { "esquiar": "स्की करना" }
+    examples:
+      "Esquío en invierno.":
+        native: "मैं सर्दियों में स्की करता हूँ।"
+        bases: { "Esquío": "स्की करना", "en": "में" }
+      "Esquiamos en las montañas.":
+        native: "हम पहाड़ों पर स्की करते हैं।"
+        bases: { "Esquiamos": "स्की करना", "en": "में", "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)", "montañas": "पर्वत; पहाड़" }
+  "es-1422":
+    native: "योग"
+    notes: { "n1": "el yoga यानी योग, जो भारत से है।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "yoga": "योग" }
+    examples:
+      "Hago yoga por la mañana.":
+        native: "मैं सुबह योग करता हूँ।"
+        bases: { "yoga": "योग", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+      "El yoga es relajante.":
+        native: "योग से सुकून मिलता है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "yoga": "योग", "relajante": "सुकून देने वाला" }
+  "es-1423":
+    native: "स्विमिंग पूल"
+    notes: { "n1": "la piscina यानी स्विमिंग पूल, अंदर का या बाहर का।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "piscina": "स्विमिंग पूल" }
+    examples:
+      "Nado en la piscina.":
+        native: "मैं पूल में तैरता हूँ।"
+        bases: { "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)", "piscina": "स्विमिंग पूल" }
+      "La piscina está cerrada hoy.":
+        native: "पूल आज बंद है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "piscina": "स्विमिंग पूल" }
+  "es-1424":
+    native: "कॉन्सर्ट"
+    notes:
+      "n1": "el concierto यानी कॉन्सर्ट, जहाँ लोगों के सामने संगीत बजाते हैं।"
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "concierto": "कॉन्सर्ट" }
+    examples:
+      "Vamos a un concierto el sábado.":
+        native: "शनिवार को हम कॉन्सर्ट में जाते हैं।"
+        bases: { "a": "को; (किसी जगह) की ओर", "un": "एक", "concierto": "कॉन्सर्ट", "el": "(पुल्लिंग का आर्टिकल)" }
+      "El concierto empieza a las diez.":
+        native: "कॉन्सर्ट दस बजे शुरू होता है।"
+        bases:
+          "El": "(पुल्लिंग का आर्टिकल)"
+          "concierto": "कॉन्सर्ट"
           "a": "को; (किसी जगह) की ओर"
           "las": "(स्त्रीलिंग बहुवचन का आर्टिकल)"
   "es-1425":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "गाना; गीत"
+    notes: { "n1": "la canción यानी गाना, बोल और धुन के साथ।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "canción": "गाना; गीत" }
     examples:
+      "Esta canción es bonita.":
+        native: "यह गाना सुंदर है।"
+        bases: { "Esta": "यह", "canción": "गाना; गीत" }
       "Me gusta cantar esta canción.":
-        bases: { "Me": "मुझे; मुझको" }
+        native: "मुझे यह गाना गाना पसंद है।"
+        bases: { "Me": "मुझे; मुझको", "esta": "यह", "canción": "गाना; गीत" }
   "es-1426":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "नाच; नृत्य"
+    notes: { "n1": "el baile यानी नाच, या नाच की पार्टी।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "baile": "नाच; नृत्य" }
     examples:
       "El baile es divertido.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "नाचना मज़ेदार है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "baile": "नाच; नृत्य" }
       "Me gusta el baile.":
-        bases: { "Me": "मुझे; मुझको", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे नाच पसंद है।"
+        bases: { "Me": "मुझे; मुझको", "el": "(पुल्लिंग का आर्टिकल)", "baile": "नाच; नृत्य" }
   "es-1427":
+    native: "स्वयंसेवी; अपनी मर्ज़ी का"
+    notes:
+      "n1": "voluntario यानी स्वयंसेवी, जो बिना पैसे के काम करे। संज्ञा से मिलता है: voluntaria।"
+    bases: { "voluntario": "स्वयंसेवी; अपनी मर्ज़ी का" }
     examples:
       "Soy voluntaria en una escuela.":
-        bases: { "en": "में", "una": "एक" }
+        native: "मैं एक स्कूल में वॉलंटियर हूँ। (महिला)"
+        bases: { "voluntaria": "स्वयंसेवी; अपनी मर्ज़ी का", "en": "में", "una": "एक" }
       "Trabajo como voluntario los fines de semana.":
-        bases: { "los": "(पुल्लिंग बहुवचन का आर्टिकल)", "de": "का" }
+        native: "मैं वीकेंड पर वॉलंटियर का काम करता हूँ।"
+        bases:
+          "voluntario": "स्वयंसेवी; अपनी मर्ज़ी का"
+          "los": "(पुल्लिंग बहुवचन का आर्टिकल)"
+          "fines": "अंत"
+          "de": "का"
+          "como": "के तौर पर; जैसे"
   "es-1428":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "पत्रिका; मैगज़ीन"
+    notes: { "n1": "la revista यानी मैगज़ीन, जो हर हफ़्ते या महीने छपती है।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "revista": "पत्रिका; मैगज़ीन" }
     examples:
       "Leo una revista de cine.":
-        bases: { "una": "एक", "de": "का" }
+        native: "मैं फ़िल्मों की मैगज़ीन पढ़ता हूँ।"
+        bases: { "una": "एक", "revista": "पत्रिका; मैगज़ीन", "de": "का" }
       "La revista es semanal.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैगज़ीन हर हफ़्ते आती है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "revista": "पत्रिका; मैगज़ीन", "semanal": "साप्ताहिक" }
   "es-1429":
+    native: "मज़े करना"
+    notes:
+      "n1": "divertirse का मूल बदलता है: me divierto। इसके साथ me, te, se, nos आते हैं।"
+    bases: { "divertirse": "मज़े करना" }
     examples:
       "Me divierto mucho con mis amigos.":
-        bases: { "Me": "मुझे; मुझको", "con": "के साथ" }
+        native: "मुझे अपने दोस्तों के साथ बहुत मज़ा आता है।"
+        bases: { "Me": "मुझे; मुझको", "divierto": "मज़े करना", "con": "के साथ" }
       "Nos divertimos en el club.":
-        bases: { "Nos": "हमें; एक-दूसरे को", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "क्लब में हमें मज़ा आता है।"
+        bases: { "Nos": "हमें; एक-दूसरे को", "divertimos": "मज़े करना", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1430":
+    native: "जुनूनी; बहुत शौक़ीन"
+    notes:
+      "n1": "apasionado यानी जिसे किसी चीज़ का जुनून हो। संज्ञा से मिलता है: apasionada।"
+    bases: { "apasionado": "जुनूनी; बहुत शौक़ीन" }
     examples:
       "Soy apasionada por el baile.":
-        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मुझे नाच का जुनून है।"
+        bases: { "apasionada": "जुनूनी; बहुत शौक़ीन", "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
       "Mi hermano está apasionado por el fútbol.":
-        bases: { "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मेरे भाई को फ़ुटबॉल का जुनून है।"
+        bases: { "apasionado": "जुनूनी; बहुत शौक़ीन", "por": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1431":
+    native: "मज़ा लेना; आनंद लेना"
+    notes:
+      "n1": "disfrutar यानी मज़ा लेना। जिस चीज़ का मज़ा लें उससे पहले de या con आता है।"
+    bases: { "disfrutar": "मज़ा लेना; आनंद लेना" }
     examples:
       "Disfruto del tiempo libre.":
-        bases: { "tiempo": "समय" }
+        native: "मैं ख़ाली समय का मज़ा लेता हूँ।"
+        bases: { "Disfruto": "मज़ा लेना; आनंद लेना", "del": "का", "tiempo": "समय" }
       "Disfrutamos de la música.":
-        bases: { "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत" }
+        native: "हम संगीत का मज़ा लेते हैं।"
+        bases: { "Disfrutamos": "मज़ा लेना; आनंद लेना", "de": "का", "la": "(स्त्रीलिंग का आर्टिकल)", "música": "संगीत" }
   "es-1432":
+    native: "पसंद आना"
+    notes:
+      "n1": "gustar हिंदी के 'पसंद आना' जैसा है: me gusta, te gustan। जो चीज़ पसंद हो वही कर्ता है।"
+    bases: { "gustar": "पसंद आना" }
     examples:
       "Me gusta leer.":
-        bases: { "Me": "मुझे; मुझको" }
+        native: "मुझे पढ़ना पसंद है।"
+        bases: { "Me": "मुझे; मुझको", "gusta": "पसंद आना" }
       "¿Te gusta el fútbol?":
-        bases: { "Te": "(तुम) ख़ुद को", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "तुम्हें फ़ुटबॉल पसंद है?"
+        bases: { "Te": "(तुम) ख़ुद को", "gusta": "पसंद आना", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1433":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "फ़ुटबॉल"
+    notes: { "n1": "el fútbol यानी फ़ुटबॉल, टीम और गेंद वाला खेल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "fútbol": "फ़ुटबॉल" }
     examples:
       "Juego al fútbol los domingos.":
-        bases: { "al": "की ओर; को (a + el)", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
+        native: "मैं इतवार को फ़ुटबॉल खेलता हूँ।"
+        bases: { "al": "की ओर; को (a + el)", "fútbol": "फ़ुटबॉल", "los": "(पुल्लिंग बहुवचन का आर्टिकल)" }
       "El fútbol es el deporte más popular.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "फ़ुटबॉल सबसे लोकप्रिय खेल है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "fútbol": "फ़ुटबॉल", "popular": "लोकप्रिय" }
   "es-1434":
-    bases: { "la": "(स्त्रीलिंग का आर्टिकल)" }
+    native: "तैराकी"
+    notes: { "n1": "la natación यानी तैराकी का खेल।" }
+    bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "natación": "तैराकी" }
     examples:
       "La natación es buena para la espalda.":
-        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "para": "के लिए" }
+        native: "तैराकी पीठ के लिए अच्छी है।"
+        bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "natación": "तैराकी", "para": "के लिए" }
+      "Practico natación dos días.":
+        native: "मैं दो दिन तैराकी की प्रैक्टिस करता हूँ।"
+        bases: { "Practico": "अभ्यास करना; प्रैक्टिस करना", "natación": "तैराकी" }
   "es-1435":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "बास्केटबॉल"
+    notes: { "n1": "el baloncesto यानी बास्केटबॉल, गेंद और टोकरी वाला खेल।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "baloncesto": "बास्केटबॉल" }
     examples:
       "Veo el baloncesto por la noche.":
-        bases: { "Veo": "देखना", "el": "(पुल्लिंग का आर्टिकल)", "por": "के लिए", "la": "(स्त्रीलिंग का आर्टिकल)" }
+        native: "मैं रात को बास्केटबॉल देखता हूँ।"
+        bases:
+          "Veo": "देखना"
+          "el": "(पुल्लिंग का आर्टिकल)"
+          "baloncesto": "बास्केटबॉल"
+          "por": "के लिए"
+          "la": "(स्त्रीलिंग का आर्टिकल)"
       "Juego al baloncesto en el gimnasio.":
-        bases: { "al": "की ओर; को (a + el)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं जिम में बास्केटबॉल खेलता हूँ।"
+        bases: { "al": "की ओर; को (a + el)", "baloncesto": "बास्केटबॉल", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
   "es-1436":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "टेनिस"
+    notes: { "n1": "el tenis यानी टेनिस, रैकेट से खेलते हैं।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "tenis": "टेनिस" }
     examples:
       "Juego al tenis en el club.":
-        bases: { "al": "की ओर; को (a + el)", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+        native: "मैं क्लब में टेनिस खेलता हूँ।"
+        bases: { "al": "की ओर; को (a + el)", "tenis": "टेनिस", "en": "में", "el": "(पुल्लिंग का आर्टिकल)" }
       "El tenis es un deporte difícil.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)", "un": "एक" }
+        native: "टेनिस मुश्किल खेल है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "tenis": "टेनिस", "un": "एक" }
   "es-1437":
-    bases: { "el": "(पुल्लिंग का आर्टिकल)" }
+    native: "ड्रॉइंग; चित्र"
+    notes: { "n1": "el dibujo यानी पेंसिल या पेन से बनाया चित्र।" }
+    bases: { "el": "(पुल्लिंग का आर्टिकल)", "dibujo": "ड्रॉइंग; चित्र" }
     examples:
       "El dibujo es mi afición.":
-        bases: { "El": "(पुल्लिंग का आर्टिकल)" }
+        native: "ड्रॉइंग मेरा शौक़ है।"
+        bases: { "El": "(पुल्लिंग का आर्टिकल)", "dibujo": "चित्र बनाना" }
       "Hago un dibujo de mi casa.":
-        bases: { "un": "एक", "de": "का" }
+        native: "मैं अपने घर का चित्र बनाता हूँ।"
+        bases: { "un": "एक", "dibujo": "चित्र बनाना", "de": "का" }

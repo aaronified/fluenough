@@ -90,7 +90,7 @@ cards:
       "Un incendio quema el bosque.":
         bases: { "Un": "একটা", "el": "(পুংলিঙ্গের আর্টিকেল)" }
       "El incendio está controlado.":
-        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "controlado": "নিয়ন্ত্রণ করা" }
   "es-2064":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -114,7 +114,7 @@ cards:
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
       "La encuesta dice que gana el partido.":
-        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "que": "যে", "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "La": "(স্ত্রীলিঙ্গের আর্টিকেল)", "que": "যে", "el": "(পুংলিঙ্গের আর্টিকেল)", "partido": "ম্যাচ" }
       "Hago una encuesta en la calle.":
         bases: { "una": "একটা", "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
   "es-2067":
@@ -146,6 +146,8 @@ cards:
           "La": "(স্ত্রীলিঙ্গের আর্টিকেল)"
           "a": "-কে; (কোথাও) দিকে"
           "las": "(স্ত্রীলিঙ্গ বহুবচনের আর্টিকেল)"
+      "Esta emisión es muy famosa.":
+        bases: { "Esta": "এই" }
   "es-2071":
     bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
     examples:
@@ -199,7 +201,7 @@ cards:
       "El editorial critica el gobierno.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)" }
       "Leo el editorial del diario.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
   "es-2079":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -210,7 +212,7 @@ cards:
           "el": "(পুংলিঙ্গের আর্টিকেল)"
           "centro": "সেন্টার; মাঝের এলাকা"
       "Trabajo en la redacción del diario.":
-        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
+        bases: { "en": "মধ্যে", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "del": "-এর, -র" }
   "es-2080":
     bases: { "la": "(স্ত্রীলিঙ্গের আর্টিকেল)" }
     examples:
@@ -265,7 +267,7 @@ cards:
       "El comunicado dice la verdad.":
         bases: { "El": "(পুংলিঙ্গের আর্টিকেল)", "la": "(স্ত্রীলিঙ্গের আর্টিকেল)", "verdad": "সত্যি" }
       "Hay un comunicado del gobierno.":
-        bases: { "Hay": "থাকা (আছে)", "un": "একটা" }
+        bases: { "Hay": "থাকা (আছে)", "un": "একটা", "del": "-এর, -র" }
   "es-2087":
     examples:
       "Informo de la noticia.":
@@ -296,6 +298,6 @@ cards:
   "es-2091":
     examples:
       "Transmiten el partido en directo.":
-        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "en": "মধ্যে" }
+        bases: { "el": "(পুংলিঙ্গের আর্টিকেল)", "partido": "ম্যাচ", "en": "মধ্যে" }
       "Transmito el mensaje.":
         bases: { "el": "(পুংলিঙ্গের আর্টিকেল)" }

@@ -3,18 +3,55 @@ id: "es-hi-school-sentences"
 kind: "layer"
 core: "es-school-sentences"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "वाक्य: स्कूल"
+description: "स्कूल और पढ़ाई पर छह वाक्य, हर एक के साथ वे शब्द जिनसे अक्सर गड़बड़ होती है। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 cards:
   "es-1388":
+    notes: { "n1": "para मक़सद बताता है: para el examen, परीक्षा के लिए।" }
+    native: "मैं अंग्रेज़ी की परीक्षा के लिए पढ़ता हूँ।"
     bases: { "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)", "de": "का" }
+    confusables:
+      "aprobar": { "why": "aprobar यानी पास होना, जो हम चाहते हैं।" }
+      "suspender": { "why": "suspender यानी फ़ेल होना, उलटा नतीजा।" }
   "es-1389":
+    notes:
+      "n1": "profesora, profesor का स्त्रीलिंग रूप है: -a से पता चलता है कि टीचर महिला हैं।"
+    native: "टीचर बोर्ड पर लिखती हैं।"
     bases: { "La": "(स्त्रीलिंग का आर्टिकल)", "en": "में" }
+    confusables:
+      "ensenar": { "why": "enseñar यानी पढ़ाना, टीचर का काम।" }
+      "libro": { "why": "libro यानी 'किताब', 'बोर्ड' नहीं।" }
   "es-1390":
+    notes:
+      "n1": "recordar के बाद चीज़ सीधे आती है: recuerdo la respuesta, मुझे जवाब याद है।"
+    native: "मुझे सवाल का जवाब याद नहीं।"
     bases: { "la": "(स्त्रीलिंग का आर्टिकल)", "respuesta": "जवाब", "de": "का", "pregunta": "सवाल" }
+    confusables:
+      "olvidar": { "why": "olvidar यानी भूलना, मिलता-जुलता पर अलग।" }
+      "responder": { "why": "responder यानी जवाब देना, याद आने के बाद।" }
   "es-1391":
-    bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)" }
+    notes:
+      "n1": "jugar en यानी किसी जगह खेलना, जैसे en el patio; खेल के नाम के साथ jugar a आता है।"
+    native: "इंटरवल में हम मैदान में खेलते हैं।"
+    bases: { "En": "में", "el": "(पुल्लिंग का आर्टिकल)", "jugamos": "खेलना" }
+    confusables:
+      "aula": { "why": "aula यानी क्लासरूम, अंदर, खेल का मैदान नहीं।" }
+      "escuela": { "why": "escuela यानी पूरा स्कूल।" }
   "es-1392":
+    notes:
+      "n1": "tengo अनियमित tener का 'मैं' वाला रूप है: tengo una beca, मेरे पास स्कॉलरशिप है।"
+    native: "कोर्स के लिए मेरे पास स्कॉलरशिप है।"
     bases: { "una": "एक", "para": "के लिए", "el": "(पुल्लिंग का आर्टिकल)" }
+    confusables:
+      "examen": { "why": "examen यानी परीक्षा, जो सीखा उसकी जाँच।" }
+      "nota": { "why": "nota यानी नंबर, पैसे नहीं।" }
   "es-1393":
-    bases: { "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    notes:
+      "n1": "sacar una buena nota यानी अच्छे नंबर लाना; नंबर के लिए क्रिया sacar है।"
+    native: "उस विषय में मेरे अच्छे नंबर आते हैं।"
+    bases: { "Saco": "(नंबर) लाना; निकालना", "una": "एक", "en": "में", "la": "(स्त्रीलिंग का आर्टिकल)" }
+    confusables:
+      "clase": { "why": "clase यानी पढ़ने का घंटा, क्लास।" }
+      "examen": { "why": "examen यानी परीक्षा, वह विषय नहीं।" }

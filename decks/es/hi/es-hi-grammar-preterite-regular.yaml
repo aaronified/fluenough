@@ -3,14 +3,21 @@ id: "es-hi-grammar-preterite-regular"
 kind: "layer"
 core: "es-grammar-preterite-regular"
 native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "बीता काल (preterite): नियमित क्रियाएँ"
+description: "preterite बताता है कि कोई बात हुई और ख़त्म हो गई: ayer hablé con mi madre, कल मैंने माँ से बात की। -ar वाली क्रियाओं में -é, -aste, -ó, -amos, -asteis, -aron; -er और -ir वाली में -í, -iste, -ió, -imos, -isteis, -ieron। अभी तक स्पेनिश बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
 license: "CC-BY-SA-4.0"
 tags: ["unreviewed"]
 pattern:
+  name: "नियमित क्रियाओं का preterite"
   slot_name: "व्यक्ति"
   prompt: "{lemma} ({gloss}): {slot}"
   slots:
     "yo": "मैं"
+    "tú": "तुम"
+    "él/ella": "वह; आप"
     "nosotros": "हम"
+    "vosotros": "तुम लोग (स्पेन)"
+    "ellos": "वे"
   entries:
     "hablar": "बोलना"
     "trabajar": "काम करना"
@@ -20,3 +27,4 @@ pattern:
     "comer": "खाना खाना"
     "vivir": "रहना; जीना"
     "escribir": "लिखना"
+  notes: "मूल वही रहता है, सारा काम अंत करता है। -ar वाली क्रियाएँ: -é, -aste, -ó, -amos, -asteis, -aron। -er और -ir वाली: -í, -iste, -ió, -imos, -isteis, -ieron। llegar जैसी क्रियाओं में yo वाले रूप की वर्तनी बदलती है ताकि आवाज़ वही रहे: llegué; cocinar सीधी चलती है: cociné। यह रूप तय समय पर पूरे हो चुके काम के लिए है: ayer, anoche, el lunes।"
