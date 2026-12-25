@@ -178,8 +178,7 @@ SearchKind? searchKindOf(DeckEntry entry) {
 Set<SearchKind> searchKindsOf(AppState state, String language) =>
     state.derived(('searchKinds', language), () {
       return <SearchKind>{
-        for (final entry in state.courseDecksOf(language))
-          ?searchKindOf(entry),
+        for (final entry in state.courseDecksOf(language)) ?searchKindOf(entry),
       };
     });
 

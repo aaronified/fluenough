@@ -160,8 +160,7 @@ extension PlacementRunSetup on AppState {
       language: language,
       shown: script == null ? language : language.inScript(script),
       card: data.cardById,
-      native:
-          courseNativeInfo(code, native: native) ?? decks.first.deck.native,
+      native: courseNativeInfo(code, native: native) ?? decks.first.deck.native,
     );
   }
 

@@ -804,13 +804,12 @@ class SettingsNotifier extends ChangeNotifier {
     final next = Set<String>.unmodifiable(<String>{...offered, use});
     final now = _courseUses[language];
     if (now != null && now.use == use && setEquals(now.offered, next)) return;
-    _courseUses =
-        Map<String, ({String use, Set<String> offered})>.unmodifiable(
-          <String, ({String use, Set<String> offered})>{
-            ..._courseUses,
-            language: (use: use, offered: next),
-          },
-        );
+    _courseUses = Map<String, ({String use, Set<String> offered})>.unmodifiable(
+      <String, ({String use, Set<String> offered})>{
+        ..._courseUses,
+        language: (use: use, offered: next),
+      },
+    );
     notifyListeners();
   }
 

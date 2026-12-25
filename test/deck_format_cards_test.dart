@@ -443,10 +443,10 @@ pattern:
           'hi-en-grammar-sentences',
           'hi-en-market',
         };
-        final course = language.forCourse(
-          <String>['bn', 'en'],
-          exists: <String>{...bengali, ...english}.contains,
-        );
+        final course = language.forCourse(<String>[
+          'bn',
+          'en',
+        ], exists: <String>{...bengali, ...english}.contains);
         expect(course.native, 'bn');
         // Sound differences is in neither: it alone is coming.
         expect(course.plan.map((u) => u.isComing), [false, true, false, false]);

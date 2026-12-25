@@ -156,18 +156,17 @@ void main() {
     });
 
     test('the decks are taken from it, then from English', () {
-      expect(
-        explainingChain(course: 'te', use: 'bn', fallback: 'hi'),
-        <String>['bn', 'hi', 'en'],
-      );
-      expect(
-        explainingChain(course: 'te', use: 'en', fallback: 'en'),
-        <String>['en'],
-      );
-      expect(
-        explainingChain(course: 'en', use: 'hi', fallback: 'en'),
-        <String>['hi'],
-      );
+      expect(explainingChain(course: 'te', use: 'bn', fallback: 'hi'), <String>[
+        'bn',
+        'hi',
+        'en',
+      ]);
+      expect(explainingChain(course: 'te', use: 'en', fallback: 'en'), <String>[
+        'en',
+      ]);
+      expect(explainingChain(course: 'en', use: 'hi', fallback: 'en'), <String>[
+        'hi',
+      ]);
     });
   });
 }

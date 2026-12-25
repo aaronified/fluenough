@@ -69,10 +69,9 @@ void main() {
       expect(state.borrowedFrom(state.deckById('hi-bn-a')!), isNull);
       // A deck the course does not take is not marked.
       expect(state.borrowedFrom(state.deckById('hi-en-a')!), isNull);
-      expect(
-        <String>[for (final e in state.courseDecksOf('hi')) e.id],
-        unorderedEquals(<String>['hi-bn-a', 'hi-en-b', 'hi-en-c']),
-      );
+      expect(<String>[
+        for (final e in state.courseDecksOf('hi')) e.id,
+      ], unorderedEquals(<String>['hi-bn-a', 'hi-en-b', 'hi-en-c']));
     });
 
     test('only a unit no language has stays coming', () async {
