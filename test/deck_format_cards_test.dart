@@ -435,6 +435,27 @@ pattern:
         ], (_) => null);
         expect(placed.units.last, ['hi-bn-my-words']);
       });
+
+      test('a course of two languages takes each deck from the first that '
+          'has it, and only a unit neither has is coming', () {
+        const english = <String>{
+          'hi-en-first-words',
+          'hi-en-grammar-sentences',
+          'hi-en-market',
+        };
+        final course = language.forCourse(
+          <String>['bn', 'en'],
+          exists: <String>{...bengali, ...english}.contains,
+        );
+        expect(course.native, 'bn');
+        // Sound differences is in neither: it alone is coming.
+        expect(course.plan.map((u) => u.isComing), [false, true, false, false]);
+        expect(course.units, [
+          ['hi-bn-first-words', 'hi-en-grammar-sentences'],
+          ['hi-bn-market'],
+          <String>[],
+        ]);
+      });
     });
   });
 }

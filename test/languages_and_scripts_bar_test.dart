@@ -731,7 +731,7 @@ void main() {
 
   group('the language a course is taught from', () {
     test('the learner is asked once which language a course is taught from, '
-        'and a unit with no deck in it is Coming', () async {
+        'and a unit with no deck in it is taught in English', () async {
       final state = await learner(
         hindi(bengali: const <String>{'a', 'b', 'c'}),
       );
@@ -750,9 +750,13 @@ void main() {
         state.chooseNative('hi', 'bn');
         expect(unitIds(state), <List<String>>[
           <String>['hi-bn-a'],
+          <String>['hi-en-b'],
+          <String>['hi-en-c'],
         ]);
-        final path = state.pathOf(state.deckById('hi-bn-a')!)!;
-        expect(path.plan.map((u) => u.isComing), <bool>[false, true, true]);
+        final path = state.coursePathOf('hi')!;
+        expect(path.plan.map((u) => u.isComing), <bool>[false, false, false]);
+        expect(state.borrowedFrom(state.deckById('hi-en-b')!)?.code, 'en');
+        expect(state.borrowedFrom(state.deckById('hi-bn-a')!), isNull);
       }
     });
 
@@ -826,7 +830,10 @@ void main() {
         expect(state.settings.courseNative('hi'), 'bn');
         expect(state.settings.nativesOffered('hi'), <String>{'bn', 'en'});
         expect(state.needsNativeChoice('hi'), isFalse);
-        expect(state.courseUnits('hi').single.single.id, 'hi-bn-a');
+        expect(
+          <String>[for (final u in state.courseUnits('hi')) u.single.id],
+          <String>['hi-bn-a', 'hi-en-b', 'hi-en-c'],
+        );
 
         {
           usePhone(tester);
