@@ -1,0 +1,88 @@
+"schema": 1
+"id": "ine-grammar-thematic-present"
+"part": "core"
+"kind": "rules"
+"language":
+  "code": "ine"
+  "iso639_3": "ine"
+  "name": "Proto-Indo-European"
+  "script": "latin"
+  "icon": "*"
+"license": "CC-BY-SA-4.0"
+"source": "en.wiktionary.org Proto-Indo-European reconstruction entries, their inflection tables (CC BY-SA 4.0), kaikki.org dump fetched 2026-12-25"
+"tags":
+- "grammar"
+- "unreviewed"
+"table":
+  "applies_to":
+    "pos":
+    - "verb"
+    "tags":
+    - "ine-thematic-verb"
+  "slots":
+  - "1sg"
+  - "2sg"
+  - "3sg"
+  - "1pl"
+  - "2pl"
+  - "3pl"
+  "rows":
+  - "word": "ine-0145"
+    "forms":
+      "1sg": "bʰéroh₂"
+      "2sg": "bʰéresi"
+      "3sg": "bʰéreti"
+      "1pl": "bʰéromos"
+      "2pl": "bʰérete"
+      "3pl": "bʰéronti"
+  - "word": "ine-0169"
+    "forms":
+      "1sg": "h₂éǵoh₂"
+      "2sg": "h₂éǵesi"
+      "3sg": "h₂éǵeti"
+      "1pl": "h₂éǵomos"
+      "2pl": "h₂éǵete"
+      "3pl": "h₂éǵonti"
+  - "word": "ine-0171"
+    "forms":
+      "1sg": "wéǵʰoh₂"
+      "2sg": "wéǵʰesi"
+      "3sg": "wéǵʰeti"
+      "1pl": "wéǵʰomos"
+      "2pl": "wéǵʰete"
+      "3pl": "wéǵʰonti"
+  - "word": "ine-0163"
+    "forms":
+      "1sg": "pékʷoh₂"
+      "2sg": "pékʷesi"
+      "3sg": "pékʷeti"
+      "1pl": "pékʷomos"
+      "2pl": "pékʷete"
+      "3pl": "pékʷonti"
+  - "word": "ine-0170"
+    "forms":
+      "1sg": "wédʰoh₂"
+      "2sg": "wédʰesi"
+      "3sg": "wédʰeti"
+      "1pl": "wédʰomos"
+      "2pl": "wédʰete"
+      "3pl": "wédʰonti"
+  - "word": "ine-0166"
+    "forms":
+      "1sg": "sérpoh₂"
+      "2sg": "sérpesi"
+      "3sg": "sérpeti"
+      "1pl": "sérpomos"
+      "2pl": "sérpete"
+      "3pl": "sérponti"
+"rules":
+- "id": "ine-rule-thematic-present-singular"
+  "slots":
+  - "1sg"
+  - "2sg"
+  - "3sg"
+- "id": "ine-rule-thematic-present-plural"
+  "slots":
+  - "1pl"
+  - "2pl"
+  - "3pl"

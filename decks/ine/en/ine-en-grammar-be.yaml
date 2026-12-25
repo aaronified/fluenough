@@ -1,0 +1,30 @@
+"schema": 1
+"id": "ine-en-grammar-be"
+"kind": "layer"
+"core": "ine-grammar-be"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Athematic present: to be, to eat, to go"
+"description": "The present of athematic verbs with the primary endings. The forms are copied from Wiktionary's reconstructed inflection tables; every one is a hypothesis. Not yet checked by a specialist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+- "grammar"
+- "unreviewed"
+"table":
+  "slot_name": "person"
+  "slots":
+    "1sg": "I"
+    "2sg": "you (one)"
+    "3sg": "he, she or it"
+    "1pl": "we"
+    "2pl": "you (several)"
+    "3pl": "they"
+"rules":
+  "ine-rule-athematic-singular":
+    "name": "Athematic present, singular"
+    "explanation": "Athematic verbs add the ending straight to the root, with no thematic vowel. The present \"primary\" endings in the singular are -mi, -si, -ti. The root has its full vowel in the singular: *h₁és-."
+  "ine-rule-athematic-plural":
+    "name": "Athematic present, plural"
+    "explanation": "In the plural the root loses its vowel (zero grade), so \"they are\" is *h₁sénti beside singular *h₁ésti."

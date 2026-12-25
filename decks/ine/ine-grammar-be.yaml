@@ -1,0 +1,64 @@
+"schema": 1
+"id": "ine-grammar-be"
+"part": "core"
+"kind": "rules"
+"language":
+  "code": "ine"
+  "iso639_3": "ine"
+  "name": "Proto-Indo-European"
+  "script": "latin"
+  "icon": "*"
+"license": "CC-BY-SA-4.0"
+"source": "en.wiktionary.org Proto-Indo-European reconstruction entries, their inflection tables (CC BY-SA 4.0), kaikki.org dump fetched 2026-12-25"
+"tags":
+- "grammar"
+- "unreviewed"
+"table":
+  "applies_to":
+    "pos":
+    - "verb"
+    "tags":
+    - "ine-athematic"
+  "slots":
+  - "1sg"
+  - "2sg"
+  - "3sg"
+  - "1pl"
+  - "2pl"
+  - "3pl"
+  "rows":
+  - "word": "ine-0134"
+    "forms":
+      "1sg": "h₁ésmi"
+      "2sg": "h₁ési"
+      "3sg": "h₁ésti"
+      "1pl": "h₁smós"
+      "2pl": "h₁sté"
+      "3pl": "h₁sénti"
+  - "word": "ine-0135"
+    "forms":
+      "1sg": "h₁édmi"
+      "2sg": "h₁édsi"
+      "3sg": "h₁édti"
+      "1pl": "h₁dmós"
+      "2pl": "h₁dté"
+      "3pl": "h₁dénti"
+  - "word": "ine-0137"
+    "forms":
+      "1sg": "h₁éymi"
+      "2sg": "h₁éysi"
+      "3sg": "h₁éyti"
+      "1pl": "h₁imós"
+      "2pl": "h₁ité"
+      "3pl": "h₁yénti"
+"rules":
+- "id": "ine-rule-athematic-singular"
+  "slots":
+  - "1sg"
+  - "2sg"
+  - "3sg"
+- "id": "ine-rule-athematic-plural"
+  "slots":
+  - "1pl"
+  - "2pl"
+  - "3pl"
