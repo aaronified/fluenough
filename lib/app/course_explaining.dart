@@ -39,7 +39,8 @@ extension CourseExplaining on AppState {
   /// The languages [language]'s decks on the phone are explained in, in the
   /// order the decks first name them.
   List<String> nativesOnPhone(String language) => <String>[
-    for (final course in summaryOf(language)?.courses ?? const <SummaryCourse>[])
+    for (final course
+        in summaryOf(language)?.courses ?? const <SummaryCourse>[])
       course.native,
   ];
 
@@ -49,7 +50,8 @@ extension CourseExplaining on AppState {
   /// the learner added. Without an index, those of the phone.
   List<NativeOption> madeIn(String language) {
     final onPhone = <String, NativeOption>{
-      for (final course in summaryOf(language)?.courses ?? const <SummaryCourse>[])
+      for (final course
+          in summaryOf(language)?.courses ?? const <SummaryCourse>[])
         course.native: (
           native: course.nativeLanguage,
           covered: course.hasPath ? course.coveredUnits : null,
@@ -153,11 +155,7 @@ extension CourseExplaining on AppState {
   /// until that has run.
   void settleCourses() {
     if (settings.languageModel.isEmpty) return;
-    final learning = learningCodes;
-    final codes = learning.isNotEmpty
-        ? learning
-        : <String>{for (final l in languages) l.code};
-    for (final code in codes) {
+    for (final code in learningCodes) {
       if (settings.courseUse(code) != null) continue;
       try {
         final offered = <String>[for (final o in madeIn(code)) o.native.code];

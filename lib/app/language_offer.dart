@@ -189,12 +189,12 @@ extension LanguageOffer on AppState {
       return null;
     }
     final native = courseNative(language);
+    final chain = native == null
+        ? const <String>[]
+        : courseChain(language, native);
     final letters = <ScriptLetter>[];
     // The first of the course's languages that has script decks.
-    for (final code
-        in native == null
-            ? const <String>[]
-            : courseChain(language, native)) {
+    for (final code in chain) {
       for (final course in summary.courses) {
         if (course.native != code) continue;
         for (final letter in course.scriptLetters.take(3)) {
