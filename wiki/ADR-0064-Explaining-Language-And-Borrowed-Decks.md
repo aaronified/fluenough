@@ -25,6 +25,8 @@ A course can be taught from several languages (ADR-0036), and few of them cover 
 
 - Courses taught from Hindi or Bengali show the whole path as far as any of the learner's languages or English has it, and their B1 bars count the borrowed units' words.
 - A downloaded course is a little larger until slice 2.
+- Find my level asks a borrowed deck too, but takes the meanings of one question from decks of one language.
+- Choosing a language whose files are not on the phone downloads them; the course is shown as before until they are in.
 - "Learn X from" stays until slices 3 and 4; choosing there sets the learner's own choice and what the course is shown in.
 
 ## Alternatives considered

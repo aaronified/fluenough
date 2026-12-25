@@ -25,7 +25,7 @@ class B1Unit {
   });
 
   /// [unit] of the index, for a course taught from [native]. A unit with no
-  /// deck in it counts what the first of [others] that has one has, as the
+  /// words in it counts what the first of [others] that has some has, as the
   /// course teaches that language's deck (ADR-0064).
   factory B1Unit.fromIndex(
     IndexUnit unit,
@@ -38,9 +38,7 @@ class B1Unit {
     grammar: unit.grammar,
     has: unit.planned
         ? null
-        : <int?>[
-            for (final code in <String>[native, ...others]) unit.has[code],
-          ].nonNulls.firstOrNull,
+        : _taughtCount(unit.has[native], others.map((c) => unit.has[c])),
   );
 
   /// Planned, and not written yet.
@@ -65,7 +63,18 @@ class B1Unit {
   bool get written => !planned && has != null;
 }
 
-/// [units] with each one that has no deck counting what the first of [others]
+/// The words a course counts in a unit that has [own] in its own language and
+/// [others] in those it borrows from, best first. It borrows where it has no
+/// count of its own, or a count of zero: a language with the unit's sentences
+/// and not its words, which the course then takes from another. Null when no
+/// language has a deck in the unit.
+int? _taughtCount(int? own, Iterable<int?> others) {
+  if (own != null && own > 0) return own;
+  final theirs = others.nonNulls;
+  return theirs.where((n) => n > 0).firstOrNull ?? own ?? theirs.firstOrNull;
+}
+
+/// [units] with each one that has no words counting what the first of [others]
 /// has there, as the course teaches that deck ([B1Unit.fromIndex]). Every
 /// list is one path's, in the same order; a list of another length is left
 /// out.
@@ -76,16 +85,14 @@ List<B1Unit> filledUnits(List<B1Unit> units, List<List<B1Unit>> others) {
   ];
   return <B1Unit>[
     for (final (i, unit) in units.indexed)
-      if (unit.written || unit.planned)
+      if (unit.planned || (unit.has ?? 0) > 0)
         unit
       else
         B1Unit(
           words: unit.words,
           milestone: unit.milestone,
           grammar: unit.grammar,
-          has: <int?>[
-            for (final list in same) list[i].has,
-          ].nonNulls.firstOrNull,
+          has: _taughtCount(unit.has, same.map((list) => list[i].has)),
         ),
   ];
 }

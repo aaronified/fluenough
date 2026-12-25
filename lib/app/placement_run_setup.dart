@@ -136,6 +136,7 @@ extension PlacementRunSetup on AppState {
                         ?placementCardIn(card, script),
                     ],
               grammarFamilies: families[entry.id] ?? const <String>[],
+              native: entry.deck.native.code,
             ),
         ],
         scripts: <PlacementScriptData>[

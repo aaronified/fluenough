@@ -9,6 +9,8 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/language_migration.dart';
 import 'package:fluenough/app/settings.dart';
+import 'package:fluenough/core/decks/deck_index.dart';
+import 'package:fluenough/core/decks/language_catalog.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'support/hindi_courses.dart';
@@ -118,6 +120,21 @@ units:
       expect(state.courseNative('hi'), 'en');
       expect(_units(state), hasLength(3));
     });
+  });
+
+  test('a unit with only its sentences in the course\'s language counts the '
+      'borrowed words', () {
+    const borrowed = <B1Unit>[B1Unit(words: 10, has: 8)];
+    final filled = filledUnits(
+      const <B1Unit>[B1Unit(words: 10, has: 0)],
+      <List<B1Unit>>[borrowed],
+    );
+    expect(filled.single.has, 8);
+    const unit = IndexUnit(has: <String, int>{'bn': 0, 'en': 8});
+    expect(
+      B1Unit.fromIndex(unit, 'bn', others: const <String>['bn', 'en']).has,
+      8,
+    );
   });
 
   group('moving a learner from before', () {

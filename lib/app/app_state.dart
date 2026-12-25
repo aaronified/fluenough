@@ -4179,6 +4179,7 @@ class AppState extends ChangeNotifier {
 
   /// Records that the learner chose [native] to explain [language]'s course,
   /// among the options offered now: their own choice, and what it is shown in.
+  /// A course on the phone without that language's files fetches them.
   void chooseNative(String language, String native) {
     final offered = <String>[
       for (final option in nativeOptions(language)) option.native.code,
@@ -4186,6 +4187,22 @@ class AppState extends ChangeNotifier {
     settings
       ..setCourseNative(language, native, offered: offered)
       ..setCourseUse(language, native, offered: offered);
+    _fetchNative(language, native);
+  }
+
+  /// Downloads what [language]'s course lacks once the learner chose [native]
+  /// for it and no deck of it is on the phone; the course is shown in it when
+  /// they arrive. A course not downloaded yet is left to its own download,
+  /// and a paused one stays paused.
+  void _fetchNative(String language, String native) {
+    final downloads = deckDownloads;
+    if (downloads == null ||
+        !downloads.hasDecks(language) ||
+        downloads.isPaused(language) ||
+        nativesOnPhone(language).contains(native)) {
+      return;
+    }
+    unawaited(downloads.downloadRest(language, settings.spokenLanguages));
   }
 
   /// The units of [language]'s course, in teaching order: the course
