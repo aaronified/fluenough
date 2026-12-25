@@ -1,0 +1,93 @@
+"schema": 1
+"id": "pli-grammar-be-verb"
+"part": "core"
+"kind": "rules"
+"language":
+  "code": "pli"
+  "iso639_3": "pli"
+  "name": "Pali"
+  "script": "devanagari"
+  "icon": "प"
+"license": "CC-BY-SA-4.0"
+"source": "en.wiktionary.org Pali entries, their inflection tables in Devanagari (CC BY-SA 4.0), kaikki.org dump fetched 2026-12-25"
+"tags":
+- "grammar"
+- "unreviewed"
+"table":
+  "applies_to":
+    "pos":
+    - "verb"
+    "tags":
+    - "pli-be"
+  "slots":
+  - "1sg"
+  - "2sg"
+  - "3sg"
+  - "1pl"
+  - "2pl"
+  - "3pl"
+  "rows":
+  - "word": "pli-0090"
+    "forms":
+      "1sg":
+      - "अस्मि"
+      - "अम्हि"
+      "2sg": "असि"
+      "3sg": "अत्थि"
+      "1pl":
+      - "अस्म"
+      - "अम्ह"
+      "2pl": "अत्थ"
+      "3pl": "सन्ति"
+    "readings":
+      "1sg":
+      - "asmi"
+      - "amhi"
+      "2sg": "asi"
+      "3sg": "atthi"
+      "1pl":
+      - "asma"
+      - "amha"
+      "2pl": "attha"
+      "3pl": "santi"
+  - "word": "pli-0089"
+    "forms":
+      "1sg": "होमि"
+      "2sg": "होसि"
+      "3sg": "होति"
+      "1pl": "होम"
+      "2pl": "होथ"
+      "3pl": "होन्ति"
+    "readings":
+      "1sg": "homi"
+      "2sg": "hosi"
+      "3sg": "hoti"
+      "1pl": "homa"
+      "2pl": "hotha"
+      "3pl": "honti"
+  - "word": "pli-0091"
+    "forms":
+      "1sg": "भवामि"
+      "2sg": "भवसि"
+      "3sg": "भवति"
+      "1pl": "भवाम"
+      "2pl": "भवथ"
+      "3pl": "भवन्ति"
+    "readings":
+      "1sg": "bhavāmi"
+      "2sg": "bhavasi"
+      "3sg": "bhavati"
+      "1pl": "bhavāma"
+      "2pl": "bhavatha"
+      "3pl": "bhavanti"
+"rules":
+- "id": "pli-rule-be-singular"
+  "slots":
+  - "1sg"
+  - "2sg"
+  - "3sg"
+- "id": "pli-rule-be-plural"
+  "slots":
+  - "1pl"
+  - "2pl"
+  - "3pl"
