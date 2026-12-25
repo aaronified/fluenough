@@ -175,11 +175,6 @@ abstract final class AppTheme {
             EdgeInsetsDirectional.symmetric(horizontal: 20),
           ),
           shape: const WidgetStatePropertyAll(stadium),
-          foregroundColor: WidgetStateProperty.resolveWith(
-            (states) => states.contains(WidgetState.disabled)
-                ? scheme.onSurface.withValues(alpha: 0.38)
-                : scheme.onSurface,
-          ),
           side: WidgetStateProperty.resolveWith(
             (states) => BorderSide(
               color: states.contains(WidgetState.disabled)
@@ -260,12 +255,15 @@ abstract final class AppTheme {
         elevation: 0,
         color: scheme.surfaceContainerLow,
         margin: EdgeInsets.zero,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppRadii.card),
-        ),
+        shape: AppCards.shape(scheme),
       ),
-      bottomSheetTheme: const BottomSheetThemeData(
-        shape: RoundedRectangleBorder(
+      bottomSheetTheme: BottomSheetThemeData(
+        // The page's colour, and in pure black a card's, so that the sheet
+        // still stands out from the black under it.
+        backgroundColor: scheme.surface == Colors.black
+            ? scheme.surfaceContainerLow
+            : scheme.surface,
+        shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(
             top: Radius.circular(AppRadii.sheet),
           ),
@@ -466,6 +464,32 @@ abstract final class AppRadii {
   /// A text field's outline, in the field radius.
   static const OutlineInputBorder fieldBorder = OutlineInputBorder(
     borderRadius: fieldRadius,
+  );
+}
+
+/// The design's card: `surfaceContainerLow` in a 1 px `outlineVariant`
+/// outline, at the card radius (wiki/Design-Language.md). The theme's [Card]
+/// is this; these two are for the cards a screen draws by hand.
+abstract final class AppCards {
+  /// For a `Container` or a `DecoratedBox`. [color] is the card's fill,
+  /// where it is not the plain one.
+  static BoxDecoration decoration(
+    ColorScheme scheme, {
+    Color? color,
+    double radius = AppRadii.card,
+  }) => BoxDecoration(
+    color: color ?? scheme.surfaceContainerLow,
+    borderRadius: BorderRadius.circular(radius),
+    border: Border.all(color: scheme.outlineVariant),
+  );
+
+  /// For a `Material`, which takes it in place of `borderRadius`.
+  static RoundedRectangleBorder shape(
+    ColorScheme scheme, {
+    double radius = AppRadii.card,
+  }) => RoundedRectangleBorder(
+    borderRadius: BorderRadius.circular(radius),
+    side: BorderSide(color: scheme.outlineVariant),
   );
 }
 

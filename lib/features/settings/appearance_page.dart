@@ -355,21 +355,22 @@ class AppearancePage extends StatelessWidget {
   }
 }
 
-/// A block on its own with the design's 24 px corners.
+/// A block on its own, drawn as a card.
 class _Block extends StatelessWidget {
   const _Block({required this.child});
 
   final Widget child;
 
   @override
-  Widget build(BuildContext context) => Material(
-    color: Theme.of(context).colorScheme.surfaceContainerLow,
-    clipBehavior: Clip.antiAlias,
-    shape: RoundedRectangleBorder(
-      borderRadius: BorderRadius.circular(AppRadii.card),
-    ),
-    child: child,
-  );
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Material(
+      color: scheme.surfaceContainerLow,
+      clipBehavior: Clip.antiAlias,
+      shape: AppCards.shape(scheme),
+      child: child,
+    );
+  }
 }
 
 /// A card and three rating buttons, drawn in the chosen theme, colour,
@@ -438,18 +439,19 @@ class _Preview extends StatelessWidget {
         data: theme,
         child: Container(
           padding: const EdgeInsetsDirectional.all(20),
-          decoration: BoxDecoration(
+          decoration: AppCards.decoration(
+            scheme,
             color: scheme.surfaceContainerHigh,
-            borderRadius: BorderRadius.circular(AppRadii.hero),
+            radius: AppRadii.hero,
           ),
           child: Row(
             children: <Widget>[
               Expanded(
                 child: Container(
                   padding: const EdgeInsetsDirectional.all(16),
-                  decoration: BoxDecoration(
+                  decoration: AppCards.decoration(
+                    scheme,
                     color: scheme.surface,
-                    borderRadius: BorderRadius.circular(AppRadii.card),
                   ),
                   child: Column(
                     mainAxisSize: MainAxisSize.min,

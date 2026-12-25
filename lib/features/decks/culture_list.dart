@@ -11,7 +11,6 @@ import '../../core/models/recommendation.dart';
 import '../../core/search/query.dart' show CultureFilter;
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
-import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../culture/culture_parts.dart' show cultureLanguage;
 import '../culture/culture_works.dart';
@@ -109,8 +108,6 @@ class CultureRows extends StatelessWidget {
                       section.count,
                     )
                   : null,
-              outerRadius: AppRadii.card,
-              gap: 4,
               children: <Widget>[
                 for (final entry in section.decks) _DeckRow(entry: entry),
                 for (final work in section.works)

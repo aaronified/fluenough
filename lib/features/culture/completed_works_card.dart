@@ -57,10 +57,7 @@ class CompletedWorksCard extends StatelessWidget {
       padding: const EdgeInsetsDirectional.only(top: 16),
       child: Container(
         padding: const EdgeInsetsDirectional.fromSTEB(20, 16, 12, 8),
-        decoration: BoxDecoration(
-          color: scheme.surfaceContainerLow,
-          borderRadius: BorderRadius.circular(AppRadii.group),
-        ),
+        decoration: AppCards.decoration(scheme),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: <Widget>[

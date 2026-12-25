@@ -117,10 +117,7 @@ class _ChartCard extends StatelessWidget {
 
     return Container(
       padding: const EdgeInsetsDirectional.all(18),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.group),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[

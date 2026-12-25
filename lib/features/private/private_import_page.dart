@@ -429,9 +429,9 @@ class _Counts extends StatelessWidget {
     Widget tile(int n, String label) => Expanded(
       child: Container(
         padding: const EdgeInsetsDirectional.symmetric(vertical: 8),
-        decoration: BoxDecoration(
-          color: theme.colorScheme.surfaceContainerLow,
-          borderRadius: BorderRadius.circular(AppRadii.field),
+        decoration: AppCards.decoration(
+          theme.colorScheme,
+          radius: AppRadii.field,
         ),
         child: Column(
           children: <Widget>[

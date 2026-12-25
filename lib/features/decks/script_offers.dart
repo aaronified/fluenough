@@ -118,7 +118,7 @@ class _ScriptOffersState extends State<ScriptOffers> {
           padding: const EdgeInsetsDirectional.only(bottom: 12),
           child: Material(
             color: scheme.surfaceContainerLow,
-            borderRadius: BorderRadius.circular(AppRadii.card),
+            shape: AppCards.shape(scheme),
             clipBehavior: Clip.antiAlias,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,

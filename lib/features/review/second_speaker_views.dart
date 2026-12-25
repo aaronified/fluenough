@@ -247,13 +247,16 @@ class _Box extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final card = AppCards.decoration(
+      scheme,
+      color: scheme.surfaceContainerHigh,
+      radius: AppRadii.chip,
+    );
     return Container(
       padding: const EdgeInsets.all(10),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerHigh,
-        borderRadius: BorderRadius.circular(AppRadii.chip),
-        border: emphasised ? Border.all(color: scheme.primary, width: 2) : null,
-      ),
+      decoration: emphasised
+          ? card.copyWith(border: Border.all(color: scheme.primary, width: 2))
+          : card,
       child: Semantics(
         container: true,
         label: '$label: $text',

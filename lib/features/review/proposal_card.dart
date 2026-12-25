@@ -132,10 +132,7 @@ class ProposalCard extends StatelessWidget {
 
     return Container(
       padding: const EdgeInsetsDirectional.all(14),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.field),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         spacing: 6,

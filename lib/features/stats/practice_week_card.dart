@@ -105,10 +105,7 @@ class PracticeWeekCard extends StatelessWidget {
         horizontal: 8,
         vertical: 12,
       ),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.group),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: Semantics(
         container: true,
         label: l10n.progressWeekLabel(minutes),

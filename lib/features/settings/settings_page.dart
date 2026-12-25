@@ -14,6 +14,7 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/app_language_picker.dart';
 import '../../ui/widgets/fluenough_mark.dart';
 import '../../ui/widgets/grouped_list.dart';
+import '../../ui/widgets/header_card.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/profile_avatar.dart';
@@ -295,19 +296,6 @@ class _ProfileCard extends StatelessWidget {
         ? null
         : l10n.settingsLearningLanguages(learning);
 
-    final text = Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: <Widget>[
-        Text(name, style: theme.textTheme.sectionTitle),
-        if (learningLine != null)
-          Text(
-            learningLine,
-            style: theme.textTheme.bodyMedium!.copyWith(
-              color: scheme.onSurfaceVariant,
-            ),
-          ),
-      ],
-    );
     final switchTo = FilledButton.tonalIcon(
       // Off, the grey button alone says so, with a label that can be read:
       // dimmed as well, it could not be on a dark card (#2469).
@@ -343,36 +331,34 @@ class _ProfileCard extends StatelessWidget {
       ),
       onTap: open,
       child: Material(
-        color: scheme.surfaceContainerHigh,
-        borderRadius: BorderRadius.circular(AppRadii.group),
+        color: scheme.surfaceContainerLow,
+        shape: AppCards.shape(scheme),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: open,
           // The card's own node, above, carries the name and the tap.
           excludeFromSemantics: true,
-          child: Padding(
-            // 20 at the sides, like the rows below, so the avatar and the
-            // chevron line up with their icons.
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: 20,
-              vertical: 16,
-            ),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: <Widget>[
-                ExcludeSemantics(
-                  child: Row(
-                    children: <Widget>[
-                      ProfileAvatar(profile: profile, size: 56),
-                      const SizedBox(width: 14),
-                      Expanded(child: text),
-                      const SizedBox(width: 8),
-                      const Icon(Icons.chevron_right),
-                    ],
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              ExcludeSemantics(
+                child: HeaderBand(
+                  badge: ProfileAvatar(
+                    profile: profile,
+                    size: CardBadge.size,
+                    filled: true,
                   ),
+                  title: Text(name),
+                  subtitle: learningLine == null ? null : Text(learningLine),
+                  trailing: const Icon(Icons.chevron_right),
                 ),
-                const SizedBox(height: 12),
-                Wrap(
+              ),
+              Padding(
+                padding: const EdgeInsetsDirectional.symmetric(
+                  horizontal: 14,
+                  vertical: 12,
+                ),
+                child: Wrap(
                   alignment: WrapAlignment.start,
                   crossAxisAlignment: WrapCrossAlignment.center,
                   spacing: 12,
@@ -383,8 +369,8 @@ class _ProfileCard extends StatelessWidget {
                       const ExcludeSemantics(child: IncomingBadge()),
                   ],
                 ),
-              ],
-            ),
+              ),
+            ],
           ),
         ),
       ),

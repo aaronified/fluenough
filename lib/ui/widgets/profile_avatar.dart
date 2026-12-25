@@ -16,6 +16,7 @@ class ProfileAvatar extends StatelessWidget {
     super.key,
     required Profile this.profile,
     this.size = 48,
+    this.filled = false,
   }) : _shape = null,
        _tone = null;
 
@@ -25,11 +26,16 @@ class ProfileAvatar extends StatelessWidget {
     required AvatarShape this._shape,
     required AvatarTone this._tone,
     this.size = 72,
-  }) : profile = null;
+  }) : profile = null,
+       filled = false;
 
   /// Null for [ProfileAvatar.shapeOnly].
   final Profile? profile;
   final double size;
+
+  /// The tone's strong colour, for a header band, which the pale one would
+  /// sink into.
+  final bool filled;
   final AvatarShape? _shape;
   final AvatarTone? _tone;
 
@@ -46,18 +52,18 @@ class ProfileAvatar extends StatelessWidget {
     final p = profile;
     final tone = p?.tone ?? _tone ?? AvatarTone.primary;
     final (Color bg, Color fg) = switch (tone) {
-      AvatarTone.primary => (
-        scheme.primaryContainer,
-        scheme.onPrimaryContainer,
-      ),
-      AvatarTone.secondary => (
-        scheme.secondaryContainer,
-        scheme.onSecondaryContainer,
-      ),
-      AvatarTone.tertiary => (
-        scheme.tertiaryContainer,
-        scheme.onTertiaryContainer,
-      ),
+      AvatarTone.primary =>
+        filled
+            ? (scheme.primary, scheme.onPrimary)
+            : (scheme.primaryContainer, scheme.onPrimaryContainer),
+      AvatarTone.secondary =>
+        filled
+            ? (scheme.secondary, scheme.onSecondary)
+            : (scheme.secondaryContainer, scheme.onSecondaryContainer),
+      AvatarTone.tertiary =>
+        filled
+            ? (scheme.tertiary, scheme.onTertiary)
+            : (scheme.tertiaryContainer, scheme.onTertiaryContainer),
     };
     final shape = shapeFor(p?.shape ?? _shape ?? AvatarShape.cookie);
     final name = p?.name?.trim();

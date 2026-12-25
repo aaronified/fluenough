@@ -315,10 +315,7 @@ class _Unlocked extends StatelessWidget {
     final scheme = theme.colorScheme;
     return Container(
       padding: const EdgeInsetsDirectional.fromSTEB(16, 14, 16, 14),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.card),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         spacing: 4,

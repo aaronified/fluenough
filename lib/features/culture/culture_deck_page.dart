@@ -110,8 +110,6 @@ class CultureDeckPage extends StatelessWidget {
                 ),
                 const SizedBox(height: 8),
                 GroupedList(
-                  outerRadius: AppRadii.card,
-                  gap: 4,
                   children: <Widget>[
                     for (final item in items)
                       _ItemRow(item: item, language: language),
@@ -121,8 +119,6 @@ class CultureDeckPage extends StatelessWidget {
                   const SizedBox(height: 20),
                   GroupedList(
                     header: l10n.culturePeople,
-                    outerRadius: AppRadii.card,
-                    gap: 4,
                     children: <Widget>[
                       for (final person in people)
                         CreatorRow(language: language, creator: person),
@@ -131,8 +127,6 @@ class CultureDeckPage extends StatelessWidget {
                 ],
                 const SizedBox(height: 20),
                 GroupedList(
-                  outerRadius: AppRadii.card,
-                  gap: 4,
                   children: <Widget>[
                     GroupedTile(
                       leading: const Icon(Icons.timeline),

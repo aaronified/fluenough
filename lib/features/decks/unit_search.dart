@@ -1016,11 +1016,11 @@ class SearchResultsSliver extends StatelessWidget {
         ),
       );
     }
-    const outer = Radius.circular(AppRadii.card);
-    const inner = Radius.circular(AppRadii.control);
+    // The corners of a group of rows, as `GroupedList` draws one.
+    const outer = Radius.circular(AppRadii.group);
     BorderRadius radius(int i) => BorderRadius.vertical(
-      top: i == 0 ? outer : inner,
-      bottom: i == hits.length - 1 ? outer : inner,
+      top: i == 0 ? outer : Radius.zero,
+      bottom: i == hits.length - 1 ? outer : Radius.zero,
     );
     return SliverMainAxisGroup(
       slivers: <Widget>[
@@ -1078,7 +1078,7 @@ class SearchResultsSliver extends StatelessWidget {
                   )
                 : _HitTile(hit: hit, state: state, onKind: onKind);
             return Padding(
-              padding: EdgeInsetsDirectional.only(top: i == 0 ? 0 : 4),
+              padding: EdgeInsetsDirectional.only(top: i == 0 ? 0 : 2),
               child: Material(
                 color: scheme.surfaceContainerLow,
                 clipBehavior: Clip.antiAlias,
@@ -1095,8 +1095,6 @@ class SearchResultsSliver extends StatelessWidget {
                 top: hits.isNotEmpty ? 16 : 0,
               ),
               child: GroupedList(
-                outerRadius: AppRadii.card,
-                gap: 4,
                 children: <Widget>[
                   for (final file in outcome.broken)
                     BrokenDeckTile(broken: file),
