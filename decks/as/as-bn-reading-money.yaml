@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-money"
+name: "পড়া: টাকাপয়সা: ব্যাঙ্ক, বিল, দাম আর পেমেন্ট"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-at-the-bank"
+    title: "ব্যাঙ্কের কাউন্টারে অ্যাকাউন্ট খোলা"
+    theme: "money"
+    sentences:
+      - text: "মই এটা একাউন্ট খুলিব খুজিছোঁ।"
+        reading: "moi etā ekāunt khulibô khuzisum̐."
+      - text: "প্ৰথমে টকা জমা কৰিম।"
+        reading: "prôthôme tôkā zômā korim."
+      - text: "সুদ কিমান?"
+        reading: "xud kimān?"
+      - text: "ৰসিদ দিয়ক।"
+        reading: "roxid diyôk."
+    questions:
+      - id: "as-3984"
+        prompt: { en: "The speaker wants to open an account.", bn: "বক্তা একটা অ্যাকাউন্ট খুলতে চান।" }
+        answer: true
+      - id: "as-3985"
+        prompt: { en: "What will the speaker do first?", bn: "বক্তা প্রথমে কী করবেন?" }
+        options:
+          - { en: "Withdraw money", bn: "টাকা তুলবেন" }
+          - { en: "Deposit money", bn: "টাকা জমা দেবেন" }
+          - { en: "Burn money", bn: "টাকা পোড়াবেন" }
+        answer: 2
+      - id: "as-3986"
+        prompt: { en: "What does the speaker ask for at the end?", bn: "শেষে বক্তা কী চান?" }
+        options:
+          - { en: "A receipt", bn: "রসিদ" }
+          - { en: "A map", bn: "মানচিত্র" }
+          - { en: "A ticket", bn: "টিকিট" }
+        answer: 1
+  - id: "as-bill-and-receipt"
+    title: "বিল আর রসিদ"
+    theme: "money"
+    sentences:
+      - text: "মোট বিল: পাঁচশ টকা।"
+        reading: "mut bil: pām̐sôx tôkā."
+      - text: "মাচুল দহ টকা।"
+        reading: "māsul dôh tôkā."
+      - text: "আপুনি নগদ দিছে।"
+        reading: "āpuni nôgôd dise."
+      - text: "ৰসিদ আপোনাৰ।"
+        reading: "roxid āpunār."
+    questions:
+      - id: "as-3987"
+        prompt: { en: "The total bill is five hundred rupees.", bn: "মোট বিল পাঁচশো টাকা।" }
+        answer: true
+      - id: "as-3988"
+        prompt: { en: "How much is the charge?", bn: "চার্জ কত?" }
+        options:
+          - { en: "Ten rupees", bn: "10 টাকা" }
+          - { en: "Fifty rupees", bn: "50 টাকা" }
+          - { en: "Five hundred", bn: "পাঁচশো" }
+        answer: 1
+      - id: "as-3989"
+        prompt: { en: "How was the bill paid?", bn: "বিল কীভাবে মেটানো হয়েছে?" }
+        options:
+          - { en: "In cash", bn: "নগদে" }
+          - { en: "By card", bn: "কার্ডে" }
+          - { en: "By cheque", bn: "চেকে" }
+        answer: 1

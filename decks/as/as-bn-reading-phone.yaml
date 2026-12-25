@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-phone"
+name: "পড়া: ফোন"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-phone-call"
+    title: "একটা ফোন কল"
+    theme: "phone"
+    sentences:
+      - text: "হেল্লো, মই বাহিৰত।"
+        reading: "hellu, moi bāhirôt."
+      - text: "আজি তুমি খালী নেকি?"
+        reading: "āzi tumi khāli neki?"
+      - text: "তেতিয়া ফোন কৰিম।"
+        reading: "tetiyā phon korim."
+      - text: "নেটৱৰ্ক ভাল নাই।"
+        reading: "netôwôrk bhāl nāi."
+    questions:
+      - id: "as-2970"
+        prompt: { en: "The speaker is outside.", bn: "বক্তা বাইরে আছেন।" }
+        answer: true
+      - id: "as-2971"
+        prompt: { en: "What is the speaker going to do?", bn: "বক্তা কী করবেন?" }
+        options:
+          - { en: "Call later", bn: "পরে ফোন করবেন" }
+          - { en: "Send a letter", bn: "চিঠি পাঠাবেন" }
+          - { en: "Sleep", bn: "ঘুমোবেন" }
+        answer: 1
+      - id: "as-2972"
+        prompt: { en: "How is the network?", bn: "নেটওয়ার্ক কেমন?" }
+        options:
+          - { en: "Good", bn: "ভালো" }
+          - { en: "Not good", bn: "ভালো নয়" }
+          - { en: "Very fast", bn: "খুব দ্রুত" }
+        answer: 2
+  - id: "as-text-messages"
+    title: "বন্ধুদের মধ্যে মেসেজ"
+    theme: "phone"
+    sentences:
+      - text: "কি খবৰ?"
+        reading: "ki khôbôr?"
+      - text: "মেচেজ পাইছোঁ।"
+        reading: "mesez pāisum̐."
+      - text: "আজি বতৰ ভাল।"
+        reading: "āzi bôtôr bhāl."
+      - text: "কাইলৈ দেখা কৰোঁ।"
+        reading: "kāilôi dekhā kôrum̐."
+    questions:
+      - id: "as-2973"
+        prompt: { en: "One friend has received a message.", bn: "এক বন্ধু একটা মেসেজ পেয়েছে।" }
+        answer: true
+      - id: "as-2974"
+        prompt: { en: "What is the weather like today?", bn: "আজ আবহাওয়া কেমন?" }
+        options:
+          - { en: "Bad", bn: "খারাপ" }
+          - { en: "Good", bn: "ভালো" }
+          - { en: "Wet", bn: "স্যাঁতসেঁতে" }
+        answer: 2
+      - id: "as-2975"
+        prompt: { en: "When will they meet?", bn: "ওদের কবে দেখা হবে?" }
+        options:
+          - { en: "Today", bn: "আজ" }
+          - { en: "Tomorrow", bn: "কাল" }
+          - { en: "Never", bn: "কখনও না" }
+        answer: 2

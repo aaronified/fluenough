@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-appearance"
+name: "পড়া: চেহারা: রূপ, উচ্চতা আর বয়স"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-describing-a-friend"
+    title: "এক বন্ধুর বর্ণনা"
+    theme: "appearance"
+    sentences:
+      - text: "বন্ধুজন ডাঙৰ আৰু পাতল।"
+        reading: "bondhuzôn dāṅôr āru pātôl."
+      - text: "তেওঁৰ চুলি দীঘল।"
+        reading: "teum̐r suli dighôl."
+      - text: "তেওঁৰ চশমা আছে।"
+        reading: "teum̐r sôxômā āse."
+      - text: "তেওঁ তৰুণ।"
+        reading: "teum̐ torun."
+    questions:
+      - id: "as-2904"
+        prompt: { en: "The friend is tall and thin.", bn: "বন্ধুটা লম্বা আর রোগা।" }
+        answer: true
+      - id: "as-2905"
+        prompt: { en: "What does the friend wear?", bn: "বন্ধুটা কী পরে?" }
+        options:
+          - { en: "A hat", bn: "টুপি" }
+          - { en: "Glasses", bn: "চশমা" }
+          - { en: "A beard", bn: "দাড়ি" }
+        answer: 2
+      - id: "as-2906"
+        prompt: { en: "How old is the friend?", bn: "বন্ধুটার বয়স কেমন?" }
+        options:
+          - { en: "Old", bn: "বুড়ো" }
+          - { en: "Young", bn: "তরুণ" }
+          - { en: "A child", bn: "বাচ্চা" }
+        answer: 2
+  - id: "as-lost-and-found-notice"
+    title: "হারানো-প্রাপ্তির বিজ্ঞপ্তি"
+    theme: "appearance"
+    sentences:
+      - text: "এটা বেগ হেৰাল।"
+        reading: "etā beg herāl."
+      - text: "বেগটো ক'লা।"
+        reading: "begôtu kolā."
+      - text: "বেগত কিতাপ আছে।"
+        reading: "begôt kitāp āse."
+      - text: "পাওঁতে কওক।"
+        reading: "pāum̐te kôuk."
+    questions:
+      - id: "as-2907"
+        prompt: { en: "A bag was lost.", bn: "একটা ব্যাগ হারিয়েছে।" }
+        answer: true
+      - id: "as-2908"
+        prompt: { en: "What colour is the bag?", bn: "ব্যাগটার রং কী?" }
+        options:
+          - { en: "Red", bn: "লাল" }
+          - { en: "Black", bn: "কালো" }
+          - { en: "White", bn: "সাদা" }
+        answer: 2
+      - id: "as-2909"
+        prompt: { en: "What is in the bag?", bn: "ব্যাগে কী আছে?" }
+        options:
+          - { en: "A book", bn: "বই" }
+          - { en: "Food", bn: "খাবার" }
+          - { en: "Money", bn: "টাকা" }
+        answer: 1

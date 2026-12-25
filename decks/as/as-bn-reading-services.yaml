@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-services"
+name: "পড়া: পরিষেবা: ব্যাঙ্ক, ডাক, মেরামত আর দর্জি"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-at-the-post-office"
+    title: "পোস্ট অফিসের কাউন্টারে"
+    theme: "services"
+    sentences:
+      - text: "এইটো পাৰ্চেল পঠিয়াব লাগে।"
+        reading: "eitu pārsel pothiyābô lāge."
+      - text: "ডাক-মাচুল কিমান?"
+        reading: "dāk-māsul kimān?"
+      - text: "ফৰ্মটো পূৰণ কৰক।"
+        reading: "phôrmôtu purôn kôrôk."
+      - text: "পাঁচ দিনত পৌঁছিব।"
+        reading: "pām̐s dinôt pôum̐sibô."
+    questions:
+      - id: "as-3384"
+        prompt: { en: "The customer wants to send a parcel.", bn: "গ্রাহক একটা পার্সেল পাঠাতে চান।" }
+        answer: true
+      - id: "as-3385"
+        prompt: { en: "What must the customer fill in?", bn: "গ্রাহককে কী ভরতে হবে?" }
+        options:
+          - { en: "A form", bn: "একটা ফর্ম" }
+          - { en: "A ticket", bn: "একটা টিকিট" }
+          - { en: "A photo", bn: "একটা ছবি" }
+        answer: 1
+      - id: "as-3386"
+        prompt: { en: "How long will the parcel take?", bn: "পার্সেল পৌঁছতে কতদিন লাগবে?" }
+        options:
+          - { en: "One day", bn: "এক দিন" }
+          - { en: "Five days", bn: "পাঁচ দিন" }
+          - { en: "A month", bn: "এক মাস" }
+        answer: 2
+  - id: "as-bank-form"
+    title: "ব্যাঙ্কের একটা সহজ ফর্ম"
+    theme: "services"
+    sentences:
+      - text: "নাম: ........"
+        reading: "nām: ........"
+      - text: "একাউন্ট নম্বৰ: ........"
+        reading: "ekāunt nômbôr: ........"
+      - text: "টকা জমা কৰিব লাগে।"
+        reading: "tôkā zômā koribô lāge."
+      - text: "সুদ ভাল।"
+        reading: "xud bhāl."
+    questions:
+      - id: "as-3387"
+        prompt: { en: "The form asks for a name.", bn: "ফর্মে নাম চাওয়া হয়েছে।" }
+        answer: true
+      - id: "as-3388"
+        prompt: { en: "What must be done with the money?", bn: "টাকা নিয়ে কী করতে হবে?" }
+        options:
+          - { en: "Deposit it", bn: "জমা দিতে হবে" }
+          - { en: "Burn it", bn: "পোড়াতে হবে" }
+          - { en: "Give it away", bn: "বিলিয়ে দিতে হবে" }
+        answer: 1
+      - id: "as-3389"
+        prompt: { en: "What is said about interest?", bn: "সুদ নিয়ে কী বলা হয়েছে?" }
+        options:
+          - { en: "It is bad", bn: "সুদ খারাপ" }
+          - { en: "It is good", bn: "সুদ ভালো" }
+          - { en: "It is missing", bn: "সুদ নেই" }
+        answer: 2

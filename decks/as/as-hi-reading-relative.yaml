@@ -1,0 +1,68 @@
+schema: 1
+id: "as-hi-reading-relative"
+name: "पढ़ना: जो, वह: संबंधवाचक उपवाक्य"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-the-man-who-came"
+    title: "जो आदमी आया"
+    sentences:
+      - text: "যি মানুহ আহিল, তেওঁ মোৰ ককাই।"
+        reading: "zi mānuh āhil, teum̐ mur kôkāi."
+      - text: "যি গাড়ী আছে, সেইটো নতুন।"
+        reading: "zi gāri āse, seitu notun."
+      - text: "যিজন ছাত্ৰ পঢ়ে, তেওঁ ভাল।"
+        reading: "zizôn sātrô pôrhe, teum̐ bhāl."
+      - text: "যি কিতাপ ভাল, সেইটো লওঁ।"
+        reading: "zi kitāp bhāl, seitu lôum̐."
+    questions:
+      - id: "as-3236"
+        prompt: { en: "The man who came is the speaker's elder brother.", hi: "जो आदमी आया, वह बोलने वाले का बड़ा भाई है।" }
+        answer: true
+      - id: "as-3237"
+        prompt: { en: "What is the new thing?", hi: "नई चीज़ कौन-सी है?" }
+        options:
+          - { en: "The car", hi: "गाड़ी" }
+          - { en: "The house", hi: "घर" }
+          - { en: "The book", hi: "किताब" }
+        answer: 1
+      - id: "as-3238"
+        prompt: { en: "What does the speaker take?", hi: "बोलने वाले क्या लेते हैं?" }
+        options:
+          - { en: "The car", hi: "गाड़ी" }
+          - { en: "The book", hi: "किताब" }
+          - { en: "The bag", hi: "बैग" }
+        answer: 2
+  - id: "as-shop-reviews"
+    title: "एक दुकान की छोटी समीक्षाएँ"
+    sentences:
+      - text: "যি দোকান ডাঙৰ, সেইটো ভাল।"
+        reading: "zi dukān dāṅôr, seitu bhāl."
+      - text: "যি দোকানী হাঁহে, তেওঁ ভাল।"
+        reading: "zi dukāni hām̐he, teum̐ bhāl."
+      - text: "যি বজাৰ সৰু, সেইটো বেয়া।"
+        reading: "zi bôzār soru, seitu beyā."
+      - text: "সকলো যি মানুহ আহে, তেওঁলোক খুচীয়া।"
+        reading: "sôkôlu zi mānuh āhe, teum̐luk khusiyā."
+    questions:
+      - id: "as-3239"
+        prompt: { en: "The big shop is good.", hi: "बड़ी दुकान अच्छी है।" }
+        answer: true
+      - id: "as-3240"
+        prompt: { en: "What does the reviewer say about the small market?", hi: "समीक्षा लिखने वाले छोटे बाज़ार के बारे में क्या कहते हैं?" }
+        options:
+          - { en: "It is good", hi: "अच्छा है" }
+          - { en: "It is bad", hi: "खराब है" }
+          - { en: "It is new", hi: "नया है" }
+        answer: 2
+      - id: "as-3241"
+        prompt: { en: "How are the people who come?", hi: "आने वाले लोग कैसे हैं?" }
+        options:
+          - { en: "Happy", hi: "खुश" }
+          - { en: "Angry", hi: "गुस्से में" }
+          - { en: "Afraid", hi: "डरे हुए" }
+        answer: 1

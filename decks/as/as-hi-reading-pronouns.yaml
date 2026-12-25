@@ -1,0 +1,40 @@
+schema: 1
+id: "as-hi-reading-pronouns"
+name: "पढ़ना: सर्वनाम"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-pronouns-seating-chart"
+    title: "बैठने की व्यवस्था का चार्ट"
+    theme: "pronouns"
+    sentences:
+      - text: "এইজন মোৰ ভাই।"
+        reading: "eizôn mur bhāi."
+      - text: "সেইজন মোৰ বন্ধু।"
+        reading: "seizôn mur bondhu."
+      - text: "তেওঁৰ নাম সীমা।"
+        reading: "teum̐r nām simā."
+      - text: "মোৰ বাইদেউ ইয়াত আছে।"
+        reading: "mur bāideu iyāt āse."
+    questions:
+      - id: "as-7000"
+        prompt: { en: "The first person is the speaker's brother.", hi: "पहला व्यक्ति बोलने वाले का भाई है।" }
+        answer: true
+      - id: "as-7001"
+        prompt: { en: "Who is the speaker's friend?", hi: "बोलने वाले का दोस्त कौन है?" }
+        options:
+          - { en: "The brother", hi: "भाई" }
+          - { en: "The friend", hi: "दोस्त" }
+          - { en: "The teacher", hi: "शिक्षक" }
+        answer: 2
+      - id: "as-7002"
+        prompt: { en: "What is her name?", hi: "उनका नाम क्या है?" }
+        options:
+          - { en: "Seema", hi: "सीमा" }
+          - { en: "Rama", hi: "रमा" }
+          - { en: "Mohon", hi: "मोहन" }
+        answer: 1

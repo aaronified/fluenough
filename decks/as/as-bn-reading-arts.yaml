@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-arts"
+name: "পড়া: শিল্পকলা: গান, নাচ, ছবি আঁকা আর মঞ্চ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-music-class"
+    title: "একজন শিক্ষক গানের ক্লাস বোঝাচ্ছেন"
+    theme: "arts"
+    sentences:
+      - text: "আজি সুৰ আৰু তাল শিকিম।"
+        reading: "āzi xur āru tāl xikim."
+      - text: "এইটো গীত গোৱা।"
+        reading: "eitu git guwā."
+      - text: "বাদকে ঢোল বজায়।"
+        reading: "bādôke dhul bôzāy."
+      - text: "সকলোৱে গায়।"
+        reading: "sôkôluwe gāy."
+    questions:
+      - id: "as-3625"
+        prompt: { en: "Today the class learns tune and rhythm.", bn: "আজ ক্লাসে সুর আর তাল শেখা হবে।" }
+        answer: true
+      - id: "as-3626"
+        prompt: { en: "Which instrument is played?", bn: "কোন বাজনা বাজানো হয়?" }
+        options:
+          - { en: "A drum", bn: "ঢোল" }
+          - { en: "A horn", bn: "শিঙা" }
+          - { en: "A flute", bn: "বাঁশি" }
+        answer: 1
+      - id: "as-3627"
+        prompt: { en: "What does everyone do?", bn: "সবাই কী করে?" }
+        options:
+          - { en: "Sing", bn: "গান গায়" }
+          - { en: "Sleep", bn: "ঘুমোয়" }
+          - { en: "Dance only", bn: "শুধু নাচে" }
+        answer: 1
+  - id: "as-exhibition-notice"
+    title: "শিল্প প্রদর্শনীর বিজ্ঞপ্তি"
+    theme: "arts"
+    sentences:
+      - text: "প্ৰদৰ্শনী কাইলৈ শুৰু।"
+        reading: "prôdôrxoni kāilôi xuru."
+      - text: "চিত্ৰকলা আৰু ভাস্কৰ্য।"
+        reading: "sitrôkôlā āru bhāskôrz."
+      - text: "শিল্পীসকলে ক'ত থাকে?"
+        reading: "xilpixôkôle kot thāke?"
+      - text: "মঞ্চত সংগীত।"
+        reading: "mônsôt xoṅgit."
+    questions:
+      - id: "as-3628"
+        prompt: { en: "The exhibition starts tomorrow.", bn: "প্রদর্শনী কাল শুরু হচ্ছে।" }
+        answer: true
+      - id: "as-3629"
+        prompt: { en: "What is shown besides paintings?", bn: "ছবি ছাড়া আর কী দেখানো হবে?" }
+        options:
+          - { en: "Sculptures", bn: "ভাস্কর্য" }
+          - { en: "Cars", bn: "গাড়ি" }
+          - { en: "Books", bn: "বই" }
+        answer: 1
+      - id: "as-3630"
+        prompt: { en: "What happens on the stage?", bn: "মঞ্চে কী হবে?" }
+        options:
+          - { en: "Music", bn: "গানবাজনা" }
+          - { en: "Cooking", bn: "রান্না" }
+          - { en: "A meeting", bn: "সভা" }
+        answer: 1

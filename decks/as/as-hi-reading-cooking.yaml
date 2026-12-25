@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-cooking"
+name: "पढ़ना: खाना पकाना"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-recipe-aloud"
+    title: "एक पकवान, बोलकर बताया गया"
+    theme: "cooking"
+    sentences:
+      - text: "প্ৰথমে চুলাত কড়া দিয়া।"
+        reading: "prôthôme sulāt kôrā diyā."
+      - text: "তাত তেল দিয়া।"
+        reading: "tāt tel diyā."
+      - text: "মছলা মিহলাই দিয়া।"
+        reading: "môsôlā mihôlāi diyā."
+      - text: "ঢাকনি দি ৰাখা।"
+        reading: "dhākoni di rākhā."
+    questions:
+      - id: "as-2733"
+        prompt: { en: "The first step is to put the pan on the stove.", hi: "पहला कदम है चूल्हे पर कड़ाही रखना।" }
+        answer: true
+      - id: "as-2734"
+        prompt: { en: "What goes into the pan after the oil?", hi: "तेल के बाद कड़ाही में क्या डाला जाता है?" }
+        options:
+          - { en: "Salt", hi: "नमक" }
+          - { en: "Spices", hi: "मसाले" }
+          - { en: "A lid", hi: "ढक्कन" }
+        answer: 2
+      - id: "as-2735"
+        prompt: { en: "What is put on the pan at the end?", hi: "आखिर में कड़ाही पर क्या रखा जाता है?" }
+        options:
+          - { en: "A lid", hi: "ढक्कन" }
+          - { en: "A plate", hi: "प्लेट" }
+          - { en: "A cup", hi: "कप" }
+        answer: 1
+  - id: "as-recipe-card"
+    title: "रेसिपी कार्ड"
+    theme: "cooking"
+    sentences:
+      - text: "উপকৰণ: চাউল, নিমখ, পানী।"
+        reading: "upôkôrôn: sāul, nimôkh, pāni."
+      - text: "চাউল ধোৱা।"
+        reading: "sāul dhuwā."
+      - text: "পানীত সিজা।"
+        reading: "pānit sizā."
+      - text: "পৰিবেশন কৰা।"
+        reading: "poribexôn kôrā."
+    questions:
+      - id: "as-2736"
+        prompt: { en: "Rice is the first ingredient on the card.", hi: "कार्ड पर पहली सामग्री चावल है।" }
+        answer: true
+      - id: "as-2737"
+        prompt: { en: "What is done to the rice first?", hi: "चावल के साथ सबसे पहले क्या किया जाता है?" }
+        options:
+          - { en: "It is boiled", hi: "उबाला जाता है" }
+          - { en: "It is washed", hi: "धोया जाता है" }
+          - { en: "It is fried", hi: "तला जाता है" }
+        answer: 2
+      - id: "as-2738"
+        prompt: { en: "What is the last step?", hi: "आखिरी कदम क्या है?" }
+        options:
+          - { en: "Washing", hi: "धोना" }
+          - { en: "Serving", hi: "परोसना" }
+          - { en: "Boiling", hi: "उबालना" }
+        answer: 2

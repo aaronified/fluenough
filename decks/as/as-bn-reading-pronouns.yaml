@@ -1,0 +1,40 @@
+schema: 1
+id: "as-bn-reading-pronouns"
+name: "পড়া: সর্বনাম"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-pronouns-seating-chart"
+    title: "বসার জায়গার ছক"
+    theme: "pronouns"
+    sentences:
+      - text: "এইজন মোৰ ভাই।"
+        reading: "eizôn mur bhāi."
+      - text: "সেইজন মোৰ বন্ধু।"
+        reading: "seizôn mur bondhu."
+      - text: "তেওঁৰ নাম সীমা।"
+        reading: "teum̐r nām simā."
+      - text: "মোৰ বাইদেউ ইয়াত আছে।"
+        reading: "mur bāideu iyāt āse."
+    questions:
+      - id: "as-7000"
+        prompt: { en: "The first person is the speaker's brother.", bn: "প্রথম জন বক্তার ভাই।" }
+        answer: true
+      - id: "as-7001"
+        prompt: { en: "Who is the speaker's friend?", bn: "বক্তার বন্ধু কে?" }
+        options:
+          - { en: "The brother", bn: "ভাই" }
+          - { en: "The friend", bn: "বন্ধু" }
+          - { en: "The teacher", bn: "শিক্ষক" }
+        answer: 2
+      - id: "as-7002"
+        prompt: { en: "What is her name?", bn: "তাঁর নাম কী?" }
+        options:
+          - { en: "Seema", bn: "সীমা" }
+          - { en: "Rama", bn: "রমা" }
+          - { en: "Mohon", bn: "মোহন" }
+        answer: 1

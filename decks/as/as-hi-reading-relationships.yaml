@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-relationships"
+name: "पढ़ना: रिश्ते: पड़ोसी, दोस्त और धन्यवाद"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-neighbours-and-friends"
+    title: "पड़ोसियों और पुराने दोस्तों की बात"
+    theme: "relationships"
+    sentences:
+      - text: "আমাৰ চুবুৰীয়া বহুত ভাল।"
+        reading: "āmār suburiyā bohut bhāl."
+      - text: "পুৰণি বন্ধু আজি আহিল।"
+        reading: "puroni bondhu āzi āhil."
+      - text: "আমাৰ বিশ্বাস আছে।"
+        reading: "āmār bixxāx āse."
+      - text: "আমি সকলো মিল থাকোঁ।"
+        reading: "āmi sôkôlu mil thākum̐."
+    questions:
+      - id: "as-3774"
+        prompt: { en: "The neighbours are very good.", hi: "पड़ोसी बहुत अच्छे हैं।" }
+        answer: true
+      - id: "as-3775"
+        prompt: { en: "Who came today?", hi: "आज कौन आया?" }
+        options:
+          - { en: "An old friend", hi: "एक पुराना दोस्त" }
+          - { en: "A teacher", hi: "एक शिक्षक" }
+          - { en: "A driver", hi: "एक ड्राइवर" }
+        answer: 1
+      - id: "as-3776"
+        prompt: { en: "What do they have between them?", hi: "उनके बीच क्या है?" }
+        options:
+          - { en: "Trust", hi: "भरोसा" }
+          - { en: "A quarrel", hi: "झगड़ा" }
+          - { en: "Debt", hi: "कर्ज़" }
+        answer: 1
+  - id: "as-thank-you-note"
+    title: "पड़ोसी के लिए धन्यवाद का नोट"
+    theme: "relationships"
+    sentences:
+      - text: "প্ৰিয় চুবুৰীয়া, ধন্যবাদ।"
+        reading: "priy suburiyā, dhônyôbād."
+      - text: "আপুনি মোক সহায় কৰিলে।"
+        reading: "āpuni muk xôhāy korile."
+      - text: "আপোনাৰ সন্মান আৰু সহানুভূতি ভাল।"
+        reading: "āpunār xônmān āru xôhānubhuti bhāl."
+      - text: "পুনৰ আহিব।"
+        reading: "punôr āhibô."
+    questions:
+      - id: "as-3777"
+        prompt: { en: "The writer thanks the neighbour.", hi: "लिखने वाले पड़ोसी का धन्यवाद करते हैं।" }
+        answer: true
+      - id: "as-3778"
+        prompt: { en: "What did the neighbour do?", hi: "पड़ोसी ने क्या किया?" }
+        options:
+          - { en: "Helped", hi: "मदद की" }
+          - { en: "Quarrelled", hi: "झगड़ा किया" }
+          - { en: "Left", hi: "चले गए" }
+        answer: 1
+      - id: "as-3779"
+        prompt: { en: "What does the writer say at the end?", hi: "लिखने वाले आखिर में क्या कहते हैं?" }
+        options:
+          - { en: "Goodbye forever", hi: "हमेशा के लिए अलविदा" }
+          - { en: "Come again", hi: "फिर आइएगा" }
+          - { en: "Stay away", hi: "दूर रहें" }
+        answer: 2

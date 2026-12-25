@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-sports"
+name: "पढ़ना: खेलकूद: खेल, टीमें, मैच और पदक"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-cricket-talk"
+    title: "दोस्त क्रिकेट मैच की बात करते हैं"
+    theme: "sports"
+    sentences:
+      - text: "কালি ক্ৰিকেট খেলা হ'ল।"
+        reading: "kāli kriket khelā hol."
+      - text: "আমি জিকিলোঁ।"
+        reading: "āmi zikilum̐."
+      - text: "দলনায়কে বহুত ভাল খেলিলে।"
+        reading: "dôlônāyôke bohut bhāl khelile."
+      - text: "আহক, আকৌ খেলোঁ।"
+        reading: "āhôk, ākôu khelum̐."
+    questions:
+      - id: "as-3744"
+        prompt: { en: "The friends played cricket yesterday.", hi: "दोस्तों ने कल क्रिकेट खेला।" }
+        answer: true
+      - id: "as-3745"
+        prompt: { en: "Who won the match?", hi: "मैच कौन जीता?" }
+        options:
+          - { en: "The speakers", hi: "बोलने वाले" }
+          - { en: "The other team", hi: "दूसरी टीम" }
+          - { en: "Nobody", hi: "कोई नहीं" }
+        answer: 1
+      - id: "as-3746"
+        prompt: { en: "What do the friends suggest?", hi: "दोस्त क्या सुझाव देते हैं?" }
+        options:
+          - { en: "To play again", hi: "फिर से खेलने का" }
+          - { en: "To stop", hi: "रुकने का" }
+          - { en: "To go home", hi: "घर जाने का" }
+        answer: 1
+  - id: "as-match-report"
+    title: "मैच की एक छोटी रिपोर्ट"
+    theme: "sports"
+    sentences:
+      - text: "দল আজি ভালকৈ খেলিলে।"
+        reading: "dôl āzi bhālôkôi khelile."
+      - text: "এক গ'ল দিলে।"
+        reading: "ek gol dile."
+      - text: "শেষত আমি জিকিলোঁ।"
+        reading: "xexôt āmi zikilum̐."
+      - text: "প্ৰশিক্ষক খুচীয়া।"
+        reading: "proxikkhôk khusiyā."
+    questions:
+      - id: "as-3747"
+        prompt: { en: "The team played well today.", hi: "टीम ने आज अच्छा खेला।" }
+        answer: true
+      - id: "as-3748"
+        prompt: { en: "How many goals were scored?", hi: "कितने गोल हुए?" }
+        options:
+          - { en: "One", hi: "एक" }
+          - { en: "Two", hi: "दो" }
+          - { en: "Three", hi: "तीन" }
+        answer: 1
+      - id: "as-3749"
+        prompt: { en: "How does the coach feel?", hi: "कोच कैसा महसूस करते हैं?" }
+        options:
+          - { en: "Sad", hi: "दुखी" }
+          - { en: "Happy", hi: "खुश" }
+          - { en: "Angry", hi: "गुस्सा" }
+        answer: 2

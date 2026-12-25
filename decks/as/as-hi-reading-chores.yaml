@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-chores"
+name: "पढ़ना: घर के काम"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-cleaning-day"
+    title: "सफ़ाई का दिन"
+    theme: "chores"
+    sentences:
+      - text: "আজি সকলো মিলি ঘৰ চাফা কৰোঁ।"
+        reading: "āzi sôkôlu mili ghôr sāphā kôrum̐."
+      - text: "মই ঝাৰু লওঁ।"
+        reading: "moi zāru lôum̐."
+      - text: "ভাই বাচন ধোৱে।"
+        reading: "bhāi bāsôn dhuwe."
+      - text: "আইতাই আবৰ্জনা পেলাই।"
+        reading: "āitāi ābôrzônā pelāi."
+    questions:
+      - id: "as-2871"
+        prompt: { en: "The family cleans the house together.", hi: "परिवार मिलकर घर साफ़ करता है।" }
+        answer: true
+      - id: "as-2872"
+        prompt: { en: "What does the speaker take?", hi: "बोलने वाले क्या लेते हैं?" }
+        options:
+          - { en: "A broom", hi: "झाड़ू" }
+          - { en: "A plate", hi: "प्लेट" }
+          - { en: "A bucket", hi: "बाल्टी" }
+        answer: 1
+      - id: "as-2873"
+        prompt: { en: "Who throws the rubbish away?", hi: "कूड़ा कौन फेंकता है?" }
+        options:
+          - { en: "The brother", hi: "भाई" }
+          - { en: "The grandmother", hi: "दादी" }
+          - { en: "Nobody", hi: "कोई नहीं" }
+        answer: 2
+  - id: "as-chore-list"
+    title: "हफ़्ते के घरेलू कामों की सूची"
+    theme: "chores"
+    sentences:
+      - text: "সোমবাৰ: বাচন ধোৱা।"
+        reading: "xumbār: bāsôn dhuwā."
+      - text: "মঙলবাৰ: কাপোৰ ধোৱা।"
+        reading: "môṅôlbār: kāpur dhuwā."
+      - text: "বুধবাৰ: ঝাৰু মচা।"
+        reading: "budhbār: zāru môsā."
+      - text: "শুক্ৰবাৰ: আবৰ্জনা পেলোৱা।"
+        reading: "xukrôbār: ābôrzônā peluwā."
+    questions:
+      - id: "as-2874"
+        prompt: { en: "The dishes are washed on Monday.", hi: "बर्तन सोमवार को धोए जाते हैं।" }
+        answer: true
+      - id: "as-2875"
+        prompt: { en: "What is done on Wednesday?", hi: "बुधवार को क्या किया जाता है?" }
+        options:
+          - { en: "Washing the clothes", hi: "कपड़े धोना" }
+          - { en: "Sweeping", hi: "झाड़ू-पोंछा" }
+          - { en: "Throwing away", hi: "कूड़ा फेंकना" }
+        answer: 2
+      - id: "as-2876"
+        prompt: { en: "What is thrown away on Friday?", hi: "शुक्रवार को क्या फेंका जाता है?" }
+        options:
+          - { en: "The rubbish", hi: "कूड़ा" }
+          - { en: "The dishes", hi: "बर्तन" }
+          - { en: "The clothes", hi: "कपड़े" }
+        answer: 1

@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-conjunctive"
+name: "পড়া: একটার পর একটা কাজ: জোড়া লাগানোর রূপ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-what-i-did-today"
+    title: "আজ আমি যা করলাম"
+    sentences:
+      - text: "মই উঠি চাহ খাওঁ।"
+        reading: "moi uthi sāh khāum̐."
+      - text: "তাৰ পাছত কিতাপ পঢ়ি শোৱা।"
+        reading: "tār pāsôt kitāp porhi xuwā."
+      - text: "মই বজাৰলৈ গৈ কিনোঁ।"
+        reading: "moi bôzārôlôi gôi kinum̐."
+      - text: "ৰাতি শুই উঠোঁ।"
+        reading: "rāti xui uthum̐."
+    questions:
+      - id: "as-3054"
+        prompt: { en: "The speaker drinks tea after getting up.", bn: "বক্তা ঘুম থেকে উঠে চা খান।" }
+        answer: true
+      - id: "as-3055"
+        prompt: { en: "What does the speaker do after reading?", bn: "পড়ার পরে বক্তা কী করেন?" }
+        options:
+          - { en: "Eats", bn: "খান" }
+          - { en: "Sleeps", bn: "ঘুমোন" }
+          - { en: "Runs", bn: "দৌড়োন" }
+        answer: 2
+      - id: "as-3056"
+        prompt: { en: "Where does the speaker go to buy things?", bn: "জিনিস কিনতে বক্তা কোথায় যান?" }
+        options:
+          - { en: "The market", bn: "বাজারে" }
+          - { en: "The school", bn: "স্কুলে" }
+          - { en: "The hills", bn: "পাহাড়ে" }
+        answer: 1
+  - id: "as-travel-diary"
+    title: "বেড়ানোর ডায়েরি"
+    sentences:
+      - text: "আমি ৰেলত উঠি গৈ আহিলো।"
+        reading: "āmi relôt uthi gôi āhilu."
+      - text: "বাটত খাই আহিলো।"
+        reading: "bātôt khāi āhilu."
+      - text: "গৌহাটীত নামি হোটেললৈ গ'লো।"
+        reading: "gôuhātit nāmi hutelôlôi golu."
+      - text: "তাত শুই থাকিলো।"
+        reading: "tāt xui thākilu."
+    questions:
+      - id: "as-3057"
+        prompt: { en: "The travellers went by train.", bn: "যাত্রীরা ট্রেনে করে গিয়েছিলেন।" }
+        answer: true
+      - id: "as-3058"
+        prompt: { en: "Where did they go after getting down in Guwahati?", bn: "গুয়াহাটিতে নেমে তাঁরা কোথায় গেলেন?" }
+        options:
+          - { en: "A hotel", bn: "হোটেলে" }
+          - { en: "A school", bn: "স্কুলে" }
+          - { en: "A temple", bn: "মন্দিরে" }
+        answer: 1
+      - id: "as-3059"
+        prompt: { en: "What did they do at the hotel?", bn: "হোটেলে তাঁরা কী করলেন?" }
+        options:
+          - { en: "Ate", bn: "খেলেন" }
+          - { en: "Slept", bn: "ঘুমোলেন" }
+          - { en: "Sang", bn: "গান গাইলেন" }
+        answer: 2

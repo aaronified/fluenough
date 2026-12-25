@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-while"
+name: "পড়া: করতে করতে: -ওঁতে (-m̐te) রূপ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-doing-two-things"
+    title: "একটা কাজ করতে করতে লোকে আর কী করে, তা বলা"
+    sentences:
+      - text: "মই খাওঁতে তুমি ৰান্ধা।"
+        reading: "moi khāum̐te tumi rāndhā."
+      - text: "আমি যাওঁতে বৰষুণ আহিল।"
+        reading: "āmi zāum̐te bôroxun āhil."
+      - text: "তাই শুনোঁতে হাঁহে।"
+        reading: "tāi xunum̐te hām̐he."
+      - text: "সি থাকোঁতে গীত গায়।"
+        reading: "si thākum̐te git gāy."
+    questions:
+      - id: "as-3565"
+        prompt: { en: "The rain came while the speaker was going somewhere.", bn: "বক্তা কোথাও যাওয়ার সময় বৃষ্টি এসেছিল।" }
+        answer: true
+      - id: "as-3566"
+        prompt: { en: "What does she do while listening?", bn: "শুনতে শুনতে সে কী করে?" }
+        options:
+          - { en: "Cooks", bn: "রান্না করে" }
+          - { en: "Laughs", bn: "হাসে" }
+          - { en: "Sleeps", bn: "ঘুমোয়" }
+        answer: 2
+      - id: "as-3567"
+        prompt: { en: "What does he do while staying?", bn: "থাকার সময় ছেলেটা কী করে?" }
+        options:
+          - { en: "Sings a song", bn: "গান গায়" }
+          - { en: "Runs", bn: "দৌড়য়" }
+          - { en: "Writes", bn: "লেখে" }
+        answer: 1
+  - id: "as-a-day-on-the-bus"
+    title: "বাসযাত্রার একটা ছোট গল্প"
+    sentences:
+      - text: "বাছত মই বহি আছিলোঁ।"
+        reading: "bāsôt moi bohi āsilum̐."
+      - text: "যাওঁতে বাটত বৰষুণ।"
+        reading: "zāum̐te bātôt bôroxun."
+      - text: "এজন মানুহে গীত গাইছিল।"
+        reading: "ezôn mānuhe git gāisil."
+      - text: "শুনোঁতে মন ভাল লাগিল।"
+        reading: "xunum̐te môn bhāl lāgil."
+    questions:
+      - id: "as-3568"
+        prompt: { en: "The speaker was sitting on the bus.", bn: "বক্তা বাসে বসে ছিলেন।" }
+        answer: true
+      - id: "as-3569"
+        prompt: { en: "What was the man doing?", bn: "লোকটা কী করছিলেন?" }
+        options:
+          - { en: "Singing", bn: "গান গাইছিলেন" }
+          - { en: "Driving", bn: "গাড়ি চালাচ্ছিলেন" }
+          - { en: "Sleeping", bn: "ঘুমোচ্ছিলেন" }
+        answer: 1
+      - id: "as-3570"
+        prompt: { en: "How did the speaker feel while listening?", bn: "শুনতে শুনতে বক্তার কেমন লেগেছিল?" }
+        options:
+          - { en: "Sad", bn: "মন খারাপ" }
+          - { en: "Good", bn: "ভালো" }
+          - { en: "Afraid", bn: "ভয়" }
+        answer: 2

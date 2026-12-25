@@ -1,0 +1,39 @@
+schema: 1
+id: "as-bn-reading-clothes"
+name: "পড়া: জামাকাপড়"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-shop-offer-sign"
+    title: "জামাকাপড়ের দোকানের সাইনবোর্ড"
+    theme: "clothes"
+    sentences:
+      - text: "জামা সস্তা।"
+        reading: "zāmā xôstā."
+      - text: "কুৰ্তা নতুন।"
+        reading: "kurtā notun."
+      - text: "নীলা শাৰ্ট আছে।"
+        reading: "nilā xārt āse."
+      - text: "বগা ধুতি আছে।"
+        reading: "bôgā dhuti āse."
+    questions:
+      - id: "as-7306"
+        prompt: { en: "The shirts are cheap.", bn: "শার্টগুলো সস্তা।" }
+        answer: true
+      - id: "as-7307"
+        prompt: { en: "What colour is the shirt?", bn: "শার্টটার রং কী?" }
+        options:
+          - { en: "Red", bn: "লাল" }
+          - { en: "Blue", bn: "নীল" }
+          - { en: "White", bn: "সাদা" }
+        answer: 2
+      - id: "as-7308"
+        prompt: { en: "Are the kurtas old?", bn: "কুর্তাগুলো কি পুরনো?" }
+        options:
+          - { en: "Yes", bn: "হ্যাঁ" }
+          - { en: "No", bn: "না" }
+        answer: 2

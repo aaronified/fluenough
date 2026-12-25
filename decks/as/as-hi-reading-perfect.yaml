@@ -1,0 +1,67 @@
+schema: 1
+id: "as-hi-reading-perfect"
+name: "पढ़ना: मैंने किया है: पूर्ण काल"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-what-has-happened"
+    title: "क्या पहले ही हो चुका है"
+    sentences:
+      - text: "মই ইতিমধ্যে খাইছোঁ।"
+        reading: "moi itimôdhye khāisum̐."
+      - text: "তুমি কিতাপ পঢ়িছা নেকি?"
+        reading: "tumi kitāp porhisā neki?"
+      - text: "আমি বজাৰলৈ গৈছো।"
+        reading: "āmi bôzārôlôi gôisu."
+      - text: "সি ইতিমধ্যে আহিছে।"
+        reading: "si itimôdhye āhise."
+    questions:
+      - id: "as-2589"
+        prompt: { en: "The speaker has already eaten.", hi: "बोलने वाले पहले ही खा चुके हैं।" }
+        answer: true
+      - id: "as-2590"
+        prompt: { en: "Where have \"we\" gone?", hi: "\"हम\" कहाँ गए हैं?" }
+        options:
+          - { en: "To the market", hi: "बाज़ार" }
+          - { en: "To school", hi: "स्कूल" }
+          - { en: "To the hills", hi: "पहाड़" }
+        answer: 1
+      - id: "as-2591"
+        prompt: { en: "Who has already come?", hi: "कौन पहले ही आ चुका है?" }
+        options:
+          - { en: "Only the speaker", hi: "सिर्फ़ बोलने वाले" }
+          - { en: "He", hi: "वह" }
+          - { en: "Nobody", hi: "कोई नहीं" }
+        answer: 2
+  - id: "as-checklist-done"
+    title: "निशान लगी हुई सूची"
+    sentences:
+      - text: "মই কামটো কৰিছোঁ।"
+        reading: "moi kāmôtu korisum̐."
+      - text: "মই ভাত খাইছোঁ।"
+        reading: "moi bhāt khāisum̐."
+      - text: "তেওঁ শুনিছে।"
+        reading: "teum̐ xunise."
+      - text: "মই কিতাপ পঢ়িছোঁ।"
+        reading: "moi kitāp porhisum̐."
+    questions:
+      - id: "as-2592"
+        prompt: { en: "The work is done.", hi: "काम हो गया है।" }
+        answer: true
+      - id: "as-2593"
+        prompt: { en: "What has the speaker read?", hi: "बोलने वाले ने क्या पढ़ा है?" }
+        options:
+          - { en: "The book", hi: "किताब" }
+          - { en: "The letter", hi: "चिट्ठी" }
+          - { en: "Nothing", hi: "कुछ भी नहीं" }
+        answer: 1
+      - id: "as-2594"
+        prompt: { en: "Has he heard it?", hi: "क्या उन्होंने सुन लिया है?" }
+        options:
+          - { en: "Yes", hi: "हाँ" }
+          - { en: "No", hi: "नहीं" }
+        answer: 1

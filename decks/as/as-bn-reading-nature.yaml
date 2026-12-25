@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-nature"
+name: "পড়া: প্রকৃতি: গাছ, মাটি আর জল"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-walk-by-the-river"
+    title: "নদীর ধারে বেড়ানো"
+    theme: "nature"
+    sentences:
+      - text: "আমি নদীৰ পাৰত হাঁটোঁ।"
+        reading: "āmi nodir pārôt hām̐tum̐."
+      - text: "বালিত পাথৰ আছে।"
+        reading: "bālit pāthôr āse."
+      - text: "গছৰ ছাঁ শীতল।"
+        reading: "gôsôr sām̐ xitôl."
+      - text: "মৌ ফুলত উৰে।"
+        reading: "môu phulôt ure."
+    questions:
+      - id: "as-3041"
+        prompt: { en: "The walk is by the river.", bn: "বেড়ানোটা নদীর ধারে।" }
+        answer: true
+      - id: "as-3042"
+        prompt: { en: "What is on the sand?", bn: "বালির উপর কী আছে?" }
+        options:
+          - { en: "Stones", bn: "পাথর" }
+          - { en: "Snow", bn: "বরফ" }
+          - { en: "Water", bn: "জল" }
+        answer: 1
+      - id: "as-3043"
+        prompt: { en: "What flies to the flower?", bn: "ফুলের দিকে কী উড়ে যায়?" }
+        options:
+          - { en: "A bee", bn: "মৌমাছি" }
+          - { en: "A tiger", bn: "বাঘ" }
+          - { en: "A fish", bn: "মাছ" }
+        answer: 1
+  - id: "as-park-signs"
+    title: "পার্কের সাইনবোর্ড"
+    theme: "nature"
+    sentences:
+      - text: "ঘাঁহত নাহাঁটিব।"
+        reading: "ghām̐hôt nāhām̐tibô."
+      - text: "ফুল নাছিঙিবা।"
+        reading: "phul nāsiṅibā."
+      - text: "গছৰ ডাল নাভাঙিবা।"
+        reading: "gôsôr dāl nābhāṅibā."
+      - text: "পাৰ্কত মৌ আছে।"
+        reading: "pārkôt môu āse."
+    questions:
+      - id: "as-3044"
+        prompt: { en: "Visitors may walk on the grass.", bn: "পার্কে আসা লোকেরা ঘাসের উপর হাঁটতে পারেন।" }
+        answer: false
+      - id: "as-3045"
+        prompt: { en: "What should not be picked?", bn: "কী তোলা বারণ?" }
+        options:
+          - { en: "Flowers", bn: "ফুল" }
+          - { en: "Stones", bn: "পাথর" }
+          - { en: "Leaves", bn: "পাতা" }
+        answer: 1
+      - id: "as-3046"
+        prompt: { en: "What is there in the park?", bn: "পার্কে কী আছে?" }
+        options:
+          - { en: "Bees", bn: "মৌমাছি" }
+          - { en: "Tigers", bn: "বাঘ" }
+          - { en: "Snakes", bn: "সাপ" }
+        answer: 1

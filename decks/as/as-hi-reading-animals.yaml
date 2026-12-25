@@ -1,0 +1,38 @@
+schema: 1
+id: "as-hi-reading-animals"
+name: "पढ़ना: जानवर"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-zoo-board"
+    title: "चिड़ियाघर का एक बोर्ड"
+    theme: "animals"
+    sentences:
+      - text: "বাঘ মাছ খায়।"
+        reading: "bāgh mās khāy."
+      - text: "হাতী কল খায়।"
+        reading: "hāti kôl khāy."
+      - text: "বান্দৰ কল খায়।"
+        reading: "bāndôr kôl khāy."
+    questions:
+      - id: "as-7309"
+        prompt: { en: "The tiger eats fish.", hi: "बाघ मछली खाता है।" }
+        answer: true
+      - id: "as-7310"
+        prompt: { en: "What does the elephant eat?", hi: "हाथी क्या खाता है?" }
+        options:
+          - { en: "Bananas", hi: "केले" }
+          - { en: "Fish", hi: "मछली" }
+          - { en: "Rice", hi: "चावल" }
+        answer: 1
+      - id: "as-7311"
+        prompt: { en: "Which animal eats bananas?", hi: "कौन-सा जानवर केले खाता है?" }
+        options:
+          - { en: "Tiger", hi: "बाघ" }
+          - { en: "Monkey", hi: "बंदर" }
+          - { en: "Cow", hi: "गाय" }
+        answer: 2

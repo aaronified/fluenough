@@ -1,0 +1,69 @@
+schema: 1
+id: "as-bn-reading-shopping"
+name: "পড়া: কেনাকাটা"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-bargaining"
+    title: "একটা দোকানে দরদাম"
+    theme: "shopping"
+    sentences:
+      - text: "এইটো কিমান?"
+        reading: "eitu kimān?"
+      - text: "দাম বহুত বেছি।"
+        reading: "dām bohut besi."
+      - text: "বাৰু, আমি দুটা কিনোঁ।"
+        reading: "bāru, āmi dutā kinum̐."
+      - text: "ঠিক আছে।"
+        reading: "thik āse."
+    questions:
+      - id: "as-2667"
+        prompt: { en: "The buyer says the price is too high.", bn: "ক্রেতা বলেন, দাম খুব বেশি।" }
+        answer: true
+      - id: "as-2668"
+        prompt: { en: "How many does the buyer take?", bn: "ক্রেতা ক'টা নেন?" }
+        options:
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Five", bn: "পাঁচটা" }
+          - { en: "Nothing", bn: "একটাও না" }
+        answer: 1
+      - id: "as-2669"
+        prompt: { en: "Does the buyer agree in the end?", bn: "শেষে ক্রেতা কি রাজি হন?" }
+        options:
+          - { en: "Yes, all right", bn: "হ্যাঁ, ঠিক আছে" }
+          - { en: "No, never", bn: "না, কখনওই না" }
+        answer: 1
+  - id: "as-price-list"
+    title: "একটা দোকানের দামের তালিকা"
+    theme: "shopping"
+    sentences:
+      - text: "চাউল কিলো পঞ্চাশ টকা।"
+        reading: "sāul kilo pônsāx tôkā."
+      - text: "দাইল কিলো এশ টকা।"
+        reading: "dāil kilo ex tôkā."
+      - text: "আজি বিক্ৰী আছে।"
+        reading: "āzi bikri āse."
+      - text: "প্লাষ্টিকৰ মোনা নাই।"
+        reading: "plāxtikôr munā nāi."
+    questions:
+      - id: "as-2670"
+        prompt: { en: "Rice costs fifty rupees a kilo.", bn: "চালের দাম কিলো প্রতি পঞ্চাশ টাকা।" }
+        answer: true
+      - id: "as-2671"
+        prompt: { en: "What does lentil cost a kilo?", bn: "এক কিলো ডালের দাম কত?" }
+        options:
+          - { en: "Fifty rupees", bn: "পঞ্চাশ টাকা" }
+          - { en: "One hundred rupees", bn: "একশো টাকা" }
+          - { en: "Two hundred rupees", bn: "দুশো টাকা" }
+        answer: 2
+      - id: "as-2672"
+        prompt: { en: "What is not sold here?", bn: "এখানে কী বিক্রি হয় না?" }
+        options:
+          - { en: "Rice", bn: "চাল" }
+          - { en: "Plastic bags", bn: "প্লাস্টিকের ব্যাগ" }
+          - { en: "Lentils", bn: "ডাল" }
+        answer: 2

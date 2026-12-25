@@ -1,0 +1,67 @@
+schema: 1
+id: "as-hi-reading-indefinites"
+name: "पढ़ना: कोई, कुछ, कहीं: अनिश्चयवाचक शब्द"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-someone-somewhere"
+    title: "किसी व्यक्ति, किसी चीज़ और किसी जगह की बात"
+    sentences:
+      - text: "কোনোবা ইয়াত আছে।"
+        reading: "kunubā iyāt āse."
+      - text: "মোৰ কিবা লাগে।"
+        reading: "mur kibā lāge."
+      - text: "কতোবা যাবলৈ লাগে।"
+        reading: "kôtubā zābôôlôi lāge."
+      - text: "কেতিয়াবা আহিবা।"
+        reading: "ketiyābā āhibā."
+    questions:
+      - id: "as-3787"
+        prompt: { en: "Someone is here.", hi: "कोई यहाँ है।" }
+        answer: true
+      - id: "as-3788"
+        prompt: { en: "What does the speaker need?", hi: "बोलने वाले को क्या चाहिए?" }
+        options:
+          - { en: "Something", hi: "कुछ" }
+          - { en: "Nothing", hi: "कुछ भी नहीं" }
+          - { en: "Money", hi: "पैसे" }
+        answer: 1
+      - id: "as-3789"
+        prompt: { en: "When will the other person come?", hi: "दूसरा व्यक्ति कब आएगा?" }
+        options:
+          - { en: "Never", hi: "कभी नहीं" }
+          - { en: "Sometime", hi: "कभी" }
+          - { en: "Yesterday", hi: "बीते कल" }
+        answer: 2
+  - id: "as-lost-property-notice"
+    title: "किसी की खोई हुई चीज़ की सूचना"
+    sentences:
+      - text: "কোনোবাই এটা বেগ হেৰুৱাইছে।"
+        reading: "kunubāi etā beg heruwāise."
+      - text: "বেগত কিবা আছে।"
+        reading: "begôt kibā āse."
+      - text: "কোনেও দেখিছে নেকি?"
+        reading: "kuneu dekhise neki?"
+      - text: "ক'তো পাইছে নেকি?"
+        reading: "kotu pāise neki?"
+    questions:
+      - id: "as-3790"
+        prompt: { en: "Someone lost a bag.", hi: "किसी का बैग खो गया है।" }
+        answer: true
+      - id: "as-3791"
+        prompt: { en: "Is there something in the bag?", hi: "क्या बैग में कुछ है?" }
+        options:
+          - { en: "Yes", hi: "हाँ" }
+          - { en: "No", hi: "नहीं" }
+        answer: 1
+      - id: "as-3792"
+        prompt: { en: "What does the notice ask?", hi: "सूचना में क्या पूछा गया है?" }
+        options:
+          - { en: "Whether anyone has seen the bag", hi: "क्या किसी ने बैग देखा है" }
+          - { en: "Whether anyone wants the bag", hi: "क्या किसी को बैग चाहिए" }
+          - { en: "Whether the bag is for sale", hi: "क्या बैग बिकाऊ है" }
+        answer: 1

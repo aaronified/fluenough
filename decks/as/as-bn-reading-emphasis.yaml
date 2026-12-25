@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-emphasis"
+name: "পড়া: খুব, সত্যিই, একেবারে: বিশেষণে জোর দেওয়া"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-only-this-one"
+    title: "একটা জিনিসই নেবেন বলে জোর দেওয়া"
+    sentences:
+      - text: "এইটো অতি ভাল।"
+        reading: "eitu ôti bhāl."
+      - text: "সেইটো একেবাৰে বেয়া।"
+        reading: "seitu ekebāre beyā."
+      - text: "মই এইটোৱেই লওঁ।"
+        reading: "moi eituwei lôum̐."
+      - text: "আন নালাগে।"
+        reading: "ān nālāge."
+    questions:
+      - id: "as-3850"
+        prompt: { en: "This one is very good.", bn: "এটা খুব ভালো।" }
+        answer: true
+      - id: "as-3851"
+        prompt: { en: "What is said about that one?", bn: "সেটার সম্পর্কে কী বলা হয়েছে?" }
+        options:
+          - { en: "Very good", bn: "খুব ভালো" }
+          - { en: "Totally bad", bn: "একেবারে বাজে" }
+          - { en: "Very small", bn: "খুব ছোট" }
+        answer: 2
+      - id: "as-3852"
+        prompt: { en: "Which one does the speaker choose?", bn: "বক্তা কোনটা বেছে নেন?" }
+        options:
+          - { en: "That one", bn: "সেটা" }
+          - { en: "This one", bn: "এটা" }
+          - { en: "Neither", bn: "কোনওটাই না" }
+        answer: 2
+  - id: "as-advert-slogans"
+    title: "বিজ্ঞাপনের ছোট ছোট স্লোগান"
+    sentences:
+      - text: "অতি সস্তা, অতি ভাল।"
+        reading: "ôti xôstā, ôti bhāl."
+      - text: "সঁচাকৈ নতুন স্বাদ।"
+        reading: "sôm̐sākôi notun sād."
+      - text: "একেবাৰে নিৰাপদ।"
+        reading: "ekebāre nirāpôd."
+      - text: "আজিয়েই কিনক।"
+        reading: "āziyei kinôk."
+    questions:
+      - id: "as-3853"
+        prompt: { en: "The product is very cheap.", bn: "জিনিসটা খুব সস্তা।" }
+        answer: true
+      - id: "as-3854"
+        prompt: { en: "What is promised about the taste?", bn: "স্বাদ নিয়ে কী কথা দেওয়া হয়েছে?" }
+        options:
+          - { en: "It is new", bn: "স্বাদটা নতুন" }
+          - { en: "It is bad", bn: "স্বাদটা বাজে" }
+          - { en: "It is sour", bn: "স্বাদটা টক" }
+        answer: 1
+      - id: "as-3855"
+        prompt: { en: "When should you buy it?", bn: "কখন কিনতে হবে?" }
+        options:
+          - { en: "Today", bn: "আজই" }
+          - { en: "Never", bn: "কখনও না" }
+          - { en: "Last year", bn: "গত বছর" }
+        answer: 1

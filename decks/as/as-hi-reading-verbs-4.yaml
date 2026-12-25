@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-verbs-4"
+name: "पढ़ना: कहानी की क्रियाएँ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-what-happened-next"
+    title: "एक लंबी कहानी, हर कदम क्रम से"
+    theme: "verbs-4"
+    sentences:
+      - text: "এদিন এজন ৰাজকুমাৰ আহিল।"
+        reading: "edin ezôn rāzokumār āhil."
+      - text: "তাৰ পাছত দৈত্যই খেদিলে।"
+        reading: "tār pāsôt dôityoi khedile."
+      - text: "শেষত ৰাজকুমাৰে বাচিল।"
+        reading: "xexôt rāzokumāre bāsil."
+      - text: "এইটোৱে গল্পৰ শেষ।"
+        reading: "eituwe gôlpôr xex."
+    questions:
+      - id: "as-3907"
+        prompt: { en: "The prince came one day.", hi: "एक दिन राजकुमार आया।" }
+        answer: true
+      - id: "as-3908"
+        prompt: { en: "Who chased the prince?", hi: "राजकुमार का पीछा किसने किया?" }
+        options:
+          - { en: "The giant", hi: "दैत्य ने" }
+          - { en: "The farmer", hi: "किसान ने" }
+          - { en: "The teacher", hi: "शिक्षक ने" }
+        answer: 1
+      - id: "as-3909"
+        prompt: { en: "What happened at the end?", hi: "आखिर में क्या हुआ?" }
+        options:
+          - { en: "The prince died", hi: "राजकुमार मर गया" }
+          - { en: "The prince survived", hi: "राजकुमार बच गया" }
+          - { en: "Nothing", hi: "कुछ नहीं हुआ" }
+        answer: 2
+  - id: "as-short-story"
+    title: "एक मोड़ वाली छोटी कहानी"
+    theme: "verbs-4"
+    sentences:
+      - text: "এটা ৰাক্ষস বনত থাকিছিল।"
+        reading: "etā rākkhôx bônôt thākisil."
+      - text: "এদিন সি জংগলৰ পৰা ওলাল।"
+        reading: "edin si zôṅgôlôr pôrā ulāl."
+      - text: "মানুহ সকলো ভয় খালে।"
+        reading: "mānuh sôkôlu bhôy khāle."
+      - text: "কিন্তু এজনী ছাত্ৰীয়ে সাহস কৰিলে।"
+        reading: "kintu ezoni sātriye xāhôx korile."
+    questions:
+      - id: "as-3910"
+        prompt: { en: "A demon lived in the forest.", hi: "जंगल में एक राक्षस रहता था।" }
+        answer: true
+      - id: "as-3911"
+        prompt: { en: "How did the people feel?", hi: "लोगों को कैसा लगा?" }
+        options:
+          - { en: "Happy", hi: "खुशी हुई" }
+          - { en: "Afraid", hi: "डर लगा" }
+          - { en: "Bored", hi: "ऊब हुई" }
+        answer: 2
+      - id: "as-3912"
+        prompt: { en: "Who was brave?", hi: "हिम्मत किसने दिखाई?" }
+        options:
+          - { en: "A girl student", hi: "एक छात्रा ने" }
+          - { en: "The demon", hi: "राक्षस ने" }
+          - { en: "The king", hi: "राजा ने" }
+        answer: 1

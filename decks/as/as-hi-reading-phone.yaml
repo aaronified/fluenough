@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-phone"
+name: "पढ़ना: फ़ोन"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-phone-call"
+    title: "एक फ़ोन कॉल"
+    theme: "phone"
+    sentences:
+      - text: "হেল্লো, মই বাহিৰত।"
+        reading: "hellu, moi bāhirôt."
+      - text: "আজি তুমি খালী নেকি?"
+        reading: "āzi tumi khāli neki?"
+      - text: "তেতিয়া ফোন কৰিম।"
+        reading: "tetiyā phon korim."
+      - text: "নেটৱৰ্ক ভাল নাই।"
+        reading: "netôwôrk bhāl nāi."
+    questions:
+      - id: "as-2970"
+        prompt: { en: "The speaker is outside.", hi: "बोलने वाले बाहर हैं।" }
+        answer: true
+      - id: "as-2971"
+        prompt: { en: "What is the speaker going to do?", hi: "बोलने वाले आगे क्या करेंगे?" }
+        options:
+          - { en: "Call later", hi: "बाद में फ़ोन करेंगे" }
+          - { en: "Send a letter", hi: "चिट्ठी भेजेंगे" }
+          - { en: "Sleep", hi: "सो जाएँगे" }
+        answer: 1
+      - id: "as-2972"
+        prompt: { en: "How is the network?", hi: "नेटवर्क कैसा है?" }
+        options:
+          - { en: "Good", hi: "अच्छा" }
+          - { en: "Not good", hi: "अच्छा नहीं" }
+          - { en: "Very fast", hi: "बहुत तेज़" }
+        answer: 2
+  - id: "as-text-messages"
+    title: "दोस्तों के बीच टेक्स्ट मैसेज"
+    theme: "phone"
+    sentences:
+      - text: "কি খবৰ?"
+        reading: "ki khôbôr?"
+      - text: "মেচেজ পাইছোঁ।"
+        reading: "mesez pāisum̐."
+      - text: "আজি বতৰ ভাল।"
+        reading: "āzi bôtôr bhāl."
+      - text: "কাইলৈ দেখা কৰোঁ।"
+        reading: "kāilôi dekhā kôrum̐."
+    questions:
+      - id: "as-2973"
+        prompt: { en: "One friend has received a message.", hi: "एक दोस्त को मैसेज मिला है।" }
+        answer: true
+      - id: "as-2974"
+        prompt: { en: "What is the weather like today?", hi: "आज मौसम कैसा है?" }
+        options:
+          - { en: "Bad", hi: "खराब" }
+          - { en: "Good", hi: "अच्छा" }
+          - { en: "Wet", hi: "गीला" }
+        answer: 2
+      - id: "as-2975"
+        prompt: { en: "When will they meet?", hi: "वे कब मिलेंगे?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Tomorrow", hi: "कल" }
+          - { en: "Never", hi: "कभी नहीं" }
+        answer: 2

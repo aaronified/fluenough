@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-health"
+name: "पढ़ना: सेहत और फ़िटनेस"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-doctor-call"
+    title: "डॉक्टर को फ़ोन"
+    theme: "health"
+    sentences:
+      - text: "ডাক্তৰ, মই অসুস্থ।"
+        reading: "dāktôr, moi ôxusth."
+      - text: "শক্তি নাই আৰু নিদ্ৰা নাই।"
+        reading: "xokti nāi āru nidrā nāi."
+      - text: "আজি ব্যায়াম নকৰিলোঁ।"
+        reading: "āzi byāyām nôkorilum̐."
+      - text: "কালি আহিম।"
+        reading: "kāli āhim."
+    questions:
+      - id: "as-3187"
+        prompt: { en: "The speaker is unwell.", hi: "बोलने वाले की तबीयत ठीक नहीं है।" }
+        answer: true
+      - id: "as-3188"
+        prompt: { en: "What is missing?", hi: "किस चीज़ की कमी है?" }
+        options:
+          - { en: "Strength and sleep", hi: "ताकत और नींद" }
+          - { en: "Money and food", hi: "पैसे और खाना" }
+          - { en: "Water and light", hi: "पानी और रोशनी" }
+        answer: 1
+      - id: "as-3189"
+        prompt: { en: "When will the speaker come?", hi: "बोलने वाले कब आएँगे?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Yesterday", hi: "बीता हुआ कल" }
+          - { en: "Tomorrow", hi: "आने वाला कल" }
+        answer: 3
+  - id: "as-clinic-notice"
+    title: "क्लिनिक में लगी सूचना"
+    theme: "health"
+    sentences:
+      - text: "প্ৰতিদিনে পানী খাওক।"
+        reading: "protidine pāni khāuk."
+      - text: "স্বাস্থ্যকৰ খাদ্য খাওক।"
+        reading: "sāsthyôkôr khādy khāuk."
+      - text: "ব্যায়াম কৰক।"
+        reading: "byāyām kôrôk."
+      - text: "বিশ্ৰাম লওক।"
+        reading: "bixrām lôuk."
+    questions:
+      - id: "as-3190"
+        prompt: { en: "The notice asks people to drink water.", hi: "सूचना में लोगों से पानी पीने को कहा गया है।" }
+        answer: true
+      - id: "as-3191"
+        prompt: { en: "What kind of food is asked for?", hi: "किस तरह का खाना खाने को कहा गया है?" }
+        options:
+          - { en: "Healthy", hi: "सेहतमंद" }
+          - { en: "Sweet", hi: "मीठा" }
+          - { en: "Spicy", hi: "मसालेदार" }
+        answer: 1
+      - id: "as-3192"
+        prompt: { en: "What else is asked?", hi: "और क्या करने को कहा गया है?" }
+        options:
+          - { en: "Exercise", hi: "व्यायाम" }
+          - { en: "Sleep only", hi: "सिर्फ़ सोना" }
+          - { en: "Shouting", hi: "चिल्लाना" }
+        answer: 1

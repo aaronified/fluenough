@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-relative"
+name: "পড়া: যে, যেটা: যে-সে দিয়ে বাক্য"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-the-man-who-came"
+    title: "যে লোকটা এসেছিল"
+    sentences:
+      - text: "যি মানুহ আহিল, তেওঁ মোৰ ককাই।"
+        reading: "zi mānuh āhil, teum̐ mur kôkāi."
+      - text: "যি গাড়ী আছে, সেইটো নতুন।"
+        reading: "zi gāri āse, seitu notun."
+      - text: "যিজন ছাত্ৰ পঢ়ে, তেওঁ ভাল।"
+        reading: "zizôn sātrô pôrhe, teum̐ bhāl."
+      - text: "যি কিতাপ ভাল, সেইটো লওঁ।"
+        reading: "zi kitāp bhāl, seitu lôum̐."
+    questions:
+      - id: "as-3236"
+        prompt: { en: "The man who came is the speaker's elder brother.", bn: "যিনি এসেছিলেন তিনি বক্তার দাদা।" }
+        answer: true
+      - id: "as-3237"
+        prompt: { en: "What is the new thing?", bn: "কোন জিনিসটা নতুন?" }
+        options:
+          - { en: "The car", bn: "গাড়ি" }
+          - { en: "The house", bn: "বাড়ি" }
+          - { en: "The book", bn: "বই" }
+        answer: 1
+      - id: "as-3238"
+        prompt: { en: "What does the speaker take?", bn: "বক্তা কী নেন?" }
+        options:
+          - { en: "The car", bn: "গাড়ি" }
+          - { en: "The book", bn: "বই" }
+          - { en: "The bag", bn: "ব্যাগ" }
+        answer: 2
+  - id: "as-shop-reviews"
+    title: "একটা দোকান নিয়ে ছোট ছোট মতামত"
+    sentences:
+      - text: "যি দোকান ডাঙৰ, সেইটো ভাল।"
+        reading: "zi dukān dāṅôr, seitu bhāl."
+      - text: "যি দোকানী হাঁহে, তেওঁ ভাল।"
+        reading: "zi dukāni hām̐he, teum̐ bhāl."
+      - text: "যি বজাৰ সৰু, সেইটো বেয়া।"
+        reading: "zi bôzār soru, seitu beyā."
+      - text: "সকলো যি মানুহ আহে, তেওঁলোক খুচীয়া।"
+        reading: "sôkôlu zi mānuh āhe, teum̐luk khusiyā."
+    questions:
+      - id: "as-3239"
+        prompt: { en: "The big shop is good.", bn: "বড় দোকানটা ভালো।" }
+        answer: true
+      - id: "as-3240"
+        prompt: { en: "What does the reviewer say about the small market?", bn: "ছোট বাজার নিয়ে সমালোচক কী বলেন?" }
+        options:
+          - { en: "It is good", bn: "বাজারটা ভালো" }
+          - { en: "It is bad", bn: "বাজারটা খারাপ" }
+          - { en: "It is new", bn: "বাজারটা নতুন" }
+        answer: 2
+      - id: "as-3241"
+        prompt: { en: "How are the people who come?", bn: "যারা আসে তারা কেমন?" }
+        options:
+          - { en: "Happy", bn: "খুশি" }
+          - { en: "Angry", bn: "রাগী" }
+          - { en: "Afraid", bn: "ভীত" }
+        answer: 1

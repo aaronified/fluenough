@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-reported-speech"
+name: "পড়া: সে বলল যে: পরোক্ষ উক্তি"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-he-said-that"
+    title: "তৃতীয় কেউ কী বলেছে তা কাউকে জানানো"
+    sentences:
+      - text: "তেওঁ আহিব বুলি সি কৈছিল।"
+        reading: "teum̐ āhibô buli si kôisil."
+      - text: "সি মিছা বুলি মই ভাবিছিলোঁ।"
+        reading: "si misā buli moi bhābisilum̐."
+      - text: "তুমি আহিবা বুলি তাই জানিছিল।"
+        reading: "tumi āhibā buli tāi zānisil."
+      - text: "এইটো ঠিক বুলি মই বুজিছোঁ।"
+        reading: "eitu thik buli moi buzisum̐."
+    questions:
+      - id: "as-3996"
+        prompt: { en: "He said that he would come.", bn: "সে বলেছিল যে তিনি আসবেন।" }
+        answer: true
+      - id: "as-3997"
+        prompt: { en: "What did the speaker think?", bn: "বক্তা কী ভেবেছিলেন?" }
+        options:
+          - { en: "That he is honest", bn: "সে সৎ" }
+          - { en: "That he is lying", bn: "সে মিথ্যে বলছে" }
+          - { en: "That he is ill", bn: "সে অসুস্থ" }
+        answer: 2
+      - id: "as-3998"
+        prompt: { en: "What does the speaker understand?", bn: "বক্তা কী বোঝেন?" }
+        options:
+          - { en: "Nothing", bn: "কিছুই না" }
+          - { en: "That it is right", bn: "এটা ঠিক" }
+          - { en: "The price", bn: "দাম" }
+        answer: 2
+  - id: "as-message-thread"
+    title: "কার কী বলা, সেটা জানিয়ে মেসেজের পর মেসেজ"
+    sentences:
+      - text: "বাছ দেৰি বুলি বন্ধুৱে কয়।"
+        reading: "bās deri buli bondhuwe kôy."
+      - text: "ঠিক আছে বুলি মই কৈছিলোঁ।"
+        reading: "thik āse buli moi kôisilum̐."
+      - text: "আমি যাম বুলি তাই শুনিছে।"
+        reading: "āmi zām buli tāi xunise."
+      - text: "বাছ দেৰি বুলি এতিয়া সকলোৱে জানে।"
+        reading: "bās deri buli etiyā sôkôluwe zāne."
+    questions:
+      - id: "as-3999"
+        prompt: { en: "The friend says the bus is late.", bn: "বন্ধু বলে, বাস দেরি করছে।" }
+        answer: true
+      - id: "as-4000"
+        prompt: { en: "What did the writer say?", bn: "লেখক কী বলেছিলেন?" }
+        options:
+          - { en: "It is all right", bn: "ঠিক আছে" }
+          - { en: "It is wrong", bn: "ভুল হয়েছে" }
+          - { en: "It is late", bn: "দেরি হয়েছে" }
+        answer: 1
+      - id: "as-4001"
+        prompt: { en: "Who knows everything now?", bn: "এখন কে সব জানে?" }
+        options:
+          - { en: "Nobody", bn: "কেউ না" }
+          - { en: "Everyone", bn: "সবাই" }
+          - { en: "The bus", bn: "বাস" }
+        answer: 2

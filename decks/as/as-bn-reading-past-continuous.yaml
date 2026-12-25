@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-past-continuous"
+name: "পড়া: করছিল: ঘটমান অতীত"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-what-was-happening"
+    title: "তখন কী হচ্ছিল"
+    sentences:
+      - text: "আমি তেতিয়া ভাত খাই আছিলো।"
+        reading: "āmi tetiyā bhāt khāi āsilu."
+      - text: "মই কিতাপ পঢ়ি আছিলোঁ।"
+        reading: "moi kitāp porhi āsilum̐."
+      - text: "তাই গীত গাই আছিল।"
+        reading: "tāi git gāi āsil."
+      - text: "সি শুই আছিল।"
+        reading: "si xui āsil."
+    questions:
+      - id: "as-2839"
+        prompt: { en: "The speaker was eating rice.", bn: "বক্তা ভাত খাচ্ছিলেন।" }
+        answer: true
+      - id: "as-2840"
+        prompt: { en: "What was the speaker reading?", bn: "বক্তা কী পড়ছিলেন?" }
+        options:
+          - { en: "A book", bn: "বই" }
+          - { en: "A letter", bn: "চিঠি" }
+          - { en: "A sign", bn: "সাইনবোর্ড" }
+        answer: 1
+      - id: "as-2841"
+        prompt: { en: "What was he doing?", bn: "সে কী করছিল?" }
+        options:
+          - { en: "Cooking", bn: "রান্না করছিল" }
+          - { en: "Lying down", bn: "শুয়ে ছিল" }
+          - { en: "Dancing", bn: "নাচছিল" }
+        answer: 2
+  - id: "as-power-cut-story"
+    title: "লোডশেডিংয়ের একটা সন্ধে"
+    sentences:
+      - text: "সেইদিনা বিজুলী নাই।"
+        reading: "xeidinā bizuli nāi."
+      - text: "আমি বাহিৰত বহি আছিলো।"
+        reading: "āmi bāhirôt bohi āsilu."
+      - text: "ল'ৰাটো গল্প কৈ আছিল।"
+        reading: "lorātu gôlp kôi āsil."
+      - text: "তেতিয়া ৰাতি হৈছিল।"
+        reading: "tetiyā rāti hôisil."
+    questions:
+      - id: "as-2842"
+        prompt: { en: "There was no electricity that day.", bn: "সেদিন বিদ্যুৎ ছিল না।" }
+        answer: true
+      - id: "as-2843"
+        prompt: { en: "Where were the people sitting?", bn: "লোকেরা কোথায় বসে ছিল?" }
+        options:
+          - { en: "Inside", bn: "ভিতরে" }
+          - { en: "Outside", bn: "বাইরে" }
+          - { en: "On the roof", bn: "ছাদে" }
+        answer: 2
+      - id: "as-2844"
+        prompt: { en: "What was the boy doing?", bn: "ছেলেটা কী করছিল?" }
+        options:
+          - { en: "Telling a story", bn: "গল্প বলছিল" }
+          - { en: "Sleeping", bn: "ঘুমোচ্ছিল" }
+          - { en: "Eating", bn: "খাচ্ছিল" }
+        answer: 1

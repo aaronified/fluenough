@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-verbs-4"
+name: "পড়া: গল্পের ক্রিয়া"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-what-happened-next"
+    title: "প্রতিটা ধাপ পরপর রেখে লম্বা গল্প বলা"
+    theme: "verbs-4"
+    sentences:
+      - text: "এদিন এজন ৰাজকুমাৰ আহিল।"
+        reading: "edin ezôn rāzokumār āhil."
+      - text: "তাৰ পাছত দৈত্যই খেদিলে।"
+        reading: "tār pāsôt dôityoi khedile."
+      - text: "শেষত ৰাজকুমাৰে বাচিল।"
+        reading: "xexôt rāzokumāre bāsil."
+      - text: "এইটোৱে গল্পৰ শেষ।"
+        reading: "eituwe gôlpôr xex."
+    questions:
+      - id: "as-3907"
+        prompt: { en: "The prince came one day.", bn: "রাজকুমার একদিন এল।" }
+        answer: true
+      - id: "as-3908"
+        prompt: { en: "Who chased the prince?", bn: "রাজকুমারকে কে তাড়া করেছিল?" }
+        options:
+          - { en: "The giant", bn: "দৈত্য" }
+          - { en: "The farmer", bn: "চাষি" }
+          - { en: "The teacher", bn: "শিক্ষক" }
+        answer: 1
+      - id: "as-3909"
+        prompt: { en: "What happened at the end?", bn: "শেষে কী হয়েছিল?" }
+        options:
+          - { en: "The prince died", bn: "রাজকুমার মারা গেল" }
+          - { en: "The prince survived", bn: "রাজকুমার বেঁচে গেল" }
+          - { en: "Nothing", bn: "কিছুই না" }
+        answer: 2
+  - id: "as-short-story"
+    title: "মোড় ঘোরা একটা ছোট গল্প"
+    theme: "verbs-4"
+    sentences:
+      - text: "এটা ৰাক্ষস বনত থাকিছিল।"
+        reading: "etā rākkhôx bônôt thākisil."
+      - text: "এদিন সি জংগলৰ পৰা ওলাল।"
+        reading: "edin si zôṅgôlôr pôrā ulāl."
+      - text: "মানুহ সকলো ভয় খালে।"
+        reading: "mānuh sôkôlu bhôy khāle."
+      - text: "কিন্তু এজনী ছাত্ৰীয়ে সাহস কৰিলে।"
+        reading: "kintu ezoni sātriye xāhôx korile."
+    questions:
+      - id: "as-3910"
+        prompt: { en: "A demon lived in the forest.", bn: "বনে একটা রাক্ষস থাকত।" }
+        answer: true
+      - id: "as-3911"
+        prompt: { en: "How did the people feel?", bn: "লোকেদের কেমন লেগেছিল?" }
+        options:
+          - { en: "Happy", bn: "আনন্দ" }
+          - { en: "Afraid", bn: "ভয়" }
+          - { en: "Bored", bn: "একঘেয়ে" }
+        answer: 2
+      - id: "as-3912"
+        prompt: { en: "Who was brave?", bn: "কে সাহস দেখিয়েছিল?" }
+        options:
+          - { en: "A girl student", bn: "একজন ছাত্রী" }
+          - { en: "The demon", bn: "রাক্ষস" }
+          - { en: "The king", bn: "রাজা" }
+        answer: 1

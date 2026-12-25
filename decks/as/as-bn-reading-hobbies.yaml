@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-hobbies"
+name: "পড়া: শখ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-weekend-hobbies"
+    title: "ছুটির দিনের শখ"
+    theme: "hobbies"
+    sentences:
+      - text: "মোৰ শখ গীত গোৱা।"
+        reading: "mur xôkh git guwā."
+      - text: "বন্ধু সাঁতুৰে।"
+        reading: "bondhu xām̐ture."
+      - text: "আমি ক্লাবত খেলোঁ।"
+        reading: "āmi klābôt khelum̐."
+      - text: "ৰাতি সংগীত শুনোঁ।"
+        reading: "rāti xoṅgit xunum̐."
+    questions:
+      - id: "as-2826"
+        prompt: { en: "The speaker likes to sing songs.", bn: "বক্তা গান গাইতে ভালোবাসেন।" }
+        answer: true
+      - id: "as-2827"
+        prompt: { en: "What does the friend do?", bn: "বন্ধু কী করে?" }
+        options:
+          - { en: "Sings", bn: "গান গায়" }
+          - { en: "Swims", bn: "সাঁতার কাটে" }
+          - { en: "Draws", bn: "ছবি আঁকে" }
+        answer: 2
+      - id: "as-2828"
+        prompt: { en: "Where do \"we\" play?", bn: "“আমরা” কোথায় খেলি?" }
+        options:
+          - { en: "At the club", bn: "ক্লাবে" }
+          - { en: "At school", bn: "স্কুলে" }
+          - { en: "At home", bn: "বাড়িতে" }
+        answer: 1
+  - id: "as-club-poster"
+    title: "একটা ক্লাবের পোস্টার"
+    theme: "hobbies"
+    sentences:
+      - text: "ক্লাবত নতুন খেল।"
+        reading: "klābôt notun khel."
+      - text: "সাঁতোৰ আৰু ফুটবল।"
+        reading: "xām̐tur āru phutôbôl."
+      - text: "বাদ্য শিকা।"
+        reading: "bādy xikā."
+      - text: "আগ্ৰহ থাকিলে আহিবা।"
+        reading: "āgrôh thākile āhibā."
+    questions:
+      - id: "as-2829"
+        prompt: { en: "The club has new games.", bn: "ক্লাবে নতুন নতুন খেলা আছে।" }
+        answer: true
+      - id: "as-2830"
+        prompt: { en: "What is taught besides games?", bn: "খেলা ছাড়া আর কী শেখানো হয়?" }
+        options:
+          - { en: "Cooking", bn: "রান্না" }
+          - { en: "Musical instruments", bn: "বাজনা" }
+          - { en: "Driving", bn: "গাড়ি চালানো" }
+        answer: 2
+      - id: "as-2831"
+        prompt: { en: "Who is invited?", bn: "কাদের ডাকা হয়েছে?" }
+        options:
+          - { en: "Those with interest", bn: "যাদের আগ্রহ আছে" }
+          - { en: "Only children", bn: "শুধু বাচ্চাদের" }
+          - { en: "Nobody", bn: "কাউকে না" }
+        answer: 1

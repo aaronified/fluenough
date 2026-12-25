@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-festivals"
+name: "पढ़ना: त्योहार और उत्सव"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-festival-days"
+    title: "त्योहार के दिन"
+    theme: "festivals"
+    sentences:
+      - text: "ব'হাগ বিহু বসন্তত।"
+        reading: "bohāg bihu bôxôntôt."
+      - text: "মেজিত জুই জ্বলে।"
+        reading: "mezit zui zôle."
+      - text: "নাচনী আৰু বিহুৱান নাচে।"
+        reading: "nāsoni āru bihuwān nāse."
+      - text: "ভোজত বহুত মানুহ।"
+        reading: "bhuzôt bohut mānuh."
+    questions:
+      - id: "as-2631"
+        prompt: { en: "Rongali Bihu is in spring.", hi: "रंगाली बिहू वसंत में होता है।" }
+        answer: true
+      - id: "as-2632"
+        prompt: { en: "What is burning at the bonfire?", hi: "अलाव में क्या जल रहा है?" }
+        options:
+          - { en: "A fire", hi: "आग" }
+          - { en: "A drum", hi: "ढोल" }
+          - { en: "Water", hi: "पानी" }
+        answer: 1
+      - id: "as-2633"
+        prompt: { en: "Who dances at the festival?", hi: "त्योहार में कौन नाचता है?" }
+        options:
+          - { en: "Only the guests", hi: "सिर्फ़ मेहमान" }
+          - { en: "The dancers", hi: "नाचने वाले" }
+          - { en: "The cooks", hi: "रसोइए" }
+        answer: 2
+  - id: "as-festival-invitation"
+    title: "त्योहार के भोज का न्योता"
+    theme: "festivals"
+    sentences:
+      - text: "আজি ভোজ আছে, তুমি আহিবা।"
+        reading: "āzi bhuz āse, tumi āhibā."
+      - text: "মই তোমাক নিমন্ত্ৰণ কৰিছোঁ।"
+        reading: "moi tumāk nimôntrôn korisum̐."
+      - text: "উপহাৰ নালাগে।"
+        reading: "upôhār nālāge."
+      - text: "ঘৰত ঢোল বাজে।"
+        reading: "ghôrôt dhul bāze."
+    questions:
+      - id: "as-2634"
+        prompt: { en: "The feast is today.", hi: "भोज आज है।" }
+        answer: true
+      - id: "as-2635"
+        prompt: { en: "What does the writer say about a gift?", hi: "लिखने वाले उपहार के बारे में क्या कहते हैं?" }
+        options:
+          - { en: "It is needed", hi: "ज़रूरी है" }
+          - { en: "It is not needed", hi: "ज़रूरी नहीं है" }
+          - { en: "It is very large", hi: "बहुत बड़ा है" }
+        answer: 2
+      - id: "as-2636"
+        prompt: { en: "What plays at the house?", hi: "घर पर क्या बजता है?" }
+        options:
+          - { en: "A drum", hi: "ढोल" }
+          - { en: "A horn", hi: "तुरही" }
+          - { en: "A radio", hi: "रेडियो" }
+        answer: 1

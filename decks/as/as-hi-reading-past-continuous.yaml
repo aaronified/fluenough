@@ -1,0 +1,68 @@
+schema: 1
+id: "as-hi-reading-past-continuous"
+name: "पढ़ना: कर रहा था: अपूर्ण भूतकाल"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-what-was-happening"
+    title: "क्या चल रहा था"
+    sentences:
+      - text: "আমি তেতিয়া ভাত খাই আছিলো।"
+        reading: "āmi tetiyā bhāt khāi āsilu."
+      - text: "মই কিতাপ পঢ়ি আছিলোঁ।"
+        reading: "moi kitāp porhi āsilum̐."
+      - text: "তাই গীত গাই আছিল।"
+        reading: "tāi git gāi āsil."
+      - text: "সি শুই আছিল।"
+        reading: "si xui āsil."
+    questions:
+      - id: "as-2839"
+        prompt: { en: "The speaker was eating rice.", hi: "बोलने वाले चावल खा रहे थे।" }
+        answer: true
+      - id: "as-2840"
+        prompt: { en: "What was the speaker reading?", hi: "बोलने वाले क्या पढ़ रहे थे?" }
+        options:
+          - { en: "A book", hi: "एक किताब" }
+          - { en: "A letter", hi: "एक चिट्ठी" }
+          - { en: "A sign", hi: "एक बोर्ड" }
+        answer: 1
+      - id: "as-2841"
+        prompt: { en: "What was he doing?", hi: "वह क्या कर रहा था?" }
+        options:
+          - { en: "Cooking", hi: "खाना पका रहा था" }
+          - { en: "Lying down", hi: "लेटा हुआ था" }
+          - { en: "Dancing", hi: "नाच रहा था" }
+        answer: 2
+  - id: "as-power-cut-story"
+    title: "बिजली गुल होने वाली एक शाम"
+    sentences:
+      - text: "সেইদিনা বিজুলী নাই।"
+        reading: "xeidinā bizuli nāi."
+      - text: "আমি বাহিৰত বহি আছিলো।"
+        reading: "āmi bāhirôt bohi āsilu."
+      - text: "ল'ৰাটো গল্প কৈ আছিল।"
+        reading: "lorātu gôlp kôi āsil."
+      - text: "তেতিয়া ৰাতি হৈছিল।"
+        reading: "tetiyā rāti hôisil."
+    questions:
+      - id: "as-2842"
+        prompt: { en: "There was no electricity that day.", hi: "उस दिन बिजली नहीं थी।" }
+        answer: true
+      - id: "as-2843"
+        prompt: { en: "Where were the people sitting?", hi: "लोग कहाँ बैठे थे?" }
+        options:
+          - { en: "Inside", hi: "अंदर" }
+          - { en: "Outside", hi: "बाहर" }
+          - { en: "On the roof", hi: "छत पर" }
+        answer: 2
+      - id: "as-2844"
+        prompt: { en: "What was the boy doing?", hi: "लड़का क्या कर रहा था?" }
+        options:
+          - { en: "Telling a story", hi: "कहानी सुना रहा था" }
+          - { en: "Sleeping", hi: "सो रहा था" }
+          - { en: "Eating", hi: "खा रहा था" }
+        answer: 1

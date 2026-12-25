@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-technology"
+name: "पढ़ना: टेक्नोलॉजी: कंप्यूटर, ऐप और इंटरनेट"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-fixing-a-phone"
+    title: "दुकान पर फ़ोन ठीक करवाना"
+    theme: "technology"
+    sentences:
+      - text: "মোৰ ফোনৰ স্ক্ৰীন ভাঙিল।"
+        reading: "mur phonôr skrin bhāṅil."
+      - text: "মেৰামতি কৰিব পাৰিবনে?"
+        reading: "merāmoti koribô pāribône?"
+      - text: "চাৰ্জাৰ নাই আৰু সংযোগ নাই।"
+        reading: "sārzār nāi āru xôṅzug nāi."
+      - text: "কালিলৈ লাগিব।"
+        reading: "kālilôi lāgibô."
+    questions:
+      - id: "as-3456"
+        prompt: { en: "The phone screen is broken.", hi: "फ़ोन की स्क्रीन टूट गई है।" }
+        answer: true
+      - id: "as-3457"
+        prompt: { en: "What is missing from the phone?", hi: "फ़ोन के साथ क्या नहीं है?" }
+        options:
+          - { en: "A charger", hi: "चार्जर" }
+          - { en: "A case", hi: "कवर" }
+          - { en: "A photo", hi: "फ़ोटो" }
+        answer: 1
+      - id: "as-3458"
+        prompt: { en: "When will the repair take?", hi: "मरम्मत कब तक हो पाएगी?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Tomorrow", hi: "कल" }
+          - { en: "A week", hi: "एक हफ़्ते में" }
+        answer: 2
+  - id: "as-app-instructions"
+    title: "फ़ोन ऐप के अंदर दिए निर्देश"
+    theme: "technology"
+    sentences:
+      - text: "প্ৰথমে ৱেবছাইট খোলক।"
+        reading: "prôthôme webôsāit khulôk."
+      - text: "তাৰ পাছত ডাউনলোড কৰক।"
+        reading: "tār pāsôt dāunôlud kôrôk."
+      - text: "ফাইল আপলোড কৰক।"
+        reading: "phāil āpôlud kôrôk."
+      - text: "পাছৱৰ্ড নিদিব।"
+        reading: "pāsôwôrd nidibô."
+    questions:
+      - id: "as-3459"
+        prompt: { en: "The first step is to open the website.", hi: "पहला कदम वेबसाइट खोलना है।" }
+        answer: true
+      - id: "as-3460"
+        prompt: { en: "What step comes after the download?", hi: "डाउनलोड के बाद कौन-सा कदम आता है?" }
+        options:
+          - { en: "Upload the file", hi: "फ़ाइल अपलोड करना" }
+          - { en: "Turn off the phone", hi: "फ़ोन बंद करना" }
+          - { en: "Break the screen", hi: "स्क्रीन तोड़ना" }
+        answer: 1
+      - id: "as-3461"
+        prompt: { en: "What should you not do?", hi: "क्या नहीं करना चाहिए?" }
+        options:
+          - { en: "Share the password", hi: "पासवर्ड बताना" }
+          - { en: "Open the website", hi: "वेबसाइट खोलना" }
+          - { en: "Download", hi: "डाउनलोड करना" }
+        answer: 1

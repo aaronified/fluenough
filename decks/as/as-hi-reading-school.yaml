@@ -1,0 +1,69 @@
+schema: 1
+id: "as-hi-reading-school"
+name: "पढ़ना: स्कूल"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-school-day"
+    title: "स्कूल का दिन"
+    theme: "school"
+    sentences:
+      - text: "মই স্কুললৈ যাওঁ।"
+        reading: "moi skulôlôi zāum̐."
+      - text: "প্ৰথমে অংক শিকোঁ।"
+        reading: "prôthôme ôṅk xikum̐."
+      - text: "তাৰ পাছত বিজ্ঞান।"
+        reading: "tār pāsôt bigyān."
+      - text: "ঘন্টা বাজিলে ঘৰলৈ যাওঁ।"
+        reading: "ghôntā bāzile ghôrôlôi zāum̐."
+    questions:
+      - id: "as-2788"
+        prompt: { en: "The speaker goes to school.", hi: "बोलने वाले स्कूल जाते हैं।" }
+        answer: true
+      - id: "as-2789"
+        prompt: { en: "What is studied first?", hi: "सबसे पहले क्या पढ़ा जाता है?" }
+        options:
+          - { en: "Science", hi: "विज्ञान" }
+          - { en: "Maths", hi: "गणित" }
+          - { en: "Geography", hi: "भूगोल" }
+        answer: 2
+      - id: "as-2790"
+        prompt: { en: "What happens when the bell rings?", hi: "घंटी बजने पर क्या होता है?" }
+        options:
+          - { en: "The speaker goes home", hi: "बोलने वाले घर जाते हैं" }
+          - { en: "The speaker sleeps", hi: "बोलने वाले सो जाते हैं" }
+          - { en: "The speaker sings", hi: "बोलने वाले गाते हैं" }
+        answer: 1
+  - id: "as-class-timetable"
+    title: "स्कूल का टाइम-टेबल"
+    theme: "school"
+    sentences:
+      - text: "প্ৰথম পাঠ: অংক।"
+        reading: "prôthôm pāth: ôṅk."
+      - text: "দ্বিতীয় পাঠ: ইংৰাজী।"
+        reading: "ditiy pāth: iṅrāzi."
+      - text: "তৃতীয় পাঠ: বিজ্ঞান।"
+        reading: "tritiy pāth: bigyān."
+      - text: "আজি গৃহকাৰ্য নাই।"
+        reading: "āzi grihôkārz nāi."
+    questions:
+      - id: "as-2791"
+        prompt: { en: "The first lesson is maths.", hi: "पहला पाठ गणित का है।" }
+        answer: true
+      - id: "as-2792"
+        prompt: { en: "What is the second lesson?", hi: "दूसरा पाठ किसका है?" }
+        options:
+          - { en: "Maths", hi: "गणित" }
+          - { en: "English", hi: "अंग्रेज़ी" }
+          - { en: "Science", hi: "विज्ञान" }
+        answer: 2
+      - id: "as-2793"
+        prompt: { en: "Is there homework today?", hi: "क्या आज होमवर्क है?" }
+        options:
+          - { en: "Yes", hi: "हाँ" }
+          - { en: "No", hi: "नहीं" }
+        answer: 2

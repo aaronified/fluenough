@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-relationships"
+name: "পড়া: সম্পর্ক: প্রতিবেশী, বন্ধু আর ধন্যবাদ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-neighbours-and-friends"
+    title: "পড়শি আর পুরনো বন্ধুদের কথা"
+    theme: "relationships"
+    sentences:
+      - text: "আমাৰ চুবুৰীয়া বহুত ভাল।"
+        reading: "āmār suburiyā bohut bhāl."
+      - text: "পুৰণি বন্ধু আজি আহিল।"
+        reading: "puroni bondhu āzi āhil."
+      - text: "আমাৰ বিশ্বাস আছে।"
+        reading: "āmār bixxāx āse."
+      - text: "আমি সকলো মিল থাকোঁ।"
+        reading: "āmi sôkôlu mil thākum̐."
+    questions:
+      - id: "as-3774"
+        prompt: { en: "The neighbours are very good.", bn: "পড়শিরা খুব ভালো।" }
+        answer: true
+      - id: "as-3775"
+        prompt: { en: "Who came today?", bn: "আজ কে এল?" }
+        options:
+          - { en: "An old friend", bn: "একজন পুরনো বন্ধু" }
+          - { en: "A teacher", bn: "একজন শিক্ষক" }
+          - { en: "A driver", bn: "একজন ড্রাইভার" }
+        answer: 1
+      - id: "as-3776"
+        prompt: { en: "What do they have between them?", bn: "ওদের মধ্যে কী আছে?" }
+        options:
+          - { en: "Trust", bn: "বিশ্বাস" }
+          - { en: "A quarrel", bn: "ঝগড়া" }
+          - { en: "Debt", bn: "ধারদেনা" }
+        answer: 1
+  - id: "as-thank-you-note"
+    title: "এক পড়শিকে লেখা ধন্যবাদের চিরকুট"
+    theme: "relationships"
+    sentences:
+      - text: "প্ৰিয় চুবুৰীয়া, ধন্যবাদ।"
+        reading: "priy suburiyā, dhônyôbād."
+      - text: "আপুনি মোক সহায় কৰিলে।"
+        reading: "āpuni muk xôhāy korile."
+      - text: "আপোনাৰ সন্মান আৰু সহানুভূতি ভাল।"
+        reading: "āpunār xônmān āru xôhānubhuti bhāl."
+      - text: "পুনৰ আহিব।"
+        reading: "punôr āhibô."
+    questions:
+      - id: "as-3777"
+        prompt: { en: "The writer thanks the neighbour.", bn: "লেখক পড়শিকে ধন্যবাদ জানান।" }
+        answer: true
+      - id: "as-3778"
+        prompt: { en: "What did the neighbour do?", bn: "পড়শি কী করেছিলেন?" }
+        options:
+          - { en: "Helped", bn: "সাহায্য করেছিলেন" }
+          - { en: "Quarrelled", bn: "ঝগড়া করেছিলেন" }
+          - { en: "Left", bn: "চলে গিয়েছিলেন" }
+        answer: 1
+      - id: "as-3779"
+        prompt: { en: "What does the writer say at the end?", bn: "শেষে লেখক কী বলেন?" }
+        options:
+          - { en: "Goodbye forever", bn: "চিরকালের মতো বিদায়" }
+          - { en: "Come again", bn: "আবার আসবেন" }
+          - { en: "Stay away", bn: "দূরে থাকবেন" }
+        answer: 2

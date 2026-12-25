@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-technology"
+name: "পড়া: প্রযুক্তি: কম্পিউটার, অ্যাপ আর ইন্টারনেট"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-fixing-a-phone"
+    title: "দোকানে ফোন সারাতে বলা"
+    theme: "technology"
+    sentences:
+      - text: "মোৰ ফোনৰ স্ক্ৰীন ভাঙিল।"
+        reading: "mur phonôr skrin bhāṅil."
+      - text: "মেৰামতি কৰিব পাৰিবনে?"
+        reading: "merāmoti koribô pāribône?"
+      - text: "চাৰ্জাৰ নাই আৰু সংযোগ নাই।"
+        reading: "sārzār nāi āru xôṅzug nāi."
+      - text: "কালিলৈ লাগিব।"
+        reading: "kālilôi lāgibô."
+    questions:
+      - id: "as-3456"
+        prompt: { en: "The phone screen is broken.", bn: "ফোনের স্ক্রিন ভেঙে গেছে।" }
+        answer: true
+      - id: "as-3457"
+        prompt: { en: "What is missing from the phone?", bn: "ফোনের কী নেই?" }
+        options:
+          - { en: "A charger", bn: "চার্জার" }
+          - { en: "A case", bn: "কভার" }
+          - { en: "A photo", bn: "ছবি" }
+        answer: 1
+      - id: "as-3458"
+        prompt: { en: "When will the repair take?", bn: "মেরামত কবে হবে?" }
+        options:
+          - { en: "Today", bn: "আজ" }
+          - { en: "Tomorrow", bn: "কাল" }
+          - { en: "A week", bn: "এক সপ্তাহ পরে" }
+        answer: 2
+  - id: "as-app-instructions"
+    title: "ফোনের একটা অ্যাপে লেখা নির্দেশ"
+    theme: "technology"
+    sentences:
+      - text: "প্ৰথমে ৱেবছাইট খোলক।"
+        reading: "prôthôme webôsāit khulôk."
+      - text: "তাৰ পাছত ডাউনলোড কৰক।"
+        reading: "tār pāsôt dāunôlud kôrôk."
+      - text: "ফাইল আপলোড কৰক।"
+        reading: "phāil āpôlud kôrôk."
+      - text: "পাছৱৰ্ড নিদিব।"
+        reading: "pāsôwôrd nidibô."
+    questions:
+      - id: "as-3459"
+        prompt: { en: "The first step is to open the website.", bn: "প্রথম ধাপ হল ওয়েবসাইট খোলা।" }
+        answer: true
+      - id: "as-3460"
+        prompt: { en: "What step comes after the download?", bn: "ডাউনলোডের পরের ধাপ কী?" }
+        options:
+          - { en: "Upload the file", bn: "ফাইল আপলোড করা" }
+          - { en: "Turn off the phone", bn: "ফোন বন্ধ করা" }
+          - { en: "Break the screen", bn: "স্ক্রিন ভাঙা" }
+        answer: 1
+      - id: "as-3461"
+        prompt: { en: "What should you not do?", bn: "কী করা উচিত নয়?" }
+        options:
+          - { en: "Share the password", bn: "পাসওয়ার্ড দেওয়া" }
+          - { en: "Open the website", bn: "ওয়েবসাইট খোলা" }
+          - { en: "Download", bn: "ডাউনলোড করা" }
+        answer: 1

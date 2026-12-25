@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-verbs-3"
+name: "पढ़ना: रोज़ के और काम"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-busy-day"
+    title: "भागदौड़ वाला दिन"
+    theme: "verbs-3"
+    sentences:
+      - text: "মই বাছৰ পৰা নামোঁ।"
+        reading: "moi bāsôr pôrā nāmum̐."
+      - text: "তাৰ পাছত ঘৰলৈ সোমাওঁ।"
+        reading: "tār pāsôt ghôrôlôi xumāum̐."
+      - text: "মই কিতাপ গুছোঁ।"
+        reading: "moi kitāp gusum̐."
+      - text: "তাৰ পাছত বাতি জ্বলাওঁ।"
+        reading: "tār pāsôt bāti zôlāum̐."
+    questions:
+      - id: "as-2937"
+        prompt: { en: "The speaker gets off the bus.", hi: "बोलने वाले बस से उतरते हैं।" }
+        answer: true
+      - id: "as-2938"
+        prompt: { en: "What does the speaker do after getting home?", hi: "बोलने वाले घर पहुँचकर क्या करते हैं?" }
+        options:
+          - { en: "Runs", hi: "दौड़ते हैं" }
+          - { en: "Tidies the books", hi: "किताबें समेटते हैं" }
+          - { en: "Shouts", hi: "चिल्लाते हैं" }
+        answer: 2
+      - id: "as-2939"
+        prompt: { en: "What does the speaker light?", hi: "बोलने वाले क्या जलाते हैं?" }
+        options:
+          - { en: "A fire", hi: "आग" }
+          - { en: "A lamp", hi: "दीया" }
+          - { en: "A candle", hi: "मोमबत्ती" }
+        answer: 2
+  - id: "as-diary-entry"
+    title: "डायरी की एक छोटी प्रविष्टि"
+    theme: "verbs-3"
+    sentences:
+      - text: "আজি মই চাবি হেৰালোঁ।"
+        reading: "āzi moi sābi herālum̐."
+      - text: "মই বল বিচাৰিলোঁ।"
+        reading: "moi bôl bisārilum̐."
+      - text: "তাৰ পাছত বন্ধু আহিল।"
+        reading: "tār pāsôt bondhu āhil."
+      - text: "আমি একেলগে দৌৰিলোঁ।"
+        reading: "āmi ekelôge dôurilum̐."
+    questions:
+      - id: "as-2940"
+        prompt: { en: "The writer lost a key today.", hi: "लिखने वाले की आज एक चाबी खो गई।" }
+        answer: true
+      - id: "as-2941"
+        prompt: { en: "What did the writer search for?", hi: "लिखने वाले ने क्या ढूँढा?" }
+        options:
+          - { en: "A key", hi: "एक चाबी" }
+          - { en: "A ball", hi: "एक गेंद" }
+          - { en: "A bag", hi: "एक बैग" }
+        answer: 2
+      - id: "as-2942"
+        prompt: { en: "What did the writer and the friend do together?", hi: "लिखने वाले और दोस्त ने मिलकर क्या किया?" }
+        options:
+          - { en: "Ran", hi: "दौड़े" }
+          - { en: "Flew", hi: "उड़े" }
+          - { en: "Sang", hi: "गाए" }
+        answer: 1

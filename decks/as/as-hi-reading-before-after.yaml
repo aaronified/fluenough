@@ -1,0 +1,68 @@
+schema: 1
+id: "as-hi-reading-before-after"
+name: "पढ़ना: किसी काम से पहले और बाद में"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-order-of-events"
+    title: "पहले और बाद में क्या होता है"
+    sentences:
+      - text: "ৰাতিপুৱা উঠাৰ পাছত চাহ খায়।"
+        reading: "rātipuwā uthār pāsôt sāh khāy."
+      - text: "খোৱাৰ আগতে দাঁত মাজা।"
+        reading: "khuwār āgôte dām̐t māzā."
+      - text: "কামৰ পাছত ঘৰলৈ যায়।"
+        reading: "kāmôr pāsôt ghôrôlôi zāy."
+      - text: "শোৱাৰ আগতে কিতাপ পঢ়ে।"
+        reading: "xuwār āgôte kitāp pôrhe."
+    questions:
+      - id: "as-3524"
+        prompt: { en: "The person drinks tea after getting up.", hi: "वह व्यक्ति उठने के बाद चाय पीता है।" }
+        answer: true
+      - id: "as-3525"
+        prompt: { en: "What is done before sleeping?", hi: "सोने से पहले क्या किया जाता है?" }
+        options:
+          - { en: "Reading", hi: "पढ़ाई" }
+          - { en: "Eating", hi: "खाना" }
+          - { en: "Running", hi: "दौड़ना" }
+        answer: 1
+      - id: "as-3526"
+        prompt: { en: "Where does the person go after work?", hi: "वह व्यक्ति काम के बाद कहाँ जाता है?" }
+        options:
+          - { en: "Home", hi: "घर" }
+          - { en: "The road", hi: "सड़क" }
+          - { en: "The sea", hi: "समुद्र" }
+        answer: 1
+  - id: "as-event-schedule"
+    title: "एक कार्यक्रम के दिन का टाइम-टेबल"
+    sentences:
+      - text: "প্ৰথমে আহা।"
+        reading: "prôthôme āhā."
+      - text: "তাৰ আগতে ভোজ।"
+        reading: "tār āgôte bhuz."
+      - text: "ভোজৰ পাছত গীত।"
+        reading: "bhuzôr pāsôt git."
+      - text: "শেষত ঘৰলৈ যোৱা।"
+        reading: "xexôt ghôrôlôi zuwā."
+    questions:
+      - id: "as-3527"
+        prompt: { en: "The feast comes before the songs.", hi: "दावत गानों से पहले होती है।" }
+        answer: true
+      - id: "as-3528"
+        prompt: { en: "What comes after the feast?", hi: "दावत के बाद क्या होता है?" }
+        options:
+          - { en: "Songs", hi: "गाने" }
+          - { en: "Sleep", hi: "सोना" }
+          - { en: "Travel", hi: "सफ़र" }
+        answer: 1
+      - id: "as-3529"
+        prompt: { en: "What happens at the end?", hi: "आखिर में क्या होता है?" }
+        options:
+          - { en: "Going home", hi: "घर जाना" }
+          - { en: "Starting work", hi: "काम शुरू करना" }
+          - { en: "Sleeping at school", hi: "स्कूल में सोना" }
+        answer: 1

@@ -1,0 +1,68 @@
+schema: 1
+id: "as-hi-reading-reported-speech"
+name: "पढ़ना: उसने कहा कि: अप्रत्यक्ष कथन"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-he-said-that"
+    title: "किसी तीसरे व्यक्ति की कही बात बताना"
+    sentences:
+      - text: "তেওঁ আহিব বুলি সি কৈছিল।"
+        reading: "teum̐ āhibô buli si kôisil."
+      - text: "সি মিছা বুলি মই ভাবিছিলোঁ।"
+        reading: "si misā buli moi bhābisilum̐."
+      - text: "তুমি আহিবা বুলি তাই জানিছিল।"
+        reading: "tumi āhibā buli tāi zānisil."
+      - text: "এইটো ঠিক বুলি মই বুজিছোঁ।"
+        reading: "eitu thik buli moi buzisum̐."
+    questions:
+      - id: "as-3996"
+        prompt: { en: "He said that he would come.", hi: "उसने कहा था कि वे आएँगे।" }
+        answer: true
+      - id: "as-3997"
+        prompt: { en: "What did the speaker think?", hi: "बोलने वाले ने क्या सोचा था?" }
+        options:
+          - { en: "That he is honest", hi: "कि वह ईमानदार है" }
+          - { en: "That he is lying", hi: "कि वह झूठ बोल रहा है" }
+          - { en: "That he is ill", hi: "कि वह बीमार है" }
+        answer: 2
+      - id: "as-3998"
+        prompt: { en: "What does the speaker understand?", hi: "बोलने वाले को क्या समझ आया है?" }
+        options:
+          - { en: "Nothing", hi: "कुछ भी नहीं" }
+          - { en: "That it is right", hi: "कि यह ठीक है" }
+          - { en: "The price", hi: "दाम" }
+        answer: 2
+  - id: "as-message-thread"
+    title: "किसी की बात आगे पहुँचाते मैसेज"
+    sentences:
+      - text: "বাছ দেৰি বুলি বন্ধুৱে কয়।"
+        reading: "bās deri buli bondhuwe kôy."
+      - text: "ঠিক আছে বুলি মই কৈছিলোঁ।"
+        reading: "thik āse buli moi kôisilum̐."
+      - text: "আমি যাম বুলি তাই শুনিছে।"
+        reading: "āmi zām buli tāi xunise."
+      - text: "বাছ দেৰি বুলি এতিয়া সকলোৱে জানে।"
+        reading: "bās deri buli etiyā sôkôluwe zāne."
+    questions:
+      - id: "as-3999"
+        prompt: { en: "The friend says the bus is late.", hi: "दोस्त कहता है कि बस लेट है।" }
+        answer: true
+      - id: "as-4000"
+        prompt: { en: "What did the writer say?", hi: "लिखने वाले ने क्या कहा था?" }
+        options:
+          - { en: "It is all right", hi: "कि सब ठीक है" }
+          - { en: "It is wrong", hi: "कि यह गलत है" }
+          - { en: "It is late", hi: "कि देर हो गई है" }
+        answer: 1
+      - id: "as-4001"
+        prompt: { en: "Who knows everything now?", hi: "यह बात अब किसे पता है?" }
+        options:
+          - { en: "Nobody", hi: "किसी को नहीं" }
+          - { en: "Everyone", hi: "सबको" }
+          - { en: "The bus", hi: "बस को" }
+        answer: 2

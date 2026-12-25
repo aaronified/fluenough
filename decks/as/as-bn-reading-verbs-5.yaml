@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-verbs-5"
+name: "পড়া: একের পর এক: তারপর কী হল"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-every-step-in-order"
+    title: "প্রতিটা ধাপ পরপর রেখে লম্বা গল্প বলা"
+    theme: "verbs-5"
+    sentences:
+      - text: "প্ৰথমে তেওঁ ঘৰত ঢুকিল।"
+        reading: "prôthôme teum̐ ghôrôt dhukil."
+      - text: "তাৰ পাছত তেওঁ চাদৰ পাতিলে।"
+        reading: "tār pāsôt teum̐ sādôr pātile."
+      - text: "পুনৰ বহিল।"
+        reading: "punôr bohil."
+      - text: "শেষত সকলো সমাপ্ত।"
+        reading: "xexôt sôkôlu xômāpt."
+    questions:
+      - id: "as-4069"
+        prompt: { en: "He entered the house first.", bn: "তিনি প্রথমে বাড়িতে ঢুকলেন।" }
+        answer: true
+      - id: "as-4070"
+        prompt: { en: "What did he spread out?", bn: "তিনি কী পাতলেন?" }
+        options:
+          - { en: "A sheet", bn: "একটা চাদর" }
+          - { en: "A net", bn: "একটা জাল" }
+          - { en: "A rug on the wall", bn: "দেওয়ালে একটা গালিচা" }
+        answer: 1
+      - id: "as-4071"
+        prompt: { en: "What is at the end?", bn: "শেষে কী হয়?" }
+        options:
+          - { en: "Everything is finished", bn: "সব শেষ হয়ে যায়" }
+          - { en: "It begins again", bn: "আবার শুরু হয়" }
+          - { en: "Nothing happens", bn: "কিছুই হয় না" }
+        answer: 1
+  - id: "as-long-diary-entry"
+    title: "সারা দিনের লম্বা ডায়েরি"
+    theme: "verbs-5"
+    sentences:
+      - text: "প্ৰথমে ঘূমৰ পৰা উঠিলোঁ।"
+        reading: "prôthôme ghumôr pôrā uthilum̐."
+      - text: "তাৰ পাছত চাহ খালোঁ।"
+        reading: "tār pāsôt sāh khālum̐."
+      - text: "শেষত কাম সমাপ্ত কৰিলোঁ।"
+        reading: "xexôt kām xômāpt korilum̐."
+      - text: "আজি ভাল দিন আছিল।"
+        reading: "āzi bhāl din āsil."
+    questions:
+      - id: "as-4072"
+        prompt: { en: "The writer got up first.", bn: "লেখক প্রথমে ঘুম থেকে উঠেছিলেন।" }
+        answer: true
+      - id: "as-4073"
+        prompt: { en: "What did the writer drink after?", bn: "তারপর লেখক কী খেলেন?" }
+        options:
+          - { en: "Tea", bn: "চা" }
+          - { en: "Milk", bn: "দুধ" }
+          - { en: "Water", bn: "জল" }
+        answer: 1
+      - id: "as-4074"
+        prompt: { en: "How was the day?", bn: "দিনটা কেমন ছিল?" }
+        options:
+          - { en: "Good", bn: "ভালো" }
+          - { en: "Bad", bn: "খারাপ" }
+          - { en: "Long", bn: "লম্বা" }
+        answer: 1

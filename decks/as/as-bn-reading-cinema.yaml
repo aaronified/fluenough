@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-cinema"
+name: "পড়া: সিনেমা: ছবি, অভিনেতা আর পর্দা"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-after-the-film"
+    title: "বন্ধুরা একটা দেখা সিনেমা নিয়ে কথা বলছে"
+    theme: "cinema"
+    sentences:
+      - text: "কালি এটা ফিল্ম দেখিলোঁ।"
+        reading: "kāli etā philm dekhilum̐."
+      - text: "নায়ক ভাল আছিল।"
+        reading: "nāyôk bhāl āsil."
+      - text: "কাহিনী দীঘল আছিল।"
+        reading: "kāhini dighôl āsil."
+      - text: "সংলাপ ভাল লাগিল।"
+        reading: "xôṅlāp bhāl lāgil."
+    questions:
+      - id: "as-3595"
+        prompt: { en: "The speaker saw a film yesterday.", bn: "বক্তা গতকাল একটা সিনেমা দেখেছেন।" }
+        answer: true
+      - id: "as-3596"
+        prompt: { en: "What did the speaker think of the hero?", bn: "নায়ককে বক্তার কেমন লেগেছে?" }
+        options:
+          - { en: "He was good", bn: "ভালো ছিলেন" }
+          - { en: "He was bad", bn: "খারাপ ছিলেন" }
+          - { en: "He was missing", bn: "ছিলেনই না" }
+        answer: 1
+      - id: "as-3597"
+        prompt: { en: "What did the speaker like?", bn: "বক্তার কী ভালো লেগেছে?" }
+        options:
+          - { en: "The dialogue", bn: "সংলাপ" }
+          - { en: "The ticket", bn: "টিকিট" }
+          - { en: "The seat", bn: "সিট" }
+        answer: 1
+  - id: "as-film-review"
+    title: "সিনেমার ছোট সমালোচনা"
+    theme: "cinema"
+    sentences:
+      - text: "এই ফিল্মটো নতুন।"
+        reading: "ei philmôtu notun."
+      - text: "দৃশ্য ধুনীয়া আৰু পৰিচালক ভাল।"
+        reading: "drixy dhuniyā āru porisālôk bhāl."
+      - text: "অভিনেত্ৰীয়ে ভাল অভিনয় কৰিছে।"
+        reading: "ôbhinetriye bhāl ôbhinôy korise."
+      - text: "মই দুটা তাৰা দিম।"
+        reading: "moi dutā tārā dim."
+    questions:
+      - id: "as-3598"
+        prompt: { en: "The film is new.", bn: "সিনেমাটা নতুন।" }
+        answer: true
+      - id: "as-3599"
+        prompt: { en: "Who is praised for good acting?", bn: "ভালো অভিনয়ের জন্য কার প্রশংসা করা হয়েছে?" }
+        options:
+          - { en: "The actress", bn: "অভিনেত্রী" }
+          - { en: "The cook", bn: "রাঁধুনি" }
+          - { en: "The driver", bn: "ড্রাইভার" }
+        answer: 1
+      - id: "as-3600"
+        prompt: { en: "How many stars does the reviewer give?", bn: "সমালোচক ক'টা তারা দেন?" }
+        options:
+          - { en: "One", bn: "একটা" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Five", bn: "পাঁচটা" }
+        answer: 2

@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-government"
+name: "पढ़ना: सरकार: दफ़्तर, फ़ॉर्म, क़ानून और चुनाव"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-at-the-office"
+    title: "अफ़सर से पूछना कि कौन-सा दस्तावेज़ चाहिए"
+    theme: "government"
+    sentences:
+      - text: "কোনটো কাগজ লাগে?"
+        reading: "kuntu kāgôz lāge?"
+      - text: "আবেদনপত্ৰ আৰু প্ৰমাণপত্ৰ।"
+        reading: "ābedônôpôtr āru prômānôpôtr."
+      - text: "মই আনিম।"
+        reading: "moi ānim."
+      - text: "কেতিয়া আহিম?"
+        reading: "ketiyā āhim?"
+    questions:
+      - id: "as-3413"
+        prompt: { en: "The speaker asks which paper is needed.", hi: "बोलने वाले पूछते हैं कि कौन-सा कागज़ चाहिए।" }
+        answer: true
+      - id: "as-3414"
+        prompt: { en: "What two papers are needed?", hi: "कौन-से दो कागज़ चाहिए?" }
+        options:
+          - { en: "A form and a certificate", hi: "एक फ़ॉर्म और एक प्रमाणपत्र" }
+          - { en: "A ticket and a bag", hi: "एक टिकट और एक बैग" }
+          - { en: "A map and a book", hi: "एक नक़्शा और एक किताब" }
+        answer: 1
+      - id: "as-3415"
+        prompt: { en: "What does the speaker ask at the end?", hi: "बोलने वाले आखिर में क्या पूछते हैं?" }
+        options:
+          - { en: "The price", hi: "दाम" }
+          - { en: "When to come back", hi: "वापस कब आना है" }
+          - { en: "The colour", hi: "रंग" }
+        answer: 2
+  - id: "as-form-instructions"
+    title: "आवेदन फ़ॉर्म पर लिखे निर्देश"
+    theme: "government"
+    sentences:
+      - text: "নাম সম্পূৰ্ণ লিখক।"
+        reading: "nām xompurn likhôk."
+      - text: "ঠিকনা লিখক।"
+        reading: "thikônā likhôk."
+      - text: "সহী কৰক।"
+        reading: "xohi kôrôk."
+      - text: "ফৰ্ম জমা দিয়ক।"
+        reading: "phôrm zômā diyôk."
+    questions:
+      - id: "as-3416"
+        prompt: { en: "The form asks for a name.", hi: "फ़ॉर्म में नाम पूछा गया है।" }
+        answer: true
+      - id: "as-3417"
+        prompt: { en: "What must be signed?", hi: "किस पर दस्तखत करने हैं?" }
+        options:
+          - { en: "The form", hi: "फ़ॉर्म पर" }
+          - { en: "The address", hi: "पते पर" }
+          - { en: "The photo", hi: "फ़ोटो पर" }
+        answer: 1
+      - id: "as-3418"
+        prompt: { en: "What must be done with the form at the end?", hi: "आखिर में फ़ॉर्म का क्या करना है?" }
+        options:
+          - { en: "Throw it away", hi: "फेंक देना है" }
+          - { en: "Hand it in", hi: "जमा करना है" }
+          - { en: "Keep it secret", hi: "छिपाकर रखना है" }
+        answer: 2

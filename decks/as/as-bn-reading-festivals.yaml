@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-festivals"
+name: "পড়া: উৎসব আর উদযাপন"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-festival-days"
+    title: "উৎসবের দিনগুলো"
+    theme: "festivals"
+    sentences:
+      - text: "ব'হাগ বিহু বসন্তত।"
+        reading: "bohāg bihu bôxôntôt."
+      - text: "মেজিত জুই জ্বলে।"
+        reading: "mezit zui zôle."
+      - text: "নাচনী আৰু বিহুৱান নাচে।"
+        reading: "nāsoni āru bihuwān nāse."
+      - text: "ভোজত বহুত মানুহ।"
+        reading: "bhuzôt bohut mānuh."
+    questions:
+      - id: "as-2631"
+        prompt: { en: "Rongali Bihu is in spring.", bn: "রঙালি বিহু বসন্তকালে হয়।" }
+        answer: true
+      - id: "as-2632"
+        prompt: { en: "What is burning at the bonfire?", bn: "অগ্নিকুণ্ডে কী জ্বলে?" }
+        options:
+          - { en: "A fire", bn: "আগুন" }
+          - { en: "A drum", bn: "ঢোল" }
+          - { en: "Water", bn: "জল" }
+        answer: 1
+      - id: "as-2633"
+        prompt: { en: "Who dances at the festival?", bn: "উৎসবে কারা নাচে?" }
+        options:
+          - { en: "Only the guests", bn: "শুধু অতিথিরা" }
+          - { en: "The dancers", bn: "নাচিয়েরা" }
+          - { en: "The cooks", bn: "রাঁধুনিরা" }
+        answer: 2
+  - id: "as-festival-invitation"
+    title: "উৎসবের ভোজের নেমন্তন্ন"
+    theme: "festivals"
+    sentences:
+      - text: "আজি ভোজ আছে, তুমি আহিবা।"
+        reading: "āzi bhuz āse, tumi āhibā."
+      - text: "মই তোমাক নিমন্ত্ৰণ কৰিছোঁ।"
+        reading: "moi tumāk nimôntrôn korisum̐."
+      - text: "উপহাৰ নালাগে।"
+        reading: "upôhār nālāge."
+      - text: "ঘৰত ঢোল বাজে।"
+        reading: "ghôrôt dhul bāze."
+    questions:
+      - id: "as-2634"
+        prompt: { en: "The feast is today.", bn: "ভোজ আজ।" }
+        answer: true
+      - id: "as-2635"
+        prompt: { en: "What does the writer say about a gift?", bn: "উপহার নিয়ে লেখক কী বলেন?" }
+        options:
+          - { en: "It is needed", bn: "উপহার লাগবে" }
+          - { en: "It is not needed", bn: "উপহার লাগবে না" }
+          - { en: "It is very large", bn: "উপহারটা খুব বড়" }
+        answer: 2
+      - id: "as-2636"
+        prompt: { en: "What plays at the house?", bn: "বাড়িতে কী বাজে?" }
+        options:
+          - { en: "A drum", bn: "ঢোল" }
+          - { en: "A horn", bn: "শিঙা" }
+          - { en: "A radio", bn: "রেডিও" }
+        answer: 1

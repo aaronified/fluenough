@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-history"
+name: "पढ़ना: इतिहास: राजा, क़िले, युद्ध और विरासत"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-fort-visit"
+    title: "गाइड एक पुराने क़िले की कहानी सुनाता है"
+    theme: "history"
+    sentences:
+      - text: "এইটো প্ৰাচীন দুৰ্গ।"
+        reading: "eitu prāsin durg."
+      - text: "আহোম ৰজাই ইয়াত শাসন কৰিছিল।"
+        reading: "āhum rôzāi iyāt xāxôn korisil."
+      - text: "যুদ্ধৰ পাছত বিজয় হ'ল।"
+        reading: "zuddhôr pāsôt bizôy hol."
+      - text: "আজি ইয়াত ঐতিহ্য আছে।"
+        reading: "āzi iyāt ôitihy āse."
+    questions:
+      - id: "as-3671"
+        prompt: { en: "The fort is ancient.", hi: "क़िला प्राचीन है।" }
+        answer: true
+      - id: "as-3672"
+        prompt: { en: "Who ruled from the fort?", hi: "इस क़िले से किसने राज किया?" }
+        options:
+          - { en: "The Ahom king", hi: "आहोम राजा" }
+          - { en: "A farmer", hi: "एक किसान" }
+          - { en: "A poet", hi: "एक कवि" }
+        answer: 1
+      - id: "as-3673"
+        prompt: { en: "What happened after the war?", hi: "युद्ध के बाद क्या हुआ?" }
+        options:
+          - { en: "A defeat", hi: "हार हुई" }
+          - { en: "A victory", hi: "जीत हुई" }
+          - { en: "Nothing", hi: "कुछ नहीं हुआ" }
+        answer: 2
+  - id: "as-museum-card"
+    title: "एक शासक के बारे में म्यूज़ियम का कार्ड"
+    theme: "history"
+    sentences:
+      - text: "এই ৰজাৰ ৰাজত্ব শান্তিপূৰ্ণ।"
+        reading: "ei rôzār rāzôtt xāntipurn."
+      - text: "তেওঁ নতুন মন্দিৰ সাজিলে।"
+        reading: "teum̐ notun mondir xāzile."
+      - text: "তেওঁৰ ৰাণী জ্ঞানী আছিল।"
+        reading: "teum̐r rāni gyāni āsil."
+      - text: "ইয়াত তেওঁৰ ছবি আছে।"
+        reading: "iyāt teum̐r sobi āse."
+    questions:
+      - id: "as-3674"
+        prompt: { en: "The king's reign was peaceful.", hi: "राजा का शासन शांति वाला था।" }
+        answer: true
+      - id: "as-3675"
+        prompt: { en: "What did the king build?", hi: "राजा ने क्या बनवाया?" }
+        options:
+          - { en: "A temple", hi: "मंदिर" }
+          - { en: "A road", hi: "सड़क" }
+          - { en: "A ship", hi: "जहाज़" }
+        answer: 1
+      - id: "as-3676"
+        prompt: { en: "What is shown in the museum?", hi: "म्यूज़ियम में क्या दिखाया गया है?" }
+        options:
+          - { en: "A picture of the king", hi: "राजा की तस्वीर" }
+          - { en: "A car", hi: "गाड़ी" }
+          - { en: "A bicycle", hi: "साइकिल" }
+        answer: 1

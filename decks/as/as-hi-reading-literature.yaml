@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-literature"
+name: "पढ़ना: साहित्य: किताबें, कविताएँ और लेखक"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-poem-read-aloud"
+    title: "शिक्षक एक छोटी कविता पढ़कर समझाते हैं"
+    theme: "literature"
+    sentences:
+      - text: "এইটো এটা ছোট কবিতা।"
+        reading: "eitu etā sut kobitā."
+      - text: "কবিয়ে ফুলৰ কথা লিখিছে।"
+        reading: "kobiye phulôr kôthā likhise."
+      - text: "ছন্দ ধুনীয়া।"
+        reading: "sônd dhuniyā."
+      - text: "অৰ্থ বুজিলে ভাল।"
+        reading: "ôrth buzile bhāl."
+    questions:
+      - id: "as-4028"
+        prompt: { en: "The poem is short.", hi: "कविता छोटी है।" }
+        answer: true
+      - id: "as-4029"
+        prompt: { en: "What does the poet write about?", hi: "कवि किस बारे में लिखते हैं?" }
+        options:
+          - { en: "Flowers", hi: "फूलों के बारे में" }
+          - { en: "Cars", hi: "गाड़ियों के बारे में" }
+          - { en: "Money", hi: "पैसों के बारे में" }
+        answer: 1
+      - id: "as-4030"
+        prompt: { en: "What is said about the rhythm?", hi: "छंद के बारे में क्या कहा गया है?" }
+        options:
+          - { en: "It is bad", hi: "खराब है" }
+          - { en: "It is lovely", hi: "सुंदर है" }
+          - { en: "It is missing", hi: "है ही नहीं" }
+        answer: 2
+  - id: "as-book-blurb"
+    title: "उपन्यास के पिछले कवर पर लिखा परिचय"
+    theme: "literature"
+    sentences:
+      - text: "এই উপন্যাসত এজন ছোৱালী আছে।"
+        reading: "ei upônyāxôt ezôn suwāli āse."
+      - text: "সি গাঁৱৰ পৰা আহিছে।"
+        reading: "si gām̐wôr pôrā āhise."
+      - text: "কাহিনী দীঘল আৰু ধুনীয়া।"
+        reading: "kāhini dighôl āru dhuniyā."
+      - text: "পাঠকে ভাল পাব।"
+        reading: "pāthôke bhāl pābô."
+    questions:
+      - id: "as-4031"
+        prompt: { en: "The novel has a girl in it.", hi: "उपन्यास में एक लड़की है।" }
+        answer: true
+      - id: "as-4032"
+        prompt: { en: "Where does she come from?", hi: "वह कहाँ से आई है?" }
+        options:
+          - { en: "A village", hi: "एक गाँव से" }
+          - { en: "A city", hi: "एक शहर से" }
+          - { en: "A ship", hi: "एक जहाज़ से" }
+        answer: 1
+      - id: "as-4033"
+        prompt: { en: "What will the reader do?", hi: "पढ़ने वाले क्या करेंगे?" }
+        options:
+          - { en: "Dislike it", hi: "नापसंद करेंगे" }
+          - { en: "Enjoy it", hi: "पसंद करेंगे" }
+          - { en: "Burn it", hi: "जला देंगे" }
+        answer: 2

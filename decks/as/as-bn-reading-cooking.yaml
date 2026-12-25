@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-cooking"
+name: "পড়া: রান্না"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-recipe-aloud"
+    title: "মুখে মুখে বলা একটা রান্না"
+    theme: "cooking"
+    sentences:
+      - text: "প্ৰথমে চুলাত কড়া দিয়া।"
+        reading: "prôthôme sulāt kôrā diyā."
+      - text: "তাত তেল দিয়া।"
+        reading: "tāt tel diyā."
+      - text: "মছলা মিহলাই দিয়া।"
+        reading: "môsôlā mihôlāi diyā."
+      - text: "ঢাকনি দি ৰাখা।"
+        reading: "dhākoni di rākhā."
+    questions:
+      - id: "as-2733"
+        prompt: { en: "The first step is to put the pan on the stove.", bn: "প্রথম ধাপে উনুনে কড়াই বসাতে হয়।" }
+        answer: true
+      - id: "as-2734"
+        prompt: { en: "What goes into the pan after the oil?", bn: "তেলের পরে কড়াইয়ে কী দিতে হয়?" }
+        options:
+          - { en: "Salt", bn: "নুন" }
+          - { en: "Spices", bn: "মশলা" }
+          - { en: "A lid", bn: "ঢাকনা" }
+        answer: 2
+      - id: "as-2735"
+        prompt: { en: "What is put on the pan at the end?", bn: "শেষে কড়াইয়ের উপর কী রাখতে হয়?" }
+        options:
+          - { en: "A lid", bn: "ঢাকনা" }
+          - { en: "A plate", bn: "থালা" }
+          - { en: "A cup", bn: "কাপ" }
+        answer: 1
+  - id: "as-recipe-card"
+    title: "রান্নার রেসিপি কার্ড"
+    theme: "cooking"
+    sentences:
+      - text: "উপকৰণ: চাউল, নিমখ, পানী।"
+        reading: "upôkôrôn: sāul, nimôkh, pāni."
+      - text: "চাউল ধোৱা।"
+        reading: "sāul dhuwā."
+      - text: "পানীত সিজা।"
+        reading: "pānit sizā."
+      - text: "পৰিবেশন কৰা।"
+        reading: "poribexôn kôrā."
+    questions:
+      - id: "as-2736"
+        prompt: { en: "Rice is the first ingredient on the card.", bn: "কার্ডে প্রথম উপকরণ চাল।" }
+        answer: true
+      - id: "as-2737"
+        prompt: { en: "What is done to the rice first?", bn: "চাল নিয়ে প্রথমে কী করা হয়?" }
+        options:
+          - { en: "It is boiled", bn: "সেদ্ধ করা হয়" }
+          - { en: "It is washed", bn: "ধোয়া হয়" }
+          - { en: "It is fried", bn: "ভাজা হয়" }
+        answer: 2
+      - id: "as-2738"
+        prompt: { en: "What is the last step?", bn: "শেষ ধাপ কোনটা?" }
+        options:
+          - { en: "Washing", bn: "ধোয়া" }
+          - { en: "Serving", bn: "পরিবেশন করা" }
+          - { en: "Boiling", bn: "সেদ্ধ করা" }
+        answer: 2

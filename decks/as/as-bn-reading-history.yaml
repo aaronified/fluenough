@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-history"
+name: "পড়া: ইতিহাস: রাজা, দুর্গ, যুদ্ধ আর ঐতিহ্য"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-fort-visit"
+    title: "এক গাইড একটা পুরনো দুর্গের গল্প বলছেন"
+    theme: "history"
+    sentences:
+      - text: "এইটো প্ৰাচীন দুৰ্গ।"
+        reading: "eitu prāsin durg."
+      - text: "আহোম ৰজাই ইয়াত শাসন কৰিছিল।"
+        reading: "āhum rôzāi iyāt xāxôn korisil."
+      - text: "যুদ্ধৰ পাছত বিজয় হ'ল।"
+        reading: "zuddhôr pāsôt bizôy hol."
+      - text: "আজি ইয়াত ঐতিহ্য আছে।"
+        reading: "āzi iyāt ôitihy āse."
+    questions:
+      - id: "as-3671"
+        prompt: { en: "The fort is ancient.", bn: "দুর্গটা প্রাচীন।" }
+        answer: true
+      - id: "as-3672"
+        prompt: { en: "Who ruled from the fort?", bn: "দুর্গ থেকে কে শাসন করতেন?" }
+        options:
+          - { en: "The Ahom king", bn: "আহোম রাজা" }
+          - { en: "A farmer", bn: "একজন চাষি" }
+          - { en: "A poet", bn: "একজন কবি" }
+        answer: 1
+      - id: "as-3673"
+        prompt: { en: "What happened after the war?", bn: "যুদ্ধের পরে কী হয়েছিল?" }
+        options:
+          - { en: "A defeat", bn: "হার" }
+          - { en: "A victory", bn: "জয়" }
+          - { en: "Nothing", bn: "কিছুই না" }
+        answer: 2
+  - id: "as-museum-card"
+    title: "এক শাসককে নিয়ে জাদুঘরের কার্ড"
+    theme: "history"
+    sentences:
+      - text: "এই ৰজাৰ ৰাজত্ব শান্তিপূৰ্ণ।"
+        reading: "ei rôzār rāzôtt xāntipurn."
+      - text: "তেওঁ নতুন মন্দিৰ সাজিলে।"
+        reading: "teum̐ notun mondir xāzile."
+      - text: "তেওঁৰ ৰাণী জ্ঞানী আছিল।"
+        reading: "teum̐r rāni gyāni āsil."
+      - text: "ইয়াত তেওঁৰ ছবি আছে।"
+        reading: "iyāt teum̐r sobi āse."
+    questions:
+      - id: "as-3674"
+        prompt: { en: "The king's reign was peaceful.", bn: "রাজার রাজত্বে শান্তি ছিল।" }
+        answer: true
+      - id: "as-3675"
+        prompt: { en: "What did the king build?", bn: "রাজা কী বানিয়েছিলেন?" }
+        options:
+          - { en: "A temple", bn: "মন্দির" }
+          - { en: "A road", bn: "রাস্তা" }
+          - { en: "A ship", bn: "জাহাজ" }
+        answer: 1
+      - id: "as-3676"
+        prompt: { en: "What is shown in the museum?", bn: "জাদুঘরে কী দেখানো হয়েছে?" }
+        options:
+          - { en: "A picture of the king", bn: "রাজার ছবি" }
+          - { en: "A car", bn: "গাড়ি" }
+          - { en: "A bicycle", bn: "সাইকেল" }
+        answer: 1

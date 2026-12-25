@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-news"
+name: "पढ़ना: ख़बरें: अख़बार, पत्रकार, चुनाव और चेतावनी"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-radio-news"
+    title: "रेडियो का छोटा समाचार बुलेटिन"
+    theme: "news"
+    sentences:
+      - text: "আজিৰ খবৰ শুনক।"
+        reading: "āzir khôbôr xunôk."
+      - text: "ৰাজধানীত নিৰ্বাচন।"
+        reading: "rāzôdhānit nirbāsôn."
+      - text: "বহুত মানুহে ভোট দিলে।"
+        reading: "bohut mānuhe bhut dile."
+      - text: "কাইলৈ বৰষুণৰ সতৰ্কবাণী।"
+        reading: "kāilôi bôroxunôr xôtôrkôbāni."
+    questions:
+      - id: "as-3267"
+        prompt: { en: "The news is about an election.", hi: "ख़बर एक चुनाव के बारे में है।" }
+        answer: true
+      - id: "as-3268"
+        prompt: { en: "Where is the election?", hi: "चुनाव कहाँ है?" }
+        options:
+          - { en: "In the capital", hi: "राजधानी में" }
+          - { en: "In the village", hi: "गाँव में" }
+          - { en: "In the forest", hi: "जंगल में" }
+        answer: 1
+      - id: "as-3269"
+        prompt: { en: "What is the warning about?", hi: "चेतावनी किस चीज़ की है?" }
+        options:
+          - { en: "Heat", hi: "गर्मी" }
+          - { en: "Rain", hi: "बारिश" }
+          - { en: "Snow", hi: "बर्फ़" }
+        answer: 2
+  - id: "as-headline-list"
+    title: "अख़बार की सुर्खियों की सूची"
+    theme: "news"
+    sentences:
+      - text: "শিৰোনাম এক: নতুন সেতু।"
+        reading: "xirunām ek: notun setu."
+      - text: "শিৰোনাম দুই: বৰষুণ বহুত।"
+        reading: "xirunām dui: bôroxun bohut."
+      - text: "শিৰোনাম তিনি: খেল জয়।"
+        reading: "xirunām tini: khel zôy."
+      - text: "শিৰোনাম চাৰি: নতুন বিদ্যালয়।"
+        reading: "xirunām sāri: notun bidyālôy."
+    questions:
+      - id: "as-3270"
+        prompt: { en: "The first headline is about a new bridge.", hi: "पहली सुर्खी एक नए पुल के बारे में है।" }
+        answer: true
+      - id: "as-3271"
+        prompt: { en: "Which headline is about a win?", hi: "कौन-सी सुर्खी एक जीत के बारे में है?" }
+        options:
+          - { en: "One", hi: "पहली" }
+          - { en: "Two", hi: "दूसरी" }
+          - { en: "Three", hi: "तीसरी" }
+        answer: 3
+      - id: "as-3272"
+        prompt: { en: "What is the fourth headline about?", hi: "चौथी सुर्खी किस बारे में है?" }
+        options:
+          - { en: "A new school", hi: "एक नया स्कूल" }
+          - { en: "A new road", hi: "एक नई सड़क" }
+          - { en: "A new car", hi: "एक नई गाड़ी" }
+        answer: 1

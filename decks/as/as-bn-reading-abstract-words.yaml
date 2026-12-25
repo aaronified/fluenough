@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-abstract-words"
+name: "পড়া: ভাবনার শব্দ: ধারণা, মূল্যবোধ, অনুভূতি আর কর্তব্য"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-discussion"
+    title: "একটা ধারণা নিয়ে ছোট আলোচনা"
+    theme: "abstract-words"
+    sentences:
+      - text: "আমাৰ মূল্যবোধ কি?"
+        reading: "āmār mulyôbudh ki?"
+      - text: "সততা আৰু সহিষ্ণুতা।"
+        reading: "xôtôtā āru xohixnutā."
+      - text: "সকলোৰে মৰ্যাদা আছে।"
+        reading: "sôkôlure môrzādā āse."
+      - text: "সেইটো নৈতিক হ'ব লাগে।"
+        reading: "seitu nôitik hobô lāge."
+    questions:
+      - id: "as-3954"
+        prompt: { en: "The discussion is about values.", bn: "আলোচনাটা মূল্যবোধ নিয়ে।" }
+        answer: true
+      - id: "as-3955"
+        prompt: { en: "Which two values are named?", bn: "কোন দুটো মূল্যবোধের কথা বলা হয়েছে?" }
+        options:
+          - { en: "Honesty and tolerance", bn: "সততা আর সহনশীলতা" }
+          - { en: "Greed and pride", bn: "লোভ আর অহংকার" }
+          - { en: "Fear and anger", bn: "ভয় আর রাগ" }
+        answer: 1
+      - id: "as-3956"
+        prompt: { en: "What must be moral?", bn: "কোনটা নৈতিক হতে হবে?" }
+        options:
+          - { en: "That", bn: "সেটা" }
+          - { en: "Nothing", bn: "কিছুই না" }
+          - { en: "Money", bn: "টাকা" }
+        answer: 1
+  - id: "as-opinion-column"
+    title: "একটা ছোট মতামত-কলাম"
+    theme: "abstract-words"
+    sentences:
+      - text: "শান্তি বহুত দৰকাৰ।"
+        reading: "xānti bohut dôrkār."
+      - text: "আমি একতাৰে থাকিব লাগে।"
+        reading: "āmi ekôtāre thākibô lāge."
+      - text: "উদাৰতা আৰু কৃতজ্ঞতা শিকক।"
+        reading: "udārôtā āru kritôgyôtā xikôk."
+      - text: "লোভ ত্যাগ কৰক।"
+        reading: "lubh tyāg kôrôk."
+    questions:
+      - id: "as-3957"
+        prompt: { en: "The column says peace is much needed.", bn: "কলামে বলা হয়েছে, শান্তি খুব দরকার।" }
+        answer: true
+      - id: "as-3958"
+        prompt: { en: "What should be learnt with generosity?", bn: "উদারতার সঙ্গে আর কী শিখতে হবে?" }
+        options:
+          - { en: "Gratitude", bn: "কৃতজ্ঞতা" }
+          - { en: "Greed", bn: "লোভ" }
+          - { en: "Pride", bn: "অহংকার" }
+        answer: 1
+      - id: "as-3959"
+        prompt: { en: "What should be given up?", bn: "কী ছাড়তে হবে?" }
+        options:
+          - { en: "Greed", bn: "লোভ" }
+          - { en: "Peace", bn: "শান্তি" }
+          - { en: "Unity", bn: "একতা" }
+        answer: 1

@@ -1,0 +1,67 @@
+schema: 1
+id: "as-bn-reading-perfect"
+name: "পড়া: পুরাঘটিত: আমি করেছি"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-what-has-happened"
+    title: "কী কী ইতিমধ্যে হয়ে গেছে"
+    sentences:
+      - text: "মই ইতিমধ্যে খাইছোঁ।"
+        reading: "moi itimôdhye khāisum̐."
+      - text: "তুমি কিতাপ পঢ়িছা নেকি?"
+        reading: "tumi kitāp porhisā neki?"
+      - text: "আমি বজাৰলৈ গৈছো।"
+        reading: "āmi bôzārôlôi gôisu."
+      - text: "সি ইতিমধ্যে আহিছে।"
+        reading: "si itimôdhye āhise."
+    questions:
+      - id: "as-2589"
+        prompt: { en: "The speaker has already eaten.", bn: "বক্তা ইতিমধ্যে খেয়ে নিয়েছেন।" }
+        answer: true
+      - id: "as-2590"
+        prompt: { en: "Where have \"we\" gone?", bn: "“আমরা” কোথায় গেছি?" }
+        options:
+          - { en: "To the market", bn: "বাজারে" }
+          - { en: "To school", bn: "স্কুলে" }
+          - { en: "To the hills", bn: "পাহাড়ে" }
+        answer: 1
+      - id: "as-2591"
+        prompt: { en: "Who has already come?", bn: "কে ইতিমধ্যে এসে গেছে?" }
+        options:
+          - { en: "Only the speaker", bn: "শুধু বক্তা" }
+          - { en: "He", bn: "সে" }
+          - { en: "Nobody", bn: "কেউ না" }
+        answer: 2
+  - id: "as-checklist-done"
+    title: "টিক দেওয়া কাজের তালিকা"
+    sentences:
+      - text: "মই কামটো কৰিছোঁ।"
+        reading: "moi kāmôtu korisum̐."
+      - text: "মই ভাত খাইছোঁ।"
+        reading: "moi bhāt khāisum̐."
+      - text: "তেওঁ শুনিছে।"
+        reading: "teum̐ xunise."
+      - text: "মই কিতাপ পঢ়িছোঁ।"
+        reading: "moi kitāp porhisum̐."
+    questions:
+      - id: "as-2592"
+        prompt: { en: "The work is done.", bn: "কাজটা হয়ে গেছে।" }
+        answer: true
+      - id: "as-2593"
+        prompt: { en: "What has the speaker read?", bn: "বক্তা কী পড়েছেন?" }
+        options:
+          - { en: "The book", bn: "বইটা" }
+          - { en: "The letter", bn: "চিঠিটা" }
+          - { en: "Nothing", bn: "কিছুই না" }
+        answer: 1
+      - id: "as-2594"
+        prompt: { en: "Has he heard it?", bn: "তিনি কি সেটা শুনেছেন?" }
+        options:
+          - { en: "Yes", bn: "হ্যাঁ" }
+          - { en: "No", bn: "না" }
+        answer: 1

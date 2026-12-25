@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-money"
+name: "पढ़ना: पैसा: बैंक, बिल, दाम और भुगतान"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-at-the-bank"
+    title: "बैंक काउंटर पर खाता खुलवाना"
+    theme: "money"
+    sentences:
+      - text: "মই এটা একাউন্ট খুলিব খুজিছোঁ।"
+        reading: "moi etā ekāunt khulibô khuzisum̐."
+      - text: "প্ৰথমে টকা জমা কৰিম।"
+        reading: "prôthôme tôkā zômā korim."
+      - text: "সুদ কিমান?"
+        reading: "xud kimān?"
+      - text: "ৰসিদ দিয়ক।"
+        reading: "roxid diyôk."
+    questions:
+      - id: "as-3984"
+        prompt: { en: "The speaker wants to open an account.", hi: "बोलने वाले एक खाता खोलना चाहते हैं।" }
+        answer: true
+      - id: "as-3985"
+        prompt: { en: "What will the speaker do first?", hi: "बोलने वाले सबसे पहले क्या करेंगे?" }
+        options:
+          - { en: "Withdraw money", hi: "पैसे निकालेंगे" }
+          - { en: "Deposit money", hi: "पैसे जमा करेंगे" }
+          - { en: "Burn money", hi: "पैसे जलाएँगे" }
+        answer: 2
+      - id: "as-3986"
+        prompt: { en: "What does the speaker ask for at the end?", hi: "बोलने वाले आखिर में क्या माँगते हैं?" }
+        options:
+          - { en: "A receipt", hi: "रसीद" }
+          - { en: "A map", hi: "नक़्शा" }
+          - { en: "A ticket", hi: "टिकट" }
+        answer: 1
+  - id: "as-bill-and-receipt"
+    title: "बिल और रसीद"
+    theme: "money"
+    sentences:
+      - text: "মোট বিল: পাঁচশ টকা।"
+        reading: "mut bil: pām̐sôx tôkā."
+      - text: "মাচুল দহ টকা।"
+        reading: "māsul dôh tôkā."
+      - text: "আপুনি নগদ দিছে।"
+        reading: "āpuni nôgôd dise."
+      - text: "ৰসিদ আপোনাৰ।"
+        reading: "roxid āpunār."
+    questions:
+      - id: "as-3987"
+        prompt: { en: "The total bill is five hundred rupees.", hi: "कुल बिल पाँच सौ रुपए का है।" }
+        answer: true
+      - id: "as-3988"
+        prompt: { en: "How much is the charge?", hi: "शुल्क कितना है?" }
+        options:
+          - { en: "Ten rupees", hi: "दस रुपए" }
+          - { en: "Fifty rupees", hi: "पचास रुपए" }
+          - { en: "Five hundred", hi: "पाँच सौ" }
+        answer: 1
+      - id: "as-3989"
+        prompt: { en: "How was the bill paid?", hi: "बिल कैसे चुकाया गया?" }
+        options:
+          - { en: "In cash", hi: "नकद" }
+          - { en: "By card", hi: "कार्ड से" }
+          - { en: "By cheque", hi: "चेक से" }
+        answer: 1

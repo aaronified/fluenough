@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-before-after"
+name: "পড়া: কোনও কাজের আগে আর পরে"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-order-of-events"
+    title: "আগে কী হয়, পরে কী হয়"
+    sentences:
+      - text: "ৰাতিপুৱা উঠাৰ পাছত চাহ খায়।"
+        reading: "rātipuwā uthār pāsôt sāh khāy."
+      - text: "খোৱাৰ আগতে দাঁত মাজা।"
+        reading: "khuwār āgôte dām̐t māzā."
+      - text: "কামৰ পাছত ঘৰলৈ যায়।"
+        reading: "kāmôr pāsôt ghôrôlôi zāy."
+      - text: "শোৱাৰ আগতে কিতাপ পঢ়ে।"
+        reading: "xuwār āgôte kitāp pôrhe."
+    questions:
+      - id: "as-3524"
+        prompt: { en: "The person drinks tea after getting up.", bn: "লোকটা ঘুম থেকে ওঠার পরে চা খায়।" }
+        answer: true
+      - id: "as-3525"
+        prompt: { en: "What is done before sleeping?", bn: "ঘুমোনোর আগে কী করা হয়?" }
+        options:
+          - { en: "Reading", bn: "পড়া" }
+          - { en: "Eating", bn: "খাওয়া" }
+          - { en: "Running", bn: "দৌড়োনো" }
+        answer: 1
+      - id: "as-3526"
+        prompt: { en: "Where does the person go after work?", bn: "কাজের পরে লোকটা কোথায় যায়?" }
+        options:
+          - { en: "Home", bn: "বাড়ি" }
+          - { en: "The road", bn: "রাস্তা" }
+          - { en: "The sea", bn: "সমুদ্র" }
+        answer: 1
+  - id: "as-event-schedule"
+    title: "একটা অনুষ্ঠানের দিনের সূচি"
+    sentences:
+      - text: "প্ৰথমে আহা।"
+        reading: "prôthôme āhā."
+      - text: "তাৰ আগতে ভোজ।"
+        reading: "tār āgôte bhuz."
+      - text: "ভোজৰ পাছত গীত।"
+        reading: "bhuzôr pāsôt git."
+      - text: "শেষত ঘৰলৈ যোৱা।"
+        reading: "xexôt ghôrôlôi zuwā."
+    questions:
+      - id: "as-3527"
+        prompt: { en: "The feast comes before the songs.", bn: "গানের আগে ভোজ হয়।" }
+        answer: true
+      - id: "as-3528"
+        prompt: { en: "What comes after the feast?", bn: "ভোজের পরে কী হয়?" }
+        options:
+          - { en: "Songs", bn: "গান" }
+          - { en: "Sleep", bn: "ঘুম" }
+          - { en: "Travel", bn: "বেড়ানো" }
+        answer: 1
+      - id: "as-3529"
+        prompt: { en: "What happens at the end?", bn: "শেষে কী হয়?" }
+        options:
+          - { en: "Going home", bn: "বাড়ি ফেরা" }
+          - { en: "Starting work", bn: "কাজ শুরু করা" }
+          - { en: "Sleeping at school", bn: "স্কুলে ঘুমোনো" }
+        answer: 1
