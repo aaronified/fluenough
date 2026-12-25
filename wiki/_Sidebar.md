@@ -31,6 +31,7 @@
 - [Translation Guide](Translation-Guide)
 - [Interface translation](Plan-Interface-Translation)
 - [Content translation](Plan-Content-Translation)
+- [Choosing languages](Plan-Language-Selection)
 
 **5. Building on iOS**
 - [iOS Build Guide](iOS-Build-Guide)
