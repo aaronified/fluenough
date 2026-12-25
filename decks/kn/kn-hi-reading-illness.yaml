@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-illness"
+name: "पढ़ना: दवा का लेबल"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (दवा के पैकेट पर लगा लेबल)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-medicine-label"
+    title: "दवा का लेबल"
+    sentences:
+      - text: "ದಿನಕ್ಕೆ ಎರಡು ಮಾತ್ರೆ."
+        reading: "dinakke eraḍu mātre."
+        ipa: "d̪inakke eraɖu maːt̪re"
+      - text: "ರಾತ್ರಿ ಊಟದ ನಂತರ ತಿನ್ನಿ."
+        reading: "rātri ūṭada nantara tinni."
+        ipa: "raːt̪ri uːʈad̪a nant̪ara t̪inni"
+      - text: "ತಲೆನೋವು ಇದ್ದರೆ ವೈದ್ಯರನ್ನು ಕೇಳಿ."
+        reading: "talenōvu iddare vaidyarannu kēḷi."
+        ipa: "t̪alenoːʋu id̪d̪are ʋaid̪jarannu keːɭi"
+      - text: "ಹುಷಾರಿಲ್ಲದಿದ್ದರೆ ವಿಶ್ರಾಂತಿ ಮಾಡಿ."
+        reading: "huṣārilladiddare viśrānti māḍi."
+        ipa: "huʂaːrillad̪id̪d̪are ʋiʃraːnt̪i maːɖi"
+      - text: "ಒಂದು ವಾರದಲ್ಲಿ ಆರೋಗ್ಯ ಗುಣವಾಗುತ್ತದೆ."
+        reading: "ondu vāradalli ārōgya guṇavāguttade."
+        ipa: "ond̪u ʋaːrad̪alli aːroːɡja ɡuɳaʋaːɡut̪t̪ad̪e"
+    questions:
+      - id: "kn-9346"
+        prompt: { en: "How many tablets a day?", hi: "दिन में कितनी गोलियाँ लेनी हैं?" }
+        options:
+          - { en: "One", hi: "एक" }
+          - { en: "Two", hi: "दो" }
+          - { en: "Three", hi: "तीन" }
+        answer: 2
+      - id: "kn-9347"
+        prompt: { en: "What should you do if you have a headache?", hi: "सिरदर्द हो, तो आपको क्या करना चाहिए?" }
+        options:
+          - { en: "Ask the doctor", hi: "डॉक्टर से पूछना" }
+          - { en: "Sing a song", hi: "गाना गाना" }
+          - { en: "Go to school", hi: "स्कूल जाना" }
+        answer: 1
+      - id: "kn-9348"
+        prompt: { en: "Your health gets better in one week.", hi: "एक हफ़्ते में आपकी सेहत ठीक हो जाती है।" }
+        answer: true

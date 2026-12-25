@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-bn-reading-weddings"
+name: "পড়া: বিয়ের কার্ড"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা ছোট একটা অনুচ্ছেদ, শুধু এই ইউনিট আর আগের ইউনিটগুলোর শব্দ দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-wedding-card"
+    title: "বিয়ের কার্ড"
+    sentences:
+      - text: "ನಮ್ಮ ಮಗಳ ಮದುವೆ ಇದೆ."
+        reading: "namma magaḷa maduve ide."
+        ipa: "namma maɡaɭa mad̪uʋe id̪e"
+      - text: "ವರ ಮತ್ತು ವಧು ಆಶೀರ್ವಾದ ಕೇಳುತ್ತಾರೆ."
+        reading: "vara mattu vadhu āśīrvāda kēḷuttāre."
+        ipa: "ʋara mat̪t̪u ʋad̪ʱu aːʃiːrʋaːd̪a keːɭut̪t̪aːre"
+      - text: "ಮಂಟಪದಲ್ಲಿ ಸಮಾರಂಭ ಇದೆ."
+        reading: "maṇṭapadalli samārambha ide."
+        ipa: "maɳʈapad̪alli samaːrambʱa id̪e"
+      - text: "ಆರತಕ್ಷತೆ ಸಂಜೆ ಏಳು ಗಂಟೆಗೆ ಇದೆ."
+        reading: "āratakṣate sañje ēḷu gaṇṭege ide."
+        ipa: "aːrat̪akʂat̪e saɲdʒe eːɭu ɡaɳʈeɡe id̪e"
+    questions:
+      - id: "kn-9718"
+        prompt: { en: "What is the time of the reception?", bn: "রিসেপশন কটায়?" }
+        options:
+          - { en: "7 in the evening", bn: "সন্ধে 7টায়" }
+          - { en: "7 in the morning", bn: "সকাল 7টায়" }
+          - { en: "10 at night", bn: "রাত 10টায়" }
+        answer: 1
+      - id: "kn-9719"
+        prompt: { en: "The bride and groom ask for blessings.", bn: "বর আর কনে আশীর্বাদ চাইছেন।" }
+        answer: true
+      - id: "kn-9720"
+        prompt: { en: "The card is for a funeral.", bn: "কার্ডটা শ্রাদ্ধের।" }
+        answer: false

@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-bn-reading-adjectives-2"
+name: "পড়া: ঘর ভাড়া"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা ছোট একটা অনুচ্ছেদ, শুধু এই ইউনিট আর আগের ইউনিটগুলোর শব্দ দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-room-to-let"
+    title: "ঘর ভাড়া দেওয়া হবে"
+    sentences:
+      - text: "ಒಂದು ಕೋಣೆ ಬಾಡಿಗೆಗೆ ಇದೆ."
+        reading: "ondu kōṇe bāḍigege ide."
+        ipa: "ond̪u koːɳe baːɖiɡeɡe id̪e"
+      - text: "ಕೋಣೆ ತುಂಬಾ ವಿಶಾಲ ಮತ್ತು ಶಾಂತ."
+        reading: "kōṇe tumbā viśāla mattu śānta."
+        ipa: "koːɳe t̪umbaː ʋiʃaːla mat̪t̪u ʃaːnt̪a"
+      - text: "ಚಿಕ್ಕ ಬಾಲ್ಕನಿ ಇದೆ."
+        reading: "cikka bālkani ide."
+        ipa: "tʃikka baːlkani id̪e"
+      - text: "ಬಚ್ಚಲುಮನೆ ಒಳಗೆ ಇದೆ."
+        reading: "baccalumane oḷage ide."
+        ipa: "batʃtʃalumane oɭaɡe id̪e"
+      - text: "ಫ್ಯಾನು ಇದೆ ಮತ್ತು ಆರಾಮ ಇದೆ."
+        reading: "phyānu ide mattu ārāma ide."
+        ipa: "pʰjaːnu id̪e mat̪t̪u aːraːma id̪e"
+    questions:
+      - id: "kn-9697"
+        prompt: { en: "How is the room?", bn: "ঘরটা কেমন?" }
+        options:
+          - { en: "Spacious and quiet", bn: "বড়সড় আর শান্ত" }
+          - { en: "Cramped and noisy", bn: "ঘিঞ্জি আর হইচইয়ে ভরা" }
+          - { en: "Dark and dirty", bn: "অন্ধকার আর নোংরা" }
+        answer: 1
+      - id: "kn-9698"
+        prompt: { en: "The balcony is large.", bn: "ব্যালকনিটা বড়।" }
+        answer: false
+      - id: "kn-9699"
+        prompt: { en: "The bathroom is inside.", bn: "বাথরুম ভিতরেই।" }
+        answer: true

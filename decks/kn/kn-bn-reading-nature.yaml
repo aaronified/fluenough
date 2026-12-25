@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-nature"
+name: "পড়া: পার্কের বোর্ড"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পার্কের কয়েকটা বোর্ড, এই ইউনিট পর্যন্ত শেখানো প্রকৃতির শব্দগুলো দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-nature-passage"
+    title: "পার্কের বোর্ড"
+    sentences:
+      - text: "ಹುಲ್ಲಿನ ಮೇಲೆ ಕುಳಿತುಕೊಳ್ಳಬೇಡಿ."
+        reading: "hullina mēle kuḷitukoḷḷabēḍi."
+        ipa: "hullina meːle kuɭit̪ukoɭɭabeːɖi"
+      - text: "ಮರ ಮತ್ತು ಎಲೆ ಮುರಿಯಬೇಡಿ."
+        reading: "mara mattu ele muriyabēḍi."
+        ipa: "mara mat̪t̪u ele murijabeːɖi"
+      - text: "ಕಲ್ಲು ಎತ್ತಬೇಡಿ."
+        reading: "kallu ettabēḍi."
+        ipa: "kallu et̪t̪abeːɖi"
+      - text: "ಪಕ್ಷಿ ಮತ್ತು ಕೀಟ ಹಿಡಿಯಬೇಡಿ."
+        reading: "pakṣi mattu kīṭa hiḍiyabēḍi."
+        ipa: "pakʂi mat̪t̪u kiːʈa hiɖijabeːɖi"
+      - text: "ಪೊಟ್ಟಣ ಡಬ್ಬಿಗೆ ಹಾಕಿ."
+        reading: "poṭṭaṇa ḍabbige hāki."
+        ipa: "poʈʈaɳa ɖabbiɡe haːki"
+    questions:
+      - id: "kn-9018"
+        prompt: { en: "What must you not do on the grass?", bn: "ঘাসের উপর কী করা বারণ?" }
+        options:
+          - { en: "Sit on it", bn: "বসা" }
+          - { en: "Water it", bn: "জল দেওয়া" }
+          - { en: "Eat it", bn: "খেয়ে ফেলা" }
+        answer: 1
+      - id: "kn-9019"
+        prompt: { en: "Birds and insects must not be caught.", bn: "পাখি আর পোকামাকড় ধরা বারণ।" }
+        answer: true
+      - id: "kn-9020"
+        prompt: { en: "Where should the packet go?", bn: "প্যাকেট কোথায় ফেলতে হবে?" }
+        options:
+          - { en: "In the box", bn: "বাক্সে" }
+          - { en: "On the grass", bn: "ঘাসে" }
+          - { en: "Into the sea", bn: "সমুদ্রে" }
+        answer: 1

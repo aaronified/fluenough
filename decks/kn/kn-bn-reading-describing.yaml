@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-describing"
+name: "পড়া: পাহাড় থেকে একটা পোস্টকার্ড"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (ছোট একটা পোস্টকার্ড: আবহাওয়া আর খাবার)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-postcard-from-the-hills"
+    title: "পাহাড় থেকে পোস্টকার্ড"
+    sentences:
+      - text: "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ."
+        reading: "nānu cennāgiddēne."
+        ipa: "naːnu tʃennaːɡid̪d̪eːne"
+      - text: "ಊರು ತುಂಬಾ ತಣ್ಣಗಿದೆ."
+        reading: "ūru tumbā taṇṇagide."
+        ipa: "uːru t̪umbaː t̪aɳɳaɡid̪e"
+      - text: "ನಾವು ಬಹಳ ಸಂತೋಷವಾಗಿದ್ದೇವೆ."
+        reading: "nāvu bahaḷa santōṣavāgiddēve."
+        ipa: "naːʋu bahaɭa sant̪oːʂaʋaːɡid̪d̪eːʋe"
+      - text: "ಊಟ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ."
+        reading: "ūṭa tumbā cennāgide."
+        ipa: "uːʈa t̪umbaː tʃennaːɡid̪e"
+      - text: "ನಾಳೆ ನಾವು ಊರಿಗೆ ಹೋಗುತ್ತೇವೆ."
+        reading: "nāḷe nāvu ūrige hōguttēve."
+        ipa: "naːɭe naːʋu uːriɡe hoːɡut̪t̪eːʋe"
+    questions:
+      - id: "kn-9337"
+        prompt: { en: "How is the town?", bn: "শহরটা কেমন?" }
+        options:
+          - { en: "Cold", bn: "ঠান্ডা" }
+          - { en: "Hot", bn: "গরম" }
+          - { en: "Dirty", bn: "নোংরা" }
+        answer: 1
+      - id: "kn-9338"
+        prompt: { en: "The writer is very happy.", bn: "লেখক খুব খুশি।" }
+        answer: true
+      - id: "kn-9339"
+        prompt: { en: "Where will they go tomorrow?", bn: "ওঁরা আগামীকাল কোথায় যাবেন?" }
+        options:
+          - { en: "To the town", bn: "শহরে" }
+          - { en: "To school", bn: "স্কুলে" }
+          - { en: "To the park", bn: "পার্কে" }
+        answer: 1

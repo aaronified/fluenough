@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-hi-reading-cinema"
+name: "पढ़ना: एक फ़िल्म की समीक्षा"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (एक छोटी फ़िल्म समीक्षा)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-film-review"
+    title: "फ़िल्म समीक्षा"
+    sentences:
+      - text: "ಈ ಸಿನಿಮಾ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ."
+        reading: "ī sinimā tumbā cennāgide."
+        ipa: "iː sinimaː t̪umbaː tʃennaːɡid̪e"
+      - text: "ನಟಿಯ ಪಾತ್ರ ತುಂಬಾ ಒಳ್ಳೆಯದು."
+        reading: "naṭiya pātra tumbā oḷḷeyadu."
+        ipa: "naʈija paːt̪ra t̪umbaː oɭɭejad̪u"
+      - text: "ಕಥೆ ಸ್ವಲ್ಪ ಕಷ್ಟವಾಗಿದೆ."
+        reading: "kathe svalpa kaṣṭavāgide."
+        ipa: "kat̪ʰe sʋalpa kaʂʈaʋaːɡid̪e"
+      - text: "ಗೀತೆಗಳು ತುಂಬಾ ಸುಂದರವಾಗಿವೆ."
+        reading: "gītegaḷu tumbā sundaravāgive."
+        ipa: "ɡiːt̪eɡaɭu t̪umbaː sund̪araʋaːɡiʋe"
+      - text: "ಪ್ರೇಕ್ಷಕರಿಗೆ ಸಂತೋಷವಾಯಿತು."
+        reading: "prēkṣakarige santōṣavāyitu."
+        ipa: "preːkʂakariɡe sant̪oːʂaʋaːjit̪u"
+    questions:
+      - id: "kn-9370"
+        prompt: { en: "What does the reviewer think of the film?", hi: "समीक्षा लिखने वाले को फ़िल्म कैसी लगी?" }
+        options:
+          - { en: "It is very good", hi: "यह बहुत अच्छी है" }
+          - { en: "It is very long", hi: "यह बहुत लंबी है" }
+          - { en: "It is very sad", hi: "यह बहुत दुखभरी है" }
+        answer: 1
+      - id: "kn-9371"
+        prompt: { en: "The story is a bit difficult.", hi: "कहानी थोड़ी मुश्किल है।" }
+        answer: true
+      - id: "kn-9372"
+        prompt: { en: "The film has no songs.", hi: "फ़िल्म में कोई गाना नहीं है।" }
+        answer: false

@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-places"
+name: "পড়া: রাস্তার বোর্ড"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (রাস্তার ধারের বোর্ড: ওষুধের দোকান, স্কুল, ব্যাঙ্ক, মন্দির)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-street-signs"
+    title: "রাস্তার বোর্ড"
+    sentences:
+      - text: "ಇಲ್ಲಿ ಶಾಲೆ ಇದೆ."
+        reading: "illi śāle ide."
+        ipa: "illi ʃaːle id̪e"
+      - text: "ಬ್ಯಾಂಕು ಮುಂದೆ ಇದೆ."
+        reading: "byāṅku munde ide."
+        ipa: "bjaːŋku mund̪e id̪e"
+      - text: "ದೇವಸ್ಥಾನ ಬಲಕ್ಕೆ ಇದೆ."
+        reading: "dēvasthāna balakke ide."
+        ipa: "d̪eːʋast̪ʰaːna balakke id̪e"
+      - text: "ಔಷಧಾಲಯ ಎಡಕ್ಕೆ ಇದೆ."
+        reading: "auṣadhālaya eḍakke ide."
+        ipa: "auʂad̪ʱaːlaja eɖakke id̪e"
+      - text: "ಶಾಲೆ ಉದ್ಯಾನದ ಹತ್ತಿರ ಇದೆ."
+        reading: "śāle udyānada hattira ide."
+        ipa: "ʃaːle ud̪jaːnad̪a hat̪t̪ira id̪e"
+    questions:
+      - id: "kn-9340"
+        prompt: { en: "What is on the right?", bn: "ডান দিকে কী আছে?" }
+        options:
+          - { en: "Temple", bn: "মন্দির" }
+          - { en: "Pharmacy", bn: "ওষুধের দোকান" }
+          - { en: "School", bn: "স্কুল" }
+        answer: 1
+      - id: "kn-9341"
+        prompt: { en: "The pharmacy is on the left.", bn: "ওষুধের দোকান বাঁ দিকে।" }
+        answer: true
+      - id: "kn-9342"
+        prompt: { en: "What is near the park?", bn: "পার্কের কাছে কী আছে?" }
+        options:
+          - { en: "The school", bn: "স্কুল" }
+          - { en: "The bank", bn: "ব্যাঙ্ক" }
+          - { en: "The temple", bn: "মন্দির" }
+        answer: 1

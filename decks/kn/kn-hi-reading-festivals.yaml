@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-festivals"
+name: "पढ़ना: त्योहार का न्योता"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-festival-invitation"
+    title: "त्योहार का न्योता"
+    sentences:
+      - text: "ನಮ್ಮ ಮನೆಯಲ್ಲಿ ದೀಪಾವಳಿ ಹಬ್ಬ ಇದೆ."
+        reading: "namma maneyalli dīpāvaḷi habba ide."
+        ipa: "namma manejalli d̪iːpaːʋaɭi habba id̪e"
+      - text: "ಬನ್ನಿ, ನಮ್ಮ ಜೊತೆ ಊಟ ಮಾಡಿ."
+        reading: "banni, namma jote ūṭa māḍi."
+        ipa: "banni namma dʒot̪e uːʈa maːɖi"
+      - text: "ಸಂಜೆ ಪೂಜೆ ಮತ್ತು ಆರತಿ ಇದೆ."
+        reading: "sañje pūje mattu ārati ide."
+        ipa: "saɲdʒe puːdʒe mat̪t̪u aːrat̪i id̪e"
+      - text: "ಹೋಳಿಗೆ ಮತ್ತು ಪಾಯಸ ಇದೆ."
+        reading: "hōḷige mattu pāyasa ide."
+        ipa: "hoːɭiɡe mat̪t̪u paːjasa id̪e"
+    questions:
+      - id: "kn-9682"
+        prompt: { en: "Which festival is the invitation for?", hi: "न्योता किस त्योहार का है?" }
+        options:
+          - { en: "Diwali", hi: "दीवाली" }
+          - { en: "Christmas", hi: "क्रिसमस" }
+          - { en: "Ugadi", hi: "उगादि" }
+        answer: 1
+      - id: "kn-9683"
+        prompt: { en: "Guests are asked to eat a meal.", hi: "मेहमानों से खाना खाने को कहा गया है।" }
+        answer: true
+      - id: "kn-9684"
+        prompt: { en: "The evening has prayers and a lamp ceremony.", hi: "शाम को पूजा और आरती है।" }
+        answer: true

@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-adverbs"
+name: "पढ़ना: आदतों का सर्वे"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-habit-survey"
+    title: "आदतों का सर्वे"
+    sentences:
+      - text: "ನಾನು ಸಾಮಾನ್ಯವಾಗಿ ಓದುತ್ತೇನೆ."
+        reading: "nānu sāmānyavāgi ōduttēne."
+        ipa: "naːnu saːmaːnjaʋaːɡi oːd̪ut̪t̪eːne"
+      - text: "ನಾನು ಆಗಾಗ ಹಾಡುತ್ತೇನೆ."
+        reading: "nānu āgāga hāḍuttēne."
+        ipa: "naːnu aːɡaːɡa haːɖut̪t̪eːne"
+      - text: "ನಾನು ಎಂದೂ ಓಡುವುದಿಲ್ಲ."
+        reading: "nānu endū ōḍuvudilla."
+        ipa: "naːnu end̪uː oːɖuʋud̪illa"
+      - text: "ನನ್ನ ಗೆಳೆಯ ಚೆನ್ನಾಗಿ ಆಡುತ್ತಾನೆ."
+        reading: "nanna geḷeya cennāgi āḍuttāne."
+        ipa: "nanna ɡeɭeja tʃennaːɡi aːɖut̪t̪aːne"
+      - text: "ಅವನು ಕೆಲವೊಮ್ಮೆ ತಡವಾಗಿ ಬರುತ್ತಾನೆ."
+        reading: "avanu kelavomme taḍavāgi baruttāne."
+        ipa: "aʋanu kelaʋomme t̪aɖaʋaːɡi barut̪t̪aːne"
+    questions:
+      - id: "kn-9667"
+        prompt: { en: "How often does the writer sing?", hi: "लिखने वाला कितनी बार गाता है?" }
+        options:
+          - { en: "Now and then", hi: "बीच-बीच में" }
+          - { en: "Never", hi: "कभी नहीं" }
+          - { en: "Always", hi: "हमेशा" }
+        answer: 1
+      - id: "kn-9668"
+        prompt: { en: "The writer never runs.", hi: "लिखने वाला कभी नहीं दौड़ता।" }
+        answer: true
+      - id: "kn-9669"
+        prompt: { en: "How does the friend play?", hi: "दोस्त कैसा खेलता है?" }
+        options:
+          - { en: "Well", hi: "अच्छा" }
+          - { en: "Badly", hi: "खराब" }
+          - { en: "Never", hi: "कभी नहीं खेलता" }
+        answer: 1

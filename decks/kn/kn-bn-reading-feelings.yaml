@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-bn-reading-feelings"
+name: "পড়া: বন্ধুকে চিঠি"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "দুশ্চিন্তা আর আশা নিয়ে বন্ধুকে লেখা ছোট একটা চিঠি, এই ইউনিট পর্যন্ত শেখানো অনুভূতির শব্দগুলো দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-feelings-passage"
+    title: "বন্ধুকে চিঠি"
+    sentences:
+      - text: "ಗೆಳೆಯ, ನನಗೆ ಈಗ ಚಿಂತೆ ಇದೆ."
+        reading: "geḷeya, nanage īga cinte ide."
+        ipa: "ɡeɭeja nanaɡe iːɡa tʃint̪e id̪e"
+      - text: "ಪರೀಕ್ಷೆಯ ಭಯ ಇದೆ."
+        reading: "parīkṣeya bhaya ide."
+        ipa: "pariːkʂeja bʱaja id̪e"
+      - text: "ನಿನ್ನ ಸಹಾಯ ಇದೆ, ನೆಮ್ಮದಿ ಆಯಿತು."
+        reading: "ninna sahāya ide, nemmadi āyitu."
+        ipa: "ninna sahaːja id̪e nemmad̪i aːjit̪u"
+      - text: "ನಿನ್ನನ್ನು ನೋಡಿ ಖುಷಿ ಆಗುತ್ತಿದೆ."
+        reading: "ninnannu nōḍi khuṣi āguttide."
+        ipa: "ninnannu noːɖi kʰuʂi aːɡut̪t̪id̪e"
+      - text: "ಬೇಗ ಬಾ."
+        reading: "bēga bā."
+        ipa: "beːɡa baː"
+    questions:
+      - id: "kn-9024"
+        prompt: { en: "What does the writer feel about the exam?", bn: "পরীক্ষা নিয়ে লেখকের কী মনে হচ্ছে?" }
+        options:
+          - { en: "Fear", bn: "ভয়" }
+          - { en: "Pride", bn: "গর্ব" }
+          - { en: "Jealousy", bn: "হিংসে" }
+        answer: 1
+      - id: "kn-9025"
+        prompt: { en: "Your help brought peace to the writer.", bn: "বন্ধুর সাহায্যে লেখক স্বস্তি পেয়েছেন।" }
+        answer: true
+      - id: "kn-9026"
+        prompt: { en: "The writer asks the friend to come soon.", bn: "লেখক বন্ধুকে তাড়াতাড়ি আসতে বলেছেন।" }
+        answer: true

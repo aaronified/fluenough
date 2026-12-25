@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-money"
+name: "पढ़ना: बिल और रसीद"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-bill-and-receipt"
+    title: "बिल और रसीद"
+    sentences:
+      - text: "ಇಲ್ಲಿ ಬಿಲ್ ಇದೆ."
+        reading: "illi bil ide."
+        ipa: "illi bil id̪e"
+      - text: "ಬಿಲ್ ನೂರು ರೂಪಾಯಿ."
+        reading: "bil nūru rūpāyi."
+        ipa: "bil nuːru ruːpaːji"
+      - text: "ನಗದು ಕೊಟ್ಟೆ, ಚಿಲ್ಲರೆ ಬಾಕಿ ಇದೆ."
+        reading: "nagadu koṭṭe, cillare bāki ide."
+        ipa: "naɡad̪u koʈʈe tʃillare baːki id̪e"
+      - text: "ರಸೀದಿ ತೆಗೆದುಕೊಳ್ಳಿ."
+        reading: "rasīdi tegedukoḷḷi."
+        ipa: "rasiːd̪i t̪eɡed̪ukoɭɭi"
+    questions:
+      - id: "kn-9730"
+        prompt: { en: "How much is the bill?", hi: "बिल कितने का है?" }
+        options:
+          - { en: "100 rupees", hi: "100 रुपये" }
+          - { en: "10 rupees", hi: "10 रुपये" }
+          - { en: "1,000 rupees", hi: "1,000 रुपये" }
+        answer: 1
+      - id: "kn-9731"
+        prompt: { en: "The customer paid in cash.", hi: "ग्राहक ने नकद पैसे दिए।" }
+        answer: true
+      - id: "kn-9732"
+        prompt: { en: "The bill is free.", hi: "बिल मुफ़्त है।" }
+        answer: false

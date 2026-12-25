@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-clothes"
+name: "পড়া: দোকানের বোর্ড"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা জামাকাপড়ের দোকানের বোর্ড, কী কী পাওয়া যায় তা লেখা, এই ইউনিট পর্যন্ত শেখানো জামাকাপড়ের শব্দগুলো দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-clothes-passage"
+    title: "দোকানের বোর্ড"
+    sentences:
+      - text: "ಇಲ್ಲಿ ಅಂಗಿ, ಪ್ಯಾಂಟ್, ಸೀರೆ ಎಲ್ಲಾ ಇದೆ."
+        reading: "illi aṅgi, pyāṇṭ, sīre ellā ide."
+        ipa: "illi aŋɡi pjaːɳʈ siːre ellaː id̪e"
+      - text: "ಶೂ ಮತ್ತು ಚಪ್ಪಲಿ ಹೊಸದು."
+        reading: "śū mattu cappali hosadu."
+        ipa: "ʃuː mat̪t̪u tʃappali hosad̪u"
+      - text: "ಕನ್ನಡಕ ಮತ್ತು ಟೋಪಿ ಇಲ್ಲಿ ಇದೆ."
+        reading: "kannaḍaka mattu ṭōpi illi ide."
+        ipa: "kannaɖaka mat̪t̪u ʈoːpi illi id̪e"
+      - text: "ಸ್ವೆಟರ್ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ."
+        reading: "sveṭar tumbā cennāgide."
+        ipa: "sʋeʈar t̪umbaː tʃennaːɡid̪e"
+      - text: "ಸಾಕ್ಸ್ ಮತ್ತು ಬೆಲ್ಟ್ ಇದೆ."
+        reading: "sāks mattu belṭ ide."
+        ipa: "saːks mat̪t̪u belʈ id̪e"
+    questions:
+      - id: "kn-9009"
+        prompt: { en: "Which items are new?", bn: "কোন জিনিসগুলো নতুন?" }
+        options:
+          - { en: "Shoes and sandals", bn: "জুতো আর চপ্পল" }
+          - { en: "Saris and shirts", bn: "শাড়ি আর জামা" }
+          - { en: "Caps and belts", bn: "টুপি আর বেল্ট" }
+        answer: 1
+      - id: "kn-9010"
+        prompt: { en: "What is worn on the head?", bn: "মাথায় কোনটা পরা হয়?" }
+        options:
+          - { en: "A cap", bn: "টুপি" }
+          - { en: "A shoe", bn: "জুতো" }
+          - { en: "A belt", bn: "বেল্ট" }
+        answer: 1
+      - id: "kn-9011"
+        prompt: { en: "Saris are on sale here.", bn: "এখানে শাড়ি বিক্রি হয়।" }
+        answer: true

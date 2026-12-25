@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-law"
+name: "পড়া: ভাড়াটের অধিকার নিয়ে লিফলেট"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (ভাড়াটের অধিকার নিয়ে একটা লিফলেট)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-rights-leaflet"
+    title: "অধিকার নিয়ে লিফলেট"
+    sentences:
+      - text: "ಬಾಡಿಗೆದಾರರಿಗೂ ಕಾನೂನು ಸಹಾಯ ಇದೆ."
+        reading: "bāḍigedārarigū kānūnu sahāya ide."
+        ipa: "baːɖiɡed̪aːrariɡuː kaːnuːnu sahaːja id̪e"
+      - text: "ದೂರು ಇದ್ದರೆ ನ್ಯಾಯಾಲಯಕ್ಕೆ ಹೋಗಿ."
+        reading: "dūru iddare nyāyālayakke hōgi."
+        ipa: "d̪uːru id̪d̪are njaːjaːlajakke hoːɡi"
+      - text: "ವಕೀಲರು ನಿಮಗೆ ಸಹಾಯ ಮಾಡುತ್ತಾರೆ."
+        reading: "vakīlaru nimage sahāya māḍuttāre."
+        ipa: "ʋakiːlaru nimaɡe sahaːja maːɖut̪t̪aːre"
+      - text: "ನ್ಯಾಯಾಧೀಶರು ತೀರ್ಪು ಕೊಡುತ್ತಾರೆ."
+        reading: "nyāyādhīśaru tīrpu koḍuttāre."
+        ipa: "njaːjaːd̪ʱiːʃaru t̪iːrpu koɖut̪t̪aːre"
+      - text: "ಕಾನೂನು ಎಲ್ಲರಿಗೂ ಒಂದೇ."
+        reading: "kānūnu ellarigū ondē."
+        ipa: "kaːnuːnu ellariɡuː ond̪eː"
+    questions:
+      - id: "kn-9382"
+        prompt: { en: "Who gives the verdict?", bn: "রায় কে দেন?" }
+        options:
+          - { en: "The judge", bn: "বিচারক" }
+          - { en: "The tenant", bn: "ভাড়াটে" }
+          - { en: "The teacher", bn: "শিক্ষক" }
+        answer: 1
+      - id: "kn-9383"
+        prompt: { en: "A tenant has no legal help.", bn: "ভাড়াটে কোনও আইনি সাহায্য পান না।" }
+        answer: false
+      - id: "kn-9384"
+        prompt: { en: "Where should you go with a complaint?", bn: "অভিযোগ থাকলে কোথায় যেতে হবে?" }
+        options:
+          - { en: "To court", bn: "আদালতে" }
+          - { en: "To the bank", bn: "ব্যাঙ্কে" }
+          - { en: "To the park", bn: "পার্কে" }
+        answer: 1

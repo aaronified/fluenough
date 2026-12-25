@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-body"
+name: "পড়া: সকালের স্ট্রেচিং"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সকালের সহজ কিছু স্ট্রেচিং, এই ইউনিট পর্যন্ত শেখানো শরীরের শব্দগুলো দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-body-passage"
+    title: "সকালের স্ট্রেচিং"
+    sentences:
+      - text: "ಮೊದಲು ತಲೆಯನ್ನು ನಿಧಾನವಾಗಿ ಮೇಲೆ ಎತ್ತಿ."
+        reading: "modalu taleyannu nidhānavāgi mēle etti."
+        ipa: "mod̪alu t̪alejannu nid̪ʱaːnaʋaːɡi meːle et̪t̪i"
+      - text: "ನಂತರ ಭುಜ ಕೆಳಗೆ ಇಡಿ."
+        reading: "nantara bhuja keḷage iḍi."
+        ipa: "nant̪ara bʱudʒa keɭaɡe iɖi"
+      - text: "ಬೆನ್ನು ನೇರವಾಗಿ ಇಡಿ."
+        reading: "bennu nēravāgi iḍi."
+        ipa: "bennu neːraʋaːɡi iɖi"
+      - text: "ಕಾಲು ನೆಲದ ಮೇಲೆ ಇಡಿ."
+        reading: "kālu nelada mēle iḍi."
+        ipa: "kaːlu nelad̪a meːle iɖi"
+      - text: "ಕಣ್ಣು ಮುಚ್ಚಿ ಕುಳಿತುಕೊಳ್ಳಿ."
+        reading: "kaṇṇu mucci kuḷitukoḷḷi."
+        ipa: "kaɳɳu mutʃtʃi kuɭit̪ukoɭɭi"
+    questions:
+      - id: "kn-9006"
+        prompt: { en: "What do you lift first?", bn: "প্রথমে কী তুলতে হয়?" }
+        options:
+          - { en: "Your head", bn: "মাথা" }
+          - { en: "Your knee", bn: "হাঁটু" }
+          - { en: "Your ears", bn: "কান" }
+        answer: 1
+      - id: "kn-9007"
+        prompt: { en: "What should you keep straight?", bn: "কোনটা সোজা রাখতে হয়?" }
+        options:
+          - { en: "Your back", bn: "পিঠ" }
+          - { en: "Your hair", bn: "চুল" }
+          - { en: "Your tongue", bn: "জিভ" }
+        answer: 1
+      - id: "kn-9008"
+        prompt: { en: "You put your shoulders down after your head is lifted.", bn: "মাথা তোলার পরে কাঁধ নামাতে হয়।" }
+        answer: true

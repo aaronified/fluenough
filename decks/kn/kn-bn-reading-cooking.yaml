@@ -1,0 +1,44 @@
+schema: 1
+id: "kn-bn-reading-cooking"
+name: "পড়া: একটা সহজ রান্না"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা ছোট একটা অনুচ্ছেদ, শুধু এই ইউনিট আর আগের ইউনিটগুলোর শব্দ দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-recipe-card"
+    title: "একটা সহজ রান্না"
+    sentences:
+      - text: "ಮೊದಲು ಪಾತ್ರೆಯನ್ನು ಕಾಯಿಸಿ."
+        reading: "modalu pātreyannu kāyisi."
+        ipa: "mod̪alu paːt̪rejannu kaːjisi"
+      - text: "ಅದರಲ್ಲಿ ಸಾಸಿವೆ ಮತ್ತು ಜೀರಿಗೆ ಹಾಕಿ."
+        reading: "adaralli sāsive mattu jīrige hāki."
+        ipa: "ad̪aralli saːsiʋe mat̪t̪u dʒiːriɡe haːki"
+      - text: "ನಂತರ ಶುಂಠಿ ಮತ್ತು ಅರಿಶಿನ ಸೇರಿಸಿ."
+        reading: "nantara śuṇṭhi mattu ariśina sērisi."
+        ipa: "nant̪ara ʃuɳʈʰi mat̪t̪u ariʃina seːrisi"
+      - text: "ಕೊನೆಗೆ ರುಚಿ ನೋಡಿ."
+        reading: "konege ruci nōḍi."
+        ipa: "koneɡe rutʃi noːɖi"
+    questions:
+      - id: "kn-9685"
+        prompt: { en: "What do you heat first?", bn: "প্রথমে কী গরম করতে হয়?" }
+        options:
+          - { en: "The pot", bn: "হাঁড়ি" }
+          - { en: "The bed", bn: "বিছানা" }
+          - { en: "The door", bn: "দরজা" }
+        answer: 1
+      - id: "kn-9686"
+        prompt: { en: "Taste it at the end.", bn: "শেষে চেখে দেখতে হয়।" }
+        answer: true
+      - id: "kn-9687"
+        prompt: { en: "Which two spices go in first?", bn: "কোন দুটো মশলা প্রথমে পড়ে?" }
+        options:
+          - { en: "Mustard and cumin", bn: "সর্ষে আর জিরে" }
+          - { en: "Salt and sugar", bn: "নুন আর চিনি" }
+          - { en: "Tea and coffee", bn: "চা আর কফি" }
+        answer: 1

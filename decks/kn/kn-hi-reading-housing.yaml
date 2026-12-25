@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-housing"
+name: "पढ़ना: किराए की शर्तें"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (किराए की शर्तें)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-rental-terms"
+    title: "किराए की शर्तें"
+    sentences:
+      - text: "ಈ ಫ್ಲ್ಯಾಟ್ ಬಾಡಿಗೆ ತಿಂಗಳಿಗೆ ಹತ್ತು ಸಾವಿರ ರೂಪಾಯಿ."
+        reading: "ī phlyāṭ bāḍige tiṅgaḷige hattu sāvira rūpāyi."
+        ipa: "iː pʰljaːʈ baːɖiɡe t̪iŋɡaɭiɡe hat̪t̪u saːʋira ruːpaːji"
+      - text: "ಮುಂಗಡ ಎರಡು ತಿಂಗಳ ಬಾಡಿಗೆ."
+        reading: "muṅgaḍa eraḍu tiṅgaḷa bāḍige."
+        ipa: "muŋɡaɖa eraɖu t̪iŋɡaɭa baːɖiɡe"
+      - text: "ಪಾರ್ಕಿಂಗ್ ಇದೆ."
+        reading: "pārkiṅg ide."
+        ipa: "paːrkiŋɡ id̪e"
+      - text: "ಲಿಫ್ಟ್ ಕೂಡ ಇದೆ."
+        reading: "liphṭ kūḍa ide."
+        ipa: "lipʰʈ kuːɖa id̪e"
+      - text: "ಬಾಡಿಗೆದಾರರು ಒಪ್ಪಂದಕ್ಕೆ ಸಹಿ ಮಾಡಬೇಕು."
+        reading: "bāḍigedāraru oppandakke sahi māḍabēku."
+        ipa: "baːɖiɡed̪aːraru oppand̪akke sahi maːɖabeːku"
+    questions:
+      - id: "kn-9379"
+        prompt: { en: "How much is the advance?", hi: "एडवांस कितना है?" }
+        options:
+          - { en: "Two months' rent", hi: "दो महीने का किराया" }
+          - { en: "One year's rent", hi: "एक साल का किराया" }
+          - { en: "No advance", hi: "कोई एडवांस नहीं" }
+        answer: 1
+      - id: "kn-9380"
+        prompt: { en: "There is parking.", hi: "पार्किंग है।" }
+        answer: true
+      - id: "kn-9381"
+        prompt: { en: "Who signs the agreement?", hi: "अनुबंध पर कौन दस्तखत करता है?" }
+        options:
+          - { en: "The tenant", hi: "किराएदार" }
+          - { en: "The judge", hi: "जज" }
+          - { en: "The teacher", hi: "टीचर" }
+        answer: 1

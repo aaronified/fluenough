@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-relationships"
+name: "पढ़ना: धन्यवाद का संदेश"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-thank-you-note"
+    title: "धन्यवाद का संदेश"
+    sentences:
+      - text: "ಅಕ್ಕ, ಧನ್ಯವಾದ."
+        reading: "akka, dhanyavāda."
+        ipa: "akka d̪ʱanjaʋaːd̪a"
+      - text: "ನೀವು ನಮಗೆ ತುಂಬಾ ಸಹಾಯ ಮಾಡಿದ್ದೀರಿ."
+        reading: "nīvu namage tumbā sahāya māḍiddīri."
+        ipa: "niːʋu namaɡe t̪umbaː sahaːja maːɖid̪d̪iːri"
+      - text: "ನಿಮ್ಮ ಸ್ನೇಹ ನನಗೆ ತುಂಬಾ ಇಷ್ಟ."
+        reading: "nimma snēha nanage tumbā iṣṭa."
+        ipa: "nimma sneːha nanaɡe t̪umbaː iʂʈa"
+      - text: "ನೆರೆಹೊರೆಯವರು ಒಳ್ಳೆಯವರು."
+        reading: "nerehoreyavaru oḷḷeyavaru."
+        ipa: "nerehorejaʋaru oɭɭejaʋaru"
+    questions:
+      - id: "kn-9721"
+        prompt: { en: "What is the note for?", hi: "यह संदेश किसलिए है?" }
+        options:
+          - { en: "Help from a neighbour", hi: "पड़ोसी की मदद के लिए" }
+          - { en: "A bill", hi: "बिल के लिए" }
+          - { en: "A school test", hi: "स्कूल के टेस्ट के लिए" }
+        answer: 1
+      - id: "kn-9722"
+        prompt: { en: "The writer likes the friendship.", hi: "लिखने वाले को यह दोस्ती पसंद है।" }
+        answer: true
+      - id: "kn-9723"
+        prompt: { en: "The note says sorry for a quarrel.", hi: "संदेश में एक झगड़े के लिए माफ़ी माँगी गई है।" }
+        answer: false

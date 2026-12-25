@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-emergencies"
+name: "पढ़ना: सुरक्षा सूचना"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-safety-notice"
+    title: "सुरक्षा सूचना"
+    sentences:
+      - text: "ತುರ್ತು ಸಮಯದಲ್ಲಿ ಸಹಾಯಕ್ಕೆ ಕೂಗಿ."
+        reading: "turtu samayadalli sahāyakke kūgi."
+        ipa: "t̪urt̪u samajad̪alli sahaːjakke kuːɡi"
+      - text: "ಬೆಂಕಿ ಇದ್ದರೆ ಅಗ್ನಿಶಾಮಕಕ್ಕೆ ಕರೆ ಮಾಡಿ."
+        reading: "beṅki iddare agniśāmakakke kare māḍi."
+        ipa: "beŋki id̪d̪are aɡniʃaːmakakke kare maːɖi"
+      - text: "ಆತುರ ಬೇಡ, ಎಚ್ಚರ ಇರಲಿ."
+        reading: "ātura bēḍa, eccara irali."
+        ipa: "aːt̪ura beːɖa etʃtʃara irali"
+      - text: "ಅಪಾಯ ಇದ್ದರೆ ಆಂಬುಲೆನ್ಸ್‌ಗೆ ಕರೆ ಮಾಡಿ."
+        reading: "apāya iddare āmbulensge kare māḍi."
+        ipa: "apaːja id̪d̪are aːmbulensɡe kare maːɖi"
+    questions:
+      - id: "kn-9724"
+        prompt: { en: "Whom should you call in case of fire?", hi: "आग लगने पर आपको किसे फ़ोन करना चाहिए?" }
+        options:
+          - { en: "Fire service", hi: "दमकल" }
+          - { en: "Post office", hi: "डाकघर" }
+          - { en: "Library", hi: "लाइब्रेरी" }
+        answer: 1
+      - id: "kn-9725"
+        prompt: { en: "Do not hurry.", hi: "जल्दबाज़ी न करें।" }
+        answer: true
+      - id: "kn-9726"
+        prompt: { en: "The notice is about shopping.", hi: "यह सूचना खरीदारी के बारे में है।" }
+        answer: false

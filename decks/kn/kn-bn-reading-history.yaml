@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-bn-reading-history"
+name: "পড়া: জাদুঘরের একটা কার্ড"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (এক রাজাকে নিয়ে জাদুঘরের একটা কার্ড)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-museum-card"
+    title: "জাদুঘরের কার্ড"
+    sentences:
+      - text: "ಈ ರಾಜ ವೀರನಾಗಿದ್ದ."
+        reading: "ī rāja vīranāgidda."
+        ipa: "iː raːdʒa ʋiːranaːɡid̪d̪a"
+      - text: "ಅವನ ಅರಮನೆ ದೊಡ್ಡದಾಗಿತ್ತು."
+        reading: "avana aramane doḍḍadāgittu."
+        ipa: "aʋana aramane d̪oɖɖad̪aːɡit̪t̪u"
+      - text: "ಅವನ ಸೈನಿಕರು ಯುದ್ಧ ಮಾಡಿದರು."
+        reading: "avana sainikaru yuddha māḍidaru."
+        ipa: "aʋana sainikaru jud̪d̪ʱa maːɖid̪aru"
+      - text: "ಈ ಗೋಪುರ ಮೂರು ಶತಮಾನ ಹಳೆಯದು."
+        reading: "ī gōpura mūru śatamāna haḷeyadu."
+        ipa: "iː ɡoːpura muːru ʃat̪amaːna haɭejad̪u"
+      - text: "ಈಗ ಇದು ವಸ್ತುಸಂಗ್ರಹಾಲಯ."
+        reading: "īga idu vastusaṅgrahālaya."
+        ipa: "iːɡa id̪u ʋast̪usaŋɡrahaːlaja"
+    questions:
+      - id: "kn-9373"
+        prompt: { en: "What did the soldiers do?", bn: "সৈন্যরা কী করেছিল?" }
+        options:
+          - { en: "Fought a battle", bn: "যুদ্ধ করেছিল" }
+          - { en: "Built a palace", bn: "রাজপ্রাসাদ বানিয়েছিল" }
+          - { en: "Sang songs", bn: "গান গেয়েছিল" }
+        answer: 1
+      - id: "kn-9374"
+        prompt: { en: "The tower is three centuries old.", bn: "মিনারটা তিনশো বছরের পুরনো।" }
+        answer: true
+      - id: "kn-9375"
+        prompt: { en: "The palace was small.", bn: "রাজপ্রাসাদটা ছোট ছিল।" }
+        answer: false

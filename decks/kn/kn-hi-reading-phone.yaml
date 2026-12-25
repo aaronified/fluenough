@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-phone"
+name: "पढ़ना: फ़ोन के मैसेज"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (दोस्तों के बीच कुछ मैसेज)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-text-messages"
+    title: "फ़ोन के मैसेज"
+    sentences:
+      - text: "ನಮಸ್ಕಾರ, ನೀನು ಎಲ್ಲಿದ್ದೀಯ?"
+        reading: "namaskāra, nīnu elliddīya?"
+        ipa: "namaskaːra niːnu ellid̪d̪iːja"
+      - text: "ನಾನು ಮನೆಯಲ್ಲಿ ಇದ್ದೇನೆ."
+        reading: "nānu maneyalli iddēne."
+        ipa: "naːnu manejalli id̪d̪eːne"
+      - text: "ನನ್ನ ಫೋನಿನಲ್ಲಿ ಚಾರ್ಜ್ ಇಲ್ಲ."
+        reading: "nanna phōninalli cārj illa."
+        ipa: "nanna pʰoːninalli tʃaːrdʒ illa"
+      - text: "ಸ್ವಲ್ಪ ಕಾಯಿ."
+        reading: "svalpa kāyi."
+        ipa: "sʋalpa kaːji"
+      - text: "ನಿನ್ನ ಸಂಖ್ಯೆ ಕಳುಹಿಸು."
+        reading: "ninna saṅkhye kaḷuhisu."
+        ipa: "ninna saŋkʰje kaɭuhisu"
+    questions:
+      - id: "kn-9355"
+        prompt: { en: "Where is the sender?", hi: "मैसेज भेजने वाला कहाँ है?" }
+        options:
+          - { en: "At home", hi: "घर पर" }
+          - { en: "At school", hi: "स्कूल में" }
+          - { en: "At the bank", hi: "बैंक में" }
+        answer: 1
+      - id: "kn-9356"
+        prompt: { en: "The phone has no charge.", hi: "फ़ोन में चार्ज नहीं है।" }
+        answer: true
+      - id: "kn-9357"
+        prompt: { en: "What does the friend ask for?", hi: "दोस्त क्या माँगता है?" }
+        options:
+          - { en: "The number", hi: "नंबर" }
+          - { en: "The book", hi: "किताब" }
+          - { en: "The money", hi: "पैसे" }
+        answer: 1

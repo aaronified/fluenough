@@ -1,0 +1,50 @@
+schema: 1
+id: "kn-hi-reading-pronouns"
+name: "पढ़ना: बैठने का चार्ट"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "शादी के दोपहर के भोज में बैठने का चार्ट: कौन कहाँ बैठता है और किसका किससे क्या रिश्ता है। इसमें अब तक सिखाए गए सर्वनाम और परिवार के शब्द हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-pronouns-passage"
+    title: "बैठने का चार्ट"
+    sentences:
+      - text: "ಇಲ್ಲಿ ರವಿ ಇದ್ದಾನೆ."
+        reading: "illi ravi iddāne."
+        ipa: "illi raʋi id̪d̪aːne"
+      - text: "ಅಜ್ಜಿ, ಇಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ."
+        reading: "ajji, illi kuḷitukoḷḷi."
+        ipa: "adʒdʒi illi kuɭit̪ukoɭɭi"
+      - text: "ಅವನು ನನ್ನ ಅಣ್ಣ."
+        reading: "avanu nanna aṇṇa."
+        ipa: "aʋanu nanna aɳɳa"
+      - text: "ಅವಳು ನಿನ್ನ ತಂಗಿ."
+        reading: "avaḷu ninna taṅgi."
+        ipa: "aʋaɭu ninna t̪aŋɡi"
+      - text: "ಅವರು ನಮ್ಮ ಸ್ನೇಹಿತರು."
+        reading: "avaru namma snēhitaru."
+        ipa: "aʋaru namma sneːhit̪aru"
+      - text: "ಯಾರು ಇಲ್ಲಿ ಇದ್ದಾರೆ?"
+        reading: "yāru illi iddāre?"
+        ipa: "jaːru illi id̪d̪aːre"
+    questions:
+      - id: "kn-9000"
+        prompt: { en: "Who is the speaker's elder brother?", hi: "बोलने वाले का बड़ा भाई कौन है?" }
+        options:
+          - { en: "He", hi: "वह (पुरुष)" }
+          - { en: "She", hi: "वह (महिला)" }
+          - { en: "We", hi: "हम" }
+        answer: 1
+      - id: "kn-9001"
+        prompt: { en: "Who is your younger sister?", hi: "आपकी छोटी बहन कौन है?" }
+        options:
+          - { en: "She", hi: "वह (महिला)" }
+          - { en: "He", hi: "वह (पुरुष)" }
+          - { en: "They", hi: "वे" }
+        answer: 1
+      - id: "kn-9002"
+        prompt: { en: "They are our friends.", hi: "वे हमारे दोस्त हैं।" }
+        answer: true

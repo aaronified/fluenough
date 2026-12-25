@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-bn-reading-money"
+name: "পড়া: বিল আর রসিদ"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা ছোট একটা অনুচ্ছেদ, শুধু এই ইউনিট আর আগের ইউনিটগুলোর শব্দ দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-bill-and-receipt"
+    title: "বিল আর রসিদ"
+    sentences:
+      - text: "ಇಲ್ಲಿ ಬಿಲ್ ಇದೆ."
+        reading: "illi bil ide."
+        ipa: "illi bil id̪e"
+      - text: "ಬಿಲ್ ನೂರು ರೂಪಾಯಿ."
+        reading: "bil nūru rūpāyi."
+        ipa: "bil nuːru ruːpaːji"
+      - text: "ನಗದು ಕೊಟ್ಟೆ, ಚಿಲ್ಲರೆ ಬಾಕಿ ಇದೆ."
+        reading: "nagadu koṭṭe, cillare bāki ide."
+        ipa: "naɡad̪u koʈʈe tʃillare baːki id̪e"
+      - text: "ರಸೀದಿ ತೆಗೆದುಕೊಳ್ಳಿ."
+        reading: "rasīdi tegedukoḷḷi."
+        ipa: "rasiːd̪i t̪eɡed̪ukoɭɭi"
+    questions:
+      - id: "kn-9730"
+        prompt: { en: "How much is the bill?", bn: "বিল কত টাকার?" }
+        options:
+          - { en: "100 rupees", bn: "100 টাকা" }
+          - { en: "10 rupees", bn: "10 টাকা" }
+          - { en: "1,000 rupees", bn: "1,000 টাকা" }
+        answer: 1
+      - id: "kn-9731"
+        prompt: { en: "The customer paid in cash.", bn: "ক্রেতা নগদে দাম দিয়েছেন।" }
+        answer: true
+      - id: "kn-9732"
+        prompt: { en: "The bill is free.", bn: "বিলে কোনও টাকা লাগে না।" }
+        answer: false

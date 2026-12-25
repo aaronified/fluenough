@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-school"
+name: "পড়া: ক্লাসের রুটিন"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (স্কুলের রুটিন)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-class-timetable"
+    title: "ক্লাসের রুটিন"
+    sentences:
+      - text: "ಸೋಮವಾರ ಬೆಳಿಗ್ಗೆ ಗಣಿತ ಪಾಠ ಇದೆ."
+        reading: "sōmavāra beḷigge gaṇita pāṭha ide."
+        ipa: "soːmaʋaːra beɭiɡɡe ɡaɳit̪a paːʈʰa id̪e"
+      - text: "ಮಂಗಳವಾರ ಎರಡು ಗಂಟೆಗೆ ವಿಜ್ಞಾನ."
+        reading: "maṅgaḷavāra eraḍu gaṇṭege vijñāna."
+        ipa: "maŋɡaɭaʋaːra eraɖu ɡaɳʈeɡe ʋidʒɲaːna"
+      - text: "ಬುಧವಾರ ಇಂಗ್ಲಿಷ್ ಮತ್ತು ಕನ್ನಡ."
+        reading: "budhavāra iṅgliṣ mattu kannaḍa."
+        ipa: "bud̪ʱaʋaːra iŋɡliʂ mat̪t̪u kannaɖa"
+      - text: "ಶುಕ್ರವಾರ ಆಟ ಇದೆ."
+        reading: "śukravāra āṭa ide."
+        ipa: "ʃukraʋaːra aːʈa id̪e"
+      - text: "ಪ್ರತಿ ದಿನ ಗೃಹಪಾಠ ಇದೆ."
+        reading: "prati dina gruhapāṭha ide."
+        ipa: "prat̪i d̪ina ɡruhapaːʈʰa id̪e"
+    questions:
+      - id: "kn-9349"
+        prompt: { en: "Which subject is on Monday morning?", bn: "সোমবার সকালে কোন ক্লাস?" }
+        options:
+          - { en: "Maths", bn: "অঙ্ক" }
+          - { en: "Science", bn: "বিজ্ঞান" }
+          - { en: "Games", bn: "খেলা" }
+        answer: 1
+      - id: "kn-9350"
+        prompt: { en: "Science is at two o'clock on Tuesday.", bn: "মঙ্গলবার দুটোর সময় বিজ্ঞানের ক্লাস।" }
+        answer: true
+      - id: "kn-9351"
+        prompt: { en: "What is on Friday?", bn: "শুক্রবার কী আছে?" }
+        options:
+          - { en: "Games", bn: "খেলা" }
+          - { en: "English", bn: "ইংরেজি" }
+          - { en: "Kannada", bn: "কন্নড়" }
+        answer: 1

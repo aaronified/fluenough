@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-weddings"
+name: "पढ़ना: शादी का कार्ड"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-wedding-card"
+    title: "शादी का कार्ड"
+    sentences:
+      - text: "ನಮ್ಮ ಮಗಳ ಮದುವೆ ಇದೆ."
+        reading: "namma magaḷa maduve ide."
+        ipa: "namma maɡaɭa mad̪uʋe id̪e"
+      - text: "ವರ ಮತ್ತು ವಧು ಆಶೀರ್ವಾದ ಕೇಳುತ್ತಾರೆ."
+        reading: "vara mattu vadhu āśīrvāda kēḷuttāre."
+        ipa: "ʋara mat̪t̪u ʋad̪ʱu aːʃiːrʋaːd̪a keːɭut̪t̪aːre"
+      - text: "ಮಂಟಪದಲ್ಲಿ ಸಮಾರಂಭ ಇದೆ."
+        reading: "maṇṭapadalli samārambha ide."
+        ipa: "maɳʈapad̪alli samaːrambʱa id̪e"
+      - text: "ಆರತಕ್ಷತೆ ಸಂಜೆ ಏಳು ಗಂಟೆಗೆ ಇದೆ."
+        reading: "āratakṣate sañje ēḷu gaṇṭege ide."
+        ipa: "aːrat̪akʂat̪e saɲdʒe eːɭu ɡaɳʈeɡe id̪e"
+    questions:
+      - id: "kn-9718"
+        prompt: { en: "What is the time of the reception?", hi: "रिसेप्शन कितने बजे है?" }
+        options:
+          - { en: "7 in the evening", hi: "शाम 7 बजे" }
+          - { en: "7 in the morning", hi: "सुबह 7 बजे" }
+          - { en: "10 at night", hi: "रात 10 बजे" }
+        answer: 1
+      - id: "kn-9719"
+        prompt: { en: "The bride and groom ask for blessings.", hi: "दूल्हा और दुल्हन आशीर्वाद माँगते हैं।" }
+        answer: true
+      - id: "kn-9720"
+        prompt: { en: "The card is for a funeral.", hi: "यह कार्ड अंतिम संस्कार का है।" }
+        answer: false

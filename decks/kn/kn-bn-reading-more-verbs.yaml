@@ -1,0 +1,44 @@
+schema: 1
+id: "kn-bn-reading-more-verbs"
+name: "পড়া: একটা গরম পানীয়"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা ছোট একটা অনুচ্ছেদ, শুধু এই ইউনিট আর আগের ইউনিটগুলোর শব্দ দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-how-to-make-tea"
+    title: "একটা গরম পানীয়"
+    sentences:
+      - text: "ಮೊದಲು ಹಾಲನ್ನು ಕುದಿಸಿ."
+        reading: "modalu hālannu kudisi."
+        ipa: "mod̪alu haːlannu kud̪isi"
+      - text: "ನಂತರ ಅದನ್ನು ಲೋಟಕ್ಕೆ ಸುರಿಯಿರಿ."
+        reading: "nantara adannu lōṭakke suriyiri."
+        ipa: "nant̪ara ad̪annu loːʈakke surijiri"
+      - text: "ಚಮಚ ತೆಗೆದು ಚೆನ್ನಾಗಿ ಬೆರೆಸಿ."
+        reading: "camaca tegedu cennāgi beresi."
+        ipa: "tʃamatʃa t̪eɡed̪u tʃennaːɡi beresi"
+      - text: "ಮುಗಿದ ನಂತರ ಚಮಚವನ್ನು ತೊಳೆಯಿರಿ."
+        reading: "mugida nantara camacavannu toḷeyiri."
+        ipa: "muɡid̪a nant̪ara tʃamatʃaʋannu t̪oɭejiri"
+    questions:
+      - id: "kn-9670"
+        prompt: { en: "What do you boil first?", bn: "প্রথমে কী ফোটাতে হয়?" }
+        options:
+          - { en: "The milk", bn: "দুধ" }
+          - { en: "The glass", bn: "গ্লাস" }
+          - { en: "The spoon", bn: "চামচ" }
+        answer: 1
+      - id: "kn-9671"
+        prompt: { en: "Mix the drink well.", bn: "পানীয়টা ভালো করে গুলে নিতে হয়।" }
+        answer: true
+      - id: "kn-9672"
+        prompt: { en: "What do you wash at the end?", bn: "শেষে কী ধুতে হয়?" }
+        options:
+          - { en: "The spoon", bn: "চামচ" }
+          - { en: "The bed", bn: "বিছানা" }
+          - { en: "The door", bn: "দরজা" }
+        answer: 1

@@ -1,0 +1,50 @@
+schema: 1
+id: "kn-bn-reading-quantities"
+name: "পড়া: রান্নার কার্ড"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "দুজনের দুধ-চায়ের রান্নার কার্ড, পরিমাণ সমেত, এই ইউনিট পর্যন্ত শেখানো মাপের শব্দগুলো দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-quantities-passage"
+    title: "দুজনের দুধ-চা"
+    sentences:
+      - text: "ನಾನು ಒಂದು ಲೀಟರ್ ಹಾಲು ತೆಗೆದುಕೊಂಡೆ."
+        reading: "nānu ondu līṭar hālu tegedukoṇḍe."
+        ipa: "naːnu ond̪u liːʈar haːlu t̪eɡed̪ukoɳɖe"
+      - text: "ಚಹಾ ಮಾಡಿ, ಎರಡು ಚಮಚ ಸಕ್ಕರೆ ಹಾಕಿ."
+        reading: "cahā māḍi, eraḍu camaca sakkare hāki."
+        ipa: "tʃahaː maːɖi eraɖu tʃamatʃa sakkare haːki"
+      - text: "ಒಂದು ಲೋಟ ನೀರು ಸಾಕು."
+        reading: "ondu lōṭa nīru sāku."
+        ipa: "ond̪u loːʈa niːru saːku"
+      - text: "ಇಲ್ಲಿ ಕೆಲವು ಪೊಟ್ಟಣ ಬಿಸ್ಕೆಟ್ ಇದೆ."
+        reading: "illi kelavu poṭṭaṇa biskeṭ ide."
+        ipa: "illi kelaʋu poʈʈaɳa biskeʈ id̪e"
+      - text: "ಹಲವು ಜನ ಚಹಾ ಕುಡಿಯುತ್ತಾರೆ."
+        reading: "halavu jana cahā kuḍiyuttāre."
+        ipa: "halaʋu dʒana tʃahaː kuɖijut̪t̪aːre"
+      - text: "ಇಷ್ಟು ಸಾಕು."
+        reading: "iṣṭu sāku."
+        ipa: "iʂʈu saːku"
+    questions:
+      - id: "kn-9003"
+        prompt: { en: "How much milk did I buy?", bn: "আমি কতটা দুধ নিলাম?" }
+        options:
+          - { en: "One litre", bn: "এক লিটার" }
+          - { en: "One kilo", bn: "এক কিলো" }
+          - { en: "One packet", bn: "এক প্যাকেট" }
+        answer: 1
+      - id: "kn-9004"
+        prompt: { en: "How many spoons of sugar go into the tea?", bn: "চায়ে কত চামচ চিনি দিতে হয়?" }
+        options:
+          - { en: "Two spoons", bn: "দুই চামচ" }
+          - { en: "Two bowls", bn: "দুই বাটি" }
+          - { en: "Two glasses", bn: "দুই গ্লাস" }
+        answer: 1
+      - id: "kn-9005"
+        prompt: { en: "Several people drink tea here.", bn: "এখানে অনেকে চা খান।" }
+        answer: true

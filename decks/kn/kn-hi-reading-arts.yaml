@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-arts"
+name: "पढ़ना: प्रदर्शनी की सूचना"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-exhibition-notice"
+    title: "प्रदर्शनी की सूचना"
+    sentences:
+      - text: "ಚಿತ್ರ ಪ್ರದರ್ಶನ ಇದೆ."
+        reading: "citra pradarśana ide."
+        ipa: "tʃit̪ra prad̪arʃana id̪e"
+      - text: "ಶಿಲ್ಪ ಮತ್ತು ಮೂರ್ತಿ ಕೂಡ ಇದೆ."
+        reading: "śilpa mattu mūrti kūḍa ide."
+        ipa: "ʃilpa mat̪t̪u muːrt̪i kuːɖa id̪e"
+      - text: "ಶನಿವಾರ ಮತ್ತು ಭಾನುವಾರ ಪ್ರವೇಶ ಉಚಿತ."
+        reading: "śanivāra mattu bhānuvāra pravēśa ucita."
+        ipa: "ʃaniʋaːra mat̪t̪u bʱaːnuʋaːra praʋeːʃa utʃit̪a"
+      - text: "ವೀಣೆ ವಾದಕರು ಬರುತ್ತಾರೆ."
+        reading: "vīṇe vādakaru baruttāre."
+        ipa: "ʋiːɳe ʋaːd̪akaru barut̪t̪aːre"
+    questions:
+      - id: "kn-9715"
+        prompt: { en: "What is on show?", hi: "प्रदर्शनी में क्या दिखाया जा रहा है?" }
+        options:
+          - { en: "Sculptures and paintings", hi: "मूर्तियाँ और चित्र" }
+          - { en: "Cars and phones", hi: "कारें और फ़ोन" }
+          - { en: "Shoes and clothes", hi: "जूते और कपड़े" }
+        answer: 1
+      - id: "kn-9716"
+        prompt: { en: "Entry is free on Saturday and Sunday.", hi: "शनिवार और रविवार को प्रवेश मुफ़्त है।" }
+        answer: true
+      - id: "kn-9717"
+        prompt: { en: "The notice is about a cricket match.", hi: "यह सूचना क्रिकेट मैच के बारे में है।" }
+        answer: false

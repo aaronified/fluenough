@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-verbs-5"
+name: "पढ़ना: अख़बार का एक लेख"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-newspaper-feature"
+    title: "अख़बार का लेख"
+    sentences:
+      - text: "ಈ ವಾರ ನಮ್ಮ ಊರಿನಲ್ಲಿ ಹೊಸ ಶಾಲೆ ಆರಂಭಿಸಲಾಗಿದೆ."
+        reading: "ī vāra namma ūrinalli hosa śāle ārambhisalāgide."
+        ipa: "iː ʋaːra namma uːrinalli hosa ʃaːle aːrambʱisalaːɡid̪e"
+      - text: "ಶಿಕ್ಷಕರು ಹೇಳಿದರು."
+        reading: "śikṣakaru hēḷidaru."
+        ipa: "ʃikʂakaru heːɭid̪aru"
+      - text: "ಮಕ್ಕಳು ತುಂಬಾ ಸಂತೋಷ ಪಡುತ್ತಾರೆ."
+        reading: "makkaḷu tumbā santōṣa paḍuttāre."
+        ipa: "makkaɭu t̪umbaː sant̪oːʂa paɖut̪t̪aːre"
+      - text: "ಮುಂದಿನ ವರ್ಷ ಒಂದು ಶಾಲೆ ಕಟ್ಟಲಾಗುವುದು."
+        reading: "mundina varṣa ondu śāle kaṭṭalāguvudu."
+        ipa: "mund̪ina ʋarʂa ond̪u ʃaːle kaʈʈalaːɡuʋud̪u"
+    questions:
+      - id: "kn-9733"
+        prompt: { en: "What was started in the town?", hi: "कस्बे में क्या शुरू किया गया है?" }
+        options:
+          - { en: "A new school", hi: "एक नया स्कूल" }
+          - { en: "A new road", hi: "एक नई सड़क" }
+          - { en: "A new bank", hi: "एक नया बैंक" }
+        answer: 1
+      - id: "kn-9734"
+        prompt: { en: "The teacher said something.", hi: "टीचर ने कुछ कहा।" }
+        answer: true
+      - id: "kn-9735"
+        prompt: { en: "The children are happy.", hi: "बच्चे खुश हैं।" }
+        answer: true

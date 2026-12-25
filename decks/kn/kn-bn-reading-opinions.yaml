@@ -1,0 +1,42 @@
+schema: 1
+id: "kn-bn-reading-opinions"
+name: "পড়া: খবরের কাগজে চিঠি"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা পরিকল্পনা নিয়ে খবরের কাগজে লেখা ছোট দুটো চিঠি, এই ইউনিট পর্যন্ত শেখানো মতামতের শব্দগুলো দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-opinions-passage"
+    title: "কাগজে লেখা দুটো চিঠি"
+    sentences:
+      - text: "ನನ್ನ ಅಭಿಪ್ರಾಯ ಬೇರೆ ಇದೆ."
+        reading: "nanna abhiprāya bēre ide."
+        ipa: "nanna abʱipraːja beːre id̪e"
+      - text: "ನಾನು ಈ ಯೋಜನೆಗೆ ಒಪ್ಪುವುದಿಲ್ಲ."
+        reading: "nānu ī yōjanege oppuvudilla."
+        ipa: "naːnu iː joːdʒaneɡe oppuʋud̪illa"
+      - text: "ಕಾರಣ ಸರಿಯಲ್ಲ."
+        reading: "kāraṇa sariyalla."
+        ipa: "kaːraɳa sarijalla"
+      - text: "ಚರ್ಚೆ ಉತ್ತಮ."
+        reading: "carce uttama."
+        ipa: "tʃartʃe ut̪t̪ama"
+      - text: "ಸತ್ಯ ಹೇಳಬೇಕು."
+        reading: "satya hēḷabēku."
+        ipa: "sat̪ja heːɭabeːku"
+    questions:
+      - id: "kn-9027"
+        prompt: { en: "Does the writer agree with the plan?", bn: "লেখক কি পরিকল্পনাটার সঙ্গে একমত?" }
+        options:
+          - { en: "Yes", bn: "হ্যাঁ" }
+          - { en: "No", bn: "না" }
+        answer: 2
+      - id: "kn-9028"
+        prompt: { en: "The reason is not right.", bn: "কারণটা ঠিক নয়।" }
+        answer: true
+      - id: "kn-9029"
+        prompt: { en: "The truth must be told.", bn: "সত্যি কথা বলা উচিত।" }
+        answer: true

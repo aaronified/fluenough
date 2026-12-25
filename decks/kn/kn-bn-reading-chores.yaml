@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-chores"
+name: "পড়া: কাজের তালিকা"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (দেওয়ালে টাঙানো সপ্তাহের কাজের তালিকা)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-chore-list"
+    title: "কাজের তালিকা"
+    sentences:
+      - text: "ಸೋಮವಾರ ನಾನು ಕಸ ಗುಡಿಸುತ್ತೇನೆ."
+        reading: "sōmavāra nānu kasa guḍisuttēne."
+        ipa: "soːmaʋaːra naːnu kasa ɡuɖisut̪t̪eːne"
+      - text: "ಮಂಗಳವಾರ ಬಟ್ಟೆ ಒಗೆಯುತ್ತೇನೆ."
+        reading: "maṅgaḷavāra baṭṭe ogeyuttēne."
+        ipa: "maŋɡaɭaʋaːra baʈʈe oɡejut̪t̪eːne"
+      - text: "ಬುಧವಾರ ನೆಲ ತೊಳೆಯುತ್ತೇನೆ."
+        reading: "budhavāra nela toḷeyuttēne."
+        ipa: "bud̪ʱaʋaːra nela t̪oɭejut̪t̪eːne"
+      - text: "ಗುರುವಾರ ಬಟ್ಟೆಗಳನ್ನು ಒಣಗಿಸುತ್ತೇನೆ."
+        reading: "guruvāra baṭṭegaḷannu oṇagisuttēne."
+        ipa: "ɡuruʋaːra baʈʈeɡaɭannu oɳaɡisut̪t̪eːne"
+      - text: "ಶನಿವಾರ ಮನೆ ಸ್ವಚ್ಛಗೊಳಿಸುತ್ತೇನೆ."
+        reading: "śanivāra mane svacchagoḷisuttēne."
+        ipa: "ʃaniʋaːra mane sʋatʃtʃʰaɡoɭisut̪t̪eːne"
+    questions:
+      - id: "kn-9352"
+        prompt: { en: "Which day do you wash clothes?", bn: "জামাকাপড় কোন দিন কাচা হয়?" }
+        options:
+          - { en: "Monday", bn: "সোমবার" }
+          - { en: "Tuesday", bn: "মঙ্গলবার" }
+          - { en: "Thursday", bn: "বৃহস্পতিবার" }
+        answer: 2
+      - id: "kn-9353"
+        prompt: { en: "On Wednesday I wash the floor.", bn: "বুধবার আমি মেঝে ধুই।" }
+        answer: true
+      - id: "kn-9354"
+        prompt: { en: "What do you do on Saturday?", bn: "শনিবার কী করা হয়?" }
+        options:
+          - { en: "Clean the house", bn: "ঘর পরিষ্কার" }
+          - { en: "Dry the clothes", bn: "কাপড় শুকানো" }
+          - { en: "Sweep the floor", bn: "ঝাঁট দেওয়া" }
+        answer: 1

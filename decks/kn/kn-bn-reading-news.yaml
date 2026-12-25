@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-bn-reading-news"
+name: "পড়া: খবরের শিরোনাম"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা ছোট একটা অনুচ্ছেদ, শুধু এই ইউনিট আর আগের ইউনিটগুলোর শব্দ দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-headline-list"
+    title: "শিরোনাম"
+    sentences:
+      - text: "ಶೀರ್ಷಿಕೆ: ಚುನಾವಣೆ ಘೋಷಿಸಲಾಗಿದೆ."
+        reading: "śīrṣike: cunāvaṇe ghōṣisalāgide."
+        ipa: "ʃiːrʂike tʃunaːʋaɳe ɡʱoːʂisalaːɡid̪e"
+      - text: "ಮತದಾನ ನಾಳೆ."
+        reading: "matadāna nāḷe."
+        ipa: "mat̪ad̪aːna naːɭe"
+      - text: "ರಸ್ತೆಯಲ್ಲಿ ಅಪಘಾತ ಆಗಿದೆ."
+        reading: "rasteyalli apaghāta āgide."
+        ipa: "rast̪ejalli apaɡʱaːt̪a aːɡid̪e"
+      - text: "ರೇಡಿಯೋದಲ್ಲಿ ಸುದ್ದಿ ಇದೆ."
+        reading: "rēḍiyōdalli suddi ide."
+        ipa: "reːɖijoːd̪alli sud̪d̪i id̪e"
+    questions:
+      - id: "kn-9703"
+        prompt: { en: "What is announced in the first headline?", bn: "প্রথম শিরোনামে কী ঘোষণার কথা আছে?" }
+        options:
+          - { en: "An election", bn: "নির্বাচন" }
+          - { en: "A football match", bn: "ফুটবল ম্যাচ" }
+          - { en: "A festival", bn: "উৎসব" }
+        answer: 1
+      - id: "kn-9704"
+        prompt: { en: "Voting is tomorrow.", bn: "ভোট আগামীকাল।" }
+        answer: true
+      - id: "kn-9705"
+        prompt: { en: "There was an accident on the road.", bn: "রাস্তায় একটা দুর্ঘটনা হয়েছে।" }
+        answer: true

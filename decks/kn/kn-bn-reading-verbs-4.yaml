@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-bn-reading-verbs-4"
+name: "পড়া: জঙ্গলে এক চমক"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা ছোট একটা অনুচ্ছেদ, শুধু এই ইউনিট আর আগের ইউনিটগুলোর শব্দ দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-short-story"
+    title: "জঙ্গলে এক চমক"
+    sentences:
+      - text: "ರವಿ ಒಂದು ದಿನ ಕಾಡಿಗೆ ಹೋದ."
+        reading: "ravi ondu dina kāḍige hōda."
+        ipa: "raʋi ond̪u d̪ina kaːɖiɡe hoːd̪a"
+      - text: "ಅಲ್ಲಿ ಒಂದು ಹುಲಿ ಕಾಣಿಸಿತು."
+        reading: "alli ondu huli kāṇisitu."
+        ipa: "alli ond̪u huli kaːɳisit̪u"
+      - text: "ರವಿ ಕಲ್ಲು ಎಸೆದ."
+        reading: "ravi kallu eseda."
+        ipa: "raʋi kallu esed̪a"
+      - text: "ಹುಲಿ ಓಡಿಹೋಯಿತು."
+        reading: "huli ōḍihōyitu."
+        ipa: "huli oːɖihoːjit̪u"
+      - text: "ರವಿ ನಕ್ಕ. ಅದು ಅವನ ನೆರಳಾಗಿತ್ತು!"
+        reading: "ravi nakka. adu avana neraḷāgittu!"
+        ipa: "raʋi nakka ad̪u aʋana neraɭaːɡit̪t̪u"
+    questions:
+      - id: "kn-9727"
+        prompt: { en: "What did Ravi see in the forest?", bn: "রবি জঙ্গলে কী দেখল?" }
+        options:
+          - { en: "A tiger", bn: "একটা বাঘ" }
+          - { en: "A bus", bn: "একটা বাস" }
+          - { en: "A flower", bn: "একটা ফুল" }
+        answer: 1
+      - id: "kn-9728"
+        prompt: { en: "Ravi threw a stone.", bn: "রবি একটা পাথর ছুড়েছিল।" }
+        answer: true
+      - id: "kn-9729"
+        prompt: { en: "The creature was Ravi's shadow.", bn: "প্রাণীটা আসলে রবির ছায়া ছিল।" }
+        answer: true

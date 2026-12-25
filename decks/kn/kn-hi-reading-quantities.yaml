@@ -1,0 +1,50 @@
+schema: 1
+id: "kn-hi-reading-quantities"
+name: "पढ़ना: एक रेसिपी कार्ड"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दो लोगों के लिए दूध वाली चाय का रेसिपी कार्ड, मात्रा के साथ, जिसमें इस यूनिट तक सिखाए गए नाप-तौल के शब्द हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-quantities-passage"
+    title: "दो लोगों के लिए दूध वाली चाय"
+    sentences:
+      - text: "ನಾನು ಒಂದು ಲೀಟರ್ ಹಾಲು ತೆಗೆದುಕೊಂಡೆ."
+        reading: "nānu ondu līṭar hālu tegedukoṇḍe."
+        ipa: "naːnu ond̪u liːʈar haːlu t̪eɡed̪ukoɳɖe"
+      - text: "ಚಹಾ ಮಾಡಿ, ಎರಡು ಚಮಚ ಸಕ್ಕರೆ ಹಾಕಿ."
+        reading: "cahā māḍi, eraḍu camaca sakkare hāki."
+        ipa: "tʃahaː maːɖi eraɖu tʃamatʃa sakkare haːki"
+      - text: "ಒಂದು ಲೋಟ ನೀರು ಸಾಕು."
+        reading: "ondu lōṭa nīru sāku."
+        ipa: "ond̪u loːʈa niːru saːku"
+      - text: "ಇಲ್ಲಿ ಕೆಲವು ಪೊಟ್ಟಣ ಬಿಸ್ಕೆಟ್ ಇದೆ."
+        reading: "illi kelavu poṭṭaṇa biskeṭ ide."
+        ipa: "illi kelaʋu poʈʈaɳa biskeʈ id̪e"
+      - text: "ಹಲವು ಜನ ಚಹಾ ಕುಡಿಯುತ್ತಾರೆ."
+        reading: "halavu jana cahā kuḍiyuttāre."
+        ipa: "halaʋu dʒana tʃahaː kuɖijut̪t̪aːre"
+      - text: "ಇಷ್ಟು ಸಾಕು."
+        reading: "iṣṭu sāku."
+        ipa: "iʂʈu saːku"
+    questions:
+      - id: "kn-9003"
+        prompt: { en: "How much milk did I buy?", hi: "मैंने कितना दूध खरीदा?" }
+        options:
+          - { en: "One litre", hi: "एक लीटर" }
+          - { en: "One kilo", hi: "एक किलो" }
+          - { en: "One packet", hi: "एक पैकेट" }
+        answer: 1
+      - id: "kn-9004"
+        prompt: { en: "How many spoons of sugar go into the tea?", hi: "चाय में कितने चम्मच चीनी डलती है?" }
+        options:
+          - { en: "Two spoons", hi: "दो चम्मच" }
+          - { en: "Two bowls", hi: "दो कटोरी" }
+          - { en: "Two glasses", hi: "दो गिलास" }
+        answer: 1
+      - id: "kn-9005"
+        prompt: { en: "Several people drink tea here.", hi: "यहाँ कई लोग चाय पीते हैं।" }
+        answer: true

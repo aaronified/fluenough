@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-illness"
+name: "পড়া: ওষুধের লেবেল"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (ওষুধের প্যাকেটের গায়ে লেবেল)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-medicine-label"
+    title: "ওষুধের লেবেল"
+    sentences:
+      - text: "ದಿನಕ್ಕೆ ಎರಡು ಮಾತ್ರೆ."
+        reading: "dinakke eraḍu mātre."
+        ipa: "d̪inakke eraɖu maːt̪re"
+      - text: "ರಾತ್ರಿ ಊಟದ ನಂತರ ತಿನ್ನಿ."
+        reading: "rātri ūṭada nantara tinni."
+        ipa: "raːt̪ri uːʈad̪a nant̪ara t̪inni"
+      - text: "ತಲೆನೋವು ಇದ್ದರೆ ವೈದ್ಯರನ್ನು ಕೇಳಿ."
+        reading: "talenōvu iddare vaidyarannu kēḷi."
+        ipa: "t̪alenoːʋu id̪d̪are ʋaid̪jarannu keːɭi"
+      - text: "ಹುಷಾರಿಲ್ಲದಿದ್ದರೆ ವಿಶ್ರಾಂತಿ ಮಾಡಿ."
+        reading: "huṣārilladiddare viśrānti māḍi."
+        ipa: "huʂaːrillad̪id̪d̪are ʋiʃraːnt̪i maːɖi"
+      - text: "ಒಂದು ವಾರದಲ್ಲಿ ಆರೋಗ್ಯ ಗುಣವಾಗುತ್ತದೆ."
+        reading: "ondu vāradalli ārōgya guṇavāguttade."
+        ipa: "ond̪u ʋaːrad̪alli aːroːɡja ɡuɳaʋaːɡut̪t̪ad̪e"
+    questions:
+      - id: "kn-9346"
+        prompt: { en: "How many tablets a day?", bn: "দিনে কটা ট্যাবলেট?" }
+        options:
+          - { en: "One", bn: "একটা" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Three", bn: "তিনটে" }
+        answer: 2
+      - id: "kn-9347"
+        prompt: { en: "What should you do if you have a headache?", bn: "মাথাব্যথা হলে কী করতে হবে?" }
+        options:
+          - { en: "Ask the doctor", bn: "ডাক্তারকে জিজ্ঞেস করা" }
+          - { en: "Sing a song", bn: "গান গাওয়া" }
+          - { en: "Go to school", bn: "স্কুলে যাওয়া" }
+        answer: 1
+      - id: "kn-9348"
+        prompt: { en: "Your health gets better in one week.", bn: "এক সপ্তাহে শরীর সেরে ওঠে।" }
+        answer: true

@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-bn-reading-literature"
+name: "পড়া: উপন্যাসের পিছনের মলাটের লেখা"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (উপন্যাসের পিছনের মলাটে লেখা পরিচিতি)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-book-blurb"
+    title: "বইয়ের পরিচিতি"
+    sentences:
+      - text: "ಇದು ಒಂದು ಹೊಸ ಕಾದಂಬರಿ."
+        reading: "idu ondu hosa kādambari."
+        ipa: "id̪u ond̪u hosa kaːd̪ambari"
+      - text: "ಈ ಕಥೆಯಲ್ಲಿ ಹಳ್ಳಿ ಪಾತ್ರಗಳು ಇವೆ."
+        reading: "ī katheyalli haḷḷi pātragaḷu ive."
+        ipa: "iː kat̪ʰejalli haɭɭi paːt̪raɡaɭu iʋe"
+      - text: "ಲೇಖಕರ ಶೈಲಿ ಹಾಸ್ಯಮಯ ಮತ್ತು ವ್ಯಂಗ್ಯವಾಗಿದೆ."
+        reading: "lēkhakara śaili hāsyamaya mattu vyaṅgyavāgide."
+        ipa: "leːkʰakara ʃaili haːsjamaja mat̪t̪u ʋjaŋɡjaʋaːɡid̪e"
+      - text: "ಇದರಲ್ಲಿ ಇಪ್ಪತ್ತು ಅಧ್ಯಾಯಗಳು ಇವೆ."
+        reading: "idaralli ippattu adhyāyagaḷu ive."
+        ipa: "id̪aralli ippat̪t̪u ad̪ʱjaːjaɡaɭu iʋe"
+      - text: "ಓದುಗರು ಇದನ್ನು ಬಹಳ ಇಷ್ಟಪಡುತ್ತಾರೆ."
+        reading: "ōdugaru idannu bahaḷa iṣṭapaḍuttāre."
+        ipa: "oːd̪uɡaru id̪annu bahaɭa iʂʈapaɖut̪t̪aːre"
+    questions:
+      - id: "kn-9388"
+        prompt: { en: "What kind of book is it?", bn: "এটা কী ধরনের বই?" }
+        options:
+          - { en: "A novel", bn: "উপন্যাস" }
+          - { en: "A map", bn: "ম্যাপ" }
+          - { en: "A timetable", bn: "সময়সূচি" }
+        answer: 1
+      - id: "kn-9389"
+        prompt: { en: "The style is funny and satirical.", bn: "লেখার ভঙ্গি মজার আর ব্যঙ্গে ভরা।" }
+        answer: true
+      - id: "kn-9390"
+        prompt: { en: "The novel has ten chapters.", bn: "উপন্যাসটায় দশটা অধ্যায় আছে।" }
+        answer: false

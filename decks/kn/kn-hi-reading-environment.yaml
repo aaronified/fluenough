@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-environment"
+name: "पढ़ना: सफ़ाई अभियान की सूचना"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (मोहल्ले के सफ़ाई अभियान की सूचना)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-clean-up-notice"
+    title: "सफ़ाई अभियान की सूचना"
+    sentences:
+      - text: "ಭಾನುವಾರ ಬೆಳಿಗ್ಗೆ ಎಂಟು ಗಂಟೆಗೆ ಬನ್ನಿ."
+        reading: "bhānuvāra beḷigge eṇṭu gaṇṭege banni."
+        ipa: "bʱaːnuʋaːra beɭiɡɡe eɳʈu ɡaɳʈeɡe banni"
+      - text: "ನಾವು ಉದ್ಯಾನ ಸ್ವಚ್ಛಗೊಳಿಸುತ್ತೇವೆ."
+        reading: "nāvu udyāna svacchagoḷisuttēve."
+        ipa: "naːʋu ud̪jaːna sʋatʃtʃʰaɡoɭisut̪t̪eːʋe"
+      - text: "ಪ್ಲಾಸ್ಟಿಕ್ ಮರುಬಳಕೆ ಮಾಡಿ."
+        reading: "plāsṭik marubaḷake māḍi."
+        ipa: "plaːsʈik marubaɭake maːɖi"
+      - text: "ಪರಿಸರ ಉಳಿಸಿ."
+        reading: "parisara uḷisi."
+        ipa: "parisara uɭisi"
+      - text: "ಬನ್ನಿ, ನಮ್ಮ ಪರಿಸರವನ್ನು ಕಾಪಾಡೋಣ."
+        reading: "banni, namma parisaravannu kāpāḍōṇa."
+        ipa: "banni namma parisaraʋannu kaːpaːɖoːɳa"
+    questions:
+      - id: "kn-9367"
+        prompt: { en: "When is the clean-up?", hi: "सफ़ाई अभियान कब है?" }
+        options:
+          - { en: "Sunday morning at eight", hi: "रविवार सुबह आठ बजे" }
+          - { en: "Monday morning at eight", hi: "सोमवार सुबह आठ बजे" }
+          - { en: "Sunday evening at eight", hi: "रविवार शाम आठ बजे" }
+        answer: 1
+      - id: "kn-9368"
+        prompt: { en: "Plastic should be recycled.", hi: "प्लास्टिक को रीसाइकल करना चाहिए।" }
+        answer: true
+      - id: "kn-9369"
+        prompt: { en: "What will the group clean?", hi: "टोली किस जगह की सफ़ाई करेगी?" }
+        options:
+          - { en: "The park", hi: "पार्क" }
+          - { en: "The school", hi: "स्कूल" }
+          - { en: "The bank", hi: "बैंक" }
+        answer: 1

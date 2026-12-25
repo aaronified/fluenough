@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-body"
+name: "पढ़ना: सुबह की स्ट्रेचिंग"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सुबह की आसान स्ट्रेचिंग, जिसमें इस यूनिट तक सिखाए गए शरीर के शब्द हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-body-passage"
+    title: "सुबह की स्ट्रेचिंग"
+    sentences:
+      - text: "ಮೊದಲು ತಲೆಯನ್ನು ನಿಧಾನವಾಗಿ ಮೇಲೆ ಎತ್ತಿ."
+        reading: "modalu taleyannu nidhānavāgi mēle etti."
+        ipa: "mod̪alu t̪alejannu nid̪ʱaːnaʋaːɡi meːle et̪t̪i"
+      - text: "ನಂತರ ಭುಜ ಕೆಳಗೆ ಇಡಿ."
+        reading: "nantara bhuja keḷage iḍi."
+        ipa: "nant̪ara bʱudʒa keɭaɡe iɖi"
+      - text: "ಬೆನ್ನು ನೇರವಾಗಿ ಇಡಿ."
+        reading: "bennu nēravāgi iḍi."
+        ipa: "bennu neːraʋaːɡi iɖi"
+      - text: "ಕಾಲು ನೆಲದ ಮೇಲೆ ಇಡಿ."
+        reading: "kālu nelada mēle iḍi."
+        ipa: "kaːlu nelad̪a meːle iɖi"
+      - text: "ಕಣ್ಣು ಮುಚ್ಚಿ ಕುಳಿತುಕೊಳ್ಳಿ."
+        reading: "kaṇṇu mucci kuḷitukoḷḷi."
+        ipa: "kaɳɳu mutʃtʃi kuɭit̪ukoɭɭi"
+    questions:
+      - id: "kn-9006"
+        prompt: { en: "What do you lift first?", hi: "सबसे पहले आप क्या उठाते हैं?" }
+        options:
+          - { en: "Your head", hi: "अपना सिर" }
+          - { en: "Your knee", hi: "अपना घुटना" }
+          - { en: "Your ears", hi: "अपने कान" }
+        answer: 1
+      - id: "kn-9007"
+        prompt: { en: "What should you keep straight?", hi: "आपको क्या सीधा रखना चाहिए?" }
+        options:
+          - { en: "Your back", hi: "अपनी पीठ" }
+          - { en: "Your hair", hi: "अपने बाल" }
+          - { en: "Your tongue", hi: "अपनी जीभ" }
+        answer: 1
+      - id: "kn-9008"
+        prompt: { en: "You put your shoulders down after your head is lifted.", hi: "सिर उठाने के बाद आप अपने कंधे नीचे करते हैं।" }
+        answer: true

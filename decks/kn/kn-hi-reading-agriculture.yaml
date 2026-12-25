@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-agriculture"
+name: "पढ़ना: मंडी के भाव"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-market-prices"
+    title: "मंडी के भाव"
+    sentences:
+      - text: "ರಾಗಿ ಕಿಲೋಗೆ ಮೂವತ್ತು ರೂಪಾಯಿ."
+        reading: "rāgi kilōge mūvattu rūpāyi."
+        ipa: "raːɡi kiloːɡe muːʋat̪t̪u ruːpaːji"
+      - text: "ಜೋಳ ಕಿಲೋಗೆ ಇಪ್ಪತ್ತು ರೂಪಾಯಿ."
+        reading: "jōḷa kilōge ippattu rūpāyi."
+        ipa: "dʒoːɭa kiloːɡe ippat̪t̪u ruːpaːji"
+      - text: "ಟೊಮೆಟೊ ತುಂಬಾ ದುಬಾರಿ."
+        reading: "ṭomeṭo tumbā dubāri."
+        ipa: "ʈomeʈo t̪umbaː d̪ubaːri"
+      - text: "ಹತ್ತಿ ಬೆಲೆ ಕಡಿಮೆ."
+        reading: "hatti bele kaḍime."
+        ipa: "hat̪t̪i bele kaɖime"
+    questions:
+      - id: "kn-9712"
+        prompt: { en: "What does ragi cost per kilo?", hi: "रागी का एक किलो कितने का है?" }
+        options:
+          - { en: "30 rupees", hi: "30 रुपये" }
+          - { en: "20 rupees", hi: "20 रुपये" }
+          - { en: "100 rupees", hi: "100 रुपये" }
+        answer: 1
+      - id: "kn-9713"
+        prompt: { en: "Tomatoes are expensive.", hi: "टमाटर महँगे हैं।" }
+        answer: true
+      - id: "kn-9714"
+        prompt: { en: "Cotton is expensive.", hi: "कपास महँगी है।" }
+        answer: false
