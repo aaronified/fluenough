@@ -1,6 +1,8 @@
+import '../core/decks/deck_index.dart';
 import '../core/decks/language_catalog.dart';
 import '../core/decks/language_summary.dart' show SummaryCourse;
 import '../core/models/deck.dart';
+import '../core/private/private_ids.dart' show coreIdOfDeck;
 import 'app_state.dart';
 import 'course_explaining.dart';
 import 'deck_catalog.dart';
@@ -43,6 +45,7 @@ extension LanguageOffer on AppState {
               ownNames: ownNames,
               hasCulture: !noCulture.contains(offered.code),
               chain: (native) => courseChain(entry.code, native),
+              size: _downloadBytes(entry),
             ),
             onPhone.contains(offered.code),
           )
@@ -72,6 +75,17 @@ extension LanguageOffer on AppState {
             .progressFor(spoken, native: courseNative(code))
             ?.builtLevel ??
         0;
+  }
+
+  /// What downloading [entry]'s course takes, in bytes: of the language that
+  /// explains it, and of what fills in (ADR-0064). Null where no deck
+  /// teaches it from another language.
+  int? _downloadBytes(IndexLanguage entry) {
+    final chain = downloadChain(entry.code);
+    if (chain.isEmpty) return null;
+    return entry
+        .filesForCourse(<List<String>>[chain])
+        .fold<int>(0, (sum, file) => sum + file.size);
   }
 
   CatalogLanguage _withPhoneSize(CatalogLanguage language, bool onPhone) =>
@@ -299,9 +313,15 @@ extension ScriptLessons on AppState {
       for (final entry in scriptLessons(language, native: native)) entry.id,
     };
     final placed = settings.placedDecks;
+    // Another language's layers of them too, which stand for these
+    // ([AppState.isPlaced]).
+    final cores = <String>{for (final id in ids) ?coreIdOfDeck(id)};
     settings.placedDecks = skip
         ? <String>{...placed, ...ids}
-        : placed.difference(ids);
+        : <String>{
+            for (final id in placed)
+              if (!ids.contains(id) && !cores.contains(coreIdOfDeck(id))) id,
+          };
   }
 
   /// How far the learner is through [language]'s script lessons (#626): how

@@ -238,6 +238,8 @@ async function main() {
     await step('choosing a language to learn', async () => {
       await waitFor('Add a language', 'the languages page');
       await press('Add a language');
+      // The list arrives with the deck index from GitHub.
+      await waitFor('Bengali', 'the list of languages', 150000);
       await press('Bengali');
       // Picked to learn, Bengali starts at Learn: its one button tests the
       // voice, then checks the letters, then adds the language by itself.
@@ -271,16 +273,17 @@ async function main() {
       await page.waitForTimeout(1000);
       const tabs = [
         ['Today', 'Start'],
-        ['Decks', 'hours left'],
+        // The hours show only once the whole course has arrived from GitHub.
+        ['Decks', 'hours left', 150000],
         ['Progress', 'No reviews yet'],
         ['Settings', 'Support'],
       ];
-      for (const [tab, marker] of tabs) {
+      for (const [tab, marker, timeout = 20000] of tabs) {
         await press(tab, ['tab']);
         if (tab === 'Settings') {
           for (let i = 0; i < 8 && !(await has('Support')); i++) await scrollDown();
         }
-        await waitFor(marker, `the ${tab} tab`, 20000);
+        await waitFor(marker, `the ${tab} tab`, timeout);
         await shot(`tab-${tab.toLowerCase()}`);
       }
     });

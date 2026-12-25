@@ -312,9 +312,13 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
   static bool _onPhone(AppState state, ReviewPair pair) {
     final downloads = state.deckDownloads;
     if (downloads == null) return true;
-    return downloads.languagesOnPhone.contains(pair.target) ||
-        downloads.isDownloading(pair.target) ||
+    if (downloads.isDownloading(pair.target)) return true;
+    final here =
+        downloads.languagesOnPhone.contains(pair.target) ||
         pairsOnPhone(state).contains(pair);
+    // A course has only what it uses: the one reviewed may be another.
+    return here &&
+        downloads.missingIn(pair.target, <String>[pair.native]).isEmpty;
   }
 
   /// [code]'s script, as decks name it: from the deck index, else the
@@ -330,13 +334,13 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
   }
 
   /// What downloading [pair]'s language for review takes, in bytes.
-  static int _downloadSize(AppState state, ReviewPair pair) {
-    final index = state.deckDownloads?.index?.language(pair.target);
-    if (index == null) return 0;
-    return index
-        .filesFor(index.nativesFor(state.settings.spokenLanguages))
-        .fold(0, (sum, file) => sum + file.size);
-  }
+  static int _downloadSize(AppState state, ReviewPair pair) =>
+      state.deckDownloads?.bytesToReview(
+        pair.target,
+        pair.native,
+        state.settings.spokenLanguages,
+      ) ??
+      0;
 
   Future<void> _tick(
     BuildContext context,
@@ -345,7 +349,8 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
     bool on,
     Set<ReviewPair> reviewed,
   ) async {
-    if (on && !_onPhone(state, pair)) {
+    final fetch = on && !_onPhone(state, pair);
+    if (fetch) {
       final l10n = AppLocalizations.of(context)!;
       final name = l10n.languageNameOf(
         pair.target,
@@ -374,8 +379,6 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
         ),
       );
       if (yes != true) return;
-      // For review only: never added to the languages learned.
-      unawaited(state.downloadLanguage(pair.target));
     }
     // From what was ticked, not only what can be reviewed now: a course
     // whose language or script was unticked for a while keeps its tick.
@@ -386,5 +389,16 @@ class _ReviewLanguagesPageState extends State<ReviewLanguagesPage> {
         if (key != pair.key) key,
       if (on) pair.key,
     };
+    // After the tick, so that the download takes the course ticked. For
+    // review only: never added to the languages learned.
+    if (fetch) {
+      unawaited(state.downloadLanguage(pair.target));
+    } else if (state.deckDownloads case final downloads?
+        when on && downloads.hasJob(pair.target)) {
+      // The one under way was asked before the tick: this one follows it.
+      unawaited(
+        downloads.downloadRest(pair.target, state.settings.spokenLanguages),
+      );
+    }
   }
 }

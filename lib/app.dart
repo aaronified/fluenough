@@ -178,6 +178,8 @@ class _FluenoughAppState extends State<FluenoughApp>
         widget.state.updates.appResumed();
         // The wallpaper may have changed while the app was away.
         unawaited(widget.state.wallpaper.refresh());
+        // A language still waiting for its download is tried again.
+        unawaited(widget.state.retryWaiting());
       case AppLifecycleState.paused:
       case AppLifecycleState.hidden:
         reminders.appPaused();

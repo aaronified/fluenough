@@ -25,9 +25,10 @@ extension CourseDownloads on AppState {
     final downloads = deckDownloads;
     if (downloads == null) return null;
     final here = downloads.languagesOnPhone.contains(language);
-    // Changed files of a course that is all here, or a look for an update
-    // that failed, leave nothing out.
-    if (here && downloads.missing(language, settings.spokenLanguages).isEmpty) {
+    // Changed files of a course that is all here, a look for an update that
+    // failed, or a language still on its way, leave nothing out.
+    final spoken = settings.spokenLanguages;
+    if (here && downloads.missingShown(language, spoken).isEmpty) {
       return null;
     }
     // A failure is told while its job is still winding up, and is cleared
@@ -67,14 +68,13 @@ extension CourseDownloads on AppState {
     if (entry == null) return const <String>{};
     final natives = courseChain(language, native);
     final offered = <String>{
-      for (final file in entry.filesFor(natives))
-        if (natives.contains(file.native)) ?file.deck,
+      for (final file in entry.filesForCourse(<List<String>>[natives]))
+        if (file.native != null) ?file.deck,
     };
     // While files arrive, one kept a moment ago is not read yet.
     if (download == CourseDownload.downloading) return offered;
     return offered.intersection(<String>{
-      for (final file in downloads.missing(language, <String>[native]))
-        ?file.deck,
+      for (final file in downloads.missingIn(language, natives)) ?file.deck,
     });
   }
 }

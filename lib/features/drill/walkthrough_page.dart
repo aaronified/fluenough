@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart' hide Card;
 
 import '../../app/app_scope.dart';
+import '../../app/app_state.dart';
 import '../../app/deck_catalog.dart' show DeckEntry;
 import '../../app/skill.dart';
 import '../../core/feedback/content_report.dart';
@@ -55,6 +56,22 @@ class _WalkthroughPageState extends State<WalkthroughPage> {
 
   /// The cards walked with the deck each is of, fixed when the walk starts.
   List<({Card card, DeckEntry entry})>? _cards;
+
+  /// Held while the page is open: a course goes on in the language it began
+  /// in (ADR-0064).
+  late final AppState _lesson;
+
+  @override
+  void initState() {
+    super.initState();
+    _lesson = AppScope.read(context)..beginLesson();
+  }
+
+  @override
+  void dispose() {
+    _lesson.endLesson();
+    super.dispose();
+  }
 
   Future<void> _play(Card card, LanguageInfo language) async {
     final state = AppScope.read(context);

@@ -446,7 +446,8 @@ class CatalogLanguage {
 
   /// [index]'s entry for a language: its own name from the index, else
   /// from [ownNames], and each native's progress from its units. [size] is
-  /// what it would download for [spoken]. [chain] gives the languages a
+  /// what it would download, else what every layer of the languages
+  /// [spoken] comes to. [chain] gives the languages a
   /// course taught from a native takes its decks from, so that its progress
   /// counts the borrowed ones too (ADR-0064).
   factory CatalogLanguage.fromIndex(
@@ -455,6 +456,7 @@ class CatalogLanguage {
     Map<String, String> ownNames = const <String, String>{},
     bool hasCulture = true,
     List<String> Function(String native)? chain,
+    int? size,
   }) => CatalogLanguage(
     hasCulture: hasCulture,
     code: index.code,
@@ -486,9 +488,11 @@ class CatalogLanguage {
           ),
         ),
     ],
-    size: index
-        .filesFor(index.nativesFor(spoken))
-        .fold(0, (sum, file) => sum + file.size),
+    size:
+        size ??
+        index
+            .filesFor(index.nativesFor(spoken))
+            .fold<int>(0, (sum, file) => sum + file.size),
     needsApp: index.appTooOld ? index.minApp : null,
   );
 }

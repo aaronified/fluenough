@@ -8,7 +8,7 @@ import 'package:flutter/scheduler.dart';
 import '../core/data/course_path.dart';
 import '../core/placement/item_registry.dart' show RegItem;
 import '../core/widget/home_widget_summary.dart';
-import '../core/private/private_ids.dart' show languageOfId;
+import '../core/private/private_ids.dart' show coreIdOfDeck, languageOfId;
 import 'achievements_holder.dart';
 import 'blob_store.dart';
 import 'interface_locale.dart';
@@ -311,7 +311,8 @@ class AppState extends ChangeNotifier {
     deckDownloads
       ?..wantsFont = fontCheck.wants
       ..usesFont = fontCheck.uses
-      ..courseNatives = downloadNatives
+      ..courseWants = courseWantsOf
+      ..lessonOpen = (() => _lessonsOpen > 0)
       ..learningLanguages = () => <String>{
         ...learningCodes,
         // The languages the learner speaks: the interface's scripts load
@@ -1466,6 +1467,17 @@ class AppState extends ChangeNotifier {
 
   DeckEntry? deckById(String id) => _view.byId(id) ?? worksDeckById(id);
 
+  /// [deckById], or, for a deck whose layer is off the phone (ADR-0064), the
+  /// same deck as another language teaches it: what a deck id kept in the
+  /// settings still names.
+  DeckEntry? deckStandingFor(String id) {
+    final entry = deckById(id);
+    if (entry != null) return entry;
+    final core = coreIdOfDeck(id);
+    if (core == null) return null;
+    return decks.where((e) => coreIdOfDeck(e.id) == core).firstOrNull;
+  }
+
   /// [deckById], or a deck no native speaker has rated yet (#630): what a
   /// review of it reads, sent from the review screens alone.
   DeckEntry? reviewDeckById(String id) {
@@ -1975,6 +1987,72 @@ class AppState extends ChangeNotifier {
     if (!_disposed) {
       await _reloadCoalesced(deckDownloads?.changeCause ?? 'files downloaded');
     }
+    // Not waited for: a download waits for this, and what settles may queue
+    // behind it.
+    unawaited(settleDownloads());
+  }
+
+  /// The drill and lesson pages open: a course waiting for a language goes on
+  /// as it was while one is ([settleDownloads]).
+  int _lessonsOpen = 0;
+
+  /// A drill or lesson page opened.
+  void beginLesson() => _lessonsOpen++;
+
+  /// A drill or lesson page closed.
+  void endLesson() {
+    if (_lessonsOpen > 0) _lessonsOpen--;
+    if (_lessonsOpen == 0) unawaited(settleDownloads());
+  }
+
+  /// Shows each course that waits for a language
+  /// ([SettingsNotifier.courseNext]) in it, once every file of it is on the
+  /// phone and no drill or lesson is open, and takes off the phone what a
+  /// course no longer uses ([DeckDownloads.prune]). Never throws.
+  Future<void> settleDownloads() async {
+    // After what is being built now: a page may be closing.
+    await Future<void>.value();
+    final downloads = deckDownloads;
+    if (downloads == null) return;
+    for (final code in downloads.languagesOnPhone) {
+      if (_disposed || _lessonsOpen > 0) return;
+      try {
+        if (settings.courseNext(code) case final next?
+            when downloads.hasNext(code)) {
+          settings.setCourseUse(
+            code,
+            next,
+            offered: <String>[for (final o in madeIn(code)) o.native.code],
+          );
+        }
+        await downloads.prune(code, settings.spokenLanguages);
+      } on Object catch (e) {
+        log.warning('Downloads of $code could not be settled: $e');
+      }
+    }
+  }
+
+  /// Tries again each course whose language waits for its download, as at
+  /// launch and on return to the app. A paused download stays paused. Never
+  /// throws.
+  Future<void> retryWaiting() async {
+    final downloads = deckDownloads;
+    if (downloads == null) return;
+    for (final code in downloads.languagesOnPhone) {
+      if (_disposed) return;
+      if (settings.courseNext(code) == null ||
+          downloads.isPaused(code) ||
+          downloads.hasJob(code) ||
+          downloads.hasNext(code)) {
+        continue;
+      }
+      try {
+        await downloads.downloadRest(code, settings.spokenLanguages);
+      } on Object catch (e) {
+        log.warning('Waiting language of $code could not be fetched: $e');
+      }
+    }
+    await settleDownloads();
   }
 
   Future<void>? _reloading;
@@ -2067,6 +2145,7 @@ class AppState extends ChangeNotifier {
     if (!settings.learningChosen || _disposed) return;
     final spoken = settings.spokenLanguages;
     await downloads.resume(learningCodes, spoken);
+    await retryWaiting();
     if (!_disposed && downloads.checksAutomatically) {
       await _span(
         'afterLaunch refreshIndex',
@@ -2094,6 +2173,10 @@ class AppState extends ChangeNotifier {
     final offered = <String, OfferedLanguage>{};
     for (final language in index?.languages ?? const <IndexLanguage>[]) {
       final natives = language.nativesFor(spoken);
+      final chain = downloadChain(language.code);
+      final files = chain.isEmpty
+          ? language.filesFor(natives)
+          : language.filesForCourse(<List<String>>[chain]);
       offered[language.code] = (
         code: language.code,
         name: language.name,
@@ -2106,9 +2189,7 @@ class AppState extends ChangeNotifier {
             : null,
         size: onPhone.contains(language.code)
             ? 0
-            : language
-                  .filesFor(natives)
-                  .fold(0, (sum, file) => sum + file.size),
+            : files.fold(0, (sum, file) => sum + file.size),
       );
     }
     for (final language in languages) {
@@ -2264,6 +2345,7 @@ class AppState extends ChangeNotifier {
             if (hearsForm(card)) card.id,
       },
       scriptDecks: scriptDecks,
+      scriptCores: <String>{for (final id in scriptDecks) ?coreIdOfDeck(id)},
       primaryScripts: <String, String>{
         for (final code in <String>{for (final e in decks) e.language.code})
           code: primaryScript(code),
@@ -2428,6 +2510,9 @@ class AppState extends ChangeNotifier {
       await recommendationProgress.load();
       // Before anything is drawn or removed (ADR-0064).
       migrateLanguages();
+      // What each finished language is finished for, before a choice can
+      // move it.
+      downloads?.wantsChanged(settings.spokenLanguages);
       _status = CatalogStatus.ready;
       log.event('Decks loaded: ${decks.length}');
       marks?.count('loaded', <String, Object?>{
@@ -3404,7 +3489,11 @@ class AppState extends ChangeNotifier {
     }
   }
 
-  void _settingsChanged() => _settingsVersion++;
+  void _settingsChanged() {
+    _settingsVersion++;
+    // A language newly wanted is a download to finish, not an update.
+    deckDownloads?.wantsChanged(settings.spokenLanguages);
+  }
 
   /// A work was marked or un-marked completed: its questions join or leave the
   /// lessons and reviews, so what was kept for a queue is dropped (T25).
@@ -3707,7 +3796,7 @@ class AppState extends ChangeNotifier {
           e.cardId,
           e.mode,
         ), () => e.at.millisecondsSinceEpoch ~/ 1000);
-        if (progress.skills.scriptDecks.contains(e.deckId)) {
+        if (progress.skills.isScriptDeck(e.deckId)) {
           at.todaysScript.putIfAbsent(
             e.cardId,
             () => e.at.millisecondsSinceEpoch ~/ 1000,
@@ -4039,23 +4128,15 @@ class AppState extends ChangeNotifier {
     final placed = settings.placedDecks;
     if (placed.isEmpty) return const <String>{};
     final out = <String>{...placed};
-    final natives = <String, Set<String>>{};
+    // The same core's deck in each course: hi-en-market is hi-bn-market. Read
+    // from the placed ids alone, so that it holds once the first is off the
+    // phone (ADR-0064).
+    final cores = <String>{for (final id in placed) ?coreIdOfDeck(id)};
     for (final entry in decks) {
-      natives
-          .putIfAbsent(entry.language.code, () => <String>{})
-          .add(entry.deck.native.code);
-    }
-    // The same core's deck in each course: hi-en-market is hi-bn-market.
-    for (final id in placed) {
-      final entry = deckById(id);
-      if (entry == null) continue;
-      final language = entry.language.code;
-      final prefix = '$language-${entry.deck.native.code}-';
-      if (!id.startsWith(prefix)) continue;
-      final name = id.substring(prefix.length);
-      for (final native in natives[language] ?? const <String>{}) {
-        final sibling = '$language-$native-$name';
-        if (deckById(sibling) != null) out.add(sibling);
+      final course = '${entry.language.code}-${entry.deck.native.code}-';
+      if (entry.id.startsWith(course) &&
+          cores.contains(coreIdOfDeck(entry.id))) {
+        out.add(entry.id);
       }
     }
     // A unit placed whole in one course is placed in each, decks its
@@ -4178,31 +4259,48 @@ class AppState extends ChangeNotifier {
   }
 
   /// Records that the learner chose [native] to explain [language]'s course,
-  /// among the options offered now: their own choice, and what it is shown in.
-  /// A course on the phone without that language's files fetches them.
+  /// among the options offered now: their own choice, and what it is shown
+  /// in. A course on the phone without all of that language's files goes on
+  /// as it is until they have arrived ([SettingsNotifier.courseNext]), and
+  /// choosing the language it is in keeps it.
   void chooseNative(String language, String native) {
     final offered = <String>[
       for (final option in nativeOptions(language)) option.native.code,
     ];
-    settings
-      ..setCourseNative(language, native, offered: offered)
-      ..setCourseUse(language, native, offered: offered);
-    _fetchNative(language, native);
+    settings.setCourseNative(language, native, offered: offered);
+    if (_mustWaitFor(language, native)) {
+      settings.setCourseNext(language, native);
+    } else {
+      settings.setCourseUse(language, native, offered: offered);
+    }
+    unawaited(_fetchNative(language, native));
+  }
+
+  /// Whether [language]'s course, on the phone and shown in another, lacks
+  /// files of [native].
+  bool _mustWaitFor(String language, String native) {
+    final downloads = deckDownloads;
+    final use = settings.courseUse(language);
+    return downloads != null &&
+        use != null &&
+        use != native &&
+        downloads.hasDecks(language) &&
+        downloads.missingIn(language, courseChain(language, native)).isNotEmpty;
   }
 
   /// Downloads what [language]'s course lacks once the learner chose [native]
-  /// for it and no deck of it is on the phone; the course is shown in it when
-  /// they arrive. A course not downloaded yet is left to its own download,
-  /// and a paused one stays paused.
-  void _fetchNative(String language, String native) {
+  /// for it, then settles it. A course not downloaded yet is left to its own
+  /// download, and a paused one stays paused.
+  Future<void> _fetchNative(String language, String native) async {
     final downloads = deckDownloads;
-    if (downloads == null ||
-        !downloads.hasDecks(language) ||
-        downloads.isPaused(language) ||
-        nativesOnPhone(language).contains(native)) {
-      return;
+    if (downloads != null &&
+        downloads.hasDecks(language) &&
+        !downloads.isPaused(language) &&
+        (settings.courseNext(language) != null ||
+            !nativesOnPhone(language).contains(native))) {
+      await downloads.downloadRest(language, settings.spokenLanguages);
     }
-    unawaited(downloads.downloadRest(language, settings.spokenLanguages));
+    await settleDownloads();
   }
 
   /// The units of [language]'s course, in teaching order: the course

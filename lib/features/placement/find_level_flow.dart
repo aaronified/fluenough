@@ -107,7 +107,37 @@ enum FindLevelEnd {
 ///
 /// [built] is how many levels the path is written to the end of
 /// (`B1Progress.builtLevel`): below A1 nothing is offered.
+///
+/// The check is held as a lesson is ([AppState.beginLesson]): a course that
+/// waits for another language goes on as it is, and no deck the check asks
+/// about is deleted, until it ends (ADR-0064).
 Future<FindLevelEnd> startFindLevel(
+  BuildContext context, {
+  required AppState state,
+  required String code,
+  required String name,
+  required int built,
+  required LanguageSkills skills,
+  required List<SkillKey> shape,
+}) async {
+  state.beginLesson();
+  try {
+    return await _checkLevel(
+      context,
+      state: state,
+      code: code,
+      name: name,
+      built: built,
+      skills: skills,
+      shape: shape,
+    );
+  } finally {
+    state.endLesson();
+  }
+}
+
+/// [startFindLevel], while it holds the course.
+Future<FindLevelEnd> _checkLevel(
   BuildContext context, {
   required AppState state,
   required String code,

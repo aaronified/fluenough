@@ -86,10 +86,15 @@ class _DrillPageState extends State<DrillPage> {
   /// The position of the question whose answer made its word learned.
   int? _learnedAt;
 
+  /// Held while the page is open: a course goes on in the language it began
+  /// in (ADR-0064).
+  late final AppState _lesson;
+
   @override
   void initState() {
     super.initState();
     final state = AppScope.read(context);
+    _lesson = state..beginLesson();
     // `load` also waits for the voice check, which decides whether
     // listening cards are in the queue. It is safe to call again.
     _await(state, _ready(state));
@@ -253,6 +258,7 @@ class _DrillPageState extends State<DrillPage> {
     _session
       ?..removeListener(_onSession)
       ..dispose();
+    _lesson.endLesson();
     super.dispose();
   }
 
