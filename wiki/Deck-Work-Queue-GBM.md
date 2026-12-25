@@ -68,3 +68,7 @@ Also in the PR: 5 phrasebook phrases, 4 creators, 8 situation sheets.
 | Grammar | Not built: not part of the completion measure here, and the Wikipedia tables conflict with Wiktionary |
 
 The Wiktionary API answered 429, so official Wikimedia dumps were used.
+
+## Script and small Indic units (2026-12-25)
+
+Built in PR #2563 (waiting to merge): Devanagari letters, conjuncts and accent marks. Letters and marks from English Wikipedia "Devanagari"; conjuncts and examples from the course's own cards. Left out: letters or sound values specific to this language (the Wikipedia article request was rate limited); visarga and avagraha (no attested word). Also in PR #2568 (waiting to merge): sound differences (2 pairs from the article "Garhwali language"). Left out: dental against retroflex and vowel length (no pair on the course's cards).
