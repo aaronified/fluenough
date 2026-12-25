@@ -20,6 +20,7 @@ from test_validate_b1 import CAT, CORE, EXTRA, LANGUAGE, LAYER, B1Case, card, si
 import validate_decks  # noqa: E402
 from test_validate_b1 import CAT, CORE, EXTRA, LAYER, B1Case, card, single  # noqa: E402
 from test_validate_b1 import CAT, CORE, EXTRA, LAYER, PATH, B1Case, card, single  # noqa: E402
+import re
 import shutil
 import tempfile
 import unicodedata
@@ -1574,6 +1575,22 @@ def question(body: str) -> str:
     return f"      - id: bn-9103\n{body}" + QUESTIONS.split("      - id: bn-9102\n")[0]
 
 
+NATIVES = {"hi": "{ code: hi, iso639_3: hin, name: Hindi }",
+           "bn": "{ code: bn, iso639_3: ben, name: Bengali }"}
+
+
+def in_native(code: str) -> str:
+    """[deck] as taught from [code]: the same, with [code]'s text beside
+    every English one. The tags stand in for translations."""
+    header = HEADER.replace("bn-en-reading-probe", f"bn-{code}-reading-probe").replace(
+        "{ code: en, iso639_3: eng, name: English }", NATIVES[code])
+    body = deck(header="")
+    # The fixture's one prompt that has Bengali already.
+    body = body.replace(', bn: "সে বাড়িতে ভাত খায়।"', "")
+    return header + re.sub(r'\ben: "([^"]*)"',
+                           lambda m: f'en: "{m[1]}", {code}: "[{code}] {m[1]}"', body)
+
+
 class Reading(unittest.TestCase):
     def setUp(self) -> None:
         self.tmp = Path(tempfile.mkdtemp())
@@ -1780,6 +1797,104 @@ cards:
         card += ('cards:\n  - { id: c1, target: "ভাত", native: "rice", reading: "bhat",'
                  ' modes: [reading] }\n')
         self.assertRejected(self.write(card, "bn-en-words.yaml"), "unknown mode 'reading'")
+
+    def natives(self, hi: str | None = None, bn: str | None = None
+                ) -> list[validate_decks.Report]:
+        """One reading deck taught from English, Hindi and Bengali."""
+        return [self.write(deck()),
+                self.write(hi or in_native("hi"), "bn-hi-reading-probe.yaml"),
+                self.write(bn or in_native("bn"), "bn-bn-reading-probe.yaml")]
+
+    def across(self, reports: list[validate_decks.Report]) -> list[str]:
+        return (validate_decks.check_cards_across(reports)
+                + validate_decks.check_reading_natives_across(reports))
+
+    def assertDiffers(self, reports: list[validate_decks.Report], needle: str) -> None:
+        problems = self.across(reports)
+        self.assertTrue(any(needle in p for p in problems),
+                        f"expected a problem containing {needle!r}, got {problems}")
+
+    def _one_deck_from_three_natives_shares_its_ids(self) -> None:
+        reports = self.natives()
+        self.assertEqual([r.errors for r in reports], [[], [], []])
+        self.assertEqual(self.across(reports), [])
+
+    def _the_natives_of_a_deck_teach_the_same(self) -> None:
+        hi = in_native("hi")
+        for old, new, needle in (
+            ("বাড়ি যায়।", "বাড়ি গেল।", "sentences[0].text differs"),
+            ("barite she bhat khay.", "barite se bhat khay.",
+             "sentences[1].reading differs"),
+            ("bn-9102", "bn-9104", "question ids differs"),
+            ("answer: 1", "answer: 2", "question bn-9102: answer differs"),
+            ("They eat rice at home.", "They eat at home.",
+             "question bn-9101: prompt.en differs"),
+            ('en: "To the market"', 'en: "To the shop"', "options[1].en differs"),
+            ('en: "having done"', 'en: "doing"', "glossary[0].meaning.en differs"),
+            ('modern: "করে"', 'modern: "কোরে"', "glossary[0].modern differs"),
+            ("theme: market", "theme: home", "passage bn-home: theme differs"),
+            ("id: bn-home", "id: bn-away", "passage bn-home: missing here"),
+        ):
+            with self.subTest(needle=needle):
+                self.assertIn(old, hi)
+                self.assertDiffers(self.natives(hi=hi.replace(old, new)), needle)
+        without_note = "".join(line for line in hi.splitlines(True)
+                               if not line.startswith("        note:"))
+        self.assertDiffers(self.natives(hi=without_note), "glossary[0] has a note differs")
+
+    def _a_title_and_native_text_are_the_file_s_own(self) -> None:
+        hi = in_native("hi").replace('title: "Going home"', 'title: "घर जाना"')
+        self.assertEqual(self.across(self.natives(hi=hi)), [])
+
+    def _another_deck_may_not_use_a_question_s_id(self) -> None:
+        other = in_native("hi").replace("reading-probe", "reading-other")
+        reports = [self.write(deck()), self.write(other, "bn-hi-reading-other.yaml")]
+        self.assertDiffers(reports, "card bn-9101 is already written in")
+        cards = ('schema: 1\nid: bn-hi-words\nname: "Words"\n'
+                 "language: { code: bn, iso639_3: ben, name: Bengali, script: bengali, "
+                 "tts: bn-IN }\nnative: { code: hi, iso639_3: hin, name: Hindi }\n"
+                 "license: CC-BY-SA-4.0\ncards:\n"
+                 '  - { id: bn-9101, target: "ভাত", native: "चावल", reading: "bhat" }\n')
+        reports = [self.write(deck()), self.write(cards, "bn-hi-words.yaml")]
+        self.assertDiffers(reports, "card bn-9101 is already written in")
+
+    def _a_reading_deck_has_text_in_its_native(self) -> None:
+        hi = in_native("hi")
+        for old, needle in (
+            (', hi: "[hi] Where do they go?"', "prompt needs hi"),
+            (', hi: "[hi] Home"', "options[0] needs hi"),
+            (', hi: "[hi] having done"', "meaning needs hi"),
+        ):
+            with self.subTest(needle=needle):
+                self.assertIn(old, hi)
+                self.assertRejected(
+                    self.write(hi.replace(old, ""), "bn-hi-reading-probe.yaml"), needle)
+
+    def _a_file_alone_is_compared_with_the_one_beside_it(self) -> None:
+        self.write(deck())
+        hi = self.write(in_native("hi"), "bn-hi-reading-probe.yaml")
+        self.assertEqual(self.across([hi]), [])
+        changed = self.write(in_native("hi").replace("answer: 1", "answer: 2"),
+                             "bn-hi-reading-probe.yaml")
+        self.assertDiffers([changed], "question bn-9102: answer differs")
+
+    def test_a_reading_deck_in_several_natives(self) -> None:
+        cases = (
+            self._one_deck_from_three_natives_shares_its_ids,
+            self._the_natives_of_a_deck_teach_the_same,
+            self._a_title_and_native_text_are_the_file_s_own,
+            self._another_deck_may_not_use_a_question_s_id,
+            self._a_reading_deck_has_text_in_its_native,
+            self._a_file_alone_is_compared_with_the_one_beside_it,
+        )
+        for case in cases:
+            with self.subTest(case.__name__.lstrip("_")):
+                fresh = type(self)(case.__name__)
+                fresh.setUp()
+                try:
+                    getattr(fresh, case.__name__)()
+                finally:
+                    fresh.doCleanups()
 
     def test_a_reading_deck_and_its_glossary(self) -> None:
         cases = (
