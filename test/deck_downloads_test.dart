@@ -546,7 +546,8 @@ void main() {
         );
 
         await openLearning(tester);
-        await tapKey(tester, 'course-es');
+        // The card's band opens the language's page; its tiles open sheets.
+        await tapKey(tester, 'language-es');
         await tapKey(tester, 'languages-stop');
 
         final again = await open();
