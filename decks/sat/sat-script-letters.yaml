@@ -2,12 +2,13 @@ schema: 1
 id: "sat-script-letters"
 part: "core"
 kind: "vocab"
-language: { code: "sat", iso639_3: "sat", name: "Santali", script: "ol_chiki", icon: "ᱥ" }
+language: { code: "sat", iso639_3: "sat", name: "Santali", script: "ol_chiki", scripts: ["ol_chiki", "latin", "devanagari", "bengali"], icon: "ᱥ" }
 license: "CC-BY-SA-4.0"
 tags: ["beginner", "unreviewed", "script"]
 cards:
   - id: "sat-1000"
     target: "ᱚ"
+    target_scripts: { latin: "ọ", devanagari: "अ", bengali: "অ" }
     reading: "o̠"
     ipa: "ɔ"
     phonetic: "[ɔ]"
@@ -17,6 +18,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1001"
     target: "ᱛ"
+    target_scripts: { latin: "t", devanagari: "त", bengali: "ত" }
     reading: "t"
     ipa: "t"
     phonetic: "[t]"
@@ -26,6 +28,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1002"
     target: "ᱜ"
+    target_scripts: { latin: "kʼ", devanagari: "ग", bengali: "গ" }
     reading: "k'"
     ipa: "k"
     phonetic: "[k]"
@@ -35,6 +38,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1003"
     target: "ᱝ"
+    target_scripts: { latin: "ṅ" }
     reading: "ṅ"
     ipa: "ŋ"
     phonetic: "[ŋ]"
@@ -44,6 +48,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1004"
     target: "ᱞ"
+    target_scripts: { latin: "l", devanagari: "ल", bengali: "ল" }
     reading: "l"
     ipa: "l"
     phonetic: "[l]"
@@ -53,6 +58,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1005"
     target: "ᱟ"
+    target_scripts: { latin: "a", devanagari: "आ", bengali: "আ" }
     reading: "a"
     ipa: "a"
     phonetic: "[a]"
@@ -62,6 +68,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1006"
     target: "ᱠ"
+    target_scripts: { latin: "k", devanagari: "क", bengali: "ক" }
     reading: "k"
     ipa: "k"
     phonetic: "[k]"
@@ -71,6 +78,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1007"
     target: "ᱡ"
+    target_scripts: { latin: "cʼ", devanagari: "ज", bengali: "জ" }
     reading: "c'"
     ipa: "tʃ"
     phonetic: "[c]"
@@ -80,6 +88,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1008"
     target: "ᱢ"
+    target_scripts: { latin: "m", devanagari: "म", bengali: "ম" }
     reading: "m"
     ipa: "m"
     phonetic: "[m]"
@@ -89,6 +98,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1009"
     target: "ᱣ"
+    target_scripts: { latin: "w", devanagari: "व", bengali: "ওয়" }
     reading: "w"
     ipa: "w"
     phonetic: "[w]"
@@ -98,6 +108,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1010"
     target: "ᱤ"
+    target_scripts: { latin: "i", devanagari: "इ", bengali: "ই" }
     reading: "i"
     ipa: "i"
     phonetic: "[i]"
@@ -107,6 +118,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1011"
     target: "ᱥ"
+    target_scripts: { latin: "s", devanagari: "स", bengali: "স" }
     reading: "s"
     ipa: "s"
     phonetic: "[s]"
@@ -116,6 +128,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1012"
     target: "ᱦ"
+    target_scripts: { latin: "h", devanagari: "ह", bengali: "হ" }
     reading: "h"
     ipa: "h"
     phonetic: "[h]"
@@ -125,6 +138,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1013"
     target: "ᱧ"
+    target_scripts: { latin: "ñ", devanagari: "ञ", bengali: "ঞ" }
     reading: "ñ"
     ipa: "ɲ"
     phonetic: "[ɲ]"
@@ -134,6 +148,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1014"
     target: "ᱨ"
+    target_scripts: { latin: "r", devanagari: "र", bengali: "র" }
     reading: "r"
     ipa: "r"
     phonetic: "[r]"
@@ -143,6 +158,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1015"
     target: "ᱩ"
+    target_scripts: { latin: "u", devanagari: "उ", bengali: "উ" }
     reading: "u"
     ipa: "u"
     phonetic: "[u]"
@@ -152,6 +168,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1016"
     target: "ᱪ"
+    target_scripts: { latin: "c", devanagari: "च", bengali: "চ" }
     reading: "c"
     ipa: "tʃ"
     phonetic: "[c]"
@@ -161,6 +178,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1017"
     target: "ᱫ"
+    target_scripts: { latin: "tʼ", devanagari: "द", bengali: "দ" }
     reading: "t'"
     ipa: "t"
     phonetic: "[t]"
@@ -170,6 +188,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1018"
     target: "ᱬ"
+    target_scripts: { latin: "ṇ", devanagari: "ण", bengali: "ণ" }
     reading: "ṇ"
     ipa: "ɳ"
     phonetic: "[ɳ]"
@@ -179,6 +198,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1019"
     target: "ᱭ"
+    target_scripts: { latin: "y", devanagari: "य", bengali: "য়" }
     reading: "y"
     ipa: "j"
     phonetic: "[j]"
@@ -188,6 +208,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1020"
     target: "ᱮ"
+    target_scripts: { latin: "e", devanagari: "ए", bengali: "এ" }
     reading: "e"
     ipa: "e"
     phonetic: "[e]"
@@ -197,6 +218,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1021"
     target: "ᱯ"
+    target_scripts: { latin: "p", devanagari: "प", bengali: "প" }
     reading: "p"
     ipa: "p"
     phonetic: "[p]"
@@ -206,6 +228,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1022"
     target: "ᱰ"
+    target_scripts: { latin: "ḍ", devanagari: "ड", bengali: "ড" }
     reading: "ḍ"
     ipa: "ɖ"
     phonetic: "[ɖ]"
@@ -215,6 +238,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1023"
     target: "ᱱ"
+    target_scripts: { latin: "n", devanagari: "न", bengali: "ন" }
     reading: "n"
     ipa: "n"
     phonetic: "[n]"
@@ -224,6 +248,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1024"
     target: "ᱲ"
+    target_scripts: { latin: "ṛ", devanagari: "ड़", bengali: "ড়" }
     reading: "ṛ"
     ipa: "ɽ"
     phonetic: "[ɽ]"
@@ -233,6 +258,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1025"
     target: "ᱳ"
+    target_scripts: { latin: "o", devanagari: "ओ", bengali: "ও" }
     reading: "o"
     ipa: "o"
     phonetic: "[o]"
@@ -242,6 +268,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1026"
     target: "ᱴ"
+    target_scripts: { latin: "ṭ", devanagari: "ट", bengali: "ট" }
     reading: "ṭ"
     ipa: "ʈ"
     phonetic: "[ʈ]"
@@ -251,6 +278,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1027"
     target: "ᱵ"
+    target_scripts: { latin: "pʼ", devanagari: "ब", bengali: "ব" }
     reading: "p'"
     ipa: "p"
     phonetic: "[p]"
@@ -260,6 +288,7 @@ cards:
       - { id: "n1", kind: "note" }
   - id: "sat-1028"
     target: "ᱶ"
+    target_scripts: { latin: "w̃", devanagari: "ङ", bengali: "ঙ" }
     reading: "w̃"
     ipa: "w̃"
     phonetic: "[w̃]"
