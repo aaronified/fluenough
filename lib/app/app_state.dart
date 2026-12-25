@@ -5843,11 +5843,10 @@ class AppState extends ChangeNotifier {
   /// drill (ADR-0024). None left means the deck is finished: its badge says
   /// Done when nothing is due, and it can be revised. A taught word's other
   /// skills come with its reviews.
-  int notStudiedIn(DeckEntry deck) => keptFor<int>(
-    deck.language.code,
-    ('notStudiedIn', deck.id),
-    () => _notStudied(deck).toSet().length,
-  );
+  int notStudiedIn(DeckEntry deck) => keptFor<int>(deck.language.code, (
+    'notStudiedIn',
+    deck.id,
+  ), () => _notStudied(deck).toSet().length);
 
   /// The ids of the cards [notStudiedIn] counts, each worked out only as it
   /// is asked for. [canLearn] lays out a card's learn attempt, which looks
@@ -5867,11 +5866,10 @@ class AppState extends ChangeNotifier {
 
   /// Whether [notStudiedIn] counts any card of [deck], without working out
   /// the rest: what a deck's badge asks.
-  bool hasNotStudied(DeckEntry deck) => keptFor<bool>(
-    deck.language.code,
-    ('hasNotStudied', deck.id),
-    () => _notStudied(deck).isNotEmpty,
-  );
+  bool hasNotStudied(DeckEntry deck) => keptFor<bool>(deck.language.code, (
+    'hasNotStudied',
+    deck.id,
+  ), () => _notStudied(deck).isNotEmpty);
 
   /// [notStudiedIn] without the cards a lesson may not teach yet: a closed
   /// sentence, a cell of a word not known yet (ADR-0046). The path moves on
