@@ -238,6 +238,8 @@ async function main() {
     await step('choosing a language to learn', async () => {
       await waitFor('Add a language', 'the languages page');
       await press('Add a language');
+      // The list arrives with the deck index from GitHub.
+      await waitFor('Bengali', 'the list of languages', 150000);
       await press('Bengali');
       // Picked to learn, Bengali starts at Learn: its one button tests the
       // voice, then checks the letters, then adds the language by itself.
