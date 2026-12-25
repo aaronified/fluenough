@@ -19,7 +19,8 @@
 #
 # From the scheme, for this language: Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Kumaoni.
 #
-# `alphabet` lists the written script decks: the validator takes only written decks there.
+# `alphabet` is empty: the validator takes only written decks there. When
+# the script decks are written, they are listed in it.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
