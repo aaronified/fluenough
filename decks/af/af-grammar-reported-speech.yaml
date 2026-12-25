@@ -1,0 +1,28 @@
+schema: 1
+id: "af-grammar-reported-speech"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations; rule from Afrikaanse taalleer and Werkwoordstyd in Afrikaans on af.wikipedia (CC BY-SA 4.0)"
+tags: ["grammar", "unreviewed"]
+
+cards:
+  - id: "af-9780"
+    target: "Hulle het gesê dat hulle dit nog altyd gedoen het."
+    ipa: "ˈɦœlə ɦɛt xəˈsɛː dat ˈɦœlə dət nɔx ˈaltəit xəˈdun ɦɛt"
+    phonetic: "[ˈɦœɫə ɦɛt χəˈsɛː dat ˈɦœɫə dət nɔχ ˈaɫtəi̯t χəˈdun ɦɛt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/7490560" }]
+    bases: [{ word: "Hulle", ref: "af-0108" }, { word: "het", ref: "af-0465" }, { word: "gesê", base: "gesê" }, { word: "dat", ref: "af-0466" }, { word: "hulle", ref: "af-0108" }, { word: "dit", ref: "af-1376" }, { word: "nog", ref: "af-1730" }, { word: "altyd", ref: "af-1720" }, { word: "gedoen", base: "gedoen" }, { word: "het", ref: "af-0465" }]
+  - id: "af-9781"
+    target: "Hy het gesê hy sal dit later doen."
+    ipa: "ɦəi ɦɛt xəˈsɛː ɦəi sal dət ˈlɑːtər dun"
+    phonetic: "[ɦəi̯ ɦɛt χəˈsɛː ɦəi̯ saɫ dət ˈɫɑːtər dun]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/13585328" }]
+    bases: [{ word: "Hy", ref: "af-0105" }, { word: "het", ref: "af-0465" }, { word: "gesê", base: "gesê" }, { word: "hy", ref: "af-0105" }, { word: "sal", base: "sal" }, { word: "dit", ref: "af-1376" }, { word: "later", base: "later" }, { word: "doen", ref: "af-1652" }]

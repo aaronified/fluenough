@@ -21,6 +21,9 @@ Facets a deck builder doubts, for an Afrikaans reviewer. See [README](README.md)
 | course-wide | word units 61 to 83 | [meaning] Words are short of the planned counts because the kaikki.org dump has no everyday lemma for the theme (travel 17 of 62, services 8 of 51, careers 21 of 56, weddings 9 of 51, law 16 of 41); no word was composed to fill them | AF-gaps-1 | 2026-12-25 |
 | course-wide | word units 61 to 83 | [ipa] Every ipa is tools/transcribe.py af output (the engine on main), not the dump's IPA; loan words and compounds may be mis-stressed | AF-gaps-1 | 2026-12-25 |
 
+| unit-level | grammar units 61, 66, 80 | [meaning] The rules are paraphrased from Afrikaanse taalleer and Werkwoordstyd in Afrikaans (af.wikipedia dump, 2026-12) into English by a builder; check each rule text. Sentences are Tatoeba pairs only, using only words taught before the unit: 8 subordinate, 3 passive, 2 reported; the yield is small, and some sentences are not clearly in the pattern (Ek het nooit kon dink dat ... is thought, not speech) | AF-gaps-1 | 2026-12-25 |
+| unit-level | grammar units 70, 75 | [meaning] Relative clauses and conditional clauses stay planned: no read source here gives their rules (af.wikipedia Afrikaanse taalleer has one line on betreklike voornaamwoord; English Wikipedia's Afrikaans grammar page was rate-limited, HTTP 429, and its dump is too large) | AF-gaps-1 | 2026-12-25 |
+
 ## Full text of shortened or merged concerns
 
 - af-2504 meaning (2026-12-03): robot: gloss traffic light (South African); is this the learner's sense, and is the loan-word stress right?

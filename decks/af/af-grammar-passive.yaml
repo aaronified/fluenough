@@ -1,0 +1,37 @@
+schema: 1
+id: "af-grammar-passive"
+part: "core"
+kind: "vocab"
+language: { code: "af", iso639_3: "afr", name: "Afrikaans", script: "latin", tts: "af-ZA", icon: "Af" }
+license: "CC-BY-SA-4.0"
+source: "Sentences from Tatoeba (CC BY 2.0 FR, https://tatoeba.org) with their English translations; rule from Afrikaanse taalleer and Werkwoordstyd in Afrikaans on af.wikipedia (CC BY-SA 4.0)"
+tags: ["grammar", "unreviewed"]
+
+cards:
+  - id: "af-9777"
+    target: "Ek wil nie gebruik word nie."
+    ipa: "ɛk vəl ni xəˈbrœik vɔrt ni"
+    phonetic: "[ɛk vəɫ ni χəˈbrœi̯k vɔrt ni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/4871255" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "wil", ref: "af-1664" }, { word: "nie", ref: "af-0640" }, { word: "gebruik", ref: "af-2077" }, { word: "word", ref: "af-1689" }, { word: "nie", ref: "af-0640" }]
+  - id: "af-9778"
+    target: "Ek word nie genoeg betaal nie."
+    ipa: "ɛk vɔrt ni xəˈnux bəˈtɑːl ni"
+    phonetic: "[ɛk vɔrt ni χəˈnuχ bəˈtɑːɫ ni]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2784088" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "word", ref: "af-1689" }, { word: "nie", ref: "af-0640" }, { word: "genoeg", ref: "af-1751" }, { word: "betaal", ref: "af-2071" }, { word: "nie", ref: "af-0640" }]
+  - id: "af-9779"
+    target: "Ek sal doen wat gedoen moet word."
+    ipa: "ɛk sal dun vat xəˈdun mut vɔrt"
+    phonetic: "[ɛk saɫ dun vat χəˈdun mut vɔrt]"
+    phonetic_source: "rules"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes: [{ id: "n1", kind: "note", source: "https://tatoeba.org/en/sentences/show/2784087" }]
+    bases: [{ word: "Ek", ref: "af-0103" }, { word: "sal", base: "sal" }, { word: "doen", ref: "af-1652" }, { word: "wat", ref: "af-0129" }, { word: "gedoen", base: "gedoen" }, { word: "moet", base: "moet" }, { word: "word", ref: "af-1689" }]
