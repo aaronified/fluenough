@@ -149,13 +149,13 @@ class _CourseExplainedInState extends State<CourseExplainedIn> {
     return Semantics(
       container: true,
       explicitChildNodes: true,
-      label: l10n.explainedIn,
+      label: l10n.tileExplained,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
           ExcludeSemantics(
             child: Text(
-              l10n.explainedIn,
+              l10n.tileExplained,
               style: Theme.of(context).textTheme.labelLarge,
             ),
           ),

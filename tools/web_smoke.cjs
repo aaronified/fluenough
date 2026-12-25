@@ -127,11 +127,13 @@ async function main() {
         .map((e) => [e.getAttribute('role') || '', e.getAttribute('aria-label') || e.textContent || ''])
         .filter(([, label]) => label),
     );
-  const has = async (text) => (await nodes()).some(([, label]) => label.includes(text));
-  const waitFor = async (text, what, timeout = 30000) => {
+  // Whether a node has [text]; only one of [roles], where they are given.
+  const has = async (text, roles) =>
+    (await nodes()).some(([role, label]) => label.includes(text) && (!roles || roles.includes(role)));
+  const waitFor = async (text, what, timeout = 30000, roles) => {
     const end = Date.now() + timeout;
     while (Date.now() < end) {
-      if (await has(text)) return;
+      if (await has(text, roles)) return;
       await page.waitForTimeout(250);
     }
     const seen = (await nodes()).map(([role, label]) => `${role}:${label.slice(0, 40)}`);
@@ -238,9 +240,11 @@ async function main() {
     await step('choosing a language to learn', async () => {
       await waitFor('Add a language', 'the languages page');
       await press('Add a language');
-      // The list arrives with the deck index from GitHub.
-      await waitFor('Bengali', 'the list of languages', 150000);
-      await press('Bengali');
+      // The finder names every language from the start, but a course's row is a
+      // button only once the deck index has arrived from GitHub; until then it
+      // says "Coming soon" and cannot be pressed.
+      await waitFor('Bengali', 'the list of languages', 150000, ['button']);
+      await press('Bengali', ['button']);
       // Picked to learn, Bengali starts at Learn: its one button tests the
       // voice, then checks the letters, then adds the language by itself.
       await press('Test sound and add', ['button']);

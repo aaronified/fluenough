@@ -879,6 +879,12 @@ class _LanguageBarState extends State<LanguageBar>
             onPressed: () => AppNavigator.openAddLanguage(context),
             child: Text(l10n.languagesAdd),
           ),
+          MenuItemButton(
+            key: const ValueKey<String>('language-bar-languages'),
+            leadingIcon: const Icon(Icons.translate),
+            onPressed: () => AppNavigator.openSpokenLanguages(context),
+            child: Text(l10n.languagesTitle),
+          ),
         ],
         builder: (context, _, _) => Semantics(
           container: true,

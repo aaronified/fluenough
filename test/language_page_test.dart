@@ -100,15 +100,13 @@ void main() {
         )..scriptsRead = <String, bool>{'en': true},
       ),
     );
-    await tester.tap(find.byTooltip(_l10n(tester).hintAdd));
-    await tester.pumpAndSettle();
+    await _tap(tester, 'languages-add');
     await tester.enterText(
       find.byKey(const ValueKey<String>('languages-add-search')),
       'Hindustani',
     );
     await tester.pumpAndSettle();
     await _tap(tester, 'add-hi');
-    await _tap(tester, 'languages-learn');
     await _tap(tester, 'script-devanagari');
     final hi = pickerSpokenList.firstWhere((l) => l.code == 'hi');
     final practised = state.standingOf(hi).practised;
@@ -126,7 +124,8 @@ void main() {
       await state.load();
       state.chooseNative('hi', 'bn');
       await _pump(tester, state: state);
-      await _tap(tester, 'language-bn');
+      await _tap(tester, 'languages-known');
+      await _tap(tester, 'known-bn');
       await tapStop(tester, 'read:bengali', 0, stops: 4);
       final l10n = _l10n(tester);
       final dialog = find.byType(AlertDialog);

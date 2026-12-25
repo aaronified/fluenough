@@ -6860,26 +6860,6 @@
   "@deckUpdatePromptUpdate": {
     "description": "Button that downloads a deck update."
   },
-  "nativeChoiceTitle": "Learn {language} from",
-  "@nativeChoiceTitle": {
-    "description": "Title of the question, and of the Settings row, choosing which of the languages the learner speaks a course is taught from (ADR-0036). Followed by the choices, each a language name.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Telugu"
-      }
-    }
-  },
-  "nativeChoiceBody": "{language} is taught from more than one of the languages you know. Each teaches its own share of the course so far; a part not yet written in yours is shown in English or another language you read, and marked. You can change this in Settings, and keep what you have learned.",
-  "@nativeChoiceBody": {
-    "description": "Under the question choosing which language a course is taught from.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Telugu"
-      }
-    }
-  },
   "explainWaiting": "Changes to {language} when it has downloaded · {size}",
   "@explainWaiting": {
     "description": "In a language's sheet, while the language its course is to be explained in downloads: the course stays as it is until then. {language} is the language chosen, {size} what is still to download, such as 1.8 MB.",
@@ -6924,20 +6904,6 @@
       }
     }
   },
-  "nativeChoiceCoverage": "{covered} of {total, plural, =1{1 unit} other{{total} units}} so far",
-  "@nativeChoiceCoverage": {
-    "description": "Under a language a course can be taught from: how many of the course's written units it teaches yet.",
-    "placeholders": {
-      "covered": {
-        "type": "int",
-        "example": "1"
-      },
-      "total": {
-        "type": "int",
-        "example": "34"
-      }
-    }
-  },
   "nativeChoiceCoverageAll": "{total, plural, =1{The whole unit} other{All {total} units}}",
   "@nativeChoiceCoverageAll": {
     "description": "Under a language a course can be taught from, when it teaches every written unit of the course.",
@@ -6947,30 +6913,6 @@
         "example": "34"
       }
     }
-  },
-  "nativeChoiceGroup": "Languages to learn {language} from",
-  "@nativeChoiceGroup": {
-    "description": "Screen-reader label of the group of choices.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Telugu"
-      }
-    }
-  },
-  "nativeChoiceNew": "{language} is now taught from more of the languages you know",
-  "@nativeChoiceNew": {
-    "description": "Today: a card shown once a language the learner speaks starts teaching a course they learn, until they choose which to learn from.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Telugu"
-      }
-    }
-  },
-  "nativeChoiceChoose": "Choose",
-  "@nativeChoiceChoose": {
-    "description": "Button on the Today card that opens the choice of which language a course is taught from."
   },
   "placementNoAlphabet": "{language} has no decks without its alphabet yet. You can learn the alphabet from Settings.",
   "@placementNoAlphabet": {
@@ -7315,16 +7257,6 @@
       "code": {
         "type": "String",
         "example": "eng"
-      }
-    }
-  },
-  "settingsAppLanguageChanged": "App language: {language}",
-  "@settingsAppLanguageChanged": {
-    "description": "SnackBar after the interface language changes.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "English"
       }
     }
   },
@@ -14452,37 +14384,13 @@
   "@languagesMenuOpen": {
     "description": "Small heading over the rows that open more choices or another screen at the end of the Languages screen's three-dot menu."
   },
-  "languagesEmptyTitle": "No languages yet",
-  "@languagesEmptyTitle": {
-    "description": "Title of the Languages page before any language is added."
-  },
-  "languagesEmptyBody": "For each language, say what you already know and what you want to learn: speaking, listening, reading and writing.",
-  "@languagesEmptyBody": {
-    "description": "Body of the empty Languages page."
-  },
   "languagesNeverChecked": "Not checked yet",
   "@languagesNeverChecked": {
     "description": "Line under the update button before any check."
   },
-  "languagesKeyLabel": "Key to the skill icons",
-  "@languagesKeyLabel": {
-    "description": "Screen reader label of the key above the Languages list."
-  },
-  "languagesKeyLevel": "Level found",
-  "@languagesKeyLevel": {
-    "description": "Key entry: a known skill whose level was found, shown as a double tick."
-  },
-  "languagesFilterLabel": "Filter the languages",
-  "@languagesFilterLabel": {
-    "description": "Screen reader label of the row of filter pills above the Languages list."
-  },
   "languagesFilterLearning": "Learning",
   "@languagesFilterLearning": {
     "description": "Filter pill: languages with a skill set to Learn."
-  },
-  "languagesNoMatch": "No language matches this filter.",
-  "@languagesNoMatch": {
-    "description": "Shown when the filter pill on the Languages page matches no language."
   },
   "languagesSectionLearning": "Learning · {count}",
   "@languagesSectionLearning": {
@@ -14555,10 +14463,6 @@
   "languagesSkillScriptName": "Script",
   "@languagesSkillScriptName": {
     "description": "The word for a script's pill in a toast: Hindustani (Devanagari): Script set to Read."
-  },
-  "languagesKeyBoth": "Read and write, or hear and speak",
-  "@languagesKeyBoth": {
-    "description": "Key entry: the higher level of a script's pill or the Spoken pill, shown as a tick and the icon of the extra skill."
   },
   "languagesSkillScript": "{skill} {script}",
   "@languagesSkillScript": {
@@ -20827,10 +20731,6 @@
       }
     }
   },
-  "appLanguageSystem": "Phone language",
-  "@appLanguageSystem": {
-    "description": "The first entry of the app language picker: follow the phone's own language."
-  },
   "explainedIn": "Lessons explained in",
   "@explainedIn": {
     "description": "Label of the row that says which language a course's lessons are explained in."
@@ -21369,6 +21269,438 @@
     "description": "Button: move the lessons.",
     "placeholders": {
       "language": {
+        "type": "String"
+      }
+    }
+  },
+  "finderFilters": "Filters",
+  "@finderFilters": {
+    "description": "Add a language: the chip that opens the filters, and the heading of their sheet."
+  },
+  "finderClear": "Clear filters",
+  "@finderClear": {
+    "description": "Add a language: takes every filter back to how the page opens."
+  },
+  "finderCount": "{count, plural, =1{{count} language} other{{count} languages}}",
+  "@finderCount": {
+    "description": "Add a language: how many languages the list holds.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "finderShow": "{count, plural, =1{Show {count} language} other{Show {count} languages}}",
+  "@finderShow": {
+    "description": "Add a language: the button that shows the rest of a long list, and the one that closes the filters.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "finderNone": "No language matches these filters.",
+  "@finderNone": {
+    "description": "Add a language: no language passes the filters."
+  },
+  "finderWithout": "{count, plural, =1{Without them: {count} language} other{Without them: {count} languages}}",
+  "@finderWithout": {
+    "description": "Add a language: under \"No language matches these filters\", how many the list holds with the filters cleared.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "finderNoName": "No language is called “{query}”.",
+  "@finderNoName": {
+    "description": "Add a language: a search found nothing.",
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "finderTryOther": "Try its English name, or its name in its own script.",
+  "@finderTryOther": {
+    "description": "Add a language: what to try when a search finds nothing."
+  },
+  "finderHidden": "{count, plural, =1{{count} more is explained only in languages you don’t read.} other{{count} more are explained only in languages you don’t read.}}",
+  "@finderHidden": {
+    "description": "Add a language: how many courses the filter \"Explained in: A language I read\" hides.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "finderShowHidden": "Show them",
+  "@finderShowHidden": {
+    "description": "Add a language: shows the courses the \"Explained in\" filter hides."
+  },
+  "filterExplained": "Explained in",
+  "@filterExplained": {
+    "description": "A filter of Add a language: the language a course is explained in."
+  },
+  "filterReady": "Ready up to",
+  "@filterReady": {
+    "description": "A filter of Add a language: the level a course is written up to."
+  },
+  "filterScript": "Script",
+  "@filterScript": {
+    "description": "A filter of Add a language: the script the language is written in."
+  },
+  "filterRegion": "Where it is from",
+  "@filterRegion": {
+    "description": "A filter of Add a language: the part of the world the language is from."
+  },
+  "filterKind": "Kind",
+  "@filterKind": {
+    "description": "A filter of Add a language: spoken, sign, ancient, invented, or a script."
+  },
+  "filterOrder": "Order",
+  "@filterOrder": {
+    "description": "Add a language: the order of the list, in the filters."
+  },
+  "filterOnPhone": "Already on this phone",
+  "@filterOnPhone": {
+    "description": "A filter of Add a language: only languages with decks on this phone."
+  },
+  "filterAny": "Any",
+  "@filterAny": {
+    "description": "A choice of a filter of Add a language that keeps everything."
+  },
+  "filterMine": "A language I read",
+  "@filterMine": {
+    "description": "A choice of the \"Explained in\" filter: courses explained in a language the learner reads."
+  },
+  "filterOrMore": "{level} or more",
+  "@filterOrMore": {
+    "description": "A choice of the \"Ready up to\" filter. {level} is A1 or A2.",
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "filterScriptRead": "I can read it",
+  "@filterScriptRead": {
+    "description": "A choice of the \"Script\" filter: a script the learner can read."
+  },
+  "filterScriptNew": "New to me",
+  "@filterScriptNew": {
+    "description": "A choice of the \"Script\" filter: a script the learner cannot read yet."
+  },
+  "filterNear": "Close to one I know",
+  "@filterNear": {
+    "description": "A choice of the \"Where it is from\" filter: a language of the same family as one the learner knows."
+  },
+  "filterPractised": "Show courses where I practise",
+  "@filterPractised": {
+    "description": "Over the chips that filter the courses learned by the skill practised."
+  },
+  "filterCan": "Show languages where I can",
+  "@filterCan": {
+    "description": "Over the chips that filter the languages known by what the learner can do."
+  },
+  "regionSouthAsia": "South Asia",
+  "@regionSouthAsia": {
+    "description": "A choice of the \"Where it is from\" filter."
+  },
+  "regionEastAsia": "East and Southeast Asia",
+  "@regionEastAsia": {
+    "description": "A choice of the \"Where it is from\" filter."
+  },
+  "regionWestAsiaAfrica": "West Asia and Africa",
+  "@regionWestAsiaAfrica": {
+    "description": "A choice of the \"Where it is from\" filter."
+  },
+  "regionEurope": "Europe",
+  "@regionEurope": {
+    "description": "A choice of the \"Where it is from\" filter."
+  },
+  "regionAmericas": "The Americas",
+  "@regionAmericas": {
+    "description": "A choice of the \"Where it is from\" filter."
+  },
+  "regionNone": "No one place",
+  "@regionNone": {
+    "description": "A choice of the \"Where it is from\" filter: invented languages and notations."
+  },
+  "kindSpoken": "Spoken today",
+  "@kindSpoken": {
+    "description": "A choice of the \"Kind\" filter: languages spoken today."
+  },
+  "kindSign": "Sign languages",
+  "@kindSign": {
+    "description": "A choice of the \"Kind\" filter."
+  },
+  "kindAncient": "Ancient",
+  "@kindAncient": {
+    "description": "A choice of the \"Kind\" filter."
+  },
+  "kindInvented": "Invented",
+  "@kindInvented": {
+    "description": "A choice of the \"Kind\" filter: made-up languages, such as Esperanto or Klingon."
+  },
+  "kindScripts": "Scripts and sounds",
+  "@kindScripts": {
+    "description": "A choice of the \"Kind\" filter: the IPA, braille and Morse code."
+  },
+  "orderPopular": "Popular first",
+  "@orderPopular": {
+    "description": "An order of the Add a language list."
+  },
+  "orderAz": "A to Z",
+  "@orderAz": {
+    "description": "An order of the Add a language list: by name."
+  },
+  "orderNear": "Closest to mine",
+  "@orderNear": {
+    "description": "An order of the Add a language list: languages of the same family as one known first."
+  },
+  "readyFirstWords": "First words only",
+  "@readyFirstWords": {
+    "description": "On a row of Add a language: the course has its first words only."
+  },
+  "readyA1": "A1 ready",
+  "@readyA1": {
+    "description": "On a row of Add a language: the course is written up to A1."
+  },
+  "readyA2": "A1 to A2 ready",
+  "@readyA2": {
+    "description": "On a row of Add a language: the course is written up to A2."
+  },
+  "readyB1": "A1 to B1 ready",
+  "@readyB1": {
+    "description": "On a row of Add a language: the course is written up to B1."
+  },
+  "setupAskOne": "It is explained in {language}. How well do you read {language}?",
+  "@setupAskOne": {
+    "description": "Under a language just added: what explains its lessons was never answered. {language} is that language, in its own name.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "setupAskMany": "It is explained in {languages}. Which can you read?",
+  "@setupAskMany": {
+    "description": "Under a language just added: it is explained in several languages never answered. {languages} lists them, in their own names.",
+    "placeholders": {
+      "languages": {
+        "type": "String"
+      }
+    }
+  },
+  "setupAskNone": "None of these",
+  "@setupAskNone": {
+    "description": "Answer to the question which of those languages can be read: none."
+  },
+  "explainTitleSub": "For every course, unless you change one",
+  "@explainTitleSub": {
+    "description": "Languages page: under the row that sets the usual language lessons are explained in."
+  },
+  "knownTitle": "Languages I know",
+  "@knownTitle": {
+    "description": "Title of the page that lists the languages the learner knows."
+  },
+  "knownTitleCount": "Languages I know · {count}",
+  "@knownTitleCount": {
+    "description": "Languages page: the row that opens the languages the learner knows, with how many.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "knownAdd": "Add a language you know",
+  "@knownAdd": {
+    "description": "Languages I know page: the row and sheet that add a language the learner knows."
+  },
+  "knownAddSub": "A language you are learning keeps its levels on its own page.",
+  "@knownAddSub": {
+    "description": "Languages I know page: under the list."
+  },
+  "knownSkillsAt": "{skills}: {level}",
+  "@knownSkillsAt": {
+    "description": "Languages I know page: skills the learner has at one level, such as 'Understand, Speak: Well'.",
+    "placeholders": {
+      "skills": {
+        "type": "String"
+      },
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "learningRecent": "Last studied first",
+  "@learningRecent": {
+    "description": "Languages page: under Learning, when there are many courses: the order they are in."
+  },
+  "learningFilterNone": "None",
+  "@learningFilterNone": {
+    "description": "Languages page: in the list of courses when the chosen chip matches none."
+  },
+  "learningNone": "Nothing being learned right now. Your progress is kept.",
+  "@learningNone": {
+    "description": "Languages page: under Learning when no course is being learned."
+  },
+  "deckUpdatesRow": "Deck updates",
+  "@deckUpdatesRow": {
+    "description": "Languages page: the row, and the sheet, that check for and apply deck updates and open Your decks."
+  },
+  "explainPhoneLanguage": "Phone’s language ({language})",
+  "@explainPhoneLanguage": {
+    "description": "App language sheet: the choice that follows the phone's language, named.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineNote": "No internet. A change that needs a download happens when you are back online.",
+  "@offlineNote": {
+    "description": "Languages page: shown while there is no internet."
+  },
+  "cardAppMoved": "The app is now in {language}. Lessons are still explained in {usual}.",
+  "@cardAppMoved": {
+    "description": "Languages page card after the app's language changed: lessons stay in the usual language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "usual": {
+        "type": "String"
+      }
+    }
+  },
+  "cardAppMove": "Lessons in {language} too",
+  "@cardAppMove": {
+    "description": "Button on the app-language card: explain lessons in the new app language too.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "cardUpdate": "Now also made in {language}: {courses}. Yours are still in {from}.",
+  "@cardUpdate": {
+    "description": "Languages page card when courses are newly made in a language the learner reads. {courses} is a list of course names.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "courses": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      }
+    }
+  },
+  "cardSwitch": "Switch to {language}",
+  "@cardSwitch": {
+    "description": "Button on the card: explain lessons in the newly made language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadingNamed": "Downloading · {progress}",
+  "@downloadingNamed": {
+    "description": "Under a course on Languages while its decks download. {progress} is such as '60 KB of 287 KB'.",
+    "placeholders": {
+      "progress": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadStillIn": "{to} didn’t download. Still in {from}.",
+  "@downloadStillIn": {
+    "description": "Under a course whose new explaining language failed to download.",
+    "placeholders": {
+      "to": {
+        "type": "String"
+      },
+      "from": {
+        "type": "String"
+      }
+    }
+  },
+  "courseWaiting": "Waiting for internet · {size}",
+  "@courseWaiting": {
+    "description": "Under a course that has nothing downloaded because there is no internet.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "toastApp": "The app is now in {language}",
+  "@toastApp": {
+    "description": "Toast after the app's language was changed; lessons did not change.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "toastAppAndLessons": "App and lessons are now in {language}",
+  "@toastAppAndLessons": {
+    "description": "Toast after the app's language was changed to the one lessons are already explained in.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "tileExplained": "Explained in",
+  "@tileExplained": {
+    "description": "Label of the tile on a course's card that says which language explains it."
+  },
+  "courseTileExplained": "{course}: Explained in {language}",
+  "@courseTileExplained": {
+    "description": "What a screen reader says of a course card's tile with the explaining language.",
+    "placeholders": {
+      "course": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "courseTileMinutes": "{course}: Minutes a day, {minutes}",
+  "@courseTileMinutes": {
+    "description": "What a screen reader says of a course card's tile with the minutes a day.",
+    "placeholders": {
+      "course": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "courseTileSkills": "{course}: Skills: {skills}",
+  "@courseTileSkills": {
+    "description": "What a screen reader says of a course card's tile with the skills practised.",
+    "placeholders": {
+      "course": {
+        "type": "String"
+      },
+      "skills": {
+        "type": "String"
+      }
+    }
+  },
+  "minutesSheetTitle": "Minutes a day for {course}",
+  "@minutesSheetTitle": {
+    "description": "Title of the sheet that sets a course's minutes a day.",
+    "placeholders": {
+      "course": {
         "type": "String"
       }
     }

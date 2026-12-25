@@ -1228,6 +1228,14 @@ class DeckDownloads extends ChangeNotifier {
         font,
   ];
 
+  /// The size of the fonts a download of [language] would bring, for a
+  /// size said before it (ADR-0042).
+  int fontBytesToFetch(String language) {
+    final entry = _index?.language(language);
+    if (entry == null) return 0;
+    return _fontsToFetch(entry).fold(0, (sum, font) => sum + font.size);
+  }
+
   /// The font of [script] the index offers, or null.
   IndexFont? fontOffered(String script) {
     for (final language in _index?.languages ?? const <IndexLanguage>[]) {

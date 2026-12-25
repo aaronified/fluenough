@@ -7,6 +7,7 @@ import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/features.dart';
 import 'package:fluenough/app/shell_tab.dart';
 import 'package:fluenough/core/feedback/report.dart';
+import 'package:fluenough/features/languages/add_language_page.dart';
 import 'package:fluenough/features/report/report_page.dart';
 import 'package:fluenough/features/settings/activities_page.dart';
 import 'package:fluenough/features/settings/appearance_page.dart';
@@ -40,6 +41,12 @@ void main() {
     );
     screen('leeches', gallery('leeches'));
     screen('Settings', gallery('settings'));
+    screen('Add a language', page(AddLanguagePage(spokenList: choices)));
+    screen('Add a language, the filters open', (tester, mode) async {
+      await page(AddLanguagePage(spokenList: choices))(tester, mode);
+      await tester.tap(find.byKey(const ValueKey<String>('finder-filters')));
+      await tester.pumpAndSettle();
+    }, onTop: find.byType(BottomSheet));
     screen('Activities and memory', page(const ActivitiesPage()));
     screen('Appearance', page(const AppearancePage()));
     screen('Voices', gallery('voices-speaking'));

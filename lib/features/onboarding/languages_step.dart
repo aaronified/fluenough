@@ -261,10 +261,9 @@ class _OnboardingAddLanguagePageState extends State<OnboardingAddLanguagePage> {
             state.deckDownloads,
           ]),
           builder: (context, _) => LanguagePickList(
-            views: <LanguageView>[
-              for (final v in languageViews(state, widget.all))
-                if (v.code != englishCode) v,
-            ],
+            // English too, so that a course it explains can name it; the
+            // list leaves its row out.
+            views: languageViews(state, widget.all),
             isAdded: (v) => widget.answers.skillsFor(v.code) != null,
             onPick: _pick,
           ),

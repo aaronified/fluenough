@@ -16,8 +16,13 @@ class HeaderCard extends StatelessWidget {
     this.subtitle,
     this.trailing,
     this.onTap,
+    this.bandKey,
     this.child,
   });
+
+  /// The [HeaderBand]'s key, so that a test taps the band and not the tiles
+  /// under it.
+  final Key? bandKey;
 
   /// A `DeckGlyph` of [CardBadge.size], filled, or a [CardBadge].
   final Widget badge;
@@ -45,6 +50,7 @@ class HeaderCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
           HeaderBand(
+            key: bandKey,
             badge: badge,
             title: title,
             subtitle: subtitle,
@@ -162,6 +168,187 @@ class CardBadge extends StatelessWidget {
         borderRadius: BorderRadius.circular(AppRadii.field),
       ),
       child: Icon(icon, color: scheme.onPrimary),
+    );
+  }
+}
+
+/// The tiles of a [HeaderCard], in its child: two to a row, a [CardTile.wide]
+/// one alone, the tiles of a row as tall as the taller.
+class CardTiles extends StatelessWidget {
+  const CardTiles({super.key, required this.tiles});
+
+  final List<CardTile> tiles;
+
+  @override
+  Widget build(BuildContext context) {
+    final rows = <List<CardTile>>[];
+    for (final tile in tiles) {
+      final last = rows.lastOrNull;
+      if (tile.wide || last == null || last.length == 2 || last.first.wide) {
+        rows.add(<CardTile>[tile]);
+      } else {
+        last.add(tile);
+      }
+    }
+    return Padding(
+      padding: const EdgeInsets.all(10),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        spacing: 8,
+        children: <Widget>[
+          for (final row in rows)
+            if (row.first.wide)
+              _CardTileView(row.first)
+            else
+              IntrinsicHeight(
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  spacing: 8,
+                  children: <Widget>[
+                    for (final tile in row)
+                      Expanded(child: _CardTileView(tile)),
+                    if (row.length == 1) const Spacer(),
+                  ],
+                ),
+              ),
+        ],
+      ),
+    );
+  }
+}
+
+/// One setting of a card: [icon] and [label], then [value] with a drop arrow
+/// where a tap changes it.
+class CardTile {
+  const CardTile({
+    this.key,
+    required this.icon,
+    required this.label,
+    required this.value,
+    required this.semanticsLabel,
+    this.onTap,
+    this.wide = false,
+  });
+
+  /// The key of the tile's tap target.
+  final Key? key;
+  final IconData icon;
+  final String label;
+
+  /// A [Text], or a [Wrap] of [CardChip]s.
+  final Widget value;
+
+  /// All a screen reader says of the tile.
+  final String semanticsLabel;
+  final VoidCallback? onTap;
+
+  /// Whether it takes a row of its own.
+  final bool wide;
+}
+
+class _CardTileView extends StatelessWidget {
+  const _CardTileView(this.tile);
+
+  final CardTile tile;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return Semantics(
+      container: true,
+      button: tile.onTap != null,
+      label: tile.semanticsLabel,
+      onTap: tile.onTap,
+      excludeSemantics: true,
+      child: Material(
+        color: scheme.surface,
+        borderRadius: AppRadii.fieldRadius,
+        // hint-ok: shows text
+        child: InkWell(
+          key: tile.key,
+          borderRadius: AppRadii.fieldRadius,
+          onTap: tile.onTap,
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(minHeight: 60),
+            child: Padding(
+              padding: const EdgeInsetsDirectional.symmetric(
+                horizontal: 10,
+                vertical: 8,
+              ),
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                spacing: 2,
+                children: <Widget>[
+                  Row(
+                    spacing: 6,
+                    children: <Widget>[
+                      Icon(tile.icon, size: 16, color: scheme.primary),
+                      Expanded(
+                        child: Text(
+                          tile.label,
+                          style: theme.textTheme.labelSmall!.copyWith(
+                            fontWeight: FontWeight.w400,
+                            color: scheme.onSurfaceVariant,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                  Row(
+                    children: <Widget>[
+                      Expanded(
+                        child: DefaultTextStyle(
+                          style: theme.textTheme.titleSmall!.copyWith(
+                            color: scheme.onSurface,
+                          ),
+                          child: tile.value,
+                        ),
+                      ),
+                      if (tile.onTap != null)
+                        Icon(
+                          Icons.arrow_drop_down,
+                          size: 18,
+                          color: scheme.onSurfaceVariant,
+                        ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// One of a tile's values where there are several.
+class CardChip extends StatelessWidget {
+  const CardChip(this.label, {super.key});
+
+  final String label;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: scheme.secondaryContainer,
+        borderRadius: BorderRadius.circular(AppRadii.control),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 1),
+        child: Text(
+          label,
+          style: theme.textTheme.labelMedium!.copyWith(
+            fontWeight: FontWeight.w500,
+            color: scheme.onSecondaryContainer,
+          ),
+        ),
+      ),
     );
   }
 }

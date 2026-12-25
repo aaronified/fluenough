@@ -4,40 +4,43 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
-import '../../app/routes.dart';
+import '../../app/course_explaining.dart';
+import '../../app/deck_downloads.dart';
+import '../../app/features.dart';
 import '../../app/language_skills.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/languages/language_skills.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
-import '../../ui/widgets/faded_row.dart';
-import '../../ui/widgets/hint.dart';
-import '../../ui/widgets/page_parts.dart';
+import '../../ui/widgets/app_language_picker.dart';
 import '../../ui/widgets/grouped_list.dart';
+import '../../ui/widgets/incoming.dart';
+import '../../ui/widgets/snack.dart';
+import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/whole_words.dart';
 import '../downloads/deck_update_controls.dart';
 import '../downloads/download_text.dart';
 import '../private/private_widgets.dart';
 import 'add_language_page.dart';
-import 'language_page.dart';
-import 'languages_menu.dart';
+import 'explaining_sheets.dart';
+import 'known_languages_page.dart';
+import 'language_names.dart';
+import 'language_sheets.dart';
 import 'language_views.dart';
+import 'languages_menu.dart';
+import 'learning_card.dart';
 import 'skill_widgets.dart';
 import '../../app/language_directory_loader.dart';
 
-/// The list's filter pills, in their order: Learning, Know, then the four
-/// skills. A skill's pill matches a language where that skill is not Leave.
-/// Gestures is shown only while a sign language is listed, and matches only
-/// sign languages (owner, 2026-11-01).
-enum LanguageFilter { learning, know, speak, hear, read, write, gesture }
+/// How many course cards show before "Show all".
+const int shownCourses = 5;
 
-/// "Languages" (#907, the mockup `languages-merged`, approved 2026-10-30):
-/// the languages known and learned in one list. Each language shows its four
-/// skills as read-only chips, Learning first, then Know; a tap opens its
-/// sheet, where each skill's pill changes it. A language with every skill
-/// Leave is not listed: it is back in the pool, found again with Add a
-/// language.
+/// "Languages" (wiki/Plan-Language-Selection.md, the mockup
+/// `language-selection`): the app's language, the usual language lessons are
+/// explained in and the languages the learner knows; then a card for each
+/// course learned, and the deck updates. Cards above ask about what has
+/// changed, and move nothing by themselves.
 class LanguagesPage extends StatefulWidget {
   const LanguagesPage({super.key, this.spokenList, this.initialQuery});
 
@@ -58,7 +61,12 @@ class _LanguagesPageState extends State<LanguagesPage> {
   List<SpokenLanguage>? _all;
   bool _asked = false;
   bool _queryOpened = false;
-  LanguageFilter? _filter;
+
+  /// "Show all" under Learning was tapped.
+  bool _showAll = false;
+
+  /// The skill whose courses are shown while all are, or null for all.
+  SkillKind? _practising;
 
   @override
   void initState() {
@@ -96,13 +104,9 @@ class _LanguagesPageState extends State<LanguagesPage> {
     _queryOpened = true;
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final all = _all;
-      if (mounted && all != null) _add(AppScope.read(context), all, query);
+      if (mounted && all != null) _add(all, query);
     });
   }
-
-  Map<String, String> _names(List<SpokenLanguage> all) => <String, String>{
-    for (final l in all) l.code: l.name,
-  };
 
   @override
   Widget build(BuildContext context) {
@@ -112,21 +116,7 @@ class _LanguagesPageState extends State<LanguagesPage> {
     return Scaffold(
       appBar: AppBar(
         title: Text(l10n.languagesTitle),
-        actions: <Widget>[
-          if (all != null)
-            ListenableBuilder(
-              listenable: state.settings,
-              builder: (context, _) => _held(state, all, l10n).isEmpty
-                  ? const SizedBox.shrink()
-                  : LabelledIconButton(
-                      label: l10n.languagesAdd,
-                      hint: l10n.hintAdd,
-                      onPressed: () => _add(state, all),
-                      icon: const Icon(Icons.add),
-                    ),
-            ),
-          LanguagesMenu(spokenList: all),
-        ],
+        actions: <Widget>[LanguagesMenu(spokenList: all)],
       ),
       body: SafeArea(
         bottom: false,
@@ -143,321 +133,343 @@ class _LanguagesPageState extends State<LanguagesPage> {
     );
   }
 
-  /// The learner's languages ([LanguageSkillsOnState.listsLanguage]),
-  /// Learning first, then in the learner's order, else by the name shown.
-  List<(LanguageView, LanguageSkills)> _held(
-    AppState state,
-    List<SpokenLanguage> all,
-    AppLocalizations l10n,
-  ) {
-    final views = languageViews(state, all);
-    final held = <(LanguageView, LanguageSkills)>[
+  /// The courses learned, the last studied first, then those never studied in
+  /// the learner's order.
+  List<LanguageView> _learning(AppState state, List<LanguageView> views) {
+    final studied = state.progress.parameters.lastStudied;
+    final order = state.learningCodes.toList();
+    return <LanguageView>[
       for (final v in views)
-        if (state.listsLanguage(v.language)) (v, state.skillsOf(v.language)),
-    ];
-    final learning = state.learningCodes.toList();
-    final spoken = state.settings.spokenLanguages;
-    int rank(LanguageView v, LanguageSkills s) {
-      final i = s.anyLearn ? learning.indexOf(v.code) : spoken.indexOf(v.code);
-      return i < 0 ? 1 << 20 : i;
-    }
-
-    held.sort((a, b) {
-      if (a.$2.anyLearn != b.$2.anyLearn) return a.$2.anyLearn ? -1 : 1;
-      final byRank = rank(a.$1, a.$2).compareTo(rank(b.$1, b.$2));
-      return byRank != 0
-          ? byRank
-          : a.$1.nameIn(l10n).compareTo(b.$1.nameIn(l10n));
+        if (state.listsLanguage(v.language) &&
+            state.skillsOf(v.language).anyLearn)
+          v,
+    ]..sort((a, b) {
+      final x = studied[a.code];
+      final y = studied[b.code];
+      if (x != null && y != null) return y.compareTo(x);
+      if (x != null) return -1;
+      if (y != null) return 1;
+      return order.indexOf(a.code).compareTo(order.indexOf(b.code));
     });
-    return held;
-  }
-
-  bool _matches(
-    AppState state,
-    LanguageView view,
-    LanguageSkills skills,
-    LanguageFilter? filter,
-  ) {
-    if (filter == null) return true;
-    final shape = state.skillShape(view.language);
-    return switch (filter) {
-      LanguageFilter.learning => skills.anyLearn,
-      LanguageFilter.know => skills.count(SkillState.know, shape) > 0,
-      // The pills' levels: Hear and Speak speak, any Spoken level hears; Read
-      // and Write likewise for a script.
-      LanguageFilter.speak =>
-        !view.language.isSign &&
-            (skills.spokenLevel == SpokenLevel.hearSpeak ||
-                skills.spokenLevel == SpokenLevel.learn),
-      LanguageFilter.hear =>
-        !view.language.isSign && skills.spokenLevel != SpokenLevel.leave,
-      LanguageFilter.gesture =>
-        view.language.isSign &&
-            skills.stateOf(const SkillKey(SkillKind.gesture)) !=
-                SkillState.leave,
-      LanguageFilter.read =>
-        !view.language.isSign &&
-            state
-                .skillScripts(view.language)
-                .any((s) => skills.scriptLevelOf(s) != ScriptLevel.leave),
-      LanguageFilter.write =>
-        !view.language.isSign &&
-            view.language.typed &&
-            state
-                .skillScripts(view.language)
-                .any(
-                  (s) =>
-                      skills.scriptLevelOf(s) == ScriptLevel.readWrite ||
-                      skills.scriptLevelOf(s) == ScriptLevel.learn,
-                ),
-    };
   }
 
   Widget _body(BuildContext context, AppState state, List<SpokenLanguage> all) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    final held = _held(state, all, l10n);
-    final hasSign = held.any((h) => h.$1.language.isSign);
-    final filter = _filter == LanguageFilter.gesture && !hasSign
-        ? null
-        : _filter;
-    if (held.isEmpty) {
-      return EmptyState(
-        icon: Icons.translate,
-        title: l10n.languagesEmptyTitle,
-        body: l10n.languagesEmptyBody,
-        action: FilledButton.icon(
-          onPressed: () => _add(state, all),
-          icon: const Icon(Icons.add),
-          label: Text(l10n.languagesAdd),
-        ),
-      );
-    }
-    final shown = <(LanguageView, LanguageSkills)>[
-      for (final h in held)
-        if (_matches(state, h.$1, h.$2, filter)) h,
-    ];
-    final learning = <(LanguageView, LanguageSkills)>[
-      for (final h in shown)
-        if (h.$2.anyLearn) h,
-    ];
-    final know = <(LanguageView, LanguageSkills)>[
-      for (final h in shown)
-        if (!h.$2.anyLearn) h,
-    ];
+    final views = languageViews(state, all);
+    final names = <String, String>{for (final l in all) l.code: l.name};
+    final learning = _learning(state, views);
+    final known = knownViews(state, views, l10n);
     final downloads = state.deckDownloads;
-    Widget pad(Widget child) => Padding(
-      padding: const EdgeInsetsDirectional.symmetric(horizontal: 16),
-      child: child,
+    final offline =
+        downloads != null &&
+        ((downloads.indexStatus == IndexStatus.failed &&
+                downloads.indexFailure == DeckDownloadFailure.offline) ||
+            learning.any(
+              (v) => downloads.failureOf(v.code) == DeckDownloadFailure.offline,
+            ));
+    final made = state.newlyMade;
+    final ask = state.appLanguageAsk;
+    final usual = explainerName(state, all, state.usualExplaining);
+    final muted = theme.textTheme.bodySmall!.copyWith(
+      color: theme.colorScheme.onSurfaceVariant,
     );
+    String courses(Iterable<String> codes) =>
+        <String>[for (final c in codes) courseName(l10n, state, all, c)]
+            .join(l10n.commonListSeparator);
+
+    final filtering = _showAll && learning.length > shownCourses;
+    final can = filtering ? _practising : null;
+    final matching = <LanguageView>[
+      for (final v in learning)
+        if (can == null ||
+            state.standingOf(v.language).practised.any((k) => k.kind == can))
+          v,
+    ];
+    final shown = _showAll ? matching : matching.take(shownCourses).toList();
+
+    final knownNames = <String>[
+      for (final v in known.take(4))
+        shippedName(v.code) ?? ownTitle(l10n, v.language),
+    ].join(l10n.commonListSeparator);
+
     return ListView(
-      // No side padding on the list: the two pill rows run edge to edge
-      // with their own 16 dp start (so they start where the rows do, not at
-      // 32), and every other child pads its own sides.
-      padding: const EdgeInsetsDirectional.only(bottom: 24),
+      padding: const EdgeInsetsDirectional.fromSTEB(
+        16,
+        8,
+        16,
+        24,
+      ).clearingSystemBar(context),
       children: <Widget>[
-        if (learning.isNotEmpty && downloads != null)
-          pad(DeckUpdateControls(downloads: downloads, names: _names(all))),
-        const _Key(),
-        _FilterRow(
-          selected: filter,
-          showGesture: hasSign,
-          onChanged: (f) => setState(() => _filter = f),
-        ),
-        if (shown.isEmpty)
-          pad(
-            Padding(
-              padding: const EdgeInsetsDirectional.symmetric(vertical: 24),
-              child: Text(
-                l10n.languagesNoMatch,
-                textAlign: TextAlign.center,
-                style: theme.textTheme.bodyMedium,
-              ),
-            ),
+        if (offline)
+          _Note(
+            key: const ValueKey<String>('languages-offline'),
+            text: l10n.offlineNote,
+            warn: true,
           ),
-        if (learning.isNotEmpty) ...<Widget>[
-          pad(
-            LanguageSection(
-              text: l10n.languagesSectionLearning(learning.length),
+        if (made != null)
+          _Note(
+            text: l10n.cardUpdate(
+              explainerName(state, all, made.to),
+              courses(made.courses),
+              explainerName(state, all, made.from),
             ),
-          ),
-          for (final h in learning)
-            pad(
-              LanguageRow(
-                key: ValueKey<String>('language-${h.$1.code}'),
-                view: h.$1,
-                skills: h.$2,
-                onTap: () => _open(all, h.$1),
+            actions: <Widget>[
+              OutlinedButton(
+                key: const ValueKey<String>('card-switch'),
+                onPressed: () => _switchTo(state, all, made.to),
+                child: Text(
+                  l10n.cardSwitch(explainerName(state, all, made.to)),
+                ),
               ),
-            ),
-        ],
-        if (know.isNotEmpty) ...<Widget>[
-          pad(LanguageSection(text: l10n.languagesSectionKnow(know.length))),
-          for (final h in know)
-            pad(
-              LanguageRow(
-                key: ValueKey<String>('language-${h.$1.code}'),
-                view: h.$1,
-                skills: h.$2,
-                onTap: () => _open(all, h.$1),
-              ),
-            ),
-        ],
-        const SizedBox(height: 8),
-        pad(
-          // hint-ok: shows text
-          InkWell(
-            key: const ValueKey<String>('languages-add-row'),
-            onTap: () => _add(state, all),
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(minHeight: 56),
-              child: Row(
-                children: <Widget>[
-                  CircleAvatar(
-                    radius: 18,
-                    backgroundColor: theme.colorScheme.primary,
-                    child: Icon(Icons.add, color: theme.colorScheme.onPrimary),
-                  ),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Text(
-                      l10n.languagesAdd,
-                      style: theme.textTheme.bodyLarge!.copyWith(
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ),
-        const SizedBox(height: 16),
-        // Decks the learner added (#475): a page of their own, so the link
-        // icon, below the languages rather than in the menu.
-        pad(
-          GroupedList.settings(
-            children: <Widget>[
-              GroupedTile(
-                key: const ValueKey<String>('languages-your-decks'),
-                leading: const Icon(Icons.style_outlined),
-                title: l10n.settingsRowDecks,
-                subtitle: l10n.settingsSumDecks(state.ownDeckCount),
-                trailing: const Icon(Icons.open_in_new),
-                onTap: () => AppNavigator.openSettingsPage(
-                  context,
-                  AppRoutes.settingsDecks,
+              OutlinedButton(
+                key: const ValueKey<String>('card-keep'),
+                onPressed: () {
+                  state.keepNewlyMade(made);
+                  state.haptics.tap();
+                },
+                child: Text(
+                  l10n.explainKeep(explainerName(state, all, made.from)),
                 ),
               ),
             ],
           ),
+        // The card above already asks about this language.
+        if (ask != null && made?.to != ask)
+          _Note(
+            text: l10n.cardAppMoved(explainerName(state, all, ask), usual),
+            actions: <Widget>[
+              OutlinedButton(
+                key: const ValueKey<String>('card-app-move'),
+                onPressed: () => _switchTo(state, all, ask),
+                child: Text(l10n.cardAppMove(explainerName(state, all, ask))),
+              ),
+              OutlinedButton(
+                key: const ValueKey<String>('card-app-keep'),
+                onPressed: () {
+                  state.answerAppLanguage(move: false);
+                  state.haptics.tap();
+                },
+                child: Text(l10n.explainKeep(usual)),
+              ),
+            ],
+          ),
+        GroupedList(
+          children: <Widget>[
+            _HubRow(
+              key: const ValueKey<String>('languages-app'),
+              icon: Icons.translate,
+              label: l10n.settingsAppLanguage,
+              value: AppLanguagePicker.ownName(
+                AppLanguagePicker.current(context),
+              ),
+              feature: Feature.uiLanguage,
+              onTap: () => unawaited(showAppLanguageSheet(context)),
+            ),
+            _HubRow(
+              key: const ValueKey<String>('languages-usual'),
+              icon: Icons.school_outlined,
+              label: l10n.explainedIn,
+              value: usual,
+              sub: l10n.explainTitleSub,
+              onTap: () => unawaited(showUsualExplainSheet(context, all: all)),
+            ),
+            _HubRow(
+              key: const ValueKey<String>('languages-known'),
+              icon: Icons.check,
+              label: l10n.knownTitleCount(known.length),
+              value: known.length > 4
+                  ? '$knownNames +${known.length - 4}'
+                  : knownNames,
+              onTap: () => unawaited(
+                Navigator.of(context).push(
+                  MaterialPageRoute<void>(
+                    settings: const RouteSettings(name: '/languages/known'),
+                    builder: (_) => KnownLanguagesPage(all: all),
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+        const SizedBox(height: 8),
+        Row(
+          children: <Widget>[
+            Expanded(
+              child: Semantics(
+                header: true,
+                child: LanguageSection(
+                  text: l10n.languagesSectionLearning(learning.length),
+                ),
+              ),
+            ),
+            if (learning.isNotEmpty)
+              // hint-ok: shows text
+              Semantics(
+                container: true,
+                button: true,
+                label: l10n.languagesAdd,
+                excludeSemantics: true,
+                onTap: () => _add(all),
+                child: FilledButton.tonalIcon(
+                  key: const ValueKey<String>('languages-add'),
+                  onPressed: () => _add(all),
+                  icon: const Icon(Icons.add),
+                  label: Text(l10n.searchAdd),
+                ),
+              ),
+          ],
+        ),
+        const SizedBox(height: 8),
+        if (learning.isEmpty) ...<Widget>[
+          Text(l10n.learningNone, style: theme.textTheme.bodyMedium),
+          const SizedBox(height: 8),
+          Align(
+            alignment: AlignmentDirectional.centerStart,
+            child: FilledButton.icon(
+              key: const ValueKey<String>('languages-add'),
+              onPressed: () => _add(all),
+              icon: const Icon(Icons.add),
+              label: Text(l10n.languagesAdd),
+            ),
+          ),
+        ],
+        if (learning.length > shownCourses)
+          if (_showAll)
+            SkillFilter(
+              label: l10n.filterPractised,
+              sign: learning.any((v) => v.language.isSign),
+              selected: _practising,
+              onSelected: (kind) => setState(() => _practising = kind),
+            )
+          else
+            Padding(
+              padding: const EdgeInsetsDirectional.only(bottom: 8),
+              child: Text(l10n.learningRecent, style: muted),
+            ),
+        for (final view in shown)
+          Padding(
+            padding: const EdgeInsetsDirectional.only(bottom: 8),
+            child: LearningCard(
+              key: ValueKey<String>('course-${view.code}'),
+              view: view,
+              all: all,
+            ),
+          ),
+        if (learning.isNotEmpty && shown.isEmpty)
+          Text(l10n.learningFilterNone, style: muted),
+        if (learning.length > shownCourses)
+          GroupedList(
+            children: <Widget>[
+              GroupedTile(
+                key: const ValueKey<String>('languages-show-all'),
+                title: _showAll
+                    ? l10n.unitShowFewer
+                    : l10n.unitShowAll(learning.length),
+                expanded: _showAll,
+                titleColor: Theme.of(context).colorScheme.primary,
+                trailing: Icon(
+                  _showAll ? Icons.expand_less : Icons.expand_more,
+                ),
+                onTap: () => setState(() => _showAll = !_showAll),
+              ),
+            ],
+          ),
+        const SizedBox(height: 16),
+        GroupedList(
+          children: <Widget>[
+            GroupedTile(
+              key: const ValueKey<String>('languages-deck-updates'),
+              leading: const Icon(Icons.sync),
+              title: l10n.deckUpdatesRow,
+              subtitle: downloads == null
+                  ? l10n.settingsSumDecks(state.ownDeckCount)
+                  : deckUpdateStatus(context, downloads, names: names),
+              trailing: const Icon(Icons.chevron_right),
+              onTap: () => unawaited(showDeckUpdatesSheet(context, names)),
+            ),
+          ],
         ),
       ],
     );
   }
 
-  Future<void> _open(List<SpokenLanguage> all, LanguageView view) =>
-      showLanguagePage(context, all, view);
+  /// Makes [code] the usual language, from one of the cards, with Undo.
+  void _switchTo(AppState state, List<SpokenLanguage> all, String code) {
+    final l10n = AppLocalizations.of(context)!;
+    final undo = state.languageUndo();
+    state.chooseUsualExplaining(code);
+    showAppSnackBar(
+      context,
+      l10n.toastExplainedAll(explainerName(state, all, code)),
+      actionLabel: l10n.commonUndo,
+      onAction: undo,
+    );
+    state.haptics.select();
+  }
 
-  Future<void> _add(
-    AppState state,
-    List<SpokenLanguage> all, [
-    String? query,
-  ]) => Navigator.of(context).push(
-    MaterialPageRoute<void>(
-      settings: const RouteSettings(name: '/languages/add'),
-      builder: (_) => AddLanguagePage(spokenList: all, initialQuery: query),
-    ),
-  );
+  Future<void> _add(List<SpokenLanguage> all, [String? query]) =>
+      Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          settings: const RouteSettings(name: '/languages/add'),
+          builder: (_) => AddLanguagePage(spokenList: all, initialQuery: query),
+        ),
+      );
 }
 
-/// The key above the list: what each mark means.
-class _Key extends StatelessWidget {
-  const _Key();
+/// A card above the settings: what changed or is missing, and what can be
+/// done about it.
+class _Note extends StatelessWidget {
+  const _Note({
+    super.key,
+    required this.text,
+    this.actions = const <Widget>[],
+    this.warn = false,
+  });
+
+  final String text;
+  final List<Widget> actions;
+
+  /// In the Learn yellow: something is not working. Otherwise tinted: a
+  /// card that asks for a choice.
+  final bool warn;
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
-    final modes = ModeColors.of(context);
-    Widget entry(
-      SkillMark mark,
-      String text, {
-      List<SkillKind> extra = const <SkillKind>[],
-    }) {
-      final colors = pillColors(modes, mark);
-      return Row(
-        mainAxisSize: MainAxisSize.min,
-        children: <Widget>[
-          CustomPaint(
-            foregroundPainter: mark == SkillMark.leave
-                ? DashedOutline(colors.onContainer, AppRadii.control)
-                : null,
-            child: DecoratedBox(
-              decoration: BoxDecoration(
-                color: colors.container,
-                borderRadius: BorderRadius.circular(AppRadii.control),
-                border: mark == SkillMark.learn
-                    ? Border.all(color: colors.onContainer, width: 1.5)
-                    : null,
-              ),
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 2),
-                child: Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: <Widget>[
-                    for (final kind in extra)
-                      Padding(
-                        padding: const EdgeInsetsDirectional.only(end: 2),
-                        child: Icon(
-                          kind.icon,
-                          size: 16,
-                          color: colors.onContainer,
-                        ),
-                      ),
-                    SkillMarkGlyph(mark: mark, colors: colors),
-                  ],
+    final scheme = theme.colorScheme;
+    final colors = ModeColors.of(context).pillLearn;
+    final ink = warn ? colors.onContainer : scheme.onSecondaryContainer;
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(bottom: 8),
+      child: Material(
+        color: warn ? colors.container : scheme.secondaryContainer,
+        shape: AppCards.shape(scheme),
+        child: Padding(
+          padding: const EdgeInsetsDirectional.fromSTEB(16, 12, 16, 8),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              Semantics(
+                liveRegion: true,
+                child: Text(
+                  text,
+                  style: theme.textTheme.bodyMedium!.copyWith(color: ink),
                 ),
               ),
-            ),
-          ),
-          const SizedBox(width: 4),
-          Flexible(
-            child: WholeWords(
-              child: Text(text, style: theme.textTheme.bodySmall),
-            ),
-          ),
-        ],
-      );
-    }
-
-    return Semantics(
-      container: true,
-      label: l10n.languagesKeyLabel,
-      child: Padding(
-        padding: const EdgeInsetsDirectional.only(top: 8),
-        // Wrapped: a row that scrolls cut the key off with no sign that there
-        // was more of it (#2466).
-        child: Padding(
-          padding: const EdgeInsetsDirectional.symmetric(horizontal: 16),
-          child: Wrap(
-            spacing: 12,
-            runSpacing: 6,
-            crossAxisAlignment: WrapCrossAlignment.center,
-            children: <Widget>[
-              entry(SkillMark.know, l10n.languagesStateKnow),
-              entry(
-                SkillMark.knowBoth,
-                l10n.languagesKeyBoth,
-                extra: <SkillKind>[SkillKind.write, SkillKind.speak],
-              ),
-              entry(SkillMark.knowCovered, l10n.languagesKeyLevel),
-              entry(
-                SkillMark.learn,
-                l10n.languagesStateLearn,
-                extra: <SkillKind>[SkillKind.read, SkillKind.write],
-              ),
-              entry(SkillMark.leave, l10n.languagesStateLeave),
+              const SizedBox(height: 4),
+              if (actions.isNotEmpty)
+                OutlinedButtonTheme(
+                  data: OutlinedButtonThemeData(
+                    style: theme.outlinedButtonTheme.style!.copyWith(
+                      foregroundColor: WidgetStatePropertyAll<Color>(ink),
+                      side: WidgetStatePropertyAll<BorderSide>(
+                        BorderSide(color: ink),
+                      ),
+                    ),
+                  ),
+                  child: Wrap(spacing: 8, runSpacing: 4, children: actions),
+                ),
             ],
           ),
         ),
@@ -466,59 +478,72 @@ class _Key extends StatelessWidget {
   }
 }
 
-/// The filter pills: one row that scrolls sideways, faded at both edges.
-/// One at a time; tapping the chosen one clears it.
-class _FilterRow extends StatelessWidget {
-  const _FilterRow({
-    required this.selected,
-    required this.showGesture,
-    required this.onChanged,
+/// One of the three rows at the top: [label] in small muted letters, [value]
+/// under it, [sub] under that where there is one, and a chevron.
+class _HubRow extends StatelessWidget {
+  const _HubRow({
+    super.key,
+    required this.icon,
+    required this.label,
+    required this.value,
+    required this.onTap,
+    this.sub,
+    this.feature,
   });
 
-  final LanguageFilter? selected;
-  final bool showGesture;
-  final ValueChanged<LanguageFilter?> onChanged;
+  final IconData icon;
+  final String label;
+  final String value;
+  final String? sub;
+  final Feature? feature;
+  final VoidCallback onTap;
 
   @override
   Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
-    String text(LanguageFilter f) => switch (f) {
-      LanguageFilter.learning => l10n.languagesFilterLearning,
-      LanguageFilter.know => l10n.languagesStateKnow,
-      LanguageFilter.speak => l10n.languagesSkillSpeak,
-      LanguageFilter.hear => l10n.languagesSkillHear,
-      LanguageFilter.read => l10n.languagesSkillRead,
-      LanguageFilter.write => l10n.languagesSkillWrite,
-      LanguageFilter.gesture => l10n.languagesGestures,
-    };
-    IconData icon(LanguageFilter f) => switch (f) {
-      LanguageFilter.learning => Icons.school_outlined,
-      LanguageFilter.know => Icons.check,
-      LanguageFilter.speak => SkillKind.speak.icon,
-      LanguageFilter.hear => SkillKind.hear.icon,
-      LanguageFilter.read => SkillKind.read.icon,
-      LanguageFilter.write => SkillKind.write.icon,
-      LanguageFilter.gesture => SkillKind.gesture.icon,
-    };
-    return Semantics(
-      container: true,
-      label: l10n.languagesFilterLabel,
-      child: FadedScrollRow(
-        children: <Widget>[
-          for (final f in LanguageFilter.values)
-            if (f != LanguageFilter.gesture || showGesture)
-              Padding(
-                padding: const EdgeInsetsDirectional.only(end: 8),
-                child: FilterChip(
-                  key: ValueKey<String>('filter-${f.name}'),
-                  showCheckmark: false,
-                  avatar: Icon(icon(f), size: 18),
-                  label: Text(text(f)),
-                  selected: selected == f,
-                  onSelected: (_) => onChanged(selected == f ? null : f),
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final small = theme.textTheme.bodySmall!.copyWith(
+      color: scheme.onSurfaceVariant,
+    );
+    if (feature case final f? when isIncoming(context, f)) {
+      return GroupedTile(leading: Icon(icon), title: label, feature: f);
+    }
+    return MergeSemantics(
+      child: Semantics(
+        button: true,
+        // hint-ok: shows text
+        child: InkWell(
+          onTap: () {
+            onTap();
+            AppScope.read(context).haptics.tap();
+          },
+          child: Padding(
+            padding: GroupedTile.defaultPadding,
+            child: Row(
+              children: <Widget>[
+                Icon(icon, color: scheme.onSurfaceVariant),
+                const SizedBox(width: 16),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      Text(label, style: small),
+                      Text(
+                        value,
+                        style: theme.textTheme.titleMedium!.copyWith(
+                          color: scheme.primary,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                      if (sub case final line?) Text(line, style: small),
+                    ],
+                  ),
                 ),
-              ),
-        ],
+                Icon(Icons.chevron_right, color: scheme.onSurfaceVariant),
+              ],
+            ),
+          ),
+        ),
       ),
     );
   }

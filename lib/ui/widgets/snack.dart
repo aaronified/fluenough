@@ -16,11 +16,15 @@ import '../../app/app_scope.dart';
 /// With [actionLabel] and [onAction], such as Undo, it has that button, takes
 /// the taps on itself, and stays for [AppToast.showWithAction] or until the
 /// next tap elsewhere, so that its Undo never takes back what came after.
+///
+/// With [atBottom] it sits at the bottom instead: for a message that comes
+/// with a card at the top of the page, which it would cover.
 void showAppSnackBar(
   BuildContext context,
   String message, {
   String? actionLabel,
   VoidCallback? onAction,
+  bool atBottom = false,
 }) {
   final overlay = Overlay.maybeOf(context, rootOverlay: true);
   if (overlay == null) return;
@@ -31,6 +35,7 @@ void showAppSnackBar(
       message: message,
       actionLabel: actionLabel,
       onAction: onAction,
+      atBottom: atBottom,
       onGone: () {
         if (identical(_toast, entry)) hideAppSnackBar();
       },
@@ -58,7 +63,8 @@ void hideAppSnackBar() {
 OverlayEntry? _toast;
 OverlayState? _toastOverlay;
 
-/// One toast: the theme's SnackBar colours, shape and text, at the top.
+/// One toast: the theme's SnackBar colours, shape and text, at the top or,
+/// with [atBottom], at the bottom.
 class AppToast extends StatefulWidget {
   const AppToast({
     super.key,
@@ -66,6 +72,7 @@ class AppToast extends StatefulWidget {
     required this.onGone,
     this.actionLabel,
     this.onAction,
+    this.atBottom = false,
   });
 
   /// How long a toast stays, as long as a SnackBar did.
@@ -79,6 +86,9 @@ class AppToast extends StatefulWidget {
   /// The button's text and what it does; none where null.
   final String? actionLabel;
   final VoidCallback? onAction;
+
+  /// Whether it sits at the bottom of the screen, not the top.
+  final bool atBottom;
 
   /// Called once it has slid away, to take it off the screen.
   final VoidCallback onGone;
@@ -128,7 +138,12 @@ class _AppToastState extends State<AppToast>
     final scheme = theme.colorScheme;
     final fade = CurvedAnimation(parent: _motion, curve: Curves.easeOut);
     return Positioned(
-      top: MediaQuery.paddingOf(context).top + kToolbarHeight + 8,
+      top: widget.atBottom
+          ? null
+          : MediaQuery.paddingOf(context).top + kToolbarHeight + 8,
+      bottom: widget.atBottom
+          ? MediaQuery.paddingOf(context).bottom + 12
+          : null,
       left: 16,
       right: 16,
       child: Center(
@@ -138,7 +153,7 @@ class _AppToastState extends State<AppToast>
             opacity: fade,
             child: SlideTransition(
               position: Tween<Offset>(
-                begin: const Offset(0, -0.5),
+                begin: Offset(0, widget.atBottom ? 0.5 : -0.5),
                 end: Offset.zero,
               ).animate(fade),
               child: TapRegion(

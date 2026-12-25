@@ -119,11 +119,19 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    await tester.tap(
-      find.byKey(const ValueKey<String>('languages-coming-soon')),
-    );
-    await tester.pumpAndSettle();
-    // Tamil, Telugu, Spanish in Hindi; Spanish is first in English.
+    // By name, set in the filters: Tamil, Telugu, Spanish in Hindi; Spanish
+    // is first in English.
+    for (final chip in <String>[
+      'finder-filters',
+      'finder-order-az',
+      'finder-show',
+    ]) {
+      final found = find.byKey(ValueKey<String>(chip));
+      await tester.ensureVisible(found);
+      await tester.pumpAndSettle();
+      await tester.tap(found);
+      await tester.pumpAndSettle();
+    }
     double top(String code) => tester.getTopLeft(row(code)).dy;
     expect(top('ta'), lessThan(top('te')));
     expect(top('te'), lessThan(top('es')));
