@@ -1,0 +1,72 @@
+schema: 1
+id: "hi-bn-reading-school"
+name: "পড়া: স্কুলের একটা দিন আর রুটিন"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "দুটো ছোট অনুচ্ছেদ: একটা বাচ্চা স্কুলের দিনের কথা বলছে, আর স্কুলের রুটিন। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-school-day"
+    title: "স্কুলের একটা দিন"
+    theme: "school"
+    sentences:
+      - text: "सुबह प्रार्थना होती है, फिर घंटी बजती है।"
+        reading: "subah prārthanā hōtī hai, phir ghaṇṭī bajtī hai."
+        ipa: "sʊbəɦ praːrt̪ʰənaː ɦoːt̪iː ɦɛː pʰɪr ɡʱəɳʈiː bədʒt̪iː ɦɛː"
+      - text: "पहली कक्षा में गणित पढ़ते हैं।"
+        reading: "pahlī kakśā mēm̐ gaṇit paṛhtē haim̐."
+        ipa: "pəɦliː kəkʃaː mẽː ɡəɳɪt̪ pəɽʱt̪eː ɦɛ̃ː"
+      - text: "दोपहर में विज्ञान का प्रयोग होता है।"
+        reading: "dōphar mēm̐ vigyān kā prayōg hōtā hai."
+        ipa: "d̪oːpɦər mẽː ʋɪɡjaːn kaː prəjoːɡ ɦoːt̪aː ɦɛː"
+      - text: "छुट्टी की घंटी बजे तो हम घर जाते हैं।"
+        reading: "chuṭṭī kī ghaṇṭī bajē tō ham ghar jātē haim̐."
+        ipa: "tʃʰʊʈʈiː kiː ɡʱəɳʈiː bədʒeː t̪oː ɦəm ɡʱər dʒaːt̪eː ɦɛ̃ː"
+    questions:
+      - id: "hi-1631"
+        prompt: { en: "There is a prayer every morning.", bn: "রোজ সকালে প্রার্থনা হয়।" }
+        answer: true
+      - id: "hi-1632"
+        prompt: { en: "What happens in the afternoon?", bn: "দুপুরে কী হয়?" }
+        options:
+          - { en: "A science experiment", bn: "বিজ্ঞানের পরীক্ষানিরীক্ষা" }
+          - { en: "A music class", bn: "গানের ক্লাস" }
+        answer: 1
+      - id: "hi-1633"
+        prompt: { en: "The child stays at school after the bell rings.", bn: "ঘণ্টা বাজার পরেও বাচ্চাটা স্কুলে থেকে যায়।" }
+        answer: false
+  - id: "hi-class-timetable"
+    title: "স্কুলের রুটিন"
+    theme: "school"
+    sentences:
+      - text: "सोमवार: गणित, हिंदी, विज्ञान।"
+        reading: "sōmvār: gaṇit, hindī, vigyān."
+        ipa: "soːmʋaːr ɡəɳɪt̪ ɦɪnd̪iː ʋɪɡjaːn"
+      - text: "मंगलवार: इतिहास, भूगोल, संगीत।"
+        reading: "maṅgalvār: itihās, bhūgōl, saṅgīt."
+        ipa: "məŋɡəlʋaːr ɪt̪ɪɦaːs bʱuːɡoːl səŋɡiːt̪"
+      - text: "बुधवार: अंग्रेज़ी, संस्कृत, गणित।"
+        reading: "budhvār: aṅgrēzī, saṁskrit, gaṇit."
+        ipa: "bʊd̪ʱʋaːr əŋɡreːziː sə̃skrɪt̪ ɡəɳɪt̪"
+      - text: "शुक्रवार: परीक्षा।"
+        reading: "śukravār: parīkśā."
+        ipa: "ʃʊkrəʋaːr pəriːkʃaː"
+    questions:
+      - id: "hi-1634"
+        prompt: { en: "There is a history class on Tuesday.", bn: "মঙ্গলবার ইতিহাসের ক্লাস আছে।" }
+        answer: true
+      - id: "hi-1635"
+        prompt: { en: "What is on Friday?", bn: "শুক্রবার কী আছে?" }
+        options:
+          - { en: "A test", bn: "পরীক্ষা" }
+          - { en: "A holiday", bn: "ছুটি" }
+        answer: 1
+      - id: "hi-1636"
+        prompt: { en: "Which subject is on Wednesday?", bn: "বুধবার কোন বিষয়টা আছে?" }
+        options:
+          - { en: "English", bn: "ইংরেজি" }
+          - { en: "Music", bn: "সঙ্গীত" }
+        answer: 1
