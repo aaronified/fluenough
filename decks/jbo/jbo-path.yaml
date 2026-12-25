@@ -265,21 +265,29 @@ units:
   # a brivla (CVCCV or CCVCV, a gismu) from a cmavo (CV, CVV) from a cmevla
   # (ending in a consonant), the way a reader tells a word's class from its
   # letters.
-  - planned: { id: "jbo-grammar-word-shapes", grammar: ["brivla-shape", "cmavo-shape", "cmevla-shape"] }
+  - decks: ["jbo-grammar-brivla-shape", "jbo-grammar-cmavo-shape"]
+    words: 0
+    grammar: ["brivla-shape", "cmavo-shape"]
     listening_passages:
       - { id: "which-kind-of-word", text: { "en": "A teacher reads words aloud and the class says gismu, cmavo or name" } }
     reading_passages:
       - { id: "word-shape-chart", text: { "en": "A chart of known words sorted by their shape: CVCCV, CCVCV, CV, CVV, and names" } }
+  - planned: { id: "jbo-grammar-word-shapes", grammar: ["cmevla-shape"] }
   # The bridi in full: lo ... ku over every gismu known, cu, and zo'e for
   # a place left empty.
-  - planned: { id: "jbo-grammar-descriptions", grammar: ["lo-ku", "cu", "zohe"] }
+  - decks: ["jbo-grammar-lo-ku", "jbo-grammar-cu"]
+    words: 0
+    grammar: ["lo-ku", "cu"]
     listening_passages:
       - { id: "the-goer", text: { "en": "Turning predicates into things: lo klama, the goer; lo zarci, the market; lo se citka, the food" } }
     reading_passages:
       - { id: "label-cards", text: { "en": "Labels on things in a room, each lo and a known gismu" } }
+  - planned: { id: "jbo-grammar-descriptions", grammar: ["zohe"] }
   # The place tags FA, over every gismu known: fa, fe, fi, fo, fu, to fill
   # places out of order.
-  - planned: { id: "jbo-grammar-place-tags", grammar: ["fa-fe-fi-fo-fu"] }
+  - decks: ["jbo-grammar-fa-fe-fi-fo-fu"]
+    words: 0
+    grammar: ["fa-fe-fi-fo-fu"]
     listening_passages:
       - { id: "out-of-order", text: { "en": "The same sentence of klama said in three orders with fa, fe and fi, all meaning the same" } }
     reading_passages:
@@ -287,20 +295,28 @@ units:
   # SE conversion, a table over every gismu known: se, te, ve and xe swap
   # the first place with the second to fifth (se dunda, a gift; te dunda,
   # a receiver). A form is null where the gismu has no such place.
-  - planned: { id: "jbo-grammar-conversion", grammar: ["se", "te", "ve", "xe"] }
+  - decks: ["jbo-grammar-se"]
+    words: 0
+    grammar: ["se"]
     listening_passages:
       - { id: "giver-and-gift", text: { "en": "A child names lo dunda, lo se dunda and lo te dunda at a birthday" } }
     reading_passages:
       - { id: "conversion-chart", text: { "en": "A chart of known gismu with their se, te, ve and xe forms, and what each names" } }
+  - planned: { id: "jbo-grammar-conversion", grammar: ["te", "ve", "xe"] }
   # NA and the first questions: na, na'e, xu, and the answers go'i, na
   # go'i, je'e.
-  - planned: { id: "jbo-grammar-negation-questions", grammar: ["na", "nahe", "xu-gohi"] }
+  - decks: ["jbo-grammar-na"]
+    words: 0
+    grammar: ["na"]
     listening_passages:
       - { id: "yes-or-no", text: { "en": "Asking xu questions and answering go'i and na go'i" } }
     reading_passages:
       - { id: "quiz-card", text: { "en": "A short yes-or-no quiz on a café table" } }
+  - planned: { id: "jbo-grammar-negation-questions", grammar: ["nahe", "xu-gohi"] }
   # The first tense, PU, optional in Lojban: pu, ca, ba.
-  - planned: { id: "jbo-grammar-tense-pu-ca-ba", grammar: ["pu", "ca", "ba"] }
+  - decks: ["jbo-grammar-pu", "jbo-grammar-ca", "jbo-grammar-ba"]
+    words: 0
+    grammar: ["pu", "ca", "ba"]
     listening_passages:
       - { id: "before-now-after", text: { "en": "Saying what you did, do and will do, and that the same bridi without a tense can mean any" } }
     reading_passages:
@@ -349,11 +365,14 @@ units:
       - { id: "menu-card", text: { "en": "A restaurant menu card with dishes and prices" } }
   # LE and LA: la before a name, la with a gismu as a name (la cribe),
   # and le, the described, against lo.
-  - planned: { id: "jbo-grammar-names", grammar: ["la-names", "le-lo"] }
+  - decks: ["jbo-grammar-le-lo"]
+    words: 0
+    grammar: ["le-lo"]
     listening_passages:
       - { id: "a-dog-called-bear", text: { "en": "A child introduces a dog named la cribe, and says lo cribe means any bear" } }
     reading_passages:
       - { id: "guest-list", text: { "en": "A guest list of names in Lojban spelling, each after la" } }
+  - planned: { id: "jbo-grammar-names", grammar: ["la-names"] }
   - decks: ["jbo-transport", "*"]
     words: 15
     listening_passages:
@@ -367,7 +386,9 @@ units:
     reading_passages:
       - { id: "simple-map", text: { "en": "A simple map with a route in words" } }
   # FAhA and VA as spatial tenses on a bridi: ne'i, zu'a, ri'u, vi, va, vu.
-  - planned: { id: "jbo-grammar-space-tense", grammar: ["faha", "vi-va-vu"] }
+  - decks: ["jbo-grammar-faha", "jbo-grammar-vi-va-vu"]
+    words: 0
+    grammar: ["faha", "vi-va-vu"]
     listening_passages:
       - { id: "where-it-is", text: { "en": "Saying where things happen: vi, va, vu, ne'i, zu'a" } }
     reading_passages:
@@ -386,7 +407,9 @@ units:
       - { id: "street-signs", text: { "en": "Signs along a street: pharmacy, school, bank, post office" } }
   # The first tanru: two predicates, the first modifying the second
   # (melbi zdani, a beautiful house). Grouping with bo and ke comes in A2.
-  - planned: { id: "jbo-grammar-tanru", grammar: ["tanru"] }
+  - decks: ["jbo-grammar-tanru"]
+    words: 0
+    grammar: ["tanru"]
     listening_passages:
       - { id: "pretty-house", text: { "en": "A child builds two-word tanru from known gismu: barda zdani, sutra karce" } }
     reading_passages:
@@ -492,11 +515,14 @@ units:
       - { id: "lost-property-list", text: { "en": "A lost-property list at a railway station" } }
   # Tense in time, beyond PU: ZI (zi, za, zu), ZEhA (ze'i, ze'a, ze'u) and
   # ROI (paroi, reroi).
-  - planned: { id: "jbo-grammar-tense-distance", grammar: ["zi-za-zu", "zehi-zeha-zehu", "roi"] }
+  - decks: ["jbo-grammar-zi-za-zu", "jbo-grammar-roi"]
+    words: 0
+    grammar: ["zi-za-zu", "roi"]
     listening_passages:
       - { id: "long-ago", text: { "en": "Saying how long ago, for how long and how many times: puzu, ze'u, reroi" } }
     reading_passages:
       - { id: "diary-and-plan", text: { "en": "A diary line for yesterday and a plan for tomorrow" } }
+  - planned: { id: "jbo-grammar-tense-distance", grammar: ["zehi-zeha-zehu"] }
   - decks: ["jbo-shopping", "*"]
     words: 35
     listening_passages:
@@ -614,11 +640,14 @@ units:
       - { id: "train-timetable", text: { "en": "A train timetable and a platform notice" } }
   # The connectives between bridi: GIhA (gi'e, gi'a, gi'o, gi'u) on
   # bridi tails, and .ije, .ija between sentences.
-  - planned: { id: "jbo-grammar-connectives-bridi", grammar: ["giha-connectives", "ijek"] }
+  - decks: ["jbo-grammar-giha-connectives"]
+    words: 0
+    grammar: ["giha-connectives"]
     listening_passages:
       - { id: "because-and-but", text: { "en": "Saying what you did and what you did not: mi citka gi'e pinxe" } }
     reading_passages:
       - { id: "excuse-note", text: { "en": "A short note explaining why someone could not come" } }
+  - planned: { id: "jbo-grammar-connectives-bridi", grammar: ["ijek"] }
   - decks: ["jbo-nature", "*"]
     words: 18
     listening_passages:
@@ -668,11 +697,14 @@ units:
       - { id: "letter-to-a-friend", text: { "en": "A letter to a friend about worries and hopes" } }
   # Evidentials (ja'o, ca'e, ba'a, pe'i, za'a, su'a, ti'e, ka'u) and
   # discursives (ku'i, ji'a, si'a, sa'e, ji'u).
-  - planned: { id: "jbo-grammar-evidentials", grammar: ["evidentials", "discursives"] }
+  - decks: ["jbo-grammar-evidentials"]
+    words: 0
+    grammar: ["evidentials"]
     listening_passages:
       - { id: "how-do-you-know", text: { "en": "Saying how you know: you saw it, heard it, think it or expect it" } }
     reading_passages:
       - { id: "rumour-thread", text: { "en": "A message thread where each claim is marked ti'e, za'a or pe'i" } }
+  - planned: { id: "jbo-grammar-evidentials", grammar: ["discursives"] }
   - decks: ["jbo-news", "*"]
     words: 40
     listening_passages:
@@ -745,11 +777,14 @@ units:
       - { id: "job-advert", text: { "en": "A job advert" } }
   # Quotation: zo (one word), lu ... li'u (Lojban text), zoi (other
   # languages), and la'e lu'e (the referent and the symbol).
-  - planned: { id: "jbo-grammar-quotes", grammar: ["zo", "lu-lihu", "zoi"] }
+  - decks: ["jbo-grammar-lu-lihu"]
+    words: 0
+    grammar: ["lu-lihu"]
     listening_passages:
       - { id: "what-does-it-mean", text: { "en": "Asking what a word means: zo klama cu mo" } }
     reading_passages:
       - { id: "glossary-page", text: { "en": "A glossary page quoting words with zo and phrases with lu ... li'u" } }
+  - planned: { id: "jbo-grammar-quotes", grammar: ["zo", "zoi"] }
   - decks: ["jbo-environment", "*"]
     words: 35
     listening_passages:
@@ -770,11 +805,14 @@ units:
       - { id: "film-review", text: { "en": "A short film review" } }
   # The other descriptors: lo'i (a set), loi (a mass), lo'e (the
   # typical), and tu'a, raising a sumti to an abstraction.
-  - planned: { id: "jbo-grammar-descriptors", grammar: ["lohi-loi-lohe", "tuha"] }
+  - decks: ["jbo-grammar-lohi-loi-lohe"]
+    words: 0
+    grammar: ["lohi-loi-lohe"]
     listening_passages:
       - { id: "all-the-dogs", text: { "en": "Talking about dogs as a set, as a mass and as the typical dog" } }
     reading_passages:
       - { id: "encyclopedia-entry", text: { "en": "A short encyclopedia entry on an animal, written with lo'e" } }
+  - planned: { id: "jbo-grammar-descriptors", grammar: ["tuha"] }
   - decks: ["jbo-arts", "*"]
     words: 30
     listening_passages:
@@ -789,11 +827,14 @@ units:
       - { id: "museum-card", text: { "en": "A museum card about a ruler" } }
   # Tense intervals and compound tenses: puzi, ze'a pu, ca lo nu, and a
   # tense as a sumti tag (ba lo nu do klama).
-  - planned: { id: "jbo-grammar-tense-intervals", grammar: ["compound-tenses", "tense-sumti-tags"] }
+  - decks: ["jbo-grammar-compound-tenses"]
+    words: 0
+    grammar: ["compound-tenses"]
     listening_passages:
       - { id: "after-you-come", text: { "en": "Saying what happens before, during and after another event" } }
     reading_passages:
       - { id: "event-programme", text: { "en": "A day's programme: what happens during and after each talk" } }
+  - planned: { id: "jbo-grammar-tense-intervals", grammar: ["tense-sumti-tags"] }
   - decks: ["jbo-festivals", "*"]
     words: 25
     listening_passages:
