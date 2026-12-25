@@ -72,3 +72,7 @@ Lessons: the Hebrew path validator wants a deck named `he-grammar-<topic>` for e
 ## Duplicate card ids he-5001..he-5120 (2026-12-17)
 
 PRs #2190 (verbs-4, abstract-words) and #2192 (script-letters, script-vowel-points) were built in parallel and took the same ids, so decks-live failed "Validate decks" on its own head. Fix (PR #2200, `decks/he-c-idfix`): the earlier-merged decks (#2190) keep their ids; the 47 colliding cards of the script decks (core and English layer) got fresh ids he-9125 to he-9171. Cause: parallel builders each took the next free id range from the same base. Rule: before merging a second Hebrew batch, check that its id range is disjoint from decks-live's current ids.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2580 (merged): 200 new cards and 421 refs. Some short units stay: no usable Wiktionary sense, homographs with one pointed spelling, or off-theme candidates removed in review.
