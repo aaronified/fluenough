@@ -75,3 +75,7 @@ Merged on decks-live, each with CI green and one Sonnet review whose blocking fi
 ## 5. Culture pass, 2026-12-23
 
 Culture cards (genre `culture`, core): 23 to 148 of 72. Merged on decks-live as #2382 (125 cards, `id-culture-2` to `id-culture-7`), CI green, one Sonnet review whose two blockers (7 duplicates of word cards, 7 wrong readings) were fixed. Method: the target is the Indonesian Wikipedia article title, the meaning the first sentence of the linked English article, from the official dumps.wikimedia.org dumps (the id.wikipedia API returned 429, so no further Wikimedia API call was made). Proverbs, creators and recommendations already existed. Left open: `e` readings in the review queue without a sourced pronunciation (notably Pempek, Lenong, Ngaben, Wage, Bhinneka); no Indonesian speaker has checked the cards. Branch `decks/id-c-culture2` is left for the owner to delete if it remains.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2581 (merged): 170 new cards and 321 refs. Short units stay: no matching sense, homographs, forms and colloquial or literary senses left out. The new word cards carry no examples, like much of the course.
