@@ -50,7 +50,7 @@ The first line that applies wins.
 - Welcome, tour and sound check come after step 1, in the chosen language. Find my level follows Start. All as today, so not drawn.
 - Levels are written on Next, never on the tap: trying two tiles leaves no trace of the first.
 - Answers are kept as a draft if the app closes, and go back to the same step.
-- **Redo** starts from the foot of Languages, with the answers filled in and a way straight to the last step, or to an open question first. Lessons in a language other than the app's stay so, unless step 2 is answered anew. That step marks what is new, changed ("Was: हिंदी") or removed ("Put back"). Nothing is written before Save. × asks only if something was edited.
+- **Redo** starts from the foot of Languages ("Go through onboarding again. You will not lose progress."), with the answers filled in and a way straight to the last step, or to an open question first. Lessons in a language other than the app's stay so, unless step 2 is answered anew. That step marks what is new, changed ("Was: हिंदी") or removed ("Put back"). Nothing is written before Save. × asks only if something was edited.
 
 ## The Languages page
 
