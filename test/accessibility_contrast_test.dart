@@ -12,6 +12,7 @@ import 'package:fluenough/features/onboarding/tour_step.dart';
 
 import 'support/harness.dart';
 import 'support/accessibility_shared.dart';
+import 'support/picker.dart';
 
 void main() {
   testWidgets('the first launch meets contrast in every colour, standard and '
@@ -30,40 +31,36 @@ void main() {
           final state = AppState.test(settings: settings);
           addTearDown(state.dispose);
           addTearDown(settings.dispose);
-          await tester.pumpWidget(FluenoughApp(key: UniqueKey(), state: state));
-          await tester.pumpAndSettle();
-          await expectLater(tester, meetsGuideline(textContrastGuideline));
-          await tester.tap(find.byType(FilledButton));
-          await tester.pumpAndSettle();
-          for (var i = 0; i < tourSlides.length; i++) {
-            await expectLater(tester, meetsGuideline(textContrastGuideline));
-            await tester.tap(find.byType(FilledButton));
-            await tester.pumpAndSettle();
-          }
-          // The microphone and sound check (#89), then on.
-          await expectLater(tester, meetsGuideline(textContrastGuideline));
-          await tester.tap(find.byType(FilledButton));
-          await tester.pumpAndSettle();
-          // What Know and Learn mean (owner, 2026-11-01), then the list, the
-          // list of languages to add from, the skills sheet.
-          await expectLater(tester, meetsGuideline(textContrastGuideline));
-          await tester.tap(find.byType(FilledButton));
-          await tester.pumpAndSettle();
-          await expectLater(tester, meetsGuideline(textContrastGuideline));
-          await tapShown(
-            tester,
-            find.byKey(const ValueKey<String>('onboarding-add-language')),
+          await tester.pumpWidget(
+            withLanguageList(FluenoughApp(key: UniqueKey(), state: state)),
           );
           await tester.pumpAndSettle();
+          Future<void> next() async {
+            await expectLater(tester, meetsGuideline(textContrastGuideline));
+            await tester.tap(find.byKey(const ValueKey<String>('setup-next')));
+            await tester.pumpAndSettle();
+          }
+
+          await tapShown(
+            tester,
+            find.byKey(const ValueKey<String>('setup-app-en')),
+          );
+          await tester.pumpAndSettle();
+          // The app's language, the welcome, the tour's slides, the sound
+          // check (#89), what explains lessons and the languages known.
+          for (var i = 0; i < 5 + tourSlides.length; i++) {
+            await next();
+          }
           await tester.enterText(
             find.byKey(const ValueKey<String>('languages-add-search')),
             'Bengali',
           );
           await tester.pumpAndSettle();
           await expectLater(tester, meetsGuideline(textContrastGuideline));
-          await tester.tap(find.byKey(const ValueKey<String>('add-bn')));
+          await tapShown(tester, find.byKey(const ValueKey<String>('add-bn')));
           await tester.pumpAndSettle();
-          await expectLater(tester, meetsGuideline(textContrastGuideline));
+          await next(); // what to learn
+          await next(); // the summary, and Start
         }
       }
     }

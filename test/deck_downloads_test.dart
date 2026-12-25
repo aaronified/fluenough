@@ -23,14 +23,15 @@ import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/decks/app_version.dart';
 import 'package:fluenough/core/decks/deck_fetch.dart';
 import 'package:fluenough/core/decks/deck_index.dart';
+import 'package:fluenough/core/languages/setup_draft.dart';
 import 'package:fluenough/core/decks/sha256.dart';
 import 'package:fluenough/core/models/deck.dart';
 import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/updates/release_check.dart';
 import 'package:fluenough/features/decks/import_page.dart';
 import 'package:fluenough/features/downloads/download_page.dart';
-import 'package:fluenough/features/placement/language_picker_page.dart';
 import 'package:fluenough/features/placement/onboarding_placement.dart';
+import 'package:fluenough/features/languages/languages_page.dart';
 import 'package:fluenough/features/report/report_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/widgets/target_text.dart';
@@ -89,31 +90,42 @@ SettingsNotifier learning(List<String> languages) => SettingsNotifier(
 Future<AppState> pump(WidgetTester tester, AppState state) async {
   usePhone(tester);
   addTearDown(state.dispose);
-  await tester.pumpWidget(FluenoughApp(key: UniqueKey(), state: state));
+  await tester.pumpWidget(
+    withLanguageList(FluenoughApp(key: UniqueKey(), state: state)),
+  );
   await tester.pumpAndSettle();
   return state;
 }
 
-/// Opens Languages I'm learning from Settings, where deck updates and
-/// each language's download now are (#467).
+/// Opens Languages, as from Settings, where deck updates are (#467).
 Future<void> openLearning(WidgetTester tester) async {
-  // Settings opens the merged Languages page (#907); this is the older page,
-  // which first launch still uses.
   tester
       .state<NavigatorState>(find.byType(Navigator).first)
-      .push(
-        MaterialPageRoute<void>(
-          builder: (_) => LanguagePickerPage(spokenList: pickerSpokenList),
-        ),
-      );
+      .push(MaterialPageRoute<void>(builder: (_) => const LanguagesPage()));
   await tester.pumpAndSettle();
-  expect(find.byType(LanguagePickerPage), findsOneWidget);
+  expect(find.byType(LanguagesPage), findsOneWidget);
 }
 
-/// [code]'s card in Languages I'm learning, scrolled into view.
-Future<Finder> cardOf(WidgetTester tester, String code) async {
-  await scrollToInPicker(tester, languageCard(code));
-  return languageCard(code);
+/// A first launch as far as what to learn: the app in English, lessons
+/// explained in it.
+SettingsNotifier atLearn() => SettingsNotifier()
+  ..setupDraft =
+      (SetupDraft()
+            ..step = SetupSteps.learn
+            ..app = 'en'
+            ..settledApp = 'en'
+            ..answer = SetupAnswer.yes
+            ..explain = 'en'
+            ..known['en'] = <String, int>{'speak': 2, 'hear': 2})
+          .toJson();
+
+Future<void> tapKey(WidgetTester tester, String key) async {
+  final found = find.byKey(ValueKey<String>(key));
+  await scrollListTo(tester, found);
+  await tester.ensureVisible(found);
+  await tester.pumpAndSettle();
+  await tester.tap(found);
+  await tester.pumpAndSettle();
 }
 
 Future<void> tapText(WidgetTester tester, String text) async {
@@ -403,26 +415,32 @@ void main() {
 
     group('first launch', () {
       testWidgets('lists every language on GitHub, downloads the one chosen '
-          'as it is chosen, then places', (tester) async {
+          'at Start, then places', (tester) async {
         // As the real index does, it says how much of each course is written.
         remote.index = withUnits(indexFor(remote.files));
         final state = await pump(
           tester,
-          downloadingApp(remote: remote, phone: phone),
+          downloadingApp(remote: remote, phone: phone, settings: atLearn()),
         );
         final l10n = l10nOf(tester);
-        expect(find.text(l10n.learnTitle), findsOneWidget);
+        expect(find.text(l10n.setupLearn), findsOneWidget);
         expect(state.decks, isEmpty, reason: 'no deck ships in the app');
-        // Its size and whether it is on the phone are in a language's sheet.
         for (final code in <String>['es', 'hi']) {
-          await openSheet(tester, code);
-          expect(find.textContaining('Not on the phone'), findsOneWidget);
-          await closeSheet(tester);
+          final row = find.byKey(ValueKey<String>('add-$code'));
+          await scrollListTo(tester, row);
+          expect(row, findsOneWidget);
         }
 
-        await pickLanguage(tester, 'es');
+        await tapKey(tester, 'add-es');
+        expect(
+          remote.asked,
+          isNot(contains('decks/es/es-path.yaml')),
+          reason: 'nothing is fetched before Start',
+        );
+        await tapKey(tester, 'setup-next');
+        await tapKey(tester, 'setup-next');
         expect(remote.asked, contains('decks/es/es-path.yaml'));
-        await tapText(tester, l10n.commonContinue);
+        await tapKey(tester, 'setup-first-action');
 
         // Ready after the first decks: the level check is offered.
         expect(find.byType(OnboardingPlacementOffer), findsOneWidget);
@@ -439,21 +457,30 @@ void main() {
         tester,
       ) async {
         remote.failAll = FetchFailure.offline;
-        await pump(tester, downloadingApp(remote: remote, phone: phone));
+        await pump(
+          tester,
+          downloadingApp(remote: remote, phone: phone, settings: atLearn()),
+        );
         final l10n = l10nOf(tester);
-        expect(find.text(l10n.downloadsIndexFailed), findsOneWidget);
-        expect(find.text(l10n.downloadsOffline), findsOneWidget);
+        expect(find.text(l10n.listFailed), findsWidgets);
+        expect(find.text(l10n.listFailedSub), findsOneWidget);
+        expect(find.text(l10n.downloadsCheckAppUpdate), findsOneWidget);
 
         remote.failAll = null;
         await tapText(tester, l10n.commonRetry);
-        await openFamilies(tester);
-        expect(languageCard('es'), findsWidgets);
+        final spanish = find.byKey(const ValueKey<String>('add-es'));
+        await scrollListTo(tester, spanish);
+        expect(spanish, findsOneWidget);
 
         final limited = FakeDeckRemote(repoFiles(const <String>['es', 'hi']))
           ..failAll = FetchFailure.rateLimited;
         await pump(
           tester,
-          downloadingApp(remote: limited, phone: MemoryDownloadedDecks()),
+          downloadingApp(
+            remote: limited,
+            phone: MemoryDownloadedDecks(),
+            settings: atLearn(),
+          ),
         );
         expect(find.text(l10nOf(tester).downloadsRateLimited), findsOneWidget);
       });
@@ -492,27 +519,25 @@ void main() {
     });
 
     group('Languages I\'m learning, where Deck downloads was (#467)', () {
-      Future<AppState> openPage(WidgetTester tester, {DateTime? now}) async {
-        final state = await pump(
+      testWidgets('a language stopped loses its decks at the next open, keeps '
+          'its progress, and downloading it again brings it back', (
+        tester,
+      ) async {
+        await downloaded(remote, phone, const <String>['es', 'hi']);
+        final settings = learning(const <String>['es', 'hi']);
+        final progress = MemoryProgress();
+        Future<AppState> open() => pump(
           tester,
           downloadingApp(
             remote: remote,
             phone: phone,
-            settings: learning(const <String>['es', 'hi']),
-            now: now,
+            settings: settings,
+            progress: progress,
           ),
         );
-        await openLearning(tester);
-        return state;
-      }
-
-      testWidgets('removing a language deletes its decks, keeps its '
-          'progress, and downloading it again brings it back', (tester) async {
-        await downloaded(remote, phone, const <String>['es', 'hi']);
-        final state = await openPage(tester);
-        final l10n = l10nOf(tester);
+        final state = await open();
         final card = state.deckById('es-en-core-100')!.cards.first;
-        state.progress.record(
+        progress.record(
           deckId: 'es-en-core-100',
           cardId: card.id,
           mode: DrillMode.recognition,
@@ -520,41 +545,26 @@ void main() {
           now: _now,
         );
 
-        final spanish = await cardOf(tester, 'es');
-        await tester.tap(
-          find.descendant(
-            of: spanish,
-            matching: find.byKey(const ValueKey<String>('remove-es')),
-          ),
-        );
-        await tester.pumpAndSettle();
-        expect(
-          find.text(l10n.deckDownloadsRemoveTitle('Spanish')),
-          findsOneWidget,
-        );
-        await tester.tap(
-          find.descendant(
-            of: find.byType(AlertDialog),
-            matching: find.text(l10n.deckDownloadsRemove),
-          ),
-        );
-        await tester.pumpAndSettle();
+        await openLearning(tester);
+        await tapKey(tester, 'course-es');
+        await tapKey(tester, 'languages-stop');
 
+        final again = await open();
         expect(
           phone.files.keys.where((p) => p.startsWith('decks/es/')),
           isEmpty,
         );
-        expect(state.deckById('es-en-core-100'), isNull);
-        expect(state.currentProfile.learns('es'), isFalse);
+        expect(again.deckById('es-en-core-100'), isNull);
+        expect(again.currentProfile.learns('es'), isFalse);
         expect(
-          state.progress.stateOf(card.id, DrillMode.recognition),
+          again.progress.stateOf(card.id, DrillMode.recognition),
           isNotNull,
         );
 
-        expect(await state.downloadLanguage('es'), isNull);
+        expect(await again.downloadLanguage('es'), isNull);
         await tester.pumpAndSettle();
-        final again = state.deckById('es-en-core-100')!;
-        expect(state.countsFor(again).learned, greaterThan(0));
+        final deck = again.deckById('es-en-core-100')!;
+        expect(again.countsFor(deck).learned, greaterThan(0));
       });
 
       testWidgets(
@@ -586,6 +596,7 @@ void main() {
 
           // Check for deck updates still looks, when asked.
           await openLearning(tester);
+          await tapKey(tester, 'languages-deck-updates');
           await tapText(tester, l10n.deckDownloadsCheck);
           expect(remote.asked, <String>['decks/index.json']);
           expect(state.deckDownloads!.updates.keys, <String>['es']);

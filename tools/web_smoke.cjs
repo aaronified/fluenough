@@ -5,14 +5,16 @@
  *   node tools/web_smoke.cjs build/web [--base /fluenough/] [--shots dir]
  *
  * Serves the build under the base path it was built for, opens it as a new
- * visitor and walks: the first frame and title, the first-launch pages
- * (the sound check names the browser, not "your phone"), a language to
- * learn, the offer to find its level (answered "Start at the beginning"),
- * then the four tabs (Today, Decks, Progress, Settings, which draws
- * no Reminders or Updates row in a browser), and a reload, which opens the
- * app on Today because progress and settings are kept in the browser. The
- * page must raise no uncaught error and log no console error, and the
- * manifest and the service worker must not get in the way.
+ * visitor and walks: the first frame and title, the first launch's setup
+ * (the app's language, the welcome, the tour, the sound check, which names
+ * the browser, not "your phone", what explains lessons, the languages known,
+ * Bengali to learn, the summary and the first lessons), the offer to find its
+ * level (answered "Start at the beginning"), the question whether its letters
+ * show, then the four tabs (Today, Decks, Progress, Settings, which draws no
+ * Reminders or Updates row in a browser), and a reload, which opens the app
+ * on Today because progress and settings are kept in the browser. The page
+ * must raise no uncaught error and log no console error, and the manifest and
+ * the service worker must not get in the way.
  *
  * Needs Playwright (`npm install playwright`, `npx playwright install
  * chromium`) and network access, because the first decks are downloaded
@@ -127,13 +129,11 @@ async function main() {
         .map((e) => [e.getAttribute('role') || '', e.getAttribute('aria-label') || e.textContent || ''])
         .filter(([, label]) => label),
     );
-  // Whether a node has [text]; only one of [roles], where they are given.
-  const has = async (text, roles) =>
-    (await nodes()).some(([role, label]) => label.includes(text) && (!roles || roles.includes(role)));
-  const waitFor = async (text, what, timeout = 30000, roles) => {
+  const has = async (text) => (await nodes()).some(([, label]) => label.includes(text));
+  const waitFor = async (text, what, timeout = 30000) => {
     const end = Date.now() + timeout;
     while (Date.now() < end) {
-      if (await has(text, roles)) return;
+      if (await has(text)) return;
       await page.waitForTimeout(250);
     }
     const seen = (await nodes()).map(([role, label]) => `${role}:${label.slice(0, 40)}`);
@@ -176,9 +176,10 @@ async function main() {
     await page.evaluate(() => document.querySelector('flt-semantics-placeholder').click());
   };
   // The launch's deck update check can finish at any time while the tab bar
-  // draws, and its modal dialog then hides Today. Wait for Today, answering
-  // "Not now" whenever the dialog is up; done once Today is visible with no
-  // dialog on two polls in a row, 2.5 s apart.
+  // draws, and its modal dialog then hides Today. So can the question whether
+  // the letters of a new script show. Wait for Today, answering "Not now" to
+  // the one and "Yes, they show" to the other whenever it is up; done once
+  // Today is visible with neither on two polls in a row, 2.5 s apart.
   const waitForToday = async (what, timeout) => {
     const end = Date.now() + timeout;
     let clean = 0;
@@ -186,6 +187,11 @@ async function main() {
       if (await has('Deck updates')) {
         console.log('  a deck update was offered on the launch: answered "Not now"');
         await press('Not now', ['button']);
+        clean = 0;
+      } else if (await has('Yes, they show')) {
+        console.log('  asked whether the letters show: answered "Yes, they show"');
+        await press('Yes, they show', ['button']);
+        await press('Done', ['button']);
         clean = 0;
       } else if (await has('Today')) {
         if (++clean >= 2) return;
@@ -209,11 +215,15 @@ async function main() {
       await openApp();
       const title = await page.title();
       if (title !== 'Fluenough') throw new Error(`title is "${title}"`);
-      await waitFor('Get started', 'the welcome page', 60000);
-      await shot('welcome');
+      await waitFor('Choose the app’s language', "the app's language", 60000);
+      await shot('app-language');
     });
 
     await step('the first-launch pages, with the sound check naming the browser', async () => {
+      await press('English', ['radio']);
+      await press('Next', ['button']);
+      await waitFor('Get started', 'the welcome page');
+      await shot('welcome');
       await press('Get started');
       for (let i = 0; i < 4; i++) await press('Next');
       await waitFor('Check your microphone and sound', 'the sound check');
@@ -234,37 +244,34 @@ async function main() {
       console.log(`  speaking: ${/Speaking is on/.test(text) ? 'on' : 'no recogniser in this browser'}`);
       await shot('sound-check-result');
       await press('Next');
-      await press('Choose my languages');
     });
 
-    await step('choosing a language to learn', async () => {
-      await waitFor('Add a language', 'the languages page');
-      await press('Add a language');
-      // The finder names every language from the start, but a course's row is a
-      // button only once the deck index has arrived from GitHub; until then it
-      // says "Coming soon" and cannot be pressed.
-      await waitFor('Bengali', 'the list of languages', 150000, ['button']);
+    await step('setup: what explains lessons, the languages known, what to learn, the summary', async () => {
+      // The question waits for the list of courses from GitHub.
+      await waitFor('Should lessons be explained', 'what explains lessons', 150000);
+      await press('Next', ['button']);
+      await waitFor('What languages do you know?', 'the languages known');
+      await press('Next', ['button']);
+      await waitFor('What do you want to learn?', 'what to learn');
+      // The list arrives with the deck index from GitHub.
+      await waitFor('Bengali', 'the list of languages', 150000);
       await press('Bengali', ['button']);
-      // Picked to learn, Bengali starts at Learn: its one button tests the
-      // voice, then checks the letters, then adds the language by itself.
-      await press('Test sound and add', ['button']);
-      await waitFor('Done', 'the voice check', 30000);
-      await press('Done');
-      // The letters are asked about unless this browser's answer is known.
-      const end = Date.now() + 15000;
-      while (Date.now() < end && !(await has('Yes, they show')) && !(await has('Continue'))) {
-        await page.waitForTimeout(250);
-      }
-      if (await has('Yes, they show')) {
-        await press('Yes, they show', ['button']);
-        await press('Done');
-      }
-      await press('Continue');
+      await shot('learn');
+      await press('Next', ['button']);
+      await waitFor('Check your choices', 'the summary');
+      await shot('summary');
+      await press('Start learning', ['button']);
+    });
+
+    await step('the first lessons come down', async () => {
+      // Downloaded from GitHub before the app opens.
+      await waitFor('Your first lessons are here', 'the first lessons', 150000);
+      await shot('first-lessons');
+      await press('Start বাংলা', ['button']);
     });
 
     await step('the offer to find the level, answered "Start at the beginning"', async () => {
-      // Bengali has levels to find, so the offer always comes before the app,
-      // once its first decks are downloaded from GitHub.
+      // Bengali has levels to find, so the offer always comes before the app.
       await waitFor('Start at the beginning', 'the Find my level offer', 150000);
       if (!(await has('Find my level'))) throw new Error('the offer has no "Find my level"');
       await shot('find-level-offer');
@@ -315,7 +322,9 @@ async function main() {
       // the test: if the launch finds a deck update, the learner's answer is
       // "Not now". What is tested is the kept progress, not the live decks.
       await waitForToday('the tab bar after a reload', 60000);
-      if (await has('Get started')) throw new Error('first launch again after a reload');
+      if ((await has('Choose the app’s language')) || (await has('Get started'))) {
+        throw new Error('first launch again after a reload');
+      }
     });
 
     await step('the manifest and the service worker do not get in the way', async () => {

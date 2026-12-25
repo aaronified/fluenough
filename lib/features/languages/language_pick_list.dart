@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/course_explaining.dart';
-import '../../app/language_skills.dart';
+import '../../app/learner_reading.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/decks/language_catalog.dart' show B1Progress, CatalogNative;
 import '../../core/languages/explaining.dart';
@@ -30,7 +30,7 @@ const int finderSearchRows = 20;
 
 /// The finder a learner picks a language from, shared by the Add a language
 /// page and the first launch (wiki/Plan-Language-Selection.md, slice 5, the
-/// approved mockup `docs/mockups/language-selection.html`).
+/// approved mockup `language-selection.html`, in git history).
 ///
 /// A search, then a "Filters" chip with one chip for each filter that is on,
 /// which takes it off; then how many languages there are and in what order,
@@ -58,6 +58,8 @@ class LanguagePickList extends StatefulWidget {
     this.opensAdded = false,
     this.below,
     this.keep,
+    this.reading,
+    this.header = const <Widget>[],
   });
 
   /// Every language, with its course where there is one, in the order of
@@ -86,6 +88,13 @@ class LanguagePickList extends StatefulWidget {
   /// The code of a language whose row stays in the list, such as one with a
   /// question open.
   final String? keep;
+
+  /// What the list reads about the learner: setup's answers so far; null for
+  /// what is saved.
+  final LearnerReading? reading;
+
+  /// What scrolls above the search, such as a step's question.
+  final List<Widget> header;
 
   @override
   State<LanguagePickList> createState() => _LanguagePickListState();
@@ -129,6 +138,9 @@ class _LanguagePickListState extends State<LanguagePickList> {
     for (final v in widget.views) v.language,
   ];
 
+  LearnerReading? _learner(AppState? state) =>
+      widget.reading ?? (state == null ? null : SavedReading(state));
+
   /// The languages [view]'s course is made in.
   Set<String> _offered(AppState? state, LanguageView view) => <String>{
     for (final native in view.course?.natives ?? const <CatalogNative>[])
@@ -141,13 +153,12 @@ class _LanguagePickListState extends State<LanguagePickList> {
   String? _explains(AppState? state, LanguageView view) =>
       state == null || view.course == null
       ? null
-      : state.settings.courseUse(view.code) ??
-            state.explainByRule(view.code, _offered(state, view));
+      : _learner(state)!.explaining(view.code, _offered(state, view));
 
   /// How much of [view]'s course is written, as the learner would take it.
   B1Progress? _progress(AppState? state, LanguageView view) =>
       view.course?.progressFor(
-        state?.settings.spokenLanguages ?? const <String>[],
+        _learner(state)?.spokenLanguages ?? const <String>[],
         native: _explains(state, view),
       );
 
@@ -182,9 +193,9 @@ class _LanguagePickListState extends State<LanguagePickList> {
 
   /// What the learner reads and knows, for the filters.
   FinderReader _reader(AppState? state) {
-    if (state == null) return FinderReader(reads: (_) => false);
-    final app = state.appLanguageCode;
-    final settings = state.settings;
+    final learner = _learner(state);
+    if (learner == null) return FinderReader(reads: (_) => false);
+    final app = learner.appLanguageCode;
     final scripts = <String>{latinScript};
     final families = <String>{};
     for (final view in widget.views) {
@@ -193,9 +204,9 @@ class _LanguagePickListState extends State<LanguagePickList> {
       if (code == app) {
         if (language.script case final script?) scripts.add(script);
       }
-      scripts.addAll(language.scriptsReadIn(settings.scriptsRead) ?? const []);
+      scripts.addAll(language.scriptsReadIn(learner.scriptsRead) ?? const []);
       for (final MapEntry(:key, :value)
-          in (settings.languageLevelsOf(code) ?? const <String, int>{})
+          in (learner.languageLevelsOf(code) ?? const <String, int>{})
               .entries) {
         final skill = SkillKey.parse(key);
         if (skill?.kind == SkillKind.read && value >= SkillLevel.getBy) {
@@ -204,8 +215,8 @@ class _LanguagePickListState extends State<LanguagePickList> {
       }
       final known =
           code == app ||
-          (settings.spokenLanguages.contains(code) &&
-              !state.learningCodes.contains(code));
+          (learner.spokenLanguages.contains(code) &&
+              !learner.learningCodes.contains(code));
       final family = language.family;
       // Invented languages and isolates are kin to none.
       if (known &&
@@ -218,10 +229,10 @@ class _LanguagePickListState extends State<LanguagePickList> {
     return FinderReader(
       reads: (code) =>
           code == app ||
-          (state.readLevelOf(code) ?? ReadLevel.notYet) >= ReadLevel.getBy,
+          (learner.readLevelOf(code) ?? ReadLevel.notYet) >= ReadLevel.getBy,
       readScripts: scripts,
       knownFamilies: families,
-      usual: state.usualExplaining,
+      usual: learner.usualExplaining,
     );
   }
 
@@ -234,7 +245,7 @@ class _LanguagePickListState extends State<LanguagePickList> {
   ) {
     String name(String code) =>
         state == null ? code : explainerName(state, _all, code);
-    final app = state?.appLanguageCode;
+    final app = _learner(state)?.appLanguageCode;
     int rank(String code) => code == app
         ? 0
         : code == englishCode
@@ -352,6 +363,7 @@ class _LanguagePickListState extends State<LanguagePickList> {
         bottom: 24 + MediaQuery.paddingOf(context).bottom,
       ),
       children: <Widget>[
+        ...widget.header,
         pad(_searchBar(l10n)),
         // Kept in place while searching, so that the search keeps its focus.
         pad(searching ? const SizedBox.shrink() : _chips(l10n, state, filters)),
@@ -594,9 +606,10 @@ class _LanguagePickListState extends State<LanguagePickList> {
     String? explains,
   ) {
     final language = view.language;
+    final learner = _learner(state);
     final scripts = <String>{
-      if (state != null && state.learningCodes.contains(view.code))
-        for (final key in state.standingOf(language).practised) ?key.script,
+      if (learner != null && learner.learningCodes.contains(view.code))
+        for (final key in learner.practisedOf(language)) ?key.script,
     };
     final own = language.ownNameIn(scripts.length == 1 ? scripts.first : null);
     final main = own.isEmpty ? view.nameIn(l10n) : own;
@@ -630,11 +643,12 @@ class _LanguagePickListState extends State<LanguagePickList> {
       if (bytes > 0) formatSize(l10n, bytes),
     ].join(' · ');
     // Muted where it is explained in a language hardly read.
+    final learner = _learner(state);
     final understood =
-        state != null &&
+        learner != null &&
         explains != null &&
-        (explains == state.appLanguageCode ||
-            (state.readLevelOf(explains) ?? ReadLevel.notYet) >=
+        (explains == learner.appLanguageCode ||
+            (learner.readLevelOf(explains) ?? ReadLevel.notYet) >=
                 ReadLevel.getBy);
     Widget line(String text, TextStyle style) =>
         WholeWords(child: Text(text, style: style));

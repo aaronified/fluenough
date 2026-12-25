@@ -3048,6 +3048,25 @@ class AppState extends ChangeNotifier {
     _notifyVoiceChange(before);
   }
 
+  /// Asks the engine about the voices of [languages] not asked about yet:
+  /// setup reads its questions aloud in languages no deck may name.
+  Future<void> checkVoices(Iterable<LanguageInfo> languages) async {
+    final asked = <String>{
+      for (final language in languages)
+        if (!_voices.containsKey(language.ttsTag)) language.ttsTag,
+    }.toList();
+    if (asked.isEmpty) return;
+    final answers = await Future.wait(<Future<bool>>[
+      for (final tag in asked) _voiceAvailable(tag),
+    ]);
+    if (_disposed) return;
+    final before = _queueInputs();
+    for (final (index, tag) in asked.indexed) {
+      _voices[tag] = answers[index];
+    }
+    _notifyVoiceChange(before);
+  }
+
   Future<bool> _voiceAvailable(String tag) async {
     try {
       return await _tts.isLanguageAvailable(tag);

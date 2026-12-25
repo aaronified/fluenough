@@ -4,6 +4,8 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../core/sound/sound_check.dart';
 import '../../app/browser_words.dart';
+import '../../app/setup.dart';
+import '../../core/languages/setup_draft.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/hint.dart';
 import '../profiles/spoken_languages_picker.dart';
@@ -19,8 +21,9 @@ import 'question_heading.dart';
 /// off. With no recording to play, a beep tests the sound. Try again asks
 /// for the microphone once more. Next without a check changes nothing.
 final OnboardingStep soundCheckStep = OnboardingStep(
-  id: 'sound',
-  content: (context, at) => SoundCheckContent(answers: at.answers),
+  id: SetupSteps.sound,
+  firstRunOnly: true,
+  content: (context, at) => SoundCheckContent(setup: at.setup),
 );
 
 /// How long the check records.
@@ -29,9 +32,9 @@ const Duration soundCheckLength = Duration(seconds: 2);
 enum _Phase { ready, recording, playing, asking, done }
 
 class SoundCheckContent extends StatefulWidget {
-  const SoundCheckContent({super.key, required this.answers});
+  const SoundCheckContent({super.key, required this.setup});
 
-  final OnboardingAnswers answers;
+  final SetupAnswers setup;
 
   @override
   State<SoundCheckContent> createState() => _SoundCheckContentState();
@@ -45,7 +48,7 @@ class _SoundCheckContentState extends State<SoundCheckContent> {
 
   /// What was found, kept in the answers so that coming back to the step
   /// shows it, and saves what it shows.
-  SoundCheckResult? get _result => widget.answers.soundCheck;
+  SoundCheckResult? get _result => widget.setup.soundCheck;
 
   @override
   void initState() {
@@ -76,7 +79,7 @@ class _SoundCheckContentState extends State<SoundCheckContent> {
       recording.ok ? recording : beep(),
     );
     if (!mounted) return;
-    widget.answers.soundCheck = SoundCheckResult(
+    widget.setup.soundCheck = SoundCheckResult(
       speaks: speaks,
       hears: played ? null : false,
       failure: recording.failure,
@@ -89,7 +92,7 @@ class _SoundCheckContentState extends State<SoundCheckContent> {
   }
 
   void _heard(bool heard) {
-    widget.answers.soundCheck = _result!.heard(heard);
+    widget.setup.soundCheck = _result!.heard(heard);
     setState(() => _phase = _Phase.done);
   }
 

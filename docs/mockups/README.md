@@ -38,15 +38,6 @@ approval.
 
 ## Approved
 
-- `language-selection.html` (`language-selection.md`): choosing the app's
-  language, the languages to learn and the language lessons are explained in,
-  in one place, with onboarding (owner, 2026-12-24: "I want the users to
-  easily select languages (for UI, learning, and as medium) in one place.";
-  2026-12-25, choosing design A: "We will go with A."). Approved by the owner
-  on 2026-12-25 and being built (`wiki/Plan-Language-Selection.md`). Its
-  visual language is carried across the rest of the app as
-  `wiki/Design-Language.md` says. Remove it once built.
-
 Approved by the owner on 2026-11-12 (deck kinds, topics and recommendations,
 `wiki/Plan-Deck-Kinds-And-Topics.md`, task T17). Build them exactly; the
 self-checks and notes are in the Markdown file of the same name. Remove each

@@ -16,6 +16,7 @@ import '../../app/deck_downloads.dart';
 import '../../app/language_skills.dart';
 import '../../app/placement_recheck.dart';
 import '../../core/data/spoken_languages.dart';
+import '../../core/decks/language_resources.dart';
 import '../../core/languages/language_levels.dart';
 import '../../core/languages/language_skills.dart';
 import '../../core/placement/declaration_options.dart';
@@ -308,6 +309,23 @@ class _LanguagePageState extends State<LanguagePage>
   @override
   List<SpokenLanguage> get all => widget.all;
 
+  /// Where else to learn the language, once its file is read.
+  List<LanguageResource> _found = const <LanguageResource>[];
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    unawaited(_readResources());
+  }
+
+  Future<void> _readResources() async {
+    final found = await AppScope.read(context).deckDownloads
+        ?.resourcesFor(code);
+    if (mounted && found != null && !identical(found, _found)) {
+      setState(() => _found = found);
+    }
+  }
+
   /// How many levels of the course are written to their end.
   int get _builtLevel =>
       view.course
@@ -472,10 +490,74 @@ class _LanguagePageState extends State<LanguagePage>
               const SizedBox(height: 16),
               GroupedList(children: rows),
             ],
+            ..._resources(l10n, name, learning),
           ],
         ),
       ),
     );
+  }
+
+  /// Where else to learn the language (#832), under the details: a line and a
+  /// button for each resource. The learner of a language learned can hide one
+  /// for good.
+  List<Widget> _resources(AppLocalizations l10n, String name, bool learning) {
+    final shown = <LanguageResource>[
+      for (final r in _found)
+        if (!state.settings.hiddenResources.contains(r.id)) r,
+    ];
+    if (shown.isEmpty) return const <Widget>[];
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return <Widget>[
+      const SizedBox(height: 16),
+      Material(
+        key: const ValueKey<String>('sheet-resources'),
+        color: scheme.surfaceContainerLow,
+        shape: AppCards.shape(scheme),
+        child: Padding(
+          padding: const EdgeInsetsDirectional.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              Semantics(
+                header: true,
+                child: Text(
+                  l10n.resourceTitle(name),
+                  style: theme.textTheme.titleMedium,
+                ),
+              ),
+              for (final r in shown) ...<Widget>[
+                const SizedBox(height: 8),
+                Text(r.why, style: theme.textTheme.bodyMedium),
+                const SizedBox(height: 8),
+                Wrap(
+                  spacing: 8,
+                  runSpacing: 4,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  children: <Widget>[
+                    FilledButton.tonal(
+                      key: ValueKey<String>('sheet-resource-${r.id}'),
+                      onPressed: () => openLink(
+                        context,
+                        r.url,
+                        copied: l10n.resourceLinkCopied,
+                      ),
+                      child: Text(l10n.resourceVisit(r.name)),
+                    ),
+                    if (learning)
+                      TextButton(
+                        key: ValueKey<String>('sheet-resource-hide-${r.id}'),
+                        onPressed: () => state.settings.hideResource(r.id),
+                        child: Text(l10n.resourceHide),
+                      ),
+                  ],
+                ),
+              ],
+            ],
+          ),
+        ),
+      ),
+    ];
   }
 
   /// Whether some course is explained in this language.

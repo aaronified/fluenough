@@ -340,21 +340,14 @@ extension CourseExplaining on AppState {
   }
 
   /// Why [language]'s course is explained in [use].
-  ExplainWhy whyExplained(String language, String use) {
-    if (settings.courseNative(language) == use) return ExplainWhy.ownChoice;
-    final usual = usualExplaining;
-    if (usual == language) return ExplainWhy.self;
-    if (use == usual) return ExplainWhy.usual;
-    if (madeIn(language).any((o) => o.native.code == usual)) {
-      return ExplainWhy.usual;
-    }
-    final read = readLevelOf(use);
-    if (use == englishCode && read != null && read < ReadLevel.little) {
-      return ExplainWhy.noEnglish;
-    }
-    if (read == null) return ExplainWhy.notSaid;
-    return read == ReadLevel.little ? ExplainWhy.little : ExplainWhy.notMade;
-  }
+  ExplainWhy whyExplained(String language, String use) => explainWhy(
+    course: language,
+    use: use,
+    chosen: settings.courseNative(language),
+    usual: usualExplaining,
+    madeInUsual: madeIn(language).any((o) => o.native.code == usualExplaining),
+    readLevel: readLevelOf(use),
+  );
 
   /// The language courses are explained in unless they have their own: the
   /// learner's, else the app's.
@@ -500,6 +493,27 @@ extension CourseExplaining on AppState {
       );
     }
   }
+}
+
+/// Why [course] is explained in [use]: [chosen] is the learner's own choice
+/// for it, [usual] the language every course is explained in unless it has
+/// its own, and [readLevel] how well [use] is read.
+ExplainWhy explainWhy({
+  required String course,
+  required String use,
+  required String? chosen,
+  required String usual,
+  required bool madeInUsual,
+  required int? readLevel,
+}) {
+  if (chosen == use) return ExplainWhy.ownChoice;
+  if (usual == course) return ExplainWhy.self;
+  if (use == usual || madeInUsual) return ExplainWhy.usual;
+  if (use == englishCode && readLevel != null && readLevel < ReadLevel.little) {
+    return ExplainWhy.noEnglish;
+  }
+  if (readLevel == null) return ExplainWhy.notSaid;
+  return readLevel == ReadLevel.little ? ExplainWhy.little : ExplainWhy.notMade;
 }
 
 /// Why a course is explained in the language it is.

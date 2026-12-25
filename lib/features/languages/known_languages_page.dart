@@ -54,7 +54,7 @@ List<LanguageView> knownViews(
 
 /// The skills [standing] has a level in, grouped from the highest level:
 /// "Understand, Speak: Well · Read: A little". Empty for none.
-String _levels(AppLocalizations l10n, LanguageStanding standing) {
+String levelsSummary(AppLocalizations l10n, LanguageStanding standing) {
   final groups = <String>[];
   for (var level = SkillLevel.well; level > SkillLevel.notYet; level--) {
     final skills = <String>[
@@ -179,7 +179,7 @@ class _KnownLanguagesPageState extends State<KnownLanguagesPage> {
       own,
       AppScope.read(context).usualExplaining,
     );
-    final levels = _levels(l10n, standing);
+    final levels = levelsSummary(l10n, standing);
     final status = <String>[
       if (view.code == app) l10n.settingsAppLanguage,
       if (levels.isNotEmpty) levels else if (view.code != app) l10n.levelNotYet,

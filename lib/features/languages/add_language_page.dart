@@ -11,14 +11,13 @@ import '../../core/decks/language_catalog.dart' show CatalogNative;
 import '../../core/languages/explaining.dart';
 import '../../core/languages/language_levels.dart';
 import '../../l10n/app_localizations.dart';
-import '../../ui/theme.dart';
 import '../../ui/widgets/snack.dart';
 import '../downloads/download_text.dart';
 import 'explaining_sheets.dart';
 import 'language_page.dart';
 import 'language_pick_list.dart';
 import 'language_views.dart';
-import 'skill_sliders.dart' show levelName;
+import 'read_ask_box.dart';
 
 /// "Add a language" (#907): the finder over every language
 /// ([LanguagePickList]). A tap on a course starts learning it and the page
@@ -45,9 +44,6 @@ class _AddLanguagePageState extends State<AddLanguagePage> {
   /// The language just added whose question is open, what was said of it, and
   /// what takes it back.
   ({LanguageView view, int bytes, VoidCallback undo})? _asking;
-
-  /// The one of several languages picked to say how well it is read.
-  String? _picked;
 
   Future<void> _pick(LanguageView view) async {
     final l10n = AppLocalizations.of(context)!;
@@ -92,10 +88,7 @@ class _AddLanguagePageState extends State<AddLanguagePage> {
     state.haptics.confirm();
     final added = (view: view, bytes: bytes, undo: undo);
     final ask = _unasked(state, view).isNotEmpty;
-    setState(() {
-      _asking = ask ? added : null;
-      _picked = null;
-    });
+    setState(() => _asking = ask ? added : null);
     if (!ask) _toast(added);
   }
 
@@ -153,7 +146,6 @@ class _AddLanguagePageState extends State<AddLanguagePage> {
     state.haptics.select();
     final more = _unasked(state, asking.view).isNotEmpty;
     setState(() {
-      _picked = null;
       if (!more) _asking = null;
     });
     if (!more) _toast(asking);
@@ -203,85 +195,12 @@ class _AddLanguagePageState extends State<AddLanguagePage> {
     };
   }
 
-  Widget _ask(AppState state, LanguageView view) {
-    final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final tint = theme.extension<ModeColors>()!.pillLearn;
-    final codes = _unasked(state, view);
-    if (codes.isEmpty) return const SizedBox.shrink();
-    String name(String code) => explainerName(state, widget.spokenList, code);
-    final one = codes.length == 1
-        ? codes.first
-        : codes.contains(_picked)
-        ? _picked
-        : null;
-    Widget chip(String key, String label, VoidCallback onPressed) => ActionChip(
-      key: ValueKey<String>(key),
-      label: Text(label, softWrap: true, maxLines: 3),
-      color: WidgetStatePropertyAll<Color>(tint.container),
-      side: BorderSide(color: tint.onContainer),
-      labelStyle: theme.textTheme.labelLarge!.copyWith(color: tint.onContainer),
-      onPressed: onPressed,
-    );
-    return Padding(
-      padding: const EdgeInsetsDirectional.fromSTEB(12, 0, 12, 12),
-      child: Semantics(
-        container: true,
-        explicitChildNodes: true,
-        liveRegion: true,
-        child: Container(
-          key: const ValueKey<String>('add-ask'),
-          padding: const EdgeInsetsDirectional.fromSTEB(14, 12, 14, 8),
-          decoration: BoxDecoration(
-            color: tint.container,
-            borderRadius: BorderRadius.circular(AppRadii.field),
-          ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: <Widget>[
-              Text(
-                one != null
-                    ? l10n.setupAskOne(name(one))
-                    : l10n.setupAskMany(
-                        codes.map(name).join(l10n.commonListSeparator),
-                      ),
-                style: theme.textTheme.bodyMedium!.copyWith(
-                  color: tint.onContainer,
-                ),
-              ),
-              const SizedBox(height: 8),
-              Wrap(
-                spacing: 8,
-                runSpacing: 4,
-                children: <Widget>[
-                  if (one != null)
-                    for (var level = 0; level <= ReadLevel.well; level++)
-                      chip(
-                        'ask-level-$level',
-                        levelName(l10n, level),
-                        () => _answer(<String>[one], level),
-                      )
-                  else ...<Widget>[
-                    for (final code in codes)
-                      chip(
-                        'ask-$code',
-                        name(code),
-                        () => setState(() => _picked = code),
-                      ),
-                    chip(
-                      'ask-none',
-                      l10n.setupAskNone,
-                      () => _answer(codes, ReadLevel.notYet),
-                    ),
-                  ],
-                ],
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
+  Widget _ask(AppState state, LanguageView view) => ReadAskBox(
+    key: ValueKey<String>('ask-box-${view.code}'),
+    codes: _unasked(state, view),
+    name: (code) => explainerName(state, widget.spokenList, code),
+    onAnswer: _answer,
+  );
 
   @override
   Widget build(BuildContext context) {

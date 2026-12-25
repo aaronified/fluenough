@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **A new look across the app.** Cards are now outlined and lists look alike, with a coloured header on the main cards, such as your course and your streak.
 - **Say how well you know each language.** One slider per skill sets your level and what lessons practise, and each course says what explains it.
 - **All your languages in one place.** The Languages page sets the app's language, what explains each lesson and the languages you know, and no change loses progress.
+- **A clearer setup.** First launch asks five short questions about your languages, and you can go through them again from Languages without losing progress.
 
 ### Fixed
 

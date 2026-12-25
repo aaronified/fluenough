@@ -11,7 +11,6 @@ import '../../app/language_skills.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/languages/language_skills.dart';
 import '../../l10n/app_localizations.dart';
-import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/app_language_picker.dart';
 import '../../ui/widgets/grouped_list.dart';
@@ -20,8 +19,7 @@ import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/whole_words.dart';
 import '../downloads/deck_update_controls.dart';
-import '../downloads/download_text.dart';
-import '../private/private_widgets.dart';
+import '../onboarding/onboarding_flow.dart';
 import 'add_language_page.dart';
 import 'explaining_sheets.dart';
 import 'known_languages_page.dart';
@@ -30,7 +28,6 @@ import 'language_sheets.dart';
 import 'language_views.dart';
 import 'languages_menu.dart';
 import 'learning_card.dart';
-import 'skill_widgets.dart';
 import '../../app/language_directory_loader.dart';
 
 /// How many course cards show before "Show all".
@@ -298,7 +295,7 @@ class _LanguagesPageState extends State<LanguagesPage> {
             Expanded(
               child: Semantics(
                 header: true,
-                child: LanguageSection(
+                child: _Section(
                   text: l10n.languagesSectionLearning(learning.length),
                 ),
               ),
@@ -388,9 +385,29 @@ class _LanguagesPageState extends State<LanguagesPage> {
               trailing: const Icon(Icons.chevron_right),
               onTap: () => unawaited(showDeckUpdatesSheet(context, names)),
             ),
+            GroupedTile(
+              key: const ValueKey<String>('languages-redo'),
+              leading: const Icon(Icons.restart_alt),
+              title: l10n.restartSetup,
+              subtitle: l10n.restartSetupSub,
+              trailing: const Icon(Icons.chevron_right),
+              onTap: _redo,
+            ),
           ],
         ),
       ],
+    );
+  }
+
+  /// Setup again, filled with what is saved (wiki/Plan-Language-Selection.md).
+  void _redo() {
+    unawaited(
+      Navigator.of(context).push(
+        MaterialPageRoute<void>(
+          settings: const RouteSettings(name: '/languages/setup'),
+          builder: (_) => const OnboardingFlow(redo: true),
+        ),
+      ),
     );
   }
 
@@ -549,10 +566,9 @@ class _HubRow extends StatelessWidget {
   }
 }
 
-/// A heading of the list, "Learning · 2" or "Know · 3". Public for the first
-/// launch, which lists the languages the same way.
-class LanguageSection extends StatelessWidget {
-  const LanguageSection({super.key, required this.text});
+/// The heading over the courses, "Learning · 2".
+class _Section extends StatelessWidget {
+  const _Section({required this.text});
 
   final String text;
 
@@ -570,287 +586,6 @@ class LanguageSection extends StatelessWidget {
           ),
         ),
       ),
-    );
-  }
-}
-
-/// One language of the list: its tile and names, the dialect where it is
-/// spoken, its four skills as read-only chips (one for each script of Read
-/// and Write), and for a language learned its minutes a day and size.
-class LanguageRow extends StatelessWidget {
-  const LanguageRow({
-    super.key,
-    required this.view,
-    required this.skills,
-    required this.onTap,
-  });
-
-  final LanguageView view;
-  final LanguageSkills skills;
-  final VoidCallback onTap;
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
-    final state = AppScope.of(context);
-    final downloads = state.deckDownloads;
-    final scripts = state.skillScripts(view.language);
-    final found = state.levelFound(view.code);
-    final learns = skills.anyLearn;
-    final speaks =
-        !view.language.isSign && skills.spokenLevel != SpokenLevel.leave;
-    final hasDecks = downloads?.hasDecks(view.code) ?? false;
-    final progress = downloads?.progressOf(view.code);
-    final pending =
-        hasDecks &&
-        !learns &&
-        state.settings.languageSkillsOf(view.code) != null &&
-        !state.reviewsLanguage(view.code);
-    final dialect =
-        !view.language.scriptOnly && !view.language.isNotation && speaks
-        ? dialectOf(l10n, view.language)
-        : null;
-    final size = downloads == null ? 0 : downloads.sizeOnPhone(view.code);
-    // hint-ok: shows text
-    return InkWell(
-      onTap: onTap,
-      child: Padding(
-        padding: const EdgeInsetsDirectional.symmetric(vertical: 4),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: <Widget>[
-            ConstrainedBox(
-              constraints: const BoxConstraints(minHeight: 44),
-              child: Row(
-                children: <Widget>[
-                  ExcludeSemantics(
-                    child: Container(
-                      width: 36,
-                      height: 36,
-                      alignment: Alignment.center,
-                      decoration: BoxDecoration(
-                        color: learns
-                            ? scheme.primaryContainer
-                            : scheme.secondaryContainer,
-                        shape: BoxShape.circle,
-                      ),
-                      child: Text(
-                        view.glyph,
-                        textScaler: TextScaler.noScaling,
-                        style: TextStyle(
-                          fontSize: 16,
-                          height: 1,
-                          color: learns
-                              ? scheme.onPrimaryContainer
-                              : scheme.onSecondaryContainer,
-                        ),
-                      ),
-                    ),
-                  ),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: <Widget>[
-                        WholeWords(
-                          child: Text(
-                            view.titleIn(l10n),
-                            style: theme.textTheme.titleMedium!.copyWith(
-                              fontWeight: FontWeight.w600,
-                            ),
-                          ),
-                        ),
-                        if (dialect != null)
-                          Text(
-                            dialect,
-                            style: theme.textTheme.bodySmall!.copyWith(
-                              color: scheme.onSurfaceVariant,
-                            ),
-                          ),
-                        PrivateLanguageTag(language: view.language),
-                      ],
-                    ),
-                  ),
-                  Icon(Icons.chevron_right, color: scheme.onSurfaceVariant),
-                ],
-              ),
-            ),
-            Padding(
-              padding: const EdgeInsetsDirectional.only(start: 48),
-              child: Wrap(
-                spacing: 5,
-                runSpacing: 4,
-                children: <Widget>[
-                  if (view.language.isSign) _gestureChip(context, found),
-                  if (!view.language.isSign && !view.language.scriptOnly)
-                    _spokenChip(context, found),
-                  for (final script in scripts)
-                    _scriptChip(context, script, found),
-                ],
-              ),
-            ),
-            if (progress != null && learns)
-              Padding(
-                padding: const EdgeInsetsDirectional.only(start: 48, top: 6),
-                child: LinearProgressIndicator(
-                  value: progress.total == 0
-                      ? null
-                      : progress.done / progress.total,
-                ),
-              )
-            else if (learns)
-              Padding(
-                padding: const EdgeInsetsDirectional.only(start: 48, top: 4),
-                child: Wrap(
-                  spacing: 12,
-                  children: <Widget>[
-                    _Meta(
-                      icon: Icons.timer_outlined,
-                      text: l10n.minutesValue(
-                        state.settings.dailyMinutesFor(view.code),
-                      ),
-                    ),
-                    if (size > 0)
-                      _Meta(
-                        icon: Icons.smartphone,
-                        text: formatSize(l10n, size),
-                      ),
-                  ],
-                ),
-              ),
-            if (learns && downloads?.failureOf(view.code) != null)
-              Padding(
-                padding: const EdgeInsetsDirectional.only(start: 48, top: 2),
-                child: Row(
-                  children: <Widget>[
-                    Expanded(
-                      child: Text(
-                        downloadFailureText(
-                          l10n,
-                          downloads!.failureOf(view.code),
-                        ),
-                        style: theme.textTheme.bodySmall!.copyWith(
-                          color: scheme.error,
-                        ),
-                      ),
-                    ),
-                    TextButton(
-                      onPressed: () =>
-                          unawaited(state.downloadLanguage(view.code)),
-                      child: Text(l10n.commonRetry),
-                    ),
-                  ],
-                ),
-              ),
-            if (pending)
-              Padding(
-                padding: const EdgeInsetsDirectional.only(start: 48, top: 4),
-                child: Text(
-                  l10n.languagesDecksRemoved,
-                  style: theme.textTheme.bodySmall!.copyWith(
-                    color: scheme.onSurfaceVariant,
-                  ),
-                ),
-              ),
-          ],
-        ),
-      ),
-    );
-  }
-
-  bool _covered(SkillState know, bool found) =>
-      know == SkillState.know &&
-      levelCovers(
-        levelFound: found,
-        taught: view.canLearn,
-        english: view.code == englishCode,
-      );
-
-  /// The one chip of a sign language's Gestures skill: its own icon, with the
-  /// tick once known.
-  Widget _gestureChip(BuildContext context, bool found) {
-    final l10n = AppLocalizations.of(context)!;
-    final st = skills.stateOf(const SkillKey(SkillKind.gesture));
-    final covered = _covered(st, found);
-    final name = l10n.languagesSkillGestures;
-    return SkillBadge(
-      kind: SkillKind.gesture,
-      mark: markOf(st, covered: covered),
-      name: name,
-    );
-  }
-
-  /// The one chip of Speak and Hear: the ear alone at Hear, with the
-  /// microphone at Hear and Speak.
-  Widget _spokenChip(BuildContext context, bool found) {
-    final l10n = AppLocalizations.of(context)!;
-    final level = skills.spokenLevel;
-    final covered = _covered(
-      level.isKnow ? SkillState.know : SkillState.leave,
-      found,
-    );
-    final name = l10n.languagesSkillSpoken;
-    return SkillBadge(
-      kind: SkillKind.hear,
-      combined: true,
-      mark: spokenMarkOf(level, covered: covered),
-      name: name,
-      richIcons: true,
-    );
-  }
-
-  /// The one chip of a script's Read and Write: the eye alone at Read, with the
-  /// keyboard at Read and Write.
-  Widget _scriptChip(BuildContext context, String script, bool found) {
-    final l10n = AppLocalizations.of(context)!;
-    final level = skills.scriptLevelOf(script);
-    final covered = _covered(
-      level.isKnow ? SkillState.know : SkillState.leave,
-      found,
-    );
-    final name = scriptPillName(l10n, script, view.nameIn(l10n));
-    // The glyph is drawn again once the script's font is loaded.
-    return ListenableBuilder(
-      listenable: Listenable.merge(<Listenable?>[scriptFontsOf(context)]),
-      builder: (context, _) {
-        final face = scriptGlyphFace(
-          context,
-          script,
-          l10n.scriptNameOr(script, view.nameIn(l10n)),
-        );
-        return SkillBadge(
-          kind: SkillKind.read,
-          mark: scriptMarkOf(level, covered: covered),
-          name: name,
-          combined: true,
-          richIcons: true,
-          glyph: face.text,
-          glyphFamily: face.family,
-        );
-      },
-    );
-  }
-}
-
-class _Meta extends StatelessWidget {
-  const _Meta({required this.icon, required this.text});
-
-  final IconData icon;
-  final String text;
-
-  @override
-  Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final color = theme.colorScheme.onSurfaceVariant;
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      children: <Widget>[
-        Icon(icon, size: 20, color: color),
-        const SizedBox(width: 4),
-        Text(text, style: theme.textTheme.bodyMedium!.copyWith(color: color)),
-      ],
     );
   }
 }

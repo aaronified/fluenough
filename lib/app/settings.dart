@@ -136,6 +136,10 @@ class SettingsNotifier extends ChangeNotifier {
   // Today's last numbers (#875). Its own notifier: saved quietly, so that no
   // screen rebuilds and nothing is recomputed because a cache was written.
   final ValueNotifier<String?> _todaySummary = ValueNotifier<String?>(null);
+  // Unfinished setup (ADR-0064): its own notifier for the same reason, and
+  // because only the home reads it.
+  final ValueNotifier<String?> _setupDraft = ValueNotifier<String?>(null);
+  Locale? _heldLocale;
   List<String> _spokenLanguages;
   List<String> _learningLanguages;
   String? _languageChoice;
@@ -1725,6 +1729,12 @@ class SettingsNotifier extends ChangeNotifier {
   set appLocale(Locale? value) =>
       _set(_appLocale, value, (v) => _appLocale = v);
 
+  /// The interface language setup shows its screens in while it has not
+  /// saved: what its first step chose. Never stored; the draft holds it.
+  Locale? get heldLocale => _heldLocale;
+  set heldLocale(Locale? value) =>
+      _set(_heldLocale, value, (v) => _heldLocale = v);
+
   ThemeSeed get seed => _seed;
   set seed(ThemeSeed value) => _set(_seed, value, (v) => _seed = v);
 
@@ -1823,6 +1833,19 @@ class SettingsNotifier extends ChangeNotifier {
 
   /// The stored name of [todaySummary].
   static const String todaySummaryKey = 'today_summary';
+
+  /// Setup not yet finished, as JSON ([SetupDraft]), or null. Like
+  /// [todaySummary], it notifies [setupDraftChanges] only, and [toStored] and
+  /// a backup leave it out: the store keeps it in its own row.
+  String? get setupDraft => _setupDraft.value;
+  set setupDraft(String? value) => _setupDraft.value = value;
+
+  /// Told when [setupDraft] changes, for the store to save it and the home
+  /// to follow it.
+  Listenable get setupDraftChanges => _setupDraft;
+
+  /// The stored name of [setupDraft].
+  static const String setupDraftKey = 'setup_draft';
 
   /// Every setting as text, by its stored name. The names are permanent:
   /// renaming one resets it for everyone.
@@ -2114,6 +2137,9 @@ class SettingsNotifier extends ChangeNotifier {
     }
     if (pick(todaySummaryKey, (t) => t.isEmpty ? null : t) case final v?) {
       _todaySummary.value = v;
+    }
+    if (pick(setupDraftKey, (t) => t.isEmpty ? null : t) case final v?) {
+      _setupDraft.value = v;
     }
     if (pick('facts_shown', _parseShown) case final v?) {
       _factsShown = Map<String, DateTime>.unmodifiable(v);

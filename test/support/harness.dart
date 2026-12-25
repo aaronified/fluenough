@@ -17,7 +17,6 @@ import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/languages/language_skills.dart';
 import 'package:fluenough/features/languages/language_skills_sheet.dart';
 import 'package:fluenough/features/languages/language_views.dart';
-import 'package:fluenough/features/languages/skill_widgets.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/theme.dart';
 
@@ -215,69 +214,6 @@ Future<AppState> withDeckTaught(
     );
   }
   return build(progress);
-}
-
-/// Adds [name] (language [code]) on the first launch's list of languages as
-/// one the learner already knows: Add a language, the search, the row, then
-/// the skills sheet, whose pills start at Learn, tapped on to Hear and Speak
-/// and, where it [reads], to Read for its first script ([reads] false takes
-/// every script to Leave).
-Future<void> knowLanguage(
-  WidgetTester tester,
-  String code,
-  String name, {
-  bool reads = true,
-}) async {
-  final add = find.byKey(const ValueKey<String>('onboarding-add-language'));
-  await scrollListTo(tester, add);
-  await tester.ensureVisible(add);
-  await tester.pumpAndSettle();
-  await tester.tap(add);
-  await tester.pumpAndSettle();
-  await tester.enterText(
-    find.byKey(const ValueKey<String>('languages-add-search')),
-    name,
-  );
-  await tester.pumpAndSettle();
-  await tester.tap(find.byKey(ValueKey<String>('add-$code')));
-  await tester.pumpAndSettle();
-  Future<void> tapTo(Finder pill, Set<SkillMark> marks) async {
-    for (var i = 0; i < 4; i++) {
-      if (marks.contains(tester.widget<SkillBadge>(pill).mark)) return;
-      await tester.ensureVisible(pill);
-      await tester.pumpAndSettle();
-      await tester.tap(pill);
-      await tester.pumpAndSettle();
-    }
-  }
-
-  await tapTo(
-    find.byKey(const ValueKey<String>('skill-spoken')),
-    const <SkillMark>{SkillMark.knowBoth},
-  );
-  final scripts = find
-      .byWidgetPredicate(
-        (w) => w is SkillBadge && w.key.toString().contains("'skill-script:"),
-      )
-      .evaluate()
-      .map((e) => find.byKey(e.widget.key!))
-      .toList();
-  for (final (i, script) in scripts.indexed) {
-    await tapTo(
-      script,
-      reads && i == 0
-          ? const <SkillMark>{SkillMark.know, SkillMark.knowBoth}
-          : const <SkillMark>{SkillMark.leave},
-    );
-  }
-  await tester.tap(
-    find.widgetWithText(
-      FilledButton,
-      AppLocalizations.of(tester.element(find.byType(Scaffold).first))!
-          .languagesAddLanguage(name),
-    ),
-  );
-  await tester.pumpAndSettle();
 }
 
 /// Scrolls the first scrollable down until [finder] is built, if it ever
