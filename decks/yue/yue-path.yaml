@@ -419,7 +419,8 @@ units:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Cantonese on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Cantonese on the theme opinions" } }
-  - planned: { id: "yue-travel", theme: "travel", words: 62 }
+  - decks: ["yue-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Cantonese on the theme travel" } }
     reading_passages:
