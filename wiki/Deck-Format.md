@@ -201,7 +201,7 @@ is split into a core and its layers as the plan is written. A single-file
 deck stays valid in every form it has, and may use every new card field.
 [Rules decks](#rules-decks) exist only as a core and layers; reading decks
 stay single-file (owner, 2026-10-14: "Keep reading decks single-file"),
-since their questions are already keyed by language; a
+[one file for each native language](#one-file-for-each-native-language); a
 deck a learner adds in the app is single-file. A language's
 [script guide](#script-guides) and [sounds file](#sounds-files) are split
 the same way, into a core that keeps their letters and a layer per native
@@ -254,7 +254,9 @@ a core and layers; the app's parser refuses the same words.
 - **One namespace of card ids per language.** A card is written once in the
   language, in a core, a layer or a single-file deck, and `--next-id` sees
   all three. A core's card and a single-file deck's card with one id is
-  refused, and so is a ref, a `pair`, a pair note or a base naming a card no
+  refused (the one exception is a reading question, written in the reading
+  deck's [file for each native language](#one-file-for-each-native-language)),
+  and so is a ref, a `pair`, a pair note or a base naming a card no
   deck writes.
 - **A core's `icon`** is held to the other decks' of the language, as a
   single-file deck's is. A layer has no language block and no icon.
@@ -2506,15 +2508,42 @@ passages:
 ```
 
 A reading deck has the usual header, with `passages` in place of `cards`,
-and no `theme` of its own: each passage names the theme it follows. It is
-one file, never a core and layers (owner, 2026-10-14: "Keep reading decks
-single-file"), with its text in every native language it is taught from.
+and no `theme` of its own: each passage names the theme it follows. Each
+file is a single file, never a core and layers (owner, 2026-10-14: "Keep
+reading decks single-file").
+
+### One file for each native language
+
+Every course taught from a language has the same reading decks as the course
+taught from English (owner, 2026-12-25: "All english decks should be handled
+by every language of instruction"). Each native language has its own file,
+and the files share their passage and question ids:
+`te-en-reading-adverbs`, `te-hi-reading-adverbs` and `te-bn-reading-adverbs`
+are one deck, listed on the path once as `te-reading-adverbs`. A learner's
+history of a question is kept under its one id.
+
+**Identical in every file:** the `language` block, `genre` and `level`, the
+passages and their order, and in each passage everything but its `title`:
+`theme`, `source`, `level`, `creator`, the sentences, each glossary word with
+its `modern`, `reading` and `ipa`, the question ids, answers and number of
+options, and every `en` text (prompts, options, glossary meanings and notes).
+A glossary entry has a note in every file or in none.
+
+**Each file's own:** the header's `id`, `name`, `description`, `native`,
+`tags`, `license`, `source` and review marks, each passage's `title`, and the
+text in the native language.
+
+A text keyed by language has `en`, and in a file whose `native` is not
+English it also has that language: the `te-hi` file writes
+`{ en: "...", hi: "..." }`. The validator compares each file with the English
+one (else the first by native code), also when one file is validated alone,
+and names both files, the passage and the field that differ.
 
 ### Passage fields
 
 | Field | Required | Notes |
 |---|---|---|
-| `id` | yes | The language and a name, `bn-going-home`: unique in the deck among its passages and questions. Permanent. |
+| `id` | yes | The language and a name, `bn-going-home`: unique in the deck among its passages and questions, and the same in every native language's file. Permanent. |
 | `title` | yes | The passage's name, in the language the deck is taught from, as the deck's `name` is. |
 | `sentences` | yes | A non-empty list of sentences, below. |
 | `questions` | yes | 2 to 4 questions, below. |
@@ -2541,8 +2570,8 @@ which are kept.
 
 | Field | Required | Notes |
 |---|---|---|
-| `id` | yes | A card id of the language, `bn-0901` ([ADR-0018](ADR-0018-Card-Ids-Name-The-Language)): a question is a card. **Never reuse or renumber**: it keys the question's review history. |
-| `prompt` | yes | The question, or for true or false the statement, keyed by language code as a [fact's](#fact-fields) `text` is: `{ en: ..., bn: ..., hi: ... }`. `en` is required. |
+| `id` | yes | A card id of the language, `bn-0901` ([ADR-0018](ADR-0018-Card-Ids-Name-The-Language)): a question is a card, with the same id in every native language's file. **Never reuse or renumber**: it keys the question's review history. |
+| `prompt` | yes | The question, or for true or false the statement, keyed by language code as a [fact's](#fact-fields) `text` is: `{ en: ..., hi: ... }`. `en` is required, and so is the file's native language. |
 | `options` | no | 2 to 4 choices, each keyed by language like `prompt` and in exactly its languages. Leave it out for a true-or-false question. |
 | `answer` | yes | The number of the right option, counting from 1. For a true-or-false question, `true` or `false`, unquoted. |
 
@@ -2563,8 +2592,8 @@ passage's text shows.
 | `modern` | yes | Today's standard colloquial form. |
 | `reading` | yes, in a script that needs one | `modern` in the Latin alphabet, as in a sentence's `reading`. |
 | `ipa` | no | `modern` in the IPA. |
-| `meaning` | yes | What it means, keyed by language, `en` required. |
-| `note` | no | More about it, keyed by language, `en` required: "older colloquial; the apostrophe marks a dropped ই". |
+| `meaning` | yes | What it means, keyed by language, with `en` and the file's native language. |
+| `note` | no | More about it, keyed by language, with `en` and the file's native language: "older colloquial; the apostrophe marks a dropped ই". |
 
 ### Rules
 
@@ -2577,9 +2606,14 @@ passage's text shows.
   together, the validator lists each passage's words that no vocab or
   grammar deck of the course contains, its glossary's aside. This is a
   warning, not an error: a passage has inflected forms and names.
+- **A file for each native language**, the same but for its titles and its
+  text in the native language ([above](#one-file-for-each-native-language)).
+  A question id written anywhere else, in another reading deck or a vocab
+  deck, is refused.
 - **The validator checks the rest:** ids unique and well formed, 2 to 4
   questions and options, an answer that is an option or true or false,
-  `en` in every text keyed by language, a reading on every sentence in a
+  `en` and the file's native language in every text keyed by language, a
+  reading on every sentence in a
   script that needs one, and every glossary word in its passage.
 
 ---
