@@ -19,9 +19,7 @@ import 'features/downloads/deck_update_prompt.dart';
 import 'features/fonts/font_check_prompt.dart';
 import 'features/whats_new/whats_new_prompt.dart';
 import 'features/downloads/download_page.dart';
-import 'features/onboarding/languages_step.dart' show languagesStep;
 import 'features/onboarding/onboarding_flow.dart';
-import 'features/placement/language_picker_page.dart';
 import 'features/placement/onboarding_placement.dart';
 import 'features/settings/settings_page.dart';
 import 'features/splash/splash_gate.dart';
@@ -146,10 +144,6 @@ class _FluenoughAppState extends State<FluenoughApp>
 
   VoidCallback? _removeCatalogListener;
 
-  /// Back was pressed on "What do you want to learn?": the languages known
-  /// are asked again, with what was answered (#2431).
-  bool _askLanguagesAgain = false;
-
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
@@ -248,7 +242,8 @@ class _FluenoughAppState extends State<FluenoughApp>
           ],
           // Null follows the phone, resolved against supportedLocales; so
           // does a stored language this build does not ship.
-          locale: shippedLocale(settings.appLocale),
+          // Setup shows its own choice before it saves it.
+          locale: shippedLocale(settings.heldLocale ?? settings.appLocale),
           supportedLocales: AppLocalizations.supportedLocales,
           theme: hapticTheme(
             AppTheme.light(
@@ -269,26 +264,18 @@ class _FluenoughAppState extends State<FluenoughApp>
           onGenerateRoute: AppRoutes.onGenerateRoute,
           navigatorObservers: _observers,
           builder: _builder,
-          // The first launch: welcome, tour and the languages the learner
-          // speaks (#118, #53), then which they want to learn, their first
-          // decks downloaded (#210), and placement (#117). Each answer saved
-          // rebuilds this on settings. An install from before #117 is asked
-          // the second once.
-          home: settings.spokenLanguages.isEmpty
-              ? const OnboardingFlow()
-              : !settings.learningChosen
-              ? _askLanguagesAgain
-                    ? OnboardingFlow(
-                        startAt: languagesStep.id,
-                        resumes: true,
-                        onSaved: () =>
-                            setState(() => _askLanguagesAgain = false),
-                      )
-                    : LanguagePickerPage(
-                        firstRun: true,
-                        onBack: () => setState(() => _askLanguagesAgain = true),
-                      )
-              : const _Home(),
+          // Setup until it is finished (wiki/Plan-Language-Selection.md):
+          // the answers are a draft until Start writes them, then the first
+          // lessons download, and placement (#117) follows in _Home. A
+          // closed app comes back to the draft. An install with its lessons
+          // chosen never sees it.
+          home: ListenableBuilder(
+            listenable: settings.setupDraftChanges,
+            builder: (context, _) =>
+                !settings.learningChosen || settings.setupDraft != null
+                ? const OnboardingFlow()
+                : const _Home(),
+          ),
         ),
       ),
     );

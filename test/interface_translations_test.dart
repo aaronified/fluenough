@@ -5,12 +5,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+import 'package:fluenough/app.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/home_widget_words.dart';
 import 'package:fluenough/app/interface_locale.dart';
 import 'package:fluenough/app/reminder_words.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/achievements/achievement.dart';
+import 'package:fluenough/core/languages/setup_draft.dart';
 import 'package:fluenough/features/achievements/achievement_texts.dart';
 import 'package:fluenough/features/languages/language_pick_list.dart';
 import 'package:fluenough/features/languages/language_views.dart';
@@ -153,16 +155,36 @@ void main() {
     tester,
   ) async {
     usePhone(tester);
-    final settings = SettingsNotifier(
-      spokenLanguages: const <String>['en'],
-      appLocale: const Locale('hi'),
-    );
-    await pumpApp(tester, state: AppState.test(settings: settings));
-    await settleAssets(tester);
+    final settings =
+        SettingsNotifier(
+            spokenLanguages: const <String>['en'],
+            appLocale: const Locale('hi'),
+          )
+          ..setupDraft =
+              (SetupDraft()
+                    ..step = SetupSteps.learn
+                    ..app = 'hi'
+                    ..settledApp = 'hi'
+                    ..answer = SetupAnswer.yes
+                    ..explain = 'hi')
+                  .toJson();
+    final state = AppState.test(settings: settings);
+    addTearDown(state.dispose);
+    await tester.pumpWidget(withLanguageList(FluenoughApp(state: state)));
+    await tester.pumpAndSettle();
     final hindi = lookupAppLocalizations(const Locale('hi'));
-    await searchPicker(tester, hindi.languageNameOf('te', 'Telugu'));
-    expect(languageCard('te'), findsWidgets);
-    expect(languageCard('ta'), findsNothing);
+    await tester.enterText(
+      find.byKey(const ValueKey<String>('languages-add-search')),
+      hindi.languageNameOf('te', 'Telugu'),
+    );
+    await tester.pumpAndSettle();
+    Finder row(String code) => find.byWidgetPredicate(
+      (w) =>
+          w.key == ValueKey<String>('add-$code') ||
+          w.key == ValueKey<String>('soon-$code'),
+    );
+    expect(row('te'), findsOneWidget);
+    expect(row('ta'), findsNothing);
   });
 
   testWidgets('a chosen language this build does not have follows the phone', (

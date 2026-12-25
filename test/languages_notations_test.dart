@@ -12,8 +12,8 @@ import 'package:fluenough/core/languages/language_skills.dart';
 import 'package:fluenough/features/languages/language_views.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
 import 'package:fluenough/features/languages/skill_widgets.dart';
-import 'package:fluenough/features/onboarding/languages_step.dart';
-import 'package:fluenough/features/onboarding/onboarding_step.dart';
+import 'package:fluenough/features/onboarding/onboarding_flow.dart';
+import 'package:fluenough/core/languages/setup_draft.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -71,48 +71,6 @@ Future<void> openPills(WidgetTester tester, AppState state, String code) =>
 Finder row(String code) => find.byKey(ValueKey<String>('language-$code'));
 
 Finder known(String code) => find.byKey(ValueKey<String>('known-$code'));
-
-/// The rows of [codes] with their skill chips, as the setup lists them.
-Future<void> pumpRows(
-  WidgetTester tester,
-  AppState state,
-  List<String> codes, {
-  ThemeMode mode = ThemeMode.light,
-}) {
-  usePhone(tester, textScale: 1.4);
-  return pumpScreen(
-    tester,
-    Scaffold(
-      body: Builder(
-        builder: (context) {
-          final views = languageViews(state, pickerSpokenList);
-          return ListView(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            children: <Widget>[
-              for (final code in codes)
-                for (final view in views.where((v) => v.code == code))
-                  LanguageRow(
-                    key: ValueKey<String>('language-$code'),
-                    view: view,
-                    skills: state.skillsOf(view.language),
-                    onTap: () {},
-                  ),
-            ],
-          );
-        },
-      ),
-    ),
-    state: state,
-    themeMode: mode,
-  );
-}
-
-/// The chips of [code]'s row, in order.
-List<SkillBadge> chipsOf(WidgetTester tester, String code) => tester
-    .widgetList<SkillBadge>(
-      find.descendant(of: row(code), matching: find.byType(SkillBadge)),
-    )
-    .toList();
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -193,38 +151,6 @@ void main() {
   });
 
   for (final mode in <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {
-    testWidgets('learned in the older lists, both have only the pills that '
-        'mean something, at 1.4x in ${mode.name}', (tester) async {
-      final state = learnsNotations();
-      await pumpRows(tester, state, <String>['ipa', 'qbe'], mode: mode);
-      final text = l10n(tester);
-      expect(row('ipa'), findsOneWidget);
-      expect(row('qbe'), findsOneWidget);
-
-      // The IPA: Spoken (hear, speak) and its script, which is read only.
-      final ipa = chipsOf(tester, 'ipa');
-      expect(ipa.map((c) => c.kind), <SkillKind>[
-        SkillKind.hear,
-        SkillKind.read,
-      ]);
-      expect(ipa.map((c) => c.mark), everyElement(SkillMark.learn));
-
-      // Braille: the script alone, no Speak or Hear.
-      final braille = chipsOf(tester, 'qbe');
-      expect(braille.map((c) => c.kind), <SkillKind>[SkillKind.read]);
-      expect(braille.single.mark, SkillMark.learn);
-
-      // No dialect line under the IPA's name.
-      expect(
-        find.descendant(
-          of: row('ipa'),
-          matching: find.text(dialectOf(text, language('ipa'))),
-        ),
-        findsNothing,
-      );
-      expect(tester.takeException(), isNull);
-    });
-
     testWidgets('learned in the older lists, both have a card under Learning '
         'naming only the skills that mean something, at 1.4x in ${mode.name}', (
       tester,
@@ -267,17 +193,6 @@ void main() {
         learningChosen: true,
       )..scriptsRead = <String, bool>{'en': true, 'qbe': true},
     );
-    await pumpRows(tester, state, <String>['ipa', 'qbe']);
-    expect(chipsOf(tester, 'ipa').map((c) => c.kind), <SkillKind>[
-      SkillKind.hear,
-      SkillKind.read,
-    ]);
-    expect(chipsOf(tester, 'ipa').first.mark, SkillMark.knowBoth);
-    expect(chipsOf(tester, 'qbe').map((c) => c.kind), <SkillKind>[
-      SkillKind.read,
-    ]);
-    expect(chipsOf(tester, 'qbe').single.mark, isNot(SkillMark.leave));
-
     await pumpLanguages(tester, state: state);
     final text = l10n(tester);
     expect(find.text(text.knownTitleCount(3)), findsOneWidget);
@@ -518,35 +433,48 @@ void main() {
     });
   });
 
-  group('the first launch shares the list', () {
-    testWidgets('the IPA and braille are offered, and a pick goes straight '
-        'to the skills sheet', (tester) async {
+  group('setup shares the list', () {
+    Future<void> pumpSetup(
+      WidgetTester tester,
+      String step, {
+      List<String> learn = const <String>[],
+    }) async {
       usePhone(tester, textScale: 1.4);
       await pumpScreen(
         tester,
-        OnboardingAddLanguagePage(
-          answers: OnboardingAnswers(),
-          all: pickerSpokenList,
+        OnboardingFlow(
+          startAt: step,
+          choices: pickerSpokenList,
+          draft: SetupDraft()
+            ..app = 'en'
+            ..settledApp = 'en'
+            ..known['en'] = <String, int>{
+              'speak': 2,
+              'hear': 2,
+              'read:latin': 2,
+            }
+            ..learn.addAll(learn),
         ),
       );
+    }
+
+    Future<void> search(WidgetTester tester, String text) async {
       await tester.enterText(
         find.byKey(const ValueKey<String>('languages-add-search')),
-        'braille',
+        text,
       );
       await tester.pumpAndSettle();
+    }
+
+    testWidgets('the IPA and braille are offered, and a pick is added to what '
+        'is learned', (tester) async {
+      await pumpSetup(tester, SetupSteps.learn);
+      await search(tester, 'braille');
       expect(find.byKey(const ValueKey<String>('add-qbe')), findsOneWidget);
-      await tester.enterText(
-        find.byKey(const ValueKey<String>('languages-add-search')),
-        'IPA',
-      );
-      await tester.pumpAndSettle();
+      await search(tester, 'IPA');
       await tapKey(tester, 'add-ipa');
       expect(
-        find.byKey(const ValueKey<String>('skill-script:ipa')),
-        findsOneWidget,
-      );
-      expect(
-        find.byKey(const ValueKey<String>('skill-spoken')),
+        find.byKey(const ValueKey<String>('setup-learning-ipa')),
         findsOneWidget,
       );
       expect(tester.takeException(), isNull);
@@ -554,19 +482,8 @@ void main() {
 
     testWidgets('a course explained in English says so by name, and English '
         'is not listed', (tester) async {
-      usePhone(tester, textScale: 1.4);
-      await pumpScreen(
-        tester,
-        OnboardingAddLanguagePage(
-          answers: OnboardingAnswers(),
-          all: pickerSpokenList,
-        ),
-      );
-      await tester.enterText(
-        find.byKey(const ValueKey<String>('languages-add-search')),
-        'Spanish',
-      );
-      await tester.pumpAndSettle();
+      await pumpSetup(tester, SetupSteps.learn);
+      await search(tester, 'Spanish');
       expect(
         find.descendant(
           of: find.byKey(const ValueKey<String>('add-es')),
@@ -574,59 +491,21 @@ void main() {
         ),
         findsOneWidget,
       );
-      await tester.enterText(
-        find.byKey(const ValueKey<String>('languages-add-search')),
-        'English',
-      );
-      await tester.pumpAndSettle();
+      await search(tester, 'English');
       expect(find.byKey(const ValueKey<String>('add-en')), findsNothing);
       expect(find.byKey(const ValueKey<String>('soon-en')), findsNothing);
       expect(tester.takeException(), isNull);
     });
 
-    testWidgets('the list of what was set shows them in Learning', (
+    testWidgets('the summary has a card for each notation picked', (
       tester,
     ) async {
-      final answers = OnboardingAnswers(
-        chosen: <String, ChosenLanguage>{
-          'ipa': ChosenLanguage(
-            language('ipa'),
-            LanguageSkills().withSpokenLevel(SpokenLevel.learn),
-          ),
-          'qbe': ChosenLanguage(
-            language('qbe'),
-            LanguageSkills().withScriptLevel('braille', ScriptLevel.learn),
-          ),
-        },
-      );
-      usePhone(tester, textScale: 1.4);
-      await pumpScreen(
-        tester,
-        Scaffold(
-          body: OnboardingLanguages(
-            answers: answers,
-            choices: pickerSpokenList,
-          ),
-        ),
-      );
-      expect(row('ipa'), findsOneWidget);
-      expect(
-        find.text(l10n(tester).languagesSectionLearning(2)),
-        findsOneWidget,
-      );
-      // The list builds only the rows near the screen (#2434), and at large
-      // text the second is further down.
-      await tester.scrollUntilVisible(
-        row('qbe'),
-        200,
-        scrollable: find
-            .descendant(
-              of: find.byType(OnboardingLanguages),
-              matching: find.byType(Scrollable),
-            )
-            .first,
-      );
-      expect(row('qbe'), findsOneWidget);
+      await pumpSetup(tester, SetupSteps.check, learn: <String>['ipa', 'qbe']);
+      for (final code in <String>['ipa', 'qbe']) {
+        final card = find.byKey(ValueKey<String>('setup-course-$code'));
+        await scrollListTo(tester, card);
+        expect(card, findsOneWidget);
+      }
       expect(tester.takeException(), isNull);
     });
   });

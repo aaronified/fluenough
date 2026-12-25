@@ -1,4 +1,4 @@
-// Add a language (the approved mockup `docs/mockups/language-selection.html`):
+// Add a language (the approved mockup `language-selection.html`, in git history):
 // the finder's search, its filter chips and sheet, what "A language I read"
 // hides, its rows and their verification flag; the list file; the
 // verification row of the details dialog and the Languages page. What a

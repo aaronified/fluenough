@@ -2,14 +2,10 @@
 // the tests and their names are unchanged. This file holds: without the alphabet, the scripts learned, scripts in a drill, changing scripts, the scripts line, a script read in another language, the script test, the script test offered, a guide per script, the IPA course, choosing the IPA, the braille course.
 
 import 'dart:io';
-import 'dart:math';
 
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
-import 'package:fluenough/app/language_offer.dart';
-import 'package:fluenough/app/placement_recheck.dart';
 import 'package:fluenough/app/profile.dart';
-import 'package:fluenough/app/script_test.dart';
 import 'package:fluenough/app/session.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/skill.dart';
@@ -20,11 +16,9 @@ import 'package:fluenough/core/scheduling/session_queue.dart';
 import 'package:fluenough/features/drill/drill_page.dart';
 import 'package:fluenough/features/drill/drill_preset.dart';
 import 'package:fluenough/features/drill/drill_session.dart';
-import 'package:fluenough/features/placement/language_picker_page.dart';
-import 'package:fluenough/features/placement/script_test_page.dart';
+import 'package:fluenough/features/languages/languages_page.dart';
 import 'package:fluenough/ui/script_name.dart';
 import 'package:fluenough/ui/widgets/reading_first.dart';
-import 'package:fluenough/ui/widgets/target_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_test/flutter_test.dart';
@@ -73,87 +67,6 @@ Future<AppState> hindustani(Set<String>? scripts) async {
 const String persoArabicScriptsDrill = 'کتاب';
 const Set<String> both = <String>{'devanagari', 'perso_arabic'};
 
-// From script_switch_test.dart.
-/// The scripts of a language learned, in its sheet in Languages I'm learning
-/// (#555, #626): named for the script, the one learned with its progress,
-/// the others with "Add this script".
-
-AppState learningScriptSwitch({Set<String> noAlphabet = const <String>{}}) =>
-    AppState.test(
-      settings: SettingsNotifier(
-        spokenLanguages: const <String>['en'],
-        learningLanguages: const <String>['hi', 'bn', 'es'],
-        learningChosen: true,
-        noAlphabet: noAlphabet,
-      ),
-    );
-
-/// A learner who speaks English and Bengali, reading both, learning
-/// [learning] (none chosen yet when empty).
-AppState bengaliReader({
-  List<String> learning = const <String>[],
-  bool reads = true,
-}) => AppState.test(
-  settings: SettingsNotifier(
-    spokenLanguages: const <String>['en', 'bn'],
-    learningLanguages: learning,
-    learningChosen: learning.isNotEmpty,
-  )..scriptsRead = <String, bool>{'en': true, 'bn': reads},
-);
-
-Finder offerOf(String code) =>
-    find.byKey(ValueKey<String>('script-test-$code'));
-
-/// Answers every question of the script test on screen: rightly, but for
-/// [wrong], which are answered "I don't know".
-Future<void> takeTest(
-  WidgetTester tester,
-  AppState state, {
-  Set<String> wrong = const <String>{},
-}) async {
-  final l10n = l10nOf(tester);
-  final meanings = <String, String>{
-    for (final entry in state.scriptLessons('as'))
-      for (final card in entry.cards) card.target: card.native,
-  };
-  while (find.text(l10n.scriptTestQuestion).evaluate().isNotEmpty) {
-    final target = tester
-        .widget<TargetText>(
-          find.descendant(
-            of: find.byType(ScriptTestPage),
-            matching: find.byType(TargetText),
-          ),
-        )
-        .text;
-    final choice = wrong.contains(target)
-        ? find.text(l10n.placementDontKnow)
-        : find.widgetWithText(OutlinedButton, meanings[target]!);
-    await tester.ensureVisible(choice);
-    await tester.pumpAndSettle();
-    await tester.tap(choice);
-    await tester.pumpAndSettle();
-  }
-}
-
-/// Taps [finder] in the open sheet, scrolling it into view first.
-Future<void> tapIn(WidgetTester tester, Finder finder) async {
-  await tester.ensureVisible(finder);
-  await tester.pumpAndSettle();
-  await tester.tap(finder);
-  await tester.pumpAndSettle();
-}
-
-/// Learns [code] in its sheet as far as its scripts screen, with its own
-/// script ticked: where the offer of the test is.
-Future<void> toScripts(WidgetTester tester, String code, String script) async {
-  await openSheet(tester, code);
-  await tapSheet(tester, 'sheet-learn');
-  final box = find.byKey(ValueKey<String>('sheet-script-$script'));
-  if (!tester.widget<CheckboxListTile>(box).value!) {
-    await tapIn(tester, box);
-  }
-}
-
 // From script_per_script_test.dart.
 /// A language written in two scripts has a script guide for each (ADR-0016):
 /// a deck's Tips, and the drill, show the guide of the deck's own script, and
@@ -200,7 +113,8 @@ Future<void> tapTextScriptPerScript(WidgetTester tester, String text) async {
 }
 
 // From ipa_entries_test.dart.
-Future<AppState> pumpPickerIpaEntries(
+/// Languages over the small IPA course, for a learner of [learning].
+Future<AppState> pumpLanguagesIpaEntries(
   WidgetTester tester,
   List<String> learning,
 ) async {
@@ -208,12 +122,20 @@ Future<AppState> pumpPickerIpaEntries(
   tester.view.physicalSize = const Size(390 * 3, 3000 * 3);
   final state = ipaApp(learning);
   addTearDown(state.dispose);
-  await pumpScreen(tester, const LanguagePickerPage(), state: state);
+  await pumpScreen(
+    tester,
+    LanguagesPage(spokenList: pickerSpokenList),
+    state: state,
+  );
   return state;
 }
 
-Future<void> proceed(WidgetTester tester) async {
-  await tester.tap(find.text('Continue'));
+Future<void> tapKeyIpaEntries(WidgetTester tester, String key) async {
+  final finder = find.byKey(ValueKey<String>(key));
+  await scrollListTo(tester, finder);
+  await tester.ensureVisible(finder);
+  await tester.pumpAndSettle();
+  await tester.tap(finder);
   await tester.pumpAndSettle();
 }
 
@@ -331,81 +253,6 @@ void main() {
     );
   });
 
-  group('changing scripts', () {
-    testWidgets('adding Perso-Arabic and stopping Devanagari saves the '
-        'Perso-Arabic choice, not a yes or no about Devanagari', (
-      tester,
-    ) async {
-      usePhone(tester);
-      tester.view.physicalSize = const Size(390 * 3, 6000 * 3);
-      final state = await pumpScreen(
-        tester,
-        LanguagePickerPage(spokenList: pickerSpokenList),
-        state: learningScriptSwitch(),
-      );
-      final l10n = l10nOf(tester);
-      expect(state.settings.hasScriptsChosen('hi'), isFalse);
-
-      await openSheet(tester, 'hi');
-      await tester.tap(
-        find.byKey(const ValueKey<String>('sheet-change-scripts')),
-      );
-      await tester.pumpAndSettle();
-      await tester.tap(
-        find.byKey(const ValueKey<String>('sheet-script-perso_arabic')),
-      );
-      await tester.pumpAndSettle();
-      await tester.tap(
-        find.byKey(const ValueKey<String>('sheet-script-devanagari')),
-      );
-      await tester.pumpAndSettle();
-      await finishSheet(tester);
-      await tester.tap(find.text(l10n.commonContinue));
-      await tester.pumpAndSettle();
-      expect(
-        state.settings.scriptsLearned('hi', primary: 'devanagari'),
-        <String>{'perso_arabic'},
-      );
-      expect(state.settings.learnsAlphabet('hi'), isTrue);
-      expect(state.settings.learnsAlphabet('bn'), isTrue);
-    });
-  });
-
-  group('the scripts line', () {
-    testWidgets('names the scripts learnt with how many of the language\'s '
-        'scripts that is', (tester) async {
-      usePhone(tester);
-      tester.view.physicalSize = const Size(390 * 3, 6000 * 3);
-      await pumpScreen(
-        tester,
-        LanguagePickerPage(spokenList: pickerSpokenList),
-        state: learningScriptSwitch(),
-      );
-      final l10n = l10nOf(tester);
-      await openSheet(tester, 'hi');
-      expect(
-        find.text(l10n.pickerScriptsLearnt('Devanagari', 1, 2)),
-        findsOneWidget,
-      );
-      await tester.tap(
-        find.byKey(const ValueKey<String>('sheet-change-scripts')),
-      );
-      await tester.pumpAndSettle();
-      await tester.tap(
-        find.byKey(const ValueKey<String>('sheet-script-perso_arabic')),
-      );
-      await tester.pumpAndSettle();
-      await finishSheet(tester);
-      await tester.tap(find.text(l10n.commonContinue));
-      await tester.pumpAndSettle();
-      await openSheet(tester, 'hi');
-      expect(
-        find.text(l10n.pickerScriptsLearnt('Devanagari, Perso-Arabic', 2, 2)),
-        findsOneWidget,
-      );
-    });
-  });
-
   group('a script read in another language', () {
     final all = parseSpokenLanguages(
       File('assets/languages.yaml').readAsStringSync(),
@@ -425,136 +272,6 @@ void main() {
         expect(readers['latin'], <String>['en']);
       },
     );
-  });
-
-  group('the script test', () {
-    late AppState state;
-
-    setUpAll(() async {
-      state = AppState.test(
-        settings: SettingsNotifier(spokenLanguages: const <String>['en', 'bn']),
-      );
-      await state.load();
-    });
-
-    List<DeckEntry> lessons(String code) =>
-        state.scriptLessons(code, native: 'en');
-
-    test(
-      'an own letter wrong fails; passed, the script lessons are skipped',
-      () {
-        final test = ScriptTest(lessons('as'), random: Random(5));
-        while (!test.isFinished) {
-          final q = test.question!;
-          test.answer(q.card.target == 'ৱ' ? null : q.card.native);
-        }
-        expect(test.right, 7);
-        expect(test.passed, isFalse);
-
-        expect(state.scriptLessonsSkipped('as', native: 'en'), isFalse);
-        state.skipScriptLessons('as', true, native: 'en');
-        expect(state.scriptLessonsSkipped('as', native: 'en'), isTrue);
-        for (final entry in lessons('as')) {
-          expect(state.isPlaced(entry), isTrue);
-        }
-        expect(state.scriptLearned('as'), isTrue);
-        // No level check ran, so there is none to take back (#2417).
-        expect(state.holdsPlacement('as'), isFalse);
-        state.skipScriptLessons('as', false, native: 'en');
-        expect(state.scriptLessonsSkipped('as', native: 'en'), isFalse);
-        expect(state.settings.placedDecks, isEmpty);
-        // Neither touches whether the course is learned in its script.
-        expect(state.settings.learnsAlphabet('as'), isTrue);
-      },
-    );
-  });
-
-  group('the script test offered', () {
-    for (final scale in <double>[1.0, 1.4]) {
-      for (final mode in <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {
-        testWidgets(
-          'a Bengali reader choosing Assamese is offered the script test; '
-          'passed, its script lessons are skipped',
-          (tester) async {
-            usePhone(tester, textScale: scale);
-            await pumpScreen(
-              tester,
-              LanguagePickerPage(spokenList: spokenList),
-              state: bengaliReader(),
-              themeMode: mode,
-            );
-            final l10n = l10nOf(tester);
-            // Found by search: whether a language is in Popular, or in a
-            // family that is folded, changes with the courses written, and
-            // the list grows with every language a starter deck is added for.
-            await tester.enterText(find.byType(TextField), 'Assamese');
-            await tester.pumpAndSettle();
-            await toScripts(tester, 'as', 'bengali');
-            await tester.ensureVisible(offerOf('as'));
-            await tester.pumpAndSettle();
-            expect(
-              find.descendant(
-                of: offerOf('as'),
-                matching: find.text(
-                  l10n.scriptTestOffer('Eastern Nagari', 'Bengali', 'Assamese'),
-                ),
-              ),
-              findsOneWidget,
-            );
-            expect(
-              find.text(
-                l10n.scriptTestOwnLetters('Assamese', 'ৰ (rô), ৱ (wô)'),
-              ),
-              findsOneWidget,
-            );
-            await closeSheet(tester);
-            await tester.enterText(find.byType(TextField), 'Telugu');
-            await tester.pumpAndSettle();
-            await toScripts(tester, 'te', 'telugu');
-            expect(offerOf('te'), findsNothing);
-            expect(tester.takeException(), isNull);
-
-            {
-              usePhone(tester);
-              final state = bengaliReader(learning: const <String>['as']);
-              await pumpScreen(
-                tester,
-                LanguagePickerPage(spokenList: spokenList),
-                state: state,
-              );
-              final l10n = l10nOf(tester);
-              expect(state.scriptLessonsSkipped('as'), isFalse);
-
-              await openSheet(tester, 'as');
-              await tapIn(tester, find.text(l10n.scriptTestTake));
-              await takeTest(tester, state);
-              expect(
-                find.text(l10n.scriptTestPassed(8, 8, 'Assamese')),
-                findsOneWidget,
-              );
-              await tester.tap(find.text(l10n.scriptTestDone));
-              await tester.pumpAndSettle();
-              expect(state.scriptLessonsSkipped('as'), isTrue);
-              expect(state.settings.learnsAlphabet('as'), isTrue);
-              await tester.ensureVisible(
-                find.text(l10n.scriptTestSkippedNote('Assamese')),
-              );
-              expect(
-                find.text(l10n.scriptTestSkippedNote('Assamese')),
-                findsOneWidget,
-              );
-
-              await tapIn(tester, find.text(l10n.scriptTestRetake));
-              await takeTest(tester, state, wrong: const <String>{'ৱ'});
-              await tester.tap(find.text(l10n.scriptTestDone));
-              await tester.pumpAndSettle();
-              expect(state.scriptLessonsSkipped('as'), isFalse);
-              expect(find.text(l10n.scriptTestTake), findsOneWidget);
-            }
-          },
-        );
-      }
-    }
   });
 
   group('a guide per script', () {
@@ -625,10 +342,14 @@ void main() {
     testWidgets('choosing the IPA learns it, as the one whole course', (
       tester,
     ) async {
-      final state = await pumpPickerIpaEntries(tester, <String>['hi']);
-      await pickLanguage(tester, 'ipa');
-      expect(isPicked(tester, 'ipa'), isTrue);
-      await proceed(tester);
+      final state = await pumpLanguagesIpaEntries(tester, <String>['hi']);
+      await tapKeyIpaEntries(tester, 'languages-add');
+      await tester.enterText(
+        find.byKey(const ValueKey<String>('languages-add-search')),
+        'IPA',
+      );
+      await tester.pumpAndSettle();
+      await tapKeyIpaEntries(tester, 'add-ipa');
       expect(state.learningCodes, {'hi', 'ipa'});
     });
   });

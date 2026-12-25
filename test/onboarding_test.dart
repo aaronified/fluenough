@@ -2,33 +2,38 @@
 // tabs; the tour walks, skips, goes back as Android back does, and claims
 // only what ships; a double tap cannot skip a step; the sound check asks for
 // the microphone only on Record and saves speaking and listening as it
-// found them; the first launch explains what Know and Learn mean, then lists
-// the languages, finds one by its English or its own name or an alias, sets
-// one picked to learn at Learn, takes Know and Learn on the Languages page's
-// skills sheet, saves them as skills with the older lists in step, and reads saves from
-// before skills as skills.
+// found them; setup asks five questions, holds each until answered, writes
+// nothing until Start (or Save, gone through again), keeps the answers when
+// the app is closed or a download fails, finds a language by its English or
+// own name or an alias, and reads saves from before skills as skills.
 
 import 'dart:io';
 
 import 'package:fluenough/app.dart';
 import 'package:fluenough/app/app_state.dart';
+import 'package:fluenough/app/deck_catalog.dart';
+import 'package:fluenough/app/deck_downloads.dart';
+import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/features.dart';
 import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/profile.dart';
 import 'package:fluenough/app/settings.dart';
+import 'package:fluenough/app/setup.dart';
 import 'package:fluenough/app/shell_tab.dart';
 import 'package:fluenough/app/skill.dart';
 import 'package:fluenough/core/data/spoken_languages.dart';
+import 'package:fluenough/core/decks/deck_fetch.dart';
+import 'package:fluenough/core/languages/language_levels.dart';
 import 'package:fluenough/core/languages/language_skills.dart';
+import 'package:fluenough/core/languages/setup_draft.dart';
 import 'package:fluenough/core/sound/sound_check.dart';
 import 'package:fluenough/core/speech/speech_engine.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
-import 'package:fluenough/features/languages/skill_widgets.dart';
+import 'package:fluenough/features/onboarding/explain_step.dart';
 import 'package:fluenough/features/onboarding/onboarding_flow.dart';
 import 'package:fluenough/features/onboarding/onboarding_step.dart';
 import 'package:fluenough/features/onboarding/sound_check_step.dart';
 import 'package:fluenough/features/onboarding/tour_step.dart';
-import 'package:fluenough/features/placement/language_picker_page.dart';
 import 'package:fluenough/features/placement/onboarding_placement.dart';
 import 'package:fluenough/features/settings/settings_page.dart';
 import 'package:fluenough/features/stats/stats_page.dart';
@@ -37,13 +42,14 @@ import 'package:fluenough/features/today/today_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/widgets/fluenough_mark.dart';
 import 'package:fluenough/ui/widgets/language_bar.dart';
-import 'package:fluenough/ui/widgets/wave_progress.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 
+import 'support/deck_remote.dart';
 import 'support/harness.dart';
 import 'support/picker.dart';
+import 'support/setup_courses.dart';
 
 // From app_shell_test.dart.
 /// Whether [page] is the tab on screen, rather than kept alive offstage.
@@ -404,13 +410,20 @@ void main() {
       final state = AppState.test(settings: settings);
       addTearDown(state.dispose);
       addTearDown(settings.dispose);
-      await tester.pumpWidget(FluenoughApp(key: UniqueKey(), state: state));
+      await tester.pumpWidget(
+        withLanguageList(FluenoughApp(key: UniqueKey(), state: state)),
+      );
       await tester.pumpAndSettle();
       return settings;
     }
 
     String title(AppLocalizations l10n, int slide) =>
         tourSlides[slide].title(l10n);
+
+    Future<void> tapKey(WidgetTester tester, String key) async {
+      await tester.tap(find.byKey(ValueKey<String>(key)));
+      await tester.pumpAndSettle();
+    }
 
     test('the tour claims only what ships (ADR-0008)', () {
       expect(Feature.available, containsAll(tourClaims));
@@ -421,15 +434,18 @@ void main() {
       expect(tourStep.pages, tourSlides.length);
     });
 
-    testWidgets('Next walks the welcome, every slide and the question; a swipe turns '
-        'the slide, Skip skips, back returns where it left', (tester) async {
+    testWidgets('Next walks the app language, the welcome, every slide, the '
+        'sound check and the first question; a swipe turns the slide, Skip '
+        'skips, back returns where it left', (tester) async {
       final semantics = tester.ensureSemantics();
       final settings = await firstLaunch(tester);
       final l10n = l10nOf(tester);
 
+      expect(find.byType(BackButton), findsNothing);
+      await tapKey(tester, 'setup-app-en');
+      await tapKey(tester, 'setup-next');
       expect(find.text(l10n.appTitle), findsOneWidget);
       expect(find.byType(FluenoughMark), findsOneWidget, reason: 'the logo');
-      expect(find.byType(BackButton), findsNothing);
       await tester.tap(find.text(l10n.onboardingStart));
       await tester.pumpAndSettle();
 
@@ -455,41 +471,15 @@ void main() {
       expect(find.text(l10n.onboardingSoundTitle), findsOneWidget);
       await tester.tap(find.text(l10n.onboardingNext));
       await tester.pumpAndSettle();
-
-      // What Know and Learn mean comes first (owner, 2026-11-01), with what
-      // the answer is for and where it is kept, and where to change it.
-      expect(find.text(l10n.onboardingLanguagesTitle), findsOneWidget);
-      final privacy = find.text(
-        l10n.onboardingSpokenPrivacy(l10n.navSettings, l10n.languagesTitle),
-      );
-      await scrollToFind(tester, privacy);
-      expect(privacy, findsOneWidget);
-      await tester.tap(find.text(l10n.onboardingLanguagesAction));
-      await tester.pumpAndSettle();
-
-      expect(find.text(l10n.onboardingLanguagesListTitle), findsOneWidget);
-      expect(find.text(l10n.onboardingLanguagesListBody), findsOneWidget);
-      expect(find.byType(WaveProgress), findsNothing, reason: 'one question');
-      expect(find.text(l10n.onboardingSpokenNeedOne), findsOneWidget);
-      final go = find.widgetWithText(FilledButton, l10n.commonContinue);
-      expect(tester.widget<FilledButton>(go).onPressed, isNull);
-      await knowLanguage(tester, 'hi', 'Hindustani');
-      expect(find.text(l10n.onboardingSpokenNeedOne), findsNothing);
+      expect(find.byType(ExplainContent), findsOneWidget);
       expect(settings.spokenLanguages, isEmpty, reason: 'nothing saved yet');
-      expect(tester.widget<FilledButton>(go).onPressed, isNotNull);
-
-      await tester.tap(go);
-      await tester.pumpAndSettle();
-      // English is known by default (#926), so Continue adds it, last.
-      expect(settings.spokenLanguages, ['hi', 'en']);
-      // Then what to learn (#117), before the app.
-      expect(find.byType(LanguagePickerPage), findsOneWidget);
-      expect(find.byType(OnboardingFlow), findsNothing);
       semantics.dispose();
 
       {
         final settings = await firstLaunch(tester);
         final l10n = l10nOf(tester);
+        await tapKey(tester, 'setup-app-en');
+        await tapKey(tester, 'setup-next');
         await tester.tap(find.text(l10n.onboardingStart));
         await tester.pumpAndSettle();
 
@@ -511,79 +501,35 @@ void main() {
           await tester.pumpAndSettle();
           expect(find.text(expected), findsOneWidget);
         }
+        await tester.binding.handlePopRoute();
+        await tester.pumpAndSettle();
+        expect(
+          find.byKey(const ValueKey<String>('setup-app-en')),
+          findsOneWidget,
+        );
         final scope = tester.widget<PopScope<Object?>>(
           find.byWidgetPredicate((w) => w is PopScope && w.child is Scaffold),
         );
-        expect(scope.canPop, isTrue, reason: 'back on the welcome leaves');
+        expect(scope.canPop, isTrue, reason: 'back on the first step leaves');
         expect(settings.spokenLanguages, isEmpty);
       }
     });
 
-    testWidgets('on a small phone at large text, Add a language is in view on '
-        'arrival and the button before it holds its words (#2434)', (
-      tester,
-    ) async {
+    testWidgets('on a small phone at large text the button holds its words '
+        '(#2434)', (tester) async {
       usePhone(tester, textScale: 1.4);
       tester.view.physicalSize = const Size(320 * 3, 640 * 3);
-      await pumpScreen(
-        tester,
-        OnboardingFlow(startAt: 'languages-intro', choices: pickerSpokenList),
-      );
+      await pumpScreen(tester, OnboardingFlow(choices: pickerSpokenList));
       final l10n = l10nOf(tester);
-      final choose = find.widgetWithText(
-        FilledButton,
-        l10n.onboardingLanguagesAction,
+      final button = find.byKey(const ValueKey<String>('setup-next'));
+      final said = find.descendant(
+        of: button,
+        matching: find.text(l10n.setupAppLanguage),
       );
-      final label = tester.getRect(find.text(l10n.onboardingLanguagesAction));
-      final button = tester.getRect(choose);
-      expect(label.top - button.top, greaterThanOrEqualTo(8));
-      expect(button.bottom - label.bottom, greaterThanOrEqualTo(8));
-      await tester.tap(choose);
-      await tester.pumpAndSettle();
-      final add = find.byKey(const ValueKey<String>('onboarding-add-language'));
-      expect(add.hitTestable(), findsOneWidget);
-      await tester.tap(add);
-      await tester.pumpAndSettle();
-      expect(
-        find.byKey(const ValueKey<String>('languages-add-search')),
-        findsOneWidget,
-      );
-      expect(tester.takeException(), isNull);
-    });
-
-    testWidgets('Back on "What do you want to learn?" returns to the languages '
-        'known with their answers, also after the app is opened again '
-        '(#2431)', (tester) async {
-      usePhone(tester, textScale: 1.4);
-      final settings = SettingsNotifier(
-        spokenLanguages: const <String>['bn', 'en'],
-      )..scriptsRead = const <String, bool>{'bn': true, 'en': true};
-      final state = AppState.test(settings: settings);
-      addTearDown(state.dispose);
-      addTearDown(settings.dispose);
-      await tester.pumpWidget(withLanguageList(FluenoughApp(state: state)));
-      await tester.pumpAndSettle();
-      final l10n = l10nOf(tester);
-      final bengali = find.byKey(const ValueKey<String>('language-bn'));
-      final go = find.widgetWithText(FilledButton, l10n.commonContinue);
-
-      // The button on the page, then the phone's own Back.
-      for (final back in <Future<void> Function()>[
-        () => tester.tap(find.byType(BackButton)),
-        () async => tester.binding.handlePopRoute(),
-      ]) {
-        expect(find.byType(LanguagePickerPage), findsOneWidget);
-        await back();
-        await tester.pumpAndSettle();
-        expect(find.byType(LanguagePickerPage), findsNothing);
-        expect(find.text(l10n.onboardingLanguagesListTitle), findsOneWidget);
-        await scrollListTo(tester, bengali);
-        expect(bengali, findsOneWidget);
-        await tester.tap(go);
-        await tester.pumpAndSettle();
-        expect(settings.spokenLanguages, <String>['bn', 'en']);
-      }
-      expect(find.byType(LanguagePickerPage), findsOneWidget);
+      final label = tester.getRect(said);
+      final around = tester.getRect(button);
+      expect(label.top - around.top, greaterThanOrEqualTo(8));
+      expect(around.bottom - label.bottom, greaterThanOrEqualTo(8));
       expect(tester.takeException(), isNull);
     });
 
@@ -603,10 +549,16 @@ void main() {
 
         {
           usePhone(tester);
-          await pumpScreen(tester, const OnboardingFlow());
+          await pumpScreen(tester, OnboardingFlow(choices: pickerSpokenList));
           final l10n = l10nOf(tester);
+          await tapKey(tester, 'setup-app-en');
+          final next = find.byKey(const ValueKey<String>('setup-next'));
+          await tester.tap(next);
+          await tester.tap(next);
+          await tester.pumpAndSettle();
+          expect(find.text(l10n.onboardingStart), findsOneWidget);
           await tester.tap(find.text(l10n.onboardingStart));
-          await tester.tap(find.byType(FilledButton));
+          await tester.tap(next);
           await tester.pumpAndSettle();
           expect(find.text(title(l10n, 0)), findsOneWidget);
         }
@@ -645,9 +597,15 @@ void main() {
   group('the sound check', () {
     setUp(rootBundle.clear);
 
-    final choices = parseSpokenLanguages(
-      File(spokenLanguagesAsset).readAsStringSync(),
-    );
+    final choices = pickerSpokenList;
+
+    /// Answers as far as the sound check: the app in English, and lessons in
+    /// it.
+    SetupDraft answered() => SetupDraft()
+      ..app = 'en'
+      ..settledApp = 'en'
+      ..answer = SetupAnswer.yes
+      ..explain = 'en';
 
     /// A first launch at the sound check, on [sound] and a recogniser that
     /// hears Spanish (or none, with [recogniser] false).
@@ -668,7 +626,7 @@ void main() {
       );
       await pumpScreen(
         tester,
-        OnboardingFlow(startAt: 'sound', choices: choices),
+        OnboardingFlow(startAt: 'sound', choices: choices, draft: answered()),
         state: state,
       );
       return state;
@@ -699,13 +657,22 @@ void main() {
       find.bySemanticsLabel(l10nOf(tester).onboardingSoundRecord),
     );
 
-    /// Goes on to the languages question, picks Bengali and saves.
+    /// Goes on through the questions, picks Bengali to learn and starts.
     Future<void> finish(WidgetTester tester) async {
-      final l10n = l10nOf(tester);
-      await tap(tester, find.text(l10n.onboardingNext));
-      await tap(tester, find.text(l10n.onboardingLanguagesAction));
-      await knowLanguage(tester, 'bn', 'Bengali');
-      await tap(tester, find.text(l10n.commonContinue));
+      final next = find.byKey(const ValueKey<String>('setup-next'));
+      await tap(tester, next); // to what explains lessons
+      await tap(tester, next); // to the languages known
+      await tap(tester, next); // to what to learn
+      await tester.enterText(
+        find.byKey(const ValueKey<String>('languages-add-search')),
+        'Bengali',
+      );
+      await tester.pumpAndSettle();
+      final bengali = find.byKey(const ValueKey<String>('add-bn'));
+      await scrollListTo(tester, bengali);
+      await tap(tester, bengali);
+      await tap(tester, next); // to the summary
+      await tap(tester, next); // Start
     }
 
     testWidgets(
@@ -787,226 +754,395 @@ void main() {
     });
   });
 
-  group('Languages on the first launch', () {
+  group('setup', () {
     // A cached asset's future belongs to the test that first read it.
     setUp(rootBundle.clear);
 
-    final choices = parseSpokenLanguages(
-      File(spokenLanguagesAsset).readAsStringSync(),
-    );
-    SpokenLanguage language(String code) =>
-        choices.firstWhere((l) => l.code == code);
+    // Setup without the welcome, the tour and the sound check, which the
+    // groups above walk.
+    final questions = <OnboardingStep>[
+      for (final step in onboardingSteps)
+        if (!step.firstRunOnly) step,
+    ];
 
-    const devanagariAnswer = 'मुझे देवनागरी लिपि पढ़नी आती है';
-    const urduAnswer = 'مجھے فارسی-عربی (اردو) رسم الخط پڑھنا آتا ہے';
-
-    /// The first launch at its list of languages, at 1.4x text.
-    Future<AppState> atList(
-      WidgetTester tester, {
-      SettingsNotifier? settings,
-      ThemeMode mode = ThemeMode.light,
-    }) {
-      usePhone(tester, textScale: 1.4);
-      return pumpScreen(
-        tester,
-        OnboardingFlow(startAt: 'languages', choices: choices),
-        state: AppState.test(settings: settings ?? SettingsNotifier()),
-        themeMode: mode,
-      );
-    }
-
-    Finder continueButton(WidgetTester tester) =>
-        find.widgetWithText(FilledButton, l10nOf(tester).commonContinue);
+    Finder byKey(String key) => find.byKey(ValueKey<String>(key));
 
     Future<void> tapKey(WidgetTester tester, String key) async {
-      final finder = find.byKey(ValueKey<String>(key));
-      await scrollListTo(tester, finder);
-      await tester.ensureVisible(finder);
+      await scrollListTo(tester, byKey(key));
+      await tester.ensureVisible(byKey(key));
       await tester.pumpAndSettle();
-      await tester.tap(finder);
+      await tester.tap(byKey(key));
       await tester.pumpAndSettle();
     }
 
-    /// Add a language, the search and the row of [code]: opens its skills
-    /// sheet.
-    Future<void> openAdd(WidgetTester tester, String code, String name) async {
-      await tapKey(tester, 'onboarding-add-language');
-      await tester.enterText(
-        find.byKey(const ValueKey<String>('languages-add-search')),
-        name,
+    bool held(WidgetTester tester) =>
+        tester.widget<FilledButton>(byKey('setup-next')).onPressed == null;
+
+    Future<(AppState, SettingsNotifier)> open(
+      WidgetTester tester, {
+      ThemeMode themeMode = ThemeMode.light,
+      double textScale = 1.0,
+    }) async {
+      usePhone(tester, textScale: textScale);
+      final settings = SettingsNotifier();
+      final state = AppState.test(
+        decks: MemoryDeckSource(setupCourses()),
+        settings: settings,
       );
-      await tester.pumpAndSettle();
-      await tapKey(tester, 'add-$code');
-    }
-
-    /// A section heading of the list ("Know · 1"), scrolled to first: the list
-    /// builds its children as they come into view, so one below the fold is
-    /// not in the tree yet.
-    Future<void> expectHeading(WidgetTester tester, String text) async {
-      final heading = find.text(text);
-      await scrollToFind(tester, heading);
-      expect(heading, findsOneWidget);
-    }
-
-    SkillMark markOfPill(WidgetTester tester, String key) =>
-        tester.widget<SkillBadge>(find.byKey(ValueKey<String>(key))).mark;
-
-    testWidgets('the explanation says what the options mean in plain words, '
-        'then Choose my languages goes on to the list', (tester) async {
-      usePhone(tester, textScale: 1.4);
+      addTearDown(state.dispose);
+      addTearDown(settings.dispose);
       await pumpScreen(
         tester,
-        OnboardingFlow(startAt: 'languages-intro', choices: choices),
+        OnboardingFlow(steps: questions, choices: pickerSpokenList),
+        state: state,
+        themeMode: themeMode,
       );
-      final l10n = l10nOf(tester);
-      expect(find.text(l10n.onboardingLanguagesTitle), findsOneWidget);
-      expect(find.text(l10n.onboardingLanguagesIntro), findsOneWidget);
-      for (final meaning in <String>[
-        l10n.onboardingLanguagesLearnMeaning,
-        l10n.onboardingLanguagesKnowMeaning,
-        l10n.onboardingLanguagesLeaveMeaning,
-      ]) {
-        expect(
-          find.textContaining(meaning, findRichText: true),
-          findsOneWidget,
-          reason: meaning,
-        );
-      }
-      // The pills as the learner will meet them: three levels, the four a tap
-      // steps through, and the double tick. Icons only: a touch and hold says
-      // each in words.
-      expect(find.byType(SkillBadge), findsNWidgets(8));
-      expect(find.byTooltip(l10n.languagesPillLeave), findsNWidgets(2));
-      expect(find.byTooltip(l10n.languagesPillLearning), findsNWidgets(2));
-      expect(find.byTooltip(l10n.languagesPillCheckedHint), findsOneWidget);
-      for (final skill in <String>[
-        l10n.languagesSkillRead,
-        l10n.languagesSkillWrite,
-        l10n.languagesSkillHear,
-        l10n.languagesSkillSpeak,
-      ]) {
-        expect(find.text(skill), findsOneWidget, reason: skill);
-      }
-      expect(
-        find.text(l10n.onboardingLanguagesChecked(l10n.languagesFindLevel)),
-        findsOneWidget,
-      );
-      expect(find.text(l10n.onboardingSkip), findsOneWidget);
-      expect(tester.takeException(), isNull);
+      return (state, settings);
+    }
 
-      await tester.tap(find.text(l10n.onboardingLanguagesAction));
+    // The mockup's shortest ways: seven taps with the app in Hindi, which
+    // courses are taught from, and eight in Tamil, which none is.
+    for (final (app, taps) in <(String, List<String>)>[
+      (
+        'hi',
+        <String>[
+          'setup-app-hi',
+          'setup-next',
+          'setup-next',
+          'setup-next',
+          'add-es',
+          'setup-next',
+          'setup-next',
+        ],
+      ),
+      (
+        'ta',
+        <String>[
+          'setup-app-ta',
+          'setup-next',
+          'setup-read-in-none',
+          'setup-next',
+          'setup-next',
+          'add-es',
+          'setup-next',
+          'setup-next',
+        ],
+      ),
+    ]) {
+      testWidgets('with the app in $app, ${taps.length} taps set up a course, '
+          'written at Start', (tester) async {
+        final (state, settings) = await open(tester);
+        for (final key in taps) {
+          await tapKey(tester, key);
+        }
+        expect(settings.learningChosen, isTrue);
+        expect(settings.setupDraft, isNull);
+        expect(state.learningCodes, <String>{'es'});
+        expect(settings.appLocale?.languageCode, app);
+        expect(settings.spokenLanguages, contains(app));
+      });
+    }
+
+    for (final mode in <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {
+      testWidgets('the questions fit and save at 1.4x text in ${mode.name}', (
+        tester,
+      ) async {
+        final (state, _) = await open(tester, themeMode: mode, textScale: 1.4);
+        for (final key in <String>[
+          'setup-app-en',
+          'setup-next',
+          'setup-next',
+          'setup-next',
+          'add-es',
+          'setup-next',
+          'setup-next',
+        ]) {
+          await tapKey(tester, key);
+          expect(tester.takeException(), isNull, reason: key);
+        }
+        expect(state.learningCodes, <String>{'es'});
+      });
+    }
+
+    testWidgets('each question holds Next until it is answered, and an open '
+        'question about a course survives Back', (tester) async {
+      await open(tester);
+      final l10n = l10nOf(tester);
+      expect(held(tester), isTrue);
+      expect(find.text(l10n.setupAppLanguage), findsWidgets);
+      await tapKey(tester, 'setup-app-en');
+      expect(held(tester), isFalse);
+      await tapKey(tester, 'setup-next');
+      await tapKey(tester, 'setup-next');
+
+      // A language added and given no level keeps the step.
+      await tapKey(tester, 'setup-add-hi');
+      await tapKey(tester, 'setup-next');
+      expect(byKey('setup-known-hi'), findsOneWidget);
+      expect(byKey('setup-finder'), findsNothing);
+      await tapKey(tester, 'setup-forget-hi');
+      expect(byKey('setup-known-hi'), findsNothing);
+      await tapKey(tester, 'setup-next');
+
+      expect(held(tester), isTrue);
+      expect(find.text(l10n.setupNeedLearn), findsOneWidget);
+      // French is taught from Hindi only, which was never asked about.
+      await tester.enterText(byKey('languages-add-search'), 'French');
       await tester.pumpAndSettle();
-      expect(find.text(l10n.onboardingLanguagesListTitle), findsOneWidget);
+      await tapKey(tester, 'add-fr');
+      expect(byKey('add-ask'), findsOneWidget);
+      expect(held(tester), isTrue);
+      expect(find.text(l10n.setupNeedAnswer), findsOneWidget);
+
       await tester.tap(find.byType(BackButton));
       await tester.pumpAndSettle();
-      expect(find.text(l10n.onboardingLanguagesTitle), findsOneWidget);
-      await tester.tap(find.text(l10n.onboardingSkip));
-      await tester.pumpAndSettle();
-      expect(find.text(l10n.onboardingLanguagesListTitle), findsOneWidget);
+      await tapKey(tester, 'setup-next');
+      expect(byKey('add-ask'), findsOneWidget, reason: 'still to be answered');
+      expect(held(tester), isTrue);
+
+      await tapKey(tester, 'ask-level-2');
+      expect(byKey('add-ask'), findsNothing);
+      expect(held(tester), isFalse);
     });
 
-    testWidgets('the list starts with English known; Next waits for a '
-        'language besides it, and nothing is saved before the last button', (
+    testWidgets('a change that opens a question about a course goes back to '
+        'the course, and Done returns', (tester) async {
+      await open(tester);
+      for (final key in <String>[
+        'setup-app-hi',
+        'setup-next',
+        'setup-next',
+        'setup-next',
+      ]) {
+        await tapKey(tester, key);
+      }
+      // French is explained in Hindi, which the app is in.
+      await tester.enterText(byKey('languages-add-search'), 'French');
+      await tester.pumpAndSettle();
+      await tapKey(tester, 'add-fr');
+      await tapKey(tester, 'setup-next');
+
+      // With the app in English, Hindi was never asked about.
+      await tapKey(tester, 'setup-edit-app');
+      await tapKey(tester, 'setup-app-en');
+      await tapKey(tester, 'setup-next');
+      expect(byKey('add-ask'), findsOneWidget);
+      expect(held(tester), isTrue);
+
+      await tapKey(tester, 'ask-level-2');
+      await tapKey(tester, 'setup-next');
+      expect(byKey('setup-edit-app'), findsOneWidget);
+      expect(held(tester), isFalse);
+    });
+
+    testWidgets('a killed app comes back to its step with its answers', (
       tester,
     ) async {
-      final settings = SettingsNotifier();
-      await atList(tester, settings: settings);
-      final l10n = l10nOf(tester);
-      await expectHeading(tester, l10n.languagesSectionKnow(1));
-      expect(find.byKey(const ValueKey<String>('language-en')), findsOneWidget);
-      expect(find.text(l10n.onboardingSpokenNeedOne), findsOneWidget);
-      expect(
-        tester.widget<FilledButton>(continueButton(tester)).onPressed,
-        isNull,
-      );
+      final (state, settings) = await open(tester);
+      for (final key in <String>[
+        'setup-app-en',
+        'setup-next',
+        'setup-next',
+        'setup-next',
+        'add-es',
+      ]) {
+        await tapKey(tester, key);
+      }
+      expect(settings.setupDraft, isNotNull);
+      expect(state.learningCodes, isEmpty, reason: 'nothing written yet');
 
-      await knowLanguage(tester, 'bn', 'Bengali');
-      expect(find.text(l10n.onboardingSpokenNeedOne), findsNothing);
-      expect(find.byKey(const ValueKey<String>('language-bn')), findsOneWidget);
-      await expectHeading(tester, l10n.languagesSectionKnow(2));
-      expect(
-        tester.widget<FilledButton>(continueButton(tester)).onPressed,
-        isNotNull,
+      // Closed, and opened again.
+      settings.heldLocale = null;
+      await pumpScreen(
+        tester,
+        OnboardingFlow(steps: questions, choices: pickerSpokenList),
+        state: state,
       );
-      expect(settings.spokenLanguages, isEmpty);
-      expect(settings.languageSkillsOf('bn'), isNull);
+      expect(byKey('setup-learning-es'), findsOneWidget);
+      expect(held(tester), isFalse);
     });
 
-    testWidgets('Know and Learn set on the shared sheet are saved as skills, '
-        'and the older lists follow', (tester) async {
-      final settings = SettingsNotifier();
-      final state = await atList(tester, settings: settings);
-      final l10n = l10nOf(tester);
-      // Bengali: spoken and read, added as known.
-      await knowLanguage(tester, 'bn', 'Bengali');
-      // Spanish starts at Learn, but its Latin script is known from English.
-      // Leave Spoken and learn the script (nothing to check).
-      await openAdd(tester, 'es', 'Spanish');
-      expect(markOfPill(tester, 'skill-spoken'), SkillMark.learn);
-      expect(markOfPill(tester, 'skill-script:latin'), SkillMark.knowBoth);
-      await tapKey(tester, 'skill-spoken');
-      await tapKey(tester, 'skill-spoken');
-      await tapKey(tester, 'skill-spoken');
-      expect(markOfPill(tester, 'skill-spoken'), SkillMark.leave);
-      await tapKey(tester, 'skill-script:latin');
-      await tapKey(tester, 'skill-script:latin');
-      expect(markOfPill(tester, 'skill-script:latin'), SkillMark.learn);
-      await tester.tap(find.text(l10n.languagesAddLanguage('Spanish')));
-      await tester.pumpAndSettle();
-
-      await expectHeading(tester, l10n.languagesSectionLearning(1));
-      await expectHeading(tester, l10n.languagesSectionKnow(2));
-      expect(settings.spokenLanguages, isEmpty, reason: 'nothing saved yet');
-      expect(settings.languageSkillsOf('es'), isNull);
-
-      await tester.tap(continueButton(tester));
-      await tester.pumpAndSettle();
-      expect(
-        settings.languageSkillsOf('es'),
-        containsPair('read:latin', 'learn'),
-      );
-      expect(
-        settings.languageSkillsOf('bn'),
-        allOf(
-          containsPair('speak', 'know'),
-          containsPair('hear', 'know'),
-          containsPair('read:bengali', 'know'),
+    testWidgets('a learner who has set up is asked nothing again', (
+      tester,
+    ) async {
+      usePhone(tester);
+      await pumpApp(
+        tester,
+        state: AppState.test(
+          settings: SettingsNotifier(
+            spokenLanguages: const <String>['en'],
+            learningLanguages: const <String>['hi'],
+            learningChosen: true,
+          ),
         ),
       );
-      expect(state.learningCodes, contains('es'));
-      expect(settings.learningChosen, isTrue);
-      expect(settings.spokenLanguages, ['bn', 'en']);
-      expect(settings.scriptsRead, <String, bool>{'bn': true, 'en': true});
+      expect(find.byType(OnboardingFlow), findsNothing);
+      expect(showing(tester, TodayPage), isTrue);
     });
 
-    test('saving queues each language set to Learn, in the order set, to be '
-        'offered Find my level; one only known is not queued', () async {
-      final state = AppState.test(settings: SettingsNotifier());
-      await state.load();
-      OnboardingAnswers()
-        ..setSkills(
-          language('hi'),
-          LanguageSkills().withState(
-            const SkillKey(SkillKind.read, 'devanagari'),
-            SkillState.learn,
+    testWidgets('going through setup again saves nothing until Save; Discard '
+        'leaves it as it was, and Undo takes a save back', (tester) async {
+      usePhone(tester);
+      final settings = SettingsNotifier(
+        appLocale: const Locale('en'),
+        spokenLanguages: const <String>['en'],
+        learningLanguages: const <String>['es'],
+        learningChosen: true,
+      );
+      final state = AppState.test(
+        decks: MemoryDeckSource(setupCourses()),
+        settings: settings,
+      );
+      addTearDown(state.dispose);
+      addTearDown(settings.dispose);
+      await pumpScreen(
+        tester,
+        Builder(
+          builder: (context) => Scaffold(
+            body: TextButton(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) =>
+                      OnboardingFlow(redo: true, choices: pickerSpokenList),
+                ),
+              ),
+              child: const Text('Redo'),
+            ),
           ),
-        )
-        ..setSkills(
-          language('bn'),
-          LanguageSkills().withSpokenLevel(SpokenLevel.hearSpeak),
-        )
-        ..setSkills(
-          language('es'),
-          LanguageSkills().withState(
-            const SkillKey(SkillKind.read, 'latin'),
-            SkillState.learn,
-          ),
-        )
-        ..saveTo(state);
-      expect(state.settings.placementOffers, <String>['hi', 'es']);
+        ),
+        state: state,
+      );
 
-      final restored = SettingsNotifier()..restore(state.settings.toStored());
-      expect(restored.placementOffers, <String>['hi', 'es']);
+      // Takes the course off, and leaves the rest as it is.
+      Future<void> takeSpanishOff() async {
+        await tester.tap(find.text('Redo'));
+        await tester.pumpAndSettle();
+        await tapKey(tester, 'setup-straight');
+        await tapKey(tester, 'setup-add-course');
+        await tapKey(tester, 'add-es');
+        await tapKey(tester, 'setup-next');
+      }
+
+      await takeSpanishOff();
+      expect(state.learningCodes, <String>{'es'}, reason: 'not saved yet');
+      expect(settings.setupDraft, isNull, reason: 'kept in memory only');
+      await tapKey(tester, 'setup-close');
+      await tapKey(tester, 'setup-discard');
+      expect(find.byType(OnboardingFlow), findsNothing);
+      expect(state.learningCodes, <String>{'es'});
+
+      await takeSpanishOff();
+      final l10n = l10nOf(tester, byKey('setup-next'));
+      expect(find.text(l10n.setupSave), findsOneWidget);
+      await tapKey(tester, 'setup-next');
+      expect(state.learningCodes, isEmpty);
+      await tester.tap(find.text(l10n.commonUndo));
+      await tester.pumpAndSettle();
+      expect(state.learningCodes, <String>{'es'});
+    });
+
+    for (final (name, fail, title)
+        in <
+          (
+            String,
+            void Function(FakeDeckRemote, MemoryDownloadedDecks),
+            String Function(AppLocalizations),
+          )
+        >[
+          (
+            'no internet',
+            (remote, _) => remote.failAll = FetchFailure.offline,
+            (l10n) => l10n.firstOffline,
+          ),
+          (
+            'a rate limit',
+            (remote, _) => remote.failAll = FetchFailure.rateLimited,
+            (l10n) => l10n.firstStopped,
+          ),
+          (
+            'a full phone',
+            (_, phone) => phone.failPut = StateError('no space left'),
+            (l10n) => l10n.firstNoSpace,
+          ),
+        ]) {
+      testWidgets('$name on the first download keeps the answers, and they can '
+          'be changed', (tester) async {
+        usePhone(tester);
+        final remote = FakeDeckRemote(setupCourses());
+        final phone = MemoryDownloadedDecks();
+        final settings = SettingsNotifier();
+        final state = AppState.test(
+          decks: DeckSources(<DeckSource>[
+            MemoryDeckSource(<String, String>{
+              'decks/themes.yaml': File('decks/themes.yaml').readAsStringSync(),
+            }),
+            phone,
+          ]),
+          deckDownloads: DeckDownloads(
+            fetcher: remote,
+            files: phone,
+            clock: () => DateTime(2026, 12, 25),
+          ),
+          settings: settings,
+        );
+        addTearDown(state.dispose);
+        addTearDown(settings.dispose);
+        await pumpScreen(
+          tester,
+          OnboardingFlow(steps: questions, choices: pickerSpokenList),
+          state: state,
+        );
+        for (final key in <String>[
+          'setup-app-en',
+          'setup-next',
+          'setup-next',
+          'setup-next',
+          'add-es',
+          'setup-next',
+        ]) {
+          await tapKey(tester, key);
+        }
+        fail(remote, phone);
+        await tapKey(tester, 'setup-next');
+
+        expect(find.text(title(l10nOf(tester))), findsOneWidget);
+        expect(byKey('setup-first-action'), findsOneWidget);
+        expect(settings.setupDraft, isNotNull);
+
+        await tapKey(tester, 'setup-first-change');
+        expect(byKey('setup-course-es'), findsOneWidget);
+        // The retry timer of the download screen is gone with it.
+        await tester.pumpWidget(const SizedBox());
+      });
+    }
+
+    testWidgets('the finder finds a language by its English or own name or an '
+        'alias, and leaves English out', (tester) async {
+      usePhone(tester);
+      await pumpScreen(
+        tester,
+        OnboardingFlow(
+          startAt: SetupSteps.learn,
+          draft: SetupDraft()
+            ..app = 'en'
+            ..settledApp = 'en'
+            ..answer = SetupAnswer.yes
+            ..explain = 'en',
+          choices: pickerSpokenList,
+        ),
+      );
+      for (final (text, code) in <(String, String)>[
+        ('Bengali', 'bn'),
+        ('বাং', 'bn'),
+        ('Urdu', 'hi'),
+      ]) {
+        await tester.enterText(byKey('languages-add-search'), text);
+        await tester.pumpAndSettle();
+        expect(byKey('add-$code'), findsOneWidget, reason: text);
+      }
+      await tester.enterText(byKey('languages-add-search'), 'Engl');
+      await tester.pumpAndSettle();
+      expect(byKey('add-en'), findsNothing);
     });
 
     testWidgets('the app offers Find my level for a language learned on the '
@@ -1047,81 +1183,11 @@ void main() {
       expect(showing(tester, TodayPage), isTrue);
     });
 
-    for (final mode in <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {
-      testWidgets('a language picked under "What do you want to learn?" is '
-          'asked nothing first, starts at Learn, and is listed under Learning '
-          '(${mode.name}, 1.4x)', (tester) async {
-        final state = await atList(tester, mode: mode);
-        final l10n = l10nOf(tester);
-        await openAdd(tester, 'hi', 'Hindustani');
-        // The skills sheet at once, with no question about scripts read.
-        expect(markOfPill(tester, 'skill-spoken'), SkillMark.learn);
-        expect(markOfPill(tester, 'skill-script:devanagari'), SkillMark.learn);
-        // The button names the test it runs, and one tap also adds.
-        final add = find.text(l10n.languagesTestSoundAdd);
-        expect(add, findsOneWidget);
-        expect(tester.takeException(), isNull);
-        await tester.tap(add);
-        await tester.pumpAndSettle();
-        // The sound test, then each script's font check, each left as it is.
-        final leave = find.byWidgetPredicate(
-          (w) =>
-              w is Text &&
-              <String>{
-                l10n.commonDone,
-                l10n.commonClose,
-                l10n.fontCheckLater,
-              }.contains(w.data),
-        );
-        for (var i = 0; i < 4 && leave.evaluate().isNotEmpty; i++) {
-          await tester.tap(leave);
-          await tester.pumpAndSettle();
-        }
-        await expectHeading(tester, l10n.languagesSectionLearning(1));
-        await tester.tap(continueButton(tester));
-        await tester.pumpAndSettle();
-        expect(state.learningCodes, contains('hi'));
-        expect(state.settings.spokenLanguages, <String>['en']);
-        expect(tester.takeException(), isNull);
-      });
-    }
+    SpokenLanguage language(String code) =>
+        pickerSpokenList.firstWhere((l) => l.code == code);
 
-    testWidgets('a language already on the list opens its skills sheet with '
-        'what was set, and setting every skill to Leave takes it off', (
-      tester,
-    ) async {
-      await atList(tester);
-      final l10n = l10nOf(tester);
-      await knowLanguage(tester, 'bn', 'Bengali');
-      await tapKey(tester, 'language-bn');
-      expect(markOfPill(tester, 'skill-spoken'), SkillMark.knowBoth);
-      expect(markOfPill(tester, 'skill-script:bengali'), SkillMark.know);
-      // Hear and Speak to Leave; Read to Read and Write to Leave.
-      await tapKey(tester, 'skill-spoken');
-      await tapKey(tester, 'skill-script:bengali');
-      await tapKey(tester, 'skill-script:bengali');
-      await tester.tap(find.text(l10n.languagesDone));
-      await tester.pumpAndSettle();
-      expect(find.byKey(const ValueKey<String>('language-bn')), findsNothing);
-      expect(find.text(l10n.onboardingSpokenNeedOne), findsOneWidget);
-    });
-
-    testWidgets('the shared list finds a language by its English name, its '
-        'own name or an alias, and leaves English out', (tester) async {
-      await atList(tester);
-      await tapKey(tester, 'onboarding-add-language');
-      final search = find.byKey(const ValueKey<String>('languages-add-search'));
-      await tester.enterText(search, 'Urdu');
-      await tester.pumpAndSettle();
-      expect(find.byKey(const ValueKey<String>('add-hi')), findsOneWidget);
-      await tester.enterText(search, 'বাং');
-      await tester.pumpAndSettle();
-      expect(find.byKey(const ValueKey<String>('add-bn')), findsOneWidget);
-      expect(find.byKey(const ValueKey<String>('add-hi')), findsNothing);
-      await tester.enterText(search, 'English');
-      await tester.pumpAndSettle();
-      expect(find.byKey(const ValueKey<String>('add-en')), findsNothing);
-    });
+    const devanagariAnswer = 'मुझे देवनागरी लिपि पढ़नी आती है';
+    const urduAnswer = 'مجھے فارسی-عربی (اردو) رسم الخط پڑھنا آتا ہے';
 
     test('an answer is marked and drawn by its own script: Perso-Arabic is '
         'Urdu and right to left where it is a second script', () {
@@ -1139,40 +1205,61 @@ void main() {
   });
 
   group('the older lists and skills agree', () {
-    final choices = parseSpokenLanguages(
-      File(spokenLanguagesAsset).readAsStringSync(),
-    );
+    final choices = pickerSpokenList;
     SpokenLanguage language(String code) =>
         choices.firstWhere((l) => l.code == code);
 
-    test('skills saved by the first launch read back the same, and the older '
-        'lists the other screens read are kept right', () async {
-      final bn = language('bn');
-      final es = language('es');
-      final known = LanguageSkills()
-          .withSpokenLevel(SpokenLevel.hearSpeak)
-          .withScriptLevel('bengali', ScriptLevel.read);
-      final learn = LanguageSkills().withScriptLevel(
-        'latin',
-        ScriptLevel.learn,
-      );
+    /// The answers of a first launch in [app], saved at Start.
+    Future<AppState> started(SetupDraft draft) async {
       final state = AppState.test(settings: SettingsNotifier());
       addTearDown(state.dispose);
       await state.load();
-      OnboardingAnswers()
-        ..setSkills(bn, known)
-        ..setSkills(es, learn)
-        ..saveTo(state);
+      SetupAnswers(state, draft: draft)
+        ..begin(choices)
+        ..save();
+      return state;
+    }
 
-      expect(state.skillsOf(bn), known);
-      expect(state.skillsOf(es), learn);
+    test('setup saves the levels and skills, and the older lists the other '
+        'screens read are kept right', () async {
+      final state = await started(
+        SetupDraft()
+          ..app = 'en'
+          ..known['en'] = <String, int>{
+            'speak': SkillLevel.getBy,
+            'hear': SkillLevel.getBy,
+            'read:latin': SkillLevel.getBy,
+            'write:latin': SkillLevel.getBy,
+          }
+          ..known['bn'] = <String, int>{
+            'speak': SkillLevel.getBy,
+            'hear': SkillLevel.getBy,
+            'read:bengali': SkillLevel.getBy,
+          }
+          ..learn.add('es')
+          ..skills['es'] = (
+            levels: <String, int>{'read:latin': 0, 'write:latin': 0},
+            practised: <String>['read:latin', 'write:latin'],
+          ),
+      );
+
+      expect(
+        state.skillsOf(language('bn')),
+        LanguageSkills()
+            .withSpokenLevel(SpokenLevel.hearSpeak)
+            .withScriptLevel('bengali', ScriptLevel.read),
+      );
+      expect(
+        state.skillsOf(language('es')),
+        LanguageSkills().withScriptLevel('latin', ScriptLevel.learn),
+      );
       expect(state.skillsOf(language('en')), englishKnownByDefault());
       // What the review-languages, fact-languages and script-offers screens
       // read: who speaks what, which scripts are read, what is learned.
-      expect(state.settings.spokenLanguages, ['bn', 'en']);
+      expect(state.settings.spokenLanguages, ['en', 'bn']);
       expect(state.settings.scriptsRead, <String, bool>{
-        'bn': true,
         'en': true,
+        'bn': true,
       });
       expect(state.learningCodes, {'es'});
       expect(scriptReaders(choices, state.settings.scriptsRead), {
@@ -1181,11 +1268,16 @@ void main() {
       });
     });
 
-    test('a language set to Leave, or English, is not saved as chosen', () {
-      final answers = OnboardingAnswers()
-        ..setSkills(language('bn'), LanguageSkills())
-        ..setSkills(language('en'), englishKnownByDefault());
-      expect(answers.chosen, isEmpty);
+    test('a language with no level is not saved, and English never asked '
+        'about is not taken as read', () async {
+      final state = await started(
+        SetupDraft()
+          ..app = 'hi'
+          ..known['bn'] = <String, int>{},
+      );
+      expect(state.settings.languageSkillsOf('bn'), isNull);
+      expect(state.settings.languageSkillsOf('en'), isEmpty);
+      expect(state.skillsOf(language('en')).isAllLeave, isTrue);
     });
 
     test(
@@ -1207,6 +1299,97 @@ void main() {
         expect(state.skillsOf(language('hi')).isAllLeave, isTrue);
         // Nothing was written by reading.
         expect(settings.languageSkillsOf('bn'), isNull);
+      },
+    );
+  });
+
+  group('what setup writes', () {
+    Future<AppState> loaded(
+      SettingsNotifier settings, {
+      DeckSource? decks,
+      DeckDownloads? downloads,
+    }) async {
+      final state = AppState.test(
+        decks: decks ?? MemoryDeckSource(setupCourses()),
+        deckDownloads: downloads,
+        settings: settings,
+      );
+      addTearDown(state.dispose);
+      await state.load();
+      return state;
+    }
+
+    /// A learner of Spanish with the app in English.
+    SettingsNotifier learner() => SettingsNotifier(
+      appLocale: const Locale('en'),
+      spokenLanguages: const <String>['en'],
+      learningLanguages: const <String>['es'],
+      learningChosen: true,
+    )..languageModel = '2';
+
+    test('Start again after changing the app language moves the course, and '
+        'forgets the language setup added itself', () async {
+      final state = await loaded(SettingsNotifier());
+      final answers = SetupAnswers(state)
+        ..begin(pickerSpokenList)
+        ..chooseApp('en')
+        ..leaveApp()
+        ..learn('es')
+        ..save();
+      expect(state.settings.courseUse('es'), 'en');
+
+      answers
+        ..chooseApp('hi')
+        ..leaveApp()
+        ..save();
+      expect(state.settings.courseUse('es'), 'hi');
+      expect(state.settings.spokenLanguages, <String>['hi']);
+    });
+
+    test('a redo that takes back the language of one course shows the usual '
+        'one before Save', () async {
+      final state = await loaded(
+        learner()
+          ..setCourseNative('es', 'hi')
+          ..setCourseUse('es', 'hi'),
+      );
+      final answers = SetupAnswers(state, redo: true)
+        ..begin(pickerSpokenList)
+        ..chooseCourseNative('es', null);
+      expect(answers.explaining('es', answers.made['es']!), 'en');
+      expect(answers.explainedBefore('es'), 'hi');
+    });
+
+    test(
+      'a course dropped in a redo keeps its decks, so Undo has them',
+      () async {
+        final phone = MemoryDownloadedDecks();
+        final state = await loaded(
+          learner(),
+          decks: DeckSources(<DeckSource>[
+            MemoryDeckSource(<String, String>{
+              'decks/themes.yaml': File('decks/themes.yaml').readAsStringSync(),
+            }),
+            phone,
+          ]),
+          downloads: DeckDownloads(
+            fetcher: FakeDeckRemote(setupCourses()),
+            files: phone,
+            clock: () => DateTime(2026, 12, 25),
+          ),
+        );
+        expect(await state.downloadLanguage('es'), isNull);
+        await pumpEventQueue();
+
+        final answers = SetupAnswers(state, redo: true)
+          ..begin(pickerSpokenList)
+          ..unlearn('es');
+        final undo = answers.saveChanges();
+        await pumpEventQueue();
+        undo();
+        await pumpEventQueue();
+        expect(state.learningCodes, <String>{'es'});
+        expect(phone.files.keys, contains('decks/es/es-a.yaml'));
       },
     );
   });

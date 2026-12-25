@@ -1,4 +1,4 @@
-// Where else to learn a language (#832): the card in a language's sheet,
+// Where else to learn a language (#832): the card on a language's page,
 // from the language's resources file. A language with a file shows the card,
 // one without shows nothing new, at most three are shown, the learner of a
 // language already learned can hide one for good, and its button opens the
@@ -12,14 +12,12 @@ import 'package:fluenough/app/deck_downloads.dart';
 import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/links.dart';
 import 'package:fluenough/app/settings.dart';
-import 'package:fluenough/core/decks/language_catalog.dart';
-import 'package:fluenough/core/decks/language_resources.dart';
-import 'package:fluenough/features/placement/language_sheet.dart';
+import 'package:fluenough/features/languages/language_page.dart';
+import 'package:fluenough/features/languages/language_views.dart';
 
 import 'support/deck_remote.dart';
 import 'support/harness.dart';
-
-const CatalogLanguage _japanese = CatalogLanguage(code: 'ja', name: 'Japanese');
+import 'support/picker.dart';
 
 /// The repository's own Japanese resources file.
 final String _jaFile = File('decks/ja/ja-resources.yaml').readAsStringSync();
@@ -30,14 +28,14 @@ String _file(int count) =>
           '    url: "https://example.org/$i"\n    kind: "app"\n'
           '    why: "Line $i."\n'].join()}';
 
-/// The sheet of Japanese, on its own, with [resources] and [state]'s
-/// settings behind its hide button.
-Future<void> _pumpSheet(
-  WidgetTester tester,
-  AppState state, {
-  required List<LanguageResource> resources,
+/// Japanese's page, with [file] as its resources file on GitHub, the learner
+/// learning it with [learned].
+Future<AppState> _pumpPage(
+  WidgetTester tester, {
+  String? file,
   bool learned = false,
-  bool hasPlacement = true,
+  FixedLinks? links,
+  SettingsNotifier? settings,
   double textScale = 1.0,
   ThemeMode themeMode = ThemeMode.light,
 }) async {
@@ -47,27 +45,46 @@ Future<void> _pumpSheet(
   tester.platformDispatcher.textScaleFactorTestValue = textScale;
   addTearDown(tester.view.reset);
   addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+  final downloads = DeckDownloads(
+    fetcher: FakeDeckRemote(<String, String>{
+      'decks/ja/ja-resources.yaml': ?file,
+      'decks/es/es-path.yaml':
+          'schema: 1\nkind: path\nid: es-path\nlanguage: es\nunits: []\n',
+    }),
+    files: MemoryDownloadedDecks(),
+    clock: () => DateTime(2026, 10, 24),
+    mismatchRetryDelays: const <Duration>[],
+  );
+  final state = AppState.test(
+    deckDownloads: downloads,
+    links: links,
+    settings:
+        settings ??
+        (SettingsNotifier(
+          spokenLanguages: const <String>['en'],
+          learningLanguages: learned ? const <String>['ja'] : const <String>[],
+        )..learningChosen = true),
+  );
+  addTearDown(state.dispose);
+  await state.load();
+  await downloads.refreshIndex();
+  final view = languageViews(
+    state,
+    pickerSpokenList,
+  ).firstWhere((v) => v.code == 'ja');
   await pumpScreen(
     tester,
-    Scaffold(
-      body: LanguageSheet(
-        language: _japanese,
-        spoken: const <String>['en'],
-        learned: learned,
-        hasPlacement: hasPlacement,
-        chosen: false,
-        knows: false,
-        scripts: const <SheetScript>[],
-        initialScripts: const <String>{},
-        storage: '',
-        resources: Future<List<LanguageResource>>.value(resources),
-        hiddenResources: state.settings.hiddenResources,
-        onHideResource: state.settings.hideResource,
-      ),
-    ),
+    LanguagePage(view: view, all: pickerSpokenList),
     state: state,
     themeMode: themeMode,
   );
+  return state;
+}
+
+/// Scrolls the page to its end, where the card is.
+Future<void> _toEnd(WidgetTester tester) async {
+  await tester.drag(find.byType(Scrollable).first, const Offset(0, -4000));
+  await tester.pumpAndSettle();
 }
 
 Finder _card() => find.byKey(const ValueKey<String>('sheet-resources'));
@@ -76,45 +93,38 @@ Finder _hide(String id) =>
     find.byKey(ValueKey<String>('sheet-resource-hide-$id'));
 
 void main() {
-  group('the card in a language\'s sheet', () {
+  group('the card on a language\'s page', () {
     testWidgets('Japanese shows Wagotabi, and its button opens its site', (
       tester,
     ) async {
       final links = FixedLinks();
-      final state = AppState.test(links: links);
-      addTearDown(state.dispose);
-      await _pumpSheet(
-        tester,
-        state,
-        resources: parseLanguageResources(_jaFile),
-      );
+      await _pumpPage(tester, file: _jaFile, links: links);
+      await _toEnd(tester);
       expect(_card(), findsOneWidget);
       final l10n = l10nOf(tester);
       expect(find.text(l10n.resourceTitle('Japanese')), findsOneWidget);
       expect(find.textContaining('Wagotabi is a fun game'), findsOneWidget);
-      // Picking a language: nothing to hide yet.
+      // A language not learned yet: nothing to hide.
       expect(_hide('ja-res-wagotabi'), findsNothing);
 
+      await tester.ensureVisible(_visit('ja-res-wagotabi'));
+      await tester.pumpAndSettle();
       await tester.tap(_visit('ja-res-wagotabi'));
       await tester.pumpAndSettle();
       expect(links.asked, <String>['https://www.wagotabi.com/']);
     });
 
     testWidgets('a language with no file shows nothing new', (tester) async {
-      final state = AppState.test();
-      addTearDown(state.dispose);
-      await _pumpSheet(tester, state, resources: const <LanguageResource>[]);
+      await _pumpPage(tester);
+      await _toEnd(tester);
       expect(_card(), findsNothing);
     });
 
     testWidgets('three are shown, and no more, whatever the file holds', (
       tester,
     ) async {
-      final state = AppState.test();
-      addTearDown(state.dispose);
-      final found = parseLanguageResources(_file(5));
-      expect(found, hasLength(3));
-      await _pumpSheet(tester, state, resources: found);
+      await _pumpPage(tester, file: _file(5));
+      await _toEnd(tester);
       for (var i = 0; i < 3; i++) {
         expect(_visit('ja-res-a$i'), findsOneWidget);
       }
@@ -124,24 +134,25 @@ void main() {
     testWidgets('hiding one on a language learned is kept for good', (
       tester,
     ) async {
-      final state = AppState.test();
-      addTearDown(state.dispose);
-      final found = parseLanguageResources(_file(2));
-      await _pumpSheet(tester, state, resources: found, learned: true);
+      final state = await _pumpPage(tester, file: _file(2), learned: true);
+      await _toEnd(tester);
+      await tester.ensureVisible(_hide('ja-res-a0'));
+      await tester.pumpAndSettle();
       await tester.tap(_hide('ja-res-a0'));
       await tester.pumpAndSettle();
       expect(_visit('ja-res-a0'), findsNothing);
       expect(_visit('ja-res-a1'), findsOneWidget);
 
-      // Kept across a restart, and not shown again on any sheet.
+      // Kept across a restart, and not shown again.
       final again = SettingsNotifier()..restore(state.settings.toStored());
       expect(again.hiddenResources, <String>{'ja-res-a0'});
-      final next = AppState.test(settings: again);
-      addTearDown(next.dispose);
-      await _pumpSheet(tester, next, resources: found, learned: true);
+      await _pumpPage(tester, file: _file(2), learned: true, settings: again);
+      await _toEnd(tester);
       expect(_visit('ja-res-a0'), findsNothing);
       expect(_visit('ja-res-a1'), findsOneWidget);
 
+      await tester.ensureVisible(_hide('ja-res-a1'));
+      await tester.pumpAndSettle();
       await tester.tap(_hide('ja-res-a1'));
       await tester.pumpAndSettle();
       expect(_card(), findsNothing);
@@ -151,19 +162,14 @@ void main() {
       testWidgets('fits a 360 dp phone at 1.4x text in ${mode.name}', (
         tester,
       ) async {
-        final state = AppState.test();
-        addTearDown(state.dispose);
-        await _pumpSheet(
+        await _pumpPage(
           tester,
-          state,
-          resources: parseLanguageResources(_file(3)),
+          file: _file(3),
           learned: true,
-          // The card is what is measured: the Find my level row above it
-          // is the sheet's own, and is drawn in the test's wide font.
-          hasPlacement: false,
           textScale: 1.4,
           themeMode: mode,
         );
+        await _toEnd(tester);
         expect(_card(), findsOneWidget);
         expect(tester.takeException(), isNull);
       });

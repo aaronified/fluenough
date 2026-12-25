@@ -6112,20 +6112,6 @@
       }
     }
   },
-  "onboardingQuestionPosition": "Question {current} of {total}",
-  "@onboardingQuestionPosition": {
-    "description": "Not shown: what a screen reader says for the progress bar over the first launch's questions, drawn once there is more than one question.",
-    "placeholders": {
-      "current": {
-        "type": "int",
-        "example": "1"
-      },
-      "total": {
-        "type": "int",
-        "example": "3"
-      }
-    }
-  },
   "onboardingTourSkillsTitle": "Four ways to practise",
   "@onboardingTourSkillsTitle": {
     "description": "Tour slide 1, title: the four kinds of drill."
@@ -6264,88 +6250,6 @@
   "@onboardingSpokenBody": {
     "description": "Under that question: what the answer is used for."
   },
-  "onboardingSpokenPrivacy": "Kept on this phone, never sent to us. You can change it any time in {settings}, under “{row}”.",
-  "@onboardingSpokenPrivacy": {
-    "description": "Foot of the first-launch question: where the answer is kept (the app has no server), and where to change it.",
-    "placeholders": {
-      "settings": {
-        "type": "String",
-        "example": "Settings"
-      },
-      "row": {
-        "type": "String",
-        "example": "Languages I know"
-      }
-    }
-  },
-  "onboardingLanguagesTitle": "What do you know, and what do you want to learn?",
-  "@onboardingLanguagesTitle": {
-    "description": "First-launch screen before the languages: its title. The next screen lists the languages, and the learner sets for each what they know and what they want to learn (owner, 2026-11-01)."
-  },
-  "onboardingLanguagesIntro": "Next you choose your languages. Each one has pills you tap. Touch and hold a pill to read what it means.",
-  "@onboardingLanguagesIntro": {
-    "description": "Under that title: what comes next. A pill is the small coloured control, with icons and no words, that sets one skill of a language."
-  },
-  "onboardingLanguagesTerm": "{term}: {meaning}",
-  "@onboardingLanguagesTerm": {
-    "description": "One line explaining a pill's level, with the term in bold. {term} is the level's name as the Languages page shows it (Learn, Know, Not learning) and {meaning} one of the three meaning texts after it. The term must stay in the sentence, as it is drawn in bold.",
-    "placeholders": {
-      "term": {
-        "type": "String",
-        "example": "Learn"
-      },
-      "meaning": {
-        "type": "String",
-        "example": "practise it in daily drills."
-      }
-    }
-  },
-  "onboardingLanguagesLearnMeaning": "practise it in daily drills. Its decks are downloaded.",
-  "@onboardingLanguagesLearnMeaning": {
-    "description": "What a language set to Learn means, after its name (Learn)."
-  },
-  "onboardingLanguagesKnowMeaning": "you already can. It shapes your daily facts and the decks you can review.",
-  "@onboardingLanguagesKnowMeaning": {
-    "description": "What a language set to Know means, after its name (Know)."
-  },
-  "onboardingLanguagesLeaveMeaning": "not for you. Nothing is asked about it.",
-  "@onboardingLanguagesLeaveMeaning": {
-    "description": "What a language set to Not learning means, after its name (Not learning)."
-  },
-  "onboardingLanguagesIcons": "The icons show what you can do:",
-  "@onboardingLanguagesIcons": {
-    "description": "Introduces the four skill icons: read, write, hear and speak, each drawn beside its name."
-  },
-  "onboardingLanguagesPairs": "Hearing and speaking go together, and so do reading and writing. Tap a pill to step up:",
-  "@onboardingLanguagesPairs": {
-    "description": "After the four icons: the pairs a pill covers, then the four pills a tap steps through."
-  },
-  "onboardingLanguagesChecked": "Two ticks mean a short check, “{check}”, confirmed it.",
-  "@onboardingLanguagesChecked": {
-    "description": "Explains the double tick on a pill: the level was found by the placement check. {check} is the name of that check on the Languages page (Find my level).",
-    "placeholders": {
-      "check": {
-        "type": "String",
-        "example": "Find my level"
-      }
-    }
-  },
-  "onboardingLanguagesAction": "Choose my languages",
-  "@onboardingLanguagesAction": {
-    "description": "Button of the first-launch explanation of what to know and learn: goes on to the list of languages."
-  },
-  "onboardingLanguagesListTitle": "Which languages do you know, and which do you want to learn?",
-  "@onboardingLanguagesListTitle": {
-    "description": "First-launch question over the list of languages the learner has set so far."
-  },
-  "onboardingLanguagesListBody": "Tap a language to set it. English is already yours.",
-  "@onboardingLanguagesListBody": {
-    "description": "Under that question: how to set a language. English is fixed as known and cannot be changed."
-  },
-  "onboardingSpokenNeedOne": "Choose at least one language besides English to go on.",
-  "@onboardingSpokenNeedOne": {
-    "description": "First-launch question, just above the button while it is disabled: why it is."
-  },
   "scriptName": "{script, select, bengali{Eastern Nagari} devanagari{Devanagari} gurmukhi{Gurmukhi} shahmukhi{Shahmukhi} gujarati{Gujarati} odia{Odia} kannada{Kannada} telugu{Telugu} tamil{Tamil} malayalam{Malayalam} ol_chiki{Ol Chiki} arabic{Arabic} perso_arabic{Perso-Arabic} perso_arabic_naskh{Perso-Arabic (Naskh)} meitei_mayek{Meitei Mayek} kaithi{Kaithi} egyptian_hieroglyphs{Egyptian hieroglyphs} cuneiform{Cuneiform} linear_b{Linear B} brahmi{Brahmi} sitelen_pona{Sitelen pona} signwriting{SignWriting} latin{Latin} cyrillic{Cyrillic} greek{Greek} hebrew{Hebrew} thai{Thai} han{Kanji} han_simplified{Simplified Hanzi} han_traditional{Traditional Hanzi} kana{Kana} hangul{Hangul} ipa{IPA} braille{Braille} morse{Morse code} other{}}",
   "@scriptName": {
     "description": "A script's own name, never a language's (owner, 2026-10-17, #551: \"All scripts should have their own names, not just inherit the language\"). {script} is the code in assets/languages.yaml and the deck files: bengali is Eastern Nagari, the script of Bengali, Assamese and Manipuri; arabic is the Arabic script of Modern Standard Arabic; perso_arabic is the Perso-Arabic script as Hindustani, Urdu, Kashmiri and Sindhi write it, in Nastaliq (#623, #959); shahmukhi is the Perso-Arabic alphabet as Punjabi writes it. han_simplified and han_traditional are the two forms of Chinese characters Mandarin is written in, shown as Simplified Hanzi and Traditional Hanzi, and han the same characters as Japanese writes them, shown as Kanji (owner, 2026-10-24: the Japanese call their Chinese script kanji). The codes never change, only the names shown; kana is Japanese's hiragana and katakana, hangul Korean's alphabet, and cyrillic Interslavic's second script (#613). A code with no name here gives nothing, and the app then names the script after its language. Every sentence that names a script takes this.",
@@ -6379,14 +6283,6 @@
   "knownTopPicks": "Top picks",
   "@knownTopPicks": {
     "description": "Languages you know: heading above a few languages chosen from the phone's language and region."
-  },
-  "knownAllLanguages": "All languages",
-  "@knownAllLanguages": {
-    "description": "Languages you know: heading above the language families."
-  },
-  "knownByFamily": "by family",
-  "@knownByFamily": {
-    "description": "Languages you know: beside that heading."
   },
   "knownFamily": "{family, select, indo_aryan{Indo-Aryan} iranian{Iranian} dravidian{Dravidian} tibeto_burman{Tibeto-Burman} austroasiatic{Austroasiatic} germanic{Germanic} romance{Romance} sinitic{Sinitic} koreanic{Koreanic} japonic{Japonic} constructed{Constructed} slavic{Slavic} hellenic{Hellenic} italic{Italic} celtic{Celtic} uralic{Uralic} turkic{Turkic} afroasiatic{Afroasiatic} austronesian{Austronesian} kra_dai{Kra-Dai} niger_congo{Niger-Congo} quechuan{Quechuan} indo_european{Indo-European} isolate{Language isolates} sign{Sign languages} other{Other languages}}",
   "@knownFamily": {
@@ -6431,20 +6327,6 @@
         "example": "Indo-Aryan"
       },
       "count": {
-        "type": "int",
-        "example": "24"
-      }
-    }
-  },
-  "knownSearchMatches": "{matches} of {total}",
-  "@knownSearchMatches": {
-    "description": "Languages you know: while searching, beside a family's name: how many of its languages match.",
-    "placeholders": {
-      "matches": {
-        "type": "int",
-        "example": "2"
-      },
-      "total": {
         "type": "int",
         "example": "24"
       }
@@ -6502,14 +6384,6 @@
   "@settingsLearn": {
     "description": "Settings row that opens the screen for choosing which languages to learn."
   },
-  "learnTitle": "What do you want to learn?",
-  "@learnTitle": {
-    "description": "Title of the screen where the learner picks the languages to learn, on first launch and from Settings."
-  },
-  "learnBody": "Pick one or more. Each starts at the beginning of its course, or further on if a short check finds you know some already. You can change this in Settings.",
-  "@learnBody": {
-    "description": "Explanation on the choose-what-to-learn screen."
-  },
   "learnLoading": "Loading the courses…",
   "@learnLoading": {
     "description": "Screen-reader label while the courses load on the choose-what-to-learn screen."
@@ -6553,14 +6427,6 @@
         "example": "1.2"
       }
     }
-  },
-  "downloadsIndexLoading": "Finding the courses…",
-  "@downloadsIndexLoading": {
-    "description": "Screen-reader label while the list of courses is read from GitHub on the choose-what-to-learn screen."
-  },
-  "downloadsIndexFailed": "Couldn’t get the list of courses",
-  "@downloadsIndexFailed": {
-    "description": "Title shown when the list of courses could not be read from GitHub. Followed by why, and a Try again button."
   },
   "downloadsOffline": "No connection. Fluenough downloads a language’s decks the first time you choose it; after that it works offline. Connect to the internet and try again.",
   "@downloadsOffline": {
@@ -6923,10 +6789,6 @@
         "example": "Hindi"
       }
     }
-  },
-  "placementFind": "Find my level",
-  "@placementFind": {
-    "description": "Button: start the placement check."
   },
   "placementQuestion": "What does this mean?",
   "@placementQuestion": {
@@ -11072,27 +10934,6 @@
   "@reviewRatedShort": {
     "description": "A rude word's button on the review screen once rated: opens the rating again."
   },
-  "pickerSettingsTitle": "Languages I’m learning",
-  "@pickerSettingsTitle": {
-    "description": "Title of the language picker opened from Settings, with a back arrow. The first launch's title is learnTitle."
-  },
-  "pickerSearchHint": "Search languages",
-  "@pickerSearchHint": {
-    "description": "Hint in the language picker's search field. It matches English names, a language's own name and its code."
-  },
-  "pickerClearSearch": "Clear search",
-  "@pickerClearSearch": {
-    "description": "Tooltip of the button that empties the language picker's search."
-  },
-  "pickerGroupLearning": "Learning · {count}",
-  "@pickerGroupLearning": {
-    "description": "Group heading in the language picker: the languages the learner has chosen, and how many.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
   "ipaExampleSounds": "Has this sound",
   "@ipaExampleSounds": {
     "description": "Line on an IPA card's example: the letter in this word is said with the card's sound."
@@ -11147,98 +10988,6 @@
       }
     }
   },
-  "pickerNoMatchTitle": "No language matches “{query}”",
-  "@pickerNoMatchTitle": {
-    "description": "Language picker, when the search matches no language. {query} is what was typed.",
-    "placeholders": {
-      "query": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerNoMatchBody": "Check the spelling. Only languages with decks are listed.",
-  "@pickerNoMatchBody": {
-    "description": "Under pickerNoMatchTitle."
-  },
-  "pickerNameSeparator": " · ",
-  "@pickerNameSeparator": {
-    "description": "Between a language's English name and its own name on its card: “Telugu · తెలుగు”, and between parts of a line."
-  },
-  "pickerScript": "{script} script",
-  "@pickerScript": {
-    "description": "On a language's card, under its names: the script its decks write it in. {script} is the script's own name, scriptName (#551); a script with no name shows nothing.",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Devanagari"
-      }
-    }
-  },
-  "pickerWritten": "{percent}% of B1 written",
-  "@pickerWritten": {
-    "description": "On a language's card, the bold start of its course's completeness: how much of the course up to level B1 its decks have, the same for every learner. Worked out from the course's B1 plan.",
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerGrammarTopics": "{total, plural, =1{{done} of 1 grammar topic} other{{done} of {total} grammar topics}}",
-  "@pickerGrammarTopics": {
-    "description": "On a language's card, after pickerWritten: how many of the grammar topics its B1 plan names are taught yet.",
-    "placeholders": {
-      "done": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerCourseSize": "{count, plural, =1{Course size: 1 word} other{Course size: {count} words}}",
-  "@pickerCourseSize": {
-    "description": "On a language's card in place of pickerWritten, when its course has no B1 plan yet: how many words its decks teach.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerYou": "You: {percent}% of B1",
-  "@pickerYou": {
-    "description": "On the card of a language the learner learns: how far they are toward level B1, from the words they have learned. Never more than pickerWritten.",
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerYouWords": "{count, plural, =1{You: 1 word learned} other{You: {count} words learned}}",
-  "@pickerYouWords": {
-    "description": "On the card of a language the learner learns whose course has no B1 plan: the words they have learned.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerTaughtFrom": "Taught from",
-  "@pickerTaughtFrom": {
-    "description": "On a language's card, before the languages its decks teach from, which follow as chips; and the heading of the choice among them."
-  },
-  "pickerTaughtFromLine": "Taught from {languages}",
-  "@pickerTaughtFromLine": {
-    "description": "What a screen reader says for a card's Taught from chips. {languages} is joined by commonListSeparator.",
-    "placeholders": {
-      "languages": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerNotYours": "Not one of your languages.",
-  "@pickerNotYours": {
-    "description": "Under a card's Taught from chips, when the course is taught from no language the learner speaks."
-  },
   "pickerAlpha": "Alpha",
   "@pickerAlpha": {
     "description": "Tag on a language's card: its course is still being written up to level A1."
@@ -11277,224 +11026,9 @@
       }
     }
   },
-  "pickerOnPhone": "On the phone · {size}",
-  "@pickerOnPhone": {
-    "description": "On a language's card: its decks are on the phone, and the room they take, such as “304 KB”.",
-    "placeholders": {
-      "size": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerNotOnPhone": "Not on the phone · {size}",
-  "@pickerNotOnPhone": {
-    "description": "On a language's card: its decks are not on the phone yet, and what choosing it downloads, such as “287 KB”.",
-    "placeholders": {
-      "size": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerLearnScript": "Learn the {script} script",
-  "@pickerLearnScript": {
-    "description": "A switch inside a chosen language's card, on by default: learn the language with its script, or in Latin letters only. {script} is the script's own name, scriptName (#551), never the language's.",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Devanagari"
-      }
-    }
-  },
-  "pickerScriptDecks": "{count, plural, =1{Includes 1 deck on letters, spelling and reading.} other{Includes {count} decks on letters, spelling and reading.}}",
-  "@pickerScriptDecks": {
-    "description": "Under pickerLearnScript while it is on: what learning the script includes.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerScriptDecksSome": "Includes decks on letters, spelling and reading.",
-  "@pickerScriptDecksSome": {
-    "description": "Under pickerLearnScript while it is on, before the language's decks are on the phone and their number known."
-  },
-  "pickerScriptOff": "Latin letters only. Words show their reading first, and the script decks are left out.",
-  "@pickerScriptOff": {
-    "description": "Under pickerLearnScript while it is off."
-  },
-  "scriptTestOffer": "You already read {script}, through {languages}. Pass a short test of its letters to skip the {language} script lessons.",
-  "@scriptTestOffer": {
-    "description": "Inside a chosen language's card, under pickerLearnScript while it is on, when the learner reads the language's script through another language they know (#554). {languages} names those languages, joined by the list separator.",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Eastern Nagari"
-      },
-      "languages": {
-        "type": "String",
-        "example": "Bengali"
-      },
-      "language": {
-        "type": "String",
-        "example": "Assamese"
-      }
-    }
-  },
-  "scriptTestOwnLetters": "The test always asks the letters {language} adds: {letters}.",
-  "@scriptTestOwnLetters": {
-    "description": "After scriptTestOffer: the language's own letters, those it adds to the shared script, each with its reading.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Assamese"
-      },
-      "letters": {
-        "type": "String",
-        "example": "ৰ (rô), ৱ (wô)"
-      }
-    }
-  },
-  "scriptTestLetter": "{letter} ({reading})",
-  "@scriptTestLetter": {
-    "description": "One of the letters in scriptTestOwnLetters: the letter, then its reading.",
-    "placeholders": {
-      "letter": {
-        "type": "String",
-        "example": "ৰ"
-      },
-      "reading": {
-        "type": "String",
-        "example": "rô"
-      }
-    }
-  },
-  "scriptTestTake": "Take the script test",
-  "@scriptTestTake": {
-    "description": "Button after scriptTestOffer: opens the script test."
-  },
-  "scriptTestWaiting": "The test opens once the script decks are on the phone.",
-  "@scriptTestWaiting": {
-    "description": "After scriptTestOffer, in place of its button, while the language's decks are still downloading."
-  },
-  "scriptTestSkippedNote": "Script test passed: the {language} script lessons are skipped.",
-  "@scriptTestSkippedNote": {
-    "description": "Inside a language's card, under pickerLearnScript, once its script test is passed.",
-    "placeholders": {
-      "language": {
-        "type": "String",
-        "example": "Assamese"
-      }
-    }
-  },
-  "scriptTestRetake": "Take the test again",
-  "@scriptTestRetake": {
-    "description": "Button after scriptTestSkippedNote, or on a failed test's result: the script test again."
-  },
-  "scriptTestTitle": "How well do you know {script}?",
-  "@scriptTestTitle": {
-    "description": "The script test's title. {script} is the script's own name, scriptName (#551).",
-    "placeholders": {
-      "script": {
-        "type": "String",
-        "example": "Eastern Nagari"
-      }
-    }
-  },
-  "scriptTestProgress": "Question {number} of {total}",
-  "@scriptTestProgress": {
-    "description": "Above each question of the script test.",
-    "placeholders": {
-      "number": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
   "scriptTestQuestion": "What is this?",
   "@scriptTestQuestion": {
     "description": "Under the letter or conjunct each question of the script test shows."
-  },
-  "scriptTestPassed": "{right} of {total} right. You know it: the {language} script lessons are skipped.",
-  "@scriptTestPassed": {
-    "description": "The script test's result, passed.",
-    "placeholders": {
-      "right": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      },
-      "language": {
-        "type": "String",
-        "example": "Assamese"
-      }
-    }
-  },
-  "scriptTestFailed": "{right} of {total} right, so the {language} script lessons stay. The letters {language} adds are taught with them.",
-  "@scriptTestFailed": {
-    "description": "The script test's result, not passed: every answer right is needed.",
-    "placeholders": {
-      "right": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      },
-      "language": {
-        "type": "String",
-        "example": "Assamese"
-      }
-    }
-  },
-  "scriptTestDone": "Done",
-  "@scriptTestDone": {
-    "description": "Button on the script test's result: back to the language's card."
-  },
-  "pickerStartWith": "You start with",
-  "@pickerStartWith": {
-    "description": "Inside a chosen card, before the first letters of the script with their readings."
-  },
-  "pickerLetter": "{letter}, {reading}",
-  "@pickerLetter": {
-    "description": "What a screen reader says for one of the first letters shown: the letter, then its reading.",
-    "placeholders": {
-      "letter": {
-        "type": "String"
-      },
-      "reading": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerLearnFrom": "Learn {language} from",
-  "@pickerLearnFrom": {
-    "description": "Title of the sheet that chooses which of the learner's languages a course is taught from, when there are more than three.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerChangeNative": "Change",
-  "@pickerChangeNative": {
-    "description": "Button beside the language a course is taught from, when there are more than three to choose from: opens the list."
-  },
-  "pickerDownloadDecks": "{total, plural, =1{{percent}% · {done} of 1 deck} other{{percent}% · {done} of {total} decks}}",
-  "@pickerDownloadDecks": {
-    "description": "Above a language's download bar: the share downloaded, by size, and how many of its decks are in.",
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      },
-      "done": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
   },
   "pickerDownloadSize": "{done} of {total}",
   "@pickerDownloadSize": {
@@ -11504,188 +11038,6 @@
         "type": "String"
       },
       "total": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerReadyAfter": "{count, plural, =1{Ready to start after 1 deck} other{Ready to start after {count} decks}}",
-  "@pickerReadyAfter": {
-    "description": "Under a language's download bar, below a mark where its first decks end: the language can be started once they are in.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerReady": "Ready to start. The rest keeps downloading.",
-  "@pickerReady": {
-    "description": "Under a language's download bar once its first decks are in."
-  },
-  "pickerDownloaded": "Every deck is on the phone.",
-  "@pickerDownloaded": {
-    "description": "Under a language's download bar once all of it is in."
-  },
-  "pickerDecksOnPhone": "{count, plural, =0{No decks are on the phone yet.} =1{1 deck is on the phone.} other{{count} decks are on the phone.}}",
-  "@pickerDecksOnPhone": {
-    "description": "After why a language's download stopped: how many of its decks are in.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerCancelledUnchosen": "{language}’s download stopped, and {language} is no longer chosen. Any of its decks that arrived stay on the phone: its card in Languages I’m learning can finish them.",
-  "@pickerCancelledUnchosen": {
-    "description": "Toast after a language's download is cancelled before its first decks are in: it is no longer chosen, and what arrived can be finished from its card in Languages I’m learning (#467).",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerAnnounceChosen": "{language} chosen, now under Learning",
-  "@pickerAnnounceChosen": {
-    "description": "Announced to a screen reader when a language is ticked in the picker and its card moves to the Learning group.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerAnnounceUnchosen": "{language} no longer chosen, now under Available",
-  "@pickerAnnounceUnchosen": {
-    "description": "Announced to a screen reader when a language is un-ticked in the picker and its card moves back to the Available group.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerCancelDownloadLabel": "Cancel the {language} download",
-  "@pickerCancelDownloadLabel": {
-    "description": "What a screen reader says for the Cancel button of a language's download in the picker.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerRetryDownloadLabel": "Try the {language} download again",
-  "@pickerRetryDownloadLabel": {
-    "description": "What a screen reader says for the Try again button of a language's failed download in the picker.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerNativeChoiceLabel": "Taught from {native}, change",
-  "@pickerNativeChoiceLabel": {
-    "description": "What a screen reader says for the row that shows which of the learner's languages a course is taught from, when there are more than three; tapping it opens the choice.",
-    "placeholders": {
-      "native": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerCancelled": "Stopped. The rest can be downloaded from its card in Languages I’m learning.",
-  "@pickerCancelled": {
-    "description": "Under a language's download bar after Cancel, once its first decks are in: the course works with what arrived."
-  },
-  "pickerAnnounceReady": "{language} is ready to start",
-  "@pickerAnnounceReady": {
-    "description": "Announced to a screen reader once, when a language's first decks are in.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerAnnounceDone": "{language} is downloaded",
-  "@pickerAnnounceDone": {
-    "description": "Announced to a screen reader once, when all of a language's decks are in.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerHintChoose": "Choose a language to go on.",
-  "@pickerHintChoose": {
-    "description": "Above Continue on first launch while no language is chosen."
-  },
-  "pickerHintNext": "Next, a short check for {languages}.",
-  "@pickerHintNext": {
-    "description": "Above Continue: what comes after it, placement for the newly chosen languages. {languages} is joined by commonListSeparator.",
-    "placeholders": {
-      "languages": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerHintBegin": "{count, plural, =1{{languages} starts at the first unit.} other{{languages} start at the first unit.}}",
-  "@pickerHintBegin": {
-    "description": "Above Continue on the page of languages to learn: the languages just chosen that no check follows for, since the learner chose to start at the beginning. {languages} are their names, joined; {count} is how many.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "languages": {
-        "type": "String",
-        "example": "Spanish"
-      }
-    }
-  },
-  "pickerHintWaiting": "{count, plural, =1{Waiting for the first deck of {languages}.} other{Waiting for the first {count} decks of {languages}.}}",
-  "@pickerHintWaiting": {
-    "description": "Above Continue, which is off while a newly chosen language's first decks download. {languages} is joined by commonListSeparator.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      },
-      "languages": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerStopTitle": "Stop learning {language}?",
-  "@pickerStopTitle": {
-    "description": "Title of the dialog when the learner un-ticks a language they learn.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerStopBody": "Your progress is kept ({percent}% of B1), but its decks leave Today. You can add it again any time.",
-  "@pickerStopBody": {
-    "description": "Body of the stop-learning dialog, with the learner's progress toward B1.",
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerStopBodyPlain": "Your progress is kept, but its decks leave Today. You can add it again any time.",
-  "@pickerStopBodyPlain": {
-    "description": "Body of the stop-learning dialog, for a course with no B1 plan."
-  },
-  "pickerStopConfirm": "Stop learning",
-  "@pickerStopConfirm": {
-    "description": "The stop-learning dialog's button that un-ticks the language."
-  },
-  "pickerNoConnection": "No connection.",
-  "@pickerNoConnection": {
-    "description": "Why a language's download stopped, before pickerDecksOnPhone: there is no network."
-  },
-  "pickerDownloadFailed": "{reason} {onPhone}",
-  "@pickerDownloadFailed": {
-    "description": "Under a language's stopped download bar: why it stopped, then how many of its decks are on the phone (pickerDecksOnPhone).",
-    "placeholders": {
-      "reason": {
-        "type": "String"
-      },
-      "onPhone": {
         "type": "String"
       }
     }
@@ -12352,15 +11704,6 @@
   "@pickerCompleteNotationLabel": {
     "description": "What a screen reader reads for the Complete tag (pickerComplete) of a course with no levels, such as the IPA, braille or Morse code."
   },
-  "pickerYouShort": "You: {percent}%",
-  "@pickerYouShort": {
-    "description": "Languages I’m learning: the learner’s own progress on a language’s row, short.",
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      }
-    }
-  },
   "pickerLevelCulture": "Culture",
   "@pickerLevelCulture": {
     "description": "Under the fourth part of a course’s line, after A1, A2 and B1: the culture part of the course, which nothing fills yet (#626)."
@@ -12370,19 +11713,6 @@
     "description": "What a screen reader says for a course’s A1, A2, B1 and culture line. {levels} lists each part with its share, such as A1 60%, A2 0%.",
     "placeholders": {
       "levels": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerUpdateAvailable": "Update available",
-  "@pickerUpdateAvailable": {
-    "description": "The button on a learned language’s row while an update waits for it, shown only then (#626)."
-  },
-  "pickerRemoveLabel": "Remove {language}",
-  "@pickerRemoveLabel": {
-    "description": "The name of the red cross on a learned language’s row, which removes its decks from the phone after asking.",
-    "placeholders": {
-      "language": {
         "type": "String"
       }
     }
@@ -12417,55 +11747,6 @@
   "@deckDownloadsAsking": {
     "description": "The line under the update button while GitHub is asked."
   },
-  "pickerGroupPopular": "Popular · {count}",
-  "@pickerGroupPopular": {
-    "description": "Heading in Languages I’m learning: the most complete courses, with at least A1 written, and how many.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerPopularNote": "most complete, A1 or more",
-  "@pickerPopularNote": {
-    "description": "Beside the Popular heading."
-  },
-  "pickerStepScripts": "Step {number} of {total} · Script",
-  "@pickerStepScripts": {
-    "description": "Top of the language sheet’s script screen.",
-    "placeholders": {
-      "number": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerStepStart": "Step {number} of {total} · Where to start",
-  "@pickerStepStart": {
-    "description": "Top of the language sheet’s placement screen when a script screen came before it.",
-    "placeholders": {
-      "number": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerStepStartOnly": "Where to start",
-  "@pickerStepStartOnly": {
-    "description": "Top of the language sheet’s placement screen when it is the only step."
-  },
-  "pickerSectionLevel": "Level",
-  "@pickerSectionLevel": {
-    "description": "Language sheet: heading above Find my level."
-  },
-  "pickerSectionScripts": "Scripts",
-  "@pickerSectionScripts": {
-    "description": "Language sheet: heading above a learned language’s scripts."
-  },
   "resourceTitle": "Another good way to learn {language}",
   "@resourceTitle": {
     "description": "Language sheet: title of the card that suggests another resource (a game, an app) for learning the language, which the course's file names.",
@@ -12491,267 +11772,6 @@
   "resourceLinkCopied": "Link copied. Paste it in your browser.",
   "@resourceLinkCopied": {
     "description": "Toast when no app on the phone could open a suggested resource's link, so it was copied."
-  },
-  "pickerSectionCourse": "Course",
-  "@pickerSectionCourse": {
-    "description": "Language sheet: heading above the course’s details."
-  },
-  "pickerSectionKnow": "You know it",
-  "@pickerSectionKnow": {
-    "description": "Language sheet: heading above what the learner already knows of the language."
-  },
-  "pickerSectionKnowScript": "You know the script",
-  "@pickerSectionKnowScript": {
-    "description": "Heading on the sheet of a language the learner reads the script of but does not speak, over pickerKnowScript."
-  },
-  "pickerFindBody": "Check where you are in {language} again. Your progress is kept.",
-  "@pickerFindBody": {
-    "description": "Language sheet of a learned language: what Find my level does.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerFindEachScript": "Each script is placed on its own, apart from the language.",
-  "@pickerFindEachScript": {
-    "description": "Added to the line above when the language has several scripts."
-  },
-  "pickerKnowSpeaks": "You speak {language}",
-  "@pickerKnowSpeaks": {
-    "description": "Language sheet of a language the learner knows but cannot read.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerKnowReads": "You speak {language} and read {scripts}",
-  "@pickerKnowReads": {
-    "description": "Language sheet of a language the learner knows and reads. {scripts} lists the scripts read.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      },
-      "scripts": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerKnowScript": "You already read {scripts}",
-  "@pickerKnowScript": {
-    "description": "The sheet of a language the learner reads the script of but does not speak, when choosing what to learn: names the scripts read, joined by commas.",
-    "placeholders": {
-      "scripts": {
-        "type": "String",
-        "example": "Devanagari"
-      }
-    }
-  },
-  "pickerKnowBody": "Learn {language} to add a script you do not read yet, or to learn the language itself. You choose on the next screens.",
-  "@pickerKnowBody": {
-    "description": "Language sheet of a language the learner knows: what learning it offers.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerSheetWritten": "Written toward B1",
-  "@pickerSheetWritten": {
-    "description": "Language sheet: label of how much of the course is written."
-  },
-  "pickerSheetCourseSize": "Course size",
-  "@pickerSheetCourseSize": {
-    "description": "Language sheet: label of the course’s size when it has no B1 plan."
-  },
-  "pickerSheetWrittenValue": "{percent}% · {stage}",
-  "@pickerSheetWrittenValue": {
-    "description": "Language sheet: how much of B1 is written and the course’s stage (Alpha, Beta or Complete).",
-    "placeholders": {
-      "percent": {
-        "type": "int"
-      },
-      "stage": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerSheetScript": "{count, plural, =1{Script} other{Scripts}}",
-  "@pickerSheetScript": {
-    "description": "Language sheet: label of the course’s script or scripts.",
-    "placeholders": {
-      "count": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerSheetSize": "Size",
-  "@pickerSheetSize": {
-    "description": "Language sheet: label of the course’s size on the phone."
-  },
-  "pickerSheetUnits": "Units",
-  "@pickerSheetUnits": {
-    "description": "Language sheet: label of how many units are written."
-  },
-  "pickerUnitsWritten": "{written} of {total} units written",
-  "@pickerUnitsWritten": {
-    "description": "Language sheet: the units of the course’s path written, planned ones counted in the total.",
-    "placeholders": {
-      "written": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerScriptNotLearning": "Not learning this script",
-  "@pickerScriptNotLearning": {
-    "description": "Language sheet of a learned language: a script it is not learning."
-  },
-  "pickerChangeScripts": "Change scripts",
-  "@pickerChangeScripts": {
-    "description": "Language sheet of a language learned: opens the script screen, with the scripts learned now ticked, to add or stop one."
-  },
-  "pickerScriptsLearnt": "{names} ({count}/{total})",
-  "@pickerScriptsLearnt": {
-    "description": "Language sheet of a language learned: one line naming the scripts being learnt, with how many of the language's scripts that is, such as Devanagari (1/2).",
-    "placeholders": {
-      "names": {
-        "type": "String"
-      },
-      "count": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerScriptLearning": "{script} · learning",
-  "@pickerScriptLearning": {
-    "description": "Language sheet of a learned language: a script it is learning.",
-    "placeholders": {
-      "script": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerScriptDecksLearned": "{learned} of {total} script decks learned",
-  "@pickerScriptDecksLearned": {
-    "description": "Language sheet: how many of a script’s decks the learner has learned.",
-    "placeholders": {
-      "learned": {
-        "type": "int"
-      },
-      "total": {
-        "type": "int"
-      }
-    }
-  },
-  "pickerScriptSharedLearning": "{script} is also used by {languages}, which you are learning.",
-  "@pickerScriptSharedLearning": {
-    "description": "Language sheet: a script shared with languages the learner learns.",
-    "placeholders": {
-      "script": {
-        "type": "String"
-      },
-      "languages": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerScriptSharedKnown": "{script} is also used by {languages}, which you know.",
-  "@pickerScriptSharedKnown": {
-    "description": "Language sheet: a script shared with languages the learner knows.",
-    "placeholders": {
-      "script": {
-        "type": "String"
-      },
-      "languages": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerScriptsHeading": "Scripts to learn",
-  "@pickerScriptsHeading": {
-    "description": "Language sheet’s script screen: heading."
-  },
-  "pickerScriptsPickAny": "pick any",
-  "@pickerScriptsPickAny": {
-    "description": "Beside that heading."
-  },
-  "pickerScriptDirection": "{direction, select, rtl{Written right to left.} other{Written left to right.}}",
-  "@pickerScriptDirection": {
-    "description": "Language sheet’s script screen: the direction a script is written in.",
-    "placeholders": {
-      "direction": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerScriptYouRead": "You already read it. Tick it to learn its decks anyway.",
-  "@pickerScriptYouRead": {
-    "description": "Language sheet’s script screen: under a script the learner reads through a language they know."
-  },
-  "pickerScriptsNone": "Leave every box empty to learn with Latin letters only. Words show their reading first, and the script decks are left out.",
-  "@pickerScriptsNone": {
-    "description": "Language sheet’s script screen: what choosing no script does."
-  },
-  "pickerStartLanguage": "{language}, the language",
-  "@pickerStartLanguage": {
-    "description": "Language sheet’s placement screen: heading above the language’s own choice.",
-    "placeholders": {
-      "language": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerStartScript": "{script} script",
-  "@pickerStartScript": {
-    "description": "Language sheet’s placement screen: heading above a script’s choice.",
-    "placeholders": {
-      "script": {
-        "type": "String"
-      }
-    }
-  },
-  "pickerFindLanguageBody": "A short check after Continue places you in the course.",
-  "@pickerFindLanguageBody": {
-    "description": "Language sheet: under Find my level for the language."
-  },
-  "pickerFindScriptBody": "A short check places you in the script decks.",
-  "@pickerFindScriptBody": {
-    "description": "Language sheet: under Find my level for a script."
-  },
-  "pickerStartBeginning": "Start at the beginning",
-  "@pickerStartBeginning": {
-    "description": "Language sheet: the choice to start without a check."
-  },
-  "pickerBeginLanguageBody": "No check: begin with the first unit.",
-  "@pickerBeginLanguageBody": {
-    "description": "Language sheet: under Start at the beginning for the language."
-  },
-  "pickerBeginScriptBody": "No check: begin with the first letters.",
-  "@pickerBeginScriptBody": {
-    "description": "Language sheet: under Start at the beginning for a script."
-  },
-  "pickerStartSeparately": "Your answer for each script is kept for when scripts can be placed on their own. For now the check places the language as a whole.",
-  "@pickerStartSeparately": {
-    "description": "Language sheet’s placement screen when several scripts were chosen."
-  },
-  "pickerStartApplied": "Applied when you press Continue on the list. You can find your level later from this sheet.",
-  "@pickerStartApplied": {
-    "description": "Language sheet’s placement screen: when the answers take effect."
-  },
-  "pickerNext": "Next",
-  "@pickerNext": {
-    "description": "Language sheet: the button to the next screen."
-  },
-  "pickerLearnThis": "Learn this language",
-  "@pickerLearnThis": {
-    "description": "Language sheet: the button fixed at the bottom of a language not learned yet."
   },
   "deckVoiceBackup": "{tag} · not on this phone. The {backup} voice says it instead, from the card’s other spelling",
   "@deckVoiceBackup": {
@@ -14395,16 +13415,6 @@
   "languagesSectionLearning": "Learning · {count}",
   "@languagesSectionLearning": {
     "description": "Heading of the languages with a Learn skill. {count} is how many.",
-    "placeholders": {
-      "count": {
-        "type": "int",
-        "example": "3"
-      }
-    }
-  },
-  "languagesSectionKnow": "Know · {count}",
-  "@languagesSectionKnow": {
-    "description": "Heading of the languages with Know skills and none to Learn. {count} is how many.",
     "placeholders": {
       "count": {
         "type": "int",
@@ -21704,5 +20714,350 @@
         "type": "String"
       }
     }
+  },
+  "restartSetup": "Go through onboarding again",
+  "@restartSetup": {
+    "description": "Row at the foot of the Languages page: go through the first launch setup again."
+  },
+  "restartSetupSub": "You will not lose progress.",
+  "@restartSetupSub": {
+    "description": "Under that row: going through setup again loses nothing."
+  },
+  "setupStep": "Step {step} of {total}",
+  "@setupStep": {
+    "description": "Screen-reader label of the progress bar of setup: which of its questions this is.",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "setupAppLanguage": "Choose the app’s language",
+  "@setupAppLanguage": {
+    "description": "Setup, first question: which language the app is in."
+  },
+  "setupNoApp": "The app isn’t in {language} yet",
+  "@setupNoApp": {
+    "description": "Over a crossed out language: the phone is set to it, and the app is not written in it. {language} is that language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "setupExplain": "Should lessons be explained in {language} too?",
+  "@setupExplain": {
+    "description": "Setup question: whether lessons are explained in the app’s language. {language} is that language, in its own name.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "setupExplainSub": "You can change this for any course, any time.",
+  "@setupExplainSub": {
+    "description": "Under that question: the answer can be changed later."
+  },
+  "setupYes": "Yes, in {language}",
+  "@setupYes": {
+    "description": "Answer: lessons explained in the app’s language. {language} is that language, in its own name.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "setupOther": "In another language I read",
+  "@setupOther": {
+    "description": "Answer: lessons explained in another language the learner reads."
+  },
+  "setupSomeCourses": "{total, plural, =1{{count} of {total} course is made in it so far} other{{count} of {total} courses are made in it so far}}",
+  "@setupSomeCourses": {
+    "description": "On a language that explains lessons: how many courses are made in it.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "setupAllCourses": "{count, plural, =1{The one course is made in it} other{All {count} courses are made in it}}",
+  "@setupAllCourses": {
+    "description": "Under “Yes”: every course is made in this language.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "setupPartCourses": "{rest, plural, =1{{count} of {total} courses are made in it. The other one is explained in English, and says so before you add it.} other{{count} of {total} courses are made in it. The other {rest} are explained in English, and each says so before you add it.}}",
+  "@setupPartCourses": {
+    "description": "Under “Yes”: {count} of {total} courses are made in this language, the other {rest} are explained in English.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "rest": {
+        "type": "int"
+      }
+    }
+  },
+  "setupNoCourses": "No course is explained in {language} yet",
+  "@setupNoCourses": {
+    "description": "Setup question heading where no course is explained in the app’s language. {language} is that language, in its own name.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "setupPickRead": "Which of these can you read?",
+  "@setupPickRead": {
+    "description": "Under that heading, over the languages that explain."
+  },
+  "setupReadNone": "I read none of these",
+  "@setupReadNone": {
+    "description": "Answer: the learner reads none of the languages that explain."
+  },
+  "setupNoneRead": "Lessons come in English, with sound for every word.",
+  "@setupNoneRead": {
+    "description": "What happens for a learner who reads none of them."
+  },
+  "setupWhichExplains": "Explain lessons in",
+  "@setupWhichExplains": {
+    "description": "Heading over the languages that may explain lessons."
+  },
+  "setupNeedRead": "Say which you can read",
+  "@setupNeedRead": {
+    "description": "Why the button is off: say which languages you read."
+  },
+  "setupNeedYes": "Can’t read these? Choose “Yes”",
+  "@setupNeedYes": {
+    "description": "Why the button is off: every language was answered and none can explain."
+  },
+  "setupNeedAnswer": "Answer the question first",
+  "@setupNeedAnswer": {
+    "description": "Why the button is off: a question under a course is open."
+  },
+  "setupKnown": "What languages do you know?",
+  "@setupKnown": {
+    "description": "Setup question: the languages the learner knows."
+  },
+  "setupKnownSub": "Check the levels, then add any other language you know, even a little.",
+  "@setupKnownSub": {
+    "description": "Under that question."
+  },
+  "setupStartAt": "We start at “I get by”. Tap to change.",
+  "@setupStartAt": {
+    "description": "On the app language’s card: it starts at “I get by” until changed."
+  },
+  "setupNeedLevel": "What can you do in {language}? Choose a level, or remove it.",
+  "@setupNeedLevel": {
+    "description": "On the card of a language added with no level: it must have one. {language} is that language, in its own name.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "setupOthers": "Any others?",
+  "@setupOthers": {
+    "description": "Heading over languages offered to add."
+  },
+  "setupAnother": "Another language",
+  "@setupAnother": {
+    "description": "Button that searches for a language to add."
+  },
+  "setupLearn": "What do you want to learn?",
+  "@setupLearn": {
+    "description": "Setup question: what to learn."
+  },
+  "setupNeedLearn": "Choose a language to learn",
+  "@setupNeedLearn": {
+    "description": "Why the button is off: nothing to learn is chosen."
+  },
+  "setupCheck": "Check your choices",
+  "@setupCheck": {
+    "description": "Setup’s last step: a summary of every answer."
+  },
+  "setupCheckSub": "You can change all of this in one place: Languages.",
+  "@setupCheckSub": {
+    "description": "Under that: where these can be changed later."
+  },
+  "setupSize": "{size} to download",
+  "@setupSize": {
+    "description": "How much the chosen courses will download. {size} is a size such as 3.4 MB.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "setupAlsoLater": "Dictionaries, daily facts and some reading passages are in English where nothing else is made.",
+  "@setupAlsoLater": {
+    "description": "Note: parts of the app that are in English where lessons are explained in another language."
+  },
+  "setupStart": "Start learning",
+  "@setupStart": {
+    "description": "Setup’s last button: saves the answers and starts."
+  },
+  "setupStartNamed": "Start {course}",
+  "@setupStartNamed": {
+    "description": "Button that opens a course once its first lessons are here. {course} is its name.",
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "setupListen": "Hear this read aloud",
+  "@setupListen": {
+    "description": "Tooltip of the speaker button that reads a heading aloud."
+  },
+  "setupSafe": "Nothing changes until you save. You will not lose progress.",
+  "@setupSafe": {
+    "description": "Note at the top of setup gone through again: nothing is lost."
+  },
+  "setupStraight": "Go straight to the last step",
+  "@setupStraight": {
+    "description": "Chip on that note: skip to the summary."
+  },
+  "setupWas": "Was: {value}",
+  "@setupWas": {
+    "description": "Beside a changed answer: what it was. {value} is that.",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "setupChanged": "Changed",
+  "@setupChanged": {
+    "description": "Mark on an answer that differs from what is saved."
+  },
+  "setupNew": "New",
+  "@setupNew": {
+    "description": "Mark on a language or course that was not there before."
+  },
+  "setupStopped": "You stop learning it. Its decks leave the phone; you will not lose progress.",
+  "@setupStopped": {
+    "description": "Under a course taken off in setup gone through again."
+  },
+  "setupPutBack": "Put back",
+  "@setupPutBack": {
+    "description": "Button that undoes taking a course off."
+  },
+  "setupSave": "Save changes",
+  "@setupSave": {
+    "description": "Last button of setup gone through again, when something changed."
+  },
+  "setupSaved": "Saved",
+  "@setupSaved": {
+    "description": "Said after those changes are saved."
+  },
+  "setupNothingChanged": "Nothing has changed.",
+  "@setupNothingChanged": {
+    "description": "On the last step of setup gone through again, when nothing differs."
+  },
+  "discardTitle": "Discard your changes?",
+  "@discardTitle": {
+    "description": "Dialog title: closing setup with changes not saved."
+  },
+  "discardBody": "Everything stays as it was.",
+  "@discardBody": {
+    "description": "Body of that dialog."
+  },
+  "discard": "Discard",
+  "@discard": {
+    "description": "Button that throws the changes away."
+  },
+  "keepEditing": "Keep editing",
+  "@keepEditing": {
+    "description": "Button that goes back to changing the answers."
+  },
+  "listGetting": "Getting the list of courses…",
+  "@listGetting": {
+    "description": "While the list of courses is being fetched on the first launch."
+  },
+  "listFailed": "Couldn’t get the list of courses",
+  "@listFailed": {
+    "description": "The list of courses could not be fetched."
+  },
+  "listFailedSub": "The list needs the internet the first time. Your answers so far are kept.",
+  "@listFailedSub": {
+    "description": "Under that: why, and that nothing is lost."
+  },
+  "firstGetting": "Getting your first lessons",
+  "@firstGetting": {
+    "description": "Heading of the screen after setup while the first lessons download."
+  },
+  "firstGettingSub": "Start as soon as they are here. The rest comes while you learn.",
+  "@firstGettingSub": {
+    "description": "Under that."
+  },
+  "firstReady": "Your first lessons are here",
+  "@firstReady": {
+    "description": "Heading once the first lessons are on the phone."
+  },
+  "firstReadySub": "The rest comes while you learn.",
+  "@firstReadySub": {
+    "description": "Under that."
+  },
+  "firstSize": "{done} of {total}",
+  "@firstSize": {
+    "description": "How much of a course has arrived, both sizes such as 3.4 MB.",
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "firstWaiting": "Downloading…",
+  "@firstWaiting": {
+    "description": "The button, off, while the first lessons download."
+  },
+  "firstOffline": "No internet",
+  "@firstOffline": {
+    "description": "Heading of that screen with no internet."
+  },
+  "firstOfflineSub": "Your answers are saved. The download starts by itself when you are back online.",
+  "@firstOfflineSub": {
+    "description": "Under that."
+  },
+  "firstStopped": "The download stopped",
+  "@firstStopped": {
+    "description": "Heading of that screen when the download failed."
+  },
+  "firstStoppedSub": "Your answers are saved, and what has arrived stays.",
+  "@firstStoppedSub": {
+    "description": "Under that."
+  },
+  "firstNoSpace": "Not enough space on the phone",
+  "@firstNoSpace": {
+    "description": "Heading of that screen when the phone is full."
+  },
+  "firstNoSpaceSub": "This needs {size}. Free some space, then try again.",
+  "@firstNoSpaceSub": {
+    "description": "Under that. {size} is what is needed, such as 3.4 MB.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "firstChange": "Change my answers",
+  "@firstChange": {
+    "description": "Button under the download that goes back to the answers."
   }
 }

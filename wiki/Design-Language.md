@@ -9,9 +9,9 @@ built 2026-12-25; section 7 says where the build differs.
 >
 > Owner, 2026-12-25
 
-The source is [language-selection.html](../docs/mockups/language-selection.html)
-(`.cc`, `.cch`, `.ccs`, `.set`, `.pair`, `.g`, `.r`, `.c`, `.st`, `.sheet`,
-`.btn`). The values are copied here because that file is removed once built.
+The source was the approved mockup `language-selection.html` (`.cc`, `.cch`,
+`.ccs`, `.set`, `.pair`, `.g`, `.r`, `.c`, `.st`, `.sheet`, `.btn`), removed
+once the setup was built (git history). The values are copied here.
 
 Colours are solid: the mockup's header gradient is a solid `secondaryContainer`
 band. No new mockup is made.

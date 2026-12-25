@@ -10,7 +10,8 @@ class StoredSettings {
     : _saved = inDatabase {
     settings
       ..addListener(_save)
-      ..todaySummaryChanges.addListener(_save);
+      ..todaySummaryChanges.addListener(_save)
+      ..setupDraftChanges.addListener(_save);
   }
 
   /// The settings stored in [db], with the defaults for any not stored yet.
@@ -35,12 +36,14 @@ class StoredSettings {
   /// Completes once every change so far is in the database.
   Future<void> flush() => _writes;
 
-  /// Every setting, and the Today summary beside them: a cache of this
-  /// build, so it is stored here and never in a backup (#875).
+  /// Every setting, and beside them what a backup leaves out: the Today
+  /// summary, a cache of this build (#875), and setup not yet finished
+  /// (ADR-0064).
   static Map<String, String> _snapshot(SettingsNotifier settings) =>
       <String, String>{
         ...settings.toStored(),
         SettingsNotifier.todaySummaryKey: settings.todaySummary ?? '',
+        SettingsNotifier.setupDraftKey: settings.setupDraft ?? '',
       };
 
   void _save() {

@@ -53,11 +53,24 @@ Future<void> showDeckUpdatesSheet(
   Map<String, String> names,
 ) => _sheet(context, _DeckUpdatesSheet(names: names));
 
-/// "Add a language you know": picking one opens its page.
+/// "Add a language you know": picking one opens its page, or, in setup,
+/// calls [onPick], with [listed] and [learning] as answered so far.
 Future<void> showAddKnownSheet(
   BuildContext context,
-  List<SpokenLanguage> all,
-) => _sheet(context, _AddKnownSheet(all: all, page: context));
+  List<SpokenLanguage> all, {
+  ValueChanged<LanguageView>? onPick,
+  Set<String>? listed,
+  Set<String>? learning,
+}) => _sheet(
+  context,
+  _AddKnownSheet(
+    all: all,
+    page: context,
+    onPick: onPick,
+    listed: listed,
+    learning: learning,
+  ),
+);
 
 /// A sheet's title with its Close button, then [children], which scroll.
 class _SheetBody extends StatelessWidget {
@@ -263,9 +276,18 @@ class _DeckUpdatesSheet extends StatelessWidget {
 }
 
 class _AddKnownSheet extends StatefulWidget {
-  const _AddKnownSheet({required this.all, required this.page});
+  const _AddKnownSheet({
+    required this.all,
+    required this.page,
+    this.onPick,
+    this.listed,
+    this.learning,
+  });
 
   final List<SpokenLanguage> all;
+  final ValueChanged<LanguageView>? onPick;
+  final Set<String>? listed;
+  final Set<String>? learning;
 
   /// The page under the sheet, which the language's page is opened from.
   final BuildContext page;
@@ -337,6 +359,7 @@ class _AddKnownSheetState extends State<_AddKnownSheet> {
 
   Future<void> _pick(LanguageView view) async {
     Navigator.of(context).pop();
+    if (widget.onPick case final pick?) return pick(view);
     await showLanguagePage(widget.page, widget.all, view);
   }
 
@@ -347,14 +370,18 @@ class _AddKnownSheetState extends State<_AddKnownSheet> {
     final theme = Theme.of(context);
     final query = _search.text.trim();
     final views = languageViews(state, widget.all);
-    final listed = <String>{
-      for (final v in views)
-        if (state.listsLanguage(v.language)) v.code,
-    };
-    final learning = <String>{
-      for (final v in views)
-        if (state.skillsOf(v.language).anyLearn) v.code,
-    };
+    final listed =
+        widget.listed ??
+        <String>{
+          for (final v in views)
+            if (state.listsLanguage(v.language)) v.code,
+        };
+    final learning =
+        widget.learning ??
+        <String>{
+          for (final v in views)
+            if (state.skillsOf(v.language).anyLearn) v.code,
+        };
     final matching = query.isEmpty
         ? <LanguageView>[
             for (final v in views)

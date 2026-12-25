@@ -2,7 +2,6 @@ import '../core/decks/deck_index.dart';
 import '../core/decks/language_catalog.dart';
 import '../core/decks/language_summary.dart' show SummaryCourse;
 import '../core/models/deck.dart';
-import '../core/private/private_ids.dart' show coreIdOfDeck;
 import 'app_state.dart';
 import 'course_explaining.dart';
 import 'deck_catalog.dart';
@@ -281,7 +280,7 @@ Set<String> _learnedCardsOf(AppState state) => <String>{
     if (value.repetitions > 0) key.cardId,
 };
 
-/// The script test (#554), as the language picker reads it of the app.
+/// A course's script lessons (#554).
 extension ScriptLessons on AppState {
   /// [language]'s script lessons in its course explained in [native], or the
   /// language it is now: the decks its path marks as needing the alphabet
@@ -299,55 +298,9 @@ extension ScriptLessons on AppState {
     ];
   }
 
-  /// Whether [language]'s script lessons are skipped: each placed, as a
-  /// passed script test places them.
+  /// Whether [language]'s script lessons are skipped: each placed.
   bool scriptLessonsSkipped(String language, {String? native}) {
     final lessons = scriptLessons(language, native: native);
     return lessons.isNotEmpty && lessons.every(isPlaced);
-  }
-
-  /// Skips [language]'s script lessons, placing them as known, after a
-  /// passed script test; or, after a failed one, teaches them again.
-  void skipScriptLessons(String language, bool skip, {String? native}) {
-    final ids = <String>{
-      for (final entry in scriptLessons(language, native: native)) entry.id,
-    };
-    final placed = settings.placedDecks;
-    // Another language's layers of them too, which stand for these
-    // ([AppState.isPlaced]).
-    final cores = <String>{for (final id in ids) ?coreIdOfDeck(id)};
-    settings.placedDecks = skip
-        ? <String>{...placed, ...ids}
-        : <String>{
-            for (final id in placed)
-              if (!ids.contains(id) && !cores.contains(coreIdOfDeck(id))) id,
-          };
-  }
-
-  /// How far the learner is through [language]'s script lessons (#626): how
-  /// many of them there are, how many have every card learned, and the share
-  /// of their cards learned, 0–1. Null while the lessons are not on the
-  /// phone.
-  ({int decks, int learnedDecks, double share})? scriptProgress(
-    String language,
-  ) {
-    final lessons = scriptLessons(language);
-    if (lessons.isEmpty) return null;
-    final learned = _learnedCardsOf(this);
-    var cards = 0;
-    var known = 0;
-    var done = 0;
-    for (final entry in lessons) {
-      final ids = <String>[for (final card in entry.cards) card.id];
-      final got = ids.where(learned.contains).length;
-      cards += ids.length;
-      known += got;
-      if (ids.isNotEmpty && got == ids.length) done++;
-    }
-    return (
-      decks: lessons.length,
-      learnedDecks: done,
-      share: cards == 0 ? 0 : known / cards,
-    );
   }
 }

@@ -1,6 +1,6 @@
 // The Languages pages (#907, wiki/Plan-Language-Selection.md): a card for each
-// course learned, a page for each language, the setup's pills, and the rows of
-// the setup's list. Behaviour a learner sees, at 1.4x text in light and dark.
+// course learned, a page for each language, and the skill pills. Behaviour a
+// learner sees, at 1.4x text in light and dark.
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/settings.dart';
@@ -70,42 +70,6 @@ Future<void> openDetails(WidgetTester tester, String code) async {
 Future<void> openKnown(WidgetTester tester, String code) async {
   await tapKey(tester, 'languages-known');
   await tapKey(tester, 'known-$code');
-}
-
-/// The setup's row of [code], with its skill chips, on its own.
-Future<void> pumpRow(
-  WidgetTester tester,
-  AppState state,
-  String code, {
-  ThemeMode mode = ThemeMode.light,
-}) {
-  usePhone(tester, textScale: 1.4);
-  return pumpScreen(
-    tester,
-    Scaffold(
-      body: Builder(
-        builder: (context) {
-          final view = languageViews(
-            state,
-            pickerSpokenList,
-          ).firstWhere((v) => v.code == code);
-          return ListView(
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            children: <Widget>[
-              LanguageRow(
-                key: ValueKey<String>('language-$code'),
-                view: view,
-                skills: state.skillsOf(view.language),
-                onTap: () {},
-              ),
-            ],
-          );
-        },
-      ),
-    ),
-    state: state,
-    themeMode: mode,
-  );
 }
 
 /// The setup's pills for [code] over the page.
@@ -302,113 +266,7 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('the skill chips are as wide as their icons and share lines, at '
-      '1.4x text', (tester) async {
-    await pumpRow(tester, learner(), 'es');
-    final row = find.byKey(const ValueKey<String>('language-es'));
-    final chips = find.descendant(of: row, matching: find.byType(SkillBadge));
-    // One Spoken pill and one pill for the Latin script.
-    expect(chips, findsNWidgets(2));
-    final rowWidth = tester.getSize(row).width;
-    final tops = <double>{};
-    for (var i = 0; i < 2; i++) {
-      final size = tester.getSize(chips.at(i));
-      expect(size.width, lessThan(rowWidth / 3), reason: 'chip $i');
-      tops.add(tester.getTopLeft(chips.at(i)).dy);
-    }
-    expect(tops.length, 1, reason: 'the two chips share a line');
-  });
-
   for (final mode in <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {
-    testWidgets('a Hindustani row shows the skill icons at Learn and tells '
-        'its two scripts apart by their letters, at 1.4x in ${mode.name}', (
-      tester,
-    ) async {
-      // Skills are read only while they agree with the learned list, so
-      // Hindustani, with Learn skills, is a language this profile learns.
-      final state = AppState.test(
-        settings: SettingsNotifier(
-          spokenLanguages: const <String>['en'],
-          learningLanguages: const <String>['es', 'hi'],
-          learningChosen: true,
-        )..scriptsRead = <String, bool>{'en': true},
-      );
-      state.settings.setLanguageSkills('hi', <String, String>{
-        'speak': 'learn',
-        'hear': 'learn',
-        'read:devanagari': 'learn',
-        'write:devanagari': 'learn',
-        'read:perso_arabic': 'learn',
-      });
-      await pumpRow(tester, state, 'hi', mode: mode);
-      final row = find.byKey(const ValueKey<String>('language-hi'));
-      final chips = find.descendant(of: row, matching: find.byType(SkillBadge));
-      // Spoken, Devanagari and Perso-Arabic.
-      expect(chips, findsNWidgets(3));
-      Finder icon(int i, SkillKind k) => find.descendant(
-        of: chips.at(i),
-        matching: find.byKey(ValueKey<String>('pill-icon-${k.name}')),
-      );
-      expect(icon(0, SkillKind.hear), findsOneWidget);
-      expect(icon(0, SkillKind.speak), findsOneWidget);
-      expect(
-        find.descendant(
-          of: chips.at(0),
-          matching: find.byKey(const ValueKey<String>('pill-mark-learn')),
-        ),
-        findsOneWidget,
-      );
-      expect(icon(1, SkillKind.read), findsOneWidget);
-      expect(icon(1, SkillKind.write), findsOneWidget);
-      // Perso-Arabic is at Learn too: its eye and keyboard, with the cap.
-      expect(icon(2, SkillKind.read), findsOneWidget);
-      expect(icon(2, SkillKind.write), findsOneWidget);
-      expect(
-        find.descendant(
-          of: chips.at(2),
-          matching: find.byKey(const ValueKey<String>('pill-mark-learn')),
-        ),
-        findsOneWidget,
-      );
-      String glyph(int i) => tester
-          .widget<Text>(
-            find.descendant(
-              of: chips.at(i),
-              matching: find.byKey(const ValueKey<String>('pill-glyph')),
-            ),
-          )
-          .data!;
-      expect(
-        find.descendant(
-          of: chips.at(0),
-          matching: find.byKey(const ValueKey<String>('pill-glyph')),
-        ),
-        findsNothing,
-      );
-      // The first letter of each script's sample word (नमस्ते, شکریہ).
-      expect(glyph(1), 'न');
-      expect(glyph(2), 'ش');
-      expect(glyph(1), isNot(glyph(2)));
-      // The two script chips carry their own names, so a screen reader tells
-      // them apart.
-      final handle = tester.ensureSemantics();
-      expect(
-        find.bySemanticsLabel(RegExp('Script Devanagari')),
-        findsOneWidget,
-      );
-      expect(
-        find.bySemanticsLabel(RegExp('Script Perso-Arabic')),
-        findsOneWidget,
-      );
-      handle.dispose();
-      // Three wider chips still fit the row: they wrap, none overflows.
-      final rowWidth = tester.getSize(row).width;
-      for (var i = 0; i < 3; i++) {
-        expect(tester.getSize(chips.at(i)).width, lessThan(rowWidth));
-      }
-      expect(tester.takeException(), isNull);
-    });
-
     testWidgets('the sheet pills for a script show no letter and Learn as '
         'the cap alone, at 1.4x in ${mode.name}', (tester) async {
       final state = await pumpLanguages(tester, mode: mode);

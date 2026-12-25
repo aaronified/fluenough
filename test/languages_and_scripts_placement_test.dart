@@ -13,6 +13,7 @@ import 'package:fluenough/app/placement_credit.dart';
 import 'package:fluenough/app/placement_plan.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/data/spoken_languages.dart';
+import 'package:fluenough/core/languages/setup_draft.dart';
 import 'package:fluenough/core/models/card.dart' as model;
 import 'package:fluenough/core/models/deck.dart';
 import 'package:fluenough/core/models/drill_mode.dart';
@@ -22,7 +23,6 @@ import 'package:fluenough/core/speech/speech_engine.dart';
 import 'package:fluenough/features/drill/choice_tile.dart';
 import 'package:fluenough/features/drill/rearrange_drill.dart' show WordTile;
 import 'package:fluenough/features/placement/find_level_declaration.dart';
-import 'package:fluenough/features/placement/language_picker_page.dart';
 import 'package:fluenough/features/placement/onboarding_placement.dart';
 import 'package:fluenough/features/placement/placement_page.dart';
 import 'package:fluenough/features/placement/placement_questions.dart';
@@ -47,22 +47,54 @@ import 'support/languages_and_scripts_shared.dart';
 /// Choosing what to learn and placement (#117, ADR-0013), from first launch
 /// and from Settings.
 
-/// The app on first launch after the languages the learner speaks, on the
-/// bundled decks unless [decks] is given.
+/// The app on its first launch at what to learn, for a learner who knows
+/// [spoken], on the bundled decks unless [decks] is given.
 Future<AppState> pumpFirstLaunch(
   WidgetTester tester, {
   DeckSource? decks,
+  List<String> spoken = const <String>['en'],
 }) async {
-  final state = AppState.test(
-    decks: decks,
-    settings: SettingsNotifier(spokenLanguages: const <String>['en']),
-  );
+  usePhone(tester);
+  final settings = SettingsNotifier()
+    ..setupDraft =
+        (SetupDraft()
+              ..step = SetupSteps.learn
+              ..app = 'en'
+              ..settledApp = 'en'
+              ..answer = SetupAnswer.yes
+              ..explain = 'en'
+              ..known.addAll(<String, Map<String, int>>{
+                for (final code in spoken)
+                  code: <String, int>{'speak': 2, 'hear': 2},
+              }))
+            .toJson();
+  final state = AppState.test(decks: decks, settings: settings);
   addTearDown(state.dispose);
   await tester.pumpWidget(
     withLanguageList(FluenoughApp(key: UniqueKey(), state: state)),
   );
   await tester.pumpAndSettle();
   return state;
+}
+
+/// Picks [code] on the step of what to learn, in every script it is written
+/// in where that is asked, and goes to the summary and Start.
+Future<void> startLearning(WidgetTester tester, String code) async {
+  final row = find.byKey(ValueKey<String>('add-$code'));
+  await scrollListTo(tester, row);
+  await tester.ensureVisible(row);
+  await tester.pumpAndSettle();
+  await tester.tap(row);
+  await tester.pumpAndSettle();
+  final both = find.byKey(const ValueKey<String>('script-both'));
+  if (both.evaluate().isNotEmpty) {
+    await tester.tap(both);
+    await tester.pumpAndSettle();
+  }
+  for (var i = 0; i < 2; i++) {
+    await tester.tap(find.byKey(const ValueKey<String>('setup-next')));
+    await tester.pumpAndSettle();
+  }
 }
 
 /// The earlier level check, [PlacementPage], over a blank page, for a learner
@@ -212,39 +244,6 @@ bool questionShown() =>
 /// script, "Find my level" keeps a passed script test, and a chosen
 /// language's choices survive closing its sheet.
 
-/// A learner who speaks [spoken], learning [learning] (none chosen yet when
-/// empty).
-Future<AppState> pumpPickerLanguagesLearningFixes(
-  WidgetTester tester, {
-  List<String> spoken = const <String>['en'],
-  List<String> learning = const <String>[],
-  Set<String> noAlphabet = const <String>{},
-}) async {
-  usePhone(tester);
-  tester.view.physicalSize = const Size(390 * 3, 6000 * 3);
-  final state = AppState.test(
-    settings: SettingsNotifier(
-      spokenLanguages: spoken,
-      learningLanguages: learning,
-      learningChosen: learning.isNotEmpty,
-      noAlphabet: noAlphabet,
-    ),
-  );
-  addTearDown(state.dispose);
-  await pumpScreen(
-    tester,
-    KeyedSubtree(
-      key: UniqueKey(),
-      child: LanguagePickerPage(
-        firstRun: learning.isEmpty,
-        spokenList: pickerSpokenList,
-      ),
-    ),
-    state: state,
-  );
-  return state;
-}
-
 // From scripts_learned_test.dart.
 /// The scripts a language is learned in, one set per language (#623): kept,
 /// restored, and read from the old yes or no.
@@ -348,17 +347,15 @@ void main() {
         final state = await pumpFirstLaunch(tester);
         final l10n = l10nOf(tester);
 
-        expect(find.text(l10n.learnTitle), findsOneWidget);
+        expect(find.text(l10n.setupLearn), findsOneWidget);
         expect(find.byType(AppShell), findsNothing);
-        final go = find.widgetWithText(FilledButton, l10n.commonContinue);
+        final go = find.byKey(const ValueKey<String>('setup-next'));
         expect(tester.widget<FilledButton>(go).onPressed, isNull);
 
-        // Where to start is asked in the language's sheet (#626): from the
-        // beginning, so placement has nothing to ask.
-        await pickLanguage(tester, 'hi', begin: true);
-        expect(isPicked(tester, 'hi'), isTrue);
-        await tester.tap(go);
-        await tester.pumpAndSettle();
+        // Where to start is asked after Start (#2416): from the beginning,
+        // so placement has nothing to ask.
+        await startLearning(tester, 'hi');
+        await tapText(tester, l10n.placementStartAtBeginning);
         expect(find.byType(OnboardingPlacementOffer), findsNothing);
         expect(find.byType(AppShell), findsOneWidget);
         expect(state.settings.learningLanguages, <String>['hi']);
@@ -1630,32 +1627,19 @@ void main() {
   group('Find my level', () {
     group('a language the learner speaks', () {
       testWidgets(
-        'a language is offered its level check when Find my level is chosen, '
-        'and not when starting at the beginning',
+        'a language the learner speaks is offered its level check after '
+        'setup, like any other',
         (tester) async {
-          final state = await pumpPickerLanguagesLearningFixes(
-            tester,
-            spoken: const <String>['en', 'hi'],
-          );
-          final l10n = l10nOf(tester);
-          await pickLanguage(tester, 'hi');
-          await tester.tap(find.text(l10n.commonContinue));
-          await tester.pumpAndSettle();
-          expect(state.settings.placementOffers, <String>['hi']);
-          expect(state.settings.learningLanguages, contains('hi'));
-          expect(state.settings.placedDecks, isEmpty);
-
-          {
-            final state = await pumpPickerLanguagesLearningFixes(
+          for (final code in <String>['hi', 'es']) {
+            final state = await pumpFirstLaunch(
               tester,
-              spoken: const <String>['en', 'es'],
+              spoken: <String>['en', code],
             );
-            final l10n = l10nOf(tester);
-            await pickLanguage(tester, 'es', begin: true);
-            await tester.tap(find.text(l10n.commonContinue));
-            await tester.pumpAndSettle();
-            expect(state.settings.placementOffers, isEmpty);
-            expect(state.settings.learningLanguages, contains('es'));
+            await startLearning(tester, code);
+            expect(state.settings.placementOffers, <String>[code]);
+            expect(state.settings.learningLanguages, contains(code));
+            expect(state.settings.placedDecks, isEmpty);
+            expect(find.byType(OnboardingPlacementOffer), findsOneWidget);
           }
         },
       );

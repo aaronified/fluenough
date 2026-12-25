@@ -10,6 +10,7 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/course_explaining.dart';
 import '../../app/language_skills.dart';
+import '../../app/learner_reading.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../core/decks/deck_index.dart';
 import '../../core/languages/explaining.dart';
@@ -91,17 +92,19 @@ String languageTitle(
 }
 
 /// Why [course] is explained in [use]: nothing where it is the usual
-/// language.
+/// language. In setup, [reading] is what has been answered so far.
 String explainWhyLine(
   AppLocalizations l10n,
   AppState state,
   List<SpokenLanguage> all,
   String course,
-  String use,
-) {
-  final usual = explainerName(state, all, state.usualExplaining);
+  String use, {
+  LearnerReading? reading,
+}) {
+  final learner = reading ?? SavedReading(state);
+  final usual = explainerName(state, all, learner.usualExplaining);
   final used = explainerName(state, all, use);
-  return switch (state.whyExplained(course, use)) {
+  return switch (learner.whyExplained(course, use)) {
     ExplainWhy.ownChoice => l10n.explainYourChoice,
     ExplainWhy.self => l10n.explainSelf,
     ExplainWhy.usual => '',
