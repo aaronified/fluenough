@@ -3,6 +3,8 @@
 /// what they saw.
 library;
 
+import 'dart:ui' show Locale;
+
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/language_migration.dart';
@@ -23,8 +25,10 @@ cards:
   - { id: ta-bn-0001, target: "அ", native: "a (bn)", reading: "a" }
 ''';
 
+/// A learner who speaks Bengali and English, with the app in English.
 SettingsNotifier _learns([List<String> learning = const <String>['hi']]) =>
     SettingsNotifier(
+      appLocale: const Locale('en'),
       spokenLanguages: const <String>['bn', 'en'],
       learningLanguages: learning,
     );
