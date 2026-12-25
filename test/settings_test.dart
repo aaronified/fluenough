@@ -634,10 +634,10 @@ void main() {
       final hindi = lookupAppLocalizations(const Locale('hi'));
       await choose('app-language-hi');
       expect(used(), const Locale('hi'));
-      expect(
-        find.text(hindi.toastAppAndLessons(hindi.localeOwnName)),
-        findsOneWidget,
-      );
+      // Lessons stay in the language they were explained in, so the message
+      // says the app's language changed and not the lessons'.
+      expect(state.settings.explainingLanguage, 'en');
+      expect(find.text(hindi.toastApp(hindi.localeOwnName)), findsOneWidget);
 
       await choose('app-language-phone');
       expect(state.settings.appLocale, isNull);

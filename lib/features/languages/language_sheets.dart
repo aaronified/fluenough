@@ -147,6 +147,8 @@ class _AppLanguageSheet extends StatelessWidget {
           ? said.toastAppAndLessons(name)
           : said.toastApp(name),
       actionLabel: said.commonUndo,
+      // The card that offers to move the lessons is at the top.
+      atBottom: state.appLanguageAsk != null,
       onAction: () {
         settings.appLocale = chosen;
         before();
