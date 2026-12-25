@@ -88,29 +88,43 @@ class LanguagePath with _B1Plan {
     return '$prefix-$native-${coreId.substring(prefix.length + 1)}';
   }
 
-  /// The path as a learner from [native] is taught it: each core id
-  /// becomes the course's deck for it, kept where [exists] says the
-  /// catalog has that deck. A written unit left with none is not taught,
-  /// as a planned unit is not, and its [plan] entry is coming.
+  /// The path as a learner from [native] is taught it, from that language's
+  /// decks alone ([forCourse]).
   CoursePath forNative(
     String native, {
     required bool Function(String deckId) exists,
+  }) => forCourse(<String>[native], exists: exists);
+
+  /// The path as a course is taught it: each core id becomes the deck of the
+  /// first of [natives] that [exists] says the catalog has, so that a unit not
+  /// written in the language that explains the course is taught in another
+  /// (ADR-0064). The first of [natives], which is not empty, is the course's
+  /// own ([CoursePath.native]). A written unit left with none is not taught,
+  /// as a planned unit is not, and its [plan] entry is coming.
+  CoursePath forCourse(
+    List<String> natives, {
+    required bool Function(String deckId) exists,
   }) {
+    String? held(String core) {
+      for (final native in natives) {
+        final id = deckFor(native, core);
+        if (exists(id)) return id;
+      }
+      return null;
+    }
+
     final units = <List<String>>[];
     final open = <int>{};
     final plan = <PlanUnit>[];
     final chosen = <AchievementSet>[];
     for (final choice in achievementSets) {
-      final held = <String>[
-        for (final core in choice.decks)
-          if (deckFor(native, core) case final id when exists(id)) id,
-      ];
-      if (held.isEmpty) continue;
+      final decks = <String>[for (final core in choice.decks) ?held(core)];
+      if (decks.isEmpty) continue;
       chosen.add(
         AchievementSet(
           id: choice.id,
           grammar: choice.grammar,
-          decks: List<String>.unmodifiable(held),
+          decks: List<String>.unmodifiable(decks),
         ),
       );
     }
@@ -120,11 +134,10 @@ class LanguagePath with _B1Plan {
         continue;
       }
       final decks = List<String>.unmodifiable(<String>[
-        for (final core in unit.decks)
-          if (deckFor(native, core) case final id when exists(id)) id,
+        for (final core in unit.decks) ?held(core),
       ]);
       // The unit of "*" alone stays as it is; any other unit with no deck
-      // in this native language is coming, and kept out of units and open,
+      // in any of these languages is coming, and kept out of units and open,
       // where placing would take it for the unit of "*" alone.
       final starAlone = unit.open && unit.decks.isEmpty;
       if (decks.isEmpty && !starAlone) {
@@ -138,12 +151,11 @@ class LanguagePath with _B1Plan {
     return CoursePath(
       id: id,
       language: language,
-      native: native,
+      native: natives.first,
       units: List<List<String>>.unmodifiable(units),
       open: Set<int>.unmodifiable(open),
       alphabet: Set<String>.unmodifiable(<String>{
-        for (final core in alphabet)
-          if (deckFor(native, core) case final id when exists(id)) id,
+        for (final core in alphabet) ?held(core),
       }),
       plan: List<PlanUnit>.unmodifiable(plan),
       levels: levels,
@@ -156,9 +168,10 @@ class LanguagePath with _B1Plan {
   String toString() => 'LanguagePath($id)';
 }
 
-/// A course's path: its language's path as a learner from one native
-/// language is taught it ([LanguagePath.forNative]). A course is a language
-/// taught from another, such as Hindi from English.
+/// A course's path: its language's path as a course taught from one native
+/// language is taught it ([LanguagePath.forCourse]). A course is a language
+/// taught from another, such as Hindi from English. A deck not written in
+/// that language is another's (ADR-0064).
 ///
 /// A unit is what is taught together: a theme deck and the grammar that goes
 /// with it, or a script. Today takes new cards from the first unfinished

@@ -768,6 +768,84 @@ class SettingsNotifier extends ChangeNotifier {
     notifyListeners();
   }
 
+  String _explainingLanguage = '';
+
+  /// The language courses are explained in unless a course has its own choice
+  /// (`explaining_language`, ADR-0064), by code; empty until the migration or
+  /// the learner sets it, when the app's own language is used.
+  String get explainingLanguage => _explainingLanguage;
+  set explainingLanguage(String code) {
+    if (code.isNotEmpty && !_languageCode.hasMatch(code)) return;
+    _set(_explainingLanguage, code, (v) => _explainingLanguage = v);
+  }
+
+  static final RegExp _languageCode = RegExp(r'^[a-z]{2,3}$');
+
+  Map<String, ({String use, Set<String> offered})> _courseUses =
+      const <String, ({String use, Set<String> offered})>{};
+
+  /// The language [language]'s course is shown in now (`course_explaining`,
+  /// ADR-0064), or null before it has been set. Changed by the learner's own
+  /// choice, never by a new app language or a language newly offered.
+  String? courseUse(String language) => _courseUses[language]?.use;
+
+  /// The languages the course in [language] was made in when [courseUse]
+  /// was set.
+  Set<String> useOffered(String language) =>
+      _courseUses[language]?.offered ?? const <String>{};
+
+  /// Records that the course in [language] is shown in [use], one of
+  /// [offered].
+  void setCourseUse(
+    String language,
+    String use, {
+    Iterable<String> offered = const <String>[],
+  }) {
+    final next = Set<String>.unmodifiable(<String>{...offered, use});
+    final now = _courseUses[language];
+    if (now != null && now.use == use && setEquals(now.offered, next)) return;
+    _courseUses = Map<String, ({String use, Set<String> offered})>.unmodifiable(
+      <String, ({String use, Set<String> offered})>{
+        ..._courseUses,
+        language: (use: use, offered: next),
+      },
+    );
+    notifyListeners();
+  }
+
+  /// The stored `course_explaining`, in place of the one held: a backup that
+  /// has none leaves none, so that the migration runs on what it brings.
+  void _restoreUses(Map<String, Object?> stored) {
+    final next = <String, ({String use, Set<String> offered})>{
+      for (final MapEntry(:key, :value) in stored.entries)
+        if (_languageCode.hasMatch(key) && value is Map)
+          if (value['use'] case final String use
+              when _languageCode.hasMatch(use))
+            key: (
+              use: use,
+              offered: Set<String>.unmodifiable(<String>{
+                use,
+                if (value['offered'] case final List<Object?> offered)
+                  for (final c in offered)
+                    if (c is String && _languageCode.hasMatch(c)) c,
+              }),
+            ),
+    };
+    if (next.isEmpty && _courseUses.isEmpty) return;
+    _courseUses = Map<String, ({String use, Set<String> offered})>.unmodifiable(
+      next,
+    );
+    notifyListeners();
+  }
+
+  String _languageModel = '';
+
+  /// Which migration of the language choices has run (`language_model`,
+  /// ADR-0064): empty for none, `1` since the explaining language.
+  String get languageModel => _languageModel;
+  set languageModel(String value) =>
+      _set(_languageModel, value, (v) => _languageModel = v);
+
   /// The languages, by code, learned without their alphabet: their path
   /// leaves out the decks that need it, cards show the romanisation first,
   /// and answers are typed in Latin letters, in full credit. Asked per
@@ -1771,6 +1849,15 @@ class SettingsNotifier extends ChangeNotifier {
           'offered': value.offered.toList()..sort(),
         },
     }),
+    'explaining_language': _explainingLanguage,
+    'course_explaining': jsonEncode(<String, Object>{
+      for (final MapEntry(:key, :value) in _courseUses.entries)
+        key: <String, Object>{
+          'use': value.use,
+          'offered': value.offered.toList()..sort(),
+        },
+    }),
+    'language_model': _languageModel,
   };
 
   /// Applies [stored], as [toStored] wrote it, through the setters, so that
@@ -2315,6 +2402,13 @@ class SettingsNotifier extends ChangeNotifier {
         );
       }
     }
+    if (pick('explaining_language', (t) => t) case final v?) {
+      explainingLanguage = v;
+    }
+    if (pick('course_explaining', _parseJsonMap) case final v?) {
+      _restoreUses(v);
+    }
+    if (pick('language_model', (t) => t) case final v?) languageModel = v;
     if (pick('placed_decks', (t) => t) case final v?) {
       placedDecks = <String>{
         for (final id in v.split(','))

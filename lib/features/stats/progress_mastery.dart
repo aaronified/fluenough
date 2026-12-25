@@ -155,12 +155,8 @@ class MasteryPart {
   bool levelPlaced,
 })
 courseInputsOf(AppState state, String code) {
-  final native = state.courseNative(code);
-  final entries = <DeckEntry>[
-    for (final e in state.decksOf(code))
-      if (e.language.code == code && e.deck.native.code == native) e,
-  ];
-  final path = entries.isEmpty ? null : state.pathOf(entries.first);
+  final entries = state.courseDecksOf(code);
+  final path = entries.isEmpty ? null : state.coursePathOf(code);
   final inCourse = path == null
       ? entries
       : <DeckEntry>[for (final id in path.deckIds) ?state.deckById(id)];

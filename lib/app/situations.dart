@@ -7,6 +7,7 @@ import '../core/progress/recent_answers.dart' show MasteryLevel;
 import '../core/scheduling/lesson.dart';
 import '../core/scheduling/session_queue.dart';
 import 'app_state.dart';
+import 'course_explaining.dart';
 import 'deck_catalog.dart';
 import 'language_offer.dart';
 import 'session.dart';
@@ -96,22 +97,17 @@ extension SituationState on AppState {
       pickedSituations(language).take(situationsOnCard).toList();
 
   /// The cards of [language]'s decks by id, as the learner's course teaches
-  /// them: where two native languages write a card, the course's.
+  /// them: where two languages write a card, the course's.
   Map<String, Card> _courseCards(String language) {
     // Read one language at a time, kept against the decks that were read, so
     // that a unit read after this was asked is not missed (ADR-0062).
     final key = ('situationCards', language, decksKeyOf(language));
     return derived<Map<String, Card>>(key, () {
-      final native = courseNative(language);
-      final entries =
-          <DeckEntry>[
-            // A hidden deck the learner added is drilled like any (D3).
-            for (final entry in drillDecks)
-              if (entry.language.code == language) entry,
-          ]..sort((a, b) {
-            int rank(DeckEntry e) => e.deck.native.code == native ? 0 : 1;
-            return rank(a).compareTo(rank(b));
-          });
+      final entries = inCourseOrder(language, <DeckEntry>[
+        // A hidden deck the learner added is drilled like any (D3).
+        for (final entry in drillDecks)
+          if (entry.language.code == language) entry,
+      ]);
       final cards = <String, Card>{};
       for (final entry in entries) {
         for (final card in entry.cards) {

@@ -603,6 +603,15 @@ class IndexLanguage {
   /// against the app's version ([DeckIndex.parse]).
   final bool appTooOld;
 
+  /// The written units of the path: those with a deck taught from some
+  /// native language.
+  int get writtenUnits =>
+      units.where((u) => !u.planned && u.has.isNotEmpty).length;
+
+  /// How many of the written units have a deck taught from [native].
+  int unitsIn(String native) =>
+      units.where((u) => !u.planned && u.has.containsKey(native)).length;
+
   /// The native languages a learner who speaks [spoken], best known first,
   /// is taught this language from: those of [spoken] it has decks for, or
   /// where it has none, English, or failing that every one it has

@@ -6,6 +6,7 @@ import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
 import '../language_name.dart';
 import '../theme.dart';
+import 'borrowed_tag.dart';
 import 'incoming.dart';
 import 'whole_words.dart';
 
@@ -208,6 +209,7 @@ class DeckTile extends StatelessWidget {
     this.onTap,
     this.glyphSize = 56,
     this.meta,
+    this.borrowed,
   });
 
   final DeckEntry entry;
@@ -217,6 +219,10 @@ class DeckTile extends StatelessWidget {
   /// The second line, when it is not [metaFor]'s: a theme deck shows its
   /// place on the path and its progress instead.
   final String? meta;
+
+  /// The language [entry] is explained in, when its course borrows it from
+  /// another than its own (ADR-0064): it is marked "in English".
+  final LanguageInfo? borrowed;
 
   /// 56 on the deck list, 52 on Today.
   final double glyphSize;
@@ -278,6 +284,10 @@ class DeckTile extends StatelessWidget {
                         ),
                       ),
                     ),
+                    if (borrowed case final language?) ...<Widget>[
+                      const SizedBox(height: 4),
+                      BorrowedTag(language: language),
+                    ],
                     if (incoming) ...<Widget>[const SizedBox(height: 8), badge],
                   ],
                 ),

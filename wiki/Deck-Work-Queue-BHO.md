@@ -73,3 +73,7 @@ Gaps:
 - **Proverbs.** Hindi Wiktionary lists about 460 Bhojpuri proverbs with Hindi meanings only. Owner decision: may English meanings be translated from the Hindi ones?
 - **Recommendations.** Wikidata returned 429; Heera Dom, Teg Ali Teg, Kundan Kumar, Ramnath Pandey and Gabarghichor still lack years.
 - **Branches to delete after merge:** `decks/bho-c-words`, `decks/bho-c-culture`.
+
+## Script and small Indic units (2026-12-25)
+
+Built in PR #2563 (waiting to merge): Devanagari letters, conjuncts and accent marks. Letters and marks from English Wikipedia "Devanagari"; conjuncts and examples from the course's own cards. Left out: letters or sound values specific to this language (the Wikipedia article request was rate limited); visarga and avagraha (no attested word). Sound differences stays planned (not in the audit's list).
