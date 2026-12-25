@@ -33,7 +33,8 @@ alphabet: []
 units:
   - decks: ["gbm-phrasebook", "gbm-first-words", "*"]
     words: 39
-  - planned: { id: "gbm-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["gbm-sound-differences", "*"]
+    words: 4
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Garhwali showing sound differences" } }
     reading_passages:

@@ -30,6 +30,7 @@ description: "Santali: the planned path to B1. Only the phrasebook and the first
 genders: []
 alphabet:
   - "sat-script-letters"
+  - "sat-script-other-scripts"
 units:
   - decks: ["sat-phrasebook", "sat-first-words", "*"]
     words: 36
@@ -74,7 +75,8 @@ units:
       - { id: "script-signs-heard", text: { "en": "A short spoken passage in Santali showing ol chiki signs" } }
     reading_passages:
       - { id: "script-signs-text", text: { "en": "A short written text in Santali showing ol chiki signs" } }
-  - planned: { id: "sat-script-other-scripts", grammar: ["latin-devanagari-bengali-spellings"] }
+  - decks: ["sat-script-other-scripts"]
+    words: 0
     listening_passages:
       - { id: "script-other-scripts-heard", text: { "en": "A short spoken passage in Santali showing latin devanagari bengali spellings" } }
     reading_passages:
