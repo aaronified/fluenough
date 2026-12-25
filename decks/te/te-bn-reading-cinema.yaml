@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-cinema"
+name: "পড়া: ছোট একটা সিনেমা রিভিউ"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা সিনেমার ছোট রিভিউ: ছবিটা খুব ভালো, নায়ক দারুণ অভিনয় করেছেন, শেষ দৃশ্যে সবাই কেঁদেছে, আর লেখকের শেষটা ভালো লেগেছে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-film-review"
+    title: "ছোট একটা সিনেমা রিভিউ"
+    sentences:
+      - text: "ఈ సినిమా చాలా బాగుంది."
+        reading: "ī sinimā cālā bāgundi."
+        ipa: "iː sinimaː tʃaːlaː baːɡund̪i"
+      - text: "ఆ హీరో చాలా బాగా నటించాడు."
+        reading: "ā hīrō cālā bāgā naṭiñcāḍu."
+        ipa: "aː hiːroː tʃaːlaː baːɡaː naʈiɲtʃaːɖu"
+      - text: "చివరి సన్నివేశంలో అందరూ ఏడ్చారు."
+        reading: "civari sannivēśaṁlō andarū ēḍcāru."
+        ipa: "tʃiʋari sanniʋeːʃamloː and̪aruː eːɖtʃaːru"
+      - text: "ముగింపు నాకు నచ్చింది."
+        reading: "mugimpu nāku naccindi."
+        ipa: "muɡimpu naːku natʃtʃind̪i"
+    questions:
+      - id: "te-8403"
+        prompt: { en: "What does the reviewer say about the hero?", bn: "রিভিউয়ের লেখক নায়ক সম্পর্কে কী বলেছেন?" }
+        options:
+          - { en: "He sang every song.", bn: "তিনি সব গান গেয়েছেন।" }
+          - { en: "He acted very well.", bn: "তিনি খুব ভালো অভিনয় করেছেন।" }
+          - { en: "He did not appear.", bn: "তাঁকে দেখাই যায়নি।" }
+        answer: 2
+      - id: "te-8404"
+        prompt: { en: "The reviewer did not like the ending.", bn: "রিভিউয়ের লেখকের শেষটা ভালো লাগেনি।" }
+        answer: false
+      - id: "te-8405"
+        prompt: { en: "What did everyone do in the last scene?", bn: "শেষ দৃশ্যে সবাই কী করেছে?" }
+        options:
+          - { en: "They laughed.", bn: "হেসেছে।" }
+          - { en: "They left.", bn: "উঠে চলে গেছে।" }
+          - { en: "They cried.", bn: "কেঁদেছে।" }
+        answer: 3

@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-technology"
+name: "পড়া: অ্যাপের নির্দেশ"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ফোনের একটা অ্যাপের ভিতরের ছোট ছোট নির্দেশ: অ্যাপটা অফলাইনেও চলে, পাঠককে নোটিফিকেশন বন্ধ করতে বলা হয়েছে, লগ ইন করতে OTP লাগে, আর OTP কাউকে বলতে মানা করা হয়েছে, এই ইউনিটের প্রযুক্তির শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-app-instructions"
+    title: "অ্যাপের নির্দেশ"
+    sentences:
+      - text: "ఈ యాప్ ఆఫ్‌లైన్‌లో కూడా పని చేస్తుంది."
+        reading: "ī yāp āphlainlō kūḍā pani cēstundi."
+        ipa: "iː jaːp aːpʰlainloː kuːɖaː pani tʃeːst̪und̪i"
+      - text: "నోటిఫికేషన్ ఆఫ్ చేయండి."
+        reading: "nōṭiphikēṣan āph cēyaṇḍi."
+        ipa: "noːʈipʰikeːʂan aːpʰ tʃeːjaɳɖi"
+      - text: "లాగిన్ అవ్వడానికి ఓటీపీ కావాలి."
+        reading: "lāgin avvaḍāniki ōṭīpī kāvāli."
+        ipa: "laːɡin aʋʋaɖaːniki oːʈiːpiː kaːʋaːli"
+      - text: "ఓటీపీ ఎవరికీ చెప్పకండి."
+        reading: "ōṭīpī evarikī ceppakaṇḍi."
+        ipa: "oːʈiːpiː eʋarikiː tʃeppakaɳɖi"
+    questions:
+      - id: "te-8360"
+        prompt: { en: "What does the app need to log in?", bn: "লগ ইন করতে অ্যাপে কী লাগে?" }
+        options:
+          - { en: "A notification", bn: "একটা নোটিফিকেশন" }
+          - { en: "An OTP", bn: "একটা OTP" }
+          - { en: "A file", bn: "একটা ফাইল" }
+        answer: 2
+      - id: "te-8361"
+        prompt: { en: "The app works only when it is online.", bn: "অ্যাপটা শুধু অনলাইন থাকলেই চলে।" }
+        answer: false
+      - id: "te-8362"
+        prompt: { en: "What should you do with the notifications?", bn: "নোটিফিকেশন নিয়ে কী করতে হবে?" }
+        options:
+          - { en: "Share them", bn: "শেয়ার করা" }
+          - { en: "Switch them on", bn: "চালু করা" }
+          - { en: "Switch them off", bn: "বন্ধ করা" }
+        answer: 3

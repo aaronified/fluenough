@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-quantities"
+name: "পড়া: পরিমাণ আর রেসিপি"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পরিমাণ লেখা একটা রেসিপি কার্ড। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-recipe-amounts"
+    title: "রেসিপি কার্ডের পরিমাণ"
+    sentences:
+      - text: "పప్పు ఒక కప్పు."
+        reading: "pappu oka kappu."
+        ipa: "pappu oka kappu"
+      - text: "నూనె ఒక చెంచా."
+        reading: "nūne oka ceñcā."
+        ipa: "nuːne oka tʃeɲtʃaː"
+      - text: "ఉప్పు, పసుపు కొంచెం."
+        reading: "uppu, pasupu koñceṁ."
+        ipa: "uppu pasupu koɲtʃem"
+      - text: "టమాటా రెండు."
+        reading: "ṭamāṭā reṇḍu."
+        ipa: "ʈamaːʈaː reɳɖu"
+    questions:
+      - id: "te-8052"
+        prompt: { en: "How many cups of lentils does the card ask for?", bn: "কার্ডে কত কাপ ডাল চাওয়া হয়েছে?" }
+        options:
+          - { en: "One cup", bn: "এক কাপ" }
+          - { en: "Two cups", bn: "দুই কাপ" }
+          - { en: "A spoon", bn: "এক চামচ" }
+        answer: 1
+      - id: "te-8053"
+        prompt: { en: "How many tomatoes does the card ask for?", bn: "কার্ডে কটা টমেটো চাওয়া হয়েছে?" }
+        options:
+          - { en: "One", bn: "একটা" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Three", bn: "তিনটে" }
+        answer: 2
+      - id: "te-8054"
+        prompt: { en: "The card asks for a spoon of oil.", bn: "কার্ডে এক চামচ তেল চাওয়া হয়েছে।" }
+        answer: true

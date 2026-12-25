@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-feelings"
+name: "पढ़ना: दोस्त को चिट्ठी"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दोस्त को लिखी चिट्ठी के चार छोटे वाक्य: एक चिंता, एक उम्मीद, धन्यवाद और भरोसा, इस यूनिट में सिखाए गए भावनाओं के शब्दों के साथ। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-a-letter-to-a-friend"
+    title: "दोस्त को चिट्ठी"
+    sentences:
+      - text: "నాకు ఇప్పుడు ఆందోళనగా ఉంది."
+        reading: "nāku ippuḍu āndōḷanagā undi."
+        ipa: "naːku ippuɖu aːnd̪oːɭanaɡaː und̪i"
+      - text: "కానీ నాకు ఆశ ఉంది."
+        reading: "kānī nāku āśa undi."
+        ipa: "kaːniː naːku aːʃa und̪i"
+      - text: "నీ సహాయానికి కృతజ్ఞతలు."
+        reading: "nī sahāyāniki krutajñatalu."
+        ipa: "niː sahaːjaːniki krut̪adʒɲat̪alu"
+      - text: "నాకు నీ మీద నమ్మకం ఉంది."
+        reading: "nāku nī mīda nammakaṁ undi."
+        ipa: "naːku niː miːd̪a nammakam und̪i"
+    questions:
+      - id: "te-8283"
+        prompt: { en: "How does the writer feel right now?", hi: "लिखने वाले को अभी कैसा लग रहा है?" }
+        options:
+          - { en: "Proud", hi: "गर्व" }
+          - { en: "Worried", hi: "चिंता" }
+          - { en: "Bored", hi: "ऊब" }
+        answer: 2
+      - id: "te-8284"
+        prompt: { en: "What does the writer still have, despite the worry?", hi: "चिंता के बावजूद लिखने वाले के पास अब भी क्या है?" }
+        options:
+          - { en: "A car", hi: "गाड़ी" }
+          - { en: "A house", hi: "घर" }
+          - { en: "Hope", hi: "उम्मीद" }
+        answer: 3
+      - id: "te-8285"
+        prompt: { en: "The writer thanks the friend for help.", hi: "लिखने वाला दोस्त को मदद के लिए धन्यवाद देता है।" }
+        answer: true

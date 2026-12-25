@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-weddings"
+name: "পড়া: বিয়ের নিমন্ত্রণপত্র"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বিয়ের একটা নিমন্ত্রণপত্র: বিয়ের দিন, সময় আর জায়গা, আশীর্বাদের অনুরোধ, আর বিয়ের পরে ভোজ, এই ইউনিটের শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-wedding-card"
+    title: "বিয়ের নিমন্ত্রণপত্র"
+    sentences:
+      - text: "మా కూతురు పెళ్ళి ఆదివారం జరుగుతుంది."
+        reading: "mā kūturu peḷḷi ādivāraṁ jarugutundi."
+        ipa: "maː kuːt̪uru peɭɭi aːd̪iʋaːram dʒaruɡut̪und̪i"
+      - text: "మీరు అందరూ వచ్చి ఆశీర్వాదం ఇవ్వండి."
+        reading: "mīru andarū vacci āśīrvādaṁ ivvaṇḍi."
+        ipa: "miːru and̪aruː ʋatʃtʃi aːʃiːrʋaːd̪am iʋʋaɳɖi"
+      - text: "వివాహం ఉదయం ఎనిమిది గంటలకు మండపంలో జరుగుతుంది."
+        reading: "vivāhaṁ udayaṁ enimidi gaṇṭalaku maṇḍapaṁlō jarugutundi."
+        ipa: "ʋiʋaːham ud̪ajam enimid̪i ɡaɳʈalaku maɳɖapamloː dʒaruɡut̪und̪i"
+      - text: "పెళ్ళి తర్వాత విందు ఉంటుంది."
+        reading: "peḷḷi tarvāta vindu uṇṭundi."
+        ipa: "peɭɭi t̪arʋaːt̪a ʋind̪u uɳʈund̪i"
+    questions:
+      - id: "te-8440"
+        prompt: { en: "On which day is the wedding?", bn: "বিয়ে কোন দিন?" }
+        options:
+          - { en: "Saturday", bn: "শনিবার" }
+          - { en: "Sunday", bn: "রবিবার" }
+          - { en: "Monday", bn: "সোমবার" }
+        answer: 2
+      - id: "te-8441"
+        prompt: { en: "The feast is after the wedding.", bn: "ভোজ হবে বিয়ের পরে।" }
+        answer: true
+      - id: "te-8442"
+        prompt: { en: "Whose wedding is on the card?", bn: "কার্ডে কার বিয়ের কথা লেখা?" }
+        options:
+          - { en: "Our son's", bn: "আমাদের ছেলের" }
+          - { en: "Our daughter's", bn: "আমাদের মেয়ের" }
+          - { en: "Our neighbour's", bn: "আমাদের পড়শির" }
+        answer: 2

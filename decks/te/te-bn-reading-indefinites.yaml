@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-indefinites"
+name: "পড়া: হারানো পার্সের নোটিস"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাস থেকে একটা কালো পার্স হারানোর নোটিস, তাতে কী আছে আর কিছু জানলে এখানে জানাতে অনুরোধ, এই ইউনিটের কিছু, যে কোনও কিছু আর কিছুই না বোঝানো শব্দ দিয়ে (ఏదో (ēdō), ఏదైనా (ēdainā), ఏదీ (ēdī))। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-lost-property-notice"
+    title: "হারানো পার্স নিয়ে নোটিস"
+    sentences:
+      - text: "ఈ బస్సులో ఒక పర్సు కనిపించడం లేదు."
+        reading: "ī bassulō oka parsu kanipiñcaḍaṁ lēdu."
+        ipa: "iː bassuloː oka parsu kanipiɲtʃaɖam leːd̪u"
+      - text: "అది నలుపు రంగు పర్సు, అందులో ఏదో కాగితాలు ఉన్నాయి."
+        reading: "adi nalupu raṅgu parsu, andulō ēdō kāgitālu unnāyi."
+        ipa: "ad̪i nalupu raŋɡu parsu and̪uloː eːd̪oː kaːɡit̪aːlu unnaːji"
+      - text: "ఏదైనా సమాచారం ఉంటే ఇక్కడ చెప్పండి."
+        reading: "ēdainā samācāraṁ uṇṭē ikkaḍa ceppaṇḍi."
+        ipa: "eːd̪ainaː samaːtʃaːram uɳʈeː ikkaɖa tʃeppaɳɖi"
+      - text: "పర్సులో డబ్బు ఏదీ లేదు."
+        reading: "parsulō ḍabbu ēdī lēdu."
+        ipa: "parsuloː ɖabbu eːd̪iː leːd̪u"
+    questions:
+      - id: "te-8452"
+        prompt: { en: "What is missing?", bn: "কী হারিয়েছে?" }
+        options:
+          - { en: "A purse", bn: "একটা পার্স" }
+          - { en: "A bag", bn: "একটা ব্যাগ" }
+          - { en: "A phone", bn: "একটা ফোন" }
+        answer: 1
+      - id: "te-8453"
+        prompt: { en: "There is money in the purse.", bn: "পার্সে টাকা আছে।" }
+        answer: false
+      - id: "te-8454"
+        prompt: { en: "What should a person with information do?", bn: "যাঁর কাছে খবর আছে তাঁর কী করা উচিত?" }
+        options:
+          - { en: "Ignore the notice", bn: "নোটিস অগ্রাহ্য করা" }
+          - { en: "Say it here", bn: "এখানে জানানো" }
+          - { en: "Take the purse home", bn: "পার্সটা বাড়ি নিয়ে যাওয়া" }
+        answer: 2

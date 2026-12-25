@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-before-after"
+name: "পড়া: একটা অনুষ্ঠানের দিনের সূচি"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা অনুষ্ঠানের দিনের সূচি: সভা শুরু সকাল নটায়, খেলা দুপুরের খাওয়ার পরে, খেলার পরে গান শোনা হবে, আর পাঠককে বলা হয়েছে যাওয়ার আগে চা খেতে, এই ইউনিটের আগে-পরে বোঝানো রূপ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-event-schedule"
+    title: "অনুষ্ঠানের দিন"
+    sentences:
+      - text: "ఉదయం తొమ్మిది గంటలకు సమావేశం మొదలవుతుంది."
+        reading: "udayaṁ tommidi gaṇṭalaku samāvēśaṁ modalavutundi."
+        ipa: "ud̪ajam t̪ommid̪i ɡaɳʈalaku samaːʋeːʃam mod̪alaʋut̪und̪i"
+      - text: "భోజనం తిన్న తర్వాత ఆట ఉంటుంది."
+        reading: "bhōjanaṁ tinna tarvāta āṭa uṇṭundi."
+        ipa: "bʱoːdʒanam t̪inna t̪arʋaːt̪a aːʈa uɳʈund̪i"
+      - text: "ఆట చూసిన తర్వాత పాట వింటాము."
+        reading: "āṭa cūsina tarvāta pāṭa viṇṭāmu."
+        ipa: "aːʈa tʃuːsina t̪arʋaːt̪a paːʈa ʋiɳʈaːmu"
+      - text: "వెళ్ళడానికి ముందు టీ తాగండి."
+        reading: "veḷḷaḍāniki mundu ṭī tāgaṇḍi."
+        ipa: "ʋeɭɭaɖaːniki mund̪u ʈiː t̪aːɡaɳɖi"
+    questions:
+      - id: "te-8366"
+        prompt: { en: "What time does the meeting start?", bn: "সভা কটায় শুরু হয়?" }
+        options:
+          - { en: "Nine o'clock", bn: "নটায়" }
+          - { en: "Eight o'clock", bn: "আটটায়" }
+          - { en: "Ten o'clock", bn: "দশটায়" }
+        answer: 1
+      - id: "te-8367"
+        prompt: { en: "The game is before lunch.", bn: "খেলা দুপুরের খাওয়ার আগে।" }
+        answer: false
+      - id: "te-8368"
+        prompt: { en: "What do they do after the game?", bn: "খেলার পরে তাঁরা কী করেন?" }
+        options:
+          - { en: "Drink tea", bn: "চা খান" }
+          - { en: "Listen to a song", bn: "গান শোনেন" }
+          - { en: "Go to the meeting", bn: "সভায় যান" }
+        answer: 2

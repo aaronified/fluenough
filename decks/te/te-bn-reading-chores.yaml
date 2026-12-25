@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-chores"
+name: "পড়া: বাড়ির কাজের তালিকা"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাড়ির কাজের সাপ্তাহিক তালিকা, এই ইউনিট পর্যন্ত শেখানো কাজের শব্দ আর ভদ্র অনুরোধ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-chore-list"
+    title: "সপ্তাহের কাজ"
+    sentences:
+      - text: "సోమవారం గదులు శుభ్రం చేయండి."
+        reading: "sōmavāraṁ gadulu śubhraṁ cēyaṇḍi."
+        ipa: "soːmaʋaːram ɡad̪ulu ʃubʱram tʃeːjaɳɖi"
+      - text: "మంగళవారం బట్టలు కడగండి."
+        reading: "maṅgaḷavāraṁ baṭṭalu kaḍagaṇḍi."
+        ipa: "maŋɡaɭaʋaːram baʈʈalu kaɖaɡaɳɖi"
+      - text: "బుధవారం చెత్త తీయండి."
+        reading: "budhavāraṁ cetta tīyaṇḍi."
+        ipa: "bud̪ʱaʋaːram tʃet̪t̪a t̪iːjaɳɖi"
+      - text: "శనివారం వంటిల్లు శుభ్రం చేయండి."
+        reading: "śanivāraṁ vaṇṭillu śubhraṁ cēyaṇḍi."
+        ipa: "ʃaniʋaːram ʋaɳʈillu ʃubʱram tʃeːjaɳɖi"
+    questions:
+      - id: "te-8172"
+        prompt: { en: "On which day should the clothes be washed?", bn: "কোন দিন কাপড় কাচতে হবে?" }
+        options:
+          - { en: "Monday", bn: "সোমবার" }
+          - { en: "Tuesday", bn: "মঙ্গলবার" }
+          - { en: "Wednesday", bn: "বুধবার" }
+        answer: 2
+      - id: "te-8173"
+        prompt: { en: "What should be cleaned on Saturday?", bn: "শনিবার কী পরিষ্কার করতে হবে?" }
+        options:
+          - { en: "The kitchen", bn: "রান্নাঘর" }
+          - { en: "The garden", bn: "বাগান" }
+          - { en: "The bed", bn: "বিছানা" }
+        answer: 1
+      - id: "te-8174"
+        prompt: { en: "The list asks for the rubbish to be taken out on Wednesday.", bn: "তালিকায় বুধবার আবর্জনা বাইরে ফেলতে বলা হয়েছে।" }
+        answer: true

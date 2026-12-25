@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-past-continuous"
+name: "পড়া: সাক্ষীর নোট"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "অতীতের একটা সময়ে কী চলছিল তা নিয়ে ছোট ছোট বাক্য, এই ইউনিটের ব্যাকরণ ডেকে শেখানো ঘটমান অতীত দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-witness-note"
+    title: "সাক্ষীর নোট"
+    sentences:
+      - text: "అప్పుడు నేను వెళ్తూ ఉన్నాను."
+        reading: "appuḍu nēnu veḷtū unnānu."
+        ipa: "appuɖu neːnu ʋeɭt̪uː unnaːnu"
+      - text: "అప్పుడు వీధిలో వాళ్ళు తింటూ ఉన్నారు."
+        reading: "appuḍu vīdhilō vāḷḷu tiṇṭū unnāru."
+        ipa: "appuɖu ʋiːd̪ʱiloː ʋaːɭɭu t̪iɳʈuː unnaːru"
+      - text: "అప్పుడు ఒక బస్సు వస్తూ ఉంది."
+        reading: "appuḍu oka bassu vastū undi."
+        ipa: "appuɖu oka bassu ʋast̪uː und̪i"
+      - text: "అప్పుడు అతను పని చేస్తూ ఉన్నాడు."
+        reading: "appuḍu atanu pani cēstū unnāḍu."
+        ipa: "appuɖu at̪anu pani tʃeːst̪uː unnaːɖu"
+    questions:
+      - id: "te-8123"
+        prompt: { en: "What was the writer doing?", bn: "লেখক তখন কী করছিলেন?" }
+        options:
+          - { en: "Going", bn: "যাচ্ছিলেন" }
+          - { en: "Sleeping", bn: "ঘুমোচ্ছিলেন" }
+          - { en: "Cooking", bn: "রান্না করছিলেন" }
+        answer: 1
+      - id: "te-8124"
+        prompt: { en: "A bus was coming then.", bn: "তখন একটা বাস আসছিল।" }
+        answer: true
+      - id: "te-8125"
+        prompt: { en: "Who was working?", bn: "কে কাজ করছিল?" }
+        options:
+          - { en: "He", bn: "ওই লোকটি" }
+          - { en: "They", bn: "ওঁরা" }
+          - { en: "She", bn: "ওই মহিলা" }
+        answer: 1

@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-journey"
+name: "পড়া: ট্রেনের সময়সূচি আর প্ল্যাটফর্মের নোটিস"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সময়সূচিতে সকালের আর সন্ধ্যার একটা করে ট্রেন, একটা দেরি করা ট্রেন আর টিকিট দেখানোর নোটিস, এই ইউনিটে শেখানো যাত্রার শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-train-timetable"
+    title: "ট্রেনের সময়সূচি আর প্ল্যাটফর্মের নোটিস"
+    sentences:
+      - text: "ఉదయం ఏడు గంటలకు రైలు, ప్లాట్‌ఫామ్ ఒకటి."
+        reading: "udayaṁ ēḍu gaṇṭalaku railu, plāṭphām okaṭi."
+        ipa: "ud̪ajam eːɖu ɡaɳʈalaku railu plaːʈpʰaːm okaʈi"
+      - text: "సాయంత్రం ఆరు గంటలకు ఇంటర్‌సిటీ, ప్లాట్‌ఫామ్ మూడు."
+        reading: "sāyantraṁ āru gaṇṭalaku iṇṭarsiṭī, plāṭphām mūḍu."
+        ipa: "saːjant̪ram aːru ɡaɳʈalaku iɳʈarsiʈiː plaːʈpʰaːm muːɖu"
+      - text: "రైలు ఆలస్యంగా వస్తోంది."
+        reading: "railu ālasyaṅgā vastōndi."
+        ipa: "railu aːlasjaŋɡaː ʋast̪oːnd̪i"
+      - text: "మీ టికెట్ చూపించండి."
+        reading: "mī ṭikeṭ cūpiñcaṇḍi."
+        ipa: "miː ʈikeʈ tʃuːpiɲtʃaɳɖi"
+    questions:
+      - id: "te-8209"
+        prompt: { en: "What is listed for seven in the morning?", bn: "সকাল সাতটায় কী আছে বলে লেখা?" }
+        options:
+          - { en: "A train on platform one", bn: "এক নম্বর প্ল্যাটফর্মে একটা ট্রেন" }
+          - { en: "A bus on platform two", bn: "দুই নম্বর প্ল্যাটফর্মে একটা বাস" }
+          - { en: "A train on platform three", bn: "তিন নম্বর প্ল্যাটফর্মে একটা ট্রেন" }
+        answer: 1
+      - id: "te-8210"
+        prompt: { en: "Which platform is the intercity train on?", bn: "ইন্টারসিটি ট্রেন কোন প্ল্যাটফর্মে?" }
+        options:
+          - { en: "Platform one", bn: "এক নম্বর প্ল্যাটফর্মে" }
+          - { en: "Platform two", bn: "দুই নম্বর প্ল্যাটফর্মে" }
+          - { en: "Platform three", bn: "তিন নম্বর প্ল্যাটফর্মে" }
+        answer: 3
+      - id: "te-8211"
+        prompt: { en: "The notice says the train is late.", bn: "নোটিসে বলা হয়েছে ট্রেন দেরিতে আসছে।" }
+        answer: true

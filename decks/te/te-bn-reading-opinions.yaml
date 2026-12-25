@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-opinions"
+name: "পড়া: পাঠকদের চিঠি"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "খবরের কাগজে পাঠকদের দুটো ছোট চিঠি: একটা বলছে একটা সিদ্ধান্ত ভালো নয়, আর সবার ন্যায়বিচার দরকার; অন্যটা একটা মতের সঙ্গে দ্বিমত জানায়, কিন্তু একটা ভাবনাকে ভালো বলে, এই ইউনিটে শেখানো মতামতের শব্দ দিয়ে।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-readers-letters"
+    title: "পাঠকদের চিঠি"
+    sentences:
+      - text: "ఇది మంచి నిర్ణయం కాదు."
+        reading: "idi mañci nirṇayaṁ kādu."
+        ipa: "id̪i maɲtʃi nirɳajam kaːd̪u"
+      - text: "అందరికీ న్యాయం కావాలి."
+        reading: "andarikī nyāyaṁ kāvāli."
+        ipa: "and̪arikiː njaːjam kaːʋaːli"
+      - text: "నేను ఈ అభిప్రాయంతో విభేదిస్తాను."
+        reading: "nēnu ī abhiprāyantō vibhēdistānu."
+        ipa: "neːnu iː abʱipraːjant̪oː ʋibʱeːd̪ist̪aːnu"
+      - text: "కానీ ఇది మంచి ఆలోచన."
+        reading: "kānī idi mañci ālōcana."
+        ipa: "kaːniː id̪i maɲtʃi aːloːtʃana"
+    questions:
+      - id: "te-8292"
+        prompt: { en: "What does one reader say about the decision?", bn: "সিদ্ধান্তটা নিয়ে একজন পাঠক কী বলেছেন?" }
+        options:
+          - { en: "It is a good decision", bn: "এটা ভালো সিদ্ধান্ত" }
+          - { en: "It is not a good decision", bn: "এটা ভালো সিদ্ধান্ত নয়" }
+          - { en: "It is too expensive", bn: "এটা বড্ড খরচের" }
+        answer: 2
+      - id: "te-8293"
+        prompt: { en: "What does one reader say about the opinion?", bn: "মতটা নিয়ে একজন পাঠক কী বলেছেন?" }
+        options:
+          - { en: "They disagree with it", bn: "তিনি এর সঙ্গে একমত নন" }
+          - { en: "They agree with it", bn: "তিনি এর সঙ্গে একমত" }
+          - { en: "They have not read it", bn: "তিনি এটা পড়েননি" }
+        answer: 1
+      - id: "te-8294"
+        prompt: { en: "One reader says justice is needed for everyone.", bn: "একজন পাঠক বলছেন, সবার ন্যায়বিচার দরকার।" }
+        answer: true

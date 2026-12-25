@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-history"
+name: "পড়া: এক শাসকের কথা লেখা জাদুঘরের কার্ড"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এক রাজার কথা লেখা জাদুঘরের কার্ড: তিনি খুব সাহসী ছিলেন, প্রজাদের ভালো শাসন দিয়েছিলেন, তাঁর সৈন্যেরা যুদ্ধে সাহস করে লড়েছিল, আর তাঁর তরোয়াল এই জাদুঘরে আছে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-museum-card"
+    title: "এক শাসকের কথা লেখা জাদুঘরের কার্ড"
+    sentences:
+      - text: "ఆ రాజు చాలా ధైర్యవంతుడు."
+        reading: "ā rāju cālā dhairyavantuḍu."
+        ipa: "aː raːdʒu tʃaːlaː d̪ʱairjaʋant̪uɖu"
+      - text: "ఆ రాజు ప్రజలకు మంచి పాలన ఇచ్చాడు."
+        reading: "ā rāju prajalaku mañci pālana iccāḍu."
+        ipa: "aː raːdʒu pradʒalaku maɲtʃi paːlana itʃtʃaːɖu"
+      - text: "ఆ యుద్ధంలో సైనికులు ధైర్యంగా పోరాడారు."
+        reading: "ā yuddhamlō sainikulu dhairyaṅgā pōrāḍāru."
+        ipa: "aː jud̪d̪ʱamloː sainikulu d̪ʱairjaŋɡaː poːraːɖaːru"
+      - text: "ఆయన ఖడ్గం ఈ మ్యూజియంలో ఉంది."
+        reading: "āyana khaḍgaṁ ī myūjiyamlō undi."
+        ipa: "aːjana kʰaɖɡam iː mjuːdʒijamloː und̪i"
+    questions:
+      - id: "te-8412"
+        prompt: { en: "What does the card say about the ruler?", bn: "শাসক সম্পর্কে কার্ডে কী লেখা আছে?" }
+        options:
+          - { en: "He was a poet.", bn: "তিনি কবি ছিলেন।" }
+          - { en: "He was very brave.", bn: "তিনি খুব সাহসী ছিলেন।" }
+          - { en: "He was a farmer.", bn: "তিনি চাষি ছিলেন।" }
+        answer: 2
+      - id: "te-8413"
+        prompt: { en: "The ruler governed the people badly.", bn: "শাসক প্রজাদের খারাপভাবে শাসন করেছিলেন।" }
+        answer: false
+      - id: "te-8414"
+        prompt: { en: "What is kept in this museum?", bn: "এই জাদুঘরে কী রাখা আছে?" }
+        options:
+          - { en: "His horse.", bn: "তাঁর ঘোড়া।" }
+          - { en: "His sword.", bn: "তাঁর তরোয়াল।" }
+          - { en: "His crown.", bn: "তাঁর মুকুট।" }
+        answer: 2

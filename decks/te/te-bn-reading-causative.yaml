@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-causative"
+name: "পড়া: লিখিত সার্ভিস অনুরোধ"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "লিখিত একটা সার্ভিস অনুরোধ: লেখক এখানে নিজের নাম লিখেছেন, ক্যামেরাটা কাজ করছে না, তিনি সেটা সারিয়ে দিতে বলছেন, আর কাজ হলে জানাতে বলছেন। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-service-request"
+    title: "লিখিত সার্ভিস অনুরোধ"
+    sentences:
+      - text: "నా పేరు ఇక్కడ రాశాను."
+        reading: "nā pēru ikkaḍa rāśānu."
+        ipa: "naː peːru ikkaɖa raːʃaːnu"
+      - text: "నా కెమెరా పని చేయడం లేదు."
+        reading: "nā kemerā pani cēyaḍaṁ lēdu."
+        ipa: "naː kemeraː pani tʃeːjaɖam leːd̪u"
+      - text: "కెమెరా మరమ్మతు చేయించడం అవసరం."
+        reading: "kemerā marammatu cēyiñcaḍaṁ avasaraṁ."
+        ipa: "kemeraː marammat̪u tʃeːjiɲtʃaɖam aʋasaram"
+      - text: "పని తర్వాత నాకు తెలియజేయండి."
+        reading: "pani tarvāta nāku teliyajēyaṇḍi."
+        ipa: "pani t̪arʋaːt̪a naːku t̪elijadʒeːjaɳɖi"
+    questions:
+      - id: "te-8409"
+        prompt: { en: "What is wrong with the camera?", bn: "ক্যামেরাটার কী হয়েছে?" }
+        options:
+          - { en: "It is too heavy.", bn: "বড্ড ভারী।" }
+          - { en: "It is lost.", bn: "হারিয়ে গেছে।" }
+          - { en: "It is not working.", bn: "কাজ করছে না।" }
+        answer: 3
+      - id: "te-8410"
+        prompt: { en: "The camera works well.", bn: "ক্যামেরাটা ভালো কাজ করছে।" }
+        answer: false
+      - id: "te-8411"
+        prompt: { en: "What does the writer ask to be told?", bn: "লেখক কী জানাতে বলেছেন?" }
+        options:
+          - { en: "How much a new camera costs.", bn: "নতুন ক্যামেরার দাম কত।" }
+          - { en: "When the work is complete.", bn: "কাজটা কখন শেষ হল।" }
+          - { en: "Where the camera was bought.", bn: "ক্যামেরাটা কোথা থেকে কেনা হয়েছিল।" }
+        answer: 2

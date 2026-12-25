@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-abstract-words"
+name: "পড়া: ছোট একটা মতামত কলাম"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ছোট একটা মতামত কলাম: লেখক বলছেন সততা খুব জরুরি, সবার জ্ঞান দরকার, লেখকের মতে চেষ্টা গুরুত্বপূর্ণ, আর এটা তাঁর নিজের মত। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-opinion-column"
+    title: "ছোট একটা মতামত কলাম"
+    sentences:
+      - text: "నిజాయితీ చాలా ముఖ్యం."
+        reading: "nijāyitī cālā mukhyaṁ."
+        ipa: "nidʒaːjit̪iː tʃaːlaː mukʰjam"
+      - text: "అందరికీ జ్ఞానం అవసరం."
+        reading: "andarikī jñānaṁ avasaraṁ."
+        ipa: "and̪arikiː dʒɲaːnam aʋasaram"
+      - text: "ప్రయత్నం ముఖ్యం అని నేను అనుకుంటాను."
+        reading: "prayatnaṁ mukhyaṁ ani nēnu anukuṇṭānu."
+        ipa: "prajat̪nam mukʰjam ani neːnu anukuɳʈaːnu"
+      - text: "ఇది నా అభిప్రాయం."
+        reading: "idi nā abhiprāyaṁ."
+        ipa: "id̪i naː abʱipraːjam"
+    questions:
+      - id: "te-8526"
+        prompt: { en: "Which value does the columnist call very important?", bn: "কলাম-লেখক কোন গুণটাকে খুব জরুরি বলেছেন?" }
+        options:
+          - { en: "Money", bn: "টাকা" }
+          - { en: "Sleep", bn: "ঘুম" }
+          - { en: "Honesty", bn: "সততা" }
+        answer: 3
+      - id: "te-8527"
+        prompt: { en: "The columnist says knowledge is not needed.", bn: "কলাম-লেখক বলছেন, জ্ঞানের দরকার নেই।" }
+        answer: false
+      - id: "te-8528"
+        prompt: { en: "What does the columnist think about effort?", bn: "চেষ্টা নিয়ে কলাম-লেখকের কী মত?" }
+        options:
+          - { en: "It is important", bn: "এটা জরুরি" }
+          - { en: "It is not needed", bn: "এর দরকার নেই" }
+          - { en: "It is harmful", bn: "এটা ক্ষতিকর" }
+        answer: 1

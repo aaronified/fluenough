@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-government"
+name: "पढ़ना: आवेदन फ़ॉर्म"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "आवेदन फ़ॉर्म पर चार निर्देश: अपना नाम लिखें, इस दस्तावेज़ की एक कॉपी दें, फ़ॉर्म ज़िला कलेक्टर के दफ़्तर में जमा करें और नियम जान लें। इसमें इस यूनिट में सिखाए गए सरकारी शब्द आते हैं। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-form-instructions"
+    title: "आवेदन फ़ॉर्म"
+    sentences:
+      - text: "ఈ పత్రంలో మీ పేరు రాయండి."
+        reading: "ī patramlō mī pēru rāyaṇḍi."
+        ipa: "iː pat̪ramloː miː peːru raːjaɳɖi"
+      - text: "దయచేసి ఈ పత్రానికి ఒక నకలు ఇవ్వండి."
+        reading: "dayacēsi ī patrāniki oka nakalu ivvaṇḍi."
+        ipa: "d̪ajatʃeːsi iː pat̪raːniki oka nakalu iʋʋaɳɖi"
+      - text: "దయచేసి జిల్లా కలెక్టర్ కార్యాలయంలో ఈ ఫారం ఇవ్వండి."
+        reading: "dayacēsi jillā kalekṭar kāryālayamlō ī phāraṁ ivvaṇḍi."
+        ipa: "d̪ajatʃeːsi dʒillaː kalekʈar kaːrjaːlajamloː iː pʰaːram iʋʋaɳɖi"
+      - text: "నియమాలు తెలుసుకోవడం ముఖ్యం."
+        reading: "niyamālu telusukōvaḍaṁ mukhyaṁ."
+        ipa: "nijamaːlu t̪elusukoːʋaɖam mukʰjam"
+    questions:
+      - id: "te-8329"
+        prompt: { en: "Where should the form be handed in?", hi: "फ़ॉर्म कहाँ जमा करना है?" }
+        options:
+          - { en: "At the district collector's office", hi: "ज़िला कलेक्टर के दफ़्तर में" }
+          - { en: "At the municipality office", hi: "नगरपालिका के दफ़्तर में" }
+          - { en: "At the bank", hi: "बैंक में" }
+        answer: 1
+      - id: "te-8330"
+        prompt: { en: "The form asks for two copies of the document.", hi: "फ़ॉर्म में दस्तावेज़ की दो कॉपियाँ माँगी गई हैं।" }
+        answer: false
+      - id: "te-8331"
+        prompt: { en: "What does the passage say is important?", hi: "पाठ के मुताबिक़ क्या ज़रूरी है?" }
+        options:
+          - { en: "To pay the fee", hi: "फ़ीस भरना" }
+          - { en: "To know the rules", hi: "नियम जानना" }
+          - { en: "To come early", hi: "जल्दी आना" }
+        answer: 2

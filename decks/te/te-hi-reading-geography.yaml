@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-geography"
+name: "पढ़ना: नक्शे के नीचे का विवरण"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "आंध्र प्रदेश और तेलंगाना के नक्शे के नीचे का विवरण, उनके पड़ोस, राजधानी, एक शहर और एक नदी के बारे में, इस यूनिट में सिखाए गए जगहों के शब्दों के साथ। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-telugu-states-map"
+    title: "नक्शे का विवरण"
+    sentences:
+      - text: "ఆంధ్రప్రదేశ్ తెలంగాణ పక్కన ఉంది."
+        reading: "āndhrapradēś telaṅgāṇa pakkana undi."
+        ipa: "aːnd̪ʱraprad̪eːʃ t̪elaŋɡaːɳa pakkana und̪i"
+      - text: "హైదరాబాదు తెలంగాణ రాజధాని."
+        reading: "haidarābādu telaṅgāṇa rājadhāni."
+        ipa: "haid̪araːbaːd̪u t̪elaŋɡaːɳa raːdʒad̪ʱaːni"
+      - text: "విజయవాడ ఆంధ్రప్రదేశ్‌లో పెద్ద నగరం."
+        reading: "vijayavāḍa āndhrapradēślō pedda nagaraṁ."
+        ipa: "ʋidʒajaʋaːɖa aːnd̪ʱraprad̪eːʃloː ped̪d̪a naɡaram"
+      - text: "గోదావరి చాలా పొడవైన నది."
+        reading: "gōdāvari cālā poḍavaina nadi."
+        ipa: "ɡoːd̪aːʋari tʃaːlaː poɖaʋaina nad̪i"
+    questions:
+      - id: "te-8249"
+        prompt: { en: "What is the capital of Telangana?", hi: "तेलंगाना की राजधानी क्या है?" }
+        options:
+          - { en: "Vijayawada", hi: "विजयवाड़ा" }
+          - { en: "Hyderabad", hi: "हैदराबाद" }
+          - { en: "Chennai", hi: "चेन्नई" }
+        answer: 2
+      - id: "te-8250"
+        prompt: { en: "Which river is very long?", hi: "कौन-सी नदी बहुत लंबी है?" }
+        options:
+          - { en: "Yamuna", hi: "यमुना" }
+          - { en: "Krishna", hi: "कृष्णा" }
+          - { en: "Godavari", hi: "गोदावरी" }
+        answer: 3
+      - id: "te-8251"
+        prompt: { en: "Vijayawada is in Telangana.", hi: "विजयवाड़ा तेलंगाना में है।" }
+        answer: false

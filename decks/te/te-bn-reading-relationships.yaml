@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-relationships"
+name: "পড়া: ধন্যবাদের চিঠি"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পড়শি রামুবাবুকে ধন্যবাদের চিঠি, যিনি লেখকের পরিবারকে সাহায্য করেছেন; লেখক তাঁকে ধন্যবাদ জানান, বলেন তিনি খুব ভালো মানুষ, আর সামনের রবিবার বাড়িতে আসতে বলেন। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-thank-you-note"
+    title: "পড়শিকে ধন্যবাদের চিঠি"
+    sentences:
+      - text: "రాము గారు, మీకు ధన్యవాదాలు."
+        reading: "rāmu gāru, mīku dhanyavādālu."
+        ipa: "raːmu ɡaːru miːku d̪ʱanjaʋaːd̪aːlu"
+      - text: "మీరు మా పొరుగువారు, నిన్న మాకు సహాయం చేశారు."
+        reading: "mīru mā poruguvāru, ninna māku sahāyaṁ cēśāru."
+        ipa: "miːru maː poruɡuʋaːru ninna maːku sahaːjam tʃeːʃaːru"
+      - text: "మీరు చాలా మంచివారు."
+        reading: "mīru cālā mañcivāru."
+        ipa: "miːru tʃaːlaː maɲtʃiʋaːru"
+      - text: "వచ్చే ఆదివారం మా ఇంటికి రండి."
+        reading: "vaccē ādivāraṁ mā iṇṭiki raṇḍi."
+        ipa: "ʋatʃtʃeː aːd̪iʋaːram maː iɳʈiki raɳɖi"
+    questions:
+      - id: "te-8449"
+        prompt: { en: "What did Mr Ramu do?", bn: "রামুবাবু কী করেছিলেন?" }
+        options:
+          - { en: "He sold a house", bn: "একটা বাড়ি বিক্রি করেছিলেন" }
+          - { en: "He helped the writer's family", bn: "লেখকের পরিবারকে সাহায্য করেছিলেন" }
+          - { en: "He went abroad", bn: "বিদেশে গিয়েছিলেন" }
+        answer: 2
+      - id: "te-8450"
+        prompt: { en: "The writer asks Mr Ramu to come next year.", bn: "লেখক রামুবাবুকে সামনের বছর আসতে বলেন।" }
+        answer: false
+      - id: "te-8451"
+        prompt: { en: "When does the writer ask Mr Ramu to come?", bn: "লেখক রামুবাবুকে কবে আসতে বলেন?" }
+        options:
+          - { en: "Yesterday", bn: "গতকাল" }
+          - { en: "Next year", bn: "সামনের বছর" }
+          - { en: "Next Sunday", bn: "সামনের রবিবার" }
+        answer: 3

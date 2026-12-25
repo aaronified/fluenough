@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-while"
+name: "পড়া: বাসে যাত্রা"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাসে যাত্রার ছোট একটা গল্প, এই ইউনিটের করতে করতে বোঝানো রূপ (-తూ) দিয়ে: কথক বাসে উঠতে উঠতে কন্ডাক্টরের কাছে টিকিট চান, জানলার পাশে বসে গান শোনেন, এক দাদু সারা পথ ঘুমিয়ে কাটান, আর নামতে গিয়ে কথক একটা বই ফেলে আসেন। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-a-day-on-the-bus"
+    title: "বাসে যাত্রার ছোট একটা গল্প"
+    sentences:
+      - text: "నేను బస్సు ఎక్కుతూ కండక్టర్‌ని టికెట్ అడిగాను."
+        reading: "nēnu bassu ekkutū kaṇḍakṭarni ṭikeṭ aḍigānu."
+        ipa: "neːnu bassu ekkut̪uː kaɳɖakʈarni ʈikeʈ aɖiɡaːnu"
+      - text: "నేను కిటికీ పక్కన కూర్చుంటూ పాట విన్నాను."
+        reading: "nēnu kiṭikī pakkana kūrcuṇṭū pāṭa vinnānu."
+        ipa: "neːnu kiʈikiː pakkana kuːrtʃuɳʈuː paːʈa ʋinnaːnu"
+      - text: "ఒక తాత నిద్రపోతూ ప్రయాణం చేశాడు."
+        reading: "oka tāta nidrapōtū prayāṇaṁ cēśāḍu."
+        ipa: "oka t̪aːt̪a nid̪rapoːt̪uː prajaːɳam tʃeːʃaːɖu"
+      - text: "బస్ స్టాప్ దగ్గర దిగుతూ నేను నా పుస్తకం మర్చిపోయాను."
+        reading: "bas sṭāp daggara digutū nēnu nā pustakaṁ marcipōyānu."
+        ipa: "bas sʈaːp d̪aɡɡara d̪iɡut̪uː neːnu naː pust̪akam martʃipoːjaːnu"
+    questions:
+      - id: "te-8400"
+        prompt: { en: "What did the narrator ask for when getting on the bus?", bn: "বাসে ওঠার সময় কথক কী চেয়েছিলেন?" }
+        options:
+          - { en: "A seat", bn: "একটা সিট" }
+          - { en: "A ticket", bn: "একটা টিকিট" }
+          - { en: "A map", bn: "একটা মানচিত্র" }
+        answer: 2
+      - id: "te-8401"
+        prompt: { en: "The narrator did not ask for a ticket.", bn: "কথক টিকিট চাননি।" }
+        answer: false
+      - id: "te-8402"
+        prompt: { en: "What did the narrator forget?", bn: "কথক কী ফেলে এসেছিলেন?" }
+        options:
+          - { en: "A book", bn: "একটা বই" }
+          - { en: "A bag", bn: "একটা ব্যাগ" }
+          - { en: "An umbrella", bn: "একটা ছাতা" }
+        answer: 1

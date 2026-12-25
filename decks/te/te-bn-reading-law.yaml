@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-law"
+name: "পড়া: ভাড়াটের অধিকার নিয়ে প্রচারপত্র"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ভাড়াটের অধিকার নিয়ে একটা প্রচারপত্র: বাড়িতে থাকার অধিকার আর কথা বলার অধিকার, চুক্তি আইন মেনে হতে হবে, আর অধিকার ভাঙা হলে আদালতে যাওয়া। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-rights-leaflet"
+    title: "ভাড়াটের অধিকার নিয়ে প্রচারপত্র"
+    sentences:
+      - text: "అద్దెదారుగా మీకు ఇంట్లో ఉండే హక్కు ఉంది."
+        reading: "addedārugā mīku iṇṭlō uṇḍē hakku undi."
+        ipa: "ad̪d̪ed̪aːruɡaː miːku iɳʈloː uɳɖeː hakku und̪i"
+      - text: "అద్దెదారుగా మీకు మాట్లాడే హక్కు ఉంది."
+        reading: "addedārugā mīku māṭlāḍē hakku undi."
+        ipa: "ad̪d̪ed̪aːruɡaː miːku maːʈlaːɖeː hakku und̪i"
+      - text: "ఈ ఒప్పందం చట్టం ప్రకారం ఉండాలి."
+        reading: "ī oppandaṁ caṭṭaṁ prakāraṁ uṇḍāli."
+        ipa: "iː oppand̪am tʃaʈʈam prakaːram uɳɖaːli"
+      - text: "మీ హక్కుల ఉల్లంఘన జరిగితే కోర్టుకు వెళ్ళండి."
+        reading: "mī hakkula ullaṅghana jarigitē kōrṭuku veḷḷaṇḍi."
+        ipa: "miː hakkula ullaŋɡʱana dʒariɡit̪eː koːrʈuku ʋeɭɭaɳɖi"
+    questions:
+      - id: "te-8489"
+        prompt: { en: "What should you do if your rights are violated?", bn: "আপনার অধিকার ভাঙা হলে কী করতে হবে?" }
+        options:
+          - { en: "Go to court", bn: "আদালতে যাওয়া" }
+          - { en: "Pay the fine at once", bn: "সঙ্গে সঙ্গে জরিমানা দেওয়া" }
+          - { en: "Stay silent", bn: "চুপ করে থাকা" }
+        answer: 1
+      - id: "te-8490"
+        prompt: { en: "The leaflet says a tenant has no right to speak.", bn: "প্রচারপত্রে বলা হয়েছে ভাড়াটের কথা বলার অধিকার নেই।" }
+        answer: false
+      - id: "te-8491"
+        prompt: { en: "What must the agreement follow?", bn: "চুক্তি কী মেনে হতে হবে?" }
+        options:
+          - { en: "The owner's wishes", bn: "মালিকের ইচ্ছে" }
+          - { en: "The neighbours' advice", bn: "পড়শিদের পরামর্শ" }
+          - { en: "The law", bn: "আইন" }
+        answer: 3

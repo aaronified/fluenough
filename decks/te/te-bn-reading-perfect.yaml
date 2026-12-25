@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-perfect"
+name: "পড়া: ছোট নোট"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "শেষ হয়ে যাওয়া কাজ নিয়ে ছোট ছোট বাক্য, এই ইউনিটের ব্যাকরণ ডেকে শেখানো পুরাঘটিত রূপ (আমি করেছি, সে এসেছে) দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-to-do-ticks"
+    title: "নোট"
+    sentences:
+      - text: "నేను పని చేసి ఉన్నాను."
+        reading: "nēnu pani cēsi unnānu."
+        ipa: "neːnu pani tʃeːsi unnaːnu"
+      - text: "నేను ఇప్పటికే తిని ఉన్నాను."
+        reading: "nēnu ippaṭikē tini unnānu."
+        ipa: "neːnu ippaʈikeː t̪ini unnaːnu"
+      - text: "వాళ్ళు ఇంటికి వచ్చి ఉన్నారు."
+        reading: "vāḷḷu iṇṭiki vacci unnāru."
+        ipa: "ʋaːɭɭu iɳʈiki ʋatʃtʃi unnaːru"
+      - text: "ఆమె వెళ్ళి ఉంది."
+        reading: "āme veḷḷi undi."
+        ipa: "aːme ʋeɭɭi und̪i"
+    questions:
+      - id: "te-8120"
+        prompt: { en: "What has the writer finished?", bn: "লেখক কী শেষ করেছেন?" }
+        options:
+          - { en: "The work", bn: "কাজ" }
+          - { en: "The shopping", bn: "কেনাকাটা" }
+          - { en: "The phone call", bn: "ফোন কল" }
+        answer: 1
+      - id: "te-8121"
+        prompt: { en: "The writer has already eaten.", bn: "লেখক আগেই খেয়ে নিয়েছেন।" }
+        answer: true
+      - id: "te-8122"
+        prompt: { en: "Who has gone?", bn: "কে চলে গেছেন?" }
+        options:
+          - { en: "She", bn: "ওই মহিলা" }
+          - { en: "They", bn: "ওঁরা" }
+          - { en: "I", bn: "আমি" }
+        answer: 1

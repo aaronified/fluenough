@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-phone"
+name: "পড়া: ফোনের মেসেজ"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ব্যস্ত থাকা, ব্যাটারি কম, কাল ফোন করা আর মেসেজ পড়া নিয়ে চারটে ছোট মেসেজ, এই ইউনিটে শেখানো ফোনের শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-text-messages"
+    title: "ফোনের মেসেজ"
+    sentences:
+      - text: "ఇప్పుడు బిజీగా ఉన్నాను."
+        reading: "ippuḍu bijīgā unnānu."
+        ipa: "ippuɖu bidʒiːɡaː unnaːnu"
+      - text: "బ్యాటరీ చాలా తక్కువ ఉంది."
+        reading: "byāṭarī cālā takkuva undi."
+        ipa: "bjaːʈariː tʃaːlaː t̪akkuʋa und̪i"
+      - text: "రేపు నీకు కాల్ చేస్తాను."
+        reading: "rēpu nīku kāl cēstānu."
+        ipa: "reːpu niːku kaːl tʃeːst̪aːnu"
+      - text: "మెసేజ్ చదివాను."
+        reading: "mesēj cadivānu."
+        ipa: "meseːdʒ tʃad̪iʋaːnu"
+    questions:
+      - id: "te-8206"
+        prompt: { en: "What does the writer say about now?", bn: "এখনকার কথা লেখক কী বলছেন?" }
+        options:
+          - { en: "The writer is busy", bn: "লেখক ব্যস্ত" }
+          - { en: "The writer has no phone", bn: "লেখকের ফোন নেই" }
+          - { en: "The writer is asleep", bn: "লেখক ঘুমোচ্ছেন" }
+        answer: 1
+      - id: "te-8207"
+        prompt: { en: "When will the writer call?", bn: "লেখক কবে ফোন করবেন?" }
+        options:
+          - { en: "Today", bn: "আজ" }
+          - { en: "Tomorrow", bn: "কাল" }
+          - { en: "Next week", bn: "সামনের সপ্তাহে" }
+        answer: 2
+      - id: "te-8208"
+        prompt: { en: "The phone battery is full.", bn: "ফোনের ব্যাটারি পুরো চার্জ হয়ে আছে।" }
+        answer: false

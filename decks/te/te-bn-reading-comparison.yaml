@@ -1,0 +1,43 @@
+schema: 1
+id: "te-bn-reading-comparison"
+name: "পড়া: দুটো শহর"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "চেয়ে, বেশি আর সমান দিয়ে দুটো শহরের তুলনা, এই ইউনিট পর্যন্ত শেখানো তুলনার শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-two-cities"
+    title: "দুটো শহর"
+    sentences:
+      - text: "ఈ నగరం ఆ నగరం కంటే పెద్దది."
+        reading: "ī nagaraṁ ā nagaraṁ kaṇṭē peddadi."
+        ipa: "iː naɡaram aː naɡaram kaɳʈeː ped̪d̪ad̪i"
+      - text: "ఈ నగరంలో బస్సులు ఎక్కువ."
+        reading: "ī nagaramlō bassulu ekkuva."
+        ipa: "iː naɡaramloː bassulu ekkuʋa"
+      - text: "ఆ నగరం ఇంకా చిన్నది."
+        reading: "ā nagaraṁ iṅkā cinnadi."
+        ipa: "aː naɡaram iŋkaː tʃinnad̪i"
+      - text: "కానీ రెండు నగరాలు సమానంగా మంచివి."
+        reading: "kānī reṇḍu nagarālu samānaṅgā mañcivi."
+        ipa: "kaːniː reɳɖu naɡaraːlu samaːnaŋɡaː maɲtʃiʋi"
+    questions:
+      - id: "te-8163"
+        prompt: { en: "Which city is bigger?", bn: "কোন শহরটা বড়?" }
+        options:
+          - { en: "This city", bn: "এই শহরটা" }
+          - { en: "That city", bn: "ওই শহরটা" }
+          - { en: "Both are the same size", bn: "দুটোই সমান বড়" }
+        answer: 1
+      - id: "te-8164"
+        prompt: { en: "Which city has more buses?", bn: "কোন শহরে বেশি বাস?" }
+        options:
+          - { en: "This city", bn: "এই শহরে" }
+          - { en: "That city", bn: "ওই শহরে" }
+        answer: 1
+      - id: "te-8165"
+        prompt: { en: "The writer says the other city is bigger.", bn: "লেখক বলছেন অন্য শহরটা বড়।" }
+        answer: false

@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-passive"
+name: "পড়া: ঘোষণা লেখা নোটিস বোর্ড"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ঘোষণা লেখা একটা নোটিস বোর্ড: একটা গেট সকাল ছ'টায় খোলা হয় আর সন্ধ্যা সাতটায় বন্ধ করা হয়, গতকাল একটা ঘর পরিষ্কার করা হয়েছে, আর এখানে খাবার রান্না হয়। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-notice-board"
+    title: "ঘোষণা লেখা নোটিস বোর্ড"
+    sentences:
+      - text: "ఈ గేటు ఉదయం ఆరు గంటలకు తెరవబడుతుంది."
+        reading: "ī gēṭu udayaṁ āru gaṇṭalaku teravabaḍutundi."
+        ipa: "iː ɡeːʈu ud̪ajam aːru ɡaɳʈalaku t̪eraʋabaɖut̪und̪i"
+      - text: "ఈ గేటు సాయంత్రం ఏడు గంటలకు మూయబడుతుంది."
+        reading: "ī gēṭu sāyantraṁ ēḍu gaṇṭalaku mūyabaḍutundi."
+        ipa: "iː ɡeːʈu saːjant̪ram eːɖu ɡaɳʈalaku muːjabaɖut̪und̪i"
+      - text: "నిన్న ఈ గది శుభ్రం చేయబడింది."
+        reading: "ninna ī gadi śubhraṁ cēyabaḍindi."
+        ipa: "ninna iː ɡad̪i ʃubʱram tʃeːjabaɖind̪i"
+      - text: "ఇక్కడ భోజనం వండబడుతుంది."
+        reading: "ikkaḍa bhōjanaṁ vaṇḍabaḍutundi."
+        ipa: "ikkaɖa bʱoːdʒanam ʋaɳɖabaɖut̪und̪i"
+    questions:
+      - id: "te-8523"
+        prompt: { en: "When is the gate closed?", bn: "গেটটা কখন বন্ধ করা হয়?" }
+        options:
+          - { en: "At six in the morning", bn: "সকাল ছ'টায়" }
+          - { en: "At seven in the evening", bn: "সন্ধ্যা সাতটায়" }
+          - { en: "At noon", bn: "দুপুর বারোটায়" }
+        answer: 2
+      - id: "te-8524"
+        prompt: { en: "The gate is opened in the evening.", bn: "গেটটা সন্ধ্যায় খোলা হয়।" }
+        answer: false
+      - id: "te-8525"
+        prompt: { en: "What was cleaned yesterday?", bn: "গতকাল কী পরিষ্কার করা হয়েছে?" }
+        options:
+          - { en: "The room", bn: "ঘর" }
+          - { en: "The gate", bn: "গেট" }
+          - { en: "The meal", bn: "খাবার" }
+        answer: 1

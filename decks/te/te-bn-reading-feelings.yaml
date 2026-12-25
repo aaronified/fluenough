@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-feelings"
+name: "পড়া: বন্ধুকে চিঠি"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বন্ধুকে লেখা চিঠির চারটে ছোট বাক্য: একটা চিন্তা, একটা আশা, ধন্যবাদ আর ভরসা, এই ইউনিটে শেখানো অনুভূতির শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-a-letter-to-a-friend"
+    title: "বন্ধুকে চিঠি"
+    sentences:
+      - text: "నాకు ఇప్పుడు ఆందోళనగా ఉంది."
+        reading: "nāku ippuḍu āndōḷanagā undi."
+        ipa: "naːku ippuɖu aːnd̪oːɭanaɡaː und̪i"
+      - text: "కానీ నాకు ఆశ ఉంది."
+        reading: "kānī nāku āśa undi."
+        ipa: "kaːniː naːku aːʃa und̪i"
+      - text: "నీ సహాయానికి కృతజ్ఞతలు."
+        reading: "nī sahāyāniki krutajñatalu."
+        ipa: "niː sahaːjaːniki krut̪adʒɲat̪alu"
+      - text: "నాకు నీ మీద నమ్మకం ఉంది."
+        reading: "nāku nī mīda nammakaṁ undi."
+        ipa: "naːku niː miːd̪a nammakam und̪i"
+    questions:
+      - id: "te-8283"
+        prompt: { en: "How does the writer feel right now?", bn: "লেখকের এখন কেমন লাগছে?" }
+        options:
+          - { en: "Proud", bn: "গর্ব হচ্ছে" }
+          - { en: "Worried", bn: "চিন্তা হচ্ছে" }
+          - { en: "Bored", bn: "একঘেয়ে লাগছে" }
+        answer: 2
+      - id: "te-8284"
+        prompt: { en: "What does the writer still have, despite the worry?", bn: "চিন্তার মধ্যেও লেখকের কী আছে?" }
+        options:
+          - { en: "A car", bn: "একটা গাড়ি" }
+          - { en: "A house", bn: "একটা বাড়ি" }
+          - { en: "Hope", bn: "আশা" }
+        answer: 3
+      - id: "te-8285"
+        prompt: { en: "The writer thanks the friend for help.", bn: "লেখক সাহায্যের জন্য বন্ধুকে ধন্যবাদ জানান।" }
+        answer: true

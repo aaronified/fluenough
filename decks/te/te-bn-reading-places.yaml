@@ -1,0 +1,43 @@
+schema: 1
+id: "te-bn-reading-places"
+name: "পড়া: শহরের নানা জায়গা"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "শহরের একটা সহজ মানচিত্রে লেখা নাম। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-map-labels"
+    title: "শহরের মানচিত্রের লেখা"
+    sentences:
+      - text: "బ్యాంకు పోస్టాఫీసు పక్కన ఉంది."
+        reading: "byāṅku pōsṭāphīsu pakkana undi."
+        ipa: "bjaːŋku poːsʈaːpʰiːsu pakkana und̪i"
+      - text: "పార్కు ఎదురుగా బడి ఉంది."
+        reading: "pārku edurugā baḍi undi."
+        ipa: "paːrku ed̪uruɡaː baɖi und̪i"
+      - text: "గుడి నది దగ్గర ఉంది."
+        reading: "guḍi nadi daggara undi."
+        ipa: "ɡuɖi nad̪i d̪aɡɡara und̪i"
+      - text: "బస్టాండ్ కూడలి దగ్గర ఉంది."
+        reading: "basṭāṇḍ kūḍali daggara undi."
+        ipa: "basʈaːɳɖ kuːɖali d̪aɡɡara und̪i"
+    questions:
+      - id: "te-8043"
+        prompt: { en: "What is next to the post office?", bn: "পোস্ট অফিসের পাশে কী আছে?" }
+        options:
+          - { en: "The bank", bn: "ব্যাঙ্ক" }
+          - { en: "The park", bn: "পার্ক" }
+          - { en: "The school", bn: "স্কুল" }
+        answer: 1
+      - id: "te-8044"
+        prompt: { en: "Where is the school?", bn: "স্কুলটা কোথায়?" }
+        options:
+          - { en: "Opposite the park", bn: "পার্কের উল্টোদিকে" }
+          - { en: "Next to the bank", bn: "ব্যাঙ্কের পাশে" }
+        answer: 1
+      - id: "te-8045"
+        prompt: { en: "The temple is near the river.", bn: "মন্দিরটা নদীর কাছে।" }
+        answer: true

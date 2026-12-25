@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-opinions"
+name: "पढ़ना: पाठकों के पत्र"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "अख़बार को लिखे पाठकों के दो छोटे पत्र: एक कहता है कि एक फ़ैसला अच्छा नहीं है और सबको न्याय मिलना चाहिए; दूसरा एक राय से असहमत है, पर एक विचार को अच्छा बताता है। इसमें इस यूनिट में सिखाए गए राय के शब्द आते हैं।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-readers-letters"
+    title: "पाठकों के पत्र"
+    sentences:
+      - text: "ఇది మంచి నిర్ణయం కాదు."
+        reading: "idi mañci nirṇayaṁ kādu."
+        ipa: "id̪i maɲtʃi nirɳajam kaːd̪u"
+      - text: "అందరికీ న్యాయం కావాలి."
+        reading: "andarikī nyāyaṁ kāvāli."
+        ipa: "and̪arikiː njaːjam kaːʋaːli"
+      - text: "నేను ఈ అభిప్రాయంతో విభేదిస్తాను."
+        reading: "nēnu ī abhiprāyantō vibhēdistānu."
+        ipa: "neːnu iː abʱipraːjant̪oː ʋibʱeːd̪ist̪aːnu"
+      - text: "కానీ ఇది మంచి ఆలోచన."
+        reading: "kānī idi mañci ālōcana."
+        ipa: "kaːniː id̪i maɲtʃi aːloːtʃana"
+    questions:
+      - id: "te-8292"
+        prompt: { en: "What does one reader say about the decision?", hi: "एक पाठक फ़ैसले के बारे में क्या कहता है?" }
+        options:
+          - { en: "It is a good decision", hi: "यह अच्छा फ़ैसला है" }
+          - { en: "It is not a good decision", hi: "यह अच्छा फ़ैसला नहीं है" }
+          - { en: "It is too expensive", hi: "यह बहुत महँगा है" }
+        answer: 2
+      - id: "te-8293"
+        prompt: { en: "What does one reader say about the opinion?", hi: "एक पाठक राय के बारे में क्या कहता है?" }
+        options:
+          - { en: "They disagree with it", hi: "वह उससे असहमत है" }
+          - { en: "They agree with it", hi: "वह उससे सहमत है" }
+          - { en: "They have not read it", hi: "उसने उसे पढ़ा नहीं है" }
+        answer: 1
+      - id: "te-8294"
+        prompt: { en: "One reader says justice is needed for everyone.", hi: "एक पाठक कहता है कि सबको न्याय मिलना चाहिए।" }
+        answer: true

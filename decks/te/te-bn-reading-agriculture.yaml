@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-agriculture"
+name: "পড়া: বাজারের দরের বোর্ড"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাজারের ফসলের দরের বোর্ড: ধানের দাম বেড়েছে, এ বছর তুলোর ভালো দাম আছে, ব্যবসায়ীদের উচিত চাষিদের ভালো দাম দেওয়া, আর একটা প্রশ্নে জানতে চাওয়া হয়েছে এক বস্তা চালের দাম কত, এই ইউনিটের চাষবাসের শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-market-prices"
+    title: "দরের বোর্ড"
+    sentences:
+      - text: "మార్కెట్లో ధాన్యం ధర పెరిగింది."
+        reading: "mārkeṭlō dhānyaṁ dhara perigindi."
+        ipa: "maːrkeʈloː d̪ʱaːnjam d̪ʱara periɡind̪i"
+      - text: "పత్తి పంటకు ఈ ఏడాది మంచి ధర ఉంది."
+        reading: "patti paṇṭaku ī ēḍādi mañci dhara undi."
+        ipa: "pat̪t̪i paɳʈaku iː eːɖaːd̪i maɲtʃi d̪ʱara und̪i"
+      - text: "వ్యాపారులు రైతులకు మంచి ధర ఇవ్వాలి."
+        reading: "vyāpārulu raitulaku mañci dhara ivvāli."
+        ipa: "ʋjaːpaːrulu rait̪ulaku maɲtʃi d̪ʱara iʋʋaːli"
+      - text: "ఒక బస్తా బియ్యం ఎంత?"
+        reading: "oka bastā biyyaṁ enta?"
+        ipa: "oka bast̪aː bijjam ent̪a"
+    questions:
+      - id: "te-8372"
+        prompt: { en: "What happened to the grain price?", bn: "শস্যের দামের কী হয়েছে?" }
+        options:
+          - { en: "It went down", bn: "কমেছে" }
+          - { en: "It went up", bn: "বেড়েছে" }
+          - { en: "It stayed the same", bn: "একই আছে" }
+        answer: 2
+      - id: "te-8373"
+        prompt: { en: "Cotton has a bad price this year.", bn: "এ বছর তুলোর দাম খারাপ।" }
+        answer: false
+      - id: "te-8374"
+        prompt: { en: "Who must pay farmers a good price?", bn: "কাদের চাষিদের ভালো দাম দেওয়া উচিত?" }
+        options:
+          - { en: "The traders", bn: "ব্যবসায়ীদের" }
+          - { en: "The farmers", bn: "চাষিদের" }
+          - { en: "The government", bn: "সরকারের" }
+        answer: 1

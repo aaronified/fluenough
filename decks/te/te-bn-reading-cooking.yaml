@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-cooking"
+name: "পড়া: রান্নার রেসিপি কার্ড"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "চারটে ধাপের একটা রেসিপি কার্ড, এই ইউনিট পর্যন্ত শেখানো রান্নার শব্দ আর ভদ্র অনুরোধ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-recipe-card"
+    title: "রেসিপি কার্ড"
+    sentences:
+      - text: "పొయ్యి మీద గిన్నె పెట్టండి."
+        reading: "poyyi mīda ginne peṭṭaṇḍi."
+        ipa: "pojji miːd̪a ɡinne peʈʈaɳɖi"
+      - text: "నూనె వేయండి."
+        reading: "nūne vēyaṇḍi."
+        ipa: "nuːne ʋeːjaɳɖi"
+      - text: "ఉల్లిపాయ, వెల్లుల్లి కోయండి."
+        reading: "ullipāya, vellulli kōyaṇḍi."
+        ipa: "ullipaːja ʋellulli koːjaɳɖi"
+      - text: "బాగా కలపండి."
+        reading: "bāgā kalapaṇḍi."
+        ipa: "baːɡaː kalapaɳɖi"
+    questions:
+      - id: "te-8160"
+        prompt: { en: "What goes on the stove first?", bn: "উনুনে প্রথমে কী বসাতে হয়?" }
+        options:
+          - { en: "A pot", bn: "হাঁড়ি" }
+          - { en: "A spoon", bn: "চামচ" }
+          - { en: "A lid", bn: "ঢাকনা" }
+        answer: 1
+      - id: "te-8161"
+        prompt: { en: "What is chopped?", bn: "কী কুচোতে হয়?" }
+        options:
+          - { en: "Onion and garlic", bn: "পেঁয়াজ আর রসুন" }
+          - { en: "Rice and lentils", bn: "চাল আর ডাল" }
+          - { en: "Eggs and milk", bn: "ডিম আর দুধ" }
+        answer: 1
+      - id: "te-8162"
+        prompt: { en: "The last step is to mix well.", bn: "শেষ ধাপ হল ভালো করে মেশানো।" }
+        answer: true

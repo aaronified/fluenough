@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-verbal-participle"
+name: "পড়া: ভ্রমণের ডায়েরি"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ভ্রমণের ছোট ডায়েরি, যেটা একদিনের ঘটনাগুলো পরপর জুড়ে দেয়, এই ইউনিটে শেখানো ক্রিয়ার -i রূপ দিয়ে, যেমন ঘুম থেকে ওঠা, বাসে চড়া আর টিকিট কেনা। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-travel-diary"
+    title: "ভ্রমণের ডায়েরি"
+    sentences:
+      - text: "ఉదయం లేచి, బస్సు ఎక్కి స్టేషన్‌కి వెళ్ళాను."
+        reading: "udayaṁ lēci, bassu ekki sṭēṣanki veḷḷānu."
+        ipa: "ud̪ajam leːtʃi bassu ekki sʈeːʂanki ʋeɭɭaːnu"
+      - text: "టికెట్ కొని రైలు ఎక్కాను."
+        reading: "ṭikeṭ koni railu ekkānu."
+        ipa: "ʈikeʈ koni railu ekkaːnu"
+      - text: "రైలు దిగి, ఒక టీ తాగి, పనికి వెళ్ళాను."
+        reading: "railu digi, oka ṭī tāgi, paniki veḷḷānu."
+        ipa: "railu d̪iɡi oka ʈiː t̪aːɡi paniki ʋeɭɭaːnu"
+      - text: "సాయంత్రం ఇంటికి తిరిగి వచ్చి, భోజనం చేసి పడుకున్నాను."
+        reading: "sāyantraṁ iṇṭiki tirigi vacci, bhōjanaṁ cēsi paḍukunnānu."
+        ipa: "saːjant̪ram iɳʈiki t̪iriɡi ʋatʃtʃi bʱoːdʒanam tʃeːsi paɖukunnaːnu"
+    questions:
+      - id: "te-8252"
+        prompt: { en: "How did the writer get to the station?", bn: "লেখক স্টেশনে কীভাবে গেলেন?" }
+        options:
+          - { en: "On foot", bn: "হেঁটে" }
+          - { en: "By train", bn: "ট্রেনে" }
+          - { en: "By bus", bn: "বাসে" }
+        answer: 3
+      - id: "te-8253"
+        prompt: { en: "What did the writer buy before boarding the train?", bn: "ট্রেনে ওঠার আগে লেখক কী কিনলেন?" }
+        options:
+          - { en: "Some food", bn: "কিছু খাবার" }
+          - { en: "A ticket", bn: "একটা টিকিট" }
+          - { en: "A newspaper", bn: "একটা খবরের কাগজ" }
+        answer: 2
+      - id: "te-8254"
+        prompt: { en: "The writer had tea after getting off the train.", bn: "ট্রেন থেকে নেমে লেখক চা খেয়েছিলেন।" }
+        answer: true

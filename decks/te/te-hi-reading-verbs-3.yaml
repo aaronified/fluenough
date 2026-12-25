@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-verbs-3"
+name: "पढ़ना: डायरी का एक छोटा पन्ना"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "डायरी का छोटा पन्ना: मुँह धोने, जागने, काम पूरा करने और रोज़ पढ़ाई करने के बारे में, इस यूनिट में सिखाई गई रोज़ के कामों की क्रियाओं के साथ। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-diary-entry"
+    title: "मेरा दिन"
+    sentences:
+      - text: "నేను ఉదయం ముఖం కడుక్కుంటాను."
+        reading: "nēnu udayaṁ mukhaṁ kaḍukkuṇṭānu."
+        ipa: "neːnu ud̪ajam mukʰam kaɖukkuɳʈaːnu"
+      - text: "నేను ఆరు గంటలకు మేల్కొంటాను."
+        reading: "nēnu āru gaṇṭalaku mēlkoṇṭānu."
+        ipa: "neːnu aːru ɡaɳʈalaku meːlkoɳʈaːnu"
+      - text: "నేను ఈ రోజు పని ముగిస్తాను."
+        reading: "nēnu ī rōju pani mugistānu."
+        ipa: "neːnu iː roːdʒu pani muɡist̪aːnu"
+      - text: "నేను ప్రతిరోజూ ఒక గంట చదువుకుంటాను."
+        reading: "nēnu pratirōjū oka gaṇṭa caduvukuṇṭānu."
+        ipa: "neːnu prat̪iroːdʒuː oka ɡaɳʈa tʃad̪uʋukuɳʈaːnu"
+    questions:
+      - id: "te-8203"
+        prompt: { en: "What time does the writer wake up?", hi: "लिखने वाला कितने बजे जागता है?" }
+        options:
+          - { en: "Five o'clock", hi: "पाँच बजे" }
+          - { en: "Six o'clock", hi: "छह बजे" }
+          - { en: "Seven o'clock", hi: "सात बजे" }
+        answer: 2
+      - id: "te-8204"
+        prompt: { en: "What does the writer finish today?", hi: "लिखने वाला आज क्या पूरा करता है?" }
+        options:
+          - { en: "Work", hi: "काम" }
+          - { en: "A book", hi: "किताब" }
+          - { en: "The house", hi: "घर" }
+        answer: 1
+      - id: "te-8205"
+        prompt: { en: "The writer studies for two hours every day.", hi: "लिखने वाला रोज़ दो घंटे पढ़ाई करता है।" }
+        answer: false

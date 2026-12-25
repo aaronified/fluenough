@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-verbs-4"
+name: "পড়া: মোড় নেওয়া ছোট একটা গল্প"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "মোড় নেওয়া ছোট একটা গল্প: কথক বাড়ি পৌঁছন, বইটা ব্যাগে নেই, তারপর বাড়িতে খোঁজেন, আর বইটা টেবিলের উপরেই। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-short-story"
+    title: "মোড় নেওয়া ছোট একটা গল্প"
+    sentences:
+      - text: "నేను ఇంటికి చేరుతాను."
+        reading: "nēnu iṇṭiki cērutānu."
+        ipa: "neːnu iɳʈiki tʃeːrut̪aːnu"
+      - text: "నా పుస్తకం సంచిలో లేదు."
+        reading: "nā pustakaṁ sañcilō lēdu."
+        ipa: "naː pust̪akam saɲtʃiloː leːd̪u"
+      - text: "నేను ఇంట్లో వెతుకుతాను."
+        reading: "nēnu iṇṭlō vetukutānu."
+        ipa: "neːnu iɳʈloː ʋet̪ukut̪aːnu"
+      - text: "పుస్తకం బల్ల మీద ఉంది."
+        reading: "pustakaṁ balla mīda undi."
+        ipa: "pust̪akam balla miːd̪a und̪i"
+    questions:
+      - id: "te-8520"
+        prompt: { en: "Where does the narrator search for the book?", bn: "কথক বইটা কোথায় খোঁজেন?" }
+        options:
+          - { en: "At school", bn: "স্কুলে" }
+          - { en: "At home", bn: "বাড়িতে" }
+          - { en: "At the bus stop", bn: "বাস স্টপে" }
+        answer: 2
+      - id: "te-8521"
+        prompt: { en: "The book was in the narrator's bag.", bn: "বইটা কথকের ব্যাগে ছিল।" }
+        answer: false
+      - id: "te-8522"
+        prompt: { en: "Where was the book in the end?", bn: "শেষে বইটা কোথায় পাওয়া গেল?" }
+        options:
+          - { en: "In the bag", bn: "ব্যাগে" }
+          - { en: "Under the bed", bn: "খাটের নিচে" }
+          - { en: "On the table", bn: "টেবিলের উপর" }
+        answer: 3

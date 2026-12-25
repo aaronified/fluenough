@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-workplace"
+name: "পড়া: অফিসের নোটিস"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা মিটিং নিয়ে অফিসের নোটিস: কখন হবে, কাদের আসতে হবে আর ইমেলে কী জানাতে হবে, এই ইউনিটে শেখানো কাজের শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-office-notice"
+    title: "অফিসের নোটিস"
+    sentences:
+      - text: "రేపు పది గంటలకు మీటింగ్ ఉంది."
+        reading: "rēpu padi gaṇṭalaku mīṭiṅg undi."
+        ipa: "reːpu pad̪i ɡaɳʈalaku miːʈiŋɡ und̪i"
+      - text: "ఈ సమావేశం అందరికీ తప్పనిసరి."
+        reading: "ī samāvēśaṁ andarikī tappanisari."
+        ipa: "iː samaːʋeːʃam and̪arikiː t̪appanisari"
+      - text: "సమావేశానికి రావాలి."
+        reading: "samāvēśāniki rāvāli."
+        ipa: "samaːʋeːʃaːniki raːʋaːli"
+      - text: "దయచేసి ఇమెయిల్‌లో తెలియజేయండి."
+        reading: "dayacēsi imeyillō teliyajēyaṇḍi."
+        ipa: "d̪ajatʃeːsi imejilloː t̪elijadʒeːjaɳɖi"
+    questions:
+      - id: "te-8246"
+        prompt: { en: "What time is the meeting?", bn: "মিটিং কটায়?" }
+        options:
+          - { en: "Nine o'clock", bn: "নটায়" }
+          - { en: "Twelve o'clock", bn: "বারোটায়" }
+          - { en: "Ten o'clock", bn: "দশটায়" }
+        answer: 3
+      - id: "te-8247"
+        prompt: { en: "Who must come to the meeting?", bn: "মিটিংয়ে কাদের আসতে হবে?" }
+        options:
+          - { en: "Everyone", bn: "সবাইকে" }
+          - { en: "Nobody", bn: "কাউকে না" }
+          - { en: "Only the manager", bn: "শুধু ম্যানেজারকে" }
+        answer: 1
+      - id: "te-8248"
+        prompt: { en: "The notice asks people to inform someone by email.", bn: "নোটিসে ইমেলে কাউকে জানাতে বলা হয়েছে।" }
+        answer: true

@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-services"
+name: "পড়া: ব্যাঙ্কের ফর্ম"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ব্যাঙ্কের একটা সহজ ফর্মে চারটে ছোট নির্দেশ: ফর্মটা পূরণ করুন, ঠিকানা লিখুন, পরিচয়পত্র দেখান আর PIN গোপন রাখুন, এই ইউনিটে শেখানো পরিষেবার শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-bank-form"
+    title: "ব্যাঙ্কের ফর্ম"
+    sentences:
+      - text: "ఈ ఫారం నింపండి."
+        reading: "ī phāraṁ nimpaṇḍi."
+        ipa: "iː pʰaːram nimpaɳɖi"
+      - text: "చిరునామా ఈ ఫారంలో రాయండి."
+        reading: "cirunāmā ī phāramlō rāyaṇḍi."
+        ipa: "tʃirunaːmaː iː pʰaːramloː raːjaɳɖi"
+      - text: "గుర్తింపు కార్డు చూపించండి."
+        reading: "gurtimpu kārḍu cūpiñcaṇḍi."
+        ipa: "ɡurt̪impu kaːrɖu tʃuːpiɲtʃaɳɖi"
+      - text: "పిన్ ఎవరికీ చెప్పకండి."
+        reading: "pin evarikī ceppakaṇḍi."
+        ipa: "pin eʋarikiː tʃeppakaɳɖi"
+    questions:
+      - id: "te-8326"
+        prompt: { en: "What should the customer show?", bn: "গ্রাহককে কী দেখাতে হবে?" }
+        options:
+          - { en: "A passbook", bn: "পাসবই" }
+          - { en: "An ID card", bn: "পরিচয়পত্র" }
+          - { en: "A cheque", bn: "চেক" }
+        answer: 2
+      - id: "te-8327"
+        prompt: { en: "The customer must show an ID card.", bn: "গ্রাহককে পরিচয়পত্র দেখাতে হবে।" }
+        answer: true
+      - id: "te-8328"
+        prompt: { en: "What should be written on the form?", bn: "ফর্মে কী লিখতে হবে?" }
+        options:
+          - { en: "The fee", bn: "ফি" }
+          - { en: "The date", bn: "তারিখ" }
+          - { en: "The address", bn: "ঠিকানা" }
+        answer: 3

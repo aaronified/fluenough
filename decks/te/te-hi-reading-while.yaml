@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-while"
+name: "पढ़ना: बस का सफ़र"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "बस के सफ़र की एक छोटी कहानी, इस यूनिट के साथ-साथ वाले रूपों (-తూ) के साथ: कहानी सुनाने वाला बस में चढ़ते हुए कंडक्टर से टिकट माँगता है, खिड़की के पास गाना सुनता है, एक दादाजी पूरे सफ़र में सोते हैं, और उतरते हुए कहानी सुनाने वाला एक किताब भूल जाता है। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-a-day-on-the-bus"
+    title: "बस के सफ़र की एक छोटी कहानी"
+    sentences:
+      - text: "నేను బస్సు ఎక్కుతూ కండక్టర్‌ని టికెట్ అడిగాను."
+        reading: "nēnu bassu ekkutū kaṇḍakṭarni ṭikeṭ aḍigānu."
+        ipa: "neːnu bassu ekkut̪uː kaɳɖakʈarni ʈikeʈ aɖiɡaːnu"
+      - text: "నేను కిటికీ పక్కన కూర్చుంటూ పాట విన్నాను."
+        reading: "nēnu kiṭikī pakkana kūrcuṇṭū pāṭa vinnānu."
+        ipa: "neːnu kiʈikiː pakkana kuːrtʃuɳʈuː paːʈa ʋinnaːnu"
+      - text: "ఒక తాత నిద్రపోతూ ప్రయాణం చేశాడు."
+        reading: "oka tāta nidrapōtū prayāṇaṁ cēśāḍu."
+        ipa: "oka t̪aːt̪a nid̪rapoːt̪uː prajaːɳam tʃeːʃaːɖu"
+      - text: "బస్ స్టాప్ దగ్గర దిగుతూ నేను నా పుస్తకం మర్చిపోయాను."
+        reading: "bas sṭāp daggara digutū nēnu nā pustakaṁ marcipōyānu."
+        ipa: "bas sʈaːp d̪aɡɡara d̪iɡut̪uː neːnu naː pust̪akam martʃipoːjaːnu"
+    questions:
+      - id: "te-8400"
+        prompt: { en: "What did the narrator ask for when getting on the bus?", hi: "बस में चढ़ते समय कहानी सुनाने वाले ने क्या माँगा?" }
+        options:
+          - { en: "A seat", hi: "सीट" }
+          - { en: "A ticket", hi: "टिकट" }
+          - { en: "A map", hi: "नक्शा" }
+        answer: 2
+      - id: "te-8401"
+        prompt: { en: "The narrator did not ask for a ticket.", hi: "कहानी सुनाने वाले ने टिकट नहीं माँगा।" }
+        answer: false
+      - id: "te-8402"
+        prompt: { en: "What did the narrator forget?", hi: "कहानी सुनाने वाला क्या भूल गया?" }
+        options:
+          - { en: "A book", hi: "किताब" }
+          - { en: "A bag", hi: "थैला" }
+          - { en: "An umbrella", hi: "छाता" }
+        answer: 1

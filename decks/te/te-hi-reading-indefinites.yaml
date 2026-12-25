@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-indefinites"
+name: "पढ़ना: खोए पर्स का नोटिस"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक नोटिस कि बस में एक काला पर्स खो गया है, उसमें क्या है, और जानकारी हो तो यहाँ बताने का अनुरोध, इस यूनिट के कुछ, कुछ भी और कुछ नहीं वाले शब्दों के साथ (ఏదో (ēdō), ఏదైనా (ēdainā), ఏదీ (ēdī))। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-lost-property-notice"
+    title: "खोए पर्स के बारे में नोटिस"
+    sentences:
+      - text: "ఈ బస్సులో ఒక పర్సు కనిపించడం లేదు."
+        reading: "ī bassulō oka parsu kanipiñcaḍaṁ lēdu."
+        ipa: "iː bassuloː oka parsu kanipiɲtʃaɖam leːd̪u"
+      - text: "అది నలుపు రంగు పర్సు, అందులో ఏదో కాగితాలు ఉన్నాయి."
+        reading: "adi nalupu raṅgu parsu, andulō ēdō kāgitālu unnāyi."
+        ipa: "ad̪i nalupu raŋɡu parsu and̪uloː eːd̪oː kaːɡit̪aːlu unnaːji"
+      - text: "ఏదైనా సమాచారం ఉంటే ఇక్కడ చెప్పండి."
+        reading: "ēdainā samācāraṁ uṇṭē ikkaḍa ceppaṇḍi."
+        ipa: "eːd̪ainaː samaːtʃaːram uɳʈeː ikkaɖa tʃeppaɳɖi"
+      - text: "పర్సులో డబ్బు ఏదీ లేదు."
+        reading: "parsulō ḍabbu ēdī lēdu."
+        ipa: "parsuloː ɖabbu eːd̪iː leːd̪u"
+    questions:
+      - id: "te-8452"
+        prompt: { en: "What is missing?", hi: "क्या खो गया है?" }
+        options:
+          - { en: "A purse", hi: "पर्स" }
+          - { en: "A bag", hi: "थैला" }
+          - { en: "A phone", hi: "फ़ोन" }
+        answer: 1
+      - id: "te-8453"
+        prompt: { en: "There is money in the purse.", hi: "पर्स में पैसे हैं।" }
+        answer: false
+      - id: "te-8454"
+        prompt: { en: "What should a person with information do?", hi: "जिसके पास कोई जानकारी हो, वह क्या करे?" }
+        options:
+          - { en: "Ignore the notice", hi: "नोटिस को अनदेखा करे" }
+          - { en: "Say it here", hi: "यहाँ बताए" }
+          - { en: "Take the purse home", hi: "पर्स घर ले जाए" }
+        answer: 2

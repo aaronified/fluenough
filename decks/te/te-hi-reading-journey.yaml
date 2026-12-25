@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-journey"
+name: "पढ़ना: ट्रेन की समय-सारणी और प्लेटफ़ॉर्म का नोटिस"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "समय-सारणी में सुबह और शाम की ट्रेन, एक लेट ट्रेन और टिकट दिखाने का नोटिस, इस यूनिट में सिखाए गए सफ़र के शब्दों के साथ। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-train-timetable"
+    title: "ट्रेन की समय-सारणी और प्लेटफ़ॉर्म का नोटिस"
+    sentences:
+      - text: "ఉదయం ఏడు గంటలకు రైలు, ప్లాట్‌ఫామ్ ఒకటి."
+        reading: "udayaṁ ēḍu gaṇṭalaku railu, plāṭphām okaṭi."
+        ipa: "ud̪ajam eːɖu ɡaɳʈalaku railu plaːʈpʰaːm okaʈi"
+      - text: "సాయంత్రం ఆరు గంటలకు ఇంటర్‌సిటీ, ప్లాట్‌ఫామ్ మూడు."
+        reading: "sāyantraṁ āru gaṇṭalaku iṇṭarsiṭī, plāṭphām mūḍu."
+        ipa: "saːjant̪ram aːru ɡaɳʈalaku iɳʈarsiʈiː plaːʈpʰaːm muːɖu"
+      - text: "రైలు ఆలస్యంగా వస్తోంది."
+        reading: "railu ālasyaṅgā vastōndi."
+        ipa: "railu aːlasjaŋɡaː ʋast̪oːnd̪i"
+      - text: "మీ టికెట్ చూపించండి."
+        reading: "mī ṭikeṭ cūpiñcaṇḍi."
+        ipa: "miː ʈikeʈ tʃuːpiɲtʃaɳɖi"
+    questions:
+      - id: "te-8209"
+        prompt: { en: "What is listed for seven in the morning?", hi: "सुबह सात बजे के लिए क्या लिखा है?" }
+        options:
+          - { en: "A train on platform one", hi: "प्लेटफ़ॉर्म एक पर ट्रेन" }
+          - { en: "A bus on platform two", hi: "प्लेटफ़ॉर्म दो पर बस" }
+          - { en: "A train on platform three", hi: "प्लेटफ़ॉर्म तीन पर ट्रेन" }
+        answer: 1
+      - id: "te-8210"
+        prompt: { en: "Which platform is the intercity train on?", hi: "इंटरसिटी ट्रेन किस प्लेटफ़ॉर्म पर है?" }
+        options:
+          - { en: "Platform one", hi: "प्लेटफ़ॉर्म एक" }
+          - { en: "Platform two", hi: "प्लेटफ़ॉर्म दो" }
+          - { en: "Platform three", hi: "प्लेटफ़ॉर्म तीन" }
+        answer: 3
+      - id: "te-8211"
+        prompt: { en: "The notice says the train is late.", hi: "नोटिस के मुताबिक़ ट्रेन लेट है।" }
+        answer: true

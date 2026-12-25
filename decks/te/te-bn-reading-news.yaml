@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-news"
+name: "পড়া: খবরের কাগজের শিরোনাম"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "প্রধানমন্ত্রী, আধিকারিক, একটা নতুন খবর আর শান্তি দরকার এমন একটা অঞ্চল নিয়ে কাগজের চারটে ছোট শিরোনাম, এই ইউনিটে শেখানো খবরের শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-headline-list"
+    title: "শিরোনাম"
+    sentences:
+      - text: "ప్రధానమంత్రి ఈరోజు ఢిల్లీకి వెళ్ళారు."
+        reading: "pradhānamantri īrōju ḍhillīki veḷḷāru."
+        ipa: "prad̪ʱaːnamant̪ri iːroːdʒu ɖʱilliːki ʋeɭɭaːru"
+      - text: "అధికారులు ఈరోజు ఊరికి వచ్చారు."
+        reading: "adhikārulu īrōju ūriki vaccāru."
+        ipa: "ad̪ʱikaːrulu iːroːdʒu uːriki ʋatʃtʃaːru"
+      - text: "పత్రికలో కొత్త వార్త వచ్చింది."
+        reading: "patrikalō kotta vārta vaccindi."
+        ipa: "pat̪rikaloː kot̪t̪a ʋaːrt̪a ʋatʃtʃind̪i"
+      - text: "ఈ ప్రాంతంలో శాంతి కావాలి."
+        reading: "ī prāntaṁlō śānti kāvāli."
+        ipa: "iː praːnt̪amloː ʃaːnt̪i kaːʋaːli"
+    questions:
+      - id: "te-8289"
+        prompt: { en: "Where did the prime minister go today?", bn: "প্রধানমন্ত্রী আজ কোথায় গেলেন?" }
+        options:
+          - { en: "Delhi", bn: "দিল্লি" }
+          - { en: "The town", bn: "শহরে" }
+          - { en: "The paper", bn: "কাগজে" }
+        answer: 1
+      - id: "te-8290"
+        prompt: { en: "What does the last headline say the region needs?", bn: "শেষ শিরোনাম অনুযায়ী অঞ্চলটার কী দরকার?" }
+        options:
+          - { en: "A new school", bn: "একটা নতুন স্কুল" }
+          - { en: "Peace", bn: "শান্তি" }
+          - { en: "A new road", bn: "একটা নতুন রাস্তা" }
+        answer: 2
+      - id: "te-8291"
+        prompt: { en: "The officials went to Delhi today.", bn: "আধিকারিকেরা আজ দিল্লি গেলেন।" }
+        answer: false

@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-nature"
+name: "পড়া: পার্কের বোর্ড"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পার্কের চারটে বোর্ড: ঘাস, প্রকৃতির শোভা, একটা গভীর পুকুর আর গাছে পাখি, এই ইউনিটে শেখানো প্রকৃতির শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-park-signs"
+    title: "পার্কের বোর্ড"
+    sentences:
+      - text: "పచ్చిక మీద నడవకండి."
+        reading: "paccika mīda naḍavakaṇḍi."
+        ipa: "patʃtʃika miːd̪a naɖaʋakaɳɖi"
+      - text: "ప్రకృతి అందాన్ని చూడండి."
+        reading: "prakṛti andānni cūḍaṇḍi."
+        ipa: "prakrut̪i and̪aːnni tʃuːɖaɳɖi"
+      - text: "ఈ చెరువు చాలా లోతుగా ఉంది."
+        reading: "ī ceruvu cālā lōtugā undi."
+        ipa: "iː tʃeruʋu tʃaːlaː loːt̪uɡaː und̪i"
+      - text: "ఈ చెట్టు మీద చాలా పక్షులు ఉన్నాయి."
+        reading: "ī ceṭṭu mīda cālā pakṣulu unnāyi."
+        ipa: "iː tʃeʈʈu miːd̪a tʃaːlaː pakʂulu unnaːji"
+    questions:
+      - id: "te-8212"
+        prompt: { en: "What does the first sign ask visitors not to do?", bn: "প্রথম বোর্ডে দর্শকদের কী করতে মানা করা হয়েছে?" }
+        options:
+          - { en: "Walk on the grass", bn: "ঘাসের উপর হাঁটতে" }
+          - { en: "Pick the flowers", bn: "ফুল তুলতে" }
+          - { en: "Swim in the pond", bn: "পুকুরে সাঁতার কাটতে" }
+        answer: 1
+      - id: "te-8213"
+        prompt: { en: "Which sign is about birds?", bn: "কোন বোর্ডটা পাখি নিয়ে?" }
+        options:
+          - { en: "The second sign", bn: "দ্বিতীয় বোর্ড" }
+          - { en: "The fourth sign", bn: "চতুর্থ বোর্ড" }
+          - { en: "The first sign", bn: "প্রথম বোর্ড" }
+        answer: 2
+      - id: "te-8214"
+        prompt: { en: "The sign says the pond is shallow.", bn: "বোর্ডে বলা হয়েছে পুকুরটা অগভীর।" }
+        answer: false

@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-school"
+name: "পড়া: ক্লাসের রুটিন"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পড়ার বিষয়, সময় আর একটা পরীক্ষা লেখা স্কুলের রুটিন, এই ইউনিট পর্যন্ত শেখানো স্কুল আর সময়ের শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-timetable"
+    title: "স্কুলের রুটিন"
+    sentences:
+      - text: "సోమవారం ఉదయం ఎనిమిది గంటలకు తెలుగు ఉంది."
+        reading: "sōmavāraṁ udayaṁ enimidi gaṇṭalaku telugu undi."
+        ipa: "soːmaʋaːram ud̪ajam enimid̪i ɡaɳʈalaku t̪eluɡu und̪i"
+      - text: "పది గంటలకు విరామం."
+        reading: "padi gaṇṭalaku virāmaṁ."
+        ipa: "pad̪i ɡaɳʈalaku ʋiraːmam"
+      - text: "రెండు గంటలకు గణితం ఉంది."
+        reading: "reṇḍu gaṇṭalaku gaṇitaṁ undi."
+        ipa: "reɳɖu ɡaɳʈalaku ɡaɳit̪am und̪i"
+      - text: "శుక్రవారం ఇంగ్లీషు పరీక్ష ఉంది."
+        reading: "śukravāraṁ iṅglīṣu parīkṣa undi."
+        ipa: "ʃukraʋaːram iŋɡliːʂu pariːkʂa und̪i"
+    questions:
+      - id: "te-8166"
+        prompt: { en: "What is at ten o'clock?", bn: "দশটায় কী আছে?" }
+        options:
+          - { en: "A break", bn: "টিফিনের বিরতি" }
+          - { en: "Maths", bn: "অঙ্ক" }
+          - { en: "English", bn: "ইংরেজি" }
+        answer: 1
+      - id: "te-8167"
+        prompt: { en: "When is the English test?", bn: "ইংরেজি পরীক্ষা কবে?" }
+        options:
+          - { en: "Monday", bn: "সোমবার" }
+          - { en: "Friday", bn: "শুক্রবার" }
+          - { en: "Sunday", bn: "রবিবার" }
+        answer: 2
+      - id: "te-8168"
+        prompt: { en: "Maths is at two o'clock.", bn: "অঙ্ক দুটোয়।" }
+        answer: true
