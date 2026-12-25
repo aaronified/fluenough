@@ -1,0 +1,51 @@
+schema: 1
+id: "gu-hi-reading-job-advert"
+name: "पढ़ना: नौकरी का विज्ञापन"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "नौकरी का विज्ञापन: एक कंपनी में नई नौकरी है, जिसमें वेतन, छुट्टी और ट्रेनिंग मिलेगी। इस डेक के लिए लिखा गया और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-job-advert"
+    title: "नौकरी का विज्ञापन"
+    theme: "careers"
+    sentences:
+      - text: "અમારી કંપનીમાં એક નવી નોકરી છે."
+        reading: "amāri kampanimām̐ ek navi nokri che."
+        ipa: "əmari kəmpənimã ek nəʋi nokri tʃʰe"
+      - text: "આ નોકરી માટે અનુભવ જોઈએ."
+        reading: "ā nokri māṭe anubhav joie."
+        ipa: "a nokri maʈe ənubʱəʋ dʒoie"
+      - text: "પગાર સારો છે, અને રજા પણ મળશે."
+        reading: "pagār sāro che, ane rajā paṇ maḷśe."
+        ipa: "pəɡar saro tʃʰe əne rədʒa pəɳ məɭʃe"
+      - text: "જો તમને કામ ગમે, તો આ ઑફિસમાં અરજી કરો."
+        reading: "jo tamne kām game, to ā ôphismām̐ arji karo."
+        ipa: "dʒo t̪əmne kam ɡəme t̪o a ɔpʰismã ərdʒi kəro"
+      - text: "અરજી માટે કાગળ લાવો."
+        reading: "arji māṭe kāgaḷ lāvo."
+        ipa: "ərdʒi maʈe kaɡəɭ laʋo"
+      - text: "ઑફિસમાં તાલીમ મળશે."
+        reading: "ôphismām̐ tālim maḷśe."
+        ipa: "ɔpʰismã t̪alim məɭʃe"
+    questions:
+      - id: "gu-5400"
+        prompt: { en: "What is the advert for?", hi: "यह विज्ञापन किस बारे में है?" }
+        options:
+          - { en: "A new job in a company", hi: "एक कंपनी में नई नौकरी" }
+          - { en: "A new shop", hi: "एक नई दुकान" }
+          - { en: "A class at a school", hi: "स्कूल की एक क्लास" }
+        answer: 1
+      - id: "gu-5401"
+        prompt: { en: "The job needs some experience.", hi: "इस नौकरी के लिए कुछ अनुभव चाहिए।" }
+        answer: true
+      - id: "gu-5402"
+        prompt: { en: "What should a person do if they like the work?", hi: "किसी को काम पसंद आए तो उन्हें क्या करना चाहिए?" }
+        options:
+          - { en: "Apply at this office", hi: "इस ऑफ़िस में अर्ज़ी देना" }
+          - { en: "Leave the job", hi: "नौकरी छोड़ना" }
+          - { en: "Go on holiday", hi: "छुट्टी पर जाना" }
+        answer: 1

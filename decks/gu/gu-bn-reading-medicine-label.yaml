@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-medicine-label"
+name: "পড়া: ওষুধের প্যাকেটের লেবেল"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "একটা ছোট লেখা: ওষুধের প্যাকেটের লেবেল। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-medicine-label"
+    title: "ওষুধের প্যাকেটের লেবেল"
+    theme: "illness"
+    sentences:
+      - text: "દવા દિવસમાં બે વાર લો."
+        reading: "davā divsmām̐ be vār lo."
+        ipa: "d̪əʋa d̪iʋsmã be ʋar lo"
+      - text: "ખાવા પછી લો."
+        reading: "khāvā pachi lo."
+        ipa: "kʰaʋa pətʃʰi lo"
+      - text: "બાળકોને આપશો નહીં."
+        reading: "bāḷkone āpśo nahim̐."
+        ipa: "baɭkone apʃo nəɦĩ"
+      - text: "તાવ વધે તો ડૉક્ટરને મળો."
+        reading: "tāv vadhe to ḍôkṭarne maḷo."
+        ipa: "t̪aʋ ʋəd̪ʱe t̪o ɖɔkʈərne məɭo"
+    questions:
+      - id: "gu-2440"
+        prompt: { en: "How often should the medicine be taken?", bn: "ওষুধটা কতবার খেতে হবে?" }
+        options:
+          - { en: "Once a day", bn: "দিনে একবার" }
+          - { en: "Twice a day", bn: "দিনে দুবার" }
+          - { en: "Never", bn: "একবারও না" }
+        answer: 2
+      - id: "gu-2441"
+        prompt: { en: "The medicine can be given to children.", bn: "ওষুধটা বাচ্চাদের দেওয়া যায়।" }
+        answer: false
+      - id: "gu-2442"
+        prompt: { en: "When should you see a doctor?", bn: "কখন ডাক্তার দেখাতে হবে?" }
+        options:
+          - { en: "When a fever gets worse", bn: "জ্বর বাড়লে" }
+          - { en: "Never", bn: "কখনও না" }
+          - { en: "Only on Sundays", bn: "শুধু রবিবারে" }
+        answer: 1

@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-gujarati-states-map"
+name: "पढ़ना: नक्शे का कैप्शन"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "गुजरात और उसके आसपास की जगहों के बारे में नक्शे का छोटा कैप्शन। इस डेक के लिए लिखा गया और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-gujarati-states-map"
+    title: "नक्शे का कैप्शन: गुजरात और आसपास के राज्य"
+    theme: "geography"
+    sentences:
+      - text: "આ નકશામાં ગુજરાત, મહારાષ્ટ્ર અને રાજસ્થાન બતાવ્યાં છે."
+        reading: "ā nakśāmām̐ gujrāt, mahārāśṭra ane rājasthān batāvyām̐ che."
+        ipa: "a nəkʃamã ɡudʒrat̪ məɦaraʃʈrə əne radʒəst̪ʰan bət̪aʋjã tʃʰe"
+      - text: "ગુજરાતી ભાષા ગુજરાતમાં બોલાય છે."
+        reading: "gujrāti bhāśā gujrātmām̐ bolāy che."
+        ipa: "ɡudʒrat̪i bʱaʃa ɡudʒrat̪mã bolaj tʃʰe"
+      - text: "ગુજરાત પશ્ચિમ ભારતમાં છે અને તેની રાજધાની ગાંધીનગર છે."
+        reading: "gujrāt paścim bhārtmām̐ che ane teni rājdhāni gāndhingar che."
+        ipa: "ɡudʒrat̪ pəʃtʃim bʱart̪mã tʃʰe əne t̪eni radʒd̪ʱani ɡand̪ʱinɡər tʃʰe"
+      - text: "ગુજરાતનો દરિયાકિનારો લાંબો છે."
+        reading: "gujrātno dariyākināro lāmbo che."
+        ipa: "ɡudʒrat̪no d̪ərijakinaro lambo tʃʰe"
+    questions:
+      - id: "gu-5690"
+        prompt: { en: "Where is Gujarat?", hi: "गुजरात कहाँ है?" }
+        options:
+          - { en: "In eastern India", hi: "पूर्वी भारत में" }
+          - { en: "In western India", hi: "पश्चिमी भारत में" }
+          - { en: "In southern India", hi: "दक्षिण भारत में" }
+        answer: 2
+      - id: "gu-5691"
+        prompt: { en: "Gandhinagar is the capital of Maharashtra.", hi: "गांधीनगर महाराष्ट्र की राजधानी है।" }
+        answer: false
+      - id: "gu-5692"
+        prompt: { en: "What language is spoken in Gujarat?", hi: "गुजरात में कौन-सी भाषा बोली जाती है?" }
+        options:
+          - { en: "Gujarati", hi: "गुजराती" }
+          - { en: "Tamil", hi: "तमिल" }
+          - { en: "Kannada", hi: "कन्नड़" }
+        answer: 1

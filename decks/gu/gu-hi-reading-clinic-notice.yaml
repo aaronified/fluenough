@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-clinic-notice"
+name: "पढ़ना: क्लिनिक की सूचना"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "क्लिनिक की सूचना। इस डेक के लिए लिखी गई और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-clinic-notice"
+    title: "क्लिनिक की सूचना"
+    theme: "health"
+    sentences:
+      - text: "દવાખાનું સવારે નવથી બપોર સુધી ખુલ્લું છે."
+        reading: "davākhānum̐ savāre navthi bapor sudhi khullum̐ che."
+        ipa: "d̪əʋakʰanũ səʋare nəʋt̪ʰi bəpor sud̪ʱi kʰullũ tʃʰe"
+      - text: "અપોઇન્ટમેન્ટ વગર તપાસ થતી નથી."
+        reading: "apoinṭmenṭ vagar tapās thati nathi."
+        ipa: "əpoinʈmenʈ ʋəɡər t̪əpas t̪ʰət̪i nət̪ʰi"
+      - text: "તાવ કે ઊલટી હોય તો તરત ફોન કરો."
+        reading: "tāv ke ulaṭi hoy to tarat phon karo."
+        ipa: "t̪aʋ ke uləʈi ɦoj t̪o t̪ərət̪ pʰon kəro"
+      - text: "દવા લેતાં પહેલાં ડૉક્ટરને પૂછો."
+        reading: "davā letām̐ pahelām̐ ḍôkṭarne pucho."
+        ipa: "d̪əʋa let̪ã pəɦelã ɖɔkʈərne putʃʰo"
+    questions:
+      - id: "gu-3542"
+        prompt: { en: "When is the clinic open?", hi: "क्लिनिक कब खुला रहता है?" }
+        options:
+          - { en: "From nine to noon", hi: "नौ बजे से दोपहर तक" }
+          - { en: "All night", hi: "पूरी रात" }
+          - { en: "Only on Sundays", hi: "सिर्फ़ रविवार को" }
+        answer: 1
+      - id: "gu-3543"
+        prompt: { en: "The notice says a check-up needs an appointment.", hi: "सूचना के अनुसार जाँच के लिए अपॉइंटमेंट ज़रूरी है।" }
+        answer: true
+      - id: "gu-3544"
+        prompt: { en: "What should you do if you have a fever or vomiting?", hi: "बुखार या उल्टी हो तो क्या करना चाहिए?" }
+        options:
+          - { en: "Phone at once", hi: "तुरंत फ़ोन करना" }
+          - { en: "Wait for a week", hi: "एक हफ़्ता इंतज़ार करना" }
+          - { en: "Take two tablets", hi: "दो गोलियाँ लेना" }
+        answer: 1

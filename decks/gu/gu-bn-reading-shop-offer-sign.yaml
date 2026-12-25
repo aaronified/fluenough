@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-shop-offer-sign"
+name: "পড়া: সেলের বোর্ড"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত একটা ছোট অনুচ্ছেদ। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-shop-offer-sign"
+    title: "সেলের বোর্ড"
+    theme: "clothes"
+    sentences:
+      - text: "આ દુકાનમાં કપડાં સસ્તાં છે."
+        reading: "ā dukānmām̐ kapḍām̐ sastām̐ che."
+        ipa: "a d̪ukanmã kəpɖã səst̪ã tʃʰe"
+      - text: "સફેદ શર્ટ અને કાળો પટ્ટો ખાસ ભાવે મળે છે."
+        reading: "saphed śarṭ ane kāḷo paṭṭo khās bhāve maḷe che."
+        ipa: "səpʰed̪ ʃərʈ əne kaɭo pəʈʈo kʰas bʱaʋe məɭe tʃʰe"
+      - text: "બધાં જૂતાં પર દસ ટકા છૂટ છે."
+        reading: "badhām̐ jutām̐ par das ṭakā chuṭ che."
+        ipa: "bəd̪ʱã dʒut̪ã pər d̪əs ʈəka tʃʰuʈ tʃʰe"
+      - text: "બાળકો માટે ટોપી અને મોજાં પણ છે."
+        reading: "bāḷko māṭe ṭopi ane mojām̐ paṇ che."
+        ipa: "baɭko maʈe ʈopi əne modʒã pəɳ tʃʰe"
+    questions:
+      - id: "gu-1864"
+        prompt: { en: "What is cheap in this shop?", bn: "এই দোকানে কী সস্তা?" }
+        options:
+          - { en: "The clothes", bn: "জামাকাপড়" }
+          - { en: "The house", bn: "বাড়ি" }
+          - { en: "The bag", bn: "ব্যাগ" }
+        answer: 1
+      - id: "gu-1865"
+        prompt: { en: "The shoes have a discount.", bn: "জুতোয় ছাড় আছে।" }
+        answer: true
+      - id: "gu-1866"
+        prompt: { en: "What is sold for children?", bn: "বাচ্চাদের জন্য কী বিক্রি হয়?" }
+        options:
+          - { en: "Caps and socks", bn: "টুপি আর মোজা" }
+          - { en: "Pillows", bn: "বালিশ" }
+          - { en: "Trousers only", bn: "শুধু প্যান্ট" }
+        answer: 1

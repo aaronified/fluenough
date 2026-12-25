@@ -1,0 +1,227 @@
+schema: 1
+id: "gu-bn-reading-keri"
+name: "পড়া: দুপুরের খাওয়ায় আম"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত একটা ছোট সহজ গল্প, কোনও বই থেকে নেওয়া নয়: মীনা আর তার ঠাকুমা বাজারে আম কেনেন, দরদাম করেন, আর বাড়ির সবার দুপুরের খাওয়ার জন্য আমের রস বানান। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-keri-01"
+    title: "বাজারের পথে"
+    theme: "market"
+    sentences:
+      - text: "આજે રવિવાર છે."
+        reading: "āje ravivār che."
+        ipa: "adʒe rəʋiʋar tʃʰe"
+      - text: "મીના અને તેનાં દાદી બજારમાં જાય છે."
+        reading: "minā ane tenām̐ dādi bajārmām̐ jāy che."
+        ipa: "mina əne t̪enã d̪ad̪i bədʒarmã dʒaj tʃʰe"
+      - text: "બજારમાં બહુ ભીડ છે."
+        reading: "bajārmām̐ bahu bhiḍ che."
+        ipa: "bədʒarmã bəɦu bʱiɖ tʃʰe"
+      - text: "દાદીને કેરી જોઈએ છે."
+        reading: "dādine keri joie che."
+        ipa: "d̪ad̪ine keri dʒoie tʃʰe"
+      - text: "દાદી પૂછે છે, “કેરી કેટલાની છે?”"
+        reading: "dādi puche che, 'keri keṭlāni che?'"
+        ipa: "d̪ad̪i putʃʰe tʃʰe keri keʈlani tʃʰe"
+      - text: "વેપારી કહે છે, “એકસો વીસ રૂપિયે કિલો.”"
+        reading: "vepāri kahe che, 'ekso vis rupiye kilo.'"
+        ipa: "ʋepari kəɦe tʃʰe ekso ʋis rupije kilo"
+    glossary:
+      - word: "તેનાં"
+        modern: "તેનાં"
+        reading: "tenām̐"
+        ipa: "t̪enã"
+        meaning: { en: "her (with respect)", bn: "তাঁর (সম্মান দিয়ে)" }
+        note: { en: "'her' takes the plural -આં (-ām̐) because the grandmother is spoken of with respect", bn: "ঠাকুমার কথা সম্মান দিয়ে বলা হচ্ছে, তাই 'তাঁর' বোঝাতে বহুবচনের -આં (-ām̐) বসেছে" }
+      - word: "ભીડ"
+        modern: "ભીડ"
+        reading: "bhiḍ"
+        ipa: "bʱiɖ"
+        meaning: { en: "a crowd", bn: "ভিড়" }
+      - word: "રૂપિયે"
+        modern: "રૂપિયે"
+        reading: "rupiye"
+        ipa: "rupije"
+        meaning: { en: "at ... rupees (a price per unit)", bn: "... টাকা দরে (প্রতি এককের দাম)" }
+        note: { en: "-એ (-e) on a price gives the rate: સો રૂપિયે કિલો (so rupiye kilo), a hundred rupees a kilo", bn: "দামের সঙ্গে -એ (-e) বসলে দর বোঝায়: સો રૂપિયે કિલો (so rupiye kilo), কিলো একশো টাকা" }
+    questions:
+      - id: "gu-0668"
+        prompt: { en: "What day is it?", bn: "আজ কী বার?" }
+        options:
+          - { en: "Sunday", bn: "রবিবার" }
+          - { en: "Monday", bn: "সোমবার" }
+          - { en: "Saturday", bn: "শনিবার" }
+        answer: 1
+      - id: "gu-0669"
+        prompt: { en: "Grandma wants mangoes.", bn: "ঠাকুমার আম চাই।" }
+        answer: true
+      - id: "gu-0670"
+        prompt: { en: "What price does the seller ask?", bn: "বিক্রেতা কত দাম চান?" }
+        options:
+          - { en: "A hundred rupees a kilo", bn: "কিলো একশো টাকা" }
+          - { en: "A hundred and twenty rupees a kilo", bn: "কিলো একশো কুড়ি টাকা" }
+          - { en: "Two hundred rupees a kilo", bn: "কিলো দুশো টাকা" }
+        answer: 2
+  - id: "gu-keri-02"
+    title: "ভালো দাম"
+    theme: "market"
+    sentences:
+      - text: "“બહુ મોંઘી છે, ભાઈ.”"
+        reading: "'bahu moṅghi che, bhāi.'"
+        ipa: "bəɦu moŋɡʱi tʃʰe bʱai"
+      - text: "“સો રૂપિયે આપો.”"
+        reading: "'so rupiye āpo.'"
+        ipa: "so rupije apo"
+      - text: "વેપારી હસે છે."
+        reading: "vepāri hase che."
+        ipa: "ʋepari ɦəse tʃʰe"
+      - text: "“ભલે બા, સો રૂપિયે.”"
+        reading: "'bhale bā, so rupiye.'"
+        ipa: "bʱəle ba so rupije"
+      - text: "મીના બે કિલો કેરી થેલીમાં મૂકે છે."
+        reading: "minā be kilo keri thelimām̐ muke che."
+        ipa: "mina be kilo keri t̪ʰelimã muke tʃʰe"
+    glossary:
+      - word: "હસે"
+        modern: "હસે"
+        reading: "hase"
+        ipa: "ɦəse"
+        meaning: { en: "laughs; smiles", bn: "হাসেন; মুচকি হাসেন" }
+        note: { en: "from હસવું (hasvum̐), to laugh", bn: "હસવું (hasvum̐), মানে হাসা, থেকে" }
+      - word: "ભલે"
+        modern: "ભલે"
+        reading: "bhale"
+        ipa: "bʱəle"
+        meaning: { en: "all right; fine", bn: "আচ্ছা; ঠিক আছে" }
+      - word: "મૂકે"
+        modern: "મૂકે"
+        reading: "muke"
+        ipa: "muke"
+        meaning: { en: "puts", bn: "রাখে" }
+        note: { en: "from મૂકવું (mukvum̐), to put", bn: "મૂકવું (mukvum̐), মানে রাখা, থেকে" }
+    questions:
+      - id: "gu-0671"
+        prompt: { en: "Grandma thinks the mangoes are cheap.", bn: "ঠাকুমার মনে হয় আমগুলো সস্তা।" }
+        answer: false
+      - id: "gu-0672"
+        prompt: { en: "What price do they settle on?", bn: "শেষে কত দামে রফা হয়?" }
+        options:
+          - { en: "A hundred rupees a kilo", bn: "কিলো একশো টাকা" }
+          - { en: "A hundred and twenty rupees a kilo", bn: "কিলো একশো কুড়ি টাকা" }
+          - { en: "Two hundred rupees a kilo", bn: "কিলো দুশো টাকা" }
+        answer: 1
+      - id: "gu-0673"
+        prompt: { en: "How many kilos does Meena put in the bag?", bn: "মীনা থলিতে কত কিলো রাখে?" }
+        options:
+          - { en: "One", bn: "এক" }
+          - { en: "Two", bn: "দুই" }
+          - { en: "Three", bn: "তিন" }
+        answer: 2
+  - id: "gu-keri-03"
+    title: "বাড়ি ফেরার পথে"
+    theme: "transport"
+    sentences:
+      - text: "ઘરે જવા માટે તેઓ રિક્ષા લે છે."
+        reading: "ghare javā māṭe teo rikśā le che."
+        ipa: "ɡʱəre dʒəʋa maʈe t̪eo rikʃa le tʃʰe"
+      - text: "રસ્તામાં મીના પૂછે છે, “દાદી, આપણે રસ બનાવીશું?”"
+        reading: "rastāmām̐ minā puche che, 'dādi, āpṇe ras banāviśum̐?'"
+        ipa: "rəst̪amã mina putʃʰe tʃʰe d̪ad̪i apɳe rəs bənaʋiʃũ"
+      - text: "“હા, અને સાથે પૂરી પણ.”"
+        reading: "'hā, ane sāthe puri paṇ.'"
+        ipa: "ɦa əne sat̪ʰe puri pəɳ"
+      - text: "મીના ખુશ થઈ જાય છે."
+        reading: "minā khuś thai jāy che."
+        ipa: "mina kʰuʃ t̪ʰəi dʒaj tʃʰe"
+    glossary:
+      - word: "બનાવીશું"
+        modern: "બનાવીશું"
+        reading: "banāviśum̐"
+        ipa: "bənaʋiʃũ"
+        meaning: { en: "shall we make; we will make", bn: "বানাব কি; বানাব" }
+        note: { en: "the future of બનાવવું (banāvvum̐), to make, with આપણે (āpṇe)", bn: "બનાવવું (banāvvum̐), মানে বানানো, তার ভবিষ্যৎ কাল, আর সঙ্গে આપણે (āpṇe)" }
+      - word: "પૂરી"
+        modern: "પૂરી"
+        reading: "puri"
+        ipa: "puri"
+        meaning: { en: "puri, a small puffed fried bread", bn: "পুরি, ছোট ফুলকো ভাজা রুটি" }
+      - word: "ખુશ"
+        modern: "ખુશ"
+        reading: "khuś"
+        ipa: "kʰuʃ"
+        meaning: { en: "happy", bn: "খুশি" }
+    questions:
+      - id: "gu-0674"
+        prompt: { en: "How do they go home?", bn: "ওঁরা কীভাবে বাড়ি ফেরেন?" }
+        options:
+          - { en: "By bus", bn: "বাসে" }
+          - { en: "By auto-rickshaw", bn: "অটোরিকশায়" }
+          - { en: "On foot", bn: "হেঁটে" }
+        answer: 2
+      - id: "gu-0675"
+        prompt: { en: "Meena wants to make mango pulp.", bn: "মীনা আমের রস বানাতে চায়।" }
+        answer: true
+      - id: "gu-0676"
+        prompt: { en: "What will they eat with it?", bn: "ওঁরা এর সঙ্গে কী খাবেন?" }
+        options:
+          - { en: "Rice", bn: "ভাত" }
+          - { en: "Puris", bn: "পুরি" }
+          - { en: "Chapatis", bn: "চাপাটি" }
+        answer: 2
+  - id: "gu-keri-04"
+    title: "দুপুরের খাওয়া"
+    theme: "eating-out"
+    sentences:
+      - text: "બપોરે આખું કુટુંબ સાથે જમે છે."
+        reading: "bapore ākhum̐ kuṭumb sāthe jame che."
+        ipa: "bəpore akʰũ kuʈumb sat̪ʰe dʒəme tʃʰe"
+      - text: "પપ્પા કહે છે, “રસ બહુ મીઠો છે!”"
+        reading: "pappā kahe che, 'ras bahu miṭho che!'"
+        ipa: "pəppa kəɦe tʃʰe rəs bəɦu miʈʰo tʃʰe"
+      - text: "દાદી હસીને કહે છે, “કેરી મીનાએ પસંદ કરી હતી.”"
+        reading: "dādi hasine kahe che, 'keri mināe pasand kari hati.'"
+        ipa: "d̪ad̪i ɦəsine kəɦe tʃʰe keri minae pəsənd̪ kəri ɦət̪i"
+      - text: "સાંજે મીના બે કેરી પાડોશીને આપે છે."
+        reading: "sāñje minā be keri pāḍośine āpe che."
+        ipa: "saɲdʒe mina be keri paɖoʃine ape tʃʰe"
+    glossary:
+      - word: "આખું"
+        modern: "આખું"
+        reading: "ākhum̐"
+        ipa: "akʰũ"
+        meaning: { en: "whole; the whole", bn: "গোটা; পুরো" }
+      - word: "હસીને"
+        modern: "હસીને"
+        reading: "hasine"
+        ipa: "ɦəsine"
+        meaning: { en: "with a smile; laughing", bn: "হেসে; হাসতে হাসতে" }
+        note: { en: "-ઈને (-ine) on a stem is 'having done': હસીને કહે છે (hasine kahe che), says with a smile", bn: "ধাতুর সঙ্গে -ઈને (-ine) বসলে বাংলার '-এ' (করে, হেসে) বোঝায়: હસીને કહે છે (hasine kahe che), হেসে বলেন" }
+      - word: "પસંદ"
+        modern: "પસંદ"
+        reading: "pasand"
+        ipa: "pəsənd̪"
+        meaning: { en: "choice; liking", bn: "পছন্দ; বাছাই" }
+        note: { en: "પસંદ કરવું (pasand karvum̐), to choose; કરી હતી (kari hati) is feminine because કેરી (keri) is", bn: "પસંદ કરવું (pasand karvum̐), মানে পছন্দ করা; કેરી (keri) স্ত্রীলিঙ্গ, তাই કરી હતી (kari hati)-ও স্ত্রীলিঙ্গ" }
+    questions:
+      - id: "gu-0677"
+        prompt: { en: "Who says the mango pulp is very sweet?", bn: "আমের রস খুব মিষ্টি, এ কথা কে বলেন?" }
+        options:
+          - { en: "Grandma", bn: "ঠাকুমা" }
+          - { en: "Dad", bn: "বাবা" }
+          - { en: "Meena", bn: "মীনা" }
+        answer: 2
+      - id: "gu-0678"
+        prompt: { en: "Who chose the mangoes?", bn: "আমগুলো কে পছন্দ করেছিল?" }
+        options:
+          - { en: "Meena", bn: "মীনা" }
+          - { en: "Grandma", bn: "ঠাকুমা" }
+          - { en: "The seller", bn: "বিক্রেতা" }
+        answer: 1
+      - id: "gu-0679"
+        prompt: { en: "In the evening Meena gives mangoes to a neighbour.", bn: "সন্ধ্যায় মীনা এক প্রতিবেশীকে আম দেয়।" }
+        answer: true

@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-office-notice"
+name: "पढ़ना: दफ़्तर की सूचना"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "एक मीटिंग और साथ लाने की चीज़ के बारे में दफ़्तर की छोटी सूचना। इस डेक के लिए लिखी गई और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-office-notice"
+    title: "मीटिंग के बारे में दफ़्तर की सूचना"
+    theme: "workplace"
+    sentences:
+      - text: "બેઠક આવતી કાલે સવારે દસ વાગ્યે છે."
+        reading: "beṭhak āvti kāle savāre das vāgye che."
+        ipa: "beʈʰək aʋt̪i kale səʋare d̪əs ʋaɡje tʃʰe"
+      - text: "બધા સાથીઓ સમયસર આવે."
+        reading: "badhā sāthio samysar āve."
+        ipa: "bəd̪ʱa sat̪ʰio səmjsər aʋe"
+      - text: "વિષય: નવો પ્રોજેક્ટ અને સમયમર્યાદા."
+        reading: "viśay: navo projekṭ ane samymaryādā."
+        ipa: "ʋiʃəj nəʋo prodʒekʈ əne səmjmərjad̪a"
+      - text: "કૃપા કરીને તમારો અહેવાલ લાવજો."
+        reading: "krupā karine tamāro ahevāl lāvjo."
+        ipa: "krupa kərine t̪əmaro əɦeʋal laʋdʒo"
+    questions:
+      - id: "gu-5629"
+        prompt: { en: "When is the meeting?", hi: "मीटिंग कब है?" }
+        options:
+          - { en: "Tomorrow at ten in the morning", hi: "कल सुबह दस बजे" }
+          - { en: "Today at five in the evening", hi: "आज शाम पाँच बजे" }
+          - { en: "Next Monday at noon", hi: "अगले सोमवार दोपहर बारह बजे" }
+        answer: 1
+      - id: "gu-5630"
+        prompt: { en: "Colleagues should come late.", hi: "साथियों को देर से आना है।" }
+        answer: false
+      - id: "gu-5631"
+        prompt: { en: "What should people bring?", hi: "लोगों को साथ क्या लाना है?" }
+        options:
+          - { en: "Their report", hi: "अपनी रिपोर्ट" }
+          - { en: "Their lunch", hi: "अपना दोपहर का खाना" }
+          - { en: "Their bags", hi: "अपने बैग" }
+        answer: 1

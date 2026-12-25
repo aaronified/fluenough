@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-letter-to-a-friend"
+name: "पढ़ना: दोस्त को चिट्ठी"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "दोस्त को लिखी एक चिट्ठी। इस डेक के लिए लिखी गई और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-letter-to-a-friend"
+    title: "दोस्त को चिट्ठी"
+    theme: "feelings"
+    sentences:
+      - text: "પ્રિય મિત્ર, તું કેમ છે?"
+        reading: "priya mitra, tum̐ kem che?"
+        ipa: "prijə mit̪rə t̪ũ kem tʃʰe"
+      - text: "આ અઠવાડિયે મને ઘણી ચિંતા રહી."
+        reading: "ā aṭhavāḍiye mane ghaṇi cintā rahi."
+        ipa: "a əʈʰəʋaɖije məne ɡʱəɳi tʃint̪a rəɦi"
+      - text: "પણ હવે મને થોડી હળવાશ લાગે છે."
+        reading: "paṇ have mane thoḍi haḷvāś lāge che."
+        ipa: "pəɳ ɦəʋe məne t̪ʰoɖi ɦəɭʋaʃ laɡe tʃʰe"
+      - text: "તારી ખુશી જોઈને મને ખૂબ આનંદ થાય છે."
+        reading: "tāri khuśi joine mane khub ānand thāy che."
+        ipa: "t̪ari kʰuʃi dʒoine məne kʰub anənd̪ t̪ʰaj tʃʰe"
+    questions:
+      - id: "gu-3594"
+        prompt: { en: "How does the writer feel now?", hi: "लिखने वाले को अब कैसा लग रहा है?" }
+        options:
+          - { en: "A little relieved", hi: "थोड़ी राहत" }
+          - { en: "Very angry", hi: "बहुत गुस्सा" }
+          - { en: "Bored", hi: "बोरियत" }
+        answer: 1
+      - id: "gu-3595"
+        prompt: { en: "The writer is glad because of the friend's happiness.", hi: "लिखने वाला दोस्त की खुशी देखकर खुश है।" }
+        answer: true
+      - id: "gu-3596"
+        prompt: { en: "What does the writer call the friend?", hi: "लिखने वाला दोस्त को क्या कहकर बुलाता है?" }
+        options:
+          - { en: "Dear friend", hi: "प्रिय दोस्त" }
+          - { en: "Dear sir", hi: "आदरणीय महोदय" }
+          - { en: "Dear doctor", hi: "प्रिय डॉक्टर" }
+        answer: 1

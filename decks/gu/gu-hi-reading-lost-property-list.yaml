@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-lost-property-list"
+name: "पढ़ना: खोया हुआ सामान"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "इस डेक के लिए लिखा गया और CC BY-SA 4.0 के तहत जारी एक छोटा पैसेज। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-lost-property-list"
+    title: "खोया हुआ सामान"
+    theme: "things"
+    sentences:
+      - text: "રેલવેના ખોવાયેલા સામાનની યાદી."
+        reading: "relvenā khovāyelā sāmānni yādi."
+        ipa: "relʋena kʰoʋajela samanni jad̪i"
+      - text: "એક થેલો, લાલ રંગનો, ચામડાનો."
+        reading: "ek thelo, lāl raṅgano, cāmḍāno."
+        ipa: "ek t̪ʰelo lal rəŋɡəno tʃamɖano"
+      - text: "એક છત્રી, કાળી, નવી."
+        reading: "ek chatri, kāḷi, navi."
+        ipa: "ek tʃʰət̪ri kaɭi nəʋi"
+      - text: "એક ચાવી અને એક ઘડિયાળ, બારણાની પાસે મળ્યાં."
+        reading: "ek cāvi ane ek ghaḍiyāḷ, bārṇāni pāse maḷyām̐."
+        ipa: "ek tʃaʋi əne ek ɡʱəɖijaɭ barɳani pase məɭjã"
+    questions:
+      - id: "gu-1794"
+        prompt: { en: "What colour is the bag?", hi: "थैले का रंग क्या है?" }
+        options:
+          - { en: "Red", hi: "लाल" }
+          - { en: "Blue", hi: "नीला" }
+          - { en: "White", hi: "सफ़ेद" }
+        answer: 1
+      - id: "gu-1795"
+        prompt: { en: "The lost umbrella is new.", hi: "खोया हुआ छाता नया है।" }
+        answer: true
+      - id: "gu-1796"
+        prompt: { en: "Where were the key and the watch found?", hi: "चाबी और घड़ी कहाँ मिलीं?" }
+        options:
+          - { en: "Near the door", hi: "दरवाज़े के पास" }
+          - { en: "On the bed", hi: "बिस्तर पर" }
+          - { en: "In the bottle", hi: "बोतल में" }
+        answer: 1

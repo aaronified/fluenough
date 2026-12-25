@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-park-signs"
+name: "পড়া: পার্কের সাইনবোর্ড"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "পার্কের কয়েকটা সাইনবোর্ড। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-park-signs"
+    title: "পার্কের সাইনবোর্ড"
+    theme: "nature"
+    sentences:
+      - text: "બગીચામાં ફૂલ તોડશો નહીં."
+        reading: "bagicāmām̐ phul toḍśo nahim̐."
+        ipa: "bəɡitʃamã pʰul t̪oɖʃo nəɦĩ"
+      - text: "તળાવમાં ન ઊતરો."
+        reading: "taḷāvmām̐ na utaro."
+        ipa: "t̪əɭaʋmã nə ut̪əro"
+      - text: "ઝાડ પર ચઢશો નહીં."
+        reading: "jhāḍ par caḍhśo nahim̐."
+        ipa: "dʒʱaɖ pər tʃəɖʱʃo nəɦĩ"
+      - text: "કચરો કચરાપેટીમાં નાખો."
+        reading: "kacaro kacarāpeṭimām̐ nākho."
+        ipa: "kətʃəro kətʃərapeʈimã nakʰo"
+    questions:
+      - id: "gu-3326"
+        prompt: { en: "What is not allowed in the park?", bn: "পার্কে কোনটা করা মানা?" }
+        options:
+          - { en: "Picking the flowers", bn: "ফুল ছেঁড়া" }
+          - { en: "Sitting on a bench", bn: "বেঞ্চে বসা" }
+          - { en: "Reading a book", bn: "বই পড়া" }
+        answer: 1
+      - id: "gu-3327"
+        prompt: { en: "The sign says you may go into the lake.", bn: "সাইনবোর্ড বলছে, পুকুরে নামা যাবে।" }
+        answer: false
+      - id: "gu-3328"
+        prompt: { en: "Where should litter go?", bn: "ময়লা কোথায় ফেলতে হবে?" }
+        options:
+          - { en: "On the grass", bn: "ঘাসের উপরে" }
+          - { en: "In the bin", bn: "ডাস্টবিনে" }
+          - { en: "In the lake", bn: "পুকুরে" }
+        answer: 2

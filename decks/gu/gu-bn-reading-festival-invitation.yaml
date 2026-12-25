@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-festival-invitation"
+name: "পড়া: উৎসবের খাওয়ার নেমন্তন্ন"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "একটা ছোট লেখা: উৎসবের খাওয়ার নেমন্তন্ন। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-festival-invitation"
+    title: "উৎসবের খাওয়ার নেমন্তন্ন"
+    theme: "festivals"
+    sentences:
+      - text: "અમારા ઘરે દિવાળીની ઉજવણી છે."
+        reading: "amārā ghare divāḷini ujvṇi che."
+        ipa: "əmara ɡʱəre d̪iʋaɭini udʒʋɳi tʃʰe"
+      - text: "રાત્રે મીઠાઈ અને ભોજન હશે."
+        reading: "rātre miṭhāi ane bhojan haśe."
+        ipa: "rat̪re miʈʰai əne bʱodʒən ɦəʃe"
+      - text: "બધા મિત્રો આવજો."
+        reading: "badhā mitro āvjo."
+        ipa: "bəd̪ʱa mit̪ro aʋdʒo"
+      - text: "અમે તમારી રાહ જોઈશું."
+        reading: "ame tamāri rāh joiśum̐."
+        ipa: "əme t̪əmari raɦ dʒoiʃũ"
+    questions:
+      - id: "gu-2339"
+        prompt: { en: "What is the invitation for?", bn: "নেমন্তন্নটা কীসের?" }
+        options:
+          - { en: "A wedding", bn: "বিয়ের" }
+          - { en: "A festival", bn: "উৎসবের" }
+          - { en: "A birthday", bn: "জন্মদিনের" }
+        answer: 2
+      - id: "gu-2340"
+        prompt: { en: "Sweets and food will be served at night.", bn: "রাতে মিষ্টি আর খাবার দেওয়া হবে।" }
+        answer: true
+      - id: "gu-2341"
+        prompt: { en: "Who is invited?", bn: "কাদের নেমন্তন্ন করা হয়েছে?" }
+        options:
+          - { en: "Only the family", bn: "শুধু বাড়ির লোকদের" }
+          - { en: "All friends", bn: "সব বন্ধুদের" }
+          - { en: "Nobody", bn: "কাউকে না" }
+        answer: 2

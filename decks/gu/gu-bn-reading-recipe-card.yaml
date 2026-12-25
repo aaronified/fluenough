@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-recipe-card"
+name: "পড়া: ধাপে ধাপে রেসিপি কার্ড"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "একটা ছোট লেখা: ধাপে ধাপে লেখা একটা রেসিপি কার্ড। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-recipe-card"
+    title: "ধাপে ধাপে রেসিপি কার্ড"
+    theme: "cooking"
+    sentences:
+      - text: "પહેલાં દાળ ધોઈ લો."
+        reading: "pahelām̐ dāḷ dhoi lo."
+        ipa: "pəɦelã d̪aɭ d̪ʱoi lo"
+      - text: "પછી ડુંગળી છોલીને કાપો."
+        reading: "pachi ḍuṅgaḷi choline kāpo."
+        ipa: "pətʃʰi ɖuŋɡəɭi tʃʰoline kapo"
+      - text: "કૂકરમાં દાળ અને પાણી નાખો."
+        reading: "kukrmām̐ dāḷ ane pāṇi nākho."
+        ipa: "kukrmã d̪aɭ əne paɳi nakʰo"
+      - text: "છેલ્લે જીરું અને મીઠું વઘારો."
+        reading: "chelle jirum̐ ane miṭhum̐ vaghāro."
+        ipa: "tʃʰelle dʒirũ əne miʈʰũ ʋəɡʱaro"
+    questions:
+      - id: "gu-2486"
+        prompt: { en: "What is peeled and chopped in the second step?", bn: "দ্বিতীয় ধাপে কীসের খোসা ছাড়িয়ে কাটতে হয়?" }
+        options:
+          - { en: "Onion", bn: "পেঁয়াজ" }
+          - { en: "Lentils", bn: "ডাল" }
+          - { en: "Rice", bn: "চাল" }
+        answer: 1
+      - id: "gu-2487"
+        prompt: { en: "The lentils go into the cooker.", bn: "ডাল কুকারে দেওয়া হয়।" }
+        answer: true
+      - id: "gu-2488"
+        prompt: { en: "What is added last?", bn: "সবশেষে কী দেওয়া হয়?" }
+        options:
+          - { en: "Cumin and salt", bn: "জিরে আর নুন" }
+          - { en: "Water only", bn: "শুধু জল" }
+          - { en: "Onion", bn: "পেঁয়াজ" }
+        answer: 1

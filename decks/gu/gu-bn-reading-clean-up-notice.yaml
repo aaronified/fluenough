@@ -1,0 +1,48 @@
+schema: 1
+id: "gu-bn-reading-clean-up-notice"
+name: "পড়া: পাড়া পরিষ্কারের নোটিস"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "পাড়া পরিষ্কারের নোটিস: কখন জড়ো হতে হবে, কী আনতে হবে আর ময়লা কীভাবে আলাদা করতে হবে। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-clean-up-notice"
+    title: "পাড়া পরিষ্কারের নোটিস"
+    theme: "environment"
+    sentences:
+      - text: "આવતા રવિવારે સવારે આપણે બગીચો સાફ કરીશું."
+        reading: "āvtā ravivāre savāre āpṇe bagico sāph kariśum̐."
+        ipa: "aʋt̪a rəʋiʋare səʋare apɳe bəɡitʃo sapʰ kəriʃũ"
+      - text: "બધા લોકો કચરો ઉપાડો."
+        reading: "badhā loko kacro upāḍo."
+        ipa: "bəd̪ʱa loko kətʃro upaɖo"
+      - text: "થેલી અને પાણી લાવજો."
+        reading: "theli ane pāṇi lāvjo."
+        ipa: "t̪ʰeli əne paɳi laʋdʒo"
+      - text: "બોટલ અને કાગળ અલગ રાખો."
+        reading: "boṭal ane kāgaḷ alag rākho."
+        ipa: "boʈəl əne kaɡəɭ ələɡ rakʰo"
+      - text: "પર્યાવરણ માટે બધાએ મદદ કરો."
+        reading: "paryāvraṇ māṭe badhāe madad karo."
+        ipa: "pərjaʋrəɳ maʈe bəd̪ʱae məd̪əd̪ kəro"
+    questions:
+      - id: "gu-5403"
+        prompt: { en: "When is the clean-up?", bn: "পরিষ্কার করা হবে কবে?" }
+        options:
+          - { en: "Next Sunday morning", bn: "আগামী রবিবার সকালে" }
+          - { en: "Next Monday evening", bn: "আগামী সোমবার সন্ধ্যায়" }
+          - { en: "Last Sunday", bn: "গত রবিবার" }
+        answer: 1
+      - id: "gu-5404"
+        prompt: { en: "People should bring a bag and water.", bn: "সবাইকে একটা থলি আর জল আনতে হবে।" }
+        answer: true
+      - id: "gu-5405"
+        prompt: { en: "What should be kept apart?", bn: "কোন জিনিস আলাদা রাখতে হবে?" }
+        options:
+          - { en: "Bottles and paper", bn: "বোতল আর কাগজ" }
+          - { en: "Water and bags", bn: "জল আর থলি" }
+          - { en: "Rubbish and food", bn: "ময়লা আর খাবার" }
+        answer: 1

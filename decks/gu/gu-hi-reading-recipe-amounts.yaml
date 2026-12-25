@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-recipe-amounts"
+name: "पढ़ना: रेसिपी कार्ड पर मात्राएँ"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "मात्राओं वाला एक छोटा रेसिपी कार्ड: कितनी कटोरी, कितने चम्मच और कितने लोग। इस डेक के लिए लिखा गया और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-recipe-amounts"
+    title: "रेसिपी कार्ड पर मात्राएँ"
+    theme: "quantities"
+    sentences:
+      - text: "પહેલાં બે વાટકી ચોખા લો."
+        reading: "pahelām̐ be vāṭki cokhā lo."
+        ipa: "pəɦelã be ʋaʈki tʃokʰa lo"
+      - text: "પછી એક ચમચી મીઠું અને થોડું પાણી નાખો."
+        reading: "pachi ek camci miṭhum̐ ane thoḍum̐ pāṇi nākho."
+        ipa: "pətʃʰi ek tʃəmtʃi miʈʰũ əne t̪ʰoɖũ paɳi nakʰo"
+      - text: "બધું બરાબર હલાવો."
+        reading: "badhum̐ barābar halāvo."
+        ipa: "bəd̪ʱũ bərabər ɦəlaʋo"
+      - text: "આ રેસીપી ચાર લોકો માટે છે."
+        reading: "ā resipi cār loko māṭe che."
+        ipa: "a resipi tʃar loko maʈe tʃʰe"
+    questions:
+      - id: "gu-1233"
+        prompt: { en: "How many bowls of rice are needed?", hi: "कितनी कटोरी चावल चाहिए?" }
+        options:
+          - { en: "One", hi: "एक" }
+          - { en: "Two", hi: "दो" }
+          - { en: "Three", hi: "तीन" }
+        answer: 2
+      - id: "gu-1234"
+        prompt: { en: "The recipe needs one spoonful of salt.", hi: "रेसिपी में एक चम्मच नमक चाहिए।" }
+        answer: true
+      - id: "gu-1235"
+        prompt: { en: "How many people is the recipe for?", hi: "यह रेसिपी कितने लोगों के लिए है?" }
+        options:
+          - { en: "Two", hi: "दो" }
+          - { en: "Four", hi: "चार" }
+          - { en: "Six", hi: "छह" }
+        answer: 2

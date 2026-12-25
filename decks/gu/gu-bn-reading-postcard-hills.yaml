@@ -1,0 +1,48 @@
+schema: 1
+id: "gu-bn-reading-postcard-hills"
+name: "পড়া: পাহাড় থেকে পোস্টকার্ড"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "পাহাড়ের আবহাওয়া আর খাবার নিয়ে একটা ছোট পোস্টকার্ড। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-postcard-hills"
+    title: "পাহাড় থেকে পোস্টকার্ড"
+    theme: "describing"
+    sentences:
+      - text: "પ્રિય મિત્ર, અમે પહાડો પર છીએ."
+        reading: "priy mitra, ame pahāḍo par chie."
+        ipa: "prij mit̪rə əme pəɦaɖo pər tʃʰie"
+      - text: "અહીંનું હવામાન સરસ છે, અને રાત્રે ઠંડું છે."
+        reading: "ahinnum̐ havāmān saras che, ane rātre ṭhaṇḍum̐ che."
+        ipa: "əɦinnũ ɦəʋaman sərəs tʃʰe əne rat̪re ʈʰəɳɖũ tʃʰe"
+      - text: "સવારે બહુ ઠંડી હવા છે, પણ બપોરે સૂરજ ગરમ છે."
+        reading: "savāre bahu ṭhaṇḍi havā che, paṇ bapore suraj garam che."
+        ipa: "səʋare bəɦu ʈʰəɳɖi ɦəʋa tʃʰe pəɳ bəpore surədʒ ɡərəm tʃʰe"
+      - text: "અહીંનું ખાવાનું સરસ છે, ખાસ કરીને દાળ-ભાત."
+        reading: "ahinnum̐ khāvānum̐ saras che, khās karine dāḷ-bhāt."
+        ipa: "əɦinnũ kʰaʋanũ sərəs tʃʰe kʰas kərine d̪aɭbʱat̪"
+      - text: "અમે બધા ખુશ છીએ."
+        reading: "ame badhā khuś chie."
+        ipa: "əme bəd̪ʱa kʰuʃ tʃʰie"
+    questions:
+      - id: "gu-1275"
+        prompt: { en: "How is the weather in the morning?", bn: "সকালে আবহাওয়া কেমন থাকে?" }
+        options:
+          - { en: "Hot", bn: "গরম" }
+          - { en: "Cold", bn: "ঠান্ডা" }
+          - { en: "Rainy", bn: "বৃষ্টিভেজা" }
+        answer: 2
+      - id: "gu-1276"
+        prompt: { en: "The food there is nice.", bn: "ওখানকার খাবার ভালো।" }
+        answer: true
+      - id: "gu-1277"
+        prompt: { en: "Which food is especially mentioned?", bn: "কোন খাবারের কথা আলাদা করে বলা হয়েছে?" }
+        options:
+          - { en: "Dal-rice", bn: "ডাল-ভাত" }
+          - { en: "Pizza", bn: "পিৎজা" }
+          - { en: "Idli", bn: "ইডলি" }
+        answer: 1

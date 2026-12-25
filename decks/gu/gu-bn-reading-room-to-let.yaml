@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-room-to-let"
+name: "পড়া: ঘর ভাড়া"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "ঘর ভাড়ার একটা ছোট বিজ্ঞাপন, তাতে ঘরের মাপ, হাওয়া আর ভাড়ার কথা। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-room-to-let"
+    title: "ঘর ভাড়ার বিজ্ঞাপন"
+    theme: "adjectives-2"
+    sentences:
+      - text: "મોટો ઓરડો ભાડે મળે છે."
+        reading: "moṭo orḍo bhāḍe maḷe che."
+        ipa: "moʈo orɖo bʱaɖe məɭe tʃʰe"
+      - text: "ઓરડો વિશાળ, હવાદાર અને સાફ છે."
+        reading: "orḍo viśāḷ, havādār ane sāph che."
+        ipa: "orɖo ʋiʃaɭ ɦəʋad̪ar əne sapʰ tʃʰe"
+      - text: "બારી મોટી છે અને બગીચો સુંદર છે."
+        reading: "bāri moṭi che ane bagico sundar che."
+        ipa: "bari moʈi tʃʰe əne bəɡitʃo sund̪ər tʃʰe"
+      - text: "ભાડું મહિને પાંચ હજાર રૂપિયા છે."
+        reading: "bhāḍum̐ mahine pāñc hajār rupiyā che."
+        ipa: "bʱaɖũ məɦine paɲtʃ ɦədʒar rupija tʃʰe"
+    questions:
+      - id: "gu-5568"
+        prompt: { en: "What is the monthly rent?", bn: "মাসে ভাড়া কত?" }
+        options:
+          - { en: "Five hundred rupees", bn: "পাঁচশো টাকা" }
+          - { en: "Five thousand rupees", bn: "পাঁচ হাজার টাকা" }
+          - { en: "Fifty rupees", bn: "পঞ্চাশ টাকা" }
+        answer: 2
+      - id: "gu-5569"
+        prompt: { en: "The room is cramped.", bn: "ঘরটা ঘুপচি।" }
+        answer: false
+      - id: "gu-5570"
+        prompt: { en: "Which of these is said about the room?", bn: "ঘরটা নিয়ে এর মধ্যে কোন কথাটা বলা হয়েছে?" }
+        options:
+          - { en: "It is airy", bn: "এতে হাওয়া খেলে" }
+          - { en: "It is noisy", bn: "এতে খুব আওয়াজ" }
+          - { en: "It is damp", bn: "এটা স্যাঁতসেঁতে" }
+        answer: 1

@@ -1,0 +1,48 @@
+schema: 1
+id: "gu-hi-reading-film-review"
+name: "पढ़ना: फ़िल्म की छोटी समीक्षा"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "फ़िल्म की छोटी समीक्षा: समीक्षक को अभिनय, संगीत और अंत पसंद हैं, और वे बताते हैं कि क्या और बेहतर हो सकता था। इस डेक के लिए लिखी गई और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-film-review"
+    title: "फ़िल्म की छोटी समीक्षा"
+    theme: "cinema"
+    sentences:
+      - text: "આ ફિલ્મ ખૂબ રોમાંચક છે."
+        reading: "ā philm khub romāñcak che."
+        ipa: "a pʰilm kʰub romaɲtʃək tʃʰe"
+      - text: "અભિનય સારો છે."
+        reading: "abhinay sāro che."
+        ipa: "əbʱinəj saro tʃʰe"
+      - text: "સંગીત પણ સુંદર છે, અને ગીત યાદ રહે છે."
+        reading: "saṅgit paṇ sundar che, ane git yād rahe che."
+        ipa: "səŋɡit̪ pəɳ sund̪ər tʃʰe əne ɡit̪ jad̪ rəɦe tʃʰe"
+      - text: "વાર્તા થોડી લાંબી છે, પણ અંત સરસ છે."
+        reading: "vārtā thoḍi lāmbi che, paṇ ant saras che."
+        ipa: "ʋart̪a t̪ʰoɖi lambi tʃʰe pəɳ ənt̪ sərəs tʃʰe"
+      - text: "મને આ ફિલ્મ ગમી."
+        reading: "mane ā philm gami."
+        ipa: "məne a pʰilm ɡəmi"
+    questions:
+      - id: "gu-5409"
+        prompt: { en: "What does the reviewer say about the film?", hi: "समीक्षक फ़िल्म के बारे में क्या कहते हैं?" }
+        options:
+          - { en: "It is exciting", hi: "यह रोमांचक है" }
+          - { en: "It is boring", hi: "यह उबाऊ है" }
+          - { en: "It is in another language", hi: "यह किसी और भाषा में है" }
+        answer: 1
+      - id: "gu-5410"
+        prompt: { en: "The music is good.", hi: "संगीत अच्छा है।" }
+        answer: true
+      - id: "gu-5411"
+        prompt: { en: "What is the problem with the film?", hi: "फ़िल्म में क्या कमी है?" }
+        options:
+          - { en: "The story is a little long", hi: "कहानी थोड़ी लंबी है" }
+          - { en: "The ending is bad", hi: "अंत खराब है" }
+          - { en: "The acting is bad", hi: "अभिनय खराब है" }
+        answer: 1
