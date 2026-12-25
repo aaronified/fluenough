@@ -16,3 +16,5 @@ Facets a deck builder doubts, for a Linear B specialist. See [README](README.md)
 | gmy-0107 | gmy-everyday-verbs | form: pe-re is glossed 'to bring' with the form pʰérei, which looks inflected, and no tense is named; confirm the gloss | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
 | gmy-0103 | gmy-everyday-verbs | form: a-na-ke-e, e-re-e and te-re-ja-e are present active infinitives; confirm they are the right headwords for a beginner | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
 | gmy-0073 | gmy-nature | meaning: ri-jo is glossed 'cape' (Wiktionary also lists it as a place name, likely the Rhium of Messenia); confirm | Sonnet builder (gmy A1 wave 1) | 2026-12-12 |
+| course-wide | spelling, sounds | the notes are Wikipedia's "Linear B" spelling rules and "Mycenaean Greek" phonology applied to course words; confirm each example fits its rule | Sonnet builder (gmy A1 wave 2) | 2026-12-25 |
+| course-wide | places | only Wiktionary's place-name entries and the names already carded are used (9 of 30 planned) | Sonnet builder (gmy A1 wave 2) | 2026-12-25 |
