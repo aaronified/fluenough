@@ -147,7 +147,8 @@ units:
       - { id: "food-heard", text: { "en": "A short spoken passage in Hungarian on the theme food" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Hungarian on the theme food" } }
-  - planned: { id: "hu-groceries", theme: "groceries", words: 17 }
+  - decks: ["hu-groceries", "*"]
+    words: 17
     listening_passages:
       - { id: "groceries-heard", text: { "en": "A short spoken passage in Hungarian on the theme groceries" } }
     reading_passages:
