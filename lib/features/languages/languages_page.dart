@@ -306,6 +306,7 @@ class _LanguagesPageState extends State<LanguagesPage> {
             if (learning.isNotEmpty)
               // hint-ok: shows text
               Semantics(
+                container: true,
                 button: true,
                 label: l10n.languagesAdd,
                 excludeSemantics: true,
