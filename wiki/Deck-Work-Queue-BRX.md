@@ -77,3 +77,7 @@ Sources, replacing the "source is thin" finding of section 2: the Bodo Wiktionar
 | Recommendations for films Jwlwi, Dau Huduni Methai and Sahitya Akademi books | no sourced birth or publication year |
 
 No Bodo branches are left on the remote.
+
+## Script and small Indic units (2026-12-25)
+
+Built in PR #2563 (waiting to merge): Devanagari letters, conjuncts and accent marks. Letters and marks from English Wikipedia "Devanagari"; conjuncts and examples from the course's own cards. Left out: letters or sound values specific to this language (the Wikipedia article request was rate limited); visarga and avagraha (no attested word). Also in PR #2568 (waiting to merge): sound differences (8 aspiration pairs from the article "Boro language (India)"). Left out: the tone contrast (course readings mark no tone).

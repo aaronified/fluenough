@@ -118,3 +118,7 @@ PR #2377 on decks-live (merged, CI green, one Sonnet review): 113 culture cards 
 | Ranchi, Majhi Ramdas Tudu, Austroasiatic languages | `santali()` or the title check cannot read the satwiki title |
 | Titles and readings | Unchecked by a speaker (review queue row) |
 
+
+## Script and small Indic units (2026-12-25)
+
+PR #2568 (waiting to merge): other-script spellings as target_scripts on the Ol Chiki letters, from English Wikipedia "Ol Chiki script". Left out: the Latin spelling of ᱷ and of sat-1028, and the Devanagari and Bengali values of ᱝ (not letter spellings).

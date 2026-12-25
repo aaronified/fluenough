@@ -53,3 +53,7 @@ Merged: #2345 (words from the English Wiktionary and Tulu Wiktionary dumps), #23
 | More creators | same |
 
 For a Tulu speaker: `docs/review-queue/tcy.md` on decks-live (includes whether ಏಪ, cards tcy-0023 and tcy-9019, means "when" rather than "where"). Branches to delete: `decks/tcy-c-words`, `decks/tcy-c-culture`, `decks/tcy-a1-wave1`.
+
+## Script and small Indic units (2026-12-25)
+
+PR #2568 (waiting to merge): script letters and conjuncts from the Kannada script decks. Left out: ಶ್ರ, ವ್ಯ and ಸ್ಥ (no sourced Tulu attestation); examples (the only phrases are doubtful phrasebook cards).
