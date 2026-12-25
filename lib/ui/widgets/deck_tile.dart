@@ -116,12 +116,12 @@ class DeckBadge extends StatelessWidget {
     if (state.isPlaced(entry)) {
       return const DeckBadge(kind: DeckBadgeKind.done);
     }
-    if (state.isPending(entry) && state.notStudiedIn(entry) > 0) {
+    if (state.isPending(entry) && state.hasNotStudied(entry)) {
       return const DeckBadge(kind: DeckBadgeKind.pending);
     }
     // A deck with nothing learned is never Done, even when the skills on
     // leave nothing in it to drill.
-    return state.notStudiedIn(entry) > 0 || counts.learned == 0
+    return state.hasNotStudied(entry) || counts.learned == 0
         ? const DeckBadge(kind: DeckBadgeKind.notDone)
         : const DeckBadge(kind: DeckBadgeKind.done);
   }
