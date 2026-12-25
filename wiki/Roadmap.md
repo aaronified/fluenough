@@ -356,6 +356,7 @@ A plan with no tracking issue is flagged.
 - [language completeness, everything the app plans for a language, in full](https://github.com/aaronified/fluenough/wiki/Plan-Language-Completeness), **no tracking issue**
 - [language paths, pacing by difficulty, and every language in the scheme](https://github.com/aaronified/fluenough/wiki/Plan-Language-Paths) (Written 2026-10-05), tracks #216
 - [Language Learning Paths (English Base, 30 min/day)](https://github.com/aaronified/fluenough/wiki/Plan-Language-Paths-Scheme), **no tracking issue**
+- [choosing languages (design A)](https://github.com/aaronified/fluenough/wiki/Plan-Language-Selection), **no tracking issue**
 - [a look for each language (colour, icon, background image)](https://github.com/aaronified/fluenough/wiki/Plan-Language-Themes) (Written 2026-10-10; owner's answers recorded 2026-10-11), **no tracking issue**
 - [load only the selected language at startup, the others when they are selected, and never on the UI thread](https://github.com/aaronified/fluenough/wiki/Plan-Lazy-Language-Loading) (Written 2026-11-22; status 2026-11-23: P-A to P-C are built and the default is lazy (see the P-C notes), P-D (removal of the whole path) is next), **no tracking issue**
 - [Learn flow: what "learned" means, and the new rule](https://github.com/aaronified/fluenough/wiki/Plan-Learned-Rule), **no tracking issue**
