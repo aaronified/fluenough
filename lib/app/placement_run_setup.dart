@@ -12,6 +12,7 @@ import '../core/placement/v3_session.dart' show kScriptSkills;
 import '../core/placement/placement_check.dart' show kOlderPlacementModel;
 import '../core/placement/placement_data.dart';
 import '../core/placement/placement_questions.dart';
+import '../core/private/private_ids.dart' show coreIdOfDeck;
 import '../core/scheduling/placement_withdrawal.dart';
 import '../core/scheduling/replay.dart' show LoggedReview, logged;
 import '../core/placement/joint_model.dart' show PlacementConfidence;
@@ -409,7 +410,7 @@ extension PlacementRunSetup on AppState {
       for (final entry in plan.decks) entry.id,
       if (belowEnd)
         for (final id in settings.placedDecks)
-          if (!(deckById(id)?.isScript ?? false)) id,
+          if (!(deckStandingFor(id)?.isScript ?? false)) id,
     };
     final testedScriptDecks = <String>{
       for (final (i, skill) in <PlacementSkill>[
@@ -419,6 +420,11 @@ extension PlacementRunSetup on AppState {
         if (tested.containsKey(skill) && i < plan.scripts.length)
           for (final entry in plan.scripts[i].decks) entry.id,
     };
+    // Another language's layers of them too, placed before the course changed
+    // language, which stand for these ([isPlaced]).
+    final testedScriptCores = <String>{
+      for (final id in testedScriptDecks) ?coreIdOfDeck(id),
+    };
     settings.placedDecks = <String>{
       for (final id in settings.placedDecks)
         // A check again replaces the language's placed decks: the words
@@ -426,7 +432,8 @@ extension PlacementRunSetup on AppState {
         if (!recheck ||
             deckLanguage(id) != code ||
             (!(lowest != null && wordDecks.contains(id)) &&
-                !testedScriptDecks.contains(id)))
+                !testedScriptDecks.contains(id) &&
+                !testedScriptCores.contains(coreIdOfDeck(id))))
           id,
       if (lowest != null && lowest >= 0) ...idsUpTo(lowest),
       ...scriptPlaced,

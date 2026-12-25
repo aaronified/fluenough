@@ -37,6 +37,10 @@ enum ThemeSeed {
   final int argb;
 }
 
+/// What a course is shown in: [use] now, [next] once it has downloaded, and
+/// [offered], the languages it was made in when [use] was set.
+typedef _CourseUse = ({String use, String? next, Set<String> offered});
+
 /// The learner's settings. `StoredSettings` keeps them in the profile's
 /// database ([toStored], [restore]).
 ///
@@ -781,8 +785,7 @@ class SettingsNotifier extends ChangeNotifier {
 
   static final RegExp _languageCode = RegExp(r'^[a-z]{2,3}$');
 
-  Map<String, ({String use, Set<String> offered})> _courseUses =
-      const <String, ({String use, Set<String> offered})>{};
+  Map<String, _CourseUse> _courseUses = const <String, _CourseUse>{};
 
   /// The language [language]'s course is shown in now (`course_explaining`,
   /// ADR-0064), or null before it has been set. Changed by the learner's own
@@ -795,34 +798,63 @@ class SettingsNotifier extends ChangeNotifier {
       _courseUses[language]?.offered ?? const <String>{};
 
   /// Records that the course in [language] is shown in [use], one of
-  /// [offered].
+  /// [offered]. It then waits for no other language ([courseNext]).
   void setCourseUse(
     String language,
     String use, {
     Iterable<String> offered = const <String>[],
   }) {
-    final next = Set<String>.unmodifiable(<String>{...offered, use});
+    final all = Set<String>.unmodifiable(<String>{...offered, use});
     final now = _courseUses[language];
-    if (now != null && now.use == use && setEquals(now.offered, next)) return;
-    _courseUses = Map<String, ({String use, Set<String> offered})>.unmodifiable(
-      <String, ({String use, Set<String> offered})>{
-        ..._courseUses,
-        language: (use: use, offered: next),
-      },
-    );
+    if (now != null &&
+        now.use == use &&
+        now.next == null &&
+        setEquals(now.offered, all)) {
+      return;
+    }
+    _keepUse(language, (use: use, next: null, offered: all));
+  }
+
+  /// The language the course in [language] is to be shown in once it is on
+  /// the phone (`course_explaining`, ADR-0064), or null when it waits for
+  /// none. [courseUse] stays until then.
+  String? courseNext(String language) => _courseUses[language]?.next;
+
+  /// Records that the course in [language] waits for [next] to download, or
+  /// with null, or the language it is shown in, that it waits for none.
+  /// Nothing to wait with before [courseUse] is set.
+  void setCourseNext(String language, String? next) {
+    final now = _courseUses[language];
+    if (now == null) return;
+    final waiting = next == now.use ? null : next;
+    if (now.next == waiting) return;
+    _keepUse(language, (use: now.use, next: waiting, offered: now.offered));
+  }
+
+  void _keepUse(String language, _CourseUse kept) {
+    _courseUses = Map<String, _CourseUse>.unmodifiable(<String, _CourseUse>{
+      ..._courseUses,
+      language: kept,
+    });
     notifyListeners();
   }
 
   /// The stored `course_explaining`, in place of the one held: a backup that
   /// has none leaves none, so that the migration runs on what it brings.
   void _restoreUses(Map<String, Object?> stored) {
-    final next = <String, ({String use, Set<String> offered})>{
+    final restored = <String, _CourseUse>{
       for (final MapEntry(:key, :value) in stored.entries)
         if (_languageCode.hasMatch(key) && value is Map)
           if (value['use'] case final String use
               when _languageCode.hasMatch(use))
             key: (
               use: use,
+              next: switch (value['next']) {
+                final String next
+                    when next != use && _languageCode.hasMatch(next) =>
+                  next,
+                _ => null,
+              },
               offered: Set<String>.unmodifiable(<String>{
                 use,
                 if (value['offered'] case final List<Object?> offered)
@@ -831,10 +863,8 @@ class SettingsNotifier extends ChangeNotifier {
               }),
             ),
     };
-    if (next.isEmpty && _courseUses.isEmpty) return;
-    _courseUses = Map<String, ({String use, Set<String> offered})>.unmodifiable(
-      next,
-    );
+    if (restored.isEmpty && _courseUses.isEmpty) return;
+    _courseUses = Map<String, _CourseUse>.unmodifiable(restored);
     notifyListeners();
   }
 
@@ -1854,6 +1884,7 @@ class SettingsNotifier extends ChangeNotifier {
       for (final MapEntry(:key, :value) in _courseUses.entries)
         key: <String, Object>{
           'use': value.use,
+          'next': ?value.next,
           'offered': value.offered.toList()..sort(),
         },
     }),

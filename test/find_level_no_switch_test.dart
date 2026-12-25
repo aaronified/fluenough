@@ -53,8 +53,17 @@ class _LateDecks extends DeckDownloads {
   final List<String> downloaded = <String>[];
   bool _held = false;
 
+  /// Spanish on the phone, with all of whatever its course waits for.
+  void arrived() => _held = true;
+
   @override
   bool hasDecks(String language) => _held;
+
+  @override
+  Set<String> get languagesOnPhone => <String>{if (_held) 'es'};
+
+  @override
+  bool hasNext(String language) => _held;
 
   @override
   Future<bool> ensureIndex() async => false;
@@ -170,6 +179,27 @@ void main() {
     await tester.pump(const Duration(milliseconds: 500));
     expect(find.byType(FindLevelDeclarationPage), findsOneWidget);
     expect(state.settings.languageSkillsOf('es'), skillsBefore);
+  });
+
+  testWidgets('a course waiting for a language goes on as it is until the '
+      'check is closed', (tester) async {
+    final state = await _pumpSheet(
+      tester,
+      built: 3,
+      downloads: _LateDecks()..arrived(),
+    );
+    state.settings
+      ..setCourseUse('es', 'en', offered: <String>['en'])
+      ..setCourseNext('es', 'bn');
+    await _tapLevel(tester);
+    expect(find.byType(FindLevelDeclarationPage), findsOneWidget);
+    await state.settleDownloads();
+    expect(state.settings.courseUse('es'), 'en');
+
+    await tester.pageBack();
+    await tester.pumpAndSettle();
+    expect(state.settings.courseUse('es'), 'bn');
+    expect(state.settings.courseNext('es'), isNull);
   });
 
   group('the Find my level row', () {

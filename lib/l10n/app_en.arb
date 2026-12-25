@@ -6880,6 +6880,30 @@
       }
     }
   },
+  "explainWaiting": "Changes to {language} when it has downloaded · {size}",
+  "@explainWaiting": {
+    "description": "In a language's sheet, while the language its course is to be explained in downloads: the course stays as it is until then. {language} is the language chosen, {size} what is still to download, such as 1.8 MB.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Bengali"
+      },
+      "size": {
+        "type": "String",
+        "example": "1.8 MB"
+      }
+    }
+  },
+  "explainKeep": "Keep {language}",
+  "@explainKeep": {
+    "description": "Button under that line: stays with the language the course is explained in now.",
+    "placeholders": {
+      "language": {
+        "type": "String",
+        "example": "Hindi"
+      }
+    }
+  },
   "explainedInBorrowed": "in {language}",
   "@explainedInBorrowed": {
     "description": "A mark on a unit or a deck explained in another language than the rest of its course, such as 'in English'.",

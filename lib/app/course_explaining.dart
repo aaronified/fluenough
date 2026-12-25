@@ -10,8 +10,10 @@ import '../core/decks/language_summary.dart' show SummaryCourse;
 import '../core/languages/explaining.dart';
 import '../core/languages/language_skills.dart' show englishCode;
 import '../core/models/deck.dart';
+import '../core/review/review_pairs.dart';
 import 'app_state.dart';
 import 'deck_catalog.dart';
+import 'deck_downloads.dart';
 import 'interface_locale.dart';
 import 'language_skills.dart';
 
@@ -95,25 +97,41 @@ extension CourseExplaining on AppState {
   /// The languages [language]'s course, explained in [native], takes its
   /// decks from, one deck at a time, best first.
   List<String> courseChain(String language, String native) =>
-      derived<List<String>>(('courseChain', language, native), () {
-        final covered = <String, int>{
-          for (final option in madeIn(language))
-            option.native.code: option.covered ?? 0,
-        };
-        return explainingChain(
-          course: language,
-          use: native,
-          fallback: fallbackLanguage(
+      // The index is part of the key: one read again may offer other languages.
+      derived<List<String>>(
+        ('courseChain', language, native, deckDownloads?.index),
+        () {
+          final covered = <String, int>{
+            for (final option in madeIn(language))
+              option.native.code: option.covered ?? 0,
+          };
+          return explainingChain(
             course: language,
             use: native,
-            offered: covered.keys,
-            app: appLanguageCode,
-            readLevel: readLevelOf,
-            units: (code) => covered[code] ?? 0,
-            order: settings.spokenLanguages,
-          ),
-        );
-      });
+            fallback: fallbackLanguage(
+              course: language,
+              use: native,
+              offered: covered.keys,
+              app: appLanguageCode,
+              readLevel: readLevelOf,
+              units: (code) => covered[code] ?? 0,
+              order: settings.spokenLanguages,
+            ),
+          );
+        },
+      );
+
+  /// The languages a download of [language] takes its decks from, best
+  /// first: what its course is shown in, or would be by the rule; empty
+  /// where no deck teaches it.
+  List<String> downloadChain(String language) {
+    final use =
+        settings.courseUse(language) ??
+        explainByRule(language, <String>[
+          for (final option in madeIn(language)) option.native.code,
+        ]);
+    return use == null ? const <String>[] : courseChain(language, use);
+  }
 
   /// The languages [language]'s course takes its decks from, in one string:
   /// what a value worked out from the course is kept against. Null when no
@@ -139,14 +157,51 @@ extension CourseExplaining on AppState {
     ];
   }
 
-  /// What a download of [language] carries beside the languages the learner
-  /// speaks: their choice for it, what it is shown in, and what fills in for
-  /// a unit not written in that. Nothing before either is recorded.
-  Iterable<String> downloadNatives(String language) {
+  /// What [language]'s course is downloaded for
+  /// (wiki/Plan-Language-Selection.md, Downloads): what it is shown through,
+  /// what it waits for, and every layer of the courses ticked for review.
+  /// Before it is shown in anything, the learner's choice and what fills in
+  /// for that, beside the languages they speak.
+  CourseWants courseWantsOf(String language) {
+    final use = settings.courseUse(language);
+    final next = settings.courseNext(language);
     final chosen = settings.courseNative(language);
-    final use = settings.courseUse(language) ?? chosen;
-    if (use == null) return const <String>[];
-    return <String>{?chosen, ...courseChain(language, use)};
+    return (
+      shown: use == null ? const <String>[] : courseChain(language, use),
+      next: next == null ? const <String>[] : courseChain(language, next),
+      also: <String>{
+        ..._reviewNatives(language),
+        if (use == null && chosen != null) ...courseChain(language, chosen),
+      },
+    );
+  }
+
+  /// The languages of [language]'s courses the reviewer ticked, or that
+  /// their reviewer key unlocks.
+  Set<String> _reviewNatives(String language) {
+    final ticked = settings.reviewPairs;
+    final pasted = settings.reviewerKey?.isNotEmpty ?? false;
+    // A choice from before pairs is a whole language.
+    final whole =
+        ticked == null &&
+        (settings.reviewLanguages?.contains(language) ?? false);
+    final natives = <String>{
+      for (final key in ticked ?? const <String>{})
+        if (ReviewPair.parse(key) case final pair? when pair.target == language)
+          pair.native,
+    };
+    if (!whole && !pasted) return natives;
+    // Until the keys are read a pasted one says nothing, so every course of
+    // the language is kept.
+    final key = pasted && reviewing.keysEnabled ? reviewing.key : null;
+    final all = whole || (pasted && !reviewing.keysEnabled);
+    return <String>{
+      ...natives,
+      for (final option in madeIn(language))
+        if (all ||
+            (key?.unlocks(ReviewPair(language, option.native.code)) ?? false))
+          option.native.code,
+    };
   }
 
   /// Records what each course the learner takes is shown in, where nothing is

@@ -5,15 +5,18 @@
 // engines.
 import 'dart:async';
 
+import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/placement_bank.dart';
 import 'package:fluenough/core/models/deck.dart';
 import 'package:fluenough/core/placement/assurance_model.dart';
 import 'package:fluenough/core/placement/joint_model.dart';
+import 'package:fluenough/core/placement/placement_data.dart';
 import 'package:fluenough/core/placement/placement_questions.dart';
 import 'package:fluenough/core/placement/script_gate.dart';
 import 'package:fluenough/core/placement/item_registry.dart';
 import 'package:fluenough/core/placement/v3_result.dart';
 import 'package:fluenough/core/placement/v3_session.dart';
+import 'package:fluenough/core/tts/fixed_tts_engine.dart';
 import 'package:fluenough/features/placement/find_level_preparing.dart';
 import 'package:fluenough/features/placement/path_places.dart';
 import 'package:fluenough/features/placement/v3_question_view.dart';
@@ -54,6 +57,20 @@ class _TilesRun implements V3Run {
 
   @override
   void answerTiles(List<int> placed) => this.placed = placed;
+
+  @override
+  dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
+}
+
+/// A run of one deck borrowed from English (ADR-0064).
+class _BorrowedRun implements V3Run {
+  @override
+  final PlacementLanguageData data = PlacementLanguageData(
+    language: 'xx',
+    decks: <PlacementDeck>[
+      const PlacementDeck(id: 'd', cards: [], native: 'en'),
+    ],
+  );
 
   @override
   dynamic noSuchMethod(Invocation invocation) => super.noSuchMethod(invocation);
@@ -335,6 +352,46 @@ void main() {
       });
     });
   }
+
+  testWidgets('a meaning borrowed from English is said by the English voice, '
+      'not by that of the language the run is in', (tester) async {
+    usePhone(tester);
+    final tts = FixedTtsEngine(<String>{'en', 'bn'});
+    final state = AppState.test(tts: tts);
+    addTearDown(state.dispose);
+    await pumpScreen(
+      tester,
+      state: state,
+      Scaffold(
+        body: V3QuestionView(
+          question: V3Run.questionOf(
+            RegItem(
+              id: 'b:F22',
+              format: 'F22',
+              cardId: 'b',
+              deck: 0,
+              prompt: 'house',
+              options: const <String>['घर', 'चाय', 'नाम', 'काम'],
+              correct: 0,
+            ),
+          ),
+          number: 1,
+          language: _language,
+          native: const LanguageInfo(
+            code: 'bn',
+            iso639_3: 'ben',
+            name: 'Bengali',
+          ),
+          run: _BorrowedRun(),
+          onChanged: () {},
+          onListened: ({required heard}) {},
+        ),
+      ),
+    );
+    expect(tts.spoken.map((s) => (s.text, s.bcp47)), <(String, String)>[
+      ('house', 'en'),
+    ]);
+  });
 
   group('the run page', () {
     testWidgets('closing pauses: nothing is written and the host is told', (

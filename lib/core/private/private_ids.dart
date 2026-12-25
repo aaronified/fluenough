@@ -77,3 +77,13 @@ String idLanguagePrefix(String id, String code) =>
 /// The language an id belongs to: the code a private id names, else the id's
 /// first segment, which is how a built-in id names its language.
 String languageOfId(String id) => packageCode(id) ?? id.split('-').first;
+
+/// The core id of a course's deck, `te-home` for `te-en-home`, which names it
+/// in every language it is taught from; null when [deckId] has no part for
+/// that language.
+String? coreIdOfDeck(String deckId) {
+  final prefix = idLanguagePrefix(deckId, languageOfId(deckId));
+  if (deckId.length <= prefix.length) return null;
+  final name = deckId.indexOf('-', prefix.length + 1);
+  return name < 0 ? null : '$prefix${deckId.substring(name)}';
+}

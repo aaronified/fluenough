@@ -644,7 +644,7 @@ String skillsDigest(SkillMap skills) {
   final scripts = skills.primaryScripts.entries.toList()
     ..sort((a, b) => a.key.compareTo(b.key));
   return '${ofSet(skills.formHeardIn)}/${ofSet(skills.formHeardCards)}/'
-      '${ofSet(skills.scriptDecks)}/'
+      '${ofSet(skills.scriptDecks)}/${ofSet(skills.scriptCores)}/'
       '${_digest(scripts.map((e) => '${e.key}=${e.value}').join(';'))}';
 }
 

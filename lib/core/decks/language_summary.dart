@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import '../models/deck.dart' show LanguageInfo;
+import '../private/private_ids.dart' show coreIdOfDeck;
 import '../scheduling/skill_map.dart';
 import 'language_catalog.dart' show B1Unit, milestoneNamed;
 import 'sha256.dart';
@@ -554,6 +555,7 @@ SkillMap skillMapOf(Iterable<LanguageSummary> summaries) {
   return SkillMap(
     formHeardCards: heard,
     scriptDecks: scripts,
+    scriptCores: <String>{for (final id in scripts) ?coreIdOfDeck(id)},
     primaryScripts: primary,
   );
 }

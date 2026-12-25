@@ -109,7 +109,7 @@ extension PlacementRecheck on AppState {
     if (settings.placedDecks.any(
       (id) =>
           deckLanguage(id) == code &&
-          (moments.isNotEmpty || !(deckById(id)?.isScript ?? false)),
+          (moments.isNotEmpty || !(deckStandingFor(id)?.isScript ?? false)),
     )) {
       return true;
     }

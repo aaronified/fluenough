@@ -1,4 +1,5 @@
 import '../models/drill_mode.dart';
+import '../private/private_ids.dart' show coreIdOfDeck;
 import 'ability.dart';
 import 'ask.dart';
 import 'replay.dart';
@@ -42,6 +43,7 @@ class SkillMap {
     this.formHeardIn = const <String>{},
     this.formHeardCards = const <String>{},
     this.scriptDecks = const <String>{},
+    this.scriptCores = const <String>{},
     this.primaryScripts = const <String, String>{},
   });
 
@@ -58,6 +60,17 @@ class SkillMap {
   /// The decks listed under `alphabet:` in their language's path: the
   /// script decks, whose answers also feed the script skills (#556).
   final Set<String> scriptDecks;
+
+  /// The core ids of [scriptDecks] ([coreIdOfDeck]), so that a script deck's
+  /// answers still count once the course's layer of it is off the phone and
+  /// another language's stands for it (ADR-0064).
+  final Set<String> scriptCores;
+
+  /// Whether answers in [deckId] are a script deck's: one of [scriptDecks],
+  /// or the same deck taught from another language.
+  bool isScriptDeck(String deckId) =>
+      scriptDecks.contains(deckId) ||
+      scriptCores.contains(coreIdOfDeck(deckId));
 
   /// Each course's primary script, by language code: the one most of its
   /// decks are written in (`AppState.primaryScript`). A script-deck answer
@@ -82,7 +95,7 @@ class SkillMap {
   ) {
     final mode = review.key.mode;
     final asked = review.asked;
-    if (scriptDecks.contains(review.deckId)) {
+    if (isScriptDeck(review.deckId)) {
       final script =
           review.script ??
           (asked == null
@@ -162,6 +175,8 @@ class SkillMap {
       other.formHeardCards.containsAll(formHeardCards) &&
       other.scriptDecks.length == scriptDecks.length &&
       other.scriptDecks.containsAll(scriptDecks) &&
+      other.scriptCores.length == scriptCores.length &&
+      other.scriptCores.containsAll(scriptCores) &&
       other.primaryScripts.length == primaryScripts.length &&
       primaryScripts.entries.every(
         (e) => other.primaryScripts[e.key] == e.value,
@@ -172,6 +187,7 @@ class SkillMap {
     Object.hashAllUnordered(formHeardIn),
     Object.hashAllUnordered(formHeardCards),
     Object.hashAllUnordered(scriptDecks),
+    Object.hashAllUnordered(scriptCores),
     Object.hashAllUnordered(<String>[
       for (final e in primaryScripts.entries) '${e.key}=${e.value}',
     ]),

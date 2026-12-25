@@ -1385,18 +1385,25 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
       onTake: lessons.isEmpty
           ? null
           : () async {
-              final result = await Navigator.of(context).push<bool>(
-                MaterialPageRoute<bool>(
-                  settings: const RouteSettings(name: '/script-test'),
-                  builder: (_) =>
-                      ScriptTestPage(script: scriptName, lessons: lessons),
-                ),
-              );
-              if (result == null || !mounted) return;
-              if (learns) {
-                state.skipScriptLessons(code, result, native: native);
+              // Held as a lesson is, so that the decks tested are still
+              // here when the result is written (ADR-0064).
+              state.beginLesson();
+              try {
+                final result = await Navigator.of(context).push<bool>(
+                  MaterialPageRoute<bool>(
+                    settings: const RouteSettings(name: '/script-test'),
+                    builder: (_) =>
+                        ScriptTestPage(script: scriptName, lessons: lessons),
+                  ),
+                );
+                if (result == null || !mounted) return;
+                if (learns) {
+                  state.skipScriptLessons(code, result, native: native);
+                }
+                onResult(result);
+              } finally {
+                state.endLesson();
               }
-              onResult(result);
             },
     );
   }

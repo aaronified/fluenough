@@ -5,6 +5,7 @@ import 'package:intl/intl.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/course_explaining.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/language_data_deletion.dart';
 import '../../app/language_offer.dart';
@@ -769,6 +770,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                   if (_builtLevel >= builtA1) _levelRow(context),
                   _placedRow(context),
                   ?_nativeRow(context),
+                  ..._waiting(context),
                 ],
                 if (_view.language.isSign) ...<Widget>[
                   _Heading(
@@ -1027,6 +1029,56 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       opensScreen: true,
       onTap: () => NativeChoicePage.open(context, language),
     );
+  }
+
+  /// While the course waits for the language chosen to download
+  /// (ADR-0064): what it changes to and how much is left, why the last try
+  /// failed, Try again, and Keep for the language it is in.
+  List<Widget> _waiting(BuildContext context) {
+    final next = _state.settings.courseNext(_code);
+    final use = _state.settings.courseUse(_code);
+    final downloads = _state.deckDownloads;
+    if (next == null || use == null || downloads == null) {
+      return const <Widget>[];
+    }
+    final l10n = AppLocalizations.of(context)!;
+    final made = _state.madeIn(_code);
+    String name(String code) => l10n.languageNameOf(
+      code,
+      made.where((o) => o.native.code == code).firstOrNull?.native.name ?? code,
+    );
+    final bytes = downloads
+        .missingIn(_code, _state.courseChain(_code, next))
+        .fold(0, (sum, file) => sum + file.size);
+    final failure = downloads.failureOf(_code);
+    return <Widget>[
+      const SizedBox(height: 8),
+      _Note(text: l10n.explainWaiting(name(next), formatSize(l10n, bytes))),
+      if (failure != null) ...<Widget>[
+        const SizedBox(height: 4),
+        _Note(text: downloadFailureText(l10n, failure)),
+      ],
+      Wrap(
+        spacing: 8,
+        children: <Widget>[
+          if (!downloads.hasJob(_code))
+            TextButton(
+              onPressed: () => unawaited(_fetchWaiting(downloads)),
+              child: Text(l10n.commonRetry),
+            ),
+          TextButton(
+            onPressed: () => _state.chooseNative(_code, use),
+            child: Text(l10n.explainKeep(name(use))),
+          ),
+        ],
+      ),
+    ];
+  }
+
+  /// "Try again" for the language the course waits for.
+  Future<void> _fetchWaiting(DeckDownloads downloads) async {
+    await downloads.downloadRest(_code, _state.settings.spokenLanguages);
+    await _state.settleDownloads();
   }
 
   Widget _placedRow(BuildContext context) {
