@@ -2522,8 +2522,9 @@ and the files share their passage and question ids:
 are one deck, listed on the path once as `te-reading-adverbs`. A learner's
 history of a question is kept under its one id.
 
-**Identical in every file:** the `language` block, `genre` and `level`, the
-passages and their order, and in each passage everything but its `title`:
+**Identical in every file:** the `language` block, the header keys that say
+where the deck goes (`genre`, `level`, `section`, `professional`, `hidden`,
+`weave`), the passages and their order, and in each passage everything but its `title`:
 `theme`, `source`, `level`, `creator`, the sentences, each glossary word with
 its `modern`, `reading` and `ipa`, the question ids, answers and number of
 options, and every `en` text (prompts, options, glossary meanings and notes).

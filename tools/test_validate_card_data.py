@@ -1834,6 +1834,7 @@ cards:
             ('modern: "করে"', 'modern: "কোরে"', "glossary[0].modern differs"),
             ("theme: market", "theme: home", "passage bn-home: theme differs"),
             ("id: bn-home", "id: bn-away", "passage bn-home: missing here"),
+            ("kind: reading\n", "kind: reading\nhidden: true\n", "hidden differs"),
         ):
             with self.subTest(needle=needle):
                 self.assertIn(old, hi)

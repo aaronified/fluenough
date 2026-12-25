@@ -7236,7 +7236,7 @@ def _same_value(a: object, b: object) -> bool:
 def _reading_differences(ref: dict, other: dict) -> list[str]:
     """Where [other], a reading deck as loaded, differs from [ref], the same
     deck taught from another native language."""
-    found = [f"{k} differs" for k in ("language", "genre", "level")
+    found = [f"{k} differs" for k in ("language", *KIND_HEADER_KEYS)
              if not _same_value(ref.get(k), other.get(k))]
     theirs = {p["id"]: p for p in _mappings(ref.get("passages")) if _is_str(p.get("id"))}
     ours = {p["id"]: p for p in _mappings(other.get("passages")) if _is_str(p.get("id"))}
