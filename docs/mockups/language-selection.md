@@ -60,12 +60,23 @@ The first line that applies wins.
 | Lessons explained in | Its sheet says how many courses follow it and which keep their own |
 | Languages I know | Its own page, so the main page stays short |
 | Learning | Last studied first. Five, then "Show all 10" |
-| Course row | Tap: the language's page. Second line: what explains it. Third line: "Skills: …", the ticked skills, which opens a sheet with only the sliders |
+| Course row | Tap: the language's page. Second line: what explains it. Third line: "Skills: …", the skills lessons practise, which opens a sheet with only the sliders |
 | Deck updates | Holds today's Check for deck updates and Check automatically, and opens Your decks |
 
 **On the course (Decks).** With exactly two languages the learner reads, both are on the card: one tap. Otherwise a button opens the sheet. Changing course is today's language bar: swipe it, or tap for the menu.
 
-**Skills.** One native slider per skill, four stops, the four level names on one line that stays in view (owner, 2026-12-25: "make them sliders (not swipers) and fix the headers, not two rows"). On a course, each skill has a tick: ticked skills are practised in lessons, and at least one stays ticked. A skill set to Well is unticked unless ticked by hand. The level is written when the slider is let go. The same control is used on the language's page, in setup step 3 and from the course row.
+**Skills.** One native slider per skill and nothing else (owner, 2026-12-25: "If i do not read it, what is the slider for? Integrate the two in one single intuitive control"). Names sit on one line that stays in view.
+
+| Where | Stops | In lessons |
+|---|---|---|
+| A course being learned | Skip, New, A little, I get by, Know it | New, A little, I get by |
+| A language only known | Not yet, A little, I get by, Well | (no lessons) |
+
+"Skip" and "Know it" grey the skill out. At least one skill stays in lessons. Reading on "Skip" takes writing with it; choosing writing brings reading back. The same control is on the language's page, in setup step 3 and behind the course row.
+
+**Names** (owner, 2026-12-25: "the name of the language should also be in the script of instruction (choose the script after the language if the language has multiple)"). A language shows its own name, then its name in the script its lessons are explained in, then in the app language if different: "తెలుగు / तेलुगु · Telugu".
+
+**Script.** Adding a language written more than one way (Punjabi, Hindustani, Konkani and others) asks "Which script?" with each script or "Both". The choice sets which script Read and Write practise, and the name and round badge follow it. Japanese is not asked: kana and kanji are both part of it.
 
 **One language.** If a course's explaining language was never answered, its page asks. Speak raises Understand and Write raises Read; lowering works the other way. The page says what changed along with it.
 
@@ -207,7 +218,11 @@ Playwright's Chromium, 2026-12-25, with the app's Roboto and Noto fonts installe
 - [x] No network request.
 - [x] Looked at by eye: every state in English light, and the main ones in Hindi dark and Bengali light.
 
-After the sliders (64 states): every state draws with no script error; by touch at 390 px: tap, drag (the two designs do not swipe) and arrow keys on a slider, ticking and unticking, redo noticing a changed skill, and the lowering-Read dialog. Headers checked by eye on one line at 360 and 390 px in English, Hindi and Bengali.
+After the first sliders (64 states): every state draws with no script error; by touch at 390 px: tap, drag (the two designs do not swipe) and arrow keys on a slider, ticking and unticking, redo noticing a changed skill, and the lowering-Read dialog. Headers checked by eye on one line at 360 and 390 px in English, Hindi and Bengali.
+
+After the one-control sliders, the two-script names and the script question (67 states): every state draws in English, Hindi and Bengali with no script error; by touch: Skip, Know it, the reading and writing link, the last-skill guard, the redo mark, and adding Punjabi from setup; contrast, 44,338 texts, none under 4.5:1.
+
+**For the build.** `assets/languages.yaml` has one own name per language. Hindustani, Serbo-Croatian and Interslavic list both scripts in it; Kashmiri, Konkani, Manipuri, Santali, Sindhi, Magahi, Chinese, Toki Pona and Ashokan Prakrit need a sourced own name per script, or the script question shows only the script's name for the second one.
 
 Not checked: a real phone, Safari, Firefox, a screen reader.
 
