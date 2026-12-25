@@ -19,8 +19,7 @@
 #
 # From the scheme, for this language: Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Chhattisgarhi.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks: the validator takes only written decks there.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
@@ -29,7 +28,10 @@ id: "hne-path"
 language: "hne"
 description: "Chhattisgarhi: the planned path to B1. Written so far: the phrasebook, the first words and five small word units from Wiktionary's Chhattisgarhi entries."
 genders: ["m", "f"]
-alphabet: []
+alphabet:
+  - "hne-script-letters"
+  - "hne-script-conjuncts"
+  - "hne-script-accent-marks"
 units:
   - decks: ["hne-phrasebook", "hne-first-words", "*"]
     words: 39
@@ -58,17 +60,20 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Chhattisgarhi on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Chhattisgarhi on the theme numbers 1 to 20" } }
-  - planned: { id: "hne-script-letters", grammar: ["devanagari-letters"] }
+  - decks: ["hne-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Chhattisgarhi showing devanagari letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Chhattisgarhi showing devanagari letters" } }
-  - planned: { id: "hne-script-conjuncts", grammar: ["conjunct-letters"] }
+  - decks: ["hne-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "script-conjuncts-heard", text: { "en": "A short spoken passage in Chhattisgarhi showing conjunct letters" } }
     reading_passages:
       - { id: "script-conjuncts-text", text: { "en": "A short written text in Chhattisgarhi showing conjunct letters" } }
-  - planned: { id: "hne-script-accent-marks", grammar: ["accent-marks"] }
+  - decks: ["hne-script-accent-marks"]
+    words: 0
     listening_passages:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Chhattisgarhi showing accent marks" } }
     reading_passages:

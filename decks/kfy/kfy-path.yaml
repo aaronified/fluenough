@@ -19,8 +19,7 @@
 #
 # From the scheme, for this language: Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Kumaoni.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks: the validator takes only written decks there.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
@@ -29,7 +28,10 @@ id: "kfy-path"
 language: "kfy"
 description: "Kumaoni: the planned path to B1. Written so far: the phrasebook, the first words and six small word units from Wiktionary."
 genders: ["m", "f"]
-alphabet: []
+alphabet:
+  - "kfy-script-letters"
+  - "kfy-script-conjuncts"
+  - "kfy-script-accent-marks"
 units:
   - decks: ["kfy-phrasebook", "kfy-first-words", "*"]
     words: 39
@@ -58,17 +60,20 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Kumaoni on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Kumaoni on the theme numbers 1 to 20" } }
-  - planned: { id: "kfy-script-letters", grammar: ["devanagari-letters"] }
+  - decks: ["kfy-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Kumaoni showing devanagari letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Kumaoni showing devanagari letters" } }
-  - planned: { id: "kfy-script-conjuncts", grammar: ["conjunct-letters"] }
+  - decks: ["kfy-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "script-conjuncts-heard", text: { "en": "A short spoken passage in Kumaoni showing conjunct letters" } }
     reading_passages:
       - { id: "script-conjuncts-text", text: { "en": "A short written text in Kumaoni showing conjunct letters" } }
-  - planned: { id: "kfy-script-accent-marks", grammar: ["accent-marks"] }
+  - decks: ["kfy-script-accent-marks"]
+    words: 0
     listening_passages:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Kumaoni showing accent marks" } }
     reading_passages:
