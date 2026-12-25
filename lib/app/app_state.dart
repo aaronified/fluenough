@@ -4101,8 +4101,9 @@ class AppState extends ChangeNotifier {
         !canDrill(entry) ||
         // A unit none of whose cards can be learned yet is never done: only
         // one the learner has begun is (it just never holds the path back,
-        // see [_isTaughtOut]).
-        (entry.cards.any(isTaught) && notStudiedIn(entry) == 0),
+        // see [_isTaughtOut]). Only whether a card is left is asked, not how
+        // many ([_notStudied]).
+        (entry.cards.any(isTaught) && _notStudied(entry).isEmpty),
   );
 
   /// The units Today teaches new cards from: for each language the profile
@@ -5388,12 +5389,15 @@ class AppState extends ChangeNotifier {
   /// A reading question is an exam item and is not learned.
   bool canLearn(Card card) {
     if (card is QuestionCard) return true;
-    return derived<bool>((
-      'canLearn',
-      card.id,
-      _catalog,
-    ), () => _learnAttemptOf(card) != null);
+    return derived<bool>(('canLearn', card.id, _catalog), () {
+      learnChecks++;
+      return _learnAttemptOf(card) != null;
+    });
   }
+
+  /// How many times [canLearn] has worked a card out, for tests.
+  @visibleForTesting
+  int learnChecks = 0;
 
   /// The cards a walkthrough of [decks] covers (#694): every card of every
   /// deck, in the order the decks come and each deck's own, a card once,
@@ -5843,14 +5847,23 @@ class AppState extends ChangeNotifier {
   int notStudiedIn(DeckEntry deck) => keptFor<int>(
     deck.language.code,
     ('notStudiedIn', deck.id),
-    () => <String>{
-      for (final item in buildSession(
-        DrillRequest.untaught(deck.id),
-        ignorePauses: true,
-      ).fresh)
-        if (!isTaught(item.card) && canLearn(item.card)) item.card.id,
-    }.length,
+    () => _notStudied(deck).toSet().length,
   );
+
+  /// The ids of the cards [notStudiedIn] counts, each worked out only as it
+  /// is asked for. [canLearn] lays out a card's learn attempt, which looks
+  /// through its deck for options: asked of every cell of a rules table of
+  /// thousands, that grows with the square of its size. So [isFinished], which
+  /// the path asks of every deck of a course, stops at the first.
+  Iterable<String> _notStudied(DeckEntry deck) {
+    final queue = buildSession(
+      DrillRequest.untaught(deck.id),
+      ignorePauses: true,
+    );
+    return queue.fresh
+        .where((item) => !isTaught(item.card) && canLearn(item.card))
+        .map((item) => item.card.id);
+  }
 
   /// [notStudiedIn] without the cards a lesson may not teach yet: a closed
   /// sentence, a cell of a word not known yet (ADR-0046). The path moves on
