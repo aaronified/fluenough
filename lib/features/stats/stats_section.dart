@@ -23,10 +23,7 @@ class StatsSection extends StatelessWidget {
     final theme = Theme.of(context);
     return Container(
       padding: const EdgeInsetsDirectional.all(18),
-      decoration: BoxDecoration(
-        color: theme.colorScheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.group),
-      ),
+      decoration: AppCards.decoration(theme.colorScheme),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[

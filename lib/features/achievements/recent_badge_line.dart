@@ -126,7 +126,7 @@ class RecentBadgeLine extends StatelessWidget {
             onTap: onTap,
             child: Material(
               color: scheme.surfaceContainerLow,
-              borderRadius: BorderRadius.circular(AppRadii.field),
+              shape: AppCards.shape(scheme),
               clipBehavior: Clip.antiAlias,
               // hint-ok: shows text
               child: InkWell(

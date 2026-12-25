@@ -260,8 +260,11 @@ class _DeckDetailPageState extends State<DeckDetailPage> {
                       ),
                     ),
                   ),
-                for (final card in words)
+                const SizedBox(height: 8),
+                for (final (i, card) in words.indexed)
                   _WordRow(
+                    first: i == 0,
+                    last: i == words.length - 1,
                     card: card,
                     language: entry.language,
                     showReading: state.settings.showRomanisation,
@@ -458,8 +461,14 @@ class _TagFilter extends StatelessWidget {
 
 /// A word's row: the word and its reading, its meaning and, under the
 /// meaning, where the learner stands with it. Opens the word sheet.
+///
+/// The rows are drawn as one group (wiki/Design-Language.md), each with its own
+/// part of it rather than in a [GroupedList], so that a long deck's rows are
+/// still built only as they come into view.
 class _WordRow extends StatelessWidget {
   const _WordRow({
+    required this.first,
+    required this.last,
     required this.card,
     required this.language,
     required this.showReading,
@@ -468,6 +477,8 @@ class _WordRow extends StatelessWidget {
     required this.onTap,
   });
 
+  final bool first;
+  final bool last;
   final Card card;
   final LanguageInfo language;
   final bool showReading;
@@ -488,51 +499,65 @@ class _WordRow extends StatelessWidget {
       showReading: showReading,
     );
     final reading = lines.reading;
-    return Semantics(
-      hint: l10n.unitOpenWord,
-      child: MergeSemantics(
-        child: InkWell(
-          onTap: onTap,
-          child: Container(
-            constraints: const BoxConstraints(minHeight: 64),
-            padding: const EdgeInsetsDirectional.symmetric(
-              horizontal: 8,
-              vertical: 12,
-            ),
-            decoration: BoxDecoration(
-              border: Border(top: BorderSide(color: scheme.outlineVariant)),
-            ),
-            child: WordAndMeaning(
-              word: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: <Widget>[
-                  TargetText(
-                    card.target,
-                    language: language,
-                    fontSize: 20,
-                    fontWeight: FontWeight.w500,
-                    textAlign: listTextAlign(context),
-                    card: card,
-                  ),
-                  if (reading != null)
-                    ReadingText(
-                      reading,
-                      swapped: lines.swapped,
-                      style: theme.textTheme.bodySmall!.copyWith(
-                        color: scheme.onSurfaceVariant,
-                      ),
-                    ),
-                ],
+    const corner = Radius.circular(AppRadii.group);
+    return Padding(
+      padding: EdgeInsetsDirectional.only(top: first ? 0 : 2),
+      child: Semantics(
+        hint: l10n.unitOpenWord,
+        child: MergeSemantics(
+          child: Material(
+            color: scheme.surfaceContainerLow,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.vertical(
+                top: first ? corner : Radius.zero,
+                bottom: last ? corner : Radius.zero,
               ),
-              meaning: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                spacing: 4,
-                children: <Widget>[
-                  WholeWords(
-                    child: Text(card.native, style: theme.textTheme.bodyMedium),
+            ),
+            clipBehavior: Clip.antiAlias,
+            child: InkWell(
+              onTap: onTap,
+              child: Container(
+                constraints: const BoxConstraints(minHeight: 64),
+                padding: const EdgeInsetsDirectional.symmetric(
+                  horizontal: 16,
+                  vertical: 12,
+                ),
+                child: WordAndMeaning(
+                  word: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: <Widget>[
+                      TargetText(
+                        card.target,
+                        language: language,
+                        fontSize: 20,
+                        fontWeight: FontWeight.w500,
+                        textAlign: listTextAlign(context),
+                        card: card,
+                      ),
+                      if (reading != null)
+                        ReadingText(
+                          reading,
+                          swapped: lines.swapped,
+                          style: theme.textTheme.bodySmall!.copyWith(
+                            color: scheme.onSurfaceVariant,
+                          ),
+                        ),
+                    ],
                   ),
-                  MasteryChip(mastery: mastery, untaught: untaught),
-                ],
+                  meaning: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    spacing: 4,
+                    children: <Widget>[
+                      WholeWords(
+                        child: Text(
+                          card.native,
+                          style: theme.textTheme.bodyMedium,
+                        ),
+                      ),
+                      MasteryChip(mastery: mastery, untaught: untaught),
+                    ],
+                  ),
+                ),
               ),
             ),
           ),

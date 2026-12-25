@@ -1,7 +1,7 @@
 // What the Decks tab works out for the path (device log, 0.13.2: 2.5 to 4 s
 // per build): a unit nothing was taught in builds no queue for its due
-// count, and the course's path is worked out once for what it reads. Counts
-// of builds, never time.
+// count, a deck is told unfinished by its first card left, and the course's
+// path is worked out once for what it reads. Counts of builds, never time.
 import 'package:flutter_test/flutter_test.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
@@ -66,6 +66,22 @@ void main() {
     final studied = state.decks.where((d) => d.language.code == 'xa');
     expect(state.dueInDecks(studied.toList()), 1);
     expect(state.sessionBuilds['xa'], (before['xa'] ?? 0) + 1);
+  });
+
+  test('whether a deck is finished stops at the first card left to learn', () {
+    final deck = state.deckById('xa-en-words')!;
+    // A second answer drops what was worked out so far.
+    state.progress.record(
+      deckId: 'xa-en-words',
+      cardId: 'xa-en-words-0002',
+      mode: DrillMode.recognition,
+      grade: 4,
+      now: DateTime(2026, 1, 1, 9),
+    );
+    final before = state.learnChecks;
+    expect(state.isFinished(deck), isFalse);
+    expect(state.learnChecks - before, 1, reason: 'not all three left');
+    expect(state.notStudiedIn(deck), 3);
   });
 
   test('the path is worked out once until what it reads changes', () {

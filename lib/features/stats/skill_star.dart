@@ -6,8 +6,9 @@ import '../../core/progress/mastery.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/skill_ink.dart';
 import '../../ui/theme.dart';
-import 'skill_lines.dart';
+import '../../ui/widgets/header_card.dart';
 import '../../ui/widgets/whole_words.dart';
+import 'skill_lines.dart';
 
 /// How long the star takes to grow from the centre, once, on open.
 const Duration kStarGrowTime = Duration(milliseconds: 400);
@@ -65,51 +66,68 @@ class SkillStarCard extends StatelessWidget {
       onTap: onTap,
       child: Material(
         color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.group),
+        shape: AppCards.shape(scheme),
         clipBehavior: Clip.antiAlias,
         // hint-ok: shows text
         child: InkWell(
           onTap: onTap,
-          child: Padding(
-            padding: const EdgeInsetsDirectional.all(16),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: <Widget>[
-                Row(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              HeaderBand(
+                badge: const CardBadge(icon: Icons.insights_outlined),
+                title: Text(l10n.progressStarTitle),
+                // "Over time" goes under the overall number where the two do
+                // not fit a line, so that the title keeps the band's width.
+                subtitle: SizedBox(
+                  width: double.infinity,
+                  child: Wrap(
+                    alignment: WrapAlignment.spaceBetween,
+                    crossAxisAlignment: WrapCrossAlignment.center,
+                    spacing: 12,
+                    children: <Widget>[
+                      Text(l10n.progressStarOverall(mastery.overall)),
+                      Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: <Widget>[
+                          Flexible(
+                            child: Text(
+                              l10n.progressOverTime,
+                              style: theme.textTheme.labelLarge!.copyWith(
+                                color: scheme.onSecondaryContainer,
+                              ),
+                            ),
+                          ),
+                          Icon(
+                            Icons.chevron_right,
+                            color: scheme.onSecondaryContainer,
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsetsDirectional.fromSTEB(16, 12, 16, 16),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: <Widget>[
-                    Expanded(
-                      child: Text(
-                        l10n.progressStarTitle,
-                        style: theme.textTheme.titleMedium,
-                      ),
-                    ),
                     Text(
-                      l10n.progressOverTime,
-                      style: theme.textTheme.labelLarge!.copyWith(
-                        color: scheme.primary,
+                      l10n.progressStarKey,
+                      style: theme.textTheme.bodySmall!.copyWith(
+                        color: scheme.onSurfaceVariant,
                       ),
                     ),
-                    Icon(Icons.chevron_right, color: scheme.primary),
+                    const SizedBox(height: 8),
+                    _Star(mastery: mastery),
+                    if (hasPlaced) _PlacedLegend(mastery: mastery),
                   ],
                 ),
-                Text(
-                  l10n.progressStarOverall(mastery.overall),
-                  style: theme.textTheme.bodyMedium!.copyWith(
-                    color: scheme.onSurfaceVariant,
-                  ),
-                ),
-                Text(
-                  l10n.progressStarKey,
-                  style: theme.textTheme.bodySmall!.copyWith(
-                    color: scheme.onSurfaceVariant,
-                  ),
-                ),
-                const SizedBox(height: 8),
-                _Star(mastery: mastery),
-                if (hasPlaced) _PlacedLegend(mastery: mastery),
-              ],
-            ),
+              ),
+            ],
           ),
         ),
       ),

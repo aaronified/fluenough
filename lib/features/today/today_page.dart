@@ -385,10 +385,7 @@ class _TodayFactCard extends StatelessWidget {
     final choices = AppScope.of(context).factLanguageChoices.length > 1;
     return Container(
       padding: const EdgeInsetsDirectional.all(20),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.group),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
@@ -449,10 +446,7 @@ class _FactCard extends StatelessWidget {
     final scheme = theme.colorScheme;
     return Container(
       padding: const EdgeInsetsDirectional.all(20),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.group),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: IncomingFeature(
         feature: Feature.dailyFacts,
         label: l10n.todayFactTitle,

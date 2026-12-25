@@ -67,7 +67,7 @@ class WordCard extends StatelessWidget {
       padding: const EdgeInsetsDirectional.only(bottom: 8),
       child: Material(
         color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.field),
+        shape: AppCards.shape(scheme),
         clipBehavior: Clip.antiAlias,
         child: InkWell(
           onTap: () => onTap(first.number),

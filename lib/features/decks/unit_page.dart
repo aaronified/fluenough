@@ -323,8 +323,6 @@ class _UnitPageState extends State<UnitPage> {
                 _SectionHeading(title: l10n.unitSectionPhrasebook(++section)),
                 const SizedBox(height: 10),
                 GroupedList(
-                  outerRadius: AppRadii.card,
-                  gap: 4,
                   children: <Widget>[
                     for (final card in content.phrasebook)
                       CardRow(
@@ -353,8 +351,6 @@ class _UnitPageState extends State<UnitPage> {
                 ),
                 const SizedBox(height: 10),
                 GroupedList(
-                  outerRadius: AppRadii.card,
-                  gap: 4,
                   children: <Widget>[
                     for (final card
                         in _allWords ? words : words.take(_firstWords))
@@ -415,8 +411,6 @@ class _UnitPageState extends State<UnitPage> {
                 ),
                 const SizedBox(height: 10),
                 GroupedList(
-                  outerRadius: AppRadii.card,
-                  gap: 4,
                   children: <Widget>[
                     for (final card in sentences)
                       if (gate.isOffered(card))
@@ -462,8 +456,6 @@ class _UnitPageState extends State<UnitPage> {
               const SizedBox(height: 24),
               GroupedList(
                 header: l10n.unitDecks,
-                outerRadius: AppRadii.card,
-                gap: 4,
                 children: <Widget>[
                   for (final entry in decks) ...<Widget>[
                     DeckTile(
@@ -861,10 +853,7 @@ class _RuleCard extends StatelessWidget {
     final about = entry.deck.description ?? entry.deck.pattern?.notes;
     return Container(
       padding: const EdgeInsetsDirectional.fromSTEB(16, 14, 12, 8),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.card),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[

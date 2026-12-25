@@ -104,6 +104,51 @@ List<UnitStatus> _statuses(AppState state) => <UnitStatus>[
 ];
 
 void main() {
+  test('a unit is done once no card left in it can be learned', () async {
+    final words = _words('mixed', 0, 4);
+    final progress = MemoryProgress();
+    final state = AppState.test(
+      decks: MemoryDeckSource(<String, String>{
+        'decks/hi/hi-en-mixed.yaml': _deck('mixed', <String>[
+          words.first,
+          // One way to be asked only, so it can never be learned.
+          'id: hi-en-mixed-0009, target: "झझ", native: "form", '
+              'reading: "form", '
+              'modes: [recognition, production, listening, speaking]',
+          ...words.skip(1),
+        ]),
+        'decks/hi/hi-path.yaml': '''
+schema: 1
+kind: path
+id: hi-path
+language: hi
+units:
+  - [hi-mixed]
+''',
+      }),
+      progress: progress,
+      settings: SettingsNotifier(
+        spokenLanguages: const <String>['en'],
+        learningLanguages: const <String>['hi'],
+        learningChosen: true,
+      ),
+    );
+    addTearDown(state.dispose);
+    await state.load();
+    final deck = state.deckById('hi-en-mixed')!;
+
+    // The card left after the one that cannot be learned still counts.
+    _learn(progress, 'mixed', 1, 3);
+    expect(state.isFinished(deck), isFalse);
+    expect(state.notStudiedIn(deck), 1);
+    expect(_statuses(state), <UnitStatus>[UnitStatus.upNext]);
+
+    _learn(progress, 'mixed', 4, 4);
+    expect(state.isFinished(deck), isTrue);
+    expect(state.notStudiedIn(deck), 0);
+    expect(_statuses(state), <UnitStatus>[UnitStatus.done]);
+  });
+
   test('nothing learnt is nothing done; a unit that cannot be practised and '
       'one switched off are left out of the counts (#2398)', () async {
     final state = await _learner(MemoryProgress());

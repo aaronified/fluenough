@@ -478,6 +478,13 @@ class _PlacementMatchState extends State<PlacementMatch> {
             : pair != null
             ? scheme.secondaryContainer
             : null,
+        // A filled cell's label takes the fill's on-colour
+        // (wiki/Design-Language.md); an empty one keeps the theme's.
+        foregroundColor: selected
+            ? scheme.onPrimaryContainer
+            : pair != null
+            ? scheme.onSecondaryContainer
+            : null,
         minimumSize: const Size.fromHeight(56),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(AppRadii.field),

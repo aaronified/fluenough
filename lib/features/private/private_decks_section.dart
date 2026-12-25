@@ -482,7 +482,7 @@ class _Group extends StatelessWidget {
         state.privateNoVoice(language);
     return Material(
       color: scheme.surfaceContainerLow,
-      borderRadius: BorderRadius.circular(AppRadii.group),
+      shape: AppCards.shape(scheme),
       clipBehavior: Clip.antiAlias,
       child: Padding(
         padding: const EdgeInsetsDirectional.all(16),

@@ -258,8 +258,6 @@ class _OffensiveReviewPageState extends State<OffensiveReviewPage> {
       ),
       const SizedBox(height: 10),
       GroupedList(
-        outerRadius: AppRadii.card,
-        gap: 4,
         children: <Widget>[
           for (final card in d.words)
             _WordRow(
@@ -319,8 +317,6 @@ class _OffensiveReviewPageState extends State<OffensiveReviewPage> {
       ),
       const SizedBox(height: 10),
       GroupedList(
-        outerRadius: AppRadii.card,
-        gap: 4,
         children: <Widget>[
           for (final p in pairs)
             _PairRow(

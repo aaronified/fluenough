@@ -247,6 +247,7 @@ class SimilarBlock extends StatelessWidget {
     final style = theme.textTheme.bodyMedium!.copyWith(
       color: scheme.onTertiaryContainer,
     );
+    final action = this.action;
     final (icon, title) = switch (similar.kind) {
       SimilarKind.sound => (Icons.hearing, l10n.wordSheetSoundsLikeTitle),
       SimilarKind.look => (Icons.hearing_disabled, l10n.cardLooksLikeTitle),
@@ -317,7 +318,20 @@ class SimilarBlock extends StatelessWidget {
             : Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 spacing: 8,
-                children: <Widget>[body, ?action],
+                children: <Widget>[
+                  body,
+                  // An outlined button on this panel takes the panel's
+                  // on-colour (wiki/Design-Language.md).
+                  OutlinedButtonTheme(
+                    data: OutlinedButtonThemeData(
+                      style: OutlinedButton.styleFrom(
+                        foregroundColor: scheme.onTertiaryContainer,
+                        iconColor: scheme.onTertiaryContainer,
+                      ).merge(theme.outlinedButtonTheme.style),
+                    ),
+                    child: action,
+                  ),
+                ],
               ),
       ),
     );

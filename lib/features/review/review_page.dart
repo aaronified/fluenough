@@ -251,8 +251,6 @@ class ReviewPage extends StatelessWidget {
       ),
       const SizedBox(height: 10),
       GroupedList(
-        outerRadius: AppRadii.card,
-        gap: 4,
         children: <Widget>[
           for (final card in cards)
             _ReviewRow(

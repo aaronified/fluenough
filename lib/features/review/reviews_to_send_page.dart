@@ -343,9 +343,7 @@ class _Group extends StatelessWidget {
       child: Material(
         color: scheme.surfaceContainerLow,
         clipBehavior: Clip.antiAlias,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppRadii.field),
-        ),
+        shape: AppCards.shape(scheme),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
@@ -947,7 +945,7 @@ class _MailRow extends StatelessWidget {
       padding: const EdgeInsetsDirectional.only(bottom: 12),
       child: Material(
         color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.field),
+        shape: AppCards.shape(scheme),
         child: Padding(
           padding: const EdgeInsetsDirectional.fromSTEB(16, 12, 8, 8),
           child: Row(

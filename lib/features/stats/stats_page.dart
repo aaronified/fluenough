@@ -306,7 +306,7 @@ class _LeechesRow extends StatelessWidget {
 
     final tile = Material(
       color: hasLeeches ? scheme.errorContainer : scheme.surfaceContainerLow,
-      borderRadius: BorderRadius.circular(AppRadii.group),
+      shape: AppCards.shape(scheme),
       clipBehavior: Clip.antiAlias,
       child: InkWell(
         onTap: incoming

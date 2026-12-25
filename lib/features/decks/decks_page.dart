@@ -16,7 +16,6 @@ import '../../core/search/search_items.dart' show ResultKind;
 import '../downloads/course_download_note.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
-import '../../ui/theme.dart';
 import '../../ui/widgets/deck_tile.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/incoming.dart';
@@ -1079,8 +1078,6 @@ class _DecksPageState extends State<DecksPage> {
                               const SizedBox(height: 24),
                               GroupedList(
                                 header: l10n.pathOtherDecks,
-                                outerRadius: AppRadii.card,
-                                gap: 4,
                                 children: _deckRows(state, view.otherDecks),
                               ),
                             ],
@@ -1115,8 +1112,6 @@ class _BrokenFiles extends StatelessWidget {
     if (files.isEmpty) return const SizedBox.shrink();
     return GroupedList(
       header: AppLocalizations.of(context)!.pathBrokenFiles,
-      outerRadius: AppRadii.card,
-      gap: 4,
       children: <Widget>[
         for (final file in files) BrokenDeckTile(broken: file),
       ],

@@ -643,6 +643,18 @@ CourseView? _courseView(
   CoursePlan? plan,
   RecentAnswers? answers,
 }) {
+  // Where a slow build's time goes, for the app log (the owner's device log:
+  // 3.5 s to build the Decks tab).
+  final watch = Stopwatch()..start();
+  final dueWatch = Stopwatch();
+  final phases = <String, int>{};
+  var lapped = 0;
+  void lap(String phase) {
+    final now = watch.elapsedMilliseconds;
+    phases[phase] = now - lapped;
+    lapped = now;
+  }
+
   final units = state.courseUnits(language);
   if (units.isEmpty) return null;
   final thePlan = plan ?? coursePlanOf(state, language);
@@ -696,6 +708,8 @@ CourseView? _courseView(
               u.first.language.script == learnedScripts.single,
         );
 
+  lap('plan');
+
   // Units, with their status.
   final unitSteps = <UnitStep>[];
   var foundNext = false;
@@ -717,19 +731,27 @@ CourseView? _courseView(
         ? UnitStatus.inProgress
         : UnitStatus.ahead;
     if (status == UnitStatus.upNext) foundNext = true;
+    dueWatch.start();
+    final due = state.dueInDecks(decks);
+    dueWatch.stop();
     unitSteps.add(
       UnitStep(
         number: i + 1,
         title: unitTitle(state, decks),
         content: UnitContent(decks),
         status: status,
-        due: state.dueInDecks(decks),
+        due: due,
         onPath: path?.unitOf(decks.first.id) != null,
         level: levelOf(i),
         yourScript: i == yourScriptAt,
       ),
     );
   }
+
+  lap('units');
+  // The reviews due are timed apart: they build the day's queue.
+  phases['due'] = dueWatch.elapsedMilliseconds;
+  phases['units'] = phases['units']! - phases['due']!;
 
   // Milestones, by the unit they follow.
   final after = <int, List<MilestoneStep>>{};
@@ -779,6 +801,7 @@ CourseView? _courseView(
       toGo: 0,
     ),
   );
+  lap('finished');
 
   // The script, after its units: the first run of units that all need the
   // alphabet, as `AppState.scriptLearned` reads it.
@@ -900,6 +923,8 @@ CourseView? _courseView(
     );
   }
 
+  lap('milestones');
+
   // The steps, in order: each level's start, its units, each followed by
   // its milestones, then its units still being written and its
   // achievement.
@@ -993,7 +1018,7 @@ CourseView? _courseView(
       allScripts.contains(e.language.script) &&
       state.needsAlphabet(e) &&
       !state.learnsScriptOf(e.language);
-  return CourseView(
+  final view = CourseView(
     language: first.language,
     native: state.courseNativeInfo(language) ?? first.deck.native,
     steps: steps,
@@ -1012,7 +1037,23 @@ CourseView? _courseView(
     ],
     plan: thePlan,
   );
+  lap('steps');
+  if (watch.elapsed >= _slowPathBuild) {
+    // [StartupMarks.record] never throws: a failure in it goes to the log.
+    state.marks?.record(
+      'path build',
+      watch.elapsedMilliseconds,
+      extra: <String, Object?>{
+        'language': language,
+        for (final MapEntry(:key, :value) in phases.entries) key: '${value}ms',
+      },
+    );
+  }
+  return view;
 }
+
+/// A path build at least this long names its phases in the app log.
+const Duration _slowPathBuild = Duration(milliseconds: 100);
 
 /// The unit holding [deckId] in its language's course, with its number and
 /// level, or null if the course leaves the deck out.

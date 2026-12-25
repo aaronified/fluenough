@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - **Missing units are now shown in English.** A course explained in Hindi or Bengali includes the units written only in English, each marked, instead of leaving them out.
+- **A new look across the app.** Cards are now outlined and lists look alike, with a coloured header on the main cards, such as your course and your streak.
+
+### Fixed
+
+- **The Decks tab shows your course sooner.** Opening it no longer goes through every card you have yet to learn in the lessons you have started.
+- **The bar of your words shows all its parts.** On the Words tab it now draws the words you know and the new ones, not only those you are learning.
 
 ## [0.16.0] - 2026-12-24
 

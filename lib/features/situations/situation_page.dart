@@ -196,8 +196,6 @@ class _Section extends StatelessWidget {
           ),
         ),
         GroupedList(
-          outerRadius: AppRadii.card,
-          gap: 4,
           children: <Widget>[
             for (final (i, item) in cards.indexed)
               _SheetRow(item: item, onTap: () => onOpen(first + i)),

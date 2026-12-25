@@ -200,7 +200,7 @@ class _Body extends StatelessWidget {
           children.add(row);
         }
       } else {
-        children.add(GroupedList(gap: 2, children: group));
+        children.add(GroupedList(children: group));
       }
     }
 
