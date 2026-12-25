@@ -3,6 +3,7 @@ import '../core/models/recommendation.dart';
 import '../core/search/query.dart' show CultureFilter;
 import '../core/search/search_items.dart' show foldForSearch, searchWords;
 import 'app_state.dart';
+import 'course_explaining.dart';
 import 'deck_catalog.dart';
 import 'item_search.dart' show coreIdOfDeck;
 
@@ -31,25 +32,19 @@ class CultureListSection {
 /// script (owner, 2026-11-16).
 extension CultureListState on AppState {
   /// The culture and proverbs decks of [language], one for each core deck,
-  /// taught from the course's native language where there is a choice.
+  /// explained as the course is where there is a choice
+  /// ([CourseExplaining.inCourseOrder]).
   List<DeckEntry> cultureDecksIn(String language) {
     try {
-      final native = courseNative(language);
       final entries = <DeckEntry>[
         for (final entry in catalogOf(language).decks)
           if (entry.language.code == language &&
               cultureGenres.contains(entry.deck.genre))
             entry,
       ];
-      final ordered = <DeckEntry>[
-        for (final entry in entries)
-          if (entry.deck.native.code == native) entry,
-        for (final entry in entries)
-          if (entry.deck.native.code != native) entry,
-      ];
       final seen = <String>{};
       return <DeckEntry>[
-        for (final entry in ordered)
+        for (final entry in inCourseOrder(language, entries))
           if (seen.add(coreIdOfDeck(entry) ?? entry.id)) entry,
       ];
     } on Object catch (error, stack) {

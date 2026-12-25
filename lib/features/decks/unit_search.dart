@@ -177,10 +177,9 @@ SearchKind? searchKindOf(DeckEntry entry) {
 /// the deck kinds (#2450).
 Set<SearchKind> searchKindsOf(AppState state, String language) =>
     state.derived(('searchKinds', language), () {
-      final native = state.courseNative(language);
       return <SearchKind>{
-        for (final entry in state.decksOf(language))
-          if (entry.deck.native.code == native) ?searchKindOf(entry),
+        for (final entry in state.courseDecksOf(language))
+          ?searchKindOf(entry),
       };
     });
 
@@ -675,7 +674,6 @@ List<SearchHit> _collect(
         }
       }
     }
-    final native = state.courseNative(code);
     for (final entry in state.decksOf(code)) {
       if (entry.language.code != code) continue;
       if (!inCourse.contains(entry.id) &&
@@ -706,11 +704,8 @@ List<SearchHit> _collect(
       }
     }
     final courseDecks = <DeckEntry>[
-      for (final entry in state.decksOf(code))
-        if (entry.language.code == code &&
-            entry.deck.native.code == native &&
-            deckAllowed(entry))
-          entry,
+      for (final entry in state.courseDecksOf(code))
+        if (deckAllowed(entry)) entry,
     ];
     // The index holds readings as they are written, not in loose forms.
     final allowed = loose ? null : _candidateCards(courseDecks, words, typos);
@@ -887,14 +882,10 @@ List<SearchSuggestion> searchSuggestions(
     }
   }
   if (out.length < max) {
-    final native = state.courseNative(code);
     final counts = <String, int>{};
     void count(String word) => counts[word] = (counts[word] ?? 0) + 1;
     final phrase = queryWords(text).join(' ');
-    for (final entry in state.decksOf(code)) {
-      if (entry.language.code != code || entry.deck.native.code != native) {
-        continue;
-      }
+    for (final entry in state.courseDecksOf(code)) {
       for (final indexed in _indexOf(entry)) {
         for (final field in indexed.fields) {
           if (before.trim().isNotEmpty) {

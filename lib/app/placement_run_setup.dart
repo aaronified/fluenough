@@ -78,7 +78,7 @@ extension PlacementRunSetup on AppState {
   PlacementRunPlan? placementRunPlan(String code, {String? native}) {
     final decks = placementDecks(code, native: native);
     if (decks.isEmpty) return null;
-    final path = pathOf(decks.first);
+    final path = coursePathOf(code, native: native);
     final plan = path?.plan ?? const <PlanUnit>[];
     final marks = <int>[];
     for (final milestone in Milestone.values) {
@@ -159,7 +159,8 @@ extension PlacementRunSetup on AppState {
       language: language,
       shown: script == null ? language : language.inScript(script),
       card: data.cardById,
-      native: decks.first.deck.native,
+      native:
+          courseNativeInfo(code, native: native) ?? decks.first.deck.native,
     );
   }
 
@@ -182,7 +183,7 @@ extension PlacementRunSetup on AppState {
   List<DeckEntry> placementDecks(String code, {String? native}) {
     final words = walkDecks(code, native: native);
     if (words.isEmpty) return words;
-    final path = pathOf(words.first);
+    final path = coursePathOf(code, native: native);
     final b1 = path?.milestoneIndex(Milestone.b1);
     if (path == null || b1 == null) return words;
     final upTo = <String>{

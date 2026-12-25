@@ -16,6 +16,7 @@ import '../core/models/review_event.dart';
 import '../core/progress/unlocks.dart' show tableOf;
 import '../core/scheduling/fsrs.dart';
 import 'app_state.dart';
+import 'course_explaining.dart';
 import 'deck_catalog.dart';
 import 'memory_progress.dart' show dateOnly;
 
@@ -163,7 +164,7 @@ class AchievementsHolder extends ChangeNotifier {
       // A streak runs out with the day, though nothing is answered.
       day: dateOnly(state.now()),
       decks: language == null ? null : state.decksKeyOf(language),
-      native: language == null ? null : state.courseNative(language),
+      native: language == null ? null : state.courseKeyOf(language),
       skills: language == null
           ? null
           : '${state.settings.languageSkillsOf(language)}',
@@ -339,7 +340,7 @@ AchievementFacts? achievementFactsOf(AppState state, String code) {
   if (entries.isEmpty) return null;
   final native = state.courseNative(code);
   final byCourse = _factsTables[entries] ??= <String, AchievementFacts?>{};
-  final key = '$code/${native ?? ''}';
+  final key = '$code/${state.courseKeyOf(code) ?? ''}';
   if (!byCourse.containsKey(key)) {
     byCourse[key] = _buildFacts(state, code, native, entries);
   }
@@ -360,12 +361,10 @@ AchievementFacts? _buildFacts(
   String? native,
   List<DeckEntry> entries,
 ) {
-  final course = <DeckEntry>[
-    for (final e in entries)
-      if (e.language.code == code && e.deck.native.code == native) e,
-  ];
+  if (native == null) return null;
+  final course = state.courseDecksOf(code, native: native, from: entries);
   if (course.isEmpty) return null;
-  final path = state.pathOf(course.first);
+  final path = state.coursePathOf(code, native: native);
   if (path == null) return null;
   final decks = <String, AchievementDeck>{};
   final unitDecks = <List<String>>[];

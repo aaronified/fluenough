@@ -645,6 +645,7 @@ class _DecksPageState extends State<DecksPage> {
     for (final entry in entries) ...<Widget>[
       DeckTile(
         entry: entry,
+        borrowed: state.borrowedFrom(entry),
         badge: DeckBadge.forEntry(state, entry),
         onTap: () => AppNavigator.openDeck(context, entry.id),
       ),

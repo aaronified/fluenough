@@ -78,8 +78,14 @@ ReviewSource reviewSourceOf(AppState state, ReviewPair pair) {
   return ReviewSource(
     pair: pair,
     units: <QueueUnit>[
-      for (final (i, decks) in units.indexed)
-        if (decks.isNotEmpty)
+      // The unit's number is the path's; its decks are the pair's own, not
+      // those the course borrows from another language (ADR-0064).
+      for (final (i, unit) in units.indexed)
+        if (<DeckEntry>[
+              for (final deck in unit)
+                if (deck.deck.native.code == pair.native) deck,
+            ]
+            case final decks when decks.isNotEmpty)
           QueueUnit(
             number: i + 1,
             title: unitTitle(state, decks),

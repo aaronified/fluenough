@@ -11,6 +11,7 @@ import '../core/languages/explaining.dart';
 import '../core/languages/language_skills.dart' show englishCode;
 import '../core/models/deck.dart';
 import 'app_state.dart';
+import 'deck_catalog.dart';
 import 'interface_locale.dart';
 import 'language_skills.dart';
 
@@ -111,6 +112,30 @@ extension CourseExplaining on AppState {
           ),
         );
       });
+
+  /// The languages [language]'s course takes its decks from, in one string:
+  /// what a value worked out from the course is kept against. Null when no
+  /// deck teaches it.
+  String? courseKeyOf(String language) {
+    final native = courseNative(language);
+    return native == null ? null : courseChain(language, native).join(',');
+  }
+
+  /// [entries], decks of [language], those explained as its course is first,
+  /// language by language ([courseChain]), the rest after, each group in the
+  /// order it had. What a card written in two languages is taken from.
+  List<DeckEntry> inCourseOrder(String language, List<DeckEntry> entries) {
+    final native = courseNative(language);
+    if (native == null) return entries;
+    final chain = courseChain(language, native);
+    return <DeckEntry>[
+      for (final code in chain)
+        for (final entry in entries)
+          if (entry.deck.native.code == code) entry,
+      for (final entry in entries)
+        if (!chain.contains(entry.deck.native.code)) entry,
+    ];
+  }
 
   /// What a download of [language] carries beside the languages the learner
   /// speaks: their choice for it, what it is shown in, and what fills in for

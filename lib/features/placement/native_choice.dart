@@ -10,7 +10,7 @@ import '../../ui/widgets/grouped_list.dart';
 
 /// Which of the languages the learner speaks to learn [language] from
 /// (ADR-0036): each that teaches it, with how much of the course it
-/// teaches so far, [AppState.suggestedNative] chosen to start with.
+/// teaches so far, [AppState.courseNative] chosen to start with.
 /// Asked by placement when a course is opened the first time, by Today when
 /// a language they speak starts teaching a course they learn, and from
 /// Settings ("Learn Telugu from"). [onChosen] gets the native language's
