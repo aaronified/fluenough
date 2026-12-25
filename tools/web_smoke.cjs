@@ -271,16 +271,17 @@ async function main() {
       await page.waitForTimeout(1000);
       const tabs = [
         ['Today', 'Start'],
-        ['Decks', 'hours left'],
+        // The hours show only once the whole course has arrived from GitHub.
+        ['Decks', 'hours left', 150000],
         ['Progress', 'No reviews yet'],
         ['Settings', 'Support'],
       ];
-      for (const [tab, marker] of tabs) {
+      for (const [tab, marker, timeout = 20000] of tabs) {
         await press(tab, ['tab']);
         if (tab === 'Settings') {
           for (let i = 0; i < 8 && !(await has('Support')); i++) await scrollDown();
         }
-        await waitFor(marker, `the ${tab} tab`, 20000);
+        await waitFor(marker, `the ${tab} tab`, timeout);
         await shot(`tab-${tab.toLowerCase()}`);
       }
     });
