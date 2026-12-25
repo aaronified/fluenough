@@ -164,3 +164,65 @@ cards:
     examples:
       - { target: "Ist irgendwer hier?", ipa: "ɪst ˈɪʁɡəntvɐ hiːɐ̯", bases: [{ word: "Ist", base: "sein" }, { word: "irgendwer", base: "irgendwer" }, { word: "hier", base: "hier" }] }
       - { target: "Irgendwer ist hier.", ipa: "ˈɪʁɡəntvɐ ɪst hiːɐ̯", bases: [{ word: "Irgendwer", base: "irgendwer" }, { word: "ist", base: "sein" }, { word: "hier", base: "hier" }] }
+  - id: "de-9953"
+    target: "man"
+    ipa: "man"
+    phonetic: "[man]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wie sagt man das?", ipa: "viː zakt man das", source: "https://tatoeba.org/en/sentences/show/761540", bases: [{ word: "Wie", ref: "de-1304" }, { word: "sagt", ref: "de-1759" }, { word: "man", base: "man" }, { word: "das", base: "das" }] }
+      - { target: "So macht man das.", ipa: "zoː maxt man das", source: "https://tatoeba.org/en/sentences/show/6179371", bases: [{ word: "So", base: "so" }, { word: "macht", ref: "de-1727" }, { word: "man", base: "man" }, { word: "das", base: "das" }] }
+  - id: "de-9954"
+    target: "mich"
+    ipa: "mɪç"
+    phonetic: "[mɪç]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Er mag mich.", ipa: "eːɐ̯ maːk mɪç", source: "https://tatoeba.org/en/sentences/show/8842908", bases: [{ word: "Er", ref: "de-1440" }, { word: "mag", ref: "de-6003" }, { word: "mich", base: "mich" }] }
+      - { target: "Du liebst mich.", ipa: "duː liːpst mɪç", source: "https://tatoeba.org/en/sentences/show/10202144", bases: [{ word: "Du", ref: "de-0004" }, { word: "liebst", ref: "de-5892" }, { word: "mich", base: "mich" }] }
+  - id: "de-9955"
+    target: "dich"
+    ipa: "dɪç"
+    phonetic: "[dɪç]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Setz dich!", ipa: "zɛts dɪç", source: "https://tatoeba.org/en/sentences/show/1174265", bases: [{ word: "Setz", base: "setzen" }, { word: "dich", base: "dich" }] }
+      - { target: "Beeil dich!", ipa: "ˈbeːɪl dɪç", source: "https://tatoeba.org/en/sentences/show/131", bases: [{ word: "Beeil", base: "beeilen" }, { word: "dich", base: "dich" }] }
+  - id: "de-9956"
+    target: "ihn"
+    ipa: "iːn"
+    phonetic: "[ʔiːn]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Finde ihn!", ipa: "ˈfɪndə iːn", source: "https://tatoeba.org/en/sentences/show/13320102", bases: [{ word: "Finde", ref: "de-1737" }, { word: "ihn", base: "ihn" }] }
+      - { target: "Fragt ihn!", ipa: "fʁakt iːn", source: "https://tatoeba.org/en/sentences/show/12284555", bases: [{ word: "Fragt", ref: "de-1750" }, { word: "ihn", base: "ihn" }] }
+  - id: "de-9957"
+    target: "uns"
+    ipa: "ʊns"
+    phonetic: "[ʔʊns]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["pronouns"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Hilf uns!", ipa: "hɪlf ʊns", source: "https://tatoeba.org/en/sentences/show/2199031", bases: [{ word: "Hilf", ref: "de-1753" }, { word: "uns", base: "uns" }] }
+      - { target: "Folge uns!", ipa: "ˈfɔlɡə ʊns", source: "https://tatoeba.org/en/sentences/show/2103065", bases: [{ word: "Folge", ref: "de-2571" }, { word: "uns", base: "uns" }] }
+  - ref: "de-0003"
+  - ref: "de-0004"

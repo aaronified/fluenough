@@ -366,3 +366,18 @@ cards:
     examples:
       - { target: "Das ist der Platz.", ipa: "das ɪst deːɐ̯ plats", bases: [{ word: "Das", base: "das" }, { word: "ist", base: "sein" }, { word: "der", base: "der" }, { word: "Platz", base: "Platz" }] }
       - { target: "Wo ist der Platz?", ipa: "voː ɪst deːɐ̯ plats", bases: [{ word: "Wo", base: "wo" }, { word: "ist", base: "sein" }, { word: "der", base: "der" }, { word: "Platz", base: "Platz" }] }
+  - id: "de-9962"
+    target: "geradeaus"
+    ipa: "ɡəʁaːdəˈaʊs"
+    phonetic: "[ɡəʁaːdəˈʔaʊ̯s]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["directions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Geh geradeaus.", ipa: "ɡeː ɡəˈʁaːdəaʊs", source: "https://tatoeba.org/en/sentences/show/843676", bases: [{ word: "Geh", ref: "de-1724" }, { word: "geradeaus", base: "geradeaus" }] }
+      - { target: "Geh weiter geradeaus.", ipa: "ɡeː ˈvaɪtɐ ɡəˈʁaːdəaʊs", source: "https://tatoeba.org/en/sentences/show/783800", bases: [{ word: "Geh", ref: "de-1724" }, { word: "weiter", base: "weiter" }, { word: "geradeaus", base: "geradeaus" }] }
+  - ref: "de-2007"
+  - ref: "de-2006"
+  - ref: "de-2012"
