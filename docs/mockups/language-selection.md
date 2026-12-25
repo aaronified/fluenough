@@ -65,14 +65,20 @@ The first line that applies wins.
 
 **On the course (Decks).** With exactly two languages the learner reads, both are on the card: one tap. Otherwise a button opens the sheet. Changing course is today's language bar: swipe it, or tap for the menu.
 
-**Skills.** One native slider per skill and nothing else (owner, 2026-12-25: "If i do not read it, what is the slider for? Integrate the two in one single intuitive control"). Names sit on one line that stays in view.
+**Skills.** Speaking rides with listening, writing with reading (owner, 2026-12-25: "Some of these are interdependent" and "The interdependence should be intuitive"). Each pair shares one track: the first skill's knob sits above it, the second's below. The second can never be further along than the first: dragging it forward pushes the first, and dragging the first back pulls it, seen while the finger is still moving.
 
 | Where | Stops | In lessons |
 |---|---|---|
 | A course being learned | Skip, New, A little, I get by, Know it | New, A little, I get by |
 | A language only known | Not yet, A little, I get by, Well | (no lessons) |
 
-"Skip" and "Know it" grey the skill out. At least one skill stays in lessons. Reading on "Skip" takes writing with it; choosing writing brings reading back. The same control is on the language's page, in setup step 3 and behind the course row.
+| State | Look |
+|---|---|
+| In lessons | App colour; the three middle stops are one shaded zone |
+| Skip | Solid red name band and knob, "Not learning" |
+| Know it | Gold knob, "Not learning: you know it" |
+
+Both end stops are hatched on every track, with a key underneath ("In lessons", "Not learning"). Each header sits over its own stop. At least one skill stays in lessons. The same control is on the language's page, in setup step 3 and behind the course row.
 
 **Names** (owner, 2026-12-25: "the name of the language should also be in the script of instruction (choose the script after the language if the language has multiple)"). A language shows its own name, then its name in the script its lessons are explained in, then in the app language if different: "తెలుగు / तेलुगु · Telugu".
 
@@ -222,7 +228,9 @@ After the first sliders (64 states): every state draws with no script error; by 
 
 After the one-control sliders, the two-script names and the script question (67 states): every state draws in English, Hindi and Bengali with no script error; by touch: Skip, Know it, the reading and writing link, the last-skill guard, the redo mark, and adding Punjabi from setup; contrast, 44,338 texts, none under 4.5:1.
 
-**For the build.** `assets/languages.yaml` has one own name per language. Hindustani, Serbo-Croatian and Interslavic list both scripts in it; Kashmiri, Konkani, Manipuri, Santali, Sindhi, Magahi, Chinese, Toki Pona and Ashokan Prakrit need a sourced own name per script, or the script question shows only the script's name for the second one.
+After the paired tracks: every one of the 67 states draws in English, Hindi and Bengali at 360 px with no script error, no header wider than its column and every header centred on its stop; by mouse, touch and keys: push, pull, both ends, the last-skill guard and the redo mark; contrast, 44,406 texts, none under 4.5:1.
+
+**For the build.** The two-knob track is a custom Flutter widget with two slider semantics nodes, one per skill, each naming its stop and whether it is learned. `assets/languages.yaml` has one own name per language. Hindustani, Serbo-Croatian and Interslavic list both scripts in it; Kashmiri, Konkani, Manipuri, Santali, Sindhi, Magahi, Chinese, Toki Pona and Ashokan Prakrit need a sourced own name per script, or the script question shows only the script's name for the second one.
 
 Not checked: a real phone, Safari, Firefox, a screen reader.
 
