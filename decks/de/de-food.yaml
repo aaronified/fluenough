@@ -696,3 +696,20 @@ cards:
     examples:
       - { target: "Das ist die Mahlzeit.", ipa: "das ɪst diː ˈmaːltsaɪt", bases: [{ word: "Das", base: "das" }, { word: "ist", base: "sein" }, { word: "die", base: "der" }, { word: "Mahlzeit", base: "Mahlzeit" }] }
       - { target: "Ich habe eine Mahlzeit.", ipa: "ɪç ˈhaːbə ˈaɪnə ˈmaːltsaɪt", bases: [{ word: "Ich", base: "ich" }, { word: "habe", base: "haben" }, { word: "eine", base: "ein" }, { word: "Mahlzeit", base: "Mahlzeit" }] }
+  - id: "de-9960"
+    target: "Nudeln"
+    ipa: "ˈnuːdəln"
+    phonetic: "[ˈnuːdəln]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["food"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Ich mag Nudeln.", ipa: "ɪç maːk ˈnuːdəln", source: "https://tatoeba.org/en/sentences/show/4736061", bases: [{ word: "Ich", ref: "de-0003" }, { word: "mag", ref: "de-6003" }, { word: "Nudeln", base: "Nudeln" }] }
+      - { target: "Ich esse Nudeln.", ipa: "ɪç ˈɛsə ˈnuːdəln", source: "https://tatoeba.org/en/sentences/show/349837", bases: [{ word: "Ich", ref: "de-0003" }, { word: "esse", ref: "de-1720" }, { word: "Nudeln", base: "Nudeln" }] }
+  - ref: "de-2372"
+  - ref: "de-2371"
+  - ref: "de-2353"
+  - ref: "de-2369"
