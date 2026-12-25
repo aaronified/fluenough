@@ -17,7 +17,7 @@ Facets a deck builder doubts, for an Afrikaans reviewer. See [README](README.md)
 | course-wide | units 32 to 45 | [ipa] ipa is plain tools/transcribe.py af output; Wiktionary's own IPA was not compared for these cards; loan words and compounds may be mis-stressed | AF-C-path-1 | 2026-12-17 |
 | unit-level | grammar | [af-grammar-separable-particle-verbs, note] The twelve verbs are those whose Wiktionary verb template marks a sep particle; check each present and participle form | AF-C-path-1 | 2026-12-17 |
 
-| course-wide | word units 61 to 83 | [meaning] Each gloss is the kaikki.org first sense of the chosen entry, chosen by English keyword search of the glosses; the sense may not be the everyday one (kolf, sin, mag, beperking, krag, kwessie, eer), so check each for the learner sense | AF-gaps-1 | 2026-12-25 |
+| course-wide | word units 61 to 83 | [meaning] Each gloss is the kaikki.org first sense of the chosen entry, chosen by English keyword search of the glosses; the sense may not be the everyday one (kolf, sin, beperking, krag, eer), so check each for the learner sense | AF-gaps-1 | 2026-12-25 |
 | course-wide | word units 61 to 83 | [meaning] Words are short of the planned counts because the kaikki.org dump has no everyday lemma for the theme (travel 17 of 62, services 8 of 51, careers 21 of 56, weddings 9 of 51, law 16 of 41); no word was composed to fill them | AF-gaps-1 | 2026-12-25 |
 | course-wide | word units 61 to 83 | [ipa] Every ipa is tools/transcribe.py af output (the engine on main), not the dump's IPA; loan words and compounds may be mis-stressed | AF-gaps-1 | 2026-12-25 |
 
