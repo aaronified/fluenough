@@ -130,3 +130,10 @@ Facets a deck builder doubts, for a Dutch reviewer. See [README](README.md). Row
 | nl-8494 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
 | nl-8496 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
 | nl-8498 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8405 | travel | ipa | Engine stress or vowel was wrong and was corrected in review. Check it | NL-GAP | 2026-12-25 |
+| nl-8433 | cinema | ipa | Engine stress or vowel was wrong and was corrected in review. Check it | NL-GAP | 2026-12-25 |
+| nl-8430 | cinema | ipa | Engine stress or vowel was wrong and was corrected in review. Check it | NL-GAP | 2026-12-25 |
+| nl-8453 | news | ipa | Engine stress or vowel was wrong and was corrected in review. Check it | NL-GAP | 2026-12-25 |
+| nl-8425 | cinema | ipa | Engine stress or vowel was wrong and was corrected in review. Check it | NL-GAP | 2026-12-25 |
+| nl-8483 | arts | ipa | Engine stress or vowel was wrong and was corrected in review. Check it | NL-GAP | 2026-12-25 |
+| nl-8450 | news | ipa | Engine stress or vowel was wrong and was corrected in review. Check it | NL-GAP | 2026-12-25 |
