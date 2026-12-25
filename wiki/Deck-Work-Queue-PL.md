@@ -72,3 +72,7 @@ Words 2,812 of 2,818 planned to B1 (99.8%); short: eating-out 8/9, phone 45/46, 
 - No examples on word cards (no vetted frames). Grammar sentence translations are Tatoeba's as given; pl-3769 reads loosely.
 - Open for a Polish speaker: proverbs pl-8603 and pl-8501 (the entries' glosses are idiomatic equivalents), six proverbs tagged colloquial or humorous on Wiktionary but registered neutral (pl-8520, 8629, 8632, 8642, 8653, 8654), every composed table cell, and glosses chosen from the first sense of an entry.
 - Branches `decks/pl-b1-words`, `decks/pl-b1-grammar`, `decks/pl-b1-topup`, `decks/pl-b1-culture` and `decks/pl-b1-phonetics` are left for the owner to delete.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2564 (merged): 6 of 6 words. Not built: pl-grammar-reported-speech, because its verb powiedzieć is taught one unit later (84 vs 83), że has no card and no read source gives a forms table.

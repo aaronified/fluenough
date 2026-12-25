@@ -121,3 +121,7 @@ Biggest word shortfalls (planned minus written): travel 43 (19 of 62), cinema 33
 - **Loose Tatoeba translations**: `nl-6911`, `nl-6912` and `nl-7101` have English that is looser than the Dutch.
 - **Dictionary** ([Dictionary-Queue](Dictionary-Queue.md)): Dutch is built, 54,906 entries (257.2 MB), merged in integration PR #1930, block-list rebuild #1950 merged; no gap is listed for it.
 - **Branches left to delete** (owner): `decks/nl-c-words`, `decks/nl-c-grammar`, `decks/nl-c-situations`, `decks/nl-c-culture`.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2575 (merged): 104 words (travel, cinema, news, agriculture, arts). About 260 slots stay open: the other 25 units were not attempted, and candidates without a Wiktionary headword, gender or learner sense were left out.
