@@ -309,7 +309,7 @@ units:
       - { id: "ablaut-in-daughters", text: { "en": "Ablaut surviving in living languages: English sing, sang, sung and Greek leípō, léloipa, élipon" } }
   # The thematic noun, *wĺ̥kʷos, in the nominative, accusative and vocative.
   - decks: ["ine-grammar-thematic"]
-    grammar: ["thematic-nouns", "nominative", "accusative", "vocative"]
+    grammar: ["nominative", "vocative", "accusative"]
     listening_passages:
       - { id: "the-wolf-sees", text: { "en": "The wolf as subject, object and the one addressed, in short sentences composed for the course (a modern composition)" } }
     reading_passages:
@@ -325,7 +325,7 @@ units:
   # Gender and the neuter: the animate and inanimate split, the neuter's
   # one form for nominative and accusative, and the feminine in *-eh₂.
   - decks: ["ine-grammar-gender"]
-    grammar: ["gender", "neuter", "eh2-stems"]
+    grammar: ["gender-singular", "gender-plural"]
     listening_passages:
       - { id: "yoke-and-mare", text: { "en": "Neuters and feminines heard: *yugóm (yoke) and *h₁éḱweh₂ (mare), in short phrases composed for the course" } }
     reading_passages:
@@ -333,7 +333,7 @@ units:
   # The athematic verb "to be": *h₁ésmi, *h₁ési, *h₁ésti, *h₁sénti, and the
   # primary endings. Is: Spanish es, French est, German ist.
   - decks: ["ine-grammar-be"]
-    grammar: ["athematic-present", "primary-endings"]
+    grammar: ["athematic-singular", "athematic-plural"]
     listening_passages:
       - { id: "i-am-you-are", text: { "en": "To be heard in all its persons, then Sanskrit ásmi, ási, ásti and Greek eimí, eî, estí" } }
     reading_passages:
@@ -341,7 +341,7 @@ units:
   # The thematic present: *bʰéreti (carries), *bʰéronti. Spanish -ferir,
   # Greek φέρνω (férno), English bear.
   - decks: ["ine-grammar-thematic-present"]
-    grammar: ["thematic-present"]
+    grammar: ["thematic-present-singular", "thematic-present-plural"]
     listening_passages:
       - { id: "he-carries", text: { "en": "The thematic present of *bʰer- heard in every person, in short sentences composed for the course" } }
     reading_passages:

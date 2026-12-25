@@ -104,7 +104,7 @@ units:
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Pali on the theme quantities" } }
   - decks: ["pli-grammar-case-system"]
-    grammar: ["case-system"]
+    grammar: ["case-nominative", "case-accusative", "case-instrumental", "case-dative", "case-ablative", "case-genitive", "case-locative", "case-vocative"]
     listening_passages:
       - { id: "grammar-case-system-heard", text: { "en": "A short passage in Pali showing case system, read aloud" } }
     reading_passages:
@@ -134,7 +134,7 @@ units:
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Pali on the theme more verbs" } }
   - decks: ["pli-grammar-a-stems"]
-    grammar: ["a-stem-nouns"]
+    grammar: ["a-nom-acc", "a-ins-dat-abl", "a-gen-loc", "a-voc"]
     listening_passages:
       - { id: "grammar-a-stems-heard", text: { "en": "A short passage in Pali showing a stem nouns, read aloud" } }
     reading_passages:
@@ -157,7 +157,7 @@ units:
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Pali on the theme food" } }
   - decks: ["pli-grammar-present"]
-    grammar: ["present-tense"]
+    grammar: ["present-singular", "present-plural"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Pali showing present tense, read aloud" } }
     reading_passages:
@@ -187,7 +187,7 @@ units:
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Pali on the theme things" } }
   - decks: ["pli-grammar-be-verb"]
-    grammar: ["be-verb"]
+    grammar: ["be-singular", "be-plural"]
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short passage in Pali showing be verb, read aloud" } }
     reading_passages:
