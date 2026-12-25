@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-arts"
+name: "পড়া: একটা প্রদর্শনী"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ছবির প্রদর্শনীর নোটিস, তাতে খোলার সময়, বন্ধের দিন আর প্রবেশের কথা আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-exhibition-notice"
+    title: "ছবির প্রদর্শনী"
+    sentences:
+      - text: "चित्रांचे प्रदर्शन पुढच्या आठवड्यात भरणार आहे."
+        reading: "citrāñce pradarśan puḍhacyā āṭhvaḍyāt bharṇār āhe."
+        ipa: "tʃit̪raɲtʃe prəd̪ərʃən puɖʱətʃja aʈʰʋəɖjat̪ bʱərɳar aɦe"
+      - text: "प्रदर्शन सकाळी दहा वाजता सुरू होईल."
+        reading: "pradarśan sakāḷi dahā vājtā suru hoil."
+        ipa: "prəd̪ərʃən səkaɭi d̪əɦa ʋadzt̪a suru ɦoil"
+      - text: "येथे अनेक कलाकार असतील."
+        reading: "yethe anek kalākār astil."
+        ipa: "jet̪ʰe ənek kəlakar əst̪il"
+      - text: "प्रवेश मोफत आहे."
+        reading: "praveś mophat āhe."
+        ipa: "prəʋeʃ mopʰət̪ aɦe"
+      - text: "हे प्रदर्शन शुक्रवारी बंद असेल."
+        reading: "he pradarśan śukravāri band asel."
+        ipa: "ɦe prəd̪ərʃən ʃukrəʋari bənd̪ əsel"
+    questions:
+      - id: "mr-7424"
+        prompt: { en: "When does the exhibition start?", bn: "প্রদর্শনী কখন শুরু হবে?" }
+        options:
+          - { en: "At ten in the morning", bn: "সকাল দশটায়" }
+          - { en: "At six in the evening", bn: "সন্ধে ছটায়" }
+          - { en: "At midnight", bn: "মাঝরাতে" }
+        answer: 1
+      - id: "mr-7425"
+        prompt: { en: "Which day is it closed?", bn: "কোন দিন বন্ধ থাকবে?" }
+        options:
+          - { en: "Monday", bn: "সোমবার" }
+          - { en: "Friday", bn: "শুক্রবার" }
+          - { en: "Sunday", bn: "রবিবার" }
+        answer: 2
+      - id: "mr-7426"
+        prompt: { en: "Entry to the exhibition is free.", bn: "প্রদর্শনীতে ঢুকতে কোনও টাকা লাগে না।" }
+        answer: true

@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-grammar-relative"
+name: "पढ़ना: 'जो ... वह' वाले वाक्य"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक दुकान और उसके कर्मचारियों की छोटी समीक्षाएँ। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-shop-reviews"
+    title: "दुकान की समीक्षाएँ"
+    sentences:
+      - text: "हे दुकान चांगलं आहे."
+        reading: "he dukān cāṅgalam̐ āhe."
+        ipa: "ɦe d̪ukan tsaŋɡələ̃ aɦe"
+      - text: "जो माणूस दुकानात काम करतो तो खूप मदत करतो."
+        reading: "jo māṇus dukānāt kām karto to khup madat karto."
+        ipa: "dzo maɳus d̪ukanat̪ kam kərt̪o t̪o kʰup məd̪ət̪ kərt̪o"
+      - text: "जी मुलगी पैसे घेते ती छान बोलते."
+        reading: "ji mulgi paise ghete ti chān bolte."
+        ipa: "dʒi mulɡi pəise ɡʱet̪e t̪i tʃʰan bolt̪e"
+      - text: "पण दुकान थोडं महाग आहे."
+        reading: "paṇ dukān thoḍam̐ mahāg āhe."
+        ipa: "pəɳ d̪ukan t̪ʰoɖə̃ məɦaɡ aɦe"
+      - text: "मला इथे पुन्हा यायला आवडेल."
+        reading: "malā ithe punhā yāylā āvḍel."
+        ipa: "məla it̪ʰe punɦa jajla aʋɖel"
+    questions:
+      - id: "mr-7018"
+        prompt: { en: "What does the writer say about the shop?", hi: "लेखक दुकान के बारे में क्या कहते हैं?" }
+        options:
+          - { en: "It is good", hi: "दुकान अच्छी है" }
+          - { en: "It is closed", hi: "दुकान बंद है" }
+          - { en: "It is very far", hi: "दुकान बहुत दूर है" }
+        answer: 1
+      - id: "mr-7019"
+        prompt: { en: "Who helps a lot?", hi: "कौन बहुत मदद करता है?" }
+        options:
+          - { en: "The man who works in the shop", hi: "दुकान में काम करने वाला आदमी" }
+          - { en: "The girl who takes the money", hi: "पैसे लेने वाली लड़की" }
+          - { en: "The owner's child", hi: "मालिक का बच्चा" }
+        answer: 1
+      - id: "mr-7020"
+        prompt: { en: "What is the problem with the shop?", hi: "दुकान में क्या कमी है?" }
+        options:
+          - { en: "It is a bit expensive", hi: "थोड़ी महँगी है" }
+          - { en: "It is dirty", hi: "गंदी है" }
+          - { en: "It has no staff", hi: "वहाँ कोई कर्मचारी नहीं है" }
+        answer: 1

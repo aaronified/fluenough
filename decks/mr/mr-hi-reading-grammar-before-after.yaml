@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-grammar-before-after"
+name: "पढ़ना: कार्यक्रम का दिन"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक आयोजन के दिन का कार्यक्रम। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-event-schedule"
+    title: "आयोजन का दिन"
+    sentences:
+      - text: "सकाळी आठ वाजता नोंदणी सुरू होईल."
+        reading: "sakāḷi āṭh vājtā nondaṇi suru hoil."
+        ipa: "səkaɭi aʈʰ ʋadzt̪a nond̪əɳi suru ɦoil"
+      - text: "नऊ वाजता उद्घाटन होईल."
+        reading: "nau vājtā udghāṭan hoil."
+        ipa: "nəu ʋadzt̪a ud̪ɡʱaʈən ɦoil"
+      - text: "उद्घाटनानंतर चहा मिळेल."
+        reading: "udghāṭnānantar cahā miḷel."
+        ipa: "ud̪ɡʱaʈnanənt̪ər tsəɦa miɭel"
+      - text: "दुपारी दोन वाजता कार्यक्रम होईल."
+        reading: "dupāri don vājtā kāryakram hoil."
+        ipa: "d̪upari d̪on ʋadzt̪a karjəkrəm ɦoil"
+      - text: "कार्यक्रमाच्या आधी जेवण असेल."
+        reading: "kāryakramācyā ādhi jevaṇ asel."
+        ipa: "karjəkrəmatʃja ad̪ʱi dʒeʋəɳ əsel"
+    questions:
+      - id: "mr-7521"
+        prompt: { en: "When does registration start?", hi: "रजिस्ट्रेशन कब शुरू होता है?" }
+        options:
+          - { en: "8 am", hi: "सुबह 8 बजे" }
+          - { en: "9 am", hi: "सुबह 9 बजे" }
+          - { en: "2 pm", hi: "दोपहर 2 बजे" }
+        answer: 1
+      - id: "mr-7522"
+        prompt: { en: "What is served after the opening?", hi: "उद्घाटन के बाद क्या मिलता है?" }
+        options:
+          - { en: "Lunch", hi: "दोपहर का खाना" }
+          - { en: "Tea", hi: "चाय" }
+          - { en: "Dinner", hi: "रात का खाना" }
+        answer: 2
+      - id: "mr-7523"
+        prompt: { en: "What is before the programme?", hi: "कार्यक्रम से पहले क्या है?" }
+        options:
+          - { en: "Lunch", hi: "खाना" }
+          - { en: "Tea", hi: "चाय" }
+          - { en: "The closing", hi: "समापन" }
+        answer: 1

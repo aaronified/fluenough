@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-grammar-past-continuous"
+name: "পড়া: লোডশেডিং"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "লোডশেডিংয়ের এক সন্ধের ছোট গল্প। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-power-cut-story"
+    title: "লোডশেডিং"
+    sentences:
+      - text: "काल संध्याकाळी लाईट गेली."
+        reading: "kāl sandhyākāḷi lāiṭ geli."
+        ipa: "kal sənd̪ʱjakaɭi laiʈ ɡeli"
+      - text: "मी पुस्तक वाचत होतो."
+        reading: "mi pustak vācat hoto."
+        ipa: "mi pust̪ək ʋatsət̪ ɦot̪o"
+      - text: "आई स्वयंपाक करत होती."
+        reading: "āi svayampāk karat hoti."
+        ipa: "ai sʋəjəmpak kərət̪ ɦot̪i"
+      - text: "बाबा मेणबत्ती घेऊन आले."
+        reading: "bābā meṇbatti gheun āle."
+        ipa: "baba meɳbət̪t̪i ɡʱeun ale"
+      - text: "सगळे घरात बसले."
+        reading: "sagḷe gharāt basle."
+        ipa: "səɡɭe ɡʱərat̪ bəsle"
+    questions:
+      - id: "mr-7509"
+        prompt: { en: "When did the power go?", bn: "কখন আলো চলে গেল?" }
+        options:
+          - { en: "In the evening", bn: "সন্ধেবেলায়" }
+          - { en: "In the morning", bn: "সকালে" }
+          - { en: "At noon", bn: "দুপুরে" }
+        answer: 1
+      - id: "mr-7510"
+        prompt: { en: "What was the speaker doing?", bn: "যিনি বলছেন, তিনি কী করছিলেন?" }
+        options:
+          - { en: "Cooking", bn: "রান্না করছিলেন" }
+          - { en: "Reading a book", bn: "বই পড়ছিলেন" }
+          - { en: "Sleeping", bn: "ঘুমোচ্ছিলেন" }
+        answer: 2
+      - id: "mr-7511"
+        prompt: { en: "What did the father bring?", bn: "বাবা কী নিয়ে এলেন?" }
+        options:
+          - { en: "A candle", bn: "মোমবাতি" }
+          - { en: "Water", bn: "জল" }
+          - { en: "A torch", bn: "টর্চ" }
+        answer: 1

@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-agriculture"
+name: "পড়া: বাজারদর"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাজারে ফসলের দামের বোর্ড, তাতে তিনটে ফসলের প্রতি কেজির দাম আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-market-prices"
+    title: "বাজারদর"
+    sentences:
+      - text: "आजचे बाजारभाव."
+        reading: "ājce bājārbhāv."
+        ipa: "adztʃe badzarbʱaʋ"
+      - text: "गहू: किलोला तीस रुपये."
+        reading: "gahu: kilolā tis rupye."
+        ipa: "ɡəɦu kilola t̪is rupje"
+      - text: "ज्वारी: किलोला पंचवीस रुपये."
+        reading: "jvāri: kilolā pañcavis rupye."
+        ipa: "dzʋari kilola pəɲtsəʋis rupje"
+      - text: "कांदा: किलोला वीस रुपये."
+        reading: "kāndā: kilolā vis rupye."
+        ipa: "kand̪a kilola ʋis rupje"
+      - text: "सर्वात महाग पीक गहू आहे."
+        reading: "sarvāt mahāg pik gahu āhe."
+        ipa: "sərʋat̪ məɦaɡ pik ɡəɦu aɦe"
+    questions:
+      - id: "mr-7121"
+        prompt: { en: "How much is one kilogram of jowar?", bn: "এক কেজি জোয়ারের দাম কত?" }
+        options:
+          - { en: "20 rupees", bn: "20 টাকা" }
+          - { en: "25 rupees", bn: "25 টাকা" }
+          - { en: "30 rupees", bn: "30 টাকা" }
+        answer: 2
+      - id: "mr-7122"
+        prompt: { en: "Which crop is the most expensive?", bn: "কোন ফসলের দাম সবচেয়ে বেশি?" }
+        options:
+          - { en: "Wheat", bn: "গম" }
+          - { en: "Jowar", bn: "জোয়ার" }
+          - { en: "Onion", bn: "পেঁয়াজ" }
+        answer: 1
+      - id: "mr-7123"
+        prompt: { en: "Onion costs 25 rupees per kilo.", bn: "পেঁয়াজের কেজি 25 টাকা।" }
+        answer: false

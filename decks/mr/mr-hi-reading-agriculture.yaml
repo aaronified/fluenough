@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-agriculture"
+name: "पढ़ना: बाज़ार भाव"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "मंडी में फ़सलों के भाव का बोर्ड, जिसमें तीन फ़सलों का प्रति किलो दाम लिखा है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-market-prices"
+    title: "बाज़ार भाव"
+    sentences:
+      - text: "आजचे बाजारभाव."
+        reading: "ājce bājārbhāv."
+        ipa: "adztʃe badzarbʱaʋ"
+      - text: "गहू: किलोला तीस रुपये."
+        reading: "gahu: kilolā tis rupye."
+        ipa: "ɡəɦu kilola t̪is rupje"
+      - text: "ज्वारी: किलोला पंचवीस रुपये."
+        reading: "jvāri: kilolā pañcavis rupye."
+        ipa: "dzʋari kilola pəɲtsəʋis rupje"
+      - text: "कांदा: किलोला वीस रुपये."
+        reading: "kāndā: kilolā vis rupye."
+        ipa: "kand̪a kilola ʋis rupje"
+      - text: "सर्वात महाग पीक गहू आहे."
+        reading: "sarvāt mahāg pik gahu āhe."
+        ipa: "sərʋat̪ məɦaɡ pik ɡəɦu aɦe"
+    questions:
+      - id: "mr-7121"
+        prompt: { en: "How much is one kilogram of jowar?", hi: "एक किलो ज्वार कितने की है?" }
+        options:
+          - { en: "20 rupees", hi: "20 रुपये" }
+          - { en: "25 rupees", hi: "25 रुपये" }
+          - { en: "30 rupees", hi: "30 रुपये" }
+        answer: 2
+      - id: "mr-7122"
+        prompt: { en: "Which crop is the most expensive?", hi: "सबसे महँगी फ़सल कौन-सी है?" }
+        options:
+          - { en: "Wheat", hi: "गेहूँ" }
+          - { en: "Jowar", hi: "ज्वार" }
+          - { en: "Onion", hi: "प्याज़" }
+        answer: 1
+      - id: "mr-7123"
+        prompt: { en: "Onion costs 25 rupees per kilo.", hi: "प्याज़ 25 रुपये किलो है।" }
+        answer: false

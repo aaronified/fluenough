@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-bn-reading-grammar-passive"
+name: "পড়া: নোটিস বোর্ড"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ঘোষণা লেখা নোটিস বোর্ড। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-notice-board"
+    title: "নোটিস বোর্ড"
+    sentences:
+      - text: "पुढच्या सोमवारी सभा घेतली जाईल."
+        reading: "puḍhacyā somvāri sabhā ghetli jāil."
+        ipa: "puɖʱətʃja somʋari səbʱa ɡʱet̪li dzail"
+      - text: "वर्गाची वेळ बदलली आहे."
+        reading: "vargāci veḷ badlli āhe."
+        ipa: "ʋərɡatʃi ʋeɭ bəd̪lli aɦe"
+      - text: "परीक्षेचा निकाल शुक्रवारी जाहीर केला जाईल."
+        reading: "parikṣecā nikāl śukravāri jāhir kelā jāil."
+        ipa: "pərikʂetsa nikal ʃukrəʋari dzaɦir kela dzail"
+      - text: "कृपया सगळ्यांनी वेळेवर या."
+        reading: "krupyā sagaḷyānni veḷevar yā."
+        ipa: "krupja səɡəɭjanni ʋeɭeʋər ja"
+    questions:
+      - id: "mr-7530"
+        prompt: { en: "When will the meeting be held?", bn: "সভা কবে হবে?" }
+        options:
+          - { en: "Next Monday", bn: "পরের সোমবার" }
+          - { en: "Next Friday", bn: "পরের শুক্রবার" }
+          - { en: "Today", bn: "আজ" }
+        answer: 1
+      - id: "mr-7531"
+        prompt: { en: "What has changed?", bn: "কী বদলেছে?" }
+        options:
+          - { en: "The room", bn: "ঘর" }
+          - { en: "The class time", bn: "ক্লাসের সময়" }
+          - { en: "The teacher", bn: "শিক্ষক" }
+        answer: 2
+      - id: "mr-7532"
+        prompt: { en: "When will the results be announced?", bn: "ফল কবে জানানো হবে?" }
+        options:
+          - { en: "On Monday", bn: "সোমবার" }
+          - { en: "On Friday", bn: "শুক্রবার" }
+          - { en: "Next year", bn: "পরের বছর" }
+        answer: 2

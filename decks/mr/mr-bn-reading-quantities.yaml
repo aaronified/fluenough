@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-quantities"
+name: "পড়া: পরিমাণ"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "মাপ লেখা রেসিপি কার্ড: কজনের রান্না, আর কোন উপকরণ কত কাপ, চামচ, কিলো আর লিটার। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-recipe-amounts"
+    title: "রেসিপির মাপ"
+    sentences:
+      - text: "ही पाककृती चार माणसांसाठी आहे."
+        reading: "hi pākkruti cār māṇsāṁsāṭhi āhe."
+        ipa: "ɦi pakkrut̪i tsar maɳsãsaʈʰi aɦe"
+      - text: "यासाठी दोन कप तांदूळ घ्या."
+        reading: "yāsāṭhi don kap tānduḷ ghyā."
+        ipa: "jasaʈʰi d̪on kəp t̪and̪uɭ ɡʱja"
+      - text: "एक चमचा मीठ घाला."
+        reading: "ek camcā miṭh ghālā."
+        ipa: "ek tsəmtsa miʈʰ ɡʱala"
+      - text: "पाव किलो साखर आणि अर्धा लिटर दूध घ्या."
+        reading: "pāv kilo sākhar āṇi ardhā liṭar dudh ghyā."
+        ipa: "paʋ kilo sakʰər aɳi ərd̪ʱa liʈər d̪ud̪ʱ ɡʱja"
+      - text: "तीन कांदे बारीक चिरा."
+        reading: "tin kānde bārik cirā."
+        ipa: "t̪in kand̪e barik tʃira"
+    questions:
+      - id: "mr-7200"
+        prompt: { en: "How many people is this recipe for?", bn: "এই রান্না কজনের জন্য?" }
+        options:
+          - { en: "Two", bn: "দুজন" }
+          - { en: "Four", bn: "চারজন" }
+          - { en: "Six", bn: "ছজন" }
+        answer: 2
+      - id: "mr-7201"
+        prompt: { en: "How much sugar is needed?", bn: "কতটা চিনি লাগবে?" }
+        options:
+          - { en: "A quarter kilo", bn: "আড়াইশো গ্রাম" }
+          - { en: "One kilo", bn: "এক কিলো" }
+          - { en: "Two kilos", bn: "দু কিলো" }
+        answer: 1
+      - id: "mr-7202"
+        prompt: { en: "The recipe needs half a litre of milk.", bn: "এই রান্নায় আধ লিটার দুধ লাগে।" }
+        answer: true

@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-law"
+name: "পড়া: ভাড়াটের অধিকার"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ভাড়াটের অধিকার নিয়ে একটা লিফলেট: থাকার অধিকার, বাড়িওয়ালাকে কী করতে হবে আর কী চেয়ে নেবেন। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-rights-leaflet"
+    title: "ভাড়াটের অধিকার"
+    sentences:
+      - text: "भाडेकरूला राहण्याचा अधिकार आहे."
+        reading: "bhāḍekrulā rāhaṇyācā adhikār āhe."
+        ipa: "bʱaɖekrula raɦəɳjatsa əd̪ʱikar aɦe"
+      - text: "भाडे वाढवण्याआधी घरमालकाने नोटीस द्यायला हवी."
+        reading: "bhāḍe vāḍhvaṇyāādhi gharmālkāne noṭis dyāylā havi."
+        ipa: "bʱaɖe ʋaɖʱʋəɳjaad̪ʱi ɡʱərmalkane noʈis d̪jajla ɦəʋi"
+      - text: "कराराची प्रत मागा."
+        reading: "karārāci prat māgā."
+        ipa: "kəraratʃi prət̪ maɡa"
+      - text: "भाड्याची पावती घ्या."
+        reading: "bhāḍyāci pāvti ghyā."
+        ipa: "bʱaɖjatʃi paʋt̪i ɡʱja"
+      - text: "अडचण असल्यास मदत मागा."
+        reading: "aḍcaṇ asalyās madat māgā."
+        ipa: "əɖtsəɳ əsəljas məd̪ət̪ maɡa"
+    questions:
+      - id: "mr-7330"
+        prompt: { en: "What right does a tenant have?", bn: "ভাড়াটের কী অধিকার আছে?" }
+        options:
+          - { en: "The right to stay in the home", bn: "বাড়িতে থাকার অধিকার" }
+          - { en: "The right to sell the house", bn: "বাড়ি বিক্রি করার অধিকার" }
+          - { en: "The right to change the landlord", bn: "বাড়িওয়ালা বদলানোর অধিকার" }
+        answer: 1
+      - id: "mr-7331"
+        prompt: { en: "What must the landlord do before raising the rent?", bn: "ভাড়া বাড়ানোর আগে বাড়িওয়ালাকে কী করতে হবে?" }
+        options:
+          - { en: "Give notice first", bn: "আগে নোটিস দিতে হবে" }
+          - { en: "Pay the tenant", bn: "ভাড়াটেকে টাকা দিতে হবে" }
+          - { en: "Leave the house", bn: "বাড়ি ছেড়ে দিতে হবে" }
+        answer: 1
+      - id: "mr-7332"
+        prompt: { en: "What should the tenant get when paying the rent?", bn: "ভাড়া দেওয়ার সময় ভাড়াটের কী পাওয়া উচিত?" }
+        options:
+          - { en: "A receipt", bn: "রসিদ" }
+          - { en: "A car", bn: "গাড়ি" }
+          - { en: "A new key", bn: "নতুন চাবি" }
+        answer: 1

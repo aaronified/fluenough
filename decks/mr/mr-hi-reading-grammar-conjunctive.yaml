@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-grammar-conjunctive"
+name: "पढ़ना: काम जोड़ना"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सफ़र की एक डायरी, जिसमें हुई बातें एक के बाद एक जुड़ती जाती हैं। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-travel-diary"
+    title: "सफ़र की डायरी"
+    sentences:
+      - text: "सकाळी मी उठून स्नान केलं."
+        reading: "sakāḷi mi uṭhun snān kelam̐."
+        ipa: "səkaɭi mi uʈʰun snan kelə̃"
+      - text: "नाश्ता करून मी बस पकडली."
+        reading: "nāśtā karun mi bas pakḍli."
+        ipa: "naʃt̪a kərun mi bəs pəkɖli"
+      - text: "बसने प्रवास करून मी किल्ल्यावर गेलो."
+        reading: "basne pravās karun mi killyāvar gelo."
+        ipa: "bəsne prəʋas kərun mi killjaʋər ɡelo"
+      - text: "तिथे फोटो काढून मी चहा प्यालो."
+        reading: "tithe phoṭo kāḍhun mi cahā pyālo."
+        ipa: "t̪it̪ʰe pʰoʈo kaɖʱun mi tsəɦa pjalo"
+      - text: "संध्याकाळी घरी येऊन मी झोपलो."
+        reading: "sandhyākāḷi ghari yeun mi jhoplo."
+        ipa: "sənd̪ʱjakaɭi ɡʱəri jeun mi dzʱoplo"
+    questions:
+      - id: "mr-7015"
+        prompt: { en: "Where did the writer go?", hi: "लेखक कहाँ गए थे?" }
+        options:
+          - { en: "To a fort", hi: "एक किले पर" }
+          - { en: "To the sea", hi: "समुद्र पर" }
+          - { en: "To a shop", hi: "एक दुकान पर" }
+        answer: 1
+      - id: "mr-7016"
+        prompt: { en: "What did the writer do at the fort?", hi: "लेखक ने किले पर क्या किया?" }
+        options:
+          - { en: "Took photos", hi: "फ़ोटो खींचे" }
+          - { en: "Cooked food", hi: "खाना पकाया" }
+          - { en: "Went swimming", hi: "तैरने गए" }
+        answer: 1
+      - id: "mr-7017"
+        prompt: { en: "When did the writer come back home?", hi: "लेखक घर कब लौटे?" }
+        options:
+          - { en: "In the evening", hi: "शाम को" }
+          - { en: "In the morning", hi: "सुबह" }
+          - { en: "At night", hi: "रात को" }
+        answer: 1

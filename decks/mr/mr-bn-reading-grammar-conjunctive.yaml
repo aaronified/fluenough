@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-grammar-conjunctive"
+name: "পড়া: কাজ জোড়া"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বেড়ানোর ডায়েরি, পরপর কী কী হল তা জুড়ে জুড়ে লেখা। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-travel-diary"
+    title: "বেড়ানোর ডায়েরি"
+    sentences:
+      - text: "सकाळी मी उठून स्नान केलं."
+        reading: "sakāḷi mi uṭhun snān kelam̐."
+        ipa: "səkaɭi mi uʈʰun snan kelə̃"
+      - text: "नाश्ता करून मी बस पकडली."
+        reading: "nāśtā karun mi bas pakḍli."
+        ipa: "naʃt̪a kərun mi bəs pəkɖli"
+      - text: "बसने प्रवास करून मी किल्ल्यावर गेलो."
+        reading: "basne pravās karun mi killyāvar gelo."
+        ipa: "bəsne prəʋas kərun mi killjaʋər ɡelo"
+      - text: "तिथे फोटो काढून मी चहा प्यालो."
+        reading: "tithe phoṭo kāḍhun mi cahā pyālo."
+        ipa: "t̪it̪ʰe pʰoʈo kaɖʱun mi tsəɦa pjalo"
+      - text: "संध्याकाळी घरी येऊन मी झोपलो."
+        reading: "sandhyākāḷi ghari yeun mi jhoplo."
+        ipa: "sənd̪ʱjakaɭi ɡʱəri jeun mi dzʱoplo"
+    questions:
+      - id: "mr-7015"
+        prompt: { en: "Where did the writer go?", bn: "লেখক কোথায় গিয়েছিলেন?" }
+        options:
+          - { en: "To a fort", bn: "একটা কেল্লায়" }
+          - { en: "To the sea", bn: "সমুদ্রে" }
+          - { en: "To a shop", bn: "একটা দোকানে" }
+        answer: 1
+      - id: "mr-7016"
+        prompt: { en: "What did the writer do at the fort?", bn: "লেখক কেল্লায় কী করলেন?" }
+        options:
+          - { en: "Took photos", bn: "ছবি তুললেন" }
+          - { en: "Cooked food", bn: "রান্না করলেন" }
+          - { en: "Went swimming", bn: "সাঁতার কাটলেন" }
+        answer: 1
+      - id: "mr-7017"
+        prompt: { en: "When did the writer come back home?", bn: "লেখক কখন বাড়ি ফিরলেন?" }
+        options:
+          - { en: "In the evening", bn: "সন্ধেবেলায়" }
+          - { en: "In the morning", bn: "সকালে" }
+          - { en: "At night", bn: "রাতে" }
+        answer: 1

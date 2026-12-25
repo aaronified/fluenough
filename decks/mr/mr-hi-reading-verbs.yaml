@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-verbs"
+name: "पढ़ना: रोज़ की क्रियाएँ"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "फ़्रिज पर लगा एक नोट: क्या खाएँ, क्या पिएँ और चीज़ें कहाँ हैं। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-fridge-note"
+    title: "फ़्रिज पर नोट"
+    sentences:
+      - text: "फ्रिजमध्ये दूध आहे."
+        reading: "phrijmadhye dudh āhe."
+        ipa: "pʰridzməd̪ʱje d̪ud̪ʱ aɦe"
+      - text: "दूध प्या."
+        reading: "dudh pyā."
+        ipa: "d̪ud̪ʱ pja"
+      - text: "भात आणि भाजी खा."
+        reading: "bhāt āṇi bhāji khā."
+        ipa: "bʱat̪ aɳi bʱadʒi kʰa"
+      - text: "फळे फ्रिजमध्ये ठेवा."
+        reading: "phaḷe phrijmadhye ṭhevā."
+        ipa: "pʰəɭe pʰridzməd̪ʱje ʈʰeʋa"
+      - text: "मी उद्या बाजारात जाईन."
+        reading: "mi udyā bājārāt jāin."
+        ipa: "mi ud̪ja badzarat̪ dzain"
+    questions:
+      - id: "mr-7000"
+        prompt: { en: "What should the reader drink?", hi: "पढ़ने वाले को क्या पीना है?" }
+        options:
+          - { en: "Milk", hi: "दूध" }
+          - { en: "Tea", hi: "चाय" }
+          - { en: "Water", hi: "पानी" }
+        answer: 1
+      - id: "mr-7001"
+        prompt: { en: "Where is the milk?", hi: "दूध कहाँ है?" }
+        options:
+          - { en: "On the table", hi: "मेज़ पर" }
+          - { en: "In the fridge", hi: "फ़्रिज में" }
+          - { en: "In the market", hi: "बाज़ार में" }
+        answer: 2
+      - id: "mr-7002"
+        prompt: { en: "When will the writer go to the market?", hi: "लेखक बाज़ार कब जाएँगे?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Tomorrow", hi: "कल" }
+          - { en: "Never", hi: "कभी नहीं" }
+        answer: 2

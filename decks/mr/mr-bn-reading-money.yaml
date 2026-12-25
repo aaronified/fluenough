@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-money"
+name: "পড়া: বিল আর রসিদ"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা বিল আর রসিদ, তাতে মোট টাকা, নগদে কত দেওয়া হল আর কত বাকি তা আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-bill-and-receipt"
+    title: "বিল আর রসিদ"
+    sentences:
+      - text: "एकूण रक्कम दोनशे रुपये आहे."
+        reading: "ekuṇ rakkam donśe rupye āhe."
+        ipa: "ekuɳ rəkkəm d̪onʃe rupje aɦe"
+      - text: "रोख रक्कम दोनशे रुपये दिली."
+        reading: "rokh rakkam donśe rupye dili."
+        ipa: "rokʰ rəkkəm d̪onʃe rupje d̪ili"
+      - text: "बिल भरले आहे."
+        reading: "bil bharle āhe."
+        ipa: "bil bʱərle aɦe"
+      - text: "बाकी शून्य रुपये आहे."
+        reading: "bāki śunya rupye āhe."
+        ipa: "baki ʃunjə rupje aɦe"
+      - text: "ही पावती जपून ठेवा."
+        reading: "hi pāvti japun ṭhevā."
+        ipa: "ɦi paʋt̪i dzəpun ʈʰeʋa"
+    questions:
+      - id: "mr-7130"
+        prompt: { en: "What is the total amount?", bn: "মোট কত টাকা?" }
+        options:
+          - { en: "100 rupees", bn: "100 টাকা" }
+          - { en: "200 rupees", bn: "200 টাকা" }
+          - { en: "300 rupees", bn: "300 টাকা" }
+        answer: 2
+      - id: "mr-7131"
+        prompt: { en: "How much is still owed?", bn: "আর কত টাকা দেওয়া বাকি?" }
+        options:
+          - { en: "Zero", bn: "শূন্য" }
+          - { en: "100 rupees", bn: "100 টাকা" }
+          - { en: "200 rupees", bn: "200 টাকা" }
+        answer: 1
+      - id: "mr-7132"
+        prompt: { en: "The bill has been paid.", bn: "বিলের টাকা মিটিয়ে দেওয়া হয়েছে।" }
+        answer: true

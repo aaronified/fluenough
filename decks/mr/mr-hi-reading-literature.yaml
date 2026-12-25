@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-literature"
+name: "पढ़ना: किताब का परिचय"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक छोटे गाँव की लड़की पर लिखे उपन्यास के पिछले पन्ने का परिचय। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-book-blurb"
+    title: "किताब का परिचय"
+    sentences:
+      - text: "ही कादंबरी एका मुलीची गोष्ट आहे."
+        reading: "hi kādambari ekā mulici goṣṭ āhe."
+        ipa: "ɦi kad̪əmbəri eka mulitʃi ɡoʂʈ aɦe"
+      - text: "ती एका छोट्या गावात राहते."
+        reading: "ti ekā choṭyā gāvāt rāhte."
+        ipa: "t̪i eka tʃʰoʈja ɡaʋat̪ raɦt̪e"
+      - text: "तिला शाळेत जायचे आहे, पण घरची परिस्थिती चांगली नाही."
+        reading: "tilā śāḷet jāyce āhe, paṇ gharci paristhiti cāṅgali nāhi."
+        ipa: "t̪ila ʃaɭet̪ dzajtʃe aɦe pəɳ ɡʱərtʃi pərist̪ʰit̪i tsaŋɡəli naɦi"
+      - text: "एक दिवस तिला शहरातील एक माणूस भेटतो."
+        reading: "ek divas tilā śahrātil ek māṇus bheṭto."
+        ipa: "ek d̪iʋəs t̪ila ʃəɦrat̪il ek maɳus bʱeʈt̪o"
+      - text: "हे पुस्तक तुम्हाला आवडेल."
+        reading: "he pustak tumhālā āvḍel."
+        ipa: "ɦe pust̪ək t̪umɦala aʋɖel"
+    questions:
+      - id: "mr-7333"
+        prompt: { en: "Who is the story about?", hi: "कहानी किसके बारे में है?" }
+        options:
+          - { en: "A girl", hi: "एक लड़की" }
+          - { en: "A teacher", hi: "एक टीचर" }
+          - { en: "A farmer", hi: "एक किसान" }
+        answer: 1
+      - id: "mr-7334"
+        prompt: { en: "Where does she live?", hi: "वह कहाँ रहती है?" }
+        options:
+          - { en: "In a small village", hi: "एक छोटे गाँव में" }
+          - { en: "In a big city", hi: "एक बड़े शहर में" }
+          - { en: "On a ship", hi: "एक जहाज़ पर" }
+        answer: 1
+      - id: "mr-7335"
+        prompt: { en: "What happens one day?", hi: "एक दिन क्या होता है?" }
+        options:
+          - { en: "A man from the city meets her", hi: "शहर का एक आदमी उससे मिलता है" }
+          - { en: "Her school closes", hi: "उसका स्कूल बंद हो जाता है" }
+          - { en: "She goes to a far country", hi: "वह दूर देश चली जाती है" }
+        answer: 1

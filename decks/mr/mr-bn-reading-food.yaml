@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-food"
+name: "পড়া: খাবার"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "রেস্তোরাঁর মেনু কার্ড, তাতে পদ আর দাম লেখা। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-menu-card"
+    title: "মেনু কার্ড"
+    sentences:
+      - text: "या हॉटेलमध्ये शाकाहारी जेवण आहे."
+        reading: "yā hôṭelmadhye śākāhāri jevaṇ āhe."
+        ipa: "ja ɦɔʈelməd̪ʱje ʃakaɦari dʒeʋəɳ aɦe"
+      - text: "डोसा चाळीस रुपये आहे."
+        reading: "ḍosā cāḷis rupye āhe."
+        ipa: "ɖosa tsaɭis rupje aɦe"
+      - text: "इडली तीस रुपये आहे."
+        reading: "iḍli tis rupye āhe."
+        ipa: "iɖli t̪is rupje aɦe"
+      - text: "समोसा वीस रुपये आहे."
+        reading: "samosā vis rupye āhe."
+        ipa: "səmosa ʋis rupje aɦe"
+      - text: "चहा दहा रुपये आहे."
+        reading: "cahā dahā rupye āhe."
+        ipa: "tsəɦa d̪əɦa rupje aɦe"
+    questions:
+      - id: "mr-7003"
+        prompt: { en: "How much is the dosa?", bn: "দোসার দাম কত?" }
+        options:
+          - { en: "Twenty rupees", bn: "কুড়ি টাকা" }
+          - { en: "Thirty rupees", bn: "তিরিশ টাকা" }
+          - { en: "Forty rupees", bn: "চল্লিশ টাকা" }
+        answer: 3
+      - id: "mr-7004"
+        prompt: { en: "Which dish costs twenty rupees?", bn: "কোন পদের দাম কুড়ি টাকা?" }
+        options:
+          - { en: "Idli", bn: "ইডলি" }
+          - { en: "Samosa", bn: "সিঙাড়া" }
+          - { en: "Tea", bn: "চা" }
+        answer: 2
+      - id: "mr-7005"
+        prompt: { en: "What kind of food does the hotel have?", bn: "হোটেলে কী ধরনের খাবার পাওয়া যায়?" }
+        options:
+          - { en: "Vegetarian food", bn: "নিরামিষ খাবার" }
+          - { en: "Only meat", bn: "শুধু মাংস" }
+          - { en: "Only sweets", bn: "শুধু মিষ্টি" }
+        answer: 1

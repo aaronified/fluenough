@@ -1,0 +1,44 @@
+schema: 1
+id: "mr-bn-reading-grammar-ergative-past"
+name: "পড়া: কে কী কিনল"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "দোকানের দুটো রসিদ, তাতে কে কী কিনেছে তা দেখা যায়, অতীত কালে, যেখানে কর্তার সঙ্গে বিশেষ রূপ বসে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-shop-receipts"
+    title: "দোকানের দুটো রসিদ"
+    sentences:
+      - text: "पहिल्या पावतीत: त्याने पेन घेतला आणि वही घेतली."
+        reading: "pahilyā pāvtit: tyāne pen ghetlā āṇi vahi ghetli."
+        ipa: "pəɦilja paʋt̪it̪ t̪jane pen ɡʱet̪la aɳi ʋəɦi ɡʱet̪li"
+      - text: "दुसऱ्या पावतीत: तिने साडी घेतली आणि दूध घेतलं."
+        reading: "dusaryā pāvtit: tine sāḍi ghetli āṇi dudh ghetlam̐."
+        ipa: "d̪usərja paʋt̪it̪ t̪ine saɖi ɡʱet̪li aɳi d̪ud̪ʱ ɡʱet̪lə̃"
+      - text: "दोन्ही पावत्या माझ्याकडे आहेत."
+        reading: "donhi pāvatyā mājhyākḍe āhet."
+        ipa: "d̪onɦi paʋət̪ja madʒʱjakɖe aɦet̪"
+      - text: "मी त्या दोन्ही पावत्या वाचल्या."
+        reading: "mi tyā donhi pāvatyā vācalyā."
+        ipa: "mi t̪ja d̪onɦi paʋət̪ja ʋatsəlja"
+    questions:
+      - id: "mr-7133"
+        prompt: { en: "What did he buy in the first receipt?", bn: "প্রথম রসিদ অনুযায়ী লোকটি কী কিনেছেন?" }
+        options:
+          - { en: "A pen and a notebook", bn: "একটা কলম আর একটা খাতা" }
+          - { en: "A saree and milk", bn: "একটা শাড়ি আর দুধ" }
+          - { en: "A book", bn: "একটা বই" }
+        answer: 1
+      - id: "mr-7134"
+        prompt: { en: "What did she buy in the second receipt?", bn: "দ্বিতীয় রসিদ অনুযায়ী মহিলাটি কী কিনেছেন?" }
+        options:
+          - { en: "A pen and a notebook", bn: "একটা কলম আর একটা খাতা" }
+          - { en: "A saree and milk", bn: "একটা শাড়ি আর দুধ" }
+          - { en: "A book", bn: "একটা বই" }
+        answer: 2
+      - id: "mr-7135"
+        prompt: { en: "The first receipt is for a book.", bn: "প্রথম রসিদটা একটা বইয়ের।" }
+        answer: false

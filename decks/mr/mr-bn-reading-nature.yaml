@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-bn-reading-nature"
+name: "পড়া: পার্কের বোর্ড"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পার্কে লাগানো বোর্ড। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-park-signs"
+    title: "পার্কের বোর্ড"
+    sentences:
+      - text: "उद्यान सकाळी सहा ते रात्री आठ खुले आहे."
+        reading: "udyān sakāḷi sahā te rātri āṭh khule āhe."
+        ipa: "ud̪jan səkaɭi səɦa t̪e rat̪ri aʈʰ kʰule aɦe"
+      - text: "फुलं तोडू नका."
+        reading: "phulam̐ toḍu nakā."
+        ipa: "pʰulə̃ t̪oɖu nəka"
+      - text: "कचरा कुंडीत टाका."
+        reading: "kacrā kuṇḍit ṭākā."
+        ipa: "kətsra kuɳɖit̪ ʈaka"
+      - text: "झाडावर चढू नका."
+        reading: "jhāḍāvar caḍhu nakā."
+        ipa: "dzʱaɖaʋər tsəɖʱu nəka"
+    questions:
+      - id: "mr-7512"
+        prompt: { en: "What time does the park open?", bn: "পার্ক কটায় খোলে?" }
+        options:
+          - { en: "6 am", bn: "সকাল 6টায়" }
+          - { en: "8 am", bn: "সকাল 8টায়" }
+          - { en: "6 pm", bn: "সন্ধে 6টায়" }
+        answer: 1
+      - id: "mr-7513"
+        prompt: { en: "What must visitors not pick?", bn: "পার্কে কী তোলা বারণ?" }
+        options:
+          - { en: "Rubbish", bn: "আবর্জনা" }
+          - { en: "Flowers", bn: "ফুল" }
+          - { en: "Fruit", bn: "ফল" }
+        answer: 2
+      - id: "mr-7514"
+        prompt: { en: "Where should rubbish go?", bn: "আবর্জনা কোথায় ফেলতে হবে?" }
+        options:
+          - { en: "On the grass", bn: "ঘাসে" }
+          - { en: "In the tree", bn: "গাছে" }
+          - { en: "In the bin", bn: "ডাস্টবিনে" }
+        answer: 3

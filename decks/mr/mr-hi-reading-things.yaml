@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-things"
+name: "पढ़ना: खोए सामान की सूची"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "रेलवे स्टेशन पर खोए सामान की सूची: क्या-क्या मिला है और उसे वापस कैसे लें। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-lost-property-list"
+    title: "खोए सामान की सूची"
+    sentences:
+      - text: "एक काळी बॅग सापडली आहे."
+        reading: "ek kāḷi bêg sāpḍli āhe."
+        ipa: "ek kaɭi bæɡ sapɖli aɦe"
+      - text: "त्यात एक पुस्तक आहे."
+        reading: "tyāt ek pustak āhe."
+        ipa: "t̪jat̪ ek pust̪ək aɦe"
+      - text: "एक लाल छत्री सापडली आहे."
+        reading: "ek lāl chatri sāpḍli āhe."
+        ipa: "ek lal tʃʰət̪ri sapɖli aɦe"
+      - text: "हरवलेली वस्तू घेण्यासाठी ऑफिसमध्ये या."
+        reading: "harvleli vastu gheṇyāsāṭhi ôphismadhye yā."
+        ipa: "ɦərʋleli ʋəst̪u ɡʱeɳjasaʈʰi ɔpʰisməd̪ʱje ja"
+      - text: "ऑफिस स्टेशनच्या बाहेर आहे."
+        reading: "ôphis sṭeśnacyā bāher āhe."
+        ipa: "ɔpʰis sʈeʃnətʃja baɦer aɦe"
+    questions:
+      - id: "mr-7303"
+        prompt: { en: "What colour is the bag that was found?", hi: "जो बैग मिला है, वह किस रंग का है?" }
+        options:
+          - { en: "Black", hi: "काला" }
+          - { en: "Red", hi: "लाल" }
+          - { en: "Blue", hi: "नीला" }
+        answer: 1
+      - id: "mr-7304"
+        prompt: { en: "Where is the office?", hi: "ऑफ़िस कहाँ है?" }
+        options:
+          - { en: "Outside the station", hi: "स्टेशन के बाहर" }
+          - { en: "On platform one", hi: "प्लेटफ़ॉर्म एक पर" }
+          - { en: "Inside the bag", hi: "बैग के अंदर" }
+        answer: 1
+      - id: "mr-7305"
+        prompt: { en: "What should the owner do to get the lost item?", hi: "खोई हुई चीज़ पाने के लिए मालिक को क्या करना चाहिए?" }
+        options:
+          - { en: "Come to the office", hi: "ऑफ़िस आना" }
+          - { en: "Call the police", hi: "पुलिस को फ़ोन करना" }
+          - { en: "Send money", hi: "पैसे भेजना" }
+        answer: 1

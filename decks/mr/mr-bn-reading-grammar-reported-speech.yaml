@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-grammar-reported-speech"
+name: "পড়া: অন্যের কথা বলা"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "কে কী বলেছে তা জানানোর কয়েকটা মেসেজ, म्हणाला की (mhaṇālā ki) আর म्हणाली की (বলল যে) দিয়ে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-message-thread"
+    title: "পরপর কয়েকটা মেসেজ"
+    sentences:
+      - text: "सुरेश म्हणाला की तो उद्या येईल."
+        reading: "sureś mhaṇālā ki to udyā yeil."
+        ipa: "sureʃ mɦəɳala ki t̪o ud̪ja jeil"
+      - text: "अनिता म्हणाली की बैठक चार वाजता आहे."
+        reading: "anitā mhaṇāli ki baiṭhak cār vājtā āhe."
+        ipa: "ənit̪a mɦəɳali ki bəiʈʰək tsar ʋadzt̪a aɦe"
+      - text: "मी आईला सांगितलं की आपण सिनेमाला जाऊ."
+        reading: "mi āilā sāṅgitlam̐ ki āpaṇ sinemālā jāu."
+        ipa: "mi aila saŋɡit̪lə̃ ki apəɳ sinemala dzau"
+      - text: "आई म्हणाली की ती घरी असेल."
+        reading: "āi mhaṇāli ki ti ghari asel."
+        ipa: "ai mɦəɳali ki t̪i ɡʱəri əsel"
+      - text: "मग आपण सगळे मिळून ठरवू."
+        reading: "mag āpaṇ sagḷe miḷun ṭharvu."
+        ipa: "məɡ apəɳ səɡɭe miɭun ʈʰərʋu"
+    questions:
+      - id: "mr-7233"
+        prompt: { en: "When will Suresh come?", bn: "সুরেশ কবে আসবে?" }
+        options:
+          - { en: "Today", bn: "আজ" }
+          - { en: "Tomorrow", bn: "আগামীকাল" }
+          - { en: "Next week", bn: "পরের সপ্তাহে" }
+        answer: 2
+      - id: "mr-7234"
+        prompt: { en: "What time is the meeting?", bn: "মিটিং কটায়?" }
+        options:
+          - { en: "Two o'clock", bn: "দুটোয়" }
+          - { en: "Four o'clock", bn: "চারটেয়" }
+          - { en: "Six o'clock", bn: "ছটায়" }
+        answer: 2
+      - id: "mr-7235"
+        prompt: { en: "The speaker told their mother they would go to the cinema.", bn: "যিনি বলছেন, তিনি মাকে বলেছিলেন যে তাঁরা সিনেমা দেখতে যাবেন।" }
+        answer: true

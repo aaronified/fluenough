@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-sports"
+name: "পড়া: ম্যাচের খবর"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা ক্রিকেট ম্যাচের ছোট খবর: কে জিতল, কীভাবে, আর পরের ম্যাচ কবে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-match-report"
+    title: "ম্যাচের খবর"
+    sentences:
+      - text: "काल क्रिकेटचा सामना झाला."
+        reading: "kāl krikeṭcā sāmnā jhālā."
+        ipa: "kal krikeʈtsa samna dzʱala"
+      - text: "भारतीय संघाने चांगला खेळ केला."
+        reading: "bhārtiy saṅghāne cāṅgalā kheḷ kelā."
+        ipa: "bʱart̪ij səŋɡʱane tsaŋɡəla kʰeɭ kela"
+      - text: "शेवटच्या षटकात संघाने सामना जिंकला."
+        reading: "śevṭacyā ṣaṭkāt saṅghāne sāmnā jiṅkalā."
+        ipa: "ʃeʋʈətʃja ʂəʈkat̪ səŋɡʱane samna dʒiŋkəla"
+      - text: "प्रेक्षकांनी जोरदार टाळ्या वाजवल्या."
+        reading: "prekṣakānni jordār ṭāḷyā vājvalyā."
+        ipa: "prekʂəkanni dzord̪ar ʈaɭja ʋadzʋəlja"
+      - text: "पुढचा सामना उद्या आहे."
+        reading: "puḍhcā sāmnā udyā āhe."
+        ipa: "puɖʱtsa samna ud̪ja aɦe"
+    questions:
+      - id: "mr-7327"
+        prompt: { en: "Which team won the match?", bn: "কোন দল ম্যাচটা জিতল?" }
+        options:
+          - { en: "The Indian team", bn: "ভারতীয় দল" }
+          - { en: "The other team", bn: "অন্য দল" }
+          - { en: "Nobody", bn: "কেউ না" }
+        answer: 1
+      - id: "mr-7328"
+        prompt: { en: "When did the team win?", bn: "দল কখন জিতল?" }
+        options:
+          - { en: "In the last over", bn: "শেষ ওভারে" }
+          - { en: "In the first over", bn: "প্রথম ওভারে" }
+          - { en: "At the start of the match", bn: "ম্যাচের শুরুতে" }
+        answer: 1
+      - id: "mr-7329"
+        prompt: { en: "When is the next match?", bn: "পরের ম্যাচ কবে?" }
+        options:
+          - { en: "Tomorrow", bn: "আগামীকাল" }
+          - { en: "Yesterday", bn: "গতকাল" }
+          - { en: "Next month", bn: "পরের মাসে" }
+        answer: 1

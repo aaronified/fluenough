@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-emergencies"
+name: "পড়া: নিরাপত্তার নোটিস"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা বিল্ডিংয়ের নিরাপত্তার নোটিস, আগুন লাগলে কী করতে হবে তা বলা আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-safety-notice"
+    title: "নিরাপত্তার নোটিস"
+    sentences:
+      - text: "सूचना: आपत्कालीन परिस्थितीत शांत राहा."
+        reading: "sucnā: āpatkālin paristhitit śānt rāhā."
+        ipa: "sutsna apət̪kalin pərist̪ʰit̪it̪ ʃant̪ raɦa"
+      - text: "आग लागली तर लिफ्ट वापरू नका."
+        reading: "āg lāgli tar liphṭ vāpru nakā."
+        ipa: "aɡ laɡli t̪ər lipʰʈ ʋapru nəka"
+      - text: "जिना वापरा."
+        reading: "jinā vāprā."
+        ipa: "dʒina ʋapra"
+      - text: "शांतपणे बाहेर पडा."
+        reading: "śāntapṇe bāher paḍā."
+        ipa: "ʃant̪əpɳe baɦer pəɖa"
+      - text: "आपत्कालीन क्रमांक लक्षात ठेवा."
+        reading: "āpatkālin kramāṅk lakṣāt ṭhevā."
+        ipa: "apət̪kalin krəmaŋk ləkʂat̪ ʈʰeʋa"
+    questions:
+      - id: "mr-7127"
+        prompt: { en: "What should you not use if there is a fire?", bn: "আগুন লাগলে কী ব্যবহার করবেন না?" }
+        options:
+          - { en: "The stairs", bn: "সিঁড়ি" }
+          - { en: "The lift", bn: "লিফট" }
+          - { en: "The door", bn: "দরজা" }
+        answer: 2
+      - id: "mr-7128"
+        prompt: { en: "What should you use instead?", bn: "তার বদলে কী ব্যবহার করবেন?" }
+        options:
+          - { en: "The stairs", bn: "সিঁড়ি" }
+          - { en: "The lift", bn: "লিফট" }
+          - { en: "The window", bn: "জানলা" }
+        answer: 1
+      - id: "mr-7129"
+        prompt: { en: "The notice says to stay calm in an emergency.", bn: "নোটিসে জরুরি অবস্থায় শান্ত থাকতে বলা হয়েছে।" }
+        answer: true

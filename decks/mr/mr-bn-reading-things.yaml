@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-things"
+name: "পড়া: পাওয়া জিনিসের তালিকা"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "রেলস্টেশনে পড়ে পাওয়া জিনিসের তালিকা: কী পাওয়া গেছে আর কীভাবে ফেরত নেবেন। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-lost-property-list"
+    title: "পাওয়া জিনিসের তালিকা"
+    sentences:
+      - text: "एक काळी बॅग सापडली आहे."
+        reading: "ek kāḷi bêg sāpḍli āhe."
+        ipa: "ek kaɭi bæɡ sapɖli aɦe"
+      - text: "त्यात एक पुस्तक आहे."
+        reading: "tyāt ek pustak āhe."
+        ipa: "t̪jat̪ ek pust̪ək aɦe"
+      - text: "एक लाल छत्री सापडली आहे."
+        reading: "ek lāl chatri sāpḍli āhe."
+        ipa: "ek lal tʃʰət̪ri sapɖli aɦe"
+      - text: "हरवलेली वस्तू घेण्यासाठी ऑफिसमध्ये या."
+        reading: "harvleli vastu gheṇyāsāṭhi ôphismadhye yā."
+        ipa: "ɦərʋleli ʋəst̪u ɡʱeɳjasaʈʰi ɔpʰisməd̪ʱje ja"
+      - text: "ऑफिस स्टेशनच्या बाहेर आहे."
+        reading: "ôphis sṭeśnacyā bāher āhe."
+        ipa: "ɔpʰis sʈeʃnətʃja baɦer aɦe"
+    questions:
+      - id: "mr-7303"
+        prompt: { en: "What colour is the bag that was found?", bn: "যে ব্যাগটা পাওয়া গেছে, তার রং কী?" }
+        options:
+          - { en: "Black", bn: "কালো" }
+          - { en: "Red", bn: "লাল" }
+          - { en: "Blue", bn: "নীল" }
+        answer: 1
+      - id: "mr-7304"
+        prompt: { en: "Where is the office?", bn: "অফিসটা কোথায়?" }
+        options:
+          - { en: "Outside the station", bn: "স্টেশনের বাইরে" }
+          - { en: "On platform one", bn: "এক নম্বর প্ল্যাটফর্মে" }
+          - { en: "Inside the bag", bn: "ব্যাগের ভিতরে" }
+        answer: 1
+      - id: "mr-7305"
+        prompt: { en: "What should the owner do to get the lost item?", bn: "হারানো জিনিস ফেরত পেতে মালিককে কী করতে হবে?" }
+        options:
+          - { en: "Come to the office", bn: "অফিসে আসতে হবে" }
+          - { en: "Call the police", bn: "পুলিশকে ফোন করতে হবে" }
+          - { en: "Send money", bn: "টাকা পাঠাতে হবে" }
+        answer: 1

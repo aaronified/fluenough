@@ -1,0 +1,46 @@
+schema: 1
+id: "mr-bn-reading-grammar-purpose"
+name: "পড়া: উদ্দেশ্য"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা কোর্সের বিজ্ঞাপন: কোর্সটা কীসের জন্য (साठी (sāṭhi) আর करण्यासाठी (karaṇyāsāṭhi), মানে জন্য) আর ক্লাস কতবার হয়। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-course-advert"
+    title: "কোর্সের বিজ্ঞাপন"
+    sentences:
+      - text: "हा कोर्स मराठी बोलण्यासाठी आहे."
+        reading: "hā kors marāṭhi bolaṇyāsāṭhi āhe."
+        ipa: "ɦa kors məraʈʰi boləɳjasaʈʰi aɦe"
+      - text: "हा कोर्स नोकरीसाठी उपयोगी आहे."
+        reading: "hā kors nokrisāṭhi upyogi āhe."
+        ipa: "ɦa kors nokrisaʈʰi upjoɡi aɦe"
+      - text: "आठवड्यातून तीन वेळा वर्ग असतो."
+        reading: "āṭhvaḍyātun tin veḷā varg asto."
+        ipa: "aʈʰʋəɖjat̪un t̪in ʋeɭa ʋərɡ əst̪o"
+      - text: "प्रवास करण्यासाठी काही शब्द शिका."
+        reading: "pravās karaṇyāsāṭhi kāhi śabd śikā."
+        ipa: "prəʋas kərəɳjasaʈʰi kaɦi ʃəbd̪ ʃika"
+      - text: "नाव नोंदणीसाठी आजच ऑफिसमध्ये या."
+        reading: "nāv nondaṇisāṭhi ājac ôphismadhye yā."
+        ipa: "naʋ nond̪əɳisaʈʰi adzəts ɔpʰisməd̪ʱje ja"
+    questions:
+      - id: "mr-7221"
+        prompt: { en: "What is the course for?", bn: "কোর্সটা কীসের জন্য?" }
+        options:
+          - { en: "Speaking Marathi", bn: "মারাঠি বলার জন্য" }
+          - { en: "Cooking", bn: "রান্নার জন্য" }
+        answer: 1
+      - id: "mr-7222"
+        prompt: { en: "How often are the classes?", bn: "ক্লাস কতবার হয়?" }
+        options:
+          - { en: "Once a week", bn: "সপ্তাহে একবার" }
+          - { en: "Three times a week", bn: "সপ্তাহে তিনবার" }
+          - { en: "Every day", bn: "রোজ" }
+        answer: 2
+      - id: "mr-7223"
+        prompt: { en: "The course is useful for jobs.", bn: "কোর্সটা চাকরির কাজে লাগে।" }
+        answer: true

@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-cooking"
+name: "पढ़ना: रेसिपी कार्ड"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक सादी रोटी की रेसिपी का कार्ड, जिसमें बनाने के चरण दिए हैं। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-recipe-card"
+    title: "रेसिपी कार्ड"
+    sentences:
+      - text: "पहिली पायरी: कणिक मळून ठेवा."
+        reading: "pahili pāyri: kaṇik maḷun ṭhevā."
+        ipa: "pəɦili pajri kəɳik məɭun ʈʰeʋa"
+      - text: "दुसरी पायरी: तवा गरम करा."
+        reading: "dusri pāyri: tavā garam karā."
+        ipa: "d̪usri pajri t̪əʋa ɡərəm kəra"
+      - text: "तिसरी पायरी: पोळी भाजा."
+        reading: "tisri pāyri: poḷi bhājā."
+        ipa: "t̪isri pajri poɭi bʱadza"
+      - text: "शेवटी पोळीवर तूप लावा."
+        reading: "śevṭi poḷivar tup lāvā."
+        ipa: "ʃeʋʈi poɭiʋər t̪up laʋa"
+      - text: "ही पोळी मऊ आणि चविष्ट आहे."
+        reading: "hi poḷi mau āṇi caviṣṭ āhe."
+        ipa: "ɦi poɭi məu aɳi tsəʋiʂʈ aɦe"
+    questions:
+      - id: "mr-7106"
+        prompt: { en: "What is the first step?", hi: "पहला चरण क्या है?" }
+        options:
+          - { en: "Knead the dough", hi: "आटा गूँधना" }
+          - { en: "Heat the pan", hi: "तवा गरम करना" }
+          - { en: "Put on ghee", hi: "घी लगाना" }
+        answer: 1
+      - id: "mr-7107"
+        prompt: { en: "What is put on the bread at the end?", hi: "आख़िर में रोटी पर क्या लगाते हैं?" }
+        options:
+          - { en: "Salt", hi: "नमक" }
+          - { en: "Ghee", hi: "घी" }
+          - { en: "Sugar", hi: "चीनी" }
+        answer: 2
+      - id: "mr-7108"
+        prompt: { en: "The bread is soft and tasty.", hi: "रोटी नरम और स्वादिष्ट है।" }
+        answer: true

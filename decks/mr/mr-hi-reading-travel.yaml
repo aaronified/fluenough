@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-travel"
+name: "पढ़ना: दो दिन की यात्रा"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दो दिन की यात्रा का कार्यक्रम। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-itinerary"
+    title: "दो दिन की यात्रा"
+    sentences:
+      - text: "पहिल्या दिवशी आपण किल्ला पाहू."
+        reading: "pahilyā divśi āpaṇ killā pāhu."
+        ipa: "pəɦilja d̪iʋʃi apəɳ killa paɦu"
+      - text: "दुपारी आपण जेवू."
+        reading: "dupāri āpaṇ jevu."
+        ipa: "d̪upari apəɳ dʒeʋu"
+      - text: "संध्याकाळी आपण मंदिरात जाऊ."
+        reading: "sandhyākāḷi āpaṇ mandirāt jāu."
+        ipa: "sənd̪ʱjakaɭi apəɳ mənd̪irat̪ dzau"
+      - text: "दुसऱ्या दिवशी सकाळी बाजारात जाऊ."
+        reading: "dusaryā divśi sakāḷi bājārāt jāu."
+        ipa: "d̪usərja d̪iʋʃi səkaɭi badzarat̪ dzau"
+      - text: "रात्री आपण घरी परत येऊ."
+        reading: "rātri āpaṇ ghari parat yeu."
+        ipa: "rat̪ri apəɳ ɡʱəri pərət̪ jeu"
+    questions:
+      - id: "mr-7518"
+        prompt: { en: "What will they see on the first day?", hi: "वे पहले दिन क्या देखेंगे?" }
+        options:
+          - { en: "A fort", hi: "किला" }
+          - { en: "A market", hi: "बाज़ार" }
+          - { en: "A lake", hi: "झील" }
+        answer: 1
+      - id: "mr-7519"
+        prompt: { en: "When do they go to the temple?", hi: "वे मंदिर कब जाते हैं?" }
+        options:
+          - { en: "In the morning", hi: "सुबह" }
+          - { en: "In the evening", hi: "शाम को" }
+          - { en: "At night", hi: "रात को" }
+        answer: 2
+      - id: "mr-7520"
+        prompt: { en: "Where do they go on the second day?", hi: "वे दूसरे दिन कहाँ जाते हैं?" }
+        options:
+          - { en: "Home", hi: "घर" }
+          - { en: "The fort", hi: "किले पर" }
+          - { en: "The market", hi: "बाज़ार" }
+        answer: 3

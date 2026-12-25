@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-journey"
+name: "পড়া: ট্রেন"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ট্রেনের সময়সূচি আর প্ল্যাটফর্মের নোটিস, তাতে সময় আর দেরির কথা আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-train-timetable"
+    title: "ট্রেন"
+    sentences:
+      - text: "ही गाडी पुण्याहून मुंबईला जाते."
+        reading: "hi gāḍi puṇyāhun mumbailā jāte."
+        ipa: "ɦi ɡaɖi puɳjaɦun mumbəila dzat̪e"
+      - text: "गाडी सकाळी सहा वाजता सुटते."
+        reading: "gāḍi sakāḷi sahā vājtā suṭte."
+        ipa: "ɡaɖi səkaɭi səɦa ʋadzt̪a suʈt̪e"
+      - text: "ती दुपारी बारा वाजता मुंबईला पोहोचते."
+        reading: "ti dupāri bārā vājtā mumbailā pohocte."
+        ipa: "t̪i d̪upari bara ʋadzt̪a mumbəila poɦotst̪e"
+      - text: "गाडी प्लॅटफॉर्म नंबर तीनवर आहे."
+        reading: "gāḍi plêṭphôrma nambar tinvar āhe."
+        ipa: "ɡaɖi plæʈpʰɔrmə nəmbər t̪inʋər aɦe"
+      - text: "गाडी दहा मिनिटे उशिरा आहे."
+        reading: "gāḍi dahā miniṭe uśirā āhe."
+        ipa: "ɡaɖi d̪əɦa miniʈe uʃira aɦe"
+    questions:
+      - id: "mr-7412"
+        prompt: { en: "Which city does the train leave from?", bn: "ট্রেনটা কোন শহর থেকে ছাড়ে?" }
+        options:
+          - { en: "Mumbai", bn: "মুম্বই" }
+          - { en: "Pune", bn: "পুনে" }
+          - { en: "Nagpur", bn: "নাগপুর" }
+        answer: 2
+      - id: "mr-7413"
+        prompt: { en: "What time does the train reach Mumbai?", bn: "ট্রেনটা কটায় মুম্বই পৌঁছয়?" }
+        options:
+          - { en: "At six in the morning", bn: "সকাল ছটায়" }
+          - { en: "At twelve noon", bn: "দুপুর বারোটায়" }
+          - { en: "At six in the evening", bn: "সন্ধে ছটায়" }
+        answer: 2
+      - id: "mr-7414"
+        prompt: { en: "The train is on time.", bn: "ট্রেনটা সময়ে চলছে।" }
+        answer: false

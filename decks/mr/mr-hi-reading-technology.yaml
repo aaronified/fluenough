@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-hi-reading-technology"
+name: "पढ़ना: ऐप में निर्देश"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक फ़ोन ऐप के अंदर के छोटे निर्देश: क्या खोलें, क्या लिखें, क्या गुप्त रखें और क्या दबाएँ। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-app-instructions"
+    title: "ऐप में निर्देश"
+    sentences:
+      - text: "मेनू उघडा आणि नवीन बटण दाबा."
+        reading: "menu ughḍā āṇi navin baṭaṇ dābā."
+        ipa: "menu uɡʱɖa aɳi nəʋin bəʈəɳ d̪aba"
+      - text: "तुमचे नाव आणि ईमेल लिहा."
+        reading: "tumce nāv āṇi imel lihā."
+        ipa: "t̪umtʃe naʋ aɳi imel liɦa"
+      - text: "पासवर्ड गुप्त ठेवा."
+        reading: "pāsvarḍ gupt ṭhevā."
+        ipa: "pasʋərɖ ɡupt̪ ʈʰeʋa"
+      - text: "मदत हवी असल्यास या बटणावर दाबा."
+        reading: "madat havi asalyās yā baṭṇāvar dābā."
+        ipa: "məd̪ət̪ ɦəʋi əsəljas ja bəʈɳaʋər d̪aba"
+    questions:
+      - id: "mr-7321"
+        prompt: { en: "What should you do first?", hi: "सबसे पहले क्या करना चाहिए?" }
+        options:
+          - { en: "Open the menu and press the new button", hi: "मेन्यू खोलकर नया बटन दबाना" }
+          - { en: "Write the password on paper", hi: "पासवर्ड काग़ज़ पर लिखना" }
+          - { en: "Call a friend", hi: "किसी दोस्त को फ़ोन करना" }
+        answer: 1
+      - id: "mr-7322"
+        prompt: { en: "What should you write?", hi: "क्या लिखना है?" }
+        options:
+          - { en: "Your name and email", hi: "अपना नाम और ईमेल" }
+          - { en: "The price of a shop item", hi: "दुकान की किसी चीज़ का दाम" }
+          - { en: "A photo of a friend", hi: "किसी दोस्त का फ़ोटो" }
+        answer: 1
+      - id: "mr-7323"
+        prompt: { en: "What should you press to get help?", hi: "मदद के लिए क्या दबाना चाहिए?" }
+        options:
+          - { en: "This button", hi: "यह बटन" }
+          - { en: "The close button", hi: "बंद करने वाला बटन" }
+          - { en: "The bank button", hi: "बैंक वाला बटन" }
+        answer: 1

@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-grammar-subjunctive"
+name: "পড়া: বন্ধুর জন্য চিরকুট"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বন্ধুকে লেখা চিরকুট, তাতে কী করা ভালো আর লেখক কী আশা করেন তা বলা আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-friendly-advice"
+    title: "বন্ধুর জন্য চিরকুট"
+    sentences:
+      - text: "तू जरा विश्रांती घे."
+        reading: "tu jarā viśrānti ghe."
+        ipa: "t̪u dzəra ʋiʃrant̪i ɡʱe"
+      - text: "तुला डॉक्टरांना भेटायला हवं."
+        reading: "tulā ḍôkṭarānnā bheṭāylā havam̐."
+        ipa: "t̪ula ɖɔkʈəranna bʱeʈajla ɦəʋə̃"
+      - text: "मला आशा आहे की तू लवकर बरा होशील."
+        reading: "malā āśā āhe ki tu lavkar barā hośil."
+        ipa: "məla aʃa aɦe ki t̪u ləʋkər bəra ɦoʃil"
+      - text: "रात्री फोन बंद कर."
+        reading: "rātri phon band kar."
+        ipa: "rat̪ri pʰon bənd̪ kər"
+      - text: "काळजी घे."
+        reading: "kāḷji ghe."
+        ipa: "kaɭdʒi ɡʱe"
+    questions:
+      - id: "mr-7318"
+        prompt: { en: "What does the note say the friend should do with the doctor?", bn: "ডাক্তারের ব্যাপারে চিরকুটে বন্ধুকে কী করতে বলা হয়েছে?" }
+        options:
+          - { en: "Meet the doctor", bn: "ডাক্তার দেখাতে" }
+          - { en: "Call a teacher", bn: "শিক্ষককে ফোন করতে" }
+          - { en: "Buy a book", bn: "বই কিনতে" }
+        answer: 1
+      - id: "mr-7319"
+        prompt: { en: "What does the writer hope?", bn: "লেখক কী আশা করছেন?" }
+        options:
+          - { en: "That the friend will get well soon", bn: "বন্ধু তাড়াতাড়ি সেরে উঠবে" }
+          - { en: "That the friend will travel", bn: "বন্ধু বেড়াতে যাবে" }
+          - { en: "That the friend will win a prize", bn: "বন্ধু পুরস্কার জিতবে" }
+        answer: 1
+      - id: "mr-7320"
+        prompt: { en: "When should the friend turn off the phone?", bn: "বন্ধুকে কখন ফোন বন্ধ রাখতে বলা হয়েছে?" }
+        options:
+          - { en: "At night", bn: "রাতে" }
+          - { en: "In the morning", bn: "সকালে" }
+          - { en: "At school", bn: "স্কুলে" }
+        answer: 1

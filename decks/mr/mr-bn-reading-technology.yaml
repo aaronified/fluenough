@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-bn-reading-technology"
+name: "পড়া: অ্যাপের নির্দেশ"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ফোনের একটা অ্যাপের ভিতরের ছোট ছোট নির্দেশ: কী খুলবেন, কী লিখবেন, কী গোপন রাখবেন আর কী টিপবেন। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-app-instructions"
+    title: "অ্যাপের নির্দেশ"
+    sentences:
+      - text: "मेनू उघडा आणि नवीन बटण दाबा."
+        reading: "menu ughḍā āṇi navin baṭaṇ dābā."
+        ipa: "menu uɡʱɖa aɳi nəʋin bəʈəɳ d̪aba"
+      - text: "तुमचे नाव आणि ईमेल लिहा."
+        reading: "tumce nāv āṇi imel lihā."
+        ipa: "t̪umtʃe naʋ aɳi imel liɦa"
+      - text: "पासवर्ड गुप्त ठेवा."
+        reading: "pāsvarḍ gupt ṭhevā."
+        ipa: "pasʋərɖ ɡupt̪ ʈʰeʋa"
+      - text: "मदत हवी असल्यास या बटणावर दाबा."
+        reading: "madat havi asalyās yā baṭṇāvar dābā."
+        ipa: "məd̪ət̪ ɦəʋi əsəljas ja bəʈɳaʋər d̪aba"
+    questions:
+      - id: "mr-7321"
+        prompt: { en: "What should you do first?", bn: "প্রথমে কী করতে হবে?" }
+        options:
+          - { en: "Open the menu and press the new button", bn: "মেনু খুলে নতুন বোতামটা টিপতে হবে" }
+          - { en: "Write the password on paper", bn: "কাগজে পাসওয়ার্ড লিখতে হবে" }
+          - { en: "Call a friend", bn: "বন্ধুকে ফোন করতে হবে" }
+        answer: 1
+      - id: "mr-7322"
+        prompt: { en: "What should you write?", bn: "কী লিখতে হবে?" }
+        options:
+          - { en: "Your name and email", bn: "নিজের নাম আর ইমেল" }
+          - { en: "The price of a shop item", bn: "দোকানের কোনও জিনিসের দাম" }
+          - { en: "A photo of a friend", bn: "বন্ধুর ছবি" }
+        answer: 1
+      - id: "mr-7323"
+        prompt: { en: "What should you press to get help?", bn: "সাহায্য পেতে কোনটা টিপতে হবে?" }
+        options:
+          - { en: "This button", bn: "এই বোতাম" }
+          - { en: "The close button", bn: "বন্ধ করার বোতাম" }
+          - { en: "The bank button", bn: "ব্যাংকের বোতাম" }
+        answer: 1

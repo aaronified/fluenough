@@ -1,0 +1,44 @@
+schema: 1
+id: "mr-bn-reading-relationships"
+name: "পড়া: ধন্যবাদের চিরকুট"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পড়শিকে লেখা ধন্যবাদের চিরকুট, সঙ্গে নিমন্ত্রণ। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-thank-you-note"
+    title: "ধন্যবাদের চিরকুট"
+    sentences:
+      - text: "तुम्ही माझ्यासाठी गोड पदार्थ आणलात, त्याबद्दल धन्यवाद."
+        reading: "tumhi mājhyāsāṭhi goḍ padārth āṇlāt, tyābaddal dhanyavād."
+        ipa: "t̪umɦi madʒʱjasaʈʰi ɡoɖ pəd̪art̪ʰ aɳlat̪ t̪jabəd̪d̪əl d̪ʱənjəʋad̪"
+      - text: "तुमचे घर खूप सुंदर आहे."
+        reading: "tumce ghar khup sundar āhe."
+        ipa: "t̪umtʃe ɡʱər kʰup sund̪ər aɦe"
+      - text: "काल तुम्ही माझ्या मुलीला शाळेत सोडलेत."
+        reading: "kāl tumhi mājhyā mulilā śāḷet soḍlet."
+        ipa: "kal t̪umɦi madʒʱja mulila ʃaɭet̪ soɖlet̪"
+      - text: "पुढच्या रविवारी आमच्या घरी जेवायला या."
+        reading: "puḍhacyā ravivāri āmacyā ghari jevāylā yā."
+        ipa: "puɖʱətʃja rəʋiʋari amətʃja ɡʱəri dʒeʋajla ja"
+    questions:
+      - id: "mr-7427"
+        prompt: { en: "What did the neighbour bring?", bn: "পড়শি কী নিয়ে এসেছিলেন?" }
+        options:
+          - { en: "Sweet food", bn: "মিষ্টি খাবার" }
+          - { en: "Books", bn: "বই" }
+          - { en: "Flowers", bn: "ফুল" }
+        answer: 1
+      - id: "mr-7428"
+        prompt: { en: "Where does the writer invite the neighbour?", bn: "লেখক পড়শিকে কোথায় নিমন্ত্রণ করেছেন?" }
+        options:
+          - { en: "To the market", bn: "বাজারে" }
+          - { en: "To the writer's home", bn: "লেখকের বাড়িতে" }
+          - { en: "To the school", bn: "স্কুলে" }
+        answer: 2
+      - id: "mr-7429"
+        prompt: { en: "The neighbour took the writer's daughter to school.", bn: "পড়শি লেখকের মেয়েকে স্কুলে পৌঁছে দিয়েছিলেন।" }
+        answer: true

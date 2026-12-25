@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-chores"
+name: "पढ़ना: घर के काम"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दीवार पर लगी हफ़्ते भर के कामों की सूची। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-chore-list"
+    title: "हफ़्ते के काम"
+    sentences:
+      - text: "सोमवारी आई कपडे धुते."
+        reading: "somvāri āi kapḍe dhute."
+        ipa: "somʋari ai kəpɖe d̪ʱut̪e"
+      - text: "मंगळवारी मी भांडी घासतो."
+        reading: "maṅgaḷvāri mi bhāṇḍi ghāsto."
+        ipa: "məŋɡəɭʋari mi bʱaɳɖi ɡʱast̪o"
+      - text: "बुधवारी आपण खोली साफ करू."
+        reading: "budhvāri āpaṇ kholi sāph karu."
+        ipa: "bud̪ʱʋari apəɳ kʰoli sapʰ kəru"
+      - text: "शुक्रवारी कचरा बाहेर टाका."
+        reading: "śukravāri kacrā bāher ṭākā."
+        ipa: "ʃukrəʋari kətsra baɦer ʈaka"
+      - text: "रविवारी सगळे घरकाम करतात."
+        reading: "ravivāri sagḷe gharkām kartāt."
+        ipa: "rəʋiʋari səɡɭe ɡʱərkam kərt̪at̪"
+    questions:
+      - id: "mr-7012"
+        prompt: { en: "Who washes the clothes on Monday?", hi: "सोमवार को कपड़े कौन धोता है?" }
+        options:
+          - { en: "The mother", hi: "माँ" }
+          - { en: "The father", hi: "पिता" }
+          - { en: "The child", hi: "बच्चा" }
+        answer: 1
+      - id: "mr-7013"
+        prompt: { en: "What has to be done on Friday?", hi: "शुक्रवार को क्या करना है?" }
+        options:
+          - { en: "Take out the rubbish", hi: "कचरा बाहर डालना" }
+          - { en: "Wash the clothes", hi: "कपड़े धोना" }
+          - { en: "Clean the room", hi: "कमरा साफ़ करना" }
+        answer: 1
+      - id: "mr-7014"
+        prompt: { en: "When does everyone do the housework?", hi: "सब लोग घर का काम कब करते हैं?" }
+        options:
+          - { en: "On Sunday", hi: "रविवार को" }
+          - { en: "On Monday", hi: "सोमवार को" }
+          - { en: "On Wednesday", hi: "बुधवार को" }
+        answer: 1

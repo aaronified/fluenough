@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-environment"
+name: "পড়া: পরিবেশ"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পাড়ার সাফাই অভিযানের নোটিস। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-clean-up-notice"
+    title: "সাফাই অভিযানের নোটিস"
+    sentences:
+      - text: "शनिवारी सकाळी नऊ वाजता स्वच्छता मोहीम आहे."
+        reading: "śanivāri sakāḷi nau vājtā svacchatā mohim āhe."
+        ipa: "ʃəniʋari səkaɭi nəu ʋadzt̪a sʋətstʃʰət̪a moɦim aɦe"
+      - text: "सगळ्यांनी उद्यानात यावे."
+        reading: "sagaḷyānni udyānāt yāve."
+        ipa: "səɡəɭjanni ud̪janat̪ jaʋe"
+      - text: "कचरा पिशवीत भरा."
+        reading: "kacrā piśvit bharā."
+        ipa: "kətsra piʃʋit̪ bʱəra"
+      - text: "प्लास्टिक कचरा वेगळा ठेवा."
+        reading: "plāsṭik kacrā vegḷā ṭhevā."
+        ipa: "plasʈik kətsra ʋeɡɭa ʈʰeʋa"
+      - text: "पर्यावरण स्वच्छ ठेवणं आपलं काम आहे."
+        reading: "paryāvraṇ svacch ṭhevṇam̐ āplam̐ kām āhe."
+        ipa: "pərjaʋrəɳ sʋətstʃʰ ʈʰeʋɳə̃ aplə̃ kam aɦe"
+    questions:
+      - id: "mr-7024"
+        prompt: { en: "When is the clean-up?", bn: "সাফাই অভিযান কখন?" }
+        options:
+          - { en: "Saturday morning at nine", bn: "শনিবার সকাল নটায়" }
+          - { en: "Sunday evening at six", bn: "রবিবার সন্ধে ছটায়" }
+          - { en: "Friday afternoon at three", bn: "শুক্রবার দুপুর তিনটেয়" }
+        answer: 1
+      - id: "mr-7025"
+        prompt: { en: "Where should the rubbish be put?", bn: "আবর্জনা কোথায় রাখতে হবে?" }
+        options:
+          - { en: "In a bag", bn: "ব্যাগে" }
+          - { en: "In the river", bn: "নদীতে" }
+          - { en: "On the road", bn: "রাস্তায়" }
+        answer: 1
+      - id: "mr-7026"
+        prompt: { en: "What does the notice say about plastic?", bn: "প্লাস্টিক নিয়ে নোটিসে কী বলা হয়েছে?" }
+        options:
+          - { en: "Keep it separate from other rubbish", bn: "অন্য আবর্জনা থেকে আলাদা রাখুন" }
+          - { en: "Burn it at home", bn: "বাড়িতে পুড়িয়ে ফেলুন" }
+          - { en: "Sell it at the market", bn: "বাজারে বিক্রি করুন" }
+        answer: 1

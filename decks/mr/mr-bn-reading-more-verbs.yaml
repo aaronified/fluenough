@@ -1,0 +1,50 @@
+schema: 1
+id: "mr-bn-reading-more-verbs"
+name: "পড়া: চা বানানো"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ধাপে ধাপে চা বানানোর নিয়ম লেখা ছোট কার্ড। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-how-to-make-tea"
+    title: "চা বানানো"
+    sentences:
+      - text: "पातेलीत पाणी ओता."
+        reading: "pātelit pāṇi otā."
+        ipa: "pat̪elit̪ paɳi ot̪a"
+      - text: "पाणी गॅसवर ठेवा."
+        reading: "pāṇi gêsvar ṭhevā."
+        ipa: "paɳi ɡæsʋər ʈʰeʋa"
+      - text: "पाणी उकळल्यावर त्यात चहा टाका."
+        reading: "pāṇi ukḷalyāvar tyāt cahā ṭākā."
+        ipa: "paɳi ukɭəljaʋər t̪jat̪ tsəɦa ʈaka"
+      - text: "नंतर त्यात दूध आणि साखर घाला."
+        reading: "nantar tyāt dudh āṇi sākhar ghālā."
+        ipa: "nənt̪ər t̪jat̪ d̪ud̪ʱ aɳi sakʰər ɡʱala"
+      - text: "पाच मिनिटे चहा उकळू द्या."
+        reading: "pāc miniṭe cahā ukḷu dyā."
+        ipa: "pats miniʈe tsəɦa ukɭu d̪ja"
+      - text: "मग कपात चहा ओता."
+        reading: "mag kapāt cahā otā."
+        ipa: "məɡ kəpat̪ tsəɦa ot̪a"
+    questions:
+      - id: "mr-7400"
+        prompt: { en: "Where is the water poured first?", bn: "জল প্রথমে কোথায় ঢালতে হবে?" }
+        options:
+          - { en: "In the pot", bn: "সসপ্যানে" }
+          - { en: "In a cup", bn: "কাপে" }
+          - { en: "On the table", bn: "টেবিলে" }
+        answer: 1
+      - id: "mr-7401"
+        prompt: { en: "When is the tea put in?", bn: "চা পাতা কখন দিতে হবে?" }
+        options:
+          - { en: "Before the water boils", bn: "জল ফোটার আগে" }
+          - { en: "After the water boils", bn: "জল ফোটার পরে" }
+          - { en: "After the tea is in the cup", bn: "চা কাপে ঢালার পরে" }
+        answer: 2
+      - id: "mr-7402"
+        prompt: { en: "The tea boils for ten minutes.", bn: "চা দশ মিনিট ধরে ফোটে।" }
+        answer: false

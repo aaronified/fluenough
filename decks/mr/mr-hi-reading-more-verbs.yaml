@@ -1,0 +1,50 @@
+schema: 1
+id: "mr-hi-reading-more-verbs"
+name: "पढ़ना: चाय बनाना"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "चाय बनाने का तरीका क़दम-दर-क़दम बताने वाला एक छोटा कार्ड। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-how-to-make-tea"
+    title: "चाय बनाना"
+    sentences:
+      - text: "पातेलीत पाणी ओता."
+        reading: "pātelit pāṇi otā."
+        ipa: "pat̪elit̪ paɳi ot̪a"
+      - text: "पाणी गॅसवर ठेवा."
+        reading: "pāṇi gêsvar ṭhevā."
+        ipa: "paɳi ɡæsʋər ʈʰeʋa"
+      - text: "पाणी उकळल्यावर त्यात चहा टाका."
+        reading: "pāṇi ukḷalyāvar tyāt cahā ṭākā."
+        ipa: "paɳi ukɭəljaʋər t̪jat̪ tsəɦa ʈaka"
+      - text: "नंतर त्यात दूध आणि साखर घाला."
+        reading: "nantar tyāt dudh āṇi sākhar ghālā."
+        ipa: "nənt̪ər t̪jat̪ d̪ud̪ʱ aɳi sakʰər ɡʱala"
+      - text: "पाच मिनिटे चहा उकळू द्या."
+        reading: "pāc miniṭe cahā ukḷu dyā."
+        ipa: "pats miniʈe tsəɦa ukɭu d̪ja"
+      - text: "मग कपात चहा ओता."
+        reading: "mag kapāt cahā otā."
+        ipa: "məɡ kəpat̪ tsəɦa ot̪a"
+    questions:
+      - id: "mr-7400"
+        prompt: { en: "Where is the water poured first?", hi: "सबसे पहले पानी कहाँ डालते हैं?" }
+        options:
+          - { en: "In the pot", hi: "पतीले में" }
+          - { en: "In a cup", hi: "कप में" }
+          - { en: "On the table", hi: "मेज़ पर" }
+        answer: 1
+      - id: "mr-7401"
+        prompt: { en: "When is the tea put in?", hi: "चायपत्ती कब डाली जाती है?" }
+        options:
+          - { en: "Before the water boils", hi: "पानी उबलने से पहले" }
+          - { en: "After the water boils", hi: "पानी उबलने के बाद" }
+          - { en: "After the tea is in the cup", hi: "चाय कप में डालने के बाद" }
+        answer: 2
+      - id: "mr-7402"
+        prompt: { en: "The tea boils for ten minutes.", hi: "चाय दस मिनट तक उबलती है।" }
+        answer: false

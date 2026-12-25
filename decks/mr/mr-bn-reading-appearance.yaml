@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-appearance"
+name: "পড়া: হারানো ব্যাগ"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "হারানো-প্রাপ্তির নোটিস, কারও হারিয়ে যাওয়া ব্যাগের বর্ণনা। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-lost-and-found-notice"
+    title: "হারানো-প্রাপ্তির নোটিস"
+    sentences:
+      - text: "हरवलेली वस्तू: एक पिशवी."
+        reading: "harvleli vastu: ek piśvi."
+        ipa: "ɦərʋleli ʋəst̪u ek piʃʋi"
+      - text: "ही पिशवी काळी आहे."
+        reading: "hi piśvi kāḷi āhe."
+        ipa: "ɦi piʃʋi kaɭi aɦe"
+      - text: "ती पिशवी मोठी आहे."
+        reading: "ti piśvi moṭhi āhe."
+        ipa: "t̪i piʃʋi moʈʰi aɦe"
+      - text: "पिशवीत एक वही आहे."
+        reading: "piśvit ek vahi āhe."
+        ipa: "piʃʋit̪ ek ʋəɦi aɦe"
+      - text: "पिशवीसाठी ऑफिसमध्ये या."
+        reading: "piśvisāṭhi ôphismadhye yā."
+        ipa: "piʃʋisaʈʰi ɔpʰisməd̪ʱje ja"
+    questions:
+      - id: "mr-7109"
+        prompt: { en: "What has been lost?", bn: "কী হারিয়েছে?" }
+        options:
+          - { en: "A bag", bn: "একটা ব্যাগ" }
+          - { en: "A book", bn: "একটা বই" }
+          - { en: "A phone", bn: "একটা ফোন" }
+        answer: 1
+      - id: "mr-7110"
+        prompt: { en: "What colour is the bag?", bn: "ব্যাগটার রং কী?" }
+        options:
+          - { en: "Black", bn: "কালো" }
+          - { en: "White", bn: "সাদা" }
+          - { en: "Red", bn: "লাল" }
+        answer: 1
+      - id: "mr-7111"
+        prompt: { en: "There is a notebook inside the bag.", bn: "ব্যাগের ভিতরে একটা খাতা আছে।" }
+        answer: true

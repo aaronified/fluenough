@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-clothes"
+name: "পড়া: দোকানের বোর্ড"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "কাপড়ের দোকানের বোর্ড, তাতে অফার আর বন্ধের দিন লেখা আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-shop-offer-sign"
+    title: "দোকানের বোর্ড"
+    sentences:
+      - text: "या दुकानात सर्व कपडे स्वस्त आहेत."
+        reading: "yā dukānāt sarva kapḍe svast āhet."
+        ipa: "ja d̪ukanat̪ sərʋə kəpɖe sʋəst̪ aɦet̪"
+      - text: "नवीन साड्या आल्या आहेत."
+        reading: "navin sāḍyā ālyā āhet."
+        ipa: "nəʋin saɖja alja aɦet̪"
+      - text: "त्यांच्यावर पंचवीस टक्के सूट आहे."
+        reading: "tyāñcyāvar pañcavis ṭakke suṭ āhe."
+        ipa: "t̪jaɲtʃjaʋər pəɲtsəʋis ʈəkke suʈ aɦe"
+      - text: "दुकान रविवारी बंद असते."
+        reading: "dukān ravivāri band aste."
+        ipa: "d̪ukan rəʋiʋari bənd̪ əst̪e"
+      - text: "खरेदी केल्यावर पावती घ्या."
+        reading: "kharedi kelyāvar pāvti ghyā."
+        ipa: "kʰəred̪i keljaʋər paʋt̪i ɡʱja"
+    questions:
+      - id: "mr-7403"
+        prompt: { en: "How much is the discount on the new saris?", bn: "নতুন শাড়িতে কত ছাড়?" }
+        options:
+          - { en: "Five per cent", bn: "পাঁচ শতাংশ" }
+          - { en: "Twenty-five per cent", bn: "পঁচিশ শতাংশ" }
+          - { en: "No discount", bn: "কোনও ছাড় নেই" }
+        answer: 2
+      - id: "mr-7404"
+        prompt: { en: "When is the shop closed?", bn: "দোকান কবে বন্ধ থাকে?" }
+        options:
+          - { en: "On Sunday", bn: "রবিবার" }
+          - { en: "On Monday", bn: "সোমবার" }
+          - { en: "Never", bn: "কখনও না" }
+        answer: 1
+      - id: "mr-7405"
+        prompt: { en: "The shop is open every day.", bn: "দোকানটা রোজ খোলা থাকে।" }
+        answer: false

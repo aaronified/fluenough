@@ -1,0 +1,178 @@
+schema: 1
+id: "mr-bn-reading-sunitacha-ravivar"
+name: "পড়া: সুনীতার রবিবার"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck and released under CC BY-SA 4.0"
+description: "सुनीताचा रविवार (sunitācā ravivār), সুনীতার রবিবার: তিনটে দৃশ্যের ছোট গল্প, রোজকার মারাঠিতে এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। সুনীতা ঠাকুমার জন্য বাজারে যায়, পেঁয়াজ নিয়ে দরদাম করে, আর বাড়ি ফেরার পথে বড়া পাও কেনে। বিষয়ভিত্তিক ডেকগুলোতে যে শব্দগুলো শেখানো হয় না, সেগুলো শব্দতালিকায় দেওয়া আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "mr-ravivar-01"
+    title: "রবিবারের সকাল"
+    theme: "daily-life"
+    sentences:
+      - text: "आज रविवार आहे."
+        reading: "āj ravivār āhe."
+        ipa: "adz rəʋiʋar aɦe"
+      - text: "सुनीता सात वाजता उठते."
+        reading: "sunitā sāt vājtā uṭhte."
+        ipa: "sunit̪a sat̪ ʋadzt̪a uʈʰt̪e"
+      - text: "ती चहा करते आणि आजीला देते."
+        reading: "ti cahā karte āṇi ājilā dete."
+        ipa: "t̪i tsəɦa kərt̪e aɳi adʒila d̪et̪e"
+      - text: "आजी म्हणते, “आज बाजारात जा. घरात भाजी नाही.”"
+        reading: "āji mhaṇte, 'āj bājārāt jā. gharāt bhāji nāhi.'"
+        ipa: "adʒi mɦəɳt̪e adz badzarat̪ dza ɡʱərat̪ bʱadʒi naɦi"
+      - text: "सुनीता पिशवी घेते आणि बाहेर जाते."
+        reading: "sunitā piśvi ghete āṇi bāher jāte."
+        ipa: "sunit̪a piʃʋi ɡʱet̪e aɳi baɦer dzat̪e"
+    glossary:
+      - word: "सुनीता"
+        modern: "सुनीता"
+        reading: "sunitā"
+        ipa: "sunit̪a"
+        meaning: { en: "Sunita, a woman's name", bn: "সুনীতা, একটি মেয়ের নাম" }
+      - word: "बाहेर"
+        modern: "बाहेर"
+        reading: "bāher"
+        ipa: "baɦer"
+        meaning: { en: "out; outside", bn: "বাইরে" }
+    questions:
+      - id: "mr-0656"
+        prompt: { en: "What day is it?", bn: "আজ কী বার?" }
+        options:
+          - { en: "Monday", bn: "সোমবার" }
+          - { en: "Sunday", bn: "রবিবার" }
+          - { en: "Saturday", bn: "শনিবার" }
+        answer: 2
+      - id: "mr-0657"
+        prompt: { en: "Sunita makes tea for her grandmother.", bn: "সুনীতা ঠাকুমার জন্য চা বানায়।" }
+        answer: true
+      - id: "mr-0658"
+        prompt: { en: "Why does Sunita go to the market?", bn: "সুনীতা বাজারে যায় কেন?" }
+        options:
+          - { en: "There are no vegetables at home.", bn: "বাড়িতে কোনও সবজি নেই।" }
+          - { en: "Her grandmother is ill.", bn: "তার ঠাকুমার শরীর খারাপ।" }
+          - { en: "She wants to see a film.", bn: "সে সিনেমা দেখতে চায়।" }
+        answer: 1
+  - id: "mr-ravivar-02"
+    title: "বাজারে"
+    theme: "market"
+    sentences:
+      - text: "बाजारात खूप गर्दी आहे."
+        reading: "bājārāt khup gardi āhe."
+        ipa: "badzarat̪ kʰup ɡərd̪i aɦe"
+      - text: "सुनीता भाजीवाल्या काकांना विचारते, “कांदे किती रुपये किलो?”"
+        reading: "sunitā bhājivālyā kākānnā vicārte, 'kānde kiti rupaye kilo?'"
+        ipa: "sunit̪a bʱadʒiʋalja kakanna ʋitsart̪e kand̪e kit̪i rupəje kilo"
+      - text: "काका म्हणतात, “चाळीस रुपये.”"
+        reading: "kākā mhaṇtāt, 'cāḷis rupaye.'"
+        ipa: "kaka mɦəɳt̪at̪ tsaɭis rupəje"
+      - text: "“खूप महाग आहे! थोडे कमी करा.”"
+        reading: "'khup mahāg āhe! thoḍe kami karā.'"
+        ipa: "kʰup məɦaɡ aɦe t̪ʰoɖe kəmi kəra"
+      - text: "काका हसतात आणि पस्तीस रुपये घेतात."
+        reading: "kākā hastāt āṇi pastis rupaye ghetāt."
+        ipa: "kaka ɦəst̪at̪ aɳi pəst̪is rupəje ɡʱet̪at̪"
+      - text: "सुनीता दोन किलो कांदे आणि एक किलो बटाटे घेते."
+        reading: "sunitā don kilo kānde āṇi ek kilo baṭāṭe ghete."
+        ipa: "sunit̪a d̪on kilo kand̪e aɳi ek kilo bəʈaʈe ɡʱet̪e"
+    glossary:
+      - word: "गर्दी"
+        modern: "गर्दी"
+        reading: "gardi"
+        ipa: "ɡərd̪i"
+        meaning: { en: "a crowd; crowded", bn: "ভিড়" }
+      - word: "भाजीवाल्या काकांना"
+        modern: "भाजीवाले काका"
+        reading: "bhājivāle kākā"
+        ipa: "bʱadʒiʋale kaka"
+        meaning: { en: "(to) the vegetable seller", bn: "সবজিওয়ালাকে" }
+        note: { en: "भाजी (bhāji), vegetables, with -वाला (-vālā), the one who sells them. An older man is काका (kākā), and spoken of politely in the plural, so -ला (-lā) becomes -ना (-nā): काकांना (kākānnā), to him.", bn: "भाजी (bhāji), মানে সবজি, তার সঙ্গে -वाला (-vālā), যিনি সেটা বেচেন। বয়স্ক পুরুষকে काका (kākā) বলা হয়, আর সম্মান করে বহুবচনে বলা হয় বলে -ला (-lā) হয়ে যায় -ना (-nā): काकांना (kākānnā), মানে তাঁকে।" }
+      - word: "विचारते"
+        modern: "विचारते"
+        reading: "vicārte"
+        ipa: "ʋitsart̪e"
+        meaning: { en: "asks", bn: "জিজ্ঞেস করে" }
+        note: { en: "from विचारणे (vicārṇe), to ask", bn: "विचारणे (vicārṇe) থেকে, মানে জিজ্ঞেস করা" }
+      - word: "हसतात"
+        modern: "हसतात"
+        reading: "hastāt"
+        ipa: "ɦəst̪at̪"
+        meaning: { en: "laughs (said of him in the polite plural)", bn: "হাসেন (সম্মানের বহুবচনে, তাঁর সম্পর্কে বলা)" }
+        note: { en: "from हसणे (hasṇe), to laugh", bn: "हसणे (hasṇe) থেকে, মানে হাসা" }
+    questions:
+      - id: "mr-0659"
+        prompt: { en: "What does the seller first ask for a kilo of onions?", bn: "সবজিওয়ালা প্রথমে এক কিলো পেঁয়াজের কত দাম চান?" }
+        options:
+          - { en: "35 rupees", bn: "35 টাকা" }
+          - { en: "40 rupees", bn: "40 টাকা" }
+          - { en: "50 rupees", bn: "50 টাকা" }
+        answer: 2
+      - id: "mr-0660"
+        prompt: { en: "Sunita bargains with the seller.", bn: "সুনীতা সবজিওয়ালার সঙ্গে দরদাম করে।" }
+        answer: true
+      - id: "mr-0661"
+        prompt: { en: "What does Sunita buy?", bn: "সুনীতা কী কেনে?" }
+        options:
+          - { en: "Onions and potatoes", bn: "পেঁয়াজ আর আলু" }
+          - { en: "Onions and mangoes", bn: "পেঁয়াজ আর আম" }
+          - { en: "Fish", bn: "মাছ" }
+        answer: 1
+  - id: "mr-ravivar-03"
+    title: "বড়া পাও"
+    theme: "eating-out"
+    sentences:
+      - text: "घरी जाताना सुनीताला भूक लागते."
+        reading: "ghari jātānā sunitālā bhuk lāgte."
+        ipa: "ɡʱəri dzat̪ana sunit̪ala bʱuk laɡt̪e"
+      - text: "रस्त्यावर एक वडापावची गाडी आहे."
+        reading: "rastyāvar ek vaḍāpāvci gāḍi āhe."
+        ipa: "rəst̪jaʋər ek ʋəɖapaʋtʃi ɡaɖi aɦe"
+      - text: "ती दोन वडापाव घेते."
+        reading: "ti don vaḍāpāv ghete."
+        ipa: "t̪i d̪on ʋəɖapaʋ ɡʱet̪e"
+      - text: "एक वडापाव ती खाते आणि एक आजीसाठी घेऊन जाते."
+        reading: "ek vaḍāpāv ti khāte āṇi ek ājisāṭhi gheun jāte."
+        ipa: "ek ʋəɖapaʋ t̪i kʰat̪e aɳi ek adʒisaʈʰi ɡʱeun dzat̪e"
+      - text: "आजी म्हणते, “वा! खूप छान!”"
+        reading: "āji mhaṇte, 'vā! khup chān!'"
+        ipa: "adʒi mɦəɳt̪e ʋa kʰup tʃʰan"
+    glossary:
+      - word: "जाताना"
+        modern: "जाताना"
+        reading: "jātānā"
+        ipa: "dzat̪ana"
+        meaning: { en: "while going; on the way", bn: "যেতে যেতে; যাওয়ার পথে" }
+        note: { en: "the stem with -ताना (-tānā) is 'while doing'", bn: "ক্রিয়ার মূলের সঙ্গে -ताना (-tānā) বসলে মানে হয় 'করতে করতে'" }
+      - word: "सुनीताला"
+        modern: "सुनीताला"
+        reading: "sunitālā"
+        ipa: "sunit̪ala"
+        meaning: { en: "to Sunita", bn: "সুনীতার" }
+        note: { en: "hunger 'strikes' the one who feels it, who takes -ला (-lā): मला भूक लागते (malā bhuk lāgte), I get hungry", bn: "খিদে যার 'লাগে', অর্থাৎ যে খিদে টের পায়, তার সঙ্গে -ला (-lā) বসে: मला भूक लागते (malā bhuk lāgte), আমার খিদে পায়" }
+      - word: "वा"
+        modern: "वा"
+        reading: "vā"
+        ipa: "ʋa"
+        meaning: { en: "wow; how lovely", bn: "বাঃ; কী ভালো" }
+    questions:
+      - id: "mr-0662"
+        prompt: { en: "Why does Sunita stop on the way home?", bn: "বাড়ি ফেরার পথে সুনীতা থামে কেন?" }
+        options:
+          - { en: "She is hungry.", bn: "তার খিদে পেয়েছে।" }
+          - { en: "It is raining.", bn: "বৃষ্টি পড়ছে।" }
+          - { en: "She meets a friend.", bn: "এক বন্ধুর সঙ্গে দেখা হয়।" }
+        answer: 1
+      - id: "mr-0663"
+        prompt: { en: "How many vada pavs does she buy?", bn: "সে কটা বড়া পাও কেনে?" }
+        options:
+          - { en: "One", bn: "একটা" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Three", bn: "তিনটে" }
+        answer: 2
+      - id: "mr-0664"
+        prompt: { en: "Grandmother doesn't like the vada pav.", bn: "ঠাকুমার বড়া পাও ভালো লাগে না।" }
+        answer: false

@@ -1,0 +1,44 @@
+schema: 1
+id: "mr-hi-reading-news"
+name: "पढ़ना: ख़बरों की सुर्खियाँ"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "अख़बार की सुर्खियों की सूची, हर एक अलग घटना के बारे में। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-headline-list"
+    title: "सुर्खियों की सूची"
+    sentences:
+      - text: "पहिला मथळा: नवीन रस्ता सुरू झाला."
+        reading: "pahilā mathḷā: navin rastā suru jhālā."
+        ipa: "pəɦila mət̪ʰɭa nəʋin rəst̪a suru dzʱala"
+      - text: "दुसरा मथळा: शहरात पाऊस पडला."
+        reading: "dusrā mathḷā: śahrāt pāus paḍlā."
+        ipa: "d̪usra mət̪ʰɭa ʃəɦrat̪ paus pəɖla"
+      - text: "तिसरा मथळा: शाळेची नवी इमारत तयार आहे."
+        reading: "tisrā mathḷā: śāḷeci navi imārat tayār āhe."
+        ipa: "t̪isra mət̪ʰɭa ʃaɭetʃi nəʋi imarət̪ t̪əjar aɦe"
+      - text: "चौथा मथळा: उद्या क्रिकेट सामना आहे."
+        reading: "cauthā mathḷā: udyā krikeṭ sāmnā āhe."
+        ipa: "tsəut̪ʰa mət̪ʰɭa ud̪ja krikeʈ samna aɦe"
+    questions:
+      - id: "mr-7115"
+        prompt: { en: "Which headline is about rain?", hi: "कौन-सी सुर्खी बारिश के बारे में है?" }
+        options:
+          - { en: "First", hi: "पहली" }
+          - { en: "Second", hi: "दूसरी" }
+          - { en: "Fourth", hi: "चौथी" }
+        answer: 2
+      - id: "mr-7116"
+        prompt: { en: "What started in the first headline?", hi: "पहली सुर्खी में क्या शुरू हुआ?" }
+        options:
+          - { en: "A school", hi: "एक स्कूल" }
+          - { en: "A road", hi: "एक सड़क" }
+          - { en: "A bridge", hi: "एक पुल" }
+        answer: 2
+      - id: "mr-7117"
+        prompt: { en: "The third headline is about a school building.", hi: "तीसरी सुर्खी स्कूल की इमारत के बारे में है।" }
+        answer: true

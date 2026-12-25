@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-bn-reading-describing"
+name: "পড়া: পাহাড় থেকে পোস্টকার্ড"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পাহাড় থেকে লেখা ছোট পোস্টকার্ড, সেখানকার আবহাওয়া আর খাবারের কথা। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-postcard-from-the-hills"
+    title: "পাহাড় থেকে পোস্টকার্ড"
+    sentences:
+      - text: "डोंगरात हवा छान आहे."
+        reading: "ḍoṅgarāt havā chān āhe."
+        ipa: "ɖoŋɡərat̪ ɦəʋa tʃʰan aɦe"
+      - text: "आज थोडा पाऊस पडतो."
+        reading: "āj thoḍā pāus paḍto."
+        ipa: "adz t̪ʰoɖa paus pəɖt̪o"
+      - text: "इथली भाकरी खूप छान आहे."
+        reading: "ithli bhākri khup chān āhe."
+        ipa: "it̪ʰli bʱakri kʰup tʃʰan aɦe"
+      - text: "मी उद्या घरी परत जाणार आहे."
+        reading: "mi udyā ghari parat jāṇār āhe."
+        ipa: "mi ud̪ja ɡʱəri pərət̪ dzaɳar aɦe"
+    questions:
+      - id: "mr-7300"
+        prompt: { en: "What is the weather like in the hills?", bn: "পাহাড়ে আবহাওয়া কেমন?" }
+        options:
+          - { en: "Nice", bn: "ভালো" }
+          - { en: "Very hot", bn: "খুব গরম" }
+          - { en: "Dark", bn: "অন্ধকার" }
+        answer: 1
+      - id: "mr-7301"
+        prompt: { en: "How is the local bread?", bn: "সেখানকার রুটি কেমন?" }
+        options:
+          - { en: "Very nice", bn: "খুব ভালো" }
+          - { en: "Not there", bn: "পাওয়া যায় না" }
+          - { en: "Too expensive", bn: "বড্ড দামি" }
+        answer: 1
+      - id: "mr-7302"
+        prompt: { en: "When will the writer go back home?", bn: "লেখক কবে বাড়ি ফিরবেন?" }
+        options:
+          - { en: "Tomorrow", bn: "আগামীকাল" }
+          - { en: "Yesterday", bn: "গতকাল" }
+          - { en: "Today", bn: "আজ" }
+        answer: 1

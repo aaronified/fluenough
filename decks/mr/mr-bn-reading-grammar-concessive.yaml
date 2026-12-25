@@ -1,0 +1,46 @@
+schema: 1
+id: "mr-bn-reading-grammar-concessive"
+name: "পড়া: তবুও"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "দুটো চাকরির মধ্যে কঠিন বাছাই নিয়ে ছোট লেখা, तरी (তবুও) দিয়ে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-a-hard-choice"
+    title: "কঠিন সিদ্ধান্ত"
+    sentences:
+      - text: "मला दोन नोकऱ्या मिळाल्या आहेत."
+        reading: "malā don nokaryā miḷālyā āhet."
+        ipa: "məla d̪on nokərja miɭalja aɦet̪"
+      - text: "पहिली नोकरी जास्त पगार देते."
+        reading: "pahili nokri jāst pagār dete."
+        ipa: "pəɦili nokri dzast̪ pəɡar d̪et̪e"
+      - text: "पण ती घरापासून खूप दूर आहे."
+        reading: "paṇ ti gharāpāsun khup dur āhe."
+        ipa: "pəɳ t̪i ɡʱərapasun kʰup d̪ur aɦe"
+      - text: "दुसरी नोकरी जवळ आहे, पण पगार कमी आहे."
+        reading: "dusri nokri javaḷ āhe, paṇ pagār kami āhe."
+        ipa: "d̪usri nokri dzəʋəɭ aɦe pəɳ pəɡar kəmi aɦe"
+      - text: "खूप विचार केला तरी मी अजून निर्णय घेतला नाही."
+        reading: "khup vicār kelā tari mi ajun nirṇay ghetlā nāhi."
+        ipa: "kʰup ʋitsar kela t̪əri mi ədzun nirɳəj ɡʱet̪la naɦi"
+    questions:
+      - id: "mr-7227"
+        prompt: { en: "How many jobs has the speaker got?", bn: "যিনি বলছেন, তিনি কটা চাকরি পেয়েছেন?" }
+        options:
+          - { en: "One", bn: "একটা" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Three", bn: "তিনটে" }
+        answer: 2
+      - id: "mr-7228"
+        prompt: { en: "Which job is near home?", bn: "কোন চাকরিটা বাড়ির কাছে?" }
+        options:
+          - { en: "The first job", bn: "প্রথম চাকরি" }
+          - { en: "The second job", bn: "দ্বিতীয় চাকরি" }
+        answer: 2
+      - id: "mr-7229"
+        prompt: { en: "The speaker has already decided.", bn: "যিনি বলছেন, তিনি সিদ্ধান্ত নিয়ে ফেলেছেন।" }
+        answer: false

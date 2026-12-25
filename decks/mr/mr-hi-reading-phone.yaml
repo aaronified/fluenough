@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-phone"
+name: "पढ़ना: फ़ोन के संदेश"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "मिलने की योजना बना रहे दो दोस्तों के कुछ छोटे संदेश। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-text-messages"
+    title: "फ़ोन के संदेश"
+    sentences:
+      - text: "हाय, तू कुठे आहेस?"
+        reading: "hāy, tu kuṭhe āhes?"
+        ipa: "ɦaj t̪u kuʈʰe aɦes"
+      - text: "मी बाजारात आहे. तू ये."
+        reading: "mi bājārāt āhe. tu ye."
+        ipa: "mi badzarat̪ aɦe t̪u je"
+      - text: "ठीक आहे, मी लगेच येतो."
+        reading: "ṭhik āhe, mi lagec yeto."
+        ipa: "ʈʰik aɦe mi ləɡets jet̪o"
+      - text: "आपण उद्या सिनेमाला जाऊया का?"
+        reading: "āpaṇ udyā sinemālā jāuyā kā?"
+        ipa: "apəɳ ud̪ja sinemala dzauja ka"
+      - text: "हो, चालेल!"
+        reading: "ho, cālel!"
+        ipa: "ɦo tsalel"
+    questions:
+      - id: "mr-7312"
+        prompt: { en: "Where is the sender of the second message?", hi: "दूसरा संदेश भेजने वाला कहाँ है?" }
+        options:
+          - { en: "At the market", hi: "बाज़ार में" }
+          - { en: "At home", hi: "घर पर" }
+          - { en: "At school", hi: "स्कूल में" }
+        answer: 1
+      - id: "mr-7313"
+        prompt: { en: "What do the friends plan for tomorrow?", hi: "दोस्त कल के लिए क्या सोच रहे हैं?" }
+        options:
+          - { en: "Going to the cinema", hi: "सिनेमा जाना" }
+          - { en: "Going to the market", hi: "बाज़ार जाना" }
+          - { en: "Going to school", hi: "स्कूल जाना" }
+        answer: 1
+      - id: "mr-7314"
+        prompt: { en: "How does the friend answer the plan?", hi: "दोस्त इस योजना पर क्या जवाब देता है?" }
+        options:
+          - { en: "Yes, that is fine", hi: "हाँ, ठीक है" }
+          - { en: "No, I am busy", hi: "नहीं, मुझे काम है" }
+          - { en: "Maybe later", hi: "शायद बाद में" }
+        answer: 1

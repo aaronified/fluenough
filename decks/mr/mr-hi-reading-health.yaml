@@ -1,0 +1,50 @@
+schema: 1
+id: "mr-hi-reading-health"
+name: "पढ़ना: क्लिनिक"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "क्लिनिक की सूचना, जिसमें खुलने का समय, कतार और मदद कहाँ मिलेगी, यह लिखा है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-clinic-notice"
+    title: "क्लिनिक की सूचना"
+    sentences:
+      - text: "दवाखाना सकाळी नऊ ते दुपारी एक उघडा असतो."
+        reading: "davākhānā sakāḷi nau te dupāri ek ughḍā asto."
+        ipa: "d̪əʋakʰana səkaɭi nəu t̪e d̪upari ek uɡʱɖa əst̪o"
+      - text: "रविवारी दवाखाना बंद असतो."
+        reading: "ravivāri davākhānā band asto."
+        ipa: "rəʋiʋari d̪əʋakʰana bənd̪ əst̪o"
+      - text: "रुग्णांनी रांगेत थांबा."
+        reading: "rugṇānni rāṅget thāmbā."
+        ipa: "ruɡɳanni raŋɡet̪ t̪ʰamba"
+      - text: "डॉक्टर दहा मिनिटांत येतील."
+        reading: "ḍôkṭar dahā miniṭānt yetil."
+        ipa: "ɖɔkʈər d̪əɦa miniʈant̪ jet̪il"
+      - text: "औषध घेण्यासाठी कृपया खिडकीकडे जा."
+        reading: "auṣadh gheṇyāsāṭhi krupyā khiḍkikḍe jā."
+        ipa: "əuʂəd̪ʱ ɡʱeɳjasaʈʰi krupja kʰiɖkikɖe dza"
+      - text: "मदतीसाठी फोन करा."
+        reading: "madtisāṭhi phon karā."
+        ipa: "məd̪t̪isaʈʰi pʰon kəra"
+    questions:
+      - id: "mr-7415"
+        prompt: { en: "When is the clinic open on Sunday?", hi: "रविवार को क्लिनिक कब खुला रहता है?" }
+        options:
+          - { en: "From nine to one", hi: "नौ से एक बजे तक" }
+          - { en: "All day", hi: "पूरे दिन" }
+          - { en: "It is closed", hi: "उस दिन बंद रहता है" }
+        answer: 3
+      - id: "mr-7416"
+        prompt: { en: "Where should patients wait?", hi: "मरीज़ों को कहाँ इंतज़ार करना चाहिए?" }
+        options:
+          - { en: "In a line", hi: "कतार में" }
+          - { en: "In the garden", hi: "बग़ीचे में" }
+          - { en: "In the car", hi: "गाड़ी में" }
+        answer: 1
+      - id: "mr-7417"
+        prompt: { en: "The doctor will come in ten minutes.", hi: "डॉक्टर दस मिनट में आएँगे।" }
+        answer: true

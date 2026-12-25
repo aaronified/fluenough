@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-grammar-honorifics"
+name: "পড়া: আনুষ্ঠানিক চিঠি"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা আনুষ্ঠানিক চিঠি আর তার শেষের অংশ। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-formal-letter"
+    title: "আনুষ্ঠানিক চিঠি"
+    sentences:
+      - text: "आदरणीय सर,"
+        reading: "ādrṇiy sar,"
+        ipa: "ad̪rɳij sər"
+      - text: "मी आपल्याला एक विनंती करू इच्छितो."
+        reading: "mi āpalyālā ek vinanti karu icchito."
+        ipa: "mi apəljala ek ʋinənt̪i kəru itstʃʰit̪o"
+      - text: "मला तीन दिवसांची रजा हवी आहे."
+        reading: "malā tin divsāñci rajā havi āhe."
+        ipa: "məla t̪in d̪iʋsaɲtʃi rədza ɦəʋi aɦe"
+      - text: "कृपया माझी रजा मंजूर करावी."
+        reading: "krupyā mājhi rajā mañjur karāvi."
+        ipa: "krupja madʒʱi rədza məɲdzur kəraʋi"
+      - text: "आपला विश्वासू,"
+        reading: "āplā viśvāsu,"
+        ipa: "apla ʋiʃʋasu"
+    questions:
+      - id: "mr-7533"
+        prompt: { en: "How long is the leave requested?", bn: "কত দিনের ছুটি চাওয়া হয়েছে?" }
+        options:
+          - { en: "Three days", bn: "তিন দিন" }
+          - { en: "Three weeks", bn: "তিন সপ্তাহ" }
+          - { en: "One day", bn: "এক দিন" }
+        answer: 1
+      - id: "mr-7534"
+        prompt: { en: "What does the writer ask the reader to do?", bn: "লেখক পাঠককে কী করতে অনুরোধ করেছেন?" }
+        options:
+          - { en: "Pay a fee", bn: "ফি দিতে" }
+          - { en: "Approve the leave", bn: "ছুটি মঞ্জুর করতে" }
+          - { en: "Come to the office", bn: "অফিসে আসতে" }
+        answer: 2
+      - id: "mr-7535"
+        prompt: { en: "How does the letter end?", bn: "চিঠিটা কী দিয়ে শেষ হয়েছে?" }
+        options:
+          - { en: "Good night", bn: "শুভরাত্রি" }
+          - { en: "Yours faithfully", bn: "আপনার বিশ্বস্ত" }
+          - { en: "See you soon", bn: "শিগগিরই দেখা হবে" }
+        answer: 2

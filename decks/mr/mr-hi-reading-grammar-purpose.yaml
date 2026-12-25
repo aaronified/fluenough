@@ -1,0 +1,46 @@
+schema: 1
+id: "mr-hi-reading-grammar-purpose"
+name: "पढ़ना: मक़सद"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक कोर्स का विज्ञापन: कोर्स किसलिए है (साठी (sāṭhi) और करण्यासाठी (karaṇyāsāṭhi) के साथ, यानी के लिए) और क्लास कितनी बार होती है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-course-advert"
+    title: "कोर्स का विज्ञापन"
+    sentences:
+      - text: "हा कोर्स मराठी बोलण्यासाठी आहे."
+        reading: "hā kors marāṭhi bolaṇyāsāṭhi āhe."
+        ipa: "ɦa kors məraʈʰi boləɳjasaʈʰi aɦe"
+      - text: "हा कोर्स नोकरीसाठी उपयोगी आहे."
+        reading: "hā kors nokrisāṭhi upyogi āhe."
+        ipa: "ɦa kors nokrisaʈʰi upjoɡi aɦe"
+      - text: "आठवड्यातून तीन वेळा वर्ग असतो."
+        reading: "āṭhvaḍyātun tin veḷā varg asto."
+        ipa: "aʈʰʋəɖjat̪un t̪in ʋeɭa ʋərɡ əst̪o"
+      - text: "प्रवास करण्यासाठी काही शब्द शिका."
+        reading: "pravās karaṇyāsāṭhi kāhi śabd śikā."
+        ipa: "prəʋas kərəɳjasaʈʰi kaɦi ʃəbd̪ ʃika"
+      - text: "नाव नोंदणीसाठी आजच ऑफिसमध्ये या."
+        reading: "nāv nondaṇisāṭhi ājac ôphismadhye yā."
+        ipa: "naʋ nond̪əɳisaʈʰi adzəts ɔpʰisməd̪ʱje ja"
+    questions:
+      - id: "mr-7221"
+        prompt: { en: "What is the course for?", hi: "यह कोर्स किसलिए है?" }
+        options:
+          - { en: "Speaking Marathi", hi: "मराठी बोलने के लिए" }
+          - { en: "Cooking", hi: "खाना पकाने के लिए" }
+        answer: 1
+      - id: "mr-7222"
+        prompt: { en: "How often are the classes?", hi: "क्लास कितनी बार होती है?" }
+        options:
+          - { en: "Once a week", hi: "हफ़्ते में एक बार" }
+          - { en: "Three times a week", hi: "हफ़्ते में तीन बार" }
+          - { en: "Every day", hi: "रोज़" }
+        answer: 2
+      - id: "mr-7223"
+        prompt: { en: "The course is useful for jobs.", hi: "यह कोर्स नौकरी के लिए काम का है।" }
+        answer: true

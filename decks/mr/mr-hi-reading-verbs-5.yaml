@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-verbs-5"
+name: "पढ़ना: अख़बार का फ़ीचर"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "अख़बार का एक फ़ीचर, जिसमें एक अध्यापिका से छोटी बातचीत है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-newspaper-feature"
+    title: "एक अध्यापिका का दिन"
+    sentences:
+      - text: "आज आपण एका शिक्षिकेला भेटतो."
+        reading: "āj āpaṇ ekā śikṣikelā bheṭto."
+        ipa: "adz apəɳ eka ʃikʂikela bʱeʈt̪o"
+      - text: "ती दररोज सकाळी सहा वाजता उठते."
+        reading: "ti darroj sakāḷi sahā vājtā uṭhte."
+        ipa: "t̪i d̪ərrodz səkaɭi səɦa ʋadzt̪a uʈʰt̪e"
+      - text: "ती शाळेत मुलांना मराठी शिकवते."
+        reading: "ti śāḷet mulānnā marāṭhi śikvte."
+        ipa: "t̪i ʃaɭet̪ mulanna məraʈʰi ʃikʋt̪e"
+      - text: "ती म्हणते, की वाचन खूप महत्त्वाचे आहे."
+        reading: "ti mhaṇte, ki vācan khup mahattvāce āhe."
+        ipa: "t̪i mɦəɳt̪e ki ʋatsən kʰup məɦət̪t̪ʋatʃe aɦe"
+      - text: "ती संध्याकाळी गाणी ऐकते."
+        reading: "ti sandhyākāḷi gāṇi aikte."
+        ipa: "t̪i sənd̪ʱjakaɭi ɡaɳi əikt̪e"
+    questions:
+      - id: "mr-7433"
+        prompt: { en: "When does the teacher get up?", hi: "अध्यापिका कब उठती हैं?" }
+        options:
+          - { en: "At six in the morning", hi: "सुबह छह बजे" }
+          - { en: "At noon", hi: "दोपहर बारह बजे" }
+          - { en: "At midnight", hi: "आधी रात को" }
+        answer: 1
+      - id: "mr-7434"
+        prompt: { en: "What does she teach?", hi: "वे क्या पढ़ाती हैं?" }
+        options:
+          - { en: "Marathi", hi: "मराठी" }
+          - { en: "English", hi: "अंग्रेज़ी" }
+          - { en: "Music", hi: "संगीत" }
+        answer: 1
+      - id: "mr-7435"
+        prompt: { en: "The teacher thinks reading is not important.", hi: "अध्यापिका के हिसाब से पढ़ना ज़रूरी नहीं है।" }
+        answer: false

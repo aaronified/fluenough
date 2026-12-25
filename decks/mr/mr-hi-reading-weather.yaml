@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-weather"
+name: "पढ़ना: मौसम"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दोस्त को मानसून के बारे में एक संदेश। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-weather-message"
+    title: "मानसून का संदेश"
+    sentences:
+      - text: "प्रिय मित्रा, इथे पावसाळा सुरू झाला आहे."
+        reading: "priy mitrā, ithe pāvsāḷā suru jhālā āhe."
+        ipa: "prij mit̪ra it̪ʰe paʋsaɭa suru dzʱala aɦe"
+      - text: "आज खूप पाऊस पडत आहे."
+        reading: "āj khup pāus paḍat āhe."
+        ipa: "adz kʰup paus pəɖət̪ aɦe"
+      - text: "रस्त्यावर पाणी साचलं आहे."
+        reading: "rastyāvar pāṇi sāclam̐ āhe."
+        ipa: "rəst̪jaʋər paɳi satslə̃ aɦe"
+      - text: "म्हणून मी घरीच थांबतो."
+        reading: "mhaṇun mi gharic thāmbato."
+        ipa: "mɦəɳun mi ɡʱərits t̪ʰambət̪o"
+      - text: "तू कधी येशील?"
+        reading: "tu kadhi yeśil?"
+        ipa: "t̪u kəd̪ʱi jeʃil"
+    questions:
+      - id: "mr-7006"
+        prompt: { en: "Which season has started?", hi: "कौन-सा मौसम शुरू हुआ है?" }
+        options:
+          - { en: "The monsoon", hi: "बरसात" }
+          - { en: "Winter", hi: "सर्दी" }
+          - { en: "Summer", hi: "गर्मी" }
+        answer: 1
+      - id: "mr-7007"
+        prompt: { en: "Why does the writer stay at home?", hi: "लेखक घर पर क्यों रुकते हैं?" }
+        options:
+          - { en: "It is raining a lot", hi: "बहुत बारिश हो रही है" }
+          - { en: "It is very cold", hi: "बहुत ठंड है" }
+          - { en: "The shop is closed", hi: "दुकान बंद है" }
+        answer: 1
+      - id: "mr-7008"
+        prompt: { en: "What does the writer ask the friend?", hi: "लेखक दोस्त से क्या पूछते हैं?" }
+        options:
+          - { en: "When the friend will come", hi: "दोस्त कब आएगा" }
+          - { en: "Where the friend lives", hi: "दोस्त कहाँ रहता है" }
+          - { en: "What the friend eats", hi: "दोस्त क्या खाता है" }
+        answer: 1

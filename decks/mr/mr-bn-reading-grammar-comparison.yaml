@@ -1,0 +1,45 @@
+schema: 1
+id: "mr-bn-reading-grammar-comparison"
+name: "পড়া: তুলনা"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "দুটো শহর, পুনে আর মুম্বইয়ের তুলনা করা ছোট লেখা, पेक्षा (চেয়ে) আর जास्त (বেশি) দিয়ে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-two-cities"
+    title: "দুটো শহর"
+    sentences:
+      - text: "पुणे आणि मुंबई ही दोन शहरे आहेत."
+        reading: "puṇe āṇi mumbai hi don śahre āhet."
+        ipa: "puɳe aɳi mumbəi ɦi d̪on ʃəɦre aɦet̪"
+      - text: "मुंबई पुण्यापेक्षा मोठे शहर आहे."
+        reading: "mumbai puṇyāpekṣā moṭhe śahar āhe."
+        ipa: "mumbəi puɳjapekʂa moʈʰe ʃəɦər aɦe"
+      - text: "पुण्यात हवा थंड असते."
+        reading: "puṇyāt havā thaṇḍ aste."
+        ipa: "puɳjat̪ ɦəʋa t̪ʰəɳɖ əst̪e"
+      - text: "मुंबईत गर्दी जास्त असते."
+        reading: "mumbait gardi jāst aste."
+        ipa: "mumbəit̪ ɡərd̪i dzast̪ əst̪e"
+      - text: "पुणे मुंबईपेक्षा शांत आहे."
+        reading: "puṇe mumbaipekṣā śānt āhe."
+        ipa: "puɳe mumbəipekʂa ʃant̪ aɦe"
+    questions:
+      - id: "mr-7209"
+        prompt: { en: "Which city is bigger?", bn: "কোন শহরটা বড়?" }
+        options:
+          - { en: "Pune", bn: "পুনে" }
+          - { en: "Mumbai", bn: "মুম্বই" }
+        answer: 2
+      - id: "mr-7210"
+        prompt: { en: "Where is it more crowded?", bn: "কোথায় ভিড় বেশি?" }
+        options:
+          - { en: "Pune", bn: "পুনে" }
+          - { en: "Mumbai", bn: "মুম্বই" }
+        answer: 2
+      - id: "mr-7211"
+        prompt: { en: "Pune is quieter than Mumbai.", bn: "পুনে মুম্বইয়ের চেয়ে শান্ত।" }
+        answer: true

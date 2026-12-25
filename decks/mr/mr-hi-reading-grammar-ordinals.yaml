@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-hi-reading-grammar-ordinals"
+name: "पढ़ना: महीने का कैलेंडर"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "महीने के पहले चार हफ़्तों का कैलेंडर, जिसमें इस यूनिट की क्रमसूचक संख्याएँ आती हैं। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-month-calendar"
+    title: "महीने का कैलेंडर"
+    sentences:
+      - text: "पहिल्या आठवड्यात शाळेची सहल आहे."
+        reading: "pahilyā āṭhvaḍyāt śāḷeci sahal āhe."
+        ipa: "pəɦilja aʈʰʋəɖjat̪ ʃaɭetʃi səɦəl aɦe"
+      - text: "दुसऱ्या आठवड्यात परीक्षा आहे."
+        reading: "dusaryā āṭhvaḍyāt parikṣā āhe."
+        ipa: "d̪usərja aʈʰʋəɖjat̪ pərikʂa aɦe"
+      - text: "तिसऱ्या आठवड्यात आम्ही घरी जाऊ."
+        reading: "tisaryā āṭhvaḍyāt āmhi ghari jāu."
+        ipa: "t̪isərja aʈʰʋəɖjat̪ amɦi ɡʱəri dzau"
+      - text: "चौथ्या आठवड्यात काहीच नाही."
+        reading: "cauthyā āṭhvaḍyāt kāhic nāhi."
+        ipa: "tsəut̪ʰja aʈʰʋəɖjat̪ kaɦits naɦi"
+    questions:
+      - id: "mr-7306"
+        prompt: { en: "What is on in the first week?", hi: "पहले हफ़्ते में क्या है?" }
+        options:
+          - { en: "A school trip", hi: "स्कूल की पिकनिक" }
+          - { en: "An exam", hi: "परीक्षा" }
+          - { en: "Nothing", hi: "कुछ नहीं" }
+        answer: 1
+      - id: "mr-7307"
+        prompt: { en: "When is the exam?", hi: "परीक्षा कब है?" }
+        options:
+          - { en: "The first week", hi: "पहले हफ़्ते में" }
+          - { en: "The second week", hi: "दूसरे हफ़्ते में" }
+          - { en: "The fourth week", hi: "चौथे हफ़्ते में" }
+        answer: 2
+      - id: "mr-7308"
+        prompt: { en: "What is planned for the fourth week?", hi: "चौथे हफ़्ते के लिए क्या तय है?" }
+        options:
+          - { en: "Nothing", hi: "कुछ नहीं" }
+          - { en: "A trip home", hi: "घर जाना" }
+          - { en: "A school trip", hi: "स्कूल की पिकनिक" }
+        answer: 1

@@ -1,0 +1,50 @@
+schema: 1
+id: "mr-hi-reading-verbs-4"
+name: "पढ़ना: एक छोटी कहानी"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक मोड़ वाली छोटी कहानी: एक किसान को एक पत्थर मिलता है, जो सोना निकलता है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-short-story"
+    title: "किसान का पत्थर"
+    sentences:
+      - text: "एक शेतकरी रोज नदीवर जायचा."
+        reading: "ek śetkri roj nadivar jāycā."
+        ipa: "ek ʃet̪kri rodz nəd̪iʋər dzajtsa"
+      - text: "एक दिवस त्याला नदीत एक सुंदर दगड दिसला."
+        reading: "ek divas tyālā nadit ek sundar dagaḍ dislā."
+        ipa: "ek d̪iʋəs t̪jala nəd̪it̪ ek sund̪ər d̪əɡəɖ d̪isla"
+      - text: "त्याने तो दगड घरी नेला."
+        reading: "tyāne to dagaḍ ghari nelā."
+        ipa: "t̪jane t̪o d̪əɡəɖ ɡʱəri nela"
+      - text: "घरी आल्यावर तो दगड सोन्याचा होता."
+        reading: "ghari ālyāvar to dagaḍ sonyācā hotā."
+        ipa: "ɡʱəri aljaʋər t̪o d̪əɡəɖ sonjatsa ɦot̪a"
+      - text: "शेतकरी खूप आनंदी झाला."
+        reading: "śetkri khup ānandi jhālā."
+        ipa: "ʃet̪kri kʰup anənd̪i dzʱala"
+      - text: "पण त्याने विचार केला आणि तो दगड परत नदीत ठेवला."
+        reading: "paṇ tyāne vicār kelā āṇi to dagaḍ parat nadit ṭhevlā."
+        ipa: "pəɳ t̪jane ʋitsar kela aɳi t̪o d̪əɡəɖ pərət̪ nəd̪it̪ ʈʰeʋla"
+    questions:
+      - id: "mr-7430"
+        prompt: { en: "Where did the farmer go every day?", hi: "किसान रोज़ कहाँ जाता था?" }
+        options:
+          - { en: "To the river", hi: "नदी पर" }
+          - { en: "To the market", hi: "बाज़ार" }
+          - { en: "To school", hi: "स्कूल" }
+        answer: 1
+      - id: "mr-7431"
+        prompt: { en: "What did the farmer find in the river?", hi: "किसान को नदी में क्या मिला?" }
+        options:
+          - { en: "A fish", hi: "एक मछली" }
+          - { en: "A beautiful stone", hi: "एक सुंदर पत्थर" }
+          - { en: "A boat", hi: "एक नाव" }
+        answer: 2
+      - id: "mr-7432"
+        prompt: { en: "In the end the farmer keeps the stone at home.", hi: "आख़िर में किसान पत्थर अपने घर पर ही रख लेता है।" }
+        answer: false

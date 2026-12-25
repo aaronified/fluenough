@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-verbs"
+name: "পড়া: রোজকার ক্রিয়া"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ফ্রিজে লাগানো চিরকুট: কী খাবেন, কী পান করবেন আর কোন জিনিস কোথায়। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-fridge-note"
+    title: "ফ্রিজের চিরকুট"
+    sentences:
+      - text: "फ्रिजमध्ये दूध आहे."
+        reading: "phrijmadhye dudh āhe."
+        ipa: "pʰridzməd̪ʱje d̪ud̪ʱ aɦe"
+      - text: "दूध प्या."
+        reading: "dudh pyā."
+        ipa: "d̪ud̪ʱ pja"
+      - text: "भात आणि भाजी खा."
+        reading: "bhāt āṇi bhāji khā."
+        ipa: "bʱat̪ aɳi bʱadʒi kʰa"
+      - text: "फळे फ्रिजमध्ये ठेवा."
+        reading: "phaḷe phrijmadhye ṭhevā."
+        ipa: "pʰəɭe pʰridzməd̪ʱje ʈʰeʋa"
+      - text: "मी उद्या बाजारात जाईन."
+        reading: "mi udyā bājārāt jāin."
+        ipa: "mi ud̪ja badzarat̪ dzain"
+    questions:
+      - id: "mr-7000"
+        prompt: { en: "What should the reader drink?", bn: "চিরকুটে কী পান করতে বলা হয়েছে?" }
+        options:
+          - { en: "Milk", bn: "দুধ" }
+          - { en: "Tea", bn: "চা" }
+          - { en: "Water", bn: "জল" }
+        answer: 1
+      - id: "mr-7001"
+        prompt: { en: "Where is the milk?", bn: "দুধ কোথায় আছে?" }
+        options:
+          - { en: "On the table", bn: "টেবিলে" }
+          - { en: "In the fridge", bn: "ফ্রিজে" }
+          - { en: "In the market", bn: "বাজারে" }
+        answer: 2
+      - id: "mr-7002"
+        prompt: { en: "When will the writer go to the market?", bn: "লেখক কবে বাজারে যাবেন?" }
+        options:
+          - { en: "Today", bn: "আজ" }
+          - { en: "Tomorrow", bn: "আগামীকাল" }
+          - { en: "Never", bn: "কখনও না" }
+        answer: 2

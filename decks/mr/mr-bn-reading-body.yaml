@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-body"
+name: "পড়া: সকালের স্ট্রেচিং"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সকালের সহজ কিছু স্ট্রেচিংয়ের চার্ট, তাতে শরীরের কোন অঙ্গ নড়ে সেটা বলা আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-stretching-chart"
+    title: "স্ট্রেচিংয়ের চার্ট"
+    sentences:
+      - text: "पहिला व्यायाम: दोन्ही हात वर करा."
+        reading: "pahilā vyāyām: donhi hāt var karā."
+        ipa: "pəɦila ʋjajam d̪onɦi ɦat̪ ʋər kəra"
+      - text: "दुसरा व्यायाम: मान हळू हलवा."
+        reading: "dusrā vyāyām: mān haḷu halvā."
+        ipa: "d̪usra ʋjajam man ɦəɭu ɦəlʋa"
+      - text: "तिसरा व्यायाम: पाठ सरळ ठेवा."
+        reading: "tisrā vyāyām: pāṭh saraḷ ṭhevā."
+        ipa: "t̪isra ʋjajam paʈʰ sərəɭ ʈʰeʋa"
+      - text: "चौथा व्यायाम: गुडघा वाकवा."
+        reading: "cauthā vyāyām: guḍghā vākvā."
+        ipa: "tsəut̪ʰa ʋjajam ɡuɖɡʱa ʋakʋa"
+      - text: "व्यायाम करताना पाणी प्या."
+        reading: "vyāyām kartānā pāṇi pyā."
+        ipa: "ʋjajam kərt̪ana paɳi pja"
+    questions:
+      - id: "mr-7103"
+        prompt: { en: "Which exercise moves the neck?", bn: "কোন ব্যায়ামে ঘাড় নাড়াতে হয়?" }
+        options:
+          - { en: "The first", bn: "প্রথম" }
+          - { en: "The second", bn: "দ্বিতীয়" }
+          - { en: "The fourth", bn: "চতুর্থ" }
+        answer: 2
+      - id: "mr-7104"
+        prompt: { en: "What should stay straight during the third exercise?", bn: "তৃতীয় ব্যায়ামের সময় কী সোজা রাখতে হবে?" }
+        options:
+          - { en: "The back", bn: "পিঠ" }
+          - { en: "The arms", bn: "হাত" }
+          - { en: "The knees", bn: "হাঁটু" }
+        answer: 1
+      - id: "mr-7105"
+        prompt: { en: "The chart says to drink water during the exercises.", bn: "চার্টে ব্যায়াম করার সময় জল খেতে বলা হয়েছে।" }
+        answer: true

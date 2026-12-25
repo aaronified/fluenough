@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-grammar-past-continuous"
+name: "पढ़ना: बिजली गुल"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "बिजली जाने वाली एक शाम की छोटी कहानी। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-power-cut-story"
+    title: "बिजली गुल"
+    sentences:
+      - text: "काल संध्याकाळी लाईट गेली."
+        reading: "kāl sandhyākāḷi lāiṭ geli."
+        ipa: "kal sənd̪ʱjakaɭi laiʈ ɡeli"
+      - text: "मी पुस्तक वाचत होतो."
+        reading: "mi pustak vācat hoto."
+        ipa: "mi pust̪ək ʋatsət̪ ɦot̪o"
+      - text: "आई स्वयंपाक करत होती."
+        reading: "āi svayampāk karat hoti."
+        ipa: "ai sʋəjəmpak kərət̪ ɦot̪i"
+      - text: "बाबा मेणबत्ती घेऊन आले."
+        reading: "bābā meṇbatti gheun āle."
+        ipa: "baba meɳbət̪t̪i ɡʱeun ale"
+      - text: "सगळे घरात बसले."
+        reading: "sagḷe gharāt basle."
+        ipa: "səɡɭe ɡʱərat̪ bəsle"
+    questions:
+      - id: "mr-7509"
+        prompt: { en: "When did the power go?", hi: "बिजली कब गई?" }
+        options:
+          - { en: "In the evening", hi: "शाम को" }
+          - { en: "In the morning", hi: "सुबह" }
+          - { en: "At noon", hi: "दोपहर को" }
+        answer: 1
+      - id: "mr-7510"
+        prompt: { en: "What was the speaker doing?", hi: "बोलने वाला क्या कर रहा था?" }
+        options:
+          - { en: "Cooking", hi: "खाना पका रहा था" }
+          - { en: "Reading a book", hi: "किताब पढ़ रहा था" }
+          - { en: "Sleeping", hi: "सो रहा था" }
+        answer: 2
+      - id: "mr-7511"
+        prompt: { en: "What did the father bring?", hi: "पिताजी क्या लेकर आए?" }
+        options:
+          - { en: "A candle", hi: "मोमबत्ती" }
+          - { en: "Water", hi: "पानी" }
+          - { en: "A torch", hi: "टॉर्च" }
+        answer: 1

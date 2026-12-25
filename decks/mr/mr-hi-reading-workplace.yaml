@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-workplace"
+name: "पढ़ना: दफ़्तर"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "बैठक के बारे में दफ़्तर की सूचना: बैठक कब है, कहाँ है और क्या लाना है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-office-notice"
+    title: "दफ़्तर की सूचना"
+    sentences:
+      - text: "सूचना: उद्या सकाळी दहा वाजता बैठक आहे."
+        reading: "sucnā: udyā sakāḷi dahā vājtā baiṭhak āhe."
+        ipa: "sutsna ud̪ja səkaɭi d̪əɦa ʋadzt̪a bəiʈʰək aɦe"
+      - text: "बैठक खोली क्रमांक तीनमध्ये होईल."
+        reading: "baiṭhak kholi kramāṅk tinmadhye hoil."
+        ipa: "bəiʈʰək kʰoli krəmaŋk t̪inməd̪ʱje ɦoil"
+      - text: "सर्वांनी वेळेवर या."
+        reading: "sarvānni veḷevar yā."
+        ipa: "sərʋanni ʋeɭeʋər ja"
+      - text: "कृपया आपला अहवाल सोबत आणा."
+        reading: "krupyā āplā ahvāl sobat āṇā."
+        ipa: "krupja apla əɦʋal sobət̪ aɳa"
+      - text: "काही प्रश्न असल्यास सुरेश यांना विचारा."
+        reading: "kāhi praśna asalyās sureś yānnā vicārā."
+        ipa: "kaɦi prəʃnə əsəljas sureʃ janna ʋitsara"
+    questions:
+      - id: "mr-7215"
+        prompt: { en: "When is the meeting?", hi: "बैठक कब है?" }
+        options:
+          - { en: "Tomorrow at ten in the morning", hi: "कल सुबह दस बजे" }
+          - { en: "Today at six in the evening", hi: "आज शाम छह बजे" }
+          - { en: "Next week", hi: "अगले हफ़्ते" }
+        answer: 1
+      - id: "mr-7216"
+        prompt: { en: "Where is the meeting?", hi: "बैठक कहाँ है?" }
+        options:
+          - { en: "Room 1", hi: "कमरा 1" }
+          - { en: "Room 3", hi: "कमरा 3" }
+          - { en: "Room 5", hi: "कमरा 5" }
+        answer: 2
+      - id: "mr-7217"
+        prompt: { en: "People should bring their report.", hi: "लोगों को अपनी रिपोर्ट लानी चाहिए।" }
+        answer: true

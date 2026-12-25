@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-clothes"
+name: "पढ़ना: दुकान का बोर्ड"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "कपड़ों की दुकान का बोर्ड, जिस पर ऑफ़र और बंद रहने का दिन लिखा है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-shop-offer-sign"
+    title: "दुकान का बोर्ड"
+    sentences:
+      - text: "या दुकानात सर्व कपडे स्वस्त आहेत."
+        reading: "yā dukānāt sarva kapḍe svast āhet."
+        ipa: "ja d̪ukanat̪ sərʋə kəpɖe sʋəst̪ aɦet̪"
+      - text: "नवीन साड्या आल्या आहेत."
+        reading: "navin sāḍyā ālyā āhet."
+        ipa: "nəʋin saɖja alja aɦet̪"
+      - text: "त्यांच्यावर पंचवीस टक्के सूट आहे."
+        reading: "tyāñcyāvar pañcavis ṭakke suṭ āhe."
+        ipa: "t̪jaɲtʃjaʋər pəɲtsəʋis ʈəkke suʈ aɦe"
+      - text: "दुकान रविवारी बंद असते."
+        reading: "dukān ravivāri band aste."
+        ipa: "d̪ukan rəʋiʋari bənd̪ əst̪e"
+      - text: "खरेदी केल्यावर पावती घ्या."
+        reading: "kharedi kelyāvar pāvti ghyā."
+        ipa: "kʰəred̪i keljaʋər paʋt̪i ɡʱja"
+    questions:
+      - id: "mr-7403"
+        prompt: { en: "How much is the discount on the new saris?", hi: "नई साड़ियों पर कितनी छूट है?" }
+        options:
+          - { en: "Five per cent", hi: "पाँच प्रतिशत" }
+          - { en: "Twenty-five per cent", hi: "पच्चीस प्रतिशत" }
+          - { en: "No discount", hi: "कोई छूट नहीं" }
+        answer: 2
+      - id: "mr-7404"
+        prompt: { en: "When is the shop closed?", hi: "दुकान कब बंद रहती है?" }
+        options:
+          - { en: "On Sunday", hi: "रविवार को" }
+          - { en: "On Monday", hi: "सोमवार को" }
+          - { en: "Never", hi: "कभी नहीं" }
+        answer: 1
+      - id: "mr-7405"
+        prompt: { en: "The shop is open every day.", hi: "दुकान रोज़ खुलती है।" }
+        answer: false

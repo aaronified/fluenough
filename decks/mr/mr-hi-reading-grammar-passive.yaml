@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-hi-reading-grammar-passive"
+name: "पढ़ना: नोटिस बोर्ड"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "घोषणाओं वाला एक नोटिस बोर्ड। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-notice-board"
+    title: "नोटिस बोर्ड"
+    sentences:
+      - text: "पुढच्या सोमवारी सभा घेतली जाईल."
+        reading: "puḍhacyā somvāri sabhā ghetli jāil."
+        ipa: "puɖʱətʃja somʋari səbʱa ɡʱet̪li dzail"
+      - text: "वर्गाची वेळ बदलली आहे."
+        reading: "vargāci veḷ badlli āhe."
+        ipa: "ʋərɡatʃi ʋeɭ bəd̪lli aɦe"
+      - text: "परीक्षेचा निकाल शुक्रवारी जाहीर केला जाईल."
+        reading: "parikṣecā nikāl śukravāri jāhir kelā jāil."
+        ipa: "pərikʂetsa nikal ʃukrəʋari dzaɦir kela dzail"
+      - text: "कृपया सगळ्यांनी वेळेवर या."
+        reading: "krupyā sagaḷyānni veḷevar yā."
+        ipa: "krupja səɡəɭjanni ʋeɭeʋər ja"
+    questions:
+      - id: "mr-7530"
+        prompt: { en: "When will the meeting be held?", hi: "बैठक कब होगी?" }
+        options:
+          - { en: "Next Monday", hi: "अगले सोमवार" }
+          - { en: "Next Friday", hi: "अगले शुक्रवार" }
+          - { en: "Today", hi: "आज" }
+        answer: 1
+      - id: "mr-7531"
+        prompt: { en: "What has changed?", hi: "क्या बदल गया है?" }
+        options:
+          - { en: "The room", hi: "कमरा" }
+          - { en: "The class time", hi: "क्लास का समय" }
+          - { en: "The teacher", hi: "टीचर" }
+        answer: 2
+      - id: "mr-7532"
+        prompt: { en: "When will the results be announced?", hi: "नतीजे कब बताए जाएँगे?" }
+        options:
+          - { en: "On Monday", hi: "सोमवार को" }
+          - { en: "On Friday", hi: "शुक्रवार को" }
+          - { en: "Next year", hi: "अगले साल" }
+        answer: 2

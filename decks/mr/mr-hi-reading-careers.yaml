@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-careers"
+name: "पढ़ना: नौकरी का विज्ञापन"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "नौकरी का विज्ञापन, जिसमें काम का समय, छुट्टी और तनख़्वाह दी है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-job-advert"
+    title: "नौकरी का विज्ञापन"
+    sentences:
+      - text: "आमच्या दुकानात नोकरीची जागा आहे."
+        reading: "āmacyā dukānāt nokrici jāgā āhe."
+        ipa: "amətʃja d̪ukanat̪ nokritʃi dzaɡa aɦe"
+      - text: "कामाची वेळ सकाळी नऊ ते संध्याकाळी पाच आहे."
+        reading: "kāmāci veḷ sakāḷi nau te sandhyākāḷi pāc āhe."
+        ipa: "kamatʃi ʋeɭ səkaɭi nəu t̪e sənd̪ʱjakaɭi pats aɦe"
+      - text: "रविवारी सुट्टी असते."
+        reading: "ravivāri suṭṭi aste."
+        ipa: "rəʋiʋari suʈʈi əst̪e"
+      - text: "पगार चांगला आहे."
+        reading: "pagār cāṅgalā āhe."
+        ipa: "pəɡar tsaŋɡəla aɦe"
+      - text: "अर्ज करण्यासाठी आजच फोन करा."
+        reading: "arj karaṇyāsāṭhi ājac phon karā."
+        ipa: "ərdz kərəɳjasaʈʰi adzəts pʰon kəra"
+    questions:
+      - id: "mr-7421"
+        prompt: { en: "What are the working hours?", hi: "काम का समय क्या है?" }
+        options:
+          - { en: "Nine in the morning to five in the evening", hi: "सुबह नौ से शाम पाँच बजे तक" }
+          - { en: "Only at night", hi: "सिर्फ़ रात में" }
+          - { en: "Only on Sunday", hi: "सिर्फ़ रविवार को" }
+        answer: 1
+      - id: "mr-7422"
+        prompt: { en: "Which day is a holiday?", hi: "किस दिन छुट्टी होती है?" }
+        options:
+          - { en: "Sunday", hi: "रविवार" }
+          - { en: "Monday", hi: "सोमवार" }
+          - { en: "Friday", hi: "शुक्रवार" }
+        answer: 1
+      - id: "mr-7423"
+        prompt: { en: "The salary is low.", hi: "तनख़्वाह कम है।" }
+        answer: false
