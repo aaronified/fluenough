@@ -94,3 +94,7 @@ Culture 0 to 87 of 72. Merged #2367 (`decks/ar-c-culture`): `ar-culture-1..4` (`
 - Left out: items with no published romanisation (among them dabke, mansaf and qatayef) and 13 whose Arabic name is already a card.
 - For a native speaker: the romanisations made pausal and converted to the course's letters (`docs/review-queue/ar.md`).
 - Proverbs, creators and recommendations already existed; nothing added.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2578 (merged): 55 words (opinions, travel, agriculture, help) and the future tense. Not built: comparison, pronoun suffixes, relative clauses, conditional clauses, reported speech, number-noun agreement (each needs composed phrase tables). About 1,600 planned words in the other short units were not attempted.

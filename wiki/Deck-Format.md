@@ -2745,21 +2745,26 @@ layers keeps its core id, so the path does not change when a deck is split.
 **How a course reads its language's path.** For learners from a native
 language `n`, each core id `<lang>-<name>` stands for the deck
 `<lang>-<n>-<name>`: the layer merged with its core, or the single-file deck
-of that id. A core id with no deck in `n` is skipped for that course, and a
-written unit left with no deck is "Coming" for its learners, as a planned
-unit is: lessons and placement skip it. `alphabet` maps the same way, and
-`"*"` takes the course's decks the path does not list. A deck only one
+of that id. A core id with no deck in `n` is taken from another language the
+course may borrow from, else from English, and marked
+([ADR-0064](ADR-0064-Explaining-Language-And-Borrowed-Decks)); where none has
+it, it is skipped for that course, and a written unit left with no deck is
+"Coming" for its learners, as a planned unit is: lessons and placement skip
+it. `alphabet` maps the same way, and `"*"` takes the decks of `n` the path
+does not list. A deck only one
 native language needs, such as English learners' "sounds English lacks",
 has a core id like any other, `te-sound-differences`; a Bengali course gives
 its own deck for it, `te-bn-sound-differences`, or none.
 
-**Which native language a learner is taught from** is the learner's choice.
-When more than one of the languages they speak teaches a language, the app
-asks, showing how many of the path's written units each one teaches ("From
-English: 30 of 34 units"), with the most covered chosen already. They can
-change it in Settings ("Learn Telugu from"). A unit with no deck in the
-chosen language is "Coming", never taught from another language's decks.
-Progress is kept by card id, so changing loses nothing the cores share, and
+**Which native language a learner is taught from** follows one rule
+([ADR-0064](ADR-0064-Explaining-Language-And-Borrowed-Decks)): their own
+choice for the course, else their usual language, else the best they read,
+else English. When more than one of the languages they speak teaches a
+language, the app asks, showing how many of the path's written units each one
+teaches ("From English: 30 of 34 units"). They can change it in Settings
+("Learn Telugu from"). A unit with no deck in the chosen language is taught
+from another's, marked "in English". Progress is kept by card id, so changing
+loses nothing the cores share, and
 placement carries across: a deck whose core id was placed in another course
 of the language, or whose unit was placed whole there, reads as placed.
 
@@ -2871,7 +2876,7 @@ A unit is a list of core ids, as before, or a mapping:
 | Field | Notes |
 |---|---|
 | `decks` | A written unit's core ids, as the list form, wildcard and all. |
-| `planned` | A unit not written yet: `{ id, theme, words }` for a theme unit, `{ id, grammar, words? }` for a grammar unit. `id` is the core id its decks will have (`te-health`; each course's deck for it is then `te-en-health`, `te-bn-health`, …), which must not exist yet: no core of that id, and no deck `te-<native>-health` in any course. When the first of them is written, the unit turns into `decks` in the same change; the courses still without a deck for it see it as "Coming". |
+| `planned` | A unit not written yet: `{ id, theme, words }` for a theme unit, `{ id, grammar, words? }` for a grammar unit. `id` is the core id its decks will have (`te-health`; each course's deck for it is then `te-en-health`, `te-bn-health`, …), which must not exist yet: no core of that id, and no deck `te-<native>-health` in any course. When the first of them is written, the unit turns into `decks` in the same change; courses with no deck for it in any language they borrow from see it as "Coming". |
 | `words` | The unit's planned size in words, a whole number, 0 or more: a unit of grammar or reading decks gives 0, and so does a planned theme unit with no new roots. One size for every native language. On a planned unit, inside `planned` or beside it, not both. |
 | `grammar` | The grammar topics it teaches, below: a list, or one as text. On a planned unit, inside `planned` or beside it, not both. |
 | `milestone` | `"A1"`, `"A2"` or `"B1"`, on the unit where that level ends. A unit of `"*"` alone carries none. |

@@ -3,6 +3,7 @@ import 'dart:isolate';
 import 'package:flutter/foundation.dart';
 
 import '../../app/app_state.dart';
+import '../../app/course_explaining.dart';
 import '../../app/memory_progress.dart';
 import '../../core/data/course_path.dart';
 import '../../core/models/drill_mode.dart';
@@ -243,7 +244,7 @@ class ProgressNumbersHolder extends ChangeNotifier {
       day: calendarDay(now),
       // The minutes the clock and the teach cards added.
       studyTime: state.settings.studyTimeVersion,
-      native: language == null ? null : state.courseNative(language),
+      native: language == null ? null : state.courseKeyOf(language),
     );
     final entry = _entries[language] ??= _Entry();
     if (entry.key == key) return entry.value;

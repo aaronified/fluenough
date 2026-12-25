@@ -61,3 +61,7 @@ Owner standing order: Complete = "Wiktionary+Tatoeba maximum, or B1+culture, whi
 Gaps against the plan (cards / plan): cinema 61/62, weddings 45/51, relationships 50/51; A1 top-ups: pronouns 34/36, quantities 30/33, numbers-big 13/14, food 66/69, places 36/46, things 36/42, family 26/27; help unit has no sentences deck (3 matches). Not built: grammar sentences decks (Tatoeba has no base words), narrow IPA (no Finnish engine in `tools/`), proverbs beyond 60 of 513 qualifying entries, Kalevala and Seven Brothers texts from Wikisource/Gutenberg, multiword verbs, professional situations. The live dictionary pack and the Wiktionary API were not used for the word gaps; try them next.
 
 Merge notes: #2201, #2202, #2204 all append to `docs/review-queue/fi.md` (keep both sets of rows); `fi-path.yaml` header still says "24 word units"; B1 sentences write A2-taught words as `base:` entries, convertible to refs after both merge; topic id `fi-shopping-words-words` (#2199) is awkward and permanent once shipped. Branches to delete after merge: all eleven above. Residual risk: sentence bases in #2201 and #2202 had their last fixes unreviewed.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2569 (merged): all 34 words. Some IPA from kaikki; a Finnish speaker's check is still wanted.

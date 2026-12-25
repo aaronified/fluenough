@@ -89,3 +89,7 @@ Not done:
 - Skipped items: no English or Ukrainian link, a wrong or generic article behind the link, or an unsuitable or foreign-centred first sentence (for example Zakhar Berkut, Pysanka, motanka doll, Malevich, Repin, Bortniansky); about 40 further candidates were trimmed.
 - Stresses set by the builder or where sources differ are in `docs/review-queue/uk.md`; nothing is checked by a Ukrainian speaker.
 - Branch `decks/uk-c-culture-2` can be deleted if it was not deleted on merge.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2576 (merged): travel, adjectives-2, environment (39 new cards, the rest refs; travel and environment 2 short each). About 320 slots in the other 25 units were not attempted.

@@ -110,3 +110,7 @@ Merged: #2310, 4 culture decks of 18 cards (`ga-6500` to `ga-6571`: food and dri
 `B1Progress` does not count culture, so its figures do not change.
 
 Left out: articles with no Irish title (Champ, white pudding, Irish whiskey, full breakfast, Burren, Beltane and others), sentences that did not strip cleanly from the markup (Newgrange, Skellig Michael, Aran Islands, Croagh Patrick, River Shannon, bodhrán and others), and the creator Tomás Ó Criomhthain (first sentence lost its subject). For an Irish speaker: `docs/review-queue/ga.md`.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2579 (merged): 82 words (verbs-3 51/72, verbs-4 23/72, adjectives-2 8/62). The rest of those units are forms, rare senses or words already taught; the 37 other short units were not attempted.

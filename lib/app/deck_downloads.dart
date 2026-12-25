@@ -12,6 +12,7 @@ import '../core/decks/sha256.dart';
 import '../core/decks/script_fonts.dart' show contentFontScripts;
 import '../core/logs/log_entry.dart' show describeError;
 import '../core/decks/shared_data.dart';
+import '../core/languages/language_skills.dart' show englishCode;
 import '../core/review/review_queue.dart';
 import 'app_info.dart';
 import 'app_log.dart';
@@ -342,6 +343,24 @@ class DeckDownloads extends ChangeNotifier {
   /// The codes of the languages the learner learns, to load their fonts
   /// first. Set by `AppState`; null loads every font in one pass.
   Iterable<String> Function()? learningLanguages;
+
+  /// What [language]'s course is explained in, and what fills in for a unit
+  /// not written in it (ADR-0064), beside the languages the learner speaks.
+  /// Set by `AppState`; null adds none.
+  Iterable<String> Function(String language)? courseNatives;
+
+  /// The languages whose layers of [entry] download for a learner who speaks
+  /// [spoken]: those they would learn it from, what its course is explained
+  /// in, and English, which fills in for a unit not written in it.
+  List<String> _natives(IndexLanguage entry, List<String> spoken) {
+    final listed = <String>{for (final n in entry.natives) n.code};
+    final wanted = courseNatives?.call(entry.code) ?? const <String>[];
+    return <String>{
+      ...entry.nativesFor(spoken),
+      for (final code in <String>[...wanted, englishCode])
+        if (listed.contains(code)) code,
+    }.toList();
+  }
 
   // Progress notifications are kept to one per [progressNotifyMs], however
   // many files arrive: the UI redraws the bar, not once per file.
@@ -1028,7 +1047,7 @@ class DeckDownloads extends ChangeNotifier {
     final entry = _index?.language(language);
     if (entry == null) return const <IndexFile>[];
     return <IndexFile>[
-      for (final file in entry.filesFor(entry.nativesFor(spoken)))
+      for (final file in entry.filesFor(_natives(entry, spoken)))
         if (!_onPhone.containsKey(file.path)) file,
     ];
   }
@@ -1173,8 +1192,7 @@ class DeckDownloads extends ChangeNotifier {
   LanguageDownload? languageDownload(String language, List<String> spoken) {
     final entry = _index?.language(language);
     if (entry == null) return null;
-    final natives = entry.nativesFor(spoken);
-    final wanted = entry.filesFor(natives);
+    final wanted = entry.filesFor(_natives(entry, spoken));
     final fetched = _fetched[language] ?? const <String>{};
     bool isIn(IndexFile f) =>
         _onPhone.containsKey(f.path) || fetched.contains(f.path);
@@ -1192,7 +1210,7 @@ class DeckDownloads extends ChangeNotifier {
       bytes: wanted.where(isIn).fold(0, (sum, f) => sum + f.size),
       totalBytes: wanted.fold(0, (sum, f) => sum + f.size),
       readyBytes: entry
-          .firstFiles(natives, count: decksBeforeReady)
+          .firstFiles(entry.nativesFor(spoken), count: decksBeforeReady)
           .fold(0, (sum, f) => sum + f.size),
       ready: isReady(language, spoken),
     );
@@ -1292,7 +1310,7 @@ class DeckDownloads extends ChangeNotifier {
           if (entry.appTooOld) return DeckDownloadFailure.appTooOld;
           final failure = await _fetchAndKeep(
             language,
-            entry.filesFor(entry.nativesFor(spoken)),
+            entry.filesFor(_natives(entry, spoken)),
             groups: true,
             fonts: _fontsToFetch(entry),
           );
@@ -2094,7 +2112,7 @@ class DeckDownloads extends ChangeNotifier {
       if (entry == null) continue;
       final changes = changesFor(
         language,
-        _wantedFiles(entry, entry.nativesFor(spoken)),
+        _wantedFiles(entry, _natives(entry, spoken)),
         _onPhone,
         reviewer: _reviewer,
         // Only the fonts an update would fetch: one the learner chose not to

@@ -3,6 +3,7 @@ import '../core/models/card_set.dart';
 import '../core/models/deck.dart';
 import '../core/models/drill_mode.dart';
 import 'app_state.dart';
+import 'course_explaining.dart';
 
 /// Each course's sets with their members resolved, by the catalog's deck
 /// list, so that they are worked out once per catalog.
@@ -12,19 +13,19 @@ final Expando<Map<String, List<ResolvedSet>>> _resolved =
 /// The set cards of the learner's courses (DECK-FORMAT.md, Set cards;
 /// #515), and which a card belongs to.
 extension CardSets on AppState {
-  /// Every set of [language]'s course from [native], each with every member
-  /// the course teaches, in the set's order: a set by refs takes each ref's
-  /// card; a rules set the cells of its table with the value it fixes.
+  /// Every set of [language]'s course explained in [native], each with every
+  /// member the course teaches, in the set's order: a set by refs takes each
+  /// ref's card; a rules set the cells of its table with the value it fixes.
   List<ResolvedSet> courseSets(String language, String native) {
     final byCourse = _resolved[decks] ??= <String, List<ResolvedSet>>{};
-    return byCourse['$language/$native'] ??= _resolve(language, native);
+    final key = '$language/${courseChain(language, native).join('/')}';
+    return byCourse[key] ??= _resolve(language, native);
   }
 
   List<ResolvedSet> _resolve(String language, String native) {
     final course = <Deck>[
-      for (final entry in decks)
-        if (entry.language.code == language && entry.deck.native.code == native)
-          entry.deck,
+      for (final entry in courseDecksOf(language, native: native, from: decks))
+        entry.deck,
     ];
     if (!course.any((deck) => deck.sets.isNotEmpty)) {
       return const <ResolvedSet>[];
@@ -32,11 +33,14 @@ extension CardSets on AppState {
     final cards = <Card>[for (final deck in course) ...deck.cards];
     // A rules set may name a whole rules core: its merged deck is
     // `<lang>-<native>-<name>` for the core `<lang>-<name>`.
+    String core(Deck deck) =>
+        deck.id.substring(language.length + deck.native.code.length + 2);
     final rulesOf = <String, Set<String>>{
       for (final deck in course)
         if (deck.kind == DeckKind.rules)
-          '$language-${deck.id.substring(language.length + native.length + 2)}':
-              <String>{for (final rule in deck.rules) rule.id},
+          '$language-${core(deck)}': <String>{
+            for (final rule in deck.rules) rule.id,
+          },
     };
     return List<ResolvedSet>.unmodifiable(<ResolvedSet>[
       for (final deck in course)

@@ -68,3 +68,7 @@ Merged to `decks-live`: #2340 (words), #2342 (culture, situations, creators, rec
 | Grammar, sentences, script decks, IPA | No source; no engine |
 
 Open for a speaker: the phrasebook cards (`mag-9001` to `mag-9019`, older) look Bhojpuri in places.
+
+## Script and small Indic units (2026-12-25)
+
+Built in PR #2563 (waiting to merge): Devanagari letters, conjuncts and accent marks. Letters and marks from English Wikipedia "Devanagari"; conjuncts and examples from the course's own cards. Left out: letters or sound values specific to this language (the Wikipedia article request was rate limited); visarga and avagraha (no attested word). Sound differences stays planned (not in the audit's list).

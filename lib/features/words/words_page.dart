@@ -7,7 +7,6 @@ import 'package:flutter/rendering.dart'
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
-import '../../app/deck_catalog.dart';
 import '../../app/routes.dart';
 import '../../app/unlocks.dart';
 import '../../app/shell_tab.dart';
@@ -576,14 +575,7 @@ class _DictionaryViewState extends State<_DictionaryView> {
   /// The words the course plans up to B1, when the course's path is known
   /// and gives a number; null otherwise, and the line is left out.
   int? _coursePlanned(AppState state) {
-    final code = widget.language;
-    final native = state.courseNative(code);
-    final entries = <DeckEntry>[
-      for (final e in state.decksOf(code))
-        if (e.language.code == code && e.deck.native.code == native) e,
-    ];
-    if (entries.isEmpty) return null;
-    final planned = state.pathOf(entries.first)?.plannedWords ?? 0;
+    final planned = state.coursePathOf(widget.language)?.plannedWords ?? 0;
     return planned > 0 ? planned : null;
   }
 

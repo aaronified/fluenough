@@ -137,7 +137,7 @@ double? _hoursLeftToB1(AppState state, String language) {
   final units = state.courseUnits(language);
   if (units.isEmpty) return null;
   final inDecks = courseHours(state, language).left;
-  final coming = state.pathOf(units.first.first)?.unitsToWrite ?? 0;
+  final coming = state.coursePathOf(language)?.unitsToWrite ?? 0;
   if (coming == 0) return inDecks;
   final reviews = _reviewsOf(state, language);
   final fresh = _pairsToLearn(state, language, (_, mode) => (mode, null));

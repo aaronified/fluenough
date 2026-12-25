@@ -967,21 +967,19 @@ void main() {
   });
 
   group('the plan', () {
-    test('a written unit with no deck in the course\'s language is coming, '
-        'named from another course\'s deck for it', () async {
+    test('a unit with no deck in the course\'s language is taught from '
+        'English, and only an unwritten one is coming', () async {
       final state = await learner(native: 'bn');
       expect(state.courseUnits('zz').map((u) => u.map((e) => e.id)), [
         ['zz-bn-home'],
+        ['zz-en-grammar-case-endings'],
       ]);
       final plan = coursePlanOf(state, 'zz');
-      // A2 has no unit taught from Bengali, so nothing marks where it ends.
-      expect(plan.levelEnds, <CefrLevel, String>{CefrLevel.a1: 'zz-bn-home'});
+      expect(plan.levelEnds, <CefrLevel, String>{
+        CefrLevel.a1: 'zz-bn-home',
+        CefrLevel.a2: 'zz-en-grammar-case-endings',
+      });
       expect(plan.coming, <ComingUnit>[
-        (
-          title: 'In, to, with, from: case endings',
-          level: CefrLevel.a2,
-          words: null,
-        ),
         (title: 'Health', level: CefrLevel.b1, words: 60),
       ]);
     });

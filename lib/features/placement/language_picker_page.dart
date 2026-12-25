@@ -6,6 +6,7 @@ import 'package:flutter/rendering.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/course_explaining.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/language_offer.dart';
 import '../../app/language_skills.dart';
@@ -682,8 +683,9 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
 
   /// The language [language] is to be learned from, where the learner
   /// speaks more than one that teaches it: what they picked on its card,
-  /// else what the app suggests, the best covered. Placement does not ask
-  /// again. Null when there is no choice to make.
+  /// else what explains its course, by the rule before its decks are on the
+  /// phone. Placement does not ask again. Null when there is no choice to
+  /// make.
   String? _nativeChoice(AppState state, CatalogLanguage language) {
     final spoken = state.settings.spokenLanguages;
     final options = language.spokenNatives(spoken);
@@ -692,13 +694,12 @@ class _LanguagePickerPageState extends State<LanguagePickerPage> {
     final suggested = state.courseNative(code);
     if (_native[code] case final picked?) return picked;
     if (options.any((o) => o.code == suggested)) return suggested;
-    // Before its decks are on the phone, the best covered by the index,
-    // ties to the language the learner knows best.
-    int covered(CatalogNative o) =>
-        o.progress.hasPlan ? o.progress.writtenWords : o.progress.courseWords;
-    return options
-        .reduce((best, o) => covered(o) > covered(best) ? o : best)
-        .code;
+    // Before its decks are on the phone, the rule over what the index says
+    // it is made in.
+    return state.explainByRule(code, <String>[
+          for (final option in options) option.code,
+        ]) ??
+        options.first.code;
   }
 
   // ---------------------------------------------------------------------------

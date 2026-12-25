@@ -20,7 +20,7 @@ import 'word_mastery.dart';
 /// anything (the owner's design).
 ///
 /// The path is read only through `AppState`'s course and unit API
-/// (`courseUnits`, `pathOf`, `isFinished`, `scriptLearned`), so that a
+/// (`courseUnits`, `coursePathOf`, `isFinished`, `scriptLearned`), so that a
 /// change to how paths are written reaches this file through it.
 
 /// The CEFR levels a course's path is marked with, A1 to B1, the level a
@@ -78,13 +78,13 @@ class CoursePlan {
 /// The plan of [language]'s course, from its path (ADR-0036): where each
 /// level its path marks ends (`milestone:`), at the last unit of that level
 /// the course teaches, and each unit "Coming": planned and not written
-/// yet, or written but with no deck in the course's native language yet.
+/// yet, or written but with no deck in any of the course's languages yet.
 /// [CoursePlan.none] for a course without a path, or one whose path plans
 /// nothing.
 CoursePlan coursePlanOf(AppState state, String language) {
   final units = state.courseUnits(language);
   if (units.isEmpty) return CoursePlan.none;
-  final path = state.pathOf(units.first.first);
+  final path = state.coursePathOf(language);
   if (path == null) return CoursePlan.none;
   final plan = path.plan;
   final whole = state.languagePathOf(language)?.plan;
@@ -184,11 +184,11 @@ CefrLevel _levelOf(Milestone milestone) => switch (milestone) {
 };
 
 /// A coming unit's name. A planned unit's is its theme's, or for a grammar
-/// unit its planned id read as words. A written unit with no deck in the
-/// course's native language yet takes its theme's name, or its first
-/// deck's name, from another course's deck for it, from English first;
-/// else its first core id read as words. The decks' data, as a theme's
-/// name is, not interface text.
+/// unit its planned id read as words. A written unit with no deck in any of
+/// the course's languages yet takes its theme's name, or its first deck's
+/// name, from another course's deck for it, from English first; else its
+/// first core id read as words. The decks' data, as a theme's name is, not
+/// interface text.
 String _comingTitle(
   AppState state,
   PlanUnit unit,
@@ -648,6 +648,7 @@ CourseView? _courseView(
   final thePlan = plan ?? coursePlanOf(state, language);
   final recent = answers ?? state.recentAnswers;
   final first = units.first.first;
+  final path = state.coursePathOf(language);
 
   // Each unit's level: the first level whose end is at or after it.
   final ends = <CefrLevel, int>{
@@ -723,7 +724,7 @@ CourseView? _courseView(
         content: UnitContent(decks),
         status: status,
         due: state.dueInDecks(decks),
-        onPath: state.pathOf(decks.first)?.unitOf(decks.first.id) != null,
+        onPath: path?.unitOf(decks.first.id) != null,
         level: levelOf(i),
         yourScript: i == yourScriptAt,
       ),
@@ -811,7 +812,6 @@ CourseView? _courseView(
   // achievements' one rule (#2487): a word of the course (`countsAsWord`, so
   // no phrase, form or letter) that the learner has ever known, not one
   // placement credited.
-  final path = state.pathOf(first);
   final words = <String>[];
   final counted = <String>{};
   final reachedAt = <int>[];
@@ -984,15 +984,18 @@ CourseView? _courseView(
   ];
   // The course's own script decks of a script not learned: the decks its
   // units left out (`AppState.courseUnits`).
+  final ownDecks = <String>{
+    for (final entry in state.courseDecksOf(language)) entry.id,
+  };
   bool skipped(DeckEntry e) =>
       partial &&
-      e.deck.native.code == first.deck.native.code &&
+      ownDecks.contains(e.id) &&
       allScripts.contains(e.language.script) &&
       state.needsAlphabet(e) &&
       !state.learnsScriptOf(e.language);
   return CourseView(
     language: first.language,
-    native: first.deck.native,
+    native: state.courseNativeInfo(language) ?? first.deck.native,
     steps: steps,
     otherDecks: <DeckEntry>[
       for (final entry in left)
@@ -1043,6 +1046,6 @@ CourseView? _courseView(
 bool opensUnit(AppState state, String deckId) {
   final entry = state.deckById(deckId);
   if (entry == null) return false;
-  return state.pathOf(entry)?.unitOf(deckId) != null &&
+  return state.coursePathOf(entry.language.code)?.unitOf(deckId) != null &&
       unitOfDeck(state, deckId) != null;
 }

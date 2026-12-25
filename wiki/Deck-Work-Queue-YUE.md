@@ -66,3 +66,7 @@ Gaps and reasons:
 Merge order: #2231 and #2233 both edit `yue-path.yaml` in different lines; update the second branch from decks-live after the first merges. Branches to delete after merge: `decks/yue-c-words-1`, `decks/yue-c-grammar`, `decks/yue-c-culture`, `decks/yue-c-situations`.
 
 Lessons: the validator wants every grammar topic named in the path to be a deck `yue-grammar-<topic>`; layer prose may not hold Han characters without a reading beside them; kaikki's changed-tone marks (⁻) and the IPA tie bar must be removed before writing `ipa`; a grammar table's lemmas must be unique.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2570 (merged): yue-travel (62 words), yue-questions and the other short units filled from Wiktionary and refs. Left out: words with a cut-off or wrong first sense or a changed-tone reading (維修, 春節, 聖誕, 訂房, 座位, 排隊).

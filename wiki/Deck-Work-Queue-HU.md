@@ -58,3 +58,7 @@ Shortfalls: verb tables cover 64, 61 and 44 of about 75 A1 verbs (dump tags are 
 Merge order: the word PRs and #2205 and #2206 all edit `hu-path.yaml`, so expect conflicts after the first merges: update each branch from decks-live. Branches to delete after merge: `decks/hu-c-a2-words-1` to `-4`, `decks/hu-c-grammar-1`, `decks/hu-c-script`, `decks/hu-c-culture`.
 
 Lessons: allocate card ids by disjoint block per batch (words hu-0900 to 6161, script hu-9100, culture hu-9500); hyphenated lemmas have no `bases` the validator accepts; a reviewer must never lower `words:`; parallel agents sharing one checkout overwrite each other's helper files, so give each its own worktree.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2561 (merged): hu-groceries (17 refs) and 24 nouns. Still short, no usable sense in the pack: journey 1, health 1, travel 2, environment 2, weddings 3, verbs-4 1.

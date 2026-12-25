@@ -10,6 +10,21 @@ Later the same day, replacing the last sentence:
 
 > "put one single agent on the content translations. and once the app translations are done, do a release"
 
+### Reading decks (owner, 2026-12-25)
+
+> "Also, decks are saying that bengali and hindi cover n-1 decks. Why? All english decks should be handled by every language of instruction"
+
+So the reading decks are written in Hindi and Bengali too, for the courses that already have Hindi and Bengali layers. This replaces "left out" in finding 1 below.
+
+| Question | Decision |
+|---|---|
+| Where | One single file per language of instruction, `decks/te/te-hi-reading-<name>.yaml` and `te-bn-reading-<name>.yaml` beside the English `te-en-reading-<name>.yaml`; reading decks stay single files (owner, 2026-10-14) |
+| Shared | Passage and question ids, sentences, readings, IPA, glossary words and answers are the same in every file, and the validator holds them to it |
+| Written in the language | Name, description, passage titles, and the `hi` or `bn` text of each question, option and gloss. The English text stays beside it, because the released app needs `en` |
+| App change | None: `v0.16.0` already reads such a file, finds it on the path by the language of instruction, and shows a question in the learner's best known language that it has |
+| Order | Telugu, Kannada, Marathi, Tamil, Bengali (from Hindi), Assamese, Gujarati, Hindustani (from Bengali), then any others; one pull request per course |
+| Size | About 40,000 words of English in 493 decks |
+
 ## Order
 
 | Step | What |
@@ -51,7 +66,7 @@ Read from the code of `v0.15.6`, `main` and `decks-live`; nothing was run.
 
 | # | Finding | What is done about it |
 |---|---|---|
-| 1 | Reading decks are single files with one `native`, so they cannot carry Hindi or Bengali (te 69, kn 54, mr 74, ta 67 decks) | Left out: a Hindi or Bengali course has no reading passages until the format and the app change (the owner decides) |
+| 1 | Reading decks are single files with one `native`, so they cannot carry Hindi or Bengali (te 69, kn 54, mr 74, ta 67 decks) | Was left out. Since 2026-12-25 each is written as its own Hindi and Bengali file ([Reading decks](#reading-decks-owner-2026-12-25)) |
 | 2 | `v0.15.6` shows topics, creators, recommendations, culture glosses and section names in English; they follow the interface language, which the next release adds | Written now anyway |
 | 3 | Script guides and sound tips always come from the English layer (`deck_catalog.dart`), on `main` too | Layers written now; the app change comes later |
 | 4 | Sentence fill-in from the sentence bank works only from English (Telugu only) | Left for later |
