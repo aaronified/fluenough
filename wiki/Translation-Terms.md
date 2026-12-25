@@ -153,6 +153,8 @@ The 149 recurring terms of the interface that must be rendered the same way ever
 | **language you know / learn** | Languages already spoken / being learnt. | Languages | `settingsSpoken`, `settingsLearn`, `languagesStateKnow` |
 | **Know / Learn / Leave** | The three states of a skill pill. | Languages | `languagesStateKnow`, `languagesStateLearn`, `languagesStateLeave` |
 | **taught from** | The language the explanations are written in. | Language cards | `pickerTaughtFrom`, `nativeChoiceTitle`, `downloadsTaughtFrom` |
+| **explained in** | The language a course's lessons are explained in. The same idea as "taught from", on the screens of the language page. | Language page, course cards | `explainedIn`, `explainedInBorrowedLabel`, `explainSheetTitle` |
+| **Not yet / A little / I get by / Well** | The four levels of a skill, from none to fluent. "I get by" must fit a stop on a slider: ठीक (Hindi), মোটামুটি (Bengali). | Language page | `levelNotYet`, `levelLittle`, `levelGetBy`, `levelWell` |
 | **dialect** | The one variety the course teaches. | Language details | `languagesDialectLabel`, `languagesInfoDialect` |
 | **native speaker** | Someone who grew up with the language. | Reviewing, verification | `languagesVerifiedHeading`, `reviewReasonNotNative` |
 | **profile** | One person's separate progress on the phone. | Settings, picker | `profilesAdd`, `settingsRowProfiles` |

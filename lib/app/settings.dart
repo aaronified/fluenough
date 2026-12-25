@@ -7,6 +7,7 @@ import '../core/placement/outcome_log.dart';
 import '../core/data/spoken_languages.dart';
 import '../core/decks/font_check.dart';
 import '../core/decks/culture_options.dart';
+import '../core/languages/language_levels.dart';
 import '../core/languages/language_skills.dart';
 import '../core/progress/practice_week.dart' show dayKeyOf;
 import '../core/review/deck_review.dart';
@@ -193,6 +194,10 @@ class SettingsNotifier extends ChangeNotifier {
   Map<String, bool> _scriptsRead = const <String, bool>{};
   Map<String, Map<String, String>> _languageSkills =
       const <String, Map<String, String>>{};
+  Map<String, Map<String, int>> _languageLevels =
+      const <String, Map<String, int>>{};
+  Map<String, Set<String>> _stoppedCourses = const <String, Set<String>>{};
+  Map<String, LevelClash> _levelClashes = const <String, LevelClash>{};
   bool _latinKnownDone = false;
   List<String> _placementOffers = const <String>[];
 
@@ -239,6 +244,54 @@ class SettingsNotifier extends ChangeNotifier {
       next[language] = Map<String, String>.unmodifiable(skills);
     }
     _languageSkills = Map<String, Map<String, String>>.unmodifiable(next);
+    notifyListeners();
+  }
+
+  /// How well each skill of [language] is known, by skill id, from 0 to 3
+  /// (`language_levels`; [LanguageStanding]), or null for a language never
+  /// listed.
+  Map<String, int>? languageLevelsOf(String language) =>
+      _languageLevels[language];
+
+  /// Keeps [levels] for [language], or with null forgets them.
+  void setLanguageLevels(String language, Map<String, int>? levels) {
+    final next = Map<String, Map<String, int>>.of(_languageLevels);
+    if (levels == null) {
+      if (next.remove(language) == null) return;
+    } else {
+      if (mapEquals(next[language], levels)) return;
+      next[language] = Map<String, int>.unmodifiable(levels);
+    }
+    _languageLevels = Map<String, Map<String, int>>.unmodifiable(next);
+    notifyListeners();
+  }
+
+  /// The skills, by id, lessons practised in a course the learner stopped
+  /// (`stopped_courses`), to practise again if they learn it again.
+  Set<String> stoppedSkillsOf(String language) =>
+      _stoppedCourses[language] ?? const <String>{};
+
+  void setStoppedSkills(String language, Set<String>? skills) {
+    final next = Map<String, Set<String>>.of(_stoppedCourses);
+    if (skills == null || skills.isEmpty) {
+      if (next.remove(language) == null) return;
+    } else {
+      if (setEquals(next[language], skills)) return;
+      next[language] = Set<String>.unmodifiable(skills);
+    }
+    _stoppedCourses = Map<String, Set<String>>.unmodifiable(next);
+    notifyListeners();
+  }
+
+  /// A check of [language]'s course that found a skill lower than the learner
+  /// said and has not been answered (`level_clash`).
+  LevelClash? levelClashOf(String language) => _levelClashes[language];
+
+  void setLevelClash(String language, LevelClash? clash) {
+    if (_levelClashes[language] == clash) return;
+    final next = Map<String, LevelClash>.of(_levelClashes);
+    clash == null ? next.remove(language) : next[language] = clash;
+    _levelClashes = Map<String, LevelClash>.unmodifiable(next);
     notifyListeners();
   }
 
@@ -768,6 +821,52 @@ class SettingsNotifier extends ChangeNotifier {
             ..._courseNatives,
             language: (native: native, offered: next),
           },
+        );
+    notifyListeners();
+  }
+
+  /// The language choices held now, for [restoreLanguageChoices]. Every map
+  /// here is replaced on a change, never changed in place.
+  LanguageChoices get languageChoices => LanguageChoices._(
+    skills: _languageSkills,
+    levels: _languageLevels,
+    stopped: _stoppedCourses,
+    clashes: _levelClashes,
+    spoken: _spokenLanguages,
+    learning: _learningLanguages,
+    learningChosen: _learningChosen,
+    learnedScripts: _scriptsLearned,
+    scriptsRead: _scriptsRead,
+    natives: _courseNatives,
+    uses: _courseUses,
+    explaining: _explainingLanguage,
+  );
+
+  /// Puts back [choices], as Undo does.
+  void restoreLanguageChoices(LanguageChoices choices) {
+    _languageSkills = choices._skills;
+    _languageLevels = choices._levels;
+    _stoppedCourses = choices._stopped;
+    _levelClashes = choices._clashes;
+    _spokenLanguages = choices._spoken;
+    _learningLanguages = choices._learning;
+    _learningChosen = choices._learningChosen;
+    _scriptsLearned = choices._learnedScripts;
+    _scriptsRead = choices._scriptsRead;
+    _courseNatives = choices._natives;
+    _courseUses = choices._uses;
+    _explainingLanguage = choices._explaining;
+    notifyListeners();
+  }
+
+  /// Forgets the learner's own choice for [language]'s course: it follows
+  /// the usual language again.
+  void removeCourseNative(String language) {
+    if (!_courseNatives.containsKey(language)) return;
+    _courseNatives =
+        Map<String, ({String native, Set<String> offered})>.unmodifiable(
+          <String, ({String native, Set<String> offered})>{..._courseNatives}
+            ..remove(language),
         );
     notifyListeners();
   }
@@ -1307,6 +1406,7 @@ class SettingsNotifier extends ChangeNotifier {
     _placementOutcomes = _without(_placementOutcomes, language);
     _placementCorrection = _without(_placementCorrection, language);
     _placementRuns = _without(_placementRuns, language);
+    _levelClashes = _without(_levelClashes, language);
     _placedDecks = Set<String>.unmodifiable(<String>{
       for (final id in _placedDecks)
         if (Abilities.languageOf(id) != language) id,
@@ -1870,6 +1970,19 @@ class SettingsNotifier extends ChangeNotifier {
     },
     'scripts_read': jsonEncode(_scriptsRead),
     'language_skills': jsonEncode(_languageSkills),
+    'language_levels': jsonEncode(_languageLevels),
+    'stopped_courses': jsonEncode(<String, List<String>>{
+      for (final MapEntry(:key, :value) in _stoppedCourses.entries)
+        key: value.toList()..sort(),
+    }),
+    'level_clash': jsonEncode(<String, Object>{
+      for (final MapEntry(:key, :value) in _levelClashes.entries)
+        key: <String, Object>{
+          'skill': value.skill,
+          'said': value.said,
+          'found': value.found,
+        },
+    }),
     'latin_known_done': '$_latinKnownDone',
     'placement_offers': _placementOffers.join(','),
     'course_natives': jsonEncode(<String, Object>{
@@ -2406,6 +2519,41 @@ class SettingsNotifier extends ChangeNotifier {
         setLanguageSkills(key, skills);
       }
     }
+    if (pick('language_levels', _parseJsonMap) case final v?) {
+      _restoreLevels(v);
+    }
+    if (pick('stopped_courses', _parseJsonMap) case final v?) {
+      final code = RegExp(r'^[a-z]{2,3}$');
+      _stoppedCourses = Map<String, Set<String>>.unmodifiable(
+        <String, Set<String>>{
+          for (final MapEntry(:key, :value) in v.entries)
+            if (code.hasMatch(key) && value is List)
+              key: Set<String>.unmodifiable(<String>{
+                for (final id in value)
+                  if (id is String && SkillKey.parse(id) != null) id,
+              }),
+        },
+      );
+      notifyListeners();
+    }
+    if (pick('level_clash', _parseJsonMap) case final v?) {
+      final code = RegExp(r'^[a-z]{2,3}$');
+      bool level(Object? n) => n is int && n >= 0 && n <= 3;
+      _levelClashes = Map<String, LevelClash>.unmodifiable(<String, LevelClash>{
+        for (final MapEntry(:key, :value) in v.entries)
+          if (code.hasMatch(key) && value is Map)
+            if (value['skill'] case final String skill
+                when SkillKey.parse(skill) != null &&
+                    level(value['said']) &&
+                    level(value['found']))
+              key: (
+                skill: skill,
+                said: value['said'] as int,
+                found: value['found'] as int,
+              ),
+      });
+      notifyListeners();
+    }
     if (pick('latin_known_done', flag) case final v?) latinKnownDone = v;
     if (pick('placement_offers', (t) => t) case final v?) {
       placementOffers = <String>[
@@ -2447,6 +2595,19 @@ class SettingsNotifier extends ChangeNotifier {
       };
     }
     _restoreCulture(stored);
+  }
+
+  /// The stored `language_levels`, in place of those held: a backup that has
+  /// none leaves none, so that the migration runs on what it brings.
+  void _restoreLevels(Map<String, Object?> stored) {
+    final restored = <String, Map<String, int>>{
+      for (final MapEntry(:key, :value) in stored.entries)
+        if (_languageCode.hasMatch(key) && value is Map)
+          key: Map<String, int>.unmodifiable(levelsFromStored(value)),
+    };
+    if (restored.isEmpty && _languageLevels.isEmpty) return;
+    _languageLevels = Map<String, Map<String, int>>.unmodifiable(restored);
+    notifyListeners();
   }
 
   /// Restores the per-language culture options. A store that has the map reads
@@ -2589,4 +2750,36 @@ class PlacementRange {
 
   @override
   int get hashCode => Object.hash(start, low, high, label);
+}
+
+/// What the learner's language choices were, held for Undo
+/// ([SettingsNotifier.languageChoices]).
+class LanguageChoices {
+  const LanguageChoices._({
+    required this._skills,
+    required this._levels,
+    required this._stopped,
+    required this._clashes,
+    required this._spoken,
+    required this._learning,
+    required this._learningChosen,
+    required this._learnedScripts,
+    required this._scriptsRead,
+    required this._natives,
+    required this._uses,
+    required this._explaining,
+  });
+
+  final Map<String, Map<String, String>> _skills;
+  final Map<String, Map<String, int>> _levels;
+  final Map<String, Set<String>> _stopped;
+  final Map<String, LevelClash> _clashes;
+  final List<String> _spoken;
+  final List<String> _learning;
+  final bool _learningChosen;
+  final Map<String, Set<String>> _learnedScripts;
+  final Map<String, bool> _scriptsRead;
+  final Map<String, ({String native, Set<String> offered})> _natives;
+  final Map<String, _CourseUse> _uses;
+  final String _explaining;
 }

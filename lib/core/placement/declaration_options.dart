@@ -25,3 +25,24 @@ List<PlacementDeclaration> declarationOptionsFor(int built) =>
         PlacementDeclaration.beginner,
       ],
     ];
+
+/// The declaration a check starts from, for a learner whose highest practised
+/// skill is at [level] (0 to 3): "A little" is Amateur, "I get by" Advanced,
+/// "Well" Expert, capped to what is [offered]. Null at "New", where the
+/// question is asked, or where nothing is offered.
+PlacementDeclaration? declarationForLevel(
+  int level,
+  List<PlacementDeclaration> offered,
+) {
+  const order = <PlacementDeclaration>[
+    PlacementDeclaration.expert,
+    PlacementDeclaration.advanced,
+    PlacementDeclaration.amateur,
+  ];
+  if (level <= 0) return null;
+  final wanted = order[level >= 3 ? 0 : 3 - level];
+  for (final d in order.sublist(order.indexOf(wanted))) {
+    if (offered.contains(d)) return d;
+  }
+  return null;
+}

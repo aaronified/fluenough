@@ -3,11 +3,11 @@
 // switches and the open items are in its three-dot menu, Your decks is a row
 // below the list, and Learn from is in a language's own sheet.
 import 'package:fluenough/app/app_state.dart';
+import 'package:fluenough/app/course_explaining.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
-import 'package:fluenough/features/placement/native_choice.dart';
 import 'package:fluenough/features/settings/settings_page.dart';
 import 'package:fluenough/features/settings/research_page.dart';
 import 'package:fluenough/features/settings/your_decks_page.dart';
@@ -298,8 +298,8 @@ void main() {
     expect(find.byType(YourDecksPage), findsOneWidget);
   });
 
-  testWidgets('Learn from is in the language sheet, for a course more than '
-      'one spoken language teaches, with the link icon', (tester) async {
+  testWidgets('what explains the lessons is on the language page, not in '
+      'the menu, and its sheet offers each course', (tester) async {
     usePhone(tester);
     final state = AppState.test(
       decks: MemoryDeckSource(hindi(bengali: const <String>{'a'})),
@@ -327,30 +327,35 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(language);
     await tester.pumpAndSettle();
-    final row = find.byKey(const ValueKey<String>('languages-native'));
+    final row = find.byKey(const ValueKey<String>('languages-explained'));
     await tester.ensureVisible(row);
     await tester.pumpAndSettle();
-    expect(find.text(l10n.nativeChoiceTitle('Hindi')), findsOneWidget);
-    expect(
-      find.descendant(of: row, matching: find.byIcon(Icons.open_in_new)),
-      findsOneWidget,
-    );
     await tester.tap(row);
     await tester.pumpAndSettle();
-    expect(find.byType(NativeChoicePage), findsOneWidget);
+    // The usual language's row is "Same as every course"; the other one has
+    // its own.
+    final other = state.usualExplaining == 'bn' ? 'en' : 'bn';
+    expect(find.byKey(const ValueKey<String>('explain-')), findsOneWidget);
+    expect(find.byKey(ValueKey<String>('explain-$other')), findsOneWidget);
   });
 
-  testWidgets('a course taught from one language has no Learn from row', (
+  testWidgets('a course taught from one language is explained in it alone', (
     tester,
   ) async {
     await _pump(tester);
     final language = find.byKey(const ValueKey<String>('language-es'));
     await tester.tap(language);
     await tester.pumpAndSettle();
-    expect(
-      find.byKey(const ValueKey<String>('languages-native')),
-      findsNothing,
-    );
+    final row = find.byKey(const ValueKey<String>('languages-explained'));
+    await tester.ensureVisible(row);
+    await tester.pumpAndSettle();
+    await tester.tap(row);
+    await tester.pumpAndSettle();
+    // Only "Same as every course", which is English.
+    expect(find.byKey(const ValueKey<String>('explain-')), findsOneWidget);
+    for (final code in <String>['en', 'bn']) {
+      expect(find.byKey(ValueKey<String>('explain-$code')), findsNothing);
+    }
   });
 
   for (final mode in <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {

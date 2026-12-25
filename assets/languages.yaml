@@ -23,6 +23,8 @@
 #                   `iso639_3` carries, three letters, not a promise that it
 #                   is in ISO 639-3.
 #   name, own_name  its English name, and its name for itself (in its script)
+#   own_names       for a language written in several scripts, its name for
+#                   itself in each, by script; one left out has own_name
 #   scripts         the scripts it is written in, as deck files name them
 #                   (`latin`, `bengali`), its own first: the one its courses
 #                   are written in, which the review-pair rule compares (#551).
@@ -137,7 +139,7 @@ languages:
       script_question: "Savez-vous lire l'écriture latine ?", script_can_read: "Je sais lire l'écriture latine", script_text: "unchecked" }  # Claude-written, for a speaker to check
   - { code: "te", popular: true, iso639_3: "tel", name: "Telugu", aliases: ["तेलगु", "তেলেগু", "તેલગુ", "தெலுகு"], own_name: "తెలుగు", scripts: ["telugu"], family: "dravidian",
       script_question: "మీరు తెలుగు లిపిని చదవగలరా?", script_can_read: "నేను తెలుగు లిపిని చదవగలను", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "hi", popular: true, dialect: "Khari Boli (खड़ी बोली), standard Hindustani", iso639_3: "hin", name: "Hindustani", own_name: "हिन्दुस्तानी · ہندوستانی", scripts: ["devanagari", "perso_arabic"], family: "indo_aryan",
+  - { code: "hi", popular: true, dialect: "Khari Boli (खड़ी बोली), standard Hindustani", iso639_3: "hin", name: "Hindustani", own_name: "हिन्दुस्तानी · ہندوستانی", own_names: { devanagari: "हिन्दुस्तानी", perso_arabic: "ہندوستانی" }, scripts: ["devanagari", "perso_arabic"], family: "indo_aryan",
       aliases: ["Hindi", "Urdu", "हिन्दी", "उर्दू", "اردو", "ہندی", "হিন্দি", "উর্দু", "હિન્દી", "ઉર્દૂ", "இந்தி", "ஹிந்தி", "உருது", "హిందీ", "ఉర్దూ"],
       scripts_question: "आप हिन्दुस्तानी किन लिपियों में पढ़ सकते हैं?",
       script_can_read: { devanagari: "मुझे देवनागरी लिपि पढ़नी आती है", "perso_arabic": "مجھے فارسی-عربی (اردو) رسم الخط پڑھنا آتا ہے" }, script_text: "unchecked" }  # Hindi and Urdu as one course (#623); Claude-written, for a speaker to check
@@ -158,10 +160,10 @@ languages:
       script_question: "के तुसेंगी देवनागरी लिपि पढ़नी औंदी ऐ?", script_can_read: "मिगी देवनागरी लिपि पढ़नी औंदी ऐ", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
   - { code: "gu", iso639_3: "guj", name: "Gujarati", own_name: "ગુજરાતી", scripts: ["gujarati"], family: "indo_aryan",
       script_question: "શું તમે ગુજરાતી લિપિ વાંચી શકો છો?", script_can_read: "હું ગુજરાતી લિપિ વાંચી શકું છું", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "ks", iso639_3: "kas", name: "Kashmiri", own_name: "کٲشُر", scripts: ["perso_arabic", "devanagari"], family: "indo_aryan",
+  - { code: "ks", iso639_3: "kas", name: "Kashmiri", own_name: "کٲشُر", own_names: { perso_arabic: "کٲشُر", devanagari: "कॉशुर" }, scripts: ["perso_arabic", "devanagari"], family: "indo_aryan",
       scripts_question: "توٚہہِ کوٚن لِپِیَن منٛز ہیکِو کٲشُر پَرُن؟",
       script_can_read: { perso_arabic: "بہٕ ہیکہٕ فارسی-عربی لِپی پَرُن", devanagari: "بہٕ ہیکہٕ دیوناگری لِپی پَرُن" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "kok", iso639_3: "kok", name: "Konkani", own_name: "कोंकणी", scripts: ["devanagari", "kannada", "malayalam"], family: "indo_aryan",
+  - { code: "kok", iso639_3: "kok", name: "Konkani", own_name: "कोंकणी", own_names: { devanagari: "कोंकणी", kannada: "ಕೊಂಕಣಿ", malayalam: "കൊങ്കണി" }, scripts: ["devanagari", "kannada", "malayalam"], family: "indo_aryan",
       scripts_question: "तुमी कोंकणी खंयच्या लिपींनी वाचूं शकता?",
       script_can_read: { devanagari: "म्हाका देवनागरी लिपी वाचपाक येता", kannada: "म्हाका कन्नड लिपी वाचपाक येता", malayalam: "म्हाका मलयाळम लिपी वाचपाक येता" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
   - { code: "mai", iso639_3: "mai", name: "Maithili", own_name: "मैथिली", scripts: ["devanagari"], family: "indo_aryan",
@@ -175,7 +177,7 @@ languages:
       script_question: "के तपाईं देवनागरी लिपि पढ्न सक्नुहुन्छ?", script_can_read: "म देवनागरी लिपि पढ्न सक्छु", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
   - { code: "or", iso639_3: "ory", name: "Odia", own_name: "ଓଡ଼ିଆ", scripts: ["odia"], family: "indo_aryan",
       script_question: "ଆପଣ ଓଡ଼ିଆ ଲିପି ପଢ଼ି ପାରିବେ କି?", script_can_read: "ମୁଁ ଓଡ଼ିଆ ଲିପି ପଢ଼ି ପାରେ", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "pa", dialect: "Majhi (ਮਾਝੀ), the Eastern Punjabi standard", iso639_3: "pan", name: "Punjabi", own_name: "ਪੰਜਾਬੀ", scripts: ["gurmukhi", "shahmukhi"], family: "indo_aryan",
+  - { code: "pa", dialect: "Majhi (ਮਾਝੀ), the Eastern Punjabi standard", iso639_3: "pan", name: "Punjabi", own_name: "ਪੰਜਾਬੀ", own_names: { gurmukhi: "ਪੰਜਾਬੀ", shahmukhi: "پنجابی" }, scripts: ["gurmukhi", "shahmukhi"], family: "indo_aryan",
       scripts_question: "ਤੁਸੀਂ ਪੰਜਾਬੀ ਕਿਹੜੀਆਂ ਲਿਪੀਆਂ ਵਿੱਚ ਪੜ੍ਹ ਸਕਦੇ ਹੋ?",
       script_can_read: { gurmukhi: "ਮੈਨੂੰ ਗੁਰਮੁਖੀ ਲਿਪੀ ਪੜ੍ਹਨੀ ਆਉਂਦੀ ਹੈ", shahmukhi: "ਮੈਨੂੰ ਸ਼ਾਹਮੁਖੀ ਲਿਪੀ ਪੜ੍ਹਨੀ ਆਉਂਦੀ ਹੈ" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
   - { code: "sa", dialect: "Classical Sanskrit (संस्कृतम्), as Pāṇini's grammar fixes it", iso639_3: "san", name: "Classical Sanskrit", aliases: ["Sanskrit", "Pāṇinian", "संस्कृत"], own_name: "संस्कृतम्", scripts: ["devanagari"], book_scripts: ["latin"], family: "indo_aryan",
@@ -183,7 +185,7 @@ languages:
   - { code: "sat", iso639_3: "sat", name: "Santali", own_name: "ᱥᱟᱱᱛᱟᱲᱤ", scripts: ["ol_chiki", "latin", "devanagari", "bengali"], family: "austroasiatic",
       scripts_question: "ᱟᱢ ᱪᱚᱠ ᱪᱚᱠ ᱞᱤᱯᱤ ᱛᱮ ᱥᱟᱱᱛᱟᱲᱤ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ?",
       script_can_read: { ol_chiki: "ᱤᱧ ᱚᱞ ᱪᱤᱠᱤ ᱞᱤᱯᱤ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ", latin: "ᱤᱧ ᱞᱟᱛᱤᱱ ᱞᱤᱯᱤ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ", devanagari: "ᱤᱧ ᱫᱮᱵᱚᱱᱟᱜᱚᱨᱤ ᱞᱤᱯᱤ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ", bengali: "ᱤᱧ ᱯᱩᱨᱵᱤ ᱱᱟᱜᱨᱤ ᱞᱤᱯᱤ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "sd", iso639_3: "snd", name: "Sindhi", own_name: "سنڌي", scripts: ["perso_arabic", "devanagari"], family: "indo_aryan",
+  - { code: "sd", iso639_3: "snd", name: "Sindhi", own_name: "سنڌي", own_names: { perso_arabic: "سنڌي", devanagari: "सिन्धी" }, scripts: ["perso_arabic", "devanagari"], family: "indo_aryan",
       scripts_question: "ڇا توهان سنڌي ڪهڙين لپين ۾ پڙهي سگهو ٿا؟",
       script_can_read: { perso_arabic: "مون کي فارسي-عربي لپي پڙهڻ اچي ٿي", devanagari: "مون کي ديوناگري لپي پڙهڻ اچي ٿي" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
   - { code: "ta", iso639_3: "tam", name: "Tamil", aliases: ["તમિલ"], own_name: "தமிழ்", scripts: ["tamil"], family: "dravidian",
@@ -225,7 +227,7 @@ languages:
       scripts_question: "sina ken lukin e toki pona kepeken sitelen seme?",
       script_can_read: { latin: "mi ken lukin e sitelen Lasina", sitelen_pona: "mi ken lukin e sitelen pona" }, script_text: "unchecked" }  # sitelen pona with Latin (owner, 2026-11-16); Claude-written, for a speaker to check
   - { code: "jbo", iso639_3: "jbo", name: "Lojban", own_name: "la .lojban.", scripts: ["latin"], family: "constructed" }
-  - { code: "isv", iso639_3: "isv", name: "Interslavic", own_name: "Medžuslovjansky · Меджусловјанскы", scripts: ["latin", "cyrillic"], family: "constructed",
+  - { code: "isv", iso639_3: "isv", name: "Interslavic", own_name: "Medžuslovjansky · Меджусловјанскы", own_names: { latin: "Medžuslovjansky", cyrillic: "Меджусловјанскы" }, scripts: ["latin", "cyrillic"], family: "constructed",
       aliases: ["Slovianski", "Medžuslovjansky", "Меджусловјанскы"] }
   # The planned languages (#959): listed so the scope is clear, with no decks yet.
   # Living languages of the language-paths scheme (wiki/Plan-Language-Paths-Scheme.md).
@@ -238,7 +240,7 @@ languages:
   - { code: "yi", iso639_3: "yid", name: "Yiddish", own_name: "ייִדיש", scripts: ["hebrew"], family: "germanic" }
   - { code: "ru", iso639_3: "rus", name: "Russian", aliases: ["रशियन", "রাশিয়ান", "રૂસી"], own_name: "Русский", scripts: ["cyrillic"], family: "slavic" }
   - { code: "pl", iso639_3: "pol", name: "Polish", own_name: "Polski", scripts: ["latin"], family: "slavic" }
-  - { code: "hbs", iso639_3: "hbs", name: "Serbo-Croatian", own_name: "Srpskohrvatski · Српскохрватски", scripts: ["latin", "cyrillic"], family: "slavic",
+  - { code: "hbs", iso639_3: "hbs", name: "Serbo-Croatian", own_name: "Srpskohrvatski · Српскохрватски", own_names: { latin: "Srpskohrvatski", cyrillic: "Српскохрватски" }, scripts: ["latin", "cyrillic"], family: "slavic",
       aliases: ["Serbian", "Croatian", "Bosnian", "Montenegrin", "Srpski", "Hrvatski", "Српски", "Bosanski"] }
   - { code: "el", iso639_3: "ell", name: "Greek (Modern)", own_name: "Ελληνικά", scripts: ["greek"], family: "hellenic",
       aliases: ["Greek", "Modern Greek", "ग्रीक"] }

@@ -11,7 +11,7 @@ import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/data/spoken_languages.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/decks/path_model.dart';
-import 'package:fluenough/features/languages/language_skills_sheet.dart';
+import 'package:fluenough/features/languages/language_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -350,16 +350,23 @@ void main() {
       );
     });
 
-    testWidgets("Add it opens the language's skills sheet", (tester) async {
+    testWidgets("Add it opens the sliders of the language's skills", (
+      tester,
+    ) async {
       await _pump(tester, await _learner(scripts: <String>{_perso}));
       await _toBottom(tester);
       final add = find.byKey(const ValueKey<String>('skipped-script-add'));
       await tester.ensureVisible(add);
       await tester.pumpAndSettle();
-      expect(find.byType(LanguageSkillsSheet), findsNothing);
+      expect(find.byType(SkillsSlidersSheet), findsNothing);
       await tester.tap(add);
       await tester.pumpAndSettle();
-      expect(find.byType(LanguageSkillsSheet), findsOneWidget);
+      expect(find.byType(SkillsSlidersSheet), findsOneWidget);
+      // The script left out is there to be taken up.
+      expect(
+        find.byKey(const ValueKey<String>('slider-read:$_dev')),
+        findsOneWidget,
+      );
     });
 
     testWidgets('Add it is named for the script for a screen reader', (

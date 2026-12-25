@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/features.dart';
+import '../../core/data/spoken_languages.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/card_text_scale.dart';
@@ -12,6 +13,7 @@ import '../../ui/widgets/header_card.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/snack.dart';
 import '../downloads/download_text.dart';
+import 'course_explained.dart';
 import 'path_model.dart';
 import '../private/private_notes.dart';
 
@@ -29,7 +31,11 @@ class CourseCard extends StatefulWidget {
     this.hours = (spent: 0, left: null),
     this.onCulture,
     this.cultureShown = false,
+    this.spokenList,
   });
+
+  /// The catalog of languages, in place of the asset: for tests.
+  final List<SpokenLanguage>? spokenList;
 
   final CourseView view;
 
@@ -105,6 +111,7 @@ class _CourseCardState extends State<CourseCard> {
           PrivateModifiedTag(language: language),
           PrivateNoVoiceNotice(code: language),
           const SizedBox(height: 8),
+          CourseExplainedIn(language: language, spokenList: widget.spokenList),
           busy
               ? _DownloadBar(downloads: downloads, language: language)
               : _ProgressBar(view: view),

@@ -10,6 +10,8 @@ import '../../app/placement_outcomes.dart';
 import '../../app/placement_profiles.dart';
 import '../../app/placement_recheck.dart';
 import '../../app/placement_run_setup.dart';
+import '../../core/data/course_path.dart' show Milestone;
+import '../../core/languages/language_levels.dart';
 import '../../core/languages/language_skills.dart';
 import '../../core/placement/assurance_model.dart';
 import '../../core/placement/declaration_options.dart';
@@ -106,7 +108,10 @@ enum FindLevelEnd {
 /// else the run, which writes its outcome when it ends.
 ///
 /// [built] is how many levels the path is written to the end of
-/// (`B1Progress.builtLevel`): below A1 nothing is offered.
+/// (`B1Progress.builtLevel`): below A1 nothing is offered. [declared] is what
+/// the learner already said of their level, on the language page: the
+/// declaration is then not asked again. A result below a level said there is
+/// kept for the page to show both ([SettingsNotifier.levelClashOf]).
 ///
 /// The check is held as a lesson is ([AppState.beginLesson]): a course that
 /// waits for another language goes on as it is, and no deck the check asks
@@ -119,6 +124,7 @@ Future<FindLevelEnd> startFindLevel(
   required int built,
   required LanguageSkills skills,
   required List<SkillKey> shape,
+  PlacementDeclaration? declared,
 }) async {
   state.beginLesson();
   try {
@@ -130,6 +136,7 @@ Future<FindLevelEnd> startFindLevel(
       built: built,
       skills: skills,
       shape: shape,
+      declared: declared,
     );
   } finally {
     state.endLesson();
@@ -145,6 +152,7 @@ Future<FindLevelEnd> _checkLevel(
   required int built,
   required LanguageSkills skills,
   required List<SkillKey> shape,
+  PlacementDeclaration? declared,
 }) async {
   final l10n = AppLocalizations.of(context)!;
   final navigator = Navigator.of(context);
@@ -323,15 +331,17 @@ Future<FindLevelEnd> _checkLevel(
       showAppSnackBar(context, l10n.findLevelNothingToCheckNoVoice(name));
       return FindLevelEnd.cancelled;
     }
-    final answer = await navigator.push<PlacementDeclaration>(
-      MaterialPageRoute<PlacementDeclaration>(
-        settings: const RouteSettings(name: '/find-level-declaration'),
-        builder: (_) => FindLevelDeclarationPage(
-          language: name,
-          options: declarationOptionsFor(built),
-        ),
-      ),
-    );
+    final answer =
+        declared ??
+        await navigator.push<PlacementDeclaration>(
+          MaterialPageRoute<PlacementDeclaration>(
+            settings: const RouteSettings(name: '/find-level-declaration'),
+            builder: (_) => FindLevelDeclarationPage(
+              language: name,
+              options: declarationOptionsFor(built),
+            ),
+          ),
+        );
     // Back: the whole of Find my level is cancelled and nothing is written.
     if (answer == null || !context.mounted) return FindLevelEnd.cancelled;
     // Beginner skips the run: nothing is asked or credited, and the learner
@@ -520,6 +530,7 @@ Future<FindLevelEnd> _checkLevel(
             native: native,
             recheck: unconfirmed || lower,
           );
+          _noteLowerResult(state, code, plan, result, overrides, shape);
           if (unconfirmed || lower) toast = l10n.findLevelToastNewSet(name);
         },
         recheck: unconfirmed
@@ -563,4 +574,62 @@ Future<bool?> _confirmBeginner(BuildContext context, String name) {
       ],
     ),
   );
+}
+
+/// Keeps, for the language page, the first skill the check found lower than
+/// the learner had said, so that it can offer both (wiki,
+/// Plan-Language-Selection); clears what an earlier check left.
+void _noteLowerResult(
+  AppState state,
+  String code,
+  PlacementRunPlan plan,
+  V3Result result,
+  Map<PlacementSkill, int> overrides,
+  List<SkillKey> shape,
+) {
+  try {
+    final kept = state.settings.languageLevelsOf(code);
+    if (kept == null) return;
+    final path = state.coursePathOf(code);
+    final end = path?.milestoneIndex(Milestone.a1);
+    int? a1;
+    if (path != null && end != null) {
+      final ids = <String>{
+        for (final unit in path.plan.take(end + 1)) ...unit.decks,
+      };
+      a1 = plan.decks.where((e) => ids.contains(e.id)).length;
+    }
+    final own = state.ownScriptOf(code);
+    SkillKey? script(SkillKind kind) {
+      final of = shape.where((k) => k.kind == kind);
+      return of.where((k) => k.script == own).firstOrNull ?? of.firstOrNull;
+    }
+
+    for (final found in result.skills) {
+      final reached =
+          overrides[found.skill] ?? (found.placed ? found.startUnit : null);
+      if (reached == null) continue;
+      final key = switch (found.skill) {
+        PlacementSkill.hear => const SkillKey(SkillKind.hear),
+        PlacementSkill.say => const SkillKey(SkillKind.speak),
+        PlacementSkill.read => script(SkillKind.read),
+        PlacementSkill.write => script(SkillKind.write),
+        _ => null,
+      };
+      final said = key == null ? null : kept[key.id];
+      if (key == null || said == null) continue;
+      final level = levelOfCheck(reached, total: plan.decks.length, a1: a1);
+      if (level < said) {
+        state.settings.setLevelClash(code, (
+          skill: key.id,
+          said: said,
+          found: level,
+        ));
+        return;
+      }
+    }
+    state.settings.setLevelClash(code, null);
+  } on Object catch (error) {
+    state.log.warning('Find my level ($code): the level said: $error');
+  }
 }

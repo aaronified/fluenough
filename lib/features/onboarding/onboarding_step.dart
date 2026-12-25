@@ -6,6 +6,7 @@ import '../../app/app_state.dart';
 import '../../app/language_skills.dart';
 import '../../app/skill.dart';
 import '../../core/data/spoken_languages.dart';
+import '../../core/languages/language_levels.dart';
 import '../../core/languages/language_skills.dart';
 import '../../core/sound/sound_check.dart';
 import '../../l10n/app_localizations.dart';
@@ -191,7 +192,16 @@ class OnboardingAnswers extends ChangeNotifier {
       for (final c in _chosen.values)
         if (c.skills.anyLearn && !c.language.isNotation) c.language.code,
     ];
+    final english = state.settings.languageLevelsOf(englishCode);
     state.settings
+      ..setLanguageLevels(
+        englishCode,
+        english ??
+            <String, int>{
+              for (final key in englishKnownByDefault().held)
+                key.id: SkillLevel.well,
+            },
+      )
       ..setLanguageSkills(englishCode, englishKnownByDefault().toStored())
       ..scriptsRead = <String, bool>{...state.settings.scriptsRead, 'en': true}
       ..spokenLanguages = <String>[

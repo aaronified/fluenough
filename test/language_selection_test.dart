@@ -824,6 +824,11 @@ languages:
         await pumpLanguages(tester, listWith(v));
         await tester.tap(key('language-es'));
         await tester.pumpAndSettle();
+        await scrollListTo(tester, key('languages-details'));
+        await tester.ensureVisible(key('languages-details'));
+        await tester.pumpAndSettle();
+        await tester.tap(key('languages-details'));
+        await tester.pumpAndSettle();
         await tester.tap(find.text('i'));
         await tester.pumpAndSettle();
         final text = l10n(tester);

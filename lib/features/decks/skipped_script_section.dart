@@ -8,7 +8,7 @@ import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/deck_tile.dart';
 import '../../ui/widgets/grouped_list.dart';
-import '../languages/language_skills_sheet.dart';
+import '../languages/language_page.dart';
 import '../languages/language_views.dart';
 import 'path_model.dart';
 import '../../app/language_directory_loader.dart';
@@ -17,7 +17,7 @@ import '../../app/language_directory_loader.dart';
 /// path (owner's choice C of `skill-pills-onboarding` screen 4,
 /// 2026-11-01): a box naming the script, how many decks and cards it holds,
 /// why they are not on the path and an Add it button that opens the
-/// language's skills sheet, and the decks listed under it, each opening its
+/// language's skill sliders, and the decks listed under it, each opening its
 /// own screen.
 class SkippedScriptSection extends StatefulWidget {
   const SkippedScriptSection({
@@ -59,7 +59,7 @@ class _SkippedScriptSectionState extends State<SkippedScriptSection> {
     if (!mounted) return;
     final views = languageViews(state, all).where((v) => v.code == code);
     if (views.isEmpty) return;
-    await showLanguageSkills(context, state, all, views.first);
+    await showSkillsSliders(context, all, views.first);
   }
 
   @override

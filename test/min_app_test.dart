@@ -14,7 +14,7 @@ import 'package:fluenough/core/decks/app_version.dart';
 import 'package:fluenough/core/decks/deck_index.dart';
 import 'package:fluenough/features/downloads/deck_update_controls.dart';
 import 'package:fluenough/features/languages/add_language_page.dart';
-import 'package:fluenough/features/languages/language_skills_sheet.dart';
+import 'package:fluenough/features/languages/language_page.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -396,11 +396,11 @@ void main() {
         find.descendant(of: es, matching: find.textContaining('Needs app')),
         findsNothing,
       );
-      // Tapping the greyed tile opens the page, not the skills sheet.
+      // Tapping the greyed tile opens the release page, not the language's.
       await tester.tap(hi);
       await tester.pumpAndSettle();
       expect(links.asked, <String>[AppLinks.latestRelease]);
-      expect(find.byType(LanguageSkillsSheet), findsNothing);
+      expect(find.byType(LanguagePage), findsNothing);
       // The full list's row says it too, with the action.
       await tester.tap(find.byKey(const ValueKey<String>('languages-see-all')));
       await tester.pumpAndSettle();
@@ -422,7 +422,7 @@ void main() {
         AppLinks.latestRelease,
         AppLinks.latestRelease,
       ]);
-      expect(find.byType(LanguageSkillsSheet), findsNothing);
+      expect(find.byType(LanguagePage), findsNothing);
       expect(tester.takeException(), isNull);
     });
 

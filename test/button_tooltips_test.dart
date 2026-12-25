@@ -72,7 +72,9 @@ void main() {
     },
   );
 
-  testWidgets('the Languages page and its sheet', (tester) async {
+  testWidgets('the Languages page, a language\'s page and its details', (
+    tester,
+  ) async {
     usePhone(tester, textScale: 1.4);
     await pumpScreen(
       tester,
@@ -91,7 +93,14 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(row);
     await tester.pumpAndSettle();
-    offenders.addAll(wordyButtons(tester, 'Languages sheet'));
+    offenders.addAll(wordyButtons(tester, 'Language page'));
+    final details = find.byKey(const ValueKey<String>('languages-details'));
+    await scrollListTo(tester, details);
+    await tester.ensureVisible(details);
+    await tester.pumpAndSettle();
+    await tester.tap(details);
+    await tester.pumpAndSettle();
+    offenders.addAll(wordyButtons(tester, 'Language details'));
     expect(offenders, isEmpty);
   });
 

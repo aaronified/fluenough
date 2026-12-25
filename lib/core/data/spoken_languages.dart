@@ -31,6 +31,7 @@ class SpokenLanguage {
     required this.iso639_3,
     required this.name,
     required this.ownName,
+    this.ownNames = const <String, String>{},
     this.scripts = const <String>[],
     this.family,
     this.scriptQuestion,
@@ -58,6 +59,13 @@ class SpokenLanguage {
 
   /// Its name for itself, such as "বাংলা".
   final String ownName;
+
+  /// Its name for itself in each script it is written in, by script, where
+  /// the list gives one (`own_names`); [ownName] for one it does not.
+  final Map<String, String> ownNames;
+
+  /// Its name for itself written in [script].
+  String ownNameIn(String? script) => ownNames[script] ?? ownName;
 
   /// The scripts it is written in, as decks name them (`latin`,
   /// `bengali`), its own first (#551): Punjabi's are `gurmukhi` and
@@ -416,6 +424,25 @@ bool _popular(Object? item, int i) {
 final _code = RegExp(r'^[a-z]{2,3}$');
 final _iso = RegExp(r'^[a-z]{3}$');
 
+/// An entry's `own_names`: its name for itself in each of [scripts].
+Map<String, String> _ownNames(Object? item, int i, List<String> scripts) {
+  final map = item is YamlMap ? item['own_names'] : null;
+  if (map == null) return const <String, String>{};
+  if (map is! YamlMap ||
+      map.entries.any(
+        (e) =>
+            !scripts.contains(e.key) ||
+            e.value is! String ||
+            (e.value as String).trim().isEmpty,
+      )) {
+    throw FormatException('languages[$i]: own_names is malformed');
+  }
+  return Map<String, String>.unmodifiable(<String, String>{
+    for (final MapEntry(:key, :value) in map.entries)
+      key as String: (value as String).trim(),
+  });
+}
+
 /// The languages in [text], `assets/languages.yaml`, in its order. Throws
 /// [FormatException] naming the entry at fault.
 List<SpokenLanguage> parseSpokenLanguages(String text) {
@@ -464,6 +491,7 @@ List<SpokenLanguage> parseSpokenLanguages(String text) {
         iso639_3: field('iso639_3', _iso),
         name: field('name'),
         ownName: field('own_name'),
+        ownNames: _ownNames(item, i, scripts),
         family: _optional(item, 'family', i, _script),
         scriptQuestion: _optional(item, 'script_question', i),
         scriptTextUnchecked: _unchecked(item, i),

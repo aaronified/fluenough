@@ -1,5 +1,5 @@
 // Find my level (owner, 2026-11-05; wiki/Plan-Placement-V2.md, steps 3 and 4)
-// from a language's sheet: tapping it never changes a skill; a language
+// from a language's page: tapping it never changes a skill; a language
 // whose decks are not on the phone is downloaded first, and the declaration
 // opens straight after, on the one tap; Back cancels everything; Beginner
 // asks and writes nothing; a paused run is offered back.
@@ -18,7 +18,6 @@ import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/data/course_path.dart' show Milestone;
 import 'package:fluenough/core/data/spoken_languages.dart';
 import 'package:fluenough/core/decks/language_catalog.dart';
-import 'package:fluenough/core/languages/language_skills.dart';
 import 'package:fluenough/core/models/drill_mode.dart';
 import 'package:fluenough/core/placement/assurance_model.dart';
 import 'package:fluenough/core/placement/item_bank.dart';
@@ -27,7 +26,7 @@ import 'package:fluenough/core/placement/saved_run.dart'
 import 'package:fluenough/core/placement/placement_questions.dart';
 import 'package:fluenough/core/placement/saved_v3_run.dart';
 import 'package:fluenough/core/placement/v3_session.dart' show V3ScriptStart;
-import 'package:fluenough/features/languages/language_skills_sheet.dart';
+import 'package:fluenough/features/languages/language_page.dart';
 import 'package:fluenough/features/languages/language_views.dart';
 import 'package:fluenough/features/placement/find_level_declaration.dart';
 import 'package:fluenough/features/placement/v3_run_page.dart';
@@ -111,15 +110,14 @@ CatalogLanguage _course(int built) => CatalogLanguage(
 
 SpokenLanguage get _es => pickerSpokenList.firstWhere((l) => l.code == 'es');
 
-const SkillKey _readLatin = SkillKey(SkillKind.read, 'latin');
-
-/// A learner who knows how to read Spanish, on a phone with [downloads].
-Future<AppState> _pumpSheet(
+/// A learner learning to read Spanish, on a phone with [downloads], on
+/// Spanish's page. [skills], stored, replaces "learning to read".
+Future<AppState> _pumpPage(
   WidgetTester tester, {
   required int built,
   DeckDownloads? downloads,
   AppState? state,
-  LanguageSkills? initial,
+  Map<String, String>? skills,
 }) async {
   final s =
       state ??
@@ -134,26 +132,34 @@ Future<AppState> _pumpSheet(
         ),
       );
   addTearDown(s.dispose);
+  s.settings.setLanguageSkills(
+    'es',
+    skills ?? <String, String>{'read:latin': 'learn'},
+  );
+  if ((skills ?? const <String, String>{'read:latin': 'learn'}).containsValue(
+    'learn',
+  )) {
+    s.setLearningLanguages(<String>['es']);
+  }
   usePhone(tester);
   await pumpScreen(
     tester,
-    Scaffold(
-      body: LanguageSkillsSheet(
-        view: LanguageView(_es, _course(built)),
-        initial:
-            initial ??
-            LanguageSkills(<SkillKey, SkillState>{_readLatin: SkillState.know}),
-      ),
+    LanguagePage(
+      view: LanguageView(_es, _course(built)),
+      all: pickerSpokenList,
     ),
     state: s,
   );
   return s;
 }
 
+final Finder _levelRow = find.byKey(const ValueKey<String>('languages-level'));
+
 Future<void> _tapLevel(WidgetTester tester) async {
-  final row = find.byKey(const ValueKey<String>('languages-level'));
-  await tester.ensureVisible(row);
-  await tester.tap(row);
+  await scrollListTo(tester, _levelRow);
+  await tester.ensureVisible(_levelRow);
+  await tester.pumpAndSettle();
+  await tester.tap(_levelRow);
   await tester.pumpAndSettle();
 }
 
@@ -161,12 +167,13 @@ void main() {
   testWidgets('one tap downloads the decks, opens the declaration, and '
       'changes no skill', (tester) async {
     final downloads = _LateDecks();
-    final state = await _pumpSheet(tester, built: 3, downloads: downloads);
+    final state = await _pumpPage(tester, built: 3, downloads: downloads);
     final skillsBefore = state.settings.languageSkillsOf('es');
 
-    final row = find.byKey(const ValueKey<String>('languages-level'));
-    await tester.ensureVisible(row);
-    await tester.tap(row);
+    await scrollListTo(tester, _levelRow);
+    await tester.ensureVisible(_levelRow);
+    await tester.pumpAndSettle();
+    await tester.tap(_levelRow);
     await tester.pump();
     await tester.pump();
     // Downloading behind the dialog; nothing has been switched on.
@@ -183,7 +190,7 @@ void main() {
 
   testWidgets('a course waiting for a language goes on as it is until the '
       'check is closed', (tester) async {
-    final state = await _pumpSheet(
+    final state = await _pumpPage(
       tester,
       built: 3,
       downloads: _LateDecks()..arrived(),
@@ -203,24 +210,27 @@ void main() {
   });
 
   group('the Find my level row', () {
-    testWidgets('known skills are verified first', (tester) async {
-      await _pumpSheet(
+    testWidgets('a language only known offers none', (tester) async {
+      await _pumpPage(
         tester,
         built: 3,
-        initial: LanguageSkills(<SkillKey, SkillState>{
-          const SkillKey(SkillKind.hear): SkillState.know,
-        }),
+        skills: <String, String>{'hear': 'know'},
       );
-      final l10n = l10nOf(tester);
-      expect(find.text(l10n.languagesVerifyKnown), findsOneWidget);
+      await scrollListTo(tester, _levelRow);
+      expect(_levelRow, findsNothing);
     });
 
     testWidgets('letters known from English are not words known: Spanish '
-        'with Read in Latin known offers Find my level, not Verify', (
+        'learned with Read in Latin known offers Find my level, not Verify', (
       tester,
     ) async {
-      await _pumpSheet(tester, built: 3);
+      await _pumpPage(
+        tester,
+        built: 3,
+        skills: <String, String>{'read:latin': 'know', 'hear': 'learn'},
+      );
       final l10n = l10nOf(tester);
+      await scrollListTo(tester, _levelRow);
       expect(find.text(l10n.languagesVerifyKnown), findsNothing);
       expect(find.text(l10n.languagesFindLevel), findsOneWidget);
     });
@@ -229,8 +239,9 @@ void main() {
         'each skill\'s name and an earlier Verified mark as an earlier check', (
       tester,
     ) async {
-      await _pumpSheet(tester, built: 3);
+      await _pumpPage(tester, built: 3);
       final l10n = l10nOf(tester);
+      await scrollListTo(tester, _levelRow);
       expect(find.textContaining('${l10n.findLevelSkillHear}: '), findsNothing);
 
       final settings =
@@ -244,51 +255,41 @@ void main() {
               'read': 'sure',
             })
             ..setVerifiedSkills('es', <String>{'hear'});
-      await _pumpSheet(
+      await _pumpPage(
         tester,
         built: 3,
         state: AppState.test(settings: settings),
       );
-      expect(
-        find.text('${l10n.findLevelSkillHear}: ${l10n.findLevelLabelVerified}'),
-        findsOneWidget,
-      );
+      await scrollListTo(tester, _levelRow);
+      for (final line in <String>[
+        '${l10n.findLevelSkillHear}: ${l10n.findLevelLabelVerified}',
+        '${l10n.findLevelSkillSay}: ${l10n.findLevelLabelNotSureYet}',
+        '${l10n.findLevelSkillRead}: ${l10n.findLevelLabelSure}',
+      ]) {
+        expect(find.textContaining(line), findsOneWidget, reason: line);
+      }
       // An earlier version's mark is not a claim: no tick.
       expect(find.byIcon(Icons.verified), findsNothing);
-      expect(
-        find.text(
-          '${l10n.findLevelSkillSay}: ${l10n.findLevelLabelNotSureYet}',
-        ),
-        findsOneWidget,
-      );
-      expect(
-        find.text('${l10n.findLevelSkillRead}: ${l10n.findLevelLabelSure}'),
-        findsOneWidget,
-      );
       // A percentage is never on the row.
       expect(find.textContaining('%'), findsNothing);
     });
 
     testWidgets('is not offered below A1', (tester) async {
-      await _pumpSheet(tester, built: 0);
-      expect(
-        find.byKey(const ValueKey<String>('languages-level')),
-        findsNothing,
-      );
+      await _pumpPage(tester, built: 0);
+      await scrollListTo(tester, _levelRow);
+      expect(_levelRow, findsNothing);
     });
 
     testWidgets('is offered once A1 is written', (tester) async {
-      await _pumpSheet(tester, built: 1);
-      expect(
-        find.byKey(const ValueKey<String>('languages-level')),
-        findsOneWidget,
-      );
+      await _pumpPage(tester, built: 1);
+      await scrollListTo(tester, _levelRow);
+      expect(_levelRow, findsOneWidget);
     });
   });
 
   group('the declaration', () {
     testWidgets('offers only what the built path supports', (tester) async {
-      await _pumpSheet(tester, built: 1);
+      await _pumpPage(tester, built: 1);
       await _tapLevel(tester);
       expect(find.text('Amateur'), findsOneWidget);
       expect(find.text('Beginner'), findsOneWidget);
@@ -299,7 +300,7 @@ void main() {
     testWidgets('Back cancels the whole of Find my level and writes nothing', (
       tester,
     ) async {
-      final state = await _pumpSheet(tester, built: 3);
+      final state = await _pumpPage(tester, built: 3);
       await _tapLevel(tester);
       expect(find.byType(FindLevelDeclarationPage), findsOneWidget);
       await tester.pageBack();
@@ -315,7 +316,7 @@ void main() {
     testWidgets('Beginner asks nothing, credits nothing and writes nothing', (
       tester,
     ) async {
-      final state = await _pumpSheet(tester, built: 3);
+      final state = await _pumpPage(tester, built: 3);
       final skillsBefore = state.settings.languageSkillsOf('es');
       await _tapLevel(tester);
       await tester.tap(
@@ -333,10 +334,8 @@ void main() {
       expect(state.levelFound('es'), isFalse);
       expect(state.settings.languageSkillsOf('es'), skillsBefore);
       // Find my level can be opened again.
-      expect(
-        find.byKey(const ValueKey<String>('languages-level')),
-        findsOneWidget,
-      );
+      await scrollListTo(tester, _levelRow);
+      expect(_levelRow, findsOneWidget);
     });
   });
 
@@ -345,7 +344,7 @@ void main() {
     Future<(AppState, String credited, String answered)> placed(
       WidgetTester tester,
     ) async {
-      final state = await _pumpSheet(tester, built: 3);
+      final state = await _pumpPage(tester, built: 3);
       final plan = state.placementRunPlan(
         'es',
         native: state.courseNative('es'),
@@ -430,7 +429,7 @@ void main() {
   group('the run', () {
     testWidgets('an answer starts it; leaving pauses it, and it is offered '
         'back', (tester) async {
-      final state = await _pumpSheet(tester, built: 3);
+      final state = await _pumpPage(tester, built: 3);
       final l10n = l10nOf(tester);
       await _tapLevel(tester);
       await tester.tap(find.byKey(const ValueKey<String>('find-level-expert')));
@@ -476,7 +475,7 @@ void main() {
     testWidgets('"Start again" drops the paused run and asks the declaration', (
       tester,
     ) async {
-      final state = await _pumpSheet(tester, built: 3);
+      final state = await _pumpPage(tester, built: 3);
       final l10n = l10nOf(tester);
       await _tapLevel(tester);
       await tester.tap(find.byKey(const ValueKey<String>('find-level-expert')));
@@ -514,7 +513,7 @@ void main() {
             learningChosen: true,
           ),
         );
-        await _pumpSheet(tester, built: 3, state: state);
+        await _pumpPage(tester, built: 3, state: state);
         final l10n = l10nOf(tester);
         final plan = state.placementRunPlan(
           'es',
@@ -569,7 +568,7 @@ void main() {
           learningChosen: true,
         ),
       );
-      await _pumpSheet(tester, built: 3, state: state);
+      await _pumpPage(tester, built: 3, state: state);
       await _tapLevel(tester);
       await tester.tap(find.byKey(const ValueKey<String>('find-level-expert')));
       await tester.pumpAndSettle();
@@ -581,7 +580,7 @@ void main() {
 
     testWidgets('a paused run this phone can no longer ask is said so, and '
         'is deleted only when the new run starts', (tester) async {
-      final state = await _pumpSheet(tester, built: 3);
+      final state = await _pumpPage(tester, built: 3);
       final l10n = l10nOf(tester);
       final plan = state.placementRunPlan(
         'es',

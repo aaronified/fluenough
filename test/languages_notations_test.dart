@@ -53,11 +53,20 @@ Future<AppState> pumpLanguages(
 
 Future<void> tapKey(WidgetTester tester, String key) async {
   final finder = find.byKey(ValueKey<String>(key));
+  await scrollListTo(tester, finder);
   await tester.ensureVisible(finder);
   await tester.pumpAndSettle();
   await tester.tap(finder);
   await tester.pumpAndSettle();
 }
+
+/// The setup's pills for [code] over the page.
+Future<void> openPills(WidgetTester tester, AppState state, String code) =>
+    openSetupPills(
+      tester,
+      state,
+      languageViews(state, pickerSpokenList).firstWhere((v) => v.code == code),
+    );
 
 Finder row(String code) => find.byKey(ValueKey<String>('language-$code'));
 
@@ -209,26 +218,20 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('the IPA sheet has Spoken and a Read-only script pill, and no '
+  testWidgets('the IPA page has Understand, Speak and Read, no Write and no '
       'dialect', (tester) async {
     final state = await pumpLanguages(tester, state: learnsNotations());
     await tapKey(tester, 'language-ipa');
     final text = l10n(tester);
-    expect(find.byKey(const ValueKey<String>('skill-spoken')), findsOneWidget);
-    expect(find.text(text.languagesDialectLabel), findsNothing);
-    // The IPA starts at Learn: Read, Leave, Learn (the IPA has decks to
-    // learn), Read. Never Read and Write.
-    final seen = <ScriptLevel>[];
-    for (var i = 0; i < 4; i++) {
-      await tapKey(tester, 'skill-script:ipa');
-      seen.add(state.skillsOf(language('ipa')).scriptLevelOf('ipa'));
+    for (final key in <String>['hear', 'speak', 'read:ipa']) {
+      expect(find.byKey(ValueKey<String>('slider-$key')), findsOneWidget);
     }
-    expect(seen, <ScriptLevel>[
-      ScriptLevel.read,
-      ScriptLevel.leave,
-      ScriptLevel.learn,
-      ScriptLevel.read,
-    ], reason: 'no Write level');
+    expect(
+      find.byKey(const ValueKey<String>('slider-write:ipa')),
+      findsNothing,
+    );
+    expect(find.text(text.languagesDialectLabel), findsNothing);
+    await tapStop(tester, 'read:ipa', 4, stops: 5);
     expect(
       state.settings.languageSkillsOf('ipa')!.keys,
       isNot(contains('write:ipa')),
@@ -236,17 +239,44 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
-  testWidgets('the braille sheet has no Spoken pill, and its script pill '
-      'goes up to Read and Write', (tester) async {
+  testWidgets('the IPA setup pills are Spoken and a Read-only script pill', (
+    tester,
+  ) async {
     final state = await pumpLanguages(tester, state: learnsNotations());
-    await tapKey(tester, 'language-qbe');
-    expect(find.byKey(const ValueKey<String>('skill-spoken')), findsNothing);
-    final braille = language('qbe');
-    await tapKey(tester, 'skill-script:braille');
-    expect(state.skillsOf(braille).scriptLevelOf('braille'), ScriptLevel.read);
-    await tapKey(tester, 'skill-script:braille');
+    await openPills(tester, state, 'ipa');
+    final pill = find.byKey(const ValueKey<String>('skill-script:ipa'));
+    expect(find.byKey(const ValueKey<String>('skill-spoken')), findsOneWidget);
+    // The IPA starts at Learn: Read, Leave, Learn (the IPA has decks to
+    // learn), Read. Never Read and Write.
+    final seen = <SkillMark>[];
+    for (var i = 0; i < 4; i++) {
+      await tapKey(tester, 'skill-script:ipa');
+      seen.add(tester.widget<SkillBadge>(pill).mark);
+    }
+    expect(seen, <SkillMark>[
+      SkillMark.know,
+      SkillMark.leave,
+      SkillMark.learn,
+      SkillMark.know,
+    ], reason: 'no Write level');
+    await confirmSetupPills(tester, l10n(tester).languagesDone);
     expect(
-      state.skillsOf(braille).scriptLevelOf('braille'),
+      state.settings.languageSkillsOf('ipa')!.keys,
+      isNot(contains('write:ipa')),
+    );
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('the braille setup has no Spoken pill, and its script pill goes '
+      'up to Read and Write', (tester) async {
+    final state = await pumpLanguages(tester, state: learnsNotations());
+    await openPills(tester, state, 'qbe');
+    expect(find.byKey(const ValueKey<String>('skill-spoken')), findsNothing);
+    await tapKey(tester, 'skill-script:braille');
+    await tapKey(tester, 'skill-script:braille');
+    await confirmSetupPills(tester, l10n(tester).languagesDone);
+    expect(
+      state.skillsOf(language('qbe')).scriptLevelOf('braille'),
       ScriptLevel.readWrite,
     );
     expect(
@@ -260,6 +290,7 @@ void main() {
     Future<void> openDetails(WidgetTester tester, String code) async {
       await pumpLanguages(tester, state: learnsNotations());
       await tapKey(tester, 'language-$code');
+      await tapKey(tester, 'languages-details');
       await tester.tap(find.byTooltip(l10n(tester).hintInfo));
       await tester.pumpAndSettle();
     }
@@ -360,11 +391,9 @@ void main() {
       );
       await tester.pumpAndSettle();
       await tapKey(tester, 'add-ipa');
-      // It starts at Learn: Hear is one tap on, and the script goes to Leave.
-      await tapKey(tester, 'skill-spoken');
-      await tapKey(tester, 'skill-script:ipa');
-      await tapKey(tester, 'skill-script:ipa');
-      await tester.tap(find.text(l10n(tester).languagesAddLanguage('IPA')));
+      // Its page: Understand at "Well", then back to the list.
+      await tapStop(tester, 'hear', 3, stops: 4);
+      await tester.pageBack();
       await tester.pumpAndSettle();
       expect(state.skillsOf(language('ipa')).spokenLevel, SpokenLevel.hear);
       expect(state.settings.spokenLanguages, isNot(contains('ipa')));
@@ -385,12 +414,9 @@ void main() {
       );
       await tester.pumpAndSettle();
       await tapKey(tester, 'add-qbe');
-      // From Learn: Read, then Read and Write.
-      await tapKey(tester, 'skill-script:braille');
-      await tapKey(tester, 'skill-script:braille');
-      await tester.tap(
-        find.text(l10n(tester).languagesAddLanguage('English Braille')),
-      );
+      // Writing at "Well" pulls reading with it.
+      await tapStop(tester, 'write:braille', 3, stops: 4);
+      await tester.pageBack();
       await tester.pumpAndSettle();
       expect(
         state.skillsOf(language('qbe')).scriptLevelOf('braille'),

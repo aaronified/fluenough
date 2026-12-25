@@ -8,7 +8,7 @@ import 'dart:ui' show PlatformDispatcher;
 import '../core/decks/deck_index.dart';
 import '../core/decks/language_summary.dart' show SummaryCourse;
 import '../core/languages/explaining.dart';
-import '../core/languages/language_skills.dart' show englishCode;
+import '../core/languages/language_skills.dart';
 import '../core/models/deck.dart';
 import '../core/review/review_pairs.dart';
 import 'app_state.dart';
@@ -25,10 +25,18 @@ extension CourseExplaining on AppState {
   ).languageCode;
 
   /// How well the learner reads [code] ([ReadLevel]), or null when they were
-  /// never asked: English is known, a language they speak or a script they
-  /// read is known well, and a script they said they do not read is not yet.
+  /// never asked: the Read level of its first script where one is kept. Else
+  /// English is known, a language they speak or a script they read is known
+  /// well, and a script they said they do not read is not yet.
   int? readLevelOf(String code) {
-    if (code == englishCode) return ReadLevel.well;
+    final kept = _keptReadLevel(code);
+    if (kept != null) return kept;
+    if (code == englishCode) {
+      // An empty entry is English taken out of the languages known.
+      return settings.languageSkillsOf(code)?.isEmpty ?? false
+          ? null
+          : ReadLevel.well;
+    }
     final read = settings.scriptsRead[code];
     if (read == false) return ReadLevel.notYet;
     final known =
@@ -36,6 +44,17 @@ extension CourseExplaining on AppState {
         settings.spokenLanguages.contains(code) ||
         knownScriptsOf(code).isNotEmpty;
     return known ? ReadLevel.well : null;
+  }
+
+  int? _keptReadLevel(String code) {
+    final levels = settings.languageLevelsOf(code);
+    if (levels == null) return null;
+    final own = levels[SkillKey(SkillKind.read, ownScriptOf(code) ?? '').id];
+    if (own != null) return own;
+    for (final MapEntry(:key, :value) in levels.entries) {
+      if (SkillKey.parse(key)?.kind == SkillKind.read) return value;
+    }
+    return null;
   }
 
   /// The languages [language]'s decks on the phone are explained in, in the
@@ -223,4 +242,206 @@ extension CourseExplaining on AppState {
       }
     }
   }
+
+  /// Why [language]'s course is explained in [use].
+  ExplainWhy whyExplained(String language, String use) {
+    if (settings.courseNative(language) == use) return ExplainWhy.ownChoice;
+    final usual = usualExplaining;
+    if (usual == language) return ExplainWhy.self;
+    if (use == usual) return ExplainWhy.usual;
+    if (madeIn(language).any((o) => o.native.code == usual)) {
+      return ExplainWhy.usual;
+    }
+    final read = readLevelOf(use);
+    if (use == englishCode && read != null && read < ReadLevel.little) {
+      return ExplainWhy.noEnglish;
+    }
+    if (read == null) return ExplainWhy.notSaid;
+    return read == ReadLevel.little ? ExplainWhy.little : ExplainWhy.notMade;
+  }
+
+  /// The language courses are explained in unless they have their own: the
+  /// learner's, else the app's.
+  String get usualExplaining => settings.explainingLanguage.isEmpty
+      ? appLanguageCode
+      : settings.explainingLanguage;
+
+  /// The languages the courses learned could be explained in, and how many of
+  /// them each is made for.
+  Map<String, int> explainingCounts() {
+    final counts = <String, int>{};
+    for (final course in learningCodes) {
+      for (final option in madeIn(course)) {
+        if (option.native.code == course) continue;
+        counts[option.native.code] = (counts[option.native.code] ?? 0) + 1;
+      }
+    }
+    return counts;
+  }
+
+  /// Makes [code] the usual language: the courses with no choice of their own
+  /// follow it where they are made in it.
+  void chooseUsualExplaining(String code) {
+    settings.explainingLanguage = code;
+    for (final course in learningCodes) {
+      if (settings.courseNative(course) != null) continue;
+      _followRule(course);
+    }
+  }
+
+  /// Gives [course] back to the usual language and the rule, without a choice
+  /// of its own.
+  void followUsualExplaining(String course) {
+    settings.removeCourseNative(course);
+    _followRule(course);
+  }
+
+  void _followRule(String course) {
+    final offered = <String>[for (final o in madeIn(course)) o.native.code];
+    final use = explainByRule(course, offered);
+    if (use != null && use != settings.courseUse(course)) {
+      showCourseIn(course, use, offered: offered);
+    }
+  }
+
+  /// What reading [language] at [read] "Read", or taking it out of the
+  /// languages known (null), would mean for the courses it explains: null
+  /// when the learner need not be asked. Asked only where the level falls,
+  /// below "I get by", for a language that is not the app's and explains a
+  /// course: the usual one, or a course's own or current one.
+  ExplainingMove? explainingMoveFor(String language, int? read) {
+    final learning = learningCodes;
+    final usual = usualExplaining;
+    final explains =
+        usual == language ||
+        learning.any(
+          (c) =>
+              settings.courseNative(c) == language ||
+              settings.courseUse(c) == language,
+        );
+    if (!explains || language == appLanguageCode) return null;
+    if (read != null) {
+      if (read >= ReadLevel.getBy) return null;
+      final now = readLevelOf(language);
+      if (now != null && read >= now) return null;
+    }
+    int? levelThen(String code) =>
+        code == language ? read ?? ReadLevel.notYet : readLevelOf(code);
+
+    var to = usual;
+    if (usual == language) {
+      final counts = explainingCounts()..remove(language);
+      if (counts.containsKey(appLanguageCode)) {
+        to = appLanguageCode;
+      } else {
+        to = englishCode;
+        var best = 0;
+        for (final code in counts.keys) {
+          final level = levelThen(code) ?? ReadLevel.notYet;
+          if (level >= ReadLevel.little && level > best) {
+            best = level;
+            to = code;
+          }
+        }
+      }
+      if (to == language) return null;
+    }
+
+    final moved = <String, String>{};
+    final stay = <String>[];
+    for (final course in learning) {
+      final use = settings.courseUse(course);
+      final own = settings.courseNative(course);
+      if (use != language && own != language) continue;
+      final next = explainingLanguage(
+        course: course,
+        offered: <String>[for (final o in madeIn(course)) o.native.code],
+        app: appLanguageCode,
+        readLevel: levelThen,
+        chosen: own == language ? null : own,
+        usual: usual == language ? to : usual,
+        order: settings.spokenLanguages,
+      );
+      if (next == null || next == language) {
+        if (use == language) stay.add(course);
+      } else if (next != use) {
+        moved[course] = next;
+      }
+    }
+    if (moved.isEmpty && usual != language) return null;
+    return ExplainingMove(
+      from: language,
+      to: to,
+      moved: moved,
+      stay: stay,
+      usual: usual == language,
+    );
+  }
+
+  /// Moves the lessons as [move] says.
+  void applyExplainingMove(ExplainingMove move) {
+    if (move.usual) settings.explainingLanguage = move.to;
+    for (final course in learningCodes) {
+      if (settings.courseNative(course) == move.from) {
+        settings.removeCourseNative(course);
+      }
+    }
+    for (final MapEntry(key: course, value: native) in move.moved.entries) {
+      showCourseIn(
+        course,
+        native,
+        offered: <String>[for (final o in madeIn(course)) o.native.code],
+      );
+    }
+  }
+}
+
+/// Why a course is explained in the language it is.
+enum ExplainWhy {
+  /// The learner chose it for this course.
+  ownChoice,
+
+  /// It is the usual language, or what a course not made in that was in
+  /// already.
+  usual,
+
+  /// The course is not made in the usual language.
+  notMade,
+
+  /// The same, and the language it is in is read a little.
+  little,
+
+  /// In English, which the learner said they do not read.
+  noEnglish,
+
+  /// In a language never asked about.
+  notSaid,
+
+  /// The usual language is the course's own.
+  self,
+}
+
+/// What moving the lessons out of [from] does.
+class ExplainingMove {
+  const ExplainingMove({
+    required this.from,
+    required this.to,
+    required this.moved,
+    required this.stay,
+    required this.usual,
+  });
+
+  final String from;
+
+  /// The language the lessons move to.
+  final String to;
+
+  /// The courses that change, each with its new language.
+  final Map<String, String> moved;
+
+  /// The courses that stay in [from], made in no other.
+  final List<String> stay;
+
+  /// Whether [from] is the usual language, which becomes [to].
+  final bool usual;
 }

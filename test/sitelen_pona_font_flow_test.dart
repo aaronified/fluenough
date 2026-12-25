@@ -382,6 +382,7 @@ void main() {
               body: LanguageSkillsSheet(
                 view: LanguageView(tokLanguage(), course()),
                 draft: true,
+                onSet: (skills) => s.applySkills(tokLanguage(), skills),
               ),
             ),
           ),
