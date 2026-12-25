@@ -24,13 +24,23 @@ class B1Unit {
     this.has,
   });
 
-  /// [unit] of the index, for a course taught from [native].
-  factory B1Unit.fromIndex(IndexUnit unit, String native) => B1Unit(
+  /// [unit] of the index, for a course taught from [native]. A unit with no
+  /// deck in it counts what the first of [others] that has one has, as the
+  /// course teaches that language's deck (ADR-0064).
+  factory B1Unit.fromIndex(
+    IndexUnit unit,
+    String native, {
+    Iterable<String> others = const <String>[],
+  }) => B1Unit(
     planned: unit.planned,
     words: unit.words,
     milestone: milestoneNamed(unit.milestone),
     grammar: unit.grammar,
-    has: unit.planned ? null : unit.has[native],
+    has: unit.planned
+        ? null
+        : <int?>[
+            for (final code in <String>[native, ...others]) unit.has[code],
+          ].nonNulls.firstOrNull,
   );
 
   /// Planned, and not written yet.
@@ -53,6 +63,31 @@ class B1Unit {
   /// Whether the course teaches it: it is written, with a deck in the
   /// course's native language.
   bool get written => !planned && has != null;
+}
+
+/// [units] with each one that has no deck counting what the first of [others]
+/// has there, as the course teaches that deck ([B1Unit.fromIndex]). Every
+/// list is one path's, in the same order; a list of another length is left
+/// out.
+List<B1Unit> filledUnits(List<B1Unit> units, List<List<B1Unit>> others) {
+  final same = <List<B1Unit>>[
+    for (final list in others)
+      if (list.length == units.length) list,
+  ];
+  return <B1Unit>[
+    for (final (i, unit) in units.indexed)
+      if (unit.written || unit.planned)
+        unit
+      else
+        B1Unit(
+          words: unit.words,
+          milestone: unit.milestone,
+          grammar: unit.grammar,
+          has: <int?>[
+            for (final list in same) list[i].has,
+          ].nonNulls.firstOrNull,
+        ),
+  ];
 }
 
 /// A course's stage of writing (owner, 2026-10-09): **Alpha** until every
@@ -404,12 +439,15 @@ class CatalogLanguage {
 
   /// [index]'s entry for a language: its own name from the index, else
   /// from [ownNames], and each native's progress from its units. [size] is
-  /// what it would download for [spoken].
+  /// what it would download for [spoken]. [chain] gives the languages a
+  /// course taught from a native takes its decks from, so that its progress
+  /// counts the borrowed ones too (ADR-0064).
   factory CatalogLanguage.fromIndex(
     IndexLanguage index, {
     List<String> spoken = const <String>['en'],
     Map<String, String> ownNames = const <String, String>{},
     bool hasCulture = true,
+    List<String> Function(String native)? chain,
   }) => CatalogLanguage(
     hasCulture: hasCulture,
     code: index.code,
@@ -426,7 +464,11 @@ class CatalogLanguage {
           progress: B1Progress.of(
             <B1Unit>[
               for (final unit in index.units)
-                B1Unit.fromIndex(unit, native.code),
+                B1Unit.fromIndex(
+                  unit,
+                  native.code,
+                  others: chain?.call(native.code) ?? const <String>[],
+                ),
             ],
             // Before its decks are on the phone too (ADR-0043).
             isNotation: notationScripts.contains(index.script),
