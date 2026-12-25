@@ -18,7 +18,9 @@ import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/decks/path_fixture.dart';
 import 'package:fluenough/features/decks/unit_page.dart';
 import 'package:fluenough/features/drill/drill_page.dart';
+import 'package:fluenough/features/downloads/download_fixtures.dart';
 import 'package:fluenough/features/drill/drill_preset.dart';
+import 'package:fluenough/features/languages/languages_page.dart';
 import 'package:fluenough/features/summary/summary_page.dart';
 import 'package:fluenough/ui/widgets/braille_keyboard.dart';
 
@@ -93,7 +95,19 @@ void main() {
       ),
     );
     screen('a deck', page(const DeckDetailPage(deckId: 'hi-en-market')));
-    screen('Languages on the phone', gallery('learning-deck-updates'));
+    // The gallery's entry reads the language list from the asset bundle,
+    // which a widget test's clock never finishes: it is handed in.
+    screen(
+      'Languages on the phone',
+      page(
+        LanguagesPage(spokenList: choices),
+        state: () async {
+          final app = AppState.test();
+          await app.load();
+          return DownloadFixtures.updateWaiting(app);
+        },
+      ),
+    );
     screen(
       'the summary',
       page(
