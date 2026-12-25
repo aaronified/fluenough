@@ -99,3 +99,34 @@ Facets a deck builder doubts, for a Dutch reviewer. See [README](README.md). Row
 | nl-5937 | feelings | meaning | jammer is glossed unfortunate, sad; as an interjection (too bad) it is more common | NL-words | 2026-12-17 |
 | nl-5501 | verbs-3 | meaning | wagen is the verb to venture; the noun wagen (car) shares the spelling and is not on a card | NL-words | 2026-12-17 |
 | nl-6007 | opinions | meaning | mis is taken as the adjective wrong; the noun (mass) shares the spelling | NL-words | 2026-12-17 |
+| nl-8397 | travel | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8409 | travel | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8411 | travel | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8415 | cinema | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8416 | cinema | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8419 | cinema | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8424 | cinema | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8426 | cinema | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8427 | cinema | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8432 | cinema | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8437 | news | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8439 | news | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8442 | news | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8443 | news | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8447 | news | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8449 | news | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8451 | news | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8454 | news | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8466 | agriculture | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8474 | agriculture | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8479 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8481 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8484 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8487 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8488 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8489 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8490 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8491 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8494 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8496 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
+| nl-8498 | arts | ipa | Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels | NL-GAP | 2026-12-25 |
