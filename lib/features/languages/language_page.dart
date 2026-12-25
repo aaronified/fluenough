@@ -431,6 +431,7 @@ class _LanguagePageState extends State<LanguagePage>
     return MergeSemantics(
       child: Semantics(
         button: true,
+        // hint-ok: shows text
         child: InkWell(
           key: const ValueKey<String>('languages-explained'),
           onTap: () {
