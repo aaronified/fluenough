@@ -12,6 +12,7 @@ class PlacementDeck {
     required this.id,
     required this.cards,
     this.grammarFamilies = const <String>[],
+    this.native,
   });
 
   final String id;
@@ -25,6 +26,11 @@ class PlacementDeck {
   /// empty for a deck of a unit that teaches no grammar. A deck with families
   /// is a **grammar unit** for topic 3.
   final List<String> grammarFamilies;
+
+  /// The code of the language the cards' meanings are in, or null where the
+  /// caller's decks are all in one. A course can borrow a deck from another
+  /// language (ADR-0064): a question never sets meanings of two side by side.
+  final String? native;
 
   bool get isGrammar => grammarFamilies.isNotEmpty;
 }

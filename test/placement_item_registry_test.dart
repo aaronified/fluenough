@@ -12,12 +12,14 @@ import 'dart:io';
 import 'dart:math' as math;
 
 import 'package:fluenough/core/data/placement_course.dart';
+import 'package:fluenough/core/models/card.dart';
 import 'package:fluenough/core/placement/cognate_score.dart';
 import 'package:fluenough/core/placement/item_audit.dart';
 import 'package:fluenough/core/placement/item_bank.dart';
 import 'package:fluenough/core/placement/item_generators.dart';
 import 'package:fluenough/core/placement/item_registry.dart';
 import 'package:fluenough/core/placement/item_solvers.dart';
+import 'package:fluenough/core/placement/placement_data.dart';
 import 'package:fluenough/core/placement/placement_questions.dart'
     show PlacementSkill;
 import 'package:fluenough/core/placement/unit_model.dart';
@@ -55,6 +57,45 @@ void main() {
     final cx = ItemBank.build(loadPlacementCourse(files, language: 'es').data)
         .context;
     expect(ItemGenerators(cx).sentenceFill(), isEmpty);
+  });
+
+  test('no question sets meanings of two languages side by side', () {
+    // A course can take a deck from another language (ADR-0064).
+    PlacementDeck deck(String native, String stem) => PlacementDeck(
+      id: native,
+      native: native,
+      cards: <Card>[
+        for (final end in const <String>['a', 'b', 'c', 'd', 'e'])
+          Card(
+            id: '$native-$end',
+            deckId: native,
+            target: '$stem$end',
+            native: '$native meaning $end',
+            pos: 'noun',
+          ),
+      ],
+    );
+    final g = ItemGenerators(
+      GenContext(
+        PlacementLanguageData(
+          language: 'xx',
+          decks: <PlacementDeck>[deck('bn', 'ko'), deck('en', 'zu')],
+        ),
+      ),
+    );
+    for (final items in <List<RegItem>>[
+      g.wordToMeaning('F2'),
+      g.matching(perCard: 5),
+    ]) {
+      expect(items, isNotEmpty);
+      for (final item in items) {
+        expect(
+          <String>{for (final o in item.options) o.split(' ').first},
+          hasLength(1),
+          reason: item.id,
+        );
+      }
+    }
   });
 
   group('the inventory', () {

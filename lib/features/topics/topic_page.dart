@@ -3,6 +3,7 @@ import 'package:flutter/material.dart' hide Card;
 import '../../core/languages/kana_chart.dart';
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
+import '../../app/course_explaining.dart';
 import '../../app/deck_catalog.dart';
 import '../../app/item_search.dart';
 import '../../app/routes.dart';
@@ -414,20 +415,20 @@ class _TopicPageState extends State<TopicPage> {
     final language = widget.request.language;
     final native = state.courseNative(language);
     final catalog = state.catalogOf(language);
+    final chain = native == null ? null : state.courseChain(language, native);
+    // The course's languages, the course's own first: a core deck not written
+    // in it opens in the next that has it.
+    final candidates = state.inCourseOrder(language, <DeckEntry>[
+      for (final candidate in <DeckEntry>[...catalog.decks, ...catalog.hidden])
+        if (candidate.language.code == language &&
+            (chain?.contains(candidate.deck.native.code) ?? true))
+          candidate,
+    ]);
     final rows = <Widget>[];
     for (final core in resolved.decks) {
-      DeckEntry? entry;
-      for (final candidate in <DeckEntry>[
-        ...catalog.decks,
-        ...catalog.hidden,
-      ]) {
-        if (candidate.language.code == language &&
-            (native == null || candidate.deck.native.code == native) &&
-            coreIdOfDeck(candidate) == core) {
-          entry = candidate;
-          break;
-        }
-      }
+      final entry = candidates
+          .where((candidate) => coreIdOfDeck(candidate) == core)
+          .firstOrNull;
       // A hidden deck the learner has not added is never listed (it only
       // counts and drills through [resolved]).
       if (entry == null) continue;

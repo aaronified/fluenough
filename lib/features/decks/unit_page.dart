@@ -185,7 +185,10 @@ class _UnitPageState extends State<UnitPage> {
       );
     }
     final decks = unit.decks;
-    final first = decks.first;
+    // A deck of the course's own language before one it borrows (ADR-0064).
+    final first =
+        decks.where((e) => state.borrowedFrom(e) == null).firstOrNull ??
+        decks.first;
     final language = first.language;
     _openWordOnce(state, language);
     if (widget.openTables && !_tablesSeeded) {
@@ -232,15 +235,14 @@ class _UnitPageState extends State<UnitPage> {
         // Reviewing is for a course whose two languages the learner knows
         // (and reads), not for one they are learning (#525).
         final reviews = reviewPairsOf(state).contains(pairOf(first));
+        final taughtIn =
+            state.courseNativeInfo(language.code) ?? first.deck.native;
         return Scaffold(
           appBar: AppBar(
             title: Text(
               l10n.decksCourseHeading(
                 l10n.languageNameOf(language.code, language.name),
-                l10n.languageNameOf(
-                  first.deck.native.code,
-                  first.deck.native.name,
-                ),
+                l10n.languageNameOf(taughtIn.code, taughtIn.name),
               ),
               style: Theme.of(context).textTheme.titleMedium,
             ),
@@ -466,6 +468,7 @@ class _UnitPageState extends State<UnitPage> {
                   for (final entry in decks) ...<Widget>[
                     DeckTile(
                       entry: entry,
+                      borrowed: state.borrowedFrom(entry),
                       badge: DeckBadge.forEntry(state, entry),
                       onTap: () => AppNavigator.openDeck(context, entry.id),
                     ),

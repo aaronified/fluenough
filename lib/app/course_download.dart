@@ -1,4 +1,5 @@
 import 'app_state.dart';
+import 'course_explaining.dart';
 import 'deck_downloads.dart';
 
 /// Where the download of a course that is not all here stands.
@@ -53,18 +54,21 @@ extension CourseDownloads on AppState {
     return shelves != null && shelves.any((s) => !s.hidden);
   }
 
-  /// The decks of [language] taught from [native] that the index offers and
-  /// that are still to arrive, by core id: written, whatever the path says
-  /// of a unit it has no deck for.
+  /// The decks of [language]'s course explained in [native], a borrowed one
+  /// included, that the index offers and that are still to arrive, by core
+  /// id: written, whatever the path says of a unit it has no deck for.
   Set<String> decksToDownload(String language, String native) {
     final downloads = deckDownloads;
     final download = courseDownloadOf(language);
-    if (downloads == null || download == null) return const <String>{};
+    if (downloads == null || download == null || native.isEmpty) {
+      return const <String>{};
+    }
     final entry = downloads.index?.language(language);
     if (entry == null) return const <String>{};
+    final natives = courseChain(language, native);
     final offered = <String>{
-      for (final file in entry.filesFor(<String>[native]))
-        if (file.native == native) ?file.deck,
+      for (final file in entry.filesFor(natives))
+        if (natives.contains(file.native)) ?file.deck,
     };
     // While files arrive, one kept a moment ago is not read yet.
     if (download == CourseDownload.downloading) return offered;

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Missing units are now shown in English.** A course explained in Hindi or Bengali includes the units written only in English, each marked, instead of leaving them out.
+
 ## [0.16.0] - 2026-12-24
 
 - **Five more app languages.** The app now speaks Hindi, Bengali, Gujarati, Tamil and Telugu, following your phone or the language you choose in Settings.

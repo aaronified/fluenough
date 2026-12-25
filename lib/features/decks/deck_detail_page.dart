@@ -17,6 +17,7 @@ import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/skill_visuals.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/borrowed_tag.dart';
 import '../../ui/widgets/bottom_actions.dart';
 import '../../ui/widgets/deck_tile.dart';
 import '../../ui/widgets/ipa_line.dart';
@@ -320,6 +321,7 @@ class _Header extends StatelessWidget {
     final guide = entry.isScript
         ? AppScope.of(context).scriptGuideFor(language)
         : null;
+    final borrowed = AppScope.of(context).borrowedFrom(entry);
     // Only the text is inset: the notice and the Tips button are cards and
     // keep the 16 px edge of the stat tiles below.
     const inset = EdgeInsetsDirectional.symmetric(
@@ -360,6 +362,10 @@ class _Header extends StatelessWidget {
                           color: scheme.onSurfaceVariant,
                         ),
                       ),
+                      if (borrowed != null) ...<Widget>[
+                        const SizedBox(height: 4),
+                        BorrowedTag(language: borrowed),
+                      ],
                     ],
                   ),
                 ),

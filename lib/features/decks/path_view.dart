@@ -4,7 +4,9 @@ import 'package:flutter/material.dart';
 
 import '../../app/app_state.dart';
 import '../../l10n/app_localizations.dart';
+import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/borrowed_tag.dart';
 import '../../ui/widgets/deck_tile.dart';
 import '../review/review_waiting.dart' show unitToReview;
 import 'deck_content.dart';
@@ -384,8 +386,17 @@ class _UnitNode extends StatelessWidget {
     // In reviewer mode, a unit with a deck no native speaker has signed
     // off, in a language the reviewer reviews (docs/plans/deck-browser.md).
     final toReview = unitToReview(state, step.decks);
+    // A unit with no deck of the course's own language is marked with the
+    // one it is explained in (ADR-0064).
+    final borrowed = step.decks.every((e) => state.borrowedFrom(e) != null)
+        ? state.borrowedFrom(step.decks.first)
+        : null;
     final semantics = joinParts(l10n, <String>[
       l10n.pathUnitSemantics(step.title, step.number, statusWord, meta),
+      if (borrowed != null)
+        l10n.explainedInBorrowedLabel(
+          l10n.languageNameOf(borrowed.code, borrowed.name),
+        ),
       if (step.due > 0) l10n.commonDueBadge(step.due),
       if (step.yourScript) l10n.pathYourScript,
       if (toReview) l10n.pathToReview,
@@ -486,6 +497,13 @@ class _UnitNode extends StatelessWidget {
                             color: sub,
                           ),
                         ),
+                      if (borrowed != null) ...<Widget>[
+                        const SizedBox(height: 4),
+                        BorrowedTag(
+                          key: const ValueKey<String>('borrowed'),
+                          language: borrowed,
+                        ),
+                      ],
                       if (step.yourScript) ...<Widget>[
                         const SizedBox(height: 4),
                         Pill(

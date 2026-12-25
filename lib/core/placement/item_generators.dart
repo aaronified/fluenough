@@ -76,10 +76,14 @@ class VocabWord {
     required this.article,
     required this.cognateScore,
     required this.lemma,
+    this.native,
   }) : units = tileUnits(word);
 
   final Card card;
   final int deck;
+
+  /// The language of [gloss] ([PlacementDeck.native]).
+  final String? native;
 
   /// The target as the deck shows it (`el lunes`).
   final String display;
@@ -128,10 +132,14 @@ class SentenceInfo {
     required this.cognateScore,
     required this.lemmas,
     required this.inner,
+    this.native,
   });
 
   final Card card;
   final int deck;
+
+  /// The language of [english] ([PlacementDeck.native]).
+  final String? native;
   final List<String> words;
   final String leadingMark;
   final String trailingMark;
@@ -375,6 +383,7 @@ class GenContext {
             article: article,
             cognateScore: scorer.scoreCard(c),
             lemma: _lemma(c, word),
+            native: deck.native,
           );
           if (v.units.length < 2) continue;
           _index[v.card.id] = vocab.length;
@@ -498,6 +507,7 @@ class GenContext {
         cognateScore: best,
         lemmas: lemmas,
         inner: inner,
+        native: data.decks[deck].native,
       ),
     );
   }
@@ -505,11 +515,16 @@ class GenContext {
   /// A shuffled copy of [list] with this context's seeded generator.
   List<T> shuffled<T>(Iterable<T> list) => List<T>.of(list)..shuffle(rng);
 
-  /// The word cards near [deck] (within [span] decks), other than [not].
+  /// The word cards near [v] (within [span] decks) with its part of speech
+  /// and its meanings' language, other than [v]: where every distractor and
+  /// matching screen is drawn from.
   Iterable<VocabWord> near(VocabWord v, {int? span}) {
     final s = span ?? math.max(6, deckCount ~/ 12);
     return (byPos[v.pos] ?? const <VocabWord>[]).where(
-      (o) => o.card.id != v.card.id && (o.deck - v.deck).abs() <= s,
+      (o) =>
+          o.card.id != v.card.id &&
+          o.native == v.native &&
+          (o.deck - v.deck).abs() <= s,
     );
   }
 }
@@ -1486,7 +1501,7 @@ class ItemGenerators {
       final order = List<SentenceInfo>.of(all)..shuffle(rng);
       for (final o in order) {
         if (pool.length >= 120) break;
-        if (o.card.id == s.card.id) continue;
+        if (o.card.id == s.card.id || o.native != s.native) continue;
         final e = o.english;
         if (e.toLowerCase() == english.toLowerCase()) continue;
         final overlap = mine.intersection(optionWordsCached(e)).length;
@@ -1839,6 +1854,8 @@ class ItemGenerators {
           for (final d in byClass[t.pos]!)
             if (d.word.toLowerCase() != t.word.toLowerCase() &&
                 d.lemma != t.lemma &&
+                // A meaning in another language cannot be ruled out below.
+                d.native == s.native &&
                 !inSentence.contains(d.word.toLowerCase()) &&
                 !glossWords(d.gloss).any(eng.contains) &&
                 // A first word of the path or not, as the right word is, so

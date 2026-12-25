@@ -1,6 +1,5 @@
 import '../../app/app_state.dart';
 import '../../app/deck_catalog.dart';
-import '../../app/item_search.dart' show coreIdOfDeck;
 import '../../core/decks/levels.dart' show levelOfUnit;
 import '../../core/models/level.dart';
 import 'path_model.dart';
@@ -38,19 +37,15 @@ PathUnitView? pathUnitView(AppState state, String language, int index) {
   final plan = catalog.languagePaths[language]?.plan;
   if (plan == null || index < 0 || index >= plan.length) return null;
   final unit = plan[index];
-  final native = state.courseNative(language);
-  final entries = <DeckEntry>[];
-  for (final core in unit.decks) {
-    for (final entry in state.decksOf(language)) {
-      if (entry.language.code != language ||
-          (native != null && entry.deck.native.code != native) ||
-          coreIdOfDeck(entry) != core) {
-        continue;
-      }
-      entries.add(entry);
-      break;
-    }
-  }
+  // The course's own decks of the unit, a borrowed one included.
+  final course = state.coursePathOf(language)?.plan;
+  final byId = <String, DeckEntry>{
+    for (final entry in state.decksOf(language)) entry.id: entry,
+  };
+  final entries = <DeckEntry>[
+    if (course != null && index < course.length)
+      for (final id in course[index].decks) ?byId[id],
+  ];
   String? open;
   int? number;
   var title = '';

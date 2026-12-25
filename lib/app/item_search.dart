@@ -8,6 +8,7 @@ import '../core/search/search_items.dart';
 import '../core/logs/log_entry.dart' show describeError;
 import 'app_state.dart';
 import 'core_ids.dart';
+import 'course_explaining.dart';
 import 'deck_catalog.dart';
 
 /// The typed search's items of one language (deck-kinds plan, D10, T16, T18),
@@ -28,18 +29,22 @@ class ItemSearchIndex {
     required this._catalog,
   });
 
-  /// Builds the items of [language] from [catalog], for a course taught from
-  /// [native] (null: every native language's decks). Never throws: a group
-  /// that cannot be indexed is named in [problems] and the rest is used.
+  /// Builds the items of [language] from [catalog], for a course explained in
+  /// [native] (null: every native language's decks) with the decks of
+  /// [borrowed], by id, which its path takes from another. Never throws: a
+  /// group that cannot be indexed is named in [problems] and the rest is used.
   factory ItemSearchIndex.of(
     Catalog catalog,
     String language, {
     String? native,
+    Set<String> borrowed = const <String>{},
     List<IndexShelf> shelves = const <IndexShelf>[],
   }) {
     bool ofCourse(DeckEntry entry) =>
         entry.language.code == language &&
-        (native == null || entry.deck.native.code == native);
+        (native == null ||
+            entry.deck.native.code == native ||
+            borrowed.contains(entry.id));
     final source = SearchSource(
       language: language,
       decks: <Deck>[
@@ -228,13 +233,19 @@ extension ItemSearchState on AppState {
         const <IndexShelf>[];
     final byLanguage = _indexes[catalog] ??= <String, _Kept>{};
     final native = courseNative(language);
-    final key = '$language|$native';
+    final key = native == null
+        ? language
+        : '$language|${courseChain(language, native).join(',')}';
     final kept = byLanguage[key];
     if (kept != null && identical(kept.shelves, shelves)) return kept.index;
     final index = ItemSearchIndex.of(
       catalog,
       language,
       native: native,
+      borrowed: <String>{
+        for (final entry in courseDecksOf(language, from: catalog.decks))
+          entry.id,
+      },
       shelves: shelves,
     );
     for (final problem in index.problems) {

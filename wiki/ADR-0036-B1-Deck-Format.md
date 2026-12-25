@@ -8,6 +8,9 @@ Source of truth: this wiki page.
 - **Amends:** ADR-0013 (one path per language learnt, naming core ids; a
   path's units may be planned), ADR-0018 (a card is written in a core or
   a layer), ADR-0034 (a second grammar schedule; pairs from pair notes).
+- **Amended by:** [ADR-0064](ADR-0064-Explaining-Language-And-Borrowed-Decks):
+  a unit with no deck in the learner's language is taught from another's,
+  marked, instead of being "Coming".
 
 ## Context
 

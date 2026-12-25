@@ -5,6 +5,7 @@ import '../core/decks/weave.dart';
 import '../core/models/creator.dart';
 import '../core/models/recommendation.dart';
 import 'app_state.dart';
+import 'course_explaining.dart';
 import 'deck_catalog.dart';
 import 'item_search.dart' show coreIdOfDeck;
 
@@ -17,27 +18,19 @@ import 'item_search.dart' show coreIdOfDeck;
 /// be read is logged and left out.
 extension CultureState on AppState {
   /// Every culture and proverbs item of [language] that its deck lets weave,
-  /// whatever its level, in deck order: the decks taught from the course's
-  /// native language first, so that a card two natives write is the course's.
+  /// whatever its level, in deck order: the decks explained as the course is
+  /// first ([CourseExplaining.inCourseOrder]), so that a card two languages
+  /// write is the course's.
   List<CultureItem> cultureItemsIn(String language) =>
       derived<List<CultureItem>>(('cultureItems', language), () {
         try {
           final catalog = catalogOf(language);
-          final native = courseNative(language);
           final entries = <DeckEntry>[
             for (final entry in catalog.decks)
               if (entry.language.code == language) entry,
           ];
-          final first = <DeckEntry>[
-            for (final entry in entries)
-              if (entry.deck.native.code == native) entry,
-          ];
-          final rest = <DeckEntry>[
-            for (final entry in entries)
-              if (entry.deck.native.code != native) entry,
-          ];
           return cultureItemsOf(
-            <DeckEntry>[...first, ...rest].map((e) => e.deck),
+            inCourseOrder(language, entries).map((e) => e.deck),
             weaves: catalog.sections.weaves,
             onProblem: log.warning,
           );

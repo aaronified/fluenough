@@ -2,6 +2,7 @@ import '../core/decks/language_catalog.dart';
 import '../core/decks/language_summary.dart' show SummaryCourse;
 import '../core/models/deck.dart';
 import 'app_state.dart';
+import 'course_explaining.dart';
 import 'deck_catalog.dart';
 import 'learned_cache.dart';
 
@@ -41,6 +42,7 @@ extension LanguageOffer on AppState {
               spoken: spoken,
               ownNames: ownNames,
               hasCulture: !noCulture.contains(offered.code),
+              chain: (native) => courseChain(entry.code, native),
             ),
             onPhone.contains(offered.code),
           )
@@ -61,7 +63,11 @@ extension LanguageOffer on AppState {
     final entry = deckDownloads?.index?.language(code);
     final language = entry == null
         ? catalogLanguageFromDirectory(code)
-        : CatalogLanguage.fromIndex(entry, spoken: spoken);
+        : CatalogLanguage.fromIndex(
+            entry,
+            spoken: spoken,
+            chain: (native) => courseChain(code, native),
+          );
     return language
             .progressFor(spoken, native: courseNative(code))
             ?.builtLevel ??
@@ -109,7 +115,7 @@ extension LanguageOffer on AppState {
             code: course.native,
             name: course.nativeName,
             progress: B1Progress.of(
-              course.units,
+              b1Units(code, course.native),
               isNotation: info?.isNotation ?? false,
               cultureCards: course.cultureCards,
               hasCulture: hasCulture,
@@ -119,16 +125,22 @@ extension LanguageOffer on AppState {
     );
   }
 
-  /// The units of [language]'s course from [native], as completeness counts
-  /// them: each unit of its path with the words its decks have, script
-  /// decks and grammar tables left out. Without a path, each deck as a unit
-  /// with no plan, so that only the course's size is known. From the
+  /// The units of [language]'s course explained in [native], as completeness
+  /// counts them: each unit of its path with the words its decks have, a unit
+  /// with no deck in [native] those of the deck the course borrows (ADR-0064),
+  /// script decks and grammar tables left out. Without a path, each deck as a
+  /// unit with no plan, so that only the course's size is known. From the
   /// directory.
   List<B1Unit> b1Units(String language, String native) {
-    for (final course in summaryOf(language)?.courses ?? <SummaryCourse>[]) {
-      if (course.native == native) return course.units;
-    }
-    return const <B1Unit>[];
+    final courses = <String, List<B1Unit>>{
+      for (final course in summaryOf(language)?.courses ?? <SummaryCourse>[])
+        course.native: course.units,
+    };
+    final units = courses[native];
+    if (units == null) return const <B1Unit>[];
+    return filledUnits(units, <List<B1Unit>>[
+      for (final code in courseChain(language, native).skip(1)) ?courses[code],
+    ]);
   }
 
   /// How far the learner is toward B1 in [language], 0–1, as its course
@@ -177,12 +189,19 @@ extension LanguageOffer on AppState {
       return null;
     }
     final native = courseNative(language);
+    final chain = native == null
+        ? const <String>[]
+        : courseChain(language, native);
     final letters = <ScriptLetter>[];
-    for (final course in summary.courses) {
-      if (course.native != native) continue;
-      for (final letter in course.scriptLetters.take(3)) {
-        letters.add((letter: letter.letter, reading: letter.reading));
+    // The first of the course's languages that has script decks.
+    for (final code in chain) {
+      for (final course in summary.courses) {
+        if (course.native != code) continue;
+        for (final letter in course.scriptLetters.take(3)) {
+          letters.add((letter: letter.letter, reading: letter.reading));
+        }
       }
+      if (letters.isNotEmpty) break;
     }
     return (decks: summary.scriptCount, letters: letters);
   }
@@ -203,13 +222,13 @@ double? _learnedShareOf(AppState state, String language, Set<String> learned) {
   if (native == null) return null;
   final progress = B1Progress.of(state.b1Units(language, native));
   if (!progress.hasPlan) return null;
-  final course = <DeckEntry>[
-    for (final entry in state.decks)
-      if (entry.language.code == language && entry.deck.native.code == native)
-        entry,
-  ];
+  final course = state.courseDecksOf(
+    language,
+    native: native,
+    from: state.decks,
+  );
   if (course.isEmpty) return null;
-  final path = state.pathOf(course.first);
+  final path = state.coursePathOf(language, native: native);
   if (path == null) return null;
   final byId = <String, DeckEntry>{for (final e in course) e.id: e};
   return progress.learnedShare(<int>[
@@ -250,24 +269,19 @@ Set<String> _learnedCardsOf(AppState state) => <String>{
 
 /// The script test (#554), as the language picker reads it of the app.
 extension ScriptLessons on AppState {
-  /// [language]'s script lessons in its course from [native], or the course
-  /// it is learned from: the decks its path marks as needing the alphabet
+  /// [language]'s script lessons in its course explained in [native], or the
+  /// language it is now: the decks its path marks as needing the alphabet
   /// that teach the script itself, in path order. Not its spelling or
   /// reading decks, which teach words. Empty while its decks are not on the
   /// phone.
   List<DeckEntry> scriptLessons(String language, {String? native}) {
-    final path = languagePathOf(language);
-    final from = native ?? courseNative(language);
-    if (path == null || path.alphabet.isEmpty || from == null) {
-      return const <DeckEntry>[];
-    }
+    final path = coursePathOf(language, native: native);
+    if (path == null || path.alphabet.isEmpty) return const <DeckEntry>[];
     return <DeckEntry>[
       for (final unit in path.plan)
-        for (final core in unit.decks)
-          if (path.alphabet.contains(core))
-            if (deckById(path.deckFor(from, core)) case final entry?
-                when entry.isScript)
-              entry,
+        for (final id in unit.decks)
+          if (path.alphabet.contains(id))
+            if (deckById(id) case final entry? when entry.isScript) entry,
     ];
   }
 

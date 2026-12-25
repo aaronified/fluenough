@@ -11,6 +11,7 @@ import '../core/progress/recent_answers.dart'
 import '../core/progress/cloze.dart';
 import '../core/progress/unlocks.dart';
 import 'app_state.dart';
+import 'course_explaining.dart';
 import 'deck_catalog.dart';
 import 'session.dart';
 import '../core/private/private_ids.dart';
@@ -251,20 +252,17 @@ extension UnlockState on AppState {
     );
   }
 
-  /// The rule [id], with the deck that gives it, from the course taught from
-  /// the learner's language where it can; null if no deck has it.
+  /// The rule [id], with the deck that gives it, explained as its course is
+  /// where it can be ([CourseExplaining.inCourseOrder]); null if no deck has
+  /// it.
   RuleEntry? ruleOf(String id) {
     final code = languageOfId(id);
-    final native = courseNative(code);
-    RuleEntry? found;
-    for (final entry in decksHolding(id)) {
+    for (final entry in inCourseOrder(code, decksHolding(id))) {
       for (final rule in entry.deck.rules) {
-        if (rule.id != id) continue;
-        if (entry.deck.native.code == native) return (rule: rule, deck: entry);
-        found ??= (rule: rule, deck: entry);
+        if (rule.id == id) return (rule: rule, deck: entry);
       }
     }
-    return found;
+    return null;
   }
 
   /// The card [id] from the decks, or null if none has it. Read one language

@@ -10,7 +10,8 @@ import '../../ui/widgets/grouped_list.dart';
 
 /// Which of the languages the learner speaks to learn [language] from
 /// (ADR-0036): each that teaches it, with how much of the course it
-/// teaches so far, [AppState.suggestedNative] chosen to start with.
+/// teaches so far, the learner's choice or else [AppState.courseNative]
+/// selected to start with.
 /// Asked by placement when a course is opened the first time, by Today when
 /// a language they speak starts teaching a course they learn, and from
 /// Settings ("Learn Telugu from"). [onChosen] gets the native language's
@@ -26,7 +27,8 @@ class NativeChoice extends StatefulWidget {
   final LanguageInfo language;
   final ValueChanged<String> onChosen;
 
-  /// The choice to start with; [AppState.courseNative] when null.
+  /// The choice to start with; when null, the learner's own, else
+  /// [AppState.courseNative].
   final String? initial;
 
   @override
@@ -42,8 +44,14 @@ class _NativeChoiceState extends State<NativeChoice> {
     final theme = Theme.of(context);
     final state = AppScope.of(context);
     final options = state.nativeOptions(widget.language.code);
+    // The learner's own choice stays selected while its files are on the way.
+    final own = state.settings.courseNative(widget.language.code);
+    final offered = options.any((o) => o.native.code == own) ? own : null;
     final chosen =
-        _chosen ?? widget.initial ?? state.courseNative(widget.language.code);
+        _chosen ??
+        widget.initial ??
+        offered ??
+        state.courseNative(widget.language.code);
     final name = l10n.languageNameOf(
       widget.language.code,
       widget.language.name,
