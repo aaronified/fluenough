@@ -20,7 +20,7 @@ import '../downloads/deck_update_controls.dart';
 import '../downloads/download_text.dart';
 import '../private/private_widgets.dart';
 import 'add_language_page.dart';
-import 'language_skills_sheet.dart';
+import 'language_page.dart';
 import 'languages_menu.dart';
 import 'language_views.dart';
 import 'skill_widgets.dart';
@@ -143,8 +143,8 @@ class _LanguagesPageState extends State<LanguagesPage> {
     );
   }
 
-  /// The languages with a skill that is not Leave, Learning first, then in
-  /// the learner's order, else by the name shown.
+  /// The learner's languages ([LanguageSkillsOnState.listsLanguage]),
+  /// Learning first, then in the learner's order, else by the name shown.
   List<(LanguageView, LanguageSkills)> _held(
     AppState state,
     List<SpokenLanguage> all,
@@ -153,8 +153,7 @@ class _LanguagesPageState extends State<LanguagesPage> {
     final views = languageViews(state, all);
     final held = <(LanguageView, LanguageSkills)>[
       for (final v in views)
-        if (!state.skillsOf(v.language).isAllLeave)
-          (v, state.skillsOf(v.language)),
+        if (state.listsLanguage(v.language)) (v, state.skillsOf(v.language)),
     ];
     final learning = state.learningCodes.toList();
     final spoken = state.settings.spokenLanguages;
@@ -288,7 +287,7 @@ class _LanguagesPageState extends State<LanguagesPage> {
                 key: ValueKey<String>('language-${h.$1.code}'),
                 view: h.$1,
                 skills: h.$2,
-                onTap: () => _open(state, all, h.$1),
+                onTap: () => _open(all, h.$1),
               ),
             ),
         ],
@@ -300,7 +299,7 @@ class _LanguagesPageState extends State<LanguagesPage> {
                 key: ValueKey<String>('language-${h.$1.code}'),
                 view: h.$1,
                 skills: h.$2,
-                onTap: () => _open(state, all, h.$1),
+                onTap: () => _open(all, h.$1),
               ),
             ),
         ],
@@ -357,11 +356,8 @@ class _LanguagesPageState extends State<LanguagesPage> {
     );
   }
 
-  Future<void> _open(
-    AppState state,
-    List<SpokenLanguage> all,
-    LanguageView view,
-  ) => showLanguageSkills(context, state, all, view);
+  Future<void> _open(List<SpokenLanguage> all, LanguageView view) =>
+      showLanguagePage(context, all, view);
 
   Future<void> _add(
     AppState state,

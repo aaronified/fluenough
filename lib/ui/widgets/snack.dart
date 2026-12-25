@@ -12,7 +12,16 @@ import '../../app/app_scope.dart';
 /// Taps go through it to whatever is under it, so it never stands in the way
 /// of a button. It goes after [AppToast.showFor]. Screen readers announce
 /// it.
-void showAppSnackBar(BuildContext context, String message) {
+///
+/// With [actionLabel] and [onAction], such as Undo, it has that button, takes
+/// the taps on itself, and stays for [AppToast.showWithAction] or until the
+/// next tap elsewhere, so that its Undo never takes back what came after.
+void showAppSnackBar(
+  BuildContext context,
+  String message, {
+  String? actionLabel,
+  VoidCallback? onAction,
+}) {
   final overlay = Overlay.maybeOf(context, rootOverlay: true);
   if (overlay == null) return;
   hideAppSnackBar();
@@ -20,6 +29,8 @@ void showAppSnackBar(BuildContext context, String message) {
   entry = OverlayEntry(
     builder: (_) => AppToast(
       message: message,
+      actionLabel: actionLabel,
+      onAction: onAction,
       onGone: () {
         if (identical(_toast, entry)) hideAppSnackBar();
       },
@@ -49,12 +60,25 @@ OverlayState? _toastOverlay;
 
 /// One toast: the theme's SnackBar colours, shape and text, at the top.
 class AppToast extends StatefulWidget {
-  const AppToast({super.key, required this.message, required this.onGone});
+  const AppToast({
+    super.key,
+    required this.message,
+    required this.onGone,
+    this.actionLabel,
+    this.onAction,
+  });
 
   /// How long a toast stays, as long as a SnackBar did.
   static const Duration showFor = Duration(seconds: 4);
 
+  /// How long one with a button stays.
+  static const Duration showWithAction = Duration(seconds: 10);
+
   final String message;
+
+  /// The button's text and what it does; none where null.
+  final String? actionLabel;
+  final VoidCallback? onAction;
 
   /// Called once it has slid away, to take it off the screen.
   final VoidCallback onGone;
@@ -72,10 +96,15 @@ class _AppToastState extends State<AppToast>
   late final Timer _timer;
   bool _leaving = false;
 
+  bool get _hasAction => widget.actionLabel != null && widget.onAction != null;
+
   @override
   void initState() {
     super.initState();
-    _timer = Timer(AppToast.showFor, _leave);
+    _timer = Timer(
+      _hasAction ? AppToast.showWithAction : AppToast.showFor,
+      _leave,
+    );
   }
 
   void _leave() {
@@ -112,28 +141,59 @@ class _AppToastState extends State<AppToast>
                 begin: const Offset(0, -0.5),
                 end: Offset.zero,
               ).animate(fade),
-              child: Semantics(
-                container: true,
-                liveRegion: true,
-                // Taps reach what is under it: a toast is something to read,
-                // never something in the way.
-                child: IgnorePointer(
-                  child: Material(
-                    color: snack.backgroundColor ?? scheme.inverseSurface,
-                    shape: snack.shape,
-                    elevation: 6,
-                    child: Padding(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 16,
-                        vertical: 14,
-                      ),
-                      child: Text(
-                        widget.message,
-                        style:
-                            snack.contentTextStyle ??
-                            theme.textTheme.bodyMedium!.copyWith(
-                              color: scheme.onInverseSurface,
+              child: TapRegion(
+                onTapOutside: _hasAction ? (_) => _leave() : null,
+                child: Semantics(
+                  container: true,
+                  liveRegion: true,
+                  // Taps reach what is under it: a toast is something to read,
+                  // never something in the way. One with a button takes them.
+                  child: IgnorePointer(
+                    ignoring: !_hasAction,
+                    child: Material(
+                      color: snack.backgroundColor ?? scheme.inverseSurface,
+                      shape: snack.shape,
+                      elevation: 6,
+                      child: Padding(
+                        padding: EdgeInsetsDirectional.fromSTEB(
+                          16,
+                          _hasAction ? 4 : 14,
+                          _hasAction ? 4 : 16,
+                          _hasAction ? 4 : 14,
+                        ),
+                        child: Row(
+                          children: <Widget>[
+                            Expanded(
+                              child: Padding(
+                                padding: EdgeInsets.symmetric(
+                                  vertical: _hasAction ? 10 : 0,
+                                ),
+                                child: Text(
+                                  widget.message,
+                                  style:
+                                      snack.contentTextStyle ??
+                                      theme.textTheme.bodyMedium!.copyWith(
+                                        color: scheme.onInverseSurface,
+                                      ),
+                                ),
+                              ),
                             ),
+                            if (_hasAction)
+                              TextButton(
+                                style: TextButton.styleFrom(
+                                  foregroundColor:
+                                      snack.actionTextColor ??
+                                      scheme.inversePrimary,
+                                  minimumSize: const Size(48, 48),
+                                ),
+                                onPressed: () {
+                                  widget.onAction!();
+                                  _leave();
+                                },
+                                child: Text(widget.actionLabel!),
+                              ),
+                          ],
+                        ),
                       ),
                     ),
                   ),

@@ -20830,5 +20830,547 @@
   "appLanguageSystem": "Phone language",
   "@appLanguageSystem": {
     "description": "The first entry of the app language picker: follow the phone's own language."
+  },
+  "explainedIn": "Lessons explained in",
+  "@explainedIn": {
+    "description": "Label of the row that says which language a course's lessons are explained in."
+  },
+  "explainYourChoice": "Your choice for this course",
+  "@explainYourChoice": {
+    "description": "Under that row: the learner chose this language for this course."
+  },
+  "explainNotMade": "Not made in {language} yet.",
+  "@explainNotMade": {
+    "description": "Under that row: the course is not made in the learner's usual language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "explainLittle": "You read {language} a little; words have sound.",
+  "@explainLittle": {
+    "description": "The learner reads the explaining language only a little, but every word has sound.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "explainNoEnglish": "You don’t read {language} yet; words have sound.",
+  "@explainNoEnglish": {
+    "description": "The learner does not read the explaining language (English), but every word has sound.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "explainNotSaid": "You haven’t said how well you read {language}.",
+  "@explainNotSaid": {
+    "description": "The learner was never asked how well they read the explaining language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "explainSelf": "A course can’t explain a language in itself.",
+  "@explainSelf": {
+    "description": "Under that row: the usual language is the course's own."
+  },
+  "explainSheetTitle": "Explain {language} in",
+  "@explainSheetTitle": {
+    "description": "Title of the sheet where the language that explains one course is chosen.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "explainNoLoss": "You will not lose progress, whichever you choose.",
+  "@explainNoLoss": {
+    "description": "On that sheet."
+  },
+  "explainSameAll": "Same as every course: {language}",
+  "@explainSameAll": {
+    "description": "First choice on that sheet: follow the usual language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "explainEvery": "Change it for every course",
+  "@explainEvery": {
+    "description": "Button on that sheet: opens the sheet of the usual language."
+  },
+  "explainSomeUnits": "{covered} of {total, plural, =1{{total} unit} other{{total} units}}; the rest in {language}, marked",
+  "@explainSomeUnits": {
+    "description": "Under a language on that sheet: how many of the course's units it explains; the rest are shown in another, marked.",
+    "placeholders": {
+      "covered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "explainUnitsComing": "{covered} of {total, plural, =1{{total} unit} other{{total} units}}; the rest are coming",
+  "@explainUnitsComing": {
+    "description": "The same, where no other language has the rest.",
+    "placeholders": {
+      "covered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "explainCardUnits": "{covered} of {total, plural, =1{{total} unit} other{{total} units}} are in {language}. The rest come in {fallback}, marked.",
+  "@explainCardUnits": {
+    "description": "On a course card: how much of the course is in the language that explains it; the rest is shown in another, marked.",
+    "placeholders": {
+      "covered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "language": {
+        "type": "String"
+      },
+      "fallback": {
+        "type": "String"
+      }
+    }
+  },
+  "explainCardComing": "{covered} of {total, plural, =1{{total} unit} other{{total} units}} are in {language}. The rest are coming.",
+  "@explainCardComing": {
+    "description": "The same, where no other language has the rest.",
+    "placeholders": {
+      "covered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "explainNotMadeYet": "Not made yet",
+  "@explainNotMadeYet": {
+    "description": "Under a language on that sheet in which the course is not made."
+  },
+  "explainCourseItself": "The course itself",
+  "@explainCourseItself": {
+    "description": "Under the course's own language on that sheet, which cannot be chosen."
+  },
+  "explainOnPhone": "on this phone",
+  "@explainOnPhone": {
+    "description": "Under a language on that sheet whose decks are on the phone."
+  },
+  "explainToDownload": "{size} to download",
+  "@explainToDownload": {
+    "description": "Under a language on that sheet: how much choosing it downloads.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "explainFollow": "{count, plural, =1{{count} course follows this.} other{{count} courses follow this.}}",
+  "@explainFollow": {
+    "description": "On the sheet of the usual language: how many courses follow it.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "explainOwnStay": "Your own choices stay: {courses}.",
+  "@explainOwnStay": {
+    "description": "On that sheet: courses with their own choice keep it. {courses} is each course and its language.",
+    "placeholders": {
+      "courses": {
+        "type": "String"
+      }
+    }
+  },
+  "explainUnsupported": "Lessons can’t be explained in it yet",
+  "@explainUnsupported": {
+    "description": "Under a language on that sheet that no course is made in."
+  },
+  "explainCoursesAll": "{count, plural, =1{Your course is made in it} other{All {count} courses are made in it}}",
+  "@explainCoursesAll": {
+    "description": "Under a language on the sheet of the usual language: every course learned is made in it.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "explainCoursesSome": "{covered} of {total, plural, =1{{total} course is} other{{total} courses are}} made in it so far",
+  "@explainCoursesSome": {
+    "description": "The same, where only some courses are made in it.",
+    "placeholders": {
+      "covered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "toastExplained": "{course} is now explained in {language}. No progress lost.",
+  "@toastExplained": {
+    "description": "Toast after a course's explaining language changed, with Undo.",
+    "placeholders": {
+      "course": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "toastStays": "{course} stays in {language} until {next} has downloaded.",
+  "@toastStays": {
+    "description": "Toast where the new explaining language must download first.",
+    "placeholders": {
+      "course": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      },
+      "next": {
+        "type": "String"
+      }
+    }
+  },
+  "toastExplainedAll": "Lessons are now explained in {language}",
+  "@toastExplainedAll": {
+    "description": "Toast after the usual explaining language changed, with Undo.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "levelNotYet": "Not yet",
+  "@levelNotYet": {
+    "description": "Stop on a skill slider: not known."
+  },
+  "levelLittle": "A little",
+  "@levelLittle": {
+    "description": "Stop on a skill slider."
+  },
+  "levelGetBy": "I get by",
+  "@levelGetBy": {
+    "description": "Stop on a skill slider: enough to manage. Short: it must fit a stop."
+  },
+  "levelWell": "Well",
+  "@levelWell": {
+    "description": "Stop on a skill slider."
+  },
+  "levelSkip": "Skip",
+  "@levelSkip": {
+    "description": "End stop on a course's slider: leave the skill out of lessons."
+  },
+  "levelNew": "New",
+  "@levelNew": {
+    "description": "Stop on a course's slider: starting from nothing."
+  },
+  "levelKnowIt": "Know it",
+  "@levelKnowIt": {
+    "description": "End stop on a course's slider: known, not practised."
+  },
+  "levelOffHint": "Not learning",
+  "@levelOffHint": {
+    "description": "On a skill that lessons do not practise."
+  },
+  "levelKnownOff": "Not learning: you know it",
+  "@levelKnownOff": {
+    "description": "The same, for a skill known."
+  },
+  "levelLegendOn": "In lessons",
+  "@levelLegendOn": {
+    "description": "Key under a course's sliders: the shaded stops are practised in lessons."
+  },
+  "skillsRow": "Skills: {skills}",
+  "@skillsRow": {
+    "description": "A language's skills in one line.",
+    "placeholders": {
+      "skills": {
+        "type": "String"
+      }
+    }
+  },
+  "skillsSheetTitle": "Skills in {language}",
+  "@skillsSheetTitle": {
+    "description": "Title of the sheet of one language's skill sliders.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "skillsHeading": "Your skills",
+  "@skillsHeading": {
+    "description": "Heading over a course's skill sliders."
+  },
+  "skillsNeedOne": "Lessons need at least one skill.",
+  "@skillsNeedOne": {
+    "description": "Said when a change would leave nothing in lessons."
+  },
+  "skillsNone": "none ticked",
+  "@skillsNone": {
+    "description": "A language with no skill in lessons."
+  },
+  "scriptAsk": "Which script for {language}?",
+  "@scriptAsk": {
+    "description": "Title of the sheet that asks which script of a language to learn.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "scriptBoth": "Both",
+  "@scriptBoth": {
+    "description": "Choice on that sheet: every script."
+  },
+  "scriptLater": "You can change it later under Skills.",
+  "@scriptLater": {
+    "description": "Under those choices."
+  },
+  "skillUnderstand": "Understand",
+  "@skillUnderstand": {
+    "description": "Short name of the skill of understanding speech."
+  },
+  "skillSpeak": "Speak",
+  "@skillSpeak": {
+    "description": "Short name of the skill of speaking."
+  },
+  "skillRead": "Read",
+  "@skillRead": {
+    "description": "Short name of the skill of reading."
+  },
+  "skillWrite": "Write",
+  "@skillWrite": {
+    "description": "Short name of the skill of writing."
+  },
+  "skillSign": "Sign",
+  "@skillSign": {
+    "description": "Short name of a sign language's skill."
+  },
+  "skillUnderstandSpoken": "Understand it spoken",
+  "@skillUnderstandSpoken": {
+    "description": "Name of a skill slider."
+  },
+  "skillSpeakIt": "Speak it",
+  "@skillSpeakIt": {
+    "description": "Name of a skill slider."
+  },
+  "skillSignIt": "Sign it",
+  "@skillSignIt": {
+    "description": "Name of a sign language's skill slider."
+  },
+  "skillReadIt": "Read it",
+  "@skillReadIt": {
+    "description": "Name of a skill slider for a language read in one script."
+  },
+  "skillWriteIt": "Write it",
+  "@skillWriteIt": {
+    "description": "Name of a skill slider for a language written in one script."
+  },
+  "levelHow": "How well do you know it now?",
+  "@levelHow": {
+    "description": "Heading over the sliders of a language only known."
+  },
+  "levelLinked": "Changed along with it: {skills}",
+  "@levelLinked": {
+    "description": "Said to a screen reader after a change moved another skill too.",
+    "placeholders": {
+      "skills": {
+        "type": "String"
+      }
+    }
+  },
+  "levelReadHint": "Only a language you read can explain lessons.",
+  "@levelReadHint": {
+    "description": "Under the sliders of a known language lessons could be explained in."
+  },
+  "levelAskRead": "How well do you read it?",
+  "@levelAskRead": {
+    "description": "Question over three answers: A little, I get by, Well."
+  },
+  "levelReadLittle": "You read it a little",
+  "@levelReadLittle": {
+    "description": "Under a language on a sheet."
+  },
+  "levelReadNot": "You don’t read it yet",
+  "@levelReadNot": {
+    "description": "Under a language on a sheet."
+  },
+  "levelTapToSay": "Tap to say how well you read it",
+  "@levelTapToSay": {
+    "description": "Under a language on a sheet whose reading was never asked about."
+  },
+  "notSaved": "Nothing is added until you choose a level.",
+  "@notSaved": {
+    "description": "On the page of a language not yet added."
+  },
+  "startsWithScript": "You already speak it, so lessons start with the script.",
+  "@startsWithScript": {
+    "description": "On a course's page: speech is known, so lessons start with the letters."
+  },
+  "checkSub": "Starts from your answers and checks only what you practise.",
+  "@checkSub": {
+    "description": "Under Find my level on a course's page."
+  },
+  "clashBody": "You said “{said}”. The check found “{found}”.",
+  "@clashBody": {
+    "description": "A check found a skill lower than the learner said. {said} and {found} are level names.",
+    "placeholders": {
+      "said": {
+        "type": "String"
+      },
+      "found": {
+        "type": "String"
+      }
+    }
+  },
+  "clashUse": "Use the check",
+  "@clashUse": {
+    "description": "Button: take the level the check found."
+  },
+  "clashKeep": "Keep mine",
+  "@clashKeep": {
+    "description": "Button: keep the level the learner said."
+  },
+  "moreDetails": "Minutes a day, dialect, details, delete data",
+  "@moreDetails": {
+    "description": "Row on a course's page that opens the rest of its settings."
+  },
+  "stopLearning": "Stop learning",
+  "@stopLearning": {
+    "description": "Row on a course's page: take it out of lessons."
+  },
+  "stopBody": "Its decks leave the phone. You will not lose progress.",
+  "@stopBody": {
+    "description": "Under Stop learning."
+  },
+  "stoppedToast": "You stopped learning {language}. You will not lose progress.",
+  "@stoppedToast": {
+    "description": "Toast after Stop learning, with Undo.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "stoppedKept": "Its levels stay under “Languages I know”.",
+  "@stoppedKept": {
+    "description": "Under that toast's line on the page."
+  },
+  "forgetRow": "Remove from languages I know",
+  "@forgetRow": {
+    "description": "Row on the page of a language only known."
+  },
+  "forgotToast": "{language} removed from languages you know",
+  "@forgotToast": {
+    "description": "Toast after removing it, with Undo.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "learnNamed": "Learn {language}",
+  "@learnNamed": {
+    "description": "Button on the page of a known language that has a course.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "moveTitle": "Lessons are explained in {language}",
+  "@moveTitle": {
+    "description": "Title of the dialog asking whether lessons move to another language.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "moveBodyLevel": "If you read {language} “{level}”, do you want lessons in {other} instead?",
+  "@moveBodyLevel": {
+    "description": "The dialog's question after reading is set lower. {level} is a level name.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "level": {
+        "type": "String"
+      },
+      "other": {
+        "type": "String"
+      }
+    }
+  },
+  "moveBodyRemoved": "Without {language}, lessons are explained in {other}.",
+  "@moveBodyRemoved": {
+    "description": "The dialog's text where the language is removed.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "other": {
+        "type": "String"
+      }
+    }
+  },
+  "moveChanges": "This changes: {courses}.",
+  "@moveChanges": {
+    "description": "The courses that would move, by name.",
+    "placeholders": {
+      "courses": {
+        "type": "String"
+      }
+    }
+  },
+  "moveStays": "Not made in {other}, so still in {language}: {courses}.",
+  "@moveStays": {
+    "description": "The courses that stay, made in no other language.",
+    "placeholders": {
+      "other": {
+        "type": "String"
+      },
+      "language": {
+        "type": "String"
+      },
+      "courses": {
+        "type": "String"
+      }
+    }
+  },
+  "moveTo": "Move to {language}",
+  "@moveTo": {
+    "description": "Button: move the lessons.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
   }
 }

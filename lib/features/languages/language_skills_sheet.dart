@@ -5,21 +5,14 @@ import 'package:intl/intl.dart';
 
 import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
-import '../../app/course_explaining.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/language_data_deletion.dart';
 import '../../app/language_offer.dart';
 import '../../app/language_skills.dart';
-import '../../app/placement_plan.dart';
 import '../../app/placement_recheck.dart';
 import '../../core/data/spoken_languages.dart' show SpokenLanguage;
 import '../../core/decks/culture_options.dart';
-import '../../core/decks/font_check.dart';
 import '../../core/decks/language_catalog.dart';
-import '../../core/decks/script_fonts.dart';
-import '../../core/models/deck.dart' show LanguageInfo;
-import '../../core/placement/declaration_options.dart';
-import '../../core/placement/placement_questions.dart' show PlacementSkill;
 import '../../core/languages/language_skills.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
@@ -30,76 +23,28 @@ import '../../ui/widgets/hint.dart';
 import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/whole_words.dart';
 import '../downloads/download_text.dart';
-import '../fonts/font_check_sheet.dart';
 import '../placement/course_line.dart';
 import '../placement/language_row.dart';
-import '../placement/native_choice.dart';
 import '../placement/placed_review_choice.dart';
-import '../placement/find_level_entry.dart';
-import '../placement/find_level_flow.dart';
-import '../placement/find_level_labels.dart';
-import '../placement/path_places.dart';
-import '../placement/skill_labels_line.dart';
 import 'delete_language_data_dialog.dart';
 import 'language_views.dart';
 import 'pictures_download_tile.dart';
+import 'skill_checks.dart';
 import 'skill_widgets.dart';
 import 'verification_mark.dart';
 
-/// Opens [view]'s skills sheet over [context]'s screen, as the Languages
-/// page does: [all] names the languages for placement, and a language whose
-/// last skill goes to Leave is toasted, with Undo. The Decks path's "Add it"
-/// opens it too.
-Future<void> showLanguageSkills(
-  BuildContext context,
-  AppState state,
-  List<SpokenLanguage> all,
-  LanguageView view,
-) {
-  final messenger = ScaffoldMessenger.of(context);
-  final l10n = AppLocalizations.of(context)!;
-  return showModalBottomSheet<void>(
-    context: context,
-    isScrollControlled: true,
-    useSafeArea: true,
-    showDragHandle: true,
-    builder: (_) => LanguageSkillsSheet(
-      view: view,
-      names: <String, String>{for (final l in all) l.code: l.name},
-      onPooled: (previous) {
-        messenger
-          ..hideCurrentSnackBar()
-          ..showSnackBar(
-            SnackBar(
-              content: Text(l10n.languagesToastPool(view.nameIn(l10n))),
-              action: SnackBarAction(
-                label: l10n.languagesUndo,
-                onPressed: () => state.applySkills(view.language, previous),
-              ),
-            ),
-          );
-      },
-    ),
-  );
-}
-
-/// A language's sheet on the Languages page (#907, the mockup
-/// `languages-merged`, approved 2026-10-30): its dialect, one pill for each
-/// skill (Speak and Hear, then Read and Write for each script) that cycles
-/// Leave, Know, Learn, the minutes a day, Find my level and Placed words.
-/// A skill changed to Learn leaves the bottom button testing the sound, or
-/// whether the script shows on the phone, first.
+/// A language's skills as the setup asks for them: its dialect and one pill
+/// for each skill (Speak and Hear, then Read and Write for each script) that
+/// cycles Leave, Know, Learn. A skill changed to Learn leaves the bottom
+/// button testing the sound, or whether the script shows on the phone, first.
+/// Nothing is saved: the skills are handed to [onSet] by "Add" (a [draft])
+/// or "Done" (a language already chosen, with its [initial] skills), because
+/// nothing reaches the settings before the last step of the first launch
+/// (owner, 2026-11-01).
 ///
-/// For a language already on the page every change is saved at once and
-/// toasted; for [draft], a language being added, nothing is saved until
-/// "Add", and what is not known already starts at Learn, since it was picked
-/// under "What do you want to learn?" (#2427). Pops `true` when a draft was added.
-///
-/// On the first launch (owner, 2026-11-01) the same sheet is shown with
-/// [onSet]: nothing is saved either way, and the skills are handed to
-/// [onSet] by "Add" (a [draft]) or "Done" (a language already chosen, with
-/// its [initial] skills), because nothing reaches the settings before the
-/// last step of the first launch.
+/// With [details], what the language page puts behind "Minutes a day,
+/// dialect, details, delete data" (#907): the course's numbers, the placed
+/// words, the minutes a day and the culture options, and deleting its data.
 class LanguageSkillsSheet extends StatefulWidget {
   const LanguageSkillsSheet({
     super.key,
@@ -107,31 +52,32 @@ class LanguageSkillsSheet extends StatefulWidget {
     this.draft = false,
     this.others = const <String, LanguageSkills>{},
     this.names = const <String, String>{},
-    this.onPooled,
     this.initial,
     this.onSet,
-  });
+    this.details = false,
+  }) : assert(details || onSet != null);
 
   final LanguageView view;
+
+  /// A language being added: what is not known already starts at Learn,
+  /// since it was picked under "What do you want to learn?" (#2427).
   final bool draft;
 
   /// With [onSet] and no [draft], the skills the language has so far.
   final LanguageSkills? initial;
 
-  /// The first launch: called with the skills when the sheet is confirmed,
-  /// instead of saving them. Null on the Languages page.
+  /// The first launch: called with the skills when the sheet is confirmed.
   final ValueChanged<LanguageSkills>? onSet;
 
-  /// The skills of the languages already on the page, by name, for a draft:
-  /// a script known there starts as Know here.
+  /// The skills of the languages already chosen, by name, for a draft: a
+  /// script known there starts as Know here.
   final Map<String, LanguageSkills> others;
 
-  /// Language names by code, for placement.
+  /// Language names by code.
   final Map<String, String> names;
 
-  /// Called with the skills a language had when its last skill went to
-  /// Leave, so that the page can offer Undo.
-  final void Function(LanguageSkills previous)? onPooled;
+  /// The details of a language already on the page, with no skills.
+  final bool details;
 
   @override
   State<LanguageSkillsSheet> createState() => _LanguageSkillsSheetState();
@@ -146,27 +92,12 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
 
   LanguageView get _view => widget.view;
 
-  /// Whether nothing is saved from here: a language being added, or the first
-  /// launch, which keeps its answers until its last step.
-  bool get _isDraft => widget.draft || widget.onSet != null;
+  /// Whether this is the setup's pills: the answers are kept until its last
+  /// step, and nothing is saved from here.
+  bool get _isDraft => !widget.details;
   String get _code => _view.code;
   List<SkillKey> get _shape => _state.skillShape(_view.language);
   List<String> get _scripts => _state.skillScripts(_view.language);
-
-  /// The course's own scripts for the Find my level row, read once: finding
-  /// them walks the whole course, and the row is built on every change. Read
-  /// again when the decks arrive (whether the language's decks are on the
-  /// phone is part of what it was read for).
-  List<String>? _levelScripts;
-  bool? _levelScriptsHeld;
-  List<String> get _scriptsForLevel {
-    final held = _state.deckDownloads?.hasDecks(_code) ?? true;
-    if (_levelScripts == null || _levelScriptsHeld != held) {
-      _levelScripts = findLevelScriptNames(_state, _code);
-      _levelScriptsHeld = held;
-    }
-    return _levelScripts!;
-  }
 
   /// The language's name in the interface language, and its title.
   String _name = '';
@@ -192,7 +123,9 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       if (_view.canLearn) _skills = _skills.learningTheRest(_shape);
       _pending.addAll(
         _skills.held.where(
-          (key) => _skills.stateOf(key) == SkillState.learn && _isChecked(key),
+          (key) =>
+              _skills.stateOf(key) == SkillState.learn &&
+              skillNeedsCheck(_state, _view, key),
         ),
       );
     } else if (widget.initial case final initial?) {
@@ -212,25 +145,12 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
 
   void _toast(String message) => showAppSnackBar(context, message);
 
-  bool get _needsDownload {
-    final downloads = _state.deckDownloads;
-    return downloads != null &&
-        !downloads.hasDecks(_code) &&
-        !downloads.isDownloading(_code);
-  }
-
-  void _startDownload() {
-    if (_state.deckDownloads != null) {
-      unawaited(_state.downloadLanguage(_code));
-    }
-  }
-
   /// A tap on the Spoken pill: Speak and Hear together (Leave, Learn, Hear,
   /// Hear and Speak).
-  Future<void> _cycleSpoken() {
+  void _cycleSpoken() {
     final l10n = AppLocalizations.of(context)!;
     final next = _skills.cycledSpoken(canLearn: _view.canLearn);
-    return _change(
+    _change(
       next,
       const <SkillKey>[SkillKey(SkillKind.speak), SkillKey(SkillKind.hear)],
       name: _name,
@@ -248,7 +168,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
 
   /// A tap on a script's pill: its Read and Write together (Leave, Learn,
   /// Read, Read and Write).
-  Future<void> _cycleScript(String script) {
+  void _cycleScript(String script) {
     final l10n = AppLocalizations.of(context)!;
     final next = _skills.cycledScript(
       script,
@@ -256,7 +176,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       canWrite: _view.language.typed,
     );
     final scriptName = l10n.scriptNameOr(script, _name);
-    return _change(
+    _change(
       next,
       _skills.keysOfScript(script),
       name: _name,
@@ -274,12 +194,12 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
 
   /// A tap on the Gestures pill: Leave, Know, Learn, Leave (Learn skipped
   /// where there are no decks to learn).
-  Future<void> _cycleGesture() {
+  void _cycleGesture() {
     final l10n = AppLocalizations.of(context)!;
     const key = SkillKey(SkillKind.gesture);
     final next = _skills.cycled(key, canLearn: _view.canLearn);
     final level = next.stateOf(key);
-    return _change(
+    _change(
       next,
       const <SkillKey>[key],
       name: _name,
@@ -299,7 +219,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     _ => SkillState.know,
   };
 
-  Future<void> _change(
+  void _change(
     LanguageSkills next,
     List<SkillKey> keys, {
     required String name,
@@ -307,81 +227,25 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     required SkillState state,
     required SkillMark mark,
     required bool toLearn,
-  }) async {
-    final before = _skills;
-    if (!_isDraft &&
-        toLearn &&
-        !before.anyLearn &&
-        _needsDownload &&
-        !await _confirmDownload()) {
-      return;
-    }
-    if (!mounted) return;
+  }) {
     setState(() {
       _skills = next;
       for (final key in keys) {
-        toLearn && _isChecked(key) ? _pending.add(key) : _pending.remove(key);
+        toLearn && skillNeedsCheck(_state, _view, key)
+            ? _pending.add(key)
+            : _pending.remove(key);
       }
       _auto = <SkillKey, String>{
         for (final e in _auto.entries)
           if (!keys.contains(e.key)) e.key: e.value,
       };
     });
-    // The pill has landed: the feel is the mark it now draws. A download
-    // cancelled above returns before this, and gives nothing.
+    // The pill has landed: the feel is the mark it now draws.
     _state.haptics.pill(mark);
     _toast(
       AppLocalizations.of(context)!
           .languagesToastSkill(name, skill, state.name),
     );
-    if (_isDraft) return;
-    _state.applySkills(_view.language, next);
-    if (!before.anyLearn && next.anyLearn) _startDownload();
-    if (next.isAllLeave) {
-      widget.onPooled?.call(before);
-      Navigator.of(context).pop();
-    }
-  }
-
-  /// Whether learning [key] tests the sound or the script's font first. A
-  /// gesture skill has nothing to check, and neither has a notation (the IPA
-  /// and braille have no voice and no font to try) or a script every phone
-  /// draws, such as Latin.
-  bool _isChecked(SkillKey key) =>
-      !key.kind.isGesture &&
-      !_view.language.isNotation &&
-      (key.kind.isScript
-          ? scriptSamples.containsKey(fontScriptFor(_code, key.script!))
-          : _soundCheckApplies);
-
-  /// Whether the sound test means anything for this language: not for a
-  /// constructed language whose decks, on the phone, declare no voice (no
-  /// `tts` tag), as Toki Pona's, since no voice exists to test or install.
-  bool get _soundCheckApplies =>
-      _view.language.family != 'constructed' || _state.hasDeclaredVoice(_code);
-
-  Future<bool> _confirmDownload() async {
-    final l10n = AppLocalizations.of(context)!;
-    final ok = await showDialog<bool>(
-      context: context,
-      builder: (context) => AlertDialog(
-        title: Text(l10n.languagesDownloadTitle(_name)),
-        content: Text(
-          l10n.languagesDownloadBody(formatSize(l10n, _view.course?.size ?? 0)),
-        ),
-        actions: <Widget>[
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: Text(l10n.commonCancel),
-          ),
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: Text(l10n.languagesDownloadGo),
-          ),
-        ],
-      ),
-    );
-    return ok ?? false;
   }
 
   // ---------------------------------------------------------------------------
@@ -394,8 +258,13 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       await runChecks(
         checksOwed(_pending.toList()),
         (check) => switch (check) {
-          SoundCheck() => _soundCheck(),
-          ScriptCheck(:final script) => _scriptCheck(script),
+          SoundCheck() => runSoundCheck(context, _state, _view),
+          ScriptCheck(:final script) => runScriptCheck(
+            context,
+            _state,
+            _view,
+            script,
+          ),
         },
         // A check that failed or was dismissed ("Later", Close) is skipped,
         // not owed: it never blocks adding or saving the language, and the
@@ -415,7 +284,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     }
     // The button said "and add": whatever the checks found, a second tap is
     // not asked for.
-    if (mounted && widget.draft) await _commit();
+    if (mounted && widget.draft) _commit();
   }
 
   /// What the bottom button does, in words (#2433).
@@ -432,68 +301,11 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
         : l10n.languagesAddLanguage(_name);
   }
 
-  Future<bool> _soundCheck() async {
-    final l10n = AppLocalizations.of(context)!;
-    final voice = _state.voiceBlocksOf(_code).firstOrNull;
-    final ok = await showDialog<bool>(
-      context: context,
-      barrierDismissible: false,
-      builder: (_) => _SoundCheckDialog(
-        state: _state,
-        name: _name,
-        sample: _view.language.ownName,
-        voice: voice,
-      ),
-    );
-    if (!mounted) return false;
-    _toast(
-      ok == true
-          ? l10n.languagesToastSoundOk(_name)
-          : l10n.languagesToastSoundBad(_name),
-    );
-    return ok == true;
-  }
-
-  Future<bool> _scriptCheck(String script) async {
-    final l10n = AppLocalizations.of(context)!;
-    final fonts = _state.fontCheck;
-    // The font this language draws the script in: Persian's Naskh, say.
-    final fontScript = fontScriptFor(_code, script);
-    if (scriptSamples.containsKey(fontScript) &&
-        fonts.stateOf(fontScript) == FontCheckState.notChecked) {
-      await showFontCheckSheet(context, fontScript);
-    }
-    if (!mounted) return false;
-    final name = l10n.scriptNameOr(script, _name);
-    final ok =
-        !scriptSamples.containsKey(fontScript) ||
-        switch (fonts.stateOf(fontScript)) {
-          FontCheckState.phoneFont || FontCheckState.downloaded => true,
-          _ => false,
-        };
-    _toast(
-      ok
-          ? l10n.languagesToastScriptOk(_name, name)
-          : l10n.languagesToastScriptBad(_name, name),
-    );
-    return ok;
-  }
-
   // ---------------------------------------------------------------------------
   // The rest
 
-  Future<void> _commit() async {
-    final l10n = AppLocalizations.of(context)!;
-    if (widget.onSet case final onSet?) {
-      onSet(_skills);
-      Navigator.of(context).pop(true);
-      return;
-    }
-    if (_skills.anyLearn && _needsDownload && !await _confirmDownload()) return;
-    if (!mounted) return;
-    _state.applySkills(_view.language, _skills);
-    if (_skills.anyLearn) _startDownload();
-    _toast(l10n.languagesToastAdded(_name));
+  void _commit() {
+    widget.onSet!(_skills);
     Navigator.of(context).pop(true);
   }
 
@@ -526,36 +338,6 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     );
   }
 
-  /// Find my level (owner, 2026-11-05): a language whose decks are not all on
-  /// the phone is downloaded first (placement asks about the whole course),
-  /// then the declaration and the run open (wiki, Plan-Placement-V2, steps 3
-  /// and 4). Tapping it never changes a skill's status (owner, 2026-11-05).
-  Future<void> _findLevel() async {
-    if (!await downloadForLevel(context, _state, _code)) return;
-    if (!mounted) return;
-    await startFindLevel(
-      context,
-      state: _state,
-      code: _code,
-      name: _name,
-      built: _builtLevel,
-      skills: _skills,
-      shape: _shape,
-    );
-    if (mounted) setState(() {});
-  }
-
-  /// How many levels of the course are written to their end, from the same
-  /// course the sheet's level bars are drawn from.
-  int get _builtLevel =>
-      _view.course
-          ?.progressFor(
-            _state.settings.spokenLanguages,
-            native: _state.courseNative(_code),
-          )
-          ?.builtLevel ??
-      0;
-
   Future<void> _delete() async {
     final l10n = AppLocalizations.of(context)!;
     final choice = await showDeleteLanguageDataDialog(
@@ -583,7 +365,10 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       // not keep a removed language on the page.
       final auto = _state.autoKnownKeysOf(_code, _shape);
       if (next.held.every(auto.contains)) next = LanguageSkills();
-      _state.applySkills(_view.language, next);
+      // With nothing left, no level of it is kept either.
+      next.isAllLeave
+          ? _state.forgetLanguage(_view.language)
+          : _state.applySkills(_view.language, next);
       try {
         await _state.deckDownloads?.remove(_code);
       } on Object {
@@ -595,7 +380,6 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     if (!mounted) return;
     _toast(l10n.languagesToastDeleted(_name));
     if (choice.decks && next.isAllLeave) {
-      widget.onPooled?.call(_skills);
       Navigator.of(context).pop();
     } else {
       setState(() {
@@ -751,7 +535,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                         : download.done / download.total,
                   ),
                 ],
-                if (_locked) ...<Widget>[
+                if (_locked && _isDraft) ...<Widget>[
                   const SizedBox(height: 8),
                   _Note(text: l10n.languagesEnglishLocked),
                 ] else if (!_view.canLearn) ...<Widget>[
@@ -764,15 +548,19 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                 ],
                 if (!_isDraft &&
                     _view.canLearn &&
-                    !_locked &&
-                    !_view.language.isNotation) ...<Widget>[
-                  // Below A1 no placement is offered (owner, 2026-11-05).
-                  if (_builtLevel >= builtA1) _levelRow(context),
+                    !_view.language.isNotation &&
+                    _skills.anyLearn)
                   _placedRow(context),
-                  ?_nativeRow(context),
-                  ..._waiting(context),
+                if (!_isDraft &&
+                    !_view.language.scriptOnly &&
+                    !_view.language.isSign &&
+                    !_view.language.isNotation)
+                  _dialectLine(context, dialect),
+                if (!_isDraft && _skills.anyLearn) ...<Widget>[
+                  _learningBlock(context),
+                  _cultureBlock(context),
                 ],
-                if (_view.language.isSign) ...<Widget>[
+                if (_isDraft && _view.language.isSign) ...<Widget>[
                   _Heading(
                     icon: SkillKind.gesture.icon,
                     text: l10n.languagesGestures,
@@ -784,25 +572,10 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                     keys: const <SkillKey>[SkillKey(SkillKind.gesture)],
                     pill: _gesturePill(context),
                   ),
-                ] else if (!_view.language.scriptOnly) ...<Widget>[
+                ] else if (_isDraft && !_view.language.scriptOnly) ...<Widget>[
                   _Heading(icon: Icons.mic_none, text: l10n.languagesSpeakHear),
                   if (!_view.language.isNotation)
-                    Padding(
-                      padding: const EdgeInsetsDirectional.only(bottom: 4),
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: <Widget>[
-                          Text(
-                            l10n.languagesDialectLabel,
-                            style: theme.textTheme.labelMedium!.copyWith(
-                              color: scheme.onSurfaceVariant,
-                              fontWeight: FontWeight.w700,
-                            ),
-                          ),
-                          Text(dialect, style: theme.textTheme.bodyLarge),
-                        ],
-                      ),
-                    ),
+                    _dialectLine(context, dialect),
                   _skillRow(
                     context,
                     tile: const _Tile(icon: Icons.mic_none),
@@ -812,13 +585,9 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                       SkillKey(SkillKind.hear),
                     ],
                     pill: _spokenPill(context),
-                    placed: const <PlacementSkill>[
-                      PlacementSkill.hear,
-                      PlacementSkill.say,
-                    ],
                   ),
                 ],
-                if (_scripts.isNotEmpty)
+                if (_isDraft && _scripts.isNotEmpty)
                   _Heading(
                     icon: Icons.translate,
                     text: _scriptsHeading(
@@ -827,7 +596,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                       _scripts.length,
                     ),
                   ),
-                for (final (index, script) in _scripts.indexed)
+                for (final script in _isDraft ? _scripts : const <String>[])
                   _skillRow(
                     context,
                     tile: ListenableBuilder(
@@ -846,22 +615,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                     title: l10n.scriptNameOr(script, _name),
                     keys: _skills.keysOfScript(script),
                     pill: _scriptPill(context, script),
-                    // The words (Read, Write) sit with the first script row;
-                    // Script and Second script follow the run's own order
-                    // (the course's non-Latin scripts in deck order), so a
-                    // label sits under the script it was found for.
-                    placed: <PlacementSkill>[
-                      if (index == 0) ...<PlacementSkill>[
-                        PlacementSkill.read,
-                        PlacementSkill.write,
-                      ],
-                      ?_scriptSkillOf(script),
-                    ],
                   ),
-                if (!_isDraft && _skills.anyLearn) ...<Widget>[
-                  _learningBlock(context),
-                  _cultureBlock(context),
-                ],
               ],
             ),
           ),
@@ -887,13 +641,13 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                     ),
                   Expanded(
                     child: FilledButton(
-                      onPressed: checks
+                      onPressed: !_isDraft
+                          ? () => Navigator.of(context).pop()
+                          : checks
                           ? _runChecks
                           : widget.draft
                           ? (_skills.isAllLeave ? null : _commit)
-                          : widget.onSet != null
-                          ? _commit
-                          : () => Navigator.of(context).pop(),
+                          : _commit,
                       child: Text(
                         _buttonLabel(l10n),
                         textAlign: TextAlign.center,
@@ -909,176 +663,25 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     );
   }
 
-  Widget _levelRow(BuildContext context) {
+  Widget _dialectLine(BuildContext context, String dialect) {
     final l10n = AppLocalizations.of(context)!;
-    final found = _state.levelFound(_code);
-    // Known skills are verified first; Fit my level follows for the rest.
-    final verifying = findLevelSkillsOf(
-      _state,
-      _code,
-      skills: _skills,
-      shape: _shape,
-      scripts: _scriptsForLevel,
-    ).verifying;
-    // A level an earlier version found, which the learner has not confirmed
-    // (wiki, Plan-Placement-V2, point 17.5).
-    final again = _state.unconfirmedMomentsOf(_code).isNotEmpty;
-    return _LinkRow(
-      key: const ValueKey<String>('languages-level'),
-      icon: Icons.flag_outlined,
-      title: again
-          ? l10n.languagesCheckAgain
-          : verifying
-          ? l10n.languagesVerifyKnown
-          : found
-          ? l10n.languagesFitMyLevel
-          : l10n.languagesFindLevel,
-      subtitle: again
-          ? l10n.languagesCheckAgainSub
-          : verifying
-          ? l10n.languagesVerifyKnownSub
-          : found
-          ? _levelFoundText(l10n)
-          : l10n.languagesLevelNotFoundSub,
-      onTap: _findLevel,
-    );
-  }
-
-  /// What the last level check found, a word skill at a time, and the word
-  /// skills it did not test. The older check, which kept no result, credited
-  /// all four.
-  String _levelFoundText(AppLocalizations l10n) {
-    final settings = _state.settings;
-    final ranges = settings.placementRangesOf(_code);
-    final labels = settings.skillLabelsOf(_code);
-    final verified = settings.verifiedSkillsOf(_code);
-    if (ranges.isEmpty && labels.isEmpty && verified.isEmpty) {
-      return l10n.languagesLevelFoundSub;
-    }
-    final found = <String>[];
-    final untested = <String>[];
-    for (final (skill, kind) in const <(PlacementSkill, SkillKind)>[
-      (PlacementSkill.read, SkillKind.read),
-      (PlacementSkill.write, SkillKind.write),
-      (PlacementSkill.hear, SkillKind.hear),
-      (PlacementSkill.say, SkillKind.speak),
-    ]) {
-      if (!_shape.any((key) => key.kind == kind)) continue;
-      final name = findLevelSkillName(l10n, skill);
-      final label = placedLabelsOf(settings, _code, <PlacementSkill>[skill]);
-      if (label.isEmpty) {
-        untested.add(name);
-      } else {
-        found.add(
-          l10n.findLevelSheetLabel(
-            name,
-            switch (ranges[skill.name]) {
-                  final range? when !verified.contains(skill.name) =>
-                    findLevelPlace(l10n, _places, range.start),
-                  _ => null,
-                } ??
-                findLevelLabelName(l10n, label.values.single),
-          ),
-        );
-      }
-    }
-    return <String>[
-      if (found.isNotEmpty) found.join(', '),
-      if (untested.isNotEmpty)
-        l10n.languagesLevelNotTested(untested.join(', ')),
-    ].join('\n');
-  }
-
-  /// Where the last check's result starts on the path. Read again whenever
-  /// the sheet is, as decks can arrive while it is open; only asked for once
-  /// there is a result to show.
-  PathPlaces get _places =>
-      PathPlaces.of(_state, _code, native: _state.courseNative(_code));
-
-  /// "Learn Telugu from", for a course more than one of the languages the
-  /// learner speaks teaches (ADR-0036): the choice is the course's own, so
-  /// it sits in the language's sheet. It opens a page, hence the link icon
-  /// (docs/mockups/menu-and-report.html, owner, 2026-11-16). Null where
-  /// there is no choice to make.
-  Widget? _nativeRow(BuildContext context) {
-    if (!_state.currentProfile.learns(_code) ||
-        !_state.offersNativeChoice(_code)) {
-      return null;
-    }
-    final language = _state.languages
-        .where((language) => language.code == _code)
-        .firstOrNull;
-    if (language == null) return null;
-    final l10n = AppLocalizations.of(context)!;
-    final native = _state.courseNative(_code);
-    final taughtFrom = _state
-        .nativeOptions(_code)
-        .where((option) => option.native.code == native)
-        .firstOrNull
-        ?.native;
-    final name = taughtFrom == null
-        ? null
-        : l10n.languageNameOf(taughtFrom.code, taughtFrom.name);
-    return _LinkRow(
-      key: const ValueKey<String>('languages-native'),
-      icon: Icons.translate,
-      title: l10n.nativeChoiceTitle(
-        l10n.languageNameOf(language.code, language.name),
-      ),
-      subtitle: name ?? '',
-      opensScreen: true,
-      onTap: () => NativeChoicePage.open(context, language),
-    );
-  }
-
-  /// While the course waits for the language chosen to download
-  /// (ADR-0064): what it changes to and how much is left, why the last try
-  /// failed, Try again, and Keep for the language it is in.
-  List<Widget> _waiting(BuildContext context) {
-    final next = _state.settings.courseNext(_code);
-    final use = _state.settings.courseUse(_code);
-    final downloads = _state.deckDownloads;
-    if (next == null || use == null || downloads == null) {
-      return const <Widget>[];
-    }
-    final l10n = AppLocalizations.of(context)!;
-    final made = _state.madeIn(_code);
-    String name(String code) => l10n.languageNameOf(
-      code,
-      made.where((o) => o.native.code == code).firstOrNull?.native.name ?? code,
-    );
-    final bytes = downloads
-        .missingIn(_code, _state.courseChain(_code, next))
-        .fold(0, (sum, file) => sum + file.size);
-    final failure = downloads.failureOf(_code);
-    return <Widget>[
-      const SizedBox(height: 8),
-      _Note(text: l10n.explainWaiting(name(next), formatSize(l10n, bytes))),
-      if (failure != null) ...<Widget>[
-        const SizedBox(height: 4),
-        _Note(text: downloadFailureText(l10n, failure)),
-      ],
-      Wrap(
-        spacing: 8,
+    final theme = Theme.of(context);
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(top: 4, bottom: 4),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
-          if (!downloads.hasJob(_code))
-            TextButton(
-              onPressed: () => unawaited(_fetchWaiting(downloads)),
-              child: Text(l10n.commonRetry),
+          Text(
+            l10n.languagesDialectLabel,
+            style: theme.textTheme.labelMedium!.copyWith(
+              color: theme.colorScheme.onSurfaceVariant,
+              fontWeight: FontWeight.w700,
             ),
-          TextButton(
-            onPressed: () => _state.chooseNative(_code, use),
-            child: Text(l10n.explainKeep(name(use))),
           ),
+          Text(dialect, style: theme.textTheme.bodyLarge),
         ],
       ),
-    ];
-  }
-
-  /// "Try again" for the language the course waits for.
-  Future<void> _fetchWaiting(DeckDownloads downloads) async {
-    await downloads.downloadRest(_code, _state.settings.spokenLanguages);
-    await _state.settleDownloads();
+    );
   }
 
   Widget _placedRow(BuildContext context) {
@@ -1101,38 +704,16 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
 
   /// One row: its tile, its title and its one [pill] (for the stored [keys]),
   /// with what is known from elsewhere or still to fit under it.
-  /// The skill of a run's script check that [script] is: the first script
-  /// of the course's [placementScripts] is Script and the second Second
-  /// script, as the run lists them (Latin is skipped there); null for any
-  /// other row, such as Latin.
-  PlacementSkill? _scriptSkillOf(String script) {
-    // Nothing to place under a row before a run has been done.
-    if (_state.settings.skillLabelsOf(_code).isEmpty &&
-        _state.settings.verifiedSkillsOf(_code).isEmpty) {
-      return null;
-    }
-    final order = <String>[
-      for (final s in _state.placementScripts(_code)) s.script,
-    ];
-    return switch (order.indexOf(script)) {
-      0 => PlacementSkill.script,
-      1 => PlacementSkill.secondScript,
-      _ => null,
-    };
-  }
-
   Widget _skillRow(
     BuildContext context, {
     required Widget tile,
     required String title,
     required List<SkillKey> keys,
     required Widget pill,
-    List<PlacementSkill> placed = const <PlacementSkill>[],
   }) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final placedLabels = placedLabelsOf(_state.settings, _code, placed);
     final subs = <String>[];
     final autoKeys = <SkillKey>[
       for (final k in keys)
@@ -1187,15 +768,6 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                 style: theme.textTheme.bodySmall!.copyWith(
                   color: scheme.onSurfaceVariant,
                 ),
-              ),
-            ),
-          if (placedLabels.isNotEmpty)
-            Padding(
-              padding: const EdgeInsetsDirectional.only(start: 48, top: 2),
-              child: SkillLabelsLine(
-                labels: placedLabels,
-                ranges: _state.settings.placementRangesOf(_code),
-                places: _places,
               ),
             ),
         ],
@@ -1533,16 +1105,12 @@ class _LinkRow extends StatelessWidget {
     required this.title,
     required this.subtitle,
     required this.onTap,
-    this.opensScreen = false,
   });
 
   final IconData icon;
   final String title;
   final String subtitle;
   final VoidCallback onTap;
-
-  /// Whether the row opens another screen: the link icon, not a chevron.
-  final bool opensScreen;
 
   @override
   Widget build(BuildContext context) {
@@ -1578,7 +1146,7 @@ class _LinkRow extends StatelessWidget {
               ),
             ),
             Icon(
-              opensScreen ? Icons.open_in_new : Icons.chevron_right,
+              Icons.chevron_right,
               color: theme.colorScheme.onSurfaceVariant,
             ),
           ],
@@ -1664,100 +1232,6 @@ class _StepButtonState extends State<_StepButton> {
           ),
         ),
       ),
-    );
-  }
-}
-
-/// The sound test: plays a sample in the language's voice, then says whether
-/// it played. Pops true when it did, false on Close.
-class _SoundCheckDialog extends StatefulWidget {
-  const _SoundCheckDialog({
-    required this.state,
-    required this.name,
-    required this.sample,
-    required this.voice,
-  });
-
-  final AppState state;
-  final String name;
-  final String sample;
-  final LanguageInfo? voice;
-
-  @override
-  State<_SoundCheckDialog> createState() => _SoundCheckDialogState();
-}
-
-class _SoundCheckDialogState extends State<_SoundCheckDialog> {
-  bool _running = true;
-  bool _ok = false;
-
-  @override
-  void initState() {
-    super.initState();
-    unawaited(_run());
-  }
-
-  Future<void> _run() async {
-    setState(() => _running = true);
-    final voice = widget.voice;
-    var ok = true;
-    // Decks not on the phone yet: there is no voice to ask, so nothing to
-    // fail; the Voices page says what is missing once they are.
-    if (voice != null) {
-      final error = await widget.state.speak(widget.sample, voice);
-      ok = error == null && widget.state.hasVoice(voice);
-    }
-    if (!mounted) return;
-    setState(() {
-      _running = false;
-      _ok = ok;
-    });
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final l10n = AppLocalizations.of(context)!;
-    final scheme = Theme.of(context).colorScheme;
-    final title = _running
-        ? l10n.languagesCheckSoundTitle
-        : _ok
-        ? l10n.languagesCheckSoundOk
-        : l10n.languagesCheckSoundBad;
-    final body = _running
-        ? l10n.languagesCheckSoundBody(widget.name)
-        : _ok
-        ? l10n.languagesCheckSoundOkBody(widget.name)
-        : l10n.languagesCheckSoundBadBody(widget.name);
-    return AlertDialog(
-      icon: Icon(
-        _running
-            ? Icons.hearing
-            : _ok
-            ? Icons.check_circle_outline
-            : Icons.close,
-        color: _running || _ok ? scheme.primary : scheme.error,
-      ),
-      title: Text(title, textAlign: TextAlign.center),
-      content: Text(body),
-      actions: <Widget>[
-        if (_running)
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: Text(l10n.commonCancel),
-          )
-        else if (_ok)
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(true),
-            child: Text(l10n.commonDone),
-          )
-        else ...<Widget>[
-          TextButton(
-            onPressed: () => Navigator.of(context).pop(false),
-            child: Text(l10n.commonClose),
-          ),
-          TextButton(onPressed: _run, child: Text(l10n.languagesTestAgain)),
-        ],
-      ],
     );
   }
 }

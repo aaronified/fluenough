@@ -940,6 +940,7 @@ class _DecksPageState extends State<DecksPage> {
                                   ),
                                   onCulture: () => _toggleCulture(code),
                                   cultureShown: cultureMode,
+                                  spokenList: widget.spokenList,
                                 ),
                               ),
                             ),

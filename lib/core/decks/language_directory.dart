@@ -56,6 +56,9 @@ SpokenLanguage _modified(SpokenLanguage base, PrivateManifest manifest) {
     iso639_3: base.iso639_3,
     name: manifest.language.name,
     ownName: manifest.ownName ?? base.ownName,
+    ownNames: manifest.ownName == null
+        ? base.ownNames
+        : const <String, String>{},
     scripts: scripts.isEmpty ? base.scripts : scripts,
     family: base.family,
     scriptQuestion: base.scriptQuestion,

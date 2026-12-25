@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Missing units are now shown in English.** A course explained in Hindi or Bengali includes the units written only in English, each marked, instead of leaving them out.
 - **Smaller downloads.** Each course downloads only the language that explains it, plus English for anything not yet written in it.
 - **A new look across the app.** Cards are now outlined and lists look alike, with a coloured header on the main cards, such as your course and your streak.
+- **Say how well you know each language.** One slider per skill sets your level and what lessons practise, and each course says what explains it.
 
 ### Fixed
 

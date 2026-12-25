@@ -363,6 +363,7 @@ void main() {
           body: LanguageSkillsSheet(
             view: LanguageView(es, course),
             initial: LanguageSkills(),
+            onSet: (_) {},
           ),
         ),
         state: AppState.test(

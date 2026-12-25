@@ -140,6 +140,20 @@ void main() {
     expect(downloads.removed, <String>['es']);
   });
 
+  test('English taken out of the languages known stays out at the next '
+      'open', () async {
+    final state = AppState.test(
+      deckDownloads: HeldDecks(<String>{}),
+      settings: SettingsNotifier(spokenLanguages: const <String>['hi', 'en'])
+        ..scriptsRead = <String, bool>{'hi': true, 'en': true},
+    );
+    addTearDown(state.dispose);
+    state.forgetLanguage(en);
+    await state.removeUnneededDecks();
+    expect(state.listsLanguage(en), isFalse);
+    expect(state.skillsOf(en).isAllLeave, isTrue);
+  });
+
   test('an unreadable stored entry is not taken for Leave', () async {
     final downloads = HeldDecks(<String>{'es'});
     final state = AppState.test(
@@ -223,13 +237,14 @@ void main() {
     expect(state.settings.scriptsRead[es.code], isTrue);
   });
 
-  test('English is fixed: sending it back to the pool changes nothing', () {
+  test('English left out of everything stays left out, and stays listed while '
+      'it is the only language spoken', () {
     final state = AppState.test(
       settings: SettingsNotifier(spokenLanguages: const <String>['en']),
     );
     addTearDown(state.dispose);
     state.applySkills(en, LanguageSkills());
-    expect(state.settings.languageSkillsOf('en'), isNull);
+    expect(state.skillsOf(en).isAllLeave, isTrue);
     expect(state.settings.spokenLanguages, <String>['en']);
   });
 }

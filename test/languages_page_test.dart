@@ -1,12 +1,11 @@
-// The merged Languages page (#907): four skills a language, three states,
-// one list. Behaviour a learner sees, at 1.4x text in light and dark.
-import 'dart:async';
-
+// The merged Languages page (#907): one list, a page for each language, and
+// the setup's pills. Behaviour a learner sees, at 1.4x text in light and dark.
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/language_skills.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/data/spoken_languages.dart';
 import 'package:fluenough/core/decks/culture_options.dart';
+import 'package:fluenough/core/languages/language_levels.dart';
 import 'package:fluenough/core/languages/language_skills.dart';
 import 'package:fluenough/features/languages/language_skills_sheet.dart';
 import 'package:fluenough/features/languages/language_views.dart';
@@ -52,11 +51,34 @@ Future<AppState> pumpLanguages(
 
 Future<void> tapKey(WidgetTester tester, String key) async {
   final finder = find.byKey(ValueKey<String>(key));
+  await scrollListTo(tester, finder);
   await tester.ensureVisible(finder);
   await tester.pumpAndSettle();
   await tester.tap(finder);
   await tester.pumpAndSettle();
 }
+
+/// The details sheet of [code]'s page: its numbers, minutes, culture options
+/// and deleting its data.
+Future<void> openDetails(WidgetTester tester, String code) async {
+  await tapKey(tester, 'language-$code');
+  await tapKey(tester, 'languages-details');
+}
+
+/// The setup's pills for [code] over the page.
+Future<void> openPills(
+  WidgetTester tester,
+  AppState state,
+  String code, {
+  bool draft = false,
+  Map<String, LanguageSkills> others = const <String, LanguageSkills>{},
+}) => openSetupPills(
+  tester,
+  state,
+  languageViews(state, pickerSpokenList).firstWhere((v) => v.code == code),
+  draft: draft,
+  others: others,
+);
 
 void main() {
   testWidgets('the older lists show as skills: Spanish learning, English '
@@ -71,13 +93,27 @@ void main() {
   });
 
   for (final mode in <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {
-    testWidgets('the sheet fits at 1.4x text in ${mode.name}, its pills 48 px '
-        'tall', (tester) async {
-      await pumpLanguages(tester, mode: mode);
-      await tapKey(tester, 'language-es');
+    testWidgets('the setup sheet fits at 1.4x text in ${mode.name}, its pills '
+        '48 px tall', (tester) async {
+      final state = await pumpLanguages(tester, mode: mode);
+      await openPills(tester, state, 'es');
       final speak = find.byKey(const ValueKey<String>('skill-spoken'));
       expect(speak, findsOneWidget);
       expect(tester.getSize(speak).height, greaterThanOrEqualTo(48));
+      expect(tester.takeException(), isNull);
+    });
+
+    testWidgets('the language page fits at 1.4x text in ${mode.name}, its '
+        'sliders 48 px tall', (tester) async {
+      await pumpLanguages(tester, mode: mode);
+      await tapKey(tester, 'language-es');
+      for (final key in <String>['hear', 'speak', 'read:latin']) {
+        final track = find.byKey(ValueKey<String>('slider-$key'));
+        await scrollListTo(tester, track);
+        expect(tester.getSize(track).height, greaterThanOrEqualTo(48));
+      }
+      await tester.drag(find.byType(Scrollable).last, const Offset(0, -2000));
+      await tester.pumpAndSettle();
       expect(tester.takeException(), isNull);
     });
   }
@@ -88,7 +124,7 @@ void main() {
       tester,
     ) async {
       await pumpLanguages(tester, mode: mode);
-      await tapKey(tester, 'language-es');
+      await openDetails(tester, 'es');
       await tester.tap(find.text('i'));
       await tester.pumpAndSettle();
       final tag = find.byKey(const ValueKey<String>('language-family'));
@@ -118,11 +154,11 @@ void main() {
           l,
     ];
     await pumpLanguages(tester, list: unfiled);
-    await tapKey(tester, 'language-es');
+    await openDetails(tester, 'es');
     await tester.tap(find.text('i'));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey<String>('language-family')), findsNothing);
-    // The skills sheet stays open under the info dialog and shows the same
+    // The details sheet stays open under the info dialog and shows the same
     // dialect label, so the finder is scoped to the info dialog.
     final info = find.byType(AlertDialog);
     expect(
@@ -138,12 +174,11 @@ void main() {
   testWidgets('a long press on a skill pill shows its skill and state, and a '
       'tap still cycles it (#913)', (tester) async {
     final state = await pumpLanguages(tester);
-    await tapKey(tester, 'language-es');
+    await openPills(tester, state, 'es');
     final text = l10n(tester);
     final speak = find.byKey(const ValueKey<String>('skill-spoken'));
-    // Null until the learner edits Spanish on this page; the pill reads the
-    // older lists (Learn, from the learner fixture) until then.
-    final before = state.settings.languageSkillsOf('es');
+    SkillMark mark() => tester.widget<SkillBadge>(speak).mark;
+    final before = mark();
     await tester.ensureVisible(speak);
     await tester.pumpAndSettle();
     // The pill's own tooltip carries the level in a word: Spanish is Learn.
@@ -161,9 +196,9 @@ void main() {
       findsNWidgets(onPage + 1),
       reason: 'the long press opens one bubble with the level',
     );
-    expect(state.settings.languageSkillsOf('es'), before, reason: 'no cycle');
+    expect(mark(), before, reason: 'no cycle');
     await tapKey(tester, 'skill-spoken');
-    expect(state.settings.languageSkillsOf('es'), isNot(before));
+    expect(mark(), isNot(before));
   });
 
   testWidgets('the sheet and page icons show a one-word hint on a long '
@@ -173,16 +208,16 @@ void main() {
     await tester.longPress(find.byIcon(Icons.more_vert));
     await tester.pumpAndSettle();
     expect(find.text(text.languagesMenuMoreHint), findsOneWidget);
-    await tapKey(tester, 'language-es');
+    await openDetails(tester, 'es');
     await tester.longPress(find.text('i'));
     await tester.pumpAndSettle();
     expect(find.text(text.hintInfo), findsOneWidget);
   });
 
-  testWidgets('English is fixed: both pills show the double tick and a '
-      'tap changes nothing', (tester) async {
+  testWidgets('in the setup English is fixed: both pills show the double '
+      'tick and a tap changes nothing', (tester) async {
     final state = await pumpLanguages(tester);
-    await tapKey(tester, 'language-en');
+    await openPills(tester, state, 'en');
     final text = l10n(tester);
     expect(find.text(text.languagesEnglishLocked), findsOneWidget);
     for (final id in <String>['spoken', 'script:latin']) {
@@ -201,6 +236,23 @@ void main() {
     );
     expect(skills, englishKnownByDefault());
     expect(find.byKey(const ValueKey<String>('language-en')), findsOneWidget);
+  });
+
+  testWidgets('on its page English is no longer fixed: a lower reading level '
+      'is saved', (tester) async {
+    final state = await pumpLanguages(tester);
+    await tapKey(tester, 'language-en');
+    final en = pickerSpokenList.firstWhere((l) => l.code == 'en');
+    // Known only: Not yet, A little, I get by, Well.
+    await tapStop(tester, 'read:latin', 1, stops: 4);
+    // English is the app's language here, so no lessons move.
+    expect(find.byType(AlertDialog), findsNothing);
+    expect(state.settings.languageLevelsOf('en')?['read:latin'], 1);
+    expect(
+      state.standingOf(en).level(const SkillKey(SkillKind.read, 'latin')),
+      1,
+    );
+    expect(tester.takeException(), isNull);
   });
 
   testWidgets('the skill chips are as wide as their icons and share lines, at '
@@ -312,8 +364,8 @@ void main() {
 
     testWidgets('the sheet pills for a script show no letter and Learn as '
         'the cap alone, at 1.4x in ${mode.name}', (tester) async {
-      await pumpLanguages(tester, mode: mode);
-      await tapKey(tester, 'language-es');
+      final state = await pumpLanguages(tester, mode: mode);
+      await openPills(tester, state, 'es');
       final spoken = find.byKey(const ValueKey<String>('skill-spoken'));
       expect(
         find.descendant(
@@ -337,8 +389,8 @@ void main() {
   for (final mode in <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {
     testWidgets('the sheet has one Spoken pill and one pill for the script, '
         'at 1.4x in ${mode.name}', (tester) async {
-      await pumpLanguages(tester, mode: mode);
-      await tapKey(tester, 'language-es');
+      final state = await pumpLanguages(tester, mode: mode);
+      await openPills(tester, state, 'es');
       final sheet = find.byKey(const ValueKey<String>('skill-spoken'));
       expect(sheet, findsOneWidget);
       expect(
@@ -355,21 +407,22 @@ void main() {
   testWidgets('a script pill cycles Leave, Learn, Read, Read and Write and '
       'keeps the stored Read and Write', (tester) async {
     final state = await pumpLanguages(tester);
-    await tapKey(tester, 'language-es');
-    final es = pickerSpokenList.firstWhere((l) => l.code == 'es');
+    await openPills(tester, state, 'es');
+    final pill = find.byKey(const ValueKey<String>('skill-script:latin'));
+    final seen = <SkillMark>[];
     // Latin is known to read and write to begin with.
-    expect(state.skillsOf(es).scriptLevelOf('latin'), ScriptLevel.readWrite);
-    final seen = <ScriptLevel>[];
+    expect(tester.widget<SkillBadge>(pill).mark, SkillMark.knowBoth);
     for (var i = 0; i < 4; i++) {
       await tapKey(tester, 'skill-script:latin');
-      seen.add(state.skillsOf(es).scriptLevelOf('latin'));
+      seen.add(tester.widget<SkillBadge>(pill).mark);
     }
-    expect(seen, <ScriptLevel>[
-      ScriptLevel.leave,
-      ScriptLevel.learn,
-      ScriptLevel.read,
-      ScriptLevel.readWrite,
+    expect(seen, <SkillMark>[
+      SkillMark.leave,
+      SkillMark.learn,
+      SkillMark.know,
+      SkillMark.knowBoth,
     ]);
+    await confirmSetupPills(tester, l10n(tester).languagesDone);
     expect(
       state.settings.languageSkillsOf('es'),
       containsPair('write:latin', 'know'),
@@ -379,8 +432,8 @@ void main() {
 
   testWidgets('a skill toast says in plain words whether you are learning, '
       'know or are not learning, without the level names', (tester) async {
-    await pumpLanguages(tester);
-    await tapKey(tester, 'language-es');
+    final state = await pumpLanguages(tester);
+    await openPills(tester, state, 'es');
     final text = l10n(tester);
     final spanish = pickerSpokenList.firstWhere((l) => l.code == 'es').name;
     final speaking = text.languagesToastPhraseSpoken;
@@ -406,17 +459,19 @@ void main() {
     tester,
   ) async {
     final state = await pumpLanguages(tester);
-    await tapKey(tester, 'language-es');
+    await openPills(tester, state, 'es');
     final text = l10n(tester);
     // Spanish is Learn already; go round Hear, Hear and Speak, Leave, Learn.
     for (var i = 0; i < 4; i++) {
       await tapKey(tester, 'skill-spoken');
     }
     expect(
-      state
-          .skillsOf(pickerSpokenList.firstWhere((l) => l.code == 'es'))
-          .anyLearn,
-      isTrue,
+      tester
+          .widget<SkillBadge>(
+            find.byKey(const ValueKey<String>('skill-spoken')),
+          )
+          .mark,
+      SkillMark.learn,
     );
     expect(find.text(text.languagesTestSound), findsOneWidget);
     await tester.tap(find.text(text.languagesTestSound));
@@ -434,7 +489,7 @@ void main() {
     tester,
   ) async {
     final state = await pumpLanguages(tester);
-    await tapKey(tester, 'language-es');
+    await openDetails(tester, 'es');
     final text = l10n(tester);
     expect(find.text(text.languagesMinutesMins(15)), findsOneWidget);
     await tapKey(tester, 'minutes-more');
@@ -457,7 +512,7 @@ void main() {
       tester,
     ) async {
       final state = await pumpLanguages(tester);
-      await tapKey(tester, 'language-es');
+      await openDetails(tester, 'es');
       final text = l10n(tester);
       await tester.ensureVisible(cultureSwitch);
       await tester.pumpAndSettle();
@@ -480,7 +535,7 @@ void main() {
       tester,
     ) async {
       final state = await pumpLanguages(tester);
-      await tapKey(tester, 'language-es');
+      await openDetails(tester, 'es');
       final text = l10n(tester);
       final pictures = find.byKey(const ValueKey<String>('pictures-switch'));
       await tester.ensureVisible(pictures);
@@ -500,7 +555,7 @@ void main() {
       tester,
     ) async {
       final state = await pumpLanguages(tester);
-      await tapKey(tester, 'language-es');
+      await openDetails(tester, 'es');
       final text = l10n(tester);
       await tapShown(tester, find.text(text.cultureSettingCounts));
       expect(state.settings.cultureFor('es').counts, isTrue);
@@ -519,7 +574,7 @@ void main() {
       final state = learner();
       state.settings.setCultureFor('es', const CultureOptions(counts: true));
       await pumpLanguages(tester, state: state, mode: ThemeMode.dark);
-      await tapKey(tester, 'language-es');
+      await openDetails(tester, 'es');
       final text = l10n(tester);
       await tester.ensureVisible(cultureSwitch);
       await tester.pumpAndSettle();
@@ -528,8 +583,8 @@ void main() {
     });
   });
 
-  testWidgets('a script known from another language starts as Know when '
-      'adding', (tester) async {
+  testWidgets('a script known from another language starts as known for a '
+      'language being added', (tester) async {
     final state = learner()
       ..settings.setLanguageSkills('hi', <String, String>{
         'read:devanagari': 'know',
@@ -544,29 +599,46 @@ void main() {
     );
     await tester.pumpAndSettle();
     await tapKey(tester, 'add-mr');
+    final mr = pickerSpokenList.firstWhere((l) => l.code == 'mr');
+    const read = SkillKey(SkillKind.read, 'devanagari');
+    expect(state.standingOf(mr).level(read), SkillLevel.well);
+    await tapKey(tester, 'languages-learn');
+    expect(
+      state.settings.languageSkillsOf('mr'),
+      containsPair('read:devanagari', 'know'),
+    );
+    expect(state.learningCodes, contains('mr'));
+  });
+
+  testWidgets('the setup says where a script known from another language comes '
+      'from', (tester) async {
+    final state = learner()
+      ..settings.setLanguageSkills('hi', <String, String>{
+        'read:devanagari': 'know',
+      });
+    await pumpLanguages(tester, state: state);
+    await openPills(
+      tester,
+      state,
+      'mr',
+      draft: true,
+      // The setup keys the other languages by their names.
+      others: <String, LanguageSkills>{
+        'Hindustani': LanguageSkills.fromStored(
+          state.settings.languageSkillsOf('hi')!,
+        ),
+      },
+    );
+    final text = l10n(tester);
     expect(
       find.text(text.languagesKnownFrom(text.languagesSkillRead, 'Hindustani')),
       findsOneWidget,
     );
-    SkillMark spoken() => tester
-        .widget<SkillBadge>(find.byKey(const ValueKey<String>('skill-spoken')))
-        .mark;
-    for (var i = 0; i < 4 && spoken() != SkillMark.knowBoth; i++) {
-      await tapKey(tester, 'skill-spoken');
-    }
-    expect(spoken(), SkillMark.knowBoth);
-    await tester.tap(find.text(text.languagesAddLanguage('Marathi')));
-    await tester.pumpAndSettle();
-    expect(
-      state.settings.languageSkillsOf('mr'),
-      containsPair('speak', 'know'),
-    );
-    expect(state.settings.spokenLanguages, contains('mr'));
   });
 
-  /// Ticks "Remove this language" on [code]'s sheet and confirms it.
+  /// Ticks "Remove this language" on [code]'s details and confirms it.
   Future<void> remove(WidgetTester tester, String code, String name) async {
-    await tapKey(tester, 'language-$code');
+    await openDetails(tester, code);
     await tester.tap(find.byTooltip(l10n(tester).hintDelete));
     await tester.pumpAndSettle();
     await tapKey(tester, 'delete-decks');
@@ -667,19 +739,8 @@ void main() {
     );
     await pumpLanguages(tester, state: state);
     // No course, so Add a language lists it under Coming soon, where it
-    // cannot be picked: open its draft sheet as a pick would.
-    final ase = pickerSpokenList.firstWhere((l) => l.code == 'ase');
-    unawaited(
-      showModalBottomSheet<bool>(
-        context: tester.element(find.byType(LanguagesPage)),
-        isScrollControlled: true,
-        useSafeArea: true,
-        showDragHandle: true,
-        builder: (_) =>
-            LanguageSkillsSheet(view: LanguageView(ase, null), draft: true),
-      ),
-    );
-    await tester.pumpAndSettle();
+    // cannot be picked: open the setup's pills for it, as a pick there would.
+    await openPills(tester, state, 'ase', draft: true);
     final text = l10n(tester);
     Finder pill(String id) => find.byKey(ValueKey<String>('skill-$id'));
     expect(pill('gesture'), findsOneWidget);
@@ -731,8 +792,9 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(stored(), SkillState.know);
+    // Its page has one slider, with no lessons to practise it in: Not yet.
     await tapKey(tester, 'language-ase');
-    await tapKey(tester, 'skill-gesture');
+    await tapStop(tester, 'gesture', 0, stops: 4);
     expect(stored(), SkillState.leave);
     expect(tester.takeException(), isNull);
   });

@@ -665,10 +665,11 @@ class AppState extends ChangeNotifier {
   /// lists that are not on the phone download, one after another, with the
   /// usual progress.
   void _downloadRestored(List<String> languages) {
-    migrateLanguages();
+    final moved = _migrateLanguages();
     final downloads = deckDownloads;
     if (downloads == null) return;
     unawaited(() async {
+      await moved;
       for (final code in languages) {
         if (_disposed) return;
         if (downloads.languagesOnPhone.contains(code)) continue;
@@ -680,7 +681,36 @@ class AppState extends ChangeNotifier {
           );
         }
       }
+      // A level read from placed decks waited for them.
+      if (!_disposed) await _migrateLanguages();
     }());
+  }
+
+  /// [LanguageMigration.migrateLanguages], after reading the courses whose
+  /// level it takes from their placed decks: read one language at a time,
+  /// only the shown one is loaded (ADR-0062). What is read here is let go.
+  /// Runs at once, with nothing to wait for, when nothing is to be read.
+  Future<void> _migrateLanguages() async {
+    final read = <String>[];
+    if (_perLanguage) {
+      final set = deckCatalog.catalogSet;
+      set.adult = settings.adultContent;
+      for (final code in coursesLevelledByPlacement) {
+        if (set.loadOf(code).isLoaded || !_onPhone(code)) continue;
+        try {
+          await set.ensureLoaded(code);
+          read.add(code);
+        } on Object {
+          // Told in the log by the catalog set: its level waits.
+        }
+      }
+      // What was worked out as placed before these were read.
+      if (read.isNotEmpty) _forgetPending();
+    }
+    migrateLanguages();
+    for (final code in read) {
+      if (code != shownLanguage) deckCatalog.catalogSet.drop(code);
+    }
   }
 
   /// Where a deck to add is read from, and its template saved to (#22).
@@ -2125,7 +2155,6 @@ class AppState extends ChangeNotifier {
   /// then looks for deck updates, at most once a day, unless the learner
   /// has turned that off. In the background.
   Future<void> _afterLaunch() async {
-    ensureEnglishKnown();
     ensureLatinKnown();
     dropUnspokenLanguages();
     final downloads = deckDownloads;
@@ -2509,7 +2538,7 @@ class AppState extends ChangeNotifier {
       await _span('progress ready (waited)', () => progressReady);
       await recommendationProgress.load();
       // Before anything is drawn or removed (ADR-0064).
-      migrateLanguages();
+      await _migrateLanguages();
       // What each finished language is finished for, before a choice can
       // move it.
       downloads?.wantsChanged(settings.spokenLanguages);
@@ -4268,6 +4297,17 @@ class AppState extends ChangeNotifier {
       for (final option in nativeOptions(language)) option.native.code,
     ];
     settings.setCourseNative(language, native, offered: offered);
+    showCourseIn(language, native, offered: offered);
+  }
+
+  /// Shows [language]'s course in [native], of [offered], or has it wait for
+  /// that language's files, which are then downloaded. Not the learner's own
+  /// choice for the course ([chooseNative]).
+  void showCourseIn(
+    String language,
+    String native, {
+    required List<String> offered,
+  }) {
     if (_mustWaitFor(language, native)) {
       settings.setCourseNext(language, native);
     } else {
@@ -4463,7 +4503,7 @@ class AppState extends ChangeNotifier {
     for (final MapEntry(:key, :value) in settings.scriptsRead.entries) {
       if (!value) continue;
       final parts = key.split(':');
-      final script = parts.length == 2 ? parts[1] : _ownScriptOf(key);
+      final script = parts.length == 2 ? parts[1] : ownScriptOf(key);
       if (script == null) continue;
       readers.putIfAbsent(script, () => <String>[]).add(parts.first);
     }
@@ -4474,7 +4514,7 @@ class AppState extends ChangeNotifier {
 
   /// The script [code] is written in first: its decks', or the deck
   /// index's for a language with none on the phone. Null if neither knows.
-  String? _ownScriptOf(String code) {
+  String? ownScriptOf(String code) {
     if (decks.any((e) => e.language.code == code) ||
         (_perLanguage && summaryOf(code) != null)) {
       return primaryScript(code);
