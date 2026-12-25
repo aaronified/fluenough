@@ -32,10 +32,77 @@ import '../placement/find_level_labels.dart';
 import '../placement/path_places.dart';
 import '../placement/skill_labels_line.dart';
 import 'explaining_sheets.dart';
+import 'language_names.dart';
 import 'language_skills_sheet.dart';
 import 'language_views.dart';
 import 'skill_checks.dart';
 import 'skill_sliders.dart';
+
+/// "Which script for X?": one of [language]'s scripts, or both of two, or
+/// null when the sheet is left. [name] is the language's name as the page
+/// calls it.
+Future<Set<String>?> askScript(
+  BuildContext context,
+  SpokenLanguage language,
+  String name,
+) {
+  final l10n = AppLocalizations.of(context)!;
+  final scripts = language.scripts;
+  return showModalBottomSheet<Set<String>>(
+    context: context,
+    isScrollControlled: true,
+    useSafeArea: true,
+    showDragHandle: true,
+    builder: (context) {
+      final theme = Theme.of(context);
+      Widget row(String key, String title, String? sub, Set<String> pick) =>
+          GroupedTile(
+            key: ValueKey<String>('script-$key'),
+            title: title,
+            subtitle: sub,
+            onTap: () => Navigator.of(context).pop(pick),
+          );
+      return SingleChildScrollView(
+        padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 16),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            Semantics(
+              header: true,
+              child: Text(
+                l10n.scriptAsk(name),
+                style: theme.textTheme.titleLarge,
+              ),
+            ),
+            const SizedBox(height: 12),
+            GroupedList(
+              children: <Widget>[
+                for (final script in scripts)
+                  if (language.ownNames[script] case final own?)
+                    row(script, own, l10n.scriptNameOr(script, name), <String>{
+                      script,
+                    })
+                  else
+                    row(script, l10n.scriptNameOr(script, name), null, <String>{
+                      script,
+                    }),
+                if (scripts.length == 2)
+                  row('both', l10n.scriptBoth, null, scripts.toSet()),
+              ],
+            ),
+            const SizedBox(height: 8),
+            Text(
+              l10n.scriptLater,
+              style: theme.textTheme.bodyMedium!.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+              ),
+            ),
+          ],
+        ),
+      );
+    },
+  );
+}
 
 /// Opens [view]'s page over [context]'s screen: [all] names the languages
 /// that explain and are explained.
@@ -336,7 +403,11 @@ class _LanguagePageState extends State<LanguagePage>
     return Scaffold(
       appBar: AppBar(
         title: Text(
-          languageTitle(l10n, language, standing, view.nameIn(l10n)),
+          // A course by its title; a language known by what the app calls it.
+          learning
+              ? courseTitle(l10n, state, all, code)
+              : shippedName(code) ??
+                    languageTitle(l10n, language, standing, view.nameIn(l10n)),
           maxLines: 2,
         ),
       ),
@@ -593,7 +664,7 @@ class _LanguagePageState extends State<LanguagePage>
     final again = state.unconfirmedMomentsOf(code).isNotEmpty;
     return GroupedTile(
       key: const ValueKey<String>('languages-level'),
-      leading: const Icon(Icons.flag_outlined),
+      leading: const Icon(Icons.show_chart),
       title: again
           ? l10n.languagesCheckAgain
           : found
@@ -710,7 +781,7 @@ class _LanguagePageState extends State<LanguagePage>
     if (language.scripts.length > 1 &&
         code != 'ja' &&
         state.settings.stoppedSkillsOf(code).isEmpty) {
-      scripts = await _askScript(l10n);
+      scripts = await askScript(context, language, view.nameIn(l10n));
       if (scripts == null || !mounted) return;
     }
     final download = needsLanguageDownload(state, view);
@@ -731,72 +802,6 @@ class _LanguagePageState extends State<LanguagePage>
             .where((k) => skillNeedsCheck(state, view, k)),
       );
     });
-  }
-
-  /// "Which script for X?": one of them, or both of two.
-  Future<Set<String>?> _askScript(AppLocalizations l10n) {
-    final name = view.nameIn(l10n);
-    final scripts = language.scripts;
-    return showModalBottomSheet<Set<String>>(
-      context: context,
-      isScrollControlled: true,
-      useSafeArea: true,
-      showDragHandle: true,
-      builder: (context) {
-        final theme = Theme.of(context);
-        Widget row(String key, String title, String? sub, Set<String> pick) =>
-            GroupedTile(
-              key: ValueKey<String>('script-$key'),
-              title: title,
-              subtitle: sub,
-              onTap: () => Navigator.of(context).pop(pick),
-            );
-        return SingleChildScrollView(
-          padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: <Widget>[
-              Semantics(
-                header: true,
-                child: Text(
-                  l10n.scriptAsk(name),
-                  style: theme.textTheme.titleLarge,
-                ),
-              ),
-              const SizedBox(height: 12),
-              GroupedList(
-                children: <Widget>[
-                  for (final script in scripts)
-                    if (language.ownNames[script] case final own?)
-                      row(
-                        script,
-                        own,
-                        l10n.scriptNameOr(script, name),
-                        <String>{script},
-                      )
-                    else
-                      row(
-                        script,
-                        l10n.scriptNameOr(script, name),
-                        null,
-                        <String>{script},
-                      ),
-                  if (scripts.length == 2)
-                    row('both', l10n.scriptBoth, null, scripts.toSet()),
-                ],
-              ),
-              const SizedBox(height: 8),
-              Text(
-                l10n.scriptLater,
-                style: theme.textTheme.bodyMedium!.copyWith(
-                  color: theme.colorScheme.onSurfaceVariant,
-                ),
-              ),
-            ],
-          ),
-        );
-      },
-    );
   }
 
   /// Stop learning: the levels stay, and Undo puts the lessons back.
@@ -876,12 +881,30 @@ class _SkillsSlidersSheetState extends State<SkillsSlidersSheet>
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[
-            Semantics(
-              header: true,
-              child: Text(
-                l10n.skillsSheetTitle(view.nameIn(l10n)),
-                style: Theme.of(context).textTheme.titleLarge,
-              ),
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: <Widget>[
+                Expanded(
+                  child: Padding(
+                    padding: const EdgeInsetsDirectional.only(top: 8),
+                    child: Semantics(
+                      header: true,
+                      child: Text(
+                        l10n.skillsSheetTitle(
+                          courseTitle(l10n, state, all, code),
+                        ),
+                        style: Theme.of(context).textTheme.titleLarge,
+                      ),
+                    ),
+                  ),
+                ),
+                IconButton(
+                  key: const ValueKey<String>('sheet-close'),
+                  tooltip: l10n.commonClose,
+                  onPressed: () => Navigator.of(context).pop(),
+                  icon: const Icon(Icons.close),
+                ),
+              ],
             ),
             const SizedBox(height: 12),
             sliders(l10n, state.standingOf(language), inCard: false),

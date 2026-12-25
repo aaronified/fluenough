@@ -17,7 +17,6 @@ import '../../ui/widgets/profile_avatar.dart';
 import '../../ui/widgets/visible_listenable_builder.dart';
 import '../culture/completed_works_card.dart';
 import '../culture/culture_cards.dart';
-import '../placement/native_choice.dart';
 import 'daily_card.dart';
 import 'fact_languages_sheet.dart';
 import 'due_card.dart';
@@ -165,9 +164,6 @@ class _TodayContent extends StatelessWidget {
         ],
         // Web only: how to install, and a browser may clear the data (#1012).
         InstallHintCard(state: state),
-        // Which language to learn a course from, once one the learner
-        // speaks starts teaching it (ADR-0036).
-        const NativeChoiceCards(),
         if (numbers.hasDecks) ...<Widget>[
           DailyCard(plans: numbers.daily),
           const SizedBox(height: 24),

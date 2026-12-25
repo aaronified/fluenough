@@ -7,6 +7,7 @@
 
 import 'dart:io';
 
+import 'package:fluenough/app.dart';
 import 'package:fluenough/app/app_info.dart';
 import 'package:fluenough/app/app_log.dart';
 import 'package:fluenough/app/app_state.dart';
@@ -567,18 +568,19 @@ void main() {
   });
 
   group('Appearance', () {
-    testWidgets('the app language picked here is stored and used, and can '
-        'follow the phone again (#46)', (tester) async {
+    testWidgets('the App language row opens Languages, where the app language '
+        'is stored and used, and can follow the phone again (#46)', (
+      tester,
+    ) async {
       usePhone(tester);
-      final state = await pumpApp(
-        tester,
-        state: AppState.test(
-          settings: SettingsNotifier(
-            spokenLanguages: const <String>['en'],
-            learningChosen: true,
-          ),
+      final state = AppState.test(
+        settings: SettingsNotifier(
+          spokenLanguages: const <String>['en'],
+          learningChosen: true,
         ),
       );
+      await tester.pumpWidget(withLanguageList(FluenoughApp(state: state)));
+      await tester.pumpAndSettle();
       final l10n = l10nOf(tester);
       Future<void> tapText(String text) async {
         await tester.ensureVisible(find.text(text));
@@ -589,9 +591,9 @@ void main() {
 
       await tapText(l10n.navSettings);
       await tapText(l10n.settingsRowLook);
-      final picker = find.byType(DropdownButton<Locale?>);
+      final row = find.byKey(const ValueKey<String>('appearance-app-language'));
       await tester.scrollUntilVisible(
-        picker,
+        row,
         200,
         scrollable: find
             .descendant(
@@ -600,14 +602,21 @@ void main() {
             )
             .first,
       );
-      Future<void> choose(String label) async {
+      expect(
+        find.descendant(of: row, matching: find.text('English')),
+        findsOneWidget,
+      );
+      await tester.tap(row);
+      await tester.pump();
+      await tester.pump(const Duration(seconds: 1));
+      await settleAssets(tester);
+      expect(find.byType(LanguagesPage), findsOneWidget);
+
+      Future<void> choose(String key) async {
         await clearSnackBars(tester);
-        await tester.ensureVisible(picker);
+        await tester.tap(find.byKey(const ValueKey<String>('languages-app')));
         await tester.pumpAndSettle();
-        await tester.tap(picker);
-        await tester.pumpAndSettle();
-        // The menu's entry, over the button's own.
-        await tester.tap(find.text(label).last);
+        await tester.tap(find.byKey(ValueKey<String>(key)));
         await tester.pumpAndSettle();
       }
 
@@ -615,37 +624,25 @@ void main() {
           tester.widget<MaterialApp>(find.byType(MaterialApp)).locale;
 
       expect(state.settings.appLocale, isNull);
-      expect(find.text(l10n.appLanguageSystem), findsOneWidget);
 
-      await choose(l10n.settingsAppLanguageOption('English', 'eng'));
+      await choose('app-language-en');
       expect(state.settings.appLocale, const Locale('en'));
       expect(used(), const Locale('en'));
-      expect(
-        find.text(l10n.settingsAppLanguageChanged('English')),
-        findsOneWidget,
-      );
+      expect(find.text(l10n.toastAppAndLessons('English')), findsOneWidget);
 
       // The message is in the language just chosen, not the one left.
       final hindi = lookupAppLocalizations(const Locale('hi'));
-      await choose(
-        l10n.settingsAppLanguageOption(
-          hindi.localeOwnName,
-          hindi.localeOwnIso639_3,
-        ),
-      );
+      await choose('app-language-hi');
       expect(used(), const Locale('hi'));
       expect(
-        find.text(hindi.settingsAppLanguageChanged(hindi.localeOwnName)),
+        find.text(hindi.toastAppAndLessons(hindi.localeOwnName)),
         findsOneWidget,
       );
 
-      await choose(hindi.appLanguageSystem);
+      await choose('app-language-phone');
       expect(state.settings.appLocale, isNull);
       expect(used(), isNull);
-      expect(
-        find.text(l10n.settingsAppLanguageChanged(l10n.appLanguageSystem)),
-        findsOneWidget,
-      );
+      expect(find.text(l10n.toastAppAndLessons('English')), findsOneWidget);
     });
 
     testWidgets('a colour and high contrast picked here theme the whole app', (

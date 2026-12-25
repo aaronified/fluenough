@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/features.dart';
+import '../../app/language_directory_loader.dart';
+import '../../app/language_skills.dart';
 import '../../core/data/spoken_languages.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
@@ -13,6 +15,7 @@ import '../../ui/widgets/header_card.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/snack.dart';
 import '../downloads/download_text.dart';
+import '../languages/language_names.dart';
 import 'course_explained.dart';
 import 'path_model.dart';
 import '../private/private_notes.dart';
@@ -60,6 +63,19 @@ class CourseCard extends StatefulWidget {
 
 class _CourseCardState extends State<CourseCard> {
   bool _checking = false;
+
+  Future<List<SpokenLanguage>>? _catalog;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _catalog ??= widget.spokenList != null
+        ? Future<List<SpokenLanguage>>.value(widget.spokenList)
+        : loadLanguageDirectory(
+            DefaultAssetBundle.of(context),
+            AppScope.maybeRead(context),
+          );
+  }
 
   /// Asks GitHub for changes, then downloads what waits for this course's
   /// language, saying in a toast what came of it.
@@ -148,41 +164,58 @@ class _CourseCardState extends State<CourseCard> {
         ],
       ),
     );
-    return HeaderCard(
-      badge: DeckGlyph(
-        glyph: widget.glyph,
-        language: view.language,
-        size: CardBadge.size,
-        filled: true,
-      ),
-      title: Text(
-        l10n.decksCourseHeading(
-          l10n.languageNameOf(view.language.code, view.language.name),
-          l10n.languageNameOf(view.native.code, view.native.name),
-        ),
-      ),
-      subtitle: Text(l10n.pathCourseProgress(view.doneCount, view.unitCount)),
-      trailing: IncomingFeature(
-        feature: Feature.deckUpdates,
-        label: l10n.deckDownloadsCheck,
-        badge: IncomingBadgePlacement.none,
-        child: IconButton(
-          icon: const Icon(Icons.sync),
-          color: Theme.of(context).colorScheme.onSecondaryContainer,
-          tooltip: l10n.hintUpdate,
-          onPressed: _checking ? null : _update,
-        ),
-      ),
-      child: downloads == null
-          ? body(_checking)
-          : ListenableBuilder(
-              listenable: downloads,
-              builder: (context, _) => body(
-                _checking ||
-                    downloads.updating ||
-                    downloads.isDownloading(language),
-              ),
+    final state = AppScope.read(context);
+    return FutureBuilder<List<SpokenLanguage>>(
+      future: _catalog,
+      builder: (context, catalog) {
+        // The course by its own name, and under it its name where its lessons
+        // are explained and in the app: never "from".
+        final spoken = catalog.data
+            ?.where((l) => l.code == language)
+            .firstOrNull;
+        final own = spoken == null
+            ? l10n.languageNameOf(language, view.language.name)
+            : ownTitle(l10n, spoken, state.standingOf(spoken).practised);
+        final others = spoken == null
+            ? const <String>[]
+            : otherNames(l10n, spoken, own, view.native.code);
+        return HeaderCard(
+          badge: DeckGlyph(
+            glyph: widget.glyph,
+            language: view.language,
+            size: CardBadge.size,
+            filled: true,
+          ),
+          title: Text(own),
+          subtitle: Text(
+            <String>[
+              if (others.isNotEmpty) others.join(' · '),
+              l10n.pathCourseProgress(view.doneCount, view.unitCount),
+            ].join('\n'),
+          ),
+          trailing: IncomingFeature(
+            feature: Feature.deckUpdates,
+            label: l10n.deckDownloadsCheck,
+            badge: IncomingBadgePlacement.none,
+            child: IconButton(
+              icon: const Icon(Icons.sync),
+              color: Theme.of(context).colorScheme.onSecondaryContainer,
+              tooltip: l10n.hintUpdate,
+              onPressed: _checking ? null : _update,
             ),
+          ),
+          child: downloads == null
+              ? body(_checking)
+              : ListenableBuilder(
+                  listenable: downloads,
+                  builder: (context, _) => body(
+                    _checking ||
+                        downloads.updating ||
+                        downloads.isDownloading(language),
+                  ),
+                ),
+        );
+      },
     );
   }
 }

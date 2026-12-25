@@ -840,6 +840,7 @@ class SettingsNotifier extends ChangeNotifier {
     natives: _courseNatives,
     uses: _courseUses,
     explaining: _explainingLanguage,
+    appAsked: _explainingAppAsked,
   );
 
   /// Puts back [choices], as Undo does.
@@ -856,6 +857,7 @@ class SettingsNotifier extends ChangeNotifier {
     _courseNatives = choices._natives;
     _courseUses = choices._uses;
     _explainingLanguage = choices._explaining;
+    _explainingAppAsked = choices._appAsked;
     notifyListeners();
   }
 
@@ -883,6 +885,17 @@ class SettingsNotifier extends ChangeNotifier {
   }
 
   static final RegExp _languageCode = RegExp(r'^[a-z]{2,3}$');
+
+  String _explainingAppAsked = '';
+
+  /// The app language whose "Move lessons too?" card was answered
+  /// (`explaining_app_asked`), by code; empty until a course is recorded, when
+  /// the app's language then is taken.
+  String get explainingAppAsked => _explainingAppAsked;
+  set explainingAppAsked(String code) {
+    if (code.isNotEmpty && !_languageCode.hasMatch(code)) return;
+    _set(_explainingAppAsked, code, (v) => _explainingAppAsked = v);
+  }
 
   Map<String, _CourseUse> _courseUses = const <String, _CourseUse>{};
 
@@ -912,6 +925,18 @@ class SettingsNotifier extends ChangeNotifier {
       return;
     }
     _keepUse(language, (use: use, next: null, offered: all));
+  }
+
+  /// Records that [offered] were among the languages the course in [language]
+  /// was made in when the learner was last asked, and changes nothing else:
+  /// what it is shown in and what it waits for stay. Nothing before
+  /// [courseUse] is set.
+  void setCourseOffered(String language, Iterable<String> offered) {
+    final now = _courseUses[language];
+    if (now == null) return;
+    final all = Set<String>.unmodifiable(<String>{...now.offered, ...offered});
+    if (setEquals(all, now.offered)) return;
+    _keepUse(language, (use: now.use, next: now.next, offered: all));
   }
 
   /// The language the course in [language] is to be shown in once it is on
@@ -2002,6 +2027,7 @@ class SettingsNotifier extends ChangeNotifier {
         },
     }),
     'language_model': _languageModel,
+    'explaining_app_asked': _explainingAppAsked,
   };
 
   /// Applies [stored], as [toStored] wrote it, through the setters, so that
@@ -2588,6 +2614,9 @@ class SettingsNotifier extends ChangeNotifier {
       _restoreUses(v);
     }
     if (pick('language_model', (t) => t) case final v?) languageModel = v;
+    if (pick('explaining_app_asked', (t) => t) case final v?) {
+      explainingAppAsked = v;
+    }
     if (pick('placed_decks', (t) => t) case final v?) {
       placedDecks = <String>{
         for (final id in v.split(','))
@@ -2768,6 +2797,7 @@ class LanguageChoices {
     required this._natives,
     required this._uses,
     required this._explaining,
+    required this._appAsked,
   });
 
   final Map<String, Map<String, String>> _skills;
@@ -2782,4 +2812,5 @@ class LanguageChoices {
   final Map<String, ({String native, Set<String> offered})> _natives;
   final Map<String, _CourseUse> _uses;
   final String _explaining;
+  final String _appAsked;
 }

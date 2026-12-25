@@ -1,43 +1,53 @@
 import 'package:flutter/material.dart';
 
 import '../../app/app_scope.dart';
-import '../../core/decks/language_catalog.dart' show B1Progress;
+import '../../app/app_state.dart';
+import '../../app/course_explaining.dart';
+import '../../app/language_skills.dart';
+import '../../core/data/spoken_languages.dart';
+import '../../core/decks/language_catalog.dart' show B1Progress, CatalogNative;
+import '../../core/languages/explaining.dart';
+import '../../core/languages/language_finder.dart';
+import '../../core/languages/language_levels.dart';
+import '../../core/languages/language_skills.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
-import '../downloads/app_update_needed.dart';
-import '../placement/course_line.dart';
-import '../private/private_widgets.dart';
-import 'language_views.dart';
-import 'languages_page.dart' show LanguageSection;
-import 'verification_mark.dart';
+import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/whole_words.dart';
+import '../downloads/app_update_needed.dart';
+import '../downloads/download_text.dart';
+import '../private/private_widgets.dart';
+import 'explaining_sheets.dart';
+import 'finder_filters_sheet.dart';
+import 'language_views.dart';
+import 'verification_mark.dart';
 
-/// How many big tiles the first screen shows.
-const int languageTileCount = 8;
+/// How many languages the list shows before "Show all of them", and how many
+/// of a search's matches.
+const int finderListRows = 12;
+const int finderSearchRows = 20;
 
-/// The list a learner picks a language from (#907), shared by the Add a
-/// language page and the first launch (the approved mockup
-/// `docs/mockups/language-picker.html`, owner, 2026-11-16).
+/// The finder a learner picks a language from, shared by the Add a language
+/// page and the first launch (wiki/Plan-Language-Selection.md, slice 5, the
+/// approved mockup `docs/mockups/language-selection.html`).
 ///
-/// It opens on "What do you want to learn?": a search and eight big tiles,
-/// the first eight `popular` languages in the order of
-/// `assets/languages.yaml`, each with its name in its own script, its English
-/// name and one line derived from the course ("A1 to B1 ready", "A1 and A2
-/// ready", "A1 ready", "Beginner course", "First words only"), then "See all
-/// languages". The full list has one key at the top (how much of the course
-/// is made, and what the verification flags mean), then "Languages", A to Z,
-/// only those that have a course, each with a slim four-part bar and a
-/// verification flag; "Scripts and sounds" (the notations, with neither bar
-/// nor flag); and "Coming soon", folded, with the languages that have no
-/// course, which cannot be picked. A search, typed on either screen, shows
-/// the full list with the matches, Popular ones first, and opens Coming soon
-/// where it holds one. A language already on the learner's list shows an
-/// "Added" badge, and a course this app is too old to read says which app
-/// version it needs.
+/// A search, then a "Filters" chip with one chip for each filter that is on,
+/// which takes it off; then how many languages there are and in what order,
+/// and the languages in one group of rows. A search ignores the filters.
+/// "Explained in: A language I read" is on as the page opens where the
+/// learner reads one, and what it hides is counted, with "Show them".
+///
+/// A row has the language's name in its own script, then its name in the
+/// language lessons are explained in and in the app's; how far its course is
+/// written, its size and what explains it; and its verification flag. A
+/// language with no course is listed with "Coming soon" and cannot be picked,
+/// and a course this app is too old to read says which app version it needs.
+/// English is not listed: every learner knows it (#926).
 ///
 /// A [ListView], so it fills the space it is given; the page around it owns
-/// the title and what a pick does ([onPick]).
+/// the title and what a pick does ([onPick]). The filters are its state, so
+/// leaving the page resets them.
 class LanguagePickList extends StatefulWidget {
   const LanguagePickList({
     super.key,
@@ -45,25 +55,37 @@ class LanguagePickList extends StatefulWidget {
     required this.onPick,
     required this.isAdded,
     this.initialQuery,
-    this.header,
+    this.opensAdded = false,
+    this.below,
+    this.keep,
   });
 
   /// Every language, with its course where there is one, in the order of
-  /// `assets/languages.yaml` (the tiles read their order from it).
+  /// `assets/languages.yaml`.
   final List<LanguageView> views;
 
-  /// Called with the language a tap picked; not called for a course this app
-  /// is too old to read, whose row opens the app's download instead.
+  /// Called with the language a tap picked; not called for one with no course,
+  /// nor for a course this app is too old to read, whose row opens the app's
+  /// download instead.
   final void Function(LanguageView view) onPick;
 
-  /// Whether the learner's list holds [view] already.
+  /// Whether [view] is picked already: learned on the Add page, chosen in the
+  /// first launch.
   final bool Function(LanguageView view) isAdded;
 
   /// What the search holds on opening, such as a course's name (#918).
   final String? initialQuery;
 
-  /// Scrolls with the list, above the search.
-  final Widget? header;
+  /// Whether an added language says "Learning" and opens its page, as on the
+  /// Add page, rather than showing a tick, as in the first launch.
+  final bool opensAdded;
+
+  /// What is shown under [view]'s row, such as a question about it, or null.
+  final Widget? Function(LanguageView view)? below;
+
+  /// The code of a language whose row stays in the list, such as one with a
+  /// question open.
+  final String? keep;
 
   @override
   State<LanguagePickList> createState() => _LanguagePickListState();
@@ -74,17 +96,27 @@ class _LanguagePickListState extends State<LanguagePickList> {
     text: widget.initialQuery,
   );
 
-  /// "See all languages" was tapped.
-  bool _showAll = false;
+  /// The filters the learner set; null while they are what the list opens
+  /// with ([initialFilters]), which follows what the learner reads.
+  FinderFilters? _chosen;
 
-  /// What a tap on the Coming soon header chose; null follows the search
-  /// (open where it holds a match), else folded.
-  bool? _soonOverride;
+  /// "Show all of them" was tapped.
+  bool _more = false;
+
+  /// The search as last built, so that only a change to it folds the list.
+  late String _query = _search.text.trim();
 
   @override
   void initState() {
     super.initState();
-    _search.addListener(() => setState(() => _soonOverride = null));
+    _search.addListener(() {
+      final query = _search.text.trim();
+      if (query == _query) return;
+      setState(() {
+        _query = query;
+        _more = false;
+      });
+    });
   }
 
   @override
@@ -93,17 +125,183 @@ class _LanguagePickListState extends State<LanguagePickList> {
     super.dispose();
   }
 
-  /// A to Z by the name shown, in the interface language.
-  static int _byName(AppLocalizations l10n, LanguageView a, LanguageView b) {
-    final first = a.nameIn(l10n).toLowerCase();
-    final second = b.nameIn(l10n).toLowerCase();
-    final byName = first.compareTo(second);
-    return byName != 0 ? byName : a.code.compareTo(b.code);
+  List<SpokenLanguage> get _all => <SpokenLanguage>[
+    for (final v in widget.views) v.language,
+  ];
+
+  /// The languages [view]'s course is made in.
+  Set<String> _offered(AppState? state, LanguageView view) => <String>{
+    for (final native in view.course?.natives ?? const <CatalogNative>[])
+      native.code,
+    for (final option in state?.madeIn(view.code) ?? const <NativeOption>[])
+      option.native.code,
+  };
+
+  /// What explains [view]'s course, or would once taken up.
+  String? _explains(AppState? state, LanguageView view) =>
+      state == null || view.course == null
+      ? null
+      : state.settings.courseUse(view.code) ??
+            state.explainByRule(view.code, _offered(state, view));
+
+  /// How much of [view]'s course is written, as the learner would take it.
+  B1Progress? _progress(AppState? state, LanguageView view) =>
+      view.course?.progressFor(
+        state?.settings.spokenLanguages ?? const <String>[],
+        native: _explains(state, view),
+      );
+
+  /// What [view]'s download takes, its course and the fonts still to come.
+  int _bytes(AppState? state, LanguageView view) {
+    final size = view.course?.size ?? 0;
+    return size == 0
+        ? 0
+        : size + (state?.deckDownloads?.fontBytesToFetch(view.code) ?? 0);
+  }
+
+  List<FinderEntry> _entries(AppLocalizations l10n, AppState? state) =>
+      <FinderEntry>[
+        for (final view in widget.views)
+          if (view.code != englishCode)
+            FinderEntry(
+              language: view.language,
+              shownName: view.nameIn(l10n),
+              names: languageNamesEverywhere(view.code, view.name),
+              explainedIn: view.course == null
+                  ? null
+                  : (_offered(state, view)..remove(view.code)),
+              ready: view.language.isNotation || view.language.isSign
+                  ? 0
+                  : _progress(state, view)?.builtLevel ?? 0,
+              onPhone:
+                  state != null &&
+                  ((state.deckDownloads?.hasDecks(view.code) ?? false) ||
+                      state.nativesOnPhone(view.code).isNotEmpty),
+            ),
+      ];
+
+  /// What the learner reads and knows, for the filters.
+  FinderReader _reader(AppState? state) {
+    if (state == null) return FinderReader(reads: (_) => false);
+    final app = state.appLanguageCode;
+    final settings = state.settings;
+    final scripts = <String>{latinScript};
+    final families = <String>{};
+    for (final view in widget.views) {
+      final language = view.language;
+      final code = language.code;
+      if (code == app) {
+        if (language.script case final script?) scripts.add(script);
+      }
+      scripts.addAll(language.scriptsReadIn(settings.scriptsRead) ?? const []);
+      for (final MapEntry(:key, :value)
+          in (settings.languageLevelsOf(code) ?? const <String, int>{})
+              .entries) {
+        final skill = SkillKey.parse(key);
+        if (skill?.kind == SkillKind.read && value >= SkillLevel.getBy) {
+          scripts.add(skill!.script!);
+        }
+      }
+      final known =
+          code == app ||
+          (settings.spokenLanguages.contains(code) &&
+              !state.learningCodes.contains(code));
+      final family = language.family;
+      // Invented languages and isolates are kin to none.
+      if (known &&
+          family != null &&
+          family != 'constructed' &&
+          family != 'isolate') {
+        families.add(family);
+      }
+    }
+    return FinderReader(
+      reads: (code) =>
+          code == app ||
+          (state.readLevelOf(code) ?? ReadLevel.notYet) >= ReadLevel.getBy,
+      readScripts: scripts,
+      knownFamilies: families,
+      usual: state.usualExplaining,
+    );
+  }
+
+  /// The choices of "Explained in": a language I read, then each language a
+  /// course is explained in, the app's and English first, then any.
+  List<(String, String)> _explainedChoices(
+    AppLocalizations l10n,
+    AppState? state,
+    List<FinderEntry> entries,
+  ) {
+    String name(String code) =>
+        state == null ? code : explainerName(state, _all, code);
+    final app = state?.appLanguageCode;
+    int rank(String code) => code == app
+        ? 0
+        : code == englishCode
+        ? 1
+        : 2;
+    final codes = <String>{for (final e in entries) ...?e.explainedIn}.toList()
+      ..sort((a, b) {
+        final by = rank(a).compareTo(rank(b));
+        return by != 0 ? by : name(a).compareTo(name(b));
+      });
+    return <(String, String)>[
+      (explainedInMine, l10n.filterMine),
+      for (final code in codes) (code, name(code)),
+      (explainedInAny, l10n.filterAny),
+    ];
+  }
+
+  /// What the chip of [filter], which is on, says of its value.
+  String _chipText(
+    AppLocalizations l10n,
+    AppState? state,
+    FinderFilters filters,
+    FinderFilter filter,
+  ) {
+    final value = switch (filter) {
+      FinderFilter.explained =>
+        filters.explained == explainedInMine
+            ? l10n.filterMine
+            : state == null
+            ? filters.explained
+            : explainerName(state, _all, filters.explained),
+      FinderFilter.ready => finderReadyName(l10n, filters.ready),
+      FinderFilter.script => finderScriptName(l10n, filters.script),
+      FinderFilter.region => finderRegionName(l10n, filters.region),
+      FinderFilter.kind => finderKindName(l10n, filters.kind),
+      FinderFilter.onPhone => null,
+    };
+    final name = finderFilterName(l10n, filter);
+    return value == null ? name : '$name: $value';
+  }
+
+  void _set(FinderFilters? filters) => setState(() {
+    _chosen = filters;
+    _more = false;
+  });
+
+  Future<void> _openFilters(FinderFilters filters) {
+    final l10n = AppLocalizations.of(context)!;
+    final state = AppScope.maybeRead(context);
+    final entries = _entries(l10n, state);
+    final reader = _reader(state);
+    return showFinderFilters(
+      context,
+      filters: filters,
+      explained: _explainedChoices(l10n, state, entries),
+      count: (f) => finderResults(entries, f, reader).length,
+      onChanged: _set,
+      onClear: () {
+        _set(null);
+        return initialFilters(entries, reader);
+      },
+    );
   }
 
   /// What a tap on [view] does: picks it, or opens the app's download for a
   /// course this app is too old to read.
-  void _pick(BuildContext context, LanguageView view) {
+  void _pick(LanguageView view) {
     final haptics = AppScope.maybeRead(context)?.haptics;
     if (view.needsApp == null) {
       widget.onPick(view);
@@ -113,421 +311,218 @@ class _LanguagePickListState extends State<LanguagePickList> {
     haptics?.tap();
   }
 
-  /// How much of [view]'s course is written, as the learner would take it.
-  B1Progress? _progress(BuildContext context, LanguageView view) {
-    final state = AppScope.read(context);
-    return view.course?.progressFor(
-      state.settings.spokenLanguages,
-      native: state.courseNative(view.code),
-    );
-  }
-
-  /// The one line of a tile, from the levels the course has written to
-  /// their end.
-  String _status(BuildContext context, LanguageView view) {
-    final l10n = AppLocalizations.of(context)!;
-    final progress = _progress(context, view);
-    if (progress == null) return l10n.languagesNoDecksLabel;
-    if (progress.builtLevel >= 3) return l10n.languagesTileStatusA1B1;
-    if (progress.builtLevel == 2) return l10n.languagesTileStatusA1A2;
-    if (progress.builtLevel == 1) return l10n.languagesTileStatusA1;
-    final started = progress.levels.isNotEmpty && progress.levels.first > 0;
-    return started
-        ? l10n.languagesTileStatusBeginner
-        : l10n.languagesFirstWordsLabel;
-  }
-
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final query = _search.text.trim();
-    final searching = query.isNotEmpty;
-    var matching = <LanguageView>[
-      for (final v in widget.views)
-        if (!searching ||
-            v.language.matches(
-              query,
-              names: languageNamesEverywhere(v.code, v.name),
-            ))
-          v,
-    ]..sort((a, b) => _byName(l10n, a, b));
-    // A search lists the popular languages first, as it always has.
-    if (searching) {
-      matching = <LanguageView>[
-        for (final v in matching)
-          if (v.language.popular) v,
-        for (final v in matching)
-          if (!v.language.popular) v,
+    final state = AppScope.maybeRead(context);
+    final searching = _query.isNotEmpty;
+    final entries = _entries(l10n, state);
+    final reader = _reader(state);
+    final filters = _chosen ?? initialFilters(entries, reader);
+    var results = searching
+        ? finderSearch(entries, _query)
+        : finderResults(entries, filters, reader);
+    final count = results.length;
+    final limit = searching ? finderSearchRows : finderListRows;
+    if (widget.keep case final keep?
+        when !results.take(_more ? count : limit).any((e) => e.code == keep)) {
+      results = <FinderEntry>[
+        ...entries.where((e) => e.code == keep),
+        ...results.where((e) => e.code != keep),
       ];
     }
-    final withCourse = <LanguageView>[
-      for (final v in matching)
-        if (v.course != null && !v.language.isNotation) v,
-    ];
-    final notations = <LanguageView>[
-      for (final v in matching)
-        if (v.language.isNotation) v,
-    ];
-    final soon = <LanguageView>[
-      for (final v in matching)
-        if (v.course == null && !v.language.isNotation) v,
-    ];
-    // A search that finds a language in Coming soon opens the group; a tap
-    // on its header still closes or opens it.
-    final soonOpen = _soonOverride ?? (searching && soon.isNotEmpty);
+    final shown = _more ? results : results.take(limit).toList();
+    final hidden = searching ? 0 : finderHiddenCount(entries, filters, reader);
+    final views = <String, LanguageView>{
+      for (final v in widget.views) v.code: v,
+    };
+    final muted = theme.textTheme.bodySmall!.copyWith(
+      color: scheme.onSurfaceVariant,
+    );
     // Every side of the list is padded by its children.
     Widget pad(Widget child) => Padding(
       padding: const EdgeInsetsDirectional.symmetric(horizontal: 16),
       child: child,
     );
-    Widget heading(String text, {double top = 0}) => pad(
-      Padding(
-        padding: EdgeInsetsDirectional.only(top: top),
-        child: Semantics(header: true, child: LanguageSection(text: text)),
+    return ListView(
+      padding: EdgeInsetsDirectional.only(
+        top: 8,
+        bottom: 24 + MediaQuery.paddingOf(context).bottom,
       ),
-    );
-    final searchField = pad(
-      TextField(
-        key: const ValueKey<String>('languages-add-search'),
-        controller: _search,
-        autocorrect: false,
-        decoration: InputDecoration(
-          hintText: l10n.languagesAddSearch,
-          // A long hint keeps its last word, the verb in Tamil (#2461).
-          hintMaxLines: 2,
-          prefixIcon: const Icon(Icons.search),
-          filled: true,
-          fillColor: scheme.surfaceContainerHigh,
-          border: OutlineInputBorder(
-            borderRadius: BorderRadius.circular(AppRadii.field),
-            borderSide: BorderSide.none,
-          ),
-        ),
-      ),
-    );
-    // The tiles: the first eight popular languages, in the file's order.
-    final tiles = <LanguageView>[
-      for (final v in widget.views)
-        if (v.language.popular && !v.language.isNotation && v.course != null) v,
-    ].take(languageTileCount).toList();
-    final showTiles = !_showAll && !searching && tiles.isNotEmpty;
-    final children = <Widget>[
-      if (widget.header case final header?) pad(header),
-      if (showTiles) ...<Widget>[
-        pad(
-          Padding(
-            padding: const EdgeInsetsDirectional.only(top: 4, bottom: 12),
-            child: Semantics(
-              header: true,
-              child: WholeWords(
-                child: Text(
-                  l10n.languagesAddQuestion,
-                  style: theme.textTheme.headlineSmall,
-                ),
-              ),
-            ),
-          ),
-        ),
-        searchField,
-        pad(
-          Padding(
-            padding: const EdgeInsetsDirectional.only(top: 16, bottom: 8),
-            child: _tileGrid(context, tiles),
-          ),
-        ),
-        Center(
-          child: TextButton.icon(
-            key: const ValueKey<String>('languages-see-all'),
-            onPressed: () => setState(() => _showAll = true),
-            iconAlignment: IconAlignment.end,
-            icon: const Icon(Icons.chevron_right),
-            label: Text(l10n.languagesSeeAll),
-          ),
-        ),
-      ] else ...<Widget>[
-        // A slot where the question was, so the search field keeps its place
-        // in the list and its focus while the learner types.
-        const SizedBox.shrink(),
-        searchField,
-        if (withCourse.isNotEmpty) pad(const VerificationKey()),
-        if (matching.isEmpty)
+      children: <Widget>[
+        pad(_searchBar(l10n)),
+        // Kept in place while searching, so that the search keeps its focus.
+        pad(searching ? const SizedBox.shrink() : _chips(l10n, state, filters)),
+        if (count > 0)
           pad(
             Padding(
-              padding: const EdgeInsetsDirectional.symmetric(vertical: 24),
+              padding: const EdgeInsetsDirectional.fromSTEB(4, 8, 4, 8),
               child: Semantics(
                 liveRegion: true,
                 child: Text(
-                  l10n.languagesAddNoMatch(query),
-                  textAlign: TextAlign.center,
+                  <String>[
+                    l10n.finderCount(count),
+                    if (!searching) finderOrderName(l10n, filters.order),
+                  ].join(' · '),
+                  style: muted,
                 ),
               ),
             ),
           ),
-        if (withCourse.isNotEmpty) ...<Widget>[
-          heading(l10n.languagesAllLanguages, top: 4),
-          for (final v in withCourse) pad(_row(context, v)),
-        ],
-        if (notations.isNotEmpty) ...<Widget>[
-          heading(l10n.languagesScriptsAndSounds, top: 8),
+        if (hidden > 0) pad(_hiddenNote(l10n, hidden, filters)),
+        if (count == 0 && searching)
+          pad(_empty(l10n.finderNoName(_query), l10n.finderTryOther))
+        else if (count == 0)
           pad(
-            Padding(
-              padding: const EdgeInsetsDirectional.only(bottom: 2),
-              child: Text(
-                l10n.languagesScriptsAndSoundsNote,
-                style: theme.textTheme.bodySmall!.copyWith(
-                  color: scheme.onSurfaceVariant,
-                ),
+            _empty(
+              l10n.finderNone,
+              l10n.finderWithout(
+                finderResults(
+                  entries,
+                  initialFilters(entries, reader),
+                  reader,
+                ).length,
+              ),
+              action: FilledButton.tonal(
+                key: const ValueKey<String>('finder-clear'),
+                onPressed: () => _set(null),
+                child: Text(l10n.finderClear, textAlign: TextAlign.center),
               ),
             ),
           ),
-          for (final v in notations) pad(_row(context, v)),
-        ],
-        if (soon.isNotEmpty) ...<Widget>[
-          pad(_soonHeader(context, soonOpen)),
-          if (soonOpen)
-            for (final v in soon) pad(_soonRow(context, v)),
-        ],
-      ],
-    ];
-    return PopScope(
-      // Back from the full list goes back to the tiles, not out of the page.
-      canPop: !_showAll,
-      onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) {
-          _search.clear();
-          setState(() => _showAll = false);
-        }
-      },
-      child: ListView(
-        padding: const EdgeInsetsDirectional.only(top: 8, bottom: 24),
-        children: children,
-      ),
-    );
-  }
-
-  /// The tiles, two even columns, the two of a row of equal height.
-  Widget _tileGrid(BuildContext context, List<LanguageView> tiles) {
-    final rows = <Widget>[];
-    for (var i = 0; i < tiles.length; i += 2) {
-      final second = i + 1 < tiles.length ? tiles[i + 1] : null;
-      rows.add(
-        Padding(
-          padding: EdgeInsetsDirectional.only(top: i == 0 ? 0 : 8),
-          child: IntrinsicHeight(
-            child: Row(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
+        if (shown.isNotEmpty)
+          pad(
+            GroupedList(
               children: <Widget>[
-                Expanded(child: _tile(context, tiles[i])),
-                const SizedBox(width: 8),
-                Expanded(
-                  child: second == null
-                      ? const SizedBox.shrink()
-                      : _tile(context, second),
-                ),
+                for (final entry in shown)
+                  _row(context, state, views[entry.code]!),
+                if (results.length > shown.length)
+                  GroupedTile(
+                    key: const ValueKey<String>('finder-more'),
+                    title: l10n.finderShow(results.length),
+                    titleColor: scheme.primary,
+                    onTap: () => setState(() => _more = true),
+                  ),
               ],
             ),
           ),
-        ),
-      );
-    }
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: rows,
+      ],
     );
   }
 
-  /// A big tile: the name in its own script, the English name and one line;
-  /// a language already added is filled and says so.
-  Widget _tile(BuildContext context, LanguageView view) {
-    final l10n = AppLocalizations.of(context)!;
+  Widget _searchBar(AppLocalizations l10n) {
+    final theme = Theme.of(context);
+    // One screen-reader node, the bar's full height, named by its hint even
+    // once the hint gives way to a search.
+    return MergeSemantics(
+      child: Semantics(
+        label: _query.isEmpty ? null : l10n.languagesAddSearch,
+        child: Theme(
+          // A long hint keeps its last word, the verb in Tamil (#2461).
+          data: theme.copyWith(
+            inputDecorationTheme: theme.inputDecorationTheme.copyWith(
+              hintMaxLines: 2,
+            ),
+          ),
+          child: SearchBar(
+            key: const ValueKey<String>('languages-add-search'),
+            controller: _search,
+            hintText: l10n.languagesAddSearch,
+            elevation: const WidgetStatePropertyAll<double>(0),
+            constraints: const BoxConstraints(minHeight: 52),
+            padding: const WidgetStatePropertyAll<EdgeInsetsGeometry>(
+              EdgeInsetsDirectional.symmetric(horizontal: 16),
+            ),
+            leading: const Icon(Icons.search),
+          ),
+        ),
+      ),
+    );
+  }
+
+  /// "Filters", then each filter that is on, which a tap takes off.
+  Widget _chips(AppLocalizations l10n, AppState? state, FinderFilters filters) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final added = widget.isAdded(view);
-    final needs = view.needsApp;
-    final haptics = AppScope.maybeRead(context)?.haptics;
-    final name = view.nameIn(l10n);
-    final own = view.language.ownName.split(' · ').first;
-    final native = own.isEmpty ? name : own;
-    final status = needs != null
-        ? l10n.appUpdateNeeded(needs)
-        : _status(context, view);
-    final onColor = added ? scheme.onPrimaryContainer : scheme.onSurface;
-    final muted = added ? scheme.onPrimaryContainer : scheme.onSurfaceVariant;
-    return Semantics(
-      button: true,
-      label: <String>[
-        name,
-        if (native != name) native,
-        status,
-        if (added) l10n.languagesAdded,
-      ].join(l10n.commonListSeparator),
-      onTap: () => _pick(context, view),
-      excludeSemantics: true,
-      child: Material(
-        color: added ? scheme.primaryContainer : scheme.surfaceContainerLow,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppRadii.field),
-          side: added
-              ? BorderSide.none
-              : BorderSide(color: scheme.outlineVariant),
-        ),
-        clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          key: ValueKey<String>('tile-${view.code}'),
-          enableFeedback: haptics?.takesOverFeedback != true,
-          onTap: () => _pick(context, view),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 78),
-            child: Padding(
-              padding: const EdgeInsetsDirectional.all(12),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
+    final label = theme.textTheme.labelLarge!;
+    return Padding(
+      padding: const EdgeInsetsDirectional.only(top: 8),
+      child: Wrap(
+        spacing: 8,
+        runSpacing: 4,
+        children: <Widget>[
+          ActionChip(
+            key: const ValueKey<String>('finder-filters'),
+            avatar: Icon(Icons.tune, color: scheme.primary),
+            label: Text(l10n.finderFilters),
+            labelStyle: label.copyWith(color: scheme.primary),
+            side: BorderSide(color: scheme.primary),
+            onPressed: () => _openFilters(filters),
+          ),
+          for (final filter in filters.active)
+            ActionChip(
+              key: ValueKey<String>('finder-chip-${filter.name}'),
+              tooltip: l10n.searchChipRemove(
+                _chipText(l10n, state, filters, filter),
+              ),
+              color: WidgetStatePropertyAll<Color>(scheme.secondaryContainer),
+              side: BorderSide(color: scheme.secondaryContainer),
+              labelStyle: label.copyWith(
+                color: scheme.onSecondaryContainer,
+                fontWeight: FontWeight.w700,
+              ),
+              label: Row(
+                mainAxisSize: MainAxisSize.min,
                 children: <Widget>[
-                  Text(
-                    native,
-                    style: theme.textTheme.titleLarge!.copyWith(
-                      fontWeight: FontWeight.w600,
-                      color: onColor,
+                  Flexible(
+                    child: Text(
+                      _chipText(l10n, state, filters, filter),
+                      softWrap: true,
+                      maxLines: 3,
                     ),
                   ),
-                  if (native != name)
-                    Text(
-                      name,
-                      style: theme.textTheme.bodyMedium!.copyWith(
-                        fontWeight: FontWeight.w500,
-                        color: onColor,
-                      ),
-                    ),
-                  const SizedBox(height: 4),
-                  Text.rich(
-                    TextSpan(
-                      children: <InlineSpan>[
-                        if (added)
-                          TextSpan(
-                            text: '${l10n.languagesAdded} · ',
-                            style: const TextStyle(fontWeight: FontWeight.w700),
-                          ),
-                        TextSpan(text: status),
-                      ],
-                    ),
-                    style: theme.textTheme.bodySmall!.copyWith(color: muted),
+                  const SizedBox(width: 4),
+                  Icon(
+                    Icons.close,
+                    size: 18,
+                    color: scheme.onSecondaryContainer,
                   ),
                 ],
               ),
+              onPressed: () => _set(filters.without(filter)),
             ),
-          ),
-        ),
+        ],
       ),
     );
   }
 
-  /// The header of Coming soon: its label and a chevron, no count.
-  Widget _soonHeader(BuildContext context, bool open) {
-    final l10n = AppLocalizations.of(context)!;
+  /// What "Explained in" hides, and the way to show it.
+  Widget _hiddenNote(AppLocalizations l10n, int hidden, FinderFilters filters) {
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     return Padding(
-      padding: const EdgeInsetsDirectional.only(top: 16),
+      padding: const EdgeInsetsDirectional.only(bottom: 8),
       child: Material(
-        color: scheme.surfaceContainerHigh,
-        borderRadius: BorderRadius.circular(AppRadii.chip),
-        clipBehavior: Clip.antiAlias,
-        child: MergeSemantics(
-          child: Semantics(
-            button: true,
-            expanded: open,
-            // hint-ok: shows text
-            child: InkWell(
-              key: const ValueKey<String>('languages-coming-soon'),
-              onTap: () => setState(() => _soonOverride = !open),
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(minHeight: 56),
-                child: Padding(
-                  padding: const EdgeInsetsDirectional.symmetric(
-                    horizontal: 12,
-                  ),
-                  child: Row(
-                    children: <Widget>[
-                      Expanded(
-                        child: Text(
-                          l10n.languagesComingSoon,
-                          style: theme.textTheme.titleSmall!.copyWith(
-                            fontWeight: FontWeight.w700,
-                          ),
-                        ),
-                      ),
-                      Icon(open ? Icons.expand_less : Icons.expand_more),
-                    ],
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-
-  /// A language in Coming soon: its names only, muted but readable, with no
-  /// chevron and no press, because nothing can be learned yet.
-  Widget _soonRow(BuildContext context, LanguageView view) {
-    final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
-    final own = view.language.ownName;
-    final name = view.nameIn(l10n);
-    return Semantics(
-      container: true,
-      label: l10n.languagesNoCourseLabel(name),
-      excludeSemantics: true,
-      child: ConstrainedBox(
-        key: ValueKey<String>('soon-${view.code}'),
-        constraints: const BoxConstraints(minHeight: 48),
+        color: scheme.secondaryContainer,
+        borderRadius: BorderRadius.circular(AppRadii.field),
         child: Padding(
-          padding: const EdgeInsetsDirectional.symmetric(vertical: 4),
-          child: Row(
+          padding: const EdgeInsetsDirectional.fromSTEB(14, 8, 14, 8),
+          child: Wrap(
+            spacing: 12,
+            crossAxisAlignment: WrapCrossAlignment.center,
             children: <Widget>[
-              Container(
-                width: 36,
-                height: 36,
-                alignment: Alignment.center,
-                decoration: BoxDecoration(
-                  color: scheme.surfaceContainerHighest,
-                  shape: BoxShape.circle,
-                ),
-                child: Text(
-                  view.glyph,
-                  textScaler: TextScaler.noScaling,
-                  style: TextStyle(
-                    fontSize: 16,
-                    height: 1,
-                    color: scheme.onSurfaceVariant,
-                  ),
+              Text(
+                l10n.finderHidden(hidden),
+                style: theme.textTheme.bodyMedium!.copyWith(
+                  color: scheme.onSecondaryContainer,
                 ),
               ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: <Widget>[
-                    Text(
-                      name,
-                      style: theme.textTheme.titleMedium!.copyWith(
-                        fontWeight: FontWeight.w500,
-                        color: scheme.onSurfaceVariant,
-                      ),
-                    ),
-                    if (own.isNotEmpty && own != name)
-                      Text(
-                        own,
-                        style: theme.textTheme.bodyMedium!.copyWith(
-                          color: scheme.onSurfaceVariant,
-                        ),
-                      ),
-                  ],
-                ),
+              ActionChip(
+                key: const ValueKey<String>('finder-show-hidden'),
+                label: Text(l10n.finderShowHidden),
+                onPressed: () => _set(filters.without(FinderFilter.explained)),
               ),
             ],
           ),
@@ -536,172 +531,299 @@ class _LanguagePickListState extends State<LanguagePickList> {
     );
   }
 
-  /// One language of the list: a glyph, its names, "Added" where it is, and
-  /// for a language with a course the four-part bar and the verification
-  /// flag on a line under the names (the glyph's 36 dp and its gap indent
-  /// it). A notation is no language to measure against A1, A2 and B1 and has
-  /// no native speakers, so it has neither.
-  Widget _row(BuildContext context, LanguageView view) {
+  /// Nothing found: what happened, what to try, and a way out.
+  Widget _empty(String title, String body, {Widget? action}) {
+    final theme = Theme.of(context);
+    return Padding(
+      padding: const EdgeInsetsDirectional.symmetric(vertical: 24),
+      child: Semantics(
+        liveRegion: true,
+        child: Column(
+          children: <Widget>[
+            Text(
+              title,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.titleMedium!.copyWith(
+                fontWeight: FontWeight.w700,
+              ),
+            ),
+            const SizedBox(height: 8),
+            Text(
+              body,
+              textAlign: TextAlign.center,
+              style: theme.textTheme.bodyMedium!.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+              ),
+            ),
+            if (action != null) ...<Widget>[const SizedBox(height: 12), action],
+          ],
+        ),
+      ),
+    );
+  }
+
+  /// How far [view]'s course is written, or null for a script or a sign
+  /// language, which has no levels.
+  String? _readyLine(
+    AppLocalizations l10n,
+    AppState? state,
+    LanguageView view,
+  ) {
+    final language = view.language;
+    if (language.isNotation || language.isSign) return null;
+    final progress = _progress(state, view);
+    if (progress == null) return null;
+    return switch (progress.builtLevel) {
+      3 => l10n.readyB1,
+      2 => l10n.readyA2,
+      1 => l10n.readyA1,
+      _ =>
+        progress.levels.isNotEmpty && progress.levels.first > 0
+            ? l10n.languagesTileStatusBeginner
+            : l10n.readyFirstWords,
+    };
+  }
+
+  /// The language's names: its own, in the script practised where there are
+  /// several, then its name in the language lessons are explained in and in
+  /// the app's.
+  (String, String) _names(
+    AppLocalizations l10n,
+    AppState? state,
+    LanguageView view,
+    String? explains,
+  ) {
+    final language = view.language;
+    final scripts = <String>{
+      if (state != null && state.learningCodes.contains(view.code))
+        for (final key in state.standingOf(language).practised) ?key.script,
+    };
+    final own = language.ownNameIn(scripts.length == 1 ? scripts.first : null);
+    final main = own.isEmpty ? view.nameIn(l10n) : own;
+    final others = <String>{
+      for (final locale in AppLocalizations.supportedLocales)
+        if (locale.languageCode == explains)
+          lookupAppLocalizations(locale).languageNameOf(view.code, view.name),
+      view.nameIn(l10n),
+    }..remove(main);
+    return (main, others.join(' · '));
+  }
+
+  /// One language: a glyph, its names, what there is of its course, and
+  /// whether it is added.
+  Widget _row(BuildContext context, AppState? state, LanguageView view) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
-    final added = widget.isAdded(view);
-    final own = view.language.ownName;
-    final name = view.nameIn(l10n);
-    // A course this app is too old to read is shown greyed, with the app
-    // version it needs; a tap opens where the app is downloaded (ADR-0052).
+    final course = view.course;
     final needs = view.needsApp;
+    final added = course != null && widget.isAdded(view);
+    final explains = _explains(state, view);
+    final (main, sub) = _names(l10n, state, view, explains);
+    final small = theme.textTheme.bodySmall!.copyWith(
+      color: scheme.onSurfaceVariant,
+    );
+    final ready = course == null ? null : _readyLine(l10n, state, view);
+    final bytes = added && widget.opensAdded ? 0 : _bytes(state, view);
+    final about = <String>[
+      ?ready,
+      if (bytes > 0) formatSize(l10n, bytes),
+    ].join(' · ');
+    // Muted where it is explained in a language hardly read.
+    final understood =
+        state != null &&
+        explains != null &&
+        (explains == state.appLanguageCode ||
+            (state.readLevelOf(explains) ?? ReadLevel.notYet) >=
+                ReadLevel.getBy);
+    Widget line(String text, TextStyle style) =>
+        WholeWords(child: Text(text, style: style));
+    final names = Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: <Widget>[
+        line(
+          main,
+          theme.textTheme.titleMedium!.copyWith(
+            fontWeight: FontWeight.w600,
+            color: course == null || needs != null
+                ? scheme.onSurfaceVariant
+                : null,
+          ),
+        ),
+        if (sub.isNotEmpty)
+          line(
+            sub,
+            theme.textTheme.bodyMedium!.copyWith(
+              color: scheme.onSurfaceVariant,
+            ),
+          ),
+        PrivateLanguageTag(language: view.language),
+        if (needs != null)
+          line(l10n.appUpdateNeeded(needs), small)
+        else if (course == null)
+          line(l10n.languagesComingSoon, small)
+        else ...<Widget>[
+          if (about.isNotEmpty) line(about, small),
+          if (state != null && explains != null)
+            line(
+              l10n.explainedInBorrowedLabel(
+                explainerName(state, _all, explains),
+              ),
+              understood
+                  ? small.copyWith(
+                      color: scheme.primary,
+                      fontWeight: FontWeight.w500,
+                    )
+                  : small,
+            ),
+        ],
+      ],
+    );
+    final glyph = ExcludeSemantics(
+      child: Container(
+        width: 36,
+        height: 36,
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          color: course == null || needs != null
+              ? scheme.surfaceContainerHighest
+              : scheme.secondaryContainer,
+          shape: BoxShape.circle,
+        ),
+        child: Text(
+          view.glyph,
+          textScaler: TextScaler.noScaling,
+          style: TextStyle(
+            fontSize: 16,
+            height: 1,
+            color: course == null || needs != null
+                ? scheme.onSurfaceVariant
+                : scheme.onSecondaryContainer,
+          ),
+        ),
+      ),
+    );
+    if (course == null) {
+      // Nothing to learn yet: its names, and no press.
+      return MergeSemantics(
+        key: ValueKey<String>('soon-${view.code}'),
+        child: Padding(
+          padding: const EdgeInsetsDirectional.fromSTEB(16, 12, 16, 12),
+          child: Row(
+            children: <Widget>[
+              glyph,
+              const SizedBox(width: 12),
+              Expanded(child: names),
+            ],
+          ),
+        ),
+      );
+    }
+    final Widget status = needs != null
+        ? Text(
+            l10n.appUpdateAction,
+            style: theme.textTheme.labelLarge!.copyWith(
+              color: scheme.primary,
+              fontWeight: FontWeight.w700,
+            ),
+          )
+        : added && widget.opensAdded
+        ? _learningTag(l10n)
+        : _plus(added);
     final haptics = AppScope.maybeRead(context)?.haptics;
-    final progress = _progress(context, view);
-    final levels = progress?.levels ?? const <double>[0, 0, 0];
+    final below = widget.below?.call(view);
+    final row = Semantics(
+      container: true,
+      button: true,
+      selected: added && !widget.opensAdded ? true : null,
+      // hint-ok: shows text
+      child: InkWell(
+        key: ValueKey<String>('add-${view.code}'),
+        enableFeedback: haptics?.takesOverFeedback != true,
+        onTap: () => _pick(view),
+        child: Padding(
+          padding: const EdgeInsetsDirectional.fromSTEB(16, 12, 12, 12),
+          child: Row(
+            children: <Widget>[
+              glyph,
+              const SizedBox(width: 12),
+              Expanded(child: names),
+              const SizedBox(width: 8),
+              Column(
+                mainAxisSize: MainAxisSize.min,
+                children: <Widget>[
+                  status,
+                  // A script has no native speakers to check it.
+                  if (!view.language.isNotation)
+                    VerificationFlagButton(
+                      key: ValueKey<String>('flag-${view.code}'),
+                      state: view.language.verification,
+                    ),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+    if (below == null) return row;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[row, below],
+    );
+  }
+
+  /// "Learning", and the way into the language's page.
+  Widget _learningTag(AppLocalizations l10n) {
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return Row(
+      mainAxisSize: MainAxisSize.min,
       children: <Widget>[
-        // One button for a screen reader, reading the names and the badge.
-        MergeSemantics(
-          child: Semantics(
-            button: true,
-            // hint-ok: shows text
-            child: InkWell(
-              key: ValueKey<String>('add-${view.code}'),
-              enableFeedback: haptics?.takesOverFeedback != true,
-              onTap: () => _pick(context, view),
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(minHeight: 56),
-                child: Row(
-                  children: <Widget>[
-                    ExcludeSemantics(
-                      child: Container(
-                        width: 36,
-                        height: 36,
-                        alignment: Alignment.center,
-                        decoration: BoxDecoration(
-                          color: needs != null
-                              ? scheme.surfaceContainerHighest
-                              : added
-                              ? scheme.primary
-                              : scheme.secondaryContainer,
-                          shape: BoxShape.circle,
-                        ),
-                        child: Text(
-                          view.glyph,
-                          textScaler: TextScaler.noScaling,
-                          style: TextStyle(
-                            fontSize: 16,
-                            height: 1,
-                            color: needs != null
-                                ? scheme.onSurfaceVariant
-                                : added
-                                ? scheme.onPrimary
-                                : scheme.onSecondaryContainer,
-                          ),
-                        ),
-                      ),
-                    ),
-                    const SizedBox(width: 12),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: <Widget>[
-                          Text(
-                            name,
-                            style: theme.textTheme.titleMedium!.copyWith(
-                              fontWeight: FontWeight.w600,
-                              color: needs != null
-                                  ? scheme.onSurfaceVariant
-                                  : null,
-                            ),
-                          ),
-                          if (needs != null)
-                            Text(
-                              l10n.appUpdateNeeded(needs),
-                              style: theme.textTheme.bodyMedium!.copyWith(
-                                color: scheme.onSurfaceVariant,
-                              ),
-                            ),
-                          if (own.isNotEmpty && own != name)
-                            Text(
-                              own,
-                              style: theme.textTheme.bodyMedium!.copyWith(
-                                color: scheme.onSurfaceVariant,
-                              ),
-                            ),
-                          PrivateLanguageTag(language: view.language),
-                        ],
-                      ),
-                    ),
-                    if (needs != null)
-                      Text(
-                        l10n.appUpdateAction,
-                        style: theme.textTheme.labelLarge!.copyWith(
-                          color: scheme.primary,
-                          fontWeight: FontWeight.w700,
-                        ),
-                      )
-                    else if (added)
-                      Container(
-                        padding: const EdgeInsetsDirectional.symmetric(
-                          horizontal: 10,
-                          vertical: 2,
-                        ),
-                        decoration: BoxDecoration(
-                          color: scheme.primaryContainer,
-                          borderRadius: BorderRadius.circular(AppRadii.control),
-                        ),
-                        child: Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: <Widget>[
-                            Icon(
-                              Icons.check,
-                              size: 16,
-                              color: scheme.onPrimaryContainer,
-                            ),
-                            const SizedBox(width: 4),
-                            Text(
-                              l10n.languagesAdded,
-                              style: theme.textTheme.labelMedium!.copyWith(
-                                color: scheme.onPrimaryContainer,
-                                fontWeight: FontWeight.w700,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    const SizedBox(width: 4),
-                    Icon(Icons.chevron_right, color: scheme.onSurfaceVariant),
-                  ],
-                ),
+        Container(
+          constraints: const BoxConstraints(maxWidth: 104),
+          padding: const EdgeInsetsDirectional.symmetric(
+            horizontal: 8,
+            vertical: 2,
+          ),
+          decoration: BoxDecoration(
+            border: Border.all(color: scheme.outlineVariant),
+            borderRadius: BorderRadius.circular(AppRadii.control),
+          ),
+          child: WholeWords(
+            child: Text(
+              l10n.languagesPillLearning,
+              style: theme.textTheme.labelSmall!.copyWith(
+                color: scheme.onSurfaceVariant,
+                fontWeight: FontWeight.w700,
               ),
             ),
           ),
         ),
-        if (!view.language.isNotation && view.course != null)
-          Padding(
-            padding: const EdgeInsetsDirectional.only(start: 48),
-            child: Row(
-              children: <Widget>[
-                Expanded(
-                  child: CourseLine(
-                    key: ValueKey<String>('course-line-${view.code}'),
-                    compact: true,
-                    levels: levels,
-                    culture: progress?.culture ?? 0,
-                    hasCulture: view.language.hasCulture,
-                    // A course with nothing written but first words says so.
-                    label: levels.every((x) => x == 0)
-                        ? l10n.languagesFirstWordsLabel
-                        : null,
-                  ),
-                ),
-                const SizedBox(width: 4),
-                VerificationFlagButton(
-                  key: ValueKey<String>('flag-${view.code}'),
-                  state: view.language.verification,
-                ),
-              ],
-            ),
-          ),
+        Icon(Icons.chevron_right, color: scheme.onSurfaceVariant),
       ],
+    );
+  }
+
+  /// The plus of a row not added, the tick of one chosen.
+  Widget _plus(bool on) {
+    final scheme = Theme.of(context).colorScheme;
+    return ExcludeSemantics(
+      child: Container(
+        width: 36,
+        height: 36,
+        alignment: Alignment.center,
+        decoration: BoxDecoration(
+          color: on ? scheme.primary : null,
+          shape: BoxShape.circle,
+          border: Border.all(color: scheme.primary, width: 1.5),
+        ),
+        child: Icon(
+          on ? Icons.check : Icons.add,
+          size: 20,
+          color: on ? scheme.onPrimary : scheme.primary,
+        ),
+      ),
     );
   }
 }

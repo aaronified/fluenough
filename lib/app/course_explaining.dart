@@ -229,6 +229,7 @@ extension CourseExplaining on AppState {
   /// until that has run.
   void settleCourses() {
     if (settings.languageModel.isEmpty) return;
+    _noteAppLanguage();
     for (final code in learningCodes) {
       if (settings.courseUse(code) != null) continue;
       try {
@@ -241,6 +242,101 @@ extension CourseExplaining on AppState {
         log.warning('Explaining language: could not settle $code: $e');
       }
     }
+  }
+
+  /// Keeps what the "Move lessons too?" card is worked out from. A change of
+  /// the app's language, by the learner or the phone, moves nothing: where no
+  /// usual language was set, the one before it becomes it, and the card asks.
+  void _noteAppLanguage() {
+    if (learningCodes.isEmpty) return;
+    final app = appLanguageCode;
+    final asked = settings.explainingAppAsked;
+    if (asked.isEmpty) {
+      settings.explainingAppAsked = app;
+    } else if (asked != app && settings.explainingLanguage.isEmpty) {
+      settings.explainingLanguage = asked;
+    }
+  }
+
+  /// The app's language, while it has not been asked about, lessons are not
+  /// usually explained in it, and moving them would move a course: one with no
+  /// choice of its own, made in that language and shown in another.
+  String? get appLanguageAsk {
+    final app = appLanguageCode;
+    final asked = settings.explainingAppAsked;
+    if (asked.isEmpty || asked == app || app == usualExplaining) return null;
+    final moves = learningCodes.any(
+      (course) =>
+          course != app &&
+          settings.courseNative(course) == null &&
+          settings.courseUse(course) != app &&
+          madeIn(course).any((o) => o.native.code == app),
+    );
+    return moves ? app : null;
+  }
+
+  /// Answers the card of [appLanguageAsk]: with [move], lessons are explained
+  /// in the app's language too.
+  void answerAppLanguage({required bool move}) {
+    final app = appLanguageCode;
+    if (move) {
+      chooseUsualExplaining(app);
+    } else {
+      settings.explainingAppAsked = app;
+    }
+  }
+
+  /// The language newly made for courses learned that the learner reads and
+  /// their lessons are not in, with those courses: the usual language first,
+  /// then the app's, then those of the learner's order. A course with its own
+  /// choice stays as chosen, so it is not listed. Null when there is none.
+  NewlyMade? get newlyMade {
+    final courses = <String, List<String>>{};
+    for (final course in learningCodes) {
+      final use = settings.courseUse(course);
+      if (use == null || settings.courseNative(course) != null) continue;
+      final seen = settings.useOffered(course);
+      final next = settings.courseNext(course);
+      for (final option in madeIn(course)) {
+        final code = option.native.code;
+        if (code == course || code == use || code == next) continue;
+        if (seen.contains(code) || !_reads(code)) continue;
+        (courses[code] ??= <String>[]).add(course);
+      }
+    }
+    if (courses.isEmpty) return null;
+    final order = <String>[
+      usualExplaining,
+      appLanguageCode,
+      ...settings.spokenLanguages,
+      ...courses.keys,
+    ];
+    final to = order.firstWhere(courses.containsKey);
+    // The card names one language the courses are still in: those in another
+    // are asked about after it.
+    final from = settings.courseUse(courses[to]!.first)!;
+    return NewlyMade(
+      to: to,
+      from: from,
+      courses: <String>[
+        for (final course in courses[to]!)
+          if (settings.courseUse(course) == from) course,
+      ],
+    );
+  }
+
+  bool _reads(String code) =>
+      code == usualExplaining ||
+      code == appLanguageCode ||
+      (readLevelOf(code) ?? ReadLevel.notYet) >= ReadLevel.getBy;
+
+  /// Keeps the courses of [made] as they are: the card does not ask again, nor
+  /// does the app language's card about the same language.
+  void keepNewlyMade(NewlyMade made) {
+    for (final course in made.courses) {
+      settings.setCourseOffered(course, <String>[made.to]);
+    }
+    if (appLanguageAsk == made.to) answerAppLanguage(move: false);
   }
 
   /// Why [language]'s course is explained in [use].
@@ -283,6 +379,8 @@ extension CourseExplaining on AppState {
   /// follow it where they are made in it.
   void chooseUsualExplaining(String code) {
     settings.explainingLanguage = code;
+    // A choice of usual language answers the app language's card.
+    settings.explainingAppAsked = appLanguageCode;
     for (final course in learningCodes) {
       if (settings.courseNative(course) != null) continue;
       _followRule(course);
@@ -299,8 +397,14 @@ extension CourseExplaining on AppState {
   void _followRule(String course) {
     final offered = <String>[for (final o in madeIn(course)) o.native.code];
     final use = explainByRule(course, offered);
-    if (use != null && use != settings.courseUse(course)) {
+    if (use == null) return;
+    // A change still waiting for its download gives way to the latest choice,
+    // also where that is the language the course is shown in.
+    if (use != settings.courseUse(course) ||
+        settings.courseNext(course) != null) {
       showCourseIn(course, use, offered: offered);
+    } else {
+      settings.setCourseOffered(course, offered);
     }
   }
 
@@ -308,16 +412,18 @@ extension CourseExplaining on AppState {
   /// languages known (null), would mean for the courses it explains: null
   /// when the learner need not be asked. Asked only where the level falls,
   /// below "I get by", for a language that is not the app's and explains a
-  /// course: the usual one, or a course's own or current one.
+  /// course: the usual one, or a course's own or current one. A course that
+  /// waits for a language counts as in that one, so that Move takes back the
+  /// wait.
   ExplainingMove? explainingMoveFor(String language, int? read) {
     final learning = learningCodes;
     final usual = usualExplaining;
+    String? heading(String course) =>
+        settings.courseNext(course) ?? settings.courseUse(course);
     final explains =
         usual == language ||
         learning.any(
-          (c) =>
-              settings.courseNative(c) == language ||
-              settings.courseUse(c) == language,
+          (c) => settings.courseNative(c) == language || heading(c) == language,
         );
     if (!explains || language == appLanguageCode) return null;
     if (read != null) {
@@ -350,7 +456,7 @@ extension CourseExplaining on AppState {
     final moved = <String, String>{};
     final stay = <String>[];
     for (final course in learning) {
-      final use = settings.courseUse(course);
+      final use = heading(course);
       final own = settings.courseNative(course);
       if (use != language && own != language) continue;
       final next = explainingLanguage(
@@ -444,4 +550,23 @@ class ExplainingMove {
 
   /// Whether [from] is the usual language, which becomes [to].
   final bool usual;
+}
+
+/// A language newly made for courses the learner takes
+/// ([CourseExplaining.newlyMade]).
+class NewlyMade {
+  const NewlyMade({
+    required this.to,
+    required this.from,
+    required this.courses,
+  });
+
+  /// The language newly made.
+  final String to;
+
+  /// The language [courses] are explained in now.
+  final String from;
+
+  /// The courses newly made in [to] and explained in [from].
+  final List<String> courses;
 }

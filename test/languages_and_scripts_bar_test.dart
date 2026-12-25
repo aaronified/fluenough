@@ -826,7 +826,6 @@ void main() {
           );
         }
         await tapText(tester, l10n.commonContinue);
-        expect(find.text(l10n.nativeChoiceTitle('Hindi')), findsNothing);
         expect(state.settings.courseNative('hi'), 'bn');
         expect(state.settings.nativesOffered('hi'), <String>{'bn', 'en'});
         expect(state.needsNativeChoice('hi'), isFalse);
@@ -843,10 +842,8 @@ void main() {
             PlacementPage(languages: const <String>['hi'], onFinished: (_) {}),
             state: state,
           );
-          final l10n = l10nOf(tester);
           // Placement asks nothing the sheet has not: the course is taught from
           // the language the sheet chose, or else its own best covered.
-          expect(find.text(l10n.nativeChoiceTitle('Hindi')), findsNothing);
           expect(find.byType(DrillFrame), findsOneWidget);
         }
       },
@@ -930,13 +927,20 @@ void main() {
           final spanish = nameOf(state, 'es');
           await openMenu(tester);
           final items = find.byType(MenuItemButton);
-          // The two languages, then Add a language, in a menu centred under
-          // the pill (#2436).
-          expect(items, findsNWidgets(3));
+          // The two languages, then Add a language and Languages, in a menu
+          // centred under the pill (#2436).
+          expect(items, findsNWidgets(4));
+          expect(
+            find.descendant(
+              of: items.at(2),
+              matching: find.text(l10nOf(tester).languagesAdd),
+            ),
+            findsOneWidget,
+          );
           expect(
             find.descendant(
               of: items.last,
-              matching: find.text(l10nOf(tester).languagesAdd),
+              matching: find.text(l10nOf(tester).languagesTitle),
             ),
             findsOneWidget,
           );
@@ -981,10 +985,23 @@ void main() {
           expect(find.byType(MenuItemButton), findsNothing);
 
           await openMenu(tester);
-          await tester.tap(items.last);
+          await tester.tap(items.at(2));
           // Not settled: the page waits for the list of languages. The menu
           // closes in the first frame and opens the page after it, which is
           // laid out offstage (for heroes) in the second.
+          await tester.pump();
+          await tester.pump(const Duration(seconds: 1));
+          await tester.pump();
+          expect(find.byType(LanguagesPage), findsOneWidget);
+        }
+
+        {
+          usePhone(tester);
+          await pumpApp(tester, state: await aro(choice: 'hi'));
+          await openMenu(tester);
+          await tester.tap(
+            find.byKey(const ValueKey<String>('language-bar-languages')),
+          );
           await tester.pump();
           await tester.pump(const Duration(seconds: 1));
           await tester.pump();

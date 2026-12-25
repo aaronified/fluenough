@@ -713,9 +713,16 @@ void main() {
             // With a course each: the list names those that have one.
             views: const <LanguageView>[
               LanguageView(own, CatalogLanguage(code: 'qaa', name: 'Alpha')),
+              // English is not listed: the built-in one beside it is Toki
+              // Pona.
               LanguageView(
-                builtIn,
-                CatalogLanguage(code: 'en', name: 'English'),
+                SpokenLanguage(
+                  code: 'tok',
+                  iso639_3: 'tok',
+                  name: 'Toki Pona',
+                  ownName: 'toki pona',
+                ),
+                CatalogLanguage(code: 'tok', name: 'Toki Pona'),
               ),
             ],
             onPick: (_) {},

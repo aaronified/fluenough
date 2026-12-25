@@ -72,6 +72,8 @@ SpokenLanguage _modified(SpokenLanguage base, PrivateManifest manifest) {
     typed: base.typed,
     verification: base.verification,
     popular: base.popular,
+    region: base.region,
+    ancient: base.ancient,
     isPrivate: true,
   );
 }

@@ -1,9 +1,8 @@
-// Add a language (the approved mockup `docs/mockups/language-picker.html`):
-// the eight tiles of its first screen, the full list with its one key, a bar
-// of four parts and a verification flag a row, Scripts and sounds and the
-// folded Coming soon, the verification row of the details dialog, and the
-// Languages page's one pill arrangement. What a learner sees, at 1.4x text
-// in light and dark.
+// Add a language (the approved mockup `docs/mockups/language-selection.html`):
+// the finder's search, its filter chips and sheet, what "A language I read"
+// hides, its rows and their verification flag; the list file; the
+// verification row of the details dialog and the Languages page. What a
+// learner sees, at 1.4x text in light and dark.
 import 'dart:io';
 
 import 'package:flutter/material.dart';
@@ -20,7 +19,6 @@ import 'package:fluenough/features/languages/language_views.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
 import 'package:fluenough/features/languages/verification_mark.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
-import 'package:fluenough/ui/widgets/faded_row.dart';
 
 import 'support/harness.dart';
 import 'support/picker.dart';
@@ -32,38 +30,43 @@ SpokenLanguage lang(
   bool popular = false,
   NativeVerification verification = NativeVerification.none,
   List<String> aliases = const <String>[],
-  bool hasCulture = true,
+  String family = 'romance',
 }) => SpokenLanguage(
   code: code,
   iso639_3: 'xxx',
   name: name,
   ownName: own.isEmpty ? name : own,
   scripts: const <String>['latin'],
+  family: family,
+  region: 'europe',
   popular: popular,
   verification: verification,
   aliases: aliases,
-  hasCulture: hasCulture,
 );
 
 B1Unit written(Milestone m) => B1Unit(words: 10, milestone: m, has: 10);
 
 B1Unit planned(Milestone m) => B1Unit(planned: true, words: 10, milestone: m);
 
-/// A course whose path is [units], taught from English.
-CatalogLanguage course(String code, String name, List<B1Unit> units) =>
-    CatalogLanguage(
-      code: code,
-      name: name,
-      natives: <CatalogNative>[
-        (code: 'en', name: 'English', progress: B1Progress.of(units)),
-      ],
-    );
+/// A course whose path is [units], taught from [native].
+CatalogLanguage course(
+  String code,
+  String name,
+  List<B1Unit> units, {
+  String native = 'en',
+}) => CatalogLanguage(
+  code: code,
+  name: name,
+  natives: <CatalogNative>[
+    (code: native, name: native, progress: B1Progress.of(units)),
+  ],
+);
 
-/// File order, as `assets/languages.yaml` has it: the tiles are the first
-/// eight popular ones in this order, five here. Zulu has A1 to B1 written,
-/// Alpha A1 and A2, Delta A1, Bravo a part of A1, Foxtrot nothing but first
-/// words; Charlie has a course too. Echo and Golf have none (Coming soon),
-/// IPA is a notation.
+/// File order, as `assets/languages.yaml` has it, which "Popular first"
+/// keeps among the popular ones. Zulu has A1 to B1 written, Alpha A1 and A2,
+/// Delta A1, Bravo a part of A1, Foxtrot nothing but first words; Charlie has
+/// a course too. Echo, Golf and IPA have none here (Coming soon). English is
+/// never listed: it only names what explains the courses.
 final List<SpokenLanguage> sample = <SpokenLanguage>[
   lang('zz', 'Zulu', popular: true, verification: NativeVerification.full),
   lang('aa', 'Alpha', popular: true),
@@ -73,7 +76,8 @@ final List<SpokenLanguage> sample = <SpokenLanguage>[
   lang('cc', 'Charlie', verification: NativeVerification.full),
   lang('ee', 'Echo'),
   lang('gg', 'Golf', own: 'Gölf'),
-  lang('ipa', 'IPA'),
+  lang('ipa', 'IPA', family: 'constructed'),
+  lang('en', 'English', family: 'germanic'),
 ];
 
 final Map<String, CatalogLanguage> sampleCourses = <String, CatalogLanguage>{
@@ -120,6 +124,7 @@ Future<void> pumpList(
   List<String>? picked,
   double height = 3000,
   String? initialQuery,
+  bool opensAdded = false,
 }) async {
   usePhone(tester, textScale: 1.4);
   tester.view.physicalSize = Size(360 * 3, height * 3);
@@ -129,6 +134,7 @@ Future<void> pumpList(
       body: LanguagePickList(
         views: views ?? sampleViews(),
         initialQuery: initialQuery,
+        opensAdded: opensAdded,
         isAdded: (v) => added.contains(v.code),
         onPick: (v) => picked?.add(v.code),
       ),
@@ -146,14 +152,30 @@ Future<void> search(WidgetTester tester, String text) async {
   await tester.pumpAndSettle();
 }
 
-Future<void> seeAll(WidgetTester tester) async {
-  await tester.tap(key('languages-see-all'));
+Future<void> tapAt(WidgetTester tester, String k) async {
+  await tester.ensureVisible(key(k));
+  await tester.pumpAndSettle();
+  await tester.tap(key(k));
   await tester.pumpAndSettle();
 }
 
-/// The tiles in the owner's order: the first eight popular languages of
-/// `assets/languages.yaml`, in file order.
-const List<String> tileOrder = <String>[
+/// Opens the filters, sets [chips] and closes the sheet.
+Future<void> filter(WidgetTester tester, List<String> chips) async {
+  await tapAt(tester, 'finder-filters');
+  for (final chip in chips) {
+    await tapAt(tester, chip);
+  }
+  await tapAt(tester, 'finder-show');
+}
+
+/// Asserts that the rows of [codes] are listed, in that order.
+void expectOrder(WidgetTester tester, List<String> codes) {
+  final tops = <double>[for (final c in codes) top(tester, key('add-$c'))];
+  expect(tops, orderedEquals(<double>[...tops]..sort()), reason: '$codes');
+}
+
+/// The popular languages with a course in [realViews].
+const List<String> built = <String>[
   'es',
   'fr',
   'te',
@@ -164,13 +186,13 @@ const List<String> tileOrder = <String>[
   'ja',
 ];
 
-/// Every language of the real list, the tiles' ones with a course written to
+/// Every language of the real list, the [built] ones with a course written to
 /// B1 and the rest with none.
 List<LanguageView> realViews() => <LanguageView>[
   for (final l in pickerSpokenList)
     LanguageView(
       l,
-      tileOrder.contains(l.code)
+      built.contains(l.code)
           ? course(l.code, l.name, <B1Unit>[
               written(Milestone.a1),
               written(Milestone.a2),
@@ -179,18 +201,6 @@ List<LanguageView> realViews() => <LanguageView>[
           : null,
     ),
 ];
-
-/// [codes] in the order their tiles are drawn: by row, then by column.
-List<String> byPosition(WidgetTester tester, List<String> codes) {
-  final sorted = <String>[...codes];
-  sorted.sort((a, b) {
-    final pa = tester.getTopLeft(key('tile-$a'));
-    final pb = tester.getTopLeft(key('tile-$b'));
-    final byRow = pa.dy.compareTo(pb.dy);
-    return byRow != 0 ? byRow : pa.dx.compareTo(pb.dx);
-  });
-  return sorted;
-}
 
 void main() {
   test('the level of a course nobody chose yet is that of the one a learner '
@@ -260,7 +270,35 @@ languages:
       );
     });
 
-    test('the tiles are the first eight popular languages in file order, '
+    test('a region outside the list\'s is refused, and ancient is read', () {
+      String entry(String extra) =>
+          '''
+kind: languages
+languages:
+  - { code: "aa", iso639_3: "aaa", name: "A", own_name: "A", $extra }
+''';
+      expect(
+        () => parseSpokenLanguages(entry('region: "mars"')),
+        throwsA(
+          isA<FormatException>().having(
+            (e) => e.message,
+            'message',
+            contains('languages[0]: region'),
+          ),
+        ),
+      );
+      final read = parseSpokenLanguages(
+        entry('region: "europe", ancient: true'),
+      ).single;
+      expect(read.region, 'europe');
+      expect(read.ancient, isTrue);
+      expect(
+        parseSpokenLanguages(entry('popular: true')).single.ancient,
+        false,
+      );
+    });
+
+    test('the popular languages are, in file order, '
         'the owner\'s eight, and no language is verified yet', () {
       final all = parseSpokenLanguages(
         File('assets/languages.yaml').readAsStringSync(),
@@ -285,423 +323,167 @@ languages:
 
   for (final mode in <ThemeMode>[ThemeMode.light, ThemeMode.dark]) {
     group('Add a language in ${mode.name}', () {
-      testWidgets('opens on the question, the search, the tiles from the '
-          'data in file order, and See all languages; no key yet', (
-        tester,
-      ) async {
-        await pumpList(tester, mode: mode, views: realViews());
-        final text = l10n(tester);
-        expect(find.text(text.languagesAddQuestion), findsOneWidget);
-        expect(key('languages-add-search'), findsOneWidget);
-        // Eight tiles, in two even columns, in the order of the file: the
-        // order the owner chose, not A to Z; Mandarin Chinese is no tile.
-        final tiles = find.byWidgetPredicate(
-          (w) =>
-              w.key is ValueKey<String> &&
-              (w.key! as ValueKey<String>).value.startsWith('tile-'),
-        );
-        expect(tiles, findsNWidgets(8));
-        expect(byPosition(tester, <String>[...tileOrder.reversed]), tileOrder);
-        // Two even columns: the same two left edges all the way down.
-        final lefts = <double>{
-          for (final c in tileOrder) tester.getTopLeft(key('tile-$c')).dx,
-        };
-        expect(lefts.length, 2);
-        expect(
-          tester.getSize(key('tile-es')).width,
-          tester.getSize(key('tile-fr')).width,
-        );
-        expect(key('tile-zh'), findsNothing);
-        expect(find.text(text.languagesSeeAll), findsOneWidget);
-        // The key and the groups wait for the full list.
-        expect(find.text(text.languagesCourseMadeKey), findsNothing);
-        expect(find.text(text.languagesComingSoon), findsNothing);
-        expect(tester.takeException(), isNull);
-      });
-
-      testWidgets('a tile has the name in its own script, the English name '
-          'and one line from the levels the course has written', (
+      testWidgets('opens with the search, Filters, "A language I read" on, '
+          'how many there are and in what order, and the courses', (
         tester,
       ) async {
         await pumpList(tester, mode: mode);
         final text = l10n(tester);
+        expect(key('languages-add-search'), findsOneWidget);
+        expect(key('finder-filters'), findsOneWidget);
+        expect(
+          find.text('${text.filterExplained}: ${text.filterMine}'),
+          findsOneWidget,
+        );
+        expect(
+          find.text('${text.finderCount(6)} · ${text.orderPopular}'),
+          findsOneWidget,
+        );
+        // The popular ones first, in the file's order.
+        expectOrder(tester, <String>['zz', 'aa', 'dd', 'bb', 'ff', 'cc']);
+        expect(key('soon-ee'), findsNothing);
+        expect(key('add-en'), findsNothing);
+        expect(tester.takeException(), isNull);
+      });
+
+      testWidgets('a row says how far its course is written and what '
+          'explains it', (tester) async {
+        await pumpList(tester, mode: mode);
+        final text = l10n(tester);
         for (final (code, status) in <(String, String)>[
-          ('zz', text.languagesTileStatusA1B1),
-          ('aa', text.languagesTileStatusA1A2),
-          ('dd', text.languagesTileStatusA1),
+          ('zz', text.readyB1),
+          ('aa', text.readyA2),
+          ('dd', text.readyA1),
           ('bb', text.languagesTileStatusBeginner),
-          ('ff', text.languagesFirstWordsLabel),
+          ('ff', text.readyFirstWords),
         ]) {
+          for (final line in <String>[
+            status,
+            text.explainedInBorrowedLabel('English'),
+          ]) {
+            expect(
+              find.descendant(of: key('add-$code'), matching: find.text(line)),
+              findsOneWidget,
+              reason: '$code, $line',
+            );
+          }
+        }
+        expect(tester.takeException(), isNull);
+      });
+
+      testWidgets('taking the chip off lists every language; one with no '
+          'course says "Coming soon" and cannot be picked', (tester) async {
+        final picked = <String>[];
+        await pumpList(tester, mode: mode, picked: picked);
+        final text = l10n(tester);
+        await tapAt(tester, 'finder-chip-explained');
+        expect(key('finder-chip-explained'), findsNothing);
+        expect(
+          find.text('${text.finderCount(9)} · ${text.orderPopular}'),
+          findsOneWidget,
+        );
+        for (final code in <String>['ee', 'gg', 'ipa']) {
           expect(
-            find.descendant(of: key('tile-$code'), matching: find.text(status)),
+            find.descendant(
+              of: key('soon-$code'),
+              matching: find.text(text.languagesComingSoon),
+            ),
             findsOneWidget,
             reason: code,
           );
         }
-        // Zulu has its own name as its name; Gölf is no tile.
-        expect(
-          find.descendant(of: key('tile-zz'), matching: find.text('Zulu')),
-          findsOneWidget,
-        );
-        expect(key('tile-gg'), findsNothing);
-        expect(tester.takeException(), isNull);
-      });
-
-      testWidgets('a tile of a language added already says so; a tap picks '
-          'the language', (tester) async {
-        final picked = <String>[];
-        await pumpList(
-          tester,
-          mode: mode,
-          added: <String>{'bb'},
-          picked: picked,
-        );
-        final text = l10n(tester);
-        Finder addedText(String code) => find.descendant(
-          of: key('tile-$code'),
-          matching: find.textContaining(
-            text.languagesAdded,
-            findRichText: true,
-          ),
-        );
-        expect(addedText('bb'), findsOneWidget);
-        expect(addedText('dd'), findsNothing);
-        await tester.tap(key('tile-dd'));
-        await tester.pumpAndSettle();
-        expect(picked, <String>['dd']);
-      });
-
-      testWidgets('See all languages shows one key, then Languages A to Z '
-          'with only the courses, Scripts and sounds, and Coming soon '
-          'folded', (tester) async {
-        await pumpList(tester, mode: mode);
-        final text = l10n(tester);
-        await seeAll(tester);
-        // The key, once: how much of the course is made, its four parts and
-        // the three flags.
-        expect(find.text(text.languagesCourseMadeKey), findsOneWidget);
-        for (final part in <String>[
-          'A1',
-          'A2',
-          'B1',
-          text.pickerLevelCulture,
-        ]) {
-          expect(find.text(part), findsOneWidget, reason: part);
-        }
-        for (final w in <String>[
-          text.languagesVerifiedNone,
-          text.languagesVerifiedSome,
-          text.languagesVerifiedFull,
-        ]) {
-          expect(
-            find.descendant(of: key('languages-key'), matching: find.text(w)),
-            findsOneWidget,
-          );
-        }
-        expect(find.text(text.languagesVerifiedKey), findsOneWidget);
-        // Languages with a course, A to Z, under their heading.
-        final heading = top(tester, find.text(text.languagesAllLanguages));
-        final rows = <double>[
-          for (final c in <String>['aa', 'bb', 'cc', 'dd', 'ff', 'zz'])
-            top(tester, key('add-$c')),
-        ];
-        expect(rows, orderedEquals(<double>[...rows]..sort()));
-        expect(rows.first, greaterThan(heading));
-        expect(key('add-ee'), findsNothing);
-        // Scripts and sounds after them, Coming soon last and folded.
-        final scripts = top(tester, find.text(text.languagesScriptsAndSounds));
-        final soon = top(tester, find.text(text.languagesComingSoon));
-        expect(scripts, greaterThan(rows.last));
-        expect(top(tester, key('add-ipa')), greaterThan(scripts));
-        expect(soon, greaterThan(top(tester, key('add-ipa'))));
-        expect(key('soon-ee'), findsNothing);
-        expect(key('soon-gg'), findsNothing);
-        // No count, no "No course yet" chip, no Popular group.
-        expect(find.text(text.languagesNoCourse), findsNothing);
-        expect(
-          find.descendant(
-            of: key('languages-coming-soon'),
-            matching: find.byType(Text),
-          ),
-          findsOneWidget,
-        );
-        expect(tester.takeException(), isNull);
-      });
-
-      testWidgets('a row has a name, own name and chevron, one slim bar of '
-          'four outlined parts, and a flag; no labels and no text row', (
-        tester,
-      ) async {
-        await pumpList(
-          tester,
-          mode: mode,
-          views: sampleViews(),
-          added: <String>{'aa'},
-        );
-        final text = l10n(tester);
-        await seeAll(tester);
-        final scheme = Theme.of(tester.element(key('add-aa'))).colorScheme;
-        // Alpha has A1 and A2 written and B1 planned: two parts filled, two
-        // empty, and every part an outlined capsule in the outline colour.
-        final fills = tester
-            .widgetList<FractionallySizedBox>(
-              find.descendant(
-                of: key('course-line-aa'),
-                matching: find.byType(FractionallySizedBox),
-              ),
-            )
-            .map((w) => w.widthFactor)
-            .toList();
-        expect(fills, <double?>[1, 1, 0, 0]);
-        for (var i = 0; i < 4; i++) {
-          final capsule = tester.widget<Container>(
-            find
-                .descendant(
-                  of: find.descendant(
-                    of: key('course-line-aa'),
-                    matching: key('course-segment-$i'),
-                  ),
-                  matching: find.byType(Container),
-                )
-                .first,
-          );
-          final border = (capsule.decoration! as BoxDecoration).border!;
-          expect(border.top.color, scheme.outline);
-        }
-        // No label under the bar, and no "Verified:" text row.
-        expect(
-          find.descendant(
-            of: key('course-line-aa'),
-            matching: find.byType(Text),
-          ),
-          findsNothing,
-        );
-        expect(find.textContaining(text.languagesVerifiedShort), findsNothing);
-        // Added chip on the added row only.
-        expect(
-          find.descendant(
-            of: key('add-aa'),
-            matching: find.text(text.languagesAdded),
-          ),
-          findsOneWidget,
-        );
-        expect(
-          find.descendant(
-            of: key('add-bb'),
-            matching: find.text(text.languagesAdded),
-          ),
-          findsNothing,
-        );
-        expect(tester.takeException(), isNull);
-      });
-
-      testWidgets('the flag says none, some and full by its shape; a tap '
-          'shows the tooltip', (tester) async {
-        await pumpList(tester, mode: mode);
-        final text = l10n(tester);
-        await seeAll(tester);
-        Finder glyph(String code, IconData icon) =>
-            find.descendant(of: key('flag-$code'), matching: find.byIcon(icon));
-        // None: outlined only. Full: solid only. Some: both, the solid one
-        // clipped to its start half.
-        expect(glyph('aa', Icons.flag_outlined), findsOneWidget);
-        expect(glyph('aa', Icons.flag), findsNothing);
-        expect(glyph('zz', Icons.flag), findsOneWidget);
-        expect(glyph('zz', Icons.flag_outlined), findsNothing);
-        expect(glyph('bb', Icons.flag_outlined), findsOneWidget);
-        expect(glyph('bb', Icons.flag), findsOneWidget);
-        expect(tester.getSize(key('flag-bb')), const Size.square(40));
-        // A tap shows a bubble, nothing else.
-        final bubble =
-            '${text.languagesVerifiedShort} '
-            '${text.languagesVerifiedSome}';
-        expect(find.text(bubble), findsNothing);
-        await tester.tap(key('flag-bb'));
-        await tester.pump();
-        await tester.pump(const Duration(milliseconds: 100));
-        expect(find.text(bubble), findsOneWidget);
-        expect(find.byType(BottomSheet), findsNothing);
-        // The bubble goes by itself.
-        await tester.pump(const Duration(seconds: 3));
-        await tester.pumpAndSettle();
-        expect(find.text(bubble), findsNothing);
-        expect(tester.takeException(), isNull);
-      });
-
-      testWidgets('a language marked `culture: false` has no culture bar and '
-          'its other bars keep their width, while one without the flag keeps '
-          'it even with no culture deck (#1629)', (tester) async {
-        await pumpList(
-          tester,
-          mode: mode,
-          views: <LanguageView>[
-            LanguageView(
-              lang('aa', 'Alpha', popular: true, hasCulture: false),
-              course('aa', 'Alpha', <B1Unit>[
-                written(Milestone.a1),
-                written(Milestone.a2),
-                planned(Milestone.b1),
-              ]),
-            ),
-            LanguageView(
-              lang('bb', 'Bravo', popular: true),
-              course('bb', 'Bravo', <B1Unit>[
-                written(Milestone.a1),
-                planned(Milestone.a2),
-                planned(Milestone.b1),
-              ]),
-            ),
-          ],
-        );
-        await seeAll(tester);
-        Finder segments(String code) => find.descendant(
-          of: key('course-line-$code'),
-          matching: find.byWidgetPredicate(
-            (w) =>
-                w.key is ValueKey<String> &&
-                (w.key! as ValueKey<String>).value.startsWith(
-                  'course-segment-',
-                ),
-          ),
-        );
-        expect(segments('aa'), findsNWidgets(3));
-        expect(segments('bb'), findsNWidgets(4));
-        // Three bars share the row the four shared: wider, not stretched
-        // past the row.
-        final row = tester.getSize(key('course-line-aa')).width;
-        final sum = tester
-            .widgetList<Widget>(segments('aa'))
-            .map((w) => tester.getSize(find.byWidget(w)).width)
-            .fold<double>(0, (a, b) => a + b);
-        expect(sum, lessThanOrEqualTo(row));
-      });
-
-      testWidgets('a screen reader reads each bar as how much of the course '
-          'is made, never as progress, and the flag with the longer text', (
-        tester,
-      ) async {
-        final handle = tester.ensureSemantics();
-        await pumpList(tester, mode: mode);
-        final text = l10n(tester);
-        await seeAll(tester);
-        final shares = <double>[1, 1, 0, 0];
-        final label = text.languagesCourseMadeLabel(
-          <String>[
-            for (final (i, name) in <String>[
-              'A1',
-              'A2',
-              'B1',
-              text.pickerLevelCulture,
-            ].indexed)
-              '$name ${text.commonPercent(shares[i])}',
-          ].join(text.commonListSeparator),
-        );
-        expect(find.bySemanticsLabel(label), findsOneWidget);
-        expect(label.toLowerCase(), isNot(contains('progress')));
-        expect(
-          find.bySemanticsLabel(
-            text.languagesVerifiedLabel(
-              text.languagesVerifiedSome.toLowerCase(),
-            ),
-          ),
-          findsOneWidget,
-        );
-        // A course with first words only says so.
-        expect(
-          find.bySemanticsLabel(text.languagesFirstWordsLabel),
-          findsWidgets,
-        );
-        handle.dispose();
-      });
-
-      testWidgets('Scripts and sounds rows have neither bar nor flag, and a '
-          'tap picks them', (tester) async {
-        final picked = <String>[];
-        await pumpList(tester, mode: mode, picked: picked);
-        await seeAll(tester);
-        expect(key('add-ipa'), findsOneWidget);
-        expect(key('course-line-ipa'), findsNothing);
-        expect(key('flag-ipa'), findsNothing);
-        await tester.tap(key('add-ipa'));
-        await tester.pumpAndSettle();
-        expect(picked, <String>['ipa']);
-      });
-
-      testWidgets('Coming soon opens on a tap, shows names only, and its rows '
-          'are not tappable', (tester) async {
-        final handle = tester.ensureSemantics();
-        final picked = <String>[];
-        await pumpList(tester, mode: mode, picked: picked);
-        final text = l10n(tester);
-        await seeAll(tester);
-        await tester.tap(key('languages-coming-soon'));
-        await tester.pumpAndSettle();
-        expect(key('soon-ee'), findsOneWidget);
-        expect(key('soon-gg'), findsOneWidget);
-        expect(
-          find.descendant(of: key('soon-gg'), matching: find.text('Gölf')),
-          findsOneWidget,
-        );
-        // Not a button: no chevron, no ink, no bar, no flag, no pick.
-        expect(
-          find.descendant(
-            of: key('soon-ee'),
-            matching: find.byIcon(Icons.chevron_right),
-          ),
-          findsNothing,
-        );
         expect(
           find.descendant(of: key('soon-ee'), matching: find.byType(InkWell)),
           findsNothing,
         );
         expect(key('flag-ee'), findsNothing);
-        expect(key('course-line-ee'), findsNothing);
         await tester.tap(key('soon-ee'), warnIfMissed: false);
         await tester.pumpAndSettle();
         expect(picked, isEmpty);
-        expect(
-          find.bySemanticsLabel(text.languagesNoCourseLabel('Echo')),
-          findsOneWidget,
-        );
-        // Folds again.
-        await tester.tap(key('languages-coming-soon'));
-        await tester.pumpAndSettle();
-        expect(key('soon-ee'), findsNothing);
-        handle.dispose();
-      });
-
-      testWidgets('a search shows the list, Popular matches first; names, '
-          'own names and aliases match; a match in Coming soon opens it', (
-        tester,
-      ) async {
-        await pumpList(tester, mode: mode);
-        final text = l10n(tester);
-        await search(tester, 'l');
-        // Off the tiles, onto the list, without tapping See all.
-        expect(find.text(text.languagesAddQuestion), findsNothing);
-        // Alpha, Delta and Zulu are popular, Charlie is not.
-        final order = <double>[
-          for (final c in <String>['aa', 'dd', 'zz', 'cc'])
-            top(tester, key('add-$c')),
-        ];
-        expect(order, orderedEquals(<double>[...order]..sort()));
-        expect(key('add-bb'), findsNothing);
-        await search(tester, 'dalm');
-        expect(key('add-dd'), findsOneWidget);
-        expect(key('add-zz'), findsNothing);
-        // Golf is in Coming soon, open without a tap, found by its own name
-        // without the accent.
-        await search(tester, 'golf');
-        expect(key('soon-gg'), findsOneWidget);
-        expect(key('add-aa'), findsNothing);
-        await search(tester, 'qqq');
-        expect(find.text(text.languagesAddNoMatch('qqq')), findsOneWidget);
         expect(tester.takeException(), isNull);
       });
 
-      testWidgets('the search keeps focus while typing on the first screen', (
-        tester,
-      ) async {
+      testWidgets('what "A language I read" hides is counted, and "Show '
+          'them" lists it', (tester) async {
+        await pumpList(
+          tester,
+          mode: mode,
+          views: <LanguageView>[
+            ...sampleViews(),
+            LanguageView(
+              lang('hh', 'Hotel'),
+              course('hh', 'Hotel', const <B1Unit>[], native: 'hi'),
+            ),
+          ],
+        );
+        final text = l10n(tester);
+        expect(find.text(text.finderHidden(1)), findsOneWidget);
+        expect(key('add-hh'), findsNothing);
+        await tapAt(tester, 'finder-show-hidden');
+        expect(key('add-hh'), findsOneWidget);
+        expect(find.text(text.finderHidden(1)), findsNothing);
+        expect(key('finder-chip-explained'), findsNothing);
+      });
+
+      testWidgets('a filter set in the sheet shows as a chip, which takes it '
+          'off', (tester) async {
+        await pumpList(tester, mode: mode);
+        final text = l10n(tester);
+        await filter(tester, <String>['finder-ready-3']);
+        expect(key('add-zz'), findsOneWidget);
+        expect(key('add-aa'), findsNothing);
+        expect(find.text('${text.filterReady}: B1'), findsOneWidget);
+        await tapAt(tester, 'finder-chip-ready');
+        expect(key('add-aa'), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      });
+
+      testWidgets('filters that keep nothing say so, and Clear filters takes '
+          'them back', (tester) async {
+        await pumpList(tester, mode: mode);
+        final text = l10n(tester);
+        await filter(tester, <String>['finder-kind-sign']);
+        expect(find.text(text.finderNone), findsOneWidget);
+        expect(find.text(text.finderWithout(6)), findsOneWidget);
+        await tapAt(tester, 'finder-clear');
+        expect(key('add-zz'), findsOneWidget);
+        expect(key('finder-chip-kind'), findsNothing);
+        expect(key('finder-chip-explained'), findsOneWidget);
+      });
+
+      testWidgets('the order is chosen in the filters', (tester) async {
+        await pumpList(tester, mode: mode);
+        final text = l10n(tester);
+        await filter(tester, <String>['finder-order-az']);
+        expect(
+          find.text('${text.finderCount(6)} · ${text.orderAz}'),
+          findsOneWidget,
+        );
+        expectOrder(tester, <String>['aa', 'bb', 'cc', 'dd', 'ff', 'zz']);
+      });
+
+      testWidgets('a search ignores the filters; names, own names and '
+          'aliases match', (tester) async {
+        await pumpList(tester, mode: mode);
+        final text = l10n(tester);
+        // Golf has no course, which the filter on leaves out; its own name
+        // matches without the accent.
+        await search(tester, 'golf');
+        expect(key('soon-gg'), findsOneWidget);
+        expect(key('finder-filters'), findsNothing);
+        expect(find.text(text.finderCount(1)), findsOneWidget);
+        await search(tester, 'dalm');
+        expect(key('add-dd'), findsOneWidget);
+        expect(key('add-zz'), findsNothing);
+        await search(tester, 'qqq');
+        expect(find.text(text.finderNoName('qqq')), findsOneWidget);
+        expect(find.text(text.finderTryOther), findsOneWidget);
+        await search(tester, '');
+        expect(key('finder-filters'), findsOneWidget);
+        expect(tester.takeException(), isNull);
+      });
+
+      testWidgets('the search keeps focus while typing', (tester) async {
         await pumpList(tester, mode: mode);
         await tester.tap(key('languages-add-search'));
         await tester.pump();
@@ -714,69 +496,122 @@ languages:
         expect(find.text('al'), findsOneWidget);
       });
 
-      testWidgets('a popular language with no course is no tile', (
+      testWidgets('a tap picks; an added one says Learning where it opens its '
+          'page, and is ticked where chosen', (tester) async {
+        final picked = <String>[];
+        await pumpList(
+          tester,
+          mode: mode,
+          added: <String>{'bb'},
+          picked: picked,
+          opensAdded: true,
+        );
+        final text = l10n(tester);
+        Finder on(String code, Finder what) =>
+            find.descendant(of: key('add-$code'), matching: what);
+        expect(on('bb', find.text(text.languagesPillLearning)), findsOneWidget);
+        expect(on('bb', find.byIcon(Icons.chevron_right)), findsOneWidget);
+        expect(on('dd', find.byIcon(Icons.add)), findsOneWidget);
+        await tapAt(tester, 'add-dd');
+        expect(picked, <String>['dd']);
+        await pumpList(tester, mode: mode, added: <String>{'bb'});
+        expect(on('bb', find.byIcon(Icons.check)), findsOneWidget);
+        expect(on('bb', find.text(text.languagesPillLearning)), findsNothing);
+        expect(tester.takeException(), isNull);
+      });
+
+      testWidgets('the flag says none, some and full by its shape; a tap '
+          'shows the tooltip and picks nothing', (tester) async {
+        final picked = <String>[];
+        final handle = tester.ensureSemantics();
+        await pumpList(tester, mode: mode, picked: picked);
+        final text = l10n(tester);
+        Finder glyph(String code, IconData icon) =>
+            find.descendant(of: key('flag-$code'), matching: find.byIcon(icon));
+        // None: outlined only. Full: solid only. Some: both, the solid one
+        // clipped to its start half.
+        expect(glyph('aa', Icons.flag_outlined), findsOneWidget);
+        expect(glyph('aa', Icons.flag), findsNothing);
+        expect(glyph('zz', Icons.flag), findsOneWidget);
+        expect(glyph('zz', Icons.flag_outlined), findsNothing);
+        expect(glyph('bb', Icons.flag_outlined), findsOneWidget);
+        expect(glyph('bb', Icons.flag), findsOneWidget);
+        expect(tester.getSize(key('flag-bb')), const Size.square(40));
+        expect(
+          find.bySemanticsLabel(
+            text.languagesVerifiedLabel(
+              text.languagesVerifiedSome.toLowerCase(),
+            ),
+          ),
+          findsOneWidget,
+        );
+        // A tap shows a bubble, nothing else.
+        final bubble =
+            '${text.languagesVerifiedShort} '
+            '${text.languagesVerifiedSome}';
+        expect(find.text(bubble), findsNothing);
+        await tester.tap(key('flag-bb'));
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 100));
+        expect(find.text(bubble), findsOneWidget);
+        expect(picked, isEmpty);
+        // The bubble goes by itself.
+        await tester.pump(const Duration(seconds: 3));
+        await tester.pumpAndSettle();
+        expect(find.text(bubble), findsNothing);
+        expect(tester.takeException(), isNull);
+        handle.dispose();
+      });
+
+      testWidgets('a script has no flag and no level, and a tap picks it', (
         tester,
       ) async {
-        final views = <LanguageView>[
-          ...sampleViews(),
-          LanguageView(lang('hh', 'Hotel', popular: true), null),
-        ];
-        await pumpList(tester, mode: mode, views: views);
-        expect(key('tile-hh'), findsNothing);
-        expect(key('tile-zz'), findsOneWidget);
-      });
-
-      testWidgets('Coming soon can be closed during a search', (tester) async {
-        await pumpList(tester, mode: mode);
-        await search(tester, 'golf');
-        expect(key('soon-gg'), findsOneWidget);
-        await tester.tap(key('languages-coming-soon'));
-        await tester.pumpAndSettle();
-        expect(key('soon-gg'), findsNothing);
-      });
-
-      testWidgets('tapping a row picks that language; Back from the list goes '
-          'back to the tiles', (tester) async {
         final picked = <String>[];
-        await pumpList(tester, mode: mode, picked: picked);
-        await seeAll(tester);
-        await tester.tap(key('add-cc'));
-        await tester.pumpAndSettle();
-        expect(picked, <String>['cc']);
-        await tester.binding.handlePopRoute();
-        await tester.pumpAndSettle();
-        expect(find.text(l10n(tester).languagesAddQuestion), findsOneWidget);
+        await pumpList(
+          tester,
+          mode: mode,
+          picked: picked,
+          views: <LanguageView>[
+            LanguageView(
+              lang('ipa', 'IPA', family: 'constructed'),
+              course('ipa', 'IPA', const <B1Unit>[]),
+            ),
+          ],
+        );
+        expect(key('flag-ipa'), findsNothing);
+        expect(find.text(l10n(tester).readyFirstWords), findsNothing);
+        await tapAt(tester, 'add-ipa');
+        expect(picked, <String>['ipa']);
       });
     });
   }
 
   group('at 1.4x text on a 360 dp phone', () {
-    testWidgets('the tiles and the list hold Telugu, Hindustani and Bengali '
-        'names without overflow', (tester) async {
+    testWidgets('the rows, the whole list and the filters hold the real names '
+        'without overflow', (tester) async {
       await pumpList(tester, views: realViews(), height: 800);
-      for (final c in <String>['te', 'hi', 'bn']) {
-        expect(key('tile-$c'), findsOneWidget);
-      }
+      expect(key('add-es'), findsOneWidget);
       expect(tester.takeException(), isNull);
-      // The link is below the fold of a 800 dp phone.
+      await tapAt(tester, 'finder-chip-explained');
       await tester.scrollUntilVisible(
-        key('languages-see-all'),
-        300,
-        scrollable: find.byType(Scrollable).first,
-      );
-      await seeAll(tester);
-      await tester.scrollUntilVisible(
-        key('languages-coming-soon'),
+        key('finder-more'),
         500,
         scrollable: find.byType(Scrollable).first,
       );
-      await tester.tap(key('languages-coming-soon'));
-      await tester.pumpAndSettle();
-      // The whole list, scrolled through, Coming soon open.
-      for (var i = 0; i < 30; i++) {
+      await tapAt(tester, 'finder-more');
+      for (var i = 0; i < 40; i++) {
         await tester.drag(find.byType(ListView), const Offset(0, -1500));
         await tester.pump();
       }
+      expect(tester.takeException(), isNull);
+      for (var i = 0; i < 40; i++) {
+        await tester.drag(find.byType(ListView), const Offset(0, 1500));
+        await tester.pump();
+      }
+      await tester.pumpAndSettle();
+      await tapAt(tester, 'finder-filters');
+      await tapAt(tester, 'finder-on-phone');
+      await tapAt(tester, 'finder-show');
       expect(tester.takeException(), isNull);
     });
   });
@@ -822,6 +657,9 @@ languages:
       testWidgets('the i dialog says "Verified by native speakers" with the '
           'state ${v.name} and its sentence', (tester) async {
         await pumpLanguages(tester, listWith(v));
+        await scrollListTo(tester, key('language-es'));
+        await tester.ensureVisible(key('language-es'));
+        await tester.pumpAndSettle();
         await tester.tap(key('language-es'));
         await tester.pumpAndSettle();
         await scrollListTo(tester, key('languages-details'));
@@ -863,31 +701,17 @@ languages:
       });
     }
 
-    testWidgets('the Languages rows carry no flag, the filters scroll edge '
-        'masked and start at 16, where the rows and the skill key do', (
-      tester,
-    ) async {
+    testWidgets('the Languages page carries no flag, and a course card keeps '
+        '16 at each side', (tester) async {
       await pumpLanguages(tester, listWith(NativeVerification.full));
+      await scrollListTo(tester, key('language-es'));
       expect(find.byType(VerificationFlagButton), findsNothing);
       expect(find.byType(VerificationFlag), findsNothing);
-      // The Learning, Know, Speak chips; the key wraps, all of it on the
-      // screen.
-      expect(find.byType(FadedScrollRow), findsOneWidget);
-      final text = l10nOf(tester);
       final width =
           tester.view.physicalSize.width / tester.view.devicePixelRatio;
-      for (final entry in <String>[
-        text.languagesKeyBoth,
-        text.languagesKeyLevel,
-      ]) {
-        final rect = tester.getRect(find.text(entry));
-        expect(rect.left, greaterThanOrEqualTo(16), reason: entry);
-        expect(rect.right, lessThanOrEqualTo(width - 16), reason: entry);
-      }
-      final chip = tester.getTopLeft(key('filter-learning')).dx;
-      final row = tester.getTopLeft(key('language-es')).dx;
-      expect(chip, 16);
-      expect(chip, row);
+      final band = tester.getRect(key('language-es'));
+      expect(band.left, 16);
+      expect(band.right, width - 16);
       expect(tester.takeException(), isNull);
     });
   });

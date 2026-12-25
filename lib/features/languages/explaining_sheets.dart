@@ -20,11 +20,13 @@ import '../../ui/language_name.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/snack.dart';
 import '../downloads/download_text.dart';
+import 'language_names.dart';
 import 'skill_sliders.dart';
 
 /// [code] as a language that is known or explains: its own name, Hindi and
 /// never Hindustani.
 String explainerName(AppState state, List<SpokenLanguage> all, String code) {
+  if (shippedName(code) case final name?) return name;
   final spoken = all.where((l) => l.code == code).firstOrNull;
   if (spoken != null && spoken.ownName.isNotEmpty) return spoken.ownName;
   final named = state.languages.where((l) => l.code == code).firstOrNull;
@@ -44,9 +46,33 @@ String courseName(
       code,
 );
 
+/// The title of a course's page and sheets, "తెలుగు · तेलुगु": [languageTitle]
+/// with its name in the language its lessons are in.
+String courseTitle(
+  AppLocalizations l10n,
+  AppState state,
+  List<SpokenLanguage> all,
+  String code,
+) {
+  final language = all.where((l) => l.code == code).firstOrNull;
+  if (language == null) return courseName(l10n, state, all, code);
+  return languageTitle(
+    l10n,
+    language,
+    state.standingOf(language),
+    nameInLessons(
+      l10n,
+      state.courseNative(code) ??
+          state.settings.courseUse(code) ??
+          state.usualExplaining,
+      code,
+      language.name,
+    ),
+  );
+}
+
 /// A language's page or sheet title: its own name, in the one script lessons
-/// practise where there is one, then [named], its name in the interface
-/// language.
+/// practise where there is one, then [named], its name in another language.
 String languageTitle(
   AppLocalizations l10n,
   SpokenLanguage? language,
@@ -287,16 +313,6 @@ class _ExplainSheetState extends State<_ExplainSheet> {
     }
   }
 
-  String _courseTitle(AppLocalizations l10n, String course) {
-    final language = widget.all.where((l) => l.code == course).firstOrNull;
-    return languageTitle(
-      l10n,
-      language,
-      language == null ? null : _state.standingOf(language),
-      courseName(l10n, _state, widget.all, course),
-    );
-  }
-
   /// "All 34 units", or how many there are and what fills the rest.
   String _covers(AppLocalizations l10n, String course, String code) {
     final option = _state
@@ -456,8 +472,14 @@ class _ExplainSheetState extends State<_ExplainSheet> {
     final state = _state;
     final counts = state.explainingCounts();
     final total = state.learningCodes.length;
+    final codes = _teaching();
+    final usual = state.usualExplaining;
     return <Widget>[
-      for (final code in _teaching())
+      // The one chosen now first.
+      for (final code in <String>[
+        if (codes.contains(usual)) usual,
+        ...codes.where((c) => c != usual),
+      ])
         if ((counts[code] ?? 0) == 0)
           _deadRow(_name(code), l10n.explainUnsupported)
         else
@@ -502,11 +524,15 @@ class _ExplainSheetState extends State<_ExplainSheet> {
                   (made.contains(state.usualExplaining)
                       ? _same
                       : state.courseNative(course));
+        // "Tamil (English)": the courses that keep their own choice.
         final ownStay = <String>[
           if (course == null)
             for (final c in state.learningCodes)
-              if (state.settings.courseNative(c) != null)
-                courseName(l10n, state, widget.all, c),
+              if (state.settings.courseNative(c) case final chosenFor?)
+                l10n.commonLanguageWithCode(
+                  courseName(l10n, state, widget.all, c),
+                  _name(chosenFor),
+                ),
         ];
         return SingleChildScrollView(
           padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 16),
@@ -525,7 +551,7 @@ class _ExplainSheetState extends State<_ExplainSheet> {
                           course == null
                               ? l10n.explainedIn
                               : l10n.explainSheetTitle(
-                                  _courseTitle(l10n, course),
+                                  courseTitle(l10n, state, widget.all, course),
                                 ),
                           style: theme.textTheme.titleLarge,
                         ),
@@ -551,7 +577,15 @@ class _ExplainSheetState extends State<_ExplainSheet> {
                   style: muted,
                 ),
                 if (ownStay.isNotEmpty)
-                  Text(l10n.explainOwnStay(ownStay.join(', ')), style: muted),
+                  Text(
+                    l10n.explainOwnStay(
+                      <String>[
+                        ownStay.take(3).join(l10n.commonListSeparator),
+                        if (ownStay.length > 3) '+${ownStay.length - 3}',
+                      ].join(' '),
+                    ),
+                    style: muted,
+                  ),
               ],
               const SizedBox(height: 12),
               RadioGroup<String>(
@@ -568,20 +602,23 @@ class _ExplainSheetState extends State<_ExplainSheet> {
               if (course != null)
                 Padding(
                   padding: const EdgeInsetsDirectional.only(top: 8),
-                  child: TextButton.icon(
-                    key: const ValueKey<String>('explain-every'),
-                    style: TextButton.styleFrom(
-                      minimumSize: const Size(48, 48),
-                    ),
-                    onPressed: () =>
-                        showUsualExplainSheet(context, all: widget.all),
-                    icon: const Icon(Icons.school_outlined),
-                    label: Row(
-                      mainAxisSize: MainAxisSize.min,
-                      children: <Widget>[
-                        Flexible(child: Text(l10n.explainEvery)),
-                        const Icon(Icons.chevron_right),
-                      ],
+                  child: Align(
+                    alignment: AlignmentDirectional.centerStart,
+                    child: TextButton.icon(
+                      key: const ValueKey<String>('explain-every'),
+                      style: TextButton.styleFrom(
+                        minimumSize: const Size(48, 48),
+                      ),
+                      onPressed: () =>
+                          showUsualExplainSheet(context, all: widget.all),
+                      icon: const Icon(Icons.school_outlined),
+                      label: Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: <Widget>[
+                          Flexible(child: Text(l10n.explainEvery)),
+                          const Icon(Icons.chevron_right),
+                        ],
+                      ),
                     ),
                   ),
                 ),

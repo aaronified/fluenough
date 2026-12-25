@@ -70,6 +70,20 @@ class LanguagesList(unittest.TestCase):
              "Marathi", "Kannada", "Japanese"],
         )
 
+    def test_every_entry_says_its_region_and_ancient_is_a_boolean(self) -> None:
+        # What the filters of Add a language read; the app's languageRegions.
+        dart = (REPO / "lib" / "core" / "data" / "spoken_languages.dart").read_text("utf-8")
+        listed = re.search(r"const List<String> languageRegions = <String>\[(.*?)\];", dart, re.S)
+        regions = set(re.findall(r"'(\w+)'", listed.group(1)))
+        self.assertEqual(
+            regions,
+            {"south_asia", "east_asia", "west_asia_africa", "europe", "americas", "none"},
+        )
+        for entry in self.langs:
+            with self.subTest(code=entry["code"]):
+                self.assertIn(entry.get("region"), regions)
+                self.assertIsInstance(entry.get("ancient", False), bool)
+
     def test_codes_are_unique(self) -> None:
         codes = [e["code"] for e in self.langs]
         self.assertEqual(len(codes), len(set(codes)))

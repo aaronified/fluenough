@@ -1,7 +1,7 @@
 // The Languages screen after the menu rework (docs/mockups/menu-and-report,
-// approved 2026-11-16): Settings' Your languages opens the list at once, the
-// switches and the open items are in its three-dot menu, Your decks is a row
-// below the list, and Learn from is in a language's own sheet.
+// approved 2026-11-16): Settings' Your languages opens the page at once, the
+// switches and the open items are in its three-dot menu, Your decks is in the
+// Deck updates sheet, and what explains a course is on its card and its page.
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/course_explaining.dart';
 import 'package:fluenough/app/deck_catalog.dart';
@@ -111,10 +111,19 @@ void main() {
     expect(find.byIcon(Icons.more_vert), findsOneWidget);
   });
 
-  testWidgets('the bar has the add button and the three dots, and no bug '
-      'icon', (tester) async {
+  testWidgets('the bar has the three dots and no bug icon, and Add is by '
+      'Learning', (tester) async {
     await _pump(tester);
-    expect(find.byIcon(Icons.add), findsWidgets);
+    expect(
+      find.descendant(
+        of: find.byType(AppBar),
+        matching: find.byIcon(Icons.add),
+      ),
+      findsNothing,
+    );
+    final add = find.byKey(const ValueKey<String>('languages-add'));
+    await scrollListTo(tester, add);
+    expect(add, findsOneWidget);
     expect(find.byIcon(Icons.more_vert), findsOneWidget);
     expect(find.byIcon(Icons.bug_report_outlined), findsNothing);
     await tester.longPress(find.byIcon(Icons.more_vert));
@@ -141,8 +150,7 @@ void main() {
       tester.getTopLeft(_item('research')).dy,
       greaterThan(tester.getTopLeft(_item('fact')).dy),
     );
-    // Your decks is the row under the list, outside the menu.
-    expect(find.text(l10n.settingsRowDecks), findsOneWidget);
+    // Your decks is in the Deck updates sheet, not the menu.
     for (final key in <String>['fact', 'research', 'adult']) {
       expect(
         find.descendant(
@@ -152,7 +160,6 @@ void main() {
         findsNothing,
       );
     }
-    expect(find.text(l10n.nativeChoiceTitle('Spanish')), findsNothing);
     expect(tester.takeException(), isNull);
   });
 
@@ -274,23 +281,26 @@ void main() {
     expect(find.byType(ResearchPage), findsOneWidget);
   });
 
-  testWidgets('Your decks is a full-width row below the languages, with a '
-      'link icon, and opens the decks page', (tester) async {
+  testWidgets('Your decks is a full-width row of the Deck updates sheet, with '
+      'a link icon, and opens the decks page', (tester) async {
     await _pump(tester);
     final l10n = _l10n(tester);
-    final row = find.byKey(const ValueKey<String>('languages-your-decks'));
-    await tester.ensureVisible(row);
+    final updates = find.byKey(
+      const ValueKey<String>('languages-deck-updates'),
+    );
+    await scrollListTo(tester, updates);
+    await tester.ensureVisible(updates);
     await tester.pumpAndSettle();
-    expect(find.text(l10n.settingsSumDecks(0)), findsOneWidget);
+    await tester.tap(updates);
+    await tester.pumpAndSettle();
+    final row = find.byKey(const ValueKey<String>('languages-your-decks'));
     expect(
-      find.descendant(of: row, matching: find.byIcon(Icons.open_in_new)),
+      find.descendant(of: row, matching: find.text(l10n.settingsSumDecks(0))),
       findsOneWidget,
     );
     expect(
-      tester.getTopLeft(row).dy,
-      greaterThan(
-        tester.getTopLeft(find.byKey(const ValueKey<String>('language-es'))).dy,
-      ),
+      find.descendant(of: row, matching: find.byIcon(Icons.open_in_new)),
+      findsOneWidget,
     );
     expect(tester.getSize(row).width, greaterThan(300));
     await tester.tap(row);
@@ -298,8 +308,8 @@ void main() {
     expect(find.byType(YourDecksPage), findsOneWidget);
   });
 
-  testWidgets('what explains the lessons is on the language page, not in '
-      'the menu, and its sheet offers each course', (tester) async {
+  testWidgets('what explains the lessons is on the page, not in the menu, and '
+      'the language page\'s sheet offers each course', (tester) async {
     usePhone(tester);
     final state = AppState.test(
       decks: MemoryDeckSource(hindi(bengali: const <String>{'a'})),
@@ -318,11 +328,12 @@ void main() {
     final l10n = _l10n(tester);
     // Not in the menu.
     await _openMenu(tester);
-    expect(find.text(l10n.nativeChoiceTitle('Hindi')), findsNothing);
+    expect(find.text(l10n.explainedIn), findsOneWidget, reason: 'the page');
     await tester.tapAt(const Offset(5, 5));
     await tester.pumpAndSettle();
 
     final language = find.byKey(const ValueKey<String>('language-hi'));
+    await scrollListTo(tester, language);
     await tester.ensureVisible(language);
     await tester.pumpAndSettle();
     await tester.tap(language);
@@ -344,6 +355,9 @@ void main() {
   ) async {
     await _pump(tester);
     final language = find.byKey(const ValueKey<String>('language-es'));
+    await scrollListTo(tester, language);
+    await tester.ensureVisible(language);
+    await tester.pumpAndSettle();
     await tester.tap(language);
     await tester.pumpAndSettle();
     final row = find.byKey(const ValueKey<String>('languages-explained'));

@@ -47,6 +47,8 @@ class SpokenLanguage {
     this.popular = false,
     this.hasCulture = true,
     this.isPrivate = false,
+    this.region,
+    this.ancient = false,
   });
 
   /// The same code decks use for `native.code`, such as `bn`.
@@ -222,12 +224,38 @@ class SpokenLanguage {
   /// Hindustani (#623).
   final List<String> aliases;
 
-  /// Whether [query] is in its English name, its own name, an alias or one of
-  /// [names] (its names in the interface languages), as [NameSearch] reads
-  /// them.
+  /// Where it is from (`region`, one of [languageRegions]), for Add a
+  /// language's filter. Null for a language the list does not place, such as
+  /// a private one.
+  final String? region;
+
+  /// Whether it is no longer spoken as it is taught (`ancient: true`), such
+  /// as Latin or Sumerian: Add a language's "Kind" filter lists it apart.
+  final bool ancient;
+
+  /// Whether [query] is in its English name, its own name (in any of its
+  /// scripts), an alias or one of [names] (its names in the interface
+  /// languages), as [NameSearch] reads them.
   bool matches(String query, {Iterable<String> names = const <String>[]}) =>
-      NameSearch.matches(query, <String>[name, ownName, ...aliases, ...names]);
+      NameSearch.matches(query, <String>[
+        name,
+        ownName,
+        ...ownNames.values,
+        ...aliases,
+        ...names,
+      ]);
 }
+
+/// The values of `region` in `assets/languages.yaml`: `none` for an invented
+/// language or a notation, which is from no one place.
+const List<String> languageRegions = <String>[
+  'south_asia',
+  'east_asia',
+  'west_asia_africa',
+  'europe',
+  'americas',
+  'none',
+];
 
 /// The scripts [answers] says the learner reads, each with the languages,
 /// by code and in [all]'s order, that it was said for (#554). A script read
@@ -421,6 +449,26 @@ bool _popular(Object? item, int i) {
   return value;
 }
 
+/// An entry's `region`, one of [languageRegions]; absent is none given.
+String? _region(Object? item, int i) {
+  final value = item is YamlMap ? item['region'] : null;
+  if (value == null) return null;
+  if (value is! String || !languageRegions.contains(value)) {
+    throw FormatException('languages[$i]: region is malformed');
+  }
+  return value;
+}
+
+/// Whether an entry says `ancient: true`; absent or `false` is not.
+bool _ancient(Object? item, int i) {
+  final value = item is YamlMap ? item['ancient'] : null;
+  if (value == null) return false;
+  if (value is! bool) {
+    throw FormatException('languages[$i]: ancient is malformed');
+  }
+  return value;
+}
+
 final _code = RegExp(r'^[a-z]{2,3}$');
 final _iso = RegExp(r'^[a-z]{3}$');
 
@@ -506,6 +554,8 @@ List<SpokenLanguage> parseSpokenLanguages(String text) {
         verification: _verification(item, i),
         popular: _popular(item, i),
         hasCulture: _hasCulture(item, i),
+        region: _region(item, i),
+        ancient: _ancient(item, i),
       ),
     );
   }

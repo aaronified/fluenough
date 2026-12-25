@@ -8,12 +8,14 @@ import 'dart:io';
 import 'dart:ui' show Locale;
 
 import 'package:fluenough/app/app_state.dart';
+import 'package:fluenough/app/course_explaining.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/deck_downloads.dart';
 import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/core/decks/deck_fetch.dart';
 import 'package:fluenough/core/decks/deck_index.dart';
+import 'package:fluenough/core/languages/explaining.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'support/deck_remote.dart';
@@ -366,6 +368,44 @@ void main() {
       await _quiet(state);
       expect(state.settings.courseUse('hi'), 'en');
       expect(phone.files, contains(_enA));
+      expect(phone.files, isNot(contains(_bnA)));
+    });
+
+    test(
+      'going back to the usual language drops the change that waits',
+      () async {
+        final state = await _app(remote, phone);
+        remote.failAll = FetchFailure.offline;
+        state.chooseNative('hi', 'bn');
+        await _until(() => state.deckDownloads!.failureOf('hi') != null);
+        state.followUsualExplaining('hi');
+        expect(state.settings.courseNext('hi'), isNull);
+        remote.failAll = null;
+        await state.retryWaiting();
+        await _quiet(state);
+        expect(state.settings.courseUse('hi'), 'en');
+        expect(phone.files, isNot(contains(_bnA)));
+      },
+    );
+
+    test('Move, on reading a language less well, takes back the wait for '
+        'it', () async {
+      final state = await _app(remote, phone);
+      remote.failAll = FetchFailure.offline;
+      state.chooseUsualExplaining('bn');
+      await _until(() => state.deckDownloads!.failureOf('hi') != null);
+      await _quiet(state);
+      expect(state.settings.courseUse('hi'), 'en');
+      expect(state.settings.courseNext('hi'), 'bn');
+
+      final move = state.explainingMoveFor('bn', ReadLevel.little)!;
+      expect(move.moved, <String, String>{'hi': 'en'});
+      state.applyExplainingMove(move);
+      expect(state.settings.courseNext('hi'), isNull);
+      remote.failAll = null;
+      await state.retryWaiting();
+      await _quiet(state);
+      expect(state.settings.courseUse('hi'), 'en');
       expect(phone.files, isNot(contains(_bnA)));
     });
 

@@ -381,29 +381,7 @@ void main() {
         state: await app(tester),
       );
       final text = l10n(tester);
-      // On the first screen the tile says which app the course needs.
-      final hi = find.byKey(const ValueKey<String>('tile-hi'));
-      expect(
-        find.descendant(
-          of: hi,
-          matching: find.text(text.appUpdateNeeded('0.7.1')),
-        ),
-        findsOneWidget,
-      );
-      // A language with no requirement shows none.
-      final es = find.byKey(const ValueKey<String>('tile-es'));
-      expect(
-        find.descendant(of: es, matching: find.textContaining('Needs app')),
-        findsNothing,
-      );
-      // Tapping the greyed tile opens the release page, not the language's.
-      await tester.tap(hi);
-      await tester.pumpAndSettle();
-      expect(links.asked, <String>[AppLinks.latestRelease]);
-      expect(find.byType(LanguagePage), findsNothing);
-      // The full list's row says it too, with the action.
-      await tester.tap(find.byKey(const ValueKey<String>('languages-see-all')));
-      await tester.pumpAndSettle();
+      // The row says which app the course needs, and what to do.
       final row = find.byKey(const ValueKey<String>('add-hi'));
       expect(
         find.descendant(
@@ -416,12 +394,16 @@ void main() {
         find.descendant(of: row, matching: find.text(text.appUpdateAction)),
         findsOneWidget,
       );
+      // A language with no requirement shows none.
+      final es = find.byKey(const ValueKey<String>('add-es'));
+      expect(
+        find.descendant(of: es, matching: find.textContaining('Needs app')),
+        findsNothing,
+      );
+      // Tapping the greyed row opens the release page, and nothing is learned.
       await tester.tap(row);
       await tester.pumpAndSettle();
-      expect(links.asked, <String>[
-        AppLinks.latestRelease,
-        AppLinks.latestRelease,
-      ]);
+      expect(links.asked, <String>[AppLinks.latestRelease]);
       expect(find.byType(LanguagePage), findsNothing);
       expect(tester.takeException(), isNull);
     });

@@ -8,13 +8,50 @@ import 'app_update_needed.dart';
 import 'download_text.dart';
 import 'language_download_row.dart';
 
-/// The top of Languages I'm learning (#467, #626), which took over from the
-/// Deck downloads page: one contextual button, "Check for deck updates"
+/// What the deck update check last found, or is doing, in one line: the
+/// updates waiting, else that GitHub is being asked (or [checking]), why it
+/// could not be asked, or when it last was.
+String deckUpdateStatus(
+  BuildContext context,
+  DeckDownloads downloads, {
+  Map<String, String> names = const <String, String>{},
+  bool checking = false,
+}) {
+  final l10n = AppLocalizations.of(context)!;
+  final material = MaterialLocalizations.of(context);
+  final checked = downloads.checkedAt;
+  final found = downloads.updates.keys.toList()..sort();
+  if (found.isNotEmpty) {
+    return l10n.deckDownloadsFound(
+      found.length,
+      <String>[
+        for (final code in found)
+          l10n.languageNameOf(code, names[code] ?? code),
+      ].join(l10n.commonListSeparator),
+      formatSize(l10n, downloads.updateBytes),
+    );
+  }
+  if (checking || downloads.indexStatus == IndexStatus.loading) {
+    return l10n.deckDownloadsAsking;
+  }
+  if (downloads.indexStatus == IndexStatus.failed) {
+    return downloadFailureText(l10n, downloads.indexFailure);
+  }
+  if (checked == null) return l10n.deckDownloadsNeverChecked;
+  return l10n.deckDownloadsChecked(
+    '${material.formatMediumDate(checked)}'
+    '${l10n.commonListSeparator}'
+    '${material.formatTimeOfDay(TimeOfDay.fromDateTime(checked))}',
+  );
+}
+
+/// The deck update controls of the Languages page's Deck updates sheet (#467,
+/// #626), which took over from the Deck downloads page: one contextual button, "Check for deck updates"
 /// until updates are found, "Checking…" while GitHub is asked, then "Update
 /// all (N)" (owner, 2026-10-18); a line under it saying when GitHub was last
 /// asked or what was found, and how many new decks need an app update
-/// (ADR-0052); and the switch for checking by itself. Each language's own
-/// row is on its row.
+/// (ADR-0052); and the switch for checking by itself. Each course's download
+/// is on its card.
 class DeckUpdateControls extends StatefulWidget {
   const DeckUpdateControls({
     super.key,
@@ -52,33 +89,14 @@ class _DeckUpdateControlsState extends State<DeckUpdateControls> {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final downloads = widget.downloads;
-    final material = MaterialLocalizations.of(context);
-    final checked = downloads.checkedAt;
     final found = downloads.updates.keys.toList()..sort();
     final checking = _checking || downloads.indexStatus == IndexStatus.loading;
-    final String say;
-    if (found.isNotEmpty) {
-      say = l10n.deckDownloadsFound(
-        found.length,
-        <String>[
-          for (final code in found)
-            l10n.languageNameOf(code, widget.names[code] ?? code),
-        ].join(l10n.commonListSeparator),
-        formatSize(l10n, downloads.updateBytes),
-      );
-    } else if (checking) {
-      say = l10n.deckDownloadsAsking;
-    } else if (downloads.indexStatus == IndexStatus.failed) {
-      say = downloadFailureText(l10n, downloads.indexFailure);
-    } else if (checked == null) {
-      say = l10n.deckDownloadsNeverChecked;
-    } else {
-      say = l10n.deckDownloadsChecked(
-        '${material.formatMediumDate(checked)}'
-        '${l10n.commonListSeparator}'
-        '${material.formatTimeOfDay(TimeOfDay.fromDateTime(checked))}',
-      );
-    }
+    final say = deckUpdateStatus(
+      context,
+      downloads,
+      names: widget.names,
+      checking: _checking,
+    );
     final button = found.isNotEmpty
         ? FilledButton.icon(
             key: const ValueKey<String>('update-all'),
