@@ -6,7 +6,7 @@ language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", 
 native: { code: "bn", iso639_3: "ben", name: "Bengali" }
 license: "CC-BY-SA-4.0"
 source: "Written for this course"
-description: "ছোট গ্রামের একটি মেয়েকে নিয়ে লেখা উপন্যাসের পিছনের মলাটের পরিচিতি। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+description: "ছোট গ্রামের একটা মেয়েকে নিয়ে লেখা উপন্যাসের পিছনের মলাটের পরিচিতি। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
 tags: ["reading", "beginner", "unreviewed"]
 passages:
   - id: "mr-book-blurb"
@@ -31,7 +31,7 @@ passages:
       - id: "mr-7333"
         prompt: { en: "Who is the story about?", bn: "গল্পটা কাকে নিয়ে?" }
         options:
-          - { en: "A girl", bn: "একটি মেয়ে" }
+          - { en: "A girl", bn: "একটা মেয়ে" }
           - { en: "A teacher", bn: "একজন শিক্ষক" }
           - { en: "A farmer", bn: "একজন চাষি" }
         answer: 1
