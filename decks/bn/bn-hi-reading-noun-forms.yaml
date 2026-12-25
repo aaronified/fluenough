@@ -1,0 +1,78 @@
+schema: 1
+id: "bn-hi-reading-noun-forms"
+name: "पढ़ना: कहीं आना-जाना"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-way-to-school"
+    title: "लोग कहाँ जाते हैं, और किसके साथ"
+    theme: "places"
+    sentences:
+      - text: "আমি বন্ধুর সঙ্গে যাই।"
+        reading: "āmi bondhur śôṅge jāi."
+        ipa: "ami bond̪ʱur ʃɔŋɡe dʒai"
+      - text: "আমি বাড়ি থেকে আসি।"
+        reading: "āmi bāṛi theke āsi."
+        ipa: "ami baɽi t̪ʰeke asi"
+      - text: "ভাই মায়ের সঙ্গে যায়।"
+        reading: "bhāi māyer śôṅge jāy."
+        ipa: "bʱai majer ʃɔŋɡe dʒaj"
+      - text: "বোন বাড়িতে থাকে।"
+        reading: "bon bāṛite thāke."
+        ipa: "bon baɽit̪e t̪ʰake"
+      - text: "বাবা অফিস থেকে আসেন।"
+        reading: "bābā ôphis theke āsen."
+        ipa: "baba ɔpʰis t̪ʰeke asen"
+    questions:
+      - id: "bn-5312"
+        prompt: { en: "The speaker goes out with a friend.", hi: "बोलने वाला एक दोस्त के साथ जाता है।" }
+        answer: true
+      - id: "bn-5313"
+        prompt: { en: "Which word means 'at home'?", hi: "किस शब्द का मतलब 'घर पर' है?" }
+        options:
+          - { en: "অফিসে (ôphise)", hi: "অফিসে (ôphise)" }
+          - { en: "বাড়িতে (bāṛite)", hi: "বাড়িতে (bāṛite)" }
+        answer: 2
+      - id: "bn-5314"
+        prompt: { en: "Who does the speaker go with?", hi: "बोलने वाला किसके साथ जाता है?" }
+        options:
+          - { en: "A friend", hi: "एक दोस्त के साथ" }
+          - { en: "A teacher", hi: "एक शिक्षक के साथ" }
+        answer: 1
+  - id: "bn-school-notice"
+    title: "एक सूचना: कहाँ और कब आना है"
+    theme: "family"
+    sentences:
+      - text: "সকালে বাড়িতে আসুন।"
+        reading: "sôkāle bāṛite āśun."
+        ipa: "sɔkale baɽit̪e aʃun"
+      - text: "বাবার সঙ্গে আসুন।"
+        reading: "bābār śôṅge āśun."
+        ipa: "babar ʃɔŋɡe aʃun"
+      - text: "মায়ের নাম লিখুন।"
+        reading: "māyer nām likhun."
+        ipa: "majer nam likʰun"
+      - text: "বিকেলে বাড়িতে যান।"
+        reading: "bikele bāṛite jān."
+        ipa: "bikele baɽit̪e dʒan"
+    questions:
+      - id: "bn-5315"
+        prompt: { en: "The notice asks people to come in the morning.", hi: "सूचना लोगों को सुबह आने को कहती है।" }
+        answer: true
+      - id: "bn-5316"
+        prompt: { en: "Which word means 'write'?", hi: "किस शब्द का मतलब 'लिखिए' है?" }
+        options:
+          - { en: "খুলুন (khulun)", hi: "খুলুন (khulun)" }
+          - { en: "লিখুন (likhun)", hi: "লিখুন (likhun)" }
+        answer: 2
+      - id: "bn-5317"
+        prompt: { en: "When does the notice ask people to go home?", hi: "सूचना लोगों को घर कब जाने को कहती है?" }
+        options:
+          - { en: "In the afternoon", hi: "दोपहर बाद" }
+          - { en: "At night", hi: "रात को" }
+        answer: 1

@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-news"
+name: "पढ़ना: समाचार"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "रेडियो का एक समाचार बुलेटिन और अखबार की सुर्खियों की एक सूची, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-radio-news"
+    title: "रेडियो का एक छोटा समाचार बुलेटिन"
+    theme: "news"
+    sentences:
+      - text: "এখন খবর।"
+        reading: "ekhon khôbor."
+        ipa: "ekʰon kʰɔbor"
+      - text: "আজ সকালে ঢাকায় একটা দুর্ঘটনা ঘটেছে।"
+        reading: "āj sôkāle ḍhākāy ekoṭā durghoṭonā ghôṭeche."
+        ipa: "adʒ sɔkale ɖʱakaj ekoʈa d̪urɡʱoʈona ɡʱɔʈetʃʰe"
+      - text: "রাস্তায় বৃষ্টি, তাই যানজট বেশি।"
+        reading: "rāstāy briśṭi, tāi jānojoṭ beśi."
+        ipa: "rast̪aj briʃʈi t̪ai dʒanodʒoʈ beʃi"
+      - text: "সরকার কাল একটা ঘোষণা করবে।"
+        reading: "sôrokār kāl ekoṭā ghośonā kôrobe."
+        ipa: "sɔrokar kal ekoʈa ɡʱoʃona kɔrobe"
+      - text: "কাল ধর্মঘট হবে না।"
+        reading: "kāl dhôrmoghoṭ hôbe nā."
+        ipa: "kal d̪ʱɔrmoɡʱoʈ ɦɔbe na"
+    questions:
+      - id: "bn-2950"
+        prompt: { en: "The news is about a road accident in Dhaka this morning.", hi: "खबर आज सुबह ढाका में हुए एक सड़क हादसे की है।" }
+        answer: true
+      - id: "bn-2951"
+        prompt: { en: "Why is there more traffic?", hi: "ट्रैफ़िक जाम ज़्यादा क्यों है?" }
+        options:
+          - { en: "Because of the rain", hi: "बारिश की वजह से" }
+          - { en: "Because of a strike", hi: "हड़ताल की वजह से" }
+        answer: 1
+      - id: "bn-2952"
+        prompt: { en: "Will there be a strike tomorrow?", hi: "क्या कल हड़ताल होगी?" }
+        options:
+          - { en: "No", hi: "नहीं" }
+          - { en: "Yes", hi: "हाँ" }
+        answer: 1
+  - id: "bn-headline-list"
+    title: "अखबार की सुर्खियों की एक सूची"
+    theme: "news"
+    sentences:
+      - text: "নির্বাচনের তারিখ ঘোষণা।"
+        reading: "nirbāconer tārikh ghośonā."
+        ipa: "nirbatʃoner t̪arikʰ ɡʱoʃona"
+      - text: "নতুন বাজার খুলছে।"
+        reading: "notun bājār khuloche."
+        ipa: "not̪un badʒar kʰulotʃʰe"
+      - text: "স্থানীয় স্কুলে প্রতিযোগিতা।"
+        reading: "sthāniy skule protijogitā."
+        ipa: "st̪ʰanij skule prot̪idʒoɡit̪a"
+      - text: "মিছিল আর প্রতিবাদ শহরে।"
+        reading: "michil ār protibād śôhore."
+        ipa: "mitʃʰil ar prot̪ibad̪ ʃɔɦore"
+      - text: "সম্পাদকের মন্তব্য জানুন।"
+        reading: "sômpādoker môntobbo jānun."
+        ipa: "sɔmpad̪oker mɔnt̪obb dʒanun"
+    questions:
+      - id: "bn-2953"
+        prompt: { en: "One headline is about an election date.", hi: "एक सुर्खी चुनाव की तारीख के बारे में है।" }
+        answer: true
+      - id: "bn-2954"
+        prompt: { en: "What is the second headline about?", hi: "दूसरी सुर्खी किस बारे में है?" }
+        options:
+          - { en: "A new market opening", hi: "एक नया बाज़ार खुलना" }
+          - { en: "A new school", hi: "एक नया स्कूल" }
+        answer: 1
+      - id: "bn-2955"
+        prompt: { en: "Where are the protests?", hi: "विरोध-प्रदर्शन कहाँ हैं?" }
+        options:
+          - { en: "In the town", hi: "शहर में" }
+          - { en: "In the sea", hi: "समुद्र में" }
+        answer: 1

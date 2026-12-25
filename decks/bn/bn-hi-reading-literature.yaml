@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-literature"
+name: "पढ़ना: साहित्य"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "एक शिक्षक एक छोटी कविता पढ़कर समझाते हैं, और एक उपन्यास के पिछले कवर पर लिखा परिचय, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-a-poem-read-aloud"
+    title: "शिक्षक एक छोटी कविता पढ़कर समझाते हैं"
+    theme: "literature"
+    sentences:
+      - text: "আজ শিক্ষক একটা ছোট কবিতা আবৃত্তি করলেন।"
+        reading: "āj śikkhok ekoṭā choṭ kobitā ābritti kôrolen."
+        ipa: "adʒ ʃikkʰok ekoʈa tʃʰoʈ kobit̪a abrit̪t̪i kɔrolen"
+      - text: "কবিতায় সন্ধ্যার আকাশ আর পাখিরা ফিরছে।"
+        reading: "kobitāy sônddhār ākāś ār pākhirā phiroche."
+        ipa: "kobit̪aj sɔnd̪d̪ʱar akaʃ ar pakʰira pʰirotʃʰe"
+      - text: "কবি সুন্দর উপমায় গ্রামের নদীকে বর্ণনা করেছেন।"
+        reading: "kobi sundor upomāy grāmer nodike bôrnonā kôrechen."
+        ipa: "kobi sund̪or upomaj ɡramer nod̪ike bɔrnona kɔretʃʰen"
+      - text: "শিক্ষক বললেন, ছন্দটা শুনে দেখো।"
+        reading: "śikkhok bôlolen, chôndoṭā śune dekho."
+        ipa: "ʃikkʰok bɔlolen tʃʰɔnd̪oʈa ʃune d̪ekʰo"
+      - text: "আমরা সবাই কবিতাটা মুখস্থ করলাম।"
+        reading: "āmorā sôbāi kobitāṭā mukhosth kôrolām."
+        ipa: "amora sɔbai kobit̪aʈa mukʰost̪ʰ kɔrolam"
+    questions:
+      - id: "bn-4458"
+        prompt: { en: "The teacher reads a poem about evening.", hi: "शिक्षक शाम के बारे में एक कविता पढ़ते हैं।" }
+        answer: true
+      - id: "bn-4459"
+        prompt: { en: "What comes back to the sky in the poem?", hi: "कविता में कौन लौट रहा है?" }
+        options:
+          - { en: "Birds", hi: "पक्षी" }
+          - { en: "Trains", hi: "रेलगाड़ियाँ" }
+        answer: 1
+      - id: "bn-4460"
+        prompt: { en: "What did the class do with the poem?", hi: "क्लास ने कविता के साथ क्या किया?" }
+        options:
+          - { en: "They learnt it by heart", hi: "उसे ज़बानी याद किया" }
+          - { en: "They burned it", hi: "उसे जला दिया" }
+        answer: 1
+  - id: "bn-book-blurb"
+    title: "एक उपन्यास के पिछले कवर का परिचय"
+    theme: "literature"
+    sentences:
+      - text: "এই উপন্যাসে এক গ্রামের মেয়ের গল্প বলা হয়েছে।"
+        reading: "ei uponnāse ek grāmer meyer gôlp bôlā hôyeche."
+        ipa: "ei uponnase ek ɡramer mejer ɡɔlp bɔla ɦɔjetʃʰe"
+      - text: "তার জীবনের সংগ্রাম আর ভালোবাসার কাহিনি এখানে আছে।"
+        reading: "tār jiboner sôṅgrām ār bhālobāsār kāhini ekhāne āche."
+        ipa: "t̪ar dʒiboner sɔŋɡram ar bʱalobasar kaɦini ekʰane atʃʰe"
+      - text: "একটি খলনায়ক তার পথে বাধা হয়ে দাঁড়ায়।"
+        reading: "ekoṭi khôlonāyok tār pôthe bādhā hôye dām̐ṛāy."
+        ipa: "ekoʈi kʰɔlonajok t̪ar pɔt̪ʰe bad̪ʱa ɦɔje d̪ãɽaj"
+      - text: "শেষে গল্পটা এক সুখের মিলনে শেষ হয়।"
+        reading: "śeśe gôlpoṭā ek sukher milone śeś hôy."
+        ipa: "ʃeʃe ɡɔlpoʈa ek sukʰer milone ʃeʃ ɦɔj"
+      - text: "বইটির ভূমিকা লিখেছেন একজন বিখ্যাত ঔপন্যাসিক।"
+        reading: "boiṭir bhumikā likhechen ekojon bikkhāt ouponnāsik."
+        ipa: "boiʈir bʱumika likʰetʃʰen ekodʒon bikkʰat̪ ouponnasik"
+    questions:
+      - id: "bn-4461"
+        prompt: { en: "The novel tells the story of a village girl.", hi: "उपन्यास एक गाँव की लड़की की कहानी कहता है।" }
+        answer: true
+      - id: "bn-4462"
+        prompt: { en: "Who writes the preface of the book?", hi: "किताब की भूमिका किसने लिखी है?" }
+        options:
+          - { en: "A famous novelist", hi: "एक मशहूर उपन्यासकार ने" }
+          - { en: "The publisher", hi: "प्रकाशक ने" }
+        answer: 1
+      - id: "bn-4463"
+        prompt: { en: "How does the story end?", hi: "कहानी का अंत कैसे होता है?" }
+        options:
+          - { en: "In a happy union", hi: "सुखद मिलन से" }
+          - { en: "In sorrow", hi: "दुख में" }
+        answer: 1

@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-adjectives-2"
+name: "पढ़ना: एक कमरे के बारे में बताना"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "किराए के एक कमरे का वर्णन और कमरा किराए पर देने का एक छोटा विज्ञापन, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-describing-a-room"
+    title: "किराए के कमरे के बारे में बताना"
+    theme: "adjectives-2"
+    sentences:
+      - text: "আমার নতুন ঘরটা ছোট, কিন্তু আরামদায়ক।"
+        reading: "āmār notun ghôroṭā choṭ, kintu ārāmodāyok."
+        ipa: "amar not̪un ɡʱɔroʈa tʃʰoʈ kint̪u aramod̪ajok"
+      - text: "জানালা দিয়ে আলো আসে, তাই ঘরটা উজ্জ্বল।"
+        reading: "jānālā diye ālo āse, tāi ghôroṭā ujjol."
+        ipa: "dʒanala d̪ije alo ase t̪ai ɡʱɔroʈa udʒdʒol"
+      - text: "দেয়ালগুলো সাদা আর মেঝেটা মসৃণ।"
+        reading: "deyālogulo sādā ār mejheṭā mosrin."
+        ipa: "d̪ejaloɡulo sad̪a ar medʒʱeʈa mosrin"
+      - text: "একটা খাট আছে, আর একটা ছোট আলমারি।"
+        reading: "ekoṭā khāṭ āche, ār ekoṭā choṭ ālomāri."
+        ipa: "ekoʈa kʰaʈ atʃʰe ar ekoʈa tʃʰoʈ alomari"
+      - text: "কোনো পর্দা নেই।"
+        reading: "kono pôrdā nei."
+        ipa: "kono pɔrd̪a nei"
+    questions:
+      - id: "bn-2614"
+        prompt: { en: "The room is big.", hi: "कमरा बड़ा है।" }
+        answer: false
+      - id: "bn-2615"
+        prompt: { en: "What is in the room?", hi: "कमरे में क्या है?" }
+        options:
+          - { en: "A bed and a small cupboard", hi: "एक खाट और एक छोटी अलमारी" }
+          - { en: "A sofa and a table", hi: "एक सोफ़ा और एक मेज़" }
+        answer: 1
+      - id: "bn-2616"
+        prompt: { en: "What is missing from the room?", hi: "कमरे में क्या नहीं है?" }
+        options:
+          - { en: "A curtain", hi: "परदा" }
+          - { en: "A window", hi: "खिड़की" }
+        answer: 1
+  - id: "bn-room-to-let"
+    title: "किराए पर एक कमरा"
+    theme: "adjectives-2"
+    sentences:
+      - text: "ভাড়া দেওয়া হবে: একটা ফাঁকা ঘর।"
+        reading: "bhāṛā deoyā hôbe: ekoṭā phām̐kā ghôr."
+        ipa: "bʱaɽa d̪eoja ɦɔbe ekoʈa pʰãka ɡʱɔr"
+      - text: "ঘরটা প্রশস্ত, আলোয় ভরা আর শান্ত।"
+        reading: "ghôroṭā prôśosto, āloy bhôrā ār śānt."
+        ipa: "ɡʱɔroʈa prɔʃost̪ aloj bʱɔra ar ʃant̪"
+      - text: "মেঝে ঝকঝকে, দেয়াল সাদা।"
+        reading: "mejhe jhôkojhoke, deyāl sādā."
+        ipa: "medʒʱe dʒʱɔkodʒʱoke d̪ejal sad̪a"
+      - text: "জামানত লাগবে; বাড়িওয়ালা কাল আসবেন।"
+        reading: "jāmānot lāgobe; bāṛioyālā kāl āsoben."
+        ipa: "dʒamanot̪ laɡobe baɽiojala kal asoben"
+      - text: "যোগাযোগ করুন সন্ধ্যায়।"
+        reading: "jogājog korun sônddhāy."
+        ipa: "dʒoɡadʒoɡ korun sɔnd̪d̪ʱaj"
+    questions:
+      - id: "bn-2617"
+        prompt: { en: "The room is to let, that is, for rent.", hi: "कमरा किराए पर देना है।" }
+        answer: true
+      - id: "bn-2618"
+        prompt: { en: "What is the room like?", hi: "कमरा कैसा है?" }
+        options:
+          - { en: "Spacious and full of light", hi: "खुला-खुला और रोशनी से भरा" }
+          - { en: "Dark and cramped", hi: "अँधेरा और तंग" }
+        answer: 1
+      - id: "bn-2619"
+        prompt: { en: "What must the tenant pay first?", hi: "किराएदार को पहले क्या देना होगा?" }
+        options:
+          - { en: "A deposit", hi: "ज़मानत की रकम" }
+          - { en: "Nothing", hi: "कुछ नहीं" }
+        answer: 1

@@ -1,0 +1,139 @@
+schema: 1
+id: "bn-hi-reading-things"
+name: "पढ़ना: आसपास की चीज़ें"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-packing-for-a-trip"
+    title: "बैग में सामान रखना"
+    theme: "things"
+    sentences:
+      - text: "ব্যাগে জামা রাখো।"
+        reading: "bêge jāmā rākho."
+        ipa: "bæɡe dʒama rakʰo"
+      - text: "ছাতা নাও।"
+        reading: "chātā nāo."
+        ipa: "tʃʰat̪a nao"
+      - text: "চশমা কোথায়?"
+        reading: "côśmā kothāy?"
+        ipa: "tʃɔʃma kot̪ʰaj"
+      - text: "চশমা বাক্সে।"
+        reading: "côśmā bākśe."
+        ipa: "tʃɔʃma bakʃe"
+      - text: "ঠিক। চলো।"
+        reading: "ṭhik. côlo."
+        ipa: "ʈʰik tʃɔlo"
+    questions:
+      - id: "bn-5356"
+        prompt: { en: "The speaker tells the other person to put clothes in the bag.", hi: "बोलने वाला दूसरे व्यक्ति से कपड़े बैग में रखने को कहता है।" }
+        answer: true
+      - id: "bn-5357"
+        prompt: { en: "Where are the glasses?", hi: "चश्मा कहाँ है?" }
+        options:
+          - { en: "ব্যাগে (bêge)", hi: "ব্যাগে (bêge)" }
+          - { en: "বাক্সে (bākśe)", hi: "বাক্সে (bākśe)" }
+        answer: 2
+      - id: "bn-5358"
+        prompt: { en: "The speaker asks where the umbrella is.", hi: "बोलने वाला पूछता है कि छाता कहाँ है।" }
+        answer: false
+  - id: "bn-kitchen-help"
+    title: "रसोई में हाथ बँटाना"
+    theme: "things"
+    sentences:
+      - text: "রান্নাঘরে যাও।"
+        reading: "rānnāghore jāo."
+        ipa: "rannaɡʱore dʒao"
+      - text: "থালা রাখো।"
+        reading: "thālā rākho."
+        ipa: "t̪ʰala rakʰo"
+      - text: "জল গরম করো।"
+        reading: "jôl gôrom kôro."
+        ipa: "dʒɔl ɡɔrom kɔro"
+      - text: "চা পাতা দাও।"
+        reading: "cā pātā dāo."
+        ipa: "tʃa pat̪a d̪ao"
+      - text: "চিনি এখানে।"
+        reading: "cini ekhāne."
+        ipa: "tʃini ekʰane"
+    questions:
+      - id: "bn-5359"
+        prompt: { en: "The helper is asked to go to the kitchen.", hi: "मदद करने वाले से रसोई में जाने को कहा गया है।" }
+        answer: true
+      - id: "bn-5360"
+        prompt: { en: "What must be heated?", hi: "क्या गरम करना है?" }
+        options:
+          - { en: "জল (jôl)", hi: "জল (jôl)" }
+          - { en: "চিনি (cini)", hi: "চিনি (cini)" }
+        answer: 1
+      - id: "bn-5361"
+        prompt: { en: "The speaker asks for milk.", hi: "बोलने वाला दूध माँगता है।" }
+        answer: false
+  - id: "bn-lost-property-list"
+    title: "स्टेशन पर मिला खोया सामान"
+    theme: "things"
+    sentences:
+      - text: "ব্যাগ: এক।"
+        reading: "bêg: ek."
+        ipa: "bæɡ ek"
+      - text: "ছাতা: এক।"
+        reading: "chātā: ek."
+        ipa: "tʃʰat̪a ek"
+      - text: "বই: দুই।"
+        reading: "boi: dui."
+        ipa: "boi d̪ui"
+      - text: "চশমা: এক।"
+        reading: "côśmā: ek."
+        ipa: "tʃɔʃma ek"
+      - text: "মোবাইল ফোন: এক।"
+        reading: "mobāil phon: ek."
+        ipa: "mobail pʰon ek"
+    questions:
+      - id: "bn-5362"
+        prompt: { en: "There are two books.", hi: "दो किताबें हैं।" }
+        answer: true
+      - id: "bn-5363"
+        prompt: { en: "Which item has two of them?", hi: "कौन-सी चीज़ दो हैं?" }
+        options:
+          - { en: "ছাতা (chātā)", hi: "ছাতা (chātā)" }
+          - { en: "বই (boi)", hi: "বই (boi)" }
+        answer: 2
+      - id: "bn-5364"
+        prompt: { en: "There are two mobile phones.", hi: "दो मोबाइल फ़ोन हैं।" }
+        answer: false
+  - id: "bn-how-to-make-tea"
+    title: "चाय कैसे बनाएँ"
+    theme: "things"
+    sentences:
+      - text: "জল গরম করো।"
+        reading: "jôl gôrom kôro."
+        ipa: "dʒɔl ɡɔrom kɔro"
+      - text: "চা পাতা দাও।"
+        reading: "cā pātā dāo."
+        ipa: "tʃa pat̪a d̪ao"
+      - text: "পাঁচ মিনিট রাখো।"
+        reading: "pām̐c miniṭ rākho."
+        ipa: "pãtʃ miniʈ rakʰo"
+      - text: "দুধ আর চিনি দাও।"
+        reading: "dudh ār cini dāo."
+        ipa: "d̪ud̪ʱ ar tʃini d̪ao"
+      - text: "পরে গ্লাসে ঢালো।"
+        reading: "pôre glāse ḍhālo."
+        ipa: "pɔre ɡlase ɖʱalo"
+    questions:
+      - id: "bn-5365"
+        prompt: { en: "You heat the water first.", hi: "पहले पानी गरम करते हैं।" }
+        answer: true
+      - id: "bn-5366"
+        prompt: { en: "How long do you keep the tea?", hi: "चाय को कितनी देर रखते हैं?" }
+        options:
+          - { en: "পাঁচ মিনিট (pām̐c miniṭ)", hi: "পাঁচ মিনিট (pām̐c miniṭ)" }
+          - { en: "দশ মিনিট (dôś miniṭ)", hi: "দশ মিনিট (dôś miniṭ)" }
+        answer: 1
+      - id: "bn-5367"
+        prompt: { en: "The card says to add salt.", hi: "कार्ड पर नमक डालने को लिखा है।" }
+        answer: false

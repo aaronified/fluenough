@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-verbs-5"
+name: "पढ़ना: फिर क्या हुआ"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "एक-एक कदम करके सुनाई गई लंबी कहानी, और छोटे इंटरव्यू वाला अखबार का एक फ़ीचर, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-what-happened-next"
+    title: "हर कदम को क्रम से लेकर लंबी कहानी सुनाना"
+    theme: "verbs-5"
+    sentences:
+      - text: "প্রথমে আমি ঘরটা পরিষ্কার করলাম।"
+        reading: "prôthome āmi ghôroṭā poriśkār kôrolām."
+        ipa: "prɔt̪ʰome ami ɡʱɔroʈa poriʃkar kɔrolam"
+      - text: "তারপর পুরোনো জানালাটা খুলে নতুন কাঁচ লাগালাম।"
+        reading: "tāropor purono jānālāṭā khule notun kām̐c lāgālām."
+        ipa: "t̪aropor purono dʒanalaʈa kʰule not̪un kãtʃ laɡalam"
+      - text: "এরপর বন্ধুরা এসে আমাকে সাহায্য করল।"
+        reading: "eropor bondhurā ese āmāke sāhājj kôrol."
+        ipa: "eropor bond̪ʱura ese amake saɦadʒdʒ kɔrol"
+      - text: "আমরা মিলে চেয়ারগুলো সাজালাম।"
+        reading: "āmorā mile ceyārogulo sājālām."
+        ipa: "amora mile tʃejaroɡulo sadʒalam"
+      - text: "শেষে সবাই মিলে চা খেলাম আর গল্প করলাম।"
+        reading: "śeśe sôbāi mile cā khelām ār gôlp kôrolām."
+        ipa: "ʃeʃe sɔbai mile tʃa kʰelam ar ɡɔlp kɔrolam"
+    questions:
+      - id: "bn-4538"
+        prompt: { en: "The speaker cleaned the room first.", hi: "बोलने वाले ने पहले कमरा साफ़ किया।" }
+        answer: true
+      - id: "bn-4539"
+        prompt: { en: "What did the speaker fit into the old window?", hi: "बोलने वाले ने पुरानी खिड़की में क्या लगाया?" }
+        options:
+          - { en: "New glass", hi: "नया काँच" }
+          - { en: "A curtain", hi: "परदा" }
+        answer: 1
+      - id: "bn-4540"
+        prompt: { en: "What did the friends do after they came?", hi: "आने के बाद दोस्तों ने क्या किया?" }
+        options:
+          - { en: "Helped arrange the chairs", hi: "कुर्सियाँ सजाने में मदद की" }
+          - { en: "Left at once", hi: "तुरंत चले गए" }
+        answer: 1
+  - id: "bn-newspaper-feature"
+    title: "छोटे इंटरव्यू वाला अखबार का एक फ़ीचर"
+    theme: "verbs-5"
+    sentences:
+      - text: "গ্রামের স্কুলটি গত বছর নতুন করে প্রতিষ্ঠা করা হয়েছে।"
+        reading: "grāmer skuloṭi gôt bôchor notun kôre protiśṭhā kôrā hôyeche."
+        ipa: "ɡramer skuloʈi ɡɔt̪ bɔtʃʰor not̪un kɔre prot̪iʃʈʰa kɔra ɦɔjetʃʰe"
+      - text: "শিক্ষক জানালেন যে তাঁরা নিয়মিত পরীক্ষা আয়োজন করেন।"
+        reading: "śikkhok jānālen je tām̐rā niyomit porikkhā āyojon kôren."
+        ipa: "ʃikkʰok dʒanalen dʒe t̪ãra nijomit̪ porikkʰa ajodʒon kɔren"
+      - text: "ছাত্রদের পড়ার ফলাফল পর্যালোচনা করা হয়।"
+        reading: "chātroder pôṛār phôlāphol pôrjāloconā kôrā hôy."
+        ipa: "tʃʰat̪rod̪er pɔɽar pʰɔlapʰol pɔrdʒalotʃona kɔra ɦɔj"
+      - text: "অনেক বই বিতরণ করা হয়েছে গ্রামের লাইব্রেরিতে।"
+        reading: "ônek boi bitoron kôrā hôyeche grāmer lāibrerite."
+        ipa: "ɔnek boi bit̪oron kɔra ɦɔjetʃʰe ɡramer laibrerit̪e"
+      - text: "আগামী বছর আরও একটা ভবন স্থাপন করা হবে।"
+        reading: "āgāmi bôchor āroo ekoṭā bhôbon sthāpon kôrā hôbe."
+        ipa: "aɡami bɔtʃʰor aroo ekoʈa bʱɔbon st̪ʰapon kɔra ɦɔbe"
+    questions:
+      - id: "bn-4541"
+        prompt: { en: "The village school was founded again last year.", hi: "गाँव का स्कूल पिछले साल नए सिरे से स्थापित किया गया।" }
+        answer: true
+      - id: "bn-4542"
+        prompt: { en: "What do the teachers organise regularly?", hi: "शिक्षक नियमित रूप से क्या आयोजित करते हैं?" }
+        options:
+          - { en: "Tests", hi: "परीक्षाएँ" }
+          - { en: "Festivals", hi: "त्योहार" }
+        answer: 1
+      - id: "bn-4543"
+        prompt: { en: "What will be set up next year?", hi: "अगले साल क्या बनाया जाएगा?" }
+        options:
+          - { en: "Another building", hi: "एक और इमारत" }
+          - { en: "A new road", hi: "एक नई सड़क" }
+        answer: 1

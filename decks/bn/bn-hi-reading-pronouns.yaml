@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-pronouns"
+name: "पढ़ना: कौन क्या है"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-who-is-who"
+    title: "परिवार के जमावड़े में कौन-कौन है"
+    theme: "pronouns"
+    sentences:
+      - text: "এ আমার বাবা।"
+        reading: "e āmār bābā."
+        ipa: "e amar baba"
+      - text: "ইনি আমার মা।"
+        reading: "ini āmār mā."
+        ipa: "ini amar ma"
+      - text: "ও আমার দাদা।"
+        reading: "o āmār dādā."
+        ipa: "o amar d̪ad̪a"
+      - text: "ওরা আমার বন্ধু।"
+        reading: "orā āmār bondhu."
+        ipa: "ora amar bond̪ʱu"
+      - text: "উনি কে?"
+        reading: "uni ke?"
+        ipa: "uni ke"
+    questions:
+      - id: "bn-5300"
+        prompt: { en: "The speaker's mother is the first person named.", hi: "सबसे पहले बोलने वाले की माँ का नाम लिया गया है।" }
+        answer: false
+      - id: "bn-5301"
+        prompt: { en: "Which word means 'those people'?", hi: "किस शब्द का मतलब 'वे लोग' है?" }
+        options:
+          - { en: "এরা (erā)", hi: "এরা (erā)" }
+          - { en: "ওরা (orā)", hi: "ওরা (orā)" }
+        answer: 2
+      - id: "bn-5302"
+        prompt: { en: "What does the speaker ask?", hi: "बोलने वाला क्या पूछता है?" }
+        options:
+          - { en: "Who that person is", hi: "वह व्यक्ति कौन है" }
+          - { en: "Where that person lives", hi: "वह व्यक्ति कहाँ रहता है" }
+        answer: 1
+  - id: "bn-seating-chart"
+    title: "परिवार के दोपहर के भोज में बैठने का चार्ट"
+    theme: "pronouns"
+    sentences:
+      - text: "এ আমার বোন।"
+        reading: "e āmār bon."
+        ipa: "e amar bon"
+      - text: "ও আমার ভাই।"
+        reading: "o āmār bhāi."
+        ipa: "o amar bʱai"
+      - text: "ইনি আমার স্বামী।"
+        reading: "ini āmār śāmi."
+        ipa: "ini amar ʃami"
+      - text: "উনি আমার ঠাকুমা।"
+        reading: "uni āmār ṭhākumā."
+        ipa: "uni amar ʈʰakuma"
+      - text: "ওরা আমার ছেলেমেয়ে।"
+        reading: "orā āmār chelemeye."
+        ipa: "ora amar tʃʰelemeje"
+    questions:
+      - id: "bn-5303"
+        prompt: { en: "The chart names the speaker's son.", hi: "चार्ट में बोलने वाले के बेटे का नाम है।" }
+        answer: false
+      - id: "bn-5304"
+        prompt: { en: "Which word means 'sister'?", hi: "किस शब्द का मतलब 'बहन' है?" }
+        options:
+          - { en: "বোন (bon)", hi: "বোন (bon)" }
+          - { en: "ঠাকুমা (ṭhākumā)", hi: "ঠাকুমা (ṭhākumā)" }
+        answer: 1
+      - id: "bn-5305"
+        prompt: { en: "What does 'ওরা আমার ছেলেমেয়ে (orā āmār chelemeye)' mean?", hi: "'ওরা আমার ছেলেমেয়ে (orā āmār chelemeye)' का क्या मतलब है?" }
+        options:
+          - { en: "Those are my children", hi: "वे मेरे बच्चे हैं" }
+          - { en: "Those are my neighbours", hi: "वे मेरे पड़ोसी हैं" }
+        answer: 1

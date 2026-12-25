@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-quantities"
+name: "पढ़ना: कितना और कितने"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-at-the-grocers"
+    title: "किराने की दुकान पर"
+    theme: "quantities"
+    sentences:
+      - text: "আলু কত?"
+        reading: "ālu kôto?"
+        ipa: "alu kɔt̪o"
+      - text: "দশ টাকা কেজি।"
+        reading: "dôś ṭākā keji."
+        ipa: "d̪ɔʃ ʈaka kedʒi"
+      - text: "দুই কেজি দিন।"
+        reading: "dui keji din."
+        ipa: "d̪ui kedʒi d̪in"
+      - text: "ডিম কয়টা?"
+        reading: "ḍim kôyṭā?"
+        ipa: "ɖim kɔjʈa"
+      - text: "পাঁচ টাকা দিন।"
+        reading: "pām̐c ṭākā din."
+        ipa: "pãtʃ ʈaka d̪in"
+    questions:
+      - id: "bn-5368"
+        prompt: { en: "The customer asks the price of potatoes.", hi: "ग्राहक आलू का दाम पूछता है।" }
+        answer: true
+      - id: "bn-5369"
+        prompt: { en: "How much does the customer ask for?", hi: "ग्राहक कितना माँगता है?" }
+        options:
+          - { en: "দুই কেজি (dui keji)", hi: "দুই কেজি (dui keji)" }
+          - { en: "দশ টাকা (dôś ṭākā)", hi: "দশ টাকা (dôś ṭākā)" }
+        answer: 1
+      - id: "bn-5370"
+        prompt: { en: "The customer asks for three kilos of potatoes.", hi: "ग्राहक तीन किलो आलू माँगता है।" }
+        answer: false
+  - id: "bn-recipe-amounts"
+    title: "रेसिपी कार्ड पर लिखी मात्राएँ"
+    theme: "quantities"
+    sentences:
+      - text: "ডাল: এক বাটি।"
+        reading: "ḍāl: ek bāṭi."
+        ipa: "ɖal ek baʈi"
+      - text: "জল: দুই গ্লাস।"
+        reading: "jôl: dui glās."
+        ipa: "dʒɔl d̪ui ɡlas"
+      - text: "নুন: এক চামচ।"
+        reading: "nun: ek cāmoc."
+        ipa: "nun ek tʃamotʃ"
+      - text: "পেঁয়াজ: এক কেজি।"
+        reading: "pem̐yāj: ek keji."
+        ipa: "pẽjadʒ ek kedʒi"
+      - text: "তেল: দুই চামচ।"
+        reading: "tel: dui cāmoc."
+        ipa: "t̪el d̪ui tʃamotʃ"
+    questions:
+      - id: "bn-5371"
+        prompt: { en: "The recipe needs two glasses of water.", hi: "रेसिपी में दो गिलास पानी चाहिए।" }
+        answer: true
+      - id: "bn-5372"
+        prompt: { en: "How many spoons of oil does it need?", hi: "उसमें कितने चम्मच तेल चाहिए?" }
+        options:
+          - { en: "এক চামচ (ek cāmoc)", hi: "এক চামচ (ek cāmoc)" }
+          - { en: "দুই চামচ (dui cāmoc)", hi: "দুই চামচ (dui cāmoc)" }
+        answer: 2
+      - id: "bn-5373"
+        prompt: { en: "The recipe needs two kilos of onions.", hi: "रेसिपी में दो किलो प्याज़ चाहिए।" }
+        answer: false

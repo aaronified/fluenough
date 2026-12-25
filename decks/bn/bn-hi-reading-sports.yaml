@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-sports"
+name: "पढ़ना: खेलकूद"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "दोस्त एक क्रिकेट मैच की बात करते हैं, और मैच की एक छोटी रिपोर्ट, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-cricket-talk"
+    title: "दोस्त क्रिकेट मैच की बात करते हैं"
+    theme: "sports"
+    sentences:
+      - text: "কাল ক্রিকেট ম্যাচটা দেখলে?"
+        reading: "kāl krikeṭ mêcoṭā dekhole?"
+        ipa: "kal krikeʈ mætʃoʈa d̪ekʰole"
+      - text: "হ্যাঁ, আমাদের দল শেষ ওভারে জিতে গেল।"
+        reading: "hêm̐, āmāder dôl śeś obhāre jite gel."
+        ipa: "ɦæ̃ amad̪er d̪ɔl ʃeʃ obʱare dʒit̪e ɡel"
+      - text: "অধিনায়ক ভালো ব্যাট করলেন আর রানও বেশি হলো।"
+        reading: "ôdhināyok bhālo bêṭ kôrolen ār rānoo beśi hôlo."
+        ipa: "ɔd̪ʱinajok bʱalo bæʈ kɔrolen ar ranoo beʃi ɦɔlo"
+      - text: "একটা উইকেট পড়লেও দল ভেঙে পড়েনি।"
+        reading: "ekoṭā uikeṭ pôṛoleo dôl bheṅe pôṛeni."
+        ipa: "ekoʈa uikeʈ pɔɽoleo d̪ɔl bʱeŋe pɔɽeni"
+      - text: "কী উত্তেজনা ছিল!"
+        reading: "ki uttejonā chil!"
+        ipa: "ki ut̪t̪edʒona tʃʰil"
+    questions:
+      - id: "bn-3881"
+        prompt: { en: "The friends talk about a cricket match they saw.", hi: "दोस्त अपने देखे हुए क्रिकेट मैच की बात करते हैं।" }
+        answer: true
+      - id: "bn-3882"
+        prompt: { en: "How did the team win?", hi: "टीम कैसे जीती?" }
+        options:
+          - { en: "In the last over", hi: "आखिरी ओवर में" }
+          - { en: "By a draw", hi: "मैच ड्रॉ होने से" }
+        answer: 1
+      - id: "bn-3883"
+        prompt: { en: "What did the captain do?", hi: "कप्तान ने क्या किया?" }
+        options:
+          - { en: "Batted well", hi: "अच्छी बल्लेबाज़ी की" }
+          - { en: "Refereed the match", hi: "मैच में अंपायरिंग की" }
+        answer: 1
+  - id: "bn-match-report"
+    title: "मैच की एक छोटी रिपोर्ट"
+    theme: "sports"
+    sentences:
+      - text: "কাল রাতে ফাইনালে দুই দল মুখোমুখি হলো।"
+        reading: "kāl rāte phāināle dui dôl mukhomukhi hôlo."
+        ipa: "kal rat̪e pʰainale d̪ui d̪ɔl mukʰomukʰi ɦɔlo"
+      - text: "প্রথম অর্ধে কেউ গোল করতে পারেনি।"
+        reading: "prôthom ôrdhe keu gol kôrote pāreni."
+        ipa: "prɔt̪ʰom ɔrd̪ʱe keu ɡol kɔrot̪e pareni"
+      - text: "দ্বিতীয় অর্ধে একটি পেনাল্টিতে গোল হলো।"
+        reading: "ditiy ôrdhe ekoṭi penālṭite gol hôlo."
+        ipa: "d̪it̪ij ɔrd̪ʱe ekoʈi penalʈit̪e ɡol ɦɔlo"
+      - text: "রেফারি খেলা শেষ করলেন।"
+        reading: "rephāri khelā śeś kôrolen."
+        ipa: "repʰari kʰela ʃeʃ kɔrolen"
+      - text: "জয়ী দল ট্রফি পেল, আর সমর্থকরা আনন্দ করল।"
+        reading: "joyi dôl ṭrophi pel, ār sômorthokorā ānond kôrol."
+        ipa: "dʒoji d̪ɔl ʈropʰi pel ar sɔmort̪ʰokora anond̪ kɔrol"
+    questions:
+      - id: "bn-3884"
+        prompt: { en: "The match was the final of a contest.", hi: "यह एक प्रतियोगिता का फ़ाइनल मैच था।" }
+        answer: true
+      - id: "bn-3885"
+        prompt: { en: "How was the winning goal scored?", hi: "जीत वाला गोल कैसे हुआ?" }
+        options:
+          - { en: "From a penalty", hi: "पेनल्टी से" }
+          - { en: "From a corner", hi: "कॉर्नर से" }
+        answer: 1
+      - id: "bn-3886"
+        prompt: { en: "Who ended the match?", hi: "मैच किसने खत्म किया?" }
+        options:
+          - { en: "The referee", hi: "रेफ़री ने" }
+          - { en: "The coach", hi: "कोच ने" }
+        answer: 1

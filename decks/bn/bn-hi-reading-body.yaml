@@ -1,0 +1,78 @@
+schema: 1
+id: "bn-hi-reading-body"
+name: "पढ़ना: शरीर"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-at-the-doctors"
+    title: "बताना कि कहाँ दर्द है"
+    theme: "body"
+    sentences:
+      - text: "আমার পিঠে কী হয়েছে?"
+        reading: "āmār piṭhe ki hôyeche?"
+        ipa: "amar piʈʰe ki ɦɔjetʃʰe"
+      - text: "আমার হাঁটুতে কী হয়েছে?"
+        reading: "āmār hām̐ṭute ki hôyeche?"
+        ipa: "amar ɦãʈut̪e ki ɦɔjetʃʰe"
+      - text: "আপনার আঙুলে কী হয়েছে?"
+        reading: "āpnār āṅule ki hôyeche?"
+        ipa: "apnar aŋule ki ɦɔjetʃʰe"
+      - text: "আপনি মুখ খুলুন।"
+        reading: "āpni mukh khulun."
+        ipa: "apni mukʰ kʰulun"
+      - text: "আপনার শরীর কেমন?"
+        reading: "āpnār śorir kemon?"
+        ipa: "apnar ʃorir kemon"
+    questions:
+      - id: "bn-5324"
+        prompt: { en: "Someone asks what has happened to the speaker's back.", hi: "कोई पूछता है कि बोलने वाले की पीठ को क्या हुआ है।" }
+        answer: true
+      - id: "bn-5325"
+        prompt: { en: "Which word means 'knee'?", hi: "किस शब्द का मतलब 'घुटना' है?" }
+        options:
+          - { en: "কান (kān)", hi: "কান (kān)" }
+          - { en: "হাঁটু (hām̐ṭu)", hi: "হাঁটু (hām̐ṭu)" }
+        answer: 2
+      - id: "bn-5326"
+        prompt: { en: "What does the speaker tell the listener to do?", hi: "बोलने वाला सुनने वाले को क्या करने को कहता है?" }
+        options:
+          - { en: "Open the mouth", hi: "मुँह खोलने को" }
+          - { en: "Close the eyes", hi: "आँखें बंद करने को" }
+        answer: 1
+  - id: "bn-stretching-chart"
+    title: "सुबह धीरे-धीरे हिलने-डुलने का चार्ट"
+    theme: "body"
+    sentences:
+      - text: "সকালে ধীরে উঠুন।"
+        reading: "sôkāle dhire uṭhun."
+        ipa: "sɔkale d̪ʱire uʈʰun"
+      - text: "ধীরে বসুন।"
+        reading: "dhire bośun."
+        ipa: "d̪ʱire boʃun"
+      - text: "মুখ খুলুন এবং বন্ধ করুন।"
+        reading: "mukh khulun eboṅ bôndho korun."
+        ipa: "mukʰ kʰulun eboŋ bɔnd̪ʱo korun"
+      - text: "শরীর সুস্থ রাখুন।"
+        reading: "śorir sustho rākhun."
+        ipa: "ʃorir sust̪ʰo rakʰun"
+    questions:
+      - id: "bn-5327"
+        prompt: { en: "The chart tells the reader to get up slowly.", hi: "चार्ट पढ़ने वाले को धीरे उठने को कहता है।" }
+        answer: true
+      - id: "bn-5328"
+        prompt: { en: "Which word means 'body'?", hi: "किस शब्द का मतलब 'शरीर' है?" }
+        options:
+          - { en: "সুস্থ (sustho)", hi: "সুস্থ (sustho)" }
+          - { en: "শরীর (śorir)", hi: "শরীর (śorir)" }
+        answer: 2
+      - id: "bn-5329"
+        prompt: { en: "What does the chart ask the reader to do with the mouth?", hi: "चार्ट मुँह के साथ क्या करने को कहता है?" }
+        options:
+          - { en: "Open it and close it", hi: "खोलना और बंद करना" }
+          - { en: "Wash it", hi: "धोना" }
+        answer: 1

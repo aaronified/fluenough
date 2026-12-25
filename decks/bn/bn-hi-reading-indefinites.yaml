@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-indefinites"
+name: "पढ़ना: कोई, कुछ, कहीं"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "एक व्यक्ति अपना खोया बैग ढूँढता है, और खोए हुए छाते के बारे में एक सूचना, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-someone-somewhere"
+    title: "एक व्यक्ति खोया हुआ बैग ढूँढता है"
+    theme: "help"
+    sentences:
+      - text: "কেউ একজন আমার ব্যাগ নিয়ে গেছে।"
+        reading: "keu ekojon āmār bêg niye geche."
+        ipa: "keu ekodʒon amar bæɡ nije ɡetʃʰe"
+      - text: "আমি অনেক জায়গায় খুঁজলাম, কিন্তু কোথাও পেলাম না।"
+        reading: "āmi ônek jāyogāy khum̐jolām, kintu kothāo pelām nā."
+        ipa: "ami ɔnek dʒajoɡaj kʰũdʒolam kint̪u kot̪ʰao pelam na"
+      - text: "কখনো কখনো আমি জিনিস হারাই।"
+        reading: "kôkhono kôkhono āmi jinis hārāi."
+        ipa: "kɔkʰono kɔkʰono ami dʒinis ɦarai"
+      - text: "কিছু লোক সাহায্য করতে চাইল।"
+        reading: "kichu lok sāhājj kôrote cāil."
+        ipa: "kitʃʰu lok saɦadʒdʒ kɔrot̪e tʃail"
+      - text: "শেষে ব্যাগটা পাওয়া গেল।"
+        reading: "śeśe bêgoṭā pāoyā gel."
+        ipa: "ʃeʃe bæɡoʈa paoja ɡel"
+    questions:
+      - id: "bn-3959"
+        prompt: { en: "The speaker lost a bag.", hi: "बोलने वाले का एक बैग खो गया।" }
+        answer: true
+      - id: "bn-3960"
+        prompt: { en: "What was found in the end?", hi: "आखिर में क्या मिला?" }
+        options:
+          - { en: "The bag", hi: "बैग" }
+          - { en: "Some money", hi: "कुछ पैसे" }
+        answer: 1
+      - id: "bn-3961"
+        prompt: { en: "Did some people want to help?", hi: "क्या कुछ लोग मदद करना चाहते थे?" }
+        options:
+          - { en: "Yes, they did", hi: "हाँ, चाहते थे" }
+          - { en: "No, they did not", hi: "नहीं, नहीं चाहते थे" }
+        answer: 1
+  - id: "bn-lost-property-notice"
+    title: "खोए हुए छाते की सूचना"
+    theme: "help"
+    sentences:
+      - text: "কেউ কি একটা কালো ছাতা হারিয়েছেন?"
+        reading: "keu ki ekoṭā kālo chātā hāriyechen?"
+        ipa: "keu ki ekoʈa kalo tʃʰat̪a ɦarijetʃʰen"
+      - text: "ছাতাটি এখন অফিসে জমা আছে।"
+        reading: "chātāṭi ekhon ôphise jômā āche."
+        ipa: "tʃʰat̪aʈi ekʰon ɔpʰise dʒɔma atʃʰe"
+      - text: "কিছু খুঁজে না পেলে যোগাযোগ করুন।"
+        reading: "kichu khum̐je nā pele jogājog korun."
+        ipa: "kitʃʰu kʰũdʒe na pele dʒoɡadʒoɡ korun"
+      - text: "কোনো প্রশ্ন থাকলে ফোন করবেন।"
+        reading: "kono prôśn thākole phon kôroben."
+        ipa: "kono prɔʃn t̪ʰakole pʰon kɔroben"
+      - text: "অফিস সকাল দশটা থেকে খোলা।"
+        reading: "ôphis sôkāl dôśoṭā theke kholā."
+        ipa: "ɔpʰis sɔkal d̪ɔʃoʈa t̪ʰeke kʰola"
+    questions:
+      - id: "bn-3962"
+        prompt: { en: "The notice is about a lost umbrella.", hi: "सूचना एक खोए हुए छाते के बारे में है।" }
+        answer: true
+      - id: "bn-3963"
+        prompt: { en: "Where is the umbrella now?", hi: "छाता अभी कहाँ है?" }
+        options:
+          - { en: "In the office", hi: "दफ़्तर में" }
+          - { en: "At the station", hi: "स्टेशन पर" }
+        answer: 1
+      - id: "bn-3964"
+        prompt: { en: "When is the office open?", hi: "दफ़्तर कब खुला रहता है?" }
+        options:
+          - { en: "From ten in the morning", hi: "सुबह दस बजे से" }
+          - { en: "All night", hi: "पूरी रात" }
+        answer: 1

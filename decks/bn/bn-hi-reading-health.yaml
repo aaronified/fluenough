@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-health"
+name: "पढ़ना: सेहत और फ़िटनेस"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "अपॉइंटमेंट के बारे में डॉक्टर के यहाँ एक कॉल, और क्लिनिक की एक सूचना, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-doctor-call"
+    title: "डॉक्टर का अपॉइंटमेंट लेना"
+    theme: "health"
+    sentences:
+      - text: "নমস্কার, আমি একটা অ্যাপয়েন্টমেন্ট চাই।"
+        reading: "nômoskār, āmi ekoṭā êāpoyenṭomenṭ cāi."
+        ipa: "nɔmoskar ami ekoʈa ɔdʒapojenʈomenʈ tʃai"
+      - text: "কাল সকালে কি সময় আছে?"
+        reading: "kāl sôkāle ki sômoy āche?"
+        ipa: "kal sɔkale ki sɔmoj atʃʰe"
+      - text: "হ্যাঁ, দশটায় একটা সময় আছে।"
+        reading: "hêm̐, dôśoṭāy ekoṭā sômoy āche."
+        ipa: "ɦæ̃ d̪ɔʃoʈaj ekoʈa sɔmoj atʃʰe"
+      - text: "আমার জ্বর আর কাশি আছে।"
+        reading: "āmār jôr ār kāśi āche."
+        ipa: "amar dʒɔr ar kaʃi atʃʰe"
+      - text: "ঠিক আছে, দশটায় আসুন।"
+        reading: "ṭhik āche, dôśoṭāy āsun."
+        ipa: "ʈʰik atʃʰe d̪ɔʃoʈaj asun"
+    questions:
+      - id: "bn-2807"
+        prompt: { en: "The caller wants an appointment for tomorrow morning.", hi: "फ़ोन करने वाले को कल सुबह का अपॉइंटमेंट चाहिए।" }
+        answer: true
+      - id: "bn-2808"
+        prompt: { en: "What does the caller have?", hi: "फ़ोन करने वाले को क्या तकलीफ़ है?" }
+        options:
+          - { en: "A fever and a cough", hi: "बुखार और खाँसी" }
+          - { en: "A broken arm", hi: "टूटा हुआ हाथ" }
+        answer: 1
+      - id: "bn-2809"
+        prompt: { en: "What time is offered?", hi: "कितने बजे का समय दिया जाता है?" }
+        options:
+          - { en: "Ten o'clock", hi: "दस बजे" }
+          - { en: "Five o'clock", hi: "पाँच बजे" }
+        answer: 1
+  - id: "bn-clinic-notice"
+    title: "क्लिनिक की एक सूचना"
+    theme: "health"
+    sentences:
+      - text: "ক্লিনিকে স্বাগতম।"
+        reading: "klinike sāgotom."
+        ipa: "klinike saɡot̪om"
+      - text: "ডাক্তার সকালে দশটা থেকে দেখেন।"
+        reading: "ḍāktār sôkāle dôśoṭā theke dekhen."
+        ipa: "ɖakt̪ar sɔkale d̪ɔʃoʈa t̪ʰeke d̪ekʰen"
+      - text: "অ্যাপয়েন্টমেন্ট ছাড়া অপেক্ষা করুন।"
+        reading: "êāpoyenṭomenṭ chāṛā ôpekkhā korun."
+        ipa: "ɔdʒapojenʈomenʈ tʃʰaɽa ɔpekkʰa korun"
+      - text: "টিকার জন্য আলাদা ঘর আছে।"
+        reading: "ṭikār jonn ālādā ghôr āche."
+        ipa: "ʈikar dʒonn alad̪a ɡʱɔr atʃʰe"
+      - text: "নিয়মিত পরীক্ষা করান।"
+        reading: "niyomit porikkhā kôrān."
+        ipa: "nijomit̪ porikkʰa kɔran"
+    questions:
+      - id: "bn-2810"
+        prompt: { en: "The doctor sees patients from ten in the morning.", hi: "डॉक्टर सुबह दस बजे से मरीज़ देखते हैं।" }
+        answer: true
+      - id: "bn-2811"
+        prompt: { en: "What should you do without an appointment?", hi: "अपॉइंटमेंट न हो तो क्या करना है?" }
+        options:
+          - { en: "Wait", hi: "इंतज़ार करना" }
+          - { en: "Go home", hi: "घर चले जाना" }
+        answer: 1
+      - id: "bn-2812"
+        prompt: { en: "Where do you go for a vaccine?", hi: "टीके के लिए कहाँ जाना होता है?" }
+        options:
+          - { en: "A separate room", hi: "एक अलग कमरे में" }
+          - { en: "The pharmacy", hi: "दवा की दुकान पर" }
+        answer: 1

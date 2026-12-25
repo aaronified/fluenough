@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-government"
+name: "पढ़ना: सरकार"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "दस्तावेज़ों के बारे में एक अफ़सर से सवाल, और आवेदन फ़ॉर्म पर लिखे निर्देश, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-at-the-office"
+    title: "अफ़सर से पूछना कि कौन-सा दस्तावेज़ चाहिए"
+    theme: "government"
+    sentences:
+      - text: "কোন নথি লাগবে, সেটা বলুন।"
+        reading: "kon nothi lāgobe, seṭā bolun."
+        ipa: "kon not̪ʰi laɡobe seʈa bolun"
+      - text: "আপনার পরিচয়পত্র আর ছবি দিন।"
+        reading: "āponār poricoyopotr ār chobi din."
+        ipa: "aponar poritʃojopot̪r ar tʃʰobi d̪in"
+      - text: "আবেদনের সঙ্গে একটা প্রমাণপত্র লাগবে।"
+        reading: "ābedoner sôṅge ekoṭā prômānopotro lāgobe."
+        ipa: "abed̪oner sɔŋɡe ekoʈa prɔmanopot̪r laɡobe"
+      - text: "কাল আসলে কাজ হয়ে যাবে।"
+        reading: "kāl āsole kāj hôye jābe."
+        ipa: "kal asole kadʒ ɦɔje dʒabe"
+      - text: "ঠিক আছে, ধন্যবাদ।"
+        reading: "ṭhik āche, dhonnobād."
+        ipa: "ʈʰik atʃʰe d̪ʱonnobad̪"
+    questions:
+      - id: "bn-3227"
+        prompt: { en: "The visitor asks which document is needed.", hi: "आने वाला पूछता है कि कौन-सा दस्तावेज़ चाहिए।" }
+        answer: true
+      - id: "bn-3228"
+        prompt: { en: "What must be brought with the application?", hi: "आवेदन के साथ क्या लाना है?" }
+        options:
+          - { en: "A certificate", hi: "एक प्रमाणपत्र" }
+          - { en: "A car", hi: "एक गाड़ी" }
+        answer: 1
+      - id: "bn-3229"
+        prompt: { en: "When will the work be done?", hi: "काम कब हो जाएगा?" }
+        options:
+          - { en: "If you come tomorrow", hi: "कल आने पर" }
+          - { en: "Today", hi: "आज ही" }
+        answer: 1
+  - id: "bn-form-instructions"
+    title: "आवेदन फ़ॉर्म पर लिखे निर्देश"
+    theme: "government"
+    sentences:
+      - text: "এই ফর্মটি সাবধানে পূরণ করুন।"
+        reading: "ei phôrmoṭi sābodhāne puron korun."
+        ipa: "ei pʰɔrmoʈi sabod̪ʱane puron korun"
+      - text: "নাম আর ঠিকানা স্পষ্টভাবে লিখুন।"
+        reading: "nām ār ṭhikānā spôśṭobhābe likhun."
+        ipa: "nam ar ʈʰikana spɔʃʈobʱabe likʰun"
+      - text: "ভোটার নম্বর দিন।"
+        reading: "bhoṭār nômbor din."
+        ipa: "bʱoʈar nɔmbor d̪in"
+      - text: "জমা দেওয়ার আগে সব তথ্য দেখুন।"
+        reading: "jômā deoyār āge sôb tottho dekhun."
+        ipa: "dʒɔma d̪eojar aɡe sɔb t̪ot̪t̪ʰ d̪ekʰun"
+      - text: "ভুল থাকলে আবেদন বাতিল হবে।"
+        reading: "bhul thākole ābedon bātil hôbe."
+        ipa: "bʱul t̪ʰakole abed̪on bat̪il ɦɔbe"
+    questions:
+      - id: "bn-3230"
+        prompt: { en: "The form must be filled in carefully.", hi: "फ़ॉर्म ध्यान से भरना है।" }
+        answer: true
+      - id: "bn-3231"
+        prompt: { en: "What should be written clearly?", hi: "क्या साफ़-साफ़ लिखना है?" }
+        options:
+          - { en: "The name and address", hi: "नाम और पता" }
+          - { en: "The favourite food", hi: "मनपसंद खाना" }
+        answer: 1
+      - id: "bn-3232"
+        prompt: { en: "What happens if there is a mistake?", hi: "अगर कोई गलती हो तो क्या होगा?" }
+        options:
+          - { en: "The application is cancelled", hi: "आवेदन रद्द हो जाएगा" }
+          - { en: "Nothing", hi: "कुछ नहीं" }
+        answer: 1

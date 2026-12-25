@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-relationships"
+name: "पढ़ना: रिश्ते"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "पड़ोसियों और पुराने दोस्तों की बातें, और एक पड़ोसी को धन्यवाद का नोट, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-neighbours-and-friends"
+    title: "पड़ोसियों और पुराने दोस्तों की बातें"
+    theme: "relationships"
+    sentences:
+      - text: "পড়শি রহিমা খালা আমাদের খুব সাহায্য করেন।"
+        reading: "pôṛośi rohimā khālā āmāder khub sāhājj kôren."
+        ipa: "pɔɽoʃi roɦima kʰala amad̪er kʰub saɦadʒdʒ kɔren"
+      - text: "ছোটবেলার বন্ধু সুমনের সঙ্গে আমার অনেক দিন দেখা হয়নি।"
+        reading: "choṭobelār bondhu sumoner sôṅge āmār ônek din dekhā hôyoni."
+        ipa: "tʃʰoʈobelar bond̪ʱu sumoner sɔŋɡe amar ɔnek d̪in d̪ekʰa ɦɔjoni"
+      - text: "কাল আমরা দেখা করব।"
+        reading: "kāl āmorā dekhā kôrob."
+        ipa: "kal amora d̪ekʰa kɔrob"
+      - text: "তার সঙ্গে আলাপ করতে আমার ভালো লাগে।"
+        reading: "tār sôṅge ālāp kôrote āmār bhālo lāge."
+        ipa: "t̪ar sɔŋɡe alap kɔrot̪e amar bʱalo laɡe"
+      - text: "সে খুব সদয় আর বিশ্বস্ত।"
+        reading: "se khub sôdoy ār biśśosto."
+        ipa: "se kʰub sɔd̪oj ar biʃʃost̪"
+    questions:
+      - id: "bn-3943"
+        prompt: { en: "The speaker often meets an old friend.", hi: "बोलने वाला एक पुराने दोस्त से अक्सर मिलता है।" }
+        answer: false
+      - id: "bn-3944"
+        prompt: { en: "Who helps the family a lot?", hi: "परिवार की बहुत मदद कौन करता है?" }
+        options:
+          - { en: "The neighbour", hi: "पड़ोसी" }
+          - { en: "The enemy", hi: "दुश्मन" }
+        answer: 1
+      - id: "bn-3945"
+        prompt: { en: "What will the speaker do tomorrow?", hi: "बोलने वाला कल क्या करेगा?" }
+        options:
+          - { en: "Meet the old friend", hi: "पुराने दोस्त से मिलेगा" }
+          - { en: "Move house", hi: "घर बदलेगा" }
+        answer: 1
+  - id: "bn-thank-you-note"
+    title: "पड़ोसी को धन्यवाद का नोट"
+    theme: "relationships"
+    sentences:
+      - text: "প্রিয় পড়শি, আপনার সাহায্যের জন্য ধন্যবাদ।"
+        reading: "priy pôṛośi, āponār sāhājjer jonn dhonnobād."
+        ipa: "prij pɔɽoʃi aponar saɦadʒdʒer dʒonn d̪ʱonnobad̪"
+      - text: "আপনি বিপদের দিনে আমাদের পাশে ছিলেন।"
+        reading: "āponi bipoder dine āmāder pāśe chilen."
+        ipa: "aponi bipod̪er d̪ine amad̪er paʃe tʃʰilen"
+      - text: "আপনার এই কৃতজ্ঞতা আমরা কখনো ভুলব না।"
+        reading: "āponār ei kritoggotā āmorā kôkhono bhulob nā."
+        ipa: "aponar ei krit̪oɡɡot̪a amora kɔkʰono bʱulob na"
+      - text: "আবার দেখা হবে।"
+        reading: "ābār dekhā hôbe."
+        ipa: "abar d̪ekʰa ɦɔbe"
+      - text: "শ্রদ্ধা সহ।"
+        reading: "śrôddhā sôh."
+        ipa: "ʃrɔd̪d̪ʱa sɔɦ"
+    questions:
+      - id: "bn-3946"
+        prompt: { en: "The writer thanks a neighbour for help.", hi: "लिखने वाला मदद के लिए पड़ोसी को धन्यवाद देता है।" }
+        answer: true
+      - id: "bn-3947"
+        prompt: { en: "When was the neighbour there for the family?", hi: "पड़ोसी परिवार के साथ कब था?" }
+        options:
+          - { en: "On a difficult day", hi: "मुश्किल के दिन" }
+          - { en: "On a holiday", hi: "छुट्टी के दिन" }
+        answer: 1
+      - id: "bn-3948"
+        prompt: { en: "What will the writer never forget?", hi: "लिखने वाला क्या कभी नहीं भूलेगा?" }
+        options:
+          - { en: "The neighbour's help", hi: "पड़ोसी की मदद" }
+          - { en: "The neighbour's car", hi: "पड़ोसी की गाड़ी" }
+        answer: 1

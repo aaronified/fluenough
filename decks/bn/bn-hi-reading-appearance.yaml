@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-appearance"
+name: "पढ़ना: शक्ल-सूरत"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-describing-a-friend"
+    title: "एक दोस्त के बारे में बताना"
+    theme: "appearance"
+    sentences:
+      - text: "আমার এক বন্ধু আছে।"
+        reading: "āmār ek bondhu āche."
+        ipa: "amar ek bond̪ʱu atʃʰe"
+      - text: "সে মাঝারি লম্বা।"
+        reading: "se mājhāri lômbā."
+        ipa: "se madʒʱari lɔmba"
+      - text: "তার চুল কোঁকড়া আর ঘন।"
+        reading: "tār cul kom̐kṛā ār ghôn."
+        ipa: "t̪ar tʃul kõkɽa ar ɡʱɔn"
+      - text: "তার মুখে হাসি থাকে।"
+        reading: "tār mukhe hāśi thāke."
+        ipa: "t̪ar mukʰe ɦaʃi t̪ʰake"
+      - text: "তার একটা নীল জামা আছে।"
+        reading: "tār ekṭā nil jāmā āche."
+        ipa: "t̪ar ekʈa nil dʒama atʃʰe"
+    questions:
+      - id: "bn-5462"
+        prompt: { en: "The friend is of medium height.", hi: "दोस्त का कद मझोला है।" }
+        answer: true
+      - id: "bn-5463"
+        prompt: { en: "What is the friend's hair like?", hi: "दोस्त के बाल कैसे हैं?" }
+        options:
+          - { en: "সোজা (śojā)", hi: "সোজা (śojā)" }
+          - { en: "কোঁকড়া (kom̐kṛā)", hi: "কোঁকড়া (kom̐kṛā)" }
+        answer: 2
+      - id: "bn-5464"
+        prompt: { en: "The friend has a red shirt.", hi: "दोस्त के पास लाल कमीज़ है।" }
+        answer: false
+  - id: "bn-lost-and-found-notice"
+    title: "खोया-पाया"
+    theme: "appearance"
+    sentences:
+      - text: "হারানো জিনিস: একটা ব্যাগ।"
+        reading: "hārāno jiniś: ekṭā bêg."
+        ipa: "ɦarano dʒiniʃ ekʈa bæɡ"
+      - text: "ব্যাগটা কালো আর বড়।"
+        reading: "bêgṭā kālo ār bôṛo."
+        ipa: "bæɡʈa kalo ar bɔɽo"
+      - text: "ব্যাগে একটা লাল বই আছে।"
+        reading: "bêge ekṭā lāl boi āche."
+        ipa: "bæɡe ekʈa lal boi atʃʰe"
+      - text: "ব্যাগের উপরে একটা দাগ আছে।"
+        reading: "bêger upore ekṭā dāg āche."
+        ipa: "bæɡer upore ekʈa d̪aɡ atʃʰe"
+      - text: "মালিক অফিসে আসুন।"
+        reading: "mālik ôphise āśun."
+        ipa: "malik ɔpʰise aʃun"
+    questions:
+      - id: "bn-5465"
+        prompt: { en: "The bag is black and big.", hi: "बैग काला और बड़ा है।" }
+        answer: true
+      - id: "bn-5466"
+        prompt: { en: "The bag has a mark on it.", hi: "बैग पर एक निशान है।" }
+        answer: true
+      - id: "bn-5467"
+        prompt: { en: "Where should the owner come?", hi: "मालिक को कहाँ आना है?" }
+        options:
+          - { en: "অফিসে (ôfise)", hi: "অফিসে (ôfise)" }
+          - { en: "বাড়িতে (bāṛite)", hi: "বাড়িতে (bāṛite)" }
+        answer: 1

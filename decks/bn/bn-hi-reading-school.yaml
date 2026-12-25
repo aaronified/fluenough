@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-school"
+name: "पढ़ना: स्कूल"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "सुनने के लिए एक बच्चे का स्कूल के दिन का वर्णन, और पढ़ने के लिए क्लास की समय-सारणी, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-school-day"
+    title: "स्कूल का एक दिन"
+    theme: "school"
+    sentences:
+      - text: "আমি সকালে স্কুলে যাই।"
+        reading: "āmi śokāle skule jāi."
+        ipa: "ami sɔkale skule dʒai"
+      - text: "প্রথম ক্লাসে বাংলা পড়ি।"
+        reading: "prôthom klāse bāṅlā poṛi."
+        ipa: "prɔt̪ʰom klase baŋla poɽi"
+      - text: "টিফিনের সময় বন্ধুদের সঙ্গে খেলি।"
+        reading: "ṭiphiner śomoy bôndhuder sôṅge kheli."
+        ipa: "ʈipʰiner sɔmoj bond̪ʱud̪er sɔŋɡe kʰeli"
+      - text: "বিকেলে বাড়িতে হোমওয়ার্ক করি।"
+        reading: "bikele bāṛite homoārk kori."
+        ipa: "bikele baɽit̪e ɦomoark kori"
+    questions:
+      - id: "bn-2201"
+        prompt: { en: "The child goes to school in the morning.", hi: "बच्चा सुबह स्कूल जाता है।" }
+        answer: true
+      - id: "bn-2202"
+        prompt: { en: "What does the child study in the first class?", hi: "बच्चा पहली क्लास में क्या पढ़ता है?" }
+        options:
+          - { en: "Bengali", hi: "बंगाली" }
+          - { en: "Science", hi: "विज्ञान" }
+        answer: 1
+      - id: "bn-2203"
+        prompt: { en: "When does the child do the homework?", hi: "बच्चा होमवर्क कब करता है?" }
+        options:
+          - { en: "After coming home in the afternoon", hi: "दोपहर बाद घर आकर" }
+          - { en: "Before school", hi: "स्कूल से पहले" }
+        answer: 1
+  - id: "bn-class-timetable"
+    title: "क्लास की समय-सारणी"
+    theme: "school"
+    sentences:
+      - text: "সোমবার: বাংলা, অঙ্ক, ইংরেজি।"
+        reading: "sombār: bāṅlā, ônko, iṅreji."
+        ipa: "sombar baŋla ɔŋko iŋredʒi"
+      - text: "মঙ্গলবার: বিজ্ঞান, ইতিহাস, ভূগোল।"
+        reading: "mônglābār: bigyān, itihās, bhūgol."
+        ipa: "mɔŋɡlobar biɡɡan it̪iɦas bʱuɡol"
+      - text: "বুধবার: খেলা আর ব্যায়াম।"
+        reading: "budhbār: khelā ār bêyām."
+        ipa: "bud̪ʱbar kʰela ar bæjam"
+      - text: "শুক্রবার: ছুটি।"
+        reading: "śukrabār: chuṭi."
+        ipa: "sukrobar tʃʰuʈi"
+    questions:
+      - id: "bn-2204"
+        prompt: { en: "There is no class on Friday.", hi: "शुक्रवार को कोई क्लास नहीं होती।" }
+        answer: true
+      - id: "bn-2205"
+        prompt: { en: "Which subjects are on Tuesday?", hi: "मंगलवार को कौन-से विषय हैं?" }
+        options:
+          - { en: "Science, history and geography", hi: "विज्ञान, इतिहास और भूगोल" }
+          - { en: "Maths and English", hi: "गणित और अंग्रेज़ी" }
+        answer: 1
+      - id: "bn-2206"
+        prompt: { en: "What is on Wednesday?", hi: "बुधवार को क्या है?" }
+        options:
+          - { en: "Sports and exercise", hi: "खेल और कसरत" }
+          - { en: "Science", hi: "विज्ञान" }
+        answer: 1

@@ -1,0 +1,84 @@
+schema: 1
+id: "bn-hi-reading-adverbs"
+name: "पढ़ना: कितनी बार"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "सुनने के लिए परिवार की एक छोटी बातचीत और रोज़ की आदतों पर एक छोटा सर्वे, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-how-often"
+    title: "परिवार के लोग क्या कितनी बार करते हैं"
+    theme: "adverbs"
+    sentences:
+      - text: "আমার বাবা সবসময় সকালে খবরের কাগজ পড়েন।"
+        reading: "āmār bābā sôbosomoy śôkāle khôborer kāgoj poṛen."
+        ipa: "amar baba sɔbosomoj ʃɔkale kʰɔborer kaɡodʒ pɔɽen"
+      - text: "মা প্রায়ই বাজারে যান।"
+        reading: "mā prāyoi bājāre jān."
+        ipa: "ma prajoi badʒare dʒan"
+      - text: "দাদা মাঝে মাঝে ফুটবল খেলেন।"
+        reading: "dādā mājhe mājhe phuṭbol khelen."
+        ipa: "d̪ad̪a madʒʱe madʒʱe pʰuʈbol kʰelen"
+      - text: "আমি কখনো রাতে ভাত খাই না।"
+        reading: "āmi kôkhono rāte bhāt khāi nā."
+        ipa: "ami kɔkʰono rat̪e bʱat̪ kʰai na"
+      - text: "বোন খুব ভালো গান গায়।"
+        reading: "bon khub bhālo gān gāy."
+        ipa: "bon kʰub bʱalo ɡan ɡaj"
+      - text: "ছোট ভাই একটু দেরিতে ঘুম থেকে ওঠে।"
+        reading: "choṭ bhāi ekṭu derite ghum theke oṭhe."
+        ipa: "tʃʰoʈo bʱai ekʈu d̪erit̪e ɡʱum t̪ʰeke oʈʰe"
+    questions:
+      - id: "bn-1987"
+        prompt: { en: "The father always reads the newspaper in the morning.", hi: "पिताजी हमेशा सुबह अखबार पढ़ते हैं।" }
+        answer: true
+      - id: "bn-1988"
+        prompt: { en: "How often does the mother go to the market?", hi: "माँ कितनी बार बाज़ार जाती हैं?" }
+        options:
+          - { en: "Always", hi: "हमेशा" }
+          - { en: "Often", hi: "अक्सर" }
+        answer: 2
+      - id: "bn-1989"
+        prompt: { en: "What does the speaker never eat at night?", hi: "बोलने वाला रात में क्या कभी नहीं खाता?" }
+        options:
+          - { en: "Rice", hi: "चावल" }
+          - { en: "Sweets", hi: "मिठाई" }
+        answer: 1
+  - id: "bn-habit-survey"
+    title: "रोज़ की आदतों पर एक सर्वे"
+    theme: "adverbs"
+    sentences:
+      - text: "এই জরিপে একটি প্রশ্ন ছিল: তুমি কত ঘন ঘন বই পড়ো?"
+        reading: "ei jôripe ekṭi prôśno chilo: tumi kôto ghôn ghôn boi poṛo?"
+        ipa: "ei dʒoripe ekʈi prɔʃno tʃʰilo t̪umi kɔt̪o ɡʱɔn ɡʱɔn boi pɔɽo"
+      - text: "উত্তর চারটি: সবসময়, প্রায়ই, মাঝে মাঝে আর কখনো না।"
+        reading: "uttor cārṭi: sôbosomoy, prāyoi, mājhe mājhe ār kôkhono nā."
+        ipa: "ut̪t̪or tʃarʈi sɔbosomoj prajoi madʒʱe madʒʱe ar kɔkʰono na"
+      - text: "অনেক মানুষ প্রায়ই চা খায়।"
+        reading: "ônek mānuś prāyoi cā khāy."
+        ipa: "ɔnek manuʃ prajoi tʃa kʰaj"
+      - text: "খুব কম মানুষ সবসময় রাত জেগে থাকে।"
+        reading: "khub kôm mānuś sôbosomoy rāt jege thāke."
+        ipa: "kʰub kɔm manuʃ sɔbosomoj rat̪ dʒeɡe t̪ʰake"
+      - text: "বেশির ভাগ মানুষ মাঝে মাঝে মিষ্টি খায়।"
+        reading: "beśir bhāg mānuś mājhe mājhe miśṭi khāy."
+        ipa: "beʃir bʱaɡ manuʃ madʒʱe madʒʱe miʃʈi kʰaj"
+    questions:
+      - id: "bn-1990"
+        prompt: { en: "How many answers does the survey give for how often?", hi: "सर्वे में “कितनी बार” के लिए कितने जवाब दिए गए हैं?" }
+        options:
+          - { en: "Two", hi: "दो" }
+          - { en: "Four", hi: "चार" }
+        answer: 2
+      - id: "bn-1991"
+        prompt: { en: "Most people in the survey eat sweets every day.", hi: "सर्वे में ज़्यादातर लोग रोज़ मिठाई खाते हैं।" }
+        answer: false
+      - id: "bn-1992"
+        prompt: { en: "What is the survey question about?", hi: "सर्वे का सवाल किस बारे में है?" }
+        options:
+          - { en: "How often people read books", hi: "लोग कितनी बार किताबें पढ़ते हैं" }
+          - { en: "How often people travel by train", hi: "लोग कितनी बार ट्रेन से सफ़र करते हैं" }
+        answer: 1

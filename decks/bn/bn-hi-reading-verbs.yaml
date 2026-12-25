@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-verbs"
+name: "पढ़ना: एक सुबह"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-morning-routine"
+    title: "हर कोई सुबह क्या करता है"
+    theme: "daily-life"
+    sentences:
+      - text: "বাবা সকালে ওঠেন।"
+        reading: "bābā sôkāle oṭhen."
+        ipa: "baba sɔkale oʈʰen"
+      - text: "মা রোজ সকালে হাঁটেন।"
+        reading: "mā roj sôkāle hām̐ṭen."
+        ipa: "ma rodʒ sɔkale ɦãʈen"
+      - text: "আমি সকালে কাজ করি।"
+        reading: "āmi sôkāle kāj kori."
+        ipa: "ami sɔkale kadʒ kori"
+      - text: "ছেলে সকালে খেলে।"
+        reading: "chele sôkāle khele."
+        ipa: "tʃʰele sɔkale kʰele"
+      - text: "তুমি কখন ওঠো?"
+        reading: "tumi kôkhon oṭho?"
+        ipa: "t̪umi kɔkʰon oʈʰo"
+    questions:
+      - id: "bn-5306"
+        prompt: { en: "The mother walks in the morning.", hi: "माँ सुबह टहलती हैं।" }
+        answer: true
+      - id: "bn-5307"
+        prompt: { en: "Which word means 'to walk'?", hi: "किस शब्द का मतलब 'टहलना' है?" }
+        options:
+          - { en: "হাঁটেন (hām̐ṭen)", hi: "হাঁটেন (hām̐ṭen)" }
+          - { en: "খেলে (khele)", hi: "খেলে (khele)" }
+        answer: 1
+      - id: "bn-5308"
+        prompt: { en: "What does the speaker ask the listener?", hi: "बोलने वाला सुनने वाले से क्या पूछता है?" }
+        options:
+          - { en: "What time they get up", hi: "वे कितने बजे उठते हैं" }
+          - { en: "Where they live", hi: "वे कहाँ रहते हैं" }
+        answer: 1
+  - id: "bn-fridge-note"
+    title: "फ़्रिज पर लगा एक नोट"
+    theme: "food"
+    sentences:
+      - text: "আপনি দুধ রাখুন।"
+        reading: "āpni dudh rākhun."
+        ipa: "apni d̪ud̪ʱ rakʰun"
+      - text: "মাছ আর ডিম রাখো।"
+        reading: "māch ār ḍim rākho."
+        ipa: "matʃʰ ar ɖim rakʰo"
+      - text: "ফল খাও।"
+        reading: "phôl khāo."
+        ipa: "pʰɔl kʰao"
+      - text: "আমাকে আপেল দিন।"
+        reading: "āmāke āpel din."
+        ipa: "amake apel d̪in"
+      - text: "তুমি কী খাও?"
+        reading: "tumi ki khāo?"
+        ipa: "t̪umi ki kʰao"
+    questions:
+      - id: "bn-5309"
+        prompt: { en: "The note asks the reader to buy milk.", hi: "नोट पढ़ने वाले से दूध खरीदने को कहता है।" }
+        answer: false
+      - id: "bn-5310"
+        prompt: { en: "Which word means 'fruit'?", hi: "किस शब्द का मतलब 'फल' है?" }
+        options:
+          - { en: "মাছ (māch)", hi: "মাছ (māch)" }
+          - { en: "ফল (phôl)", hi: "ফল (phôl)" }
+        answer: 2
+      - id: "bn-5311"
+        prompt: { en: "What does 'আমাকে আপেল দিন (āmāke āpel din)' ask for?", hi: "'আমাকে আপেল দিন (āmāke āpel din)' में क्या माँगा गया है?" }
+        options:
+          - { en: "An apple, to be given to the speaker", hi: "एक सेब, जो बोलने वाले को दिया जाए" }
+          - { en: "A taxi", hi: "एक टैक्सी" }
+        answer: 1

@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-workplace"
+name: "पढ़ना: काम की जगह"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "नई नौकरी का पहला दिन और दफ़्तर की एक सूचना, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-first-day-at-work"
+    title: "नए सहकर्मी का पहला दिन"
+    theme: "workplace"
+    sentences:
+      - text: "আজ আমার প্রথম দিন, অফিসে যাচ্ছি।"
+        reading: "āj āmār prôthom din, ôphise jācchi."
+        ipa: "adʒ amar prɔt̪ʰom d̪in ɔpʰise dʒatʃtʃʰi"
+      - text: "ম্যানেজার আমাকে সহকর্মীদের সঙ্গে পরিচয় করিয়ে দিলেন।"
+        reading: "mênejār āmāke sôhokormider sôṅge poricoy koriye dilen."
+        ipa: "mænedʒar amake sɔɦokormid̪er sɔŋɡe poritʃoj korije d̪ilen"
+      - text: "আমার বস খুব ভালো মানুষ।"
+        reading: "āmār bôs khub bhālo mānuś."
+        ipa: "amar bɔs kʰub bʱalo manuʃ"
+      - text: "আমাকে একটা ডেস্ক আর কম্পিউটার দেওয়া হয়েছে।"
+        reading: "āmāke ekoṭā ḍesk ār kompiuṭār deoyā hôyeche."
+        ipa: "amake ekoʈa ɖesk ar kompiuʈar d̪eoja ɦɔjetʃʰe"
+      - text: "দুপুরে এক ঘণ্টার বিরতি।"
+        reading: "dupure ek ghônṭār biroti."
+        ipa: "d̪upure ek ɡʱɔnʈar birot̪i"
+    questions:
+      - id: "bn-2675"
+        prompt: { en: "The writer's first day at work is today.", hi: "लिखने वाले का आज काम पर पहला दिन है।" }
+        answer: true
+      - id: "bn-2676"
+        prompt: { en: "What did the manager do?", hi: "मैनेजर ने क्या किया?" }
+        options:
+          - { en: "Sent the writer home", hi: "लिखने वाले को घर भेज दिया" }
+          - { en: "Introduced the writer to colleagues", hi: "लिखने वाले को सहकर्मियों से मिलवाया" }
+        answer: 2
+      - id: "bn-2677"
+        prompt: { en: "What was the writer given?", hi: "लिखने वाले को क्या दिया गया?" }
+        options:
+          - { en: "A desk and a computer", hi: "एक डेस्क और कंप्यूटर" }
+          - { en: "A car and a phone", hi: "एक गाड़ी और फ़ोन" }
+        answer: 1
+  - id: "bn-office-notice"
+    title: "दफ़्तर की एक सूचना"
+    theme: "workplace"
+    sentences:
+      - text: "সব কর্মীর জন্য জরুরি সভা।"
+        reading: "sôb kormir jonn joruri sôbhā."
+        ipa: "sɔb kormir dʒonn dʒoruri sɔbʱa"
+      - text: "সভা বৃহস্পতিবার দুপুরে তিনটায়।"
+        reading: "sôbhā brihospotibār dupure tinoṭāy."
+        ipa: "sɔbʱa briɦospot̪ibar d̪upure t̪inoʈaj"
+      - text: "সবাইকে সময়মতো আসতে হবে।"
+        reading: "sôbāike sômoyomoto āsote hôbe."
+        ipa: "sɔbaike sɔmojomot̪o asot̪e ɦɔbe"
+      - text: "রিপোর্ট আজই জমা দিন।"
+        reading: "riporṭ ājoi jômā din."
+        ipa: "riporʈ adʒoi dʒɔma d̪in"
+      - text: "অনুমোদন ছাড়া কেউ ছুটি নিতে পারবে না।"
+        reading: "ônumodon chāṛā keu chuṭi nite pārobe nā."
+        ipa: "ɔnumod̪on tʃʰaɽa keu tʃʰuʈi nit̪e parobe na"
+    questions:
+      - id: "bn-2678"
+        prompt: { en: "The meeting is on Thursday afternoon.", hi: "सभा गुरुवार को दोपहर में है।" }
+        answer: true
+      - id: "bn-2679"
+        prompt: { en: "What must be done today?", hi: "आज क्या करना ज़रूरी है?" }
+        options:
+          - { en: "Submit the report", hi: "रिपोर्ट जमा करना" }
+          - { en: "Go home early", hi: "जल्दी घर जाना" }
+        answer: 1
+      - id: "bn-2680"
+        prompt: { en: "Who may not take leave without approval?", hi: "मंज़ूरी के बिना कौन छुट्टी नहीं ले सकता?" }
+        options:
+          - { en: "Everyone", hi: "कोई भी कर्मचारी" }
+          - { en: "Nobody", hi: "ऐसा कोई नहीं" }
+        answer: 1

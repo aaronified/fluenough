@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-before-after"
+name: "पढ़ना: पहले और बाद में"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "दिन के कामों का क्रम और एक कार्यक्रम का शेड्यूल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई गलती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-order-of-events"
+    title: "बताना कि किससे पहले और किसके बाद क्या होता है"
+    theme: "sports"
+    sentences:
+      - text: "সকালে ঘুম থেকে উঠে চা খাই।"
+        reading: "sôkāle ghum theke uṭhe cā khāi."
+        ipa: "sɔkale ɡʱum t̪ʰeke uʈʰe tʃa kʰai"
+      - text: "চা খাওয়ার পরে ব্যায়াম করি।"
+        reading: "cā khāoyār pôre bêyām kori."
+        ipa: "tʃa kʰaojar pɔre bæjam kori"
+      - text: "ব্যায়ামের আগে জল খাই।"
+        reading: "bêyāmer āge jôl khāi."
+        ipa: "bæjamer aɡe dʒɔl kʰai"
+      - text: "স্নান করার পরে অফিসে যাই।"
+        reading: "snān kôrār pôre ôphise jāi."
+        ipa: "snan kɔrar pɔre ɔpʰise dʒai"
+      - text: "অফিসে যাওয়ার আগে নাস্তা করি।"
+        reading: "ôphise jāoyār āge nāstā kori."
+        ipa: "ɔpʰise dʒaojar aɡe nast̪a kori"
+    questions:
+      - id: "bn-3385"
+        prompt: { en: "The speaker exercises after having tea.", hi: "बोलने वाला चाय पीने के बाद कसरत करता है।" }
+        answer: true
+      - id: "bn-3386"
+        prompt: { en: "What comes before the exercise?", hi: "कसरत से पहले क्या होता है?" }
+        options:
+          - { en: "Drinking water", hi: "पानी पीना" }
+          - { en: "Going to the office", hi: "दफ़्तर जाना" }
+        answer: 1
+      - id: "bn-3387"
+        prompt: { en: "What comes before going to the office?", hi: "दफ़्तर जाने से पहले क्या होता है?" }
+        options:
+          - { en: "Having breakfast", hi: "नाश्ता करना" }
+          - { en: "Sleeping", hi: "सोना" }
+        answer: 1
+  - id: "bn-event-schedule"
+    title: "कार्यक्रम के दिन का शेड्यूल"
+    theme: "sports"
+    sentences:
+      - text: "আসার আগে টিকিট দেখাও।"
+        reading: "āsār āge ṭikiṭ dekhāo."
+        ipa: "asar aɡe ʈikiʈ d̪ekʰao"
+      - text: "অনুষ্ঠান শুরু হওয়ার পরে খাবার দেওয়া হবে।"
+        reading: "ônuśṭhān śuru hôoyār pôre khābār deoyā hôbe."
+        ipa: "ɔnuʃʈʰan ʃuru ɦɔojar pɔre kʰabar d̪eoja ɦɔbe"
+      - text: "নাম লেখানোর পরে ব্যাজ নাও।"
+        reading: "nām lekhānor pôre bêj nāo."
+        ipa: "nam lekʰanor pɔre bædʒ nao"
+      - text: "শেষ হওয়ার আগে সবাই বেরোবে না।"
+        reading: "śeś hôoyār āge sôbāi berobe nā."
+        ipa: "ʃeʃ ɦɔojar aɡe sɔbai berobe na"
+      - text: "বিকেলের পরে বাড়ি যাবে।"
+        reading: "bikeler pôre bāṛi jābe."
+        ipa: "bikeler pɔre baɽi dʒabe"
+    questions:
+      - id: "bn-3388"
+        prompt: { en: "Food is served after the event starts.", hi: "खाना कार्यक्रम शुरू होने के बाद दिया जाता है।" }
+        answer: true
+      - id: "bn-3389"
+        prompt: { en: "What should be shown before entering?", hi: "अंदर जाने से पहले क्या दिखाना है?" }
+        options:
+          - { en: "The ticket", hi: "टिकट" }
+          - { en: "The bag", hi: "बैग" }
+        answer: 1
+      - id: "bn-3390"
+        prompt: { en: "When can people leave?", hi: "लोग कब जा सकते हैं?" }
+        options:
+          - { en: "Not before the end", hi: "खत्म होने से पहले नहीं" }
+          - { en: "At any time", hi: "किसी भी समय" }
+        answer: 1
