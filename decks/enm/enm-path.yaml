@@ -37,7 +37,9 @@ alphabet: []
 units:
   - decks: ["enm-phrasebook", "enm-first-words", "*"]
     words: 10
-  - planned: { id: "enm-sound-differences", grammar: ["sound-differences", "spelling-variation"] }
+  - decks: ["enm-grammar-sound-differences", "enm-grammar-spelling-variation"]
+    grammar: ["sound-differences", "spelling-variation"]
+    words: 15
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short passage in Middle English showing sound differences, spelling variation, read aloud" } }
     reading_passages:
@@ -90,7 +92,9 @@ units:
       - { id: "quantities-heard", text: { "en": "A short passage in Middle English on the theme quantities, read aloud" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Middle English on the theme quantities" } }
-  - planned: { id: "enm-grammar-noun-endings", grammar: ["noun-endings"] }
+  - decks: ["enm-grammar-noun-endings"]
+    grammar: ["noun-endings"]
+    words: 0
     listening_passages:
       - { id: "grammar-noun-endings-heard", text: { "en": "A short passage in Middle English showing noun endings, read aloud" } }
     reading_passages:
@@ -119,7 +123,9 @@ units:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Middle English on the theme more verbs, read aloud" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Middle English on the theme more verbs" } }
-  - planned: { id: "enm-grammar-pronoun-forms", grammar: ["pronoun-forms"] }
+  - decks: ["enm-grammar-pronoun-forms"]
+    grammar: ["pronoun-forms"]
+    words: 0
     listening_passages:
       - { id: "grammar-pronoun-forms-heard", text: { "en": "A short passage in Middle English showing pronoun forms, read aloud" } }
     reading_passages:
@@ -142,7 +148,9 @@ units:
       - { id: "food-heard", text: { "en": "A short passage in Middle English on the theme food, read aloud" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Middle English on the theme food" } }
-  - planned: { id: "enm-grammar-present", grammar: ["present-tense"] }
+  - decks: ["enm-grammar-present-tense"]
+    grammar: ["present-tense"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Middle English showing present tense, read aloud" } }
     reading_passages:
@@ -171,7 +179,9 @@ units:
       - { id: "things-heard", text: { "en": "A short passage in Middle English on the theme things, read aloud" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Middle English on the theme things" } }
-  - planned: { id: "enm-grammar-be-verbs", grammar: ["be-verbs"] }
+  - decks: ["enm-grammar-be-verbs"]
+    grammar: ["be-verbs"]
+    words: 0
     listening_passages:
       - { id: "grammar-be-verbs-heard", text: { "en": "A short passage in Middle English showing be verbs, read aloud" } }
     reading_passages:

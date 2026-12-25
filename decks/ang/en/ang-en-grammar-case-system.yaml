@@ -1,0 +1,31 @@
+"schema": 1
+"id": "ang-en-grammar-case-system"
+"kind": "layer"
+"core": "ang-grammar-case-system"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "The five cases"
+"description": "The five cases of Old English on two masculine nouns, mūð (mouth) and finger, singular and plural. Not yet checked by an Anglo-Saxonist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "The five cases"
+  "slot_name": "case"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "nominative": "nominative"
+    "genitive": "genitive"
+    "dative": "dative"
+    "accusative": "accusative"
+    "instrumental": "instrumental"
+  "entries":
+    "muth-sg": "mouth"
+    "muth-pl": "mouths"
+    "finger-sg": "finger"
+    "finger-pl": "fingers"
+  "notes": "Smith, section 12: the nominative is the subject, the genitive is \"of\", the dative is \"to\" or \"for\", the accusative is the direct object, and the instrumental is \"with\" or \"by\". The dative and instrumental are alike in all nouns. finger drops its second vowel before an ending (fingres)."

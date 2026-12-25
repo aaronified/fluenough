@@ -1,0 +1,56 @@
+"schema": 1
+"id": "ang-grammar-sound-differences"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "ang"
+  "iso639_3": "ang"
+  "name": "Old English"
+  "script": "latin"
+  "icon": "Æ"
+"license": "CC-BY-SA-4.0"
+"source": "C. Alphonso Smith, An Old English Grammar and Exercise Book, Project Gutenberg eBook 31277 (public domain in the USA), sections 6, 8 and 9."
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "slots":
+    - "first"
+    - "second"
+  "entries":
+    - "lemma": "long and short o"
+      "key": "length-o"
+      "forms":
+        "first": "gōd"
+        "second": "god"
+    - "lemma": "long and short a"
+      "key": "length-a"
+      "forms":
+        "first": "mān"
+        "second": "man"
+    - "lemma": "long and short o before r"
+      "key": "length-or"
+      "forms":
+        "first": "fōr"
+        "second": "for"
+    - "lemma": "c, hard and palatal"
+      "key": "c-hard-soft"
+      "forms":
+        "first": "cyning"
+        "second": "cild"
+    - "lemma": "c, hard and palatal again"
+      "key": "c-hard-soft-2"
+      "forms":
+        "first": "cwēn"
+        "second": "cēowan"
+    - "lemma": "h at the start and at the end"
+      "key": "h-place"
+      "forms":
+        "first": "habban"
+        "second": "ðurh"
+    - "lemma": "f and s between vowels"
+      "key": "f-voice"
+      "forms":
+        "first": "ofer"
+        "second": "rīsan"
