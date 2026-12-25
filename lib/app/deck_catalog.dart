@@ -555,6 +555,41 @@ class Catalog {
   CoursePath? pathOf(DeckEntry entry) =>
       paths['${entry.language.code}/${entry.deck.native.code}'];
 
+  /// The path of [language]'s course explained in the first of [natives],
+  /// each of its decks from the first of them that has it (ADR-0064), with
+  /// the course's own decks the path leaves out put where its wildcards say,
+  /// as [paths] has them. With one native it is that course's own path. Null
+  /// if the language has none.
+  CoursePath? coursePathOf(String language, List<String> natives) {
+    if (natives.isEmpty) return null;
+    final languagePath = languagePaths[language];
+    if (languagePath == null || natives.length == 1) {
+      return paths['$language/${natives.first}'];
+    }
+    return _borrowing['$language/${natives.join('/')}'] ??= _borrowedPath(
+      languagePath,
+      natives,
+    );
+  }
+
+  /// The paths [coursePathOf] has worked out, by language and natives.
+  final Map<String, CoursePath> _borrowing = <String, CoursePath>{};
+
+  CoursePath _borrowedPath(LanguagePath languagePath, List<String> natives) {
+    final byId = <String, DeckEntry>{
+      for (final e in decks)
+        if (e.language.code == languagePath.language) e.id: e,
+    };
+    final path = languagePath.forCourse(natives, exists: byId.containsKey);
+    return path.placing(<({String id, String? theme})>[
+      for (final e in byId.values)
+        if (e.deck.native.code == natives.first &&
+            path.unitOf(e.id) == null &&
+            e.deck.genre == null)
+          (id: e.id, theme: e.deck.theme),
+    ], (id) => byId[id]?.deck.theme);
+  }
+
   /// The deck with [id], one a learner added from a search included.
   DeckEntry? byId(String id) {
     for (final entry in decks) {

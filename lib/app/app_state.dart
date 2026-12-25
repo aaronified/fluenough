@@ -52,7 +52,7 @@ import '../core/data/themes.dart';
 import '../core/grading/synonym_sets.dart';
 import '../core/decks/adult_gate.dart';
 import '../core/decks/language_summary.dart'
-    show LanguageSummary, SummaryCourse, SummaryStamp, skillMapOf;
+    show LanguageSummary, SummaryStamp, skillMapOf;
 import '../core/decks/language_unit.dart' show isSharedUnitPath;
 import '../core/models/fact.dart';
 import '../core/models/situation.dart';
@@ -83,7 +83,9 @@ import 'font_check.dart';
 import 'deck_import.dart';
 import 'features.dart';
 import 'haptics.dart';
+import 'course_explaining.dart';
 import 'language_choice.dart';
+import 'language_migration.dart';
 import 'language_offer.dart' show learnedFiguresOf;
 import 'language_unit_job.dart' show summariseLanguage;
 import 'learned_cache.dart';
@@ -310,6 +312,7 @@ class AppState extends ChangeNotifier {
     deckDownloads
       ?..wantsFont = fontCheck.wants
       ..usesFont = fontCheck.uses
+      ..courseNatives = downloadNatives
       ..learningLanguages = () => <String>{
         ...learningCodes,
         // The languages the learner speaks: the interface's scripts load
@@ -657,9 +660,12 @@ class AppState extends ChangeNotifier {
     restoreAdded: restoreAddedDecks,
   );
 
-  /// After a restore, the languages the backup lists that are not on the
-  /// phone download, one after another, with the usual progress.
+  /// After a restore, what the restored settings lack is filled in
+  /// ([LanguageMigration.migrateLanguages]), then the languages the backup
+  /// lists that are not on the phone download, one after another, with the
+  /// usual progress.
   void _downloadRestored(List<String> languages) {
+    migrateLanguages();
     final downloads = deckDownloads;
     if (downloads == null) return;
     unawaited(() async {
@@ -1470,8 +1476,64 @@ class AppState extends ChangeNotifier {
     return null;
   }
 
-  /// The path of [entry]'s course (ADR-0013), or null if it has none.
+  /// The path of [entry]'s own course (ADR-0013), or null if it has none.
+  /// What is shown is [coursePathOf], which borrows decks.
   CoursePath? pathOf(DeckEntry entry) => _catalog.pathOf(entry);
+
+  /// [language]'s course path as it is shown: explained in [native], else in
+  /// [courseNative]'s language, each deck from the first of the course's
+  /// languages that has it (ADR-0064). Null if it has no path, or no deck
+  /// teaches it.
+  CoursePath? coursePathOf(String language, {String? native}) {
+    final use = native ?? courseNative(language);
+    if (use == null) return null;
+    return _catalog.coursePathOf(language, courseChain(language, use));
+  }
+
+  /// The decks of [language]'s course, the one method that answers it
+  /// (ADR-0064): those explained in its language ([native], else
+  /// [courseNative]'s), and those its path borrows from another. Of [from],
+  /// else of [decksOf].
+  List<DeckEntry> courseDecksOf(
+    String language, {
+    String? native,
+    Iterable<DeckEntry>? from,
+  }) {
+    final use = native ?? courseNative(language);
+    if (use == null) return <DeckEntry>[];
+    final onPath =
+        coursePathOf(language, native: use)?.deckIds.toSet() ??
+        const <String>{};
+    return <DeckEntry>[
+      for (final entry in from ?? decksOf(language))
+        if (entry.language.code == language &&
+            (entry.deck.native.code == use || onPath.contains(entry.id)))
+          entry,
+    ];
+  }
+
+  /// The language [language]'s course is explained in, [native] or else
+  /// [courseNative]'s, with its name; null if it has none.
+  LanguageInfo? courseNativeInfo(String language, {String? native}) {
+    final use = native ?? courseNative(language);
+    if (use == null) return null;
+    for (final option in madeIn(language)) {
+      if (option.native.code == use) return option.native;
+    }
+    return null;
+  }
+
+  /// The language [entry] is explained in, when its course borrows it from
+  /// another than its own (ADR-0064): what it is marked with, "in English".
+  /// Null for any other deck.
+  LanguageInfo? borrowedFrom(DeckEntry entry) {
+    final language = entry.language.code;
+    final use = courseNative(language);
+    if (use == null || entry.deck.native.code == use) return null;
+    return coursePathOf(language)?.unitOf(entry.id) == null
+        ? null
+        : entry.deck.native;
+  }
 
   /// [language]'s own path (ADR-0036), shared by every native language it
   /// is taught from, with the units it plans and its regions; null if it
@@ -1487,8 +1549,8 @@ class AppState extends ChangeNotifier {
   /// only the [shownLanguage]'s while one is chosen (#461): what Today
   /// teaches and reviews, so that its counts and its sessions agree.
   ///
-  /// Each language's decks taught from the language its course is learned
-  /// from ([courseNative]) come first, then those taught from a language
+  /// Each language's course decks ([courseDecksOf]) come first, then those
+  /// taught from a language
   /// the learner speaks, best known first (#53); otherwise the catalog's
   /// order holds. A review takes a card shared across native languages from
   /// the first deck that has it, so it is shown as the course teaches it.
@@ -1507,11 +1569,11 @@ class AppState extends ChangeNotifier {
             LanguageChoice.shows(shown, entry.language.code))
           entry,
     ];
-    final natives = <String, String?>{
+    final taught = <String>{
       for (final code in <String>{for (final e in mine) e.language.code})
-        code: courseNative(code),
+        for (final e in courseDecksOf(code, from: mine)) e.id,
     };
-    int rank(DeckEntry e) => e.deck.native.code == natives[e.language.code]
+    int rank(DeckEntry e) => taught.contains(e.id)
         ? -1
         : settings.rankOf(e.deck.native.code) ??
               settings.spokenLanguages.length;
@@ -1843,6 +1905,8 @@ class AppState extends ChangeNotifier {
       // that the decks and the progress change together.
       if (progress case final DatabaseProgress p) await p.skillsSettled;
       _logKindProblems();
+      // A course whose decks have just arrived is given what explains it.
+      settleCourses();
       notifyListeners();
       await refreshVoices(tags: _voiceScopeAfterLaunch());
     }, extra: <String, Object?>{'cause': cause});
@@ -2363,6 +2427,8 @@ class AppState extends ChangeNotifier {
       }
       await _span('progress ready (waited)', () => progressReady);
       await recommendationProgress.load();
+      // Before anything is drawn or removed (ADR-0064).
+      migrateLanguages();
       _status = CatalogStatus.ready;
       log.event('Decks loaded: ${decks.length}');
       marks?.count('loaded', <String, Object?>{
@@ -3001,10 +3067,12 @@ class AppState extends ChangeNotifier {
     final profile = _profiles[at];
     if (profile.languages == null) {
       settings.learningLanguages = codes;
+      settleCourses();
       return;
     }
     _profiles[at] = profile.copyWith(languages: codes.toSet());
     notifyListeners();
+    settleCourses();
   }
 
   /// Adds a profile and returns it. It does not become current; call
@@ -4061,61 +4129,31 @@ class AppState extends ChangeNotifier {
     ]);
   }
 
-  /// The native languages the learner may learn [language] from, in
-  /// catalog order, each with its coverage (ADR-0036): those that teach it
-  /// and that the learner speaks, or, when they speak none of them, every
-  /// one that teaches it. Empty if no deck teaches [language].
+  /// The languages the learner may have [language]'s course explained in,
+  /// each with its coverage (ADR-0036, ADR-0064): those it is made in
+  /// ([CourseExplaining.madeIn]) that the learner speaks, or, when they speak
+  /// none of them, every one. Empty if no deck teaches [language].
   List<NativeOption> nativeOptions(String language) {
-    // From the language's summary in the directory: no unit is read for it
-    // (ADR-0062). Its courses are in the order its decks first name them.
-    final natives = <String, SummaryCourse>{
-      for (final course in summaryOf(language)?.courses ?? <SummaryCourse>[])
-        course.native: course,
-    };
-    final spoken = <SummaryCourse>[
-      for (final course in natives.values)
-        if (settings.rankOf(course.native) != null) course,
+    // From the index and the language's summary in the directory: no unit is
+    // read for it (ADR-0062).
+    final options = madeIn(language);
+    final spoken = <NativeOption>[
+      for (final option in options)
+        if (settings.rankOf(option.native.code) != null) option,
     ];
-    return <NativeOption>[
-      for (final course in spoken.isEmpty ? natives.values : spoken)
-        (
-          native: course.nativeLanguage,
-          covered: course.hasPath ? course.coveredUnits : null,
-          total: course.hasPath ? course.writtenUnits : null,
-        ),
-    ];
+    return spoken.isEmpty ? options : spoken;
   }
 
-  /// The native language [language] is offered from first: the one whose
-  /// decks teach the most of its written units, ties going to the
-  /// best-known language the learner speaks, else to the first in the
-  /// catalog. With only one to choose from, that one.
-  String? suggestedNative(String language) {
-    final options = nativeOptions(language);
-    if (options.isEmpty) return null;
-    int rank(NativeOption o) =>
-        settings.rankOf(o.native.code) ?? settings.spokenLanguages.length;
-    return options
-        .reduce((best, o) {
-          final more = (o.covered ?? 0).compareTo(best.covered ?? 0);
-          if (more != 0) return more > 0 ? o : best;
-          return rank(o) < rank(best) ? o : best;
-        })
-        .native
-        .code;
-  }
-
-  /// The native language [language]'s course is taught from: the one the
-  /// learner chose, while it still teaches it, else [suggestedNative]. A
-  /// unit with no deck in it is "Coming", never taught from another
-  /// language's decks. Null if no deck teaches [language].
+  /// The language [language]'s course is explained in (ADR-0064): what is
+  /// recorded for it, once its decks are on the phone, else what the rule
+  /// says of those that are. A unit not written in it is taught from another
+  /// ([courseDecksOf]). Null if no deck teaches [language].
   String? courseNative(String language) {
-    final chosen = settings.courseNative(language);
-    if (chosen != null &&
-        nativeOptions(language).any((o) => o.native.code == chosen)) {
-      return chosen;
-    }
-    return suggestedNative(language);
+    final here = nativesOnPhone(language);
+    if (here.isEmpty) return null;
+    final use = settings.courseUse(language);
+    if (use != null && here.contains(use)) return use;
+    return explainByRule(language, here) ?? here.first;
   }
 
   /// Whether to ask the learner which language to learn [language] from:
@@ -4139,27 +4177,29 @@ class AppState extends ChangeNotifier {
         options.every((o) => settings.rankOf(o.native.code) != null);
   }
 
-  /// Records that [language] is learned from [native], among the options
-  /// offered now.
-  void chooseNative(String language, String native) => settings.setCourseNative(
-    language,
-    native,
-    offered: <String>[
+  /// Records that the learner chose [native] to explain [language]'s course,
+  /// among the options offered now: their own choice, and what it is shown in.
+  void chooseNative(String language, String native) {
+    final offered = <String>[
       for (final option in nativeOptions(language)) option.native.code,
-    ],
-  );
+    ];
+    settings
+      ..setCourseNative(language, native, offered: offered)
+      ..setCourseUse(language, native, offered: offered);
+  }
 
-  /// The units of [language]'s course, in teaching order: the course taught
-  /// from [courseNative], or [native] where given. Its path's units, or
-  /// without a path each deck as a unit, in catalog order; a deck its path
-  /// leaves out follows as a unit of its own. Without its alphabet, the
-  /// decks the path marks as needing it are left out. Empty if no deck
+  /// The units of [language]'s course, in teaching order: the course
+  /// explained in [courseNative]'s language, or [native] where given, a unit
+  /// not written in it taught from another ([courseDecksOf]). Its path's
+  /// units, or without a path each deck as a unit, in catalog order; a deck
+  /// its path leaves out follows as a unit of its own. Without its alphabet,
+  /// the decks the path marks as needing it are left out. Empty if no deck
   /// teaches [language]. Whether the profile learns it does not matter:
   /// placement asks before it does.
   ///
   /// [alphabet] overrides whether the alphabet is learned, [scripts] which
-  /// scripts are (over [alphabet]), and [native] which language it is
-  /// learned from, for placement, which asks before any is saved.
+  /// scripts are (over [alphabet]), and [native] which language explains it,
+  /// for placement, which asks before any is saved.
   List<List<DeckEntry>> courseUnits(
     String language, {
     bool? alphabet,
@@ -4171,12 +4211,10 @@ class AppState extends ChangeNotifier {
         if (entry.language.code == language) entry,
     ];
     if (teaching.isEmpty) return const <List<DeckEntry>>[];
-    native ??= courseNative(language);
-    final course = <DeckEntry>[
-      for (final entry in teaching)
-        if (entry.deck.native.code == native) entry,
-    ];
-    final path = pathOf(course.first);
+    final use = native ?? courseNative(language);
+    if (use == null) return const <List<DeckEntry>>[];
+    final path = coursePathOf(language, native: use);
+    final course = courseDecksOf(language, native: use, from: teaching);
     // Learned without its alphabet, the course leaves out the decks that
     // need it; with several scripts, those of each script not learned.
     if (path != null) {
@@ -4487,7 +4525,7 @@ class AppState extends ChangeNotifier {
     // The script units of the scripts learned (#623): one skipped is not
     // waited for.
     final units = courseUnits(language);
-    final path = units.isEmpty ? null : pathOf(units.first.first);
+    final path = units.isEmpty ? null : coursePathOf(language);
     if (path == null) return true;
     bool script(List<DeckEntry> unit) =>
         unit.every((e) => path.alphabet.contains(e.id));
@@ -4607,15 +4645,23 @@ class AppState extends ChangeNotifier {
   }
 
   /// The card [id], as a deck of [card]'s language and native language lists
-  /// it, or null where the learner has no such card in that course.
+  /// it, else as another of its course's decks does, or null where the learner
+  /// has no such card in that course.
   Card? cardInCourseOf(Card card, String id) {
     final entry = deckOf(card);
     if (entry == null) return null;
-    for (final other in decksOf(entry.language.code)) {
+    final decks = decksOf(entry.language.code);
+    for (final other in decks) {
       if (other.language.code != entry.language.code ||
           other.deck.native.code != entry.deck.native.code) {
         continue;
       }
+      for (final c in other.cards) {
+        if (c.id == id) return c;
+      }
+    }
+    // A unit explained in another language (ADR-0064).
+    for (final other in courseDecksOf(entry.language.code, from: decks)) {
       for (final c in other.cards) {
         if (c.id == id) return c;
       }
@@ -5621,10 +5667,12 @@ class AppState extends ChangeNotifier {
     final seen = <String>{};
     final ipaDecks = _ipaDecks();
     final cards = <Card>[
-      for (final entry in ipaDecks)
-        if (native == null || entry.deck.native.code == native)
-          for (final c in entry.cards)
-            if (seen.add(c.id)) c,
+      for (final entry
+          in native == null
+              ? ipaDecks
+              : courseDecksOf(ipaLanguageCode, from: ipaDecks))
+        for (final c in entry.cards)
+          if (seen.add(c.id)) c,
     ];
     // A course taught from no language the learner speaks still has cards.
     if (cards.isEmpty && native != null) {
@@ -5698,18 +5746,20 @@ class AppState extends ChangeNotifier {
   List<SessionItem> soundsItems(DrillRequest request) {
     final ids = request.cardIds ?? const <String>{};
     final byId = <String, Card>{};
-    final native = courseNative(ipaLanguageCode);
     final ipaDecks = _perLanguage
         ? decksOf(ipaLanguageCode)
         : <DeckEntry>[
             for (final entry in decks)
               if (entry.language.isIpa) entry,
           ];
+    final course = <String>{
+      for (final e in courseDecksOf(ipaLanguageCode, from: ipaDecks)) e.id,
+    };
     for (final entry in ipaDecks) {
       for (final card in entry.cards) {
         if (!ids.contains(card.id)) continue;
-        // One card, taught from the course's language where there is one.
-        if (!byId.containsKey(card.id) || entry.deck.native.code == native) {
+        // One card, as the course teaches it where it does.
+        if (!byId.containsKey(card.id) || course.contains(entry.id)) {
           byId[card.id] = card;
         }
       }
@@ -5731,7 +5781,12 @@ class AppState extends ChangeNotifier {
     final courses = <(String, String)>{
       for (final card in picked)
         if (deckOf(card) case final entry?)
-          (entry.language.code, entry.deck.native.code),
+          (
+            entry.language.code,
+            borrowedFrom(entry) == null
+                ? entry.deck.native.code
+                : courseNative(entry.language.code)!,
+          ),
     };
     return <ResolvedSet>[
       for (final (language, native) in courses) ...courseSets(language, native),
