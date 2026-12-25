@@ -296,7 +296,8 @@ units:
       - { id: "cooking-heard", text: { "en": "A short spoken passage in Arabic on the theme cooking" } }
     reading_passages:
       - { id: "cooking-text", text: { "en": "A short written text in Arabic on the theme cooking" } }
-  - planned: { id: "ar-help", theme: "help", words: 6 }
+  - decks: ["ar-help", "*"]
+    words: 6
     listening_passages:
       - { id: "help-heard", text: { "en": "A short spoken passage in Arabic on the theme help" } }
     reading_passages:
@@ -413,12 +414,14 @@ units:
       - { id: "grammar-verb-patterns-heard", text: { "en": "A short spoken passage in Arabic showing verb patterns" } }
     reading_passages:
       - { id: "grammar-verb-patterns-text", text: { "en": "A short written text in Arabic showing verb patterns" } }
-  - planned: { id: "ar-opinions", theme: "opinions", words: 57 }
+  - decks: ["ar-opinions", "*"]
+    words: 57
     listening_passages:
       - { id: "opinions-heard", text: { "en": "A short spoken passage in Arabic on the theme opinions" } }
     reading_passages:
       - { id: "opinions-text", text: { "en": "A short written text in Arabic on the theme opinions" } }
-  - planned: { id: "ar-travel", theme: "travel", words: 62 }
+  - decks: ["ar-travel", "*"]
+    words: 62
     listening_passages:
       - { id: "travel-heard", text: { "en": "A short spoken passage in Arabic on the theme travel" } }
     reading_passages:
@@ -469,7 +472,8 @@ units:
       - { id: "grammar-conditional-clauses-heard", text: { "en": "A short spoken passage in Arabic showing conditional clauses" } }
     reading_passages:
       - { id: "grammar-conditional-clauses-text", text: { "en": "A short written text in Arabic showing conditional clauses" } }
-  - planned: { id: "ar-agriculture", theme: "agriculture", words: 56 }
+  - decks: ["ar-agriculture", "*"]
+    words: 56
     listening_passages:
       - { id: "agriculture-heard", text: { "en": "A short spoken passage in Arabic on the theme agriculture" } }
     reading_passages:

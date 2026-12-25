@@ -1,0 +1,37 @@
+schema: 1
+id: "ar-help"
+part: "core"
+kind: "vocab"
+language: { code: "ar", iso639_3: "arb", name: "Arabic", script: "arabic", rtl: true, tts: "ar-SA", icon: "ع" }
+license: "CC-BY-SA-4.0"
+source: "en.wiktionary.org Arabic entries (CC BY-SA), kaikki.org dump fetched 2026-12-25"
+theme: "help"
+tags: ["beginner", "unreviewed"]
+
+cards:
+  - id: "ar-8141"
+    target: "عون"
+    reading: "ʿawn"
+    ipa: "ʕawn"
+    pos: "noun"
+    gender: "m"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%B9%D9%88%D9%86#Arabic" }]
+    bases: "self"
+  - id: "ar-8142"
+    target: "نجدة"
+    reading: "najda"
+    ipa: "nadʒda"
+    pos: "noun"
+    gender: "f"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D9%86%D8%AC%D8%AF%D8%A9#Arabic" }]
+    bases: "self"
+  - id: "ar-8143"
+    target: "دعم"
+    reading: "daʿama"
+    ipa: "daʕama"
+    pos: "verb"
+    tags: ["help"]
+    notes: [{ id: "n1", kind: "note", source: "https://en.wiktionary.org/wiki/%D8%AF%D8%B9%D9%85#Arabic" }]
+    bases: "self"
