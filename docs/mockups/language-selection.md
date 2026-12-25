@@ -60,12 +60,14 @@ The first line that applies wins.
 | Lessons explained in | Its sheet says how many courses follow it and which keep their own |
 | Languages I know | Its own page, so the main page stays short |
 | Learning | Last studied first. Five, then "Show all 10" |
-| Course row | Tap: the language's page. Button on the second line: what explains it |
+| Course row | Tap: the language's page. Second line: what explains it. Third line: "Skills: …", the ticked skills, which opens a sheet with only the sliders |
 | Deck updates | Holds today's Check for deck updates and Check automatically, and opens Your decks |
 
 **On the course (Decks).** With exactly two languages the learner reads, both are on the card: one tap. Otherwise a button opens the sheet. Changing course is today's language bar: swipe it, or tap for the menu.
 
-**One language.** If a course's explaining language was never answered, its page asks. All skills by four levels, one tap each. Speak raises Understand and Write raises Read; lowering works the other way. The page says what changed along with it. Practice is chosen apart from the level.
+**Skills.** One native slider per skill, four stops, the four level names on one line that stays in view (owner, 2026-12-25: "make them sliders (not swipers) and fix the headers, not two rows"). On a course, each skill has a tick: ticked skills are practised in lessons, and at least one stays ticked. A skill set to Well is unticked unless ticked by hand. The level is written when the slider is let go. The same control is used on the language's page, in setup step 3 and from the course row.
+
+**One language.** If a course's explaining language was never answered, its page asks. Speak raises Understand and Write raises Read; lowering works the other way. The page says what changed along with it.
 
 **Lowering Read, or removing a language, when it explains lessons** asks first: Keep or Move. It names the courses that would change, and those that stay because they are not made in the other language.
 
@@ -161,7 +163,7 @@ If courses are now made in a language they read, Languages opens with one card.
 
 ## Accessibility
 
-- Radio buttons, check boxes, buttons, headings, a table for the grid and dialogs, so a screen reader names the role and state. A course's button reads "Telugu: Explained in हिंदी".
+- Radio buttons, check boxes, buttons, headings, native sliders that say their level, and dialogs, so a screen reader names the role and state. A course's button reads "Telugu: Explained in हिंदी".
 - State is never colour alone: a tick, a filled dot or bars go with it. No flags.
 - Setup headings can be heard. Without a voice for the language, the speaker is hidden.
 - Names are isolated for direction, so اردو does not reorder its line.
@@ -196,7 +198,7 @@ The faded neighbours in the language bar are at 64%, as in the app.
 
 Playwright's Chromium, 2026-12-25, with the app's Roboto and Noto fonts installed for the test only. The page uses the device's fonts, so a computer without Indian fonts shows boxes.
 
-- [x] All 63 screens and states, at 390 x 844 and 360 x 740, at 1.4x and 1.0x, in English, Hindi and Bengali, light and dark, with both answers to the open questions (1,512 drawings at each text size): no sideways scroll, nothing outside the phone, no missing text, every button at least 44 px each way and named.
+- [x] All 63 screens and states that were there before the sliders, at 390 x 844 and 360 x 740, at 1.4x and 1.0x, in English, Hindi and Bengali, light and dark, with both answers to the open questions (1,512 drawings at each text size): no sideways scroll, nothing outside the phone, no missing text, every button at least 44 px each way and named.
 - [x] By tapping, at both sizes: setup from first launch to the course in all three languages, with a Tamil phone, and reading none of the three; the question that holds Next; redo unchanged, edited, discarded and saved; both ways of changing what explains a course; Undo; lowering Read; offline cancel and Try again; filters and search; every way back from a failed first download.
 - [x] 4,800 random taps from random states: no script error and no dead end.
 - [x] After the last fixes, by tapping at both sizes: "See it"; the held question through Back, Next, "Go straight" and a course's own page; lowering Read with a course that stays; redo by someone whose lessons are not in the app's language; reading the others only "A little" or not at all; the app language with lessons staying; a language without decks in the present app.
@@ -204,6 +206,8 @@ Playwright's Chromium, 2026-12-25, with the app's Roboto and Noto fonts installe
 - [x] Text contrast measured on every state in both themes: none under 4.5:1.
 - [x] No network request.
 - [x] Looked at by eye: every state in English light, and the main ones in Hindi dark and Bengali light.
+
+After the sliders (64 states): every state draws with no script error; by touch at 390 px: tap, drag (the two designs do not swipe) and arrow keys on a slider, ticking and unticking, redo noticing a changed skill, and the lowering-Read dialog. Headers checked by eye on one line at 360 and 390 px in English, Hindi and Bengali.
 
 Not checked: a real phone, Safari, Firefox, a screen reader.
 
