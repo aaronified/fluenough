@@ -60,7 +60,8 @@ The first line that applies wins.
 | Lessons explained in | Its sheet says how many courses follow it and which keep their own |
 | Languages I know | Its own page, so the main page stays short |
 | Learning | Last studied first. Five, then "Show all 10" |
-| Course row | Tap: the language's page. Second line: what explains it. Third line: "Skills: …", the skills lessons practise, which opens a sheet with only the sliders |
+| Course card | The name (tap: the language's page), then three tiles, each opening its own sheet: Explained in, Minutes a day, Skills (the ones lessons practise, as chips) |
+| Minutes a day | The app's own choices: 5, 10, 15, 20, 30 or Custom (5 to 60), with the cards a day it buys. 15 until changed (owner, 2026-12-25: "Add minutes a day in the card") |
 | Deck updates | Holds today's Check for deck updates and Check automatically, and opens Your decks |
 
 **On the course (Decks).** With exactly two languages the learner reads, both are on the card: one tap. Otherwise a button opens the sheet. Changing course is today's language bar: swipe it, or tap for the menu.
@@ -78,7 +79,7 @@ The first line that applies wins.
 | Skip | Solid red name band and knob, "Not learning" |
 | Know it | Gold knob, "Not learning: you know it" |
 
-Both end stops are hatched on every track, with a key underneath ("In lessons", "Not learning"). Each header sits over its own stop. At least one skill stays in lessons. The same control is on the language's page, in setup step 3 and behind the course row.
+The stop names are written inside the track, with the knobs above and below them (owner, 2026-12-25: "the column headers should be in the sliders themselves"). The two end stops are dashed boxes set apart from the lesson zone, with a key underneath ("In lessons", "Not learning"). At least one skill stays in lessons. The same control is on the language's page, in setup step 3 and behind the course row.
 
 **Names** (owner, 2026-12-25: "the name of the language should also be in the script of instruction (choose the script after the language if the language has multiple)"). A language shows its own name, then its name in the script its lessons are explained in, then in the app language if different: "తెలుగు / तेलुगु · Telugu".
 
@@ -229,6 +230,8 @@ After the first sliders (64 states): every state draws with no script error; by 
 After the one-control sliders, the two-script names and the script question (67 states): every state draws in English, Hindi and Bengali with no script error; by touch: Skip, Know it, the reading and writing link, the last-skill guard, the redo mark, and adding Punjabi from setup; contrast, 44,338 texts, none under 4.5:1.
 
 After the paired tracks: every one of the 67 states draws in English, Hindi and Bengali at 360 px with no script error, no header wider than its column and every header centred on its stop; by mouse, touch and keys: push, pull, both ends, the last-skill guard and the redo mark; contrast, 44,406 texts, none under 4.5:1.
+
+After the course cards, minutes and names inside the track: the page opens on the new design, text 1.0x, dark; 67 states in English, Hindi and Bengali at 360 px and 1.4x with no script error, no stop name wider than its stop and no card overflow; each knob centred on its stop; contrast, 49,042 texts, none under 4.5:1. "I get by" in Bengali is now "মোটামুটি": it read the same as "Well".
 
 **For the build.** The two-knob track is a custom Flutter widget with two slider semantics nodes, one per skill, each naming its stop and whether it is learned. `assets/languages.yaml` has one own name per language. Hindustani, Serbo-Croatian and Interslavic list both scripts in it; Kashmiri, Konkani, Manipuri, Santali, Sindhi, Magahi, Chinese, Toki Pona and Ashokan Prakrit need a sourced own name per script, or the script question shows only the script's name for the second one.
 

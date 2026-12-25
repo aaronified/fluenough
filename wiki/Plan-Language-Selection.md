@@ -21,6 +21,7 @@ twice while this was written: read its notes again before each slice.
 
 | 2026-12-25 | "Some of these are interdependent. And there should be some indication that skip and know it both mean not learning. And the headers are weirdly placed. Skip should also change the colours more drastically..." | Paired tracks; both ends marked "Not learning"; headers over their stops; Skip in solid red |
 | 2026-12-25 | "The interdependence should be intuitive" | The control shows it: one knob pushes and pulls the other while dragged |
+| 2026-12-25 | "Add minutes a day in the card. And the cards need a little bit of beautification. In the slider, the column headers should be in the sliders themselves. The separation feels weird. Default mockup view: proposed, 1x, dark mode." | Course cards with a Minutes a day tile; stop names inside the track |
 
 All but the first four are as recorded in the mockup's notes and commits.
 
@@ -200,7 +201,8 @@ brings reading back, and "Know it" on Speak makes Understand "Know it".
 | Know it | Gold knob, "Not learning: you know it" |
 | Both ends | Hatched on every track, with a key "In lessons / Not learning" |
 
-- The headers are equal columns, each centred over its stop.
+- The stop names are inside the track, the knobs above and below them; the two
+  end stops are dashed boxes apart from the lesson zone.
 - A custom widget: two knobs on one track, with one slider semantics node per
   skill whose value names the stop and "Not learning" where it applies.
 - At least one skill stays in lessons.
@@ -209,8 +211,8 @@ brings reading back, and "Know it" on Speak makes Understand "Know it".
   those scripts' Read and Write.
 - Lowering Read, or removing a language, that explains lessons asks Keep or
   Move first and names the courses that change and those that stay.
-- "I get by" is "ठीक" in Hindi and "ভালোই" in Bengali on these headers, to fit
-  a column; the owner has been asked to check the two words.
+- "I get by" is "ठीक" in Hindi and "মোটামুটি" in Bengali on the track, to fit a
+  stop; the owner has been asked to check the two words.
 
 ### Existing learners and backups
 
@@ -272,7 +274,7 @@ defaults and the migration runs. A new backup on an old app keeps working from
 | "Keep mine", lessons follow | Credit only comes from the check | It keeps the word on the page; lessons stay where the check put them |
 | Check starts from your level | Partly: `declarationOptionsFor` offers Advanced from A2, Expert from B1, no check below A1 | Highest practised level preselects Amateur, Advanced or (a known language at Well) Expert, capped to what is offered. All "New": today's question is asked |
 | Two knobs that push each other on one track | No built-in control (`RangeSlider` draws both thumbs on the track line) | Custom widget with drag, tap, arrow keys and two semantics nodes |
-| Headers on one line | Only checked in English, Hindi and Bengali. Five labels in Tamil or Telugu at 1.4x on 360 dp may not fit | Scale that one row down to fit; never wrap |
+| Stop names inside the track | Only checked in English, Hindi and Bengali. Five labels in Tamil or Telugu at 1.4x on 360 dp may not fit | Scale that one row down to fit; never wrap |
 | Names in the lessons' script | Yes: the app ships en, hi and bn, so `lookupAppLocalizations` gives the name | As drawn; a private language shows its own name |
 | Own name per script (script question, names) | `assets/languages.yaml` has one own name per language; Kashmiri, Konkani, Manipuri, Santali, Sindhi, Magahi, Chinese, Toki Pona, Ashokan Prakrit and Punjabi lack one per script | Add `own_names` where a source gives it; else show the script's name |
 | English not read, unit missing in Hindi | The mockup draws "Coming" | Show English, marked: the owner's words, and what a whole course does |
@@ -405,7 +407,9 @@ Files: `languages_page.dart`, new known-languages page, `languages_menu.dart`,
 `today_page.dart`, `native_choice.dart` (deleted), `settings.dart`.
 
 Behaviour: the mockup's page. App language and usual language sheets; Languages
-I know; Learning (explaining line, skills line and sheet, download status, last
+I know; Learning (a card per course with tiles for Explained in, Minutes a day
+and Skills, each opening its sheet; minutes reuse `daily_minutes.dart` and its
+`minutes*` strings; download status, last
 studied first, five then "Show all", skill chips above five); the Switch or
 Keep and Move or Keep cards; the Deck updates row (Check for deck updates,
 Check automatically, Your decks); offline lines. The redo row waits for slice
