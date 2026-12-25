@@ -48,3 +48,8 @@ Where the source ran out against the plan: every unit is under or near its plann
 | #2051 | decks-live | 19 word decks and English layers, the path, `docs/review-queue/pli.md` |
 
 Left for the owner: a Pali specialist's review of `docs/review-queue/pli.md`; the decision whether Devanagari spellings may be derived by rule for the common words Wiktionary lists only in IAST. Branch to delete after merge: `decks/pli-a1-wave1`.
+
+## A1 completion pass (2026-12-25)
+
+- Questions, about-me and numbers-big words wait for the owner's decision on deriving Devanagari.
+- Script decks pair Wikipedia's Pali alphabet with its Devanagari letters; no one source was shown to state the pairing. Owner may drop them.
