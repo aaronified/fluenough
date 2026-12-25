@@ -711,11 +711,26 @@ void main() {
         Scaffold(
           body: LanguagePickList(
             // With a course each: the list names those that have one.
-            views: const <LanguageView>[
-              LanguageView(own, CatalogLanguage(code: 'qaa', name: 'Alpha')),
+            views: <LanguageView>[
+              // Explained in English, as a learner's own deck is in some
+              // language they read: one explained in none is hidden.
+              LanguageView(
+                own,
+                CatalogLanguage(
+                  code: 'qaa',
+                  name: 'Alpha',
+                  natives: <CatalogNative>[
+                    (
+                      code: 'en',
+                      name: 'English',
+                      progress: B1Progress.of(const <B1Unit>[]),
+                    ),
+                  ],
+                ),
+              ),
               // English is not listed: the built-in one beside it is Toki
               // Pona.
-              LanguageView(
+              const LanguageView(
                 SpokenLanguage(
                   code: 'tok',
                   iso639_3: 'tok',
