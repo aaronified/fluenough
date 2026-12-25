@@ -32,6 +32,7 @@
 - [Interface translation](Plan-Interface-Translation)
 - [Content translation](Plan-Content-Translation)
 - [Choosing languages](Plan-Language-Selection)
+- [Deck audit, 2026-12-25](Deck-Audit-2026-12-25)
 
 **5. Building on iOS**
 - [iOS Build Guide](iOS-Build-Guide)
