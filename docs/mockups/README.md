@@ -10,8 +10,10 @@ The wiki is the source of truth for documentation: https://github.com/aaronified
   language, the languages to learn and the language lessons are explained in,
   in one place, with onboarding (owner, 2026-12-24: "I want the users to
   easily select languages (for UI, learning, and as medium) in one place.").
-  Swipe between the present app and three new designs, A, B and C; the owner
-  picks one. Hindi and Bengali examples, light and dark, 1.4x. No issue yet.
+  The present app beside design A, one Languages page, which the owner chose
+  (2026-12-25: "We will go with A."). A list opens every screen and state;
+  two open questions are controls. Hindi and Bengali examples, light and
+  dark, 1.4x. No issue yet.
 - `today-chain.html`: the Today chain's screens still to build (owner,
   2026-10-23: "Do all the mockups needed for the today chain together, in one
   screen."): situation cheatsheets and their inspect view (#724, built in 0.7.0, so no longer awaiting), the decks
