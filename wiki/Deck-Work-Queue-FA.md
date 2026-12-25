@@ -92,3 +92,7 @@ Culture cards (core decks of genre `culture`; proverbs do not count): 17 of 72 b
 - **Left out:** targets that repeat an existing Persian word (دوغ, یخچال, دستگاه, تار, دف); two articles with no usable opening sentence (torshi, Mehdi Akhavan-Sales); Faravahar (the Persian title names the royal glory, not the Fravashi).
 - **Unchanged:** proverbs (16), creators and recommendations already exist.
 - Merged as bcd3213 with every check green; #2380 squash-merged.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+Nothing built: a card needs two Tatoeba examples with every token a base, and none of an 84-word batch reached two (8,296 Persian sentences have English links). Readings are available from Wiktionary. 914 words short on decks-live.

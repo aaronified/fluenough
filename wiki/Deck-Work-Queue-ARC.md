@@ -38,3 +38,8 @@ Where the source ran out against the plan (390 estimated, 316 built): directions
 Left for the owner: an Aramaicist's review of `docs/review-queue/arc.md` (whether each word is Imperial and not only Targumic or Talmudic, the glosses, A1 level); a script deck. Branch to delete after merge: `decks/arc-a1-wave1`.
 
 Lesson: only about 40% of the Aramaic entries carry a romanisation, and the dump's head forms are sometimes another word's (a plural or a variant), so a pointed spelling is trusted only when it matches the page name once the vowel marks are stripped.
+
+## A1 completion pass (2026-12-25)
+
+- `arc-directions` stays planned: Wiktionary gives no romanisation for east, west or south.
+- The present-tense table keeps two verbs (ktb, qtl) from Wiktionary's later-Aramaic tables; the other verbs' forms were later Eastern ones.

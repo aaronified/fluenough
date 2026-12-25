@@ -37,3 +37,7 @@ Where the source ran out against the plan (385 estimated, 278 built): family 18 
 Left for the owner: an Indo-Europeanist's review of `docs/review-queue/ine.md` (whether each reconstruction is secure enough for A1, the notation against Fortson, the glosses); the notation units; a font check on a device for the subscript three and the acute-on-resonant forms (`ŕ̥ ĺ̥ ḿ̥`), which could not be checked here (CI only, no device). Branch to delete after merge: `decks/ine-a1-wave1`.
 
 Lesson: the kaikki Reconstruction extract has 784 roots against 891 lexical entries, so a thin A1 is mostly nouns, adjectives and third-person verb lemmas; verb cards are lemma forms, not roots, which the notes must say.
+
+## A1 completion pass (2026-12-25)
+
+- Sentences unit left planned: PIE sentences are modern compositions with no course cards as bases.

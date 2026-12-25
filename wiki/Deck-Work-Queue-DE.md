@@ -75,3 +75,7 @@ Figures now: words 2,119 of 2,120 planned to B1 (only `de-money` is one short: 4
 - Grammar: no sentences decks; Konjunktiv II covers the 20 verbs whose Wiktionary form is unmarked (others are in the würde deck); stehen, liegen, sitzen and bekommen are not in the perfect decks (Wiktionary gives both auxiliaries); the imperative `wir` of sein is empty; rule-joined tables use one fixed verb or noun per row.
 - Culture: 46 of 72. 26 Faust, Heine, Nietzsche and Grimm cards were removed because the validator rejects an English `native` with several sentences and the translation may not be reworded; they are listed in `docs/review-queue/de.md` for single-sentence cuts. Kafka (modern translation, unclear rights), Schiller, Hölderlin and Hesse were not reached; Wikisource rate-limited the other Grimm tales. Proverbs are not counted in the culture bar; 100 of 158 eligible entries are built.
 - Open card items for a German reader: de-9032 gloss keeps a template label ("but more general"); de-6342 Star has the other Star's IPA (the engine cannot read it); 266 cards whose engine IPA differs from Wiktionary; every composed table cell; nothing is checked by a German speaker.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2574 (merged): all short slots (12 new cards with two Tatoeba examples each, 28 refs). Left out as cards where the engine misreads them: Zucchini, Portemonnaie, Friedhof, Rhabarber.

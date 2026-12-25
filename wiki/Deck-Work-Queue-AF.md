@@ -60,3 +60,7 @@ Open items:
 - Review calls recorded in `docs/review-queue/af.md`: `gif` (poison versus gift) and `naai` (vulgar) cards were deleted; months are capitalised while the A1 days are lower case.
 - Units 61 to 83 (A2 end and B1) are not built; the same dump limits will bind.
 - Branches to delete after merge: `decks/af-c-path-1`, `decks/af-c-path-2`, `decks/af-c-situations`, `decks/af-c-culture`.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2577 (merged): about 440 words in 18 units and 3 grammar units (subordinate clause order, passive, reported speech). Not built: relative and conditional clauses (no read source gives the rules). Units stay short where kaikki has no usable lemma.

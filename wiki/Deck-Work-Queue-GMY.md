@@ -37,3 +37,8 @@ Where the source ran out against the plan: every word unit is under its planned 
 | #2048 | decks-live | 12 word decks, 3 script decks and English layers, the path (alphabet list), `docs/review-queue/gmy.md` |
 
 Left for the owner: a Linear B specialist's review of `docs/review-queue/gmy.md` (the glosses, the form-versus-lemma cards, the sign values and Wiktionary's reconstructed IPA). Branch to delete after merge: `decks/gmy-a1-wave1`.
+
+## A1 completion pass (2026-12-25)
+
+- Numbers unit left planned: the Wiktionary extract has only dwo and mo-wo as number words.
+- Places unit has 9 of 30: no further usable Wiktionary place-name entries.

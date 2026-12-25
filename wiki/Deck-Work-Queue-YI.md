@@ -80,3 +80,7 @@ PR #2385 (`decks/yi-c-culture` to `decks-live`): reviewed once, all checks green
 - Creators and recommendations: none added; no new creator is cited, and recommendations need composed quiz questions.
 - Items without a sourced reading, English article or Yiddish Wikipedia link were left out.
 - A Yiddish speaker's review is still needed (`docs/review-queue/yi.md`).
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2562 (merged): 9 of 9 words. Nothing left.
