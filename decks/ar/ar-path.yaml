@@ -279,7 +279,9 @@ units:
       - { id: "illness-heard", text: { "en": "A short spoken passage in Arabic on the theme illness" } }
     reading_passages:
       - { id: "illness-text", text: { "en": "A short written text in Arabic on the theme illness" } }
-  - planned: { id: "ar-grammar-future", grammar: ["future-tense"] }
+  - decks: ["ar-grammar-future-tense"]
+    words: 0
+    grammar: ["future-tense"]
     listening_passages:
       - { id: "grammar-future-heard", text: { "en": "A short spoken passage in Arabic showing future tense" } }
     reading_passages:
