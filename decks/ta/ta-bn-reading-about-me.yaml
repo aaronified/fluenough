@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-bn-reading-about-me"
+name: "পড়া: পরিচয়ের কার্ড"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ছোট একটা পরিচয়ের কার্ড: নাম, নিজের শহর, একজন বন্ধু আর যা পড়া হচ্ছে। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-profile-card"
+    title: "পরিচয়ের কার্ড"
+    sentences:
+      - text: "என் பெயர் அருண்."
+        reading: "eṉ peyar aruṇ."
+        ipa: "en pejaɾ aɾuɳ"
+      - text: "என் ஊர் சென்னை."
+        reading: "eṉ ūr ceṉṉai."
+        ipa: "en uːɾ sennai"
+      - text: "நான் சென்னையில் இருக்கிறேன்."
+        reading: "nāṉ ceṉṉaiyil irukkiṟēṉ."
+        ipa: "naːn sennaijil iɾukkireːn"
+      - text: "என் நண்பன் இங்கே இருக்கிறான்."
+        reading: "eṉ naṇpaṉ iṅkē irukkiṟāṉ."
+        ipa: "en naɳpan iŋkeː iɾukkiraːn"
+      - text: "நான் தமிழ் படிக்கிறேன்."
+        reading: "nāṉ tamiḻ paṭikkiṟēṉ."
+        ipa: "naːn t̪amiɻ paʈikkireːn"
+    questions:
+      - id: "ta-9712"
+        prompt: { en: "Where does Arun live?", bn: "অরুণ কোথায় থাকে?" }
+        options:
+          - { en: "Madurai", bn: "মাদুরাই" }
+          - { en: "Chennai", bn: "চেন্নাই" }
+          - { en: "Coimbatore", bn: "কোয়েম্বাটুর" }
+        answer: 2
+      - id: "ta-9713"
+        prompt: { en: "What is Arun studying?", bn: "অরুণ কী পড়ছে?" }
+        options:
+          - { en: "Tamil", bn: "তামিল" }
+          - { en: "Cooking", bn: "রান্না" }
+          - { en: "Music", bn: "সংগীত" }
+        answer: 1
+      - id: "ta-9714"
+        prompt: { en: "Arun's friend is a woman.", bn: "অরুণের বন্ধু একজন মহিলা।" }
+        answer: false

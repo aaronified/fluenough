@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-hi-reading-festivals"
+name: "पढ़ना: त्योहार का न्योता"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "घर पर त्योहार की दावत का न्योता, जिसमें इस यूनिट तक सिखाए गए त्योहार के शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-festival-invitation"
+    title: "त्योहार का न्योता"
+    sentences:
+      - text: "அடுத்த வாரம் பொங்கல் பண்டிகை."
+        reading: "aṭutta vāram poṅkal paṇṭikai."
+        ipa: "aʈut̪t̪a ʋaːɾam poŋkal paɳʈikai"
+      - text: "எங்கள் வீட்டில் விருந்து."
+        reading: "eṅkaḷ vīṭṭil viruntu."
+        ipa: "eŋkaɭ ʋiːʈʈil ʋiɾunt̪u"
+      - text: "உறவினர்கள் வருகிறார்கள்."
+        reading: "uṟaviṉarkaḷ varukiṟārkaḷ."
+        ipa: "uraʋinaɾkaɭ ʋaɾukiraːɾkaɭ"
+      - text: "நாங்கள் கரும்பு சாப்பிடுகிறோம்."
+        reading: "nāṅkaḷ karumpu cāppiṭukiṟōm."
+        ipa: "naːŋkaɭ kaɾumpu saːppiʈukiroːm"
+      - text: "எல்லோரும் வாருங்கள்."
+        reading: "ellōrum vāruṅkaḷ."
+        ipa: "elloːɾum ʋaːɾuŋkaɭ"
+    questions:
+      - id: "ta-9909"
+        prompt: { en: "Which festival is the invitation for?", hi: "न्योता किस त्योहार का है?" }
+        options:
+          - { en: "Pongal", hi: "पोंगल" }
+          - { en: "Deepavali", hi: "दीपावली" }
+          - { en: "Christmas", hi: "क्रिसमस" }
+        answer: 1
+      - id: "ta-9910"
+        prompt: { en: "What do the family eat?", hi: "परिवार क्या खाता है?" }
+        options:
+          - { en: "Sugarcane", hi: "गन्ना" }
+          - { en: "Coconut", hi: "नारियल" }
+          - { en: "Mango", hi: "आम" }
+        answer: 1
+      - id: "ta-9911"
+        prompt: { en: "The feast is at a temple.", hi: "दावत मंदिर में है।" }
+        answer: false

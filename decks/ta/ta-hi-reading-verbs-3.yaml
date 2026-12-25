@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-verbs-3"
+name: "पढ़ना: डायरी का पन्ना"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "भूतकाल में लिखा डायरी का एक छोटा पन्ना, जिसमें इस यूनिट तक सिखाई गई क्रियाएँ हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-diary-entry"
+    title: "डायरी का पन्ना"
+    sentences:
+      - text: "இன்று காலை நான் ஆறு மணிக்கு விழித்தேன்."
+        reading: "iṉṟu kālai nāṉ āṟu maṇikku viḻittēṉ."
+        ipa: "inru kaːlai naːn aːru maɳikku ʋiɻit̪t̪eːn"
+      - text: "அம்மா சமைத்தார்."
+        reading: "ammā camaittār."
+        ipa: "ammaː samait̪t̪aːɾ"
+      - text: "மாலையில் நண்பனைச் சந்தித்தேன்."
+        reading: "mālaiyil naṇpaṉaic cantittēṉ."
+        ipa: "maːlaijil naɳpanais sant̪it̪t̪eːn"
+      - text: "நாங்கள் பூங்காவுக்குப் போனோம்."
+        reading: "nāṅkaḷ pūṅkāvukkup pōṉōm."
+        ipa: "naːŋkaɭ puːŋkaːʋukkup poːnoːm"
+    questions:
+      - id: "ta-9938"
+        prompt: { en: "Whom did the writer meet in the evening?", hi: "लिखने वाले शाम को किससे मिले?" }
+        options:
+          - { en: "A friend", hi: "एक दोस्त से" }
+          - { en: "A teacher", hi: "एक शिक्षक से" }
+          - { en: "A doctor", hi: "एक डॉक्टर से" }
+        answer: 1
+      - id: "ta-9939"
+        prompt: { en: "Where did they go?", hi: "वे कहाँ गए?" }
+        options:
+          - { en: "To the park", hi: "पार्क" }
+          - { en: "To the market", hi: "बाज़ार" }
+          - { en: "To the temple", hi: "मंदिर" }
+        answer: 1
+      - id: "ta-9940"
+        prompt: { en: "The writer's mother cooked.", hi: "लिखने वाले की माँ ने खाना बनाया।" }
+        answer: true

@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-hi-reading-groceries"
+name: "पढ़ना: राशन की सूची"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "राशन की एक छोटी सूची: क्या ख़रीदना है, क्या नहीं है और कितना चाहिए। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-grocery-list"
+    title: "राशन की सूची"
+    sentences:
+      - text: "அரிசி வாங்கு."
+        reading: "arici vāṅku."
+        ipa: "aɾisi ʋaːŋku"
+      - text: "இரண்டு முட்டை வாங்கு."
+        reading: "iraṇṭu muṭṭai vāṅku."
+        ipa: "iɾaɳʈu muʈʈai ʋaːŋku"
+      - text: "எண்ணெய் வாங்கு."
+        reading: "eṇṇey vāṅku."
+        ipa: "eɳɳej ʋaːŋku"
+      - text: "உப்பு இல்லை."
+        reading: "uppu illai."
+        ipa: "uppu illai"
+      - text: "பழம் கொஞ்சம் வேண்டும்."
+        reading: "paḻam koñcam vēṇṭum."
+        ipa: "paɻam koɲtʃam ʋeːɳʈum"
+    questions:
+      - id: "ta-9744"
+        prompt: { en: "How many eggs are to be bought?", hi: "कितने अंडे ख़रीदने हैं?" }
+        options:
+          - { en: "One", hi: "एक" }
+          - { en: "Two", hi: "दो" }
+          - { en: "Twelve", hi: "बारह" }
+        answer: 2
+      - id: "ta-9745"
+        prompt: { en: "Which thing is not there?", hi: "कौन-सी चीज़ नहीं है?" }
+        options:
+          - { en: "Sugar", hi: "चीनी" }
+          - { en: "Salt", hi: "नमक" }
+          - { en: "Rice", hi: "चावल" }
+        answer: 2
+      - id: "ta-9746"
+        prompt: { en: "How much fruit is wanted?", hi: "फल कितना चाहिए?" }
+        options:
+          - { en: "A lot", hi: "बहुत" }
+          - { en: "A little", hi: "थोड़ा" }
+          - { en: "Half", hi: "आधा" }
+        answer: 2

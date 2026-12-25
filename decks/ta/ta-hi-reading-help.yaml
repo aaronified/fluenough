@@ -1,0 +1,34 @@
+schema: 1
+id: "ta-hi-reading-help"
+name: "पढ़ना: हेल्प डेस्क का बोर्ड"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "हेल्प डेस्क पर लगा एक बोर्ड, जिसमें इस यूनिट तक सिखाए गए मदद के शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-help-desk-sign"
+    title: "हेल्प डेस्क का बोर्ड"
+    sentences:
+      - text: "உதவிக்கு இங்கே வாருங்கள்."
+        reading: "utavikku iṅkē vāruṅkaḷ."
+        ipa: "ut̪aʋikku iŋkeː ʋaːɾuŋkaɭ"
+      - text: "பிரச்சினை இருக்கிறதா? இங்கே சொல்லுங்கள்."
+        reading: "piracciṉai irukkiṟatā? iṅkē colluṅkaḷ."
+        ipa: "piɾatʃtʃinai iɾukkirat̪aː iŋkeː solluŋkaɭ"
+      - text: "போலீஸ் அருகில் இருக்கிறது."
+        reading: "pōlīs arukil irukkiṟatu."
+        ipa: "poːliːs aɾukil iɾukkirat̪u"
+    questions:
+      - id: "ta-9924"
+        prompt: { en: "What does the sign ask you to do if you have a problem?", hi: "कोई परेशानी हो, तो बोर्ड क्या करने को कहता है?" }
+        options:
+          - { en: "Tell them here", hi: "यहाँ बताना" }
+          - { en: "Go home", hi: "घर जाना" }
+          - { en: "Wait outside", hi: "बाहर इंतज़ार करना" }
+        answer: 1
+      - id: "ta-9925"
+        prompt: { en: "The police are far away.", hi: "पुलिस बहुत दूर है।" }
+        answer: false

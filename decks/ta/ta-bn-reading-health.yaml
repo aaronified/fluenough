@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-bn-reading-health"
+name: "পড়া: স্বাস্থ্য"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "স্বাস্থ্য আর রোজকার অনুরোধের শব্দ দিয়ে লেখা ক্লিনিকের ছোট একটা নোটিশ। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-clinic-notice"
+    title: "ক্লিনিকের নোটিশ"
+    sentences:
+      - text: "மருத்துவர் காலையில் பத்து மணிக்கு வருகிறார்."
+        reading: "maruttuvar kālaiyil pattu maṇikku varukiṟār."
+        ipa: "maɾut̪t̪uʋaɾ kaːlaijil pat̪t̪u maɳikku ʋaɾukiraːɾ"
+      - text: "நோயாளிகள் இங்கே சீட்டு வாங்குங்கள்."
+        reading: "nōyāḷikaḷ iṅkē cīṭṭu vāṅkuṅkaḷ."
+        ipa: "noːjaːɭikaɭ iŋkeː siːʈʈu ʋaːŋkuŋkaɭ"
+      - text: "மருந்தை மருந்தகத்தில் வாங்கலாம்."
+        reading: "maruntai maruntakattil vāṅkalām."
+        ipa: "maɾunt̪ai maɾunt̪akat̪t̪il ʋaːŋkalaːm"
+      - text: "முகக்கவசம் போடுங்கள்."
+        reading: "mukakkavacam pōṭuṅkaḷ."
+        ipa: "mukakkaʋasam poːʈuŋkaɭ"
+      - text: "புகைபிடிக்க வேண்டாம்."
+        reading: "pukaipiṭikka vēṇṭām."
+        ipa: "pukaipiʈikka ʋeːɳʈaːm"
+    questions:
+      - id: "ta-5200"
+        prompt: { en: "What time does the doctor come?", bn: "ডাক্তার কটায় আসেন?" }
+        options:
+          - { en: "Ten in the morning", bn: "সকাল দশটায়" }
+          - { en: "Ten at night", bn: "রাত দশটায়" }
+          - { en: "Five in the morning", bn: "ভোর পাঁচটায়" }
+        answer: 1
+      - id: "ta-5201"
+        prompt: { en: "What do patients get here?", bn: "রোগীরা এখানে কী নেন?" }
+        options:
+          - { en: "A slip", bn: "স্লিপ" }
+          - { en: "A mask", bn: "মাস্ক" }
+          - { en: "A scan", bn: "স্ক্যান" }
+        answer: 1
+      - id: "ta-5202"
+        prompt: { en: "Where can the medicine be bought?", bn: "ওষুধ কোথায় কিনতে পাওয়া যাবে?" }
+        options:
+          - { en: "At the pharmacy", bn: "ওষুধের দোকানে" }
+          - { en: "At the bus stop", bn: "বাস স্টপে" }
+          - { en: "From the nurse", bn: "নার্সের কাছে" }
+        answer: 1
+      - id: "ta-5203"
+        prompt: { en: "Smoking is allowed in the clinic.", bn: "ক্লিনিকে ধূমপান করা যায়।" }
+        answer: false

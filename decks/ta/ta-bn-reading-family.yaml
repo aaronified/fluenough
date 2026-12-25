@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-bn-reading-family"
+name: "পড়া: আমার পরিবার"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পরিবারে কে বাড়িতে আছে আর কে নেই, তা নিয়ে ছোট একটা লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-family-tree"
+    title: "আমার পরিবার"
+    sentences:
+      - text: "இது என் குடும்பம்."
+        reading: "itu eṉ kuṭumpam."
+        ipa: "it̪u en kuʈumpam"
+      - text: "என் அம்மா வீட்டில் இருக்கிறார்."
+        reading: "eṉ ammā vīṭṭil irukkiṟār."
+        ipa: "en ammaː ʋiːʈʈil iɾukkiraːɾ"
+      - text: "என் அப்பா வீட்டில் இருக்கிறார்."
+        reading: "eṉ appā vīṭṭil irukkiṟār."
+        ipa: "en appaː ʋiːʈʈil iɾukkiraːɾ"
+      - text: "தங்கை வீட்டில் இருக்கிறாள்."
+        reading: "taṅkai vīṭṭil irukkiṟāḷ."
+        ipa: "t̪aŋkai ʋiːʈʈil iɾukkiraːɭ"
+      - text: "தம்பி வீட்டில் இல்லை."
+        reading: "tampi vīṭṭil illai."
+        ipa: "t̪ampi ʋiːʈʈil illai"
+    questions:
+      - id: "ta-9706"
+        prompt: { en: "Who is missing from the house?", bn: "কে বাড়িতে নেই?" }
+        options:
+          - { en: "The younger sister", bn: "ছোট বোন" }
+          - { en: "The younger brother", bn: "ছোট ভাই" }
+          - { en: "The mother", bn: "মা" }
+        answer: 2
+      - id: "ta-9707"
+        prompt: { en: "How many people are at home?", bn: "বাড়িতে কজন আছেন?" }
+        options:
+          - { en: "Two", bn: "দুজন" }
+          - { en: "Three", bn: "তিনজন" }
+          - { en: "Four", bn: "চারজন" }
+        answer: 2
+      - id: "ta-9708"
+        prompt: { en: "The younger sister is at home.", bn: "ছোট বোন বাড়িতে আছে।" }
+        answer: true

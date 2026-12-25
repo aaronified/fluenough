@@ -1,0 +1,48 @@
+schema: 1
+id: "ta-bn-reading-time"
+name: "পড়া: খোলা থাকার সময়"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "দিন আর ঘণ্টার ছোট একটা সময়সূচি, সপ্তাহের বার আর সময় কোর্সে যেভাবে বলা হয় সেভাবে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-opening-hours"
+    title: "খোলা থাকার সময়"
+    sentences:
+      - text: "திங்கள் காலை மணி ஒன்பது."
+        reading: "tiṅkaḷ kālai maṇi oṉpatu."
+        ipa: "t̪iŋkaɭ kaːlai maɳi onpat̪u"
+      - text: "வெள்ளி மாலை மணி ஆறு."
+        reading: "veḷḷi mālai maṇi āṟu."
+        ipa: "ʋeɭɭi maːlai maɳi aːru"
+      - text: "சனி, ஞாயிறு இல்லை."
+        reading: "caṉi, ñāyiṟu illai."
+        ipa: "sani ɲaːjiru illai"
+      - text: "இன்று புதன்."
+        reading: "iṉṟu putaṉ."
+        ipa: "inru put̪an"
+    questions:
+      - id: "ta-9726"
+        prompt: { en: "What hour is given for Monday morning?", bn: "সোমবার সকালের জন্য কটা লেখা আছে?" }
+        options:
+          - { en: "Eight", bn: "আটটা" }
+          - { en: "Nine", bn: "নটা" }
+          - { en: "Ten", bn: "দশটা" }
+        answer: 2
+      - id: "ta-9727"
+        prompt: { en: "On which days is there nothing?", bn: "কোন কোন দিন কিছু নেই?" }
+        options:
+          - { en: "Monday and Tuesday", bn: "সোমবার আর মঙ্গলবার" }
+          - { en: "Saturday and Sunday", bn: "শনিবার আর রবিবার" }
+          - { en: "Wednesday only", bn: "শুধু বুধবার" }
+        answer: 2
+      - id: "ta-9728"
+        prompt: { en: "Which day is it today?", bn: "আজ কী বার?" }
+        options:
+          - { en: "Monday", bn: "সোমবার" }
+          - { en: "Wednesday", bn: "বুধবার" }
+          - { en: "Friday", bn: "শুক্রবার" }
+        answer: 2

@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-hi-reading-opinions"
+name: "पढ़ना: राय"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "राय के शब्दों वाली नए पार्क पर एक पाठक की छोटी चिट्ठी। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-readers-letters"
+    title: "एक पाठक की चिट्ठी"
+    sentences:
+      - text: "ஆசிரியருக்கு வணக்கம்."
+        reading: "āciriyarukku vaṇakkam."
+        ipa: "aːsiɾijaɾukku ʋaɳakkam"
+      - text: "ஊரில் ஒரு புதிய பூங்கா வருகிறது."
+        reading: "ūril oru putiya pūṅkā varukiṟatu."
+        ipa: "uːɾil oɾu put̪ija puːŋkaː ʋaɾukirat̪u"
+      - text: "குழந்தைகளுக்கு இது பயனுள்ளது."
+        reading: "kuḻantaikaḷukku itu payaṉuḷḷatu."
+        ipa: "kuɻant̪aikaɭukku it̪u pajanuɭɭat̪u"
+      - text: "நான் இதை ஆதரிக்கிறேன்."
+        reading: "nāṉ itai ātarikkiṟēṉ."
+        ipa: "naːn it̪ai aːt̪aɾikkireːn"
+      - text: "சிலர் எதிர்க்கிறார்கள்."
+        reading: "cilar etirkkiṟārkaḷ."
+        ipa: "silaɾ et̪iɾkkiraːɾkaɭ"
+      - text: "அவர்கள் கருத்தும் நியாயம்தான்."
+        reading: "avarkaḷ karuttum niyāyamtāṉ."
+        ipa: "aʋaɾkaɭ kaɾut̪t̪um nijaːjamt̪aːn"
+    questions:
+      - id: "ta-5211"
+        prompt: { en: "What does the writer think of the new park?", hi: "नए पार्क के बारे में लेखक की क्या राय है?" }
+        options:
+          - { en: "Supports it", hi: "समर्थन करते हैं" }
+          - { en: "Opposes it", hi: "विरोध करते हैं" }
+          - { en: "Has no opinion", hi: "कोई राय नहीं है" }
+        answer: 1
+      - id: "ta-5212"
+        prompt: { en: "Who is the park useful for, according to the writer?", hi: "लेखक के मुताबिक़ पार्क किसके काम का है?" }
+        options:
+          - { en: "Children", hi: "बच्चों के" }
+          - { en: "Old people only", hi: "सिर्फ़ बुज़ुर्गों के" }
+          - { en: "Shopkeepers", hi: "दुकानदारों के" }
+        answer: 1
+      - id: "ta-5213"
+        prompt: { en: "Does everyone oppose the park?", hi: "क्या सब लोग पार्क का विरोध करते हैं?" }
+        options:
+          - { en: "No, only some people do", hi: "नहीं, सिर्फ़ कुछ लोग करते हैं" }
+          - { en: "Yes, everyone does", hi: "हाँ, सब करते हैं" }
+          - { en: "Nobody does", hi: "कोई नहीं करता" }
+        answer: 1

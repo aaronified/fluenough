@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-bn-reading-housing"
+name: "পড়া: বাড়ি ভাড়া"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাড়ি-সংক্রান্ত শব্দ দিয়ে লেখা ভাড়ার শর্তের ছোট একটা তালিকা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-rental-terms"
+    title: "ভাড়াবাড়ির শর্ত"
+    sentences:
+      - text: "வீடு வாடகைக்கு உண்டு."
+        reading: "vīṭu vāṭakaikku uṇṭu."
+        ipa: "ʋiːʈu ʋaːʈakaikku uɳʈu"
+      - text: "இரண்டு படுக்கையறை இருக்கிறது."
+        reading: "iraṇṭu paṭukkaiyaṟai irukkiṟatu."
+        ipa: "iɾaɳʈu paʈukkaijarai iɾukkirat̪u"
+      - text: "மாதம் வாடகை பத்து ஆயிரம் ரூபாய்."
+        reading: "mātam vāṭakai pattu āyiram rūpāy."
+        ipa: "maːt̪am ʋaːʈakai pat̪t̪u aːjiɾam ɾuːpaːj"
+      - text: "மின்கட்டணம் வாடகைதாரர் கொடுக்கிறார்."
+        reading: "miṉkaṭṭaṇam vāṭakaitārar koṭukkiṟār."
+        ipa: "minkaʈʈaɳam ʋaːʈakait̪aːɾaɾ koʈukkiraːɾ"
+      - text: "நிறுத்துமிடம் இல்லை."
+        reading: "niṟuttumiṭam illai."
+        ipa: "nirut̪t̪umiʈam illai"
+    questions:
+      - id: "ta-5261"
+        prompt: { en: "How many bedrooms does the house have?", bn: "বাড়িটায় কটা শোওয়ার ঘর আছে?" }
+        options:
+          - { en: "Two", bn: "দুটো" }
+          - { en: "One", bn: "একটা" }
+          - { en: "Three", bn: "তিনটে" }
+        answer: 1
+      - id: "ta-5262"
+        prompt: { en: "Who pays the electricity bill?", bn: "বিদ্যুতের বিল কে দেয়?" }
+        options:
+          - { en: "The tenant", bn: "ভাড়াটে" }
+          - { en: "The landlord", bn: "বাড়িওয়ালা" }
+          - { en: "The watchman", bn: "দারোয়ান" }
+        answer: 1
+      - id: "ta-5263"
+        prompt: { en: "Is there a parking place?", bn: "গাড়ি রাখার জায়গা আছে কি?" }
+        options:
+          - { en: "No", bn: "না" }
+          - { en: "Yes, one", bn: "হ্যাঁ, একটা" }
+          - { en: "Yes, two", bn: "হ্যাঁ, দুটো" }
+        answer: 1
+      - id: "ta-5264"
+        prompt: { en: "The rent is paid every month.", bn: "ভাড়া প্রতি মাসে দিতে হয়।" }
+        answer: true

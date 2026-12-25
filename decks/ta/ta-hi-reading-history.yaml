@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-hi-reading-history"
+name: "पढ़ना: इतिहास"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इतिहास के शब्दों वाला संग्रहालय का एक छोटा कार्ड। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-museum-card"
+    title: "संग्रहालय का कार्ड"
+    sentences:
+      - text: "இது ஒரு பழைய நாணயம்."
+        reading: "itu oru paḻaiya nāṇayam."
+        ipa: "it̪u oɾu paɻaija naːɳajam"
+      - text: "இதில் ஒரு ராஜா படம் இருக்கிறது."
+        reading: "itil oru rājā paṭam irukkiṟatu."
+        ipa: "it̪il oɾu ɾaːdʒaː paʈam iɾukkirat̪u"
+      - text: "இங்கே கல்வெட்டும் வாளும் உண்டு."
+        reading: "iṅkē kalveṭṭum vāḷum uṇṭu."
+        ipa: "iŋkeː kalʋeʈʈum ʋaːɭum uɳʈu"
+      - text: "நாணயத்தைத் தொட வேண்டாம்."
+        reading: "nāṇayattait toṭa vēṇṭām."
+        ipa: "naːɳajat̪t̪ait̪ t̪oʈa ʋeːɳʈaːm"
+      - text: "புகைப்படம் எடுக்கலாம்."
+        reading: "pukaippaṭam eṭukkalām."
+        ipa: "pukaippaʈam eʈukkalaːm"
+    questions:
+      - id: "ta-5246"
+        prompt: { en: "What does the first line say the object is?", hi: "पहली पंक्ति के मुताबिक़ यह चीज़ क्या है?" }
+        options:
+          - { en: "An old coin", hi: "एक पुराना सिक्का" }
+          - { en: "A sword", hi: "एक तलवार" }
+          - { en: "A palm-leaf manuscript", hi: "ताड़पत्र की एक पांडुलिपि" }
+        answer: 1
+      - id: "ta-5247"
+        prompt: { en: "What is shown on it?", hi: "उस पर क्या बना है?" }
+        options:
+          - { en: "A picture of a king", hi: "एक राजा की तस्वीर" }
+          - { en: "A tower", hi: "एक मीनार" }
+          - { en: "A ship", hi: "एक जहाज़" }
+        answer: 1
+      - id: "ta-5248"
+        prompt: { en: "May visitors touch it?", hi: "क्या देखने वाले इसे छू सकते हैं?" }
+        options:
+          - { en: "No", hi: "नहीं" }
+          - { en: "Yes", hi: "हाँ" }
+          - { en: "Only children may", hi: "सिर्फ़ बच्चे छू सकते हैं" }
+        answer: 1
+      - id: "ta-5249"
+        prompt: { en: "Photographs are allowed.", hi: "फ़ोटो लेने की इजाज़त है।" }
+        answer: true

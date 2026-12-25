@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-hi-reading-family"
+name: "पढ़ना: मेरा परिवार"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक छोटा लेख कि परिवार में कौन घर पर है और कौन नहीं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-family-tree"
+    title: "मेरा परिवार"
+    sentences:
+      - text: "இது என் குடும்பம்."
+        reading: "itu eṉ kuṭumpam."
+        ipa: "it̪u en kuʈumpam"
+      - text: "என் அம்மா வீட்டில் இருக்கிறார்."
+        reading: "eṉ ammā vīṭṭil irukkiṟār."
+        ipa: "en ammaː ʋiːʈʈil iɾukkiraːɾ"
+      - text: "என் அப்பா வீட்டில் இருக்கிறார்."
+        reading: "eṉ appā vīṭṭil irukkiṟār."
+        ipa: "en appaː ʋiːʈʈil iɾukkiraːɾ"
+      - text: "தங்கை வீட்டில் இருக்கிறாள்."
+        reading: "taṅkai vīṭṭil irukkiṟāḷ."
+        ipa: "t̪aŋkai ʋiːʈʈil iɾukkiraːɭ"
+      - text: "தம்பி வீட்டில் இல்லை."
+        reading: "tampi vīṭṭil illai."
+        ipa: "t̪ampi ʋiːʈʈil illai"
+    questions:
+      - id: "ta-9706"
+        prompt: { en: "Who is missing from the house?", hi: "घर से कौन ग़ायब है?" }
+        options:
+          - { en: "The younger sister", hi: "छोटी बहन" }
+          - { en: "The younger brother", hi: "छोटा भाई" }
+          - { en: "The mother", hi: "माँ" }
+        answer: 2
+      - id: "ta-9707"
+        prompt: { en: "How many people are at home?", hi: "घर पर कितने लोग हैं?" }
+        options:
+          - { en: "Two", hi: "दो" }
+          - { en: "Three", hi: "तीन" }
+          - { en: "Four", hi: "चार" }
+        answer: 2
+      - id: "ta-9708"
+        prompt: { en: "The younger sister is at home.", hi: "छोटी बहन घर पर है।" }
+        answer: true
