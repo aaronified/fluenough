@@ -81,4 +81,4 @@ Questions for a Santali reviewer. See [README](README.md). Rows are removed when
 | sat-11000..11113 | sat-culture | Titles are from satwiki, meanings from English Wikipedia: check each title and its engine reading. | Sonnet architect | 2026-12-23 |
 | sat-1000 to sat-1028 | sat-script-other-scripts | spelling: Latin spellings are Norman Zide's column of the English Wikipedia letter table, Devanagari and Bengali its own columns; confirm the Latin convention (for example ọ for ᱚ) and the Devanagari and Bengali spellings | Haiku builder (indic script b1) | 2026-12-25 |
 | sat-1003 | sat-script-other-scripts | spelling: ᱝ has only a Latin spelling; its Devanagari and Bengali values are bare nasal marks and are left out | Haiku builder (indic script b1) | 2026-12-25 |
-| course-wide | sat-script-other-scripts | scope: ᱷ is left out, because its Latin cell in the table is a digraph note, not a letter spelling; duplicate cards: | Haiku builder (indic script b1) | 2026-12-25 |
+| course-wide | sat-script-other-scripts | scope: ᱷ is left out, because its Latin cell in the table is a digraph note, not a letter spelling | Haiku builder (indic script b1) | 2026-12-25 |
