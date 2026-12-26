@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.18.0] - 2026-12-26
+
 ### Changed
 
 - **Each level has its own colour and icon.** The skill pills on your course cards and the sliders now run from yellow to green, with a hat for New, one arrow for A little, two for I get by and a star for Know it.
