@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-body"
+name: "पढ़ना: सुबह की स्ट्रेचिंग"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सुबह की आसान स्ट्रेचिंग का चार्ट, जिसमें शरीर के उन अंगों के नाम हैं जिन्हें हिलाना है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-stretching-chart"
+    title: "स्ट्रेचिंग चार्ट"
+    sentences:
+      - text: "पहिला व्यायाम: दोन्ही हात वर करा."
+        reading: "pahilā vyāyām: donhi hāt var karā."
+        ipa: "pəɦila ʋjajam d̪onɦi ɦat̪ ʋər kəra"
+      - text: "दुसरा व्यायाम: मान हळू हलवा."
+        reading: "dusrā vyāyām: mān haḷu halvā."
+        ipa: "d̪usra ʋjajam man ɦəɭu ɦəlʋa"
+      - text: "तिसरा व्यायाम: पाठ सरळ ठेवा."
+        reading: "tisrā vyāyām: pāṭh saraḷ ṭhevā."
+        ipa: "t̪isra ʋjajam paʈʰ sərəɭ ʈʰeʋa"
+      - text: "चौथा व्यायाम: गुडघा वाकवा."
+        reading: "cauthā vyāyām: guḍghā vākvā."
+        ipa: "tsəut̪ʰa ʋjajam ɡuɖɡʱa ʋakʋa"
+      - text: "व्यायाम करताना पाणी प्या."
+        reading: "vyāyām kartānā pāṇi pyā."
+        ipa: "ʋjajam kərt̪ana paɳi pja"
+    questions:
+      - id: "mr-7103"
+        prompt: { en: "Which exercise moves the neck?", hi: "किस व्यायाम में गर्दन हिलती है?" }
+        options:
+          - { en: "The first", hi: "पहले" }
+          - { en: "The second", hi: "दूसरे" }
+          - { en: "The fourth", hi: "चौथे" }
+        answer: 2
+      - id: "mr-7104"
+        prompt: { en: "What should stay straight during the third exercise?", hi: "तीसरे व्यायाम के दौरान क्या सीधा रहना चाहिए?" }
+        options:
+          - { en: "The back", hi: "पीठ" }
+          - { en: "The arms", hi: "बाँहें" }
+          - { en: "The knees", hi: "घुटने" }
+        answer: 1
+      - id: "mr-7105"
+        prompt: { en: "The chart says to drink water during the exercises.", hi: "चार्ट में व्यायाम के दौरान पानी पीने को कहा गया है।" }
+        answer: true

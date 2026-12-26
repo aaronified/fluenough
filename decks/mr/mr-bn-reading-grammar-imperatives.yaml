@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-grammar-imperatives"
+name: "পড়া: সাইনবোর্ড আর নিয়ম"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "কী করতে হবে আর কী করা যাবে না, তা লেখা সাইনবোর্ড। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-signs-and-rules"
+    title: "সাইনবোর্ড আর নিয়ম"
+    sentences:
+      - text: "येथे गाडी उभी करू नका."
+        reading: "yethe gāḍi ubhi karu nakā."
+        ipa: "jet̪ʰe ɡaɖi ubʱi kəru nəka"
+      - text: "कचरा इथे टाका."
+        reading: "kacrā ithe ṭākā."
+        ipa: "kətsra it̪ʰe ʈaka"
+      - text: "रांगेत उभे राहा."
+        reading: "rāṅget ubhe rāhā."
+        ipa: "raŋɡet̪ ubʱe raɦa"
+      - text: "फोटो काढू नका."
+        reading: "phoṭo kāḍhu nakā."
+        ipa: "pʰoʈo kaɖʱu nəka"
+      - text: "शांत राहा."
+        reading: "śānt rāhā."
+        ipa: "ʃant̪ raɦa"
+    questions:
+      - id: "mr-7500"
+        prompt: { en: "What should people do with rubbish?", bn: "আবর্জনা নিয়ে কী করতে হবে?" }
+        options:
+          - { en: "Throw it here", bn: "এখানে ফেলতে হবে" }
+          - { en: "Take it home", bn: "বাড়ি নিয়ে যেতে হবে" }
+          - { en: "Give it to a friend", bn: "বন্ধুকে দিতে হবে" }
+        answer: 1
+      - id: "mr-7501"
+        prompt: { en: "What is not allowed?", bn: "কোনটা করা বারণ?" }
+        options:
+          - { en: "Standing in a queue", bn: "লাইনে দাঁড়ানো" }
+          - { en: "Taking photos", bn: "ছবি তোলা" }
+          - { en: "Putting rubbish here", bn: "এখানে আবর্জনা ফেলা" }
+        answer: 2
+      - id: "mr-7502"
+        prompt: { en: "Where should people stand?", bn: "সবাইকে কোথায় দাঁড়াতে হবে?" }
+        options:
+          - { en: "On the road", bn: "রাস্তায়" }
+          - { en: "In the queue", bn: "লাইনে" }
+          - { en: "Next to the car", bn: "গাড়ির পাশে" }
+        answer: 2

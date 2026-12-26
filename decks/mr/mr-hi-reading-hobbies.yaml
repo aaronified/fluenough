@@ -1,0 +1,50 @@
+schema: 1
+id: "mr-hi-reading-hobbies"
+name: "पढ़ना: क्लब का पोस्टर"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "खेल और संगीत के एक क्लब का पोस्टर, जिसमें उसके दिन और शामिल होने का तरीका दिया है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-club-poster"
+    title: "क्लब का पोस्टर"
+    sentences:
+      - text: "आमच्या क्लबमध्ये खेळ आणि गाणी आहेत."
+        reading: "āmacyā klabmadhye kheḷ āṇi gāṇi āhet."
+        ipa: "amətʃja kləbməd̪ʱje kʰeɭ aɳi ɡaɳi aɦet̪"
+      - text: "रविवारी सकाळी सात वाजता खेळ असतो."
+        reading: "ravivāri sakāḷi sāt vājtā kheḷ asto."
+        ipa: "rəʋiʋari səkaɭi sat̪ ʋadzt̪a kʰeɭ əst̪o"
+      - text: "मंगळवारी संध्याकाळी गाण्याचा वर्ग असतो."
+        reading: "maṅgaḷvāri sandhyākāḷi gāṇyācā varg asto."
+        ipa: "məŋɡəɭʋari sənd̪ʱjakaɭi ɡaɳjatsa ʋərɡ əst̪o"
+      - text: "नवीन सदस्यांचे स्वागत आहे."
+        reading: "navin sadasyāñce svāgat āhe."
+        ipa: "nəʋin səd̪əsjaɲtʃe sʋaɡət̪ aɦe"
+      - text: "प्रवेश मोफत आहे."
+        reading: "praveś mophat āhe."
+        ipa: "prəʋeʃ mopʰət̪ aɦe"
+      - text: "अधिक माहितीसाठी फोन करा."
+        reading: "adhik māhitisāṭhi phon karā."
+        ipa: "əd̪ʱik maɦit̪isaʈʰi pʰon kəra"
+    questions:
+      - id: "mr-7409"
+        prompt: { en: "What is on Sunday morning?", hi: "रविवार सुबह क्या होता है?" }
+        options:
+          - { en: "A sport", hi: "खेल" }
+          - { en: "A dance class", hi: "डांस क्लास" }
+          - { en: "A singing class", hi: "गाने की क्लास" }
+        answer: 1
+      - id: "mr-7410"
+        prompt: { en: "What is on Tuesday evening?", hi: "मंगलवार शाम को क्या होता है?" }
+        options:
+          - { en: "A sport", hi: "खेल" }
+          - { en: "A dance class", hi: "डांस क्लास" }
+          - { en: "A singing class", hi: "गाने की क्लास" }
+        answer: 3
+      - id: "mr-7411"
+        prompt: { en: "Entry to the club costs money.", hi: "क्लब में प्रवेश के पैसे लगते हैं।" }
+        answer: false

@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-feelings"
+name: "পড়া: বন্ধুকে চিঠি"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বন্ধুকে লেখা চিঠি, তাতে চিন্তা আর আশার কথা আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-letter-to-a-friend"
+    title: "বন্ধুকে চিঠি"
+    sentences:
+      - text: "प्रिय मित्रा, कसा आहेस?"
+        reading: "priy mitrā, kasā āhes?"
+        ipa: "prij mit̪ra kəsa aɦes"
+      - text: "मला थोडी काळजी वाटते."
+        reading: "malā thoḍi kāḷji vāṭte."
+        ipa: "məla t̪ʰoɖi kaɭdʒi ʋaʈt̪e"
+      - text: "पण मला आशा आहे की सगळं ठीक होईल."
+        reading: "paṇ malā āśā āhe ki sagḷam̐ ṭhik hoil."
+        ipa: "pəɳ məla aʃa aɦe ki səɡɭə̃ ʈʰik ɦoil"
+      - text: "तुझी आठवण येते."
+        reading: "tujhi āṭhvaṇ yete."
+        ipa: "t̪udʒʱi aʈʰʋəɳ jet̪e"
+      - text: "लवकर भेटू."
+        reading: "lavkar bheṭu."
+        ipa: "ləʋkər bʱeʈu"
+    questions:
+      - id: "mr-7515"
+        prompt: { en: "How does the writer feel?", bn: "লেখকের মনের অবস্থা কেমন?" }
+        options:
+          - { en: "Worried", bn: "চিন্তিত" }
+          - { en: "Angry", bn: "রেগে আছেন" }
+          - { en: "Bored", bn: "একঘেয়ে লাগছে" }
+        answer: 1
+      - id: "mr-7516"
+        prompt: { en: "What does the writer hope?", bn: "লেখক কী আশা করছেন?" }
+        options:
+          - { en: "It will rain", bn: "বৃষ্টি হবে" }
+          - { en: "That everything will be fine", bn: "সব ঠিক হয়ে যাবে" }
+          - { en: "The friend will move", bn: "বন্ধু অন্য জায়গায় চলে যাবে" }
+        answer: 2
+      - id: "mr-7517"
+        prompt: { en: "What does the writer say about the friend?", bn: "বন্ধুর বিষয়ে লেখক কী বলেছেন?" }
+        options:
+          - { en: "They miss the friend", bn: "বন্ধুর কথা খুব মনে পড়ে" }
+          - { en: "The friend is angry", bn: "বন্ধু রেগে আছে" }
+          - { en: "The friend is ill", bn: "বন্ধুর শরীর খারাপ" }
+        answer: 1

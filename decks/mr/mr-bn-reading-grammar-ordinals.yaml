@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-bn-reading-grammar-ordinals"
+name: "পড়া: মাসের ক্যালেন্ডার"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "মাসের প্রথম চার সপ্তাহের ক্যালেন্ডার, এই ইউনিটের ক্রমবাচক সংখ্যা দিয়ে লেখা। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-month-calendar"
+    title: "মাসের ক্যালেন্ডার"
+    sentences:
+      - text: "पहिल्या आठवड्यात शाळेची सहल आहे."
+        reading: "pahilyā āṭhvaḍyāt śāḷeci sahal āhe."
+        ipa: "pəɦilja aʈʰʋəɖjat̪ ʃaɭetʃi səɦəl aɦe"
+      - text: "दुसऱ्या आठवड्यात परीक्षा आहे."
+        reading: "dusaryā āṭhvaḍyāt parikṣā āhe."
+        ipa: "d̪usərja aʈʰʋəɖjat̪ pərikʂa aɦe"
+      - text: "तिसऱ्या आठवड्यात आम्ही घरी जाऊ."
+        reading: "tisaryā āṭhvaḍyāt āmhi ghari jāu."
+        ipa: "t̪isərja aʈʰʋəɖjat̪ amɦi ɡʱəri dzau"
+      - text: "चौथ्या आठवड्यात काहीच नाही."
+        reading: "cauthyā āṭhvaḍyāt kāhic nāhi."
+        ipa: "tsəut̪ʰja aʈʰʋəɖjat̪ kaɦits naɦi"
+    questions:
+      - id: "mr-7306"
+        prompt: { en: "What is on in the first week?", bn: "প্রথম সপ্তাহে কী আছে?" }
+        options:
+          - { en: "A school trip", bn: "স্কুলের বেড়াতে যাওয়া" }
+          - { en: "An exam", bn: "পরীক্ষা" }
+          - { en: "Nothing", bn: "কিছু নেই" }
+        answer: 1
+      - id: "mr-7307"
+        prompt: { en: "When is the exam?", bn: "পরীক্ষা কবে?" }
+        options:
+          - { en: "The first week", bn: "প্রথম সপ্তাহে" }
+          - { en: "The second week", bn: "দ্বিতীয় সপ্তাহে" }
+          - { en: "The fourth week", bn: "চতুর্থ সপ্তাহে" }
+        answer: 2
+      - id: "mr-7308"
+        prompt: { en: "What is planned for the fourth week?", bn: "চতুর্থ সপ্তাহে কী করার কথা?" }
+        options:
+          - { en: "Nothing", bn: "কিছুই না" }
+          - { en: "A trip home", bn: "বাড়ি যাওয়া" }
+          - { en: "A school trip", bn: "স্কুলের বেড়াতে যাওয়া" }
+        answer: 1

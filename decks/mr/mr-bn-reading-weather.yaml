@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-weather"
+name: "পড়া: আবহাওয়া"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বর্ষা নিয়ে বন্ধুকে পাঠানো বার্তা। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-weather-message"
+    title: "বর্ষার বার্তা"
+    sentences:
+      - text: "प्रिय मित्रा, इथे पावसाळा सुरू झाला आहे."
+        reading: "priy mitrā, ithe pāvsāḷā suru jhālā āhe."
+        ipa: "prij mit̪ra it̪ʰe paʋsaɭa suru dzʱala aɦe"
+      - text: "आज खूप पाऊस पडत आहे."
+        reading: "āj khup pāus paḍat āhe."
+        ipa: "adz kʰup paus pəɖət̪ aɦe"
+      - text: "रस्त्यावर पाणी साचलं आहे."
+        reading: "rastyāvar pāṇi sāclam̐ āhe."
+        ipa: "rəst̪jaʋər paɳi satslə̃ aɦe"
+      - text: "म्हणून मी घरीच थांबतो."
+        reading: "mhaṇun mi gharic thāmbato."
+        ipa: "mɦəɳun mi ɡʱərits t̪ʰambət̪o"
+      - text: "तू कधी येशील?"
+        reading: "tu kadhi yeśil?"
+        ipa: "t̪u kəd̪ʱi jeʃil"
+    questions:
+      - id: "mr-7006"
+        prompt: { en: "Which season has started?", bn: "কোন ঋতু শুরু হয়েছে?" }
+        options:
+          - { en: "The monsoon", bn: "বর্ষা" }
+          - { en: "Winter", bn: "শীত" }
+          - { en: "Summer", bn: "গ্রীষ্ম" }
+        answer: 1
+      - id: "mr-7007"
+        prompt: { en: "Why does the writer stay at home?", bn: "লেখক বাড়িতে থাকছেন কেন?" }
+        options:
+          - { en: "It is raining a lot", bn: "খুব বৃষ্টি হচ্ছে" }
+          - { en: "It is very cold", bn: "খুব ঠান্ডা" }
+          - { en: "The shop is closed", bn: "দোকান বন্ধ" }
+        answer: 1
+      - id: "mr-7008"
+        prompt: { en: "What does the writer ask the friend?", bn: "লেখক বন্ধুকে কী জিজ্ঞেস করেছেন?" }
+        options:
+          - { en: "When the friend will come", bn: "বন্ধু কবে আসবে" }
+          - { en: "Where the friend lives", bn: "বন্ধু কোথায় থাকে" }
+          - { en: "What the friend eats", bn: "বন্ধু কী খায়" }
+        answer: 1

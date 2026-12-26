@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-grammar-reported-speech"
+name: "पढ़ना: किसी की बात बताना"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "संदेशों की एक कड़ी, जिसमें म्हणाला की (mhaṇālā ki) और म्हणाली की (ने कहा कि) से किसी की कही बात आगे बताई गई है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-message-thread"
+    title: "संदेशों की कड़ी"
+    sentences:
+      - text: "सुरेश म्हणाला की तो उद्या येईल."
+        reading: "sureś mhaṇālā ki to udyā yeil."
+        ipa: "sureʃ mɦəɳala ki t̪o ud̪ja jeil"
+      - text: "अनिता म्हणाली की बैठक चार वाजता आहे."
+        reading: "anitā mhaṇāli ki baiṭhak cār vājtā āhe."
+        ipa: "ənit̪a mɦəɳali ki bəiʈʰək tsar ʋadzt̪a aɦe"
+      - text: "मी आईला सांगितलं की आपण सिनेमाला जाऊ."
+        reading: "mi āilā sāṅgitlam̐ ki āpaṇ sinemālā jāu."
+        ipa: "mi aila saŋɡit̪lə̃ ki apəɳ sinemala dzau"
+      - text: "आई म्हणाली की ती घरी असेल."
+        reading: "āi mhaṇāli ki ti ghari asel."
+        ipa: "ai mɦəɳali ki t̪i ɡʱəri əsel"
+      - text: "मग आपण सगळे मिळून ठरवू."
+        reading: "mag āpaṇ sagḷe miḷun ṭharvu."
+        ipa: "məɡ apəɳ səɡɭe miɭun ʈʰərʋu"
+    questions:
+      - id: "mr-7233"
+        prompt: { en: "When will Suresh come?", hi: "सुरेश कब आएगा?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Tomorrow", hi: "कल" }
+          - { en: "Next week", hi: "अगले हफ़्ते" }
+        answer: 2
+      - id: "mr-7234"
+        prompt: { en: "What time is the meeting?", hi: "बैठक कितने बजे है?" }
+        options:
+          - { en: "Two o'clock", hi: "दो बजे" }
+          - { en: "Four o'clock", hi: "चार बजे" }
+          - { en: "Six o'clock", hi: "छह बजे" }
+        answer: 2
+      - id: "mr-7235"
+        prompt: { en: "The speaker told their mother they would go to the cinema.", hi: "बोलने वाले ने माँ से कहा कि वे सिनेमा जाएँगे।" }
+        answer: true

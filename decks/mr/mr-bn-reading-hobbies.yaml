@@ -1,0 +1,50 @@
+schema: 1
+id: "mr-bn-reading-hobbies"
+name: "পড়া: ক্লাবের পোস্টার"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "খেলাধুলো আর গানের ক্লাবের পোস্টার, তাতে কোন দিন কী হয় আর কীভাবে যোগ দেবেন তা আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-club-poster"
+    title: "ক্লাবের পোস্টার"
+    sentences:
+      - text: "आमच्या क्लबमध्ये खेळ आणि गाणी आहेत."
+        reading: "āmacyā klabmadhye kheḷ āṇi gāṇi āhet."
+        ipa: "amətʃja kləbməd̪ʱje kʰeɭ aɳi ɡaɳi aɦet̪"
+      - text: "रविवारी सकाळी सात वाजता खेळ असतो."
+        reading: "ravivāri sakāḷi sāt vājtā kheḷ asto."
+        ipa: "rəʋiʋari səkaɭi sat̪ ʋadzt̪a kʰeɭ əst̪o"
+      - text: "मंगळवारी संध्याकाळी गाण्याचा वर्ग असतो."
+        reading: "maṅgaḷvāri sandhyākāḷi gāṇyācā varg asto."
+        ipa: "məŋɡəɭʋari sənd̪ʱjakaɭi ɡaɳjatsa ʋərɡ əst̪o"
+      - text: "नवीन सदस्यांचे स्वागत आहे."
+        reading: "navin sadasyāñce svāgat āhe."
+        ipa: "nəʋin səd̪əsjaɲtʃe sʋaɡət̪ aɦe"
+      - text: "प्रवेश मोफत आहे."
+        reading: "praveś mophat āhe."
+        ipa: "prəʋeʃ mopʰət̪ aɦe"
+      - text: "अधिक माहितीसाठी फोन करा."
+        reading: "adhik māhitisāṭhi phon karā."
+        ipa: "əd̪ʱik maɦit̪isaʈʰi pʰon kəra"
+    questions:
+      - id: "mr-7409"
+        prompt: { en: "What is on Sunday morning?", bn: "রবিবার সকালে কী হয়?" }
+        options:
+          - { en: "A sport", bn: "খেলাধুলো" }
+          - { en: "A dance class", bn: "নাচের ক্লাস" }
+          - { en: "A singing class", bn: "গানের ক্লাস" }
+        answer: 1
+      - id: "mr-7410"
+        prompt: { en: "What is on Tuesday evening?", bn: "মঙ্গলবার সন্ধেয় কী হয়?" }
+        options:
+          - { en: "A sport", bn: "খেলাধুলো" }
+          - { en: "A dance class", bn: "নাচের ক্লাস" }
+          - { en: "A singing class", bn: "গানের ক্লাস" }
+        answer: 3
+      - id: "mr-7411"
+        prompt: { en: "Entry to the club costs money.", bn: "ক্লাবে ঢুকতে টাকা লাগে।" }
+        answer: false

@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-history"
+name: "পড়া: ইতিহাস"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এক শাসককে নিয়ে জাদুঘরের একটা কার্ড। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-museum-card"
+    title: "জাদুঘরের কার্ড"
+    sentences:
+      - text: "शिवाजी महाराज हे मराठा राजे होते."
+        reading: "śivāji mahārāj he marāṭhā rāje hote."
+        ipa: "ʃiʋadʒi məɦaradz ɦe məraʈʰa radʒe ɦot̪e"
+      - text: "त्यांनी अनेक किल्ले बांधले."
+        reading: "tyānni anek kille bāndhale."
+        ipa: "t̪janni ənek kille band̪ʱəle"
+      - text: "ते प्रजेची काळजी घेत असत."
+        reading: "te prajeci kāḷji ghet asat."
+        ipa: "t̪e prədʒetʃi kaɭdʒi ɡʱet̪ əsət̪"
+      - text: "हे संग्रहालय त्यांच्या काळातील वस्तू दाखवतं."
+        reading: "he saṅgrahālay tyāñcyā kāḷātil vastu dākhvtam̐."
+        ipa: "ɦe səŋɡrəɦaləj t̪jaɲtʃja kaɭat̪il ʋəst̪u d̪akʰʋt̪ə̃"
+      - text: "हे संग्रहालय सकाळी दहा वाजता उघडतं."
+        reading: "he saṅgrahālay sakāḷi dahā vājtā ughḍtam̐."
+        ipa: "ɦe səŋɡrəɦaləj səkaɭi d̪əɦa ʋadzt̪a uɡʱɖt̪ə̃"
+    questions:
+      - id: "mr-7027"
+        prompt: { en: "What did the ruler build?", bn: "সেই শাসক কী বানিয়েছিলেন?" }
+        options:
+          - { en: "Forts", bn: "কেল্লা" }
+          - { en: "Bridges", bn: "সেতু" }
+          - { en: "Schools", bn: "স্কুল" }
+        answer: 1
+      - id: "mr-7028"
+        prompt: { en: "What does the museum show?", bn: "জাদুঘরে কী দেখানো হয়?" }
+        options:
+          - { en: "Things from his time", bn: "তাঁর আমলের জিনিস" }
+          - { en: "New cars", bn: "নতুন গাড়ি" }
+          - { en: "Modern clothes", bn: "আধুনিক পোশাক" }
+        answer: 1
+      - id: "mr-7029"
+        prompt: { en: "When does the museum open?", bn: "জাদুঘর কখন খোলে?" }
+        options:
+          - { en: "At ten in the morning", bn: "সকাল দশটায়" }
+          - { en: "At six in the evening", bn: "সন্ধে ছটায়" }
+          - { en: "At noon", bn: "দুপুর বারোটায়" }
+        answer: 1

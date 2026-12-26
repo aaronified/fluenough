@@ -1,0 +1,46 @@
+schema: 1
+id: "mr-bn-reading-grammar-perfect"
+name: "পড়া: পুরাঘটিত কাল"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "টিক দেওয়া তালিকা: কী কী হয়ে গেছে (आहे (āhe) দিয়ে পুরাঘটিত কাল) আর কী এখনও হয়নি। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-checklist-done"
+    title: "কাজের তালিকা"
+    sentences:
+      - text: "मी बाजारात गेलो आहे."
+        reading: "mi bājārāt gelo āhe."
+        ipa: "mi badzarat̪ ɡelo aɦe"
+      - text: "आई शाळेत गेली आहे."
+        reading: "āi śāḷet geli āhe."
+        ipa: "ai ʃaɭet̪ ɡeli aɦe"
+      - text: "बाबा अजून आले नाहीत."
+        reading: "bābā ajun āle nāhit."
+        ipa: "baba ədzun ale naɦit̪"
+      - text: "आम्ही घरी आलो आहोत."
+        reading: "āmhi ghari ālo āhot."
+        ipa: "amɦi ɡʱəri alo aɦot̪"
+      - text: "मी अजून जेवलो नाही."
+        reading: "mi ajun jevlo nāhi."
+        ipa: "mi ədzun dʒeʋlo naɦi"
+    questions:
+      - id: "mr-7206"
+        prompt: { en: "Has the father come yet?", bn: "বাবা কি এসে গেছেন?" }
+        options:
+          - { en: "Yes", bn: "হ্যাঁ" }
+          - { en: "No", bn: "না" }
+        answer: 2
+      - id: "mr-7207"
+        prompt: { en: "Where has the mother gone?", bn: "মা কোথায় গেছেন?" }
+        options:
+          - { en: "To the market", bn: "বাজারে" }
+          - { en: "To school", bn: "স্কুলে" }
+          - { en: "Home", bn: "বাড়িতে" }
+        answer: 2
+      - id: "mr-7208"
+        prompt: { en: "The speaker has not eaten yet.", bn: "যিনি বলছেন, তিনি এখনও খাননি।" }
+        answer: true

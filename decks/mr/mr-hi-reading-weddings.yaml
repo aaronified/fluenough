@@ -1,0 +1,44 @@
+schema: 1
+id: "mr-hi-reading-weddings"
+name: "पढ़ना: शादी का कार्ड"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "शादी का निमंत्रण कार्ड, जिसमें समारोह का समय और आने की विनती है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-wedding-card"
+    title: "शादी का कार्ड"
+    sentences:
+      - text: "आमच्या घरी विवाह समारंभ आहे."
+        reading: "āmacyā ghari vivāh samārambh āhe."
+        ipa: "amətʃja ɡʱəri ʋiʋaɦ səmarəmbʱ aɦe"
+      - text: "समारंभ पुढच्या महिन्यात आहे."
+        reading: "samārambh puḍhacyā mahinyāt āhe."
+        ipa: "səmarəmbʱ puɖʱətʃja məɦinjat̪ aɦe"
+      - text: "समारंभ सायंकाळी सहा वाजता सुरू होईल."
+        reading: "samārambh sāyaṅkāḷi sahā vājtā suru hoil."
+        ipa: "səmarəmbʱ sajəŋkaɭi səɦa ʋadzt̪a suru ɦoil"
+      - text: "कृपया या आणि आशीर्वाद द्या."
+        reading: "krupyā yā āṇi āśirvād dyā."
+        ipa: "krupja ja aɳi aʃirʋad̪ d̪ja"
+    questions:
+      - id: "mr-7124"
+        prompt: { en: "When does the ceremony start?", hi: "समारोह कब शुरू होता है?" }
+        options:
+          - { en: "6 in the morning", hi: "सुबह 6 बजे" }
+          - { en: "6 in the evening", hi: "शाम 6 बजे" }
+          - { en: "12 noon", hi: "दोपहर 12 बजे" }
+        answer: 2
+      - id: "mr-7125"
+        prompt: { en: "What does the card ask the reader to do?", hi: "कार्ड पढ़ने वाले से क्या करने को कहता है?" }
+        options:
+          - { en: "Come and bless", hi: "आकर आशीर्वाद देने को" }
+          - { en: "Pay money", hi: "पैसे देने को" }
+          - { en: "Cook food", hi: "खाना पकाने को" }
+        answer: 1
+      - id: "mr-7126"
+        prompt: { en: "The wedding is this month.", hi: "शादी इसी महीने है।" }
+        answer: false

@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-school"
+name: "পড়া: ক্লাসের রুটিন"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সপ্তাহের কয়েকটা দিনের স্কুলের রুটিন, তাতে বিষয় আর শুরুর সময় আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-class-timetable"
+    title: "ক্লাসের রুটিন"
+    sentences:
+      - text: "सोमवारी पहिला तास मराठीचा आहे."
+        reading: "somvāri pahilā tās marāṭhicā āhe."
+        ipa: "somʋari pəɦila t̪as məraʈʰitsa aɦe"
+      - text: "सोमवारी दुसरा तास गणिताचा आहे."
+        reading: "somvāri dusrā tās gaṇitācā āhe."
+        ipa: "somʋari d̪usra t̪as ɡəɳit̪atsa aɦe"
+      - text: "बुधवारी इंग्रजीचा तास नाही."
+        reading: "budhvāri iṅgrajicā tās nāhi."
+        ipa: "bud̪ʱʋari iŋɡrədʒitsa t̪as naɦi"
+      - text: "शुक्रवारी शेवटचा तास विज्ञानाचा आहे."
+        reading: "śukravāri śevṭcā tās vidnyānācā āhe."
+        ipa: "ʃukrəʋari ʃeʋʈtsa t̪as ʋid̪ɲanatsa aɦe"
+      - text: "शाळा सकाळी आठ वाजता सुरू होते."
+        reading: "śāḷā sakāḷi āṭh vājtā suru hote."
+        ipa: "ʃaɭa səkaɭi aʈʰ ʋadzt̪a suru ɦot̪e"
+    questions:
+      - id: "mr-7309"
+        prompt: { en: "What is the first lesson on Monday?", bn: "সোমবার প্রথম ক্লাস কীসের?" }
+        options:
+          - { en: "Marathi", bn: "মারাঠি" }
+          - { en: "Maths", bn: "অঙ্ক" }
+          - { en: "Science", bn: "বিজ্ঞান" }
+        answer: 1
+      - id: "mr-7310"
+        prompt: { en: "What does the timetable say about English on Wednesday?", bn: "বুধবারের ইংরেজি নিয়ে রুটিনে কী আছে?" }
+        options:
+          - { en: "There is no English lesson", bn: "ইংরেজির কোনও ক্লাস নেই" }
+          - { en: "It is the first lesson", bn: "ওটাই প্রথম ক্লাস" }
+          - { en: "It is the last lesson", bn: "ওটাই শেষ ক্লাস" }
+        answer: 1
+      - id: "mr-7311"
+        prompt: { en: "What time does school start?", bn: "স্কুল কটায় শুরু হয়?" }
+        options:
+          - { en: "At 8 in the morning", bn: "সকাল 8টায়" }
+          - { en: "At 8 in the evening", bn: "রাত 8টায়" }
+          - { en: "At 10 in the morning", bn: "সকাল 10টায়" }
+        answer: 1

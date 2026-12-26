@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-feelings"
+name: "पढ़ना: दोस्त को चिट्ठी"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दोस्त को लिखी एक चिट्ठी, जिसमें चिंताओं और उम्मीदों की बात है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-letter-to-a-friend"
+    title: "दोस्त को चिट्ठी"
+    sentences:
+      - text: "प्रिय मित्रा, कसा आहेस?"
+        reading: "priy mitrā, kasā āhes?"
+        ipa: "prij mit̪ra kəsa aɦes"
+      - text: "मला थोडी काळजी वाटते."
+        reading: "malā thoḍi kāḷji vāṭte."
+        ipa: "məla t̪ʰoɖi kaɭdʒi ʋaʈt̪e"
+      - text: "पण मला आशा आहे की सगळं ठीक होईल."
+        reading: "paṇ malā āśā āhe ki sagḷam̐ ṭhik hoil."
+        ipa: "pəɳ məla aʃa aɦe ki səɡɭə̃ ʈʰik ɦoil"
+      - text: "तुझी आठवण येते."
+        reading: "tujhi āṭhvaṇ yete."
+        ipa: "t̪udʒʱi aʈʰʋəɳ jet̪e"
+      - text: "लवकर भेटू."
+        reading: "lavkar bheṭu."
+        ipa: "ləʋkər bʱeʈu"
+    questions:
+      - id: "mr-7515"
+        prompt: { en: "How does the writer feel?", hi: "लेखक को कैसा महसूस हो रहा है?" }
+        options:
+          - { en: "Worried", hi: "चिंता" }
+          - { en: "Angry", hi: "ग़ुस्सा" }
+          - { en: "Bored", hi: "ऊब" }
+        answer: 1
+      - id: "mr-7516"
+        prompt: { en: "What does the writer hope?", hi: "लेखक को क्या उम्मीद है?" }
+        options:
+          - { en: "It will rain", hi: "बारिश होगी" }
+          - { en: "That everything will be fine", hi: "सब ठीक हो जाएगा" }
+          - { en: "The friend will move", hi: "दोस्त कहीं और रहने चला जाएगा" }
+        answer: 2
+      - id: "mr-7517"
+        prompt: { en: "What does the writer say about the friend?", hi: "लेखक दोस्त के बारे में क्या कहते हैं?" }
+        options:
+          - { en: "They miss the friend", hi: "उन्हें दोस्त की याद आती है" }
+          - { en: "The friend is angry", hi: "दोस्त ग़ुस्से में है" }
+          - { en: "The friend is ill", hi: "दोस्त बीमार है" }
+        answer: 1

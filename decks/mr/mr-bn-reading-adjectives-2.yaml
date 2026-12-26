@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-adjectives-2"
+name: "পড়া: ঘর ভাড়া"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ঘর ভাড়ার বিজ্ঞাপন, তাতে ঘরের মাপ, ভাড়া আর যোগাযোগের কথা আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-room-to-let"
+    title: "ঘর ভাড়া দেওয়া হবে"
+    sentences:
+      - text: "खोली भाड्याने देणे आहे."
+        reading: "kholi bhāḍyāne deṇe āhe."
+        ipa: "kʰoli bʱaɖjane d̪eɳe aɦe"
+      - text: "खोली मोठी आहे आणि शांत आहे."
+        reading: "kholi moṭhi āhe āṇi śānt āhe."
+        ipa: "kʰoli moʈʰi aɦe aɳi ʃant̪ aɦe"
+      - text: "खोलीत पाण्याची सोय आहे."
+        reading: "kholit pāṇyāci soy āhe."
+        ipa: "kʰolit̪ paɳjatʃi soj aɦe"
+      - text: "भाडे दरमहा पाच हजार रुपये आहे."
+        reading: "bhāḍe darmhā pāc hajār rupye āhe."
+        ipa: "bʱaɖe d̪ərmɦa pats ɦədzar rupje aɦe"
+      - text: "संपर्कासाठी फोन करा."
+        reading: "samparkāsāṭhi phon karā."
+        ipa: "səmpərkasaʈʰi pʰon kəra"
+    questions:
+      - id: "mr-7112"
+        prompt: { en: "How big is the room?", bn: "ঘরটা কত বড়?" }
+        options:
+          - { en: "Big", bn: "বড়" }
+          - { en: "Small", bn: "ছোট" }
+          - { en: "Dark", bn: "অন্ধকার" }
+        answer: 1
+      - id: "mr-7113"
+        prompt: { en: "What is the rent per month?", bn: "মাসে ভাড়া কত?" }
+        options:
+          - { en: "5,000 rupees", bn: "5,000 টাকা" }
+          - { en: "500 rupees", bn: "500 টাকা" }
+          - { en: "50 rupees", bn: "50 টাকা" }
+        answer: 1
+      - id: "mr-7114"
+        prompt: { en: "The room is noisy.", bn: "ঘরটায় খুব আওয়াজ হয়।" }
+        answer: false

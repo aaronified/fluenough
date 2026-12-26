@@ -1,0 +1,50 @@
+schema: 1
+id: "mr-hi-reading-opinions"
+name: "पढ़ना: राय"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "अख़बार को लिखी दो छोटी चिट्ठियाँ: एक ट्रैफ़िक और बसों के बारे में, दूसरी एक पार्क और उसके कचरे के बारे में। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-readers-letters"
+    title: "दो चिट्ठियाँ"
+    sentences:
+      - text: "प्रिय संपादक, मला वाटते की रस्त्यावर गाड्या खूप आहेत."
+        reading: "priy sampādak, malā vāṭte ki rastyāvar gāḍyā khup āhet."
+        ipa: "prij səmpad̪ək məla ʋaʈt̪e ki rəst̪jaʋər ɡaɖja kʰup aɦet̪"
+      - text: "सकाळी शाळेत जाताना खूप वेळ लागतो."
+        reading: "sakāḷi śāḷet jātānā khup veḷ lāgto."
+        ipa: "səkaɭi ʃaɭet̪ dzat̪ana kʰup ʋeɭ laɡt̪o"
+      - text: "कृपया सार्वजनिक बस वाढवा."
+        reading: "krupyā sārvajnik bas vāḍhvā."
+        ipa: "krupja sarʋədznik bəs ʋaɖʱʋa"
+      - text: "प्रिय संपादक, मला वाटते की उद्यान खूप सुंदर आहे."
+        reading: "priy sampādak, malā vāṭte ki udyān khup sundar āhe."
+        ipa: "prij səmpad̪ək məla ʋaʈt̪e ki ud̪jan kʰup sund̪ər aɦe"
+      - text: "पण तिथे कचरा दिसतो."
+        reading: "paṇ tithe kacrā disto."
+        ipa: "pəɳ t̪it̪ʰe kətsra d̪ist̪o"
+      - text: "कृपया सर्वांनी कचरा कुंडीत टाका."
+        reading: "krupyā sarvānni kacrā kuṇḍit ṭākā."
+        ipa: "krupja sərʋanni kətsra kuɳɖit̪ ʈaka"
+    questions:
+      - id: "mr-7218"
+        prompt: { en: "What does the first letter say is a problem?", hi: "पहली चिट्ठी के हिसाब से क्या समस्या है?" }
+        options:
+          - { en: "Too many vehicles on the road", hi: "सड़क पर बहुत ज़्यादा गाड़ियाँ" }
+          - { en: "Too little rain", hi: "बहुत कम बारिश" }
+          - { en: "Too few schools", hi: "बहुत कम स्कूल" }
+        answer: 1
+      - id: "mr-7219"
+        prompt: { en: "How does the writer of the second letter describe the park?", hi: "दूसरी चिट्ठी के लेखक पार्क को कैसा बताते हैं?" }
+        options:
+          - { en: "Very beautiful", hi: "बहुत सुंदर" }
+          - { en: "Very small", hi: "बहुत छोटा" }
+          - { en: "Very quiet", hi: "बहुत शांत" }
+        answer: 1
+      - id: "mr-7220"
+        prompt: { en: "The second letter asks people to put rubbish in the bin.", hi: "दूसरी चिट्ठी में लोगों से कचरा कूड़ेदान में डालने को कहा गया है।" }
+        answer: true

@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-grammar-relative"
+name: "পড়া: যে ... সে"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা দোকান আর তার কর্মীদের নিয়ে ছোট রিভিউ। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-shop-reviews"
+    title: "দোকানের রিভিউ"
+    sentences:
+      - text: "हे दुकान चांगलं आहे."
+        reading: "he dukān cāṅgalam̐ āhe."
+        ipa: "ɦe d̪ukan tsaŋɡələ̃ aɦe"
+      - text: "जो माणूस दुकानात काम करतो तो खूप मदत करतो."
+        reading: "jo māṇus dukānāt kām karto to khup madat karto."
+        ipa: "dzo maɳus d̪ukanat̪ kam kərt̪o t̪o kʰup məd̪ət̪ kərt̪o"
+      - text: "जी मुलगी पैसे घेते ती छान बोलते."
+        reading: "ji mulgi paise ghete ti chān bolte."
+        ipa: "dʒi mulɡi pəise ɡʱet̪e t̪i tʃʰan bolt̪e"
+      - text: "पण दुकान थोडं महाग आहे."
+        reading: "paṇ dukān thoḍam̐ mahāg āhe."
+        ipa: "pəɳ d̪ukan t̪ʰoɖə̃ məɦaɡ aɦe"
+      - text: "मला इथे पुन्हा यायला आवडेल."
+        reading: "malā ithe punhā yāylā āvḍel."
+        ipa: "məla it̪ʰe punɦa jajla aʋɖel"
+    questions:
+      - id: "mr-7018"
+        prompt: { en: "What does the writer say about the shop?", bn: "দোকানটা নিয়ে লেখক কী বলেছেন?" }
+        options:
+          - { en: "It is good", bn: "দোকানটা ভালো" }
+          - { en: "It is closed", bn: "দোকানটা বন্ধ" }
+          - { en: "It is very far", bn: "দোকানটা অনেক দূরে" }
+        answer: 1
+      - id: "mr-7019"
+        prompt: { en: "Who helps a lot?", bn: "কে খুব সাহায্য করেন?" }
+        options:
+          - { en: "The man who works in the shop", bn: "দোকানে যে লোকটি কাজ করেন" }
+          - { en: "The girl who takes the money", bn: "যে মেয়েটি টাকা নেয়" }
+          - { en: "The owner's child", bn: "মালিকের ছেলে বা মেয়ে" }
+        answer: 1
+      - id: "mr-7020"
+        prompt: { en: "What is the problem with the shop?", bn: "দোকানটার সমস্যা কী?" }
+        options:
+          - { en: "It is a bit expensive", bn: "জিনিসের দাম একটু বেশি" }
+          - { en: "It is dirty", bn: "দোকানটা নোংরা" }
+          - { en: "It has no staff", bn: "কোনও কর্মী নেই" }
+        answer: 1

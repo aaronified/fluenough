@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-places"
+name: "पढ़ना: जगहें"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक सड़क पर लगे बोर्ड: दवा की दुकान, स्कूल, बैंक और मंदिर, और हर एक कहाँ है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-street-signs"
+    title: "सड़क के बोर्ड"
+    sentences:
+      - text: "इथे मेडिकल आहे."
+        reading: "ithe meḍikal āhe."
+        ipa: "it̪ʰe meɖikəl aɦe"
+      - text: "पुढे शाळा आहे."
+        reading: "puḍhe śāḷā āhe."
+        ipa: "puɖʱe ʃaɭa aɦe"
+      - text: "डावीकडे बँक आहे."
+        reading: "ḍāvikḍe bam̐k āhe."
+        ipa: "ɖaʋikɖe bə̃k aɦe"
+      - text: "उजवीकडे मंदिर आहे."
+        reading: "ujvikḍe mandir āhe."
+        ipa: "udzʋikɖe mənd̪ir aɦe"
+      - text: "शाळा मेडिकलच्या जवळ आहे."
+        reading: "śāḷā meḍiklacyā javaḷ āhe."
+        ipa: "ʃaɭa meɖiklətʃja dzəʋəɭ aɦe"
+    questions:
+      - id: "mr-7203"
+        prompt: { en: "Where is the bank?", hi: "बैंक कहाँ है?" }
+        options:
+          - { en: "On the left", hi: "बाईं ओर" }
+          - { en: "On the right", hi: "दाईं ओर" }
+          - { en: "Ahead", hi: "आगे" }
+        answer: 1
+      - id: "mr-7204"
+        prompt: { en: "What is ahead?", hi: "आगे क्या है?" }
+        options:
+          - { en: "A school", hi: "स्कूल" }
+          - { en: "A temple", hi: "मंदिर" }
+          - { en: "A bank", hi: "बैंक" }
+        answer: 1
+      - id: "mr-7205"
+        prompt: { en: "The temple is on the left.", hi: "मंदिर बाईं ओर है।" }
+        answer: false

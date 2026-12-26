@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-illness"
+name: "पढ़ना: बीमारी"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दवा के पैकेट पर लगा लेबल। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-medicine-label"
+    title: "दवा का लेबल"
+    sentences:
+      - text: "हे औषध सर्दीसाठी आहे."
+        reading: "he auṣadh sardisāṭhi āhe."
+        ipa: "ɦe əuʂəd̪ʱ sərd̪isaʈʰi aɦe"
+      - text: "दिवसातून तीन वेळा घ्या."
+        reading: "divsātun tin veḷā ghyā."
+        ipa: "d̪iʋsat̪un t̪in ʋeɭa ɡʱja"
+      - text: "जेवणानंतर एक गोळी घ्या."
+        reading: "jevṇānantar ek goḷi ghyā."
+        ipa: "dʒeʋɳanənt̪ər ek ɡoɭi ɡʱja"
+      - text: "गोळ्या मुलांपासून दूर ठेवा."
+        reading: "goḷyā mulāmpāsun dur ṭhevā."
+        ipa: "ɡoɭja mulampasun d̪ur ʈʰeʋa"
+      - text: "जास्त गोळ्या घेऊ नका."
+        reading: "jāst goḷyā gheu nakā."
+        ipa: "dzast̪ ɡoɭja ɡʱeu nəka"
+    questions:
+      - id: "mr-7009"
+        prompt: { en: "What is the medicine for?", hi: "यह दवा किसलिए है?" }
+        options:
+          - { en: "A cold", hi: "सर्दी-ज़ुकाम" }
+          - { en: "A headache", hi: "सिरदर्द" }
+          - { en: "A cut", hi: "कटने का घाव" }
+        answer: 1
+      - id: "mr-7010"
+        prompt: { en: "How many times a day should you take it?", hi: "इसे दिन में कितनी बार लेना चाहिए?" }
+        options:
+          - { en: "Once", hi: "एक बार" }
+          - { en: "Three times", hi: "तीन बार" }
+          - { en: "Ten times", hi: "दस बार" }
+        answer: 2
+      - id: "mr-7011"
+        prompt: { en: "What should you do with the tablets?", hi: "गोलियों के साथ क्या करना चाहिए?" }
+        options:
+          - { en: "Keep them away from children", hi: "उन्हें बच्चों से दूर रखें" }
+          - { en: "Give them to children", hi: "उन्हें बच्चों को दें" }
+          - { en: "Put them in water", hi: "उन्हें पानी में डालें" }
+        answer: 1

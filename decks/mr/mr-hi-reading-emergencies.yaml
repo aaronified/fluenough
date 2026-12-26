@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-emergencies"
+name: "पढ़ना: सुरक्षा सूचना"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक इमारत में लगी सुरक्षा सूचना, जिसमें बताया है कि आग लगने पर क्या करें। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-safety-notice"
+    title: "सुरक्षा सूचना"
+    sentences:
+      - text: "सूचना: आपत्कालीन परिस्थितीत शांत राहा."
+        reading: "sucnā: āpatkālin paristhitit śānt rāhā."
+        ipa: "sutsna apət̪kalin pərist̪ʰit̪it̪ ʃant̪ raɦa"
+      - text: "आग लागली तर लिफ्ट वापरू नका."
+        reading: "āg lāgli tar liphṭ vāpru nakā."
+        ipa: "aɡ laɡli t̪ər lipʰʈ ʋapru nəka"
+      - text: "जिना वापरा."
+        reading: "jinā vāprā."
+        ipa: "dʒina ʋapra"
+      - text: "शांतपणे बाहेर पडा."
+        reading: "śāntapṇe bāher paḍā."
+        ipa: "ʃant̪əpɳe baɦer pəɖa"
+      - text: "आपत्कालीन क्रमांक लक्षात ठेवा."
+        reading: "āpatkālin kramāṅk lakṣāt ṭhevā."
+        ipa: "apət̪kalin krəmaŋk ləkʂat̪ ʈʰeʋa"
+    questions:
+      - id: "mr-7127"
+        prompt: { en: "What should you not use if there is a fire?", hi: "आग लगने पर किसका इस्तेमाल नहीं करना चाहिए?" }
+        options:
+          - { en: "The stairs", hi: "सीढ़ियाँ" }
+          - { en: "The lift", hi: "लिफ़्ट" }
+          - { en: "The door", hi: "दरवाज़ा" }
+        answer: 2
+      - id: "mr-7128"
+        prompt: { en: "What should you use instead?", hi: "उसकी जगह क्या इस्तेमाल करना चाहिए?" }
+        options:
+          - { en: "The stairs", hi: "सीढ़ियाँ" }
+          - { en: "The lift", hi: "लिफ़्ट" }
+          - { en: "The window", hi: "खिड़की" }
+        answer: 1
+      - id: "mr-7129"
+        prompt: { en: "The notice says to stay calm in an emergency.", hi: "सूचना में इमरजेंसी के समय शांत रहने को कहा गया है।" }
+        answer: true

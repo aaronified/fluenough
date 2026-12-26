@@ -1,0 +1,80 @@
+schema: 1
+id: "mr-hi-reading-who-is-who"
+name: "पढ़ना: कौन कौन है"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "परिवार और दोस्तों के बारे में दो छोटे पाठ, जिनमें ‘सर्वनाम और लोगों के शब्द’ यूनिट के सर्वनाम आते हैं। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "mr-who-is-who"
+    title: "कौन कौन है"
+    theme: "pronouns"
+    sentences:
+      - text: "हा माझा भाऊ आहे."
+        reading: "hā mājhā bhāu āhe."
+        ipa: "ɦa madzʱa bʱau aɦe"
+      - text: "ही माझी बहीण आहे."
+        reading: "hi mājhi bahiṇ āhe."
+        ipa: "ɦi madʒʱi bəɦiɳ aɦe"
+      - text: "ती माझी मैत्रीण आहे."
+        reading: "ti mājhi maitriṇ āhe."
+        ipa: "t̪i madʒʱi məit̪riɳ aɦe"
+    questions:
+      - id: "mr-0702"
+        prompt: { en: "In the first sentence, who is the speaker talking about?", hi: "पहले वाक्य में बोलने वाला किसकी बात कर रहा है?" }
+        options:
+          - { en: "Their brother", hi: "अपने भाई की" }
+          - { en: "Their sister", hi: "अपनी बहन की" }
+        answer: 1
+      - id: "mr-0703"
+        prompt: { en: "In the second sentence, who is the speaker talking about?", hi: "दूसरे वाक्य में बोलने वाला किसकी बात कर रहा है?" }
+        options:
+          - { en: "Their brother", hi: "अपने भाई की" }
+          - { en: "Their sister", hi: "अपनी बहन की" }
+        answer: 2
+      - id: "mr-0704"
+        prompt: { en: "The speaker's friend is a woman.", hi: "बोलने वाले की दोस्त एक महिला है।" }
+        answer: true
+  - id: "mr-seating-chart"
+    title: "बैठने का इंतज़ाम"
+    theme: "pronouns"
+    sentences:
+      - text: "आजी आणि आजोबा पुढे बसतात."
+        reading: "āji āṇi ājobā puḍhe bastāt."
+        ipa: "adʒi aɳi adzoba puɖʱe bəst̪at̪"
+      - text: "माझे नातेवाईक मागे बसतात."
+        reading: "mājhe nātevāik māge bastāt."
+        ipa: "madʒʱe nat̪eʋaik maɡe bəst̪at̪"
+      - text: "तुम्ही माझ्या शेजारी बसा."
+        reading: "tumhi mājhyā śejāri basā."
+        ipa: "t̪umɦi madʒʱja ʃedzari bəsa"
+    glossary:
+      - word: "पुढे"
+        modern: "पुढे"
+        reading: "puḍhe"
+        ipa: "puɖʱe"
+        meaning: { en: "in front", hi: "आगे" }
+      - word: "मागे"
+        modern: "मागे"
+        reading: "māge"
+        ipa: "maɡe"
+        meaning: { en: "at the back", hi: "पीछे" }
+    questions:
+      - id: "mr-0705"
+        prompt: { en: "Where do the grandparents sit?", hi: "दादा-दादी कहाँ बैठते हैं?" }
+        options:
+          - { en: "At the front", hi: "आगे" }
+          - { en: "At the back", hi: "पीछे" }
+        answer: 1
+      - id: "mr-0706"
+        prompt: { en: "Who sits next to the speaker?", hi: "बोलने वाले के बगल में कौन बैठता है?" }
+        options:
+          - { en: "The listener", hi: "सुनने वाला" }
+          - { en: "A relative", hi: "कोई रिश्तेदार" }
+        answer: 1
+      - id: "mr-0707"
+        prompt: { en: "The speaker's relatives sit at the front.", hi: "बोलने वाले के रिश्तेदार आगे बैठते हैं।" }
+        answer: false

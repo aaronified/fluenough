@@ -1,0 +1,50 @@
+schema: 1
+id: "mr-bn-reading-health"
+name: "পড়া: ক্লিনিক"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ক্লিনিকের নোটিস, তাতে খোলার সময়, লাইন আর সাহায্য কোথায় পাবেন তা লেখা। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-clinic-notice"
+    title: "ক্লিনিকের নোটিস"
+    sentences:
+      - text: "दवाखाना सकाळी नऊ ते दुपारी एक उघडा असतो."
+        reading: "davākhānā sakāḷi nau te dupāri ek ughḍā asto."
+        ipa: "d̪əʋakʰana səkaɭi nəu t̪e d̪upari ek uɡʱɖa əst̪o"
+      - text: "रविवारी दवाखाना बंद असतो."
+        reading: "ravivāri davākhānā band asto."
+        ipa: "rəʋiʋari d̪əʋakʰana bənd̪ əst̪o"
+      - text: "रुग्णांनी रांगेत थांबा."
+        reading: "rugṇānni rāṅget thāmbā."
+        ipa: "ruɡɳanni raŋɡet̪ t̪ʰamba"
+      - text: "डॉक्टर दहा मिनिटांत येतील."
+        reading: "ḍôkṭar dahā miniṭānt yetil."
+        ipa: "ɖɔkʈər d̪əɦa miniʈant̪ jet̪il"
+      - text: "औषध घेण्यासाठी कृपया खिडकीकडे जा."
+        reading: "auṣadh gheṇyāsāṭhi krupyā khiḍkikḍe jā."
+        ipa: "əuʂəd̪ʱ ɡʱeɳjasaʈʰi krupja kʰiɖkikɖe dza"
+      - text: "मदतीसाठी फोन करा."
+        reading: "madtisāṭhi phon karā."
+        ipa: "məd̪t̪isaʈʰi pʰon kəra"
+    questions:
+      - id: "mr-7415"
+        prompt: { en: "When is the clinic open on Sunday?", bn: "রবিবার ক্লিনিক কখন খোলা থাকে?" }
+        options:
+          - { en: "From nine to one", bn: "নটা থেকে একটা" }
+          - { en: "All day", bn: "সারা দিন" }
+          - { en: "It is closed", bn: "সেদিন বন্ধ থাকে" }
+        answer: 3
+      - id: "mr-7416"
+        prompt: { en: "Where should patients wait?", bn: "রোগীদের কোথায় অপেক্ষা করতে হবে?" }
+        options:
+          - { en: "In a line", bn: "লাইনে" }
+          - { en: "In the garden", bn: "বাগানে" }
+          - { en: "In the car", bn: "গাড়িতে" }
+        answer: 1
+      - id: "mr-7417"
+        prompt: { en: "The doctor will come in ten minutes.", bn: "ডাক্তার দশ মিনিটের মধ্যে আসবেন।" }
+        answer: true

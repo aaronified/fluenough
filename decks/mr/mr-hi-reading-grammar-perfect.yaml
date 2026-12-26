@@ -1,0 +1,46 @@
+schema: 1
+id: "mr-hi-reading-grammar-perfect"
+name: "पढ़ना: पूर्ण काल"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "निशान लगी हुई एक चेकलिस्ट: क्या हो चुका है (आहे (āhe) वाले पूर्ण काल में) और क्या अभी नहीं हुआ है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-checklist-done"
+    title: "चेकलिस्ट"
+    sentences:
+      - text: "मी बाजारात गेलो आहे."
+        reading: "mi bājārāt gelo āhe."
+        ipa: "mi badzarat̪ ɡelo aɦe"
+      - text: "आई शाळेत गेली आहे."
+        reading: "āi śāḷet geli āhe."
+        ipa: "ai ʃaɭet̪ ɡeli aɦe"
+      - text: "बाबा अजून आले नाहीत."
+        reading: "bābā ajun āle nāhit."
+        ipa: "baba ədzun ale naɦit̪"
+      - text: "आम्ही घरी आलो आहोत."
+        reading: "āmhi ghari ālo āhot."
+        ipa: "amɦi ɡʱəri alo aɦot̪"
+      - text: "मी अजून जेवलो नाही."
+        reading: "mi ajun jevlo nāhi."
+        ipa: "mi ədzun dʒeʋlo naɦi"
+    questions:
+      - id: "mr-7206"
+        prompt: { en: "Has the father come yet?", hi: "क्या पिताजी आ गए हैं?" }
+        options:
+          - { en: "Yes", hi: "हाँ" }
+          - { en: "No", hi: "नहीं" }
+        answer: 2
+      - id: "mr-7207"
+        prompt: { en: "Where has the mother gone?", hi: "माँ कहाँ गई हैं?" }
+        options:
+          - { en: "To the market", hi: "बाज़ार" }
+          - { en: "To school", hi: "स्कूल" }
+          - { en: "Home", hi: "घर" }
+        answer: 2
+      - id: "mr-7208"
+        prompt: { en: "The speaker has not eaten yet.", hi: "बोलने वाले ने अभी तक खाना नहीं खाया है।" }
+        answer: true

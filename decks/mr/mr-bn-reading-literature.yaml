@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-literature"
+name: "পড়া: বইয়ের পরিচিতি"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ছোট গ্রামের একটা মেয়েকে নিয়ে লেখা উপন্যাসের পিছনের মলাটের পরিচিতি। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-book-blurb"
+    title: "বইয়ের পরিচিতি"
+    sentences:
+      - text: "ही कादंबरी एका मुलीची गोष्ट आहे."
+        reading: "hi kādambari ekā mulici goṣṭ āhe."
+        ipa: "ɦi kad̪əmbəri eka mulitʃi ɡoʂʈ aɦe"
+      - text: "ती एका छोट्या गावात राहते."
+        reading: "ti ekā choṭyā gāvāt rāhte."
+        ipa: "t̪i eka tʃʰoʈja ɡaʋat̪ raɦt̪e"
+      - text: "तिला शाळेत जायचे आहे, पण घरची परिस्थिती चांगली नाही."
+        reading: "tilā śāḷet jāyce āhe, paṇ gharci paristhiti cāṅgali nāhi."
+        ipa: "t̪ila ʃaɭet̪ dzajtʃe aɦe pəɳ ɡʱərtʃi pərist̪ʰit̪i tsaŋɡəli naɦi"
+      - text: "एक दिवस तिला शहरातील एक माणूस भेटतो."
+        reading: "ek divas tilā śahrātil ek māṇus bheṭto."
+        ipa: "ek d̪iʋəs t̪ila ʃəɦrat̪il ek maɳus bʱeʈt̪o"
+      - text: "हे पुस्तक तुम्हाला आवडेल."
+        reading: "he pustak tumhālā āvḍel."
+        ipa: "ɦe pust̪ək t̪umɦala aʋɖel"
+    questions:
+      - id: "mr-7333"
+        prompt: { en: "Who is the story about?", bn: "গল্পটা কাকে নিয়ে?" }
+        options:
+          - { en: "A girl", bn: "একটা মেয়ে" }
+          - { en: "A teacher", bn: "একজন শিক্ষক" }
+          - { en: "A farmer", bn: "একজন চাষি" }
+        answer: 1
+      - id: "mr-7334"
+        prompt: { en: "Where does she live?", bn: "সে কোথায় থাকে?" }
+        options:
+          - { en: "In a small village", bn: "একটা ছোট গ্রামে" }
+          - { en: "In a big city", bn: "একটা বড় শহরে" }
+          - { en: "On a ship", bn: "একটা জাহাজে" }
+        answer: 1
+      - id: "mr-7335"
+        prompt: { en: "What happens one day?", bn: "একদিন কী হয়?" }
+        options:
+          - { en: "A man from the city meets her", bn: "শহরের এক লোকের সঙ্গে তার দেখা হয়" }
+          - { en: "Her school closes", bn: "তার স্কুল বন্ধ হয়ে যায়" }
+          - { en: "She goes to a far country", bn: "সে দূর দেশে চলে যায়" }
+        answer: 1

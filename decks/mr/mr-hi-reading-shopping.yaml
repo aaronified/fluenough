@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-shopping"
+name: "पढ़ना: दाम-सूची और ऑफ़र"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक दुकान की दाम-सूची और उसके ऑफ़र। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-price-list"
+    title: "दाम-सूची और ऑफ़र"
+    sentences:
+      - text: "दूध पन्नास रुपये लिटर आहे."
+        reading: "dudh pannās rupye liṭar āhe."
+        ipa: "d̪ud̪ʱ pənnas rupje liʈər aɦe"
+      - text: "अंडी बारा रुपयांना आहेत."
+        reading: "aṇḍi bārā rupyānnā āhet."
+        ipa: "əɳɖi bara rupjanna aɦet̪"
+      - text: "पाव दहा रुपयांना आहे."
+        reading: "pāv dahā rupyānnā āhe."
+        ipa: "paʋ d̪əɦa rupjanna aɦe"
+      - text: "आज पंधरा टक्के सवलत आहे."
+        reading: "āj pandharā ṭakke savlat āhe."
+        ipa: "adz pənd̪ʱəra ʈəkke səʋlət̪ aɦe"
+      - text: "ही सवलत संध्याकाळपर्यंत आहे."
+        reading: "hi savlat sandhyākāḷparyant āhe."
+        ipa: "ɦi səʋlət̪ sənd̪ʱjakaɭpərjənt̪ aɦe"
+    questions:
+      - id: "mr-7506"
+        prompt: { en: "How much is milk per litre?", hi: "दूध का एक लीटर कितने का है?" }
+        options:
+          - { en: "Fifty rupees", hi: "पचास रुपये" }
+          - { en: "Twelve rupees", hi: "बारह रुपये" }
+          - { en: "Ten rupees", hi: "दस रुपये" }
+        answer: 1
+      - id: "mr-7507"
+        prompt: { en: "What is the discount today?", hi: "आज कितनी छूट है?" }
+        options:
+          - { en: "Ten per cent", hi: "दस प्रतिशत" }
+          - { en: "Fifteen per cent", hi: "पंद्रह प्रतिशत" }
+          - { en: "Fifty per cent", hi: "पचास प्रतिशत" }
+        answer: 2
+      - id: "mr-7508"
+        prompt: { en: "Until when is the discount valid?", hi: "छूट कब तक मिलेगी?" }
+        options:
+          - { en: "Until the evening", hi: "शाम तक" }
+          - { en: "Until the morning", hi: "सुबह तक" }
+          - { en: "Until tomorrow", hi: "कल तक" }
+        answer: 1

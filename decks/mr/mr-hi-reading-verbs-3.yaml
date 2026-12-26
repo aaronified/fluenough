@@ -1,0 +1,46 @@
+schema: 1
+id: "mr-hi-reading-verbs-3"
+name: "पढ़ना: और क्रियाएँ 3"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक दिन के बारे में डायरी का छोटा पन्ना, भूतकाल और भविष्यकाल में। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-diary-entry"
+    title: "डायरी का पन्ना"
+    sentences:
+      - text: "आज सकाळी मी लवकर उठलो."
+        reading: "āj sakāḷi mi lavkar uṭhlo."
+        ipa: "adz səkaɭi mi ləʋkər uʈʰlo"
+      - text: "मी चहा प्यालो आणि पेपर वाचला."
+        reading: "mi cahā pyālo āṇi pepar vāclā."
+        ipa: "mi tsəɦa pjalo aɳi pepər ʋatsla"
+      - text: "दुपारी मी ऑफिसला गेलो."
+        reading: "dupāri mi ôphislā gelo."
+        ipa: "d̪upari mi ɔpʰisla ɡelo"
+      - text: "संध्याकाळी मी मित्राला फोन केला."
+        reading: "sandhyākāḷi mi mitrālā phon kelā."
+        ipa: "sənd̪ʱjakaɭi mi mit̪rala pʰon kela"
+      - text: "उद्या मी घरी राहीन."
+        reading: "udyā mi ghari rāhin."
+        ipa: "ud̪ja mi ɡʱəri raɦin"
+    questions:
+      - id: "mr-7212"
+        prompt: { en: "When did the writer get up?", hi: "लेखक कब उठे?" }
+        options:
+          - { en: "Early", hi: "जल्दी" }
+          - { en: "Late", hi: "देर से" }
+        answer: 1
+      - id: "mr-7213"
+        prompt: { en: "Who did the writer phone?", hi: "लेखक ने किसे फ़ोन किया?" }
+        options:
+          - { en: "Mother", hi: "माँ को" }
+          - { en: "A friend", hi: "एक दोस्त को" }
+          - { en: "The boss", hi: "बॉस को" }
+        answer: 2
+      - id: "mr-7214"
+        prompt: { en: "The writer will stay at home tomorrow.", hi: "लेखक कल घर पर रहेंगे।" }
+        answer: true

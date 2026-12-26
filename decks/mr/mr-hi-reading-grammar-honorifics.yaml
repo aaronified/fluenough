@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-grammar-honorifics"
+name: "पढ़ना: औपचारिक पत्र"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक औपचारिक पत्र और उसका समापन। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-formal-letter"
+    title: "औपचारिक पत्र"
+    sentences:
+      - text: "आदरणीय सर,"
+        reading: "ādrṇiy sar,"
+        ipa: "ad̪rɳij sər"
+      - text: "मी आपल्याला एक विनंती करू इच्छितो."
+        reading: "mi āpalyālā ek vinanti karu icchito."
+        ipa: "mi apəljala ek ʋinənt̪i kəru itstʃʰit̪o"
+      - text: "मला तीन दिवसांची रजा हवी आहे."
+        reading: "malā tin divsāñci rajā havi āhe."
+        ipa: "məla t̪in d̪iʋsaɲtʃi rədza ɦəʋi aɦe"
+      - text: "कृपया माझी रजा मंजूर करावी."
+        reading: "krupyā mājhi rajā mañjur karāvi."
+        ipa: "krupja madʒʱi rədza məɲdzur kəraʋi"
+      - text: "आपला विश्वासू,"
+        reading: "āplā viśvāsu,"
+        ipa: "apla ʋiʃʋasu"
+    questions:
+      - id: "mr-7533"
+        prompt: { en: "How long is the leave requested?", hi: "कितने समय की छुट्टी माँगी गई है?" }
+        options:
+          - { en: "Three days", hi: "तीन दिन" }
+          - { en: "Three weeks", hi: "तीन हफ़्ते" }
+          - { en: "One day", hi: "एक दिन" }
+        answer: 1
+      - id: "mr-7534"
+        prompt: { en: "What does the writer ask the reader to do?", hi: "लेखक पढ़ने वाले से क्या करने को कहते हैं?" }
+        options:
+          - { en: "Pay a fee", hi: "फ़ीस भरने को" }
+          - { en: "Approve the leave", hi: "छुट्टी मंज़ूर करने को" }
+          - { en: "Come to the office", hi: "दफ़्तर आने को" }
+        answer: 2
+      - id: "mr-7535"
+        prompt: { en: "How does the letter end?", hi: "पत्र किस तरह ख़त्म होता है?" }
+        options:
+          - { en: "Good night", hi: "शुभ रात्रि" }
+          - { en: "Yours faithfully", hi: "आपका विश्वासी" }
+          - { en: "See you soon", hi: "जल्दी मिलेंगे" }
+        answer: 2

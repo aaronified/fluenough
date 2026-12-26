@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-food"
+name: "पढ़ना: खाना"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "रेस्तराँ का मेन्यू कार्ड, जिसमें खाने की चीज़ें और उनके दाम हैं। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-menu-card"
+    title: "मेन्यू कार्ड"
+    sentences:
+      - text: "या हॉटेलमध्ये शाकाहारी जेवण आहे."
+        reading: "yā hôṭelmadhye śākāhāri jevaṇ āhe."
+        ipa: "ja ɦɔʈelməd̪ʱje ʃakaɦari dʒeʋəɳ aɦe"
+      - text: "डोसा चाळीस रुपये आहे."
+        reading: "ḍosā cāḷis rupye āhe."
+        ipa: "ɖosa tsaɭis rupje aɦe"
+      - text: "इडली तीस रुपये आहे."
+        reading: "iḍli tis rupye āhe."
+        ipa: "iɖli t̪is rupje aɦe"
+      - text: "समोसा वीस रुपये आहे."
+        reading: "samosā vis rupye āhe."
+        ipa: "səmosa ʋis rupje aɦe"
+      - text: "चहा दहा रुपये आहे."
+        reading: "cahā dahā rupye āhe."
+        ipa: "tsəɦa d̪əɦa rupje aɦe"
+    questions:
+      - id: "mr-7003"
+        prompt: { en: "How much is the dosa?", hi: "डोसा कितने का है?" }
+        options:
+          - { en: "Twenty rupees", hi: "बीस रुपये" }
+          - { en: "Thirty rupees", hi: "तीस रुपये" }
+          - { en: "Forty rupees", hi: "चालीस रुपये" }
+        answer: 3
+      - id: "mr-7004"
+        prompt: { en: "Which dish costs twenty rupees?", hi: "बीस रुपये में क्या मिलता है?" }
+        options:
+          - { en: "Idli", hi: "इडली" }
+          - { en: "Samosa", hi: "समोसा" }
+          - { en: "Tea", hi: "चाय" }
+        answer: 2
+      - id: "mr-7005"
+        prompt: { en: "What kind of food does the hotel have?", hi: "होटल में किस तरह का खाना मिलता है?" }
+        options:
+          - { en: "Vegetarian food", hi: "शाकाहारी खाना" }
+          - { en: "Only meat", hi: "सिर्फ़ मांस" }
+          - { en: "Only sweets", hi: "सिर्फ़ मिठाइयाँ" }
+        answer: 1

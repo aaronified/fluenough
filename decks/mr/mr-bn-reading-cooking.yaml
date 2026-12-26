@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-cooking"
+name: "পড়া: রান্নার রেসিপি"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সাদামাটা রুটি বানানোর রেসিপি কার্ড, ধাপে ধাপে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-recipe-card"
+    title: "রেসিপি কার্ড"
+    sentences:
+      - text: "पहिली पायरी: कणिक मळून ठेवा."
+        reading: "pahili pāyri: kaṇik maḷun ṭhevā."
+        ipa: "pəɦili pajri kəɳik məɭun ʈʰeʋa"
+      - text: "दुसरी पायरी: तवा गरम करा."
+        reading: "dusri pāyri: tavā garam karā."
+        ipa: "d̪usri pajri t̪əʋa ɡərəm kəra"
+      - text: "तिसरी पायरी: पोळी भाजा."
+        reading: "tisri pāyri: poḷi bhājā."
+        ipa: "t̪isri pajri poɭi bʱadza"
+      - text: "शेवटी पोळीवर तूप लावा."
+        reading: "śevṭi poḷivar tup lāvā."
+        ipa: "ʃeʋʈi poɭiʋər t̪up laʋa"
+      - text: "ही पोळी मऊ आणि चविष्ट आहे."
+        reading: "hi poḷi mau āṇi caviṣṭ āhe."
+        ipa: "ɦi poɭi məu aɳi tsəʋiʂʈ aɦe"
+    questions:
+      - id: "mr-7106"
+        prompt: { en: "What is the first step?", bn: "প্রথম ধাপ কী?" }
+        options:
+          - { en: "Knead the dough", bn: "আটা মাখা" }
+          - { en: "Heat the pan", bn: "তাওয়া গরম করা" }
+          - { en: "Put on ghee", bn: "ঘি লাগানো" }
+        answer: 1
+      - id: "mr-7107"
+        prompt: { en: "What is put on the bread at the end?", bn: "শেষে রুটিতে কী লাগানো হয়?" }
+        options:
+          - { en: "Salt", bn: "নুন" }
+          - { en: "Ghee", bn: "ঘি" }
+          - { en: "Sugar", bn: "চিনি" }
+        answer: 2
+      - id: "mr-7108"
+        prompt: { en: "The bread is soft and tasty.", bn: "রুটিটা নরম আর খেতে ভালো।" }
+        answer: true

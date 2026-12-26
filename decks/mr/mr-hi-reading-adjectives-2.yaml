@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-adjectives-2"
+name: "पढ़ना: किराए पर कमरा"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "किराए पर कमरे का विज्ञापन, जिसमें कमरे का आकार, किराया और संपर्क दिया है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-room-to-let"
+    title: "किराए पर कमरा"
+    sentences:
+      - text: "खोली भाड्याने देणे आहे."
+        reading: "kholi bhāḍyāne deṇe āhe."
+        ipa: "kʰoli bʱaɖjane d̪eɳe aɦe"
+      - text: "खोली मोठी आहे आणि शांत आहे."
+        reading: "kholi moṭhi āhe āṇi śānt āhe."
+        ipa: "kʰoli moʈʰi aɦe aɳi ʃant̪ aɦe"
+      - text: "खोलीत पाण्याची सोय आहे."
+        reading: "kholit pāṇyāci soy āhe."
+        ipa: "kʰolit̪ paɳjatʃi soj aɦe"
+      - text: "भाडे दरमहा पाच हजार रुपये आहे."
+        reading: "bhāḍe darmhā pāc hajār rupye āhe."
+        ipa: "bʱaɖe d̪ərmɦa pats ɦədzar rupje aɦe"
+      - text: "संपर्कासाठी फोन करा."
+        reading: "samparkāsāṭhi phon karā."
+        ipa: "səmpərkasaʈʰi pʰon kəra"
+    questions:
+      - id: "mr-7112"
+        prompt: { en: "How big is the room?", hi: "कमरा कितना बड़ा है?" }
+        options:
+          - { en: "Big", hi: "बड़ा" }
+          - { en: "Small", hi: "छोटा" }
+          - { en: "Dark", hi: "अँधेरा" }
+        answer: 1
+      - id: "mr-7113"
+        prompt: { en: "What is the rent per month?", hi: "हर महीने का किराया कितना है?" }
+        options:
+          - { en: "5,000 rupees", hi: "5,000 रुपये" }
+          - { en: "500 rupees", hi: "500 रुपये" }
+          - { en: "50 rupees", hi: "50 रुपये" }
+        answer: 1
+      - id: "mr-7114"
+        prompt: { en: "The room is noisy.", hi: "कमरे में शोर रहता है।" }
+        answer: false

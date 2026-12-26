@@ -1,0 +1,44 @@
+schema: 1
+id: "mr-hi-reading-grammar-ergative-past"
+name: "पढ़ना: किसने क्या ख़रीदा"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दुकान की दो रसीदें, जिनमें ने वाले भूतकाल में लिखा है कि किसने क्या ख़रीदा। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-shop-receipts"
+    title: "दुकान की दो रसीदें"
+    sentences:
+      - text: "पहिल्या पावतीत: त्याने पेन घेतला आणि वही घेतली."
+        reading: "pahilyā pāvtit: tyāne pen ghetlā āṇi vahi ghetli."
+        ipa: "pəɦilja paʋt̪it̪ t̪jane pen ɡʱet̪la aɳi ʋəɦi ɡʱet̪li"
+      - text: "दुसऱ्या पावतीत: तिने साडी घेतली आणि दूध घेतलं."
+        reading: "dusaryā pāvtit: tine sāḍi ghetli āṇi dudh ghetlam̐."
+        ipa: "d̪usərja paʋt̪it̪ t̪ine saɖi ɡʱet̪li aɳi d̪ud̪ʱ ɡʱet̪lə̃"
+      - text: "दोन्ही पावत्या माझ्याकडे आहेत."
+        reading: "donhi pāvatyā mājhyākḍe āhet."
+        ipa: "d̪onɦi paʋət̪ja madʒʱjakɖe aɦet̪"
+      - text: "मी त्या दोन्ही पावत्या वाचल्या."
+        reading: "mi tyā donhi pāvatyā vācalyā."
+        ipa: "mi t̪ja d̪onɦi paʋət̪ja ʋatsəlja"
+    questions:
+      - id: "mr-7133"
+        prompt: { en: "What did he buy in the first receipt?", hi: "पहली रसीद के हिसाब से उस आदमी ने क्या ख़रीदा?" }
+        options:
+          - { en: "A pen and a notebook", hi: "एक पेन और एक कॉपी" }
+          - { en: "A saree and milk", hi: "एक साड़ी और दूध" }
+          - { en: "A book", hi: "एक किताब" }
+        answer: 1
+      - id: "mr-7134"
+        prompt: { en: "What did she buy in the second receipt?", hi: "दूसरी रसीद के हिसाब से उस औरत ने क्या ख़रीदा?" }
+        options:
+          - { en: "A pen and a notebook", hi: "एक पेन और एक कॉपी" }
+          - { en: "A saree and milk", hi: "एक साड़ी और दूध" }
+          - { en: "A book", hi: "एक किताब" }
+        answer: 2
+      - id: "mr-7135"
+        prompt: { en: "The first receipt is for a book.", hi: "पहली रसीद एक किताब की है।" }
+        answer: false

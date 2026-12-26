@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-bn-reading-government"
+name: "পড়া: ফর্ম ভরা"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "আবেদনের ফর্ম কীভাবে ভরে জমা দিতে হবে, তার নির্দেশ। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-form-instructions"
+    title: "ফর্ম ভরার নিয়ম"
+    sentences:
+      - text: "अर्ज भरताना नाव स्पष्ट लिहा."
+        reading: "arj bhartānā nāv spaṣṭ lihā."
+        ipa: "ərdz bʱərt̪ana naʋ spəʂʈ liɦa"
+      - text: "पत्ता पूर्ण लिहा."
+        reading: "pattā purṇa lihā."
+        ipa: "pət̪t̪a purɳə liɦa"
+      - text: "फोटो अर्जाला जोडा."
+        reading: "phoṭo arjālā joḍā."
+        ipa: "pʰoʈo ərdzala dzoɖa"
+      - text: "भरलेला अर्ज सरकारी कार्यालयात द्या."
+        reading: "bharlelā arj sarkāri kāryālyāt dyā."
+        ipa: "bʱərlela ərdz sərkari karjaljat̪ d̪ja"
+    questions:
+      - id: "mr-7118"
+        prompt: { en: "What must be written clearly?", bn: "কী স্পষ্ট করে লিখতে হবে?" }
+        options:
+          - { en: "Name", bn: "নাম" }
+          - { en: "Photo", bn: "ফটো" }
+          - { en: "Signature", bn: "সই" }
+        answer: 1
+      - id: "mr-7119"
+        prompt: { en: "What should be attached to the form?", bn: "ফর্মের সঙ্গে কী লাগাতে হবে?" }
+        options:
+          - { en: "A photo", bn: "ফটো" }
+          - { en: "Money", bn: "টাকা" }
+          - { en: "A letter", bn: "চিঠি" }
+        answer: 1
+      - id: "mr-7120"
+        prompt: { en: "Where should the form be given?", bn: "ফর্মটা কোথায় জমা দিতে হবে?" }
+        options:
+          - { en: "At a shop", bn: "দোকানে" }
+          - { en: "At a government office", bn: "সরকারি অফিসে" }
+          - { en: "At a station", bn: "স্টেশনে" }
+        answer: 2

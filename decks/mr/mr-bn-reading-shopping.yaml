@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-shopping"
+name: "পড়া: দামের তালিকা আর অফার"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা দোকানের দামের তালিকা আর অফার। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-price-list"
+    title: "দামের তালিকা আর অফার"
+    sentences:
+      - text: "दूध पन्नास रुपये लिटर आहे."
+        reading: "dudh pannās rupye liṭar āhe."
+        ipa: "d̪ud̪ʱ pənnas rupje liʈər aɦe"
+      - text: "अंडी बारा रुपयांना आहेत."
+        reading: "aṇḍi bārā rupyānnā āhet."
+        ipa: "əɳɖi bara rupjanna aɦet̪"
+      - text: "पाव दहा रुपयांना आहे."
+        reading: "pāv dahā rupyānnā āhe."
+        ipa: "paʋ d̪əɦa rupjanna aɦe"
+      - text: "आज पंधरा टक्के सवलत आहे."
+        reading: "āj pandharā ṭakke savlat āhe."
+        ipa: "adz pənd̪ʱəra ʈəkke səʋlət̪ aɦe"
+      - text: "ही सवलत संध्याकाळपर्यंत आहे."
+        reading: "hi savlat sandhyākāḷparyant āhe."
+        ipa: "ɦi səʋlət̪ sənd̪ʱjakaɭpərjənt̪ aɦe"
+    questions:
+      - id: "mr-7506"
+        prompt: { en: "How much is milk per litre?", bn: "এক লিটার দুধের দাম কত?" }
+        options:
+          - { en: "Fifty rupees", bn: "পঞ্চাশ টাকা" }
+          - { en: "Twelve rupees", bn: "বারো টাকা" }
+          - { en: "Ten rupees", bn: "দশ টাকা" }
+        answer: 1
+      - id: "mr-7507"
+        prompt: { en: "What is the discount today?", bn: "আজ কত ছাড়?" }
+        options:
+          - { en: "Ten per cent", bn: "দশ শতাংশ" }
+          - { en: "Fifteen per cent", bn: "পনেরো শতাংশ" }
+          - { en: "Fifty per cent", bn: "পঞ্চাশ শতাংশ" }
+        answer: 2
+      - id: "mr-7508"
+        prompt: { en: "Until when is the discount valid?", bn: "ছাড় কতক্ষণ চলবে?" }
+        options:
+          - { en: "Until the evening", bn: "সন্ধে পর্যন্ত" }
+          - { en: "Until the morning", bn: "সকাল পর্যন্ত" }
+          - { en: "Until tomorrow", bn: "কাল পর্যন্ত" }
+        answer: 1

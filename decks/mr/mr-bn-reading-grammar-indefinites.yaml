@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-bn-reading-grammar-indefinites"
+name: "পড়া: হারানো জিনিস"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "কারও হারিয়ে যাওয়া জিনিস নিয়ে একটা নোটিস। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-lost-property-notice"
+    title: "হারানো জিনিস"
+    sentences:
+      - text: "काल कोणाची तरी पिशवी हरवली."
+        reading: "kāl koṇāci tari piśvi harvli."
+        ipa: "kal koɳatʃi t̪əri piʃʋi ɦərʋli"
+      - text: "त्यात काहीतरी महत्त्वाचं होतं."
+        reading: "tyāt kāhitri mahattvācam̐ hotam̐."
+        ipa: "t̪jat̪ kaɦit̪ri məɦət̪t̪ʋatsə̃ ɦot̪ə̃"
+      - text: "ती कदाचित बसमध्ये राहिली असेल."
+        reading: "ti kadācit basmadhye rāhili asel."
+        ipa: "t̪i kəd̪atʃit̪ bəsməd̪ʱje raɦili əsel"
+      - text: "जर तुम्हाला काही दिसलं, तर इथे कळवा."
+        reading: "jar tumhālā kāhi dislam̐, tar ithe kaḷvā."
+        ipa: "dzər t̪umɦala kaɦi d̪islə̃ t̪ər it̪ʰe kəɭʋa"
+    questions:
+      - id: "mr-7527"
+        prompt: { en: "What was lost?", bn: "কী হারিয়েছিল?" }
+        options:
+          - { en: "A bag", bn: "একটা ব্যাগ" }
+          - { en: "A phone", bn: "একটা ফোন" }
+          - { en: "A book", bn: "একটা বই" }
+        answer: 1
+      - id: "mr-7528"
+        prompt: { en: "Where might the bag be?", bn: "ব্যাগটা কোথায় থাকতে পারে?" }
+        options:
+          - { en: "In a shop", bn: "দোকানে" }
+          - { en: "On a bus", bn: "বাসে" }
+          - { en: "At school", bn: "স্কুলে" }
+        answer: 2
+      - id: "mr-7529"
+        prompt: { en: "What should a finder do?", bn: "কেউ খুঁজে পেলে কী করবেন?" }
+        options:
+          - { en: "Keep it", bn: "নিজের কাছে রাখবেন" }
+          - { en: "Tell them here", bn: "এখানে জানাবেন" }
+          - { en: "Throw it away", bn: "ফেলে দেবেন" }
+        answer: 2

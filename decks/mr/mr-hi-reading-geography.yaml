@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-geography"
+name: "पढ़ना: महाराष्ट्र और उसके पड़ोसी"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "महाराष्ट्र और उसके आस-पास के राज्यों के नक्शे का कैप्शन, दिशाओं के साथ। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-maharashtra-and-neighbours"
+    title: "महाराष्ट्र और उसके पड़ोसी"
+    sentences:
+      - text: "महाराष्ट्र भारताच्या पश्चिम भागात आहे."
+        reading: "mahārāṣṭra bhārtācyā paścim bhāgāt āhe."
+        ipa: "məɦaraʂʈrə bʱart̪atʃja pəʃtʃim bʱaɡat̪ aɦe"
+      - text: "उत्तरेला मध्य प्रदेश आणि गुजरात आहेत."
+        reading: "uttarelā madhya pradeś āṇi gujrāt āhet."
+        ipa: "ut̪t̪ərela məd̪ʱjə prəd̪eʃ aɳi ɡudzrat̪ aɦet̪"
+      - text: "पूर्वेला छत्तीसगड आहे."
+        reading: "purvelā chattisgaḍ āhe."
+        ipa: "purʋela tʃʰət̪t̪isɡəɖ aɦe"
+      - text: "दक्षिणेला कर्नाटक आणि गोवा आहेत."
+        reading: "dakṣiṇelā karnāṭak āṇi govā āhet."
+        ipa: "d̪əkʂiɳela kərnaʈək aɳi ɡoʋa aɦet̪"
+      - text: "महाराष्ट्राची राजधानी मुंबई आहे."
+        reading: "mahārāṣṭrāci rājdhāni mumbai āhe."
+        ipa: "məɦaraʂʈratʃi radzd̪ʱani mumbəi aɦe"
+    questions:
+      - id: "mr-7315"
+        prompt: { en: "Which state is to the east?", hi: "पूर्व में कौन-सा राज्य है?" }
+        options:
+          - { en: "Chhattisgarh", hi: "छत्तीसगढ़" }
+          - { en: "Karnataka", hi: "कर्नाटक" }
+          - { en: "Gujarat", hi: "गुजरात" }
+        answer: 1
+      - id: "mr-7316"
+        prompt: { en: "What is the capital of Maharashtra?", hi: "महाराष्ट्र की राजधानी क्या है?" }
+        options:
+          - { en: "Mumbai", hi: "मुंबई" }
+          - { en: "Pune", hi: "पुणे" }
+          - { en: "Nagpur", hi: "नागपुर" }
+        answer: 1
+      - id: "mr-7317"
+        prompt: { en: "Which two states are to the south?", hi: "दक्षिण में कौन-से दो राज्य हैं?" }
+        options:
+          - { en: "Karnataka and Goa", hi: "कर्नाटक और गोवा" }
+          - { en: "Madhya Pradesh and Gujarat", hi: "मध्य प्रदेश और गुजरात" }
+          - { en: "Chhattisgarh and Telangana", hi: "छत्तीसगढ़ और तेलंगाना" }
+        answer: 1

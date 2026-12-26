@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-abstract-words"
+name: "পড়া: ভাবনার শব্দ"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "নিজের মতামত জানিয়ে লেখা একটা ছোট কলাম। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-opinion-column"
+    title: "মতামতের কলাম"
+    sentences:
+      - text: "माझ्या मते, सत्य सांगणं महत्त्वाचं आहे."
+        reading: "mājhyā mate, satya sāṅgaṇam̐ mahattvācam̐ āhe."
+        ipa: "madʒʱja mət̪e sət̪jə saŋɡəɳə̃ məɦət̪t̪ʋatsə̃ aɦe"
+      - text: "असत्य बोलणं सोपं वाटतं, पण त्याने विश्वास तुटतो."
+        reading: "asatya bolṇam̐ sopam̐ vāṭtam̐, paṇ tyāne viśvās tuṭto."
+        ipa: "əsət̪jə bolɳə̃ sopə̃ ʋaʈt̪ə̃ pəɳ t̪jane ʋiʃʋas t̪uʈt̪o"
+      - text: "दया आणि करुणा या दोन्ही चांगल्या गोष्टी आहेत."
+        reading: "dayā āṇi karuṇā yā donhi cāṅgalyā goṣṭi āhet."
+        ipa: "d̪əja aɳi kəruɳa ja d̪onɦi tsaŋɡəlja ɡoʂʈi aɦet̪"
+      - text: "संयम ठेवा, कारण रागाने काही चांगलं होत नाही."
+        reading: "saṁyam ṭhevā, kāraṇ rāgāne kāhi cāṅgalam̐ hot nāhi."
+        ipa: "sə̃jəm ʈʰeʋa karəɳ raɡane kaɦi tsaŋɡələ̃ ɦot̪ naɦi"
+      - text: "नम्रता ठेवणं चांगलं आहे."
+        reading: "namratā ṭhevṇam̐ cāṅgalam̐ āhe."
+        ipa: "nəmrət̪a ʈʰeʋɳə̃ tsaŋɡələ̃ aɦe"
+    questions:
+      - id: "mr-7033"
+        prompt: { en: "What does the writer say is important?", bn: "লেখকের মতে কোনটা জরুরি?" }
+        options:
+          - { en: "Telling the truth", bn: "সত্যি কথা বলা" }
+          - { en: "Winning games", bn: "খেলায় জেতা" }
+          - { en: "Owning a car", bn: "গাড়ি থাকা" }
+        answer: 1
+      - id: "mr-7034"
+        prompt: { en: "What does the writer say about anger?", bn: "রাগ নিয়ে লেখক কী বলেছেন?" }
+        options:
+          - { en: "Nothing good comes from it", bn: "রাগ থেকে ভালো কিছু হয় না" }
+          - { en: "It is always useful", bn: "রাগ সব সময় কাজে আসে" }
+          - { en: "It makes people happy", bn: "রাগ মানুষকে খুশি করে" }
+        answer: 1
+      - id: "mr-7035"
+        prompt: { en: "How does the writer describe kindness and compassion?", bn: "দয়া আর করুণা সম্পর্কে লেখক কী বলেছেন?" }
+        options:
+          - { en: "As good things", bn: "এগুলো ভালো জিনিস" }
+          - { en: "As bad things", bn: "এগুলো খারাপ জিনিস" }
+          - { en: "As things nobody needs", bn: "এগুলো কারও দরকার নেই" }
+        answer: 1

@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-geography"
+name: "পড়া: মহারাষ্ট্র আর তার পড়শি রাজ্য"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "মহারাষ্ট্র আর তার চারপাশের রাজ্যগুলোর মানচিত্রের ক্যাপশন, দিক সমেত। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-maharashtra-and-neighbours"
+    title: "মহারাষ্ট্র আর তার পড়শি রাজ্য"
+    sentences:
+      - text: "महाराष्ट्र भारताच्या पश्चिम भागात आहे."
+        reading: "mahārāṣṭra bhārtācyā paścim bhāgāt āhe."
+        ipa: "məɦaraʂʈrə bʱart̪atʃja pəʃtʃim bʱaɡat̪ aɦe"
+      - text: "उत्तरेला मध्य प्रदेश आणि गुजरात आहेत."
+        reading: "uttarelā madhya pradeś āṇi gujrāt āhet."
+        ipa: "ut̪t̪ərela məd̪ʱjə prəd̪eʃ aɳi ɡudzrat̪ aɦet̪"
+      - text: "पूर्वेला छत्तीसगड आहे."
+        reading: "purvelā chattisgaḍ āhe."
+        ipa: "purʋela tʃʰət̪t̪isɡəɖ aɦe"
+      - text: "दक्षिणेला कर्नाटक आणि गोवा आहेत."
+        reading: "dakṣiṇelā karnāṭak āṇi govā āhet."
+        ipa: "d̪əkʂiɳela kərnaʈək aɳi ɡoʋa aɦet̪"
+      - text: "महाराष्ट्राची राजधानी मुंबई आहे."
+        reading: "mahārāṣṭrāci rājdhāni mumbai āhe."
+        ipa: "məɦaraʂʈratʃi radzd̪ʱani mumbəi aɦe"
+    questions:
+      - id: "mr-7315"
+        prompt: { en: "Which state is to the east?", bn: "পূর্ব দিকে কোন রাজ্য?" }
+        options:
+          - { en: "Chhattisgarh", bn: "ছত্তিশগড়" }
+          - { en: "Karnataka", bn: "কর্ণাটক" }
+          - { en: "Gujarat", bn: "গুজরাট" }
+        answer: 1
+      - id: "mr-7316"
+        prompt: { en: "What is the capital of Maharashtra?", bn: "মহারাষ্ট্রের রাজধানী কী?" }
+        options:
+          - { en: "Mumbai", bn: "মুম্বই" }
+          - { en: "Pune", bn: "পুনে" }
+          - { en: "Nagpur", bn: "নাগপুর" }
+        answer: 1
+      - id: "mr-7317"
+        prompt: { en: "Which two states are to the south?", bn: "দক্ষিণ দিকে কোন দুটো রাজ্য?" }
+        options:
+          - { en: "Karnataka and Goa", bn: "কর্ণাটক আর গোয়া" }
+          - { en: "Madhya Pradesh and Gujarat", bn: "মধ্যপ্রদেশ আর গুজরাট" }
+          - { en: "Chhattisgarh and Telangana", bn: "ছত্তিশগড় আর তেলেঙ্গানা" }
+        answer: 1

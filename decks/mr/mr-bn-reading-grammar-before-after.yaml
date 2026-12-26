@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-grammar-before-after"
+name: "পড়া: অনুষ্ঠানের দিন"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা অনুষ্ঠানের দিনের সময়সূচি। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-event-schedule"
+    title: "অনুষ্ঠানের দিন"
+    sentences:
+      - text: "सकाळी आठ वाजता नोंदणी सुरू होईल."
+        reading: "sakāḷi āṭh vājtā nondaṇi suru hoil."
+        ipa: "səkaɭi aʈʰ ʋadzt̪a nond̪əɳi suru ɦoil"
+      - text: "नऊ वाजता उद्घाटन होईल."
+        reading: "nau vājtā udghāṭan hoil."
+        ipa: "nəu ʋadzt̪a ud̪ɡʱaʈən ɦoil"
+      - text: "उद्घाटनानंतर चहा मिळेल."
+        reading: "udghāṭnānantar cahā miḷel."
+        ipa: "ud̪ɡʱaʈnanənt̪ər tsəɦa miɭel"
+      - text: "दुपारी दोन वाजता कार्यक्रम होईल."
+        reading: "dupāri don vājtā kāryakram hoil."
+        ipa: "d̪upari d̪on ʋadzt̪a karjəkrəm ɦoil"
+      - text: "कार्यक्रमाच्या आधी जेवण असेल."
+        reading: "kāryakramācyā ādhi jevaṇ asel."
+        ipa: "karjəkrəmatʃja ad̪ʱi dʒeʋəɳ əsel"
+    questions:
+      - id: "mr-7521"
+        prompt: { en: "When does registration start?", bn: "নাম লেখানো কখন শুরু হবে?" }
+        options:
+          - { en: "8 am", bn: "সকাল 8টায়" }
+          - { en: "9 am", bn: "সকাল 9টায়" }
+          - { en: "2 pm", bn: "দুপুর 2টোয়" }
+        answer: 1
+      - id: "mr-7522"
+        prompt: { en: "What is served after the opening?", bn: "উদ্বোধনের পরে কী দেওয়া হবে?" }
+        options:
+          - { en: "Lunch", bn: "দুপুরের খাবার" }
+          - { en: "Tea", bn: "চা" }
+          - { en: "Dinner", bn: "রাতের খাবার" }
+        answer: 2
+      - id: "mr-7523"
+        prompt: { en: "What is before the programme?", bn: "মূল অনুষ্ঠানের আগে কী আছে?" }
+        options:
+          - { en: "Lunch", bn: "দুপুরের খাবার" }
+          - { en: "Tea", bn: "চা" }
+          - { en: "The closing", bn: "সমাপ্তি অনুষ্ঠান" }
+        answer: 1

@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-bn-reading-places"
+name: "পড়া: নানা জায়গা"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "রাস্তার ধারের সাইনবোর্ড: ওষুধের দোকান, স্কুল, ব্যাংক আর মন্দির, আর কোনটা কোথায়। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-street-signs"
+    title: "রাস্তার সাইনবোর্ড"
+    sentences:
+      - text: "इथे मेडिकल आहे."
+        reading: "ithe meḍikal āhe."
+        ipa: "it̪ʰe meɖikəl aɦe"
+      - text: "पुढे शाळा आहे."
+        reading: "puḍhe śāḷā āhe."
+        ipa: "puɖʱe ʃaɭa aɦe"
+      - text: "डावीकडे बँक आहे."
+        reading: "ḍāvikḍe bam̐k āhe."
+        ipa: "ɖaʋikɖe bə̃k aɦe"
+      - text: "उजवीकडे मंदिर आहे."
+        reading: "ujvikḍe mandir āhe."
+        ipa: "udzʋikɖe mənd̪ir aɦe"
+      - text: "शाळा मेडिकलच्या जवळ आहे."
+        reading: "śāḷā meḍiklacyā javaḷ āhe."
+        ipa: "ʃaɭa meɖiklətʃja dzəʋəɭ aɦe"
+    questions:
+      - id: "mr-7203"
+        prompt: { en: "Where is the bank?", bn: "ব্যাংকটা কোথায়?" }
+        options:
+          - { en: "On the left", bn: "বাঁদিকে" }
+          - { en: "On the right", bn: "ডানদিকে" }
+          - { en: "Ahead", bn: "সামনে" }
+        answer: 1
+      - id: "mr-7204"
+        prompt: { en: "What is ahead?", bn: "সামনে কী আছে?" }
+        options:
+          - { en: "A school", bn: "একটা স্কুল" }
+          - { en: "A temple", bn: "একটা মন্দির" }
+          - { en: "A bank", bn: "একটা ব্যাংক" }
+        answer: 1
+      - id: "mr-7205"
+        prompt: { en: "The temple is on the left.", bn: "মন্দিরটা বাঁদিকে।" }
+        answer: false

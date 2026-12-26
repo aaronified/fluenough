@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-environment"
+name: "पढ़ना: पर्यावरण"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "मोहल्ले के सफ़ाई अभियान की सूचना। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-clean-up-notice"
+    title: "सफ़ाई अभियान की सूचना"
+    sentences:
+      - text: "शनिवारी सकाळी नऊ वाजता स्वच्छता मोहीम आहे."
+        reading: "śanivāri sakāḷi nau vājtā svacchatā mohim āhe."
+        ipa: "ʃəniʋari səkaɭi nəu ʋadzt̪a sʋətstʃʰət̪a moɦim aɦe"
+      - text: "सगळ्यांनी उद्यानात यावे."
+        reading: "sagaḷyānni udyānāt yāve."
+        ipa: "səɡəɭjanni ud̪janat̪ jaʋe"
+      - text: "कचरा पिशवीत भरा."
+        reading: "kacrā piśvit bharā."
+        ipa: "kətsra piʃʋit̪ bʱəra"
+      - text: "प्लास्टिक कचरा वेगळा ठेवा."
+        reading: "plāsṭik kacrā vegḷā ṭhevā."
+        ipa: "plasʈik kətsra ʋeɡɭa ʈʰeʋa"
+      - text: "पर्यावरण स्वच्छ ठेवणं आपलं काम आहे."
+        reading: "paryāvraṇ svacch ṭhevṇam̐ āplam̐ kām āhe."
+        ipa: "pərjaʋrəɳ sʋətstʃʰ ʈʰeʋɳə̃ aplə̃ kam aɦe"
+    questions:
+      - id: "mr-7024"
+        prompt: { en: "When is the clean-up?", hi: "सफ़ाई अभियान कब है?" }
+        options:
+          - { en: "Saturday morning at nine", hi: "शनिवार सुबह नौ बजे" }
+          - { en: "Sunday evening at six", hi: "रविवार शाम छह बजे" }
+          - { en: "Friday afternoon at three", hi: "शुक्रवार दोपहर तीन बजे" }
+        answer: 1
+      - id: "mr-7025"
+        prompt: { en: "Where should the rubbish be put?", hi: "कचरा कहाँ डालना है?" }
+        options:
+          - { en: "In a bag", hi: "थैले में" }
+          - { en: "In the river", hi: "नदी में" }
+          - { en: "On the road", hi: "सड़क पर" }
+        answer: 1
+      - id: "mr-7026"
+        prompt: { en: "What does the notice say about plastic?", hi: "सूचना में प्लास्टिक के बारे में क्या कहा गया है?" }
+        options:
+          - { en: "Keep it separate from other rubbish", hi: "उसे बाकी कचरे से अलग रखें" }
+          - { en: "Burn it at home", hi: "उसे घर पर जलाएँ" }
+          - { en: "Sell it at the market", hi: "उसे बाज़ार में बेचें" }
+        answer: 1

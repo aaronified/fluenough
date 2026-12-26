@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-history"
+name: "पढ़ना: इतिहास"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक शासक के बारे में संग्रहालय का कार्ड। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-museum-card"
+    title: "संग्रहालय का कार्ड"
+    sentences:
+      - text: "शिवाजी महाराज हे मराठा राजे होते."
+        reading: "śivāji mahārāj he marāṭhā rāje hote."
+        ipa: "ʃiʋadʒi məɦaradz ɦe məraʈʰa radʒe ɦot̪e"
+      - text: "त्यांनी अनेक किल्ले बांधले."
+        reading: "tyānni anek kille bāndhale."
+        ipa: "t̪janni ənek kille band̪ʱəle"
+      - text: "ते प्रजेची काळजी घेत असत."
+        reading: "te prajeci kāḷji ghet asat."
+        ipa: "t̪e prədʒetʃi kaɭdʒi ɡʱet̪ əsət̪"
+      - text: "हे संग्रहालय त्यांच्या काळातील वस्तू दाखवतं."
+        reading: "he saṅgrahālay tyāñcyā kāḷātil vastu dākhvtam̐."
+        ipa: "ɦe səŋɡrəɦaləj t̪jaɲtʃja kaɭat̪il ʋəst̪u d̪akʰʋt̪ə̃"
+      - text: "हे संग्रहालय सकाळी दहा वाजता उघडतं."
+        reading: "he saṅgrahālay sakāḷi dahā vājtā ughḍtam̐."
+        ipa: "ɦe səŋɡrəɦaləj səkaɭi d̪əɦa ʋadzt̪a uɡʱɖt̪ə̃"
+    questions:
+      - id: "mr-7027"
+        prompt: { en: "What did the ruler build?", hi: "उस शासक ने क्या बनवाए?" }
+        options:
+          - { en: "Forts", hi: "किले" }
+          - { en: "Bridges", hi: "पुल" }
+          - { en: "Schools", hi: "स्कूल" }
+        answer: 1
+      - id: "mr-7028"
+        prompt: { en: "What does the museum show?", hi: "संग्रहालय में क्या दिखाया जाता है?" }
+        options:
+          - { en: "Things from his time", hi: "उनके समय की चीज़ें" }
+          - { en: "New cars", hi: "नई कारें" }
+          - { en: "Modern clothes", hi: "आधुनिक कपड़े" }
+        answer: 1
+      - id: "mr-7029"
+        prompt: { en: "When does the museum open?", hi: "संग्रहालय कब खुलता है?" }
+        options:
+          - { en: "At ten in the morning", hi: "सुबह दस बजे" }
+          - { en: "At six in the evening", hi: "शाम छह बजे" }
+          - { en: "At noon", hi: "दोपहर बारह बजे" }
+        answer: 1

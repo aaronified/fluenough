@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-grammar-causative"
+name: "পড়া: সারাইয়ের অনুরোধ"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সারাইয়ের জন্য লিখে পাঠানো অনুরোধ। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-service-request"
+    title: "সারাইয়ের অনুরোধ"
+    sentences:
+      - text: "माझ्या घरातला नळ गळतो."
+        reading: "mājhyā gharātlā naḷ gaḷto."
+        ipa: "madʒʱja ɡʱərat̪la nəɭ ɡəɭt̪o"
+      - text: "कृपया तो नळ दुरुस्त करून द्या."
+        reading: "krupyā to naḷ durust karun dyā."
+        ipa: "krupja t̪o nəɭ d̪urust̪ kərun d̪ja"
+      - text: "पंखाही बंद आहे."
+        reading: "paṅkhāhi band āhe."
+        ipa: "pəŋkʰaɦi bənd̪ aɦe"
+      - text: "मी उद्या सकाळी घरी असेन."
+        reading: "mi udyā sakāḷi ghari asen."
+        ipa: "mi ud̪ja səkaɭi ɡʱəri əsen"
+      - text: "कृपया लवकर या."
+        reading: "krupyā lavkar yā."
+        ipa: "krupja ləʋkər ja"
+    questions:
+      - id: "mr-7524"
+        prompt: { en: "What is wrong with the tap?", bn: "কলটার কী হয়েছে?" }
+        options:
+          - { en: "It leaks", bn: "জল চুঁইয়ে পড়ছে" }
+          - { en: "It is missing", bn: "কলটা নেই" }
+          - { en: "It is too hot", bn: "খুব গরম হয়ে আছে" }
+        answer: 1
+      - id: "mr-7525"
+        prompt: { en: "What else does not work?", bn: "আর কী চলছে না?" }
+        options:
+          - { en: "The door", bn: "দরজা" }
+          - { en: "The lift", bn: "লিফট" }
+          - { en: "The fan", bn: "পাখা" }
+        answer: 3
+      - id: "mr-7526"
+        prompt: { en: "When will the writer be at home?", bn: "লেখক কখন বাড়িতে থাকবেন?" }
+        options:
+          - { en: "Tomorrow morning", bn: "কাল সকালে" }
+          - { en: "Tonight", bn: "আজ রাতে" }
+          - { en: "Next week", bn: "পরের সপ্তাহে" }
+        answer: 1

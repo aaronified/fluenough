@@ -1,0 +1,48 @@
+schema: 1
+id: "mr-hi-reading-government"
+name: "पढ़ना: फ़ॉर्म भरना"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "आवेदन फ़ॉर्म पर लिखे निर्देश: उसे कैसे भरें और कहाँ जमा करें। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-form-instructions"
+    title: "फ़ॉर्म के निर्देश"
+    sentences:
+      - text: "अर्ज भरताना नाव स्पष्ट लिहा."
+        reading: "arj bhartānā nāv spaṣṭ lihā."
+        ipa: "ərdz bʱərt̪ana naʋ spəʂʈ liɦa"
+      - text: "पत्ता पूर्ण लिहा."
+        reading: "pattā purṇa lihā."
+        ipa: "pət̪t̪a purɳə liɦa"
+      - text: "फोटो अर्जाला जोडा."
+        reading: "phoṭo arjālā joḍā."
+        ipa: "pʰoʈo ərdzala dzoɖa"
+      - text: "भरलेला अर्ज सरकारी कार्यालयात द्या."
+        reading: "bharlelā arj sarkāri kāryālyāt dyā."
+        ipa: "bʱərlela ərdz sərkari karjaljat̪ d̪ja"
+    questions:
+      - id: "mr-7118"
+        prompt: { en: "What must be written clearly?", hi: "क्या साफ़-साफ़ लिखना है?" }
+        options:
+          - { en: "Name", hi: "नाम" }
+          - { en: "Photo", hi: "फ़ोटो" }
+          - { en: "Signature", hi: "हस्ताक्षर" }
+        answer: 1
+      - id: "mr-7119"
+        prompt: { en: "What should be attached to the form?", hi: "फ़ॉर्म के साथ क्या लगाना है?" }
+        options:
+          - { en: "A photo", hi: "फ़ोटो" }
+          - { en: "Money", hi: "पैसे" }
+          - { en: "A letter", hi: "चिट्ठी" }
+        answer: 1
+      - id: "mr-7120"
+        prompt: { en: "Where should the form be given?", hi: "फ़ॉर्म कहाँ जमा करना है?" }
+        options:
+          - { en: "At a shop", hi: "दुकान पर" }
+          - { en: "At a government office", hi: "सरकारी दफ़्तर में" }
+          - { en: "At a station", hi: "स्टेशन पर" }
+        answer: 2

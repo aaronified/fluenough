@@ -1,0 +1,50 @@
+schema: 1
+id: "mr-bn-reading-grammar-while"
+name: "পড়া: করার সময়"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাসে করে অফিস যাওয়ার ছোট গল্প, असताना (astānā) আর ताना (কিছু করতে করতে) দিয়ে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-a-day-on-the-bus"
+    title: "বাসে কাটানো একটা দিন"
+    sentences:
+      - text: "मी सकाळी बसने ऑफिसला जातो."
+        reading: "mi sakāḷi basne ôphislā jāto."
+        ipa: "mi səkaɭi bəsne ɔpʰisla dzat̪o"
+      - text: "बस चालत असताना मी पुस्तक वाचतो."
+        reading: "bas cālat astānā mi pustak vācto."
+        ipa: "bəs tsalət̪ əst̪ana mi pust̪ək ʋatst̪o"
+      - text: "रस्त्यावर गर्दी असताना बस हळू चालते."
+        reading: "rastyāvar gardi astānā bas haḷu cālte."
+        ipa: "rəst̪jaʋər ɡərd̪i əst̪ana bəs ɦəɭu tsalt̪e"
+      - text: "एका स्टॉपवर एक आजी चढली."
+        reading: "ekā sṭôpvar ek āji caḍhli."
+        ipa: "eka sʈɔpʋər ek adʒi tsəɖʱli"
+      - text: "मी माझी जागा त्यांना दिली."
+        reading: "mi mājhi jāgā tyānnā dili."
+        ipa: "mi madʒʱi dzaɡa t̪janna d̪ili"
+      - text: "ऑफिस आल्यावर मी उतरतो."
+        reading: "ôphis ālyāvar mi utrto."
+        ipa: "ɔpʰis aljaʋər mi ut̪rt̪o"
+    questions:
+      - id: "mr-7224"
+        prompt: { en: "How does the writer go to the office?", bn: "লেখক কীভাবে অফিস যান?" }
+        options:
+          - { en: "By bus", bn: "বাসে" }
+          - { en: "By car", bn: "গাড়িতে" }
+          - { en: "On foot", bn: "হেঁটে" }
+        answer: 1
+      - id: "mr-7225"
+        prompt: { en: "What does the writer do while the bus is moving?", bn: "বাস চলার সময় লেখক কী করেন?" }
+        options:
+          - { en: "Sleeps", bn: "ঘুমোন" }
+          - { en: "Reads a book", bn: "বই পড়েন" }
+          - { en: "Eats", bn: "খান" }
+        answer: 2
+      - id: "mr-7226"
+        prompt: { en: "The writer gives up a seat to an old woman.", bn: "লেখক এক বৃদ্ধাকে নিজের সিট ছেড়ে দেন।" }
+        answer: true

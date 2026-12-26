@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-sports"
+name: "पढ़ना: मैच की रिपोर्ट"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक क्रिकेट मैच की छोटी रिपोर्ट: कौन जीता, कैसे जीता और अगला मैच कब है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-match-report"
+    title: "मैच की रिपोर्ट"
+    sentences:
+      - text: "काल क्रिकेटचा सामना झाला."
+        reading: "kāl krikeṭcā sāmnā jhālā."
+        ipa: "kal krikeʈtsa samna dzʱala"
+      - text: "भारतीय संघाने चांगला खेळ केला."
+        reading: "bhārtiy saṅghāne cāṅgalā kheḷ kelā."
+        ipa: "bʱart̪ij səŋɡʱane tsaŋɡəla kʰeɭ kela"
+      - text: "शेवटच्या षटकात संघाने सामना जिंकला."
+        reading: "śevṭacyā ṣaṭkāt saṅghāne sāmnā jiṅkalā."
+        ipa: "ʃeʋʈətʃja ʂəʈkat̪ səŋɡʱane samna dʒiŋkəla"
+      - text: "प्रेक्षकांनी जोरदार टाळ्या वाजवल्या."
+        reading: "prekṣakānni jordār ṭāḷyā vājvalyā."
+        ipa: "prekʂəkanni dzord̪ar ʈaɭja ʋadzʋəlja"
+      - text: "पुढचा सामना उद्या आहे."
+        reading: "puḍhcā sāmnā udyā āhe."
+        ipa: "puɖʱtsa samna ud̪ja aɦe"
+    questions:
+      - id: "mr-7327"
+        prompt: { en: "Which team won the match?", hi: "मैच किस टीम ने जीता?" }
+        options:
+          - { en: "The Indian team", hi: "भारतीय टीम ने" }
+          - { en: "The other team", hi: "दूसरी टीम ने" }
+          - { en: "Nobody", hi: "किसी ने नहीं" }
+        answer: 1
+      - id: "mr-7328"
+        prompt: { en: "When did the team win?", hi: "टीम कब जीती?" }
+        options:
+          - { en: "In the last over", hi: "आख़िरी ओवर में" }
+          - { en: "In the first over", hi: "पहले ओवर में" }
+          - { en: "At the start of the match", hi: "मैच की शुरुआत में" }
+        answer: 1
+      - id: "mr-7329"
+        prompt: { en: "When is the next match?", hi: "अगला मैच कब है?" }
+        options:
+          - { en: "Tomorrow", hi: "आने वाले कल" }
+          - { en: "Yesterday", hi: "बीते हुए कल" }
+          - { en: "Next month", hi: "अगले महीने" }
+        answer: 1

@@ -1,0 +1,44 @@
+schema: 1
+id: "mr-bn-reading-weddings"
+name: "পড়া: বিয়ের কার্ড"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বিয়ের নিমন্ত্রণপত্র, তাতে অনুষ্ঠানের সময় আর আসার অনুরোধ আছে। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-wedding-card"
+    title: "বিয়ের কার্ড"
+    sentences:
+      - text: "आमच्या घरी विवाह समारंभ आहे."
+        reading: "āmacyā ghari vivāh samārambh āhe."
+        ipa: "amətʃja ɡʱəri ʋiʋaɦ səmarəmbʱ aɦe"
+      - text: "समारंभ पुढच्या महिन्यात आहे."
+        reading: "samārambh puḍhacyā mahinyāt āhe."
+        ipa: "səmarəmbʱ puɖʱətʃja məɦinjat̪ aɦe"
+      - text: "समारंभ सायंकाळी सहा वाजता सुरू होईल."
+        reading: "samārambh sāyaṅkāḷi sahā vājtā suru hoil."
+        ipa: "səmarəmbʱ sajəŋkaɭi səɦa ʋadzt̪a suru ɦoil"
+      - text: "कृपया या आणि आशीर्वाद द्या."
+        reading: "krupyā yā āṇi āśirvād dyā."
+        ipa: "krupja ja aɳi aʃirʋad̪ d̪ja"
+    questions:
+      - id: "mr-7124"
+        prompt: { en: "When does the ceremony start?", bn: "অনুষ্ঠান কখন শুরু হবে?" }
+        options:
+          - { en: "6 in the morning", bn: "সকাল 6টায়" }
+          - { en: "6 in the evening", bn: "সন্ধে 6টায়" }
+          - { en: "12 noon", bn: "দুপুর 12টায়" }
+        answer: 2
+      - id: "mr-7125"
+        prompt: { en: "What does the card ask the reader to do?", bn: "কার্ডে কী করতে অনুরোধ করা হয়েছে?" }
+        options:
+          - { en: "Come and bless", bn: "এসে আশীর্বাদ করতে" }
+          - { en: "Pay money", bn: "টাকা দিতে" }
+          - { en: "Cook food", bn: "রান্না করতে" }
+        answer: 1
+      - id: "mr-7126"
+        prompt: { en: "The wedding is this month.", bn: "বিয়েটা এই মাসে।" }
+        answer: false

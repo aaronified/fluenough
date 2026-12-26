@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-grammar-imperatives"
+name: "पढ़ना: बोर्ड और नियम"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ऐसे बोर्ड जो बताते हैं कि क्या करें और क्या न करें। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-signs-and-rules"
+    title: "बोर्ड और नियम"
+    sentences:
+      - text: "येथे गाडी उभी करू नका."
+        reading: "yethe gāḍi ubhi karu nakā."
+        ipa: "jet̪ʰe ɡaɖi ubʱi kəru nəka"
+      - text: "कचरा इथे टाका."
+        reading: "kacrā ithe ṭākā."
+        ipa: "kətsra it̪ʰe ʈaka"
+      - text: "रांगेत उभे राहा."
+        reading: "rāṅget ubhe rāhā."
+        ipa: "raŋɡet̪ ubʱe raɦa"
+      - text: "फोटो काढू नका."
+        reading: "phoṭo kāḍhu nakā."
+        ipa: "pʰoʈo kaɖʱu nəka"
+      - text: "शांत राहा."
+        reading: "śānt rāhā."
+        ipa: "ʃant̪ raɦa"
+    questions:
+      - id: "mr-7500"
+        prompt: { en: "What should people do with rubbish?", hi: "लोगों को कचरे का क्या करना चाहिए?" }
+        options:
+          - { en: "Throw it here", hi: "यहाँ डालें" }
+          - { en: "Take it home", hi: "घर ले जाएँ" }
+          - { en: "Give it to a friend", hi: "किसी दोस्त को दें" }
+        answer: 1
+      - id: "mr-7501"
+        prompt: { en: "What is not allowed?", hi: "किस काम की मनाही है?" }
+        options:
+          - { en: "Standing in a queue", hi: "कतार में खड़े होना" }
+          - { en: "Taking photos", hi: "फ़ोटो खींचना" }
+          - { en: "Putting rubbish here", hi: "कचरा यहाँ डालना" }
+        answer: 2
+      - id: "mr-7502"
+        prompt: { en: "Where should people stand?", hi: "लोगों को कहाँ खड़े रहना चाहिए?" }
+        options:
+          - { en: "On the road", hi: "सड़क पर" }
+          - { en: "In the queue", hi: "कतार में" }
+          - { en: "Next to the car", hi: "गाड़ी के पास" }
+        answer: 2

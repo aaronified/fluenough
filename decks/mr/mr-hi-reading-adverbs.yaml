@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-adverbs"
+name: "पढ़ना: आदतें"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "रोज़ की आदतों पर एक छोटा सर्वे, जिसमें कितनी बार और कब बताने वाले क्रियाविशेषण आते हैं। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-habit-survey"
+    title: "आदतों का सर्वे"
+    sentences:
+      - text: "मी सकाळी लवकर उठतो."
+        reading: "mi sakāḷi lavkar uṭhto."
+        ipa: "mi səkaɭi ləʋkər uʈʰt̪o"
+      - text: "मी अनेकदा चहा पितो."
+        reading: "mi anekdā cahā pito."
+        ipa: "mi ənekd̪a tsəɦa pit̪o"
+      - text: "मी क्वचित चित्रपट पाहतो."
+        reading: "mi kvacit citrapaṭ pāhto."
+        ipa: "mi kʋətʃit̪ tʃit̪rəpəʈ paɦt̪o"
+      - text: "मी संध्याकाळी फिरायला जातो."
+        reading: "mi sandhyākāḷi phirāylā jāto."
+        ipa: "mi sənd̪ʱjakaɭi pʰirajla dzat̪o"
+      - text: "मी सहसा घरी जेवतो."
+        reading: "mi sahsā ghari jevto."
+        ipa: "mi səɦsa ɡʱəri dʒeʋt̪o"
+    questions:
+      - id: "mr-7100"
+        prompt: { en: "How often does the speaker watch films?", hi: "बोलने वाला कितनी बार फ़िल्में देखता है?" }
+        options:
+          - { en: "Often", hi: "अक्सर" }
+          - { en: "Rarely", hi: "बहुत कम" }
+          - { en: "Every day", hi: "रोज़" }
+        answer: 2
+      - id: "mr-7101"
+        prompt: { en: "When does the speaker go for a walk?", hi: "बोलने वाला टहलने कब जाता है?" }
+        options:
+          - { en: "In the morning", hi: "सुबह" }
+          - { en: "In the evening", hi: "शाम को" }
+          - { en: "At night", hi: "रात को" }
+        answer: 2
+      - id: "mr-7102"
+        prompt: { en: "The speaker usually eats at home.", hi: "बोलने वाला आम तौर पर घर पर खाना खाता है।" }
+        answer: true

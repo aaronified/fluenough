@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-animals"
+name: "पढ़ना: चिड़ियाघर का बोर्ड"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "चिड़ियाघर का बोर्ड, जिस पर लिखा है कि कौन-सा जानवर क्या खाता है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-zoo-board"
+    title: "चिड़ियाघर का बोर्ड"
+    sentences:
+      - text: "वाघ मांस खातो."
+        reading: "vāgh māṁs khāto."
+        ipa: "ʋaɡʱ mãs kʰat̪o"
+      - text: "सिंह मांस खातो."
+        reading: "siṁh māṁs khāto."
+        ipa: "sĩɦ mãs kʰat̪o"
+      - text: "गाय गवत खाते."
+        reading: "gāy gavat khāte."
+        ipa: "ɡaj ɡəʋət̪ kʰat̪e"
+      - text: "हत्ती गवत आणि फळं खातात."
+        reading: "hatti gavat āṇi phaḷam̐ khātāt."
+        ipa: "ɦət̪t̪i ɡəʋət̪ aɳi pʰəɭə̃ kʰat̪at̪"
+      - text: "माकडं केळी खातात."
+        reading: "mākḍam̐ keḷi khātāt."
+        ipa: "makɖə̃ keɭi kʰat̪at̪"
+    questions:
+      - id: "mr-7503"
+        prompt: { en: "What does the tiger eat?", hi: "बाघ क्या खाता है?" }
+        options:
+          - { en: "Meat", hi: "मांस" }
+          - { en: "Grass", hi: "घास" }
+          - { en: "Bananas", hi: "केले" }
+        answer: 1
+      - id: "mr-7504"
+        prompt: { en: "Which animals eat grass and fruit?", hi: "कौन-से जानवर घास और फल खाते हैं?" }
+        options:
+          - { en: "Elephants", hi: "हाथी" }
+          - { en: "Lions", hi: "शेर" }
+          - { en: "Monkeys", hi: "बंदर" }
+        answer: 1
+      - id: "mr-7505"
+        prompt: { en: "Which animal eats bananas?", hi: "कौन-सा जानवर केले खाता है?" }
+        options:
+          - { en: "The cow", hi: "गाय" }
+          - { en: "The monkey", hi: "बंदर" }
+          - { en: "The lion", hi: "शेर" }
+        answer: 2

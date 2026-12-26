@@ -1,0 +1,46 @@
+schema: 1
+id: "mr-hi-reading-grammar-emphasis"
+name: "पढ़ना: ज़ोर देना"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "चाय की एक दुकान के विज्ञापन के छोटे नारे, जिनमें ज़ोर देने वाला शब्द च (ही, बस, सिर्फ़) आता है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "intermediate", "unreviewed"]
+passages:
+  - id: "mr-advert-slogans"
+    title: "विज्ञापन के नारे"
+    sentences:
+      - text: "आमचाच चहा सर्वात चांगला!"
+        reading: "āmcāc cahā sarvāt cāṅgalā!"
+        ipa: "amtsats tsəɦa sərʋat̪ tsaŋɡəla"
+      - text: "ताजेपणाची हमी आम्हीच देतो."
+        reading: "tājepṇāci hami āmhic deto."
+        ipa: "t̪adʒepɳatʃi ɦəmi amɦits d̪et̪o"
+      - text: "आजच खरेदी करा!"
+        reading: "ājac kharedi karā!"
+        ipa: "adzəts kʰəred̪i kəra"
+      - text: "घरीच बसा, आम्ही घरपोच देतो."
+        reading: "gharic basā, āmhi gharpoc deto."
+        ipa: "ɡʱərits bəsa amɦi ɡʱərpots d̪et̪o"
+      - text: "ही संधी फक्त आजच आहे."
+        reading: "hi sandhi phakt ājac āhe."
+        ipa: "ɦi sənd̪ʱi pʰəkt̪ adzəts aɦe"
+    questions:
+      - id: "mr-7230"
+        prompt: { en: "Whose tea is the best, according to the advert?", hi: "विज्ञापन के हिसाब से किसकी चाय सबसे अच्छी है?" }
+        options:
+          - { en: "Ours", hi: "हमारी" }
+          - { en: "Someone else's", hi: "किसी और की" }
+        answer: 1
+      - id: "mr-7231"
+        prompt: { en: "When is the offer?", hi: "ऑफ़र कब का है?" }
+        options:
+          - { en: "Only today", hi: "सिर्फ़ आज" }
+          - { en: "Next week", hi: "अगले हफ़्ते" }
+          - { en: "Every day", hi: "रोज़" }
+        answer: 1
+      - id: "mr-7232"
+        prompt: { en: "The shop delivers to people's homes.", hi: "दुकान लोगों के घर तक सामान पहुँचाती है।" }
+        answer: true

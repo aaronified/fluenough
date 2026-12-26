@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-law"
+name: "पढ़ना: किराएदार के अधिकार"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "किराएदार के अधिकारों का पर्चा: रहने का अधिकार, मकान मालिक को क्या करना होता है और क्या माँगना चाहिए। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-rights-leaflet"
+    title: "किराएदार के अधिकार"
+    sentences:
+      - text: "भाडेकरूला राहण्याचा अधिकार आहे."
+        reading: "bhāḍekrulā rāhaṇyācā adhikār āhe."
+        ipa: "bʱaɖekrula raɦəɳjatsa əd̪ʱikar aɦe"
+      - text: "भाडे वाढवण्याआधी घरमालकाने नोटीस द्यायला हवी."
+        reading: "bhāḍe vāḍhvaṇyāādhi gharmālkāne noṭis dyāylā havi."
+        ipa: "bʱaɖe ʋaɖʱʋəɳjaad̪ʱi ɡʱərmalkane noʈis d̪jajla ɦəʋi"
+      - text: "कराराची प्रत मागा."
+        reading: "karārāci prat māgā."
+        ipa: "kəraratʃi prət̪ maɡa"
+      - text: "भाड्याची पावती घ्या."
+        reading: "bhāḍyāci pāvti ghyā."
+        ipa: "bʱaɖjatʃi paʋt̪i ɡʱja"
+      - text: "अडचण असल्यास मदत मागा."
+        reading: "aḍcaṇ asalyās madat māgā."
+        ipa: "əɖtsəɳ əsəljas məd̪ət̪ maɡa"
+    questions:
+      - id: "mr-7330"
+        prompt: { en: "What right does a tenant have?", hi: "किराएदार को कौन-सा अधिकार है?" }
+        options:
+          - { en: "The right to stay in the home", hi: "घर में रहने का अधिकार" }
+          - { en: "The right to sell the house", hi: "मकान बेचने का अधिकार" }
+          - { en: "The right to change the landlord", hi: "मकान मालिक बदलने का अधिकार" }
+        answer: 1
+      - id: "mr-7331"
+        prompt: { en: "What must the landlord do before raising the rent?", hi: "किराया बढ़ाने से पहले मकान मालिक को क्या करना होता है?" }
+        options:
+          - { en: "Give notice first", hi: "पहले नोटिस देना" }
+          - { en: "Pay the tenant", hi: "किराएदार को पैसे देना" }
+          - { en: "Leave the house", hi: "मकान छोड़ना" }
+        answer: 1
+      - id: "mr-7332"
+        prompt: { en: "What should the tenant get when paying the rent?", hi: "किराया देते समय किराएदार को क्या मिलना चाहिए?" }
+        options:
+          - { en: "A receipt", hi: "रसीद" }
+          - { en: "A car", hi: "गाड़ी" }
+          - { en: "A new key", hi: "नई चाबी" }
+        answer: 1

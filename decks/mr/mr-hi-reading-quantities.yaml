@@ -1,0 +1,47 @@
+schema: 1
+id: "mr-hi-reading-quantities"
+name: "पढ़ना: कितना और कितने"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "मात्राओं वाला एक रेसिपी कार्ड: कितने लोगों के लिए है, और हर चीज़ के कप, चम्मच, किलो और लीटर। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-recipe-amounts"
+    title: "रेसिपी की मात्राएँ"
+    sentences:
+      - text: "ही पाककृती चार माणसांसाठी आहे."
+        reading: "hi pākkruti cār māṇsāṁsāṭhi āhe."
+        ipa: "ɦi pakkrut̪i tsar maɳsãsaʈʰi aɦe"
+      - text: "यासाठी दोन कप तांदूळ घ्या."
+        reading: "yāsāṭhi don kap tānduḷ ghyā."
+        ipa: "jasaʈʰi d̪on kəp t̪and̪uɭ ɡʱja"
+      - text: "एक चमचा मीठ घाला."
+        reading: "ek camcā miṭh ghālā."
+        ipa: "ek tsəmtsa miʈʰ ɡʱala"
+      - text: "पाव किलो साखर आणि अर्धा लिटर दूध घ्या."
+        reading: "pāv kilo sākhar āṇi ardhā liṭar dudh ghyā."
+        ipa: "paʋ kilo sakʰər aɳi ərd̪ʱa liʈər d̪ud̪ʱ ɡʱja"
+      - text: "तीन कांदे बारीक चिरा."
+        reading: "tin kānde bārik cirā."
+        ipa: "t̪in kand̪e barik tʃira"
+    questions:
+      - id: "mr-7200"
+        prompt: { en: "How many people is this recipe for?", hi: "यह रेसिपी कितने लोगों के लिए है?" }
+        options:
+          - { en: "Two", hi: "दो" }
+          - { en: "Four", hi: "चार" }
+          - { en: "Six", hi: "छह" }
+        answer: 2
+      - id: "mr-7201"
+        prompt: { en: "How much sugar is needed?", hi: "कितनी चीनी चाहिए?" }
+        options:
+          - { en: "A quarter kilo", hi: "पाव किलो" }
+          - { en: "One kilo", hi: "एक किलो" }
+          - { en: "Two kilos", hi: "दो किलो" }
+        answer: 1
+      - id: "mr-7202"
+        prompt: { en: "The recipe needs half a litre of milk.", hi: "रेसिपी के लिए आधा लीटर दूध चाहिए।" }
+        answer: true

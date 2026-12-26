@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-hi-reading-school"
+name: "पढ़ना: क्लास का टाइम-टेबल"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "हफ़्ते के कुछ दिनों का स्कूल टाइम-टेबल, जिसमें विषय और स्कूल शुरू होने का समय है। अभी तक मराठी बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-class-timetable"
+    title: "क्लास का टाइम-टेबल"
+    sentences:
+      - text: "सोमवारी पहिला तास मराठीचा आहे."
+        reading: "somvāri pahilā tās marāṭhicā āhe."
+        ipa: "somʋari pəɦila t̪as məraʈʰitsa aɦe"
+      - text: "सोमवारी दुसरा तास गणिताचा आहे."
+        reading: "somvāri dusrā tās gaṇitācā āhe."
+        ipa: "somʋari d̪usra t̪as ɡəɳit̪atsa aɦe"
+      - text: "बुधवारी इंग्रजीचा तास नाही."
+        reading: "budhvāri iṅgrajicā tās nāhi."
+        ipa: "bud̪ʱʋari iŋɡrədʒitsa t̪as naɦi"
+      - text: "शुक्रवारी शेवटचा तास विज्ञानाचा आहे."
+        reading: "śukravāri śevṭcā tās vidnyānācā āhe."
+        ipa: "ʃukrəʋari ʃeʋʈtsa t̪as ʋid̪ɲanatsa aɦe"
+      - text: "शाळा सकाळी आठ वाजता सुरू होते."
+        reading: "śāḷā sakāḷi āṭh vājtā suru hote."
+        ipa: "ʃaɭa səkaɭi aʈʰ ʋadzt̪a suru ɦot̪e"
+    questions:
+      - id: "mr-7309"
+        prompt: { en: "What is the first lesson on Monday?", hi: "सोमवार को पहला पीरियड किस विषय का है?" }
+        options:
+          - { en: "Marathi", hi: "मराठी" }
+          - { en: "Maths", hi: "गणित" }
+          - { en: "Science", hi: "विज्ञान" }
+        answer: 1
+      - id: "mr-7310"
+        prompt: { en: "What does the timetable say about English on Wednesday?", hi: "टाइम-टेबल के हिसाब से बुधवार को अंग्रेज़ी का क्या है?" }
+        options:
+          - { en: "There is no English lesson", hi: "अंग्रेज़ी का कोई पीरियड नहीं है" }
+          - { en: "It is the first lesson", hi: "अंग्रेज़ी पहले पीरियड में है" }
+          - { en: "It is the last lesson", hi: "अंग्रेज़ी आख़िरी पीरियड में है" }
+        answer: 1
+      - id: "mr-7311"
+        prompt: { en: "What time does school start?", hi: "स्कूल कितने बजे शुरू होता है?" }
+        options:
+          - { en: "At 8 in the morning", hi: "सुबह 8 बजे" }
+          - { en: "At 8 in the evening", hi: "रात 8 बजे" }
+          - { en: "At 10 in the morning", hi: "सुबह 10 बजे" }
+        answer: 1

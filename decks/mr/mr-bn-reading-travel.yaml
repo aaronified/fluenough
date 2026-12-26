@@ -1,0 +1,51 @@
+schema: 1
+id: "mr-bn-reading-travel"
+name: "পড়া: দুদিনের বেড়ানো"
+kind: "reading"
+language: { code: "mr", iso639_3: "mar", name: "Marathi", script: "devanagari", tts: "mr-IN", icon: "म" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "দুদিনের বেড়ানোর সূচি। মারাঠিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "mr-itinerary"
+    title: "দুদিনের বেড়ানো"
+    sentences:
+      - text: "पहिल्या दिवशी आपण किल्ला पाहू."
+        reading: "pahilyā divśi āpaṇ killā pāhu."
+        ipa: "pəɦilja d̪iʋʃi apəɳ killa paɦu"
+      - text: "दुपारी आपण जेवू."
+        reading: "dupāri āpaṇ jevu."
+        ipa: "d̪upari apəɳ dʒeʋu"
+      - text: "संध्याकाळी आपण मंदिरात जाऊ."
+        reading: "sandhyākāḷi āpaṇ mandirāt jāu."
+        ipa: "sənd̪ʱjakaɭi apəɳ mənd̪irat̪ dzau"
+      - text: "दुसऱ्या दिवशी सकाळी बाजारात जाऊ."
+        reading: "dusaryā divśi sakāḷi bājārāt jāu."
+        ipa: "d̪usərja d̪iʋʃi səkaɭi badzarat̪ dzau"
+      - text: "रात्री आपण घरी परत येऊ."
+        reading: "rātri āpaṇ ghari parat yeu."
+        ipa: "rat̪ri apəɳ ɡʱəri pərət̪ jeu"
+    questions:
+      - id: "mr-7518"
+        prompt: { en: "What will they see on the first day?", bn: "প্রথম দিনে ওঁরা কী দেখবেন?" }
+        options:
+          - { en: "A fort", bn: "কেল্লা" }
+          - { en: "A market", bn: "বাজার" }
+          - { en: "A lake", bn: "হ্রদ" }
+        answer: 1
+      - id: "mr-7519"
+        prompt: { en: "When do they go to the temple?", bn: "ওঁরা মন্দিরে কখন যাবেন?" }
+        options:
+          - { en: "In the morning", bn: "সকালে" }
+          - { en: "In the evening", bn: "সন্ধেবেলায়" }
+          - { en: "At night", bn: "রাতে" }
+        answer: 2
+      - id: "mr-7520"
+        prompt: { en: "Where do they go on the second day?", bn: "দ্বিতীয় দিনে ওঁরা কোথায় যাবেন?" }
+        options:
+          - { en: "Home", bn: "বাড়ি" }
+          - { en: "The fort", bn: "কেল্লা" }
+          - { en: "The market", bn: "বাজার" }
+        answer: 3
