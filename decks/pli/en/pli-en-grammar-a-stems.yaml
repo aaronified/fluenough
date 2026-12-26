@@ -1,0 +1,46 @@
+"schema": 1
+"id": "pli-en-grammar-a-stems"
+"kind": "layer"
+"core": "pli-grammar-a-stems"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Nouns in -a"
+"description": "The forms of masculine and neuter nouns whose stem ends in -a. The forms are those of Wiktionary's inflection tables. Not yet checked by a specialist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+- "grammar"
+- "unreviewed"
+"table":
+  "slot_name": "case and number"
+  "slots":
+    "nom-sg": "nominative singular"
+    "nom-pl": "nominative plural"
+    "acc-sg": "accusative singular"
+    "acc-pl": "accusative plural"
+    "ins-sg": "instrumental singular"
+    "ins-pl": "instrumental plural"
+    "dat-sg": "dative singular"
+    "dat-pl": "dative plural"
+    "abl-sg": "ablative singular"
+    "abl-pl": "ablative plural"
+    "gen-sg": "genitive singular"
+    "gen-pl": "genitive plural"
+    "loc-sg": "locative singular"
+    "loc-pl": "locative plural"
+    "voc-sg": "vocative singular"
+    "voc-pl": "vocative plural"
+"rules":
+  "pli-rule-a-nom-acc":
+    "name": "a-stems: subject and object"
+    "explanation": "A masculine a-stem ends in -o in the nominative singular and a neuter in -aṁ; the accusative singular of both ends in -aṁ."
+  "pli-rule-a-ins-dat-abl":
+    "name": "a-stems: with, to and from"
+    "explanation": "The instrumental singular ends in -ena and the dative in -assa or -āya."
+  "pli-rule-a-gen-loc":
+    "name": "a-stems: of and in"
+    "explanation": "The genitive ends in -assa in the singular and -ānaṁ in the plural; the locative in -e, -asmiṁ or -amhi."
+  "pli-rule-a-voc":
+    "name": "a-stems: calling"
+    "explanation": "The vocative calls a person; in the singular of a masculine a-stem it is the stem -a."

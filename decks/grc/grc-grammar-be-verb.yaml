@@ -1,0 +1,50 @@
+"schema": 1
+"id": "grc-grammar-be-verb"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "grc"
+  "iso639_3": "grc"
+  "name": "Classical Greek"
+  "script": "greek"
+  "icon": "Α"
+"license": "CC-BY-SA-4.0"
+"source": "en.wiktionary.org inflection tables (kaikki.org extract of 2026-10-30): εἰμί. Readings of forms are this course's own transliteration of the Greek letters."
+"tags": ["beginner", "grammar", "unreviewed"]
+"pattern":
+  "slots": ["1sg", "2sg", "3sg", "1pl", "2pl", "3pl"]
+  "entries":
+    - "lemma": "εἰμί"
+      "key": "eimi"
+      "reading": "eimi"
+      "forms":
+        "1sg": "εἰμί"
+        "2sg": "εἶ"
+        "3sg": ["ἐστί", "ἐστίν"]
+        "1pl": "ἐσμέν"
+        "2pl": "ἐστέ"
+        "3pl": ["εἰσί", "εἰσίν"]
+      "readings":
+        "1sg": "eimi"
+        "2sg": "ei"
+        "3sg": ["esti", "estin"]
+        "1pl": "esmen"
+        "2pl": "este"
+        "3pl": ["eisi", "eisin"]
+    - "lemma": "ἦν"
+      "key": "imperfect"
+      "reading": "ēn"
+      "forms":
+        "1sg": ["ἦ", "ἦν"]
+        "2sg": ["ἦς", "ἦσθα"]
+        "3sg": "ἦν"
+        "1pl": "ἦμεν"
+        "2pl": "ἦτε"
+        "3pl": "ἦσαν"
+      "readings":
+        "1sg": ["ē", "ēn"]
+        "2sg": ["ēs", "ēstha"]
+        "3sg": "ēn"
+        "1pl": "ēmen"
+        "2pl": "ēte"
+        "3pl": "ēsan"

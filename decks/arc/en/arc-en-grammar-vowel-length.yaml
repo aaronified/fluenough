@@ -1,0 +1,28 @@
+"schema": 1
+"id": "arc-en-grammar-vowel-length"
+"kind": "layer"
+"core": "arc-grammar-vowel-length"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Vowel length"
+"description": "Pairs of words that show a short and a long vowel: a, i, u and e, in the readings Wiktionary gives. Not yet checked by an Aramaicist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "Vowel length"
+  "slot_name": "length"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "short": "word with the short vowel"
+    "long": "word with the long vowel"
+  "entries":
+    "a": "short: great; long: good"
+    "i": "short: mother; long: to die"
+    "u": "short: all; long: fire"
+    "e": "short: skin; long: thus, yes"
+  "notes": "Wikipedia: Aramaic has long and short vowels in a, i and u sets, and long and short e. The consonants א (alef) and ה (h) often mark the long vowels, י (y) marks i and e, ו (w) marks u and o. The script itself does not show the short vowels."

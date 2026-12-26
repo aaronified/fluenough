@@ -440,3 +440,19 @@ cards:
     examples:
       - { target: "Das ist der Sitzplatz.", ipa: "das ɪst deːɐ̯ ˈzɪtsplats", bases: [{ word: "Das", base: "das" }, { word: "ist", base: "sein" }, { word: "der", base: "der" }, { word: "Sitzplatz", base: "Sitzplatz" }] }
       - { target: "Wo ist der Sitzplatz?", ipa: "voː ɪst deːɐ̯ ˈzɪtsplats", bases: [{ word: "Wo", base: "wo" }, { word: "ist", base: "sein" }, { word: "der", base: "der" }, { word: "Sitzplatz", base: "Sitzplatz" }] }
+  - id: "de-9961"
+    target: "Bahn"
+    ipa: "baːn"
+    phonetic: "[baːn]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "f"
+    tags: ["transport"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Nimmst du die Bahn?", ipa: "nɪmst duː diː baːn", source: "https://tatoeba.org/en/sentences/show/10466795", bases: [{ word: "Nimmst", ref: "de-1739" }, { word: "du", ref: "de-0004" }, { word: "die", base: "die" }, { word: "Bahn", base: "Bahn" }] }
+      - { target: "Ich reise oft mit der Bahn.", ipa: "ɪç ˈʁaɪzə ɔft mɪt deːɐ̯ baːn", source: "https://tatoeba.org/en/sentences/show/12864463", bases: [{ word: "Ich", ref: "de-0003" }, { word: "reise", ref: "de-5662" }, { word: "oft", ref: "de-1797" }, { word: "mit", ref: "de-1125" }, { word: "der", base: "der" }, { word: "Bahn", base: "Bahn" }] }
+  - ref: "de-0412"
+  - ref: "de-2174"
+  - ref: "de-5671"
