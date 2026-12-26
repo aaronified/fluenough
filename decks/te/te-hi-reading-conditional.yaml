@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-conditional"
+name: "पढ़ना: ट्रेन के लेट होने का संदेश"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ट्रेन के लेट होने पर एक छोटा संदेश: ट्रेन लेट हो तो कॉल करने को कहा गया है, ट्रेन देर से आ रही है, एक्सप्रेस से जाएँ तो जल्दी पहुँचेंगे, और एक डिस्प्ले बोर्ड की बात है। इसमें इस यूनिट में सिखाए गए अगर वाले रूप आते हैं। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-late-train"
+    title: "ट्रेन लेट होने का संदेश"
+    sentences:
+      - text: "రైలు ఆలస్యం అయితే నాకు కాల్ చేయండి."
+        reading: "railu ālasyaṁ ayitē nāku kāl cēyaṇḍi."
+        ipa: "railu aːlasjam ajit̪eː naːku kaːl tʃeːjaɳɖi"
+      - text: "రైలు ఆలస్యంగా వస్తోంది."
+        reading: "railu ālasyaṅgā vastōndi."
+        ipa: "railu aːlasjaŋɡaː ʋast̪oːnd̪i"
+      - text: "ఎక్స్‌ప్రెస్‌లో వెళ్తే త్వరగా చేరుకుంటాం."
+        reading: "ekspreslō veḷtē tvaragā cērukuṇṭāṁ."
+        ipa: "ekspresloː ʋeɭt̪eː t̪ʋaraɡaː tʃeːrukuɳʈaːm"
+      - text: "డిస్‌ప్లే మీద రైలు ఆలస్యం అని ఉంది."
+        reading: "ḍisplē mīda railu ālasyaṁ ani undi."
+        ipa: "ɖispleː miːd̪a railu aːlasjam ani und̪i"
+    questions:
+      - id: "te-8320"
+        prompt: { en: "What should the reader do if the train is late?", hi: "ट्रेन लेट हो तो पढ़ने वाले को क्या करना है?" }
+        options:
+          - { en: "Call the writer", hi: "लिखने वाले को कॉल करें" }
+          - { en: "Wait at the station", hi: "स्टेशन पर इंतज़ार करें" }
+          - { en: "Cancel the trip", hi: "यात्रा रद्द करें" }
+        answer: 1
+      - id: "te-8321"
+        prompt: { en: "The train is coming late.", hi: "ट्रेन देर से आ रही है।" }
+        answer: true
+      - id: "te-8322"
+        prompt: { en: "What does the message say about going by express?", hi: "एक्सप्रेस से जाने के बारे में संदेश क्या कहता है?" }
+        options:
+          - { en: "It is slow", hi: "वह धीमी है" }
+          - { en: "It gets you there quickly", hi: "उससे जल्दी पहुँच जाते हैं" }
+          - { en: "It is cancelled", hi: "वह रद्द है" }
+        answer: 2

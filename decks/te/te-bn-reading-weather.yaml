@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-weather"
+name: "পড়া: বর্ষার মেসেজ"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বর্ষা নিয়ে বন্ধুকে পাঠানো একটা মেসেজ, এই ইউনিট পর্যন্ত শেখানো আবহাওয়ার শব্দ আর ভবিষ্যৎ কাল দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-weather-message"
+    title: "বর্ষার মেসেজ"
+    sentences:
+      - text: "ఈరోజు చల్లగా ఉంది."
+        reading: "īrōju callagā undi."
+        ipa: "iːroːdʒu tʃallaɡaː und̪i"
+      - text: "ఇప్పుడు వర్షం వస్తోంది."
+        reading: "ippuḍu varṣaṁ vastōndi."
+        ipa: "ippuɖu ʋarʂam ʋast̪oːnd̪i"
+      - text: "వర్షాకాలం రేపు వస్తుంది."
+        reading: "varṣākālaṁ rēpu vastundi."
+        ipa: "ʋarʂaːkaːlam reːpu ʋast̪und̪i"
+      - text: "నువ్వు రేపు వస్తావా?"
+        reading: "nuvvu rēpu vastāvā?"
+        ipa: "nuʋʋu reːpu ʋast̪aːʋaː"
+    questions:
+      - id: "te-8086"
+        prompt: { en: "When does the monsoon come?", bn: "বর্ষা কবে আসবে?" }
+        options:
+          - { en: "Tomorrow", bn: "কাল" }
+          - { en: "Last week", bn: "গত সপ্তাহে" }
+          - { en: "In December", bn: "ডিসেম্বরে" }
+        answer: 1
+      - id: "te-8087"
+        prompt: { en: "How is the weather today?", bn: "আজ আবহাওয়া কেমন?" }
+        options:
+          - { en: "Cool", bn: "ঠান্ডা" }
+          - { en: "Hot", bn: "গরম" }
+          - { en: "Dry", bn: "শুকনো" }
+        answer: 1
+      - id: "te-8088"
+        prompt: { en: "The rain is coming now.", bn: "এখন বৃষ্টি পড়ছে।" }
+        answer: true

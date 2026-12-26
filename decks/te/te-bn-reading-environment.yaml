@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-environment"
+name: "পড়া: সাফাইয়ের নোটিস"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "রবিবার সকালে পাড়া সাফাইয়ের নোটিস: আবর্জনা ডাস্টবিনে ফেলতে হবে, নর্দমায় নয়, আর পাঠককে ডাস্টবিন খালি করতে বলা হয়েছে, এই ইউনিটের পরিবেশের শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-clean-up-notice"
+    title: "সাফাইয়ের নোটিস"
+    sentences:
+      - text: "ఈ ఆదివారం ఉదయం వీధిలో శుభ్రత కార్యక్రమం ఉంది."
+        reading: "ī ādivāraṁ udayaṁ vīdhilō śubhrata kāryakramaṁ undi."
+        ipa: "iː aːd̪iʋaːram ud̪ajam ʋiːd̪ʱiloː ʃubʱrat̪a kaːrjakramam und̪i"
+      - text: "శుభ్రత కోసం చెత్తను చెత్తకుండీలో వేయండి."
+        reading: "śubhrata kōsaṁ cettanu cettakuṇḍīlō vēyaṇḍi."
+        ipa: "ʃubʱrat̪a koːsam tʃet̪t̪anu tʃet̪t̪akuɳɖiːloː ʋeːjaɳɖi"
+      - text: "కాలువలో చెత్త వేయకండి."
+        reading: "kāluvalō cetta vēyakaṇḍi."
+        ipa: "kaːluʋaloː tʃet̪t̪a ʋeːjakaɳɖi"
+      - text: "చెత్తకుండీ ఖాళీ చేయండి."
+        reading: "cettakuṇḍī khāḷī cēyaṇḍi."
+        ipa: "tʃet̪t̪akuɳɖiː kʰaːɭiː tʃeːjaɳɖi"
+    questions:
+      - id: "te-8369"
+        prompt: { en: "On which day is the clean-up?", bn: "কোন দিন সাফাই হবে?" }
+        options:
+          - { en: "Saturday", bn: "শনিবার" }
+          - { en: "Friday", bn: "শুক্রবার" }
+          - { en: "Sunday", bn: "রবিবার" }
+        answer: 3
+      - id: "te-8370"
+        prompt: { en: "Rubbish may be put in the drain.", bn: "নর্দমায় আবর্জনা ফেলা যেতে পারে।" }
+        answer: false
+      - id: "te-8371"
+        prompt: { en: "Where should the rubbish go?", bn: "আবর্জনা কোথায় ফেলতে হবে?" }
+        options:
+          - { en: "In the drain", bn: "নর্দমায়" }
+          - { en: "In the dustbin", bn: "ডাস্টবিনে" }
+          - { en: "On the road", bn: "রাস্তায়" }
+        answer: 2

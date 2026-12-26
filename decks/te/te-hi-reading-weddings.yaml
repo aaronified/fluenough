@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-weddings"
+name: "पढ़ना: शादी का कार्ड"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "शादी का निमंत्रण कार्ड: दिन, शादी का समय और जगह, आशीर्वाद, और शादी के बाद दावत, इस यूनिट के शब्दों के साथ। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-wedding-card"
+    title: "शादी का निमंत्रण कार्ड"
+    sentences:
+      - text: "మా కూతురు పెళ్ళి ఆదివారం జరుగుతుంది."
+        reading: "mā kūturu peḷḷi ādivāraṁ jarugutundi."
+        ipa: "maː kuːt̪uru peɭɭi aːd̪iʋaːram dʒaruɡut̪und̪i"
+      - text: "మీరు అందరూ వచ్చి ఆశీర్వాదం ఇవ్వండి."
+        reading: "mīru andarū vacci āśīrvādaṁ ivvaṇḍi."
+        ipa: "miːru and̪aruː ʋatʃtʃi aːʃiːrʋaːd̪am iʋʋaɳɖi"
+      - text: "వివాహం ఉదయం ఎనిమిది గంటలకు మండపంలో జరుగుతుంది."
+        reading: "vivāhaṁ udayaṁ enimidi gaṇṭalaku maṇḍapaṁlō jarugutundi."
+        ipa: "ʋiʋaːham ud̪ajam enimid̪i ɡaɳʈalaku maɳɖapamloː dʒaruɡut̪und̪i"
+      - text: "పెళ్ళి తర్వాత విందు ఉంటుంది."
+        reading: "peḷḷi tarvāta vindu uṇṭundi."
+        ipa: "peɭɭi t̪arʋaːt̪a ʋind̪u uɳʈund̪i"
+    questions:
+      - id: "te-8440"
+        prompt: { en: "On which day is the wedding?", hi: "शादी किस दिन है?" }
+        options:
+          - { en: "Saturday", hi: "शनिवार" }
+          - { en: "Sunday", hi: "रविवार" }
+          - { en: "Monday", hi: "सोमवार" }
+        answer: 2
+      - id: "te-8441"
+        prompt: { en: "The feast is after the wedding.", hi: "दावत शादी के बाद है।" }
+        answer: true
+      - id: "te-8442"
+        prompt: { en: "Whose wedding is on the card?", hi: "कार्ड में किसकी शादी की बात है?" }
+        options:
+          - { en: "Our son's", hi: "हमारे बेटे की" }
+          - { en: "Our daughter's", hi: "हमारी बेटी की" }
+          - { en: "Our neighbour's", hi: "हमारे पड़ोसी की" }
+        answer: 2

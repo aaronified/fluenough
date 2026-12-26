@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-agriculture"
+name: "पढ़ना: बाज़ार के भाव का बोर्ड"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "बाज़ार में फ़सलों के भाव का बोर्ड: अनाज का भाव बढ़ गया है, इस साल कपास का अच्छा भाव है, व्यापारियों को किसानों को अच्छा दाम देना चाहिए, और एक सवाल पूछता है कि चावल की एक बोरी कितने की है। इसमें इस यूनिट के खेती वाले शब्द आते हैं। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-market-prices"
+    title: "भाव का बोर्ड"
+    sentences:
+      - text: "మార్కెట్లో ధాన్యం ధర పెరిగింది."
+        reading: "mārkeṭlō dhānyaṁ dhara perigindi."
+        ipa: "maːrkeʈloː d̪ʱaːnjam d̪ʱara periɡind̪i"
+      - text: "పత్తి పంటకు ఈ ఏడాది మంచి ధర ఉంది."
+        reading: "patti paṇṭaku ī ēḍādi mañci dhara undi."
+        ipa: "pat̪t̪i paɳʈaku iː eːɖaːd̪i maɲtʃi d̪ʱara und̪i"
+      - text: "వ్యాపారులు రైతులకు మంచి ధర ఇవ్వాలి."
+        reading: "vyāpārulu raitulaku mañci dhara ivvāli."
+        ipa: "ʋjaːpaːrulu rait̪ulaku maɲtʃi d̪ʱara iʋʋaːli"
+      - text: "ఒక బస్తా బియ్యం ఎంత?"
+        reading: "oka bastā biyyaṁ enta?"
+        ipa: "oka bast̪aː bijjam ent̪a"
+    questions:
+      - id: "te-8372"
+        prompt: { en: "What happened to the grain price?", hi: "अनाज के भाव का क्या हुआ?" }
+        options:
+          - { en: "It went down", hi: "वह घट गया" }
+          - { en: "It went up", hi: "वह बढ़ गया" }
+          - { en: "It stayed the same", hi: "वह उतना ही रहा" }
+        answer: 2
+      - id: "te-8373"
+        prompt: { en: "Cotton has a bad price this year.", hi: "इस साल कपास का भाव खराब है।" }
+        answer: false
+      - id: "te-8374"
+        prompt: { en: "Who must pay farmers a good price?", hi: "किसानों को अच्छा दाम किसे देना चाहिए?" }
+        options:
+          - { en: "The traders", hi: "व्यापारियों को" }
+          - { en: "The farmers", hi: "किसानों को" }
+          - { en: "The government", hi: "सरकार को" }
+        answer: 1

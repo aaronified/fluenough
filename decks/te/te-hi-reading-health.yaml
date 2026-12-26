@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-health"
+name: "पढ़ना: क्लिनिक का नोटिस"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "क्लिनिक में लगा नोटिस: इमरजेंसी में क्या करें, दाँतों के डॉक्टर से मिलें, दिन में दो बार मलहम लगाएँ और अपॉइंटमेंट लें। इसमें इस यूनिट में सिखाए गए सेहत के शब्द आते हैं। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-clinic-notice"
+    title: "क्लिनिक का नोटिस"
+    sentences:
+      - text: "అత్యవసరం అయితే అంబులెన్స్ పిలవండి."
+        reading: "atyavasaraṁ ayitē ambulens pilavaṇḍi."
+        ipa: "at̪jaʋasaram ajit̪eː ambulens pilaʋaɳɖi"
+      - text: "దంతవైద్యుడిని కలవండి."
+        reading: "dantavaidyuḍini kalavaṇḍi."
+        ipa: "d̪ant̪aʋaid̪juɖini kalaʋaɳɖi"
+      - text: "రోజుకు రెండుసార్లు ఈ లేపనం రాయండి."
+        reading: "rōjuku reṇḍusārlu ī lēpanaṁ rāyaṇḍi."
+        ipa: "roːdʒuku reɳɖusaːrlu iː leːpanam raːjaɳɖi"
+      - text: "దయచేసి ఇక్కడ అపాయింట్‌మెంట్ తీసుకోండి."
+        reading: "dayacēsi ikkaḍa apāyiṇṭmeṇṭ tīsukōṇḍi."
+        ipa: "d̪ajatʃeːsi ikkaɖa apaːjiɳʈmeɳʈ t̪iːsukoːɳɖi"
+    questions:
+      - id: "te-8280"
+        prompt: { en: "What should you do in an emergency?", hi: "इमरजेंसी में क्या करना चाहिए?" }
+        options:
+          - { en: "Call an ambulance", hi: "एंबुलेंस बुलाएँ" }
+          - { en: "Wait until tomorrow", hi: "कल तक इंतज़ार करें" }
+          - { en: "Write a letter", hi: "चिट्ठी लिखें" }
+        answer: 1
+      - id: "te-8281"
+        prompt: { en: "How often should you apply the ointment?", hi: "मलहम कितनी बार लगाना है?" }
+        options:
+          - { en: "Once a week", hi: "हफ़्ते में एक बार" }
+          - { en: "Twice a day", hi: "दिन में दो बार" }
+          - { en: "Once a day", hi: "दिन में एक बार" }
+        answer: 2
+      - id: "te-8282"
+        prompt: { en: "The notice asks you to make an appointment at this clinic.", hi: "नोटिस इसी क्लिनिक में अपॉइंटमेंट लेने को कहता है।" }
+        answer: true

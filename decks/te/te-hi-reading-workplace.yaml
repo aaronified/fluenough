@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-workplace"
+name: "पढ़ना: दफ़्तर का नोटिस"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक बैठक के बारे में दफ़्तर का नोटिस: उसका समय, किसे आना ज़रूरी है और ईमेल से किसी को क्या बताना है, इस यूनिट में सिखाए गए काम के शब्दों के साथ। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-office-notice"
+    title: "दफ़्तर का नोटिस"
+    sentences:
+      - text: "రేపు పది గంటలకు మీటింగ్ ఉంది."
+        reading: "rēpu padi gaṇṭalaku mīṭiṅg undi."
+        ipa: "reːpu pad̪i ɡaɳʈalaku miːʈiŋɡ und̪i"
+      - text: "ఈ సమావేశం అందరికీ తప్పనిసరి."
+        reading: "ī samāvēśaṁ andarikī tappanisari."
+        ipa: "iː samaːʋeːʃam and̪arikiː t̪appanisari"
+      - text: "సమావేశానికి రావాలి."
+        reading: "samāvēśāniki rāvāli."
+        ipa: "samaːʋeːʃaːniki raːʋaːli"
+      - text: "దయచేసి ఇమెయిల్‌లో తెలియజేయండి."
+        reading: "dayacēsi imeyillō teliyajēyaṇḍi."
+        ipa: "d̪ajatʃeːsi imejilloː t̪elijadʒeːjaɳɖi"
+    questions:
+      - id: "te-8246"
+        prompt: { en: "What time is the meeting?", hi: "बैठक कितने बजे है?" }
+        options:
+          - { en: "Nine o'clock", hi: "नौ बजे" }
+          - { en: "Twelve o'clock", hi: "बारह बजे" }
+          - { en: "Ten o'clock", hi: "दस बजे" }
+        answer: 3
+      - id: "te-8247"
+        prompt: { en: "Who must come to the meeting?", hi: "बैठक में किसे आना ज़रूरी है?" }
+        options:
+          - { en: "Everyone", hi: "सबको" }
+          - { en: "Nobody", hi: "किसी को नहीं" }
+          - { en: "Only the manager", hi: "सिर्फ़ मैनेजर को" }
+        answer: 1
+      - id: "te-8248"
+        prompt: { en: "The notice asks people to inform someone by email.", hi: "नोटिस लोगों से ईमेल से सूचना देने को कहता है।" }
+        answer: true

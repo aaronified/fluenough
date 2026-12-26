@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-body"
+name: "পড়া: শরীর"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পোস্টারে লেখা সহজ কিছু ব্যায়াম, আর তাতে শরীরের যে অঙ্গগুলো লাগে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-exercise-poster"
+    title: "সহজ ব্যায়াম"
+    sentences:
+      - text: "ప్రతి పొద్దున కొంచెం నడవండి."
+        reading: "prati podduna koñceṁ naḍavaṇḍi."
+        ipa: "prat̪i pod̪d̪una koɲtʃem naɖaʋaɳɖi"
+      - text: "మీ చేతులు మీ తల మీద ఉంచండి."
+        reading: "mī cētulu mī tala mīda uñcaṇḍi."
+        ipa: "miː tʃeːt̪ulu miː t̪ala miːd̪a uɲtʃaɳɖi"
+      - text: "కూర్చోండి."
+        reading: "kūrcōṇḍi."
+        ipa: "kuːrtʃoːɳɖi"
+      - text: "మళ్ళీ నిలబడండి."
+        reading: "maḷḷī nilabaḍaṇḍi."
+        ipa: "maɭɭiː nilabaɖaɳɖi"
+    questions:
+      - id: "te-8040"
+        prompt: { en: "Where should you put your hands?", bn: "হাত কোথায় রাখতে হবে?" }
+        options:
+          - { en: "On your head", bn: "মাথার উপর" }
+          - { en: "On your knees", bn: "হাঁটুর উপর" }
+          - { en: "In your pockets", bn: "পকেটে" }
+        answer: 1
+      - id: "te-8041"
+        prompt: { en: "What does the poster say to do after sitting down?", bn: "বসার পরে পোস্টারে কী করতে বলা হয়েছে?" }
+        options:
+          - { en: "Stand up again", bn: "আবার উঠে দাঁড়াতে" }
+          - { en: "Sing a song", bn: "গান গাইতে" }
+          - { en: "Lie down", bn: "শুয়ে পড়তে" }
+        answer: 1
+      - id: "te-8042"
+        prompt: { en: "The poster says to walk every evening.", bn: "পোস্টারে রোজ সন্ধ্যায় হাঁটতে বলা হয়েছে।" }
+        answer: false

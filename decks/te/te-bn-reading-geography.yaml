@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-geography"
+name: "পড়া: মানচিত্রের নীচের লেখা"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "অন্ধ্রপ্রদেশ আর তেলেঙ্গানা নিয়ে মানচিত্রের লেখা, তাদের পাশাপাশি অবস্থান, রাজধানী, একটা শহর আর একটা নদী, এই ইউনিটে শেখানো জায়গার শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-telugu-states-map"
+    title: "মানচিত্রের লেখা"
+    sentences:
+      - text: "ఆంధ్రప్రదేశ్ తెలంగాణ పక్కన ఉంది."
+        reading: "āndhrapradēś telaṅgāṇa pakkana undi."
+        ipa: "aːnd̪ʱraprad̪eːʃ t̪elaŋɡaːɳa pakkana und̪i"
+      - text: "హైదరాబాదు తెలంగాణ రాజధాని."
+        reading: "haidarābādu telaṅgāṇa rājadhāni."
+        ipa: "haid̪araːbaːd̪u t̪elaŋɡaːɳa raːdʒad̪ʱaːni"
+      - text: "విజయవాడ ఆంధ్రప్రదేశ్‌లో పెద్ద నగరం."
+        reading: "vijayavāḍa āndhrapradēślō pedda nagaraṁ."
+        ipa: "ʋidʒajaʋaːɖa aːnd̪ʱraprad̪eːʃloː ped̪d̪a naɡaram"
+      - text: "గోదావరి చాలా పొడవైన నది."
+        reading: "gōdāvari cālā poḍavaina nadi."
+        ipa: "ɡoːd̪aːʋari tʃaːlaː poɖaʋaina nad̪i"
+    questions:
+      - id: "te-8249"
+        prompt: { en: "What is the capital of Telangana?", bn: "তেলেঙ্গানার রাজধানী কী?" }
+        options:
+          - { en: "Vijayawada", bn: "বিজয়ওয়াড়া" }
+          - { en: "Hyderabad", bn: "হায়দরাবাদ" }
+          - { en: "Chennai", bn: "চেন্নাই" }
+        answer: 2
+      - id: "te-8250"
+        prompt: { en: "Which river is very long?", bn: "কোন নদীটা খুব লম্বা?" }
+        options:
+          - { en: "Yamuna", bn: "যমুনা" }
+          - { en: "Krishna", bn: "কৃষ্ণা" }
+          - { en: "Godavari", bn: "গোদাবরী" }
+        answer: 3
+      - id: "te-8251"
+        prompt: { en: "Vijayawada is in Telangana.", bn: "বিজয়ওয়াড়া তেলেঙ্গানায়।" }
+        answer: false

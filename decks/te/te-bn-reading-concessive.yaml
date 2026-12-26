@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-concessive"
+name: "পড়া: কঠিন একটা সিদ্ধান্ত"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "কঠিন একটা সিদ্ধান্ত নিয়ে ছোট লেখা: লেখক দুটো চাকরি পেয়েছেন, শহরের বেশি মাইনে আর গ্রামের প্রতি টান মিলিয়ে দেখেন, শেষে গ্রামেই যান, এই ইউনিটের হলেও বোঝানো রূপ (-ినా (-inā) / -న్నా (-nnā)) দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-a-hard-choice"
+    title: "কঠিন একটা সিদ্ধান্ত নিয়ে ছোট লেখা"
+    sentences:
+      - text: "నాకు రెండు ఉద్యోగాలు వచ్చాయి."
+        reading: "nāku reṇḍu udyōgālu vaccāyi."
+        ipa: "naːku reɳɖu ud̪joːɡaːlu ʋatʃtʃaːji"
+      - text: "పట్నంలో జీతం ఎక్కువ ఉన్నా, అక్కడ నాకు ఎవరూ లేరు."
+        reading: "paṭnaṁlō jītaṁ ekkuva unnā, akkaḍa nāku evarū lēru."
+        ipa: "paʈnamloː dʒiːt̪am ekkuʋa unnaː akkaɖa naːku eʋaruː leːru"
+      - text: "ఊరిలో జీతం తక్కువ అయినా, నాకు ఊరు ఇష్టం."
+        reading: "ūrilō jītaṁ takkuva ayinā, nāku ūru iṣṭaṁ."
+        ipa: "uːriloː dʒiːt̪am t̪akkuʋa ajinaː naːku uːru iʂʈam"
+      - text: "చివరికి నేను ఊరికి వెళ్ళాను."
+        reading: "civariki nēnu ūriki veḷḷānu."
+        ipa: "tʃiʋariki neːnu uːriki ʋeɭɭaːnu"
+    questions:
+      - id: "te-8443"
+        prompt: { en: "Where is the higher salary?", bn: "বেশি মাইনে কোথায়?" }
+        options:
+          - { en: "In the village", bn: "গ্রামে" }
+          - { en: "In the city", bn: "শহরে" }
+          - { en: "At home", bn: "বাড়িতে" }
+        answer: 2
+      - id: "te-8444"
+        prompt: { en: "The writer likes the village.", bn: "লেখকের গ্রাম পছন্দ।" }
+        answer: true
+      - id: "te-8445"
+        prompt: { en: "Where did the writer go in the end?", bn: "শেষে লেখক কোথায় গেলেন?" }
+        options:
+          - { en: "To the city", bn: "শহরে" }
+          - { en: "Abroad", bn: "বিদেশে" }
+          - { en: "To the village", bn: "গ্রামে" }
+        answer: 3

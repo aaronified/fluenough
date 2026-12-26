@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-illness"
+name: "পড়া: ওষুধের লেবেল"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ওষুধের একটা লেবেল: কটা, কতবার আর কোথায় রাখতে হবে, অসুখের শব্দ আর ভদ্র অনুরোধের রূপ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-medicine-label"
+    title: "ওষুধের লেবেল"
+    sentences:
+      - text: "ఈ మాత్ర రోజుకు రెండు తీసుకోండి."
+        reading: "ī mātra rōjuku reṇḍu tīsukōṇḍi."
+        ipa: "iː maːt̪ra roːdʒuku reɳɖu t̪iːsukoːɳɖi"
+      - text: "సిరప్ రోజుకు మూడుసార్లు తీసుకోండి."
+        reading: "sirap rōjuku mūḍusārlu tīsukōṇḍi."
+        ipa: "sirap roːdʒuku muːɖusaːrlu t̪iːsukoːɳɖi"
+      - text: "ఎక్కువ విశ్రాంతి తీసుకోండి."
+        reading: "ekkuva viśrānti tīsukōṇḍi."
+        ipa: "ekkuʋa ʋiʃraːnt̪i t̪iːsukoːɳɖi"
+      - text: "పిల్లలకు దూరంగా ఉంచండి."
+        reading: "pillalaku dūraṅgā uñcaṇḍi."
+        ipa: "pillalaku d̪uːraŋɡaː uɲtʃaɳɖi"
+    questions:
+      - id: "te-8129"
+        prompt: { en: "How many tablets a day?", bn: "দিনে কটা ট্যাবলেট?" }
+        options:
+          - { en: "One", bn: "একটা" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Three", bn: "তিনটে" }
+        answer: 2
+      - id: "te-8130"
+        prompt: { en: "The syrup is taken three times a day.", bn: "সিরাপ দিনে তিনবার খেতে হয়।" }
+        answer: true
+      - id: "te-8131"
+        prompt: { en: "Where should the medicine be kept?", bn: "ওষুধ কোথায় রাখতে হবে?" }
+        options:
+          - { en: "Away from children", bn: "বাচ্চাদের থেকে দূরে" }
+          - { en: "Near the children", bn: "বাচ্চাদের কাছে" }
+          - { en: "In the sun", bn: "রোদে" }
+        answer: 1

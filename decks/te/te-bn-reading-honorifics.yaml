@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-honorifics"
+name: "পড়া: একটা আনুষ্ঠানিক চিঠি আর তার শেষ"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা আনুষ্ঠানিক চিঠি আর তার শেষ: লেখক স্যারকে ভদ্রভাবে কুশল জিজ্ঞেস করেন, পাঠকের কাছে সাহায্য আর সময় চান, আর ধন্যবাদ জানিয়ে শেষ করেন। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-formal-letter"
+    title: "একটা আনুষ্ঠানিক চিঠি আর তার শেষ"
+    sentences:
+      - text: "సార్, మీరు ఎలా ఉన్నారు?"
+        reading: "sār, mīru elā unnāru?"
+        ipa: "saːr miːru elaː unnaːru"
+      - text: "మీరు నాకు సహాయం చేయండి."
+        reading: "mīru nāku sahāyaṁ cēyaṇḍi."
+        ipa: "miːru naːku sahaːjam tʃeːjaɳɖi"
+      - text: "నాకు సమయం ఇవ్వండి."
+        reading: "nāku samayaṁ ivvaṇḍi."
+        ipa: "naːku samajam iʋʋaɳɖi"
+      - text: "మీకు ధన్యవాదాలు సార్."
+        reading: "mīku dhanyavādālu sār."
+        ipa: "miːku d̪ʱanjaʋaːd̪aːlu saːr"
+    questions:
+      - id: "te-8529"
+        prompt: { en: "What does the letter ask the reader to do?", bn: "চিঠিতে পাঠককে কী করতে বলা হয়েছে?" }
+        options:
+          - { en: "To leave the room", bn: "ঘর থেকে বেরিয়ে যেতে" }
+          - { en: "To help the writer", bn: "লেখককে সাহায্য করতে" }
+          - { en: "To pay the bill", bn: "বিল মেটাতে" }
+        answer: 2
+      - id: "te-8530"
+        prompt: { en: "The letter does not thank the reader.", bn: "চিঠিতে পাঠককে ধন্যবাদ জানানো হয়নি।" }
+        answer: false
+      - id: "te-8531"
+        prompt: { en: "What does the letter say at the end?", bn: "চিঠির শেষে কী লেখা আছে?" }
+        options:
+          - { en: "Thank you, sir", bn: "ধন্যবাদ, স্যার" }
+          - { en: "Please come", bn: "দয়া করে আসবেন" }
+          - { en: "Good night", bn: "শুভরাত্রি" }
+        answer: 1

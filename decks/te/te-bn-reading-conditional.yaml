@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-conditional"
+name: "পড়া: ট্রেন দেরির মেসেজ"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ট্রেন দেরি নিয়ে ছোট একটা মেসেজ: ট্রেন দেরি হলে ফোন করতে বলা, ট্রেন দেরিতে আসছে, তাড়াতাড়ি পৌঁছতে এক্সপ্রেসে যাওয়া আর একটা ডিসপ্লে বোর্ড, এই ইউনিটে শেখানো যদি-র রূপ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-late-train"
+    title: "ট্রেন দেরির মেসেজ"
+    sentences:
+      - text: "రైలు ఆలస్యం అయితే నాకు కాల్ చేయండి."
+        reading: "railu ālasyaṁ ayitē nāku kāl cēyaṇḍi."
+        ipa: "railu aːlasjam ajit̪eː naːku kaːl tʃeːjaɳɖi"
+      - text: "రైలు ఆలస్యంగా వస్తోంది."
+        reading: "railu ālasyaṅgā vastōndi."
+        ipa: "railu aːlasjaŋɡaː ʋast̪oːnd̪i"
+      - text: "ఎక్స్‌ప్రెస్‌లో వెళ్తే త్వరగా చేరుకుంటాం."
+        reading: "ekspreslō veḷtē tvaragā cērukuṇṭāṁ."
+        ipa: "ekspresloː ʋeɭt̪eː t̪ʋaraɡaː tʃeːrukuɳʈaːm"
+      - text: "డిస్‌ప్లే మీద రైలు ఆలస్యం అని ఉంది."
+        reading: "ḍisplē mīda railu ālasyaṁ ani undi."
+        ipa: "ɖispleː miːd̪a railu aːlasjam ani und̪i"
+    questions:
+      - id: "te-8320"
+        prompt: { en: "What should the reader do if the train is late?", bn: "ট্রেন দেরি করলে পাঠককে কী করতে হবে?" }
+        options:
+          - { en: "Call the writer", bn: "লেখককে ফোন করা" }
+          - { en: "Wait at the station", bn: "স্টেশনে অপেক্ষা করা" }
+          - { en: "Cancel the trip", bn: "যাওয়া বাতিল করা" }
+        answer: 1
+      - id: "te-8321"
+        prompt: { en: "The train is coming late.", bn: "ট্রেন দেরিতে আসছে।" }
+        answer: true
+      - id: "te-8322"
+        prompt: { en: "What does the message say about going by express?", bn: "এক্সপ্রেসে যাওয়া নিয়ে মেসেজে কী বলা আছে?" }
+        options:
+          - { en: "It is slow", bn: "এটা ধীরে চলে" }
+          - { en: "It gets you there quickly", bn: "এতে তাড়াতাড়ি পৌঁছনো যায়" }
+          - { en: "It is cancelled", bn: "এটা বাতিল হয়েছে" }
+        answer: 2

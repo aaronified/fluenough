@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-health"
+name: "পড়া: ক্লিনিকের নোটিস"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ক্লিনিকের একটা নোটিস: জরুরি অবস্থায় কী করতে হবে, দাঁতের ডাক্তার দেখানো, দিনে দু'বার মলম লাগানো আর অ্যাপয়েন্টমেন্ট নেওয়া, এই ইউনিটে শেখানো স্বাস্থ্যের শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-clinic-notice"
+    title: "ক্লিনিকের নোটিস"
+    sentences:
+      - text: "అత్యవసరం అయితే అంబులెన్స్ పిలవండి."
+        reading: "atyavasaraṁ ayitē ambulens pilavaṇḍi."
+        ipa: "at̪jaʋasaram ajit̪eː ambulens pilaʋaɳɖi"
+      - text: "దంతవైద్యుడిని కలవండి."
+        reading: "dantavaidyuḍini kalavaṇḍi."
+        ipa: "d̪ant̪aʋaid̪juɖini kalaʋaɳɖi"
+      - text: "రోజుకు రెండుసార్లు ఈ లేపనం రాయండి."
+        reading: "rōjuku reṇḍusārlu ī lēpanaṁ rāyaṇḍi."
+        ipa: "roːdʒuku reɳɖusaːrlu iː leːpanam raːjaɳɖi"
+      - text: "దయచేసి ఇక్కడ అపాయింట్‌మెంట్ తీసుకోండి."
+        reading: "dayacēsi ikkaḍa apāyiṇṭmeṇṭ tīsukōṇḍi."
+        ipa: "d̪ajatʃeːsi ikkaɖa apaːjiɳʈmeɳʈ t̪iːsukoːɳɖi"
+    questions:
+      - id: "te-8280"
+        prompt: { en: "What should you do in an emergency?", bn: "জরুরি অবস্থায় কী করতে হবে?" }
+        options:
+          - { en: "Call an ambulance", bn: "অ্যাম্বুলেন্স ডাকা" }
+          - { en: "Wait until tomorrow", bn: "কাল পর্যন্ত অপেক্ষা করা" }
+          - { en: "Write a letter", bn: "চিঠি লেখা" }
+        answer: 1
+      - id: "te-8281"
+        prompt: { en: "How often should you apply the ointment?", bn: "মলমটা কতবার লাগাতে হবে?" }
+        options:
+          - { en: "Once a week", bn: "সপ্তাহে একবার" }
+          - { en: "Twice a day", bn: "দিনে দু'বার" }
+          - { en: "Once a day", bn: "দিনে একবার" }
+        answer: 2
+      - id: "te-8282"
+        prompt: { en: "The notice asks you to make an appointment at this clinic.", bn: "নোটিসে এই ক্লিনিকে অ্যাপয়েন্টমেন্ট নিতে বলা হয়েছে।" }
+        answer: true

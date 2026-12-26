@@ -1,0 +1,44 @@
+schema: 1
+id: "te-hi-reading-emergencies"
+name: "पढ़ना: इमारत में सुरक्षा का नोटिस"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक इमारत में लगा सुरक्षा का नोटिस: आग लगे तो किस रास्ते से निकलें, लिफ़्ट न लें, सायरन बजे तो क्या करें, और कोई खतरे में हो तो फ़ोन करें। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-safety-notice"
+    title: "इमारत में सुरक्षा का नोटिस"
+    sentences:
+      - text: "అగ్నిప్రమాదం జరిగితే మెట్ల ద్వారా బయటకు వెళ్ళండి."
+        reading: "agnipramādaṁ jarigitē meṭla dvārā bayaṭaku veḷḷaṇḍi."
+        ipa: "aɡnipramaːd̪am dʒariɡit̪eː meʈla d̪ʋaːraː bajaʈaku ʋeɭɭaɳɖi"
+      - text: "అగ్నిప్రమాదం జరిగితే లిఫ్ట్‌లో వెళ్ళకండి."
+        reading: "agnipramādaṁ jarigitē liphṭlō veḷḷakaṇḍi."
+        ipa: "aɡnipramaːd̪am dʒariɡit̪eː lipʰʈloː ʋeɭɭakaɳɖi"
+      - text: "సైరన్ వినిపిస్తే వెంటనే సురక్షిత స్థలానికి వెళ్ళండి."
+        reading: "sairan vinipistē veṇṭanē surakṣita sthalāniki veḷḷaṇḍi."
+        ipa: "sairan ʋinipist̪eː ʋeɳʈaneː surakʂit̪a st̪ʰalaːniki ʋeɭɭaɳɖi"
+      - text: "ఎవరైనా ఆపదలో ఉంటే ఫోన్ చేయండి."
+        reading: "evarainā āpadalō uṇṭē phōn cēyaṇḍi."
+        ipa: "eʋarainaː aːpad̪aloː uɳʈeː pʰoːn tʃeːjaɳɖi"
+    questions:
+      - id: "te-8483"
+        prompt: { en: "What should you use to go out of the building in a fire?", hi: "आग लगे तो इमारत से बाहर किस रास्ते से जाना चाहिए?" }
+        options:
+          - { en: "The lift", hi: "लिफ़्ट" }
+          - { en: "The balcony", hi: "बालकनी" }
+          - { en: "The stairs", hi: "सीढ़ियाँ" }
+        answer: 3
+      - id: "te-8484"
+        prompt: { en: "The notice says to take the lift in a fire.", hi: "नोटिस आग लगने पर लिफ़्ट से जाने को कहता है।" }
+        answer: false
+      - id: "te-8485"
+        prompt: { en: "What should you do when you hear the siren?", hi: "सायरन सुनाई दे तो क्या करना चाहिए?" }
+        options:
+          - { en: "Sit down and wait", hi: "बैठकर इंतज़ार करें" }
+          - { en: "Go to a safe place at once", hi: "तुरंत सुरक्षित जगह पर जाएँ" }
+          - { en: "Call a friend", hi: "किसी दोस्त को फ़ोन करें" }
+        answer: 2

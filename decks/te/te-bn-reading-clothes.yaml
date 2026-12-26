@@ -1,0 +1,43 @@
+schema: 1
+id: "te-bn-reading-clothes"
+name: "পড়া: জামাকাপড় আর দোকানের বোর্ড"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা কাপড়ের দোকানের বোর্ড, তাতে অফারের কথা লেখা। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-shop-sign"
+    title: "কাপড়ের দোকানের বোর্ড"
+    sentences:
+      - text: "అన్ని చీరలు సగం ధర!"
+        reading: "anni cīralu sagaṁ dhara!"
+        ipa: "anni tʃiːralu saɡam d̪ʱara"
+      - text: "ఎరుపు, నీలం, తెలుపు చొక్కాలు తక్కువ ధర!"
+        reading: "erupu, nīlaṁ, telupu cokkālu takkuva dhara!"
+        ipa: "erupu niːlam t̪elupu tʃokkaːlu t̪akkuʋa d̪ʱara"
+      - text: "బూట్లు ఇప్పుడు కొనండి!"
+        reading: "būṭlu ippuḍu konaṇḍi!"
+        ipa: "buːʈlu ippuɖu konaɳɖi"
+      - text: "టోపీలు ఇక్కడ కొనండి!"
+        reading: "ṭōpīlu ikkaḍa konaṇḍi!"
+        ipa: "ʈoːpiːlu ikkaɖa konaɳɖi"
+    questions:
+      - id: "te-8055"
+        prompt: { en: "Which clothes are half price?", bn: "কোন পোশাক অর্ধেক দামে?" }
+        options:
+          - { en: "Saris", bn: "শাড়ি" }
+          - { en: "Shoes", bn: "জুতো" }
+          - { en: "Caps", bn: "টুপি" }
+        answer: 1
+      - id: "te-8056"
+        prompt: { en: "What colours are the shirts?", bn: "জামাগুলো কী কী রঙের?" }
+        options:
+          - { en: "Red, blue and white", bn: "লাল, নীল আর সাদা" }
+          - { en: "Black and pink", bn: "কালো আর গোলাপি" }
+        answer: 1
+      - id: "te-8057"
+        prompt: { en: "The sign says to buy shoes now.", bn: "বোর্ডে এখনই জুতো কিনতে বলা হয়েছে।" }
+        answer: true

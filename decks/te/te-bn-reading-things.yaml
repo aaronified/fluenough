@@ -1,0 +1,76 @@
+schema: 1
+id: "te-bn-reading-things"
+name: "পড়া: নানা জিনিস আর চা বানানো"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাস স্ট্যান্ডে পড়ে পাওয়া জিনিসের তালিকা, আর চা বানানোর ছোট একটা কার্ড। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-lost-property-list"
+    title: "বাস স্ট্যান্ডে পড়ে পাওয়া জিনিস"
+    sentences:
+      - text: "బస్టాండ్‌లో ఒక సంచి ఉంది."
+        reading: "basṭāṇḍlō oka sañci undi."
+        ipa: "basʈaːɳɖloː oka saɲtʃi und̪i"
+      - text: "ఒక గొడుగు ఉంది."
+        reading: "oka goḍugu undi."
+        ipa: "oka ɡoɖuɡu und̪i"
+      - text: "ఒక ఫోన్ ఉంది."
+        reading: "oka phōn undi."
+        ipa: "oka pʰoːn und̪i"
+      - text: "ఒక గడియారం ఉంది."
+        reading: "oka gaḍiyāraṁ undi."
+        ipa: "oka ɡaɖijaːram und̪i"
+    questions:
+      - id: "te-8046"
+        prompt: { en: "How many items are on the list?", bn: "তালিকায় কটা জিনিস আছে?" }
+        options:
+          - { en: "Three", bn: "তিনটে" }
+          - { en: "Four", bn: "চারটে" }
+          - { en: "Five", bn: "পাঁচটা" }
+        answer: 2
+      - id: "te-8047"
+        prompt: { en: "Where is the bag?", bn: "ব্যাগটা কোথায়?" }
+        options:
+          - { en: "At the bus stand", bn: "বাস স্ট্যান্ডে" }
+          - { en: "At the market", bn: "বাজারে" }
+          - { en: "At the school", bn: "স্কুলে" }
+        answer: 1
+      - id: "te-8048"
+        prompt: { en: "The list has a watch.", bn: "তালিকায় একটা ঘড়ি আছে।" }
+        answer: true
+  - id: "te-how-to-card"
+    title: "চা কীভাবে বানায়"
+    sentences:
+      - text: "ఒక గిన్నెలో నీళ్ళు పెట్టండి."
+        reading: "oka ginnelō nīḷḷu peṭṭaṇḍi."
+        ipa: "oka ɡinneloː niːɭɭu peʈʈaɳɖi"
+      - text: "పాలు, పంచదార, ఒక చెంచా టీ పొడి వేయండి."
+        reading: "pālu, pañcadāra, oka ceñcā ṭī poḍi vēyaṇḍi."
+        ipa: "paːlu paɲtʃad̪aːra oka tʃeɲtʃaː ʈiː poɖi ʋeːjaɳɖi"
+      - text: "అంతా బాగా కలపండి."
+        reading: "antā bāgā kalapaṇḍi."
+        ipa: "ant̪aː baːɡaː kalapaɳɖi"
+      - text: "ఒక కప్పు టీ తీసుకోండి."
+        reading: "oka kappu ṭī tīsukōṇḍi."
+        ipa: "oka kappu ʈiː t̪iːsukoːɳɖi"
+    questions:
+      - id: "te-8049"
+        prompt: { en: "What goes in the pot first?", bn: "হাঁড়িতে প্রথমে কী দিতে হয়?" }
+        options:
+          - { en: "Water", bn: "জল" }
+          - { en: "Milk", bn: "দুধ" }
+          - { en: "Tea powder", bn: "চা পাতা" }
+        answer: 1
+      - id: "te-8050"
+        prompt: { en: "Which of these is added with the milk?", bn: "দুধের সঙ্গে নীচের কোনটা দেওয়া হয়?" }
+        options:
+          - { en: "Sugar", bn: "চিনি" }
+          - { en: "Lemon", bn: "লেবু" }
+        answer: 1
+      - id: "te-8051"
+        prompt: { en: "The card says to add salt.", bn: "কার্ডে নুন দিতে বলা হয়েছে।" }
+        answer: false

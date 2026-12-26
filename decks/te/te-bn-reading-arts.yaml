@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-arts"
+name: "পড়া: ছবির প্রদর্শনীর নোটিস"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "শনিবার একটা গ্যালারিতে ছবির প্রদর্শনীর নোটিস: তাতে নতুন ছবি আছে, একটা ছবি এক চিত্রকরের আঁকা, আর সবাই আসতে পারেন। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-exhibition-notice"
+    title: "ছবির প্রদর্শনীর নোটিস"
+    sentences:
+      - text: "మా గ్యాలరీలో శనివారం ఒక ప్రదర్శన జరుగుతుంది."
+        reading: "mā gyālarīlō śanivāraṁ oka pradarśana jarugutundi."
+        ipa: "maː ɡjaːlariːloː ʃaniʋaːram oka prad̪arʃana dʒaruɡut̪und̪i"
+      - text: "ఈ ప్రదర్శనలో కొత్త చిత్రాలు ఉంటాయి."
+        reading: "ī pradarśanalō kotta citrālu uṇṭāyi."
+        ipa: "iː prad̪arʃanaloː kot̪t̪a tʃit̪raːlu uɳʈaːji"
+      - text: "ఈ చిత్రాన్ని ఒక చిత్రకారుడు గీశాడు."
+        reading: "ī citrānni oka citrakāruḍu gīśāḍu."
+        ipa: "iː tʃit̪raːnni oka tʃit̪rakaːruɖu ɡiːʃaːɖu"
+      - text: "అందరూ రావచ్చు."
+        reading: "andarū rāvaccu."
+        ipa: "and̪aruː raːʋatʃtʃu"
+    questions:
+      - id: "te-8406"
+        prompt: { en: "When is the exhibition?", bn: "প্রদর্শনী কবে?" }
+        options:
+          - { en: "On Sunday.", bn: "রবিবার।" }
+          - { en: "On Saturday.", bn: "শনিবার।" }
+          - { en: "Every day.", bn: "রোজ।" }
+        answer: 2
+      - id: "te-8407"
+        prompt: { en: "The exhibition has only old paintings.", bn: "প্রদর্শনীতে শুধু পুরনো ছবি আছে।" }
+        answer: false
+      - id: "te-8408"
+        prompt: { en: "Who can come to the exhibition?", bn: "প্রদর্শনীতে কারা আসতে পারেন?" }
+        options:
+          - { en: "Only artists.", bn: "শুধু শিল্পীরা।" }
+          - { en: "Only children.", bn: "শুধু ছোটরা।" }
+          - { en: "Everyone.", bn: "সবাই।" }
+        answer: 3

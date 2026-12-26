@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-sports"
+name: "পড়া: ম্যাচের রিপোর্ট"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা ক্রিকেট ম্যাচের ছোট রিপোর্ট: একটা জয়, তিনটে ছক্কা মারা এক খেলোয়াড়, স্টেডিয়ামে খুশি দর্শক, আর ম্যাচের পরে দেওয়া একটা ট্রফি। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-match-report"
+    title: "ছোট একটা ম্যাচ রিপোর্ট"
+    sentences:
+      - text: "నిన్న మా జట్టు క్రికెట్ మ్యాచ్ గెలిచింది."
+        reading: "ninna mā jaṭṭu krikeṭ myāc gelicindi."
+        ipa: "ninna maː dʒaʈʈu krikeʈ mjaːtʃ ɡelitʃind̪i"
+      - text: "మా ఆటగాడు మూడు సిక్సర్లు కొట్టాడు."
+        reading: "mā āṭagāḍu mūḍu siksarlu koṭṭāḍu."
+        ipa: "maː aːʈaɡaːɖu muːɖu siksarlu koʈʈaːɖu"
+      - text: "ప్రేక్షకులు స్టేడియంలో చాలా సంతోషంగా ఉన్నారు."
+        reading: "prēkṣakulu sṭēḍiyamlō cālā santōṣaṅgā unnāru."
+        ipa: "preːkʂakulu sʈeːɖijamloː tʃaːlaː sant̪oːʂaŋɡaː unnaːru"
+      - text: "మ్యాచ్ తర్వాత మా ఆటగాడికి ట్రోఫీ ఇచ్చారు."
+        reading: "myāc tarvāta mā āṭagāḍiki ṭrōphī iccāru."
+        ipa: "mjaːtʃ t̪arʋaːt̪a maː aːʈaɡaːɖiki ʈroːpʰiː itʃtʃaːru"
+    questions:
+      - id: "te-8446"
+        prompt: { en: "How many sixes did the player hit?", bn: "খেলোয়াড়টি কটা ছক্কা মেরেছিলেন?" }
+        options:
+          - { en: "Three", bn: "তিনটে" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Four", bn: "চারটে" }
+        answer: 1
+      - id: "te-8447"
+        prompt: { en: "The team lost the match.", bn: "দল ম্যাচটা হেরেছে।" }
+        answer: false
+      - id: "te-8448"
+        prompt: { en: "What was given to the player after the match?", bn: "ম্যাচের পরে খেলোয়াড়টিকে কী দেওয়া হয়?" }
+        options:
+          - { en: "A ticket", bn: "একটা টিকিট" }
+          - { en: "A trophy", bn: "একটা ট্রফি" }
+          - { en: "A bat", bn: "একটা ব্যাট" }
+        answer: 2

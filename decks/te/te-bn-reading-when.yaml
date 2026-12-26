@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-when"
+name: "পড়া: নিয়মের তালিকা"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "কোনও কিছু ঘটলে কী করতে হবে আর কী করা যাবে না, তা নিয়ে চারটে ছোট বাক্যের নিয়মের তালিকা, এই ইউনিটে শেখানো -ppuḍu রূপ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-rule-sheet"
+    title: "নিয়মের তালিকা"
+    sentences:
+      - text: "గంట కొట్టినప్పుడు ఈ పని చేయండి."
+        reading: "gaṇṭa koṭṭinappuḍu ī pani cēyaṇḍi."
+        ipa: "ɡaɳʈa koʈʈinappuɖu iː pani tʃeːjaɳɖi"
+      - text: "బడికి వెళ్ళేటప్పుడు తలుపు మూయండి."
+        reading: "baḍiki veḷḷēṭappuḍu talupu mūyaṇḍi."
+        ipa: "baɖiki ʋeɭɭeːʈappuɖu t̪alupu muːjaɳɖi"
+      - text: "వర్షం పడినప్పుడు ఇంట్లో ఉండండి."
+        reading: "varṣaṁ paḍinappuḍu iṇṭlō uṇḍaṇḍi."
+        ipa: "ʋarʂam paɖinappuɖu iɳʈloː uɳɖaɳɖi"
+      - text: "నేను తినేటప్పుడు టీవీ చూడను."
+        reading: "nēnu tinēṭappuḍu ṭīvī cūḍanu."
+        ipa: "neːnu t̪ineːʈappuɖu ʈiːʋiː tʃuːɖanu"
+    questions:
+      - id: "te-8240"
+        prompt: { en: "When should you do this work?", bn: "এই কাজটা কখন করতে হবে?" }
+        options:
+          - { en: "When it rains", bn: "বৃষ্টি পড়লে" }
+          - { en: "When you go to school", bn: "স্কুলে যাওয়ার সময়" }
+          - { en: "When the bell rings", bn: "ঘণ্টা বাজলে" }
+        answer: 3
+      - id: "te-8241"
+        prompt: { en: "What should you do when it rains?", bn: "বৃষ্টি পড়লে কী করতে হবে?" }
+        options:
+          - { en: "Stay at home", bn: "বাড়িতে থাকা" }
+          - { en: "Call someone", bn: "কাউকে ফোন করা" }
+          - { en: "Go to school", bn: "স্কুলে যাওয়া" }
+        answer: 1
+      - id: "te-8242"
+        prompt: { en: "You should close the door when you go to school.", bn: "স্কুলে যাওয়ার সময় দরজা বন্ধ করতে হবে।" }
+        answer: true

@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-emphasis"
+name: "পড়া: বিজ্ঞাপনের ছোট স্লোগান"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "জোর দেওয়ার শব্দ idē, entō, tappakuṇḍā, asalu আর ippuḍē দিয়ে বিজ্ঞাপনের ছোট স্লোগান: ভালো সময়, দারুণ স্বাদ, অবশ্যই চেখে দেখুন, এক্ষুনি কিনুন, আর সত্যিই ভালো। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-advert-slogans"
+    title: "বিজ্ঞাপনের ছোট স্লোগান"
+    sentences:
+      - text: "ఇదే మంచి సమయం."
+        reading: "idē mañci samayaṁ."
+        ipa: "id̪eː maɲtʃi samajam"
+      - text: "ఎంతో రుచి, తప్పకుండా ప్రయత్నించండి."
+        reading: "entō ruci, tappakuṇḍā prayatniñcaṇḍi."
+        ipa: "ent̪oː rutʃi t̪appakuɳɖaː prajat̪niɲtʃaɳɖi"
+      - text: "ఇప్పుడే కొనండి."
+        reading: "ippuḍē konaṇḍi."
+        ipa: "ippuɖeː konaɳɖi"
+      - text: "ఇది అసలు మంచిది."
+        reading: "idi asalu mañcidi."
+        ipa: "id̪i asalu maɲtʃid̪i"
+    questions:
+      - id: "te-8486"
+        prompt: { en: "What does the first slogan say?", bn: "প্রথম স্লোগানটা কী বলছে?" }
+        options:
+          - { en: "This is the wrong time.", bn: "এটা ভুল সময়।" }
+          - { en: "This is a good time.", bn: "এটা ভালো সময়।" }
+          - { en: "This is the last time.", bn: "এটাই শেষ সময়।" }
+        answer: 2
+      - id: "te-8487"
+        prompt: { en: "The advert says the product is not good at all.", bn: "বিজ্ঞাপনে বলা হয়েছে জিনিসটা একেবারেই ভালো নয়।" }
+        answer: false
+      - id: "te-8488"
+        prompt: { en: "What does the second slogan say about the taste?", bn: "দ্বিতীয় স্লোগান স্বাদ নিয়ে কী বলছে?" }
+        options:
+          - { en: "It is very tasty.", bn: "খেতে দারুণ।" }
+          - { en: "It is very old.", bn: "খুব পুরনো।" }
+          - { en: "It is very cheap.", bn: "খুব সস্তা।" }
+        answer: 1

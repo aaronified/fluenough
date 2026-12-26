@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-travel"
+name: "পড়া: বেড়ানোর পরিকল্পনা"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বেড়াতে যাওয়ার ছোট পরিকল্পনা: কবে শুরু, কত রাত থাকা, কখন রওনা আর কোন শহরগুলো দেখা, এই ইউনিটে শেখানো বেড়ানোর শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-itinerary"
+    title: "বেড়ানোর পরিকল্পনা"
+    sentences:
+      - text: "మా పర్యటన వచ్చే వారం మొదలవుతుంది."
+        reading: "mā paryaṭana vaccē vāraṁ modalavutundi."
+        ipa: "maː parjaʈana ʋatʃtʃeː ʋaːram mod̪alaʋut̪und̪i"
+      - text: "మా బస రెండు రాత్రులు."
+        reading: "mā basa reṇḍu rātrulu."
+        ipa: "maː basa reɳɖu raːt̪rulu"
+      - text: "షెడ్యూల్ ప్రకారం మేము ఎనిమిది గంటలకు బయలుదేరుతాము."
+        reading: "ṣeḍyūl prakāraṁ mēmu enimidi gaṇṭalaku bayaludērutāmu."
+        ipa: "ʂeɖjuːl prakaːram meːmu enimid̪i ɡaɳʈalaku bajalud̪eːrut̪aːmu"
+      - text: "ఈ పర్యటనలో మేము మూడు నగరాలు చూస్తాము."
+        reading: "ī paryaṭanalō mēmu mūḍu nagarālu cūstāmu."
+        ipa: "iː parjaʈanaloː meːmu muːɖu naɡaraːlu tʃuːst̪aːmu"
+    questions:
+      - id: "te-8323"
+        prompt: { en: "How many nights is the stay?", bn: "কত রাত থাকা হবে?" }
+        options:
+          - { en: "One", bn: "এক রাত" }
+          - { en: "Two", bn: "দুই রাত" }
+          - { en: "Four", bn: "চার রাত" }
+        answer: 2
+      - id: "te-8324"
+        prompt: { en: "The trip includes four cities.", bn: "এই সফরে চারটে শহর আছে।" }
+        answer: false
+      - id: "te-8325"
+        prompt: { en: "What time do they leave?", bn: "তাঁরা কটায় রওনা দেন?" }
+        options:
+          - { en: "Seven o'clock", bn: "সাতটায়" }
+          - { en: "Nine o'clock", bn: "নটায়" }
+          - { en: "Eight o'clock", bn: "আটটায়" }
+        answer: 3

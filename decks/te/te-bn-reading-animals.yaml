@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-animals"
+name: "পড়া: চিড়িয়াখানার বোর্ড"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "চিড়িয়াখানার একটা বোর্ড, তাতে কোন প্রাণী কী খায় লেখা, এই ইউনিট পর্যন্ত শেখানো প্রাণী আর খাবারের শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-zoo-board"
+    title: "চিড়িয়াখানার বোর্ড"
+    sentences:
+      - text: "కోతి అరటిపండు తింటుంది."
+        reading: "kōti araṭipaṇḍu tiṇṭundi."
+        ipa: "koːt̪i araʈipaɳɖu t̪iɳʈund̪i"
+      - text: "పిల్లి చేప తింటుంది."
+        reading: "pilli cēpa tiṇṭundi."
+        ipa: "pilli tʃeːpa t̪iɳʈund̪i"
+      - text: "పులి మాంసం తింటుంది."
+        reading: "puli māṁsaṁ tiṇṭundi."
+        ipa: "puli maːmsam t̪iɳʈund̪i"
+      - text: "చిలుక పండు తింటుంది."
+        reading: "ciluka paṇḍu tiṇṭundi."
+        ipa: "tʃiluka paɳɖu t̪iɳʈund̪i"
+    questions:
+      - id: "te-8083"
+        prompt: { en: "What does the monkey eat?", bn: "বাঁদর কী খায়?" }
+        options:
+          - { en: "Banana", bn: "কলা" }
+          - { en: "Fish", bn: "মাছ" }
+          - { en: "Meat", bn: "মাংস" }
+        answer: 1
+      - id: "te-8084"
+        prompt: { en: "Which animal eats fish?", bn: "কোন প্রাণী মাছ খায়?" }
+        options:
+          - { en: "Tiger", bn: "বাঘ" }
+          - { en: "Cat", bn: "বিড়াল" }
+          - { en: "Parrot", bn: "টিয়া" }
+        answer: 2
+      - id: "te-8085"
+        prompt: { en: "The tiger eats meat.", bn: "বাঘ মাংস খায়।" }
+        answer: true

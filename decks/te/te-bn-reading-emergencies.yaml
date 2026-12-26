@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-emergencies"
+name: "পড়া: একটা বাড়ির নিরাপত্তার নোটিস"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা বাড়ির নিরাপত্তার নোটিস: আগুন লাগলে কোন পথে বেরোতে হবে, লিফটে না ওঠা, সাইরেন বাজলে কী করতে হবে, আর কেউ বিপদে পড়লে ফোন করা। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-safety-notice"
+    title: "একটা বাড়ির নিরাপত্তার নোটিস"
+    sentences:
+      - text: "అగ్నిప్రమాదం జరిగితే మెట్ల ద్వారా బయటకు వెళ్ళండి."
+        reading: "agnipramādaṁ jarigitē meṭla dvārā bayaṭaku veḷḷaṇḍi."
+        ipa: "aɡnipramaːd̪am dʒariɡit̪eː meʈla d̪ʋaːraː bajaʈaku ʋeɭɭaɳɖi"
+      - text: "అగ్నిప్రమాదం జరిగితే లిఫ్ట్‌లో వెళ్ళకండి."
+        reading: "agnipramādaṁ jarigitē liphṭlō veḷḷakaṇḍi."
+        ipa: "aɡnipramaːd̪am dʒariɡit̪eː lipʰʈloː ʋeɭɭakaɳɖi"
+      - text: "సైరన్ వినిపిస్తే వెంటనే సురక్షిత స్థలానికి వెళ్ళండి."
+        reading: "sairan vinipistē veṇṭanē surakṣita sthalāniki veḷḷaṇḍi."
+        ipa: "sairan ʋinipist̪eː ʋeɳʈaneː surakʂit̪a st̪ʰalaːniki ʋeɭɭaɳɖi"
+      - text: "ఎవరైనా ఆపదలో ఉంటే ఫోన్ చేయండి."
+        reading: "evarainā āpadalō uṇṭē phōn cēyaṇḍi."
+        ipa: "eʋarainaː aːpad̪aloː uɳʈeː pʰoːn tʃeːjaɳɖi"
+    questions:
+      - id: "te-8483"
+        prompt: { en: "What should you use to go out of the building in a fire?", bn: "আগুন লাগলে বাড়ি থেকে বেরোতে কী ব্যবহার করতে হবে?" }
+        options:
+          - { en: "The lift", bn: "লিফট" }
+          - { en: "The balcony", bn: "বারান্দা" }
+          - { en: "The stairs", bn: "সিঁড়ি" }
+        answer: 3
+      - id: "te-8484"
+        prompt: { en: "The notice says to take the lift in a fire.", bn: "নোটিসে আগুন লাগলে লিফট ব্যবহার করতে বলা হয়েছে।" }
+        answer: false
+      - id: "te-8485"
+        prompt: { en: "What should you do when you hear the siren?", bn: "সাইরেন শুনলে কী করতে হবে?" }
+        options:
+          - { en: "Sit down and wait", bn: "বসে অপেক্ষা করা" }
+          - { en: "Go to a safe place at once", bn: "সঙ্গে সঙ্গে নিরাপদ জায়গায় চলে যাওয়া" }
+          - { en: "Call a friend", bn: "কোনও বন্ধুকে ফোন করা" }
+        answer: 2

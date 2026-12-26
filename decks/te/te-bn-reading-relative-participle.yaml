@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-relative-participle"
+name: "পড়া: দোকানের রিভিউ"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা দোকানের চারটে ছোট রিভিউ: একটা জামা, সাহায্য করা একটা মেয়ে আর কর্মীরা, এই ইউনিটে শেখানো ক্রিয়ার সম্বন্ধবাচক রূপ দিয়ে: -ina দিয়ে শেষ হওয়া অতীত রূপ আর -e দিয়ে শেষ হওয়া বর্তমান রূপ। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-shop-reviews"
+    title: "দোকানের রিভিউ"
+    sentences:
+      - text: "నేను కొన్న చొక్కా బాగా ఉంది."
+        reading: "nēnu konna cokkā bāgā undi."
+        ipa: "neːnu konna tʃokkaː baːɡaː und̪i"
+      - text: "నాకు సహాయం చేసిన అమ్మాయి చాలా మంచి అమ్మాయి."
+        reading: "nāku sahāyaṁ cēsina ammāyi cālā mañci ammāyi."
+        ipa: "naːku sahaːjam tʃeːsina ammaːji tʃaːlaː maɲtʃi ammaːji"
+      - text: "ఈ దుకాణంలో అమ్మిన చొక్కా ధర తక్కువ."
+        reading: "ī dukāṇaṁlō ammina cokkā dhara takkuva."
+        ipa: "iː d̪ukaːɳamloː ammina tʃokkaː d̪ʱara t̪akkuʋa"
+      - text: "ఇక్కడ పని చేసే వాళ్ళు త్వరగా సహాయం చేస్తారు."
+        reading: "ikkaḍa pani cēsē vāḷḷu tvaragā sahāyaṁ cēstāru."
+        ipa: "ikkaɖa pani tʃeːseː ʋaːɭɭu t̪ʋaraɡaː sahaːjam tʃeːst̪aːru"
+    questions:
+      - id: "te-8286"
+        prompt: { en: "What does one review say about the shirt?", bn: "একটা রিভিউয়ে জামাটা নিয়ে কী বলা হয়েছে?" }
+        options:
+          - { en: "It is good", bn: "এটা ভালো" }
+          - { en: "It is torn", bn: "এটা ছেঁড়া" }
+          - { en: "It is expensive", bn: "এটা দামি" }
+        answer: 1
+      - id: "te-8287"
+        prompt: { en: "How is the price of the shirt sold in this shop?", bn: "এই দোকানে বিক্রি হওয়া জামার দাম কেমন?" }
+        options:
+          - { en: "High", bn: "বেশি" }
+          - { en: "Low", bn: "কম" }
+          - { en: "Not stated", bn: "বলা হয়নি" }
+        answer: 2
+      - id: "te-8288"
+        prompt: { en: "The people who work here are slow.", bn: "এখানে যাঁরা কাজ করেন তাঁরা ধীরগতির।" }
+        answer: false

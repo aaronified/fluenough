@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-verbs-3"
+name: "পড়া: ডায়েরির ছোট একটা পাতা"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "মুখ ধোয়া, ঘুম থেকে ওঠা, কাজ শেষ করা আর রোজ পড়াশোনা নিয়ে ডায়েরির ছোট লেখা, এই ইউনিটে শেখানো রোজকার কাজের ক্রিয়া দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-diary-entry"
+    title: "আমার দিন"
+    sentences:
+      - text: "నేను ఉదయం ముఖం కడుక్కుంటాను."
+        reading: "nēnu udayaṁ mukhaṁ kaḍukkuṇṭānu."
+        ipa: "neːnu ud̪ajam mukʰam kaɖukkuɳʈaːnu"
+      - text: "నేను ఆరు గంటలకు మేల్కొంటాను."
+        reading: "nēnu āru gaṇṭalaku mēlkoṇṭānu."
+        ipa: "neːnu aːru ɡaɳʈalaku meːlkoɳʈaːnu"
+      - text: "నేను ఈ రోజు పని ముగిస్తాను."
+        reading: "nēnu ī rōju pani mugistānu."
+        ipa: "neːnu iː roːdʒu pani muɡist̪aːnu"
+      - text: "నేను ప్రతిరోజూ ఒక గంట చదువుకుంటాను."
+        reading: "nēnu pratirōjū oka gaṇṭa caduvukuṇṭānu."
+        ipa: "neːnu prat̪iroːdʒuː oka ɡaɳʈa tʃad̪uʋukuɳʈaːnu"
+    questions:
+      - id: "te-8203"
+        prompt: { en: "What time does the writer wake up?", bn: "লেখক কটায় ঘুম থেকে ওঠেন?" }
+        options:
+          - { en: "Five o'clock", bn: "পাঁচটায়" }
+          - { en: "Six o'clock", bn: "ছ'টায়" }
+          - { en: "Seven o'clock", bn: "সাতটায়" }
+        answer: 2
+      - id: "te-8204"
+        prompt: { en: "What does the writer finish today?", bn: "লেখক আজ কী শেষ করবেন?" }
+        options:
+          - { en: "Work", bn: "কাজ" }
+          - { en: "A book", bn: "একটা বই" }
+          - { en: "The house", bn: "ঘরটা" }
+        answer: 1
+      - id: "te-8205"
+        prompt: { en: "The writer studies for two hours every day.", bn: "লেখক রোজ দু'ঘণ্টা পড়াশোনা করেন।" }
+        answer: false

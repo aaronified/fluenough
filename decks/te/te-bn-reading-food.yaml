@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-food"
+name: "পড়া: খাবারের মেনু বোর্ড"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পদ আর দাম লেখা একটা মেনু বোর্ড, এই ইউনিট পর্যন্ত শেখানো খাবারের শব্দ আর সংখ্যা দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-menu-board"
+    title: "মেনু বোর্ড"
+    sentences:
+      - text: "ఇడ్లీ పది రూపాయలు."
+        reading: "iḍlī padi rūpāyalu."
+        ipa: "iɖliː pad̪i ruːpaːjalu"
+      - text: "దోశ ఇరవై రూపాయలు."
+        reading: "dōśa iravai rūpāyalu."
+        ipa: "d̪oːʃa iraʋai ruːpaːjalu"
+      - text: "వడ పదిహేను రూపాయలు."
+        reading: "vaḍa padihēnu rūpāyalu."
+        ipa: "ʋaɖa pad̪iheːnu ruːpaːjalu"
+      - text: "టీ ఐదు రూపాయలు."
+        reading: "ṭī aidu rūpāyalu."
+        ipa: "ʈiː aid̪u ruːpaːjalu"
+    questions:
+      - id: "te-8012"
+        prompt: { en: "How much does the idli cost?", bn: "ইডলির দাম কত?" }
+        options:
+          - { en: "10 rupees", bn: "10 টাকা" }
+          - { en: "20 rupees", bn: "20 টাকা" }
+          - { en: "5 rupees", bn: "5 টাকা" }
+        answer: 1
+      - id: "te-8013"
+        prompt: { en: "Which dish costs 20 rupees?", bn: "কোন পদটার দাম 20 টাকা?" }
+        options:
+          - { en: "Dosa", bn: "দোসা" }
+          - { en: "Idli", bn: "ইডলি" }
+          - { en: "Tea", bn: "চা" }
+        answer: 1
+      - id: "te-8014"
+        prompt: { en: "The tea costs 5 rupees.", bn: "চায়ের দাম 5 টাকা।" }
+        answer: true

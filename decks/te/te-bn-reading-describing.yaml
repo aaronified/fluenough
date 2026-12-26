@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-describing"
+name: "পড়া: পোস্টকার্ড"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ঠান্ডা, তেষ্টা আর খাবার নিয়ে ছোট একটা পোস্টকার্ড, এই ইউনিট পর্যন্ত শেখানো বর্ণনা আর খাবারের শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-postcard"
+    title: "পোস্টকার্ড"
+    sentences:
+      - text: "ఇక్కడ ఈరోజు చాలా చలిగా ఉంది."
+        reading: "ikkaḍa īrōju cālā caligā undi."
+        ipa: "ikkaɖa iːroːdʒu tʃaːlaː tʃaliɡaː und̪i"
+      - text: "నాకు చాలా దాహంగా ఉంది."
+        reading: "nāku cālā dāhaṅgā undi."
+        ipa: "naːku tʃaːlaː d̪aːhaŋɡaː und̪i"
+      - text: "నేను ఇడ్లీ తింటాను."
+        reading: "nēnu iḍlī tiṇṭānu."
+        ipa: "neːnu iɖliː t̪iɳʈaːnu"
+      - text: "ఈ పండు ఖరీదైనది."
+        reading: "ī paṇḍu kharīdainadi."
+        ipa: "iː paɳɖu kʰariːd̪ainad̪i"
+    questions:
+      - id: "te-8080"
+        prompt: { en: "How is the weather here today?", bn: "আজ এখানে আবহাওয়া কেমন?" }
+        options:
+          - { en: "Cold", bn: "ঠান্ডা" }
+          - { en: "Hot", bn: "গরম" }
+          - { en: "Wet", bn: "ভেজা" }
+        answer: 1
+      - id: "te-8081"
+        prompt: { en: "What does the writer eat?", bn: "লেখক কী খান?" }
+        options:
+          - { en: "Idli", bn: "ইডলি" }
+          - { en: "Dosa", bn: "দোসা" }
+          - { en: "Rice", bn: "ভাত" }
+        answer: 1
+      - id: "te-8082"
+        prompt: { en: "The writer is very thirsty.", bn: "লেখকের খুব তেষ্টা পেয়েছে।" }
+        answer: true

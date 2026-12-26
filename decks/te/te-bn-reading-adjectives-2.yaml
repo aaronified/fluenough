@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-adjectives-2"
+name: "পড়া: ঘর ভাড়া দেওয়া হবে"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বড়, আলো-ভরা একটা ঘর ভাড়ার বিজ্ঞাপন, ভাড়া আর টাকা দেওয়ার কথা সহ, এই ইউনিটে শেখানো বিশেষণ আর শব্দ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-room-to-let"
+    title: "ঘর ভাড়া দেওয়া হবে"
+    sentences:
+      - text: "ఇది విశాలమైన గది."
+        reading: "idi viśālamaina gadi."
+        ipa: "id̪i ʋiʃaːlamaina ɡad̪i"
+      - text: "ఈ గది చాలా ప్రకాశవంతంగా ఉంది."
+        reading: "ī gadi cālā prakāśavantaṅgā undi."
+        ipa: "iː ɡad̪i tʃaːlaː prakaːʃaʋant̪aŋɡaː und̪i"
+      - text: "నెలవారీ అద్దె ఎంత?"
+        reading: "nelavārī adde enta?"
+        ipa: "nelaʋaːriː ad̪d̪e ent̪a"
+      - text: "ముందస్తు చెల్లింపు ఉంది."
+        reading: "mundastu cellimpu undi."
+        ipa: "mund̪ast̪u tʃellimpu und̪i"
+    questions:
+      - id: "te-8243"
+        prompt: { en: "What kind of room is it?", bn: "ঘরটা কেমন?" }
+        options:
+          - { en: "Narrow", bn: "সরু" }
+          - { en: "Dark", bn: "অন্ধকার" }
+          - { en: "Spacious", bn: "বড়সড়" }
+        answer: 3
+      - id: "te-8244"
+        prompt: { en: "What does the advert say about payment?", bn: "টাকা দেওয়া নিয়ে বিজ্ঞাপনে কী বলা আছে?" }
+        options:
+          - { en: "No payment is needed", bn: "কোনও টাকা দিতে হবে না" }
+          - { en: "The rent is free", bn: "ভাড়া লাগবে না" }
+          - { en: "There is an advance payment", bn: "অগ্রিম টাকা দিতে হবে" }
+        answer: 3
+      - id: "te-8245"
+        prompt: { en: "The room is very bright.", bn: "ঘরটায় খুব আলো।" }
+        answer: true

@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-adverbs"
+name: "পড়া: ক্রিয়া-বিশেষণ আর অভ্যাস"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "রোজকার অভ্যাস নিয়ে ছোট একটা সমীক্ষা, কতবার আর কখন বোঝানো ক্রিয়া-বিশেষণ দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-habit-survey"
+    title: "অভ্যাস নিয়ে সমীক্ষা"
+    sentences:
+      - text: "నేను ఎల్లప్పుడూ ఇంటికి వస్తాను."
+        reading: "nēnu ellappuḍū iṇṭiki vastānu."
+        ipa: "neːnu ellappuɖuː iɳʈiki ʋast̪aːnu"
+      - text: "నేను తరచుగా సినిమాకు వెళ్తాను."
+        reading: "nēnu taracugā sinimāku veḷtānu."
+        ipa: "neːnu t̪aratʃuɡaː sinimaːku ʋeɭt̪aːnu"
+      - text: "నేను కొన్నిసార్లు ఆలస్యంగా వస్తాను."
+        reading: "nēnu konnisārlu ālasyaṅgā vastānu."
+        ipa: "neːnu konnisaːrlu aːlasjaŋɡaː ʋast̪aːnu"
+      - text: "ఇది నా అలవాటు."
+        reading: "idi nā alavāṭu."
+        ipa: "id̪i naː alaʋaːʈu"
+    questions:
+      - id: "te-8000"
+        prompt: { en: "How often does the speaker go to the cinema?", bn: "বক্তা কত ঘনঘন সিনেমা দেখতে যান?" }
+        options:
+          - { en: "Often", bn: "প্রায়ই" }
+          - { en: "Never", bn: "কখনও না" }
+          - { en: "Every day", bn: "রোজ" }
+        answer: 1
+      - id: "te-8001"
+        prompt: { en: "How often does the speaker come home?", bn: "বক্তা কত ঘনঘন বাড়ি ফেরেন?" }
+        options:
+          - { en: "Always", bn: "সবসময়" }
+          - { en: "Never", bn: "কখনও না" }
+          - { en: "Sometimes", bn: "মাঝে মাঝে" }
+        answer: 1
+      - id: "te-8002"
+        prompt: { en: "The speaker sometimes comes late.", bn: "বক্তা মাঝে মাঝে দেরি করে আসেন।" }
+        answer: true

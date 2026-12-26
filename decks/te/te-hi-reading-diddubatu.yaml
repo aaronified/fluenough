@@ -1,0 +1,497 @@
+schema: 1
+id: "te-hi-reading-diddubatu"
+name: "पढ़ना: दिद्दुबाटु"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Diddubatu, by Gurajada Apparao (1910), in the public domain"
+description: "गुरजाडा अप्पाराव की कहानी दिद्दुबाटु (1910) के पाँच दृश्य, गुरुजाडलु (2012) में छपे पाठ से अक्षर-अक्षर उतारे गए, सवालों और पुराने शब्दों के मतलब के साथ। कहानी उस समय की किताबी तेलुगु में सुनाई गई है और इसके पात्र 1910 की बोलचाल की तेलुगु बोलते हैं: शब्दावली में आज के रूप दिए गए हैं। आधा अनुनासिक ఁ (a) आज बोला नहीं जाता, इसलिए रोमन लिप्यंतरण में इसे छोड़ दिया गया है। अभी तक तेलुगु बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "advanced", "unreviewed"]
+passages:
+  - id: "te-diddubatu-01"
+    title: "दरवाज़ा"
+    source: "Gurujadalu (MaNaSu Foundation, 2012), page 525"
+    sentences:
+      - text: "“తలుపు! తలుపు!”"
+        reading: "'talupu! talupu!'"
+        ipa: "t̪alupu t̪alupu"
+      - text: "తలుపు తెరవఁబడలేదు."
+        reading: "talupu teravabaḍalēdu."
+        ipa: "t̪alupu t̪eraʋabaɖaleːd̪u"
+      - text: "ఒక నిమిష మతఁడూరుకొనెను."
+        reading: "oka nimiṣa mataḍūrukonenu."
+        ipa: "oka nimiʂa mat̪aɖuːrukonenu"
+      - text: "గదిలోని గడియారము టింగుమని ఒంటిగంట కొట్టినది."
+        reading: "gadilōni gaḍiyāramu ṭiṅgumani oṇṭigaṇṭa koṭṭinadi."
+        ipa: "ɡad̪iloːni ɡaɖijaːramu ʈiŋɡumani oɳʈiɡaɳʈa koʈʈinad̪i"
+    glossary:
+      - word: "తెరవఁబడలేదు"
+        modern: "తెరవబడలేదు"
+        reading: "teravabaḍalēdu"
+        ipa: "t̪eraʋabaɖaleːd̪u"
+        meaning: { en: "was not opened", hi: "नहीं खोला गया" }
+        note: { en: "the half-nasal ఁ (a) is no longer written; in speech, తలుపు తెరుచుకోలేదు (talupu terucukōlēdu), the door didn't open", hi: "आधा अनुनासिक ఁ (a) अब लिखा नहीं जाता; बोलचाल में తలుపు తెరుచుకోలేదు (talupu terucukōlēdu), दरवाज़ा नहीं खुला" }
+      - word: "నిమిష మతఁడూరుకొనెను"
+        modern: "నిమిషం అతను ఊరుకున్నాడు"
+        reading: "nimiṣam atanu ūrukunnāḍu"
+        ipa: "nimiʂam at̪anu uːrukunnaːɖu"
+        meaning: { en: "for a minute he kept still", hi: "एक मिनट तक वह चुप रहा" }
+        note: { en: "bookish: నిమిషము (nimiṣamu), అతఁడు (ataḍu) and ఊరుకొనెను (ūrukonenu) run together", hi: "किताबी रूप: నిమిషము (nimiṣamu), అతఁడు (ataḍu) और ఊరుకొనెను (ūrukonenu) आपस में जुड़ गए हैं" }
+      - word: "గదిలోని"
+        modern: "గదిలోని"
+        reading: "gadilōni"
+        ipa: "ɡad̪iloːni"
+        meaning: { en: "in the room", hi: "कमरे में" }
+      - word: "గడియారము"
+        modern: "గడియారం"
+        reading: "gaḍiyāram"
+        ipa: "ɡaɖijaːram"
+        meaning: { en: "clock", hi: "घड़ी" }
+        note: { en: "the bookish ending -ము (-mu) is -ం (am) today", hi: "किताबी प्रत्यय -ము (-mu) आज -ం (am) है" }
+      - word: "టింగుమని"
+        modern: "టింగుమని"
+        reading: "ṭiṅgumani"
+        ipa: "ʈiŋɡumani"
+        meaning: { en: "with a ting: the chime of the clock", hi: "टन से: घड़ी के बजने की आवाज़" }
+      - word: "ఒంటిగంట"
+        modern: "ఒంటిగంట"
+        reading: "oṇṭigaṇṭa"
+        ipa: "oɳʈiɡaɳʈa"
+        meaning: { en: "one o'clock", hi: "एक बजे" }
+      - word: "కొట్టినది"
+        modern: "కొట్టింది"
+        reading: "koṭṭindi"
+        ipa: "koʈʈind̪i"
+        meaning: { en: "struck", hi: "बजाया" }
+        note: { en: "the bookish past", hi: "किताबी भूतकाल" }
+    questions:
+      - id: "te-0559"
+        prompt: { en: "What time does the clock strike?", hi: "घड़ी कितने बजाती है?" }
+        options:
+          - { en: "Two o'clock", hi: "दो बजे" }
+          - { en: "One o'clock", hi: "एक बजे" }
+          - { en: "Midnight", hi: "आधी रात" }
+        answer: 2
+      - id: "te-0560"
+        prompt: { en: "Someone opens the door at once.", hi: "कोई तुरंत दरवाज़ा खोल देता है।" }
+        answer: false
+  - id: "te-diddubatu-02"
+    title: "अम्मा कहाँ है?"
+    source: "Gurujadalu (MaNaSu Foundation, 2012), page 526"
+    sentences:
+      - text: "“మీ అమ్మేదిరా?”"
+        reading: "'mī ammēdirā?'"
+        ipa: "miː ammeːd̪iraː"
+      - text: "“మా యమ్మా? యింటున్నది బాబూ”."
+        reading: "'mā yammā? yiṇṭunnadi bābū'."
+        ipa: "maː jammaː jiɳʈunnad̪i baːbuː"
+      - text: "“మీ అమ్మ కాదురా; బుద్ధిహీనుఁడా, నా భార్యా”"
+        reading: "'mī amma kādurā; buddhihīnuḍā, nā bhāryā'"
+        ipa: "miː amma kaːd̪uraː bud̪d̪ʱihiːnuɖaː naː bʱaːrjaː"
+      - text: "“అమ్మగారా? యెక్కడుంటారు బాబూ? పడుకున్నారు”"
+        reading: "'ammagārā? yekkaḍuṇṭāru bābū? paḍukunnāru'"
+        ipa: "ammaɡaːraː jekkaɖuɳʈaːru baːbuː paɖukunnaːru"
+      - text: "“యింట్లోనే లేదు”."
+        reading: "'yiṇṭlōnē lēdu'."
+        ipa: "jiɳʈloːneː leːd̪u"
+    glossary:
+      - word: "అమ్మేదిరా"
+        modern: "అమ్మ ఏదిరా"
+        reading: "amma ēdirā"
+        ipa: "amma eːd̪iraː"
+        meaning: { en: "where's amma?", hi: "अम्मा कहाँ है?" }
+        note: { en: "-రా (-rā) is how one talks to a boy or a man one need not be formal with", hi: "-రా (-rā) उस लड़के या आदमी से बोलते हैं जिससे औपचारिक होने की ज़रूरत नहीं" }
+      - word: "యమ్మా"
+        modern: "అమ్మా"
+        reading: "ammā"
+        ipa: "ammaː"
+        meaning: { en: "my mother?", hi: "मेरी माँ?" }
+        note: { en: "మా (mā) + అమ్మ (amma): a y joins the two vowels", hi: "మా (mā) + అమ్మ (amma): दोनों स्वरों को y जोड़ता है" }
+      - word: "యింటున్నది"
+        modern: "ఇంట్లో ఉంది"
+        reading: "iṇṭlō undi"
+        ipa: "iɳʈloː und̪i"
+        meaning: { en: "she's at home", hi: "वह घर पर है" }
+        note: { en: "spoken forms run together", hi: "बोलचाल के रूप आपस में जुड़ गए हैं" }
+      - word: "బాబూ"
+        modern: "బాబూ"
+        reading: "bābū"
+        ipa: "baːbuː"
+        meaning: { en: "sir: how a servant addresses his master", hi: "साहब: नौकर अपने मालिक को ऐसे पुकारता है" }
+      - word: "బుద్ధిహీనుఁడా"
+        modern: "బుద్ధిహీనుడా"
+        reading: "buddhihīnuḍā"
+        ipa: "bud̪d̪ʱihiːnuɖaː"
+        meaning: { en: "you fool; literally 'you without sense'", hi: "अरे मूर्ख; शब्दशः 'बिना अक्ल वाले'" }
+      - word: "అమ్మగారా"
+        modern: "అమ్మగారా"
+        reading: "ammagārā"
+        ipa: "ammaɡaːraː"
+        meaning: { en: "the mistress? అమ్మగారు (ammagāru) is the lady of the house", hi: "मालकिन? అమ్మగారు (ammagāru) घर की मालकिन को कहते हैं" }
+      - word: "యెక్కడుంటారు"
+        modern: "ఎక్కడ ఉంటారు"
+        reading: "ekkaḍa uṇṭāru"
+        ipa: "ekkaɖa uɳʈaːru"
+        meaning: { en: "where would she be?", hi: "वे कहाँ होंगी?" }
+        note: { en: "the respectful plural, for the mistress", hi: "आदर वाला बहुवचन, मालकिन के लिए" }
+      - word: "పడుకున్నారు"
+        modern: "పడుకున్నారు"
+        reading: "paḍukunnāru"
+        ipa: "paɖukunnaːru"
+        meaning: { en: "she's asleep; literally 'she has lain down'", hi: "वे सो रही हैं; शब्दशः 'लेट गई हैं'" }
+      - word: "యింట్లోనే"
+        modern: "ఇంట్లోనే"
+        reading: "iṇṭlōnē"
+        ipa: "iɳʈloːneː"
+        meaning: { en: "in the house at all", hi: "घर में ही" }
+    questions:
+      - id: "te-0561"
+        prompt: { en: "Who does Ramudu first think 'your amma' means?", hi: "'तुम्हारी अम्मा' सुनकर रामुडु पहले किसे समझता है?" }
+        options:
+          - { en: "Gopalarao's mother", hi: "गोपालराव की माँ" }
+          - { en: "His own mother", hi: "अपनी माँ" }
+          - { en: "Gopalarao's sister", hi: "गोपालराव की बहन" }
+        answer: 2
+      - id: "te-0562"
+        prompt: { en: "Ramudu thinks the mistress is asleep.", hi: "रामुडु को लगता है कि मालकिन सो रही हैं।" }
+        answer: true
+      - id: "te-0563"
+        prompt: { en: "What does Gopalarao tell Ramudu about his wife?", hi: "गोपालराव रामुडु को अपनी पत्नी के बारे में क्या बताता है?" }
+        options:
+          - { en: "She is in the kitchen", hi: "वह रसोई में है" }
+          - { en: "She is asleep in her room", hi: "वह अपने कमरे में सो रही है" }
+          - { en: "She is not in the house", hi: "वह घर में नहीं है" }
+        answer: 3
+  - id: "te-diddubatu-03"
+    title: "क्या हुआ, रामा?"
+    source: "Gurujadalu (MaNaSu Foundation, 2012), page 526"
+    sentences:
+      - text: "కుర్చీ పయి కూచుని “రామా యేమాయెరా?” యని దైన్యముతో ననెను."
+        reading: "kurcī payi kūcuni 'rāmā yēmāyerā?' yani dainyamutō nanenu."
+        ipa: "kurtʃiː paji kuːtʃuni raːmaː jeːmaːjeraː jani d̪ainjamut̪oː nanenu"
+      - text: "“యేటో మాయలా వుంది బాబూ”"
+        reading: "'yēṭō māyalā vundi bābū'"
+        ipa: "jeːʈoː maːjalaː ʋund̪i baːbuː"
+      - text: "“పుట్టింటికి వెళ్లియుండునా?”"
+        reading: "'puṭṭiṇṭiki veḷliyuṇḍunā?'"
+        ipa: "puʈʈiɳʈiki ʋeɭlijuɳɖunaː"
+      - text: "“అంత వారు కారనా? బాబూ కోపగించితే చెప్పలేను గాని ఆడారు చదువు నేరిస్తే యేటౌతది?”"
+        reading: "'anta vāru kāranā? bābū kōpagiñcitē ceppalēnu gāni āḍāru caduvu nēristē yēṭautadi?'"
+        ipa: "ant̪a ʋaːru kaːranaː baːbuː koːpaɡiɲtʃit̪eː tʃeppaleːnu ɡaːni aːɖaːru tʃad̪uʋu neːrist̪eː jeːʈaut̪ad̪i"
+    glossary:
+      - word: "పయి"
+        modern: "పైన"
+        reading: "paina"
+        ipa: "paina"
+        meaning: { en: "on", hi: "पर" }
+      - word: "కూచుని"
+        modern: "కూర్చుని"
+        reading: "kūrcuni"
+        ipa: "kuːrtʃuni"
+        meaning: { en: "sitting down", hi: "बैठकर" }
+        note: { en: "also said కూచుని (kūcuni)", hi: "కూచుని (kūcuni) भी कहा जाता है" }
+      - word: "యేమాయెరా"
+        modern: "ఏమైందిరా"
+        reading: "ēmaindirā"
+        ipa: "eːmaind̪iraː"
+        meaning: { en: "what has happened?", hi: "क्या हुआ?" }
+      - word: "యని"
+        modern: "అని"
+        reading: "ani"
+        ipa: "ani"
+        meaning: { en: "saying: it closes a quote", hi: "कहकर: यह उद्धरण को बंद करता है" }
+      - word: "దైన్యముతో"
+        modern: "దైన్యంతో"
+        reading: "dainyantō"
+        ipa: "d̪ainjant̪oː"
+        meaning: { en: "miserably, helplessly", hi: "बेबसी और दुख से" }
+      - word: "ననెను"
+        modern: "అన్నాడు"
+        reading: "annāḍu"
+        ipa: "annaːɖu"
+        meaning: { en: "he said", hi: "उसने कहा" }
+        note: { en: "the bookish past అనెను (anenu), joined to the word before", hi: "किताबी भूतकाल అనెను (anenu), पिछले शब्द से जुड़ा हुआ" }
+      - word: "యేటో"
+        modern: "ఏమిటో"
+        reading: "ēmiṭō"
+        ipa: "eːmiʈoː"
+        meaning: { en: "who knows what", hi: "न जाने क्या" }
+        note: { en: "a spoken form", hi: "बोलचाल का रूप" }
+      - word: "మాయలా"
+        modern: "మాయలా"
+        reading: "māyalā"
+        ipa: "maːjalaː"
+        meaning: { en: "like magic: a mystery", hi: "जादू जैसा: एक रहस्य" }
+      - word: "వుంది"
+        modern: "ఉంది"
+        reading: "undi"
+        ipa: "und̪i"
+        meaning: { en: "it is", hi: "है" }
+        note: { en: "older print often writes a v- before u", hi: "पुरानी छपाई में u से पहले अक्सर v- लिखा जाता है" }
+      - word: "పుట్టింటికి"
+        modern: "పుట్టింటికి"
+        reading: "puṭṭiṇṭiki"
+        ipa: "puʈʈiɳʈiki"
+        meaning: { en: "to her parents' home; పుట్టిల్లు (puṭṭillu) is the house one was born in", hi: "मायके; పుట్టిల్లు (puṭṭillu) वह घर है जहाँ कोई पैदा हुआ हो" }
+      - word: "వెళ్లియుండునా"
+        modern: "వెళ్ళి ఉంటుందా"
+        reading: "veḷḷi uṇṭundā"
+        ipa: "ʋeɭɭi uɳʈund̪aː"
+        meaning: { en: "could she have gone?", hi: "क्या वे चली गई होंगी?" }
+      - word: "కోపగించితే"
+        modern: "కోప్పడితే"
+        reading: "kōppaḍitē"
+        ipa: "koːppaɖit̪eː"
+        meaning: { en: "if you get angry", hi: "अगर आप नाराज़ हों" }
+      - word: "ఆడారు"
+        modern: "ఆడవాళ్ళు"
+        reading: "āḍavāḷḷu"
+        ipa: "aːɖaʋaːɭɭu"
+        meaning: { en: "women", hi: "औरतें" }
+        note: { en: "a spoken form", hi: "बोलचाल का रूप" }
+      - word: "నేరిస్తే"
+        modern: "నేర్చుకుంటే"
+        reading: "nērcukuṇṭē"
+        ipa: "neːrtʃukuɳʈeː"
+        meaning: { en: "if they learn", hi: "अगर वे पढ़-लिख लें" }
+      - word: "యేటౌతది"
+        modern: "ఏమవుతుంది"
+        reading: "ēmavutundi"
+        ipa: "eːmaʋut̪und̪i"
+        meaning: { en: "what will come of it?", hi: "इसका क्या नतीजा होगा?" }
+        note: { en: "a spoken form", hi: "बोलचाल का रूप" }
+    questions:
+      - id: "te-0564"
+        prompt: { en: "Gopalarao wonders whether his wife has gone to her parents' home.", hi: "गोपालराव सोचता है कि कहीं उसकी पत्नी मायके तो नहीं चली गई।" }
+        answer: true
+      - id: "te-0565"
+        prompt: { en: "What does Ramudu blame?", hi: "रामुडु किसे दोष देता है?" }
+        options:
+          - { en: "Gopalarao's temper", hi: "गोपालराव के गुस्से को" }
+          - { en: "Women learning to read", hi: "औरतों के पढ़ना सीखने को" }
+          - { en: "The neighbours", hi: "पड़ोसियों को" }
+        answer: 2
+      - id: "te-0566"
+        prompt: { en: "Ramudu says it is a mystery to him.", hi: "रामुडु कहता है कि यह उसके लिए रहस्य है।" }
+        answer: true
+  - id: "te-diddubatu-04"
+    title: "मैं जानवर हूँ"
+    source: "Gurujadalu (MaNaSu Foundation, 2012), page 527"
+    sentences:
+      - text: "ఉత్తరము ముగించి “నేను పశువును” అని గోపాలరావు అనెను."
+        reading: "uttaramu mugiñci 'nēnu paśuvunu' ani gōpālarāvu anenu."
+        ipa: "ut̪t̪aramu muɡiɲtʃi neːnu paʃuʋunu ani ɡoːpaːlaraːʋu anenu"
+      - text: "“అదేటి బాబు ఆలా శలవిస్తారు?”"
+        reading: "'adēṭi bābu ālā śalavistāru?'"
+        ipa: "ad̪eːʈi baːbu aːlaː ʃalaʋist̪aːru"
+      - text: "“శుద్ధ పశువును!”"
+        reading: "'śuddha paśuvunu!'"
+        ipa: "ʃud̪d̪ʱa paʃuʋunu"
+      - text: "రాముఁడు అతి ప్రయత్నముచే నవ్వు ఆచుకొనెను."
+        reading: "rāmuḍu ati prayatnamucē navvu ācukonenu."
+        ipa: "raːmuɖu at̪i prajat̪namutʃeː naʋʋu aːtʃukonenu"
+      - text: "“గుణవతి, విద్యానిధి, వినయ సంపన్నురాలు, నా చెడు బుద్ధికి తగిన శాస్తి చేసినది”."
+        reading: "'guṇavati, vidyānidhi, vinaya sampannurālu, nā ceḍu buddhiki tagina śāsti cēsinadi'."
+        ipa: "ɡuɳaʋat̪i ʋid̪jaːnid̪ʱi ʋinaja sampannuraːlu naː tʃeɖu bud̪d̪ʱiki t̪aɡina ʃaːst̪i tʃeːsinad̪i"
+      - text: "“యేటి చేసినారు బాబూ?”"
+        reading: "'yēṭi cēsināru bābū?'"
+        ipa: "jeːʈi tʃeːsinaːru baːbuː"
+    glossary:
+      - word: "ఉత్తరము"
+        modern: "ఉత్తరం"
+        reading: "uttaram"
+        ipa: "ut̪t̪aram"
+        meaning: { en: "the letter (his wife's)", hi: "चिट्ठी (पत्नी की)" }
+      - word: "ముగించి"
+        modern: "ముగించి"
+        reading: "mugiñci"
+        ipa: "muɡiɲtʃi"
+        meaning: { en: "having finished", hi: "पूरी करके" }
+      - word: "పశువును"
+        modern: "పశువును"
+        reading: "paśuvunu"
+        ipa: "paʃuʋunu"
+        meaning: { en: "I am a beast; పశువు (paśuvu) is an animal, a brute", hi: "मैं जानवर हूँ; పశువు (paśuvu) यानी पशु, जंगली" }
+      - word: "అనెను"
+        modern: "అన్నాడు"
+        reading: "annāḍu"
+        ipa: "annaːɖu"
+        meaning: { en: "said", hi: "कहा" }
+        note: { en: "the bookish past", hi: "किताबी भूतकाल" }
+      - word: "అదేటి"
+        modern: "అదేమిటి"
+        reading: "adēmiṭi"
+        ipa: "ad̪eːmiʈi"
+        meaning: { en: "what's that? why", hi: "यह क्या? क्यों" }
+        note: { en: "a spoken form", hi: "बोलचाल का रूप" }
+      - word: "శలవిస్తారు"
+        modern: "సెలవిస్తారు"
+        reading: "selavistāru"
+        ipa: "selaʋist̪aːru"
+        meaning: { en: "do you say: a servant's polite word for his master's speaking", hi: "आप फ़रमाते हैं: मालिक के बोलने के लिए नौकर का आदर वाला शब्द" }
+      - word: "శుద్ధ"
+        modern: "శుద్ధ"
+        reading: "śuddha"
+        ipa: "ʃud̪d̪ʱa"
+        meaning: { en: "pure; utter", hi: "शुद्ध; पूरा-पूरा" }
+      - word: "ప్రయత్నముచే"
+        modern: "ప్రయత్నంతో"
+        reading: "prayatnantō"
+        ipa: "prajat̪nant̪oː"
+        meaning: { en: "with an effort", hi: "कोशिश करके" }
+      - word: "ఆచుకొనెను"
+        modern: "ఆపుకున్నాడు"
+        reading: "āpukunnāḍu"
+        ipa: "aːpukunnaːɖu"
+        meaning: { en: "held back", hi: "रोक ली" }
+        note: { en: "the bookish past", hi: "किताबी भूतकाल" }
+      - word: "గుణవతి"
+        modern: "గుణవతి"
+        reading: "guṇavati"
+        ipa: "ɡuɳaʋat̪i"
+        meaning: { en: "a woman of good character", hi: "अच्छे चरित्र वाली स्त्री" }
+      - word: "విద్యానిధి"
+        modern: "విద్యానిధి"
+        reading: "vidyānidhi"
+        ipa: "ʋid̪jaːnid̪ʱi"
+        meaning: { en: "a treasury of learning", hi: "विद्या का भंडार" }
+      - word: "వినయ సంపన్నురాలు"
+        modern: "వినయ సంపన్నురాలు"
+        reading: "vinaya sampannurālu"
+        ipa: "ʋinaja sampannuraːlu"
+        meaning: { en: "rich in modesty", hi: "विनम्रता से भरी" }
+      - word: "శాస్తి"
+        modern: "శాస్తి"
+        reading: "śāsti"
+        ipa: "ʃaːst̪i"
+        meaning: { en: "a punishment; a lesson", hi: "सज़ा; सबक" }
+      - word: "చేసినది"
+        modern: "చేసింది"
+        reading: "cēsindi"
+        ipa: "tʃeːsind̪i"
+        meaning: { en: "she did", hi: "उसने किया" }
+        note: { en: "the bookish past", hi: "किताबी भूतकाल" }
+      - word: "యేటి"
+        modern: "ఏమిటి"
+        reading: "ēmiṭi"
+        ipa: "eːmiʈi"
+        meaning: { en: "what", hi: "क्या" }
+        note: { en: "a spoken form", hi: "बोलचाल का रूप" }
+      - word: "చేసినారు"
+        modern: "చేశారు"
+        reading: "cēśāru"
+        ipa: "tʃeːʃaːru"
+        meaning: { en: "did she do (respectful)", hi: "उन्होंने किया (आदर वाला)" }
+    questions:
+      - id: "te-0567"
+        prompt: { en: "What does Gopalarao call himself after reading the letter?", hi: "चिट्ठी पढ़ने के बाद गोपालराव खुद को क्या कहता है?" }
+        options:
+          - { en: "A thief", hi: "चोर" }
+          - { en: "A king", hi: "राजा" }
+          - { en: "A beast", hi: "जानवर" }
+        answer: 3
+      - id: "te-0568"
+        prompt: { en: "Ramudu laughs out loud.", hi: "रामुडु ज़ोर से हँस पड़ता है।" }
+        answer: false
+      - id: "te-0569"
+        prompt: { en: "Gopalarao says his wife has taught him the lesson he deserved.", hi: "गोपालराव कहता है कि पत्नी ने उसे वही सबक सिखाया जिसके वह लायक था।" }
+        answer: true
+  - id: "te-diddubatu-05"
+    title: "खाट के नीचे हँसी"
+    source: "Gurujadalu (MaNaSu Foundation, 2012), page 528"
+    sentences:
+      - text: "“ఓరి వెధవా!” అని గోపాలరావు కోపముతో కుర్చీ నుండి లేచి నిలిచెను."
+        reading: "'ōri vedhavā!' ani gōpālarāvu kōpamutō kurcī nuṇḍi lēci nilicenu."
+        ipa: "oːri ʋed̪ʱaʋaː ani ɡoːpaːlaraːʋu koːpamut̪oː kurtʃiː nuɳɖi leːtʃi nilitʃenu"
+      - text: "ఊసవలే రాముడు వెలి కెగసెను."
+        reading: "ūsavalē rāmuḍu veli kegasenu."
+        ipa: "uːsaʋaleː raːmuɖu ʋeli keɡasenu"
+      - text: "అంతట మంచము క్రింద నుండి అమృత నిష్యందిని యగు కలకల నగవును కరకంకణముల హృద్యారావమును విననయ్యెను."
+        reading: "antaṭa mañcamu krinda nuṇḍi amruta niṣyandini yagu kalakala nagavunu karakaṅkaṇamula hrudyārāvamunu vinanayyenu."
+        ipa: "ant̪aʈa maɲtʃamu krind̪a nuɳɖi amrut̪a niʂjand̪ini jaɡu kalakala naɡaʋunu karakaŋkaɳamula hrud̪jaːraːʋamunu ʋinanajjenu"
+    glossary:
+      - word: "ఓరి వెధవా"
+        modern: "ఓరి వెధవా"
+        reading: "ōri vedhavā"
+        ipa: "oːri ʋed̪ʱaʋaː"
+        meaning: { en: "you rascal!", hi: "अरे बदमाश!" }
+      - word: "కోపముతో"
+        modern: "కోపంతో"
+        reading: "kōpantō"
+        ipa: "koːpant̪oː"
+        meaning: { en: "in anger", hi: "गुस्से में" }
+      - word: "లేచి నిలిచెను"
+        modern: "లేచి నిలబడ్డాడు"
+        reading: "lēci nilabaḍḍāḍu"
+        ipa: "leːtʃi nilabaɖɖaːɖu"
+        meaning: { en: "got up and stood", hi: "उठकर खड़ा हो गया" }
+        note: { en: "the bookish past", hi: "किताबी भूतकाल" }
+      - word: "ఊసవలే"
+        modern: "ఊసలా"
+        reading: "ūsalā"
+        ipa: "uːsalaː"
+        meaning: { en: "like a winged termite: in a flash", hi: "पंख वाली दीमक की तरह: पलक झपकते" }
+        note: { en: "ఊస (ūsa) is the winged termite that swarms out after rain; వలె (vale), like", hi: "ఊస (ūsa) वह पंख वाली दीमक है जो बारिश के बाद झुंड में निकलती है; వలె (vale), जैसे" }
+      - word: "వెలి కెగసెను"
+        modern: "బయటికి ఎగిరాడు"
+        reading: "bayaṭiki egirāḍu"
+        ipa: "bajaʈiki eɡiraːɖu"
+        meaning: { en: "shot outside", hi: "तीर-सा बाहर निकल गया" }
+        note: { en: "bookish: వెలికి ఎగసెను (veliki egasenu), run together", hi: "किताबी रूप: వెలికి ఎగసెను (veliki egasenu), आपस में जुड़ा हुआ" }
+      - word: "అంతట"
+        modern: "అప్పుడు"
+        reading: "appuḍu"
+        ipa: "appuɖu"
+        meaning: { en: "then", hi: "तब" }
+      - word: "మంచము క్రింద"
+        modern: "మంచం కింద"
+        reading: "mañcam kinda"
+        ipa: "maɲtʃam kind̪a"
+        meaning: { en: "from under the cot", hi: "खाट के नीचे से" }
+      - word: "అమృత నిష్యందిని యగు"
+        modern: "అమృతం కురిపించే"
+        reading: "amrutam kuripiñcē"
+        ipa: "amrut̪am kuripiɲtʃeː"
+        meaning: { en: "pouring nectar", hi: "अमृत बरसाती" }
+        note: { en: "bookish: యగు (yagu), being", hi: "किताबी रूप: యగు (yagu), होती हुई" }
+      - word: "నగవును"
+        modern: "నవ్వు"
+        reading: "navvu"
+        ipa: "naʋʋu"
+        meaning: { en: "laughter", hi: "हँसी" }
+        note: { en: "నగవు (nagavu) is an older word for నవ్వు (navvu)", hi: "నగవు (nagavu) నవ్వు (navvu) के लिए पुराना शब्द है" }
+      - word: "కరకంకణముల"
+        modern: "చేతి గాజుల"
+        reading: "cēti gājula"
+        ipa: "tʃeːt̪i ɡaːdʒula"
+        meaning: { en: "of the bangles on her wrists", hi: "उसकी कलाइयों के कंगनों की" }
+      - word: "హృద్యారావమును"
+        modern: "హృద్యారావం"
+        reading: "hrudyārāvam"
+        ipa: "hrud̪jaːraːʋam"
+        meaning: { en: "a sound that delights the heart", hi: "मन को भाने वाली आवाज़" }
+      - word: "విననయ్యెను"
+        modern: "వినిపించింది"
+        reading: "vinipiñcindi"
+        ipa: "ʋinipiɲtʃind̪i"
+        meaning: { en: "could be heard", hi: "सुनाई दी" }
+        note: { en: "the bookish past", hi: "किताबी भूतकाल" }
+    questions:
+      - id: "te-0570"
+        prompt: { en: "Gopalarao gets up from his chair in anger.", hi: "गोपालराव गुस्से में कुर्सी से उठ जाता है।" }
+        answer: true
+      - id: "te-0571"
+        prompt: { en: "What is heard from under the cot?", hi: "खाट के नीचे से क्या सुनाई देता है?" }
+        options:
+          - { en: "Laughter and the jingle of bangles", hi: "हँसी और चूड़ियों-कंगनों की खनक" }
+          - { en: "Crying", hi: "रोने की आवाज़" }
+          - { en: "A song", hi: "एक गीत" }
+        answer: 1
+      - id: "te-0572"
+        prompt: { en: "Who, it turns out, was under the cot all along?", hi: "पता चलता है कि इतनी देर से खाट के नीचे कौन था?" }
+        options:
+          - { en: "Ramudu's mother", hi: "रामुडु की माँ" }
+          - { en: "Kamalini, Gopalarao's wife", hi: "गोपालराव की पत्नी कमलिनी" }
+          - { en: "A cat", hi: "एक बिल्ली" }
+        answer: 2

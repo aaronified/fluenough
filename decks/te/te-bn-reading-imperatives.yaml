@@ -1,0 +1,44 @@
+schema: 1
+id: "te-bn-reading-imperatives"
+name: "পড়া: সাইনবোর্ডের নির্দেশ"
+kind: "reading"
+language: { code: "te", iso639_3: "tel", name: "Telugu", script: "telugu", tts: "te-IN", icon: "తె" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "কী করতে হবে আর কী করা যাবে না জানানো বোর্ড, ভদ্র অনুরোধের রূপে, এই ইউনিটের নির্দেশের কার্ড দিয়ে। তেলুগুভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "te-signs-and-rules"
+    title: "সাইনবোর্ড"
+    sentences:
+      - text: "ఇక్కడ ఆడకండి."
+        reading: "ikkaḍa āḍakaṇḍi."
+        ipa: "ikkaɖa aːɖakaɳɖi"
+      - text: "ఫోటోలు తీయకండి."
+        reading: "phōṭōlu tīyakaṇḍi."
+        ipa: "pʰoːʈoːlu t̪iːjakaɳɖi"
+      - text: "నీళ్ళు తాగండి."
+        reading: "nīḷḷu tāgaṇḍi."
+        ipa: "niːɭɭu t̪aːɡaɳɖi"
+      - text: "ఇక్కడ తినకండి."
+        reading: "ikkaḍa tinakaṇḍi."
+        ipa: "ikkaɖa t̪inakaɳɖi"
+    questions:
+      - id: "te-8132"
+        prompt: { en: "What does the sign ask you to do?", bn: "বোর্ডে কী করতে বলা হয়েছে?" }
+        options:
+          - { en: "Drink water", bn: "জল খেতে" }
+          - { en: "Take photos", bn: "ছবি তুলতে" }
+          - { en: "Eat here", bn: "এখানে খেতে" }
+        answer: 1
+      - id: "te-8133"
+        prompt: { en: "The sign says you may take photos here.", bn: "বোর্ডে বলা হয়েছে এখানে ছবি তোলা যাবে।" }
+        answer: false
+      - id: "te-8134"
+        prompt: { en: "What does the sign say about eating?", bn: "খাওয়া নিয়ে বোর্ডে কী বলা আছে?" }
+        options:
+          - { en: "Please do not eat here.", bn: "দয়া করে এখানে খাবেন না।" }
+          - { en: "You must eat here", bn: "এখানেই খেতে হবে" }
+          - { en: "Eating is free here", bn: "এখানে খাওয়া ফ্রি" }
+        answer: 1
