@@ -3328,9 +3328,12 @@ def _untransliterated(text: str, code: str | None, own: int | None = None) -> li
 
 
 def check_transliterated(r: Report, raw: object, *, fixed: str | None = None,
-                         own: int | None = None,
+                         own: int | None = None, native: str | None = None,
                          word_keys: set[str] = _WORD_KEYS) -> None:
     """Every run of script in a deck's prose carries its reading.
+
+    A single file's text that no key names a language for, such as its
+    description, is in the file's [native] language, English when None.
 
     In a core or a layer the language of every string is [fixed] for the
     whole file, never taken from a key: a slot key such as `lo` would read
@@ -3355,11 +3358,10 @@ def check_transliterated(r: Report, raw: object, *, fixed: str | None = None,
             # as such by _check_character; its reading is the card's own.
             if key == "radical" and keys[-2:-1] == ["character"]:
                 return
-            if fixed is not None:
-                code = fixed
-            else:
-                code = key if LANG_RE.fullmatch(key) and key not in ("name",) else None
-            if code in (None, "en") and not re.search(f"[{_LATIN}]{{2,}}", node):
+            keyed = LANG_RE.fullmatch(key) and key not in ("name",)
+            code = fixed if fixed is not None else key if keyed else native
+            plain = fixed is None and not keyed
+            if (plain or code in (None, "en")) and not re.search(f"[{_LATIN}]{{2,}}", node):
                 return
             for run in _untransliterated(node, code, own):
                 r.error(".".join(path),
@@ -3531,7 +3533,7 @@ def _validate_raw(r: Report, raw: dict, path: Path) -> Report:
     if raw.get("kind") not in ("romanisation", "phonetics", "gating", "creators",
                                "topics", "sections", "recommendations",
                                "sentence-bank", "sentence-answers"):
-        check_transliterated(r, raw)
+        check_transliterated(r, raw, native=_lang_code(raw.get("native")))
 
     if raw.get("kind") == "themes":
         check_themes_file(r, raw)
