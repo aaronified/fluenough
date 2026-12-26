@@ -1,0 +1,30 @@
+"schema": 1
+"id": "arc-en-grammar-sound-differences"
+"kind": "layer"
+"core": "arc-grammar-sound-differences"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Sounds that differ"
+"description": "Letters for sounds English does not tell apart: the emphatic consonants and the throat sounds, with a pair of words that differ in them. Not yet checked by an Aramaicist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "Sounds that differ"
+  "slot_name": "which one"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "first": "first word"
+    "second": "second word"
+  "entries":
+    "t": "first: t; second: emphatic ṭ (the letters taw and teth)"
+    "k": "first: k; second: q, a k said deep in the throat (kaph and qoph)"
+    "s": "first: s; second: emphatic ṣ (samekh and sade)"
+    "h": "first: h; second: ḥ, a hoarse h (he and heth)"
+    "ayin": "first: the glottal stop ʾ; second: ʿ (aleph and ayin)"
+    "word": "first word: ox; second word: mountain"
+  "notes": "Wikipedia: ט (ṭ), ק (q), צ (ṣ), ח (ḥ) and ע (ayin) are the emphatic set, said with the back of the tongue drawn in; ח (ḥ), ע (ayin), א (alef) and ה (h) are the guttural set. They make other words: טורא (ṭūrā) is a mountain, תורא (tōrā) an ox."

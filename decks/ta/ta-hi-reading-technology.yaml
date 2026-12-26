@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-hi-reading-technology"
+name: "पढ़ना: टेक्नोलॉजी"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "टेक्नोलॉजी के शब्दों वाले ऐप के कुछ छोटे निर्देश। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-app-instructions"
+    title: "ऐप कैसे इस्तेमाल करें"
+    sentences:
+      - text: "ஆப்பைப் பதிவிறக்கம் செய்யுங்கள்."
+        reading: "āppaip pativiṟakkam ceyyuṅkaḷ."
+        ipa: "aːppaip pat̪iʋirakkam sejjuŋkaɭ"
+      - text: "உங்கள் பெயருடன் உள்நுழையுங்கள்."
+        reading: "uṅkaḷ peyaruṭaṉ uḷnuḻaiyuṅkaḷ."
+        ipa: "uŋkaɭ pejaɾuʈan uɭnuɻaijuŋkaɭ"
+      - text: "பிழை வந்தால் மறுதொடக்கம் செய்யுங்கள்."
+        reading: "piḻai vantāl maṟutoṭakkam ceyyuṅkaḷ."
+        ipa: "piɻai ʋant̪aːl marut̪oʈakkam sejjuŋkaɭ"
+      - text: "புதுப்பிப்பு வந்தால் சொடுக்குங்கள்."
+        reading: "putuppippu vantāl coṭukkuṅkaḷ."
+        ipa: "put̪uppippu ʋant̪aːl soʈukkuŋkaɭ"
+      - text: "தனியுரிமை முக்கியம்."
+        reading: "taṉiyurimai mukkiyam."
+        ipa: "t̪anijuɾimai mukkijam"
+    questions:
+      - id: "ta-5226"
+        prompt: { en: "What should you do first?", hi: "सबसे पहले क्या करना चाहिए?" }
+        options:
+          - { en: "Download the app", hi: "ऐप डाउनलोड करना" }
+          - { en: "Restart the phone", hi: "फ़ोन रीस्टार्ट करना" }
+          - { en: "Click an update", hi: "अपडेट पर क्लिक करना" }
+        answer: 1
+      - id: "ta-5227"
+        prompt: { en: "What should you do if an error comes?", hi: "कोई गड़बड़ आए, तो क्या करना चाहिए?" }
+        options:
+          - { en: "Restart", hi: "रीस्टार्ट करना" }
+          - { en: "Log in again", hi: "फिर से लॉग इन करना" }
+          - { en: "Download a video", hi: "वीडियो डाउनलोड करना" }
+        answer: 1
+      - id: "ta-5228"
+        prompt: { en: "What should you click when an update comes?", hi: "अपडेट आने पर किस पर क्लिक करना चाहिए?" }
+        options:
+          - { en: "The update", hi: "अपडेट" }
+          - { en: "The screenshot", hi: "स्क्रीनशॉट" }
+          - { en: "The folder", hi: "फ़ोल्डर" }
+        answer: 1

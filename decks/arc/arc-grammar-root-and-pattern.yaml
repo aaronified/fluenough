@@ -1,0 +1,60 @@
+"schema": 1
+"id": "arc-grammar-root-and-pattern"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "arc"
+  "iso639_3": "arc"
+  "name": "Aramaic (Imperial)"
+  "script": "hebrew"
+  "rtl": true
+  "icon": "א"
+"license": "CC-BY-SA-4.0"
+"source": "en.wikipedia.org, \"Aramaic\" (CC BY-SA), read 2026-12-25, Grammar (the root k-t-b); en.wiktionary.org Aramaic entries (CC BY-SA), kaikki.org dump fetched 2026-12-25."
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "slots":
+    - "thing"
+    - "person"
+    - "verb"
+  "entries":
+    - "lemma": "the root k-t-b"
+      "key": "ktb"
+      "forms":
+        "thing": "כתבה"
+        "person": "כתובה"
+        "verb": "כתב"
+      "readings":
+        "thing": "kṯāḇâ"
+        "person": "kāṯûḇâ"
+        "verb": "kəṯaḇ"
+    - "lemma": "the root ʾ-k-l"
+      "key": "akl"
+      "forms":
+        "thing": "אוכלא"
+        "person": null
+        "verb": "אכל"
+      "readings":
+        "thing": "ʾūḵlā"
+        "verb": "ʾăḵal"
+    - "lemma": "the root g-n-b"
+      "key": "gnb"
+      "forms":
+        "thing": null
+        "person": "גנבא"
+        "verb": "גנב"
+      "readings":
+        "person": "gannāḇā"
+        "verb": "gənaḇ"
+    - "lemma": "the root b-n-y"
+      "key": "bny"
+      "forms":
+        "thing": null
+        "person": "בניא"
+        "verb": "בנא"
+      "readings":
+        "person": "bannāyā"
+        "verb": "bənā"

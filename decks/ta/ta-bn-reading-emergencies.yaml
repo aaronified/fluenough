@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-bn-reading-emergencies"
+name: "পড়া: জরুরি অবস্থা"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "জরুরি অবস্থার শব্দ দিয়ে লেখা নিরাপত্তার ছোট একটা নোটিশ। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-safety-notice"
+    title: "নিরাপত্তার নোটিশ"
+    sentences:
+      - text: "தீப்பிடித்தால் சைரன் கேட்கும்."
+        reading: "tīppiṭittāl cairaṉ kēṭkum."
+        ipa: "t̪iːppiʈit̪t̪aːl saiɾan keːʈkum"
+      - text: "உடனே வெளியே போங்கள்."
+        reading: "uṭaṉē veḷiyē pōṅkaḷ."
+        ipa: "uʈaneː ʋeɭijeː poːŋkaɭ"
+      - text: "மின்தூக்கியைப் பயன்படுத்த வேண்டாம்."
+        reading: "miṉtūkkiyaip payaṉpaṭutta vēṇṭām."
+        ipa: "mint̪uːkkijaip pajanpaʈut̪t̪a ʋeːɳʈaːm"
+      - text: "தீயணைப்பான் வாசலில் இருக்கிறது."
+        reading: "tīyaṇaippāṉ vācalil irukkiṟatu."
+        ipa: "t̪iːjaɳaippaːn ʋaːsalil iɾukkirat̪u"
+      - text: "அபாயம் இருந்தால் காவல்துறைக்குச் சொல்லுங்கள்."
+        reading: "apāyam iruntāl kāvaltuṟaikkuc colluṅkaḷ."
+        ipa: "apaːjam iɾunt̪aːl kaːʋalt̪uraikkus solluŋkaɭ"
+    questions:
+      - id: "ta-5265"
+        prompt: { en: "What will you hear if a fire starts?", bn: "আগুন লাগলে কী শুনতে পাবেন?" }
+        options:
+          - { en: "A siren", bn: "সাইরেন" }
+          - { en: "A song", bn: "একটা গান" }
+          - { en: "A bell at school", bn: "স্কুলের ঘণ্টা" }
+        answer: 1
+      - id: "ta-5266"
+        prompt: { en: "What should you do at once?", bn: "তখনই কী করা উচিত?" }
+        options:
+          - { en: "Go outside", bn: "বাইরে বেরিয়ে যাওয়া" }
+          - { en: "Hide in a room", bn: "ঘরে লুকিয়ে থাকা" }
+          - { en: "Take a bath", bn: "স্নান করা" }
+        answer: 1
+      - id: "ta-5267"
+        prompt: { en: "What should you not use?", bn: "কোনটা ব্যবহার করা চলবে না?" }
+        options:
+          - { en: "The lift", bn: "লিফট" }
+          - { en: "The stairs", bn: "সিঁড়ি" }
+          - { en: "The door", bn: "দরজা" }
+        answer: 1
+      - id: "ta-5268"
+        prompt: { en: "Where is the fire extinguisher?", bn: "আগুন নেভানোর যন্ত্রটা কোথায়?" }
+        options:
+          - { en: "At the entrance", bn: "ঢোকার মুখে" }
+          - { en: "On the terrace", bn: "ছাদে" }
+          - { en: "In the bedroom", bn: "শোওয়ার ঘরে" }
+        answer: 1

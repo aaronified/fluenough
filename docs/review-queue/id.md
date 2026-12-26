@@ -14,6 +14,7 @@ Facets a deck builder doubts, for an Indonesian reviewer. See [README](README.md
 | course-wide | id-grammar-negation | [example] bukan with dokter and guru, belum against sudah, Jangan pergi sekarang | ID-wave1 | 2026-12-01 |
 | course-wide | id-grammar-questions | [example] Itu siapa? vs Siapa itu?; Rumah mana yang besar?; Anak kamu berapa? (id-0606); Bisakah kamu bicara bahasa Inggris? (id-0612); kenapa vs mengapa register | ID-wave1 | 2026-12-01 |
 | course-wide | recommendations | [meaning] Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level | RECO-2 | 2026-12-17 |
+| course-wide | word units (gap-fill) | [meaning] English glosses are Wiktionary senses matched to the word; confirm each sense is the everyday meaning (for example the rain, sun and sick senses); the IPA is the engine's and the narrow [ ] form is the rules tool's; ref rows keep the other unit's card | Haiku builder (id gap-fill, 2026-12-25) | 2026-12-25 |
 
 ## Full text of shortened or merged concerns
 

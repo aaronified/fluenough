@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-environment"
+name: "পড়া: পরিবেশ"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "আবর্জনা আর জল নিয়ে স্কুলের একটা ছোট বক্তৃতা, আর পাখিদের নিয়ে একটা নোটিস। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-environment-talk"
+    title: "পরিবেশ নিয়ে বক্তৃতা"
+    theme: "environment"
+    sentences:
+      - text: "पर्यावरण बचाना हम सबकी ज़िम्मेदारी है।"
+        reading: "paryāvraṇ bacānā ham sabkī zimmēdārī hai."
+        ipa: "pərjaːʋrəɳ bətʃaːnaː ɦəm səbkiː zɪmmeːd̪aːriː ɦɛː"
+      - text: "प्लास्टिक का कूड़ा नदी में मत फेंको।"
+        reading: "plāsṭik kā kūṛā nadī mēm̐ mat phēṅkō."
+        ipa: "plaːsʈɪk kaː kuːɽaː nəd̪iː mẽː mət̪ pʰeːŋkoː"
+      - text: "पेड़ों की कटाई से जानवर बेघर हो जाते हैं।"
+        reading: "pēṛōm̐ kī kaṭāī sē jānvar bēghar hō jātē haim̐."
+        ipa: "peːɽõː kiː kəʈaːiː seː dʒaːnʋər beːɡʱər ɦoː dʒaːt̪eː ɦɛ̃ː"
+      - text: "हरित ऊर्जा और पुनर्चक्रण से प्रदूषण कम होता है।"
+        reading: "harit ūrjā aur punarcakraṇ sē pradūśaṇ kam hōtā hai."
+        ipa: "ɦərɪt̪ uːrdʒaː ɔːr pʊnərtʃəkrəɳ seː prəd̪uːʃəɳ kəm ɦoːt̪aː ɦɛː"
+    questions:
+      - id: "hi-2389"
+        prompt: { en: "Saving the environment is everyone's duty.", bn: "পরিবেশ বাঁচানো সকলের দায়িত্ব।" }
+        answer: true
+      - id: "hi-2390"
+        prompt: { en: "What should not be thrown in the river?", bn: "নদীতে কী ফেলা উচিত নয়?" }
+        options:
+          - { en: "Plastic waste", bn: "প্লাস্টিকের আবর্জনা" }
+          - { en: "Flowers", bn: "ফুল" }
+        answer: 1
+      - id: "hi-2391"
+        prompt: { en: "Cutting trees helps animals.", bn: "গাছ কাটলে পশুদের উপকার হয়।" }
+        answer: false
+  - id: "hi-environment-notice"
+    title: "পাখিদের নিয়ে নোটিস"
+    theme: "environment"
+    sentences:
+      - text: "पक्षियों के लिए पानी रखें।"
+        reading: "pakśiyōm̐ kē liē pānī rakhēm̐."
+        ipa: "pəkʃɪjõː keː lɪeː paːniː rəkʰẽː"
+      - text: "जंगल का संरक्षण करें, वन्य जीव सुरक्षित रहेंगे।"
+        reading: "jaṅgal kā saṁrakśaṇ karēm̐, vany jīv surakśit rahēṅgē."
+        ipa: "dʒəŋɡəl kaː sə̃rəkʃəɳ kərẽː ʋənj dʒiːʋ sʊrəkʃɪt̪ rəɦeːŋɡeː"
+      - text: "ओज़ोन परत की सुरक्षा के लिए गैस कम करें।"
+        reading: "ōzōn parat kī surakśā kē liē gais kam karēm̐."
+        ipa: "oːzoːn pərət̪ kiː sʊrəkʃaː keː lɪeː ɡɛːs kəm kərẽː"
+      - text: "लुप्त होते जीवों की रक्षा सबका कर्तव्य है।"
+        reading: "lupt hōtē jīvōm̐ kī rakśā sabkā kartavy hai."
+        ipa: "lʊpt̪ ɦoːt̪eː dʒiːʋõː kiː rəkʃaː səbkaː kərt̪əʋj ɦɛː"
+    questions:
+      - id: "hi-2392"
+        prompt: { en: "Water should be kept for birds.", bn: "পাখিদের জন্য জল রাখা উচিত।" }
+        answer: true
+      - id: "hi-2393"
+        prompt: { en: "What will remain safe?", bn: "কী নিরাপদ থাকবে?" }
+        options:
+          - { en: "Wildlife", bn: "বন্যপ্রাণী" }
+          - { en: "Factories", bn: "কারখানা" }
+        answer: 1
+      - id: "hi-2394"
+        prompt: { en: "Gas should be increased for the ozone.", bn: "ওজোনের জন্য গ্যাস বাড়ানো উচিত।" }
+        answer: false

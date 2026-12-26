@@ -1,0 +1,75 @@
+schema: 1
+id: "hi-bn-reading-describing"
+name: "পড়া: জিনিস আর মনের অবস্থা বলা"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "দুটো ছোট লেখা, একটা কথাবার্তা আর একটা পাহাড় থেকে পাঠানো পোস্টকার্ড, এই ইউনিটের জিনিস আর মনের অবস্থা বলার শব্দ দিয়ে। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-how-are-you-feeling"
+    title: "আজ কেমন আছ?"
+    theme: "describing"
+    sentences:
+      - text: "आज तुम कैसे हो?"
+        reading: "āj tum kaisē ho?"
+        ipa: "aːdʒ t̪ʊm kɛːseː ɦoː"
+      - text: "मैं अच्छा हूँ, पर थोड़ा थका हूँ।"
+        reading: "maim̐ acchā hūm̐, par thōṛā thakā hūm̐."
+        ipa: "mɛ̃ː ətʃtʃʰaː ɦũː pər t̪ʰoːɽaː t̪ʰəkaː ɦũː"
+      - text: "यह चाय गरम है।"
+        reading: "yah cāy garam hai."
+        ipa: "jəɦ tʃaːj ɡərəm ɦɛː"
+      - text: "अब मैं खुश हूँ।"
+        reading: "ab maim̐ khuś hūm̐."
+        ipa: "əb mɛ̃ː kʰʊʃ ɦũː"
+    questions:
+      - id: "hi-0931"
+        prompt: { en: "How does the speaker feel at first?", bn: "শুরুতে বক্তার কেমন লাগছে?" }
+        options:
+          - { en: "Fine, but a little tired", bn: "ভালো, তবে একটু ক্লান্ত" }
+          - { en: "Very hungry", bn: "খুব খিদে পেয়েছে" }
+        answer: 1
+      - id: "hi-0932"
+        prompt: { en: "What is hot?", bn: "কোনটা গরম?" }
+        options:
+          - { en: "The tea", bn: "চা" }
+          - { en: "The water", bn: "জল" }
+        answer: 1
+      - id: "hi-0933"
+        prompt: { en: "The speaker is sad at the end.", bn: "শেষে বক্তার মন খারাপ।" }
+        answer: false
+  - id: "hi-postcard-from-the-hills"
+    title: "পাহাড় থেকে পোস্টকার্ড"
+    theme: "describing"
+    sentences:
+      - text: "यहाँ का मौसम बहुत अच्छा है।"
+        reading: "yahām̐ kā mausam bahut acchā hai."
+        ipa: "jəɦãː kaː mɔːsəm bəɦʊt̪ ətʃtʃʰaː ɦɛː"
+      - text: "सुबह हवा ठंडी है।"
+        reading: "subah havā ṭhaṇḍī hai."
+        ipa: "sʊbəɦ ɦəʋaː ʈʰəɳɖiː ɦɛː"
+      - text: "यहाँ का खाना बहुत ताज़ा है।"
+        reading: "yahām̐ kā khānā bahut tāzā hai."
+        ipa: "jəɦãː kaː kʰaːnaː bəɦʊt̪ t̪aːzaː ɦɛː"
+      - text: "आसमान साफ़ है और पेड़ हरे हैं।"
+        reading: "āsmān sāf hai aur pēṛ harē haim̐."
+        ipa: "aːsmaːn saːf ɦɛː ɔːr peːɽ ɦəreː ɦɛ̃ː"
+    questions:
+      - id: "hi-0934"
+        prompt: { en: "What is the weather like?", bn: "আবহাওয়া কেমন?" }
+        options:
+          - { en: "Bad", bn: "খারাপ" }
+          - { en: "Good", bn: "ভালো" }
+        answer: 2
+      - id: "hi-0935"
+        prompt: { en: "What is the sky like?", bn: "আকাশ কেমন?" }
+        options:
+          - { en: "Black", bn: "কালো" }
+          - { en: "Clear", bn: "পরিষ্কার" }
+        answer: 2
+      - id: "hi-0936"
+        prompt: { en: "The food there is fresh.", bn: "সেখানকার খাবার টাটকা।" }
+        answer: true

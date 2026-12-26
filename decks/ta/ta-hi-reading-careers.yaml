@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-hi-reading-careers"
+name: "पढ़ना: करियर"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "करियर के शब्दों वाला नौकरी का एक छोटा विज्ञापन। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-job-advert"
+    title: "नौकरी का विज्ञापन"
+    sentences:
+      - text: "கடையில் காசாளர் வேண்டும்."
+        reading: "kaṭaiyil kācāḷar vēṇṭum."
+        ipa: "kaʈaijil kaːsaːɭaɾ ʋeːɳʈum"
+      - text: "காலை ஒன்பது மணிக்கு வாருங்கள், மாலை ஐந்து மணி வரை வேலை."
+        reading: "kālai oṉpatu maṇikku vāruṅkaḷ, mālai aintu maṇi varai vēlai."
+        ipa: "kaːlai onpat̪u maɳikku ʋaːɾuŋkaɭ maːlai aint̪u maɳi ʋaɾai ʋeːlai"
+      - text: "இது பகுதிநேர வேலை."
+        reading: "itu pakutinēra vēlai."
+        ipa: "it̪u pakut̪ineːɾa ʋeːlai"
+      - text: "ஆர்வம் உள்ளவர்கள் பயோடேட்டா கொடுங்கள்."
+        reading: "ārvam uḷḷavarkaḷ payōṭēṭṭā koṭuṅkaḷ."
+        ipa: "aːɾʋam uɭɭaʋaɾkaɭ pajoːʈeːʈʈaː koʈuŋkaɭ"
+      - text: "திறன் இருந்தால் வாய்ப்பு உண்டு."
+        reading: "tiṟaṉ iruntāl vāyppu uṇṭu."
+        ipa: "t̪iran iɾunt̪aːl ʋaːjppu uɳʈu"
+    questions:
+      - id: "ta-5229"
+        prompt: { en: "Who does the shop need?", hi: "दुकान को किसकी ज़रूरत है?" }
+        options:
+          - { en: "A cashier", hi: "कैशियर" }
+          - { en: "A mechanic", hi: "मैकेनिक" }
+          - { en: "A designer", hi: "डिज़ाइनर" }
+        answer: 1
+      - id: "ta-5230"
+        prompt: { en: "When does the working day run?", hi: "काम का समय कब से कब तक है?" }
+        options:
+          - { en: "Nine in the morning to five in the evening", hi: "सुबह नौ से शाम पाँच बजे तक" }
+          - { en: "Five in the morning to nine at night", hi: "सुबह पाँच से रात नौ बजे तक" }
+          - { en: "Only at night", hi: "सिर्फ़ रात में" }
+        answer: 1
+      - id: "ta-5231"
+        prompt: { en: "What kind of job is it?", hi: "यह किस तरह की नौकरी है?" }
+        options:
+          - { en: "Part-time", hi: "पार्ट-टाइम" }
+          - { en: "Full-time", hi: "फ़ुल-टाइम" }
+          - { en: "Daily wage", hi: "दिहाड़ी वाली" }
+        answer: 1
+      - id: "ta-5232"
+        prompt: { en: "What should interested people give?", hi: "जिन्हें दिलचस्पी हो, उन्हें क्या देना है?" }
+        options:
+          - { en: "A biodata", hi: "बायोडाटा" }
+          - { en: "A passport", hi: "पासपोर्ट" }
+          - { en: "A stamp", hi: "डाक टिकट" }
+        answer: 1

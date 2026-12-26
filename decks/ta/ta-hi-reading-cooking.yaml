@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-hi-reading-cooking"
+name: "पढ़ना: रेसिपी कार्ड"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक छोटा रेसिपी कार्ड, जिसमें इस यूनिट तक सिखाए गए खाना बनाने के शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-recipe-card"
+    title: "रेसिपी कार्ड"
+    sentences:
+      - text: "வெங்காயம் நறுக்கு."
+        reading: "veṅkāyam naṟukku."
+        ipa: "ʋeŋkaːjam narukku"
+      - text: "தக்காளி நறுக்கு."
+        reading: "takkāḷi naṟukku."
+        ipa: "t̪akkaːɭi narukku"
+      - text: "கடாயில் வெங்காயம் வதக்கு."
+        reading: "kaṭāyil veṅkāyam vatakku."
+        ipa: "kaʈaːjil ʋeŋkaːjam ʋat̪akku"
+      - text: "தக்காளி போடு."
+        reading: "takkāḷi pōṭu."
+        ipa: "t̪akkaːɭi poːʈu"
+      - text: "கொஞ்சம் உப்பு போடு."
+        reading: "koñcam uppu pōṭu."
+        ipa: "koɲtʃam uppu poːʈu"
+    questions:
+      - id: "ta-9921"
+        prompt: { en: "Which vegetable is sautéed first in the pan?", hi: "कड़ाही में सबसे पहले कौन-सी सब्ज़ी भूनी जाती है?" }
+        options:
+          - { en: "Onion", hi: "प्याज़" }
+          - { en: "Tomato", hi: "टमाटर" }
+          - { en: "Ginger", hi: "अदरक" }
+        answer: 1
+      - id: "ta-9922"
+        prompt: { en: "What small amount is added at the end?", hi: "आख़िर में क्या थोड़ा-सा डाला जाता है?" }
+        options:
+          - { en: "Salt", hi: "नमक" }
+          - { en: "Sugar", hi: "चीनी" }
+          - { en: "Milk", hi: "दूध" }
+        answer: 1
+      - id: "ta-9923"
+        prompt: { en: "The tomato is chopped.", hi: "टमाटर काटा जाता है।" }
+        answer: true

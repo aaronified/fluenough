@@ -7,8 +7,9 @@
 # grammar topics, the three milestones, and each unit's listening and
 # reading passages. The first words and the A1 word units up to the A1
 # mark (gods, kingship, family, numbers, verbs, describing words, places,
-# things, time, body, pronouns) are written, from Wiktionary; the
-# transliteration, sign and grammar units are still planned: the course
+# things, time, body, pronouns, offerings, titles, names), the
+# transliteration unit and the four A1 sign units are written, from
+# Wiktionary and Wikipedia; the grammar units are still planned: the course
 # teaches each as "Coming" until its deck is written.
 #
 # The language code is ISO 639-3 `egy`, Egyptian (Ancient), which covers
@@ -140,6 +141,11 @@ language: "egy"
 genders: ["m", "f"]
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
+alphabet:
+  - "egy-signs-uniliterals"
+  - "egy-signs-biliterals"
+  - "egy-signs-triliterals"
+  - "egy-signs-determinatives"
 units:
   # A1, "Signs and offering formulae".
   #
@@ -151,7 +157,8 @@ units:
   # and ḏ; the dots of suffixes (sḏm.f), the hyphens of compounds; and
   # reading aloud with an e between consonants (nfr, nefer). In place of a
   # living language's sound-differences unit.
-  - planned: { id: "egy-transliteration", grammar: ["transliteration", "egyptological-vocalisation"], words: 0 }
+  - decks: ["egy-transliteration"]
+    words: 24
     listening_passages:
       - { id: "names-vocalised", text: { "en": "A scholar reads names aloud in the Egyptological vocalisation: Imenemhat, Senusret, Sinuhe, Hathor (TLA)" } }
     reading_passages:
@@ -196,14 +203,14 @@ units:
   # (f), G17 (m), N35 (n), D21 (r), O4 (h), V28 (ḥ), Aa1 (ḫ), F32 (ẖ), O34
   # (z), S29 (s), N37 (š), N29 (q), V31 (k), W11 (g), X1 (t), V13 (ṯ), D46
   # (d), I10 (ḏ).
-  - planned: { id: "egy-signs-uniliterals", grammar: "script-uniliterals", words: 0 }
+  - decks: ["egy-signs-uniliterals"]
     listening_passages:
       - { id: "spelling-names", text: { "en": "Royal and private names spelled sign by sign, each uniliteral named and given its sound (TLA)" } }
     reading_passages:
       - { id: "names-in-hieroglyphs", text: { "en": "Five names from Middle Kingdom stelae in hieroglyphs, read with the uniliterals (TLA)" } }
   # 8. The biliterals: about 50 two-consonant signs of the first units, such
   # as Y5 (mn), O1 (pr), V30 (nb), G39 (sꜣ), M23 (sw), D4 (jr), U1 (mꜣ).
-  - planned: { id: "egy-signs-biliterals", grammar: "script-biliterals", words: 0 }
+  - decks: ["egy-signs-biliterals"]
     listening_passages:
       - { id: "two-sounds-one-sign", text: { "en": "Words of the offering formula read aloud, each with the biliteral that writes two of its sounds (TLA)" } }
     reading_passages:
@@ -257,7 +264,7 @@ units:
   # 16. The triliterals, about 30 three-consonant signs (F35 nfr, S34 ꜥnḫ,
   # R4 ḥtp, R8 nṯr, P8 ḫrw), and the phonetic complements that spell out a
   # sign's last consonants.
-  - planned: { id: "egy-signs-triliterals", grammar: ["script-triliterals", "phonetic-complements"], words: 0 }
+  - decks: ["egy-signs-triliterals"]
     listening_passages:
       - { id: "nefer-with-f-and-r", text: { "en": "Words heard and spelled: nfr written with F35 and its complements f and r, ꜥnḫ with S34 and n and ḫ (TLA)" } }
     reading_passages:
@@ -266,7 +273,7 @@ units:
   # B1 (woman), A40 (god), O49 (town), N25 (foreign land), Y1 (papyrus
   # roll, the abstract), D40 (forceful arm), A2 (hand to mouth), the
   # plural strokes, and the stroke Z1 that marks a logogram.
-  - planned: { id: "egy-signs-determinatives", grammar: ["script-determinatives", "script-logograms"], words: 0 }
+  - decks: ["egy-signs-determinatives"]
     listening_passages:
       - { id: "unspoken-signs", text: { "en": "Names and words read aloud while their determinatives are named and left unspoken: a man, a woman, a town (TLA)" } }
     reading_passages:
@@ -309,21 +316,24 @@ units:
     reading_passages:
       - { id: "sdmf-in-the-formula", text: { "en": "The verbs of the offering formula and its wishes, each a sḏm.f taken apart (TLA)" } }
   # 25 to 27. The other A1 themes, each its words, then its sentences.
-  - planned: { id: "egy-offerings", theme: "offerings", words: 40 }
+  - decks: ["egy-offerings"]
+    words: 42
     listening_passages:
       - { id: "thousand-of-bread", text: { "en": "The voice offering heard: a thousand of bread, a thousand of beer, of oxen and fowl (TLA)" } }
     reading_passages:
       - { id: "offering-table", text: { "en": "The inscription around an offering table: what is laid on it and for whom (TLA)" } }
   # Titles: ḥꜣtj-ꜥ (count), ḫtmtj-bjtj (seal-bearer of the king), smr
   # wꜥtj (sole companion), jmj-rꜣ (overseer), sš (scribe), wꜥb (priest).
-  - planned: { id: "egy-titles", theme: "titles", words: 35 }
+  - decks: ["egy-titles"]
+    words: 37
     listening_passages:
       - { id: "count-and-companion", text: { "en": "An official's titles read aloud, from count and seal-bearer to overseer of the priests (TLA)" } }
     reading_passages:
       - { id: "false-door-titles", text: { "en": "The titles on a false door or a stela, ranked from the highest (TLA)" } }
   # Personal and royal names: Jmn-m-ḥꜣt, Z-n-Wsrt, Sꜣ-nht (Sinuhe), names
   # that are sentences (the god is gracious).
-  - planned: { id: "egy-names", theme: "names", words: 25 }
+  - decks: ["egy-names"]
+    words: 25
     listening_passages:
       - { id: "whole-stela", text: { "en": "A whole Middle Kingdom offering stela read aloud, from the formula to the family (TLA)" } }
     reading_passages:

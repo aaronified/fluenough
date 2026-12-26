@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-hi-reading-relationships"
+name: "पढ़ना: रिश्ते"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "रिश्तों के शब्दों वाली दोस्त को धन्यवाद की एक छोटी चिट्ठी। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-thank-you-note"
+    title: "धन्यवाद की चिट्ठी"
+    sentences:
+      - text: "அன்புள்ள சிநேகிதிக்கு, நன்றி."
+        reading: "aṉpuḷḷa cinēkitikku, naṉṟi."
+        ipa: "anpuɭɭa sineːkit̪ikku nanri"
+      - text: "உன் உதவிக்கு நன்றி."
+        reading: "uṉ utavikku naṉṟi."
+        ipa: "un ut̪aʋikku nanri"
+      - text: "உன் அக்கறை எனக்குத் தெரியும்."
+        reading: "uṉ akkaṟai eṉakkut teriyum."
+        ipa: "un akkarai enakkut̪ t̪eɾijum"
+      - text: "நல்ல நட்பு பெரிய பரிசு."
+        reading: "nalla naṭpu periya paricu."
+        ipa: "nalla naʈpu peɾija paɾisu"
+      - text: "அடுத்த வாரம் வீட்டுக்கு வா, விருந்து உண்டு."
+        reading: "aṭutta vāram vīṭṭukku vā, viruntu uṇṭu."
+        ipa: "aʈut̪t̪a ʋaːɾam ʋiːʈʈukku ʋaː ʋiɾunt̪u uɳʈu"
+    questions:
+      - id: "ta-5258"
+        prompt: { en: "Who is the note written to?", hi: "चिट्ठी किसे लिखी गई है?" }
+        options:
+          - { en: "A female friend", hi: "एक सहेली को" }
+          - { en: "A neighbour", hi: "एक पड़ोसी को" }
+          - { en: "A teacher", hi: "एक शिक्षक को" }
+        answer: 1
+      - id: "ta-5259"
+        prompt: { en: "What does the writer thank her for?", hi: "लिखने वाले उन्हें किस बात के लिए धन्यवाद देते हैं?" }
+        options:
+          - { en: "Her help", hi: "उनकी मदद के लिए" }
+          - { en: "A gift of money", hi: "पैसों के तोहफ़े के लिए" }
+          - { en: "A wedding card", hi: "शादी के कार्ड के लिए" }
+        answer: 1
+      - id: "ta-5260"
+        prompt: { en: "What is the invitation?", hi: "न्योता क्या है?" }
+        options:
+          - { en: "Come home next week for a meal", hi: "अगले हफ़्ते घर आकर खाना खाएँ" }
+          - { en: "Come tomorrow to a film", hi: "कल फ़िल्म देखने आएँ" }
+          - { en: "Come to a wedding hall", hi: "शादी के मंडप में आएँ" }
+        answer: 1

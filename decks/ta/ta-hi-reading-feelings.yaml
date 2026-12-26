@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-hi-reading-feelings"
+name: "पढ़ना: भावनाएँ"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "भावनाओं के शब्दों वाली दोस्त को एक छोटी चिट्ठी। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-a-letter-to-a-friend"
+    title: "दोस्त को चिट्ठी"
+    sentences:
+      - text: "நண்பா, வணக்கம்."
+        reading: "naṇpā, vaṇakkam."
+        ipa: "naɳpaː ʋaɳakkam"
+      - text: "இங்கே எனக்குத் தனிமை இருக்கிறது."
+        reading: "iṅkē eṉakkut taṉimai irukkiṟatu."
+        ipa: "iŋkeː enakkut̪ t̪animai iɾukkirat̪u"
+      - text: "உன் நினைவு வருகிறது."
+        reading: "uṉ niṉaivu varukiṟatu."
+        ipa: "un ninaiʋu ʋaɾukirat̪u"
+      - text: "நாளை நான் வருகிறேன், எனக்கு உற்சாகம்."
+        reading: "nāḷai nāṉ varukiṟēṉ, eṉakku uṟcākam."
+        ipa: "naːɭai naːn ʋaɾukireːn enakku ursaːkam"
+      - text: "உன்மேல் எனக்கு அன்பு இருக்கிறது."
+        reading: "uṉmēl eṉakku aṉpu irukkiṟatu."
+        ipa: "unmeːl enakku anpu iɾukkirat̪u"
+      - text: "கவலை வேண்டாம்."
+        reading: "kavalai vēṇṭām."
+        ipa: "kaʋalai ʋeːɳʈaːm"
+    questions:
+      - id: "ta-5204"
+        prompt: { en: "How does the writer feel where he or she is now?", hi: "चिट्ठी लिखने वाले अभी जहाँ हैं, वहाँ उन्हें कैसा लग रहा है?" }
+        options:
+          - { en: "Lonely", hi: "अकेलापन" }
+          - { en: "Angry", hi: "गुस्सा" }
+          - { en: "Bored", hi: "ऊब" }
+        answer: 1
+      - id: "ta-5205"
+        prompt: { en: "How does the writer feel about tomorrow?", hi: "कल के बारे में लिखने वाले कैसा महसूस कर रहे हैं?" }
+        options:
+          - { en: "Excited", hi: "उत्साह" }
+          - { en: "Afraid", hi: "डर" }
+          - { en: "Ashamed", hi: "शर्म" }
+        answer: 1
+      - id: "ta-5206"
+        prompt: { en: "What does the writer ask the friend?", hi: "लिखने वाले दोस्त से क्या कहते हैं?" }
+        options:
+          - { en: "Not to worry", hi: "चिंता न करें" }
+          - { en: "To send money", hi: "पैसे भेजें" }
+          - { en: "To write soon", hi: "जल्दी चिट्ठी लिखें" }
+        answer: 1

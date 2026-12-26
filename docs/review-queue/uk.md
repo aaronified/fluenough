@@ -191,3 +191,8 @@ Facets a deck builder doubts, for a Ukrainian reviewer. See [README](README.md).
 | uk-12123 | culture-10 | ipa | Stress of Орлика was set by the builder: no Wiktionary or Wikipedia form marks it | UK-C-CULTURE-2 | 2026-12-23 |
 | uk-12033 | culture-4 | meaning | The source sentence has a typing slip (smetimes) kept as published | UK-C-CULTURE-2 | 2026-12-23 |
 | uk-12092 | culture-8 | meaning | A Cyrillic letter typed in the word is in the source sentence was written in Latin | UK-C-CULTURE-2 | 2026-12-23 |
+| uk-12139 | travel | meaning | Розклад's first Wiktionary sense is decomposition; the gloss used is the second sense, schedule | UK-GAP | 2026-12-25 |
+| uk-12159 | environment | meaning | Переробка is glossed recycling (third Wiktionary sense); processing and reprocessing are the first two | UK-GAP | 2026-12-25 |
+| uk-12160 | environment | meaning | Потепління is glossed warming from its verbal-noun entry; check the sense for climate use | UK-GAP | 2026-12-25 |
+| uk-12158 | environment | meaning | Вимирання is glossed extinction from its verbal-noun entry; check the sense | UK-GAP | 2026-12-25 |
+| uk-12144 | adjectives-2 | ipa | The stress is from the Wiktionary entry (кри́вий); check the stress and the reading kryvyi | UK-GAP | 2026-12-25 |

@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-weddings"
+name: "पढ़ना: शादियाँ"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "रिश्तेदार शादी की तैयारी की योजना बनाते हैं, और शादी का एक निमंत्रण कार्ड, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-wedding-plans"
+    title: "रिश्तेदार शादी की योजना बनाते हैं"
+    theme: "weddings"
+    sentences:
+      - text: "আগামী মাসে আমাদের বাড়িতে বিয়ে।"
+        reading: "āgāmi māse āmāder bāṛite biye."
+        ipa: "aɡami mase amad̪er baɽit̪e bije"
+      - text: "মা বললেন, সবাইকে নিমন্ত্রণ করতে হবে।"
+        reading: "mā bôlolen, sôbāike nimontron kôrote hôbe."
+        ipa: "ma bɔlolen sɔbaike nimont̪ron kɔrot̪e ɦɔbe"
+      - text: "বাবা মণ্ডপের আয়োজন করবেন।"
+        reading: "bābā mônḍoper āyojon kôroben."
+        ipa: "baba mɔnɖoper ajodʒon kɔroben"
+      - text: "কাকা আর মামা বাজনার ব্যবস্থা করবেন।"
+        reading: "kākā ār māmā bājonār bêbosthā kôroben."
+        ipa: "kaka ar mama badʒonar bæbost̪ʰa kɔroben"
+      - text: "আমি বধূর জন্য একটা বেনারসি কিনব।"
+        reading: "āmi bodhur jonn ekoṭā benārosi kinob."
+        ipa: "ami bod̪ʱur dʒonn ekoʈa benarosi kinob"
+    questions:
+      - id: "bn-3808"
+        prompt: { en: "The family is planning a wedding for next month.", hi: "परिवार अगले महीने होने वाली शादी की योजना बना रहा है।" }
+        answer: true
+      - id: "bn-3809"
+        prompt: { en: "Who will arrange the band?", hi: "बाजे का इंतज़ाम कौन करेगा?" }
+        options:
+          - { en: "The uncle and the maternal uncle", hi: "चाचा और मामा" }
+          - { en: "The bride", hi: "दुल्हन" }
+        answer: 1
+      - id: "bn-3810"
+        prompt: { en: "Who will arrange the pavilion?", hi: "मंडप का इंतज़ाम कौन करेगा?" }
+        options:
+          - { en: "The father", hi: "पिताजी" }
+          - { en: "The guests", hi: "मेहमान" }
+        answer: 1
+  - id: "bn-wedding-card"
+    title: "शादी का निमंत्रण कार्ड"
+    theme: "weddings"
+    sentences:
+      - text: "শুভ বিবাহ উপলক্ষে আপনাকে নিমন্ত্রণ জানানো হচ্ছে।"
+        reading: "śubh bibāh upolokkhe āponāke nimontron jānāno hôcche."
+        ipa: "ʃubʱ bibaɦ upolokkʰe aponake nimont̪ron dʒanano ɦɔtʃtʃʰe"
+      - text: "অনুষ্ঠান শুক্রবার সন্ধ্যা সাতটায়।"
+        reading: "ônuśṭhān śukrobār sônddhā sātoṭāy."
+        ipa: "ɔnuʃʈʰan ʃukrobar sɔnd̪d̪ʱa sat̪oʈaj"
+      - text: "স্থান: আমাদের বাড়ির মণ্ডপ।"
+        reading: "sthān: āmāder bāṛir mônḍop."
+        ipa: "st̪ʰan amad̪er baɽir mɔnɖop"
+      - text: "দয়া করে সময়মতো আসবেন।"
+        reading: "dôyā kôre sômoyomoto āsoben."
+        ipa: "d̪ɔja kɔre sɔmojomot̪o asoben"
+      - text: "আপনাদের আশীর্বাদ প্রার্থী।"
+        reading: "āponāder āśirbād prārthi."
+        ipa: "aponad̪er aʃirbad̪ prart̪ʰi"
+    questions:
+      - id: "bn-3811"
+        prompt: { en: "The card invites the reader to a wedding.", hi: "कार्ड पढ़ने वाले को शादी में बुलाता है।" }
+        answer: true
+      - id: "bn-3812"
+        prompt: { en: "When does the ceremony start?", hi: "समारोह कब शुरू होता है?" }
+        options:
+          - { en: "On Friday evening at seven", hi: "शुक्रवार शाम सात बजे" }
+          - { en: "On Monday morning", hi: "सोमवार सुबह" }
+        answer: 1
+      - id: "bn-3813"
+        prompt: { en: "Where is the ceremony held?", hi: "समारोह कहाँ होता है?" }
+        options:
+          - { en: "In the family's own pavilion", hi: "परिवार के अपने मंडप में" }
+          - { en: "In a hotel", hi: "एक होटल में" }
+        answer: 1

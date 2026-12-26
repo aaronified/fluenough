@@ -1,0 +1,48 @@
+schema: 1
+id: "ta-bn-reading-market"
+name: "পড়া: বাজারের দোকানের বোর্ড"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাজারের একটা দোকানের ছোট বোর্ড: দাম, ছাড় আর বাজার। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-market-board"
+    title: "বাজারের বোর্ড"
+    sentences:
+      - text: "சந்தை பெரியது."
+        reading: "cantai periyatu."
+        ipa: "sant̪ai peɾijat̪u"
+      - text: "விலை நூறு ரூபாய்."
+        reading: "vilai nūṟu rūpāy."
+        ipa: "ʋilai nuːru ɾuːpaːj"
+      - text: "தள்ளுபடி இருக்கிறது."
+        reading: "taḷḷupaṭi irukkiṟatu."
+        ipa: "t̪aɭɭupaʈi iɾukkirat̪u"
+      - text: "பத்து ரூபாய் தள்ளுபடி."
+        reading: "pattu rūpāy taḷḷupaṭi."
+        ipa: "pat̪t̪u ɾuːpaːj t̪aɭɭupaʈi"
+    questions:
+      - id: "ta-9747"
+        prompt: { en: "How big is the discount?", bn: "কত ছাড় দেওয়া হচ্ছে?" }
+        options:
+          - { en: "Ten", bn: "দশ" }
+          - { en: "Fifty", bn: "পঞ্চাশ" }
+          - { en: "A hundred", bn: "একশো" }
+        answer: 1
+      - id: "ta-9748"
+        prompt: { en: "What is the price before the discount?", bn: "ছাড়ের আগে দাম কত?" }
+        options:
+          - { en: "Ten", bn: "দশ" }
+          - { en: "A hundred", bn: "একশো" }
+          - { en: "A thousand", bn: "এক হাজার" }
+        answer: 2
+      - id: "ta-9749"
+        prompt: { en: "How is the market described?", bn: "বাজারটা কেমন বলা হয়েছে?" }
+        options:
+          - { en: "Big", bn: "বড়" }
+          - { en: "Small", bn: "ছোট" }
+          - { en: "New", bn: "নতুন" }
+        answer: 1

@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-pronouns"
+name: "পড়া: কে কে"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সে আর আমরা কোথায় যাচ্ছি তা নিয়ে ছোট কথাবার্তা, “তুমি” বোঝানোর ঘরোয়া শব্দ-সহ। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-who-is-who"
+    title: "কে কে"
+    sentences:
+      - text: "அவன் எங்கே போகிறான்?"
+        reading: "avaṉ eṅkē pōkiṟāṉ?"
+        ipa: "aʋan eŋkeː poːkiraːn"
+      - text: "அவன் வீட்டுக்குப் போகிறான்."
+        reading: "avaṉ vīṭṭukkup pōkiṟāṉ."
+        ipa: "aʋan ʋiːʈʈukkup poːkiraːn"
+      - text: "நீ எங்கே போகிறாய்?"
+        reading: "nī eṅkē pōkiṟāy?"
+        ipa: "niː eŋkeː poːkiraːj"
+      - text: "நாங்கள் வீட்டுக்குப் போகிறோம்."
+        reading: "nāṅkaḷ vīṭṭukkup pōkiṟōm."
+        ipa: "naːŋkaɭ ʋiːʈʈukkup poːkiroːm"
+    questions:
+      - id: "ta-9703"
+        prompt: { en: "Who is going somewhere?", bn: "কারা কোথাও যাচ্ছে?" }
+        options:
+          - { en: "He and the speakers", bn: "সে আর বক্তারা" }
+          - { en: "Only she", bn: "শুধু মেয়েটি" }
+          - { en: "Nobody", bn: "কেউ না" }
+        answer: 1
+      - id: "ta-9704"
+        prompt: { en: "Someone is asked a question with the informal word for you.", bn: "কাউকে “তুমি” বোঝানোর ঘরোয়া শব্দ দিয়ে প্রশ্ন করা হয়েছে।" }
+        answer: true
+      - id: "ta-9705"
+        prompt: { en: "Where are the speakers going?", bn: "বক্তারা কোথায় যাচ্ছেন?" }
+        options:
+          - { en: "To the market", bn: "বাজারে" }
+          - { en: "Home", bn: "বাড়িতে" }
+          - { en: "To school", bn: "স্কুলে" }
+        answer: 2

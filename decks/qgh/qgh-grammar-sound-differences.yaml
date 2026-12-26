@@ -1,0 +1,43 @@
+"schema": 1
+"id": "qgh-grammar-sound-differences"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "qgh"
+  "iso639_3": "qgh"
+  "name": "Archaic Greek"
+  "script": "greek"
+  "icon": "Ο"
+"license": "CC-BY-SA-4.0"
+"source": "en.wikipedia.org 'Ancient Greek phonology'; the words and their readings are the course's own cards (en.wiktionary.org)."
+"tags": ["beginner", "grammar", "unreviewed"]
+"pattern":
+  "slots": ["first", "second"]
+  "entries":
+    - "lemma": "π και φ"
+      "key": "p-ph"
+      "reading": "p kai ph"
+      "forms":
+        "first": "πόσε"
+        "second": "φύλοπις"
+      "readings":
+        "first": "pose"
+        "second": "phylopis"
+    - "lemma": "τ και θ"
+      "key": "t-th"
+      "reading": "t kai th"
+      "forms":
+        "first": "τέκος"
+        "second": "θέαινα"
+      "readings":
+        "first": "tekos"
+        "second": "theaina"
+    - "lemma": "κ και χ"
+      "key": "k-kh"
+      "reading": "k kai ch"
+      "forms":
+        "first": "κίω"
+        "second": "χώομαι"
+      "readings":
+        "first": "kiō"
+        "second": "chōomai"

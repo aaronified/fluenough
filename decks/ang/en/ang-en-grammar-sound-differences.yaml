@@ -1,0 +1,31 @@
+"schema": 1
+"id": "ang-en-grammar-sound-differences"
+"kind": "layer"
+"core": "ang-grammar-sound-differences"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Sounds that differ: vowel length and consonants"
+"description": "Pairs of Old English words from Smith's grammar that differ in one sound: a long or short vowel, and c, h, f and s said differently. Not yet checked by an Anglo-Saxonist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "Sounds that differ: vowel length and consonants"
+  "slot_name": "which word"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "first": "first word"
+    "second": "second word"
+  "entries":
+    "length-o": "first: good; second: God"
+    "length-a": "first: crime; second: man"
+    "length-or": "first: he went; second: for"
+    "c-hard-soft": "first: king; second: child"
+    "c-hard-soft-2": "first: queen; second: to chew"
+    "h-place": "first: to have; second: through"
+    "f-voice": "first: over; second: to rise"
+  "notes": "Smith, section 6: vowel length alone can tell two words apart, so learn it with each word (the macron marks a long vowel). Section 8: c is like k, but before e, i, æ, ea and eo a light y sound came in, which later became ch; cg is like dge in edge; h at the start is as in English, at the end of a syllable like German ch. Section 9: f, s and ð (þ) are voiced between vowels (v, z, th in though) and voiceless otherwise."

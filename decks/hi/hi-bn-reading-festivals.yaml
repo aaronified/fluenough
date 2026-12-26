@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-festivals"
+name: "পড়া: উৎসবের পরিকল্পনা"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "একটা উৎসব নিয়ে দুটো ছোট অনুচ্ছেদ: পড়শিদের পরিকল্পনা, আর খাওয়ার নিমন্ত্রণ। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-festival-days"
+    title: "উৎসবের দিনগুলো"
+    theme: "festivals"
+    sentences:
+      - text: "इस हफ़्ते दिवाली है।"
+        reading: "is haftē divālī hai."
+        ipa: "ɪs ɦəft̪eː d̪ɪʋaːliː ɦɛː"
+      - text: "सोमवार को हम घर पर हैं।"
+        reading: "sōmvār kō ham ghar par haim̐."
+        ipa: "soːmʋaːr koː ɦəm ɡʱər pər ɦɛ̃ː"
+      - text: "मंगलवार को सब मिठाई है।"
+        reading: "maṅgalvār kō sab miṭhāī hai."
+        ipa: "məŋɡəlʋaːr koː səb mɪʈʰaːiː ɦɛː"
+      - text: "शाम को आरती होती है।"
+        reading: "śām kō ārtī hōtī hai."
+        ipa: "ʃaːm koː aːrt̪iː ɦoːt̪iː ɦɛː"
+    questions:
+      - id: "hi-1412"
+        prompt: { en: "Diwali is this week.", bn: "দিওয়ালি এই সপ্তাহে।" }
+        answer: true
+      - id: "hi-1413"
+        prompt: { en: "Where are they on Monday?", bn: "সোমবার তাঁরা কোথায়?" }
+        options:
+          - { en: "At home", bn: "বাড়িতে" }
+          - { en: "At the market", bn: "বাজারে" }
+        answer: 1
+      - id: "hi-1414"
+        prompt: { en: "The sweets are shared on Monday.", bn: "সোমবার মিষ্টি ভাগ করা হয়।" }
+        answer: false
+  - id: "hi-festival-invitation"
+    title: "ভোজের নিমন্ত্রণ"
+    theme: "festivals"
+    sentences:
+      - text: "पड़ोसी, हमारे घर होली की दावत है।"
+        reading: "paṛōsī, hamārē ghar hōlī kī dāvat hai."
+        ipa: "pəɽoːsiː ɦəmaːreː ɡʱər ɦoːliː kiː d̪aːʋət̪ ɦɛː"
+      - text: "आप सब मेहमान हैं।"
+        reading: "āp sab mēhmān haim̐."
+        ipa: "aːp səb meːɦmaːn ɦɛ̃ː"
+      - text: "दोपहर बारह बजे आना।"
+        reading: "dōphar bārah bajē ānā."
+        ipa: "d̪oːpɦər baːrəɦ bədʒeː aːnaː"
+      - text: "लड्डू और सेवई है।"
+        reading: "laḍḍū aur sēvaī hai."
+        ipa: "ləɖɖuː ɔːr seːʋəiː ɦɛː"
+    questions:
+      - id: "hi-1415"
+        prompt: { en: "The feast is at a neighbour’s house.", bn: "ভোজটা লেখকের পড়শির বাড়িতে।" }
+        answer: false
+      - id: "hi-1416"
+        prompt: { en: "What will be served?", bn: "কী খাওয়ানো হবে?" }
+        options:
+          - { en: "Laddoo and sevai", bn: "লাড্ডু আর সেমাই" }
+          - { en: "Rice and dal", bn: "ভাত আর ডাল" }
+        answer: 1
+      - id: "hi-1417"
+        prompt: { en: "The invitation is for everyone.", bn: "নিমন্ত্রণ সকলের।" }
+        answer: true

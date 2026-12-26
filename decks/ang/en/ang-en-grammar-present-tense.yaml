@@ -1,0 +1,30 @@
+"schema": 1
+"id": "ang-en-grammar-present-tense"
+"kind": "layer"
+"core": "ang-grammar-present-tense"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "The present tense"
+"description": "The present tense of feallan (to fall), ceosan (to choose), drifan (to drive) and habban (to have). Not yet checked by an Anglo-Saxonist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "The present tense"
+  "slot_name": "person"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "1sg": "I (first person)"
+    "2sg": "you, one person (second person)"
+    "3sg": "he, she or it (third person)"
+    "pl": "we, you (several) or they"
+  "entries":
+    "feallan": "to fall"
+    "ceosan": "to choose"
+    "drifan": "to drive"
+    "habban": "to have"
+  "notes": "Smith, section 57: the usual endings are -e, -est, -eð and, for the plural, -að. Early West Saxon often changes the stem vowel in the second and third singular (section 60); this unit gives the unchanged forms of section 59. Old English uses the present for the future too."

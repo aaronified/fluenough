@@ -1,0 +1,48 @@
+schema: 1
+id: "ta-hi-reading-time"
+name: "पढ़ना: खुलने का समय"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दिनों और घंटों का एक छोटा टाइम-टेबल, जिसमें हफ़्ते का दिन और समय कोर्स वाले तरीक़े से कहा गया है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-opening-hours"
+    title: "खुलने का समय"
+    sentences:
+      - text: "திங்கள் காலை மணி ஒன்பது."
+        reading: "tiṅkaḷ kālai maṇi oṉpatu."
+        ipa: "t̪iŋkaɭ kaːlai maɳi onpat̪u"
+      - text: "வெள்ளி மாலை மணி ஆறு."
+        reading: "veḷḷi mālai maṇi āṟu."
+        ipa: "ʋeɭɭi maːlai maɳi aːru"
+      - text: "சனி, ஞாயிறு இல்லை."
+        reading: "caṉi, ñāyiṟu illai."
+        ipa: "sani ɲaːjiru illai"
+      - text: "இன்று புதன்."
+        reading: "iṉṟu putaṉ."
+        ipa: "inru put̪an"
+    questions:
+      - id: "ta-9726"
+        prompt: { en: "What hour is given for Monday morning?", hi: "सोमवार सुबह का कौन-सा समय दिया गया है?" }
+        options:
+          - { en: "Eight", hi: "आठ" }
+          - { en: "Nine", hi: "नौ" }
+          - { en: "Ten", hi: "दस" }
+        answer: 2
+      - id: "ta-9727"
+        prompt: { en: "On which days is there nothing?", hi: "किन दिनों में कुछ नहीं होता?" }
+        options:
+          - { en: "Monday and Tuesday", hi: "सोमवार और मंगलवार" }
+          - { en: "Saturday and Sunday", hi: "शनिवार और रविवार" }
+          - { en: "Wednesday only", hi: "सिर्फ़ बुधवार" }
+        answer: 2
+      - id: "ta-9728"
+        prompt: { en: "Which day is it today?", hi: "आज कौन-सा दिन है?" }
+        options:
+          - { en: "Monday", hi: "सोमवार" }
+          - { en: "Wednesday", hi: "बुधवार" }
+          - { en: "Friday", hi: "शुक्रवार" }
+        answer: 2

@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-location"
+name: "पढ़ना: कमरे के लेबल"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "अंदर, बाहर, पीछे और ऊपर के शब्दों से लोगों और चीज़ों की जगह बताते चार छोटे लेबल। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-room-labels"
+    title: "कमरे के लेबल"
+    sentences:
+      - text: "அப்பா உள்ளே இருக்கிறார்."
+        reading: "appā uḷḷē irukkiṟār."
+        ipa: "appaː uɭɭeː iɾukkiraːɾ"
+      - text: "அம்மா வெளியே இருக்கிறார்."
+        reading: "ammā veḷiyē irukkiṟār."
+        ipa: "ammaː ʋeɭijeː iɾukkiraːɾ"
+      - text: "தங்கை பின்னால் இருக்கிறாள்."
+        reading: "taṅkai piṉṉāl irukkiṟāḷ."
+        ipa: "t̪aŋkai pinnaːl iɾukkiraːɭ"
+      - text: "தண்ணீர் மேலே இருக்கிறது."
+        reading: "taṇṇīr mēlē irukkiṟatu."
+        ipa: "t̪aɳɳiːɾ meːleː iɾukkirat̪u"
+    questions:
+      - id: "ta-9729"
+        prompt: { en: "Who is outside?", hi: "बाहर कौन है?" }
+        options:
+          - { en: "Father", hi: "पिताजी" }
+          - { en: "Mother", hi: "माँ" }
+          - { en: "The younger sister", hi: "छोटी बहन" }
+        answer: 2
+      - id: "ta-9730"
+        prompt: { en: "Where is the water?", hi: "पानी कहाँ है?" }
+        options:
+          - { en: "Above", hi: "ऊपर" }
+          - { en: "Below", hi: "नीचे" }
+          - { en: "Inside", hi: "अंदर" }
+        answer: 1
+      - id: "ta-9731"
+        prompt: { en: "Father is behind.", hi: "पिताजी पीछे हैं।" }
+        answer: false

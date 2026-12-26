@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-verbs-3"
+name: "পড়া: ডায়েরির পাতা"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "অতীত কালে লেখা ডায়েরির ছোট একটা পাতা, এই ইউনিট পর্যন্ত শেখা ক্রিয়া দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-diary-entry"
+    title: "ডায়েরির পাতা"
+    sentences:
+      - text: "இன்று காலை நான் ஆறு மணிக்கு விழித்தேன்."
+        reading: "iṉṟu kālai nāṉ āṟu maṇikku viḻittēṉ."
+        ipa: "inru kaːlai naːn aːru maɳikku ʋiɻit̪t̪eːn"
+      - text: "அம்மா சமைத்தார்."
+        reading: "ammā camaittār."
+        ipa: "ammaː samait̪t̪aːɾ"
+      - text: "மாலையில் நண்பனைச் சந்தித்தேன்."
+        reading: "mālaiyil naṇpaṉaic cantittēṉ."
+        ipa: "maːlaijil naɳpanais sant̪it̪t̪eːn"
+      - text: "நாங்கள் பூங்காவுக்குப் போனோம்."
+        reading: "nāṅkaḷ pūṅkāvukkup pōṉōm."
+        ipa: "naːŋkaɭ puːŋkaːʋukkup poːnoːm"
+    questions:
+      - id: "ta-9938"
+        prompt: { en: "Whom did the writer meet in the evening?", bn: "সন্ধেবেলা লেখক কার সঙ্গে দেখা করেছেন?" }
+        options:
+          - { en: "A friend", bn: "একজন বন্ধু" }
+          - { en: "A teacher", bn: "একজন শিক্ষক" }
+          - { en: "A doctor", bn: "একজন ডাক্তার" }
+        answer: 1
+      - id: "ta-9939"
+        prompt: { en: "Where did they go?", bn: "ওঁরা কোথায় গিয়েছিলেন?" }
+        options:
+          - { en: "To the park", bn: "পার্কে" }
+          - { en: "To the market", bn: "বাজারে" }
+          - { en: "To the temple", bn: "মন্দিরে" }
+        answer: 1
+      - id: "ta-9940"
+        prompt: { en: "The writer's mother cooked.", bn: "লেখকের মা রান্না করেছিলেন।" }
+        answer: true

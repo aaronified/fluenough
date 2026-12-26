@@ -1,0 +1,67 @@
+schema: 1
+id: "hi-bn-reading-persian-words"
+name: "পড়া: দোকান আর অফিস"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "এই ইউনিটের ফারসি শব্দ দিয়ে দুটো ছোট অনুচ্ছেদ: শহরের মানুষ আর জায়গা, আর একটা অফিসের দরজাগুলো। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-shopkeepers-and-houses"
+    title: "দোকানদার আর বাড়িগুলো"
+    sentences:
+      - text: "दुकानदार बाज़ार में है।"
+        reading: "dukāndār bāzār mēm̐ hai."
+        ipa: "d̪ʊkaːnd̪aːr baːzaːr mẽː ɦɛː"
+      - text: "डाकखाना स्टेशन के पास है।"
+        reading: "ḍākkhānā sṭēśan kē pās hai."
+        ipa: "ɖaːkkʰaːnaː sʈeːʃən keː paːs ɦɛː"
+      - text: "किताबख़ाना बड़ा और साफ़ है।"
+        reading: "kitābk͟hānā baṛā aur sāf hai."
+        ipa: "kɪt̪aːbxaːnaː bəɽaː ɔːr saːf ɦɛː"
+      - text: "वह बहुत ईमानदार है।"
+        reading: "vah bahut īmāndār hai."
+        ipa: "ʋəɦ bəɦʊt̪ iːmaːnd̪aːr ɦɛː"
+    questions:
+      - id: "hi-1418"
+        prompt: { en: "The post office is near the station.", bn: "ডাকঘরটা স্টেশনের কাছে।" }
+        answer: true
+      - id: "hi-1419"
+        prompt: { en: "What is big and clean?", bn: "কোনটা বড় আর পরিষ্কার?" }
+        options:
+          - { en: "The library", bn: "গ্রন্থাগার" }
+          - { en: "The market", bn: "বাজার" }
+        answer: 1
+      - id: "hi-1420"
+        prompt: { en: "The shopkeeper is dishonest.", bn: "দোকানদার অসৎ।" }
+        answer: false
+  - id: "hi-office-doors"
+    title: "একটা অফিসের দরজা"
+    sentences:
+      - text: "पहला दरवाज़ा: डाकखाना।"
+        reading: "pahlā darvāzā: ḍākkhānā."
+        ipa: "pəɦlaː d̪ərʋaːzaː ɖaːkkʰaːnaː"
+      - text: "दूसरा दरवाज़ा: किताबख़ाना।"
+        reading: "dūsrā darvāzā: kitābk͟hānā."
+        ipa: "d̪uːsraː d̪ərʋaːzaː kɪt̪aːbxaːnaː"
+      - text: "यहाँ सब ज़िम्मेदार लोग हैं।"
+        reading: "yahām̐ sab zimmēdār lōg haim̐."
+        ipa: "jəɦãː səb zɪmmeːd̪aːr loːɡ ɦɛ̃ː"
+      - text: "बेशक यहाँ आना।"
+        reading: "bēśak yahām̐ ānā."
+        ipa: "beːʃək jəɦãː aːnaː"
+    questions:
+      - id: "hi-1421"
+        prompt: { en: "The second door leads to the post office.", bn: "দ্বিতীয় দরজা দিয়ে ডাকঘরে যাওয়া যায়।" }
+        answer: false
+      - id: "hi-1422"
+        prompt: { en: "What is the first door?", bn: "প্রথম দরজায় কী আছে?" }
+        options:
+          - { en: "The post office", bn: "ডাকঘর" }
+          - { en: "The library", bn: "গ্রন্থাগার" }
+        answer: 1
+      - id: "hi-1423"
+        prompt: { en: "Responsible people work here.", bn: "এখানে দায়িত্বশীল মানুষেরা কাজ করেন।" }
+        answer: true

@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-workplace"
+name: "পড়া: অফিসের নোটিশ"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "অফিসের বোর্ডে টাঙানো একটা নোটিশ, এই ইউনিট পর্যন্ত শেখা কর্মক্ষেত্রের শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-office-notice"
+    title: "অফিসের নোটিশ"
+    sentences:
+      - text: "நாளை காலை பத்து மணிக்கு கூட்டம்."
+        reading: "nāḷai kālai pattu maṇikku kūṭṭam."
+        ipa: "naːɭai kaːlai pat̪t̪u maɳikku kuːʈʈam"
+      - text: "மேலாளர் பேசுகிறார்."
+        reading: "mēlāḷar pēcukiṟār."
+        ipa: "meːlaːɭaɾ peːsukiraːɾ"
+      - text: "ஊழியர்கள் எல்லோரும் வாருங்கள்."
+        reading: "ūḻiyarkaḷ ellōrum vāruṅkaḷ."
+        ipa: "uːɻijaɾkaɭ elloːɾum ʋaːɾuŋkaɭ"
+      - text: "படிவத்தில் கையெழுத்திடுங்கள்."
+        reading: "paṭivattil kaiyeḻuttiṭuṅkaḷ."
+        ipa: "paʈiʋat̪t̪il kaijeɻut̪t̪iʈuŋkaɭ"
+    questions:
+      - id: "ta-9953"
+        prompt: { en: "At what time is the meeting?", bn: "মিটিং কটায়?" }
+        options:
+          - { en: "Ten in the morning", bn: "সকাল দশটায়" }
+          - { en: "Six in the evening", bn: "সন্ধে ছটায়" }
+          - { en: "Eight in the morning", bn: "সকাল আটটায়" }
+        answer: 1
+      - id: "ta-9954"
+        prompt: { en: "Who speaks at the meeting?", bn: "মিটিংয়ে কে কথা বলবেন?" }
+        options:
+          - { en: "The manager", bn: "ম্যানেজার" }
+          - { en: "The farmer", bn: "চাষি" }
+          - { en: "The doctor", bn: "ডাক্তার" }
+        answer: 1
+      - id: "ta-9955"
+        prompt: { en: "Everyone is asked to sign a form.", bn: "সবাইকে একটা ফর্মে সই করতে বলা হয়েছে।" }
+        answer: true

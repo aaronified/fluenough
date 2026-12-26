@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-emphasis"
+name: "पढ़ना: बस यही वाला"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "एक व्यक्ति अपनी एक पसंद पर अड़ा है, और कुछ छोटे विज्ञापन नारे, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-only-this-one"
+    title: "एक ही पसंद पर अड़े रहना"
+    theme: "shopping"
+    sentences:
+      - text: "আমি এই জামাটাই চাই।"
+        reading: "āmi ei jāmāṭāi cāi."
+        ipa: "ami ei dʒamaʈai tʃai"
+      - text: "অন্য কিছু আমার দরকার নেই।"
+        reading: "ônn kichu āmār dôrokār nei."
+        ipa: "ɔnn kitʃʰu amar d̪ɔrokar nei"
+      - text: "তুমি যা বলবে সেটাই করব।"
+        reading: "tumi jā bôlobe seṭāi kôrob."
+        ipa: "t̪umi dʒa bɔlobe seʈai kɔrob"
+      - text: "এখানেই দাঁড়াও, আমি এক্ষুনি আসছি।"
+        reading: "ekhānei dām̐ṛāo, āmi ekkhuni āsochi."
+        ipa: "ekʰanei d̪ãɽao ami ekkʰuni asotʃʰi"
+      - text: "আজ আমি একটাই কাজ করব।"
+        reading: "āj āmi ekoṭāi kāj kôrob."
+        ipa: "adʒ ami ekoʈai kadʒ kɔrob"
+    questions:
+      - id: "bn-4085"
+        prompt: { en: "The speaker wants only this shirt.", hi: "बोलने वाले को बस यही कमीज़ चाहिए।" }
+        answer: true
+      - id: "bn-4086"
+        prompt: { en: "Does the speaker need anything else?", hi: "क्या बोलने वाले को और कुछ चाहिए?" }
+        options:
+          - { en: "No", hi: "नहीं" }
+          - { en: "Yes, a lot", hi: "हाँ, बहुत कुछ" }
+        answer: 1
+      - id: "bn-4087"
+        prompt: { en: "What will the speaker do today?", hi: "बोलने वाला आज क्या करेगा?" }
+        options:
+          - { en: "Only one task", hi: "सिर्फ़ एक काम" }
+          - { en: "Many tasks", hi: "कई काम" }
+        answer: 1
+  - id: "bn-advert-slogans"
+    title: "छोटे विज्ञापन नारे"
+    theme: "shopping"
+    sentences:
+      - text: "এই দোকানেই সবচেয়ে ভালো দাম।"
+        reading: "ei dokānei sôboceye bhālo dām."
+        ipa: "ei d̪okanei sɔbotʃeje bʱalo d̪am"
+      - text: "আজই কিনুন, কালই পাবেন।"
+        reading: "ājoi kinun, kāloi pāben."
+        ipa: "adʒoi kinun kaloi paben"
+      - text: "ঘরেই আরাম।"
+        reading: "ghôrei ārām."
+        ipa: "ɡʱɔrei aram"
+      - text: "স্বাদেই সেরা।"
+        reading: "sādei serā."
+        ipa: "sad̪ei sera"
+      - text: "আপনার বিশ্বাসেই আমাদের শক্তি।"
+        reading: "āponār biśśāsei āmāder śokti."
+        ipa: "aponar biʃʃasei amad̪er ʃokt̪i"
+    questions:
+      - id: "bn-4088"
+        prompt: { en: "The slogans are for a shop.", hi: "ये नारे एक दुकान के लिए हैं।" }
+        answer: true
+      - id: "bn-4089"
+        prompt: { en: "When do you get the goods if you buy today?", hi: "अगर आप आज खरीदें, तो सामान कब मिलेगा?" }
+        options:
+          - { en: "Tomorrow", hi: "कल" }
+          - { en: "Never", hi: "कभी नहीं" }
+        answer: 1
+      - id: "bn-4090"
+        prompt: { en: "What is the best thing according to the taste slogan?", hi: "स्वाद वाले नारे के हिसाब से सबसे बढ़िया क्या है?" }
+        options:
+          - { en: "The taste", hi: "स्वाद" }
+          - { en: "The price", hi: "दाम" }
+        answer: 1

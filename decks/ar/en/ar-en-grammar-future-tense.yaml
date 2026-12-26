@@ -1,0 +1,36 @@
+# Layer for ar-grammar-future-tense: glosses are those of the present-tense layer; the rule is from ar.wikibooks.org (CC BY-SA 4.0).
+schema: 1
+id: "ar-en-grammar-future-tense"
+kind: "layer"
+core: "ar-grammar-future-tense"
+native: { code: "en", iso639_3: "eng", name: "English" }
+name: "The future"
+license: "CC-BY-SA-4.0"
+description: "The same twelve verbs as the present tense, each with the future prefix س (sa) before its present form. Taken from ar.wikibooks.org (Arabic grammar: verbs, read 2026-12-25): the present verb is joined to س (sa) or سوف (sawfa) to show that the action will happen. Not yet checked by an Arabic speaker: please report any mistake."
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "The future"
+  slot_name: "person"
+  slots:
+    "1sg": "I"
+    "2sgm": "you (to a man)"
+    "2sgf": "you (to a woman)"
+    "3sgm": "he"
+    "3sgf": "she"
+    "1pl": "we"
+    "2plm": "you (several people)"
+    "3plm": "they"
+  entries:
+    "kataba": "كتب (kataba), to write: the stem is -ktub-, and the prefix says who writes"
+    "shariba": "شرب (shariba), to drink: the stem is -shrab-"
+    "fataha": "فتح (fataḥa), to open: the stem is -ftaḥ-"
+    "dakhala": "دخل (dakhala), to enter: the stem is -dkhul-"
+    "sakana": "سكن (sakana), to live, to dwell: the stem is -skun-"
+    "dhahaba": "ذهب (dhahaba), to go: the stem is -dhhab-"
+    "fahima": "فهم (fahima), to understand: the stem is -fham-"
+    "arafa": "عرف (reading ʿarafa), to know: the stem is -ʿrif-"
+    "amila": "عمل (reading ʿamila), to work or to do: the stem is -ʿmal-"
+    "jalasa": "جلس (jalasa), to sit: the stem is -jlis-"
+    "takallama": "تكلم (takallama), to speak: a verb of the pattern with a doubled middle consonant; the stem is -takallam-, so the prefix joins a ت (tāʾ) that is already there"
+    "laiba": "لعب (laʿiba), to play: the stem is -lʿab-"
+  notes: "The future is made by putting the prefix س (sa) before the present form, as in Wikibooks: سيأكل (he will eat), سيغسل (he will wash), سوف أسافر (I will travel), ستنجح (she will succeed). The stem does not change."

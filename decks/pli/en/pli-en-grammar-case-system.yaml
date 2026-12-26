@@ -1,0 +1,58 @@
+"schema": 1
+"id": "pli-en-grammar-case-system"
+"kind": "layer"
+"core": "pli-grammar-case-system"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "The cases"
+"description": "The eight cases of the Pali noun, on a masculine word, a feminine one and a neuter one. The forms are those of Wiktionary's inflection tables. Not yet checked by a specialist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+- "grammar"
+- "unreviewed"
+"table":
+  "slot_name": "case and number"
+  "slots":
+    "nom-sg": "nominative singular"
+    "nom-pl": "nominative plural"
+    "acc-sg": "accusative singular"
+    "acc-pl": "accusative plural"
+    "ins-sg": "instrumental singular"
+    "ins-pl": "instrumental plural"
+    "dat-sg": "dative singular"
+    "dat-pl": "dative plural"
+    "abl-sg": "ablative singular"
+    "abl-pl": "ablative plural"
+    "gen-sg": "genitive singular"
+    "gen-pl": "genitive plural"
+    "loc-sg": "locative singular"
+    "loc-pl": "locative plural"
+    "voc-sg": "vocative singular"
+    "voc-pl": "vocative plural"
+"rules":
+  "pli-rule-case-nominative":
+    "name": "The nominative: the subject"
+    "explanation": "The nominative is used for the subject. Each gender has its own endings, as the three words show."
+  "pli-rule-case-accusative":
+    "name": "The accusative: the object, or where one goes"
+    "explanation": "The accusative is used for the object, or where one goes. Each gender has its own endings, as the three words show."
+  "pli-rule-case-instrumental":
+    "name": "The instrumental: with or by"
+    "explanation": "The instrumental is used for with or by. Each gender has its own endings, as the three words show."
+  "pli-rule-case-dative":
+    "name": "The dative: to or for"
+    "explanation": "The dative is used for to or for. Each gender has its own endings, as the three words show."
+  "pli-rule-case-ablative":
+    "name": "The ablative: from"
+    "explanation": "The ablative is used for from. Each gender has its own endings, as the three words show."
+  "pli-rule-case-genitive":
+    "name": "The genitive: of"
+    "explanation": "The genitive is used for of. Each gender has its own endings, as the three words show."
+  "pli-rule-case-locative":
+    "name": "The locative: in or on"
+    "explanation": "The locative is used for in or on. Each gender has its own endings, as the three words show."
+  "pli-rule-case-vocative":
+    "name": "The vocative: calling someone"
+    "explanation": "The vocative is used for calling someone. Each gender has its own endings, as the three words show."

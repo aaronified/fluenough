@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-appearance"
+name: "পড়া: হারানো-প্রাপ্তি"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ফেলে যাওয়া জিনিসের তালিকা দেওয়া হারানো-প্রাপ্তির নোটিশ, এই ইউনিট পর্যন্ত শেখা চেহারার শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-lost-and-found"
+    title: "হারানো-প্রাপ্তি"
+    sentences:
+      - text: "இங்கே ஒரு கருப்பு பெல்ட் இருக்கிறது."
+        reading: "iṅkē oru karuppu pelṭ irukkiṟatu."
+        ipa: "iŋkeː oɾu kaɾuppu pelʈ iɾukkirat̪u"
+      - text: "ஒரு சிவப்பு கைக்குட்டை இருக்கிறது."
+        reading: "oru civappu kaikkuṭṭai irukkiṟatu."
+        ipa: "oɾu siʋappu kaikkuʈʈai iɾukkirat̪u"
+      - text: "ஒரு தங்க மோதிரம் இருக்கிறது."
+        reading: "oru taṅka mōtiram irukkiṟatu."
+        ipa: "oɾu t̪aŋka moːt̪iɾam iɾukkirat̪u"
+      - text: "உங்கள் பொருள் இங்கே இருக்கிறதா?"
+        reading: "uṅkaḷ poruḷ iṅkē irukkiṟatā?"
+        ipa: "uŋkaɭ poɾuɭ iŋkeː iɾukkirat̪aː"
+    questions:
+      - id: "ta-9935"
+        prompt: { en: "What colour is the belt?", bn: "বেল্টটা কী রঙের?" }
+        options:
+          - { en: "Black", bn: "কালো" }
+          - { en: "Red", bn: "লাল" }
+          - { en: "White", bn: "সাদা" }
+        answer: 1
+      - id: "ta-9936"
+        prompt: { en: "Which thing is made of gold?", bn: "কোন জিনিসটা সোনার?" }
+        options:
+          - { en: "The ring", bn: "আংটি" }
+          - { en: "The handkerchief", bn: "রুমাল" }
+          - { en: "The belt", bn: "বেল্ট" }
+        answer: 1
+      - id: "ta-9937"
+        prompt: { en: "The handkerchief is red.", bn: "রুমালটা লাল।" }
+        answer: true

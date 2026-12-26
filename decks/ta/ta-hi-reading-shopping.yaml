@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-hi-reading-shopping"
+name: "पढ़ना: दाम की सूची"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक दुकान की दाम सूची, जिसमें इस यूनिट तक सिखाए गए ख़रीदारी के शब्द और संख्याएँ हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-price-list"
+    title: "दुकान की दाम सूची"
+    sentences:
+      - text: "அரிசி ஒரு கிலோ அறுபது ரூபாய்."
+        reading: "arici oru kilō aṟupatu rūpāy."
+        ipa: "aɾisi oɾu kiloː arupat̪u ɾuːpaːj"
+      - text: "பால் ஒரு லிட்டர் ஐம்பது ரூபாய்."
+        reading: "pāl oru liṭṭar aimpatu rūpāy."
+        ipa: "paːl oɾu liʈʈaɾ aimpat̪u ɾuːpaːj"
+      - text: "முட்டை ஒரு டஜன் எழுபது ரூபாய்."
+        reading: "muṭṭai oru ṭajaṉ eḻupatu rūpāy."
+        ipa: "muʈʈai oɾu ʈadʒan eɻupat̪u ɾuːpaːj"
+      - text: "சர்க்கரை ஒரு கிலோ நாற்பது ரூபாய்."
+        reading: "carkkarai oru kilō nāṟpatu rūpāy."
+        ipa: "saɾkkaɾai oɾu kiloː naːrpat̪u ɾuːpaːj"
+      - text: "இன்று தள்ளுபடி இல்லை."
+        reading: "iṉṟu taḷḷupaṭi illai."
+        ipa: "inru t̪aɭɭupaʈi illai"
+    questions:
+      - id: "ta-9912"
+        prompt: { en: "How much is a kilo of rice?", hi: "एक किलो चावल कितने का है?" }
+        options:
+          - { en: "Sixty rupees", hi: "साठ रुपये" }
+          - { en: "Forty rupees", hi: "चालीस रुपये" }
+          - { en: "Seventy rupees", hi: "सत्तर रुपये" }
+        answer: 1
+      - id: "ta-9913"
+        prompt: { en: "Which item costs fifty rupees?", hi: "कौन-सी चीज़ पचास रुपये की है?" }
+        options:
+          - { en: "Eggs", hi: "अंडे" }
+          - { en: "Milk", hi: "दूध" }
+          - { en: "Sugar", hi: "चीनी" }
+        answer: 2
+      - id: "ta-9914"
+        prompt: { en: "There is a discount today.", hi: "आज छूट है।" }
+        answer: false

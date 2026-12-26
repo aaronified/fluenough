@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-home"
+name: "পড়া: বাড়ির নিয়ম-কার্ড"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাড়ির কোন কাজ কোথায় করতে হয় তা জানানো ছোট একটা কার্ড, সাধারণ আদেশের রূপে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-how-to-card"
+    title: "নিয়ম-কার্ড"
+    sentences:
+      - text: "மேசையில் சாப்பிடு."
+        reading: "mēcaiyil cāppiṭu."
+        ipa: "meːsaijil saːppiʈu"
+      - text: "படுக்கையில் தூங்கு."
+        reading: "paṭukkaiyil tūṅku."
+        ipa: "paʈukkaijil t̪uːŋku"
+      - text: "வெளியே விளையாடு."
+        reading: "veḷiyē viḷaiyāṭu."
+        ipa: "ʋeɭijeː ʋiɭaijaːʈu"
+      - text: "ஜன்னலை மூடு."
+        reading: "jaṉṉalai mūṭu."
+        ipa: "dʒannalai muːʈu"
+    questions:
+      - id: "ta-9765"
+        prompt: { en: "Where should you eat?", bn: "কোথায় খেতে হবে?" }
+        options:
+          - { en: "At the table", bn: "টেবিলে" }
+          - { en: "In the bed", bn: "বিছানায়" }
+          - { en: "In the garden", bn: "বাগানে" }
+        answer: 1
+      - id: "ta-9766"
+        prompt: { en: "Where should you sleep?", bn: "কোথায় ঘুমোতে হবে?" }
+        options:
+          - { en: "At the table", bn: "টেবিলে" }
+          - { en: "In the bed", bn: "বিছানায়" }
+          - { en: "Outside", bn: "বাইরে" }
+        answer: 2
+      - id: "ta-9767"
+        prompt: { en: "The card tells you to close the window.", bn: "কার্ডে জানলা বন্ধ করতে বলা হয়েছে।" }
+        answer: true

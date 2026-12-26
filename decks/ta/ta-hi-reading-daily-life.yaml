@@ -1,0 +1,50 @@
+schema: 1
+id: "ta-hi-reading-daily-life"
+name: "पढ़ना: दिनचर्या का चार्ट"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक चार्ट पर बच्चे की रोज़ की दिनचर्या, जिसमें इस यूनिट तक सिखाए गए रोज़मर्रा के शब्द और समय हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-daily-routine"
+    title: "बच्चे की दिनचर्या"
+    sentences:
+      - text: "நான் ஆறு மணிக்கு எழுகிறேன்."
+        reading: "nāṉ āṟu maṇikku eḻukiṟēṉ."
+        ipa: "naːn aːru maɳikku eɻukireːn"
+      - text: "நான் குளிக்கிறேன்."
+        reading: "nāṉ kuḷikkiṟēṉ."
+        ipa: "naːn kuɭikkireːn"
+      - text: "நான் பல் துலக்குகிறேன்."
+        reading: "nāṉ pal tulakkukiṟēṉ."
+        ipa: "naːn pal t̪ulakkukireːn"
+      - text: "நான் டிபன் சாப்பிடுகிறேன்."
+        reading: "nāṉ ṭipaṉ cāppiṭukiṟēṉ."
+        ipa: "naːn ʈipan saːppiʈukireːn"
+      - text: "நான் எட்டு மணிக்கு பள்ளிக்குப் போகிறேன்."
+        reading: "nāṉ eṭṭu maṇikku paḷḷikkup pōkiṟēṉ."
+        ipa: "naːn eʈʈu maɳikku paɭɭikkup poːkireːn"
+      - text: "மாலையில் வீட்டுக்குத் திரும்புகிறேன்."
+        reading: "mālaiyil vīṭṭukkut tirumpukiṟēṉ."
+        ipa: "maːlaijil ʋiːʈʈukkut̪ t̪iɾumpukireːn"
+    questions:
+      - id: "ta-9900"
+        prompt: { en: "At what time does the child get up?", hi: "बच्चा कितने बजे उठता है?" }
+        options:
+          - { en: "Six o'clock", hi: "छह बजे" }
+          - { en: "Seven o'clock", hi: "सात बजे" }
+          - { en: "Eight o'clock", hi: "आठ बजे" }
+        answer: 1
+      - id: "ta-9901"
+        prompt: { en: "Where does the child go after breakfast?", hi: "नाश्ते के बाद बच्चा कहाँ जाता है?" }
+        options:
+          - { en: "To the market", hi: "बाज़ार" }
+          - { en: "To school", hi: "स्कूल" }
+          - { en: "To the temple", hi: "मंदिर" }
+        answer: 2
+      - id: "ta-9902"
+        prompt: { en: "The child comes home in the morning.", hi: "बच्चा सुबह घर आता है।" }
+        answer: false

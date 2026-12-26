@@ -1,0 +1,49 @@
+schema: 1
+id: "hi-bn-reading-how-to-make-tea"
+name: "পড়া: চা বানানোর নিয়ম"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "চা বানানোর নিয়ম নিয়ে ছোট একটা কার্ড, এই ইউনিটের ক্রিয়াগুলো দিয়ে। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-how-to-make-tea"
+    title: "চা কী করে বানায়"
+    theme: "more-verbs"
+    sentences:
+      - text: "पहले पानी उबालो।"
+        reading: "pahlē pānī ubālō."
+        ipa: "pəɦleː paːniː ʊbaːloː"
+      - text: "फिर उसमें चाय और दूध डालो।"
+        reading: "phir usmēm̐ cāy aur dūdh ḍālō."
+        ipa: "pʰɪr ʊsmẽː tʃaːj ɔːr d̪uːd̪ʱ ɖaːloː"
+      - text: "दो मिनट तक उबालो।"
+        reading: "dō minaṭ tak ubālō."
+        ipa: "d̪oː mɪnəʈ t̪ək ʊbaːloː"
+      - text: "फिर चाय छानो और कप में परोसो।"
+        reading: "phir cāy chānō aur kap mēm̐ parōsō."
+        ipa: "pʰɪr tʃaːj tʃʰaːnoː ɔːr kəp mẽː pəroːsoː"
+      - text: "गरम-गरम पियो।"
+        reading: "garam-garam piyō."
+        ipa: "ɡərəm ɡərəm pɪjoː"
+    questions:
+      - id: "hi-0973"
+        prompt: { en: "What do you boil first?", bn: "প্রথমে কী ফোটাবেন?" }
+        options:
+          - { en: "Water", bn: "জল" }
+          - { en: "Milk", bn: "দুধ" }
+        answer: 1
+      - id: "hi-0974"
+        prompt: { en: "What goes into the water along with the tea?", bn: "চায়ের সঙ্গে জলে আর কী পড়ে?" }
+        options:
+          - { en: "Milk", bn: "দুধ" }
+          - { en: "Salt", bn: "নুন" }
+        answer: 1
+      - id: "hi-0975"
+        prompt: { en: "The tea is served in a cup.", bn: "চা কাপে ঢেলে দেওয়া হয়।" }
+        answer: true
+      - id: "hi-0976"
+        prompt: { en: "The tea should be drunk cold.", bn: "চা ঠান্ডা খাওয়া উচিত।" }
+        answer: false

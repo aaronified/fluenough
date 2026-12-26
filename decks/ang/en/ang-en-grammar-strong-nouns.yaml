@@ -1,0 +1,33 @@
+"schema": 1
+"id": "ang-en-grammar-strong-nouns"
+"kind": "layer"
+"core": "ang-grammar-strong-nouns"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Strong nouns"
+"description": "Strong (vowel declension) nouns: bān (bone), sunu (son), duru (door) and hand. Not yet checked by an Anglo-Saxonist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "Strong nouns"
+  "slot_name": "form"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "nom-sg": "nominative singular"
+    "gen-sg": "genitive singular"
+    "dat-sg": "dative singular"
+    "acc-sg": "accusative singular"
+    "nom-pl": "nominative plural"
+    "gen-pl": "genitive plural"
+    "dat-pl": "dative plural"
+  "entries":
+    "ban": "bone (neuter)"
+    "sunu": "son (masculine)"
+    "duru": "door (feminine)"
+    "hand": "hand (feminine)"
+  "notes": "Smith, sections 14 to 16: a noun whose stem once ended in a vowel is a strong noun. A long neuter like bān has the same form in the singular and the plural (section 33). Alfred writes both hand and hond (section 7). The masculine strong nouns mūð and finger are in the case unit."

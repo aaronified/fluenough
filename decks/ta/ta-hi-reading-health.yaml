@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-hi-reading-health"
+name: "पढ़ना: सेहत"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सेहत और रोज़ के अनुरोध के शब्दों वाली क्लिनिक की एक छोटी सूचना। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-clinic-notice"
+    title: "क्लिनिक पर लगी सूचना"
+    sentences:
+      - text: "மருத்துவர் காலையில் பத்து மணிக்கு வருகிறார்."
+        reading: "maruttuvar kālaiyil pattu maṇikku varukiṟār."
+        ipa: "maɾut̪t̪uʋaɾ kaːlaijil pat̪t̪u maɳikku ʋaɾukiraːɾ"
+      - text: "நோயாளிகள் இங்கே சீட்டு வாங்குங்கள்."
+        reading: "nōyāḷikaḷ iṅkē cīṭṭu vāṅkuṅkaḷ."
+        ipa: "noːjaːɭikaɭ iŋkeː siːʈʈu ʋaːŋkuŋkaɭ"
+      - text: "மருந்தை மருந்தகத்தில் வாங்கலாம்."
+        reading: "maruntai maruntakattil vāṅkalām."
+        ipa: "maɾunt̪ai maɾunt̪akat̪t̪il ʋaːŋkalaːm"
+      - text: "முகக்கவசம் போடுங்கள்."
+        reading: "mukakkavacam pōṭuṅkaḷ."
+        ipa: "mukakkaʋasam poːʈuŋkaɭ"
+      - text: "புகைபிடிக்க வேண்டாம்."
+        reading: "pukaipiṭikka vēṇṭām."
+        ipa: "pukaipiʈikka ʋeːɳʈaːm"
+    questions:
+      - id: "ta-5200"
+        prompt: { en: "What time does the doctor come?", hi: "डॉक्टर कितने बजे आते हैं?" }
+        options:
+          - { en: "Ten in the morning", hi: "सुबह दस बजे" }
+          - { en: "Ten at night", hi: "रात दस बजे" }
+          - { en: "Five in the morning", hi: "सुबह पाँच बजे" }
+        answer: 1
+      - id: "ta-5201"
+        prompt: { en: "What do patients get here?", hi: "मरीज़ यहाँ क्या लेते हैं?" }
+        options:
+          - { en: "A slip", hi: "पर्ची" }
+          - { en: "A mask", hi: "मास्क" }
+          - { en: "A scan", hi: "स्कैन" }
+        answer: 1
+      - id: "ta-5202"
+        prompt: { en: "Where can the medicine be bought?", hi: "दवा कहाँ से ख़रीद सकते हैं?" }
+        options:
+          - { en: "At the pharmacy", hi: "दवा की दुकान से" }
+          - { en: "At the bus stop", hi: "बस स्टॉप से" }
+          - { en: "From the nurse", hi: "नर्स से" }
+        answer: 1
+      - id: "ta-5203"
+        prompt: { en: "Smoking is allowed in the clinic.", hi: "क्लिनिक में धूम्रपान की इजाज़त है।" }
+        answer: false

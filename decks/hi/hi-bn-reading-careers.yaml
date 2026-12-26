@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-careers"
+name: "পড়া: পেশা আর কেরিয়ার"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "চাকরির ইন্টারভিউ নিয়ে একটা চিঠি, আর একটা প্রশিক্ষণ কেন্দ্রের বার্তা। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-careers-letter"
+    title: "চাকরি নিয়ে একটা চিঠি"
+    theme: "careers"
+    sentences:
+      - text: "मेरा साक्षात्कार अगले हफ़्ते है।"
+        reading: "mērā sākśātkār aglē haftē hai."
+        ipa: "meːraː saːkʃaːt̪kaːr əɡleː ɦəft̪eː ɦɛː"
+      - text: "मैंने उद्यम के लिए प्रशिक्षण लिया है।"
+        reading: "mainnē udyam kē liē praśikśaṇ liyā hai."
+        ipa: "mɛːnneː ʊd̪jəm keː lɪeː prəʃɪkʃəɳ lɪjaː ɦɛː"
+      - text: "पिताजी सेवानिवृत्त हो गए हैं, पर वे अब भी सलाह देते हैं।"
+        reading: "pitājī sēvānivritt hō gaē haim̐, par vē ab bhī salāh dētē haim̐."
+        ipa: "pɪt̪aːdʒiː seːʋaːnɪʋrɪt̪t̪ ɦoː ɡəeː ɦɛ̃ː pər ʋeː əb bʱiː səlaːɦ d̪eːt̪eː ɦɛ̃ː"
+      - text: "असफलता से डरना नहीं, कौशल बढ़ाना है।"
+        reading: "asphltā sē ḍarnā nahīm̐, kauśal baṛhānā hai."
+        ipa: "əspʰlt̪aː seː ɖərnaː nəɦĩː kɔːʃəl bəɽʱaːnaː ɦɛː"
+    questions:
+      - id: "hi-2362"
+        prompt: { en: "The interview is next week.", bn: "ইন্টারভিউ আগামী সপ্তাহে।" }
+        answer: true
+      - id: "hi-2363"
+        prompt: { en: "What did the writer train for?", bn: "লেখক কীসের প্রশিক্ষণ নিয়েছেন?" }
+        options:
+          - { en: "An enterprise", bn: "ব্যবসার উদ্যোগের" }
+          - { en: "The army", bn: "সেনাবাহিনীর" }
+        answer: 1
+      - id: "hi-2364"
+        prompt: { en: "The father is still working.", bn: "বাবা এখনও চাকরি করছেন।" }
+        answer: false
+  - id: "hi-careers-notice"
+    title: "প্রশিক্ষণ কেন্দ্রের নোটিস"
+    theme: "careers"
+    sentences:
+      - text: "भर्ती के लिए आवेदन पत्र भरें।"
+        reading: "bhartī kē liē āvēdan patr bharēm̐."
+        ipa: "bʱərt̪iː keː lɪeː aːʋeːd̪ən pət̪r bʱərẽː"
+      - text: "कलाकार और व्यवसायी दोनों आमंत्रित हैं।"
+        reading: "kalākār aur vyavsāyī dōnōm̐ āmantrit haim̐."
+        ipa: "kəlaːkaːr ɔːr ʋjəʋsaːjiː d̪oːnõː aːmənt̪rɪt̪ ɦɛ̃ː"
+      - text: "नाविक और माली के लिए अलग प्रशिक्षण है।"
+        reading: "nāvik aur mālī kē liē alag praśikśaṇ hai."
+        ipa: "naːʋɪk ɔːr maːliː keː lɪeː ələɡ prəʃɪkʃəɳ ɦɛː"
+      - text: "रसोइये के लिए कौशल प्रमाणपत्र ज़रूरी है।"
+        reading: "rasōiyē kē liē kauśal pramāṇpatr zarūrī hai."
+        ipa: "rəsoːɪjeː keː lɪeː kɔːʃəl prəmaːɳpət̪r zəruːriː ɦɛː"
+    questions:
+      - id: "hi-2365"
+        prompt: { en: "Application forms are filled in for recruitment.", bn: "নিয়োগের জন্য আবেদনপত্র ভরতে হয়।" }
+        answer: true
+      - id: "hi-2366"
+        prompt: { en: "Who is invited?", bn: "কাদের ডাকা হয়েছে?" }
+        options:
+          - { en: "Artists and traders", bn: "শিল্পী আর ব্যবসায়ীদের" }
+          - { en: "Only doctors", bn: "শুধু ডাক্তারদের" }
+        answer: 1
+      - id: "hi-2367"
+        prompt: { en: "There is one training for all.", bn: "সকলের জন্য একটাই প্রশিক্ষণ।" }
+        answer: false

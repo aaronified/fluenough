@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-places"
+name: "पढ़ना: नक्शे के लेबल"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "शहर के नक्शे पर चार छोटे लेबल: क्या बड़ा है, क्या पास है और कौन किस तरफ़ है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-map-labels"
+    title: "नक्शे के लेबल"
+    sentences:
+      - text: "பள்ளி பெரியது."
+        reading: "paḷḷi periyatu."
+        ipa: "paɭɭi peɾijat̪u"
+      - text: "வங்கி அருகில் பூங்கா இருக்கிறது."
+        reading: "vaṅki arukil pūṅkā irukkiṟatu."
+        ipa: "ʋaŋki aɾukil puːŋkaː iɾukkirat̪u"
+      - text: "கோயில் வடக்கு."
+        reading: "kōyil vaṭakku."
+        ipa: "koːjil ʋaʈakku"
+      - text: "மருத்துவமனை தெற்கு."
+        reading: "maruttuvamaṉai teṟku."
+        ipa: "maɾut̪t̪uʋamanai t̪erku"
+    questions:
+      - id: "ta-9759"
+        prompt: { en: "What is near the bank?", hi: "बैंक के पास क्या है?" }
+        options:
+          - { en: "The school", hi: "स्कूल" }
+          - { en: "The park", hi: "पार्क" }
+          - { en: "The hospital", hi: "अस्पताल" }
+        answer: 2
+      - id: "ta-9760"
+        prompt: { en: "Which place lies to the north?", hi: "कौन-सी जगह उत्तर की तरफ़ है?" }
+        options:
+          - { en: "The temple", hi: "मंदिर" }
+          - { en: "The hospital", hi: "अस्पताल" }
+          - { en: "The school", hi: "स्कूल" }
+        answer: 1
+      - id: "ta-9761"
+        prompt: { en: "The hospital lies to the south.", hi: "अस्पताल दक्षिण की तरफ़ है।" }
+        answer: true

@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-feelings"
+name: "पढ़ना: भावनाएँ"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "एक दोस्त का मुश्किल हफ़्ता, और चिंताओं और उम्मीदों वाली एक चिट्ठी, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-a-hard-week"
+    title: "एक मुश्किल हफ़्ता"
+    theme: "feelings"
+    sentences:
+      - text: "এই সপ্তাহটা খুব কঠিন গেছে।"
+        reading: "ei sôptāhoṭā khub koṭhin geche."
+        ipa: "ei sɔpt̪aɦoʈa kʰub koʈʰin ɡetʃʰe"
+      - text: "কাজে চাপ বেশি, আর মনটা ভালো নেই।"
+        reading: "kāje cāp beśi, ār mônoṭā bhālo nei."
+        ipa: "kadʒe tʃap beʃi ar mɔnoʈa bʱalo nei"
+      - text: "আমি প্রায়ই চিন্তিত থাকি।"
+        reading: "āmi prāyoi cintit thāki."
+        ipa: "ami prajoi tʃint̪it̪ t̪ʰaki"
+      - text: "কিন্তু বন্ধুরা আমার পাশে আছে।"
+        reading: "kintu bondhurā āmār pāśe āche."
+        ipa: "kint̪u bond̪ʱura amar paʃe atʃʰe"
+      - text: "তাদের সঙ্গে কথা বললে স্বস্তি পাই।"
+        reading: "tāder sôṅge kôthā bôlole sosti pāi."
+        ipa: "t̪ad̪er sɔŋɡe kɔt̪ʰa bɔlole sost̪i pai"
+    questions:
+      - id: "bn-2878"
+        prompt: { en: "The writer has had an easy week.", hi: "लिखने वाले का हफ़्ता आसान रहा है।" }
+        answer: false
+      - id: "bn-2879"
+        prompt: { en: "What does the writer often feel?", hi: "लिखने वाले को अक्सर कैसा लगता है?" }
+        options:
+          - { en: "Worried", hi: "चिंता होती है" }
+          - { en: "Bored", hi: "ऊब होती है" }
+        answer: 1
+      - id: "bn-2880"
+        prompt: { en: "What helps the writer?", hi: "लिखने वाले को किस बात से राहत मिलती है?" }
+        options:
+          - { en: "Talking with friends", hi: "दोस्तों से बात करने से" }
+          - { en: "Working more", hi: "ज़्यादा काम करने से" }
+        answer: 1
+  - id: "bn-letter-to-a-friend"
+    title: "एक दोस्त को चिट्ठी"
+    theme: "feelings"
+    sentences:
+      - text: "প্রিয় রিনা,"
+        reading: "priy rinā,"
+        ipa: "prij rina"
+      - text: "তোমাকে খুব মিস করছি।"
+        reading: "tomāke khub mis kôrochi."
+        ipa: "t̪omake kʰub mis kɔrotʃʰi"
+      - text: "আমার আশা, তুমি ভালো আছ।"
+        reading: "āmār āśā, tumi bhālo āch."
+        ipa: "amar aʃa t̪umi bʱalo atʃʰ"
+      - text: "এখানে অনেক স্মৃতি আর একটু উদ্বেগ আছে।"
+        reading: "ekhāne ônek smriti ār ekoṭu uddeg āche."
+        ipa: "ekʰane ɔnek smrit̪i ar ekoʈu ud̪d̪eɡ atʃʰe"
+      - text: "তোমার খবর পেলে আমার স্বস্তি হবে।"
+        reading: "tomār khôbor pele āmār sosti hôbe."
+        ipa: "t̪omar kʰɔbor pele amar sost̪i ɦɔbe"
+    questions:
+      - id: "bn-2881"
+        prompt: { en: "The writer misses the friend.", hi: "लिखने वाले को दोस्त की याद आती है।" }
+        answer: true
+      - id: "bn-2882"
+        prompt: { en: "What is the writer's hope?", hi: "लिखने वाले को क्या उम्मीद है?" }
+        options:
+          - { en: "That the friend is well", hi: "कि दोस्त अच्छा है" }
+          - { en: "That the friend is angry", hi: "कि दोस्त नाराज़ है" }
+        answer: 1
+      - id: "bn-2883"
+        prompt: { en: "What would bring the writer relief?", hi: "लिखने वाले को किस बात से चैन मिलेगा?" }
+        options:
+          - { en: "News from the friend", hi: "दोस्त की खबर से" }
+          - { en: "A new job", hi: "नई नौकरी से" }
+        answer: 1

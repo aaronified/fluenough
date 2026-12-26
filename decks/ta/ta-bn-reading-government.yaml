@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-bn-reading-government"
+name: "পড়া: সরকার"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সরকারি কাজের শব্দ দিয়ে লেখা একটা সরকারি ফর্মের ছোট কিছু নির্দেশ। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-form-instructions"
+    title: "ফর্মের নির্দেশ"
+    sentences:
+      - text: "இது உரிமம் வாங்கும் மனு."
+        reading: "itu urimam vāṅkum maṉu."
+        ipa: "it̪u uɾimam ʋaːŋkum manu"
+      - text: "படிவத்தில் உங்கள் பெயரை எழுதுங்கள்."
+        reading: "paṭivattil uṅkaḷ peyarai eḻutuṅkaḷ."
+        ipa: "paʈiʋat̪t̪il uŋkaɭ pejaɾai eɻut̪uŋkaɭ"
+      - text: "அடையாள அட்டையைக் கொண்டு வாருங்கள்."
+        reading: "aṭaiyāḷa aṭṭaiyaik koṇṭu vāruṅkaḷ."
+        ipa: "aʈaijaːɭa aʈʈaijaik koɳʈu ʋaːɾuŋkaɭ"
+      - text: "எழுத்தரிடம் மனுவைக் கொடுங்கள்."
+        reading: "eḻuttariṭam maṉuvaik koṭuṅkaḷ."
+        ipa: "eɻut̪t̪aɾiʈam manuʋaik koʈuŋkaɭ"
+      - text: "உத்தரவு வர ஒரு வாரம் ஆகும்."
+        reading: "uttaravu vara oru vāram ākum."
+        ipa: "ut̪t̪aɾaʋu ʋaɾa oɾu ʋaːɾam aːkum"
+    questions:
+      - id: "ta-5222"
+        prompt: { en: "What is the application for?", bn: "আবেদনটা কীসের জন্য?" }
+        options:
+          - { en: "A licence", bn: "লাইসেন্স" }
+          - { en: "A pension", bn: "পেনশন" }
+          - { en: "A birth certificate", bn: "জন্মের সার্টিফিকেট" }
+        answer: 1
+      - id: "ta-5223"
+        prompt: { en: "What must the applicant bring?", bn: "আবেদনকারীকে কী আনতে হবে?" }
+        options:
+          - { en: "An identity card", bn: "পরিচয়পত্র" }
+          - { en: "A cheque", bn: "চেক" }
+          - { en: "A passport", bn: "পাসপোর্ট" }
+        answer: 1
+      - id: "ta-5224"
+        prompt: { en: "To whom is the application handed?", bn: "আবেদনপত্রটা কার হাতে দিতে হবে?" }
+        options:
+          - { en: "The clerk", bn: "কেরানি" }
+          - { en: "The judge", bn: "বিচারক" }
+          - { en: "The police", bn: "পুলিশ" }
+        answer: 1
+      - id: "ta-5225"
+        prompt: { en: "How long does the order take to come?", bn: "আদেশ আসতে কত দিন লাগে?" }
+        options:
+          - { en: "One week", bn: "এক সপ্তাহ" }
+          - { en: "One day", bn: "এক দিন" }
+          - { en: "One year", bn: "এক বছর" }
+        answer: 1

@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-geography"
+name: "পড়া: ভূগোল"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "একটা অঞ্চলের বর্ণনা, আর বেড়ানো নিয়ে ছোট একটা লেখা। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-geography-map"
+    title: "দেশের মানচিত্র"
+    theme: "geography"
+    sentences:
+      - text: "उत्तर में पहाड़ हैं और दक्षिण में समुद्र का तट है।"
+        reading: "uttar mēm̐ pahāṛ haim̐ aur dakśiṇ mēm̐ samudr kā taṭ hai."
+        ipa: "ʊt̪t̪ər mẽː pəɦaːɽ ɦɛ̃ː ɔːr d̪əkʃɪɳ mẽː səmʊd̪r kaː t̪əʈ ɦɛː"
+      - text: "पूर्व की ओर एक बड़ा राज्य है।"
+        reading: "pūrv kī ōr ēk baṛā rājy hai."
+        ipa: "puːrʋ kiː oːr eːk bəɽaː raːdʒj ɦɛː"
+      - text: "यहाँ की जलवायु गरम और नम है।"
+        reading: "yahām̐ kī jalvāyu garam aur nam hai."
+        ipa: "jəɦãː kiː dʒəlʋaːjʊ ɡərəm ɔːr nəm ɦɛː"
+      - text: "राजमार्ग से शहर लगभग सौ किलोमीटर दूर है।"
+        reading: "rājmārg sē śahar lagbhag sau kilōmīṭar dūr hai."
+        ipa: "raːdʒmaːrɡ seː ʃəɦər ləɡbʱəɡ sɔː kɪloːmiːʈər d̪uːr ɦɛː"
+    questions:
+      - id: "hi-2069"
+        prompt: { en: "The mountains are in the north.", bn: "পাহাড় আছে উত্তরে।" }
+        answer: true
+      - id: "hi-2070"
+        prompt: { en: "Where is the sea?", bn: "সমুদ্র কোন দিকে?" }
+        options:
+          - { en: "In the south", bn: "দক্ষিণে" }
+          - { en: "In the north", bn: "উত্তরে" }
+        answer: 1
+      - id: "hi-2071"
+        prompt: { en: "The climate here is cold.", bn: "এখানকার জলবায়ু ঠান্ডা।" }
+        answer: false
+  - id: "hi-geography-trip"
+    title: "বেড়ানো নিয়ে একটা লেখা"
+    theme: "geography"
+    sentences:
+      - text: "हम सागर के किनारे एक द्वीप पर गए।"
+        reading: "ham sāgar kē kinārē ēk dvīp par gaē."
+        ipa: "ɦəm saːɡər keː kɪnaːreː eːk d̪ʋiːp pər ɡəeː"
+      - text: "वहाँ का बंदरगाह बहुत पुराना है।"
+        reading: "vahām̐ kā bandargāh bahut purānā hai."
+        ipa: "ʋəɦãː kaː bənd̪ərɡaːɦ bəɦʊt̪ pʊraːnaː ɦɛː"
+      - text: "ज्वालामुखी के पास ज़मीन काली है।"
+        reading: "jvālāmukhī kē pās zamīn kālī hai."
+        ipa: "dʒʋaːlaːmʊkʰiː keː paːs zəmiːn kaːliː ɦɛː"
+      - text: "भूकंप के बाद गाँव की सड़कें टूट गईं।"
+        reading: "bhūkamp kē bād gām̐v kī saṛkēm̐ ṭūṭ gaīm̐."
+        ipa: "bʱuːkəmp keː baːd̪ ɡãːʋ kiː səɽkẽː ʈuːʈ ɡəĩː"
+    questions:
+      - id: "hi-2072"
+        prompt: { en: "They went to an island by the sea.", bn: "তাঁরা সমুদ্রের একটা দ্বীপে গিয়েছিলেন।" }
+        answer: true
+      - id: "hi-2073"
+        prompt: { en: "What is old there?", bn: "সেখানে কোনটা পুরনো?" }
+        options:
+          - { en: "The port", bn: "বন্দর" }
+          - { en: "The bridge", bn: "সেতু" }
+        answer: 1
+      - id: "hi-2074"
+        prompt: { en: "The roads of the village were not damaged.", bn: "গ্রামের রাস্তাগুলোর কোনও ক্ষতি হয়নি।" }
+        answer: false

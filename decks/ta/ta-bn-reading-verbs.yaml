@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-bn-reading-verbs"
+name: "পড়া: কাজের তালিকা"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সাধারণ আদেশের রূপে লেখা ছোট একটা কাজের তালিকা, যে রূপ বন্ধু বা বাচ্চাকে বলা হয়। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-to-do-list"
+    title: "কাজের তালিকা"
+    sentences:
+      - text: "தண்ணீர் குடி."
+        reading: "taṇṇīr kuṭi."
+        ipa: "t̪aɳɳiːɾ kuʈi"
+      - text: "தமிழ் எழுது."
+        reading: "tamiḻ eḻutu."
+        ipa: "t̪amiɻ eɻut̪u"
+      - text: "சாப்பிடு."
+        reading: "cāppiṭu."
+        ipa: "saːppiʈu"
+      - text: "வீட்டுக்குப் போ."
+        reading: "vīṭṭukkup pō."
+        ipa: "ʋiːʈʈukkup poː"
+      - text: "தூங்கு."
+        reading: "tūṅku."
+        ipa: "t̪uːŋku"
+    questions:
+      - id: "ta-9715"
+        prompt: { en: "What is the last thing on the list?", bn: "তালিকার শেষ কাজটা কী?" }
+        options:
+          - { en: "To eat", bn: "খাওয়া" }
+          - { en: "To sleep", bn: "ঘুমোনো" }
+          - { en: "To go home", bn: "বাড়ি যাওয়া" }
+        answer: 2
+      - id: "ta-9716"
+        prompt: { en: "What should be written?", bn: "কী লিখতে হবে?" }
+        options:
+          - { en: "Tamil", bn: "তামিল" }
+          - { en: "A letter home", bn: "বাড়িতে চিঠি" }
+          - { en: "A name", bn: "একটা নাম" }
+        answer: 1
+      - id: "ta-9717"
+        prompt: { en: "The list tells you to cook.", bn: "তালিকায় রান্না করতে বলা হয়েছে।" }
+        answer: false

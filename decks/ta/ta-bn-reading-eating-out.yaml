@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-bn-reading-eating-out"
+name: "পড়া: রেস্তোরাঁর বিল"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "রেস্তোরাঁর ছোট একটা বিল, এই ইউনিট পর্যন্ত শেখা বাইরে খাওয়ার শব্দ আর সংখ্যা দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-restaurant-bill"
+    title: "রেস্তোরাঁর বিল"
+    sentences:
+      - text: "ஒரு மீல்ஸ் ஐம்பது ரூபாய்."
+        reading: "oru mīls aimpatu rūpāy."
+        ipa: "oɾu miːls aimpat̪u ɾuːpaːj"
+      - text: "ஒரு தோசை முப்பது ரூபாய்."
+        reading: "oru tōcai muppatu rūpāy."
+        ipa: "oɾu t̪oːsai muppat̪u ɾuːpaːj"
+      - text: "ஒரு தேநீர் பத்து ரூபாய்."
+        reading: "oru tēnīr pattu rūpāy."
+        ipa: "oɾu t̪eːniːɾ pat̪t̪u ɾuːpaːj"
+      - text: "மொத்தம் தொண்ணூறு ரூபாய்."
+        reading: "mottam toṇṇūṟu rūpāy."
+        ipa: "mot̪t̪am t̪oɳɳuːru ɾuːpaːj"
+      - text: "நன்றி."
+        reading: "naṉṟi."
+        ipa: "nanri"
+    questions:
+      - id: "ta-9918"
+        prompt: { en: "How much is the whole bill?", bn: "পুরো বিল কত হয়েছে?" }
+        options:
+          - { en: "Ninety rupees", bn: "নব্বই টাকা" }
+          - { en: "Eighty rupees", bn: "আশি টাকা" }
+          - { en: "One hundred rupees", bn: "একশো টাকা" }
+        answer: 1
+      - id: "ta-9919"
+        prompt: { en: "Which item costs thirty rupees?", bn: "কোন পদটার দাম তিরিশ টাকা?" }
+        options:
+          - { en: "The meal", bn: "মিল (থালি)" }
+          - { en: "The dosa", bn: "ধোসা" }
+          - { en: "The tea", bn: "চা" }
+        answer: 2
+      - id: "ta-9920"
+        prompt: { en: "The tea costs fifty rupees.", bn: "চায়ের দাম পঞ্চাশ টাকা।" }
+        answer: false
