@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.17.0] - 2026-12-26
+
 ### Added
 
 - **Find a language more easily.** Adding one now has filters for level, script, region and kind, and search knows more spellings.
