@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-app-instructions"
+name: "पढ़ना: फ़ोन ऐप के निर्देश"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "फ़ोन ऐप के निर्देश: ऐप खोलें, सेटिंग्स में अपडेट ढूँढें, फ़ोन फिर से चालू करें और दिक़्क़त बनी रहे तो मदद लें। इस डेक के लिए लिखे गए और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-app-instructions"
+    title: "पढ़ना: फ़ोन ऐप के निर्देश"
+    theme: "technology"
+    sentences:
+      - text: "એપ ખોલો અને પાસવર્ડ લખો."
+        reading: "ep kholo ane pāsvarḍ lakho."
+        ipa: "ep kʰolo əne pasʋərɖ ləkʰo"
+      - text: "સેટિંગ્સમાં જાઓ અને અપડેટ શોધો."
+        reading: "seṭiṅgsmām̐ jāo ane apḍeṭ śodho."
+        ipa: "seʈiŋɡsmã dʒao əne əpɖeʈ ʃod̪ʱo"
+      - text: "અપડેટ થયું, હવે ફોન ફરીથી ચાલુ કરો."
+        reading: "apḍeṭ thayum, have fon pharithi cālu karo."
+        ipa: "əpɖeʈ t̪ʰəjum ɦəʋe fon pʰərit̪ʰi tʃalu kəro"
+      - text: "જો સમસ્યા રહે, તો મદદ લો."
+        reading: "jo samasyā rahe, to madad lo."
+        ipa: "dʒo səməsja rəɦe t̪o məd̪əd̪ lo"
+    questions:
+      - id: "gu-3929"
+        prompt: { en: "What should you do after the update?", hi: "अपडेट के बाद क्या करना है?" }
+        options:
+          - { en: "Restart the phone", hi: "फ़ोन फिर से चालू करना है" }
+          - { en: "Delete the app", hi: "ऐप हटाना है" }
+          - { en: "Sell the phone", hi: "फ़ोन बेचना है" }
+        answer: 1
+      - id: "gu-3930"
+        prompt: { en: "You find the update in the settings.", hi: "अपडेट सेटिंग्स में मिलता है।" }
+        answer: true
+      - id: "gu-3931"
+        prompt: { en: "What should you do if the problem stays?", hi: "दिक़्क़त बनी रहे तो क्या करना है?" }
+        options:
+          - { en: "Ask for help", hi: "मदद लेनी है" }
+          - { en: "Stop the phone", hi: "फ़ोन बंद करना है" }
+          - { en: "Forget the password", hi: "पासवर्ड भूल जाना है" }
+        answer: 1

@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-wedding-card"
+name: "পড়া: বিয়ের কার্ড"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "বিয়ের কার্ড: বিয়ে কবে, বরযাত্রা আর ভোজ। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-wedding-card"
+    title: "পড়া: বিয়ের কার্ড"
+    theme: "weddings"
+    sentences:
+      - text: "આપણા ઘરે લગ્ન છે."
+        reading: "āpaṇā ghare lagna che."
+        ipa: "apəɳa ɡʱəre ləɡnə tʃʰe"
+      - text: "વર અને કન્યા ઘોડા પર નીકળશે."
+        reading: "var ane kanyā ghoḍā par nikaḷśe."
+        ipa: "ʋər əne kənja ɡʱoɖa pər nikəɭʃe"
+      - text: "ઉજવણી સાંજે સાત વાગ્યે શરૂ થશે."
+        reading: "ujvaṇi sāñje sāt vāgye śaru thaśe."
+        ipa: "udʒʋəɳi saɲdʒe sat̪ ʋaɡje ʃəru t̪ʰəʃe"
+      - text: "ભોજન પછી તમને આવકાર છે."
+        reading: "bhojan pachi tamne āvkār che."
+        ipa: "bʱodʒən pətʃʰi t̪əmne aʋkar tʃʰe"
+    questions:
+      - id: "gu-4488"
+        prompt: { en: "Where is the wedding?", bn: "বিয়ে কোথায়?" }
+        options:
+          - { en: "At home", bn: "বাড়িতে" }
+          - { en: "In a shop", bn: "দোকানে" }
+          - { en: "At the station", bn: "স্টেশনে" }
+        answer: 1
+      - id: "gu-4489"
+        prompt: { en: "The celebration starts in the evening.", bn: "অনুষ্ঠান সন্ধ্যায় শুরু হবে।" }
+        answer: true
+      - id: "gu-4490"
+        prompt: { en: "What comes after the meal?", bn: "খাওয়ার পরে কী আছে?" }
+        options:
+          - { en: "A welcome to stay", bn: "অতিথিদের আপ্যায়ন" }
+          - { en: "The engagement", bn: "বাগদান" }
+          - { en: "The farewell only", bn: "শুধু বিদায়" }
+        answer: 1

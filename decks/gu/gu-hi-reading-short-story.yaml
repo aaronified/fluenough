@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-short-story"
+name: "पढ़ना: एक कहानी, जिसमें अचानक कुछ होता है"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "एक छोटी कहानी, जिसमें अचानक कुछ होता है: एक लड़का जंगल में भटकता है और चौंक जाता है। इस डेक के लिए लिखी गई और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-short-story"
+    title: "पढ़ना: एक कहानी, जिसमें अचानक कुछ होता है"
+    theme: "verbs-4"
+    sentences:
+      - text: "એક દિવસ છોકરો જંગલમાં ભટક્યો."
+        reading: "ek divas chokro jaṅgalmām̐ bhaṭakyo."
+        ipa: "ek d̪iʋəs tʃʰokro dʒəŋɡəlmã bʱəʈəkjo"
+      - text: "અચાનક ઝાડ પાછળથી એક સાપ સરક્યો."
+        reading: "acānak jhāḍ pāchḷthi ek sāp sarakyo."
+        ipa: "ətʃanək dʒʱaɖ patʃʰɭt̪ʰi ek sap sərəkjo"
+      - text: "છોકરો ડરથી ચોંક્યો અને ભાગ્યો."
+        reading: "chokro ḍarthi coṅkyo ane bhāgyo."
+        ipa: "tʃʰokro ɖərt̪ʰi tʃoŋkjo əne bʱaɡjo"
+      - text: "પછી તે ગામમાં પાછો ગયો અને બધાને વાત કહી."
+        reading: "pachi te gāmmām̐ pācho gayo ane badhāne vāt kahi."
+        ipa: "pətʃʰi t̪e ɡammã patʃʰo ɡəjo əne bəd̪ʱane ʋat̪ kəɦi"
+    questions:
+      - id: "gu-4975"
+        prompt: { en: "Where did the boy wander?", hi: "लड़का कहाँ भटका?" }
+        options:
+          - { en: "In the village", hi: "गाँव में" }
+          - { en: "In the forest", hi: "जंगल में" }
+          - { en: "At school", hi: "स्कूल में" }
+        answer: 2
+      - id: "gu-4976"
+        prompt: { en: "The snake slid out from behind a tree.", hi: "साँप एक पेड़ के पीछे से सरककर निकला।" }
+        answer: true
+      - id: "gu-4977"
+        prompt: { en: "What did the boy do after he was startled?", hi: "चौंकने के बाद लड़के ने क्या किया?" }
+        options:
+          - { en: "He ran away", hi: "भाग गया" }
+          - { en: "He fell asleep", hi: "सो गया" }
+          - { en: "He sat down", hi: "बैठ गया" }
+        answer: 1

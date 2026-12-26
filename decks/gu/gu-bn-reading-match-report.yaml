@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-match-report"
+name: "পড়া: ম্যাচের ছোট রিপোর্ট"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "ম্যাচের ছোট একটা রিপোর্ট: একটা দল তিনটে গোল করে আর দর্শকরা হাততালি দেন। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-match-report"
+    title: "পড়া: ম্যাচের ছোট রিপোর্ট"
+    theme: "sports"
+    sentences:
+      - text: "ગઈ કાલની મેચમાં ટીમે સરસ રમત બતાવી."
+        reading: "gai kālni mecamām ṭime saras ramat batāvi."
+        ipa: "ɡəi kalni metʃəmam ʈime sərəs rəmət̪ bət̪aʋi"
+      - text: "પહેલા હાફમાં ટીમે ત્રણ ગોલ કર્યા."
+        reading: "pahelā hāphmām ṭime traṇ gol karyā."
+        ipa: "pəɦela ɦapʰmam ʈime t̪rəɳ ɡol kərja"
+      - text: "બીજી ટીમ માત્ર એક ગોલ કરી શકી."
+        reading: "biji ṭim mātra ek gol kari śaki."
+        ipa: "bidʒi ʈim mat̪rə ek ɡol kəri ʃəki"
+      - text: "દર્શકોએ ઘણી તાળીઓ પાડી."
+        reading: "darśakoe ghaṇi tāḷio pāḍi."
+        ipa: "d̪ərʃəkoe ɡʱəɳi t̪aɭio paɖi"
+    questions:
+      - id: "gu-4532"
+        prompt: { en: "How many goals did the first team score?", bn: "প্রথম দল কটা গোল করেছে?" }
+        options:
+          - { en: "Three", bn: "তিনটে" }
+          - { en: "One", bn: "একটা" }
+          - { en: "None", bn: "একটাও না" }
+        answer: 1
+      - id: "gu-4533"
+        prompt: { en: "The second team scored more goals than the first.", bn: "দ্বিতীয় দল প্রথম দলের চেয়ে বেশি গোল করেছে।" }
+        answer: false
+      - id: "gu-4534"
+        prompt: { en: "What did the spectators do?", bn: "দর্শকরা কী করেছেন?" }
+        options:
+          - { en: "They clapped", bn: "হাততালি দিয়েছেন" }
+          - { en: "They left", bn: "চলে গেছেন" }
+          - { en: "They slept", bn: "ঘুমিয়ে পড়েছেন" }
+        answer: 1

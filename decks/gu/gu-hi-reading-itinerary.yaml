@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-itinerary"
+name: "पढ़ना: दो दिन की यात्रा का प्लान"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "दो दिन की यात्रा: एक क़िला, होटल में आराम, ट्रेन और स्टेशन पर एक गाइड। इस डेक के लिए लिखा गया और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-itinerary"
+    title: "पढ़ना: दो दिन की यात्रा का प्लान"
+    theme: "travel"
+    sentences:
+      - text: "પહેલા દિવસે આપણે કિલ્લો જોઈશું."
+        reading: "pahelā divase āpaṇe killo joiśum."
+        ipa: "pəɦela d̪iʋəse apəɳe killo dʒoiʃum"
+      - text: "બપોરે હોટેલમાં આરામ કરીશું."
+        reading: "bapore hoṭelmām̐ ārām kariśum."
+        ipa: "bəpore ɦoʈelmã aram kəriʃum"
+      - text: "બીજા દિવસે સવારે ટ્રેન પકડીશું."
+        reading: "bijā divase savāre ṭren pakaḍiśum."
+        ipa: "bidʒa d̪iʋəse səʋare ʈren pəkəɖiʃum"
+      - text: "સ્ટેશન પર માર્ગદર્શક મળશે."
+        reading: "sṭeśan par mārgdarśak maḷśe."
+        ipa: "sʈeʃən pər marɡd̪ərʃək məɭʃe"
+    questions:
+      - id: "gu-3813"
+        prompt: { en: "What do they plan to see on the first day?", hi: "पहले दिन क्या देखने का प्लान है?" }
+        options:
+          - { en: "The fort", hi: "क़िला" }
+          - { en: "The station", hi: "स्टेशन" }
+          - { en: "The beach", hi: "समुद्र तट" }
+        answer: 1
+      - id: "gu-3814"
+        prompt: { en: "They will rest at the hotel in the afternoon.", hi: "वे दोपहर में होटल में आराम करेंगे।" }
+        answer: true
+      - id: "gu-3815"
+        prompt: { en: "How will they travel on the second day?", hi: "दूसरे दिन वे कैसे जाएँगे?" }
+        options:
+          - { en: "By train", hi: "ट्रेन से" }
+          - { en: "By bus", hi: "बस से" }
+          - { en: "On foot", hi: "पैदल" }
+        answer: 1

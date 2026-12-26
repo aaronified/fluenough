@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-museum-card"
+name: "পড়া: মিউজিয়ামে এক রাজার কথা লেখা কার্ড"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "মিউজিয়ামে এক রাজার কথা লেখা কার্ড: তিনি কেল্লা বানিয়েছিলেন, শহর সাজিয়েছিলেন আর প্রজাদের কথা শুনতেন। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-museum-card"
+    title: "পড়া: মিউজিয়ামে এক রাজার কথা লেখা কার্ড"
+    theme: "history"
+    sentences:
+      - text: "આ રાજા નાની ઉંમરે ગાદી પર બેઠા."
+        reading: "ā rājā nāni um̐mare gādi par beṭhā."
+        ipa: "a radʒa nani ũməre ɡad̪i pər beʈʰa"
+      - text: "તેમણે નવો કિલ્લો બંધાવ્યો અને શહેર સુંદર બનાવ્યું."
+        reading: "temṇe navo killo bandhāvyo ane śaher sundar banāvyum."
+        ipa: "t̪emɳe nəʋo killo bənd̪ʱaʋjo əne ʃəɦer sund̪ər bənaʋjum"
+      - text: "તેઓ પ્રજાની વાત સાંભળતા હતા."
+        reading: "teo prajāni vāt sāmbhaḷtā hatā."
+        ipa: "t̪eo prədʒani ʋat̪ sambʱəɭt̪a ɦət̪a"
+      - text: "આજે આ કિલ્લો એક ઐતિહાસિક સ્મારક છે."
+        reading: "āje ā killo ek aitihāsik smārak che."
+        ipa: "adʒe a killo ek əit̪iɦasik smarək tʃʰe"
+    questions:
+      - id: "gu-4437"
+        prompt: { en: "What did the king build?", bn: "রাজা কী বানিয়েছিলেন?" }
+        options:
+          - { en: "A new fort", bn: "নতুন একটা কেল্লা" }
+          - { en: "A new river", bn: "নতুন একটা নদী" }
+          - { en: "A new road", bn: "নতুন একটা রাস্তা" }
+        answer: 1
+      - id: "gu-4438"
+        prompt: { en: "The king listened to his people.", bn: "রাজা প্রজাদের কথা শুনতেন।" }
+        answer: true
+      - id: "gu-4439"
+        prompt: { en: "What is the fort today?", bn: "কেল্লাটা আজ কী?" }
+        options:
+          - { en: "A historic monument", bn: "ঐতিহাসিক স্মৃতিসৌধ" }
+          - { en: "A school", bn: "স্কুল" }
+          - { en: "A market", bn: "বাজার" }
+        answer: 1
