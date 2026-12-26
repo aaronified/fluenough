@@ -158,10 +158,11 @@ class SkillSliders extends StatelessWidget {
               runSpacing: 4,
               crossAxisAlignment: WrapCrossAlignment.center,
               children: <Widget>[
+                // Not "Know it", which lessons leave out.
                 _Swatch(
                   colors: <Color>[
                     for (final look in LevelLook.values)
-                      look.colours(modes).container,
+                      if (look != LevelLook.know) look.colours(modes).container,
                   ],
                 ),
                 Text(l10n.levelLegendOn, style: theme.textTheme.bodySmall),

@@ -699,10 +699,10 @@ class ModeColors extends ThemeExtension<ModeColors> {
     pillLearn: ModeColor(Color(0xFFFFF3C2), Color(0xFF000000)),
     pillKnow: ModeColor(Color(0xFFFFD54F), Color(0xFF000000)),
     pillVerified: ModeColor(Color(0xFF0B3D0F), Color(0xFFFFFFFF)),
-    levelNew: ModeColor(Color(0xFF5F4100), Color(0xFFFFFFFF)),
-    levelLittle: ModeColor(Color(0xFF474B00), Color(0xFFFFFFFF)),
-    levelGetBy: ModeColor(Color(0xFF2A5000), Color(0xFFFFFFFF)),
-    levelKnow: ModeColor(Color(0xFF00531A), Color(0xFFFFFFFF)),
+    levelNew: ModeColor(Color(0xFFFFD54F), Color(0xFF000000)),
+    levelLittle: ModeColor(Color(0xFFDCE95A), Color(0xFF000000)),
+    levelGetBy: ModeColor(Color(0xFFADE071), Color(0xFF000000)),
+    levelKnow: ModeColor(Color(0xFF78DA84), Color(0xFF000000)),
   );
 
   static const ModeColors darkHigh = ModeColors(
@@ -751,8 +751,8 @@ class ModeColors extends ThemeExtension<ModeColors> {
   /// (owner, 2026-12-26): New, A little, I get by, Know it (a language only
   /// known: A little, I get by, Well). Skip is red ([pillLeave]) and "Not
   /// yet" neutral. The text colour is 4.5:1 or better on the fill in all four
-  /// sets; high contrast swaps tone as the mode colours do, tone 30 under
-  /// white in light and a bright tone under black in dark.
+  /// sets. High contrast is bright fills under black ink in light and dark
+  /// alike, not the mode colours' dark tones, which turn yellow into brown.
   final ModeColor levelNew;
   final ModeColor levelLittle;
   final ModeColor levelGetBy;

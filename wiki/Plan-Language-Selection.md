@@ -194,12 +194,17 @@ on release both are saved. Because the rule is on stops, it gives the level and
 practice rules at once: Reading on Skip takes writing with it, choosing writing
 brings reading back, and "Know it" on Speak makes Understand "Know it".
 
+Each level has a colour and an icon (owner, 2026-12-26), from yellow to green:
+New a hat, A little one chevron up, I get by two, Know it a star. A language
+only known uses the same for A little, I get by and Well (the star); its "Not
+yet" is neutral.
+
 | State | Look |
 |---|---|
-| In lessons | Theme colour; the three middle stops one shaded zone |
+| In lessons | New, A little and I get by each in its level's colour with its icon, soft on the track and full under a knob; the knob takes the colour of its stop |
 | Skip | Skill name on a solid red band, red knob, "Not learning" |
-| Know it | Gold knob, "Not learning: you know it" |
-| Both ends | Hatched on every track, with a key "In lessons / Not learning" |
+| Know it | Its level's green with a star, knob and "Not learning: you know it" alike |
+| Both ends | Dashed boxes where no knob stands, with a key "In lessons / Not learning" whose first swatch has the three lesson colours only |
 
 - The stop names are inside the track, the knobs above and below them; the two
   end stops are dashed boxes apart from the lesson zone.

@@ -9,12 +9,14 @@ import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/profile.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/situations.dart';
+import 'package:fluenough/core/haptics/haptic.dart';
 import 'package:fluenough/features/situations/fitted_label.dart';
 import 'package:fluenough/features/situations/situations_editor.dart';
 import 'package:fluenough/features/today/situations_card.dart';
 import 'package:fluenough/l10n/app_localizations.dart';
 
 import 'support/harness.dart';
+import 'support/recording_haptic_engine.dart';
 
 const String _words = '''
 schema: 1
@@ -59,8 +61,12 @@ ${rows.join('\n')}
 ''';
 }
 
-AppState _learner({List<String>? titles}) {
+AppState _learner({
+  List<String>? titles,
+  HapticEngine hapticEngine = const NullHapticEngine(),
+}) {
   final state = AppState.test(
+    hapticEngine: hapticEngine,
     decks: MemoryDeckSource(<String, String>{
       'decks/hi/hi-en-words.yaml': _words,
       'decks/hi/hi-situations.yaml': _situations(titles),
@@ -229,6 +235,233 @@ void main() {
       's5',
       's6',
     ]);
+  });
+
+  group('dragging a tile on Today', () {
+    const order = <String>[
+      'Scene 1',
+      'Scene 2',
+      'Scene 3',
+      'Scene 4',
+      'Scene 5',
+      'Scene 6',
+    ];
+
+    Finder tile(String title) => find.descendant(
+      of: find.byType(SituationsEditor),
+      matching: find.text(title),
+    );
+
+    Future<AppState> open(WidgetTester tester, {AppState? state}) async {
+      final s = await _pumpCard(tester, state: state);
+      await tester.tap(find.byTooltip(l10nOf(tester).hintEdit));
+      await tester.pumpAndSettle();
+      return s;
+    }
+
+    /// The middle of each of Today's six places, before anything moves.
+    List<Offset> places(WidgetTester tester) => <Offset>[
+      for (final title in order) tester.getCenter(tile(title)),
+    ];
+
+    /// The titles as Today draws them now, row by row.
+    List<String> shown(WidgetTester tester) {
+      final at = <String, Offset>{
+        for (final title in order) title: tester.getCenter(tile(title)),
+      };
+      return order.toList()..sort((a, b) {
+        final down = at[a]!.dy - at[b]!.dy;
+        return (down.abs() > 20 ? down : at[a]!.dx - at[b]!.dx).sign.toInt();
+      });
+    }
+
+    /// Long presses [title] until it is lifted.
+    Future<TestGesture> lift(WidgetTester tester, String title) async {
+      final gesture = await tester.startGesture(tester.getCenter(tile(title)));
+      await tester.pump(const Duration(milliseconds: 700));
+      return gesture;
+    }
+
+    Future<void> moveTo(
+      WidgetTester tester,
+      TestGesture gesture,
+      Offset to,
+    ) async {
+      await gesture.moveTo(to);
+      await tester.pumpAndSettle();
+    }
+
+    Future<void> done(WidgetTester tester) async {
+      await tester.tap(find.text(l10nOf(tester).commonDone));
+      await tester.pumpAndSettle();
+    }
+
+    testWidgets('the others make way before the finger lifts, and the drop '
+        'keeps that order', (tester) async {
+      final state = await open(tester);
+      final at = places(tester);
+      final gesture = await lift(tester, 'Scene 1');
+
+      await moveTo(tester, gesture, at[2]);
+      expect(shown(tester), <String>[
+        'Scene 2',
+        'Scene 3',
+        'Scene 1',
+        'Scene 4',
+        'Scene 5',
+        'Scene 6',
+      ]);
+      expect(tester.getCenter(tile('Scene 2')), at[0]);
+
+      // On to the second row, and back to where it was.
+      await moveTo(tester, gesture, at[4]);
+      expect(shown(tester), <String>[
+        'Scene 2',
+        'Scene 3',
+        'Scene 4',
+        'Scene 5',
+        'Scene 1',
+        'Scene 6',
+      ]);
+      await moveTo(tester, gesture, at[0]);
+      expect(shown(tester), order);
+      await moveTo(tester, gesture, at[4]);
+
+      await gesture.up();
+      await tester.pumpAndSettle();
+      expect(shown(tester).indexOf('Scene 1'), 4);
+      await done(tester);
+      expect(state.settings.situationsShownOf('hi'), <String>[
+        's2',
+        's3',
+        's4',
+        's5',
+        's1',
+        's6',
+      ]);
+    });
+
+    testWidgets('a cancelled drag, or a drop outside Today, puts the order '
+        'back', (tester) async {
+      final state = await open(tester);
+      final at = places(tester);
+
+      final cancelled = await lift(tester, 'Scene 1');
+      await moveTo(tester, cancelled, at[3]);
+      expect(shown(tester), isNot(order));
+      await cancelled.cancel();
+      await tester.pumpAndSettle();
+      expect(shown(tester), order);
+
+      final outside = await lift(tester, 'Scene 1');
+      await moveTo(tester, outside, at[3]);
+      expect(shown(tester), isNot(order));
+      await moveTo(
+        tester,
+        outside,
+        tester.getCenter(find.text(l10nOf(tester).situationsEditMore)),
+      );
+      await outside.up();
+      await tester.pumpAndSettle();
+      expect(shown(tester), order);
+
+      await done(tester);
+      expect(state.settings.situationsShownOf('hi'), isNull);
+    });
+
+    testWidgets('let go between two places, the order shown is kept', (
+      tester,
+    ) async {
+      final state = await open(tester);
+      final at = places(tester);
+      final gesture = await lift(tester, 'Scene 1');
+      await moveTo(tester, gesture, at[2]);
+      // The middle of the gap between the first two places.
+      await moveTo(tester, gesture, (at[0] + at[1]) / 2);
+      await gesture.up();
+      await tester.pumpAndSettle();
+      await done(tester);
+      expect(state.settings.situationsShownOf('hi'), <String>[
+        's2',
+        's3',
+        's1',
+        's4',
+        's5',
+        's6',
+      ]);
+    });
+
+    testWidgets('over an empty place the dragged tile goes last', (
+      tester,
+    ) async {
+      final state = await open(tester);
+      final at = places(tester);
+      await tester.tap(tile('Scene 6'));
+      await tester.pumpAndSettle();
+      final gesture = await lift(tester, 'Scene 2');
+      await moveTo(tester, gesture, at[5]);
+      await gesture.up();
+      await tester.pumpAndSettle();
+      await done(tester);
+      expect(state.settings.situationsShownOf('hi'), <String>[
+        's1',
+        's3',
+        's4',
+        's5',
+        's2',
+      ]);
+    });
+
+    testWidgets('each change of order is one tick, and a finger resting in a '
+        'place changes nothing', (tester) async {
+      final engine = RecordingHapticEngine();
+      await open(tester, state: _learner(hapticEngine: engine));
+      final at = places(tester);
+      final gesture = await lift(tester, 'Scene 1');
+      engine.played.clear();
+
+      await moveTo(tester, gesture, at[1]);
+      await moveTo(tester, gesture, at[1] + const Offset(6, 6));
+      expect(engine.played, <Haptic>[Haptic.select]);
+      expect(shown(tester).indexOf('Scene 1'), 1);
+
+      await moveTo(tester, gesture, at[2]);
+      expect(engine.played, <Haptic>[Haptic.select, Haptic.select]);
+      await gesture.up();
+      await tester.pumpAndSettle();
+    });
+
+    for (final reduced in <bool>[false, true]) {
+      testWidgets('a tile that makes way '
+          '${reduced ? 'jumps when motion is reduced' : 'slides there'}', (
+        tester,
+      ) async {
+        if (reduced) {
+          tester.platformDispatcher.accessibilityFeaturesTestValue =
+              const FakeAccessibilityFeatures(disableAnimations: true);
+          addTearDown(
+            tester.platformDispatcher.clearAccessibilityFeaturesTestValue,
+          );
+        }
+        await open(tester);
+        final at = places(tester);
+        final gesture = await lift(tester, 'Scene 1');
+        await gesture.moveTo(at[1]);
+        await tester.pump();
+        await tester.pump(const Duration(milliseconds: 80));
+        final x = tester.getCenter(tile('Scene 2')).dx;
+        if (reduced) {
+          expect(x, at[0].dx);
+        } else {
+          expect(x, greaterThan(at[0].dx));
+          expect(x, lessThan(at[1].dx));
+        }
+        await tester.pumpAndSettle();
+        expect(tester.getCenter(tile('Scene 2')), at[0]);
+        await gesture.up();
+        await tester.pumpAndSettle();
+      });
+    }
   });
 
   group('the two sections', () {

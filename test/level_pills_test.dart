@@ -254,6 +254,27 @@ void main() {
       (Icons.keyboard_double_arrow_up, modes.levelGetBy),
       (Icons.star, modes.levelKnow),
     ];
+    // The key to the colours: what lessons practise, so not "Know it", which
+    // is not learnt.
+    final legend = find
+        .ancestor(
+          of: find.text(l10n.levelLegendOn),
+          matching: find.byType(Wrap),
+        )
+        .first;
+    expect(
+      <Color>[
+        for (final box in tester.widgetList<ColoredBox>(
+          find.descendant(of: legend, matching: find.byType(ColoredBox)),
+        ))
+          box.color,
+      ],
+      <Color>[
+        modes.levelNew.container,
+        modes.levelLittle.container,
+        modes.levelGetBy.container,
+      ],
+    );
     // The Understand and Speak track, whose knobs stand on New and A little.
     Finder stop(int i) => find.byKey(ValueKey<String>('stop-hear-$i'));
     Color fill(int i) =>
