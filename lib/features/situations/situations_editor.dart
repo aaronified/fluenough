@@ -261,7 +261,7 @@ class _SituationsEditorState extends State<SituationsEditor> {
                               ? _onTile(l10n, on[i], i, spoken, width)
                               : const _EmptySlot(),
                         ),
-                    ]),
+                    ], even: true),
                   ),
                   const SizedBox(height: 16),
                   _SectionHeader(title: l10n.situationsEditMore),
@@ -341,25 +341,35 @@ class _SituationsEditorState extends State<SituationsEditor> {
   static const int _columns = 3;
 
   /// [cells] in rows of three, every cell as tall as the tallest of its row,
-  /// so that an empty slot is the size of a filled tile.
-  Widget _grid(List<Widget> cells) => Column(
-    crossAxisAlignment: CrossAxisAlignment.stretch,
-    children: <Widget>[
-      for (var start = 0; start < cells.length; start += _columns) ...<Widget>[
-        if (start > 0) const SizedBox(height: _gap),
-        IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            spacing: _gap,
-            children: <Widget>[
-              for (var i = start; i < start + _columns; i++)
-                Expanded(
-                  child: i < cells.length ? cells[i] : const SizedBox.shrink(),
-                ),
-            ],
-          ),
-        ),
+  /// so that an empty slot is the size of a filled tile. With [even] both
+  /// rows are as tall as the tallest of all the cells, so that no row moves
+  /// under the finger when a tall tile crosses to the other one.
+  Widget _grid(List<Widget> cells, {bool even = false}) {
+    final column = Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        for (
+          var start = 0;
+          start < cells.length;
+          start += _columns
+        ) ...<Widget>[
+          if (start > 0) const SizedBox(height: _gap),
+          if (even)
+            Expanded(child: _row(cells, start))
+          else
+            IntrinsicHeight(child: _row(cells, start)),
+        ],
       ],
+    );
+    return even ? IntrinsicHeight(child: column) : column;
+  }
+
+  Widget _row(List<Widget> cells, int start) => Row(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    spacing: _gap,
+    children: <Widget>[
+      for (var i = start; i < start + _columns; i++)
+        Expanded(child: i < cells.length ? cells[i] : const SizedBox.shrink()),
     ],
   );
 

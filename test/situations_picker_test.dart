@@ -265,11 +265,11 @@ void main() {
     ];
 
     /// The titles as Today draws them now, row by row.
-    List<String> shown(WidgetTester tester) {
+    List<String> shown(WidgetTester tester, [List<String> titles = order]) {
       final at = <String, Offset>{
-        for (final title in order) title: tester.getCenter(tile(title)),
+        for (final title in titles) title: tester.getCenter(tile(title)),
       };
-      return order.toList()..sort((a, b) {
+      return titles.toList()..sort((a, b) {
         final down = at[a]!.dy - at[b]!.dy;
         return (down.abs() > 20 ? down : at[a]!.dx - at[b]!.dx).sign.toInt();
       });
@@ -410,6 +410,48 @@ void main() {
         's5',
         's2',
       ]);
+    });
+
+    testWidgets('a taller tile that changes rows moves no place, so a finger '
+        'held near the top of the second row keeps one order (1.0x)', (
+      tester,
+    ) async {
+      const titles = <String>[
+        'Scene 1',
+        'Scene 2',
+        'Scene 3',
+        'Buying bread today',
+        'Scene 5',
+        'Scene 6',
+      ];
+      usePhone(tester);
+      await pumpScreen(
+        tester,
+        const SituationsEditor(language: 'hi'),
+        state: _learner(titles: <String>[...titles, 'Scene 7', 'Scene 8']),
+      );
+      Rect box(String title) => tester.getRect(
+        find.ancestor(of: tile(title), matching: find.byType(Material)).first,
+      );
+      // Taller than a one-line tile by more than the gap between the rows.
+      expect(
+        box('Buying bread today').height,
+        greaterThan(situationTileMinHeight + 8),
+      );
+
+      final second = box('Scene 5');
+      var finger = Offset(second.center.dx, second.top + 4);
+      final gesture = await lift(tester, 'Scene 1');
+      await moveTo(tester, gesture, finger);
+      final held = shown(tester, titles);
+      expect(held.indexOf('Scene 1'), 4);
+      for (var i = 0; i < 4; i++) {
+        finger += const Offset(0, 1);
+        await moveTo(tester, gesture, finger);
+        expect(shown(tester, titles), held);
+      }
+      await gesture.up();
+      await tester.pumpAndSettle();
     });
 
     testWidgets('each change of order is one tick, and a finger resting in a '
