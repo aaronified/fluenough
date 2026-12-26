@@ -80,6 +80,10 @@ notes: "లేదు is 'there is not', the opposite of ఉంది."          
   or, in text written for speakers of another language (a fact's `hi` or
   `bn`), for words in that reader's own script. A word in a third script
   there still takes one, in Latin or in the reader's script.
+- **In a single file,** text that no key names a language for (`name`,
+  `description`, a passage's `title`) is in the file's `native` language. So
+  a Telugu deck for Bengali speakers needs no reading beside the Bengali of
+  its description, and does beside a Telugu word there.
 - **In a [core and its layers](#core-and-layer-files),** every string of a
   layer is read as written for the layer's native language, whatever its
   key, and every string of a core is the language learnt's. So a Bengali

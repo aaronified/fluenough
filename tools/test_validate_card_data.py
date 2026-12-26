@@ -1871,6 +1871,22 @@ cards:
                 self.assertRejected(
                     self.write(hi.replace(old, ""), "bn-hi-reading-probe.yaml"), needle)
 
+    def _a_description_is_in_the_file_s_native(self) -> None:
+        for text, refused in (
+            ("पढ़ने का अभ्यास, CC BY-SA 4.0 के तहत।", False),
+            ("करके वाला रूप, করে (kare), के साथ।", False),
+            ("CC BY-SA 4.0 के तहत, করে के साथ।", True),
+        ):
+            with self.subTest(text=text):
+                hi = re.sub(r"\Aschema: 1\n", f'schema: 1\ndescription: "{text}"\n',
+                            in_native("hi"))
+                self.assertIn(text, hi)
+                report = self.write(hi, "bn-hi-reading-probe.yaml")
+                if refused:
+                    self.assertRejected(report, "'করে' has no transliteration beside it")
+                else:
+                    self.assertEqual(report.errors, [])
+
     def _a_file_alone_is_compared_with_the_one_beside_it(self) -> None:
         self.write(deck())
         hi = self.write(in_native("hi"), "bn-hi-reading-probe.yaml")
@@ -1886,6 +1902,7 @@ cards:
             self._a_title_and_native_text_are_the_file_s_own,
             self._another_deck_may_not_use_a_question_s_id,
             self._a_reading_deck_has_text_in_its_native,
+            self._a_description_is_in_the_file_s_native,
             self._a_file_alone_is_compared_with_the_one_beside_it,
         )
         for case in cases:
