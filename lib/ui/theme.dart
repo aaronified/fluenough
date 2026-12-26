@@ -642,6 +642,10 @@ class ModeColors extends ThemeExtension<ModeColors> {
     required this.pillLearn,
     required this.pillKnow,
     required this.pillVerified,
+    required this.levelNew,
+    required this.levelLittle,
+    required this.levelGetBy,
+    required this.levelKnow,
   });
 
   static const ModeColors light = ModeColors(
@@ -657,6 +661,10 @@ class ModeColors extends ThemeExtension<ModeColors> {
     pillLearn: ModeColor(Color(0xFFFFF3C2), Color(0xFF3A2F00)),
     pillKnow: ModeColor(Color(0xFFF2C230), Color(0xFF211B00)),
     pillVerified: ModeColor(Color(0xFF1B5E20), Color(0xFFFFFFFF)),
+    levelNew: ModeColor(Color(0xFFFFE27A), Color(0xFF3A2F00)),
+    levelLittle: ModeColor(Color(0xFFE2EC7A), Color(0xFF2C3200)),
+    levelGetBy: ModeColor(Color(0xFFBCE08A), Color(0xFF173000)),
+    levelKnow: ModeColor(Color(0xFF86D28F), Color(0xFF00320E)),
   );
 
   static const ModeColors dark = ModeColors(
@@ -672,6 +680,10 @@ class ModeColors extends ThemeExtension<ModeColors> {
     pillLearn: ModeColor(Color(0xFF4A3F00), Color(0xFFF6E388)),
     pillKnow: ModeColor(Color(0xFFE2C23D), Color(0xFF211B00)),
     pillVerified: ModeColor(Color(0xFF2E7D32), Color(0xFFFFFFFF)),
+    levelNew: ModeColor(Color(0xFFE6C84C), Color(0xFF221B00)),
+    levelLittle: ModeColor(Color(0xFFC3D15C), Color(0xFF1F2400)),
+    levelGetBy: ModeColor(Color(0xFF94C766), Color(0xFF0F2400)),
+    levelKnow: ModeColor(Color(0xFF5DBB6C), Color(0xFF00210A)),
   );
 
   static const ModeColors lightHigh = ModeColors(
@@ -687,6 +699,10 @@ class ModeColors extends ThemeExtension<ModeColors> {
     pillLearn: ModeColor(Color(0xFFFFF3C2), Color(0xFF000000)),
     pillKnow: ModeColor(Color(0xFFFFD54F), Color(0xFF000000)),
     pillVerified: ModeColor(Color(0xFF0B3D0F), Color(0xFFFFFFFF)),
+    levelNew: ModeColor(Color(0xFF5F4100), Color(0xFFFFFFFF)),
+    levelLittle: ModeColor(Color(0xFF474B00), Color(0xFFFFFFFF)),
+    levelGetBy: ModeColor(Color(0xFF2A5000), Color(0xFFFFFFFF)),
+    levelKnow: ModeColor(Color(0xFF00531A), Color(0xFFFFFFFF)),
   );
 
   static const ModeColors darkHigh = ModeColors(
@@ -702,6 +718,10 @@ class ModeColors extends ThemeExtension<ModeColors> {
     pillLearn: ModeColor(Color(0xFF5C4D00), Color(0xFFFFFFFF)),
     pillKnow: ModeColor(Color(0xFFFFD54F), Color(0xFF000000)),
     pillVerified: ModeColor(Color(0xFF7BC67E), Color(0xFF000000)),
+    levelNew: ModeColor(Color(0xFFFFD54F), Color(0xFF000000)),
+    levelLittle: ModeColor(Color(0xFFDCE95A), Color(0xFF000000)),
+    levelGetBy: ModeColor(Color(0xFFADE071), Color(0xFF000000)),
+    levelKnow: ModeColor(Color(0xFF78DA84), Color(0xFF000000)),
   );
 
   final ModeColor recognition;
@@ -726,6 +746,17 @@ class ModeColors extends ThemeExtension<ModeColors> {
   final ModeColor pillLearn;
   final ModeColor pillKnow;
   final ModeColor pillVerified;
+
+  /// A skill's level on the course cards and the sliders, yellow to green
+  /// (owner, 2026-12-26): New, A little, I get by, Know it (a language only
+  /// known: A little, I get by, Well). Skip is red ([pillLeave]) and "Not
+  /// yet" neutral. The text colour is 4.5:1 or better on the fill in all four
+  /// sets; high contrast swaps tone as the mode colours do, tone 30 under
+  /// white in light and a bright tone under black in dark.
+  final ModeColor levelNew;
+  final ModeColor levelLittle;
+  final ModeColor levelGetBy;
+  final ModeColor levelKnow;
 
   /// The colours for [skill].
   ModeColor forSkill(Skill skill) => switch (skill) {
@@ -757,6 +788,10 @@ class ModeColors extends ThemeExtension<ModeColors> {
     ModeColor? pillLearn,
     ModeColor? pillKnow,
     ModeColor? pillVerified,
+    ModeColor? levelNew,
+    ModeColor? levelLittle,
+    ModeColor? levelGetBy,
+    ModeColor? levelKnow,
   }) => ModeColors(
     recognition: recognition ?? this.recognition,
     production: production ?? this.production,
@@ -770,6 +805,10 @@ class ModeColors extends ThemeExtension<ModeColors> {
     pillLearn: pillLearn ?? this.pillLearn,
     pillKnow: pillKnow ?? this.pillKnow,
     pillVerified: pillVerified ?? this.pillVerified,
+    levelNew: levelNew ?? this.levelNew,
+    levelLittle: levelLittle ?? this.levelLittle,
+    levelGetBy: levelGetBy ?? this.levelGetBy,
+    levelKnow: levelKnow ?? this.levelKnow,
   );
 
   @override
@@ -788,6 +827,10 @@ class ModeColors extends ThemeExtension<ModeColors> {
       pillLearn: ModeColor.lerp(pillLearn, other.pillLearn, t),
       pillKnow: ModeColor.lerp(pillKnow, other.pillKnow, t),
       pillVerified: ModeColor.lerp(pillVerified, other.pillVerified, t),
+      levelNew: ModeColor.lerp(levelNew, other.levelNew, t),
+      levelLittle: ModeColor.lerp(levelLittle, other.levelLittle, t),
+      levelGetBy: ModeColor.lerp(levelGetBy, other.levelGetBy, t),
+      levelKnow: ModeColor.lerp(levelKnow, other.levelKnow, t),
     );
   }
 }

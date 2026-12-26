@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import 'package:flutter/foundation.dart' show ValueListenable;
 import 'package:flutter/gestures.dart' show DragStartBehavior;
 import 'package:flutter/material.dart';
 import 'package:flutter/physics.dart';
@@ -10,6 +11,7 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/language_work.dart';
 import '../../app/routes.dart';
+import '../../app/shell_tab.dart';
 import '../../core/models/deck.dart';
 import '../../l10n/app_localizations.dart';
 import '../language_name.dart';
@@ -24,6 +26,10 @@ enum LanguageBarScreen { today, decks, words, progress }
 /// The language bar at the top of [child], and the thin line under it
 /// once [child] scrolls under it (#528). [below] sits between the two and
 /// does not scroll, such as Progress's range.
+///
+/// Under a [LanguageBarHost], as a tab of the shell is, the frame only keeps
+/// the bar's room and says whether [child] has scrolled under it: the one bar
+/// there is a [ShellLanguageBar], which stays still while the tabs move.
 class LanguageBarFrame extends StatefulWidget {
   const LanguageBarFrame({
     super.key,
@@ -44,13 +50,52 @@ class LanguageBarFrame extends StatefulWidget {
 class _LanguageBarFrameState extends State<LanguageBarFrame> {
   bool _scrolledUnder = false;
 
+  /// Which screens have scrolled under the shell's one bar, or null where
+  /// this frame draws a bar of its own.
+  ValueNotifier<Set<LanguageBarScreen>>? _shared;
+
+  @override
+  void initState() {
+    super.initState();
+    // A frame made anew starts at the top, whatever the last one said.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) _report();
+    });
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _shared = context
+        .dependOnInheritedWidgetOfExactType<_SharedLanguageBar>()
+        ?.scrolledUnder;
+  }
+
+  void _report() {
+    final shared = _shared;
+    if (shared == null ||
+        shared.value.contains(widget.screen) == _scrolledUnder) {
+      return;
+    }
+    shared.value = <LanguageBarScreen>{
+      for (final screen in LanguageBarScreen.values)
+        if (screen == widget.screen
+            ? _scrolledUnder
+            : shared.value.contains(screen))
+          screen,
+    };
+  }
+
   bool _onScroll(ScrollNotification notification) {
     if (notification.depth != 0 || notification.metrics.axis != Axis.vertical) {
       return false;
     }
     final under =
         notification.metrics.pixels > notification.metrics.minScrollExtent;
-    if (under != _scrolledUnder) setState(() => _scrolledUnder = under);
+    if (under != _scrolledUnder) {
+      setState(() => _scrolledUnder = under);
+      _report();
+    }
     return false;
   }
 
@@ -58,7 +103,10 @@ class _LanguageBarFrameState extends State<LanguageBarFrame> {
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: <Widget>[
-      LanguageBar(screen: widget.screen, scrolledUnder: _scrolledUnder),
+      if (_shared == null)
+        LanguageBar(screen: widget.screen, scrolledUnder: _scrolledUnder)
+      else
+        const SizedBox(height: LanguageBar.height),
       ?widget.below,
       Expanded(
         child: NotificationListener<ScrollNotification>(
@@ -68,6 +116,76 @@ class _LanguageBarFrameState extends State<LanguageBarFrame> {
       ),
     ],
   );
+}
+
+/// One language bar for the tabs below [child]: their [LanguageBarFrame]s
+/// keep its room, and a [ShellLanguageBar] beside them draws it.
+class LanguageBarHost extends StatefulWidget {
+  const LanguageBarHost({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  State<LanguageBarHost> createState() => _LanguageBarHostState();
+}
+
+class _LanguageBarHostState extends State<LanguageBarHost> {
+  final ValueNotifier<Set<LanguageBarScreen>> _scrolledUnder =
+      ValueNotifier<Set<LanguageBarScreen>>(const <LanguageBarScreen>{});
+
+  @override
+  void dispose() {
+    _scrolledUnder.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) =>
+      _SharedLanguageBar(scrolledUnder: _scrolledUnder, child: widget.child);
+}
+
+class _SharedLanguageBar extends InheritedWidget {
+  const _SharedLanguageBar({required this.scrolledUnder, required super.child});
+
+  /// The screens scrolled under the bar.
+  final ValueNotifier<Set<LanguageBarScreen>> scrolledUnder;
+
+  @override
+  bool updateShouldNotify(_SharedLanguageBar old) =>
+      scrolledUnder != old.scrolledUnder;
+}
+
+/// The one bar of a [LanguageBarHost]: the bar of the screen [tab] is on,
+/// Progress's while Settings comes in over it.
+class ShellLanguageBar extends StatelessWidget {
+  const ShellLanguageBar({super.key, required this.tab});
+
+  final ValueListenable<ShellTab> tab;
+
+  @override
+  Widget build(BuildContext context) {
+    final scrolledUnder = context
+        .dependOnInheritedWidgetOfExactType<_SharedLanguageBar>()!
+        .scrolledUnder;
+    return ListenableBuilder(
+      listenable: Listenable.merge(<Listenable>[tab, scrolledUnder]),
+      builder: (context, _) {
+        // The tabs that have the bar are the first ones, in order.
+        final screen =
+            LanguageBarScreen.values[math.min(
+              tab.value.index,
+              LanguageBarScreen.values.length - 1,
+            )];
+        return SafeArea(
+          bottom: false,
+          child: LanguageBar(
+            screen: screen,
+            scrolledUnder: scrolledUnder.value.contains(screen),
+          ),
+        );
+      },
+    );
+  }
 }
 
 /// The language bar at the top of Today, Decks, Words and Progress: a wheel of the
@@ -116,6 +234,9 @@ class LanguageBar extends StatefulWidget {
 
   /// Whether the screen has scrolled under the bar: a thin line parts them.
   final bool scrolledUnder;
+
+  /// The bar's height, at any text size.
+  static const double height = 56;
 
   /// The distance between two languages on the wheel, in dp.
   static const double detent = 44;
@@ -942,7 +1063,7 @@ class _LanguageBarState extends State<LanguageBar>
     }
 
     Widget bar = Container(
-      height: 56,
+      height: LanguageBar.height,
       padding: const EdgeInsetsDirectional.symmetric(horizontal: 4),
       decoration: BoxDecoration(
         color: scheme.surface,

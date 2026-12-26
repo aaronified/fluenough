@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Each level has its own colour and icon.** The skill pills on your course cards and the sliders now run from yellow to green, with a hat for New, one arrow for A little, two for I get by and a star for Know it.
+- **Every script shows its own skills.** A course written in two scripts has separate Read and Write pills for each, marked with a letter of that script, a skill you know shows a star, and a skipped one has no pill.
+- **The language bar stays put.** Moving between Today, Decks, Words and Progress no longer slides the bar at the top along with the page.
+
+### Fixed
+
+- **Slider markers are drawn as one shape.** The pointer and circle of each slider's knob are now a single smooth drop.
+
 ## [0.17.0] - 2026-12-26
 
 ### Added
