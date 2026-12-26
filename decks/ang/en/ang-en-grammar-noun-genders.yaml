@@ -1,0 +1,30 @@
+"schema": 1
+"id": "ang-en-grammar-noun-genders"
+"kind": "layer"
+"core": "ang-grammar-noun-genders"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Noun genders and the word for \"the\""
+"description": "Old English nouns are masculine, feminine or neuter, and the word for \"the\" shows which. The singular forms of the definite article, from Smith's grammar. Not yet checked by an Anglo-Saxonist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "Noun genders and the word for \"the\""
+  "slot_name": "gender"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "masculine": "masculine"
+    "feminine": "feminine"
+    "neuter": "neuter"
+  "entries":
+    "nom": "the subject"
+    "gen": "of the"
+    "dat": "to the"
+    "acc": "the object"
+    "ins": "by means of the"
+  "notes": "Smith, section 13: gender depends partly on meaning and partly on the ending, so learn each noun with its article: sē mūð (the mouth, masculine), sēo tunge (the tongue, feminine), ðæt ēage (the eye, neuter). Nouns in -dom, -had, -scipe, -ere and -a are masculine; nouns in -nes and -ung are feminine. In the plural all genders share one article (section 28)."

@@ -25,20 +25,21 @@
 # low confidence) in place of the plan's 700, 900 and 1,200. Themes of
 # modern life are left out.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` is empty: Latin has no script decks.
 schema: 1
 kind: "path"
 id: "la-path"
 language: "la"
-description: "Latin: the planned path to B1. Written so far: the phrasebook, the first words and 22 word units that Wiktionary could fill (Classical Latin)."
+description: "Latin: the planned path to B1. Written so far: the phrasebook, the first words and 22 word units that Wiktionary could fill (Classical Latin). Also written: the A1 sound and grammar units."
 genders: ["m", "f", "n"]
 levels: { A1: 600, A2: 800, B1: 1100 }
 alphabet: []
 units:
   - decks: ["la-phrasebook", "la-first-words", "*"]
     words: 10
-  - planned: { id: "la-sound-differences", grammar: ["sound-differences", "classical-pronunciation", "vowel-length"] }
+  - decks: ["la-grammar-sound-differences", "la-grammar-classical-pronunciation", "la-grammar-vowel-length"]
+    words: 0
+    grammar: ["sound-differences", "classical-pronunciation", "vowel-length"]
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short passage in Latin showing sound differences, classical pronunciation, vowel length, read aloud" } }
     reading_passages:
@@ -91,7 +92,9 @@ units:
       - { id: "quantities-heard", text: { "en": "A short passage in Latin on the theme quantities, read aloud" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Latin on the theme quantities" } }
-  - planned: { id: "la-grammar-case-system", grammar: ["case-system"] }
+  - decks: ["la-grammar-case-system"]
+    words: 0
+    grammar: ["case-system"]
     listening_passages:
       - { id: "grammar-case-system-heard", text: { "en": "A short passage in Latin showing case system, read aloud" } }
     reading_passages:
@@ -120,7 +123,9 @@ units:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Latin on the theme more verbs, read aloud" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Latin on the theme more verbs" } }
-  - planned: { id: "la-grammar-first-second-declension", grammar: ["first-declension", "second-declension"] }
+  - decks: ["la-grammar-first-declension", "la-grammar-second-declension"]
+    words: 0
+    grammar: ["first-declension", "second-declension"]
     listening_passages:
       - { id: "grammar-first-second-declension-heard", text: { "en": "A short passage in Latin showing first declension, second declension, read aloud" } }
     reading_passages:
@@ -143,7 +148,9 @@ units:
       - { id: "food-heard", text: { "en": "A short passage in Latin on the theme food, read aloud" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Latin on the theme food" } }
-  - planned: { id: "la-grammar-present", grammar: ["present-tense"] }
+  - decks: ["la-grammar-present-tense"]
+    words: 0
+    grammar: ["present-tense"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Latin showing present tense, read aloud" } }
     reading_passages:
@@ -172,7 +179,9 @@ units:
       - { id: "things-heard", text: { "en": "A short passage in Latin on the theme things, read aloud" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Latin on the theme things" } }
-  - planned: { id: "la-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["la-grammar-be-verb"]
+    words: 0
+    grammar: ["be-verb"]
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short passage in Latin showing be verb, read aloud" } }
     reading_passages:

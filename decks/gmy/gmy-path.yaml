@@ -10,7 +10,9 @@
 # yet, so every unit is planned: the course teaches it as "Coming" until a
 # deck is written. A1 wave 1 (thin, from Wiktionary only) wrote the word units
 # that Wiktionary's Mycenaean entries could fill, and the three script
-# decks; every other unit is still planned. A theme named here that decks/themes.yaml does not list
+# decks. A1 wave 2 added the spelling, sounds and place units; the numbers
+# unit (Wiktionary gives only dwo and mo-wo as number words) and the units
+# after the A1 mark are still planned. A theme named here that decks/themes.yaml does not list
 # yet is added to it with its first deck.
 #
 # What survives (#584). Mycenaean Greek is known only from Linear B
@@ -139,7 +141,8 @@ units:
   # first. Linear B writes open syllables only, so readers restore the
   # Greek: final consonants are dropped (pa-te for patēr), and so are l, r,
   # m, n and s before a consonant (pa-ka-na for phasgana, swords).
-  - planned: { id: "gmy-spelling", grammar: ["open-syllables", "dropped-final-consonants", "dropped-cluster-consonants"] }
+  - decks: ["gmy-spelling"]
+    words: 9
     listening_passages:
       - { id: "spelled-and-said", text: { "en": "Each word read twice: as its signs are spelled (pa-te) and as its Greek is restored (patēr)" } }
     reading_passages:
@@ -147,14 +150,16 @@ units:
   # What the script does not mark: one r-series for r and l, no aspiration
   # and no voicing but for d, the labiovelars (q-series), and the glides j
   # and w.
-  - planned: { id: "gmy-spelling-sounds", grammar: ["r-for-r-and-l", "unmarked-aspiration-and-voice", "labiovelars", "glides-and-diphthongs"] }
+  - decks: ["gmy-spelling-sounds"]
+    words: 9
     listening_passages:
       - { id: "lost-sounds", text: { "en": "The sounds of Mycenaean that later Greek lost or changed, read aloud: the labiovelar kw in qe (kwe, and), and w in wo-no (woinos, wine)" } }
     reading_passages:
       - { id: "one-sign-many-sounds", text: { "en": "A list of words where one sign stands for several sounds: ka for ka, kha and ga; ra for ra and la" } }
   # Homographs: one spelling, more than one Greek word. They stand in for
   # the minimal pairs of a spoken course.
-  - planned: { id: "gmy-sound-differences", theme: "sound-differences", words: 12 }
+  - decks: ["gmy-sound-differences"]
+    words: 12
     listening_passages:
       - { id: "same-spelling-two-words", text: { "en": "Pairs of words spelled alike and said differently: pa-te as patēr (father) and pantes (all)" } }
     reading_passages:
@@ -219,7 +224,8 @@ units:
       - { id: "land-and-trees", text: { "en": "Words for the land read aloud: a-ko-ro (agros, field), a-ro-u-ra (aroura, ploughed land), e-ra-wa (elaiwā, olive tree)" } }
     reading_passages:
       - { id: "py-ea-fields", text: { "en": "Tablet entries of plots of land and the trees on them" } }
-  - planned: { id: "gmy-places", theme: "places", words: 30 }
+  - decks: ["gmy-places"]
+    words: 9
     listening_passages:
       - { id: "place-names", text: { "en": "The great places named aloud: pu-ro (Pulos), ko-no-so (Knōsos), a-mi-ni-so (Amnīsos), ku-do-ni-ja (Kudōniā, Chania), pa-i-to (Phaistos)" } }
     reading_passages:

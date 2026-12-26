@@ -1,0 +1,61 @@
+"schema": 1
+"id": "qgh-grammar-case-system"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "qgh"
+  "iso639_3": "qgh"
+  "name": "Archaic Greek"
+  "script": "greek"
+  "icon": "Ο"
+"license": "CC-BY-SA-4.0"
+"source": "en.wiktionary.org inflection tables (kaikki.org extract of 2026-10-30): ἀγός, ὑσμίνη, τέκος. Readings of forms are this course's own transliteration of the Greek letters."
+"tags": ["beginner", "grammar", "unreviewed"]
+"pattern":
+  "slots": ["nom-sg", "gen-sg", "dat-sg", "acc-sg", "voc-sg"]
+  "entries":
+    - "lemma": "ἀγός"
+      "key": "agos"
+      "reading": "agos"
+      "forms":
+        "nom-sg": "ἀγός"
+        "gen-sg": ["ἀγοῖο", "ἀγοῦ"]
+        "dat-sg": "ἀγῷ"
+        "acc-sg": "ἀγόν"
+        "voc-sg": "ἀγέ"
+      "readings":
+        "nom-sg": "agos"
+        "gen-sg": ["agoio", "agou"]
+        "dat-sg": "agōi"
+        "acc-sg": "agon"
+        "voc-sg": "age"
+    - "lemma": "ὑσμίνη"
+      "key": "hysmine"
+      "reading": "hysminē"
+      "forms":
+        "nom-sg": "ὑσμίνη"
+        "gen-sg": "ὑσμίνης"
+        "dat-sg": "ὑσμίνῃ"
+        "acc-sg": "ὑσμίνην"
+        "voc-sg": "ὑσμίνη"
+      "readings":
+        "nom-sg": "hysminē"
+        "gen-sg": "hysminēs"
+        "dat-sg": "hysminēi"
+        "acc-sg": "hysminēn"
+        "voc-sg": "hysminē"
+    - "lemma": "τέκος"
+      "key": "tekos"
+      "reading": "tekos"
+      "forms":
+        "nom-sg": "τέκος"
+        "gen-sg": ["τέκεος", "τέκευς"]
+        "dat-sg": ["τέκεϊ", "τέκει"]
+        "acc-sg": "τέκος"
+        "voc-sg": "τέκος"
+      "readings":
+        "nom-sg": "tekos"
+        "gen-sg": ["tekeos", "tekeus"]
+        "dat-sg": ["tekei", "tekei"]
+        "acc-sg": "tekos"
+        "voc-sg": "tekos"

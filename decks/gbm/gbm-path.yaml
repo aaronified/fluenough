@@ -19,8 +19,7 @@
 #
 # From the scheme, for this language: Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Garhwali.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks: the validator takes only written decks there.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
@@ -29,11 +28,15 @@ id: "gbm-path"
 language: "gbm"
 description: "Garhwali: the planned path to B1. Written so far: the phrasebook, the first words and ten small word units from Wiktionary's Garhwali entries."
 genders: ["m", "f"]
-alphabet: []
+alphabet:
+  - "gbm-script-letters"
+  - "gbm-script-conjuncts"
+  - "gbm-script-accent-marks"
 units:
   - decks: ["gbm-phrasebook", "gbm-first-words", "*"]
     words: 39
-  - planned: { id: "gbm-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["gbm-sound-differences", "*"]
+    words: 4
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Garhwali showing sound differences" } }
     reading_passages:
@@ -61,17 +64,20 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Garhwali on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Garhwali on the theme numbers 1 to 20" } }
-  - planned: { id: "gbm-script-letters", grammar: ["devanagari-letters"] }
+  - decks: ["gbm-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Garhwali showing devanagari letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Garhwali showing devanagari letters" } }
-  - planned: { id: "gbm-script-conjuncts", grammar: ["conjunct-letters"] }
+  - decks: ["gbm-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "script-conjuncts-heard", text: { "en": "A short spoken passage in Garhwali showing conjunct letters" } }
     reading_passages:
       - { id: "script-conjuncts-text", text: { "en": "A short written text in Garhwali showing conjunct letters" } }
-  - planned: { id: "gbm-script-accent-marks", grammar: ["accent-marks"] }
+  - decks: ["gbm-script-accent-marks"]
+    words: 0
     listening_passages:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Garhwali showing accent marks" } }
     reading_passages:

@@ -164,3 +164,27 @@ cards:
     examples:
       - { target: "Wozu ist das?", ipa: "voːˈtsuː ɪst das", bases: [{ word: "Wozu", base: "wozu" }, { word: "ist", base: "sein" }, { word: "das", base: "das" }] }
       - { target: "Wozu ist das gut?", ipa: "voːˈtsuː ɪst das ɡuːt", bases: [{ word: "Wozu", base: "wozu" }, { word: "ist", base: "sein" }, { word: "das", base: "das" }, { word: "gut", base: "gut" }] }
+  - id: "de-9951"
+    target: "wohin"
+    ipa: "voˈhɪn"
+    phonetic: "[voˈhɪn]"
+    phonetic_source: "rules"
+    pos: "adv"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wohin gehst du?", ipa: "voˈhɪn ɡeːst duː", source: "https://tatoeba.org/en/sentences/show/970", bases: [{ word: "Wohin", base: "wohin" }, { word: "gehst", ref: "de-1724" }, { word: "du", ref: "de-0004" }] }
+      - { target: "Wohin geht ihr?", ipa: "voˈhɪn ɡeːt iːɐ̯", source: "https://tatoeba.org/en/sentences/show/1131514", bases: [{ word: "Wohin", base: "wohin" }, { word: "geht", ref: "de-1724" }, { word: "ihr", base: "ihr" }] }
+  - id: "de-9952"
+    target: "wen"
+    ipa: "veːn"
+    phonetic: "[veːn]"
+    phonetic_source: "rules"
+    pos: "pronoun"
+    tags: ["questions"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Wen liebst du?", ipa: "veːn liːpst duː", source: "https://tatoeba.org/en/sentences/show/1584298", bases: [{ word: "Wen", ref: "de-1300" }, { word: "liebst", ref: "de-5892" }, { word: "du", ref: "de-0004" }] }
+      - { target: "Wen meinst du?", ipa: "veːn maɪnst duː", source: "https://tatoeba.org/en/sentences/show/13257662", bases: [{ word: "Wen", ref: "de-1300" }, { word: "meinst", ref: "de-6002" }, { word: "du", ref: "de-0004" }] }
