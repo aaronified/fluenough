@@ -449,11 +449,8 @@ abstract final class AppRadii {
   /// Bottom sheets.
   static const double sheet = 32;
 
-  /// Today's due card.
+  /// Today's card with no decks, and the preview of the look.
   static const double hero = 32;
-
-  /// The card in a drill.
-  static const double drillCard = 40;
 
   /// The corners of a text field, for a field that sets its own border (a
   /// plain `OutlineInputBorder()` would draw M3's 4 px instead).

@@ -70,6 +70,7 @@ class ClozeDrill extends StatelessWidget {
       progress: session.progress,
       onClose: onClose,
       going: goingOn(session, answered: answered),
+      choicesBelow: true,
       card: <Widget>[
         Text(
           l10n.drillClozePrompt,

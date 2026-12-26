@@ -81,6 +81,7 @@ class ChoiceDrill extends StatelessWidget {
       onClose: onClose,
       needsSound: _hears && !answered,
       going: goingOn(session, answered: answered),
+      choicesBelow: true,
       card: <Widget>[
         ...switch (ask) {
           Ask.chooseMeaning || Ask.chooseFormMeaning => _meaningCard(

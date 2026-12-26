@@ -9,7 +9,7 @@ import 'whole_words.dart';
 
 /// The three sizes the design draws a skill's pill in.
 enum ModePillSize {
-  /// 32 px, icon and label: the drill header.
+  /// 32 px, icon and label.
   label,
 
   /// 36 × 28, icon only: Today's skill tiles.
@@ -37,20 +37,11 @@ class ModePill extends StatelessWidget {
     required this.skill,
     this.size = ModePillSize.label,
     this.muted = false,
-    this.prefix,
   });
-
-  /// What the label says before the skill's name, "New word · Recognition":
-  /// a card taught is drawn in the colour of the skill it leads into.
-  final String? prefix;
 
   final Skill skill;
   final ModePillSize size;
   final bool muted;
-
-  String _label(AppLocalizations l10n) => prefix == null
-      ? skill.label(l10n)
-      : l10n.shellPillLabel(prefix!, skill.label(l10n));
 
   @override
   Widget build(BuildContext context) {
@@ -77,7 +68,7 @@ class ModePill extends StatelessWidget {
             Flexible(
               child: WholeWords(
                 child: Text(
-                  _label(AppLocalizations.of(context)!),
+                  skill.label(AppLocalizations.of(context)!),
                   textAlign: TextAlign.start,
                   style: theme.textTheme.labelLarge!.copyWith(
                     color: fg,

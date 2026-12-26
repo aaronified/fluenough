@@ -65,6 +65,7 @@ class RearrangeDrill extends StatelessWidget {
       progress: session.progress,
       onClose: onClose,
       going: goingOn(session, answered: answer != null),
+      choicesBelow: true,
       card: <Widget>[
         Text(
           l10n.drillRearrangePrompt,

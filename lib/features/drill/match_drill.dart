@@ -308,7 +308,8 @@ class _Tile extends StatelessWidget {
     final scheme = Theme.of(context).colorScheme;
     final (Color bg, Color fg, Color border) = switch (state) {
       _TileState.open => (
-        scheme.surfaceContainerLow,
+        // The page's, not the card's own fill, which it would match.
+        scheme.surface,
         scheme.onSurface,
         scheme.outline,
       ),

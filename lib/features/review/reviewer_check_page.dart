@@ -365,6 +365,7 @@ class _ReviewerCheckPageState extends State<ReviewerCheckPage> {
     return PlacementFrame(
       key: ValueKey<String>('reviewer-check-${q.id}'),
       number: run.answered + 1,
+      choicesBelow: true,
       title: Text(title),
       shown: shown.isEmpty
           ? null

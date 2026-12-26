@@ -21,10 +21,10 @@ import 'teach_card.dart';
 /// with the word played aloud as it shows where the phone has a voice and
 /// sound is on.
 ///
-/// Both are drawn in the shared shell (#509, phase 0): the header, a context
-/// row whose pill is "New word · Recognition" or "Rule · Grammar" in the
-/// skill's colour, one card, and no foot. The learner goes on by swiping or
-/// tapping the chevron, and back to what was before; nothing is recorded.
+/// Both are drawn in the shared shell (#509, phase 0): the header, one card
+/// whose band says "New word" or "Rule" with the skill's badge (a screen
+/// reader hears the skill too), and no foot. The learner goes on by swiping
+/// or tapping the chevron, and back to what was before; nothing is recorded.
 ///
 /// Build one per card (key it by the card's position).
 class TeachDrill extends StatelessWidget {
@@ -39,10 +39,10 @@ class TeachDrill extends StatelessWidget {
     final card = session.item.card;
     final rule = session.ask == Ask.teachRule;
     return DrillFrame(
-      // The skill the card leads into gives the pill its colour (owner,
+      // The skill the card leads into gives the badge its colour (owner,
       // 2026-10-31, doubt 4): a word is Recognition, a rule Grammar.
       skill: rule ? Skill.grammar : Skill.recognition,
-      pillLabel: rule
+      bandLabel: rule
           ? l10n.ruleCardKind
           : newCardLabel(l10n, AppScope.read(context), card),
       deckName: session.deck.deck.name,

@@ -89,7 +89,12 @@ class PlacementFrame extends StatelessWidget {
     this.actions = const <Widget>[],
     this.mode = DrillMode.recognition,
     this.going,
+    this.choicesBelow = false,
   });
+
+  /// Whether [children] list answers to choose from
+  /// ([DrillFrame.choicesBelow]).
+  final bool choicesBelow;
 
   /// How the question goes on once answered: by swipe and the chevron, with
   /// no Continue button (#509). Null for a question that goes on at once.
@@ -107,7 +112,7 @@ class PlacementFrame extends StatelessWidget {
   /// The buttons at the foot: "I don't know", or "Check".
   final List<Widget> actions;
 
-  /// The skill the question's pill names: recognising a word, or producing
+  /// The skill the question's band names: recognising a word, or producing
   /// one.
   final DrillMode mode;
 
@@ -124,6 +129,7 @@ class PlacementFrame extends StatelessWidget {
       positionLabel: l10n.placementQuestionNumber(number),
       progress: shell?.progress ?? 0,
       going: going,
+      choicesBelow: choicesBelow,
       report: shell?.report?.withOptions(mode == DrillMode.recognition),
       onClose: shell?.onClose ?? () => Navigator.of(context).maybePop(),
       card: <Widget>[
@@ -211,6 +217,7 @@ class _PlacementChoiceState extends State<PlacementChoice> {
     final right = answered && q.isRight(picked);
     return PlacementFrame(
       number: widget.number,
+      choicesBelow: true,
       title: widget.title,
       shown: widget.shown,
       feedback: !answered
@@ -333,6 +340,7 @@ class _PlacementTilesState extends State<PlacementTiles> {
     final reading = card.reading;
     return PlacementFrame(
       number: widget.number,
+      choicesBelow: true,
       mode: DrillMode.production,
       title: Text(l10n.drillRearrangePrompt),
       shown: Text(
@@ -520,6 +528,7 @@ class _PlacementMatchState extends State<PlacementMatch> {
 
     return PlacementFrame(
       number: widget.number,
+      choicesBelow: true,
       title: Text(l10n.placementMatchQuestion),
       children: <Widget>[
         for (final (i, card) in q.cards.indexed)
@@ -708,6 +717,7 @@ class _PlacementHearState extends State<PlacementHear> {
     final q = widget.question;
     return PlacementFrame(
       number: widget.number,
+      choicesBelow: true,
       mode: DrillMode.listening,
       title: Text(l10n.placementHearQuestion),
       shown: OutlinedButton.icon(

@@ -30,8 +30,8 @@ class RuleCard extends StatelessWidget {
   final LanguageInfo language;
 
   /// Whether the card is drawn inside the shared shell (#509, phase 0): what
-  /// goes on its [DrillCard], as one column, with the pill in the shell's
-  /// context row and the rows of forms on the card's lower surface.
+  /// goes on its [DrillCard], as one column, with "Rule" in the card's band
+  /// and the rows of forms on the page's surface.
   final bool inShell;
 
   @override
@@ -50,12 +50,6 @@ class RuleCard extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           spacing: 12,
           children: <Widget>[
-            Text(
-              l10n.ruleCardKind,
-              style: theme.textTheme.labelLarge!.copyWith(
-                color: scheme.onSurfaceVariant,
-              ),
-            ),
             if (rule != null) ...<Widget>[
               Semantics(
                 header: true,
@@ -126,7 +120,7 @@ class _FormRow extends StatelessWidget {
   final LanguageInfo language;
 
   /// Whether the row sits on a drill card, whose own surface it would
-  /// match: it then takes the lower one.
+  /// match: it then takes the page's.
   final bool onCard;
 
   @override
@@ -172,9 +166,7 @@ class _FormRow extends StatelessWidget {
     return MergeSemantics(
       child: DecoratedBox(
         decoration: BoxDecoration(
-          color: onCard
-              ? scheme.surfaceContainerLow
-              : scheme.surfaceContainerHigh,
+          color: onCard ? scheme.surface : scheme.surfaceContainerHigh,
           borderRadius: BorderRadius.circular(AppRadii.field),
         ),
         child: Padding(
