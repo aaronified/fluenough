@@ -24,6 +24,7 @@ So the reading decks are written in Hindi and Bengali too, for the courses that 
 | App change | None: `v0.16.0` already reads such a file, finds it on the path by the language of instruction, and shows a question in the learner's best known language that it has |
 | Order | Telugu, Kannada, Marathi, Tamil, Bengali (from Hindi), Assamese, Gujarati, Hindustani (from Bengali), then any others; one pull request per course |
 | Size | About 40,000 words of English in 493 decks |
+| Status | Done 2026-12-26: 861 files on `decks-live`, every reading deck of these eight courses (#2588 to #2595). The validator allows it since #2572 and #2597. No native speaker has checked them: each is tagged `unreviewed` |
 
 ## Order
 
