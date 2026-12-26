@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-hi-reading-government"
+name: "पढ़ना: सरकार"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सरकार के शब्दों वाले एक सरकारी फ़ॉर्म पर छोटे निर्देश। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-form-instructions"
+    title: "फ़ॉर्म पर लिखे निर्देश"
+    sentences:
+      - text: "இது உரிமம் வாங்கும் மனு."
+        reading: "itu urimam vāṅkum maṉu."
+        ipa: "it̪u uɾimam ʋaːŋkum manu"
+      - text: "படிவத்தில் உங்கள் பெயரை எழுதுங்கள்."
+        reading: "paṭivattil uṅkaḷ peyarai eḻutuṅkaḷ."
+        ipa: "paʈiʋat̪t̪il uŋkaɭ pejaɾai eɻut̪uŋkaɭ"
+      - text: "அடையாள அட்டையைக் கொண்டு வாருங்கள்."
+        reading: "aṭaiyāḷa aṭṭaiyaik koṇṭu vāruṅkaḷ."
+        ipa: "aʈaijaːɭa aʈʈaijaik koɳʈu ʋaːɾuŋkaɭ"
+      - text: "எழுத்தரிடம் மனுவைக் கொடுங்கள்."
+        reading: "eḻuttariṭam maṉuvaik koṭuṅkaḷ."
+        ipa: "eɻut̪t̪aɾiʈam manuʋaik koʈuŋkaɭ"
+      - text: "உத்தரவு வர ஒரு வாரம் ஆகும்."
+        reading: "uttaravu vara oru vāram ākum."
+        ipa: "ut̪t̪aɾaʋu ʋaɾa oɾu ʋaːɾam aːkum"
+    questions:
+      - id: "ta-5222"
+        prompt: { en: "What is the application for?", hi: "अर्ज़ी किस चीज़ के लिए है?" }
+        options:
+          - { en: "A licence", hi: "लाइसेंस" }
+          - { en: "A pension", hi: "पेंशन" }
+          - { en: "A birth certificate", hi: "जन्म प्रमाणपत्र" }
+        answer: 1
+      - id: "ta-5223"
+        prompt: { en: "What must the applicant bring?", hi: "अर्ज़ी देने वाले को क्या साथ लाना है?" }
+        options:
+          - { en: "An identity card", hi: "पहचान पत्र" }
+          - { en: "A cheque", hi: "चेक" }
+          - { en: "A passport", hi: "पासपोर्ट" }
+        answer: 1
+      - id: "ta-5224"
+        prompt: { en: "To whom is the application handed?", hi: "अर्ज़ी किसे देनी है?" }
+        options:
+          - { en: "The clerk", hi: "क्लर्क को" }
+          - { en: "The judge", hi: "जज को" }
+          - { en: "The police", hi: "पुलिस को" }
+        answer: 1
+      - id: "ta-5225"
+        prompt: { en: "How long does the order take to come?", hi: "आदेश आने में कितना समय लगता है?" }
+        options:
+          - { en: "One week", hi: "एक हफ़्ता" }
+          - { en: "One day", hi: "एक दिन" }
+          - { en: "One year", hi: "एक साल" }
+        answer: 1

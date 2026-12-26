@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-relationships"
+name: "পড়া: সম্পর্ক"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "নতুন বউয়ের নিজের নতুন পরিবারকে লেখা ছোট চিঠি, আর সম্পর্ক নিয়ে কয়েক কথা। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-relationships-letter"
+    title: "বৌদিকে চিঠি"
+    theme: "relationships"
+    sentences:
+      - text: "भाभी, आपके घर में बहुत अपनापन है।"
+        reading: "bhābhī, āpkē ghar mēm̐ bahut apnāpan hai."
+        ipa: "bʱaːbʱiː aːpkeː ɡʱər mẽː bəɦʊt̪ əpnaːpən ɦɛː"
+      - text: "ननद और देवर से मेरी अच्छी दोस्ती हो गई है।"
+        reading: "nanad aur dēvar sē mērī acchī dōstī hō gaī hai."
+        ipa: "nənəd̪ ɔːr d̪eːʋər seː meːriː ətʃtʃʰiː d̪oːst̪iː ɦoː ɡəiː ɦɛː"
+      - text: "कल हमारा थोड़ा झगड़ा हुआ, पर मैंने माफ़ी माँग ली।"
+        reading: "kal hamārā thōṛā jhagṛā huā, par mainnē māfī mām̐g lī."
+        ipa: "kəl ɦəmaːraː t̪ʰoːɽaː dʒʱəɡɽaː ɦʊaː pər mɛːnneː maːfiː mãːɡ liː"
+      - text: "सास और ससुर का सम्मान मैं हमेशा करूँगी।"
+        reading: "sās aur sasur kā sammān maim̐ hamēśā karūm̐gī."
+        ipa: "saːs ɔːr səsʊr kaː səmmaːn mɛ̃ː ɦəmeːʃaː kərũːɡiː"
+    questions:
+      - id: "hi-2584"
+        prompt: { en: "The writer feels warmth in the house.", bn: "লেখিকার কাছে বাড়িটা খুব আপন লাগে।" }
+        answer: true
+      - id: "hi-2585"
+        prompt: { en: "What did the writer ask for after the quarrel?", bn: "ঝগড়ার পরে লেখিকা কী চেয়েছিলেন?" }
+        options:
+          - { en: "Forgiveness", bn: "ক্ষমা" }
+          - { en: "Money", bn: "টাকা" }
+        answer: 1
+      - id: "hi-2586"
+        prompt: { en: "The writer does not respect the in-laws.", bn: "লেখিকা শ্বশুর-শাশুড়িকে সম্মান করেন না।" }
+        answer: false
+  - id: "hi-relationships-note"
+    title: "এক বন্ধুর চিরকুট"
+    theme: "relationships"
+    sentences:
+      - text: "मेरी सहेली और उसके साथी आज मिलने आएँगे।"
+        reading: "mērī sahēlī aur uskē sāthī āj milnē āēm̐gē."
+        ipa: "meːriː səɦeːliː ɔːr ʊskeː saːt̪ʰiː aːdʒ mɪlneː aːẽːɡeː"
+      - text: "प्रेम और इज़्ज़त से रिश्ते बनते हैं।"
+        reading: "prēm aur izzat sē riśtē bantē haim̐."
+        ipa: "preːm ɔːr ɪzzət̪ seː rɪʃt̪eː bənt̪eː ɦɛ̃ː"
+      - text: "बच्चा रूठ गया, तो उसे मनाना पड़ा।"
+        reading: "baccā rūṭh gayā, tō usē manānā paṛā."
+        ipa: "bətʃtʃaː ruːʈʰ ɡəjaː t̪oː ʊseː mənaːnaː pəɽaː"
+      - text: "पुराने दोस्त फिर से जुड़ गए।"
+        reading: "purānē dōst phir sē juṛ gaē."
+        ipa: "pʊraːneː d̪oːst̪ pʰɪr seː dʒʊɽ ɡəeː"
+    questions:
+      - id: "hi-2587"
+        prompt: { en: "The friend's companion will meet the writer today.", bn: "বান্ধবীর সঙ্গী আজ লেখকের সঙ্গে দেখা করবেন।" }
+        answer: true
+      - id: "hi-2588"
+        prompt: { en: "Why did the child have to be coaxed?", bn: "বাচ্চাটাকে সাধাসাধি করতে হল কেন?" }
+        options:
+          - { en: "He had sulked", bn: "সে অভিমান করেছিল" }
+          - { en: "He was hungry", bn: "তার খিদে পেয়েছিল" }
+        answer: 1
+      - id: "hi-2589"
+        prompt: { en: "Old friends have drifted apart.", bn: "পুরনো বন্ধুরা দূরে সরে গেছে।" }
+        answer: false

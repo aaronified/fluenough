@@ -1,0 +1,28 @@
+"schema": 1
+"id": "arc-en-grammar-present-tense"
+"kind": "layer"
+"core": "arc-grammar-present-tense"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "The present tense (participle)"
+"description": "The present forms of two verbs: a participle that agrees with the subject in gender and number. Readings are not given where Wiktionary gives none. Not yet checked by an Aramaicist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "The present tense (participle)"
+  "slot_name": "form"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "ms": "masculine singular"
+    "fs": "feminine singular"
+    "mp": "masculine plural"
+    "fp": "feminine plural"
+  "entries":
+    "ktb": "to write"
+    "qtl": "to kill"
+  "notes": "Wikipedia: Imperial Aramaic began to use the participle for a present, the historical present. These forms are from Wiktionary's conjugation tables, written here without vowel points; a pointed text may show them. The forms are from Wiktionary's tables of later Aramaic, not from Imperial Aramaic texts."

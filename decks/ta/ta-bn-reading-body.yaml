@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-body"
+name: "পড়া: স্বাস্থ্যের পোস্টার"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "স্বাস্থ্য নিয়ে পরামর্শের ছোট একটা পোস্টার, মুখ আর চুলের শব্দ আর সাধারণ আদেশের রূপ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-exercise-poster"
+    title: "স্বাস্থ্যের পোস্টার"
+    sentences:
+      - text: "தண்ணீர் நிறைய குடி."
+        reading: "taṇṇīr niṟaiya kuṭi."
+        ipa: "t̪aɳɳiːɾ niraija kuʈi"
+      - text: "முகம் கழுவு."
+        reading: "mukam kaḻuvu."
+        ipa: "mukam kaɻuʋu"
+      - text: "முடி கழுவு."
+        reading: "muṭi kaḻuvu."
+        ipa: "muʈi kaɻuʋu"
+      - text: "நிறைய தூங்கு."
+        reading: "niṟaiya tūṅku."
+        ipa: "niraija t̪uːŋku"
+    questions:
+      - id: "ta-9756"
+        prompt: { en: "What should you wash first?", bn: "প্রথমে কী ধুতে বলা হয়েছে?" }
+        options:
+          - { en: "The hands", bn: "হাত" }
+          - { en: "The face", bn: "মুখ" }
+          - { en: "The neck", bn: "ঘাড়" }
+        answer: 2
+      - id: "ta-9757"
+        prompt: { en: "Besides drinking water, what should you do a lot of?", bn: "জল খাওয়া ছাড়া আর কোনটা বেশি করে করা উচিত?" }
+        options:
+          - { en: "Eat", bn: "খাওয়া" }
+          - { en: "Sleep", bn: "ঘুমোনো" }
+          - { en: "Play", bn: "খেলা" }
+        answer: 2
+      - id: "ta-9758"
+        prompt: { en: "The poster tells you to wash your hair.", bn: "পোস্টারে চুল ধুতে বলা হয়েছে।" }
+        answer: true

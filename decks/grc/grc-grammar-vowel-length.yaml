@@ -1,0 +1,52 @@
+"schema": 1
+"id": "grc-grammar-vowel-length"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "grc"
+  "iso639_3": "grc"
+  "name": "Classical Greek"
+  "script": "greek"
+  "icon": "Α"
+"license": "CC-BY-SA-4.0"
+"source": "en.wikipedia.org 'Ancient Greek phonology'; the words and their readings are the course's own cards (en.wiktionary.org)."
+"tags": ["beginner", "grammar", "unreviewed"]
+"pattern":
+  "slots": ["short", "long"]
+  "entries":
+    - "lemma": "ε και η"
+      "key": "e-men"
+      "reading": "e kai ē"
+      "forms":
+        "short": "μέν"
+        "long": "μήν"
+      "readings":
+        "short": "men"
+        "long": "mēn"
+      "ipas":
+        "short": "mén"
+        "long": "mɛ̌ːn"
+    - "lemma": "ο και ω (ρ)"
+      "key": "o-oros"
+      "reading": "o kai ō, r"
+      "forms":
+        "short": "ὄρος"
+        "long": "ὥρα"
+      "readings":
+        "short": "oros"
+        "long": "hōra"
+      "ipas":
+        "short": "ó.ros"
+        "long": "hɔ̌ː.raː"
+    - "lemma": "ο και ω (ν, μ)"
+      "key": "o-onos"
+      "reading": "o kai ō, n, m"
+      "forms":
+        "short": "ὄνος"
+        "long": "ὦμος"
+      "readings":
+        "short": "onos"
+        "long": "ōmos"
+      "ipas":
+        "short": "ó.nos"
+        "long": "ɔ̂ː.mos"

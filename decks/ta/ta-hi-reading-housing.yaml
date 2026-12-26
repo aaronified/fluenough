@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-hi-reading-housing"
+name: "पढ़ना: घर और किराया"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "घर और किराए के शब्दों वाली किराए की शर्तों की एक छोटी सूची। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-rental-terms"
+    title: "किराए के घर की शर्तें"
+    sentences:
+      - text: "வீடு வாடகைக்கு உண்டு."
+        reading: "vīṭu vāṭakaikku uṇṭu."
+        ipa: "ʋiːʈu ʋaːʈakaikku uɳʈu"
+      - text: "இரண்டு படுக்கையறை இருக்கிறது."
+        reading: "iraṇṭu paṭukkaiyaṟai irukkiṟatu."
+        ipa: "iɾaɳʈu paʈukkaijarai iɾukkirat̪u"
+      - text: "மாதம் வாடகை பத்து ஆயிரம் ரூபாய்."
+        reading: "mātam vāṭakai pattu āyiram rūpāy."
+        ipa: "maːt̪am ʋaːʈakai pat̪t̪u aːjiɾam ɾuːpaːj"
+      - text: "மின்கட்டணம் வாடகைதாரர் கொடுக்கிறார்."
+        reading: "miṉkaṭṭaṇam vāṭakaitārar koṭukkiṟār."
+        ipa: "minkaʈʈaɳam ʋaːʈakait̪aːɾaɾ koʈukkiraːɾ"
+      - text: "நிறுத்துமிடம் இல்லை."
+        reading: "niṟuttumiṭam illai."
+        ipa: "nirut̪t̪umiʈam illai"
+    questions:
+      - id: "ta-5261"
+        prompt: { en: "How many bedrooms does the house have?", hi: "घर में सोने के कितने कमरे हैं?" }
+        options:
+          - { en: "Two", hi: "दो" }
+          - { en: "One", hi: "एक" }
+          - { en: "Three", hi: "तीन" }
+        answer: 1
+      - id: "ta-5262"
+        prompt: { en: "Who pays the electricity bill?", hi: "बिजली का बिल कौन भरता है?" }
+        options:
+          - { en: "The tenant", hi: "किराएदार" }
+          - { en: "The landlord", hi: "मकान मालिक" }
+          - { en: "The watchman", hi: "चौकीदार" }
+        answer: 1
+      - id: "ta-5263"
+        prompt: { en: "Is there a parking place?", hi: "क्या पार्किंग की जगह है?" }
+        options:
+          - { en: "No", hi: "नहीं" }
+          - { en: "Yes, one", hi: "हाँ, एक" }
+          - { en: "Yes, two", hi: "हाँ, दो" }
+        answer: 1
+      - id: "ta-5264"
+        prompt: { en: "The rent is paid every month.", hi: "किराया हर महीने दिया जाता है।" }
+        answer: true

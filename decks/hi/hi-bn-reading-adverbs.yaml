@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-adverbs"
+name: "পড়া: কতবার আর কেমন করে"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "লোকে কোন কাজ কতবার আর কতটা ভালো করে করে, তা নিয়ে দুটো ছোট অনুচ্ছেদ, ক্রিয়াবিশেষণের ইউনিটের শব্দগুলো দিয়ে। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-how-often"
+    title: "কতবার"
+    theme: "adverbs"
+    sentences:
+      - text: "मैं रोज़ सुबह घर पर पढ़ता हूँ।"
+        reading: "maim̐ rōz subah ghar par paṛhtā hūm̐."
+        ipa: "mɛ̃ː roːz sʊbəɦ ɡʱər pər pəɽʱt̪aː ɦũː"
+      - text: "मैं अक्सर धीरे चलता हूँ।"
+        reading: "maim̐ aksar dhīrē caltā hūm̐."
+        ipa: "mɛ̃ː əksər d̪ʱiːreː tʃəlt̪aː ɦũː"
+      - text: "कभी-कभी मेरे दोस्त साथ आते हैं।"
+        reading: "kabhī-kabhī mērē dōst sāth ātē haim̐."
+        ipa: "kəbʱiːkəbʱiː meːreː d̪oːst̪ saːt̪ʰ aːt̪eː ɦɛ̃ː"
+      - text: "वे अच्छी तरह खेलते हैं।"
+        reading: "vē acchī tarah khēltē haim̐."
+        ipa: "ʋeː ətʃtʃʰiː t̪ərəɦ kʰeːlt̪eː ɦɛ̃ː"
+    questions:
+      - id: "hi-0861"
+        prompt: { en: "How often does the speaker study at home?", bn: "বক্তা কতবার বাড়িতে পড়াশোনা করেন?" }
+        options:
+          - { en: "Every morning", bn: "রোজ সকালে" }
+          - { en: "Never", bn: "কখনও না" }
+        answer: 1
+      - id: "hi-0862"
+        prompt: { en: "Who comes along sometimes?", bn: "মাঝে মাঝে কারা সঙ্গে আসে?" }
+        options:
+          - { en: "The speaker's friends", bn: "বক্তার বন্ধুরা" }
+          - { en: "Nobody", bn: "কেউ না" }
+        answer: 1
+  - id: "hi-habit-survey"
+    title: "অভ্যাস নিয়ে সমীক্ষা"
+    theme: "adverbs"
+    sentences:
+      - text: "आप कितनी बार चाय पीते हैं?"
+        reading: "āp kitnī bār cāy pītē haim̐?"
+        ipa: "aːp kɪt̪niː baːr tʃaːj piːt̪eː ɦɛ̃ː"
+      - text: "मैं हमेशा सुबह चाय पीता हूँ।"
+        reading: "maim̐ hamēśā subah cāy pītā hūm̐."
+        ipa: "mɛ̃ː ɦəmeːʃaː sʊbəɦ tʃaːj piːt̪aː ɦũː"
+      - text: "मेरी बहन कभी नहीं पीती।"
+        reading: "mērī bahan kabhī nahīm̐ pītī."
+        ipa: "meːriː bəɦən kəbʱiː nəɦĩː piːt̪iː"
+      - text: "हम हर हफ़्ते फ़िल्म देखते हैं।"
+        reading: "ham har haftē film dēkhtē haim̐."
+        ipa: "ɦəm ɦər ɦəft̪eː fɪlm d̪eːkʰt̪eː ɦɛ̃ː"
+    questions:
+      - id: "hi-0863"
+        prompt: { en: "How often does the speaker drink tea?", bn: "বক্তা কতবার চা খান?" }
+        options:
+          - { en: "Always in the morning", bn: "সবসময় সকালে" }
+          - { en: "Never", bn: "কখনও না" }
+        answer: 1
+      - id: "hi-0864"
+        prompt: { en: "How often does the speaker's sister drink tea?", bn: "বক্তার বোন কতবার চা খায়?" }
+        options:
+          - { en: "Every week", bn: "প্রতি সপ্তাহে" }
+          - { en: "Never", bn: "কখনও না" }
+        answer: 2

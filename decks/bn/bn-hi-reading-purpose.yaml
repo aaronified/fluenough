@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-purpose"
+name: "पढ़ना: किसलिए"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "कोई बताता है कि वह कहाँ और क्यों जा रहा है, और एक कोर्स का विज्ञापन। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-why-are-you-going"
+    title: "बताना कि आप कहीं क्या करने जा रहे हैं"
+    theme: "cinema"
+    sentences:
+      - text: "তুমি কোথায় যাচ্ছ?"
+        reading: "tumi kothāy jācch?"
+        ipa: "t̪umi kot̪ʰaj dʒatʃtʃʰ"
+      - text: "আমি বই কিনতে বাজারে যাচ্ছি।"
+        reading: "āmi boi kinote bājāre jācchi."
+        ipa: "ami boi kinot̪e badʒare dʒatʃtʃʰi"
+      - text: "বাবা ডাক্তার দেখাতে গেছেন।"
+        reading: "bābā ḍāktār dekhāte gechen."
+        ipa: "baba ɖakt̪ar d̪ekʰat̪e ɡetʃʰen"
+      - text: "মা আমাদের জন্য রান্না করতে ব্যস্ত।"
+        reading: "mā āmāder jonn rānnā kôrote bêst."
+        ipa: "ma amad̪er dʒonn ranna kɔrot̪e bæst̪"
+      - text: "আমরা সিনেমা দেখতে যাব।"
+        reading: "āmorā sinemā dekhote jāb."
+        ipa: "amora sinema d̪ekʰot̪e dʒab"
+    questions:
+      - id: "bn-3239"
+        prompt: { en: "The speaker is going to buy a book.", hi: "बोलने वाला किताब खरीदने जा रहा है।" }
+        answer: true
+      - id: "bn-3240"
+        prompt: { en: "Why did father go out?", hi: "पिताजी बाहर क्यों गए?" }
+        options:
+          - { en: "To see a doctor", hi: "डॉक्टर को दिखाने" }
+          - { en: "To buy food", hi: "खाना खरीदने" }
+        answer: 1
+      - id: "bn-3241"
+        prompt: { en: "What is mother busy with?", hi: "माँ किस काम में लगी हैं?" }
+        options:
+          - { en: "Cooking for the family", hi: "परिवार के लिए खाना पकाने में" }
+          - { en: "Reading", hi: "पढ़ने में" }
+        answer: 1
+  - id: "bn-course-advert"
+    title: "कोर्स का विज्ञापन: यह किसलिए है"
+    theme: "cinema"
+    sentences:
+      - text: "ইংরেজি শিখতে চান?"
+        reading: "iṅreji śikhote cān?"
+        ipa: "iŋredʒi ʃikʰot̪e tʃan"
+      - text: "কথা বলার জন্য নতুন ক্লাস শুরু হচ্ছে।"
+        reading: "kôthā bôlār jonn notun klās śuru hôcche."
+        ipa: "kɔt̪ʰa bɔlar dʒonn not̪un klas ʃuru ɦɔtʃtʃʰe"
+      - text: "চাকরি পাওয়ার জন্য কম্পিউটার শেখা দরকার।"
+        reading: "cākori pāoyār jonn kompiuṭār śekhā dôrokār."
+        ipa: "tʃakori paojar dʒonn kompiuʈar ʃekʰa d̪ɔrokar"
+      - text: "এখনই নাম লেখাতে আসুন।"
+        reading: "ekhonoi nām lekhāte āsun."
+        ipa: "ekʰonoi nam lekʰat̪e asun"
+      - text: "পরীক্ষা দিতে ভুলবেন না।"
+        reading: "porikkhā dite bhuloben nā."
+        ipa: "porikkʰa d̪it̪e bʱuloben na"
+    questions:
+      - id: "bn-3242"
+        prompt: { en: "The course is for speaking English.", hi: "यह कोर्स अंग्रेज़ी बोलने के लिए है।" }
+        answer: true
+      - id: "bn-3243"
+        prompt: { en: "What do you need to learn to get a job?", hi: "नौकरी पाने के लिए क्या सीखना ज़रूरी है?" }
+        options:
+          - { en: "Computing", hi: "कंप्यूटर" }
+          - { en: "Cooking", hi: "खाना पकाना" }
+        answer: 1
+      - id: "bn-3244"
+        prompt: { en: "What should a student not forget?", hi: "छात्र को क्या नहीं भूलना चाहिए?" }
+        options:
+          - { en: "To take the exam", hi: "परीक्षा देना" }
+          - { en: "To bring lunch", hi: "दोपहर का खाना लाना" }
+        answer: 1

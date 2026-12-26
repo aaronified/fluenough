@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-past-continuous"
+name: "पढ़ना: जो उस समय हो रहा था"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-what-was-happening"
+    title: "उस समय क्या हो रहा था"
+    theme: "home"
+    sentences:
+      - text: "হঠাৎ আলো চলে গেল!"
+        reading: "hôṭhāt ālo côle gelo!"
+        ipa: "ɦɔʈʰat̪ alo tʃɔle ɡelo"
+      - text: "তুমি কী করছিলে?"
+        reading: "tumi ki kôrchile?"
+        ipa: "t̪umi ki kɔrtʃʰile"
+      - text: "আমি রান্না করছিলাম।"
+        reading: "āmi rānnā kôrchilām."
+        ipa: "ami ranna kɔrtʃʰilam"
+      - text: "বাবা কী করছিলেন?"
+        reading: "bābā ki kôrchilen?"
+        ipa: "baba ki kɔrtʃʰilen"
+      - text: "বাবা ভাত খাচ্ছিলেন।"
+        reading: "bābā bhāt khācchilen."
+        ipa: "baba bʱat̪ kʰatʃtʃʰilen"
+    questions:
+      - id: "bn-5450"
+        prompt: { en: "The lights went out suddenly.", hi: "अचानक बत्ती चली गई।" }
+        answer: true
+      - id: "bn-5451"
+        prompt: { en: "What was the speaker doing?", hi: "बोलने वाला क्या कर रहा था?" }
+        options:
+          - { en: "রান্না (rānnā)", hi: "রান্না (rānnā)" }
+          - { en: "ঘুম (ghum)", hi: "ঘুম (ghum)" }
+        answer: 1
+      - id: "bn-5452"
+        prompt: { en: "The father was eating.", hi: "पिताजी खाना खा रहे थे।" }
+        answer: true
+  - id: "bn-power-cut-story"
+    title: "शाम को बिजली गुल"
+    theme: "home"
+    sentences:
+      - text: "সন্ধ্যায় হঠাৎ বিদ্যুৎ চলে গেল।"
+        reading: "śônddhāy hôṭhāt biddut côle gelo."
+        ipa: "ʃɔnd̪d̪ʱaj ɦɔʈʰat̪ bid̪d̪ut̪ tʃɔle ɡelo"
+      - text: "ঘরে আলো ছিল না।"
+        reading: "ghôre ālo chilo nā."
+        ipa: "ɡʱɔre alo tʃʰilo na"
+      - text: "মা রান্নাঘরে কাজ করছিলেন।"
+        reading: "mā rānnāghore kāj kôrchilen."
+        ipa: "ma rannaɡʱore kadʒ kɔrtʃʰilen"
+      - text: "ভাই ঘরে ভাত খাচ্ছিল, আর আমি জানালার কাছে যাচ্ছিলাম।"
+        reading: "bhāi ghôre bhāt khācchilo, ār āmi jānālār kāche jācchilām."
+        ipa: "bʱai ɡʱɔre bʱat̪ kʰatʃtʃʰilo ar ami dʒanalar katʃʰe dʒatʃtʃʰilam"
+      - text: "তারপর আমরা সবাই বাইরে গেলাম।"
+        reading: "tārpor āmrā śôbāi bāire gelām."
+        ipa: "t̪arpor amra ʃɔbai baire ɡelam"
+    questions:
+      - id: "bn-5453"
+        prompt: { en: "The power went off in the morning.", hi: "बिजली सुबह चली गई।" }
+        answer: false
+      - id: "bn-5454"
+        prompt: { en: "Who was in the kitchen?", hi: "रसोई में कौन था?" }
+        options:
+          - { en: "মা (mā)", hi: "মা (mā)" }
+          - { en: "ভাই (bhāi)", hi: "ভাই (bhāi)" }
+        answer: 1
+      - id: "bn-5455"
+        prompt: { en: "The family went outside.", hi: "परिवार बाहर गया।" }
+        answer: true

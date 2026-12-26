@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-transport"
+name: "पढ़ना: सवारी का बोर्ड"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सवारी का एक छोटा बोर्ड: बस और ट्रेन कब चलती हैं और क्या नहीं है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-bus-board"
+    title: "सवारी का बोर्ड"
+    sentences:
+      - text: "பேருந்து காலை மணி ஆறு."
+        reading: "pēruntu kālai maṇi āṟu."
+        ipa: "peːɾunt̪u kaːlai maɳi aːru"
+      - text: "ரயில் மாலை மணி எட்டு."
+        reading: "rayil mālai maṇi eṭṭu."
+        ipa: "ɾajil maːlai maɳi eʈʈu"
+      - text: "ஆட்டோ இருக்கிறது."
+        reading: "āṭṭō irukkiṟatu."
+        ipa: "aːʈʈoː iɾukkirat̪u"
+      - text: "டாக்சி இல்லை."
+        reading: "ṭākci illai."
+        ipa: "ʈaːktʃi illai"
+    questions:
+      - id: "ta-9753"
+        prompt: { en: "When does the bus go?", hi: "बस कब जाती है?" }
+        options:
+          - { en: "At six in the morning", hi: "सुबह छह बजे" }
+          - { en: "At six in the evening", hi: "शाम छह बजे" }
+          - { en: "At eight at night", hi: "रात आठ बजे" }
+        answer: 1
+      - id: "ta-9754"
+        prompt: { en: "Which one is not there?", hi: "क्या नहीं है?" }
+        options:
+          - { en: "The auto", hi: "ऑटो" }
+          - { en: "The taxi", hi: "टैक्सी" }
+          - { en: "The train", hi: "ट्रेन" }
+        answer: 2
+      - id: "ta-9755"
+        prompt: { en: "The train goes in the evening.", hi: "ट्रेन शाम को जाती है।" }
+        answer: true

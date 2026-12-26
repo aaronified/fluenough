@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-transport"
+name: "পড়া: যানবাহনের বোর্ড"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "যানবাহনের ছোট একটা বোর্ড: বাস আর ট্রেন কখন ছাড়ে, আর কী নেই। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-bus-board"
+    title: "যানবাহনের বোর্ড"
+    sentences:
+      - text: "பேருந்து காலை மணி ஆறு."
+        reading: "pēruntu kālai maṇi āṟu."
+        ipa: "peːɾunt̪u kaːlai maɳi aːru"
+      - text: "ரயில் மாலை மணி எட்டு."
+        reading: "rayil mālai maṇi eṭṭu."
+        ipa: "ɾajil maːlai maɳi eʈʈu"
+      - text: "ஆட்டோ இருக்கிறது."
+        reading: "āṭṭō irukkiṟatu."
+        ipa: "aːʈʈoː iɾukkirat̪u"
+      - text: "டாக்சி இல்லை."
+        reading: "ṭākci illai."
+        ipa: "ʈaːktʃi illai"
+    questions:
+      - id: "ta-9753"
+        prompt: { en: "When does the bus go?", bn: "বাস কখন ছাড়ে?" }
+        options:
+          - { en: "At six in the morning", bn: "সকাল ছটায়" }
+          - { en: "At six in the evening", bn: "সন্ধে ছটায়" }
+          - { en: "At eight at night", bn: "রাত আটটায়" }
+        answer: 1
+      - id: "ta-9754"
+        prompt: { en: "Which one is not there?", bn: "কোনটা নেই?" }
+        options:
+          - { en: "The auto", bn: "অটো" }
+          - { en: "The taxi", bn: "ট্যাক্সি" }
+          - { en: "The train", bn: "ট্রেন" }
+        answer: 2
+      - id: "ta-9755"
+        prompt: { en: "The train goes in the evening.", bn: "ট্রেন সন্ধেবেলা ছাড়ে।" }
+        answer: true

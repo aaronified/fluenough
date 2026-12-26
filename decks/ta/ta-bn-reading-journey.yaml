@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-bn-reading-journey"
+name: "পড়া: ট্রেনের সময়সূচি"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "নোটিশ-সহ ট্রেনের সময়সূচি, এই ইউনিট পর্যন্ত শেখা যাতায়াতের শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-train-timetable"
+    title: "ট্রেনের সময়সূচি"
+    sentences:
+      - text: "சென்னை ரயில் காலை ஆறு மணிக்கு புறப்படுகிறது."
+        reading: "ceṉṉai rayil kālai āṟu maṇikku puṟappaṭukiṟatu."
+        ipa: "sennai ɾajil kaːlai aːru maɳikku purappaʈukirat̪u"
+      - text: "அடுத்த ரயில் மதியம் ஒரு மணிக்கு புறப்படுகிறது."
+        reading: "aṭutta rayil matiyam oru maṇikku puṟappaṭukiṟatu."
+        ipa: "aʈut̪t̪a ɾajil mat̪ijam oɾu maɳikku purappaʈukirat̪u"
+      - text: "நடைமேடை இரண்டு."
+        reading: "naṭaimēṭai iraṇṭu."
+        ipa: "naʈaimeːʈai iɾaɳʈu"
+      - text: "இன்று ரயில் தாமதம்."
+        reading: "iṉṟu rayil tāmatam."
+        ipa: "inru ɾajil t̪aːmat̪am"
+      - text: "பயணச்சீட்டு வாங்குங்கள்."
+        reading: "payaṇaccīṭṭu vāṅkuṅkaḷ."
+        ipa: "pajaɳatʃtʃiːʈʈu ʋaːŋkuŋkaɭ"
+    questions:
+      - id: "ta-9944"
+        prompt: { en: "At what time does the Chennai train leave?", bn: "চেন্নাইয়ের ট্রেন কটায় ছাড়ে?" }
+        options:
+          - { en: "At six in the morning", bn: "সকাল ছটায়" }
+          - { en: "At one in the afternoon", bn: "দুপুর একটায়" }
+          - { en: "At six in the evening", bn: "সন্ধে ছটায়" }
+        answer: 1
+      - id: "ta-9945"
+        prompt: { en: "At what time does the next train leave?", bn: "পরের ট্রেন কটায় ছাড়ে?" }
+        options:
+          - { en: "At one in the afternoon", bn: "দুপুর একটায়" }
+          - { en: "At six in the morning", bn: "সকাল ছটায়" }
+          - { en: "At two in the afternoon", bn: "দুপুর দুটোয়" }
+        answer: 1
+      - id: "ta-9946"
+        prompt: { en: "The train is on time today.", bn: "ট্রেন আজ সময়মতো চলছে।" }
+        answer: false

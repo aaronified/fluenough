@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-things"
+name: "पढ़ना: खोई चीज़ों की सूची"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "खोया-पाया डेस्क की एक छोटी सूची: क्या है, क्या नहीं है और क्या पुराना है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-lost-property-list"
+    title: "खोई चीज़ों की सूची"
+    sentences:
+      - text: "குடை இருக்கிறது."
+        reading: "kuṭai irukkiṟatu."
+        ipa: "kuʈai iɾukkirat̪u"
+      - text: "பேனா இல்லை."
+        reading: "pēṉā illai."
+        ipa: "peːnaː illai"
+      - text: "கடிகாரம் பழையது."
+        reading: "kaṭikāram paḻaiyatu."
+        ipa: "kaʈikaːɾam paɻaijat̪u"
+      - text: "சாவி எங்கே?"
+        reading: "cāvi eṅkē?"
+        ipa: "saːʋi eŋkeː"
+    questions:
+      - id: "ta-9762"
+        prompt: { en: "Which thing is missing?", hi: "कौन-सी चीज़ ग़ायब है?" }
+        options:
+          - { en: "The umbrella", hi: "छाता" }
+          - { en: "The pen", hi: "क़लम" }
+          - { en: "The watch", hi: "घड़ी" }
+        answer: 2
+      - id: "ta-9763"
+        prompt: { en: "Which thing is old?", hi: "कौन-सी चीज़ पुरानी है?" }
+        options:
+          - { en: "The watch", hi: "घड़ी" }
+          - { en: "The umbrella", hi: "छाता" }
+          - { en: "The key", hi: "चाबी" }
+        answer: 1
+      - id: "ta-9764"
+        prompt: { en: "The umbrella is there.", hi: "छाता वहाँ है।" }
+        answer: true

@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-hi-reading-verbs"
+name: "पढ़ना: काम की सूची"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सीधे आदेश के रूप में लिखी कामों की एक छोटी सूची, जो दोस्त या बच्चे से बात में इस्तेमाल होता है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-to-do-list"
+    title: "काम की सूची"
+    sentences:
+      - text: "தண்ணீர் குடி."
+        reading: "taṇṇīr kuṭi."
+        ipa: "t̪aɳɳiːɾ kuʈi"
+      - text: "தமிழ் எழுது."
+        reading: "tamiḻ eḻutu."
+        ipa: "t̪amiɻ eɻut̪u"
+      - text: "சாப்பிடு."
+        reading: "cāppiṭu."
+        ipa: "saːppiʈu"
+      - text: "வீட்டுக்குப் போ."
+        reading: "vīṭṭukkup pō."
+        ipa: "ʋiːʈʈukkup poː"
+      - text: "தூங்கு."
+        reading: "tūṅku."
+        ipa: "t̪uːŋku"
+    questions:
+      - id: "ta-9715"
+        prompt: { en: "What is the last thing on the list?", hi: "सूची में सबसे आख़िरी काम क्या है?" }
+        options:
+          - { en: "To eat", hi: "खाना" }
+          - { en: "To sleep", hi: "सोना" }
+          - { en: "To go home", hi: "घर जाना" }
+        answer: 2
+      - id: "ta-9716"
+        prompt: { en: "What should be written?", hi: "क्या लिखना है?" }
+        options:
+          - { en: "Tamil", hi: "तमिल" }
+          - { en: "A letter home", hi: "घर को चिट्ठी" }
+          - { en: "A name", hi: "एक नाम" }
+        answer: 1
+      - id: "ta-9717"
+        prompt: { en: "The list tells you to cook.", hi: "सूची खाना पकाने को कहती है।" }
+        answer: false

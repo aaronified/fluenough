@@ -1,0 +1,72 @@
+"schema": 1
+"id": "ine-grammar-gender"
+"part": "core"
+"kind": "rules"
+"language":
+  "code": "ine"
+  "iso639_3": "ine"
+  "name": "Proto-Indo-European"
+  "script": "latin"
+  "icon": "*"
+"license": "CC-BY-SA-4.0"
+"source": "en.wiktionary.org Proto-Indo-European reconstruction entries, their inflection tables (CC BY-SA 4.0), kaikki.org dump fetched 2026-12-25"
+"tags":
+- "grammar"
+- "unreviewed"
+"table":
+  "applies_to":
+    "pos":
+    - "noun"
+    "tags":
+    - "ine-gendered"
+  "slots":
+  - "nom-sg"
+  - "acc-sg"
+  - "nom-pl"
+  - "acc-pl"
+  "rows":
+  - "word": "ine-0247"
+    "forms":
+      "nom-sg": "yugóm"
+      "acc-sg": "yugóm"
+      "nom-pl": "yugéh₂"
+      "acc-pl": "yugéh₂"
+  - "word": "ine-0305"
+    "forms":
+      "nom-sg": "h₂ōwyóm"
+      "acc-sg": "h₂ōwyóm"
+      "nom-pl": "h₂ōwyéh₂"
+      "acc-pl": "h₂ōwyéh₂"
+  - "word": "ine-0282"
+    "forms":
+      "nom-sg": "kagʰyóm"
+      "acc-sg": "kagʰyóm"
+      "nom-pl": "kagʰyéh₂"
+      "acc-pl": "kagʰyéh₂"
+  - "word": "ine-0276"
+    "forms":
+      "nom-sg": "bʰoydʰéh₂"
+      "acc-sg": "bʰoydʰā́m"
+      "nom-pl": "bʰoydʰéh₂es"
+      "acc-pl": "bʰoydʰéh₂m̥s"
+  - "word": "ine-0132"
+    "forms":
+      "nom-sg": "udréh₂"
+      "acc-sg": "udrā́m"
+      "nom-pl": "udréh₂es"
+      "acc-pl": "udréh₂m̥s"
+  - "word": "ine-0128"
+    "forms":
+      "nom-sg": "wóbʰseh₂"
+      "acc-sg": "wóbʰsām"
+      "nom-pl": "wóbʰseh₂es"
+      "acc-pl": "wóbʰseh₂m̥s"
+"rules":
+- "id": "ine-rule-gender-singular"
+  "slots":
+  - "nom-sg"
+  - "acc-sg"
+- "id": "ine-rule-gender-plural"
+  "slots":
+  - "nom-pl"
+  - "acc-pl"

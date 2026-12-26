@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-verbs-3"
+name: "পড়া: আরও রোজকার কাজ"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "বাড়িতে আর দোকানে রোজকার কাজ নিয়ে দুটো ছোট লেখা। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-verbs3-home"
+    title: "বাড়িতে সকাল আর রাত"
+    theme: "verbs-3"
+    sentences:
+      - text: "रात को मैं कंबल ओढ़कर सोता हूँ।"
+        reading: "rāt kō maim̐ kambal ōṛhkar sōtā hūm̐."
+        ipa: "raːt̪ koː mɛ̃ː kəmbəl oːɽʱkər soːt̪aː ɦũː"
+      - text: "सुबह मम्मी मुझे जगाती हैं।"
+        reading: "subah mammī mujhē jagātī haim̐."
+        ipa: "sʊbəɦ məmmiː mʊdʒʱeː dʒəɡaːt̪iː ɦɛ̃ː"
+      - text: "वह दरवाज़ा धकेलकर अंदर आता है।"
+        reading: "vah darvāzā dhakēlkar andar ātā hai."
+        ipa: "ʋəɦ d̪ərʋaːzaː d̪ʱəkeːlkər ənd̪ər aːt̪aː ɦɛː"
+      - text: "चाबी ताले में फँस गई है।"
+        reading: "cābī tālē mēm̐ pham̐s gaī hai."
+        ipa: "tʃaːbiː t̪aːleː mẽː pʰə̃s ɡəiː ɦɛː"
+    questions:
+      - id: "hi-1839"
+        prompt: { en: "The writer sleeps with a blanket at night.", bn: "লেখক রাতে কম্বল গায়ে দিয়ে ঘুমোন।" }
+        answer: true
+      - id: "hi-1840"
+        prompt: { en: "Who wakes the writer in the morning?", bn: "সকালে লেখককে কে জাগান?" }
+        options:
+          - { en: "Mum", bn: "মা" }
+          - { en: "The neighbour", bn: "পড়শি" }
+        answer: 1
+      - id: "hi-1841"
+        prompt: { en: "The key is lying on the table.", bn: "চাবিটা টেবিলে পড়ে আছে।" }
+        answer: false
+  - id: "hi-verbs3-shop"
+    title: "একটা দোকান আর একটা স্টল"
+    theme: "verbs-3"
+    sentences:
+      - text: "दुकानदार ने पैसे गिने।"
+        reading: "dukāndār nē paisē ginē."
+        ipa: "d̪ʊkaːnd̪aːr neː pɛːseː ɡɪneː"
+      - text: "पोस्टर दीवार पर चिपकाओ।"
+        reading: "pōsṭar dīvār par cipkāō."
+        ipa: "poːsʈər d̪iːʋaːr pər tʃɪpkaːoː"
+      - text: "बच्चा गेंद को ज़ोर से मारता है।"
+        reading: "baccā gēnd kō zōr sē mārtā hai."
+        ipa: "bətʃtʃaː ɡeːnd̪ koː zoːr seː maːrt̪aː ɦɛː"
+      - text: "उसने नई कमीज़ नापी।"
+        reading: "usnē naī kamīz nāpī."
+        ipa: "ʊsneː nəiː kəmiːz naːpiː"
+    questions:
+      - id: "hi-1842"
+        prompt: { en: "The shopkeeper counted the money.", bn: "দোকানদার টাকা গুনলেন।" }
+        answer: true
+      - id: "hi-1843"
+        prompt: { en: "What is stuck on the wall?", bn: "দেয়ালে কী সাঁটা হবে?" }
+        options:
+          - { en: "A poster", bn: "একটা পোস্টার" }
+          - { en: "A clock", bn: "একটা ঘড়ি" }
+        answer: 1
+      - id: "hi-1844"
+        prompt: { en: "The child throws the ball gently.", bn: "বাচ্চাটা আলতো করে বল ছোড়ে।" }
+        answer: false

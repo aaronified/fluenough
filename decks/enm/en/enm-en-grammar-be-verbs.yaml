@@ -1,0 +1,28 @@
+"schema": 1
+"id": "enm-en-grammar-be-verbs"
+"kind": "layer"
+"core": "enm-grammar-be-verbs"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "The verb \"to be\""
+"description": "The present and past of been (to be). Any of the listed forms is accepted. Not yet checked by a medievalist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "The verb \"to be\""
+  "slot_name": "person"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "1sg": "I (first person)"
+    "2sg": "you, one person (second person)"
+    "3sg": "he, she or it (third person)"
+    "pl": "we, you (several) or they"
+  "entries":
+    "present": "to be: am, is, are"
+    "past": "to be: was, were"
+  "notes": "Wikipedia: been is irregular. The forms be, bist and bith stand beside am, art and is; the plural is aren, are, been or be."

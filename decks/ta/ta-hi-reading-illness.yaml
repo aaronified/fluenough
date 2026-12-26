@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-hi-reading-illness"
+name: "पढ़ना: दवा का लेबल"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दवा के डिब्बे का लेबल, जिसमें इस यूनिट तक सिखाए गए बीमारी के शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-medicine-label"
+    title: "दवा का लेबल"
+    sentences:
+      - text: "இது காய்ச்சலுக்கு மருந்து."
+        reading: "itu kāyccalukku maruntu."
+        ipa: "it̪u kaːjtʃtʃalukku maɾunt̪u"
+      - text: "காலையில் ஒரு மாத்திரை சாப்பிடுங்கள்."
+        reading: "kālaiyil oru māttirai cāppiṭuṅkaḷ."
+        ipa: "kaːlaijil oɾu maːt̪t̪iɾai saːppiʈuŋkaɭ"
+      - text: "இரவில் ஒரு மாத்திரை சாப்பிடுங்கள்."
+        reading: "iravil oru māttirai cāppiṭuṅkaḷ."
+        ipa: "iɾaʋil oɾu maːt̪t̪iɾai saːppiʈuŋkaɭ"
+      - text: "நிறைய தண்ணீர் குடி."
+        reading: "niṟaiya taṇṇīr kuṭi."
+        ipa: "niraija t̪aɳɳiːɾ kuʈi"
+      - text: "மூன்று நாள் சாப்பிடுங்கள்."
+        reading: "mūṉṟu nāḷ cāppiṭuṅkaḷ."
+        ipa: "muːnru naːɭ saːppiʈuŋkaɭ"
+    questions:
+      - id: "ta-9915"
+        prompt: { en: "What is the medicine for?", hi: "यह दवा किसके लिए है?" }
+        options:
+          - { en: "A fever", hi: "बुख़ार" }
+          - { en: "A cough", hi: "खाँसी" }
+          - { en: "A toothache", hi: "दाँत का दर्द" }
+        answer: 1
+      - id: "ta-9916"
+        prompt: { en: "How many tablets are taken in the morning?", hi: "सुबह कितनी गोलियाँ लेनी हैं?" }
+        options:
+          - { en: "One", hi: "एक" }
+          - { en: "Two", hi: "दो" }
+          - { en: "Three", hi: "तीन" }
+        answer: 1
+      - id: "ta-9917"
+        prompt: { en: "For how long should the tablets be taken?", hi: "गोलियाँ कितने समय तक लेनी हैं?" }
+        options:
+          - { en: "Three days", hi: "तीन दिन" }
+          - { en: "One week", hi: "एक हफ़्ता" }
+          - { en: "Ten days", hi: "दस दिन" }
+        answer: 1

@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-geography"
+name: "पढ़ना: नक्शे पर तमिल इलाक़े"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "नक्शे से पढ़ी गई तमिल इलाक़ों की कुछ बातें, जिनमें इस यूनिट तक सिखाए गए भूगोल के शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-tamil-lands-map"
+    title: "नक्शे पर तमिल इलाक़े"
+    sentences:
+      - text: "தமிழ்நாடு இந்தியாவில் இருக்கிறது."
+        reading: "tamiḻnāṭu intiyāvil irukkiṟatu."
+        ipa: "t̪amiɻnaːʈu int̪ijaːʋil iɾukkirat̪u"
+      - text: "சென்னை தமிழ்நாட்டின் தலைநகரம்."
+        reading: "ceṉṉai tamiḻnāṭṭiṉ talainakaram."
+        ipa: "sennai t̪amiɻnaːʈʈin t̪alainakaɾam"
+      - text: "மதுரையில் வைகை நதி இருக்கிறது."
+        reading: "maturaiyil vaikai nati irukkiṟatu."
+        ipa: "mat̪uɾaijil ʋaikai nat̪i iɾukkirat̪u"
+      - text: "நீலகிரி மலை தமிழ்நாட்டில் இருக்கிறது."
+        reading: "nīlakiri malai tamiḻnāṭṭil irukkiṟatu."
+        ipa: "niːlakiɾi malai t̪amiɻnaːʈʈil iɾukkirat̪u"
+    questions:
+      - id: "ta-9956"
+        prompt: { en: "Which city is the capital of Tamil Nadu?", hi: "तमिलनाडु की राजधानी कौन-सा शहर है?" }
+        options:
+          - { en: "Chennai", hi: "चेन्नई" }
+          - { en: "Madurai", hi: "मदुरै" }
+          - { en: "Salem", hi: "सेलम" }
+        answer: 1
+      - id: "ta-9957"
+        prompt: { en: "Which river is in Madurai?", hi: "मदुरै में कौन-सी नदी है?" }
+        options:
+          - { en: "The Vaigai", hi: "वैगई" }
+          - { en: "The Ganga", hi: "गंगा" }
+          - { en: "The Kaveri", hi: "कावेरी" }
+        answer: 1
+      - id: "ta-9958"
+        prompt: { en: "Tamil Nadu is in Sri Lanka.", hi: "तमिलनाडु श्रीलंका में है।" }
+        answer: false

@@ -1,0 +1,48 @@
+schema: 1
+id: "ta-hi-reading-numbers-big"
+name: "पढ़ना: दुकान का बिल"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दो दाम और कुल जोड़ वाला एक छोटा बिल, दहाइयों वाली संख्याओं के साथ। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-bill"
+    title: "दुकान का बिल"
+    sentences:
+      - text: "தண்ணீர் முப்பது."
+        reading: "taṇṇīr muppatu."
+        ipa: "t̪aɳɳiːɾ muppat̪u"
+      - text: "தேநீர் நாற்பது."
+        reading: "tēnīr nāṟpatu."
+        ipa: "t̪eːniːɾ naːrpat̪u"
+      - text: "எல்லாம் எழுபது."
+        reading: "ellām eḻupatu."
+        ipa: "ellaːm eɻupat̪u"
+      - text: "பணம் கொடு."
+        reading: "paṇam koṭu."
+        ipa: "paɳam koʈu"
+    questions:
+      - id: "ta-9738"
+        prompt: { en: "How much is the total?", hi: "कुल कितना हुआ?" }
+        options:
+          - { en: "Sixty", hi: "साठ" }
+          - { en: "Seventy", hi: "सत्तर" }
+          - { en: "Eighty", hi: "अस्सी" }
+        answer: 2
+      - id: "ta-9739"
+        prompt: { en: "Which costs more?", hi: "क्या महँगा है?" }
+        options:
+          - { en: "The water", hi: "पानी" }
+          - { en: "The tea", hi: "चाय" }
+          - { en: "They cost the same", hi: "दोनों का दाम बराबर है" }
+        answer: 2
+      - id: "ta-9740"
+        prompt: { en: "What does the bill ask you to do?", hi: "बिल आपको क्या करने को कहता है?" }
+        options:
+          - { en: "Give the money", hi: "पैसे देना" }
+          - { en: "Buy more", hi: "और ख़रीदना" }
+          - { en: "Come back tomorrow", hi: "कल फिर आना" }
+        answer: 1

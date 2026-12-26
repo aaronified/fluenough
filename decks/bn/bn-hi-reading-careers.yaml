@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-careers"
+name: "पढ़ना: करियर"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "एक छोटा नौकरी का इंटरव्यू और नौकरी का एक विज्ञापन, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-job-interview"
+    title: "नौकरी का एक छोटा इंटरव्यू"
+    theme: "careers"
+    sentences:
+      - text: "আপনার অভিজ্ঞতা কতদিনের?"
+        reading: "āponār ôbhiggotā kôtodiner?"
+        ipa: "aponar ɔbʱiɡɡot̪a kɔt̪od̪iner"
+      - text: "পাঁচ বছরের, আর কম্পিউটারে দক্ষতা আছে।"
+        reading: "pām̐c bôchorer, ār kompiuṭāre dôkkhotā āche."
+        ipa: "pãtʃ bɔtʃʰorer ar kompiuʈare d̪ɔkkʰot̪a atʃʰe"
+      - text: "কেন এই কোম্পানিতে কাজ করতে চান?"
+        reading: "ken ei kompānite kāj kôrote cān?"
+        ipa: "ken ei kompanit̪e kadʒ kɔrot̪e tʃan"
+      - text: "এখানে নতুন কাজ শেখার সুযোগ আছে।"
+        reading: "ekhāne notun kāj śekhār sujog āche."
+        ipa: "ekʰane not̪un kadʒ ʃekʰar sudʒoɡ atʃʰe"
+      - text: "ধন্যবাদ, আমরা আপনাকে জানাব।"
+        reading: "dhonnobād, āmorā āponāke jānāb."
+        ipa: "d̪ʱonnobad̪ amora aponake dʒanab"
+    questions:
+      - id: "bn-3373"
+        prompt: { en: "The candidate has five years of experience.", hi: "उम्मीदवार के पास पाँच साल का अनुभव है।" }
+        answer: true
+      - id: "bn-3374"
+        prompt: { en: "What skill does the candidate have?", hi: "उम्मीदवार को कौन-सा हुनर आता है?" }
+        options:
+          - { en: "Computers", hi: "कंप्यूटर" }
+          - { en: "Cooking", hi: "खाना बनाना" }
+        answer: 1
+      - id: "bn-3375"
+        prompt: { en: "What will the company do next?", hi: "कंपनी आगे क्या करेगी?" }
+        options:
+          - { en: "Let the candidate know", hi: "उम्मीदवार को खबर देगी" }
+          - { en: "Hire at once", hi: "तुरंत नौकरी पर रख लेगी" }
+        answer: 1
+  - id: "bn-job-advert"
+    title: "नौकरी का विज्ञापन"
+    theme: "careers"
+    sentences:
+      - text: "একটি শূন্যপদের জন্য লোক দরকার।"
+        reading: "ekoṭi śunnopoder jonn lok dôrokār."
+        ipa: "ekoʈi ʃunnopod̪er dʒonn lok d̪ɔrokar"
+      - text: "যোগ্যতা: ডিগ্রি আর কম্পিউটার জ্ঞান।"
+        reading: "joggotā: ḍigri ār kompiuṭār ggān."
+        ipa: "dʒoɡɡot̪a ɖiɡri ar kompiuʈar ɡɡan"
+      - text: "বেতনভাতা ভালো, ওভারটাইমের সুযোগ আছে।"
+        reading: "betonobhātā bhālo, obhāroṭāimer sujog āche."
+        ipa: "bet̪onobʱat̪a bʱalo obʱaroʈaimer sudʒoɡ atʃʰe"
+      - text: "জীবনবৃত্তান্ত পাঠান।"
+        reading: "jibonobrittānto pāṭhān."
+        ipa: "dʒibonobrit̪t̪ant̪ paʈʰan"
+      - text: "আবেদনের শেষ তারিখ শুক্রবার।"
+        reading: "ābedoner śeś tārikh śukrobār."
+        ipa: "abed̪oner ʃeʃ t̪arikʰ ʃukrobar"
+    questions:
+      - id: "bn-3376"
+        prompt: { en: "The advert asks for people for a vacancy.", hi: "विज्ञापन में एक खाली पद के लिए लोग माँगे गए हैं।" }
+        answer: true
+      - id: "bn-3377"
+        prompt: { en: "What qualifications are needed?", hi: "कौन-सी योग्यता चाहिए?" }
+        options:
+          - { en: "A degree and computer skills", hi: "डिग्री और कंप्यूटर का ज्ञान" }
+          - { en: "A driving licence", hi: "ड्राइविंग लाइसेंस" }
+        answer: 1
+      - id: "bn-3378"
+        prompt: { en: "What must be sent?", hi: "क्या भेजना है?" }
+        options:
+          - { en: "A CV", hi: "बायोडाटा" }
+          - { en: "A photograph", hi: "फ़ोटो" }
+        answer: 1

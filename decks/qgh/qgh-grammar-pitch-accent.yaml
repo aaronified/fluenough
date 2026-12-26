@@ -1,0 +1,34 @@
+"schema": 1
+"id": "qgh-grammar-pitch-accent"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "qgh"
+  "iso639_3": "qgh"
+  "name": "Archaic Greek"
+  "script": "greek"
+  "icon": "Ο"
+"license": "CC-BY-SA-4.0"
+"source": "en.wikipedia.org 'Ancient Greek phonology'; the words and their readings are the course's own cards (en.wiktionary.org). 'Ancient Greek accent' as summarised there."
+"tags": ["beginner", "grammar", "unreviewed"]
+"pattern":
+  "slots": ["acute", "circumflex"]
+  "entries":
+    - "lemma": "ἀγός και δῶ"
+      "key": "agos"
+      "reading": "agos kai dō"
+      "forms":
+        "acute": "ἀγός"
+        "circumflex": "δῶ"
+      "readings":
+        "acute": "agos"
+        "circumflex": "dō"
+    - "lemma": "ἐγώ και κῶας"
+      "key": "ego"
+      "reading": "egō kai kōas"
+      "forms":
+        "acute": "ἐγώ"
+        "circumflex": "κῶας"
+      "readings":
+        "acute": "egō"
+        "circumflex": "kōas"

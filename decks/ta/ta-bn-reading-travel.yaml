@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-bn-reading-travel"
+name: "পড়া: বেড়ানো"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বেড়ানোর শব্দ দিয়ে লেখা ছোট একটা ভ্রমণ-পরিকল্পনা (লেখার ভাষার আনুষ্ঠানিক রূপে)। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-itinerary"
+    title: "আমাদের বেড়ানোর পরিকল্পনা"
+    sentences:
+      - text: "காலை ஏழு மணிக்கு ரயில்நிலையம் வருகிறோம்."
+        reading: "kālai ēḻu maṇikku rayilnilaiyam varukiṟōm."
+        ipa: "kaːlai eːɻu maɳikku ɾajilnilaijam ʋaɾukiroːm"
+      - text: "எட்டு மணிக்கு தங்குமிடத்துக்குப் போகிறோம்."
+        reading: "eṭṭu maṇikku taṅkumiṭattukkup pōkiṟōm."
+        ipa: "eʈʈu maɳikku t̪aŋkumiʈat̪t̪ukkup poːkiroːm"
+      - text: "மதியம் சுற்றுலாத்தலத்தைப் பார்வையிடுகிறோம்."
+        reading: "matiyam cuṟṟulāttalattaip pārvaiyiṭukiṟōm."
+        ipa: "mat̪ijam surrulaːt̪t̪alat̪t̪aip paːɾʋaijiʈukiroːm"
+      - text: "இரவு வாடகைவண்டியில் திரும்புகிறோம்."
+        reading: "iravu vāṭakaivaṇṭiyil tirumpukiṟōm."
+        ipa: "iɾaʋu ʋaːʈakaiʋaɳʈijil t̪iɾumpukiroːm"
+      - text: "நாளை படகுச்சவாரி இருக்கிறது."
+        reading: "nāḷai paṭakuccavāri irukkiṟatu."
+        ipa: "naːɭai paʈakutʃtʃaʋaːɾi iɾukkirat̪u"
+    questions:
+      - id: "ta-5214"
+        prompt: { en: "Where do they arrive at seven in the morning?", bn: "সকাল সাতটায় ওঁরা কোথায় পৌঁছন?" }
+        options:
+          - { en: "At the railway station", bn: "রেল স্টেশনে" }
+          - { en: "At the airport", bn: "বিমানবন্দরে" }
+          - { en: "At the bus station", bn: "বাস স্ট্যান্ডে" }
+        answer: 1
+      - id: "ta-5215"
+        prompt: { en: "What do they do at noon?", bn: "দুপুরে ওঁরা কী করেন?" }
+        options:
+          - { en: "Visit a tourist place", bn: "একটা দর্শনীয় জায়গা দেখতে যান" }
+          - { en: "Go on a boat ride", bn: "নৌকায় ঘুরতে যান" }
+          - { en: "Pack their suitcases", bn: "সুটকেস গোছান" }
+        answer: 1
+      - id: "ta-5216"
+        prompt: { en: "How do they come back at night?", bn: "রাতে ওঁরা কীভাবে ফেরেন?" }
+        options:
+          - { en: "By taxi", bn: "ট্যাক্সিতে" }
+          - { en: "By train", bn: "ট্রেনে" }
+          - { en: "On foot", bn: "হেঁটে" }
+        answer: 1
+      - id: "ta-5217"
+        prompt: { en: "The boat ride is planned for tomorrow.", bn: "আগামীকাল নৌকায় ঘোরার পরিকল্পনা আছে।" }
+        answer: true

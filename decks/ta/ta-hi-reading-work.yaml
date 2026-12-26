@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-work"
+name: "पढ़ना: मीटिंग के नाम-टैग"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक मीटिंग के नाम-टैग: कौन कौन है और कौन क्या काम करता है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-name-tags"
+    title: "नाम-टैग"
+    sentences:
+      - text: "இவர் அருண். இவர் மருத்துவர்."
+        reading: "ivar aruṇ. ivar maruttuvar."
+        ipa: "iʋaɾ aɾuɳ iʋaɾ maɾut̪t̪uʋaɾ"
+      - text: "இவர் மீனா. இவர் ஆசிரியர்."
+        reading: "ivar mīṉā. ivar āciriyar."
+        ipa: "iʋaɾ miːnaː iʋaɾ aːsiɾijaɾ"
+      - text: "அவன் தொழிலாளி."
+        reading: "avaṉ toḻilāḷi."
+        ipa: "aʋan t̪oɻilaːɭi"
+      - text: "இன்று கூட்டம் இருக்கிறது."
+        reading: "iṉṟu kūṭṭam irukkiṟatu."
+        ipa: "inru kuːʈʈam iɾukkirat̪u"
+    questions:
+      - id: "ta-9735"
+        prompt: { en: "What is Meena?", hi: "मीना क्या हैं?" }
+        options:
+          - { en: "A doctor", hi: "डॉक्टर" }
+          - { en: "A teacher", hi: "शिक्षक" }
+          - { en: "A worker", hi: "मज़दूर" }
+        answer: 2
+      - id: "ta-9736"
+        prompt: { en: "Who is the doctor?", hi: "डॉक्टर कौन हैं?" }
+        options:
+          - { en: "Arun", hi: "अरुण" }
+          - { en: "Meena", hi: "मीना" }
+          - { en: "Nobody", hi: "कोई नहीं" }
+        answer: 1
+      - id: "ta-9737"
+        prompt: { en: "There is no meeting today.", hi: "आज कोई मीटिंग नहीं है।" }
+        answer: false

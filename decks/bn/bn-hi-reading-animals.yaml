@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-animals"
+name: "पढ़ना: जानवर"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "गाँव के जानवर और चिड़ियाघर का एक बोर्ड, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-village-visit"
+    title: "गाँव के जानवर"
+    theme: "animals"
+    sentences:
+      - text: "গরু, মোষ, ছাগল আর ভেড়া।"
+        reading: "goru, moś, chāgol ār bheṛā."
+        ipa: "ɡoru moʃ tʃʰaɡol ar bʱeɽa"
+      - text: "কুকুর, বিড়াল আর ঘোড়া।"
+        reading: "kukur, biṛāl ār ghoṛā."
+        ipa: "kukur biɽal ar ɡʱoɽa"
+      - text: "পাখি আর ময়ূর খুব সুন্দর।"
+        reading: "pākhi ār moyur khub sundor."
+        ipa: "pakʰi ar mojur kʰub sund̪or"
+      - text: "সাপ? না, সাপ না!"
+        reading: "śāp? nā, śāp nā!"
+        ipa: "ʃap na ʃap na"
+      - text: "প্রজাপতি খুব সুন্দর।"
+        reading: "prôjāpoti khub sundor."
+        ipa: "prɔdʒapot̪i kʰub sund̪or"
+    questions:
+      - id: "bn-5406"
+        prompt: { en: "The child names a dog, a cat and a horse.", hi: "बच्चा कुत्ते, बिल्ली और घोड़े का नाम लेता है।" }
+        answer: true
+      - id: "bn-5407"
+        prompt: { en: "The child says there is a snake.", hi: "बच्चा कहता है कि साँप है।" }
+        answer: false
+      - id: "bn-5408"
+        prompt: { en: "Which animal does the child call beautiful?", hi: "बच्चा किस जानवर को सुंदर कहता है?" }
+        options:
+          - { en: "Peacock", hi: "मोर" }
+          - { en: "Dog", hi: "कुत्ता" }
+        answer: 1
+  - id: "bn-zoo-board"
+    title: "चिड़ियाघर का बोर्ड"
+    theme: "animals"
+    sentences:
+      - text: "সিংহ, বাঘ আর ভালুক।"
+        reading: "siṅho, bāgh ār bhāluk."
+        ipa: "siŋɦo baɡʱ ar bʱaluk"
+      - text: "সাবধান!"
+        reading: "śābdhān!"
+        ipa: "ʃabd̪ʱan"
+      - text: "হাতি খায়, ঘোড়া খায়।"
+        reading: "hāti khāy, ghoṛā khāy."
+        ipa: "ɦat̪i kʰaj ɡʱoɽa kʰaj"
+      - text: "টিয়া আর হাঁস।"
+        reading: "ṭiyā ār hām̐s."
+        ipa: "ʈija ar ɦãs"
+      - text: "ব্যাঙ আর মশা।"
+        reading: "bêṅ ār môśā."
+        ipa: "bæŋ ar mɔʃa"
+    questions:
+      - id: "bn-5409"
+        prompt: { en: "The board warns visitors to be careful.", hi: "बोर्ड आने वालों को सावधान रहने को कहता है।" }
+        answer: true
+      - id: "bn-5410"
+        prompt: { en: "Which two animals does the board name with the lion?", hi: "बोर्ड पर शेर के साथ किन दो जानवरों के नाम हैं?" }
+        options:
+          - { en: "Tiger and bear", hi: "बाघ और भालू" }
+          - { en: "Duck and parrot", hi: "बत्तख और तोता" }
+        answer: 1
+      - id: "bn-5411"
+        prompt: { en: "The board says the elephant eats.", hi: "बोर्ड पर लिखा है कि हाथी खाता है।" }
+        answer: true

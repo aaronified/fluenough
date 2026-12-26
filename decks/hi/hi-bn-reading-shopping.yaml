@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-shopping"
+name: "পড়া: দাম আর দরাদরি"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "বাজার নিয়ে দুটো ছোট অনুচ্ছেদ: একটা স্টলে দরাদরি, আর একটা দোকানের দামের তালিকা। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-bargaining"
+    title: "স্টলে দরাদরি"
+    theme: "shopping"
+    sentences:
+      - text: "यह कितने का है?"
+        reading: "yah kitnē kā hai?"
+        ipa: "jəɦ kɪt̪neː kaː ɦɛː"
+      - text: "पचास का है।"
+        reading: "pacās kā hai."
+        ipa: "pətʃaːs kaː ɦɛː"
+      - text: "थोड़ा कम कीजिए।"
+        reading: "thōṛā kam kījiē."
+        ipa: "t̪ʰoːɽaː kəm kiːdʒɪeː"
+      - text: "ठीक है, चालीस दे दो।"
+        reading: "ṭhīk hai, cālīs dē dō."
+        ipa: "ʈʰiːk ɦɛː tʃaːliːs d̪eː d̪oː"
+    questions:
+      - id: "hi-1424"
+        prompt: { en: "The first price is fifty rupees.", bn: "প্রথমে দাম বলা হয়েছিল পঞ্চাশ টাকা।" }
+        answer: true
+      - id: "hi-1425"
+        prompt: { en: "What is the buyer’s final offer?", bn: "শেষে ক্রেতা কত দাম দিতে চান?" }
+        options:
+          - { en: "Forty rupees", bn: "চল্লিশ টাকা" }
+          - { en: "Fifty rupees", bn: "পঞ্চাশ টাকা" }
+        answer: 1
+      - id: "hi-1426"
+        prompt: { en: "The buyer wants the price to go up.", bn: "ক্রেতা চান দাম বাড়ুক।" }
+        answer: false
+  - id: "hi-price-list"
+    title: "দোকানের দামের তালিকা"
+    theme: "shopping"
+    sentences:
+      - text: "चावल: चालीस रुपया।"
+        reading: "cāval: cālīs rupyā."
+        ipa: "tʃaːʋəl tʃaːliːs rʊpjaː"
+      - text: "दूध: पचास रुपया।"
+        reading: "dūdh: pacās rupyā."
+        ipa: "d̪uːd̪ʱ pətʃaːs rʊpjaː"
+      - text: "आज सब सामान पर बीस छूट है।"
+        reading: "āj sab sāmān par bīs chūṭ hai."
+        ipa: "aːdʒ səb saːmaːn pər biːs tʃʰuːʈ ɦɛː"
+      - text: "पुराना नोट नहीं चलता।"
+        reading: "purānā nōṭ nahīm̐ caltā."
+        ipa: "pʊraːnaː noːʈ nəɦĩː tʃəlt̪aː"
+    questions:
+      - id: "hi-1427"
+        prompt: { en: "Rice costs forty rupees.", bn: "চালের দাম চল্লিশ টাকা।" }
+        answer: true
+      - id: "hi-1428"
+        prompt: { en: "What is the discount?", bn: "ছাড় কত?" }
+        options:
+          - { en: "Ten per cent", bn: "দশ শতাংশ" }
+          - { en: "Twenty per cent", bn: "বিশ শতাংশ" }
+        answer: 2
+      - id: "hi-1429"
+        prompt: { en: "Old notes are accepted.", bn: "পুরনো নোট নেওয়া হয়।" }
+        answer: false

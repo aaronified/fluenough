@@ -1,0 +1,25 @@
+"schema": 1
+"id": "arc-en-grammar-nominal-sentences"
+"kind": "layer"
+"core": "arc-grammar-nominal-sentences"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Sentences without \"is\""
+"description": "A sentence such as \"the king is good\" needs no verb; the adjective takes its plain form. Not yet checked by an Aramaicist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "Sentences without \"is\""
+  "slot_name": "use"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "attributive": "the adjective with the noun (the good ...)"
+    "predicative": "the adjective as the predicate (... is good)"
+  "entries":
+    "good-king": "attributive: the good king; predicative: the king is good"
+  "notes": "Wikipedia: an attributive adjective takes the noun's state, so מלכא טבא (malkâ ṭāḇâ) is the good king; a predicative adjective is in the absolute state, so מלכא טב (malkâ ṭāḇ) is the king is good. A word for \"is\" may or may not be written. The phrasebook's שלם אנא (šəlam ʾanā) and מה שמך (mā šəmāk) are sentences of this kind."

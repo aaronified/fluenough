@@ -1,0 +1,48 @@
+schema: 1
+id: "ta-hi-reading-more-verbs"
+name: "पढ़ना: घर के नियम"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "घर के नियमों की एक छोटी सूची, सीधे आदेश के रूप में लिखी, जो दोस्त या बच्चे से बात में इस्तेमाल होता है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-house-rules"
+    title: "घर के नियम"
+    sentences:
+      - text: "வீட்டில் தமிழ் பேசு."
+        reading: "vīṭṭil tamiḻ pēcu."
+        ipa: "ʋiːʈʈil t̪amiɻ peːsu"
+      - text: "உள்ளே உட்கார்."
+        reading: "uḷḷē uṭkār."
+        ipa: "uɭɭeː uʈkaːɾ"
+      - text: "வெளியே விளையாடு."
+        reading: "veḷiyē viḷaiyāṭu."
+        ipa: "ʋeɭijeː ʋiɭaijaːʈu"
+      - text: "இங்கே நில்."
+        reading: "iṅkē nil."
+        ipa: "iŋkeː nil"
+    questions:
+      - id: "ta-9732"
+        prompt: { en: "Where should you sit?", hi: "आपको कहाँ बैठना है?" }
+        options:
+          - { en: "Inside", hi: "अंदर" }
+          - { en: "Outside", hi: "बाहर" }
+          - { en: "At the front", hi: "आगे की तरफ़" }
+        answer: 1
+      - id: "ta-9733"
+        prompt: { en: "Which language is to be spoken at home?", hi: "घर पर कौन-सी भाषा बोलनी है?" }
+        options:
+          - { en: "Hindi", hi: "हिंदी" }
+          - { en: "English", hi: "अंग्रेज़ी" }
+          - { en: "Tamil", hi: "तमिल" }
+        answer: 3
+      - id: "ta-9734"
+        prompt: { en: "Where should you play?", hi: "आपको कहाँ खेलना है?" }
+        options:
+          - { en: "Inside", hi: "अंदर" }
+          - { en: "Outside", hi: "बाहर" }
+          - { en: "Behind the house", hi: "घर के पीछे" }
+        answer: 2

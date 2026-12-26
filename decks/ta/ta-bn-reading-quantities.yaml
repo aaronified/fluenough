@@ -1,0 +1,41 @@
+schema: 1
+id: "ta-bn-reading-quantities"
+name: "পড়া: কেনাকাটার পরিমাণ"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "কোন জিনিস কতটা লাগবে তা নিয়ে ছোট একটা নোট, অনেক, অল্প আর যথেষ্ট বোঝানোর শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-shopping-amounts"
+    title: "কেনাকাটার পরিমাণ"
+    sentences:
+      - text: "தண்ணீர் நிறைய வேண்டும்."
+        reading: "taṇṇīr niṟaiya vēṇṭum."
+        ipa: "t̪aɳɳiːɾ niraija ʋeːɳʈum"
+      - text: "தேநீர் கொஞ்சம் வேண்டும்."
+        reading: "tēnīr koñcam vēṇṭum."
+        ipa: "t̪eːniːɾ koɲtʃam ʋeːɳʈum"
+      - text: "இது எல்லாம் போதும்."
+        reading: "itu ellām pōtum."
+        ipa: "it̪u ellaːm poːt̪um"
+    questions:
+      - id: "ta-9721"
+        prompt: { en: "Which does the note ask for more of?", bn: "নোটে কোনটা বেশি চাওয়া হয়েছে?" }
+        options:
+          - { en: "Water", bn: "জল" }
+          - { en: "Tea", bn: "চা" }
+          - { en: "Both the same", bn: "দুটোই সমান" }
+        answer: 1
+      - id: "ta-9722"
+        prompt: { en: "How much tea is wanted?", bn: "কতটা চা চাই?" }
+        options:
+          - { en: "A lot", bn: "অনেকটা" }
+          - { en: "A little", bn: "অল্প" }
+          - { en: "Half", bn: "অর্ধেক" }
+        answer: 2
+      - id: "ta-9776"
+        prompt: { en: "The note says all of this is enough.", bn: "নোটে বলা হয়েছে, এই সবটুকু যথেষ্ট।" }
+        answer: true
