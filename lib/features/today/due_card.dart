@@ -59,7 +59,7 @@ class DueCard extends StatelessWidget {
         explicitChildNodes: true,
         label: l10n.todayDueSection,
         child: HeaderCard(
-          badge: const CardBadge(icon: Icons.touch_app),
+          badge: const CardBadge(icon: Icons.touch_app_outlined),
           // A screen reader reads the info dot before the sentence, as it did
           // when the dot was drawn before it.
           title: Semantics(
