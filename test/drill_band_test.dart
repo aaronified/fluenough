@@ -120,7 +120,8 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(tester.getRect(find.byType(DrillBand)).height, lessThan(tall));
-    expect(_onBand(find.text(l10n.skillProduction)), findsOneWidget);
+    // One line of text, the skill and then the deck.
+    expect(_onBand(find.textContaining(l10n.skillProduction)), findsOneWidget);
     expect(_onBand(find.textContaining(deck)), findsOneWidget);
     // The words typed are still there.
     expect(
@@ -176,6 +177,29 @@ void main() {
     expect(_chevron(tester, l10n.drillNextCard), next);
     await gesture.cancel();
     await tester.pumpAndSettle();
+  });
+
+  testWidgets('a lone next chevron has its own node for a screen reader', (
+    tester,
+  ) async {
+    usePhone(tester);
+    final handle = tester.ensureSemantics();
+    await pumpScreen(
+      tester,
+      DrillFrame(
+        skill: Skill.recognition,
+        deckName: 'Home',
+        position: 1,
+        total: 3,
+        going: DrillGoing(onNext: () {}, pinned: true),
+        card: const <Widget>[Text('la casa')],
+        feedback: _banner,
+      ),
+    );
+    final l10n = l10nOf(tester);
+    final node = tester.getSemantics(find.byTooltip(l10n.drillNextCard));
+    expect(node.rect.width, 48);
+    handle.dispose();
   });
 
   testWidgets('with buttons and no banner the chevrons match the buttons', (

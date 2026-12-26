@@ -387,7 +387,10 @@ class TeachFoot extends StatelessWidget {
         Stack(
           fit: StackFit.passthrough,
           children: <Widget>[
-            Padding(padding: sides, child: TeachSlide(child: child)),
+            Padding(
+              padding: sides,
+              child: TeachSlide(child: child),
+            ),
             if (scope != null && scope.beside && scope.back)
               PositionedDirectional(
                 start: 0,
@@ -418,7 +421,10 @@ class TeachFoot extends StatelessWidget {
         ),
         if (below case final under?) ...<Widget>[
           const SizedBox(height: 10),
-          Padding(padding: sides, child: TeachSlide(child: under)),
+          Padding(
+            padding: sides,
+            child: TeachSlide(child: under),
+          ),
         ],
       ],
     );
@@ -476,29 +482,34 @@ class _ChevronTab extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     const radius = Radius.circular(AppRadii.card);
-    return AnimatedOpacity(
-      opacity: shown ? 0.92 : 0,
-      duration: const Duration(milliseconds: 150),
-      // Hidden is for the eye: a screen reader still has the chevron.
-      alwaysIncludeSemantics: true,
-      child: Material(
-        color: scheme.secondaryContainer,
-        shape: RoundedRectangleBorder(
-          borderRadius: next
-              ? const BorderRadiusDirectional.horizontal(start: radius)
-              : const BorderRadiusDirectional.horizontal(end: radius),
-        ),
-        clipBehavior: Clip.antiAlias,
-        child: Tooltip(
-          message: label,
-          child: InkWell(
-            onTap: onTap,
-            child: SizedBox(
-              width: 48,
-              height: 48,
-              child: Icon(
-                next ? Icons.chevron_right : Icons.chevron_left,
-                color: scheme.onSecondaryContainer,
+    // A node of its own: a lone chevron's tap would else merge into the
+    // swipe's node, the size of the whole card.
+    return Semantics(
+      container: true,
+      child: AnimatedOpacity(
+        opacity: shown ? 0.92 : 0,
+        duration: const Duration(milliseconds: 150),
+        // Hidden is for the eye: a screen reader still has the chevron.
+        alwaysIncludeSemantics: true,
+        child: Material(
+          color: scheme.secondaryContainer,
+          shape: RoundedRectangleBorder(
+            borderRadius: next
+                ? const BorderRadiusDirectional.horizontal(start: radius)
+                : const BorderRadiusDirectional.horizontal(end: radius),
+          ),
+          clipBehavior: Clip.antiAlias,
+          child: Tooltip(
+            message: label,
+            child: InkWell(
+              onTap: onTap,
+              child: SizedBox(
+                width: 48,
+                height: 48,
+                child: Icon(
+                  next ? Icons.chevron_right : Icons.chevron_left,
+                  color: scheme.onSecondaryContainer,
+                ),
               ),
             ),
           ),

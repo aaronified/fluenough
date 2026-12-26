@@ -48,7 +48,7 @@ Colours are `ColorScheme` roles, corners `AppRadii`, text `TextTheme` styles.
 | Sheet | `surface`; pure black: `surfaceContainerLow` | top corners `sheet` (32) | |
 | Drill card | as Card | as Card; under the band, padding 20 sides and top, 24 bottom; 16 all round at large text (over 1.25x); 16 sides, 10 top, 12 bottom with the keyboard open | |
 | Drill band | as Header band; badge in the skill's mode colour, 48, `field` | min height 64; padding 14 sides, 12 top and bottom; gap 12 | the skill, "New word" or "Rule" `titleMedium`, the deck `bodySmall`, 2 apart |
-| Slim drill band | as Drill band; badge 28, `control`, icon 18 | min height 40; padding 14 sides, 6 top and bottom; gap 8. With the keyboard open, and on a card with answers to choose from under it at large text | title `titleSmall`, then "· deck" in `bodySmall` on the same line where it fits |
+| Slim drill band | as Drill band; badge 28, `control`, icon 18 | min height 40; padding 14 sides, 6 top and bottom; gap 8. With the keyboard open, and on a card with answers to choose from under it at large text | title `titleSmall`, then "· deck" in `bodySmall` on the same line, which breaks between words where it does not fit |
 | Due card tile | `surface`, no outline | `field`; min height 60; padding 10 sides, 8 top and bottom; 8 apart; dimmed to 55% with nothing due | as today |
 | Pinned chevron | `secondaryContainer` | 48 wide, 8 from the banner; its top, bottom and height the answer banner's (the buttons' where there is no banner); `card` corners on the inner side | |
 | Chips, filled and tonal buttons, dialogs, snackbars | as today | | |

@@ -681,18 +681,12 @@ class DrillBand extends StatelessWidget {
     // The deck's name is the title on a card of no skill.
     final title = label ?? name ?? deckName;
     final under = label == null && name == null ? '' : deckName;
-    final titleStyle = slim
-        ? theme.textTheme.titleSmall!
-        : theme.textTheme.titleMedium!;
-    final heading = WholeWords(
-      child: Text(
-        title,
-        semanticsLabel: label != null && name != null
-            ? l10n.shellPillLabel(label, name)
-            : null,
-        style: titleStyle.copyWith(color: ink),
-      ),
-    );
+    final titleStyle =
+        (slim ? theme.textTheme.titleSmall! : theme.textTheme.titleMedium!)
+            .copyWith(color: ink);
+    final heard = label != null && name != null
+        ? l10n.shellPillLabel(label, name)
+        : null;
     final small = theme.textTheme.bodySmall!.copyWith(color: ink);
     final size = slim ? slimBadge : CardBadge.size;
     return ColoredBox(
@@ -727,26 +721,39 @@ class DrillBand extends StatelessWidget {
               ],
               Expanded(
                 child: slim
-                    // The deck follows on the same line where it fits.
-                    ? Wrap(
-                        crossAxisAlignment: WrapCrossAlignment.end,
-                        children: <Widget>[
-                          heading,
-                          if (under.isNotEmpty)
-                            WholeWords(
-                              child: Text(
-                                l10n.pathMetaJoin('', under),
-                                semanticsLabel: under,
-                                style: small,
+                    // The deck follows on the same line, which breaks
+                    // between words where there is not the room.
+                    ? WholeWords(
+                        child: Text.rich(
+                          TextSpan(
+                            children: <InlineSpan>[
+                              TextSpan(
+                                text: title,
+                                semanticsLabel: heard,
+                                style: titleStyle,
                               ),
-                            ),
-                        ],
+                              if (under.isNotEmpty)
+                                TextSpan(
+                                  text: l10n.pathMetaJoin('', under),
+                                  // Heard as on the tall band, with no "·".
+                                  semanticsLabel: '\n$under',
+                                  style: small,
+                                ),
+                            ],
+                          ),
+                        ),
                       )
                     : Column(
                         mainAxisSize: MainAxisSize.min,
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: <Widget>[
-                          heading,
+                          WholeWords(
+                            child: Text(
+                              title,
+                              semanticsLabel: heard,
+                              style: titleStyle,
+                            ),
+                          ),
                           if (under.isNotEmpty) ...<Widget>[
                             const SizedBox(height: 2),
                             WholeWords(child: Text(under, style: small)),
