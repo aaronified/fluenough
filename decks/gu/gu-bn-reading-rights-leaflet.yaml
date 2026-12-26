@@ -1,0 +1,41 @@
+schema: 1
+id: "gu-bn-reading-rights-leaflet"
+name: "পড়া: ভাড়াটের অধিকারের লিফলেট"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "ভাড়াটের অধিকার নিয়ে একটা লিফলেট, এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-rights-leaflet"
+    title: "ভাড়াটের অধিকারের লিফলেট"
+    theme: "law"
+    sentences:
+      - text: "ભાડૂઆતને પોતાનો હક છે."
+        reading: "bhāḍuātne potāno hak che."
+        ipa: "bʱaɖuat̪ne pot̪ano ɦək tʃʰe"
+      - text: "માલિક કારણ વગર ભાડું વધારી શકે નહીં."
+        reading: "mālik kāraṇ vagar bhāḍum̐ vadhāri śake nahim̐."
+        ipa: "malik karəɳ ʋəɡər bʱaɖũ ʋəd̪ʱari ʃəke nəɦĩ"
+      - text: "ઘરમાં ચોરી થાય તો પોલીસને ફરિયાદ કરો."
+        reading: "gharmām̐ cori thāy to polisne phariyād karo."
+        ipa: "ɡʱərmã tʃori t̪ʰaj t̪o polisne pʰərijad̪ kəro"
+      - text: "કોઈ પણ ફરિયાદ લેખિતમાં કરો."
+        reading: "koi paṇ phariyād lekhitmām̐ karo."
+        ipa: "koi pəɳ pʰərijad̪ lekʰit̪mã kəro"
+    questions:
+      - id: "gu-4713"
+        prompt: { en: "Can the owner raise the rent without a reason?", bn: "বাড়িওয়ালা কি কারণ ছাড়া ভাড়া বাড়াতে পারেন?" }
+        answer: false
+      - id: "gu-4714"
+        prompt: { en: "What should the tenant do after a theft in the house?", bn: "বাড়িতে চুরি হলে ভাড়াটের কী করা উচিত?" }
+        options:
+          - { en: "Pay the fine", bn: "জরিমানা দেওয়া উচিত" }
+          - { en: "Complain to the police", bn: "পুলিশের কাছে অভিযোগ করা উচিত" }
+          - { en: "Leave the house", bn: "বাড়ি ছেড়ে দেওয়া উচিত" }
+        answer: 2
+      - id: "gu-4715"
+        prompt: { en: "Complaints should be made in writing.", bn: "অভিযোগ লিখিতভাবে করা উচিত।" }
+        answer: true

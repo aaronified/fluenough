@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-rental-terms"
+name: "পড়া: বাড়ি ভাড়ার শর্ত"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "বাড়ি ভাড়ার শর্ত, এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-rental-terms"
+    title: "বাড়ি ভাড়ার শর্ত"
+    theme: "housing"
+    sentences:
+      - text: "ભાડું દર મહિનાના પહેલા દિવસે આપવું."
+        reading: "bhāḍum̐ dar mahinānā pahelā divse āpvum̐."
+        ipa: "bʱaɖũ d̪ər məɦinana pəɦela d̪iʋse apʋũ"
+      - text: "ત્રણ મહિનાનું ભાડું આગળથી આપવું પડશે."
+        reading: "traṇ mahinānum̐ bhāḍum̐ āgḷthi āpvum̐ paḍśe."
+        ipa: "t̪rəɳ məɦinanũ bʱaɖũ aɡɭt̪ʰi apʋũ pəɖʃe"
+      - text: "ઘરમાં ધૂમ્રપાન કરવાની મનાઈ છે."
+        reading: "gharmām̐ dhumrapān karvāni manāi che."
+        ipa: "ɡʱərmã d̪ʱumrəpan kərʋani mənai tʃʰe"
+      - text: "મરામત માલિક કરાવશે."
+        reading: "marāmat mālik karāvśe."
+        ipa: "məramət̪ malik kəraʋʃe"
+    questions:
+      - id: "gu-4683"
+        prompt: { en: "What must the tenant pay first?", bn: "ভাড়াটেকে আগে কী দিতে হবে?" }
+        options:
+          - { en: "Three months' rent in advance", bn: "তিন মাসের ভাড়া, আগাম" }
+          - { en: "The electricity bill", bn: "বিদ্যুতের বিল" }
+          - { en: "Nothing", bn: "কিছুই না" }
+        answer: 1
+      - id: "gu-4684"
+        prompt: { en: "Smoking is allowed inside the house.", bn: "বাড়ির ভেতরে ধূমপান করা যায়।" }
+        answer: false
+      - id: "gu-4685"
+        prompt: { en: "Who arranges the repairs?", bn: "মেরামত কে করান?" }
+        options:
+          - { en: "The tenant", bn: "ভাড়াটে" }
+          - { en: "The owner", bn: "বাড়িওয়ালা" }
+          - { en: "The neighbours", bn: "প্রতিবেশীরা" }
+        answer: 2

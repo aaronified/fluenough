@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-thank-you-note"
+name: "पढ़ना: धन्यवाद की चिट्ठी"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "धन्यवाद की एक छोटी चिट्ठी, इस डेक के लिए लिखी गई और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-thank-you-note"
+    title: "धन्यवाद की चिट्ठी"
+    theme: "relationships"
+    sentences:
+      - text: "પ્રિય પાડોશી,"
+        reading: "priy pāḍośi,"
+        ipa: "prij paɖoʃi"
+      - text: "તમારી મદદ માટે આભાર."
+        reading: "tamāri madad māṭe ābhār."
+        ipa: "t̪əmari məd̪əd̪ maʈe abʱar"
+      - text: "તમે અમને ખૂબ મદદ કરી."
+        reading: "tame amne khub madad kari."
+        ipa: "t̪əme əmne kʰub məd̪əd̪ kəri"
+      - text: "આવતા રવિવારે અમારા ઘરે આવજો."
+        reading: "āvtā ravivāre amārā ghare āvjo."
+        ipa: "aʋt̪a rəʋiʋare əmara ɡʱəre aʋdʒo"
+    questions:
+      - id: "gu-4651"
+        prompt: { en: "What is the note for?", hi: "चिट्ठी किस बात के लिए है?" }
+        options:
+          - { en: "A gift for a baby", hi: "बच्चे के तोहफ़े के लिए" }
+          - { en: "Help from the neighbour", hi: "पड़ोसी की मदद के लिए" }
+          - { en: "A wedding invitation", hi: "शादी के न्योते के लिए" }
+        answer: 2
+      - id: "gu-4652"
+        prompt: { en: "The writer asks the neighbour to visit next Sunday.", hi: "चिट्ठी में पड़ोसी को अगले रविवार आने के लिए कहा गया है।" }
+        answer: true
+      - id: "gu-4653"
+        prompt: { en: "What does the writer invite the neighbour to?", hi: "चिट्ठी में पड़ोसी को कहाँ बुलाया गया है?" }
+        options:
+          - { en: "Visiting their home", hi: "अपने घर" }
+          - { en: "A wedding", hi: "शादी में" }
+          - { en: "A film", hi: "फ़िल्म देखने" }
+        answer: 1

@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-app-instructions"
+name: "পড়া: ফোনের অ্যাপের নির্দেশ"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "ফোনের অ্যাপের ভেতরের নির্দেশ: অ্যাপ খুলুন, সেটিংসে আপডেট খুঁজুন, ফোন আবার চালু করুন আর সমস্যা থাকলে সাহায্য নিন। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-app-instructions"
+    title: "পড়া: ফোনের অ্যাপের নির্দেশ"
+    theme: "technology"
+    sentences:
+      - text: "એપ ખોલો અને પાસવર્ડ લખો."
+        reading: "ep kholo ane pāsvarḍ lakho."
+        ipa: "ep kʰolo əne pasʋərɖ ləkʰo"
+      - text: "સેટિંગ્સમાં જાઓ અને અપડેટ શોધો."
+        reading: "seṭiṅgsmām̐ jāo ane apḍeṭ śodho."
+        ipa: "seʈiŋɡsmã dʒao əne əpɖeʈ ʃod̪ʱo"
+      - text: "અપડેટ થયું, હવે ફોન ફરીથી ચાલુ કરો."
+        reading: "apḍeṭ thayum, have fon pharithi cālu karo."
+        ipa: "əpɖeʈ t̪ʰəjum ɦəʋe fon pʰərit̪ʰi tʃalu kəro"
+      - text: "જો સમસ્યા રહે, તો મદદ લો."
+        reading: "jo samasyā rahe, to madad lo."
+        ipa: "dʒo səməsja rəɦe t̪o məd̪əd̪ lo"
+    questions:
+      - id: "gu-3929"
+        prompt: { en: "What should you do after the update?", bn: "আপডেটের পরে কী করতে হবে?" }
+        options:
+          - { en: "Restart the phone", bn: "ফোন আবার চালু করতে হবে" }
+          - { en: "Delete the app", bn: "অ্যাপ মুছে ফেলতে হবে" }
+          - { en: "Sell the phone", bn: "ফোন বিক্রি করতে হবে" }
+        answer: 1
+      - id: "gu-3930"
+        prompt: { en: "You find the update in the settings.", bn: "আপডেট সেটিংসে পাওয়া যায়।" }
+        answer: true
+      - id: "gu-3931"
+        prompt: { en: "What should you do if the problem stays?", bn: "সমস্যা থেকে গেলে কী করতে হবে?" }
+        options:
+          - { en: "Ask for help", bn: "সাহায্য নিতে হবে" }
+          - { en: "Stop the phone", bn: "ফোন বন্ধ করতে হবে" }
+          - { en: "Forget the password", bn: "পাসওয়ার্ড ভুলে যেতে হবে" }
+        answer: 1

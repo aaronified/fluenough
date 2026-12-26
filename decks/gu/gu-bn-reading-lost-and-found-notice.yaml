@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-lost-and-found-notice"
+name: "হারানো-প্রাপ্তির নোটিস: একটা ব্যাগ"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "হারানো-প্রাপ্তির একটা নোটিস, বাসে ফেলে যাওয়া একটা ব্যাগের বর্ণনা দিয়ে। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-lost-and-found-notice"
+    title: "হারানো-প্রাপ্তির নোটিস: একটা ব্যাগ"
+    theme: "appearance"
+    sentences:
+      - text: "કાળી બૅગ મળી છે."
+        reading: "kāḷi bêg maḷi che."
+        ipa: "kaɭi bɛɡ məɭi tʃʰe"
+      - text: "બૅગ નાની અને જૂની છે."
+        reading: "bêg nāni ane juni che."
+        ipa: "bɛɡ nani əne dʒuni tʃʰe"
+      - text: "અંદર લાલ પુસ્તક છે."
+        reading: "andar lāl pustak che."
+        ipa: "ənd̪ər lal pust̪ək tʃʰe"
+      - text: "માલિક ઓફિસમાં આવે."
+        reading: "mālik ophismām̐ āve."
+        ipa: "malik opʰismã aʋe"
+    questions:
+      - id: "gu-3020"
+        prompt: { en: "What colour is the bag?", bn: "ব্যাগটা কী রঙের?" }
+        answer: 2
+        options:
+          - { en: "Red", bn: "লাল" }
+          - { en: "Black", bn: "কালো" }
+          - { en: "Green", bn: "সবুজ" }
+      - id: "gu-3021"
+        prompt: { en: "The bag is big and new.", bn: "ব্যাগটা বড় আর নতুন।" }
+        answer: false
+      - id: "gu-3022"
+        prompt: { en: "Where should the owner go?", bn: "ব্যাগের মালিককে কোথায় যেতে হবে?" }
+        answer: 1
+        options:
+          - { en: "The office", bn: "অফিসে" }
+          - { en: "The station", bn: "স্টেশনে" }
+          - { en: "The school", bn: "স্কুলে" }

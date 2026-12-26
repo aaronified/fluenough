@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-bill-and-receipt"
+name: "পড়া: বিল আর রসিদ"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "ছোট একটা বিল আর সেটা মেটানোর কথা। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-bill-and-receipt"
+    title: "পড়া: বিল আর রসিদ"
+    theme: "money"
+    sentences:
+      - text: "બિલમાં કુલ રકમ સો રૂપિયા છે."
+        reading: "bilmām̐ kul rakam so rupiyā che."
+        ipa: "bilmã kul rəkəm so rupija tʃʰe"
+      - text: "રોકડ આપો અથવા કાર્ડથી ચૂકવો."
+        reading: "rokaḍ āpo athvā kārḍathi cukvo."
+        ipa: "rokəɖ apo ət̪ʰʋa karɖət̪ʰi tʃukʋo"
+      - text: "રસીદ લેવાનું ભૂલશો નહીં."
+        reading: "rasid levānum̐ bhulśo nahim̐."
+        ipa: "rəsid̪ leʋanũ bʱulʃo nəɦĩ"
+      - text: "બાકી રકમ આવતા મહિને ચૂકવવાની છે."
+        reading: "bāki rakam āvtā mahine cukvvāni che."
+        ipa: "baki rəkəm aʋt̪a məɦine tʃukʋʋani tʃʰe"
+    questions:
+      - id: "gu-5087"
+        prompt: { en: "What is the total on the bill?", bn: "বিলে মোট কত টাকা?" }
+        options:
+          - { en: "Fifty rupees", bn: "পঞ্চাশ টাকা" }
+          - { en: "One hundred rupees", bn: "একশো টাকা" }
+          - { en: "Two hundred rupees", bn: "দুশো টাকা" }
+        answer: 2
+      - id: "gu-5088"
+        prompt: { en: "You can pay with cash or by card.", bn: "নগদে বা কার্ডে টাকা দেওয়া যায়।" }
+        answer: true
+      - id: "gu-5089"
+        prompt: { en: "What should you not forget?", bn: "কী নিতে ভুললে চলবে না?" }
+        options:
+          - { en: "The receipt", bn: "রসিদ" }
+          - { en: "The pen", bn: "কলম" }
+          - { en: "The key", bn: "চাবি" }
+        answer: 1

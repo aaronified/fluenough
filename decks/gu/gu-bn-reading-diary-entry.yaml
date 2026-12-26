@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-diary-entry"
+name: "ডায়েরির ছোট একটা পাতা"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "ডায়েরির ছোট একটা পাতা: লেখক সারা দিনে কী কী করেছেন। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-diary-entry"
+    title: "ডায়েরির ছোট একটা পাতা"
+    theme: "verbs-3"
+    sentences:
+      - text: "આજે સવારે વહેલો ઊઠ્યો."
+        reading: "āje savāre vahelo uṭhyo."
+        ipa: "adʒe səʋare ʋəɦelo uʈʰjo"
+      - text: "મેં નાસ્તો બનાવ્યો અને વાંચ્યું."
+        reading: "mem̐ nāsto banāvyo ane vāñcyum̐."
+        ipa: "mẽ nast̪o bənaʋjo əne ʋaɲtʃjũ"
+      - text: "બપોરે મિત્ર સાથે રમ્યો."
+        reading: "bapore mitr sāthe ramyo."
+        ipa: "bəpore mit̪r sat̪ʰe rəmjo"
+      - text: "રાત્રે વહેલો સૂઈ ગયો."
+        reading: "rātre vahelo sui gayo."
+        ipa: "rat̪re ʋəɦelo sui ɡəjo"
+    questions:
+      - id: "gu-3100"
+        prompt: { en: "What did the writer do in the morning?", bn: "লেখক সকালে কী করেছেন?" }
+        answer: 1
+        options:
+          - { en: "Got up early", bn: "তাড়াতাড়ি উঠেছেন" }
+          - { en: "Went to sleep", bn: "ঘুমোতে গেছেন" }
+          - { en: "Went to school", bn: "স্কুলে গেছেন" }
+      - id: "gu-3101"
+        prompt: { en: "The writer played with a friend in the afternoon.", bn: "লেখক দুপুরে এক বন্ধুর সঙ্গে খেলেছেন।" }
+        answer: true
+      - id: "gu-3102"
+        prompt: { en: "When did the writer go to sleep?", bn: "লেখক কখন ঘুমোতে গেছেন?" }
+        answer: 2
+        options:
+          - { en: "In the morning", bn: "সকালে" }
+          - { en: "At night", bn: "রাতে" }
+          - { en: "At noon", bn: "দুপুরে" }

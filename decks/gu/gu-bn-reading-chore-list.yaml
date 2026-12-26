@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-chore-list"
+name: "দেওয়ালে সপ্তাহের কাজের তালিকা"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "বাড়ির দেওয়ালে লাগানো ছোট একটা কাজের তালিকা: কোন দিন কে কী করবে। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-chore-list"
+    title: "দেওয়ালে সপ্তাহের কাজের তালিকা"
+    theme: "chores"
+    sentences:
+      - text: "સોમવારે કચરો બહાર કાઢો."
+        reading: "somvāre kacro bahār kāḍho."
+        ipa: "somʋare kətʃro bəɦar kaɖʱo"
+      - text: "મંગળવારે વાસણ ધોવો."
+        reading: "maṅgaḷvāre vāsaṇ dhovo."
+        ipa: "məŋɡəɭʋare ʋasəɳ d̪ʱoʋo"
+      - text: "બુધવારે રસોડું સાફ કરો."
+        reading: "budhvāre rasoḍum̐ sāph karo."
+        ipa: "bud̪ʱʋare rəsoɖũ sapʰ kəro"
+      - text: "ગુરુવારે કપડાં સૂકવો."
+        reading: "guruvāre kapḍām̐ sukvo."
+        ipa: "ɡuruʋare kəpɖã sukʋo"
+    questions:
+      - id: "gu-2950"
+        prompt: { en: "What is taken out on Monday?", bn: "সোমবার কী বাইরে বের করতে হবে?" }
+        answer: 1
+        options:
+          - { en: "The rubbish", bn: "ময়লা" }
+          - { en: "The dishes", bn: "বাসন" }
+          - { en: "The clothes", bn: "জামাকাপড়" }
+      - id: "gu-2951"
+        prompt: { en: "The dishes are washed on Tuesday.", bn: "মঙ্গলবার বাসন মাজা হয়।" }
+        answer: true
+      - id: "gu-2952"
+        prompt: { en: "What is done on Wednesday?", bn: "বুধবার কী করা হয়?" }
+        answer: 1
+        options:
+          - { en: "The kitchen is cleaned", bn: "রান্নাঘর পরিষ্কার করা হয়" }
+          - { en: "The clothes are dried", bn: "জামাকাপড় শুকোনো হয়" }
+          - { en: "The rubbish is emptied", bn: "ময়লা ফেলা হয়" }

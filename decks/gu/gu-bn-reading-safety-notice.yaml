@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-safety-notice"
+name: "পড়া: বাড়িতে নিরাপত্তার নোটিস"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "নিরাপত্তার একটা নোটিস, এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-safety-notice"
+    title: "বাড়িতে নিরাপত্তার নোটিস"
+    theme: "emergencies"
+    sentences:
+      - text: "આ ઘરમાં આગ લાગે તો લિફ્ટ ન વાપરો."
+        reading: "ā gharmām̐ āg lāge to liphṭ na vāpro."
+        ipa: "a ɡʱərmã aɡ laɡe t̪o lipʰʈ nə ʋapro"
+      - text: "બહાર જવા માટે સીડી વાપરો."
+        reading: "bahār javā māṭe siḍi vāpro."
+        ipa: "bəɦar dʒəʋa maʈe siɖi ʋapro"
+      - text: "મદદ માટે ડૉક્ટર કે પોલીસને બોલાવો."
+        reading: "madad māṭe ḍôkṭar ke polisne bolāvo."
+        ipa: "məd̪əd̪ maʈe ɖɔkʈər ke polisne bolaʋo"
+      - text: "બચાવ ટીમ આવે ત્યાં સુધી શાંત રહો."
+        reading: "bacāv ṭim āve tyām̐ sudhi śānt raho."
+        ipa: "bətʃaʋ ʈim aʋe t̪jã sud̪ʱi ʃant̪ rəɦo"
+    questions:
+      - id: "gu-4698"
+        prompt: { en: "What should you not use if there is a fire?", bn: "আগুন লাগলে কী ব্যবহার করা চলবে না?" }
+        options:
+          - { en: "The stairs", bn: "সিঁড়ি" }
+          - { en: "The lift", bn: "লিফট" }
+          - { en: "The window", bn: "জানলা" }
+        answer: 2
+      - id: "gu-4699"
+        prompt: { en: "You should call a doctor or the police for help.", bn: "সাহায্যের জন্য ডাক্তার বা পুলিশকে ডাকতে হবে।" }
+        answer: true
+      - id: "gu-4700"
+        prompt: { en: "What should you do until the rescue team comes?", bn: "উদ্ধারকারী দল না আসা পর্যন্ত কী করতে হবে?" }
+        options:
+          - { en: "Run outside", bn: "দৌড়ে বাইরে যেতে হবে" }
+          - { en: "Stay calm", bn: "শান্ত থাকতে হবে" }
+          - { en: "Use the lift", bn: "লিফটে উঠতে হবে" }
+        answer: 2

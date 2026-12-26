@@ -1,0 +1,48 @@
+schema: 1
+id: "gu-bn-reading-newspaper-feature"
+name: "পড়া: খবরের কাগজের ফিচার আর ছোট সাক্ষাৎকার"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "খবরের কাগজের একটা ফিচার: শহরের এক বাগানে নতুন মেলা শুরু হয়, আর তার আয়োজক বলেন এর পরে কী হবে। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-newspaper-feature"
+    title: "পড়া: খবরের কাগজের ফিচার আর ছোট সাক্ষাৎকার"
+    theme: "verbs-5"
+    sentences:
+      - text: "ગયા રવિવારે શહેરના બગીચામાં એક નવો મેળો શરૂ થયો."
+        reading: "gayā ravivāre śahernā bagicāmām̐ ek navo meḷo śaru thayo."
+        ipa: "ɡəja rəʋiʋare ʃəɦerna bəɡitʃamã ek nəʋo meɭo ʃəru t̪ʰəjo"
+      - text: "સવારે દસ વાગ્યે લોકો ભેગા થયા, અને પછી મેળો ખૂલ્યો."
+        reading: "savāre das vāgye loko bhegā thayā, ane pachi meḷo khulyo."
+        ipa: "səʋare d̪əs ʋaɡje loko bʱeɡa t̪ʰəja əne pətʃʰi meɭo kʰuljo"
+      - text: "મેળાના આયોજક, શ્રીમતી શાહે, અમારી સાથે વાત કરી."
+        reading: "meḷānā āyojak, śrimti śāhe, amāri sāthe vāt kari."
+        ipa: "meɭana ajodʒək ʃrimt̪i ʃaɦe əmari sat̪ʰe ʋat̪ kəri"
+      - text: "તેમણે કહ્યું કે તૈયારી ઘણી સરળ નહોતી."
+        reading: "temṇe kahyum̐ ke taiyāri ghaṇi saraḷ nahoti."
+        ipa: "t̪emɳe kəɦjũ ke t̪əijari ɡʱəɳi sərəɭ nəɦot̪i"
+      - text: "છેલ્લે, તેમણે કહ્યું કે આવતા વર્ષે મેળો ફરી શરૂ થશે."
+        reading: "chelle, temṇe kahyum̐ ke āvtā varśe meḷo phari śaru thaśe."
+        ipa: "tʃʰelle t̪emɳe kəɦjũ ke aʋt̪a ʋərʃe meɭo pʰəri ʃəru t̪ʰəʃe"
+    questions:
+      - id: "gu-5209"
+        prompt: { en: "When did the fair start?", bn: "মেলা কবে শুরু হয়েছে?" }
+        options:
+          - { en: "Last Sunday", bn: "গত রবিবার" }
+          - { en: "Last Friday", bn: "গত শুক্রবার" }
+          - { en: "Next Sunday", bn: "আগামী রবিবার" }
+        answer: 1
+      - id: "gu-5210"
+        prompt: { en: "The fair opened after people gathered.", bn: "লোকজন জড়ো হওয়ার পরে মেলা খুলেছে।" }
+        answer: true
+      - id: "gu-5211"
+        prompt: { en: "What did the organiser say will happen next year?", bn: "আয়োজক সামনের বছরের কথা কী বলেছেন?" }
+        options:
+          - { en: "The fair will start again", bn: "মেলা আবার শুরু হবে" }
+          - { en: "The fair will close for good", bn: "মেলা চিরকালের মতো বন্ধ হয়ে যাবে" }
+          - { en: "The fair will move to another city", bn: "মেলা অন্য শহরে চলে যাবে" }
+        answer: 1

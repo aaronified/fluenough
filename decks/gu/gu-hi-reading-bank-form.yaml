@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-bank-form"
+name: "पढ़ना: बैंक का आसान फ़ॉर्म"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "बैंक का एक आसान फ़ॉर्म: नाम, पता, खाता नंबर, भुगतान और दस्तख़त। इस डेक के लिए लिखा गया और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-bank-form"
+    title: "पढ़ना: बैंक का आसान फ़ॉर्म"
+    theme: "services"
+    sentences:
+      - text: "નામ અને સરનામું લખો."
+        reading: "nām ane saranāmum lakho."
+        ipa: "nam əne sərənamum ləkʰo"
+      - text: "ખાતાનો નંબર અહીં લખો."
+        reading: "khātāno nambar ahim̐ lakho."
+        ipa: "kʰat̪ano nəmbər əɦĩ ləkʰo"
+      - text: "રોકડ કે ચેકથી પૈસા ચૂકવો."
+        reading: "rokaḍ ke cekathi paisā cukavo."
+        ipa: "rokəɖ ke tʃekət̪ʰi pəisa tʃukəʋo"
+      - text: "નીચે સહી કરો."
+        reading: "nice sahi karo."
+        ipa: "nitʃe səɦi kəro"
+    questions:
+      - id: "gu-3852"
+        prompt: { en: "Where do you write the account number?", hi: "खाता नंबर कहाँ लिखना है?" }
+        options:
+          - { en: "Here, on the form", hi: "यहीं, फ़ॉर्म पर" }
+          - { en: "On the back of the card", hi: "कार्ड के पीछे" }
+          - { en: "At the post office", hi: "डाकघर में" }
+        answer: 1
+      - id: "gu-3853"
+        prompt: { en: "You sign at the bottom of the form.", hi: "दस्तख़त फ़ॉर्म में नीचे करने हैं।" }
+        answer: true
+      - id: "gu-3854"
+        prompt: { en: "How can you pay?", hi: "पैसे कैसे दे सकते हैं?" }
+        options:
+          - { en: "Only by card", hi: "सिर्फ़ कार्ड से" }
+          - { en: "By cash or cheque", hi: "नक़द या चेक से" }
+          - { en: "By post", hi: "डाक से" }
+        answer: 2

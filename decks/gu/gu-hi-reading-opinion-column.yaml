@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-opinion-column"
+name: "पढ़ना: अख़बार में एक छोटी राय"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "ख़ुशी, न्याय, हिम्मत और ग़लतियों पर अख़बार में छपी एक छोटी राय। इस डेक के लिए लिखी गई और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-opinion-column"
+    title: "पढ़ना: अख़बार में एक छोटी राय"
+    theme: "abstract-words"
+    sentences:
+      - text: "મારા મતે સાચી ખુશી પૈસામાં નથી, પણ સંતોષમાં છે."
+        reading: "mārā mate sāci khuśi paisāmām̐ nathi, paṇ santośmām̐ che."
+        ipa: "mara mət̪e satʃi kʰuʃi pəisamã nət̪ʰi pəɳ sənt̪oʃmã tʃʰe"
+      - text: "ન્યાય વિના શાંતિ શક્ય નથી."
+        reading: "nyāy vinā śānti śakya nathi."
+        ipa: "njaj ʋina ʃant̪i ʃəkjə nət̪ʰi"
+      - text: "આપણે સત્ય બોલવાની હિંમત રાખવી જોઈએ."
+        reading: "āpṇe satya bolvāni himmat rākhvi joie."
+        ipa: "apɳe sət̪jə bolʋani ɦimmət̪ rakʰʋi dʒoie"
+      - text: "ભૂલ થાય તો માફી માગો અને ભવિષ્યમાં સુધારો."
+        reading: "bhul thāy to māphi māgo ane bhaviśyamām̐ sudhāro."
+        ipa: "bʱul t̪ʰaj t̪o mapʰi maɡo əne bʱəʋiʃjəmã sud̪ʱaro"
+    questions:
+      - id: "gu-5038"
+        prompt: { en: "According to the column, where is true happiness?", hi: "लेख के हिसाब से सच्ची ख़ुशी कहाँ है?" }
+        options:
+          - { en: "In money", hi: "पैसे में" }
+          - { en: "In contentment", hi: "संतोष में" }
+          - { en: "In fame", hi: "शोहरत में" }
+        answer: 2
+      - id: "gu-5039"
+        prompt: { en: "The writer says peace is possible without justice.", hi: "लिखने वाले का कहना है कि न्याय के बिना भी शांति हो सकती है।" }
+        answer: false
+      - id: "gu-5040"
+        prompt: { en: "What should you do when you make a mistake?", hi: "ग़लती हो जाए तो क्या करना चाहिए?" }
+        options:
+          - { en: "Hide it", hi: "उसे छिपाना चाहिए" }
+          - { en: "Ask for forgiveness and improve", hi: "माफ़ी माँगनी चाहिए और सुधार करना चाहिए" }
+          - { en: "Blame someone else", hi: "किसी और पर दोष डालना चाहिए" }
+        answer: 2

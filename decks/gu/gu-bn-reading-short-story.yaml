@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-short-story"
+name: "পড়া: একটা গল্প, যেখানে হঠাৎ কিছু ঘটে"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "ছোট একটা গল্প, যেখানে হঠাৎ কিছু ঘটে: এক ছেলে জঙ্গলে ঘুরতে ঘুরতে চমকে ওঠে। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-short-story"
+    title: "পড়া: একটা গল্প, যেখানে হঠাৎ কিছু ঘটে"
+    theme: "verbs-4"
+    sentences:
+      - text: "એક દિવસ છોકરો જંગલમાં ભટક્યો."
+        reading: "ek divas chokro jaṅgalmām̐ bhaṭakyo."
+        ipa: "ek d̪iʋəs tʃʰokro dʒəŋɡəlmã bʱəʈəkjo"
+      - text: "અચાનક ઝાડ પાછળથી એક સાપ સરક્યો."
+        reading: "acānak jhāḍ pāchḷthi ek sāp sarakyo."
+        ipa: "ətʃanək dʒʱaɖ patʃʰɭt̪ʰi ek sap sərəkjo"
+      - text: "છોકરો ડરથી ચોંક્યો અને ભાગ્યો."
+        reading: "chokro ḍarthi coṅkyo ane bhāgyo."
+        ipa: "tʃʰokro ɖərt̪ʰi tʃoŋkjo əne bʱaɡjo"
+      - text: "પછી તે ગામમાં પાછો ગયો અને બધાને વાત કહી."
+        reading: "pachi te gāmmām̐ pācho gayo ane badhāne vāt kahi."
+        ipa: "pətʃʰi t̪e ɡammã patʃʰo ɡəjo əne bəd̪ʱane ʋat̪ kəɦi"
+    questions:
+      - id: "gu-4975"
+        prompt: { en: "Where did the boy wander?", bn: "ছেলেটা কোথায় ঘুরে বেড়াচ্ছিল?" }
+        options:
+          - { en: "In the village", bn: "গ্রামে" }
+          - { en: "In the forest", bn: "জঙ্গলে" }
+          - { en: "At school", bn: "স্কুলে" }
+        answer: 2
+      - id: "gu-4976"
+        prompt: { en: "The snake slid out from behind a tree.", bn: "সাপটা একটা গাছের পেছন থেকে বেরিয়ে এসেছিল।" }
+        answer: true
+      - id: "gu-4977"
+        prompt: { en: "What did the boy do after he was startled?", bn: "চমকে ওঠার পরে ছেলেটা কী করল?" }
+        options:
+          - { en: "He ran away", bn: "পালিয়ে গেল" }
+          - { en: "He fell asleep", bn: "ঘুমিয়ে পড়ল" }
+          - { en: "He sat down", bn: "বসে পড়ল" }
+        answer: 1

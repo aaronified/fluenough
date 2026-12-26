@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-rental-terms"
+name: "पढ़ना: किराए की शर्तें"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "किराए की शर्तें, इस डेक के लिए लिखी गईं और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-rental-terms"
+    title: "किराए की शर्तें"
+    theme: "housing"
+    sentences:
+      - text: "ભાડું દર મહિનાના પહેલા દિવસે આપવું."
+        reading: "bhāḍum̐ dar mahinānā pahelā divse āpvum̐."
+        ipa: "bʱaɖũ d̪ər məɦinana pəɦela d̪iʋse apʋũ"
+      - text: "ત્રણ મહિનાનું ભાડું આગળથી આપવું પડશે."
+        reading: "traṇ mahinānum̐ bhāḍum̐ āgḷthi āpvum̐ paḍśe."
+        ipa: "t̪rəɳ məɦinanũ bʱaɖũ aɡɭt̪ʰi apʋũ pəɖʃe"
+      - text: "ઘરમાં ધૂમ્રપાન કરવાની મનાઈ છે."
+        reading: "gharmām̐ dhumrapān karvāni manāi che."
+        ipa: "ɡʱərmã d̪ʱumrəpan kərʋani mənai tʃʰe"
+      - text: "મરામત માલિક કરાવશે."
+        reading: "marāmat mālik karāvśe."
+        ipa: "məramət̪ malik kəraʋʃe"
+    questions:
+      - id: "gu-4683"
+        prompt: { en: "What must the tenant pay first?", hi: "किराएदार को पहले क्या देना है?" }
+        options:
+          - { en: "Three months' rent in advance", hi: "तीन महीने का किराया, एडवांस में" }
+          - { en: "The electricity bill", hi: "बिजली का बिल" }
+          - { en: "Nothing", hi: "कुछ नहीं" }
+        answer: 1
+      - id: "gu-4684"
+        prompt: { en: "Smoking is allowed inside the house.", hi: "घर के अंदर सिगरेट पी सकते हैं।" }
+        answer: false
+      - id: "gu-4685"
+        prompt: { en: "Who arranges the repairs?", hi: "मरम्मत कौन करवाता है?" }
+        options:
+          - { en: "The tenant", hi: "किराएदार" }
+          - { en: "The owner", hi: "मकान मालिक" }
+          - { en: "The neighbours", hi: "पड़ोसी" }
+        answer: 2

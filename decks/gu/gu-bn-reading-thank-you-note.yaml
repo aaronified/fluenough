@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-thank-you-note"
+name: "পড়া: ধন্যবাদের চিঠি"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "ধন্যবাদের ছোট একটা চিঠি, এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-thank-you-note"
+    title: "ধন্যবাদের চিঠি"
+    theme: "relationships"
+    sentences:
+      - text: "પ્રિય પાડોશી,"
+        reading: "priy pāḍośi,"
+        ipa: "prij paɖoʃi"
+      - text: "તમારી મદદ માટે આભાર."
+        reading: "tamāri madad māṭe ābhār."
+        ipa: "t̪əmari məd̪əd̪ maʈe abʱar"
+      - text: "તમે અમને ખૂબ મદદ કરી."
+        reading: "tame amne khub madad kari."
+        ipa: "t̪əme əmne kʰub məd̪əd̪ kəri"
+      - text: "આવતા રવિવારે અમારા ઘરે આવજો."
+        reading: "āvtā ravivāre amārā ghare āvjo."
+        ipa: "aʋt̪a rəʋiʋare əmara ɡʱəre aʋdʒo"
+    questions:
+      - id: "gu-4651"
+        prompt: { en: "What is the note for?", bn: "চিঠিটা কীসের জন্য?" }
+        options:
+          - { en: "A gift for a baby", bn: "বাচ্চার উপহারের জন্য" }
+          - { en: "Help from the neighbour", bn: "প্রতিবেশীর সাহায্যের জন্য" }
+          - { en: "A wedding invitation", bn: "বিয়ের নিমন্ত্রণের জন্য" }
+        answer: 2
+      - id: "gu-4652"
+        prompt: { en: "The writer asks the neighbour to visit next Sunday.", bn: "চিঠিতে প্রতিবেশীকে সামনের রবিবার আসতে বলা হয়েছে।" }
+        answer: true
+      - id: "gu-4653"
+        prompt: { en: "What does the writer invite the neighbour to?", bn: "চিঠিতে প্রতিবেশীকে কোথায় ডাকা হয়েছে?" }
+        options:
+          - { en: "Visiting their home", bn: "নিজেদের বাড়িতে" }
+          - { en: "A wedding", bn: "বিয়েতে" }
+          - { en: "A film", bn: "সিনেমা দেখতে" }
+        answer: 1

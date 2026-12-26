@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-bill-and-receipt"
+name: "पढ़ना: बिल और रसीद"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "एक छोटा बिल और उसे चुकाने के बारे में एक नोट। इस डेक के लिए लिखे गए और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-bill-and-receipt"
+    title: "पढ़ना: बिल और रसीद"
+    theme: "money"
+    sentences:
+      - text: "બિલમાં કુલ રકમ સો રૂપિયા છે."
+        reading: "bilmām̐ kul rakam so rupiyā che."
+        ipa: "bilmã kul rəkəm so rupija tʃʰe"
+      - text: "રોકડ આપો અથવા કાર્ડથી ચૂકવો."
+        reading: "rokaḍ āpo athvā kārḍathi cukvo."
+        ipa: "rokəɖ apo ət̪ʰʋa karɖət̪ʰi tʃukʋo"
+      - text: "રસીદ લેવાનું ભૂલશો નહીં."
+        reading: "rasid levānum̐ bhulśo nahim̐."
+        ipa: "rəsid̪ leʋanũ bʱulʃo nəɦĩ"
+      - text: "બાકી રકમ આવતા મહિને ચૂકવવાની છે."
+        reading: "bāki rakam āvtā mahine cukvvāni che."
+        ipa: "baki rəkəm aʋt̪a məɦine tʃukʋʋani tʃʰe"
+    questions:
+      - id: "gu-5087"
+        prompt: { en: "What is the total on the bill?", hi: "बिल में कुल रकम कितनी है?" }
+        options:
+          - { en: "Fifty rupees", hi: "पचास रुपये" }
+          - { en: "One hundred rupees", hi: "सौ रुपये" }
+          - { en: "Two hundred rupees", hi: "दो सौ रुपये" }
+        answer: 2
+      - id: "gu-5088"
+        prompt: { en: "You can pay with cash or by card.", hi: "पैसे नक़द या कार्ड से दे सकते हैं।" }
+        answer: true
+      - id: "gu-5089"
+        prompt: { en: "What should you not forget?", hi: "क्या लेना नहीं भूलना है?" }
+        options:
+          - { en: "The receipt", hi: "रसीद" }
+          - { en: "The pen", hi: "पेन" }
+          - { en: "The key", hi: "चाबी" }
+        answer: 1
