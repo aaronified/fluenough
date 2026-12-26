@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-bn-reading-appearance"
+name: "পড়া: হারানো-প্রাপ্তির নোটিস"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা ছোট একটা অনুচ্ছেদ, শুধু এই ইউনিট আর আগের ইউনিটগুলোর শব্দ দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-lost-and-found-notice"
+    title: "হারানো-প্রাপ্তির নোটিস"
+    sentences:
+      - text: "ಇಲ್ಲಿ ಒಬ್ಬ ಯುವಕನ ಬ್ಯಾಗ್ ಇದೆ."
+        reading: "illi obba yuvakana byāg ide."
+        ipa: "illi obba juʋakana bjaːɡ id̪e"
+      - text: "ಯುವಕ ಉದ್ದ ಮತ್ತು ತೆಳ್ಳಗೆ."
+        reading: "yuvaka udda mattu teḷḷage."
+        ipa: "juʋaka ud̪d̪a mat̪t̪u t̪eɭɭaɡe"
+      - text: "ಬ್ಯಾಗ್ ಕೆಂಪು ಬಣ್ಣದ್ದು."
+        reading: "byāg kempu baṇṇaddu."
+        ipa: "bjaːɡ kempu baɳɳad̪d̪u"
+      - text: "ಯಾರದು? ಹೇಳಿ."
+        reading: "yāradu? hēḷi."
+        ipa: "jaːrad̪u heːɭi"
+    questions:
+      - id: "kn-9691"
+        prompt: { en: "What colour is the bag?", bn: "ব্যাগটার রং কী?" }
+        options:
+          - { en: "Red", bn: "লাল" }
+          - { en: "Blue", bn: "নীল" }
+          - { en: "Green", bn: "সবুজ" }
+        answer: 1
+      - id: "kn-9692"
+        prompt: { en: "The owner is tall and thin.", bn: "ব্যাগের মালিক লম্বা আর রোগা।" }
+        answer: true
+      - id: "kn-9693"
+        prompt: { en: "The owner is short.", bn: "ব্যাগের মালিক বেঁটে।" }
+        answer: false

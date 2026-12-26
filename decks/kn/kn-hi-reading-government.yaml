@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-government"
+name: "पढ़ना: फ़ॉर्म भरने के निर्देश"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-form-instructions"
+    title: "फ़ॉर्म के निर्देश"
+    sentences:
+      - text: "ಅರ್ಜಿ ಫಾರ್ಮ್ ತುಂಬಿ."
+        reading: "arji phārm tumbi."
+        ipa: "ardʒi pʰaːrm t̪umbi"
+      - text: "ಖಾತೆ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ."
+        reading: "khāte saṅkhye bareyiri."
+        ipa: "kʰaːt̪e saŋkʰje barejiri"
+      - text: "ಕೊನೆಯಲ್ಲಿ ಸಹಿ ಮಾಡಿ."
+        reading: "koneyalli sahi māḍi."
+        ipa: "konejalli sahi maːɖi"
+      - text: "ಶುಲ್ಕ ಈ ಕಚೇರಿಯಲ್ಲಿ ಕಟ್ಟಿ."
+        reading: "śulka ī kacēriyalli kaṭṭi."
+        ipa: "ʃulka iː katʃeːrijalli kaʈʈi"
+    questions:
+      - id: "kn-9706"
+        prompt: { en: "What should you write on the form?", hi: "आपको फ़ॉर्म पर क्या लिखना चाहिए?" }
+        options:
+          - { en: "Your account number", hi: "अपना खाता नंबर" }
+          - { en: "Your favourite song", hi: "अपना पसंदीदा गाना" }
+          - { en: "The weather", hi: "मौसम का हाल" }
+        answer: 1
+      - id: "kn-9707"
+        prompt: { en: "Sign at the end.", hi: "आखिर में दस्तखत करें।" }
+        answer: true
+      - id: "kn-9708"
+        prompt: { en: "The fee is paid at home.", hi: "फ़ीस घर पर भरी जाती है।" }
+        answer: false

@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-technology"
+name: "পড়া: অ্যাপের নির্দেশ"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (ফোনের একটা অ্যাপের ভিতরের নির্দেশ)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-app-instructions"
+    title: "অ্যাপের নির্দেশ"
+    sentences:
+      - text: "ಆಪ್ ಡೌನ್ಲೋಡ್ ಮಾಡಿ."
+        reading: "āp ḍaunlōḍ māḍi."
+        ipa: "aːp ɖaunloːɖ maːɖi"
+      - text: "ಪಾಸ್ವರ್ಡ್ ಬರೆಯಿರಿ."
+        reading: "pāsvarḍ bareyiri."
+        ipa: "paːsʋarɖ barejiri"
+      - text: "ಕೆಳಗಿನ ಬಟನ್ ಕ್ಲಿಕ್ ಮಾಡಿ."
+        reading: "keḷagina baṭan klik māḍi."
+        ipa: "keɭaɡina baʈan klik maːɖi"
+      - text: "ಫೈಲ್ ಅಪ್ಲೋಡ್ ಆಗುತ್ತದೆ."
+        reading: "phail aplōḍ āguttade."
+        ipa: "pʰail aploːɖ aːɡut̪t̪ad̪e"
+      - text: "ಒಂದು ಆಯ್ಕೆ ಮಾಡಿ."
+        reading: "ondu āyke māḍi."
+        ipa: "ond̪u aːjke maːɖi"
+    questions:
+      - id: "kn-9364"
+        prompt: { en: "What does the first step ask you to do?", bn: "প্রথম ধাপে কী করতে বলা হয়েছে?" }
+        options:
+          - { en: "Download the app", bn: "অ্যাপ ডাউনলোড করতে" }
+          - { en: "Sing a song", bn: "গান গাইতে" }
+          - { en: "Cook food", bn: "রান্না করতে" }
+        answer: 1
+      - id: "kn-9365"
+        prompt: { en: "The button is below.", bn: "বোতামটা নিচে আছে।" }
+        answer: true
+      - id: "kn-9366"
+        prompt: { en: "What gets uploaded?", bn: "কী আপলোড হয়?" }
+        options:
+          - { en: "The file", bn: "ফাইল" }
+          - { en: "The password", bn: "পাসওয়ার্ড" }
+          - { en: "The phone", bn: "ফোন" }
+        answer: 1

@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-services"
+name: "পড়া: ব্যাঙ্কের ফর্ম"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (ব্যাঙ্কের একটা সহজ ফর্ম)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-bank-form"
+    title: "ব্যাঙ্কের ফর্ম"
+    sentences:
+      - text: "ನಿಮ್ಮ ಹೆಸರು ಬರೆಯಿರಿ."
+        reading: "nimma hesaru bareyiri."
+        ipa: "nimma hesaru barejiri"
+      - text: "ಇಲ್ಲಿ ಸಹಿ ಮಾಡಿ."
+        reading: "illi sahi māḍi."
+        ipa: "illi sahi maːɖi"
+      - text: "ಖಾತೆ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ."
+        reading: "khāte saṅkhye bareyiri."
+        ipa: "kʰaːt̪e saŋkʰje barejiri"
+      - text: "ಅರ್ಜಿಗೆ ಶುಲ್ಕ ಇಲ್ಲ."
+        reading: "arjige śulka illa."
+        ipa: "ardʒiɡe ʃulka illa"
+      - text: "ಬ್ಯಾಂಕಿನಲ್ಲಿ ಕ್ಯೂ ಇದೆ."
+        reading: "byāṅkinalli kyū ide."
+        ipa: "bjaːŋkinalli kjuː id̪e"
+    questions:
+      - id: "kn-9361"
+        prompt: { en: "What does the form ask you to do?", bn: "ফর্মে কী করতে বলা হয়েছে?" }
+        options:
+          - { en: "Sign here", bn: "এখানে সই করতে" }
+          - { en: "Pay a fee", bn: "ফি দিতে" }
+          - { en: "Stand in a queue", bn: "লাইনে দাঁড়াতে" }
+        answer: 1
+      - id: "kn-9362"
+        prompt: { en: "For the application, there is no fee.", bn: "আবেদনের জন্য কোনও ফি লাগে না।" }
+        answer: true
+      - id: "kn-9363"
+        prompt: { en: "Where is the queue?", bn: "লাইন কোথায়?" }
+        options:
+          - { en: "At the bank", bn: "ব্যাঙ্কে" }
+          - { en: "At the post office", bn: "পোস্ট অফিসে" }
+          - { en: "At school", bn: "স্কুলে" }
+        answer: 1

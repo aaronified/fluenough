@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-travel"
+name: "পড়া: ভ্রমণের সূচি"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "দু-দিনের ভ্রমণের সূচি, এই ইউনিট পর্যন্ত শেখানো বেড়ানোর শব্দগুলো দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-travel-passage"
+    title: "দু-দিনের ভ্রমণ"
+    sentences:
+      - text: "ಇವತ್ತು ನಾವು ಸ್ಮಾರಕ ನೋಡೋಣ."
+        reading: "ivattu nāvu smāraka nōḍōṇa."
+        ipa: "iʋat̪t̪u naːʋu smaːraka noːɖoːɳa"
+      - text: "ನಾಳೆ ಬೀಚ್ ನೋಡೋಣ."
+        reading: "nāḷe bīc nōḍōṇa."
+        ipa: "naːɭe biːtʃ noːɖoːɳa"
+      - text: "ವಸತಿಗೃಹದಲ್ಲಿ ಕೊಠಡಿ ಕಾಯ್ದಿರಿಸಿದ್ದೇವೆ."
+        reading: "vasatigruhadalli koṭhaḍi kāydirisiddēve."
+        ipa: "ʋasat̪iɡruhad̪alli koʈʰaɖi kaːjd̪irisid̪d̪eːʋe"
+      - text: "ಪಾಸ್ಪೋರ್ಟ್ ಮರೆಯಬೇಡಿ."
+        reading: "pāspōrṭ mareyabēḍi."
+        ipa: "paːspoːrʈ marejabeːɖi"
+      - text: "ಸೂಟ್ಕೇಸ್ ತೆಗೆದುಕೊಳ್ಳಿ."
+        reading: "sūṭkēs tegedukoḷḷi."
+        ipa: "suːʈkeːs t̪eɡed̪ukoɭɭi"
+    questions:
+      - id: "kn-9030"
+        prompt: { en: "What do they see on the first day?", bn: "প্রথম দিনে ওঁরা কী দেখবেন?" }
+        options:
+          - { en: "The monument", bn: "স্মৃতিসৌধ" }
+          - { en: "The beach", bn: "সমুদ্রের ধার" }
+          - { en: "The airport", bn: "বিমানবন্দর" }
+        answer: 1
+      - id: "kn-9031"
+        prompt: { en: "The room is reserved.", bn: "ঘর বুক করা আছে।" }
+        answer: true
+      - id: "kn-9032"
+        prompt: { en: "What should you not forget?", bn: "কী ভুললে চলবে না?" }
+        options:
+          - { en: "Passport", bn: "পাসপোর্ট" }
+          - { en: "Umbrella", bn: "ছাতা" }
+          - { en: "Newspaper", bn: "খবরের কাগজ" }
+        answer: 1

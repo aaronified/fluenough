@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-hobbies"
+name: "पढ़ना: क्लब का पोस्टर"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-club-poster"
+    title: "क्लब का पोस्टर"
+    sentences:
+      - text: "ನಮ್ಮ ಕ್ಲಬ್‌ನಲ್ಲಿ ಸಂಗೀತ ಇದೆ."
+        reading: "namma klabnalli saṅgīta ide."
+        ipa: "namma klabnalli saŋɡiːt̪a id̪e"
+      - text: "ಕೊಳಲು ಮತ್ತು ತಬಲ ನುಡಿಸಲು ಕಲಿಯಿರಿ."
+        reading: "koḷalu mattu tabala nuḍisalu kaliyiri."
+        ipa: "koɭalu mat̪t̪u t̪abala nuɖisalu kalijiri"
+      - text: "ಚಿತ್ರಕಲೆ ಮತ್ತು ಫೋಟೋ ಆಸಕ್ತಿ ಇರುವವರು ಬನ್ನಿ."
+        reading: "citrakale mattu phōṭō āsakti iruvavaru banni."
+        ipa: "tʃit̪rakale mat̪t̪u pʰoːʈoː aːsakt̪i iruʋaʋaru banni"
+      - text: "ಭಾನುವಾರ ಬೆಳಿಗ್ಗೆ ಓಟ ಮತ್ತು ನಡಿಗೆ ಇದೆ."
+        reading: "bhānuvāra beḷigge ōṭa mattu naḍige ide."
+        ipa: "bʱaːnuʋaːra beɭiɡɡe oːʈa mat̪t̪u naɖiɡe id̪e"
+    questions:
+      - id: "kn-9688"
+        prompt: { en: "What can members learn to play?", hi: "सदस्य क्या बजाना सीख सकते हैं?" }
+        options:
+          - { en: "Flute and tabla", hi: "बाँसुरी और तबला" }
+          - { en: "Cricket and chess", hi: "क्रिकेट और शतरंज" }
+          - { en: "Veena and violin", hi: "वीणा और वायलिन" }
+        answer: 1
+      - id: "kn-9689"
+        prompt: { en: "Anyone interested in art is welcome.", hi: "कला में रुचि रखने वाले हर व्यक्ति का स्वागत है।" }
+        answer: true
+      - id: "kn-9690"
+        prompt: { en: "Running and walking are on Sunday morning.", hi: "दौड़ और सैर रविवार सुबह होती है।" }
+        answer: true

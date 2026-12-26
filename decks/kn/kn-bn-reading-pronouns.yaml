@@ -1,0 +1,50 @@
+schema: 1
+id: "kn-bn-reading-pronouns"
+name: "পড়া: কে কোথায় বসবেন"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বিয়ের ভোজে কে কোথায় বসবেন আর কে কার কী হন, তার একটা তালিকা, এ পর্যন্ত শেখানো সর্বনাম আর পরিবারের শব্দগুলো দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-pronouns-passage"
+    title: "বসার তালিকা"
+    sentences:
+      - text: "ಇಲ್ಲಿ ರವಿ ಇದ್ದಾನೆ."
+        reading: "illi ravi iddāne."
+        ipa: "illi raʋi id̪d̪aːne"
+      - text: "ಅಜ್ಜಿ, ಇಲ್ಲಿ ಕುಳಿತುಕೊಳ್ಳಿ."
+        reading: "ajji, illi kuḷitukoḷḷi."
+        ipa: "adʒdʒi illi kuɭit̪ukoɭɭi"
+      - text: "ಅವನು ನನ್ನ ಅಣ್ಣ."
+        reading: "avanu nanna aṇṇa."
+        ipa: "aʋanu nanna aɳɳa"
+      - text: "ಅವಳು ನಿನ್ನ ತಂಗಿ."
+        reading: "avaḷu ninna taṅgi."
+        ipa: "aʋaɭu ninna t̪aŋɡi"
+      - text: "ಅವರು ನಮ್ಮ ಸ್ನೇಹಿತರು."
+        reading: "avaru namma snēhitaru."
+        ipa: "aʋaru namma sneːhit̪aru"
+      - text: "ಯಾರು ಇಲ್ಲಿ ಇದ್ದಾರೆ?"
+        reading: "yāru illi iddāre?"
+        ipa: "jaːru illi id̪d̪aːre"
+    questions:
+      - id: "kn-9000"
+        prompt: { en: "Who is the speaker's elder brother?", bn: "বক্তার দাদা কে?" }
+        options:
+          - { en: "He", bn: "সে (ছেলে)" }
+          - { en: "She", bn: "সে (মেয়ে)" }
+          - { en: "We", bn: "আমরা" }
+        answer: 1
+      - id: "kn-9001"
+        prompt: { en: "Who is your younger sister?", bn: "আপনার ছোট বোন কে?" }
+        options:
+          - { en: "She", bn: "সে (মেয়ে)" }
+          - { en: "He", bn: "সে (ছেলে)" }
+          - { en: "They", bn: "ওঁরা" }
+        answer: 1
+      - id: "kn-9002"
+        prompt: { en: "They are our friends.", bn: "ওঁরা আমাদের বন্ধু।" }
+        answer: true

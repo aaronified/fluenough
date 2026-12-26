@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-health"
+name: "पढ़ना: क्लिनिक की सूचना"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-clinic-notice"
+    title: "क्लिनिक की सूचना"
+    sentences:
+      - text: "ಪ್ರತಿದಿನ ವ್ಯಾಯಾಮ ಮಾಡಿ."
+        reading: "pratidina vyāyāma māḍi."
+        ipa: "prat̪id̪ina ʋjaːjaːma maːɖi"
+      - text: "ಹಾಲು ಕುಡಿಯಿರಿ ಮತ್ತು ನಿದ್ರೆ ಮಾಡಿ."
+        reading: "hālu kuḍiyiri mattu nidre māḍi."
+        ipa: "haːlu kuɖijiri mat̪t̪u nid̪re maːɖi"
+      - text: "ಜ್ವರ ಇದ್ದರೆ ವಿಶ್ರಾಂತಿ ತೆಗೆದುಕೊಳ್ಳಿ."
+        reading: "jvara iddare viśrānti tegedukoḷḷi."
+        ipa: "dʒʋara id̪d̪are ʋiʃraːnt̪i t̪eɡed̪ukoɭɭi"
+      - text: "ವೈದ್ಯರು ಇಲ್ಲಿ ಇದ್ದಾರೆ."
+        reading: "vaidyaru illi iddāre."
+        ipa: "ʋaid̪jaru illi id̪d̪aːre"
+    questions:
+      - id: "kn-9700"
+        prompt: { en: "What should you do every day?", hi: "आपको हर दिन क्या करना चाहिए?" }
+        options:
+          - { en: "Exercise", hi: "कसरत" }
+          - { en: "Smoke", hi: "धूम्रपान" }
+          - { en: "Stay in bed", hi: "बिस्तर पर पड़े रहना" }
+        answer: 1
+      - id: "kn-9701"
+        prompt: { en: "Take rest if you have fever.", hi: "बुखार हो, तो आराम करें।" }
+        answer: true
+      - id: "kn-9702"
+        prompt: { en: "Drink milk and sleep.", hi: "दूध पिएँ और सोएँ।" }
+        answer: true

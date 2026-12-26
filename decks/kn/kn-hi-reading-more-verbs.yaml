@@ -1,0 +1,44 @@
+schema: 1
+id: "kn-hi-reading-more-verbs"
+name: "पढ़ना: एक गरम पेय"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-how-to-make-tea"
+    title: "एक गरम पेय"
+    sentences:
+      - text: "ಮೊದಲು ಹಾಲನ್ನು ಕುದಿಸಿ."
+        reading: "modalu hālannu kudisi."
+        ipa: "mod̪alu haːlannu kud̪isi"
+      - text: "ನಂತರ ಅದನ್ನು ಲೋಟಕ್ಕೆ ಸುರಿಯಿರಿ."
+        reading: "nantara adannu lōṭakke suriyiri."
+        ipa: "nant̪ara ad̪annu loːʈakke surijiri"
+      - text: "ಚಮಚ ತೆಗೆದು ಚೆನ್ನಾಗಿ ಬೆರೆಸಿ."
+        reading: "camaca tegedu cennāgi beresi."
+        ipa: "tʃamatʃa t̪eɡed̪u tʃennaːɡi beresi"
+      - text: "ಮುಗಿದ ನಂತರ ಚಮಚವನ್ನು ತೊಳೆಯಿರಿ."
+        reading: "mugida nantara camacavannu toḷeyiri."
+        ipa: "muɡid̪a nant̪ara tʃamatʃaʋannu t̪oɭejiri"
+    questions:
+      - id: "kn-9670"
+        prompt: { en: "What do you boil first?", hi: "सबसे पहले आप क्या उबालते हैं?" }
+        options:
+          - { en: "The milk", hi: "दूध" }
+          - { en: "The glass", hi: "गिलास" }
+          - { en: "The spoon", hi: "चम्मच" }
+        answer: 1
+      - id: "kn-9671"
+        prompt: { en: "Mix the drink well.", hi: "पेय को अच्छी तरह मिलाएँ।" }
+        answer: true
+      - id: "kn-9672"
+        prompt: { en: "What do you wash at the end?", hi: "आखिर में आप क्या धोते हैं?" }
+        options:
+          - { en: "The spoon", hi: "चम्मच" }
+          - { en: "The bed", hi: "पलंग" }
+          - { en: "The door", hi: "दरवाज़ा" }
+        answer: 1

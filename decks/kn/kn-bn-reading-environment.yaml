@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-environment"
+name: "পড়া: সাফাই অভিযানের নোটিস"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (পাড়া সাফাইয়ের একটা নোটিস)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-clean-up-notice"
+    title: "সাফাই অভিযানের নোটিস"
+    sentences:
+      - text: "ಭಾನುವಾರ ಬೆಳಿಗ್ಗೆ ಎಂಟು ಗಂಟೆಗೆ ಬನ್ನಿ."
+        reading: "bhānuvāra beḷigge eṇṭu gaṇṭege banni."
+        ipa: "bʱaːnuʋaːra beɭiɡɡe eɳʈu ɡaɳʈeɡe banni"
+      - text: "ನಾವು ಉದ್ಯಾನ ಸ್ವಚ್ಛಗೊಳಿಸುತ್ತೇವೆ."
+        reading: "nāvu udyāna svacchagoḷisuttēve."
+        ipa: "naːʋu ud̪jaːna sʋatʃtʃʰaɡoɭisut̪t̪eːʋe"
+      - text: "ಪ್ಲಾಸ್ಟಿಕ್ ಮರುಬಳಕೆ ಮಾಡಿ."
+        reading: "plāsṭik marubaḷake māḍi."
+        ipa: "plaːsʈik marubaɭake maːɖi"
+      - text: "ಪರಿಸರ ಉಳಿಸಿ."
+        reading: "parisara uḷisi."
+        ipa: "parisara uɭisi"
+      - text: "ಬನ್ನಿ, ನಮ್ಮ ಪರಿಸರವನ್ನು ಕಾಪಾಡೋಣ."
+        reading: "banni, namma parisaravannu kāpāḍōṇa."
+        ipa: "banni namma parisaraʋannu kaːpaːɖoːɳa"
+    questions:
+      - id: "kn-9367"
+        prompt: { en: "When is the clean-up?", bn: "সাফাই অভিযান কখন?" }
+        options:
+          - { en: "Sunday morning at eight", bn: "রবিবার সকাল আটটায়" }
+          - { en: "Monday morning at eight", bn: "সোমবার সকাল আটটায়" }
+          - { en: "Sunday evening at eight", bn: "রবিবার সন্ধে আটটায়" }
+        answer: 1
+      - id: "kn-9368"
+        prompt: { en: "Plastic should be recycled.", bn: "প্লাস্টিক রিসাইকেল করা উচিত।" }
+        answer: true
+      - id: "kn-9369"
+        prompt: { en: "What will the group clean?", bn: "দলটা কী পরিষ্কার করবে?" }
+        options:
+          - { en: "The park", bn: "পার্ক" }
+          - { en: "The school", bn: "স্কুল" }
+          - { en: "The bank", bn: "ব্যাঙ্ক" }
+        answer: 1

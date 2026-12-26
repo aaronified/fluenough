@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-verbs-3"
+name: "পড়া: ডায়েরির একটা পাতা"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "হারানো বই নিয়ে ডায়েরিতে লেখা ছোট একটা পাতা, এই ইউনিট পর্যন্ত শেখানো ক্রিয়াগুলো দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-verbs-3-passage"
+    title: "ডায়েরির পাতা"
+    sentences:
+      - text: "ಇವತ್ತು ನಾನು ನನ್ನ ಪುಸ್ತಕ ಹುಡುಕಿದೆ."
+        reading: "ivattu nānu nanna pustaka huḍukide."
+        ipa: "iʋat̪t̪u naːnu nanna pust̪aka huɖukid̪e"
+      - text: "ಅದು ಮೇಜಿನ ಮೇಲೆ ಇತ್ತು."
+        reading: "adu mējina mēle ittu."
+        ipa: "ad̪u meːdʒina meːle it̪t̪u"
+      - text: "ಮೊದಲು ನಾನು ಅದನ್ನು ಚೀಲದಲ್ಲಿ ನೋಡಿದೆ."
+        reading: "modalu nānu adannu cīladalli nōḍide."
+        ipa: "mod̪alu naːnu ad̪annu tʃiːlad̪alli noːɖid̪e"
+      - text: "ಸಂಜೆ ಬ್ಯಾಗ್ ಬಿಚ್ಚಿದೆ."
+        reading: "sañje byāg biccide."
+        ipa: "saɲdʒe bjaːɡ bitʃtʃid̪e"
+      - text: "ನಾನು ಇದನ್ನು ಮರೆಯುವುದಿಲ್ಲ."
+        reading: "nānu idannu mareyuvudilla."
+        ipa: "naːnu id̪annu marejuʋud̪illa"
+    questions:
+      - id: "kn-9015"
+        prompt: { en: "What did the writer search for?", bn: "লেখক কী খুঁজেছিলেন?" }
+        options:
+          - { en: "A book", bn: "একটা বই" }
+          - { en: "A bag", bn: "একটা ব্যাগ" }
+          - { en: "A ring", bn: "একটা আংটি" }
+        answer: 1
+      - id: "kn-9016"
+        prompt: { en: "Where was the book?", bn: "বইটা কোথায় ছিল?" }
+        options:
+          - { en: "On the table", bn: "টেবিলের উপর" }
+          - { en: "In the sea", bn: "সমুদ্রে" }
+          - { en: "In the park", bn: "পার্কে" }
+        answer: 1
+      - id: "kn-9017"
+        prompt: { en: "The writer forgot the book.", bn: "লেখক বইটা ভুলে গিয়েছিলেন।" }
+        answer: false

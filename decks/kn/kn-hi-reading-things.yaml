@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-hi-reading-things"
+name: "पढ़ना: खोए सामान की सूची"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-lost-property-list"
+    title: "खोए सामान की सूची"
+    sentences:
+      - text: "ಒಂದು ಬ್ಯಾಗ್ ಇಲ್ಲಿ ಇದೆ."
+        reading: "ondu byāg illi ide."
+        ipa: "ond̪u bjaːɡ illi id̪e"
+      - text: "ಬ್ಯಾಗ್ ಒಳಗೆ ಒಂದು ಪುಸ್ತಕ ಮತ್ತು ಒಂದು ಪೆನ್ನು ಇದೆ."
+        reading: "byāg oḷage ondu pustaka mattu ondu pennu ide."
+        ipa: "bjaːɡ oɭaɡe ond̪u pust̪aka mat̪t̪u ond̪u pennu id̪e"
+      - text: "ಒಂದು ಛತ್ರಿ ಕೂಡ ಇದೆ."
+        reading: "ondu chatri kūḍa ide."
+        ipa: "ond̪u tʃʰat̪ri kuːɖa id̪e"
+      - text: "ಗಡಿಯಾರ ಇಲ್ಲ."
+        reading: "gaḍiyāra illa."
+        ipa: "ɡaɖijaːra illa"
+      - text: "ಯಾರದು? ಹೇಳಿ."
+        reading: "yāradu? hēḷi."
+        ipa: "jaːrad̪u heːɭi"
+    questions:
+      - id: "kn-9676"
+        prompt: { en: "What is listed with the book?", hi: "सूची में किताब के साथ क्या लिखा है?" }
+        options:
+          - { en: "A pen", hi: "पेन" }
+          - { en: "A bed", hi: "पलंग" }
+          - { en: "A cup", hi: "कप" }
+        answer: 1
+      - id: "kn-9677"
+        prompt: { en: "The list has an umbrella.", hi: "सूची में एक छाता है।" }
+        answer: true
+      - id: "kn-9678"
+        prompt: { en: "A watch is on the list.", hi: "सूची में एक घड़ी है।" }
+        answer: false

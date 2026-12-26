@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-bn-reading-cinema"
+name: "পড়া: সিনেমার রিভিউ"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (ছোট একটা সিনেমার রিভিউ)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-film-review"
+    title: "সিনেমার রিভিউ"
+    sentences:
+      - text: "ಈ ಸಿನಿಮಾ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ."
+        reading: "ī sinimā tumbā cennāgide."
+        ipa: "iː sinimaː t̪umbaː tʃennaːɡid̪e"
+      - text: "ನಟಿಯ ಪಾತ್ರ ತುಂಬಾ ಒಳ್ಳೆಯದು."
+        reading: "naṭiya pātra tumbā oḷḷeyadu."
+        ipa: "naʈija paːt̪ra t̪umbaː oɭɭejad̪u"
+      - text: "ಕಥೆ ಸ್ವಲ್ಪ ಕಷ್ಟವಾಗಿದೆ."
+        reading: "kathe svalpa kaṣṭavāgide."
+        ipa: "kat̪ʰe sʋalpa kaʂʈaʋaːɡid̪e"
+      - text: "ಗೀತೆಗಳು ತುಂಬಾ ಸುಂದರವಾಗಿವೆ."
+        reading: "gītegaḷu tumbā sundaravāgive."
+        ipa: "ɡiːt̪eɡaɭu t̪umbaː sund̪araʋaːɡiʋe"
+      - text: "ಪ್ರೇಕ್ಷಕರಿಗೆ ಸಂತೋಷವಾಯಿತು."
+        reading: "prēkṣakarige santōṣavāyitu."
+        ipa: "preːkʂakariɡe sant̪oːʂaʋaːjit̪u"
+    questions:
+      - id: "kn-9370"
+        prompt: { en: "What does the reviewer think of the film?", bn: "সিনেমাটা সম্পর্কে সমালোচকের কী মত?" }
+        options:
+          - { en: "It is very good", bn: "খুব ভালো" }
+          - { en: "It is very long", bn: "খুব লম্বা" }
+          - { en: "It is very sad", bn: "খুব দুঃখের" }
+        answer: 1
+      - id: "kn-9371"
+        prompt: { en: "The story is a bit difficult.", bn: "গল্পটা একটু কঠিন।" }
+        answer: true
+      - id: "kn-9372"
+        prompt: { en: "The film has no songs.", bn: "সিনেমাটায় কোনও গান নেই।" }
+        answer: false

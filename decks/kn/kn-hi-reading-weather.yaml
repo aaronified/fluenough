@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-hi-reading-weather"
+name: "पढ़ना: बारिश के मौसम का संदेश"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-weather-message"
+    title: "मानसून का संदेश"
+    sentences:
+      - text: "ಗೆಳೆಯ, ಮಳೆಗಾಲ ಬಂದಿದೆ."
+        reading: "geḷeya, maḷegāla bandide."
+        ipa: "ɡeɭeja maɭeɡaːla band̪id̪e"
+      - text: "ಇವತ್ತು ಮೋಡ ಇದೆ ಮತ್ತು ಗಾಳಿ ಬೀಸುತ್ತಿದೆ."
+        reading: "ivattu mōḍa ide mattu gāḷi bīsuttide."
+        ipa: "iʋat̪t̪u moːɖa id̪e mat̪t̪u ɡaːɭi biːsut̪t̪id̪e"
+      - text: "ಬೆಳಿಗ್ಗೆ ಚಳಿ ಇತ್ತು."
+        reading: "beḷigge caḷi ittu."
+        ipa: "beɭiɡɡe tʃaɭi it̪t̪u"
+      - text: "ಸಂಜೆ ಮಳೆ ಬರುತ್ತದೆ."
+        reading: "sañje maḷe baruttade."
+        ipa: "saɲdʒe maɭe barut̪t̪ad̪e"
+      - text: "ಬೀದಿಯಲ್ಲಿ ಕೆಸರು ಇದೆ."
+        reading: "bīdiyalli kesaru ide."
+        ipa: "biːd̪ijalli kesaru id̪e"
+    questions:
+      - id: "kn-9679"
+        prompt: { en: "What will happen in the evening?", hi: "शाम को क्या होगा?" }
+        options:
+          - { en: "Rain", hi: "बारिश" }
+          - { en: "Snow", hi: "बर्फ़बारी" }
+          - { en: "Sunshine", hi: "धूप" }
+        answer: 1
+      - id: "kn-9680"
+        prompt: { en: "It was cold in the morning.", hi: "सुबह ठंड थी।" }
+        answer: true
+      - id: "kn-9681"
+        prompt: { en: "There is mud in the street.", hi: "गली में कीचड़ है।" }
+        answer: true

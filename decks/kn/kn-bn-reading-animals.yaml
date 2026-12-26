@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-animals"
+name: "পড়া: চিড়িয়াখানার বোর্ড"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (চিড়িয়াখানার বোর্ড, কোন পশুপাখি কী খায়)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-zoo-board"
+    title: "চিড়িয়াখানার বোর্ড"
+    sentences:
+      - text: "ಆನೆ ಬಾಳೆಹಣ್ಣು ತಿನ್ನುತ್ತದೆ."
+        reading: "āne bāḷehaṇṇu tinnuttade."
+        ipa: "aːne baːɭehaɳɳu t̪innut̪t̪ad̪e"
+      - text: "ಹುಲಿ ಮಾಂಸ ತಿನ್ನುತ್ತದೆ."
+        reading: "huli māmsa tinnuttade."
+        ipa: "huli maːmsa t̪innut̪t̪ad̪e"
+      - text: "ಬೆಕ್ಕು ಮೀನು ತಿನ್ನುತ್ತದೆ."
+        reading: "bekku mīnu tinnuttade."
+        ipa: "bekku miːnu t̪innut̪t̪ad̪e"
+      - text: "ಗಿಳಿ ಹಣ್ಣು ತಿನ್ನುತ್ತದೆ."
+        reading: "giḷi haṇṇu tinnuttade."
+        ipa: "ɡiɭi haɳɳu t̪innut̪t̪ad̪e"
+      - text: "ಕಪ್ಪೆ ಇರುವೆ ತಿನ್ನುತ್ತದೆ."
+        reading: "kappe iruve tinnuttade."
+        ipa: "kappe iruʋe t̪innut̪t̪ad̪e"
+    questions:
+      - id: "kn-9343"
+        prompt: { en: "What does the tiger eat?", bn: "বাঘ কী খায়?" }
+        options:
+          - { en: "Banana", bn: "কলা" }
+          - { en: "Fish", bn: "মাছ" }
+          - { en: "Meat", bn: "মাংস" }
+        answer: 3
+      - id: "kn-9344"
+        prompt: { en: "Which animal eats fish?", bn: "কোন প্রাণী মাছ খায়?" }
+        options:
+          - { en: "Tiger", bn: "বাঘ" }
+          - { en: "Cat", bn: "বিড়াল" }
+          - { en: "Parrot", bn: "টিয়া" }
+        answer: 2
+      - id: "kn-9345"
+        prompt: { en: "The parrot eats fruit.", bn: "টিয়া ফল খায়।" }
+        answer: true

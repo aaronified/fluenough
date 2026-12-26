@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-hi-reading-sports"
+name: "पढ़ना: मैच की रिपोर्ट"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (एक छोटी मैच रिपोर्ट)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-match-report"
+    title: "मैच की रिपोर्ट"
+    sentences:
+      - text: "ನಿನ್ನೆ ಫುಟ್ಬಾಲ್ ಪಂದ್ಯ ಇತ್ತು."
+        reading: "ninne phuṭbāl pandya ittu."
+        ipa: "ninne pʰuʈbaːl pand̪ja it̪t̪u"
+      - text: "ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ಪ್ರೇಕ್ಷಕರು ಬಹಳ ಇದ್ದರು."
+        reading: "krīḍāṅgaṇadalli prēkṣakaru bahaḷa iddaru."
+        ipa: "kriːɖaːŋɡaɳad̪alli preːkʂakaru bahaɭa id̪d̪aru"
+      - text: "ರವಿ ಎರಡು ಗೋಲು ಮಾಡಿದ."
+        reading: "ravi eraḍu gōlu māḍida."
+        ipa: "raʋi eraɖu ɡoːlu maːɖid̪a"
+      - text: "ಅವನಿಗೆ ಪದಕ ಇದೆ."
+        reading: "avanige padaka ide."
+        ipa: "aʋaniɡe pad̪aka id̪e"
+      - text: "ಆಟಗಾರರು ಸಂತೋಷವಾಗಿದ್ದಾರೆ."
+        reading: "āṭagāraru santōṣavāgiddāre."
+        ipa: "aːʈaɡaːraru sant̪oːʂaʋaːɡid̪d̪aːre"
+    questions:
+      - id: "kn-9376"
+        prompt: { en: "When was the football match?", hi: "फ़ुटबॉल मैच कब था?" }
+        options:
+          - { en: "Yesterday", hi: "बीते हुए कल" }
+          - { en: "Tomorrow", hi: "आने वाले कल" }
+          - { en: "Next month", hi: "अगले महीने" }
+        answer: 1
+      - id: "kn-9377"
+        prompt: { en: "Ravi scored two goals.", hi: "रवि ने दो गोल किए।" }
+        answer: true
+      - id: "kn-9378"
+        prompt: { en: "Ravi has a medal.", hi: "रवि के पास एक मेडल है।" }
+        answer: true

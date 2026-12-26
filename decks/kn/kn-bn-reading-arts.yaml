@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-bn-reading-arts"
+name: "পড়া: প্রদর্শনীর নোটিস"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা ছোট একটা অনুচ্ছেদ, শুধু এই ইউনিট আর আগের ইউনিটগুলোর শব্দ দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-exhibition-notice"
+    title: "প্রদর্শনীর নোটিস"
+    sentences:
+      - text: "ಚಿತ್ರ ಪ್ರದರ್ಶನ ಇದೆ."
+        reading: "citra pradarśana ide."
+        ipa: "tʃit̪ra prad̪arʃana id̪e"
+      - text: "ಶಿಲ್ಪ ಮತ್ತು ಮೂರ್ತಿ ಕೂಡ ಇದೆ."
+        reading: "śilpa mattu mūrti kūḍa ide."
+        ipa: "ʃilpa mat̪t̪u muːrt̪i kuːɖa id̪e"
+      - text: "ಶನಿವಾರ ಮತ್ತು ಭಾನುವಾರ ಪ್ರವೇಶ ಉಚಿತ."
+        reading: "śanivāra mattu bhānuvāra pravēśa ucita."
+        ipa: "ʃaniʋaːra mat̪t̪u bʱaːnuʋaːra praʋeːʃa utʃit̪a"
+      - text: "ವೀಣೆ ವಾದಕರು ಬರುತ್ತಾರೆ."
+        reading: "vīṇe vādakaru baruttāre."
+        ipa: "ʋiːɳe ʋaːd̪akaru barut̪t̪aːre"
+    questions:
+      - id: "kn-9715"
+        prompt: { en: "What is on show?", bn: "প্রদর্শনীতে কী দেখানো হচ্ছে?" }
+        options:
+          - { en: "Sculptures and paintings", bn: "ভাস্কর্য আর আঁকা ছবি" }
+          - { en: "Cars and phones", bn: "গাড়ি আর ফোন" }
+          - { en: "Shoes and clothes", bn: "জুতো আর জামাকাপড়" }
+        answer: 1
+      - id: "kn-9716"
+        prompt: { en: "Entry is free on Saturday and Sunday.", bn: "শনিবার আর রবিবার ঢুকতে পয়সা লাগে না।" }
+        answer: true
+      - id: "kn-9717"
+        prompt: { en: "The notice is about a cricket match.", bn: "নোটিসটা একটা ক্রিকেট ম্যাচ নিয়ে।" }
+        answer: false

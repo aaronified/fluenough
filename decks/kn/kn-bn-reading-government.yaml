@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-bn-reading-government"
+name: "পড়া: ফর্ম ভরার নির্দেশ"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা ছোট একটা অনুচ্ছেদ, শুধু এই ইউনিট আর আগের ইউনিটগুলোর শব্দ দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-form-instructions"
+    title: "ফর্ম ভরার নির্দেশ"
+    sentences:
+      - text: "ಅರ್ಜಿ ಫಾರ್ಮ್ ತುಂಬಿ."
+        reading: "arji phārm tumbi."
+        ipa: "ardʒi pʰaːrm t̪umbi"
+      - text: "ಖಾತೆ ಸಂಖ್ಯೆ ಬರೆಯಿರಿ."
+        reading: "khāte saṅkhye bareyiri."
+        ipa: "kʰaːt̪e saŋkʰje barejiri"
+      - text: "ಕೊನೆಯಲ್ಲಿ ಸಹಿ ಮಾಡಿ."
+        reading: "koneyalli sahi māḍi."
+        ipa: "konejalli sahi maːɖi"
+      - text: "ಶುಲ್ಕ ಈ ಕಚೇರಿಯಲ್ಲಿ ಕಟ್ಟಿ."
+        reading: "śulka ī kacēriyalli kaṭṭi."
+        ipa: "ʃulka iː katʃeːrijalli kaʈʈi"
+    questions:
+      - id: "kn-9706"
+        prompt: { en: "What should you write on the form?", bn: "ফর্মে কী লিখতে হবে?" }
+        options:
+          - { en: "Your account number", bn: "অ্যাকাউন্ট নম্বর" }
+          - { en: "Your favourite song", bn: "প্রিয় গান" }
+          - { en: "The weather", bn: "আবহাওয়া" }
+        answer: 1
+      - id: "kn-9707"
+        prompt: { en: "Sign at the end.", bn: "শেষে সই করতে হবে।" }
+        answer: true
+      - id: "kn-9708"
+        prompt: { en: "The fee is paid at home.", bn: "ফি বাড়িতে বসে জমা দেওয়া হয়।" }
+        answer: false

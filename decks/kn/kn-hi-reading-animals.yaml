@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-animals"
+name: "पढ़ना: चिड़ियाघर का बोर्ड"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (चिड़ियाघर का बोर्ड, जिस पर हर जानवर और उसका खाना लिखा है)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-zoo-board"
+    title: "चिड़ियाघर का बोर्ड"
+    sentences:
+      - text: "ಆನೆ ಬಾಳೆಹಣ್ಣು ತಿನ್ನುತ್ತದೆ."
+        reading: "āne bāḷehaṇṇu tinnuttade."
+        ipa: "aːne baːɭehaɳɳu t̪innut̪t̪ad̪e"
+      - text: "ಹುಲಿ ಮಾಂಸ ತಿನ್ನುತ್ತದೆ."
+        reading: "huli māmsa tinnuttade."
+        ipa: "huli maːmsa t̪innut̪t̪ad̪e"
+      - text: "ಬೆಕ್ಕು ಮೀನು ತಿನ್ನುತ್ತದೆ."
+        reading: "bekku mīnu tinnuttade."
+        ipa: "bekku miːnu t̪innut̪t̪ad̪e"
+      - text: "ಗಿಳಿ ಹಣ್ಣು ತಿನ್ನುತ್ತದೆ."
+        reading: "giḷi haṇṇu tinnuttade."
+        ipa: "ɡiɭi haɳɳu t̪innut̪t̪ad̪e"
+      - text: "ಕಪ್ಪೆ ಇರುವೆ ತಿನ್ನುತ್ತದೆ."
+        reading: "kappe iruve tinnuttade."
+        ipa: "kappe iruʋe t̪innut̪t̪ad̪e"
+    questions:
+      - id: "kn-9343"
+        prompt: { en: "What does the tiger eat?", hi: "बाघ क्या खाता है?" }
+        options:
+          - { en: "Banana", hi: "केला" }
+          - { en: "Fish", hi: "मछली" }
+          - { en: "Meat", hi: "मांस" }
+        answer: 3
+      - id: "kn-9344"
+        prompt: { en: "Which animal eats fish?", hi: "कौन-सा जानवर मछली खाता है?" }
+        options:
+          - { en: "Tiger", hi: "बाघ" }
+          - { en: "Cat", hi: "बिल्ली" }
+          - { en: "Parrot", hi: "तोता" }
+        answer: 2
+      - id: "kn-9345"
+        prompt: { en: "The parrot eats fruit.", hi: "तोता फल खाता है।" }
+        answer: true

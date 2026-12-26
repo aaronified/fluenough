@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-workplace"
+name: "पढ़ना: मीटिंग की सूचना"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक मीटिंग के बारे में दफ़्तर की सूचना, जिसमें इस यूनिट तक सिखाए गए काम की जगह के शब्द हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-workplace-passage"
+    title: "मीटिंग की सूचना"
+    sentences:
+      - text: "ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಸಭೆ ಇದೆ."
+        reading: "nāḷe beḷigge sabhe ide."
+        ipa: "naːɭe beɭiɡɡe sabʱe id̪e"
+      - text: "ಎಲ್ಲಾ ಸಹೋದ್ಯೋಗಿಗಳು ಬರಬೇಕು."
+        reading: "ellā sahōdyōgigaḷu barabēku."
+        ipa: "ellaː sahoːd̪joːɡiɡaɭu barabeːku"
+      - text: "ಹೊಸ ಯೋಜನೆ ಶುರು ಆಗುತ್ತದೆ."
+        reading: "hosa yōjane śuru āguttade."
+        ipa: "hosa joːdʒane ʃuru aːɡut̪t̪ad̪e"
+      - text: "ಮ್ಯಾನೇಜರ್ ವರದಿ ತನ್ನಿ."
+        reading: "myānējar varadi tanni."
+        ipa: "mjaːneːdʒar ʋarad̪i t̪anni"
+      - text: "ದಯವಿಟ್ಟು ದಾಖಲೆ ತನ್ನಿ."
+        reading: "dayaviṭṭu dākhale tanni."
+        ipa: "d̪ajaʋiʈʈu d̪aːkʰale t̪anni"
+    questions:
+      - id: "kn-9021"
+        prompt: { en: "When is the meeting?", hi: "मीटिंग कब है?" }
+        options:
+          - { en: "Tomorrow morning", hi: "कल सुबह" }
+          - { en: "Yesterday evening", hi: "बीते कल की शाम" }
+          - { en: "Next Sunday", hi: "अगले रविवार" }
+        answer: 1
+      - id: "kn-9022"
+        prompt: { en: "Who must bring the report?", hi: "रिपोर्ट किसे लानी है?" }
+        options:
+          - { en: "The manager", hi: "मैनेजर को" }
+          - { en: "The colleagues", hi: "सहकर्मियों को" }
+          - { en: "The secretary", hi: "सेक्रेटरी को" }
+        answer: 1
+      - id: "kn-9023"
+        prompt: { en: "A new plan starts.", hi: "एक नई योजना शुरू हो रही है।" }
+        answer: true

@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-shopping"
+name: "পড়া: দামের তালিকা"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা দোকানের দামের তালিকা আর অফার, এই ইউনিট পর্যন্ত শেখানো কেনাকাটার শব্দগুলো দিয়ে। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-shopping-passage"
+    title: "দামের তালিকা"
+    sentences:
+      - text: "ಚಿನ್ನ ದುಬಾರಿ, ಬೆಳ್ಳಿ ಅಗ್ಗ."
+        reading: "cinna dubāri, beḷḷi agga."
+        ipa: "tʃinna d̪ubaːri beɭɭi aɡɡa"
+      - text: "ಈ ಅಂಗಿಗೆ ರಿಯಾಯಿತಿ ಇದೆ."
+        reading: "ī aṅgige riyāyiti ide."
+        ipa: "iː aŋɡiɡe rijaːjit̪i id̪e"
+      - text: "ಗ್ರಾಹಕರಿಗೆ ರಸೀದಿ ಉಚಿತ."
+        reading: "grāhakarige rasīdi ucita."
+        ipa: "ɡraːhakariɡe rasiːd̪i utʃit̪a"
+      - text: "ನಗದು ಅಥವಾ ಕಾರ್ಡ್ ಸರಿ."
+        reading: "nagadu athavā kārḍ sari."
+        ipa: "naɡad̪u at̪ʰaʋaː kaːrɖ sari"
+      - text: "ಹಣ ಪಾವತಿಸಿ, ನಂತರ ಸಾಮಾನು ತೆಗೆದುಕೊಳ್ಳಿ."
+        reading: "haṇa pāvatisi, nantara sāmānu tegedukoḷḷi."
+        ipa: "haɳa paːʋat̪isi nant̪ara saːmaːnu t̪eɡed̪ukoɭɭi"
+    questions:
+      - id: "kn-9012"
+        prompt: { en: "Which metal is expensive?", bn: "কোন ধাতুটা দামি?" }
+        options:
+          - { en: "Gold", bn: "সোনা" }
+          - { en: "Silver", bn: "রুপো" }
+          - { en: "Copper", bn: "তামা" }
+        answer: 1
+      - id: "kn-9013"
+        prompt: { en: "How can you pay?", bn: "কী ভাবে দাম দেওয়া যায়?" }
+        options:
+          - { en: "In cash or by card", bn: "নগদে বা কার্ডে" }
+          - { en: "Only in cash", bn: "শুধু নগদে" }
+          - { en: "Nowhere", bn: "কোনওভাবেই না" }
+        answer: 1
+      - id: "kn-9014"
+        prompt: { en: "The receipt is free for customers.", bn: "ক্রেতাদের রসিদ বিনা পয়সায় দেওয়া হয়।" }
+        answer: true

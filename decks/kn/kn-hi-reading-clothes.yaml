@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-clothes"
+name: "पढ़ना: दुकान का बोर्ड"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "कपड़ों की एक दुकान का बोर्ड, जिस पर लिखा है कि वहाँ क्या-क्या मिलता है। इसमें इस यूनिट तक सिखाए गए कपड़ों के शब्द हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-clothes-passage"
+    title: "दुकान का बोर्ड"
+    sentences:
+      - text: "ಇಲ್ಲಿ ಅಂಗಿ, ಪ್ಯಾಂಟ್, ಸೀರೆ ಎಲ್ಲಾ ಇದೆ."
+        reading: "illi aṅgi, pyāṇṭ, sīre ellā ide."
+        ipa: "illi aŋɡi pjaːɳʈ siːre ellaː id̪e"
+      - text: "ಶೂ ಮತ್ತು ಚಪ್ಪಲಿ ಹೊಸದು."
+        reading: "śū mattu cappali hosadu."
+        ipa: "ʃuː mat̪t̪u tʃappali hosad̪u"
+      - text: "ಕನ್ನಡಕ ಮತ್ತು ಟೋಪಿ ಇಲ್ಲಿ ಇದೆ."
+        reading: "kannaḍaka mattu ṭōpi illi ide."
+        ipa: "kannaɖaka mat̪t̪u ʈoːpi illi id̪e"
+      - text: "ಸ್ವೆಟರ್ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ."
+        reading: "sveṭar tumbā cennāgide."
+        ipa: "sʋeʈar t̪umbaː tʃennaːɡid̪e"
+      - text: "ಸಾಕ್ಸ್ ಮತ್ತು ಬೆಲ್ಟ್ ಇದೆ."
+        reading: "sāks mattu belṭ ide."
+        ipa: "saːks mat̪t̪u belʈ id̪e"
+    questions:
+      - id: "kn-9009"
+        prompt: { en: "Which items are new?", hi: "कौन-सी चीज़ें नई हैं?" }
+        options:
+          - { en: "Shoes and sandals", hi: "जूते और चप्पल" }
+          - { en: "Saris and shirts", hi: "साड़ियाँ और कमीज़ें" }
+          - { en: "Caps and belts", hi: "टोपियाँ और बेल्ट" }
+        answer: 1
+      - id: "kn-9010"
+        prompt: { en: "What is worn on the head?", hi: "सिर पर क्या पहना जाता है?" }
+        options:
+          - { en: "A cap", hi: "टोपी" }
+          - { en: "A shoe", hi: "जूता" }
+          - { en: "A belt", hi: "बेल्ट" }
+        answer: 1
+      - id: "kn-9011"
+        prompt: { en: "Saris are on sale here.", hi: "यहाँ साड़ियाँ बिकती हैं।" }
+        answer: true

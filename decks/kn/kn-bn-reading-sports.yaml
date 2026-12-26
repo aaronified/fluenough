@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-bn-reading-sports"
+name: "পড়া: ম্যাচের রিপোর্ট"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (ছোট একটা ম্যাচের রিপোর্ট)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-match-report"
+    title: "ম্যাচের রিপোর্ট"
+    sentences:
+      - text: "ನಿನ್ನೆ ಫುಟ್ಬಾಲ್ ಪಂದ್ಯ ಇತ್ತು."
+        reading: "ninne phuṭbāl pandya ittu."
+        ipa: "ninne pʰuʈbaːl pand̪ja it̪t̪u"
+      - text: "ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ಪ್ರೇಕ್ಷಕರು ಬಹಳ ಇದ್ದರು."
+        reading: "krīḍāṅgaṇadalli prēkṣakaru bahaḷa iddaru."
+        ipa: "kriːɖaːŋɡaɳad̪alli preːkʂakaru bahaɭa id̪d̪aru"
+      - text: "ರವಿ ಎರಡು ಗೋಲು ಮಾಡಿದ."
+        reading: "ravi eraḍu gōlu māḍida."
+        ipa: "raʋi eraɖu ɡoːlu maːɖid̪a"
+      - text: "ಅವನಿಗೆ ಪದಕ ಇದೆ."
+        reading: "avanige padaka ide."
+        ipa: "aʋaniɡe pad̪aka id̪e"
+      - text: "ಆಟಗಾರರು ಸಂತೋಷವಾಗಿದ್ದಾರೆ."
+        reading: "āṭagāraru santōṣavāgiddāre."
+        ipa: "aːʈaɡaːraru sant̪oːʂaʋaːɡid̪d̪aːre"
+    questions:
+      - id: "kn-9376"
+        prompt: { en: "When was the football match?", bn: "ফুটবল ম্যাচটা কবে ছিল?" }
+        options:
+          - { en: "Yesterday", bn: "গতকাল" }
+          - { en: "Tomorrow", bn: "আগামীকাল" }
+          - { en: "Next month", bn: "পরের মাসে" }
+        answer: 1
+      - id: "kn-9377"
+        prompt: { en: "Ravi scored two goals.", bn: "রবি দুটো গোল করেছে।" }
+        answer: true
+      - id: "kn-9378"
+        prompt: { en: "Ravi has a medal.", bn: "রবির একটা মেডেল আছে।" }
+        answer: true

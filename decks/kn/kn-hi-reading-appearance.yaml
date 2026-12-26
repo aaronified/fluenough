@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-appearance"
+name: "पढ़ना: खोया-पाया सूचना"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-lost-and-found-notice"
+    title: "खोया-पाया सूचना"
+    sentences:
+      - text: "ಇಲ್ಲಿ ಒಬ್ಬ ಯುವಕನ ಬ್ಯಾಗ್ ಇದೆ."
+        reading: "illi obba yuvakana byāg ide."
+        ipa: "illi obba juʋakana bjaːɡ id̪e"
+      - text: "ಯುವಕ ಉದ್ದ ಮತ್ತು ತೆಳ್ಳಗೆ."
+        reading: "yuvaka udda mattu teḷḷage."
+        ipa: "juʋaka ud̪d̪a mat̪t̪u t̪eɭɭaɡe"
+      - text: "ಬ್ಯಾಗ್ ಕೆಂಪು ಬಣ್ಣದ್ದು."
+        reading: "byāg kempu baṇṇaddu."
+        ipa: "bjaːɡ kempu baɳɳad̪d̪u"
+      - text: "ಯಾರದು? ಹೇಳಿ."
+        reading: "yāradu? hēḷi."
+        ipa: "jaːrad̪u heːɭi"
+    questions:
+      - id: "kn-9691"
+        prompt: { en: "What colour is the bag?", hi: "बैग किस रंग का है?" }
+        options:
+          - { en: "Red", hi: "लाल" }
+          - { en: "Blue", hi: "नीला" }
+          - { en: "Green", hi: "हरा" }
+        answer: 1
+      - id: "kn-9692"
+        prompt: { en: "The owner is tall and thin.", hi: "बैग का मालिक लंबा और दुबला है।" }
+        answer: true
+      - id: "kn-9693"
+        prompt: { en: "The owner is short.", hi: "बैग का मालिक नाटा है।" }
+        answer: false

@@ -1,0 +1,44 @@
+schema: 1
+id: "kn-hi-reading-cooking"
+name: "पढ़ना: एक आसान पकवान"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-recipe-card"
+    title: "एक आसान पकवान"
+    sentences:
+      - text: "ಮೊದಲು ಪಾತ್ರೆಯನ್ನು ಕಾಯಿಸಿ."
+        reading: "modalu pātreyannu kāyisi."
+        ipa: "mod̪alu paːt̪rejannu kaːjisi"
+      - text: "ಅದರಲ್ಲಿ ಸಾಸಿವೆ ಮತ್ತು ಜೀರಿಗೆ ಹಾಕಿ."
+        reading: "adaralli sāsive mattu jīrige hāki."
+        ipa: "ad̪aralli saːsiʋe mat̪t̪u dʒiːriɡe haːki"
+      - text: "ನಂತರ ಶುಂಠಿ ಮತ್ತು ಅರಿಶಿನ ಸೇರಿಸಿ."
+        reading: "nantara śuṇṭhi mattu ariśina sērisi."
+        ipa: "nant̪ara ʃuɳʈʰi mat̪t̪u ariʃina seːrisi"
+      - text: "ಕೊನೆಗೆ ರುಚಿ ನೋಡಿ."
+        reading: "konege ruci nōḍi."
+        ipa: "koneɡe rutʃi noːɖi"
+    questions:
+      - id: "kn-9685"
+        prompt: { en: "What do you heat first?", hi: "सबसे पहले आप क्या गरम करते हैं?" }
+        options:
+          - { en: "The pot", hi: "बर्तन" }
+          - { en: "The bed", hi: "पलंग" }
+          - { en: "The door", hi: "दरवाज़ा" }
+        answer: 1
+      - id: "kn-9686"
+        prompt: { en: "Taste it at the end.", hi: "आखिर में इसे चखकर देखें।" }
+        answer: true
+      - id: "kn-9687"
+        prompt: { en: "Which two spices go in first?", hi: "कौन-से दो मसाले सबसे पहले डाले जाते हैं?" }
+        options:
+          - { en: "Mustard and cumin", hi: "राई और जीरा" }
+          - { en: "Salt and sugar", hi: "नमक और चीनी" }
+          - { en: "Tea and coffee", hi: "चाय और कॉफ़ी" }
+        answer: 1

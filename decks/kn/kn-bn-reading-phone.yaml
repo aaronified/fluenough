@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-bn-reading-phone"
+name: "পড়া: ফোনের মেসেজ"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই কোর্সের জন্য লেখা একটা কন্নড় অনুচ্ছেদ, এই ইউনিট পর্যন্ত শেখানো শব্দ দিয়ে (বন্ধুদের মধ্যে কয়েকটা মেসেজ)। কন্নড়ভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-text-messages"
+    title: "ফোনের মেসেজ"
+    sentences:
+      - text: "ನಮಸ್ಕಾರ, ನೀನು ಎಲ್ಲಿದ್ದೀಯ?"
+        reading: "namaskāra, nīnu elliddīya?"
+        ipa: "namaskaːra niːnu ellid̪d̪iːja"
+      - text: "ನಾನು ಮನೆಯಲ್ಲಿ ಇದ್ದೇನೆ."
+        reading: "nānu maneyalli iddēne."
+        ipa: "naːnu manejalli id̪d̪eːne"
+      - text: "ನನ್ನ ಫೋನಿನಲ್ಲಿ ಚಾರ್ಜ್ ಇಲ್ಲ."
+        reading: "nanna phōninalli cārj illa."
+        ipa: "nanna pʰoːninalli tʃaːrdʒ illa"
+      - text: "ಸ್ವಲ್ಪ ಕಾಯಿ."
+        reading: "svalpa kāyi."
+        ipa: "sʋalpa kaːji"
+      - text: "ನಿನ್ನ ಸಂಖ್ಯೆ ಕಳುಹಿಸು."
+        reading: "ninna saṅkhye kaḷuhisu."
+        ipa: "ninna saŋkʰje kaɭuhisu"
+    questions:
+      - id: "kn-9355"
+        prompt: { en: "Where is the sender?", bn: "যিনি মেসেজ পাঠাচ্ছেন, তিনি কোথায়?" }
+        options:
+          - { en: "At home", bn: "বাড়িতে" }
+          - { en: "At school", bn: "স্কুলে" }
+          - { en: "At the bank", bn: "ব্যাঙ্কে" }
+        answer: 1
+      - id: "kn-9356"
+        prompt: { en: "The phone has no charge.", bn: "ফোনে চার্জ নেই।" }
+        answer: true
+      - id: "kn-9357"
+        prompt: { en: "What does the friend ask for?", bn: "বন্ধুর কাছে কী চাওয়া হয়েছে?" }
+        options:
+          - { en: "The number", bn: "নম্বর" }
+          - { en: "The book", bn: "বই" }
+          - { en: "The money", bn: "টাকা" }
+        answer: 1

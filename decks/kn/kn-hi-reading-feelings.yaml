@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-hi-reading-feelings"
+name: "पढ़ना: दोस्त को चिट्ठी"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "चिंताओं और उम्मीदों के बारे में दोस्त को लिखी एक छोटी चिट्ठी, जिसमें इस यूनिट तक सिखाए गए भावनाओं के शब्द हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-feelings-passage"
+    title: "दोस्त को एक चिट्ठी"
+    sentences:
+      - text: "ಗೆಳೆಯ, ನನಗೆ ಈಗ ಚಿಂತೆ ಇದೆ."
+        reading: "geḷeya, nanage īga cinte ide."
+        ipa: "ɡeɭeja nanaɡe iːɡa tʃint̪e id̪e"
+      - text: "ಪರೀಕ್ಷೆಯ ಭಯ ಇದೆ."
+        reading: "parīkṣeya bhaya ide."
+        ipa: "pariːkʂeja bʱaja id̪e"
+      - text: "ನಿನ್ನ ಸಹಾಯ ಇದೆ, ನೆಮ್ಮದಿ ಆಯಿತು."
+        reading: "ninna sahāya ide, nemmadi āyitu."
+        ipa: "ninna sahaːja id̪e nemmad̪i aːjit̪u"
+      - text: "ನಿನ್ನನ್ನು ನೋಡಿ ಖುಷಿ ಆಗುತ್ತಿದೆ."
+        reading: "ninnannu nōḍi khuṣi āguttide."
+        ipa: "ninnannu noːɖi kʰuʂi aːɡut̪t̪id̪e"
+      - text: "ಬೇಗ ಬಾ."
+        reading: "bēga bā."
+        ipa: "beːɡa baː"
+    questions:
+      - id: "kn-9024"
+        prompt: { en: "What does the writer feel about the exam?", hi: "परीक्षा को लेकर लिखने वाले को कैसा महसूस हो रहा है?" }
+        options:
+          - { en: "Fear", hi: "डर" }
+          - { en: "Pride", hi: "गर्व" }
+          - { en: "Jealousy", hi: "जलन" }
+        answer: 1
+      - id: "kn-9025"
+        prompt: { en: "Your help brought peace to the writer.", hi: "आपकी मदद से लिखने वाले को सुकून मिला।" }
+        answer: true
+      - id: "kn-9026"
+        prompt: { en: "The writer asks the friend to come soon.", hi: "लिखने वाला दोस्त को जल्दी आने को कहता है।" }
+        answer: true

@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-hi-reading-adjectives-2"
+name: "पढ़ना: किराए के लिए कमरा"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-room-to-let"
+    title: "किराए के लिए कमरा"
+    sentences:
+      - text: "ಒಂದು ಕೋಣೆ ಬಾಡಿಗೆಗೆ ಇದೆ."
+        reading: "ondu kōṇe bāḍigege ide."
+        ipa: "ond̪u koːɳe baːɖiɡeɡe id̪e"
+      - text: "ಕೋಣೆ ತುಂಬಾ ವಿಶಾಲ ಮತ್ತು ಶಾಂತ."
+        reading: "kōṇe tumbā viśāla mattu śānta."
+        ipa: "koːɳe t̪umbaː ʋiʃaːla mat̪t̪u ʃaːnt̪a"
+      - text: "ಚಿಕ್ಕ ಬಾಲ್ಕನಿ ಇದೆ."
+        reading: "cikka bālkani ide."
+        ipa: "tʃikka baːlkani id̪e"
+      - text: "ಬಚ್ಚಲುಮನೆ ಒಳಗೆ ಇದೆ."
+        reading: "baccalumane oḷage ide."
+        ipa: "batʃtʃalumane oɭaɡe id̪e"
+      - text: "ಫ್ಯಾನು ಇದೆ ಮತ್ತು ಆರಾಮ ಇದೆ."
+        reading: "phyānu ide mattu ārāma ide."
+        ipa: "pʰjaːnu id̪e mat̪t̪u aːraːma id̪e"
+    questions:
+      - id: "kn-9697"
+        prompt: { en: "How is the room?", hi: "कमरा कैसा है?" }
+        options:
+          - { en: "Spacious and quiet", hi: "खुला-खुला और शांत" }
+          - { en: "Cramped and noisy", hi: "तंग और शोर वाला" }
+          - { en: "Dark and dirty", hi: "अँधेरा और गंदा" }
+        answer: 1
+      - id: "kn-9698"
+        prompt: { en: "The balcony is large.", hi: "बालकनी बड़ी है।" }
+        answer: false
+      - id: "kn-9699"
+        prompt: { en: "The bathroom is inside.", hi: "बाथरूम अंदर है।" }
+        answer: true

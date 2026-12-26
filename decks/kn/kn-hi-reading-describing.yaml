@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-describing"
+name: "पढ़ना: पहाड़ों से एक पोस्टकार्ड"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (एक छोटा पोस्टकार्ड: मौसम और खाना)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-postcard-from-the-hills"
+    title: "पहाड़ों से पोस्टकार्ड"
+    sentences:
+      - text: "ನಾನು ಚೆನ್ನಾಗಿದ್ದೇನೆ."
+        reading: "nānu cennāgiddēne."
+        ipa: "naːnu tʃennaːɡid̪d̪eːne"
+      - text: "ಊರು ತುಂಬಾ ತಣ್ಣಗಿದೆ."
+        reading: "ūru tumbā taṇṇagide."
+        ipa: "uːru t̪umbaː t̪aɳɳaɡid̪e"
+      - text: "ನಾವು ಬಹಳ ಸಂತೋಷವಾಗಿದ್ದೇವೆ."
+        reading: "nāvu bahaḷa santōṣavāgiddēve."
+        ipa: "naːʋu bahaɭa sant̪oːʂaʋaːɡid̪d̪eːʋe"
+      - text: "ಊಟ ತುಂಬಾ ಚೆನ್ನಾಗಿದೆ."
+        reading: "ūṭa tumbā cennāgide."
+        ipa: "uːʈa t̪umbaː tʃennaːɡid̪e"
+      - text: "ನಾಳೆ ನಾವು ಊರಿಗೆ ಹೋಗುತ್ತೇವೆ."
+        reading: "nāḷe nāvu ūrige hōguttēve."
+        ipa: "naːɭe naːʋu uːriɡe hoːɡut̪t̪eːʋe"
+    questions:
+      - id: "kn-9337"
+        prompt: { en: "How is the town?", hi: "कस्बा कैसा है?" }
+        options:
+          - { en: "Cold", hi: "ठंडा" }
+          - { en: "Hot", hi: "गरम" }
+          - { en: "Dirty", hi: "गंदा" }
+        answer: 1
+      - id: "kn-9338"
+        prompt: { en: "The writer is very happy.", hi: "लिखने वाला बहुत खुश है।" }
+        answer: true
+      - id: "kn-9339"
+        prompt: { en: "Where will they go tomorrow?", hi: "वे कल कहाँ जाएँगे?" }
+        options:
+          - { en: "To the town", hi: "कस्बे में" }
+          - { en: "To school", hi: "स्कूल" }
+          - { en: "To the park", hi: "पार्क" }
+        answer: 1

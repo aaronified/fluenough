@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-shopping"
+name: "पढ़ना: दामों की सूची"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक दुकान के दामों की सूची और उसके ऑफ़र, जिनमें इस यूनिट तक सिखाए गए खरीदारी के शब्द हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-shopping-passage"
+    title: "दामों की सूची"
+    sentences:
+      - text: "ಚಿನ್ನ ದುಬಾರಿ, ಬೆಳ್ಳಿ ಅಗ್ಗ."
+        reading: "cinna dubāri, beḷḷi agga."
+        ipa: "tʃinna d̪ubaːri beɭɭi aɡɡa"
+      - text: "ಈ ಅಂಗಿಗೆ ರಿಯಾಯಿತಿ ಇದೆ."
+        reading: "ī aṅgige riyāyiti ide."
+        ipa: "iː aŋɡiɡe rijaːjit̪i id̪e"
+      - text: "ಗ್ರಾಹಕರಿಗೆ ರಸೀದಿ ಉಚಿತ."
+        reading: "grāhakarige rasīdi ucita."
+        ipa: "ɡraːhakariɡe rasiːd̪i utʃit̪a"
+      - text: "ನಗದು ಅಥವಾ ಕಾರ್ಡ್ ಸರಿ."
+        reading: "nagadu athavā kārḍ sari."
+        ipa: "naɡad̪u at̪ʰaʋaː kaːrɖ sari"
+      - text: "ಹಣ ಪಾವತಿಸಿ, ನಂತರ ಸಾಮಾನು ತೆಗೆದುಕೊಳ್ಳಿ."
+        reading: "haṇa pāvatisi, nantara sāmānu tegedukoḷḷi."
+        ipa: "haɳa paːʋat̪isi nant̪ara saːmaːnu t̪eɡed̪ukoɭɭi"
+    questions:
+      - id: "kn-9012"
+        prompt: { en: "Which metal is expensive?", hi: "कौन-सी धातु महँगी है?" }
+        options:
+          - { en: "Gold", hi: "सोना" }
+          - { en: "Silver", hi: "चाँदी" }
+          - { en: "Copper", hi: "ताँबा" }
+        answer: 1
+      - id: "kn-9013"
+        prompt: { en: "How can you pay?", hi: "आप पैसे कैसे दे सकते हैं?" }
+        options:
+          - { en: "In cash or by card", hi: "नकद या कार्ड से" }
+          - { en: "Only in cash", hi: "सिर्फ़ नकद" }
+          - { en: "Nowhere", hi: "कहीं नहीं" }
+        answer: 1
+      - id: "kn-9014"
+        prompt: { en: "The receipt is free for customers.", hi: "ग्राहकों के लिए रसीद मुफ़्त है।" }
+        answer: true

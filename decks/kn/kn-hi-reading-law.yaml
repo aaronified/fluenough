@@ -1,0 +1,47 @@
+schema: 1
+id: "kn-hi-reading-law"
+name: "पढ़ना: किराएदार के हक़ों का पर्चा"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (किराएदार के हक़ों के बारे में एक पर्चा)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-rights-leaflet"
+    title: "हक़ों का पर्चा"
+    sentences:
+      - text: "ಬಾಡಿಗೆದಾರರಿಗೂ ಕಾನೂನು ಸಹಾಯ ಇದೆ."
+        reading: "bāḍigedārarigū kānūnu sahāya ide."
+        ipa: "baːɖiɡed̪aːrariɡuː kaːnuːnu sahaːja id̪e"
+      - text: "ದೂರು ಇದ್ದರೆ ನ್ಯಾಯಾಲಯಕ್ಕೆ ಹೋಗಿ."
+        reading: "dūru iddare nyāyālayakke hōgi."
+        ipa: "d̪uːru id̪d̪are njaːjaːlajakke hoːɡi"
+      - text: "ವಕೀಲರು ನಿಮಗೆ ಸಹಾಯ ಮಾಡುತ್ತಾರೆ."
+        reading: "vakīlaru nimage sahāya māḍuttāre."
+        ipa: "ʋakiːlaru nimaɡe sahaːja maːɖut̪t̪aːre"
+      - text: "ನ್ಯಾಯಾಧೀಶರು ತೀರ್ಪು ಕೊಡುತ್ತಾರೆ."
+        reading: "nyāyādhīśaru tīrpu koḍuttāre."
+        ipa: "njaːjaːd̪ʱiːʃaru t̪iːrpu koɖut̪t̪aːre"
+      - text: "ಕಾನೂನು ಎಲ್ಲರಿಗೂ ಒಂದೇ."
+        reading: "kānūnu ellarigū ondē."
+        ipa: "kaːnuːnu ellariɡuː ond̪eː"
+    questions:
+      - id: "kn-9382"
+        prompt: { en: "Who gives the verdict?", hi: "फ़ैसला कौन सुनाता है?" }
+        options:
+          - { en: "The judge", hi: "जज" }
+          - { en: "The tenant", hi: "किराएदार" }
+          - { en: "The teacher", hi: "टीचर" }
+        answer: 1
+      - id: "kn-9383"
+        prompt: { en: "A tenant has no legal help.", hi: "किराएदार को कोई कानूनी मदद नहीं मिलती।" }
+        answer: false
+      - id: "kn-9384"
+        prompt: { en: "Where should you go with a complaint?", hi: "शिकायत लेकर आपको कहाँ जाना चाहिए?" }
+        options:
+          - { en: "To court", hi: "अदालत" }
+          - { en: "To the bank", hi: "बैंक" }
+          - { en: "To the park", hi: "पार्क" }
+        answer: 1

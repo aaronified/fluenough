@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-hi-reading-abstract-words"
+name: "पढ़ना: राय वाला एक कॉलम"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (राय वाला एक छोटा कॉलम)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-opinion-column"
+    title: "राय वाला कॉलम"
+    sentences:
+      - text: "ಸಮಾನತೆ ಎಲ್ಲರ ಕನಸು."
+        reading: "samānate ellara kanasu."
+        ipa: "samaːnat̪e ellara kanasu"
+      - text: "ಜ್ಞಾನ ಮತ್ತು ನ್ಯಾಯ ಮೌಲ್ಯಗಳು."
+        reading: "jñāna mattu nyāya maulyagaḷu."
+        ipa: "dʒɲaːna mat̪t̪u njaːja mauljaɡaɭu"
+      - text: "ಸಂಸ್ಕೃತಿ ಮತ್ತು ಪರಂಪರೆ ನಮ್ಮ ಜೀವನದಲ್ಲಿ ಇವೆ."
+        reading: "samskruti mattu parampare namma jīvanadalli ive."
+        ipa: "samskrut̪i mat̪t̪u parampare namma dʒiːʋanad̪alli iʋe"
+      - text: "ಪ್ರತಿ ಆರಂಭಕ್ಕೆ ಒಂದು ಅಂತ್ಯ ಇದೆ."
+        reading: "prati ārambhakke ondu antya ide."
+        ipa: "prat̪i aːrambʱakke ond̪u ant̪ja id̪e"
+      - text: "ಭರವಸೆ ಮತ್ತು ಕನಸು ಜೊತೆಯಲ್ಲಿ ಇವೆ."
+        reading: "bharavase mattu kanasu joteyalli ive."
+        ipa: "bʱaraʋase mat̪t̪u kanasu dʒot̪ejalli iʋe"
+    questions:
+      - id: "kn-9385"
+        prompt: { en: "According to the column, what is everyone's dream?", hi: "कॉलम के हिसाब से सबका सपना क्या है?" }
+        options:
+          - { en: "Equality", hi: "बराबरी" }
+          - { en: "Money", hi: "पैसा" }
+          - { en: "Sleep", hi: "नींद" }
+        answer: 1
+      - id: "kn-9386"
+        prompt: { en: "Knowledge and justice are values.", hi: "ज्ञान और न्याय मूल्य हैं।" }
+        answer: true
+      - id: "kn-9387"
+        prompt: { en: "Every beginning has an end.", hi: "हर शुरुआत का एक अंत होता है।" }
+        answer: true

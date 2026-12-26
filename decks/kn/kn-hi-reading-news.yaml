@@ -1,0 +1,40 @@
+schema: 1
+id: "kn-hi-reading-news"
+name: "पढ़ना: सुर्खियाँ"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया एक छोटा पैसेज, जिसमें सिर्फ़ इसकी यूनिट और उससे पहले की यूनिटों के शब्द इस्तेमाल हुए हैं। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-headline-list"
+    title: "सुर्खियाँ"
+    sentences:
+      - text: "ಶೀರ್ಷಿಕೆ: ಚುನಾವಣೆ ಘೋಷಿಸಲಾಗಿದೆ."
+        reading: "śīrṣike: cunāvaṇe ghōṣisalāgide."
+        ipa: "ʃiːrʂike tʃunaːʋaɳe ɡʱoːʂisalaːɡid̪e"
+      - text: "ಮತದಾನ ನಾಳೆ."
+        reading: "matadāna nāḷe."
+        ipa: "mat̪ad̪aːna naːɭe"
+      - text: "ರಸ್ತೆಯಲ್ಲಿ ಅಪಘಾತ ಆಗಿದೆ."
+        reading: "rasteyalli apaghāta āgide."
+        ipa: "rast̪ejalli apaɡʱaːt̪a aːɡid̪e"
+      - text: "ರೇಡಿಯೋದಲ್ಲಿ ಸುದ್ದಿ ಇದೆ."
+        reading: "rēḍiyōdalli suddi ide."
+        ipa: "reːɖijoːd̪alli sud̪d̪i id̪e"
+    questions:
+      - id: "kn-9703"
+        prompt: { en: "What is announced in the first headline?", hi: "पहली सुर्खी में किस बात की घोषणा है?" }
+        options:
+          - { en: "An election", hi: "चुनाव" }
+          - { en: "A football match", hi: "फ़ुटबॉल मैच" }
+          - { en: "A festival", hi: "त्योहार" }
+        answer: 1
+      - id: "kn-9704"
+        prompt: { en: "Voting is tomorrow.", hi: "मतदान कल है।" }
+        answer: true
+      - id: "kn-9705"
+        prompt: { en: "There was an accident on the road.", hi: "सड़क पर एक हादसा हुआ।" }
+        answer: true

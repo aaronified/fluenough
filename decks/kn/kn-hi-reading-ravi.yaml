@@ -1,0 +1,234 @@
+schema: 1
+id: "kn-hi-reading-ravi"
+name: "पढ़ना: रवि बाज़ार जाता है"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck and released under CC BY-SA 4.0"
+description: "चार दृश्यों की एक छोटी कहानी, जो इस डेक के लिए सीधी-सादी आधुनिक कन्नड़ में लिखी गई है और CC BY-SA 4.0 के तहत जारी है: रवि का रविवार, बस का सफ़र, टमाटर का मोल-भाव और घर पर रात का खाना। इसमें किसी किताब का कोई हिस्सा नहीं लिया गया है। विषय वाले डेक जो शब्द नहीं सिखाते, उन्हें शब्दावली समझाती है। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "kn-ravi-01"
+    title: "रवि का रविवार"
+    theme: "daily-life"
+    sentences:
+      - text: "ರವಿ ಬೆಳಿಗ್ಗೆ ಆರು ಗಂಟೆಗೆ ಏಳುತ್ತಾನೆ."
+        reading: "ravi beḷigge āru gaṇṭege ēḷuttāne."
+        ipa: "raʋi beɭiɡɡe aːru ɡaɳʈeɡe eːɭut̪t̪aːne"
+      - text: "ಇವತ್ತು ಭಾನುವಾರ, ಅವನಿಗೆ ರಜೆ."
+        reading: "ivattu bhānuvāra, avanige raje."
+        ipa: "iʋat̪t̪u bʱaːnuʋaːra aʋaniɡe radʒe"
+      - text: "ಅವನು ಸ್ನಾನ ಮಾಡಿ ತಿಂಡಿ ತಿನ್ನುತ್ತಾನೆ."
+        reading: "avanu snāna māḍi tiṇḍi tinnuttāne."
+        ipa: "aʋanu snaːna maːɖi t̪iɳɖi t̪innut̪t̪aːne"
+      - text: "ಅವನ ಅಮ್ಮ ಬಿಸಿ ಬಿಸಿ ದೋಸೆ ಮಾಡುತ್ತಾರೆ."
+        reading: "avana amma bisi bisi dōse māḍuttāre."
+        ipa: "aʋana amma bisi bisi d̪oːse maːɖut̪t̪aːre"
+    glossary:
+      - word: "ಏಳುತ್ತಾನೆ"
+        modern: "ಏಳುತ್ತಾನೆ"
+        reading: "ēḷuttāne"
+        ipa: "eːɭut̪t̪aːne"
+        meaning: { en: "he gets up", hi: "वह उठता है" }
+        note: { en: "ಏಳು (ēḷu), to get up, the same word as seven", hi: "ಏಳು (ēḷu), उठना; सात के लिए भी यही शब्द है" }
+      - word: "ಮಾಡಿ"
+        modern: "ಮಾಡಿ"
+        reading: "māḍi"
+        ipa: "maːɖi"
+        meaning: { en: "having done; and then", hi: "करके; और फिर" }
+        note: { en: "the verb in -ಇ (-i) joins two actions: ಸ್ನಾನ ಮಾಡಿ ತಿನ್ನುತ್ತಾನೆ (snāna māḍi tinnuttāne), he bathes and then eats", hi: "-ಇ (-i) वाला क्रिया-रूप दो कामों को जोड़ता है: ಸ್ನಾನ ಮಾಡಿ ತಿನ್ನುತ್ತಾನೆ (snāna māḍi tinnuttāne), वह नहाकर खाता है" }
+      - word: "ಮಾಡುತ್ತಾರೆ"
+        modern: "ಮಾಡುತ್ತಾರೆ"
+        reading: "māḍuttāre"
+        ipa: "maːɖut̪t̪aːre"
+        meaning: { en: "she makes", hi: "वे बनाती हैं" }
+        note: { en: "the respectful plural, as for any mother", hi: "आदर वाला बहुवचन, जो हर माँ के लिए लगता है" }
+    questions:
+      - id: "kn-0590"
+        prompt: { en: "What does Ravi's mother make?", hi: "रवि की माँ क्या बनाती हैं?" }
+        options:
+          - { en: "Dosa", hi: "डोसा" }
+          - { en: "Idli", hi: "इडली" }
+          - { en: "Rice", hi: "चावल" }
+        answer: 1
+      - id: "kn-0591"
+        prompt: { en: "Ravi has to go to work today.", hi: "रवि को आज काम पर जाना है।" }
+        answer: false
+      - id: "kn-0592"
+        prompt: { en: "Ravi gets up at six in the morning.", hi: "रवि सुबह छह बजे उठता है।" }
+        answer: true
+  - id: "kn-ravi-02"
+    title: "बाज़ार की ओर"
+    theme: "transport"
+    sentences:
+      - text: "ಅಮ್ಮ ಹೇಳುತ್ತಾರೆ, “ರವಿ, ಸಂತೆಗೆ ಹೋಗಿ ತರಕಾರಿ ತೆಗೆದುಕೊಂಡು ಬಾ.”"
+        reading: "amma hēḷuttāre, 'ravi, santege hōgi tarakāri tegedukoṇḍu bā.'"
+        ipa: "amma heːɭut̪t̪aːre raʋi sant̪eɡe hoːɡi t̪arakaːri t̪eɡed̪ukoɳɖu baː"
+      - text: "ರವಿ ಬಸ್ಸಿನಲ್ಲಿ ಸಂತೆಗೆ ಹೋಗುತ್ತಾನೆ."
+        reading: "ravi bassinalli santege hōguttāne."
+        ipa: "raʋi bassinalli sant̪eɡe hoːɡut̪t̪aːne"
+      - text: "ಬಸ್ಸಿನಲ್ಲಿ ತುಂಬಾ ಜನ ಇದ್ದಾರೆ."
+        reading: "bassinalli tumbā jana iddāre."
+        ipa: "bassinalli t̪umbaː dʒana id̪d̪aːre"
+      - text: "ಅವನಿಗೆ ಸೀಟು ಸಿಗುವುದಿಲ್ಲ, ಅವನು ನಿಂತುಕೊಂಡೇ ಹೋಗುತ್ತಾನೆ."
+        reading: "avanige sīṭu siguvudilla, avanu nintukoṇḍē hōguttāne."
+        ipa: "aʋaniɡe siːʈu siɡuʋud̪illa aʋanu nint̪ukoɳɖeː hoːɡut̪t̪aːne"
+    glossary:
+      - word: "ಸಂತೆಗೆ"
+        modern: "ಸಂತೆಗೆ"
+        reading: "santege"
+        ipa: "sant̪eɡe"
+        meaning: { en: "to the weekly market", hi: "साप्ताहिक हाट में" }
+        note: { en: "ಸಂತೆ (sante) is an open-air market held on one day of the week", hi: "ಸಂತೆ (sante) खुली जगह में लगने वाला बाज़ार है, जो हफ़्ते में एक तय दिन लगता है" }
+      - word: "ತೆಗೆದುಕೊಂಡು ಬಾ"
+        modern: "ತೆಗೆದುಕೊಂಡು ಬಾ"
+        reading: "tegedukoṇḍu bā"
+        ipa: "t̪eɡed̪ukoɳɖu baː"
+        meaning: { en: "fetch; buy and bring back", hi: "ले आना; खरीदकर लाना" }
+        note: { en: "'having taken, come'", hi: "‘लेकर आओ’" }
+      - word: "ಸಿಗುವುದಿಲ್ಲ"
+        modern: "ಸಿಗುವುದಿಲ್ಲ"
+        reading: "siguvudilla"
+        ipa: "siɡuʋud̪illa"
+        meaning: { en: "he doesn't get", hi: "उसे नहीं मिलता" }
+        note: { en: "ಸಿಗು (sigu), to be got: ಅವನಿಗೆ ಸೀಟು ಸಿಗುತ್ತದೆ (avanige sīṭu siguttade), he gets a seat", hi: "ಸಿಗು (sigu), मिलना: ಅವನಿಗೆ ಸೀಟು ಸಿಗುತ್ತದೆ (avanige sīṭu siguttade), उसे सीट मिलती है" }
+      - word: "ನಿಂತುಕೊಂಡೇ"
+        modern: "ನಿಂತುಕೊಂಡೇ"
+        reading: "nintukoṇḍē"
+        ipa: "nint̪ukoɳɖeː"
+        meaning: { en: "standing all the way", hi: "पूरे रास्ते खड़े-खड़े" }
+        note: { en: "ನಿಂತುಕೊಳ್ಳು (nintukoḷḷu), to stand, with -ಏ (-ē), 'just so'", hi: "ನಿಂತುಕೊಳ್ಳು (nintukoḷḷu), खड़े होना, -ಏ (-ē) के साथ, जो हिंदी के ‘ही’ जैसा है" }
+    questions:
+      - id: "kn-0593"
+        prompt: { en: "How does Ravi go to the market?", hi: "रवि बाज़ार कैसे जाता है?" }
+        options:
+          - { en: "By bus", hi: "बस से" }
+          - { en: "By auto", hi: "ऑटो से" }
+          - { en: "On foot", hi: "पैदल" }
+        answer: 1
+      - id: "kn-0594"
+        prompt: { en: "Ravi gets a seat on the bus.", hi: "रवि को बस में सीट मिल जाती है।" }
+        answer: false
+  - id: "kn-ravi-03"
+    title: "मोल-भाव"
+    theme: "market"
+    sentences:
+      - text: "ಸಂತೆಯಲ್ಲಿ ಒಬ್ಬರು ಅಜ್ಜಿ ಟೊಮೆಟೊ ಮಾರುತ್ತಿದ್ದಾರೆ."
+        reading: "santeyalli obbaru ajji ṭomeṭo māruttiddāre."
+        ipa: "sant̪ejalli obbaru adʒdʒi ʈomeʈo maːrut̪t̪id̪d̪aːre"
+      - text: "“ಅಜ್ಜಿ, ಒಂದು ಕೆಜಿ ಟೊಮೆಟೊ ಎಷ್ಟು?”"
+        reading: "'ajji, ondu keji ṭomeṭo eṣṭu?'"
+        ipa: "adʒdʒi ond̪u kedʒi ʈomeʈo eʂʈu"
+      - text: "“ನಲವತ್ತು ರೂಪಾಯಿ.”"
+        reading: "'nalavattu rūpāyi.'"
+        ipa: "nalaʋat̪t̪u ruːpaːji"
+      - text: "“ತುಂಬಾ ಜಾಸ್ತಿ, ಸ್ವಲ್ಪ ಕಡಿಮೆ ಮಾಡಿ.”"
+        reading: "'tumbā jāsti, svalpa kaḍime māḍi.'"
+        ipa: "t̪umbaː dʒaːst̪i sʋalpa kaɖime maːɖi"
+      - text: "ಅಜ್ಜಿ ನಗುತ್ತಾ ಹೇಳುತ್ತಾರೆ, “ಸರಿ ಮಗ, ಮೂವತ್ತು ಕೊಡು.”"
+        reading: "ajji naguttā hēḷuttāre, 'sari maga, mūvattu koḍu.'"
+        ipa: "adʒdʒi naɡut̪t̪aː heːɭut̪t̪aːre sari maɡa muːʋat̪t̪u koɖu"
+      - text: "ರವಿ ಎರಡು ಕೆಜಿ ಟೊಮೆಟೊ ಮತ್ತು ಒಂದು ಕೆಜಿ ಈರುಳ್ಳಿ ತೆಗೆದುಕೊಳ್ಳುತ್ತಾನೆ."
+        reading: "ravi eraḍu keji ṭomeṭo mattu ondu keji īruḷḷi tegedukoḷḷuttāne."
+        ipa: "raʋi eraɖu kedʒi ʈomeʈo mat̪t̪u ond̪u kedʒi iːruɭɭi t̪eɡed̪ukoɭɭut̪t̪aːne"
+    glossary:
+      - word: "ಒಬ್ಬರು"
+        modern: "ಒಬ್ಬರು"
+        reading: "obbaru"
+        ipa: "obbaru"
+        meaning: { en: "one (person), said with respect", hi: "एक (व्यक्ति), आदर के साथ" }
+      - word: "ಮಾರುತ್ತಿದ್ದಾರೆ"
+        modern: "ಮಾರುತ್ತಿದ್ದಾರೆ"
+        reading: "māruttiddāre"
+        ipa: "maːrut̪t̪id̪d̪aːre"
+        meaning: { en: "is selling", hi: "बेच रही हैं" }
+        note: { en: "ಮಾರು (māru), to sell, in the respectful plural", hi: "ಮಾರು (māru), बेचना, आदर वाले बहुवचन में" }
+      - word: "ನಗುತ್ತಾ"
+        modern: "ನಗುತ್ತಾ"
+        reading: "naguttā"
+        ipa: "naɡut̪t̪aː"
+        meaning: { en: "laughing; with a smile", hi: "हँसते हुए; मुस्कुराकर" }
+        note: { en: "-ಉತ್ತಾ (-uttā), while doing", hi: "-ಉತ್ತಾ (-uttā), कोई काम करते हुए" }
+      - word: "ಮಗ"
+        modern: "ಮಗ"
+        reading: "maga"
+        ipa: "maɡa"
+        meaning: { en: "son; here, how an older person kindly calls a young man", hi: "बेटा; यहाँ, बड़े लोग किसी नौजवान को प्यार से ऐसे बुलाते हैं" }
+    questions:
+      - id: "kn-0595"
+        prompt: { en: "What price does the grandmother first ask for a kilo of tomatoes?", hi: "दादी-अम्मा एक किलो टमाटर का पहले क्या दाम बताती हैं?" }
+        options:
+          - { en: "Forty rupees", hi: "चालीस रुपये" }
+          - { en: "Thirty rupees", hi: "तीस रुपये" }
+          - { en: "Twenty rupees", hi: "बीस रुपये" }
+        answer: 1
+      - id: "kn-0596"
+        prompt: { en: "What else does Ravi buy?", hi: "रवि और क्या खरीदता है?" }
+        options:
+          - { en: "Onions", hi: "प्याज़" }
+          - { en: "Potatoes", hi: "आलू" }
+          - { en: "Fish", hi: "मछली" }
+        answer: 1
+      - id: "kn-0597"
+        prompt: { en: "In the end she sells the tomatoes for thirty rupees a kilo.", hi: "आखिर में वे टमाटर तीस रुपये किलो बेचती हैं।" }
+        answer: true
+  - id: "kn-ravi-04"
+    title: "फिर घर पर"
+    theme: "family"
+    sentences:
+      - text: "ರವಿ ಮನೆಗೆ ಬಂದಾಗ ಅಮ್ಮ ಕೇಳುತ್ತಾರೆ, “ಎಷ್ಟು ಆಯಿತು?”"
+        reading: "ravi manege bandāga amma kēḷuttāre, 'eṣṭu āyitu?'"
+        ipa: "raʋi maneɡe band̪aːɡa amma keːɭut̪t̪aːre eʂʈu aːjit̪u"
+      - text: "“ಟೊಮೆಟೊಗೆ ಅರವತ್ತು, ಈರುಳ್ಳಿಗೆ ಮೂವತ್ತು.”"
+        reading: "'ṭomeṭoge aravattu, īruḷḷige mūvattu.'"
+        ipa: "ʈomeʈoɡe araʋat̪t̪u iːruɭɭiɡe muːʋat̪t̪u"
+      - text: "ಅಮ್ಮನಿಗೆ ತುಂಬಾ ಖುಷಿ ಆಗುತ್ತದೆ."
+        reading: "ammanige tumbā khuṣi āguttade."
+        ipa: "ammaniɡe t̪umbaː kʰuʂi aːɡut̪t̪ad̪e"
+      - text: "“ಚೆನ್ನಾಗಿ ಚೌಕಾಸಿ ಮಾಡಿದೆ!”"
+        reading: "'cennāgi caukāsi māḍide!'"
+        ipa: "tʃennaːɡi tʃaukaːsi maːɖid̪e"
+      - text: "ರಾತ್ರಿ ಎಲ್ಲರೂ ಒಟ್ಟಿಗೆ ಊಟ ಮಾಡುತ್ತಾರೆ."
+        reading: "rātri ellarū oṭṭige ūṭa māḍuttāre."
+        ipa: "raːt̪ri ellaruː oʈʈiɡe uːʈa maːɖut̪t̪aːre"
+    glossary:
+      - word: "ಬಂದಾಗ"
+        modern: "ಬಂದಾಗ"
+        reading: "bandāga"
+        ipa: "band̪aːɡa"
+        meaning: { en: "when (he) came", hi: "जब (वह) आया" }
+        note: { en: "-ಆಗ (-āga), when", hi: "-ಆಗ (-āga), जब" }
+      - word: "ಆಯಿತು"
+        modern: "ಆಯಿತು"
+        reading: "āyitu"
+        ipa: "aːjit̪u"
+        meaning: { en: "it came to; it became", hi: "(दाम) हुआ; हो गया" }
+        note: { en: "in speech ಆಯ್ತು (āytu): ಎಷ್ಟು ಆಯ್ತು (eṣṭu āytu)?, how much did it come to?", hi: "बोलचाल में ಆಯ್ತು (āytu): ಎಷ್ಟು ಆಯ್ತು (eṣṭu āytu)?, कितने का हुआ?" }
+      - word: "ಖುಷಿ"
+        modern: "ಖುಷಿ"
+        reading: "khuṣi"
+        ipa: "kʰuʂi"
+        meaning: { en: "happiness; pleased", hi: "खुशी; खुश" }
+        note: { en: "ಅಮ್ಮನಿಗೆ ಖುಷಿ ಆಗುತ್ತದೆ (ammanige khuṣi āguttade): 'to mother happiness comes'", hi: "ಅಮ್ಮನಿಗೆ ಖುಷಿ ಆಗುತ್ತದೆ (ammanige khuṣi āguttade): ‘माँ को खुशी होती है’" }
+      - word: "ಚೌಕಾಸಿ"
+        modern: "ಚೌಕಾಸಿ"
+        reading: "caukāsi"
+        ipa: "tʃaukaːsi"
+        meaning: { en: "bargaining", hi: "मोल-भाव" }
+      - word: "ಒಟ್ಟಿಗೆ"
+        modern: "ಒಟ್ಟಿಗೆ"
+        reading: "oṭṭige"
+        ipa: "oʈʈiɡe"
+        meaning: { en: "together", hi: "साथ में" }
+    questions:
+      - id: "kn-0598"
+        prompt: { en: "How much did Ravi spend in all?", hi: "रवि ने कुल कितने रुपये खर्च किए?" }
+        options:
+          - { en: "Ninety rupees", hi: "नब्बे रुपये" }
+          - { en: "Sixty rupees", hi: "साठ रुपये" }
+          - { en: "A hundred rupees", hi: "सौ रुपये" }
+        answer: 1
+      - id: "kn-0599"
+        prompt: { en: "His mother is cross that he paid too much.", hi: "रवि के ज़्यादा पैसे दे आने पर उसकी माँ नाराज़ हैं।" }
+        answer: false

@@ -1,0 +1,43 @@
+schema: 1
+id: "kn-hi-reading-history"
+name: "पढ़ना: संग्रहालय का कार्ड"
+kind: "reading"
+language: { code: "kn", iso639_3: "kan", name: "Kannada", script: "kannada", tts: "kn-IN", icon: "ಕ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इस कोर्स के लिए लिखा गया कन्नड़ का एक पैसेज, जिसमें इसकी यूनिट तक सिखाए गए शब्द हैं (एक शासक के बारे में संग्रहालय का कार्ड)। अभी तक कन्नड़ बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "kn-museum-card"
+    title: "संग्रहालय का कार्ड"
+    sentences:
+      - text: "ಈ ರಾಜ ವೀರನಾಗಿದ್ದ."
+        reading: "ī rāja vīranāgidda."
+        ipa: "iː raːdʒa ʋiːranaːɡid̪d̪a"
+      - text: "ಅವನ ಅರಮನೆ ದೊಡ್ಡದಾಗಿತ್ತು."
+        reading: "avana aramane doḍḍadāgittu."
+        ipa: "aʋana aramane d̪oɖɖad̪aːɡit̪t̪u"
+      - text: "ಅವನ ಸೈನಿಕರು ಯುದ್ಧ ಮಾಡಿದರು."
+        reading: "avana sainikaru yuddha māḍidaru."
+        ipa: "aʋana sainikaru jud̪d̪ʱa maːɖid̪aru"
+      - text: "ಈ ಗೋಪುರ ಮೂರು ಶತಮಾನ ಹಳೆಯದು."
+        reading: "ī gōpura mūru śatamāna haḷeyadu."
+        ipa: "iː ɡoːpura muːru ʃat̪amaːna haɭejad̪u"
+      - text: "ಈಗ ಇದು ವಸ್ತುಸಂಗ್ರಹಾಲಯ."
+        reading: "īga idu vastusaṅgrahālaya."
+        ipa: "iːɡa id̪u ʋast̪usaŋɡrahaːlaja"
+    questions:
+      - id: "kn-9373"
+        prompt: { en: "What did the soldiers do?", hi: "सैनिकों ने क्या किया?" }
+        options:
+          - { en: "Fought a battle", hi: "युद्ध लड़ा" }
+          - { en: "Built a palace", hi: "महल बनाया" }
+          - { en: "Sang songs", hi: "गाने गाए" }
+        answer: 1
+      - id: "kn-9374"
+        prompt: { en: "The tower is three centuries old.", hi: "मीनार तीन सदी पुरानी है।" }
+        answer: true
+      - id: "kn-9375"
+        prompt: { en: "The palace was small.", hi: "महल छोटा था।" }
+        answer: false
