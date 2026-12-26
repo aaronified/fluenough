@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-adjectives-2"
+name: "पढ़ना: किराए का कमरा"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "किराए के कमरे का एक छोटा विज्ञापन, जिसमें इस यूनिट तक सिखाए गए वर्णन वाले शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-room-to-let"
+    title: "किराए के लिए कमरा"
+    sentences:
+      - text: "ஒரு சுத்தமான அறை இருக்கிறது."
+        reading: "oru cuttamāṉa aṟai irukkiṟatu."
+        ipa: "oɾu sut̪t̪amaːna arai iɾukkirat̪u"
+      - text: "அறை பெரியது, வசதியானது."
+        reading: "aṟai periyatu, vacatiyāṉatu."
+        ipa: "arai peɾijat̪u ʋasat̪ijaːnat̪u"
+      - text: "இது ஒரு அமைதியான தெரு."
+        reading: "itu oru amaitiyāṉa teru."
+        ipa: "it̪u oɾu amait̪ijaːna t̪eɾu"
+      - text: "பக்கத்தில் ஒரு பூங்கா இருக்கிறது."
+        reading: "pakkattil oru pūṅkā irukkiṟatu."
+        ipa: "pakkat̪t̪il oɾu puːŋkaː iɾukkirat̪u"
+    questions:
+      - id: "ta-9950"
+        prompt: { en: "What kind of street is it?", hi: "गली कैसी है?" }
+        options:
+          - { en: "A quiet street", hi: "शांत गली" }
+          - { en: "A noisy street", hi: "शोर वाली गली" }
+          - { en: "A narrow street", hi: "तंग गली" }
+        answer: 1
+      - id: "ta-9951"
+        prompt: { en: "What is near the room?", hi: "कमरे के पास क्या है?" }
+        options:
+          - { en: "A park", hi: "एक पार्क" }
+          - { en: "A temple", hi: "एक मंदिर" }
+          - { en: "A market", hi: "एक बाज़ार" }
+        answer: 1
+      - id: "ta-9952"
+        prompt: { en: "The room is small.", hi: "कमरा छोटा है।" }
+        answer: false

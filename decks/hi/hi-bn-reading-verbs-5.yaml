@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-verbs-5"
+name: "পড়া: বাড়া, নড়াচড়া আর ছোঁয়ার ক্রিয়া"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "একটা বাগান আর একটা রান্নাঘর নিয়ে দুটো ছোট লেখা। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-verbs5-garden"
+    title: "বাগানে"
+    theme: "verbs-5"
+    sentences:
+      - text: "पौधा तेज़ी से बढ़ रहा है, और हवा में झूल रहा है।"
+        reading: "paudhā tēzī sē baṛh rahā hai, aur havā mēm̐ jhūl rahā hai."
+        ipa: "pɔːd̪ʱaː t̪eːziː seː bəɽʱ rəɦaː ɦɛː ɔːr ɦəʋaː mẽː dʒʱuːl rəɦaː ɦɛː"
+      - text: "सुबह की धूप में फूल धीरे-धीरे खिल रहे हैं।"
+        reading: "subah kī dhūp mēm̐ phūl dhīrē-dhīrē khil rahē haim̐."
+        ipa: "sʊbəɦ kiː d̪ʱuːp mẽː pʰuːl d̪ʱiːreːd̪ʱiːreː kʰɪl rəɦeː ɦɛ̃ː"
+      - text: "तेल से पैर मलो और गरम पानी में भिगोओ।"
+        reading: "tēl sē pair malō aur garam pānī mēm̐ bhigōō."
+        ipa: "t̪eːl seː pɛːr məloː ɔːr ɡərəm paːniː mẽː bʱɪɡoːoː"
+      - text: "रोटी पलटो, वह भुन गई है।"
+        reading: "rōṭī palṭō, vah bhun gaī hai."
+        ipa: "roːʈiː pəlʈoː ʋəɦ bʱʊn ɡəiː ɦɛː"
+    questions:
+      - id: "hi-2809"
+        prompt: { en: "The plant is growing fast.", bn: "গাছটা তাড়াতাড়ি বাড়ছে।" }
+        answer: true
+      - id: "hi-2810"
+        prompt: { en: "What is done with oil?", bn: "তেল দিয়ে কী করা হয়?" }
+        options:
+          - { en: "Rubbing the feet", bn: "পা মালিশ" }
+          - { en: "Frying the bread", bn: "রুটি ভাজা" }
+        answer: 1
+      - id: "hi-2811"
+        prompt: { en: "The bread is not roasted.", bn: "রুটিটা সেঁকা হয়নি।" }
+        answer: false
+  - id: "hi-verbs5-street"
+    title: "রাস্তায়"
+    theme: "verbs-5"
+    sentences:
+      - text: "बाज़ झपटा और चूहा दबोच लिया।"
+        reading: "bāz jhapṭā aur cūhā dabōc liyā."
+        ipa: "baːz dʒʱəpʈaː ɔːr tʃuːɦaː d̪əboːtʃ lɪjaː"
+      - text: "कीमतें बढ़ गईं, पर कमाई नहीं बढ़ी।"
+        reading: "kīmtēm̐ baṛh gaīm̐, par kamāī nahīm̐ baṛhī."
+        ipa: "kiːmt̪ẽː bəɽʱ ɡəĩː pər kəmaːiː nəɦĩː bəɽʱiː"
+      - text: "बच्चे को झूला झुलाओ।"
+        reading: "baccē kō jhūlā jhulāō."
+        ipa: "bətʃtʃeː koː dʒʱuːlaː dʒʱʊlaːoː"
+      - text: "पानी सोख लो और दरवाज़ा बंद करो।"
+        reading: "pānī sōkh lō aur darvāzā band karō."
+        ipa: "paːniː soːkʰ loː ɔːr d̪ərʋaːzaː bənd̪ kəroː"
+    questions:
+      - id: "hi-2812"
+        prompt: { en: "The hawk seized the mouse.", bn: "বাজপাখিটা ইঁদুরটাকে খপ করে ধরেছে।" }
+        answer: true
+      - id: "hi-2813"
+        prompt: { en: "What did the child get on?", bn: "বাচ্চাটা কীসে চড়বে?" }
+        options:
+          - { en: "A swing", bn: "দোলনা" }
+          - { en: "A bicycle", bn: "সাইকেল" }
+        answer: 1
+      - id: "hi-2814"
+        prompt: { en: "Earnings have gone up with the prices.", bn: "দামের সঙ্গে আয়ও বেড়েছে।" }
+        answer: false

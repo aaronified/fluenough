@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-hi-reading-cinema"
+name: "पढ़ना: सिनेमा"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सिनेमा के शब्दों वाली एक छोटी फ़िल्म समीक्षा। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-film-review"
+    title: "फ़िल्म की समीक्षा"
+    sentences:
+      - text: "இது ஒரு நல்ல திரைப்படம்."
+        reading: "itu oru nalla tiraippaṭam."
+        ipa: "it̪u oɾu nalla t̪iɾaippaʈam"
+      - text: "கதாநாயகன் நடிப்பு அருமை."
+        reading: "katānāyakaṉ naṭippu arumai."
+        ipa: "kat̪aːnaːjakan naʈippu aɾumai"
+      - text: "பாடல்கள் நன்றாக இருக்கின்றன."
+        reading: "pāṭalkaḷ naṉṟāka irukkiṉṟaṉa."
+        ipa: "paːʈalkaɭ nanraːka iɾukkinrana"
+      - text: "வேடிக்கையான காட்சிகள் உண்டு."
+        reading: "vēṭikkaiyāṉa kāṭcikaḷ uṇṭu."
+        ipa: "ʋeːʈikkaijaːna kaːʈtʃikaɭ uɳʈu"
+      - text: "ஆனால் முடிவு எனக்குப் பிடிக்கவில்லை."
+        reading: "āṉāl muṭivu eṉakkup piṭikkavillai."
+        ipa: "aːnaːl muʈiʋu enakkup piʈikkaʋillai"
+    questions:
+      - id: "ta-5240"
+        prompt: { en: "What does the writer think of the film overall?", hi: "लेखक को पूरी फ़िल्म कैसी लगी?" }
+        options:
+          - { en: "It is good", hi: "अच्छी" }
+          - { en: "It is boring", hi: "उबाऊ" }
+          - { en: "It is frightening", hi: "डरावनी" }
+        answer: 1
+      - id: "ta-5241"
+        prompt: { en: "What does the writer praise about the hero?", hi: "लेखक हीरो की किस बात की तारीफ़ करते हैं?" }
+        options:
+          - { en: "The acting", hi: "अभिनय" }
+          - { en: "The singing", hi: "गायन" }
+          - { en: "The dancing", hi: "नाच" }
+        answer: 1
+      - id: "ta-5242"
+        prompt: { en: "What does the writer not like?", hi: "लेखक को क्या पसंद नहीं आया?" }
+        options:
+          - { en: "The ending", hi: "अंत" }
+          - { en: "The songs", hi: "गाने" }
+          - { en: "The scenes", hi: "दृश्य" }
+        answer: 1

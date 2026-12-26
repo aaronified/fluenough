@@ -1,0 +1,41 @@
+schema: 1
+id: "ta-bn-reading-hobbies"
+name: "পড়া: ক্লাবের পোস্টার"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "গান আর ক্রিকেট ম্যাচের খবর দেওয়া একটা ক্লাবের পোস্টার, এই ইউনিট পর্যন্ত শেখা শখের শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-club-poster"
+    title: "ক্লাবের পোস্টার"
+    sentences:
+      - text: "எங்கள் குழு சனி மாலை பாட்டு பாடுகிறது."
+        reading: "eṅkaḷ kuḻu caṉi mālai pāṭṭu pāṭukiṟatu."
+        ipa: "eŋkaɭ kuɻu sani maːlai paːʈʈu paːʈukirat̪u"
+      - text: "ஞாயிறு காலை கிரிக்கெட் போட்டி."
+        reading: "ñāyiṟu kālai kirikkeṭ pōṭṭi."
+        ipa: "ɲaːjiru kaːlai kiɾikkeʈ poːʈʈi"
+      - text: "நீங்களும் வாருங்கள்."
+        reading: "nīṅkaḷum vāruṅkaḷ."
+        ipa: "niːŋkaɭum ʋaːɾuŋkaɭ"
+    questions:
+      - id: "ta-9929"
+        prompt: { en: "Which game is played on Sunday?", bn: "রবিবার কোন খেলা হয়?" }
+        options:
+          - { en: "Cricket", bn: "ক্রিকেট" }
+          - { en: "Football", bn: "ফুটবল" }
+          - { en: "Chess", bn: "দাবা" }
+        answer: 1
+      - id: "ta-9930"
+        prompt: { en: "When does the group sing?", bn: "দলটা কখন গান গায়?" }
+        options:
+          - { en: "Saturday evening", bn: "শনিবার সন্ধেয়" }
+          - { en: "Sunday morning", bn: "রবিবার সকালে" }
+          - { en: "Friday night", bn: "শুক্রবার রাতে" }
+        answer: 1
+      - id: "ta-9931"
+        prompt: { en: "The match is in the evening.", bn: "ম্যাচটা সন্ধেবেলা।" }
+        answer: false

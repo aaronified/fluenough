@@ -1,0 +1,41 @@
+schema: 1
+id: "ta-hi-reading-hobbies"
+name: "पढ़ना: क्लब का पोस्टर"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "गायन और क्रिकेट मैच वाले एक क्लब का पोस्टर, जिसमें इस यूनिट तक सिखाए गए शौक़ के शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-club-poster"
+    title: "क्लब का पोस्टर"
+    sentences:
+      - text: "எங்கள் குழு சனி மாலை பாட்டு பாடுகிறது."
+        reading: "eṅkaḷ kuḻu caṉi mālai pāṭṭu pāṭukiṟatu."
+        ipa: "eŋkaɭ kuɻu sani maːlai paːʈʈu paːʈukirat̪u"
+      - text: "ஞாயிறு காலை கிரிக்கெட் போட்டி."
+        reading: "ñāyiṟu kālai kirikkeṭ pōṭṭi."
+        ipa: "ɲaːjiru kaːlai kiɾikkeʈ poːʈʈi"
+      - text: "நீங்களும் வாருங்கள்."
+        reading: "nīṅkaḷum vāruṅkaḷ."
+        ipa: "niːŋkaɭum ʋaːɾuŋkaɭ"
+    questions:
+      - id: "ta-9929"
+        prompt: { en: "Which game is played on Sunday?", hi: "रविवार को कौन-सा खेल खेला जाता है?" }
+        options:
+          - { en: "Cricket", hi: "क्रिकेट" }
+          - { en: "Football", hi: "फ़ुटबॉल" }
+          - { en: "Chess", hi: "शतरंज" }
+        answer: 1
+      - id: "ta-9930"
+        prompt: { en: "When does the group sing?", hi: "मंडली कब गाती है?" }
+        options:
+          - { en: "Saturday evening", hi: "शनिवार शाम" }
+          - { en: "Sunday morning", hi: "रविवार सुबह" }
+          - { en: "Friday night", hi: "शुक्रवार रात" }
+        answer: 1
+      - id: "ta-9931"
+        prompt: { en: "The match is in the evening.", hi: "मैच शाम को है।" }
+        answer: false

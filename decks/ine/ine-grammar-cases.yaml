@@ -1,0 +1,162 @@
+"schema": 1
+"id": "ine-grammar-cases"
+"part": "core"
+"kind": "rules"
+"language":
+  "code": "ine"
+  "iso639_3": "ine"
+  "name": "Proto-Indo-European"
+  "script": "latin"
+  "icon": "*"
+"license": "CC-BY-SA-4.0"
+"source": "en.wiktionary.org Proto-Indo-European reconstruction entries, their inflection tables (CC BY-SA 4.0), kaikki.org dump fetched 2026-12-25"
+"tags":
+- "grammar"
+- "unreviewed"
+"table":
+  "applies_to":
+    "pos":
+    - "noun"
+    "tags":
+    - "ine-thematic"
+  "slots":
+  - "gen-sg"
+  - "gen-pl"
+  - "abl-sg"
+  - "abl-pl"
+  - "dat-sg"
+  - "dat-pl"
+  - "loc-sg"
+  - "loc-pl"
+  - "ins-sg"
+  - "ins-pl"
+  "rows":
+  - "word": "ine-0114"
+    "forms":
+      "gen-sg": "wĺ̥kʷosyo"
+      "gen-pl": "wĺ̥kʷoHom"
+      "abl-sg": "wĺ̥kʷead"
+      "abl-pl":
+      - "wĺ̥kʷomos"
+      - "wĺ̥kʷobʰos"
+      "dat-sg": "wĺ̥kʷoey"
+      "dat-pl":
+      - "wĺ̥kʷomos"
+      - "wĺ̥kʷobʰos"
+      "loc-sg":
+      - "wĺ̥kʷey"
+      - "wĺ̥kʷoy"
+      "loc-pl": "wĺ̥kʷoysu"
+      "ins-sg": "wĺ̥kʷoh₁"
+      "ins-pl": "wĺ̥kʷōys"
+  - "word": "ine-0106"
+    "forms":
+      "gen-sg": "h₁éḱwosyo"
+      "gen-pl": "h₁éḱwoHom"
+      "abl-sg": "h₁éḱwead"
+      "abl-pl":
+      - "h₁éḱwomos"
+      - "h₁éḱwobʰos"
+      "dat-sg": "h₁éḱwoey"
+      "dat-pl":
+      - "h₁éḱwomos"
+      - "h₁éḱwobʰos"
+      "loc-sg":
+      - "h₁éḱwey"
+      - "h₁éḱwoy"
+      "loc-pl": "h₁éḱwoysu"
+      "ins-sg": "h₁éḱwoh₁"
+      "ins-pl": "h₁éḱwōys"
+  - "word": "ine-0272"
+    "forms":
+      "gen-sg": "deywósyo"
+      "gen-pl": "deywóHom"
+      "abl-sg": "deywéad"
+      "abl-pl":
+      - "deywómos"
+      - "deywóbʰos"
+      "dat-sg": "deywóey"
+      "dat-pl":
+      - "deywómos"
+      - "deywóbʰos"
+      "loc-sg":
+      - "deywéy"
+      - "deywóy"
+      "loc-pl": "deywóysu"
+      "ins-sg": "deywóh₁"
+      "ins-pl": "deywṓys"
+  - "word": "ine-0117"
+    "forms":
+      "gen-sg": "káprosyo"
+      "gen-pl": "káproHom"
+      "abl-sg": "kápread"
+      "abl-pl":
+      - "kápromos"
+      - "káprobʰos"
+      "dat-sg": "káproey"
+      "dat-pl":
+      - "kápromos"
+      - "káprobʰos"
+      "loc-sg":
+      - "káprey"
+      - "káproy"
+      "loc-pl": "káproysu"
+      "ins-sg": "káproh₁"
+      "ins-pl": "káprōys"
+  - "word": "ine-0118"
+    "forms":
+      "gen-sg": "táwrosyo"
+      "gen-pl": "táwroHom"
+      "abl-sg": "táwread"
+      "abl-pl":
+      - "táwromos"
+      - "táwrobʰos"
+      "dat-sg": "táwroey"
+      "dat-pl":
+      - "táwromos"
+      - "táwrobʰos"
+      "loc-sg":
+      - "táwrey"
+      - "táwroy"
+      "loc-pl": "táwroysu"
+      "ins-sg": "táwroh₁"
+      "ins-pl": "táwrōys"
+  - "word": "ine-0050"
+    "forms":
+      "gen-sg": "swéḱurosyo"
+      "gen-pl": "swéḱuroHom"
+      "abl-sg": "swéḱuread"
+      "abl-pl":
+      - "swéḱuromos"
+      - "swéḱurobʰos"
+      "dat-sg": "swéḱuroey"
+      "dat-pl":
+      - "swéḱuromos"
+      - "swéḱurobʰos"
+      "loc-sg":
+      - "swéḱurey"
+      - "swéḱuroy"
+      "loc-pl": "swéḱuroysu"
+      "ins-sg": "swéḱuroh₁"
+      "ins-pl": "swéḱurōys"
+"rules":
+- "id": "ine-rule-genitive"
+  "slots":
+  - "gen-sg"
+  - "gen-pl"
+- "id": "ine-rule-ablative"
+  "slots":
+  - "abl-sg"
+  - "abl-pl"
+- "id": "ine-rule-dative"
+  "slots":
+  - "dat-sg"
+  - "dat-pl"
+- "id": "ine-rule-locative"
+  "slots":
+  - "loc-sg"
+  - "loc-pl"
+- "id": "ine-rule-instrumental"
+  "slots":
+  - "ins-sg"
+  - "ins-pl"

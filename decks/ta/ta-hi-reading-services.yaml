@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-hi-reading-services"
+name: "पढ़ना: सेवाएँ"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सेवाओं के शब्दों वाला बैंक का एक छोटा फ़ॉर्म। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-bank-form"
+    title: "बैंक खाता खोलना"
+    sentences:
+      - text: "வங்கிக்கணக்குக்கு இந்தப் படிவம்."
+        reading: "vaṅkikkaṇakkukku intap paṭivam."
+        ipa: "ʋaŋkikkaɳakkukku int̪ap paʈiʋam"
+      - text: "இங்கே உங்கள் பெயரை எழுதுங்கள்."
+        reading: "iṅkē uṅkaḷ peyarai eḻutuṅkaḷ."
+        ipa: "iŋkeː uŋkaɭ pejaɾai eɻut̪uŋkaɭ"
+      - text: "பிறகு அசல் அட்டையைக் காட்டுங்கள்."
+        reading: "piṟaku acal aṭṭaiyaik kāṭṭuṅkaḷ."
+        ipa: "piraku asal aʈʈaijaik kaːʈʈuŋkaɭ"
+      - text: "முன்பணம் இல்லை."
+        reading: "muṉpaṇam illai."
+        ipa: "munpaɳam illai"
+      - text: "காசாளரிடம் படிவத்தை ஒப்படையுங்கள்."
+        reading: "kācāḷariṭam paṭivattai oppaṭaiyuṅkaḷ."
+        ipa: "kaːsaːɭaɾiʈam paʈiʋat̪t̪ai oppaʈaijuŋkaɭ"
+    questions:
+      - id: "ta-5218"
+        prompt: { en: "What is this form for?", hi: "यह फ़ॉर्म किस काम के लिए है?" }
+        options:
+          - { en: "A bank account", hi: "बैंक खाता" }
+          - { en: "A postal parcel", hi: "डाक पार्सल" }
+          - { en: "A tailor's order", hi: "दर्ज़ी का ऑर्डर" }
+        answer: 1
+      - id: "ta-5219"
+        prompt: { en: "What must you show?", hi: "आपको क्या दिखाना है?" }
+        options:
+          - { en: "The original card", hi: "असली कार्ड" }
+          - { en: "A cheque", hi: "चेक" }
+          - { en: "A stamp", hi: "डाक टिकट" }
+        answer: 1
+      - id: "ta-5220"
+        prompt: { en: "Who gets the form at the end?", hi: "आख़िर में फ़ॉर्म किसे मिलता है?" }
+        options:
+          - { en: "The cashier", hi: "कैशियर को" }
+          - { en: "The mechanic", hi: "मैकेनिक को" }
+          - { en: "The plumber", hi: "प्लंबर को" }
+        answer: 1
+      - id: "ta-5221"
+        prompt: { en: "An advance payment is needed.", hi: "पहले से कुछ पैसा जमा करना पड़ता है।" }
+        answer: false

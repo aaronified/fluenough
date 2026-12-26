@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-money"
+name: "पढ़ना: पैसा"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "कोई बैंक के काउंटर पर खाता खोलता है, और एक बिल और रसीद, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-at-the-bank"
+    title: "बैंक के काउंटर पर खाता खोलना"
+    theme: "money"
+    sentences:
+      - text: "আমি একটা নতুন অ্যাকাউন্ট খুলতে চাই।"
+        reading: "āmi ekoṭā notun êākāunṭ khulote cāi."
+        ipa: "ami ekoʈa not̪un ɔdʒakaunʈ kʰulot̪e tʃai"
+      - text: "কর্মী বললেন, প্রথমে একটা ফর্ম পূরণ করুন।"
+        reading: "kormi bôlolen, prôthome ekoṭā phôrm puron korun."
+        ipa: "kormi bɔlolen prɔt̪ʰome ekoʈa pʰɔrm puron korun"
+      - text: "আমি কিছু টাকা আমানত রাখব।"
+        reading: "āmi kichu ṭākā āmānot rākhob."
+        ipa: "ami kitʃʰu ʈaka amanot̪ rakʰob"
+      - text: "মাসে কিছু সঞ্চয় করতে চাই।"
+        reading: "māse kichu sôncoy kôrote cāi."
+        ipa: "mase kitʃʰu sɔntʃoj kɔrot̪e tʃai"
+      - text: "কার্ড আর চেকবই কবে পাব?"
+        reading: "kārḍ ār cekoboi kôbe pāb?"
+        ipa: "karɖ ar tʃekoboi kɔbe pab"
+    questions:
+      - id: "bn-4374"
+        prompt: { en: "The speaker wants to open a new account.", hi: "बोलने वाला नया खाता खोलना चाहता है।" }
+        answer: true
+      - id: "bn-4375"
+        prompt: { en: "What must the speaker fill in first?", hi: "बोलने वाले को पहले क्या भरना है?" }
+        options:
+          - { en: "A form", hi: "फ़ॉर्म" }
+          - { en: "A cheque", hi: "चेक" }
+        answer: 1
+      - id: "bn-4376"
+        prompt: { en: "What does the speaker plan to do each month?", hi: "बोलने वाला हर महीने क्या करना चाहता है?" }
+        options:
+          - { en: "Save some money", hi: "कुछ पैसे बचाना" }
+          - { en: "Spend all the money", hi: "सारे पैसे खर्च करना" }
+        answer: 1
+  - id: "bn-bill-and-receipt"
+    title: "एक बिल और रसीद"
+    theme: "money"
+    sentences:
+      - text: "বিদ্যুতের বিল এসেছে, মোট একশো পঞ্চাশ টাকা।"
+        reading: "bidduter bil eseche, moṭ ekośo pôncāś ṭākā."
+        ipa: "bid̪d̪ut̪er bil esetʃʰe moʈ ekoʃo pɔntʃaʃ ʈaka"
+      - text: "বিলটা দশ তারিখের মধ্যে দিতে হবে।"
+        reading: "biloṭā dôś tārikher moddhe dite hôbe."
+        ipa: "biloʈa d̪ɔʃ t̪arikʰer mod̪d̪ʱe d̪it̪e ɦɔbe"
+      - text: "আমি ব্যাংকে গিয়ে পেমেন্ট করলাম।"
+        reading: "āmi bêṅke giye pemenṭ kôrolām."
+        ipa: "ami bæŋke ɡije pemenʈ kɔrolam"
+      - text: "একটা রসিদ পেলাম।"
+        reading: "ekoṭā rosid pelām."
+        ipa: "ekoʈa rosid̪ pelam"
+      - text: "রসিদটা যত্ন করে রেখে দিলাম।"
+        reading: "rosidoṭā jôtno kôre rekhe dilām."
+        ipa: "rosid̪oʈa dʒɔt̪n kɔre rekʰe d̪ilam"
+    questions:
+      - id: "bn-4377"
+        prompt: { en: "The bill is for electricity.", hi: "बिल बिजली का है।" }
+        answer: true
+      - id: "bn-4378"
+        prompt: { en: "By what date must the bill be paid?", hi: "बिल किस तारीख तक भरना है?" }
+        options:
+          - { en: "The tenth", hi: "दस तारीख तक" }
+          - { en: "The first", hi: "पहली तारीख तक" }
+        answer: 1
+      - id: "bn-4379"
+        prompt: { en: "What did the speaker receive after paying?", hi: "भुगतान के बाद बोलने वाले को क्या मिला?" }
+        options:
+          - { en: "A receipt", hi: "रसीद" }
+          - { en: "A discount", hi: "छूट" }
+        answer: 1

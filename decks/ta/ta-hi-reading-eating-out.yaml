@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-hi-reading-eating-out"
+name: "पढ़ना: रेस्तराँ का बिल"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "रेस्तराँ का एक छोटा बिल, जिसमें इस यूनिट तक सिखाए गए बाहर खाने के शब्द और संख्याएँ हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-restaurant-bill"
+    title: "रेस्तराँ का बिल"
+    sentences:
+      - text: "ஒரு மீல்ஸ் ஐம்பது ரூபாய்."
+        reading: "oru mīls aimpatu rūpāy."
+        ipa: "oɾu miːls aimpat̪u ɾuːpaːj"
+      - text: "ஒரு தோசை முப்பது ரூபாய்."
+        reading: "oru tōcai muppatu rūpāy."
+        ipa: "oɾu t̪oːsai muppat̪u ɾuːpaːj"
+      - text: "ஒரு தேநீர் பத்து ரூபாய்."
+        reading: "oru tēnīr pattu rūpāy."
+        ipa: "oɾu t̪eːniːɾ pat̪t̪u ɾuːpaːj"
+      - text: "மொத்தம் தொண்ணூறு ரூபாய்."
+        reading: "mottam toṇṇūṟu rūpāy."
+        ipa: "mot̪t̪am t̪oɳɳuːru ɾuːpaːj"
+      - text: "நன்றி."
+        reading: "naṉṟi."
+        ipa: "nanri"
+    questions:
+      - id: "ta-9918"
+        prompt: { en: "How much is the whole bill?", hi: "पूरा बिल कितने का है?" }
+        options:
+          - { en: "Ninety rupees", hi: "नब्बे रुपये" }
+          - { en: "Eighty rupees", hi: "अस्सी रुपये" }
+          - { en: "One hundred rupees", hi: "सौ रुपये" }
+        answer: 1
+      - id: "ta-9919"
+        prompt: { en: "Which item costs thirty rupees?", hi: "कौन-सी चीज़ तीस रुपये की है?" }
+        options:
+          - { en: "The meal", hi: "थाली" }
+          - { en: "The dosa", hi: "डोसा" }
+          - { en: "The tea", hi: "चाय" }
+        answer: 2
+      - id: "ta-9920"
+        prompt: { en: "The tea costs fifty rupees.", hi: "चाय पचास रुपये की है।" }
+        answer: false

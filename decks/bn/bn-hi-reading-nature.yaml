@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-nature"
+name: "पढ़ना: प्रकृति"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-walk-by-the-river"
+    title: "शाम ढलते नदी किनारे की सैर"
+    theme: "nature"
+    sentences:
+      - text: "সূর্যাস্তের সময় আমরা নদীর তীরে হাঁটি।"
+        reading: "surjāster śômoy āmrā nodir tire hām̐ṭi."
+        ipa: "surdʒast̪er ʃɔmoj amra nod̪ir t̪ire ɦãʈi"
+      - text: "বাতাস খুব ঠান্ডা।"
+        reading: "bātāś khub ṭhānḍā."
+        ipa: "bat̪aʃ kʰub ʈʰanɖa"
+      - text: "আকাশে চাঁদ উঠেছে।"
+        reading: "ākāśe cām̐d uṭheche."
+        ipa: "akaʃe tʃãd̪ uʈʰetʃʰe"
+      - text: "জলে ঢেউ আছে।"
+        reading: "jôle ḍheu āche."
+        ipa: "dʒɔle ɖʱeu atʃʰe"
+      - text: "গাছে অনেক পাখি বসে।"
+        reading: "gāche ônek pākhi bôse."
+        ipa: "ɡatʃʰe ɔnek pakʰi bɔse"
+    questions:
+      - id: "bn-5512"
+        prompt: { en: "They walk by the river at sunrise.", hi: "वे सूरज उगते समय नदी के किनारे टहलते हैं।" }
+        answer: false
+      - id: "bn-5513"
+        prompt: { en: "What can be seen in the sky?", hi: "आसमान में क्या दिखता है?" }
+        options:
+          - { en: "The moon", hi: "चाँद" }
+          - { en: "A kite", hi: "पतंग" }
+        answer: 1
+      - id: "bn-5514"
+        prompt: { en: "There are birds in the trees.", hi: "पेड़ों पर पक्षी हैं।" }
+        answer: true
+  - id: "bn-park-signs"
+    title: "पार्क के बोर्ड"
+    theme: "nature"
+    sentences:
+      - text: "ফুল দেখো, তুলো না।"
+        reading: "phul dekho, tulo nā."
+        ipa: "pʰul d̪ekʰo t̪ulo na"
+      - text: "ঘাসে বসো না।"
+        reading: "ghāse bôso nā."
+        ipa: "ɡʱase bɔso na"
+      - text: "পাহাড়ি রাস্তায় ধীরে যাও।"
+        reading: "pāhāṛi rāstāy dhire jāo."
+        ipa: "paɦaɽi rast̪aj d̪ʱire dʒao"
+      - text: "এখানে ময়লা ফেলো না।"
+        reading: "ekhāne môylā phelo nā."
+        ipa: "ekʰane mɔjla pʰelo na"
+      - text: "নদীর জলে নামো না।"
+        reading: "nodir jôle nāmo nā."
+        ipa: "nod̪ir dʒɔle namo na"
+    questions:
+      - id: "bn-5515"
+        prompt: { en: "The sign says not to pick the flowers.", hi: "बोर्ड फूल न तोड़ने को कहता है।" }
+        answer: true
+      - id: "bn-5516"
+        prompt: { en: "What should people do on the hill road?", hi: "पहाड़ी रास्ते पर लोगों को क्या करना चाहिए?" }
+        options:
+          - { en: "Go slowly", hi: "धीरे चलना" }
+          - { en: "Run fast", hi: "तेज़ दौड़ना" }
+        answer: 1
+      - id: "bn-5517"
+        prompt: { en: "The sign says people may sit on the grass.", hi: "बोर्ड पर लिखा है कि लोग घास पर बैठ सकते हैं।" }
+        answer: false

@@ -1,0 +1,53 @@
+schema: 1
+id: "hi-bn-reading-who-is-who"
+name: "পড়া: কে কে"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "পরিবার আর বন্ধুদের নিয়ে দুটো ছোট অনুচ্ছেদ, সর্বনাম আর মানুষ বোঝানো শব্দের ইউনিটের সর্বনামগুলো দিয়ে। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-who-is-who"
+    title: "কে কে"
+    theme: "pronouns"
+    sentences:
+      - text: "यह मेरी माँ है।"
+        reading: "yah mērī mām̐ hai."
+      - text: "वह मेरे पिता हैं।"
+        reading: "vah mērē pitā haim̐."
+    questions:
+      - id: "hi-0773"
+        prompt: { en: "In the first sentence, who is the speaker talking about?", bn: "প্রথম বাক্যে বক্তা কার কথা বলছেন?" }
+        options:
+          - { en: "Their mother", bn: "নিজের মায়ের" }
+          - { en: "Their father", bn: "নিজের বাবার" }
+        answer: 1
+      - id: "hi-0774"
+        prompt: { en: "In the second sentence, who is the speaker talking about?", bn: "দ্বিতীয় বাক্যে বক্তা কার কথা বলছেন?" }
+        options:
+          - { en: "Their mother", bn: "নিজের মায়ের" }
+          - { en: "Their father", bn: "নিজের বাবার" }
+        answer: 2
+  - id: "hi-seating-chart"
+    title: "বসার তালিকা"
+    theme: "pronouns"
+    sentences:
+      - text: "मैं और तुम दोस्त हैं।"
+        reading: "maim̐ aur tum dōst haim̐."
+      - text: "वे हमारे पड़ोसी हैं।"
+        reading: "vē hamārē paṛōsī haim̐."
+    questions:
+      - id: "hi-0775"
+        prompt: { en: "The first sentence says the speaker and 'you' are...", bn: "প্রথম বাক্য অনুযায়ী, বক্তা আর ‘তুমি’ হল…" }
+        options:
+          - { en: "Friends", bn: "বন্ধু" }
+          - { en: "Neighbours", bn: "পড়শি" }
+        answer: 1
+      - id: "hi-0776"
+        prompt: { en: "Who are 'they' in the second sentence?", bn: "দ্বিতীয় বাক্যে ‘ওরা’ কারা?" }
+        options:
+          - { en: "Our friends", bn: "আমাদের বন্ধু" }
+          - { en: "Our neighbours", bn: "আমাদের পড়শি" }
+        answer: 2

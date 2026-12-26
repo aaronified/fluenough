@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-calendar"
+name: "पढ़ना: दीवार का कैलेंडर"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दीवार का एक कैलेंडर, जिस पर एक जन्मदिन और एक छुट्टी लिखी है, इस यूनिट तक सिखाए गए कैलेंडर के शब्दों के साथ। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-wall-calendar"
+    title: "दीवार का कैलेंडर"
+    sentences:
+      - text: "இது காலண்டர்."
+        reading: "itu kālaṇṭar."
+        ipa: "it̪u kaːlaɳʈaɾ"
+      - text: "இன்று திங்கள்."
+        reading: "iṉṟu tiṅkaḷ."
+        ipa: "inru t̪iŋkaɭ"
+      - text: "வெள்ளி தம்பிக்குப் பிறந்தநாள்."
+        reading: "veḷḷi tampikkup piṟantanāḷ."
+        ipa: "ʋeɭɭi t̪ampikkup pirant̪anaːɭ"
+      - text: "அடுத்த வாரம் விடுமுறை."
+        reading: "aṭutta vāram viṭumuṟai."
+        ipa: "aʈut̪t̪a ʋaːɾam ʋiʈumurai"
+    questions:
+      - id: "ta-9906"
+        prompt: { en: "On which day is the younger brother's birthday?", hi: "छोटे भाई का जन्मदिन किस दिन है?" }
+        options:
+          - { en: "Monday", hi: "सोमवार" }
+          - { en: "Friday", hi: "शुक्रवार" }
+          - { en: "Sunday", hi: "रविवार" }
+        answer: 2
+      - id: "ta-9907"
+        prompt: { en: "What is next week?", hi: "अगले हफ़्ते क्या है?" }
+        options:
+          - { en: "A holiday", hi: "छुट्टी" }
+          - { en: "An exam", hi: "परीक्षा" }
+          - { en: "A festival", hi: "त्योहार" }
+        answer: 1
+      - id: "ta-9908"
+        prompt: { en: "Today is Monday.", hi: "आज सोमवार है।" }
+        answer: true

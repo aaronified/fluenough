@@ -1,0 +1,48 @@
+schema: 1
+id: "ta-bn-reading-agriculture"
+name: "পড়া: চাষবাস"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "চাষবাসের শব্দ দিয়ে বানানো বাজারদরের ছোট একটা কাল্পনিক তালিকা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-market-prices"
+    title: "বাজারদর"
+    sentences:
+      - text: "இன்று சந்தையில் நெல் ஒரு கிலோ இருபது ரூபாய்."
+        reading: "iṉṟu cantaiyil nel oru kilō irupatu rūpāy."
+        ipa: "inru sant̪aijil nel oɾu kiloː iɾupat̪u ɾuːpaːj"
+      - text: "கோதுமை ஒரு கிலோ முப்பது ரூபாய்."
+        reading: "kōtumai oru kilō muppatu rūpāy."
+        ipa: "koːt̪umai oɾu kiloː muppat̪u ɾuːpaːj"
+      - text: "நிலக்கடலை விலை உயர்வு."
+        reading: "nilakkaṭalai vilai uyarvu."
+        ipa: "nilakkaʈalai ʋilai ujaɾʋu"
+      - text: "உழவர்கள் நாளை அறுவடை செய்கிறார்கள்."
+        reading: "uḻavarkaḷ nāḷai aṟuvaṭai ceykiṟārkaḷ."
+        ipa: "uɻaʋaɾkaɭ naːɭai aruʋaʈai sejkiraːɾkaɭ"
+    questions:
+      - id: "ta-5237"
+        prompt: { en: "How much is a kilo of paddy today?", bn: "আজ এক কিলো ধানের দাম কত?" }
+        options:
+          - { en: "Twenty rupees", bn: "কুড়ি টাকা" }
+          - { en: "Thirty rupees", bn: "তিরিশ টাকা" }
+          - { en: "Ten rupees", bn: "দশ টাকা" }
+        answer: 1
+      - id: "ta-5238"
+        prompt: { en: "Which price has gone up?", bn: "কোনটার দাম বেড়েছে?" }
+        options:
+          - { en: "Groundnut", bn: "চিনাবাদাম" }
+          - { en: "Paddy", bn: "ধান" }
+          - { en: "Wheat", bn: "গম" }
+        answer: 1
+      - id: "ta-5239"
+        prompt: { en: "When are the farmers harvesting?", bn: "চাষিরা কবে ফসল কাটবেন?" }
+        options:
+          - { en: "Tomorrow", bn: "আগামীকাল" }
+          - { en: "Today", bn: "আজ" }
+          - { en: "Next year", bn: "সামনের বছর" }
+        answer: 1

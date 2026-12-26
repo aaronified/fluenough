@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-bn-reading-news"
+name: "পড়া: খবর"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "খবরের শব্দ দিয়ে লেখা কয়েকটা ছোট কাল্পনিক শিরোনামের তালিকা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-headline-list"
+    title: "শিরোনামের তালিকা"
+    sentences:
+      - text: "நேற்று இரவு ஒரு கடையில் தீ."
+        reading: "nēṟṟu iravu oru kaṭaiyil tī."
+        ipa: "neːrru iɾaʋu oɾu kaʈaijil t̪iː"
+      - text: "காயம் இல்லை."
+        reading: "kāyam illai."
+        ipa: "kaːjam illai"
+      - text: "சந்தையில் காய்கறி விலை உயர்வு."
+        reading: "cantaiyil kāykaṟi vilai uyarvu."
+        ipa: "sant̪aijil kaːjkari ʋilai ujaɾʋu"
+      - text: "நாளை ஊரில் பெரிய மாநாடு."
+        reading: "nāḷai ūril periya mānāṭu."
+        ipa: "naːɭai uːɾil peɾija maːnaːʈu"
+      - text: "நிருபர் மக்களிடம் பேட்டி எடுக்கிறார்."
+        reading: "nirupar makkaḷiṭam pēṭṭi eṭukkiṟār."
+        ipa: "niɾupaɾ makkaɭiʈam peːʈʈi eʈukkiraːɾ"
+    questions:
+      - id: "ta-5207"
+        prompt: { en: "What happened last night?", bn: "গত রাতে কী হয়েছে?" }
+        options:
+          - { en: "A fire in a shop", bn: "একটা দোকানে আগুন" }
+          - { en: "An earthquake", bn: "ভূমিকম্প" }
+          - { en: "A strike", bn: "ধর্মঘট" }
+        answer: 1
+      - id: "ta-5208"
+        prompt: { en: "Was anyone hurt?", bn: "কেউ কি আহত হয়েছেন?" }
+        options:
+          - { en: "No, there was no injury", bn: "না, কেউ আহত হননি" }
+          - { en: "Yes, one person", bn: "হ্যাঁ, একজন" }
+          - { en: "Yes, many people", bn: "হ্যাঁ, অনেকে" }
+        answer: 1
+      - id: "ta-5209"
+        prompt: { en: "When is the conference?", bn: "সম্মেলনটা কবে?" }
+        options:
+          - { en: "Tomorrow", bn: "আগামীকাল" }
+          - { en: "Yesterday", bn: "গতকাল" }
+          - { en: "Today", bn: "আজ" }
+        answer: 1
+      - id: "ta-5210"
+        prompt: { en: "The price of vegetables has gone down.", bn: "সবজির দাম কমেছে।" }
+        answer: false

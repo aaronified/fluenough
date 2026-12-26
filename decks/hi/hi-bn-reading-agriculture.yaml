@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-agriculture"
+name: "পড়া: চাষবাস"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "একজন চাষির সারা বছর, আর সমবায় সমিতির একটা ছোট বার্তা। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-agriculture-village"
+    title: "চাষের খেতে এক বছর"
+    theme: "agriculture"
+    sentences:
+      - text: "किसान सुबह हल लेकर खेत जाता है।"
+        reading: "kisān subah hal lēkar khēt jātā hai."
+        ipa: "kɪsaːn sʊbəɦ ɦəl leːkər kʰeːt̪ dʒaːt̪aː ɦɛː"
+      - text: "बुवाई जुलाई में होती है और कटाई अप्रैल में।"
+        reading: "buvāī julāī mēm̐ hōtī hai aur kaṭāī aprail mēm̐."
+        ipa: "bʊʋaːiː dʒʊlaːiː mẽː ɦoːt̪iː ɦɛː ɔːr kəʈaːiː əprɛːl mẽː"
+      - text: "सिंचाई के लिए नहर का पानी लेते हैं।"
+        reading: "siñcāī kē liē nahar kā pānī lētē haim̐."
+        ipa: "sɪɲtʃaːiː keː lɪeː nəɦər kaː paːniː leːt̪eː ɦɛ̃ː"
+      - text: "गेहूँ और सरसों की उपज इस साल अच्छी है।"
+        reading: "gēhūm̐ aur sarsōm̐ kī upaj is sāl acchī hai."
+        ipa: "ɡeːɦũː ɔːr sərsõː kiː ʊpədʒ ɪs saːl ətʃtʃʰiː ɦɛː"
+    questions:
+      - id: "hi-2414"
+        prompt: { en: "The farmer goes to the field in the morning.", bn: "চাষি সকালে খেতে যান।" }
+        answer: true
+      - id: "hi-2415"
+        prompt: { en: "When is the sowing?", bn: "বীজ বোনা হয় কখন?" }
+        options:
+          - { en: "July", bn: "জুলাই মাসে" }
+          - { en: "April", bn: "এপ্রিল মাসে" }
+        answer: 1
+      - id: "hi-2416"
+        prompt: { en: "The harvest is in July.", bn: "ফসল কাটা হয় জুলাই মাসে।" }
+        answer: false
+  - id: "hi-agriculture-note"
+    title: "সমবায় সমিতির একটা বার্তা"
+    theme: "agriculture"
+    sentences:
+      - text: "खाद और बीज सहकारी समिति में मिलेंगे।"
+        reading: "khād aur bīj sahkārī samiti mēm̐ milēṅgē."
+        ipa: "kʰaːd̪ ɔːr biːdʒ səɦkaːriː səmɪt̪ɪ mẽː mɪleːŋɡeː"
+      - text: "ट्रैक्टर का किराया प्रति घंटा है।"
+        reading: "ṭraikṭar kā kirāyā prati ghaṇṭā hai."
+        ipa: "ʈrɛːkʈər kaː kɪraːjaː prət̪ɪ ɡʱəɳʈaː ɦɛː"
+      - text: "बाजरा और ज्वार सूखे इलाकों के लिए अच्छे हैं।"
+        reading: "bājrā aur jvār sūkhē ilākōm̐ kē liē acchē haim̐."
+        ipa: "baːdʒraː ɔːr dʒʋaːr suːkʰeː ɪlaːkõː keː lɪeː ətʃtʃʰeː ɦɛ̃ː"
+      - text: "कपास की नई फ़सल के लिए मंडी में बात करो।"
+        reading: "kapās kī naī fasal kē liē maṇḍī mēm̐ bāt karō."
+        ipa: "kəpaːs kiː nəiː fəsəl keː lɪeː məɳɖiː mẽː baːt̪ kəroː"
+    questions:
+      - id: "hi-2417"
+        prompt: { en: "Seeds and manure can be had at the co-operative.", bn: "বীজ আর সার সমবায় সমিতিতে পাওয়া যায়।" }
+        answer: true
+      - id: "hi-2418"
+        prompt: { en: "Which grains suit dry areas?", bn: "শুকনো এলাকার জন্য কোন ফসল ভালো?" }
+        options:
+          - { en: "Millet and sorghum", bn: "বাজরা আর জোয়ার" }
+          - { en: "Wheat and rice", bn: "গম আর ধান" }
+        answer: 1
+      - id: "hi-2419"
+        prompt: { en: "The tractor is rented per day.", bn: "ট্র্যাক্টরের ভাড়া দিন হিসেবে।" }
+        answer: false

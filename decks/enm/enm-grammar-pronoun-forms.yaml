@@ -1,0 +1,97 @@
+"schema": 1
+"id": "enm-grammar-pronoun-forms"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "enm"
+  "iso639_3": "enm"
+  "name": "Middle English"
+  "script": "latin"
+  "icon": "E"
+"license": "CC-BY-SA-4.0"
+"source": "en.wikipedia.org, \"Middle English\" (CC BY-SA), read 2026-12-25, Pronouns; en.wiktionary.org Middle English entries (CC BY-SA), kaikki.org dump fetched 2026-12-25."
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "slots":
+    - "subject"
+    - "object"
+    - "genitive"
+    - "possessive"
+  "entries":
+    - "lemma": "I"
+      "key": "i"
+      "forms":
+        "subject": "I"
+        "object": "me"
+        "genitive": "min"
+        "possessive":
+          - "mi"
+          - "min"
+    - "lemma": "þou"
+      "key": "thou"
+      "forms":
+        "subject": "þou"
+        "object": "þe"
+        "genitive": "þin"
+        "possessive":
+          - "þi"
+          - "þin"
+    - "lemma": "he"
+      "key": "he"
+      "forms":
+        "subject": "he"
+        "object":
+          - "him"
+          - "hine"
+        "genitive":
+          - "his"
+          - "hisen"
+        "possessive": "his"
+    - "lemma": "sche"
+      "key": "sche"
+      "forms":
+        "subject": "sche"
+        "object": "hire"
+        "genitive": "hire"
+        "possessive": null
+    - "lemma": "hit"
+      "key": "hit"
+      "forms":
+        "subject": "hit"
+        "object": "hit"
+        "genitive":
+          - "hit"
+          - "his"
+        "possessive":
+          - "hit"
+          - "his"
+    - "lemma": "we"
+      "key": "we"
+      "forms":
+        "subject": "we"
+        "object":
+          - "us"
+          - "we"
+        "genitive": "oure"
+        "possessive": null
+    - "lemma": "ye"
+      "key": "ye"
+      "forms":
+        "subject": "ye"
+        "object": "yow"
+        "genitive":
+          - "youres"
+          - "youren"
+        "possessive": "your"
+    - "lemma": "þei"
+      "key": "thei"
+      "forms":
+        "subject": "þei"
+        "object": "þem"
+        "genitive":
+          - "þeires"
+          - "þeiren"
+        "possessive": "þeir"

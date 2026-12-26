@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-bn-reading-weather"
+name: "পড়া: আবহাওয়ার বার্তা"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "আবহাওয়া নিয়ে ছোট একটা বার্তা, এই ইউনিট পর্যন্ত শেখা আবহাওয়ার শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-weather-message"
+    title: "আবহাওয়া নিয়ে বার্তা"
+    sentences:
+      - text: "இன்று மேகமூட்டம்."
+        reading: "iṉṟu mēkamūṭṭam."
+        ipa: "inru meːkamuːʈʈam"
+      - text: "நாளை காலை மழை பெய்யும்."
+        reading: "nāḷai kālai maḻai peyyum."
+        ipa: "naːɭai kaːlai maɻai pejjum"
+      - text: "மாலையில் வெயில்."
+        reading: "mālaiyil veyil."
+        ipa: "maːlaijil ʋejil"
+      - text: "இரவில் ரொம்ப குளிர்."
+        reading: "iravil rompa kuḷir."
+        ipa: "iɾaʋil ɾompa kuɭiɾ"
+      - text: "குடை எடுத்துப் போ."
+        reading: "kuṭai eṭuttup pō."
+        ipa: "kuʈai eʈut̪t̪up poː"
+    questions:
+      - id: "ta-9903"
+        prompt: { en: "When will it rain?", bn: "বৃষ্টি কখন হবে?" }
+        options:
+          - { en: "Tomorrow morning", bn: "আগামীকাল সকালে" }
+          - { en: "Tomorrow evening", bn: "আগামীকাল সন্ধেয়" }
+          - { en: "Tomorrow night", bn: "আগামীকাল রাতে" }
+        answer: 1
+      - id: "ta-9904"
+        prompt: { en: "What should you take with you?", bn: "সঙ্গে কী নেওয়া উচিত?" }
+        options:
+          - { en: "A coat", bn: "কোট" }
+          - { en: "An umbrella", bn: "ছাতা" }
+          - { en: "A hat", bn: "টুপি" }
+        answer: 2
+      - id: "ta-9905"
+        prompt: { en: "It is very cold at night.", bn: "রাতে খুব ঠান্ডা।" }
+        answer: true

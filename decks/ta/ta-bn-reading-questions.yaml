@@ -1,0 +1,50 @@
+schema: 1
+id: "ta-bn-reading-questions"
+name: "পড়া: প্রশ্নের কার্ড"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "উত্তর-সহ ছোট কয়েকটা প্রশ্নের কার্ড, প্রশ্নবাচক শব্দ আর হ্যাঁ-না প্রশ্নের বিভক্তি দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-question-cards"
+    title: "প্রশ্নের কার্ড"
+    sentences:
+      - text: "இது என்ன?"
+        reading: "itu eṉṉa?"
+        ipa: "it̪u enna"
+      - text: "இது வீடு."
+        reading: "itu vīṭu."
+        ipa: "it̪u ʋiːʈu"
+      - text: "வீடு பெரியது, இல்லையா?"
+        reading: "vīṭu periyatu, illaiyā?"
+        ipa: "ʋiːʈu peɾijat̪u illaijaː"
+      - text: "ஆம், பெரியது."
+        reading: "ām, periyatu."
+        ipa: "aːm peɾijat̪u"
+      - text: "தண்ணீர் எங்கே?"
+        reading: "taṇṇīr eṅkē?"
+        ipa: "t̪aɳɳiːɾ eŋkeː"
+      - text: "ஒரு நிமிடம்."
+        reading: "oru nimiṭam."
+        ipa: "oɾu nimiʈam"
+    questions:
+      - id: "ta-9700"
+        prompt: { en: "Which thing is called big?", bn: "কোন জিনিসটাকে বড় বলা হয়েছে?" }
+        options:
+          - { en: "The water", bn: "জল" }
+          - { en: "The house", bn: "বাড়ি" }
+          - { en: "The question", bn: "প্রশ্ন" }
+        answer: 2
+      - id: "ta-9701"
+        prompt: { en: "What is the answer to the question about the water?", bn: "জল নিয়ে প্রশ্নটার উত্তর কী?" }
+        options:
+          - { en: "Thank you", bn: "ধন্যবাদ" }
+          - { en: "Goodbye", bn: "আবার দেখা হবে" }
+          - { en: "Please wait a moment", bn: "একটু অপেক্ষা করুন" }
+        answer: 3
+      - id: "ta-9702"
+        prompt: { en: "The speaker agrees that the thing is big.", bn: "বক্তা মেনে নিচ্ছেন যে জিনিসটা বড়।" }
+        answer: true

@@ -19,6 +19,12 @@ Facets a deck builder doubts, for a Lojban reviewer. See [README](README.md). Ro
 | course-wide | jbo-culture-1..4 | meaning: word glosses are the first English Wiktionary sense of the written word; compounds with no page have none | Sonnet builder (jbo culture) | 2026-12-23 |
 | unit-level | jbo-situations | unit: the choice of cards for each situation sheet was made by the builder; confirm they fit | Sonnet builder (jbo culture) | 2026-12-23 |
 | unit-level | recommendations-jbo | unit: that each Lojban version exists is taken from English Wikipedia's Lojban article; no version was opened or checked | Sonnet builder (jbo culture) | 2026-12-23 |
+| unit-level | grammar | [jbo-grammar-* (21 grammar decks)] rules: each deck's rule is a paraphrase of English Wikipedia "Lojban grammar" (CC BY-SA), not checked against The Complete Lojban Language (Wikibooks was refused by the agent proxy); confirm each rule is stated correctly | Haiku deck builder (jbo gaps) | 2026-12-25 |
+| unit-level | grammar | [jbo-grammar-*] examples: each sentence is a Tatoeba jbo-eng pair (CC BY 2.0 FR) using only words taught earlier on the path; the English is Tatoeba's translation, which can be loose about the grammar point; confirm each shows its topic | Haiku deck builder (jbo gaps) | 2026-12-25 |
+| unit-level | grammar | [jbo-grammar-brivla-shape, jbo-grammar-cmavo-shape] shape: the examples are chosen by shape (CVCCV or CCVCV for gismu; CV or CVV for cmavo) from words taught earlier; confirm the shape rule and the words | Haiku deck builder (jbo gaps) | 2026-12-25 |
+| unit-level | grammar | [jbo-grammar-tanru] tanru: the examples are two adjacent gismu from words taught earlier; the English is Tatoeba's and may not name the tanru; confirm | Haiku deck builder (jbo gaps) | 2026-12-25 |
+| unit-level | grammar | [jbo-grammar-evidentials] evidentials: the rule's glosses for ti'e, ba'acu'i and pe'i are the article's, and no example shows ba'acu'i; the Tatoeba translations may not show the evidential meaning; confirm | Haiku deck builder (jbo gaps) | 2026-12-25 |
+| unit-level | grammar | [jbo-grammar-compound-tenses] compound tenses: examples are Tatoeba sentences with two or more tense words together (pu zu, pu zi, pu ba, ba zi, puzi, ze'a pu); confirm | Haiku deck builder (jbo gaps) | 2026-12-25 |
 
 | card id | unit | facet | concern (optional) | raised by | date |
 |---|---|---|---|---|---|

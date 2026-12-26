@@ -19,8 +19,7 @@
 #
 # From the scheme, for this language: Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Rajasthani.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks: the validator takes only written decks there.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
@@ -29,7 +28,10 @@ id: "raj-path"
 language: "raj"
 description: "Rajasthani: the planned path to B1. Written so far: the phrasebook, the first words and word units from Wiktionary's Marwari, Mewari and Dhundhari entries and the Wikivoyage phrasebook."
 genders: ["m", "f"]
-alphabet: []
+alphabet:
+  - "raj-script-letters"
+  - "raj-script-conjuncts"
+  - "raj-script-accent-marks"
 units:
   - decks: ["raj-phrasebook", "raj-first-words", "*"]
     words: 39
@@ -59,17 +61,20 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Rajasthani on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Rajasthani on the theme numbers 1 to 20" } }
-  - planned: { id: "raj-script-letters", grammar: ["devanagari-letters"] }
+  - decks: ["raj-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Rajasthani showing devanagari letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Rajasthani showing devanagari letters" } }
-  - planned: { id: "raj-script-conjuncts", grammar: ["conjunct-letters"] }
+  - decks: ["raj-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "script-conjuncts-heard", text: { "en": "A short spoken passage in Rajasthani showing conjunct letters" } }
     reading_passages:
       - { id: "script-conjuncts-text", text: { "en": "A short written text in Rajasthani showing conjunct letters" } }
-  - planned: { id: "raj-script-accent-marks", grammar: ["accent-marks"] }
+  - decks: ["raj-script-accent-marks"]
+    words: 0
     listening_passages:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Rajasthani showing accent marks" } }
     reading_passages:

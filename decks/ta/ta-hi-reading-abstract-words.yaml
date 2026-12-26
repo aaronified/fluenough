@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-hi-reading-abstract-words"
+name: "पढ़ना: भाववाचक शब्द"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "यूनिट के भाववाचक शब्दों वाला अख़बार का एक छोटा विचार-कॉलम। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-opinion-column"
+    title: "एक विचार-कॉलम"
+    sentences:
+      - text: "முயற்சி செய்தால் வெற்றி கிடைக்கும்."
+        reading: "muyaṟci ceytāl veṟṟi kiṭaikkum."
+        ipa: "mujarsi sejt̪aːl ʋerri kiʈaikkum"
+      - text: "சோம்பல் நல்லது இல்லை."
+        reading: "cōmpal nallatu illai."
+        ipa: "soːmpal nallat̪u illai"
+      - text: "பணிவு ஒரு நல்ல பண்பு."
+        reading: "paṇivu oru nalla paṇpu."
+        ipa: "paɳiʋu oɾu nalla paɳpu"
+      - text: "பேராசை துன்பத்தில் முடிகிறது."
+        reading: "pērācai tuṉpattil muṭikiṟatu."
+        ipa: "peːɾaːsai t̪unpat̪t̪il muʈikirat̪u"
+      - text: "அறிவும் வேண்டும், நல்ல மனமும் வேண்டும்."
+        reading: "aṟivum vēṇṭum, nalla maṉamum vēṇṭum."
+        ipa: "ariʋum ʋeːɳʈum nalla manamum ʋeːɳʈum"
+    questions:
+      - id: "ta-5277"
+        prompt: { en: "What does the writer say success needs?", hi: "लेखक के मुताबिक़ सफलता के लिए क्या ज़रूरी है?" }
+        options:
+          - { en: "Effort", hi: "मेहनत" }
+          - { en: "Luck", hi: "क़िस्मत" }
+          - { en: "Money", hi: "पैसा" }
+        answer: 1
+      - id: "ta-5278"
+        prompt: { en: "Which quality does the writer call good?", hi: "लेखक किस गुण को अच्छा बताते हैं?" }
+        options:
+          - { en: "Humility", hi: "विनम्रता" }
+          - { en: "Greed", hi: "लालच" }
+          - { en: "Laziness", hi: "आलस" }
+        answer: 1
+      - id: "ta-5279"
+        prompt: { en: "What does greed bring?", hi: "लालच से क्या मिलता है?" }
+        options:
+          - { en: "Suffering", hi: "दुख" }
+          - { en: "Pleasure", hi: "सुख" }
+          - { en: "Fame", hi: "नाम और शोहरत" }
+        answer: 1
+      - id: "ta-5280"
+        prompt: { en: "The writer thinks knowledge alone is enough.", hi: "लेखक के हिसाब से सिर्फ़ ज्ञान काफ़ी है।" }
+        answer: false

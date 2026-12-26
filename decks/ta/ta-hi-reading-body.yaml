@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-body"
+name: "पढ़ना: सेहत का पोस्टर"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सेहत के कुछ नुस्ख़ों वाला एक छोटा पोस्टर, जिसमें चेहरे और बालों के शब्द और सीधा आदेश वाला रूप है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-exercise-poster"
+    title: "सेहत का पोस्टर"
+    sentences:
+      - text: "தண்ணீர் நிறைய குடி."
+        reading: "taṇṇīr niṟaiya kuṭi."
+        ipa: "t̪aɳɳiːɾ niraija kuʈi"
+      - text: "முகம் கழுவு."
+        reading: "mukam kaḻuvu."
+        ipa: "mukam kaɻuʋu"
+      - text: "முடி கழுவு."
+        reading: "muṭi kaḻuvu."
+        ipa: "muʈi kaɻuʋu"
+      - text: "நிறைய தூங்கு."
+        reading: "niṟaiya tūṅku."
+        ipa: "niraija t̪uːŋku"
+    questions:
+      - id: "ta-9756"
+        prompt: { en: "What should you wash first?", hi: "सबसे पहले क्या धोना है?" }
+        options:
+          - { en: "The hands", hi: "हाथ" }
+          - { en: "The face", hi: "चेहरा" }
+          - { en: "The neck", hi: "गर्दन" }
+        answer: 2
+      - id: "ta-9757"
+        prompt: { en: "Besides drinking water, what should you do a lot of?", hi: "पानी पीने के अलावा और क्या ख़ूब करना है?" }
+        options:
+          - { en: "Eat", hi: "खाना" }
+          - { en: "Sleep", hi: "सोना" }
+          - { en: "Play", hi: "खेलना" }
+        answer: 2
+      - id: "ta-9758"
+        prompt: { en: "The poster tells you to wash your hair.", hi: "पोस्टर बाल धोने को कहता है।" }
+        answer: true

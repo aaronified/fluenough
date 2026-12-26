@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-honorifics"
+name: "पढ़ना: बड़ों से बात करना"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "एक बुज़ुर्ग, एक अजनबी और एक दोस्त से बात करना, और समापन वाली एक औपचारिक चिट्ठी, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-addressing-an-elder"
+    title: "एक बुज़ुर्ग, एक अजनबी और एक दोस्त से बात करना"
+    theme: "addressing"
+    sentences:
+      - text: "দাদু, আপনি কেমন আছেন?"
+        reading: "dādu, āponi kemon āchen?"
+        ipa: "d̪ad̪u aponi kemon atʃʰen"
+      - text: "ভাই, তুমি কোথায় যাবে?"
+        reading: "bhāi, tumi kothāy jābe?"
+        ipa: "bʱai t̪umi kot̪ʰaj dʒabe"
+      - text: "সুমন, তুই এসেছিস?"
+        reading: "sumon, tui esechis?"
+        ipa: "sumon t̪ui esetʃʰis"
+      - text: "অচেনা লোককে বলুন, কোথায় যাবেন।"
+        reading: "ôcenā lokoke bolun, kothāy jāben."
+        ipa: "ɔtʃena lokoke bolun kot̪ʰaj dʒaben"
+      - text: "বন্ধুকে বলো, চলো একসঙ্গে যাই।"
+        reading: "bondhuke bôlo, côlo ekosoṅge jāi."
+        ipa: "bond̪ʱuke bɔlo tʃɔlo ekosoŋɡe dʒai"
+    questions:
+      - id: "bn-4555"
+        prompt: { en: "The speaker uses আপনি (āpni) with the grandfather.", hi: "बोलने वाला दादाजी के लिए আপনি (āpni) इस्तेमाल करता है।" }
+        answer: true
+      - id: "bn-4556"
+        prompt: { en: "Which word is used with a close friend called Sumon?", hi: "सुमन नाम के करीबी दोस्त के लिए कौन-सा शब्द इस्तेमाल होता है?" }
+        options:
+          - { en: "তুই (tui)", hi: "তুই (tui)" }
+          - { en: "আপনি (āpni)", hi: "আপনি (āpni)" }
+        answer: 1
+      - id: "bn-4557"
+        prompt: { en: "What form is used with a stranger?", hi: "अजनबी से कौन-सा रूप बोला जाता है?" }
+        options:
+          - { en: "বলুন (bolun), the respectful form", hi: "বলুন (bolun), आदर वाला रूप" }
+          - { en: "বল (bôl), the intimate form", hi: "বল (bôl), बहुत अपनेपन वाला रूप" }
+        answer: 1
+  - id: "bn-formal-letter"
+    title: "एक औपचारिक चिट्ठी और उसका समापन"
+    theme: "addressing"
+    sentences:
+      - text: "শ্রদ্ধাভাজনেষু,"
+        reading: "śrôddhābhājoneśu,"
+        ipa: "ʃrɔd̪d̪ʱabʱadʒoneʃu"
+      - text: "আপনার আবেদনপত্রটি পেয়েছি।"
+        reading: "āponār ābedonopotroṭi peyechi."
+        ipa: "aponar abed̪onopot̪roʈi pejetʃʰi"
+      - text: "অনুগ্রহ করে আগামী সপ্তাহে দেখা করুন।"
+        reading: "ônugroh kôre āgāmi sôptāhe dekhā korun."
+        ipa: "ɔnuɡroɦ kɔre aɡami sɔpt̪aɦe d̪ekʰa korun"
+      - text: "আপনার বিশ্বস্ত,"
+        reading: "āponār biśśosto,"
+        ipa: "aponar biʃʃost̪"
+      - text: "রমেশ"
+        reading: "rômeś"
+        ipa: "rɔmeʃ"
+    questions:
+      - id: "bn-4558"
+        prompt: { en: "The letter is written to someone the writer respects.", hi: "चिट्ठी ऐसे व्यक्ति को लिखी गई है जिसका लिखने वाला आदर करता है।" }
+        answer: true
+      - id: "bn-4559"
+        prompt: { en: "Which form does the letter use to ask for a meeting?", hi: "मिलने के लिए कहने में चिट्ठी कौन-सा रूप इस्तेमाल करती है?" }
+        options:
+          - { en: "Respectful: দেখা করুন (dekhā korun)", hi: "आदर वाला: দেখা করুন (dekhā korun)" }
+          - { en: "Intimate: দেখা কর (dekhā kôr)", hi: "अपनेपन वाला: দেখা কর (dekhā kôr)" }
+        answer: 1
+      - id: "bn-4560"
+        prompt: { en: "How does the letter end?", hi: "चिट्ठी कैसे खत्म होती है?" }
+        options:
+          - { en: "With a respectful closing", hi: "आदर भरे समापन से" }
+          - { en: "With a slang word", hi: "एक बोलचाल के स्लैंग शब्द से" }
+        answer: 1
