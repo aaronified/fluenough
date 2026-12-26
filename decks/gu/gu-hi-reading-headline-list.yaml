@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-headline-list"
+name: "पढ़ना: अखबार की सुर्खियों की सूची"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "अखबार की सुर्खियों की सूची। इस डेक के लिए लिखी गई और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-headline-list"
+    title: "अखबार की सुर्खियों की सूची"
+    theme: "news"
+    sentences:
+      - text: "ચૂંટણીમાં નવો પક્ષ જીત્યો."
+        reading: "cuṇṭaṇimām̐ navo pakś jityo."
+        ipa: "tʃuɳʈəɳimã nəʋo pəkʃ dʒit̪jo"
+      - text: "શહેરમાં ભૂકંપ, કોઈ ઘાયલ નથી."
+        reading: "śaheramām̐ bhukamp, koi ghāyal nathi."
+        ipa: "ʃəɦerəmã bʱukəmp koi ɡʱajəl nət̪ʰi"
+      - text: "મંત્રીનું ઉદ્ઘાટન આવતી કાલે."
+        reading: "mantrinum̐ udghāṭan āvti kāle."
+        ipa: "mənt̪rinũ ud̪ɡʱaʈən aʋt̪i kale"
+      - text: "રમતગમતમાં સ્થાનિક ખેલાડીની જીત."
+        reading: "ramatgamatmām̐ sthānik khelāḍini jit."
+        ipa: "rəmət̪ɡəmət̪mã st̪ʰanik kʰelaɖini dʒit̪"
+    questions:
+      - id: "gu-3654"
+        prompt: { en: "Which party won the election?", hi: "चुनाव किस पार्टी ने जीता?" }
+        options:
+          - { en: "The new party", hi: "नई पार्टी" }
+          - { en: "The old party", hi: "पुरानी पार्टी" }
+          - { en: "No party", hi: "किसी पार्टी ने नहीं" }
+        answer: 1
+      - id: "gu-3655"
+        prompt: { en: "Was anyone hurt in the earthquake?", hi: "क्या भूकंप में कोई घायल हुआ?" }
+        answer: false
+      - id: "gu-3656"
+        prompt: { en: "When is the opening ceremony?", hi: "उद्घाटन समारोह कब है?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Last week", hi: "पिछले हफ़्ते" }
+          - { en: "Tomorrow", hi: "आने वाले कल" }
+        answer: 3

@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-clinic-notice"
+name: "পড়া: ক্লিনিকের নোটিস"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "ক্লিনিকের একটা নোটিস। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-clinic-notice"
+    title: "ক্লিনিকের নোটিস"
+    theme: "health"
+    sentences:
+      - text: "દવાખાનું સવારે નવથી બપોર સુધી ખુલ્લું છે."
+        reading: "davākhānum̐ savāre navthi bapor sudhi khullum̐ che."
+        ipa: "d̪əʋakʰanũ səʋare nəʋt̪ʰi bəpor sud̪ʱi kʰullũ tʃʰe"
+      - text: "અપોઇન્ટમેન્ટ વગર તપાસ થતી નથી."
+        reading: "apoinṭmenṭ vagar tapās thati nathi."
+        ipa: "əpoinʈmenʈ ʋəɡər t̪əpas t̪ʰət̪i nət̪ʰi"
+      - text: "તાવ કે ઊલટી હોય તો તરત ફોન કરો."
+        reading: "tāv ke ulaṭi hoy to tarat phon karo."
+        ipa: "t̪aʋ ke uləʈi ɦoj t̪o t̪ərət̪ pʰon kəro"
+      - text: "દવા લેતાં પહેલાં ડૉક્ટરને પૂછો."
+        reading: "davā letām̐ pahelām̐ ḍôkṭarne pucho."
+        ipa: "d̪əʋa let̪ã pəɦelã ɖɔkʈərne putʃʰo"
+    questions:
+      - id: "gu-3542"
+        prompt: { en: "When is the clinic open?", bn: "ক্লিনিক কখন খোলা থাকে?" }
+        options:
+          - { en: "From nine to noon", bn: "সকাল নটা থেকে দুপুর পর্যন্ত" }
+          - { en: "All night", bn: "সারা রাত" }
+          - { en: "Only on Sundays", bn: "শুধু রবিবারে" }
+        answer: 1
+      - id: "gu-3543"
+        prompt: { en: "The notice says a check-up needs an appointment.", bn: "নোটিস অনুযায়ী, দেখাতে হলে অ্যাপয়েন্টমেন্ট লাগে।" }
+        answer: true
+      - id: "gu-3544"
+        prompt: { en: "What should you do if you have a fever or vomiting?", bn: "জ্বর বা বমি হলে কী করতে হবে?" }
+        options:
+          - { en: "Phone at once", bn: "সঙ্গে সঙ্গে ফোন করতে হবে" }
+          - { en: "Wait for a week", bn: "এক সপ্তাহ অপেক্ষা করতে হবে" }
+          - { en: "Take two tablets", bn: "দুটো ট্যাবলেট খেতে হবে" }
+        answer: 1

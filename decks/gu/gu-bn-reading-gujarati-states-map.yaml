@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-gujarati-states-map"
+name: "পড়া: ম্যাপের ক্যাপশন"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "গুজরাত আর তার আশপাশের জায়গা নিয়ে ম্যাপের একটা ছোট ক্যাপশন। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-gujarati-states-map"
+    title: "ম্যাপের ক্যাপশন: গুজরাত আর আশপাশের রাজ্য"
+    theme: "geography"
+    sentences:
+      - text: "આ નકશામાં ગુજરાત, મહારાષ્ટ્ર અને રાજસ્થાન બતાવ્યાં છે."
+        reading: "ā nakśāmām̐ gujrāt, mahārāśṭra ane rājasthān batāvyām̐ che."
+        ipa: "a nəkʃamã ɡudʒrat̪ məɦaraʃʈrə əne radʒəst̪ʰan bət̪aʋjã tʃʰe"
+      - text: "ગુજરાતી ભાષા ગુજરાતમાં બોલાય છે."
+        reading: "gujrāti bhāśā gujrātmām̐ bolāy che."
+        ipa: "ɡudʒrat̪i bʱaʃa ɡudʒrat̪mã bolaj tʃʰe"
+      - text: "ગુજરાત પશ્ચિમ ભારતમાં છે અને તેની રાજધાની ગાંધીનગર છે."
+        reading: "gujrāt paścim bhārtmām̐ che ane teni rājdhāni gāndhingar che."
+        ipa: "ɡudʒrat̪ pəʃtʃim bʱart̪mã tʃʰe əne t̪eni radʒd̪ʱani ɡand̪ʱinɡər tʃʰe"
+      - text: "ગુજરાતનો દરિયાકિનારો લાંબો છે."
+        reading: "gujrātno dariyākināro lāmbo che."
+        ipa: "ɡudʒrat̪no d̪ərijakinaro lambo tʃʰe"
+    questions:
+      - id: "gu-5690"
+        prompt: { en: "Where is Gujarat?", bn: "গুজরাত কোথায়?" }
+        options:
+          - { en: "In eastern India", bn: "পূর্ব ভারতে" }
+          - { en: "In western India", bn: "পশ্চিম ভারতে" }
+          - { en: "In southern India", bn: "দক্ষিণ ভারতে" }
+        answer: 2
+      - id: "gu-5691"
+        prompt: { en: "Gandhinagar is the capital of Maharashtra.", bn: "গান্ধীনগর মহারাষ্ট্রের রাজধানী।" }
+        answer: false
+      - id: "gu-5692"
+        prompt: { en: "What language is spoken in Gujarat?", bn: "গুজরাতে কোন ভাষায় কথা বলা হয়?" }
+        options:
+          - { en: "Gujarati", bn: "গুজরাতি" }
+          - { en: "Tamil", bn: "তামিল" }
+          - { en: "Kannada", bn: "কন্নড়" }
+        answer: 1

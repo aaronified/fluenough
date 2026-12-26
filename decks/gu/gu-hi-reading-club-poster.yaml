@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-club-poster"
+name: "पढ़ना: खेल और संगीत क्लब का पोस्टर"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "खेल और संगीत क्लब का पोस्टर, इस डेक के लिए लिखा गया और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-club-poster"
+    title: "खेल और संगीत क्लब का पोस्टर"
+    theme: "hobbies"
+    sentences:
+      - text: "આપણી ક્લબમાં રમતગમત અને સંગીત છે."
+        reading: "āpaṇi klabmām̐ ramatagamat ane saṅgit che."
+        ipa: "apəɳi kləbmã rəmət̪əɡəmət̪ əne səŋɡit̪ tʃʰe"
+      - text: "દર શનિવારે સાંજે અમે મળીએ છીએ."
+        reading: "dar śanivāre sāñje ame maḷie chie."
+        ipa: "d̪ər ʃəniʋare saɲdʒe əme məɭie tʃʰie"
+      - text: "ક્રિકેટ, ફૂટબોલ અને તરવું શીખવા આવો!"
+        reading: "krikeṭ, phuṭbol ane tarvum śikhavā āvo!"
+        ipa: "krikeʈ pʰuʈbol əne t̪ərʋum ʃikʰəʋa aʋo"
+      - text: "નવા સભ્યો માટે પ્રવેશ મફત છે."
+        reading: "navā sabhyo māṭe praveś mafat che."
+        ipa: "nəʋa səbʱjo maʈe prəʋeʃ məfət̪ tʃʰe"
+    questions:
+      - id: "gu-2732"
+        prompt: { en: "When do the members meet?", hi: "क्लब के सदस्य कब मिलते हैं?" }
+        options:
+          - { en: "Saturday evening", hi: "शनिवार की शाम" }
+          - { en: "Sunday morning", hi: "रविवार की सुबह" }
+          - { en: "Monday evening", hi: "सोमवार की शाम" }
+        answer: 1
+      - id: "gu-2733"
+        prompt: { en: "Entry is free for new members.", hi: "नए सदस्यों के लिए प्रवेश मुफ़्त है।" }
+        answer: true
+      - id: "gu-2734"
+        prompt: { en: "What is the club for?", hi: "यह क्लब किसके लिए है?" }
+        options:
+          - { en: "Sports and music", hi: "खेल और संगीत" }
+          - { en: "Cooking", hi: "खाना बनाना" }
+          - { en: "Reading", hi: "पढ़ना" }
+        answer: 1

@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-recipe-amounts"
+name: "পড়া: রেসিপি কার্ডে মাপ"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "মাপ লেখা একটা ছোট রেসিপি কার্ড: কত বাটি, কত চামচ আর কতজনের জন্য। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-recipe-amounts"
+    title: "রেসিপি কার্ডে মাপ"
+    theme: "quantities"
+    sentences:
+      - text: "પહેલાં બે વાટકી ચોખા લો."
+        reading: "pahelām̐ be vāṭki cokhā lo."
+        ipa: "pəɦelã be ʋaʈki tʃokʰa lo"
+      - text: "પછી એક ચમચી મીઠું અને થોડું પાણી નાખો."
+        reading: "pachi ek camci miṭhum̐ ane thoḍum̐ pāṇi nākho."
+        ipa: "pətʃʰi ek tʃəmtʃi miʈʰũ əne t̪ʰoɖũ paɳi nakʰo"
+      - text: "બધું બરાબર હલાવો."
+        reading: "badhum̐ barābar halāvo."
+        ipa: "bəd̪ʱũ bərabər ɦəlaʋo"
+      - text: "આ રેસીપી ચાર લોકો માટે છે."
+        reading: "ā resipi cār loko māṭe che."
+        ipa: "a resipi tʃar loko maʈe tʃʰe"
+    questions:
+      - id: "gu-1233"
+        prompt: { en: "How many bowls of rice are needed?", bn: "কত বাটি চাল লাগবে?" }
+        options:
+          - { en: "One", bn: "এক" }
+          - { en: "Two", bn: "দুই" }
+          - { en: "Three", bn: "তিন" }
+        answer: 2
+      - id: "gu-1234"
+        prompt: { en: "The recipe needs one spoonful of salt.", bn: "রেসিপিতে এক চামচ নুন লাগে।" }
+        answer: true
+      - id: "gu-1235"
+        prompt: { en: "How many people is the recipe for?", bn: "রেসিপিটা কতজনের জন্য?" }
+        options:
+          - { en: "Two", bn: "দুজন" }
+          - { en: "Four", bn: "চারজন" }
+          - { en: "Six", bn: "ছজন" }
+        answer: 2

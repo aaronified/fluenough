@@ -1,0 +1,48 @@
+schema: 1
+id: "gu-bn-reading-film-review"
+name: "পড়া: সিনেমার ছোট রিভিউ"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "সিনেমার একটা ছোট রিভিউ: লেখকের অভিনয়, গানবাজনা আর শেষটা ভালো লেগেছে, আর কোথায় আরও ভালো হতে পারত সেটাও বলেছেন। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-film-review"
+    title: "সিনেমার ছোট রিভিউ"
+    theme: "cinema"
+    sentences:
+      - text: "આ ફિલ્મ ખૂબ રોમાંચક છે."
+        reading: "ā philm khub romāñcak che."
+        ipa: "a pʰilm kʰub romaɲtʃək tʃʰe"
+      - text: "અભિનય સારો છે."
+        reading: "abhinay sāro che."
+        ipa: "əbʱinəj saro tʃʰe"
+      - text: "સંગીત પણ સુંદર છે, અને ગીત યાદ રહે છે."
+        reading: "saṅgit paṇ sundar che, ane git yād rahe che."
+        ipa: "səŋɡit̪ pəɳ sund̪ər tʃʰe əne ɡit̪ jad̪ rəɦe tʃʰe"
+      - text: "વાર્તા થોડી લાંબી છે, પણ અંત સરસ છે."
+        reading: "vārtā thoḍi lāmbi che, paṇ ant saras che."
+        ipa: "ʋart̪a t̪ʰoɖi lambi tʃʰe pəɳ ənt̪ sərəs tʃʰe"
+      - text: "મને આ ફિલ્મ ગમી."
+        reading: "mane ā philm gami."
+        ipa: "məne a pʰilm ɡəmi"
+    questions:
+      - id: "gu-5409"
+        prompt: { en: "What does the reviewer say about the film?", bn: "সিনেমাটা নিয়ে লেখক কী বলছেন?" }
+        options:
+          - { en: "It is exciting", bn: "এটা রোমাঞ্চকর" }
+          - { en: "It is boring", bn: "এটা একঘেয়ে" }
+          - { en: "It is in another language", bn: "এটা অন্য ভাষায়" }
+        answer: 1
+      - id: "gu-5410"
+        prompt: { en: "The music is good.", bn: "গানবাজনা ভালো।" }
+        answer: true
+      - id: "gu-5411"
+        prompt: { en: "What is the problem with the film?", bn: "সিনেমাটার খামতি কোথায়?" }
+        options:
+          - { en: "The story is a little long", bn: "গল্পটা একটু লম্বা" }
+          - { en: "The ending is bad", bn: "শেষটা খারাপ" }
+          - { en: "The acting is bad", bn: "অভিনয় খারাপ" }
+        answer: 1

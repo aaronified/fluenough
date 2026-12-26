@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-seating-chart"
+name: "পড়া: বসার তালিকা"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত একটা ছোট অনুচ্ছেদ, কোনও বই থেকে নেওয়া নয়: বিয়েবাড়িতে বসার তালিকা, তাতে ঠাকুমা, মীনা, তার বোন, মামা আর কাকার জায়গা। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-seating-chart"
+    title: "বসার তালিকা"
+    theme: "pronouns"
+    sentences:
+      - text: "લગ્નમાં બેઠક માટે એક યાદી છે."
+        reading: "lagnamām beṭhak māṭe ek yādi che."
+        ipa: "ləɡnəmam beʈʰək maʈe ek jad̪i tʃʰe"
+      - text: "મીના દાદીની બાજુમાં બેસે છે."
+        reading: "minā dādini bājumām̐ bese che."
+        ipa: "mina d̪ad̪ini badʒumã bese tʃʰe"
+      - text: "મીનાની બહેન તેની બાજુમાં બેસે છે."
+        reading: "mināni bahen teni bājumām̐ bese che."
+        ipa: "minani bəɦen t̪eni badʒumã bese tʃʰe"
+      - text: "મામા અને કાકા સામે બેસે છે."
+        reading: "māmā ane kākā sāme bese che."
+        ipa: "mama əne kaka same bese tʃʰe"
+    questions:
+      - id: "gu-1027"
+        prompt: { en: "Who sits beside grandmother?", bn: "ঠাকুমার পাশে কে বসে?" }
+        options:
+          - { en: "Meena", bn: "মীনা" }
+          - { en: "Mama", bn: "মামা" }
+          - { en: "Kaka", bn: "কাকা" }
+        answer: 1
+      - id: "gu-1028"
+        prompt: { en: "Meena's sister sits beside Meena.", bn: "মীনার বোন মীনার পাশে বসে।" }
+        answer: true
+      - id: "gu-1029"
+        prompt: { en: "What is the seating list for?", bn: "বসার তালিকাটা কীসের জন্য?" }
+        options:
+          - { en: "The wedding lunch", bn: "বিয়েবাড়ির জন্য" }
+          - { en: "A school trip", bn: "স্কুলের বেড়াতে যাওয়ার জন্য" }
+          - { en: "A bus ride", bn: "বাসযাত্রার জন্য" }
+        answer: 1

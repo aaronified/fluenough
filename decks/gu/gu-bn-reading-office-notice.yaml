@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-office-notice"
+name: "পড়া: অফিসের নোটিস"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "একটা মিটিং আর কী আনতে হবে তা নিয়ে অফিসের একটা ছোট নোটিস। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-office-notice"
+    title: "মিটিং নিয়ে অফিসের নোটিস"
+    theme: "workplace"
+    sentences:
+      - text: "બેઠક આવતી કાલે સવારે દસ વાગ્યે છે."
+        reading: "beṭhak āvti kāle savāre das vāgye che."
+        ipa: "beʈʰək aʋt̪i kale səʋare d̪əs ʋaɡje tʃʰe"
+      - text: "બધા સાથીઓ સમયસર આવે."
+        reading: "badhā sāthio samysar āve."
+        ipa: "bəd̪ʱa sat̪ʰio səmjsər aʋe"
+      - text: "વિષય: નવો પ્રોજેક્ટ અને સમયમર્યાદા."
+        reading: "viśay: navo projekṭ ane samymaryādā."
+        ipa: "ʋiʃəj nəʋo prodʒekʈ əne səmjmərjad̪a"
+      - text: "કૃપા કરીને તમારો અહેવાલ લાવજો."
+        reading: "krupā karine tamāro ahevāl lāvjo."
+        ipa: "krupa kərine t̪əmaro əɦeʋal laʋdʒo"
+    questions:
+      - id: "gu-5629"
+        prompt: { en: "When is the meeting?", bn: "মিটিং কখন?" }
+        options:
+          - { en: "Tomorrow at ten in the morning", bn: "আগামীকাল সকাল দশটায়" }
+          - { en: "Today at five in the evening", bn: "আজ বিকেল পাঁচটায়" }
+          - { en: "Next Monday at noon", bn: "আগামী সোমবার দুপুর বারোটায়" }
+        answer: 1
+      - id: "gu-5630"
+        prompt: { en: "Colleagues should come late.", bn: "সহকর্মীদের দেরি করে আসতে বলা হয়েছে।" }
+        answer: false
+      - id: "gu-5631"
+        prompt: { en: "What should people bring?", bn: "সবাইকে কী আনতে হবে?" }
+        options:
+          - { en: "Their report", bn: "নিজের রিপোর্ট" }
+          - { en: "Their lunch", bn: "নিজের দুপুরের খাবার" }
+          - { en: "Their bags", bn: "নিজের ব্যাগ" }
+        answer: 1

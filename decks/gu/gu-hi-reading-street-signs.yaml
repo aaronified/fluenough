@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-street-signs"
+name: "पढ़ना: सड़क के साइन बोर्ड"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "इस डेक के लिए लिखा गया और CC BY-SA 4.0 के तहत जारी एक छोटा पैसेज। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-street-signs"
+    title: "सड़क के साइन बोर्ड"
+    theme: "places"
+    sentences:
+      - text: "આ રસ્તા પર દવાખાનું છે."
+        reading: "ā rastā par davākhānum̐ che."
+        ipa: "a rəst̪a pər d̪əʋakʰanũ tʃʰe"
+      - text: "દવાખાનાની સામે શાળા છે."
+        reading: "davākhānāni sāme śāḷā che."
+        ipa: "d̪əʋakʰanani same ʃaɭa tʃʰe"
+      - text: "શાળાની પાછળ મેદાન અને બગીચો છે."
+        reading: "śāḷāni pāchaḷ medān ane bagico che."
+        ipa: "ʃaɭani patʃʰəɭ med̪an əne bəɡitʃo tʃʰe"
+      - text: "બજારની બાજુમાં બૅંક છે, પણ મંદિર દૂર છે."
+        reading: "bajārni bājumām̐ bêṅk che, paṇ mandir dur che."
+        ipa: "bədʒarni badʒumã bɛŋk tʃʰe pəɳ mənd̪ir d̪ur tʃʰe"
+    questions:
+      - id: "gu-1728"
+        prompt: { en: "Where is the clinic?", hi: "क्लिनिक कहाँ है?" }
+        options:
+          - { en: "Opposite the school", hi: "स्कूल के सामने" }
+          - { en: "Behind the school", hi: "स्कूल के पीछे" }
+          - { en: "Inside the temple", hi: "मंदिर के अंदर" }
+        answer: 1
+      - id: "gu-1729"
+        prompt: { en: "There is a garden behind the school.", hi: "स्कूल के पीछे एक बगीचा है।" }
+        answer: true
+      - id: "gu-1730"
+        prompt: { en: "Which place is near the market?", hi: "बाज़ार के पास कौन-सी जगह है?" }
+        options:
+          - { en: "The bank", hi: "बैंक" }
+          - { en: "The mountain", hi: "पहाड़" }
+          - { en: "The sea", hi: "समुद्र" }
+        answer: 1

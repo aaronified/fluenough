@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-bn-reading-price-list"
+name: "পড়া: দোকানের দামের তালিকা আর অফার"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "একটা ছোট লেখা: একটা দোকানের দামের তালিকা আর অফার। এই ডেকের জন্য লেখা আর CC BY-SA 4.0 লাইসেন্সে প্রকাশিত। গুজরাতিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-price-list"
+    title: "দোকানের দামের তালিকা আর অফার"
+    theme: "shopping"
+    sentences:
+      - text: "દુકાનમાં સારા ભાવ છે."
+        reading: "dukānmām̐ sārā bhāv che."
+        ipa: "d̪ukanmã sara bʱaʋ tʃʰe"
+      - text: "આજે બધા માલ પર છૂટ છે."
+        reading: "āje badhā māl par chuṭ che."
+        ipa: "adʒe bəd̪ʱa mal pər tʃʰuʈ tʃʰe"
+      - text: "રોકડમાં ચૂકવો તો ખર્ચ ઓછો."
+        reading: "rokḍmām̐ cukavo to kharc ocho."
+        ipa: "rokɖmã tʃukəʋo t̪o kʰərtʃ otʃʰo"
+      - text: "રસીદ લેવાનું ભૂલશો નહીં."
+        reading: "rasid levānum̐ bhulśo nahim̐."
+        ipa: "rəsid̪ leʋanũ bʱulʃo nəɦĩ"
+    questions:
+      - id: "gu-2390"
+        prompt: { en: "What is on sale today?", bn: "আজ কীসের উপর ছাড় আছে?" }
+        options:
+          - { en: "Nothing", bn: "কিছুরই না" }
+          - { en: "All goods", bn: "সব জিনিসের" }
+          - { en: "Only sweets", bn: "শুধু মিষ্টির" }
+        answer: 2
+      - id: "gu-2391"
+        prompt: { en: "Paying in cash means a lower cost.", bn: "নগদে দিলে খরচ কম পড়ে।" }
+        answer: true
+      - id: "gu-2392"
+        prompt: { en: "What should you not forget?", bn: "কী নিতে ভোলা চলবে না?" }
+        options:
+          - { en: "The receipt", bn: "রসিদ" }
+          - { en: "The bag", bn: "ব্যাগ" }
+          - { en: "The change", bn: "খুচরো ফেরত" }
+        answer: 1

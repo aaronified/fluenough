@@ -1,0 +1,45 @@
+schema: 1
+id: "gu-hi-reading-park-signs"
+name: "पढ़ना: पार्क के साइन बोर्ड"
+kind: "reading"
+language: { code: "gu", iso639_3: "guj", name: "Gujarati", script: "gujarati", tts: "gu-IN", icon: "ગુ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck, and released under CC BY-SA 4.0"
+description: "पार्क के साइन बोर्ड। इस डेक के लिए लिखे गए और CC BY-SA 4.0 के तहत जारी। अभी तक गुजराती बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "gu-park-signs"
+    title: "पार्क के साइन बोर्ड"
+    theme: "nature"
+    sentences:
+      - text: "બગીચામાં ફૂલ તોડશો નહીં."
+        reading: "bagicāmām̐ phul toḍśo nahim̐."
+        ipa: "bəɡitʃamã pʰul t̪oɖʃo nəɦĩ"
+      - text: "તળાવમાં ન ઊતરો."
+        reading: "taḷāvmām̐ na utaro."
+        ipa: "t̪əɭaʋmã nə ut̪əro"
+      - text: "ઝાડ પર ચઢશો નહીં."
+        reading: "jhāḍ par caḍhśo nahim̐."
+        ipa: "dʒʱaɖ pər tʃəɖʱʃo nəɦĩ"
+      - text: "કચરો કચરાપેટીમાં નાખો."
+        reading: "kacaro kacarāpeṭimām̐ nākho."
+        ipa: "kətʃəro kətʃərapeʈimã nakʰo"
+    questions:
+      - id: "gu-3326"
+        prompt: { en: "What is not allowed in the park?", hi: "पार्क में किस काम की मनाही है?" }
+        options:
+          - { en: "Picking the flowers", hi: "फूल तोड़ना" }
+          - { en: "Sitting on a bench", hi: "बेंच पर बैठना" }
+          - { en: "Reading a book", hi: "किताब पढ़ना" }
+        answer: 1
+      - id: "gu-3327"
+        prompt: { en: "The sign says you may go into the lake.", hi: "बोर्ड के अनुसार तालाब में उतरने की इजाज़त है।" }
+        answer: false
+      - id: "gu-3328"
+        prompt: { en: "Where should litter go?", hi: "कचरा कहाँ डालना चाहिए?" }
+        options:
+          - { en: "On the grass", hi: "घास पर" }
+          - { en: "In the bin", hi: "कूड़ेदान में" }
+          - { en: "In the lake", hi: "तालाब में" }
+        answer: 2
