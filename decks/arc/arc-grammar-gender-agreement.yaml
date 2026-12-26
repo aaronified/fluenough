@@ -1,0 +1,68 @@
+"schema": 1
+"id": "arc-grammar-gender-agreement"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "arc"
+  "iso639_3": "arc"
+  "name": "Aramaic (Imperial)"
+  "script": "hebrew"
+  "rtl": true
+  "icon": "א"
+"license": "CC-BY-SA-4.0"
+"source": "en.wikipedia.org, \"Aramaic\" (CC BY-SA), read 2026-12-25, Nouns and adjectives; en.wiktionary.org Aramaic entries (CC BY-SA), kaikki.org dump fetched 2026-12-25 (declension tables and head lines)."
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "slots":
+    - "masculine-singular"
+    - "feminine-singular"
+    - "masculine-plural"
+    - "feminine-plural"
+  "entries":
+    - "lemma": "טב (ṭāḇ)"
+      "key": "tab"
+      "forms":
+        "masculine-singular": "טב"
+        "feminine-singular": "טבה"
+        "masculine-plural": "טבין"
+        "feminine-plural": "טבן"
+      "readings":
+        "masculine-singular": "ṭāḇ"
+        "feminine-singular": "ṭāḇâ"
+        "masculine-plural": "ṭāḇîn"
+        "feminine-plural": "ṭāḇān"
+    - "lemma": "קדיש (qaddīš)"
+      "key": "qaddish"
+      "forms":
+        "masculine-singular": "קדיש"
+        "feminine-singular": "קדישה"
+        "masculine-plural": "קדישין"
+        "feminine-plural": "קדישן"
+    - "lemma": "חכימא (ḥakkīmā)"
+      "key": "hakkim"
+      "forms":
+        "masculine-singular": "חכימא"
+        "feminine-singular": "חכימתא"
+        "masculine-plural":
+          - "חכימי"
+          - "חכימיא"
+        "feminine-plural": null
+    - "lemma": "אריכא (ʾărīḵā)"
+      "key": "arik"
+      "forms":
+        "masculine-singular": "אריכא"
+        "feminine-singular": "אריכתא"
+        "masculine-plural": null
+        "feminine-plural": null
+    - "lemma": "שפירא (šappīrā)"
+      "key": "shappir"
+      "forms":
+        "masculine-singular": "שפירא"
+        "feminine-singular": "שפירתא"
+        "masculine-plural":
+          - "שפיריא"
+          - "שפירי"
+        "feminine-plural": null
