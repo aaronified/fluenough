@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-chores"
+name: "পড়া: ঘরের কাজ"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "সপ্তাহের ঘরের কাজের তালিকা, আর ফ্ল্যাটের সঙ্গীর জন্য একটা চিরকুট। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-chores-chart"
+    title: "ফ্রিজে সাঁটা কাজের তালিকা"
+    theme: "chores"
+    sentences:
+      - text: "सोमवार को झाड़ू लगाना है।"
+        reading: "sōmvār kō jhāṛū lagānā hai."
+        ipa: "soːmʋaːr koː dʒʱaːɽuː ləɡaːnaː ɦɛː"
+      - text: "मंगलवार को बर्तन धोने हैं।"
+        reading: "maṅgalvār kō bartan dhōnē haim̐."
+        ipa: "məŋɡəlʋaːr koː bərt̪ən d̪ʱoːneː ɦɛ̃ː"
+      - text: "बुधवार को पोंछा लगाना है।"
+        reading: "budhvār kō pōñchā lagānā hai."
+        ipa: "bʊd̪ʱʋaːr koː poːɲtʃʰaː ləɡaːnaː ɦɛː"
+      - text: "शनिवार को चादरें धोकर सुखानी हैं।"
+        reading: "śanivār kō cādrēm̐ dhōkar sukhānī haim̐."
+        ipa: "ʃənɪʋaːr koː tʃaːd̪rẽː d̪ʱoːkər sʊkʰaːniː ɦɛ̃ː"
+    questions:
+      - id: "hi-1744"
+        prompt: { en: "Mopping is on Wednesday.", bn: "ঘর মোছা হয় বুধবার।" }
+        answer: true
+      - id: "hi-1745"
+        prompt: { en: "What is done on Tuesday?", bn: "মঙ্গলবার কী করা হয়?" }
+        options:
+          - { en: "Sweeping", bn: "ঝাড়ু দেওয়া" }
+          - { en: "Washing the dishes", bn: "বাসন মাজা" }
+        answer: 2
+      - id: "hi-1746"
+        prompt: { en: "The sheets are dried on Friday.", bn: "চাদর শুকানো হয় শুক্রবার।" }
+        answer: false
+  - id: "hi-chores-note"
+    title: "ফ্ল্যাটের সঙ্গীর জন্য চিরকুট"
+    theme: "chores"
+    sentences:
+      - text: "प्रिय दोस्त, कचरा बाहर रख देना।"
+        reading: "priy dōst, kacrā bāhar rakh dēnā."
+        ipa: "prɪj d̪oːst̪ kətʃraː baːɦər rəkʰ d̪eːnaː"
+      - text: "बाल्टी में पानी भरकर फर्श धो देना।"
+        reading: "bālṭī mēm̐ pānī bharkar pharś dhō dēnā."
+        ipa: "baːlʈiː mẽː paːniː bʱərkər pʰərʃ d̪ʱoː d̪eːnaː"
+      - text: "नल बंद करना मत भूलना।"
+        reading: "nal band karnā mat bhūlnā."
+        ipa: "nəl bənd̪ kərnaː mət̪ bʱuːlnaː"
+      - text: "कपड़े रस्सी पर सुखा देना।"
+        reading: "kapṛē rassī par sukhā dēnā."
+        ipa: "kəpɽeː rəssiː pər sʊkʰaː d̪eːnaː"
+    questions:
+      - id: "hi-1747"
+        prompt: { en: "The rubbish should go outside.", bn: "আবর্জনা বাইরে রাখতে হবে।" }
+        answer: true
+      - id: "hi-1748"
+        prompt: { en: "What should not be forgotten?", bn: "কী ভুললে চলবে না?" }
+        options:
+          - { en: "Closing the tap", bn: "কল বন্ধ করা" }
+          - { en: "Ironing the shirt", bn: "জামা ইস্ত্রি করা" }
+        answer: 1
+      - id: "hi-1749"
+        prompt: { en: "The floor should be swept with a broom.", bn: "মেঝে ঝাড়ু দিতে হবে।" }
+        answer: false

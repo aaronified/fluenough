@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-law"
+name: "পড়া: আইন"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "আদালতের একটা মামলার ছোট বিবরণ, আর ট্রাফিকের জরিমানা নিয়ে একটা নোটিস। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-law-court"
+    title: "আদালতে একটা দিন"
+    theme: "law"
+    sentences:
+      - text: "आज अदालत में एक मुकदमे की सुनवाई थी।"
+        reading: "āj adālat mēm̐ ēk mukdmē kī sunvāī thī."
+        ipa: "aːdʒ əd̪aːlət̪ mẽː eːk mʊkd̪meː kiː sʊnʋaːiː t̪ʰiː"
+      - text: "गवाह ने बताया कि आरोपी वहाँ नहीं था।"
+        reading: "gavāh nē batāyā ki ārōpī vahām̐ nahīm̐ thā."
+        ipa: "ɡəʋaːɦ neː bət̪aːjaː kɪ aːroːpiː ʋəɦãː nəɦĩː t̪ʰaː"
+      - text: "जज ने आरोपी को बरी कर दिया।"
+        reading: "jaj nē ārōpī kō barī kar diyā."
+        ipa: "dʒədʒ neː aːroːpiː koː bəriː kər d̪ɪjaː"
+      - text: "यातायात नियम तोड़ने पर जुर्माना देना होता है।"
+        reading: "yātāyāt niyam tōṛnē par jurmānā dēnā hōtā hai."
+        ipa: "jaːt̪aːjaːt̪ nɪjəm t̪oːɽneː pər dʒʊrmaːnaː d̪eːnaː ɦoːt̪aː ɦɛː"
+    questions:
+      - id: "hi-2695"
+        prompt: { en: "The court heard a case today.", bn: "আদালতে আজ একটা মামলার শুনানি হয়েছে।" }
+        answer: true
+      - id: "hi-2696"
+        prompt: { en: "What did the witness say?", bn: "সাক্ষী কী বলেছিলেন?" }
+        options:
+          - { en: "The accused was not there", bn: "অভিযুক্ত সেখানে ছিল না" }
+          - { en: "The judge was absent", bn: "বিচারক অনুপস্থিত ছিলেন" }
+        answer: 1
+      - id: "hi-2697"
+        prompt: { en: "The accused was sent to prison.", bn: "অভিযুক্তকে জেলে পাঠানো হয়েছে।" }
+        answer: false
+  - id: "hi-law-notice"
+    title: "আইন নিয়ে একটা নোটিস"
+    theme: "law"
+    sentences:
+      - text: "संविधान हर नागरिक को न्याय का अधिकार देता है।"
+        reading: "saṁvidhān har nāgrik kō nyāy kā adhikār dētā hai."
+        ipa: "sə̃ʋɪd̪ʱaːn ɦər naːɡrɪk koː njaːj kaː əd̪ʱɪkaːr d̪eːt̪aː ɦɛː"
+      - text: "गैरकानूनी काम करने पर सज़ा होगी।"
+        reading: "gairkānūnī kām karnē par sazā hōgī."
+        ipa: "ɡɛːrkaːnuːniː kaːm kərneː pər səzaː ɦoːɡiː"
+      - text: "ज़मानत के लिए वकील से बात करें।"
+        reading: "zamānat kē liē vakīl sē bāt karēm̐."
+        ipa: "zəmaːnət̪ keː lɪeː ʋəkiːl seː baːt̪ kərẽː"
+      - text: "निर्दोष को इंसाफ़ मिलना चाहिए।"
+        reading: "nirdōś kō iṁsāf milnā cāhiē."
+        ipa: "nɪrd̪oːʃ koː ɪ̃saːf mɪlnaː tʃaːɦɪeː"
+    questions:
+      - id: "hi-2698"
+        prompt: { en: "The constitution gives every citizen a right to justice.", bn: "সংবিধান প্রতিটা নাগরিককে ন্যায়বিচারের অধিকার দেয়।" }
+        answer: true
+      - id: "hi-2699"
+        prompt: { en: "What happens to illegal work?", bn: "বেআইনি কাজ করলে কী হয়?" }
+        options:
+          - { en: "Punishment", bn: "শাস্তি" }
+          - { en: "A reward", bn: "পুরস্কার" }
+        answer: 1
+      - id: "hi-2700"
+        prompt: { en: "Bail needs no lawyer.", bn: "জামিনের জন্য উকিল লাগে না।" }
+        answer: false

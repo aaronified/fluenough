@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-phone"
+name: "পড়া: ফোন"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "এক বন্ধুর মেসেজ, আর একটা ফোনের দোকানের নোটিস। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-phone-message"
+    title: "বন্ধুর মেসেজ"
+    theme: "phone"
+    sentences:
+      - text: "दोस्त, तेरा मैसेज मिला।"
+        reading: "dōst, tērā maisēj milā."
+        ipa: "d̪oːst̪ t̪eːraː mɛːseːdʒ mɪlaː"
+      - text: "कल फोन की बैटरी खराब हो गई थी।"
+        reading: "kal phōn kī baiṭrī kharāb hō gaī thī."
+        ipa: "kəl pʰoːn kiː bɛːʈriː kʰəraːb ɦoː ɡəiː t̪ʰiː"
+      - text: "अब नया चार्जर ले लिया है।"
+        reading: "ab nayā cārjar lē liyā hai."
+        ipa: "əb nəjaː tʃaːrdʒər leː lɪjaː ɦɛː"
+      - text: "रात को कॉल करना, ठीक रहेगा?"
+        reading: "rāt kō kôl karnā, ṭhīk rahēgā?"
+        ipa: "raːt̪ koː kɔl kərnaː ʈʰiːk rəɦeːɡaː"
+    questions:
+      - id: "hi-1884"
+        prompt: { en: "The friend's message was received.", bn: "বন্ধুর মেসেজ পৌঁছেছে।" }
+        answer: true
+      - id: "hi-1885"
+        prompt: { en: "What was bad yesterday?", bn: "গতকাল কী খারাপ হয়েছিল?" }
+        options:
+          - { en: "The phone's battery", bn: "ফোনের ব্যাটারি" }
+          - { en: "The internet", bn: "ইন্টারনেট" }
+        answer: 1
+      - id: "hi-1886"
+        prompt: { en: "The writer bought a new charger.", bn: "লেখক নতুন চার্জার কিনেছেন।" }
+        answer: true
+  - id: "hi-phone-shop"
+    title: "ফোনের দোকানের নোটিস"
+    theme: "phone"
+    sentences:
+      - text: "पुराने फोन का पासवर्ड बदलें।"
+        reading: "purānē phōn kā pāsvarḍ badlēm̐."
+        ipa: "pʊraːneː pʰoːn kaː paːsʋərɖ bəd̪lẽː"
+      - text: "हर महीने नया पैकेज लें।"
+        reading: "har mahīnē nayā paikēj lēm̐."
+        ipa: "ɦər məɦiːneː nəjaː pɛːkeːdʒ lẽː"
+      - text: "सिग्नल कम हो तो ऑफ़लाइन काम करें।"
+        reading: "signal kam hō tō ôflāin kām karēm̐."
+        ipa: "sɪɡnəl kəm ɦoː t̪oː ɔflaːɪn kaːm kərẽː"
+      - text: "सर्विस के लिए घंटी बजाएँ।"
+        reading: "sarvis kē liē ghaṇṭī bajāēm̐."
+        ipa: "sərʋɪs keː lɪeː ɡʱəɳʈiː bədʒaːẽː"
+    questions:
+      - id: "hi-1887"
+        prompt: { en: "Customers should change the password of old phones.", bn: "ক্রেতাদের পুরনো ফোনের পাসওয়ার্ড বদলানো উচিত।" }
+        answer: true
+      - id: "hi-1888"
+        prompt: { en: "When the signal is weak, what should one do?", bn: "সিগন্যাল দুর্বল হলে কী করা উচিত?" }
+        options:
+          - { en: "Work offline", bn: "অফলাইনে কাজ করা" }
+          - { en: "Buy a new SIM", bn: "নতুন সিম কেনা" }
+        answer: 1
+      - id: "hi-1889"
+        prompt: { en: "The plan is changed once a year.", bn: "প্ল্যান বছরে একবার বদলানো হয়।" }
+        answer: false
