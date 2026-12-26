@@ -329,8 +329,6 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
                 top: shown.isNotEmpty ? 16 : 0,
               ),
               child: GroupedList(
-                outerRadius: AppRadii.card,
-                gap: 4,
                 children: <Widget>[
                   for (final file in widget.outcome.broken)
                     BrokenDeckTile(broken: file),
@@ -468,11 +466,11 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
           if (professionOf(r) == profession) r,
       ];
     }
-    const outer = Radius.circular(AppRadii.card);
-    const inner = Radius.circular(AppRadii.control);
+    // The corners of a group of rows, as `GroupedList` draws one.
+    const outer = Radius.circular(AppRadii.group);
     BorderRadius radius(int i) => BorderRadius.vertical(
-      top: i == 0 ? outer : inner,
-      bottom: i == rows.length - 1 ? outer : inner,
+      top: i == 0 ? outer : Radius.zero,
+      bottom: i == rows.length - 1 ? outer : Radius.zero,
     );
     final scheme = Theme.of(context).colorScheme;
     return <Widget>[
@@ -506,7 +504,7 @@ class _TypedSearchResultsState extends State<TypedSearchResults> {
           itemBuilder: (context, i) {
             final row = itemResultRow(context, index, rows[i]);
             return Padding(
-              padding: EdgeInsetsDirectional.only(top: i == 0 ? 0 : 4),
+              padding: EdgeInsetsDirectional.only(top: i == 0 ? 0 : 2),
               child: Material(
                 color: scheme.surfaceContainerLow,
                 clipBehavior: Clip.antiAlias,

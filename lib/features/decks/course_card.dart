@@ -3,23 +3,29 @@ import 'package:flutter/material.dart';
 import '../../app/app_scope.dart';
 import '../../app/deck_downloads.dart';
 import '../../app/features.dart';
+import '../../app/language_directory_loader.dart';
+import '../../app/language_skills.dart';
+import '../../core/data/spoken_languages.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/card_text_scale.dart';
 import '../../ui/theme.dart';
 import '../../ui/widgets/deck_tile.dart';
+import '../../ui/widgets/header_card.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/snack.dart';
 import '../downloads/download_text.dart';
+import '../languages/language_names.dart';
+import 'course_explained.dart';
 import 'path_model.dart';
 import '../private/private_notes.dart';
 
-/// The card at the top of a course's path: the course, how much of it is
-/// done, with the levels marked on the bar where the path has them, and one
-/// line for the hours left to the end of B1, with the hours spent
-/// (#227). Its sync button looks for deck updates for the course's language
-/// and downloads them (#464, owner, 2026-10-26); while that runs the bar
-/// shows the download, then the levels come back.
+/// The card at the top of a course's path: the course and how much of it is
+/// done in its header band, then a bar with the levels marked on it where the
+/// path has them, and one line for the hours left to the end of B1, with the
+/// hours spent (#227). Its sync button looks for deck updates for the course's
+/// language and downloads them (#464, owner, 2026-10-26); while that runs the
+/// bar shows the download, then the levels come back.
 class CourseCard extends StatefulWidget {
   const CourseCard({
     super.key,
@@ -28,7 +34,11 @@ class CourseCard extends StatefulWidget {
     this.hours = (spent: 0, left: null),
     this.onCulture,
     this.cultureShown = false,
+    this.spokenList,
   });
+
+  /// The catalog of languages, in place of the asset: for tests.
+  final List<SpokenLanguage>? spokenList;
 
   final CourseView view;
 
@@ -53,6 +63,19 @@ class CourseCard extends StatefulWidget {
 
 class _CourseCardState extends State<CourseCard> {
   bool _checking = false;
+
+  Future<List<SpokenLanguage>>? _catalog;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _catalog ??= widget.spokenList != null
+        ? Future<List<SpokenLanguage>>.value(widget.spokenList)
+        : loadLanguageDirectory(
+            DefaultAssetBundle.of(context),
+            AppScope.maybeRead(context),
+          );
+  }
 
   /// Asks GitHub for changes, then downloads what waits for this course's
   /// language, saying in a toast what came of it.
@@ -89,127 +112,110 @@ class _CourseCardState extends State<CourseCard> {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
     final view = widget.view;
     final downloads = AppScope.read(context).deckDownloads;
     final language = view.language.code;
-    Widget body(bool busy) => Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: <Widget>[
-        Row(
-          children: <Widget>[
-            Expanded(
-              child: MergeSemantics(
-                child: Row(
-                  children: <Widget>[
-                    DeckGlyph(
-                      glyph: widget.glyph,
-                      language: view.language,
-                      size: 52,
-                    ),
-                    const SizedBox(width: 14),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: <Widget>[
-                          Text(
-                            l10n.decksCourseHeading(
-                              l10n.languageNameOf(
-                                view.language.code,
-                                view.language.name,
-                              ),
-                              l10n.languageNameOf(
-                                view.native.code,
-                                view.native.name,
-                              ),
-                            ),
-                            style: theme.textTheme.titleLarge,
-                          ),
-                          Text(
-                            l10n.pathCourseProgress(
-                              view.doneCount,
-                              view.unitCount,
-                            ),
-                            style: theme.textTheme.bodyMedium!.copyWith(
-                              color: scheme.onSurfaceVariant,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ),
-                  ],
-                ),
+    Widget body(bool busy) => Padding(
+      // With the gap under the notices, 16 above the bar where there are
+      // none.
+      padding: const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: <Widget>[
+          // A private package's mark and capability notice (#1017); nothing
+          // for a built-in course.
+          PrivateModifiedTag(language: language),
+          PrivateNoVoiceNotice(code: language),
+          const SizedBox(height: 8),
+          CourseExplainedIn(language: language, spokenList: widget.spokenList),
+          busy
+              ? _DownloadBar(downloads: downloads, language: language)
+              : _ProgressBar(view: view),
+          const SizedBox(height: 14),
+          _IncomingRow(
+            feature: Feature.hoursLeft,
+            icon: Icons.schedule,
+            text: switch (widget.hours.left) {
+              final left? when !busy => l10n.pathHoursBody(
+                l10n.pathHoursLeft(left.ceil()),
+                l10n.pathHoursSpent(widget.hours.spent),
               ),
-            ),
-            IncomingFeature(
-              feature: Feature.deckUpdates,
-              label: l10n.deckDownloadsCheck,
-              badge: IncomingBadgePlacement.none,
-              child: IconButton(
-                icon: const Icon(Icons.sync),
-                tooltip: l10n.hintUpdate,
-                onPressed: _checking ? null : _update,
+              _ => l10n.pathHoursSpent(widget.hours.spent),
+            },
+          ),
+          if (widget.onCulture != null) ...<Widget>[
+            const SizedBox(height: 14),
+            FilledButton.tonalIcon(
+              key: const ValueKey<String>('course-culture-button'),
+              onPressed: widget.onCulture,
+              icon: Icon(
+                widget.cultureShown
+                    ? Icons.arrow_back
+                    : Icons.theater_comedy_outlined,
+                size: 20,
+              ),
+              label: Text(
+                widget.cultureShown
+                    ? l10n.decksPathButton
+                    : l10n.decksCultureButton,
               ),
             ),
           ],
-        ),
-        // A private package's mark and capability notice (#1017); nothing for
-        // a built-in course.
-        PrivateModifiedTag(language: language),
-        PrivateNoVoiceNotice(code: language),
-        const SizedBox(height: 14),
-        busy
-            ? _DownloadBar(downloads: downloads, language: language)
-            : _ProgressBar(view: view),
-        const SizedBox(height: 14),
-        _IncomingRow(
-          feature: Feature.hoursLeft,
-          icon: Icons.schedule,
-          text: switch (widget.hours.left) {
-            final left? when !busy => l10n.pathHoursBody(
-              l10n.pathHoursLeft(left.ceil()),
-              l10n.pathHoursSpent(widget.hours.spent),
-            ),
-            _ => l10n.pathHoursSpent(widget.hours.spent),
-          },
-        ),
-        if (widget.onCulture != null) ...<Widget>[
-          const SizedBox(height: 14),
-          FilledButton.tonalIcon(
-            key: const ValueKey<String>('course-culture-button'),
-            onPressed: widget.onCulture,
-            icon: Icon(
-              widget.cultureShown
-                  ? Icons.arrow_back
-                  : Icons.theater_comedy_outlined,
-              size: 20,
-            ),
-            label: Text(
-              widget.cultureShown
-                  ? l10n.decksPathButton
-                  : l10n.decksCultureButton,
+        ],
+      ),
+    );
+    final state = AppScope.read(context);
+    return FutureBuilder<List<SpokenLanguage>>(
+      future: _catalog,
+      builder: (context, catalog) {
+        // The course by its own name, and under it its name where its lessons
+        // are explained and in the app: never "from".
+        final spoken = catalog.data
+            ?.where((l) => l.code == language)
+            .firstOrNull;
+        final own = spoken == null
+            ? l10n.languageNameOf(language, view.language.name)
+            : ownTitle(l10n, spoken, state.standingOf(spoken).practised);
+        final others = spoken == null
+            ? const <String>[]
+            : otherNames(l10n, spoken, own, view.native.code);
+        return HeaderCard(
+          badge: DeckGlyph(
+            glyph: widget.glyph,
+            language: view.language,
+            size: CardBadge.size,
+            filled: true,
+          ),
+          title: Text(own),
+          subtitle: Text(
+            <String>[
+              if (others.isNotEmpty) others.join(' · '),
+              l10n.pathCourseProgress(view.doneCount, view.unitCount),
+            ].join('\n'),
+          ),
+          trailing: IncomingFeature(
+            feature: Feature.deckUpdates,
+            label: l10n.deckDownloadsCheck,
+            badge: IncomingBadgePlacement.none,
+            child: IconButton(
+              icon: const Icon(Icons.sync),
+              color: Theme.of(context).colorScheme.onSecondaryContainer,
+              tooltip: l10n.hintUpdate,
+              onPressed: _checking ? null : _update,
             ),
           ),
-        ],
-      ],
-    );
-    return Container(
-      padding: const EdgeInsetsDirectional.all(16),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.group),
-      ),
-      child: downloads == null
-          ? body(_checking)
-          : ListenableBuilder(
-              listenable: downloads,
-              builder: (context, _) => body(
-                _checking ||
-                    downloads.updating ||
-                    downloads.isDownloading(language),
-              ),
-            ),
+          child: downloads == null
+              ? body(_checking)
+              : ListenableBuilder(
+                  listenable: downloads,
+                  builder: (context, _) => body(
+                    _checking ||
+                        downloads.updating ||
+                        downloads.isDownloading(language),
+                  ),
+                ),
+        );
+      },
     );
   }
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../../core/languages/setup_draft.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/widgets/expressive_shape.dart';
 import '../../ui/widgets/fluenough_mark.dart';
@@ -8,7 +9,8 @@ import '../../ui/card_text_scale.dart';
 
 /// The first screen of a new install: the mark, the name, what the app does.
 final OnboardingStep welcomeStep = OnboardingStep(
-  id: 'welcome',
+  id: SetupSteps.welcome,
+  firstRunOnly: true,
   action: (l10n) => l10n.onboardingStart,
   content: (context, at) => WelcomeContent(entrance: at.firstVisit),
 );

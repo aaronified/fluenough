@@ -267,7 +267,7 @@ class _DeckResultRow extends StatefulWidget {
 class _DeckResultRowState extends State<_DeckResultRow> {
   bool _adding = false;
 
-  Future<void> _add(AppState state, String deckKey) async {
+  Future<void> _add(AppState state, String deckKey, String? native) async {
     final l10n = AppLocalizations.of(context)!;
     final messenger = ScaffoldMessenger.maybeOf(context);
     final downloads = state.deckDownloads;
@@ -279,6 +279,7 @@ class _DeckResultRowState extends State<_DeckResultRow> {
               widget.index.language,
               deckKey,
               state.settings.spokenLanguages,
+              native: native,
             );
       if (failure != null) {
         state.log.warning('Hidden deck $deckKey was not added: $failure');
@@ -382,7 +383,7 @@ class _DeckResultRowState extends State<_DeckResultRow> {
                   OutlinedButton.icon(
                     onPressed: _adding || deckKey == null
                         ? null
-                        : () => _add(state, deckKey),
+                        : () => _add(state, deckKey, shelf?.file.native),
                     icon: const Icon(Icons.add, size: 18),
                     label: Text(
                       _adding ? l10n.searchAdding : l10n.searchAddToCourses,

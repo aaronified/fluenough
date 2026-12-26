@@ -1,3 +1,4 @@
+import '../core/decks/deck_index.dart';
 import '../core/decks/language_catalog.dart';
 import '../core/decks/language_summary.dart' show SummaryCourse;
 import '../core/models/deck.dart';
@@ -43,6 +44,7 @@ extension LanguageOffer on AppState {
               ownNames: ownNames,
               hasCulture: !noCulture.contains(offered.code),
               chain: (native) => courseChain(entry.code, native),
+              size: _downloadBytes(entry),
             ),
             onPhone.contains(offered.code),
           )
@@ -72,6 +74,17 @@ extension LanguageOffer on AppState {
             .progressFor(spoken, native: courseNative(code))
             ?.builtLevel ??
         0;
+  }
+
+  /// What downloading [entry]'s course takes, in bytes: of the language that
+  /// explains it, and of what fills in (ADR-0064). Null where no deck
+  /// teaches it from another language.
+  int? _downloadBytes(IndexLanguage entry) {
+    final chain = downloadChain(entry.code);
+    if (chain.isEmpty) return null;
+    return entry
+        .filesForCourse(<List<String>>[chain])
+        .fold<int>(0, (sum, file) => sum + file.size);
   }
 
   CatalogLanguage _withPhoneSize(CatalogLanguage language, bool onPhone) =>
@@ -267,7 +280,7 @@ Set<String> _learnedCardsOf(AppState state) => <String>{
     if (value.repetitions > 0) key.cardId,
 };
 
-/// The script test (#554), as the language picker reads it of the app.
+/// A course's script lessons (#554).
 extension ScriptLessons on AppState {
   /// [language]'s script lessons in its course explained in [native], or the
   /// language it is now: the decks its path marks as needing the alphabet
@@ -285,49 +298,9 @@ extension ScriptLessons on AppState {
     ];
   }
 
-  /// Whether [language]'s script lessons are skipped: each placed, as a
-  /// passed script test places them.
+  /// Whether [language]'s script lessons are skipped: each placed.
   bool scriptLessonsSkipped(String language, {String? native}) {
     final lessons = scriptLessons(language, native: native);
     return lessons.isNotEmpty && lessons.every(isPlaced);
-  }
-
-  /// Skips [language]'s script lessons, placing them as known, after a
-  /// passed script test; or, after a failed one, teaches them again.
-  void skipScriptLessons(String language, bool skip, {String? native}) {
-    final ids = <String>{
-      for (final entry in scriptLessons(language, native: native)) entry.id,
-    };
-    final placed = settings.placedDecks;
-    settings.placedDecks = skip
-        ? <String>{...placed, ...ids}
-        : placed.difference(ids);
-  }
-
-  /// How far the learner is through [language]'s script lessons (#626): how
-  /// many of them there are, how many have every card learned, and the share
-  /// of their cards learned, 0–1. Null while the lessons are not on the
-  /// phone.
-  ({int decks, int learnedDecks, double share})? scriptProgress(
-    String language,
-  ) {
-    final lessons = scriptLessons(language);
-    if (lessons.isEmpty) return null;
-    final learned = _learnedCardsOf(this);
-    var cards = 0;
-    var known = 0;
-    var done = 0;
-    for (final entry in lessons) {
-      final ids = <String>[for (final card in entry.cards) card.id];
-      final got = ids.where(learned.contains).length;
-      cards += ids.length;
-      known += got;
-      if (ids.isNotEmpty && got == ids.length) done++;
-    }
-    return (
-      decks: lessons.length,
-      learnedDecks: done,
-      share: cards == 0 ? 0 : known / cards,
-    );
   }
 }

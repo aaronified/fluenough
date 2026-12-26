@@ -493,10 +493,7 @@ class _CheckedDeck extends StatelessWidget {
       liveRegion: true,
       child: Container(
         padding: const EdgeInsetsDirectional.all(20),
-        decoration: BoxDecoration(
-          color: scheme.surfaceContainer,
-          borderRadius: BorderRadius.circular(AppRadii.group),
-        ),
+        decoration: AppCards.decoration(scheme),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: <Widget>[

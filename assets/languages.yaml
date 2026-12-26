@@ -23,6 +23,8 @@
 #                   `iso639_3` carries, three letters, not a promise that it
 #                   is in ISO 639-3.
 #   name, own_name  its English name, and its name for itself (in its script)
+#   own_names       for a language written in several scripts, its name for
+#                   itself in each, by script; one left out has own_name
 #   scripts         the scripts it is written in, as deck files name them
 #                   (`latin`, `bengali`), its own first: the one its courses
 #                   are written in, which the review-pair rule compares (#551).
@@ -51,6 +53,12 @@
 #                   `languageFamilies` in lib/features/languages/language_views.dart.
 #                   The family is shown in a language's i dialog; Add a
 #                   language no longer groups by it.
+#   region          where it is from, for Add a language's "Where it is from"
+#                   filter: south_asia, east_asia, west_asia_africa, europe,
+#                   americas, or none (an invented language, or a notation).
+#   ancient         optional: `true` for a language no longer spoken as it
+#                   is taught (Classical Sanskrit, Latin, Sumerian), which
+#                   the "Kind" filter lists as Ancient.
 #   code            two or three letters. A language with no ISO 639-1 code
 #                   uses its 639-3 code; one with no ISO code at all (Dothraki,
 #                   High Valyrian) takes a private-use code, qaa to qtz, as
@@ -129,135 +137,135 @@
 schema: 1
 kind: languages
 languages:
-  - { code: "en", iso639_3: "eng", name: "English", aliases: ["इंग्लिश", "ইংলিশ", "ઇંગ્લિશ", "இங்கிலீஷ்"], own_name: "English", scripts: ["latin"], family: "germanic", dialect: "Any variety",
+  - { code: "en", iso639_3: "eng", name: "English", aliases: ["इंग्लिश", "ইংলিশ", "ઇંગ્લિશ", "இங்கிலீஷ்"], own_name: "English", scripts: ["latin"], family: "germanic", region: "europe", dialect: "Any variety",
       script_question: "Can you read the Latin script?", script_can_read: "I can read the Latin script" }
-  - { code: "es", popular: true, dialect: "Castilian Spanish (Spain)", iso639_3: "spa", name: "Spanish", aliases: ["स्पेनी", "স্পেনীয়"], own_name: "Español", scripts: ["latin"], family: "romance",
+  - { code: "es", popular: true, dialect: "Castilian Spanish (Spain)", iso639_3: "spa", name: "Spanish", aliases: ["स्पेनी", "স্পেনীয়", "Castellano"], own_name: "Español", scripts: ["latin"], family: "romance", region: "europe",
       script_question: "¿Sabes leer la escritura latina?", script_can_read: "Sé leer la escritura latina", script_text: "unchecked" }  # Claude-written, for a speaker to check
-  - { code: "fr", popular: true, dialect: "Standard French (France)", iso639_3: "fra", name: "French", aliases: ["फ्रांसीसी", "ফ্রেঞ্চ", "ஃபிரெஞ்சு"], own_name: "Français", scripts: ["latin"], family: "romance",
+  - { code: "fr", popular: true, dialect: "Standard French (France)", iso639_3: "fra", name: "French", aliases: ["फ्रांसीसी", "ফ্রেঞ্চ", "ஃபிரெஞ்சு"], own_name: "Français", scripts: ["latin"], family: "romance", region: "europe",
       script_question: "Savez-vous lire l'écriture latine ?", script_can_read: "Je sais lire l'écriture latine", script_text: "unchecked" }  # Claude-written, for a speaker to check
-  - { code: "te", popular: true, iso639_3: "tel", name: "Telugu", aliases: ["तेलगु", "তেলেগু", "તેલગુ", "தெலுகு"], own_name: "తెలుగు", scripts: ["telugu"], family: "dravidian",
+  - { code: "te", popular: true, iso639_3: "tel", name: "Telugu", aliases: ["तेलगु", "তেলেগু", "તેલગુ", "தெலுகு"], own_name: "తెలుగు", scripts: ["telugu"], family: "dravidian", region: "south_asia",
       script_question: "మీరు తెలుగు లిపిని చదవగలరా?", script_can_read: "నేను తెలుగు లిపిని చదవగలను", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "hi", popular: true, dialect: "Khari Boli (खड़ी बोली), standard Hindustani", iso639_3: "hin", name: "Hindustani", own_name: "हिन्दुस्तानी · ہندوستانی", scripts: ["devanagari", "perso_arabic"], family: "indo_aryan",
+  - { code: "hi", popular: true, dialect: "Khari Boli (खड़ी बोली), standard Hindustani", iso639_3: "hin", name: "Hindustani", own_name: "हिन्दुस्तानी · ہندوستانی", own_names: { devanagari: "हिन्दुस्तानी", perso_arabic: "ہندوستانی" }, scripts: ["devanagari", "perso_arabic"], family: "indo_aryan", region: "south_asia",
       aliases: ["Hindi", "Urdu", "हिन्दी", "उर्दू", "اردو", "ہندی", "হিন্দি", "উর্দু", "હિન્દી", "ઉર્દૂ", "இந்தி", "ஹிந்தி", "உருது", "హిందీ", "ఉర్దూ"],
       scripts_question: "आप हिन्दुस्तानी किन लिपियों में पढ़ सकते हैं?",
       script_can_read: { devanagari: "मुझे देवनागरी लिपि पढ़नी आती है", "perso_arabic": "مجھے فارسی-عربی (اردو) رسم الخط پڑھنا آتا ہے" }, script_text: "unchecked" }  # Hindi and Urdu as one course (#623); Claude-written, for a speaker to check
-  - { code: "bn", popular: true, dialect: "Standard Colloquial Bengali (চলিত), Kolkata (Rarhi)", iso639_3: "ben", name: "Bengali", aliases: ["बंगाली", "বাঙলা", "બાંગ્લા", "பெங்காலி", "பங்களா", "బంగ్లా"], own_name: "বাংলা", scripts: ["bengali"], family: "indo_aryan",
+  - { code: "bn", popular: true, dialect: "Standard Colloquial Bengali (চলিত), Kolkata (Rarhi)", iso639_3: "ben", name: "Bengali", aliases: ["बंगाली", "বাঙলা", "બાંગ્લા", "பெங்காலி", "பங்களா", "బంగ్లా", "Bangla"], own_name: "বাংলা", scripts: ["bengali"], family: "indo_aryan", region: "south_asia",
       script_question: "আপনি কি পূর্ব নাগরী লিপি পড়তে পারেন?", script_can_read: "আমি পূর্ব নাগরী লিপি পড়তে পারি" }
-  - { code: "mr", popular: true, iso639_3: "mar", name: "Marathi", own_name: "मराठी", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "mr", popular: true, iso639_3: "mar", name: "Marathi", own_name: "मराठी", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "तुम्हाला देवनागरी लिपी वाचता येते का?", script_can_read: "मला देवनागरी लिपी वाचता येते", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "kn", popular: true, iso639_3: "kan", name: "Kannada", own_name: "ಕನ್ನಡ", scripts: ["kannada"], family: "dravidian",
+  - { code: "kn", popular: true, iso639_3: "kan", name: "Kannada", own_name: "ಕನ್ನಡ", scripts: ["kannada"], family: "dravidian", region: "south_asia",
       script_question: "ನೀವು ಕನ್ನಡ ಲಿಪಿಯನ್ನು ಓದಬಲ್ಲಿರಾ?", script_can_read: "ನಾನು ಕನ್ನಡ ಲಿಪಿಯನ್ನು ಓದಬಲ್ಲೆ", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "ja", popular: true, dialect: "Standard Japanese (標準語), Tokyo", iso639_3: "jpn", name: "Japanese", aliases: ["जापानीज़", "জাপানিজ", "ஜப்பானிய"], own_name: "日本語", scripts: ["kana", "han"], family: "japonic",
+  - { code: "ja", popular: true, dialect: "Standard Japanese (標準語), Tokyo", iso639_3: "jpn", name: "Japanese", aliases: ["जापानीज़", "জাপানিজ", "ஜப்பானிய", "Nihongo"], own_name: "日本語", scripts: ["kana", "han"], family: "japonic", region: "east_asia",
       scripts_question: "どの文字を読めますか？",
       script_can_read: { kana: "かなが読めます", han: "漢字が読めます" }, script_text: "unchecked" }  # Claude-written, for a speaker to check
-  - { code: "as", iso639_3: "asm", name: "Assamese", own_name: "অসমীয়া", scripts: ["bengali"], family: "indo_aryan",
+  - { code: "as", iso639_3: "asm", name: "Assamese", aliases: ["Asomiya"], own_name: "অসমীয়া", scripts: ["bengali"], family: "indo_aryan", region: "south_asia",
       script_question: "আপুনি পূব নাগৰী লিপি পঢ়িব পাৰেনে?", script_can_read: "মই পূব নাগৰী লিপি পঢ়িব পাৰোঁ", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "brx", iso639_3: "brx", name: "Bodo", own_name: "बड़ो", scripts: ["devanagari"], family: "tibeto_burman",
+  - { code: "brx", iso639_3: "brx", name: "Bodo", own_name: "बड़ो", scripts: ["devanagari"], family: "tibeto_burman", region: "south_asia",
       script_question: "नों देवनागरी लिपि फरायनो हागोन ला?", script_can_read: "आं देवनागरी लिपि फरायनो हागोन", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "doi", iso639_3: "doi", name: "Dogri", own_name: "डोगरी", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "doi", iso639_3: "doi", name: "Dogri", own_name: "डोगरी", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "के तुसेंगी देवनागरी लिपि पढ़नी औंदी ऐ?", script_can_read: "मिगी देवनागरी लिपि पढ़नी औंदी ऐ", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "gu", iso639_3: "guj", name: "Gujarati", own_name: "ગુજરાતી", scripts: ["gujarati"], family: "indo_aryan",
+  - { code: "gu", iso639_3: "guj", name: "Gujarati", own_name: "ગુજરાતી", scripts: ["gujarati"], family: "indo_aryan", region: "south_asia",
       script_question: "શું તમે ગુજરાતી લિપિ વાંચી શકો છો?", script_can_read: "હું ગુજરાતી લિપિ વાંચી શકું છું", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "ks", iso639_3: "kas", name: "Kashmiri", own_name: "کٲشُر", scripts: ["perso_arabic", "devanagari"], family: "indo_aryan",
+  - { code: "ks", iso639_3: "kas", name: "Kashmiri", aliases: ["Koshur"], own_name: "کٲشُر", own_names: { perso_arabic: "کٲشُر", devanagari: "कॉशुर" }, scripts: ["perso_arabic", "devanagari"], family: "indo_aryan", region: "south_asia",
       scripts_question: "توٚہہِ کوٚن لِپِیَن منٛز ہیکِو کٲشُر پَرُن؟",
       script_can_read: { perso_arabic: "بہٕ ہیکہٕ فارسی-عربی لِپی پَرُن", devanagari: "بہٕ ہیکہٕ دیوناگری لِپی پَرُن" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "kok", iso639_3: "kok", name: "Konkani", own_name: "कोंकणी", scripts: ["devanagari", "kannada", "malayalam"], family: "indo_aryan",
+  - { code: "kok", iso639_3: "kok", name: "Konkani", own_name: "कोंकणी", own_names: { devanagari: "कोंकणी", kannada: "ಕೊಂಕಣಿ", malayalam: "കൊങ്കണി" }, scripts: ["devanagari", "kannada", "malayalam"], family: "indo_aryan", region: "south_asia",
       scripts_question: "तुमी कोंकणी खंयच्या लिपींनी वाचूं शकता?",
       script_can_read: { devanagari: "म्हाका देवनागरी लिपी वाचपाक येता", kannada: "म्हाका कन्नड लिपी वाचपाक येता", malayalam: "म्हाका मलयाळम लिपी वाचपाक येता" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "mai", iso639_3: "mai", name: "Maithili", own_name: "मैथिली", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "mai", iso639_3: "mai", name: "Maithili", own_name: "मैथिली", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "की अहाँ देवनागरी लिपि पढ़ि सकैत छी?", script_can_read: "हम देवनागरी लिपि पढ़ि सकैत छी", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "ml", iso639_3: "mal", name: "Malayalam", own_name: "മലയാളം", scripts: ["malayalam"], family: "dravidian",
+  - { code: "ml", iso639_3: "mal", name: "Malayalam", own_name: "മലയാളം", scripts: ["malayalam"], family: "dravidian", region: "south_asia",
       script_question: "നിങ്ങൾക്ക് മലയാളം ലിപി വായിക്കാൻ അറിയാമോ?", script_can_read: "എനിക്ക് മലയാളം ലിപി വായിക്കാൻ അറിയാം", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "mni", iso639_3: "mni", name: "Manipuri", own_name: "মৈতৈলোন্", scripts: ["meitei_mayek", "bengali"], family: "tibeto_burman",
+  - { code: "mni", iso639_3: "mni", name: "Manipuri", aliases: ["Meitei"], own_name: "মৈতৈলোন্", scripts: ["meitei_mayek", "bengali"], family: "tibeto_burman", region: "south_asia",
       scripts_question: "নহাক্না মৈতৈলোন্ করি করি লিপিদা পাবা ঙম্মগা?",
       script_can_read: { bengali: "ঐনা পূর্ব নাগরী লিপি পাবা ঙম্মি", meitei_mayek: "ঐনা মীতৈ মায়েক লিপি পাবা ঙম্মি" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "ne", iso639_3: "npi", name: "Nepali", own_name: "नेपाली", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "ne", iso639_3: "npi", name: "Nepali", own_name: "नेपाली", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "के तपाईं देवनागरी लिपि पढ्न सक्नुहुन्छ?", script_can_read: "म देवनागरी लिपि पढ्न सक्छु", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "or", iso639_3: "ory", name: "Odia", own_name: "ଓଡ଼ିଆ", scripts: ["odia"], family: "indo_aryan",
+  - { code: "or", iso639_3: "ory", name: "Odia", aliases: ["Oriya"], own_name: "ଓଡ଼ିଆ", scripts: ["odia"], family: "indo_aryan", region: "south_asia",
       script_question: "ଆପଣ ଓଡ଼ିଆ ଲିପି ପଢ଼ି ପାରିବେ କି?", script_can_read: "ମୁଁ ଓଡ଼ିଆ ଲିପି ପଢ଼ି ପାରେ", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "pa", dialect: "Majhi (ਮਾਝੀ), the Eastern Punjabi standard", iso639_3: "pan", name: "Punjabi", own_name: "ਪੰਜਾਬੀ", scripts: ["gurmukhi", "shahmukhi"], family: "indo_aryan",
+  - { code: "pa", dialect: "Majhi (ਮਾਝੀ), the Eastern Punjabi standard", iso639_3: "pan", name: "Punjabi", aliases: ["Panjabi"], own_name: "ਪੰਜਾਬੀ", own_names: { gurmukhi: "ਪੰਜਾਬੀ", shahmukhi: "پنجابی" }, scripts: ["gurmukhi", "shahmukhi"], family: "indo_aryan", region: "south_asia",
       scripts_question: "ਤੁਸੀਂ ਪੰਜਾਬੀ ਕਿਹੜੀਆਂ ਲਿਪੀਆਂ ਵਿੱਚ ਪੜ੍ਹ ਸਕਦੇ ਹੋ?",
       script_can_read: { gurmukhi: "ਮੈਨੂੰ ਗੁਰਮੁਖੀ ਲਿਪੀ ਪੜ੍ਹਨੀ ਆਉਂਦੀ ਹੈ", shahmukhi: "ਮੈਨੂੰ ਸ਼ਾਹਮੁਖੀ ਲਿਪੀ ਪੜ੍ਹਨੀ ਆਉਂਦੀ ਹੈ" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "sa", dialect: "Classical Sanskrit (संस्कृतम्), as Pāṇini's grammar fixes it", iso639_3: "san", name: "Classical Sanskrit", aliases: ["Sanskrit", "Pāṇinian", "संस्कृत"], own_name: "संस्कृतम्", scripts: ["devanagari"], book_scripts: ["latin"], family: "indo_aryan",
+  - { code: "sa", dialect: "Classical Sanskrit (संस्कृतम्), as Pāṇini's grammar fixes it", iso639_3: "san", name: "Classical Sanskrit", aliases: ["Sanskrit", "Pāṇinian", "संस्कृत", "Samskritam"], own_name: "संस्कृतम्", scripts: ["devanagari"], book_scripts: ["latin"], family: "indo_aryan", region: "south_asia", ancient: true,
       script_question: "किं भवान् देवनागरीलिपिं पठितुं शक्नोति?", script_can_read: "अहं देवनागरीलिपिं पठितुं शक्नोमि", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "sat", iso639_3: "sat", name: "Santali", own_name: "ᱥᱟᱱᱛᱟᱲᱤ", scripts: ["ol_chiki", "latin", "devanagari", "bengali"], family: "austroasiatic",
+  - { code: "sat", iso639_3: "sat", name: "Santali", aliases: ["Santhali"], own_name: "ᱥᱟᱱᱛᱟᱲᱤ", scripts: ["ol_chiki", "latin", "devanagari", "bengali"], family: "austroasiatic", region: "south_asia",
       scripts_question: "ᱟᱢ ᱪᱚᱠ ᱪᱚᱠ ᱞᱤᱯᱤ ᱛᱮ ᱥᱟᱱᱛᱟᱲᱤ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ?",
       script_can_read: { ol_chiki: "ᱤᱧ ᱚᱞ ᱪᱤᱠᱤ ᱞᱤᱯᱤ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ", latin: "ᱤᱧ ᱞᱟᱛᱤᱱ ᱞᱤᱯᱤ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ", devanagari: "ᱤᱧ ᱫᱮᱵᱚᱱᱟᱜᱚᱨᱤ ᱞᱤᱯᱤ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ", bengali: "ᱤᱧ ᱯᱩᱨᱵᱤ ᱱᱟᱜᱨᱤ ᱞᱤᱯᱤ ᱯᱟᱲᱦᱟᱣ ᱫᱟᱲᱮᱭᱟᱜ ᱠᱟᱱᱟ" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "sd", iso639_3: "snd", name: "Sindhi", own_name: "سنڌي", scripts: ["perso_arabic", "devanagari"], family: "indo_aryan",
+  - { code: "sd", iso639_3: "snd", name: "Sindhi", own_name: "سنڌي", own_names: { perso_arabic: "سنڌي", devanagari: "सिन्धी" }, scripts: ["perso_arabic", "devanagari"], family: "indo_aryan", region: "south_asia",
       scripts_question: "ڇا توهان سنڌي ڪهڙين لپين ۾ پڙهي سگهو ٿا؟",
       script_can_read: { perso_arabic: "مون کي فارسي-عربي لپي پڙهڻ اچي ٿي", devanagari: "مون کي ديوناگري لپي پڙهڻ اچي ٿي" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "ta", iso639_3: "tam", name: "Tamil", aliases: ["તમિલ"], own_name: "தமிழ்", scripts: ["tamil"], family: "dravidian",
+  - { code: "ta", iso639_3: "tam", name: "Tamil", aliases: ["તમિલ", "Tamizh"], own_name: "தமிழ்", scripts: ["tamil"], family: "dravidian", region: "south_asia",
       script_question: "உங்களால் தமிழ் எழுத்துமுறையைப் படிக்க முடியுமா?", script_can_read: "என்னால் தமிழ் எழுத்துமுறையைப் படிக்க முடியும்", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "bho", iso639_3: "bho", name: "Bhojpuri", own_name: "भोजपुरी", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "bho", iso639_3: "bho", name: "Bhojpuri", own_name: "भोजपुरी", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "का रउआ देवनागरी लिपि पढ़ सकत बानी?", script_can_read: "हम देवनागरी लिपि पढ़ सकत बानी", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "tcy", iso639_3: "tcy", name: "Tulu", own_name: "ತುಳು", scripts: ["kannada"], family: "dravidian",
+  - { code: "tcy", iso639_3: "tcy", name: "Tulu", own_name: "ತುಳು", scripts: ["kannada"], family: "dravidian", region: "south_asia",
       script_question: "ಈರ್ ಕನ್ನಡ ಲಿಪಿನ್ ಓದುಲೆ ಆಪುಂಡಾ?", script_can_read: "ಏನ್ ಕನ್ನಡ ಲಿಪಿನ್ ಓದುಲೆ ಆಪುಂಡು", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "raj", iso639_3: "raj", name: "Rajasthani", own_name: "राजस्थानी", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "raj", iso639_3: "raj", name: "Rajasthani", own_name: "राजस्थानी", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "कांई आप देवनागरी लिपि पढ़ सको हो?", script_can_read: "म्हैं देवनागरी लिपि पढ़ सकूं हूं", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "mag", iso639_3: "mag", name: "Magahi", own_name: "मगही", scripts: ["devanagari", "kaithi"], family: "indo_aryan",
+  - { code: "mag", iso639_3: "mag", name: "Magahi", own_name: "मगही", scripts: ["devanagari", "kaithi"], family: "indo_aryan", region: "south_asia",
       scripts_question: "की अपने कउन लिपि पढ़ सकऽ हथिन?",
       script_can_read: { devanagari: "हम देवनागरी लिपि पढ़ सकऽ ही", kaithi: "हम कैथी लिपि पढ़ सकऽ ही" }, script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "hne", iso639_3: "hne", name: "Chhattisgarhi", own_name: "छत्तीसगढ़ी", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "hne", iso639_3: "hne", name: "Chhattisgarhi", own_name: "छत्तीसगढ़ी", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "का आप देवनागरी लिपि पढ़ सकथौ?", script_can_read: "मैं देवनागरी लिपि पढ़ सकथौं", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "awa", iso639_3: "awa", name: "Awadhi", own_name: "अवधी", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "awa", iso639_3: "awa", name: "Awadhi", own_name: "अवधी", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "का आप देवनागरी लिपि पढ़ि सकत हैं?", script_can_read: "हम देवनागरी लिपि पढ़ि सकित है", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "bgc", iso639_3: "bgc", name: "Haryanvi", own_name: "हरियाणवी", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "bgc", iso639_3: "bgc", name: "Haryanvi", own_name: "हरियाणवी", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "के आप देवनागरी लिपि पढ़ सको सो?", script_can_read: "मैं देवनागरी लिपि पढ़ सकूँ सूँ", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "kfy", iso639_3: "kfy", name: "Kumaoni", own_name: "कुमाऊँनी", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "kfy", iso639_3: "kfy", name: "Kumaoni", own_name: "कुमाऊँनी", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "के आप देवनागरी लिपि पढ़ सकछा?", script_can_read: "मैं देवनागरी लिपि पढ़ सकनूं", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "gbm", iso639_3: "gbm", name: "Garhwali", own_name: "गढ़वळि", scripts: ["devanagari"], family: "indo_aryan",
+  - { code: "gbm", iso639_3: "gbm", name: "Garhwali", own_name: "गढ़वळि", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia",
       script_question: "क्या आप देवनागरी लिपि पढ़ सकदन?", script_can_read: "मि देवनागरी लिपि पढ़ सकदु", script_text: "unchecked" }  # Claude-written, for a speaker to check (#552)
-  - { code: "lus", iso639_3: "lus", name: "Mizo", own_name: "Mizo ṭawng", scripts: ["latin"], family: "tibeto_burman" }
-  - { code: "kha", iso639_3: "kha", name: "Khasi", own_name: "Ka Ktien Khasi", scripts: ["latin"], family: "austroasiatic" }
-  - { code: "gom", iso639_3: "gom", name: "Goan Konkani", own_name: "Konknni", scripts: ["latin"], family: "indo_aryan" }
+  - { code: "lus", iso639_3: "lus", name: "Mizo", own_name: "Mizo ṭawng", scripts: ["latin"], family: "tibeto_burman", region: "south_asia" }
+  - { code: "kha", iso639_3: "kha", name: "Khasi", own_name: "Ka Ktien Khasi", scripts: ["latin"], family: "austroasiatic", region: "south_asia" }
+  - { code: "gom", iso639_3: "gom", name: "Goan Konkani", own_name: "Konknni", scripts: ["latin"], family: "indo_aryan", region: "south_asia" }
   # The living and constructed languages the course paths teach (#613).
-  - { code: "de", dialect: "Standard German (Germany)", iso639_3: "deu", name: "German", own_name: "Deutsch", scripts: ["latin"], family: "germanic",
+  - { code: "de", dialect: "Standard German (Germany)", iso639_3: "deu", name: "German", own_name: "Deutsch", scripts: ["latin"], family: "germanic", region: "europe",
       script_question: "Können Sie die lateinische Schrift lesen?", script_can_read: "Ich kann die lateinische Schrift lesen", script_text: "unchecked" }  # Claude-written, for a speaker to check
-  - { code: "zh", dialect: "Putonghua (普通话), as taught in mainland China", iso639_3: "cmn", name: "Mandarin Chinese", own_name: "中文", scripts: ["han_simplified", "han_traditional"], family: "sinitic",
-      aliases: ["Chinese", "Mandarin", "汉语", "漢語", "普通话", "चाइनीज़", "চাইনিজ", "ચીની", "சைனீஸ்", "చైనా"],
+  - { code: "zh", dialect: "Putonghua (普通话), as taught in mainland China", iso639_3: "cmn", name: "Mandarin Chinese", own_name: "中文", scripts: ["han_simplified", "han_traditional"], family: "sinitic", region: "east_asia",
+      aliases: ["Chinese", "Mandarin", "汉语", "漢語", "普通话", "चाइनीज़", "চাইনিজ", "ચીની", "சைனீஸ்", "చైనా", "Zhongwen", "Putonghua", "Hanyu"],
       scripts_question: "你能读哪几种汉字？",
       script_can_read: { han_simplified: "我能读简体汉字", han_traditional: "我能讀繁體漢字" }, script_text: "unchecked" }  # Claude-written, for a speaker to check
-  - { code: "ko", dialect: "Standard Korean (표준어), Seoul", iso639_3: "kor", name: "Korean", aliases: ["कोरियन", "કોરિયાઈ"], own_name: "한국어", scripts: ["hangul"], family: "koreanic",
+  - { code: "ko", dialect: "Standard Korean (표준어), Seoul", iso639_3: "kor", name: "Korean", aliases: ["कोरियन", "કોરિયાઈ", "Hangugeo"], own_name: "한국어", scripts: ["hangul"], family: "koreanic", region: "east_asia",
       script_question: "한글을 읽을 수 있나요?", script_can_read: "한글을 읽을 수 있습니다", script_text: "unchecked" }  # Claude-written, for a speaker to check
-  - { code: "eo", dialect: "No dialects: one standard (Fundamento)", iso639_3: "epo", name: "Esperanto", own_name: "Esperanto", scripts: ["latin"], family: "constructed",
+  - { code: "eo", dialect: "No dialects: one standard (Fundamento)", iso639_3: "epo", name: "Esperanto", own_name: "Esperanto", scripts: ["latin"], family: "constructed", region: "none",
       script_question: "Ĉu vi povas legi la latinan skribon?", script_can_read: "Mi povas legi la latinan skribon", script_text: "unchecked" }  # Claude-written, for a speaker to check
-  - { code: "tok", dialect: "No dialects: one standard", iso639_3: "tok", name: "Toki Pona", own_name: "toki pona", scripts: ["latin", "sitelen_pona"], family: "constructed",
+  - { code: "tok", dialect: "No dialects: one standard", iso639_3: "tok", name: "Toki Pona", own_name: "toki pona", scripts: ["latin", "sitelen_pona"], family: "constructed", region: "none",
       scripts_question: "sina ken lukin e toki pona kepeken sitelen seme?",
       script_can_read: { latin: "mi ken lukin e sitelen Lasina", sitelen_pona: "mi ken lukin e sitelen pona" }, script_text: "unchecked" }  # sitelen pona with Latin (owner, 2026-11-16); Claude-written, for a speaker to check
-  - { code: "jbo", iso639_3: "jbo", name: "Lojban", own_name: "la .lojban.", scripts: ["latin"], family: "constructed" }
-  - { code: "isv", iso639_3: "isv", name: "Interslavic", own_name: "Medžuslovjansky · Меджусловјанскы", scripts: ["latin", "cyrillic"], family: "constructed",
+  - { code: "jbo", iso639_3: "jbo", name: "Lojban", own_name: "la .lojban.", scripts: ["latin"], family: "constructed", region: "none" }
+  - { code: "isv", iso639_3: "isv", name: "Interslavic", own_name: "Medžuslovjansky · Меджусловјанскы", own_names: { latin: "Medžuslovjansky", cyrillic: "Меджусловјанскы" }, scripts: ["latin", "cyrillic"], family: "constructed", region: "none",
       aliases: ["Slovianski", "Medžuslovjansky", "Меджусловјанскы"] }
   # The planned languages (#959): listed so the scope is clear, with no decks yet.
   # Living languages of the language-paths scheme (wiki/Plan-Language-Paths-Scheme.md).
-  - { code: "pt", iso639_3: "por", name: "Portuguese", aliases: ["पोर्तुगीज़"], own_name: "Português", scripts: ["latin"], family: "romance" }
-  - { code: "it", iso639_3: "ita", name: "Italian", aliases: ["इटालियन", "ইটালিয়ান"], own_name: "Italiano", scripts: ["latin"], family: "romance" }
-  - { code: "ca", iso639_3: "cat", name: "Catalan", own_name: "Català", scripts: ["latin"], family: "romance" }
-  - { code: "sv", iso639_3: "swe", name: "Swedish", own_name: "Svenska", scripts: ["latin"], family: "germanic" }
-  - { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", own_name: "Norsk bokmål", scripts: ["latin"], family: "germanic",
+  - { code: "pt", iso639_3: "por", name: "Portuguese", aliases: ["पोर्तुगीज़"], own_name: "Português", scripts: ["latin"], family: "romance", region: "europe" }
+  - { code: "it", iso639_3: "ita", name: "Italian", aliases: ["इटालियन", "ইটালিয়ান"], own_name: "Italiano", scripts: ["latin"], family: "romance", region: "europe" }
+  - { code: "ca", iso639_3: "cat", name: "Catalan", own_name: "Català", scripts: ["latin"], family: "romance", region: "europe" }
+  - { code: "sv", iso639_3: "swe", name: "Swedish", own_name: "Svenska", scripts: ["latin"], family: "germanic", region: "europe" }
+  - { code: "nb", iso639_3: "nob", name: "Norwegian (Bokmål)", own_name: "Norsk bokmål", scripts: ["latin"], family: "germanic", region: "europe",
       aliases: ["Norwegian", "Norsk", "Bokmål"] }
-  - { code: "yi", iso639_3: "yid", name: "Yiddish", own_name: "ייִדיש", scripts: ["hebrew"], family: "germanic" }
-  - { code: "ru", iso639_3: "rus", name: "Russian", aliases: ["रशियन", "রাশিয়ান", "રૂસી"], own_name: "Русский", scripts: ["cyrillic"], family: "slavic" }
-  - { code: "pl", iso639_3: "pol", name: "Polish", own_name: "Polski", scripts: ["latin"], family: "slavic" }
-  - { code: "hbs", iso639_3: "hbs", name: "Serbo-Croatian", own_name: "Srpskohrvatski · Српскохрватски", scripts: ["latin", "cyrillic"], family: "slavic",
+  - { code: "yi", iso639_3: "yid", name: "Yiddish", own_name: "ייִדיש", scripts: ["hebrew"], family: "germanic", region: "europe" }
+  - { code: "ru", iso639_3: "rus", name: "Russian", aliases: ["रशियन", "রাশিয়ান", "રૂસી", "Russkij"], own_name: "Русский", scripts: ["cyrillic"], family: "slavic", region: "europe" }
+  - { code: "pl", iso639_3: "pol", name: "Polish", own_name: "Polski", scripts: ["latin"], family: "slavic", region: "europe" }
+  - { code: "hbs", iso639_3: "hbs", name: "Serbo-Croatian", own_name: "Srpskohrvatski · Српскохрватски", own_names: { latin: "Srpskohrvatski", cyrillic: "Српскохрватски" }, scripts: ["latin", "cyrillic"], family: "slavic", region: "europe",
       aliases: ["Serbian", "Croatian", "Bosnian", "Montenegrin", "Srpski", "Hrvatski", "Српски", "Bosanski"] }
-  - { code: "el", iso639_3: "ell", name: "Greek (Modern)", own_name: "Ελληνικά", scripts: ["greek"], family: "hellenic",
-      aliases: ["Greek", "Modern Greek", "ग्रीक"] }
-  - { code: "he", iso639_3: "heb", name: "Hebrew", own_name: "עברית", scripts: ["hebrew"], family: "afroasiatic" }
-  - { code: "fi", iso639_3: "fin", name: "Finnish", own_name: "Suomi", scripts: ["latin"], family: "uralic" }
-  - { code: "hu", iso639_3: "hun", name: "Hungarian", own_name: "Magyar", scripts: ["latin"], family: "uralic" }
-  - { code: "tr", iso639_3: "tur", name: "Turkish", aliases: ["તુર્કી"], own_name: "Türkçe", scripts: ["latin"], family: "turkic" }
-  - { code: "eu", iso639_3: "eus", name: "Basque", own_name: "Euskara", scripts: ["latin"], family: "isolate" }
-  - { code: "ga", iso639_3: "gle", name: "Irish", own_name: "Gaeilge", scripts: ["latin"], family: "celtic",
+  - { code: "el", iso639_3: "ell", name: "Greek (Modern)", own_name: "Ελληνικά", scripts: ["greek"], family: "hellenic", region: "europe",
+      aliases: ["Greek", "Modern Greek", "ग्रीक", "Ellinika"] }
+  - { code: "he", iso639_3: "heb", name: "Hebrew", aliases: ["Ivrit"], own_name: "עברית", scripts: ["hebrew"], family: "afroasiatic", region: "west_asia_africa" }
+  - { code: "fi", iso639_3: "fin", name: "Finnish", own_name: "Suomi", scripts: ["latin"], family: "uralic", region: "europe" }
+  - { code: "hu", iso639_3: "hun", name: "Hungarian", own_name: "Magyar", scripts: ["latin"], family: "uralic", region: "europe" }
+  - { code: "tr", iso639_3: "tur", name: "Turkish", aliases: ["તુર્કી"], own_name: "Türkçe", scripts: ["latin"], family: "turkic", region: "west_asia_africa" }
+  - { code: "eu", iso639_3: "eus", name: "Basque", own_name: "Euskara", scripts: ["latin"], family: "isolate", region: "europe" }
+  - { code: "ga", iso639_3: "gle", name: "Irish", own_name: "Gaeilge", scripts: ["latin"], family: "celtic", region: "europe",
       aliases: ["Gaelic", "Irish Gaelic"] }
-  - { code: "ar", iso639_3: "arb", name: "Arabic", own_name: "العربية", scripts: ["arabic"], family: "afroasiatic",
-      aliases: ["Modern Standard Arabic", "अरेबिक", "অ্যারাবিক", "અરેબિક", "அரபு", "అరబ్బీ"] }
-  - { code: "yue", iso639_3: "yue", name: "Cantonese", own_name: "粵語", scripts: ["han_traditional"], family: "sinitic",
+  - { code: "ar", iso639_3: "arb", name: "Arabic", own_name: "العربية", scripts: ["arabic"], family: "afroasiatic", region: "west_asia_africa",
+      aliases: ["Modern Standard Arabic", "अरेबिक", "অ্যারাবিক", "અરેબિક", "அரபு", "అరబ్బీ", "Arabiyya"] }
+  - { code: "yue", iso639_3: "yue", name: "Cantonese", own_name: "粵語", scripts: ["han_traditional"], family: "sinitic", region: "east_asia",
       aliases: ["廣東話", "广东话"] }
-  - { code: "th", iso639_3: "tha", name: "Thai", own_name: "ภาษาไทย", scripts: ["thai"], family: "kra_dai" }
-  - { code: "vi", iso639_3: "vie", name: "Vietnamese", own_name: "Tiếng Việt", scripts: ["latin"], family: "austroasiatic" }
-  - { code: "fil", iso639_3: "fil", name: "Filipino", own_name: "Filipino", scripts: ["latin"], family: "austronesian",
+  - { code: "th", iso639_3: "tha", name: "Thai", aliases: ["Phasa Thai"], own_name: "ภาษาไทย", scripts: ["thai"], family: "kra_dai", region: "east_asia" }
+  - { code: "vi", iso639_3: "vie", name: "Vietnamese", own_name: "Tiếng Việt", scripts: ["latin"], family: "austroasiatic", region: "east_asia" }
+  - { code: "fil", iso639_3: "fil", name: "Filipino", own_name: "Filipino", scripts: ["latin"], family: "austronesian", region: "east_asia",
       aliases: ["Tagalog"] }
-  - { code: "ms", dialect: "Standard Malay (Bahasa Melayu), Malaysian and Bruneian", iso639_3: "zsm", name: "Malay", own_name: "Bahasa Melayu", scripts: ["latin"], family: "austronesian",
+  - { code: "ms", dialect: "Standard Malay (Bahasa Melayu), Malaysian and Bruneian", iso639_3: "zsm", name: "Malay", own_name: "Bahasa Melayu", scripts: ["latin"], family: "austronesian", region: "east_asia",
       aliases: ["Standard Malay"] }
   # The first-words languages (owner, 2026-11-02: "all should get their first
   # words this week only"). Their own script comes first; none has decks yet.
@@ -265,56 +273,56 @@ languages:
 # Malay teaches the Malaysian and Bruneian standard only. Persian and Pashto
 # are drawn in Noto Naskh Arabic, not the Nastaliq of the other Perso-Arabic
 # courses (`LANGUAGE_FONTS` in tools/deck_index.py).
-  - { code: "af", iso639_3: "afr", name: "Afrikaans", own_name: "Afrikaans", scripts: ["latin"], family: "germanic" }
-  - { code: "nl", iso639_3: "nld", name: "Dutch", own_name: "Nederlands", scripts: ["latin"], family: "germanic",
+  - { code: "af", iso639_3: "afr", name: "Afrikaans", own_name: "Afrikaans", scripts: ["latin"], family: "germanic", region: "west_asia_africa" }
+  - { code: "nl", iso639_3: "nld", name: "Dutch", own_name: "Nederlands", scripts: ["latin"], family: "germanic", region: "europe",
       aliases: ["Flemish"] }
-  - { code: "uk", iso639_3: "ukr", name: "Ukrainian", own_name: "Українська", scripts: ["cyrillic"], family: "slavic" }
-  - { code: "id", iso639_3: "ind", name: "Indonesian", own_name: "Bahasa Indonesia", scripts: ["latin"], family: "austronesian" }
-  - { code: "fa", dialect: "Standard Persian (فارسی معیار), as spoken in Tehran (the Iranian standard)", iso639_3: "fas", name: "Persian", own_name: "فارسی", scripts: ["perso_arabic"], family: "iranian",
+  - { code: "uk", iso639_3: "ukr", name: "Ukrainian", aliases: ["Ukrayinska"], own_name: "Українська", scripts: ["cyrillic"], family: "slavic", region: "europe" }
+  - { code: "id", iso639_3: "ind", name: "Indonesian", own_name: "Bahasa Indonesia", scripts: ["latin"], family: "austronesian", region: "east_asia" }
+  - { code: "fa", dialect: "Standard Persian (فارسی معیار), as spoken in Tehran (the Iranian standard)", iso639_3: "fas", name: "Persian", own_name: "فارسی", scripts: ["perso_arabic"], family: "iranian", region: "west_asia_africa",
       aliases: ["Farsi", "Dari", "Tajik", "पर्शियन", "ফারসি", "પર્શિયન", "ఫారసీ"] }
-  - { code: "ps", dialect: "Southern Pashto (کندهاري), the Kandahar standard", iso639_3: "pus", name: "Pashto", own_name: "پښتو", scripts: ["perso_arabic"], family: "iranian",
+  - { code: "ps", dialect: "Southern Pashto (کندهاري), the Kandahar standard", iso639_3: "pus", name: "Pashto", own_name: "پښتو", scripts: ["perso_arabic"], family: "iranian", region: "west_asia_africa",
       aliases: ["Pushto", "Pakhto"] }
-  - { code: "sw", iso639_3: "swh", name: "Swahili", own_name: "Kiswahili", scripts: ["latin"], family: "niger_congo" }
-  - { code: "ha", iso639_3: "hau", name: "Hausa", own_name: "Hausa", scripts: ["latin"], family: "afroasiatic" }
-  - { code: "so", iso639_3: "som", name: "Somali", own_name: "Soomaali", scripts: ["latin"], family: "afroasiatic" }
-  - { code: "qu", iso639_3: "que", name: "Quechua", own_name: "Runasimi", scripts: ["latin"], family: "quechuan" }
+  - { code: "sw", iso639_3: "swh", name: "Swahili", own_name: "Kiswahili", scripts: ["latin"], family: "niger_congo", region: "west_asia_africa" }
+  - { code: "ha", iso639_3: "hau", name: "Hausa", own_name: "Hausa", scripts: ["latin"], family: "afroasiatic", region: "west_asia_africa" }
+  - { code: "so", iso639_3: "som", name: "Somali", own_name: "Soomaali", scripts: ["latin"], family: "afroasiatic", region: "west_asia_africa" }
+  - { code: "qu", iso639_3: "que", name: "Quechua", own_name: "Runasimi", scripts: ["latin"], family: "quechuan", region: "americas" }
   # Ancient and reconstructed languages (owner, 2026-10-31).
-  - { code: "gmy", iso639_3: "gmy", name: "Mycenaean Greek", own_name: "Mycenaean Greek", scripts: ["linear_b"], family: "hellenic",
+  - { code: "gmy", iso639_3: "gmy", name: "Mycenaean Greek", own_name: "Mycenaean Greek", scripts: ["linear_b"], family: "hellenic", region: "europe", ancient: true,
       aliases: ["Linear B"] }
-  - { code: "sux", iso639_3: "sux", name: "Sumerian", own_name: "𒅴𒂠 (eme-ĝir)", scripts: ["cuneiform"], family: "isolate" }
-  - { code: "egy", iso639_3: "egy", name: "Egyptian", own_name: "mdw nṯr", scripts: ["egyptian_hieroglyphs"], family: "afroasiatic",
+  - { code: "sux", iso639_3: "sux", name: "Sumerian", own_name: "𒅴𒂠 (eme-ĝir)", scripts: ["cuneiform"], family: "isolate", region: "west_asia_africa", ancient: true }
+  - { code: "egy", iso639_3: "egy", name: "Egyptian", own_name: "mdw nṯr", scripts: ["egyptian_hieroglyphs"], family: "afroasiatic", region: "west_asia_africa", ancient: true,
       aliases: ["Ancient Egyptian", "Hieroglyphs"] }
-  - { code: "ine", culture: false, iso639_3: "ine", name: "Proto-Indo-European", own_name: "Proto-Indo-European", scripts: ["latin"], family: "indo_european",
+  - { code: "ine", culture: false, iso639_3: "ine", name: "Proto-Indo-European", own_name: "Proto-Indo-European", scripts: ["latin"], family: "indo_european", region: "europe", ancient: true,
       aliases: ["PIE"] }
-  - { code: "vsn", iso639_3: "vsn", name: "Vedic Sanskrit", own_name: "वैदिकसंस्कृतम्", scripts: ["devanagari"], book_scripts: ["latin"], family: "indo_aryan",
+  - { code: "vsn", iso639_3: "vsn", name: "Vedic Sanskrit", own_name: "वैदिकसंस्कृतम्", scripts: ["devanagari"], book_scripts: ["latin"], family: "indo_aryan", region: "south_asia", ancient: true,
       aliases: ["Vedic"] }
-  - { code: "la", iso639_3: "lat", name: "Latin", own_name: "Lingua Latina", scripts: ["latin"], family: "italic" }
-  - { code: "ang", iso639_3: "ang", name: "Old English", own_name: "Ænglisc", scripts: ["latin"], family: "germanic",
+  - { code: "la", iso639_3: "lat", name: "Latin", own_name: "Lingua Latina", scripts: ["latin"], family: "italic", region: "europe", ancient: true }
+  - { code: "ang", iso639_3: "ang", name: "Old English", own_name: "Ænglisc", scripts: ["latin"], family: "germanic", region: "europe", ancient: true,
       aliases: ["Archaic English", "Anglo-Saxon"] }
-  - { code: "enm", iso639_3: "enm", name: "Middle English", own_name: "Englissh", scripts: ["latin"], family: "germanic" }
-  - { code: "grc", iso639_3: "grc", name: "Classical Greek", own_name: "Ἀττικὴ Ἑλληνική", scripts: ["greek"], family: "hellenic",
+  - { code: "enm", iso639_3: "enm", name: "Middle English", own_name: "Englissh", scripts: ["latin"], family: "germanic", region: "europe", ancient: true }
+  - { code: "grc", iso639_3: "grc", name: "Classical Greek", own_name: "Ἀττικὴ Ἑλληνική", scripts: ["greek"], family: "hellenic", region: "europe", ancient: true,
       aliases: ["Attic Greek", "Ancient Greek"] }
-  - { code: "qgh", iso639_3: "qgh", name: "Archaic Greek", own_name: "Ὁμηρικὴ Ἑλληνική", scripts: ["greek"], family: "hellenic",
+  - { code: "qgh", iso639_3: "qgh", name: "Archaic Greek", own_name: "Ὁμηρικὴ Ἑλληνική", scripts: ["greek"], family: "hellenic", region: "europe", ancient: true,
       aliases: ["Homeric Greek", "Epic Greek"] }
-  - { code: "qgk", iso639_3: "qgk", name: "Koine Greek", own_name: "Κοινὴ Ἑλληνική", scripts: ["greek"], family: "hellenic",
+  - { code: "qgk", iso639_3: "qgk", name: "Koine Greek", own_name: "Κοινὴ Ἑλληνική", scripts: ["greek"], family: "hellenic", region: "europe", ancient: true,
       aliases: ["New Testament Greek", "Biblical Greek"] }
-  - { code: "pli", iso639_3: "pli", name: "Pali", own_name: "पालि", scripts: ["devanagari"], family: "indo_aryan" }
-  - { code: "arc", iso639_3: "arc", name: "Aramaic (Imperial)", own_name: "ארמית", scripts: ["hebrew"], family: "afroasiatic",
+  - { code: "pli", iso639_3: "pli", name: "Pali", own_name: "पालि", scripts: ["devanagari"], family: "indo_aryan", region: "south_asia", ancient: true }
+  - { code: "arc", iso639_3: "arc", name: "Aramaic (Imperial)", own_name: "ארמית", scripts: ["hebrew"], family: "afroasiatic", region: "west_asia_africa", ancient: true,
       aliases: ["Official Aramaic", "Biblical Aramaic"] }
-  - { code: "qap", iso639_3: "qap", name: "Ashokan Prakrit", own_name: "धंमलिपि", scripts: ["devanagari", "brahmi"], family: "indo_aryan",
+  - { code: "qap", iso639_3: "qap", name: "Ashokan Prakrit", own_name: "धंमलिपि", scripts: ["devanagari", "brahmi"], family: "indo_aryan", region: "south_asia", ancient: true,
       aliases: ["Edicts of Ashoka", "Ashokan", "Prakrit"] }
   # Sign languages (#579): no written script, so no `scripts`.
-  - { code: "ins", iso639_3: "ins", name: "Indian Sign Language", own_name: "Indian Sign Language", family: "sign",
+  - { code: "ins", iso639_3: "ins", name: "Indian Sign Language", own_name: "Indian Sign Language", family: "sign", region: "south_asia",
       aliases: ["ISL"] }
-  - { code: "ase", iso639_3: "ase", name: "American Sign Language", own_name: "American Sign Language", family: "sign",
+  - { code: "ase", iso639_3: "ase", name: "American Sign Language", own_name: "American Sign Language", family: "sign", region: "americas",
       aliases: ["ASL"] }
   # Constructed languages of fiction (licence check first, #959). Dothraki
   # and High Valyrian have no ISO 639-3 code here, so each takes a private-use one.
-  - { code: "tlh", iso639_3: "tlh", name: "Klingon", own_name: "tlhIngan Hol", scripts: ["latin"], family: "constructed" }
-  - { code: "sjn", iso639_3: "sjn", name: "Sindarin", own_name: "Sindarin", scripts: ["latin"], family: "constructed" }
-  - { code: "qya", iso639_3: "qya", name: "Quenya", own_name: "Quenya", scripts: ["latin"], family: "constructed" }
-  - { code: "qdo", iso639_3: "qdo", name: "Dothraki", own_name: "Lekh Dothraki", scripts: ["latin"], family: "constructed" }
-  - { code: "qhv", iso639_3: "qhv", name: "High Valyrian", own_name: "Valyrio", scripts: ["latin"], family: "constructed" }
+  - { code: "tlh", iso639_3: "tlh", name: "Klingon", own_name: "tlhIngan Hol", scripts: ["latin"], family: "constructed", region: "none" }
+  - { code: "sjn", iso639_3: "sjn", name: "Sindarin", own_name: "Sindarin", scripts: ["latin"], family: "constructed", region: "none" }
+  - { code: "qya", iso639_3: "qya", name: "Quenya", own_name: "Quenya", scripts: ["latin"], family: "constructed", region: "none" }
+  - { code: "qdo", iso639_3: "qdo", name: "Dothraki", own_name: "Lekh Dothraki", scripts: ["latin"], family: "constructed", region: "none" }
+  - { code: "qhv", iso639_3: "qhv", name: "High Valyrian", own_name: "Valyrio", scripts: ["latin"], family: "constructed", region: "none" }
   # The notations (ADR-0041, ADR-0043): courses on a script, with no speech of
   # their own. The IPA is heard, spoken and read, never typed; English Braille
   # is read and written, on the app's own keyboard, and never spoken. Each
@@ -323,9 +331,9 @@ languages:
   # answers are chosen, never typed: no phone keyboard has a dot and a dash
   # that read well. It writes letters of any language, so its ISO 639-3 code is
   # `zxx`, as the IPA's is, and its own code `qmo` is in the local-use range.
-  - { code: "ipa", iso639_3: "zxx", name: "IPA", own_name: "International Phonetic Alphabet", scripts: ["ipa"], family: "constructed", typed: false,
+  - { code: "ipa", iso639_3: "zxx", name: "IPA", own_name: "International Phonetic Alphabet", scripts: ["ipa"], family: "constructed", region: "none", typed: false,
       aliases: ["phonetic alphabet", "phonetics", "transcription"] }
-  - { code: "qbe", iso639_3: "eng", name: "English Braille", own_name: "English Braille", scripts: ["braille"], family: "constructed", script_only: true,
+  - { code: "qbe", iso639_3: "eng", name: "English Braille", own_name: "English Braille", scripts: ["braille"], family: "constructed", region: "none", script_only: true,
       aliases: ["Braille", "UEB"] }
-  - { code: "qmo", iso639_3: "zxx", name: "Morse Code", own_name: "International Morse code", scripts: ["morse"], family: "constructed", script_only: true, typed: false, culture: false,
+  - { code: "qmo", iso639_3: "zxx", name: "Morse Code", own_name: "International Morse code", scripts: ["morse"], family: "constructed", region: "none", script_only: true, typed: false, culture: false,
       aliases: ["Morse", "International Morse code", "ITU Morse", "CW"] }

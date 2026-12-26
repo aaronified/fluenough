@@ -25,10 +25,9 @@ enum GroupHeaderStyle {
 /// [InkWell] inside ripples within its row. Children are usually
 /// [GroupedTile]s, but anything works.
 ///
-/// The defaults are the design's content groups (deck skills, cards, voices,
-/// import sources, summary rows): 3 px gaps, 28 px outside, 6 px inside.
-/// [GroupedList.settings] is the Settings variant: 2 px gaps, 24 px outside,
-/// square inside.
+/// Every group looks alike (wiki/Design-Language.md): 2 px gaps, 24 px
+/// corners outside, square rows inside, on `surfaceContainerLow` with no
+/// outline. [GroupedList.settings] differs only in its heading.
 class GroupedList extends StatelessWidget {
   const GroupedList({
     super.key,
@@ -37,13 +36,12 @@ class GroupedList extends StatelessWidget {
     this.headerStyle = GroupHeaderStyle.title,
     this.headerTrailing,
     this.outerRadius = AppRadii.group,
-    this.innerRadius = AppRadii.control,
-    this.gap = 3,
+    this.innerRadius = 0,
+    this.gap = 2,
     this.color,
   });
 
-  /// The Settings look: a label heading, 2 px gaps, 24 px outer corners and
-  /// square rows.
+  /// The Settings look: a label heading.
   const GroupedList.settings({
     super.key,
     required this.children,
@@ -51,7 +49,7 @@ class GroupedList extends StatelessWidget {
     this.headerTrailing,
     this.color,
   }) : headerStyle = GroupHeaderStyle.label,
-       outerRadius = AppRadii.card,
+       outerRadius = AppRadii.group,
        innerRadius = 0,
        gap = 2;
 

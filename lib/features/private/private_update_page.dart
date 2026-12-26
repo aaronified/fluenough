@@ -82,10 +82,7 @@ class _PrivateUpdatePageState extends State<PrivateUpdatePage> {
         horizontal: 16,
         vertical: 8,
       ),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.field),
-      ),
+      decoration: AppCards.decoration(scheme, radius: AppRadii.field),
       child: Column(
         children: <Widget>[
           Text('$n', style: theme.textTheme.titleLarge),
@@ -96,10 +93,7 @@ class _PrivateUpdatePageState extends State<PrivateUpdatePage> {
 
     Widget block({required Widget child}) => Container(
       padding: const EdgeInsetsDirectional.all(12),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.field),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: child,
     );
 

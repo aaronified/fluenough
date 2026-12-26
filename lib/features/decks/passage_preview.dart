@@ -6,7 +6,6 @@ import '../../app/routes.dart';
 import '../../app/session.dart';
 import '../../core/models/reading.dart';
 import '../../l10n/app_localizations.dart';
-import '../../ui/theme.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/target_text.dart';
 import '../../ui/widgets/ipa_line.dart';
@@ -35,7 +34,6 @@ class PassagePreview extends StatelessWidget {
       listenable: settings,
       builder: (context, _) => GroupedList(
         header: l10n.deckPassages,
-        outerRadius: AppRadii.card,
         children: <Widget>[
           for (final passage in passages)
             _PassageRow(

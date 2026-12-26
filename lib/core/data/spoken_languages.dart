@@ -31,6 +31,7 @@ class SpokenLanguage {
     required this.iso639_3,
     required this.name,
     required this.ownName,
+    this.ownNames = const <String, String>{},
     this.scripts = const <String>[],
     this.family,
     this.scriptQuestion,
@@ -46,6 +47,8 @@ class SpokenLanguage {
     this.popular = false,
     this.hasCulture = true,
     this.isPrivate = false,
+    this.region,
+    this.ancient = false,
   });
 
   /// The same code decks use for `native.code`, such as `bn`.
@@ -58,6 +61,13 @@ class SpokenLanguage {
 
   /// Its name for itself, such as "বাংলা".
   final String ownName;
+
+  /// Its name for itself in each script it is written in, by script, where
+  /// the list gives one (`own_names`); [ownName] for one it does not.
+  final Map<String, String> ownNames;
+
+  /// Its name for itself written in [script].
+  String ownNameIn(String? script) => ownNames[script] ?? ownName;
 
   /// The scripts it is written in, as decks name them (`latin`,
   /// `bengali`), its own first (#551): Punjabi's are `gurmukhi` and
@@ -214,12 +224,38 @@ class SpokenLanguage {
   /// Hindustani (#623).
   final List<String> aliases;
 
-  /// Whether [query] is in its English name, its own name, an alias or one of
-  /// [names] (its names in the interface languages), as [NameSearch] reads
-  /// them.
+  /// Where it is from (`region`, one of [languageRegions]), for Add a
+  /// language's filter. Null for a language the list does not place, such as
+  /// a private one.
+  final String? region;
+
+  /// Whether it is no longer spoken as it is taught (`ancient: true`), such
+  /// as Latin or Sumerian: Add a language's "Kind" filter lists it apart.
+  final bool ancient;
+
+  /// Whether [query] is in its English name, its own name (in any of its
+  /// scripts), an alias or one of [names] (its names in the interface
+  /// languages), as [NameSearch] reads them.
   bool matches(String query, {Iterable<String> names = const <String>[]}) =>
-      NameSearch.matches(query, <String>[name, ownName, ...aliases, ...names]);
+      NameSearch.matches(query, <String>[
+        name,
+        ownName,
+        ...ownNames.values,
+        ...aliases,
+        ...names,
+      ]);
 }
+
+/// The values of `region` in `assets/languages.yaml`: `none` for an invented
+/// language or a notation, which is from no one place.
+const List<String> languageRegions = <String>[
+  'south_asia',
+  'east_asia',
+  'west_asia_africa',
+  'europe',
+  'americas',
+  'none',
+];
 
 /// The scripts [answers] says the learner reads, each with the languages,
 /// by code and in [all]'s order, that it was said for (#554). A script read
@@ -413,8 +449,47 @@ bool _popular(Object? item, int i) {
   return value;
 }
 
+/// An entry's `region`, one of [languageRegions]; absent is none given.
+String? _region(Object? item, int i) {
+  final value = item is YamlMap ? item['region'] : null;
+  if (value == null) return null;
+  if (value is! String || !languageRegions.contains(value)) {
+    throw FormatException('languages[$i]: region is malformed');
+  }
+  return value;
+}
+
+/// Whether an entry says `ancient: true`; absent or `false` is not.
+bool _ancient(Object? item, int i) {
+  final value = item is YamlMap ? item['ancient'] : null;
+  if (value == null) return false;
+  if (value is! bool) {
+    throw FormatException('languages[$i]: ancient is malformed');
+  }
+  return value;
+}
+
 final _code = RegExp(r'^[a-z]{2,3}$');
 final _iso = RegExp(r'^[a-z]{3}$');
+
+/// An entry's `own_names`: its name for itself in each of [scripts].
+Map<String, String> _ownNames(Object? item, int i, List<String> scripts) {
+  final map = item is YamlMap ? item['own_names'] : null;
+  if (map == null) return const <String, String>{};
+  if (map is! YamlMap ||
+      map.entries.any(
+        (e) =>
+            !scripts.contains(e.key) ||
+            e.value is! String ||
+            (e.value as String).trim().isEmpty,
+      )) {
+    throw FormatException('languages[$i]: own_names is malformed');
+  }
+  return Map<String, String>.unmodifiable(<String, String>{
+    for (final MapEntry(:key, :value) in map.entries)
+      key as String: (value as String).trim(),
+  });
+}
 
 /// The languages in [text], `assets/languages.yaml`, in its order. Throws
 /// [FormatException] naming the entry at fault.
@@ -464,6 +539,7 @@ List<SpokenLanguage> parseSpokenLanguages(String text) {
         iso639_3: field('iso639_3', _iso),
         name: field('name'),
         ownName: field('own_name'),
+        ownNames: _ownNames(item, i, scripts),
         family: _optional(item, 'family', i, _script),
         scriptQuestion: _optional(item, 'script_question', i),
         scriptTextUnchecked: _unchecked(item, i),
@@ -478,6 +554,8 @@ List<SpokenLanguage> parseSpokenLanguages(String text) {
         verification: _verification(item, i),
         popular: _popular(item, i),
         hasCulture: _hasCulture(item, i),
+        region: _region(item, i),
+        ancient: _ancient(item, i),
       ),
     );
   }

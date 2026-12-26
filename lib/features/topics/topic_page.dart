@@ -385,8 +385,6 @@ class _TopicPageState extends State<TopicPage> {
     return <Widget>[
       _heading(context, l10n.topicUnits),
       GroupedList(
-        outerRadius: AppRadii.card,
-        gap: 4,
         children: <Widget>[for (final view in views) _unitRow(context, view)],
       ),
     ];
@@ -453,7 +451,7 @@ class _TopicPageState extends State<TopicPage> {
     if (rows.isEmpty) return const <Widget>[];
     return <Widget>[
       _heading(context, l10n.topicDecks),
-      GroupedList(outerRadius: AppRadii.card, gap: 4, children: rows),
+      GroupedList(children: rows),
     ];
   }
 
@@ -474,8 +472,6 @@ class _TopicPageState extends State<TopicPage> {
       _heading(context, l10n.topicCardsHeading(shown.length, total)),
       if (shown.isNotEmpty)
         GroupedList(
-          outerRadius: AppRadii.card,
-          gap: 4,
           children: <Widget>[
             for (final sheet in shown)
               Column(
@@ -618,8 +614,6 @@ class _TopicPageState extends State<TopicPage> {
     return <Widget>[
       _heading(context, l10n.topicConcepts),
       GroupedList(
-        outerRadius: AppRadii.card,
-        gap: 4,
         children: <Widget>[
           for (final id in resolved.concepts)
             ResultRow(
@@ -650,8 +644,6 @@ class _TopicPageState extends State<TopicPage> {
     return <Widget>[
       _heading(context, l10n.topicSituations),
       GroupedList(
-        outerRadius: AppRadii.card,
-        gap: 4,
         children: <Widget>[
           for (final id in resolved.situations)
             if (file?.byId(id) case final sheet?)
@@ -699,7 +691,7 @@ class _TopicPageState extends State<TopicPage> {
     if (rows.isEmpty) return const <Widget>[];
     return <Widget>[
       _heading(context, l10n.topicRelated),
-      GroupedList(outerRadius: AppRadii.card, gap: 4, children: rows),
+      GroupedList(children: rows),
     ];
   }
 }

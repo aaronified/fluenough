@@ -160,9 +160,9 @@ class UnlockTile extends StatelessWidget {
       label: semantics,
       child: Container(
         padding: const EdgeInsetsDirectional.all(12),
-        decoration: BoxDecoration(
+        decoration: AppCards.decoration(
+          scheme,
           color: scheme.surfaceContainerHigh,
-          borderRadius: BorderRadius.circular(AppRadii.group),
         ),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -325,11 +325,16 @@ class LevelTile extends StatelessWidget {
           horizontal: 12,
           vertical: 12,
         ),
-        decoration: BoxDecoration(
-          color: notYet ? scheme.primaryContainer : scheme.surfaceContainerLow,
-          gradient: badge?.gradient,
-          borderRadius: BorderRadius.circular(AppRadii.group),
-        ),
+        // A tile is outlined; a medal is its own colour to the edge.
+        decoration: badge == null
+            ? AppCards.decoration(
+                scheme,
+                color: notYet ? scheme.primaryContainer : null,
+              )
+            : BoxDecoration(
+                gradient: badge.gradient,
+                borderRadius: BorderRadius.circular(AppRadii.group),
+              ),
         child: LayoutBuilder(
           builder: (context, box) => Row(
             spacing: 12,
@@ -439,6 +444,7 @@ class ProgressTile extends StatelessWidget {
     decoration: BoxDecoration(
       color: color,
       gradient: gradient,
+      border: Border.all(color: Theme.of(context).colorScheme.outlineVariant),
       borderRadius: BorderRadius.circular(AppRadii.group),
     ),
     child: Column(

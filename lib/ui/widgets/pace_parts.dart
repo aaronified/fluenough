@@ -131,8 +131,8 @@ class PaceStrip extends StatelessWidget {
         button: true,
         onTapHint: l10n.howYouLearnOpenHint,
         child: Material(
-          color: scheme.surfaceContainerLowest,
-          borderRadius: BorderRadius.circular(AppRadii.field),
+          color: scheme.surfaceContainerLow,
+          shape: AppCards.shape(scheme),
           clipBehavior: Clip.antiAlias,
           child: InkWell(
             onTap: onTap,

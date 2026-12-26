@@ -1,10 +1,10 @@
 # Plan: choosing languages (design A)
 
 One place to choose the app's language, what you learn and what explains it.
-The spec is [language-selection.md](../docs/mockups/language-selection.md) with
-[language-selection.html](../docs/mockups/language-selection.html) (67 states).
+The spec was the approved mockup `language-selection.html` with its notes
+`language-selection.md` (67 states), removed once built (git history).
 This page says how to build it. Written 2026-12-25 against `main` at 98ee199db
-and `decks-live` at ffff4f804. Nothing here is built yet. The mockup changed
+and `decks-live` at ffff4f804. All six slices are built (pull requests #2573, #2583, #2584, #2585, #2586 and the setup pull request after it). The mockup changed
 twice while this was written: read its notes again before each slice.
 
 ## Owner decisions

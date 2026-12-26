@@ -203,10 +203,7 @@ class _PastCard extends StatelessWidget {
     final scheme = theme.colorScheme;
     return Container(
       padding: const EdgeInsetsDirectional.all(16),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.card),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         spacing: 8,

@@ -249,10 +249,7 @@ class _SessionTabState extends State<_SessionTab> {
             child: Container(
               key: ReviewQueuePage.unitKey,
               padding: const EdgeInsetsDirectional.fromSTEB(16, 14, 16, 14),
-              decoration: BoxDecoration(
-                color: scheme.surfaceContainerLow,
-                borderRadius: BorderRadius.circular(AppRadii.field),
-              ),
+              decoration: AppCards.decoration(scheme),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: <Widget>[

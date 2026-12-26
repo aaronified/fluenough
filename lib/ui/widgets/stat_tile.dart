@@ -5,10 +5,11 @@ import 'whole_words.dart';
 
 /// Where a [StatTile] sits, which sets its size and colours.
 enum StatTileVariant {
-  /// A deck's Due / New today / Learned: 26 px, start-aligned, 20 px corners.
+  /// A deck's Due / New today / Learned: 26 px, start-aligned, outlined,
+  /// field corners.
   compact,
 
-  /// Progress's tiles: 30 px, start-aligned, 24 px corners.
+  /// Progress's tiles: 30 px, start-aligned, outlined, card corners.
   large,
 
   /// The summary's minutes and streak: centred, `surfaceContainerHigh`.
@@ -91,12 +92,19 @@ class StatTile extends StatelessWidget {
             vertical: 16,
           ),
         },
-        decoration: BoxDecoration(
-          color: bg,
-          borderRadius: BorderRadius.circular(
-            variant == StatTileVariant.compact ? AppRadii.field : AppRadii.card,
-          ),
-        ),
+        // The summary's two tiles are solid fills, and take no outline.
+        decoration: centred
+            ? BoxDecoration(
+                color: bg,
+                borderRadius: BorderRadius.circular(AppRadii.card),
+              )
+            : AppCards.decoration(
+                scheme,
+                color: bg,
+                radius: variant == StatTileVariant.compact
+                    ? AppRadii.field
+                    : AppRadii.card,
+              ),
         child: Column(
           crossAxisAlignment: centred
               ? CrossAxisAlignment.center

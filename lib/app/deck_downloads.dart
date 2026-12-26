@@ -188,6 +188,18 @@ enum LanguageDownloadState {
   notOffered,
 }
 
+/// What a course is downloaded for (ADR-0064,
+/// wiki/Plan-Language-Selection.md, Downloads): [shown], the languages it is
+/// shown through now, best first, each deck taking the first that has it,
+/// empty before that is settled; [next], the same for the language it waits
+/// to be shown in, empty when it waits for none; and [also], the languages
+/// whose every layer of it is downloaded.
+typedef CourseWants = ({
+  List<String> shown,
+  List<String> next,
+  Set<String> also,
+});
+
 /// Checks [text], the file at [path], before it is used: null when the app
 /// can read it, else what is wrong.
 typedef DeckFileCheck = String? Function(String path, String text);
@@ -207,6 +219,8 @@ typedef DeckFileCheck = String? Function(String path, String text);
 /// - **Cancelling** a language's download ([cancel]) keeps what is in and
 ///   stops the rest, which then waits on Languages I'm learning rather
 ///   than resuming at launch.
+/// - **Only what is used** (ADR-0064): a course downloads what explains it
+///   ([courseWants]), and a layer it no longer uses is deleted ([prune]).
 /// - **Removing** a language deletes its files ([remove]). Progress is in
 ///   the review log, by card id, so it stays, and comes back with the
 ///   decks.
@@ -344,23 +358,66 @@ class DeckDownloads extends ChangeNotifier {
   /// first. Set by `AppState`; null loads every font in one pass.
   Iterable<String> Function()? learningLanguages;
 
-  /// What [language]'s course is explained in, and what fills in for a unit
-  /// not written in it (ADR-0064), beside the languages the learner speaks.
-  /// Set by `AppState`; null adds none.
-  Iterable<String> Function(String language)? courseNatives;
+  /// What [language]'s course is downloaded for. Set by `AppState`; null
+  /// takes the languages the learner speaks.
+  CourseWants Function(String language)? courseWants;
 
-  /// The languages whose layers of [entry] download for a learner who speaks
-  /// [spoken]: those they would learn it from, what its course is explained
-  /// in, and English, which fills in for a unit not written in it.
-  List<String> _natives(IndexLanguage entry, List<String> spoken) {
+  /// Whether a drill or lesson page is open: nothing is deleted while one
+  /// is. Set by `AppState`; null says none is.
+  bool Function()? lessonOpen;
+
+  /// [language]'s [courseWants], once its course is settled.
+  CourseWants? _courseOf(String language) {
+    final wants = courseWants?.call(language);
+    return wants == null || wants.shown.isEmpty ? null : wants;
+  }
+
+  /// The languages whose layers of [entry] download for a course not yet
+  /// settled: those a learner who speaks [spoken] would learn it from, what
+  /// [courseWants] keeps besides, and English, which fills in for a unit not
+  /// written in them.
+  List<String> _spokenNatives(IndexLanguage entry, List<String> spoken) {
     final listed = <String>{for (final n in entry.natives) n.code};
-    final wanted = courseNatives?.call(entry.code) ?? const <String>[];
+    final also = courseWants?.call(entry.code).also ?? const <String>{};
     return <String>{
       ...entry.nativesFor(spoken),
-      for (final code in <String>[...wanted, englishCode])
+      for (final code in <String>[...also, englishCode])
         if (listed.contains(code)) code,
     }.toList();
   }
+
+  /// The files of [entry] wanted on the phone, but for the hidden decks added
+  /// ([_wantedFiles]): what its course is shown through, and with [next]
+  /// what it waits for; before that is settled, [_spokenNatives].
+  List<IndexFile> _wanted(
+    IndexLanguage entry,
+    List<String> spoken, {
+    bool next = true,
+  }) {
+    final course = _courseOf(entry.code);
+    if (course == null) return entry.filesFor(_spokenNatives(entry, spoken));
+    return entry.filesForCourse(<List<String>>[
+      course.shown,
+      if (next && course.next.isNotEmpty) course.next,
+    ], every: course.also);
+  }
+
+  /// The files that make [entry] ready to learn: its first decks as its
+  /// course is shown, or before that is settled, in the languages spoken.
+  List<IndexFile> _firstWanted(IndexLanguage entry, List<String> spoken) {
+    final course = _courseOf(entry.code);
+    return course == null
+        ? entry.firstFiles(entry.nativesFor(spoken), count: decksBeforeReady)
+        : entry.firstOf(
+            entry.filesForCourse(<List<String>>[course.shown]),
+            count: decksBeforeReady,
+          );
+  }
+
+  List<IndexFile> _notOnPhone(List<IndexFile> listed) => <IndexFile>[
+    for (final file in listed)
+      if (!_onPhone.containsKey(file.path)) file,
+  ];
 
   // Progress notifications are kept to one per [progressNotifyMs], however
   // many files arrive: the UI redraws the bar, not once per file.
@@ -472,6 +529,12 @@ class DeckDownloads extends ChangeNotifier {
   List<String>? _spoken;
   Set<String> _complete = <String>{};
   Set<String> _paused = <String>{};
+
+  /// The [_wantsKey] each finished language was last seen with, by code.
+  Map<String, String> _wants = <String, String>{};
+
+  /// The finished languages unmarked because they want a file not here.
+  final Set<String> _unfinished = <String>{};
   final Set<String> _stopping = <String>{};
   final Map<String, Set<String>> _fetched = <String, Set<String>>{};
   final Map<String, DownloadProgress> _progress = <String, DownloadProgress>{};
@@ -780,6 +843,11 @@ class DeckDownloads extends ChangeNotifier {
               for (final code in codes)
                 if (code is String) code,
           };
+          _wants = <String, String>{
+            if (json['wants'] case final Map<Object?, Object?> wants)
+              for (final MapEntry(:key, :value) in wants.entries)
+                if (key is String && value is String) key: value,
+          };
         }
       }
     } on Object catch (e) {
@@ -1030,9 +1098,7 @@ class DeckDownloads extends ChangeNotifier {
       );
     }
     if (entry.appTooOld) return false;
-    return entry
-        .firstFiles(entry.nativesFor(spoken), count: decksBeforeReady)
-        .every((f) => _onPhone.containsKey(f.path));
+    return _notOnPhone(_firstWanted(entry, spoken)).isEmpty;
   }
 
   /// Whether any deck of [language] is on the phone, whatever else is
@@ -1046,10 +1112,49 @@ class DeckDownloads extends ChangeNotifier {
   List<IndexFile> missing(String language, List<String> spoken) {
     final entry = _index?.language(language);
     if (entry == null) return const <IndexFile>[];
-    return <IndexFile>[
-      for (final file in entry.filesFor(_natives(entry, spoken)))
-        if (!_onPhone.containsKey(file.path)) file,
-    ];
+    return _notOnPhone(_wanted(entry, spoken));
+  }
+
+  /// [missing] of the course as it is shown now, without the language it
+  /// waits for: what the course on screen lacks.
+  List<IndexFile> missingShown(String language, List<String> spoken) {
+    final entry = _index?.language(language);
+    if (entry == null) return const <IndexFile>[];
+    return _notOnPhone(_wanted(entry, spoken, next: false));
+  }
+
+  /// The files of [language]'s course taken through [chain] alone that are
+  /// not on the phone.
+  List<IndexFile> missingIn(String language, List<String> chain) {
+    final entry = _index?.language(language);
+    if (entry == null) return const <IndexFile>[];
+    return _notOnPhone(entry.filesForCourse(<List<String>>[chain]));
+  }
+
+  /// The bytes still to download to review [language]'s course in [native]:
+  /// what the course wants, with every layer of that one.
+  int bytesToReview(String language, String native, List<String> spoken) {
+    final entry = _index?.language(language);
+    if (entry == null) return 0;
+    final wanted = <String, IndexFile>{
+      for (final file in <IndexFile>[
+        ..._wanted(entry, spoken),
+        ...entry.filesForCourse(<List<String>>[
+          <String>[native],
+        ]),
+      ])
+        file.path: file,
+    };
+    return _notOnPhone(wanted.values.toList()).fold(0, (s, f) => s + f.size);
+  }
+
+  /// Whether every file of the language [language]'s course waits for is on
+  /// the phone; false while it waits for none, or with no index listing it.
+  bool hasNext(String language) {
+    final next = courseWants?.call(language).next ?? const <String>[];
+    return next.isNotEmpty &&
+        _index?.language(language) != null &&
+        missingIn(language, next).isEmpty;
   }
 
   /// Whether some files of [language] cannot be downloaded until the app
@@ -1057,9 +1162,9 @@ class DeckDownloads extends ChangeNotifier {
   /// app than this one (`min_app`, ADR-0052).
   bool needsNewerApp(String language, List<String> spoken) {
     final entry = _index?.language(language);
-    return entry != null &&
-        (entry.appTooOld ||
-            entry.unreadable(entry.nativesFor(spoken)).isNotEmpty);
+    if (entry == null) return false;
+    final natives = _courseOf(language)?.shown ?? entry.nativesFor(spoken);
+    return entry.appTooOld || entry.unreadable(natives).isNotEmpty;
   }
 
   /// How many decks, over every language the index lists, wait for an app
@@ -1069,7 +1174,8 @@ class DeckDownloads extends ChangeNotifier {
   int decksNeedingApp(List<String> spoken) {
     final waiting = <String>{};
     for (final entry in _index?.languages ?? const <IndexLanguage>[]) {
-      for (final file in entry.needingNewerApp(entry.nativesFor(spoken))) {
+      final natives = _courseOf(entry.code)?.shown ?? entry.nativesFor(spoken);
+      for (final file in entry.needingNewerApp(natives)) {
         final deck = file.deck;
         if (deck != null && !_onPhone.containsKey(file.path)) {
           waiting.add('${entry.code}/$deck');
@@ -1121,6 +1227,14 @@ class DeckDownloads extends ChangeNotifier {
               _fontsOnPhone.containsKey(font.path)))
         font,
   ];
+
+  /// The size of the fonts a download of [language] would bring, for a
+  /// size said before it (ADR-0042).
+  int fontBytesToFetch(String language) {
+    final entry = _index?.language(language);
+    if (entry == null) return 0;
+    return _fontsToFetch(entry).fold(0, (sum, font) => sum + font.size);
+  }
 
   /// The font of [script] the index offers, or null.
   IndexFont? fontOffered(String script) {
@@ -1192,7 +1306,7 @@ class DeckDownloads extends ChangeNotifier {
   LanguageDownload? languageDownload(String language, List<String> spoken) {
     final entry = _index?.language(language);
     if (entry == null) return null;
-    final wanted = entry.filesFor(_natives(entry, spoken));
+    final wanted = _wanted(entry, spoken);
     final fetched = _fetched[language] ?? const <String>{};
     bool isIn(IndexFile f) =>
         _onPhone.containsKey(f.path) || fetched.contains(f.path);
@@ -1209,9 +1323,7 @@ class DeckDownloads extends ChangeNotifier {
       totalDecks: teaching.length,
       bytes: wanted.where(isIn).fold(0, (sum, f) => sum + f.size),
       totalBytes: wanted.fold(0, (sum, f) => sum + f.size),
-      readyBytes: entry
-          .firstFiles(entry.nativesFor(spoken), count: decksBeforeReady)
-          .fold(0, (sum, f) => sum + f.size),
+      readyBytes: _firstWanted(entry, spoken).fold(0, (sum, f) => sum + f.size),
       ready: isReady(language, spoken),
     );
   }
@@ -1276,13 +1388,9 @@ class DeckDownloads extends ChangeNotifier {
           final entry = _index!.language(language);
           if (entry == null) return DeckDownloadFailure.notOffered;
           if (entry.appTooOld) return DeckDownloadFailure.appTooOld;
-          final first = entry.firstFiles(
-            entry.nativesFor(spoken),
-            count: decksBeforeReady,
-          );
           return _fetchAndKeep(
             language,
-            first,
+            _firstWanted(entry, spoken),
             groups: false,
             fonts: _fontsToFetch(entry),
           );
@@ -1310,12 +1418,15 @@ class DeckDownloads extends ChangeNotifier {
           if (entry.appTooOld) return DeckDownloadFailure.appTooOld;
           final failure = await _fetchAndKeep(
             language,
-            entry.filesFor(_natives(entry, spoken)),
+            _wanted(entry, spoken),
             groups: true,
             fonts: _fontsToFetch(entry),
           );
-          if (failure == null && !_paused.contains(language)) {
-            _complete.add(language);
+          // A language chosen while this ran is left to the run it starts.
+          if (failure == null &&
+              !_paused.contains(language) &&
+              missing(language, spoken).isEmpty) {
+            _finish(language);
             await _saveState();
           }
           return failure;
@@ -1352,13 +1463,125 @@ class DeckDownloads extends ChangeNotifier {
       if (_complete.contains(language) || _paused.contains(language)) continue;
       if (_index?.language(language) == null) continue;
       if (missing(language, spoken).isEmpty) {
-        _complete.add(language);
+        _finish(language);
         await _saveState();
         continue;
       }
       if (!languagesOnPhone.contains(language)) continue;
       await _rest(language, spoken);
     }
+  }
+
+  // ---------------------------------------------------------------------------
+  // Only what is used (ADR-0064, wiki/Plan-Language-Selection.md, Downloads)
+
+  void _finish(String language) {
+    _complete.add(language);
+    _unfinished.remove(language);
+    if (_wantsKey(language) case final key?) _wants[language] = key;
+  }
+
+  /// What [language]'s [courseWants] says, as one string; null before the
+  /// index lists it, and with no [courseWants].
+  String? _wantsKey(String language) {
+    if (_index?.language(language) == null) return null;
+    final wants = courseWants?.call(language);
+    if (wants == null) return null;
+    return <String>[
+      wants.shown.join(','),
+      wants.next.join(','),
+      (wants.also.toList()..sort()).join(','),
+    ].join('|');
+  }
+
+  /// Looks again at what each finished language wants: one that now wants a
+  /// file not on the phone is a download to finish ([resume] takes it, and
+  /// it is no update), and one that no longer does is finished again. Called
+  /// by `AppState` when a setting that [courseWants] reads changes.
+  void wantsChanged(List<String> spoken) {
+    var moved = false;
+    for (final language in <String>{..._complete, ..._unfinished}) {
+      final key = _wantsKey(language);
+      final old = _wants[language];
+      if (key == null || key == old) continue;
+      _wants[language] = key;
+      moved = true;
+      if (old == null) continue;
+      final lacking = missing(language, spoken).isNotEmpty;
+      if (lacking && _complete.remove(language)) {
+        _unfinished.add(language);
+        _updates = Map<String, LanguageChanges>.of(_updates)..remove(language);
+      } else if (!lacking && _unfinished.remove(language)) {
+        _complete.add(language);
+      }
+    }
+    if (!moved) return;
+    _notify();
+    unawaited(_saveState());
+  }
+
+  /// Takes off the phone the layers [language]'s course no longer uses.
+  /// Nothing is deleted unless the kept index lists the language, the course
+  /// is settled ([courseWants]), every file it wants is on the phone and no
+  /// drill or lesson is open ([lessonOpen]). Only a layer the index lists
+  /// goes, by its path: never a hidden deck's, nor one this app cannot read,
+  /// nor the last layer of a deck that stays. The learner's progress, which
+  /// is in the review log, stays. Never throws.
+  Future<void> prune(String language, List<String> spoken) async {
+    try {
+      if (_unwanted(language, spoken).isEmpty) return;
+      await _job(language, () async {
+        var gone = 0;
+        // Asked again in the write itself: a lesson may have opened, or the
+        // choice changed, while this waited its turn.
+        await _writing(() async {
+          final paths = _unwanted(language, spoken);
+          if (paths.isEmpty) return;
+          await files.putAll(const <IndexFile, List<int>>{}, remove: paths);
+          _onPhone = await files.manifest();
+          gone = paths.length;
+        });
+        if (gone == 0) return null;
+        _log?.event('Unused layers removed for $language: $gone files');
+        _notify();
+        await _filesChanged('files removed', <String>[language]);
+        return null;
+      });
+    } on Object catch (e, stack) {
+      _log?.error('Layers of $language could not be removed: $e\n$stack');
+    }
+  }
+
+  /// The paths of [language]'s layers [prune] may delete now; empty when any
+  /// of its conditions does not hold.
+  List<String> _unwanted(String language, List<String> spoken) {
+    final entry = _index?.language(language);
+    if (entry == null ||
+        _courseOf(language) == null ||
+        (lessonOpen?.call() ?? false)) {
+      return const <String>[];
+    }
+    final wanted = _wanted(entry, spoken);
+    if (_notOnPhone(wanted).isNotEmpty) return const <String>[];
+    final paths = <String>{for (final file in wanted) file.path};
+    final kept = <String>{
+      for (final file in wanted)
+        if (file.native != null) file.layerKey,
+    };
+    final hidden = <String>{
+      for (final shelf in entry.shelves)
+        if (shelf.hidden) shelf.file.path,
+    };
+    return <String>[
+      for (final file in entry.files)
+        if (file.native != null &&
+            file.readable &&
+            _onPhone.containsKey(file.path) &&
+            !paths.contains(file.path) &&
+            !hidden.contains(file.path) &&
+            kept.contains(file.layerKey))
+          file.path,
+    ];
   }
 
   // ---------------------------------------------------------------------------
@@ -1382,19 +1605,38 @@ class DeckDownloads extends ChangeNotifier {
   bool hasHiddenDeck(String language, String deckKey) =>
       hiddenDecksOnPhone(language).contains(deckKey);
 
-  /// Downloads the hidden deck [deckKey] of [language] for a learner who
-  /// speaks [spoken]: "Add to my courses" on a search result. Its core and
-  /// the layers taught from their languages are fetched, each checked against
-  /// the index's hash and read as the app reads it, and kept together; a
-  /// deck on the phone already is not fetched again. Returns null once it is
-  /// on the phone, else why not: [DeckDownloadFailure.appTooOld] when its
-  /// files need a newer app (`min_app`), [DeckDownloadFailure.notOffered]
-  /// when the index lists no hidden deck by that key. Never throws.
-  Future<DeckDownloadFailure?> fetchHidden(
-    String language,
+  /// The languages whose layers of the hidden deck [deckKey] are fetched:
+  /// the first the course is shown through that has it, else those a learner
+  /// who speaks [spoken] would learn it from.
+  List<String> _hiddenNatives(
+    IndexLanguage entry,
     String deckKey,
     List<String> spoken,
   ) {
+    final have = <String>{
+      for (final shelf in entry.shelves)
+        if (shelf.hidden && shelf.deckKey == deckKey) ?shelf.file.native,
+    };
+    final first = _courseOf(entry.code)?.shown.where(have.contains).firstOrNull;
+    return first == null ? entry.nativesFor(spoken) : <String>[first];
+  }
+
+  /// Downloads the hidden deck [deckKey] of [language] for a learner who
+  /// speaks [spoken]: "Add to my courses" on a search result. Its core and
+  /// the layer of [native], the language of the result tapped, or with none
+  /// those of the language it is taught in ([_hiddenNatives]) are fetched,
+  /// each checked against the index's hash and read as the app reads it, and
+  /// kept together; a file on the phone already is not fetched again.
+  /// Returns null once it is on the phone, else why not:
+  /// [DeckDownloadFailure.appTooOld] when its files need a newer app
+  /// (`min_app`), [DeckDownloadFailure.notOffered] when the index lists no
+  /// hidden deck by that key. Never throws.
+  Future<DeckDownloadFailure?> fetchHidden(
+    String language,
+    String deckKey,
+    List<String> spoken, {
+    String? native,
+  }) {
     return _job(
       language,
       () => _againIfStale(language, () async {
@@ -1403,7 +1645,9 @@ class DeckDownloads extends ChangeNotifier {
           final entry = _index!.language(language);
           if (entry == null) return DeckDownloadFailure.notOffered;
           if (entry.appTooOld) return DeckDownloadFailure.appTooOld;
-          final natives = entry.nativesFor(spoken);
+          final natives = native != null
+              ? <String>[native]
+              : _hiddenNatives(entry, deckKey, spoken);
           // A deck is fetched whole or not at all: if any of its files needs
           // a newer app, none is downloaded.
           final needed = entry.hiddenAppNeeded(deckKey, natives);
@@ -1461,18 +1705,25 @@ class DeckDownloads extends ChangeNotifier {
     }
   }
 
-  /// The files [entry] wants on the phone for [natives]: those that download
-  /// with the language, and the files of each hidden deck a learner added, so
-  /// that an added deck is updated with the rest.
-  List<IndexFile> _wantedFiles(IndexLanguage entry, Iterable<String> natives) {
-    final keys = <String>{
-      for (final shelf in entry.shelves)
-        if (shelf.hidden && _onPhone.containsKey(shelf.file.path))
-          shelf.deckKey,
-    };
+  /// The files [entry] wants on the phone: [_wanted], and the files of each
+  /// hidden deck a learner added, in the layers on the phone, so that an
+  /// added deck is updated with the rest.
+  List<IndexFile> _wantedFiles(IndexLanguage entry, List<String> spoken) {
+    final added = <String, Set<String>>{};
+    for (final shelf in entry.shelves) {
+      if (!shelf.hidden || !_onPhone.containsKey(shelf.file.path)) continue;
+      final layers = added[shelf.deckKey] ??= <String>{};
+      if (shelf.file.native case final native?) layers.add(native);
+    }
     return <IndexFile>[
-      ...entry.filesFor(natives),
-      for (final key in keys) ...entry.hiddenFilesFor(key, natives),
+      ..._wanted(entry, spoken),
+      // With no layer of it known on the phone (renamed, say), those a new
+      // fetch would take.
+      for (final MapEntry(:key, :value) in added.entries)
+        ...entry.hiddenFilesFor(
+          key,
+          value.isEmpty ? _hiddenNatives(entry, key, spoken) : value,
+        ),
     ];
   }
 
@@ -2112,7 +2363,7 @@ class DeckDownloads extends ChangeNotifier {
       if (entry == null) continue;
       final changes = changesFor(
         language,
-        _wantedFiles(entry, _natives(entry, spoken)),
+        _wantedFiles(entry, spoken),
         _onPhone,
         reviewer: _reviewer,
         // Only the fonts an update would fetch: one the learner chose not to
@@ -2285,6 +2536,8 @@ class DeckDownloads extends ChangeNotifier {
         _onPhone = await files.manifest();
       });
       _complete.remove(language);
+      _unfinished.remove(language);
+      _wants.remove(language);
       _failures.remove(language);
       // Nothing of it is left to finish: no longer cancelled.
       _paused.remove(language);
@@ -2340,6 +2593,7 @@ class DeckDownloads extends ChangeNotifier {
           if (!_autoCheck) 'auto': false,
           'complete': _complete.toList()..sort(),
           if (_paused.isNotEmpty) 'paused': _paused.toList()..sort(),
+          if (_wants.isNotEmpty) 'wants': _wants,
         }),
       );
     } on Object catch (e) {

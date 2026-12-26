@@ -17,7 +17,6 @@ import '../../ui/widgets/profile_avatar.dart';
 import '../../ui/widgets/visible_listenable_builder.dart';
 import '../culture/completed_works_card.dart';
 import '../culture/culture_cards.dart';
-import '../placement/native_choice.dart';
 import 'daily_card.dart';
 import 'fact_languages_sheet.dart';
 import 'due_card.dart';
@@ -165,9 +164,6 @@ class _TodayContent extends StatelessWidget {
         ],
         // Web only: how to install, and a browser may clear the data (#1012).
         InstallHintCard(state: state),
-        // Which language to learn a course from, once one the learner
-        // speaks starts teaching it (ADR-0036).
-        const NativeChoiceCards(),
         if (numbers.hasDecks) ...<Widget>[
           DailyCard(plans: numbers.daily),
           const SizedBox(height: 24),
@@ -385,10 +381,7 @@ class _TodayFactCard extends StatelessWidget {
     final choices = AppScope.of(context).factLanguageChoices.length > 1;
     return Container(
       padding: const EdgeInsetsDirectional.all(20),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.group),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: <Widget>[
@@ -449,10 +442,7 @@ class _FactCard extends StatelessWidget {
     final scheme = theme.colorScheme;
     return Container(
       padding: const EdgeInsetsDirectional.all(20),
-      decoration: BoxDecoration(
-        color: scheme.surfaceContainerLow,
-        borderRadius: BorderRadius.circular(AppRadii.group),
-      ),
+      decoration: AppCards.decoration(scheme),
       child: IncomingFeature(
         feature: Feature.dailyFacts,
         label: l10n.todayFactTitle,

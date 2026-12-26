@@ -64,3 +64,7 @@ Gaps:
 - Grammar units (including sound-differences) and Tatoeba sentence decks: not built, so the app shows alpha.
 - Proverbs: section 4.
 - Lojban authors Robin Lee Powell and selpa'i: not recommended, no sourced year or birth year.
+
+## Gap fill, 2026-12-25 (deck audit group C)
+
+#2582 (merged): 21 of 91 grammar topics. Planned still: sounds; topics with under 3 Tatoeba sentences using only taught words; dotted cmavo and cmevla (the validator reads the dots as errors); rules not in the English Wikipedia article (Wikibooks is refused by the proxy); rafsi and lujvo topics not attempted.

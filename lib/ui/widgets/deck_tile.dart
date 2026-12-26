@@ -10,22 +10,27 @@ import 'borrowed_tag.dart';
 import 'incoming.dart';
 import 'whole_words.dart';
 
-/// A deck's one character on a rounded `secondaryContainer` tile.
+/// A deck's one character on a rounded `secondaryContainer` tile, or with
+/// [filled], on a `primary` one, for the header band of a card
+/// (`HeaderCard`), which is `secondaryContainer` itself.
 ///
 /// Sizes in the design: 56 on the deck list, 52 on Today and the import
-/// preview, 64 on a deck's screen. [language] sets the locale the glyph is
-/// drawn in, so a CJK character takes the right regional form.
+/// preview, 64 on a deck's screen, 48 in a header band. [language] sets the
+/// locale the glyph is drawn in, so a CJK character takes the right regional
+/// form.
 class DeckGlyph extends StatelessWidget {
   const DeckGlyph({
     super.key,
     required this.glyph,
     this.language,
     this.size = 56,
+    this.filled = false,
   });
 
   final String glyph;
   final LanguageInfo? language;
   final double size;
+  final bool filled;
 
   @override
   Widget build(BuildContext context) {
@@ -37,7 +42,7 @@ class DeckGlyph extends StatelessWidget {
         height: size,
         alignment: Alignment.center,
         decoration: BoxDecoration(
-          color: scheme.secondaryContainer,
+          color: filled ? scheme.primary : scheme.secondaryContainer,
           // Follows the tile's size on purpose, so a glyph tile keeps its shape
           // at any size.
           borderRadius: BorderRadius.circular(size * 0.32),
@@ -47,7 +52,7 @@ class DeckGlyph extends StatelessWidget {
           locale: code == null ? null : Locale(code),
           textScaler: TextScaler.noScaling,
           style: TextStyle(
-            color: scheme.onSecondaryContainer,
+            color: filled ? scheme.onPrimary : scheme.onSecondaryContainer,
             fontSize: size * 0.43,
             fontWeight: FontWeight.w600,
             height: 1.2,
@@ -116,12 +121,12 @@ class DeckBadge extends StatelessWidget {
     if (state.isPlaced(entry)) {
       return const DeckBadge(kind: DeckBadgeKind.done);
     }
-    if (state.isPending(entry) && state.notStudiedIn(entry) > 0) {
+    if (state.isPending(entry) && state.hasNotStudied(entry)) {
       return const DeckBadge(kind: DeckBadgeKind.pending);
     }
     // A deck with nothing learned is never Done, even when the skills on
     // leave nothing in it to drill.
-    return state.notStudiedIn(entry) > 0 || counts.learned == 0
+    return state.hasNotStudied(entry) || counts.learned == 0
         ? const DeckBadge(kind: DeckBadgeKind.notDone)
         : const DeckBadge(kind: DeckBadgeKind.done);
   }

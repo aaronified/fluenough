@@ -8,6 +8,7 @@ import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/skill.dart';
 import 'package:fluenough/features/decks/word_sheet.dart';
 import 'package:fluenough/features/drill/drill_page.dart';
+import 'package:fluenough/features/languages/add_language_page.dart';
 import 'package:fluenough/features/languages/languages_page.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -72,7 +73,9 @@ void main() {
     },
   );
 
-  testWidgets('the Languages page and its sheet', (tester) async {
+  testWidgets('the Languages page, a language\'s page and its details', (
+    tester,
+  ) async {
     usePhone(tester, textScale: 1.4);
     await pumpScreen(
       tester,
@@ -87,11 +90,29 @@ void main() {
     );
     final offenders = wordyButtons(tester, 'Languages');
     final row = find.byKey(const ValueKey<String>('language-es'));
+    await scrollListTo(tester, row);
     await tester.ensureVisible(row);
     await tester.pumpAndSettle();
     await tester.tap(row);
     await tester.pumpAndSettle();
-    offenders.addAll(wordyButtons(tester, 'Languages sheet'));
+    offenders.addAll(wordyButtons(tester, 'Language page'));
+    final details = find.byKey(const ValueKey<String>('languages-details'));
+    await scrollListTo(tester, details);
+    await tester.ensureVisible(details);
+    await tester.pumpAndSettle();
+    await tester.tap(details);
+    await tester.pumpAndSettle();
+    offenders.addAll(wordyButtons(tester, 'Language details'));
+    expect(offenders, isEmpty);
+  });
+
+  testWidgets('Add a language and its filters', (tester) async {
+    usePhone(tester, textScale: 1.4);
+    await pumpScreen(tester, AddLanguagePage(spokenList: pickerSpokenList));
+    final offenders = wordyButtons(tester, 'Add a language');
+    await tester.tap(find.byKey(const ValueKey<String>('finder-filters')));
+    await tester.pumpAndSettle();
+    offenders.addAll(wordyButtons(tester, 'Filters'));
     expect(offenders, isEmpty);
   });
 

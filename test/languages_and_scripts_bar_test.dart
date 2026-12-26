@@ -1,35 +1,22 @@
 // Split out of languages_and_scripts_test.dart so that CI can spread it over its shards;
-// the tests and their names are unchanged. This file holds: the language picker, the language a course is taught from, choosing it, the language shown, the language bar.
+// the tests and their names are unchanged. This file holds: a language's page, the language a course is taught from, choosing it, the language shown, the language bar.
 
-import 'dart:async';
-import 'dart:io';
-
-import 'package:fluenough/app.dart';
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
-import 'package:fluenough/app/deck_downloads.dart';
-import 'package:fluenough/app/downloaded_decks.dart';
 import 'package:fluenough/app/features.dart';
 import 'package:fluenough/app/language_choice.dart';
 import 'package:fluenough/app/memory_progress.dart';
 import 'package:fluenough/app/settings.dart';
 import 'package:fluenough/app/shell_tab.dart';
 import 'package:fluenough/core/data/spoken_languages.dart';
-import 'package:fluenough/core/decks/deck_fetch.dart';
-import 'package:fluenough/core/decks/deck_index.dart' show decksBeforeReady;
 import 'package:fluenough/core/haptics/haptic.dart';
-import 'package:fluenough/core/tts/tts_engine.dart';
 import 'package:fluenough/features/decks/course_card.dart';
 import 'package:fluenough/features/decks/decks_page.dart';
 import 'package:fluenough/features/gallery/fixtures.dart';
 import 'package:fluenough/features/languages/languages_page.dart'
     show LanguagesPage;
-import 'package:fluenough/features/placement/language_picker_page.dart';
-import 'package:fluenough/features/placement/language_row.dart';
-import 'package:fluenough/features/placement/picker_fixtures.dart';
 import 'package:fluenough/features/placement/placement_page.dart';
 import 'package:fluenough/features/today/daily_card.dart';
-import 'package:fluenough/l10n/app_localizations.dart';
 import 'package:fluenough/ui/widgets/drill_frame.dart';
 import 'package:fluenough/ui/widgets/language_bar.dart';
 import 'package:flutter/material.dart';
@@ -38,208 +25,10 @@ import 'package:flutter/semantics.dart'
 import 'package:flutter/services.dart' show LogicalKeyboardKey, rootBundle;
 import 'package:flutter_test/flutter_test.dart';
 
-import 'support/deck_remote.dart';
 import 'support/harness.dart';
 import 'support/hindi_courses.dart';
 import 'support/picker.dart';
 import 'support/recording_haptic_engine.dart';
-import 'support/languages_and_scripts_shared.dart';
-
-// From language_picker_page_test.dart.
-/// Languages I'm learning (#211, #626, `docs/plans/language-picker.md` and
-/// its approved mockup): plain rows in groups, the pinned search, a
-/// language's sheet in steps with Back, Remove, the download under a row, and
-/// accessibility. Choosing and placement through the whole app are in
-/// `placement_flow_test.dart`; the update button and Remove in
-/// `deck_downloads_flow_test.dart`; the catalog's arithmetic in
-/// `test/core/decks/language_catalog_test.dart`.
-
-/// The picker on [fixture], one of [PickerFixtures]' states, on the deck
-/// index of the eight courses: a first launch unless it learns something.
-Future<AppState> pumpPicker(
-  WidgetTester tester,
-  AppState Function(AppState) fixture, {
-  LanguagePickerPage? page,
-  ThemeMode themeMode = ThemeMode.light,
-}) async {
-  final app = AppState.test();
-  addTearDown(app.dispose);
-  final state = fixture(app);
-  addTearDown(state.dispose);
-  await pumpScreen(
-    tester,
-    page ?? LanguagePickerPage(firstRun: true, spokenList: pickerSpokenList),
-    state: state,
-    themeMode: themeMode,
-  );
-  return state;
-}
-
-/// Whether [finder] is under [code]'s row.
-Finder inCard(String code, Finder finder) =>
-    find.descendant(of: languageCard(code), matching: finder);
-
-/// The codes of the rows built, in the list's order.
-List<String> cardOrder(WidgetTester tester) => <String>[
-  for (final row in tester.widgetList<LanguageRow>(
-    find.byType(LanguageRow, skipOffstage: false),
-  ))
-    row.language.code,
-];
-
-/// A phone tall enough for the whole list to be built.
-void useTallPhone(WidgetTester tester) {
-  usePhone(tester);
-  tester.view.physicalSize = const Size(390 * 3, 6000 * 3);
-}
-
-/// GitHub, faked, letting through only as many deck files as the test
-/// releases: the deck index always comes at once.
-class SteppedRemote extends FakeDeckRemote {
-  SteppedRemote(super.files);
-
-  int _allowed = 0;
-  final List<Completer<void>> _waiting = <Completer<void>>[];
-
-  /// Lets [count] more files through.
-  void release(int count) {
-    _allowed += count;
-    while (_allowed > 0 && _waiting.isNotEmpty) {
-      _allowed--;
-      _waiting.removeAt(0).complete();
-    }
-  }
-
-  void releaseAll() => release(1 << 30);
-
-  @override
-  Future<Fetched> fetch(String path, {bool fresh = false}) async {
-    if (path != 'decks/index.json') {
-      if (_allowed > 0) {
-        _allowed--;
-      } else {
-        final wait = Completer<void>();
-        _waiting.add(wait);
-        await wait.future;
-      }
-    }
-    return super.fetch(path, fresh: fresh);
-  }
-}
-
-/// The app on its first launch, downloading its decks from [remote].
-AppState downloadingApp(FakeDeckRemote remote, MemoryDownloadedDecks phone) {
-  final now = DateTime(2026, 10, 9, 19);
-  final state = AppState.test(
-    decks: DeckSources(<DeckSource>[
-      MemoryDeckSource(<String, String>{
-        'decks/themes.yaml': File('decks/themes.yaml').readAsStringSync(),
-      }),
-      phone,
-    ]),
-    deckDownloads: DeckDownloads(
-      fetcher: remote,
-      files: phone,
-      clock: () => now,
-    ),
-    settings: SettingsNotifier(spokenLanguages: const <String>['en']),
-    now: now,
-  );
-  addTearDown(state.dispose);
-  return state;
-}
-
-/// Deck downloads whose jobs never get as far as their files: each
-/// language asked for has a job ([hasJob]) but is not [isDownloading], as
-/// in the moment before the index is read and its files are known. Records
-/// what is cancelled.
-class PendingDownloads extends DeckDownloads {
-  PendingDownloads(String index)
-    : super(
-        fetcher: MemoryDeckFetcher(<String, String>{
-          'decks/index.json': index,
-        }, failure: FetchFailure.offline),
-        files: MemoryDownloadedDecks()..notes['index.json'] = index,
-        clock: DateTime.now,
-      );
-
-  final Set<String> pending = <String>{};
-  final List<String> cancelled = <String>[];
-
-  @override
-  bool hasJob(String language) => pending.contains(language);
-
-  @override
-  bool isDownloading(String language) => false;
-
-  @override
-  Future<DeckDownloadFailure?> download(
-    String language,
-    List<String> spoken,
-  ) async {
-    pending.add(language);
-    return null;
-  }
-
-  @override
-  Future<void> cancel(String language) async {
-    pending.remove(language);
-    cancelled.add(language);
-  }
-}
-
-/// A first launch, for a learner who speaks English, on [downloads].
-AppState Function(AppState) withDownloads(DeckDownloads downloads) =>
-    (app) => AppState(
-      catalog: DeckCatalog(MemoryDeckSource(const <String, String>{})),
-      progress: MemoryProgress(),
-      tts: const NullTtsEngine(),
-      clock: app.now,
-      settings: SettingsNotifier(spokenLanguages: const <String>['en']),
-      deckDownloads: downloads,
-    );
-
-Finder continueButton(AppLocalizations l10n) =>
-    find.widgetWithText(FilledButton, l10n.commonContinue);
-
-bool canContinue(WidgetTester tester, AppLocalizations l10n) =>
-    tester.widget<FilledButton>(continueButton(l10n)).onPressed != null;
-
-/// The picker on the bundled decks, for a learner who speaks English: a first
-/// launch unless [learning] says what is learned.
-Future<AppState> pumpFresh(
-  WidgetTester tester, {
-  List<String> learning = const <String>[],
-  bool firstRun = true,
-  double textScale = 1.0,
-  ThemeMode themeMode = ThemeMode.light,
-}) async {
-  usePhone(tester, textScale: textScale);
-  final state = AppState.test(
-    settings: SettingsNotifier(
-      spokenLanguages: const <String>['en'],
-      learningLanguages: learning,
-      learningChosen: learning.isNotEmpty,
-    ),
-  );
-  addTearDown(state.dispose);
-  await pumpScreen(
-    tester,
-    // A new key: a second picture in one test starts a page of its own.
-    KeyedSubtree(
-      key: UniqueKey(),
-      child: LanguagePickerPage(
-        firstRun: firstRun,
-        spokenList: pickerSpokenList,
-      ),
-    ),
-    state: state,
-    themeMode: themeMode,
-  );
-  return state;
-}
-
-Finder sheetKey(String key) => find.byKey(ValueKey<String>(key));
 
 String nameOf(AppState state, String code) =>
     state.languages.singleWhere((l) => l.code == code).name;
@@ -393,339 +182,44 @@ void main() {
   // every test finds the finished read in the cache, in any order.
   setUpAll(() => rootBundle.loadString(spokenLanguagesAsset));
 
-  group('the language picker', () {
-    group('search', () {
-      testWidgets('matches names, own names and codes, ignoring case and '
-          'accents', (tester) async {
-        useTallPhone(tester);
-        await pumpPicker(tester, PickerFixtures.taughtFromTwo);
-        final field = find.byType(TextField);
-
-        await tester.enterText(field, 'HI');
-        await tester.pumpAndSettle();
-        expect(cardOrder(tester), <String>['hi', 'mr'], reason: 'Marathi too');
-
-        await tester.enterText(field, 'espanol');
-        await tester.pumpAndSettle();
-        expect(cardOrder(tester), <String>['es'], reason: 'own name, accents');
-
-        await tester.enterText(field, 'ಕನ್ನ');
-        await tester.pumpAndSettle();
-        expect(cardOrder(tester), <String>['kn'], reason: 'own name');
-
-        await tester.enterText(field, 'gu');
-        await tester.pumpAndSettle();
-        expect(
-          cardOrder(tester),
-          unorderedEquals(<String>['gu', 'te']),
-          reason: 'Telugu too',
-        );
-
-        await tester.enterText(field, 'kn ');
-        await tester.pumpAndSettle();
-        expect(cardOrder(tester), <String>['kn'], reason: 'code, trimmed');
-      });
-    });
-
-    group('the groups', () {
-      testWidgets('Learning first, then Popular, then every language by '
-          'family, each family folded', (tester) async {
-        useTallPhone(tester);
-        await pumpPicker(
-          tester,
-          PickerFixtures.onPhone,
-          page: LanguagePickerPage(spokenList: pickerSpokenList),
-        );
-        final l10n = l10nOf(tester);
-        final learning = find.text(l10n.pickerGroupLearning(3));
-        expect(learning, findsOneWidget);
-        expect(
-          cardOrder(tester).take(3),
-          unorderedEquals(<String>['hi', 'es', 'te']),
-        );
-        expect(
-          tester.getTopLeft(learning).dy,
-          lessThan(tester.getTopLeft(languageCard('hi')).dy),
-        );
-
-        // Every family is folded until it is opened.
-        await tester.drag(pickerList().first, const Offset(0, -6000));
-        await tester.pumpAndSettle();
-        expect(find.text(l10n.knownAllLanguages), findsOneWidget);
-        final folded = find.byIcon(Icons.expand_more);
-        expect(folded, findsWidgets);
-        final rows = find.byType(LanguageRow).evaluate().length;
-        await tester.ensureVisible(folded.first);
-        await tester.pumpAndSettle();
-        await tester.tap(folded.first);
-        await tester.pumpAndSettle();
-        expect(find.byType(LanguageRow).evaluate().length, greaterThan(rows));
-        expect(find.byIcon(Icons.expand_less), findsOneWidget);
-        // And folds again.
-        await tester.tap(find.byIcon(Icons.expand_less));
-        await tester.pumpAndSettle();
-        expect(find.byType(LanguageRow).evaluate().length, rows);
-      });
-    });
-
-    group('a language\'s sheet', () {
-      testWidgets('offers Find my level only for a course written to A1 '
-          '(#2416)', (tester) async {
-        await pumpFresh(
-          tester,
-          learning: const <String>['hi', 'ml'],
-          firstRun: false,
-        );
-        await openSheet(tester, 'hi');
-        expect(sheetKey('sheet-find'), findsOneWidget);
-        await closeSheet(tester);
-        await openSheet(tester, 'ml');
-        expect(sheetKey('sheet-stop'), findsOneWidget);
-        expect(sheetKey('sheet-find'), findsNothing);
-      });
-
-      testWidgets('learning goes in steps, each with Back: scripts, then where '
-          'to start, and nothing is saved until Continue', (tester) async {
-        final state = await pumpFresh(tester);
-        final l10n = l10nOf(tester);
-        await openSheet(tester, 'hi');
-        await tapSheet(tester, 'sheet-learn');
-
-        // Step 1: one option for each script Hindustani is written in.
-        expect(find.text(l10n.pickerStepScripts(1, 2)), findsOneWidget);
-        CheckboxListTile script(String code) =>
-            tester.widget<CheckboxListTile>(sheetKey('sheet-script-$code'));
-        expect(script('devanagari').value, isTrue);
-        expect(script('perso_arabic').value, isTrue);
-        await tapSheet(tester, 'sheet-script-perso_arabic');
-        expect(script('perso_arabic').value, isFalse);
-
-        // Back to the course and in again: the choice is kept.
-        await tapSheet(tester, 'sheet-back');
-        expect(find.text(l10n.pickerStepScripts(1, 2)), findsNothing);
-        expect(sheetKey('sheet-learn'), findsOneWidget);
-        await tapSheet(tester, 'sheet-learn');
-        expect(script('perso_arabic').value, isFalse);
-
-        // Step 2: where to start.
-        await tapSheet(tester, 'sheet-next');
-        expect(find.text(l10n.pickerStepStart(2, 2)), findsOneWidget);
-        expect(sheetKey('sheet-find-language'), findsOneWidget);
-        expect(sheetKey('sheet-begin-language'), findsOneWidget);
-        await tapSheet(tester, 'sheet-back');
-        expect(find.text(l10n.pickerStepScripts(1, 2)), findsOneWidget);
-        await tapSheet(tester, 'sheet-next');
-        await tapSheet(tester, 'sheet-done');
-
-        expect(sheetIsOpen(), isFalse);
-        expect(isPicked(tester, 'hi'), isTrue);
-        expect(state.settings.learningLanguages, isEmpty);
-        expect(find.byType(PlacementPage), findsNothing);
-      });
-    });
-
-    group('leaving and removing', () {
-      testWidgets(
-        'the line above Continue promises a check only for a language '
-        'that gets one (#2426)',
-        (tester) async {
-          final state = await pumpFresh(tester, textScale: 1.4);
-          final l10n = l10nOf(tester);
-          final spanish = nameOf(state, 'es');
-          final telugu = nameOf(state, 'te');
-          await pickLanguage(tester, 'es', begin: true);
-          expect(find.text(l10n.pickerHintBegin(1, spanish)), findsOneWidget);
-          await pickLanguage(tester, 'te');
-          expect(
-            find.text(
-              '${l10n.pickerHintNext(telugu)}\n'
-              '${l10n.pickerHintBegin(1, spanish)}',
-            ),
-            findsOneWidget,
-          );
-          expect(tester.takeException(), isNull);
-        },
+  group('a language\'s page', () {
+    testWidgets('offers Find my level only for a course written to A1 '
+        '(#2416)', (tester) async {
+      usePhone(tester);
+      tester.view.physicalSize = const Size(390 * 3, 3000 * 3);
+      final state = AppState.test(
+        settings: SettingsNotifier(
+          spokenLanguages: const <String>['en'],
+          learningLanguages: const <String>['hi', 'ml'],
+          learningChosen: true,
+        ),
       );
-
-      testWidgets('stopping a language whose download was asked for stops it, '
-          'even before its files are known', (tester) async {
-        useTallPhone(tester);
-        final downloads = PendingDownloads(PickerFixtures.index());
-        await pumpPicker(tester, withDownloads(downloads));
-        await pickLanguage(tester, 'kn');
-        expect(downloads.hasJob('kn'), isTrue);
-        expect(downloads.isDownloading('kn'), isFalse);
-        await pickLanguage(tester, 'kn');
-        expect(downloads.cancelled, <String>['kn']);
-      });
-    });
-
-    group('downloading', () {
-      late SteppedRemote remote;
-      late MemoryDownloadedDecks phone;
-
-      setUp(() {
-        remote = SteppedRemote(repoFiles(const <String>['hi']));
-        phone = MemoryDownloadedDecks();
-      });
-
-      Future<AppState> start(WidgetTester tester) async {
-        useTallPhone(tester);
-        final state = downloadingApp(remote, phone);
-        await tester.pumpWidget(
-          withLanguageList(FluenoughApp(key: UniqueKey(), state: state)),
-        );
+      addTearDown(state.dispose);
+      await pumpScreen(
+        tester,
+        LanguagesPage(spokenList: pickerSpokenList),
+        state: state,
+      );
+      Future<void> open(String code) async {
+        final card = find.byKey(ValueKey<String>('language-$code'));
+        await scrollListTo(tester, card);
+        await tester.ensureVisible(card);
         await tester.pumpAndSettle();
-        return state;
+        await tester.tap(card);
+        await tester.pumpAndSettle();
       }
 
-      int firstFiles(AppState state) {
-        final entry = state.deckDownloads!.index!.language('hi')!;
-        return entry
-            .firstFiles(
-              entry.nativesFor(const <String>['en']),
-              count: decksBeforeReady,
-            )
-            .length;
-      }
-
-      testWidgets('Cancel, before or after the first decks, keeps whole decks; a '
-          'failure says why and Try again resumes', (tester) async {
-        // The index says the course has levels to find, so they are offered.
-        remote.index = withUnits(indexFor(remote.files));
-        final state = await start(tester);
-        final l10n = l10nOf(tester);
-        final downloads = state.deckDownloads!;
-        await pickLanguage(tester, 'hi');
-        remote.release(firstFiles(state) + 4);
-        await tester.pumpAndSettle();
-
-        final cancel = inCard('hi', find.text(l10n.commonCancel));
-        await scrollToInPicker(tester, cancel);
-        await tester.tap(cancel);
-        remote.releaseAll();
-        await tester.pumpAndSettle();
-        final d = downloads.languageDownload('hi', const <String>['en'])!;
-        expect(downloads.isPaused('hi'), isTrue);
-        expect(downloads.isDownloading('hi'), isFalse);
-        expect(d.ready, isTrue);
-        expect(d.decks, lessThan(d.totalDecks));
-        expect(inCard('hi', find.text(l10n.pickerCancelled)), findsOneWidget);
-        expect(isPicked(tester, 'hi'), isTrue, reason: 'it works with those');
-        expect(canContinue(tester, l10n), isTrue);
-
-        // The course starts with what arrived.
-        await tester.tap(continueButton(l10n));
-        await tester.pumpAndSettle();
-        await tester.tap(find.text(l10n.placementStartAtBeginning));
-        await tester.pumpAndSettle();
-        expect(state.settings.learningLanguages, <String>['hi']);
-
-        // At the next launch, the rest is not downloaded on its own.
-        await downloads.resume(const <String>['hi'], const <String>['en']);
-        expect(downloads.missing('hi', const <String>['en']), isNotEmpty);
-
-        // It is, from its card in Languages I'm learning (#467).
-        // Settings opens the merged Languages page (#907); this is the older
-        // page, which first launch still uses.
-        tester
-            .state<NavigatorState>(find.byType(Navigator).first)
-            .push(
-              MaterialPageRoute<void>(
-                builder: (_) =>
-                    LanguagePickerPage(spokenList: pickerSpokenList),
-              ),
-            );
-        await tester.pumpAndSettle();
-        final rest = find.text(l10n.deckDownloadsGetRest);
-        await tester.ensureVisible(rest);
-        await tester.pumpAndSettle();
-        await tester.tap(rest);
-        await tester.pumpAndSettle();
-        expect(downloads.isPaused('hi'), isFalse);
-        expect(downloads.missing('hi', const <String>['en']), isEmpty);
-
-        {
-          remote = SteppedRemote(repoFiles(const <String>['hi']));
-          phone = MemoryDownloadedDecks();
-          final state = await start(tester);
-          final l10n = l10nOf(tester);
-          await pickLanguage(tester, 'hi');
-          final cancel = inCard('hi', find.text(l10n.commonCancel));
-          await scrollToInPicker(tester, cancel);
-          await tester.tap(cancel);
-          remote.releaseAll();
-          await tester.pumpAndSettle();
-          expect(isPicked(tester, 'hi'), isFalse);
-          expect(state.deckDownloads!.isPaused('hi'), isTrue);
-          expect(canContinue(tester, l10n), isFalse);
-          // Its card closed, so a toast, which a screen reader announces, says
-          // where the rest comes from.
-          expect(
-            find.text(l10n.pickerCancelledUnchosen('Hindustani')),
-            findsOneWidget,
-          );
-          await tester.pump(const Duration(seconds: 5));
-          await tester.pumpAndSettle();
-        }
-
-        {
-          remote = SteppedRemote(repoFiles(const <String>['hi']));
-          phone = MemoryDownloadedDecks();
-          final handle = tester.ensureSemantics();
-          final state = await start(tester);
-          final l10n = l10nOf(tester);
-          remote.failAll = FetchFailure.offline;
-          tester.takeAnnouncements();
-          await pickLanguage(tester, 'hi');
-          remote.releaseAll();
-          await tester.pumpAndSettle();
-          expect(
-            inCard(
-              'hi',
-              find.text(
-                l10n.pickerDownloadFailed(
-                  l10n.pickerNoConnection,
-                  l10n.pickerDecksOnPhone(0),
-                ),
-              ),
-            ),
-            findsOneWidget,
-          );
-          expect(canContinue(tester, l10n), isFalse);
-          expect(tester.takeAnnouncements(), <Matcher>[
-            isAccessibilityAnnouncement(
-              l10n.pickerAnnounceChosen('Hindustani'),
-            ),
-            isAccessibilityAnnouncement(
-              l10n.deckDownloadsProgressLabel('Hindustani'),
-            ),
-            isAccessibilityAnnouncement(l10n.downloadsOffline),
-          ]);
-          expect(
-            inCard(
-              'hi',
-              find.bySemanticsLabel(
-                l10n.pickerRetryDownloadLabel('Hindustani'),
-              ),
-            ),
-            findsOneWidget,
-          );
-
-          remote.failAll = null;
-          final retry = inCard('hi', find.text(l10n.commonRetry));
-          await scrollToInPicker(tester, retry);
-          await tester.tap(retry);
-          await tester.pumpAndSettle();
-          expect(state.deckDownloads!.failureOf('hi'), isNull);
-          expect(canContinue(tester, l10n), isTrue);
-          expect(tester.takeAnnouncements(), <Matcher>[
-            isAccessibilityAnnouncement(l10n.pickerAnnounceReady('Hindustani')),
-            isAccessibilityAnnouncement(l10n.pickerAnnounceDone('Hindustani')),
-          ]);
-          handle.dispose();
-        }
-      });
+      final level = find.byKey(const ValueKey<String>('languages-level'));
+      await open('hi');
+      expect(level, findsOneWidget);
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      await open('ml');
+      expect(
+        find.byKey(const ValueKey<String>('languages-stop')),
+        findsOneWidget,
+      );
+      expect(level, findsNothing);
     });
   });
 
@@ -788,69 +282,20 @@ void main() {
   });
 
   group('choosing it', () {
-    testWidgets(
-      'the taught-from choice is asked on the course\'s card, and never in '
-      'placement',
-      (tester) async {
-        usePhone(tester);
-        final state = bengaliFirst();
-        await tester.pumpWidget(
-          withLanguageList(FluenoughApp(key: UniqueKey(), state: state)),
-        );
-        await tester.pumpAndSettle();
-        final l10n = l10nOf(tester);
-
-        // The choice is on the first screen of the language's sheet (#626).
-        await openSheet(tester, 'hi');
-        final choice = find.byType(SegmentedButton<String>);
-        await tester.ensureVisible(choice);
-        await tester.pumpAndSettle();
-        final buttons = tester.widget<SegmentedButton<String>>(choice);
-        expect(buttons.segments.map((s) => s.value), <String>['bn', 'en']);
-        expect(buttons.selected, <String>{'en'}, reason: 'the best covered');
-
-        await tester.tap(
-          find.descendant(of: choice, matching: find.text('Bengali')),
-        );
-        await tester.pumpAndSettle();
-        expect(
-          tester.widget<SegmentedButton<String>>(choice).selected,
-          <String>{'bn'},
-        );
-        await tapSheet(tester, 'sheet-learn');
-        while (sheetIsOpen()) {
-          final next = find.byKey(const ValueKey<String>('sheet-next'));
-          await tapSheet(
-            tester,
-            next.evaluate().isNotEmpty ? 'sheet-next' : 'sheet-done',
-          );
-        }
-        await tapText(tester, l10n.commonContinue);
-        expect(find.text(l10n.nativeChoiceTitle('Hindi')), findsNothing);
-        expect(state.settings.courseNative('hi'), 'bn');
-        expect(state.settings.nativesOffered('hi'), <String>{'bn', 'en'});
-        expect(state.needsNativeChoice('hi'), isFalse);
-        expect(
-          <String>[for (final u in state.courseUnits('hi')) u.single.id],
-          <String>['hi-bn-a', 'hi-en-b', 'hi-en-c'],
-        );
-
-        {
-          usePhone(tester);
-          final state = bengaliFirst();
-          await pumpScreen(
-            tester,
-            PlacementPage(languages: const <String>['hi'], onFinished: (_) {}),
-            state: state,
-          );
-          final l10n = l10nOf(tester);
-          // Placement asks nothing the sheet has not: the course is taught from
-          // the language the sheet chose, or else its own best covered.
-          expect(find.text(l10n.nativeChoiceTitle('Hindi')), findsNothing);
-          expect(find.byType(DrillFrame), findsOneWidget);
-        }
-      },
-    );
+    testWidgets('placement never asks which language a course is taught from', (
+      tester,
+    ) async {
+      usePhone(tester);
+      final state = bengaliFirst();
+      await pumpScreen(
+        tester,
+        PlacementPage(languages: const <String>['hi'], onFinished: (_) {}),
+        state: state,
+      );
+      // Placement asks nothing: the course is taught from the language chosen
+      // elsewhere, or else its own best covered.
+      expect(find.byType(DrillFrame), findsOneWidget);
+    });
   });
 
   group('the language shown', () {
@@ -930,13 +375,20 @@ void main() {
           final spanish = nameOf(state, 'es');
           await openMenu(tester);
           final items = find.byType(MenuItemButton);
-          // The two languages, then Add a language, in a menu centred under
-          // the pill (#2436).
-          expect(items, findsNWidgets(3));
+          // The two languages, then Add a language and Languages, in a menu
+          // centred under the pill (#2436).
+          expect(items, findsNWidgets(4));
+          expect(
+            find.descendant(
+              of: items.at(2),
+              matching: find.text(l10nOf(tester).languagesAdd),
+            ),
+            findsOneWidget,
+          );
           expect(
             find.descendant(
               of: items.last,
-              matching: find.text(l10nOf(tester).languagesAdd),
+              matching: find.text(l10nOf(tester).languagesTitle),
             ),
             findsOneWidget,
           );
@@ -981,10 +433,23 @@ void main() {
           expect(find.byType(MenuItemButton), findsNothing);
 
           await openMenu(tester);
-          await tester.tap(items.last);
+          await tester.tap(items.at(2));
           // Not settled: the page waits for the list of languages. The menu
           // closes in the first frame and opens the page after it, which is
           // laid out offstage (for heroes) in the second.
+          await tester.pump();
+          await tester.pump(const Duration(seconds: 1));
+          await tester.pump();
+          expect(find.byType(LanguagesPage), findsOneWidget);
+        }
+
+        {
+          usePhone(tester);
+          await pumpApp(tester, state: await aro(choice: 'hi'));
+          await openMenu(tester);
+          await tester.tap(
+            find.byKey(const ValueKey<String>('language-bar-languages')),
+          );
           await tester.pump();
           await tester.pump(const Duration(seconds: 1));
           await tester.pump();

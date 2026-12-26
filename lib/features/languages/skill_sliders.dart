@@ -1,0 +1,622 @@
+/// The skill sliders of the mockup `language-selection`: a card per pair of
+/// skills, Understand with Speak and each script's Read with Write, with one
+/// knob a skill on one shared track, the first above and the second below.
+library;
+
+import 'dart:math' as math;
+
+import 'package:flutter/material.dart';
+import 'package:flutter/semantics.dart';
+import 'package:flutter/services.dart';
+
+import '../../core/languages/language_levels.dart';
+import '../../core/languages/language_skills.dart';
+import '../../l10n/app_localizations.dart';
+import '../../ui/script_name.dart';
+import '../../ui/theme.dart';
+import 'skill_widgets.dart';
+
+/// The name of [key]'s slider: "Understand it spoken", "Read it", or "Read
+/// Devanagari" where [language] has more than one script to read.
+String skillSliderName(
+  AppLocalizations l10n,
+  SkillKey key, {
+  required List<SkillKey> shape,
+  required String language,
+  bool notation = false,
+}) {
+  final script = key.script;
+  final several = notation || shape.where((k) => k.kind == key.kind).length > 1;
+  final named = script == null ? '' : l10n.scriptNameOr(script, language);
+  return switch (key.kind) {
+    SkillKind.hear => l10n.skillUnderstandSpoken,
+    SkillKind.speak => l10n.skillSpeakIt,
+    SkillKind.gesture => l10n.skillSignIt,
+    SkillKind.read =>
+      several ? l10n.skillReadScriptIn(named) : l10n.skillReadIt,
+    SkillKind.write =>
+      several ? l10n.skillWriteScriptIn(named) : l10n.skillWriteIt,
+  };
+}
+
+/// The name of stop [stop] on the track of a [course], or of a language only
+/// known.
+String stopName(AppLocalizations l10n, int stop, {required bool course}) {
+  final names = <String>[
+    if (course) ...<String>[
+      l10n.levelSkip,
+      l10n.levelNew,
+      l10n.levelLittle,
+      l10n.levelGetBy,
+      l10n.levelKnowIt,
+    ] else ...<String>[
+      l10n.levelNotYet,
+      l10n.levelLittle,
+      l10n.levelGetBy,
+      l10n.levelWell,
+    ],
+  ];
+  return names[stop];
+}
+
+/// The name of a kept level, 0 to 3.
+String levelName(AppLocalizations l10n, int level) =>
+    stopName(l10n, level, course: false);
+
+/// What an end stop of a course's track says of the skill, or ''.
+String _offText(AppLocalizations l10n, int stop, {required bool course}) {
+  if (!course) return '';
+  if (stop == skipStop) return l10n.levelOffHint;
+  if (stop == knowItStop) return l10n.levelKnownOff;
+  return '';
+}
+
+/// The sliders of [standing], one card per track. [onSet] is called with a
+/// skill and the stop its knob was put on.
+class SkillSliders extends StatelessWidget {
+  const SkillSliders({
+    super.key,
+    required this.standing,
+    required this.shape,
+    required this.course,
+    required this.language,
+    required this.onSet,
+    this.notation = false,
+    this.inCard = false,
+  });
+
+  final LanguageStanding standing;
+  final List<SkillKey> shape;
+
+  /// A language learned, whose track has Skip and Know it at its ends.
+  final bool course;
+
+  /// The language's name, for a script with none.
+  final String language;
+  final bool notation;
+
+  /// Drawn inside another card, so that each track's card takes the page's
+  /// surface.
+  final bool inCard;
+
+  final void Function(SkillKey key, int stop) onSet;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        for (final pair in skillPairs(shape))
+          Padding(
+            padding: const EdgeInsetsDirectional.only(bottom: 10),
+            child: Material(
+              color: inCard ? scheme.surface : scheme.surfaceContainerLow,
+              shape: AppCards.shape(scheme),
+              child: Padding(
+                padding: const EdgeInsets.all(8),
+                child: _Track(
+                  pair: pair,
+                  standing: standing,
+                  shape: shape,
+                  course: course,
+                  names: <String>[
+                    for (final key in pair)
+                      skillSliderName(
+                        l10n,
+                        key,
+                        shape: shape,
+                        language: language,
+                        notation: notation,
+                      ),
+                  ],
+                  onSet: onSet,
+                ),
+              ),
+            ),
+          ),
+        if (course)
+          ExcludeSemantics(
+            child: Wrap(
+              spacing: 6,
+              runSpacing: 4,
+              crossAxisAlignment: WrapCrossAlignment.center,
+              children: <Widget>[
+                _Swatch(color: scheme.secondaryContainer),
+                Text(l10n.levelLegendOn, style: theme.textTheme.bodySmall),
+                const SizedBox(width: 4),
+                const _Swatch(dashed: true),
+                Text(l10n.levelOffHint, style: theme.textTheme.bodySmall),
+              ],
+            ),
+          ),
+      ],
+    );
+  }
+}
+
+class _Swatch extends StatelessWidget {
+  const _Swatch({this.color, this.dashed = false});
+
+  final Color? color;
+  final bool dashed;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return CustomPaint(
+      foregroundPainter: dashed
+          ? DashedOutline(scheme.outline, AppRadii.mark)
+          : null,
+      child: Container(
+        width: 22,
+        height: 14,
+        decoration: BoxDecoration(
+          color: color,
+          borderRadius: BorderRadius.circular(AppRadii.mark),
+        ),
+      ),
+    );
+  }
+}
+
+/// One track: its skills' names, its rail of stops and its knobs.
+class _Track extends StatefulWidget {
+  const _Track({
+    required this.pair,
+    required this.standing,
+    required this.shape,
+    required this.course,
+    required this.names,
+    required this.onSet,
+  });
+
+  final List<SkillKey> pair;
+  final LanguageStanding standing;
+  final List<SkillKey> shape;
+  final bool course;
+  final List<String> names;
+  final void Function(SkillKey key, int stop) onSet;
+
+  @override
+  State<_Track> createState() => _TrackState();
+}
+
+class _TrackState extends State<_Track> {
+  /// The knob under the finger and where it is, while it is dragged.
+  (SkillKey, int)? _drag;
+
+  int get _stops => widget.course ? courseStops : knownStops;
+
+  /// What the track shows: the standing, or what it would be with the dragged
+  /// knob let go, so that its partner is pushed or pulled before the
+  /// learner's eyes.
+  LanguageStanding get _shown => switch (_drag) {
+    (final key, final stop) => widget.standing.atStop(
+      key,
+      stop,
+      shape: widget.shape,
+      course: widget.course,
+    ),
+    null => widget.standing,
+  };
+
+  int _stopOf(SkillKey key) =>
+      _drag?.$1 == key ? _drag!.$2 : _shown.stopOf(key, course: widget.course);
+
+  int _stopAt(double x, double width) {
+    final stop = (x / (width / _stops)).floor().clamp(0, _stops - 1);
+    return Directionality.of(context) == TextDirection.rtl
+        ? _stops - 1 - stop
+        : stop;
+  }
+
+  void _set(SkillKey key, int stop) {
+    setState(() => _drag = null);
+    widget.onSet(key, stop.clamp(0, _stops - 1));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final two = widget.pair.length == 2;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        _label(context, 0),
+        SizedBox(
+          height: two ? 112 : 72,
+          child: LayoutBuilder(
+            builder: (context, constraints) {
+              final width = constraints.maxWidth;
+              final segment = width / _stops;
+              return Stack(
+                clipBehavior: Clip.none,
+                children: <Widget>[
+                  PositionedDirectional(
+                    top: 40,
+                    start: 0,
+                    end: 0,
+                    height: 32,
+                    child: ExcludeSemantics(child: _rail(context, segment)),
+                  ),
+                  for (final (i, key) in widget.pair.indexed)
+                    PositionedDirectional(
+                      top: i == 0 ? 2 : 72,
+                      start: (_stopOf(key) + 0.5) * segment - 16,
+                      width: 32,
+                      height: 38,
+                      child: ExcludeSemantics(
+                        child: _Pin(
+                          icon: key.kind.icon,
+                          stop: _stopOf(key),
+                          course: widget.course,
+                          pointsDown: i == 0,
+                        ),
+                      ),
+                    ),
+                  for (final (i, key) in widget.pair.indexed)
+                    Positioned(
+                      top: i == 0 ? 0 : 56,
+                      left: 0,
+                      right: 0,
+                      height: two ? 56 : 72,
+                      child: _control(context, i, key, width),
+                    ),
+                ],
+              );
+            },
+          ),
+        ),
+        if (two) _label(context, 1),
+      ],
+    );
+  }
+
+  /// The part of the track that moves [key]'s knob, and what a screen reader
+  /// reads and does of it.
+  Widget _control(BuildContext context, int i, SkillKey key, double width) {
+    final l10n = AppLocalizations.of(context)!;
+    final stop = _stopOf(key);
+    String value(int at) {
+      final off = _offText(l10n, at, course: widget.course);
+      final name = stopName(l10n, at, course: widget.course);
+      return off.isEmpty ? name : '$name, $off';
+    }
+
+    final less = stop > 0 ? () => _set(key, stop - 1) : null;
+    final more = stop < _stops - 1 ? () => _set(key, stop + 1) : null;
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    return Semantics(
+      container: true,
+      slider: true,
+      label: widget.names[i],
+      value: value(stop),
+      increasedValue: more == null ? null : value(stop + 1),
+      decreasedValue: less == null ? null : value(stop - 1),
+      onIncrease: more,
+      onDecrease: less,
+      child: Focus(
+        onKeyEvent: (node, event) {
+          if (event is KeyUpEvent) return KeyEventResult.ignored;
+          final step = switch (event.logicalKey) {
+            LogicalKeyboardKey.arrowLeft => rtl ? 1 : -1,
+            LogicalKeyboardKey.arrowRight => rtl ? -1 : 1,
+            _ => 0,
+          };
+          if (step == 0) return KeyEventResult.ignored;
+          _set(key, stop + step);
+          return KeyEventResult.handled;
+        },
+        child: Builder(
+          builder: (context) => DecoratedBox(
+            decoration: BoxDecoration(
+              border: Focus.of(context).hasPrimaryFocus
+                  ? Border.all(
+                      color: Theme.of(context).colorScheme.primary,
+                      width: 2,
+                    )
+                  : null,
+              borderRadius: BorderRadius.circular(AppRadii.control),
+            ),
+            child: GestureDetector(
+              key: ValueKey<String>('slider-${key.id}'),
+              behavior: HitTestBehavior.opaque,
+              excludeFromSemantics: true,
+              onTapUp: (details) =>
+                  _set(key, _stopAt(details.localPosition.dx, width)),
+              onHorizontalDragStart: (details) => setState(
+                () => _drag = (key, _stopAt(details.localPosition.dx, width)),
+              ),
+              onHorizontalDragUpdate: (details) {
+                final at = _stopAt(details.localPosition.dx, width);
+                if (_drag?.$2 != at) setState(() => _drag = (key, at));
+              },
+              onHorizontalDragEnd: (_) {
+                if (_drag case (_, final at)) _set(key, at);
+              },
+              onHorizontalDragCancel: () => setState(() => _drag = null),
+              child: const SizedBox.expand(),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  /// The skill's name over (or under) the track, on a red band where lessons
+  /// leave it out.
+  Widget _label(BuildContext context, int i) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final modes = ModeColors.of(context);
+    final key = widget.pair[i];
+    final stop = _stopOf(key);
+    final skipped = widget.course && stop == skipStop;
+    final known = widget.course && stop == knowItStop;
+    final off = _offText(l10n, stop, course: widget.course);
+    final ink = skipped ? modes.pillLeave.onContainer : scheme.onSurface;
+    return ExcludeSemantics(
+      child: Container(
+        constraints: const BoxConstraints(minHeight: 30),
+        padding: const EdgeInsetsDirectional.symmetric(
+          horizontal: 8,
+          vertical: 2,
+        ),
+        alignment: AlignmentDirectional.centerStart,
+        decoration: skipped
+            ? BoxDecoration(
+                color: modes.pillLeave.container,
+                borderRadius: BorderRadius.circular(AppRadii.control),
+              )
+            : null,
+        child: Wrap(
+          spacing: 8,
+          runSpacing: 2,
+          crossAxisAlignment: WrapCrossAlignment.center,
+          children: <Widget>[
+            Icon(key.kind.icon, size: 18, color: ink),
+            Text(
+              widget.names[i],
+              style: theme.textTheme.titleSmall!.copyWith(color: ink),
+            ),
+            if (off.isNotEmpty)
+              Container(
+                padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
+                decoration: BoxDecoration(
+                  color: known ? modes.pillKnow.container : scheme.error,
+                  borderRadius: BorderRadius.circular(AppRadii.control),
+                ),
+                child: Text(
+                  off,
+                  style: theme.textTheme.labelSmall!.copyWith(
+                    color: known ? modes.pillKnow.onContainer : scheme.onError,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  /// The stops, their names inside them, the two ends of a course's track
+  /// dashed boxes apart from the lesson zone. Narrow stops scale every name
+  /// of the row down together, never wrapping one.
+  Widget _rail(BuildContext context, double segment) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final style = theme.textTheme.labelSmall!.copyWith(
+      fontSize: 10.5,
+      fontWeight: FontWeight.w600,
+      height: 1,
+    );
+    final scaler = MediaQuery.textScalerOf(context);
+    var widest = 0.0;
+    for (var i = 0; i < _stops; i++) {
+      final painter = TextPainter(
+        text: TextSpan(
+          text: stopName(l10n, i, course: widget.course),
+          style: style,
+        ),
+        textScaler: scaler,
+        textDirection: Directionality.of(context),
+        maxLines: 1,
+      )..layout();
+      widest = math.max(widest, painter.width);
+      painter.dispose();
+    }
+    final fit = widest <= segment - 6 ? 1.0 : (segment - 6) / widest;
+    final chosen = <int>{for (final key in widget.pair) _stopOf(key)};
+    return Row(
+      children: <Widget>[
+        for (var i = 0; i < _stops; i++)
+          Expanded(
+            child: _stop(
+              context,
+              i,
+              selected: chosen.contains(i),
+              style: style.copyWith(fontSize: 10.5 * fit),
+            ),
+          ),
+      ],
+    );
+  }
+
+  Widget _stop(
+    BuildContext context,
+    int i, {
+    required bool selected,
+    required TextStyle style,
+  }) {
+    final l10n = AppLocalizations.of(context)!;
+    final scheme = Theme.of(context).colorScheme;
+    final modes = ModeColors.of(context);
+    final end = widget.course && (i == skipStop || i == knowItStop);
+    final Color fill;
+    final Color ink;
+    if (selected) {
+      (fill, ink) = !end
+          ? (scheme.primary, scheme.onPrimary)
+          : i == skipStop
+          ? (scheme.error, scheme.onError)
+          : (modes.pillKnow.container, modes.pillKnow.onContainer);
+    } else {
+      (fill, ink) = end
+          ? (Colors.transparent, scheme.onSurfaceVariant)
+          : (scheme.secondaryContainer, scheme.onSecondaryContainer);
+    }
+    const round = Radius.circular(AppRadii.control);
+    final first = widget.course ? 1 : 0;
+    final last = widget.course ? knowItStop - 1 : _stops - 1;
+    final radius = end
+        ? const BorderRadius.all(round)
+        : BorderRadiusDirectional.horizontal(
+            start: i == first ? round : Radius.zero,
+            end: i == last ? round : Radius.zero,
+          ).resolve(Directionality.of(context));
+    final box = Container(
+      alignment: Alignment.center,
+      decoration: BoxDecoration(color: fill, borderRadius: radius),
+      child: Text(
+        stopName(l10n, i, course: widget.course),
+        maxLines: 1,
+        softWrap: false,
+        overflow: TextOverflow.visible,
+        style: style.copyWith(color: ink),
+      ),
+    );
+    if (!end) return box;
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 2),
+      child: CustomPaint(
+        foregroundPainter: selected
+            ? null
+            : DashedOutline(scheme.outline, AppRadii.control),
+        child: box,
+      ),
+    );
+  }
+}
+
+/// A knob: the skill's icon in a circle, pointing to its stop.
+class _Pin extends StatelessWidget {
+  const _Pin({
+    required this.icon,
+    required this.stop,
+    required this.course,
+    required this.pointsDown,
+  });
+
+  final IconData icon;
+  final int stop;
+  final bool course;
+  final bool pointsDown;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final modes = ModeColors.of(context);
+    final (Color fill, Color ink) = course && stop == skipStop
+        ? (scheme.error, scheme.onError)
+        : course && stop == knowItStop
+        ? (modes.pillKnow.container, modes.pillKnow.onContainer)
+        : (scheme.primary, scheme.onPrimary);
+    final circle = Container(
+      width: 32,
+      height: 32,
+      decoration: BoxDecoration(
+        color: fill,
+        shape: BoxShape.circle,
+        boxShadow: const <BoxShadow>[
+          BoxShadow(
+            color: Color(0x66000000),
+            blurRadius: 3,
+            offset: Offset(0, 1),
+          ),
+        ],
+      ),
+      child: Icon(icon, size: 19, color: ink),
+    );
+    final point = CustomPaint(
+      size: const Size(12, 6),
+      painter: _Point(fill, down: pointsDown),
+    );
+    return Column(
+      children: pointsDown ? <Widget>[circle, point] : <Widget>[point, circle],
+    );
+  }
+}
+
+class _Point extends CustomPainter {
+  _Point(this.color, {required this.down});
+
+  final Color color;
+  final bool down;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final tip = down ? size.height : 0.0;
+    final base = down ? 0.0 : size.height;
+    canvas.drawPath(
+      Path()
+        ..moveTo(0, base)
+        ..lineTo(size.width, base)
+        ..lineTo(size.width / 2, tip)
+        ..close(),
+      Paint()..color = color,
+    );
+  }
+
+  @override
+  bool shouldRepaint(_Point old) => old.color != color || old.down != down;
+}
+
+/// Says to a screen reader which other skills moved with [moved].
+void announceLinked(
+  BuildContext context,
+  List<SkillKey> moved, {
+  required LanguageStanding standing,
+  required List<SkillKey> shape,
+  required bool course,
+  required String language,
+  bool notation = false,
+}) {
+  if (moved.isEmpty) return;
+  final l10n = AppLocalizations.of(context)!;
+  SemanticsService.sendAnnouncement(
+    View.of(context),
+    l10n.levelLinked(
+      <String>[
+        for (final key in moved)
+          '${skillSliderName(l10n, key, shape: shape, language: language, notation: notation)}: '
+              '${stopName(l10n, standing.stopOf(key, course: course), course: course)}',
+      ].join(' · '),
+    ),
+    Directionality.of(context),
+  );
+}

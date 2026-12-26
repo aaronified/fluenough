@@ -211,7 +211,7 @@ class _UnreadLeeches extends StatelessWidget {
     final scheme = theme.colorScheme;
     return Material(
       color: scheme.surfaceContainerLow,
-      borderRadius: BorderRadius.circular(AppRadii.card),
+      shape: AppCards.shape(scheme),
       child: InkWell(
         borderRadius: BorderRadius.circular(AppRadii.card),
         onTap: () => unawaited(AppScope.read(context).ensureLoaded(code)),
@@ -318,7 +318,7 @@ class LeechCard extends StatelessWidget {
 
     return Material(
       color: scheme.surfaceContainerLow,
-      borderRadius: BorderRadius.circular(AppRadii.card),
+      shape: AppCards.shape(scheme),
       clipBehavior: Clip.antiAlias,
       // hint-ok: shows text
       child: InkWell(

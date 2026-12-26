@@ -63,7 +63,7 @@ Future<bool> downloadForLevel(
   if (downloads == null ||
       (downloads.hasDecks(code) &&
           !downloads.isDownloading(code) &&
-          downloads.missing(code, spoken).isEmpty)) {
+          downloads.missingShown(code, spoken).isEmpty)) {
     return true;
   }
   final l10n = AppLocalizations.of(context)!;
@@ -79,7 +79,7 @@ Future<bool> downloadForLevel(
       ? null
       : await state.downloadLanguage(code);
   // The rest of the course follows the first decks; placement waits for it.
-  if (failure == null && downloads.missing(code, spoken).isNotEmpty) {
+  if (failure == null && downloads.missingShown(code, spoken).isNotEmpty) {
     failure = await downloads.downloadRest(code, spoken);
   }
   if (navigator.canPop()) navigator.pop();

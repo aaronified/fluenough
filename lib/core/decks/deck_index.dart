@@ -133,6 +133,11 @@ class IndexFile {
   /// deck: it downloads after the decks, and is never read as one.
   bool get isMedia => mediaPathPattern.hasMatch(path);
 
+  /// What a layer is a layer of: its deck, or for a guide's layer, which
+  /// has none, where the guide itself is. Only for a file with a [native].
+  String get layerKey =>
+      deck ?? path.replaceFirst('/$native/$language-$native-', '/$language-');
+
   /// Whether this app can read it: its schema is not newer than the app's
   /// ([supportedDeckSchema]) and the app is not older than its [minApp].
   bool get readable => schema <= supportedDeckSchema && !appTooOld;
@@ -696,6 +701,41 @@ class IndexLanguage {
     ];
   }
 
+  /// The files a course downloads that is shown through [chains], each the
+  /// languages it takes its decks from, best first (ADR-0064): the files of
+  /// no one language, the recordings and images, and of each deck, on the
+  /// path or not, the layer of the first language of each chain that has one
+  /// this app reads. The languages in [every] bring every layer they have.
+  /// Files this app cannot read are left out.
+  List<IndexFile> filesForCourse(
+    Iterable<List<String>> chains, {
+    Iterable<String> every = const <String>[],
+  }) {
+    final layers = <String, Set<String>>{};
+    for (final file in files) {
+      if (file.native case final native? when file.readable) {
+        (layers[file.layerKey] ??= <String>{}).add(native);
+      }
+    }
+    final always = every.toSet();
+    final wanted = <String, Set<String>>{
+      for (final MapEntry(:key, :value) in layers.entries)
+        key: <String>{
+          ...value.where(always.contains),
+          for (final chain in chains) ?chain.where(value.contains).firstOrNull,
+        },
+    };
+    return <IndexFile>[
+      for (final file in files)
+        if (file.readable &&
+            (file.native == null ||
+                wanted[file.layerKey]!.contains(file.native)))
+          file,
+      for (final file in media)
+        if (file.readable) file,
+    ];
+  }
+
   /// The files of [natives] that the app is too old for ([IndexFile.minApp],
   /// ADR-0052), not those of a newer schema: the decks "need app X".
   List<IndexFile> needingNewerApp(Iterable<String> natives) {
@@ -733,8 +773,11 @@ class IndexLanguage {
   /// learned from [natives]: its own files (its path, romanisation and the
   /// like, all small), and the first [count] decks of its path the learner
   /// has, each with its core. The rest of [filesFor] can follow.
-  List<IndexFile> firstFiles(Iterable<String> natives, {int count = 5}) {
-    final all = filesFor(natives);
+  List<IndexFile> firstFiles(Iterable<String> natives, {int count = 5}) =>
+      firstOf(filesFor(natives), count: count);
+
+  /// [firstFiles] of [all], the files a course downloads.
+  List<IndexFile> firstOf(List<IndexFile> all, {int count = 5}) {
     final byDeck = <String, List<IndexFile>>{};
     for (final file in all) {
       if (file.deck case final deck?) {

@@ -3,6 +3,8 @@ import 'dart:async';
 import 'package:flutter/material.dart' hide Card;
 
 import '../../app/app_scope.dart';
+import '../../app/app_state.dart';
+import '../../app/course_explaining.dart';
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
 import '../../core/models/drill_mode.dart';
@@ -101,6 +103,21 @@ class _V3QuestionViewState extends State<V3QuestionView> {
   /// English meaning of a reverse one (in the learner's own language).
   String? get _spokenText => isSpokenEnglish(_q.format) ? _q.shown : _q.audio;
 
+  /// The language of the meaning a reverse question shows, and so of the
+  /// voice that says it: the run's, but for a unit borrowed from another
+  /// (ADR-0064), whose meanings are in that one.
+  LanguageInfo _meaningLanguage(AppState state) {
+    final deck = _q.item?.deck;
+    final decks = _run.data.decks;
+    final code = deck == null || deck < 0 || deck >= decks.length
+        ? null
+        : decks[deck].native;
+    if (code == null || code == widget.native.code) return widget.native;
+    final made = state.madeIn(widget.language.code);
+    return made.where((o) => o.native.code == code).firstOrNull?.native ??
+        LanguageInfo(code: code, iso639_3: code, name: code);
+  }
+
   Future<void> _play() async {
     if (!mounted) return;
     final text = _spokenText;
@@ -116,7 +133,9 @@ class _V3QuestionViewState extends State<V3QuestionView> {
         ? state.speakCard(card, widget.language)
         : state.speak(
             text,
-            isSpokenEnglish(_q.format) ? widget.native : widget.language,
+            isSpokenEnglish(_q.format)
+                ? _meaningLanguage(state)
+                : widget.language,
           ));
     if (!mounted) return;
     if (failed != null || _audioFailed) {

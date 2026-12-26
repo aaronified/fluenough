@@ -26,6 +26,7 @@ import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/language_bar.dart';
 import '../../ui/widgets/page_parts.dart';
 import '../../ui/widgets/deck_tile.dart' show DeckGlyph;
+import '../../ui/widgets/header_card.dart';
 import '../../ui/widgets/language_glyph.dart';
 import 'alphabet_rail.dart';
 import 'word_card.dart';
@@ -219,98 +220,89 @@ class _DownloadPaneState extends State<_DownloadPane> {
           onClear: () {},
         ),
         const SizedBox(height: 12),
-        Container(
-          padding: const EdgeInsetsDirectional.all(16),
-          decoration: BoxDecoration(
-            color: scheme.surfaceContainerLow,
-            borderRadius: BorderRadius.circular(AppRadii.field),
+        HeaderCard(
+          badge: DeckGlyph(
+            glyph: info == null ? '' : languageGlyph(info, state),
+            language: info,
+            size: CardBadge.size,
+            filled: true,
           ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: <Widget>[
-              Row(
-                children: <Widget>[
-                  DeckGlyph(
-                    glyph: info == null ? '' : languageGlyph(info, state),
-                    language: info,
-                    size: 52,
-                  ),
-                  const SizedBox(width: 14),
-                  Expanded(
-                    child: Semantics(
-                      header: true,
-                      child: Text(
-                        l10n.wordsDownloadTitle(languageName),
-                        style: theme.textTheme.titleLarge,
+          title: Semantics(
+            header: true,
+            child: Text(l10n.wordsDownloadTitle(languageName)),
+          ),
+          child: Padding(
+            padding: const EdgeInsetsDirectional.fromSTEB(16, 12, 16, 16),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: <Widget>[
+                Text(
+                  l10n.wordsDownloadBody(wordCount(l10n, listing.words), size),
+                  style: theme.textTheme.bodyLarge,
+                ),
+                if (sourceLine(l10n, listing.sources) case final line?)
+                  Padding(
+                    padding: const EdgeInsetsDirectional.only(top: 8),
+                    child: Text(
+                      line,
+                      style: theme.textTheme.bodySmall!.copyWith(
+                        color: scheme.onSurfaceVariant,
                       ),
+                    ),
+                  ),
+                if (!listing.complete)
+                  Padding(
+                    padding: const EdgeInsetsDirectional.only(top: 8),
+                    child: Text(
+                      l10n.wordsPartial,
+                      style: theme.textTheme.bodySmall!.copyWith(
+                        color: scheme.onSurfaceVariant,
+                      ),
+                    ),
+                  ),
+                const SizedBox(height: 16),
+                if (tooOld)
+                  Text(
+                    l10n.wordsFailureAppTooOld,
+                    style: theme.textTheme.bodyMedium,
+                  )
+                else if (progress != null) ...<Widget>[
+                  LinearProgressIndicator(
+                    value: progress.totalBytes <= 0
+                        ? null
+                        : (progress.bytes / progress.totalBytes).clamp(
+                            0.0,
+                            1.0,
+                          ),
+                    semanticsLabel: l10n.wordsDownloadingLabel(languageName),
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    l10n.wordsDownloadProgress(progress.done, progress.total),
+                    style: theme.textTheme.bodySmall,
+                  ),
+                ] else ...<Widget>[
+                  if (failure != null)
+                    Padding(
+                      padding: const EdgeInsetsDirectional.only(bottom: 12),
+                      child: Text(
+                        dictionaryFailureText(l10n, failure),
+                        style: theme.textTheme.bodyMedium!.copyWith(
+                          color: scheme.error,
+                        ),
+                      ),
+                    ),
+                  FilledButton(
+                    onPressed: () => service.download(language),
+                    child: Text(
+                      failure == null
+                          ? l10n.wordsDownloadButton(size)
+                          : l10n.commonRetry,
                     ),
                   ),
                 ],
-              ),
-              const SizedBox(height: 12),
-              Text(
-                l10n.wordsDownloadBody(wordCount(l10n, listing.words), size),
-                style: theme.textTheme.bodyLarge,
-              ),
-              if (sourceLine(l10n, listing.sources) case final line?)
-                Padding(
-                  padding: const EdgeInsetsDirectional.only(top: 8),
-                  child: Text(
-                    line,
-                    style: theme.textTheme.bodySmall!.copyWith(
-                      color: scheme.onSurfaceVariant,
-                    ),
-                  ),
-                ),
-              if (!listing.complete)
-                Padding(
-                  padding: const EdgeInsetsDirectional.only(top: 8),
-                  child: Text(
-                    l10n.wordsPartial,
-                    style: theme.textTheme.bodySmall!.copyWith(
-                      color: scheme.onSurfaceVariant,
-                    ),
-                  ),
-                ),
-              const SizedBox(height: 16),
-              if (tooOld)
-                Text(
-                  l10n.wordsFailureAppTooOld,
-                  style: theme.textTheme.bodyMedium,
-                )
-              else if (progress != null) ...<Widget>[
-                LinearProgressIndicator(
-                  value: progress.totalBytes <= 0
-                      ? null
-                      : (progress.bytes / progress.totalBytes).clamp(0.0, 1.0),
-                  semanticsLabel: l10n.wordsDownloadingLabel(languageName),
-                ),
-                const SizedBox(height: 8),
-                Text(
-                  l10n.wordsDownloadProgress(progress.done, progress.total),
-                  style: theme.textTheme.bodySmall,
-                ),
-              ] else ...<Widget>[
-                if (failure != null)
-                  Padding(
-                    padding: const EdgeInsetsDirectional.only(bottom: 12),
-                    child: Text(
-                      dictionaryFailureText(l10n, failure),
-                      style: theme.textTheme.bodyMedium!.copyWith(
-                        color: scheme.error,
-                      ),
-                    ),
-                  ),
-                FilledButton(
-                  onPressed: () => service.download(language),
-                  child: Text(
-                    failure == null
-                        ? l10n.wordsDownloadButton(size)
-                        : l10n.commonRetry,
-                  ),
-                ),
               ],
-            ],
+            ),
           ),
         ),
       ],

@@ -6,7 +6,6 @@ import '../../app/app_scope.dart';
 import '../../app/app_state.dart';
 import '../../app/deck_catalog.dart';
 import '../../app/features.dart';
-import '../../app/interface_locale.dart';
 import '../../app/routes.dart';
 import '../../app/settings.dart';
 import '../../core/models/card.dart';
@@ -17,7 +16,6 @@ import '../../ui/theme.dart';
 import '../../ui/widgets/app_language_picker.dart';
 import '../../ui/widgets/grouped_list.dart';
 import '../../ui/widgets/segmented.dart';
-import '../../ui/widgets/snack.dart';
 import '../../ui/widgets/system_bar.dart';
 import '../../ui/widgets/target_text.dart';
 import '../../ui/widgets/whole_words.dart';
@@ -76,27 +74,6 @@ class AppearancePage extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final state = AppScope.of(context);
     final settings = state.settings;
-    Widget languagePicker({bool fullWidth = false}) => AppLanguagePicker(
-      fullWidth: fullWidth,
-      followPhone: true,
-      value: settings.appLocale,
-      onChanged: (locale) {
-        settings.appLocale = locale;
-        // Said in the language now in use, not the one just left.
-        final next = lookupAppLocalizations(
-          interfaceLocale(
-            locale,
-            WidgetsBinding.instance.platformDispatcher.locales,
-          ),
-        );
-        showAppSnackBar(
-          context,
-          next.settingsAppLanguageChanged(
-            locale == null ? next.appLanguageSystem : next.localeOwnName,
-          ),
-        );
-      },
-    );
     return Scaffold(
       appBar: AppBar(title: Text(l10n.appearanceTitle)),
       body: ListenableBuilder(
@@ -253,41 +230,23 @@ class AppearancePage extends StatelessWidget {
                 ),
                 const SizedBox(height: 24),
               ],
-              // The language of the app's own words (owner, 2026-10-12, #46):
-              // one more row here, with no page of its own.
+              // The language of the app's own words is set on Languages
+              // (ADR-0064); this row opens it.
               _Block(
-                child: isLargeText(context)
-                    // Large text: the picker goes under its title, as wide
-                    // as the row, rather than squeeze the title beside it.
-                    ? Column(
-                        crossAxisAlignment: CrossAxisAlignment.stretch,
-                        children: <Widget>[
-                          GroupedTile(
-                            leading: const Icon(Icons.translate),
-                            title: l10n.settingsAppLanguage,
-                            feature: Feature.uiLanguage,
-                          ),
-                          Padding(
-                            padding: const EdgeInsetsDirectional.fromSTEB(
-                              20,
-                              0,
-                              20,
-                              14,
-                            ),
-                            child: languagePicker(fullWidth: true),
-                          ),
-                        ],
-                      )
-                    : GroupedTile(
-                        leading: const Icon(Icons.translate),
-                        title: l10n.settingsAppLanguage,
-                        feature: Feature.uiLanguage,
-                        padding: const EdgeInsetsDirectional.symmetric(
-                          horizontal: 20,
-                          vertical: 12,
-                        ),
-                        trailing: languagePicker(),
-                      ),
+                child: GroupedTile(
+                  key: const ValueKey<String>('appearance-app-language'),
+                  leading: const Icon(Icons.translate),
+                  title: l10n.settingsAppLanguage,
+                  subtitle: AppLanguagePicker.ownName(
+                    AppLanguagePicker.current(context),
+                  ),
+                  feature: Feature.uiLanguage,
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => AppNavigator.openSettingsPage(
+                    context,
+                    AppRoutes.settingsLanguages,
+                  ),
+                ),
               ),
               const SizedBox(height: 24),
               // Which scripts the phone draws and which need a downloaded
@@ -355,21 +314,22 @@ class AppearancePage extends StatelessWidget {
   }
 }
 
-/// A block on its own with the design's 24 px corners.
+/// A block on its own, drawn as a card.
 class _Block extends StatelessWidget {
   const _Block({required this.child});
 
   final Widget child;
 
   @override
-  Widget build(BuildContext context) => Material(
-    color: Theme.of(context).colorScheme.surfaceContainerLow,
-    clipBehavior: Clip.antiAlias,
-    shape: RoundedRectangleBorder(
-      borderRadius: BorderRadius.circular(AppRadii.card),
-    ),
-    child: child,
-  );
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Material(
+      color: scheme.surfaceContainerLow,
+      clipBehavior: Clip.antiAlias,
+      shape: AppCards.shape(scheme),
+      child: child,
+    );
+  }
 }
 
 /// A card and three rating buttons, drawn in the chosen theme, colour,
@@ -438,18 +398,19 @@ class _Preview extends StatelessWidget {
         data: theme,
         child: Container(
           padding: const EdgeInsetsDirectional.all(20),
-          decoration: BoxDecoration(
+          decoration: AppCards.decoration(
+            scheme,
             color: scheme.surfaceContainerHigh,
-            borderRadius: BorderRadius.circular(AppRadii.hero),
+            radius: AppRadii.hero,
           ),
           child: Row(
             children: <Widget>[
               Expanded(
                 child: Container(
                   padding: const EdgeInsetsDirectional.all(16),
-                  decoration: BoxDecoration(
+                  decoration: AppCards.decoration(
+                    scheme,
                     color: scheme.surface,
-                    borderRadius: BorderRadius.circular(AppRadii.card),
                   ),
                   child: Column(
                     mainAxisSize: MainAxisSize.min,

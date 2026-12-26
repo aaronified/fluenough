@@ -8,11 +8,12 @@ import '../../app/situations.dart';
 import '../../core/decks/weave.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/header_card.dart';
 import '../../ui/widgets/target_text.dart';
 import 'culture_parts.dart';
 
-/// A culture item as a row on a card: the quote mark in the primary colour, the
-/// kind and the item's first words, and a line under it. The whole row opens
+/// A culture item as a card's header band: the quote mark as its badge, the
+/// kind and the item's first words, and a line under it. The whole card opens
 /// the item.
 class _CultureCard extends StatelessWidget {
   const _CultureCard({
@@ -34,86 +35,36 @@ class _CultureCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
+    final scheme = Theme.of(context).colorScheme;
     final state = AppScope.of(context);
     final info = cultureLanguage(state, language);
     final first = item.target.split('\n').first;
     final short = first.length > 28 ? '${first.substring(0, 28)}…' : first;
     return Semantics(
       button: true,
-      child: Material(
-        color: scheme.secondaryContainer,
-        borderRadius: BorderRadius.circular(AppRadii.group),
-        clipBehavior: Clip.antiAlias,
-        // hint-ok: shows text
-        child: InkWell(
-          onTap: () => AppNavigator.openCultureItem(context, language, item.id),
-          child: Padding(
-            padding: const EdgeInsetsDirectional.fromSTEB(16, 14, 12, 14),
-            child: Row(
-              children: <Widget>[
-                Container(
-                  width: 44,
-                  height: 44,
-                  decoration: BoxDecoration(
-                    color: scheme.primary,
-                    borderRadius: BorderRadius.circular(AppRadii.field),
+      child: HeaderCard(
+        badge: CardBadge(icon: done ? Icons.check : Icons.format_quote),
+        title: title != null
+            ? Text(title!)
+            : Row(
+                children: <Widget>[
+                  Text(l10n.cultureCardKind(cultureKindName(l10n, item.kind))),
+                  const SizedBox(width: 6),
+                  Expanded(
+                    child: TargetText(
+                      short,
+                      language: info,
+                      fontSize: 16,
+                      fontWeight: FontWeight.w500,
+                      color: scheme.onSecondaryContainer,
+                      textAlign: TextAlign.start,
+                    ),
                   ),
-                  child: Icon(
-                    done ? Icons.check : Icons.format_quote,
-                    color: scheme.onPrimary,
-                  ),
-                ),
-                const SizedBox(width: 12),
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: <Widget>[
-                      title != null
-                          ? Text(
-                              title!,
-                              style: theme.textTheme.titleMedium!.copyWith(
-                                color: scheme.onSecondaryContainer,
-                              ),
-                            )
-                          : Row(
-                              children: <Widget>[
-                                Text(
-                                  l10n.cultureCardKind(
-                                    cultureKindName(l10n, item.kind),
-                                  ),
-                                  style: theme.textTheme.titleMedium!.copyWith(
-                                    color: scheme.onSecondaryContainer,
-                                  ),
-                                ),
-                                const SizedBox(width: 6),
-                                Expanded(
-                                  child: TargetText(
-                                    short,
-                                    language: info,
-                                    fontSize: 16,
-                                    fontWeight: FontWeight.w500,
-                                    color: scheme.onSecondaryContainer,
-                                    textAlign: TextAlign.start,
-                                  ),
-                                ),
-                              ],
-                            ),
-                      Text(
-                        line,
-                        style: theme.textTheme.bodySmall!.copyWith(
-                          color: scheme.onSecondaryContainer,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                Icon(Icons.chevron_right, color: scheme.onSecondaryContainer),
-              ],
-            ),
-          ),
-        ),
+                ],
+              ),
+        subtitle: Text(line),
+        trailing: const Icon(Icons.chevron_right),
+        onTap: () => AppNavigator.openCultureItem(context, language, item.id),
       ),
     );
   }

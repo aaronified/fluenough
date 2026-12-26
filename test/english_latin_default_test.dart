@@ -1,6 +1,6 @@
-// English is known in every skill, fixed, and the Latin script by everyone
-// (#926): the defaults, an install from before, and what
-// other profiles and the downloads see.
+// English is known in every skill until the learner says otherwise, and the
+// Latin script by everyone (#926): the defaults, an install from before, and
+// what other profiles and the downloads see.
 
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/language_skills.dart';
@@ -63,7 +63,7 @@ void main() {
     expect(state.settings.languageSkillsOf('en'), isNull);
   });
 
-  test('English cannot be changed: a saved change or Leave is ignored', () {
+  test('English left out stays out: it is not made Well again', () {
     final state = stateWith(
       SettingsNotifier(
         spokenLanguages: const <String>['hi'],
@@ -71,11 +71,11 @@ void main() {
       ),
     );
     state.applySkills(en, LanguageSkills());
-    state.settings.setLanguageSkills('en', const <String, String>{});
-    expect(state.skillsOf(en), englishKnownByDefault());
+    expect(state.skillsOf(en).isAllLeave, isTrue);
     state.ensureEnglishKnown();
-    expect(state.settings.languageSkillsOf('en'), <String, String>{
-      for (final key in allKnow) key.id: 'know',
+    expect(state.skillsOf(en).isAllLeave, isTrue);
+    expect(state.settings.languageLevelsOf('en'), <String, int>{
+      for (final key in allKnow) key.id: 0,
     });
   });
 

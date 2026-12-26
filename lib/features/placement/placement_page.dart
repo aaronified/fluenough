@@ -702,8 +702,7 @@ class _PlacementPageState extends State<PlacementPage> {
     // Where Today will start: the first deck from there that is not
     // finished by study either. Placement from before, which this
     // replaces, does not count.
-    bool studied(DeckEntry e) =>
-        !state.canDrill(e) || state.notStudiedIn(e) == 0;
+    bool studied(DeckEntry e) => !state.canDrill(e) || !state.hasNotStudied(e);
     final course = <DeckEntry>[for (final unit in units) ...unit];
     final start = course
         .where((e) => !placed.contains(e.id) && !studied(e))

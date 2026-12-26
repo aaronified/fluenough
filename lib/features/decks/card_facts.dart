@@ -36,10 +36,7 @@ class CardFacts extends StatelessWidget {
               horizontal: 14,
               vertical: 10,
             ),
-            decoration: BoxDecoration(
-              color: scheme.surfaceContainerLow,
-              borderRadius: BorderRadius.circular(AppRadii.field),
-            ),
+            decoration: AppCards.decoration(scheme),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[

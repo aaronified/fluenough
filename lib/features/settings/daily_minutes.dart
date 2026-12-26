@@ -13,10 +13,20 @@ import '../../l10n/app_localizations.dart';
 ///
 /// Mockup `docs/mockups/today-chain.html`, screen 2, "Presets + custom".
 class DailyMinutes extends StatelessWidget {
-  const DailyMinutes({super.key, required this.language});
+  const DailyMinutes({
+    super.key,
+    required this.language,
+    this.minutes,
+    this.onChanged,
+  });
 
   /// The course's language, by code.
   final String language;
+
+  /// What is chosen, and what a choice does, where it is not yet saved, as in
+  /// setup; null reads and writes the settings.
+  final int? minutes;
+  final ValueChanged<int>? onChanged;
 
   @override
   Widget build(BuildContext context) {
@@ -31,7 +41,10 @@ class DailyMinutes extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final locale = Localizations.localeOf(context).toLanguageTag();
-    final minutes = state.settings.dailyMinutesFor(language);
+    final minutes = this.minutes ?? state.settings.dailyMinutesFor(language);
+    final choose =
+        onChanged ??
+        (int value) => state.settings.setDailyMinutes(language, value);
     final perCard = state.secondsPerCardIn(language);
     final custom = !DailyBudget.presets.contains(minutes);
     return Column(
@@ -69,8 +82,7 @@ class DailyMinutes extends StatelessWidget {
                   key: ValueKey<String>('minutes-$language-$preset'),
                   label: Text('$preset'),
                   selected: minutes == preset,
-                  onSelected: (_) =>
-                      state.settings.setDailyMinutes(language, preset),
+                  onSelected: (_) => choose(preset),
                 ),
               ChoiceChip(
                 key: ValueKey<String>('minutes-$language-custom'),
@@ -80,7 +92,8 @@ class DailyMinutes extends StatelessWidget {
                       : l10n.minutesCustom,
                 ),
                 selected: custom,
-                onSelected: (_) => _chooseCustom(context, state, minutes),
+                onSelected: (_) =>
+                    _chooseCustom(context, state, minutes, choose),
               ),
             ],
           ),
@@ -103,6 +116,7 @@ class DailyMinutes extends StatelessWidget {
     BuildContext context,
     AppState state,
     int current,
+    ValueChanged<int> choose,
   ) async {
     final chosen = await showModalBottomSheet<int>(
       context: context,
@@ -113,7 +127,7 @@ class DailyMinutes extends StatelessWidget {
         perCard: state.secondsPerCardIn(language),
       ),
     );
-    if (chosen != null) state.settings.setDailyMinutes(language, chosen);
+    if (chosen != null) choose(chosen);
   }
 }
 

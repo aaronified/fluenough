@@ -11,6 +11,7 @@ import '../../ui/widgets/fluenough_mark.dart';
 import '../../ui/widgets/mode_pill.dart';
 import '../../ui/widgets/segmented.dart';
 import '../../ui/widgets/whole_words.dart';
+import '../../core/languages/setup_draft.dart';
 import 'onboarding_step.dart';
 
 /// One slide of the tour: a picture on a shape, a title, one sentence.
@@ -93,7 +94,8 @@ final List<TourSlide> tourSlides = <TourSlide>[
 ];
 
 final OnboardingStep tourStep = OnboardingStep(
-  id: 'tour',
+  id: SetupSteps.tour,
+  firstRunOnly: true,
   pages: tourSlides.length,
   skippable: true,
   marker: (context, page) => TourDots(page: page),

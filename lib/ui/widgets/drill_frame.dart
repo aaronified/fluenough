@@ -653,10 +653,10 @@ class _MoreBelowState extends State<_MoreBelow> {
   }
 }
 
-/// The drill's card: as tall as its content, 40 px corners, `surfaceContainerHigh`,
-/// its children centred and 12 apart; [compact], while the keyboard is open,
-/// with less padding and 8 apart. [DrillFrame]
-/// puts one in; use it on its own only in a preview.
+/// The drill's card: as tall as its content, 40 px corners,
+/// `surfaceContainerHigh` in the design's outline, its children centred and 12
+/// apart; [compact], while the keyboard is open, with less padding and 8 apart.
+/// [DrillFrame] puts one in; use it on its own only in a preview.
 class DrillCard extends StatelessWidget {
   const DrillCard({
     super.key,
@@ -679,11 +679,10 @@ class DrillCard extends StatelessWidget {
   );
 
   Widget _card(BuildContext context, {required bool snug}) => DecoratedBox(
-    decoration: BoxDecoration(
+    decoration: AppCards.decoration(
+      Theme.of(context).colorScheme,
       color: Theme.of(context).colorScheme.surfaceContainerHigh,
-      borderRadius: BorderRadius.circular(
-        compact ? AppRadii.card : AppRadii.drillCard,
-      ),
+      radius: compact ? AppRadii.card : AppRadii.drillCard,
     ),
     child: Padding(
       padding: compact
