@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-work"
+name: "পড়া: সভার নাম-কার্ড"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সভার নাম-কার্ড: কে কোন জন, আর কে কী কাজ করেন। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-name-tags"
+    title: "নাম-কার্ড"
+    sentences:
+      - text: "இவர் அருண். இவர் மருத்துவர்."
+        reading: "ivar aruṇ. ivar maruttuvar."
+        ipa: "iʋaɾ aɾuɳ iʋaɾ maɾut̪t̪uʋaɾ"
+      - text: "இவர் மீனா. இவர் ஆசிரியர்."
+        reading: "ivar mīṉā. ivar āciriyar."
+        ipa: "iʋaɾ miːnaː iʋaɾ aːsiɾijaɾ"
+      - text: "அவன் தொழிலாளி."
+        reading: "avaṉ toḻilāḷi."
+        ipa: "aʋan t̪oɻilaːɭi"
+      - text: "இன்று கூட்டம் இருக்கிறது."
+        reading: "iṉṟu kūṭṭam irukkiṟatu."
+        ipa: "inru kuːʈʈam iɾukkirat̪u"
+    questions:
+      - id: "ta-9735"
+        prompt: { en: "What is Meena?", bn: "মীনা কী করেন?" }
+        options:
+          - { en: "A doctor", bn: "ডাক্তার" }
+          - { en: "A teacher", bn: "শিক্ষক" }
+          - { en: "A worker", bn: "শ্রমিক" }
+        answer: 2
+      - id: "ta-9736"
+        prompt: { en: "Who is the doctor?", bn: "ডাক্তার কে?" }
+        options:
+          - { en: "Arun", bn: "অরুণ" }
+          - { en: "Meena", bn: "মীনা" }
+          - { en: "Nobody", bn: "কেউ না" }
+        answer: 1
+      - id: "ta-9737"
+        prompt: { en: "There is no meeting today.", bn: "আজ কোনও সভা নেই।" }
+        answer: false

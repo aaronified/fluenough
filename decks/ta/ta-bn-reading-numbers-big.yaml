@@ -1,0 +1,48 @@
+schema: 1
+id: "ta-bn-reading-numbers-big"
+name: "পড়া: দোকানের বিল"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "দুটো দাম আর মোট টাকা দেওয়া ছোট একটা বিল, দশকের সংখ্যা দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-bill"
+    title: "দোকানের বিল"
+    sentences:
+      - text: "தண்ணீர் முப்பது."
+        reading: "taṇṇīr muppatu."
+        ipa: "t̪aɳɳiːɾ muppat̪u"
+      - text: "தேநீர் நாற்பது."
+        reading: "tēnīr nāṟpatu."
+        ipa: "t̪eːniːɾ naːrpat̪u"
+      - text: "எல்லாம் எழுபது."
+        reading: "ellām eḻupatu."
+        ipa: "ellaːm eɻupat̪u"
+      - text: "பணம் கொடு."
+        reading: "paṇam koṭu."
+        ipa: "paɳam koʈu"
+    questions:
+      - id: "ta-9738"
+        prompt: { en: "How much is the total?", bn: "মোট কত হয়েছে?" }
+        options:
+          - { en: "Sixty", bn: "ষাট" }
+          - { en: "Seventy", bn: "সত্তর" }
+          - { en: "Eighty", bn: "আশি" }
+        answer: 2
+      - id: "ta-9739"
+        prompt: { en: "Which costs more?", bn: "কোনটার দাম বেশি?" }
+        options:
+          - { en: "The water", bn: "জল" }
+          - { en: "The tea", bn: "চা" }
+          - { en: "They cost the same", bn: "দুটোর দাম সমান" }
+        answer: 2
+      - id: "ta-9740"
+        prompt: { en: "What does the bill ask you to do?", bn: "বিলে কী করতে বলা হয়েছে?" }
+        options:
+          - { en: "Give the money", bn: "টাকা দিতে" }
+          - { en: "Buy more", bn: "আরও কিনতে" }
+          - { en: "Come back tomorrow", bn: "আগামীকাল আবার আসতে" }
+        answer: 1

@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-bn-reading-describing"
+name: "পড়া: বিক্রির জিনিসের বর্ণনা"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বিক্রির একটা বাড়ির বর্ণনা দিয়ে ছোট একটা নোট, বড়, নতুন, পুরনো আর সুন্দর বোঝানোর শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-for-sale-note"
+    title: "বিক্রির নোট"
+    sentences:
+      - text: "இது பெரிய வீடு."
+        reading: "itu periya vīṭu."
+        ipa: "it̪u peɾija ʋiːʈu"
+      - text: "புதிய வீடு."
+        reading: "putiya vīṭu."
+        ipa: "put̪ija ʋiːʈu"
+      - text: "பழைய வீடு இல்லை."
+        reading: "paḻaiya vīṭu illai."
+        ipa: "paɻaija ʋiːʈu illai"
+      - text: "அழகான வீடு."
+        reading: "aḻakāṉa vīṭu."
+        ipa: "aɻakaːna ʋiːʈu"
+      - text: "நல்ல ஊர்."
+        reading: "nalla ūr."
+        ipa: "nalla uːɾ"
+    questions:
+      - id: "ta-9723"
+        prompt: { en: "How is the house described?", bn: "বাড়িটার কেমন বর্ণনা দেওয়া হয়েছে?" }
+        options:
+          - { en: "Old and small", bn: "পুরনো আর ছোট" }
+          - { en: "New and big", bn: "নতুন আর বড়" }
+          - { en: "Cold and bad", bn: "ঠান্ডা আর খারাপ" }
+        answer: 2
+      - id: "ta-9724"
+        prompt: { en: "The note calls the house old.", bn: "নোটে বাড়িটাকে পুরনো বলা হয়েছে।" }
+        answer: false
+      - id: "ta-9725"
+        prompt: { en: "What does the note say about the town?", bn: "শহরটা নিয়ে নোটে কী বলা হয়েছে?" }
+        options:
+          - { en: "It is good", bn: "শহরটা ভালো" }
+          - { en: "It is bad", bn: "শহরটা খারাপ" }
+          - { en: "It is small", bn: "শহরটা ছোট" }
+        answer: 1

@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-nature"
+name: "পড়া: পার্কের বোর্ড"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পার্কের চারটে বোর্ড, এই ইউনিট পর্যন্ত শেখা প্রকৃতির শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-park-signs"
+    title: "পার্কের বোর্ড"
+    sentences:
+      - text: "பூவைத் தொடாதே."
+        reading: "pūvait toṭātē."
+        ipa: "puːʋait̪ t̪oʈaːt̪eː"
+      - text: "புல்லில் நடக்காதே."
+        reading: "pullil naṭakkātē."
+        ipa: "pullil naʈakkaːt̪eː"
+      - text: "குப்பை போடாதே."
+        reading: "kuppai pōṭātē."
+        ipa: "kuppai poːʈaːt̪eː"
+      - text: "குளத்தில் இறங்காதே."
+        reading: "kuḷattil iṟaṅkātē."
+        ipa: "kuɭat̪t̪il iraŋkaːt̪eː"
+    questions:
+      - id: "ta-9947"
+        prompt: { en: "What must you not touch?", bn: "কী ছোঁয়া মানা?" }
+        options:
+          - { en: "The flowers", bn: "ফুল" }
+          - { en: "The trees", bn: "গাছ" }
+          - { en: "The bench", bn: "বেঞ্চ" }
+        answer: 1
+      - id: "ta-9948"
+        prompt: { en: "Where must you not walk?", bn: "কোথায় হাঁটা মানা?" }
+        options:
+          - { en: "On the grass", bn: "ঘাসের উপর" }
+          - { en: "On the path", bn: "রাস্তার উপর" }
+          - { en: "By the gate", bn: "গেটের পাশে" }
+        answer: 1
+      - id: "ta-9949"
+        prompt: { en: "You may get into the pond.", bn: "পুকুরে নামা যায়।" }
+        answer: false

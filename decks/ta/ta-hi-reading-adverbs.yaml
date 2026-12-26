@@ -1,0 +1,48 @@
+schema: 1
+id: "ta-hi-reading-adverbs"
+name: "पढ़ना: आदतों का सर्वे"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "रोज़ की आदतों पर एक छोटा सर्वे, जिसमें कितनी बार और कब वाले क्रियाविशेषण हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-habit-survey"
+    title: "आदतों का सर्वे"
+    sentences:
+      - text: "நான் எப்போதும் தமிழ் படிக்கிறேன்."
+        reading: "nāṉ eppōtum tamiḻ paṭikkiṟēṉ."
+        ipa: "naːn eppoːt̪um t̪amiɻ paʈikkireːn"
+      - text: "நான் சில சமயம் தேநீர் குடிக்கிறேன்."
+        reading: "nāṉ cila camayam tēnīr kuṭikkiṟēṉ."
+        ipa: "naːn sila samajam t̪eːniːɾ kuʈikkireːn"
+      - text: "நான் நிறைய தண்ணீர் குடிக்கிறேன்."
+        reading: "nāṉ niṟaiya taṇṇīr kuṭikkiṟēṉ."
+        ipa: "naːn niraija t̪aɳɳiːɾ kuʈikkireːn"
+      - text: "நாளை நான் வீட்டுக்குப் போகிறேன்."
+        reading: "nāḷai nāṉ vīṭṭukkup pōkiṟēṉ."
+        ipa: "naːɭai naːn ʋiːʈʈukkup poːkireːn"
+    questions:
+      - id: "ta-9718"
+        prompt: { en: "How often does the speaker study Tamil?", hi: "बोलने वाले कितनी बार तमिल पढ़ते हैं?" }
+        options:
+          - { en: "Always", hi: "हमेशा" }
+          - { en: "Sometimes", hi: "कभी-कभी" }
+          - { en: "Never", hi: "कभी नहीं" }
+        answer: 1
+      - id: "ta-9719"
+        prompt: { en: "What does the speaker drink only sometimes?", hi: "बोलने वाले क्या सिर्फ़ कभी-कभी पीते हैं?" }
+        options:
+          - { en: "Water", hi: "पानी" }
+          - { en: "Tea", hi: "चाय" }
+          - { en: "Milk", hi: "दूध" }
+        answer: 2
+      - id: "ta-9720"
+        prompt: { en: "When does the speaker go home?", hi: "बोलने वाले घर कब जाते हैं?" }
+        options:
+          - { en: "Yesterday", hi: "बीता कल" }
+          - { en: "Now", hi: "अभी" }
+          - { en: "Tomorrow", hi: "आने वाला कल" }
+        answer: 3

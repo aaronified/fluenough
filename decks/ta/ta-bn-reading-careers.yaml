@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-bn-reading-careers"
+name: "পড়া: কেরিয়ার"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "কেরিয়ারের শব্দ দিয়ে লেখা চাকরির ছোট একটা বিজ্ঞাপন। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-job-advert"
+    title: "চাকরির বিজ্ঞাপন"
+    sentences:
+      - text: "கடையில் காசாளர் வேண்டும்."
+        reading: "kaṭaiyil kācāḷar vēṇṭum."
+        ipa: "kaʈaijil kaːsaːɭaɾ ʋeːɳʈum"
+      - text: "காலை ஒன்பது மணிக்கு வாருங்கள், மாலை ஐந்து மணி வரை வேலை."
+        reading: "kālai oṉpatu maṇikku vāruṅkaḷ, mālai aintu maṇi varai vēlai."
+        ipa: "kaːlai onpat̪u maɳikku ʋaːɾuŋkaɭ maːlai aint̪u maɳi ʋaɾai ʋeːlai"
+      - text: "இது பகுதிநேர வேலை."
+        reading: "itu pakutinēra vēlai."
+        ipa: "it̪u pakut̪ineːɾa ʋeːlai"
+      - text: "ஆர்வம் உள்ளவர்கள் பயோடேட்டா கொடுங்கள்."
+        reading: "ārvam uḷḷavarkaḷ payōṭēṭṭā koṭuṅkaḷ."
+        ipa: "aːɾʋam uɭɭaʋaɾkaɭ pajoːʈeːʈʈaː koʈuŋkaɭ"
+      - text: "திறன் இருந்தால் வாய்ப்பு உண்டு."
+        reading: "tiṟaṉ iruntāl vāyppu uṇṭu."
+        ipa: "t̪iran iɾunt̪aːl ʋaːjppu uɳʈu"
+    questions:
+      - id: "ta-5229"
+        prompt: { en: "Who does the shop need?", bn: "দোকানে কাকে দরকার?" }
+        options:
+          - { en: "A cashier", bn: "একজন ক্যাশিয়ার" }
+          - { en: "A mechanic", bn: "একজন মেকানিক" }
+          - { en: "A designer", bn: "একজন ডিজাইনার" }
+        answer: 1
+      - id: "ta-5230"
+        prompt: { en: "When does the working day run?", bn: "কাজের সময় কখন থেকে কখন?" }
+        options:
+          - { en: "Nine in the morning to five in the evening", bn: "সকাল নটা থেকে বিকেল পাঁচটা" }
+          - { en: "Five in the morning to nine at night", bn: "ভোর পাঁচটা থেকে রাত নটা" }
+          - { en: "Only at night", bn: "শুধু রাতে" }
+        answer: 1
+      - id: "ta-5231"
+        prompt: { en: "What kind of job is it?", bn: "এটা কী ধরনের কাজ?" }
+        options:
+          - { en: "Part-time", bn: "পার্ট-টাইম" }
+          - { en: "Full-time", bn: "ফুল-টাইম" }
+          - { en: "Daily wage", bn: "দিনমজুরি" }
+        answer: 1
+      - id: "ta-5232"
+        prompt: { en: "What should interested people give?", bn: "আগ্রহীদের কী জমা দিতে হবে?" }
+        options:
+          - { en: "A biodata", bn: "বায়োডেটা" }
+          - { en: "A passport", bn: "পাসপোর্ট" }
+          - { en: "A stamp", bn: "একটা স্ট্যাম্প" }
+        answer: 1

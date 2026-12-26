@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-bn-reading-animals"
+name: "পড়া: চিড়িয়াখানার বোর্ড"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "চিড়িয়াখানার ছোট একটা বোর্ড: কোন জন্তু বড়, কোনটা কোথায় বসে আর কোনটা কী করছে। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-zoo-board"
+    title: "চিড়িয়াখানার বোর্ড"
+    sentences:
+      - text: "யானை பெரியது."
+        reading: "yāṉai periyatu."
+        ipa: "jaːnai peɾijat̪u"
+      - text: "குரங்கு மேலே இருக்கிறது."
+        reading: "kuraṅku mēlē irukkiṟatu."
+        ipa: "kuɾaŋku meːleː iɾukkirat̪u"
+      - text: "பாம்பு கீழே போகிறது."
+        reading: "pāmpu kīḻē pōkiṟatu."
+        ipa: "paːmpu kiːɻeː poːkirat̪u"
+      - text: "நாய் இறைச்சி சாப்பிடுகிறது."
+        reading: "nāy iṟaicci cāppiṭukiṟatu."
+        ipa: "naːj iraitʃtʃi saːppiʈukirat̪u"
+    questions:
+      - id: "ta-9771"
+        prompt: { en: "Which animal is big?", bn: "কোন প্রাণীটা বড়?" }
+        options:
+          - { en: "The elephant", bn: "হাতি" }
+          - { en: "The dog", bn: "কুকুর" }
+          - { en: "The snake", bn: "সাপ" }
+        answer: 1
+      - id: "ta-9772"
+        prompt: { en: "Where is the monkey?", bn: "বাঁদরটা কোথায়?" }
+        options:
+          - { en: "Above", bn: "উপরে" }
+          - { en: "Below", bn: "নিচে" }
+          - { en: "Outside", bn: "বাইরে" }
+        answer: 1
+      - id: "ta-9773"
+        prompt: { en: "The snake is going up.", bn: "সাপটা উপরে উঠছে।" }
+        answer: false
+      - id: "ta-9774"
+        prompt: { en: "What does the dog eat?", bn: "কুকুরটা কী খায়?" }
+        options:
+          - { en: "Fruit", bn: "ফল" }
+          - { en: "Meat", bn: "মাংস" }
+          - { en: "Rice", bn: "ভাত" }
+        answer: 2

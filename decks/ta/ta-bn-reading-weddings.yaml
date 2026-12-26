@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-bn-reading-weddings"
+name: "পড়া: বিয়ে"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বিয়ের শব্দ দিয়ে লেখা ছোট একটা বিয়ের কার্ড। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-wedding-card"
+    title: "বিয়ের কার্ড"
+    sentences:
+      - text: "மணமகன் ராஜா, மணமகள் ராணி."
+        reading: "maṇamakaṉ rājā, maṇamakaḷ rāṇi."
+        ipa: "maɳamakan ɾaːdʒaː maɳamakaɭ ɾaːɳi"
+      - text: "திருமணம் ஞாயிறு காலை ஒன்பது மணிக்கு."
+        reading: "tirumaṇam ñāyiṟu kālai oṉpatu maṇikku."
+        ipa: "t̪iɾumaɳam ɲaːjiru kaːlai onpat̪u maɳikku"
+      - text: "மண்டபம் ரயில்நிலையம் பக்கத்தில் இருக்கிறது."
+        reading: "maṇṭapam rayilnilaiyam pakkattil irukkiṟatu."
+        ipa: "maɳʈapam ɾajilnilaijam pakkat̪t̪il iɾukkirat̪u"
+      - text: "எல்லோரும் குடும்பத்துடன் வாருங்கள்."
+        reading: "ellōrum kuṭumpattuṭaṉ vāruṅkaḷ."
+        ipa: "elloːɾum kuʈumpat̪t̪uʈan ʋaːɾuŋkaɭ"
+      - text: "மதியம் விருந்து உண்டு."
+        reading: "matiyam viruntu uṇṭu."
+        ipa: "mat̪ijam ʋiɾunt̪u uɳʈu"
+    questions:
+      - id: "ta-5250"
+        prompt: { en: "Who is the bride?", bn: "কনে কে?" }
+        options:
+          - { en: "Rani", bn: "রানি" }
+          - { en: "Raja", bn: "রাজা" }
+          - { en: "The writer", bn: "লেখক" }
+        answer: 1
+      - id: "ta-5251"
+        prompt: { en: "When is the wedding?", bn: "বিয়ে কবে?" }
+        options:
+          - { en: "Sunday at nine in the morning", bn: "রবিবার সকাল নটায়" }
+          - { en: "Saturday evening", bn: "শনিবার সন্ধেয়" }
+          - { en: "Monday at noon", bn: "সোমবার দুপুরে" }
+        answer: 1
+      - id: "ta-5252"
+        prompt: { en: "Where is the wedding hall?", bn: "বিয়ের মণ্ডপটা কোথায়?" }
+        options:
+          - { en: "Next to the railway station", bn: "রেল স্টেশনের পাশে" }
+          - { en: "Next to the bus stand", bn: "বাস স্ট্যান্ডের পাশে" }
+          - { en: "Next to the post office", bn: "ডাকঘরের পাশে" }
+        answer: 1
+      - id: "ta-5253"
+        prompt: { en: "What happens at midday?", bn: "দুপুরে কী হবে?" }
+        options:
+          - { en: "A feast", bn: "ভোজ" }
+          - { en: "A concert", bn: "গানের আসর" }
+          - { en: "A rehearsal", bn: "মহড়া" }
+        answer: 1

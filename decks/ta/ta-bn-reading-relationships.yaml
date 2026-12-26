@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-bn-reading-relationships"
+name: "পড়া: সম্পর্ক"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সম্পর্কের শব্দ দিয়ে বন্ধুকে লেখা ধন্যবাদের ছোট একটা চিঠি। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-thank-you-note"
+    title: "ধন্যবাদের চিঠি"
+    sentences:
+      - text: "அன்புள்ள சிநேகிதிக்கு, நன்றி."
+        reading: "aṉpuḷḷa cinēkitikku, naṉṟi."
+        ipa: "anpuɭɭa sineːkit̪ikku nanri"
+      - text: "உன் உதவிக்கு நன்றி."
+        reading: "uṉ utavikku naṉṟi."
+        ipa: "un ut̪aʋikku nanri"
+      - text: "உன் அக்கறை எனக்குத் தெரியும்."
+        reading: "uṉ akkaṟai eṉakkut teriyum."
+        ipa: "un akkarai enakkut̪ t̪eɾijum"
+      - text: "நல்ல நட்பு பெரிய பரிசு."
+        reading: "nalla naṭpu periya paricu."
+        ipa: "nalla naʈpu peɾija paɾisu"
+      - text: "அடுத்த வாரம் வீட்டுக்கு வா, விருந்து உண்டு."
+        reading: "aṭutta vāram vīṭṭukku vā, viruntu uṇṭu."
+        ipa: "aʈut̪t̪a ʋaːɾam ʋiːʈʈukku ʋaː ʋiɾunt̪u uɳʈu"
+    questions:
+      - id: "ta-5258"
+        prompt: { en: "Who is the note written to?", bn: "চিঠিটা কাকে লেখা?" }
+        options:
+          - { en: "A female friend", bn: "একজন বান্ধবীকে" }
+          - { en: "A neighbour", bn: "একজন প্রতিবেশীকে" }
+          - { en: "A teacher", bn: "একজন শিক্ষককে" }
+        answer: 1
+      - id: "ta-5259"
+        prompt: { en: "What does the writer thank her for?", bn: "লেখক বান্ধবীকে কীসের জন্য ধন্যবাদ জানাচ্ছেন?" }
+        options:
+          - { en: "Her help", bn: "তাঁর সাহায্যের জন্য" }
+          - { en: "A gift of money", bn: "টাকা উপহারের জন্য" }
+          - { en: "A wedding card", bn: "বিয়ের কার্ডের জন্য" }
+        answer: 1
+      - id: "ta-5260"
+        prompt: { en: "What is the invitation?", bn: "কীসের নিমন্ত্রণ?" }
+        options:
+          - { en: "Come home next week for a meal", bn: "সামনের সপ্তাহে বাড়িতে খেতে আসার" }
+          - { en: "Come tomorrow to a film", bn: "আগামীকাল সিনেমা দেখতে আসার" }
+          - { en: "Come to a wedding hall", bn: "বিয়েবাড়িতে আসার" }
+        answer: 1

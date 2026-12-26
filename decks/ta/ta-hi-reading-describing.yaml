@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-hi-reading-describing"
+name: "पढ़ना: बिक्री की चीज़ का वर्णन करता नोट"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "बिकाऊ घर का वर्णन करता एक छोटा नोट, जिसमें बड़ा, नया, पुराना और सुंदर के शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-for-sale-note"
+    title: "बिक्री का नोट"
+    sentences:
+      - text: "இது பெரிய வீடு."
+        reading: "itu periya vīṭu."
+        ipa: "it̪u peɾija ʋiːʈu"
+      - text: "புதிய வீடு."
+        reading: "putiya vīṭu."
+        ipa: "put̪ija ʋiːʈu"
+      - text: "பழைய வீடு இல்லை."
+        reading: "paḻaiya vīṭu illai."
+        ipa: "paɻaija ʋiːʈu illai"
+      - text: "அழகான வீடு."
+        reading: "aḻakāṉa vīṭu."
+        ipa: "aɻakaːna ʋiːʈu"
+      - text: "நல்ல ஊர்."
+        reading: "nalla ūr."
+        ipa: "nalla uːɾ"
+    questions:
+      - id: "ta-9723"
+        prompt: { en: "How is the house described?", hi: "घर को कैसा बताया गया है?" }
+        options:
+          - { en: "Old and small", hi: "पुराना और छोटा" }
+          - { en: "New and big", hi: "नया और बड़ा" }
+          - { en: "Cold and bad", hi: "ठंडा और ख़राब" }
+        answer: 2
+      - id: "ta-9724"
+        prompt: { en: "The note calls the house old.", hi: "नोट में घर को पुराना बताया गया है।" }
+        answer: false
+      - id: "ta-9725"
+        prompt: { en: "What does the note say about the town?", hi: "नोट में शहर के बारे में क्या कहा गया है?" }
+        options:
+          - { en: "It is good", hi: "अच्छा है" }
+          - { en: "It is bad", hi: "ख़राब है" }
+          - { en: "It is small", hi: "छोटा है" }
+        answer: 1

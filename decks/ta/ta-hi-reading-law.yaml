@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-hi-reading-law"
+name: "पढ़ना: क़ानून"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "क़ानून के शब्दों वाला अधिकारों और कर्तव्यों पर एक छोटा पर्चा। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-rights-leaflet"
+    title: "अधिकारों पर एक पर्चा"
+    sentences:
+      - text: "சட்டம் எல்லோருக்கும் ஒன்று."
+        reading: "caṭṭam ellōrukkum oṉṟu."
+        ipa: "saʈʈam elloːɾukkum onru"
+      - text: "எல்லோருக்கும் உரிமை உண்டு."
+        reading: "ellōrukkum urimai uṇṭu."
+        ipa: "elloːɾukkum uɾimai uɳʈu"
+      - text: "கடமையும் உண்டு."
+        reading: "kaṭamaiyum uṇṭu."
+        ipa: "kaʈamaijum uɳʈu"
+      - text: "புகார் இருந்தால் காவல்நிலையத்துக்குப் போகலாம்."
+        reading: "pukār iruntāl kāvalnilaiyattukkup pōkalām."
+        ipa: "pukaːɾ iɾunt̪aːl kaːʋalnilaijat̪t̪ukkup poːkalaːm"
+      - text: "உதவி வேண்டுமா? வழக்கறிஞரிடம் கேளுங்கள்."
+        reading: "utavi vēṇṭumā? vaḻakkaṟiñariṭam kēḷuṅkaḷ."
+        ipa: "ut̪aʋi ʋeːɳʈumaː ʋaɻakkariɲaɾiʈam keːɭuŋkaɭ"
+    questions:
+      - id: "ta-5269"
+        prompt: { en: "Who does the law apply to, according to the leaflet?", hi: "पर्चे के मुताबिक़ क़ानून किस पर लागू होता है?" }
+        options:
+          - { en: "Everyone", hi: "सब पर" }
+          - { en: "Only judges", hi: "सिर्फ़ जजों पर" }
+          - { en: "Only citizens of one town", hi: "सिर्फ़ एक शहर के लोगों पर" }
+        answer: 1
+      - id: "ta-5270"
+        prompt: { en: "Besides rights, what do people also have?", hi: "अधिकारों के अलावा लोगों के पास और क्या होता है?" }
+        options:
+          - { en: "Duties", hi: "कर्तव्य" }
+          - { en: "Prizes", hi: "इनाम" }
+          - { en: "Fines", hi: "जुर्माने" }
+        answer: 1
+      - id: "ta-5271"
+        prompt: { en: "Where can you go with a complaint?", hi: "शिकायत हो, तो आप कहाँ जा सकते हैं?" }
+        options:
+          - { en: "The police station", hi: "थाने" }
+          - { en: "The post office", hi: "डाकघर" }
+          - { en: "The bank", hi: "बैंक" }
+        answer: 1
+      - id: "ta-5272"
+        prompt: { en: "Whom should you ask for help?", hi: "मदद के लिए किससे पूछना चाहिए?" }
+        options:
+          - { en: "A lawyer", hi: "वकील से" }
+          - { en: "A cashier", hi: "कैशियर से" }
+          - { en: "A tailor", hi: "दर्ज़ी से" }
+        answer: 1

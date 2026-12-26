@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-hi-reading-animals"
+name: "पढ़ना: चिड़ियाघर का बोर्ड"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "चिड़ियाघर का एक छोटा बोर्ड: कौन-सा जानवर बड़ा है, एक कहाँ बैठा है और दूसरा क्या कर रहा है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-zoo-board"
+    title: "चिड़ियाघर का बोर्ड"
+    sentences:
+      - text: "யானை பெரியது."
+        reading: "yāṉai periyatu."
+        ipa: "jaːnai peɾijat̪u"
+      - text: "குரங்கு மேலே இருக்கிறது."
+        reading: "kuraṅku mēlē irukkiṟatu."
+        ipa: "kuɾaŋku meːleː iɾukkirat̪u"
+      - text: "பாம்பு கீழே போகிறது."
+        reading: "pāmpu kīḻē pōkiṟatu."
+        ipa: "paːmpu kiːɻeː poːkirat̪u"
+      - text: "நாய் இறைச்சி சாப்பிடுகிறது."
+        reading: "nāy iṟaicci cāppiṭukiṟatu."
+        ipa: "naːj iraitʃtʃi saːppiʈukirat̪u"
+    questions:
+      - id: "ta-9771"
+        prompt: { en: "Which animal is big?", hi: "कौन-सा जानवर बड़ा है?" }
+        options:
+          - { en: "The elephant", hi: "हाथी" }
+          - { en: "The dog", hi: "कुत्ता" }
+          - { en: "The snake", hi: "साँप" }
+        answer: 1
+      - id: "ta-9772"
+        prompt: { en: "Where is the monkey?", hi: "बंदर कहाँ है?" }
+        options:
+          - { en: "Above", hi: "ऊपर" }
+          - { en: "Below", hi: "नीचे" }
+          - { en: "Outside", hi: "बाहर" }
+        answer: 1
+      - id: "ta-9773"
+        prompt: { en: "The snake is going up.", hi: "साँप ऊपर जा रहा है।" }
+        answer: false
+      - id: "ta-9774"
+        prompt: { en: "What does the dog eat?", hi: "कुत्ता क्या खाता है?" }
+        options:
+          - { en: "Fruit", hi: "फल" }
+          - { en: "Meat", hi: "मांस" }
+          - { en: "Rice", hi: "चावल" }
+        answer: 2
