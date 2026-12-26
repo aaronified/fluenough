@@ -1,0 +1,40 @@
+schema: 1
+id: "as-bn-reading-body"
+name: "পড়া: শরীর"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-stretching-chart"
+    title: "সকালের স্ট্রেচিং"
+    theme: "body"
+    sentences:
+      - text: "ৰাতিপুৱা মই উঠোঁ।"
+        reading: "rātipuwā moi uthum̐."
+      - text: "হাত ওপৰত কৰক।"
+        reading: "hāt upôrôt kôrôk."
+      - text: "কোমৰ ঘূৰক।"
+        reading: "kumôr ghurôk."
+      - text: "লাহে লাহে ঘূৰক।"
+        reading: "lāhe lāhe ghurôk."
+    questions:
+      - id: "as-7156"
+        prompt: { en: "The stretches start in the morning.", bn: "স্ট্রেচিং সকালে শুরু হয়।" }
+        answer: true
+      - id: "as-7157"
+        prompt: { en: "What do you turn?", bn: "কী ঘোরাতে হবে?" }
+        options:
+          - { en: "Your waist", bn: "কোমর" }
+          - { en: "Your book", bn: "বই" }
+          - { en: "The door", bn: "দরজা" }
+        answer: 1
+      - id: "as-7158"
+        prompt: { en: "How do you turn?", bn: "কীভাবে ঘোরাতে হবে?" }
+        options:
+          - { en: "Slowly", bn: "ধীরে ধীরে" }
+          - { en: "Quickly", bn: "তাড়াতাড়ি" }
+          - { en: "In the rain", bn: "বৃষ্টিতে" }
+        answer: 1

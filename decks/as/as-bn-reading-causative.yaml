@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-causative"
+name: "পড়া: কাউকে দিয়ে করানো: প্রযোজক ক্রিয়া"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-having-things-done"
+    title: "কাউকে দিয়ে কাজ করিয়ে নেওয়া"
+    sentences:
+      - text: "মই ঘৰ মেৰামতি কৰালোঁ।"
+        reading: "moi ghôr merāmoti kôrālum̐."
+      - text: "মিস্ত্ৰীয়ে কাম কৰালে।"
+        reading: "mistriye kām kôrāle."
+      - text: "দৰ্জিক দিয়া কাপোৰ সেলাই কৰালোঁ।"
+        reading: "dorzik diyā kāpur xelāi kôrālum̐."
+      - text: "তাৰ পাছত পৰিষ্কাৰ কৰালোঁ।"
+        reading: "tār pāsôt porixkār kôrālum̐."
+    questions:
+      - id: "as-3637"
+        prompt: { en: "The speaker had the house repaired.", bn: "বক্তা বাড়ি মেরামত করিয়েছেন।" }
+        answer: true
+      - id: "as-3638"
+        prompt: { en: "Who did the work on the house?", bn: "বাড়ির কাজটা কে করেছে?" }
+        options:
+          - { en: "A tailor", bn: "দর্জি" }
+          - { en: "A mechanic", bn: "মিস্ত্রি" }
+          - { en: "A driver", bn: "ড্রাইভার" }
+        answer: 2
+      - id: "as-3639"
+        prompt: { en: "What was done with the clothes?", bn: "কাপড় নিয়ে কী করা হয়েছে?" }
+        options:
+          - { en: "Dyed", bn: "রং করা" }
+          - { en: "Stitched", bn: "সেলাই করা" }
+          - { en: "Burnt", bn: "পোড়ানো" }
+        answer: 2
+  - id: "as-service-request"
+    title: "লিখিত সার্ভিসের অনুরোধ"
+    sentences:
+      - text: "ফোনটো মেৰামতি কৰাবলৈ লাগে।"
+        reading: "phonôtu merāmoti kôrābôlôi lāge."
+      - text: "স্ক্ৰীন বদলাই দিব লাগিব।"
+        reading: "skrin bôdôlāi dibô lāgibô."
+      - text: "আজি ঠিক কৰালে ভাল।"
+        reading: "āzi thik kôrāle bhāl."
+      - text: "সহায়ৰ বাবে ধন্যবাদ।"
+        reading: "xôhāyôr bābe dhônyôbād."
+    questions:
+      - id: "as-3640"
+        prompt: { en: "The phone needs repair.", bn: "ফোনটা সারানো দরকার।" }
+        answer: true
+      - id: "as-3641"
+        prompt: { en: "What part must be changed?", bn: "কোন অংশটা বদলাতে হবে?" }
+        options:
+          - { en: "The screen", bn: "স্ক্রিন" }
+          - { en: "The battery", bn: "ব্যাটারি" }
+          - { en: "The case", bn: "কভার" }
+        answer: 1
+      - id: "as-3642"
+        prompt: { en: "When would the request be best done?", bn: "কাজটা কবে হলে সবচেয়ে ভালো?" }
+        options:
+          - { en: "Today", bn: "আজ" }
+          - { en: "Last year", bn: "গত বছর" }
+          - { en: "Never", bn: "কখনও না" }
+        answer: 1

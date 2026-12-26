@@ -1,0 +1,40 @@
+schema: 1
+id: "as-hi-reading-body"
+name: "पढ़ना: शरीर"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-stretching-chart"
+    title: "सुबह की स्ट्रेचिंग"
+    theme: "body"
+    sentences:
+      - text: "ৰাতিপুৱা মই উঠোঁ।"
+        reading: "rātipuwā moi uthum̐."
+      - text: "হাত ওপৰত কৰক।"
+        reading: "hāt upôrôt kôrôk."
+      - text: "কোমৰ ঘূৰক।"
+        reading: "kumôr ghurôk."
+      - text: "লাহে লাহে ঘূৰক।"
+        reading: "lāhe lāhe ghurôk."
+    questions:
+      - id: "as-7156"
+        prompt: { en: "The stretches start in the morning.", hi: "स्ट्रेचिंग सुबह शुरू होती है।" }
+        answer: true
+      - id: "as-7157"
+        prompt: { en: "What do you turn?", hi: "क्या घुमाना है?" }
+        options:
+          - { en: "Your waist", hi: "अपनी कमर" }
+          - { en: "Your book", hi: "अपनी किताब" }
+          - { en: "The door", hi: "दरवाज़ा" }
+        answer: 1
+      - id: "as-7158"
+        prompt: { en: "How do you turn?", hi: "कैसे घुमाना है?" }
+        options:
+          - { en: "Slowly", hi: "धीरे-धीरे" }
+          - { en: "Quickly", hi: "जल्दी-जल्दी" }
+          - { en: "In the rain", hi: "बारिश में" }
+        answer: 1

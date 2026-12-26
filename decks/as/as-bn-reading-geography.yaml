@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-geography"
+name: "পড়া: ভূগোল: পৃথিবী, মানচিত্র আর জায়গা"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-where-in-india"
+    title: "ভারতের কোথায়"
+    theme: "geography"
+    sentences:
+      - text: "অসম ভাৰতৰ পূবত।"
+        reading: "ôxôm bhārôtôr pubôt."
+      - text: "গৌহাটী অসমত।"
+        reading: "gôuhāti ôxômôt."
+      - text: "বহুত নদী আছে।"
+        reading: "bohut nodi āse."
+      - text: "পাহাৰ পশ্চিমত।"
+        reading: "pāhār poxsimôt."
+    questions:
+      - id: "as-3155"
+        prompt: { en: "Assam is in the east of India.", bn: "অসম ভারতের পূর্ব দিকে।" }
+        answer: true
+      - id: "as-3156"
+        prompt: { en: "Where is Guwahati?", bn: "গুয়াহাটি কোথায়?" }
+        options:
+          - { en: "In Assam", bn: "অসমে" }
+          - { en: "In Bengal", bn: "বাংলায়" }
+          - { en: "In Bhutan", bn: "ভুটানে" }
+        answer: 1
+      - id: "as-3157"
+        prompt: { en: "What is there in many places?", bn: "সেখানে কী অনেক আছে?" }
+        options:
+          - { en: "Rivers", bn: "নদী" }
+          - { en: "Deserts", bn: "মরুভূমি" }
+          - { en: "Seas", bn: "সমুদ্র" }
+        answer: 1
+  - id: "as-assamese-region-map"
+    title: "মানচিত্রের ক্যাপশন: অসমিয়া কোথায় বলা হয়"
+    theme: "geography"
+    sentences:
+      - text: "অসমীয়া ভাষা অসমত কথা হয়।"
+        reading: "ôxomiyā bhāxā ôxômôt kôthā hôy."
+      - text: "এইটো অঞ্চল ব্ৰহ্মপুত্ৰৰ পাৰত।"
+        reading: "eitu ônsôl brôhmoputrôr pārôt."
+      - text: "বহুত গাঁও আছে।"
+        reading: "bohut gām̐o āse."
+      - text: "মানচিত্ৰত সীমা দেখা।"
+        reading: "mānositrôt simā dekhā."
+    questions:
+      - id: "as-3158"
+        prompt: { en: "Assamese is spoken in Assam.", bn: "অসমে অসমিয়া বলা হয়।" }
+        answer: true
+      - id: "as-3159"
+        prompt: { en: "What is near the region?", bn: "অঞ্চলটার কাছে কী আছে?" }
+        options:
+          - { en: "The Brahmaputra", bn: "ব্রহ্মপুত্র" }
+          - { en: "The desert", bn: "মরুভূমি" }
+          - { en: "The ocean", bn: "মহাসাগর" }
+        answer: 1
+      - id: "as-3160"
+        prompt: { en: "What should you look at on the map?", bn: "মানচিত্রে কী দেখতে হবে?" }
+        options:
+          - { en: "The colour", bn: "রং" }
+          - { en: "The border", bn: "সীমানা" }
+          - { en: "The sun", bn: "সূর্য" }
+        answer: 2

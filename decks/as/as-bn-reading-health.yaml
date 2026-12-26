@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-health"
+name: "পড়া: স্বাস্থ্য আর ফিটনেস"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-doctor-call"
+    title: "ডাক্তারকে ফোন"
+    theme: "health"
+    sentences:
+      - text: "ডাক্তৰ, মই অসুস্থ।"
+        reading: "dāktôr, moi ôxusth."
+      - text: "শক্তি নাই আৰু নিদ্ৰা নাই।"
+        reading: "xokti nāi āru nidrā nāi."
+      - text: "আজি ব্যায়াম নকৰিলোঁ।"
+        reading: "āzi byāyām nôkorilum̐."
+      - text: "কালি আহিম।"
+        reading: "kāli āhim."
+    questions:
+      - id: "as-3187"
+        prompt: { en: "The speaker is unwell.", bn: "বক্তার শরীর খারাপ।" }
+        answer: true
+      - id: "as-3188"
+        prompt: { en: "What is missing?", bn: "কী নেই?" }
+        options:
+          - { en: "Strength and sleep", bn: "শক্তি আর ঘুম" }
+          - { en: "Money and food", bn: "টাকা আর খাবার" }
+          - { en: "Water and light", bn: "জল আর আলো" }
+        answer: 1
+      - id: "as-3189"
+        prompt: { en: "When will the speaker come?", bn: "বক্তা কবে আসবেন?" }
+        options:
+          - { en: "Today", bn: "আজ" }
+          - { en: "Yesterday", bn: "গতকাল" }
+          - { en: "Tomorrow", bn: "কাল" }
+        answer: 3
+  - id: "as-clinic-notice"
+    title: "ক্লিনিকের নোটিস"
+    theme: "health"
+    sentences:
+      - text: "প্ৰতিদিনে পানী খাওক।"
+        reading: "protidine pāni khāuk."
+      - text: "স্বাস্থ্যকৰ খাদ্য খাওক।"
+        reading: "sāsthyôkôr khādy khāuk."
+      - text: "ব্যায়াম কৰক।"
+        reading: "byāyām kôrôk."
+      - text: "বিশ্ৰাম লওক।"
+        reading: "bixrām lôuk."
+    questions:
+      - id: "as-3190"
+        prompt: { en: "The notice asks people to drink water.", bn: "নোটিসে লোকেদের জল খেতে বলা হয়েছে।" }
+        answer: true
+      - id: "as-3191"
+        prompt: { en: "What kind of food is asked for?", bn: "কেমন খাবার খেতে বলা হয়েছে?" }
+        options:
+          - { en: "Healthy", bn: "স্বাস্থ্যকর" }
+          - { en: "Sweet", bn: "মিষ্টি" }
+          - { en: "Spicy", bn: "ঝাল" }
+        answer: 1
+      - id: "as-3192"
+        prompt: { en: "What else is asked?", bn: "আর কী করতে বলা হয়েছে?" }
+        options:
+          - { en: "Exercise", bn: "ব্যায়াম" }
+          - { en: "Sleep only", bn: "শুধু ঘুম" }
+          - { en: "Shouting", bn: "চেঁচামেচি" }
+        answer: 1

@@ -1,0 +1,69 @@
+schema: 1
+id: "as-bn-reading-law"
+name: "পড়া: আইন: পুলিশ, আদালত, অধিকার আর নিয়ম"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-police-complaint"
+    title: "থানায় অভিযোগ জানানো"
+    theme: "law"
+    sentences:
+      - text: "মোৰ বেগ চুৰি গ'ল।"
+        reading: "mur beg suri gol."
+      - text: "মই থানাত অভিযোগ কৰিম।"
+        reading: "moi thānāt ôbhizug korim."
+      - text: "অপৰাধী কোন?"
+        reading: "ôpôrādhi kun?"
+      - text: "সাক্ষী আছে।"
+        reading: "xākkhi āse."
+    questions:
+      - id: "as-3880"
+        prompt: { en: "The speaker lost a bag.", bn: "বক্তার একটা ব্যাগ খোয়া গেছে।" }
+        answer: true
+      - id: "as-3881"
+        prompt: { en: "Where will the complaint be made?", bn: "অভিযোগ কোথায় জানানো হবে?" }
+        options:
+          - { en: "At the police station", bn: "থানায়" }
+          - { en: "At the bank", bn: "ব্যাঙ্কে" }
+          - { en: "At the school", bn: "স্কুলে" }
+        answer: 1
+      - id: "as-3882"
+        prompt: { en: "Are there witnesses?", bn: "সাক্ষী আছে কি?" }
+        options:
+          - { en: "Yes", bn: "হ্যাঁ" }
+          - { en: "No", bn: "না" }
+        answer: 1
+  - id: "as-rights-leaflet"
+    title: "ভাড়াটের অধিকার নিয়ে একটা লিফলেট"
+    theme: "law"
+    sentences:
+      - text: "ভাড়াটীয়াৰ অধিকাৰ আছে।"
+        reading: "bhārātiyār ôdhikār āse."
+      - text: "মালিকে বিনা কাৰণে ঘৰ নল'ব।"
+        reading: "mālike binā kārône ghôr nôlobô."
+      - text: "আইনে সুৰক্ষা দিয়ে।"
+        reading: "āine xurôkkhā diye."
+      - text: "ন্যায়ৰ বাবে কথা কওক।"
+        reading: "nyāyôr bābe kôthā kôuk."
+    questions:
+      - id: "as-3883"
+        prompt: { en: "Tenants have rights.", bn: "ভাড়াটেদের অধিকার আছে।" }
+        answer: true
+      - id: "as-3884"
+        prompt: { en: "What may an owner not do without a reason?", bn: "কারণ ছাড়া মালিক কী করতে পারেন না?" }
+        options:
+          - { en: "Keep the house", bn: "বাড়ি রেখে দিতে" }
+          - { en: "Take back the house", bn: "বাড়ি ফেরত নিতে" }
+          - { en: "Paint it", bn: "বাড়ি রং করতে" }
+        answer: 2
+      - id: "as-3885"
+        prompt: { en: "What should a tenant do for justice?", bn: "ন্যায়বিচার পেতে ভাড়াটের কী করা উচিত?" }
+        options:
+          - { en: "Stay silent", bn: "চুপ থাকা" }
+          - { en: "Speak up", bn: "মুখ খোলা" }
+          - { en: "Leave at once", bn: "তখনই চলে যাওয়া" }
+        answer: 2

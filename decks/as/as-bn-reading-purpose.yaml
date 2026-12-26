@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-purpose"
+name: "পড়া: করার জন্য: কাজের উদ্দেশ্য"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-why-are-you-going"
+    title: "কোথাও কী করতে যাচ্ছেন তা বলা"
+    sentences:
+      - text: "তুমি ক'লৈ যাবা?"
+        reading: "tumi kolôi zābā?"
+      - text: "মই কিনিবৰ বাবে যাওঁ।"
+        reading: "moi kinibôr bābe zāum̐."
+      - text: "তাই শিকিবৰ বাবে আহে।"
+        reading: "tāi xikibôr bābe āhe."
+      - text: "আমি পঢ়িবৰ কাৰণে থাকোঁ।"
+        reading: "āmi porhibôr kārône thākum̐."
+    questions:
+      - id: "as-3425"
+        prompt: { en: "The speaker goes to buy something.", bn: "বক্তা কিছু কিনতে যান।" }
+        answer: true
+      - id: "as-3426"
+        prompt: { en: "Why does she come?", bn: "সে কেন আসে?" }
+        options:
+          - { en: "To buy", bn: "কিনতে" }
+          - { en: "To learn", bn: "শিখতে" }
+          - { en: "To sleep", bn: "ঘুমোতে" }
+        answer: 2
+      - id: "as-3427"
+        prompt: { en: "Why do \"we\" stay?", bn: "“আমরা” কেন থাকি?" }
+        options:
+          - { en: "To study", bn: "পড়ার জন্য" }
+          - { en: "To eat", bn: "খাওয়ার জন্য" }
+          - { en: "To travel", bn: "বেড়ানোর জন্য" }
+        answer: 1
+  - id: "as-course-advert"
+    title: "একটা কোর্সের বিজ্ঞাপন: কোর্সটা কীসের জন্য"
+    sentences:
+      - text: "এই কোৰ্স শিকিবৰ বাবে।"
+        reading: "ei kurx xikibôr bābe."
+      - text: "পঢ়িবৰ বাবে কিতাপ দিয়া হ'ব।"
+        reading: "porhibôr bābe kitāp diyā hobô."
+      - text: "কথা কোৱাৰ বাবে অভ্যাস।"
+        reading: "kôthā kuwār bābe ôbhyāx."
+      - text: "আহক, নাম লিখক।"
+        reading: "āhôk, nām likhôk."
+    questions:
+      - id: "as-3428"
+        prompt: { en: "The course is for learning.", bn: "কোর্সটা শেখার জন্য।" }
+        answer: true
+      - id: "as-3429"
+        prompt: { en: "What is given for studying?", bn: "পড়ার জন্য কী দেওয়া হবে?" }
+        options:
+          - { en: "Books", bn: "বই" }
+          - { en: "Food", bn: "খাবার" }
+          - { en: "Clothes", bn: "জামাকাপড়" }
+        answer: 1
+      - id: "as-3430"
+        prompt: { en: "What does the advert ask people to do?", bn: "বিজ্ঞাপনে লোকেদের কী করতে বলা হয়েছে?" }
+        options:
+          - { en: "Sleep", bn: "ঘুমোতে" }
+          - { en: "Write their name", bn: "নাম লেখাতে" }
+          - { en: "Leave", bn: "চলে যেতে" }
+        answer: 2

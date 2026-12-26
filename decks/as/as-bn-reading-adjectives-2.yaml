@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-adjectives-2"
+name: "পড়া: ঘরের বর্ণনা"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-describing-a-room"
+    title: "একটা ঘরের বর্ণনা"
+    theme: "adjectives-2"
+    sentences:
+      - text: "কোঠাটো বহল।"
+        reading: "kuthātu bôhôl."
+      - text: "দেৱাল সেউজ।"
+        reading: "dewāl xeuz."
+      - text: "খিৰিকীত পৰ্দা আছে।"
+        reading: "khirikit pôrdā āse."
+      - text: "কোঠা শীতল আৰু আলোকিত।"
+        reading: "kuthā xitôl āru ālukit."
+    questions:
+      - id: "as-3087"
+        prompt: { en: "The room is wide.", bn: "ঘরটা চওড়া।" }
+        answer: true
+      - id: "as-3088"
+        prompt: { en: "What colour is the wall?", bn: "দেওয়ালের রং কী?" }
+        options:
+          - { en: "Red", bn: "লাল" }
+          - { en: "Green", bn: "সবুজ" }
+          - { en: "Blue", bn: "নীল" }
+        answer: 2
+      - id: "as-3089"
+        prompt: { en: "What is at the window?", bn: "জানালায় কী আছে?" }
+        options:
+          - { en: "A curtain", bn: "পর্দা" }
+          - { en: "A shelf", bn: "তাক" }
+          - { en: "A carpet", bn: "কার্পেট" }
+        answer: 1
+  - id: "as-room-to-let"
+    title: "ঘর ভাড়া দেওয়া হবে"
+    theme: "adjectives-2"
+    sentences:
+      - text: "ভাড়াৰ কোঠা খালী।"
+        reading: "bhārār kuthā khāli."
+      - text: "কোঠা আৰামী আৰু উজ্জ্বল।"
+        reading: "kuthā ārāmi āru uzzôl."
+      - text: "তলা চিকণ।"
+        reading: "tôlā sikôn."
+      - text: "ভাড়া কিমান?"
+        reading: "bhārā kimān?"
+    questions:
+      - id: "as-3090"
+        prompt: { en: "The room is empty to rent.", bn: "ভাড়ার ঘরটা খালি আছে।" }
+        answer: true
+      - id: "as-3091"
+        prompt: { en: "What is the floor like?", bn: "মেঝেটা কেমন?" }
+        options:
+          - { en: "Rough", bn: "খসখসে" }
+          - { en: "Smooth", bn: "মসৃণ" }
+          - { en: "Wet", bn: "ভেজা" }
+        answer: 2
+      - id: "as-3092"
+        prompt: { en: "What does the advert ask?", bn: "বিজ্ঞাপনে কী জানতে চাওয়া হয়েছে?" }
+        options:
+          - { en: "The rent", bn: "ভাড়া" }
+          - { en: "The colour", bn: "রং" }
+          - { en: "The age", bn: "বয়স" }
+        answer: 1

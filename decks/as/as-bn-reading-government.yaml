@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-government"
+name: "পড়া: সরকার: অফিস, ফর্ম, আইন আর নির্বাচন"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-at-the-office"
+    title: "কোন কাগজ লাগবে, অফিসারকে জিজ্ঞেস করা"
+    theme: "government"
+    sentences:
+      - text: "কোনটো কাগজ লাগে?"
+        reading: "kuntu kāgôz lāge?"
+      - text: "আবেদনপত্ৰ আৰু প্ৰমাণপত্ৰ।"
+        reading: "ābedônôpôtr āru prômānôpôtr."
+      - text: "মই আনিম।"
+        reading: "moi ānim."
+      - text: "কেতিয়া আহিম?"
+        reading: "ketiyā āhim?"
+    questions:
+      - id: "as-3413"
+        prompt: { en: "The speaker asks which paper is needed.", bn: "বক্তা জিজ্ঞেস করেন কোন কাগজ লাগবে।" }
+        answer: true
+      - id: "as-3414"
+        prompt: { en: "What two papers are needed?", bn: "কোন দুটো কাগজ লাগবে?" }
+        options:
+          - { en: "A form and a certificate", bn: "একটা ফর্ম আর একটা সার্টিফিকেট" }
+          - { en: "A ticket and a bag", bn: "একটা টিকিট আর একটা ব্যাগ" }
+          - { en: "A map and a book", bn: "একটা মানচিত্র আর একটা বই" }
+        answer: 1
+      - id: "as-3415"
+        prompt: { en: "What does the speaker ask at the end?", bn: "শেষে বক্তা কী জিজ্ঞেস করেন?" }
+        options:
+          - { en: "The price", bn: "দাম" }
+          - { en: "When to come back", bn: "আবার কবে আসবেন" }
+          - { en: "The colour", bn: "রং" }
+        answer: 2
+  - id: "as-form-instructions"
+    title: "আবেদনের ফর্মে লেখা নির্দেশ"
+    theme: "government"
+    sentences:
+      - text: "নাম সম্পূৰ্ণ লিখক।"
+        reading: "nām xompurn likhôk."
+      - text: "ঠিকনা লিখক।"
+        reading: "thikônā likhôk."
+      - text: "সহী কৰক।"
+        reading: "xohi kôrôk."
+      - text: "ফৰ্ম জমা দিয়ক।"
+        reading: "phôrm zômā diyôk."
+    questions:
+      - id: "as-3416"
+        prompt: { en: "The form asks for a name.", bn: "ফর্মে নাম চাওয়া হয়েছে।" }
+        answer: true
+      - id: "as-3417"
+        prompt: { en: "What must be signed?", bn: "কোনটায় সই করতে হবে?" }
+        options:
+          - { en: "The form", bn: "ফর্মে" }
+          - { en: "The address", bn: "ঠিকানায়" }
+          - { en: "The photo", bn: "ছবিতে" }
+        answer: 1
+      - id: "as-3418"
+        prompt: { en: "What must be done with the form at the end?", bn: "শেষে ফর্মটা নিয়ে কী করতে হবে?" }
+        options:
+          - { en: "Throw it away", bn: "ফেলে দিতে হবে" }
+          - { en: "Hand it in", bn: "জমা দিতে হবে" }
+          - { en: "Keep it secret", bn: "লুকিয়ে রাখতে হবে" }
+        answer: 2

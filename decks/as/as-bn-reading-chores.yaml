@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-chores"
+name: "পড়া: ঘরের কাজ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-cleaning-day"
+    title: "সাফাইয়ের দিন"
+    theme: "chores"
+    sentences:
+      - text: "আজি সকলো মিলি ঘৰ চাফা কৰোঁ।"
+        reading: "āzi sôkôlu mili ghôr sāphā kôrum̐."
+      - text: "মই ঝাৰু লওঁ।"
+        reading: "moi zāru lôum̐."
+      - text: "ভাই বাচন ধোৱে।"
+        reading: "bhāi bāsôn dhuwe."
+      - text: "আইতাই আবৰ্জনা পেলাই।"
+        reading: "āitāi ābôrzônā pelāi."
+    questions:
+      - id: "as-2871"
+        prompt: { en: "The family cleans the house together.", bn: "বাড়ির সবাই মিলে ঘর পরিষ্কার করে।" }
+        answer: true
+      - id: "as-2872"
+        prompt: { en: "What does the speaker take?", bn: "বক্তা কী নেন?" }
+        options:
+          - { en: "A broom", bn: "ঝাঁটা" }
+          - { en: "A plate", bn: "থালা" }
+          - { en: "A bucket", bn: "বালতি" }
+        answer: 1
+      - id: "as-2873"
+        prompt: { en: "Who throws the rubbish away?", bn: "আবর্জনা কে ফেলে?" }
+        options:
+          - { en: "The brother", bn: "ভাই" }
+          - { en: "The grandmother", bn: "দিদা" }
+          - { en: "Nobody", bn: "কেউ না" }
+        answer: 2
+  - id: "as-chore-list"
+    title: "সপ্তাহের কাজের তালিকা"
+    theme: "chores"
+    sentences:
+      - text: "সোমবাৰ: বাচন ধোৱা।"
+        reading: "xumbār: bāsôn dhuwā."
+      - text: "মঙলবাৰ: কাপোৰ ধোৱা।"
+        reading: "môṅôlbār: kāpur dhuwā."
+      - text: "বুধবাৰ: ঝাৰু মচা।"
+        reading: "budhbār: zāru môsā."
+      - text: "শুক্ৰবাৰ: আবৰ্জনা পেলোৱা।"
+        reading: "xukrôbār: ābôrzônā peluwā."
+    questions:
+      - id: "as-2874"
+        prompt: { en: "The dishes are washed on Monday.", bn: "সোমবার বাসন মাজা হয়।" }
+        answer: true
+      - id: "as-2875"
+        prompt: { en: "What is done on Wednesday?", bn: "বুধবার কী করা হয়?" }
+        options:
+          - { en: "Washing the clothes", bn: "কাপড় কাচা" }
+          - { en: "Sweeping", bn: "ঝাঁট দেওয়া" }
+          - { en: "Throwing away", bn: "ফেলে দেওয়া" }
+        answer: 2
+      - id: "as-2876"
+        prompt: { en: "What is thrown away on Friday?", bn: "শুক্রবার কী ফেলা হয়?" }
+        options:
+          - { en: "The rubbish", bn: "আবর্জনা" }
+          - { en: "The dishes", bn: "বাসন" }
+          - { en: "The clothes", bn: "কাপড়" }
+        answer: 1

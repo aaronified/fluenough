@@ -1,0 +1,38 @@
+schema: 1
+id: "as-hi-reading-more-verbs"
+name: "पढ़ना: और क्रियाएँ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-how-to-make-tea"
+    title: "चाय कैसे बनाएँ"
+    theme: "more-verbs"
+    sentences:
+      - text: "পানী গৰম কৰক।"
+        reading: "pāni gôrôm kôrôk."
+      - text: "চাহ বহুত গৰম।"
+        reading: "sāh bohut gôrôm."
+      - text: "তাৰ পাছত চাহ খাওঁ।"
+        reading: "tār pāsôt sāh khāum̐."
+    questions:
+      - id: "as-7153"
+        prompt: { en: "The tea is very hot.", hi: "चाय बहुत गरम है।" }
+        answer: true
+      - id: "as-7154"
+        prompt: { en: "What do you heat first?", hi: "सबसे पहले क्या गरम करना है?" }
+        options:
+          - { en: "The water", hi: "पानी" }
+          - { en: "The bread", hi: "रोटी" }
+          - { en: "The chair", hi: "कुर्सी" }
+        answer: 1
+      - id: "as-7155"
+        prompt: { en: "What do you do after that?", hi: "उसके बाद क्या करना है?" }
+        options:
+          - { en: "Drink the tea", hi: "चाय पीना" }
+          - { en: "Go to sleep", hi: "सो जाना" }
+          - { en: "Wash the cup", hi: "कप धोना" }
+        answer: 1

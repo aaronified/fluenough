@@ -1,0 +1,68 @@
+schema: 1
+id: "as-hi-reading-passive"
+name: "पढ़ना: काम किया जाता है: कर्मवाच्य"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-it-was-done"
+    title: "किसने किया, यह बताए बिना क्या हुआ"
+    sentences:
+      - text: "কাইলৈ বাটটো সাজা হ'ব।"
+        reading: "kāilôi bātôtu sāzā hobô."
+      - text: "পানী দিয়া হ'ল।"
+        reading: "pāni diyā hol."
+      - text: "ভাত ৰান্ধা হয়।"
+        reading: "bhāt rāndhā hôy."
+      - text: "কাম শেষ হ'ল।"
+        reading: "kām xex hol."
+    questions:
+      - id: "as-3920"
+        prompt: { en: "The road will be decorated tomorrow.", hi: "सड़क कल बनाई जाएगी।" }
+        answer: true
+      - id: "as-3921"
+        prompt: { en: "What was given?", hi: "क्या दिया गया?" }
+        options:
+          - { en: "Water", hi: "पानी" }
+          - { en: "Bread", hi: "रोटी" }
+          - { en: "Tea", hi: "चाय" }
+        answer: 1
+      - id: "as-3922"
+        prompt: { en: "What is cooked?", hi: "क्या पकाया जाता है?" }
+        options:
+          - { en: "Rice", hi: "चावल" }
+          - { en: "Fish", hi: "मछली" }
+          - { en: "Meat", hi: "मांस" }
+        answer: 1
+  - id: "as-notice-board"
+    title: "घोषणाओं वाला सूचना-पट्ट"
+    sentences:
+      - text: "কাইলৈ সভা কৰা হ'ব।"
+        reading: "kāilôi xôbhā kôrā hobô."
+      - text: "প্ৰৱেশ বন্ধ কৰা হ'ল।"
+        reading: "prôwex bôndh kôrā hol."
+      - text: "আবেদন গ্ৰহণ কৰা হয়।"
+        reading: "ābedôn grôhôn kôrā hôy."
+      - text: "কিতাপ ঘৰলৈ লৈ যোৱা হ'ব।"
+        reading: "kitāp ghôrôlôi lôi zuwā hobô."
+    questions:
+      - id: "as-3923"
+        prompt: { en: "A meeting will be held tomorrow.", hi: "कल एक बैठक होगी।" }
+        answer: true
+      - id: "as-3924"
+        prompt: { en: "What has been closed?", hi: "क्या बंद कर दिया गया है?" }
+        options:
+          - { en: "The entrance", hi: "प्रवेश" }
+          - { en: "The window", hi: "खिड़की" }
+          - { en: "The road", hi: "सड़क" }
+        answer: 1
+      - id: "as-3925"
+        prompt: { en: "What are accepted?", hi: "क्या लिए जाते हैं?" }
+        options:
+          - { en: "Applications", hi: "आवेदन" }
+          - { en: "Books", hi: "किताबें" }
+          - { en: "Money", hi: "पैसे" }
+        answer: 1

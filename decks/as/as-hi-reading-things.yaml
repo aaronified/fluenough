@@ -1,0 +1,40 @@
+schema: 1
+id: "as-hi-reading-things"
+name: "पढ़ना: आसपास की चीज़ें"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-lost-property-list"
+    title: "खोई-पाई चीज़ों की सूची"
+    theme: "things"
+    sentences:
+      - text: "ইয়াত এটা ছাতা আছে।"
+        reading: "iyāt etā sātā āse."
+      - text: "ইয়াত এটা ঘড়ী আছে।"
+        reading: "iyāt etā ghori āse."
+      - text: "ইয়াত এটা বেগ আছে।"
+        reading: "iyāt etā beg āse."
+      - text: "ইয়াত এটা চশমা আছে।"
+        reading: "iyāt etā sôxômā āse."
+    questions:
+      - id: "as-7303"
+        prompt: { en: "There is a watch here.", hi: "यहाँ एक घड़ी है।" }
+        answer: true
+      - id: "as-7304"
+        prompt: { en: "Which item keeps off the sun or the rain?", hi: "कौन-सी चीज़ धूप या बारिश से बचाती है?" }
+        options:
+          - { en: "Umbrella", hi: "छाता" }
+          - { en: "Book", hi: "किताब" }
+          - { en: "Cup", hi: "कप" }
+        answer: 1
+      - id: "as-7305"
+        prompt: { en: "Which item helps you see better?", hi: "कौन-सी चीज़ से बेहतर दिखाई देता है?" }
+        options:
+          - { en: "Bag", hi: "बैग" }
+          - { en: "Glasses", hi: "चश्मा" }
+          - { en: "Cup", hi: "कप" }
+        answer: 2

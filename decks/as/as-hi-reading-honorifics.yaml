@@ -1,0 +1,68 @@
+schema: 1
+id: "as-hi-reading-honorifics"
+name: "पढ़ना: आदर और अपनापन: आदरसूचक रूप"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-addressing-an-elder"
+    title: "बड़े, अजनबी और दोस्त से बात करना"
+    sentences:
+      - text: "ককাইদেউ, আপুনি কেনে আছে?"
+        reading: "kôkāideu, āpuni kene āse?"
+      - text: "আপুনি বহক।"
+        reading: "āpuni bôhôk."
+      - text: "তুমি মোৰ বন্ধু, তুমি বহা।"
+        reading: "tumi mur bondhu, tumi bôhā."
+      - text: "মেডাম, আপোনাক ধন্যবাদ।"
+        reading: "medām, āpunāk dhônyôbād."
+    questions:
+      - id: "as-4081"
+        prompt: { en: "The speaker asks an elder how they are.", hi: "बोलने वाले किसी बड़े से उनका हालचाल पूछते हैं।" }
+        answer: true
+      - id: "as-4082"
+        prompt: { en: "What does the speaker tell the elder?", hi: "बोलने वाले बड़े से क्या कहते हैं?" }
+        options:
+          - { en: "To sit down", hi: "बैठने को" }
+          - { en: "To run", hi: "दौड़ने को" }
+          - { en: "To go", hi: "जाने को" }
+        answer: 1
+      - id: "as-4083"
+        prompt: { en: "What form is used for the friend?", hi: "दोस्त के लिए कौन-सा रूप इस्तेमाल हुआ है?" }
+        options:
+          - { en: "Polite", hi: "आदर वाला" }
+          - { en: "Informal", hi: "अनौपचारिक" }
+          - { en: "Formal letter", hi: "औपचारिक चिट्ठी वाला" }
+        answer: 2
+  - id: "as-formal-letter"
+    title: "औपचारिक चिट्ठी और उसका अंत"
+    sentences:
+      - text: "সন্মানীয় মহোদয়, আপোনাৰ সমীপত।"
+        reading: "xônmāniy môhudôy, āpunār xomipôt."
+      - text: "আপোনাৰ আবেদনপত্ৰ পাইছোঁ।"
+        reading: "āpunār ābedônôpôtr pāisum̐."
+      - text: "আপুনি কৃপা কৰি উত্তৰ দিয়ক।"
+        reading: "āpuni kripā kori uttôr diyôk."
+      - text: "আপোনাৰ বিশ্বস্ত।"
+        reading: "āpunār bixxôst."
+    questions:
+      - id: "as-4084"
+        prompt: { en: "The letter is written in a formal tone.", hi: "चिट्ठी औपचारिक लहजे में लिखी गई है।" }
+        answer: true
+      - id: "as-4085"
+        prompt: { en: "What does the writer ask the reader to do?", hi: "लिखने वाले पढ़ने वाले से क्या करने को कहते हैं?" }
+        options:
+          - { en: "Reply", hi: "जवाब देना" }
+          - { en: "Forget", hi: "भूल जाना" }
+          - { en: "Sleep", hi: "सो जाना" }
+        answer: 1
+      - id: "as-4086"
+        prompt: { en: "How is the letter closed?", hi: "चिट्ठी किस तरह खत्म होती है?" }
+        options:
+          - { en: "Yours faithfully", hi: "भवदीय" }
+          - { en: "Love", hi: "ढेर सारा प्यार" }
+          - { en: "See you", hi: "फिर मिलेंगे" }
+        answer: 1

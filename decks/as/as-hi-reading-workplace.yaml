@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-workplace"
+name: "पढ़ना: काम की जगह"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-first-day-at-work"
+    title: "नए सहकर्मी का पहला दिन"
+    theme: "workplace"
+    sentences:
+      - text: "মই আজি নতুন কাম আৰম্ভ কৰিলোঁ।"
+        reading: "moi āzi notun kām ārômbhô korilum̐."
+      - text: "মেনেজাৰে মোক পৰিচয় দিলে।"
+        reading: "menezāre muk porisôy dile."
+      - text: "সহকৰ্মী সকল ভাল।"
+        reading: "xôhôkormi xôkôl bhāl."
+      - text: "পাছত সভা আছে।"
+        reading: "pāsôt xôbhā āse."
+    questions:
+      - id: "as-3120"
+        prompt: { en: "The speaker starts a new job today.", hi: "बोलने वाले आज एक नई नौकरी शुरू करते हैं।" }
+        answer: true
+      - id: "as-3121"
+        prompt: { en: "Who introduces the speaker?", hi: "बोलने वाले का परिचय कौन कराता है?" }
+        options:
+          - { en: "The manager", hi: "मैनेजर" }
+          - { en: "The cook", hi: "रसोइया" }
+          - { en: "The driver", hi: "ड्राइवर" }
+        answer: 1
+      - id: "as-3122"
+        prompt: { en: "What comes after?", hi: "उसके बाद क्या है?" }
+        options:
+          - { en: "Lunch", hi: "दोपहर का खाना" }
+          - { en: "A meeting", hi: "मीटिंग" }
+          - { en: "A holiday", hi: "छुट्टी" }
+        answer: 2
+  - id: "as-office-notice"
+    title: "मीटिंग के बारे में दफ़्तर की सूचना"
+    theme: "workplace"
+    sentences:
+      - text: "সকলো কৰ্মচাৰী উপস্থিত হওক।"
+        reading: "sôkôlu kôrmôsāri uposthit hôuk."
+      - text: "সভা কাইলৈ দহ বজাত।"
+        reading: "xôbhā kāilôi dôh bôzāt."
+      - text: "বিভাগৰ প্ৰতিবেদন আনিব।"
+        reading: "bibhāgôr protibedôn ānibô."
+      - text: "সময়সীমা শুক্ৰবাৰ।"
+        reading: "xômôyoximā xukrôbār."
+    questions:
+      - id: "as-3123"
+        prompt: { en: "All staff must attend the meeting.", hi: "सभी कर्मचारियों का मीटिंग में आना ज़रूरी है।" }
+        answer: true
+      - id: "as-3124"
+        prompt: { en: "When is the meeting?", hi: "मीटिंग कब है?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Tomorrow", hi: "कल" }
+          - { en: "Friday", hi: "शुक्रवार" }
+        answer: 2
+      - id: "as-3125"
+        prompt: { en: "What is the deadline?", hi: "आखिरी तारीख क्या है?" }
+        options:
+          - { en: "Monday", hi: "सोमवार" }
+          - { en: "Friday", hi: "शुक्रवार" }
+          - { en: "Sunday", hi: "रविवार" }
+        answer: 2

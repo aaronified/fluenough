@@ -1,0 +1,69 @@
+schema: 1
+id: "as-hi-reading-law"
+name: "पढ़ना: क़ानून: पुलिस, अदालत, अधिकार और नियम"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-police-complaint"
+    title: "थाने में शिकायत लिखवाना"
+    theme: "law"
+    sentences:
+      - text: "মোৰ বেগ চুৰি গ'ল।"
+        reading: "mur beg suri gol."
+      - text: "মই থানাত অভিযোগ কৰিম।"
+        reading: "moi thānāt ôbhizug korim."
+      - text: "অপৰাধী কোন?"
+        reading: "ôpôrādhi kun?"
+      - text: "সাক্ষী আছে।"
+        reading: "xākkhi āse."
+    questions:
+      - id: "as-3880"
+        prompt: { en: "The speaker lost a bag.", hi: "बोलने वाले का बैग चोरी हो गया है।" }
+        answer: true
+      - id: "as-3881"
+        prompt: { en: "Where will the complaint be made?", hi: "शिकायत कहाँ की जाएगी?" }
+        options:
+          - { en: "At the police station", hi: "थाने में" }
+          - { en: "At the bank", hi: "बैंक में" }
+          - { en: "At the school", hi: "स्कूल में" }
+        answer: 1
+      - id: "as-3882"
+        prompt: { en: "Are there witnesses?", hi: "क्या कोई गवाह है?" }
+        options:
+          - { en: "Yes", hi: "हाँ" }
+          - { en: "No", hi: "नहीं" }
+        answer: 1
+  - id: "as-rights-leaflet"
+    title: "किराएदार के अधिकारों पर एक पर्चा"
+    theme: "law"
+    sentences:
+      - text: "ভাড়াটীয়াৰ অধিকাৰ আছে।"
+        reading: "bhārātiyār ôdhikār āse."
+      - text: "মালিকে বিনা কাৰণে ঘৰ নল'ব।"
+        reading: "mālike binā kārône ghôr nôlobô."
+      - text: "আইনে সুৰক্ষা দিয়ে।"
+        reading: "āine xurôkkhā diye."
+      - text: "ন্যায়ৰ বাবে কথা কওক।"
+        reading: "nyāyôr bābe kôthā kôuk."
+    questions:
+      - id: "as-3883"
+        prompt: { en: "Tenants have rights.", hi: "किराएदारों के कुछ अधिकार होते हैं।" }
+        answer: true
+      - id: "as-3884"
+        prompt: { en: "What may an owner not do without a reason?", hi: "मकान मालिक बिना वजह क्या नहीं कर सकता?" }
+        options:
+          - { en: "Keep the house", hi: "घर अपने पास रखना" }
+          - { en: "Take back the house", hi: "घर वापस लेना" }
+          - { en: "Paint it", hi: "घर में पेंट करवाना" }
+        answer: 2
+      - id: "as-3885"
+        prompt: { en: "What should a tenant do for justice?", hi: "इंसाफ़ के लिए किराएदार को क्या करना चाहिए?" }
+        options:
+          - { en: "Stay silent", hi: "चुप रहना" }
+          - { en: "Speak up", hi: "आवाज़ उठाना" }
+          - { en: "Leave at once", hi: "फ़ौरन घर छोड़ देना" }
+        answer: 2

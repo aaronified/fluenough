@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-emergencies"
+name: "পড়া: জরুরি অবস্থা: দুর্ঘটনা, আগুন, সাহায্য আর নিরাপত্তা"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-calling-for-help"
+    title: "দুর্ঘটনার পরে সাহায্য চেয়ে ফোন"
+    theme: "emergencies"
+    sentences:
+      - text: "হেল্প! এটা দুৰ্ঘটনা হ'ল।"
+        reading: "help! etā durghôtônā hol."
+      - text: "এজন মানুহ আহত।"
+        reading: "ezôn mānuh āhôt."
+      - text: "অ্যাম্বুলেন্স আনিবা।"
+        reading: "embulenx ānibā."
+      - text: "মই বাটত আছোঁ।"
+        reading: "moi bātôt āsum̐."
+    questions:
+      - id: "as-3838"
+        prompt: { en: "There has been an accident.", bn: "একটা দুর্ঘটনা ঘটেছে।" }
+        answer: true
+      - id: "as-3839"
+        prompt: { en: "What is needed?", bn: "কী দরকার?" }
+        options:
+          - { en: "An ambulance", bn: "অ্যাম্বুলেন্স" }
+          - { en: "A bus", bn: "বাস" }
+          - { en: "A ticket", bn: "টিকিট" }
+        answer: 1
+      - id: "as-3840"
+        prompt: { en: "Where is the speaker?", bn: "বক্তা কোথায় আছেন?" }
+        options:
+          - { en: "At home", bn: "বাড়িতে" }
+          - { en: "On the road", bn: "রাস্তায়" }
+          - { en: "At school", bn: "স্কুলে" }
+        answer: 2
+  - id: "as-safety-notice"
+    title: "একটা বাড়িতে টাঙানো নিরাপত্তার নোটিস"
+    theme: "emergencies"
+    sentences:
+      - text: "জুইৰ সময়ত লিফ্ট ব্যৱহাৰ নকৰিব।"
+        reading: "zuir xômôyôt lipht byôwôhār nôkoribô."
+      - text: "চিৰিৰে নামিব।"
+        reading: "sirire nāmibô."
+      - text: "বিপদ হ'লে জৰুৰী নম্বৰত ফোন কৰক।"
+        reading: "bipôd hole zoruri nômbôrôt phon kôrôk."
+      - text: "নিৰাপত্তা প্ৰথম।"
+        reading: "nirāpôttā prôthôm."
+    questions:
+      - id: "as-3841"
+        prompt: { en: "In a fire, the lift should be used.", bn: "আগুন লাগলে লিফট ব্যবহার করা উচিত।" }
+        answer: false
+      - id: "as-3842"
+        prompt: { en: "How should people go down?", bn: "লোকেদের কীভাবে নিচে নামা উচিত?" }
+        options:
+          - { en: "By the stairs", bn: "সিঁড়ি দিয়ে" }
+          - { en: "By the window", bn: "জানালা দিয়ে" }
+          - { en: "By jumping", bn: "লাফ দিয়ে" }
+        answer: 1
+      - id: "as-3843"
+        prompt: { en: "What comes first?", bn: "সবার আগে কী?" }
+        options:
+          - { en: "Speed", bn: "গতি" }
+          - { en: "Safety", bn: "নিরাপত্তা" }
+          - { en: "Money", bn: "টাকা" }
+        answer: 2

@@ -1,0 +1,38 @@
+schema: 1
+id: "as-bn-reading-more-verbs"
+name: "পড়া: আরও ক্রিয়া"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-how-to-make-tea"
+    title: "চা বানানোর নিয়ম"
+    theme: "more-verbs"
+    sentences:
+      - text: "পানী গৰম কৰক।"
+        reading: "pāni gôrôm kôrôk."
+      - text: "চাহ বহুত গৰম।"
+        reading: "sāh bohut gôrôm."
+      - text: "তাৰ পাছত চাহ খাওঁ।"
+        reading: "tār pāsôt sāh khāum̐."
+    questions:
+      - id: "as-7153"
+        prompt: { en: "The tea is very hot.", bn: "চা খুব গরম।" }
+        answer: true
+      - id: "as-7154"
+        prompt: { en: "What do you heat first?", bn: "প্রথমে কী গরম করতে হয়?" }
+        options:
+          - { en: "The water", bn: "জল" }
+          - { en: "The bread", bn: "রুটি" }
+          - { en: "The chair", bn: "চেয়ার" }
+        answer: 1
+      - id: "as-7155"
+        prompt: { en: "What do you do after that?", bn: "তার পরে কী করতে হয়?" }
+        options:
+          - { en: "Drink the tea", bn: "চা খেতে হয়" }
+          - { en: "Go to sleep", bn: "ঘুমোতে যেতে হয়" }
+          - { en: "Wash the cup", bn: "কাপ ধুতে হয়" }
+        answer: 1

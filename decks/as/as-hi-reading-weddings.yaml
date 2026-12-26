@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-weddings"
+name: "पढ़ना: शादी: न्योता, रस्में और मेहमान"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-wedding-plans"
+    title: "रिश्तेदार शादी की तैयारी की बात करते हैं"
+    theme: "weddings"
+    sentences:
+      - text: "বিয়া আগন্তুক সপ্তাহত।"
+        reading: "biyā āgontuk xôptāhôt."
+      - text: "কইনাৰ পৰিয়ালে বহুত নিমন্ত্ৰণ কৰিছে।"
+        reading: "koinār poriyāle bohut nimôntrôn korise."
+      - text: "মণ্ডপ সাজিব লাগিব।"
+        reading: "môndôp xāzibô lāgibô."
+      - text: "ভোজৰ বাবে মাছ আনিম।"
+        reading: "bhuzôr bābe mās ānim."
+    questions:
+      - id: "as-3700"
+        prompt: { en: "The wedding is in the coming week.", hi: "शादी अगले हफ़्ते है।" }
+        answer: true
+      - id: "as-3701"
+        prompt: { en: "What must be decorated?", hi: "क्या तैयार करना है?" }
+        options:
+          - { en: "The pavilion", hi: "मंडप" }
+          - { en: "The road", hi: "सड़क" }
+          - { en: "The river", hi: "नदी" }
+        answer: 1
+      - id: "as-3702"
+        prompt: { en: "What is bought for the feast?", hi: "भोज के लिए क्या लाया जाएगा?" }
+        options:
+          - { en: "Fish", hi: "मछली" }
+          - { en: "Shoes", hi: "जूते" }
+          - { en: "Books", hi: "किताबें" }
+        answer: 1
+  - id: "as-wedding-card"
+    title: "शादी का निमंत्रण कार्ड"
+    theme: "weddings"
+    sentences:
+      - text: "আপোনাক শুভ বিয়াত নিমন্ত্ৰণ।"
+        reading: "āpunāk xubh biyāt nimôntrôn."
+      - text: "দিন: শুক্ৰবাৰ।"
+        reading: "din: xukrôbār."
+      - text: "স্থান: মণ্ডপ।"
+        reading: "sthān: môndôp."
+      - text: "আহিবলৈ অনুৰোধ।"
+        reading: "āhibôôlôi ônurudh."
+    questions:
+      - id: "as-3703"
+        prompt: { en: "The card invites someone to a wedding.", hi: "कार्ड में किसी को शादी में बुलाया गया है।" }
+        answer: true
+      - id: "as-3704"
+        prompt: { en: "What day is the wedding?", hi: "शादी किस दिन है?" }
+        options:
+          - { en: "Friday", hi: "शुक्रवार" }
+          - { en: "Monday", hi: "सोमवार" }
+          - { en: "Sunday", hi: "रविवार" }
+        answer: 1
+      - id: "as-3705"
+        prompt: { en: "Where is the wedding held?", hi: "शादी कहाँ होगी?" }
+        options:
+          - { en: "At the pavilion", hi: "मंडप में" }
+          - { en: "At school", hi: "स्कूल में" }
+          - { en: "At the station", hi: "स्टेशन पर" }
+        answer: 1

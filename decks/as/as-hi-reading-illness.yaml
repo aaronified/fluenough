@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-illness"
+name: "पढ़ना: बीमारी और डॉक्टर"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-cold-and-a-fever"
+    title: "ज़ुकाम और बुखार"
+    theme: "illness"
+    sentences:
+      - text: "বন্ধু, মোৰ সৰ্দি আৰু জ্বৰ।"
+        reading: "bondhu, mur xordi āru zôr."
+      - text: "মই আজি অসুস্থ।"
+        reading: "moi āzi ôxusth."
+      - text: "মই বিশ্ৰাম লওঁ।"
+        reading: "moi bixrām lôum̐."
+      - text: "কাইলৈ ভাল হ'ব।"
+        reading: "kāilôi bhāl hobô."
+    questions:
+      - id: "as-2701"
+        prompt: { en: "The speaker has a cold and a fever.", hi: "बोलने वाले को ज़ुकाम और बुखार है।" }
+        answer: true
+      - id: "as-2702"
+        prompt: { en: "What does the speaker do today?", hi: "बोलने वाले आज क्या करते हैं?" }
+        options:
+          - { en: "Works", hi: "काम करते हैं" }
+          - { en: "Rests", hi: "आराम करते हैं" }
+          - { en: "Dances", hi: "नाचते हैं" }
+        answer: 2
+      - id: "as-2703"
+        prompt: { en: "When will the speaker feel better?", hi: "बोलने वाले की तबीयत कब ठीक होगी?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Tomorrow", hi: "कल" }
+          - { en: "Never", hi: "कभी नहीं" }
+        answer: 2
+  - id: "as-medicine-label"
+    title: "दवा के पैकेट पर लगा लेबल"
+    theme: "illness"
+    sentences:
+      - text: "বটী দুটা খাবা।"
+        reading: "boti dutā khābā."
+      - text: "দিনে দুবাৰ খাবা।"
+        reading: "dine dubār khābā."
+      - text: "পানীৰে খাবা।"
+        reading: "pānire khābā."
+      - text: "ঠাণ্ডাত ৰাখিবা।"
+        reading: "thāndāt rākhibā."
+    questions:
+      - id: "as-2704"
+        prompt: { en: "Take two tablets each time.", hi: "हर बार दो गोलियाँ लेनी हैं।" }
+        answer: true
+      - id: "as-2705"
+        prompt: { en: "How many times a day?", hi: "दिन में कितनी बार?" }
+        options:
+          - { en: "Once", hi: "एक बार" }
+          - { en: "Twice", hi: "दो बार" }
+          - { en: "Three times", hi: "तीन बार" }
+        answer: 2
+      - id: "as-2706"
+        prompt: { en: "Where should the medicine be kept?", hi: "दवा कहाँ रखनी चाहिए?" }
+        options:
+          - { en: "In the sun", hi: "धूप में" }
+          - { en: "In a cool place", hi: "ठंडी जगह पर" }
+          - { en: "In water", hi: "पानी में" }
+        answer: 2

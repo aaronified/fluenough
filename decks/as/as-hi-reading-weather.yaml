@@ -1,0 +1,69 @@
+schema: 1
+id: "as-hi-reading-weather"
+name: "पढ़ना: मौसम"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-weather-forecast"
+    title: "रेडियो पर मौसम का हाल"
+    theme: "weather"
+    sentences:
+      - text: "আজি বতৰ মেঘলা।"
+        reading: "āzi bôtôr meghôlā."
+      - text: "আজি বৰষুণ আছে।"
+        reading: "āzi bôroxun āse."
+      - text: "কাইলৈ বতাহ বহুত।"
+        reading: "kāilôi bôtāh bohut."
+      - text: "বৰষুণৰ পাছত ৰামধেনু ওলায়।"
+        reading: "bôroxunôr pāsôt rāmôdhenu ulāy."
+    questions:
+      - id: "as-2576"
+        prompt: { en: "It is cloudy today.", hi: "आज बादल छाए हैं।" }
+        answer: true
+      - id: "as-2577"
+        prompt: { en: "What will be strong tomorrow?", hi: "कल क्या तेज़ होगी?" }
+        options:
+          - { en: "The sun", hi: "धूप" }
+          - { en: "The wind", hi: "हवा" }
+          - { en: "The rain", hi: "बारिश" }
+        answer: 2
+      - id: "as-2578"
+        prompt: { en: "When does the rainbow come out?", hi: "इंद्रधनुष कब निकलता है?" }
+        options:
+          - { en: "Before the rain", hi: "बारिश से पहले" }
+          - { en: "After the rain", hi: "बारिश के बाद" }
+          - { en: "In winter", hi: "सर्दियों में" }
+        answer: 2
+  - id: "as-weather-message"
+    title: "दोस्त को एक संदेश"
+    theme: "weather"
+    sentences:
+      - text: "বন্ধু, ইয়াত বৰষুণ বহুত।"
+        reading: "bondhu, iyāt bôroxun bohut."
+      - text: "নদীত বান আহিছে।"
+        reading: "nodit bān āhise."
+      - text: "ঘৰত বিজুলী নাই।"
+        reading: "ghôrôt bizuli nāi."
+      - text: "ইয়াত শীত নাই।"
+        reading: "iyāt xit nāi."
+    questions:
+      - id: "as-2579"
+        prompt: { en: "The writer says there is a flood in the river.", hi: "लिखने वाले कहते हैं कि नदी में बाढ़ आई है।" }
+        answer: true
+      - id: "as-2580"
+        prompt: { en: "What does the writer say about the cold?", hi: "लिखने वाले ठंड के बारे में क्या कहते हैं?" }
+        options:
+          - { en: "It is very cold", hi: "बहुत ठंड है" }
+          - { en: "It is not cold here", hi: "यहाँ ठंड नहीं है" }
+          - { en: "It is snowing", hi: "बर्फ़ गिर रही है" }
+        answer: 2
+      - id: "as-2581"
+        prompt: { en: "Is there electricity in the house?", hi: "क्या घर में बिजली है?" }
+        options:
+          - { en: "Yes", hi: "हाँ" }
+          - { en: "No", hi: "नहीं" }
+        answer: 2

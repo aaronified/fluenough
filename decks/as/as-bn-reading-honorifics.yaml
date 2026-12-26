@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-honorifics"
+name: "পড়া: সম্মান আর ঘনিষ্ঠতা: সম্বোধনের রূপ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-addressing-an-elder"
+    title: "বড় কেউ, অচেনা লোক আর বন্ধুর সঙ্গে কথা"
+    sentences:
+      - text: "ককাইদেউ, আপুনি কেনে আছে?"
+        reading: "kôkāideu, āpuni kene āse?"
+      - text: "আপুনি বহক।"
+        reading: "āpuni bôhôk."
+      - text: "তুমি মোৰ বন্ধু, তুমি বহা।"
+        reading: "tumi mur bondhu, tumi bôhā."
+      - text: "মেডাম, আপোনাক ধন্যবাদ।"
+        reading: "medām, āpunāk dhônyôbād."
+    questions:
+      - id: "as-4081"
+        prompt: { en: "The speaker asks an elder how they are.", bn: "বক্তা একজন বড়কে জিজ্ঞেস করেন তিনি কেমন আছেন।" }
+        answer: true
+      - id: "as-4082"
+        prompt: { en: "What does the speaker tell the elder?", bn: "বক্তা বড়কে কী করতে বলেন?" }
+        options:
+          - { en: "To sit down", bn: "বসতে" }
+          - { en: "To run", bn: "দৌড়তে" }
+          - { en: "To go", bn: "চলে যেতে" }
+        answer: 1
+      - id: "as-4083"
+        prompt: { en: "What form is used for the friend?", bn: "বন্ধুর জন্য কোন রূপ ব্যবহার করা হয়েছে?" }
+        options:
+          - { en: "Polite", bn: "সম্মানের রূপ" }
+          - { en: "Informal", bn: "ঘরোয়া রূপ" }
+          - { en: "Formal letter", bn: "অফিসের চিঠির রূপ" }
+        answer: 2
+  - id: "as-formal-letter"
+    title: "একটা আনুষ্ঠানিক চিঠি আর তার শেষ"
+    sentences:
+      - text: "সন্মানীয় মহোদয়, আপোনাৰ সমীপত।"
+        reading: "xônmāniy môhudôy, āpunār xomipôt."
+      - text: "আপোনাৰ আবেদনপত্ৰ পাইছোঁ।"
+        reading: "āpunār ābedônôpôtr pāisum̐."
+      - text: "আপুনি কৃপা কৰি উত্তৰ দিয়ক।"
+        reading: "āpuni kripā kori uttôr diyôk."
+      - text: "আপোনাৰ বিশ্বস্ত।"
+        reading: "āpunār bixxôst."
+    questions:
+      - id: "as-4084"
+        prompt: { en: "The letter is written in a formal tone.", bn: "চিঠিটা আনুষ্ঠানিক ভঙ্গিতে লেখা।" }
+        answer: true
+      - id: "as-4085"
+        prompt: { en: "What does the writer ask the reader to do?", bn: "লেখক পাঠককে কী করতে বলেন?" }
+        options:
+          - { en: "Reply", bn: "উত্তর দিতে" }
+          - { en: "Forget", bn: "ভুলে যেতে" }
+          - { en: "Sleep", bn: "ঘুমোতে" }
+        answer: 1
+      - id: "as-4086"
+        prompt: { en: "How is the letter closed?", bn: "চিঠিটা কীভাবে শেষ হয়েছে?" }
+        options:
+          - { en: "Yours faithfully", bn: "আপনার বিশ্বস্ত" }
+          - { en: "Love", bn: "ভালোবাসা রইল" }
+          - { en: "See you", bn: "আবার দেখা হবে" }
+        answer: 1

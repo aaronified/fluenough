@@ -1,0 +1,68 @@
+schema: 1
+id: "as-hi-reading-purpose"
+name: "पढ़ना: करने के लिए: काम का मकसद"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-why-are-you-going"
+    title: "यह बताना कि कहीं किस काम से जा रहे हैं"
+    sentences:
+      - text: "তুমি ক'লৈ যাবা?"
+        reading: "tumi kolôi zābā?"
+      - text: "মই কিনিবৰ বাবে যাওঁ।"
+        reading: "moi kinibôr bābe zāum̐."
+      - text: "তাই শিকিবৰ বাবে আহে।"
+        reading: "tāi xikibôr bābe āhe."
+      - text: "আমি পঢ়িবৰ কাৰণে থাকোঁ।"
+        reading: "āmi porhibôr kārône thākum̐."
+    questions:
+      - id: "as-3425"
+        prompt: { en: "The speaker goes to buy something.", hi: "बोलने वाले कुछ खरीदने जाते हैं।" }
+        answer: true
+      - id: "as-3426"
+        prompt: { en: "Why does she come?", hi: "वह क्यों आती है?" }
+        options:
+          - { en: "To buy", hi: "खरीदने" }
+          - { en: "To learn", hi: "सीखने" }
+          - { en: "To sleep", hi: "सोने" }
+        answer: 2
+      - id: "as-3427"
+        prompt: { en: "Why do \"we\" stay?", hi: "\"हम\" क्यों रुकते हैं?" }
+        options:
+          - { en: "To study", hi: "पढ़ने के लिए" }
+          - { en: "To eat", hi: "खाने के लिए" }
+          - { en: "To travel", hi: "घूमने के लिए" }
+        answer: 1
+  - id: "as-course-advert"
+    title: "कोर्स का विज्ञापन: यह किस लिए है"
+    sentences:
+      - text: "এই কোৰ্স শিকিবৰ বাবে।"
+        reading: "ei kurx xikibôr bābe."
+      - text: "পঢ়িবৰ বাবে কিতাপ দিয়া হ'ব।"
+        reading: "porhibôr bābe kitāp diyā hobô."
+      - text: "কথা কোৱাৰ বাবে অভ্যাস।"
+        reading: "kôthā kuwār bābe ôbhyāx."
+      - text: "আহক, নাম লিখক।"
+        reading: "āhôk, nām likhôk."
+    questions:
+      - id: "as-3428"
+        prompt: { en: "The course is for learning.", hi: "कोर्स सीखने के लिए है।" }
+        answer: true
+      - id: "as-3429"
+        prompt: { en: "What is given for studying?", hi: "पढ़ाई के लिए क्या दिया जाएगा?" }
+        options:
+          - { en: "Books", hi: "किताबें" }
+          - { en: "Food", hi: "खाना" }
+          - { en: "Clothes", hi: "कपड़े" }
+        answer: 1
+      - id: "as-3430"
+        prompt: { en: "What does the advert ask people to do?", hi: "विज्ञापन लोगों से क्या करने को कहता है?" }
+        options:
+          - { en: "Sleep", hi: "सोने को" }
+          - { en: "Write their name", hi: "अपना नाम लिखने को" }
+          - { en: "Leave", hi: "चले जाने को" }
+        answer: 2

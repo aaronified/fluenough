@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-workplace"
+name: "পড়া: কাজের জায়গা"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-first-day-at-work"
+    title: "নতুন সহকর্মীর প্রথম দিন"
+    theme: "workplace"
+    sentences:
+      - text: "মই আজি নতুন কাম আৰম্ভ কৰিলোঁ।"
+        reading: "moi āzi notun kām ārômbhô korilum̐."
+      - text: "মেনেজাৰে মোক পৰিচয় দিলে।"
+        reading: "menezāre muk porisôy dile."
+      - text: "সহকৰ্মী সকল ভাল।"
+        reading: "xôhôkormi xôkôl bhāl."
+      - text: "পাছত সভা আছে।"
+        reading: "pāsôt xôbhā āse."
+    questions:
+      - id: "as-3120"
+        prompt: { en: "The speaker starts a new job today.", bn: "বক্তা আজ একটা নতুন কাজ শুরু করেন।" }
+        answer: true
+      - id: "as-3121"
+        prompt: { en: "Who introduces the speaker?", bn: "বক্তার পরিচয় করিয়ে দেন কে?" }
+        options:
+          - { en: "The manager", bn: "ম্যানেজার" }
+          - { en: "The cook", bn: "রাঁধুনি" }
+          - { en: "The driver", bn: "ড্রাইভার" }
+        answer: 1
+      - id: "as-3122"
+        prompt: { en: "What comes after?", bn: "এর পরে কী আছে?" }
+        options:
+          - { en: "Lunch", bn: "দুপুরের খাওয়া" }
+          - { en: "A meeting", bn: "মিটিং" }
+          - { en: "A holiday", bn: "ছুটি" }
+        answer: 2
+  - id: "as-office-notice"
+    title: "মিটিং নিয়ে অফিসের নোটিস"
+    theme: "workplace"
+    sentences:
+      - text: "সকলো কৰ্মচাৰী উপস্থিত হওক।"
+        reading: "sôkôlu kôrmôsāri uposthit hôuk."
+      - text: "সভা কাইলৈ দহ বজাত।"
+        reading: "xôbhā kāilôi dôh bôzāt."
+      - text: "বিভাগৰ প্ৰতিবেদন আনিব।"
+        reading: "bibhāgôr protibedôn ānibô."
+      - text: "সময়সীমা শুক্ৰবাৰ।"
+        reading: "xômôyoximā xukrôbār."
+    questions:
+      - id: "as-3123"
+        prompt: { en: "All staff must attend the meeting.", bn: "সব কর্মচারীকে মিটিংয়ে থাকতে হবে।" }
+        answer: true
+      - id: "as-3124"
+        prompt: { en: "When is the meeting?", bn: "মিটিং কবে?" }
+        options:
+          - { en: "Today", bn: "আজ" }
+          - { en: "Tomorrow", bn: "কাল" }
+          - { en: "Friday", bn: "শুক্রবার" }
+        answer: 2
+      - id: "as-3125"
+        prompt: { en: "What is the deadline?", bn: "জমা দেওয়ার শেষ দিন কবে?" }
+        options:
+          - { en: "Monday", bn: "সোমবার" }
+          - { en: "Friday", bn: "শুক্রবার" }
+          - { en: "Sunday", bn: "রবিবার" }
+        answer: 2

@@ -1,0 +1,69 @@
+schema: 1
+id: "as-hi-reading-shopping"
+name: "पढ़ना: ख़रीदारी"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-bargaining"
+    title: "एक ठेले पर मोल-भाव"
+    theme: "shopping"
+    sentences:
+      - text: "এইটো কিমান?"
+        reading: "eitu kimān?"
+      - text: "দাম বহুত বেছি।"
+        reading: "dām bohut besi."
+      - text: "বাৰু, আমি দুটা কিনোঁ।"
+        reading: "bāru, āmi dutā kinum̐."
+      - text: "ঠিক আছে।"
+        reading: "thik āse."
+    questions:
+      - id: "as-2667"
+        prompt: { en: "The buyer says the price is too high.", hi: "खरीदार कहता है कि दाम बहुत ज़्यादा है।" }
+        answer: true
+      - id: "as-2668"
+        prompt: { en: "How many does the buyer take?", hi: "खरीदार कितने लेता है?" }
+        options:
+          - { en: "Two", hi: "दो" }
+          - { en: "Five", hi: "पाँच" }
+          - { en: "Nothing", hi: "कुछ भी नहीं" }
+        answer: 1
+      - id: "as-2669"
+        prompt: { en: "Does the buyer agree in the end?", hi: "क्या खरीदार आखिर में मान जाता है?" }
+        options:
+          - { en: "Yes, all right", hi: "हाँ, ठीक है" }
+          - { en: "No, never", hi: "नहीं, बिल्कुल नहीं" }
+        answer: 1
+  - id: "as-price-list"
+    title: "एक दुकान की रेट लिस्ट"
+    theme: "shopping"
+    sentences:
+      - text: "চাউল কিলো পঞ্চাশ টকা।"
+        reading: "sāul kilo pônsāx tôkā."
+      - text: "দাইল কিলো এশ টকা।"
+        reading: "dāil kilo ex tôkā."
+      - text: "আজি বিক্ৰী আছে।"
+        reading: "āzi bikri āse."
+      - text: "প্লাষ্টিকৰ মোনা নাই।"
+        reading: "plāxtikôr munā nāi."
+    questions:
+      - id: "as-2670"
+        prompt: { en: "Rice costs fifty rupees a kilo.", hi: "चावल पचास रुपए किलो है।" }
+        answer: true
+      - id: "as-2671"
+        prompt: { en: "What does lentil cost a kilo?", hi: "दाल कितने रुपए किलो है?" }
+        options:
+          - { en: "Fifty rupees", hi: "पचास रुपए" }
+          - { en: "One hundred rupees", hi: "एक सौ रुपए" }
+          - { en: "Two hundred rupees", hi: "दो सौ रुपए" }
+        answer: 2
+      - id: "as-2672"
+        prompt: { en: "What is not sold here?", hi: "यहाँ क्या नहीं मिलता?" }
+        options:
+          - { en: "Rice", hi: "चावल" }
+          - { en: "Plastic bags", hi: "प्लास्टिक की थैलियाँ" }
+          - { en: "Lentils", hi: "दाल" }
+        answer: 2

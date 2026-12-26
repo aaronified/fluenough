@@ -1,0 +1,64 @@
+schema: 1
+id: "as-hi-reading-comparison"
+name: "पढ़ना: तुलना: से बड़ा, सबसे बड़ा"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-which-is-better"
+    title: "कौन-सा बेहतर है"
+    sentences:
+      - text: "এইটো ডাঙৰ।"
+        reading: "eitu dāṅôr."
+      - text: "সেইটো সৰু।"
+        reading: "seitu soru."
+      - text: "এইটো সেইটোতকৈ ভাল।"
+        reading: "eitu xeitutkôi bhāl."
+      - text: "এইটো সস্তা।"
+        reading: "eitu xôstā."
+    questions:
+      - id: "as-2747"
+        prompt: { en: "Which one is bigger?", hi: "कौन-सा बड़ा है?" }
+        options:
+          - { en: "This one", hi: "यह वाला" }
+          - { en: "That one", hi: "वह वाला" }
+        answer: 1
+      - id: "as-2748"
+        prompt: { en: "Which one is better?", hi: "कौन-सा बेहतर है?" }
+        options:
+          - { en: "This one", hi: "यह वाला" }
+          - { en: "That one", hi: "वह वाला" }
+        answer: 1
+      - id: "as-2749"
+        prompt: { en: "The other one is bigger.", hi: "दूसरा वाला बड़ा है।" }
+        answer: false
+  - id: "as-two-cities"
+    title: "दो जगहों की तुलना"
+    sentences:
+      - text: "গৌহাটী শহৰ ডাঙৰ।"
+        reading: "gôuhāti xôhôr dāṅôr."
+      - text: "আমাৰ গাঁও সৰু।"
+        reading: "āmār gām̐o soru."
+      - text: "গাঁও গৌহাটীতকৈ সৰু।"
+        reading: "gām̐o gôuhātitôkôi soru."
+      - text: "গাঁওত গছ বেছি।"
+        reading: "gām̐ot gôs besi."
+    questions:
+      - id: "as-2750"
+        prompt: { en: "Which is bigger, the city or the village?", hi: "कौन बड़ा है, शहर या गाँव?" }
+        options:
+          - { en: "The city", hi: "शहर" }
+          - { en: "The village", hi: "गाँव" }
+        answer: 1
+      - id: "as-2751"
+        prompt: { en: "Which place has more trees?", hi: "किस जगह पर ज़्यादा पेड़ हैं?" }
+        options:
+          - { en: "The city", hi: "शहर" }
+          - { en: "The village", hi: "गाँव" }
+        answer: 2
+      - id: "as-2752"
+        prompt: { en: "The village is bigger than the city.", hi: "गाँव शहर से बड़ा है।" }
+        answer: false

@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-travel"
+name: "पढ़ना: घूमना: होटल, बुकिंग और सफ़र"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-hotel-booking"
+    title: "फ़ोन पर होटल का कमरा बुक करना"
+    theme: "travel"
+    sentences:
+      - text: "মই এটা কোঠা বুক কৰিব খুজিছোঁ।"
+        reading: "moi etā kuthā buk koribô khuzisum̐."
+      - text: "কাইলৈ আহিম।"
+        reading: "kāilôi āhim."
+      - text: "দুটা ৰাতি থাকিম।"
+        reading: "dutā rāti thākim."
+      - text: "কিমান বজাত ছাড়িম?"
+        reading: "kimān bôzāt sārim?"
+    questions:
+      - id: "as-3354"
+        prompt: { en: "The caller wants to book a room.", hi: "फ़ोन करने वाले एक कमरा बुक करना चाहते हैं।" }
+        answer: true
+      - id: "as-3355"
+        prompt: { en: "When is the check-in?", hi: "चेक-इन कब है?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Tomorrow", hi: "आने वाला कल" }
+          - { en: "Yesterday", hi: "बीता हुआ कल" }
+        answer: 2
+      - id: "as-3356"
+        prompt: { en: "How many nights will the caller stay?", hi: "फ़ोन करने वाले कितनी रातें रुकेंगे?" }
+        options:
+          - { en: "One", hi: "एक" }
+          - { en: "Two", hi: "दो" }
+          - { en: "Three", hi: "तीन" }
+        answer: 2
+  - id: "as-itinerary"
+    title: "दो दिन के सफ़र का कार्यक्रम"
+    theme: "travel"
+    sentences:
+      - text: "প্ৰথম দিনা মিউজিয়ামলৈ যাওঁ।"
+        reading: "prôthôm dinā miuziyāmôlôi zāum̐."
+      - text: "দ্বিতীয় দিনা সৈকতত থাকিম।"
+        reading: "ditiy dinā xôikôtôt thākim."
+      - text: "গাইড আহিব।"
+        reading: "gāid āhibô."
+      - text: "ৰাতি হোটেলত।"
+        reading: "rāti hutelôt."
+    questions:
+      - id: "as-3357"
+        prompt: { en: "The first day is for the museum.", hi: "पहला दिन म्यूज़ियम के लिए है।" }
+        answer: true
+      - id: "as-3358"
+        prompt: { en: "Where will the speaker be on the second day?", hi: "बोलने वाले दूसरे दिन कहाँ होंगे?" }
+        options:
+          - { en: "At the beach", hi: "समुद्र तट पर" }
+          - { en: "At the museum", hi: "म्यूज़ियम में" }
+          - { en: "At home", hi: "घर पर" }
+        answer: 1
+      - id: "as-3359"
+        prompt: { en: "Where will the speaker sleep?", hi: "बोलने वाले कहाँ सोएँगे?" }
+        options:
+          - { en: "A hotel", hi: "होटल" }
+          - { en: "A school", hi: "स्कूल" }
+          - { en: "A temple", hi: "मंदिर" }
+        answer: 1

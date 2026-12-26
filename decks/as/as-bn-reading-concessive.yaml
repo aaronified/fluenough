@@ -1,0 +1,67 @@
+schema: 1
+id: "as-bn-reading-concessive"
+name: "পড়া: হলেও: তবুও দিয়ে বাক্য"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-even-though"
+    title: "কঠিন হলেও কাজটা হয়েছে, এই কথা বলা"
+    sentences:
+      - text: "কঠিন হ'লেও মই কৰিলোঁ।"
+        reading: "kothin holeu moi korilum̐."
+      - text: "বৰষুণ আহিলেও মই গ'লোঁ।"
+        reading: "bôroxun āhileu moi golum̐."
+      - text: "তথাপি সি আহি নাপালে।"
+        reading: "tôthāpi si āhi nāpāle."
+      - text: "তেওঁ খালেও তেওঁ খুচীয়া নহ'ল।"
+        reading: "teum̐ khāleu teum̐ khusiyā nôhol."
+    questions:
+      - id: "as-3713"
+        prompt: { en: "The speaker did it even though it was hard.", bn: "কঠিন হলেও বক্তা কাজটা করেছেন।" }
+        answer: true
+      - id: "as-3714"
+        prompt: { en: "What came before the speaker went?", bn: "বক্তা যাওয়ার আগে কী এসেছিল?" }
+        options:
+          - { en: "Rain", bn: "বৃষ্টি" }
+          - { en: "A flood", bn: "বন্যা" }
+          - { en: "A festival", bn: "উৎসব" }
+        answer: 1
+      - id: "as-3715"
+        prompt: { en: "Was the person happy after eating?", bn: "খাওয়ার পরে লোকটা কি খুশি হয়েছিলেন?" }
+        options:
+          - { en: "Yes", bn: "হ্যাঁ" }
+          - { en: "No", bn: "না" }
+        answer: 2
+  - id: "as-a-hard-choice"
+    title: "একটা কঠিন সিদ্ধান্ত নিয়ে ছোট লেখা"
+    sentences:
+      - text: "যদিও কঠিন, তথাপি মই যাম।"
+        reading: "zodiu kothin, tôthāpi moi zām."
+      - text: "পৰিয়ালে নিষেধ কৰিলেও মই যাম।"
+        reading: "poriyāle nixedh korileu moi zām."
+      - text: "সময় কম হ'লেও মই পঢ়িম।"
+        reading: "xômôy kôm holeu moi porhim."
+      - text: "এইটো মোৰ সিদ্ধান্ত।"
+        reading: "eitu mur xiddhānt."
+    questions:
+      - id: "as-3716"
+        prompt: { en: "The writer will go although it is hard.", bn: "কঠিন হলেও লেখক যাবেন।" }
+        answer: true
+      - id: "as-3717"
+        prompt: { en: "What did the family do?", bn: "পরিবার কী করেছিল?" }
+        options:
+          - { en: "Forbid it", bn: "বারণ করেছিল" }
+          - { en: "Help", bn: "সাহায্য করেছিল" }
+          - { en: "Sing", bn: "গান গেয়েছিল" }
+        answer: 1
+      - id: "as-3718"
+        prompt: { en: "What is the writer's decision?", bn: "লেখকের সিদ্ধান্ত কী?" }
+        options:
+          - { en: "To stop", bn: "থেমে যাওয়া" }
+          - { en: "To go", bn: "যাওয়া" }
+          - { en: "To sleep", bn: "ঘুমোনো" }
+        answer: 2

@@ -1,0 +1,38 @@
+schema: 1
+id: "as-hi-reading-verbs"
+name: "पढ़ना: रोज़ की क्रियाएँ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-verbs-fridge-note"
+    title: "फ़्रिज पर लगी पर्ची"
+    theme: "everyday-verbs"
+    sentences:
+      - text: "মই ভাত ৰান্ধোঁ।"
+        reading: "moi bhāt rāndhum̐."
+      - text: "তুমি ভাত খোৱা নে?"
+        reading: "tumi bhāt khuwā ne?"
+      - text: "সি ঘৰত থাকে।"
+        reading: "si ghôrôt thāke."
+    questions:
+      - id: "as-7003"
+        prompt: { en: "The note says the writer cooks rice.", hi: "पर्ची में लिखा है कि लिखने वाले चावल पकाते हैं।" }
+        answer: true
+      - id: "as-7004"
+        prompt: { en: "Where does he stay?", hi: "वह कहाँ रहता है?" }
+        options:
+          - { en: "At home", hi: "घर पर" }
+          - { en: "At school", hi: "स्कूल में" }
+          - { en: "In the field", hi: "खेत में" }
+        answer: 1
+      - id: "as-7005"
+        prompt: { en: "What does the note ask?", hi: "पर्ची में क्या पूछा गया है?" }
+        options:
+          - { en: "Whether you are eating rice", hi: "क्या आप चावल खा रहे हैं" }
+          - { en: "Where the book is", hi: "किताब कहाँ है" }
+          - { en: "What time it is", hi: "कितने बजे हैं" }
+        answer: 1

@@ -1,0 +1,40 @@
+schema: 1
+id: "as-hi-reading-food"
+name: "पढ़ना: खाना-पीना"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-menu-card"
+    title: "मेन्यू कार्ड"
+    theme: "food"
+    sentences:
+      - text: "ভাত আৰু মাছ।"
+        reading: "bhāt āru mās."
+      - text: "বিৰিয়ানী, দুশ টকা।"
+        reading: "biriyāni, dux tôkā."
+      - text: "পনীৰ, পঞ্চাশ টকা।"
+        reading: "ponir, pônsāx tôkā."
+      - text: "ৰুটি, দহ টকা।"
+        reading: "ruti, dôh tôkā."
+    questions:
+      - id: "as-7150"
+        prompt: { en: "Biryani costs 200 rupees.", hi: "बिरयानी 200 रुपए की है।" }
+        answer: true
+      - id: "as-7151"
+        prompt: { en: "What comes with the rice on this card?", hi: "इस कार्ड पर चावल के साथ क्या है?" }
+        options:
+          - { en: "Fish", hi: "मछली" }
+          - { en: "Cake", hi: "केक" }
+          - { en: "Tea", hi: "चाय" }
+        answer: 1
+      - id: "as-7152"
+        prompt: { en: "How much is the paneer?", hi: "पनीर कितने का है?" }
+        options:
+          - { en: "10 rupees", hi: "10 रुपए" }
+          - { en: "50 rupees", hi: "50 रुपए" }
+          - { en: "200 rupees", hi: "200 रुपए" }
+        answer: 2

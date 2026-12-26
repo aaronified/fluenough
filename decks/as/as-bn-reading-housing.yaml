@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-housing"
+name: "পড়া: বাড়ি আর ভাড়া"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-renting-a-flat"
+    title: "ভাড়ার ফ্ল্যাট নিয়ে মালিককে জিজ্ঞেস করা"
+    theme: "housing"
+    sentences:
+      - text: "আপোনাৰ ফ্লেটটো ভাড়া দিব নে?"
+        reading: "āpunār phletôtu bhārā dibô ne?"
+      - text: "কোঠা দুটা আছে।"
+        reading: "kuthā dutā āse."
+      - text: "অগ্ৰিম কিমান?"
+        reading: "ôgrim kimān?"
+      - text: "ভাড়া মাহে মাহে।"
+        reading: "bhārā māhe māhe."
+    questions:
+      - id: "as-3812"
+        prompt: { en: "The speaker asks whether a flat is for rent.", bn: "বক্তা জিজ্ঞেস করেন ফ্ল্যাটটা ভাড়া দেওয়া হবে কি না।" }
+        answer: true
+      - id: "as-3813"
+        prompt: { en: "How many rooms are there?", bn: "ক'টা ঘর আছে?" }
+        options:
+          - { en: "One", bn: "একটা" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Three", bn: "তিনটে" }
+        answer: 2
+      - id: "as-3814"
+        prompt: { en: "What does the speaker ask about the money?", bn: "টাকাপয়সা নিয়ে বক্তা কী জিজ্ঞেস করেন?" }
+        options:
+          - { en: "The advance", bn: "অগ্রিম" }
+          - { en: "The colour", bn: "রং" }
+          - { en: "The age", bn: "বয়স" }
+        answer: 1
+  - id: "as-rental-terms"
+    title: "ভাড়ার শর্ত"
+    theme: "housing"
+    sentences:
+      - text: "ভাড়া প্ৰতি মাহে।"
+        reading: "bhārā proti māhe."
+      - text: "অগ্ৰিম তিনি মাহৰ।"
+        reading: "ôgrim tini māhôr."
+      - text: "পানী নল মালিকৰ।"
+        reading: "pāni nôl mālikôr."
+      - text: "ভাড়াটীয়াই পৰিষ্কাৰ ৰাখিব।"
+        reading: "bhārātiyāi porixkār rākhibô."
+    questions:
+      - id: "as-3815"
+        prompt: { en: "The rent is paid each month.", bn: "ভাড়া প্রতি মাসে দিতে হয়।" }
+        answer: true
+      - id: "as-3816"
+        prompt: { en: "How many months of advance are needed?", bn: "ক'মাসের অগ্রিম লাগবে?" }
+        options:
+          - { en: "One", bn: "এক মাসের" }
+          - { en: "Two", bn: "দু'মাসের" }
+          - { en: "Three", bn: "তিন মাসের" }
+        answer: 3
+      - id: "as-3817"
+        prompt: { en: "Who must keep the house clean?", bn: "বাড়ি কাকে পরিষ্কার রাখতে হবে?" }
+        options:
+          - { en: "The owner", bn: "মালিককে" }
+          - { en: "The tenant", bn: "ভাড়াটেকে" }
+          - { en: "The neighbour", bn: "পড়শিকে" }
+        answer: 2

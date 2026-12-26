@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-services"
+name: "पढ़ना: सेवाएँ: बैंक, डाक, मरम्मत और दर्ज़ी"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-at-the-post-office"
+    title: "डाकघर के काउंटर पर"
+    theme: "services"
+    sentences:
+      - text: "এইটো পাৰ্চেল পঠিয়াব লাগে।"
+        reading: "eitu pārsel pothiyābô lāge."
+      - text: "ডাক-মাচুল কিমান?"
+        reading: "dāk-māsul kimān?"
+      - text: "ফৰ্মটো পূৰণ কৰক।"
+        reading: "phôrmôtu purôn kôrôk."
+      - text: "পাঁচ দিনত পৌঁছিব।"
+        reading: "pām̐s dinôt pôum̐sibô."
+    questions:
+      - id: "as-3384"
+        prompt: { en: "The customer wants to send a parcel.", hi: "ग्राहक को एक पार्सल भेजना है।" }
+        answer: true
+      - id: "as-3385"
+        prompt: { en: "What must the customer fill in?", hi: "ग्राहक को क्या भरना है?" }
+        options:
+          - { en: "A form", hi: "एक फ़ॉर्म" }
+          - { en: "A ticket", hi: "एक टिकट" }
+          - { en: "A photo", hi: "एक फ़ोटो" }
+        answer: 1
+      - id: "as-3386"
+        prompt: { en: "How long will the parcel take?", hi: "पार्सल पहुँचने में कितना समय लगेगा?" }
+        options:
+          - { en: "One day", hi: "एक दिन" }
+          - { en: "Five days", hi: "पाँच दिन" }
+          - { en: "A month", hi: "एक महीना" }
+        answer: 2
+  - id: "as-bank-form"
+    title: "बैंक का एक आसान फ़ॉर्म"
+    theme: "services"
+    sentences:
+      - text: "নাম: ........"
+        reading: "nām: ........"
+      - text: "একাউন্ট নম্বৰ: ........"
+        reading: "ekāunt nômbôr: ........"
+      - text: "টকা জমা কৰিব লাগে।"
+        reading: "tôkā zômā koribô lāge."
+      - text: "সুদ ভাল।"
+        reading: "xud bhāl."
+    questions:
+      - id: "as-3387"
+        prompt: { en: "The form asks for a name.", hi: "फ़ॉर्म में नाम पूछा गया है।" }
+        answer: true
+      - id: "as-3388"
+        prompt: { en: "What must be done with the money?", hi: "पैसों का क्या करना है?" }
+        options:
+          - { en: "Deposit it", hi: "जमा करना है" }
+          - { en: "Burn it", hi: "जला देना है" }
+          - { en: "Give it away", hi: "किसी को दे देना है" }
+        answer: 1
+      - id: "as-3389"
+        prompt: { en: "What is said about interest?", hi: "ब्याज के बारे में क्या कहा गया है?" }
+        options:
+          - { en: "It is bad", hi: "खराब है" }
+          - { en: "It is good", hi: "अच्छा है" }
+          - { en: "It is missing", hi: "है ही नहीं" }
+        answer: 2

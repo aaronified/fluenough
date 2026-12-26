@@ -1,0 +1,68 @@
+schema: 1
+id: "as-hi-reading-emphasis"
+name: "पढ़ना: बहुत, सचमुच, बिल्कुल: विशेषण पर ज़ोर"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-only-this-one"
+    title: "एक ही चीज़ पर अड़े रहना"
+    sentences:
+      - text: "এইটো অতি ভাল।"
+        reading: "eitu ôti bhāl."
+      - text: "সেইটো একেবাৰে বেয়া।"
+        reading: "seitu ekebāre beyā."
+      - text: "মই এইটোৱেই লওঁ।"
+        reading: "moi eituwei lôum̐."
+      - text: "আন নালাগে।"
+        reading: "ān nālāge."
+    questions:
+      - id: "as-3850"
+        prompt: { en: "This one is very good.", hi: "यह वाला बहुत अच्छा है।" }
+        answer: true
+      - id: "as-3851"
+        prompt: { en: "What is said about that one?", hi: "उस वाले के बारे में क्या कहा गया है?" }
+        options:
+          - { en: "Very good", hi: "बहुत अच्छा" }
+          - { en: "Totally bad", hi: "एकदम खराब" }
+          - { en: "Very small", hi: "बहुत छोटा" }
+        answer: 2
+      - id: "as-3852"
+        prompt: { en: "Which one does the speaker choose?", hi: "बोलने वाले कौन-सा चुनते हैं?" }
+        options:
+          - { en: "That one", hi: "वह वाला" }
+          - { en: "This one", hi: "यह वाला" }
+          - { en: "Neither", hi: "कोई भी नहीं" }
+        answer: 2
+  - id: "as-advert-slogans"
+    title: "विज्ञापन के छोटे नारे"
+    sentences:
+      - text: "অতি সস্তা, অতি ভাল।"
+        reading: "ôti xôstā, ôti bhāl."
+      - text: "সঁচাকৈ নতুন স্বাদ।"
+        reading: "sôm̐sākôi notun sād."
+      - text: "একেবাৰে নিৰাপদ।"
+        reading: "ekebāre nirāpôd."
+      - text: "আজিয়েই কিনক।"
+        reading: "āziyei kinôk."
+    questions:
+      - id: "as-3853"
+        prompt: { en: "The product is very cheap.", hi: "यह सामान बहुत सस्ता है।" }
+        answer: true
+      - id: "as-3854"
+        prompt: { en: "What is promised about the taste?", hi: "स्वाद के बारे में क्या वादा किया गया है?" }
+        options:
+          - { en: "It is new", hi: "नया है" }
+          - { en: "It is bad", hi: "खराब है" }
+          - { en: "It is sour", hi: "खट्टा है" }
+        answer: 1
+      - id: "as-3855"
+        prompt: { en: "When should you buy it?", hi: "इसे कब खरीदना चाहिए?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Never", hi: "कभी नहीं" }
+          - { en: "Last year", hi: "पिछले साल" }
+        answer: 1

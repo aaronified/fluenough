@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-abstract-words"
+name: "पढ़ना: विचारों के शब्द: मूल्य, भावनाएँ और कर्तव्य"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-discussion"
+    title: "एक विचार पर छोटी-सी चर्चा"
+    theme: "abstract-words"
+    sentences:
+      - text: "আমাৰ মূল্যবোধ কি?"
+        reading: "āmār mulyôbudh ki?"
+      - text: "সততা আৰু সহিষ্ণুতা।"
+        reading: "xôtôtā āru xohixnutā."
+      - text: "সকলোৰে মৰ্যাদা আছে।"
+        reading: "sôkôlure môrzādā āse."
+      - text: "সেইটো নৈতিক হ'ব লাগে।"
+        reading: "seitu nôitik hobô lāge."
+    questions:
+      - id: "as-3954"
+        prompt: { en: "The discussion is about values.", hi: "चर्चा मूल्यों के बारे में है।" }
+        answer: true
+      - id: "as-3955"
+        prompt: { en: "Which two values are named?", hi: "किन दो मूल्यों का नाम लिया गया है?" }
+        options:
+          - { en: "Honesty and tolerance", hi: "ईमानदारी और सहनशीलता" }
+          - { en: "Greed and pride", hi: "लालच और घमंड" }
+          - { en: "Fear and anger", hi: "डर और गुस्सा" }
+        answer: 1
+      - id: "as-3956"
+        prompt: { en: "What must be moral?", hi: "क्या नैतिक होना चाहिए?" }
+        options:
+          - { en: "That", hi: "वह" }
+          - { en: "Nothing", hi: "कुछ भी नहीं" }
+          - { en: "Money", hi: "पैसा" }
+        answer: 1
+  - id: "as-opinion-column"
+    title: "अखबार का एक छोटा लेख"
+    theme: "abstract-words"
+    sentences:
+      - text: "শান্তি বহুত দৰকাৰ।"
+        reading: "xānti bohut dôrkār."
+      - text: "আমি একতাৰে থাকিব লাগে।"
+        reading: "āmi ekôtāre thākibô lāge."
+      - text: "উদাৰতা আৰু কৃতজ্ঞতা শিকক।"
+        reading: "udārôtā āru kritôgyôtā xikôk."
+      - text: "লোভ ত্যাগ কৰক।"
+        reading: "lubh tyāg kôrôk."
+    questions:
+      - id: "as-3957"
+        prompt: { en: "The column says peace is much needed.", hi: "लेख के मुताबिक शांति की बहुत ज़रूरत है।" }
+        answer: true
+      - id: "as-3958"
+        prompt: { en: "What should be learnt with generosity?", hi: "उदारता के साथ और क्या सीखना चाहिए?" }
+        options:
+          - { en: "Gratitude", hi: "कृतज्ञता" }
+          - { en: "Greed", hi: "लालच" }
+          - { en: "Pride", hi: "घमंड" }
+        answer: 1
+      - id: "as-3959"
+        prompt: { en: "What should be given up?", hi: "क्या छोड़ देना चाहिए?" }
+        options:
+          - { en: "Greed", hi: "लालच" }
+          - { en: "Peace", hi: "शांति" }
+          - { en: "Unity", hi: "एकता" }
+        answer: 1

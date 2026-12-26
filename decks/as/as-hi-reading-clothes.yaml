@@ -1,0 +1,39 @@
+schema: 1
+id: "as-hi-reading-clothes"
+name: "पढ़ना: कपड़े और रंग"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-shop-offer-sign"
+    title: "कपड़ों की दुकान का बोर्ड"
+    theme: "clothes"
+    sentences:
+      - text: "জামা সস্তা।"
+        reading: "zāmā xôstā."
+      - text: "কুৰ্তা নতুন।"
+        reading: "kurtā notun."
+      - text: "নীলা শাৰ্ট আছে।"
+        reading: "nilā xārt āse."
+      - text: "বগা ধুতি আছে।"
+        reading: "bôgā dhuti āse."
+    questions:
+      - id: "as-7306"
+        prompt: { en: "The shirts are cheap.", hi: "शर्ट सस्ती हैं।" }
+        answer: true
+      - id: "as-7307"
+        prompt: { en: "What colour is the shirt?", hi: "शर्ट किस रंग की है?" }
+        options:
+          - { en: "Red", hi: "लाल" }
+          - { en: "Blue", hi: "नीली" }
+          - { en: "White", hi: "सफ़ेद" }
+        answer: 2
+      - id: "as-7308"
+        prompt: { en: "Are the kurtas old?", hi: "क्या कुर्ते पुराने हैं?" }
+        options:
+          - { en: "Yes", hi: "हाँ" }
+          - { en: "No", hi: "नहीं" }
+        answer: 2

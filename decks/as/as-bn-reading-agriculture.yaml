@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-agriculture"
+name: "পড়া: চাষবাস: খেত, শস্য আর ফসল"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-farmer-talks"
+    title: "একজন চাষি এবারের মরসুমের কথা বলছেন"
+    theme: "agriculture"
+    sentences:
+      - text: "এইবাৰ ধানৰ ফচল ভাল।"
+        reading: "eibār dhānôr phôsôl bhāl."
+      - text: "জুট আৰু চাউল দুয়োটা হ'ল।"
+        reading: "zut āru sāul duyutā hol."
+      - text: "বৰষুণ সময়ত আহিল।"
+        reading: "bôroxun xômôyôt āhil."
+      - text: "এতিয়া ভঁড়ালত ৰাখিম।"
+        reading: "etiyā bhôm̐rālôt rākhim."
+    questions:
+      - id: "as-3552"
+        prompt: { en: "The rice harvest is good this time.", bn: "এবার ধানের ফলন ভালো।" }
+        answer: true
+      - id: "as-3553"
+        prompt: { en: "What else grew this season?", bn: "এই মরসুমে আর কী হয়েছে?" }
+        options:
+          - { en: "Jute", bn: "পাট" }
+          - { en: "Tea", bn: "চা" }
+          - { en: "Coffee", bn: "কফি" }
+        answer: 1
+      - id: "as-3554"
+        prompt: { en: "Where will the farmer keep the harvest?", bn: "চাষি ফসল কোথায় রাখবেন?" }
+        options:
+          - { en: "In the granary", bn: "গোলায়" }
+          - { en: "In the river", bn: "নদীতে" }
+          - { en: "In the sky", bn: "আকাশে" }
+        answer: 1
+  - id: "as-market-prices"
+    title: "বাজারে ফসলের দামের বোর্ড"
+    theme: "agriculture"
+    sentences:
+      - text: "ধান প্ৰতি মণ দুশ টকা।"
+        reading: "dhān proti môn dux tôkā."
+      - text: "আলু প্ৰতি কিলো দহ টকা।"
+        reading: "ālu proti kilo dôh tôkā."
+      - text: "মণ্ডি আজি খোলা।"
+        reading: "mondi āzi khulā."
+      - text: "নতুন দাম কাইলৈ।"
+        reading: "notun dām kāilôi."
+    questions:
+      - id: "as-3555"
+        prompt: { en: "Rice is sold by the kilo.", bn: "চাল কিলো দরে বিক্রি হয়।" }
+        answer: false
+      - id: "as-3556"
+        prompt: { en: "How much is a kilo of potatoes?", bn: "এক কিলো আলুর দাম কত?" }
+        options:
+          - { en: "Ten rupees", bn: "10 টাকা" }
+          - { en: "Two hundred rupees", bn: "200 টাকা" }
+          - { en: "Fifty rupees", bn: "50 টাকা" }
+        answer: 1
+      - id: "as-3557"
+        prompt: { en: "When is the new price?", bn: "নতুন দাম কবে?" }
+        options:
+          - { en: "Today", bn: "আজ" }
+          - { en: "Tomorrow", bn: "কাল" }
+          - { en: "Never", bn: "কখনও না" }
+        answer: 2

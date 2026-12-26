@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-adjectives-2"
+name: "पढ़ना: कमरे का वर्णन"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-describing-a-room"
+    title: "एक कमरे का वर्णन"
+    theme: "adjectives-2"
+    sentences:
+      - text: "কোঠাটো বহল।"
+        reading: "kuthātu bôhôl."
+      - text: "দেৱাল সেউজ।"
+        reading: "dewāl xeuz."
+      - text: "খিৰিকীত পৰ্দা আছে।"
+        reading: "khirikit pôrdā āse."
+      - text: "কোঠা শীতল আৰু আলোকিত।"
+        reading: "kuthā xitôl āru ālukit."
+    questions:
+      - id: "as-3087"
+        prompt: { en: "The room is wide.", hi: "कमरा चौड़ा है।" }
+        answer: true
+      - id: "as-3088"
+        prompt: { en: "What colour is the wall?", hi: "दीवार किस रंग की है?" }
+        options:
+          - { en: "Red", hi: "लाल" }
+          - { en: "Green", hi: "हरी" }
+          - { en: "Blue", hi: "नीली" }
+        answer: 2
+      - id: "as-3089"
+        prompt: { en: "What is at the window?", hi: "खिड़की पर क्या है?" }
+        options:
+          - { en: "A curtain", hi: "एक परदा" }
+          - { en: "A shelf", hi: "एक शेल्फ़" }
+          - { en: "A carpet", hi: "एक कालीन" }
+        answer: 1
+  - id: "as-room-to-let"
+    title: "किराए के लिए कमरा"
+    theme: "adjectives-2"
+    sentences:
+      - text: "ভাড়াৰ কোঠা খালী।"
+        reading: "bhārār kuthā khāli."
+      - text: "কোঠা আৰামী আৰু উজ্জ্বল।"
+        reading: "kuthā ārāmi āru uzzôl."
+      - text: "তলা চিকণ।"
+        reading: "tôlā sikôn."
+      - text: "ভাড়া কিমান?"
+        reading: "bhārā kimān?"
+    questions:
+      - id: "as-3090"
+        prompt: { en: "The room is empty to rent.", hi: "कमरा खाली है और किराए पर मिल सकता है।" }
+        answer: true
+      - id: "as-3091"
+        prompt: { en: "What is the floor like?", hi: "फ़र्श कैसा है?" }
+        options:
+          - { en: "Rough", hi: "खुरदरा" }
+          - { en: "Smooth", hi: "चिकना" }
+          - { en: "Wet", hi: "गीला" }
+        answer: 2
+      - id: "as-3092"
+        prompt: { en: "What does the advert ask?", hi: "इश्तहार में क्या पूछा गया है?" }
+        options:
+          - { en: "The rent", hi: "किराया" }
+          - { en: "The colour", hi: "रंग" }
+          - { en: "The age", hi: "उम्र" }
+        answer: 1

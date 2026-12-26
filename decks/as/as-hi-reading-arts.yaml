@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-arts"
+name: "पढ़ना: कला: संगीत, नाच, चित्रकारी और मंच"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-music-class"
+    title: "शिक्षक संगीत की कक्षा के बारे में समझाते हैं"
+    theme: "arts"
+    sentences:
+      - text: "আজি সুৰ আৰু তাল শিকিম।"
+        reading: "āzi xur āru tāl xikim."
+      - text: "এইটো গীত গোৱা।"
+        reading: "eitu git guwā."
+      - text: "বাদকে ঢোল বজায়।"
+        reading: "bādôke dhul bôzāy."
+      - text: "সকলোৱে গায়।"
+        reading: "sôkôluwe gāy."
+    questions:
+      - id: "as-3625"
+        prompt: { en: "Today the class learns tune and rhythm.", hi: "आज कक्षा में सुर और ताल सीखेंगे।" }
+        answer: true
+      - id: "as-3626"
+        prompt: { en: "Which instrument is played?", hi: "कौन-सा वाद्य बजाया जाता है?" }
+        options:
+          - { en: "A drum", hi: "ढोल" }
+          - { en: "A horn", hi: "तुरही" }
+          - { en: "A flute", hi: "बाँसुरी" }
+        answer: 1
+      - id: "as-3627"
+        prompt: { en: "What does everyone do?", hi: "सब क्या करते हैं?" }
+        options:
+          - { en: "Sing", hi: "गाते हैं" }
+          - { en: "Sleep", hi: "सोते हैं" }
+          - { en: "Dance only", hi: "सिर्फ़ नाचते हैं" }
+        answer: 1
+  - id: "as-exhibition-notice"
+    title: "कला प्रदर्शनी की सूचना"
+    theme: "arts"
+    sentences:
+      - text: "প্ৰদৰ্শনী কাইলৈ শুৰু।"
+        reading: "prôdôrxoni kāilôi xuru."
+      - text: "চিত্ৰকলা আৰু ভাস্কৰ্য।"
+        reading: "sitrôkôlā āru bhāskôrz."
+      - text: "শিল্পীসকলে ক'ত থাকে?"
+        reading: "xilpixôkôle kot thāke?"
+      - text: "মঞ্চত সংগীত।"
+        reading: "mônsôt xoṅgit."
+    questions:
+      - id: "as-3628"
+        prompt: { en: "The exhibition starts tomorrow.", hi: "प्रदर्शनी कल शुरू होगी।" }
+        answer: true
+      - id: "as-3629"
+        prompt: { en: "What is shown besides paintings?", hi: "चित्रों के अलावा क्या दिखाया जाएगा?" }
+        options:
+          - { en: "Sculptures", hi: "मूर्तियाँ" }
+          - { en: "Cars", hi: "गाड़ियाँ" }
+          - { en: "Books", hi: "किताबें" }
+        answer: 1
+      - id: "as-3630"
+        prompt: { en: "What happens on the stage?", hi: "मंच पर क्या होगा?" }
+        options:
+          - { en: "Music", hi: "संगीत" }
+          - { en: "Cooking", hi: "खाना पकाना" }
+          - { en: "A meeting", hi: "बैठक" }
+        answer: 1

@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-agriculture"
+name: "पढ़ना: खेती: खेत, फ़सलें और कटाई"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-a-farmer-talks"
+    title: "एक किसान इस मौसम की बात करता है"
+    theme: "agriculture"
+    sentences:
+      - text: "এইবাৰ ধানৰ ফচল ভাল।"
+        reading: "eibār dhānôr phôsôl bhāl."
+      - text: "জুট আৰু চাউল দুয়োটা হ'ল।"
+        reading: "zut āru sāul duyutā hol."
+      - text: "বৰষুণ সময়ত আহিল।"
+        reading: "bôroxun xômôyôt āhil."
+      - text: "এতিয়া ভঁড়ালত ৰাখিম।"
+        reading: "etiyā bhôm̐rālôt rākhim."
+    questions:
+      - id: "as-3552"
+        prompt: { en: "The rice harvest is good this time.", hi: "इस बार धान की फ़सल अच्छी है।" }
+        answer: true
+      - id: "as-3553"
+        prompt: { en: "What else grew this season?", hi: "इस मौसम में और क्या हुआ?" }
+        options:
+          - { en: "Jute", hi: "जूट" }
+          - { en: "Tea", hi: "चाय" }
+          - { en: "Coffee", hi: "कॉफ़ी" }
+        answer: 1
+      - id: "as-3554"
+        prompt: { en: "Where will the farmer keep the harvest?", hi: "किसान फ़सल कहाँ रखेगा?" }
+        options:
+          - { en: "In the granary", hi: "भंडार में" }
+          - { en: "In the river", hi: "नदी में" }
+          - { en: "In the sky", hi: "आसमान में" }
+        answer: 1
+  - id: "as-market-prices"
+    title: "मंडी में फ़सलों के भाव का बोर्ड"
+    theme: "agriculture"
+    sentences:
+      - text: "ধান প্ৰতি মণ দুশ টকা।"
+        reading: "dhān proti môn dux tôkā."
+      - text: "আলু প্ৰতি কিলো দহ টকা।"
+        reading: "ālu proti kilo dôh tôkā."
+      - text: "মণ্ডি আজি খোলা।"
+        reading: "mondi āzi khulā."
+      - text: "নতুন দাম কাইলৈ।"
+        reading: "notun dām kāilôi."
+    questions:
+      - id: "as-3555"
+        prompt: { en: "Rice is sold by the kilo.", hi: "चावल किलो के हिसाब से बिकता है।" }
+        answer: false
+      - id: "as-3556"
+        prompt: { en: "How much is a kilo of potatoes?", hi: "एक किलो आलू कितने का है?" }
+        options:
+          - { en: "Ten rupees", hi: "दस रुपए" }
+          - { en: "Two hundred rupees", hi: "दो सौ रुपए" }
+          - { en: "Fifty rupees", hi: "पचास रुपए" }
+        answer: 1
+      - id: "as-3557"
+        prompt: { en: "When is the new price?", hi: "नया भाव कब से है?" }
+        options:
+          - { en: "Today", hi: "आज" }
+          - { en: "Tomorrow", hi: "कल" }
+          - { en: "Never", hi: "कभी नहीं" }
+        answer: 2

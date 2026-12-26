@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-sports"
+name: "পড়া: খেলাধুলা: খেলা, দল, ম্যাচ আর পদক"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-cricket-talk"
+    title: "বন্ধুরা একটা ক্রিকেট ম্যাচ নিয়ে কথা বলছে"
+    theme: "sports"
+    sentences:
+      - text: "কালি ক্ৰিকেট খেলা হ'ল।"
+        reading: "kāli kriket khelā hol."
+      - text: "আমি জিকিলোঁ।"
+        reading: "āmi zikilum̐."
+      - text: "দলনায়কে বহুত ভাল খেলিলে।"
+        reading: "dôlônāyôke bohut bhāl khelile."
+      - text: "আহক, আকৌ খেলোঁ।"
+        reading: "āhôk, ākôu khelum̐."
+    questions:
+      - id: "as-3744"
+        prompt: { en: "The friends played cricket yesterday.", bn: "বন্ধুরা গতকাল ক্রিকেট খেলেছিল।" }
+        answer: true
+      - id: "as-3745"
+        prompt: { en: "Who won the match?", bn: "ম্যাচটা কে জিতেছে?" }
+        options:
+          - { en: "The speakers", bn: "বক্তারা" }
+          - { en: "The other team", bn: "অন্য দল" }
+          - { en: "Nobody", bn: "কেউ না" }
+        answer: 1
+      - id: "as-3746"
+        prompt: { en: "What do the friends suggest?", bn: "বন্ধুরা কী প্রস্তাব দেয়?" }
+        options:
+          - { en: "To play again", bn: "আবার খেলার" }
+          - { en: "To stop", bn: "থেমে যাওয়ার" }
+          - { en: "To go home", bn: "বাড়ি যাওয়ার" }
+        answer: 1
+  - id: "as-match-report"
+    title: "ম্যাচের ছোট রিপোর্ট"
+    theme: "sports"
+    sentences:
+      - text: "দল আজি ভালকৈ খেলিলে।"
+        reading: "dôl āzi bhālôkôi khelile."
+      - text: "এক গ'ল দিলে।"
+        reading: "ek gol dile."
+      - text: "শেষত আমি জিকিলোঁ।"
+        reading: "xexôt āmi zikilum̐."
+      - text: "প্ৰশিক্ষক খুচীয়া।"
+        reading: "proxikkhôk khusiyā."
+    questions:
+      - id: "as-3747"
+        prompt: { en: "The team played well today.", bn: "দল আজ ভালো খেলেছে।" }
+        answer: true
+      - id: "as-3748"
+        prompt: { en: "How many goals were scored?", bn: "ক'টা গোল হয়েছে?" }
+        options:
+          - { en: "One", bn: "একটা" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Three", bn: "তিনটে" }
+        answer: 1
+      - id: "as-3749"
+        prompt: { en: "How does the coach feel?", bn: "কোচের কেমন লাগছে?" }
+        options:
+          - { en: "Sad", bn: "মন খারাপ" }
+          - { en: "Happy", bn: "খুশি" }
+          - { en: "Angry", bn: "রাগ" }
+        answer: 2

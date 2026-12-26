@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-cinema"
+name: "पढ़ना: सिनेमा: फ़िल्में, कलाकार और परदा"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-after-the-film"
+    title: "दोस्त देखी हुई फ़िल्म की बात करते हैं"
+    theme: "cinema"
+    sentences:
+      - text: "কালি এটা ফিল্ম দেখিলোঁ।"
+        reading: "kāli etā philm dekhilum̐."
+      - text: "নায়ক ভাল আছিল।"
+        reading: "nāyôk bhāl āsil."
+      - text: "কাহিনী দীঘল আছিল।"
+        reading: "kāhini dighôl āsil."
+      - text: "সংলাপ ভাল লাগিল।"
+        reading: "xôṅlāp bhāl lāgil."
+    questions:
+      - id: "as-3595"
+        prompt: { en: "The speaker saw a film yesterday.", hi: "बोलने वाले ने कल एक फ़िल्म देखी।" }
+        answer: true
+      - id: "as-3596"
+        prompt: { en: "What did the speaker think of the hero?", hi: "बोलने वाले को हीरो कैसा लगा?" }
+        options:
+          - { en: "He was good", hi: "वह अच्छा था" }
+          - { en: "He was bad", hi: "वह खराब था" }
+          - { en: "He was missing", hi: "वह था ही नहीं" }
+        answer: 1
+      - id: "as-3597"
+        prompt: { en: "What did the speaker like?", hi: "बोलने वाले को क्या पसंद आया?" }
+        options:
+          - { en: "The dialogue", hi: "संवाद" }
+          - { en: "The ticket", hi: "टिकट" }
+          - { en: "The seat", hi: "सीट" }
+        answer: 1
+  - id: "as-film-review"
+    title: "फ़िल्म की एक छोटी समीक्षा"
+    theme: "cinema"
+    sentences:
+      - text: "এই ফিল্মটো নতুন।"
+        reading: "ei philmôtu notun."
+      - text: "দৃশ্য ধুনীয়া আৰু পৰিচালক ভাল।"
+        reading: "drixy dhuniyā āru porisālôk bhāl."
+      - text: "অভিনেত্ৰীয়ে ভাল অভিনয় কৰিছে।"
+        reading: "ôbhinetriye bhāl ôbhinôy korise."
+      - text: "মই দুটা তাৰা দিম।"
+        reading: "moi dutā tārā dim."
+    questions:
+      - id: "as-3598"
+        prompt: { en: "The film is new.", hi: "फ़िल्म नई है।" }
+        answer: true
+      - id: "as-3599"
+        prompt: { en: "Who is praised for good acting?", hi: "अच्छे अभिनय के लिए किसकी तारीफ़ हुई है?" }
+        options:
+          - { en: "The actress", hi: "अभिनेत्री" }
+          - { en: "The cook", hi: "रसोइया" }
+          - { en: "The driver", hi: "ड्राइवर" }
+        answer: 1
+      - id: "as-3600"
+        prompt: { en: "How many stars does the reviewer give?", hi: "समीक्षा लिखने वाले कितने स्टार देते हैं?" }
+        options:
+          - { en: "One", hi: "एक" }
+          - { en: "Two", hi: "दो" }
+          - { en: "Five", hi: "पाँच" }
+        answer: 2

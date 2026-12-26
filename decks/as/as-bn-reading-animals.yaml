@@ -1,0 +1,38 @@
+schema: 1
+id: "as-bn-reading-animals"
+name: "পড়া: জীবজন্তু"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-zoo-board"
+    title: "চিড়িয়াখানার একটা বোর্ড"
+    theme: "animals"
+    sentences:
+      - text: "বাঘ মাছ খায়।"
+        reading: "bāgh mās khāy."
+      - text: "হাতী কল খায়।"
+        reading: "hāti kôl khāy."
+      - text: "বান্দৰ কল খায়।"
+        reading: "bāndôr kôl khāy."
+    questions:
+      - id: "as-7309"
+        prompt: { en: "The tiger eats fish.", bn: "বাঘ মাছ খায়।" }
+        answer: true
+      - id: "as-7310"
+        prompt: { en: "What does the elephant eat?", bn: "হাতি কী খায়?" }
+        options:
+          - { en: "Bananas", bn: "কলা" }
+          - { en: "Fish", bn: "মাছ" }
+          - { en: "Rice", bn: "ভাত" }
+        answer: 1
+      - id: "as-7311"
+        prompt: { en: "Which animal eats bananas?", bn: "কোন প্রাণী কলা খায়?" }
+        options:
+          - { en: "Tiger", bn: "বাঘ" }
+          - { en: "Monkey", bn: "বানর" }
+          - { en: "Cow", bn: "গোরু" }
+        answer: 2

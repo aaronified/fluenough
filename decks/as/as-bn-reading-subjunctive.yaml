@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-subjunctive"
+name: "পড়া: সে আসুক: ইচ্ছা আর প্রস্তাবের রূপ"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-making-suggestions"
+    title: "বন্ধুদের প্রস্তাব"
+    sentences:
+      - text: "ব'লক বাহিৰলৈ যাওঁ।"
+        reading: "bolôk bāhirôlôi zāum̐."
+      - text: "বৰষুণ নহওক।"
+        reading: "bôroxun nôhôuk."
+      - text: "আহক, চাহ খাওঁ।"
+        reading: "āhôk, sāh khāum̐."
+      - text: "সকলোৱে ভাল থাকক।"
+        reading: "sôkôluwe bhāl thākôk."
+    questions:
+      - id: "as-3312"
+        prompt: { en: "One friend suggests going outside.", bn: "এক বন্ধু বাইরে যাওয়ার প্রস্তাব দেয়।" }
+        answer: true
+      - id: "as-3313"
+        prompt: { en: "What do they want to drink?", bn: "ওরা কী খেতে চায়?" }
+        options:
+          - { en: "Milk", bn: "দুধ" }
+          - { en: "Tea", bn: "চা" }
+          - { en: "Water", bn: "জল" }
+        answer: 2
+      - id: "as-3314"
+        prompt: { en: "What do they wish for everyone?", bn: "ওরা সবার জন্য কী কামনা করে?" }
+        options:
+          - { en: "To be well", bn: "সবাই ভালো থাকুক" }
+          - { en: "To be rich", bn: "সবাই বড়লোক হোক" }
+          - { en: "To sleep", bn: "সবাই ঘুমোক" }
+        answer: 1
+  - id: "as-friendly-advice"
+    title: "পরামর্শ দেওয়া একটা আন্তরিক চিরকুট"
+    sentences:
+      - text: "পানী বেছি খাওক।"
+        reading: "pāni besi khāuk."
+      - text: "ৰাতি সোনকালে শোৱক।"
+        reading: "rāti sunôkāle xuwôk."
+      - text: "ব্যায়াম কৰক।"
+        reading: "byāyām kôrôk."
+      - text: "সুস্থ থাকক।"
+        reading: "xusth thākôk."
+    questions:
+      - id: "as-3315"
+        prompt: { en: "The note advises drinking more water.", bn: "চিরকুটে বেশি করে জল খেতে বলা হয়েছে।" }
+        answer: true
+      - id: "as-3316"
+        prompt: { en: "When should one sleep?", bn: "কখন ঘুমোনো উচিত?" }
+        options:
+          - { en: "Late", bn: "দেরিতে" }
+          - { en: "Early", bn: "তাড়াতাড়ি" }
+          - { en: "At noon", bn: "দুপুরে" }
+        answer: 2
+      - id: "as-3317"
+        prompt: { en: "What does the note say about exercise?", bn: "ব্যায়াম নিয়ে চিরকুটে কী বলা হয়েছে?" }
+        options:
+          - { en: "Do it", bn: "করতে" }
+          - { en: "Stop it", bn: "বন্ধ করতে" }
+          - { en: "Avoid it", bn: "এড়িয়ে চলতে" }
+        answer: 1

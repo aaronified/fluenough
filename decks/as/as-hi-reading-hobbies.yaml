@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-hobbies"
+name: "पढ़ना: शौक़"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-weekend-hobbies"
+    title: "वीकेंड के शौक़"
+    theme: "hobbies"
+    sentences:
+      - text: "মোৰ শখ গীত গোৱা।"
+        reading: "mur xôkh git guwā."
+      - text: "বন্ধু সাঁতুৰে।"
+        reading: "bondhu xām̐ture."
+      - text: "আমি ক্লাবত খেলোঁ।"
+        reading: "āmi klābôt khelum̐."
+      - text: "ৰাতি সংগীত শুনোঁ।"
+        reading: "rāti xoṅgit xunum̐."
+    questions:
+      - id: "as-2826"
+        prompt: { en: "The speaker likes to sing songs.", hi: "बोलने वाले को गाने गाना पसंद है।" }
+        answer: true
+      - id: "as-2827"
+        prompt: { en: "What does the friend do?", hi: "दोस्त क्या करता है?" }
+        options:
+          - { en: "Sings", hi: "गाता है" }
+          - { en: "Swims", hi: "तैरता है" }
+          - { en: "Draws", hi: "चित्र बनाता है" }
+        answer: 2
+      - id: "as-2828"
+        prompt: { en: "Where do \"we\" play?", hi: "\"हम\" कहाँ खेलते हैं?" }
+        options:
+          - { en: "At the club", hi: "क्लब में" }
+          - { en: "At school", hi: "स्कूल में" }
+          - { en: "At home", hi: "घर पर" }
+        answer: 1
+  - id: "as-club-poster"
+    title: "एक क्लब का पोस्टर"
+    theme: "hobbies"
+    sentences:
+      - text: "ক্লাবত নতুন খেল।"
+        reading: "klābôt notun khel."
+      - text: "সাঁতোৰ আৰু ফুটবল।"
+        reading: "xām̐tur āru phutôbôl."
+      - text: "বাদ্য শিকা।"
+        reading: "bādy xikā."
+      - text: "আগ্ৰহ থাকিলে আহিবা।"
+        reading: "āgrôh thākile āhibā."
+    questions:
+      - id: "as-2829"
+        prompt: { en: "The club has new games.", hi: "क्लब में नए खेल हैं।" }
+        answer: true
+      - id: "as-2830"
+        prompt: { en: "What is taught besides games?", hi: "खेलों के अलावा क्या सिखाया जाता है?" }
+        options:
+          - { en: "Cooking", hi: "खाना पकाना" }
+          - { en: "Musical instruments", hi: "वाद्य यंत्र बजाना" }
+          - { en: "Driving", hi: "गाड़ी चलाना" }
+        answer: 2
+      - id: "as-2831"
+        prompt: { en: "Who is invited?", hi: "किसे बुलाया गया है?" }
+        options:
+          - { en: "Those with interest", hi: "जिन्हें रुचि हो" }
+          - { en: "Only children", hi: "सिर्फ़ बच्चों को" }
+          - { en: "Nobody", hi: "किसी को नहीं" }
+        answer: 1

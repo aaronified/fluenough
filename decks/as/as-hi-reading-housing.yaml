@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-housing"
+name: "पढ़ना: घर और किराया"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-renting-a-flat"
+    title: "मकान मालिक से किराए के फ़्लैट के बारे में पूछना"
+    theme: "housing"
+    sentences:
+      - text: "আপোনাৰ ফ্লেটটো ভাড়া দিব নে?"
+        reading: "āpunār phletôtu bhārā dibô ne?"
+      - text: "কোঠা দুটা আছে।"
+        reading: "kuthā dutā āse."
+      - text: "অগ্ৰিম কিমান?"
+        reading: "ôgrim kimān?"
+      - text: "ভাড়া মাহে মাহে।"
+        reading: "bhārā māhe māhe."
+    questions:
+      - id: "as-3812"
+        prompt: { en: "The speaker asks whether a flat is for rent.", hi: "बोलने वाले पूछते हैं कि क्या कोई फ़्लैट किराए पर मिलेगा।" }
+        answer: true
+      - id: "as-3813"
+        prompt: { en: "How many rooms are there?", hi: "कितने कमरे हैं?" }
+        options:
+          - { en: "One", hi: "एक" }
+          - { en: "Two", hi: "दो" }
+          - { en: "Three", hi: "तीन" }
+        answer: 2
+      - id: "as-3814"
+        prompt: { en: "What does the speaker ask about the money?", hi: "बोलने वाले पैसों के बारे में क्या पूछते हैं?" }
+        options:
+          - { en: "The advance", hi: "एडवांस" }
+          - { en: "The colour", hi: "रंग" }
+          - { en: "The age", hi: "उम्र" }
+        answer: 1
+  - id: "as-rental-terms"
+    title: "किराए की शर्तें"
+    theme: "housing"
+    sentences:
+      - text: "ভাড়া প্ৰতি মাহে।"
+        reading: "bhārā proti māhe."
+      - text: "অগ্ৰিম তিনি মাহৰ।"
+        reading: "ôgrim tini māhôr."
+      - text: "পানী নল মালিকৰ।"
+        reading: "pāni nôl mālikôr."
+      - text: "ভাড়াটীয়াই পৰিষ্কাৰ ৰাখিব।"
+        reading: "bhārātiyāi porixkār rākhibô."
+    questions:
+      - id: "as-3815"
+        prompt: { en: "The rent is paid each month.", hi: "किराया हर महीने दिया जाता है।" }
+        answer: true
+      - id: "as-3816"
+        prompt: { en: "How many months of advance are needed?", hi: "कितने महीने का एडवांस चाहिए?" }
+        options:
+          - { en: "One", hi: "एक" }
+          - { en: "Two", hi: "दो" }
+          - { en: "Three", hi: "तीन" }
+        answer: 3
+      - id: "as-3817"
+        prompt: { en: "Who must keep the house clean?", hi: "घर साफ़ किसे रखना है?" }
+        options:
+          - { en: "The owner", hi: "मकान मालिक को" }
+          - { en: "The tenant", hi: "किराएदार को" }
+          - { en: "The neighbour", hi: "पड़ोसी को" }
+        answer: 2

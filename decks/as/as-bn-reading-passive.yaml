@@ -1,0 +1,68 @@
+schema: 1
+id: "as-bn-reading-passive"
+name: "পড়া: করা হয়: কর্মবাচ্য"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-it-was-done"
+    title: "কে করেছে না বলে কী হয়েছে তা বলা"
+    sentences:
+      - text: "কাইলৈ বাটটো সাজা হ'ব।"
+        reading: "kāilôi bātôtu sāzā hobô."
+      - text: "পানী দিয়া হ'ল।"
+        reading: "pāni diyā hol."
+      - text: "ভাত ৰান্ধা হয়।"
+        reading: "bhāt rāndhā hôy."
+      - text: "কাম শেষ হ'ল।"
+        reading: "kām xex hol."
+    questions:
+      - id: "as-3920"
+        prompt: { en: "The road will be decorated tomorrow.", bn: "রাস্তাটা কাল তৈরি করা হবে।" }
+        answer: true
+      - id: "as-3921"
+        prompt: { en: "What was given?", bn: "কী দেওয়া হয়েছে?" }
+        options:
+          - { en: "Water", bn: "জল" }
+          - { en: "Bread", bn: "রুটি" }
+          - { en: "Tea", bn: "চা" }
+        answer: 1
+      - id: "as-3922"
+        prompt: { en: "What is cooked?", bn: "কী রান্না করা হয়?" }
+        options:
+          - { en: "Rice", bn: "ভাত" }
+          - { en: "Fish", bn: "মাছ" }
+          - { en: "Meat", bn: "মাংস" }
+        answer: 1
+  - id: "as-notice-board"
+    title: "ঘোষণা লেখা একটা নোটিস বোর্ড"
+    sentences:
+      - text: "কাইলৈ সভা কৰা হ'ব।"
+        reading: "kāilôi xôbhā kôrā hobô."
+      - text: "প্ৰৱেশ বন্ধ কৰা হ'ল।"
+        reading: "prôwex bôndh kôrā hol."
+      - text: "আবেদন গ্ৰহণ কৰা হয়।"
+        reading: "ābedôn grôhôn kôrā hôy."
+      - text: "কিতাপ ঘৰলৈ লৈ যোৱা হ'ব।"
+        reading: "kitāp ghôrôlôi lôi zuwā hobô."
+    questions:
+      - id: "as-3923"
+        prompt: { en: "A meeting will be held tomorrow.", bn: "কাল একটা সভা হবে।" }
+        answer: true
+      - id: "as-3924"
+        prompt: { en: "What has been closed?", bn: "কী বন্ধ করা হয়েছে?" }
+        options:
+          - { en: "The entrance", bn: "ঢোকার পথ" }
+          - { en: "The window", bn: "জানালা" }
+          - { en: "The road", bn: "রাস্তা" }
+        answer: 1
+      - id: "as-3925"
+        prompt: { en: "What are accepted?", bn: "কী জমা নেওয়া হয়?" }
+        options:
+          - { en: "Applications", bn: "আবেদন" }
+          - { en: "Books", bn: "বই" }
+          - { en: "Money", bn: "টাকা" }
+        answer: 1

@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-news"
+name: "পড়া: খবর: কাগজ, সাংবাদিক, নির্বাচন আর সতর্কতা"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-radio-news"
+    title: "রেডিওর ছোট খবর"
+    theme: "news"
+    sentences:
+      - text: "আজিৰ খবৰ শুনক।"
+        reading: "āzir khôbôr xunôk."
+      - text: "ৰাজধানীত নিৰ্বাচন।"
+        reading: "rāzôdhānit nirbāsôn."
+      - text: "বহুত মানুহে ভোট দিলে।"
+        reading: "bohut mānuhe bhut dile."
+      - text: "কাইলৈ বৰষুণৰ সতৰ্কবাণী।"
+        reading: "kāilôi bôroxunôr xôtôrkôbāni."
+    questions:
+      - id: "as-3267"
+        prompt: { en: "The news is about an election.", bn: "খবরটা একটা নির্বাচন নিয়ে।" }
+        answer: true
+      - id: "as-3268"
+        prompt: { en: "Where is the election?", bn: "নির্বাচন কোথায়?" }
+        options:
+          - { en: "In the capital", bn: "রাজধানীতে" }
+          - { en: "In the village", bn: "গ্রামে" }
+          - { en: "In the forest", bn: "জঙ্গলে" }
+        answer: 1
+      - id: "as-3269"
+        prompt: { en: "What is the warning about?", bn: "কীসের সতর্কতা দেওয়া হয়েছে?" }
+        options:
+          - { en: "Heat", bn: "গরম" }
+          - { en: "Rain", bn: "বৃষ্টি" }
+          - { en: "Snow", bn: "তুষারপাত" }
+        answer: 2
+  - id: "as-headline-list"
+    title: "খবরের কাগজের শিরোনামের তালিকা"
+    theme: "news"
+    sentences:
+      - text: "শিৰোনাম এক: নতুন সেতু।"
+        reading: "xirunām ek: notun setu."
+      - text: "শিৰোনাম দুই: বৰষুণ বহুত।"
+        reading: "xirunām dui: bôroxun bohut."
+      - text: "শিৰোনাম তিনি: খেল জয়।"
+        reading: "xirunām tini: khel zôy."
+      - text: "শিৰোনাম চাৰি: নতুন বিদ্যালয়।"
+        reading: "xirunām sāri: notun bidyālôy."
+    questions:
+      - id: "as-3270"
+        prompt: { en: "The first headline is about a new bridge.", bn: "প্রথম শিরোনামটা একটা নতুন সেতু নিয়ে।" }
+        answer: true
+      - id: "as-3271"
+        prompt: { en: "Which headline is about a win?", bn: "জেতার খবর কোন শিরোনামে?" }
+        options:
+          - { en: "One", bn: "এক" }
+          - { en: "Two", bn: "দুই" }
+          - { en: "Three", bn: "তিন" }
+        answer: 3
+      - id: "as-3272"
+        prompt: { en: "What is the fourth headline about?", bn: "চতুর্থ শিরোনামটা কী নিয়ে?" }
+        options:
+          - { en: "A new school", bn: "একটা নতুন স্কুল" }
+          - { en: "A new road", bn: "একটা নতুন রাস্তা" }
+          - { en: "A new car", bn: "একটা নতুন গাড়ি" }
+        answer: 1

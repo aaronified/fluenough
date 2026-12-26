@@ -1,0 +1,70 @@
+schema: 1
+id: "as-bn-reading-environment"
+name: "পড়া: পরিবেশ: বাতাস, দূষণ, বর্জ্য আর যত্ন"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-floods-and-embankments"
+    title: "পড়শিরা নদী নিয়ে কথা বলছেন"
+    theme: "environment"
+    sentences:
+      - text: "নদীত বহুত বৰষুণ।"
+        reading: "nodit bohut bôroxun."
+      - text: "বান আহিব পাৰে।"
+        reading: "bān āhibô pāre."
+      - text: "বান্ধত বালি লাগিব।"
+        reading: "bāndhôt bāli lāgibô."
+      - text: "আমি সকলো মিলি সাজিম।"
+        reading: "āmi sôkôlu mili xāzim."
+    questions:
+      - id: "as-3511"
+        prompt: { en: "The neighbours talk about rain on the river.", bn: "পড়শিরা নদীতে বৃষ্টির কথা বলছেন।" }
+        answer: true
+      - id: "as-3512"
+        prompt: { en: "What is needed for the embankment?", bn: "বাঁধের জন্য কী লাগবে?" }
+        options:
+          - { en: "Sand", bn: "বালি" }
+          - { en: "Paper", bn: "কাগজ" }
+          - { en: "Glass", bn: "কাচ" }
+        answer: 1
+      - id: "as-3513"
+        prompt: { en: "What will the neighbours do together?", bn: "পড়শিরা মিলে কী করবেন?" }
+        options:
+          - { en: "Sleep", bn: "ঘুমোবেন" }
+          - { en: "Build", bn: "বানাবেন" }
+          - { en: "Leave", bn: "চলে যাবেন" }
+        answer: 2
+  - id: "as-clean-up-notice"
+    title: "পাড়া পরিষ্কার করার নোটিস"
+    theme: "environment"
+    sentences:
+      - text: "কাইলৈ সকলো মিলি পৰিষ্কাৰ কৰিম।"
+        reading: "kāilôi sôkôlu mili porixkār korim."
+      - text: "আবৰ্জনা পেলাব নালাগে।"
+        reading: "ābôrzônā pelābô nālāge."
+      - text: "বৰ্জ্য ঠিকমতে ৰাখক।"
+        reading: "bôrzy thikômôte rākhôk."
+      - text: "আহক, সহায় কৰক।"
+        reading: "āhôk, xôhāy kôrôk."
+    questions:
+      - id: "as-3514"
+        prompt: { en: "The clean-up is tomorrow.", bn: "পরিষ্কার অভিযান কাল।" }
+        answer: true
+      - id: "as-3515"
+        prompt: { en: "What should not be thrown away?", bn: "কী ফেলা উচিত নয়?" }
+        options:
+          - { en: "Rubbish", bn: "আবর্জনা" }
+          - { en: "Nothing", bn: "কিছুই না" }
+          - { en: "Water", bn: "জল" }
+        answer: 1
+      - id: "as-3516"
+        prompt: { en: "What does the notice ask people to do?", bn: "নোটিসে লোকেদের কী করতে বলা হয়েছে?" }
+        options:
+          - { en: "Leave", bn: "চলে যেতে" }
+          - { en: "Help", bn: "সাহায্য করতে" }
+          - { en: "Sleep", bn: "ঘুমোতে" }
+        answer: 2

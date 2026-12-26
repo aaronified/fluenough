@@ -1,0 +1,68 @@
+schema: 1
+id: "as-hi-reading-subjunctive"
+name: "पढ़ना: वह आए: इच्छा और सुझाव वाले रूप"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-making-suggestions"
+    title: "दोस्त सुझाव देते हैं"
+    sentences:
+      - text: "ব'লক বাহিৰলৈ যাওঁ।"
+        reading: "bolôk bāhirôlôi zāum̐."
+      - text: "বৰষুণ নহওক।"
+        reading: "bôroxun nôhôuk."
+      - text: "আহক, চাহ খাওঁ।"
+        reading: "āhôk, sāh khāum̐."
+      - text: "সকলোৱে ভাল থাকক।"
+        reading: "sôkôluwe bhāl thākôk."
+    questions:
+      - id: "as-3312"
+        prompt: { en: "One friend suggests going outside.", hi: "एक दोस्त बाहर चलने का सुझाव देता है।" }
+        answer: true
+      - id: "as-3313"
+        prompt: { en: "What do they want to drink?", hi: "वे क्या पीना चाहते हैं?" }
+        options:
+          - { en: "Milk", hi: "दूध" }
+          - { en: "Tea", hi: "चाय" }
+          - { en: "Water", hi: "पानी" }
+        answer: 2
+      - id: "as-3314"
+        prompt: { en: "What do they wish for everyone?", hi: "वे सबके लिए क्या कामना करते हैं?" }
+        options:
+          - { en: "To be well", hi: "सब अच्छे रहें" }
+          - { en: "To be rich", hi: "सब अमीर हों" }
+          - { en: "To sleep", hi: "सब सो जाएँ" }
+        answer: 1
+  - id: "as-friendly-advice"
+    title: "सलाह वाला एक दोस्ताना नोट"
+    sentences:
+      - text: "পানী বেছি খাওক।"
+        reading: "pāni besi khāuk."
+      - text: "ৰাতি সোনকালে শোৱক।"
+        reading: "rāti sunôkāle xuwôk."
+      - text: "ব্যায়াম কৰক।"
+        reading: "byāyām kôrôk."
+      - text: "সুস্থ থাকক।"
+        reading: "xusth thākôk."
+    questions:
+      - id: "as-3315"
+        prompt: { en: "The note advises drinking more water.", hi: "नोट में ज़्यादा पानी पीने की सलाह दी गई है।" }
+        answer: true
+      - id: "as-3316"
+        prompt: { en: "When should one sleep?", hi: "कब सोना चाहिए?" }
+        options:
+          - { en: "Late", hi: "देर से" }
+          - { en: "Early", hi: "जल्दी" }
+          - { en: "At noon", hi: "दोपहर को" }
+        answer: 2
+      - id: "as-3317"
+        prompt: { en: "What does the note say about exercise?", hi: "नोट में व्यायाम के बारे में क्या कहा गया है?" }
+        options:
+          - { en: "Do it", hi: "करें" }
+          - { en: "Stop it", hi: "बंद कर दें" }
+          - { en: "Avoid it", hi: "इससे बचें" }
+        answer: 1

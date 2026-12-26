@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-geography"
+name: "पढ़ना: भूगोल: दुनिया, नक़्शे और जगहें"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-where-in-india"
+    title: "भारत में कहाँ"
+    theme: "geography"
+    sentences:
+      - text: "অসম ভাৰতৰ পূবত।"
+        reading: "ôxôm bhārôtôr pubôt."
+      - text: "গৌহাটী অসমত।"
+        reading: "gôuhāti ôxômôt."
+      - text: "বহুত নদী আছে।"
+        reading: "bohut nodi āse."
+      - text: "পাহাৰ পশ্চিমত।"
+        reading: "pāhār poxsimôt."
+    questions:
+      - id: "as-3155"
+        prompt: { en: "Assam is in the east of India.", hi: "असम भारत के पूर्व में है।" }
+        answer: true
+      - id: "as-3156"
+        prompt: { en: "Where is Guwahati?", hi: "गुवाहाटी कहाँ है?" }
+        options:
+          - { en: "In Assam", hi: "असम में" }
+          - { en: "In Bengal", hi: "बंगाल में" }
+          - { en: "In Bhutan", hi: "भूटान में" }
+        answer: 1
+      - id: "as-3157"
+        prompt: { en: "What is there in many places?", hi: "वहाँ किसकी भरमार है?" }
+        options:
+          - { en: "Rivers", hi: "नदियाँ" }
+          - { en: "Deserts", hi: "रेगिस्तान" }
+          - { en: "Seas", hi: "समुद्र" }
+        answer: 1
+  - id: "as-assamese-region-map"
+    title: "नक़्शे का कैप्शन: असमिया कहाँ बोली जाती है"
+    theme: "geography"
+    sentences:
+      - text: "অসমীয়া ভাষা অসমত কথা হয়।"
+        reading: "ôxomiyā bhāxā ôxômôt kôthā hôy."
+      - text: "এইটো অঞ্চল ব্ৰহ্মপুত্ৰৰ পাৰত।"
+        reading: "eitu ônsôl brôhmoputrôr pārôt."
+      - text: "বহুত গাঁও আছে।"
+        reading: "bohut gām̐o āse."
+      - text: "মানচিত্ৰত সীমা দেখা।"
+        reading: "mānositrôt simā dekhā."
+    questions:
+      - id: "as-3158"
+        prompt: { en: "Assamese is spoken in Assam.", hi: "असमिया असम में बोली जाती है।" }
+        answer: true
+      - id: "as-3159"
+        prompt: { en: "What is near the region?", hi: "इस इलाके के पास क्या है?" }
+        options:
+          - { en: "The Brahmaputra", hi: "ब्रह्मपुत्र" }
+          - { en: "The desert", hi: "रेगिस्तान" }
+          - { en: "The ocean", hi: "महासागर" }
+        answer: 1
+      - id: "as-3160"
+        prompt: { en: "What should you look at on the map?", hi: "नक़्शे पर क्या देखना चाहिए?" }
+        options:
+          - { en: "The colour", hi: "रंग" }
+          - { en: "The border", hi: "सीमा" }
+          - { en: "The sun", hi: "सूरज" }
+        answer: 2

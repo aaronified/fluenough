@@ -1,0 +1,68 @@
+schema: 1
+id: "as-hi-reading-conjunctive"
+name: "पढ़ना: एक के बाद एक काम: पूर्वकालिक क्रिया"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-what-i-did-today"
+    title: "आज मैंने क्या किया"
+    sentences:
+      - text: "মই উঠি চাহ খাওঁ।"
+        reading: "moi uthi sāh khāum̐."
+      - text: "তাৰ পাছত কিতাপ পঢ়ি শোৱা।"
+        reading: "tār pāsôt kitāp porhi xuwā."
+      - text: "মই বজাৰলৈ গৈ কিনোঁ।"
+        reading: "moi bôzārôlôi gôi kinum̐."
+      - text: "ৰাতি শুই উঠোঁ।"
+        reading: "rāti xui uthum̐."
+    questions:
+      - id: "as-3054"
+        prompt: { en: "The speaker drinks tea after getting up.", hi: "बोलने वाले उठकर चाय पीते हैं।" }
+        answer: true
+      - id: "as-3055"
+        prompt: { en: "What does the speaker do after reading?", hi: "बोलने वाले पढ़ने के बाद क्या करते हैं?" }
+        options:
+          - { en: "Eats", hi: "खाते हैं" }
+          - { en: "Sleeps", hi: "सोते हैं" }
+          - { en: "Runs", hi: "दौड़ते हैं" }
+        answer: 2
+      - id: "as-3056"
+        prompt: { en: "Where does the speaker go to buy things?", hi: "बोलने वाले चीज़ें खरीदने कहाँ जाते हैं?" }
+        options:
+          - { en: "The market", hi: "बाज़ार" }
+          - { en: "The school", hi: "स्कूल" }
+          - { en: "The hills", hi: "पहाड़" }
+        answer: 1
+  - id: "as-travel-diary"
+    title: "सफ़र की डायरी"
+    sentences:
+      - text: "আমি ৰেলত উঠি গৈ আহিলো।"
+        reading: "āmi relôt uthi gôi āhilu."
+      - text: "বাটত খাই আহিলো।"
+        reading: "bātôt khāi āhilu."
+      - text: "গৌহাটীত নামি হোটেললৈ গ'লো।"
+        reading: "gôuhātit nāmi hutelôlôi golu."
+      - text: "তাত শুই থাকিলো।"
+        reading: "tāt xui thākilu."
+    questions:
+      - id: "as-3057"
+        prompt: { en: "The travellers went by train.", hi: "यात्री ट्रेन से गए।" }
+        answer: true
+      - id: "as-3058"
+        prompt: { en: "Where did they go after getting down in Guwahati?", hi: "गुवाहाटी में उतरकर वे कहाँ गए?" }
+        options:
+          - { en: "A hotel", hi: "होटल" }
+          - { en: "A school", hi: "स्कूल" }
+          - { en: "A temple", hi: "मंदिर" }
+        answer: 1
+      - id: "as-3059"
+        prompt: { en: "What did they do at the hotel?", hi: "उन्होंने होटल में क्या किया?" }
+        options:
+          - { en: "Ate", hi: "खाना खाया" }
+          - { en: "Slept", hi: "सोए" }
+          - { en: "Sang", hi: "गाना गाया" }
+        answer: 2

@@ -1,0 +1,70 @@
+schema: 1
+id: "as-hi-reading-emergencies"
+name: "पढ़ना: इमरजेंसी: दुर्घटना, आग, मदद और सुरक्षा"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-calling-for-help"
+    title: "दुर्घटना के बाद मदद के लिए फ़ोन"
+    theme: "emergencies"
+    sentences:
+      - text: "হেল্প! এটা দুৰ্ঘটনা হ'ল।"
+        reading: "help! etā durghôtônā hol."
+      - text: "এজন মানুহ আহত।"
+        reading: "ezôn mānuh āhôt."
+      - text: "অ্যাম্বুলেন্স আনিবা।"
+        reading: "embulenx ānibā."
+      - text: "মই বাটত আছোঁ।"
+        reading: "moi bātôt āsum̐."
+    questions:
+      - id: "as-3838"
+        prompt: { en: "There has been an accident.", hi: "एक दुर्घटना हुई है।" }
+        answer: true
+      - id: "as-3839"
+        prompt: { en: "What is needed?", hi: "किस चीज़ की ज़रूरत है?" }
+        options:
+          - { en: "An ambulance", hi: "एम्बुलेंस" }
+          - { en: "A bus", hi: "बस" }
+          - { en: "A ticket", hi: "टिकट" }
+        answer: 1
+      - id: "as-3840"
+        prompt: { en: "Where is the speaker?", hi: "बोलने वाले कहाँ हैं?" }
+        options:
+          - { en: "At home", hi: "घर पर" }
+          - { en: "On the road", hi: "रास्ते में" }
+          - { en: "At school", hi: "स्कूल में" }
+        answer: 2
+  - id: "as-safety-notice"
+    title: "एक इमारत में सुरक्षा की सूचना"
+    theme: "emergencies"
+    sentences:
+      - text: "জুইৰ সময়ত লিফ্ট ব্যৱহাৰ নকৰিব।"
+        reading: "zuir xômôyôt lipht byôwôhār nôkoribô."
+      - text: "চিৰিৰে নামিব।"
+        reading: "sirire nāmibô."
+      - text: "বিপদ হ'লে জৰুৰী নম্বৰত ফোন কৰক।"
+        reading: "bipôd hole zoruri nômbôrôt phon kôrôk."
+      - text: "নিৰাপত্তা প্ৰথম।"
+        reading: "nirāpôttā prôthôm."
+    questions:
+      - id: "as-3841"
+        prompt: { en: "In a fire, the lift should be used.", hi: "आग लगने पर लिफ़्ट का इस्तेमाल करना चाहिए।" }
+        answer: false
+      - id: "as-3842"
+        prompt: { en: "How should people go down?", hi: "लोगों को नीचे कैसे उतरना चाहिए?" }
+        options:
+          - { en: "By the stairs", hi: "सीढ़ियों से" }
+          - { en: "By the window", hi: "खिड़की से" }
+          - { en: "By jumping", hi: "कूदकर" }
+        answer: 1
+      - id: "as-3843"
+        prompt: { en: "What comes first?", hi: "सबसे पहले क्या आता है?" }
+        options:
+          - { en: "Speed", hi: "रफ़्तार" }
+          - { en: "Safety", hi: "सुरक्षा" }
+          - { en: "Money", hi: "पैसा" }
+        answer: 2

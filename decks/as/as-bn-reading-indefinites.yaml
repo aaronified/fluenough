@@ -1,0 +1,67 @@
+schema: 1
+id: "as-bn-reading-indefinites"
+name: "পড়া: কেউ, কিছু, কোথাও: অনির্দিষ্ট সর্বনাম"
+kind: "reading"
+language: { code: "as", iso639_3: "asm", name: "Assamese", script: "bengali", tts: "as-IN", icon: "অ" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+tags: ["unreviewed"]
+passages:
+  - id: "as-someone-somewhere"
+    title: "কেউ, কিছু আর কোথাও নিয়ে কথা"
+    sentences:
+      - text: "কোনোবা ইয়াত আছে।"
+        reading: "kunubā iyāt āse."
+      - text: "মোৰ কিবা লাগে।"
+        reading: "mur kibā lāge."
+      - text: "কতোবা যাবলৈ লাগে।"
+        reading: "kôtubā zābôôlôi lāge."
+      - text: "কেতিয়াবা আহিবা।"
+        reading: "ketiyābā āhibā."
+    questions:
+      - id: "as-3787"
+        prompt: { en: "Someone is here.", bn: "কেউ একজন এখানে আছে।" }
+        answer: true
+      - id: "as-3788"
+        prompt: { en: "What does the speaker need?", bn: "বক্তার কী দরকার?" }
+        options:
+          - { en: "Something", bn: "কিছু একটা" }
+          - { en: "Nothing", bn: "কিছুই না" }
+          - { en: "Money", bn: "টাকা" }
+        answer: 1
+      - id: "as-3789"
+        prompt: { en: "When will the other person come?", bn: "অন্যজন কখন আসবেন?" }
+        options:
+          - { en: "Never", bn: "কখনও না" }
+          - { en: "Sometime", bn: "কোনও এক সময়" }
+          - { en: "Yesterday", bn: "গতকাল" }
+        answer: 2
+  - id: "as-lost-property-notice"
+    title: "কারও হারানো জিনিস নিয়ে নোটিস"
+    sentences:
+      - text: "কোনোবাই এটা বেগ হেৰুৱাইছে।"
+        reading: "kunubāi etā beg heruwāise."
+      - text: "বেগত কিবা আছে।"
+        reading: "begôt kibā āse."
+      - text: "কোনেও দেখিছে নেকি?"
+        reading: "kuneu dekhise neki?"
+      - text: "ক'তো পাইছে নেকি?"
+        reading: "kotu pāise neki?"
+    questions:
+      - id: "as-3790"
+        prompt: { en: "Someone lost a bag.", bn: "কেউ একটা ব্যাগ হারিয়েছে।" }
+        answer: true
+      - id: "as-3791"
+        prompt: { en: "Is there something in the bag?", bn: "ব্যাগে কি কিছু আছে?" }
+        options:
+          - { en: "Yes", bn: "হ্যাঁ" }
+          - { en: "No", bn: "না" }
+        answer: 1
+      - id: "as-3792"
+        prompt: { en: "What does the notice ask?", bn: "নোটিসে কী জানতে চাওয়া হয়েছে?" }
+        options:
+          - { en: "Whether anyone has seen the bag", bn: "কেউ ব্যাগটা দেখেছে কি না" }
+          - { en: "Whether anyone wants the bag", bn: "কেউ ব্যাগটা চায় কি না" }
+          - { en: "Whether the bag is for sale", bn: "ব্যাগটা বিক্রি হবে কি না" }
+        answer: 1
