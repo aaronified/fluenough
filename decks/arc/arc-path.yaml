@@ -35,11 +35,13 @@ language: "arc"
 description: "Aramaic (Imperial), the administrative language of the Persian empire: the planned path to B1. Written so far: the phrasebook, the first words and 21 word units taken from Wiktionary."
 genders: ["m", "f"]
 levels: { A1: 400, A2: 600, B1: 900 }
-alphabet: []
+alphabet: ["arc-script-letters", "arc-script-final-forms"]
 units:
   - decks: ["arc-phrasebook", "arc-first-words", "*"]
     words: 30
-  - planned: { id: "arc-sound-differences", grammar: ["sound-differences", "vowel-length"] }
+  - decks: ["arc-grammar-sound-differences", "arc-grammar-vowel-length"]
+    grammar: ["sound-differences", "vowel-length"]
+    words: 0
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short passage in Imperial Aramaic showing sound differences, vowel length, read aloud" } }
     reading_passages:
@@ -68,12 +70,14 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short passage in Imperial Aramaic on the theme numbers 1 to 20, read aloud" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Imperial Aramaic on the theme numbers 1 to 20" } }
-  - planned: { id: "arc-script-letters", grammar: ["square-script-letters"] }
+  - decks: ["arc-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short passage in Imperial Aramaic showing square script letters, read aloud" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Imperial Aramaic showing square script letters" } }
-  - planned: { id: "arc-script-final-forms", grammar: ["final-forms"] }
+  - decks: ["arc-script-final-forms"]
+    words: 0
     listening_passages:
       - { id: "script-final-forms-heard", text: { "en": "A short passage in Imperial Aramaic showing final forms, read aloud" } }
     reading_passages:
@@ -102,7 +106,9 @@ units:
       - { id: "quantities-heard", text: { "en": "A short passage in Imperial Aramaic on the theme quantities, read aloud" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Imperial Aramaic on the theme quantities" } }
-  - planned: { id: "arc-grammar-roots", grammar: ["root-and-pattern"] }
+  - decks: ["arc-grammar-root-and-pattern"]
+    grammar: ["root-and-pattern"]
+    words: 0
     listening_passages:
       - { id: "grammar-roots-heard", text: { "en": "A short passage in Imperial Aramaic showing root and pattern, read aloud" } }
     reading_passages:
@@ -131,7 +137,9 @@ units:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Imperial Aramaic on the theme more verbs, read aloud" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Imperial Aramaic on the theme more verbs" } }
-  - planned: { id: "arc-grammar-gender-agreement", grammar: ["gender-agreement"] }
+  - decks: ["arc-grammar-gender-agreement"]
+    grammar: ["gender-agreement"]
+    words: 0
     listening_passages:
       - { id: "grammar-gender-agreement-heard", text: { "en": "A short passage in Imperial Aramaic showing gender agreement, read aloud" } }
     reading_passages:
@@ -154,7 +162,9 @@ units:
       - { id: "food-heard", text: { "en": "A short passage in Imperial Aramaic on the theme food, read aloud" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Imperial Aramaic on the theme food" } }
-  - planned: { id: "arc-grammar-nominal-sentences", grammar: ["nominal-sentences"] }
+  - decks: ["arc-grammar-nominal-sentences"]
+    grammar: ["nominal-sentences"]
+    words: 0
     listening_passages:
       - { id: "grammar-nominal-sentences-heard", text: { "en": "A short passage in Imperial Aramaic showing nominal sentences, read aloud" } }
     reading_passages:
@@ -182,7 +192,9 @@ units:
       - { id: "things-heard", text: { "en": "A short passage in Imperial Aramaic on the theme things, read aloud" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Imperial Aramaic on the theme things" } }
-  - planned: { id: "arc-grammar-present", grammar: ["present-tense"] }
+  - decks: ["arc-grammar-present-tense"]
+    grammar: ["present-tense"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Imperial Aramaic showing present tense, read aloud" } }
     reading_passages:

@@ -1,0 +1,36 @@
+"schema": 1
+"id": "enm-en-grammar-present-tense"
+"kind": "layer"
+"core": "enm-grammar-present-tense"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "The present tense"
+"description": "The present tense of ten verbs you know, from Wiktionary's conjugation tables. Any of the listed forms is accepted. Not yet checked by a medievalist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "The present tense"
+  "slot_name": "person"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "1sg": "I (first person)"
+    "2sg": "you, one person (second person)"
+    "3sg": "he, she or it (third person)"
+    "pl": "we, you (several) or they"
+  "entries":
+    "loven": "to love"
+    "speken": "to speak"
+    "maken": "to make"
+    "comen": "to come"
+    "seen": "to see"
+    "taken": "to take"
+    "drynken": "to drink"
+    "eten": "to eat"
+    "helpen": "to help"
+    "lernen": "to learn"
+  "notes": "Wikipedia: the usual endings are -e (I), -est (thou), -eth or -eþ (he, she, it) and -en or -e (plural). Northern speech used -es for the third person and the plural; southern speech kept -eth in the plural."

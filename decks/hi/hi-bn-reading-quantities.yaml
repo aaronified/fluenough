@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-quantities"
+name: "পড়া: কতটা আর কটা"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "কেনাকাটা আর রান্না নিয়ে দুটো ছোট লেখা, এই ইউনিটের কতটা আর কটা বলার শব্দ দিয়ে। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-at-the-grocers"
+    title: "মুদির দোকানে"
+    theme: "quantities"
+    sentences:
+      - text: "आपको कितना आलू चाहिए?"
+        reading: "āpkō kitnā ālū cāhiē?"
+        ipa: "aːpkoː kɪt̪naː aːluː tʃaːɦɪeː"
+      - text: "मुझे दो किलो आलू चाहिए।"
+        reading: "mujhē dō kilō ālū cāhiē."
+        ipa: "mʊdʒʱeː d̪oː kɪloː aːluː tʃaːɦɪeː"
+      - text: "और कुछ?"
+        reading: "aur kuch?"
+        ipa: "ɔːr kʊtʃʰ"
+      - text: "हाँ, एक लीटर दूध भी दीजिए।"
+        reading: "hām̐, ēk līṭar dūdh bhī dījiē."
+        ipa: "ɦãː eːk liːʈər d̪uːd̪ʱ bʱiː d̪iːdʒɪeː"
+    questions:
+      - id: "hi-0890"
+        prompt: { en: "How many kilos of potatoes does the customer want?", bn: "ক্রেতা কত কিলো আলু চান?" }
+        options:
+          - { en: "Half a kilo", bn: "আধ কিলো" }
+          - { en: "Two kilos", bn: "দু কিলো" }
+        answer: 2
+      - id: "hi-0891"
+        prompt: { en: "What else does the customer buy?", bn: "ক্রেতা আর কী কেনেন?" }
+        options:
+          - { en: "Milk", bn: "দুধ" }
+          - { en: "Tea", bn: "চা" }
+        answer: 1
+  - id: "hi-recipe-amounts"
+    title: "রেসিপির মাপ"
+    theme: "quantities"
+    sentences:
+      - text: "दो कप चावल लीजिए।"
+        reading: "dō kap cāval lījiē."
+        ipa: "d̪oː kəp tʃaːʋəl liːdʒɪeː"
+      - text: "एक चम्मच नमक डालिए।"
+        reading: "ēk cammac namak ḍāliē."
+        ipa: "eːk tʃəmmətʃ nəmək ɖaːlɪeː"
+      - text: "थोड़ा पानी डालिए।"
+        reading: "thōṛā pānī ḍāliē."
+        ipa: "t̪ʰoːɽaː paːniː ɖaːlɪeː"
+      - text: "आधा किलो टमाटर काफ़ी है।"
+        reading: "ādhā kilō ṭamāṭar kāfī hai."
+        ipa: "aːd̪ʱaː kɪloː ʈəmaːʈər kaːfiː ɦɛː"
+    questions:
+      - id: "hi-0892"
+        prompt: { en: "How many cups of rice does the recipe need?", bn: "রেসিপিতে কত কাপ চাল লাগে?" }
+        options:
+          - { en: "Two", bn: "দু কাপ" }
+          - { en: "Ten", bn: "দশ কাপ" }
+        answer: 1
+      - id: "hi-0893"
+        prompt: { en: "How much water is added?", bn: "কতটা জল দেওয়া হয়?" }
+        options:
+          - { en: "A little", bn: "অল্প" }
+          - { en: "A litre", bn: "এক লিটার" }
+        answer: 1

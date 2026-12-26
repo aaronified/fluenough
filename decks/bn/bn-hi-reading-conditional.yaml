@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-conditional"
+name: "पढ़ना: अगर"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "मौसम पर टिकी योजनाएँ और देर से चल रही ट्रेन के बारे में एक छोटा संदेश। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-rain-plans"
+    title: "बारिश हुई तो क्या करेंगे"
+    theme: "weather"
+    sentences:
+      - text: "বৃষ্টি হলে আমরা বাড়িতে থাকব।"
+        reading: "briśṭi hôle āmorā bāṛite thākob."
+        ipa: "briʃʈi ɦɔle amora baɽit̪e t̪ʰakob"
+      - text: "বৃষ্টি থামলে আমরা হাঁটতে যাব।"
+        reading: "briśṭi thāmole āmorā hām̐ṭote jāb."
+        ipa: "briʃʈi t̪ʰamole amora ɦãʈot̪e dʒab"
+      - text: "না থামলে আমরা সিনেমায় যাব।"
+        reading: "nā thāmole āmorā sinemāy jāb."
+        ipa: "na t̪ʰamole amora sinemaj dʒab"
+      - text: "বাবা না গেলে আমি একা যাব।"
+        reading: "bābā nā gele āmi ekā jāb."
+        ipa: "baba na ɡele ami eka dʒab"
+      - text: "তোমরা এলে আমরা সবাই খুশি হব।"
+        reading: "tomorā ele āmorā sôbāi khuśi hôb."
+        ipa: "t̪omora ele amora sɔbai kʰuʃi ɦɔb"
+    questions:
+      - id: "bn-3028"
+        prompt: { en: "The plans depend on the weather.", hi: "योजनाएँ मौसम पर टिकी हैं।" }
+        answer: true
+      - id: "bn-3029"
+        prompt: { en: "What happens if it rains?", hi: "बारिश हुई तो क्या होगा?" }
+        options:
+          - { en: "They stay at home", hi: "वे घर पर रहेंगे" }
+          - { en: "They go to the cinema", hi: "वे सिनेमा जाएँगे" }
+        answer: 1
+      - id: "bn-3030"
+        prompt: { en: "What happens if the rain stops?", hi: "बारिश रुक गई तो क्या होगा?" }
+        options:
+          - { en: "They go for a walk", hi: "वे टहलने जाएँगे" }
+          - { en: "They sleep", hi: "वे सो जाएँगे" }
+        answer: 1
+  - id: "bn-late-train"
+    title: "एक संदेश: लेट ट्रेन"
+    theme: "weather"
+    sentences:
+      - text: "ট্রেন দেরি করলে আমাকে ফোন করো।"
+        reading: "ṭren deri kôrole āmāke phon kôro."
+        ipa: "ʈren d̪eri kɔrole amake pʰon kɔro"
+      - text: "আমি স্টেশনে অপেক্ষা করব।"
+        reading: "āmi sṭeśone ôpekkhā kôrob."
+        ipa: "ami sʈeʃone ɔpekkʰa kɔrob"
+      - text: "তুমি এলে আমরা বাড়ি যাব।"
+        reading: "tumi ele āmorā bāṛi jāb."
+        ipa: "t̪umi ele amora baɽi dʒab"
+      - text: "না এলে আমি একা যাব।"
+        reading: "nā ele āmi ekā jāb."
+        ipa: "na ele ami eka dʒab"
+      - text: "ধন্যবাদ।"
+        reading: "dhonnobād."
+        ipa: "d̪ʱonnobad̪"
+    questions:
+      - id: "bn-3031"
+        prompt: { en: "If the train is late, the writer asks to be called.", hi: "लिखने वाला कहता है कि ट्रेन लेट हो तो फ़ोन करना।" }
+        answer: true
+      - id: "bn-3032"
+        prompt: { en: "Where will the writer wait?", hi: "लिखने वाला कहाँ इंतज़ार करेगा?" }
+        options:
+          - { en: "At the station", hi: "स्टेशन पर" }
+          - { en: "At home", hi: "घर पर" }
+        answer: 1
+      - id: "bn-3033"
+        prompt: { en: "If the friend does not come, what will the writer do?", hi: "दोस्त न आया तो लिखने वाला क्या करेगा?" }
+        options:
+          - { en: "Go alone", hi: "अकेले चला जाएगा" }
+          - { en: "Stay at the station", hi: "स्टेशन पर ही रुकेगा" }
+        answer: 1

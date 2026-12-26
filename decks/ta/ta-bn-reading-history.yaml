@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-bn-reading-history"
+name: "পড়া: ইতিহাস"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ইতিহাসের শব্দ দিয়ে লেখা জাদুঘরের ছোট একটা কার্ড। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-museum-card"
+    title: "জাদুঘরের কার্ড"
+    sentences:
+      - text: "இது ஒரு பழைய நாணயம்."
+        reading: "itu oru paḻaiya nāṇayam."
+        ipa: "it̪u oɾu paɻaija naːɳajam"
+      - text: "இதில் ஒரு ராஜா படம் இருக்கிறது."
+        reading: "itil oru rājā paṭam irukkiṟatu."
+        ipa: "it̪il oɾu ɾaːdʒaː paʈam iɾukkirat̪u"
+      - text: "இங்கே கல்வெட்டும் வாளும் உண்டு."
+        reading: "iṅkē kalveṭṭum vāḷum uṇṭu."
+        ipa: "iŋkeː kalʋeʈʈum ʋaːɭum uɳʈu"
+      - text: "நாணயத்தைத் தொட வேண்டாம்."
+        reading: "nāṇayattait toṭa vēṇṭām."
+        ipa: "naːɳajat̪t̪ait̪ t̪oʈa ʋeːɳʈaːm"
+      - text: "புகைப்படம் எடுக்கலாம்."
+        reading: "pukaippaṭam eṭukkalām."
+        ipa: "pukaippaʈam eʈukkalaːm"
+    questions:
+      - id: "ta-5246"
+        prompt: { en: "What does the first line say the object is?", bn: "প্রথম লাইন অনুযায়ী জিনিসটা কী?" }
+        options:
+          - { en: "An old coin", bn: "একটা পুরনো মুদ্রা" }
+          - { en: "A sword", bn: "একটা তলোয়ার" }
+          - { en: "A palm-leaf manuscript", bn: "একটা তালপাতার পুঁথি" }
+        answer: 1
+      - id: "ta-5247"
+        prompt: { en: "What is shown on it?", bn: "সেটার গায়ে কী দেখা যায়?" }
+        options:
+          - { en: "A picture of a king", bn: "একজন রাজার ছবি" }
+          - { en: "A tower", bn: "একটা মিনার" }
+          - { en: "A ship", bn: "একটা জাহাজ" }
+        answer: 1
+      - id: "ta-5248"
+        prompt: { en: "May visitors touch it?", bn: "দর্শকেরা কি সেটা ছুঁতে পারেন?" }
+        options:
+          - { en: "No", bn: "না" }
+          - { en: "Yes", bn: "হ্যাঁ" }
+          - { en: "Only children may", bn: "শুধু বাচ্চারা পারে" }
+        answer: 1
+      - id: "ta-5249"
+        prompt: { en: "Photographs are allowed.", bn: "ছবি তোলা যায়।" }
+        answer: true

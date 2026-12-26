@@ -8,9 +8,10 @@
 # with its size in words, its grammar topics, the three milestones, and each
 # unit's listening and reading passages. Unit 1 is written (the first
 # thirty words), and so are 13 A1 word units taken from Wiktionary's
-# Reconstruction namespace (278 words, nothing composed); every other unit
-# is planned, so the course teaches each as "Coming" until its deck is
-# written.
+# Reconstruction namespace (278 words, nothing composed), the three
+# notation units and six grammar units (A1 wave 2). The sentences unit and
+# the units after the A1 mark are planned, so the course teaches each as
+# "Coming" until its deck is written.
 #
 # The code. ISO 639-3 has no code for Proto-Indo-European: it leaves out
 # reconstructed languages. Wiktionary and Glottolog-style lists write
@@ -181,7 +182,8 @@ units:
   # sets, regular sound correspondences, the asterisk. In place of a living
   # language's sound-differences unit. Father: पिता (pitā), পিতা (pitā),
   # padre, père, Vater, πατέρας (patéras), from *ph₂tḗr.
-  - planned: { id: "ine-reconstruction", grammar: ["comparative-method", "asterisk-notation"], words: 0 }
+  - decks: ["ine-reconstruction"]
+    words: 4
     listening_passages:
       - { id: "father-in-six-languages", text: { "en": "Father said in Hindi, Bengali, Spanish, French, German and Greek, then the reconstruction *ph₂tḗr they lead back to" } }
     reading_passages:
@@ -227,7 +229,8 @@ units:
   # (p t, b d, bʰ dʰ gʰ), the three rows of dorsals (ḱ ǵ ǵʰ, k g gʰ, kʷ gʷ
   # gʷʰ), and centum against satem: *ḱm̥tóm (hundred) as Latin centum and
   # Sanskrit śatám, Hindi सौ (sau), Spanish ciento, Greek εκατό (ekató).
-  - planned: { id: "ine-notation-stops", grammar: ["stop-series", "dorsals", "centum-satem"], words: 0 }
+  - decks: ["ine-notation-stops"]
+    words: 6
     listening_passages:
       - { id: "three-dorsals", text: { "en": "The three rows of dorsals heard in a reconstructed pronunciation: ḱ, k and kʷ, in *ḱm̥tóm (hundred), *krewh₂ (raw flesh) and *kʷékʷlos (wheel)" } }
     reading_passages:
@@ -235,7 +238,8 @@ units:
   # 8. The notation's other letters: the laryngeals h₁ h₂ h₃ and H, the
   # syllabic resonants r̥ l̥ m̥ n̥, y/i and w/u, and the accent. Wolf,
   # *wĺ̥kʷos: Sanskrit vṛ́ka-, Greek lúkos, Spanish lobo.
-  - planned: { id: "ine-notation-laryngeals", grammar: ["laryngeals", "syllabic-resonants", "accent-notation"], words: 0 }
+  - decks: ["ine-notation-laryngeals"]
+    words: 6
     listening_passages:
       - { id: "unknown-sounds", text: { "en": "What the laryngeals and the syllabic resonants may have sounded like, with the uncertainty said aloud" } }
     reading_passages:
@@ -297,41 +301,47 @@ units:
   # 16 to 22. Rules as forms, practised on the words known.
   # Roots and ablaut: the root shape CeC, the e, o, zero and lengthened
   # grades, and the suffix and ending around a root.
-  - planned: { id: "ine-grammar-roots", grammar: ["root-structure", "ablaut"], words: 0 }
+  - decks: ["ine-grammar-roots"]
+    words: 5
     listening_passages:
       - { id: "five-grades", text: { "en": "One root heard in its five grades: *ǵénh₁os, *ǵónh₁os, *ǵn̥h₁tós and their kin" } }
     reading_passages:
       - { id: "ablaut-in-daughters", text: { "en": "Ablaut surviving in living languages: English sing, sang, sung and Greek leípō, léloipa, élipon" } }
   # The thematic noun, *wĺ̥kʷos, in the nominative, accusative and vocative.
-  - planned: { id: "ine-grammar-thematic", grammar: ["thematic-nouns", "nominative", "accusative", "vocative"], words: 0 }
+  - decks: ["ine-grammar-thematic"]
+    grammar: ["nominative", "vocative", "accusative"]
     listening_passages:
       - { id: "the-wolf-sees", text: { "en": "The wolf as subject, object and the one addressed, in short sentences composed for the course (a modern composition)" } }
     reading_passages:
       - { id: "wolf-paradigm", text: { "en": "The singular of *wĺ̥kʷos set beside Sanskrit vṛ́kas and Greek lúkos, case by case" } }
   # The other five cases: genitive, ablative, dative, locative,
   # instrumental. Sanskrit keeps all eight; Greek, Latin and German fewer.
-  - planned: { id: "ine-grammar-cases", grammar: ["genitive", "ablative", "dative", "locative", "instrumental"], words: 0 }
+  - decks: ["ine-grammar-cases"]
+    grammar: ["genitive", "ablative", "dative", "locative", "instrumental"]
     listening_passages:
       - { id: "of-from-to-in-with", text: { "en": "The five other cases heard in short sentences composed for the course: of the house, from the house, in the house (a modern composition)" } }
     reading_passages:
       - { id: "eight-cases", text: { "en": "The eight cases of the thematic noun beside Sanskrit's eight, Latin's six and German's four, and what each daughter merged" } }
   # Gender and the neuter: the animate and inanimate split, the neuter's
   # one form for nominative and accusative, and the feminine in *-eh₂.
-  - planned: { id: "ine-grammar-gender", grammar: ["gender", "neuter", "eh2-stems"], words: 0 }
+  - decks: ["ine-grammar-gender"]
+    grammar: ["gender-singular", "gender-plural"]
     listening_passages:
       - { id: "yoke-and-mare", text: { "en": "Neuters and feminines heard: *yugóm (yoke) and *h₁éḱweh₂ (mare), in short phrases composed for the course" } }
     reading_passages:
       - { id: "hittite-two-genders", text: { "en": "Hittite's common and neuter genders, and the feminine that the other branches added" } }
   # The athematic verb "to be": *h₁ésmi, *h₁ési, *h₁ésti, *h₁sénti, and the
   # primary endings. Is: Spanish es, French est, German ist.
-  - planned: { id: "ine-grammar-be", grammar: ["athematic-present", "primary-endings"], words: 0 }
+  - decks: ["ine-grammar-be"]
+    grammar: ["athematic-singular", "athematic-plural"]
     listening_passages:
       - { id: "i-am-you-are", text: { "en": "To be heard in all its persons, then Sanskrit ásmi, ási, ásti and Greek eimí, eî, estí" } }
     reading_passages:
       - { id: "be-paradigm", text: { "en": "The present of *h₁es- set beside Sanskrit, Greek, Latin, Gothic and Hittite, and the zero grade of the plural" } }
   # The thematic present: *bʰéreti (carries), *bʰéronti. Spanish -ferir,
   # Greek φέρνω (férno), English bear.
-  - planned: { id: "ine-grammar-thematic-present", grammar: "thematic-present", words: 0 }
+  - decks: ["ine-grammar-thematic-present"]
+    grammar: ["thematic-present-singular", "thematic-present-plural"]
     listening_passages:
       - { id: "he-carries", text: { "en": "The thematic present of *bʰer- heard in every person, in short sentences composed for the course" } }
     reading_passages:

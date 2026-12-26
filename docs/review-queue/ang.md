@@ -20,3 +20,5 @@ Facets a deck builder doubts, for an Anglo-Saxonist reviewer. See [README](READM
 | ang-0231 | ang-time | meaning: Wiktionary glosses hwīl as "while, period of time"; confirm it is a time word a learner needs at A1 | Sonnet builder (ang A1 wave 1) | 2026-12-12 |
 | ang-0122 | ang-everyday-verbs | meaning: cunnan and witan are both "to know"; cunnan is taught as "to be familiar with" and witan as "to know, be aware of"; confirm the split | Sonnet builder (ang A1 wave 1) | 2026-12-12 |
 | ang-0128 | ang-everyday-verbs | meaning: licgan "to lie (be horizontal)" and leogan "to lie (tell an untruth)" are told apart in the gloss; confirm | Sonnet builder (ang A1 wave 1) | 2026-12-12 |
+| course-wide | A1 grammar and script units | grammar and letter units: forms copied from C. Alphonso Smith (Gutenberg 31277) and length marks removed for the typed form; thorn accepted where Smith writes eth; confirm | Sonnet builder | 2026-12-25 |
+| course-wide | A1 grammar and script units | script letters: q, z and k left out; letter IPA is the first sound in Wikipedia's table | Sonnet builder | 2026-12-25 |

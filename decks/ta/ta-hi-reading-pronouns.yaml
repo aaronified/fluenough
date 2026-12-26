@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-pronouns"
+name: "पढ़ना: कौन कौन है"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "वह और हम कहाँ जा रहे हैं, इस पर छोटी बातचीत, जिसमें \"तू\" जैसा अनौपचारिक संबोधन है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-who-is-who"
+    title: "कौन कौन है"
+    sentences:
+      - text: "அவன் எங்கே போகிறான்?"
+        reading: "avaṉ eṅkē pōkiṟāṉ?"
+        ipa: "aʋan eŋkeː poːkiraːn"
+      - text: "அவன் வீட்டுக்குப் போகிறான்."
+        reading: "avaṉ vīṭṭukkup pōkiṟāṉ."
+        ipa: "aʋan ʋiːʈʈukkup poːkiraːn"
+      - text: "நீ எங்கே போகிறாய்?"
+        reading: "nī eṅkē pōkiṟāy?"
+        ipa: "niː eŋkeː poːkiraːj"
+      - text: "நாங்கள் வீட்டுக்குப் போகிறோம்."
+        reading: "nāṅkaḷ vīṭṭukkup pōkiṟōm."
+        ipa: "naːŋkaɭ ʋiːʈʈukkup poːkiroːm"
+    questions:
+      - id: "ta-9703"
+        prompt: { en: "Who is going somewhere?", hi: "कौन कहीं जा रहा है?" }
+        options:
+          - { en: "He and the speakers", hi: "वह (पुरुष) और बोलने वाले" }
+          - { en: "Only she", hi: "सिर्फ़ वह (महिला)" }
+          - { en: "Nobody", hi: "कोई नहीं" }
+        answer: 1
+      - id: "ta-9704"
+        prompt: { en: "Someone is asked a question with the informal word for you.", hi: "किसी से अनौपचारिक \"तू\" वाले रूप में सवाल पूछा गया है।" }
+        answer: true
+      - id: "ta-9705"
+        prompt: { en: "Where are the speakers going?", hi: "बोलने वाले कहाँ जा रहे हैं?" }
+        options:
+          - { en: "To the market", hi: "बाज़ार" }
+          - { en: "Home", hi: "घर" }
+          - { en: "To school", hi: "स्कूल" }
+        answer: 2

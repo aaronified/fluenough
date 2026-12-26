@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-weather"
+name: "পড়া: আবহাওয়া"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "আবহাওয়া নিয়ে দুটো ছোট অনুচ্ছেদ: রেডিওর পূর্বাভাস আর বর্ষা নিয়ে একটা মেসেজ। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-weather-forecast"
+    title: "রেডিওর পূর্বাভাস"
+    theme: "weather"
+    sentences:
+      - text: "आज का मौसम अच्छा है।"
+        reading: "āj kā mausam acchā hai."
+        ipa: "aːdʒ kaː mɔːsəm ətʃtʃʰaː ɦɛː"
+      - text: "सुबह धूप है।"
+        reading: "subah dhūp hai."
+        ipa: "sʊbəɦ d̪ʱuːp ɦɛː"
+      - text: "दोपहर में हल्की बारिश है।"
+        reading: "dōphar mēm̐ halkī bāriś hai."
+        ipa: "d̪oːpɦər mẽː ɦəlkiː baːrɪʃ ɦɛː"
+      - text: "हवा तेज़ है।"
+        reading: "havā tēz hai."
+        ipa: "ɦəʋaː t̪eːz ɦɛː"
+    questions:
+      - id: "hi-1400"
+        prompt: { en: "The morning will be sunny.", bn: "সকালে রোদ থাকবে।" }
+        answer: true
+      - id: "hi-1401"
+        prompt: { en: "What falls in the afternoon?", bn: "দুপুরে আকাশ থেকে কী পড়বে?" }
+        options:
+          - { en: "Snow", bn: "বরফ" }
+          - { en: "Light rain", bn: "হালকা বৃষ্টি" }
+        answer: 2
+      - id: "hi-1402"
+        prompt: { en: "The wind will be weak.", bn: "হাওয়া থাকবে হালকা।" }
+        answer: false
+  - id: "hi-weather-message"
+    title: "বর্ষা নিয়ে একটা মেসেজ"
+    theme: "weather"
+    sentences:
+      - text: "दोस्त, यहाँ मानसून आ गया है।"
+        reading: "dōst, yahām̐ mānsūn ā gayā hai."
+        ipa: "d̪oːst̪ jəɦãː maːnsuːn aː ɡəjaː ɦɛː"
+      - text: "रोज़ बारिश होती है और सड़क पर पानी है।"
+        reading: "rōz bāriś hōtī hai aur saṛak par pānī hai."
+        ipa: "roːz baːrɪʃ ɦoːt̪iː ɦɛː ɔːr səɽək pər paːniː ɦɛː"
+      - text: "गर्मी कम है, पर उमस बहुत है।"
+        reading: "garmī kam hai, par umas bahut hai."
+        ipa: "ɡərmiː kəm ɦɛː pər ʊməs bəɦʊt̪ ɦɛː"
+      - text: "छतरी साथ लेना।"
+        reading: "chatrī sāth lēnā."
+        ipa: "tʃʰət̪riː saːt̪ʰ leːnaː"
+    questions:
+      - id: "hi-1403"
+        prompt: { en: "The monsoon has arrived.", bn: "বর্ষা এসে গেছে।" }
+        answer: true
+      - id: "hi-1404"
+        prompt: { en: "The writer says there is no heat now.", bn: "লেখক বলছেন, এখন আর গরম নেই।" }
+        answer: false
+      - id: "hi-1405"
+        prompt: { en: "What should the friend take?", bn: "বন্ধুর কী সঙ্গে নেওয়া উচিত?" }
+        options:
+          - { en: "A sweater", bn: "সোয়েটার" }
+          - { en: "An umbrella", bn: "ছাতা" }
+        answer: 2

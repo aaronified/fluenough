@@ -1,0 +1,33 @@
+"schema": 1
+"id": "ine-en-grammar-thematic"
+"kind": "layer"
+"core": "ine-grammar-thematic"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Thematic nouns: nominative, vocative, accusative"
+"description": "Three cases of the thematic nouns. The forms are copied from Wiktionary's reconstructed inflection tables; every one is a hypothesis. Not yet checked by a specialist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+- "grammar"
+- "unreviewed"
+"table":
+  "slot_name": "case and number"
+  "slots":
+    "nom-sg": "nominative singular"
+    "voc-sg": "vocative singular"
+    "acc-sg": "accusative singular"
+    "nom-pl": "nominative plural"
+    "voc-pl": "vocative plural"
+    "acc-pl": "accusative plural"
+"rules":
+  "ine-rule-nominative":
+    "name": "Nominative: the subject"
+    "explanation": "The nominative marks the subject. A thematic masculine noun, one with the vowel -o- before the ending, ends in -os in the singular."
+  "ine-rule-vocative":
+    "name": "Vocative: calling"
+    "explanation": "The vocative is used to call or address. In the singular of a thematic noun it ends in -e."
+  "ine-rule-accusative":
+    "name": "Accusative: the object"
+    "explanation": "The accusative marks the object. A thematic noun has -om in the singular."

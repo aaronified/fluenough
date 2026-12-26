@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-emergencies"
+name: "पढ़ना: आपातकाल"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "हादसे के बाद मदद बुलाना और एक इमारत में सुरक्षा की सूचना, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-calling-for-help"
+    title: "हादसे के बाद मदद बुलाना"
+    theme: "emergencies"
+    sentences:
+      - text: "একটা গাড়ি রাস্তায় উল্টে গেছে।"
+        reading: "ekoṭā gāṛi rāstāy ulṭe geche."
+        ipa: "ekoʈa ɡaɽi rast̪aj ulʈe ɡetʃʰe"
+      - text: "একজন লোক আহত হয়েছে আর অজ্ঞান হয়ে পড়ে আছে।"
+        reading: "ekojon lok āhot hôyeche ār ôggān hôye pôṛe āche."
+        ipa: "ekodʒon lok aɦot̪ ɦɔjetʃʰe ar ɔɡɡan ɦɔje pɔɽe atʃʰe"
+      - text: "আমি তাড়াতাড়ি পুলিশকে ফোন করলাম।"
+        reading: "āmi tāṛātāṛi puliśoke phon kôrolām."
+        ipa: "ami t̪aɽat̪aɽi puliʃoke pʰon kɔrolam"
+      - text: "কিছুক্ষণের মধ্যে অ্যাম্বুলেন্স এল।"
+        reading: "kichukkhoner moddhe êāmbulens el."
+        ipa: "kitʃʰukkʰoner mod̪d̪ʱe ɔdʒambulens el"
+      - text: "এখন তাকে হাসপাতালে নেওয়া হয়েছে।"
+        reading: "ekhon tāke hāsopātāle neoyā hôyeche."
+        ipa: "ekʰon t̪ake ɦasopat̪ale neoja ɦɔjetʃʰe"
+    questions:
+      - id: "bn-4069"
+        prompt: { en: "A car turned over on the road.", hi: "एक गाड़ी सड़क पर पलट गई।" }
+        answer: true
+      - id: "bn-4070"
+        prompt: { en: "Who did the speaker phone first?", hi: "बोलने वाले ने सबसे पहले किसे फ़ोन किया?" }
+        options:
+          - { en: "The police", hi: "पुलिस" }
+          - { en: "The fire brigade", hi: "फ़ायर ब्रिगेड" }
+        answer: 1
+      - id: "bn-4071"
+        prompt: { en: "Where has the injured man been taken?", hi: "घायल आदमी को कहाँ ले जाया गया है?" }
+        options:
+          - { en: "To hospital", hi: "अस्पताल" }
+          - { en: "To a relief camp", hi: "राहत शिविर" }
+        answer: 1
+  - id: "bn-safety-notice"
+    title: "एक इमारत में सुरक्षा की सूचना"
+    theme: "emergencies"
+    sentences:
+      - text: "জরুরি অবস্থায় লিফট ব্যবহার করবেন না।"
+        reading: "joruri ôbosthāy liphoṭ bêbohār kôroben nā."
+        ipa: "dʒoruri ɔbost̪ʰaj lipʰoʈ bæboɦar kɔroben na"
+      - text: "সিঁড়ি দিয়ে নিরাপদে নেমে যান।"
+        reading: "sim̐ṛi diye nirāpode neme jān."
+        ipa: "sĩɽi d̪ije nirapod̪e neme dʒan"
+      - text: "আগুনের খবর পেলে সাইরেন বাজবে।"
+        reading: "āguner khôbor pele sāiren bājobe."
+        ipa: "aɡuner kʰɔbor pele sairen badʒobe"
+      - text: "আতঙ্ক না করে দমকলের কর্মীদের কথা শুনুন।"
+        reading: "ātoṅko nā kôre dômokoler kormider kôthā śunun."
+        ipa: "at̪oŋk na kɔre d̪ɔmokoler kormid̪er kɔt̪ʰa ʃunun"
+      - text: "বিপদসংকেত দেখলে সবাই আশ্রয়কেন্দ্রে যাবেন।"
+        reading: "bipodosoṅket dekhole sôbāi āśroyokendre jāben."
+        ipa: "bipod̪osoŋket̪ d̪ekʰole sɔbai aʃrojokend̪re dʒaben"
+    questions:
+      - id: "bn-4072"
+        prompt: { en: "The notice tells people not to use the lift in an emergency.", hi: "सूचना में लिखा है कि आपातकाल में लिफ़्ट का इस्तेमाल न करें।" }
+        answer: true
+      - id: "bn-4073"
+        prompt: { en: "What should people use to leave the building?", hi: "इमारत से बाहर निकलने के लिए लोगों को क्या इस्तेमाल करना चाहिए?" }
+        options:
+          - { en: "The stairs", hi: "सीढ़ियाँ" }
+          - { en: "The lift", hi: "लिफ़्ट" }
+        answer: 1
+      - id: "bn-4074"
+        prompt: { en: "Where should people go when the danger signal is seen?", hi: "खतरे का संकेत दिखने पर लोगों को कहाँ जाना चाहिए?" }
+        options:
+          - { en: "To the shelter centre", hi: "आश्रय केंद्र में" }
+          - { en: "To the roof", hi: "छत पर" }
+        answer: 1

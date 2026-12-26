@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-cooking"
+name: "पढ़ना: खाना पकाना"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "खाना पकाने पर दो छोटे पैसेज: सुनने के लिए मछली की करी और पढ़ने के लिए एक रेसिपी कार्ड, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-fish-curry-aloud"
+    title: "दादी की मछली करी"
+    theme: "cooking"
+    sentences:
+      - text: "আগে মাছ ধুয়ে নিই।"
+        reading: "āge māch dhuye ni."
+        ipa: "aɡe matʃʰ d̪ʱuje nii"
+      - text: "তারপর পেঁয়াজ কুচি করি।"
+        reading: "tārpar pem̐yāj kuci kori."
+        ipa: "t̪arpor pẽjadʒ kutʃi kori"
+      - text: "চুলায় তেল দিয়ে মশলা কষা হয়েছে।"
+        reading: "culāy tel diye moślā kôśā hôyeche."
+        ipa: "tʃulaj t̪el d̪ije mɔsla kɔsa ɦɔjetʃʰe"
+      - text: "শেষে মাছ দিয়ে দশ মিনিট ফুটছে।"
+        reading: "śeṣe māch diye dôś minit phuṭche."
+        ipa: "sese matʃʰ d̪ije d̪ɔs miniʈ pʰuʈtʃʰe"
+    questions:
+      - id: "bn-2145"
+        prompt: { en: "The grandmother washes the fish first.", hi: "दादी पहले मछली धोती हैं।" }
+        answer: true
+      - id: "bn-2146"
+        prompt: { en: "What does she do with the spices?", hi: "वे मसालों के साथ क्या करती हैं?" }
+        options:
+          - { en: "She fries them in oil", hi: "उन्हें तेल में भूनती हैं" }
+          - { en: "She eats them raw", hi: "उन्हें कच्चा खाती हैं" }
+        answer: 1
+      - id: "bn-2147"
+        prompt: { en: "How long does she let the fish boil?", hi: "वे मछली को कितनी देर उबलने देती हैं?" }
+        options:
+          - { en: "Ten minutes", hi: "दस मिनट" }
+          - { en: "Two hours", hi: "दो घंटे" }
+        answer: 1
+  - id: "bn-recipe-card"
+    title: "रेसिपी कार्ड: सादी दाल"
+    theme: "cooking"
+    sentences:
+      - text: "মসুর ডাল ধুয়ে জলে ভেজানো হয়েছে।"
+        reading: "môsur ḍāl dhuye jôle bhejāno hôyeche."
+        ipa: "mosur ɖal d̪ʱuje dʒɔle bʱedʒano ɦɔjetʃʰe"
+      - text: "কড়াইতে তেল গরম করুন।"
+        reading: "kaṛāite tel gôrom korun."
+        ipa: "kɔɽait̪e t̪el ɡɔrom korun"
+      - text: "পেঁয়াজ, আদা আর হলুদ দিয়ে নাড়ুন।"
+        reading: "pem̐yāj, ādā ār holud diye nāṛun."
+        ipa: "pẽjadʒ ad̪a ar ɦolud̪ d̪ije naɽun"
+      - text: "ডাল সেদ্ধ হলে নুন দিন।"
+        reading: "ḍāl śeddho hôle nun din."
+        ipa: "ɖal sed̪d̪ʱo ɦɔle nun d̪in"
+    questions:
+      - id: "bn-2148"
+        prompt: { en: "The lentils should be soaked in water first.", hi: "दाल को पहले पानी में भिगोना चाहिए।" }
+        answer: true
+      - id: "bn-2149"
+        prompt: { en: "What is heated in the pan?", hi: "कड़ाही में क्या गरम किया जाता है?" }
+        options:
+          - { en: "Oil", hi: "तेल" }
+          - { en: "Milk", hi: "दूध" }
+        answer: 1
+      - id: "bn-2150"
+        prompt: { en: "When is the salt added?", hi: "नमक कब डाला जाता है?" }
+        options:
+          - { en: "When the dal is boiled", hi: "दाल गल जाने पर" }
+          - { en: "Before the dal is soaked", hi: "दाल भिगोने से पहले" }
+        answer: 1

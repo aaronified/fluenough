@@ -1,0 +1,41 @@
+schema: 1
+id: "ta-hi-reading-quantities"
+name: "पढ़ना: ख़रीदारी की मात्रा"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "कौन-सी चीज़ कितनी चाहिए, इस पर एक छोटा नोट, जिसमें बहुत, थोड़ा और काफ़ी के शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-shopping-amounts"
+    title: "ख़रीदारी की मात्रा"
+    sentences:
+      - text: "தண்ணீர் நிறைய வேண்டும்."
+        reading: "taṇṇīr niṟaiya vēṇṭum."
+        ipa: "t̪aɳɳiːɾ niraija ʋeːɳʈum"
+      - text: "தேநீர் கொஞ்சம் வேண்டும்."
+        reading: "tēnīr koñcam vēṇṭum."
+        ipa: "t̪eːniːɾ koɲtʃam ʋeːɳʈum"
+      - text: "இது எல்லாம் போதும்."
+        reading: "itu ellām pōtum."
+        ipa: "it̪u ellaːm poːt̪um"
+    questions:
+      - id: "ta-9721"
+        prompt: { en: "Which does the note ask for more of?", hi: "नोट में किसकी ज़्यादा माँग है?" }
+        options:
+          - { en: "Water", hi: "पानी" }
+          - { en: "Tea", hi: "चाय" }
+          - { en: "Both the same", hi: "दोनों बराबर" }
+        answer: 1
+      - id: "ta-9722"
+        prompt: { en: "How much tea is wanted?", hi: "चाय कितनी चाहिए?" }
+        options:
+          - { en: "A lot", hi: "बहुत" }
+          - { en: "A little", hi: "थोड़ी" }
+          - { en: "Half", hi: "आधी" }
+        answer: 2
+      - id: "ta-9776"
+        prompt: { en: "The note says all of this is enough.", hi: "नोट के मुताबिक़ यह सब काफ़ी है।" }
+        answer: true

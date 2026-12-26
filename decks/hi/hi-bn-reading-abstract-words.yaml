@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-abstract-words"
+name: "পড়া: ভাবের শব্দ"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "সততা আর ধৈর্য নিয়ে একটা চিঠি, আর একটা কঠিন পরিস্থিতি নিয়ে ছোট একটা লেখা। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-abstract-letter"
+    title: "চরিত্র নিয়ে একটা চিঠি"
+    theme: "abstract-words"
+    sentences:
+      - text: "ईमानदारी और धैर्य से बड़ी कोई पूँजी नहीं।"
+        reading: "īmāndārī aur dhairy sē baṛī kōī pūm̐jī nahīm̐."
+        ipa: "iːmaːnd̪aːriː ɔːr d̪ʱɛːrj seː bəɽiː koːiː pũːdʒiː nəɦĩː"
+      - text: "उसका स्वभाव शांत है, पर अहंकार बिल्कुल नहीं।"
+        reading: "uskā svabhāv śānt hai, par ahaṅkār bilkul nahīm̐."
+        ipa: "ʊskaː sʋəbʱaːʋ ʃaːnt̪ ɦɛː pər əɦəŋkaːr bɪlkʊl nəɦĩː"
+      - text: "कठिन परिस्थिति में भी उसने साहस नहीं छोड़ा।"
+        reading: "kaṭhin paristhiti mēm̐ bhī usnē sāhas nahīm̐ chōṛā."
+        ipa: "kəʈʰɪn pərɪst̪ʰɪt̪ɪ mẽː bʱiː ʊsneː saːɦəs nəɦĩː tʃʰoːɽaː"
+      - text: "हर समस्या का कोई न कोई हल होता है।"
+        reading: "har samasyā kā kōī na kōī hal hōtā hai."
+        ipa: "ɦər səməsjaː kaː koːiː nə koːiː ɦəl ɦoːt̪aː ɦɛː"
+    questions:
+      - id: "hi-2737"
+        prompt: { en: "Honesty and patience are the best capital.", bn: "সততা আর ধৈর্যই সবচেয়ে বড় পুঁজি।" }
+        answer: true
+      - id: "hi-2738"
+        prompt: { en: "What is absent in his nature?", bn: "তার স্বভাবে কী নেই?" }
+        options:
+          - { en: "Arrogance", bn: "অহংকার" }
+          - { en: "Calm", bn: "শান্ত ভাব" }
+        answer: 1
+      - id: "hi-2739"
+        prompt: { en: "He gave up his courage in the hard situation.", bn: "কঠিন পরিস্থিতিতে সে সাহস হারিয়ে ফেলেছিল।" }
+        answer: false
+  - id: "hi-abstract-note"
+    title: "উদ্দেশ্য নিয়ে একটা লেখা"
+    theme: "abstract-words"
+    sentences:
+      - text: "हमारा उद्देश्य सबकी भलाई है।"
+        reading: "hamārā uddēśy sabkī bhalāī hai."
+        ipa: "ɦəmaːraː ʊd̪d̪eːʃj səbkiː bʱəlaːiː ɦɛː"
+      - text: "इसमें समय लगेगा, पर सफलता की संभावना है।"
+        reading: "ismēm̐ samay lagēgā, par saphltā kī sambhāvnā hai."
+        ipa: "ɪsmẽː səməj ləɡeːɡaː pər səpʰlt̪aː kiː səmbʱaːʋnaː ɦɛː"
+      - text: "लोभ और आलस्य से दूर रहो।"
+        reading: "lōbh aur ālasy sē dūr rahō."
+        ipa: "loːbʱ ɔːr aːləsj seː d̪uːr rəɦoː"
+      - text: "सार यह है कि सत्य और नैतिकता हमेशा साथ रहें।"
+        reading: "sār yah hai ki saty aur naitiktā hamēśā sāth rahēm̐."
+        ipa: "saːr jəɦ ɦɛː kɪ sət̪j ɔːr nɛːt̪ɪkt̪aː ɦəmeːʃaː saːt̪ʰ rəɦẽː"
+    questions:
+      - id: "hi-2740"
+        prompt: { en: "The aim is the good of everyone.", bn: "উদ্দেশ্য হল সকলের ভালো।" }
+        answer: true
+      - id: "hi-2741"
+        prompt: { en: "What should be kept away?", bn: "কী থেকে দূরে থাকা উচিত?" }
+        options:
+          - { en: "Greed and laziness", bn: "লোভ আর আলসেমি" }
+          - { en: "Truth", bn: "সত্য" }
+        answer: 1
+      - id: "hi-2742"
+        prompt: { en: "Success is impossible.", bn: "সফল হওয়া অসম্ভব।" }
+        answer: false

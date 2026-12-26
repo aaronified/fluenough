@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-hi-reading-about-me"
+name: "पढ़ना: एक परिचय कार्ड"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक छोटा परिचय कार्ड: नाम, अपना शहर, एक दोस्त और किस चीज़ की पढ़ाई हो रही है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-profile-card"
+    title: "एक परिचय कार्ड"
+    sentences:
+      - text: "என் பெயர் அருண்."
+        reading: "eṉ peyar aruṇ."
+        ipa: "en pejaɾ aɾuɳ"
+      - text: "என் ஊர் சென்னை."
+        reading: "eṉ ūr ceṉṉai."
+        ipa: "en uːɾ sennai"
+      - text: "நான் சென்னையில் இருக்கிறேன்."
+        reading: "nāṉ ceṉṉaiyil irukkiṟēṉ."
+        ipa: "naːn sennaijil iɾukkireːn"
+      - text: "என் நண்பன் இங்கே இருக்கிறான்."
+        reading: "eṉ naṇpaṉ iṅkē irukkiṟāṉ."
+        ipa: "en naɳpan iŋkeː iɾukkiraːn"
+      - text: "நான் தமிழ் படிக்கிறேன்."
+        reading: "nāṉ tamiḻ paṭikkiṟēṉ."
+        ipa: "naːn t̪amiɻ paʈikkireːn"
+    questions:
+      - id: "ta-9712"
+        prompt: { en: "Where does Arun live?", hi: "अरुण कहाँ रहते हैं?" }
+        options:
+          - { en: "Madurai", hi: "मदुरै" }
+          - { en: "Chennai", hi: "चेन्नई" }
+          - { en: "Coimbatore", hi: "कोयंबटूर" }
+        answer: 2
+      - id: "ta-9713"
+        prompt: { en: "What is Arun studying?", hi: "अरुण क्या पढ़ रहे हैं?" }
+        options:
+          - { en: "Tamil", hi: "तमिल" }
+          - { en: "Cooking", hi: "खाना बनाना" }
+          - { en: "Music", hi: "संगीत" }
+        answer: 1
+      - id: "ta-9714"
+        prompt: { en: "Arun's friend is a woman.", hi: "अरुण की दोस्ती एक महिला से है।" }
+        answer: false

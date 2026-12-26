@@ -1,0 +1,72 @@
+schema: 1
+id: "bn-hi-reading-imperatives"
+name: "पढ़ना: आज्ञा वाले वाक्य"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "क्लास में निर्देश और क्या करना है यह बताने वाले बोर्ड, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-class-instructions"
+    title: "क्लास में निर्देश"
+    theme: "school"
+    sentences:
+      - text: "শুনুন।"
+        reading: "śunun."
+        ipa: "ʃunun"
+      - text: "বসুন।"
+        reading: "bośun."
+        ipa: "boʃun"
+      - text: "বইটা খোলো।"
+        reading: "boiṭā kholo."
+        ipa: "boiʈa kʰolo"
+      - text: "দেখো আর লেখো।"
+        reading: "dekho ār lekho."
+        ipa: "d̪ekʰo ar lekʰo"
+      - text: "বইটা পড়ো।"
+        reading: "boiṭā pôṛo."
+        ipa: "boiʈa pɔɽo"
+    questions:
+      - id: "bn-5418"
+        prompt: { en: "The teacher asks the class to sit down.", hi: "शिक्षक क्लास से बैठने को कहते हैं।" }
+        answer: true
+      - id: "bn-5419"
+        prompt: { en: "What should the class do with the book?", hi: "क्लास को किताब के साथ क्या करना है?" }
+        options:
+          - { en: "Open it", hi: "उसे खोलना है" }
+          - { en: "Close it", hi: "उसे बंद करना है" }
+        answer: 1
+      - id: "bn-5420"
+        prompt: { en: "The teacher tells the class to look and write.", hi: "शिक्षक क्लास से देखने और लिखने को कहते हैं।" }
+        answer: true
+  - id: "bn-signs-and-rules"
+    title: "बोर्ड और नियम"
+    theme: "daily-life"
+    sentences:
+      - text: "ধীরে চলুন।"
+        reading: "dhire colun."
+        ipa: "d̪ʱire tʃolun"
+      - text: "এখানে থামুন।"
+        reading: "ekhāne thāmun."
+        ipa: "ekʰane t̪ʰamun"
+      - text: "দেখুন।"
+        reading: "dekhun."
+        ipa: "d̪ekʰun"
+      - text: "এখানে ফেলো না।"
+        reading: "ekhāne phelo nā."
+        ipa: "ekʰane pʰelo na"
+      - text: "ধরো না।"
+        reading: "dhôro nā."
+        ipa: "d̪ʱɔro na"
+    questions:
+      - id: "bn-5421"
+        prompt: { en: "The first sign says to walk slowly.", hi: "पहला बोर्ड धीरे चलने को कहता है।" }
+        answer: true
+      - id: "bn-5422"
+        prompt: { en: "The sign says to stop here.", hi: "बोर्ड यहाँ रुकने को कहता है।" }
+        answer: true
+      - id: "bn-5423"
+        prompt: { en: "The notice says not to drop things here.", hi: "सूचना में यहाँ चीज़ें न गिराने को कहा गया है।" }
+        answer: true

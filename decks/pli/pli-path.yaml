@@ -12,8 +12,9 @@
 # deck is written (#959).
 #
 # Unit 1 is written: the phrasebook and the first words (10 words), and so are
-# the A1 word units listed with `decks`. Every other unit is planned, so the course teaches each as "Coming" until its
-# deck is written. The passages are placeholders: each describes its unit's
+# the A1 word units listed with `decks`, the two script units, the sound
+# differences and the four A1 grammar units. Every other unit is planned, so
+# the course teaches each as "Coming" until its deck is written. The passages are placeholders: each describes its unit's
 # theme or grammar and is reworded when the passage is written.
 #
 # From the scheme, for this language: A reading course in the language of the Theravada canon. Pali is not the language of Ashoka's inscriptions (see qap).
@@ -24,22 +25,24 @@
 # low confidence) in place of the plan's 700, 900 and 1,200. Themes of
 # modern life are left out.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the two script decks.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
 kind: "path"
 id: "pli-path"
 language: "pli"
-description: "Pali: the planned path to B1. The phrasebook, the first words and the A1 word units that Wiktionary can fill are written."
+description: "Pali: the planned path to B1. The phrasebook, the first words, the A1 word units that Wiktionary can fill, the script decks, the sound differences and four grammar units are written."
 genders: ["m", "f", "n"]
 levels: { A1: 400, A2: 600, B1: 900 }
-alphabet: []
+alphabet:
+  - "pli-script-letters"
+  - "pli-script-conjuncts"
 units:
   - decks: ["pli-phrasebook", "pli-first-words", "*"]
     words: 10
-  - planned: { id: "pli-sound-differences", grammar: ["sound-differences", "vowel-length"] }
+  - decks: ["pli-sound-differences"]
+    words: 12
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short passage in Pali showing sound differences, vowel length, read aloud" } }
     reading_passages:
@@ -67,12 +70,12 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short passage in Pali on the theme numbers 1 to 20, read aloud" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Pali on the theme numbers 1 to 20" } }
-  - planned: { id: "pli-script-letters", grammar: ["devanagari-letters"] }
+  - decks: ["pli-script-letters"]
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short passage in Pali showing devanagari letters, read aloud" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Pali showing devanagari letters" } }
-  - planned: { id: "pli-script-conjuncts", grammar: ["conjunct-letters"] }
+  - decks: ["pli-script-conjuncts"]
     listening_passages:
       - { id: "script-conjuncts-heard", text: { "en": "A short passage in Pali showing conjunct letters, read aloud" } }
     reading_passages:
@@ -100,7 +103,8 @@ units:
       - { id: "quantities-heard", text: { "en": "A short passage in Pali on the theme quantities, read aloud" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Pali on the theme quantities" } }
-  - planned: { id: "pli-grammar-case-system", grammar: ["case-system"] }
+  - decks: ["pli-grammar-case-system"]
+    grammar: ["case-nominative", "case-accusative", "case-instrumental", "case-dative", "case-ablative", "case-genitive", "case-locative", "case-vocative"]
     listening_passages:
       - { id: "grammar-case-system-heard", text: { "en": "A short passage in Pali showing case system, read aloud" } }
     reading_passages:
@@ -129,7 +133,8 @@ units:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Pali on the theme more verbs, read aloud" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Pali on the theme more verbs" } }
-  - planned: { id: "pli-grammar-a-stems", grammar: ["a-stem-nouns"] }
+  - decks: ["pli-grammar-a-stems"]
+    grammar: ["a-nom-acc", "a-ins-dat-abl", "a-gen-loc", "a-voc"]
     listening_passages:
       - { id: "grammar-a-stems-heard", text: { "en": "A short passage in Pali showing a stem nouns, read aloud" } }
     reading_passages:
@@ -151,7 +156,8 @@ units:
       - { id: "food-heard", text: { "en": "A short passage in Pali on the theme food, read aloud" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Pali on the theme food" } }
-  - planned: { id: "pli-grammar-present", grammar: ["present-tense"] }
+  - decks: ["pli-grammar-present"]
+    grammar: ["present-singular", "present-plural"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Pali showing present tense, read aloud" } }
     reading_passages:
@@ -180,7 +186,8 @@ units:
       - { id: "things-heard", text: { "en": "A short passage in Pali on the theme things, read aloud" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Pali on the theme things" } }
-  - planned: { id: "pli-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["pli-grammar-be-verb"]
+    grammar: ["be-singular", "be-plural"]
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short passage in Pali showing be verb, read aloud" } }
     reading_passages:

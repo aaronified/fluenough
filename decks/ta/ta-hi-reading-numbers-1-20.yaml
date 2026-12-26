@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-hi-reading-numbers-1-20"
+name: "पढ़ना: दाम के टैग"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक दुकान पर दामों के बारे में छोटी बातचीत, बीस तक की संख्याओं के साथ। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-price-tags"
+    title: "दाम के टैग"
+    sentences:
+      - text: "இது எவ்வளவு?"
+        reading: "itu evvaḷavu?"
+        ipa: "it̪u eʋʋaɭaʋu"
+      - text: "தண்ணீர் பத்து."
+        reading: "taṇṇīr pattu."
+        ipa: "t̪aɳɳiːɾ pat̪t̪u"
+      - text: "அது எவ்வளவு?"
+        reading: "atu evvaḷavu?"
+        ipa: "at̪u eʋʋaɭaʋu"
+      - text: "அது இருபது."
+        reading: "atu irupatu."
+        ipa: "at̪u iɾupat̪u"
+      - text: "சரி, தண்ணீர் இரண்டு வேண்டும்."
+        reading: "cari, taṇṇīr iraṇṭu vēṇṭum."
+        ipa: "saɾi t̪aɳɳiːɾ iɾaɳʈu ʋeːɳʈum"
+    questions:
+      - id: "ta-9709"
+        prompt: { en: "How much is the water?", hi: "पानी कितने का है?" }
+        options:
+          - { en: "Two", hi: "दो" }
+          - { en: "Ten", hi: "दस" }
+          - { en: "Twenty", hi: "बीस" }
+        answer: 2
+      - id: "ta-9710"
+        prompt: { en: "Which thing costs more?", hi: "कौन-सी चीज़ महँगी है?" }
+        options:
+          - { en: "The water", hi: "पानी" }
+          - { en: "The other thing", hi: "दूसरी चीज़" }
+          - { en: "They cost the same", hi: "दोनों का दाम बराबर है" }
+        answer: 2
+      - id: "ta-9711"
+        prompt: { en: "How many does the buyer ask for?", hi: "ख़रीदार कितने माँगते हैं?" }
+        options:
+          - { en: "One", hi: "एक" }
+          - { en: "Two", hi: "दो" }
+          - { en: "Twelve", hi: "बारह" }
+        answer: 2

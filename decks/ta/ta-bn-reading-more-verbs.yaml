@@ -1,0 +1,48 @@
+schema: 1
+id: "ta-bn-reading-more-verbs"
+name: "পড়া: বাড়ির নিয়ম"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সাধারণ আদেশের রূপে লেখা বাড়ির নিয়মের ছোট একটা তালিকা, যে রূপ বন্ধু বা বাচ্চাকে বলা হয়। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-house-rules"
+    title: "বাড়ির নিয়ম"
+    sentences:
+      - text: "வீட்டில் தமிழ் பேசு."
+        reading: "vīṭṭil tamiḻ pēcu."
+        ipa: "ʋiːʈʈil t̪amiɻ peːsu"
+      - text: "உள்ளே உட்கார்."
+        reading: "uḷḷē uṭkār."
+        ipa: "uɭɭeː uʈkaːɾ"
+      - text: "வெளியே விளையாடு."
+        reading: "veḷiyē viḷaiyāṭu."
+        ipa: "ʋeɭijeː ʋiɭaijaːʈu"
+      - text: "இங்கே நில்."
+        reading: "iṅkē nil."
+        ipa: "iŋkeː nil"
+    questions:
+      - id: "ta-9732"
+        prompt: { en: "Where should you sit?", bn: "কোথায় বসতে হবে?" }
+        options:
+          - { en: "Inside", bn: "ভিতরে" }
+          - { en: "Outside", bn: "বাইরে" }
+          - { en: "At the front", bn: "সামনে" }
+        answer: 1
+      - id: "ta-9733"
+        prompt: { en: "Which language is to be spoken at home?", bn: "বাড়িতে কোন ভাষায় কথা বলতে হবে?" }
+        options:
+          - { en: "Hindi", bn: "হিন্দি" }
+          - { en: "English", bn: "ইংরেজি" }
+          - { en: "Tamil", bn: "তামিল" }
+        answer: 3
+      - id: "ta-9734"
+        prompt: { en: "Where should you play?", bn: "কোথায় খেলতে হবে?" }
+        options:
+          - { en: "Inside", bn: "ভিতরে" }
+          - { en: "Outside", bn: "বাইরে" }
+          - { en: "Behind the house", bn: "বাড়ির পিছনে" }
+        answer: 2

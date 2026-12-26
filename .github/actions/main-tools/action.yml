@@ -1,6 +1,6 @@
 name: Main's tools
 description: >-
-  Lays main's tools/, assets/, test/ and sample deck over the checkout, so that the
+  Lays main's tools/, assets/, test/, lib/ and sample deck over the checkout, so that the
   decks-live branch is always held to main's current validator and index tool
   (the app's contract). Run right after actions/checkout.
 runs:
@@ -12,8 +12,9 @@ runs:
         git fetch --quiet --no-tags origin main
         # test/ too: main's tools tests read main's test/ (shard weights and
         # test/heavy_tests.json against the real test files), so tools/ and
-        # test/ must come from the same commit.
-        git checkout FETCH_HEAD -- tools assets test
+        # test/ must come from the same commit. lib/ as well: tools tests read
+        # lists from main's Dart and ARB files; nothing compiles it here.
+        git checkout FETCH_HEAD -- tools assets test lib
         if git cat-file -e FETCH_HEAD:test/fixtures/sample-decks 2>/dev/null; then
           git checkout FETCH_HEAD -- test/fixtures/sample-decks
         fi

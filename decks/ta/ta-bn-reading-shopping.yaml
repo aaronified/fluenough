@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-bn-reading-shopping"
+name: "পড়া: দামের তালিকা"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা দোকানের দামের তালিকা, এই ইউনিট পর্যন্ত শেখা কেনাকাটার শব্দ আর সংখ্যা দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-price-list"
+    title: "দোকানের দামের তালিকা"
+    sentences:
+      - text: "அரிசி ஒரு கிலோ அறுபது ரூபாய்."
+        reading: "arici oru kilō aṟupatu rūpāy."
+        ipa: "aɾisi oɾu kiloː arupat̪u ɾuːpaːj"
+      - text: "பால் ஒரு லிட்டர் ஐம்பது ரூபாய்."
+        reading: "pāl oru liṭṭar aimpatu rūpāy."
+        ipa: "paːl oɾu liʈʈaɾ aimpat̪u ɾuːpaːj"
+      - text: "முட்டை ஒரு டஜன் எழுபது ரூபாய்."
+        reading: "muṭṭai oru ṭajaṉ eḻupatu rūpāy."
+        ipa: "muʈʈai oɾu ʈadʒan eɻupat̪u ɾuːpaːj"
+      - text: "சர்க்கரை ஒரு கிலோ நாற்பது ரூபாய்."
+        reading: "carkkarai oru kilō nāṟpatu rūpāy."
+        ipa: "saɾkkaɾai oɾu kiloː naːrpat̪u ɾuːpaːj"
+      - text: "இன்று தள்ளுபடி இல்லை."
+        reading: "iṉṟu taḷḷupaṭi illai."
+        ipa: "inru t̪aɭɭupaʈi illai"
+    questions:
+      - id: "ta-9912"
+        prompt: { en: "How much is a kilo of rice?", bn: "এক কিলো চালের দাম কত?" }
+        options:
+          - { en: "Sixty rupees", bn: "ষাট টাকা" }
+          - { en: "Forty rupees", bn: "চল্লিশ টাকা" }
+          - { en: "Seventy rupees", bn: "সত্তর টাকা" }
+        answer: 1
+      - id: "ta-9913"
+        prompt: { en: "Which item costs fifty rupees?", bn: "কোন জিনিসটার দাম পঞ্চাশ টাকা?" }
+        options:
+          - { en: "Eggs", bn: "ডিম" }
+          - { en: "Milk", bn: "দুধ" }
+          - { en: "Sugar", bn: "চিনি" }
+        answer: 2
+      - id: "ta-9914"
+        prompt: { en: "There is a discount today.", bn: "আজ ছাড় আছে।" }
+        answer: false

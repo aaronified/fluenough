@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-bn-reading-groceries"
+name: "পড়া: মুদির ফর্দ"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ছোট একটা মুদির ফর্দ: কী কিনতে হবে, কী নেই আর কতটা লাগবে। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-grocery-list"
+    title: "মুদির ফর্দ"
+    sentences:
+      - text: "அரிசி வாங்கு."
+        reading: "arici vāṅku."
+        ipa: "aɾisi ʋaːŋku"
+      - text: "இரண்டு முட்டை வாங்கு."
+        reading: "iraṇṭu muṭṭai vāṅku."
+        ipa: "iɾaɳʈu muʈʈai ʋaːŋku"
+      - text: "எண்ணெய் வாங்கு."
+        reading: "eṇṇey vāṅku."
+        ipa: "eɳɳej ʋaːŋku"
+      - text: "உப்பு இல்லை."
+        reading: "uppu illai."
+        ipa: "uppu illai"
+      - text: "பழம் கொஞ்சம் வேண்டும்."
+        reading: "paḻam koñcam vēṇṭum."
+        ipa: "paɻam koɲtʃam ʋeːɳʈum"
+    questions:
+      - id: "ta-9744"
+        prompt: { en: "How many eggs are to be bought?", bn: "কটা ডিম কিনতে হবে?" }
+        options:
+          - { en: "One", bn: "একটা" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Twelve", bn: "বারোটা" }
+        answer: 2
+      - id: "ta-9745"
+        prompt: { en: "Which thing is not there?", bn: "কোন জিনিসটা নেই?" }
+        options:
+          - { en: "Sugar", bn: "চিনি" }
+          - { en: "Salt", bn: "নুন" }
+          - { en: "Rice", bn: "চাল" }
+        answer: 2
+      - id: "ta-9746"
+        prompt: { en: "How much fruit is wanted?", bn: "ফল কতটা লাগবে?" }
+        options:
+          - { en: "A lot", bn: "অনেকটা" }
+          - { en: "A little", bn: "অল্প" }
+          - { en: "Half", bn: "অর্ধেক" }
+        answer: 2

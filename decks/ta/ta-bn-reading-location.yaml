@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-location"
+name: "পড়া: ঘরের লেবেল"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ভিতরে, বাইরে, পিছনে আর উপরে দিয়ে কে বা কী কোথায় তা জানানো চারটে ছোট লেবেল। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-room-labels"
+    title: "ঘরের লেবেল"
+    sentences:
+      - text: "அப்பா உள்ளே இருக்கிறார்."
+        reading: "appā uḷḷē irukkiṟār."
+        ipa: "appaː uɭɭeː iɾukkiraːɾ"
+      - text: "அம்மா வெளியே இருக்கிறார்."
+        reading: "ammā veḷiyē irukkiṟār."
+        ipa: "ammaː ʋeɭijeː iɾukkiraːɾ"
+      - text: "தங்கை பின்னால் இருக்கிறாள்."
+        reading: "taṅkai piṉṉāl irukkiṟāḷ."
+        ipa: "t̪aŋkai pinnaːl iɾukkiraːɭ"
+      - text: "தண்ணீர் மேலே இருக்கிறது."
+        reading: "taṇṇīr mēlē irukkiṟatu."
+        ipa: "t̪aɳɳiːɾ meːleː iɾukkirat̪u"
+    questions:
+      - id: "ta-9729"
+        prompt: { en: "Who is outside?", bn: "কে বাইরে আছেন?" }
+        options:
+          - { en: "Father", bn: "বাবা" }
+          - { en: "Mother", bn: "মা" }
+          - { en: "The younger sister", bn: "ছোট বোন" }
+        answer: 2
+      - id: "ta-9730"
+        prompt: { en: "Where is the water?", bn: "জল কোথায়?" }
+        options:
+          - { en: "Above", bn: "উপরে" }
+          - { en: "Below", bn: "নিচে" }
+          - { en: "Inside", bn: "ভিতরে" }
+        answer: 1
+      - id: "ta-9731"
+        prompt: { en: "Father is behind.", bn: "বাবা পিছনে আছেন।" }
+        answer: false

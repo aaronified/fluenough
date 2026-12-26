@@ -1,0 +1,53 @@
+schema: 1
+id: "hi-bn-reading-morning-at-home"
+name: "পড়া: বাড়ির একটা সকাল"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "বাড়ির একটা সকাল নিয়ে দুটো ছোট অনুচ্ছেদ, রোজকার ক্রিয়ার ইউনিটের ক্রিয়াগুলো দিয়ে। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-morning-routine"
+    title: "বাড়ির একটা সকাল"
+    theme: "everyday-verbs"
+    sentences:
+      - text: "माँ सुबह सबसे पहले उठती है।"
+        reading: "mām̐ subah sabsē pahlē uṭhtī hai."
+      - text: "पिताजी अख़बार पढ़ते हैं।"
+        reading: "pitājī akhbār paṛhtē haim̐."
+    questions:
+      - id: "hi-0808"
+        prompt: { en: "Who gets up first in the morning?", bn: "সকালে সবার আগে কে ওঠেন?" }
+        options:
+          - { en: "Mother", bn: "মা" }
+          - { en: "Father", bn: "বাবা" }
+        answer: 1
+      - id: "hi-0809"
+        prompt: { en: "What does Father read?", bn: "বাবা কী পড়েন?" }
+        options:
+          - { en: "The newspaper", bn: "খবরের কাগজ" }
+          - { en: "A letter", bn: "চিঠি" }
+        answer: 1
+  - id: "hi-fridge-note"
+    title: "ফ্রিজে সাঁটা চিরকুট"
+    theme: "everyday-verbs"
+    sentences:
+      - text: "फ़्रिज में दूध है।"
+        reading: "frij mēm̐ dūdh hai."
+      - text: "मैं दोपहर को घर आऊँगा।"
+        reading: "maim̐ dōpahar kō ghar āūm̐gā."
+    questions:
+      - id: "hi-0810"
+        prompt: { en: "Where is the milk?", bn: "দুধ কোথায়?" }
+        options:
+          - { en: "In the fridge", bn: "ফ্রিজে" }
+          - { en: "On the table", bn: "টেবিলে" }
+        answer: 1
+      - id: "hi-0811"
+        prompt: { en: "Who will come home at noon?", bn: "দুপুরে কে বাড়ি আসবে?" }
+        options:
+          - { en: "The writer of the note", bn: "চিরকুটের লেখক" }
+          - { en: "The guests", bn: "অতিথিরা" }
+        answer: 1

@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-bn-reading-illness"
+name: "পড়া: ওষুধের লেবেল"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ওষুধের বাক্সের লেবেল, এই ইউনিট পর্যন্ত শেখা অসুখের শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-medicine-label"
+    title: "ওষুধের লেবেল"
+    sentences:
+      - text: "இது காய்ச்சலுக்கு மருந்து."
+        reading: "itu kāyccalukku maruntu."
+        ipa: "it̪u kaːjtʃtʃalukku maɾunt̪u"
+      - text: "காலையில் ஒரு மாத்திரை சாப்பிடுங்கள்."
+        reading: "kālaiyil oru māttirai cāppiṭuṅkaḷ."
+        ipa: "kaːlaijil oɾu maːt̪t̪iɾai saːppiʈuŋkaɭ"
+      - text: "இரவில் ஒரு மாத்திரை சாப்பிடுங்கள்."
+        reading: "iravil oru māttirai cāppiṭuṅkaḷ."
+        ipa: "iɾaʋil oɾu maːt̪t̪iɾai saːppiʈuŋkaɭ"
+      - text: "நிறைய தண்ணீர் குடி."
+        reading: "niṟaiya taṇṇīr kuṭi."
+        ipa: "niraija t̪aɳɳiːɾ kuʈi"
+      - text: "மூன்று நாள் சாப்பிடுங்கள்."
+        reading: "mūṉṟu nāḷ cāppiṭuṅkaḷ."
+        ipa: "muːnru naːɭ saːppiʈuŋkaɭ"
+    questions:
+      - id: "ta-9915"
+        prompt: { en: "What is the medicine for?", bn: "ওষুধটা কীসের জন্য?" }
+        options:
+          - { en: "A fever", bn: "জ্বর" }
+          - { en: "A cough", bn: "কাশি" }
+          - { en: "A toothache", bn: "দাঁতব্যথা" }
+        answer: 1
+      - id: "ta-9916"
+        prompt: { en: "How many tablets are taken in the morning?", bn: "সকালে কটা বড়ি খেতে হয়?" }
+        options:
+          - { en: "One", bn: "একটা" }
+          - { en: "Two", bn: "দুটো" }
+          - { en: "Three", bn: "তিনটে" }
+        answer: 1
+      - id: "ta-9917"
+        prompt: { en: "For how long should the tablets be taken?", bn: "বড়ি কত দিন খেতে হবে?" }
+        options:
+          - { en: "Three days", bn: "তিন দিন" }
+          - { en: "One week", bn: "এক সপ্তাহ" }
+          - { en: "Ten days", bn: "দশ দিন" }
+        answer: 1

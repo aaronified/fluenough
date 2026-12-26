@@ -1,0 +1,51 @@
+schema: 1
+id: "ta-bn-reading-technology"
+name: "পড়া: প্রযুক্তি"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "প্রযুক্তির শব্দ দিয়ে লেখা একটা অ্যাপের ছোট কিছু নির্দেশ। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-app-instructions"
+    title: "অ্যাপ কীভাবে ব্যবহার করবেন"
+    sentences:
+      - text: "ஆப்பைப் பதிவிறக்கம் செய்யுங்கள்."
+        reading: "āppaip pativiṟakkam ceyyuṅkaḷ."
+        ipa: "aːppaip pat̪iʋirakkam sejjuŋkaɭ"
+      - text: "உங்கள் பெயருடன் உள்நுழையுங்கள்."
+        reading: "uṅkaḷ peyaruṭaṉ uḷnuḻaiyuṅkaḷ."
+        ipa: "uŋkaɭ pejaɾuʈan uɭnuɻaijuŋkaɭ"
+      - text: "பிழை வந்தால் மறுதொடக்கம் செய்யுங்கள்."
+        reading: "piḻai vantāl maṟutoṭakkam ceyyuṅkaḷ."
+        ipa: "piɻai ʋant̪aːl marut̪oʈakkam sejjuŋkaɭ"
+      - text: "புதுப்பிப்பு வந்தால் சொடுக்குங்கள்."
+        reading: "putuppippu vantāl coṭukkuṅkaḷ."
+        ipa: "put̪uppippu ʋant̪aːl soʈukkuŋkaɭ"
+      - text: "தனியுரிமை முக்கியம்."
+        reading: "taṉiyurimai mukkiyam."
+        ipa: "t̪anijuɾimai mukkijam"
+    questions:
+      - id: "ta-5226"
+        prompt: { en: "What should you do first?", bn: "প্রথমে কী করতে হবে?" }
+        options:
+          - { en: "Download the app", bn: "অ্যাপটা ডাউনলোড করতে হবে" }
+          - { en: "Restart the phone", bn: "ফোন রিস্টার্ট করতে হবে" }
+          - { en: "Click an update", bn: "আপডেটে ক্লিক করতে হবে" }
+        answer: 1
+      - id: "ta-5227"
+        prompt: { en: "What should you do if an error comes?", bn: "ভুল দেখালে কী করা উচিত?" }
+        options:
+          - { en: "Restart", bn: "রিস্টার্ট করা" }
+          - { en: "Log in again", bn: "আবার লগ ইন করা" }
+          - { en: "Download a video", bn: "একটা ভিডিও ডাউনলোড করা" }
+        answer: 1
+      - id: "ta-5228"
+        prompt: { en: "What should you click when an update comes?", bn: "আপডেট এলে কোথায় ক্লিক করতে হবে?" }
+        options:
+          - { en: "The update", bn: "আপডেটে" }
+          - { en: "The screenshot", bn: "স্ক্রিনশটে" }
+          - { en: "The folder", bn: "ফোল্ডারে" }
+        answer: 1

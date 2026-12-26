@@ -543,3 +543,16 @@ cards:
     examples:
       - { target: "Das ist der Blumenkohl.", ipa: "das ɪst deːɐ̯ ˈbluːməŋkoːl", bases: [{ word: "Das", base: "das" }, { word: "ist", base: "sein" }, { word: "der", base: "der" }, { word: "Blumenkohl", base: "Blumenkohl" }] }
       - { target: "Wo ist der Blumenkohl?", ipa: "voː ɪst deːɐ̯ ˈbluːməŋkoːl", bases: [{ word: "Wo", base: "wo" }, { word: "ist", base: "sein" }, { word: "der", base: "der" }, { word: "Blumenkohl", base: "Blumenkohl" }] }
+  - id: "de-9959"
+    target: "Spargel"
+    ipa: "ˈʃpaʁɡəl"
+    phonetic: "[ˈʃpaʁɡl̩]"
+    phonetic_source: "rules"
+    pos: "noun"
+    gender: "m"
+    tags: ["market"]
+    notes: [{ id: "n1", kind: "note" }]
+    bases: "self"
+    examples:
+      - { target: "Dieser Spargel ist köstlich.", ipa: "ˈdiːzɐ ˈʃpaʁɡəl ɪst ˈkœstlɪç", source: "https://tatoeba.org/en/sentences/show/9724258", bases: [{ word: "Dieser", ref: "de-1455" }, { word: "Spargel", base: "Spargel" }, { word: "ist", base: "sein" }, { word: "köstlich", ref: "de-5301" }] }
+      - { target: "Tom isst Spargel, aber sein Bruder nicht.", ipa: "toːm ɪst ˈʃpaʁɡəl ˈaːbɐ zaɪn ˈbʁuːdɐ nɪçt", source: "https://tatoeba.org/en/sentences/show/1538289", bases: [{ word: "Tom", base: "Tom" }, { word: "isst", ref: "de-1720" }, { word: "Spargel", base: "Spargel" }, { word: "aber", ref: "de-1181" }, { word: "sein", ref: "de-0942" }, { word: "Bruder", ref: "de-1519" }, { word: "nicht", ref: "de-0820" }] }

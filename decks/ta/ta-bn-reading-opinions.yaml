@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-bn-reading-opinions"
+name: "পড়া: মতামত"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "মতামতের শব্দ দিয়ে নতুন একটা পার্ক নিয়ে পাঠকের ছোট চিঠি। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-readers-letters"
+    title: "পাঠকের চিঠি"
+    sentences:
+      - text: "ஆசிரியருக்கு வணக்கம்."
+        reading: "āciriyarukku vaṇakkam."
+        ipa: "aːsiɾijaɾukku ʋaɳakkam"
+      - text: "ஊரில் ஒரு புதிய பூங்கா வருகிறது."
+        reading: "ūril oru putiya pūṅkā varukiṟatu."
+        ipa: "uːɾil oɾu put̪ija puːŋkaː ʋaɾukirat̪u"
+      - text: "குழந்தைகளுக்கு இது பயனுள்ளது."
+        reading: "kuḻantaikaḷukku itu payaṉuḷḷatu."
+        ipa: "kuɻant̪aikaɭukku it̪u pajanuɭɭat̪u"
+      - text: "நான் இதை ஆதரிக்கிறேன்."
+        reading: "nāṉ itai ātarikkiṟēṉ."
+        ipa: "naːn it̪ai aːt̪aɾikkireːn"
+      - text: "சிலர் எதிர்க்கிறார்கள்."
+        reading: "cilar etirkkiṟārkaḷ."
+        ipa: "silaɾ et̪iɾkkiraːɾkaɭ"
+      - text: "அவர்கள் கருத்தும் நியாயம்தான்."
+        reading: "avarkaḷ karuttum niyāyamtāṉ."
+        ipa: "aʋaɾkaɭ kaɾut̪t̪um nijaːjamt̪aːn"
+    questions:
+      - id: "ta-5211"
+        prompt: { en: "What does the writer think of the new park?", bn: "নতুন পার্কটা নিয়ে লেখকের মত কী?" }
+        options:
+          - { en: "Supports it", bn: "সমর্থন করেন" }
+          - { en: "Opposes it", bn: "বিরোধিতা করেন" }
+          - { en: "Has no opinion", bn: "কোনও মত নেই" }
+        answer: 1
+      - id: "ta-5212"
+        prompt: { en: "Who is the park useful for, according to the writer?", bn: "লেখকের মতে পার্কটা কাদের কাজে লাগবে?" }
+        options:
+          - { en: "Children", bn: "বাচ্চাদের" }
+          - { en: "Old people only", bn: "শুধু বয়স্কদের" }
+          - { en: "Shopkeepers", bn: "দোকানদারদের" }
+        answer: 1
+      - id: "ta-5213"
+        prompt: { en: "Does everyone oppose the park?", bn: "সবাই কি পার্কটার বিরোধী?" }
+        options:
+          - { en: "No, only some people do", bn: "না, শুধু কিছু লোক" }
+          - { en: "Yes, everyone does", bn: "হ্যাঁ, সবাই" }
+          - { en: "Nobody does", bn: "কেউই বিরোধী নয়" }
+        answer: 1
