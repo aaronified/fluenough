@@ -34,7 +34,8 @@ alphabet:
 units:
   - decks: ["brx-phrasebook", "brx-first-words", "*"]
     words: 24
-  - planned: { id: "brx-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["brx-sound-differences", "*"]
+    words: 16
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short spoken passage in Bodo showing sound differences" } }
     reading_passages:
