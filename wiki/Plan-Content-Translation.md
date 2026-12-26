@@ -23,8 +23,10 @@ So the reading decks are written in Hindi and Bengali too, for the courses that 
 | Written in the language | Name, description, passage titles, and the `hi` or `bn` text of each question, option and gloss. The English text stays beside it, because the released app needs `en` |
 | App change | None: `v0.16.0` already reads such a file, finds it on the path by the language of instruction, and shows a question in the learner's best known language that it has |
 | Order | Telugu, Kannada, Marathi, Tamil, Bengali (from Hindi), Assamese, Gujarati, Hindustani (from Bengali), then any others; one pull request per course |
-| Size | About 40,000 words of English in 493 decks |
-| Status | Done 2026-12-26: 861 files on `decks-live`, every reading deck of these eight courses (#2588 to #2595). The validator allows it since #2572 and #2597. No native speaker has checked them: each is tagged `unreviewed` |
+| Size | About 42,000 words of English in 514 decks |
+| Status | Done 2026-12-26: 903 files on `decks-live`, every reading deck of these eight courses (#2588 to #2595, #2599). The validator allows it since #2572 and #2597. No native speaker has checked them: each is tagged `unreviewed` |
+| Also found | 32 script and sound decks of 11 smaller courses had only English text; Hindi and Bengali added in #2600 (64 layers). Every English deck of the 32 courses taught from Hindi and Bengali now has both |
+| Keep it so | A card or deck added to a course's English layer later needs its Hindi and Bengali text in the same pull request: #2567 added one Tamil word in English only (#2601) |
 
 ## Order
 
