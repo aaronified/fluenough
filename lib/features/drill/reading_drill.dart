@@ -130,6 +130,7 @@ class ReadingDrill extends StatelessWidget {
       progress: session.progress,
       onClose: onClose,
       going: goingOn(session, answered: answered),
+      choicesBelow: true,
       card: <Widget>[
         _Label(card.passage.title),
         if (question.isTrueFalse) _Label(l10n.readingTrueOrFalse),

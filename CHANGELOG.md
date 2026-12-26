@@ -13,6 +13,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Every script shows its own skills.** A course written in two scripts has separate Read and Write pills for each, marked with a letter of that script, a skill you know shows a star, and a skipped one has no pill.
 - **The language bar stays put.** Moving between Today, Decks, Words and Progress no longer slides the bar at the top along with the page.
 - **Situations make way as you drag.** In Choose situations, the other tiles now move aside while you drag one, so you see the new order before you let go.
+- **Practice cards have a new look.** A coloured band now tops each card with the skill and the deck, and Today's skill card has one too.
+- **The arrows line up with your result.** The back and next arrows beside an answer's result are now as tall as it is, and stay put while the card moves.
 
 ### Fixed
 

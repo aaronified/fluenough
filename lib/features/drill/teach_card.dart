@@ -63,10 +63,10 @@ class TeachCard extends StatelessWidget {
   });
 
   /// Whether the card is drawn inside the shared shell (#509, phase 0): only
-  /// what goes on the card, as one column. The shell's own context row has
-  /// the pill and the deck's name, its card is the [DrillCard], and its body
-  /// scrolls. Otherwise the card is the whole screen, as the walkthrough
-  /// draws it.
+  /// what goes on the card, as one column. The shell's card is the
+  /// [DrillCard], whose band says "New word" and the deck's name, and its body
+  /// scrolls. Otherwise the card is the whole screen, with a pill row of its
+  /// own.
   final bool inShell;
 
   final Card card;

@@ -536,6 +536,11 @@ class _V3QuestionViewState extends State<V3QuestionView> {
     };
     return PlacementFrame(
       number: widget.number,
+      // A field and a microphone are no list to choose from.
+      choicesBelow: switch (_q.mode) {
+        V3Mode.tiles || V3Mode.rateSay || V3Mode.yesNo || V3Mode.pick => true,
+        V3Mode.type || V3Mode.gap || V3Mode.say => false,
+      },
       mode: _drillMode,
       title: Text(_title(l10n)),
       shown: _shown(context),

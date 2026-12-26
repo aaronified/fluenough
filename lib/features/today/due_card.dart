@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/semantics.dart' show OrdinalSortKey;
 import 'package:intl/intl.dart';
 
 import '../../app/app_scope.dart';
@@ -11,6 +12,7 @@ import '../../core/scheduling/script_split.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/skill_visuals.dart';
 import '../../ui/theme.dart';
+import '../../ui/widgets/header_card.dart';
 import '../../ui/widgets/incoming.dart';
 import '../../ui/widgets/mode_pill.dart';
 import '../../ui/widgets/pace_parts.dart';
@@ -35,10 +37,12 @@ const int _arrowMax = 99;
 /// Once some skill is adjusted to the learner ([TodayNumbers.pace]), its
 /// tile carries an arrow, up for more reviews and down for fewer. Before
 /// the first fit, none shows. With nothing due, there is no card. How you
-/// learn opens from the info dot after the hint, as a short popover, and as
-/// a page from Settings and Progress.
+/// learn opens from the info dot at the end of the band, as a short popover,
+/// and as a page from Settings and Progress.
 ///
-/// Design screen `today`, the `primaryContainer` section named "Due now".
+/// Design screen `today`, the section named "Due now", drawn as a header card
+/// (owner, 2026-12-26: "I will go with A. Looks cleaner."): the hint on the
+/// band, the tiles under it on `surface`.
 class DueCard extends StatelessWidget {
   const DueCard({super.key, required this.numbers});
 
@@ -47,7 +51,6 @@ class DueCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final scheme = Theme.of(context).colorScheme;
     if (numbers.allDone) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsetsDirectional.only(bottom: 16),
@@ -55,21 +58,18 @@ class DueCard extends StatelessWidget {
         container: true,
         explicitChildNodes: true,
         label: l10n.todayDueSection,
-        child: Container(
-          // The hint row is 48 dp tall for the info dot's tap target and its
-          // text sits in the middle, so 10 above keeps the gap to the
-          // heading as even as the 24 at the sides and below.
-          padding: const EdgeInsetsDirectional.fromSTEB(24, 10, 24, 24),
-          decoration: BoxDecoration(
-            color: scheme.primaryContainer,
-            borderRadius: BorderRadius.circular(AppRadii.hero),
+        child: HeaderCard(
+          badge: const CardBadge(icon: Icons.touch_app),
+          // A screen reader reads the info dot before the sentence, as it did
+          // when the dot was drawn before it.
+          title: Semantics(
+            sortKey: const OrdinalSortKey(1),
+            child: Text(l10n.todayDueHint),
           ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: <Widget>[
-              _Hint(numbers: numbers),
-              _SkillGrid(numbers: numbers),
-            ],
+          trailing: _HintInfo(numbers: numbers),
+          child: Padding(
+            padding: const EdgeInsets.all(10),
+            child: _SkillGrid(numbers: numbers),
           ),
         ),
       ),
@@ -77,57 +77,38 @@ class DueCard extends StatelessWidget {
   }
 }
 
-/// The line above the skill tiles, "Tap a skill to practise only that", with
-/// an info dot after it (owner, 2026-11-04) that opens a short popover with
-/// the language's part of How you learn. Always shown with the tiles.
-class _Hint extends StatelessWidget {
-  const _Hint({required this.numbers});
+/// The info dot after "Tap a skill to practise only that" (owner,
+/// 2026-11-04), which opens a short popover with the language's part of How
+/// you learn.
+class _HintInfo extends StatelessWidget {
+  const _HintInfo({required this.numbers});
 
   final TodayNumbers numbers;
 
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context)!;
-    final theme = Theme.of(context);
     // The language the popover shows: the one in the bar, else the first.
     final language =
         AppScope.read(context).shownLanguage ??
         numbers.daily.firstOrNull?.language.code;
-    final style = theme.textTheme.bodyMedium!.copyWith(
-      color: theme.colorScheme.onPrimaryContainer,
-    );
-    // The icon's 48 dp box and the sentence's first line share a centre: the
-    // sentence is pushed down by half the difference, so a wrapped sentence
-    // keeps the icon level with its first line.
-    final lineHeight = MediaQuery.textScalerOf(context)
-        .scale(style.fontSize! * (style.height ?? 1.3));
-    final textTop = ((48 - lineHeight) / 2).clamp(0.0, 48.0);
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: <Widget>[
-        Semantics(
-          button: true,
-          label: l10n.todayDueHintInfo,
-          onTap: () => showHowYouLearnPopover(context, language),
-          excludeSemantics: true,
-          child: IconButton(
-            tooltip: l10n.hintInfo,
-            onPressed: () => showHowYouLearnPopover(context, language),
-            icon: const Icon(Icons.info_outline),
-            iconSize: 20,
-            // The icon stays small; the tap target is the 48 dp minimum.
-            constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
-            padding: EdgeInsets.zero,
-            visualDensity: VisualDensity.standard,
-          ),
-        ),
-        Expanded(
-          child: Padding(
-            padding: EdgeInsetsDirectional.only(start: 4, top: textTop),
-            child: Text(l10n.todayDueHint, style: style),
-          ),
-        ),
-      ],
+    return Semantics(
+      sortKey: const OrdinalSortKey(0),
+      button: true,
+      label: l10n.todayDueHintInfo,
+      onTap: () => showHowYouLearnPopover(context, language),
+      excludeSemantics: true,
+      child: IconButton(
+        tooltip: l10n.hintInfo,
+        onPressed: () => showHowYouLearnPopover(context, language),
+        color: Theme.of(context).colorScheme.onSecondaryContainer,
+        icon: const Icon(Icons.info_outline),
+        iconSize: 20,
+        // The icon stays small; the tap target is the 48 dp minimum.
+        constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
+        padding: EdgeInsets.zero,
+        visualDensity: VisualDensity.standard,
+      ),
     );
   }
 }
@@ -311,80 +292,83 @@ class _SkillTile extends StatelessWidget {
         ? _emptyTileOpacity
         : 1.0;
     final moved = mark;
-    final body = Padding(
-      padding: const EdgeInsetsDirectional.symmetric(
-        horizontal: 6,
-        vertical: 8,
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: <Widget>[
-          // The icon, the number and the arrow share a row (owner,
-          // 2026-10-26). The arrow keeps its full contrast on a dimmed tile,
-          // the only place Today shows a skill's pace; its room is kept when
-          // there is none, so that the tiles sit level, and given to the
-          // number above 99.
-          Row(
-            spacing: 4,
-            children: <Widget>[
+    final body = ConstrainedBox(
+      constraints: const BoxConstraints(minHeight: 60),
+      child: Padding(
+        padding: const EdgeInsetsDirectional.symmetric(
+          horizontal: 10,
+          vertical: 8,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: <Widget>[
+            // The icon, the number and the arrow share a row (owner,
+            // 2026-10-26). The arrow keeps its full contrast on a dimmed tile,
+            // the only place Today shows a skill's pace; its room is kept when
+            // there is none, so that the tiles sit level, and given to the
+            // number above 99.
+            Row(
+              spacing: 4,
+              children: <Widget>[
+                Opacity(
+                  opacity: opacity,
+                  child: skill == null
+                      ? _scriptPill(scheme)
+                      : ModePill(
+                          skill: skill!,
+                          size: ModePillSize.small,
+                          muted: noVoice,
+                        ),
+                ),
+                Expanded(
+                  child: Opacity(
+                    opacity: opacity,
+                    child: fitted(
+                      number,
+                      alignment: AlignmentDirectional.centerEnd,
+                    ),
+                  ),
+                ),
+                if (count <= _arrowMax || incoming || noVoice)
+                  SizedBox.square(
+                    dimension: PaceMark.size,
+                    child: moved == null ? null : PaceMark(direction: moved),
+                  ),
+              ],
+            ),
+            // The name is pinned to the bottom of the tile, so that the names
+            // in a row share a baseline whatever else a tile holds (#849,
+            // owner, 2026-10-25): a voiceless tile's note sits above its name.
+            const SizedBox(height: 4),
+            const Spacer(),
+            if (noVoice)
               Opacity(
                 opacity: opacity,
-                child: skill == null
-                    ? _scriptPill(scheme)
-                    : ModePill(
-                        skill: skill!,
-                        size: ModePillSize.small,
-                        muted: noVoice,
-                      ),
-              ),
-              Expanded(
-                child: Opacity(
-                  opacity: opacity,
-                  child: fitted(
-                    number,
-                    alignment: AlignmentDirectional.centerEnd,
+                child: fitted(
+                  Text(
+                    l10n.commonNoVoice,
+                    maxLines: 1,
+                    softWrap: false,
+                    style: small.copyWith(color: scheme.onSurfaceVariant),
                   ),
                 ),
               ),
-              if (count <= _arrowMax || incoming || noVoice)
-                SizedBox.square(
-                  dimension: PaceMark.size,
-                  child: moved == null ? null : PaceMark(direction: moved),
-                ),
-            ],
-          ),
-          // The name is pinned to the bottom of the tile, so that the names
-          // in a row share a baseline whatever else a tile holds (#849,
-          // owner, 2026-10-25): a voiceless tile's note sits above its name.
-          const SizedBox(height: 4),
-          const Spacer(),
-          if (noVoice)
             Opacity(
               opacity: opacity,
               child: fitted(
                 Text(
-                  l10n.commonNoVoice,
+                  label,
                   maxLines: 1,
                   softWrap: false,
-                  style: small.copyWith(color: scheme.onSurfaceVariant),
+                  style: small.copyWith(
+                    fontWeight: FontWeight.w600,
+                    color: scheme.onSurfaceVariant,
+                  ),
                 ),
               ),
             ),
-          Opacity(
-            opacity: opacity,
-            child: fitted(
-              Text(
-                label,
-                maxLines: 1,
-                softWrap: false,
-                style: small.copyWith(
-                  fontWeight: FontWeight.w600,
-                  color: scheme.onSurfaceVariant,
-                ),
-              ),
-            ),
-          ),
-        ],
+          ],
+        ),
       ),
     );
 
@@ -399,7 +383,7 @@ class _SkillTile extends StatelessWidget {
     // The fill is dimmed as the content is, so that the tile looks as one
     // dimmed whole, while the arrow keeps its contrast.
     final tile = Material(
-      color: scheme.surfaceContainerLowest.withValues(alpha: opacity),
+      color: scheme.surface.withValues(alpha: opacity),
       borderRadius: radius,
       clipBehavior: Clip.antiAlias,
       child: onTap == null ? body : InkWell(onTap: onTap, child: body),

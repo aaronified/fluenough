@@ -484,19 +484,29 @@ void main() {
         expect(tester.takeException(), isNull, reason: 'fits at 1.4x');
         expect(find.text(l10n.todayDueHint), findsOneWidget);
         expect(find.bySemanticsLabel(l10n.todayDueHintInfo), findsOneWidget);
-        // The info dot comes before the sentence in reading order.
+        // The info dot ends the card's band, after the sentence, and is
+        // still read before it.
         final dot = find.descendant(
           of: find.byType(DueCard),
           matching: find.byTooltip(l10n.hintInfo),
         );
         final dotRect = tester.getRect(dot);
         final hintRect = tester.getRect(find.text(l10n.todayDueHint));
-        expect(dotRect.right, lessThanOrEqualTo(hintRect.left));
+        expect(dotRect.left, greaterThanOrEqualTo(hintRect.right));
         // The older "Adjusted to you" strip is gone from Today.
         expect(find.text(l10n.adjustedTitle), findsNothing);
         expect(dot, findsOneWidget);
         await tester.ensureVisible(dot);
         await tester.pumpAndSettle();
+        final read = <String>[
+          for (final node in tester.semantics.simulatedAccessibilityTraversal())
+            node.getSemanticsData().label,
+        ];
+        expect(read, contains(l10n.todayDueHintInfo));
+        expect(
+          read.indexOf(l10n.todayDueHintInfo),
+          lessThan(read.indexOf(l10n.todayDueHint)),
+        );
         // Ask for the figures now: they are worked out off the main thread, so
         // the popover is not settled on (a spinner never settles).
         expect(state.pacing.paces, anyOf(isNull, isNotNull));

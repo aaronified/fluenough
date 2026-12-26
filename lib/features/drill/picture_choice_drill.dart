@@ -83,6 +83,7 @@ class PictureChoiceDrill extends StatelessWidget {
       onClose: onClose,
       needsSound: _hears && !answered,
       going: goingOn(session, answered: answered),
+      choicesBelow: true,
       card: <Widget>[
         ...(_hears
             ? _heardCard(context, answered)

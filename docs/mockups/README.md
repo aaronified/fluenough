@@ -6,12 +6,6 @@ The wiki is the source of truth for documentation: https://github.com/aaronified
 
 ## Awaiting approval
 
-- `two-tone-cards.html` (`two-tone-cards.md`): Today's "Tap a skill to practise
-  only that" card and the teaching and evaluation cards in the two-tone header
-  card look (owner, 2026-12-26: "Mockup first"). Present, A (header band,
-  recommended) and B (prompt and answer split); Hindi and Bengali, light and
-  dark, 1.4x.
-
 - `today-chain.html`: the Today chain's screens still to build (owner,
   2026-10-23: "Do all the mockups needed for the today chain together, in one
   screen."): situation cheatsheets and their inspect view (#724, built in 0.7.0, so no longer awaiting), the decks
@@ -68,6 +62,12 @@ These were fully built, so their mockups were deleted. Code comments still
 name them. They are in git at 19d200b
 (`git show 19d200b:docs/mockups/<name>.html`):
 
+- `two-tone-cards.html`: the drill card, Today's skill card and the teaching
+  and evaluation cards in the two-tone header card look (owner, 2026-12-26:
+  "I will go with A. Looks cleaner. Build and then release once merged."),
+  built and removed once built. It is in git history at `7bade7633`:
+  `git show 7bade7633:docs/mockups/two-tone-cards.html`, with
+  `two-tone-cards.md`.
 - `private-your-decks.html`, `private-import-review.html` and `private-update-summary.html`: private language packages (#1017, `wiki/Plan-Private-Languages.md` tasks 8, 14 to 18), approved by the owner, 2026-11-13 ("mockup is fine"), built in the third slice and removed once built (owner, 2026-10-16: "Remove when built"). They are in git history at `432a51e`: `git show 432a51e:docs/mockups/private-your-decks.html`, with the `.md` notes of the same names.
 - `reviewer-mode.html`: reviewer mode (#471, #476, #477, #508), approved by
   the owner, 2026-10-17 ("The reviewer mode mockup looks fine. Build it."),

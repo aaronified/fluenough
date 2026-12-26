@@ -7,10 +7,11 @@ import '../../app/skill.dart';
 import '../../core/feedback/content_report.dart';
 import '../../core/scheduling/daily_timer.dart';
 import '../../l10n/app_localizations.dart';
+import '../skill_visuals.dart';
 import '../theme.dart';
-import 'mode_pill.dart';
 import 'content_report.dart';
 import 'feedback_banner.dart';
+import 'header_card.dart';
 import 'teach_swipe.dart';
 import 'wave_progress.dart';
 import 'whole_words.dart';
@@ -266,11 +267,11 @@ class DrillGoing {
 ///
 /// 1. A 64 px header: close button, the progress wave, "3/8", and the
 ///    bug icon (ADR-0021).
-/// 2. A scrolling body: the skill's pill and the deck's name, then the
-///    [card] — a 40 px-cornered `surfaceContainerHigh` panel as tall as its
-///    content — then [belowCard], where the answer field and keyboard hint
-///    go. The body scrolls only when the header, card and foot do not fit the
-///    screen together (#482).
+/// 2. A scrolling body: the [card], a two-tone header card as tall as its
+///    content, whose band ([DrillBand]) has the skill's badge, what the card
+///    is and the deck's name; then [belowCard], where the answer field and
+///    keyboard hint go. The body scrolls only when the header, card and foot
+///    do not fit the screen together (#482).
 /// 3. A fixed foot: [feedback] above [actions]. Where both are empty (a
 ///    teach card, a set, a question answered with nothing left to grade) the
 ///    foot is not there and the card takes its space.
@@ -303,7 +304,8 @@ class DrillFrame extends StatefulWidget {
     this.report,
     this.needsSound = false,
     this.going,
-    this.pillLabel,
+    this.bandLabel,
+    this.choicesBelow = false,
     this.fade = false,
     this.snugCard = false,
     this.positionLabel,
@@ -318,10 +320,15 @@ class DrillFrame extends StatefulWidget {
   /// for a screen with no such swipe.
   final DrillGoing? going;
 
-  /// What the skill's pill says before the skill's name, "New word", for a
-  /// card taught: the pill reads "New word · Recognition", in the skill's
-  /// colour (owner, 2026-10-31, doubt 4).
-  final String? pillLabel;
+  /// What the card's band says in place of the skill's name, "New word" or
+  /// "Rule", for a card taught: the badge is in the colour of the skill it
+  /// leads into (owner, 2026-10-31, doubt 4), and a screen reader still hears
+  /// the skill, "New word · Recognition".
+  final String? bandLabel;
+
+  /// Whether [belowCard] lists answers to choose from: the card's band then
+  /// goes slim where the text is large, so that more of them are in view.
+  final bool choicesBelow;
 
   /// Whether the soft fade at the foot of the body is all that says there is
   /// more below, as on a teach card. Otherwise an arrow stands in it, so that
@@ -341,7 +348,7 @@ class DrillFrame extends StatefulWidget {
   /// raised, on the card itself (ADR-0026).
   final bool needsSound;
 
-  /// The skill's pill above the card; none for a screen that is no question.
+  /// The skill in the card's band; none for a screen that is no question.
   final Skill? skill;
 
   /// The deck's name, from the deck file.
@@ -420,8 +427,6 @@ class _DrillFrameState extends State<DrillFrame> {
 
   @override
   Widget build(BuildContext context) {
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
     final DrillFrame(
       :skill,
       :deckName,
@@ -435,6 +440,17 @@ class _DrillFrameState extends State<DrillFrame> {
     final done = total == 0 ? 0.0 : (position - 1) / total;
     final compact = keyboardOpen(context);
     final gap = compact ? 8.0 : 16.0;
+    // The band gives way where its room is wanted: for the words while they
+    // are typed, and for the answers to choose from at large text.
+    final slim = compact || (widget.choicesBelow && _largeText(context));
+    final band = skill == null && deckName.isEmpty
+        ? null
+        : DrillBand(
+            skill: skill,
+            label: widget.bandLabel,
+            deckName: deckName,
+            slim: slim,
+          );
 
     final hasFoot = feedback != null || actions.isNotEmpty;
     // Tabs that stay stand at the foot, beside what is in it, or in a strip
@@ -454,38 +470,12 @@ class _DrillFrameState extends State<DrillFrame> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
-          if (skill != null || deckName.isNotEmpty) ...<Widget>[
-            Row(
-              children: <Widget>[
-                // Flexible, so that a long skill name in a
-                // large text scale wraps inside the pill
-                // rather than pushing the row off the screen.
-                if (skill != null) ...<Widget>[
-                  Flexible(
-                    child: ModePill(skill: skill, prefix: widget.pillLabel),
-                  ),
-                  const SizedBox(width: 8),
-                ],
-                Expanded(
-                  child: WholeWords(
-                    child: Text(
-                      deckName,
-                      style: theme.textTheme.bodyMedium!.copyWith(
-                        color: scheme.onSurfaceVariant,
-                        fontSize: 13,
-                      ),
-                    ),
-                  ),
-                ),
-              ],
-            ),
-            SizedBox(height: gap),
-          ],
           // Always this one widget, so that the card's own
           // widgets, such as a speaker that played as it
           // appeared, keep their state as needsSound changes.
           _NeedsSound(
             card: widget.card,
+            band: band,
             active: widget.needsSound,
             compact: compact,
             snug: widget.snugCard,
@@ -509,34 +499,31 @@ class _DrillFrameState extends State<DrillFrame> {
         ],
       ),
     );
+    final buttons = actions.isEmpty
+        ? null
+        : Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            spacing: 10,
+            children: actions,
+          );
     final bodyAndFoot = <Widget>[
       Expanded(
         // A question whose answers start under the screen says so.
-        child: _MoreBelow(sign: !widget.fade && !compact, child: scroll),
+        child: TeachSlide(
+          child: _MoreBelow(sign: !widget.fade && !compact, child: scroll),
+        ),
       ),
       if (hasFoot)
         Padding(
           padding: compact
-              ? const EdgeInsetsDirectional.fromSTEB(16, 8, 16, 8)
-              : EdgeInsetsDirectional.fromSTEB(
-                  tabs && going.onBack != null ? TeachSwipe.tabRoom : 16,
-                  12,
-                  tabs ? TeachSwipe.tabRoom : 16,
-                  20,
-                ),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: <Widget>[
-              if (feedback != null) ...<Widget>[
-                feedback,
-                if (actions.isNotEmpty) const SizedBox(height: 10),
-              ],
-              for (var i = 0; i < actions.length; i++) ...<Widget>[
-                if (i > 0) const SizedBox(height: 10),
-                actions[i],
-              ],
-            ],
+              ? const EdgeInsets.symmetric(vertical: 8)
+              : const EdgeInsets.only(top: 12, bottom: 20),
+          // Tabs that stay are as tall as the banner, or, with none, the
+          // buttons (owner, 2026-12-26).
+          child: TeachFoot(
+            below: feedback == null ? null : buttons,
+            child: feedback ?? buttons!,
           ),
         )
       else if (tabs)
@@ -565,6 +552,7 @@ class _DrillFrameState extends State<DrillFrame> {
                   onNext: going.onNext,
                   onBack: going.onBack,
                   pinned: tabs,
+                  beside: tabs && hasFoot,
                   atFoot: low,
                   // Over a foot with its own buttons the tabs show only
                   // while the card is swiped.
@@ -653,54 +641,188 @@ class _MoreBelowState extends State<_MoreBelow> {
   }
 }
 
-/// The drill's card: as tall as its content, 40 px corners,
-/// `surfaceContainerHigh` in the design's outline, its children centred and 12
-/// apart; [compact], while the keyboard is open, with less padding and 8 apart.
-/// [DrillFrame] puts one in; use it on its own only in a preview.
+/// The text size from which a card gives up padding, and a band over answers
+/// its second line.
+bool _largeText(BuildContext context) =>
+    MediaQuery.textScalerOf(context).scale(10) > 12.5;
+
+/// The band across the top of the drill's card, as on every header card
+/// (owner, 2026-12-26: "I will go with A. Looks cleaner."): the skill's badge
+/// in its [ModeColors], [label] ("New word", "Rule") or else the skill's
+/// name, and the deck's name under it. A screen reader hears the skill with a
+/// [label], "New word · Recognition", and then the deck's name. [slim], it is
+/// one low line with a small badge.
+class DrillBand extends StatelessWidget {
+  const DrillBand({
+    super.key,
+    this.skill,
+    this.label,
+    required this.deckName,
+    this.slim = false,
+  });
+
+  final Skill? skill;
+  final String? label;
+  final String deckName;
+  final bool slim;
+
+  /// The badge's width and height on a [slim] band.
+  static const double slimBadge = 28;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
+    final ink = scheme.onSecondaryContainer;
+    final skill = this.skill;
+    final label = this.label;
+    final name = skill?.label(l10n);
+    // The deck's name is the title on a card of no skill.
+    final title = label ?? name ?? deckName;
+    final under = label == null && name == null ? '' : deckName;
+    final titleStyle = slim
+        ? theme.textTheme.titleSmall!
+        : theme.textTheme.titleMedium!;
+    final heading = WholeWords(
+      child: Text(
+        title,
+        semanticsLabel: label != null && name != null
+            ? l10n.shellPillLabel(label, name)
+            : null,
+        style: titleStyle.copyWith(color: ink),
+      ),
+    );
+    final small = theme.textTheme.bodySmall!.copyWith(color: ink);
+    final size = slim ? slimBadge : CardBadge.size;
+    return ColoredBox(
+      color: scheme.secondaryContainer,
+      child: Padding(
+        padding: EdgeInsetsDirectional.symmetric(
+          horizontal: 14,
+          vertical: slim ? 6 : 12,
+        ),
+        child: ConstrainedBox(
+          // With the padding, at least 64 tall, or 40 slim.
+          constraints: BoxConstraints(minHeight: slim ? slimBadge : 40),
+          child: Row(
+            children: <Widget>[
+              if (skill != null) ...<Widget>[
+                Container(
+                  width: size,
+                  height: size,
+                  decoration: BoxDecoration(
+                    color: ModeColors.of(context).forSkill(skill).container,
+                    borderRadius: BorderRadius.circular(
+                      slim ? AppRadii.control : AppRadii.field,
+                    ),
+                  ),
+                  child: Icon(
+                    skill.icon,
+                    size: slim ? 18 : 24,
+                    color: ModeColors.of(context).forSkill(skill).onContainer,
+                  ),
+                ),
+                SizedBox(width: slim ? 8 : 12),
+              ],
+              Expanded(
+                child: slim
+                    // The deck follows on the same line where it fits.
+                    ? Wrap(
+                        crossAxisAlignment: WrapCrossAlignment.end,
+                        children: <Widget>[
+                          heading,
+                          if (under.isNotEmpty)
+                            WholeWords(
+                              child: Text(
+                                l10n.pathMetaJoin('', under),
+                                semanticsLabel: under,
+                                style: small,
+                              ),
+                            ),
+                        ],
+                      )
+                    : Column(
+                        mainAxisSize: MainAxisSize.min,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: <Widget>[
+                          heading,
+                          if (under.isNotEmpty) ...<Widget>[
+                            const SizedBox(height: 2),
+                            WholeWords(child: Text(under, style: small)),
+                          ],
+                        ],
+                      ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The drill's card, a header card: `surfaceContainerLow` in a 1 px
+/// `outlineVariant` outline with [AppRadii.card] corners, [band] across its
+/// top and under it its children, centred and 12 apart; [compact], while the
+/// keyboard is open, with less padding and 8 apart. [DrillFrame] puts one in;
+/// use it on its own only in a preview.
 class DrillCard extends StatelessWidget {
   const DrillCard({
     super.key,
     required this.children,
+    this.band,
     this.compact = false,
     this.snug = false,
   });
 
   final List<Widget> children;
+
+  /// A [DrillBand], across the top of the card; none without it.
+  final Widget? band;
   final bool compact;
 
-  /// Less padding and gap, but the full corners: the card over a result.
+  /// Less padding and gap: the card over a result.
   final bool snug;
 
   @override
   Widget build(BuildContext context) => _card(
     context,
     // At the largest text the room goes to the words and the answers.
-    snug: snug || MediaQuery.textScalerOf(context).scale(10) > 12.5,
+    snug: snug || _largeText(context),
   );
 
-  Widget _card(BuildContext context, {required bool snug}) => DecoratedBox(
-    decoration: AppCards.decoration(
-      Theme.of(context).colorScheme,
-      color: Theme.of(context).colorScheme.surfaceContainerHigh,
-      radius: compact ? AppRadii.card : AppRadii.drillCard,
-    ),
-    child: Padding(
-      padding: compact
-          ? const EdgeInsetsDirectional.symmetric(horizontal: 16, vertical: 12)
-          : snug
-          ? const EdgeInsetsDirectional.symmetric(horizontal: 16, vertical: 20)
-          : const EdgeInsetsDirectional.symmetric(horizontal: 20, vertical: 28),
+  Widget _card(BuildContext context, {required bool snug}) {
+    final scheme = Theme.of(context).colorScheme;
+    return Material(
+      color: scheme.surfaceContainerLow,
+      shape: AppCards.shape(scheme),
+      clipBehavior: Clip.antiAlias,
       child: Column(
-        mainAxisAlignment: MainAxisAlignment.center,
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: <Widget>[
-          for (var i = 0; i < children.length; i++) ...<Widget>[
-            if (i > 0) SizedBox(height: compact || snug ? 8 : 12),
-            children[i],
-          ],
+          ?band,
+          Padding(
+            padding: compact
+                ? const EdgeInsetsDirectional.fromSTEB(16, 10, 16, 12)
+                : snug
+                ? const EdgeInsetsDirectional.all(16)
+                : const EdgeInsetsDirectional.fromSTEB(20, 20, 20, 24),
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: <Widget>[
+                for (var i = 0; i < children.length; i++) ...<Widget>[
+                  if (i > 0) SizedBox(height: compact || snug ? 8 : 12),
+                  children[i],
+                ],
+              ],
+            ),
+          ),
         ],
       ),
-    ),
-  );
+    );
+  }
 }
 
 /// Whether the soft keyboard is open over the screen: a typed answer is
@@ -716,10 +838,13 @@ bool keyboardOpen(BuildContext context) =>
 class _NeedsSound extends StatelessWidget {
   const _NeedsSound({
     required this.card,
+    required this.band,
     required this.active,
     required this.compact,
     this.snug = false,
   });
+
+  final Widget? band;
 
   final bool snug;
 
@@ -736,11 +861,17 @@ class _NeedsSound extends StatelessWidget {
       listenable: Listenable.merge(<Listenable>[state.volume, state.settings]),
       builder: (context, _) {
         if (!active || !state.needsVolume) {
-          return DrillCard(compact: compact, snug: snug, children: card);
+          return DrillCard(
+            band: band,
+            compact: compact,
+            snug: snug,
+            children: card,
+          );
         }
         final l10n = AppLocalizations.of(context)!;
         final theme = Theme.of(context);
         return DrillCard(
+          band: band,
           compact: compact,
           snug: snug,
           children: <Widget>[

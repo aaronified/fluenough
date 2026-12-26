@@ -14,7 +14,18 @@ The source was the approved mockup `language-selection.html` (`.cc`, `.cch`,
 once the setup was built (git history). The values are copied here.
 
 Colours are solid: the mockup's header gradient is a solid `secondaryContainer`
-band. No new mockup is made.
+band.
+
+The next day the drill card, Today's skill card and the pinned chevrons took the
+same look, from a mockup whose design A was approved and then removed (git
+history, `two-tone-cards.html` at `7bade7633`):
+
+> "Can we make the chevrons sync up with the positioning and size of the central
+> band? That would look more polished."
+>
+> "I will go with A. Looks cleaner. Build and then release once merged."
+>
+> Owner, 2026-12-26
 
 ## 1. Tokens
 
@@ -35,6 +46,11 @@ Colours are `ColorScheme` roles, corners `AppRadii`, text `TextTheme` styles.
 | Status line in a card | `ModeColors.pillLearn` | `chip` (12); padding 12 sides, 10 top and bottom; margin 10 | `bodySmall` |
 | Outlined button | `outline` border, `primary` label | stadium | |
 | Sheet | `surface`; pure black: `surfaceContainerLow` | top corners `sheet` (32) | |
+| Drill card | as Card | as Card; under the band, padding 20 sides and top, 24 bottom; 16 all round at large text (over 1.25x); 16 sides, 10 top, 12 bottom with the keyboard open | |
+| Drill band | as Header band; badge in the skill's mode colour, 48, `field` | min height 64; padding 14 sides, 12 top and bottom; gap 12 | the skill, "New word" or "Rule" `titleMedium`, the deck `bodySmall`, 2 apart |
+| Slim drill band | as Drill band; badge 28, `control`, icon 18 | min height 40; padding 14 sides, 6 top and bottom; gap 8. With the keyboard open, and on a card with answers to choose from under it at large text | title `titleSmall`, then "· deck" in `bodySmall` on the same line where it fits |
+| Due card tile | `surface`, no outline | `field`; min height 60; padding 10 sides, 8 top and bottom; 8 apart; dimmed to 55% with nothing due | as today |
+| Pinned chevron | `secondaryContainer` | 48 wide, 8 from the banner; its top, bottom and height the answer banner's (the buttons' where there is no banner); `card` corners on the inner side | |
 | Chips, filled and tonal buttons, dialogs, snackbars | as today | | |
 
 The skills sheet's pair card (`.pair`) is the same card without a band: a name
@@ -62,7 +78,9 @@ These reach screens with no code of their own.
 | `GroupedTile` | none |
 | `DeckGlyph` | add `bool filled = false`: `primary` with `onPrimary`, for a header band. In rows it stays `secondaryContainer` |
 | `StatTile` | `compact` and `large` add the outline and keep their corners |
-| `DrillCard` | add the outline; fill and corners stay |
+| `DrillCard` | a header card: `surfaceContainerLow`, the outline, `card` corners, a `DrillBand` across the top |
+| `DrillBand` | new, in `lib/ui/widgets/drill_frame.dart`: the skill (or "New word", "Rule") and the deck, in place of the pill row above the card. A screen reader still hears the skill |
+| `TeachSwipe`, `TeachFoot`, `TeachSlide` | a chevron that stays beside a foot is as tall as what is in it, and stays still while the card follows the finger |
 | `ProfileAvatar` | add `bool filled = false`, as `DeckGlyph` |
 | `HeaderCard`, `HeaderBand`, `CardBadge` | new, in `lib/ui/widgets/header_card.dart` |
 
@@ -148,7 +166,8 @@ theme only.
 | Screen or sheet | Files | Change |
 |---|---|---|
 | Today | `today/today_page.dart` | fact cards: outline |
-| Due card, daily ring | `today/due_card.dart`, `daily_card.dart` | none: already solid fills |
+| Due card | `today/due_card.dart` | `HeaderCard` with a `touch_app` `CardBadge`: the hint is the title, the info dot ends the band, the tiles are on `surface` |
+| Daily ring | `today/daily_card.dart` | none: already a solid fill |
 | Streak card | `today/streak_card.dart` | `HeaderCard` with `CardBadge`; the week and the counts under it |
 | Culture card on Today | `culture/culture_cards.dart` | `HeaderCard` with no child |
 | Finished works, situations | `culture/completed_works_card.dart`, `today/situations_card.dart` | works: outline; situation buttons: theme only |
@@ -173,7 +192,7 @@ theme only.
 | Achievements | `achievements/achievements_page.dart`, `achievements_view.dart`, `badge_tile.dart`, `recent_badge_line.dart`, `achievement_announcement.dart` | badge, recent and past cards: outline |
 | Badge and levels sheets | `achievements/badge_sheet.dart` | theme only |
 | Summary | `summary/summary_page.dart` | unlocked card: outline |
-| Drill | `drill/drill_page.dart`, `lib/ui/widgets/drill_frame.dart` | `DrillCard`: outline |
+| Drill | `drill/drill_page.dart`, `lib/ui/widgets/drill_frame.dart` | `DrillCard` with its `DrillBand`; every screen in the drill frame, teaching cards, set cards, walkthrough and Find my level included |
 | Drill types, walkthrough, drill sheets and dialogs | the rest of `drill/` | theme only: answers are outlined already, and their colours mean right or wrong |
 | Settings | `settings/settings_page.dart` | profile card: outline, the name on a `HeaderBand` with a filled `ProfileAvatar` |
 | Look and language | `settings/appearance_page.dart` | blocks and preview: outline |
@@ -195,7 +214,7 @@ theme only.
 | Download note under the language bar | `downloads/course_download_note.dart` | none: a bar, not a card |
 | Script guide, What's new | `script/script_guide_page.dart`, `whats_new/whats_new_prompt.dart` | theme only |
 | Welcome, tour, sound check | `onboarding/welcome_step.dart`, `tour_step.dart`, `sound_check_step.dart` | theme only |
-| Find my level | `placement/find_level_*.dart`, `placement_page.dart`, `v3_*.dart`, `placed_review_choice.dart`, `onboarding_placement.dart`, `online_speech_ask.dart` | theme only |
+| Find my level | `placement/find_level_*.dart`, `placement_page.dart`, `v3_*.dart`, `placed_review_choice.dart`, `onboarding_placement.dart`, `online_speech_ask.dart` | theme only; its questions are drill cards, and have no band where there is no deck or skill |
 | Splash | `splash/splash_gate.dart` | none: the mark alone |
 | Gallery | `gallery/` | none: debug builds only |
 
@@ -259,6 +278,12 @@ slices use the widgets above.
   by skill and the profile card, the group of a deck's words, the outline of
   the How you learn entry, and a fix to the Words bar, whose Known and New
   parts had no height.
+- **Due card reading order (2026-12-26):** the info dot is drawn at the end of
+  the band, and a screen reader still reads it before the hint, as before.
+- **Match pairs:** an open tile takes `surface`, so that it shows on the card,
+  whose fill it had.
+- **Full-screen teach and rule cards:** `TeachCard` and `RuleCard` outside the
+  drill frame are not used by the app and keep their pill row.
 - **Not restyled:** `decks/skipped_script_section.dart` still passes its own
   `GroupedList` gap, and `CardTiles` is not added: both come with
   [Plan-Language-Selection](Plan-Language-Selection.md).

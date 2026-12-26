@@ -54,10 +54,10 @@ class SetDrill extends StatelessWidget {
     );
 
     return DrillFrame(
-      // The pill is the colour of the skill the set leads into: "New words ·
-      // Recognition" (owner, 2026-10-31, #509).
+      // The band's badge is the colour of the skill the set leads into (owner,
+      // 2026-10-31, #509); the band says "New words" or "New letters".
       skill: Skill.recognition,
-      pillLabel: part.members.every((card) => isLetterCard(state, card))
+      bandLabel: part.members.every((card) => isLetterCard(state, card))
           ? l10n.shellNewLetters
           : l10n.shellNewWords,
       deckName: session.deck.deck.name,

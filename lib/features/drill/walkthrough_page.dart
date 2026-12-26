@@ -104,14 +104,14 @@ class _WalkthroughPageState extends State<WalkthroughPage> {
         state.settings.learnsAlphabet(language.code) &&
         state.scriptLearned(language.code);
     // The shared shell's teach frame (#509, the approved mockup's "Teach:
-    // Relearn"): the header, the skill pill, one card and no foot, going on
-    // and back by swipe and the chevrons. The pill says "New word" for every
+    // Relearn"): the header, one card and no foot, going on and back by
+    // swipe and the chevrons. The card's band says "New word" for every
     // card of the walk, as the mockup draws it, whether or not it is taught.
     return DrillFrame(
       // One swipe's state for each card.
       key: ValueKey<String>(card.id),
       skill: Skill.recognition,
-      pillLabel: newCardLabel(l10n, state, card),
+      bandLabel: newCardLabel(l10n, state, card),
       deckName: entry.deck.name,
       position: index + 1,
       total: cards.length,

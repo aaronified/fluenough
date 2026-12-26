@@ -23,6 +23,9 @@ import '../theme.dart';
 ///   after the drag ends. A tap, a vertical scroll or a press on the speaker
 ///   shows nothing. They can be tapped whether shown or not, and a quick tap
 ///   on a hidden one both moves the card and shows them for the same 1 s.
+/// - **Beside a foot** ([beside], owner, 2026-12-26), the chevrons that stay
+///   are as tall as what is in it: a [TeachFoot] in [child] draws them, and
+///   only what is in a [TeachSlide] follows the finger.
 ///
 /// [onNext] runs once the card has settled on the next one; [onBack], when it
 /// is given, on the previous one. With no [onBack] there is no back chevron.
@@ -36,9 +39,15 @@ class TeachSwipe extends StatefulWidget {
     this.onBack,
     this.enabled = true,
     this.pinned = false,
+    this.beside = false,
     this.atFoot = false,
     this.intro = true,
   });
+
+  /// Whether the chevrons, staying in view, stand beside the foot of [child]
+  /// and as tall as it: a [TeachFoot] there draws them and the [TeachSlide]s
+  /// move, while this draws none and moves nothing itself.
+  final bool beside;
 
   /// Whether the chevrons stand at the foot of the screen, in the room the
   /// caller leaves there ([tabRoom] at the sides of a foot, [tabStrip] under
@@ -267,13 +276,20 @@ class _TeachSwipeState extends State<TeachSwipe> with TickerProviderStateMixin {
                 onHorizontalDragCancel: widget.enabled ? _cancel : null,
                 child: ClipRect(
                   child: Transform.translate(
-                    offset: Offset(_dx, 0),
-                    child: widget.child,
+                    // Beside its foot the parts move one by one.
+                    offset: Offset(widget.beside ? 0 : _dx, 0),
+                    child: _SwipeScope(
+                      slide: widget.beside ? _dx : 0,
+                      beside: widget.beside,
+                      back: widget.onBack != null,
+                      onTap: _tapped,
+                      child: widget.child,
+                    ),
                   ),
                 ),
               ),
             ),
-            if (widget.enabled && widget.onBack != null)
+            if (widget.enabled && !widget.beside && widget.onBack != null)
               _Chevron(
                 next: false,
                 atFoot: widget.atFoot,
@@ -281,7 +297,7 @@ class _TeachSwipeState extends State<TeachSwipe> with TickerProviderStateMixin {
                 label: l10n.drillPreviousCard,
                 onTap: () => _tapped(-1),
               ),
-            if (widget.enabled)
+            if (widget.enabled && !widget.beside)
               _Chevron(
                 next: true,
                 atFoot: widget.atFoot,
@@ -296,9 +312,120 @@ class _TeachSwipeState extends State<TeachSwipe> with TickerProviderStateMixin {
   }
 }
 
-/// One chevron: a `secondaryContainer` tab on an edge of the card, vertically
-/// centred, at 92 percent while shown and clear while hidden, but tappable
-/// either way.
+/// What a [TeachSwipe] tells the [TeachSlide]s and the [TeachFoot] in it.
+class _SwipeScope extends InheritedWidget {
+  const _SwipeScope({
+    required this.slide,
+    required this.beside,
+    required this.back,
+    required this.onTap,
+    required super.child,
+  });
+
+  /// How far the parts that move are from rest.
+  final double slide;
+
+  /// Whether the foot draws the chevrons.
+  final bool beside;
+
+  /// Whether there is a card to go back to.
+  final bool back;
+
+  /// A chevron's tap, a step on (1) or back (-1).
+  final ValueChanged<int> onTap;
+
+  static _SwipeScope? maybeOf(BuildContext context) =>
+      context.dependOnInheritedWidgetOfExactType<_SwipeScope>();
+
+  @override
+  bool updateShouldNotify(_SwipeScope old) =>
+      slide != old.slide || beside != old.beside || back != old.back;
+}
+
+/// What follows the finger under a [TeachSwipe.beside], where the chevrons
+/// stay. Anywhere else it is just [child].
+class TeachSlide extends StatelessWidget {
+  const TeachSlide({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => Transform.translate(
+    offset: Offset(_SwipeScope.maybeOf(context)?.slide ?? 0, 0),
+    child: child,
+  );
+}
+
+/// The foot of a drill: [child], the answer's banner or else the buttons, and
+/// [below] it, with 16 at the sides. Under a [TeachSwipe.beside] the chevrons
+/// stand at those sides, each with the top, bottom and height of [child]
+/// (owner, 2026-12-26: "Can we make the chevrons sync up with the positioning
+/// and size of the central band? That would look more polished."), and the
+/// sides make room for them. [child] keeps its place in the tree whether they
+/// are there or not.
+class TeachFoot extends StatelessWidget {
+  const TeachFoot({super.key, required this.child, this.below});
+
+  final Widget child;
+  final Widget? below;
+
+  @override
+  Widget build(BuildContext context) {
+    final l10n = AppLocalizations.of(context)!;
+    final scope = _SwipeScope.maybeOf(context);
+    final sides = EdgeInsetsDirectional.only(
+      start: scope != null && scope.beside && scope.back
+          ? TeachSwipe.tabRoom
+          : 16,
+      end: scope != null && scope.beside ? TeachSwipe.tabRoom : 16,
+    );
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        // The stack is as tall as the child, and the chevrons as the stack.
+        Stack(
+          fit: StackFit.passthrough,
+          children: <Widget>[
+            Padding(padding: sides, child: TeachSlide(child: child)),
+            if (scope != null && scope.beside && scope.back)
+              PositionedDirectional(
+                start: 0,
+                top: 0,
+                bottom: 0,
+                width: 48,
+                child: _ChevronTab(
+                  next: false,
+                  shown: true,
+                  label: l10n.drillPreviousCard,
+                  onTap: () => scope.onTap(-1),
+                ),
+              ),
+            if (scope != null && scope.beside)
+              PositionedDirectional(
+                end: 0,
+                top: 0,
+                bottom: 0,
+                width: 48,
+                child: _ChevronTab(
+                  next: true,
+                  shown: true,
+                  label: l10n.drillNextCard,
+                  onTap: () => scope.onTap(1),
+                ),
+              ),
+          ],
+        ),
+        if (below case final under?) ...<Widget>[
+          const SizedBox(height: 10),
+          Padding(padding: sides, child: TeachSlide(child: under)),
+        ],
+      ],
+    );
+  }
+}
+
+/// One chevron over the card: at the foot or halfway up its edge.
 class _Chevron extends StatelessWidget {
   const _Chevron({
     required this.next,
@@ -316,42 +443,62 @@ class _Chevron extends StatelessWidget {
   final VoidCallback onTap;
 
   @override
+  Widget build(BuildContext context) => PositionedDirectional(
+    start: 0,
+    end: 0,
+    top: 0,
+    // As high as the foot's own padding.
+    bottom: atFoot ? 20 : 0,
+    child: Align(
+      alignment: AlignmentDirectional(next ? 1 : -1, atFoot ? 1 : 0),
+      child: _ChevronTab(next: next, shown: shown, label: label, onTap: onTap),
+    ),
+  );
+}
+
+/// The tab itself: `secondaryContainer`, 48 wide and at least 48 tall,
+/// rounded on its inner side, at 92 percent while shown and clear while
+/// hidden, but tappable either way.
+class _ChevronTab extends StatelessWidget {
+  const _ChevronTab({
+    required this.next,
+    required this.shown,
+    required this.label,
+    required this.onTap,
+  });
+
+  final bool next;
+  final bool shown;
+  final String label;
+  final VoidCallback onTap;
+
+  @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     const radius = Radius.circular(AppRadii.card);
-    return PositionedDirectional(
-      start: 0,
-      end: 0,
-      top: 0,
-      // As high as the foot's own padding.
-      bottom: atFoot ? 20 : 0,
-      child: Align(
-        alignment: AlignmentDirectional(next ? 1 : -1, atFoot ? 1 : 0),
-        child: AnimatedOpacity(
-          opacity: shown ? 0.92 : 0,
-          duration: const Duration(milliseconds: 150),
-          // Hidden is for the eye: a screen reader still has the chevron.
-          alwaysIncludeSemantics: true,
-          child: Material(
-            color: scheme.secondaryContainer,
-            shape: RoundedRectangleBorder(
-              borderRadius: next
-                  ? const BorderRadiusDirectional.horizontal(start: radius)
-                  : const BorderRadiusDirectional.horizontal(end: radius),
-            ),
-            clipBehavior: Clip.antiAlias,
-            child: Tooltip(
-              message: label,
-              child: InkWell(
-                onTap: onTap,
-                child: SizedBox(
-                  width: 48,
-                  height: 48,
-                  child: Icon(
-                    next ? Icons.chevron_right : Icons.chevron_left,
-                    color: scheme.onSecondaryContainer,
-                  ),
-                ),
+    return AnimatedOpacity(
+      opacity: shown ? 0.92 : 0,
+      duration: const Duration(milliseconds: 150),
+      // Hidden is for the eye: a screen reader still has the chevron.
+      alwaysIncludeSemantics: true,
+      child: Material(
+        color: scheme.secondaryContainer,
+        shape: RoundedRectangleBorder(
+          borderRadius: next
+              ? const BorderRadiusDirectional.horizontal(start: radius)
+              : const BorderRadiusDirectional.horizontal(end: radius),
+        ),
+        clipBehavior: Clip.antiAlias,
+        child: Tooltip(
+          message: label,
+          child: InkWell(
+            onTap: onTap,
+            child: SizedBox(
+              width: 48,
+              height: 48,
+              child: Icon(
+                next ? Icons.chevron_right : Icons.chevron_left,
+                color: scheme.onSecondaryContainer,
               ),
             ),
           ),
