@@ -35,11 +35,13 @@ language: "ang"
 description: "Old English: the planned path to B1. The phrasebook, the first words and the A1 word units are written."
 genders: ["m", "f", "n"]
 levels: { A1: 400, A2: 600, B1: 800 }
-alphabet: []
+alphabet: ["ang-script-letters"]
 units:
   - decks: ["ang-phrasebook", "ang-first-words", "*"]
     words: 10
-  - planned: { id: "ang-sound-differences", grammar: ["sound-differences"] }
+  - decks: ["ang-grammar-sound-differences"]
+    grammar: ["sound-differences"]
+    words: 0
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short passage in Old English showing sound differences, read aloud" } }
     reading_passages:
@@ -68,7 +70,8 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short passage in Old English on the theme numbers 1 to 20, read aloud" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Old English on the theme numbers 1 to 20" } }
-  - planned: { id: "ang-script-letters", grammar: ["old-english-letters"] }
+  - decks: ["ang-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short passage in Old English showing old english letters, read aloud" } }
     reading_passages:
@@ -97,7 +100,9 @@ units:
       - { id: "quantities-heard", text: { "en": "A short passage in Old English on the theme quantities, read aloud" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Old English on the theme quantities" } }
-  - planned: { id: "ang-grammar-cases-genders", grammar: ["noun-genders", "case-system"] }
+  - decks: ["ang-grammar-noun-genders", "ang-grammar-case-system"]
+    grammar: ["noun-genders", "case-system"]
+    words: 0
     listening_passages:
       - { id: "grammar-cases-genders-heard", text: { "en": "A short passage in Old English showing noun genders, case system, read aloud" } }
     reading_passages:
@@ -126,7 +131,9 @@ units:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Old English on the theme more verbs, read aloud" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Old English on the theme more verbs" } }
-  - planned: { id: "ang-grammar-strong-weak-nouns", grammar: ["strong-nouns", "weak-nouns"] }
+  - decks: ["ang-grammar-strong-nouns", "ang-grammar-weak-nouns"]
+    grammar: ["strong-nouns", "weak-nouns"]
+    words: 0
     listening_passages:
       - { id: "grammar-strong-weak-nouns-heard", text: { "en": "A short passage in Old English showing strong nouns, weak nouns, read aloud" } }
     reading_passages:
@@ -149,7 +156,9 @@ units:
       - { id: "food-heard", text: { "en": "A short passage in Old English on the theme food, read aloud" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Old English on the theme food" } }
-  - planned: { id: "ang-grammar-present", grammar: ["present-tense"] }
+  - decks: ["ang-grammar-present-tense"]
+    grammar: ["present-tense"]
+    words: 0
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Old English showing present tense, read aloud" } }
     reading_passages:
@@ -178,7 +187,9 @@ units:
       - { id: "things-heard", text: { "en": "A short passage in Old English on the theme things, read aloud" } }
     reading_passages:
       - { id: "things-text", text: { "en": "A short written text in Old English on the theme things" } }
-  - planned: { id: "ang-grammar-be-verbs", grammar: ["be-verbs"] }
+  - decks: ["ang-grammar-be-verbs"]
+    grammar: ["be-verbs"]
+    words: 0
     listening_passages:
       - { id: "grammar-be-verbs-heard", text: { "en": "A short passage in Old English showing be verbs, read aloud" } }
     reading_passages:

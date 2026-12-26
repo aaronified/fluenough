@@ -26,22 +26,25 @@
 # low confidence) in place of the plan's 700, 900 and 1,200. Themes of
 # modern life are left out.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the script decks.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
 kind: "path"
 id: "qgk-path"
 language: "qgk"
-description: "Koine Greek, a stage of Ancient Greek: the planned path to B1. Written so far: the phrasebook, the first words and 12 word units of Koine-only words that Wiktionary could fill (84 words)."
+description: "Koine Greek, a stage of Ancient Greek: the planned path to B1. Written so far: the phrasebook, the first words and 12 word units of Koine-only words that Wiktionary could fill (84 words). Also written: the Greek letters, breathings and accents, and the A1 grammar units."
 genders: ["m", "f", "n"]
 levels: { A1: 400, A2: 700, B1: 1000 }
-alphabet: []
+alphabet:
+  - "qgk-script-letters"
+  - "qgk-script-breathings-accents"
 units:
   - decks: ["qgk-phrasebook", "qgk-first-words", "*"]
     words: 10
-  - planned: { id: "qgk-sound-differences", grammar: ["sound-differences", "vowel-length", "pitch-accent"] }
+  - decks: ["qgk-grammar-sound-differences", "qgk-grammar-vowel-length", "qgk-grammar-pitch-accent"]
+    words: 0
+    grammar: ["sound-differences", "vowel-length", "pitch-accent"]
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short passage in Koine Greek showing sound differences, vowel length, pitch accent, read aloud" } }
     reading_passages:
@@ -67,16 +70,8 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short passage in Koine Greek on the theme numbers 1 to 20, read aloud" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Koine Greek on the theme numbers 1 to 20" } }
-  - planned: { id: "qgk-script-letters", grammar: ["greek-letters"] }
-    listening_passages:
-      - { id: "script-letters-heard", text: { "en": "A short passage in Koine Greek showing greek letters, read aloud" } }
-    reading_passages:
-      - { id: "script-letters-text", text: { "en": "A short written text in Koine Greek showing greek letters" } }
-  - planned: { id: "qgk-script-breathings-accents", grammar: ["breathings-and-accents"] }
-    listening_passages:
-      - { id: "script-breathings-accents-heard", text: { "en": "A short passage in Koine Greek showing breathings and accents, read aloud" } }
-    reading_passages:
-      - { id: "script-breathings-accents-text", text: { "en": "A short written text in Koine Greek showing breathings and accents" } }
+  - ["qgk-script-letters"]
+  - ["qgk-script-breathings-accents"]
   - planned: { id: "qgk-about-me", theme: "about-me", words: 5 }
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short passage in Koine Greek on the theme talking about yourself, read aloud" } }
@@ -93,7 +88,9 @@ units:
       - { id: "adverbs-heard", text: { "en": "A short passage in Koine Greek on the theme adverbs, read aloud" } }
     reading_passages:
       - { id: "adverbs-text", text: { "en": "A short written text in Koine Greek on the theme adverbs" } }
-  - planned: { id: "qgk-grammar-case-system", grammar: ["case-system"] }
+  - decks: ["qgk-grammar-case-system"]
+    words: 0
+    grammar: ["case-system"]
     listening_passages:
       - { id: "grammar-case-system-heard", text: { "en": "A short passage in Koine Greek showing case system, read aloud" } }
     reading_passages:
@@ -114,7 +111,9 @@ units:
       - { id: "time-heard", text: { "en": "A short passage in Koine Greek on the theme time, read aloud" } }
     reading_passages:
       - { id: "time-text", text: { "en": "A short written text in Koine Greek on the theme time" } }
-  - planned: { id: "qgk-grammar-definite-article", grammar: ["definite-article"] }
+  - decks: ["qgk-grammar-definite-article"]
+    words: 0
+    grammar: ["definite-article"]
     listening_passages:
       - { id: "grammar-definite-article-heard", text: { "en": "A short passage in Koine Greek showing definite article, read aloud" } }
     reading_passages:
@@ -135,7 +134,9 @@ units:
       - { id: "work-heard", text: { "en": "A short passage in Koine Greek on the theme work, read aloud" } }
     reading_passages:
       - { id: "work-text", text: { "en": "A short written text in Koine Greek on the theme work" } }
-  - planned: { id: "qgk-grammar-first-second-declension", grammar: ["first-declension", "second-declension"] }
+  - decks: ["qgk-grammar-first-declension", "qgk-grammar-second-declension"]
+    words: 0
+    grammar: ["first-declension", "second-declension"]
     listening_passages:
       - { id: "grammar-first-second-declension-heard", text: { "en": "A short passage in Koine Greek showing first declension, second declension, read aloud" } }
     reading_passages:
@@ -156,7 +157,9 @@ units:
       - { id: "directions-heard", text: { "en": "A short passage in Koine Greek on the theme directions, read aloud" } }
     reading_passages:
       - { id: "directions-text", text: { "en": "A short written text in Koine Greek on the theme directions" } }
-  - planned: { id: "qgk-grammar-present", grammar: ["present-tense"] }
+  - decks: ["qgk-grammar-present-tense"]
+    words: 0
+    grammar: ["present-tense"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Koine Greek showing present tense, read aloud" } }
     reading_passages:
@@ -190,7 +193,9 @@ units:
       - { id: "gods-heard", text: { "en": "A short passage in Koine Greek on the theme divine words, read aloud" } }
     reading_passages:
       - { id: "gods-text", text: { "en": "A short written text in Koine Greek on the theme divine words" } }
-  - planned: { id: "qgk-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["qgk-grammar-be-verb"]
+    words: 0
+    grammar: ["be-verb"]
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short passage in Koine Greek showing be verb, read aloud" } }
     reading_passages:

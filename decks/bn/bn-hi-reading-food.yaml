@@ -1,0 +1,72 @@
+schema: 1
+id: "bn-hi-reading-food"
+name: "पढ़ना: खाना और दाम"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-at-the-sweet-shop"
+    title: "नाश्ते की चीज़ें और मिठाइयाँ चुनना"
+    theme: "food"
+    sentences:
+      - text: "আমাকে সন্দেশ দিন।"
+        reading: "āmāke śôndeś din."
+        ipa: "amake ʃɔnd̪eʃ d̪in"
+      - text: "রসগোল্লা কত?"
+        reading: "rôsogollā kôto?"
+        ipa: "rɔsoɡolla kɔt̪o"
+      - text: "দাম কত?"
+        reading: "dām kôto?"
+        ipa: "d̪am kɔt̪o"
+      - text: "আমি চিনি খাই না।"
+        reading: "āmi cini khāi nā."
+        ipa: "ami tʃini kʰai na"
+      - text: "আপনি লুচি খান?"
+        reading: "āpni luci khān?"
+        ipa: "apni lutʃi kʰan"
+    questions:
+      - id: "bn-5318"
+        prompt: { en: "The speaker asks how much the rosogolla costs.", hi: "बोलने वाला पूछता है कि रसगुल्ला कितने का है।" }
+        answer: true
+      - id: "bn-5319"
+        prompt: { en: "Which word means 'price'?", hi: "किस शब्द का मतलब 'दाम' है?" }
+        options:
+          - { en: "চিনি (cini)", hi: "চিনি (cini)" }
+          - { en: "দাম (dām)", hi: "দাম (dām)" }
+        answer: 2
+      - id: "bn-5320"
+        prompt: { en: "The speaker eats a lot of sugar.", hi: "बोलने वाला बहुत चीनी खाता है।" }
+        answer: false
+  - id: "bn-menu-card"
+    title: "एक छोटे होटल का मेन्यू"
+    theme: "food"
+    sentences:
+      - text: "লুচি আর আলু: দশ টাকা।"
+        reading: "luci ār ālu: dôś ṭākā."
+        ipa: "lutʃi ar alu d̪ɔʃ ʈaka"
+      - text: "মাংস: কুড়ি টাকা।"
+        reading: "māṅśo: kuṛi ṭākā."
+        ipa: "maŋʃo kuɽi ʈaka"
+      - text: "কফি: পাঁচ টাকা।"
+        reading: "kophi: pām̐c ṭākā."
+        ipa: "kopʰi pãtʃ ʈaka"
+      - text: "সন্দেশ: এক টাকা।"
+        reading: "śôndeś: ek ṭākā."
+        ipa: "ʃɔnd̪eʃ ek ʈaka"
+    questions:
+      - id: "bn-5321"
+        prompt: { en: "Luchi with potato costs ten taka.", hi: "आलू के साथ लूची दस टका की है।" }
+        answer: true
+      - id: "bn-5322"
+        prompt: { en: "Which dish costs twenty taka?", hi: "कौन-सा पकवान बीस टका का है?" }
+        options:
+          - { en: "মাংস (māṅśo)", hi: "মাংস (māṅśo)" }
+          - { en: "কফি (kofi)", hi: "কফি (kofi)" }
+        answer: 1
+      - id: "bn-5323"
+        prompt: { en: "Coffee costs ten taka.", hi: "कॉफ़ी दस टका की है।" }
+        answer: false

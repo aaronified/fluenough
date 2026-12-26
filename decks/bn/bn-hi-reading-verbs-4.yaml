@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-verbs-4"
+name: "पढ़ना: कहानी की क्रियाएँ"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "घटनाओं के क्रम में सुनाई गई एक कहानी, और एक मोड़ वाली छोटी कहानी, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-a-long-story"
+    title: "घटनाओं के क्रम में सुनाई गई कहानी"
+    theme: "verbs-4"
+    sentences:
+      - text: "সকালে ঘুম ভাঙতেই দেখি আকাশ মেঘলা।"
+        reading: "sôkāle ghum bhāṅotei dekhi ākāś megholā."
+        ipa: "sɔkale ɡʱum bʱaŋot̪ei d̪ekʰi akaʃ meɡʱola"
+      - text: "আমি জামা পরে বাইরে বেরোলাম।"
+        reading: "āmi jāmā pôre bāire berolām."
+        ipa: "ami dʒama pɔre baire berolam"
+      - text: "পথে একটা কুকুর আমাকে দেখে চিৎকার করল।"
+        reading: "pôthe ekoṭā kukur āmāke dekhe citkār kôrol."
+        ipa: "pɔt̪ʰe ekoʈa kukur amake d̪ekʰe tʃit̪kar kɔrol"
+      - text: "আমি ছুটে গিয়ে একটা ছাতা কুড়িয়ে নিলাম।"
+        reading: "āmi chuṭe giye ekoṭā chātā kuṛiye nilām."
+        ipa: "ami tʃʰuʈe ɡije ekoʈa tʃʰat̪a kuɽije nilam"
+      - text: "শেষে বাড়ি ফিরে এসে চা খেলাম।"
+        reading: "śeśe bāṛi phire ese cā khelām."
+        ipa: "ʃeʃe baɽi pʰire ese tʃa kʰelam"
+    questions:
+      - id: "bn-4221"
+        prompt: { en: "The story starts in the morning.", hi: "कहानी सुबह शुरू होती है।" }
+        answer: true
+      - id: "bn-4222"
+        prompt: { en: "What did the speaker see in the sky?", hi: "बोलने वाले ने आसमान में क्या देखा?" }
+        options:
+          - { en: "Cloudy weather", hi: "बादलों वाला मौसम" }
+          - { en: "A clear sky", hi: "साफ़ आसमान" }
+        answer: 1
+      - id: "bn-4223"
+        prompt: { en: "What did the speaker pick up on the road?", hi: "बोलने वाले ने रास्ते से क्या उठाया?" }
+        options:
+          - { en: "An umbrella", hi: "एक छाता" }
+          - { en: "A book", hi: "एक किताब" }
+        answer: 1
+  - id: "bn-short-story"
+    title: "एक मोड़ वाली छोटी कहानी"
+    theme: "verbs-4"
+    sentences:
+      - text: "ছোট মেয়েটি বাগানে ফুল তুলতে গেল।"
+        reading: "choṭ meyeṭi bāgāne phul tulote gel."
+        ipa: "tʃʰoʈ mejeʈi baɡane pʰul t̪ulot̪e ɡel"
+      - text: "হঠাৎ বাতাসে গাছের পাতা ঝরল।"
+        reading: "hôṭhāt bātāse gācher pātā jhôrol."
+        ipa: "ɦɔʈʰat̪ bat̪ase ɡatʃʰer pat̪a dʒʱɔrol"
+      - text: "সে পাতা কুড়িয়ে একটা মালা গাঁথল।"
+        reading: "se pātā kuṛiye ekoṭā mālā gām̐thol."
+        ipa: "se pat̪a kuɽije ekoʈa mala ɡãt̪ʰol"
+      - text: "মা মালা দেখে খুশি হলেন।"
+        reading: "mā mālā dekhe khuśi hôlen."
+        ipa: "ma mala d̪ekʰe kʰuʃi ɦɔlen"
+      - text: "মেয়েটি মালাটা মাকে উপহার দিল।"
+        reading: "meyeṭi mālāṭā māke upohār dil."
+        ipa: "mejeʈi malaʈa make upoɦar d̪il"
+    questions:
+      - id: "bn-4224"
+        prompt: { en: "The girl went to the garden to pick flowers.", hi: "लड़की फूल तोड़ने बगीचे में गई।" }
+        answer: true
+      - id: "bn-4225"
+        prompt: { en: "What did the girl make from the leaves?", hi: "लड़की ने पत्तों से क्या बनाया?" }
+        options:
+          - { en: "A garland", hi: "एक माला" }
+          - { en: "A bag", hi: "एक थैला" }
+        answer: 1
+      - id: "bn-4226"
+        prompt: { en: "Who was pleased with the garland?", hi: "माला देखकर कौन खुश हुआ?" }
+        options:
+          - { en: "The mother", hi: "माँ" }
+          - { en: "The teacher", hi: "शिक्षिका" }
+        answer: 1

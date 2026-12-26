@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-places"
+name: "পড়া: মানচিত্রের লেবেল"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "একটা শহরের মানচিত্রে চারটে ছোট লেবেল: কী বড়, কী কাছে আর কোনটা কোন দিকে। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-map-labels"
+    title: "মানচিত্রের লেবেল"
+    sentences:
+      - text: "பள்ளி பெரியது."
+        reading: "paḷḷi periyatu."
+        ipa: "paɭɭi peɾijat̪u"
+      - text: "வங்கி அருகில் பூங்கா இருக்கிறது."
+        reading: "vaṅki arukil pūṅkā irukkiṟatu."
+        ipa: "ʋaŋki aɾukil puːŋkaː iɾukkirat̪u"
+      - text: "கோயில் வடக்கு."
+        reading: "kōyil vaṭakku."
+        ipa: "koːjil ʋaʈakku"
+      - text: "மருத்துவமனை தெற்கு."
+        reading: "maruttuvamaṉai teṟku."
+        ipa: "maɾut̪t̪uʋamanai t̪erku"
+    questions:
+      - id: "ta-9759"
+        prompt: { en: "What is near the bank?", bn: "ব্যাঙ্কের কাছে কী আছে?" }
+        options:
+          - { en: "The school", bn: "স্কুল" }
+          - { en: "The park", bn: "পার্ক" }
+          - { en: "The hospital", bn: "হাসপাতাল" }
+        answer: 2
+      - id: "ta-9760"
+        prompt: { en: "Which place lies to the north?", bn: "কোন জায়গাটা উত্তর দিকে?" }
+        options:
+          - { en: "The temple", bn: "মন্দির" }
+          - { en: "The hospital", bn: "হাসপাতাল" }
+          - { en: "The school", bn: "স্কুল" }
+        answer: 1
+      - id: "ta-9761"
+        prompt: { en: "The hospital lies to the south.", bn: "হাসপাতাল দক্ষিণ দিকে।" }
+        answer: true

@@ -1,0 +1,50 @@
+schema: 1
+id: "ta-hi-reading-questions"
+name: "पढ़ना: सवाल वाले कार्ड"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "जवाबों वाले कुछ छोटे सवाल कार्ड, जिनमें प्रश्नवाचक शब्द और हाँ-ना वाले प्रत्यय हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-question-cards"
+    title: "सवाल वाले कार्ड"
+    sentences:
+      - text: "இது என்ன?"
+        reading: "itu eṉṉa?"
+        ipa: "it̪u enna"
+      - text: "இது வீடு."
+        reading: "itu vīṭu."
+        ipa: "it̪u ʋiːʈu"
+      - text: "வீடு பெரியது, இல்லையா?"
+        reading: "vīṭu periyatu, illaiyā?"
+        ipa: "ʋiːʈu peɾijat̪u illaijaː"
+      - text: "ஆம், பெரியது."
+        reading: "ām, periyatu."
+        ipa: "aːm peɾijat̪u"
+      - text: "தண்ணீர் எங்கே?"
+        reading: "taṇṇīr eṅkē?"
+        ipa: "t̪aɳɳiːɾ eŋkeː"
+      - text: "ஒரு நிமிடம்."
+        reading: "oru nimiṭam."
+        ipa: "oɾu nimiʈam"
+    questions:
+      - id: "ta-9700"
+        prompt: { en: "Which thing is called big?", hi: "किस चीज़ को बड़ा कहा गया है?" }
+        options:
+          - { en: "The water", hi: "पानी" }
+          - { en: "The house", hi: "घर" }
+          - { en: "The question", hi: "सवाल" }
+        answer: 2
+      - id: "ta-9701"
+        prompt: { en: "What is the answer to the question about the water?", hi: "पानी वाले सवाल का क्या जवाब है?" }
+        options:
+          - { en: "Thank you", hi: "धन्यवाद" }
+          - { en: "Goodbye", hi: "अलविदा" }
+          - { en: "Please wait a moment", hi: "एक पल रुकें" }
+        answer: 3
+      - id: "ta-9702"
+        prompt: { en: "The speaker agrees that the thing is big.", hi: "बोलने वाले मानते हैं कि वह चीज़ बड़ी है।" }
+        answer: true

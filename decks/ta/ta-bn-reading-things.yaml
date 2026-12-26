@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-things"
+name: "পড়া: হারানো জিনিসের তালিকা"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "হারানো জিনিসের কাউন্টারের ছোট একটা তালিকা: কী আছে, কী নেই আর কোনটা পুরনো। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-lost-property-list"
+    title: "হারানো জিনিসের তালিকা"
+    sentences:
+      - text: "குடை இருக்கிறது."
+        reading: "kuṭai irukkiṟatu."
+        ipa: "kuʈai iɾukkirat̪u"
+      - text: "பேனா இல்லை."
+        reading: "pēṉā illai."
+        ipa: "peːnaː illai"
+      - text: "கடிகாரம் பழையது."
+        reading: "kaṭikāram paḻaiyatu."
+        ipa: "kaʈikaːɾam paɻaijat̪u"
+      - text: "சாவி எங்கே?"
+        reading: "cāvi eṅkē?"
+        ipa: "saːʋi eŋkeː"
+    questions:
+      - id: "ta-9762"
+        prompt: { en: "Which thing is missing?", bn: "কোন জিনিসটা নেই?" }
+        options:
+          - { en: "The umbrella", bn: "ছাতা" }
+          - { en: "The pen", bn: "পেন" }
+          - { en: "The watch", bn: "ঘড়ি" }
+        answer: 2
+      - id: "ta-9763"
+        prompt: { en: "Which thing is old?", bn: "কোন জিনিসটা পুরনো?" }
+        options:
+          - { en: "The watch", bn: "ঘড়ি" }
+          - { en: "The umbrella", bn: "ছাতা" }
+          - { en: "The key", bn: "চাবি" }
+        answer: 1
+      - id: "ta-9764"
+        prompt: { en: "The umbrella is there.", bn: "ছাতাটা আছে।" }
+        answer: true

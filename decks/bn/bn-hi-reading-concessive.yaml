@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-concessive"
+name: "पढ़ना: चाहे, भले ही"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "एक मुश्किल फ़ैसले पर छोटा पैसेज, और मुश्किल होने पर भी डटा रहने वाला एक व्यक्ति। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-even-though"
+    title: "बताना कि मुश्किल के बावजूद कुछ हुआ"
+    theme: "daily-life"
+    sentences:
+      - text: "কষ্ট হলেও আমি রোজ হাঁটতে যাই।"
+        reading: "kôśṭ hôleo āmi roj hām̐ṭote jāi."
+        ipa: "kɔʃʈ ɦɔleo ami rodʒ ɦãʈot̪e dʒai"
+      - text: "বৃষ্টি পড়লেও আমি বাড়িতে বসে থাকি না।"
+        reading: "briśṭi pôṛoleo āmi bāṛite bôse thāki nā."
+        ipa: "briʃʈi pɔɽoleo ami baɽit̪e bɔse t̪ʰaki na"
+      - text: "বাবা না বললেও আমি পড়ার সময় ঠিক রাখি।"
+        reading: "bābā nā bôloleo āmi pôṛār sômoy ṭhik rākhi."
+        ipa: "baba na bɔloleo ami pɔɽar sɔmoj ʈʰik rakʰi"
+      - text: "শরীর ক্লান্ত থাকলেও আমি স্কুলে যাই।"
+        reading: "śorir klānt thākoleo āmi skule jāi."
+        ipa: "ʃorir klant̪ t̪ʰakoleo ami skule dʒai"
+      - text: "সব কিছু করেও আমি খুশি থাকি।"
+        reading: "sôb kichu kôreo āmi khuśi thāki."
+        ipa: "sɔb kitʃʰu kɔreo ami kʰuʃi t̪ʰaki"
+    questions:
+      - id: "bn-3824"
+        prompt: { en: "The speaker keeps going even when things are hard.", hi: "बोलने वाला मुश्किल होने पर भी रुकता नहीं।" }
+        answer: true
+      - id: "bn-3825"
+        prompt: { en: "What does the speaker do when it rains?", hi: "बारिश होने पर बोलने वाला क्या करता है?" }
+        options:
+          - { en: "Still goes out", hi: "फिर भी बाहर जाता है" }
+          - { en: "Stays at home", hi: "घर पर रहता है" }
+        answer: 1
+      - id: "bn-3826"
+        prompt: { en: "What does the speaker do when the body is tired?", hi: "शरीर थका होने पर बोलने वाला क्या करता है?" }
+        options:
+          - { en: "Still goes to school", hi: "फिर भी स्कूल जाता है" }
+          - { en: "Stays in bed", hi: "बिस्तर पर पड़ा रहता है" }
+        answer: 1
+  - id: "bn-a-hard-choice"
+    title: "एक मुश्किल फ़ैसले पर छोटा पैसेज"
+    theme: "daily-life"
+    sentences:
+      - text: "যদিও পরিবার চেয়েছিল, তবু সে শহরে যেতে চাইল না।"
+        reading: "jodio poribār ceyechil, tobu se śôhore jete cāil nā."
+        ipa: "dʒod̪io poribar tʃejetʃʰil t̪obu se ʃɔɦore dʒet̪e tʃail na"
+      - text: "সে জানত গ্রামে থাকলে কষ্ট হবে।"
+        reading: "se jānot grāme thākole kôśṭ hôbe."
+        ipa: "se dʒanot̪ ɡrame t̪ʰakole kɔʃʈ ɦɔbe"
+      - text: "তবু সে বাবা-মাকে দেখাশোনা করার সিদ্ধান্ত নিল।"
+        reading: "tobu se bābā-māke dekhāśonā kôrār siddhānto nil."
+        ipa: "t̪obu se babamake d̪ekʰaʃona kɔrar sid̪d̪ʱant̪ nil"
+      - text: "বন্ধুরা না বললেও সে মন ঠিক রাখল।"
+        reading: "bondhurā nā bôloleo se môn ṭhik rākhol."
+        ipa: "bond̪ʱura na bɔloleo se mɔn ʈʰik rakʰol"
+      - text: "শেষে সে গ্রামেই থেকে গেল।"
+        reading: "śeśe se grāmei theke gel."
+        ipa: "ʃeʃe se ɡramei t̪ʰeke ɡel"
+    questions:
+      - id: "bn-3827"
+        prompt: { en: "The family wanted her to go to the city.", hi: "परिवार चाहता था कि वह शहर जाए।" }
+        answer: true
+      - id: "bn-3828"
+        prompt: { en: "Why did she decide to stay in the village?", hi: "उसने गाँव में रहने का फ़ैसला क्यों किया?" }
+        options:
+          - { en: "To care for her parents", hi: "माता-पिता की देखभाल के लिए" }
+          - { en: "To open a shop", hi: "दुकान खोलने के लिए" }
+        answer: 1
+      - id: "bn-3829"
+        prompt: { en: "What did she do even though her friends did not agree?", hi: "दोस्तों के सहमत न होने पर भी उसने क्या किया?" }
+        options:
+          - { en: "She kept her mind set", hi: "अपना इरादा पक्का रखा" }
+          - { en: "She left at once", hi: "तुरंत चली गई" }
+        answer: 1

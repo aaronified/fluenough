@@ -1,0 +1,43 @@
+schema: 1
+id: "hi-bn-reading-kitchen-help"
+name: "পড়া: রান্নাঘরের সাহায্য"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "একজন সহকারীকে বলা হচ্ছে রান্নাঘরে কী করতে হবে: মুখের কথায় ছোট একটা অনুচ্ছেদ, এই ইউনিটের ক্রিয়াগুলো দিয়ে। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-kitchen-help"
+    title: "রান্নাঘরের সাহায্য"
+    theme: "more-verbs"
+    sentences:
+      - text: "सुनो, पहले चावल धोकर रखो।"
+        reading: "sunō, pahlē cāval dhōkar rakhō."
+        ipa: "sʊnoː pəɦleː tʃaːʋəl d̪ʱoːkər rəkʰoː"
+      - text: "फिर पानी उबालो और उसमें दाल डालो।"
+        reading: "phir pānī ubālō aur usmēm̐ dāl ḍālō."
+        ipa: "pʰɪr paːniː ʊbaːloː ɔːr ʊsmẽː d̪aːl ɖaːloː"
+      - text: "प्याज़ और टमाटर काटो।"
+        reading: "pyāz aur ṭamāṭar kāṭō."
+        ipa: "pjaːz ɔːr ʈəmaːʈər kaːʈoː"
+      - text: "जल्दी करो, वे आ रहे हैं।"
+        reading: "jaldī karō, vē ā rahē haim̐."
+        ipa: "dʒəld̪iː kəroː ʋeː aː rəɦeː ɦɛ̃ː"
+    questions:
+      - id: "hi-0970"
+        prompt: { en: "What should be washed first?", bn: "প্রথমে কী ধুতে হবে?" }
+        options:
+          - { en: "The rice", bn: "চাল" }
+          - { en: "The milk", bn: "দুধ" }
+        answer: 1
+      - id: "hi-0971"
+        prompt: { en: "What goes into the water?", bn: "জলে কী দিতে হবে?" }
+        options:
+          - { en: "Lentils", bn: "ডাল" }
+          - { en: "Onions", bn: "পেঁয়াজ" }
+        answer: 1
+      - id: "hi-0972"
+        prompt: { en: "The helper must cut the onions and the tomatoes.", bn: "সহকারীকে পেঁয়াজ আর টমেটো কাটতে হবে।" }
+        answer: true

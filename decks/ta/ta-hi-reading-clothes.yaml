@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-clothes"
+name: "पढ़ना: कपड़ों की दुकान का बोर्ड"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दुकान का एक छोटा बोर्ड, जिस पर रंग के साथ कपड़े लिखे हैं और एक चीज़ जो वहाँ नहीं है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-shop-sign"
+    title: "दुकान का बोर्ड"
+    sentences:
+      - text: "சிவப்பு புடவை."
+        reading: "civappu puṭavai."
+        ipa: "siʋappu puʈaʋai"
+      - text: "பச்சை சட்டை."
+        reading: "paccai caṭṭai."
+        ipa: "patʃtʃai saʈʈai"
+      - text: "வெள்ளை தொப்பி."
+        reading: "veḷḷai toppi."
+        ipa: "ʋeɭɭai t̪oppi"
+      - text: "செருப்பு இல்லை."
+        reading: "ceruppu illai."
+        ipa: "seɾuppu illai"
+    questions:
+      - id: "ta-9768"
+        prompt: { en: "What colour is the hat?", hi: "टोपी किस रंग की है?" }
+        options:
+          - { en: "Red", hi: "लाल" }
+          - { en: "White", hi: "सफ़ेद" }
+          - { en: "Green", hi: "हरा" }
+        answer: 2
+      - id: "ta-9769"
+        prompt: { en: "What is not in the shop?", hi: "दुकान में क्या नहीं है?" }
+        options:
+          - { en: "Sandals", hi: "चप्पल" }
+          - { en: "Hats", hi: "टोपियाँ" }
+          - { en: "Shirts", hi: "कमीज़ें" }
+        answer: 1
+      - id: "ta-9770"
+        prompt: { en: "The shirt is green.", hi: "कमीज़ हरी है।" }
+        answer: true

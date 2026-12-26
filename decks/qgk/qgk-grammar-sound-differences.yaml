@@ -1,0 +1,43 @@
+"schema": 1
+"id": "qgk-grammar-sound-differences"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "qgk"
+  "iso639_3": "qgk"
+  "name": "Koine Greek"
+  "script": "greek"
+  "icon": "Κ"
+"license": "CC-BY-SA-4.0"
+"source": "en.wikipedia.org 'Ancient Greek phonology', 'Koine Greek phonology'; the words and their readings are the course's own cards (en.wiktionary.org)."
+"tags": ["beginner", "grammar", "unreviewed"]
+"pattern":
+  "slots": ["first", "second"]
+  "entries":
+    - "lemma": "π και φ"
+      "key": "p-ph"
+      "reading": "p kai ph"
+      "forms":
+        "first": "πίσον"
+        "second": "φοῦρνος"
+      "readings":
+        "first": "pison"
+        "second": "phournos"
+    - "lemma": "τ και θ"
+      "key": "t-th"
+      "reading": "t kai th"
+      "forms":
+        "first": "τάβλα"
+        "second": "θεότης"
+      "readings":
+        "first": "tabla"
+        "second": "theotēs"
+    - "lemma": "κ και χ"
+      "key": "k-kh"
+      "reading": "k kai ch"
+      "forms":
+        "first": "κάρρον"
+        "second": "χερούβ"
+      "readings":
+        "first": "karron"
+        "second": "cheroub"

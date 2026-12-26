@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-hi-reading-journey"
+name: "पढ़ना: ट्रेन का टाइम-टेबल"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "एक सूचना वाला ट्रेन का टाइम-टेबल, जिसमें इस यूनिट तक सिखाए गए सफ़र के शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-train-timetable"
+    title: "ट्रेन का टाइम-टेबल"
+    sentences:
+      - text: "சென்னை ரயில் காலை ஆறு மணிக்கு புறப்படுகிறது."
+        reading: "ceṉṉai rayil kālai āṟu maṇikku puṟappaṭukiṟatu."
+        ipa: "sennai ɾajil kaːlai aːru maɳikku purappaʈukirat̪u"
+      - text: "அடுத்த ரயில் மதியம் ஒரு மணிக்கு புறப்படுகிறது."
+        reading: "aṭutta rayil matiyam oru maṇikku puṟappaṭukiṟatu."
+        ipa: "aʈut̪t̪a ɾajil mat̪ijam oɾu maɳikku purappaʈukirat̪u"
+      - text: "நடைமேடை இரண்டு."
+        reading: "naṭaimēṭai iraṇṭu."
+        ipa: "naʈaimeːʈai iɾaɳʈu"
+      - text: "இன்று ரயில் தாமதம்."
+        reading: "iṉṟu rayil tāmatam."
+        ipa: "inru ɾajil t̪aːmat̪am"
+      - text: "பயணச்சீட்டு வாங்குங்கள்."
+        reading: "payaṇaccīṭṭu vāṅkuṅkaḷ."
+        ipa: "pajaɳatʃtʃiːʈʈu ʋaːŋkuŋkaɭ"
+    questions:
+      - id: "ta-9944"
+        prompt: { en: "At what time does the Chennai train leave?", hi: "चेन्नई की ट्रेन कितने बजे चलती है?" }
+        options:
+          - { en: "At six in the morning", hi: "सुबह छह बजे" }
+          - { en: "At one in the afternoon", hi: "दोपहर एक बजे" }
+          - { en: "At six in the evening", hi: "शाम छह बजे" }
+        answer: 1
+      - id: "ta-9945"
+        prompt: { en: "At what time does the next train leave?", hi: "अगली ट्रेन कितने बजे चलती है?" }
+        options:
+          - { en: "At one in the afternoon", hi: "दोपहर एक बजे" }
+          - { en: "At six in the morning", hi: "सुबह छह बजे" }
+          - { en: "At two in the afternoon", hi: "दोपहर दो बजे" }
+        answer: 1
+      - id: "ta-9946"
+        prompt: { en: "The train is on time today.", hi: "आज ट्रेन समय पर है।" }
+        answer: false

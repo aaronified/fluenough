@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-hi-reading-weddings"
+name: "पढ़ना: शादी"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "शादी के शब्दों वाला एक छोटा शादी का कार्ड। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-wedding-card"
+    title: "शादी का कार्ड"
+    sentences:
+      - text: "மணமகன் ராஜா, மணமகள் ராணி."
+        reading: "maṇamakaṉ rājā, maṇamakaḷ rāṇi."
+        ipa: "maɳamakan ɾaːdʒaː maɳamakaɭ ɾaːɳi"
+      - text: "திருமணம் ஞாயிறு காலை ஒன்பது மணிக்கு."
+        reading: "tirumaṇam ñāyiṟu kālai oṉpatu maṇikku."
+        ipa: "t̪iɾumaɳam ɲaːjiru kaːlai onpat̪u maɳikku"
+      - text: "மண்டபம் ரயில்நிலையம் பக்கத்தில் இருக்கிறது."
+        reading: "maṇṭapam rayilnilaiyam pakkattil irukkiṟatu."
+        ipa: "maɳʈapam ɾajilnilaijam pakkat̪t̪il iɾukkirat̪u"
+      - text: "எல்லோரும் குடும்பத்துடன் வாருங்கள்."
+        reading: "ellōrum kuṭumpattuṭaṉ vāruṅkaḷ."
+        ipa: "elloːɾum kuʈumpat̪t̪uʈan ʋaːɾuŋkaɭ"
+      - text: "மதியம் விருந்து உண்டு."
+        reading: "matiyam viruntu uṇṭu."
+        ipa: "mat̪ijam ʋiɾunt̪u uɳʈu"
+    questions:
+      - id: "ta-5250"
+        prompt: { en: "Who is the bride?", hi: "दुल्हन कौन है?" }
+        options:
+          - { en: "Rani", hi: "रानी" }
+          - { en: "Raja", hi: "राजा" }
+          - { en: "The writer", hi: "लिखने वाले" }
+        answer: 1
+      - id: "ta-5251"
+        prompt: { en: "When is the wedding?", hi: "शादी कब है?" }
+        options:
+          - { en: "Sunday at nine in the morning", hi: "रविवार सुबह नौ बजे" }
+          - { en: "Saturday evening", hi: "शनिवार शाम" }
+          - { en: "Monday at noon", hi: "सोमवार दोपहर" }
+        answer: 1
+      - id: "ta-5252"
+        prompt: { en: "Where is the wedding hall?", hi: "शादी का मंडप कहाँ है?" }
+        options:
+          - { en: "Next to the railway station", hi: "रेलवे स्टेशन के बग़ल में" }
+          - { en: "Next to the bus stand", hi: "बस अड्डे के बग़ल में" }
+          - { en: "Next to the post office", hi: "डाकघर के बग़ल में" }
+        answer: 1
+      - id: "ta-5253"
+        prompt: { en: "What happens at midday?", hi: "दोपहर में क्या होता है?" }
+        options:
+          - { en: "A feast", hi: "दावत" }
+          - { en: "A concert", hi: "संगीत का कार्यक्रम" }
+          - { en: "A rehearsal", hi: "रिहर्सल" }
+        answer: 1

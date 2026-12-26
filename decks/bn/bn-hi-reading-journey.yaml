@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-journey"
+name: "पढ़ना: सफ़र और टिकट"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-ticket-counter"
+    title: "ट्रेन का टिकट खरीदना"
+    theme: "journey"
+    sentences:
+      - text: "আমাকে একটা টিকিট দিন।"
+        reading: "āmāke ekṭā ṭikiṭ din."
+        ipa: "amake ekʈa ʈikiʈ d̪in"
+      - text: "এই ট্রেনটা কখন ছাড়বে?"
+        reading: "ei ṭrenṭā kôkhon chāṛbe?"
+        ipa: "ei ʈrenʈa kɔkʰon tʃʰaɽbe"
+      - text: "কোন প্ল্যাটফর্মে যাব?"
+        reading: "kon plêṭphorme jābo?"
+        ipa: "kon plæʈpʰorme dʒabo"
+      - text: "দুটো টিকিট লাগবে।"
+        reading: "duṭo ṭikiṭ lāgbe."
+        ipa: "d̪uʈo ʈikiʈ laɡbe"
+      - text: "ধন্যবাদ, এই নিন।"
+        reading: "dhonnobād, ei nin."
+        ipa: "d̪ʱonnobad̪ ei nin"
+    questions:
+      - id: "bn-5506"
+        prompt: { en: "The buyer needs two tickets.", hi: "खरीदने वाले को दो टिकट चाहिए।" }
+        answer: true
+      - id: "bn-5507"
+        prompt: { en: "What does the buyer ask about?", hi: "खरीदने वाला किस बारे में पूछता है?" }
+        options:
+          - { en: "When the train leaves", hi: "ट्रेन कब छूटेगी" }
+          - { en: "The price of a bus", hi: "बस का किराया" }
+        answer: 1
+      - id: "bn-5508"
+        prompt: { en: "The passage ends with a thank you.", hi: "पैसेज धन्यवाद के साथ खत्म होता है।" }
+        answer: true
+  - id: "bn-train-timetable"
+    title: "ट्रेन की समय-सारणी और एक सूचना"
+    theme: "journey"
+    sentences:
+      - text: "সময়সূচিটা দেখুন।"
+        reading: "sômoysuciṭā dekhun."
+        ipa: "sɔmojsutʃiʈa d̪ekʰun"
+      - text: "ট্রেনটা প্ল্যাটফর্ম তিন থেকে ছাড়বে।"
+        reading: "ṭrenṭā plêṭphorm tin theke chāṛbe."
+        ipa: "ʈrenʈa plæʈpʰorm t̪in t̪ʰeke tʃʰaɽbe"
+      - text: "ট্রেনটা দেরিতে আসবে।"
+        reading: "ṭrenṭā derite āśbe."
+        ipa: "ʈrenʈa d̪erit̪e aʃbe"
+      - text: "বাসটা এখানে থামে।"
+        reading: "bāśṭā ekhāne thāme."
+        ipa: "baʃʈa ekʰane t̪ʰame"
+      - text: "ফেরির টিকিট এখানে পাওয়া যায়।"
+        reading: "pherir ṭikiṭ ekhāne pāoā jāy."
+        ipa: "pʰerir ʈikiʈ ekʰane paoa dʒaj"
+    questions:
+      - id: "bn-5509"
+        prompt: { en: "The train leaves from platform three.", hi: "ट्रेन प्लेटफ़ॉर्म तीन से छूटती है।" }
+        answer: true
+      - id: "bn-5510"
+        prompt: { en: "What does the notice say about one train?", hi: "एक ट्रेन के बारे में सूचना क्या कहती है?" }
+        options:
+          - { en: "It will be late", hi: "वह देर से आएगी" }
+          - { en: "It will not run", hi: "वह नहीं चलेगी" }
+        answer: 1
+      - id: "bn-5511"
+        prompt: { en: "Ferry tickets can be bought here.", hi: "फ़ेरी के टिकट यहाँ मिलते हैं।" }
+        answer: true

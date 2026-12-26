@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-hi-reading-food"
+name: "पढ़ना: मेन्यू बोर्ड"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "व्यंजनों और पेय का एक छोटा मेन्यू बोर्ड: क्या कितने का है और क्या नहीं है। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-menu-board"
+    title: "मेन्यू बोर्ड"
+    sentences:
+      - text: "தோசை இருபது."
+        reading: "tōcai irupatu."
+        ipa: "t̪oːsai iɾupat̪u"
+      - text: "இட்லி பத்து."
+        reading: "iṭli pattu."
+        ipa: "iʈli pat̪t̪u"
+      - text: "சாம்பார் இருக்கிறது."
+        reading: "cāmpār irukkiṟatu."
+        ipa: "saːmpaːɾ iɾukkirat̪u"
+      - text: "ரசம் இல்லை."
+        reading: "racam illai."
+        ipa: "ɾasam illai"
+      - text: "காபி இருக்கிறது, தேநீர் இல்லை."
+        reading: "kāpi irukkiṟatu, tēnīr illai."
+        ipa: "kaːpi iɾukkirat̪u t̪eːniːɾ illai"
+    questions:
+      - id: "ta-9741"
+        prompt: { en: "Which is cheaper?", hi: "क्या सस्ता है?" }
+        options:
+          - { en: "Dosa", hi: "डोसा" }
+          - { en: "Idli", hi: "इडली" }
+          - { en: "Neither", hi: "कोई नहीं" }
+        answer: 2
+      - id: "ta-9742"
+        prompt: { en: "Which dish is not available?", hi: "कौन-सा व्यंजन नहीं मिलता?" }
+        options:
+          - { en: "Sambar", hi: "सांभर" }
+          - { en: "Rasam", hi: "रसम" }
+          - { en: "Idli", hi: "इडली" }
+        answer: 2
+      - id: "ta-9743"
+        prompt: { en: "There is tea on the board.", hi: "बोर्ड पर चाय है।" }
+        answer: false

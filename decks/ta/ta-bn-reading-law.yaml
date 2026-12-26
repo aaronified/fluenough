@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-bn-reading-law"
+name: "পড়া: আইন"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "আইনের শব্দ দিয়ে লেখা অধিকার আর কর্তব্য নিয়ে ছোট একটা প্রচারপত্র। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-rights-leaflet"
+    title: "অধিকার নিয়ে প্রচারপত্র"
+    sentences:
+      - text: "சட்டம் எல்லோருக்கும் ஒன்று."
+        reading: "caṭṭam ellōrukkum oṉṟu."
+        ipa: "saʈʈam elloːɾukkum onru"
+      - text: "எல்லோருக்கும் உரிமை உண்டு."
+        reading: "ellōrukkum urimai uṇṭu."
+        ipa: "elloːɾukkum uɾimai uɳʈu"
+      - text: "கடமையும் உண்டு."
+        reading: "kaṭamaiyum uṇṭu."
+        ipa: "kaʈamaijum uɳʈu"
+      - text: "புகார் இருந்தால் காவல்நிலையத்துக்குப் போகலாம்."
+        reading: "pukār iruntāl kāvalnilaiyattukkup pōkalām."
+        ipa: "pukaːɾ iɾunt̪aːl kaːʋalnilaijat̪t̪ukkup poːkalaːm"
+      - text: "உதவி வேண்டுமா? வழக்கறிஞரிடம் கேளுங்கள்."
+        reading: "utavi vēṇṭumā? vaḻakkaṟiñariṭam kēḷuṅkaḷ."
+        ipa: "ut̪aʋi ʋeːɳʈumaː ʋaɻakkariɲaɾiʈam keːɭuŋkaɭ"
+    questions:
+      - id: "ta-5269"
+        prompt: { en: "Who does the law apply to, according to the leaflet?", bn: "প্রচারপত্র অনুযায়ী আইন কাদের জন্য?" }
+        options:
+          - { en: "Everyone", bn: "সবার জন্য" }
+          - { en: "Only judges", bn: "শুধু বিচারকদের জন্য" }
+          - { en: "Only citizens of one town", bn: "শুধু একটা শহরের নাগরিকদের জন্য" }
+        answer: 1
+      - id: "ta-5270"
+        prompt: { en: "Besides rights, what do people also have?", bn: "অধিকার ছাড়া মানুষের আর কী আছে?" }
+        options:
+          - { en: "Duties", bn: "কর্তব্য" }
+          - { en: "Prizes", bn: "পুরস্কার" }
+          - { en: "Fines", bn: "জরিমানা" }
+        answer: 1
+      - id: "ta-5271"
+        prompt: { en: "Where can you go with a complaint?", bn: "কোনও অভিযোগ থাকলে কোথায় যেতে পারেন?" }
+        options:
+          - { en: "The police station", bn: "থানায়" }
+          - { en: "The post office", bn: "ডাকঘরে" }
+          - { en: "The bank", bn: "ব্যাঙ্কে" }
+        answer: 1
+      - id: "ta-5272"
+        prompt: { en: "Whom should you ask for help?", bn: "সাহায্যের জন্য কাকে জিজ্ঞেস করা উচিত?" }
+        options:
+          - { en: "A lawyer", bn: "উকিলকে" }
+          - { en: "A cashier", bn: "ক্যাশিয়ারকে" }
+          - { en: "A tailor", bn: "দর্জিকে" }
+        answer: 1

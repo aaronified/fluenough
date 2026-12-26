@@ -527,3 +527,8 @@ Course-wide and unit doubts (old table: read by the feed, never asked as a card 
 | unit-level | de-proverbs-2 | Fixed in round 2: de-9032 now reads third time is the charm (the entry's template label but more general is gone), and de-9036 and de-9037 put the entry's explanation in brackets instead of after a semicolon or colon. | DE-CULT-LIT | 2026-12-13 |
 | unit-level | German culture | Still not built: Schiller, Hölderlin, Hesse, Kafka and Werther (Gutenberg's English Werther by R. Dillon Boylan shows no year or lifespan on the file; Kafka's Metamorphosis on Gutenberg is a modern translation), and non-text culture (no format with a checked Wikipedia or Wikidata fact was reached). | DE-CULT-LIT | 2026-12-13 |
 | course-wide | recommendations-de | meaning | The 15 entries of decks/recommendations/de.yaml (briefings, quiz questions, years and levels A2 to C1) are paraphrased from English Wikipedia plot summaries and tagged unreviewed; check each briefing, answer and suggested level | Sonnet deck coder | 2026-12-17 |
+| de-9958 | numbers-big | ipa | Engine gave a long vowel; Wiktionary has a short i in Viertel, so the hint Vi^ertel is used. Check the vowel | DE-GAP | 2026-12-25 |
+| de-9958 | numbers-big | note | Gender das (neuter) is taken from the Wiktionary noun entry; the district sense is also neuter | DE-GAP | 2026-12-25 |
+| de-9959 | market | note | Gender der (masculine) is from the Wiktionary noun entry; no plural is written in the note | DE-GAP | 2026-12-25 |
+| de-9960 | food | note | Plural-only use is from the plural form of Nudel in Wiktionary; check the note | DE-GAP | 2026-12-25 |
+| de-9962 | directions | ipa | Wiktionary has a glottal stop before the vowel of aus; the broad form written here leaves it out | DE-GAP | 2026-12-25 |

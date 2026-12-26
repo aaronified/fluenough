@@ -1,0 +1,31 @@
+"schema": 1
+"id": "arc-en-grammar-gender-agreement"
+"kind": "layer"
+"core": "arc-grammar-gender-agreement"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Gender agreement: adjectives"
+"description": "Adjectives change their ending to match the noun: masculine or feminine, singular or plural. Not yet checked by an Aramaicist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "name": "Gender agreement: adjectives"
+  "slot_name": "form"
+  "prompt": "{lemma} ({gloss}), {slot}"
+  "slots":
+    "masculine-singular": "masculine singular"
+    "feminine-singular": "feminine singular"
+    "masculine-plural": "masculine plural"
+    "feminine-plural": "feminine plural"
+  "entries":
+    "tab": "good (absolute state)"
+    "qaddish": "holy (absolute state)"
+    "hakkim": "wise (emphatic state)"
+    "arik": "long (emphatic state)"
+    "shappir": "beautiful (emphatic state)"
+  "notes": "Wikipedia: Aramaic has two genders. A feminine singular often ends in ה (h) or, in the emphatic state, תא (tā); adjectives agree with their nouns in number and gender."

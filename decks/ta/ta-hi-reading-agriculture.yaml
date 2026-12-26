@@ -1,0 +1,48 @@
+schema: 1
+id: "ta-hi-reading-agriculture"
+name: "पढ़ना: खेती"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "खेती के शब्दों वाली बाज़ार के काल्पनिक भावों की एक छोटी सूची। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-market-prices"
+    title: "बाज़ार के भाव"
+    sentences:
+      - text: "இன்று சந்தையில் நெல் ஒரு கிலோ இருபது ரூபாய்."
+        reading: "iṉṟu cantaiyil nel oru kilō irupatu rūpāy."
+        ipa: "inru sant̪aijil nel oɾu kiloː iɾupat̪u ɾuːpaːj"
+      - text: "கோதுமை ஒரு கிலோ முப்பது ரூபாய்."
+        reading: "kōtumai oru kilō muppatu rūpāy."
+        ipa: "koːt̪umai oɾu kiloː muppat̪u ɾuːpaːj"
+      - text: "நிலக்கடலை விலை உயர்வு."
+        reading: "nilakkaṭalai vilai uyarvu."
+        ipa: "nilakkaʈalai ʋilai ujaɾʋu"
+      - text: "உழவர்கள் நாளை அறுவடை செய்கிறார்கள்."
+        reading: "uḻavarkaḷ nāḷai aṟuvaṭai ceykiṟārkaḷ."
+        ipa: "uɻaʋaɾkaɭ naːɭai aruʋaʈai sejkiraːɾkaɭ"
+    questions:
+      - id: "ta-5237"
+        prompt: { en: "How much is a kilo of paddy today?", hi: "आज एक किलो धान कितने का है?" }
+        options:
+          - { en: "Twenty rupees", hi: "बीस रुपये" }
+          - { en: "Thirty rupees", hi: "तीस रुपये" }
+          - { en: "Ten rupees", hi: "दस रुपये" }
+        answer: 1
+      - id: "ta-5238"
+        prompt: { en: "Which price has gone up?", hi: "किसका भाव बढ़ा है?" }
+        options:
+          - { en: "Groundnut", hi: "मूँगफली" }
+          - { en: "Paddy", hi: "धान" }
+          - { en: "Wheat", hi: "गेहूँ" }
+        answer: 1
+      - id: "ta-5239"
+        prompt: { en: "When are the farmers harvesting?", hi: "किसान फ़सल कब काट रहे हैं?" }
+        options:
+          - { en: "Tomorrow", hi: "कल" }
+          - { en: "Today", hi: "आज" }
+          - { en: "Next year", hi: "अगले साल" }
+        answer: 1

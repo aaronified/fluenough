@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-directions"
+name: "পড়া: রাস্তার সাইনবোর্ড"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "দিকনির্দেশ আর দুটো রাস্তার নাম দেওয়া চারটে ছোট সাইনবোর্ড। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-street-signs"
+    title: "রাস্তার সাইনবোর্ড"
+    sentences:
+      - text: "நேராகப் போ."
+        reading: "nērākap pō."
+        ipa: "neːɾaːkap poː"
+      - text: "வடக்குத் தெரு பெரியது."
+        reading: "vaṭakkut teru periyatu."
+        ipa: "ʋaʈakkut̪ t̪eɾu peɾijat̪u"
+      - text: "தெற்குத் தெரு அருகில் இருக்கிறது."
+        reading: "teṟkut teru arukil irukkiṟatu."
+        ipa: "t̪erkut̪ t̪eɾu aɾukil iɾukkirat̪u"
+      - text: "வலது, இடது."
+        reading: "valatu, iṭatu."
+        ipa: "ʋalat̪u iʈat̪u"
+    questions:
+      - id: "ta-9750"
+        prompt: { en: "Which street is big?", bn: "কোন রাস্তাটা বড়?" }
+        options:
+          - { en: "The north street", bn: "উত্তরের রাস্তা" }
+          - { en: "The south street", bn: "দক্ষিণের রাস্তা" }
+          - { en: "Neither", bn: "কোনওটাই না" }
+        answer: 1
+      - id: "ta-9751"
+        prompt: { en: "Which street is near?", bn: "কোন রাস্তাটা কাছে?" }
+        options:
+          - { en: "The north street", bn: "উত্তরের রাস্তা" }
+          - { en: "The south street", bn: "দক্ষিণের রাস্তা" }
+          - { en: "Neither", bn: "কোনওটাই না" }
+        answer: 2
+      - id: "ta-9752"
+        prompt: { en: "One sign tells you to go straight.", bn: "একটা বোর্ডে সোজা যেতে বলা হয়েছে।" }
+        answer: true

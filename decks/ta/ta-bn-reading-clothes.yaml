@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-clothes"
+name: "পড়া: কাপড়ের দোকানের বোর্ড"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "রং ধরে ধরে জামাকাপড়ের তালিকা দেওয়া দোকানের ছোট একটা বোর্ড, আর একটা জিনিস যা নেই। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-shop-sign"
+    title: "দোকানের বোর্ড"
+    sentences:
+      - text: "சிவப்பு புடவை."
+        reading: "civappu puṭavai."
+        ipa: "siʋappu puʈaʋai"
+      - text: "பச்சை சட்டை."
+        reading: "paccai caṭṭai."
+        ipa: "patʃtʃai saʈʈai"
+      - text: "வெள்ளை தொப்பி."
+        reading: "veḷḷai toppi."
+        ipa: "ʋeɭɭai t̪oppi"
+      - text: "செருப்பு இல்லை."
+        reading: "ceruppu illai."
+        ipa: "seɾuppu illai"
+    questions:
+      - id: "ta-9768"
+        prompt: { en: "What colour is the hat?", bn: "টুপিটা কী রঙের?" }
+        options:
+          - { en: "Red", bn: "লাল" }
+          - { en: "White", bn: "সাদা" }
+          - { en: "Green", bn: "সবুজ" }
+        answer: 2
+      - id: "ta-9769"
+        prompt: { en: "What is not in the shop?", bn: "দোকানে কী নেই?" }
+        options:
+          - { en: "Sandals", bn: "চটি" }
+          - { en: "Hats", bn: "টুপি" }
+          - { en: "Shirts", bn: "শার্ট" }
+        answer: 1
+      - id: "ta-9770"
+        prompt: { en: "The shirt is green.", bn: "শার্টটা সবুজ।" }
+        answer: true

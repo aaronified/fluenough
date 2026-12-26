@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-hi-reading-emergencies"
+name: "पढ़ना: इमरजेंसी"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "इमरजेंसी के शब्दों वाली सुरक्षा की एक छोटी सूचना। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-safety-notice"
+    title: "सुरक्षा की सूचना"
+    sentences:
+      - text: "தீப்பிடித்தால் சைரன் கேட்கும்."
+        reading: "tīppiṭittāl cairaṉ kēṭkum."
+        ipa: "t̪iːppiʈit̪t̪aːl saiɾan keːʈkum"
+      - text: "உடனே வெளியே போங்கள்."
+        reading: "uṭaṉē veḷiyē pōṅkaḷ."
+        ipa: "uʈaneː ʋeɭijeː poːŋkaɭ"
+      - text: "மின்தூக்கியைப் பயன்படுத்த வேண்டாம்."
+        reading: "miṉtūkkiyaip payaṉpaṭutta vēṇṭām."
+        ipa: "mint̪uːkkijaip pajanpaʈut̪t̪a ʋeːɳʈaːm"
+      - text: "தீயணைப்பான் வாசலில் இருக்கிறது."
+        reading: "tīyaṇaippāṉ vācalil irukkiṟatu."
+        ipa: "t̪iːjaɳaippaːn ʋaːsalil iɾukkirat̪u"
+      - text: "அபாயம் இருந்தால் காவல்துறைக்குச் சொல்லுங்கள்."
+        reading: "apāyam iruntāl kāvaltuṟaikkuc colluṅkaḷ."
+        ipa: "apaːjam iɾunt̪aːl kaːʋalt̪uraikkus solluŋkaɭ"
+    questions:
+      - id: "ta-5265"
+        prompt: { en: "What will you hear if a fire starts?", hi: "आग लगने पर क्या सुनाई देगा?" }
+        options:
+          - { en: "A siren", hi: "सायरन" }
+          - { en: "A song", hi: "गाना" }
+          - { en: "A bell at school", hi: "स्कूल की घंटी" }
+        answer: 1
+      - id: "ta-5266"
+        prompt: { en: "What should you do at once?", hi: "तुरंत क्या करना चाहिए?" }
+        options:
+          - { en: "Go outside", hi: "बाहर निकलना" }
+          - { en: "Hide in a room", hi: "किसी कमरे में छिपना" }
+          - { en: "Take a bath", hi: "नहाना" }
+        answer: 1
+      - id: "ta-5267"
+        prompt: { en: "What should you not use?", hi: "किसका इस्तेमाल नहीं करना चाहिए?" }
+        options:
+          - { en: "The lift", hi: "लिफ़्ट" }
+          - { en: "The stairs", hi: "सीढ़ियाँ" }
+          - { en: "The door", hi: "दरवाज़ा" }
+        answer: 1
+      - id: "ta-5268"
+        prompt: { en: "Where is the fire extinguisher?", hi: "आग बुझाने का यंत्र कहाँ है?" }
+        options:
+          - { en: "At the entrance", hi: "प्रवेश द्वार पर" }
+          - { en: "On the terrace", hi: "छत पर" }
+          - { en: "In the bedroom", hi: "सोने के कमरे में" }
+        answer: 1

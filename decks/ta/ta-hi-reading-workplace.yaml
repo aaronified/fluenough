@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-workplace"
+name: "पढ़ना: दफ़्तर की सूचना"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "दफ़्तर के बोर्ड पर लगी एक सूचना, जिसमें इस यूनिट तक सिखाए गए दफ़्तर के शब्द हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-office-notice"
+    title: "दफ़्तर की सूचना"
+    sentences:
+      - text: "நாளை காலை பத்து மணிக்கு கூட்டம்."
+        reading: "nāḷai kālai pattu maṇikku kūṭṭam."
+        ipa: "naːɭai kaːlai pat̪t̪u maɳikku kuːʈʈam"
+      - text: "மேலாளர் பேசுகிறார்."
+        reading: "mēlāḷar pēcukiṟār."
+        ipa: "meːlaːɭaɾ peːsukiraːɾ"
+      - text: "ஊழியர்கள் எல்லோரும் வாருங்கள்."
+        reading: "ūḻiyarkaḷ ellōrum vāruṅkaḷ."
+        ipa: "uːɻijaɾkaɭ elloːɾum ʋaːɾuŋkaɭ"
+      - text: "படிவத்தில் கையெழுத்திடுங்கள்."
+        reading: "paṭivattil kaiyeḻuttiṭuṅkaḷ."
+        ipa: "paʈiʋat̪t̪il kaijeɻut̪t̪iʈuŋkaɭ"
+    questions:
+      - id: "ta-9953"
+        prompt: { en: "At what time is the meeting?", hi: "मीटिंग कितने बजे है?" }
+        options:
+          - { en: "Ten in the morning", hi: "सुबह दस बजे" }
+          - { en: "Six in the evening", hi: "शाम छह बजे" }
+          - { en: "Eight in the morning", hi: "सुबह आठ बजे" }
+        answer: 1
+      - id: "ta-9954"
+        prompt: { en: "Who speaks at the meeting?", hi: "मीटिंग में कौन बोलेंगे?" }
+        options:
+          - { en: "The manager", hi: "मैनेजर" }
+          - { en: "The farmer", hi: "किसान" }
+          - { en: "The doctor", hi: "डॉक्टर" }
+        answer: 1
+      - id: "ta-9955"
+        prompt: { en: "Everyone is asked to sign a form.", hi: "सबको एक फ़ॉर्म पर दस्तख़त करने को कहा गया है।" }
+        answer: true

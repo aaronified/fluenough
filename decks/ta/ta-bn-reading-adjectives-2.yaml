@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-adjectives-2"
+name: "পড়া: ঘর ভাড়া"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "এই ইউনিট পর্যন্ত শেখা বর্ণনার শব্দগুলো দিয়ে লেখা ঘর ভাড়ার ছোট একটা বিজ্ঞাপন। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-room-to-let"
+    title: "ঘর ভাড়া দেওয়া হবে"
+    sentences:
+      - text: "ஒரு சுத்தமான அறை இருக்கிறது."
+        reading: "oru cuttamāṉa aṟai irukkiṟatu."
+        ipa: "oɾu sut̪t̪amaːna arai iɾukkirat̪u"
+      - text: "அறை பெரியது, வசதியானது."
+        reading: "aṟai periyatu, vacatiyāṉatu."
+        ipa: "arai peɾijat̪u ʋasat̪ijaːnat̪u"
+      - text: "இது ஒரு அமைதியான தெரு."
+        reading: "itu oru amaitiyāṉa teru."
+        ipa: "it̪u oɾu amait̪ijaːna t̪eɾu"
+      - text: "பக்கத்தில் ஒரு பூங்கா இருக்கிறது."
+        reading: "pakkattil oru pūṅkā irukkiṟatu."
+        ipa: "pakkat̪t̪il oɾu puːŋkaː iɾukkirat̪u"
+    questions:
+      - id: "ta-9950"
+        prompt: { en: "What kind of street is it?", bn: "রাস্তাটা কেমন?" }
+        options:
+          - { en: "A quiet street", bn: "নিরিবিলি রাস্তা" }
+          - { en: "A noisy street", bn: "হইচইয়ে ভরা রাস্তা" }
+          - { en: "A narrow street", bn: "সরু রাস্তা" }
+        answer: 1
+      - id: "ta-9951"
+        prompt: { en: "What is near the room?", bn: "ঘরটার কাছে কী আছে?" }
+        options:
+          - { en: "A park", bn: "পার্ক" }
+          - { en: "A temple", bn: "মন্দির" }
+          - { en: "A market", bn: "বাজার" }
+        answer: 1
+      - id: "ta-9952"
+        prompt: { en: "The room is small.", bn: "ঘরটা ছোট।" }
+        answer: false

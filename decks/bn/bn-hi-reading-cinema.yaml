@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-cinema"
+name: "पढ़ना: सिनेमा"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "दोस्त अपनी देखी एक फ़िल्म की बात करते हैं, और एक छोटी फ़िल्म समीक्षा, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-after-the-film"
+    title: "दोस्त अपनी देखी फ़िल्म की बात करते हैं"
+    theme: "cinema"
+    sentences:
+      - text: "ছবিটা কেমন লাগল?"
+        reading: "chobiṭā kemon lāgol?"
+        ipa: "tʃʰobiʈa kemon laɡol"
+      - text: "খুব ভালো লেগেছে, বিশেষ করে নায়িকার অভিনয়।"
+        reading: "khub bhālo legeche, biśeś kôre nāyikār ôbhinoy."
+        ipa: "kʰub bʱalo leɡetʃʰe biʃeʃ kɔre najikar ɔbʱinoj"
+      - text: "কিন্তু শেষটা একটু দুঃখের ছিল।"
+        reading: "kintu śeśoṭā ekoṭu duḥkher chil."
+        ipa: "kint̪u ʃeʃoʈa ekoʈu d̪uhkʰer tʃʰil"
+      - text: "তবু গানগুলো চমৎকার।"
+        reading: "tobu gānogulo cômotkār."
+        ipa: "t̪obu ɡanoɡulo tʃɔmot̪kar"
+      - text: "আমি আবার দেখতে চাই।"
+        reading: "āmi ābār dekhote cāi."
+        ipa: "ami abar d̪ekʰot̪e tʃai"
+    questions:
+      - id: "bn-3603"
+        prompt: { en: "The friends liked the film very much.", hi: "दोस्तों को फ़िल्म बहुत पसंद आई।" }
+        answer: true
+      - id: "bn-3604"
+        prompt: { en: "What did they especially like?", hi: "उन्हें खास तौर पर क्या पसंद आया?" }
+        options:
+          - { en: "The heroine's acting", hi: "हीरोइन की एक्टिंग" }
+          - { en: "The price of the ticket", hi: "टिकट का दाम" }
+        answer: 1
+      - id: "bn-3605"
+        prompt: { en: "What did they find a little sad?", hi: "उन्हें क्या थोड़ा दुखभरा लगा?" }
+        options:
+          - { en: "The ending", hi: "अंत" }
+          - { en: "The songs", hi: "गाने" }
+        answer: 1
+  - id: "bn-film-review"
+    title: "एक छोटी फ़िल्म समीक्षा"
+    theme: "cinema"
+    sentences:
+      - text: "ছবির গল্প সহজ আর সুন্দর।"
+        reading: "chobir gôlp sôhoj ār sundor."
+        ipa: "tʃʰobir ɡɔlp sɔɦodʒ ar sund̪or"
+      - text: "পরিচালক দৃশ্যগুলো ভালো সাজিয়েছেন।"
+        reading: "poricālok driśśogulo bhālo sājiyechen."
+        ipa: "poritʃalok d̪riʃʃoɡulo bʱalo sadʒijetʃʰen"
+      - text: "সংলাপ কিছু জায়গায় দুর্বল।"
+        reading: "sôṅlāp kichu jāyogāy durbol."
+        ipa: "sɔŋlap kitʃʰu dʒajoɡaj d̪urbol"
+      - text: "অভিনেতারা সবাই ভালো করেছেন।"
+        reading: "ôbhinetārā sôbāi bhālo kôrechen."
+        ipa: "ɔbʱinet̪ara sɔbai bʱalo kɔretʃʰen"
+      - text: "সব মিলিয়ে ছবিটি দেখার মতো।"
+        reading: "sôb miliye chobiṭi dekhār môto."
+        ipa: "sɔb milije tʃʰobiʈi d̪ekʰar mɔt̪o"
+    questions:
+      - id: "bn-3606"
+        prompt: { en: "The reviewer says the story is simple and beautiful.", hi: "समीक्षक के मुताबिक कहानी सीधी-सादी और सुंदर है।" }
+        answer: true
+      - id: "bn-3607"
+        prompt: { en: "What is weak in some places?", hi: "कुछ जगहों पर क्या कमज़ोर है?" }
+        options:
+          - { en: "The dialogue", hi: "संवाद" }
+          - { en: "The music", hi: "संगीत" }
+        answer: 1
+      - id: "bn-3608"
+        prompt: { en: "What is the overall verdict?", hi: "कुल मिलाकर क्या राय है?" }
+        options:
+          - { en: "Worth watching", hi: "देखने लायक" }
+          - { en: "Not worth watching", hi: "देखने लायक नहीं" }
+        answer: 1

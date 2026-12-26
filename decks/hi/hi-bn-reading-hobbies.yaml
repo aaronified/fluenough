@@ -1,0 +1,69 @@
+schema: 1
+id: "hi-bn-reading-hobbies"
+name: "পড়া: সপ্তাহান্তের শখ আর ক্লাবের পোস্টার"
+kind: "reading"
+language: { code: "hi", iso639_3: "hin", name: "Hindustani", script: "devanagari", scripts: ["devanagari", "perso_arabic"], tts: "hi-IN", icon: "हि" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this deck"
+description: "দুটো ছোট অনুচ্ছেদ: সপ্তাহান্তের শখ নিয়ে কথা, আর খেলাধুলো ও গানবাজনার ক্লাবের একটা পোস্টার। হিন্দিভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "hi-weekend-hobbies"
+    title: "সপ্তাহান্তের শখ"
+    theme: "hobbies"
+    sentences:
+      - text: "शनिवार को मैं गाना गाता हूँ।"
+        reading: "śanivār kō maim̐ gānā gātā hūm̐."
+        ipa: "ʃənɪʋaːr koː mɛ̃ː ɡaːnaː ɡaːt̪aː ɦũː"
+      - text: "रविवार को मेरा दोस्त तैरने जाता है।"
+        reading: "ravivār kō mērā dōst tairnē jātā hai."
+        ipa: "rəʋɪʋaːr koː meːraː d̪oːst̪ t̪ɛːrneː dʒaːt̪aː ɦɛː"
+      - text: "हम शाम को पतंग उड़ाते हैं।"
+        reading: "ham śām kō pataṅg uṛātē haim̐."
+        ipa: "ɦəm ʃaːm koː pət̪əŋɡ ʊɽaːt̪eː ɦɛ̃ː"
+      - text: "मेरी बहन तस्वीरें बनाती है।"
+        reading: "mērī bahan tasvīrēm̐ banātī hai."
+        ipa: "meːriː bəɦən t̪əsʋiːrẽː bənaːt̪iː ɦɛː"
+    questions:
+      - id: "hi-1697"
+        prompt: { en: "The speaker sings on Saturday.", bn: "বক্তা শনিবার গান করেন।" }
+        answer: true
+      - id: "hi-1698"
+        prompt: { en: "What does the friend do on Sunday?", bn: "বন্ধুটি রবিবার কী করে?" }
+        options:
+          - { en: "Plays chess", bn: "দাবা খেলে" }
+          - { en: "Goes swimming", bn: "সাঁতার কাটতে যায়" }
+        answer: 2
+      - id: "hi-1699"
+        prompt: { en: "The sister flies kites.", bn: "বোন ঘুড়ি ওড়ায়।" }
+        answer: false
+  - id: "hi-club-poster"
+    title: "খেলাধুলো আর গানবাজনার ক্লাবের পোস্টার"
+    theme: "hobbies"
+    sentences:
+      - text: "खेल और संगीत क्लब में आओ!"
+        reading: "khēl aur saṅgīt klab mēm̐ āō!"
+        ipa: "kʰeːl ɔːr səŋɡiːt̪ kləb mẽː aːoː"
+      - text: "क्रिकेट, फ़ुटबॉल और बैडमिंटन खेलो।"
+        reading: "krikēṭ, fuṭbôl aur baiḍmiṇṭan khēlō."
+        ipa: "krɪkeːʈ fʊʈbɔl ɔːr bɛːɖmɪɳʈən kʰeːloː"
+      - text: "गिटार और तबला सीखो।"
+        reading: "giṭār aur tablā sīkhō."
+        ipa: "ɡɪʈaːr ɔːr t̪əblaː siːkʰoː"
+      - text: "हर शनिवार शाम पाँच बजे मिलते हैं।"
+        reading: "har śanivār śām pām̐c bajē miltē haim̐."
+        ipa: "ɦər ʃənɪʋaːr ʃaːm pãːtʃ bədʒeː mɪlt̪eː ɦɛ̃ː"
+    questions:
+      - id: "hi-1700"
+        prompt: { en: "The club teaches guitar and tabla.", bn: "ক্লাবে গিটার আর তবলা শেখানো হয়।" }
+        answer: true
+      - id: "hi-1701"
+        prompt: { en: "Which game is not listed on the poster?", bn: "পোস্টারে কোন খেলার কথা নেই?" }
+        options:
+          - { en: "Cricket", bn: "ক্রিকেট" }
+          - { en: "Chess", bn: "দাবা" }
+        answer: 2
+      - id: "hi-1702"
+        prompt: { en: "The club meets on Sunday afternoon.", bn: "ক্লাব বসে রবিবার দুপুরে।" }
+        answer: false

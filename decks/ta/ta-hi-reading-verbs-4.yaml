@@ -1,0 +1,58 @@
+schema: 1
+id: "ta-hi-reading-verbs-4"
+name: "पढ़ना: क्रियाएँ 4"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "यूनिट की क्रियाओं वाली एक छोटी काल्पनिक कहानी। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-short-story"
+    title: "एक छोटी कहानी"
+    sentences:
+      - text: "காலையில் சேவல் கூவுகிறது."
+        reading: "kālaiyil cēval kūvukiṟatu."
+        ipa: "kaːlaijil seːʋal kuːʋukirat̪u"
+      - text: "பையன் தோட்டத்தில் மண்ணைத் தோண்டுகிறான்."
+        reading: "paiyaṉ tōṭṭattil maṇṇait tōṇṭukiṟāṉ."
+        ipa: "paijan t̪oːʈʈat̪t̪il maɳɳait̪ t̪oːɳʈukiraːn"
+      - text: "அவன் பந்தை அங்கே புதைக்கிறான்."
+        reading: "avaṉ pantai aṅkē putaikkiṟāṉ."
+        ipa: "aʋan pant̪ai aŋkeː put̪aikkiraːn"
+      - text: "பிறகு அவன் அதை மறந்துபோகிறான்."
+        reading: "piṟaku avaṉ atai maṟantupōkiṟāṉ."
+        ipa: "piraku aʋan at̪ai marant̪upoːkiraːn"
+      - text: "மாலையில் பந்தைத் தேடுகிறான்."
+        reading: "mālaiyil pantait tēṭukiṟāṉ."
+        ipa: "maːlaijil pant̪ait̪ t̪eːʈukiraːn"
+    questions:
+      - id: "ta-5273"
+        prompt: { en: "What does the rooster do in the morning?", hi: "सुबह मुर्गा क्या करता है?" }
+        options:
+          - { en: "It crows", hi: "बाँग देता है" }
+          - { en: "It sleeps", hi: "सोता है" }
+          - { en: "It runs away", hi: "भाग जाता है" }
+        answer: 1
+      - id: "ta-5274"
+        prompt: { en: "What does the boy dig?", hi: "लड़का क्या खोदता है?" }
+        options:
+          - { en: "The soil in the garden", hi: "बगीचे की मिट्टी" }
+          - { en: "A well", hi: "कुआँ" }
+          - { en: "A channel", hi: "नाली" }
+        answer: 1
+      - id: "ta-5275"
+        prompt: { en: "What does the boy bury in the garden?", hi: "लड़का बगीचे में क्या गाड़ता है?" }
+        options:
+          - { en: "A ball", hi: "एक गेंद" }
+          - { en: "A coin", hi: "एक सिक्का" }
+          - { en: "A book", hi: "एक किताब" }
+        answer: 1
+      - id: "ta-5276"
+        prompt: { en: "What does the boy do in the evening?", hi: "लड़का शाम को क्या करता है?" }
+        options:
+          - { en: "He looks for the ball", hi: "गेंद ढूँढता है" }
+          - { en: "He plays with the ball", hi: "गेंद से खेलता है" }
+          - { en: "He sells the ball", hi: "गेंद बेचता है" }
+        answer: 1

@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-opinions"
+name: "पढ़ना: राय"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "चाय पर दो लोग सहमत और असहमत होते हैं, और अखबार को लिखी एक छोटी चिट्ठी, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-agreeing-and-disagreeing"
+    title: "सहमत और असहमत होना"
+    theme: "opinions"
+    sentences:
+      - text: "আমি তোমার সঙ্গে একমত, আজ ভালো দিন।"
+        reading: "āmi tomār sôṅge ekomot, āj bhālo din."
+        ipa: "ami t̪omar sɔŋɡe ekomot̪ adʒ bʱalo d̪in"
+      - text: "কিন্তু আমার মনে হয় বৃষ্টি হবে।"
+        reading: "kintu āmār mône hôy briśṭi hôbe."
+        ipa: "kint̪u amar mɔne ɦɔj briʃʈi ɦɔbe"
+      - text: "তর্ক না করে চা খাও।"
+        reading: "tôrko nā kôre cā khāo."
+        ipa: "t̪ɔrk na kɔre tʃa kʰao"
+      - text: "আমি ওর মতের সঙ্গে একমত নই।"
+        reading: "āmi or môter sôṅge ekomot noi."
+        ipa: "ami or mɔt̪er sɔŋɡe ekomot̪ noi"
+      - text: "ঠিক আছে, তবে আমি কথা দিচ্ছি।"
+        reading: "ṭhik āche, tôbe āmi kôthā dicchi."
+        ipa: "ʈʰik atʃʰe t̪ɔbe ami kɔt̪ʰa d̪itʃtʃʰi"
+    questions:
+      - id: "bn-3016"
+        prompt: { en: "The first speaker agrees with the other.", hi: "पहला बोलने वाला दूसरे से सहमत है।" }
+        answer: true
+      - id: "bn-3017"
+        prompt: { en: "What does the first speaker think will happen?", hi: "पहले बोलने वाले को क्या लगता है, क्या होगा?" }
+        options:
+          - { en: "Rain", hi: "बारिश" }
+          - { en: "A holiday", hi: "छुट्टी" }
+        answer: 1
+      - id: "bn-3018"
+        prompt: { en: "What does the second speaker disagree with?", hi: "दूसरा बोलने वाला किस बात से असहमत है?" }
+        options:
+          - { en: "A view of someone else", hi: "किसी और की राय से" }
+          - { en: "The tea", hi: "चाय से" }
+        answer: 1
+  - id: "bn-readers-letters"
+    title: "अखबार को एक चिट्ठी"
+    theme: "opinions"
+    sentences:
+      - text: "সম্পাদক মহাশয়,"
+        reading: "sômpādok môhāśoy,"
+        ipa: "sɔmpad̪ok mɔɦaʃoj"
+      - text: "আমার মতে নতুন প্রস্তাবটা উপকারী।"
+        reading: "āmār môte notun prôstāboṭā upokāri."
+        ipa: "amar mɔt̪e not̪un prɔst̪aboʈa upokari"
+      - text: "তবে অনেকের মত আলাদা।"
+        reading: "tôbe ôneker môt ālādā."
+        ipa: "t̪ɔbe ɔneker mɔt̪ alad̪a"
+      - text: "আমি সমালোচনাকে ন্যায্য মনে করি।"
+        reading: "āmi sômāloconāke nêjjo mône kori."
+        ipa: "ami sɔmalotʃonake nædʒdʒ mɔne kori"
+      - text: "ধন্যবাদ, একজন পাঠক।"
+        reading: "dhonnobād, ekojon pāṭhok."
+        ipa: "d̪ʱonnobad̪ ekodʒon paʈʰok"
+    questions:
+      - id: "bn-3019"
+        prompt: { en: "The writer thinks the new proposal is useful.", hi: "लिखने वाले को लगता है कि नया प्रस्ताव फ़ायदेमंद है।" }
+        answer: true
+      - id: "bn-3020"
+        prompt: { en: "What does the writer think of the criticism?", hi: "लिखने वाला आलोचना के बारे में क्या सोचता है?" }
+        options:
+          - { en: "It is fair", hi: "वह जायज़ है" }
+          - { en: "It is unfair", hi: "वह नाजायज़ है" }
+        answer: 1
+      - id: "bn-3021"
+        prompt: { en: "Who signs the letter?", hi: "चिट्ठी के आखिर में किसका नाम है?" }
+        options:
+          - { en: "A reader", hi: "एक पाठक" }
+          - { en: "The editor", hi: "संपादक" }
+        answer: 1

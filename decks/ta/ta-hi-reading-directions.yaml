@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-hi-reading-directions"
+name: "पढ़ना: सड़क के साइन"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "सड़क के चार छोटे साइन, जिन पर दिशाएँ और दो गलियों के नाम हैं। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-street-signs"
+    title: "सड़क के साइन"
+    sentences:
+      - text: "நேராகப் போ."
+        reading: "nērākap pō."
+        ipa: "neːɾaːkap poː"
+      - text: "வடக்குத் தெரு பெரியது."
+        reading: "vaṭakkut teru periyatu."
+        ipa: "ʋaʈakkut̪ t̪eɾu peɾijat̪u"
+      - text: "தெற்குத் தெரு அருகில் இருக்கிறது."
+        reading: "teṟkut teru arukil irukkiṟatu."
+        ipa: "t̪erkut̪ t̪eɾu aɾukil iɾukkirat̪u"
+      - text: "வலது, இடது."
+        reading: "valatu, iṭatu."
+        ipa: "ʋalat̪u iʈat̪u"
+    questions:
+      - id: "ta-9750"
+        prompt: { en: "Which street is big?", hi: "कौन-सी गली बड़ी है?" }
+        options:
+          - { en: "The north street", hi: "उत्तर वाली गली" }
+          - { en: "The south street", hi: "दक्षिण वाली गली" }
+          - { en: "Neither", hi: "कोई नहीं" }
+        answer: 1
+      - id: "ta-9751"
+        prompt: { en: "Which street is near?", hi: "कौन-सी गली पास है?" }
+        options:
+          - { en: "The north street", hi: "उत्तर वाली गली" }
+          - { en: "The south street", hi: "दक्षिण वाली गली" }
+          - { en: "Neither", hi: "कोई नहीं" }
+        answer: 2
+      - id: "ta-9752"
+        prompt: { en: "One sign tells you to go straight.", hi: "एक साइन सीधे जाने को कहता है।" }
+        answer: true

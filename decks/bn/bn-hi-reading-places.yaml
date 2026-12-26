@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-places"
+name: "पढ़ना: जगहें"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-walk-to-the-market"
+    title: "पैदल बाज़ार जाना"
+    theme: "places"
+    sentences:
+      - text: "তুমি রাস্তা দিয়ে যাও।"
+        reading: "tumi rāstā diye jāo."
+        ipa: "t̪umi rast̪a d̪ije dʒao"
+      - text: "স্কুলের পাশে ব্যাংক।"
+        reading: "skuler pāśe bêṅk."
+        ipa: "skuler paʃe bæŋk"
+      - text: "ব্যাংকের পরে ডাকঘর।"
+        reading: "bêṅker pôre ḍākghor."
+        ipa: "bæŋker pɔre ɖakɡʱor"
+      - text: "ডাকঘরের সামনে মন্দির।"
+        reading: "ḍākghorer sāmne mondir."
+        ipa: "ɖakɡʱorer samne mond̪ir"
+      - text: "মন্দিরের পরে বাজার।"
+        reading: "mondirer pôre bājār."
+        ipa: "mond̪irer pɔre badʒar"
+    questions:
+      - id: "bn-5350"
+        prompt: { en: "The bank is after the post office.", hi: "बैंक डाकघर के बाद आता है।" }
+        answer: false
+      - id: "bn-5351"
+        prompt: { en: "What is in front of the post office?", hi: "डाकघर के सामने क्या है?" }
+        options:
+          - { en: "মন্দির (mondir)", hi: "মন্দির (mondir)" }
+          - { en: "বাজার (bājār)", hi: "বাজার (bājār)" }
+        answer: 1
+      - id: "bn-5352"
+        prompt: { en: "The market comes after the temple.", hi: "बाज़ार मंदिर के बाद आता है।" }
+        answer: true
+  - id: "bn-street-signs"
+    title: "सड़क के किनारे के बोर्ड"
+    theme: "places"
+    sentences:
+      - text: "ফার্মেসি: সামনে ডান দিকে।"
+        reading: "phārmesi: sāmne ḍān dike."
+        ipa: "pʰarmesi samne ɖan d̪ike"
+      - text: "স্কুল: ধীরে চলুন।"
+        reading: "skul: dhire colun."
+        ipa: "skul d̪ʱire tʃolun"
+      - text: "ব্যাংক: বাঁ দিকে।"
+        reading: "bêṅk: bām̐ dike."
+        ipa: "bæŋk bã d̪ike"
+      - text: "মন্দির: সামনে।"
+        reading: "mondir: sāmne."
+        ipa: "mond̪ir samne"
+      - text: "থানা: এখানে থামুন।"
+        reading: "thānā: ekhāne thāmun."
+        ipa: "t̪ʰana ekʰane t̪ʰamun"
+    questions:
+      - id: "bn-5353"
+        prompt: { en: "The pharmacy is on the right.", hi: "दवा की दुकान दाईं ओर है।" }
+        answer: true
+      - id: "bn-5354"
+        prompt: { en: "Which sign tells you to walk slowly?", hi: "कौन-सा बोर्ड धीरे चलने को कहता है?" }
+        options:
+          - { en: "থানা (thānā)", hi: "থানা (thānā)" }
+          - { en: "স্কুল (skul)", hi: "স্কুল (skul)" }
+        answer: 2
+      - id: "bn-5355"
+        prompt: { en: "The temple is on the left.", hi: "मंदिर बाईं ओर है।" }
+        answer: false

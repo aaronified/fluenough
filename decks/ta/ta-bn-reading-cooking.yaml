@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-bn-reading-cooking"
+name: "পড়া: রান্নার রেসিপি"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "ছোট একটা রেসিপি কার্ড, এই ইউনিট পর্যন্ত শেখা রান্নার শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-recipe-card"
+    title: "রেসিপি কার্ড"
+    sentences:
+      - text: "வெங்காயம் நறுக்கு."
+        reading: "veṅkāyam naṟukku."
+        ipa: "ʋeŋkaːjam narukku"
+      - text: "தக்காளி நறுக்கு."
+        reading: "takkāḷi naṟukku."
+        ipa: "t̪akkaːɭi narukku"
+      - text: "கடாயில் வெங்காயம் வதக்கு."
+        reading: "kaṭāyil veṅkāyam vatakku."
+        ipa: "kaʈaːjil ʋeŋkaːjam ʋat̪akku"
+      - text: "தக்காளி போடு."
+        reading: "takkāḷi pōṭu."
+        ipa: "t̪akkaːɭi poːʈu"
+      - text: "கொஞ்சம் உப்பு போடு."
+        reading: "koñcam uppu pōṭu."
+        ipa: "koɲtʃam uppu poːʈu"
+    questions:
+      - id: "ta-9921"
+        prompt: { en: "Which vegetable is sautéed first in the pan?", bn: "কড়াইতে প্রথমে কোন সবজি ভাজা হয়?" }
+        options:
+          - { en: "Onion", bn: "পেঁয়াজ" }
+          - { en: "Tomato", bn: "টমেটো" }
+          - { en: "Ginger", bn: "আদা" }
+        answer: 1
+      - id: "ta-9922"
+        prompt: { en: "What small amount is added at the end?", bn: "শেষে কোনটা অল্প করে দেওয়া হয়?" }
+        options:
+          - { en: "Salt", bn: "নুন" }
+          - { en: "Sugar", bn: "চিনি" }
+          - { en: "Milk", bn: "দুধ" }
+        answer: 1
+      - id: "ta-9923"
+        prompt: { en: "The tomato is chopped.", bn: "টমেটো কাটা হয়।" }
+        answer: true

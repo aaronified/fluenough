@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-hi-reading-news"
+name: "पढ़ना: ख़बरें"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "समाचार के शब्दों वाली छोटी काल्पनिक सुर्ख़ियों की एक सूची। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-headline-list"
+    title: "सुर्ख़ियों की सूची"
+    sentences:
+      - text: "நேற்று இரவு ஒரு கடையில் தீ."
+        reading: "nēṟṟu iravu oru kaṭaiyil tī."
+        ipa: "neːrru iɾaʋu oɾu kaʈaijil t̪iː"
+      - text: "காயம் இல்லை."
+        reading: "kāyam illai."
+        ipa: "kaːjam illai"
+      - text: "சந்தையில் காய்கறி விலை உயர்வு."
+        reading: "cantaiyil kāykaṟi vilai uyarvu."
+        ipa: "sant̪aijil kaːjkari ʋilai ujaɾʋu"
+      - text: "நாளை ஊரில் பெரிய மாநாடு."
+        reading: "nāḷai ūril periya mānāṭu."
+        ipa: "naːɭai uːɾil peɾija maːnaːʈu"
+      - text: "நிருபர் மக்களிடம் பேட்டி எடுக்கிறார்."
+        reading: "nirupar makkaḷiṭam pēṭṭi eṭukkiṟār."
+        ipa: "niɾupaɾ makkaɭiʈam peːʈʈi eʈukkiraːɾ"
+    questions:
+      - id: "ta-5207"
+        prompt: { en: "What happened last night?", hi: "कल रात क्या हुआ?" }
+        options:
+          - { en: "A fire in a shop", hi: "एक दुकान में आग" }
+          - { en: "An earthquake", hi: "भूकंप" }
+          - { en: "A strike", hi: "हड़ताल" }
+        answer: 1
+      - id: "ta-5208"
+        prompt: { en: "Was anyone hurt?", hi: "क्या किसी को चोट लगी?" }
+        options:
+          - { en: "No, there was no injury", hi: "नहीं, कोई घायल नहीं हुआ" }
+          - { en: "Yes, one person", hi: "हाँ, एक व्यक्ति को" }
+          - { en: "Yes, many people", hi: "हाँ, कई लोगों को" }
+        answer: 1
+      - id: "ta-5209"
+        prompt: { en: "When is the conference?", hi: "सम्मेलन कब है?" }
+        options:
+          - { en: "Tomorrow", hi: "आने वाले कल" }
+          - { en: "Yesterday", hi: "बीते कल" }
+          - { en: "Today", hi: "आज" }
+        answer: 1
+      - id: "ta-5210"
+        prompt: { en: "The price of vegetables has gone down.", hi: "सब्ज़ियों के दाम घट गए हैं।" }
+        answer: false

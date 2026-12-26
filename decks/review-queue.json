@@ -520,6 +520,31 @@
      "question": "[af-grammar-separable-particle-verbs, note] The twelve verbs are those whose Wiktionary verb template marks a sep particle; check each present and participle form",
      "scope": "unit-level",
      "unit": "grammar"
+    },
+    {
+     "question": "[meaning] Each gloss is the kaikki.org first sense of the chosen entry, chosen by English keyword search of the glosses; the sense may not be the everyday one (kolf, sin, beperking, krag, eer), so check each for the learner sense",
+     "scope": "course-wide",
+     "unit": "word units 61 to 83"
+    },
+    {
+     "question": "[meaning] Words are short of the planned counts because the kaikki.org dump has no everyday lemma for the theme (travel 17 of 62, services 8 of 51, careers 21 of 56, weddings 9 of 51, law 16 of 41); no word was composed to fill them",
+     "scope": "course-wide",
+     "unit": "word units 61 to 83"
+    },
+    {
+     "question": "[ipa] Every ipa is tools/transcribe.py af output (the engine on main), not the dump's IPA; loan words and compounds may be mis-stressed",
+     "scope": "course-wide",
+     "unit": "word units 61 to 83"
+    },
+    {
+     "question": "[meaning] The rules are paraphrased from Afrikaanse taalleer and Werkwoordstyd in Afrikaans (af.wikipedia dump, 2026-12) into English by a builder; check each rule text. Sentences are Tatoeba pairs only, using only words taught before the unit: 8 subordinate, 3 passive, 2 reported; the yield is small, and some sentences are not clearly in the pattern (Ek het nooit kon dink dat ... is thought, not ",
+     "scope": "unit-level",
+     "unit": "grammar units 61, 66, 80"
+    },
+    {
+     "question": "[meaning] Relative clauses and conditional clauses stay planned: no read source here gives their rules (af.wikipedia Afrikaanse taalleer has one line on betreklike voornaamwoord; English Wikipedia's Afrikaans grammar page was rate-limited, HTTP 429, and its dump is too large)",
+     "scope": "unit-level",
+     "unit": "grammar units 70, 75"
     }
    ]
   },
@@ -626,6 +651,16 @@
      "question": "scripts: no runic or letters deck was built in this wave; Wiktionary has letter entries for the Latin and futhorc letters, so a script deck can follow",
      "scope": "course-wide",
      "unit": "all new units"
+    },
+    {
+     "question": "grammar and letter units: forms copied from C. Alphonso Smith (Gutenberg 31277) and length marks removed for the typed form; thorn accepted where Smith writes eth; confirm",
+     "scope": "course-wide",
+     "unit": "A1 grammar and script units"
+    },
+    {
+     "question": "script letters: q, z and k left out; letter IPA is the first sound in Wikipedia's table",
+     "scope": "course-wide",
+     "unit": "A1 grammar and script units"
     }
    ]
   },
@@ -1417,6 +1452,21 @@
      "question": "[meaning] Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level",
      "scope": "course-wide",
      "unit": "recommendations"
+    },
+    {
+     "question": "[meaning] Glosses are the kaikki.org (Wiktionary) first sense of each entry, chosen by the builder from the lemma list; some senses are narrow (ظن, ألغى, مدح, عون, نجدة): check each for the everyday learner sense",
+     "scope": "course-wide",
+     "unit": "ar-opinions, ar-travel, ar-agriculture, ar-help"
+    },
+    {
+     "question": "[reading] Readings are Wiktionary's romanisation with the course digraphs (sh, kh, gh, th, dh) and ʿ ʾ; pausal forms are not checked against a vowelled dictionary; the IPA is the course engine's",
+     "scope": "course-wide",
+     "unit": "ar-opinions, ar-travel, ar-agriculture, ar-help"
+    },
+    {
+     "question": "[meaning] The future is the present-tense forms with the prefix سـ (sa-), from ar.wikibooks.org (Arabic grammar: verbs); check the 1sg hamza reading saʾaktub against a speaker",
+     "scope": "unit-level",
+     "unit": "ar-grammar-future-tense"
     }
    ]
   },
@@ -1482,6 +1532,21 @@
      "question": "meaning: a verb card is the Wiktionary lemma, the third person masculine singular perfect; each takes one sense; confirm",
      "scope": "unit-level",
      "unit": "arc-everyday-verbs, arc-more-verbs"
+    },
+    {
+     "question": "present forms are Wiktionary's conjugation tables (pointed, later Aramaic) with points removed and no romanisation; confirm they suit Imperial Aramaic",
+     "scope": "course-wide",
+     "unit": "A1 grammar and script units"
+    },
+    {
+     "question": "roots g-n-b and b-n-y are linked by spelling and meaning, the Wiktionary entries do not state it; the nominal-sentences table has one row only",
+     "scope": "course-wide",
+     "unit": "A1 grammar and script units"
+    },
+    {
+     "question": "vowel length pairs use Wiktionary's transliteration, which follows pointed Aramaic",
+     "scope": "course-wide",
+     "unit": "A1 grammar and script units"
     }
    ]
   },
@@ -2843,6 +2908,11 @@
      "question": "examples: the sources' example sentences are held back, since a B1 deck needs a base word for every inflected word and none is sourced; can a Bodo reader give them?",
      "scope": "course-wide",
      "unit": "all units"
+    },
+    {
+     "question": "scope: the article's tone contrast (high against low, such as buh and bu) is not built: the course readings mark no tone, so no pair can show it",
+     "scope": "course-wide",
+     "unit": "brx-sound-differences"
     }
    ]
   },
@@ -6698,6 +6768,39 @@
       "date": "2026-12-13",
       "question": "meaning | Auszug is built as move-out (Wiktionary writes moveout)"
      }
+    ],
+    "de-9958": [
+     {
+      "by": "DE-GAP",
+      "date": "2026-12-25",
+      "question": "ipa | Engine gave a long vowel; Wiktionary has a short i in Viertel, so the hint Vi^ertel is used. Check the vowel"
+     },
+     {
+      "by": "DE-GAP",
+      "date": "2026-12-25",
+      "question": "note | Gender das (neuter) is taken from the Wiktionary noun entry; the district sense is also neuter"
+     }
+    ],
+    "de-9959": [
+     {
+      "by": "DE-GAP",
+      "date": "2026-12-25",
+      "question": "note | Gender der (masculine) is from the Wiktionary noun entry; no plural is written in the note"
+     }
+    ],
+    "de-9960": [
+     {
+      "by": "DE-GAP",
+      "date": "2026-12-25",
+      "question": "note | Plural-only use is from the plural form of Nudel in Wiktionary; check the note"
+     }
+    ],
+    "de-9962": [
+     {
+      "by": "DE-GAP",
+      "date": "2026-12-25",
+      "question": "ipa | Wiktionary has a glottal stop before the vowel of aus; the broad form written here leaves it out"
+     }
     ]
    },
    "unit_level": [
@@ -7246,6 +7349,21 @@
      "question": "meaning: hp is glossed \"law, ordinance\", Wiktionary's second sense (the first is the cord used for guidelines in construction); rḫ is glossed \"to know\" (Wiktionary's first sense is to learn, to come to know; \"to know\" is its second); confirm both",
      "scope": "course-wide",
      "unit": "kingship"
+    },
+    {
+     "question": "values and classes are what each sign's Wiktionary entry says (official dump, 2026-12-01 pages); biliterals were chosen by how often they appear in the course's words and in Wiktionary's Egyptian headwords; confirm the choice and the determinative glosses, which are cut from Wiktionary's wording",
+     "scope": "course-wide",
+     "unit": "signs units (egy-signs-*)"
+    },
+    {
+     "question": "the table rows (sign name, sound, \"say\") are Wikipedia's \"Transliteration of Ancient Egyptian\"; confirm the sounds",
+     "scope": "course-wide",
+     "unit": "transliteration"
+    },
+    {
+     "question": "titles are cut from Wiktionary's glosses and several are rare court or priestly titles; say which a stela reader meets first; names list is of attested given names",
+     "scope": "course-wide",
+     "unit": "titles, names, offerings"
     }
    ]
   },
@@ -7833,6 +7951,16 @@
      "question": "pos: possessive determiners (mi, min, þi, oure, his, þis, þes) are shown as adj and numerals as adj, following the Old English and Latin decks; confirm",
      "scope": "course-wide",
      "unit": "enm-pronouns"
+    },
+    {
+     "question": "grammar forms are Wiktionary conjugation tables and head lines; several alternatives are accepted; sche and we lack a possessive determiner because the head line looks mislabelled",
+     "scope": "course-wide",
+     "unit": "A1 grammar and script units"
+    },
+    {
+     "question": "sound notes are Wikipedia's letter-to-sound table applied to course words; confirm each word",
+     "scope": "course-wide",
+     "unit": "A1 grammar and script units"
     }
    ]
   },
@@ -11165,6 +11293,21 @@
      "question": "source: each card is an Irish Wikipedia article title (through the interlanguage link) with the first sentence of the English article; confirm each title is the usual Irish name",
      "scope": "course-wide",
      "unit": "ga-culture-1 to ga-culture-4"
+    },
+    {
+     "question": "selection: 51 hand-named everyday verbs, each kept only with a Wiktionary lemma sense; the unit is short of its plan; confirm the words are everyday and the glosses are the everyday sense",
+     "scope": "unit-level",
+     "unit": "ga-verbs-3 (More daily actions), 51 of 72 planned"
+    },
+    {
+     "question": "selection: 23 story verbs with a usable Wiktionary sense; most story verbs in Wiktionary are forms, rare or already in the course; confirm glosses (to alight, to free, to charm, to swing)",
+     "scope": "unit-level",
+     "unit": "ga-verbs-4 (Story actions), 23 of 72 planned"
+    },
+    {
+     "question": "selection: 8 adjectives with a usable Wiktionary sense; most room adjectives are already in the course; confirm the glosses and that the adjectives describe rooms",
+     "scope": "unit-level",
+     "unit": "ga-adjectives-2 (Describing a room), 8 of 62 planned"
     }
    ]
   },
@@ -11228,6 +11371,11 @@
      "question": "source: from the sample table of English Wikipedia \"Garhwali language\", not Wiktionary; confirm spelling and meaning",
      "scope": "course-wide",
      "unit": "gbm-phrasebook (gbm-0200 to gbm-0204)"
+    },
+    {
+     "question": "scope: the article's dental against retroflex and vowel-length contrasts are not built: no pair on the course's cards shows them",
+     "scope": "course-wide",
+     "unit": "gbm-sound-differences"
     }
    ]
   },
@@ -11302,6 +11450,16 @@
      "question": "scripts: the weights-and-measures signs (talent, mina, and the volume signs) were not built; Wiktionary gives only approximate values",
      "scope": "course-wide",
      "unit": "scripts"
+    },
+    {
+     "question": "the notes are Wikipedia's \"Linear B\" spelling rules and \"Mycenaean Greek\" phonology applied to course words; confirm each example fits its rule",
+     "scope": "course-wide",
+     "unit": "spelling, sounds"
+    },
+    {
+     "question": "only Wiktionary's place-name entries and the names already carded are used (9 of 30 planned)",
+     "scope": "course-wide",
+     "unit": "places"
     }
    ]
   },
@@ -12244,6 +12402,21 @@
      "question": "not built: the Greek letter, breathing and accent script decks (the ancient-language rule is A1 plus scripts) are left for a later wave",
      "scope": "course-wide",
      "unit": "scripts"
+    },
+    {
+     "question": "the paradigm rows are copied from Wiktionary's inflection tables (first table of the named dialect) and the sound notes from Wikipedia; no specialist has checked them; confirm the forms, the choice of example words and the notes",
+     "scope": "unit-level",
+     "unit": "new grammar and sound units and script decks"
+    },
+    {
+     "question": "readings of inflected forms and of the letters are a mechanical transliteration in the course's scheme (Wiktionary gives no romanisation for verb forms); confirm",
+     "scope": "unit-level",
+     "unit": "new grammar and sound units and script decks"
+    },
+    {
+     "question": "readings now write υ as u and χ as kh, as the word decks do (they wrote y and ch before); confirm",
+     "scope": "unit-level",
+     "unit": "phrasebook and first words"
     }
    ]
   },
@@ -12683,6 +12856,16 @@
      "question": "meaning: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; Native check: confirm each is correct and a fair level (Hebrew titles, readings and IPA were written without a Hebrew source: please check them too)",
      "scope": "course-wide",
      "unit": "recommendations"
+    },
+    {
+     "question": "meaning: he-festivals, he-appearance, he-travel, he-phone, he-workplace: English glosses were taken from Wiktionary senses; confirm each picked sense is the everyday meaning (for example the festival, party and tradition senses)",
+     "scope": "course-wide",
+     "unit": "word units (gap-fill)"
+    },
+    {
+     "question": "meaning: he-* word units with ref rows: a ref row points to a card in another unit and keeps that card's meaning and readings; confirm the word fits the unit",
+     "scope": "course-wide",
+     "unit": "word units (gap-fill)"
     }
    ]
   },
@@ -14053,6 +14236,11 @@
      "question": "[meaning] Native check: titles, years, briefings and quiz answers are paraphrased/composed from English Wikipedia plot summaries, not from the works; confirm each is correct and a fair level",
      "scope": "course-wide",
      "unit": "recommendations"
+    },
+    {
+     "question": "[meaning] English glosses are Wiktionary senses matched to the word; confirm each sense is the everyday meaning (for example the rain, sun and sick senses); the IPA is the engine's and the narrow [ ] form is the rules tool's; ref rows keep the other unit's card",
+     "scope": "course-wide",
+     "unit": "word units (gap-fill)"
     }
    ]
   },
@@ -14123,6 +14311,16 @@
      "question": "meaning: *pótis and *pótnih₂ are husband and wife as well as master and mistress; the in-law terms are glossed by the relation Wiktionary names; confirm *swēḱurós against *dayh₂wḗr",
      "scope": "unit-level",
      "unit": "ine-family"
+    },
+    {
+     "question": "notes are Wikipedia's articles on PIE phonology, laryngeals, roots and accent applied to course words; confirm",
+     "scope": "course-wide",
+     "unit": "notation units"
+    },
+    {
+     "question": "forms are Wiktionary's reconstructed inflection tables; only the first form is shown for verbs (the middle-voice forms in the same cells were left out); confirm the rows",
+     "scope": "course-wide",
+     "unit": "grammar tables"
     }
    ]
   },
@@ -24618,6 +24816,36 @@
      "question": "unit: that each Lojban version exists is taken from English Wikipedia's Lojban article; no version was opened or checked",
      "scope": "unit-level",
      "unit": "recommendations-jbo"
+    },
+    {
+     "question": "[jbo-grammar-* (21 grammar decks)] rules: each deck's rule is a paraphrase of English Wikipedia \"Lojban grammar\" (CC BY-SA), not checked against The Complete Lojban Language (Wikibooks was refused by the agent proxy); confirm each rule is stated correctly",
+     "scope": "unit-level",
+     "unit": "grammar"
+    },
+    {
+     "question": "[jbo-grammar-*] examples: each sentence is a Tatoeba jbo-eng pair (CC BY 2.0 FR) using only words taught earlier on the path; the English is Tatoeba's translation, which can be loose about the grammar point; confirm each shows its topic",
+     "scope": "unit-level",
+     "unit": "grammar"
+    },
+    {
+     "question": "[jbo-grammar-brivla-shape, jbo-grammar-cmavo-shape] shape: the examples are chosen by shape (CVCCV or CCVCV for gismu; CV or CVV for cmavo) from words taught earlier; confirm the shape rule and the words",
+     "scope": "unit-level",
+     "unit": "grammar"
+    },
+    {
+     "question": "[jbo-grammar-tanru] tanru: the examples are two adjacent gismu from words taught earlier; the English is Tatoeba's and may not name the tanru; confirm",
+     "scope": "unit-level",
+     "unit": "grammar"
+    },
+    {
+     "question": "[jbo-grammar-evidentials] evidentials: the rule's glosses for ti'e, ba'acu'i and pe'i are the article's, and no example shows ba'acu'i; the Tatoeba translations may not show the evidential meaning; confirm",
+     "scope": "unit-level",
+     "unit": "grammar"
+    },
+    {
+     "question": "[jbo-grammar-compound-tenses] compound tenses: examples are Tatoeba sentences with two or more tense words together (pu zu, pu zi, pu ba, ba zi, puzi, ze'a pu); confirm",
+     "scope": "unit-level",
+     "unit": "grammar"
     }
    ]
   },
@@ -37801,6 +38029,11 @@
      "question": "participle adjectives: falsus, rectus and iratus are Wiktionary participle entries used as adjectives, shown as adj; confirm",
      "scope": "course-wide",
      "unit": "all new units"
+    },
+    {
+     "question": "the paradigm rows are copied from Wiktionary's inflection tables (first table of the named dialect) and the sound notes from Wikipedia; no specialist has checked them; confirm the forms, the choice of example words and the notes",
+     "scope": "unit-level",
+     "unit": "new grammar and sound units"
     }
    ]
   },
@@ -44412,6 +44645,310 @@
       "concern": "mis is taken as the adjective wrong; the noun (mass) shares the spelling",
       "date": "2026-12-17",
       "facet": "meaning"
+     }
+    ],
+    "nl-8397": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8405": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine stress or vowel was wrong and was corrected in review. Check it",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8409": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8411": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8415": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8416": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8419": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8424": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8425": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine stress or vowel was wrong and was corrected in review. Check it",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8426": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8427": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8430": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine stress or vowel was wrong and was corrected in review. Check it",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8432": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8433": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine stress or vowel was wrong and was corrected in review. Check it",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8437": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8439": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8442": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8443": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8447": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8449": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8450": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine stress or vowel was wrong and was corrected in review. Check it",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8451": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8453": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine stress or vowel was wrong and was corrected in review. Check it",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8454": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8466": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8474": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8479": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8481": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8483": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine stress or vowel was wrong and was corrected in review. Check it",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8484": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8487": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8488": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8489": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8490": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8491": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8494": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8496": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "nl-8498": [
+     {
+      "by": "NL-GAP",
+      "concern": "Engine IPA differs from Wiktionary; the Wiktionary IPA is used. Check the stress and the vowels",
+      "date": "2026-12-25",
+      "facet": "ipa"
      }
     ]
    },
@@ -56770,6 +57307,16 @@
      "question": "grammar: nouns carry Wiktionary's head line and nominative singular, adjectives the three nominative singular forms, verbs the first person singular present and the root; no Sanskrit grammar claim (Pāṇini's Aṣṭādhyāyī applies to Sanskrit, not to Pali) is made on any card",
      "scope": "course-wide",
      "unit": "all new units"
+    },
+    {
+     "question": "letters are Wikipedia's Pali alphabet written with the standard Devanagari letters; conjuncts are those found in the course's words; confirm",
+     "scope": "course-wide",
+     "unit": "script letters and conjuncts"
+    },
+    {
+     "question": "forms are Wiktionary's Devanagari inflection tables, with ṃ written ṁ; confirm the dative -tthaṁ and -āya forms are wanted",
+     "scope": "course-wide",
+     "unit": "grammar tables"
     }
    ]
   },
@@ -59651,6 +60198,26 @@
      "question": "register: several words are Homeric epithets or formulaic words (ῥοδοδάκτυλος, ἐρίηρος, περικλυτός); confirm they belong at A1",
      "scope": "course-wide",
      "unit": "qgh-war, qgh-people, qgh-describing"
+    },
+    {
+     "question": "the paradigm rows are copied from Wiktionary's inflection tables (first table of the named dialect) and the sound notes from Wikipedia; no specialist has checked them; confirm the forms, the choice of example words and the notes",
+     "scope": "unit-level",
+     "unit": "new grammar and sound units and script decks"
+    },
+    {
+     "question": "readings of inflected forms and of the letters are a mechanical transliteration in the course's scheme (Wiktionary gives no romanisation for verb forms); confirm",
+     "scope": "unit-level",
+     "unit": "new grammar and sound units and script decks"
+    },
+    {
+     "question": "the letter sounds are Wikipedia's for Ancient Greek in general, not a reconstruction of Homeric pronunciation; confirm that they should be taught for Homer",
+     "scope": "unit-level",
+     "unit": "new grammar and sound units and script decks"
+    },
+    {
+     "question": "γαίω (gaiō) is attested in Homer mainly as the participle γαίων (gaiōn); the finite forms in the table come from Wiktionary and are unverified",
+     "scope": "unit-level",
+     "unit": "qgh-grammar-present-tense"
     }
    ]
   },
@@ -59681,6 +60248,21 @@
      "question": "accent: Wiktionary's headword may carry a different accent from the form a Koine text shows (for example the adjective and noun pairs kontos and nēros/nēron); confirm the headwords",
      "scope": "course-wide",
      "unit": "qgk-describing, qgk-home"
+    },
+    {
+     "question": "the paradigm rows are copied from Wiktionary's inflection tables (first table of the named dialect) and the sound notes from Wikipedia; no specialist has checked them; confirm the forms, the choice of example words and the notes",
+     "scope": "unit-level",
+     "unit": "new grammar and sound units and script decks"
+    },
+    {
+     "question": "readings of inflected forms and of the letters are a mechanical transliteration in the course's scheme (Wiktionary gives no romanisation for verb forms); confirm",
+     "scope": "unit-level",
+     "unit": "new grammar and sound units and script decks"
+    },
+    {
+     "question": "Wiktionary gives no Koine table for the article or for εἰμί (eimi), so the Attic tables are used; confirm",
+     "scope": "unit-level",
+     "unit": "new grammar and sound units and script decks"
     }
    ]
   },
@@ -64645,6 +65227,20 @@
       "question": "ᱚᱥᱴᱨᱮᱞᱤᱭᱟ (Australia) has no Wiktionary entry: gloss from the translation of Wiktionary's example. The example repeats ᱟᱢ ᱥᱟᱶ (with you), which the translation says once."
      }
     ],
+    "sat-1003": [
+     {
+      "by": "Haiku builder (indic script b1)",
+      "date": "2026-12-25",
+      "question": "spelling: ᱝ has only a Latin spelling; its Devanagari and Bengali values are bare nasal marks and are left out"
+     }
+    ],
+    "sat-1028": [
+     {
+      "by": "Sonnet reviewer (#2568)",
+      "date": "2026-12-25",
+      "question": "spelling: the article's Latin spelling w̃ is left out, since the validator's Latin blocks take no combining mark; k, c, t, p with an apostrophe are written with ’"
+     }
+    ],
     "sat-2367": [
      {
       "by": "Haiku builder",
@@ -64918,6 +65514,11 @@
      "question": "Every gloss in this deck is the Wiktionary gloss only (not checked by a speaker); check meanings and readings. Planned 62 words, written 11: the extract has no more usable words; please supply the rest.",
      "scope": "unit-level",
      "unit": "sat-abstract-words"
+    },
+    {
+     "question": "scope: ᱷ is left out, because its Latin cell in the table is a digraph note, not a letter spelling",
+     "scope": "course-wide",
+     "unit": "sat-script-other-scripts"
     }
    ]
   },
@@ -71971,6 +72572,16 @@
      "question": "the year word mu shares its sign and reading with the first-words card mu (name); no second card was made; confirm whether \"year\" should be a separate card",
      "scope": "course-wide",
      "unit": "time"
+    },
+    {
+     "question": "readings and meanings are the first good ones on each sign's Wiktionary page (official dump, 2026-12-01), so confirm the reading taught; syllable values (signs-2) are Wikipedia's Sumerian syllabary; signs were assigned to sets by how often they appear in Wiktionary's words, not by a graded sign list",
+     "scope": "course-wide",
+     "unit": "sign units (sux-signs-1 to 8)"
+    },
+    {
+     "question": "each grammar card is an ending or prefix as Wikipedia's \"Sumerian language\" gives it, with its cuneiform sign; no form was derived; confirm",
+     "scope": "course-wide",
+     "unit": "grammar units"
     }
    ]
   },
@@ -75500,6 +76111,16 @@
      "question": "meaning: ಏಪ may mean \"when\" rather than \"where\"; a Tulu speaker should check both cards",
      "scope": "course-wide",
      "unit": "tcy-0023, tcy-9019"
+    },
+    {
+     "question": "script: letter values (reading, ipa) are carried from the sourced Kannada script decks, as the Tulu script; confirm that Tulu uses these letters and values unchanged",
+     "scope": "course-wide",
+     "unit": "tcy-script-letters (tcy-9021 to tcy-9090)"
+    },
+    {
+     "question": "scope: ಶ್ರ, ವ್ಯ and ಸ್ಥ are left out, with no Wiktionary-sourced tcy word that shows them",
+     "scope": "course-wide",
+     "unit": "tcy-script-conjuncts"
     }
    ]
   },
@@ -76049,6 +76670,46 @@
       "concern": "Stress of Орлика was set by the builder: no Wiktionary or Wikipedia form marks it",
       "date": "2026-12-23",
       "facet": "ipa"
+     }
+    ],
+    "uk-12139": [
+     {
+      "by": "UK-GAP",
+      "concern": "Розклад's first Wiktionary sense is decomposition; the gloss used is the second sense, schedule",
+      "date": "2026-12-25",
+      "facet": "meaning"
+     }
+    ],
+    "uk-12144": [
+     {
+      "by": "UK-GAP",
+      "concern": "The stress is from the Wiktionary entry (кри́вий); check the stress and the reading kryvyi",
+      "date": "2026-12-25",
+      "facet": "ipa"
+     }
+    ],
+    "uk-12158": [
+     {
+      "by": "UK-GAP",
+      "concern": "Вимирання is glossed extinction from its verbal-noun entry; check the sense",
+      "date": "2026-12-25",
+      "facet": "meaning"
+     }
+    ],
+    "uk-12159": [
+     {
+      "by": "UK-GAP",
+      "concern": "Переробка is glossed recycling (third Wiktionary sense); processing and reprocessing are the first two",
+      "date": "2026-12-25",
+      "facet": "meaning"
+     }
+    ],
+    "uk-12160": [
+     {
+      "by": "UK-GAP",
+      "concern": "Потепління is glossed warming from its verbal-noun entry; check the sense for climate use",
+      "date": "2026-12-25",
+      "facet": "meaning"
      }
     ],
     "uk-1300": [

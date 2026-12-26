@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-hi-reading-travel"
+name: "पढ़ना: घूमना-फिरना"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "घूमने-फिरने के शब्दों वाली एक छोटी लिखित यात्रा योजना (औपचारिक, लिखित रूपों में)। अभी तक तमिल बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-itinerary"
+    title: "हमारी यात्रा योजना"
+    sentences:
+      - text: "காலை ஏழு மணிக்கு ரயில்நிலையம் வருகிறோம்."
+        reading: "kālai ēḻu maṇikku rayilnilaiyam varukiṟōm."
+        ipa: "kaːlai eːɻu maɳikku ɾajilnilaijam ʋaɾukiroːm"
+      - text: "எட்டு மணிக்கு தங்குமிடத்துக்குப் போகிறோம்."
+        reading: "eṭṭu maṇikku taṅkumiṭattukkup pōkiṟōm."
+        ipa: "eʈʈu maɳikku t̪aŋkumiʈat̪t̪ukkup poːkiroːm"
+      - text: "மதியம் சுற்றுலாத்தலத்தைப் பார்வையிடுகிறோம்."
+        reading: "matiyam cuṟṟulāttalattaip pārvaiyiṭukiṟōm."
+        ipa: "mat̪ijam surrulaːt̪t̪alat̪t̪aip paːɾʋaijiʈukiroːm"
+      - text: "இரவு வாடகைவண்டியில் திரும்புகிறோம்."
+        reading: "iravu vāṭakaivaṇṭiyil tirumpukiṟōm."
+        ipa: "iɾaʋu ʋaːʈakaiʋaɳʈijil t̪iɾumpukiroːm"
+      - text: "நாளை படகுச்சவாரி இருக்கிறது."
+        reading: "nāḷai paṭakuccavāri irukkiṟatu."
+        ipa: "naːɭai paʈakutʃtʃaʋaːɾi iɾukkirat̪u"
+    questions:
+      - id: "ta-5214"
+        prompt: { en: "Where do they arrive at seven in the morning?", hi: "वे सुबह सात बजे कहाँ पहुँचते हैं?" }
+        options:
+          - { en: "At the railway station", hi: "रेलवे स्टेशन" }
+          - { en: "At the airport", hi: "हवाई अड्डा" }
+          - { en: "At the bus station", hi: "बस अड्डा" }
+        answer: 1
+      - id: "ta-5215"
+        prompt: { en: "What do they do at noon?", hi: "वे दोपहर में क्या करते हैं?" }
+        options:
+          - { en: "Visit a tourist place", hi: "एक पर्यटन स्थल देखते हैं" }
+          - { en: "Go on a boat ride", hi: "नाव की सैर पर जाते हैं" }
+          - { en: "Pack their suitcases", hi: "सूटकेस पैक करते हैं" }
+        answer: 1
+      - id: "ta-5216"
+        prompt: { en: "How do they come back at night?", hi: "वे रात को कैसे लौटते हैं?" }
+        options:
+          - { en: "By taxi", hi: "टैक्सी से" }
+          - { en: "By train", hi: "ट्रेन से" }
+          - { en: "On foot", hi: "पैदल" }
+        answer: 1
+      - id: "ta-5217"
+        prompt: { en: "The boat ride is planned for tomorrow.", hi: "नाव की सैर आने वाले कल के लिए तय है।" }
+        answer: true

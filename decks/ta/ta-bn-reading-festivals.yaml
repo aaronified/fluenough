@@ -1,0 +1,47 @@
+schema: 1
+id: "ta-bn-reading-festivals"
+name: "পড়া: উৎসবের নিমন্ত্রণ"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "বাড়িতে উৎসবের ভোজের নিমন্ত্রণ, এই ইউনিট পর্যন্ত শেখা উৎসবের শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-festival-invitation"
+    title: "উৎসবের নিমন্ত্রণ"
+    sentences:
+      - text: "அடுத்த வாரம் பொங்கல் பண்டிகை."
+        reading: "aṭutta vāram poṅkal paṇṭikai."
+        ipa: "aʈut̪t̪a ʋaːɾam poŋkal paɳʈikai"
+      - text: "எங்கள் வீட்டில் விருந்து."
+        reading: "eṅkaḷ vīṭṭil viruntu."
+        ipa: "eŋkaɭ ʋiːʈʈil ʋiɾunt̪u"
+      - text: "உறவினர்கள் வருகிறார்கள்."
+        reading: "uṟaviṉarkaḷ varukiṟārkaḷ."
+        ipa: "uraʋinaɾkaɭ ʋaɾukiraːɾkaɭ"
+      - text: "நாங்கள் கரும்பு சாப்பிடுகிறோம்."
+        reading: "nāṅkaḷ karumpu cāppiṭukiṟōm."
+        ipa: "naːŋkaɭ kaɾumpu saːppiʈukiroːm"
+      - text: "எல்லோரும் வாருங்கள்."
+        reading: "ellōrum vāruṅkaḷ."
+        ipa: "elloːɾum ʋaːɾuŋkaɭ"
+    questions:
+      - id: "ta-9909"
+        prompt: { en: "Which festival is the invitation for?", bn: "কোন উৎসবের নিমন্ত্রণ?" }
+        options:
+          - { en: "Pongal", bn: "পোঙ্গল" }
+          - { en: "Deepavali", bn: "দীপাবলি" }
+          - { en: "Christmas", bn: "বড়দিন" }
+        answer: 1
+      - id: "ta-9910"
+        prompt: { en: "What do the family eat?", bn: "বাড়ির লোকেরা কী খান?" }
+        options:
+          - { en: "Sugarcane", bn: "আখ" }
+          - { en: "Coconut", bn: "নারকেল" }
+          - { en: "Mango", bn: "আম" }
+        answer: 1
+      - id: "ta-9911"
+        prompt: { en: "The feast is at a temple.", bn: "ভোজটা হচ্ছে একটা মন্দিরে।" }
+        answer: false

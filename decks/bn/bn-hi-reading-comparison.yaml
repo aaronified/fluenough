@@ -1,0 +1,72 @@
+schema: 1
+id: "bn-hi-reading-comparison"
+name: "पढ़ना: तुलना"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "दो फ़ोन और दो जगहों की तुलना, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-which-is-better"
+    title: "कौन-सा बेहतर है?"
+    theme: "describing"
+    sentences:
+      - text: "কোনটা ভালো?"
+        reading: "konṭā bhālo?"
+        ipa: "konʈa bʱalo"
+      - text: "এটা ওটার চেয়ে ভালো।"
+        reading: "eṭā oṭār ceye bhālo."
+        ipa: "eʈa oʈar tʃeje bʱalo"
+      - text: "ওটা বেশি দামি।"
+        reading: "oṭā beśi dāmi."
+        ipa: "oʈa beʃi d̪ami"
+      - text: "এটা কম দামি।"
+        reading: "eṭā kôm dāmi."
+        ipa: "eʈa kɔm d̪ami"
+      - text: "এটা সবচেয়ে ভালো।"
+        reading: "eṭā sôbceye bhālo."
+        ipa: "eʈa sɔbtʃeje bʱalo"
+    questions:
+      - id: "bn-5412"
+        prompt: { en: "The friend asks which one is better.", hi: "दोस्त पूछता है कि कौन-सा बेहतर है।" }
+        answer: true
+      - id: "bn-5413"
+        prompt: { en: "The speaker says that one phone is more expensive.", hi: "बोलने वाला कहता है कि एक फ़ोन ज़्यादा महँगा है।" }
+        answer: true
+      - id: "bn-5414"
+        prompt: { en: "The speaker says this phone is cheaper.", hi: "बोलने वाला कहता है कि यह फ़ोन सस्ता है।" }
+        answer: true
+  - id: "bn-two-cities"
+    title: "गाँव और शहर"
+    theme: "describing"
+    sentences:
+      - text: "গ্রাম ছোট।"
+        reading: "grām choṭo."
+        ipa: "ɡram tʃʰoʈo"
+      - text: "গ্রামে নদী আর পাহাড়।"
+        reading: "grāme nodi ār pāhāṛ."
+        ipa: "ɡrame nod̪i ar paɦaɽ"
+      - text: "শহরে দোকান বেশি।"
+        reading: "śôhore dokān beśi."
+        ipa: "ʃɔɦore d̪okan beʃi"
+      - text: "শহরে বাস আর ট্রেন।"
+        reading: "śôhore bāś ār ṭren."
+        ipa: "ʃɔɦore baʃ ar ʈren"
+      - text: "গ্রামের বাতাস পরিষ্কার।"
+        reading: "grāmer bātās poriskār."
+        ipa: "ɡramer bat̪as poriskar"
+    questions:
+      - id: "bn-5415"
+        prompt: { en: "The text says the village is small.", hi: "पैसेज के मुताबिक गाँव छोटा है।" }
+        answer: true
+      - id: "bn-5416"
+        prompt: { en: "Where are there more shops?", hi: "ज़्यादा दुकानें कहाँ हैं?" }
+        options:
+          - { en: "In the village", hi: "गाँव में" }
+          - { en: "In the town", hi: "शहर में" }
+        answer: 2
+      - id: "bn-5417"
+        prompt: { en: "The text says the air in the village is clean.", hi: "पैसेज के मुताबिक गाँव की हवा साफ़ है।" }
+        answer: true

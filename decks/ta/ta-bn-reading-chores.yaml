@@ -1,0 +1,44 @@
+schema: 1
+id: "ta-bn-reading-chores"
+name: "পড়া: ঘরের কাজের তালিকা"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "সপ্তাহের ঘরের কাজের একটা তালিকা, এই ইউনিট পর্যন্ত শেখা ঘরের কাজের শব্দ দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-chore-list"
+    title: "ঘরের কাজের তালিকা"
+    sentences:
+      - text: "திங்கள் தரை பெருக்கு."
+        reading: "tiṅkaḷ tarai perukku."
+        ipa: "t̪iŋkaɭ t̪aɾai peɾukku"
+      - text: "புதன் துணி துவை."
+        reading: "putaṉ tuṇi tuvai."
+        ipa: "put̪an t̪uɳi t̪uʋai"
+      - text: "வெள்ளி பாத்திரம் கழுவு."
+        reading: "veḷḷi pāttiram kaḻuvu."
+        ipa: "ʋeɭɭi paːt̪t̪iɾam kaɻuʋu"
+      - text: "ஞாயிறு அலமாரி அடுக்கு."
+        reading: "ñāyiṟu alamāri aṭukku."
+        ipa: "ɲaːjiru alamaːɾi aʈukku"
+    questions:
+      - id: "ta-9932"
+        prompt: { en: "What is done on Wednesday?", bn: "বুধবার কী করা হয়?" }
+        options:
+          - { en: "The clothes are washed", bn: "কাপড় কাচা হয়" }
+          - { en: "The floor is swept", bn: "মেঝে ঝাঁট দেওয়া হয়" }
+          - { en: "The cupboard is tidied", bn: "আলমারি গোছানো হয়" }
+        answer: 1
+      - id: "ta-9933"
+        prompt: { en: "On which day is the floor swept?", bn: "মেঝে কবে ঝাঁট দেওয়া হয়?" }
+        options:
+          - { en: "Monday", bn: "সোমবার" }
+          - { en: "Friday", bn: "শুক্রবার" }
+          - { en: "Sunday", bn: "রবিবার" }
+        answer: 1
+      - id: "ta-9934"
+        prompt: { en: "The dishes are washed on Friday.", bn: "শুক্রবার বাসন মাজা হয়।" }
+        answer: true

@@ -1,0 +1,54 @@
+schema: 1
+id: "ta-bn-reading-services"
+name: "পড়া: পরিষেবা"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "পরিষেবার শব্দ দিয়ে লেখা ব্যাঙ্কের ছোট একটা ফর্ম। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "ta-bank-form"
+    title: "ব্যাঙ্কে অ্যাকাউন্ট খোলা"
+    sentences:
+      - text: "வங்கிக்கணக்குக்கு இந்தப் படிவம்."
+        reading: "vaṅkikkaṇakkukku intap paṭivam."
+        ipa: "ʋaŋkikkaɳakkukku int̪ap paʈiʋam"
+      - text: "இங்கே உங்கள் பெயரை எழுதுங்கள்."
+        reading: "iṅkē uṅkaḷ peyarai eḻutuṅkaḷ."
+        ipa: "iŋkeː uŋkaɭ pejaɾai eɻut̪uŋkaɭ"
+      - text: "பிறகு அசல் அட்டையைக் காட்டுங்கள்."
+        reading: "piṟaku acal aṭṭaiyaik kāṭṭuṅkaḷ."
+        ipa: "piraku asal aʈʈaijaik kaːʈʈuŋkaɭ"
+      - text: "முன்பணம் இல்லை."
+        reading: "muṉpaṇam illai."
+        ipa: "munpaɳam illai"
+      - text: "காசாளரிடம் படிவத்தை ஒப்படையுங்கள்."
+        reading: "kācāḷariṭam paṭivattai oppaṭaiyuṅkaḷ."
+        ipa: "kaːsaːɭaɾiʈam paʈiʋat̪t̪ai oppaʈaijuŋkaɭ"
+    questions:
+      - id: "ta-5218"
+        prompt: { en: "What is this form for?", bn: "ফর্মটা কীসের জন্য?" }
+        options:
+          - { en: "A bank account", bn: "ব্যাঙ্ক অ্যাকাউন্ট" }
+          - { en: "A postal parcel", bn: "ডাকের পার্সেল" }
+          - { en: "A tailor's order", bn: "দর্জির অর্ডার" }
+        answer: 1
+      - id: "ta-5219"
+        prompt: { en: "What must you show?", bn: "কী দেখাতে হবে?" }
+        options:
+          - { en: "The original card", bn: "আসল কার্ড" }
+          - { en: "A cheque", bn: "চেক" }
+          - { en: "A stamp", bn: "স্ট্যাম্প" }
+        answer: 1
+      - id: "ta-5220"
+        prompt: { en: "Who gets the form at the end?", bn: "শেষে ফর্মটা কার হাতে যায়?" }
+        options:
+          - { en: "The cashier", bn: "ক্যাশিয়ার" }
+          - { en: "The mechanic", bn: "মেকানিক" }
+          - { en: "The plumber", bn: "কলের মিস্ত্রি" }
+        answer: 1
+      - id: "ta-5221"
+        prompt: { en: "An advance payment is needed.", bn: "আগাম টাকা দিতে হয়।" }
+        answer: false

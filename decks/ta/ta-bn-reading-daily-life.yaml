@@ -1,0 +1,50 @@
+schema: 1
+id: "ta-bn-reading-daily-life"
+name: "পড়া: রোজকার রুটিন"
+kind: "reading"
+language: { code: "ta", iso639_3: "tam", name: "Tamil", script: "tamil", tts: "ta-IN", icon: "த" }
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+license: "CC-BY-SA-4.0"
+source: "Written for this course"
+description: "চার্টে লেখা একটা বাচ্চার রোজকার রুটিন, এই ইউনিট পর্যন্ত শেখা রোজকার জীবনের শব্দ আর সময় দিয়ে লেখা। তামিলভাষী কেউ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+tags: ["reading", "beginner", "unreviewed"]
+passages:
+  - id: "ta-daily-routine"
+    title: "একটা বাচ্চার রোজকার রুটিন"
+    sentences:
+      - text: "நான் ஆறு மணிக்கு எழுகிறேன்."
+        reading: "nāṉ āṟu maṇikku eḻukiṟēṉ."
+        ipa: "naːn aːru maɳikku eɻukireːn"
+      - text: "நான் குளிக்கிறேன்."
+        reading: "nāṉ kuḷikkiṟēṉ."
+        ipa: "naːn kuɭikkireːn"
+      - text: "நான் பல் துலக்குகிறேன்."
+        reading: "nāṉ pal tulakkukiṟēṉ."
+        ipa: "naːn pal t̪ulakkukireːn"
+      - text: "நான் டிபன் சாப்பிடுகிறேன்."
+        reading: "nāṉ ṭipaṉ cāppiṭukiṟēṉ."
+        ipa: "naːn ʈipan saːppiʈukireːn"
+      - text: "நான் எட்டு மணிக்கு பள்ளிக்குப் போகிறேன்."
+        reading: "nāṉ eṭṭu maṇikku paḷḷikkup pōkiṟēṉ."
+        ipa: "naːn eʈʈu maɳikku paɭɭikkup poːkireːn"
+      - text: "மாலையில் வீட்டுக்குத் திரும்புகிறேன்."
+        reading: "mālaiyil vīṭṭukkut tirumpukiṟēṉ."
+        ipa: "maːlaijil ʋiːʈʈukkut̪ t̪iɾumpukireːn"
+    questions:
+      - id: "ta-9900"
+        prompt: { en: "At what time does the child get up?", bn: "বাচ্চাটা কটায় ঘুম থেকে ওঠে?" }
+        options:
+          - { en: "Six o'clock", bn: "ছটায়" }
+          - { en: "Seven o'clock", bn: "সাতটায়" }
+          - { en: "Eight o'clock", bn: "আটটায়" }
+        answer: 1
+      - id: "ta-9901"
+        prompt: { en: "Where does the child go after breakfast?", bn: "জলখাবার খেয়ে বাচ্চাটা কোথায় যায়?" }
+        options:
+          - { en: "To the market", bn: "বাজারে" }
+          - { en: "To school", bn: "স্কুলে" }
+          - { en: "To the temple", bn: "মন্দিরে" }
+        answer: 2
+      - id: "ta-9902"
+        prompt: { en: "The child comes home in the morning.", bn: "বাচ্চাটা সকালে বাড়ি ফেরে।" }
+        answer: false

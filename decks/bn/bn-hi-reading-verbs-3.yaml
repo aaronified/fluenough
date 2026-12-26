@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-verbs-3"
+name: "पढ़ना: रोज़ के और काम"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-a-busy-day"
+    title: "एक व्यस्त दिन"
+    theme: "daily-life"
+    sentences:
+      - text: "আমি সকালে উঠি।"
+        reading: "āmi śôkāle uṭhi."
+        ipa: "ami ʃɔkale uʈʰi"
+      - text: "দুপুরে আমি বাইরে বেরোই।"
+        reading: "dupure āmi bāire beroi."
+        ipa: "d̪upure ami baire beroi"
+      - text: "বিকেলে বন্ধুকে বাড়িটা দেখাই।"
+        reading: "bikele bondhuke bāṛiṭā dekhāi."
+        ipa: "bikele bond̪ʱuke baɽiʈa d̪ekʰai"
+      - text: "রাতে আমি বাতিটা নেভাই।"
+        reading: "rāte āmi bātiṭā nebhāi."
+        ipa: "rat̪e ami bat̪iʈa nebʱai"
+      - text: "আমি চা খাই।"
+        reading: "āmi cā khāi."
+        ipa: "ami tʃa kʰai"
+    questions:
+      - id: "bn-5468"
+        prompt: { en: "The speaker goes out at midday.", hi: "बोलने वाला दोपहर में बाहर निकलता है।" }
+        answer: true
+      - id: "bn-5469"
+        prompt: { en: "What does the speaker switch off at night?", hi: "बोलने वाला रात को क्या बंद करता है?" }
+        options:
+          - { en: "বাতি (bāti)", hi: "বাতি (bāti)" }
+          - { en: "জানালা (jānālā)", hi: "জানালা (jānālā)" }
+        answer: 1
+      - id: "bn-5470"
+        prompt: { en: "The speaker shows a friend the house.", hi: "बोलने वाला एक दोस्त को घर दिखाता है।" }
+        answer: true
+  - id: "bn-diary-entry"
+    title: "डायरी का एक पन्ना"
+    theme: "verbs-3"
+    sentences:
+      - text: "আজ সোমবার।"
+        reading: "āj śombār."
+        ipa: "adʒ ʃombar"
+      - text: "দুপুরে আমি অফিসে যাই।"
+        reading: "dupure āmi ôphise jāi."
+        ipa: "d̪upure ami ɔpʰise dʒai"
+      - text: "বিকেলে আমি বাতি জ্বালাই।"
+        reading: "bikele āmi bāti jālāi."
+        ipa: "bikele ami bat̪i dʒalai"
+      - text: "রাতে আমি বই পড়ি।"
+        reading: "rāte āmi boi poṛi."
+        ipa: "rat̪e ami boi poɽi"
+      - text: "কাল আমি আবার চা খাব।"
+        reading: "kāl āmi ābār cā khābo."
+        ipa: "kal ami abar tʃa kʰabo"
+    questions:
+      - id: "bn-5471"
+        prompt: { en: "The writer goes to the office at midday.", hi: "लिखने वाला दोपहर में दफ़्तर जाता है।" }
+        answer: true
+      - id: "bn-5472"
+        prompt: { en: "What does the writer do at night?", hi: "लिखने वाला रात को क्या करता है?" }
+        options:
+          - { en: "বই পড়া (boi pôṛā)", hi: "বই পড়া (boi pôṛā)" }
+          - { en: "চা খাওয়া (cā khāoā)", hi: "চা খাওয়া (cā khāoā)" }
+        answer: 1
+      - id: "bn-5473"
+        prompt: { en: "The writer switches on the light in the morning.", hi: "लिखने वाला सुबह बत्ती जलाता है।" }
+        answer: false

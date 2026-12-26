@@ -1,0 +1,81 @@
+schema: 1
+id: "bn-hi-reading-relative"
+name: "पढ़ना: जो, वह"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "एक आदमी के बारे में उसके किए काम से बताया जाता है, और एक दुकान और उसके कर्मचारियों की छोटी समीक्षाएँ। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-the-man-who-came"
+    title: "जो आदमी आया"
+    theme: "travel"
+    sentences:
+      - text: "যে লোকটা এসেছে, সে আমার কাকা।"
+        reading: "je lokoṭā eseche, se āmār kākā."
+        ipa: "dʒe lokoʈa esetʃʰe se amar kaka"
+      - text: "যে লোকটা চলে গেছে, সে আমার বন্ধু।"
+        reading: "je lokoṭā côle geche, se āmār bondhu."
+        ipa: "dʒe lokoʈa tʃɔle ɡetʃʰe se amar bond̪ʱu"
+      - text: "যে বাচ্চা খেলছে, সে আমার ভাইপো।"
+        reading: "je bāccā kheloche, se āmār bhāipo."
+        ipa: "dʒe batʃtʃa kʰelotʃʰe se amar bʱaipo"
+      - text: "যে মেয়েটা গান গায়, সে আমার বোন।"
+        reading: "je meyeṭā gān gāy, se āmār bon."
+        ipa: "dʒe mejeʈa ɡan ɡaj se amar bon"
+      - text: "যে কাজ শেষ করবে, সে পুরস্কার পাবে।"
+        reading: "je kāj śeś kôrobe, se puroskār pābe."
+        ipa: "dʒe kadʒ ʃeʃ kɔrobe se puroskar pabe"
+    questions:
+      - id: "bn-3039"
+        prompt: { en: "The man who came is the writer's uncle.", hi: "जो आदमी आया है, वह लिखने वाले का चाचा है।" }
+        answer: true
+      - id: "bn-3040"
+        prompt: { en: "Who has gone away?", hi: "कौन चला गया है?" }
+        options:
+          - { en: "The writer's friend", hi: "लिखने वाले का दोस्त" }
+          - { en: "The writer's cousin", hi: "लिखने वाले का चचेरा भाई" }
+        answer: 1
+      - id: "bn-3041"
+        prompt: { en: "Who will get a reward?", hi: "इनाम किसे मिलेगा?" }
+        options:
+          - { en: "The one who finishes the work", hi: "जो काम पूरा करेगा" }
+          - { en: "The one who sings", hi: "जो गाना गाता है" }
+        answer: 1
+  - id: "bn-shop-reviews"
+    title: "एक दुकान और उसके कर्मचारियों की छोटी समीक्षाएँ"
+    theme: "travel"
+    sentences:
+      - text: "যে দোকানে আমি গেছি, সেখানে ভালো সেবা পেয়েছি।"
+        reading: "je dokāne āmi gechi, sekhāne bhālo sebā peyechi."
+        ipa: "dʒe d̪okane ami ɡetʃʰi sekʰane bʱalo seba pejetʃʰi"
+      - text: "যে কর্মী আমাকে সাহায্য করল, সে খুব ভদ্র ছিল।"
+        reading: "je kormi āmāke sāhājj kôrol, se khub bhôdr chil."
+        ipa: "dʒe kormi amake saɦadʒdʒ kɔrol se kʰub bʱɔd̪r tʃʰil"
+      - text: "যে জিনিস আমি কিনেছি, সেটা ভালো আছে।"
+        reading: "je jinis āmi kinechi, seṭā bhālo āche."
+        ipa: "dʒe dʒinis ami kinetʃʰi seʈa bʱalo atʃʰe"
+      - text: "যে দাম বলা হলো, সেটা একটু বেশি।"
+        reading: "je dām bôlā hôlo, seṭā ekoṭu beśi."
+        ipa: "dʒe d̪am bɔla ɦɔlo seʈa ekoʈu beʃi"
+      - text: "যে ফিরে আসবে, তাকে আমি আবার সুপারিশ করব।"
+        reading: "je phire āsobe, tāke āmi ābār supāriś kôrob."
+        ipa: "dʒe pʰire asobe t̪ake ami abar supariʃ kɔrob"
+    questions:
+      - id: "bn-3042"
+        prompt: { en: "The writer was well served at the shop.", hi: "दुकान पर लिखने वाले को अच्छी सेवा मिली।" }
+        answer: true
+      - id: "bn-3043"
+        prompt: { en: "What does the writer say about the staff member who helped?", hi: "मदद करने वाले कर्मचारी के बारे में लिखने वाला क्या कहता है?" }
+        options:
+          - { en: "Very polite", hi: "बहुत विनम्र" }
+          - { en: "Very rude", hi: "बहुत बदतमीज़" }
+        answer: 1
+      - id: "bn-3044"
+        prompt: { en: "What does the writer say about the price?", hi: "दाम के बारे में लिखने वाला क्या कहता है?" }
+        options:
+          - { en: "A little high", hi: "थोड़ा ज़्यादा है" }
+          - { en: "Very low", hi: "बहुत कम है" }
+        answer: 1
