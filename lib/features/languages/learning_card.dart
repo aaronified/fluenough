@@ -20,6 +20,7 @@ import '../../ui/widgets/deck_tile.dart';
 import '../../ui/widgets/header_card.dart';
 import '../downloads/download_text.dart';
 import '../private/private_widgets.dart';
+import 'course_pills.dart';
 import 'explaining_sheets.dart';
 import 'language_names.dart';
 import 'language_page.dart';
@@ -49,17 +50,15 @@ class LearningCard extends StatelessWidget {
     final own = ownTitle(l10n, language, standing.practised);
     final others = otherNames(l10n, language, own, use);
     final course = view.nameIn(l10n);
-    final practised = <String>[
-      for (final kind in skillOrder)
-        if (standing.practised.any((key) => key.kind == kind))
-          shortSkillName(l10n, kind),
-    ];
+    final pills = coursePills(
+      l10n,
+      standing,
+      state.skillShape(language),
+      language: course,
+    );
     final explainer = use == null ? '—' : explainerName(state, all, use);
     final why = use == null ? '' : explainWhyLine(l10n, state, all, code, use);
     final minutes = l10n.minutesValue(state.settings.dailyMinutesFor(code));
-    final skills = practised.isEmpty
-        ? l10n.skillsNone
-        : practised.join(l10n.commonListSeparator);
     void felt(void Function() open) {
       open();
       state.haptics.tap();
@@ -126,16 +125,11 @@ class LearningCard extends StatelessWidget {
                 key: ValueKey<String>('tile-skills-$code'),
                 icon: Icons.tune,
                 label: l10n.topicSkills,
-                value: practised.isEmpty
-                    ? Text(l10n.skillsNone)
-                    : Wrap(
-                        spacing: 6,
-                        runSpacing: 4,
-                        children: <Widget>[
-                          for (final name in practised) CardChip(name),
-                        ],
-                      ),
-                semanticsLabel: l10n.courseTileSkills(course, skills),
+                value: CoursePills(pills, language: course),
+                semanticsLabel: l10n.courseTileSkills(
+                  course,
+                  coursePillsSaid(l10n, pills),
+                ),
                 wide: true,
                 onTap: () => felt(
                   () => unawaited(showSkillsSliders(context, all, view)),

@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/foundation.dart' show listEquals;
 import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart' show CustomSemanticsAction;
@@ -9,7 +11,6 @@ import '../../core/models/situation.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
 import '../../ui/theme.dart';
-import '../../ui/widgets/incoming.dart';
 import 'fitted_label.dart';
 import 'situation_visuals.dart';
 
@@ -17,8 +18,9 @@ import 'situation_visuals.dart';
 /// 2026-11-13: "kinda like how One UI have edit for the notification drawer
 /// dropdown icons"). Two sections, mockup `docs/mockups/situations-picker`:
 /// "On Today" holds at most [situationsOnCard] filled tiles in their order
-/// (a long press drags one to a new place, a tap removes it) and dashed
-/// empty slots for what is left; "More situations" holds the rest as muted
+/// (a long press lifts one, and the others make way as it passes over the
+/// places; a tap removes it) and dashed empty slots for what is left;
+/// "More situations" holds the rest as muted
 /// tiles a tap adds; while Today is full they are dimmed, and a tap says to
 /// remove one first (#2499). Done saves, per language.
 Future<void> showSituationsEditor(BuildContext context, String language) =>
@@ -39,6 +41,28 @@ class SituationsEditor extends StatefulWidget {
 class _SituationsEditorState extends State<SituationsEditor> {
   /// The ids on Today, in order: never more than [situationsOnCard].
   late List<String> _chosen;
+
+  /// The id under the finger and the order Today shows while it is dragged,
+  /// or null. [_chosen] keeps the order from before the drag until a drop on
+  /// Today takes the preview.
+  String? _dragged;
+  List<String>? _preview;
+
+  List<String> get _today => _preview ?? _chosen;
+
+  /// A tile's key by its id, so that it keeps its state, and a running drag,
+  /// as it moves from one place to another.
+  final Map<String, GlobalKey> _tiles = <String, GlobalKey>{};
+
+  /// Today's six places, which a tile is dragged over. They stay put while
+  /// the tiles move, so the order cannot flicker under a still finger.
+  final List<GlobalKey> _places = <GlobalKey>[
+    for (var i = 0; i < situationsOnCard; i++) GlobalKey(),
+  ];
+
+  /// The latest slide of each tile that changed place, as (serial, from).
+  final Map<String, (int, Offset)> _slides = <String, (int, Offset)>{};
+  int _serial = 0;
 
   AppState get _state => AppScope.read(context);
 
@@ -73,23 +97,83 @@ class _SituationsEditorState extends State<SituationsEditor> {
     }
     _state.haptics.toggle(on);
     setState(() {
+      _forgetDrag();
       _noRoom = false;
       on ? _chosen.add(id) : _chosen.remove(id);
     });
-  }
-
-  /// Moves [id] to the place of [before] in the chosen order.
-  void _moveTo(String id, String before) {
-    final to = _chosen.indexOf(before);
-    if (id == before || to < 0 || !_chosen.remove(id)) return;
-    setState(() => _chosen.insert(to, id));
   }
 
   void _shift(String id, int by) {
     final from = _chosen.indexOf(id);
     final to = from + by;
     if (from < 0 || to < 0 || to >= _chosen.length) return;
-    setState(() => _chosen.insert(to, _chosen.removeAt(from)));
+    setState(() {
+      _forgetDrag();
+      _chosen.insert(to, _chosen.removeAt(from));
+    });
+  }
+
+  /// Drops a drag that another action overtakes, so that letting the tile go
+  /// changes nothing.
+  void _forgetDrag() {
+    _dragged = null;
+    _preview = null;
+  }
+
+  void _startDrag(String id) {
+    if (_dragged != null) return;
+    setState(() {
+      _dragged = id;
+      _preview = List<String>.of(_chosen);
+    });
+  }
+
+  /// The finger is over place [place]: the dragged tile takes it at once and
+  /// the others make way. An empty place stands for the last one.
+  void _hover(String id, int place) {
+    final preview = _preview;
+    if (preview == null || id != _dragged) return;
+    final to = math.min(place, preview.length - 1);
+    if (preview[to] == id) return;
+    final next = List<String>.of(preview)
+      ..remove(id)
+      ..insert(to, id);
+    _slideTo(next);
+    _state.haptics.select();
+    setState(() => _preview = next);
+  }
+
+  /// The drag of [id] is over: [keep] takes the order shown; otherwise the
+  /// tiles go back to the order from before the drag.
+  void _endDrag(String id, {required bool keep}) {
+    if (!mounted || id != _dragged) return;
+    _dragged = null;
+    if (!keep) _slideTo(_chosen);
+    setState(() {
+      if (keep) _chosen = _preview ?? _chosen;
+      _preview = null;
+    });
+  }
+
+  /// Notes how far each tile that [next] puts in another place has to slide.
+  /// The dragged one is under the finger, so it does not.
+  void _slideTo(List<String> next) {
+    final at = <Offset?>[for (final key in _places) _originOf(key)];
+    for (final (to, id) in next.indexed) {
+      final from = _today.indexOf(id);
+      if (id == _dragged || from < 0 || from == to) continue;
+      if ((at[from], at[to]) case (final a?, final b?)) {
+        _slides[id] = (++_serial, a - b);
+      }
+    }
+  }
+
+  /// Where the place of [key] is on the screen, or null before it is drawn.
+  Offset? _originOf(GlobalKey key) {
+    final box = key.currentContext?.findRenderObject();
+    return box is RenderBox && box.hasSize
+        ? box.localToGlobal(Offset.zero)
+        : null;
   }
 
   void _save() {
@@ -116,7 +200,7 @@ class _SituationsEditorState extends State<SituationsEditor> {
     final scheme = theme.colorScheme;
     final spoken = _state.settings.spokenLanguages;
     final byId = <String, Situation>{for (final s in _all) s.id: s};
-    final on = <Situation>[for (final id in _chosen) ?byId[id]];
+    final on = <Situation>[for (final id in _today) ?byId[id]];
     final more = <Situation>[
       for (final s in _all)
         if (!_chosen.contains(s.id)) s,
@@ -164,12 +248,21 @@ class _SituationsEditorState extends State<SituationsEditor> {
                     ],
                   ),
                   const SizedBox(height: 8),
-                  _grid(<Widget>[
-                    for (var i = 0; i < on.length; i++)
-                      _onTile(l10n, on[i], i, spoken, width),
-                    for (var i = on.length; i < situationsOnCard; i++)
-                      const _EmptySlot(),
-                  ]),
+                  // The whole of Today takes the drop, so that one let go
+                  // between two places keeps the order shown.
+                  DragTarget<String>(
+                    onWillAcceptWithDetails: (details) =>
+                        _chosen.contains(details.data),
+                    builder: (context, _, _) => _grid(<Widget>[
+                      for (var i = 0; i < situationsOnCard; i++)
+                        _place(
+                          i,
+                          i < on.length
+                              ? _onTile(l10n, on[i], i, spoken, width)
+                              : const _EmptySlot(),
+                        ),
+                    ], even: true),
+                  ),
                   const SizedBox(height: 16),
                   _SectionHeader(title: l10n.situationsEditMore),
                   const SizedBox(height: 8),
@@ -208,6 +301,7 @@ class _SituationsEditorState extends State<SituationsEditor> {
                   child: TextButton(
                     style: _narrow,
                     onPressed: () => setState(() {
+                      _forgetDrag();
                       _noRoom = false;
                       _chosen = _defaults;
                     }),
@@ -247,26 +341,44 @@ class _SituationsEditorState extends State<SituationsEditor> {
   static const int _columns = 3;
 
   /// [cells] in rows of three, every cell as tall as the tallest of its row,
-  /// so that an empty slot is the size of a filled tile.
-  Widget _grid(List<Widget> cells) => Column(
-    crossAxisAlignment: CrossAxisAlignment.stretch,
-    children: <Widget>[
-      for (var start = 0; start < cells.length; start += _columns) ...<Widget>[
-        if (start > 0) const SizedBox(height: _gap),
-        IntrinsicHeight(
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            spacing: _gap,
-            children: <Widget>[
-              for (var i = start; i < start + _columns; i++)
-                Expanded(
-                  child: i < cells.length ? cells[i] : const SizedBox.shrink(),
-                ),
-            ],
-          ),
-        ),
+  /// so that an empty slot is the size of a filled tile. With [even] both
+  /// rows are as tall as the tallest of all the cells, so that no row moves
+  /// under the finger when a tall tile crosses to the other one.
+  Widget _grid(List<Widget> cells, {bool even = false}) {
+    final column = Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: <Widget>[
+        for (
+          var start = 0;
+          start < cells.length;
+          start += _columns
+        ) ...<Widget>[
+          if (start > 0) const SizedBox(height: _gap),
+          if (even)
+            Expanded(child: _row(cells, start))
+          else
+            IntrinsicHeight(child: _row(cells, start)),
+        ],
       ],
+    );
+    return even ? IntrinsicHeight(child: column) : column;
+  }
+
+  Widget _row(List<Widget> cells, int start) => Row(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    spacing: _gap,
+    children: <Widget>[
+      for (var i = start; i < start + _columns; i++)
+        Expanded(child: i < cells.length ? cells[i] : const SizedBox.shrink()),
     ],
+  );
+
+  /// One of Today's places, [child] the tile or the empty slot in it.
+  Widget _place(int place, Widget child) => DragTarget<String>(
+    key: _places[place],
+    onWillAcceptWithDetails: (details) => _chosen.contains(details.data),
+    onMove: (details) => _hover(details.data, place),
+    builder: (context, _, _) => child,
   );
 
   /// A tile on Today: a tap removes it, a long press drags it.
@@ -295,18 +407,22 @@ class _SituationsEditorState extends State<SituationsEditor> {
         if (index > 0)
           CustomSemanticsAction(label: l10n.situationsEditEarlier): () =>
               _shift(s.id, -1),
-        if (index < _chosen.length - 1)
+        if (index < _today.length - 1)
           CustomSemanticsAction(label: l10n.situationsEditLater): () =>
               _shift(s.id, 1),
       },
       child: face,
     );
-    return DragTarget<String>(
-      onWillAcceptWithDetails: (details) =>
-          details.data != s.id && _chosen.contains(details.data),
-      onAcceptWithDetails: (details) => _moveTo(details.data, s.id),
-      builder: (context, candidates, _) => LongPressDraggable<String>(
+    return _Slide(
+      key: _tiles.putIfAbsent(s.id, GlobalKey.new),
+      move: _slides[s.id],
+      child: LongPressDraggable<String>(
         data: s.id,
+        // One tile is dragged at a time.
+        maxSimultaneousDrags: _dragged == null || _dragged == s.id ? 1 : 0,
+        onDragStarted: () => _startDrag(s.id),
+        onDragCompleted: () => _endDrag(s.id, keep: true),
+        onDraggableCanceled: (_, _) => _endDrag(s.id, keep: false),
         feedback: SizedBox(
           width: width,
           child: Material(
@@ -323,20 +439,9 @@ class _SituationsEditorState extends State<SituationsEditor> {
             ),
           ),
         ),
-        childWhenDragging: Opacity(opacity: kIncomingOpacity, child: face),
-        child: DecoratedBox(
-          position: DecorationPosition.foreground,
-          decoration: BoxDecoration(
-            border: candidates.isEmpty
-                ? null
-                : Border.all(
-                    color: Theme.of(context).colorScheme.primary,
-                    width: 2,
-                  ),
-            borderRadius: BorderRadius.circular(AppRadii.chip),
-          ),
-          child: semantic,
-        ),
+        // The gap the others have made for it.
+        childWhenDragging: Opacity(opacity: 0, child: face),
+        child: semantic,
       ),
     );
   }
@@ -369,6 +474,61 @@ class _SituationsEditorState extends State<SituationsEditor> {
       ),
     );
   }
+}
+
+/// Draws [child] sliding in from where it was: each new [move] starts it that
+/// far away and brings it to its place in 200 ms, or at once when the phone
+/// asks for reduced motion.
+class _Slide extends StatefulWidget {
+  const _Slide({required super.key, required this.move, required this.child});
+
+  final (int, Offset)? move;
+  final Widget child;
+
+  @override
+  State<_Slide> createState() => _SlideState();
+}
+
+class _SlideState extends State<_Slide> with SingleTickerProviderStateMixin {
+  late final AnimationController _controller = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 200),
+    value: 1,
+  );
+
+  /// Where the running slide started, from the tile's place.
+  Offset _from = Offset.zero;
+
+  Offset get _offset =>
+      _from * (1 - Curves.easeOutCubic.transform(_controller.value));
+
+  @override
+  void didUpdateWidget(_Slide old) {
+    super.didUpdateWidget(old);
+    final move = widget.move;
+    if (move == null || move == old.move) return;
+    // From where it is drawn now, should an earlier slide still run.
+    _from = move.$2 + _offset;
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _controller.value = 1;
+    } else {
+      _controller.forward(from: 0);
+    }
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => AnimatedBuilder(
+    animation: _controller,
+    builder: (context, child) =>
+        Transform.translate(offset: _offset, child: child),
+    child: widget.child,
+  );
 }
 
 /// A button's word on one line, shrunk where its button is too narrow.

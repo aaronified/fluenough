@@ -360,6 +360,10 @@ void main() {
           modes.pillLearn,
           modes.pillKnow,
           modes.pillVerified,
+          modes.levelNew,
+          modes.levelLittle,
+          modes.levelGetBy,
+          modes.levelKnow,
         ]) {
           expect(ratio(c.container, c.onContainer), greaterThanOrEqualTo(4.5));
         }

@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter/physics.dart';
 
@@ -22,6 +24,11 @@ import '../../app/shell_tab.dart';
 ///   With the phone's reduce-motion setting on it switches at once; a drag
 ///   still tracks the finger.
 /// * The bottom bar follows the page nearest the middle.
+/// * A [header] is drawn once over the first [headerPages] pages, such as the
+///   language bar over Today to Progress: it stays still while the pages move
+///   among those, and goes out with the last of them as the one after it,
+///   Settings, comes in (owner, 2026-12-26: "The top bar need not get swiped
+///   when the tabs are changing (except when reaching settings).").
 ///
 /// The tab is [tab]; a page pushed over the shell can change it too, and the
 /// pages then slide there. Every page stays built while another shows, so it
@@ -32,7 +39,9 @@ class TabPager extends StatefulWidget {
     required this.tab,
     required this.children,
     this.moving,
-  });
+    this.header,
+    this.headerPages = 0,
+  }) : assert(header == null || headerPages > 0);
 
   final ValueNotifier<ShellTab> tab;
 
@@ -44,6 +53,13 @@ class TabPager extends StatefulWidget {
 
   /// One page per [ShellTab], in order.
   final List<Widget> children;
+
+  /// Drawn at the top, over the first [headerPages] pages, which keep its
+  /// room.
+  final Widget? header;
+
+  /// How many of the first pages [header] is over.
+  final int headerPages;
 
   /// The spring's stiffness and mass (owner, 2026-10-21).
   static const double stiffness = 400;
@@ -324,6 +340,7 @@ class _TabPagerState extends State<TabPager>
   @override
   Widget build(BuildContext context) {
     final background = Theme.of(context).scaffoldBackgroundColor;
+    final header = widget.header;
     return LayoutBuilder(
       builder: (context, box) {
         _w = box.maxWidth;
@@ -344,12 +361,36 @@ class _TabPagerState extends State<TabPager>
                 children: <Widget>[
                   for (var i = 0; i < widget.children.length; i++)
                     _page(i, (i * _w - offset) * dir, background),
+                  if (header != null) _header(header, offset, dir),
                 ],
               ),
             ),
           ),
         );
       },
+    );
+  }
+
+  /// The header, still until the pages at [offset] are past the last one it
+  /// is over, then moving with that one. Fully out of view it is not drawn,
+  /// touched or read.
+  Widget _header(Widget header, double offset, double dir) {
+    final past = math.max(0.0, offset - (widget.headerPages - 1) * _w);
+    final hidden = _w > 0 && past >= _w;
+    return Positioned(
+      top: 0,
+      left: 0,
+      right: 0,
+      child: Offstage(
+        offstage: hidden,
+        child: TickerMode(
+          enabled: !hidden,
+          child: Transform.translate(
+            offset: Offset(-past * dir, 0),
+            child: header,
+          ),
+        ),
+      ),
     );
   }
 

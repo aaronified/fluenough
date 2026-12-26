@@ -127,11 +127,20 @@ String dialectOf(AppLocalizations l10n, SpokenLanguage language) {
       : l10n.dialectNameOf(language.code, dialect);
 }
 
+/// A letter of the scripts with no sample that a language offers beside
+/// another, so that their glyph is not the first Latin letter of their name.
+const Map<String, String> _unsampledGlyphs = <String, String>{
+  'cyrillic': 'Я',
+  'shahmukhi': 'ش',
+};
+
 /// The glyph of a script's tile: the first letter of its sample, or of its
 /// name for a script with no sample.
 String scriptGlyph(String script, String name) {
   if (script == 'latin') return 'A';
-  if (notationGlyphs[script] case final mark?) return mark;
+  if (notationGlyphs[script] ?? _unsampledGlyphs[script] case final mark?) {
+    return mark;
+  }
   final sample = scriptSamples[script]?.text;
   final text = sample == null || sample.isEmpty ? name : sample;
   return text.isEmpty ? '' : text.characters.first;
@@ -177,3 +186,36 @@ const Set<String> fontOnlyGlyphScripts = <String>{
 /// drawn by [scriptGlyphFace] is drawn again, or null without one.
 Listenable? scriptFontsOf(BuildContext context) =>
     AppScope.maybeRead(context)?.deckDownloads?.fonts;
+
+/// The letter of [script] on a pill or a slider of a language written in
+/// several, in the script's downloaded font once it is loaded. Decoration: a
+/// screen reader hears the script's [name] beside it, not the letter.
+class ScriptMark extends StatelessWidget {
+  const ScriptMark({
+    super.key,
+    required this.script,
+    required this.name,
+    this.style,
+  });
+
+  final String script;
+  final String name;
+
+  /// Over the style around it.
+  final TextStyle? style;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+    listenable: Listenable.merge(<Listenable?>[scriptFontsOf(context)]),
+    builder: (context, _) {
+      final face = scriptGlyphFace(context, script, name);
+      return ExcludeSemantics(
+        child: Text(
+          face.text,
+          key: ValueKey<String>('script-mark-$script'),
+          style: (style ?? const TextStyle()).copyWith(fontFamily: face.family),
+        ),
+      );
+    },
+  );
+}

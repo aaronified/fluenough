@@ -326,26 +326,47 @@ class _CardTileView extends StatelessWidget {
 
 /// One of a tile's values where there are several.
 class CardChip extends StatelessWidget {
-  const CardChip(this.label, {super.key});
+  const CardChip(
+    this.label, {
+    super.key,
+    required this.colors,
+    this.leading = const <Widget>[],
+  });
 
   final String label;
+
+  /// The chip's fill, and what is written on it.
+  final ModeColor colors;
+
+  /// Drawn before the label, in its colour: an icon, a letter.
+  final List<Widget> leading;
 
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
+    final style = theme.textTheme.labelMedium!.copyWith(
+      fontWeight: FontWeight.w500,
+      color: colors.onContainer,
+    );
     return DecoratedBox(
       decoration: BoxDecoration(
-        color: scheme.secondaryContainer,
+        color: colors.container,
         borderRadius: BorderRadius.circular(AppRadii.control),
       ),
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 1),
-        child: Text(
-          label,
-          style: theme.textTheme.labelMedium!.copyWith(
-            fontWeight: FontWeight.w500,
-            color: scheme.onSecondaryContainer,
+        child: IconTheme.merge(
+          data: IconThemeData(color: colors.onContainer, size: 16),
+          child: DefaultTextStyle.merge(
+            style: style,
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
+              spacing: 4,
+              children: <Widget>[
+                ...leading,
+                Flexible(child: Text(label, style: style)),
+              ],
+            ),
           ),
         ),
       ),

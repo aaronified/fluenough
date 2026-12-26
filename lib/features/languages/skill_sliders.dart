@@ -1,6 +1,7 @@
 /// The skill sliders of the mockup `language-selection`: a card per pair of
 /// skills, Understand with Speak and each script's Read with Write, with one
 /// knob a skill on one shared track, the first above and the second below.
+/// Each level has its colour and icon ([LevelLook]).
 library;
 
 import 'dart:math' as math;
@@ -14,7 +15,14 @@ import '../../core/languages/language_skills.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/script_name.dart';
 import '../../ui/theme.dart';
+import 'language_views.dart';
+import 'level_look.dart';
 import 'skill_widgets.dart';
+
+/// Whether [shape] has more than one script, so that a skill of one of them
+/// says which.
+bool hasSeveralScripts(List<SkillKey> shape) =>
+    <String>{for (final key in shape) ?key.script}.length > 1;
 
 /// The name of [key]'s slider: "Understand it spoken", "Read it", or "Read
 /// Devanagari" where [language] has more than one script to read.
@@ -106,6 +114,8 @@ class SkillSliders extends StatelessWidget {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
+    final modes = ModeColors.of(context);
+    final several = hasSeveralScripts(shape);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
@@ -132,6 +142,10 @@ class SkillSliders extends StatelessWidget {
                         notation: notation,
                       ),
                   ],
+                  scripts: <String?>[
+                    for (final key in pair) several ? key.script : null,
+                  ],
+                  language: language,
                   onSet: onSet,
                 ),
               ),
@@ -144,7 +158,13 @@ class SkillSliders extends StatelessWidget {
               runSpacing: 4,
               crossAxisAlignment: WrapCrossAlignment.center,
               children: <Widget>[
-                _Swatch(color: scheme.secondaryContainer),
+                // Not "Know it", which lessons leave out.
+                _Swatch(
+                  colors: <Color>[
+                    for (final look in LevelLook.values)
+                      if (look != LevelLook.know) look.colours(modes).container,
+                  ],
+                ),
                 Text(l10n.levelLegendOn, style: theme.textTheme.bodySmall),
                 const SizedBox(width: 4),
                 const _Swatch(dashed: true),
@@ -158,9 +178,10 @@ class SkillSliders extends StatelessWidget {
 }
 
 class _Swatch extends StatelessWidget {
-  const _Swatch({this.color, this.dashed = false});
+  const _Swatch({this.colors = const <Color>[], this.dashed = false});
 
-  final Color? color;
+  /// Side by side, in this order.
+  final List<Color> colors;
   final bool dashed;
 
   @override
@@ -170,12 +191,18 @@ class _Swatch extends StatelessWidget {
       foregroundPainter: dashed
           ? DashedOutline(scheme.outline, AppRadii.mark)
           : null,
-      child: Container(
-        width: 22,
-        height: 14,
-        decoration: BoxDecoration(
-          color: color,
-          borderRadius: BorderRadius.circular(AppRadii.mark),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(AppRadii.mark),
+        child: SizedBox(
+          width: 24,
+          height: 14,
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: <Widget>[
+              for (final color in colors)
+                Expanded(child: ColoredBox(color: color)),
+            ],
+          ),
         ),
       ),
     );
@@ -190,6 +217,8 @@ class _Track extends StatefulWidget {
     required this.shape,
     required this.course,
     required this.names,
+    required this.scripts,
+    required this.language,
     required this.onSet,
   });
 
@@ -198,6 +227,10 @@ class _Track extends StatefulWidget {
   final List<SkillKey> shape;
   final bool course;
   final List<String> names;
+
+  /// The script whose letter each name shows, where there are several.
+  final List<String?> scripts;
+  final String language;
   final void Function(SkillKey key, int stop) onSet;
 
   @override
@@ -205,6 +238,9 @@ class _Track extends StatefulWidget {
 }
 
 class _TrackState extends State<_Track> {
+  /// How much of a level's colour a stop has with no knob on it.
+  static const double _tint = 0.3;
+
   /// The knob under the finger and where it is, while it is dragged.
   (SkillKey, int)? _drag;
 
@@ -399,6 +435,12 @@ class _TrackState extends State<_Track> {
           crossAxisAlignment: WrapCrossAlignment.center,
           children: <Widget>[
             Icon(key.kind.icon, size: 18, color: ink),
+            if (widget.scripts[i] case final script?)
+              ScriptMark(
+                script: script,
+                name: l10n.scriptNameOr(script, widget.language),
+                style: theme.textTheme.titleSmall!.copyWith(color: ink),
+              ),
             Text(
               widget.names[i],
               style: theme.textTheme.titleSmall!.copyWith(color: ink),
@@ -407,13 +449,13 @@ class _TrackState extends State<_Track> {
               Container(
                 padding: const EdgeInsetsDirectional.symmetric(horizontal: 8),
                 decoration: BoxDecoration(
-                  color: known ? modes.pillKnow.container : scheme.error,
+                  color: known ? modes.levelKnow.container : scheme.error,
                   borderRadius: BorderRadius.circular(AppRadii.control),
                 ),
                 child: Text(
                   off,
                   style: theme.textTheme.labelSmall!.copyWith(
-                    color: known ? modes.pillKnow.onContainer : scheme.onError,
+                    color: known ? modes.levelKnow.onContainer : scheme.onError,
                     fontWeight: FontWeight.w700,
                   ),
                 ),
@@ -424,9 +466,11 @@ class _TrackState extends State<_Track> {
     );
   }
 
-  /// The stops, their names inside them, the two ends of a course's track
-  /// dashed boxes apart from the lesson zone. Narrow stops scale every name
-  /// of the row down together, never wrapping one.
+  /// The stops, their names inside them under their level's icon, the two
+  /// ends of a course's track dashed boxes apart from the lesson zone. A
+  /// level has its colour, full where a knob stands and soft elsewhere.
+  /// Narrow stops scale every name of the row down together, never wrapping
+  /// one.
   Widget _rail(BuildContext context, double segment) {
     final l10n = AppLocalizations.of(context)!;
     final theme = Theme.of(context);
@@ -477,19 +521,20 @@ class _TrackState extends State<_Track> {
     final scheme = Theme.of(context).colorScheme;
     final modes = ModeColors.of(context);
     final end = widget.course && (i == skipStop || i == knowItStop);
-    final Color fill;
-    final Color ink;
-    if (selected) {
-      (fill, ink) = !end
-          ? (scheme.primary, scheme.onPrimary)
-          : i == skipStop
-          ? (scheme.error, scheme.onError)
-          : (modes.pillKnow.container, modes.pillKnow.onContainer);
-    } else {
-      (fill, ink) = end
-          ? (Colors.transparent, scheme.onSurfaceVariant)
-          : (scheme.secondaryContainer, scheme.onSecondaryContainer);
-    }
+    final skip = widget.course && i == skipStop;
+    final look = LevelLook.of(i, course: widget.course);
+    final colors = look?.colours(modes);
+    final (Color fill, Color ink) = switch (colors) {
+      final level? when selected => (level.container, level.onContainer),
+      final level? => (
+        level.container.withValues(alpha: _tint),
+        scheme.onSurface,
+      ),
+      null when selected && skip => (scheme.error, scheme.onError),
+      null when selected => (scheme.primary, scheme.onPrimary),
+      null when skip => (Colors.transparent, scheme.onSurfaceVariant),
+      null => (scheme.secondaryContainer, scheme.onSecondaryContainer),
+    };
     const round = Radius.circular(AppRadii.control);
     final first = widget.course ? 1 : 0;
     final last = widget.course ? knowItStop - 1 : _stops - 1;
@@ -500,14 +545,21 @@ class _TrackState extends State<_Track> {
             end: i == last ? round : Radius.zero,
           ).resolve(Directionality.of(context));
     final box = Container(
+      key: ValueKey<String>('stop-${widget.pair.first.id}-$i'),
       alignment: Alignment.center,
       decoration: BoxDecoration(color: fill, borderRadius: radius),
-      child: Text(
-        stopName(l10n, i, course: widget.course),
-        maxLines: 1,
-        softWrap: false,
-        overflow: TextOverflow.visible,
-        style: style.copyWith(color: ink),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: <Widget>[
+          if (look != null) Icon(look.icon, size: 13, color: ink),
+          Text(
+            stopName(l10n, i, course: widget.course),
+            maxLines: 1,
+            softWrap: false,
+            overflow: TextOverflow.visible,
+            style: style.copyWith(color: ink),
+          ),
+        ],
       ),
     );
     if (!end) return box;
@@ -523,7 +575,8 @@ class _TrackState extends State<_Track> {
   }
 }
 
-/// A knob: the skill's icon in a circle, pointing to its stop.
+/// A knob: the skill's icon in a drop whose tip is on its stop, in the colour
+/// of the level there.
 class _Pin extends StatelessWidget {
   const _Pin({
     required this.icon,
@@ -540,60 +593,63 @@ class _Pin extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    final modes = ModeColors.of(context);
-    final (Color fill, Color ink) = course && stop == skipStop
-        ? (scheme.error, scheme.onError)
-        : course && stop == knowItStop
-        ? (modes.pillKnow.container, modes.pillKnow.onContainer)
-        : (scheme.primary, scheme.onPrimary);
-    final circle = Container(
-      width: 32,
-      height: 32,
-      decoration: BoxDecoration(
-        color: fill,
-        shape: BoxShape.circle,
-        boxShadow: const <BoxShadow>[
-          BoxShadow(
-            color: Color(0x66000000),
-            blurRadius: 3,
-            offset: Offset(0, 1),
-          ),
-        ],
+    final colors = LevelLook.of(
+      stop,
+      course: course,
+    )?.colours(ModeColors.of(context));
+    final (Color fill, Color ink) = switch (colors) {
+      final level? => (level.container, level.onContainer),
+      null when course => (scheme.error, scheme.onError),
+      null => (scheme.primary, scheme.onPrimary),
+    };
+    // The icon sits in the drop's circle, which is as deep as it is wide.
+    return CustomPaint(
+      painter: _Drop(fill, down: pointsDown),
+      child: Padding(
+        padding: EdgeInsets.only(
+          top: pointsDown ? 0 : 6,
+          bottom: pointsDown ? 6 : 0,
+        ),
+        child: Center(child: Icon(icon, size: 19, color: ink)),
       ),
-      child: Icon(icon, size: 19, color: ink),
-    );
-    final point = CustomPaint(
-      size: const Size(12, 6),
-      painter: _Point(fill, down: pointsDown),
-    );
-    return Column(
-      children: pointsDown ? <Widget>[circle, point] : <Widget>[point, circle],
     );
   }
 }
 
-class _Point extends CustomPainter {
-  _Point(this.color, {required this.down});
+/// A circle whose two sides run on, as its tangents, to a tip below it (or
+/// above it): one outline, with its shadow.
+class _Drop extends CustomPainter {
+  _Drop(this.color, {required this.down});
 
   final Color color;
   final bool down;
 
   @override
   void paint(Canvas canvas, Size size) {
-    final tip = down ? size.height : 0.0;
-    final base = down ? 0.0 : size.height;
+    final radius = size.width / 2;
+    final centre = Offset(radius, down ? radius : size.height - radius);
+    // Half the angle the circle leaves to the tip: from the line to the tip
+    // to where a side leaves the circle.
+    final half = math.acos(radius / (size.height - radius));
+    final toTip = down ? math.pi / 2 : -math.pi / 2;
+    final path = Path()
+      ..moveTo(radius, down ? size.height : 0)
+      ..arcTo(
+        Rect.fromCircle(center: centre, radius: radius),
+        toTip + half,
+        2 * math.pi - 2 * half,
+        false,
+      )
+      ..close();
     canvas.drawPath(
-      Path()
-        ..moveTo(0, base)
-        ..lineTo(size.width, base)
-        ..lineTo(size.width / 2, tip)
-        ..close(),
-      Paint()..color = color,
+      path.shift(const Offset(0, 1)),
+      const BoxShadow(color: Color(0x66000000), blurRadius: 3).toPaint(),
     );
+    canvas.drawPath(path, Paint()..color = color);
   }
 
   @override
-  bool shouldRepaint(_Point old) => old.color != color || old.down != down;
+  bool shouldRepaint(_Drop old) => old.color != color || old.down != down;
 }
 
 /// Says to a screen reader which other skills moved with [moved].

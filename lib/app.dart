@@ -30,6 +30,7 @@ import 'features/today/today_page.dart';
 import 'l10n/app_localizations.dart';
 import 'ui/theme.dart';
 import 'ui/western_digits.dart';
+import 'ui/widgets/language_bar.dart';
 import 'ui/widgets/nav_label_style.dart';
 import 'ui/widgets/tab_pager.dart';
 
@@ -419,16 +420,21 @@ class AppShell extends StatelessWidget {
             // (#944).
             child: WhatsNewPrompt(
               child: Scaffold(
-                body: TabPager(
-                  tab: tab,
-                  moving: AppScope.read(context).shellTabMoving,
-                  children: const <Widget>[
-                    TodayPage(),
-                    DecksPage(),
-                    WordsPage(),
-                    StatsPage(),
-                    SettingsPage(),
-                  ],
+                // One language bar over the four tabs that have one.
+                body: LanguageBarHost(
+                  child: TabPager(
+                    tab: tab,
+                    moving: AppScope.read(context).shellTabMoving,
+                    header: ShellLanguageBar(tab: tab),
+                    headerPages: LanguageBarScreen.values.length,
+                    children: const <Widget>[
+                      TodayPage(),
+                      DecksPage(),
+                      WordsPage(),
+                      StatsPage(),
+                      SettingsPage(),
+                    ],
+                  ),
                 ),
                 bottomNavigationBar: NavigationBar(
                   selectedIndex: current.index,
