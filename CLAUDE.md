@@ -16,6 +16,7 @@ ones that matter most; read the section before acting on one.
 - **Reviews:** one Sonnet review per pull request; bug fixes only for decks and reviews ([Agents and models](#agents-and-models)).
 - **Docs straight to main:** a change to Markdown docs only is pushed to main with no PR and no CI check ([Git, PRs and CI](#git-prs-and-ci)).
 - **PRs for everything else:** code, decks, `decks/index.json` and the CHANGELOG go through a pull request, with CI green and one review ([Git, PRs and CI](#git-prs-and-ci)).
+- **Merge our own PRs once CI passes; review others' PRs yourself** (owner, 2026-12-26) ([Git, PRs and CI](#git-prs-and-ci)).
 - **Tests run only in CI:** no agent runs the tests or the deck validator locally ([Git, PRs and CI](#git-prs-and-ci)).
 - **Red loop:** while CI is red, rerun only the failing job or the failing test files until they pass, then run the full CI once, or merge as soon as the one failing shard is green if the rest was green on the previous head ([Git, PRs and CI](#git-prs-and-ci)).
 - **No stray branches:** never push a branch after its PR has merged, and never push scratch, review or worktree branches ([Git, PRs and CI](#git-prs-and-ci)).
@@ -139,9 +140,13 @@ contributor.
   (or, for decks, to `decks-live`). Before it merges, CI's checks pass (`flutter
   analyze`, the full `flutter test`, the deck validator and the tools'
   tests) and one review finds nothing blocking (see "Which model does what").
-  The owner approves it in review; then merge it
-  once CI is green (owner, 2026-10-16, on #529: "I have approved it in
-  review. So you should be able to merge").
+- **Merge our own pull requests once CI passes** (owner, 2026-12-26: "Always
+  merge after CI pass, for our PRs. For others' PRs, always review them
+  yourself"). A pull request that this project's sessions opened is merged as
+  soon as its checks pass and its one review has nothing blocking, without
+  asking the owner. A pull request from anyone else (a contributor, a fork) is
+  reviewed by the orchestrating session itself, not by a subagent; the rule
+  does not say to merge it, so ask before merging one.
 - **Commit and push often** (owner, 2026-10-15: "Keep committing and pushing
   to a branch frequently"). Long work is committed in small steps and pushed
   to a work branch (`wip/<topic>`) as it goes, so nothing is lost if a

@@ -179,6 +179,10 @@ Owner, 2026-12-01: "you can run 3 languages at once." This replaced the one-sess
 > the last line of output), the deck validator and the tools' tests, and
 > after one Sonnet review finds nothing blocking.
 
+### Merge after the owner approves (owner, 2026-10-16, replaced 2026-12-26)
+
+Under "Pull requests for everything else": "The owner approves it in review; then merge it once CI is green (owner, 2026-10-16, on #529: "I have approved it in review. So you should be able to merge")." Replaced on 2026-12-26 by "Always merge after CI pass, for our PRs. For others' PRs, always review them yourself".
+
 ## Contributor DhyanendraSinghSikarwar (2026-10-13)
 
 These rules apply only to the contributor session named here. `CLAUDE.md`
