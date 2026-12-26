@@ -18,8 +18,7 @@
 #
 # From the scheme, for this language: Devanagari; verb markers; classifiers.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks: the validator takes only written decks there.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
@@ -28,7 +27,10 @@ id: "brx-path"
 language: "brx"
 description: "Bodo: the path to B1. Written so far: the phrasebook, the words and pronoun grammar that Wiktionary, the Bodo Wiktionary test wiki and Tatoeba could fill."
 genders: []
-alphabet: []
+alphabet:
+  - "brx-script-letters"
+  - "brx-script-conjuncts"
+  - "brx-script-accent-marks"
 units:
   - decks: ["brx-phrasebook", "brx-first-words", "*"]
     words: 24
@@ -60,17 +62,20 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Bodo on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Bodo on the theme numbers 1 to 20" } }
-  - planned: { id: "brx-script-letters", grammar: ["devanagari-letters"] }
+  - decks: ["brx-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Bodo showing devanagari letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Bodo showing devanagari letters" } }
-  - planned: { id: "brx-script-conjuncts", grammar: ["conjunct-letters"] }
+  - decks: ["brx-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "script-conjuncts-heard", text: { "en": "A short spoken passage in Bodo showing conjunct letters" } }
     reading_passages:
       - { id: "script-conjuncts-text", text: { "en": "A short written text in Bodo showing conjunct letters" } }
-  - planned: { id: "brx-script-accent-marks", grammar: ["accent-marks"] }
+  - decks: ["brx-script-accent-marks"]
+    words: 0
     listening_passages:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Bodo showing accent marks" } }
     reading_passages:
