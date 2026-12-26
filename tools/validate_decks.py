@@ -858,6 +858,9 @@ class CardDef:
     reading: bool = False      # it has a reading
     in_core: bool = False      # written in a core: its layers give natives
     is_set: bool = False       # a set card: never a ref's, a pair's or a base's card
+    # A reading deck's question: (the deck's core id, its native). The same
+    # reading deck taught from another native writes the same question ids.
+    reading_of: tuple[str, str] | None = None
 
 
 @dataclass
@@ -991,6 +994,9 @@ class Report:
     # sentences, words it glosses).
     taught_words: tuple[str, str, set[str]] | None = None
     passages: tuple[str, str, list[tuple[str, str | None, list[str], set[str]]]] | None = None
+    # A reading deck as loaded, for the check that its files, one for each
+    # native language, agree.
+    reading_data: dict | None = None
     # The B1 format (ADR-0036). `part` is "core", "layer" or None (a
     # single-file deck, or another file); `core_id` a layer's core.
     part: str | None = None
@@ -3700,9 +3706,13 @@ def _validate_raw(r: Report, raw: dict, path: Path) -> Report:
                 r.error(key, "a reading deck has passages, not " + key)
         code = lang.get("code") if isinstance(lang, dict) else None
         passages = check_passages(r, raw.get("passages"), script,
-                                  code if _is_str(code) else "xx")
+                                  code if _is_str(code) else "xx", r.native_code)
         if r.course_deck is not None:
             r.passages = (r.course_deck[0], r.course_deck[1], passages)
+        if r.listed_as is not None:
+            r.reading_data = raw
+            for d in r.card_defs.values():
+                d.reading_of = (r.listed_as, r.native_code)
     elif kind != "rules":
         if "facts" in raw:
             r.error("facts", "only valid on a facts file")
@@ -5608,7 +5618,19 @@ def _check_passage_text(r: Report, where: str, block: dict, key: str) -> None:
                       f"exactly as written")
 
 
-def check_passages(r: Report, passages: object, script: str, lang: str
+def _check_passage_keyed(r: Report, where: str, key: str, value: object,
+                         native: str | None) -> set[str]:
+    """A reading deck's text keyed by language: English, and the language
+    the deck is taught from. Returns the codes it has."""
+    codes = _check_by_language(r, where, key, value)
+    if native not in (None, "en") and isinstance(value, dict) and value \
+            and native not in value:
+        r.error(where, f"{key} needs {native}: this deck is taught from it")
+    return codes
+
+
+def check_passages(r: Report, passages: object, script: str, lang: str,
+                   native: str | None = None
                    ) -> list[tuple[str, str | None, list[str], set[str]]]:
     """A reading deck's passages and their questions (#98). See "Reading
     decks" in docs/DECK-FORMAT.md and ADR-0019."""
@@ -5699,7 +5721,8 @@ def check_passages(r: Report, passages: object, script: str, lang: str
                 qwhere = f"question {qid}"
             for unknown in sorted(set(question) - QUESTION_KEYS, key=str):
                 r.error(qwhere, f"unknown field {unknown!r}")
-            languages = _check_by_language(r, qwhere, "prompt", question.get("prompt"))
+            languages = _check_passage_keyed(r, qwhere, "prompt", question.get("prompt"),
+                                             native)
             options = question.get("options")
             answer = question.get("answer")
             if options is None:
@@ -5711,7 +5734,7 @@ def check_passages(r: Report, passages: object, script: str, lang: str
                 r.error(qwhere, "options must be a list of 2 to 4 options")
                 continue
             for k, option in enumerate(options):
-                have = _check_by_language(r, qwhere, f"options[{k}]", option)
+                have = _check_passage_keyed(r, qwhere, f"options[{k}]", option, native)
                 if have and languages and have != languages:
                     r.error(qwhere, f"options[{k}] is written in {sorted(have)}, the "
                                     f"prompt in {sorted(languages)}: a question is "
@@ -5753,9 +5776,9 @@ def check_passages(r: Report, passages: object, script: str, lang: str
                 r.error(gwhere, f"reading is required: the script is {script!r}")
             elif "reading" in entry:
                 _check_passage_text(r, gwhere, entry, "reading")
-            _check_by_language(r, gwhere, "meaning", entry.get("meaning"))
+            _check_passage_keyed(r, gwhere, "meaning", entry.get("meaning"), native)
             if "note" in entry:
-                _check_by_language(r, gwhere, "note", entry["note"])
+                _check_passage_keyed(r, gwhere, "note", entry["note"], native)
 
         if pid is not None:
             found.append((pid, theme, [w for t in texts for w in _words(t)], glossed))
@@ -6813,9 +6836,17 @@ def _repo_card_defs(lang: str) -> dict[str, CardDef]:
     return _Context([]).lang(lang).defs()
 
 
+def _same_reading_deck(a: CardDef, b: CardDef) -> bool:
+    """Whether two questions are written by one reading deck's files for two
+    native languages, which share their ids."""
+    return a.reading_of is not None and b.reading_of is not None \
+        and a.reading_of[0] == b.reading_of[0] and a.reading_of[1] != b.reading_of[1]
+
+
 def check_cards_across(reports: list[Report]) -> list[str]:
     """A card id is written once in its language, in any course, core or
-    layer, and every ref names a card written in another deck of that
+    layer (a reading deck's question once for each native language the deck
+    is taught from), and every ref names a card written in another deck of that
     language. A ref from a course taught from another language gives its
     own native (ADR-0018); a ref to a core's card resolves through a layer
     of the same native (ADR-0036)."""
@@ -6831,11 +6862,13 @@ def check_cards_across(reports: list[Report]) -> list[str]:
             # deck's copy, which a draft elsewhere replaces.
             elsewhere = ctx.lang(rep.lang_code).file_defs().get(cid)
             first = defs.get(cid) or elsewhere
-            if first is not None and first.path.resolve() != rep.path.resolve():
+            if first is None or first.path.resolve() == rep.path.resolve():
+                defs[cid] = d
+            elif _same_reading_deck(first, d):
+                defs.setdefault(cid, d)
+            else:
                 problems.append(f"{rep.path}: card {cid} is already written in "
                                 f"{first.path}; list it here with ref: {cid}")
-            else:
-                defs[cid] = d
 
     sheets: dict[str, list[Report]] = {}
     for rep in reports:
@@ -7127,6 +7160,122 @@ def check_reading_across(reports: list[Report]) -> list[str]:
             if unknown:
                 rep.warn(f"passage {pid}", f"{len(unknown)} words appear in no "
                                            f"{lang}-{native} deck: {', '.join(unknown)}")
+    return problems
+
+
+# A reading deck is one file for each native language it is taught from
+# (te-en-reading-adverbs, te-hi-reading-adverbs). The files teach the same
+# passages with the same question ids; only the text in the native language
+# is their own.
+
+def _mappings(value: object) -> list[dict]:
+    """[value]'s entries if it is a list, anything but a mapping as empty."""
+    if not isinstance(value, list):
+        return []
+    return [v if isinstance(v, dict) else {} for v in value]
+
+
+def _english(block: dict, key: str) -> dict[str, object]:
+    """The `en` text of a block keyed by language, under its field's name."""
+    text = block.get(key)
+    return {f"{key}.en": text["en"]} if isinstance(text, dict) and "en" in text else {}
+
+
+def _shared_fields(passage: dict) -> dict[str, object]:
+    """What every native language's file of a reading deck writes the same
+    in a passage, by the field's place: all but the title and the text in
+    any language but English."""
+    found = {k: passage[k] for k in ("theme", "source", "level", "creator")
+             if k in passage}
+    sentences = _mappings(passage.get("sentences"))
+    found["number of sentences"] = len(sentences)
+    for j, sentence in enumerate(sentences):
+        for k in ("text", "reading", "ipa"):
+            if k in sentence:
+                found[f"sentences[{j}].{k}"] = sentence[k]
+    glossary = _mappings(passage.get("glossary"))
+    found["number of glossary entries"] = len(glossary)
+    for j, entry in enumerate(glossary):
+        where = f"glossary[{j}]"
+        for k in ("word", "modern", "reading", "ipa"):
+            if k in entry:
+                found[f"{where}.{k}"] = entry[k]
+        found[f"{where} has a note"] = "note" in entry
+        for k in ("meaning", "note"):
+            found.update({f"{where}.{f}": v for f, v in _english(entry, k).items()})
+    questions = _mappings(passage.get("questions"))
+    found["question ids"] = [q.get("id") for q in questions]
+    for question in questions:
+        if not _is_str(question.get("id")):
+            continue
+        where = f"question {question['id']}"
+        if "answer" in question:
+            found[f"{where}: answer"] = question["answer"]
+        options = question.get("options")
+        found[f"{where}: number of options"] = \
+            len(options) if isinstance(options, list) else 0
+        found.update({f"{where}: {f}": v
+                      for f, v in _english(question, "prompt").items()})
+        for k, option in enumerate(_mappings(options)):
+            if "en" in option:
+                found[f"{where}: options[{k}].en"] = option["en"]
+    return found
+
+
+def _same_value(a: object, b: object) -> bool:
+    """Equal, and of one type: `true` is not the option number 1."""
+    if type(a) is not type(b):
+        return False
+    if isinstance(a, dict):
+        return a.keys() == b.keys() and all(_same_value(v, b[k]) for k, v in a.items())
+    if isinstance(a, list):
+        return len(a) == len(b) and all(map(_same_value, a, b))
+    return a == b
+
+
+def _reading_differences(ref: dict, other: dict) -> list[str]:
+    """Where [other], a reading deck as loaded, differs from [ref], the same
+    deck taught from another native language."""
+    found = [f"{k} differs" for k in ("language", *KIND_HEADER_KEYS)
+             if not _same_value(ref.get(k), other.get(k))]
+    theirs = {p["id"]: p for p in _mappings(ref.get("passages")) if _is_str(p.get("id"))}
+    ours = {p["id"]: p for p in _mappings(other.get("passages")) if _is_str(p.get("id"))}
+    found += [f"passage {pid}: missing here" for pid in theirs if pid not in ours]
+    found += [f"passage {pid}: not in the other file" for pid in ours if pid not in theirs]
+    if [p for p in theirs if p in ours] != [p for p in ours if p in theirs]:
+        found.append("passages: in a different order")
+    for pid, passage in ours.items():
+        if pid not in theirs:
+            continue
+        a, b = _shared_fields(theirs[pid]), _shared_fields(passage)
+        for field_name in {**a, **b}:
+            if field_name not in a or field_name not in b \
+                    or not _same_value(a[field_name], b[field_name]):
+                found.append(f"passage {pid}: {field_name} differs")
+    return found
+
+
+def check_reading_natives_across(reports: list[Report]) -> list[str]:
+    """A reading deck's files for its native languages are the same deck:
+    everything but their titles and their text in a language other than
+    English is identical. Each is compared with the English one, or else the
+    first by native code. A file validated alone is compared with those
+    beside it."""
+    ctx = _context(reports)
+    problems: list[str] = []
+    for code in sorted({rep.lang_code for rep in reports if rep.reading_data is not None}):
+        decks: dict[str, dict[str, Report]] = {}
+        for rep in ctx.lang(code).all():
+            if rep.reading_data is not None:
+                decks.setdefault(rep.listed_as, {}).setdefault(rep.native_code, rep)
+        for _, natives in sorted(decks.items()):
+            ref = natives["en" if "en" in natives else min(natives)]
+            for _, rep in sorted(natives.items()):
+                if rep is ref or not ctx.given & {ref.path.resolve(), rep.path.resolve()}:
+                    continue
+                problems += [f"{rep.path}: {d} (compared with {ref.path})"
+                             for d in _reading_differences(ref.reading_data,
+                                                           rep.reading_data)]
     return problems
 
 
@@ -10149,7 +10298,8 @@ def main(argv: list[str]) -> int:
     across = (check_themes_across(reports) + check_cards_across(reports)
               + check_layers_across(reports)
               + check_numbers_across(reports) + check_paths_across(reports)
-              + check_reading_across(reports) + check_icons_across(reports)
+              + check_reading_across(reports)
+              + check_reading_natives_across(reports) + check_icons_across(reports)
               + check_rules_across(reports) + check_notes_across(reports)
               + check_bases_across(reports) + check_phrasebook_across(reports)
               + check_plans_across(reports) + check_regions_across(reports)
