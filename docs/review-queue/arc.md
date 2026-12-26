@@ -16,3 +16,6 @@ Facets a deck builder doubts, for an Aramaicist reviewer. See [README](README.md
 | unit-level | arc-adverbs | meaning: prepositions and conjunctions are filed with the adverbs as in other courses; confirm the part of speech and senses | Sonnet builder (arc A1 wave 1) | 2026-12-12 |
 | unit-level | arc-describing | meaning: ʾaḥăraya, bīšā and similar glosses take one Wiktionary sense; confirm bīšā is best taught as evil rather than bad | Sonnet builder (arc A1 wave 1) | 2026-12-12 |
 | unit-level | arc-everyday-verbs, arc-more-verbs | meaning: a verb card is the Wiktionary lemma, the third person masculine singular perfect; each takes one sense; confirm | Sonnet builder (arc A1 wave 1) | 2026-12-12 |
+| course-wide | A1 grammar and script units | present forms are Wiktionary's conjugation tables (pointed, later Aramaic) with points removed and no romanisation; confirm they suit Imperial Aramaic | Sonnet builder | 2026-12-25 |
+| course-wide | A1 grammar and script units | roots g-n-b and b-n-y are linked by spelling and meaning, the Wiktionary entries do not state it; the nominal-sentences table has one row only | Sonnet builder | 2026-12-25 |
+| course-wide | A1 grammar and script units | vowel length pairs use Wiktionary's transliteration, which follows pointed Aramaic | Sonnet builder | 2026-12-25 |

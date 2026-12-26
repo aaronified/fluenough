@@ -8,8 +8,9 @@
 # reading passages. The first words and the A1 word units up to the A1
 # mark (gods, kingship, family, numbers, verbs, describing words, places,
 # things, time, body, pronouns, building, offerings, names) are written,
-# from Wiktionary; the transliteration, sign and grammar units are still
-# planned: the course teaches each as "Coming" until its deck is written.
+# from Wiktionary, and so are the transliteration unit, the eight sign sets
+# (from Wiktionary's sign entries) and the six A1 grammar units (from
+# Wikipedia); the units after the A1 mark are planned.
 #
 # A reading course, not a speaking one (#583). Sumerian has had no speakers
 # for about four thousand years: it is a language isolate, written in
@@ -125,6 +126,15 @@ language: "sux"
 genders: ["human", "non-human"]
 # "*" takes decks a learner adds (#22): one of a unit's theme at the
 # bottom of that unit, any other in the last unit.
+alphabet:
+  - "sux-signs-1"
+  - "sux-signs-2"
+  - "sux-signs-3"
+  - "sux-signs-4"
+  - "sux-signs-5"
+  - "sux-signs-6"
+  - "sux-signs-7"
+  - "sux-signs-8"
 units:
   # A1, "Signs and formulae".
   #
@@ -135,7 +145,8 @@ units:
   # hyphens, indices (du, du₃), UPPERCASE sign names, superscript
   # determinatives; ĝ (ng), ḫ (as in Scottish loch), š (sh), and the
   # uncertain ř. In place of a living language's sound-differences unit.
-  - planned: { id: "sux-transliteration", grammar: ["transliteration", "reconstructed-sounds"], words: 0 }
+  - decks: ["sux-transliteration"]
+    words: 9
     listening_passages:
       - { id: "sounds-of-sumerian", text: { "en": "A scholar reads royal names aloud, Ur-Namma, Šulgi, Gudea, saying ĝ, ḫ and š as reconstructed" } }
     reading_passages:
@@ -174,14 +185,14 @@ units:
   # 7. The first signs, after the first six units: how cuneiform works
   # (wedges, logograms, syllabograms, determinatives), and the about 40
   # logograms of units 1 to 6 (𒈗 (lugal), 𒂍 (e₂), 𒀭 (an, dingir, ᵈ)).
-  - planned: { id: "sux-signs-1", grammar: "script-signs-1", words: 0 }
+  - decks: ["sux-signs-1"]
     listening_passages:
       - { id: "signs-of-the-brick", text: { "en": "The brick stamp read sign by sign, each sign named and given its value (ORACC)" } }
     reading_passages:
       - { id: "brick-in-cuneiform", text: { "en": "Ur-Namma's brick stamp in cuneiform, read with the signs taught (ORACC)" } }
   # 8. The syllables of grammar: about 40 signs for the endings and
   # prefixes (mu, na, ni, ba, ra, ka, ke₄, ta, še₃, a, e, da, ab, an).
-  - planned: { id: "sux-signs-2", grammar: "script-signs-2", words: 0 }
+  - decks: ["sux-signs-2"]
     listening_passages:
       - { id: "prefixes-heard", text: { "en": "Verb forms of dedications read aloud, mu-na-du₃, mu-na-ru, mu-na-dim₂: hearing the prefixes the signs write (ORACC)" } }
     reading_passages:
@@ -234,39 +245,45 @@ units:
       - { id: "who-and-what", text: { "en": "Short lines with a-ba (who) and a-na (what), from proverbs (ETCSL)" } }
   # 16. The signs of the core, and the determinatives: ᵈ, ᵏⁱ, ᵍᵉˢ̌, ᵘʳᵘᵈᵘ,
   # ⁿᵃ⁴, lu₂, about 50 signs.
-  - planned: { id: "sux-signs-3", grammar: "script-signs-3", words: 0 }
+  - decks: ["sux-signs-3"]
     listening_passages:
       - { id: "unspoken-signs", text: { "en": "Names with determinatives read aloud, the determinative left unspoken: ᵈnanna, urim₅ᵏⁱ, ᵍᵉˢ̌tukul (ORACC)" } }
     reading_passages:
       - { id: "door-socket", text: { "en": "A door-socket inscription in cuneiform, its determinatives found and named (ORACC)" } }
   # 17 to 22. Rules as forms, practised on the words known: the nominal
   # chain and its cases first, then the copula and the verbal chain.
-  - planned: { id: "sux-grammar-noun-chain", grammar: ["noun-chain", "plural", "possessive-suffixes"], words: 0 }
+  - decks: ["sux-grammar-noun-chain"]
+    words: 9
     listening_passages:
       - { id: "his-house-their-houses", text: { "en": "Nouns heard with their endings: e₂-a-ni (his house), lugal-e-ne (the kings), dumu-ĝu₁₀ (my son) (ORACC)" } }
     reading_passages:
       - { id: "noun-phrases", text: { "en": "Noun phrases from inscriptions taken apart: noun, adjective, possessor, plural, case (ORACC)" } }
-  - planned: { id: "sux-grammar-ergative", grammar: ["ergative", "absolutive"], words: 0 }
+  - decks: ["sux-grammar-ergative"]
+    words: 4
     listening_passages:
       - { id: "who-built-it", text: { "en": "Who built and what was built: the ergative -e on the king, the absolutive on the house (ORACC)" } }
     reading_passages:
       - { id: "ergative-in-dedications", text: { "en": "Dedications whose subject carries -e (ur-ᵈnamma-ke₄) and whose object carries nothing (ORACC)" } }
-  - planned: { id: "sux-grammar-genitive", grammar: "genitive-chain", words: 0 }
+  - decks: ["sux-grammar-genitive"]
+    words: 4
     listening_passages:
       - { id: "king-of-ur", text: { "en": "The genitive chain heard: lugal urim₅ᵏⁱ-ma (king of Ur), dumu ᵈnanna-ka (of the son of Nanna) (ORACC)" } }
     reading_passages:
       - { id: "temple-names", text: { "en": "Temple names that are genitive chains, e₂ ᵈnin-ĝir₂-su-ka (Ningirsu's house) (ORACC)" } }
-  - planned: { id: "sux-grammar-cases", grammar: ["dative", "locative", "terminative", "comitative", "ablative", "equative"], words: 0 }
+  - decks: ["sux-grammar-cases"]
+    words: 7
     listening_passages:
       - { id: "for-to-from", text: { "en": "Case endings heard in royal lines: -ra (for), -a (in), -še₃ (towards), -da (with), -ta (from), -gin₇ (like) (ORACC)" } }
     reading_passages:
       - { id: "from-the-mountains", text: { "en": "Lines telling where materials came from and where they were set (ORACC)" } }
-  - planned: { id: "sux-grammar-copula", grammar: "copula", words: 0 }
+  - decks: ["sux-grammar-copula"]
+    words: 6
     listening_passages:
       - { id: "he-is-the-king", text: { "en": "Sentences that are names: lugal-am₃ (he is king), and the copula in personal names (ORACC)" } }
     reading_passages:
       - { id: "copula-names", text: { "en": "Ur III personal names built on the copula, such as the god is my king (ORACC)" } }
-  - planned: { id: "sux-grammar-verbal-chain", grammar: ["verbal-chain", "conjugation-prefixes", "dative-infix", "hamtu"], words: 0 }
+  - decks: ["sux-grammar-verbal-chain"]
+    words: 13
     listening_passages:
       - { id: "mu-na-du3", text: { "en": "The verb of dedications heard slot by slot: mu- (prefix), -na- (for him/her), -du₃ (build) (ORACC)" } }
     reading_passages:
@@ -316,7 +333,7 @@ units:
       - { id: "infix-lines", text: { "en": "Lines of Gudea's inscriptions whose verbs carry dimensional infixes (ORACC)" } }
   # The signs of royal inscriptions; compound signs (one sign inside
   # another) and gunû signs; about 50 signs.
-  - planned: { id: "sux-signs-4", grammar: "script-signs-4", words: 0 }
+  - decks: ["sux-signs-4"]
     listening_passages:
       - { id: "compound-signs", text: { "en": "Compound signs named and read: a sign written inside KA, and what it adds (ORACC)" } }
     reading_passages:
@@ -348,7 +365,7 @@ units:
       - { id: "silver-weights", text: { "en": "Silver weighed in ma-na and gin₂ in a short Ur III account (ORACC)" } }
   # Numbers and measures in the script, and the signs of administrative
   # tablets; about 40 signs.
-  - planned: { id: "sux-signs-5", grammar: "script-signs-5", words: 0 }
+  - decks: ["sux-signs-5"]
     listening_passages:
       - { id: "reading-a-total", text: { "en": "A tablet's total read from its number signs, sign by sign (ORACC)" } }
     reading_passages:
@@ -444,7 +461,7 @@ units:
       - { id: "school-dialogue", text: { "en": "A passage of a school dialogue: teacher, pupil and the tablet (ETCSL)" } }
   # Literary signs and polyvalence: the sign KA read ka, zu₂, du₁₁,
   # inim, gu₃, kiri₃; about 50 signs.
-  - planned: { id: "sux-signs-6", grammar: "script-signs-6", words: 0 }
+  - decks: ["sux-signs-6"]
     listening_passages:
       - { id: "one-sign-many-words", text: { "en": "One sign, many readings: KA read as mouth, tooth, word, voice and nose, each in its line (ETCSL)" } }
     reading_passages:
@@ -486,7 +503,7 @@ units:
       - { id: "temple-hymn", text: { "en": "One of the temple hymns: a temple praised and its god named (ETCSL)" } }
   # Signs of Old Babylonian literary copies; plene and phonetic spellings;
   # about 40 signs.
-  - planned: { id: "sux-signs-7", grammar: "script-signs-7", words: 0 }
+  - decks: ["sux-signs-7"]
     listening_passages:
       - { id: "spelled-as-said", text: { "en": "Old Babylonian spellings heard against Ur III ones: the same word, spelled as it was said (ETCSL)" } }
     reading_passages:
@@ -535,7 +552,7 @@ units:
       - { id: "city-destroyed", text: { "en": "The storm that destroyed the city, from the Lament for Sumer and Ur (ETCSL)" } }
   # The last signs: rarer literary signs, and reading the Old Babylonian
   # forms of signs from the font's later ones; about 40 signs.
-  - planned: { id: "sux-signs-8", grammar: "script-signs-8", words: 0 }
+  - decks: ["sux-signs-8"]
     listening_passages:
       - { id: "old-and-new-forms", text: { "en": "Signs named as a scholar compares their Old Babylonian forms with their later forms (ETCSL)" } }
     reading_passages:

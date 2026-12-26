@@ -1,0 +1,24 @@
+"schema": 1
+"id": "la-en-grammar-vowel-length"
+"kind": "layer"
+"core": "la-grammar-vowel-length"
+"native":
+  "code": "en"
+  "iso639_3": "eng"
+  "name": "English"
+"name": "Short and long vowels"
+"description": "Pairs of words, one with only short vowels and one with a long vowel, marked in the reading with a macron. Not yet checked by a Latin specialist: please report any mistake."
+"license": "CC-BY-SA-4.0"
+"tags": ["beginner", "grammar", "unreviewed"]
+"pattern":
+  "name": "Short and long vowels"
+  "slot_name": "word"
+  "slots":
+    "short": "the word with short vowels"
+    "long": "the word with a long vowel"
+  "entries":
+    "i": "liber (liber), book; vinum (vīnum), wine"
+    "u": "nux (nux), nut; lux (lūx), light"
+    "o": "ovis (ovis), sheep; hora (hōra), hour"
+    "e": "equus (equus), horse; ver (vēr), spring"
+  "notes": "Vowel length matters in Latin. Ordinary spelling does not show it; the readings mark a long vowel with a macron (a line above), as in vīnum. Say a long vowel about twice as long."

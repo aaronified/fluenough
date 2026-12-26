@@ -1,0 +1,90 @@
+"schema": 1
+"id": "ine-grammar-thematic"
+"part": "core"
+"kind": "rules"
+"language":
+  "code": "ine"
+  "iso639_3": "ine"
+  "name": "Proto-Indo-European"
+  "script": "latin"
+  "icon": "*"
+"license": "CC-BY-SA-4.0"
+"source": "en.wiktionary.org Proto-Indo-European reconstruction entries, their inflection tables (CC BY-SA 4.0), kaikki.org dump fetched 2026-12-25"
+"tags":
+- "grammar"
+- "unreviewed"
+"table":
+  "applies_to":
+    "pos":
+    - "noun"
+    "tags":
+    - "ine-thematic"
+  "slots":
+  - "nom-sg"
+  - "voc-sg"
+  - "acc-sg"
+  - "nom-pl"
+  - "voc-pl"
+  - "acc-pl"
+  "rows":
+  - "word": "ine-0114"
+    "forms":
+      "nom-sg": "wĺ̥kʷos"
+      "voc-sg": "wĺ̥kʷe"
+      "acc-sg": "wĺ̥kʷom"
+      "nom-pl": "wĺ̥kʷoes"
+      "voc-pl": "wĺ̥kʷoes"
+      "acc-pl": "wĺ̥kʷoms"
+  - "word": "ine-0106"
+    "forms":
+      "nom-sg": "h₁éḱwos"
+      "voc-sg": "h₁éḱwe"
+      "acc-sg": "h₁éḱwom"
+      "nom-pl": "h₁éḱwoes"
+      "voc-pl": "h₁éḱwoes"
+      "acc-pl": "h₁éḱwoms"
+  - "word": "ine-0272"
+    "forms":
+      "nom-sg": "deywós"
+      "voc-sg": "deywé"
+      "acc-sg": "deywóm"
+      "nom-pl": "deywóes"
+      "voc-pl": "deywóes"
+      "acc-pl": "deywóms"
+  - "word": "ine-0117"
+    "forms":
+      "nom-sg": "kápros"
+      "voc-sg": "kápre"
+      "acc-sg": "káprom"
+      "nom-pl": "káproes"
+      "voc-pl": "káproes"
+      "acc-pl": "káproms"
+  - "word": "ine-0118"
+    "forms":
+      "nom-sg": "táwros"
+      "voc-sg": "táwre"
+      "acc-sg": "táwrom"
+      "nom-pl": "táwroes"
+      "voc-pl": "táwroes"
+      "acc-pl": "táwroms"
+  - "word": "ine-0050"
+    "forms":
+      "nom-sg": "swéḱuros"
+      "voc-sg": "swéḱure"
+      "acc-sg": "swéḱurom"
+      "nom-pl": "swéḱuroes"
+      "voc-pl": "swéḱuroes"
+      "acc-pl": "swéḱuroms"
+"rules":
+- "id": "ine-rule-nominative"
+  "slots":
+  - "nom-sg"
+  - "nom-pl"
+- "id": "ine-rule-vocative"
+  "slots":
+  - "voc-sg"
+  - "voc-pl"
+- "id": "ine-rule-accusative"
+  "slots":
+  - "acc-sg"
+  - "acc-pl"

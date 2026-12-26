@@ -1,0 +1,49 @@
+"schema": 1
+"id": "enm-grammar-be-verbs"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "enm"
+  "iso639_3": "enm"
+  "name": "Middle English"
+  "script": "latin"
+  "icon": "E"
+"license": "CC-BY-SA-4.0"
+"source": "en.wikipedia.org, \"Middle English\" (CC BY-SA), read 2026-12-25, Verbs; the conjugation table of been on en.wiktionary.org Middle English entries (CC BY-SA), kaikki.org dump fetched 2026-12-25."
+"tags":
+  - "beginner"
+  - "grammar"
+  - "unreviewed"
+"pattern":
+  "slots":
+    - "1sg"
+    - "2sg"
+    - "3sg"
+    - "pl"
+  "entries":
+    - "lemma": "been (present)"
+      "key": "present"
+      "forms":
+        "1sg":
+          - "am"
+          - "be"
+        "2sg":
+          - "art"
+          - "bist"
+        "3sg":
+          - "is"
+          - "bith"
+        "pl":
+          - "aren"
+          - "are"
+          - "been"
+          - "be"
+    - "lemma": "been (past)"
+      "key": "past"
+      "forms":
+        "1sg": "was"
+        "2sg": "were"
+        "3sg": "was"
+        "pl":
+          - "weren"
+          - "were"

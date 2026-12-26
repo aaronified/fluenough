@@ -19,8 +19,7 @@
 #
 # From the scheme, for this language: Devanagari; Indo-Aryan grammar as in the other courses of the family; the written standard of Haryanvi.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks: the validator takes only written decks there.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
@@ -29,7 +28,10 @@ id: "bgc-path"
 language: "bgc"
 description: "Haryanvi: the planned path to B1. Written so far: the phrasebook, the first words and the word units from Wiktionary's Haryanvi entries."
 genders: ["m", "f"]
-alphabet: []
+alphabet:
+  - "bgc-script-letters"
+  - "bgc-script-conjuncts"
+  - "bgc-script-accent-marks"
 units:
   - decks: ["bgc-phrasebook", "bgc-first-words", "*"]
     words: 39
@@ -60,17 +62,20 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Haryanvi on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Haryanvi on the theme numbers 1 to 20" } }
-  - planned: { id: "bgc-script-letters", grammar: ["devanagari-letters"] }
+  - decks: ["bgc-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Haryanvi showing devanagari letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Haryanvi showing devanagari letters" } }
-  - planned: { id: "bgc-script-conjuncts", grammar: ["conjunct-letters"] }
+  - decks: ["bgc-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "script-conjuncts-heard", text: { "en": "A short spoken passage in Haryanvi showing conjunct letters" } }
     reading_passages:
       - { id: "script-conjuncts-text", text: { "en": "A short written text in Haryanvi showing conjunct letters" } }
-  - planned: { id: "bgc-script-accent-marks", grammar: ["accent-marks"] }
+  - decks: ["bgc-script-accent-marks"]
+    words: 0
     listening_passages:
       - { id: "script-accent-marks-heard", text: { "en": "A short spoken passage in Haryanvi showing accent marks" } }
     reading_passages:

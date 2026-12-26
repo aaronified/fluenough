@@ -19,8 +19,7 @@
 #
 # From the scheme, for this language: Kannada script; Dravidian grammar.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the written script decks.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
@@ -29,7 +28,9 @@ id: "tcy-path"
 language: "tcy"
 description: "Tulu: the planned path to B1. Words are Wiktionary entries (English Wiktionary and Tulu Wiktionary); units without a source are still to come."
 genders: ["m", "f", "n"]
-alphabet: []
+alphabet:
+  - "tcy-script-letters"
+  - "tcy-script-conjuncts"
 units:
   - decks: ["tcy-phrasebook", "tcy-first-words", "*"]
     words: 24
@@ -62,12 +63,14 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short spoken passage in Tulu on the theme numbers 1 to 20" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Tulu on the theme numbers 1 to 20" } }
-  - planned: { id: "tcy-script-letters", grammar: ["kannada-letters"] }
+  - decks: ["tcy-script-letters"]
+    words: 0
     listening_passages:
       - { id: "script-letters-heard", text: { "en": "A short spoken passage in Tulu showing kannada letters" } }
     reading_passages:
       - { id: "script-letters-text", text: { "en": "A short written text in Tulu showing kannada letters" } }
-  - planned: { id: "tcy-script-conjuncts", grammar: ["conjunct-letters"] }
+  - decks: ["tcy-script-conjuncts"]
+    words: 0
     listening_passages:
       - { id: "script-conjuncts-heard", text: { "en": "A short spoken passage in Tulu showing conjunct letters" } }
     reading_passages:

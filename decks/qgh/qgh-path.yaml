@@ -26,22 +26,25 @@
 # low confidence) in place of the plan's 700, 900 and 1,200. Themes of
 # modern life are left out.
 #
-# `alphabet` is empty: the validator takes only written decks there. When
-# the script decks are written, they are listed in it.
+# `alphabet` lists the script decks.
 # The script is taught in the units named `script`, after the first six
 # themes, as the scheme has it.
 schema: 1
 kind: "path"
 id: "qgh-path"
 language: "qgh"
-description: "Archaic Greek, a stage of Ancient Greek: the planned path to B1. Written so far: the phrasebook, the first words and 11 word units of Epic-only words that Wiktionary could fill (103 words)."
+description: "Archaic Greek, a stage of Ancient Greek: the planned path to B1. Written so far: the phrasebook, the first words and 11 word units of Epic-only words that Wiktionary could fill (103 words). Also written: the Greek letters, breathings and accents, and the A1 grammar units."
 genders: ["m", "f", "n"]
 levels: { A1: 400, A2: 600, B1: 900 }
-alphabet: []
+alphabet:
+  - "qgh-script-letters"
+  - "qgh-script-breathings-accents"
 units:
   - decks: ["qgh-phrasebook", "qgh-first-words", "*"]
     words: 10
-  - planned: { id: "qgh-sound-differences", grammar: ["sound-differences", "vowel-length", "pitch-accent"] }
+  - decks: ["qgh-grammar-sound-differences", "qgh-grammar-vowel-length", "qgh-grammar-pitch-accent"]
+    words: 0
+    grammar: ["sound-differences", "vowel-length", "pitch-accent"]
     listening_passages:
       - { id: "sound-differences-heard", text: { "en": "A short passage in Archaic Greek showing sound differences, vowel length, pitch accent, read aloud" } }
     reading_passages:
@@ -67,16 +70,8 @@ units:
       - { id: "numbers-1-20-heard", text: { "en": "A short passage in Archaic Greek on the theme numbers 1 to 20, read aloud" } }
     reading_passages:
       - { id: "numbers-1-20-text", text: { "en": "A short written text in Archaic Greek on the theme numbers 1 to 20" } }
-  - planned: { id: "qgh-script-letters", grammar: ["greek-letters"] }
-    listening_passages:
-      - { id: "script-letters-heard", text: { "en": "A short passage in Archaic Greek showing greek letters, read aloud" } }
-    reading_passages:
-      - { id: "script-letters-text", text: { "en": "A short written text in Archaic Greek showing greek letters" } }
-  - planned: { id: "qgh-script-breathings-accents", grammar: ["breathings-and-accents"] }
-    listening_passages:
-      - { id: "script-breathings-accents-heard", text: { "en": "A short passage in Archaic Greek showing breathings and accents, read aloud" } }
-    reading_passages:
-      - { id: "script-breathings-accents-text", text: { "en": "A short written text in Archaic Greek showing breathings and accents" } }
+  - ["qgh-script-letters"]
+  - ["qgh-script-breathings-accents"]
   - planned: { id: "qgh-about-me", theme: "about-me", words: 5 }
     listening_passages:
       - { id: "about-me-heard", text: { "en": "A short passage in Archaic Greek on the theme talking about yourself, read aloud" } }
@@ -99,7 +94,9 @@ units:
       - { id: "quantities-heard", text: { "en": "A short passage in Archaic Greek on the theme quantities, read aloud" } }
     reading_passages:
       - { id: "quantities-text", text: { "en": "A short written text in Archaic Greek on the theme quantities" } }
-  - planned: { id: "qgh-grammar-case-system", grammar: ["case-system"] }
+  - decks: ["qgh-grammar-case-system"]
+    words: 0
+    grammar: ["case-system"]
     listening_passages:
       - { id: "grammar-case-system-heard", text: { "en": "A short passage in Archaic Greek showing case system, read aloud" } }
     reading_passages:
@@ -127,7 +124,9 @@ units:
       - { id: "more-verbs-heard", text: { "en": "A short passage in Archaic Greek on the theme more verbs, read aloud" } }
     reading_passages:
       - { id: "more-verbs-text", text: { "en": "A short written text in Archaic Greek on the theme more verbs" } }
-  - planned: { id: "qgh-grammar-first-second-declension", grammar: ["first-declension", "second-declension"] }
+  - decks: ["qgh-grammar-first-declension", "qgh-grammar-second-declension"]
+    words: 0
+    grammar: ["first-declension", "second-declension"]
     listening_passages:
       - { id: "grammar-first-second-declension-heard", text: { "en": "A short passage in Archaic Greek showing first declension, second declension, read aloud" } }
     reading_passages:
@@ -148,7 +147,9 @@ units:
       - { id: "food-heard", text: { "en": "A short passage in Archaic Greek on the theme food, read aloud" } }
     reading_passages:
       - { id: "food-text", text: { "en": "A short written text in Archaic Greek on the theme food" } }
-  - planned: { id: "qgh-grammar-present", grammar: ["present-tense"] }
+  - decks: ["qgh-grammar-present-tense"]
+    words: 0
+    grammar: ["present-tense"]
     listening_passages:
       - { id: "grammar-present-heard", text: { "en": "A short passage in Archaic Greek showing present tense, read aloud" } }
     reading_passages:
@@ -186,7 +187,9 @@ units:
       - { id: "people-heard", text: { "en": "A short passage in Archaic Greek on the theme people, read aloud" } }
     reading_passages:
       - { id: "people-text", text: { "en": "A short written text in Archaic Greek on the theme people" } }
-  - planned: { id: "qgh-grammar-be-verb", grammar: ["be-verb"] }
+  - decks: ["qgh-grammar-be-verb"]
+    words: 0
+    grammar: ["be-verb"]
     listening_passages:
       - { id: "grammar-be-verb-heard", text: { "en": "A short passage in Archaic Greek showing be verb, read aloud" } }
     reading_passages:
