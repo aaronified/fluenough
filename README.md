@@ -183,10 +183,10 @@ below is written from `decks/index.json` each time the decks change.
 | Bengali | Indo-European | Indo-Aryan | Eastern Nagari | B1 |
 | Bhojpuri | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Bodo | Sino-Tibetan | Tibeto-Burman | Devanagari | in progress |
-| Cantonese | Sino-Tibetan | Sinitic | Traditional Hanzi | A2 |
+| Cantonese | Sino-Tibetan | Sinitic | Traditional Hanzi | B1 |
 | Catalan | Indo-European | Romance | Latin | B1 |
 | Chhattisgarhi | Indo-European | Indo-Aryan | Devanagari | in progress |
-| Classical Greek | Indo-European | Hellenic | Greek | in progress |
+| Classical Greek | Indo-European | Hellenic | Greek | A1 |
 | Classical Sanskrit | Indo-European | Indo-Aryan | Devanagari | B1 |
 | Dogri | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Dutch | Indo-European | Germanic | Latin | B1 |
@@ -204,7 +204,7 @@ below is written from `decks/index.json` each time the decks change.
 | Hausa | Afro-Asiatic | Chadic | Latin | in progress |
 | Hebrew | Afro-Asiatic | Semitic | Hebrew | in progress |
 | Hindustani | Indo-European | Indo-Aryan | Devanagari, Perso-Arabic | B1 |
-| Hungarian | Uralic | Ugric | Latin | in progress |
+| Hungarian | Uralic | Ugric | Latin | B1 |
 | Indian Sign Language | Sign language | — | SignWriting | in progress |
 | Indonesian | Austronesian | Malayo-Polynesian | Latin | B1 |
 | Interslavic | Constructed | Slavic | Latin, Cyrillic | B1 |
@@ -218,7 +218,7 @@ below is written from `decks/index.json` each time the decks change.
 | Konkani | Indo-European | Indo-Aryan | Devanagari, Kannada, Malayalam | A1 |
 | Korean | Koreanic | — | Hangul | B1 |
 | Kumaoni | Indo-European | Indo-Aryan | Devanagari | in progress |
-| Latin | Indo-European | Italic | Latin | in progress |
+| Latin | Indo-European | Italic | Latin | A1 |
 | Lojban | Constructed | None | Latin | in progress |
 | Magahi | Indo-European | Indo-Aryan | Devanagari, Kaithi | in progress |
 | Maithili | Indo-European | Indo-Aryan | Devanagari | A1 |
@@ -227,13 +227,13 @@ below is written from `decks/index.json` each time the decks change.
 | Mandarin Chinese | Sino-Tibetan | Sinitic | Simplified Hanzi, Traditional Hanzi | B1 |
 | Manipuri | Sino-Tibetan | Tibeto-Burman | Meitei Mayek, Eastern Nagari | in progress |
 | Marathi | Indo-European | Indo-Aryan | Devanagari | B1 |
-| Middle English | Indo-European | Germanic | Latin | in progress |
+| Middle English | Indo-European | Germanic | Latin | A1 |
 | Mizo | Sino-Tibetan | Tibeto-Burman | Latin | in progress |
 | Mycenaean Greek | Indo-European | Hellenic | Linear B | in progress |
 | Nepali | Indo-European | Indo-Aryan | Devanagari | A2 |
 | Norwegian (Bokmål) | Indo-European | Germanic | Latin | B1 |
 | Odia | Indo-European | Indo-Aryan | Odia | A1 |
-| Old English | Indo-European | Germanic | Latin | in progress |
+| Old English | Indo-European | Germanic | Latin | A1 |
 | Pali | Indo-European | Indo-Aryan | Devanagari | in progress |
 | Pashto | Indo-European | Iranian | Perso-Arabic | A1 |
 | Persian | Indo-European | Iranian | Perso-Arabic | B1 |
@@ -249,7 +249,7 @@ below is written from `decks/index.json` each time the decks change.
 | Sindhi | Indo-European | Indo-Aryan | Perso-Arabic, Devanagari | A1 |
 | Somali | Afro-Asiatic | Cushitic | Latin | in progress |
 | Spanish | Indo-European | Romance | Latin | B1 |
-| Sumerian | Isolate | — | Cuneiform | in progress |
+| Sumerian | Isolate | — | Cuneiform | A1 |
 | Swahili | Niger-Congo | Bantu | Latin | B1 |
 | Swedish | Indo-European | Germanic | Latin | B1 |
 | Tamil | Dravidian | South | Tamil | B1 |
