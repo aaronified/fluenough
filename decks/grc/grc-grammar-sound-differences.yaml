@@ -1,0 +1,52 @@
+"schema": 1
+"id": "grc-grammar-sound-differences"
+"part": "core"
+"kind": "grammar"
+"language":
+  "code": "grc"
+  "iso639_3": "grc"
+  "name": "Classical Greek"
+  "script": "greek"
+  "icon": "Α"
+"license": "CC-BY-SA-4.0"
+"source": "en.wikipedia.org 'Ancient Greek phonology'; the words and their readings are the course's own cards (en.wiktionary.org)."
+"tags": ["beginner", "grammar", "unreviewed"]
+"pattern":
+  "slots": ["first", "second"]
+  "entries":
+    - "lemma": "π και φ"
+      "key": "p-ph"
+      "reading": "p kai ph"
+      "forms":
+        "first": "πατήρ"
+        "second": "φίλος"
+      "readings":
+        "first": "patēr"
+        "second": "philos"
+      "ipas":
+        "first": "pa.tɛ̌ːr"
+        "second": "pʰí.los"
+    - "lemma": "τ και θ"
+      "key": "t-th"
+      "reading": "t kai th"
+      "forms":
+        "first": "τρεῖς"
+        "second": "θεός"
+      "readings":
+        "first": "treis"
+        "second": "theos"
+      "ipas":
+        "first": "trêːs"
+        "second": "tʰe.ós"
+    - "lemma": "κ και χ"
+      "key": "k-kh"
+      "reading": "k kai kh"
+      "forms":
+        "first": "κακός"
+        "second": "χείρ"
+      "readings":
+        "first": "kakos"
+        "second": "kheir"
+      "ipas":
+        "first": "ka.kós"
+        "second": "kʰěːr"
