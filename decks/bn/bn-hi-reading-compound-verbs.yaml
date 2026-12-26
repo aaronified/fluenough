@@ -1,0 +1,49 @@
+schema: 1
+id: "bn-hi-reading-compound-verbs"
+name: "पढ़ना: संयुक्त क्रियाएँ"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "एक पड़ोसी बताता है कि अचानक क्या हुआ, और एक छोटे हादसे की छोटी खबर, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-what-just-happened"
+    title: "अभी-अभी क्या हुआ"
+    sentences:
+      - text: "একটু আগে একটা ছেলে রাস্তায় পড়ে গেল।"
+        reading: "ekṭu āge ekṭā chele rāstāy pôṛe gelo."
+      - text: "সে উঠে বসল।"
+        reading: "śe uṭhe bôśol."
+      - text: "পরে সে একটু জল খেয়ে ফেলল।"
+        reading: "pôre śe ekṭu jôl kheye phelol."
+    questions:
+      - id: "bn-1836"
+        prompt: { en: "A boy fell down on the road a little while ago.", hi: "थोड़ी देर पहले एक लड़का सड़क पर गिर पड़ा।" }
+        answer: true
+      - id: "bn-1837"
+        prompt: { en: "What did the boy do after he sat up?", hi: "उठकर बैठने के बाद लड़के ने क्या किया?" }
+        options:
+          - { en: "He drank some water and finished it", hi: "थोड़ा पानी पी लिया" }
+          - { en: "He went home", hi: "घर चला गया" }
+        answer: 1
+  - id: "bn-small-accident-news"
+    title: "एक छोटा हादसा"
+    sentences:
+      - text: "গতকাল সকালে একটা সাইকেল রাস্তায় পড়ে গেল।"
+        reading: "gôtokāl śôkāle ekṭā sāikel rāstāy pôṛe gelo."
+      - text: "লোকজন এগিয়ে এল।"
+        reading: "lokjon egiye el."
+      - text: "সবাই ঠিক আছে।"
+        reading: "śôbāi ṭhik āche."
+    questions:
+      - id: "bn-1838"
+        prompt: { en: "A bicycle fell down on the road yesterday morning.", hi: "कल सुबह एक साइकिल सड़क पर गिर पड़ी।" }
+        answer: true
+      - id: "bn-1839"
+        prompt: { en: "What did the people do?", hi: "लोगों ने क्या किया?" }
+        options:
+          - { en: "They came forward", hi: "वे आगे आए" }
+          - { en: "They went home", hi: "वे घर चले गए" }
+        answer: 1

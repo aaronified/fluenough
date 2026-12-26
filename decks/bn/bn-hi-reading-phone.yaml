@@ -1,0 +1,75 @@
+schema: 1
+id: "bn-hi-reading-phone"
+name: "पढ़ना: फ़ोन और मैसेज"
+kind: "reading"
+language: { code: "bn", iso639_3: "ben", name: "Bengali", script: "bengali", tts: "bn-IN", icon: "বা" }
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+license: "CC-BY-SA-4.0"
+source: "Written for the Fluenough Bengali course"
+description: "छोटे पैसेज, एक सुनने के लिए और एक पढ़ने के लिए, हर एक के साथ सवाल। अभी तक बंगाली बोलने वाले किसी व्यक्ति ने इसे नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+tags: ["reading", "unreviewed"]
+passages:
+  - id: "bn-phone-call"
+    title: "फ़ोन पर मिलने का समय तय करना"
+    theme: "phone"
+    sentences:
+      - text: "কে কথা বলছেন?"
+        reading: "ke kôthā bôlchen?"
+        ipa: "ke kɔt̪ʰa bɔltʃʰen"
+      - text: "আমি তোমার মেসেজ পেয়েছি।"
+        reading: "āmi tomār mesej peyechi."
+        ipa: "ami t̪omar mesedʒ pejetʃʰi"
+      - text: "কাল কখন দেখা হবে?"
+        reading: "kāl kôkhon dekhā hôbe?"
+        ipa: "kal kɔkʰon d̪ekʰa ɦɔbe"
+      - text: "আমি বিকেলে আসব।"
+        reading: "āmi bikele āśbo."
+        ipa: "ami bikele aʃbo"
+      - text: "ঠিক আছে, পরে ফোন করব।"
+        reading: "ṭhik āche, pôre phon kôrbo."
+        ipa: "ʈʰik atʃʰe pɔre pʰon kɔrbo"
+    questions:
+      - id: "bn-5500"
+        prompt: { en: "The speaker has received a message.", hi: "बोलने वाले को एक मैसेज मिला है।" }
+        answer: true
+      - id: "bn-5501"
+        prompt: { en: "When will the speaker come?", hi: "बोलने वाला कब आएगा?" }
+        options:
+          - { en: "In the morning", hi: "सुबह" }
+          - { en: "In the afternoon", hi: "दोपहर बाद" }
+        answer: 2
+      - id: "bn-5502"
+        prompt: { en: "The speaker will call right now.", hi: "बोलने वाला अभी तुरंत फ़ोन करेगा।" }
+        answer: false
+  - id: "bn-text-messages"
+    title: "दोस्तों के बीच मैसेज"
+    theme: "phone"
+    sentences:
+      - text: "তুমি এখন কোথায়?"
+        reading: "tumi ekhon kothāy?"
+        ipa: "t̪umi ekʰon kot̪ʰaj"
+      - text: "আমি বাসে আছি।"
+        reading: "āmi bāśe āchi."
+        ipa: "ami baʃe atʃʰi"
+      - text: "ফোনের ব্যাটারি কম, চার্জার আনো।"
+        reading: "phoner bêṭāri kôm, cārjār āno."
+        ipa: "pʰoner bæʈari kɔm tʃardʒar ano"
+      - text: "ঠিক আছে, আমি অপেক্ষা করছি।"
+        reading: "ṭhik āche, āmi ôpekkhā kôrchi."
+        ipa: "ʈʰik atʃʰe ami ɔpekkʰa kɔrtʃʰi"
+      - text: "দশ মিনিট পরে কল করো।"
+        reading: "dôś miniṭ pôre kôl kôro."
+        ipa: "d̪ɔʃ miniʈ pɔre kɔl kɔro"
+    questions:
+      - id: "bn-5503"
+        prompt: { en: "The phone's battery is low.", hi: "फ़ोन की बैटरी कम है।" }
+        answer: true
+      - id: "bn-5504"
+        prompt: { en: "Where is the speaker?", hi: "बोलने वाला कहाँ है?" }
+        options:
+          - { en: "On a bus", hi: "बस में" }
+          - { en: "At home", hi: "घर पर" }
+        answer: 1
+      - id: "bn-5505"
+        prompt: { en: "The friend is asked to call back after ten minutes.", hi: "दोस्त से दस मिनट बाद फिर फ़ोन करने को कहा गया है।" }
+        answer: true
