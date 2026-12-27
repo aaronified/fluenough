@@ -234,7 +234,7 @@ Earlier the same day the owner argued that decks and fonts are never behind a pa
 - The real constraints that remain: no mixed licences inside a deck file; the Play build with paid cosmetics (#1103) is a grey area; the validator must allow NC only on whole NC decks; forks of the code repository no longer inherit deck data.
 - The F-Droid policy pages could not be read (f-droid.org was not reachable from the agent session), so nothing is claimed here about F-Droid anti-features.
 
-**Status:** the plan is [Plan-Decks-Repo-Split](Plan-Decks-Repo-Split) (planned, not scheduled), tracked in the issue linked from it. ADR-0003 is amended only after the owner approves that plan.
+**Status:** no longer parked (owner, 2026-12-27): the move comes next after release 0.19.0, and the new repository is `aaronified/fluenough-decks` (owner: "yes, use aaronified/fluenough-decks"). The plan is [Plan-Decks-Repo-Split](Plan-Decks-Repo-Split), tracked in the issue linked from it. ADR-0003 is amended only after the owner approves that plan.
 
 ## Marathi final anusvara and schwa (2026-11-21, #1476)
 

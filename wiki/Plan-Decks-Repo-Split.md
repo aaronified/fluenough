@@ -2,13 +2,15 @@
 
 Source of truth: this wiki page.
 
-Status: planned, not scheduled (owner: "soon", 2026-11-21). Tracked in [#1677](https://github.com/aaronified/fluenough/issues/1677). Nothing here is built.
+Status: next after release 0.19.0, no longer parked (owner, 2026-12-27; on 2026-11-21 it was "soon" and unscheduled). Tracked in [#1677](https://github.com/aaronified/fluenough/issues/1677). Nothing here is built.
 
 **ADR-0003 is not amended yet.** The amendment (code stays GPL-3.0; decks may be CC BY-SA 4.0 or, for whole languages, CC BY-NC) waits until the owner approves this plan. `CLAUDE.md` is not edited either; its `decks-live` rules change in work package 8.
 
 ## What the owner decided
 
 2026-11-21: "Ok. Leave out nc for now. We will move decks-live to a separate public repo, fluenough decks, soon. The NC decks will be there as complete NC decks. Like this language is SA, this is NC." Earlier that day the owner argued that decks and fonts are never behind a payment ("Only payments will be about cosmetics and donations") and that NC content would be in downloads, not in the app. See [Owner-Decisions-History](Owner-Decisions-History#nc-content-is-out-for-now-and-decks-live-moves-to-its-own-repository-2026-11-21).
+
+2026-12-27: the move is no longer parked and comes next after release 0.19.0. The new repository is `aaronified/fluenough-decks` (owner: "yes, use aaronified/fluenough-decks").
 
 So two things: (1) NC is out today; (2) the move to a repo of its own is the way NC may come back, as whole NC languages only. This reverses the 2026-11-06 choice of option A (a branch, not a second repository) in [Plan-Decks-Branch](Plan-Decks-Branch); that page rejected a second repository as "more to run for one owner", and the licence question is the new reason.
 
@@ -30,10 +32,13 @@ Constraints that remain:
 |---|---|
 | `decks/` (languages, `index.json`, `min_app.json`, `themes.yaml`, `review-queue.json`), fonts (`decks/fonts/`), audio, images | `lib/`, `test/`, `android/`, web, `pubspec.yaml`, l10n |
 | `.gitattributes` rules for decks | `tools/` (validator, index tool, bots) and their tests |
+| `dictionaries/` (packs and `index.json`, about 290 MB) and its workflow `dictionary-index.yml` | |
 | Deck CI (`ci.yml`), `deck-index.yml`, `review-queue.yml`, the composite action `main-tools` (changes, see work package 4) | `assets/` (languages.yaml, synonyms, pictures, bundled `themes.yaml`), the sample deck `test/fixtures/sample-decks` |
 | `docs/review-queue/` (read by `review-queue.yml`) | Release, Pages, roadmap, wiki-sync, readme workflows; `wiki/`, `docs/`, CHANGELOG, `CLAUDE.md`, `AGENTS.md` |
 
 `feedback-mail.yml`, `reviewer-revocation.yml` and the review bot run on main today and fetch `decks-live`; they stay on main or move (work package 5, to decide).
+
+**Dictionaries move with the decks.** `dictionaries/` is on `decks-live` beside `decks/`, not inside it, and is about 290 MB (2,714 files on 2026-12-27). The app fetches its index and packs with the same fetcher and base URL as the decks (`lib/core/dictionary/dictionary_packs.dart`), so both must move together: keep the folder at the same path in the new repository. It also makes the history much larger than the 66 MB of fonts that "History" below weighs.
 
 ## How the app gets decks
 
@@ -41,7 +46,7 @@ Today `GitHubDeckFetcher.defaultBase` (`lib/core/decks/deck_fetch.dart`) is `htt
 
 - **New base**: one constant, to the new repo's raw URL (plus its default branch, for example `.../fluenough-decks/main/`). Keep the `decks/` folder inside the repo so every index path is unchanged. Better: make the base a field the app can be told, so a later move needs no release (see below).
 - **Installed apps keep the old base.** The base is compiled in. An app that has not been updated reads `.../fluenough/decks-live/` forever. Installed apps from before `decks-live` still read main's frozen `decks/`.
-- **Mirror period (owner decision).** `decks-live` must keep being updated until the installed base has moved. Options: (a) keep it updated for a fixed period after the release that reads the new repo (suggest three months), then freeze it with a last index and a note; (b) mirror: a workflow in the new repo pushes every merge to `decks-live`, so the mirror is automatic; (c) never mirror, as the owner did for main on 2026-11-06 ("not many are using the app"). Cost of (b): the old branch stays a second copy, and NC languages must **not** be mirrored there (they belong in the new repo only, so old apps simply never see them). The index `min_app` gates keep working in the mirror.
+- **Mirror period.** Proposed default, not yet confirmed by the owner: three months. `decks-live` must keep being updated, `dictionaries/` included, until the installed base has moved. Options: (a) keep it updated for a fixed period after the release that reads the new repo (suggest three months), then freeze it with a last index and a note; (b) mirror: a workflow in the new repo pushes every merge to `decks-live`, so the mirror is automatic; (c) never mirror, as the owner did for main on 2026-11-06 ("not many are using the app"). Cost of (b): the old branch stays a second copy, and NC languages must **not** be mirrored there (they belong in the new repo only, so old apps simply never see them). The index `min_app` gates keep working in the mirror.
 - **Avoid this next time.** The release that reads the new repo should read a small pointer first: the old location's `decks/index.json` gains a field naming the new base, so a later move needs only a pointer update. The index schema stays at 1 if the field is additive and optional; apps that do not know it ignore it. Check `parseDeckIndex` for unknown-key handling before relying on this.
 
 ## CI across two repositories
@@ -66,7 +71,7 @@ Consequences of A: the "sync PRs of lib files" (if any are planned) disappear; "
 | Release workflow | Runs shards on the sample deck already; check it names nothing in `decks-live`. |
 | README language list (`readme-languages.yml`) | Fetches the new repo's index. |
 | Wiki and docs links | Search `decks-live` in `wiki/`, `docs/`, `README.md`, `CONTRIBUTING.md`; update. |
-| Issue and PR templates | Add templates to the new repo (the deck PR template and the bug template exist on `decks-live`); keep deck issues in the code repo's tracker (one tracker) unless the owner prefers otherwise. |
+| Issue and PR templates | Add templates to the new repo (the deck PR template and the bug template exist on `decks-live`); keep deck issues in this tracker, the code repository's (proposed default). |
 | `CLAUDE.md` and `AGENTS.md` | Rules naming `decks-live` and its branches (`decks/*`, `review-bot/*`): update after the move (not now). |
 
 ## History
@@ -94,7 +99,7 @@ Unresolved; the owner decides later. The Play build with paid cosmetics (#1103) 
 | 1 | App: configurable deck base, index carries a licence per language, optional pointer field | 0 | An old reader rejecting a new index key (check `parseDeckIndex`); the "Released app reads the decks" check catches it |
 | 2 | Validator: per-language licence, NC allow-list, NC only on whole NC languages; tests | 0 | A mixed-licence language slipping through; fixtures for both cases |
 | 3 | Create the repo; push the history; licence files; ruleset (required checks, review, bypass for the index bot); secrets; Pages if used | 0 | Wrong owner or name (renaming later breaks raw URLs; GitHub redirects renames for git but not always for raw URLs) |
-| 4 | Deck CI, `deck-index.yml`, `review-queue.yml` in the new repo; `main-tools` checks out the code repo at `TOOLS_REF`; freeze deck merges meanwhile | 3 | Two copies of the decks drift; freeze merges to `decks-live` during the cut-over |
+| 4 | Deck CI, `deck-index.yml`, `dictionary-index.yml`, `review-queue.yml` in the new repo; `main-tools` checks out the code repo at `TOOLS_REF`; freeze deck merges meanwhile | 3 | Two copies of the decks drift; freeze merges to `decks-live` during the cut-over |
 | 5 | Retarget the review bot, mail bot, revocation job, README job; Release workflow check | 3, 4 | Bot App permissions; the cross-repo `workflow_run` gap |
 | 6 | App release with the new base, licence display and NC consent (an NC course needs a first NC language to test; use a fixture) | 1, 4 | Phones lose decks if main or `decks-live` stops serving before the release; keep the old location updated until the mirror period ends |
 | 7 | Mirror period, then freeze `decks-live` with a last index | 6 | Stale decks for old apps; the owner decides the length |
@@ -103,10 +108,10 @@ Unresolved; the owner decides later. The Play build with paid cosmetics (#1103) 
 
 ## Owner decisions needed
 
-1. **Name and owner of the new repository.** "fluenough decks" suggests `aaronified/fluenough-decks`; a GitHub organisation would give separate permissions for deck contributors.
-2. **Mirror period**: how long `decks-live` keeps being updated for installed apps (suggested: three months after the release that reads the new repo, or no mirror, as in 2026-11-06).
+1. **Name and owner of the new repository.** Answered 2026-12-27: `aaronified/fluenough-decks`.
+2. **Mirror period**: how long `decks-live` keeps being updated for installed apps. Proposed default: three months after the release that reads the new repo (the other choice is no mirror, as in 2026-11-06).
 3. **NC licence list**: `CC-BY-NC-4.0` and `CC-BY-NC-SA-4.0` (proposed); never ND unless the owner says.
 4. **Whether the Play build offers NC courses**, and who reads F-Droid's policy.
-5. **Where deck issues live** (the code repo's tracker, as now, or the new repo's).
+5. **Where deck issues live.** Proposed default: this tracker, as now (the other choice is the new repo's).
 
 See also: [Plan-Decks-Branch](Plan-Decks-Branch) · [Plan-Deck-Owned-Data](Plan-Deck-Owned-Data) · [Licence](Licence) · [ADR-0003](ADR-0003-Licence) · [Deck-Licences-and-Quoted-Books](Deck-Licences-and-Quoted-Books) · [Owner-Decisions-History](Owner-Decisions-History) · [Plans Index](Plans-Index)
