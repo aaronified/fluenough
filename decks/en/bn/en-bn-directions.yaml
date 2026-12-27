@@ -1,0 +1,253 @@
+schema: 1
+id: "en-bn-directions"
+kind: "layer"
+core: "en-directions"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "পথের দিশা"
+description: "রাস্তা জিজ্ঞেস করা আর বলার শব্দ: road, street, way, turn, straight, corner, signal, map, north, south, east আর west। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1901":
+    native: "রাস্তা"
+    notes:
+      "n1": "উচ্চারণ: রোড। by road মানে রাস্তা দিয়ে। on the road মানে রাস্তায়, বা সফরে।"
+    examples:
+      "The road is closed.":
+        native: "রাস্তাটা বন্ধ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "road": "রাস্তা"
+          "is": "আছে"
+          "closed": "বন্ধ"
+      "We go by road.":
+        native: "আমরা রাস্তা দিয়ে যাই।"
+        bases:
+          "We": "আমরা"
+          "go": "যাওয়া"
+          "by": "দিয়ে"
+          "road": "রাস্তা"
+  "en-1902":
+    native: "রাস্তা / গলি"
+    notes:
+      "n1": "উচ্চারণ: স্ট্রিট। street-এর 'str'-এর আগে স্বর যোগ কোরো না: 'স্ট্রিট'। street হলো শহরের সেই রাস্তা যার দুদিকে বাড়ি বা দোকান থাকে।"
+    examples:
+      "The street is busy.":
+        native: "রাস্তাটা ব্যস্ত।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "street": "রাস্তা / গলি"
+          "is": "আছে"
+          "busy": "ব্যস্ত"
+      "He lives on this street.":
+        native: "সে এই রাস্তায় থাকে।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "lives": "থাকে"
+          "on": "-তে"
+          "this": "এটা"
+          "street": "রাস্তা / গলি"
+  "en-1903":
+    native: "পথ / উপায়"
+    notes:
+      "n1": "উচ্চারণ: ওয়ে। the way to মানে কোনও জায়গার পথ। by the way মানে যাকগে, কথার ফাঁকে।"
+    examples:
+      "Which way is the station?":
+        native: "স্টেশন কোন দিকে?"
+        bases:
+          "Which": "কোনটা"
+          "way": "পথ / উপায়"
+          "is": "আছে"
+          "the": "নির্দিষ্ট (-টা)"
+          "station": "স্টেশন"
+      "Is this the way to the bank?":
+        native: "এটা কি ব্যাংকের পথ?"
+        bases:
+          "Is": "আছে"
+          "this": "এটা"
+          "the": "নির্দিষ্ট (-টা)"
+          "way": "পথ / উপায়"
+          "to": "-তে"
+          "bank": "ব্যাংক"
+  "en-1904":
+    native: "ঘোরা"
+    notes:
+      "n1": "উচ্চারণ: টার্ন। turn left আর turn right-এর আগে কোনও পূর্বসর্গ বসে না: turn left, to left নয়।"
+    examples:
+      "Turn right after the bank.":
+        native: "ব্যাংকের পরে ডান দিকে ঘোরো।"
+        bases:
+          "Turn": "ঘোরা"
+          "right": "ডান"
+          "after": "পরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "bank": "ব্যাংক"
+      "Turn at the second street.":
+        native: "দ্বিতীয় রাস্তায় ঘোরো।"
+        bases:
+          "Turn": "ঘোরা"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "second": "দ্বিতীয়"
+          "street": "রাস্তা / গলি"
+  "en-1905":
+    native: "সোজা"
+    notes:
+      "n1": "উচ্চারণ: স্ট্রেইট। straight মানে সোজা। strait (প্রণালী) আলাদা বানান আর মানে।"
+    examples:
+      "Go straight.":
+        native: "সোজা যাও।"
+        bases:
+          "Go": "যাওয়া"
+          "straight": "সোজা"
+      "Walk straight for two streets.":
+        native: "দুটো রাস্তা সোজা হাঁটো।"
+        bases:
+          "Walk": "হাঁটা"
+          "straight": "সোজা"
+          "for": "পর্যন্ত"
+          "two": "দুই"
+          "streets": "রাস্তা"
+  "en-1906":
+    native: "কোণ / মোড়"
+    notes:
+      "n1": "উচ্চারণ: কর্নার। at the corner মানে মোড়ে, রাস্তার বাঁকে। 'or'-এর ধ্বনি 'ও' আর 'অ'-র মাঝামাঝি।"
+    examples:
+      "The shop is at the corner.":
+        native: "দোকানটা কোণে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "shop": "দোকান"
+          "is": "আছে"
+          "at": "-তে"
+          "corner": "কোণ / মোড়"
+      "Meet me at the corner.":
+        native: "কোণে আমার সঙ্গে দেখা করো।"
+        bases:
+          "Meet": "দেখা করা"
+          "me": "আমাকে"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "corner": "কোণ / মোড়"
+  "en-1907":
+    native: "সিগন্যাল"
+    notes:
+      "n1": "উচ্চারণ: সিগন্যাল। signal-এ g-এর ধ্বনি পরিষ্কার: SIG-nəl। traffic signal মানে ট্রাফিকের লাল-সবুজ বাতি।"
+    examples:
+      "Stop at the signal.":
+        native: "সিগন্যালে থামো।"
+        bases:
+          "Stop": "থামো"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "signal": "সিগন্যাল"
+      "The signal is green.":
+        native: "সিগন্যাল সবুজ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "signal": "সিগন্যাল"
+          "is": "আছে"
+          "green": "সবুজ"
+  "en-1908":
+    native: "মানচিত্র"
+    notes:
+      "n1": "উচ্চারণ: ম্যাপ। map-এর a 'অ্যা'-র মতো: 'ম্যাপ', 'মেপ' নয়। of-এর সঙ্গে বসে: a map of the city।"
+    examples:
+      "I have a map of the city.":
+        native: "আমার কাছে শহরের মানচিত্র আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "a": "একটি"
+          "map": "মানচিত্র"
+          "of": "-র"
+          "the": "নির্দিষ্ট (-টা)"
+          "city": "শহর"
+      "The map shows the bank.":
+        native: "মানচিত্রে ব্যাংক দেখানো আছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "map": "মানচিত্র"
+          "shows": "দেখানো আছে"
+          "bank": "ব্যাংক"
+  "en-1909":
+    native: "উত্তর"
+    notes:
+      "n1": "উচ্চারণ: নর্থ। north-এর th-এর ধ্বনি জিভ দাঁতের ফাঁকে রেখে বলা হয়। in the north বলে।"
+    examples:
+      "The bus goes north.":
+        native: "বাসটা উত্তর দিকে যায়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bus": "বাস"
+          "goes": "যায়"
+          "north": "উত্তর"
+      "Delhi is in the north.":
+        native: "দিল্লি উত্তরে।"
+        bases:
+          "Delhi": "দিল্লি"
+          "is": "আছে"
+          "in": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "north": "উত্তর"
+  "en-1910":
+    native: "দক্ষিণ"
+    notes:
+      "n1": "উচ্চারণ: সাউথ। south-এর 'ou' 'আউ'-র মতো, 'ঔ' নয়। শেষেও th-এর ধ্বনি।"
+    examples:
+      "Turn south at the bridge.":
+        native: "সেতুতে দক্ষিণ দিকে ঘোরো।"
+        bases:
+          "Turn": "ঘোরা"
+          "south": "দক্ষিণ"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "bridge": "সেতু"
+      "The sea is in the south.":
+        native: "সাগর দক্ষিণে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "sea": "সাগর"
+          "is": "আছে"
+          "in": "-তে"
+          "south": "দক্ষিণ"
+  "en-1911":
+    native: "পূর্ব"
+    notes:
+      "n1": "উচ্চারণ: ইস্ট। east সেই দিক যেখানে সূর্য ওঠে। 'ea'-র ধ্বনি লম্বা 'ঈ'।"
+    examples:
+      "The sun rises in the east.":
+        native: "সূর্য পূর্বে ওঠে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "sun": "সূর্য"
+          "rises": "ওঠে"
+          "in": "-তে"
+          "east": "পূর্ব"
+      "We live east of the river.":
+        native: "আমরা নদীর পূর্বে থাকি।"
+        bases:
+          "We": "আমরা"
+          "live": "থাকা"
+          "east": "পূর্ব"
+          "of": "-র"
+          "the": "নির্দিষ্ট (-টা)"
+          "river": "নদী"
+  "en-1912":
+    native: "পশ্চিম"
+    notes:
+      "n1": "উচ্চারণ: ওয়েস্ট। west সেই দিক যেখানে সূর্য ডোবে। 'e' ছোট 'এ'।"
+    examples:
+      "The sun sets in the west.":
+        native: "সূর্য পশ্চিমে ডোবে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "sun": "সূর্য"
+          "sets": "ডোবে"
+          "in": "-তে"
+          "west": "পশ্চিম"
+      "Go west.":
+        native: "পশ্চিমে যাও।"
+        bases:
+          "Go": "যাওয়া"
+          "west": "পশ্চিম"

@@ -1,0 +1,253 @@
+schema: 1
+id: "en-hi-directions"
+kind: "layer"
+core: "en-directions"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "पथ की दिशा"
+description: "रास्ता पूछने और बताने के शब्द: road, street, way, turn, straight, corner, signal, map, north, south, east और west। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1901":
+    native: "सड़क"
+    notes:
+      "n1": "उच्चारण: रोड। by road का मतलब सड़क के रास्ते से। on the road का मतलब सड़क पर, या सफ़र में।"
+    examples:
+      "The road is closed.":
+        native: "सड़क बंद है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "road": "सड़क"
+          "is": "है"
+          "closed": "बंद"
+      "We go by road.":
+        native: "हम सड़क से जाते हैं।"
+        bases:
+          "We": "हम"
+          "go": "जाना"
+          "by": "से"
+          "road": "सड़क"
+  "en-1902":
+    native: "गली / सड़क"
+    notes:
+      "n1": "उच्चारण: स्ट्रीट। street में 'str' के पहले कोई स्वर न जोड़ें: 'स्ट्रीट'। street शहर की वह सड़क है जिसके दोनों ओर घर या दुकानें हों।"
+    examples:
+      "The street is busy.":
+        native: "गली में भीड़ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "street": "गली / सड़क"
+          "is": "है"
+          "busy": "व्यस्त"
+      "He lives on this street.":
+        native: "वह इस गली में रहता है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "lives": "रहता है"
+          "on": "पर"
+          "this": "यह"
+          "street": "गली / सड़क"
+  "en-1903":
+    native: "रास्ता / तरीका"
+    notes:
+      "n1": "उच्चारण: वे। the way to मतलब किसी जगह का रास्ता। by the way का मतलब वैसे, बात ही बात में।"
+    examples:
+      "Which way is the station?":
+        native: "स्टेशन किधर है?"
+        bases:
+          "Which": "कौन-सा"
+          "way": "रास्ता / तरीका"
+          "is": "है"
+          "the": "वह (ख़ास चीज़)"
+          "station": "स्टेशन"
+      "Is this the way to the bank?":
+        native: "क्या यह बैंक का रास्ता है?"
+        bases:
+          "Is": "है"
+          "this": "यह"
+          "the": "वह (ख़ास चीज़)"
+          "way": "रास्ता / तरीका"
+          "to": "की ओर"
+          "bank": "बैंक"
+  "en-1904":
+    native: "मुड़ना"
+    notes:
+      "n1": "उच्चारण: टर्न। turn left और turn right में left और right के पहले कोई पूर्वसर्ग नहीं आता: turn left, to left नहीं।"
+    examples:
+      "Turn right after the bank.":
+        native: "बैंक के बाद दाएँ मुड़ो।"
+        bases:
+          "Turn": "मुड़ना"
+          "right": "दायाँ"
+          "after": "के बाद"
+          "the": "वह (ख़ास चीज़)"
+          "bank": "बैंक"
+      "Turn at the second street.":
+        native: "दूसरी गली में मुड़ो।"
+        bases:
+          "Turn": "मुड़ना"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "second": "दूसरा"
+          "street": "गली / सड़क"
+  "en-1905":
+    native: "सीधा / सीधे"
+    notes:
+      "n1": "उच्चारण: स्ट्रेट। straight सीधा है। strait (जलडमरूमध्य) की spelling और मतलब अलग हैं।"
+    examples:
+      "Go straight.":
+        native: "सीधे जाओ।"
+        bases:
+          "Go": "जाना"
+          "straight": "सीधा / सीधे"
+      "Walk straight for two streets.":
+        native: "दो गलियों तक सीधे चलो।"
+        bases:
+          "Walk": "चलना"
+          "straight": "सीधा / सीधे"
+          "for": "तक"
+          "two": "दो"
+          "streets": "गलियाँ"
+  "en-1906":
+    native: "कोना / नुक्कड़"
+    notes:
+      "n1": "उच्चारण: कॉर्नर। at the corner का मतलब नुक्कड़ पर, गली या सड़क के मोड़ पर। 'or' की आवाज़ 'ओ' और 'अ' के बीच।"
+    examples:
+      "The shop is at the corner.":
+        native: "दुकान कोने पर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "shop": "दुकान"
+          "is": "है"
+          "at": "पर"
+          "corner": "कोना / नुक्कड़"
+      "Meet me at the corner.":
+        native: "कोने पर मुझसे मिलो।"
+        bases:
+          "Meet": "मिलना"
+          "me": "मुझे"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "corner": "कोना / नुक्कड़"
+  "en-1907":
+    native: "सिग्नल / बत्ती"
+    notes:
+      "n1": "उच्चारण: सिग्नल। signal में g की आवाज़ साफ़ है: SIG-nəl। traffic signal ट्रैफ़िक की लाल-हरी बत्ती है।"
+    examples:
+      "Stop at the signal.":
+        native: "सिग्नल पर रुको।"
+        bases:
+          "Stop": "रुको"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "signal": "सिग्नल / बत्ती"
+      "The signal is green.":
+        native: "सिग्नल हरा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "signal": "सिग्नल / बत्ती"
+          "is": "है"
+          "green": "हरा"
+  "en-1908":
+    native: "नक़्शा"
+    notes:
+      "n1": "उच्चारण: मैप। map का a 'ऐ' जैसा है: 'मैप', 'मेप' नहीं। of के साथ आता है: a map of the city।"
+    examples:
+      "I have a map of the city.":
+        native: "मेरे पास शहर का नक़्शा है।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "a": "एक (कोई)"
+          "map": "नक़्शा"
+          "of": "का"
+          "the": "वह (ख़ास चीज़)"
+          "city": "शहर"
+      "The map shows the bank.":
+        native: "नक़्शे में बैंक दिखा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "map": "नक़्शा"
+          "shows": "दिखा है"
+          "bank": "बैंक"
+  "en-1909":
+    native: "उत्तर"
+    notes:
+      "n1": "उच्चारण: नॉर्थ। north के बाद th की आवाज़ जीभ दाँतों के बीच रखकर बोली जाती है। in the north बोलते हैं।"
+    examples:
+      "The bus goes north.":
+        native: "बस उत्तर की ओर जाती है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bus": "बस"
+          "goes": "जाती है"
+          "north": "उत्तर"
+      "Delhi is in the north.":
+        native: "दिल्ली उत्तर में है।"
+        bases:
+          "Delhi": "दिल्ली"
+          "is": "है"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "north": "उत्तर"
+  "en-1910":
+    native: "दक्षिण"
+    notes:
+      "n1": "उच्चारण: साउथ। south का 'ou' 'आउ' जैसा है, 'औ' नहीं। south के अंत में भी th की आवाज़ है।"
+    examples:
+      "Turn south at the bridge.":
+        native: "पुल पर दक्षिण की ओर मुड़ो।"
+        bases:
+          "Turn": "मुड़ना"
+          "south": "दक्षिण"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "bridge": "पुल"
+      "The sea is in the south.":
+        native: "समुद्र दक्षिण में है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "sea": "समुद्र"
+          "is": "है"
+          "in": "में"
+          "south": "दक्षिण"
+  "en-1911":
+    native: "पूर्व"
+    notes:
+      "n1": "उच्चारण: ईस्ट। east वह दिशा है जहाँ सूरज उगता है। 'ea' की आवाज़ लंबी 'ई' है।"
+    examples:
+      "The sun rises in the east.":
+        native: "सूरज पूर्व में उगता है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "sun": "सूरज"
+          "rises": "उगता है"
+          "in": "में"
+          "east": "पूर्व"
+      "We live east of the river.":
+        native: "हम नदी के पूर्व में रहते हैं।"
+        bases:
+          "We": "हम"
+          "live": "रहना"
+          "east": "पूर्व"
+          "of": "का"
+          "the": "वह (ख़ास चीज़)"
+          "river": "नदी"
+  "en-1912":
+    native: "पश्चिम"
+    notes:
+      "n1": "उच्चारण: वेस्ट। west वह दिशा है जहाँ सूरज डूबता है। 'e' छोटा 'ए' है, जैसे west में।"
+    examples:
+      "The sun sets in the west.":
+        native: "सूरज पश्चिम में डूबता है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "sun": "सूरज"
+          "sets": "डूबता है"
+          "in": "में"
+          "west": "पश्चिम"
+      "Go west.":
+        native: "पश्चिम जाओ।"
+        bases:
+          "Go": "जाना"
+          "west": "पश्चिम"
