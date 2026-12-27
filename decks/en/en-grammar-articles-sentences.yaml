@@ -1,0 +1,188 @@
+# English sentences for the articles a, an, the and the plural: each sentence
+# uses one of the twelve nouns of en-grammar-articles and words of the first
+# words and phrasebook. Two confusables per sentence: wrong words a learner might
+# choose, and why each is wrong here. IPA: Wiktionary broad forms, joined.
+schema: 1
+id: "en-grammar-articles-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "en-4101"
+    target: "This is a house."
+    ipa: "ðɪs ɪz ə haʊs"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "house", base: "house" }]
+    confusables:
+      - { id: "c1", word: "an", kind: "word" }
+      - { id: "c2", word: "the", kind: "word" }
+  - id: "en-4102"
+    target: "This is an uncle."
+    ipa: "ðɪs ɪz ən ˈʌŋkl̩"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "an", base: "a" }, { word: "uncle", base: "uncle" }]
+    confusables:
+      - { id: "c1", word: "a", kind: "word" }
+      - { id: "c2", word: "the", kind: "word" }
+  - id: "en-4103"
+    target: "They are big houses."
+    ipa: "ðeɪ ɑː bɪɡ ˈhaʊzɪz"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "They", base: "they" }, { word: "are", base: "be" }, { word: "big", base: "big" }, { word: "houses", base: "house" }]
+    confusables:
+      - { id: "c1", word: "a", kind: "word" }
+      - { id: "c2", word: "house", kind: "word" }
+  - id: "en-4104"
+    target: "I have a child."
+    ipa: "aɪ hæv ə tʃaɪld"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "child", base: "child" }]
+    confusables:
+      - { id: "c1", word: "an", kind: "word" }
+      - { id: "c2", word: "children", kind: "word" }
+  - id: "en-4105"
+    target: "I have two children."
+    ipa: "aɪ hæv tuː ˈtʃɪldɹən"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "two", base: "two" }, { word: "children", base: "child" }]
+    confusables:
+      - { id: "c1", word: "a", kind: "word" }
+      - { id: "c2", word: "the", kind: "word" }
+  - id: "en-4106"
+    target: "The woman is my aunt."
+    ipa: "ðə ˈwʊmən ɪz maɪ ɑːnt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "The", base: "the" }, { word: "woman", base: "woman" }, { word: "is", base: "be" }, { word: "my", base: "I" }, { word: "aunt", base: "aunt" }]
+    confusables:
+      - { id: "c1", word: "a", kind: "word" }
+      - { id: "c2", word: "an", kind: "word" }
+  - id: "en-4107"
+    target: "The baby is small."
+    ipa: "ðə ˈbeɪbi ɪz smɔːl"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "The", base: "the" }, { word: "baby", base: "baby" }, { word: "is", base: "be" }, { word: "small", base: "small" }]
+    confusables:
+      - { id: "c1", word: "a", kind: "word" }
+      - { id: "c2", word: "an", kind: "word" }
+  - id: "en-4108"
+    target: "My friend is nice."
+    ipa: "maɪ fɹɛnd ɪz naɪs"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "My", base: "I" }, { word: "friend", base: "friend" }, { word: "is", base: "be" }, { word: "nice", base: "nice" }]
+    confusables:
+      - { id: "c1", word: "a", kind: "word" }
+      - { id: "c2", word: "the", kind: "word" }
+  - id: "en-4109"
+    target: "Is this your family?"
+    ipa: "ɪz ðɪs jɔː ˈfæmɪli"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Is", base: "be" }, { word: "this", base: "this" }, { word: "your", base: "you" }, { word: "family", base: "family" }]
+    confusables:
+      - { id: "c1", word: "are", kind: "word" }
+      - { id: "c2", word: "a", kind: "word" }
+  - id: "en-4110"
+    target: "Do you have a family?"
+    ipa: "duː juː hæv ə ˈfæmɪli"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Do", base: "do" }, { word: "you", base: "you" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "family", base: "family" }]
+    confusables:
+      - { id: "c1", word: "the", kind: "word" }
+      - { id: "c2", word: "has", kind: "word" }
+  - id: "en-4111"
+    target: "She is a girl."
+    ipa: "ʃiː ɪz ə ˈɡɜːl"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "girl", base: "girl" }]
+    confusables:
+      - { id: "c1", word: "an", kind: "word" }
+      - { id: "c2", word: "the", kind: "word" }
+  - id: "en-4112"
+    target: "He is the boy."
+    ipa: "hiː ɪz ðə bɔɪ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "the", base: "the" }, { word: "boy", base: "boy" }]
+    confusables:
+      - { id: "c1", word: "a", kind: "word" }
+      - { id: "c2", word: "boys", kind: "word" }
+  - id: "en-4113"
+    target: "The men are here."
+    ipa: "ðə mɛn ɑː hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "The", base: "the" }, { word: "men", base: "man" }, { word: "are", base: "be" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "a", kind: "word" }
+      - { id: "c2", word: "man", kind: "word" }
+  - id: "en-4114"
+    target: "Two women are here."
+    ipa: "tuː ˈwɪmɪn ɑː hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Two", base: "two" }, { word: "women", base: "woman" }, { word: "are", base: "be" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "a", kind: "word" }
+      - { id: "c2", word: "woman", kind: "word" }
+  - id: "en-4115"
+    target: "The people are friends."
+    ipa: "ðə ˈpiːpəl ɑː fɹɛndz"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "The", base: "the" }, { word: "people", base: "people" }, { word: "are", base: "be" }, { word: "friends", base: "friend" }]
+    confusables:
+      - { id: "c1", word: "a", kind: "word" }
+      - { id: "c2", word: "person", kind: "word" }
+  - id: "en-4116"
+    target: "I know a person here."
+    ipa: "aɪ nəʊ ə ˈpɜːsən hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "know", base: "know" }, { word: "a", base: "a" }, { word: "person", base: "person" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "an", kind: "word" }
+      - { id: "c2", word: "the", kind: "word" }
