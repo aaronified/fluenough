@@ -1,0 +1,98 @@
+schema: 1
+id: "en-sound-differences"
+part: "core"
+kind: "grammar"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["first", "second"]
+  entries:
+    - lemma: "v and w"
+      key: "v-w"
+      forms:
+        "first": "vet"
+        "second": "wet"
+      ipas:
+        "first": "vɛt"
+        "second": "wɛt"
+    - lemma: "p and f"
+      key: "p-f"
+      forms:
+        "first": "pan"
+        "second": "fan"
+      ipas:
+        "first": "pæn"
+        "second": "fæn"
+    - lemma: "z and j"
+      key: "z-j"
+      forms:
+        "first": "zip"
+        "second": "gyp"
+      ipas:
+        "first": "zɪp"
+        "second": "dʒɪp"
+    - lemma: "s and sh"
+      key: "s-sh"
+      forms:
+        "first": "sip"
+        "second": "ship"
+      ipas:
+        "first": "sɪp"
+        "second": "ʃɪp"
+    - lemma: "short i and long ee"
+      key: "short-long-i"
+      forms:
+        "first": "ship"
+        "second": "sheep"
+      ipas:
+        "first": "ʃɪp"
+        "second": "ʃiːp"
+    - lemma: "short u and long oo"
+      key: "short-long-u"
+      forms:
+        "first": "full"
+        "second": "fool"
+      ipas:
+        "first": "fʊl"
+        "second": "fuːl"
+    - lemma: "e and a"
+      key: "e-a"
+      forms:
+        "first": "bed"
+        "second": "bad"
+      ipas:
+        "first": "bɛd"
+        "second": "bæd"
+    - lemma: "o in cot and caught"
+      key: "o"
+      forms:
+        "first": "cot"
+        "second": "caught"
+      ipas:
+        "first": "kɒt"
+        "second": "kɔːt"
+    - lemma: "t and th"
+      key: "t-th"
+      forms:
+        "first": "tin"
+        "second": "thin"
+      ipas:
+        "first": "tɪn"
+        "second": "θɪn"
+    - lemma: "d and th"
+      key: "d-th"
+      forms:
+        "first": "den"
+        "second": "then"
+      ipas:
+        "first": "dɛn"
+        "second": "ðɛn"
+    - lemma: "school and cool"
+      key: "sk"
+      forms:
+        "first": "school"
+        "second": "cool"
+      ipas:
+        "first": "skuːl"
+        "second": "kuːl"

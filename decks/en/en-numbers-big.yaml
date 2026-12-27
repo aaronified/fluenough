@@ -1,0 +1,158 @@
+# Bigger English numbers: thirty to ninety, hundred, thousand, lakh, crore,
+# million, and last. Each card gives the sound in the learner's script and one
+# teaching point.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary
+# entries; a sentence's is its words' joined, with the weak forms of a, the
+# and to.
+schema: 1
+id: "en-numbers-big"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "numbers-big"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-1501"
+    target: "thirty"
+    ipa: "ˈθɜːti"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am thirty years old.", ipa: "aɪ æm ˈθɜːti jɪəz əʊld", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "thirty", base: "thirty" }, { word: "years", base: "year" }, { word: "old", base: "old" }] }
+      - { target: "The bus costs thirty rupees.", ipa: "ðə bʌs ˈkɒsts ˈθɜːti ruːˈpiːz", bases: [{ word: "The", base: "the" }, { word: "bus", base: "bus" }, { word: "costs", base: "cost" }, { word: "thirty", base: "thirty" }, { word: "rupees", base: "rupee" }] }
+  - id: "en-1502"
+    target: "forty"
+    ipa: "ˈfɔːti"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "There are forty students.", ipa: "ðɛə ɑː ˈfɔːti ˈstjuːdnts", bases: [{ word: "There", base: "there" }, { word: "are", base: "be" }, { word: "forty", base: "forty" }, { word: "students", base: "student" }] }
+      - { target: "Forty rupees, please.", ipa: "ˈfɔːti ruːˈpiːz pliːz", bases: [{ word: "Forty", base: "forty" }, { word: "rupees", base: "rupee" }, { word: "please", base: "please" }] }
+  - id: "en-1503"
+    target: "fifty"
+    ipa: "ˈfɪfti"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have fifty rupees.", ipa: "aɪ hæv ˈfɪfti ruːˈpiːz", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "fifty", base: "fifty" }, { word: "rupees", base: "rupee" }] }
+      - { target: "Fifty people came.", ipa: "ˈfɪfti ˈpiːpəl keɪm", bases: [{ word: "Fifty", base: "fifty" }, { word: "people", base: "person" }, { word: "came", base: "come" }] }
+  - id: "en-1504"
+    target: "sixty"
+    ipa: "ˈsɪksti"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My grandfather is sixty.", ipa: "maɪ ˈɡɹændˌfɑːðə ɪz ˈsɪksti", bases: [{ word: "My", base: "my" }, { word: "grandfather", base: "grandfather" }, { word: "is", base: "be" }, { word: "sixty", base: "sixty" }] }
+      - { target: "An hour has sixty minutes.", ipa: "ən aʊə hæz ˈsɪksti ˈmɪnɪts", bases: [{ word: "An", base: "a" }, { word: "hour", base: "hour" }, { word: "has", base: "have" }, { word: "sixty", base: "sixty" }, { word: "minutes", base: "minute" }] }
+  - id: "en-1505"
+    target: "seventy"
+    ipa: "ˈsɛvənti"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "She is seventy years old.", ipa: "ʃiː ɪz ˈsɛvənti jɪəz əʊld", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "seventy", base: "seventy" }, { word: "years", base: "year" }, { word: "old", base: "old" }] }
+      - { target: "Seventy rupees for this.", ipa: "ˈsɛvənti ruːˈpiːz fə ðɪs", bases: [{ word: "Seventy", base: "seventy" }, { word: "rupees", base: "rupee" }, { word: "for", base: "for" }, { word: "this", base: "this" }] }
+  - id: "en-1506"
+    target: "eighty"
+    ipa: "ˈeɪti"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My grandmother is eighty.", ipa: "maɪ ˈɡɹændˌmʌðə ɪz ˈeɪti", bases: [{ word: "My", base: "my" }, { word: "grandmother", base: "grandmother" }, { word: "is", base: "be" }, { word: "eighty", base: "eighty" }] }
+      - { target: "Eighty people came.", ipa: "ˈeɪti ˈpiːpəl keɪm", bases: [{ word: "Eighty", base: "eighty" }, { word: "people", base: "person" }, { word: "came", base: "come" }] }
+  - id: "en-1507"
+    target: "ninety"
+    ipa: "ˈnaɪnti"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The price is ninety rupees.", ipa: "ðə ˈpɹaɪs ɪz ˈnaɪnti ruːˈpiːz", bases: [{ word: "The", base: "the" }, { word: "price", base: "price" }, { word: "is", base: "be" }, { word: "ninety", base: "ninety" }, { word: "rupees", base: "rupee" }] }
+      - { target: "The train is ninety minutes late.", ipa: "ðə tɹeɪn ɪz ˈnaɪnti ˈmɪnɪts leɪt", bases: [{ word: "The", base: "the" }, { word: "train", base: "train" }, { word: "is", base: "be" }, { word: "ninety", base: "ninety" }, { word: "minutes", base: "minute" }, { word: "late", base: "late" }] }
+  - id: "en-1508"
+    target: "hundred"
+    ipa: "ˈhʌndɹəd"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Two hundred rupees.", ipa: "tuː ˈhʌndɹəd ruːˈpiːz", bases: [{ word: "Two", base: "two" }, { word: "hundred", base: "hundred" }, { word: "rupees", base: "rupee" }] }
+      - { target: "There are a hundred people.", ipa: "ðɛə ɑː ə ˈhʌndɹəd ˈpiːpəl", bases: [{ word: "There", base: "there" }, { word: "are", base: "be" }, { word: "a", base: "a" }, { word: "hundred", base: "hundred" }, { word: "people", base: "person" }] }
+  - id: "en-1509"
+    target: "thousand"
+    ipa: "ˈθaʊzənd"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Two thousand rupees.", ipa: "tuː ˈθaʊzənd ruːˈpiːz", bases: [{ word: "Two", base: "two" }, { word: "thousand", base: "thousand" }, { word: "rupees", base: "rupee" }] }
+      - { target: "The bag costs a thousand.", ipa: "ðə bæɡ ˈkɒsts ə ˈθaʊzənd", bases: [{ word: "The", base: "the" }, { word: "bag", base: "bag" }, { word: "costs", base: "cost" }, { word: "a", base: "a" }, { word: "thousand", base: "thousand" }] }
+  - id: "en-1510"
+    target: "lakh"
+    ipa: "lɑk"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "One lakh people live here.", ipa: "wʌn lɑk ˈpiːpəl lɪv hɪə", bases: [{ word: "One", base: "one" }, { word: "lakh", base: "lakh" }, { word: "people", base: "person" }, { word: "live", base: "live" }, { word: "here", base: "here" }] }
+      - { target: "A lakh is a hundred thousand.", ipa: "ə lɑk ɪz ə ˈhʌndɹəd ˈθaʊzənd", bases: [{ word: "A", base: "a" }, { word: "lakh", base: "lakh" }, { word: "is", base: "be" }, { word: "hundred", base: "hundred" }, { word: "thousand", base: "thousand" }] }
+  - id: "en-1511"
+    target: "crore"
+    ipa: "kɹɔː"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "One crore is ten million.", ipa: "wʌn kɹɔː ɪz tɛn ˈmɪljən", bases: [{ word: "One", base: "one" }, { word: "crore", base: "crore" }, { word: "is", base: "be" }, { word: "ten", base: "ten" }, { word: "million", base: "million" }] }
+      - { target: "He earns two crore.", ipa: "hiː ɜːnz tuː kɹɔː", bases: [{ word: "He", base: "he" }, { word: "earns", base: "earn" }, { word: "two", base: "two" }, { word: "crore", base: "crore" }] }
+  - id: "en-1512"
+    target: "million"
+    ipa: "ˈmɪljən"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "A million people came.", ipa: "ə ˈmɪljən ˈpiːpəl keɪm", bases: [{ word: "A", base: "a" }, { word: "million", base: "million" }, { word: "people", base: "person" }, { word: "came", base: "come" }] }
+      - { target: "Two million rupees.", ipa: "tuː ˈmɪljən ruːˈpiːz", bases: [{ word: "Two", base: "two" }, { word: "million", base: "million" }, { word: "rupees", base: "rupee" }] }
+  - id: "en-1513"
+    target: "last"
+    ipa: "lɑːst"
+    pos: "adj"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Last week was hot.", ipa: "lɑːst wiːk wɒz hɒt", bases: [{ word: "Last", base: "last" }, { word: "week", base: "week" }, { word: "was", base: "be" }, { word: "hot", base: "hot" }] }
+      - { target: "This is the last bus.", ipa: "ðɪs ɪz ðə lɑːst bʌs", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "the", base: "the" }, { word: "last", base: "last" }, { word: "bus", base: "bus" }] }

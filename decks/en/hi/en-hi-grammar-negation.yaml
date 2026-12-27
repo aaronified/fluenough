@@ -1,0 +1,29 @@
+schema: 1
+id: "en-hi-grammar-negation"
+kind: "layer"
+core: "en-grammar-negation"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "नकारात्मक वाक्य"
+description: "बारह क्रियाएँ, हर एक के साथ दो नकारात्मक वाक्य: I, you, we, they के साथ और he, she, it के साथ। हर वाक्य का अर्थ हिंदी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "नकारात्मक वाक्य"
+  slot_name: "स्थिति"
+  slots:
+    "I / you / we / they": "I, you, we, they के साथ: don't"
+    "he / she / it": "he, she, it के साथ: doesn't"
+  entries:
+    "go": "जाना। I don't go: मैं नहीं जाता। He doesn't go: वह नहीं जाता।"
+    "come": "आना। I don't come: मैं नहीं आता। He doesn't come: वह नहीं आता।"
+    "eat": "खाना। I don't eat: मैं नहीं खाता। He doesn't eat: वह नहीं खाता।"
+    "drink": "पीना। I don't drink: मैं नहीं पीता। He doesn't drink: वह नहीं पीता।"
+    "read": "पढ़ना। I don't read: मैं नहीं पढ़ता। He doesn't read: वह नहीं पढ़ता।"
+    "like": "पसंद करना। I don't like it: मुझे यह पसंद नहीं। He doesn't like it: उसे यह पसंद नहीं।"
+    "want": "चाहना। I don't want it: मुझे यह नहीं चाहिए। He doesn't want it: उसे यह नहीं चाहिए।"
+    "know": "जानना। I don't know: मुझे नहीं पता। He doesn't know: उसे नहीं पता।"
+    "speak": "बोलना। I don't speak: मैं नहीं बोलता। He doesn't speak: वह नहीं बोलता।"
+    "play": "खेलना। I don't play: मैं नहीं खेलता। He doesn't play: वह नहीं खेलता।"
+    "sleep": "सोना। I don't sleep: मैं नहीं सोता। He doesn't sleep: वह नहीं सोता।"
+    "write": "लिखना। I don't write: मैं नहीं लिखता। He doesn't write: वह नहीं लिखता।"
+  notes: "I, you, we और they के साथ don't आता है। He, she और it के साथ doesn't आता है, और क्रिया अपने मूल रूप में रहती है: He doesn't go, goes नहीं। हिंदी में 'नहीं' एक ही रहता है, पर अंग्रेज़ी में सहायक शब्द बदलता है।"
