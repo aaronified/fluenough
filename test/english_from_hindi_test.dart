@@ -481,8 +481,13 @@ void main() {
 
     expect(state.standingOf(bengali).practised, practised);
     expect(state.lockedKeys(bengali), isEmpty);
+    expect(state.reviewerLanguages().known, isNot(contains('bn')));
+    expect(state.factLanguageChoices, isNot(contains('bn')));
 
     state.stopLearning(bengali);
+
+    expect(state.reviewerLanguages().known, contains('bn'));
+    expect(state.factLanguageChoices, contains('bn'));
 
     expect(state.standingOf(bengali).practised, isEmpty);
     expect(state.standingOf(bengali).level(_speak), SkillLevel.well);
@@ -670,6 +675,44 @@ void main() {
       ..leaveApp();
 
     expect(setup.needsLevel, isNull);
+  });
+
+  for (final first in const <String>['gu', 'hi']) {
+    test('set up in $first without saying English, then again in English: '
+        'English is known, and stays known when the app leaves it', () async {
+      final (state, setup) = await setUpIn(first);
+      setup.save();
+
+      SetupAnswers(state, redo: true)
+        ..begin(pickerSpokenList)
+        ..chooseApp('en')
+        ..leaveApp()
+        ..saveChanges();
+      state.settings.appLocale = const Locale('gu');
+
+      expect(state.skillsOf(language('en')), englishKnownByDefault());
+      expect(state.reviewerLanguages().known, contains('en'));
+      expect(state.reviewerLanguages().readsScript['en'], isTrue);
+    });
+  }
+
+  test("the app's language counts as known for reviews and facts once the app "
+      'is switched to it, with nothing saved for it', () {
+    final state = stateWith('gu');
+    state.settings
+      ..spokenLanguages = <String>['gu', 'en']
+      ..scriptsRead = <String, bool>{'gu': true, 'en': true}
+      ..reviewPairs = <String>{'en/bn'};
+    expect(state.reviewsLanguage('en'), isFalse);
+
+    state.settings.appLocale = const Locale('bn');
+
+    expect(state.reviewsLanguage('en'), isTrue);
+    expect(state.factLanguageChoices, <String>['gu', 'en', 'bn']);
+    expect(state.settings.spokenLanguages, <String>['gu', 'en']);
+    expect(state.settings.languageSkillsOf('bn'), isNull);
+    expect(state.settings.languageLevelsOf('bn'), isNull);
+    expect(state.settings.scriptsRead, <String, bool>{'gu': true, 'en': true});
   });
 
   test('an English course picked before the app was changed to English is '

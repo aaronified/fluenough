@@ -99,6 +99,35 @@ extension LanguageSkillsOnState on AppState {
   bool isWhollyLocked(SpokenLanguage language) =>
       language.code == appLanguageCode && language.scripts.length < 2;
 
+  /// Whether the app's language counts as known where the languages known are
+  /// read, for reviews and facts: its sliders are locked, so it cannot be said
+  /// there, and switching the app records nothing. Nothing is saved for it.
+  /// Not while a course practises it in its own script, which is not locked
+  /// ([lockedKeys]).
+  bool get appLanguageKnown {
+    final app = appLanguageCode;
+    if (!learningCodes.contains(app)) return true;
+    final skills = LanguageSkills.fromStored(
+      settings.languageSkillsOf(app) ?? const <String, String>{},
+    );
+    // A course that only the older lists hold practises its speech.
+    return skills.anyLearn &&
+        lockedSkills(
+          app,
+          app,
+        ).every((key) => skills.stateOf(key) != SkillState.learn);
+  }
+
+  /// The languages the learner knows, by code, in their order, with the app's
+  /// last where it is not among them ([appLanguageKnown]).
+  List<String> get knownLanguages {
+    final spoken = settings.spokenLanguages;
+    final app = appLanguageCode;
+    return spoken.contains(app) || !appLanguageKnown
+        ? spoken
+        : <String>[...spoken, app];
+  }
+
   /// [language]'s skills as they are shown: what the learner said of them
   /// ([_savedSkills]), with the locked ones ([lockedKeys]) known whatever
   /// was said.
@@ -477,7 +506,8 @@ extension LanguageSkillsOnState on AppState {
   }
 
   /// Saves [next] as [language]'s skills and brings the older lists in step.
-  /// The [locked] skills keep what was stored of them, where anything was.
+  /// The [locked] skills keep what was stored of them, where the entry holds
+  /// anything: an empty one, never said or taken out, says nothing of them.
   void _applyLists(
     SpokenLanguage language,
     LanguageSkills next,
@@ -485,7 +515,8 @@ extension LanguageSkillsOnState on AppState {
   ) {
     final code = language.code;
     var stored = next;
-    if (settings.languageSkillsOf(code) case final saved?) {
+    if (settings.languageSkillsOf(code) case final saved?
+        when saved.isNotEmpty) {
       final said = LanguageSkills.fromStored(saved);
       for (final key in locked) {
         stored = stored.withState(key, said.stateOf(key));
@@ -561,14 +592,20 @@ extension LanguageSkillsOnState on AppState {
   /// and read and write in at least one script (owner, 2026-11-05): a language
   /// with skills set on the Languages page that does not have all of those
   /// is not known here, even when it is in the older spoken list. A language
-  /// with no skills set there is read from the older lists, as before.
-  ReviewerLanguages reviewerLanguages() => ReviewerLanguages(
-    known: <String>{
-      for (final code in settings.spokenLanguages)
-        if (_knowsFully(code)) code,
-    },
-    readsScript: settings.scriptsRead,
-  );
+  /// with no skills set there is read from the older lists, as before. The
+  /// app's language is known, its own script read, whatever is saved of it
+  /// ([appLanguageKnown]).
+  ReviewerLanguages reviewerLanguages() {
+    final app = appLanguageKnown ? appLanguageCode : null;
+    return ReviewerLanguages(
+      known: <String>{
+        for (final code in settings.spokenLanguages)
+          if (_knowsFully(code)) code,
+        ?app,
+      },
+      readsScript: <String, bool>{...settings.scriptsRead, ?app: true},
+    );
+  }
 
   bool _knowsFully(String code) {
     final stored = settings.languageSkillsOf(code);

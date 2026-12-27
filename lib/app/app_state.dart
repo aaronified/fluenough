@@ -1413,13 +1413,13 @@ class AppState extends ChangeNotifier {
   }
 
   /// The facts that name [card], in [language]'s facts file, for the
-  /// languages the learner speaks, each with its text in them, best known
+  /// languages the learner knows, each with its text in them, best known
   /// first (#546): what the Facts section at the end of a card's sheet
   /// lists. Empty when none names the card.
   List<CardFact> factsNaming(Card card, LanguageInfo language) {
     final file = _filesOf(language.code).facts[language.code];
     if (file == null) return const <CardFact>[];
-    final spoken = settings.spokenLanguages;
+    final spoken = factLanguageChoices;
     return <CardFact>[
       for (final fact in factsNamingCard(file.facts, card.id, spoken: spoken))
         (fact: fact, texts: factTexts(fact, spoken)),
@@ -1431,8 +1431,8 @@ class AppState extends ChangeNotifier {
       _filesOf(language).situations[language];
 
   /// The languages Today's fact can be shown in (#926): those the learner
-  /// knows, in their order.
-  List<String> get factLanguageChoices => settings.spokenLanguages;
+  /// knows, in their order, the app's among them ([knownLanguages]).
+  List<String> get factLanguageChoices => knownLanguages;
 
   /// Those of [factLanguageChoices] whose box is checked.
   Set<String> get factLanguagesChecked =>
@@ -1449,11 +1449,11 @@ class AppState extends ChangeNotifier {
   }
 
   /// Today's fact for each language the profile learns that has facts
-  /// (#48), with its text in each language the learner speaks, best known
+  /// (#48), with its text in each language the learner knows, best known
   /// first. Choosing one records it as shown today, after this call, so
   /// that it stays today's fact.
   List<TodayFact> todaysFacts() {
-    final spoken = settings.spokenLanguages;
+    final spoken = factLanguageChoices;
     final learned = <String, LanguageInfo>{
       for (final entry in profileDecks) entry.language.code: entry.language,
     };

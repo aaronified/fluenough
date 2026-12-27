@@ -214,6 +214,9 @@ As built (decided in the app pull request, the owner can change any of them):
   was already saved of those skills is shown as known and not written over, and
   shows again with the app in another language. This holds for English with the
   app in English too; the Latin script of another course is not locked.
+- **Reviews and facts** count the app's language, its own script read, as
+  known, though nothing is saved for it: its sliders cannot be moved to say so.
+  Not while a course practises it in that script.
 - **Setup's app-language card** no longer says "We start at I get by. Tap to
   change.": nothing on it can be changed.
 - **A course already going** in the language the app is changed to is left as
