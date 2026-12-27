@@ -1,0 +1,138 @@
+schema: 1
+id: "en-hi-grammar-be-and-have-sentences"
+kind: "layer"
+core: "en-grammar-be-and-have-sentences"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "होना और पास होना: वाक्य"
+description: "होना (am, is, are) और पास होना (have, has) के सोलह वाक्य, हर एक के साथ दो ग़लत शब्द और उनकी वजह। हर वाक्य का उच्चारण IPA में है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "en-4001":
+    native: "मैं ठीक हूँ।"
+    notes:
+      "n1": "I के साथ हमेशा am आता है: I am, you are, he is।"
+    confusables:
+      "c1": { why: "are आप, हम और वे के साथ आता है, I के साथ नहीं।" }
+      "c2": { why: "is वह, यह के साथ आता है, I के साथ नहीं।" }
+    bases: {"I": "मैं", "am": "हूँ", "fine": "ठीक"}
+  "en-4002":
+    native: "आप यहाँ हैं।"
+    notes:
+      "n1": "you के साथ are आता है, चाहे एक व्यक्ति हो या कई।"
+    confusables:
+      "c1": { why: "am सिर्फ़ I के साथ आता है।" }
+      "c2": { why: "is वह, यह के साथ आता है, you के साथ नहीं।" }
+    bases: {"You": "आप", "are": "हैं", "here": "यहाँ"}
+  "en-4003":
+    native: "वह यहाँ है।"
+    notes:
+      "n1": "he, she, it के साथ is आता है।"
+    confusables:
+      "c1": { why: "are आप, हम और वे के साथ आता है, he के साथ नहीं।" }
+      "c2": { why: "am सिर्फ़ I के साथ आता है।" }
+    bases: {"He": "वह (पुरुष)", "is": "है", "here": "यहाँ"}
+  "en-4004":
+    native: "यह अच्छा है।"
+    notes:
+      "n1": "it भी he और she की तरह है: is।"
+    confusables:
+      "c1": { why: "are it के साथ नहीं आता।" }
+      "c2": { why: "am सिर्फ़ I के साथ आता है।" }
+    bases: {"It": "यह", "is": "है", "good": "अच्छा"}
+  "en-4005":
+    native: "हम यहाँ हैं।"
+    notes:
+      "n1": "we के साथ are आता है।"
+    confusables:
+      "c1": { why: "is he, she, it के साथ आता है, we के साथ नहीं।" }
+      "c2": { why: "am सिर्फ़ I के साथ आता है।" }
+    bases: {"We": "हम", "are": "हैं", "here": "यहाँ"}
+  "en-4006":
+    native: "वे वहाँ हैं।"
+    notes:
+      "n1": "they के साथ are आता है, जैसे we के साथ।"
+    confusables:
+      "c1": { why: "is they के साथ नहीं आता।" }
+      "c2": { why: "has पास होने वाली क्रिया (have) का रूप है, होने वाली (be) का नहीं।" }
+    bases: {"They": "वे", "are": "हैं", "there": "वहाँ"}
+  "en-4007":
+    native: "क्या आप ठीक हैं?"
+    notes:
+      "n1": "सवाल में क्रिया कर्ता से पहले आती है: Are you...? Is he...?"
+    confusables:
+      "c1": { why: "is he, she, it के साथ है; you के साथ are।" }
+      "c2": { why: "am सिर्फ़ I के साथ आता है।" }
+    bases: {"Are": "हैं", "you": "आप", "fine": "ठीक"}
+  "en-4008":
+    native: "क्या वह यहाँ है?"
+    notes:
+      "n1": "he के साथ सवाल में is कर्ता से पहले आता है।"
+    confusables:
+      "c1": { why: "are you, we, they के साथ आता है।" }
+      "c2": { why: "am सिर्फ़ I के साथ आता है।" }
+    bases: {"Is": "है", "he": "वह (पुरुष)", "here": "यहाँ"}
+  "en-4009":
+    native: "क्या मैं यहाँ हूँ?"
+    notes:
+      "n1": "I के साथ सवाल में am आता है।"
+    confusables:
+      "c1": { why: "is I के साथ नहीं आता।" }
+      "c2": { why: "are I के साथ नहीं आता।" }
+    bases: {"Am": "हूँ", "I": "मैं", "here": "यहाँ"}
+  "en-4010":
+    native: "यह कहाँ है?"
+    notes:
+      "n1": "सवाल का शब्द where सबसे आगे आता है, फिर is, फिर it।"
+    confusables:
+      "c1": { why: "are it के साथ नहीं आता।" }
+      "c2": { why: "have होना नहीं, पास होना है।" }
+    bases: {"Where": "कहाँ", "is": "है", "it": "यह"}
+  "en-4011":
+    native: "मेरे पास पानी है।"
+    notes:
+      "n1": "have का मतलब पास होना है; I के साथ have आता है।"
+    confusables:
+      "c1": { why: "has he, she, it के साथ आता है, I के साथ नहीं।" }
+      "c2": { why: "is होना है, पास होना नहीं।" }
+    bases: {"I": "मैं", "have": "(के पास) होना", "water": "पानी"}
+  "en-4012":
+    native: "आपके पास पानी है।"
+    notes:
+      "n1": "you के साथ have आता है, has नहीं।"
+    confusables:
+      "c1": { why: "has he, she, it के साथ आता है।" }
+      "c2": { why: "am होना है, और I के साथ आता है।" }
+    bases: {"You": "आप", "have": "(के पास) होना", "water": "पानी"}
+  "en-4013":
+    native: "उसके पास पानी है।"
+    notes:
+      "n1": "he, she, it के साथ has आता है, अंत में s के साथ।"
+    confusables:
+      "c1": { why: "have he के साथ नहीं आता।" }
+      "c2": { why: "is होना है, पास होना नहीं।" }
+    bases: {"He": "वह (पुरुष)", "has": "(के पास) है", "water": "पानी"}
+  "en-4014":
+    native: "उसके दो बच्चे हैं।"
+    notes:
+      "n1": "she के साथ has आता है; two children बहुवचन है।"
+    confusables:
+      "c1": { why: "have she के साथ नहीं आता।" }
+      "c2": { why: "are होना है और she के साथ नहीं आता।" }
+    bases: {"She": "वह (महिला)", "has": "(के पास) है", "two": "दो", "children": "बच्चे"}
+  "en-4015":
+    native: "उनके दो बच्चे हैं।"
+    notes:
+      "n1": "they के साथ have आता है, has नहीं।"
+    confusables:
+      "c1": { why: "has he, she, it के साथ आता है।" }
+      "c2": { why: "are होना है; यहाँ पास होना चाहिए।" }
+    bases: {"They": "वे", "have": "(के पास) होना", "two": "दो", "children": "बच्चे"}
+  "en-4016":
+    native: "किसके पास पानी है?"
+    notes:
+      "n1": "who के साथ सवाल में has आता है, जैसे he या she के साथ।"
+    confusables:
+      "c1": { why: "have you, I, we, they के साथ आता है।" }
+      "c2": { why: "is होना है, पास होना नहीं।" }
+    bases: {"Who": "कौन", "has": "(के पास) है", "water": "पानी"}

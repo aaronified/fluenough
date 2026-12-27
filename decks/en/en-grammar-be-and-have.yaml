@@ -1,0 +1,40 @@
+schema: 1
+id: "en-grammar-be-and-have"
+part: "core"
+kind: "grammar"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  slots: ["I", "you", "he / she / it", "we", "they"]
+  entries:
+    - lemma: "be"
+      key: "be"
+      ipa: "biː"
+      forms:
+        "I": "I am fine."
+        "you": "You are here."
+        "he / she / it": "He is here."
+        "we": "We are here."
+        "they": "They are there."
+      ipas:
+        "I": "aɪ æm faɪn"
+        "you": "juː ɑː hɪə"
+        "he / she / it": "hiː ɪz hɪə"
+        "we": "wiː ɑː hɪə"
+        "they": "ðeɪ ɑː ðɛə"
+    - lemma: "have"
+      key: "have"
+      ipa: "hæv"
+      forms:
+        "I": "I have water."
+        "you": "You have water."
+        "he / she / it": "She has two children."
+        "we": "We have water."
+        "they": "They have two children."
+      ipas:
+        "I": "aɪ hæv ˈwɔːtə"
+        "you": "juː hæv ˈwɔːtə"
+        "he / she / it": "ʃiː hæz tuː ˈtʃɪldɹən"
+        "we": "wiː hæv ˈwɔːtə"
+        "they": "ðeɪ hæv tuː ˈtʃɪldɹən"

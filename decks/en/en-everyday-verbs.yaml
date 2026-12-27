@@ -1,0 +1,376 @@
+# Thirty-three everyday verbs in the present, the base form on each card. Read is
+# the present (riːd); its past is red (rɛd). Close is the verb (kləʊz). The forms
+# for he, she and it, and the past, are in the notes where they differ.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary entries.
+schema: 1
+id: "en-everyday-verbs"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "everyday-verbs"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-0701"
+    target: "be"
+    ipa: "biː"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Be good.", ipa: "biː ɡʊd", bases: [{ word: "Be", base: "be" }, { word: "good", base: "good" }] }
+      - { target: "I am a student.", ipa: "aɪ æm ə ˈstjuːdn̩t", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "a", base: "a" }, { word: "student", base: "student" }] }
+  - id: "en-0702"
+    target: "have"
+    ipa: "hæv"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have two children.", ipa: "aɪ hæv tuː ˈtʃɪldɹən", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "two", base: "two" }, { word: "children", base: "child" }] }
+      - { target: "Have some water.", ipa: "hæv sʌm ˈwɔːtə", bases: [{ word: "Have", base: "have" }, { word: "some", base: "some" }, { word: "water", base: "water" }] }
+  - id: "en-0703"
+    target: "do"
+    ipa: "duː"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "What do you do?", ipa: "wɒt duː juː duː", bases: [{ word: "What", base: "what" }, { word: "do", base: "do" }, { word: "you", base: "you" }] }
+      - { target: "Do it now.", ipa: "duː ɪt naʊ", bases: [{ word: "Do", base: "do" }, { word: "it", base: "it" }, { word: "now", base: "now" }] }
+  - id: "en-0704"
+    target: "go"
+    ipa: "ɡəʊ"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Where do you go?", ipa: "wɛə duː juː ɡəʊ", bases: [{ word: "Where", base: "where" }, { word: "do", base: "do" }, { word: "you", base: "you" }, { word: "go", base: "go" }] }
+      - { target: "Please go.", ipa: "pliːz ɡəʊ", bases: [{ word: "Please", base: "please" }, { word: "go", base: "go" }] }
+  - id: "en-0705"
+    target: "come"
+    ipa: "kʌm"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Come here.", ipa: "kʌm hɪə", bases: [{ word: "Come", base: "come" }, { word: "here", base: "here" }] }
+      - { target: "Come with us.", ipa: "kʌm wɪð ʌs", bases: [{ word: "Come", base: "come" }, { word: "with", base: "with" }, { word: "us", base: "us" }] }
+  - id: "en-0706"
+    target: "eat"
+    ipa: "iːt"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Please eat.", ipa: "pliːz iːt", bases: [{ word: "Please", base: "please" }, { word: "eat", base: "eat" }] }
+      - { target: "I eat here.", ipa: "aɪ iːt hɪə", bases: [{ word: "I", base: "I" }, { word: "eat", base: "eat" }, { word: "here", base: "here" }] }
+  - id: "en-0707"
+    target: "drink"
+    ipa: "ˈdɹɪŋk"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I drink water.", ipa: "aɪ ˈdɹɪŋk ˈwɔːtə", bases: [{ word: "I", base: "I" }, { word: "drink", base: "drink" }, { word: "water", base: "water" }] }
+      - { target: "Please drink.", ipa: "pliːz ˈdɹɪŋk", bases: [{ word: "Please", base: "please" }, { word: "drink", base: "drink" }] }
+  - id: "en-0708"
+    target: "sleep"
+    ipa: "sliːp"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I sleep here.", ipa: "aɪ sliːp hɪə", bases: [{ word: "I", base: "I" }, { word: "sleep", base: "sleep" }, { word: "here", base: "here" }] }
+      - { target: "Sleep well.", ipa: "sliːp ˈwɛl", bases: [{ word: "Sleep", base: "sleep" }, { word: "well", base: "well" }] }
+  - id: "en-0709"
+    target: "wake"
+    ipa: "ˈweɪk"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Wake up.", ipa: "ˈweɪk ʌp", bases: [{ word: "Wake", base: "wake" }, { word: "up", base: "up" }] }
+      - { target: "I wake at six.", ipa: "aɪ ˈweɪk æt sɪks", bases: [{ word: "I", base: "I" }, { word: "wake", base: "wake" }, { word: "at", base: "at" }, { word: "six", base: "six" }] }
+  - id: "en-0710"
+    target: "see"
+    ipa: "siː"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I see you.", ipa: "aɪ siː juː", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "you", base: "you" }] }
+      - { target: "See you later.", ipa: "siː juː ˈleɪtə", bases: [{ word: "See", base: "see" }, { word: "you", base: "you" }, { word: "later", base: "later" }] }
+  - id: "en-0711"
+    target: "hear"
+    ipa: "ˈhɪə"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Can you hear me?", ipa: "kæn juː ˈhɪə miː", bases: [{ word: "Can", base: "can" }, { word: "you", base: "you" }, { word: "hear", base: "hear" }, { word: "me", base: "me" }] }
+      - { target: "I hear the water.", ipa: "aɪ ˈhɪə ðə ˈwɔːtə", bases: [{ word: "I", base: "I" }, { word: "hear", base: "hear" }, { word: "the", base: "the" }, { word: "water", base: "water" }] }
+  - id: "en-0712"
+    target: "speak"
+    ipa: "spiːk"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Please speak slowly.", ipa: "pliːz spiːk ˈsləʊli", bases: [{ word: "Please", base: "please" }, { word: "speak", base: "speak" }, { word: "slowly", base: "slowly" }] }
+      - { target: "Speak to me.", ipa: "spiːk tə miː", bases: [{ word: "Speak", base: "speak" }, { word: "to", base: "to" }, { word: "me", base: "me" }] }
+  - id: "en-0713"
+    target: "say"
+    ipa: "seɪ"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Say that again.", ipa: "seɪ ðæt əˈɡɛn", bases: [{ word: "Say", base: "say" }, { word: "that", base: "that" }, { word: "again", base: "again" }] }
+      - { target: "What did you say?", ipa: "wɒt dɪd juː seɪ", bases: [{ word: "What", base: "what" }, { word: "did", base: "do" }, { word: "you", base: "you" }, { word: "say", base: "say" }] }
+  - id: "en-0714"
+    target: "read"
+    ipa: "riːd"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I can read.", ipa: "aɪ kæn riːd", bases: [{ word: "I", base: "I" }, { word: "can", base: "can" }, { word: "read", base: "read" }] }
+      - { target: "Please read this.", ipa: "pliːz riːd ðɪs", bases: [{ word: "Please", base: "please" }, { word: "read", base: "read" }, { word: "this", base: "this" }] }
+  - id: "en-0715"
+    target: "write"
+    ipa: "ɹaɪt"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Write your name.", ipa: "ɹaɪt jɔː neɪm", bases: [{ word: "Write", base: "write" }, { word: "your", base: "you" }, { word: "name", base: "name" }] }
+      - { target: "Can you write?", ipa: "kæn juː ɹaɪt", bases: [{ word: "Can", base: "can" }, { word: "you", base: "you" }, { word: "write", base: "write" }] }
+  - id: "en-0716"
+    target: "sit"
+    ipa: "sɪt"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Sit here.", ipa: "sɪt hɪə", bases: [{ word: "Sit", base: "sit" }, { word: "here", base: "here" }] }
+      - { target: "Please sit.", ipa: "pliːz sɪt", bases: [{ word: "Please", base: "please" }, { word: "sit", base: "sit" }] }
+  - id: "en-0717"
+    target: "stand"
+    ipa: "stænd"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Stand here.", ipa: "stænd hɪə", bases: [{ word: "Stand", base: "stand" }, { word: "here", base: "here" }] }
+      - { target: "Stand up, please.", ipa: "stænd ʌp pliːz", bases: [{ word: "Stand", base: "stand" }, { word: "up", base: "up" }, { word: "please", base: "please" }] }
+  - id: "en-0718"
+    target: "walk"
+    ipa: "wɔːk"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I walk here.", ipa: "aɪ wɔːk hɪə", bases: [{ word: "I", base: "I" }, { word: "walk", base: "walk" }, { word: "here", base: "here" }] }
+      - { target: "Walk slowly.", ipa: "wɔːk ˈsləʊli", bases: [{ word: "Walk", base: "walk" }, { word: "slowly", base: "slowly" }] }
+  - id: "en-0719"
+    target: "run"
+    ipa: "ɹʌn"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Run, please.", ipa: "ɹʌn pliːz", bases: [{ word: "Run", base: "run" }, { word: "please", base: "please" }] }
+      - { target: "He runs fast.", ipa: "hiː ɹʌnz fɑːst", bases: [{ word: "He", base: "he" }, { word: "runs", base: "run" }, { word: "fast", base: "fast" }] }
+  - id: "en-0720"
+    target: "give"
+    ipa: "ˈɡɪv"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Give it to me.", ipa: "ˈɡɪv ɪt tə miː", bases: [{ word: "Give", base: "give" }, { word: "it", base: "it" }, { word: "to", base: "to" }, { word: "me", base: "me" }] }
+      - { target: "Give me one.", ipa: "ˈɡɪv miː wʌn", bases: [{ word: "Give", base: "give" }, { word: "me", base: "me" }, { word: "one", base: "one" }] }
+  - id: "en-0721"
+    target: "take"
+    ipa: "ˈteɪk"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Take this.", ipa: "ˈteɪk ðɪs", bases: [{ word: "Take", base: "take" }, { word: "this", base: "this" }] }
+      - { target: "Take two, please.", ipa: "ˈteɪk tuː pliːz", bases: [{ word: "Take", base: "take" }, { word: "two", base: "two" }, { word: "please", base: "please" }] }
+  - id: "en-0722"
+    target: "get"
+    ipa: "ɡɛt"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Get up.", ipa: "ɡɛt ʌp", bases: [{ word: "Get", base: "get" }, { word: "up", base: "up" }] }
+      - { target: "I can get it.", ipa: "aɪ kæn ɡɛt ɪt", bases: [{ word: "I", base: "I" }, { word: "can", base: "can" }, { word: "get", base: "get" }, { word: "it", base: "it" }] }
+  - id: "en-0723"
+    target: "make"
+    ipa: "meɪk"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I make food.", ipa: "aɪ meɪk fuːd", bases: [{ word: "I", base: "I" }, { word: "make", base: "make" }, { word: "food", base: "food" }] }
+      - { target: "Make it good.", ipa: "meɪk ɪt ɡʊd", bases: [{ word: "Make", base: "make" }, { word: "it", base: "it" }, { word: "good", base: "good" }] }
+  - id: "en-0724"
+    target: "want"
+    ipa: "wɒnt"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I want water.", ipa: "aɪ wɒnt ˈwɔːtə", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "water", base: "water" }] }
+      - { target: "Do you want this?", ipa: "duː juː wɒnt ðɪs", bases: [{ word: "Do", base: "do" }, { word: "you", base: "you" }, { word: "want", base: "want" }, { word: "this", base: "this" }] }
+  - id: "en-0725"
+    target: "like"
+    ipa: "laɪk"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like it.", ipa: "aɪ laɪk ɪt", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "it", base: "it" }] }
+      - { target: "Do you like this?", ipa: "duː juː laɪk ðɪs", bases: [{ word: "Do", base: "do" }, { word: "you", base: "you" }, { word: "like", base: "like" }, { word: "this", base: "this" }] }
+  - id: "en-0726"
+    target: "love"
+    ipa: "lʌv"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I love you.", ipa: "aɪ lʌv juː", bases: [{ word: "I", base: "I" }, { word: "love", base: "love" }, { word: "you", base: "you" }] }
+      - { target: "I love my family.", ipa: "aɪ lʌv maɪ ˈfæmɪli", bases: [{ word: "I", base: "I" }, { word: "love", base: "love" }, { word: "my", base: "my" }, { word: "family", base: "family" }] }
+  - id: "en-0727"
+    target: "know"
+    ipa: "nəʊ"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I know.", ipa: "aɪ nəʊ", bases: [{ word: "I", base: "I" }, { word: "know", base: "know" }] }
+      - { target: "Do you know this?", ipa: "duː juː nəʊ ðɪs", bases: [{ word: "Do", base: "do" }, { word: "you", base: "you" }, { word: "know", base: "know" }, { word: "this", base: "this" }] }
+  - id: "en-0728"
+    target: "understand"
+    ipa: "ˌʌndəˈstænd"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I understand.", ipa: "aɪ ˌʌndəˈstænd", bases: [{ word: "I", base: "I" }, { word: "understand", base: "understand" }] }
+      - { target: "Do you understand?", ipa: "duː juː ˌʌndəˈstænd", bases: [{ word: "Do", base: "do" }, { word: "you", base: "you" }, { word: "understand", base: "understand" }] }
+  - id: "en-0729"
+    target: "open"
+    ipa: "ˈəʊpən"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Open the door.", ipa: "ˈəʊpən ðə dɔː", bases: [{ word: "Open", base: "open" }, { word: "the", base: "the" }, { word: "door", base: "door" }] }
+      - { target: "Open it, please.", ipa: "ˈəʊpən ɪt pliːz", bases: [{ word: "Open", base: "open" }, { word: "it", base: "it" }, { word: "please", base: "please" }] }
+  - id: "en-0730"
+    target: "close"
+    ipa: "kləʊz"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Close the door.", ipa: "kləʊz ðə dɔː", bases: [{ word: "Close", base: "close" }, { word: "the", base: "the" }, { word: "door", base: "door" }] }
+      - { target: "Close it, please.", ipa: "kləʊz ɪt pliːz", bases: [{ word: "Close", base: "close" }, { word: "it", base: "it" }, { word: "please", base: "please" }] }
+  - id: "en-0731"
+    target: "buy"
+    ipa: "baɪ"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Where can I buy it?", ipa: "wɛə kæn aɪ baɪ ɪt", bases: [{ word: "Where", base: "where" }, { word: "can", base: "can" }, { word: "I", base: "I" }, { word: "buy", base: "buy" }, { word: "it", base: "it" }] }
+      - { target: "Buy it, please.", ipa: "baɪ ɪt pliːz", bases: [{ word: "Buy", base: "buy" }, { word: "it", base: "it" }, { word: "please", base: "please" }] }
+  - id: "en-0732"
+    target: "play"
+    ipa: "pleɪ"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Let us play.", ipa: "lɛt ʌs pleɪ", bases: [{ word: "Let", base: "let" }, { word: "us", base: "us" }, { word: "play", base: "play" }] }
+      - { target: "I play here.", ipa: "aɪ pleɪ hɪə", bases: [{ word: "I", base: "I" }, { word: "play", base: "play" }, { word: "here", base: "here" }] }
+  - id: "en-0733"
+    target: "help"
+    ipa: "hɛlp"
+    pos: "verb"
+    tags: ["verb"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Can you help?", ipa: "kæn juː hɛlp", bases: [{ word: "Can", base: "can" }, { word: "you", base: "you" }, { word: "help", base: "help" }] }
+      - { target: "I help you.", ipa: "aɪ hɛlp juː", bases: [{ word: "I", base: "I" }, { word: "help", base: "help" }, { word: "you", base: "you" }] }

@@ -1,0 +1,153 @@
+schema: 1
+id: "en-hi-market"
+kind: "layer"
+core: "en-market"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "बाज़ार"
+description: "बाज़ार में ख़रीदने और पैसे देने के शब्द: market, price, money, rupee, change, bill और discount। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1801":
+    native: "बाज़ार"
+    notes:
+      "n1": "उच्चारण: मार्केट। market का अंत 'ket' है, जो 'किट' जैसा बोला जाता है। the market से बाज़ार की एक जगह समझी जाती है।"
+    examples:
+      "The market is crowded today.":
+        native: "बाज़ार आज भीड़ से भरा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "market": "बाज़ार"
+          "is": "है"
+          "crowded": "भीड़ भरा"
+          "today": "आज"
+      "Vegetables are cheap in the market.":
+        native: "बाज़ार में सब्ज़ियाँ सस्ती हैं।"
+        bases:
+          "Vegetables": "सब्ज़ी"
+          "are": "हैं"
+          "cheap": "सस्ता"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "market": "बाज़ार"
+  "en-1802":
+    native: "दाम / क़ीमत"
+    notes:
+      "n1": "उच्चारण: प्राइस। price (दाम) और prize (इनाम) का उच्चारण अलग है: price का अंत 's', prize का 'z'।"
+    examples:
+      "What is the price?":
+        native: "दाम क्या है?"
+        bases:
+          "What": "क्या"
+          "is": "है"
+          "the": "वह (ख़ास चीज़)"
+          "price": "दाम / क़ीमत"
+      "The price of rice is high.":
+        native: "चावल का दाम ऊँचा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "price": "दाम / क़ीमत"
+          "of": "का"
+          "rice": "चावल"
+          "is": "है"
+          "high": "ऊँचा"
+  "en-1803":
+    native: "पैसे"
+    notes:
+      "n1": "उच्चारण: मनी। money गिनती में नहीं आता: two rupees कहते हैं, two moneys नहीं। some money या a lot of money।"
+    examples:
+      "I have no money.":
+        native: "मेरे पास पैसे नहीं हैं।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "no": "कोई नहीं"
+          "money": "पैसे"
+      "Keep your money safe.":
+        native: "अपने पैसे सँभालकर रखो।"
+        bases:
+          "Keep": "रखना"
+          "your": "आपका"
+          "money": "पैसे"
+          "safe": "सुरक्षित"
+  "en-1804":
+    native: "रुपया"
+    notes:
+      "n1": "उच्चारण: रुपी। rupee का बहुवचन rupees है। भारतीय मुद्रा के लिए अंग्रेज़ी में ₹ चिह्न या Rs लिखते हैं।"
+    examples:
+      "This costs ten rupees.":
+        native: "इसकी क़ीमत दस रुपये है।"
+        bases:
+          "This": "यह"
+          "costs": "लगता है"
+          "ten": "दस"
+          "rupees": "रुपये"
+      "Give me two rupees.":
+        native: "मुझे दो रुपये दो।"
+        bases:
+          "Give": "दो"
+          "me": "मुझे"
+          "two": "दो"
+          "rupees": "रुपये"
+  "en-1805":
+    native: "छुट्टे पैसे (बकाया)"
+    notes:
+      "n1": "उच्चारण: चेंज। बाज़ार में change का मतलब वह बचा हुआ पैसा है जो दुकानदार लौटाता है। 'बदलना' का अर्थ अलग है।"
+    examples:
+      "Keep the change.":
+        native: "छुट्टा पैसे रख लो।"
+        bases:
+          "Keep": "रखना"
+          "the": "वह (ख़ास चीज़)"
+          "change": "छुट्टे पैसे (बकाया)"
+      "Can I have my change?":
+        native: "क्या मेरे छुट्टे पैसे मिलेंगे?"
+        bases:
+          "Can": "सकता"
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "my": "मेरा"
+          "change": "छुट्टे पैसे (बकाया)"
+  "en-1806":
+    native: "बिल"
+    notes:
+      "n1": "उच्चारण: बिल। bill हिसाब की पर्ची है, जो दुकान या होटल में देते हैं। ll की आवाज़ एक 'ल' है।"
+    examples:
+      "Can I have the bill?":
+        native: "क्या बिल मिल सकता है?"
+        bases:
+          "Can": "सकता"
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "the": "वह (ख़ास चीज़)"
+          "bill": "बिल"
+      "The bill is two hundred rupees.":
+        native: "बिल दो सौ रुपये का है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bill": "बिल"
+          "is": "है"
+          "two": "दो"
+          "hundred": "सौ"
+          "rupees": "रुपये"
+  "en-1807":
+    native: "छूट"
+    notes:
+      "n1": "उच्चारण: डिस्काउंट। discount का ज़ोर पहले अक्षर पर है: DIS-kaunt। दूसरे अक्षर पर ज़ोर नहीं देते।"
+    examples:
+      "There is a ten percent discount.":
+        native: "दस प्रतिशत की छूट है।"
+        bases:
+          "There": "वहाँ"
+          "is": "है"
+          "a": "एक (कोई)"
+          "ten": "दस"
+          "percent": "प्रतिशत"
+          "discount": "छूट"
+      "Is there any discount?":
+        native: "क्या कोई छूट है?"
+        bases:
+          "Is": "है"
+          "there": "वहाँ"
+          "any": "कोई"
+          "discount": "छूट"

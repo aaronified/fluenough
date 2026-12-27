@@ -1,0 +1,22 @@
+schema: 1
+id: "en-bn-grammar-be-and-have"
+kind: "layer"
+core: "en-grammar-be-and-have"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "হওয়া আর থাকা"
+description: "ইংরেজিতে হওয়া (be) আর থাকা (have)-এর ক্রিয়া কর্তা অনুযায়ী বদলায়। এখানে পাঁচটা কর্তা: I, you, he / she / it, we আর they, আর প্রতিটার সঙ্গে একটা বাক্য। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "হওয়া আর থাকা"
+  slot_name: "কর্তা"
+  slots:
+    "I": "আমি (I)"
+    "you": "আপনি (you)"
+    "he / she / it": "সে বা এটা (he, she, it)"
+    "we": "আমরা (we)"
+    "they": "ওরা (they)"
+  entries:
+    "be": "হওয়া (be). I am fine = আমি ভালো আছি; You are here = আপনি এখানে আছেন; He is here = সে এখানে আছে; We are here = আমরা এখানে আছি; They are there = ওরা ওখানে আছে।"
+    "have": "থাকা, কাছে থাকা (have). I have water = আমার কাছে জল আছে; You have water = আপনার কাছে জল আছে; She has two children = তার দুটি বাচ্চা আছে; We have water = আমাদের কাছে জল আছে; They have two children = তাদের দুটি বাচ্চা আছে।"
+  notes: "ইংরেজিতে হওয়া-র তিনটি রূপ: am শুধু I-এর সঙ্গে, is he, she, it-এর সঙ্গে, আর are you, we, they-এর সঙ্গে। তাই ক্রিয়া কর্তা দেখে বদলায়, বাক্য দেখে নয়। থাকা-র দুটি রূপ: বেশিরভাগ কর্তার সঙ্গে have, আর he, she, it-এর সঙ্গে has, শেষে s-সহ। have মানে কাছে থাকা বা থাকা, হওয়া নয়; হওয়ার জন্য be। Sources: Wiktionary entries be, have, am, is, are, has."

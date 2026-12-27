@@ -1,0 +1,384 @@
+# English pronouns and determiners: the object forms (me, him, her, us, them),
+# the possessives (my, your, his, her, its, our, their) and the stand-alone
+# possessives (mine, yours, hers, ours, theirs), this and that, the words for
+# someone, anyone, everyone, nobody, something, anything, everything, nothing,
+# myself, yourself, and people, person, friend, boy, girl. Two set cards teach
+# the object pronouns and the possessives. IPA: Received Pronunciation forms.
+schema: 1
+id: "en-pronouns"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "pronouns"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-0301"
+    target: "me"
+    ipa: "miː"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Give me water.", ipa: "ˈɡɪv miː ˈwɔːtə", bases: [{ word: "Give", base: "give" }, { word: "me", base: "me" }, { word: "water", base: "water" }] }
+      - { target: "Please help me.", ipa: "pliːz hɛlp miː", bases: [{ word: "Please", base: "please" }, { word: "help", base: "help" }, { word: "me", base: "me" }] }
+  - id: "en-0302"
+    target: "him"
+    ipa: "hɪm"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I know him.", ipa: "aɪ nəʊ hɪm", bases: [{ word: "I", base: "I" }, { word: "know", base: "know" }, { word: "him", base: "him" }] }
+      - { target: "Give him water.", ipa: "ˈɡɪv hɪm ˈwɔːtə", bases: [{ word: "Give", base: "give" }, { word: "him", base: "him" }, { word: "water", base: "water" }] }
+  - id: "en-0303"
+    target: "her"
+    ipa: "hɜː"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I know her.", ipa: "aɪ nəʊ hɜː", bases: [{ word: "I", base: "I" }, { word: "know", base: "know" }, { word: "her", base: "her" }] }
+      - { target: "This is her house.", ipa: "ðɪs ɪz hɜː haʊs", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "her", base: "her" }, { word: "house", base: "house" }] }
+  - id: "en-0304"
+    target: "us"
+    ipa: "ʌs"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Give us water.", ipa: "ˈɡɪv ʌs ˈwɔːtə", bases: [{ word: "Give", base: "give" }, { word: "us", base: "us" }, { word: "water", base: "water" }] }
+      - { target: "Please help us.", ipa: "pliːz hɛlp ʌs", bases: [{ word: "Please", base: "please" }, { word: "help", base: "help" }, { word: "us", base: "us" }] }
+  - id: "en-0305"
+    target: "them"
+    ipa: "ðɛm"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I know them.", ipa: "aɪ nəʊ ðɛm", bases: [{ word: "I", base: "I" }, { word: "know", base: "know" }, { word: "them", base: "them" }] }
+      - { target: "Give them water.", ipa: "ˈɡɪv ðɛm ˈwɔːtə", bases: [{ word: "Give", base: "give" }, { word: "them", base: "them" }, { word: "water", base: "water" }] }
+  - id: "en-0306"
+    target: "your"
+    ipa: "jɔː"
+    pos: "other"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "What is your name?", ipa: "wɒt ɪz jɔː neɪm", bases: [{ word: "What", base: "what" }, { word: "is", base: "be" }, { word: "your", base: "your" }, { word: "name", base: "name" }] }
+      - { target: "Your house is good.", ipa: "jɔː haʊs ɪz ɡʊd", bases: [{ word: "Your", base: "your" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-0307"
+    target: "his"
+    ipa: "hɪz"
+    pos: "other"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "His house is here.", ipa: "hɪz haʊs ɪz hɪə", bases: [{ word: "His", base: "his" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "Is this his?", ipa: "ɪz ðɪs hɪz", bases: [{ word: "Is", base: "be" }, { word: "this", base: "this" }, { word: "his", base: "his" }] }
+  - id: "en-0308"
+    target: "its"
+    ipa: "ɪts"
+    pos: "other"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "It is big; its door is red.", ipa: "ɪt ɪz bɪɡ ɪts dɔː ɪz ɹɛd", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "big", base: "big" }, { word: "its", base: "its" }, { word: "door", base: "door" }, { word: "red", base: "red" }] }
+      - { target: "Its water is here.", ipa: "ɪts ˈwɔːtə ɪz hɪə", bases: [{ word: "Its", base: "its" }, { word: "water", base: "water" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+  - id: "en-0309"
+    target: "our"
+    ipa: "ˈaʊə"
+    pos: "other"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Our house is here.", ipa: "ˈaʊə haʊs ɪz hɪə", bases: [{ word: "Our", base: "our" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "Our water is good.", ipa: "ˈaʊə ˈwɔːtə ɪz ɡʊd", bases: [{ word: "Our", base: "our" }, { word: "water", base: "water" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-0310"
+    target: "their"
+    ipa: "ðɛə"
+    pos: "other"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Their house is here.", ipa: "ðɛə haʊs ɪz hɪə", bases: [{ word: "Their", base: "their" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "Their children are here.", ipa: "ðɛə ˈtʃɪldɹən ɑː hɪə", bases: [{ word: "Their", base: "their" }, { word: "children", base: "child" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+  - id: "en-0311"
+    target: "mine"
+    ipa: "maɪn"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "That house is mine.", ipa: "ðæt haʊs ɪz maɪn", bases: [{ word: "That", base: "that" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "mine", base: "mine" }] }
+      - { target: "Is it mine?", ipa: "ɪz ɪt maɪn", bases: [{ word: "Is", base: "be" }, { word: "it", base: "it" }, { word: "mine", base: "mine" }] }
+  - id: "en-0312"
+    target: "yours"
+    ipa: "jɔːz"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Is this yours?", ipa: "ɪz ðɪs jɔːz", bases: [{ word: "Is", base: "be" }, { word: "this", base: "this" }, { word: "yours", base: "yours" }] }
+      - { target: "Yours is good.", ipa: "jɔːz ɪz ɡʊd", bases: [{ word: "Yours", base: "yours" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-0313"
+    target: "hers"
+    ipa: "ˈhɜːz"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This house is hers.", ipa: "ðɪs haʊs ɪz ˈhɜːz", bases: [{ word: "This", base: "this" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "hers", base: "hers" }] }
+      - { target: "Is it hers?", ipa: "ɪz ɪt ˈhɜːz", bases: [{ word: "Is", base: "be" }, { word: "it", base: "it" }, { word: "hers", base: "hers" }] }
+  - id: "en-0314"
+    target: "ours"
+    ipa: "ˈaʊəz"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This house is ours.", ipa: "ðɪs haʊs ɪz ˈaʊəz", bases: [{ word: "This", base: "this" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "ours", base: "ours" }] }
+      - { target: "Is it ours?", ipa: "ɪz ɪt ˈaʊəz", bases: [{ word: "Is", base: "be" }, { word: "it", base: "it" }, { word: "ours", base: "ours" }] }
+  - id: "en-0315"
+    target: "theirs"
+    ipa: "ðɛəz"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "That house is theirs.", ipa: "ðæt haʊs ɪz ðɛəz", bases: [{ word: "That", base: "that" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "theirs", base: "theirs" }] }
+      - { target: "Is this theirs?", ipa: "ɪz ðɪs ðɛəz", bases: [{ word: "Is", base: "be" }, { word: "this", base: "this" }, { word: "theirs", base: "theirs" }] }
+  - id: "en-0316"
+    target: "that"
+    ipa: "ðæt"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "That is my house.", ipa: "ðæt ɪz maɪ haʊs", bases: [{ word: "That", base: "that" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "house", base: "house" }] }
+      - { target: "Is that water?", ipa: "ɪz ðæt ˈwɔːtə", bases: [{ word: "Is", base: "be" }, { word: "that", base: "that" }, { word: "water", base: "water" }] }
+  - id: "en-0317"
+    target: "these"
+    ipa: "ðiːz"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "These are my children.", ipa: "ðiːz ɑː maɪ ˈtʃɪldɹən", bases: [{ word: "These", base: "these" }, { word: "are", base: "be" }, { word: "my", base: "my" }, { word: "children", base: "child" }] }
+      - { target: "These are good.", ipa: "ðiːz ɑː ɡʊd", bases: [{ word: "These", base: "these" }, { word: "are", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-0318"
+    target: "those"
+    ipa: "ðəʊz"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Those are my houses.", ipa: "ðəʊz ɑː maɪ ˈhaʊzɪz", bases: [{ word: "Those", base: "those" }, { word: "are", base: "be" }, { word: "my", base: "my" }, { word: "houses", base: "house" }] }
+      - { target: "Who are those?", ipa: "huː ɑː ðəʊz", bases: [{ word: "Who", base: "who" }, { word: "are", base: "be" }, { word: "those", base: "those" }] }
+  - id: "en-0319"
+    target: "someone"
+    ipa: "ˈsʌmwʌn"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Someone is here.", ipa: "ˈsʌmwʌn ɪz hɪə", bases: [{ word: "Someone", base: "someone" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "Is someone there?", ipa: "ɪz ˈsʌmwʌn ðɛə", bases: [{ word: "Is", base: "be" }, { word: "someone", base: "someone" }, { word: "there", base: "there" }] }
+  - id: "en-0320"
+    target: "anyone"
+    ipa: "ˈɛniˌwʌn"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Is anyone here?", ipa: "ɪz ˈɛniˌwʌn hɪə", bases: [{ word: "Is", base: "be" }, { word: "anyone", base: "anyone" }, { word: "here", base: "here" }] }
+      - { target: "Anyone can help.", ipa: "ˈɛniˌwʌn kæn hɛlp", bases: [{ word: "Anyone", base: "anyone" }, { word: "can", base: "can" }, { word: "help", base: "help" }] }
+  - id: "en-0321"
+    target: "everyone"
+    ipa: "ˈɛvɹiːwʌn"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Everyone is here.", ipa: "ˈɛvɹiːwʌn ɪz hɪə", bases: [{ word: "Everyone", base: "everyone" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "Hello, everyone.", ipa: "həˈləʊ ˈɛvɹiːwʌn", bases: [{ word: "Hello", base: "hello" }, { word: "everyone", base: "everyone" }] }
+  - id: "en-0322"
+    target: "nobody"
+    ipa: "ˈnəʊbədi"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Nobody is here.", ipa: "ˈnəʊbədi ɪz hɪə", bases: [{ word: "Nobody", base: "nobody" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "Nobody knows.", ipa: "ˈnəʊbədi nəʊz", bases: [{ word: "Nobody", base: "nobody" }, { word: "knows", base: "know" }] }
+  - id: "en-0323"
+    target: "something"
+    ipa: "ˈsʌmθɪŋ"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Something is here.", ipa: "ˈsʌmθɪŋ ɪz hɪə", bases: [{ word: "Something", base: "something" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "I want something.", ipa: "aɪ wɒnt ˈsʌmθɪŋ", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "something", base: "something" }] }
+  - id: "en-0324"
+    target: "anything"
+    ipa: "ˈɛnɪθɪŋ"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Is there anything?", ipa: "ɪz ðɛə ˈɛnɪθɪŋ", bases: [{ word: "Is", base: "be" }, { word: "there", base: "there" }, { word: "anything", base: "anything" }] }
+      - { target: "I don't want anything.", ipa: "aɪ dəʊnt wɒnt ˈɛnɪθɪŋ", bases: [{ word: "I", base: "I" }, { word: "don't", base: "do not" }, { word: "want", base: "want" }, { word: "anything", base: "anything" }] }
+  - id: "en-0325"
+    target: "everything"
+    ipa: "ˈɛvəɹiˌθɪŋ"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Everything is fine.", ipa: "ˈɛvəɹiˌθɪŋ ɪz faɪn", bases: [{ word: "Everything", base: "everything" }, { word: "is", base: "be" }, { word: "fine", base: "fine" }] }
+      - { target: "Thank you for everything.", ipa: "θæŋk juː fə ˈɛvəɹiˌθɪŋ", bases: [{ word: "Thank", base: "thank" }, { word: "you", base: "you" }, { word: "for", base: "for" }, { word: "everything", base: "everything" }] }
+  - id: "en-0326"
+    target: "nothing"
+    ipa: "ˈnʌθɪŋ"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I know nothing.", ipa: "aɪ nəʊ ˈnʌθɪŋ", bases: [{ word: "I", base: "I" }, { word: "know", base: "know" }, { word: "nothing", base: "nothing" }] }
+      - { target: "Nothing is here.", ipa: "ˈnʌθɪŋ ɪz hɪə", bases: [{ word: "Nothing", base: "nothing" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+  - id: "en-0327"
+    target: "myself"
+    ipa: "maɪˈsɛlf"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I did it myself.", ipa: "aɪ dɪd ɪt maɪˈsɛlf", bases: [{ word: "I", base: "I" }, { word: "did", base: "do" }, { word: "it", base: "it" }, { word: "myself", base: "myself" }] }
+      - { target: "I made it myself.", ipa: "aɪ meɪd ɪt maɪˈsɛlf", bases: [{ word: "I", base: "I" }, { word: "made", base: "make" }, { word: "it", base: "it" }, { word: "myself", base: "myself" }] }
+  - id: "en-0328"
+    target: "yourself"
+    ipa: "jəˈsɛlf"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Do it yourself.", ipa: "duː ɪt jəˈsɛlf", bases: [{ word: "Do", base: "do" }, { word: "it", base: "it" }, { word: "yourself", base: "yourself" }] }
+      - { target: "Please help yourself.", ipa: "pliːz hɛlp jəˈsɛlf", bases: [{ word: "Please", base: "please" }, { word: "help", base: "help" }, { word: "yourself", base: "yourself" }] }
+  - id: "en-0329"
+    target: "people"
+    ipa: "ˈpiːpəl"
+    pos: "noun"
+    tags: ["person"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Many people are here.", ipa: "ˈmɛni ˈpiːpəl ɑː hɪə", bases: [{ word: "Many", base: "many" }, { word: "people", base: "people" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "Good people.", ipa: "ɡʊd ˈpiːpəl", bases: [{ word: "Good", base: "good" }, { word: "people", base: "people" }] }
+  - id: "en-0330"
+    target: "person"
+    ipa: "ˈpɜːsən"
+    pos: "noun"
+    tags: ["person"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "He is a good person.", ipa: "hiː ɪz ə ɡʊd ˈpɜːsən", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "good", base: "good" }, { word: "person", base: "person" }] }
+      - { target: "Who is that person?", ipa: "huː ɪz ðæt ˈpɜːsən", bases: [{ word: "Who", base: "who" }, { word: "is", base: "be" }, { word: "that", base: "that" }, { word: "person", base: "person" }] }
+  - id: "en-0331"
+    target: "friend"
+    ipa: "fɹɛnd"
+    pos: "noun"
+    tags: ["person"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "He is my friend.", ipa: "hiː ɪz maɪ fɹɛnd", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "friend", base: "friend" }] }
+      - { target: "You are my friend.", ipa: "juː ɑː maɪ fɹɛnd", bases: [{ word: "You", base: "you" }, { word: "are", base: "be" }, { word: "my", base: "my" }, { word: "friend", base: "friend" }] }
+  - id: "en-0332"
+    target: "boy"
+    ipa: "bɔɪ"
+    pos: "noun"
+    tags: ["person"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "He is a boy.", ipa: "hiː ɪz ə bɔɪ", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "boy", base: "boy" }] }
+      - { target: "That boy is my friend.", ipa: "ðæt bɔɪ ɪz maɪ fɹɛnd", bases: [{ word: "That", base: "that" }, { word: "boy", base: "boy" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "friend", base: "friend" }] }
+  - id: "en-0333"
+    target: "girl"
+    ipa: "ˈɡɜːl"
+    pos: "noun"
+    tags: ["person"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "She is a girl.", ipa: "ʃiː ɪz ə ˈɡɜːl", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "girl", base: "girl" }] }
+      - { target: "This girl is my friend.", ipa: "ðɪs ˈɡɜːl ɪz maɪ fɹɛnd", bases: [{ word: "This", base: "this" }, { word: "girl", base: "girl" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "friend", base: "friend" }] }
+  - id: "en-0380"
+    kind: "set"
+    members: [{ ref: "en-0301" }, { ref: "en-0302" }, { ref: "en-0303" }, { ref: "en-0304" }, { ref: "en-0305" }]
+  - id: "en-0381"
+    kind: "set"
+    members: [{ ref: "en-0135" }, { ref: "en-0306" }, { ref: "en-0307" }, { ref: "en-0303" }, { ref: "en-0308" }, { ref: "en-0309" }, { ref: "en-0310" }]

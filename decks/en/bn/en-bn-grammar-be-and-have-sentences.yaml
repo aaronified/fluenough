@@ -1,0 +1,138 @@
+schema: 1
+id: "en-bn-grammar-be-and-have-sentences"
+kind: "layer"
+core: "en-grammar-be-and-have-sentences"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "হওয়া আর থাকা: বাক্য"
+description: "হওয়া (am, is, are) আর থাকা (have, has)-এর ষোলোটি বাক্য, প্রতিটার সঙ্গে দুটো ভুল শব্দ আর তার কারণ। প্রতিটা বাক্যের উচ্চারণ IPA-তে আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "en-4001":
+    native: "আমি ভালো আছি।"
+    notes:
+      "n1": "I-এর সঙ্গে সবসময় am: I am, you are, he is।"
+    confusables:
+      "c1": { why: "are আপনি, আমরা আর ওরা-র সঙ্গে, I-এর সঙ্গে নয়।" }
+      "c2": { why: "is সে, এটা-র সঙ্গে, I-এর সঙ্গে নয়।" }
+    bases: {"I": "আমি", "am": "হই", "fine": "ভালো"}
+  "en-4002":
+    native: "আপনি এখানে আছেন।"
+    notes:
+      "n1": "you-এর সঙ্গে are, একজন হোক বা অনেকে।"
+    confusables:
+      "c1": { why: "am শুধু I-এর সঙ্গে।" }
+      "c2": { why: "is সে, এটা-র সঙ্গে, you-এর সঙ্গে নয়।" }
+    bases: {"You": "আপনি", "are": "হন", "here": "এখানে"}
+  "en-4003":
+    native: "সে এখানে আছে।"
+    notes:
+      "n1": "he, she, it-এর সঙ্গে is।"
+    confusables:
+      "c1": { why: "are আপনি, আমরা আর ওরা-র সঙ্গে, he-এর সঙ্গে নয়।" }
+      "c2": { why: "am শুধু I-এর সঙ্গে।" }
+    bases: {"He": "সে (পুরুষ)", "is": "হয়", "here": "এখানে"}
+  "en-4004":
+    native: "এটা ভালো।"
+    notes:
+      "n1": "it-ও he আর she-র মতো: is।"
+    confusables:
+      "c1": { why: "are it-এর সঙ্গে নয়।" }
+      "c2": { why: "am শুধু I-এর সঙ্গে।" }
+    bases: {"It": "এটা", "is": "হয়", "good": "ভালো"}
+  "en-4005":
+    native: "আমরা এখানে আছি।"
+    notes:
+      "n1": "we-এর সঙ্গে are।"
+    confusables:
+      "c1": { why: "is he, she, it-এর সঙ্গে, we-এর সঙ্গে নয়।" }
+      "c2": { why: "am শুধু I-এর সঙ্গে।" }
+    bases: {"We": "আমরা", "are": "হন", "here": "এখানে"}
+  "en-4006":
+    native: "ওরা ওখানে আছে।"
+    notes:
+      "n1": "they-এর সঙ্গে are, we-এর মতো।"
+    confusables:
+      "c1": { why: "is they-এর সঙ্গে নয়।" }
+      "c2": { why: "has থাকা (have)-এর রূপ, হওয়া (be)-এর নয়।" }
+    bases: {"They": "ওরা", "are": "হন", "there": "ওখানে"}
+  "en-4007":
+    native: "আপনি কি ভালো আছেন?"
+    notes:
+      "n1": "প্রশ্নে ক্রিয়া কর্তার আগে: Are you...? Is he...?"
+    confusables:
+      "c1": { why: "is he, she, it-এর সঙ্গে; you-এর সঙ্গে are।" }
+      "c2": { why: "am শুধু I-এর সঙ্গে।" }
+    bases: {"Are": "হন", "you": "আপনি", "fine": "ভালো"}
+  "en-4008":
+    native: "সে কি এখানে আছে?"
+    notes:
+      "n1": "he-এর সঙ্গে প্রশ্নে is কর্তার আগে বসে।"
+    confusables:
+      "c1": { why: "are you, we, they-এর সঙ্গে আসে।" }
+      "c2": { why: "am শুধু I-এর সঙ্গে।" }
+    bases: {"Is": "হয়", "he": "সে (পুরুষ)", "here": "এখানে"}
+  "en-4009":
+    native: "আমি কি এখানে আছি?"
+    notes:
+      "n1": "I-এর সঙ্গে প্রশ্নে am।"
+    confusables:
+      "c1": { why: "is I-এর সঙ্গে নয়।" }
+      "c2": { why: "are I-এর সঙ্গে নয়।" }
+    bases: {"Am": "হই", "I": "আমি", "here": "এখানে"}
+  "en-4010":
+    native: "এটা কোথায়?"
+    notes:
+      "n1": "প্রশ্নের শব্দ where আগে, তারপর is, তারপর it।"
+    confusables:
+      "c1": { why: "are it-এর সঙ্গে নয়।" }
+      "c2": { why: "have হওয়া নয়, কাছে থাকা।" }
+    bases: {"Where": "কোথায়", "is": "হয়", "it": "এটা"}
+  "en-4011":
+    native: "আমার কাছে জল আছে।"
+    notes:
+      "n1": "have মানে কাছে থাকা; I-এর সঙ্গে have আসে।"
+    confusables:
+      "c1": { why: "has he, she, it-এর সঙ্গে, I-এর সঙ্গে নয়।" }
+      "c2": { why: "is হওয়া, কাছে থাকা নয়।" }
+    bases: {"I": "আমি", "have": "থাকা", "water": "জল"}
+  "en-4012":
+    native: "আপনার কাছে জল আছে।"
+    notes:
+      "n1": "you-এর সঙ্গে have, has নয়।"
+    confusables:
+      "c1": { why: "has he, she, it-এর সঙ্গে আসে।" }
+      "c2": { why: "am হওয়া-র রূপ, I-এর সঙ্গে।" }
+    bases: {"You": "আপনি", "have": "থাকা", "water": "জল"}
+  "en-4013":
+    native: "তার কাছে জল আছে।"
+    notes:
+      "n1": "he, she, it-এর সঙ্গে has, শেষে s।"
+    confusables:
+      "c1": { why: "have he-এর সঙ্গে নয়।" }
+      "c2": { why: "is হওয়া, কাছে থাকা নয়।" }
+    bases: {"He": "সে (পুরুষ)", "has": "আছে", "water": "জল"}
+  "en-4014":
+    native: "তার দুটি বাচ্চা আছে।"
+    notes:
+      "n1": "she-এর সঙ্গে has; two children বহুবচন।"
+    confusables:
+      "c1": { why: "have she-এর সঙ্গে নয়।" }
+      "c2": { why: "are হওয়া-র রূপ, she-এর সঙ্গে নয়।" }
+    bases: {"She": "সে (মহিলা)", "has": "আছে", "two": "দুই", "children": "বাচ্চারা"}
+  "en-4015":
+    native: "তাদের দুটি বাচ্চা আছে।"
+    notes:
+      "n1": "they-এর সঙ্গে have, has নয়।"
+    confusables:
+      "c1": { why: "has he, she, it-এর সঙ্গে আসে।" }
+      "c2": { why: "are হওয়া-র রূপ; এখানে থাকা দরকার।" }
+    bases: {"They": "ওরা", "have": "থাকা", "two": "দুই", "children": "বাচ্চারা"}
+  "en-4016":
+    native: "কার কাছে জল আছে?"
+    notes:
+      "n1": "who-এর সঙ্গে প্রশ্নে has, he বা she-র মতো।"
+    confusables:
+      "c1": { why: "have you, I, we, they-এর সঙ্গে আসে।" }
+      "c2": { why: "is হওয়া, কাছে থাকা নয়।" }
+    bases: {"Who": "কে", "has": "আছে", "water": "জল"}

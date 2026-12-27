@@ -1,0 +1,137 @@
+# English question words: who, where, when, why, how, which, whose, how many,
+# how much, or and maybe. A set card teaches the question words with what
+# (en-0133, first words). IPA: the Received Pronunciation forms of the words'
+# English Wiktionary entries.
+schema: 1
+id: "en-questions"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "questions"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-0201"
+    target: "who"
+    ipa: "huː"
+    pos: "pronoun"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Who is he?", ipa: "huː ɪz hiː", bases: [{ word: "Who", base: "who" }, { word: "is", base: "be" }, { word: "he", base: "he" }] }
+      - { target: "Who are you?", ipa: "huː ɑː juː", bases: [{ word: "Who", base: "who" }, { word: "are", base: "be" }, { word: "you", base: "you" }] }
+  - id: "en-0202"
+    target: "where"
+    ipa: "wɛə"
+    pos: "adv"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Where is it?", ipa: "wɛə ɪz ɪt", bases: [{ word: "Where", base: "where" }, { word: "is", base: "be" }, { word: "it", base: "it" }] }
+      - { target: "Where are you?", ipa: "wɛə ɑː juː", bases: [{ word: "Where", base: "where" }, { word: "are", base: "be" }, { word: "you", base: "you" }] }
+  - id: "en-0203"
+    target: "when"
+    ipa: "wɛn"
+    pos: "adv"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "When is it?", ipa: "wɛn ɪz ɪt", bases: [{ word: "When", base: "when" }, { word: "is", base: "be" }, { word: "it", base: "it" }] }
+      - { target: "When are you here?", ipa: "wɛn ɑː juː hɪə", bases: [{ word: "When", base: "when" }, { word: "are", base: "be" }, { word: "you", base: "you" }, { word: "here", base: "here" }] }
+  - id: "en-0204"
+    target: "why"
+    ipa: "waɪ"
+    pos: "adv"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Why are you here?", ipa: "waɪ ɑː juː hɪə", bases: [{ word: "Why", base: "why" }, { word: "are", base: "be" }, { word: "you", base: "you" }, { word: "here", base: "here" }] }
+      - { target: "Why not?", ipa: "waɪ nɒt", bases: [{ word: "Why", base: "why" }, { word: "not", base: "not" }] }
+  - id: "en-0205"
+    target: "how"
+    ipa: "haʊ"
+    pos: "adv"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "How are you?", ipa: "haʊ ɑː juː", bases: [{ word: "How", base: "how" }, { word: "are", base: "be" }, { word: "you", base: "you" }] }
+      - { target: "How is it?", ipa: "haʊ ɪz ɪt", bases: [{ word: "How", base: "how" }, { word: "is", base: "be" }, { word: "it", base: "it" }] }
+  - id: "en-0206"
+    target: "which"
+    ipa: "wɪtʃ"
+    pos: "other"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Which one?", ipa: "wɪtʃ wʌn", bases: [{ word: "Which", base: "which" }, { word: "one", base: "one" }] }
+      - { target: "Which is it?", ipa: "wɪtʃ ɪz ɪt", bases: [{ word: "Which", base: "which" }, { word: "is", base: "be" }, { word: "it", base: "it" }] }
+  - id: "en-0207"
+    target: "whose"
+    ipa: "huːz"
+    pos: "other"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Whose is this?", ipa: "huːz ɪz ðɪs", bases: [{ word: "Whose", base: "whose" }, { word: "is", base: "be" }, { word: "this", base: "this" }] }
+      - { target: "Whose is that?", ipa: "huːz ɪz ðæt", bases: [{ word: "Whose", base: "whose" }, { word: "is", base: "be" }, { word: "that", base: "that" }] }
+  - id: "en-0208"
+    target: "how many"
+    ipa: "haʊ ˈmɛni"
+    pos: "other"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "how", base: "how" }, { word: "many", base: "many" }]
+    examples:
+      - { target: "How many are there?", ipa: "haʊ ˈmɛni ɑː ðɛə", bases: [{ word: "How", base: "how" }, { word: "many", base: "many" }, { word: "are", base: "be" }, { word: "there", base: "there" }] }
+      - { target: "How many children?", ipa: "haʊ ˈmɛni ˈtʃɪldɹən", bases: [{ word: "How", base: "how" }, { word: "many", base: "many" }, { word: "children", base: "child" }] }
+  - id: "en-0209"
+    target: "how much"
+    ipa: "haʊ mʌtʃ"
+    pos: "other"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "how", base: "how" }, { word: "much", base: "much" }]
+    examples:
+      - { target: "How much is this?", ipa: "haʊ mʌtʃ ɪz ðɪs", bases: [{ word: "How", base: "how" }, { word: "much", base: "much" }, { word: "is", base: "be" }, { word: "this", base: "this" }] }
+      - { target: "How much water?", ipa: "haʊ mʌtʃ ˈwɔːtə", bases: [{ word: "How", base: "how" }, { word: "much", base: "much" }, { word: "water", base: "water" }] }
+  - id: "en-0210"
+    target: "or"
+    ipa: "ɔː"
+    pos: "other"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Yes or no?", ipa: "jɛs ɔː nəʊ", bases: [{ word: "Yes", base: "yes" }, { word: "or", base: "or" }, { word: "no", base: "no" }] }
+      - { target: "One or two?", ipa: "wʌn ɔː tuː", bases: [{ word: "One", base: "one" }, { word: "or", base: "or" }, { word: "two", base: "two" }] }
+  - id: "en-0211"
+    target: "maybe"
+    ipa: "ˈmeɪbi"
+    pos: "adv"
+    tags: ["question"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Maybe later.", ipa: "ˈmeɪbi ˈleɪtə", bases: [{ word: "Maybe", base: "maybe" }, { word: "later", base: "later" }] }
+      - { target: "Maybe, I don't know.", ipa: "ˈmeɪbi aɪ dəʊnt nəʊ", bases: [{ word: "Maybe", base: "maybe" }, { word: "I", base: "I" }, { word: "don't", base: "do not" }, { word: "know", base: "know" }] }
+  - id: "en-0280"
+    kind: "set"
+    members: [{ ref: "en-0201" }, { ref: "en-0202" }, { ref: "en-0203" }, { ref: "en-0204" }, { ref: "en-0205" }, { ref: "en-0206" }, { ref: "en-0207" }, { ref: "en-0133" }]
