@@ -20,6 +20,7 @@ import 'package:fluenough/features/today/daily_card.dart';
 import 'package:fluenough/ui/widgets/drill_frame.dart';
 import 'package:fluenough/ui/widgets/language_bar.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart' show RenderParagraph;
 import 'package:flutter/semantics.dart'
     show CustomSemanticsAction, SemanticsAction;
 import 'package:flutter/services.dart' show LogicalKeyboardKey, rootBundle;
@@ -858,6 +859,19 @@ void main() {
         find.descendant(of: bar(), matching: find.text(nameOf(state, 'hi'))),
         findsOneWidget,
       );
+    });
+
+    testWidgets('the selection still shows the whole name when the phone\'s '
+        'text grows while the app runs', (tester) async {
+      usePhone(tester);
+      final state = learnerLanguageBar(eight, choice: 'bn');
+      await pumpApp(tester, state: state);
+      tester.platformDispatcher.textScaleFactorTestValue = 1.4;
+      await tester.pumpAndSettle();
+      final name = tester.renderObject<RenderParagraph>(
+        find.descendant(of: pill(), matching: find.text(nameOf(state, 'bn'))),
+      );
+      expect(name.didExceedMaxLines, isFalse);
     });
 
     testWidgets('a farther glyph is smaller and fainter than a nearer one, '

@@ -180,8 +180,10 @@ Five, about equal, no file in common.
 
 Not part of the deck pull request. Line numbers are main at 0.18.0. One rule
 replaces the fixed English: **the app's language, in its own script, is known
-and locked; nothing else is assumed.** With the app in English, behaviour
-stays as it is today.
+and locked.** With the app in Hindi or Bengali, English and the Latin script
+are not assumed known. With the app in any other language, which English is not
+yet taught from, both stay known by default, as today, but can be changed. With
+the app in English, behaviour stays as it is today.
 
 | Where | Change |
 |---|---|
