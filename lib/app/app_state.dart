@@ -4526,8 +4526,16 @@ class AppState extends ChangeNotifier {
       if (script == null) continue;
       readers.putIfAbsent(script, () => <String>[]).add(parts.first);
     }
-    // Everyone reads the Latin script (#926), through English.
-    readers.putIfAbsent(latinScript, () => <String>['en']);
+    // The Latin script is read through English (#926), where that is assumed,
+    // and the app's own script through the app's language.
+    final app = appLanguageCode;
+    if (assumesEnglish(app)) {
+      readers.putIfAbsent(latinScript, () => <String>[englishCode]);
+    }
+    if (interfaceScripts[app] case final script?
+        when settings.scriptsRead[app] != false) {
+      readers.putIfAbsent(script, () => <String>[app]);
+    }
     return readers;
   }
 
@@ -6060,9 +6068,14 @@ class AppState extends ChangeNotifier {
 
   /// The script guide for a deck in [language] (#30, ADR-0016): the guide
   /// for the deck's own script ([LanguageInfo.script]), else the language's
-  /// default guide, or null if it has neither.
-  ScriptGuide? scriptGuideFor(LanguageInfo language) =>
-      _filesOf(language.code).scriptGuideFor(language.code, language.script);
+  /// default guide, or null if it has neither, worded in the language that
+  /// explains the course.
+  ScriptGuide? scriptGuideFor(LanguageInfo language) => _filesOf(language.code)
+      .scriptGuideFor(
+        language.code,
+        language.script,
+        native: courseNative(language.code),
+      );
 
   /// The code of the language whose unit holds the script guide with [key],
   /// from the directory (`scriptGuideKeys`), so that the Tips page reads that
@@ -6091,9 +6104,10 @@ class AppState extends ChangeNotifier {
   }
 
   /// [language]'s sound contrasts (#89, ADR-0015), or null if it has no
-  /// sounds file.
+  /// sounds file, worded in the language that explains the course.
   SoundContrasts? soundsFor(LanguageInfo language) =>
-      _filesOf(language.code).sounds[language.code];
+      _filesOf(language.code)
+          .soundsFor(language.code, native: courseNative(language.code));
 
   /// How [language] is romanised (#47), or null if it has no romanisation
   /// file.

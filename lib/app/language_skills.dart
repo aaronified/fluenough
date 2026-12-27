@@ -7,6 +7,7 @@ import '../core/languages/language_levels.dart';
 import '../core/languages/language_skills.dart';
 import '../core/review/review_pairs.dart';
 import 'app_state.dart';
+import 'course_explaining.dart';
 import 'placement_recheck.dart';
 
 /// What the Languages page reads and writes of the app (#907): each
@@ -36,18 +37,25 @@ extension LanguageSkillsOnState on AppState {
   List<String> _answered(SpokenLanguage language) =>
       language.scripts.isEmpty ? const <String>[''] : language.scripts;
 
+  /// Whether [script] of [language] (null: speaking and listening) is locked:
+  /// the app's own language in its own script, which is known (owner,
+  /// 2026-12-27).
+  bool isLocked(SpokenLanguage language, [String? script]) =>
+      language.code == appLanguageCode &&
+      (script == null || script == language.script);
+
+  /// Whether every skill of [language] is locked, so that there is nothing of
+  /// it to learn: the app's language, written in one script.
+  bool isWhollyLocked(SpokenLanguage language) =>
+      language.code == appLanguageCode && language.scripts.length < 2;
+
   /// What the learner said about [language]'s skills: what they set on the
   /// Languages page, else the older lists read as skills, so that nobody
   /// sees a change before they edit.
   LanguageSkills skillsOf(SpokenLanguage language) {
     final code = language.code;
+    final app = appLanguageCode;
     final stored = settings.languageSkillsOf(code);
-    // English is known until the learner says otherwise.
-    if (code == englishCode &&
-        stored == null &&
-        settings.languageLevelsOf(code) == null) {
-      return englishKnownByDefault();
-    }
     if (stored != null) {
       // Skills are kept for the whole app, the learned lists per profile: a
       // profile whose own list disagrees with the stored Learn (another
@@ -73,19 +81,32 @@ extension LanguageSkillsOnState on AppState {
       sign: language.isSign,
       typed: language.typed,
     );
-    // The Latin script is known for everyone.
-    return withLatinKnown(legacy, skillScripts(language));
+    var skills = assumesEnglish(app)
+        ? withLatinKnown(legacy, skillScripts(language))
+        : legacy;
+    // The app's language, and English where it is assumed, are known until
+    // the learner says otherwise.
+    if (stored == null &&
+        settings.languageLevelsOf(code) == null &&
+        !learningCodes.contains(code)) {
+      final assumed = assumedSkills(code, app);
+      for (final key in assumed?.held ?? const <SkillKey>[]) {
+        skills = skills.withState(key, SkillState.know);
+      }
+    }
+    return skills;
   }
 
   /// Makes English known in all four skills (#926) for an install from
-  /// before, as the migration does: one that has levels for English keeps
-  /// them, as the learner may have said them. The older lists follow, so
-  /// that everything reading "languages known" sees it. English goes last:
-  /// the languages are in the learner's order. A first launch (no spoken
-  /// language yet) is left to the setup, which saves English with its
-  /// answers.
+  /// before, as the migration does, where English is assumed: one that has
+  /// levels for English keeps them, as the learner may have said them. The
+  /// older lists follow, so that everything reading "languages known" sees it.
+  /// English goes last: the languages are in the learner's order. A first
+  /// launch (no spoken language yet) is left to the setup, which saves English
+  /// with its answers.
   void ensureEnglishKnown() {
     if (settings.spokenLanguages.isEmpty) return;
+    if (!assumesEnglish(appLanguageCode)) return;
     if (learningCodes.contains('en')) return;
     if (settings.languageLevelsOf(englishCode) != null) return;
     settings.setLanguageSkills('en', englishKnownByDefault().toStored());
@@ -106,10 +127,12 @@ extension LanguageSkillsOnState on AppState {
   /// script. The older default made it Learn for every language learned in
   /// Latin letters. A language whose only Learn skills are those is left
   /// alone, so that it is not turned into one that learns nothing. Learn can
-  /// still be chosen by hand afterwards, and is kept.
+  /// still be chosen by hand afterwards, and is kept. Where English is not
+  /// assumed, neither is the Latin script, and nothing saved is changed.
   void ensureLatinKnown() {
     if (settings.latinKnownDone) return;
     settings.latinKnownDone = true;
+    if (!assumesEnglish(appLanguageCode)) return;
     for (final code in settings.languagesWithSkills.toList()) {
       if (code == englishCode) continue;
       final skills = LanguageSkills.fromStored(
@@ -193,11 +216,16 @@ extension LanguageSkillsOnState on AppState {
   /// the same: Know is "Well", or "I get by" where kept; Learn keeps a level
   /// up to "I get by", else "New"; Leave keeps one up to "A little", else
   /// "Not yet". A language never listed and left out of everything stays
-  /// unlisted, but not English, which would read as known again.
+  /// unlisted, but not one assumed known ([assumedSkills]), which would read
+  /// as known again.
   void _keepLevels(SpokenLanguage language, LanguageSkills next) {
     final code = language.code;
     final kept = settings.languageLevelsOf(code);
-    if (kept == null && next.isAllLeave && code != englishCode) return;
+    if (kept == null &&
+        next.isAllLeave &&
+        assumedSkills(code, appLanguageCode) == null) {
+      return;
+    }
     int level(SkillKey key) {
       final at = kept?[key.id];
       return switch (next.stateOf(key)) {
@@ -321,14 +349,17 @@ extension LanguageSkillsOnState on AppState {
   }
 
   /// Takes [language] out of the languages known: no level, no skill, in no
-  /// list. English keeps an empty entry, or it would read as known again.
+  /// list. One assumed known keeps an empty entry, or it would read as known
+  /// again.
   void forgetLanguage(SpokenLanguage language) {
     final code = language.code;
     settings.setStoppedSkills(code, null);
     settings.setLevelClash(code, null);
     _applyLists(language, LanguageSkills());
     settings.setLanguageLevels(code, null);
-    if (code != englishCode) settings.setLanguageSkills(code, null);
+    if (assumedSkills(code, appLanguageCode) == null) {
+      settings.setLanguageSkills(code, null);
+    }
   }
 
   /// What puts the learner's language choices back as they are now, for
@@ -486,9 +517,9 @@ extension LanguageSkillsOnState on AppState {
       // A course the learner reviews uses the decks.
       if (reviewsLanguage(code)) continue;
       if (downloads.hasDecks(code)) await downloads.remove(code);
-      // One with levels stays listed, so it keeps its entry. So does
-      // English, or it would read as known again ([forgetLanguage]).
-      if (code != englishCode &&
+      // One with levels stays listed, so it keeps its entry. So does one
+      // assumed known, or it would read as known again ([forgetLanguage]).
+      if (assumedSkills(code, appLanguageCode) == null &&
           skills.isAllLeave &&
           settings.languageLevelsOf(code) == null) {
         settings.setLanguageSkills(code, null);

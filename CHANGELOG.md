@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Learn English from Hindi or Bengali.** The app's own language is now the one greyed out as known, so with the app in Hindi or Bengali you can learn English, starting with its alphabet.
+
 ## [0.18.0] - 2026-12-26
 
 ### Changed

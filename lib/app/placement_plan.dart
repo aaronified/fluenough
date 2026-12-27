@@ -1,5 +1,7 @@
+import '../core/languages/language_skills.dart';
 import '../core/models/deck.dart';
 import 'app_state.dart';
+import 'course_explaining.dart';
 import 'deck_catalog.dart';
 import 'placement.dart';
 
@@ -34,9 +36,9 @@ extension PlacementPlan on AppState {
   }
 
   /// The scripts of [code]'s course that a script check asks about: each
-  /// with script decks on its path, in path order. None for a course
-  /// written in Latin letters, which has none, and for a notation, which
-  /// placement does not place.
+  /// with script decks on its path, in path order. None for the Latin letters
+  /// where they are taken as known ([assumesEnglish]), and none for a
+  /// notation, which placement does not place.
   List<PlacementScript> placementScripts(String code, {String? native}) {
     final course = _wholeCourse(code, native: native);
     final byScript = <String, List<DeckEntry>>{};
@@ -49,7 +51,8 @@ extension PlacementPlan on AppState {
     final words = walkDecks(code, native: native);
     return <PlacementScript>[
       for (final MapEntry(key: script, value: scriptDecks) in byScript.entries)
-        if (script != 'latin' && scriptDecks.any((e) => e.isScript))
+        if ((script != latinScript || !assumesEnglish(appLanguageCode)) &&
+            scriptDecks.any((e) => e.isScript))
           (
             script: script,
             decks: scriptDecks,

@@ -49,6 +49,12 @@ Future<Set<String>?> askScript(
 ) {
   final l10n = AppLocalizations.of(context)!;
   final scripts = language.scripts;
+  // The app's language is known in its own script, so where it has one other,
+  // that is what there is to learn.
+  if (scripts.length == 2 &&
+      language.code == Localizations.localeOf(context).languageCode) {
+    return Future<Set<String>?>.value(<String>{scripts.last});
+  }
   return showModalBottomSheet<Set<String>>(
     context: context,
     isScrollControlled: true,
@@ -402,7 +408,7 @@ class _LanguagePageState extends State<LanguagePage>
           subtitle: l10n.stopBody,
           onTap: _stop,
         ),
-      if (!learning && view.canLearn && code != englishCode)
+      if (!learning && view.canLearn && !state.isWhollyLocked(language))
         GroupedTile(
           key: const ValueKey<String>('languages-learn'),
           leading: const Icon(Icons.add),

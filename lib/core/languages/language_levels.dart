@@ -196,9 +196,10 @@ class LanguageStanding {
 
   /// This standing with lessons started, as for a course added: every skill
   /// below "Well" is practised, from the level known, else "New". Of the
-  /// scripts, only [scripts]' Read and Write are practised (null: all). The
-  /// Latin letters, and [known] (skills read through another language), are
-  /// known where nothing was said of them. Where that leaves nothing to
+  /// scripts, only [scripts]' Read and Write are practised (null: all).
+  /// [known] (skills read through another language, the Latin letters among
+  /// them where the learner reads them) are known where nothing was said of
+  /// them. Where that leaves nothing to
   /// practise, the chosen skills are practised from "I get by".
   LanguageStanding learning({
     required Iterable<SkillKey> shape,
@@ -212,9 +213,7 @@ class LanguageStanding {
     for (final key in shape) {
       final level = next.putIfAbsent(
         key,
-        () => key.script == latinScript || known.contains(key)
-            ? SkillLevel.well
-            : SkillLevel.notYet,
+        () => known.contains(key) ? SkillLevel.well : SkillLevel.notYet,
       );
       if (chosen(key) && level < SkillLevel.well) kept.add(key);
     }

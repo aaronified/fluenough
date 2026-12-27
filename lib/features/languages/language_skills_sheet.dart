@@ -135,12 +135,14 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     }
   }
 
-  bool get _locked => _code == englishCode;
+  /// Whether [script] (null: speaking and listening) is locked: the app's
+  /// language in its own script.
+  bool _locked([String? script]) => _state.isLocked(_view.language, script);
 
-  bool _covers() => levelCovers(
+  bool _covers([String? script]) => levelCovers(
     levelFound: _state.levelFound(_code),
     taught: _view.canLearn,
-    english: _locked,
+    locked: _locked(script),
   );
 
   void _toast(String message) => showAppSnackBar(context, message);
@@ -186,7 +188,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       state: _stateOf(next.scriptLevelOf(script)),
       mark: scriptMarkOf(
         next.scriptLevelOf(script),
-        covered: next.scriptLevelOf(script).isKnow && _covers(),
+        covered: next.scriptLevelOf(script).isKnow && _covers(script),
       ),
       toLearn: next.scriptLevelOf(script) == ScriptLevel.learn,
     );
@@ -535,9 +537,10 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
                         : download.done / download.total,
                   ),
                 ],
-                if (_locked && _isDraft) ...<Widget>[
+                if (_state.isWhollyLocked(_view.language) &&
+                    _isDraft) ...<Widget>[
                   const SizedBox(height: 8),
-                  _Note(text: l10n.languagesEnglishLocked),
+                  _Note(text: l10n.languagesAppLocked(_name)),
                 ] else if (!_view.canLearn) ...<Widget>[
                   const SizedBox(height: 8),
                   _Note(text: l10n.languagesNoCourseNote(_name)),
@@ -735,7 +738,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       reviewOn: _state.settings.reviewDecks && !_view.language.isNotation,
       skills: _skills,
       rows: keys,
-      covered: (_) => _covers(),
+      covered: (k) => _covers(k.script),
     )) {
       subs.add(l10n.languagesFitLevel);
     }
@@ -790,8 +793,8 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       big: true,
       mark: markOf(state, covered: covered),
       name: name,
-      hint: _locked ? null : l10n.languagesTapToChange(next.label(l10n)),
-      onTap: _locked ? null : _cycleGesture,
+      hint: _locked() ? null : l10n.languagesTapToChange(next.label(l10n)),
+      onTap: _locked() ? null : _cycleGesture,
     );
   }
 
@@ -810,8 +813,8 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       big: true,
       mark: spokenMarkOf(level, covered: covered),
       name: name,
-      hint: _locked ? null : l10n.languagesTapToChange(next.label(l10n)),
-      onTap: _locked ? null : _cycleSpoken,
+      hint: _locked() ? null : l10n.languagesTapToChange(next.label(l10n)),
+      onTap: _locked() ? null : _cycleSpoken,
     );
   }
 
@@ -820,7 +823,7 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
   Widget _scriptPill(BuildContext context, String script) {
     final l10n = AppLocalizations.of(context)!;
     final level = _skills.scriptLevelOf(script);
-    final covered = level.isKnow && _covers();
+    final covered = level.isKnow && _covers(script);
     final next = nextScriptLevel(
       level,
       canLearn: _view.canLearn,
@@ -833,8 +836,10 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
       big: true,
       mark: scriptMarkOf(level, covered: covered),
       name: name,
-      hint: _locked ? null : l10n.languagesTapToChange(next.label(l10n)),
-      onTap: _locked ? null : () => _cycleScript(script),
+      hint: _locked(script)
+          ? null
+          : l10n.languagesTapToChange(next.label(l10n)),
+      onTap: _locked(script) ? null : () => _cycleScript(script),
       combined: true,
     );
   }

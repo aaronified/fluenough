@@ -243,6 +243,8 @@ class Catalog {
     Map<String, SoundContrasts> sounds = const <String, SoundContrasts>{},
     Map<String, Romanisation> romanisations = const <String, Romanisation>{},
     Map<String, ScriptGuide> scriptGuides = const <String, ScriptGuide>{},
+    Map<String, SoundContrasts> soundLayers = const <String, SoundContrasts>{},
+    Map<String, ScriptGuide> scriptGuideLayers = const <String, ScriptGuide>{},
   }) : decks = List<DeckEntry>.unmodifiable(decks),
        hidden = List<DeckEntry>.unmodifiable(hidden),
        broken = List<BrokenDeck>.unmodifiable(broken),
@@ -261,7 +263,11 @@ class Catalog {
        languagePaths = Map<String, LanguagePath>.unmodifiable(languagePaths),
        sounds = Map<String, SoundContrasts>.unmodifiable(sounds),
        romanisations = Map<String, Romanisation>.unmodifiable(romanisations),
-       scriptGuides = Map<String, ScriptGuide>.unmodifiable(scriptGuides);
+       scriptGuides = Map<String, ScriptGuide>.unmodifiable(scriptGuides),
+       soundLayers = Map<String, SoundContrasts>.unmodifiable(soundLayers),
+       scriptGuideLayers = Map<String, ScriptGuide>.unmodifiable(
+         scriptGuideLayers,
+       );
 
   /// Each language's daily facts (#48), by language code.
   final Map<String, FactsFile> facts;
@@ -319,11 +325,32 @@ class Catalog {
   /// one has none.
   final Map<String, ScriptGuide> scriptGuides;
 
+  /// Each sounds file and script guide as each native language's layer words
+  /// it (#498), by `<native>:<key>`, with the key of [sounds] or
+  /// [scriptGuides]. Those hold the one shown where the language explaining a
+  /// course has none.
+  final Map<String, SoundContrasts> soundLayers;
+  final Map<String, ScriptGuide> scriptGuideLayers;
+
   /// The guide for a deck in [script] (as its language block names it) of
   /// [language]: that script's own, else the language's default guide, or
-  /// null if it has neither.
-  ScriptGuide? scriptGuideFor(String language, String script) =>
-      scriptGuides[scriptGuideKey(language, script)] ?? scriptGuides[language];
+  /// null if it has neither. Each is worded in [native], where it can be.
+  ScriptGuide? scriptGuideFor(
+    String language,
+    String script, {
+    String? native,
+  }) {
+    for (final key in <String>[scriptGuideKey(language, script), language]) {
+      final guide = scriptGuideLayers['$native:$key'] ?? scriptGuides[key];
+      if (guide != null) return guide;
+    }
+    return null;
+  }
+
+  /// [language]'s sound contrasts, worded in [native] where they can be, or
+  /// null if it has no sounds file.
+  SoundContrasts? soundsFor(String language, {String? native}) =>
+      soundLayers['$native:$language'] ?? sounds[language];
 
   static final Catalog empty = Catalog(decks: const [], broken: const []);
 
@@ -389,6 +416,8 @@ class Catalog {
     sounds: sounds,
     romanisations: romanisations,
     scriptGuides: scriptGuides,
+    soundLayers: soundLayers,
+    scriptGuideLayers: scriptGuideLayers,
   );
 
   /// This catalog with other [decks] and [hidden], all else the same.
@@ -414,6 +443,8 @@ class Catalog {
     sounds: sounds,
     romanisations: romanisations,
     scriptGuides: scriptGuides,
+    soundLayers: soundLayers,
+    scriptGuideLayers: scriptGuideLayers,
   );
 
   /// This catalog without the decks at [paths], and with [extra] files told
@@ -443,6 +474,8 @@ class Catalog {
     sounds: sounds,
     romanisations: romanisations,
     scriptGuides: scriptGuides,
+    soundLayers: soundLayers,
+    scriptGuideLayers: scriptGuideLayers,
   );
 
   static int _rank(String path) => path.startsWith(addedDeckPrefix)
@@ -515,6 +548,12 @@ class Catalog {
       },
       scriptGuides: <String, ScriptGuide>{
         for (final u in units) ...u.scriptGuides,
+      },
+      soundLayers: <String, SoundContrasts>{
+        for (final u in units) ...u.soundLayers,
+      },
+      scriptGuideLayers: <String, ScriptGuide>{
+        for (final u in units) ...u.scriptGuideLayers,
       },
     );
   }
@@ -1363,6 +1402,8 @@ class DeckCatalog {
     final sounds = <String, SoundContrasts>{};
     final romanisations = <String, Romanisation>{};
     final scriptGuides = <String, ScriptGuide>{};
+    final soundLayers = <String, SoundContrasts>{};
+    final scriptGuideLayers = <String, ScriptGuide>{};
     final firstPath = <String, String>{};
     // Added decks after the bundled ones: a bundled deck keeps its id, and
     // the card a ref finds, when an added deck has them too.
@@ -1428,9 +1469,9 @@ class DeckCatalog {
         brokenCores.add(path);
       }
     }
-    // Which native language's guide a language shows: English where there
-    // is one, as every guide was English before the split. Choosing by the
-    // learner's language is not decided (#498).
+    // Which native language's guide a language shows where the language
+    // explaining the course has none: English where there is one, as every
+    // guide was English before the split (#498).
     final guideNative = <String, String>{};
     for (final path in paths) {
       final text = files[path]!;
@@ -1470,13 +1511,25 @@ class DeckCatalog {
             _ => throw StateError('not a guide core'),
           };
           _requirePrivateLanguage(path, language);
+          // A private file never replaces a built-in guide of the same
+          // language: it only fills a place nothing else holds.
+          final private = path.startsWith('private/');
+          switch (merged) {
+            case ScriptGuide():
+              final at = '${layer.native}:${merged.key}';
+              if (!private || !scriptGuideLayers.containsKey(at)) {
+                scriptGuideLayers[at] = merged;
+              }
+            case SoundContrasts():
+              final at = '${layer.native}:$language';
+              if (!private || !soundLayers.containsKey(at)) {
+                soundLayers[at] = merged;
+              }
+          }
           final key = '${layer.core}:$language';
           final earlier = guideNative[key];
           if (earlier == null || earlier != 'en' && layer.native == 'en') {
             guideNative[key] = layer.native;
-            // A private file never replaces a built-in guide of the same
-            // language: it only fills a place nothing else holds.
-            final private = path.startsWith('private/');
             switch (merged) {
               case ScriptGuide():
                 if (private) {
@@ -1817,6 +1870,8 @@ class DeckCatalog {
       sounds: sounds,
       romanisations: romanisations,
       scriptGuides: scriptGuides,
+      soundLayers: soundLayers,
+      scriptGuideLayers: scriptGuideLayers,
     );
   }
 

@@ -230,7 +230,7 @@ void main() {
     final state = await pumpLanguages(tester);
     await openPills(tester, state, 'en');
     final text = l10n(tester);
-    expect(find.text(text.languagesEnglishLocked), findsOneWidget);
+    expect(find.text(text.languagesAppLocked('English')), findsOneWidget);
     for (final id in <String>['spoken', 'script:latin']) {
       await tapKey(tester, 'skill-$id');
       expect(

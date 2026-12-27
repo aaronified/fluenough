@@ -114,10 +114,12 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
       final language = _byCode[code];
       if (language == null || learning.contains(code)) continue;
       final kept = settings.languageLevelsOf(code);
-      // "Known by default" is not an answer about English.
-      if (code == englishCode &&
-          kept == null &&
-          settings.languageSkillsOf(code) == null) {
+      // "Known by default" is not an answer: not about English, nor about
+      // the app's language where the older lists do not hold it.
+      if (kept == null &&
+          settings.languageSkillsOf(code) == null &&
+          assumedSkills(code, state.appLanguageCode) != null &&
+          (code == englishCode || !spoken.contains(code))) {
         continue;
       }
       if (kept == null && !state.listsLanguage(language)) continue;
@@ -688,12 +690,16 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     final scripts =
         draft.scripts[code]?.toSet() ??
         (code == 'ja' ? language.scripts : language.scripts.take(1)).toSet();
+    final app = appLanguageCode;
     final others = <String, LanguageSkills>{
+      // English where it is assumed, unless something was said of it here.
+      if (assumesEnglish(app)) englishCode: englishKnownByDefault(),
       for (final other in draft.known.keys)
-        if (other != code && other != englishCode && _byCode[other] != null)
+        if (_byCode[other] != null && draft.known[other]!.isNotEmpty)
           other: knownStanding(_byCode[other]!).toSkills(),
-      if (code != englishCode) englishCode: englishKnownByDefault(),
-    };
+      // The app's language is known whatever is said of it.
+      app: assumedSkills(app, app)!,
+    }..remove(code);
     final known = autoKnownFrom(
       scripts: <String>{for (final key in shape) ?key.script},
       others: others,
@@ -840,7 +846,9 @@ class SetupAnswers extends ChangeNotifier implements LearnerReading {
     // After the others are saved: the spoken list is never left empty.
     _forgetRemoved();
     // Not asked is not "Well": English is known only if it was said (ADR-0064).
-    if (!draft.known.containsKey(englishCode) &&
+    // Where it is not assumed, there is no default to write over.
+    if (assumesEnglish(app) &&
+        !draft.known.containsKey(englishCode) &&
         !draft.learn.contains(englishCode) &&
         settings.languageLevelsOf(englishCode) == null) {
       settings.setLanguageSkills(englishCode, const <String, String>{});

@@ -13380,9 +13380,14 @@
       }
     }
   },
-  "languagesEnglishLocked": "English is always known, so it cannot be changed.",
-  "@languagesEnglishLocked": {
-    "description": "Note on the English sheet: its skills are fixed as Know and the level found."
+  "languagesAppLocked": "{language} is always known, so it cannot be changed.",
+  "@languagesAppLocked": {
+    "description": "Note on the sheet of the app's own language: its skills are fixed as Know and the level found.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
   },
   "languagesAdd": "Add a language",
   "@languagesAdd": {
