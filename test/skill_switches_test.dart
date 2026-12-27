@@ -24,17 +24,19 @@ const _hear = SkillKey(SkillKind.hear);
 const _read = SkillKey(SkillKind.read, 'tamil');
 const _write = SkillKey(SkillKind.write, 'tamil');
 
-/// A Tamil course: a letter deck, then words.
+/// A Tamil course: a letter deck, then words, then a passage, which its path
+/// lists with the letters as needing the alphabet.
 const _tamil = <String, String>{
   'decks/ta/ta-path.yaml': '''
 schema: 1
 kind: path
 id: ta-path
 language: ta
-alphabet: [ta-en-script]
+alphabet: [ta-script, ta-story]
 units:
-  - [ta-en-script]
-  - [ta-en-words]
+  - [ta-script]
+  - [ta-words]
+  - [ta-story]
 ''',
   'decks/ta/ta-en-script.yaml': '''
 schema: 1
@@ -56,6 +58,22 @@ native: { code: en, iso639_3: eng, name: English }
 license: CC0-1.0
 cards:
   - { id: ta-0001, target: "நீர்", native: "water", reading: "neer" }
+''',
+  'decks/ta/ta-en-story.yaml': '''
+schema: 1
+id: ta-en-story
+name: "Story"
+kind: reading
+language: { code: ta, iso639_3: tam, name: Tamil, script: tamil }
+native: { code: en, iso639_3: eng, name: English }
+license: CC0-1.0
+passages:
+  - id: ta-story-01
+    title: "Water"
+    sentences:
+      - { text: "நீர்.", reading: "neer." }
+    questions:
+      - { id: ta-0002, prompt: { en: "Is this about water?" }, answer: true }
 ''',
 };
 
@@ -146,13 +164,42 @@ void main() {
         for (final unit in state.courseUnits('ta'))
           for (final entry in unit) entry.id,
       ],
-      <String>['ta-en-words'],
+      <String>['ta-en-words', 'ta-en-story'],
     );
     // Lessons still practise reading and writing the words.
     expect(
       state.standingOf(ta).practised,
       containsAll(<SkillKey>[_read, _write]),
     );
+  });
+
+  test('a passage listed with the letter decks follows the Read switch, and '
+      'stays when the letters are known', () async {
+    final state = await loaded();
+    final question = card(state, 'ta-en-story');
+    state.progress.record(
+      deckId: 'ta-en-story',
+      cardId: question.id,
+      mode: DrillMode.reading,
+      grade: 1,
+      now: _now.subtract(const Duration(days: 3)),
+    );
+
+    flip(state, _read);
+
+    expect(dueCards(state), isEmpty);
+    expect(state.dueForecast(days: 1), <int>[0]);
+    expect(state.hasDueInLog('ta'), isFalse);
+    expect(state.drillableModes(question), isNot(contains(DrillMode.reading)));
+
+    flip(state, _read);
+    say(state, _write, SkillLevel.well);
+
+    expect(dueCards(state), <String>{question.id});
+    expect(state.dueForecast(days: 1), <int>[1]);
+    expect(state.hasDueInLog('ta'), isTrue);
+    // No script unit is left to get past.
+    expect(state.scriptLearned('ta'), isTrue);
   });
 
   test('"Know it" switches Understand off, saying less switches it on again, '

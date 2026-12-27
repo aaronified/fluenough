@@ -704,7 +704,7 @@ CourseView? _courseView(
       ? -1
       : units.indexWhere(
           (u) =>
-              u.every(state.needsAlphabet) &&
+              state.isScriptUnit(u) &&
               u.first.language.script == learnedScripts.single,
         );
 
@@ -803,13 +803,12 @@ CourseView? _courseView(
   );
   lap('finished');
 
-  // The script, after its units: the first run of units that all need the
-  // alphabet, as `AppState.scriptLearned` reads it.
-  bool script(List<DeckEntry> unit) => unit.every(state.needsAlphabet);
-  final scriptStart = units.indexWhere(script);
+  // The script, after its units: the first run of script units, as
+  // `AppState.scriptLearned` reads it.
+  final scriptStart = units.indexWhere(state.isScriptUnit);
   if (scriptStart >= 0) {
     var end = scriptStart;
-    while (end + 1 < units.length && script(units[end + 1])) {
+    while (end + 1 < units.length && state.isScriptUnit(units[end + 1])) {
       end++;
     }
     final run = unitSteps.sublist(scriptStart, end + 1);

@@ -240,6 +240,8 @@ Understand or Read, and the partner moves while the finger is still down.
 - A script's letter decks are taught while Read or Write is on for it and its
   letters are below "Know it". Read letters at "Know it" drops the
   reading-the-letter drills, Write letters the writing ones.
+- A passage deck listed under the path's `alphabet` is not a letter deck: it
+  needs the script, Read governs it, and it stays when the letters are known.
 - Grammar, matching pairs, choosing and sound contrasts are asked whatever is
   switched.
 - Lessons, due counts, unit completion, placement credit, reminders and the

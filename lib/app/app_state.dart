@@ -3282,12 +3282,23 @@ class AppState extends ChangeNotifier {
   /// Whether lessons ask a pair of one of [languages], whose units are not
   /// loaded: only the log says whether its card is a letter one.
   bool Function(ProgressKey key) _askedByLog(Set<String> languages) {
-    final letters = <String>{
-      for (final event in progress.log)
-        if (languages.contains(languageOfId(event.cardId)) &&
-            progress.skills.isScriptDeck(event.deckId))
-          event.cardId,
-    };
+    final letters = <String>{};
+    // A passage's question is kept with the letter decks and is no letter.
+    final passages = <String>{};
+    for (final event in progress.log) {
+      if (!languages.contains(languageOfId(event.cardId))) continue;
+      if (event.mode == DrillMode.reading) {
+        passages.add(event.cardId);
+      } else if (progress.skills.isScriptDeck(event.deckId)) {
+        // Heard only, it is told by its deck, where that one is loaded.
+        if (deckById(event.deckId)?.deck.kind == DeckKind.reading) {
+          passages.add(event.cardId);
+        } else {
+          letters.add(event.cardId);
+        }
+      }
+    }
+    letters.removeAll(passages);
     final rules = <String, LessonRules>{
       for (final code in languages) code: lessonRulesOf(code),
     };
@@ -4455,7 +4466,7 @@ class AppState extends ChangeNotifier {
                   alphabet: alphabet,
                   scripts: scripts,
                 ) ||
-                _knowsLettersOf(e.language)),
+                _teachesKnownLetters(e)),
       );
     }
     final byId = <String, DeckEntry>{for (final e in course) e.id: e};
@@ -4475,16 +4486,22 @@ class AppState extends ChangeNotifier {
   /// letters they know. It can still be opened and studied.
   bool leavesOut(DeckEntry entry) =>
       needsAlphabet(entry) &&
-      (!learnsScriptOf(entry.language) || _knowsLettersOf(entry.language));
+      (!learnsScriptOf(entry.language) || _teachesKnownLetters(entry));
 
-  /// Whether the learner reads and writes [language]'s letters well.
-  bool _knowsLettersOf(LanguageInfo language) =>
-      lessonRulesOf(language.code).knowsLetters(language.script);
+  /// Whether [entry], one of the decks that need the alphabet, teaches letters
+  /// the learner reads and writes well. A passage deck among them teaches
+  /// none: it needs the script, and is read.
+  bool _teachesKnownLetters(DeckEntry entry) =>
+      entry.deck.kind != DeckKind.reading &&
+      lessonRulesOf(entry.language.code).knowsLetters(entry.language.script);
 
   /// The script whose letters [entry] teaches, where it is one of its
-  /// course's letter decks; null for any other deck.
+  /// course's letter decks; null for any other deck, a passage deck listed
+  /// with them included, which the Read switch governs.
   String? letterScriptOf(DeckEntry entry) =>
-      needsAlphabet(entry) ? entry.language.script : null;
+      needsAlphabet(entry) && entry.deck.kind != DeckKind.reading
+      ? entry.language.script
+      : null;
 
   /// The script [code]'s course starts with: the one most of its decks use.
   String primaryScript(String code) {
@@ -4779,22 +4796,25 @@ class AppState extends ChangeNotifier {
   bool needsAlphabet(DeckEntry entry) =>
       pathOf(entry)?.alphabet.contains(entry.id) ?? false;
 
+  /// Whether [unit] is one of the course's script units: every deck needs the
+  /// alphabet, and one of them teaches letters. A unit of passages alone is
+  /// none.
+  bool isScriptUnit(List<DeckEntry> unit) =>
+      unit.every(needsAlphabet) && unit.any((e) => letterScriptOf(e) != null);
+
   /// Whether the learner is past [language]'s script units: the first run
-  /// of units on its path whose decks all need the alphabet, each finished
-  /// or placed. Until then typed answers start in Latin letters and count
-  /// in full. True for a course with no such units.
+  /// of script units on its path ([isScriptUnit]), each finished or placed.
+  /// Until then typed answers start in Latin letters and count in full. True
+  /// for a course with no such units.
   bool scriptLearned(String language) {
     // The script units of the scripts learned (#623): one skipped is not
     // waited for.
     final units = courseUnits(language);
-    final path = units.isEmpty ? null : coursePathOf(language);
-    if (path == null) return true;
-    bool script(List<DeckEntry> unit) =>
-        unit.every((e) => path.alphabet.contains(e.id));
-    final start = units.indexWhere(script);
+    if (units.isEmpty || coursePathOf(language) == null) return true;
+    final start = units.indexWhere(isScriptUnit);
     if (start < 0) return true;
     for (final unit in units.skip(start)) {
-      if (!script(unit)) break;
+      if (!isScriptUnit(unit)) break;
       if (!unit.every(isFinished)) return false;
     }
     return true;
