@@ -98,6 +98,7 @@ class AnswerGrader {
     this.meaning = false,
     this.lojban = false,
     this.ignorePunctuation = false,
+    this.capitals = false,
     this.synonyms = SynonymSets.empty,
   });
 
@@ -137,6 +138,11 @@ class AnswerGrader {
   /// `c'est-à-dire`), and a curly apostrophe is the straight one. Without
   /// it, only the marks at the two ends are dropped.
   final bool ignorePunctuation;
+
+  /// Compare case as written, for an answer that is a capital letter: a
+  /// small one is another letter to the learner of the alphabet. Elsewhere
+  /// case is ignored, since a phone keyboard capitalises by itself.
+  final bool capitals;
 
   /// With [meaning]: sets of words that mean the same, each accepting the
   /// others (ADR-0050). Tried after the card's own answers match no better,
@@ -271,10 +277,12 @@ class AnswerGrader {
     return keys.isEmpty ? [_normalise(candidate)] : keys;
   }
 
-  /// One spelling for text that looks the same ([canonical]), case folding,
-  /// whitespace collapsing and terminal punctuation removal.
+  /// One spelling for text that looks the same ([canonical]), case folding
+  /// (not with [capitals]), whitespace collapsing and terminal punctuation
+  /// removal.
   String _normalise(String input) {
-    var text = canonical(input).trim().toLowerCase();
+    var text = canonical(input).trim();
+    if (!capitals) text = text.toLowerCase();
     text = text.replaceAll(_spaces, ' ');
     if (lojban) {
       text = text.replaceAll(RegExp(r'[\s.,]'), '').replaceAll('h', "'");

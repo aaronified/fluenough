@@ -1,4 +1,5 @@
 import '../core/data/course_path.dart' show Milestone, PlanUnit;
+import '../core/languages/language_skills.dart' show latinScript;
 import '../core/models/card.dart';
 import '../core/models/deck.dart' show LanguageInfo;
 import '../core/models/drill_mode.dart';
@@ -239,6 +240,11 @@ extension PlacementRunSetup on AppState {
     final assurances = result.assurances(
       overrides: overrides,
       scripts: plan.scripts.length,
+      // Latin letters have no letter check: reading the words written in
+      // them is the check (English, for a learner from Hindi).
+      readByWords: plan.shown.script == latinScript
+          ? plan.scripts.indexWhere((s) => s.script == latinScript)
+          : -1,
     );
     writePlacementReadout(
       code,

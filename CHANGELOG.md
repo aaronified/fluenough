@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - **Language names stay whole on the top bar.** The name at the top is no longer cut short when your phone uses bold text, or when you change your text size while the app is open.
+- **Progress counts the Latin letters you learn.** If you chose to learn the alphabet for Hungarian or Old English, the letters you practise from now on count under Script in Progress.
 
 ## [0.18.0] - 2026-12-26
 

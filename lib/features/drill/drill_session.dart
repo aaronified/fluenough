@@ -15,6 +15,7 @@ import '../../core/grading/answer_grader.dart';
 import '../../core/grading/meaning_rules.dart' show meaningKey;
 import '../../core/grading/romanised.dart';
 import '../../core/grading/self_grade.dart';
+import '../../core/languages/language_skills.dart' show latinScript;
 import '../../core/logs/log_entry.dart' show describeError;
 import '../../core/models/card.dart';
 import '../../core/models/deck.dart';
@@ -782,6 +783,7 @@ class DrillSession extends ChangeNotifier {
                 : deck.language.articles,
             meaning: hearsMeaning && _meaningIsEnglish,
             lojban: !hearsMeaning && deck.language.isLojban,
+            capitals: _needsCapital,
             synonyms: _state.synonyms,
           );
     var graded = grader.grade(
@@ -838,6 +840,16 @@ class DrillSession extends ChangeNotifier {
     _phase = DrillPhase.feedback;
     notifyListeners();
   }
+
+  /// Whether the typed answer has to be a capital: a letter of a Latin
+  /// alphabet deck that is a capital, asked for in writing. A letter only
+  /// heard has no case.
+  bool get _needsCapital =>
+      item.mode != DrillMode.listening &&
+      item.card.pos == 'letter' &&
+      deck.language.script == latinScript &&
+      item.card.target != item.card.target.toLowerCase() &&
+      _state.needsAlphabet(deck);
 
   /// Whether [typed] is in Latin letters where the answer is asked in
   /// another script (#2395): not a mistake about the word, so not graded.
@@ -1879,6 +1891,8 @@ class DrillSession extends ChangeNotifier {
       final card = item.card;
       final script = deck.language.script;
       final firstScript = writtenTarget == card.target;
+      // A reading has no language's capitals to keep.
+      final language = rearrangesReading ? null : deck.language.code;
       // A tile another accepted order needs is needed, too.
       final needed = <String>{
         ...answer,
@@ -1899,7 +1913,9 @@ class DrillSession extends ChangeNotifier {
                 : other.targetIn(inputScript, firstScript: script);
             // As a tile of the answer is written: a mark at its edge is
             // not part of it.
-            final found = written == null ? null : tilesOf(written);
+            final found = written == null
+                ? null
+                : tilesOf(written, language: language);
             text = found != null && found.length == 1 ? found.single : null;
           }
         } else if (rearrangesReading) {
@@ -1909,7 +1925,9 @@ class DrillSession extends ChangeNotifier {
         } else if (firstScript) {
           text = confusable.word;
         }
-        final tile = text?.trim().toLowerCase();
+        final tile = text == null
+            ? null
+            : tileWord(text.trim(), language: language);
         if (tile == null ||
             tile.isEmpty ||
             tile.contains(RegExp(r'\s')) ||
@@ -2112,11 +2130,12 @@ class DrillSession extends ChangeNotifier {
 
   /// The script [entry] was shown in, or its answer [typed] or put in
   /// order in, for the script skills (#653): one the learner learns, in
-  /// which the language needs a reading. Null for an answer typed, or put
-  /// in order, in Latin letters; for a card shown in a script the learner
-  /// does not learn; and where nothing is shown in the script: said, heard
-  /// for its meaning, a number's digits, or a reading question. With two
-  /// scripts learned, the one the card is shown in first.
+  /// which the language needs a reading, or the Latin letters an alphabet
+  /// deck teaches. Null for an answer typed, or put in order, in Latin
+  /// letters in place of another script; for a card shown in a script the
+  /// learner does not learn; and where nothing is shown in the script: said,
+  /// heard for its meaning, a number's digits, or a reading question. With
+  /// two scripts learned, the one the card is shown in first.
   @visibleForTesting
   String? answerScript(SessionItem entry, {String? typed}) {
     final language = _state.deckOf(entry.card)?.language;
@@ -2154,9 +2173,14 @@ class DrillSession extends ChangeNotifier {
       script = _state.targetShown(entry.card, language).language.script;
     }
     final learned = _state.learnedScripts(language);
-    return learned.contains(script) && language.inScript(script).needsReading
-        ? script
-        : null;
+    if (!learned.contains(script)) return null;
+    // Latin letters have no reading to go by, but where an alphabet deck
+    // teaches them (English), a letter learnt there counts.
+    final taught =
+        language.inScript(script).needsReading ||
+        (script == latinScript &&
+            _state.needsAlphabet(_state.deckOf(entry.card)!));
+    return taught ? script : null;
   }
 
   // ---------------------------------------------------------------------------

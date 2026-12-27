@@ -160,13 +160,25 @@ class V3Result {
   /// Whether Read and Write were left out because the script cannot be read.
   bool get needsScript => skills.any((s) => s.status == V3Status.needsScript);
 
+  /// Whether words were read: Read or Write starts past the very beginning,
+  /// by the run or by the learner's [overrides] (as [assurances] takes them).
+  bool readsWords(Map<PlacementSkill, int> overrides) => skills.any(
+    (s) =>
+        (s.skill == PlacementSkill.read || s.skill == PlacementSkill.write) &&
+        (overrides[s.skill] ?? (s.placed ? s.startUnit : 0)) > 0,
+  );
+
   /// What the placement write reads: [assurancesFromJoint] with the skills
   /// the run left out as not tested, and a learner's [overrides] (how many
   /// decks of the path the skill starts after, 0 for the very beginning)
-  /// replacing a skill's start.
+  /// replacing a skill's start. [readByWords] is the script, by its index,
+  /// that has no letter check and is the one the questions are written in
+  /// (the Latin letters of English): words read in it credit it as read. -1
+  /// for none.
   Map<PlacementSkill, SkillAssurance> assurances({
     Map<PlacementSkill, int> overrides = const <PlacementSkill, int>{},
     int scripts = 0,
+    int readByWords = -1,
   }) {
     final out = <PlacementSkill, SkillAssurance>{
       if (readout != null) ...assurancesFromJoint(readout!, levels),
@@ -219,6 +231,17 @@ class V3Result {
       for (var i = 0; i < kScriptSkills.length; i++) {
         credit(i, gate);
       }
+    }
+    if (readByWords >= 0 && readsWords(overrides)) {
+      credit(
+        readByWords,
+        const ScriptGateResult(
+          level: ScriptLevel.all,
+          items: 0,
+          skipped: false,
+          posterior: <ScriptLevel, double>{},
+        ),
+      );
     }
     for (final e in overrides.entries) {
       final decks = e.value.clamp(0, levels.deckCount);
