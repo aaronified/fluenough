@@ -1,0 +1,34 @@
+schema: 1
+id: "en-bn-grammar-present-simple"
+kind: "layer"
+core: "en-grammar-present-simple"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সাধারণ বর্তমান কাল"
+description: "সাধারণ বর্তমান কাল: I, you, we আর they-এর সঙ্গে ক্রিয়া সাদা থাকে (I go), আর he, she, it-এর সঙ্গে ক্রিয়ায় -s বা -es বসে (he goes)। সতেরোটি ক্রিয়া, প্রতিটার দুটো বাক্য। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "সাধারণ বর্তমান কাল"
+  slot_name: "কর্তা"
+  slots:
+    "I / you / we / they": "I, you, we বা they-এর সঙ্গে ক্রিয়ার সাদা রূপ: I go।"
+    "he / she / it": "he, she বা it-এর সঙ্গে ক্রিয়ার শেষে -s বা -es: he goes।"
+  entries:
+    "go": "যাওয়া। I go to school.; He goes to school."
+    "come": "আসা। I come from Delhi.; He comes from Delhi."
+    "eat": "খাওয়া। I eat rice.; He eats rice."
+    "drink": "পান করা। I drink tea.; He drinks tea."
+    "sleep": "ঘুমানো। I sleep at night.; He sleeps at night."
+    "read": "পড়া। I read a book.; He reads a book."
+    "write": "লেখা। I write a letter.; He writes a letter."
+    "do": "করা। I do my homework.; He does his homework."
+    "have": "খাওয়া (দুপুরের খাবার), থাকা। I have lunch.; He has lunch."
+    "see": "দেখা। I see the sea.; He sees the sea."
+    "speak": "বলা। I speak English.; He speaks English."
+    "want": "চাওয়া। I want some water.; He wants some water."
+    "like": "পছন্দ করা। I like music.; He likes music."
+    "know": "জানা। I know the answer.; He knows the answer."
+    "play": "খেলা। I play football.; He plays football."
+    "buy": "কেনা। I buy milk.; He buys milk."
+    "walk": "হাঁটা। I walk to the park.; He walks to the park."
+  notes: "I, you, we আর they-এর সঙ্গে ক্রিয়ার রূপ একই থাকে: I go, we go, you go, they go। he, she আর it-এর সঙ্গে ক্রিয়ার শেষে -s বসে: he drinks, she reads। যে ক্রিয়ার শেষে s, sh, ch, x বা o আছে, সেখানে -es বসে: goes, washes, does। have বদলে has হয়, আর do বদলে does। 'I' সবসময় বড় হাতের অক্ষরে লেখা হয়।"
