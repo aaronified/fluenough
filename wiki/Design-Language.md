@@ -53,8 +53,24 @@ Colours are `ColorScheme` roles, corners `AppRadii`, text `TextTheme` styles.
 | Pinned chevron | `secondaryContainer` | 48 wide, 8 from the banner; its top, bottom and height the answer banner's (the buttons' where there is no banner); `card` corners on the inner side | |
 | Chips, filled and tonal buttons, dialogs, snackbars | as today | | |
 
-The skills sheet's pair card (`.pair`) is the same card without a band: a name
-row (`labelLarge`) over a `surface` box (`field`), 8 of padding.
+The skill cards of a language's page, its sheet and setup (`SkillSliders`,
+`lib/features/languages/skill_sliders.dart`) are header cards in the same two
+tones, 12 between, with no card around them. The band holds the badge
+(`CardBadge`, or the script's letter on the same `primary` square), the title
+("Understand · Speak", or "{script} letters") and, on a letters card, the line
+about the letters. The track, the lock marks, the Practise switches and the
+Practise block, under an `outlineVariant` divider, are in the body. A locked
+card keeps its band and greys its body. A course card's skill pills: a level's
+colour and icon for Understand, Speak and a script's letters;
+`secondaryContainer` for a practised Read or Write; a dashed `outline` pill for
+a skill switched off.
+
+The mockup `skills-practise` drew these cards without a band. The owner asked
+for the two tones (and the mockup was removed once built, git history):
+
+> "B. But use the dual tone aesthetics. Build."
+>
+> Owner, 2026-12-27
 
 Not taken from the mockup: its 22 and 28 corners (not on the app's scale; use
 24) and its drawing of the app and navigation bars (the app's own stay).
@@ -121,7 +137,7 @@ class CardBadge extends StatelessWidget {
   is given the colour by its caller.
 - It adds no `Semantics`. The caller keeps its own.
 - Used by `CourseCard`, `WordsSummary`, the dictionary download card,
-  `StreakCard` and Today's culture card.
+  `StreakCard`, Today's culture card and the skill cards.
 - `HeaderBand` alone tops the two cards that are one tap target as a whole and
   keep their own ink: Mastery by skill and the Settings profile card.
 

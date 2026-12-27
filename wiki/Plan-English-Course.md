@@ -215,7 +215,7 @@ As built (decided in the app pull request, the owner can change any of them):
   the reading and writing of the app's own script are greyed at Know it. What
   was already saved of those skills is shown as known and not written over, and
   shows again with the app in another language. This holds for English with the
-  app in English too; the Latin script of another course is not locked.
+  app in English too.
 - **Reviews and facts** count the app's language, its own script read, as
   known, though nothing is saved for it: its sliders cannot be moved to say so.
   Not while a course practises it in that script.
@@ -224,11 +224,25 @@ As built (decided in the app pull request, the owner can change any of them):
 - **A course already going** in the language the app is changed to is left as
   it is: the tracks it practises keep their lessons and can be changed. A track
   locks once it is stopped.
-- **Read of English** does not go to Skip with the app in Hindi or Bengali.
-  Write does: the alphabet stays in lessons while Read is in them.
+- **Read of English** stays on with the app in Hindi or Bengali while the
+  Latin letters are below Know it: its switch is drawn disabled. Write can be
+  switched off. Saying the letters are known leaves the alphabet decks out.
 - **English said not to be read** (below "I get by") takes the Latin script's
   Read and Write out of what is assumed. A skill never asked about stays
   assumed.
+
+Changed on 2026-12-27 with the skill switches
+([Plan-Language-Selection](Plan-Language-Selection.md), "Skill sliders, levels
+and switches"). Owner: "B. But use the dual tone aesthetics. Build."
+
+- **The app's script is locked at Know it in every course's letters**, so an
+  app in English shows the Latin letters of Spanish as known and not to be
+  changed. The Read and Write switches of that course stay. This replaces "the
+  Latin script of another course is not locked".
+- **A letters card on the English course** says that lessons start with the
+  alphabet, or, at Know it, that they skip it.
+- **A course already going** in the language the app is switched to keeps the
+  behaviour above.
 
 ## Follow-ups
 
