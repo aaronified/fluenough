@@ -252,9 +252,10 @@ at "Know it" (the Read and Write switches are not). A locked card keeps its
 band and greys its body, and the levels saved are not written over.
 
 **Course cards** (the Skills tile): Understand and Speak are pills in their
-level's colour, dashed with "not practised" said where switched off (none at
-New and off). Read and Write are pills with no level, dashed where off. A
-script's letters have a pill with their level, or a lock.
+level's colour, drawn dashed where switched off (no pill where also "New").
+Read and Write are pills with no level, dashed where off. Each script's letters
+have a pill with their level, or a lock. Screen readers say "not practised" for
+a dashed pill. What Settings has off changes no pill.
 
 **Elsewhere**
 
@@ -423,6 +424,10 @@ CHANGELOG, Changed: `- **Smaller downloads.** Each course downloads only the
 language that explains it, plus English for anything not yet written in it.`
 
 ### Slice 3: the levels and the language page
+
+Its Skip stop, its single knob for level and practice, and the string keys that
+went with them were replaced on 2026-12-27 ("Skill sliders, levels and
+switches", above).
 
 Files: new `core/languages/language_levels.dart`,
 `core/languages/language_skills.dart`, `settings.dart`,
