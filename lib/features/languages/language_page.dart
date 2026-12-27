@@ -1,7 +1,8 @@
 /// One language's page (wiki/Plan-Language-Selection.md, the mockup
-/// `language-selection`): a slider for each skill, what explains its lessons,
-/// Find my level, the details, and learning or stopping it. Every change is
-/// saved at once. Also the sliders alone, "Skills in X", in a sheet.
+/// `skills-practise`): a card for its skills spoken and one for each script's
+/// letters, what explains its lessons, Find my level, the details, and
+/// learning or stopping it. Every change is saved at once. Also the cards
+/// alone, "Skills in X", in a sheet.
 library;
 
 import 'dart:async';
@@ -148,24 +149,23 @@ mixin _SkillMoves<T extends StatefulWidget> on State<T> {
   String get code => view.code;
   List<SkillKey> get shape => state.skillShape(language);
 
-  /// Whether the last move would have left lessons with no skill.
-  bool needOne = false;
-
   /// The skills lessons took up that the phone has not been checked for.
   final Set<SkillKey> pending = <SkillKey>{};
+
+  /// Whether [language] is a course: lessons take it, even with every switch
+  /// off, as Settings can leave it.
+  bool isCourse(LanguageStanding standing) =>
+      standing.practised.isNotEmpty ||
+      (state.learningCodes.contains(code) && !state.isWhollyLocked(language));
 
   Future<void> moveSkill(SkillKey key, int stop) async {
     if (state.lockedKeys(language).contains(key)) return;
     final standing = state.standingOf(language);
-    final course = standing.practised.isNotEmpty;
-    final next = standing.atStop(key, stop, shape: shape, course: course);
+    final course = isCourse(standing);
+    final result = standing.moved(key, stop, shape: shape);
+    final next = result.standing;
     final moved = next.changedFrom(standing);
     if (moved.isEmpty) return;
-    if (course && next.practised.isEmpty) {
-      state.haptics.error();
-      setState(() => needOne = true);
-      return;
-    }
     final turnedOn = next.practised.difference(standing.practised);
     if (!await saveStanding(next) || !mounted) return;
     // A level said by hand answers what a check found.
@@ -183,10 +183,36 @@ mixin _SkillMoves<T extends StatefulWidget> on State<T> {
       language: view.nameIn(AppLocalizations.of(context)!),
       notation: language.isNotation,
     );
+    if (result.keptOn) {
+      // "Know it" left the only skill of lessons in them.
+      state.haptics.error();
+      showAppSnackBar(context, AppLocalizations.of(context)!.skillsKeptOn);
+    }
     setState(() {
-      needOne = false;
       pending.removeWhere((k) => !next.practises(k));
       pending.addAll(turnedOn.where((k) => skillNeedsCheck(state, view, k)));
+    });
+  }
+
+  /// Turns lessons' practice of [key] on or off, as its switch says; they keep
+  /// at least one skill.
+  void flipSkill(SkillKey key) {
+    final standing = state.standingOf(language);
+    final result = standing.flipped(key, held: state.heldKeys(language));
+    if (result.refused) {
+      state.haptics.error();
+      showAppSnackBar(context, AppLocalizations.of(context)!.skillsNeedOne);
+      return;
+    }
+    final next = result.standing;
+    // An Undo still showing would take this change back with its own.
+    hideAppSnackBar();
+    state.applyStanding(language, next);
+    final on = next.practises(key);
+    state.haptics.toggle(on);
+    setState(() {
+      pending.removeWhere((k) => !next.practises(k));
+      if (on && skillNeedsCheck(state, view, key)) pending.add(key);
     });
   }
 
@@ -258,42 +284,27 @@ mixin _SkillMoves<T extends StatefulWidget> on State<T> {
     stop: () => !mounted,
   );
 
-  /// The sliders, and why a move was not made.
-  Widget sliders(
-    AppLocalizations l10n,
-    LanguageStanding standing, {
-    required bool inCard,
-  }) {
+  /// The language's skill cards, with their switches where it is a course.
+  Widget sliders(AppLocalizations l10n, LanguageStanding standing) =>
+      SkillSliders(
+        standing: standing,
+        shape: shape,
+        course: isCourse(standing),
+        language: view.nameIn(l10n),
+        notation: language.isNotation,
+        facts: SkillFacts.of(state, language),
+        onSet: moveSkill,
+        onFlip: flipSkill,
+      );
+
+  /// What the cards are for, over them where they have switches.
+  Widget intro(AppLocalizations l10n) {
     final theme = Theme.of(context);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: <Widget>[
-        SkillSliders(
-          standing: standing,
-          shape: shape,
-          course: standing.practised.isNotEmpty,
-          language: view.nameIn(l10n),
-          notation: language.isNotation,
-          inCard: inCard,
-          locked: state.lockedKeys(language),
-          noSkip: state.noSkipKeys(language),
-          onSet: moveSkill,
-        ),
-        if (needOne)
-          Semantics(
-            liveRegion: true,
-            child: Padding(
-              padding: const EdgeInsetsDirectional.only(top: 6),
-              child: Text(
-                l10n.skillsNeedOne,
-                style: theme.textTheme.bodyMedium!.copyWith(
-                  color: theme.colorScheme.error,
-                  fontWeight: FontWeight.w700,
-                ),
-              ),
-            ),
-          ),
-      ],
+    return Text(
+      l10n.skillsIntro,
+      style: theme.textTheme.bodyMedium!.copyWith(
+        color: theme.colorScheme.onSurfaceVariant,
+      ),
     );
   }
 }
@@ -362,7 +373,7 @@ class _LanguagePageState extends State<LanguagePage>
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final standing = state.standingOf(language);
-    final learning = standing.practised.isNotEmpty;
+    final learning = isCourse(standing);
     final listed = state.listsLanguage(language);
     final name = view.nameIn(l10n);
     final muted = theme.textTheme.bodyMedium!.copyWith(
@@ -387,6 +398,7 @@ class _LanguagePageState extends State<LanguagePage>
         !state.reviewsLanguage(code);
     final use = learning ? state.courseNative(code) : null;
     final clash = state.settings.levelClashOf(code);
+    final why = _why(l10n);
 
     final rows = <Widget>[
       if (learning &&
@@ -431,8 +443,17 @@ class _LanguagePageState extends State<LanguagePage>
       appBar: AppBar(
         title: Text(
           // A course by its title; a language known by what the app calls it.
+          // The app's language in two scripts is named in both, as one of
+          // them is known here.
           learning
-              ? courseTitle(l10n, state, all, code)
+              ? code == state.appLanguageCode && language.scripts.length > 1
+                    ? languageTitle(
+                        l10n,
+                        language,
+                        LanguageStanding(practised: shape.toSet()),
+                        view.nameIn(l10n),
+                      )
+                    : courseTitle(l10n, state, all, code)
               : shippedName(code) ??
                     languageTitle(l10n, language, standing, view.nameIn(l10n)),
           maxLines: 2,
@@ -474,25 +495,14 @@ class _LanguagePageState extends State<LanguagePage>
               ),
             ),
             const SizedBox(height: 8),
-            Material(
-              color: scheme.surfaceContainerLow,
-              shape: AppCards.shape(scheme),
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(10, 10, 10, 4),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: <Widget>[
-                    sliders(l10n, standing, inCard: true),
-                    if (!learning && canExplain)
-                      Padding(
-                        padding: const EdgeInsetsDirectional.only(bottom: 6),
-                        child: Text(l10n.levelReadHint, style: muted),
-                      ),
-                  ],
-                ),
-              ),
-            ),
-            if (learning && _knowsSpoken(standing, read)) ...<Widget>[
+            if (why != null) ...<Widget>[why, const SizedBox(height: 8)],
+            if (learning) ...<Widget>[intro(l10n), const SizedBox(height: 12)],
+            sliders(l10n, standing),
+            if (!learning && canExplain) ...<Widget>[
+              const SizedBox(height: 8),
+              Text(l10n.levelReadHint, style: muted),
+            ],
+            if (learning && _startsWithScript(standing)) ...<Widget>[
               const SizedBox(height: 8),
               Text(l10n.startsWithScript, style: muted),
             ],
@@ -582,11 +592,53 @@ class _LanguagePageState extends State<LanguagePage>
           ) ??
           false);
 
-  /// Speaks it, cannot read it: lessons start with the script.
-  bool _knowsSpoken(LanguageStanding standing, SkillKey? read) =>
-      read != null &&
-      standing.level(const SkillKey(SkillKind.speak)) >= SkillLevel.getBy &&
-      standing.level(read) < SkillLevel.getBy;
+  /// Speaks it, cannot read its script: lessons start with the letters. Not
+  /// said of English, whose card says it, nor of Latin letters.
+  bool _startsWithScript(LanguageStanding standing) {
+    if (code == englishCode) return false;
+    final locked = state.lockedKeys(language);
+    final read = shape
+        .where((k) => k.kind == SkillKind.read && !locked.contains(k))
+        .firstOrNull;
+    return read != null &&
+        read.script != latinScript &&
+        standing.level(const SkillKey(SkillKind.speak)) >= SkillLevel.getBy &&
+        standing.level(read) < SkillLevel.getBy;
+  }
+
+  /// On the page of the app's own language, why its locked sliders do not
+  /// move.
+  Widget? _why(AppLocalizations l10n) {
+    if (code != state.appLanguageCode) return null;
+    final untaught = state.untaughtKeys(language);
+    if (untaught.isEmpty) return null;
+    final script = untaught
+        .where((k) => k.kind == SkillKind.read)
+        .firstOrNull
+        ?.script;
+    // Where a second script is left to learn, the line names the known one.
+    final text = untaught.length == shape.length || script == null
+        ? l10n.skillsWhyLocked(l10n.localeOwnName)
+        : l10n.skillsWhyLockedScript(
+            l10n.localeOwnName,
+            l10n.scriptNameOr(script, view.nameIn(l10n)),
+          );
+    final theme = Theme.of(context);
+    final color = theme.colorScheme.onSurfaceVariant;
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      spacing: 8,
+      children: <Widget>[
+        Icon(Icons.lock, size: 20, color: color),
+        Expanded(
+          child: Text(
+            text,
+            style: theme.textTheme.bodyMedium!.copyWith(color: color),
+          ),
+        ),
+      ],
+    );
+  }
 
   Widget _explainedRow(AppLocalizations l10n, String use) {
     final theme = Theme.of(context);
@@ -691,7 +743,9 @@ class _LanguagePageState extends State<LanguagePage>
     final theme = Theme.of(context);
     final scheme = theme.colorScheme;
     final key = SkillKey.parse(clash.skill);
-    if (key == null) return const <Widget>[];
+    // A check finds how much of the language is known, never how well its
+    // letters are, so Read and Write are never offered.
+    if (key == null || key.kind.isScript) return const <Widget>[];
     final ink = scheme.onSecondaryContainer;
     return <Widget>[
       Material(
@@ -833,7 +887,12 @@ class _LanguagePageState extends State<LanguagePage>
     if (!mounted) return;
     final standing = state.standingOf(language);
     final built = _builtLevel;
-    final top = standing.practised.map(standing.level).fold(0, math.max);
+    // Read's and Write's levels say how well the letters are known, not the
+    // language, so they declare nothing.
+    final top = standing.practised
+        .where((key) => !key.kind.isScript)
+        .map(standing.level)
+        .fold(0, math.max);
     await startFindLevel(
       context,
       state: state,
@@ -890,7 +949,6 @@ class _LanguagePageState extends State<LanguagePage>
     state.haptics.confirm();
     showAppSnackBar(context, l10n.languagesToastAdded(view.nameIn(l10n)));
     setState(() {
-      needOne = false;
       pending.addAll(
         state
             .standingOf(language)
@@ -947,7 +1005,7 @@ class _LanguagePageState extends State<LanguagePage>
   }
 }
 
-/// "Skills in X": the sliders alone.
+/// "Skills in X": the skill cards alone.
 class SkillsSlidersSheet extends StatefulWidget {
   const SkillsSlidersSheet({super.key, required this.view, required this.all});
 
@@ -1002,8 +1060,12 @@ class _SkillsSlidersSheetState extends State<SkillsSlidersSheet>
                 ),
               ],
             ),
-            const SizedBox(height: 12),
-            sliders(l10n, state.standingOf(language), inCard: false),
+            const SizedBox(height: 4),
+            if (isCourse(state.standingOf(language))) ...<Widget>[
+              intro(l10n),
+              const SizedBox(height: 12),
+            ],
+            sliders(l10n, state.standingOf(language)),
             if (checkButton(l10n) case final button?) ...<Widget>[
               const SizedBox(height: 12),
               button,

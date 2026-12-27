@@ -25,6 +25,13 @@ twice while this was written: read its notes again before each slice.
 
 All but the first four are as recorded in the mockup's notes and commits.
 
+A later round, on the mockup `skills-practise` (removed once built, git
+history):
+
+| Date | Owner's words | Meaning |
+|---|---|---|
+| 2026-12-27 | "B. But use the dual tone aesthetics. Build." | Design B: each skill keeps its level and gets its own Practise switch in place of Skip, and each script's letters get a card of their own. The cards are drawn in two tones (a coloured band over the body), which the mockup did not draw |
+
 Accepted recommendations:
 
 1. A unit not made in the explaining language is shown in English and marked,
@@ -85,12 +92,14 @@ default profile's is opened today).
 | `course_natives` (kept) | `{course: {native, offered}}` | The learner's own choice for a course | today |
 | `course_explaining` | `{course: {use, next?, offered}}` | What it is shown in now; a change waiting for its download; languages already seen | 1 (`next`: 2) |
 | `explaining_app_asked` | code | App language whose Move or Keep card was answered | 4 |
-| `language_levels` | `{lang: {skill: 0..3}}` | Not yet, A little, I get by, Well. No entry: never asked | 3 |
-| `language_skills` (kept) | `know` or `learn` | `learn`: practised in lessons. `know`: not practised, level 2 or 3. Older apps still read it | 3 |
+| `language_levels` | `{lang: {skill: 0..3}}` | Not yet, A little, I get by, Well. No entry: never asked. For Read and Write it is how well the script's letters are read and formed | 3 |
+| `language_skills` (kept) | `know` or `learn` | For Read and Write, the Practise switch: `learn` on, `know` off. Older apps still read it | 3 |
+| `off_for` (kept) | `{activity: [lang]}` | Understand's and Speak's Practise switch: Settings' per-language setting and the card's switch are this one value | today |
+| `auto_off` | `{lang: [skill]}` | The Understand and Speak that "Know it" switched off, so that saying less switches them on again | 2026-12-27 |
 | `spoken_languages`, `scripts_read` (kept) | as today | Worked out from the levels, by today's rules | 3 |
 | `stopped_courses` | `{course: [skills]}` | Practice to restore if learnt again | 3 |
 | `level_clash` | `{course: {skill, said, found}}` | A check below what the learner said | 3 |
-| `language_model` | `'1'`, `'2'` | Which migration has run | 1, 3 |
+| `language_model` | `'1'`, `'2'`, `'3'` | Which migration has run | 1, 3, 2026-12-27 |
 | `setup_draft` | JSON | Unfinished setup and its step. Written beside `today_summary` in `stored_settings.dart`, so it is never in a backup | 6 |
 
 ### Which language explains a course
@@ -172,48 +181,98 @@ from search, in the layer it was fetched in.
 - Offline or failed: `next` stays, the row says so with **Keep X**, and it is
   tried again at launch, on return to the app and on Try again.
 
-### Skill sliders (slice 3)
+### Skill sliders, levels and switches
 
-One knob per skill stores two things: the level (0 to 3) and whether lessons
-practise it. Skills come in pairs that share a track: Understand (knob above)
-with Speak (knob below), and Read with Write, one pair per script. A skill with
-no partner (sign, IPA reading) has one knob.
+Built 2026-12-27, design B. It replaces the slice-3 control, in which one knob
+said both the level and whether lessons practised the skill, with a Skip stop
+(git history).
 
-| Stop on a course | Stop on a language only known | Level | Practised |
-|---|---|---|---|
-| Skip | - | unchanged (Well drops to Not yet) | no |
-| New | Not yet | 0 | on a course |
-| A little | A little | 1 | on a course |
-| I get by | I get by | 2 | on a course |
-| Know it | Well | 3 | no |
+A skill has a level and, apart from it, a Practise switch. Skills still come in
+pairs that share a track: Understand (knob above) with Speak (knob below), and
+a script's Read with its Write. A skill with no partner has one knob.
 
-**The one rule between a pair: Speak or Write is never further along the track
-than Understand or Read.** Dragging it forward pushes the first knob; dragging
-the first back pulls it. The partner moves while the finger is still down, and
-on release both are saved. Because the rule is on stops, it gives the level and
-practice rules at once: Reading on Skip takes writing with it, choosing writing
-brings reading back, and "Know it" on Speak makes Understand "Know it".
+| Stop on a course | Stop on a language only known | Level |
+|---|---|---|
+| New | Not yet | 0 |
+| A little | A little | 1 |
+| I get by | I get by | 2 |
+| Know it | Well | 3 |
+
+**One card per track** (`SkillSliders`), each a `HeaderCard`, 12 between:
+
+- **Understand · Speak**: the two knobs, each skill's name with its switch,
+  captioned "Practise" (a course only).
+- **{script} letters**, one per script: a line about the letters in the band,
+  "Read the letters" and "Write the letters" on the track, and on a course a
+  **Practise** block with "Read {language}" and "Write {language}" switches,
+  "in {script}" added where the language has two. The knobs are the letters;
+  the switches are the lessons.
+- **Sign**: the same pattern.
 
 Each level has a colour and an icon (owner, 2026-12-26), from yellow to green:
-New a hat, A little one chevron up, I get by two, Know it a star. A language
-only known uses the same for A little, I get by and Well (the star); its "Not
-yet" is neutral.
+New a hat, A little one chevron up, I get by two, Know it a star. "Not yet" on
+a language only known is neutral.
 
-| State | Look |
-|---|---|
-| In lessons | New, A little and I get by each in its level's colour with its icon, soft on the track and full under a knob; the knob takes the colour of its stop |
-| Skip | Skill name on a solid red band, red knob, "Not learning" |
-| Know it | Its level's green with a star, knob and "Not learning: you know it" alike |
-| Both ends | Dashed boxes where no knob stands, with a key "In lessons / Not learning" whose first swatch has the three lesson colours only |
+**The pair rule stays**: Speak or Write is never further along the track than
+Understand or Read, and the partner moves while the finger is still down.
 
-- The stop names are inside the track, the knobs above and below them; the two
-  end stops are dashed boxes apart from the lesson zone.
-- A custom widget: two knobs on one track, with one slider semantics node per
-  skill whose value names the stop and "Not learning" where it applies.
-- At least one skill stays in lessons.
-- A course added starts below Well skills at New or the level already known.
-  A language with several scripts asks which (or Both) and practises only
-  those scripts' Read and Write.
+**Switches and levels**
+
+- Moving Understand or Speak to "Know it" switches it off and notes it in
+  `auto_off`; lowering it again switches it on. A switch set by hand stays.
+- Read and Write levels never change what is practised.
+- Lessons keep at least one skill: the last switch stays on ("Lessons need at
+  least one skill."), and "Know it" on it leaves it on ("Lessons need at least
+  one skill, so this one stays on.").
+- Where an activity is off in Settings, its switch is drawn faint with "…are
+  off in Settings." and **Turn on**, which turns the activity on for every
+  language and says so in a toast. Settings has no new switches, and no longer
+  says that seen words are always asked.
+- English learnt from another language keeps **Read English** on while the
+  Latin letters are below "Know it", as its cards have no reading for a learner
+  without the alphabet ([Plan-English-Course](Plan-English-Course.md)).
+
+**What lessons ask** (`LessonRules`, `lib/core/scheduling/lesson_rules.dart`)
+
+- Understand and Speak off: no heard or spoken words.
+- Read off in a script: no seen words or passages. Write off: no written words.
+  A language with two scripts uses the one that is on.
+- A script's letter decks are taught while Read or Write is on for it and its
+  letters are below "Know it". Read letters at "Know it" drops the
+  reading-the-letter drills, Write letters the writing ones.
+- A passage deck listed under the path's `alphabet` is not a letter deck: it
+  needs the script, Read governs it, and it stays when the letters are known.
+  Its questions are no new letter and no script left to teach, the script is
+  learned once its letter decks are, and one the lessons can ask in no mode
+  counts as finished.
+- Grammar, matching pairs, choosing and sound contrasts are asked whatever is
+  switched.
+- Lessons, due counts, unit completion, placement credit, reminders and the
+  home widget follow the same rules, so no due count is left that cannot be
+  cleared.
+
+**Locked**: the app's own language in its own script is known and not
+practised. In every other course, the letters of the app's script are locked
+at "Know it" (the Read and Write switches are not). A locked card keeps its
+band and greys its body, and the levels saved are not written over.
+
+**Course cards** (the Skills tile): Understand and Speak are pills in their
+level's colour, drawn dashed where switched off (no pill where also "New").
+Read and Write are pills with no level, dashed where off. Each script's letters
+have a pill with their level, or a lock. Screen readers say "not practised" for
+a dashed pill. What Settings has off changes no pill.
+
+**Elsewhere**
+
+- A check (Find my level) never writes the letters' level from Read or Write,
+  and raises no level-clash card for them.
+- A language only known can explain lessons only if its Read letters are at
+  least "A little" and its Understand at least "A little" (the app's language
+  always can).
+- A course added starts its letters at "Know it" for the app's script and a
+  script already read through another language, else "New", with the switches
+  on for the scripts chosen (a language with several asks which, or Both; not
+  Japanese).
 - Lowering Read, or removing a language, that explains lessons asks Keep or
   Move first and names the courses that change and those that stay.
 - "I get by" is "ठीक" in Hindi and "মোটামুটি" in Bengali on the track, to fit a
@@ -247,6 +306,34 @@ It is guarded, logged and safe to run twice.
 | A language never listed | Never asked | 2 |
 | English | "Well" in every skill, now editable | 2 |
 | Progress, checked levels, minutes | The same | - |
+
+**Model 3** (2026-12-27, once, safe to run again, and after restoring an older
+backup) brings stored skills to the switches, with no notice to the learner:
+
+| Saved before | Becomes |
+|---|---|
+| A level | Stays as stored; a Read or Write level now means the letters |
+| Skip | Switched off, the level kept (else "New") |
+| Understand or Speak at "Know it" | Switched off, and listed in `auto_off` |
+| Understand or Speak switched off in Settings for that language | Stays off |
+| Read, Write or Gesture at "Know it" | Switched on |
+| Everything else | Switched on |
+
+A course is never left with nothing practised, and the app's own language in
+its script is left as it is.
+
+One departure from "stays as stored": no letters were taught of a script with
+neither Read nor Write in lessons, so where one of its two letter levels is
+"Know it", the other is set to "Know it" too. Else the switch now on would
+bring the letter decks back.
+
+A course learned in no script by a learner who never saved the Languages page
+has no stored skills. It is given them from the older lists, by the same
+table, so that lessons ask what its card shows: without a script read already,
+no seen or written words. A course with none that is learned in its scripts
+stores nothing and practises those scripts. Storing for it too would mark its
+Understand and Speak as being learned, and a language also listed as spoken
+would no longer count as known for reviewing.
 
 An old backup has no `language_model`, so restoring it sets `''` from the
 defaults and the migration runs. A new backup on an old app keeps working from
@@ -355,6 +442,10 @@ CHANGELOG, Changed: `- **Smaller downloads.** Each course downloads only the
 language that explains it, plus English for anything not yet written in it.`
 
 ### Slice 3: the levels and the language page
+
+Its Skip stop, its single knob for level and practice, and the string keys that
+went with them were replaced on 2026-12-27 ("Skill sliders, levels and
+switches", above).
 
 Files: new `core/languages/language_levels.dart`,
 `core/languages/language_skills.dart`, `settings.dart`,

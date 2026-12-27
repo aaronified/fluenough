@@ -258,10 +258,8 @@ void main() {
     await openKnown(tester, 'en');
     final en = pickerSpokenList.firstWhere((l) => l.code == 'en');
     const read = SkillKey(SkillKind.read, 'latin');
-    expect(
-      find.text(l10n(tester).languagesAppLocked('English')),
-      findsOneWidget,
-    );
+    final text = l10n(tester);
+    expect(find.text(text.skillsWhyLocked(text.localeOwnName)), findsOneWidget);
     // Known only: Not yet, A little, I get by, Well.
     await tapStop(tester, 'read:latin', 0, stops: 4);
     expect(state.settings.languageLevelsOf('en'), saved);
@@ -320,22 +318,22 @@ void main() {
     await openPills(tester, state, 'es');
     final pill = find.byKey(const ValueKey<String>('skill-script:latin'));
     final seen = <SkillMark>[];
-    // Latin is known to read and write to begin with.
-    expect(tester.widget<SkillBadge>(pill).mark, SkillMark.knowBoth);
+    // Lessons practise reading and writing Spanish to begin with.
+    expect(tester.widget<SkillBadge>(pill).mark, SkillMark.learn);
     for (var i = 0; i < 4; i++) {
       await tapKey(tester, 'skill-script:latin');
       seen.add(tester.widget<SkillBadge>(pill).mark);
     }
     expect(seen, <SkillMark>[
-      SkillMark.leave,
-      SkillMark.learn,
       SkillMark.know,
       SkillMark.knowBoth,
+      SkillMark.leave,
+      SkillMark.learn,
     ]);
     await confirmSetupPills(tester, l10n(tester).languagesDone);
     expect(
       state.settings.languageSkillsOf('es'),
-      containsPair('write:latin', 'know'),
+      containsPair('write:latin', 'learn'),
     );
     expect(tester.takeException(), isNull);
   });
@@ -511,9 +509,10 @@ void main() {
     final mr = pickerSpokenList.firstWhere((l) => l.code == 'mr');
     const read = SkillKey(SkillKind.read, 'devanagari');
     expect(state.standingOf(mr).level(read), SkillLevel.well);
+    // Its letters known, lessons still practise reading its words.
     expect(
       state.settings.languageSkillsOf('mr'),
-      containsPair('read:devanagari', 'know'),
+      containsPair('read:devanagari', 'learn'),
     );
     expect(state.learningCodes, contains('mr'));
   });

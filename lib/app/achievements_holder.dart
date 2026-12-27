@@ -8,6 +8,7 @@ import '../core/achievements/achievement_evaluator.dart';
 import '../core/achievements/achievement_facts.dart';
 import '../core/achievements/achievement_news.dart';
 import '../core/data/course_path.dart';
+import '../core/languages/language_levels.dart';
 import '../core/languages/language_skills.dart';
 import '../core/models/card.dart';
 import '../core/models/deck.dart';
@@ -18,6 +19,7 @@ import '../core/scheduling/fsrs.dart';
 import 'app_state.dart';
 import 'course_explaining.dart';
 import 'deck_catalog.dart';
+import 'language_skills.dart';
 import 'memory_progress.dart' show dateOnly;
 
 /// The scope the app-wide badges (streaks, answer counts) are kept under in
@@ -334,7 +336,7 @@ final Expando<Map<String, AchievementFacts?>> _factsTables =
 /// The facts of [code]'s course for the achievements, or null when its decks
 /// are not loaded or it has no path. Built in one pass over the path's decks
 /// and kept for as long as the language's list of decks is the same one; only
-/// the skills marked Leave are read again.
+/// the skills lessons leave are read again.
 AchievementFacts? achievementFactsOf(AppState state, String code) {
   final entries = state.decksOf(code);
   if (entries.isEmpty) return null;
@@ -351,8 +353,19 @@ AchievementFacts? achievementFactsOf(AppState state, String code) {
   final chosen = LanguageSkills.fromStored(stored);
   return base.withLeave(<SkillKey>{
     for (final skill in base.skills)
-      if (chosen.stateOf(skill) == SkillState.leave) skill,
+      if (chosen.stateOf(skill) == SkillState.leave ||
+          _switchedOff(state, code, skill))
+        skill,
   });
+}
+
+/// Whether [skill] is Understand or Speak switched off for [code], and not
+/// known well enough to count without practice.
+bool _switchedOff(AppState state, String code, SkillKey skill) {
+  final setting = switchSkillOf(skill);
+  if (setting == null || !state.settings.isOffFor(setting, code)) return false;
+  final level = state.settings.languageLevelsOf(code)?[skill.id];
+  return (level ?? SkillLevel.notYet) < SkillLevel.getBy;
 }
 
 AchievementFacts? _buildFacts(

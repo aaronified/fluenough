@@ -1,5 +1,6 @@
 /// The moves a learner from before is brought through, by `language_model`:
-/// 1 the explaining language (ADR-0064), 2 the levels of each skill.
+/// 1 the explaining language (ADR-0064), 2 the levels of each skill, 3 the
+/// practice switches.
 library;
 
 import 'dart:math' as math;
@@ -16,8 +17,9 @@ import 'course_explaining.dart';
 import 'language_skills.dart';
 
 extension LanguageMigration on AppState {
-  /// Brings a learner from before to the explaining language and then to the
-  /// levels, changing nothing they see: each course they learn keeps the
+  /// Brings a learner from before to the explaining language, then to the
+  /// levels and the switches, changing nothing they see: each course they
+  /// learn keeps the
   /// language it is shown in today, the most common of those becomes the
   /// usual one, and a course in another keeps it as the learner's own choice;
   /// each skill they listed gets its level. Run at launch, before anything is
@@ -36,6 +38,7 @@ extension LanguageMigration on AppState {
       }
     }
     if (settings.languageModel == '1') _toLevels();
+    if (settings.languageModel == '2') _toSwitches();
     settleCourses();
   }
 
@@ -43,7 +46,7 @@ extension LanguageMigration on AppState {
   /// and path, which where one language is read at a time are to be read
   /// before it (ADR-0062).
   List<String> get coursesLevelledByPlacement => <String>[
-    if (settings.languageModel != '2')
+    if (settings.languageModel != '2' && settings.languageModel != '3')
       for (final code in learningCodes)
         if (settings.languageLevelsOf(code) == null && _hasPlaced(code)) code,
   ];
@@ -162,6 +165,162 @@ extension LanguageMigration on AppState {
         key.id: level(key),
     });
     return true;
+  }
+
+  /// Keeps each course as it was now that how well a skill is known and
+  /// whether lessons practise it are two things. Only courses have switches;
+  /// a language only known keeps its levels. Nothing is shown of it, and
+  /// running it again, as after a restore of an older backup, changes
+  /// nothing.
+  void _toSwitches() {
+    var waiting = false;
+    final codes = <String>{
+      ...settings.languagesWithSkills,
+      if (settings.learningChosen) ...learningCodes,
+    };
+    for (final code in codes) {
+      try {
+        if (!_keepOlderSkills(code)) {
+          waiting = true;
+          continue;
+        }
+        _giveSwitches(code);
+      } on Object catch (e, stack) {
+        log.warning(describeError('Giving $code switches failed', e, stack));
+        waiting = true;
+      }
+    }
+    if (!waiting) settings.languageModel = '3';
+  }
+
+  /// Keeps what the older lists say of a course that has no stored skills and
+  /// is learned in no script: its card shows Read and Write off, which lessons
+  /// read only from stored skills. False to try again, as its own script is
+  /// not known yet.
+  bool _keepOlderSkills(String code) {
+    if (settings.languageSkillsOf(code) != null ||
+        settings.scriptsLearned(code, primary: latinScript).isNotEmpty) {
+      return true;
+    }
+    final own = ownScriptOf(code);
+    final downloads = deckDownloads;
+    if (own == null && downloads != null && downloads.index == null) {
+      return false;
+    }
+    // A sign course has no Read or Write to show off.
+    if (own == 'signwriting') return true;
+    String readKey(String script) => script == own ? code : '$code:$script';
+    settings.setLanguageSkills(
+      code,
+      skillsFromLegacy(
+        scripts: <String>{
+          ?own,
+          for (final key in settings.scriptsRead.keys)
+            if (readKeyLanguage(key) == code && key.contains(':'))
+              key.split(':').last,
+        },
+        learned: true,
+        known: settings.spokenLanguages.contains(code),
+        learnedScripts: const <String>{},
+        readsScript: (s) => settings.scriptsRead[readKey(s)] ?? false,
+      ).toStored(),
+    );
+    return true;
+  }
+
+  /// Switches [code]'s course as its stored skills had it: a Read, Write or
+  /// Gesture at "Know it" is practised and one skipped stays off; an
+  /// Understand or Speak not practised is switched off, one at "Know it"
+  /// among those "Know it" switched off; one switched off in Settings stays
+  /// off. A course is never left with nothing practised.
+  void _giveSwitches(String code) {
+    // A check's reading is of the language, never of the letters: one kept
+    // from before is not offered for them.
+    if (SkillKey.parse(settings.levelClashOf(code)?.skill ?? '')
+        case final SkillKey key when key.kind.isScript) {
+      settings.setLevelClash(code, null);
+    }
+    final stored = settings.languageSkillsOf(code);
+    if (stored == null) return;
+    final before = LanguageSkills.fromStored(stored);
+    if (!before.anyLearn) return;
+    var skills = before;
+    final levels = <String, int>{...?settings.languageLevelsOf(code)};
+    final auto = <String>{...settings.autoOffOf(code)};
+    // The app's own language in its script is never practised, and what was
+    // said of it is not written over.
+    final keys = <SkillKey>{
+      ...skills.held,
+      for (final id in levels.keys) ?SkillKey.parse(id),
+    }.difference(lockedSkills(code, appLanguageCode));
+
+    for (final key in keys) {
+      final state = skills.stateOf(key);
+      final level = levels[key.id];
+      final knowIt =
+          state != SkillState.learn &&
+          (level == SkillLevel.well ||
+              (level == null && state == SkillState.know));
+      if (switchSkillOf(key) case final skill?) {
+        // Lessons keep the skill; its switch is Settings' for the language.
+        if (state != SkillState.learn) {
+          settings.setOffFor(skill, code, true);
+          if (knowIt) auto.add(key.id);
+        }
+        skills = skills.withState(key, SkillState.learn);
+      } else if (knowIt) {
+        skills = skills.withState(key, SkillState.learn);
+      }
+      if (knowIt) levels[key.id] = SkillLevel.well;
+    }
+
+    // No letters were taught of a script with neither Read nor Write in
+    // lessons. Where one of the two is "Know it", so is the other, or the
+    // switch now on would bring the letter decks back.
+    for (final script in <String>{for (final key in keys) ?key.script}) {
+      final letters = before.keysOfScript(script);
+      if (letters.every((k) => before.stateOf(k) != SkillState.learn) &&
+          letters.any((k) => levels[k.id] == SkillLevel.well)) {
+        for (final key in letters) {
+          levels[key.id] = SkillLevel.well;
+        }
+      }
+    }
+
+    bool on(SkillKey key) {
+      if (skills.stateOf(key) != SkillState.learn) return false;
+      final skill = switchSkillOf(key);
+      return skill == null || !settings.isOffFor(skill, code);
+    }
+
+    if (keys.isNotEmpty && !keys.any(on)) {
+      // Read of the first script, else Gestures, else Understand.
+      final own = ownScriptOf(code);
+      Iterable<SkillKey> of(SkillKind kind) =>
+          keys.where((k) => k.kind == kind);
+      final key = <SkillKey>[
+        ...of(SkillKind.read).where((k) => k.script == own),
+        ...of(SkillKind.read),
+        ...of(SkillKind.gesture),
+        ...of(SkillKind.hear),
+        ...keys,
+      ].first;
+      if (switchSkillOf(key) case final skill?) {
+        settings.setOffFor(skill, code, false);
+        auto.remove(key.id);
+      }
+      skills = skills.withState(key, SkillState.learn);
+    }
+
+    settings.setLanguageSkills(code, skills.toStored());
+    if (levels.isNotEmpty) settings.setLanguageLevels(code, levels);
+    settings.setAutoOff(code, auto);
+    // The scripts shown: those practised, "Know it" ones now among them.
+    final scripts = <String>{
+      for (final key in skills.held)
+        if (skills.stateOf(key) == SkillState.learn) ?key.script,
+    };
+    if (scripts.isNotEmpty) settings.setScriptsLearned(code, scripts);
   }
 
   /// The level a course learned starts at: "I get by" with every deck of its

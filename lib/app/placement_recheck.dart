@@ -165,11 +165,25 @@ extension PlacementRecheck on AppState {
         if (key.script != null) key.script!,
     };
     final app = appLanguageCode;
+    // A script practised and known well is stored as learnt, not as known.
+    LanguageSkills withWell(LanguageSkills skills, String other) {
+      var next = skills;
+      for (final MapEntry(:key, :value)
+          in (settings.languageLevelsOf(other) ?? const <String, int>{})
+              .entries) {
+        final skill = SkillKey.parse(key);
+        if (value == SkillLevel.well && (skill?.kind.isScript ?? false)) {
+          next = next.withState(skill!, SkillState.know);
+        }
+      }
+      return next;
+    }
+
     final others = <String, LanguageSkills>{
       for (final other in settings.languagesWithSkills)
         if (settings.languageSkillsOf(other) case final stored?
             when stored.isNotEmpty)
-          other: LanguageSkills.fromStored(stored),
+          other: withWell(LanguageSkills.fromStored(stored), other),
       // Over what is saved of English: a skill never asked about stays known.
       if (assumesEnglish(app))
         englishCode: assumedLess(

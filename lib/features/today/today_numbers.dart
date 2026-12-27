@@ -221,8 +221,12 @@ class TodayNumbers {
       if (state.skillTile(Skill.reading).length case final n when n > 0)
         Skill.reading: n,
     };
+    // A passage deck listed with the letter decks has nothing for the tile.
     final hasScript = decks.any(
-      (d) => split.scriptDecks.contains(d.id) && !state.leavesOut(d),
+      (d) =>
+          split.scriptDecks.contains(d.id) &&
+          state.letterScriptOf(d) != null &&
+          !state.leavesOut(d),
     );
     final scriptDue = hasScript
         ? state.buildSession(const DrillRequest.script()).length

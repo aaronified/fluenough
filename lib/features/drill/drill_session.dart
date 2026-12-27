@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 
+import '../../app/language_skills.dart';
 import '../../app/app_state.dart';
 import '../../app/daily_plan.dart' show DailyRun;
 import '../../app/deck_catalog.dart';
@@ -631,16 +632,19 @@ class DrillSession extends ChangeNotifier {
   bool get readsFirst => _state.readsFirst(deck.language);
 
   /// The scripts the current card's language is learned in, one Write
-  /// option each beside Latin letters (#623): the script it is written in
-  /// where none is learned.
+  /// option each beside Latin letters (#623): those whose Write is on where
+  /// any is, and the script it is written in where none is learned.
   ///
   /// A script with no keyboard ([LanguageInfo.noKeyboardScripts]) is left
   /// out: a learner who reads only sitelen pona is shown it and answers in
   /// the card's Latin letters, the deck's own script or, in a deck written in
   /// sitelen pona (the glyphs), its other one.
   List<String> get writeScripts {
+    final learned = _state.learnedScripts(deck.language);
+    final rules = _state.lessonRulesOf(deck.language.code);
+    final written = learned.where(rules.writesIn);
     final typable = <String>[
-      for (final script in _state.learnedScripts(deck.language))
+      for (final script in written.isEmpty ? learned : written)
         if (!LanguageInfo.noKeyboardScripts.contains(script)) script,
     ];
     if (typable.isNotEmpty) return typable;

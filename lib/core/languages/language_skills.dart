@@ -435,12 +435,15 @@ const Map<String, String> interfaceScripts = <String, String>{
   'te': 'telugu',
 };
 
+/// The script the app's screens are written in with the app in [app].
+String scriptOfApp(String app) => interfaceScripts[app] ?? latinScript;
+
 /// What a learner knows of the language [code] with the app in [app] where
 /// nothing was said of it (owner, 2026-12-27): the app's language in its own
 /// script, in every skill, and English where it is assumed
 /// ([assumesEnglish]). Null where nothing is assumed.
 LanguageSkills? assumedSkills(String code, String app) => code == app
-    ? _knownIn(interfaceScripts[app] ?? latinScript)
+    ? _knownIn(scriptOfApp(app))
     : code == englishCode && assumesEnglish(app)
     ? englishKnownByDefault()
     : null;
@@ -448,9 +451,8 @@ LanguageSkills? assumedSkills(String code, String app) => code == app
 /// The skills of the language [code] that are locked with the app in [app]
 /// (owner, 2026-12-27): the app's own language in its own script is shown as
 /// Know it, and is neither changed nor taught, English as any other.
-Set<SkillKey> lockedSkills(String code, String app) => code == app
-    ? _knownIn(interfaceScripts[app] ?? latinScript).held.toSet()
-    : const <SkillKey>{};
+Set<SkillKey> lockedSkills(String code, String app) =>
+    code == app ? _knownIn(scriptOfApp(app)).held.toSet() : const <SkillKey>{};
 
 /// Speak, Hear, and Read and Write of [script], all Know.
 LanguageSkills _knownIn(String script) => LanguageSkills(<SkillKey, SkillState>{

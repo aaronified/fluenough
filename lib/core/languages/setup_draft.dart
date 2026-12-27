@@ -33,9 +33,13 @@ abstract final class SetupSteps {
 /// or, where no course is made in the app's, "I read none of these".
 enum SetupAnswer { yes, other, none }
 
-/// A course's skills as set on the last step: the levels, and the skills
-/// lessons practise, both by skill id.
-typedef DraftSkills = ({Map<String, int> levels, List<String> practised});
+/// A course's skills as set on the last step: the levels, the skills lessons
+/// practise, and those "Know it" switched off, all by skill id.
+typedef DraftSkills = ({
+  Map<String, int> levels,
+  List<String> practised,
+  List<String> auto,
+});
 
 /// The answers so far. Changed in place; [copy] takes a snapshot.
 class SetupDraft {
@@ -110,6 +114,7 @@ class SetupDraft {
         key: <String, Object?>{
           'levels': value.levels,
           'practised': value.practised,
+          'auto': value.auto,
         },
     },
     'sound': sound,
@@ -176,6 +181,7 @@ class SetupDraft {
         draft.skills[key] = (
           levels: numbers(value['levels']),
           practised: strings(value['practised']),
+          auto: strings(value['auto']),
         );
       }
     }

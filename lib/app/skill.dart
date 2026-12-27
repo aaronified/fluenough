@@ -73,9 +73,9 @@ enum Skill {
   /// language: the ones that need sound, out loud or in the ear (#89).
   bool get pausable => this == Skill.listening || this == Skill.speaking;
 
-  /// Whether Settings has a switch for the skill (#243). The others are
-  /// always asked, so a lesson always has questions: seen words, grammar and
-  /// matching pairs.
+  /// Whether Settings has a switch for the skill (#243). The others have
+  /// none there: seen words, which a language's Read switch stops, and
+  /// grammar and matching pairs, always asked so a lesson has questions.
   bool get hasSwitch =>
       this == Skill.production ||
       this == Skill.listening ||

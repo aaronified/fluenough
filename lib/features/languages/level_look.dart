@@ -17,11 +17,11 @@ enum LevelLook {
 
   final IconData icon;
 
-  /// The look of stop [stop] on the track of a [course] (New, A little, I get
-  /// by, Know it) or of a language only known (A little, I get by, Well, which
-  /// is "Know it"); null for Skip and for "Not yet", which are no level.
+  /// The look of level [stop] on the track of a [course] (New, A little, I
+  /// get by, Know it) or of a language only known (A little, I get by, Well,
+  /// which is "Know it"); null for "Not yet", which is no level.
   static LevelLook? of(int stop, {required bool course}) =>
-      stop <= 0 ? null : values[course ? stop - 1 : stop];
+      course || stop > 0 ? values[stop] : null;
 
   ModeColor colours(ModeColors modes) => switch (this) {
     fresh => modes.levelNew,

@@ -17,15 +17,6 @@ The wiki is the source of truth for documentation: https://github.com/aaronified
 
 
 - `reviewer-ux.html` (`reviewer-ux.md`): the reviewer screens of `wiki/Plan-Reviewer-UX.md`, by exception (a card is fine unless flagged). Open questions are listed in `reviewer-ux.md`.
-- `skills-practise.html` (`skills-practise.md`): the skill sliders with "how
-  well you know it" apart from "do you practise it", a switch per skill (owner,
-  2026-12-27: "Spanish says i read and write it. But i read and write latin
-  script. Not spanish!"). A (recommended): Read and Write mean the language,
-  letters included. B: they mean the letters. Includes the skills sheet, the
-  course cards and setup, and what happens to stored "Know it" values. In A
-  and B the app's language is greyed at Know it, and with the app in Hindi or
-  Bengali, English is a course (owner, 2026-12-27). Open questions are listed
-  in `skills-practise.md`.
 
 ## Current and approved
 
@@ -71,6 +62,12 @@ These were fully built, so their mockups were deleted. Code comments still
 name them. They are in git at 19d200b
 (`git show 19d200b:docs/mockups/<name>.html`):
 
+- `skills-practise.html` (with `skills-practise.md`): the skill sliders with
+  how well you know a skill apart from whether you practise it. Design B,
+  approved by the owner, 2026-12-27 ("B. But use the dual tone aesthetics.
+  Build."), built with the cards in two tones and removed once built. It is in
+  git history at `274538f95`:
+  `git show 274538f95:docs/mockups/skills-practise.html`.
 - `two-tone-cards.html`: the drill card, Today's skill card and the teaching
   and evaluation cards in the two-tone header card look (owner, 2026-12-26:
   "I will go with A. Looks cleaner. Build and then release once merged."),

@@ -55,6 +55,8 @@ class LearningCard extends StatelessWidget {
       standing,
       state.skillShape(language),
       language: course,
+      locked: state.lockedKeys(language),
+      untaught: state.untaughtKeys(language),
     );
     final explainer = use == null ? '—' : explainerName(state, all, use);
     final why = use == null ? '' : explainWhyLine(l10n, state, all, code, use);

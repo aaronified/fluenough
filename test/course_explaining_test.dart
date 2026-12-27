@@ -149,7 +149,7 @@ units:
       expect(state.courseNative('hi'), 'bn');
       expect(state.settings.courseNative('hi'), 'bn');
       expect(state.settings.explainingLanguage, 'bn');
-      expect(state.settings.languageModel, '2');
+      expect(state.settings.languageModel, '3');
       expect(_units(state).first, <String>['hi-bn-a']);
       // A second run changes nothing.
       final stored = state.settings.toStored();
@@ -190,13 +190,13 @@ units:
         hindi(bengali: const <String>{'a'}),
         settings: SettingsNotifier()..restore(stored),
       );
-      expect(state.settings.languageModel, '2');
+      expect(state.settings.languageModel, '3');
       expect(state.courseNative('hi'), 'bn');
     });
 
     test('a new install only records that it has moved', () async {
       final state = await _learner(hindi(), settings: SettingsNotifier());
-      expect(state.settings.languageModel, '2');
+      expect(state.settings.languageModel, '3');
       expect(state.settings.explainingLanguage, isEmpty);
       expect(state.settings.courseUse('hi'), isNull);
     });

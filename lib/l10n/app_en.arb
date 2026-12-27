@@ -11138,7 +11138,7 @@
   "@settingsSumActivitiesAllOn": {
     "description": "Under Activities and memory on the Settings tab, when every activity with a switch is on."
   },
-  "settingsSumActivitiesSomeOff": "{count} off · Seen words always on",
+  "settingsSumActivitiesSomeOff": "{count} off",
   "@settingsSumActivitiesSomeOff": {
     "description": "Under Activities and memory on the Settings tab, when some activities are switched off.",
     "placeholders": {
@@ -11212,7 +11212,7 @@
       }
     }
   },
-  "settingsActivitiesAlwaysAsked": "Seen words, grammar, matching pairs, choosing answers and phonemic contrasts are always asked, so a lesson always has questions.",
+  "settingsActivitiesAlwaysAsked": "Grammar, matching pairs, choosing answers and phonemic contrasts are always asked, so a lesson always has questions.",
   "@settingsActivitiesAlwaysAsked": {
     "description": "Under the activity switches in Settings: the activities that have no switch."
   },
@@ -13388,10 +13388,6 @@
         "type": "String"
       }
     }
-  },
-  "languagesAppLockedSkills": "The skills with a lock are in the app's own language, so they are always known and cannot be changed.",
-  "@languagesAppLockedSkills": {
-    "description": "Note under the skill sliders when only some skills are locked: those of the app's own language in its own script, marked with a lock."
   },
   "languagesAdd": "Add a language",
   "@languagesAdd": {
@@ -20000,10 +19996,6 @@
   "@levelWell": {
     "description": "Stop on a skill slider."
   },
-  "levelSkip": "Skip",
-  "@levelSkip": {
-    "description": "End stop on a course's slider: leave the skill out of lessons."
-  },
   "levelNew": "New",
   "@levelNew": {
     "description": "Stop on a course's slider: starting from nothing."
@@ -20011,18 +20003,6 @@
   "levelKnowIt": "Know it",
   "@levelKnowIt": {
     "description": "End stop on a course's slider: known, not practised."
-  },
-  "levelOffHint": "Not learning",
-  "@levelOffHint": {
-    "description": "On a skill that lessons do not practise."
-  },
-  "levelKnownOff": "Not learning: you know it",
-  "@levelKnownOff": {
-    "description": "The same, for a skill known."
-  },
-  "levelLegendOn": "In lessons",
-  "@levelLegendOn": {
-    "description": "Key under a course's sliders: the shaded stops are practised in lessons."
   },
   "skillsRow": "Skills: {skills}",
   "@skillsRow": {
@@ -20049,6 +20029,192 @@
   "skillsNeedOne": "Lessons need at least one skill.",
   "@skillsNeedOne": {
     "description": "Said when a change would leave nothing in lessons."
+  },
+  "skillPractise": "Practise",
+  "@skillPractise": {
+    "description": "Caption under the switch of a skill card, and the heading over the switches of a letters card: whether lessons practise it."
+  },
+  "skillsIntro": "Set how well you know each skill. Switch off what you don’t want to practise.",
+  "@skillsIntro": {
+    "description": "Over the skill cards of a course's page and sheet."
+  },
+  "skillsKeptOn": "Lessons need at least one skill, so this one stays on.",
+  "@skillsKeptOn": {
+    "description": "A message when \"Know it\" was chosen for the only skill lessons practise."
+  },
+  "skillLettersTitle": "{script} letters",
+  "@skillLettersTitle": {
+    "description": "Title of the card of one script's letters. {script} is the script's own name: Devanagari letters.",
+    "placeholders": {
+      "script": {
+        "type": "String"
+      }
+    }
+  },
+  "coursePillLetters": "{script} letters",
+  "@coursePillLetters": {
+    "description": "A pill on a course card: how well one script's letters are known. {script} is the script's own name.",
+    "placeholders": {
+      "script": {
+        "type": "String"
+      }
+    }
+  },
+  "skillReadLetters": "Read the letters",
+  "@skillReadLetters": {
+    "description": "Name of a slider on a letters card: how well the letters are read."
+  },
+  "skillWriteLetters": "Write the letters",
+  "@skillWriteLetters": {
+    "description": "Name of a slider on a letters card: how well the letters are written."
+  },
+  "skillReadLanguage": "Read {language}",
+  "@skillReadLanguage": {
+    "description": "A switch on a letters card: whether lessons use words of the language to be read.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "skillWriteLanguage": "Write {language}",
+  "@skillWriteLanguage": {
+    "description": "A switch on a letters card: whether lessons ask words of the language to be written.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "skillReadLanguageIn": "Read {language} in {script}",
+  "@skillReadLanguageIn": {
+    "description": "The same as skillReadLanguage for a language written in several scripts.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "script": {
+        "type": "String"
+      }
+    }
+  },
+  "skillWriteLanguageIn": "Write {language} in {script}",
+  "@skillWriteLanguageIn": {
+    "description": "The same as skillWriteLanguage for a language written in several scripts.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "script": {
+        "type": "String"
+      }
+    }
+  },
+  "lettersKnown": "You know them, so lessons skip the letter decks.",
+  "@lettersKnown": {
+    "description": "Under the title of a letters card: the letters are read and written well."
+  },
+  "lettersTaught": "Lessons teach them until you know them.",
+  "@lettersTaught": {
+    "description": "Under the title of a letters card: lessons teach the letters."
+  },
+  "lettersNone": "{language} has no letter lessons.",
+  "@lettersNone": {
+    "description": "Under the title of a letters card: the course has no letter lessons.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "lettersLocked": "The app is in {language}, so you know them.",
+  "@lettersLocked": {
+    "description": "Under the title of a letters card: these are the letters of the app's own language. {language} is the app language's own name.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "skillsWhyLocked": "The app is in {language}, so you know it. This cannot be changed.",
+  "@skillsWhyLocked": {
+    "description": "On the page of the app's own language: why its sliders do not move. {language} is its own name.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "skillsWhyLockedScript": "The app is in {language}, so you know it spoken and in {script}. These cannot be changed.",
+  "@skillsWhyLockedScript": {
+    "description": "skillsWhyLocked where the app's language has a second script, which is not locked. {script} is the locked script's name.",
+    "placeholders": {
+      "language": {
+        "type": "String"
+      },
+      "script": {
+        "type": "String"
+      }
+    }
+  },
+  "lettersAlphabet": "Lessons start with the alphabet: small letters, capitals, then reading.",
+  "@lettersAlphabet": {
+    "description": "Under the title of English's letters card, while the alphabet is not known."
+  },
+  "lettersAlphabetKnown": "You read Latin letters, so lessons skip the alphabet.",
+  "@lettersAlphabetKnown": {
+    "description": "Under the title of English's letters card, when the alphabet is known."
+  },
+  "skillOffLine": "{skill, select, listening{Heard words are off in Settings.} speaking{Spoken words are off in Settings.} reading{Passages are off in Settings.} other{Written words are off in Settings.}}",
+  "@skillOffLine": {
+    "description": "Under a skill's switch whose activity is off in Settings, so that the switch does nothing. {skill} is the activity: listening (Heard words), speaking (Spoken words), reading (passages) or production (Written words).",
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      }
+    }
+  },
+  "skillTurnOn": "Turn on",
+  "@skillTurnOn": {
+    "description": "Button beside skillOffLine: turns the activity on in Settings, for every language."
+  },
+  "skillTurnedOn": "{skill, select, listening{Heard words are now on for every language.} speaking{Spoken words are now on for every language.} reading{Passages are now on for every language.} other{Written words are now on for every language.}}",
+  "@skillTurnedOn": {
+    "description": "A message after skillTurnOn. {skill} as in skillOffLine.",
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      }
+    }
+  },
+  "skillPractiseSemantics": "Practise: {skill}",
+  "@skillPractiseSemantics": {
+    "description": "What a screen reader says of a skill's switch.",
+    "placeholders": {
+      "skill": {
+        "type": "String"
+      }
+    }
+  },
+  "skillNotPractised": "not practised",
+  "@skillNotPractised": {
+    "description": "What a screen reader adds to a pill of a skill lessons do not practise."
+  },
+  "skillOffInSettings": "off in Settings",
+  "@skillOffInSettings": {
+    "description": "What a screen reader adds to the label of a switch whose activity is off in Settings."
+  },
+  "skillLockedState": "locked",
+  "@skillLockedState": {
+    "description": "What a screen reader adds to the value of a locked slider or pill."
+  },
+  "setupAppKnown": "Understand, Speak, Read, Write: Know it",
+  "@setupAppKnown": {
+    "description": "On setup's card of the app's own language: all of it is known."
+  },
+  "setupAppLanguageNote": "The app is in this language",
+  "@setupAppLanguageNote": {
+    "description": "On setup's card of the app's own language, under setupAppKnown."
   },
   "skillsNone": "none ticked",
   "@skillsNone": {
@@ -20102,14 +20268,6 @@
   "skillSignIt": "Sign it",
   "@skillSignIt": {
     "description": "Name of a sign language's skill slider."
-  },
-  "skillReadIt": "Read it",
-  "@skillReadIt": {
-    "description": "Name of a skill slider for a language read in one script."
-  },
-  "skillWriteIt": "Write it",
-  "@skillWriteIt": {
-    "description": "Name of a skill slider for a language written in one script."
   },
   "levelHow": "How well do you know it now?",
   "@levelHow": {

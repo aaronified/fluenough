@@ -13,6 +13,7 @@ import '../../app/placement_recheck.dart';
 import '../../core/data/spoken_languages.dart' show SpokenLanguage;
 import '../../core/decks/culture_options.dart';
 import '../../core/decks/language_catalog.dart';
+import '../../core/languages/language_levels.dart';
 import '../../core/languages/language_skills.dart';
 import '../../l10n/app_localizations.dart';
 import '../../ui/language_name.dart';
@@ -358,9 +359,16 @@ class _LanguageSkillsSheetState extends State<LanguageSkillsSheet> {
     }
     var next = _skills;
     if (choice.decks) {
+      // Lessons stop practising each; one known well stays known.
+      final standing = _state.standingOf(_view.language);
       for (final key in _skills.held) {
         if (_skills.stateOf(key) == SkillState.learn) {
-          next = next.withState(key, SkillState.leave);
+          next = next.withState(
+            key,
+            standing.level(key) == SkillLevel.well
+                ? SkillState.know
+                : SkillState.leave,
+          );
         }
       }
       // Scripts known from another language, English's Latin included, do
