@@ -1,0 +1,171 @@
+schema: 1
+id: "en-bn-transport"
+kind: "layer"
+core: "en-transport"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "যাতায়াত"
+description: "যাতায়াতের শব্দ: bus, train, car, auto, taxi, bicycle, station আর ticket। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-2001":
+    native: "বাস"
+    notes:
+      "n1": "উচ্চারণ: বাস। by bus মানে বাসে, এখানে the বসে না। বাসের ভেতরে বা উঠে থাকতে on the bus।"
+    examples:
+      "I go to school by bus.":
+        native: "আমি বাসে স্কুলে যাই।"
+        bases:
+          "I": "আমি"
+          "go": "যাওয়া"
+          "to": "-তে"
+          "school": "স্কুল"
+          "by": "দিয়ে"
+          "bus": "বাস"
+      "The bus is late.":
+        native: "বাসটা দেরিতে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bus": "বাস"
+          "is": "আছে"
+          "late": "দেরিতে"
+  "en-2002":
+    native: "ট্রেন"
+    notes:
+      "n1": "উচ্চারণ: ট্রেন। tr একসঙ্গে বলো: 'ট্রেন', 'টেরেন' নয়। by train-এও the বসে না।"
+    examples:
+      "The train leaves at nine.":
+        native: "ট্রেন নটায় ছাড়ে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "train": "ট্রেন"
+          "leaves": "ছাড়ে"
+          "at": "-তে"
+          "nine": "নয়"
+      "We take the train to Delhi.":
+        native: "আমরা দিল্লির ট্রেন ধরি।"
+        bases:
+          "We": "আমরা"
+          "take": "নেওয়া"
+          "the": "নির্দিষ্ট (-টা)"
+          "train": "ট্রেন"
+          "to": "-তে"
+          "Delhi": "দিল্লি"
+  "en-2003":
+    native: "গাড়ি"
+    notes:
+      "n1": "উচ্চারণ: কার। car-এর r ভারতীয় উচ্চারণে বলা হয়। by car-এও the বসে না।"
+    examples:
+      "My car is outside.":
+        native: "আমার গাড়িটা বাইরে।"
+        bases:
+          "My": "আমার"
+          "car": "গাড়ি"
+          "is": "আছে"
+          "outside": "বাইরে"
+      "He drives a car.":
+        native: "সে গাড়ি চালায়।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "drives": "চালায়"
+          "a": "একটি"
+          "car": "গাড়ি"
+  "en-2004":
+    native: "অটো (তিন চাকার যান)"
+    notes:
+      "n1": "উচ্চারণ: অটো। ভারতে auto মানে তিন চাকার যান, auto-rickshaw। ইংরেজিতে auto মানে automatic-ও।"
+    examples:
+      "Take an auto to the station.":
+        native: "স্টেশনে যেতে অটো নাও।"
+        bases:
+          "Take": "নেওয়া"
+          "an": "একটি"
+          "auto": "অটো (তিন চাকার যান)"
+          "to": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "station": "স্টেশন"
+      "The auto is waiting outside.":
+        native: "অটোটা বাইরে অপেক্ষা করছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "auto": "অটো (তিন চাকার যান)"
+          "is": "আছে"
+          "waiting": "অপেক্ষা করছে"
+          "outside": "বাইরে"
+  "en-2005":
+    native: "ট্যাক্সি"
+    notes:
+      "n1": "উচ্চারণ: ট্যাক্সি। taxi-তে x-এর ধ্বনি 'ক্স': 'ট্যাক্সি'। ইংরেজিতে taxi ডাকতে call a taxi বলে।"
+    examples:
+      "Call a taxi.":
+        native: "একটা ট্যাক্সি ডাকো।"
+        bases:
+          "Call": "ডাকা"
+          "a": "একটি"
+          "taxi": "ট্যাক্সি"
+      "The taxi is ready.":
+        native: "ট্যাক্সি তৈরি।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "taxi": "ট্যাক্সি"
+          "is": "আছে"
+          "ready": "তৈরি"
+  "en-2006":
+    native: "সাইকেল"
+    notes:
+      "n1": "উচ্চারণ: বাইসাইকেল। ভারতে সাইকেলকে cycle-ও বলে: cycle to school। bicycle-এর bi 'বাই'-এর মতো।"
+    examples:
+      "I ride my bicycle to school.":
+        native: "আমি স্কুলে সাইকেল চালিয়ে যাই।"
+        bases:
+          "I": "আমি"
+          "ride": "চালানো"
+          "my": "আমার"
+          "bicycle": "সাইকেল"
+          "to": "-তে"
+          "school": "স্কুল"
+      "This bicycle is new.":
+        native: "এই সাইকেলটা নতুন।"
+        bases:
+          "This": "এটা"
+          "bicycle": "সাইকেল"
+          "is": "আছে"
+          "new": "নতুন"
+  "en-2007":
+    native: "স্টেশন"
+    notes:
+      "n1": "উচ্চারণ: স্টেশন। station শুরু হয় st দিয়ে, তার আগে স্বর বসাবে না। bus station আর bus stop আলাদা।"
+    examples:
+      "The station is near.":
+        native: "স্টেশনটা কাছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "station": "স্টেশন"
+          "is": "আছে"
+          "near": "কাছে"
+      "Wait at the bus station.":
+        native: "বাস স্টেশনে অপেক্ষা করো।"
+        bases:
+          "Wait": "অপেক্ষা করো"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "bus": "বাস"
+          "station": "স্টেশন"
+  "en-2008":
+    native: "টিকিট"
+    notes:
+      "n1": "উচ্চারণ: টিকিট। ticket-এর শেষ 'et', 'ইট'-এর মতো: 'টিকিট'। এক টিকিটের জন্য a ticket বলে।"
+    examples:
+      "Buy a ticket.":
+        native: "টিকিট কেনো।"
+        bases:
+          "Buy": "কেনো"
+          "a": "একটি"
+          "ticket": "টিকিট"
+      "Show your ticket, please.":
+        native: "দয়া করে তোমার টিকিট দেখাও।"
+        bases:
+          "Show": "দেখাও"
+          "your": "আপনার"
+          "ticket": "টিকিট"
+          "please": "দয়া করে"

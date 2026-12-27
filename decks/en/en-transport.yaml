@@ -1,0 +1,103 @@
+# English words for getting around: bus, train, car, auto, taxi, bicycle,
+# station and ticket. Each card gives the sound in the learner's script and one
+# teaching point.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary
+# entries; a sentence's is its words' joined, with the weak forms of a, the
+# and to.
+schema: 1
+id: "en-transport"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "transport"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-2001"
+    target: "bus"
+    ipa: "bʌs"
+    pos: "noun"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I go to school by bus.", ipa: "aɪ ɡəʊ tə skuːl baɪ bʌs", bases: [{ word: "I", base: "I" }, { word: "go", base: "go" }, { word: "to", base: "to" }, { word: "school", base: "school" }, { word: "by", base: "by" }, { word: "bus", base: "bus" }] }
+      - { target: "The bus is late.", ipa: "ðə bʌs ɪz leɪt", bases: [{ word: "The", base: "the" }, { word: "bus", base: "bus" }, { word: "is", base: "be" }, { word: "late", base: "late" }] }
+  - id: "en-2002"
+    target: "train"
+    ipa: "ˈtɹeɪn"
+    pos: "noun"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The train leaves at nine.", ipa: "ðə ˈtɹeɪn liːvz æt naɪn", bases: [{ word: "The", base: "the" }, { word: "train", base: "train" }, { word: "leaves", base: "leave" }, { word: "at", base: "at" }, { word: "nine", base: "nine" }] }
+      - { target: "We take the train to Delhi.", ipa: "wiː ˈteɪk ðə ˈtɹeɪn tə ˈdɛli", bases: [{ word: "We", base: "we" }, { word: "take", base: "take" }, { word: "the", base: "the" }, { word: "train", base: "train" }, { word: "to", base: "to" }, { word: "Delhi", base: "Delhi" }] }
+  - id: "en-2003"
+    target: "car"
+    ipa: "kɑː"
+    pos: "noun"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My car is outside.", ipa: "maɪ kɑː ɪz aʊtˈsaɪd", bases: [{ word: "My", base: "my" }, { word: "car", base: "car" }, { word: "is", base: "be" }, { word: "outside", base: "outside" }] }
+      - { target: "He drives a car.", ipa: "hiː dɹaɪvz ə kɑː", bases: [{ word: "He", base: "he" }, { word: "drives", base: "drive" }, { word: "a", base: "a" }, { word: "car", base: "car" }] }
+  - id: "en-2004"
+    target: "auto"
+    ipa: "ˈɔːtəʊ"
+    pos: "noun"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Take an auto to the station.", ipa: "ˈteɪk ən ˈɔːtəʊ tə ðə ˈsteɪʃən", bases: [{ word: "Take", base: "take" }, { word: "an", base: "a" }, { word: "auto", base: "auto" }, { word: "to", base: "to" }, { word: "the", base: "the" }, { word: "station", base: "station" }] }
+      - { target: "The auto is waiting outside.", ipa: "ði ˈɔːtəʊ ɪz ˈweɪtɪŋ aʊtˈsaɪd", bases: [{ word: "The", base: "the" }, { word: "auto", base: "auto" }, { word: "is", base: "be" }, { word: "waiting", base: "wait" }, { word: "outside", base: "outside" }] }
+  - id: "en-2005"
+    target: "taxi"
+    ipa: "ˈtæksi"
+    pos: "noun"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Call a taxi.", ipa: "kɔːl ə ˈtæksi", bases: [{ word: "Call", base: "call" }, { word: "a", base: "a" }, { word: "taxi", base: "taxi" }] }
+      - { target: "The taxi is ready.", ipa: "ðə ˈtæksi ɪz ˈɹɛdi", bases: [{ word: "The", base: "the" }, { word: "taxi", base: "taxi" }, { word: "is", base: "be" }, { word: "ready", base: "ready" }] }
+  - id: "en-2006"
+    target: "bicycle"
+    ipa: "ˈbaɪsɪkəl"
+    pos: "noun"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I ride my bicycle to school.", ipa: "aɪ ɹaɪd maɪ ˈbaɪsɪkəl tə skuːl", bases: [{ word: "I", base: "I" }, { word: "ride", base: "ride" }, { word: "my", base: "my" }, { word: "bicycle", base: "bicycle" }, { word: "to", base: "to" }, { word: "school", base: "school" }] }
+      - { target: "This bicycle is new.", ipa: "ðɪs ˈbaɪsɪkəl ɪz njuː", bases: [{ word: "This", base: "this" }, { word: "bicycle", base: "bicycle" }, { word: "is", base: "be" }, { word: "new", base: "new" }] }
+  - id: "en-2007"
+    target: "station"
+    ipa: "ˈsteɪʃən"
+    pos: "noun"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The station is near.", ipa: "ðə ˈsteɪʃən ɪz nɪə", bases: [{ word: "The", base: "the" }, { word: "station", base: "station" }, { word: "is", base: "be" }, { word: "near", base: "near" }] }
+      - { target: "Wait at the bus station.", ipa: "weɪt æt ðə bʌs ˈsteɪʃən", bases: [{ word: "Wait", base: "wait" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "bus", base: "bus" }, { word: "station", base: "station" }] }
+  - id: "en-2008"
+    target: "ticket"
+    ipa: "ˈtɪkɪt"
+    pos: "noun"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Buy a ticket.", ipa: "baɪ ə ˈtɪkɪt", bases: [{ word: "Buy", base: "buy" }, { word: "a", base: "a" }, { word: "ticket", base: "ticket" }] }
+      - { target: "Show your ticket, please.", ipa: "ʃəʊ jɔː ˈtɪkɪt pliːz", bases: [{ word: "Show", base: "show" }, { word: "your", base: "you" }, { word: "ticket", base: "ticket" }, { word: "please", base: "please" }] }
