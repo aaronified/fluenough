@@ -363,20 +363,26 @@ class _LanguageBarState extends State<LanguageBar>
     super.dispose();
   }
 
-  /// The interface language the grown pill was measured in.
-  Locale? _locale;
+  /// The interface language, text size and Bold text setting the grown pill
+  /// was measured in.
+  (Locale, TextScaler, bool)? _measuredIn;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    final locale = Localizations.localeOf(context);
-    if (_locale != null && _locale != locale) {
-      // The name is another word now: measure the grown pill again.
+    final now = (
+      Localizations.localeOf(context),
+      MediaQuery.textScalerOf(context),
+      MediaQuery.boldTextOf(context),
+    );
+    if (_measuredIn != null && _measuredIn != now) {
+      // The name is another word now, or drawn at another size or weight:
+      // measure the grown pill again.
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) _regrow(animate: false);
       });
     }
-    _locale = locale;
+    _measuredIn = now;
   }
 
   bool get _onProgress => widget.screen == LanguageBarScreen.progress;
@@ -505,9 +511,13 @@ class _LanguageBarState extends State<LanguageBar>
     final language = choices[i];
     final glyph = languageGlyph(language, AppScope.read(context));
     final l10n = AppLocalizations.of(context)!;
+    // With the phone's Bold text on, `Text` draws every weight as bold.
+    final bold = MediaQuery.boldTextOf(context)
+        ? const TextStyle(fontWeight: FontWeight.bold)
+        : null;
     double width(String text, TextStyle style, Locale locale) {
       final painter = TextPainter(
-        text: TextSpan(text: text, style: style),
+        text: TextSpan(text: text, style: style.merge(bold)),
         textDirection: direction,
         textScaler: scaler,
         locale: locale,
