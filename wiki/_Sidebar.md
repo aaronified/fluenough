@@ -31,6 +31,7 @@
 - [Translation Guide](Translation-Guide)
 - [Interface translation](Plan-Interface-Translation)
 - [Content translation](Plan-Content-Translation)
+- [English course](Plan-English-Course)
 - [Choosing languages](Plan-Language-Selection)
 - [Deck audit, 2026-12-25](Deck-Audit-2026-12-25)
 
