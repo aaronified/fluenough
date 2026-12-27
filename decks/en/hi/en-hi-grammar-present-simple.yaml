@@ -1,0 +1,34 @@
+schema: 1
+id: "en-hi-grammar-present-simple"
+kind: "layer"
+core: "en-grammar-present-simple"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सामान्य वर्तमान काल"
+description: "सामान्य वर्तमान काल: I, you, we और they के साथ क्रिया सादी रहती है (I go), और he, she, it के साथ क्रिया में -s या -es लगता है (he goes)। सत्रह क्रियाएँ, हर एक के दो वाक्य। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "सामान्य वर्तमान काल"
+  slot_name: "कर्ता"
+  slots:
+    "I / you / we / they": "I, you, we या they के साथ क्रिया का सादा रूप: I go।"
+    "he / she / it": "he, she या it के साथ क्रिया के अंत में -s या -es: he goes।"
+  entries:
+    "go": "जाना। I go to school.; He goes to school."
+    "come": "आना। I come from Delhi.; He comes from Delhi."
+    "eat": "खाना। I eat rice.; He eats rice."
+    "drink": "पीना। I drink tea.; He drinks tea."
+    "sleep": "सोना। I sleep at night.; He sleeps at night."
+    "read": "पढ़ना। I read a book.; He reads a book."
+    "write": "लिखना। I write a letter.; He writes a letter."
+    "do": "करना। I do my homework.; He does his homework."
+    "have": "खाना (lunch आदि); पास होना। I have lunch.; He has lunch."
+    "see": "देखना। I see the sea.; He sees the sea."
+    "speak": "बोलना। I speak English.; He speaks English."
+    "want": "चाहना। I want some water.; He wants some water."
+    "like": "पसंद करना। I like music.; He likes music."
+    "know": "जानना। I know the answer.; He knows the answer."
+    "play": "खेलना। I play football.; He plays football."
+    "buy": "ख़रीदना। I buy milk.; He buys milk."
+    "walk": "चलना। I walk to the park.; He walks to the park."
+  notes: "I, you, we और they के साथ क्रिया का रूप वही रहता है: I go, we go, you go, they go। he, she और it के साथ क्रिया के अंत में -s लगता है: he drinks, she reads। जिस क्रिया के अंत में s, sh, ch, x या o है, वहाँ -es लगता है: goes, washes, does। have बदलकर has बनता है, और do बदलकर does। 'I' हमेशा बड़े अक्षर में लिखा जाता है।"

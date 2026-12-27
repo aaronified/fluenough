@@ -1,0 +1,345 @@
+schema: 1
+id: "en-hi-time"
+kind: "layer"
+core: "en-time"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "समय"
+description: "समय, दिन, सुबह, दोपहर, शाम, रात, हफ़्ता, महीना, घंटा, मिनट, हफ़्ते के सात दिन और सप्ताहांत। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1101":
+    native: "समय; बार"
+    notes:
+      "n1": "उच्चारण: टाइम। time का मतलब 'समय' है। What time is it? का मतलब 'कितने बजे हैं?' है।"
+    examples:
+      "What time is it?":
+        native: "कितने बजे हैं?"
+        bases:
+          "What": "क्या"
+          "time": "समय; बार"
+          "is": "है"
+          "it": "यह"
+      "I have no time.":
+        native: "मेरे पास समय नहीं है।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "no": "नहीं"
+          "time": "समय; बार"
+  "en-1102":
+    native: "दिन"
+    notes:
+      "n1": "उच्चारण: डे। day का मतलब 'दिन' है। 'आज' के लिए अलग शब्द today है।"
+    examples:
+      "Have a good day.":
+        native: "आपका दिन शुभ हो।"
+        bases:
+          "Have": "(के पास) होना"
+          "a": "एक (कोई)"
+          "good": "अच्छा"
+          "day": "दिन"
+      "Today is a good day.":
+        native: "आज अच्छा दिन है।"
+        bases:
+          "Today": "आज"
+          "is": "है"
+          "a": "एक (कोई)"
+          "good": "अच्छा"
+          "day": "दिन"
+  "en-1103":
+    native: "सुबह"
+    notes:
+      "n1": "उच्चारण: मॉर्निंग। morning में ng नाक की आवाज़ है। Good morning सुबह कहने का तरीक़ा है।"
+    examples:
+      "Good morning.":
+        native: "सुप्रभात।"
+        bases:
+          "Good": "अच्छा"
+          "morning": "सुबह"
+      "I wake up in the morning.":
+        native: "मैं सुबह उठता हूँ।"
+        bases:
+          "I": "मैं"
+          "wake": "जागना"
+          "up": "ऊपर"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "morning": "सुबह"
+  "en-1104":
+    native: "दोपहर"
+    notes:
+      "n1": "उच्चारण: आफ़्टरनून। afternoon में ज़ोर NOON पर है: af-ter-NOON। Good afternoon दोपहर में कहते हैं।"
+    examples:
+      "Good afternoon.":
+        native: "नमस्कार, शुभ दोपहर।"
+        bases:
+          "Good": "अच्छा"
+          "afternoon": "दोपहर"
+      "See you this afternoon.":
+        native: "आज दोपहर मिलते हैं।"
+        bases:
+          "See": "देखना"
+          "you": "आप"
+          "this": "यह"
+          "afternoon": "दोपहर"
+  "en-1105":
+    native: "शाम"
+    notes:
+      "n1": "उच्चारण: ईवनिंग। evening में ज़ोर पहले अक्षर पर है: EVE-ning। ing नाक की आवाज़ है।"
+    examples:
+      "Good evening.":
+        native: "शुभ संध्या।"
+        bases:
+          "Good": "अच्छा"
+          "evening": "शाम"
+      "We eat in the evening.":
+        native: "हम शाम को खाते हैं।"
+        bases:
+          "We": "हम"
+          "eat": "खाना"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "evening": "शाम"
+  "en-1106":
+    native: "रात"
+    notes:
+      "n1": "उच्चारण: नाइट। night में gh साइलेंट है। Good night विदा के समय रात को कहते हैं।"
+    examples:
+      "Good night.":
+        native: "शुभ रात्रि।"
+        bases:
+          "Good": "अच्छा"
+          "night": "रात"
+      "I sleep at night.":
+        native: "मैं रात को सोता हूँ।"
+        bases:
+          "I": "मैं"
+          "sleep": "सोना"
+          "at": "पर (समय पर)"
+          "night": "रात"
+  "en-1107":
+    native: "हफ़्ता"
+    notes:
+      "n1": "उच्चारण: वीक। week और weak (कमज़ोर) एक जैसे बोले जाते हैं, अर्थ अलग है।"
+    examples:
+      "See you next week.":
+        native: "अगले हफ़्ते मिलते हैं।"
+        bases:
+          "See": "देखना"
+          "you": "आप"
+          "next": "अगला"
+          "week": "हफ़्ता"
+      "This week is busy.":
+        native: "यह हफ़्ता व्यस्त है।"
+        bases:
+          "This": "यह"
+          "week": "हफ़्ता"
+          "is": "है"
+          "busy": "व्यस्त"
+  "en-1108":
+    native: "महीना"
+    notes:
+      "n1": "उच्चारण: मन्थ। month का th 'थ' है। महीने के लिए month, साल के लिए year।"
+    examples:
+      "One month.":
+        native: "एक महीना।"
+        bases:
+          "One": "एक"
+          "month": "महीना"
+      "I pay the rent every month.":
+        native: "मैं हर महीने किराया देता हूँ।"
+        bases:
+          "I": "मैं"
+          "pay": "चुकाना"
+          "the": "वह (ख़ास चीज़)"
+          "rent": "किराया"
+          "every": "हर"
+          "month": "महीना"
+  "en-1109":
+    native: "घंटा"
+    notes:
+      "n1": "उच्चारण: आउअर। hour का h साइलेंट है। our (हमारा) एक जैसा बोला जाता है।"
+    examples:
+      "Wait one hour.":
+        native: "एक घंटा इंतज़ार कीजिए।"
+        bases:
+          "Wait": "इंतज़ार करना"
+          "one": "एक"
+          "hour": "घंटा"
+      "One hour, please.":
+        native: "एक घंटा, कृपया।"
+        bases:
+          "One": "एक"
+          "hour": "घंटा"
+          "please": "कृपया"
+  "en-1110":
+    native: "मिनट"
+    notes:
+      "n1": "उच्चारण: मिनट। minute (मिनट) में ज़ोर पहले अक्षर पर है। 'बहुत छोटा' के अर्थ वाला minute अलग बोला जाता है: माइन्यूट।"
+    examples:
+      "Wait a minute.":
+        native: "एक मिनट रुकिए।"
+        bases:
+          "Wait": "इंतज़ार करना"
+          "a": "एक (कोई)"
+          "minute": "मिनट"
+      "One minute, please.":
+        native: "एक मिनट, कृपया।"
+        bases:
+          "One": "एक"
+          "minute": "मिनट"
+          "please": "कृपया"
+  "en-1111":
+    native: "सोमवार"
+    notes:
+      "n1": "उच्चारण: मंडे। Monday में ज़ोर पहले अक्षर पर है: MUN-day। हफ़्ते के दिन बड़े अक्षर M से लिखे जाते हैं।"
+    examples:
+      "Today is Monday.":
+        native: "आज सोमवार है।"
+        bases:
+          "Today": "आज"
+          "is": "है"
+          "Monday": "सोमवार"
+      "See you on Monday.":
+        native: "सोमवार को मिलते हैं।"
+        bases:
+          "See": "देखना"
+          "you": "आप"
+          "on": "पर"
+          "Monday": "सोमवार"
+  "en-1112":
+    native: "मंगलवार"
+    notes:
+      "n1": "उच्चारण: ट्यूज़डे। Tuesday में s 'ज़' की तरह है; ज़ोर पहले अक्षर पर: TUES-day।"
+    examples:
+      "Today is Tuesday.":
+        native: "आज मंगलवार है।"
+        bases:
+          "Today": "आज"
+          "is": "है"
+          "Tuesday": "मंगलवार"
+      "I meet him on Tuesday.":
+        native: "मैं उनसे मंगलवार को मिलता हूँ।"
+        bases:
+          "I": "मैं"
+          "meet": "मिलना"
+          "him": "उन्हें"
+          "on": "पर"
+          "Tuesday": "मंगलवार"
+  "en-1113":
+    native: "बुधवार"
+    notes:
+      "n1": "उच्चारण: वेन्ज़डे। Wednesday का ज़ोर पहले अक्षर पर है: WENZ-day। अंग्रेज़ी में यह बड़े अक्षर से लिखा जाता है।"
+    examples:
+      "It is Wednesday.":
+        native: "आज बुधवार है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "Wednesday": "बुधवार"
+      "Come on Wednesday.":
+        native: "बुधवार को आइए।"
+        bases:
+          "Come": "आना"
+          "on": "पर"
+          "Wednesday": "बुधवार"
+  "en-1114":
+    native: "गुरुवार"
+    notes:
+      "n1": "उच्चारण: थर्ज़डे। Thursday का th 'थ' है; ज़ोर पहले अक्षर पर: THURZ-day।"
+    examples:
+      "Thursday is my day off.":
+        native: "गुरुवार मेरी छुट्टी का दिन है।"
+        bases:
+          "Thursday": "गुरुवार"
+          "is": "है"
+          "my": "मेरा"
+          "day": "दिन"
+          "off": "छुट्टी पर"
+      "Come on Thursday, please.":
+        native: "कृपया गुरुवार को आइए।"
+        bases:
+          "Come": "आना"
+          "on": "पर"
+          "Thursday": "गुरुवार"
+          "please": "कृपया"
+  "en-1115":
+    native: "शुक्रवार"
+    notes:
+      "n1": "उच्चारण: फ़्राइडे। Friday में ज़ोर पहले अक्षर पर है: FRY-day। अंग्रेज़ी में यह बड़े अक्षर से लिखा जाता है।"
+    examples:
+      "Today is Friday.":
+        native: "आज शुक्रवार है।"
+        bases:
+          "Today": "आज"
+          "is": "है"
+          "Friday": "शुक्रवार"
+      "See you on Friday.":
+        native: "शुक्रवार को मिलते हैं।"
+        bases:
+          "See": "देखना"
+          "you": "आप"
+          "on": "पर"
+          "Friday": "शुक्रवार"
+  "en-1116":
+    native: "शनिवार"
+    notes:
+      "n1": "उच्चारण: सैटरडे। Saturday में ज़ोर पहले अक्षर पर है: SAT-ur-day। बीच का -ur हल्का होता है।"
+    examples:
+      "Saturday is a holiday.":
+        native: "शनिवार छुट्टी है।"
+        bases:
+          "Saturday": "शनिवार"
+          "is": "है"
+          "a": "एक (कोई)"
+          "holiday": "छुट्टी"
+      "I go home on Saturday.":
+        native: "मैं शनिवार को घर जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "go": "जाना"
+          "home": "घर"
+          "on": "पर"
+          "Saturday": "शनिवार"
+  "en-1117":
+    native: "रविवार"
+    notes:
+      "n1": "उच्चारण: संडे। Sunday में ज़ोर पहले अक्षर पर है: SUN-day। Sun का मतलब सूरज भी है।"
+    examples:
+      "Today is Sunday.":
+        native: "आज रविवार है।"
+        bases:
+          "Today": "आज"
+          "is": "है"
+          "Sunday": "रविवार"
+      "We rest on Sunday.":
+        native: "हम रविवार को आराम करते हैं।"
+        bases:
+          "We": "हम"
+          "rest": "आराम करना"
+          "on": "पर"
+          "Sunday": "रविवार"
+  "en-1118":
+    native: "सप्ताहांत"
+    notes:
+      "n1": "उच्चारण: वीकएंड। weekend week और end से बना है: हफ़्ते का आख़िरी हिस्सा, छुट्टी का दिन।"
+    examples:
+      "Have a good weekend.":
+        native: "आपका सप्ताहांत अच्छा हो।"
+        bases:
+          "Have": "(के पास) होना"
+          "a": "एक (कोई)"
+          "good": "अच्छा"
+          "weekend": "सप्ताहांत"
+      "I rest at the weekend.":
+        native: "मैं सप्ताहांत में आराम करता हूँ।"
+        bases:
+          "I": "मैं"
+          "rest": "आराम करना"
+          "at": "पर (समय पर)"
+          "the": "वह (ख़ास चीज़)"
+          "weekend": "सप्ताहांत"
+  "en-1180":
+    native: "हफ़्ते के सात दिन"
+    explanation: "सोमवार से रविवार तक के सात दिन एक-एक करके याद करने होते हैं; इनमें कोई नियम नहीं।"

@@ -1,0 +1,345 @@
+schema: 1
+id: "en-bn-time"
+kind: "layer"
+core: "en-time"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সময়"
+description: "সময়, দিন, সকাল, বিকেল, সন্ধ্যা, রাত, সপ্তাহ, মাস, ঘণ্টা, মিনিট, সপ্তাহের সাতটা দিন আর সপ্তাহান্ত। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1101":
+    native: "সময়; বার"
+    notes:
+      "n1": "উচ্চারণ: টাইম। time মানে 'সময়'। What time is it? মানে 'কটা বাজে?'।"
+    examples:
+      "What time is it?":
+        native: "কটা বাজে?"
+        bases:
+          "What": "কী"
+          "time": "সময়; বার"
+          "is": "হয়"
+          "it": "এটা"
+      "I have no time.":
+        native: "আমার সময় নেই।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "no": "না"
+          "time": "সময়; বার"
+  "en-1102":
+    native: "দিন"
+    notes:
+      "n1": "উচ্চারণ: ডে। day মানে 'দিন'। 'আজ'-এর জন্য আলাদা শব্দ today।"
+    examples:
+      "Have a good day.":
+        native: "আপনার দিন ভালো কাটুক।"
+        bases:
+          "Have": "থাকা"
+          "a": "একটি"
+          "good": "ভালো"
+          "day": "দিন"
+      "Today is a good day.":
+        native: "আজ ভালো দিন।"
+        bases:
+          "Today": "আজ"
+          "is": "হয়"
+          "a": "একটি"
+          "good": "ভালো"
+          "day": "দিন"
+  "en-1103":
+    native: "সকাল"
+    notes:
+      "n1": "উচ্চারণ: মর্নিং। morning-এ ng নাকি আওয়াজ। Good morning সকালে বলার রীতি।"
+    examples:
+      "Good morning.":
+        native: "সুপ্রভাত।"
+        bases:
+          "Good": "ভালো"
+          "morning": "সকাল"
+      "I wake up in the morning.":
+        native: "আমি সকালে উঠি।"
+        bases:
+          "I": "আমি"
+          "wake": "ওঠা"
+          "up": "উপরে"
+          "in": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "morning": "সকাল"
+  "en-1104":
+    native: "বিকেল; দুপুর"
+    notes:
+      "n1": "উচ্চারণ: আফটারনুন। afternoon-এ জোর NOON-এ: af-ter-NOON। Good afternoon দুপুরে বলা হয়।"
+    examples:
+      "Good afternoon.":
+        native: "শুভ অপরাহ্ন।"
+        bases:
+          "Good": "ভালো"
+          "afternoon": "বিকেল; দুপুর"
+      "See you this afternoon.":
+        native: "আজ বিকেলে দেখা হবে।"
+        bases:
+          "See": "দেখা"
+          "you": "আপনি"
+          "this": "এটা"
+          "afternoon": "বিকেল; দুপুর"
+  "en-1105":
+    native: "সন্ধ্যা"
+    notes:
+      "n1": "উচ্চারণ: ইভনিং। evening-এ জোর প্রথম অংশে: EVE-ning। ing নাকি আওয়াজ।"
+    examples:
+      "Good evening.":
+        native: "শুভ সন্ধ্যা।"
+        bases:
+          "Good": "ভালো"
+          "evening": "সন্ধ্যা"
+      "We eat in the evening.":
+        native: "আমরা সন্ধ্যায় খাই।"
+        bases:
+          "We": "আমরা"
+          "eat": "খাওয়া"
+          "in": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "evening": "সন্ধ্যা"
+  "en-1106":
+    native: "রাত"
+    notes:
+      "n1": "উচ্চারণ: নাইট। night-এ gh নীরব। Good night রাতে বিদায়ের সময় বলা হয়।"
+    examples:
+      "Good night.":
+        native: "শুভ রাত্রি।"
+        bases:
+          "Good": "ভালো"
+          "night": "রাত"
+      "I sleep at night.":
+        native: "আমি রাতে ঘুমাই।"
+        bases:
+          "I": "আমি"
+          "sleep": "ঘুমানো"
+          "at": "-তে"
+          "night": "রাত"
+  "en-1107":
+    native: "সপ্তাহ"
+    notes:
+      "n1": "উচ্চারণ: উইক। week আর weak (দুর্বল) একইভাবে বলা হয়, অর্থ আলাদা।"
+    examples:
+      "See you next week.":
+        native: "পরের সপ্তাহে দেখা হবে।"
+        bases:
+          "See": "দেখা"
+          "you": "আপনি"
+          "next": "পরের"
+          "week": "সপ্তাহ"
+      "This week is busy.":
+        native: "এই সপ্তাহটা ব্যস্ত।"
+        bases:
+          "This": "এটা"
+          "week": "সপ্তাহ"
+          "is": "হয়"
+          "busy": "ব্যস্ত"
+  "en-1108":
+    native: "মাস"
+    notes:
+      "n1": "উচ্চারণ: মান্থ। month-এর th 'থ'। মাসের জন্য month, বছরের জন্য year।"
+    examples:
+      "One month.":
+        native: "এক মাস।"
+        bases:
+          "One": "এক"
+          "month": "মাস"
+      "I pay the rent every month.":
+        native: "আমি প্রতি মাসে ভাড়া দিই।"
+        bases:
+          "I": "আমি"
+          "pay": "দেওয়া"
+          "the": "নির্দিষ্ট (-টা)"
+          "rent": "ভাড়া"
+          "every": "প্রতি"
+          "month": "মাস"
+  "en-1109":
+    native: "ঘণ্টা"
+    notes:
+      "n1": "উচ্চারণ: আওয়ার। hour-এর h নীরব। our (আমাদের) একইভাবে বলা হয়।"
+    examples:
+      "Wait one hour.":
+        native: "এক ঘণ্টা অপেক্ষা করুন।"
+        bases:
+          "Wait": "অপেক্ষা করা"
+          "one": "এক"
+          "hour": "ঘণ্টা"
+      "One hour, please.":
+        native: "এক ঘণ্টা, দয়া করে।"
+        bases:
+          "One": "এক"
+          "hour": "ঘণ্টা"
+          "please": "দয়া করে"
+  "en-1110":
+    native: "মিনিট"
+    notes:
+      "n1": "উচ্চারণ: মিনিট। minute (মিনিট)-এ জোর প্রথম অংশে। 'খুব ছোট' অর্থের minute অন্যভাবে বলা হয়: মাইনিউট।"
+    examples:
+      "Wait a minute.":
+        native: "এক মিনিট অপেক্ষা করুন।"
+        bases:
+          "Wait": "অপেক্ষা করা"
+          "a": "একটি"
+          "minute": "মিনিট"
+      "One minute, please.":
+        native: "এক মিনিট, দয়া করে।"
+        bases:
+          "One": "এক"
+          "minute": "মিনিট"
+          "please": "দয়া করে"
+  "en-1111":
+    native: "সোমবার"
+    notes:
+      "n1": "উচ্চারণ: মান্ডে। Monday-তে জোর প্রথম অংশে: MUN-day। সপ্তাহের দিন বড় হাতের M দিয়ে লেখা হয়।"
+    examples:
+      "Today is Monday.":
+        native: "আজ সোমবার।"
+        bases:
+          "Today": "আজ"
+          "is": "হয়"
+          "Monday": "সোমবার"
+      "See you on Monday.":
+        native: "সোমবার দেখা হবে।"
+        bases:
+          "See": "দেখা"
+          "you": "আপনি"
+          "on": "উপরে"
+          "Monday": "সোমবার"
+  "en-1112":
+    native: "মঙ্গলবার"
+    notes:
+      "n1": "উচ্চারণ: টিউজ়ডে। Tuesday-তে s 'জ়'-র মতো; জোর প্রথম অংশে: TUES-day।"
+    examples:
+      "Today is Tuesday.":
+        native: "আজ মঙ্গলবার।"
+        bases:
+          "Today": "আজ"
+          "is": "হয়"
+          "Tuesday": "মঙ্গলবার"
+      "I meet him on Tuesday.":
+        native: "আমি মঙ্গলবার তাঁর সঙ্গে দেখা করি।"
+        bases:
+          "I": "আমি"
+          "meet": "দেখা করা"
+          "him": "তাঁকে"
+          "on": "উপরে"
+          "Tuesday": "মঙ্গলবার"
+  "en-1113":
+    native: "বুধবার"
+    notes:
+      "n1": "উচ্চারণ: ওয়েনসডে। Wednesday-র জোর প্রথম অংশে: WENZ-day। ইংরেজিতে বড় হাতের অক্ষরে লেখা হয়।"
+    examples:
+      "It is Wednesday.":
+        native: "আজ বুধবার।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "Wednesday": "বুধবার"
+      "Come on Wednesday.":
+        native: "বুধবার আসুন।"
+        bases:
+          "Come": "আসা"
+          "on": "উপরে"
+          "Wednesday": "বুধবার"
+  "en-1114":
+    native: "বৃহস্পতিবার"
+    notes:
+      "n1": "উচ্চারণ: থার্সডে। Thursday-র th 'থ'; জোর প্রথম অংশে: THURZ-day।"
+    examples:
+      "Thursday is my day off.":
+        native: "বৃহস্পতিবার আমার ছুটির দিন।"
+        bases:
+          "Thursday": "বৃহস্পতিবার"
+          "is": "হয়"
+          "my": "আমার"
+          "day": "দিন"
+          "off": "ছুটিতে"
+      "Come on Thursday, please.":
+        native: "দয়া করে বৃহস্পতিবার আসুন।"
+        bases:
+          "Come": "আসা"
+          "on": "উপরে"
+          "Thursday": "বৃহস্পতিবার"
+          "please": "দয়া করে"
+  "en-1115":
+    native: "শুক্রবার"
+    notes:
+      "n1": "উচ্চারণ: ফ্রাইডে। Friday-তে জোর প্রথম অংশে: FRY-day। ইংরেজিতে বড় হাতের অক্ষরে লেখা হয়।"
+    examples:
+      "Today is Friday.":
+        native: "আজ শুক্রবার।"
+        bases:
+          "Today": "আজ"
+          "is": "হয়"
+          "Friday": "শুক্রবার"
+      "See you on Friday.":
+        native: "শুক্রবার দেখা হবে।"
+        bases:
+          "See": "দেখা"
+          "you": "আপনি"
+          "on": "উপরে"
+          "Friday": "শুক্রবার"
+  "en-1116":
+    native: "শনিবার"
+    notes:
+      "n1": "উচ্চারণ: স্যাটারডে। Saturday-তে জোর প্রথম অংশে: SAT-ur-day। মাঝের -ur হালকা।"
+    examples:
+      "Saturday is a holiday.":
+        native: "শনিবার ছুটি।"
+        bases:
+          "Saturday": "শনিবার"
+          "is": "হয়"
+          "a": "একটি"
+          "holiday": "ছুটি"
+      "I go home on Saturday.":
+        native: "আমি শনিবার বাড়ি যাই।"
+        bases:
+          "I": "আমি"
+          "go": "যাওয়া"
+          "home": "বাড়ি"
+          "on": "উপরে"
+          "Saturday": "শনিবার"
+  "en-1117":
+    native: "রবিবার"
+    notes:
+      "n1": "উচ্চারণ: সানডে। Sunday-তে জোর প্রথম অংশে: SUN-day। Sun মানে সূর্যও।"
+    examples:
+      "Today is Sunday.":
+        native: "আজ রবিবার।"
+        bases:
+          "Today": "আজ"
+          "is": "হয়"
+          "Sunday": "রবিবার"
+      "We rest on Sunday.":
+        native: "আমরা রবিবার বিশ্রাম নিই।"
+        bases:
+          "We": "আমরা"
+          "rest": "বিশ্রাম নেওয়া"
+          "on": "উপরে"
+          "Sunday": "রবিবার"
+  "en-1118":
+    native: "সপ্তাহান্ত"
+    notes:
+      "n1": "উচ্চারণ: উইকএন্ড। weekend week আর end থেকে তৈরি: সপ্তাহের শেষ অংশ, ছুটির দিন।"
+    examples:
+      "Have a good weekend.":
+        native: "আপনার সপ্তাহান্ত ভালো কাটুক।"
+        bases:
+          "Have": "থাকা"
+          "a": "একটি"
+          "good": "ভালো"
+          "weekend": "সপ্তাহান্ত"
+      "I rest at the weekend.":
+        native: "আমি সপ্তাহান্তে বিশ্রাম নিই।"
+        bases:
+          "I": "আমি"
+          "rest": "বিশ্রাম নেওয়া"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "weekend": "সপ্তাহান্ত"
+  "en-1180":
+    native: "সপ্তাহের সাতটা দিন"
+    explanation: "সোমবার থেকে রবিবার পর্যন্ত সাতটা দিন এক এক করে মুখস্থ করতে হয়; এতে কোনও নিয়ম নেই।"

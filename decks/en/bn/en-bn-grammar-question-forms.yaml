@@ -1,0 +1,30 @@
+schema: 1
+id: "en-bn-grammar-question-forms"
+kind: "layer"
+core: "en-grammar-question-forms"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "প্রশ্ন বানানো"
+description: "প্রশ্ন বানানো: হ্যাঁ বা না-র প্রশ্নে কর্তার আগে do বা does বসে। you আর they-এর সঙ্গে Do, he, she আর it-এর সঙ্গে Does, আর ক্রিয়া সাদা থাকে। বারোটি ক্রিয়া, প্রতিটার তিনটি প্রশ্ন। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "প্রশ্ন বানানো"
+  slot_name: "কর্তা"
+  slots:
+    "you": "you-এর সঙ্গে Do: Do you go?"
+    "he / she / it": "he, she, it-এর সঙ্গে Does, আর ক্রিয়া সাদা: Does he go?"
+    "they": "they-এর সঙ্গে Do: Do they go?"
+  entries:
+    "go": "যাওয়া। Do you go?; Does he go?; Do they go?"
+    "come": "আসা। Do you come?; Does he come?; Do they come?"
+    "eat": "খাওয়া। Do you eat?; Does he eat?; Do they eat?"
+    "drink": "পান করা। Do you drink?; Does he drink?; Do they drink?"
+    "read": "পড়া। Do you read?; Does he read?; Do they read?"
+    "like": "পছন্দ করা। Do you like?; Does he like?; Do they like?"
+    "want": "চাওয়া। Do you want?; Does he want?; Do they want?"
+    "know": "জানা। Do you know?; Does he know?; Do they know?"
+    "speak": "বলা। Do you speak?; Does he speak?; Do they speak?"
+    "play": "খেলা। Do you play?; Does he play?; Do they play?"
+    "sleep": "ঘুমানো। Do you sleep?; Does he sleep?; Do they sleep?"
+    "write": "লেখা। Do you write?; Does he write?; Do they write?"
+  notes: "প্রশ্নে do বা does কর্তার আগে বসে: Do you go?, Does he go?, Do they go?। you আর they-এর সঙ্গে Do, he, she আর it-এর সঙ্গে Does বসে। Does-এর পরে ক্রিয়ায় -s বসে না: Does he go? (goes নয়)। what আর where দিয়ে শুরু প্রশ্নেও একই ক্রম: What do you want? Where does he come from?।"

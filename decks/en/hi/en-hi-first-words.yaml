@@ -1,0 +1,659 @@
+schema: 1
+id: "en-hi-first-words"
+kind: "layer"
+core: "en-first-words"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "पहले शब्द"
+description: "हाँ और नहीं, मैं, आप, वह, हम और वे, एक से दस तक की संख्याएँ, परिवार के शब्द माँ, पिता, बच्चा, आदमी और औरत, पानी, खाना और घर, और अच्छा, बड़ा, छोटा, यहाँ, वहाँ, क्या जैसे शब्द। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0101":
+    native: "हाँ"
+    notes:
+      "n1": "उच्चारण: येस। कुछ लेते समय हाँ कहने का विनम्र तरीक़ा Yes, please है।"
+    examples:
+      "Yes, please.":
+        native: "हाँ, ज़रूर दीजिए।"
+        bases:
+          "Yes": "हाँ"
+          "please": "कृपया"
+      "Yes, thank you.":
+        native: "हाँ, धन्यवाद।"
+        bases:
+          "Yes": "हाँ"
+          "thank": "धन्यवाद देना"
+          "you": "आप"
+  "en-0102":
+    native: "नहीं"
+    notes:
+      "n1": "उच्चारण: नो। मना करते समय No, thank you कहना विनम्र है।"
+    examples:
+      "No, thank you.":
+        native: "नहीं, धन्यवाद।"
+        bases:
+          "No": "नहीं"
+          "thank": "धन्यवाद देना"
+          "you": "आप"
+      "No, I don't know.":
+        native: "नहीं, मुझे नहीं पता।"
+        bases:
+          "No": "नहीं"
+          "I": "मैं"
+          "don't": "नहीं"
+          "know": "जानना"
+  "en-0103":
+    native: "मैं"
+    notes:
+      "n1": "उच्चारण: आइ। I वाक्य के बीच में भी हमेशा बड़े अक्षर में लिखा जाता है।"
+    examples:
+      "I am here.":
+        native: "मैं यहाँ हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "here": "यहाँ"
+      "I am fine.":
+        native: "मैं ठीक हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "fine": "ठीक"
+  "en-0104":
+    native: "आप"
+    alt_native: ["तुम"]
+    notes:
+      "n1": "उच्चारण: यू। अंग्रेज़ी में आप, तुम और तू सबके लिए एक ही शब्द you है, और बहुवचन में भी यही रहता है।"
+    examples:
+      "You are here.":
+        native: "आप यहाँ हैं।"
+        bases:
+          "You": "आप"
+          "are": "हैं"
+          "here": "यहाँ"
+      "Are you fine?":
+        native: "क्या आप ठीक हैं?"
+        bases:
+          "Are": "हैं"
+          "you": "आप"
+          "fine": "ठीक"
+  "en-0105":
+    native: "वह (पुरुष)"
+    notes:
+      "n1": "उच्चारण: ही। he पुरुष के लिए और she महिला के लिए है; हिंदी के 'वह' की तरह एक शब्द से काम नहीं चलता।"
+    examples:
+      "He is my father.":
+        native: "वह मेरे पिता हैं।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "my": "मेरा"
+          "father": "पिता"
+      "He is here.":
+        native: "वह यहाँ है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0106":
+    native: "वह (महिला)"
+    notes:
+      "n1": "उच्चारण: शी। she महिला और लड़की के लिए है; पुरुष के लिए he।"
+    examples:
+      "She is my mother.":
+        native: "वह मेरी माँ हैं।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "my": "मेरा"
+          "mother": "माँ"
+      "She is there.":
+        native: "वह वहाँ है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "there": "वहाँ"
+  "en-0107":
+    native: "यह (चीज़)"
+    notes:
+      "n1": "उच्चारण: इट। चीज़ और जानवर के लिए it; लोगों के लिए he या she।"
+    examples:
+      "What is it?":
+        native: "यह क्या है?"
+        bases:
+          "What": "क्या"
+          "is": "है"
+          "it": "यह (चीज़)"
+      "It is good.":
+        native: "यह अच्छा है।"
+        bases:
+          "It": "यह (चीज़)"
+          "is": "है"
+          "good": "अच्छा"
+  "en-0108":
+    native: "हम"
+    notes:
+      "n1": "उच्चारण: वी। सुनने वाला साथ हो या न हो, दोनों के लिए we।"
+    examples:
+      "We are here.":
+        native: "हम यहाँ हैं।"
+        bases:
+          "We": "हम"
+          "are": "हैं"
+          "here": "यहाँ"
+      "We are fine.":
+        native: "हम ठीक हैं।"
+        bases:
+          "We": "हम"
+          "are": "हैं"
+          "fine": "ठीक"
+  "en-0109":
+    native: "वे"
+    notes:
+      "n1": "उच्चारण: दे। they लोगों और चीज़ों, दोनों के बहुवचन के लिए है।"
+    examples:
+      "They are there.":
+        native: "वे वहाँ हैं।"
+        bases:
+          "They": "वे"
+          "are": "हैं"
+          "there": "वहाँ"
+      "They are my children.":
+        native: "वे मेरे बच्चे हैं।"
+        bases:
+          "They": "वे"
+          "are": "हैं"
+          "my": "मेरा"
+          "children": "बच्चे"
+  "en-0110":
+    native: "एक"
+    notes:
+      "n1": "उच्चारण: वन। w की आवाज़ लिखी नहीं दिखती पर बोली जाती है।"
+    examples:
+      "One, two, three.":
+        native: "एक, दो, तीन।"
+        bases:
+          "One": "एक"
+          "two": "दो"
+          "three": "तीन"
+      "I have one child.":
+        native: "मेरा एक बच्चा है।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "one": "एक"
+          "child": "बच्चा"
+  "en-0111":
+    native: "दो"
+    notes:
+      "n1": "उच्चारण: टू। two में w नहीं बोला जाता; to और too भी इसी तरह बोले जाते हैं।"
+    examples:
+      "I have two children.":
+        native: "मेरे दो बच्चे हैं।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "two": "दो"
+          "children": "बच्चे"
+      "Two men are here.":
+        native: "दो आदमी यहाँ हैं।"
+        bases:
+          "Two": "दो"
+          "men": "आदमी (बहुवचन)"
+          "are": "हैं"
+          "here": "यहाँ"
+  "en-0112":
+    native: "तीन"
+    notes:
+      "n1": "उच्चारण: थ्री। th की आवाज़ के लिए जीभ की नोक दाँतों के बीच रखें; tree (पेड़) से अलग सुनाई दे।"
+    examples:
+      "Three women are there.":
+        native: "तीन औरतें वहाँ हैं।"
+        bases:
+          "Three": "तीन"
+          "women": "औरतें"
+          "are": "हैं"
+          "there": "वहाँ"
+      "We have three houses.":
+        native: "हमारे तीन घर हैं।"
+        bases:
+          "We": "हम"
+          "have": "(के पास) होना"
+          "three": "तीन"
+          "houses": "घर (बहुवचन)"
+  "en-0113":
+    native: "चार"
+    notes:
+      "n1": "उच्चारण: फ़ोर। for (के लिए) और four एक जैसे सुनाई देते हैं।"
+    examples:
+      "She has four children.":
+        native: "उसके चार बच्चे हैं।"
+        bases:
+          "She": "वह (महिला)"
+          "has": "(के पास) है"
+          "four": "चार"
+          "children": "बच्चे"
+      "I see four houses.":
+        native: "मुझे चार घर दिखते हैं।"
+        bases:
+          "I": "मैं"
+          "see": "देखना"
+          "four": "चार"
+          "houses": "घर (बहुवचन)"
+  "en-0114":
+    native: "पाँच"
+    notes:
+      "n1": "उच्चारण: फ़ाइव। आख़िर में v है: निचला होंठ ऊपर के दाँतों से छुएँ।"
+    examples:
+      "I want five.":
+        native: "मुझे पाँच चाहिए।"
+        bases:
+          "I": "मैं"
+          "want": "चाहना"
+          "five": "पाँच"
+      "Five men are there.":
+        native: "पाँच आदमी वहाँ हैं।"
+        bases:
+          "Five": "पाँच"
+          "men": "आदमी (बहुवचन)"
+          "are": "हैं"
+          "there": "वहाँ"
+  "en-0115":
+    native: "छह"
+    notes:
+      "n1": "उच्चारण: सिक्स। x की आवाज़ क्स होती है।"
+    examples:
+      "Six, please.":
+        native: "छह दीजिए।"
+        bases:
+          "Six": "छह"
+          "please": "कृपया"
+      "They have six children.":
+        native: "उनके छह बच्चे हैं।"
+        bases:
+          "They": "वे"
+          "have": "(के पास) होना"
+          "six": "छह"
+          "children": "बच्चे"
+  "en-0116":
+    native: "सात"
+    notes:
+      "n1": "उच्चारण: सेवन। दो हिस्से हैं: se-ven, ज़ोर पहले पर।"
+    examples:
+      "I have seven.":
+        native: "मेरे पास सात हैं।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "seven": "सात"
+      "We see seven women.":
+        native: "हमें सात औरतें दिखती हैं।"
+        bases:
+          "We": "हम"
+          "see": "देखना"
+          "seven": "सात"
+          "women": "औरतें"
+  "en-0117":
+    native: "आठ"
+    notes:
+      "n1": "उच्चारण: एट। gh नहीं बोला जाता; ate (खाया) भी ऐसा ही सुनाई देता है।"
+    examples:
+      "Eight women are here.":
+        native: "आठ औरतें यहाँ हैं।"
+        bases:
+          "Eight": "आठ"
+          "women": "औरतें"
+          "are": "हैं"
+          "here": "यहाँ"
+      "No, eight.":
+        native: "नहीं, आठ।"
+        bases:
+          "No": "नहीं"
+          "eight": "आठ"
+  "en-0118":
+    native: "नौ"
+    notes:
+      "n1": "उच्चारण: नाइन। शुरू और आख़िर, दोनों में n की आवाज़ है।"
+    examples:
+      "Nine, please.":
+        native: "नौ दीजिए।"
+        bases:
+          "Nine": "नौ"
+          "please": "कृपया"
+      "Nine houses are small.":
+        native: "नौ घर छोटे हैं।"
+        bases:
+          "Nine": "नौ"
+          "houses": "घर (बहुवचन)"
+          "are": "हैं"
+          "small": "छोटा"
+  "en-0119":
+    native: "दस"
+    notes:
+      "n1": "उच्चारण: टेन। ten के आगे की संख्याएँ अलग से सीखी जाती हैं।"
+    examples:
+      "Ten men are here.":
+        native: "दस आदमी यहाँ हैं।"
+        bases:
+          "Ten": "दस"
+          "men": "आदमी (बहुवचन)"
+          "are": "हैं"
+          "here": "यहाँ"
+      "I want ten, please.":
+        native: "मुझे दस दीजिए।"
+        bases:
+          "I": "मैं"
+          "want": "चाहना"
+          "ten": "दस"
+          "please": "कृपया"
+  "en-0120":
+    native: "माँ"
+    notes:
+      "n1": "उच्चारण: मदर। बोलचाल में mum या mom कहते हैं। th यहाँ 'द' जैसा है।"
+    examples:
+      "This is my mother.":
+        native: "यह मेरी माँ हैं।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "my": "मेरा"
+          "mother": "माँ"
+      "My mother is here.":
+        native: "मेरी माँ यहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "mother": "माँ"
+          "is": "है"
+          "here": "यहाँ"
+  "en-0121":
+    native: "पिता"
+    notes:
+      "n1": "उच्चारण: फ़ादर। बोलचाल में dad कहते हैं।"
+    examples:
+      "This is my father.":
+        native: "यह मेरे पिता हैं।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "my": "मेरा"
+          "father": "पिता"
+      "My father is there.":
+        native: "मेरे पिता वहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "father": "पिता"
+          "is": "है"
+          "there": "वहाँ"
+  "en-0122":
+    native: "बच्चा"
+    notes:
+      "n1": "उच्चारण: चाइल्ड। बहुवचन children है, childs नहीं।"
+    examples:
+      "The child is small.":
+        native: "बच्चा छोटा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "child": "बच्चा"
+          "is": "है"
+          "small": "छोटा"
+      "She is a good child.":
+        native: "वह अच्छी बच्ची है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "a": "एक (कोई)"
+          "good": "अच्छा"
+          "child": "बच्चा"
+  "en-0123":
+    native: "आदमी"
+    notes:
+      "n1": "उच्चारण: मैन। बहुवचन men है।"
+    examples:
+      "The man is big.":
+        native: "आदमी बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "man": "आदमी"
+          "is": "है"
+          "big": "बड़ा"
+      "He is a good man.":
+        native: "वह अच्छे आदमी हैं।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "a": "एक (कोई)"
+          "good": "अच्छा"
+          "man": "आदमी"
+  "en-0124":
+    native: "औरत"
+    alt_native: ["महिला"]
+    notes:
+      "n1": "उच्चारण: वुमन। बहुवचन women है, और उसे 'विमिन' बोलते हैं।"
+    examples:
+      "The woman is there.":
+        native: "औरत वहाँ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "woman": "औरत"
+          "is": "है"
+          "there": "वहाँ"
+      "She is a good woman.":
+        native: "वह अच्छी महिला हैं।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "a": "एक (कोई)"
+          "good": "अच्छा"
+          "woman": "औरत"
+  "en-0125":
+    native: "पानी"
+    notes:
+      "n1": "उच्चारण: वॉटर। पानी गिना नहीं जाता: a water नहीं, some water कहते हैं।"
+    examples:
+      "Water, please.":
+        native: "पानी दीजिए।"
+        bases:
+          "Water": "पानी"
+          "please": "कृपया"
+      "The water is good.":
+        native: "पानी अच्छा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "water": "पानी"
+          "is": "है"
+          "good": "अच्छा"
+  "en-0126":
+    native: "खाना"
+    notes:
+      "n1": "उच्चारण: फ़ूड। food भी आम तौर पर गिना नहीं जाता: some food।"
+    examples:
+      "The food is good.":
+        native: "खाना अच्छा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "food": "खाना"
+          "is": "है"
+          "good": "अच्छा"
+      "I want food.":
+        native: "मुझे खाना चाहिए।"
+        bases:
+          "I": "मैं"
+          "want": "चाहना"
+          "food": "खाना"
+  "en-0127":
+    native: "घर"
+    alt_native: ["मकान"]
+    notes:
+      "n1": "उच्चारण: हाउस। house इमारत है; अपनेपन वाला 'घर' home कहलाता है।"
+    examples:
+      "This is my house.":
+        native: "यह मेरा घर है।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "my": "मेरा"
+          "house": "घर"
+      "The house is big.":
+        native: "घर बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "house": "घर"
+          "is": "है"
+          "big": "बड़ा"
+  "en-0128":
+    native: "अच्छा"
+    notes:
+      "n1": "उच्चारण: गुड। हिंदी के अच्छा, अच्छी, अच्छे की तरह good नहीं बदलता।"
+    examples:
+      "This food is good.":
+        native: "यह खाना अच्छा है।"
+        bases:
+          "This": "यह"
+          "food": "खाना"
+          "is": "है"
+          "good": "अच्छा"
+      "She is a good mother.":
+        native: "वह अच्छी माँ हैं।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "a": "एक (कोई)"
+          "good": "अच्छा"
+          "mother": "माँ"
+  "en-0129":
+    native: "बड़ा"
+    notes:
+      "n1": "उच्चारण: बिग। आकार में बड़े के लिए big; उलटा small।"
+    examples:
+      "It is a big city.":
+        native: "यह बड़ा शहर है।"
+        bases:
+          "It": "यह (चीज़)"
+          "is": "है"
+          "a": "एक (कोई)"
+          "big": "बड़ा"
+          "city": "शहर"
+      "My house is big.":
+        native: "मेरा घर बड़ा है।"
+        bases:
+          "My": "मेरा"
+          "house": "घर"
+          "is": "है"
+          "big": "बड़ा"
+  "en-0130":
+    native: "छोटा"
+    notes:
+      "n1": "उच्चारण: स्मॉल। शुरू के sm के बीच कोई अ न जोड़ें: 'इस्मॉल' या 'समॉल' नहीं।"
+    examples:
+      "My house is small.":
+        native: "मेरा घर छोटा है।"
+        bases:
+          "My": "मेरा"
+          "house": "घर"
+          "is": "है"
+          "small": "छोटा"
+      "The child is very small.":
+        native: "बच्चा बहुत छोटा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "child": "बच्चा"
+          "is": "है"
+          "very": "बहुत"
+          "small": "छोटा"
+  "en-0131":
+    native: "यहाँ"
+    notes:
+      "n1": "उच्चारण: हियर। hear (सुनना) भी ऐसा ही सुनाई देता है।"
+    examples:
+      "I am not here.":
+        native: "मैं यहाँ नहीं हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "not": "नहीं"
+          "here": "यहाँ"
+      "Come here.":
+        native: "यहाँ आओ।"
+        bases:
+          "Come": "आना"
+          "here": "यहाँ"
+  "en-0132":
+    native: "वहाँ"
+    notes:
+      "n1": "उच्चारण: देयर। There is और There are का मतलब 'है' और 'हैं' भी होता है।"
+    examples:
+      "The water is there.":
+        native: "पानी वहाँ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "water": "पानी"
+          "is": "है"
+          "there": "वहाँ"
+      "He is not there.":
+        native: "वह वहाँ नहीं है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "not": "नहीं"
+          "there": "वहाँ"
+  "en-0133":
+    native: "क्या"
+    notes:
+      "n1": "उच्चारण: वॉट। सवाल का शब्द वाक्य के शुरू में आता है: What is this?"
+    examples:
+      "What is this?":
+        native: "यह क्या है?"
+        bases:
+          "What": "क्या"
+          "is": "है"
+          "this": "यह"
+      "What do you want?":
+        native: "आपको क्या चाहिए?"
+        bases:
+          "What": "क्या"
+          "do": "(सवाल बनाने वाला शब्द)"
+          "you": "आप"
+          "want": "चाहना"
+  "en-0134":
+    native: "यह"
+    notes:
+      "n1": "उच्चारण: दिस। पास की चीज़ के लिए this और दूर की चीज़ के लिए that।"
+    examples:
+      "This is water.":
+        native: "यह पानी है।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "water": "पानी"
+      "Is this your house?":
+        native: "क्या यह आपका घर है?"
+        bases:
+          "Is": "है"
+          "this": "यह"
+          "your": "आपका"
+          "house": "घर"
+  "en-0135":
+    native: "मेरा"
+    notes:
+      "n1": "उच्चारण: माइ। my के साथ a या the नहीं लगता: my house।"
+    examples:
+      "This is my child.":
+        native: "यह मेरा बच्चा है।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "my": "मेरा"
+          "child": "बच्चा"
+      "My children are here.":
+        native: "मेरे बच्चे यहाँ हैं।"
+        bases:
+          "My": "मेरा"
+          "children": "बच्चे"
+          "are": "हैं"
+          "here": "यहाँ"
+  "en-0180":
+    native: "मैं, आप, वह: सर्वनाम"
+    explanation: "अंग्रेज़ी के कर्ता सर्वनाम सात हैं: I, you, he, she, it, we, they। you आप, तुम और तू तीनों के लिए है, और he, she, it 'वह' को पुरुष, महिला और चीज़ में बाँटते हैं।"
+  "en-0181":
+    native: "एक से दस"
+    explanation: "one से ten तक के शब्द एक-एक करके याद करने होते हैं; इनमें कोई नियम नहीं। आगे की संख्याएँ इन्हीं से बनती हैं।"

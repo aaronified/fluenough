@@ -1,0 +1,186 @@
+# English negation sentences: don't with I, you, we, they; doesn't with he, she, it;
+# and is not, are not, am not. Each lists two wrong words the learner may say instead.
+schema: 1
+id: "en-grammar-negation-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "en-4401"
+    target: "I don't know."
+    ipa: "aɪ dəʊnt nəʊ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "don't", base: "do not" }, { word: "know", base: "know" }]
+    confusables:
+      - { id: "c1", word: "doesn't", kind: "word" }
+      - { id: "c2", word: "isn't", kind: "word" }
+  - id: "en-4402"
+    target: "You don't like tea."
+    ipa: "juː dəʊnt laɪk tiː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "You", base: "you" }, { word: "don't", base: "do not" }, { word: "like", base: "like" }, { word: "tea", base: "tea" }]
+    confusables:
+      - { id: "c1", word: "doesn't", kind: "word" }
+      - { id: "c2", word: "aren't", kind: "word" }
+  - id: "en-4403"
+    target: "We don't want water."
+    ipa: "wiː dəʊnt wɒnt ˈwɔːtə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "We", base: "we" }, { word: "don't", base: "do not" }, { word: "want", base: "want" }, { word: "water", base: "water" }]
+    confusables:
+      - { id: "c1", word: "doesn't", kind: "word" }
+      - { id: "c2", word: "isn't", kind: "word" }
+  - id: "en-4404"
+    target: "They don't play here."
+    ipa: "ðeɪ dəʊnt pleɪ hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "They", base: "they" }, { word: "don't", base: "do not" }, { word: "play", base: "play" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "doesn't", kind: "word" }
+      - { id: "c2", word: "aren't", kind: "word" }
+  - id: "en-4405"
+    target: "He doesn't come today."
+    ipa: "hiː ˈdʌzənt kʌm tʊˈdeɪ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "He", base: "he" }, { word: "doesn't", base: "do not" }, { word: "come", base: "come" }, { word: "today", base: "today" }]
+    confusables:
+      - { id: "c1", word: "don't", kind: "word" }
+      - { id: "c2", word: "isn't", kind: "word" }
+  - id: "en-4406"
+    target: "She doesn't eat rice."
+    ipa: "ʃiː ˈdʌzənt iːt ɹaɪs"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "She", base: "she" }, { word: "doesn't", base: "do not" }, { word: "eat", base: "eat" }, { word: "rice", base: "rice" }]
+    confusables:
+      - { id: "c1", word: "don't", kind: "word" }
+      - { id: "c2", word: "isn't", kind: "word" }
+  - id: "en-4407"
+    target: "It doesn't work."
+    ipa: "ɪt ˈdʌzənt wɜːk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "It", base: "it" }, { word: "doesn't", base: "do not" }, { word: "work", base: "work" }]
+    confusables:
+      - { id: "c1", word: "don't", kind: "word" }
+      - { id: "c2", word: "isn't", kind: "word" }
+  - id: "en-4408"
+    target: "He doesn't speak English."
+    ipa: "hiː ˈdʌzənt spiːk ˈɪŋɡlɪʃ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "He", base: "he" }, { word: "doesn't", base: "do not" }, { word: "speak", base: "speak" }, { word: "English", base: "English" }]
+    confusables:
+      - { id: "c1", word: "don't", kind: "word" }
+      - { id: "c2", word: "isn't", kind: "word" }
+  - id: "en-4409"
+    target: "I am not hungry."
+    ipa: "aɪ æm nɒt ˈhʌŋɡɹi"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "not", base: "not" }, { word: "hungry", base: "hungry" }]
+    confusables:
+      - { id: "c1", word: "isn't", kind: "word" }
+      - { id: "c2", word: "don't", kind: "word" }
+  - id: "en-4410"
+    target: "This is not my book."
+    ipa: "ðɪs ɪz nɒt maɪ bʊk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "not", base: "not" }, { word: "my", base: "I" }, { word: "book", base: "book" }]
+    confusables:
+      - { id: "c1", word: "doesn't", kind: "word" }
+      - { id: "c2", word: "don't", kind: "word" }
+  - id: "en-4411"
+    target: "They are not here."
+    ipa: "ðeɪ ɑː nɒt hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "They", base: "they" }, { word: "are", base: "be" }, { word: "not", base: "not" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "isn't", kind: "word" }
+      - { id: "c2", word: "doesn't", kind: "word" }
+  - id: "en-4412"
+    target: "We are not late."
+    ipa: "wiː ɑː nɒt leɪt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "We", base: "we" }, { word: "are", base: "be" }, { word: "not", base: "not" }, { word: "late", base: "late" }]
+    confusables:
+      - { id: "c1", word: "isn't", kind: "word" }
+      - { id: "c2", word: "don't", kind: "word" }
+  - id: "en-4413"
+    target: "I don't write well."
+    ipa: "aɪ dəʊnt ɹaɪt wɛl"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "don't", base: "do not" }, { word: "write", base: "write" }, { word: "well", base: "well" }]
+    confusables:
+      - { id: "c1", word: "doesn't", kind: "word" }
+      - { id: "c2", word: "isn't", kind: "word" }
+  - id: "en-4414"
+    target: "You don't sleep here."
+    ipa: "juː dəʊnt sliːp hɪə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "You", base: "you" }, { word: "don't", base: "do not" }, { word: "sleep", base: "sleep" }, { word: "here", base: "here" }]
+    confusables:
+      - { id: "c1", word: "doesn't", kind: "word" }
+      - { id: "c2", word: "aren't", kind: "word" }
+  - id: "en-4415"
+    target: "She doesn't go home."
+    ipa: "ʃiː ˈdʌzənt ɡəʊ həʊm"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "She", base: "she" }, { word: "doesn't", base: "do not" }, { word: "go", base: "go" }, { word: "home", base: "home" }]
+    confusables:
+      - { id: "c1", word: "don't", kind: "word" }
+      - { id: "c2", word: "isn't", kind: "word" }
+  - id: "en-4416"
+    target: "I am not a teacher."
+    ipa: "aɪ æm nɒt ə ˈtiːtʃə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "not", base: "not" }, { word: "a", base: "a" }, { word: "teacher", base: "teacher" }]
+    confusables:
+      - { id: "c1", word: "isn't", kind: "word" }
+      - { id: "c2", word: "don't", kind: "word" }

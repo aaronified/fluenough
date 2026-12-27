@@ -1,0 +1,30 @@
+schema: 1
+id: "en-hi-grammar-question-forms"
+kind: "layer"
+core: "en-grammar-question-forms"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सवाल बनाना"
+description: "सवाल बनाना: हाँ या नहीं वाले सवाल में कर्ता से पहले do या does आता है। you और they के साथ Do, he, she और it के साथ Does, और क्रिया का सादा रूप रहता है। बारह क्रियाएँ, हर एक के तीन सवाल। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "सवाल बनाना"
+  slot_name: "कर्ता"
+  slots:
+    "you": "you के साथ Do: Do you go?"
+    "he / she / it": "he, she, it के साथ Does, और क्रिया सादी: Does he go?"
+    "they": "they के साथ Do: Do they go?"
+  entries:
+    "go": "जाना। Do you go?; Does he go?; Do they go?"
+    "come": "आना। Do you come?; Does he come?; Do they come?"
+    "eat": "खाना। Do you eat?; Does he eat?; Do they eat?"
+    "drink": "पीना। Do you drink?; Does he drink?; Do they drink?"
+    "read": "पढ़ना। Do you read?; Does he read?; Do they read?"
+    "like": "पसंद करना। Do you like?; Does he like?; Do they like?"
+    "want": "चाहना। Do you want?; Does he want?; Do they want?"
+    "know": "जानना। Do you know?; Does he know?; Do they know?"
+    "speak": "बोलना। Do you speak?; Does he speak?; Do they speak?"
+    "play": "खेलना। Do you play?; Does he play?; Do they play?"
+    "sleep": "सोना। Do you sleep?; Does he sleep?; Do they sleep?"
+    "write": "लिखना। Do you write?; Does he write?; Do they write?"
+  notes: "सवाल में do या does कर्ता से पहले आता है: Do you go?, Does he go?, Do they go?। you और they के साथ Do, he, she और it के साथ Does आता है। Does के बाद क्रिया में -s नहीं लगता: Does he go? (goes नहीं)। what और where से शुरू होने वाले सवाल में भी यही क्रम रहता है: What do you want? Where does he come from?।"

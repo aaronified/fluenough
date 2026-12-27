@@ -1,0 +1,138 @@
+schema: 1
+id: "en-bn-grammar-present-simple-sentences"
+kind: "layer"
+core: "en-grammar-present-simple-sentences"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "সাধারণ বর্তমান কাল: বাক্য"
+description: "সাধারণ বর্তমান কালে ষোলোটি বাক্য, প্রতিটা ক্রিয়ার জন্য একটা করে। I-এর সঙ্গে ক্রিয়া সাদা থাকে, he, she, it-এর সঙ্গে -s বসে। প্রতিটা বাক্যের দুটো ভুল শব্দ আর তার কারণও লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "en-4201":
+    native: "আমি স্কুলে যাই।"
+    notes:
+      "n1": "I-এর সঙ্গে ক্রিয়া সাদা থাকে: go। he, she, it-এর সঙ্গে go-তে -es বসে।"
+    confusables:
+      "c1": { why: "I-এর সঙ্গে goes নয়, go বসে।" }
+      "c2": { why: "went অতীতের ক্রিয়া, অভ্যাসের জন্য নয়।" }
+    bases: {"I": "আমি", "go": "যাওয়া", "to": "-তে", "school": "স্কুল"}
+  "en-4202":
+    native: "সে দোকানে যায়।"
+    notes:
+      "n1": "she-এর সঙ্গে ক্রিয়ার শেষে -es বসে: goes।"
+    confusables:
+      "c1": { why: "she-এর সঙ্গে শুধু go নয়, goes বসে।" }
+      "c2": { why: "going-এর সঙ্গে is বা are লাগে, একা নয়।" }
+    bases: {"She": "সে (মহিলা)", "goes": "যায়", "to": "-তে", "the": "নির্দিষ্ট (-টা)", "shop": "দোকান"}
+  "en-4203":
+    native: "আমরা ভাত খাই আর চা খাই।"
+    notes:
+      "n1": "we-এর সঙ্গে eat আর drink দুটোই সাদা থাকে, -s বসে না।"
+    confusables:
+      "c1": { why: "we-এর সঙ্গে eats নয়, eat বসে।" }
+      "c2": { why: "ate অতীতের ক্রিয়া।" }
+    bases: {"We": "আমরা", "eat": "খাওয়া", "rice": "ভাত", "and": "আর", "drink": "পান করা", "tea": "চা"}
+  "en-4204":
+    native: "ওরা রোববার ফুটবল খেলে।"
+    notes:
+      "n1": "they-এর সঙ্গে ক্রিয়া সাদা থাকে: play। on-এর পরে দিন বসে: on Sunday।"
+    confusables:
+      "c1": { why: "they-এর সঙ্গে plays নয়, play বসে।" }
+      "c2": { why: "played অতীতের ক্রিয়া।" }
+    bases: {"They": "ওরা", "play": "খেলা", "football": "ফুটবল", "on": "-তে", "Sunday": "রোববার"}
+  "en-4205":
+    native: "সে রাতে পড়ে আর লেখে।"
+    notes:
+      "n1": "he-এর সঙ্গে দুটো ক্রিয়ারই শেষে -s বসে: reads, writes।"
+    confusables:
+      "c1": { why: "he-এর সঙ্গে read নয়, reads বসে।" }
+      "c2": { why: "writing-এর সঙ্গে is লাগে, একা নয়।" }
+    bases: {"He": "সে (পুরুষ)", "reads": "পড়ে", "and": "আর", "writes": "লেখে", "at": "-তে", "night": "রাত"}
+  "en-4206":
+    native: "আমার বোন ইংরেজি বলে।"
+    notes:
+      "n1": "sister মানে she: ক্রিয়ার শেষে -s বসে, speaks।"
+    confusables:
+      "c1": { why: "sister এক ব্যক্তি, তাই speak নয়, speaks বসে।" }
+      "c2": { why: "spoke অতীতের ক্রিয়া।" }
+    bases: {"My": "আমার", "sister": "বোন", "speaks": "বলে", "English": "ইংরেজি"}
+  "en-4207":
+    native: "তুমি তোমার বাড়ির কাজ করো।"
+    notes:
+      "n1": "you-এর সঙ্গে do সাদা থাকে। নিজের কাজের জন্য your বসে।"
+    confusables:
+      "c1": { why: "you-এর সঙ্গে does নয়, do বসে।" }
+      "c2": { why: "doing-এর সঙ্গে am, is বা are লাগে।" }
+    bases: {"You": "আপনি", "do": "করা", "your": "আপনার", "homework": "বাড়ির কাজ"}
+  "en-4208":
+    native: "শিশুটি দুপুরের খাবারের পরে ঘুমায়।"
+    notes:
+      "n1": "the baby মানে it বা he বা she: ক্রিয়ার শেষে -s বসে।"
+    confusables:
+      "c1": { why: "the baby-এর সঙ্গে sleep নয়, sleeps বসে।" }
+      "c2": { why: "slept অতীতের ক্রিয়া।" }
+    bases: {"The": "নির্দিষ্ট (-টা)", "baby": "শিশু", "sleeps": "ঘুমায়", "after": "পরে", "lunch": "দুপুরের খাবার"}
+  "en-4209":
+    native: "আমরা একটায় দুপুরের খাবার খাই।"
+    notes:
+      "n1": "এখানে have মানে খাওয়া। we-এর সঙ্গে have সাদা থাকে।"
+    confusables:
+      "c1": { why: "we-এর সঙ্গে has নয়, have বসে।" }
+      "c2": { why: "had অতীতের ক্রিয়া।" }
+    bases: {"We": "আমরা", "have": "খাওয়া", "lunch": "দুপুরের খাবার", "at": "-তে", "one": "এক"}
+  "en-4210":
+    native: "ওরা সমুদ্র দেখে।"
+    notes:
+      "n1": "they-এর সঙ্গে ক্রিয়া সাদা থাকে: see।"
+    confusables:
+      "c1": { why: "they-এর সঙ্গে sees নয়, see বসে।" }
+      "c2": { why: "saw অতীতের ক্রিয়া।" }
+    bases: {"They": "ওরা", "see": "দেখা", "the": "নির্দিষ্ট (-টা)", "sea": "সাগর"}
+  "en-4211":
+    native: "আমার কিছু জল চাই।"
+    notes:
+      "n1": "I-এর সঙ্গে want সাদা থাকে। want-এর পরে সরাসরি জিনিস বসে।"
+    confusables:
+      "c1": { why: "I-এর সঙ্গে wants নয়, want বসে।" }
+      "c2": { why: "wanted অতীতের ক্রিয়া।" }
+    bases: {"I": "আমি", "want": "চাওয়া", "some": "কিছু", "water": "জল"}
+  "en-4212":
+    native: "সে গান পছন্দ করে।"
+    notes:
+      "n1": "she-এর সঙ্গে ক্রিয়ার শেষে -s বসে: likes।"
+    confusables:
+      "c1": { why: "she-এর সঙ্গে like নয়, likes বসে।" }
+      "c2": { why: "liked অতীতের ক্রিয়া।" }
+    bases: {"She": "সে (মহিলা)", "likes": "পছন্দ করে", "music": "গান"}
+  "en-4213":
+    native: "সে উত্তরটা জানে।"
+    notes:
+      "n1": "he-এর সঙ্গে know-তে -s বসে: knows।"
+    confusables:
+      "c1": { why: "he-এর সঙ্গে know নয়, knows বসে।" }
+      "c2": { why: "knew অতীতের ক্রিয়া।" }
+    bases: {"He": "সে (পুরুষ)", "knows": "জানে", "the": "নির্দিষ্ট (-টা)", "answer": "উত্তর"}
+  "en-4214":
+    native: "আমরা হেঁটে পার্কে যাই।"
+    notes:
+      "n1": "we-এর সঙ্গে walk সাদা থাকে। to-এর পরে জায়গা বসে।"
+    confusables:
+      "c1": { why: "we-এর সঙ্গে walks নয়, walk বসে।" }
+      "c2": { why: "walking-এর সঙ্গে are লাগে, একা নয়।" }
+    bases: {"We": "আমরা", "walk": "হাঁটা", "to": "-তে", "the": "নির্দিষ্ট (-টা)", "park": "পার্ক"}
+  "en-4215":
+    native: "ওরা প্রতিদিন দুধ কেনে।"
+    notes:
+      "n1": "they-এর সঙ্গে buy সাদা থাকে। every day মানে প্রতিদিন।"
+    confusables:
+      "c1": { why: "they-এর সঙ্গে buys নয়, buy বসে।" }
+      "c2": { why: "bought অতীতের ক্রিয়া।" }
+    bases: {"They": "ওরা", "buy": "কেনা", "milk": "দুধ", "every": "প্রতি", "day": "দিন"}
+  "en-4216":
+    native: "আমি দিল্লি থেকে আসি।"
+    notes:
+      "n1": "I-এর সঙ্গে come সাদা থাকে। from মানে থেকে।"
+    confusables:
+      "c1": { why: "I-এর সঙ্গে comes নয়, come বসে।" }
+      "c2": { why: "came অতীতের ক্রিয়া।" }
+    bases: {"I": "আমি", "come": "আসা", "from": "থেকে", "Delhi": "দিল্লি"}

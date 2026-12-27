@@ -1,0 +1,142 @@
+schema: 1
+id: "en-hi-about-me"
+kind: "layer"
+core: "en-about-me"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "अपने बारे में"
+description: "नाम, उम्र, रहना, से (कहाँ से), छात्र, भाषा और देश जैसे शब्द, जिनसे आप अपने बारे में बता सकते हैं। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0601":
+    native: "नाम"
+    notes:
+      "n1": "उच्चारण: नेम। a का स्वर 'ए' (eɪ) है; 'नैम' नहीं।"
+    examples:
+      "What is your name?":
+        native: "आपका नाम क्या है?"
+        bases:
+          "What": "क्या"
+          "is": "है"
+          "your": "आपका"
+          "name": "नाम"
+      "Nice name.":
+        native: "अच्छा नाम।"
+        bases:
+          "Nice": "अच्छा, सुंदर"
+          "name": "नाम"
+  "en-0602":
+    native: "उम्र"
+    notes:
+      "n1": "उच्चारण: एज। a लंबा 'ए' (eɪ) है; ge की आवाज़ 'ज' (dʒ) है।"
+    examples:
+      "What is your age?":
+        native: "आपकी उम्र क्या है?"
+        bases:
+          "What": "क्या"
+          "is": "है"
+          "your": "आपका"
+          "age": "उम्र"
+      "My age is twelve.":
+        native: "मेरी उम्र बारह है।"
+        bases:
+          "My": "मेरा"
+          "age": "उम्र"
+          "is": "है"
+          "twelve": "बारह"
+  "en-0603":
+    native: "रहना"
+    notes:
+      "n1": "उच्चारण: लिव। i छोटा (ɪ) है; लाइव (aɪ) विशेषण है, जैसे live show, जिसका मतलब सीधा प्रसारण है।"
+    examples:
+      "I live here.":
+        native: "मैं यहाँ रहता हूँ।"
+        bases:
+          "I": "मैं"
+          "live": "रहना"
+          "here": "यहाँ"
+      "Where do you live?":
+        native: "आप कहाँ रहते हैं?"
+        bases:
+          "Where": "कहाँ"
+          "do": "करना"
+          "you": "आप"
+          "live": "रहना"
+  "en-0604":
+    native: "से, का"
+    notes:
+      "n1": "उच्चारण: फ़्रॉम। o का स्वर 'ऑ' (ɒ) है, 'ओ' नहीं।"
+    examples:
+      "I am from here.":
+        native: "मैं यहीं का हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "from": "से, का"
+          "here": "यहाँ"
+      "Where are you from?":
+        native: "आप कहाँ से हैं?"
+        bases:
+          "Where": "कहाँ"
+          "are": "हैं"
+          "you": "आप"
+          "from": "से, का"
+  "en-0605":
+    native: "छात्र, छात्रा"
+    notes:
+      "n1": "उच्चारण: स्ट्यूडन्ट। stu में 'ट्यू' (tjuː) की आवाज़ है; ज़ोर पहले अक्षर पर।"
+    examples:
+      "I am a student.":
+        native: "मैं एक छात्र हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "a": "एक"
+          "student": "छात्र, छात्रा"
+      "She is a student.":
+        native: "वह एक छात्रा हैं।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "a": "एक"
+          "student": "छात्र, छात्रा"
+  "en-0606":
+    native: "भाषा"
+    notes:
+      "n1": "उच्चारण: लैंग्वेज। ng के बाद 'ग्व' (ɡw) की आवाज़ है, 'गु' नहीं।"
+    examples:
+      "What language is this?":
+        native: "यह कौन-सी भाषा है?"
+        bases:
+          "What": "क्या"
+          "language": "भाषा"
+          "is": "है"
+          "this": "यह"
+      "What language do you speak?":
+        native: "आप कौन-सी भाषा बोलते हैं?"
+        bases:
+          "What": "क्या"
+          "language": "भाषा"
+          "do": "करना"
+          "you": "आप"
+          "speak": "बोलना"
+  "en-0607":
+    native: "देश"
+    notes:
+      "n1": "उच्चारण: कंट्री। पहला स्वर छोटा 'अ' (ʌ) है, 'कॉ' नहीं; अंत में 'री' (ɹi)।"
+    examples:
+      "Which country are you from?":
+        native: "आप किस देश से हैं?"
+        bases:
+          "Which": "कौन-सा"
+          "country": "देश"
+          "are": "हैं"
+          "you": "आप"
+          "from": "से, का"
+      "This is my country.":
+        native: "यह मेरा देश है।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "my": "मेरा"
+          "country": "देश"

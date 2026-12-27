@@ -1,0 +1,29 @@
+schema: 1
+id: "en-bn-grammar-negation"
+kind: "layer"
+core: "en-grammar-negation"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "নেতিবাচক বাক্য"
+description: "বারোটা ক্রিয়া, প্রতিটার সঙ্গে দুটো নেতিবাচক বাক্য: I, you, we, they-র সঙ্গে আর he, she, it-এর সঙ্গে। প্রতিটা বাক্যের মানে বাংলায় লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+pattern:
+  name: "নেতিবাচক বাক্য"
+  slot_name: "অবস্থা"
+  slots:
+    "I / you / we / they": "I, you, we, they-র সঙ্গে: don't"
+    "he / she / it": "he, she, it-এর সঙ্গে: doesn't"
+  entries:
+    "go": "যাওয়া। I don't go: আমি যাই না। He doesn't go: সে যায় না।"
+    "come": "আসা। I don't come: আমি আসি না। He doesn't come: সে আসে না।"
+    "eat": "খাওয়া। I don't eat: আমি খাই না। He doesn't eat: সে খায় না।"
+    "drink": "পান করা। I don't drink: আমি পান করি না। He doesn't drink: সে পান করে না।"
+    "read": "পড়া। I don't read: আমি পড়ি না। He doesn't read: সে পড়ে না।"
+    "like": "পছন্দ করা। I don't like it: আমার এটা পছন্দ না। He doesn't like it: তার এটা পছন্দ না।"
+    "want": "চাওয়া। I don't want it: আমি এটা চাই না। He doesn't want it: সে এটা চায় না।"
+    "know": "জানা। I don't know: আমি জানি না। He doesn't know: সে জানে না।"
+    "speak": "বলা। I don't speak: আমি বলি না। He doesn't speak: সে বলে না।"
+    "play": "খেলা। I don't play: আমি খেলি না। He doesn't play: সে খেলে না।"
+    "sleep": "ঘুমানো। I don't sleep: আমি ঘুমাই না। He doesn't sleep: সে ঘুমায় না।"
+    "write": "লেখা। I don't write: আমি লিখি না। He doesn't write: সে লেখে না।"
+  notes: "I, you, we আর they-র সঙ্গে don't বসে। He, she আর it-এর সঙ্গে doesn't বসে, আর ক্রিয়া মূল রূপে থাকে: He doesn't go, goes নয়। বাংলায় 'না' একই থাকে, ইংরেজিতে সহায়ক শব্দ বদলায়।"

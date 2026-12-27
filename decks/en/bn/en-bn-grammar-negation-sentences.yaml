@@ -1,0 +1,138 @@
+schema: 1
+id: "en-bn-grammar-negation-sentences"
+kind: "layer"
+core: "en-grammar-negation-sentences"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "নেতিবাচক বাক্য: উদাহরণ"
+description: "don't, doesn't, am not, is not আর are not দিয়ে ষোলোটি বাক্য, প্রতিটার দুটো ভুল শব্দ আর তার কারণ। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  "en-4401":
+    native: "আমি জানি না।"
+    notes:
+      "n1": "I-এর সঙ্গে don't বসে: I don't know। doesn't শুধু he, she, it-এর সঙ্গে।"
+    confusables:
+      "c1": { why: "doesn't he, she, it-এর সঙ্গে; I-এর সঙ্গে নয়।" }
+      "c2": { why: "isn't 'আছে'-র নেতিবাচক; এখানে ক্রিয়া know।" }
+    bases: {"I": "আমি", "don't": "না", "know": "জানা"}
+  "en-4402":
+    native: "আপনার চা পছন্দ না।"
+    notes:
+      "n1": "you-এর সঙ্গেও don't: You don't like। doesn't শুধু he, she, it-এর জন্য।"
+    confusables:
+      "c1": { why: "you-এর সঙ্গে doesn't বসে না।" }
+      "c2": { why: "aren't 'হও'-র নেতিবাচক; এখানে ক্রিয়া like।" }
+    bases: {"You": "আপনি", "don't": "না", "like": "পছন্দ করা", "tea": "চা"}
+  "en-4403":
+    native: "আমাদের জল দরকার নেই।"
+    notes:
+      "n1": "we-এর সঙ্গে don't: We don't want। doesn't ব্যবহার হয় না।"
+    confusables:
+      "c1": { why: "we-এর সঙ্গে doesn't ভুল।" }
+      "c2": { why: "isn't 'আছে'-র নেতিবাচক; we-এর সঙ্গে নয়।" }
+    bases: {"We": "আমরা", "don't": "না", "want": "চাওয়া", "water": "জল"}
+  "en-4404":
+    native: "ওরা এখানে খেলে না।"
+    notes:
+      "n1": "they-এর সঙ্গে don't, যদিও একজন মানুষের জন্য হলেও: They don't play।"
+    confusables:
+      "c1": { why: "they-এর সঙ্গে doesn't বসে না।" }
+      "c2": { why: "aren't 'আছে'-র নেতিবাচক; এখানে ক্রিয়া play।" }
+    bases: {"They": "ওরা", "don't": "না", "play": "খেলা", "here": "এখানে"}
+  "en-4405":
+    native: "সে আজ আসে না।"
+    notes:
+      "n1": "he-এর সঙ্গে doesn't, আর come মূল রূপে থাকে, comes নয়।"
+    confusables:
+      "c1": { why: "he-এর সঙ্গে don't ভুল।" }
+      "c2": { why: "isn't 'আছে'-র নেতিবাচক; এখানে ক্রিয়া come।" }
+    bases: {"He": "সে (পুরুষ)", "doesn't": "না", "come": "আসা", "today": "আজ"}
+  "en-4406":
+    native: "সে ভাত খায় না।"
+    notes:
+      "n1": "she-এর সঙ্গে doesn't, আর eat মূল রূপে থাকে, eats নয়।"
+    confusables:
+      "c1": { why: "she-এর সঙ্গে don't ভুল।" }
+      "c2": { why: "isn't 'আছে'-র নেতিবাচক; এখানে ক্রিয়া eat।" }
+    bases: {"She": "সে (মহিলা)", "doesn't": "না", "eat": "খাওয়া", "rice": "ভাত"}
+  "en-4407":
+    native: "এটা চলে না।"
+    notes:
+      "n1": "it-এর সঙ্গে doesn't, he আর she-এর মতো।"
+    confusables:
+      "c1": { why: "it-এর সঙ্গে don't ভুল।" }
+      "c2": { why: "isn't 'আছে'-র নেতিবাচক; এখানে ক্রিয়া work।" }
+    bases: {"It": "এটা", "doesn't": "না", "work": "কাজ করা; চলা"}
+  "en-4408":
+    native: "সে ইংরেজি বলে না।"
+    notes:
+      "n1": "he-এর সঙ্গে doesn't, আর speak-এ s নেই: speaks নয়।"
+    confusables:
+      "c1": { why: "he-এর সঙ্গে don't ভুল।" }
+      "c2": { why: "isn't 'আছে'-র নেতিবাচক; এখানে ক্রিয়া speak।" }
+    bases: {"He": "সে (পুরুষ)", "doesn't": "না", "speak": "বলা", "English": "ইংরেজি"}
+  "en-4409":
+    native: "আমি ক্ষুধার্ত নই।"
+    notes:
+      "n1": "am not: I-এর সঙ্গে 'আছি'-র নেতিবাচক। I am not, I'm not-ও বলা হয়।"
+    confusables:
+      "c1": { why: "isn't he, she, it-এর সঙ্গে; I-এর সঙ্গে নয়।" }
+      "c2": { why: "don't ক্রিয়ার সঙ্গে বসে; এখানে be।" }
+    bases: {"I": "আমি", "am": "হই", "not": "না", "hungry": "ক্ষুধার্ত"}
+  "en-4410":
+    native: "এটা আমার বই না।"
+    notes:
+      "n1": "is not: this, he, she, it-এর সঙ্গে 'আছে'-র নেতিবাচক। isn't-ও একই।"
+    confusables:
+      "c1": { why: "doesn't ক্রিয়ার সঙ্গে; এখানে is।" }
+      "c2": { why: "don't ক্রিয়ার সঙ্গে; এখানে is।" }
+    bases: {"This": "এটা", "is": "হয়", "not": "না", "my": "আমার", "book": "বই"}
+  "en-4411":
+    native: "ওরা এখানে নেই।"
+    notes:
+      "n1": "are not: they-এর সঙ্গে। aren't-ও একই।"
+    confusables:
+      "c1": { why: "isn't he, she, it-এর সঙ্গে; they-এর সঙ্গে নয়।" }
+      "c2": { why: "doesn't ক্রিয়ার সঙ্গে; এখানে are।" }
+    bases: {"They": "ওরা", "are": "হন", "not": "না", "here": "এখানে"}
+  "en-4412":
+    native: "আমাদের দেরি হয়নি।"
+    notes:
+      "n1": "we-এর সঙ্গে are not বসে।"
+    confusables:
+      "c1": { why: "isn't we-এর সঙ্গে বসে না।" }
+      "c2": { why: "don't ক্রিয়ার সঙ্গে; এখানে are।" }
+    bases: {"We": "আমরা", "are": "হন", "not": "না", "late": "দেরি করে"}
+  "en-4413":
+    native: "আমি ভালো লিখি না।"
+    notes:
+      "n1": "I-এর সঙ্গে don't, আর write-এর পরে well (ভালো করে)।"
+    confusables:
+      "c1": { why: "doesn't I-এর সঙ্গে বসে না।" }
+      "c2": { why: "isn't 'আছে'-র নেতিবাচক; এখানে ক্রিয়া write।" }
+    bases: {"I": "আমি", "don't": "না", "write": "লেখা", "well": "ভালো করে"}
+  "en-4414":
+    native: "তুমি এখানে ঘুমাও না।"
+    notes:
+      "n1": "you-এর সঙ্গে don't: You don't sleep।"
+    confusables:
+      "c1": { why: "you-এর সঙ্গে doesn't বসে না।" }
+      "c2": { why: "aren't 'হও'-র নেতিবাচক; এখানে ক্রিয়া sleep।" }
+    bases: {"You": "আপনি", "don't": "না", "sleep": "ঘুমানো", "here": "এখানে"}
+  "en-4415":
+    native: "সে বাড়ি যায় না।"
+    notes:
+      "n1": "she-এর সঙ্গে doesn't, আর go-তে s নেই: goes নয়।"
+    confusables:
+      "c1": { why: "she-এর সঙ্গে don't ভুল।" }
+      "c2": { why: "isn't 'আছে'-র নেতিবাচক; এখানে ক্রিয়া go।" }
+    bases: {"She": "সে (মহিলা)", "doesn't": "না", "go": "যাওয়া", "home": "বাড়ি"}
+  "en-4416":
+    native: "আমি শিক্ষক নই।"
+    notes:
+      "n1": "am not: I-এর সঙ্গে। I'm not-ও লেখা হয়।"
+    confusables:
+      "c1": { why: "isn't I-এর সঙ্গে বসে না।" }
+      "c2": { why: "don't ক্রিয়ার সঙ্গে; এখানে am।" }
+    bases: {"I": "আমি", "am": "হই", "not": "না", "a": "একটি", "teacher": "শিক্ষক"}

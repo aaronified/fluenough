@@ -1,0 +1,745 @@
+schema: 1
+id: "en-hi-describing"
+kind: "layer"
+core: "en-describing"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "विशेषण"
+description: "नया, पुराना, लंबा, छोटा, गर्म, ठंडा, भरा, ख़ाली, ख़ुश, उदास, भूखा, प्यासा और दूसरे रोज़ के विशेषण। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1001":
+    native: "नया"
+    notes:
+      "n1": "उच्चारण: न्यू। new का 'ew' 'यू' की आवाज़ है। new का उलटा old है।"
+    examples:
+      "This is a new book.":
+        native: "यह एक नई किताब है।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "a": "एक (कोई)"
+          "new": "नया"
+          "book": "किताब"
+      "I have a new phone.":
+        native: "मेरे पास नया फ़ोन है।"
+        bases:
+          "I": "मैं"
+          "have": "(के पास) होना"
+          "a": "एक (कोई)"
+          "new": "नया"
+          "phone": "फ़ोन"
+  "en-1002":
+    native: "पुराना; बूढ़ा"
+    notes:
+      "n1": "उच्चारण: ओल्ड। old का उलटा new है। लोगों के लिए old 'बूढ़ा' भी है।"
+    examples:
+      "He is an old man.":
+        native: "वह एक बूढ़े आदमी हैं।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "an": "एक (कोई)"
+          "old": "पुराना; बूढ़ा"
+          "man": "आदमी"
+      "This house is old.":
+        native: "यह घर पुराना है।"
+        bases:
+          "This": "यह"
+          "house": "घर"
+          "is": "है"
+          "old": "पुराना; बूढ़ा"
+  "en-1003":
+    native: "जवान; छोटा"
+    notes:
+      "n1": "उच्चारण: यंग। young का उलटा old है। ng नाक की आवाज़ है, 'ङ' जैसी।"
+    examples:
+      "She is young.":
+        native: "वह जवान है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "young": "जवान; छोटा"
+      "My brother is young.":
+        native: "मेरा भाई छोटा है।"
+        bases:
+          "My": "मेरा"
+          "brother": "भाई"
+          "is": "है"
+          "young": "जवान; छोटा"
+  "en-1004":
+    native: "लंबा"
+    notes:
+      "n1": "उच्चारण: लॉन्ग। long का उलटा short है। आख़िर का g नहीं बोला जाता, ng की नाक वाली आवाज़ होती है।"
+    examples:
+      "The road is long.":
+        native: "सड़क लंबी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "road": "सड़क"
+          "is": "है"
+          "long": "लंबा"
+      "It is a long day.":
+        native: "आज का दिन लंबा है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "a": "एक (कोई)"
+          "long": "लंबा"
+          "day": "दिन"
+  "en-1005":
+    native: "छोटा"
+    notes:
+      "n1": "उच्चारण: शॉर्ट। short का उलटा long है। sh की आवाज़ 'श' है।"
+    examples:
+      "The line is short.":
+        native: "लाइन छोटी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "line": "लाइन"
+          "is": "है"
+          "short": "छोटा"
+      "He is short.":
+        native: "वह छोटे क़द के हैं।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "short": "छोटा"
+  "en-1006":
+    native: "लंबा (क़द में)"
+    notes:
+      "n1": "उच्चारण: टॉल। लोगों और पेड़ों की ऊँचाई के लिए tall; चीज़ों की लंबाई के लिए long।"
+    examples:
+      "My father is tall.":
+        native: "मेरे पिता लंबे हैं।"
+        bases:
+          "My": "मेरा"
+          "father": "पिता"
+          "is": "है"
+          "tall": "लंबा (क़द में)"
+      "That tree is tall.":
+        native: "वह पेड़ ऊँचा है।"
+        bases:
+          "That": "वह"
+          "tree": "पेड़"
+          "is": "है"
+          "tall": "लंबा (क़द में)"
+  "en-1007":
+    native: "गर्म"
+    notes:
+      "n1": "उच्चारण: हॉट। hot का उलटा cold है। h हमेशा साफ़ बोला जाता है।"
+    examples:
+      "The tea is hot.":
+        native: "चाय गर्म है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "tea": "चाय"
+          "is": "है"
+          "hot": "गर्म"
+      "It is very hot today.":
+        native: "आज बहुत गर्मी है।"
+        bases:
+          "It": "यह"
+          "is": "है"
+          "very": "बहुत"
+          "hot": "गर्म"
+          "today": "आज"
+  "en-1008":
+    native: "ठंडा"
+    notes:
+      "n1": "उच्चारण: कोल्ड। cold का उलटा hot है। cold का मतलब 'ज़ुकाम' भी होता है।"
+    examples:
+      "The water is cold.":
+        native: "पानी ठंडा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "water": "पानी"
+          "is": "है"
+          "cold": "ठंडा"
+      "I feel cold.":
+        native: "मुझे ठंड लग रही है।"
+        bases:
+          "I": "मैं"
+          "feel": "महसूस करना"
+          "cold": "ठंडा"
+  "en-1009":
+    native: "हल्का गरम"
+    notes:
+      "n1": "उच्चारण: वॉर्म। warm hot से कम गर्म है। w की आवाज़ 'व' है।"
+    examples:
+      "The room is warm.":
+        native: "कमरा हल्का गरम है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "room": "कमरा"
+          "is": "है"
+          "warm": "हल्का गरम"
+      "Warm milk, please.":
+        native: "गरम दूध, कृपया।"
+        bases:
+          "Warm": "हल्का गरम"
+          "milk": "दूध"
+          "please": "कृपया"
+  "en-1010":
+    native: "साफ़"
+    notes:
+      "n1": "उच्चारण: क्लीन। clean का उलटा dirty है। ea की आवाज़ लंबी 'ई' है।"
+    examples:
+      "The plate is clean.":
+        native: "थाली साफ़ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "plate": "थाली"
+          "is": "है"
+          "clean": "साफ़"
+      "Keep it clean.":
+        native: "इसे साफ़ रखिए।"
+        bases:
+          "Keep": "रखना"
+          "it": "यह"
+          "clean": "साफ़"
+  "en-1011":
+    native: "गंदा"
+    notes:
+      "n1": "उच्चारण: डर्टी। dirty का उलटा clean है। -ty का अंत 'टी' की तरह है।"
+    examples:
+      "My hands are dirty.":
+        native: "मेरे हाथ गंदे हैं।"
+        bases:
+          "My": "मेरा"
+          "hands": "हाथ"
+          "are": "हैं"
+          "dirty": "गंदा"
+      "The floor is dirty.":
+        native: "फ़र्श गंदा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "floor": "फ़र्श"
+          "is": "है"
+          "dirty": "गंदा"
+  "en-1012":
+    native: "भरा हुआ"
+    notes:
+      "n1": "उच्चारण: फ़ुल। full का उलटा empty है। f की आवाज़ 'फ़' है।"
+    examples:
+      "The bag is full.":
+        native: "थैला भरा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bag": "थैला"
+          "is": "है"
+          "full": "भरा हुआ"
+      "I am full.":
+        native: "मेरा पेट भर गया है।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "full": "भरा हुआ"
+  "en-1013":
+    native: "ख़ाली"
+    notes:
+      "n1": "उच्चारण: एम्प्टी। empty का उलटा full है। mp के बीच p साफ़ बोला जाता है।"
+    examples:
+      "The cup is empty.":
+        native: "कप ख़ाली है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "cup": "कप"
+          "is": "है"
+          "empty": "ख़ाली"
+      "The room is empty.":
+        native: "कमरा ख़ाली है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "room": "कमरा"
+          "is": "है"
+          "empty": "ख़ाली"
+  "en-1014":
+    native: "भारी"
+    notes:
+      "n1": "उच्चारण: हेवी। heavy का उलटा light है। ea 'ए' जैसा बोला जाता है।"
+    examples:
+      "This box is heavy.":
+        native: "यह डिब्बा भारी है।"
+        bases:
+          "This": "यह"
+          "box": "डिब्बा"
+          "is": "है"
+          "heavy": "भारी"
+      "The bag is heavy.":
+        native: "थैला भारी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bag": "थैला"
+          "is": "है"
+          "heavy": "भारी"
+  "en-1015":
+    native: "हल्का; रोशनी"
+    notes:
+      "n1": "उच्चारण: लाइट। light का मतलब 'हल्का' (वज़न) और 'रोशनी' दोनों है। heavy का उलटा है।"
+    examples:
+      "This bag is light.":
+        native: "यह थैला हल्का है।"
+        bases:
+          "This": "यह"
+          "bag": "थैला"
+          "is": "है"
+          "light": "हल्का; रोशनी"
+      "The light is on.":
+        native: "बत्ती जली है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "light": "हल्का; रोशनी"
+          "is": "है"
+          "on": "पर"
+  "en-1016":
+    native: "तेज़"
+    notes:
+      "n1": "उच्चारण: फ़ास्ट। fast का उलटा slow है। a की आवाज़ लंबी 'आ' है।"
+    examples:
+      "The train is fast.":
+        native: "ट्रेन तेज़ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "train": "ट्रेन"
+          "is": "है"
+          "fast": "तेज़"
+      "He runs fast.":
+        native: "वह तेज़ दौड़ता है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "runs": "दौड़ता है"
+          "fast": "तेज़"
+  "en-1017":
+    native: "धीमा"
+    notes:
+      "n1": "उच्चारण: स्लो। slow का उलटा fast है। slowly उसका क्रिया-विशेषण है।"
+    examples:
+      "The bus is slow.":
+        native: "बस धीमी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bus": "बस"
+          "is": "है"
+          "slow": "धीमा"
+      "My watch is slow.":
+        native: "मेरी घड़ी धीमी है।"
+        bases:
+          "My": "मेरा"
+          "watch": "घड़ी"
+          "is": "है"
+          "slow": "धीमा"
+  "en-1018":
+    native: "आसान"
+    notes:
+      "n1": "उच्चारण: ईज़ी। easy का उलटा difficult है। z की आवाज़ 'ज़' है।"
+    examples:
+      "This is easy.":
+        native: "यह आसान है।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "easy": "आसान"
+      "The test is easy.":
+        native: "परीक्षा आसान है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "test": "परीक्षा"
+          "is": "है"
+          "easy": "आसान"
+  "en-1019":
+    native: "कठिन"
+    notes:
+      "n1": "उच्चारण: डिफ़िकल्ट। difficult में ज़ोर पहले अक्षर पर है: DIF-fi-cult। easy का उलटा है।"
+    examples:
+      "This is difficult.":
+        native: "यह कठिन है।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "difficult": "कठिन"
+      "English is difficult.":
+        native: "अंग्रेज़ी कठिन है।"
+        bases:
+          "English": "अंग्रेज़ी"
+          "is": "है"
+          "difficult": "कठिन"
+  "en-1020":
+    native: "सस्ता"
+    notes:
+      "n1": "उच्चारण: चीप। cheap का उलटा expensive है। ea की आवाज़ लंबी 'ई' है।"
+    examples:
+      "The shirt is cheap.":
+        native: "कमीज़ सस्ती है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "shirt": "कमीज़"
+          "is": "है"
+          "cheap": "सस्ता"
+      "Rice is cheap.":
+        native: "चावल सस्ता है।"
+        bases:
+          "Rice": "चावल"
+          "is": "है"
+          "cheap": "सस्ता"
+  "en-1021":
+    native: "महँगा"
+    notes:
+      "n1": "उच्चारण: इक्सपेंसिव। expensive का उलटा cheap है। x की आवाज़ 'क्स' है।"
+    examples:
+      "The car is expensive.":
+        native: "गाड़ी महँगी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "car": "गाड़ी"
+          "is": "है"
+          "expensive": "महँगा"
+      "This shop is expensive.":
+        native: "यह दुकान महँगी है।"
+        bases:
+          "This": "यह"
+          "shop": "दुकान"
+          "is": "है"
+          "expensive": "महँगा"
+  "en-1022":
+    native: "ख़ुश"
+    notes:
+      "n1": "उच्चारण: हैपी। happy का उलटा sad है। -py का अंत 'पी' की तरह है।"
+    examples:
+      "I am happy.":
+        native: "मैं ख़ुश हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "happy": "ख़ुश"
+      "She is happy here.":
+        native: "वह यहाँ ख़ुश है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "happy": "ख़ुश"
+          "here": "यहाँ"
+  "en-1023":
+    native: "उदास"
+    notes:
+      "n1": "उच्चारण: सैड। sad का उलटा happy है। a की आवाज़ 'ऐ' है।"
+    examples:
+      "He is sad.":
+        native: "वह उदास है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "sad": "उदास"
+      "Why are you sad?":
+        native: "आप उदास क्यों हैं?"
+        bases:
+          "Why": "क्यों"
+          "are": "हैं"
+          "you": "आप"
+          "sad": "उदास"
+  "en-1024":
+    native: "ग़ुस्से में"
+    notes:
+      "n1": "उच्चारण: ऐंग्री। angry में ng की नाक वाली आवाज़ के बाद g साफ़ बोला जाता है।"
+    examples:
+      "Do not be angry.":
+        native: "नाराज़ मत होइए।"
+        bases:
+          "Do": "(सवाल/नकार का सहायक)"
+          "not": "नहीं"
+          "be": "होना"
+          "angry": "ग़ुस्से में"
+      "He is angry with me.":
+        native: "वह मुझसे नाराज़ है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "angry": "ग़ुस्से में"
+          "with": "के साथ"
+          "me": "मुझे"
+  "en-1025":
+    native: "थका"
+    notes:
+      "n1": "उच्चारण: टायर्ड। tired का मतलब 'थका हुआ' है। -ed का अंत 'd' जैसा बोला जाता है।"
+    examples:
+      "I am tired.":
+        native: "मैं थका हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "tired": "थका"
+      "We are tired.":
+        native: "हम थके हैं।"
+        bases:
+          "We": "हम"
+          "are": "हैं"
+          "tired": "थका"
+  "en-1026":
+    native: "भूखा"
+    notes:
+      "n1": "उच्चारण: हंग्री। hungry विशेषण है; भूख के लिए hunger संज्ञा है।"
+    examples:
+      "I am hungry.":
+        native: "मुझे भूख लगी है।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "hungry": "भूखा"
+      "Are you hungry?":
+        native: "क्या आपको भूख लगी है?"
+        bases:
+          "Are": "हैं"
+          "you": "आप"
+          "hungry": "भूखा"
+  "en-1027":
+    native: "प्यासा"
+    notes:
+      "n1": "उच्चारण: थर्स्टी। thirsty में th 'थ' है। प्यास के लिए thirst संज्ञा है।"
+    examples:
+      "I am thirsty.":
+        native: "मुझे प्यास लगी है।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "thirsty": "प्यासा"
+      "The dog is thirsty.":
+        native: "कुत्ते को प्यास लगी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "dog": "कुत्ता"
+          "is": "है"
+          "thirsty": "प्यासा"
+  "en-1028":
+    native: "सुंदर"
+    notes:
+      "n1": "उच्चारण: ब्यूटिफ़ुल। beautiful में ज़ोर BEAU पर है; -ful 'फ़ुल' बोला जाता है।"
+    examples:
+      "This is beautiful.":
+        native: "यह सुंदर है।"
+        bases:
+          "This": "यह"
+          "is": "है"
+          "beautiful": "सुंदर"
+      "She is beautiful.":
+        native: "वह सुंदर है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "beautiful": "सुंदर"
+  "en-1029":
+    native: "बदसूरत"
+    notes:
+      "n1": "उच्चारण: अग्ली। ugly का उलटा beautiful है। u की आवाज़ 'अ' जैसी है।"
+    examples:
+      "That picture is ugly.":
+        native: "वह चित्र बदसूरत है।"
+        bases:
+          "That": "वह"
+          "picture": "चित्र"
+          "is": "है"
+          "ugly": "बदसूरत"
+      "The room is ugly.":
+        native: "कमरा भद्दा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "room": "कमरा"
+          "is": "है"
+          "ugly": "बदसूरत"
+  "en-1030":
+    native: "मज़बूत; ताक़तवर"
+    notes:
+      "n1": "उच्चारण: स्ट्रॉन्ग। strong का उलटा weak है। ng के बाद g की आवाज़ नहीं होती।"
+    examples:
+      "He is strong.":
+        native: "वह ताक़तवर है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "strong": "मज़बूत; ताक़तवर"
+      "This tea is strong.":
+        native: "यह चाय कड़क है।"
+        bases:
+          "This": "यह"
+          "tea": "चाय"
+          "is": "है"
+          "strong": "मज़बूत; ताक़तवर"
+  "en-1031":
+    native: "कमज़ोर"
+    notes:
+      "n1": "उच्चारण: वीक। weak का उलटा strong है। ea लंबी 'ई' है, w 'व' है।"
+    examples:
+      "I am weak.":
+        native: "मैं कमज़ोर हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "weak": "कमज़ोर"
+      "The light is weak.":
+        native: "रोशनी कमज़ोर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "light": "हल्का; रोशनी"
+          "is": "है"
+          "weak": "कमज़ोर"
+  "en-1032":
+    native: "अमीर"
+    notes:
+      "n1": "उच्चारण: रिच। rich का उलटा poor है। ch 'च' की आवाज़ है।"
+    examples:
+      "He is rich.":
+        native: "वह अमीर है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "rich": "अमीर"
+      "This food is rich.":
+        native: "यह खाना भारी है।"
+        bases:
+          "This": "यह"
+          "food": "खाना"
+          "is": "है"
+          "rich": "भारी"
+  "en-1033":
+    native: "ग़रीब; बेचारा"
+    notes:
+      "n1": "उच्चारण: पॉर। poor का उलटा rich है। poor का मतलब 'बेचारा' भी है।"
+    examples:
+      "The family is poor.":
+        native: "परिवार ग़रीब है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "family": "परिवार"
+          "is": "है"
+          "poor": "ग़रीब; बेचारा"
+      "Poor child!":
+        native: "बेचारा बच्चा!"
+        bases:
+          "Poor": "ग़रीब; बेचारा"
+          "child": "बच्चा"
+  "en-1034":
+    native: "बीमार"
+    notes:
+      "n1": "उच्चारण: सिक। sick बीमार के लिए है; feel sick का मतलब जी मिचलाना भी है।"
+    examples:
+      "I am sick.":
+        native: "मैं बीमार हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "sick": "बीमार"
+      "My child is sick.":
+        native: "मेरा बच्चा बीमार है।"
+        bases:
+          "My": "मेरा"
+          "child": "बच्चा"
+          "is": "है"
+          "sick": "बीमार"
+  "en-1035":
+    native: "स्वस्थ"
+    notes:
+      "n1": "उच्चारण: हेल्थी। healthy में th 'थ' है। sick का उलटा है।"
+    examples:
+      "She is healthy.":
+        native: "वह स्वस्थ है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "healthy": "स्वस्थ"
+      "Eat healthy food.":
+        native: "स्वस्थ खाना खाइए।"
+        bases:
+          "Eat": "खाना"
+          "healthy": "स्वस्थ"
+          "food": "खाना"
+  "en-1036":
+    native: "व्यस्त"
+    notes:
+      "n1": "उच्चारण: बिज़ी। busy में u की आवाज़ 'इ' जैसी है। free का उलटा है।"
+    examples:
+      "I am busy now.":
+        native: "मैं अभी व्यस्त हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "busy": "व्यस्त"
+          "now": "अभी"
+      "The shop is busy.":
+        native: "दुकान में भीड़ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "shop": "दुकान"
+          "is": "है"
+          "busy": "व्यस्त"
+  "en-1037":
+    native: "खाली; मुफ़्त"
+    notes:
+      "n1": "उच्चारण: फ़्री। free का मतलब 'खाली' (busy का उलटा) और 'मुफ़्त' दोनों है।"
+    examples:
+      "Are you free?":
+        native: "क्या आप खाली हैं?"
+        bases:
+          "Are": "हैं"
+          "you": "आप"
+          "free": "खाली; मुफ़्त"
+      "Is the food free?":
+        native: "क्या खाना मुफ़्त है?"
+        bases:
+          "Is": "है"
+          "the": "वह (ख़ास चीज़)"
+          "food": "खाना"
+          "free": "खाली; मुफ़्त"
+  "en-1038":
+    native: "शांत"
+    notes:
+      "n1": "उच्चारण: क्वाइअट। quiet का उलटा loud है। quite (काफ़ी) से अलग शब्द है।"
+    examples:
+      "Please be quiet.":
+        native: "कृपया शांत रहिए।"
+        bases:
+          "Please": "कृपया"
+          "be": "होना"
+          "quiet": "शांत"
+      "The room is quiet.":
+        native: "कमरा शांत है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "room": "कमरा"
+          "is": "है"
+          "quiet": "शांत"
+  "en-1039":
+    native: "ऊँची आवाज़ वाला"
+    notes:
+      "n1": "उच्चारण: लाउड। loud का उलटा quiet है। ou की आवाज़ 'आउ' है।"
+    examples:
+      "Do not speak loud.":
+        native: "ज़ोर से मत बोलिए।"
+        bases:
+          "Do": "(सवाल/नकार का सहायक)"
+          "not": "नहीं"
+          "speak": "बोलना"
+          "loud": "ऊँची आवाज़ वाला"
+      "The music is loud.":
+        native: "संगीत ऊँचा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "music": "संगीत"
+          "is": "है"
+          "loud": "ऊँची आवाज़ वाला"
+  "en-1040":
+    native: "दयालु"
+    notes:
+      "n1": "उच्चारण: काइंड। kind का उलटा unkind है। kind of का मतलब 'एक तरह का' है।"
+    examples:
+      "She is kind.":
+        native: "वह दयालु है।"
+        bases:
+          "She": "वह (महिला)"
+          "is": "है"
+          "kind": "दयालु"
+      "That is very kind.":
+        native: "यह आपकी बड़ी मेहरबानी है।"
+        bases:
+          "That": "वह"
+          "is": "है"
+          "very": "बहुत"
+          "kind": "दयालु"

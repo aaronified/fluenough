@@ -1,0 +1,835 @@
+schema: 1
+id: "en-bn-places"
+kind: "layer"
+core: "en-places"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "জায়গা"
+description: "গ্রাম, শহর, পার্ক, হাসপাতাল, ব্যাংক, মন্দির, মসজিদ, গির্জা, গুরুদ্বার, কলেজ, হোটেল, নদী, সমুদ্র, পাহাড় আর বাকি জায়গার নাম। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-2201":
+    native: "জায়গা"
+    notes:
+      "n1": "উচ্চারণ: প্লেস। a লম্বা 'এ' (ei): প্লেস। জায়গার জন্য; রাখা (put) অর্থেও place।"
+    examples:
+      "This place is clean.":
+        native: "এই জায়গাটা পরিষ্কার।"
+        bases:
+          "This": "এটা"
+          "place": "জায়গা"
+          "is": "হয়"
+          "clean": "পরিষ্কার"
+      "Is this a good place?":
+        native: "এটা কি ভালো জায়গা?"
+        bases:
+          "Is": "হয়"
+          "this": "এটা"
+          "a": "একটি"
+          "good": "ভালো"
+          "place": "জায়গা"
+  "en-2202":
+    native: "গ্রাম"
+    notes:
+      "n1": "উচ্চারণ: ভিলেজ। v উপরের দাঁত আর নিচের ঠোঁটে বলা হয়, 'ভ'-র কাছাকাছি: ভিলেজ। গ্রামের জন্য।"
+    examples:
+      "I live in a village.":
+        native: "আমি গ্রামে থাকি।"
+        bases:
+          "I": "আমি"
+          "live": "থাকা"
+          "in": "মধ্যে"
+          "a": "একটি"
+          "village": "গ্রাম"
+      "This village is small.":
+        native: "এই গ্রামটা ছোট।"
+        bases:
+          "This": "এটা"
+          "village": "গ্রাম"
+          "is": "হয়"
+          "small": "ছোট"
+  "en-2203":
+    native: "ছোট শহর"
+    notes:
+      "n1": "উচ্চারণ: টাউন। ow 'আউ' (how-র মতো): টাউন। ছোট শহর বা কসবার জন্য।"
+    examples:
+      "Our town is small.":
+        native: "আমাদের শহরটা ছোট।"
+        bases:
+          "Our": "আমাদের"
+          "town": "ছোট শহর"
+          "is": "হয়"
+          "small": "ছোট"
+      "The town is big.":
+        native: "শহরটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "town": "ছোট শহর"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2204":
+    native: "শহর"
+    notes:
+      "n1": "উচ্চারণ: সিটি। c এখানে 'স', কারণ তার পরে i আছে: সিটি। বড় শহরের জন্য।"
+    examples:
+      "This city is big.":
+        native: "এই শহরটা বড়।"
+        bases:
+          "This": "এটা"
+          "city": "শহর"
+          "is": "হয়"
+          "big": "বড়"
+      "I visit the city.":
+        native: "আমি শহরে ঘুরতে যাই।"
+        bases:
+          "I": "আমি"
+          "visit": "ঘুরতে যাওয়া"
+          "the": "নির্দিষ্ট (-টা)"
+          "city": "শহর"
+  "en-2205":
+    native: "পার্ক"
+    alt_native: ["উদ্যান"]
+    notes:
+      "n1": "উচ্চারণ: পার্ক। ar লম্বা 'আ', k 'ক': পার্ক। সাধারণ উদ্যানের জন্য; গাড়ি রাখার জায়গাকেও park বলে।"
+    examples:
+      "I walk in the park.":
+        native: "আমি পার্কে হাঁটি।"
+        bases:
+          "I": "আমি"
+          "walk": "হাঁটা"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "park": "পার্ক"
+      "The park is big.":
+        native: "পার্কটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "park": "পার্ক"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2206":
+    native: "বাগান"
+    notes:
+      "n1": "উচ্চারণ: গার্ডেন। ar লম্বা 'আ', শেষে -den 'ডেন': গার্ডেন। বাড়ির বাগান।"
+    examples:
+      "My garden is green.":
+        native: "আমার বাগান সবুজ।"
+        bases:
+          "My": "আমার"
+          "garden": "বাগান"
+          "is": "হয়"
+          "green": "সবুজ"
+      "Go to the garden.":
+        native: "বাগানে যাও।"
+        bases:
+          "Go": "যাওয়া"
+          "to": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "garden": "বাগান"
+  "en-2207":
+    native: "হাসপাতাল"
+    notes:
+      "n1": "উচ্চারণ: হসপিটাল। h পরিষ্কার বলা হয়। চিকিৎসার বড় জায়গা; ছোট ক্লিনিককে clinic বলে।"
+    examples:
+      "The hospital is near.":
+        native: "হাসপাতাল কাছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "hospital": "হাসপাতাল"
+          "is": "হয়"
+          "near": "কাছে"
+      "He is in hospital.":
+        native: "সে হাসপাতালে আছে।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "in": "মধ্যে"
+          "hospital": "হাসপাতাল"
+  "en-2208":
+    native: "ক্লিনিক"
+    alt_native: ["ছোট চিকিৎসালয়"]
+    notes:
+      "n1": "উচ্চারণ: ক্লিনিক। i ছোট 'ই', আর c 'ক': ক্লিনিক। ডাক্তারের ছোট চেম্বার।"
+    examples:
+      "The clinic is open.":
+        native: "ক্লিনিক খোলা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "clinic": "ক্লিনিক"
+          "is": "হয়"
+          "open": "খোলা"
+      "Go to the clinic.":
+        native: "ক্লিনিকে যাও।"
+        bases:
+          "Go": "যাওয়া"
+          "to": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "clinic": "ক্লিনিক"
+  "en-2209":
+    native: "ব্যাংক"
+    notes:
+      "n1": "উচ্চারণ: ব্যাংক। a ছোট 'অ্যা', আর nk 'ংক': ব্যাংক। নদীর পাড়কেও bank বলে।"
+    examples:
+      "I go to the bank.":
+        native: "আমি ব্যাংকে যাই।"
+        bases:
+          "I": "আমি"
+          "go": "যাওয়া"
+          "to": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "bank": "ব্যাংক"
+      "This bank is big.":
+        native: "এই ব্যাংকটা বড়।"
+        bases:
+          "This": "এটা"
+          "bank": "ব্যাংক"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2210":
+    native: "গ্রন্থাগার"
+    notes:
+      "n1": "উচ্চারণ: লাইব্রেরি। শেষের -ary হালকা 'অরি': লাইব্রেরি। বই পড়ার বা নেওয়ার জায়গা।"
+    examples:
+      "I read in the library.":
+        native: "আমি লাইব্রেরিতে পড়ি।"
+        bases:
+          "I": "আমি"
+          "read": "পড়া"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "library": "গ্রন্থাগার"
+      "This library is quiet.":
+        native: "এই লাইব্রেরিটা শান্ত।"
+        bases:
+          "This": "এটা"
+          "library": "গ্রন্থাগার"
+          "is": "হয়"
+          "quiet": "শান্ত"
+  "en-2211":
+    native: "মন্দির"
+    notes:
+      "n1": "উচ্চারণ: টেম্পল। e ছোট 'এ', আর mp-তে p বলা হয়: টেম্পল। মন্দিরের জন্য।"
+    examples:
+      "The temple is old.":
+        native: "মন্দিরটা পুরনো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "temple": "মন্দির"
+          "is": "হয়"
+          "old": "পুরনো"
+      "Go to the temple.":
+        native: "মন্দিরে যাও।"
+        bases:
+          "Go": "যাওয়া"
+          "to": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "temple": "মন্দির"
+  "en-2212":
+    native: "মসজিদ"
+    notes:
+      "n1": "উচ্চারণ: মস্ক। শেষের -que 'ক', আর e নীরব: মস্ক। মসজিদের জন্য।"
+    examples:
+      "The mosque is big.":
+        native: "মসজিদটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "mosque": "মসজিদ"
+          "is": "হয়"
+          "big": "বড়"
+      "Visit a mosque.":
+        native: "একটা মসজিদে যাও।"
+        bases:
+          "Visit": "ঘুরতে যাওয়া"
+          "a": "একটি"
+          "mosque": "মসজিদ"
+  "en-2213":
+    native: "গির্জা"
+    notes:
+      "n1": "উচ্চারণ: চার্চ। ch 'চ', আর ur 'অ'-র মতো: চার্চ। খ্রিস্টানদের গির্জা।"
+    examples:
+      "This church is old.":
+        native: "এই গির্জাটা পুরনো।"
+        bases:
+          "This": "এটা"
+          "church": "গির্জা"
+          "is": "হয়"
+          "old": "পুরনো"
+      "I go to church.":
+        native: "আমি গির্জায় যাই।"
+        bases:
+          "I": "আমি"
+          "go": "যাওয়া"
+          "to": "-তে"
+          "church": "গির্জা"
+  "en-2214":
+    native: "গুরুদ্বারা"
+    notes:
+      "n1": "উচ্চারণ: গুরুদ্বারা। dw-এ w 'ওয়'-এর মতো, শেষে 'আ'। শিখদের উপাসনাস্থল।"
+    examples:
+      "The gurdwara is clean.":
+        native: "গুরুদ্বারাটা পরিষ্কার।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "gurdwara": "গুরুদ্বারা"
+          "is": "হয়"
+          "clean": "পরিষ্কার"
+      "Visit the gurdwara.":
+        native: "গুরুদ্বারায় যাও।"
+        bases:
+          "Visit": "ঘুরতে যাওয়া"
+          "the": "নির্দিষ্ট (-টা)"
+          "gurdwara": "গুরুদ্বারা"
+  "en-2215":
+    native: "কলেজ"
+    notes:
+      "n1": "উচ্চারণ: কলিজ। শেষের -ege হালকা 'ইজ'-এর মতো: কলিজ। স্কুলের পরের পড়ার জায়গা।"
+    examples:
+      "I am in college.":
+        native: "আমি কলেজে আছি।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "in": "মধ্যে"
+          "college": "কলেজ"
+      "My college is big.":
+        native: "আমার কলেজ বড়।"
+        bases:
+          "My": "আমার"
+          "college": "কলেজ"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2216":
+    native: "বিশ্ববিদ্যালয়"
+    notes:
+      "n1": "উচ্চারণ: ইউনিভার্সিটি। u 'ইউ' (you-র মতো) দিয়ে শুরু, শেষে -ty 'টি': ইউনিভার্সিটি।"
+    examples:
+      "This university is new.":
+        native: "এই বিশ্ববিদ্যালয়টা নতুন।"
+        bases:
+          "This": "এটা"
+          "university": "বিশ্ববিদ্যালয়"
+          "is": "হয়"
+          "new": "নতুন"
+      "My son is at university.":
+        native: "আমার ছেলে বিশ্ববিদ্যালয়ে আছে।"
+        bases:
+          "My": "আমার"
+          "son": "ছেলে"
+          "is": "হয়"
+          "at": "-তে"
+          "university": "বিশ্ববিদ্যালয়"
+  "en-2217":
+    native: "রেস্তোরাঁ"
+    notes:
+      "n1": "উচ্চারণ: রেস্টরন্ট। শেষের -ant এখানে 'অন্ট'-এর মতো। খাবার খাওয়ার জায়গা।"
+    examples:
+      "We eat at the restaurant.":
+        native: "আমরা রেস্তোরাঁয় খাই।"
+        bases:
+          "We": "আমরা"
+          "eat": "খাওয়া"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "restaurant": "রেস্তোরাঁ"
+      "The restaurant is open.":
+        native: "রেস্তোরাঁটা খোলা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "restaurant": "রেস্তোরাঁ"
+          "is": "হয়"
+          "open": "খোলা"
+  "en-2218":
+    native: "হোটেল"
+    notes:
+      "n1": "উচ্চারণ: হোটেল। h পরিষ্কার বলা হয়: হোটেল। থাকা আর খাওয়ার ব্যবস্থা।"
+    examples:
+      "I stay in a hotel.":
+        native: "আমি হোটেলে থাকি।"
+        bases:
+          "I": "আমি"
+          "stay": "থাকা"
+          "in": "মধ্যে"
+          "a": "একটি"
+          "hotel": "হোটেল"
+      "This hotel is very clean.":
+        native: "এই হোটেলটা খুব পরিষ্কার।"
+        bases:
+          "This": "এটা"
+          "hotel": "হোটেল"
+          "is": "হয়"
+          "very": "খুব"
+          "clean": "পরিষ্কার"
+  "en-2219":
+    native: "সিনেমা হল"
+    notes:
+      "n1": "উচ্চারণ: সিনেমা। c এখানে 'স', আর শেষের -a 'আ': সিনেমা। সিনেমা দেখার জায়গা।"
+    examples:
+      "We go to the cinema.":
+        native: "আমরা সিনেমা হলে যাই।"
+        bases:
+          "We": "আমরা"
+          "go": "যাওয়া"
+          "to": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "cinema": "সিনেমা হল"
+      "The cinema is near.":
+        native: "সিনেমা হলটা কাছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "cinema": "সিনেমা হল"
+          "is": "হয়"
+          "near": "কাছে"
+  "en-2220":
+    native: "থিয়েটার"
+    alt_native: ["রঙ্গমঞ্চ"]
+    notes:
+      "n1": "উচ্চারণ: থিয়েটার। th বলার সময় জিভ দুই দাঁতের মাঝে রাখুন, আর শেষের -re 'টার'-এর মতো: থিয়েটার। নাটক দেখার জায়গা; আমেরিকান ইংরেজিতে বানান theater।"
+    examples:
+      "I like the theatre.":
+        native: "আমার থিয়েটার ভালো লাগে।"
+        bases:
+          "I": "আমি"
+          "like": "পছন্দ করা"
+          "the": "নির্দিষ্ট (-টা)"
+          "theatre": "থিয়েটার"
+      "This theatre is old.":
+        native: "এই থিয়েটারটা পুরনো।"
+        bases:
+          "This": "এটা"
+          "theatre": "থিয়েটার"
+          "is": "হয়"
+          "old": "পুরনো"
+  "en-2221":
+    native: "জাদুঘর"
+    notes:
+      "n1": "উচ্চারণ: মিউজিয়াম। u 'ইউ'-র মতো, আর se 'জ': মিউজিয়াম। জিনিস রাখা আর দেখানোর জায়গা।"
+    examples:
+      "The museum is open.":
+        native: "মিউজিয়াম খোলা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "museum": "জাদুঘর"
+          "is": "হয়"
+          "open": "খোলা"
+      "Visit the museum.":
+        native: "মিউজিয়াম দেখতে যাও।"
+        bases:
+          "Visit": "ঘুরতে যাওয়া"
+          "the": "নির্দিষ্ট (-টা)"
+          "museum": "জাদুঘর"
+  "en-2222":
+    native: "বিমানবন্দর"
+    notes:
+      "n1": "উচ্চারণ: এয়ারপোর্ট। air 'এয়ার' আর port 'পোর্ট': এয়ারপোর্ট। port মানে বন্দরও।"
+    examples:
+      "The airport is far.":
+        native: "বিমানবন্দর দূরে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "airport": "বিমানবন্দর"
+          "is": "হয়"
+          "far": "দূরে"
+      "I go to the airport.":
+        native: "আমি বিমানবন্দরে যাই।"
+        bases:
+          "I": "আমি"
+          "go": "যাওয়া"
+          "to": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "airport": "বিমানবন্দর"
+  "en-2223":
+    native: "শপিং মল"
+    notes:
+      "n1": "উচ্চারণ: মল। a লম্বা 'অ', আর ll 'ল': মল। বড় দোকানের ভবন।"
+    examples:
+      "I go to the mall.":
+        native: "আমি মলে যাই।"
+        bases:
+          "I": "আমি"
+          "go": "যাওয়া"
+          "to": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "mall": "শপিং মল"
+      "The mall is big.":
+        native: "মলটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "mall": "শপিং মল"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2224":
+    native: "ওষুধের দোকান"
+    notes:
+      "n1": "উচ্চারণ: ফার্মেসি। ph 'ফ', আর c 'স': ফার্মেসি। ওষুধ বিক্রির দোকান।"
+    examples:
+      "The pharmacy is near.":
+        native: "ওষুধের দোকান কাছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "pharmacy": "ওষুধের দোকান"
+          "is": "হয়"
+          "near": "কাছে"
+      "Buy medicine at the pharmacy.":
+        native: "ওষুধের দোকান থেকে ওষুধ কিনুন।"
+        bases:
+          "Buy": "কেনা"
+          "medicine": "ওষুধ"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "pharmacy": "ওষুধের দোকান"
+  "en-2225":
+    native: "কারখানা"
+    notes:
+      "n1": "উচ্চারণ: ফ্যাক্টরি। a ছোট 'অ্যা', আর শেষের -y 'ই': ফ্যাক্টরি। কারখানা, যেখানে জিনিস তৈরি হয়।"
+    examples:
+      "The factory is big.":
+        native: "কারখানাটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "factory": "কারখানা"
+          "is": "হয়"
+          "big": "বড়"
+      "My father works at a factory.":
+        native: "আমার বাবা কারখানায় কাজ করেন।"
+        bases:
+          "My": "আমার"
+          "father": "বাবা"
+          "works": "কাজ করে"
+          "at": "-তে"
+          "a": "একটি"
+          "factory": "কারখানা"
+  "en-2226":
+    native: "খামার"
+    notes:
+      "n1": "উচ্চারণ: ফার্ম। ar লম্বা 'আ', আর m 'ম': ফার্ম। খেত বা চাষের জায়গা।"
+    examples:
+      "Our farm is green.":
+        native: "আমাদের খামার সবুজ।"
+        bases:
+          "Our": "আমাদের"
+          "farm": "খামার"
+          "is": "হয়"
+          "green": "সবুজ"
+      "The farm is big.":
+        native: "খামারটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "farm": "খামার"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2227":
+    native: "মাঠ"
+    alt_native: ["ক্ষেত"]
+    notes:
+      "n1": "উচ্চারণ: ফিল্ড। ie 'ই' লম্বা, আর ld 'ল্ড': ফিল্ড। খেত বা খেলার মাঠ।"
+    examples:
+      "The field is green.":
+        native: "মাঠ সবুজ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "field": "মাঠ"
+          "is": "হয়"
+          "green": "সবুজ"
+      "Play in the field.":
+        native: "মাঠে খেলো।"
+        bases:
+          "Play": "খেলা"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "field": "মাঠ"
+  "en-2228":
+    native: "নদী"
+    notes:
+      "n1": "উচ্চারণ: রিভার। v উপরের দাঁত আর নিচের ঠোঁটে বলা হয়: রিভার। নদীর জন্য।"
+    examples:
+      "The river is long.":
+        native: "নদীটা লম্বা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "river": "নদী"
+          "is": "হয়"
+          "long": "লম্বা"
+      "I swim in the river.":
+        native: "আমি নদীতে সাঁতার কাটি।"
+        bases:
+          "I": "আমি"
+          "swim": "সাঁতার কাটা"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "river": "নদী"
+  "en-2229":
+    native: "সমুদ্র"
+    notes:
+      "n1": "উচ্চারণ: সি। ea লম্বা 'ই': সি। ইংরেজি অক্ষর C-ও একই রকম বলা হয়।"
+    examples:
+      "The sea is blue.":
+        native: "সমুদ্র নীল।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "sea": "সমুদ্র"
+          "is": "হয়"
+          "blue": "নীল"
+      "I like the sea.":
+        native: "আমার সমুদ্র পছন্দ।"
+        bases:
+          "I": "আমি"
+          "like": "পছন্দ করা"
+          "the": "নির্দিষ্ট (-টা)"
+          "sea": "সমুদ্র"
+  "en-2230":
+    native: "হ্রদ"
+    notes:
+      "n1": "উচ্চারণ: লেক। a লম্বা 'এ' (ei), শেষের e নীরব: লেক। হ্রদ বা বড় জলাশয়।"
+    examples:
+      "The lake is cold.":
+        native: "হ্রদটা ঠান্ডা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "lake": "হ্রদ"
+          "is": "হয়"
+          "cold": "ঠান্ডা"
+      "We swim in the lake.":
+        native: "আমরা হ্রদে সাঁতার কাটি।"
+        bases:
+          "We": "আমরা"
+          "swim": "সাঁতার কাটা"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "lake": "হ্রদ"
+  "en-2231":
+    native: "টিলা"
+    alt_native: ["ছোট পাহাড়"]
+    notes:
+      "n1": "উচ্চারণ: হিল। i ছোট 'ই', আর ll 'ল': হিল। mountain-এর চেয়ে ছোট।"
+    examples:
+      "This hill is high.":
+        native: "এই টিলাটা উঁচু।"
+        bases:
+          "This": "এটা"
+          "hill": "টিলা"
+          "is": "হয়"
+          "high": "উঁচু"
+      "I walk up the hill.":
+        native: "আমি টিলায় হাঁটি।"
+        bases:
+          "I": "আমি"
+          "walk": "হাঁটা"
+          "up": "ওপরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "hill": "টিলা"
+  "en-2232":
+    native: "পাহাড়"
+    notes:
+      "n1": "উচ্চারণ: মাউন্টিন। ou 'আউ', আর শেষের -tain 'টিন': মাউন্টিন। বড় পাহাড়।"
+    examples:
+      "The mountain is very high.":
+        native: "পাহাড়টা খুব উঁচু।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "mountain": "পাহাড়"
+          "is": "হয়"
+          "very": "খুব"
+          "high": "উঁচু"
+      "I see a mountain.":
+        native: "আমি একটা পাহাড় দেখি।"
+        bases:
+          "I": "আমি"
+          "see": "দেখা"
+          "a": "একটি"
+          "mountain": "পাহাড়"
+  "en-2233":
+    native: "জঙ্গল"
+    notes:
+      "n1": "উচ্চারণ: ফরিস্ট। or 'অ' ছোট, i 'ই', আর st 'স্ট': ফরিস্ট। জঙ্গলের জন্য।"
+    examples:
+      "The forest is green.":
+        native: "জঙ্গলটা সবুজ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "forest": "জঙ্গল"
+          "is": "হয়"
+          "green": "সবুজ"
+      "I walk in the forest.":
+        native: "আমি জঙ্গলে হাঁটি।"
+        bases:
+          "I": "আমি"
+          "walk": "হাঁটা"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "forest": "জঙ্গল"
+  "en-2234":
+    native: "সমুদ্রতীর"
+    notes:
+      "n1": "উচ্চারণ: বিচ। ea লম্বা 'ই', আর ch 'চ': বিচ। সমুদ্রের তীর।"
+    examples:
+      "The beach is clean.":
+        native: "সমুদ্রতীর পরিষ্কার।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "beach": "সমুদ্রতীর"
+          "is": "হয়"
+          "clean": "পরিষ্কার"
+      "We play at the beach.":
+        native: "আমরা সমুদ্রতীরে খেলি।"
+        bases:
+          "We": "আমরা"
+          "play": "খেলা"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "beach": "সমুদ্রতীর"
+  "en-2235":
+    native: "দ্বীপ"
+    notes:
+      "n1": "উচ্চারণ: আইল্যান্ড। s নীরব: আইল্যান্ড। 'আইস-ল্যান্ড' নয়।"
+    examples:
+      "This island is small.":
+        native: "এই দ্বীপটা ছোট।"
+        bases:
+          "This": "এটা"
+          "island": "দ্বীপ"
+          "is": "হয়"
+          "small": "ছোট"
+      "I visit an island.":
+        native: "আমি একটা দ্বীপে যাই।"
+        bases:
+          "I": "আমি"
+          "visit": "ঘুরতে যাওয়া"
+          "an": "একটি"
+          "island": "দ্বীপ"
+  "en-2236":
+    native: "সেতু"
+    notes:
+      "n1": "উচ্চারণ: ব্রিজ। -dge-এর 'জ': ব্রিজ। সেতুর জন্য।"
+    examples:
+      "The bridge is long.":
+        native: "সেতুটা লম্বা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bridge": "সেতু"
+          "is": "হয়"
+          "long": "লম্বা"
+      "Walk on the bridge.":
+        native: "সেতুতে হাঁটো।"
+        bases:
+          "Walk": "হাঁটা"
+          "on": "উপরে"
+          "the": "নির্দিষ্ট (-টা)"
+          "bridge": "সেতু"
+  "en-2237":
+    native: "ভবন"
+    notes:
+      "n1": "উচ্চারণ: বিল্ডিং। ui 'ই'-র মতো, আর ng নাক দিয়ে 'ং': বিল্ডিং। ভবনের জন্য।"
+    examples:
+      "This building is big.":
+        native: "এই ভবনটা বড়।"
+        bases:
+          "This": "এটা"
+          "building": "ভবন"
+          "is": "হয়"
+          "big": "বড়"
+      "The building is old.":
+        native: "ভবনটা পুরনো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "building": "ভবন"
+          "is": "হয়"
+          "old": "পুরনো"
+  "en-2238":
+    native: "খেলার মাঠ"
+    notes:
+      "n1": "উচ্চারণ: প্লেগ্রাউন্ড। ay লম্বা 'এ', আর ou 'আউ': প্লেগ্রাউন্ড। বাচ্চাদের খেলার জায়গা।"
+    examples:
+      "Children play in the playground.":
+        native: "বাচ্চারা খেলার মাঠে খেলে।"
+        bases:
+          "Children": "বাচ্চারা"
+          "play": "খেলা"
+          "in": "মধ্যে"
+          "the": "নির্দিষ্ট (-টা)"
+          "playground": "খেলার মাঠ"
+      "The playground is big.":
+        native: "খেলার মাঠটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "playground": "খেলার মাঠ"
+          "is": "হয়"
+          "big": "বড়"
+  "en-2239":
+    native: "চিড়িয়াখানা"
+    notes:
+      "n1": "উচ্চারণ: জু। oo লম্বা 'ঊ', আর z 'জ': জু। জন্তুদের রাখার জায়গা।"
+    examples:
+      "We visit the zoo.":
+        native: "আমরা চিড়িয়াখানায় যাই।"
+        bases:
+          "We": "আমরা"
+          "visit": "ঘুরতে যাওয়া"
+          "the": "নির্দিষ্ট (-টা)"
+          "zoo": "চিড়িয়াখানা"
+      "The zoo is far.":
+        native: "চিড়িয়াখানাটা দূরে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "zoo": "চিড়িয়াখানা"
+          "is": "হয়"
+          "far": "দূরে"
+  "en-2240":
+    native: "আদালত"
+    notes:
+      "n1": "উচ্চারণ: কোর্ট। ou 'ও' লম্বা, আর t 'ট': কোর্ট। আদালত; খেলার কোর্টও court।"
+    examples:
+      "The court is big.":
+        native: "আদালতটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "court": "আদালত"
+          "is": "হয়"
+          "big": "বড়"
+      "I go to court.":
+        native: "আমি আদালতে যাই।"
+        bases:
+          "I": "আমি"
+          "go": "যাওয়া"
+          "to": "-তে"
+          "court": "আদালত"
+  "en-2241":
+    native: "স্টেডিয়াম"
+    notes:
+      "n1": "উচ্চারণ: স্টেডিয়াম। d 'ড', আর শেষের -ium 'ইয়াম': স্টেডিয়াম। বড় খেলার মাঠ।"
+    examples:
+      "The stadium is big.":
+        native: "স্টেডিয়ামটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "stadium": "স্টেডিয়াম"
+          "is": "হয়"
+          "big": "বড়"
+      "We play cricket at the stadium.":
+        native: "আমরা স্টেডিয়ামে ক্রিকেট খেলি।"
+        bases:
+          "We": "আমরা"
+          "play": "খেলা"
+          "cricket": "ক্রিকেট"
+          "at": "-তে"
+          "the": "নির্দিষ্ট (-টা)"
+          "stadium": "স্টেডিয়াম"
+  "en-2242":
+    native: "ছাত্রাবাস"
+    notes:
+      "n1": "উচ্চারণ: হস্টেল। h 'হ', আর o ছোট 'অ': হস্টেল। ছাত্রদের থাকার জায়গা।"
+    examples:
+      "I live in a hostel.":
+        native: "আমি ছাত্রাবাসে থাকি।"
+        bases:
+          "I": "আমি"
+          "live": "থাকা"
+          "in": "মধ্যে"
+          "a": "একটি"
+          "hostel": "ছাত্রাবাস"
+      "This hostel is clean.":
+        native: "এই ছাত্রাবাসটা পরিষ্কার।"
+        bases:
+          "This": "এটা"
+          "hostel": "ছাত্রাবাস"
+          "is": "হয়"
+          "clean": "পরিষ্কার"

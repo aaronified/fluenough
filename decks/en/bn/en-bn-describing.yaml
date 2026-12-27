@@ -1,0 +1,745 @@
+schema: 1
+id: "en-bn-describing"
+kind: "layer"
+core: "en-describing"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "বিশেষণ"
+description: "নতুন, পুরোনো, লম্বা, ছোট, গরম, ঠান্ডা, ভরা, খালি, খুশি, দুঃখী, খিদে পাওয়া, তেষ্টা পাওয়া আর অন্য রোজকার বিশেষণ। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-1001":
+    native: "নতুন"
+    notes:
+      "n1": "উচ্চারণ: নিউ। new-এর 'ew' 'ইউ' ধ্বনি। new-এর উল্টো old।"
+    examples:
+      "This is a new book.":
+        native: "এটা একটা নতুন বই।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "a": "একটি"
+          "new": "নতুন"
+          "book": "বই"
+      "I have a new phone.":
+        native: "আমার একটা নতুন ফোন আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "a": "একটি"
+          "new": "নতুন"
+          "phone": "ফোন"
+  "en-1002":
+    native: "পুরোনো; বৃদ্ধ"
+    notes:
+      "n1": "উচ্চারণ: ওল্ড। old-এর উল্টো new। মানুষের ক্ষেত্রে old মানে 'বৃদ্ধ'।"
+    examples:
+      "He is an old man.":
+        native: "তিনি একজন বৃদ্ধ মানুষ।"
+        bases:
+          "He": "সে"
+          "is": "হয়"
+          "an": "একটি"
+          "old": "পুরোনো; বৃদ্ধ"
+          "man": "মানুষ"
+      "This house is old.":
+        native: "এই বাড়িটা পুরোনো।"
+        bases:
+          "This": "এটা"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "old": "পুরোনো; বৃদ্ধ"
+  "en-1003":
+    native: "তরুণ; ছোট"
+    notes:
+      "n1": "উচ্চারণ: ইয়ং। young-এর উল্টো old। ng নাকের আওয়াজ, 'ঙ'-র মতো।"
+    examples:
+      "She is young.":
+        native: "সে তরুণী।"
+        bases:
+          "She": "সে"
+          "is": "হয়"
+          "young": "তরুণ; ছোট"
+      "My brother is young.":
+        native: "আমার ভাই ছোট।"
+        bases:
+          "My": "আমার"
+          "brother": "ভাই"
+          "is": "হয়"
+          "young": "তরুণ; ছোট"
+  "en-1004":
+    native: "লম্বা"
+    notes:
+      "n1": "উচ্চারণ: লং। long-এর উল্টো short। শেষের g বলা হয় না, ng-র নাকি আওয়াজ হয়।"
+    examples:
+      "The road is long.":
+        native: "রাস্তাটা লম্বা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "road": "রাস্তা"
+          "is": "হয়"
+          "long": "লম্বা"
+      "It is a long day.":
+        native: "দিনটা লম্বা।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "a": "একটি"
+          "long": "লম্বা"
+          "day": "দিন"
+  "en-1005":
+    native: "ছোট"
+    notes:
+      "n1": "উচ্চারণ: শর্ট। short-এর উল্টো long। sh-এর আওয়াজ 'শ'।"
+    examples:
+      "The line is short.":
+        native: "লাইনটা ছোট।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "line": "লাইন"
+          "is": "হয়"
+          "short": "ছোট"
+      "He is short.":
+        native: "সে খাটো।"
+        bases:
+          "He": "সে"
+          "is": "হয়"
+          "short": "ছোট"
+  "en-1006":
+    native: "লম্বা (উচ্চতায়)"
+    notes:
+      "n1": "উচ্চারণ: টল। মানুষ ও গাছের উচ্চতায় tall; জিনিসের দৈর্ঘ্যে long।"
+    examples:
+      "My father is tall.":
+        native: "আমার বাবা লম্বা।"
+        bases:
+          "My": "আমার"
+          "father": "বাবা"
+          "is": "হয়"
+          "tall": "লম্বা (উচ্চতায়)"
+      "That tree is tall.":
+        native: "ওই গাছটা লম্বা।"
+        bases:
+          "That": "সেটা"
+          "tree": "গাছ"
+          "is": "হয়"
+          "tall": "লম্বা (উচ্চতায়)"
+  "en-1007":
+    native: "গরম"
+    notes:
+      "n1": "উচ্চারণ: হট। hot-এর উল্টো cold। h সবসময় স্পষ্ট বলা হয়।"
+    examples:
+      "The tea is hot.":
+        native: "চা গরম।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "tea": "চা"
+          "is": "হয়"
+          "hot": "গরম"
+      "It is very hot today.":
+        native: "আজ খুব গরম।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "very": "খুব"
+          "hot": "গরম"
+          "today": "আজ"
+  "en-1008":
+    native: "ঠান্ডা"
+    notes:
+      "n1": "উচ্চারণ: কোল্ড। cold-এর উল্টো hot। cold মানে 'সর্দি'-ও হয়।"
+    examples:
+      "The water is cold.":
+        native: "পানি ঠান্ডা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "water": "পানি"
+          "is": "হয়"
+          "cold": "ঠান্ডা"
+      "I feel cold.":
+        native: "আমার ঠান্ডা লাগছে।"
+        bases:
+          "I": "আমি"
+          "feel": "লাগা"
+          "cold": "ঠান্ডা"
+  "en-1009":
+    native: "উষ্ণ"
+    notes:
+      "n1": "উচ্চারণ: ওয়ার্ম। warm hot-এর চেয়ে কম গরম। w-এর আওয়াজ 'ওয়'।"
+    examples:
+      "The room is warm.":
+        native: "ঘরটা উষ্ণ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "room": "ঘর"
+          "is": "হয়"
+          "warm": "উষ্ণ"
+      "Warm milk, please.":
+        native: "গরম দুধ, দয়া করে।"
+        bases:
+          "Warm": "উষ্ণ"
+          "milk": "দুধ"
+          "please": "দয়া করে"
+  "en-1010":
+    native: "পরিষ্কার"
+    notes:
+      "n1": "উচ্চারণ: ক্লিন। clean-এর উল্টো dirty। ea-র আওয়াজ লম্বা 'ঈ'।"
+    examples:
+      "The plate is clean.":
+        native: "থালাটা পরিষ্কার।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "plate": "থালা"
+          "is": "হয়"
+          "clean": "পরিষ্কার"
+      "Keep it clean.":
+        native: "এটা পরিষ্কার রাখুন।"
+        bases:
+          "Keep": "রাখা"
+          "it": "এটা"
+          "clean": "পরিষ্কার"
+  "en-1011":
+    native: "নোংরা"
+    notes:
+      "n1": "উচ্চারণ: ডার্টি। dirty-এর উল্টো clean। শেষের -ty 'টি'-র মতো।"
+    examples:
+      "My hands are dirty.":
+        native: "আমার হাত নোংরা।"
+        bases:
+          "My": "আমার"
+          "hands": "হাত"
+          "are": "হন"
+          "dirty": "নোংরা"
+      "The floor is dirty.":
+        native: "মেঝেটা নোংরা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "floor": "মেঝে"
+          "is": "হয়"
+          "dirty": "নোংরা"
+  "en-1012":
+    native: "ভরা"
+    notes:
+      "n1": "উচ্চারণ: ফুল। full-এর উল্টো empty। f-এর আওয়াজ 'ফ'।"
+    examples:
+      "The bag is full.":
+        native: "ব্যাগটা ভর্তি।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bag": "ব্যাগ"
+          "is": "হয়"
+          "full": "ভরা"
+      "I am full.":
+        native: "আমার পেট ভরে গেছে।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "full": "ভরা"
+  "en-1013":
+    native: "খালি"
+    notes:
+      "n1": "উচ্চারণ: এম্পটি। empty-এর উল্টো full। mp-র মাঝে p স্পষ্ট।"
+    examples:
+      "The cup is empty.":
+        native: "কাপটা খালি।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "cup": "কাপ"
+          "is": "হয়"
+          "empty": "খালি"
+      "The room is empty.":
+        native: "ঘরটা খালি।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "room": "ঘর"
+          "is": "হয়"
+          "empty": "খালি"
+  "en-1014":
+    native: "ভারী"
+    notes:
+      "n1": "উচ্চারণ: হেভি। heavy-এর উল্টো light। ea 'এ'-র মতো।"
+    examples:
+      "This box is heavy.":
+        native: "এই বাক্সটা ভারী।"
+        bases:
+          "This": "এটা"
+          "box": "বাক্স"
+          "is": "হয়"
+          "heavy": "ভারী"
+      "The bag is heavy.":
+        native: "ব্যাগটা ভারী।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bag": "ব্যাগ"
+          "is": "হয়"
+          "heavy": "ভারী"
+  "en-1015":
+    native: "হালকা; আলো"
+    notes:
+      "n1": "উচ্চারণ: লাইট। light মানে 'হালকা' (ওজন) আর 'আলো' দুটোই। heavy-এর উল্টো।"
+    examples:
+      "This bag is light.":
+        native: "এই ব্যাগটা হালকা।"
+        bases:
+          "This": "এটা"
+          "bag": "ব্যাগ"
+          "is": "হয়"
+          "light": "হালকা; আলো"
+      "The light is on.":
+        native: "আলো জ্বলছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "light": "হালকা; আলো"
+          "is": "হয়"
+          "on": "উপরে"
+  "en-1016":
+    native: "দ্রুত"
+    notes:
+      "n1": "উচ্চারণ: ফাস্ট। fast-এর উল্টো slow। a-র আওয়াজ লম্বা 'আ'।"
+    examples:
+      "The train is fast.":
+        native: "ট্রেনটা দ্রুত।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "train": "ট্রেন"
+          "is": "হয়"
+          "fast": "দ্রুত"
+      "He runs fast.":
+        native: "সে দ্রুত দৌড়ায়।"
+        bases:
+          "He": "সে"
+          "runs": "দৌড়ায়"
+          "fast": "দ্রুত"
+  "en-1017":
+    native: "ধীর"
+    notes:
+      "n1": "উচ্চারণ: স্লো। slow-এর উল্টো fast। slowly এর ক্রিয়াবিশেষণ।"
+    examples:
+      "The bus is slow.":
+        native: "বাসটা ধীর।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "bus": "বাস"
+          "is": "হয়"
+          "slow": "ধীর"
+      "My watch is slow.":
+        native: "আমার ঘড়ি ধীর।"
+        bases:
+          "My": "আমার"
+          "watch": "ঘড়ি"
+          "is": "হয়"
+          "slow": "ধীর"
+  "en-1018":
+    native: "সহজ"
+    notes:
+      "n1": "উচ্চারণ: ঈজ়ি। easy-এর উল্টো difficult। z-এর আওয়াজ 'জ়'।"
+    examples:
+      "This is easy.":
+        native: "এটা সহজ।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "easy": "সহজ"
+      "The test is easy.":
+        native: "পরীক্ষাটা সহজ।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "test": "পরীক্ষা"
+          "is": "হয়"
+          "easy": "সহজ"
+  "en-1019":
+    native: "কঠিন"
+    notes:
+      "n1": "উচ্চারণ: ডিফিকাল্ট। difficult-এ জোর প্রথম অংশে: DIF-fi-cult। easy-র উল্টো।"
+    examples:
+      "This is difficult.":
+        native: "এটা কঠিন।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "difficult": "কঠিন"
+      "English is difficult.":
+        native: "ইংরেজি কঠিন।"
+        bases:
+          "English": "ইংরেজি"
+          "is": "হয়"
+          "difficult": "কঠিন"
+  "en-1020":
+    native: "সস্তা"
+    notes:
+      "n1": "উচ্চারণ: চিপ। cheap-এর উল্টো expensive। ea-র আওয়াজ লম্বা 'ঈ'।"
+    examples:
+      "The shirt is cheap.":
+        native: "শার্টটা সস্তা।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "shirt": "শার্ট"
+          "is": "হয়"
+          "cheap": "সস্তা"
+      "Rice is cheap.":
+        native: "চাল সস্তা।"
+        bases:
+          "Rice": "চাল"
+          "is": "হয়"
+          "cheap": "সস্তা"
+  "en-1021":
+    native: "দামি"
+    notes:
+      "n1": "উচ্চারণ: ইক্সপেন্সিভ। expensive-এর উল্টো cheap। x-এর আওয়াজ 'ক্স'।"
+    examples:
+      "The car is expensive.":
+        native: "গাড়িটা দামি।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "car": "গাড়ি"
+          "is": "হয়"
+          "expensive": "দামি"
+      "This shop is expensive.":
+        native: "এই দোকানটা দামি।"
+        bases:
+          "This": "এটা"
+          "shop": "দোকান"
+          "is": "হয়"
+          "expensive": "দামি"
+  "en-1022":
+    native: "খুশি"
+    notes:
+      "n1": "উচ্চারণ: হ্যাপি। happy-এর উল্টো sad। শেষের -py 'পি'-র মতো।"
+    examples:
+      "I am happy.":
+        native: "আমি খুশি।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "happy": "খুশি"
+      "She is happy here.":
+        native: "সে এখানে খুশি।"
+        bases:
+          "She": "সে"
+          "is": "হয়"
+          "happy": "খুশি"
+          "here": "এখানে"
+  "en-1023":
+    native: "দুঃখী"
+    notes:
+      "n1": "উচ্চারণ: স্যাড। sad-এর উল্টো happy। a-র আওয়াজ 'অ্যা'।"
+    examples:
+      "He is sad.":
+        native: "সে দুঃখী।"
+        bases:
+          "He": "সে"
+          "is": "হয়"
+          "sad": "দুঃখী"
+      "Why are you sad?":
+        native: "আপনি কেন মন খারাপ করে আছেন?"
+        bases:
+          "Why": "কেন"
+          "are": "হন"
+          "you": "আপনি"
+          "sad": "দুঃখী"
+  "en-1024":
+    native: "রাগান্বিত"
+    notes:
+      "n1": "উচ্চারণ: অ্যাংগ্রি। angry-তে ng-র নাকি আওয়াজের পরে g স্পষ্ট।"
+    examples:
+      "Do not be angry.":
+        native: "রাগ করবেন না।"
+        bases:
+          "Do": "(প্রশ্ন/না-বাচক সহায়ক)"
+          "not": "না"
+          "be": "হওয়া"
+          "angry": "রাগান্বিত"
+      "He is angry with me.":
+        native: "সে আমার উপর রেগে আছে।"
+        bases:
+          "He": "সে"
+          "is": "হয়"
+          "angry": "রাগান্বিত"
+          "with": "সঙ্গে"
+          "me": "আমাকে"
+  "en-1025":
+    native: "ক্লান্ত"
+    notes:
+      "n1": "উচ্চারণ: টায়ার্ড। tired মানে 'ক্লান্ত'। শেষের -ed 'ড' ধ্বনি।"
+    examples:
+      "I am tired.":
+        native: "আমি ক্লান্ত।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "tired": "ক্লান্ত"
+      "We are tired.":
+        native: "আমরা ক্লান্ত।"
+        bases:
+          "We": "আমরা"
+          "are": "হন"
+          "tired": "ক্লান্ত"
+  "en-1026":
+    native: "ক্ষুধার্ত"
+    notes:
+      "n1": "উচ্চারণ: হাংগ্রি। hungry বিশেষণ; খিদের জন্য hunger বিশেষ্য।"
+    examples:
+      "I am hungry.":
+        native: "আমার খিদে পেয়েছে।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "hungry": "ক্ষুধার্ত"
+      "Are you hungry?":
+        native: "আপনার খিদে পেয়েছে?"
+        bases:
+          "Are": "হন"
+          "you": "আপনি"
+          "hungry": "ক্ষুধার্ত"
+  "en-1027":
+    native: "তৃষ্ণার্ত"
+    notes:
+      "n1": "উচ্চারণ: থার্স্টি। thirsty-তে th 'থ'। তেষ্টার জন্য thirst বিশেষ্য।"
+    examples:
+      "I am thirsty.":
+        native: "আমার তেষ্টা পেয়েছে।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "thirsty": "তৃষ্ণার্ত"
+      "The dog is thirsty.":
+        native: "কুকুরটার তেষ্টা পেয়েছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "dog": "কুকুর"
+          "is": "হয়"
+          "thirsty": "তৃষ্ণার্ত"
+  "en-1028":
+    native: "সুন্দর"
+    notes:
+      "n1": "উচ্চারণ: ব্যুটিফুল। beautiful-এ জোর BEAU-তে; -ful 'ফুল' বলা হয়।"
+    examples:
+      "This is beautiful.":
+        native: "এটা সুন্দর।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "beautiful": "সুন্দর"
+      "She is beautiful.":
+        native: "সে সুন্দর।"
+        bases:
+          "She": "সে"
+          "is": "হয়"
+          "beautiful": "সুন্দর"
+  "en-1029":
+    native: "কুৎসিত"
+    notes:
+      "n1": "উচ্চারণ: আগলি। ugly-এর উল্টো beautiful। u-র আওয়াজ 'অ'-র মতো।"
+    examples:
+      "That picture is ugly.":
+        native: "ওই ছবিটা কুৎসিত।"
+        bases:
+          "That": "সেটা"
+          "picture": "ছবি"
+          "is": "হয়"
+          "ugly": "কুৎসিত"
+      "The room is ugly.":
+        native: "ঘরটা কুৎসিত।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "room": "ঘর"
+          "is": "হয়"
+          "ugly": "কুৎসিত"
+  "en-1030":
+    native: "শক্তিশালী"
+    notes:
+      "n1": "উচ্চারণ: স্ট্রং। strong-এর উল্টো weak। ng-র পরে g-র আওয়াজ নেই।"
+    examples:
+      "He is strong.":
+        native: "সে শক্তিশালী।"
+        bases:
+          "He": "সে"
+          "is": "হয়"
+          "strong": "শক্তিশালী"
+      "This tea is strong.":
+        native: "এই চাটা কড়া।"
+        bases:
+          "This": "এটা"
+          "tea": "চা"
+          "is": "হয়"
+          "strong": "শক্তিশালী"
+  "en-1031":
+    native: "দুর্বল"
+    notes:
+      "n1": "উচ্চারণ: ওয়ীক। weak-এর উল্টো strong। ea লম্বা 'ঈ', w 'ওয়'।"
+    examples:
+      "I am weak.":
+        native: "আমি দুর্বল।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "weak": "দুর্বল"
+      "The light is weak.":
+        native: "আলোটা দুর্বল।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "light": "হালকা; আলো"
+          "is": "হয়"
+          "weak": "দুর্বল"
+  "en-1032":
+    native: "ধনী"
+    notes:
+      "n1": "উচ্চারণ: রিচ। rich-এর উল্টো poor। ch-এর আওয়াজ 'চ'।"
+    examples:
+      "He is rich.":
+        native: "সে ধনী।"
+        bases:
+          "He": "সে"
+          "is": "হয়"
+          "rich": "ধনী"
+      "This food is rich.":
+        native: "এই খাবারটা ভারী।"
+        bases:
+          "This": "এটা"
+          "food": "খাবার"
+          "is": "হয়"
+          "rich": "ধনী"
+  "en-1033":
+    native: "গরিব; বেচারা"
+    notes:
+      "n1": "উচ্চারণ: পোর। poor-এর উল্টো rich। poor মানে 'বেচারা'-ও।"
+    examples:
+      "The family is poor.":
+        native: "পরিবারটা গরিব।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "family": "পরিবার"
+          "is": "হয়"
+          "poor": "গরিব; বেচারা"
+      "Poor child!":
+        native: "বেচারা বাচ্চা!"
+        bases:
+          "Poor": "গরিব; বেচারা"
+          "child": "বাচ্চা"
+  "en-1034":
+    native: "অসুস্থ"
+    notes:
+      "n1": "উচ্চারণ: সিক। sick অসুস্থ; feel sick মানে বমি-বমি লাগা।"
+    examples:
+      "I am sick.":
+        native: "আমি অসুস্থ।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "sick": "অসুস্থ"
+      "My child is sick.":
+        native: "আমার বাচ্চা অসুস্থ।"
+        bases:
+          "My": "আমার"
+          "child": "বাচ্চা"
+          "is": "হয়"
+          "sick": "অসুস্থ"
+  "en-1035":
+    native: "সুস্থ"
+    notes:
+      "n1": "উচ্চারণ: হেলথি। healthy-তে th 'থ'। sick-এর উল্টো।"
+    examples:
+      "She is healthy.":
+        native: "সে সুস্থ।"
+        bases:
+          "She": "সে"
+          "is": "হয়"
+          "healthy": "সুস্থ"
+      "Eat healthy food.":
+        native: "স্বাস্থ্যকর খাবার খান।"
+        bases:
+          "Eat": "খাওয়া"
+          "healthy": "সুস্থ"
+          "food": "খাবার"
+  "en-1036":
+    native: "ব্যস্ত"
+    notes:
+      "n1": "উচ্চারণ: বিজ়ি। busy-তে u-র আওয়াজ 'ই'-র মতো। free-র উল্টো।"
+    examples:
+      "I am busy now.":
+        native: "আমি এখন ব্যস্ত।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "busy": "ব্যস্ত"
+          "now": "এখন"
+      "The shop is busy.":
+        native: "দোকানে ভিড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "shop": "দোকান"
+          "is": "হয়"
+          "busy": "ব্যস্ত"
+  "en-1037":
+    native: "খালি; বিনামূল্যে"
+    notes:
+      "n1": "উচ্চারণ: ফ্রি। free মানে 'খালি' (busy-র উল্টো) আর 'বিনামূল্যে' দুটোই।"
+    examples:
+      "Are you free?":
+        native: "আপনি কি খালি আছেন?"
+        bases:
+          "Are": "হন"
+          "you": "আপনি"
+          "free": "খালি; বিনামূল্যে"
+      "Is the food free?":
+        native: "খাবারটা কি বিনামূল্যে?"
+        bases:
+          "Is": "হয়"
+          "the": "নির্দিষ্ট (-টা)"
+          "food": "খাবার"
+          "free": "খালি; বিনামূল্যে"
+  "en-1038":
+    native: "শান্ত"
+    notes:
+      "n1": "উচ্চারণ: কুয়াইয়েট। quiet-এর উল্টো loud। quite (বেশ) থেকে আলাদা শব্দ।"
+    examples:
+      "Please be quiet.":
+        native: "দয়া করে চুপ করুন।"
+        bases:
+          "Please": "দয়া করে"
+          "be": "হওয়া"
+          "quiet": "শান্ত"
+      "The room is quiet.":
+        native: "ঘরটা শান্ত।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "room": "ঘর"
+          "is": "হয়"
+          "quiet": "শান্ত"
+  "en-1039":
+    native: "জোরে"
+    notes:
+      "n1": "উচ্চারণ: লাউড। loud-এর উল্টো quiet। ou-র আওয়াজ 'আউ'।"
+    examples:
+      "Do not speak loud.":
+        native: "জোরে কথা বলবেন না।"
+        bases:
+          "Do": "(প্রশ্ন/না-বাচক সহায়ক)"
+          "not": "না"
+          "speak": "বলা"
+          "loud": "জোরে"
+      "The music is loud.":
+        native: "গানটা জোরে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "music": "গান"
+          "is": "হয়"
+          "loud": "জোরে"
+  "en-1040":
+    native: "দয়ালু"
+    notes:
+      "n1": "উচ্চারণ: কাইন্ড। kind-এর উল্টো unkind। kind of মানে 'এক ধরনের'।"
+    examples:
+      "She is kind.":
+        native: "সে দয়ালু।"
+        bases:
+          "She": "সে"
+          "is": "হয়"
+          "kind": "দয়ালু"
+      "That is very kind.":
+        native: "এটা খুব ভালো।"
+        bases:
+          "That": "সেটা"
+          "is": "হয়"
+          "very": "খুব"
+          "kind": "দয়ালু"

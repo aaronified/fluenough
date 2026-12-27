@@ -1,0 +1,476 @@
+# English words for places: towns and villages, the buildings we go to (hospital,
+# bank, temple, school, shop, hotel), and the land and water around us. Each word
+# has its Received Pronunciation IPA from the English Wiktionary entry, checked
+# against the sense taught.
+schema: 1
+id: "en-places"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "places"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-2201"
+    target: "place"
+    ipa: "pleɪs"
+    pos: "noun"
+    tags: ["general"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This place is clean.", ipa: "ðɪs pleɪs ɪz kliːn", bases: [{ word: "This", base: "this" }, { word: "place", base: "place" }, { word: "is", base: "be" }, { word: "clean", base: "clean" }] }
+      - { target: "Is this a good place?", ipa: "ɪz ðɪs ə ɡʊd pleɪs", bases: [{ word: "Is", base: "be" }, { word: "this", base: "this" }, { word: "a", base: "a" }, { word: "good", base: "good" }, { word: "place", base: "place" }] }
+  - id: "en-2202"
+    target: "village"
+    ipa: "ˈvɪlɪdʒ"
+    pos: "noun"
+    tags: ["town"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I live in a village.", ipa: "aɪ lɪv ɪn ə ˈvɪlɪdʒ", bases: [{ word: "I", base: "I" }, { word: "live", base: "live" }, { word: "in", base: "in" }, { word: "a", base: "a" }, { word: "village", base: "village" }] }
+      - { target: "This village is small.", ipa: "ðɪs ˈvɪlɪdʒ ɪz smɔːl", bases: [{ word: "This", base: "this" }, { word: "village", base: "village" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+  - id: "en-2203"
+    target: "town"
+    ipa: "taʊn"
+    pos: "noun"
+    tags: ["town"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Our town is small.", ipa: "ˈaʊə taʊn ɪz smɔːl", bases: [{ word: "Our", base: "we" }, { word: "town", base: "town" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+      - { target: "The town is big.", ipa: "ðə taʊn ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "town", base: "town" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2204"
+    target: "city"
+    ipa: "ˈsɪti"
+    picture: "🏙"
+    pos: "noun"
+    tags: ["town"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This city is big.", ipa: "ðɪs ˈsɪti ɪz bɪɡ", bases: [{ word: "This", base: "this" }, { word: "city", base: "city" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "I visit the city.", ipa: "aɪ ˈvɪzɪt ðə ˈsɪti", bases: [{ word: "I", base: "I" }, { word: "visit", base: "visit" }, { word: "the", base: "the" }, { word: "city", base: "city" }] }
+  - id: "en-2205"
+    target: "park"
+    ipa: "pɑːk"
+    pos: "noun"
+    tags: ["leisure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I walk in the park.", ipa: "aɪ wɔːk ɪn ðə pɑːk", bases: [{ word: "I", base: "I" }, { word: "walk", base: "walk" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "park", base: "park" }] }
+      - { target: "The park is big.", ipa: "ðə pɑːk ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "park", base: "park" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2206"
+    target: "garden"
+    ipa: "ˈɡɑːdən"
+    pos: "noun"
+    tags: ["leisure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My garden is green.", ipa: "maɪ ˈɡɑːdən ɪz ɡɹiːn", bases: [{ word: "My", base: "my" }, { word: "garden", base: "garden" }, { word: "is", base: "be" }, { word: "green", base: "green" }] }
+      - { target: "Go to the garden.", ipa: "ɡəʊ tə ðə ˈɡɑːdən", bases: [{ word: "Go", base: "go" }, { word: "to", base: "to" }, { word: "the", base: "the" }, { word: "garden", base: "garden" }] }
+  - id: "en-2207"
+    target: "hospital"
+    ipa: "ˈhɒspɪtl̩"
+    pos: "noun"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The hospital is near.", ipa: "ðə ˈhɒspɪtl̩ ɪz nɪə", bases: [{ word: "The", base: "the" }, { word: "hospital", base: "hospital" }, { word: "is", base: "be" }, { word: "near", base: "near" }] }
+      - { target: "He is in hospital.", ipa: "hiː ɪz ɪn ˈhɒspɪtl̩", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "hospital", base: "hospital" }] }
+  - id: "en-2208"
+    target: "clinic"
+    ipa: "ˈklɪnɪk"
+    pos: "noun"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The clinic is open.", ipa: "ðə ˈklɪnɪk ɪz ˈəʊpən", bases: [{ word: "The", base: "the" }, { word: "clinic", base: "clinic" }, { word: "is", base: "be" }, { word: "open", base: "open" }] }
+      - { target: "Go to the clinic.", ipa: "ɡəʊ tə ðə ˈklɪnɪk", bases: [{ word: "Go", base: "go" }, { word: "to", base: "to" }, { word: "the", base: "the" }, { word: "clinic", base: "clinic" }] }
+  - id: "en-2209"
+    target: "bank"
+    ipa: "bæŋk"
+    pos: "noun"
+    tags: ["service"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I go to the bank.", ipa: "aɪ ɡəʊ tə ðə bæŋk", bases: [{ word: "I", base: "I" }, { word: "go", base: "go" }, { word: "to", base: "to" }, { word: "the", base: "the" }, { word: "bank", base: "bank" }] }
+      - { target: "This bank is big.", ipa: "ðɪs bæŋk ɪz bɪɡ", bases: [{ word: "This", base: "this" }, { word: "bank", base: "bank" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2210"
+    target: "library"
+    ipa: "ˈlaɪbɹəɹi"
+    pos: "noun"
+    tags: ["learning"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I read in the library.", ipa: "aɪ ɹiːd ɪn ðə ˈlaɪbɹəɹi", bases: [{ word: "I", base: "I" }, { word: "read", base: "read" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "library", base: "library" }] }
+      - { target: "This library is quiet.", ipa: "ðɪs ˈlaɪbɹəɹi ɪz ˈkwaɪət", bases: [{ word: "This", base: "this" }, { word: "library", base: "library" }, { word: "is", base: "be" }, { word: "quiet", base: "quiet" }] }
+  - id: "en-2211"
+    target: "temple"
+    ipa: "ˈtɛmpl̩"
+    pos: "noun"
+    tags: ["worship"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The temple is old.", ipa: "ðə ˈtɛmpl̩ ɪz əʊld", bases: [{ word: "The", base: "the" }, { word: "temple", base: "temple" }, { word: "is", base: "be" }, { word: "old", base: "old" }] }
+      - { target: "Go to the temple.", ipa: "ɡəʊ tə ðə ˈtɛmpl̩", bases: [{ word: "Go", base: "go" }, { word: "to", base: "to" }, { word: "the", base: "the" }, { word: "temple", base: "temple" }] }
+  - id: "en-2212"
+    target: "mosque"
+    ipa: "mɒsk"
+    pos: "noun"
+    tags: ["worship"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The mosque is big.", ipa: "ðə mɒsk ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "mosque", base: "mosque" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "Visit a mosque.", ipa: "ˈvɪzɪt ə mɒsk", bases: [{ word: "Visit", base: "visit" }, { word: "a", base: "a" }, { word: "mosque", base: "mosque" }] }
+  - id: "en-2213"
+    target: "church"
+    ipa: "tʃɜːtʃ"
+    pos: "noun"
+    tags: ["worship"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This church is old.", ipa: "ðɪs tʃɜːtʃ ɪz əʊld", bases: [{ word: "This", base: "this" }, { word: "church", base: "church" }, { word: "is", base: "be" }, { word: "old", base: "old" }] }
+      - { target: "I go to church.", ipa: "aɪ ɡəʊ tə tʃɜːtʃ", bases: [{ word: "I", base: "I" }, { word: "go", base: "go" }, { word: "to", base: "to" }, { word: "church", base: "church" }] }
+  - id: "en-2214"
+    target: "gurdwara"
+    pos: "noun"
+    tags: ["worship"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The gurdwara is clean.", bases: [{ word: "The", base: "the" }, { word: "gurdwara", base: "gurdwara" }, { word: "is", base: "be" }, { word: "clean", base: "clean" }] }
+      - { target: "Visit the gurdwara.", bases: [{ word: "Visit", base: "visit" }, { word: "the", base: "the" }, { word: "gurdwara", base: "gurdwara" }] }
+  - id: "en-2215"
+    target: "college"
+    ipa: "ˈkɒlɪdʒ"
+    pos: "noun"
+    tags: ["learning"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am in college.", ipa: "aɪ æm ɪn ˈkɒlɪdʒ", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "in", base: "in" }, { word: "college", base: "college" }] }
+      - { target: "My college is big.", ipa: "maɪ ˈkɒlɪdʒ ɪz bɪɡ", bases: [{ word: "My", base: "my" }, { word: "college", base: "college" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2216"
+    target: "university"
+    ipa: "junɪˈvɜːsəti"
+    pos: "noun"
+    tags: ["learning"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This university is new.", ipa: "ðɪs junɪˈvɜːsəti ɪz njuː", bases: [{ word: "This", base: "this" }, { word: "university", base: "university" }, { word: "is", base: "be" }, { word: "new", base: "new" }] }
+      - { target: "My son is at university.", ipa: "maɪ sʌn ɪz æt junɪˈvɜːsəti", bases: [{ word: "My", base: "my" }, { word: "son", base: "son" }, { word: "is", base: "be" }, { word: "at", base: "at" }, { word: "university", base: "university" }] }
+  - id: "en-2217"
+    target: "restaurant"
+    ipa: "ˈɹɛstəɹɒnt"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "We eat at the restaurant.", ipa: "wiː iːt æt ðə ˈɹɛstəɹɒnt", bases: [{ word: "We", base: "we" }, { word: "eat", base: "eat" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "restaurant", base: "restaurant" }] }
+      - { target: "The restaurant is open.", ipa: "ðə ˈɹɛstəɹɒnt ɪz ˈəʊpən", bases: [{ word: "The", base: "the" }, { word: "restaurant", base: "restaurant" }, { word: "is", base: "be" }, { word: "open", base: "open" }] }
+  - id: "en-2218"
+    target: "hotel"
+    ipa: "həʊˈtɛl"
+    pos: "noun"
+    tags: ["stay"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I stay in a hotel.", ipa: "aɪ steɪ ɪn ə həʊˈtɛl", bases: [{ word: "I", base: "I" }, { word: "stay", base: "stay" }, { word: "in", base: "in" }, { word: "a", base: "a" }, { word: "hotel", base: "hotel" }] }
+      - { target: "This hotel is very clean.", ipa: "ðɪs həʊˈtɛl ɪz ˈvɛɹi kliːn", bases: [{ word: "This", base: "this" }, { word: "hotel", base: "hotel" }, { word: "is", base: "be" }, { word: "very", base: "very" }, { word: "clean", base: "clean" }] }
+  - id: "en-2219"
+    target: "cinema"
+    ipa: "ˈsɪnɪmə"
+    pos: "noun"
+    tags: ["leisure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "We go to the cinema.", ipa: "wiː ɡəʊ tə ðə ˈsɪnɪmə", bases: [{ word: "We", base: "we" }, { word: "go", base: "go" }, { word: "to", base: "to" }, { word: "the", base: "the" }, { word: "cinema", base: "cinema" }] }
+      - { target: "The cinema is near.", ipa: "ðə ˈsɪnɪmə ɪz nɪə", bases: [{ word: "The", base: "the" }, { word: "cinema", base: "cinema" }, { word: "is", base: "be" }, { word: "near", base: "near" }] }
+  - id: "en-2220"
+    target: "theatre"
+    ipa: "ˈθiːətə"
+    pos: "noun"
+    tags: ["leisure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I like the theatre.", ipa: "aɪ laɪk ðə ˈθiːətə", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "the", base: "the" }, { word: "theatre", base: "theatre" }] }
+      - { target: "This theatre is old.", ipa: "ðɪs ˈθiːətə ɪz əʊld", bases: [{ word: "This", base: "this" }, { word: "theatre", base: "theatre" }, { word: "is", base: "be" }, { word: "old", base: "old" }] }
+  - id: "en-2221"
+    target: "museum"
+    ipa: "mjuːˈziːəm"
+    pos: "noun"
+    tags: ["learning"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The museum is open.", ipa: "ðə mjuːˈziːəm ɪz ˈəʊpən", bases: [{ word: "The", base: "the" }, { word: "museum", base: "museum" }, { word: "is", base: "be" }, { word: "open", base: "open" }] }
+      - { target: "Visit the museum.", ipa: "ˈvɪzɪt ðə mjuːˈziːəm", bases: [{ word: "Visit", base: "visit" }, { word: "the", base: "the" }, { word: "museum", base: "museum" }] }
+  - id: "en-2222"
+    target: "airport"
+    ipa: "ˈɛəpɔːt"
+    pos: "noun"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The airport is far.", ipa: "ði ˈɛəpɔːt ɪz fɑː", bases: [{ word: "The", base: "the" }, { word: "airport", base: "airport" }, { word: "is", base: "be" }, { word: "far", base: "far" }] }
+      - { target: "I go to the airport.", ipa: "aɪ ɡəʊ tə ði ˈɛəpɔːt", bases: [{ word: "I", base: "I" }, { word: "go", base: "go" }, { word: "to", base: "to" }, { word: "the", base: "the" }, { word: "airport", base: "airport" }] }
+  - id: "en-2223"
+    target: "mall"
+    ipa: "mɔːl"
+    pos: "noun"
+    tags: ["shopping"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I go to the mall.", ipa: "aɪ ɡəʊ tə ðə mɔːl", bases: [{ word: "I", base: "I" }, { word: "go", base: "go" }, { word: "to", base: "to" }, { word: "the", base: "the" }, { word: "mall", base: "mall" }] }
+      - { target: "The mall is big.", ipa: "ðə mɔːl ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "mall", base: "mall" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2224"
+    target: "pharmacy"
+    ipa: "ˈfɑːməsi"
+    pos: "noun"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The pharmacy is near.", ipa: "ðə ˈfɑːməsi ɪz nɪə", bases: [{ word: "The", base: "the" }, { word: "pharmacy", base: "pharmacy" }, { word: "is", base: "be" }, { word: "near", base: "near" }] }
+      - { target: "Buy medicine at the pharmacy.", ipa: "baɪ ˈmɛdɪsɪn æt ðə ˈfɑːməsi", bases: [{ word: "Buy", base: "buy" }, { word: "medicine", base: "medicine" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "pharmacy", base: "pharmacy" }] }
+  - id: "en-2225"
+    target: "factory"
+    ipa: "ˈfæktəɹi"
+    pos: "noun"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The factory is big.", ipa: "ðə ˈfæktəɹi ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "factory", base: "factory" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "My father works at a factory.", ipa: "maɪ ˈfɑːðə wɜːks æt ə ˈfæktəɹi", bases: [{ word: "My", base: "my" }, { word: "father", base: "father" }, { word: "works", base: "work" }, { word: "at", base: "at" }, { word: "a", base: "a" }, { word: "factory", base: "factory" }] }
+  - id: "en-2226"
+    target: "farm"
+    ipa: "fɑːm"
+    pos: "noun"
+    tags: ["land"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Our farm is green.", ipa: "ˈaʊə fɑːm ɪz ɡɹiːn", bases: [{ word: "Our", base: "we" }, { word: "farm", base: "farm" }, { word: "is", base: "be" }, { word: "green", base: "green" }] }
+      - { target: "The farm is big.", ipa: "ðə fɑːm ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "farm", base: "farm" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2227"
+    target: "field"
+    ipa: "fiːld"
+    pos: "noun"
+    tags: ["land"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The field is green.", ipa: "ðə fiːld ɪz ɡɹiːn", bases: [{ word: "The", base: "the" }, { word: "field", base: "field" }, { word: "is", base: "be" }, { word: "green", base: "green" }] }
+      - { target: "Play in the field.", ipa: "pleɪ ɪn ðə fiːld", bases: [{ word: "Play", base: "play" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "field", base: "field" }] }
+  - id: "en-2228"
+    target: "river"
+    ipa: "ˈɹɪvə"
+    pos: "noun"
+    tags: ["water"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The river is long.", ipa: "ðə ˈɹɪvə ɪz lɒŋ", bases: [{ word: "The", base: "the" }, { word: "river", base: "river" }, { word: "is", base: "be" }, { word: "long", base: "long" }] }
+      - { target: "I swim in the river.", ipa: "aɪ swɪm ɪn ðə ˈɹɪvə", bases: [{ word: "I", base: "I" }, { word: "swim", base: "swim" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "river", base: "river" }] }
+  - id: "en-2229"
+    target: "sea"
+    ipa: "siː"
+    pos: "noun"
+    tags: ["water"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The sea is blue.", ipa: "ðə siː ɪz bluː", bases: [{ word: "The", base: "the" }, { word: "sea", base: "sea" }, { word: "is", base: "be" }, { word: "blue", base: "blue" }] }
+      - { target: "I like the sea.", ipa: "aɪ laɪk ðə siː", bases: [{ word: "I", base: "I" }, { word: "like", base: "like" }, { word: "the", base: "the" }, { word: "sea", base: "sea" }] }
+  - id: "en-2230"
+    target: "lake"
+    ipa: "leɪk"
+    pos: "noun"
+    tags: ["water"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The lake is cold.", ipa: "ðə leɪk ɪz kəʊld", bases: [{ word: "The", base: "the" }, { word: "lake", base: "lake" }, { word: "is", base: "be" }, { word: "cold", base: "cold" }] }
+      - { target: "We swim in the lake.", ipa: "wiː swɪm ɪn ðə leɪk", bases: [{ word: "We", base: "we" }, { word: "swim", base: "swim" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "lake", base: "lake" }] }
+  - id: "en-2231"
+    target: "hill"
+    ipa: "hɪl"
+    pos: "noun"
+    tags: ["land"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This hill is high.", ipa: "ðɪs hɪl ɪz haɪ", bases: [{ word: "This", base: "this" }, { word: "hill", base: "hill" }, { word: "is", base: "be" }, { word: "high", base: "high" }] }
+      - { target: "I walk up the hill.", ipa: "aɪ wɔːk ʌp ðə hɪl", bases: [{ word: "I", base: "I" }, { word: "walk", base: "walk" }, { word: "up", base: "up" }, { word: "the", base: "the" }, { word: "hill", base: "hill" }] }
+  - id: "en-2232"
+    target: "mountain"
+    ipa: "ˈmaʊntɪn"
+    pos: "noun"
+    tags: ["land"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The mountain is very high.", ipa: "ðə ˈmaʊntɪn ɪz ˈvɛɹi haɪ", bases: [{ word: "The", base: "the" }, { word: "mountain", base: "mountain" }, { word: "is", base: "be" }, { word: "very", base: "very" }, { word: "high", base: "high" }] }
+      - { target: "I see a mountain.", ipa: "aɪ siː ə ˈmaʊntɪn", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "a", base: "a" }, { word: "mountain", base: "mountain" }] }
+  - id: "en-2233"
+    target: "forest"
+    ipa: "ˈfɒɹɪst"
+    pos: "noun"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The forest is green.", ipa: "ðə ˈfɒɹɪst ɪz ɡɹiːn", bases: [{ word: "The", base: "the" }, { word: "forest", base: "forest" }, { word: "is", base: "be" }, { word: "green", base: "green" }] }
+      - { target: "I walk in the forest.", ipa: "aɪ wɔːk ɪn ðə ˈfɒɹɪst", bases: [{ word: "I", base: "I" }, { word: "walk", base: "walk" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "forest", base: "forest" }] }
+  - id: "en-2234"
+    target: "beach"
+    ipa: "biːtʃ"
+    pos: "noun"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The beach is clean.", ipa: "ðə biːtʃ ɪz kliːn", bases: [{ word: "The", base: "the" }, { word: "beach", base: "beach" }, { word: "is", base: "be" }, { word: "clean", base: "clean" }] }
+      - { target: "We play at the beach.", ipa: "wiː pleɪ æt ðə biːtʃ", bases: [{ word: "We", base: "we" }, { word: "play", base: "play" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "beach", base: "beach" }] }
+  - id: "en-2235"
+    target: "island"
+    ipa: "ˈaɪlənd"
+    pos: "noun"
+    tags: ["nature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This island is small.", ipa: "ðɪs ˈaɪlənd ɪz smɔːl", bases: [{ word: "This", base: "this" }, { word: "island", base: "island" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+      - { target: "I visit an island.", ipa: "aɪ ˈvɪzɪt ən ˈaɪlənd", bases: [{ word: "I", base: "I" }, { word: "visit", base: "visit" }, { word: "an", base: "a" }, { word: "island", base: "island" }] }
+  - id: "en-2236"
+    target: "bridge"
+    ipa: "bɹɪdʒ"
+    picture: "🌉"
+    pos: "noun"
+    tags: ["transport"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The bridge is long.", ipa: "ðə bɹɪdʒ ɪz lɒŋ", bases: [{ word: "The", base: "the" }, { word: "bridge", base: "bridge" }, { word: "is", base: "be" }, { word: "long", base: "long" }] }
+      - { target: "Walk on the bridge.", ipa: "wɔːk ɒn ðə bɹɪdʒ", bases: [{ word: "Walk", base: "walk" }, { word: "on", base: "on" }, { word: "the", base: "the" }, { word: "bridge", base: "bridge" }] }
+  - id: "en-2237"
+    target: "building"
+    ipa: "ˈbɪldɪŋ"
+    pos: "noun"
+    tags: ["town"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This building is big.", ipa: "ðɪs ˈbɪldɪŋ ɪz bɪɡ", bases: [{ word: "This", base: "this" }, { word: "building", base: "building" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "The building is old.", ipa: "ðə ˈbɪldɪŋ ɪz əʊld", bases: [{ word: "The", base: "the" }, { word: "building", base: "building" }, { word: "is", base: "be" }, { word: "old", base: "old" }] }
+  - id: "en-2238"
+    target: "playground"
+    ipa: "ˈpleɪɡɹaʊnd"
+    pos: "noun"
+    tags: ["leisure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Children play in the playground.", ipa: "ˈtʃɪldɹən pleɪ ɪn ðə ˈpleɪɡɹaʊnd", bases: [{ word: "Children", base: "child" }, { word: "play", base: "play" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "playground", base: "playground" }] }
+      - { target: "The playground is big.", ipa: "ðə ˈpleɪɡɹaʊnd ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "playground", base: "playground" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-2239"
+    target: "zoo"
+    ipa: "zuː"
+    pos: "noun"
+    tags: ["leisure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "We visit the zoo.", ipa: "wiː ˈvɪzɪt ðə zuː", bases: [{ word: "We", base: "we" }, { word: "visit", base: "visit" }, { word: "the", base: "the" }, { word: "zoo", base: "zoo" }] }
+      - { target: "The zoo is far.", ipa: "ðə zuː ɪz fɑː", bases: [{ word: "The", base: "the" }, { word: "zoo", base: "zoo" }, { word: "is", base: "be" }, { word: "far", base: "far" }] }
+  - id: "en-2240"
+    target: "court"
+    ipa: "kɔːt"
+    pos: "noun"
+    tags: ["law"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The court is big.", ipa: "ðə kɔːt ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "court", base: "court" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "I go to court.", ipa: "aɪ ɡəʊ tə kɔːt", bases: [{ word: "I", base: "I" }, { word: "go", base: "go" }, { word: "to", base: "to" }, { word: "court", base: "court" }] }
+  - id: "en-2241"
+    target: "stadium"
+    ipa: "ˈsteɪdiəm"
+    pos: "noun"
+    tags: ["leisure"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The stadium is big.", ipa: "ðə ˈsteɪdiəm ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "stadium", base: "stadium" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "We play cricket at the stadium.", ipa: "wiː pleɪ ˈkɹɪkɪt æt ðə ˈsteɪdiəm", bases: [{ word: "We", base: "we" }, { word: "play", base: "play" }, { word: "cricket", base: "cricket" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "stadium", base: "stadium" }] }
+  - id: "en-2242"
+    target: "hostel"
+    ipa: "ˈhɒstəl"
+    pos: "noun"
+    tags: ["stay"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I live in a hostel.", ipa: "aɪ lɪv ɪn ə ˈhɒstəl", bases: [{ word: "I", base: "I" }, { word: "live", base: "live" }, { word: "in", base: "in" }, { word: "a", base: "a" }, { word: "hostel", base: "hostel" }] }
+      - { target: "This hostel is clean.", ipa: "ðɪs ˈhɒstəl ɪz kliːn", bases: [{ word: "This", base: "this" }, { word: "hostel", base: "hostel" }, { word: "is", base: "be" }, { word: "clean", base: "clean" }] }

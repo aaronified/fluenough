@@ -1,0 +1,453 @@
+# English describing words: adjectives in opposite pairs, such as new and old,
+# hot and cold, full and empty, happy and sad, and the words for how a person
+# feels or looks. Each card's IPA is its Wiktionary broad form; a sentence's is
+# its words' forms joined.
+schema: 1
+id: "en-describing"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "describing"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-1001"
+    target: "new"
+    ipa: "njuː"
+    pos: "adj"
+    tags: ["size-age"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is a new book.", ipa: "ðɪs ɪz ə njuː bʊk", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "new", base: "new" }, { word: "book", base: "book" }] }
+      - { target: "I have a new phone.", ipa: "aɪ hæv ə njuː fəʊn", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "new", base: "new" }, { word: "phone", base: "phone" }] }
+  - id: "en-1002"
+    target: "old"
+    ipa: "əʊld"
+    pos: "adj"
+    tags: ["size-age"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "He is an old man.", ipa: "hiː ɪz ən əʊld mæn", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "an", base: "a" }, { word: "old", base: "old" }, { word: "man", base: "man" }] }
+      - { target: "This house is old.", ipa: "ðɪs haʊs ɪz əʊld", bases: [{ word: "This", base: "this" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "old", base: "old" }] }
+  - id: "en-1003"
+    target: "young"
+    ipa: "jʌŋ"
+    pos: "adj"
+    tags: ["size-age"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "She is young.", ipa: "ʃiː ɪz jʌŋ", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "young", base: "young" }] }
+      - { target: "My brother is young.", ipa: "maɪ ˈbɹʌðə ɪz jʌŋ", bases: [{ word: "My", base: "I" }, { word: "brother", base: "brother" }, { word: "is", base: "be" }, { word: "young", base: "young" }] }
+  - id: "en-1004"
+    target: "long"
+    ipa: "lɒŋ"
+    pos: "adj"
+    tags: ["size-age"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The road is long.", ipa: "ðə ɹəʊd ɪz lɒŋ", bases: [{ word: "The", base: "the" }, { word: "road", base: "road" }, { word: "is", base: "be" }, { word: "long", base: "long" }] }
+      - { target: "It is a long day.", ipa: "ɪt ɪz ə lɒŋ deɪ", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "long", base: "long" }, { word: "day", base: "day" }] }
+  - id: "en-1005"
+    target: "short"
+    ipa: "ʃɔːt"
+    pos: "adj"
+    tags: ["size-age"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The line is short.", ipa: "ðə laɪn ɪz ʃɔːt", bases: [{ word: "The", base: "the" }, { word: "line", base: "line" }, { word: "is", base: "be" }, { word: "short", base: "short" }] }
+      - { target: "He is short.", ipa: "hiː ɪz ʃɔːt", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "short", base: "short" }] }
+  - id: "en-1006"
+    target: "tall"
+    ipa: "tɔːl"
+    pos: "adj"
+    tags: ["size-age"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My father is tall.", ipa: "maɪ ˈfɑːðə ɪz tɔːl", bases: [{ word: "My", base: "I" }, { word: "father", base: "father" }, { word: "is", base: "be" }, { word: "tall", base: "tall" }] }
+      - { target: "That tree is tall.", ipa: "ðæt tɹiː ɪz tɔːl", bases: [{ word: "That", base: "that" }, { word: "tree", base: "tree" }, { word: "is", base: "be" }, { word: "tall", base: "tall" }] }
+  - id: "en-1007"
+    target: "hot"
+    ipa: "hɒt"
+    pos: "adj"
+    tags: ["temperature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The tea is hot.", ipa: "ðə tiː ɪz hɒt", bases: [{ word: "The", base: "the" }, { word: "tea", base: "tea" }, { word: "is", base: "be" }, { word: "hot", base: "hot" }] }
+      - { target: "It is very hot today.", ipa: "ɪt ɪz ˈvɛɹi hɒt tʊˈdeɪ", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "very", base: "very" }, { word: "hot", base: "hot" }, { word: "today", base: "today" }] }
+  - id: "en-1008"
+    target: "cold"
+    ipa: "kəʊld"
+    pos: "adj"
+    tags: ["temperature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The water is cold.", ipa: "ðə ˈwɔːtə ɪz kəʊld", bases: [{ word: "The", base: "the" }, { word: "water", base: "water" }, { word: "is", base: "be" }, { word: "cold", base: "cold" }] }
+      - { target: "I feel cold.", ipa: "aɪ fiːl kəʊld", bases: [{ word: "I", base: "I" }, { word: "feel", base: "feel" }, { word: "cold", base: "cold" }] }
+  - id: "en-1009"
+    target: "warm"
+    ipa: "wɔːm"
+    pos: "adj"
+    tags: ["temperature"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The room is warm.", ipa: "ðə ɹʊm ɪz wɔːm", bases: [{ word: "The", base: "the" }, { word: "room", base: "room" }, { word: "is", base: "be" }, { word: "warm", base: "warm" }] }
+      - { target: "Warm milk, please.", ipa: "wɔːm mɪlk pliːz", bases: [{ word: "Warm", base: "warm" }, { word: "milk", base: "milk" }, { word: "please", base: "please" }] }
+  - id: "en-1010"
+    target: "clean"
+    ipa: "kliːn"
+    pos: "adj"
+    tags: ["state"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The plate is clean.", ipa: "ðə pleɪt ɪz kliːn", bases: [{ word: "The", base: "the" }, { word: "plate", base: "plate" }, { word: "is", base: "be" }, { word: "clean", base: "clean" }] }
+      - { target: "Keep it clean.", ipa: "kiːp ɪt kliːn", bases: [{ word: "Keep", base: "keep" }, { word: "it", base: "it" }, { word: "clean", base: "clean" }] }
+  - id: "en-1011"
+    target: "dirty"
+    ipa: "ˈdɜːti"
+    pos: "adj"
+    tags: ["state"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My hands are dirty.", ipa: "maɪ hændz ɑː ˈdɜːti", bases: [{ word: "My", base: "I" }, { word: "hands", base: "hand" }, { word: "are", base: "be" }, { word: "dirty", base: "dirty" }] }
+      - { target: "The floor is dirty.", ipa: "ðə flɔː ɪz ˈdɜːti", bases: [{ word: "The", base: "the" }, { word: "floor", base: "floor" }, { word: "is", base: "be" }, { word: "dirty", base: "dirty" }] }
+  - id: "en-1012"
+    target: "full"
+    ipa: "fʊl"
+    pos: "adj"
+    tags: ["state"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The bag is full.", ipa: "ðə bæɡ ɪz fʊl", bases: [{ word: "The", base: "the" }, { word: "bag", base: "bag" }, { word: "is", base: "be" }, { word: "full", base: "full" }] }
+      - { target: "I am full.", ipa: "aɪ æm fʊl", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "full", base: "full" }] }
+  - id: "en-1013"
+    target: "empty"
+    ipa: "ˈɛmpti"
+    pos: "adj"
+    tags: ["state"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The cup is empty.", ipa: "ðə kʌp ɪz ˈɛmpti", bases: [{ word: "The", base: "the" }, { word: "cup", base: "cup" }, { word: "is", base: "be" }, { word: "empty", base: "empty" }] }
+      - { target: "The room is empty.", ipa: "ðə ɹʊm ɪz ˈɛmpti", bases: [{ word: "The", base: "the" }, { word: "room", base: "room" }, { word: "is", base: "be" }, { word: "empty", base: "empty" }] }
+  - id: "en-1014"
+    target: "heavy"
+    ipa: "ˈhɛvi"
+    pos: "adj"
+    tags: ["weight"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This box is heavy.", ipa: "ðɪs bɒks ɪz ˈhɛvi", bases: [{ word: "This", base: "this" }, { word: "box", base: "box" }, { word: "is", base: "be" }, { word: "heavy", base: "heavy" }] }
+      - { target: "The bag is heavy.", ipa: "ðə bæɡ ɪz ˈhɛvi", bases: [{ word: "The", base: "the" }, { word: "bag", base: "bag" }, { word: "is", base: "be" }, { word: "heavy", base: "heavy" }] }
+  - id: "en-1015"
+    target: "light"
+    ipa: "laɪt"
+    pos: "adj"
+    tags: ["weight"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This bag is light.", ipa: "ðɪs bæɡ ɪz laɪt", bases: [{ word: "This", base: "this" }, { word: "bag", base: "bag" }, { word: "is", base: "be" }, { word: "light", base: "light" }] }
+      - { target: "The light is on.", ipa: "ðə laɪt ɪz ɒn", bases: [{ word: "The", base: "the" }, { word: "light", base: "light" }, { word: "is", base: "be" }, { word: "on", base: "on" }] }
+  - id: "en-1016"
+    target: "fast"
+    ipa: "fɑːst"
+    pos: "adj"
+    tags: ["speed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The train is fast.", ipa: "ðə tɹeɪn ɪz fɑːst", bases: [{ word: "The", base: "the" }, { word: "train", base: "train" }, { word: "is", base: "be" }, { word: "fast", base: "fast" }] }
+      - { target: "He runs fast.", ipa: "hiː ɹʌnz fɑːst", bases: [{ word: "He", base: "he" }, { word: "runs", base: "run" }, { word: "fast", base: "fast" }] }
+  - id: "en-1017"
+    target: "slow"
+    ipa: "sləʊ"
+    pos: "adj"
+    tags: ["speed"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The bus is slow.", ipa: "ðə bʌs ɪz sləʊ", bases: [{ word: "The", base: "the" }, { word: "bus", base: "bus" }, { word: "is", base: "be" }, { word: "slow", base: "slow" }] }
+      - { target: "My watch is slow.", ipa: "maɪ wɒtʃ ɪz sləʊ", bases: [{ word: "My", base: "I" }, { word: "watch", base: "watch" }, { word: "is", base: "be" }, { word: "slow", base: "slow" }] }
+  - id: "en-1018"
+    target: "easy"
+    ipa: "ˈiːzi"
+    pos: "adj"
+    tags: ["difficulty"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is easy.", ipa: "ðɪs ɪz ˈiːzi", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "easy", base: "easy" }] }
+      - { target: "The test is easy.", ipa: "ðə tɛst ɪz ˈiːzi", bases: [{ word: "The", base: "the" }, { word: "test", base: "test" }, { word: "is", base: "be" }, { word: "easy", base: "easy" }] }
+  - id: "en-1019"
+    target: "difficult"
+    ipa: "ˈdɪfɪkəlt"
+    pos: "adj"
+    tags: ["difficulty"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is difficult.", ipa: "ðɪs ɪz ˈdɪfɪkəlt", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "difficult", base: "difficult" }] }
+      - { target: "English is difficult.", ipa: "ˈɪŋɡlɪʃ ɪz ˈdɪfɪkəlt", bases: [{ word: "English", base: "English" }, { word: "is", base: "be" }, { word: "difficult", base: "difficult" }] }
+  - id: "en-1020"
+    target: "cheap"
+    ipa: "tʃiːp"
+    pos: "adj"
+    tags: ["price"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The shirt is cheap.", ipa: "ðə ʃɜːt ɪz tʃiːp", bases: [{ word: "The", base: "the" }, { word: "shirt", base: "shirt" }, { word: "is", base: "be" }, { word: "cheap", base: "cheap" }] }
+      - { target: "Rice is cheap.", ipa: "ɹaɪs ɪz tʃiːp", bases: [{ word: "Rice", base: "rice" }, { word: "is", base: "be" }, { word: "cheap", base: "cheap" }] }
+  - id: "en-1021"
+    target: "expensive"
+    ipa: "ɪkˈspɛnsɪv"
+    pos: "adj"
+    tags: ["price"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The car is expensive.", ipa: "ðə kɑː ɪz ɪkˈspɛnsɪv", bases: [{ word: "The", base: "the" }, { word: "car", base: "car" }, { word: "is", base: "be" }, { word: "expensive", base: "expensive" }] }
+      - { target: "This shop is expensive.", ipa: "ðɪs ʃɒp ɪz ɪkˈspɛnsɪv", bases: [{ word: "This", base: "this" }, { word: "shop", base: "shop" }, { word: "is", base: "be" }, { word: "expensive", base: "expensive" }] }
+  - id: "en-1022"
+    target: "happy"
+    ipa: "ˈhæpi"
+    pos: "adj"
+    tags: ["feeling"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am happy.", ipa: "aɪ æm ˈhæpi", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "happy", base: "happy" }] }
+      - { target: "She is happy here.", ipa: "ʃiː ɪz ˈhæpi hɪə", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "happy", base: "happy" }, { word: "here", base: "here" }] }
+  - id: "en-1023"
+    target: "sad"
+    ipa: "sæd"
+    pos: "adj"
+    tags: ["feeling"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "He is sad.", ipa: "hiː ɪz sæd", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "sad", base: "sad" }] }
+      - { target: "Why are you sad?", ipa: "waɪ ɑː juː sæd", bases: [{ word: "Why", base: "why" }, { word: "are", base: "be" }, { word: "you", base: "you" }, { word: "sad", base: "sad" }] }
+  - id: "en-1024"
+    target: "angry"
+    ipa: "ˈæŋɡɹi"
+    pos: "adj"
+    tags: ["feeling"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Do not be angry.", ipa: "duː nɒt biː ˈæŋɡɹi", bases: [{ word: "Do", base: "do" }, { word: "not", base: "not" }, { word: "be", base: "be" }, { word: "angry", base: "angry" }] }
+      - { target: "He is angry with me.", ipa: "hiː ɪz ˈæŋɡɹi wɪð miː", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "angry", base: "angry" }, { word: "with", base: "with" }, { word: "me", base: "I" }] }
+  - id: "en-1025"
+    target: "tired"
+    ipa: "ˈtaɪəd"
+    pos: "adj"
+    tags: ["feeling"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am tired.", ipa: "aɪ æm ˈtaɪəd", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "tired", base: "tired" }] }
+      - { target: "We are tired.", ipa: "wiː ɑː ˈtaɪəd", bases: [{ word: "We", base: "we" }, { word: "are", base: "be" }, { word: "tired", base: "tired" }] }
+  - id: "en-1026"
+    target: "hungry"
+    ipa: "ˈhʌŋɡɹi"
+    pos: "adj"
+    tags: ["feeling"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am hungry.", ipa: "aɪ æm ˈhʌŋɡɹi", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "hungry", base: "hungry" }] }
+      - { target: "Are you hungry?", ipa: "ɑː juː ˈhʌŋɡɹi", bases: [{ word: "Are", base: "be" }, { word: "you", base: "you" }, { word: "hungry", base: "hungry" }] }
+  - id: "en-1027"
+    target: "thirsty"
+    ipa: "ˈθɜːsti"
+    pos: "adj"
+    tags: ["feeling"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am thirsty.", ipa: "aɪ æm ˈθɜːsti", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "thirsty", base: "thirsty" }] }
+      - { target: "The dog is thirsty.", ipa: "ðə dɒɡ ɪz ˈθɜːsti", bases: [{ word: "The", base: "the" }, { word: "dog", base: "dog" }, { word: "is", base: "be" }, { word: "thirsty", base: "thirsty" }] }
+  - id: "en-1028"
+    target: "beautiful"
+    ipa: "ˈbjuːtɪfəl"
+    pos: "adj"
+    tags: ["looks"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is beautiful.", ipa: "ðɪs ɪz ˈbjuːtɪfəl", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "beautiful", base: "beautiful" }] }
+      - { target: "She is beautiful.", ipa: "ʃiː ɪz ˈbjuːtɪfəl", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "beautiful", base: "beautiful" }] }
+  - id: "en-1029"
+    target: "ugly"
+    ipa: "ˈʌɡli"
+    pos: "adj"
+    tags: ["looks"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "That picture is ugly.", ipa: "ðæt ˈpɪktʃə ɪz ˈʌɡli", bases: [{ word: "That", base: "that" }, { word: "picture", base: "picture" }, { word: "is", base: "be" }, { word: "ugly", base: "ugly" }] }
+      - { target: "The room is ugly.", ipa: "ðə ɹʊm ɪz ˈʌɡli", bases: [{ word: "The", base: "the" }, { word: "room", base: "room" }, { word: "is", base: "be" }, { word: "ugly", base: "ugly" }] }
+  - id: "en-1030"
+    target: "strong"
+    ipa: "stɹɒŋ"
+    pos: "adj"
+    tags: ["strength"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "He is strong.", ipa: "hiː ɪz stɹɒŋ", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "strong", base: "strong" }] }
+      - { target: "This tea is strong.", ipa: "ðɪs tiː ɪz stɹɒŋ", bases: [{ word: "This", base: "this" }, { word: "tea", base: "tea" }, { word: "is", base: "be" }, { word: "strong", base: "strong" }] }
+  - id: "en-1031"
+    target: "weak"
+    ipa: "wiːk"
+    pos: "adj"
+    tags: ["strength"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am weak.", ipa: "aɪ æm wiːk", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "weak", base: "weak" }] }
+      - { target: "The light is weak.", ipa: "ðə laɪt ɪz wiːk", bases: [{ word: "The", base: "the" }, { word: "light", base: "light" }, { word: "is", base: "be" }, { word: "weak", base: "weak" }] }
+  - id: "en-1032"
+    target: "rich"
+    ipa: "ɹɪtʃ"
+    pos: "adj"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "He is rich.", ipa: "hiː ɪz ɹɪtʃ", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "rich", base: "rich" }] }
+      - { target: "This food is rich.", ipa: "ðɪs fuːd ɪz ɹɪtʃ", bases: [{ word: "This", base: "this" }, { word: "food", base: "food" }, { word: "is", base: "be" }, { word: "rich", base: "rich" }] }
+  - id: "en-1033"
+    target: "poor"
+    ipa: "pɔː"
+    pos: "adj"
+    tags: ["money"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The family is poor.", ipa: "ðə ˈfæmɪli ɪz pɔː", bases: [{ word: "The", base: "the" }, { word: "family", base: "family" }, { word: "is", base: "be" }, { word: "poor", base: "poor" }] }
+      - { target: "Poor child!", ipa: "pɔː tʃaɪld", bases: [{ word: "Poor", base: "poor" }, { word: "child", base: "child" }] }
+  - id: "en-1034"
+    target: "sick"
+    ipa: "sɪk"
+    pos: "adj"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am sick.", ipa: "aɪ æm sɪk", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "sick", base: "sick" }] }
+      - { target: "My child is sick.", ipa: "maɪ tʃaɪld ɪz sɪk", bases: [{ word: "My", base: "I" }, { word: "child", base: "child" }, { word: "is", base: "be" }, { word: "sick", base: "sick" }] }
+  - id: "en-1035"
+    target: "healthy"
+    ipa: "ˈhɛlθi"
+    pos: "adj"
+    tags: ["health"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "She is healthy.", ipa: "ʃiː ɪz ˈhɛlθi", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "healthy", base: "healthy" }] }
+      - { target: "Eat healthy food.", ipa: "iːt ˈhɛlθi fuːd", bases: [{ word: "Eat", base: "eat" }, { word: "healthy", base: "healthy" }, { word: "food", base: "food" }] }
+  - id: "en-1036"
+    target: "busy"
+    ipa: "ˈbɪzi"
+    pos: "adj"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am busy now.", ipa: "aɪ æm ˈbɪzi naʊ", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "busy", base: "busy" }, { word: "now", base: "now" }] }
+      - { target: "The shop is busy.", ipa: "ðə ʃɒp ɪz ˈbɪzi", bases: [{ word: "The", base: "the" }, { word: "shop", base: "shop" }, { word: "is", base: "be" }, { word: "busy", base: "busy" }] }
+  - id: "en-1037"
+    target: "free"
+    ipa: "fɹiː"
+    pos: "adj"
+    tags: ["work"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Are you free?", ipa: "ɑː juː fɹiː", bases: [{ word: "Are", base: "be" }, { word: "you", base: "you" }, { word: "free", base: "free" }] }
+      - { target: "Is the food free?", ipa: "ɪz ðə fuːd fɹiː", bases: [{ word: "Is", base: "be" }, { word: "the", base: "the" }, { word: "food", base: "food" }, { word: "free", base: "free" }] }
+  - id: "en-1038"
+    target: "quiet"
+    ipa: "ˈkwaɪət"
+    pos: "adj"
+    tags: ["sound"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Please be quiet.", ipa: "pliːz biː ˈkwaɪət", bases: [{ word: "Please", base: "please" }, { word: "be", base: "be" }, { word: "quiet", base: "quiet" }] }
+      - { target: "The room is quiet.", ipa: "ðə ɹʊm ɪz ˈkwaɪət", bases: [{ word: "The", base: "the" }, { word: "room", base: "room" }, { word: "is", base: "be" }, { word: "quiet", base: "quiet" }] }
+  - id: "en-1039"
+    target: "loud"
+    ipa: "laʊd"
+    pos: "adj"
+    tags: ["sound"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Do not speak loud.", ipa: "duː nɒt spiːk laʊd", bases: [{ word: "Do", base: "do" }, { word: "not", base: "not" }, { word: "speak", base: "speak" }, { word: "loud", base: "loud" }] }
+      - { target: "The music is loud.", ipa: "ðə ˈmjuːzɪk ɪz laʊd", bases: [{ word: "The", base: "the" }, { word: "music", base: "music" }, { word: "is", base: "be" }, { word: "loud", base: "loud" }] }
+  - id: "en-1040"
+    target: "kind"
+    ipa: "kaɪnd"
+    pos: "adj"
+    tags: ["character"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "She is kind.", ipa: "ʃiː ɪz kaɪnd", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "kind", base: "kind" }] }
+      - { target: "That is very kind.", ipa: "ðæt ɪz ˈvɛɹi kaɪnd", bases: [{ word: "That", base: "that" }, { word: "is", base: "be" }, { word: "very", base: "very" }, { word: "kind", base: "kind" }] }

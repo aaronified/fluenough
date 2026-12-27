@@ -1,0 +1,92 @@
+# English words for buying and paying: market, price, money, rupee, change
+# (money back), bill and discount. Each card gives the sound in the learner's
+# script and one teaching point.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary
+# entries; a sentence's is its words' joined, with the weak forms of a, the
+# and to.
+schema: 1
+id: "en-market"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "market"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-1801"
+    target: "market"
+    ipa: "ˈmɑːkɪt"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The market is crowded today.", ipa: "ðə ˈmɑːkɪt ɪz ˈkɹaʊdɪd tʊˈdeɪ", bases: [{ word: "The", base: "the" }, { word: "market", base: "market" }, { word: "is", base: "be" }, { word: "crowded", base: "crowded" }, { word: "today", base: "today" }] }
+      - { target: "Vegetables are cheap in the market.", ipa: "ˈvɛdʒtəbəlz ɑː ˈtʃiːp ɪn ðə ˈmɑːkɪt", bases: [{ word: "Vegetables", base: "vegetable" }, { word: "are", base: "be" }, { word: "cheap", base: "cheap" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "market", base: "market" }] }
+  - id: "en-1802"
+    target: "price"
+    ipa: "pɹaɪs"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "What is the price?", ipa: "wɒt ɪz ðə pɹaɪs", bases: [{ word: "What", base: "what" }, { word: "is", base: "be" }, { word: "the", base: "the" }, { word: "price", base: "price" }] }
+      - { target: "The price of rice is high.", ipa: "ðə pɹaɪs əv ɹaɪs ɪz haɪ", bases: [{ word: "The", base: "the" }, { word: "price", base: "price" }, { word: "of", base: "of" }, { word: "rice", base: "rice" }, { word: "is", base: "be" }, { word: "high", base: "high" }] }
+  - id: "en-1803"
+    target: "money"
+    ipa: "ˈmʌni"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have no money.", ipa: "aɪ hæv nəʊ ˈmʌni", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "no", base: "no" }, { word: "money", base: "money" }] }
+      - { target: "Keep your money safe.", ipa: "kiːp jɔː ˈmʌni ˈseɪf", bases: [{ word: "Keep", base: "keep" }, { word: "your", base: "you" }, { word: "money", base: "money" }, { word: "safe", base: "safe" }] }
+  - id: "en-1804"
+    target: "rupee"
+    ipa: "ˌɹuːˈpiː"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This costs ten rupees.", ipa: "ðɪs ˈkɒsts tɛn ˌɹuːˈpiːz", bases: [{ word: "This", base: "this" }, { word: "costs", base: "cost" }, { word: "ten", base: "ten" }, { word: "rupees", base: "rupee" }] }
+      - { target: "Give me two rupees.", ipa: "ˈɡɪv miː tuː ˌɹuːˈpiːz", bases: [{ word: "Give", base: "give" }, { word: "me", base: "I" }, { word: "two", base: "two" }, { word: "rupees", base: "rupee" }] }
+  - id: "en-1805"
+    target: "change"
+    ipa: "ˈtʃeɪndʒ"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Keep the change.", ipa: "kiːp ðə ˈtʃeɪndʒ", bases: [{ word: "Keep", base: "keep" }, { word: "the", base: "the" }, { word: "change", base: "change" }] }
+      - { target: "Can I have my change?", ipa: "kæn aɪ hæv maɪ ˈtʃeɪndʒ", bases: [{ word: "Can", base: "can" }, { word: "I", base: "I" }, { word: "have", base: "have" }, { word: "my", base: "my" }, { word: "change", base: "change" }] }
+  - id: "en-1806"
+    target: "bill"
+    ipa: "bɪl"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Can I have the bill?", ipa: "kæn aɪ hæv ðə bɪl", bases: [{ word: "Can", base: "can" }, { word: "I", base: "I" }, { word: "have", base: "have" }, { word: "the", base: "the" }, { word: "bill", base: "bill" }] }
+      - { target: "The bill is two hundred rupees.", ipa: "ðə bɪl ɪz tuː ˈhʌndɹəd ˌɹuːˈpiːz", bases: [{ word: "The", base: "the" }, { word: "bill", base: "bill" }, { word: "is", base: "be" }, { word: "two", base: "two" }, { word: "hundred", base: "hundred" }, { word: "rupees", base: "rupee" }] }
+  - id: "en-1807"
+    target: "discount"
+    ipa: "ˈdɪskaʊnt"
+    pos: "noun"
+    tags: ["market"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "There is a ten percent discount.", ipa: "ðɛə ɪz ə tɛn pəˈsɛnt ˈdɪskaʊnt", bases: [{ word: "There", base: "there" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "ten", base: "ten" }, { word: "percent", base: "percent" }, { word: "discount", base: "discount" }] }
+      - { target: "Is there any discount?", ipa: "ɪz ðɛə ˈɛni ˈdɪskaʊnt", bases: [{ word: "Is", base: "be" }, { word: "there", base: "there" }, { word: "any", base: "any" }, { word: "discount", base: "discount" }] }

@@ -1,0 +1,481 @@
+# The order English is taught in, one unit per line, from every language it is
+# taught from: each deck is named by its core id, and a learner from Hindi is
+# taught en-hi-<name> for en-<name> (ADR-0013, ADR-0036). English has no
+# English layer: it is taught from Hindi and from Bengali.
+#
+# The alphabet comes first, unlike the other courses: an English word has no
+# reading in the learner's own script to go by. The three alphabet units are
+# listed in `alphabet`, so a learner who says they read the Latin script skips
+# them and starts at the phrasebook.
+#
+# This is also English's B1 plan (wiki/Deck-Format.md, "The B1 plan"). The
+# units to the A1 mark are written; A2 and B1 are planned and stay so until the
+# owner asks for them. Written by hand, not by tools/gen_planned_paths.py; the
+# theme sizes are that tool's. The plan is wiki/Plan-English-Course.md.
+schema: 1
+kind: "path"
+id: "en-path"
+language: "en"
+description: "English, taught from Hindi and Bengali: the Latin alphabet, then the path to A1; A2 and B1 are planned."
+genders: []
+alphabet: ["en-script-letters", "en-script-capitals", "en-script-reading"]
+units:
+  - ["en-script-letters"]
+  - ["en-script-capitals"]
+  - ["en-script-reading"]
+  - decks: ["en-phrasebook", "en-first-words", "*"]
+    words: 35
+  - decks: ["en-sound-differences", "en-sound-differences-sentences"]
+    words: 0
+    listening_passages:
+      - { id: "sound-differences-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: मिलती-जुलती आवाज़ें", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: কাছাকাছি আওয়াজ" } }
+    reading_passages:
+      - { id: "sound-differences-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: मिलती-जुलती आवाज़ें", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: কাছাকাছি আওয়াজ" } }
+  - decks: ["en-questions", "*"]
+    words: 11
+    listening_passages:
+      - { id: "questions-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: हाँ, नहीं और सवाल", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: হ্যাঁ, না আর প্রশ্ন" } }
+    reading_passages:
+      - { id: "questions-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: हाँ, नहीं और सवाल", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: হ্যাঁ, না আর প্রশ্ন" } }
+  - decks: ["en-pronouns", "*"]
+    words: 33
+    listening_passages:
+      - { id: "pronouns-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: सर्वनाम और लोगों के शब्द", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: সর্বনাম আর মানুষের শব্দ" } }
+    reading_passages:
+      - { id: "pronouns-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: सर्वनाम और लोगों के शब्द", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: সর্বনাম আর মানুষের শব্দ" } }
+  - decks: ["en-grammar-be-and-have", "en-grammar-be-and-have-sentences"]
+    grammar: ["be-and-have"]
+    listening_passages:
+      - { id: "grammar-be-and-have-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: am, is, are, have और has", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: am, is, are, have আর has" } }
+    reading_passages:
+      - { id: "grammar-be-and-have-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: am, is, are, have और has", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: am, is, are, have আর has" } }
+  - decks: ["en-family", "*"]
+    words: 25
+    listening_passages:
+      - { id: "family-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: परिवार", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: পরিবার" } }
+    reading_passages:
+      - { id: "family-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: परिवार", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: পরিবার" } }
+  - decks: ["en-numbers-1-20", "*"]
+    words: 20
+    listening_passages:
+      - { id: "numbers-1-20-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: 1 से 20 तक की गिनती", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: ১ থেকে ২০ পর্যন্ত সংখ্যা" } }
+    reading_passages:
+      - { id: "numbers-1-20-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: 1 से 20 तक की गिनती", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: ১ থেকে ২০ পর্যন্ত সংখ্যা" } }
+  - decks: ["en-grammar-articles", "en-grammar-articles-sentences"]
+    grammar: ["articles"]
+    listening_passages:
+      - { id: "grammar-articles-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: a, an, the और बहुवचन", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: a, an, the আর বহুবচন" } }
+    reading_passages:
+      - { id: "grammar-articles-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: a, an, the और बहुवचन", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: a, an, the আর বহুবচন" } }
+  - decks: ["en-about-me", "*"]
+    words: 7
+    listening_passages:
+      - { id: "about-me-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: अपने बारे में", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: নিজের কথা" } }
+    reading_passages:
+      - { id: "about-me-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: अपने बारे में", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: নিজের কথা" } }
+  - decks: ["en-everyday-verbs", "*"]
+    words: 33
+    listening_passages:
+      - { id: "everyday-verbs-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: रोज़ की क्रियाएँ", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: রোজকার ক্রিয়া" } }
+    reading_passages:
+      - { id: "everyday-verbs-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: रोज़ की क्रियाएँ", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: রোজকার ক্রিয়া" } }
+  - decks: ["en-grammar-present-simple", "en-grammar-present-simple-sentences"]
+    grammar: ["present-simple"]
+    listening_passages:
+      - { id: "grammar-present-simple-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: सामान्य वर्तमान काल", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: সাধারণ বর্তমান কাল" } }
+    reading_passages:
+      - { id: "grammar-present-simple-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: सामान्य वर्तमान काल", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: সাধারণ বর্তমান কাল" } }
+  - decks: ["en-adverbs", "*"]
+    words: 50
+    listening_passages:
+      - { id: "adverbs-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: कब, कितनी बार, कैसे", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: কখন, কতবার, কীভাবে" } }
+    reading_passages:
+      - { id: "adverbs-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: कब, कितनी बार, कैसे", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: কখন, কতবার, কীভাবে" } }
+  - decks: ["en-quantities", "*"]
+    words: 30
+    listening_passages:
+      - { id: "quantities-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: कितना और कितने", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: কতটা আর কয়টা" } }
+    reading_passages:
+      - { id: "quantities-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: कितना और कितने", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: কতটা আর কয়টা" } }
+  - decks: ["en-describing", "*"]
+    words: 40
+    listening_passages:
+      - { id: "describing-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: चीज़ों और भावनाओं का वर्णन", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: জিনিস আর অনুভূতির বর্ণনা" } }
+    reading_passages:
+      - { id: "describing-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: चीज़ों और भावनाओं का वर्णन", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: জিনিস আর অনুভূতির বর্ণনা" } }
+  - decks: ["en-grammar-question-forms", "en-grammar-question-forms-sentences"]
+    grammar: ["question-forms"]
+    listening_passages:
+      - { id: "grammar-question-forms-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: सवाल बनाना", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: প্রশ্ন বানানো" } }
+    reading_passages:
+      - { id: "grammar-question-forms-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: सवाल बनाना", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: প্রশ্ন বানানো" } }
+  - decks: ["en-time", "*"]
+    words: 18
+    listening_passages:
+      - { id: "time-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: समय और दिन", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: সময় আর দিন" } }
+    reading_passages:
+      - { id: "time-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: समय और दिन", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: সময় আর দিন" } }
+  - decks: ["en-location", "*"]
+    words: 14
+    listening_passages:
+      - { id: "location-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: चीज़ें कहाँ हैं", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: জিনিস কোথায় আছে" } }
+    reading_passages:
+      - { id: "location-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: चीज़ें कहाँ हैं", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: জিনিস কোথায় আছে" } }
+  - decks: ["en-more-verbs", "*"]
+    words: 32
+    listening_passages:
+      - { id: "more-verbs-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: और क्रियाएँ", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: আরও ক্রিয়া" } }
+    reading_passages:
+      - { id: "more-verbs-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: और क्रियाएँ", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: আরও ক্রিয়া" } }
+  - decks: ["en-grammar-negation", "en-grammar-negation-sentences"]
+    grammar: ["negation"]
+    listening_passages:
+      - { id: "grammar-negation-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: 'नहीं' वाले वाक्य", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: না-বোধক বাক্য" } }
+    reading_passages:
+      - { id: "grammar-negation-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: 'नहीं' वाले वाक्य", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: না-বোধক বাক্য" } }
+  - decks: ["en-work", "*"]
+    words: 19
+    listening_passages:
+      - { id: "work-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: काम-धंधा", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: কাজকর্ম" } }
+    reading_passages:
+      - { id: "work-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: काम-धंधा", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: কাজকর্ম" } }
+  - decks: ["en-numbers-big", "*"]
+    words: 13
+    listening_passages:
+      - { id: "numbers-big-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: दहाइयाँ और बड़ी संख्याएँ", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: দশক আর বড় সংখ্যা" } }
+    reading_passages:
+      - { id: "numbers-big-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: दहाइयाँ और बड़ी संख्याएँ", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: দশক আর বড় সংখ্যা" } }
+  - decks: ["en-food", "*"]
+    words: 64
+    listening_passages:
+      - { id: "food-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: खाना-पीना", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: খাবার আর পানীয়" } }
+    reading_passages:
+      - { id: "food-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: खाना-पीना", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: খাবার আর পানীয়" } }
+  - decks: ["en-groceries", "*"]
+    words: 16
+    listening_passages:
+      - { id: "groceries-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: राशन", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: মুদিখানা" } }
+    reading_passages:
+      - { id: "groceries-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: राशन", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: মুদিখানা" } }
+  - decks: ["en-market", "*"]
+    words: 7
+    listening_passages:
+      - { id: "market-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: बाज़ार", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: বাজার" } }
+    reading_passages:
+      - { id: "market-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: बाज़ार", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: বাজার" } }
+  - decks: ["en-directions", "*"]
+    words: 12
+    listening_passages:
+      - { id: "directions-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: रास्ता पूछना", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: পথের দিশা" } }
+    reading_passages:
+      - { id: "directions-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: रास्ता पूछना", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: পথের দিশা" } }
+  - decks: ["en-transport", "*"]
+    words: 8
+    listening_passages:
+      - { id: "transport-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: बस, ऑटो, टैक्सी", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: বাস, অটো, ট্যাক্সি" } }
+    reading_passages:
+      - { id: "transport-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: बस, ऑटो, टैक्सी", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: বাস, অটো, ট্যাক্সি" } }
+  - decks: ["en-body", "*"]
+    words: 28
+    listening_passages:
+      - { id: "body-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: शरीर", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: শরীর" } }
+    reading_passages:
+      - { id: "body-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: शरीर", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: শরীর" } }
+  - decks: ["en-places", "*"]
+    words: 42
+    listening_passages:
+      - { id: "places-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: जगहें", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: জায়গা" } }
+    reading_passages:
+      - { id: "places-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: जगहें", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: জায়গা" } }
+  - decks: ["en-things", "*"]
+    words: 39
+    listening_passages:
+      - { id: "things-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: आस-पास की चीज़ें", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: চারপাশের জিনিস" } }
+    reading_passages:
+      - { id: "things-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: आस-पास की चीज़ें", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: চারপাশের জিনিস" } }
+  - decks: ["en-home", "*"]
+    words: 19
+    listening_passages:
+      - { id: "home-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: घर और मोहल्ला", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: বাড়ি আর পাড়া" } }
+    reading_passages:
+      - { id: "home-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: घर और मोहल्ला", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: বাড়ি আর পাড়া" } }
+  - decks: ["en-clothes", "*"]
+    words: 26
+    listening_passages:
+      - { id: "clothes-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: कपड़े और रंग", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: পোশাক আর রং" } }
+    reading_passages:
+      - { id: "clothes-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: कपड़े और रंग", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: পোশাক আর রং" } }
+  - decks: ["en-animals", "*"]
+    words: 30
+    listening_passages:
+      - { id: "animals-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: जानवर", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: পশুপাখি" } }
+    reading_passages:
+      - { id: "animals-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: जानवर", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: পশুপাখি" } }
+    milestone: "A1"
+  - planned: { id: "en-daily-life", theme: "daily-life", words: 8 }
+    listening_passages:
+      - { id: "daily-life-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: एक दिन", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: একটা দিন" } }
+    reading_passages:
+      - { id: "daily-life-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: एक दिन", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: একটা দিন" } }
+  - planned: { id: "en-weather", theme: "weather", words: 45 }
+    listening_passages:
+      - { id: "weather-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: मौसम", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: আবহাওয়া" } }
+    reading_passages:
+      - { id: "weather-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: मौसम", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: আবহাওয়া" } }
+  - planned: { id: "en-calendar", theme: "calendar", words: 15 }
+    listening_passages:
+      - { id: "calendar-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: महीने और साल", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: মাস আর বছর" } }
+    reading_passages:
+      - { id: "calendar-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: महीने और साल", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: মাস আর বছর" } }
+  - planned: { id: "en-grammar-present-continuous", grammar: ["present-continuous"] }
+    listening_passages:
+      - { id: "grammar-present-continuous-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: अभी चल रहा काम", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: এখন চলছে এমন কাজ" } }
+    reading_passages:
+      - { id: "grammar-present-continuous-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: अभी चल रहा काम", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: এখন চলছে এমন কাজ" } }
+  - planned: { id: "en-festivals", theme: "festivals", words: 40 }
+    listening_passages:
+      - { id: "festivals-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: त्योहार", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: উৎসব" } }
+    reading_passages:
+      - { id: "festivals-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: त्योहार", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: উৎসব" } }
+  - planned: { id: "en-shopping", theme: "shopping", words: 55 }
+    listening_passages:
+      - { id: "shopping-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: ख़रीदारी", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: কেনাকাটা" } }
+    reading_passages:
+      - { id: "shopping-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: ख़रीदारी", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: কেনাকাটা" } }
+  - planned: { id: "en-illness", theme: "illness", words: 50 }
+    listening_passages:
+      - { id: "illness-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: बीमारी", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: অসুখ" } }
+    reading_passages:
+      - { id: "illness-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: बीमारी", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: অসুখ" } }
+  - planned: { id: "en-eating-out", theme: "eating-out", words: 9 }
+    listening_passages:
+      - { id: "eating-out-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: बाहर खाना", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: বাইরে খাওয়া" } }
+    reading_passages:
+      - { id: "eating-out-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: बाहर खाना", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: বাইরে খাওয়া" } }
+  - planned: { id: "en-grammar-past-simple", grammar: ["past-simple"] }
+    listening_passages:
+      - { id: "grammar-past-simple-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: भूतकाल", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: অতীত কাল" } }
+    reading_passages:
+      - { id: "grammar-past-simple-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: भूतकाल", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: অতীত কাল" } }
+  - planned: { id: "en-cooking", theme: "cooking", words: 50 }
+    listening_passages:
+      - { id: "cooking-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: खाना पकाना", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: রান্না" } }
+    reading_passages:
+      - { id: "cooking-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: खाना पकाना", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: রান্না" } }
+  - planned: { id: "en-help", theme: "help", words: 6 }
+    listening_passages:
+      - { id: "help-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: मदद माँगना", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: সাহায্য চাওয়া" } }
+    reading_passages:
+      - { id: "help-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: मदद माँगना", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: সাহায্য চাওয়া" } }
+  - planned: { id: "en-school", theme: "school", words: 55 }
+    listening_passages:
+      - { id: "school-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: स्कूल", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: স্কুল" } }
+    reading_passages:
+      - { id: "school-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: स्कूल", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: স্কুল" } }
+  - planned: { id: "en-hobbies", theme: "hobbies", words: 55 }
+    listening_passages:
+      - { id: "hobbies-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: शौक़", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: শখ" } }
+    reading_passages:
+      - { id: "hobbies-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: शौक़", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: শখ" } }
+  - planned: { id: "en-grammar-future", grammar: ["future"] }
+    listening_passages:
+      - { id: "grammar-future-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: भविष्य काल", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: ভবিষ্যৎ কাল" } }
+    reading_passages:
+      - { id: "grammar-future-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: भविष्य काल", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: ভবিষ্যৎ কাল" } }
+  - planned: { id: "en-chores", theme: "chores", words: 45 }
+    listening_passages:
+      - { id: "chores-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: घर के काम", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: ঘরের কাজ" } }
+    reading_passages:
+      - { id: "chores-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: घर के काम", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: ঘরের কাজ" } }
+  - planned: { id: "en-appearance", theme: "appearance", words: 55 }
+    listening_passages:
+      - { id: "appearance-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: रंग-रूप", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: চেহারা" } }
+    reading_passages:
+      - { id: "appearance-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: रंग-रूप", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: চেহারা" } }
+  - planned: { id: "en-verbs-3", theme: "verbs-3", words: 70 }
+    listening_passages:
+      - { id: "verbs-3-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: रोज़ के और काम", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: আরও রোজকার কাজ" } }
+    reading_passages:
+      - { id: "verbs-3-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: रोज़ के और काम", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: আরও রোজকার কাজ" } }
+  - planned: { id: "en-grammar-comparison", grammar: ["comparison"] }
+    listening_passages:
+      - { id: "grammar-comparison-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: तुलना", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: তুলনা" } }
+    reading_passages:
+      - { id: "grammar-comparison-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: तुलना", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: তুলনা" } }
+  - planned: { id: "en-phone", theme: "phone", words: 45 }
+    listening_passages:
+      - { id: "phone-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: फ़ोन पर", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: ফোনে" } }
+    reading_passages:
+      - { id: "phone-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: फ़ोन पर", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: ফোনে" } }
+  - planned: { id: "en-journey", theme: "journey", words: 60 }
+    listening_passages:
+      - { id: "journey-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: सफ़र", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: যাত্রা" } }
+    reading_passages:
+      - { id: "journey-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: सफ़र", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: যাত্রা" } }
+  - planned: { id: "en-nature", theme: "nature", words: 55 }
+    listening_passages:
+      - { id: "nature-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: प्रकृति", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: প্রকৃতি" } }
+    reading_passages:
+      - { id: "nature-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: प्रकृति", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: প্রকৃতি" } }
+  - planned: { id: "en-grammar-modals", grammar: ["modals"] }
+    listening_passages:
+      - { id: "grammar-modals-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: can, must और should", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: can, must আর should" } }
+    reading_passages:
+      - { id: "grammar-modals-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: can, must और should", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: can, must আর should" } }
+  - planned: { id: "en-adjectives-2", theme: "adjectives-2", words: 60 }
+    listening_passages:
+      - { id: "adjectives-2-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: कमरे का वर्णन", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: ঘরের বর্ণনা" } }
+    reading_passages:
+      - { id: "adjectives-2-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: कमरे का वर्णन", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: ঘরের বর্ণনা" } }
+  - planned: { id: "en-workplace", theme: "workplace", words: 50 }
+    listening_passages:
+      - { id: "workplace-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: दफ़्तर", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: অফিস" } }
+    reading_passages:
+      - { id: "workplace-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: दफ़्तर", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: অফিস" } }
+  - planned: { id: "en-geography", theme: "geography", words: 50 }
+    listening_passages:
+      - { id: "geography-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: भूगोल", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: ভূগোল" } }
+    reading_passages:
+      - { id: "geography-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: भूगोल", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: ভূগোল" } }
+  - planned: { id: "en-grammar-prepositions", grammar: ["prepositions"] }
+    listening_passages:
+      - { id: "grammar-prepositions-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: in, on, at जैसे शब्द", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: in, on, at-এর মতো শব্দ" } }
+    reading_passages:
+      - { id: "grammar-prepositions-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: in, on, at जैसे शब्द", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: in, on, at-এর মতো শব্দ" } }
+    milestone: "A2"
+  - planned: { id: "en-health", theme: "health", words: 60 }
+    listening_passages:
+      - { id: "health-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: सेहत", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: স্বাস্থ্য" } }
+    reading_passages:
+      - { id: "health-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: सेहत", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: স্বাস্থ্য" } }
+  - planned: { id: "en-feelings", theme: "feelings", words: 60 }
+    listening_passages:
+      - { id: "feelings-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: भावनाएँ", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: অনুভূতি" } }
+    reading_passages:
+      - { id: "feelings-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: भावनाएँ", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: অনুভূতি" } }
+  - planned: { id: "en-news", theme: "news", words: 60 }
+    listening_passages:
+      - { id: "news-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: ख़बरें", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: খবর" } }
+    reading_passages:
+      - { id: "news-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: ख़बरें", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: খবর" } }
+  - planned: { id: "en-opinions", theme: "opinions", words: 55 }
+    listening_passages:
+      - { id: "opinions-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: राय देना", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: মতামত" } }
+    reading_passages:
+      - { id: "opinions-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: राय देना", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: মতামত" } }
+  - planned: { id: "en-grammar-present-perfect", grammar: ["present-perfect"] }
+    listening_passages:
+      - { id: "grammar-present-perfect-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: have के साथ पूरा हुआ काम", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: have দিয়ে শেষ হওয়া কাজ" } }
+    reading_passages:
+      - { id: "grammar-present-perfect-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: have के साथ पूरा हुआ काम", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: have দিয়ে শেষ হওয়া কাজ" } }
+  - planned: { id: "en-travel", theme: "travel", words: 60 }
+    listening_passages:
+      - { id: "travel-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: यात्रा", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: ভ্রমণ" } }
+    reading_passages:
+      - { id: "travel-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: यात्रा", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: ভ্রমণ" } }
+  - planned: { id: "en-services", theme: "services", words: 50 }
+    listening_passages:
+      - { id: "services-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: सेवाएँ", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: পরিষেবা" } }
+    reading_passages:
+      - { id: "services-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: सेवाएँ", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: পরিষেবা" } }
+  - planned: { id: "en-government", theme: "government", words: 45 }
+    listening_passages:
+      - { id: "government-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: सरकार", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: সরকার" } }
+    reading_passages:
+      - { id: "government-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: सरकार", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: সরকার" } }
+  - planned: { id: "en-technology", theme: "technology", words: 55 }
+    listening_passages:
+      - { id: "technology-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: तकनीक", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: প্রযুক্তি" } }
+    reading_passages:
+      - { id: "technology-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: तकनीक", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: প্রযুক্তি" } }
+  - planned: { id: "en-grammar-conditional-clauses", grammar: ["conditional-clauses"] }
+    listening_passages:
+      - { id: "grammar-conditional-clauses-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: शर्त वाले वाक्य", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: শর্তের বাক্য" } }
+    reading_passages:
+      - { id: "grammar-conditional-clauses-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: शर्त वाले वाक्य", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: শর্তের বাক্য" } }
+  - planned: { id: "en-careers", theme: "careers", words: 55 }
+    listening_passages:
+      - { id: "careers-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: करियर", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: পেশা" } }
+    reading_passages:
+      - { id: "careers-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: करियर", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: পেশা" } }
+  - planned: { id: "en-environment", theme: "environment", words: 55 }
+    listening_passages:
+      - { id: "environment-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: पर्यावरण", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: পরিবেশ" } }
+    reading_passages:
+      - { id: "environment-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: पर्यावरण", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: পরিবেশ" } }
+  - planned: { id: "en-agriculture", theme: "agriculture", words: 55 }
+    listening_passages:
+      - { id: "agriculture-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: खेती", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: কৃষি" } }
+    reading_passages:
+      - { id: "agriculture-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: खेती", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: কৃষি" } }
+  - planned: { id: "en-cinema", theme: "cinema", words: 60 }
+    listening_passages:
+      - { id: "cinema-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: सिनेमा", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: সিনেমা" } }
+    reading_passages:
+      - { id: "cinema-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: सिनेमा", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: সিনেমা" } }
+  - planned: { id: "en-grammar-passive", grammar: ["passive"] }
+    listening_passages:
+      - { id: "grammar-passive-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: कर्मवाच्य", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: কর্মবাচ্য" } }
+    reading_passages:
+      - { id: "grammar-passive-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: कर्मवाच्य", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: কর্মবাচ্য" } }
+  - planned: { id: "en-arts", theme: "arts", words: 50 }
+    listening_passages:
+      - { id: "arts-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: कला", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: শিল্পকলা" } }
+    reading_passages:
+      - { id: "arts-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: कला", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: শিল্পকলা" } }
+  - planned: { id: "en-history", theme: "history", words: 50 }
+    listening_passages:
+      - { id: "history-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: इतिहास", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: ইতিহাস" } }
+    reading_passages:
+      - { id: "history-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: इतिहास", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: ইতিহাস" } }
+  - planned: { id: "en-weddings", theme: "weddings", words: 50 }
+    listening_passages:
+      - { id: "weddings-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: शादी", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: বিয়ে" } }
+    reading_passages:
+      - { id: "weddings-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: शादी", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: বিয়ে" } }
+  - planned: { id: "en-sports", theme: "sports", words: 45 }
+    listening_passages:
+      - { id: "sports-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: खेल", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: খেলা" } }
+    reading_passages:
+      - { id: "sports-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: खेल", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: খেলা" } }
+  - planned: { id: "en-grammar-relative-clauses", grammar: ["relative-clauses"] }
+    listening_passages:
+      - { id: "grammar-relative-clauses-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: who, which, that वाले वाक्य", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: who, which, that-ওয়ালা বাক্য" } }
+    reading_passages:
+      - { id: "grammar-relative-clauses-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: who, which, that वाले वाक्य", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: who, which, that-ওয়ালা বাক্য" } }
+  - planned: { id: "en-relationships", theme: "relationships", words: 50 }
+    listening_passages:
+      - { id: "relationships-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: रिश्ते", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: সম্পর্ক" } }
+    reading_passages:
+      - { id: "relationships-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: रिश्ते", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: সম্পর্ক" } }
+  - planned: { id: "en-housing", theme: "housing", words: 45 }
+    listening_passages:
+      - { id: "housing-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: मकान और किराया", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: বাসা আর ভাড়া" } }
+    reading_passages:
+      - { id: "housing-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: मकान और किराया", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: বাসা আর ভাড়া" } }
+  - planned: { id: "en-emergencies", theme: "emergencies", words: 40 }
+    listening_passages:
+      - { id: "emergencies-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: आपात स्थिति", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: জরুরি অবস্থা" } }
+    reading_passages:
+      - { id: "emergencies-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: आपात स्थिति", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: জরুরি অবস্থা" } }
+  - planned: { id: "en-law", theme: "law", words: 40 }
+    listening_passages:
+      - { id: "law-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: क़ानून", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: আইন" } }
+    reading_passages:
+      - { id: "law-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: क़ानून", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: আইন" } }
+  - planned: { id: "en-grammar-reported-speech", grammar: ["reported-speech"] }
+    listening_passages:
+      - { id: "grammar-reported-speech-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: किसी की कही बात बताना", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: অন্যের কথা জানানো" } }
+    reading_passages:
+      - { id: "grammar-reported-speech-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: किसी की कही बात बताना", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: অন্যের কথা জানানো" } }
+  - planned: { id: "en-verbs-4", theme: "verbs-4", words: 70 }
+    listening_passages:
+      - { id: "verbs-4-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: कहानी की क्रियाएँ", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: গল্পের ক্রিয়া" } }
+    reading_passages:
+      - { id: "verbs-4-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: कहानी की क्रियाएँ", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: গল্পের ক্রিয়া" } }
+  - planned: { id: "en-abstract-words", theme: "abstract-words", words: 60 }
+    listening_passages:
+      - { id: "abstract-words-heard", text: { "hi": "अंग्रेज़ी का एक छोटा बोला गया अंश: विचार और मूल्य", "bn": "ইংরেজিতে বলা একটা ছোট অংশ: ভাবনা আর মূল্যবোধ" } }
+    reading_passages:
+      - { id: "abstract-words-text", text: { "hi": "अंग्रेज़ी में लिखा एक छोटा पाठ: विचार और मूल्य", "bn": "ইংরেজিতে লেখা একটা ছোট পাঠ: ভাবনা আর মূল্যবোধ" } }
+    milestone: "B1"

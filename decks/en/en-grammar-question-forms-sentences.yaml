@@ -1,0 +1,189 @@
+# Sixteen questions in the simple present: yes-or-no questions with do and does,
+# and questions with what, where and who. Each has two wrong words, with the
+# reason in Hindi and Bengali.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary
+# entries; a sentence's is its words' joined.
+schema: 1
+id: "en-grammar-question-forms-sentences"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "grammar", "unreviewed"]
+cards:
+  - id: "en-4301"
+    target: "Do you go to school?"
+    ipa: "duː juː ɡəʊ tə skuːl"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Do", base: "do" }, { word: "you", base: "you" }, { word: "go", base: "go" }, { word: "to", base: "to" }, { word: "school", base: "school" }]
+    confusables:
+      - { id: "c1", word: "does", kind: "word" }
+      - { id: "c2", word: "goes", kind: "word" }
+  - id: "en-4302"
+    target: "Does he go to school?"
+    ipa: "dʌz hiː ɡəʊ tə skuːl"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Does", base: "do" }, { word: "he", base: "he" }, { word: "go", base: "go" }, { word: "to", base: "to" }, { word: "school", base: "school" }]
+    confusables:
+      - { id: "c1", word: "do", kind: "word" }
+      - { id: "c2", word: "goes", kind: "word" }
+  - id: "en-4303"
+    target: "Do they drink tea?"
+    ipa: "duː ðeɪ ˈdɹɪŋk tiː"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Do", base: "do" }, { word: "they", base: "they" }, { word: "drink", base: "drink" }, { word: "tea", base: "tea" }]
+    confusables:
+      - { id: "c1", word: "does", kind: "word" }
+      - { id: "c2", word: "drinks", kind: "word" }
+  - id: "en-4304"
+    target: "Does she like music?"
+    ipa: "dʌz ʃiː laɪk ˈmjuːzɪk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Does", base: "do" }, { word: "she", base: "she" }, { word: "like", base: "like" }, { word: "music", base: "music" }]
+    confusables:
+      - { id: "c1", word: "do", kind: "word" }
+      - { id: "c2", word: "likes", kind: "word" }
+  - id: "en-4305"
+    target: "Do you know the answer?"
+    ipa: "duː juː nəʊ ði ˈɑːnsə"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Do", base: "do" }, { word: "you", base: "you" }, { word: "know", base: "know" }, { word: "the", base: "the" }, { word: "answer", base: "answer" }]
+    confusables:
+      - { id: "c1", word: "does", kind: "word" }
+      - { id: "c2", word: "knows", kind: "word" }
+  - id: "en-4306"
+    target: "Does your sister speak English?"
+    ipa: "dʌz jɔː ˈsɪstə spiːk ˈɪŋɡlɪʃ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Does", base: "do" }, { word: "your", base: "you" }, { word: "sister", base: "sister" }, { word: "speak", base: "speak" }, { word: "English", base: "English" }]
+    confusables:
+      - { id: "c1", word: "do", kind: "word" }
+      - { id: "c2", word: "speaks", kind: "word" }
+  - id: "en-4307"
+    target: "Do we play football on Sunday?"
+    ipa: "duː wiː pleɪ ˈfʊtbɔːl ɒn ˈsʌndeɪ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Do", base: "do" }, { word: "we", base: "we" }, { word: "play", base: "play" }, { word: "football", base: "football" }, { word: "on", base: "on" }, { word: "Sunday", base: "Sunday" }]
+    confusables:
+      - { id: "c1", word: "does", kind: "word" }
+      - { id: "c2", word: "plays", kind: "word" }
+  - id: "en-4308"
+    target: "Does the baby sleep at night?"
+    ipa: "dʌz ðə ˈbeɪbi sliːp æt naɪt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Does", base: "do" }, { word: "the", base: "the" }, { word: "baby", base: "baby" }, { word: "sleep", base: "sleep" }, { word: "at", base: "at" }, { word: "night", base: "night" }]
+    confusables:
+      - { id: "c1", word: "do", kind: "word" }
+      - { id: "c2", word: "sleeps", kind: "word" }
+  - id: "en-4309"
+    target: "Do they write letters?"
+    ipa: "duː ðeɪ ɹaɪt ˈlɛtəz"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Do", base: "do" }, { word: "they", base: "they" }, { word: "write", base: "write" }, { word: "letters", base: "letter" }]
+    confusables:
+      - { id: "c1", word: "does", kind: "word" }
+      - { id: "c2", word: "writes", kind: "word" }
+  - id: "en-4310"
+    target: "Does he read the book?"
+    ipa: "dʌz hiː ɹiːd ðə bʊk"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Does", base: "do" }, { word: "he", base: "he" }, { word: "read", base: "read" }, { word: "the", base: "the" }, { word: "book", base: "book" }]
+    confusables:
+      - { id: "c1", word: "do", kind: "word" }
+      - { id: "c2", word: "reads", kind: "word" }
+  - id: "en-4311"
+    target: "What do you want?"
+    ipa: "wɒt duː juː wɒnt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "What", base: "what" }, { word: "do", base: "do" }, { word: "you", base: "you" }, { word: "want", base: "want" }]
+    confusables:
+      - { id: "c1", word: "wants", kind: "word" }
+      - { id: "c2", word: "does", kind: "word" }
+  - id: "en-4312"
+    target: "Where do they go?"
+    ipa: "wɛə duː ðeɪ ɡəʊ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Where", base: "where" }, { word: "do", base: "do" }, { word: "they", base: "they" }, { word: "go", base: "go" }]
+    confusables:
+      - { id: "c1", word: "goes", kind: "word" }
+      - { id: "c2", word: "does", kind: "word" }
+  - id: "en-4313"
+    target: "Who does she know?"
+    ipa: "huː dʌz ʃiː nəʊ"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Who", base: "who" }, { word: "does", base: "do" }, { word: "she", base: "she" }, { word: "know", base: "know" }]
+    confusables:
+      - { id: "c1", word: "do", kind: "word" }
+      - { id: "c2", word: "knows", kind: "word" }
+  - id: "en-4314"
+    target: "Where does he come from?"
+    ipa: "wɛə dʌz hiː kʌm fɹɒm"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Where", base: "where" }, { word: "does", base: "do" }, { word: "he", base: "he" }, { word: "come", base: "come" }, { word: "from", base: "from" }]
+    confusables:
+      - { id: "c1", word: "do", kind: "word" }
+      - { id: "c2", word: "comes", kind: "word" }
+  - id: "en-4315"
+    target: "What does she eat?"
+    ipa: "wɒt dʌz ʃiː iːt"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "What", base: "what" }, { word: "does", base: "do" }, { word: "she", base: "she" }, { word: "eat", base: "eat" }]
+    confusables:
+      - { id: "c1", word: "do", kind: "word" }
+      - { id: "c2", word: "eats", kind: "word" }
+  - id: "en-4316"
+    target: "Who do you play with?"
+    ipa: "huː duː juː pleɪ wɪð"
+    pos: "phrase"
+    tags: ["grammar"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: [{ word: "Who", base: "who" }, { word: "do", base: "do" }, { word: "you", base: "you" }, { word: "play", base: "play" }, { word: "with", base: "with" }]
+    confusables:
+      - { id: "c1", word: "does", kind: "word" }
+      - { id: "c2", word: "plays", kind: "word" }

@@ -1,0 +1,171 @@
+schema: 1
+id: "en-hi-transport"
+kind: "layer"
+core: "en-transport"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "सफ़र के साधन"
+description: "सफ़र के शब्द: bus, train, car, auto, taxi, bicycle, station और ticket। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-2001":
+    native: "बस"
+    notes:
+      "n1": "उच्चारण: बस। by bus का मतलब बस से, इसमें the नहीं लगता। बस के अंदर या उस पर सवार होने के लिए on the bus।"
+    examples:
+      "I go to school by bus.":
+        native: "मैं बस से स्कूल जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "go": "जाना"
+          "to": "की ओर"
+          "school": "स्कूल"
+          "by": "से"
+          "bus": "बस"
+      "The bus is late.":
+        native: "बस देर से है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bus": "बस"
+          "is": "है"
+          "late": "देर से"
+  "en-2002":
+    native: "ट्रेन / रेलगाड़ी"
+    notes:
+      "n1": "उच्चारण: ट्रेन। tr को एक साथ बोलें: 'ट्रेन', 'टेरेन' नहीं। by train में भी the नहीं लगता।"
+    examples:
+      "The train leaves at nine.":
+        native: "ट्रेन नौ बजे छूटती है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "train": "ट्रेन / रेलगाड़ी"
+          "leaves": "छूटती है"
+          "at": "पर"
+          "nine": "नौ"
+      "We take the train to Delhi.":
+        native: "हम दिल्ली के लिए ट्रेन लेते हैं।"
+        bases:
+          "We": "हम"
+          "take": "लेना"
+          "the": "वह (ख़ास चीज़)"
+          "train": "ट्रेन / रेलगाड़ी"
+          "to": "की ओर"
+          "Delhi": "दिल्ली"
+  "en-2003":
+    native: "गाड़ी / कार"
+    notes:
+      "n1": "उच्चारण: कार। car का r भारतीय उच्चारण में बोला जाता है। by car में भी the नहीं लगता।"
+    examples:
+      "My car is outside.":
+        native: "मेरी गाड़ी बाहर है।"
+        bases:
+          "My": "मेरा"
+          "car": "गाड़ी / कार"
+          "is": "है"
+          "outside": "बाहर"
+      "He drives a car.":
+        native: "वह गाड़ी चलाता है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "drives": "चलाता है"
+          "a": "एक (कोई)"
+          "car": "गाड़ी / कार"
+  "en-2004":
+    native: "ऑटो (तीन पहिए की सवारी)"
+    notes:
+      "n1": "उच्चारण: ऑटो। भारत में auto तीन पहिए की सवारी है, auto-rickshaw। अंग्रेज़ी में auto का मतलब automatic भी है।"
+    examples:
+      "Take an auto to the station.":
+        native: "स्टेशन के लिए ऑटो लो।"
+        bases:
+          "Take": "लेना"
+          "an": "एक (कोई)"
+          "auto": "ऑटो (तीन पहिए की सवारी)"
+          "to": "की ओर"
+          "the": "वह (ख़ास चीज़)"
+          "station": "स्टेशन / अड्डा"
+      "The auto is waiting outside.":
+        native: "ऑटो बाहर इंतज़ार कर रहा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "auto": "ऑटो (तीन पहिए की सवारी)"
+          "is": "है"
+          "waiting": "इंतज़ार कर रहा है"
+          "outside": "बाहर"
+  "en-2005":
+    native: "टैक्सी"
+    notes:
+      "n1": "उच्चारण: टैक्सी। taxi में x की आवाज़ 'क्स' है: 'टैक्सी'। अंग्रेज़ी में a taxi बुलाने को call a taxi कहते हैं।"
+    examples:
+      "Call a taxi.":
+        native: "टैक्सी बुलाओ।"
+        bases:
+          "Call": "बुलाना"
+          "a": "एक (कोई)"
+          "taxi": "टैक्सी"
+      "The taxi is ready.":
+        native: "टैक्सी तैयार है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "taxi": "टैक्सी"
+          "is": "है"
+          "ready": "तैयार"
+  "en-2006":
+    native: "साइकिल"
+    notes:
+      "n1": "उच्चारण: बाइसिकल। भारत में साइकिल को cycle भी कहते हैं: cycle to school। bicycle का bi 'बाइ' जैसा है।"
+    examples:
+      "I ride my bicycle to school.":
+        native: "मैं स्कूल अपनी साइकिल चलाकर जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "ride": "चलाना"
+          "my": "मेरा"
+          "bicycle": "साइकिल"
+          "to": "की ओर"
+          "school": "स्कूल"
+      "This bicycle is new.":
+        native: "यह साइकिल नई है।"
+        bases:
+          "This": "यह"
+          "bicycle": "साइकिल"
+          "is": "है"
+          "new": "नई"
+  "en-2007":
+    native: "स्टेशन / अड्डा"
+    notes:
+      "n1": "उच्चारण: स्टेशन। station की शुरुआत st से है, उससे पहले स्वर न लगाएँ। bus station और bus stop अलग हैं।"
+    examples:
+      "The station is near.":
+        native: "स्टेशन पास है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "station": "स्टेशन / अड्डा"
+          "is": "है"
+          "near": "पास"
+      "Wait at the bus station.":
+        native: "बस स्टेशन पर इंतज़ार करो।"
+        bases:
+          "Wait": "इंतज़ार करो"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "bus": "बस"
+          "station": "स्टेशन / अड्डा"
+  "en-2008":
+    native: "टिकट"
+    notes:
+      "n1": "उच्चारण: टिकट। ticket का अंत 'et' है, 'इट' जैसा बोलें: 'टिकट'। एक टिकट के लिए a ticket कहते हैं।"
+    examples:
+      "Buy a ticket.":
+        native: "टिकट ख़रीदो।"
+        bases:
+          "Buy": "ख़रीदो"
+          "a": "एक (कोई)"
+          "ticket": "टिकट"
+      "Show your ticket, please.":
+        native: "कृपया अपना टिकट दिखाओ।"
+        bases:
+          "Show": "दिखाओ"
+          "your": "आपका"
+          "ticket": "टिकट"
+          "please": "कृपया"

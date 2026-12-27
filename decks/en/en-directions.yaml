@@ -1,0 +1,147 @@
+# English words for asking the way: road, street, way, turn, straight, corner,
+# signal, map, north, south, east and west. Each card gives the sound in the
+# learner's script and one teaching point.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary
+# entries; a sentence's is its words' joined, with the weak forms of a, the
+# and to.
+schema: 1
+id: "en-directions"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "directions"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-1901"
+    target: "road"
+    ipa: "ɹəʊd"
+    pos: "noun"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The road is closed.", ipa: "ðə ɹəʊd ɪz kləʊzd", bases: [{ word: "The", base: "the" }, { word: "road", base: "road" }, { word: "is", base: "be" }, { word: "closed", base: "close" }] }
+      - { target: "We go by road.", ipa: "wiː ɡəʊ baɪ ɹəʊd", bases: [{ word: "We", base: "we" }, { word: "go", base: "go" }, { word: "by", base: "by" }, { word: "road", base: "road" }] }
+  - id: "en-1902"
+    target: "street"
+    ipa: "stɹiːt"
+    pos: "noun"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The street is busy.", ipa: "ðə stɹiːt ɪz ˈbɪzi", bases: [{ word: "The", base: "the" }, { word: "street", base: "street" }, { word: "is", base: "be" }, { word: "busy", base: "busy" }] }
+      - { target: "He lives on this street.", ipa: "hiː lɪvz ɒn ðɪs stɹiːt", bases: [{ word: "He", base: "he" }, { word: "lives", base: "live" }, { word: "on", base: "on" }, { word: "this", base: "this" }, { word: "street", base: "street" }] }
+  - id: "en-1903"
+    target: "way"
+    ipa: "weɪ"
+    pos: "noun"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Which way is the station?", ipa: "wɪtʃ weɪ ɪz ðə ˈsteɪʃən", bases: [{ word: "Which", base: "which" }, { word: "way", base: "way" }, { word: "is", base: "be" }, { word: "the", base: "the" }, { word: "station", base: "station" }] }
+      - { target: "Show me the way.", ipa: "ʃəʊ miː ðə weɪ", bases: [{ word: "Show", base: "show" }, { word: "me", base: "I" }, { word: "the", base: "the" }, { word: "way", base: "way" }] }
+  - id: "en-1904"
+    target: "turn"
+    ipa: "tɜːn"
+    pos: "verb"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Turn right after the bank.", ipa: "tɜːn ɹaɪt ˈɑːftə ðə ˈbæŋk", bases: [{ word: "Turn", base: "turn" }, { word: "right", base: "right" }, { word: "after", base: "after" }, { word: "the", base: "the" }, { word: "bank", base: "bank" }] }
+      - { target: "Turn at the second street.", ipa: "tɜːn æt ðə ˈsɛkənd stɹiːt", bases: [{ word: "Turn", base: "turn" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "second", base: "second" }, { word: "street", base: "street" }] }
+  - id: "en-1905"
+    target: "straight"
+    ipa: "stɹeɪt"
+    pos: "adv"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Go straight.", ipa: "ɡəʊ stɹeɪt", bases: [{ word: "Go", base: "go" }, { word: "straight", base: "straight" }] }
+      - { target: "Walk straight for two streets.", ipa: "wɔːk stɹeɪt fə tuː stɹiːts", bases: [{ word: "Walk", base: "walk" }, { word: "straight", base: "straight" }, { word: "for", base: "for" }, { word: "two", base: "two" }, { word: "streets", base: "street" }] }
+  - id: "en-1906"
+    target: "corner"
+    ipa: "ˈkɔːnə"
+    pos: "noun"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The shop is at the corner.", ipa: "ðə ʃɒp ɪz æt ðə ˈkɔːnə", bases: [{ word: "The", base: "the" }, { word: "shop", base: "shop" }, { word: "is", base: "be" }, { word: "at", base: "at" }, { word: "corner", base: "corner" }] }
+      - { target: "Meet me at the corner.", ipa: "miːt miː æt ðə ˈkɔːnə", bases: [{ word: "Meet", base: "meet" }, { word: "me", base: "I" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "corner", base: "corner" }] }
+  - id: "en-1907"
+    target: "signal"
+    ipa: "ˈsɪɡnəl"
+    pos: "noun"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Stop at the signal.", ipa: "stɒp æt ðə ˈsɪɡnəl", bases: [{ word: "Stop", base: "stop" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "signal", base: "signal" }] }
+      - { target: "The signal is green.", ipa: "ðə ˈsɪɡnəl ɪz ɡɹiːn", bases: [{ word: "The", base: "the" }, { word: "signal", base: "signal" }, { word: "is", base: "be" }, { word: "green", base: "green" }] }
+  - id: "en-1908"
+    target: "map"
+    ipa: "mæp"
+    pos: "noun"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have a city map.", ipa: "aɪ hæv ə ˈsɪti mæp", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "a", base: "a" }, { word: "city", base: "city" }, { word: "map", base: "map" }] }
+      - { target: "The map shows the bank.", ipa: "ðə mæp ʃəʊz ðə ˈbæŋk", bases: [{ word: "The", base: "the" }, { word: "map", base: "map" }, { word: "shows", base: "show" }, { word: "bank", base: "bank" }] }
+  - id: "en-1909"
+    target: "north"
+    ipa: "nɔːθ"
+    pos: "noun"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The bus goes north.", ipa: "ðə bʌs ɡəʊz nɔːθ", bases: [{ word: "The", base: "the" }, { word: "bus", base: "bus" }, { word: "goes", base: "go" }, { word: "north", base: "north" }] }
+      - { target: "Delhi is in the north.", ipa: "ˈdɛli ɪz ɪn ðə nɔːθ", bases: [{ word: "Delhi", base: "Delhi" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "the", base: "the" }, { word: "north", base: "north" }] }
+  - id: "en-1910"
+    target: "south"
+    ipa: "saʊθ"
+    pos: "noun"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Turn south at the bridge.", ipa: "tɜːn saʊθ æt ðə bɹɪdʒ", bases: [{ word: "Turn", base: "turn" }, { word: "south", base: "south" }, { word: "at", base: "at" }, { word: "the", base: "the" }, { word: "bridge", base: "bridge" }] }
+      - { target: "The sea is in the south.", ipa: "ðə siː ɪz ɪn ðə saʊθ", bases: [{ word: "The", base: "the" }, { word: "sea", base: "sea" }, { word: "is", base: "be" }, { word: "in", base: "in" }, { word: "south", base: "south" }] }
+  - id: "en-1911"
+    target: "east"
+    ipa: "iːst"
+    pos: "noun"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The sun rises in the east.", ipa: "ðə sʌn ˈɹaɪzɪz ɪn ði iːst", bases: [{ word: "The", base: "the" }, { word: "sun", base: "sun" }, { word: "rises", base: "rise" }, { word: "in", base: "in" }, { word: "east", base: "east" }] }
+      - { target: "We live east of the river.", ipa: "wiː lɪv iːst əv ðə ˈɹɪvə", bases: [{ word: "We", base: "we" }, { word: "live", base: "live" }, { word: "east", base: "east" }, { word: "of", base: "of" }, { word: "the", base: "the" }, { word: "river", base: "river" }] }
+  - id: "en-1912"
+    target: "west"
+    ipa: "wɛst"
+    pos: "noun"
+    tags: ["direction"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The sun sets in the west.", ipa: "ðə sʌn sɛts ɪn ðə wɛst", bases: [{ word: "The", base: "the" }, { word: "sun", base: "sun" }, { word: "sets", base: "set" }, { word: "in", base: "in" }, { word: "west", base: "west" }] }
+      - { target: "Go west.", ipa: "ɡəʊ wɛst", bases: [{ word: "Go", base: "go" }, { word: "west", base: "west" }] }

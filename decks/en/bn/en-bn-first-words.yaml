@@ -1,0 +1,662 @@
+schema: 1
+id: "en-bn-first-words"
+kind: "layer"
+core: "en-first-words"
+native: { code: "bn", iso639_3: "ben", name: "Bengali" }
+name: "প্রথম শব্দ"
+description: "হ্যাঁ আর না, আমি, আপনি, সে, আমরা আর ওরা, এক থেকে দশ পর্যন্ত সংখ্যা, পরিবারের শব্দ মা, বাবা, বাচ্চা, পুরুষ আর মহিলা, জল, খাবার আর বাড়ি, আর ভালো, বড়, ছোট, এখানে, ওখানে, কী-র মতো শব্দ। প্রতিটা শব্দের উচ্চারণ বাংলা অক্ষরে লেখা আছে। কোনও ভাষা-জানা মানুষ এখনও এটা যাচাই করেননি: ভুল চোখে পড়লে জানাবেন।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-0101":
+    native: "হ্যাঁ"
+    notes:
+      "n1": "উচ্চারণ: ইয়েস। কিছু নেওয়ার সময় ভদ্রভাবে হ্যাঁ বলতে Yes, please বলে।"
+    examples:
+      "Yes, please.":
+        native: "হ্যাঁ, দিন।"
+        bases:
+          "Yes": "হ্যাঁ"
+          "please": "দয়া করে"
+      "Yes, thank you.":
+        native: "হ্যাঁ, ধন্যবাদ।"
+        bases:
+          "Yes": "হ্যাঁ"
+          "thank": "ধন্যবাদ দেওয়া"
+          "you": "আপনি"
+  "en-0102":
+    native: "না"
+    notes:
+      "n1": "উচ্চারণ: নো। না করার সময় No, thank you বলা ভদ্রতা।"
+    examples:
+      "No, thank you.":
+        native: "না, ধন্যবাদ।"
+        bases:
+          "No": "না"
+          "thank": "ধন্যবাদ দেওয়া"
+          "you": "আপনি"
+      "No, I don't know.":
+        native: "না, আমি জানি না।"
+        bases:
+          "No": "না"
+          "I": "আমি"
+          "don't": "না"
+          "know": "জানা"
+  "en-0103":
+    native: "আমি"
+    notes:
+      "n1": "উচ্চারণ: আই। I বাক্যের মাঝখানেও সবসময় বড় হাতের অক্ষরে লেখা হয়।"
+    examples:
+      "I am here.":
+        native: "আমি এখানে আছি।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "here": "এখানে"
+      "I am fine.":
+        native: "আমি ভালো আছি।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "fine": "ভালো"
+  "en-0104":
+    native: "আপনি"
+    alt_native: ["তুমি"]
+    notes:
+      "n1": "উচ্চারণ: ইউ। ইংরেজিতে আপনি, তুমি আর তুই সবের জন্য একটাই শব্দ you, বহুবচনেও এটাই।"
+    examples:
+      "You are here.":
+        native: "আপনি এখানে আছেন।"
+        bases:
+          "You": "আপনি"
+          "are": "হন"
+          "here": "এখানে"
+      "Are you fine?":
+        native: "আপনি কি ভালো আছেন?"
+        bases:
+          "Are": "হন"
+          "you": "আপনি"
+          "fine": "ভালো"
+  "en-0105":
+    native: "সে (পুরুষ)"
+    notes:
+      "n1": "উচ্চারণ: হি। he পুরুষের জন্য আর she মহিলার জন্য; বাংলার 'সে'-র মতো একটা শব্দে চলে না।"
+    examples:
+      "He is my father.":
+        native: "তিনি আমার বাবা।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "my": "আমার"
+          "father": "বাবা"
+      "He is here.":
+        native: "সে এখানে আছে।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0106":
+    native: "সে (মহিলা)"
+    notes:
+      "n1": "উচ্চারণ: শি। she মহিলা আর মেয়ের জন্য; পুরুষের জন্য he।"
+    examples:
+      "She is my mother.":
+        native: "তিনি আমার মা।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "my": "আমার"
+          "mother": "মা"
+      "She is there.":
+        native: "সে ওখানে আছে।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "there": "ওখানে"
+  "en-0107":
+    native: "এটা"
+    notes:
+      "n1": "উচ্চারণ: ইট। জিনিস আর পশুর জন্য it; মানুষের জন্য he বা she।"
+    examples:
+      "What is it?":
+        native: "এটা কী?"
+        bases:
+          "What": "কী"
+          "is": "হয়"
+          "it": "এটা"
+      "It is good.":
+        native: "এটা ভালো।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "good": "ভালো"
+  "en-0108":
+    native: "আমরা"
+    notes:
+      "n1": "উচ্চারণ: উই। যাকে বলছেন তিনি দলে থাকুন বা না থাকুন, দুই ক্ষেত্রেই we।"
+    examples:
+      "We are here.":
+        native: "আমরা এখানে আছি।"
+        bases:
+          "We": "আমরা"
+          "are": "হন"
+          "here": "এখানে"
+      "We are fine.":
+        native: "আমরা ভালো আছি।"
+        bases:
+          "We": "আমরা"
+          "are": "হন"
+          "fine": "ভালো"
+  "en-0109":
+    native: "তারা"
+    alt_native: ["ওরা"]
+    notes:
+      "n1": "উচ্চারণ: দে। they মানুষ আর জিনিস, দুইয়ের বহুবচনেই চলে।"
+    examples:
+      "They are there.":
+        native: "তারা ওখানে আছে।"
+        bases:
+          "They": "তারা"
+          "are": "হন"
+          "there": "ওখানে"
+      "They are my children.":
+        native: "ওরা আমার বাচ্চা।"
+        bases:
+          "They": "তারা"
+          "are": "হন"
+          "my": "আমার"
+          "children": "বাচ্চারা"
+  "en-0110":
+    native: "এক"
+    notes:
+      "n1": "উচ্চারণ: ওয়ান। বানানে w নেই, তবু শুরুতে ওয় আওয়াজ হয়।"
+    examples:
+      "One, two, three.":
+        native: "এক, দুই, তিন।"
+        bases:
+          "One": "এক"
+          "two": "দুই"
+          "three": "তিন"
+      "I have one child.":
+        native: "আমার একটি বাচ্চা আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "one": "এক"
+          "child": "বাচ্চা"
+  "en-0111":
+    native: "দুই"
+    notes:
+      "n1": "উচ্চারণ: টু। two-তে w উচ্চারিত হয় না; to আর too-ও একই রকম শোনায়।"
+    examples:
+      "I have two children.":
+        native: "আমার দুটি বাচ্চা আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "two": "দুই"
+          "children": "বাচ্চারা"
+      "Two men are here.":
+        native: "দুজন পুরুষ এখানে আছে।"
+        bases:
+          "Two": "দুই"
+          "men": "পুরুষরা"
+          "are": "হন"
+          "here": "এখানে"
+  "en-0112":
+    native: "তিন"
+    notes:
+      "n1": "উচ্চারণ: থ্রি। th বলতে জিভের ডগা দাঁতের ফাঁকে রাখুন; tree (গাছ) থেকে আলাদা শোনাতে হবে।"
+    examples:
+      "Three women are there.":
+        native: "তিনজন মহিলা ওখানে আছেন।"
+        bases:
+          "Three": "তিন"
+          "women": "মহিলারা"
+          "are": "হন"
+          "there": "ওখানে"
+      "We have three houses.":
+        native: "আমাদের তিনটি বাড়ি আছে।"
+        bases:
+          "We": "আমরা"
+          "have": "থাকা"
+          "three": "তিন"
+          "houses": "বাড়িগুলো"
+  "en-0113":
+    native: "চার"
+    notes:
+      "n1": "উচ্চারণ: ফোর। for (জন্য) আর four শুনতে একই রকম।"
+    examples:
+      "She has four children.":
+        native: "তার চারটি বাচ্চা আছে।"
+        bases:
+          "She": "সে (মহিলা)"
+          "has": "আছে"
+          "four": "চার"
+          "children": "বাচ্চারা"
+      "I see four houses.":
+        native: "আমি চারটি বাড়ি দেখছি।"
+        bases:
+          "I": "আমি"
+          "see": "দেখা"
+          "four": "চার"
+          "houses": "বাড়িগুলো"
+  "en-0114":
+    native: "পাঁচ"
+    notes:
+      "n1": "উচ্চারণ: ফাইভ। শেষে v আছে: নিচের ঠোঁট ওপরের দাঁতে ছোঁয়ান।"
+    examples:
+      "I want five.":
+        native: "আমার পাঁচটা চাই।"
+        bases:
+          "I": "আমি"
+          "want": "চাওয়া"
+          "five": "পাঁচ"
+      "Five men are there.":
+        native: "পাঁচজন পুরুষ ওখানে আছে।"
+        bases:
+          "Five": "পাঁচ"
+          "men": "পুরুষরা"
+          "are": "হন"
+          "there": "ওখানে"
+  "en-0115":
+    native: "ছয়"
+    notes:
+      "n1": "উচ্চারণ: সিক্স। x-এর আওয়াজ ক্স।"
+    examples:
+      "Six, please.":
+        native: "ছয়টা দিন।"
+        bases:
+          "Six": "ছয়"
+          "please": "দয়া করে"
+      "They have six children.":
+        native: "তাদের ছয়টি বাচ্চা আছে।"
+        bases:
+          "They": "তারা"
+          "have": "থাকা"
+          "six": "ছয়"
+          "children": "বাচ্চারা"
+  "en-0116":
+    native: "সাত"
+    notes:
+      "n1": "উচ্চারণ: সেভেন। দুটি অংশ: se-ven, জোর প্রথমটায়।"
+    examples:
+      "I have seven.":
+        native: "আমার কাছে সাতটা আছে।"
+        bases:
+          "I": "আমি"
+          "have": "থাকা"
+          "seven": "সাত"
+      "We see seven women.":
+        native: "আমরা সাতজন মহিলাকে দেখছি।"
+        bases:
+          "We": "আমরা"
+          "see": "দেখা"
+          "seven": "সাত"
+          "women": "মহিলারা"
+  "en-0117":
+    native: "আট"
+    notes:
+      "n1": "উচ্চারণ: এইট। gh উচ্চারিত হয় না; ate (খেয়েছিল) শুনতে একই রকম।"
+    examples:
+      "Eight women are here.":
+        native: "আটজন মহিলা এখানে আছেন।"
+        bases:
+          "Eight": "আট"
+          "women": "মহিলারা"
+          "are": "হন"
+          "here": "এখানে"
+      "No, eight.":
+        native: "না, আট।"
+        bases:
+          "No": "না"
+          "eight": "আট"
+  "en-0118":
+    native: "নয়"
+    notes:
+      "n1": "উচ্চারণ: নাইন। শুরুতে আর শেষে, দুই জায়গাতেই n-এর আওয়াজ।"
+    examples:
+      "Nine, please.":
+        native: "নয়টা দিন।"
+        bases:
+          "Nine": "নয়"
+          "please": "দয়া করে"
+      "Nine houses are small.":
+        native: "নয়টি বাড়ি ছোট।"
+        bases:
+          "Nine": "নয়"
+          "houses": "বাড়িগুলো"
+          "are": "হন"
+          "small": "ছোট"
+  "en-0119":
+    native: "দশ"
+    notes:
+      "n1": "উচ্চারণ: টেন। ten-এর পরের সংখ্যাগুলো আলাদা করে শিখতে হয়।"
+    examples:
+      "Ten men are here.":
+        native: "দশজন পুরুষ এখানে আছে।"
+        bases:
+          "Ten": "দশ"
+          "men": "পুরুষরা"
+          "are": "হন"
+          "here": "এখানে"
+      "I want ten, please.":
+        native: "আমাকে দশটা দিন।"
+        bases:
+          "I": "আমি"
+          "want": "চাওয়া"
+          "ten": "দশ"
+          "please": "দয়া করে"
+  "en-0120":
+    native: "মা"
+    notes:
+      "n1": "উচ্চারণ: মাদার। মুখের কথায় mum বা mom বলে। এখানে th 'দ'-এর মতো।"
+    examples:
+      "This is my mother.":
+        native: "ইনি আমার মা।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "my": "আমার"
+          "mother": "মা"
+      "My mother is here.":
+        native: "আমার মা এখানে আছেন।"
+        bases:
+          "My": "আমার"
+          "mother": "মা"
+          "is": "হয়"
+          "here": "এখানে"
+  "en-0121":
+    native: "বাবা"
+    notes:
+      "n1": "উচ্চারণ: ফাদার। মুখের কথায় dad বলে।"
+    examples:
+      "This is my father.":
+        native: "ইনি আমার বাবা।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "my": "আমার"
+          "father": "বাবা"
+      "My father is there.":
+        native: "আমার বাবা ওখানে আছেন।"
+        bases:
+          "My": "আমার"
+          "father": "বাবা"
+          "is": "হয়"
+          "there": "ওখানে"
+  "en-0122":
+    native: "বাচ্চা"
+    alt_native: ["শিশু"]
+    notes:
+      "n1": "উচ্চারণ: চাইল্ড। বহুবচন children, childs নয়।"
+    examples:
+      "The child is small.":
+        native: "বাচ্চাটা ছোট।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "child": "বাচ্চা"
+          "is": "হয়"
+          "small": "ছোট"
+      "She is a good child.":
+        native: "সে ভালো বাচ্চা।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "a": "একটি"
+          "good": "ভালো"
+          "child": "বাচ্চা"
+  "en-0123":
+    native: "পুরুষ"
+    alt_native: ["লোক"]
+    notes:
+      "n1": "উচ্চারণ: ম্যান। বহুবচন men।"
+    examples:
+      "The man is big.":
+        native: "লোকটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "man": "পুরুষ"
+          "is": "হয়"
+          "big": "বড়"
+      "He is a good man.":
+        native: "তিনি ভালো মানুষ।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "a": "একটি"
+          "good": "ভালো"
+          "man": "পুরুষ"
+  "en-0124":
+    native: "মহিলা"
+    notes:
+      "n1": "উচ্চারণ: উম্যান। বহুবচন women, উচ্চারণ 'উইমিন'।"
+    examples:
+      "The woman is there.":
+        native: "মহিলা ওখানে আছেন।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "woman": "মহিলা"
+          "is": "হয়"
+          "there": "ওখানে"
+      "She is a good woman.":
+        native: "তিনি ভালো মহিলা।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "a": "একটি"
+          "good": "ভালো"
+          "woman": "মহিলা"
+  "en-0125":
+    native: "জল"
+    alt_native: ["পানি"]
+    notes:
+      "n1": "উচ্চারণ: ওয়াটার। জল গোনা যায় না: a water নয়, some water বলে।"
+    examples:
+      "Water, please.":
+        native: "একটু জল দিন।"
+        bases:
+          "Water": "জল"
+          "please": "দয়া করে"
+      "The water is good.":
+        native: "জলটা ভালো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "water": "জল"
+          "is": "হয়"
+          "good": "ভালো"
+  "en-0126":
+    native: "খাবার"
+    notes:
+      "n1": "উচ্চারণ: ফুড। food-ও সাধারণত গোনা যায় না: some food।"
+    examples:
+      "The food is good.":
+        native: "খাবারটা ভালো।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "food": "খাবার"
+          "is": "হয়"
+          "good": "ভালো"
+      "I want food.":
+        native: "আমার খাবার চাই।"
+        bases:
+          "I": "আমি"
+          "want": "চাওয়া"
+          "food": "খাবার"
+  "en-0127":
+    native: "বাড়ি"
+    notes:
+      "n1": "উচ্চারণ: হাউস। house হলো বাড়িটা; আপনজনের 'ঘর' হলো home।"
+    examples:
+      "This is my house.":
+        native: "এটা আমার বাড়ি।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "my": "আমার"
+          "house": "বাড়ি"
+      "The house is big.":
+        native: "বাড়িটা বড়।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "big": "বড়"
+  "en-0128":
+    native: "ভালো"
+    notes:
+      "n1": "উচ্চারণ: গুড। বহুবচন বা লিঙ্গে good বদলায় না।"
+    examples:
+      "This food is good.":
+        native: "এই খাবারটা ভালো।"
+        bases:
+          "This": "এটা"
+          "food": "খাবার"
+          "is": "হয়"
+          "good": "ভালো"
+      "She is a good mother.":
+        native: "তিনি ভালো মা।"
+        bases:
+          "She": "সে (মহিলা)"
+          "is": "হয়"
+          "a": "একটি"
+          "good": "ভালো"
+          "mother": "মা"
+  "en-0129":
+    native: "বড়"
+    notes:
+      "n1": "উচ্চারণ: বিগ। আকারে বড় বোঝাতে big; উল্টো small।"
+    examples:
+      "It is a big city.":
+        native: "এটা বড় শহর।"
+        bases:
+          "It": "এটা"
+          "is": "হয়"
+          "a": "একটি"
+          "big": "বড়"
+          "city": "শহর"
+      "My house is big.":
+        native: "আমার বাড়ি বড়।"
+        bases:
+          "My": "আমার"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "big": "বড়"
+  "en-0130":
+    native: "ছোট"
+    notes:
+      "n1": "উচ্চারণ: স্মল। শুরুতে sm-এর আগে 'ই' জুড়বেন না: 'ইস্মল' নয়।"
+    examples:
+      "My house is small.":
+        native: "আমার বাড়ি ছোট।"
+        bases:
+          "My": "আমার"
+          "house": "বাড়ি"
+          "is": "হয়"
+          "small": "ছোট"
+      "The child is very small.":
+        native: "বাচ্চাটা খুব ছোট।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "child": "বাচ্চা"
+          "is": "হয়"
+          "very": "খুব"
+          "small": "ছোট"
+  "en-0131":
+    native: "এখানে"
+    notes:
+      "n1": "উচ্চারণ: হিয়ার। hear (শোনা) শুনতে একই রকম।"
+    examples:
+      "I am not here.":
+        native: "আমি এখানে নেই।"
+        bases:
+          "I": "আমি"
+          "am": "হই"
+          "not": "না"
+          "here": "এখানে"
+      "Come here.":
+        native: "এখানে এসো।"
+        bases:
+          "Come": "আসা"
+          "here": "এখানে"
+  "en-0132":
+    native: "ওখানে"
+    alt_native: ["সেখানে"]
+    notes:
+      "n1": "উচ্চারণ: দেয়ার। There is আর There are মানে 'আছে'-ও হয়।"
+    examples:
+      "The water is there.":
+        native: "জল ওখানে আছে।"
+        bases:
+          "The": "নির্দিষ্ট (-টা)"
+          "water": "জল"
+          "is": "হয়"
+          "there": "ওখানে"
+      "He is not there.":
+        native: "সে ওখানে নেই।"
+        bases:
+          "He": "সে (পুরুষ)"
+          "is": "হয়"
+          "not": "না"
+          "there": "ওখানে"
+  "en-0133":
+    native: "কী"
+    notes:
+      "n1": "উচ্চারণ: হোয়াট। প্রশ্নের শব্দ বাক্যের শুরুতে আসে: What is this?"
+    examples:
+      "What is this?":
+        native: "এটা কী?"
+        bases:
+          "What": "কী"
+          "is": "হয়"
+          "this": "এটা"
+      "What do you want?":
+        native: "আপনার কী চাই?"
+        bases:
+          "What": "কী"
+          "do": "(প্রশ্ন বানানোর শব্দ)"
+          "you": "আপনি"
+          "want": "চাওয়া"
+  "en-0134":
+    native: "এটা"
+    notes:
+      "n1": "উচ্চারণ: দিস। কাছের জিনিসের জন্য this আর দূরের জিনিসের জন্য that।"
+    examples:
+      "This is water.":
+        native: "এটা জল।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "water": "জল"
+      "Is this your house?":
+        native: "এটা কি আপনার বাড়ি?"
+        bases:
+          "Is": "হয়"
+          "this": "এটা"
+          "your": "আপনার"
+          "house": "বাড়ি"
+  "en-0135":
+    native: "আমার"
+    notes:
+      "n1": "উচ্চারণ: মাই। my-এর সঙ্গে a বা the বসে না: my house।"
+    examples:
+      "This is my child.":
+        native: "এটা আমার বাচ্চা।"
+        bases:
+          "This": "এটা"
+          "is": "হয়"
+          "my": "আমার"
+          "child": "বাচ্চা"
+      "My children are here.":
+        native: "আমার বাচ্চারা এখানে আছে।"
+        bases:
+          "My": "আমার"
+          "children": "বাচ্চারা"
+          "are": "হন"
+          "here": "এখানে"
+  "en-0180":
+    native: "আমি, আপনি, সে: সর্বনাম"
+    explanation: "ইংরেজির কর্তা সর্বনাম সাতটি: I, you, he, she, it, we, they। you আপনি, তুমি, তুই তিনটের জন্যই, আর he, she, it 'সে'-কে পুরুষ, মহিলা আর জিনিসে ভাগ করে।"
+  "en-0181":
+    native: "এক থেকে দশ"
+    explanation: "one থেকে ten পর্যন্ত শব্দগুলো এক এক করে মুখস্থ করতে হয়; এতে কোনও নিয়ম নেই। পরের সংখ্যাগুলো এগুলো থেকেই তৈরি।"

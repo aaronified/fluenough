@@ -1,0 +1,409 @@
+# English first words: yes and no, the pronouns, one to ten, the family and
+# a few everyday words. Two set cards teach the pronouns and the numbers.
+# IPA: the Received Pronunciation forms of the words' English Wiktionary
+# entries; a sentence's is its words' joined, with the weak forms of a, the
+# and to.
+schema: 1
+id: "en-first-words"
+part: "core"
+kind: "vocab"
+language: { code: "en", iso639_3: "eng", name: "English", script: "latin", tts: "en-IN", icon: "En" }
+license: "CC-BY-SA-4.0"
+theme: "first-words"
+tags: ["beginner", "unreviewed"]
+cards:
+  - id: "en-0101"
+    target: "yes"
+    ipa: "jɛs"
+    pos: "adv"
+    tags: ["answer"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Yes, please.", ipa: "jɛs pliːz", bases: [{ word: "Yes", base: "yes" }, { word: "please", base: "please" }] }
+      - { target: "Yes, thank you.", ipa: "jɛs θæŋk juː", bases: [{ word: "Yes", base: "yes" }, { word: "thank", base: "thank" }, { word: "you", base: "you" }] }
+  - id: "en-0102"
+    target: "no"
+    ipa: "nəʊ"
+    pos: "adv"
+    tags: ["answer"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "No, thank you.", ipa: "nəʊ θæŋk juː", bases: [{ word: "No", base: "no" }, { word: "thank", base: "thank" }, { word: "you", base: "you" }] }
+      - { target: "No, I don't know.", ipa: "nəʊ aɪ dəʊnt nəʊ", bases: [{ word: "No", base: "no" }, { word: "I", base: "I" }, { word: "don't", base: "do not" }, { word: "know", base: "know" }] }
+  - id: "en-0103"
+    target: "I"
+    ipa: "aɪ"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am here.", ipa: "aɪ æm hɪə", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "I am fine.", ipa: "aɪ æm faɪn", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "fine", base: "fine" }] }
+  - id: "en-0104"
+    target: "you"
+    ipa: "juː"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "You are here.", ipa: "juː ɑː hɪə", bases: [{ word: "You", base: "you" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "Are you fine?", ipa: "ɑː juː faɪn", bases: [{ word: "Are", base: "be" }, { word: "you", base: "you" }, { word: "fine", base: "fine" }] }
+  - id: "en-0105"
+    target: "he"
+    ipa: "hiː"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "He is my father.", ipa: "hiː ɪz maɪ ˈfɑːðə", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "father", base: "father" }] }
+      - { target: "He is here.", ipa: "hiː ɪz hɪə", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+  - id: "en-0106"
+    target: "she"
+    ipa: "ʃiː"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "She is my mother.", ipa: "ʃiː ɪz maɪ ˈmʌðə", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "mother", base: "mother" }] }
+      - { target: "She is there.", ipa: "ʃiː ɪz ðɛə", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "there", base: "there" }] }
+  - id: "en-0107"
+    target: "it"
+    ipa: "ɪt"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "What is it?", ipa: "wɒt ɪz ɪt", bases: [{ word: "What", base: "what" }, { word: "is", base: "be" }, { word: "it", base: "it" }] }
+      - { target: "It is good.", ipa: "ɪt ɪz ɡʊd", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-0108"
+    target: "we"
+    ipa: "wiː"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "We are here.", ipa: "wiː ɑː hɪə", bases: [{ word: "We", base: "we" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "We are fine.", ipa: "wiː ɑː faɪn", bases: [{ word: "We", base: "we" }, { word: "are", base: "be" }, { word: "fine", base: "fine" }] }
+  - id: "en-0109"
+    target: "they"
+    ipa: "ðeɪ"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "They are there.", ipa: "ðeɪ ɑː ðɛə", bases: [{ word: "They", base: "they" }, { word: "are", base: "be" }, { word: "there", base: "there" }] }
+      - { target: "They are my children.", ipa: "ðeɪ ɑː maɪ ˈtʃɪldɹən", bases: [{ word: "They", base: "they" }, { word: "are", base: "be" }, { word: "my", base: "my" }, { word: "children", base: "child" }] }
+  - id: "en-0110"
+    target: "one"
+    ipa: "wʌn"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "One, two, three.", ipa: "wʌn tuː θɹiː", bases: [{ word: "One", base: "one" }, { word: "two", base: "two" }, { word: "three", base: "three" }] }
+      - { target: "I have one child.", ipa: "aɪ hæv wʌn tʃaɪld", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "one", base: "one" }, { word: "child", base: "child" }] }
+  - id: "en-0111"
+    target: "two"
+    ipa: "tuː"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have two children.", ipa: "aɪ hæv tuː ˈtʃɪldɹən", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "two", base: "two" }, { word: "children", base: "child" }] }
+      - { target: "Two men are here.", ipa: "tuː mɛn ɑː hɪə", bases: [{ word: "Two", base: "two" }, { word: "men", base: "man" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+  - id: "en-0112"
+    target: "three"
+    ipa: "θɹiː"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Three women are there.", ipa: "θɹiː ˈwɪmɪn ɑː ðɛə", bases: [{ word: "Three", base: "three" }, { word: "women", base: "woman" }, { word: "are", base: "be" }, { word: "there", base: "there" }] }
+      - { target: "We have three houses.", ipa: "wiː hæv θɹiː ˈhaʊzɪz", bases: [{ word: "We", base: "we" }, { word: "have", base: "have" }, { word: "three", base: "three" }, { word: "houses", base: "house" }] }
+  - id: "en-0113"
+    target: "four"
+    ipa: "fɔː"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "She has four children.", ipa: "ʃiː hæz fɔː ˈtʃɪldɹən", bases: [{ word: "She", base: "she" }, { word: "has", base: "have" }, { word: "four", base: "four" }, { word: "children", base: "child" }] }
+      - { target: "I see four houses.", ipa: "aɪ siː fɔː ˈhaʊzɪz", bases: [{ word: "I", base: "I" }, { word: "see", base: "see" }, { word: "four", base: "four" }, { word: "houses", base: "house" }] }
+  - id: "en-0114"
+    target: "five"
+    ipa: "faɪv"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I want five.", ipa: "aɪ wɒnt faɪv", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "five", base: "five" }] }
+      - { target: "Five men are there.", ipa: "faɪv mɛn ɑː ðɛə", bases: [{ word: "Five", base: "five" }, { word: "men", base: "man" }, { word: "are", base: "be" }, { word: "there", base: "there" }] }
+  - id: "en-0115"
+    target: "six"
+    ipa: "sɪks"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Six, please.", ipa: "sɪks pliːz", bases: [{ word: "Six", base: "six" }, { word: "please", base: "please" }] }
+      - { target: "They have six children.", ipa: "ðeɪ hæv sɪks ˈtʃɪldɹən", bases: [{ word: "They", base: "they" }, { word: "have", base: "have" }, { word: "six", base: "six" }, { word: "children", base: "child" }] }
+  - id: "en-0116"
+    target: "seven"
+    ipa: "ˈsɛvən"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I have seven.", ipa: "aɪ hæv ˈsɛvən", bases: [{ word: "I", base: "I" }, { word: "have", base: "have" }, { word: "seven", base: "seven" }] }
+      - { target: "We see seven women.", ipa: "wiː siː ˈsɛvən ˈwɪmɪn", bases: [{ word: "We", base: "we" }, { word: "see", base: "see" }, { word: "seven", base: "seven" }, { word: "women", base: "woman" }] }
+  - id: "en-0117"
+    target: "eight"
+    ipa: "eɪt"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Eight women are here.", ipa: "eɪt ˈwɪmɪn ɑː hɪə", bases: [{ word: "Eight", base: "eight" }, { word: "women", base: "woman" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "No, eight.", ipa: "nəʊ eɪt", bases: [{ word: "No", base: "no" }, { word: "eight", base: "eight" }] }
+  - id: "en-0118"
+    target: "nine"
+    ipa: "naɪn"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Nine, please.", ipa: "naɪn pliːz", bases: [{ word: "Nine", base: "nine" }, { word: "please", base: "please" }] }
+      - { target: "Nine houses are small.", ipa: "naɪn ˈhaʊzɪz ɑː smɔːl", bases: [{ word: "Nine", base: "nine" }, { word: "houses", base: "house" }, { word: "are", base: "be" }, { word: "small", base: "small" }] }
+  - id: "en-0119"
+    target: "ten"
+    ipa: "tɛn"
+    pos: "other"
+    tags: ["number"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Ten men are here.", ipa: "tɛn mɛn ɑː hɪə", bases: [{ word: "Ten", base: "ten" }, { word: "men", base: "man" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+      - { target: "I want ten, please.", ipa: "aɪ wɒnt tɛn pliːz", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "ten", base: "ten" }, { word: "please", base: "please" }] }
+  - id: "en-0120"
+    target: "mother"
+    ipa: "ˈmʌðə"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is my mother.", ipa: "ðɪs ɪz maɪ ˈmʌðə", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "mother", base: "mother" }] }
+      - { target: "My mother is here.", ipa: "maɪ ˈmʌðə ɪz hɪə", bases: [{ word: "My", base: "my" }, { word: "mother", base: "mother" }, { word: "is", base: "be" }, { word: "here", base: "here" }] }
+  - id: "en-0121"
+    target: "father"
+    ipa: "ˈfɑːðə"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is my father.", ipa: "ðɪs ɪz maɪ ˈfɑːðə", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "father", base: "father" }] }
+      - { target: "My father is there.", ipa: "maɪ ˈfɑːðə ɪz ðɛə", bases: [{ word: "My", base: "my" }, { word: "father", base: "father" }, { word: "is", base: "be" }, { word: "there", base: "there" }] }
+  - id: "en-0122"
+    target: "child"
+    ipa: "tʃaɪld"
+    pos: "noun"
+    tags: ["family"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The child is small.", ipa: "ðə tʃaɪld ɪz smɔːl", bases: [{ word: "The", base: "the" }, { word: "child", base: "child" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+      - { target: "She is a good child.", ipa: "ʃiː ɪz ə ɡʊd tʃaɪld", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "good", base: "good" }, { word: "child", base: "child" }] }
+  - id: "en-0123"
+    target: "man"
+    ipa: "mæn"
+    picture: "👨"
+    pos: "noun"
+    tags: ["people"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The man is big.", ipa: "ðə mæn ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "man", base: "man" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+      - { target: "He is a good man.", ipa: "hiː ɪz ə ɡʊd mæn", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "good", base: "good" }, { word: "man", base: "man" }] }
+  - id: "en-0124"
+    target: "woman"
+    ipa: "ˈwʊmən"
+    picture: "👩"
+    pos: "noun"
+    tags: ["people"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The woman is there.", ipa: "ðə ˈwʊmən ɪz ðɛə", bases: [{ word: "The", base: "the" }, { word: "woman", base: "woman" }, { word: "is", base: "be" }, { word: "there", base: "there" }] }
+      - { target: "She is a good woman.", ipa: "ʃiː ɪz ə ɡʊd ˈwʊmən", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "good", base: "good" }, { word: "woman", base: "woman" }] }
+  - id: "en-0125"
+    target: "water"
+    ipa: "ˈwɔːtə"
+    picture: "💧"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "Water, please.", ipa: "ˈwɔːtə pliːz", bases: [{ word: "Water", base: "water" }, { word: "please", base: "please" }] }
+      - { target: "The water is good.", ipa: "ðə ˈwɔːtə ɪz ɡʊd", bases: [{ word: "The", base: "the" }, { word: "water", base: "water" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+  - id: "en-0126"
+    target: "food"
+    ipa: "fuːd"
+    pos: "noun"
+    tags: ["food"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The food is good.", ipa: "ðə fuːd ɪz ɡʊd", bases: [{ word: "The", base: "the" }, { word: "food", base: "food" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+      - { target: "I want food.", ipa: "aɪ wɒnt fuːd", bases: [{ word: "I", base: "I" }, { word: "want", base: "want" }, { word: "food", base: "food" }] }
+  - id: "en-0127"
+    target: "house"
+    ipa: "haʊs"
+    picture: "🏠"
+    pos: "noun"
+    tags: ["home"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is my house.", ipa: "ðɪs ɪz maɪ haʊs", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "house", base: "house" }] }
+      - { target: "The house is big.", ipa: "ðə haʊs ɪz bɪɡ", bases: [{ word: "The", base: "the" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-0128"
+    target: "good"
+    ipa: "ɡʊd"
+    pos: "adj"
+    tags: ["quality"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This food is good.", ipa: "ðɪs fuːd ɪz ɡʊd", bases: [{ word: "This", base: "this" }, { word: "food", base: "food" }, { word: "is", base: "be" }, { word: "good", base: "good" }] }
+      - { target: "She is a good mother.", ipa: "ʃiː ɪz ə ɡʊd ˈmʌðə", bases: [{ word: "She", base: "she" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "good", base: "good" }, { word: "mother", base: "mother" }] }
+  - id: "en-0129"
+    target: "big"
+    ipa: "bɪɡ"
+    pos: "adj"
+    tags: ["quality"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "It is a big city.", ipa: "ɪt ɪz ə bɪɡ ˈsɪti", bases: [{ word: "It", base: "it" }, { word: "is", base: "be" }, { word: "a", base: "a" }, { word: "big", base: "big" }, { word: "city", base: "city" }] }
+      - { target: "My house is big.", ipa: "maɪ haʊs ɪz bɪɡ", bases: [{ word: "My", base: "my" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "big", base: "big" }] }
+  - id: "en-0130"
+    target: "small"
+    ipa: "smɔːl"
+    pos: "adj"
+    tags: ["quality"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "My house is small.", ipa: "maɪ haʊs ɪz smɔːl", bases: [{ word: "My", base: "my" }, { word: "house", base: "house" }, { word: "is", base: "be" }, { word: "small", base: "small" }] }
+      - { target: "The child is very small.", ipa: "ðə tʃaɪld ɪz ˈvɛɹi smɔːl", bases: [{ word: "The", base: "the" }, { word: "child", base: "child" }, { word: "is", base: "be" }, { word: "very", base: "very" }, { word: "small", base: "small" }] }
+  - id: "en-0131"
+    target: "here"
+    ipa: "hɪə"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "I am not here.", ipa: "aɪ æm nɒt hɪə", bases: [{ word: "I", base: "I" }, { word: "am", base: "be" }, { word: "not", base: "not" }, { word: "here", base: "here" }] }
+      - { target: "Come here.", ipa: "kʌm hɪə", bases: [{ word: "Come", base: "come" }, { word: "here", base: "here" }] }
+  - id: "en-0132"
+    target: "there"
+    ipa: "ðɛə"
+    pos: "adv"
+    tags: ["place"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "The water is there.", ipa: "ðə ˈwɔːtə ɪz ðɛə", bases: [{ word: "The", base: "the" }, { word: "water", base: "water" }, { word: "is", base: "be" }, { word: "there", base: "there" }] }
+      - { target: "He is not there.", ipa: "hiː ɪz nɒt ðɛə", bases: [{ word: "He", base: "he" }, { word: "is", base: "be" }, { word: "not", base: "not" }, { word: "there", base: "there" }] }
+  - id: "en-0133"
+    target: "what"
+    ipa: "wɒt"
+    pos: "pronoun"
+    tags: ["question-word"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "What is this?", ipa: "wɒt ɪz ðɪs", bases: [{ word: "What", base: "what" }, { word: "is", base: "be" }, { word: "this", base: "this" }] }
+      - { target: "What do you want?", ipa: "wɒt duː juː wɒnt", bases: [{ word: "What", base: "what" }, { word: "do", base: "do" }, { word: "you", base: "you" }, { word: "want", base: "want" }] }
+  - id: "en-0134"
+    target: "this"
+    ipa: "ðɪs"
+    pos: "pronoun"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is water.", ipa: "ðɪs ɪz ˈwɔːtə", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "water", base: "water" }] }
+      - { target: "Is this your house?", ipa: "ɪz ðɪs jɔː haʊs", bases: [{ word: "Is", base: "be" }, { word: "this", base: "this" }, { word: "your", base: "you" }, { word: "house", base: "house" }] }
+  - id: "en-0135"
+    target: "my"
+    ipa: "maɪ"
+    pos: "other"
+    tags: ["pronoun"]
+    notes:
+      - { id: "n1", kind: "note" }
+    bases: "self"
+    examples:
+      - { target: "This is my child.", ipa: "ðɪs ɪz maɪ tʃaɪld", bases: [{ word: "This", base: "this" }, { word: "is", base: "be" }, { word: "my", base: "my" }, { word: "child", base: "child" }] }
+      - { target: "My children are here.", ipa: "maɪ ˈtʃɪldɹən ɑː hɪə", bases: [{ word: "My", base: "my" }, { word: "children", base: "child" }, { word: "are", base: "be" }, { word: "here", base: "here" }] }
+  - id: "en-0180"
+    kind: "set"
+    members: [{ ref: "en-0103" }, { ref: "en-0104" }, { ref: "en-0105" }, { ref: "en-0106" }, { ref: "en-0107" }, { ref: "en-0108" }, { ref: "en-0109" }]
+  - id: "en-0181"
+    kind: "set"
+    members: [{ ref: "en-0110" }, { ref: "en-0111" }, { ref: "en-0112" }, { ref: "en-0113" }, { ref: "en-0114" }, { ref: "en-0115" }, { ref: "en-0116" }, { ref: "en-0117" }, { ref: "en-0118" }, { ref: "en-0119" }]
