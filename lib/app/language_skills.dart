@@ -944,8 +944,14 @@ extension LanguageSkillsOnState on AppState {
       for (final id in levels?.keys ?? const <String>[])
         ?SkillKey.parse(id)?.script,
     };
+    // With no skills stored, a course practises the scripts it is learned in,
+    // as its card shows.
+    final older = settings.languageSkillsOf(code) == null
+        ? settings.scriptsLearned(code, primary: primaryScript(code))
+        : const <String>{};
     bool well(SkillKey key) {
-      final practised = stored.stateOf(key) == SkillState.learn;
+      final practised =
+          stored.stateOf(key) == SkillState.learn || older.contains(key.script);
       if (key.script == appScript && (code != app || !practised)) return true;
       if (levels?[key.id] case final level?) return level == SkillLevel.well;
       if (stored.stateOf(key) == SkillState.know) return true;

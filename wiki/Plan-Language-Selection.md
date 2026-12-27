@@ -242,6 +242,9 @@ Understand or Read, and the partner moves while the finger is still down.
   reading-the-letter drills, Write letters the writing ones.
 - A passage deck listed under the path's `alphabet` is not a letter deck: it
   needs the script, Read governs it, and it stays when the letters are known.
+  Its questions are no new letter and no script left to teach, the script is
+  learned once its letter decks are, and one the lessons can ask in no mode
+  counts as finished.
 - Grammar, matching pairs, choosing and sound contrasts are asked whatever is
   switched.
 - Lessons, due counts, unit completion, placement credit, reminders and the
@@ -318,6 +321,19 @@ backup) brings stored skills to the switches, with no notice to the learner:
 
 A course is never left with nothing practised, and the app's own language in
 its script is left as it is.
+
+One departure from "stays as stored": no letters were taught of a script with
+neither Read nor Write in lessons, so where one of its two letter levels is
+"Know it", the other is set to "Know it" too. Else the switch now on would
+bring the letter decks back.
+
+A course learned in no script by a learner who never saved the Languages page
+has no stored skills. It is given them from the older lists, by the same
+table, so that lessons ask what its card shows: without a script read already,
+no seen or written words. A course with none that is learned in its scripts
+stores nothing and practises those scripts. Storing for it too would mark its
+Understand and Speak as being learned, and a language also listed as spoken
+would no longer count as known for reviewing.
 
 An old backup has no `language_model`, so restoring it sets `''` from the
 defaults and the migration runs. A new backup on an old app keeps working from

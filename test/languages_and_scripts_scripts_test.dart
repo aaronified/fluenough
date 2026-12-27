@@ -41,12 +41,14 @@ Set<String> decksOf(Iterable<List<DeckEntry>> units) => <String>{
 /// letters count in full.
 
 AppState hindiWithout() => AppState.test(
+  // Past the move to the switches, which would turn Write off for a course
+  // learned in no script: these read the screens of a word still typed.
   settings: SettingsNotifier(
     spokenLanguages: const <String>['en'],
     learningLanguages: const <String>['hi', 'es'],
     learningChosen: true,
     noAlphabet: const <String>{'hi'},
-  ),
+  )..languageModel = '3',
 );
 
 Future<AppState> hindustani(Set<String>? scripts) async {

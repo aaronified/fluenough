@@ -174,8 +174,16 @@ extension LanguageMigration on AppState {
   /// nothing.
   void _toSwitches() {
     var waiting = false;
-    for (final code in settings.languagesWithSkills.toList()) {
+    final codes = <String>{
+      ...settings.languagesWithSkills,
+      if (settings.learningChosen) ...learningCodes,
+    };
+    for (final code in codes) {
       try {
+        if (!_keepOlderSkills(code)) {
+          waiting = true;
+          continue;
+        }
         _giveSwitches(code);
       } on Object catch (e, stack) {
         log.warning(describeError('Giving $code switches failed', e, stack));
@@ -183,6 +191,41 @@ extension LanguageMigration on AppState {
       }
     }
     if (!waiting) settings.languageModel = '3';
+  }
+
+  /// Keeps what the older lists say of a course that has no stored skills and
+  /// is learned in no script: its card shows Read and Write off, which lessons
+  /// read only from stored skills. False to try again, as its own script is
+  /// not known yet.
+  bool _keepOlderSkills(String code) {
+    if (settings.languageSkillsOf(code) != null ||
+        settings.scriptsLearned(code, primary: latinScript).isNotEmpty) {
+      return true;
+    }
+    final own = ownScriptOf(code);
+    final downloads = deckDownloads;
+    if (own == null && downloads != null && downloads.index == null) {
+      return false;
+    }
+    // A sign course has no Read or Write to show off.
+    if (own == 'signwriting') return true;
+    String readKey(String script) => script == own ? code : '$code:$script';
+    settings.setLanguageSkills(
+      code,
+      skillsFromLegacy(
+        scripts: <String>{
+          ?own,
+          for (final key in settings.scriptsRead.keys)
+            if (readKeyLanguage(key) == code && key.contains(':'))
+              key.split(':').last,
+        },
+        learned: true,
+        known: settings.spokenLanguages.contains(code),
+        learnedScripts: const <String>{},
+        readsScript: (s) => settings.scriptsRead[readKey(s)] ?? false,
+      ).toStored(),
+    );
+    return true;
   }
 
   /// Switches [code]'s course as its stored skills had it: a Read, Write or
@@ -199,8 +242,9 @@ extension LanguageMigration on AppState {
     }
     final stored = settings.languageSkillsOf(code);
     if (stored == null) return;
-    var skills = LanguageSkills.fromStored(stored);
-    if (!skills.anyLearn) return;
+    final before = LanguageSkills.fromStored(stored);
+    if (!before.anyLearn) return;
+    var skills = before;
     final levels = <String, int>{...?settings.languageLevelsOf(code)};
     final auto = <String>{...settings.autoOffOf(code)};
     // The app's own language in its script is never practised, and what was
@@ -228,6 +272,19 @@ extension LanguageMigration on AppState {
         skills = skills.withState(key, SkillState.learn);
       }
       if (knowIt) levels[key.id] = SkillLevel.well;
+    }
+
+    // No letters were taught of a script with neither Read nor Write in
+    // lessons. Where one of the two is "Know it", so is the other, or the
+    // switch now on would bring the letter decks back.
+    for (final script in <String>{for (final key in keys) ?key.script}) {
+      final letters = before.keysOfScript(script);
+      if (letters.every((k) => before.stateOf(k) != SkillState.learn) &&
+          letters.any((k) => levels[k.id] == SkillLevel.well)) {
+        for (final key in letters) {
+          levels[key.id] = SkillLevel.well;
+        }
+      }
     }
 
     bool on(SkillKey key) {

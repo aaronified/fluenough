@@ -4,6 +4,8 @@
 // "Know it" switches Understand off and saying less switches it on again, and
 // what was stored before the switches is brought to them once.
 
+import 'dart:ui' show Locale;
+
 import 'package:fluenough/app/app_state.dart';
 import 'package:fluenough/app/deck_catalog.dart';
 import 'package:fluenough/app/language_migration.dart';
@@ -15,6 +17,7 @@ import 'package:fluenough/core/languages/language_levels.dart';
 import 'package:fluenough/core/languages/language_skills.dart';
 import 'package:fluenough/core/models/card.dart' as models show Card;
 import 'package:fluenough/core/models/drill_mode.dart';
+import 'package:fluenough/features/decks/path_model.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 import 'support/picker.dart';
@@ -88,9 +91,12 @@ void main() {
     learningChosen: true,
   );
 
-  Future<AppState> loaded([SettingsNotifier? settings]) async {
+  Future<AppState> loaded([
+    SettingsNotifier? settings,
+    Map<String, String> decks = _tamil,
+  ]) async {
     final state = AppState.test(
-      decks: MemoryDeckSource(_tamil),
+      decks: MemoryDeckSource(decks),
       settings: settings ?? learner(),
       now: _now,
     );
@@ -131,6 +137,11 @@ void main() {
       item.card.id,
   };
 
+  List<String> courseIds(AppState state) => <String>[
+    for (final unit in state.courseUnits('ta'))
+      for (final entry in unit) entry.id,
+  ];
+
   test('Read off leaves seen words out of lessons and due counts, and keeps '
       'the letter drills', () async {
     final state = await withDue();
@@ -159,13 +170,7 @@ void main() {
 
     expect(dueCards(state), <String>{'ta-0001'});
     expect(state.dueForecast(days: 1), <int>[1]);
-    expect(
-      <String>[
-        for (final unit in state.courseUnits('ta'))
-          for (final entry in unit) entry.id,
-      ],
-      <String>['ta-en-words', 'ta-en-story'],
-    );
+    expect(courseIds(state), <String>['ta-en-words', 'ta-en-story']);
     // Lessons still practise reading and writing the words.
     expect(
       state.standingOf(ta).practised,
@@ -200,6 +205,167 @@ void main() {
     expect(state.hasDueInLog('ta'), isTrue);
     // No script unit is left to get past.
     expect(state.scriptLearned('ta'), isTrue);
+  });
+
+  test('a passage in one unit with the letters does not hold the script run '
+      'back, nor its unit where nothing can ask it', () async {
+    final state = await loaded(null, <String, String>{
+      ..._tamil,
+      'decks/ta/ta-path.yaml': '''
+schema: 1
+kind: path
+id: ta-path
+language: ta
+alphabet: [ta-script, ta-story]
+units:
+  - [ta-script, ta-story]
+  - [ta-words]
+''',
+    });
+    state.progress.record(
+      deckId: 'ta-en-script',
+      cardId: 'ta-9001',
+      mode: DrillMode.recognition,
+      grade: 4,
+      now: _now.subtract(const Duration(days: 3)),
+    );
+    UnitStatus first() => courseView(state, 'ta')!.units.first.status;
+    // The passage still waits, and the script is learned all the same.
+    expect(state.scriptLearned('ta'), isTrue);
+    expect(first(), UnitStatus.upNext);
+
+    // Read and Understand off: the passage can be asked in no mode.
+    flip(state, _read);
+    flip(state, _hear);
+
+    expect(first(), UnitStatus.done);
+    expect(state.scriptLearned('ta'), isTrue);
+  });
+
+  test('a passage listed with the letter decks is no script left to teach and '
+      'no new letter', () async {
+    final state = await loaded();
+    for (final (deck, id) in <(String, String)>[
+      ('ta-en-script', 'ta-9001'),
+      ('ta-en-words', 'ta-0001'),
+    ]) {
+      state.progress.record(
+        deckId: deck,
+        cardId: id,
+        mode: DrillMode.recognition,
+        grade: 4,
+        now: _now.subtract(const Duration(days: 3)),
+      );
+    }
+    final lesson = DrillRequest.lesson(language: 'ta');
+    expect(
+      <String>{for (final item in state.lessonFor(lesson)) item.card.id},
+      <String>{'ta-0002'},
+    );
+    expect(state.lessonFor(lesson, scriptOnly: true), isEmpty);
+    expect(state.scriptUntaughtCards('ta'), isEmpty);
+
+    state.progress.record(
+      deckId: 'ta-en-story',
+      cardId: 'ta-0002',
+      mode: DrillMode.reading,
+      grade: 4,
+      now: _now,
+    );
+
+    expect(state.newWordsToday(_now), 1);
+    expect(state.newLettersToday(_now), 0);
+    expect(state.scriptWordsToday(_now), 0);
+  });
+
+  test('a course learned without its alphabet and never saved gets the '
+      'switches its card shows', () async {
+    final state = await loaded(learner()..setLearnsAlphabet('ta', false));
+
+    expect(state.standingOf(ta).practised, <SkillKey>{_speak, _hear});
+    final word = state.drillableModes(card(state, 'ta-en-words'));
+    expect(word, isNot(contains(DrillMode.recognition)));
+    expect(word, isNot(contains(DrillMode.production)));
+
+    // Changing another control moves none of that.
+    say(state, _speak, SkillLevel.little);
+
+    expect(state.drillableModes(card(state, 'ta-en-words')), word);
+    expect(state.settings.learnsAlphabet('ta'), isFalse);
+  });
+
+  test('a script read already and never saved is read in lessons, and its '
+      'letters are not taught', () async {
+    final state = await loaded(
+      learner()
+        ..setLearnsAlphabet('ta', false)
+        ..scriptsRead = <String, bool>{'ta': true},
+    );
+
+    expect(state.standingOf(ta).practised, <SkillKey>{_speak, _hear, _read});
+    expect(state.standingOf(ta).level(_write), SkillLevel.well);
+    final word = state.drillableModes(card(state, 'ta-en-words'));
+    expect(word, contains(DrillMode.recognition));
+    expect(word, isNot(contains(DrillMode.production)));
+    expect(courseIds(state), <String>['ta-en-words', 'ta-en-story']);
+  });
+
+  test('a course in the app\'s own language, never saved, is taught the '
+      'letters its card says it practises', () async {
+    final state = await loaded(learner()..appLocale = const Locale('ta'));
+
+    expect(
+      state.standingOf(ta).practised,
+      containsAll(<SkillKey>[_read, _write]),
+    );
+    expect(courseIds(state), contains('ta-en-script'));
+  });
+
+  test('a script no lesson taught stays untaught where its Read or its Write '
+      'was "Know it"', () async {
+    // Read at "Know it" and Write skipped, and the other way round.
+    for (final (known, skipped, asked, notAsked)
+        in <(SkillKey, SkillKey, DrillMode, DrillMode)>[
+          (_read, _write, DrillMode.recognition, DrillMode.production),
+          (_write, _read, DrillMode.production, DrillMode.recognition),
+        ]) {
+      final state = await loaded(
+        learner()
+          ..languageModel = '2'
+          ..setLanguageSkills('ta', <String, String>{
+            _speak.id: 'learn',
+            _hear.id: 'learn',
+            known.id: 'know',
+          })
+          ..setLanguageLevels('ta', <String, int>{
+            known.id: SkillLevel.well,
+            skipped.id: SkillLevel.notYet,
+          })
+          ..setScriptsLearned('ta', <String>{}),
+      );
+
+      // A letter answered before is not asked again.
+      for (final mode in <DrillMode>[
+        DrillMode.recognition,
+        DrillMode.production,
+      ]) {
+        state.progress.record(
+          deckId: 'ta-en-script',
+          cardId: 'ta-9001',
+          mode: mode,
+          grade: 1,
+          now: _now.subtract(const Duration(days: 3)),
+        );
+      }
+
+      expect(state.standingOf(ta).practised, <SkillKey>{_speak, _hear, known});
+      expect(courseIds(state), <String>['ta-en-words', 'ta-en-story']);
+      expect(dueCards(state), isEmpty);
+      final word = state.drillableModes(card(state, 'ta-en-words'));
+      expect(word, contains(asked));
+      expect(word, isNot(contains(notAsked)));
+      expect(state.scriptLearned('ta'), isTrue);
+    }
   });
 
   test('"Know it" switches Understand off, saying less switches it on again, '
