@@ -1,0 +1,836 @@
+schema: 1
+id: "en-hi-places"
+kind: "layer"
+core: "en-places"
+native: { code: "hi", iso639_3: "hin", name: "Hindi" }
+name: "जगहें"
+description: "गाँव, शहर, पार्क, अस्पताल, बैंक, मंदिर, मस्जिद, चर्च, गुरुद्वारा, कॉलेज, होटल, नदी, समुद्र, पहाड़ और बाक़ी जगहों के नाम। हर शब्द के साथ उसका उच्चारण देवनागरी में लिखा है। अभी तक इसे भाषा के किसी जानकार ने नहीं जाँचा है: कोई ग़लती दिखे तो ज़रूर बताएँ।"
+license: "CC-BY-SA-4.0"
+tags: ["beginner", "unreviewed"]
+cards:
+  "en-2201":
+    native: "जगह"
+    notes:
+      "n1": "उच्चारण: प्लेस। a लंबा ‘ए’ (ei): प्लेस। जगह के लिए; place का मतलब रखना (to put) भी है।"
+    examples:
+      "This place is clean.":
+        native: "यह जगह साफ़ है।"
+        bases:
+          "This": "यह"
+          "place": "जगह"
+          "is": "है"
+          "clean": "साफ़"
+      "Is this a good place?":
+        native: "क्या यह अच्छी जगह है?"
+        bases:
+          "Is": "है"
+          "this": "यह"
+          "a": "एक (कोई)"
+          "good": "अच्छा"
+          "place": "जगह"
+  "en-2202":
+    native: "गाँव"
+    notes:
+      "n1": "उच्चारण: विलेज। v बोलते समय ऊपर के दाँत निचले होंठ पर रखें: विलेज। गाँव के लिए।"
+    examples:
+      "I live in a village.":
+        native: "मैं गाँव में रहता हूँ।"
+        bases:
+          "I": "मैं"
+          "live": "रहना"
+          "in": "में"
+          "a": "एक (कोई)"
+          "village": "गाँव"
+      "This village is small.":
+        native: "यह गाँव छोटा है।"
+        bases:
+          "This": "यह"
+          "village": "गाँव"
+          "is": "है"
+          "small": "छोटा"
+  "en-2203":
+    native: "कस्बा"
+    alt_native: ["छोटा शहर"]
+    notes:
+      "n1": "उच्चारण: टाउन। ow ‘आउ’ जैसा (how में): टाउन। कस्बे या छोटे शहर के लिए।"
+    examples:
+      "Our town is small.":
+        native: "हमारा कस्बा छोटा है।"
+        bases:
+          "Our": "हमारा"
+          "town": "कस्बा"
+          "is": "है"
+          "small": "छोटा"
+      "The town is big.":
+        native: "कस्बा बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "town": "कस्बा"
+          "is": "है"
+          "big": "बड़ा"
+  "en-2204":
+    native: "शहर"
+    notes:
+      "n1": "उच्चारण: सिटी। c यहाँ ‘स’ है, क्योंकि उसके बाद i है: सिटी। बड़े शहर के लिए।"
+    examples:
+      "This city is big.":
+        native: "यह शहर बड़ा है।"
+        bases:
+          "This": "यह"
+          "city": "शहर"
+          "is": "है"
+          "big": "बड़ा"
+      "I visit the city.":
+        native: "मैं शहर घूमने जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "visit": "घूमने जाना"
+          "the": "वह (ख़ास चीज़)"
+          "city": "शहर"
+  "en-2205":
+    native: "पार्क"
+    alt_native: ["बाग़"]
+    notes:
+      "n1": "उच्चारण: पार्क। ar ‘आ’ लंबा और k ‘क’: पार्क। सार्वजनिक बाग़ के लिए; गाड़ी खड़ी करने की जगह भी park है।"
+    examples:
+      "I walk in the park.":
+        native: "मैं पार्क में टहलता हूँ।"
+        bases:
+          "I": "मैं"
+          "walk": "चलना"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "park": "पार्क"
+      "The park is big.":
+        native: "पार्क बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "park": "पार्क"
+          "is": "है"
+          "big": "बड़ा"
+  "en-2206":
+    native: "बग़ीचा"
+    notes:
+      "n1": "उच्चारण: गार्डन। ar ‘आ’ लंबा, और -den ‘डन’: गार्डन। घर का बग़ीचा।"
+    examples:
+      "My garden is green.":
+        native: "मेरा बग़ीचा हरा है।"
+        bases:
+          "My": "मेरा"
+          "garden": "बग़ीचा"
+          "is": "है"
+          "green": "हरा"
+      "Go to the garden.":
+        native: "बग़ीचे में जाओ।"
+        bases:
+          "Go": "जाना"
+          "to": "की ओर"
+          "the": "वह (ख़ास चीज़)"
+          "garden": "बग़ीचा"
+  "en-2207":
+    native: "अस्पताल"
+    notes:
+      "n1": "उच्चारण: हॉस्पिटल। h साफ़ बोला जाता है। इलाज की बड़ी जगह; छोटे क्लिनिक को clinic कहते हैं।"
+    examples:
+      "The hospital is near.":
+        native: "अस्पताल पास है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "hospital": "अस्पताल"
+          "is": "है"
+          "near": "पास"
+      "He is in hospital.":
+        native: "वह अस्पताल में है।"
+        bases:
+          "He": "वह (पुरुष)"
+          "is": "है"
+          "in": "में"
+          "hospital": "अस्पताल"
+  "en-2208":
+    native: "क्लिनिक"
+    alt_native: ["छोटा अस्पताल"]
+    notes:
+      "n1": "उच्चारण: क्लिनिक। i छोटा ‘इ’ है, और c ‘क’: क्लिनिक। डॉक्टर का छोटा क्लिनिक।"
+    examples:
+      "The clinic is open.":
+        native: "क्लिनिक खुला है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "clinic": "क्लिनिक"
+          "is": "है"
+          "open": "खुला"
+      "Go to the clinic.":
+        native: "क्लिनिक जाओ।"
+        bases:
+          "Go": "जाना"
+          "to": "की ओर"
+          "the": "वह (ख़ास चीज़)"
+          "clinic": "क्लिनिक"
+  "en-2209":
+    native: "बैंक"
+    notes:
+      "n1": "उच्चारण: बैंक। a ‘ऐ’ छोटा, और nk ‘ंक’: बैंक। नदी का किनारा (river bank) भी bank कहलाता है।"
+    examples:
+      "I go to the bank.":
+        native: "मैं बैंक जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "go": "जाना"
+          "to": "की ओर"
+          "the": "वह (ख़ास चीज़)"
+          "bank": "बैंक"
+      "This bank is big.":
+        native: "यह बैंक बड़ा है।"
+        bases:
+          "This": "यह"
+          "bank": "बैंक"
+          "is": "है"
+          "big": "बड़ा"
+  "en-2210":
+    native: "पुस्तकालय"
+    notes:
+      "n1": "उच्चारण: लाइब्रेरी। अंत का -ary हल्का ‘अरी’ है: लाइब्रेरी। किताबें पढ़ने या लेने की जगह।"
+    examples:
+      "I read in the library.":
+        native: "मैं लाइब्रेरी में पढ़ता हूँ।"
+        bases:
+          "I": "मैं"
+          "read": "पढ़ना"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "library": "पुस्तकालय"
+      "This library is quiet.":
+        native: "यह लाइब्रेरी शांत है।"
+        bases:
+          "This": "यह"
+          "library": "पुस्तकालय"
+          "is": "है"
+          "quiet": "शांत"
+  "en-2211":
+    native: "मंदिर"
+    notes:
+      "n1": "उच्चारण: टेम्पल। e छोटा ‘ए’, और mp में p बोला जाता है: टेम्पल। मंदिर के लिए।"
+    examples:
+      "The temple is old.":
+        native: "मंदिर पुराना है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "temple": "मंदिर"
+          "is": "है"
+          "old": "पुराना"
+      "Go to the temple.":
+        native: "मंदिर जाओ।"
+        bases:
+          "Go": "जाना"
+          "to": "की ओर"
+          "the": "वह (ख़ास चीज़)"
+          "temple": "मंदिर"
+  "en-2212":
+    native: "मस्जिद"
+    notes:
+      "n1": "उच्चारण: मॉस्क। अंत का -que ‘क’ है, और e चुप रहता है: मॉस्क। मस्जिद के लिए।"
+    examples:
+      "The mosque is big.":
+        native: "मस्जिद बड़ी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "mosque": "मस्जिद"
+          "is": "है"
+          "big": "बड़ा"
+      "Visit a mosque.":
+        native: "एक मस्जिद देखने जाओ।"
+        bases:
+          "Visit": "घूमने जाना"
+          "a": "एक (कोई)"
+          "mosque": "मस्जिद"
+  "en-2213":
+    native: "गिरजाघर"
+    notes:
+      "n1": "उच्चारण: चर्च। ch ‘च’ है, और ur ‘अ’ जैसा: चर्च। ईसाइयों का गिरजाघर।"
+    examples:
+      "This church is old.":
+        native: "यह गिरजाघर पुराना है।"
+        bases:
+          "This": "यह"
+          "church": "गिरजाघर"
+          "is": "है"
+          "old": "पुराना"
+      "I go to church.":
+        native: "मैं गिरजाघर जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "go": "जाना"
+          "to": "की ओर"
+          "church": "गिरजाघर"
+  "en-2214":
+    native: "गुरुद्वारा"
+    notes:
+      "n1": "उच्चारण: गुरुद्वारा। dw में w ‘व’ जैसा, और अंत का -a ‘आ’। सिखों का उपासना-स्थल।"
+    examples:
+      "The gurdwara is clean.":
+        native: "गुरुद्वारा साफ़ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "gurdwara": "गुरुद्वारा"
+          "is": "है"
+          "clean": "साफ़"
+      "Visit the gurdwara.":
+        native: "गुरुद्वारा जाइए।"
+        bases:
+          "Visit": "घूमने जाना"
+          "the": "वह (ख़ास चीज़)"
+          "gurdwara": "गुरुद्वारा"
+  "en-2215":
+    native: "कॉलेज"
+    notes:
+      "n1": "उच्चारण: कॉलिज। अंत का -ege हल्का ‘इज’ जैसा है: कॉलिज। स्कूल के बाद की पढ़ाई की जगह।"
+    examples:
+      "I am in college.":
+        native: "मैं कॉलेज में हूँ।"
+        bases:
+          "I": "मैं"
+          "am": "हूँ"
+          "in": "में"
+          "college": "कॉलेज"
+      "My college is big.":
+        native: "मेरा कॉलेज बड़ा है।"
+        bases:
+          "My": "मेरा"
+          "college": "कॉलेज"
+          "is": "है"
+          "big": "बड़ा"
+  "en-2216":
+    native: "विश्वविद्यालय"
+    notes:
+      "n1": "उच्चारण: यूनिवर्सिटी। u ‘यू’ (you जैसा) से शुरू होता है, और अंत में -ty ‘टी’: यूनिवर्सिटी।"
+    examples:
+      "This university is new.":
+        native: "यह विश्वविद्यालय नया है।"
+        bases:
+          "This": "यह"
+          "university": "विश्वविद्यालय"
+          "is": "है"
+          "new": "नया"
+      "My son is at university.":
+        native: "मेरा बेटा विश्वविद्यालय में है।"
+        bases:
+          "My": "मेरा"
+          "son": "बेटा"
+          "is": "है"
+          "at": "पर"
+          "university": "विश्वविद्यालय"
+  "en-2217":
+    native: "रेस्तराँ"
+    notes:
+      "n1": "उच्चारण: रेस्ट्रॉन्ट। आख़िर का -ant यहाँ ‘ऑन्ट’ जैसा है, ‘अंट’ नहीं। खाना खाने की जगह।"
+    examples:
+      "We eat at the restaurant.":
+        native: "हम रेस्तराँ में खाते हैं।"
+        bases:
+          "We": "हम"
+          "eat": "खाना"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "restaurant": "रेस्तराँ"
+      "The restaurant is open.":
+        native: "रेस्तराँ खुला है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "restaurant": "रेस्तराँ"
+          "is": "है"
+          "open": "खुला"
+  "en-2218":
+    native: "होटल"
+    notes:
+      "n1": "उच्चारण: होटल। h साफ़ बोला जाता है: होटल, ओटल नहीं। रहने और खाने का इंतज़ाम।"
+    examples:
+      "I stay in a hotel.":
+        native: "मैं होटल में रुकता हूँ।"
+        bases:
+          "I": "मैं"
+          "stay": "रुकना"
+          "in": "में"
+          "a": "एक (कोई)"
+          "hotel": "होटल"
+      "This hotel is very clean.":
+        native: "यह होटल बहुत साफ़ है।"
+        bases:
+          "This": "यह"
+          "hotel": "होटल"
+          "is": "है"
+          "very": "बहुत"
+          "clean": "साफ़"
+  "en-2219":
+    native: "सिनेमा घर"
+    notes:
+      "n1": "उच्चारण: सिनेमा। c यहाँ ‘स’ है, और अंत का -a ‘आ’: सिनेमा। फ़िल्म देखने की जगह।"
+    examples:
+      "We go to the cinema.":
+        native: "हम सिनेमा घर जाते हैं।"
+        bases:
+          "We": "हम"
+          "go": "जाना"
+          "to": "की ओर"
+          "the": "वह (ख़ास चीज़)"
+          "cinema": "सिनेमा घर"
+      "The cinema is near.":
+        native: "सिनेमा घर पास है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "cinema": "सिनेमा घर"
+          "is": "है"
+          "near": "पास"
+  "en-2220":
+    native: "थिएटर"
+    alt_native: ["रंगमंच"]
+    notes:
+      "n1": "उच्चारण: थिएटर। th को जीभ दाँतों के बीच रखकर बोलते हैं, और अंत का -re ‘टर’ जैसा लिखा जाता है: थिएटर। नाटक देखने की जगह; अमेरिकी अंग्रेज़ी में इसे theater लिखते हैं।"
+    examples:
+      "I like the theatre.":
+        native: "मुझे थिएटर पसंद है।"
+        bases:
+          "I": "मैं"
+          "like": "पसंद करना"
+          "the": "वह (ख़ास चीज़)"
+          "theatre": "थिएटर"
+      "This theatre is old.":
+        native: "यह थिएटर पुराना है।"
+        bases:
+          "This": "यह"
+          "theatre": "थिएटर"
+          "is": "है"
+          "old": "पुराना"
+  "en-2221":
+    native: "संग्रहालय"
+    notes:
+      "n1": "उच्चारण: म्यूज़ियम। u ‘यू’ जैसा, और se ‘ज़’: म्यूज़ियम। चीज़ों को रखने और दिखाने की जगह।"
+    examples:
+      "The museum is open.":
+        native: "म्यूज़ियम खुला है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "museum": "संग्रहालय"
+          "is": "है"
+          "open": "खुला"
+      "Visit the museum.":
+        native: "म्यूज़ियम देखने जाओ।"
+        bases:
+          "Visit": "घूमने जाना"
+          "the": "वह (ख़ास चीज़)"
+          "museum": "संग्रहालय"
+  "en-2222":
+    native: "हवाई अड्डा"
+    notes:
+      "n1": "उच्चारण: एयरपोर्ट। air ‘एअर’ और port ‘पोर्ट’: एयरपोर्ट। port का मतलब बंदरगाह भी है।"
+    examples:
+      "The airport is far.":
+        native: "हवाई अड्डा दूर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "airport": "हवाई अड्डा"
+          "is": "है"
+          "far": "दूर"
+      "I go to the airport.":
+        native: "मैं हवाई अड्डे जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "go": "जाना"
+          "to": "की ओर"
+          "the": "वह (ख़ास चीज़)"
+          "airport": "हवाई अड्डा"
+  "en-2223":
+    native: "मॉल"
+    notes:
+      "n1": "उच्चारण: मॉल। a लंबा ‘ऑ’ है, और ll ‘ल’: मॉल। बड़ी दुकानों की इमारत।"
+    examples:
+      "I go to the mall.":
+        native: "मैं मॉल जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "go": "जाना"
+          "to": "की ओर"
+          "the": "वह (ख़ास चीज़)"
+          "mall": "मॉल"
+      "The mall is big.":
+        native: "मॉल बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "mall": "मॉल"
+          "is": "है"
+          "big": "बड़ा"
+  "en-2224":
+    native: "दवा की दुकान"
+    notes:
+      "n1": "उच्चारण: फ़ार्मसी। ph ‘फ़’ है, और c ‘स’: फ़ार्मसी। दवा बेचने की दुकान।"
+    examples:
+      "The pharmacy is near.":
+        native: "दवा की दुकान पास है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "pharmacy": "दवा की दुकान"
+          "is": "है"
+          "near": "पास"
+      "Buy medicine at the pharmacy.":
+        native: "दवा की दुकान से दवा ख़रीदिए।"
+        bases:
+          "Buy": "ख़रीदना"
+          "medicine": "दवा"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "pharmacy": "दवा की दुकान"
+  "en-2225":
+    native: "कारख़ाना"
+    notes:
+      "n1": "उच्चारण: फ़ैक्टरी। a छोटा ‘ऐ’, और अंत का -y ‘ई’: फ़ैक्टरी। कारख़ाना, जहाँ चीज़ें बनती हैं।"
+    examples:
+      "The factory is big.":
+        native: "कारख़ाना बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "factory": "कारख़ाना"
+          "is": "है"
+          "big": "बड़ा"
+      "My father works at a factory.":
+        native: "मेरे पिता कारख़ाने में काम करते हैं।"
+        bases:
+          "My": "मेरा"
+          "father": "पिता"
+          "works": "काम करता है"
+          "at": "पर"
+          "a": "एक (कोई)"
+          "factory": "कारख़ाना"
+  "en-2226":
+    native: "फ़ार्म"
+    alt_native: ["खेत"]
+    notes:
+      "n1": "उच्चारण: फ़ार्म। ar ‘आ’ लंबा और m ‘म’: फ़ार्म। खेत या खेती की जगह।"
+    examples:
+      "Our farm is green.":
+        native: "हमारा खेत हरा है।"
+        bases:
+          "Our": "हमारा"
+          "farm": "फ़ार्म"
+          "is": "है"
+          "green": "हरा"
+      "The farm is big.":
+        native: "खेत बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "farm": "फ़ार्म"
+          "is": "है"
+          "big": "बड़ा"
+  "en-2227":
+    native: "मैदान"
+    alt_native: ["खेत"]
+    notes:
+      "n1": "उच्चारण: फ़ील्ड। ie ‘ई’ लंबा, और ld ‘ल्ड’: फ़ील्ड। खेत या खेल का मैदान।"
+    examples:
+      "The field is green.":
+        native: "खेत हरा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "field": "मैदान"
+          "is": "है"
+          "green": "हरा"
+      "Play in the field.":
+        native: "मैदान में खेलो।"
+        bases:
+          "Play": "खेलना"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "field": "मैदान"
+  "en-2228":
+    native: "नदी"
+    notes:
+      "n1": "उच्चारण: रिवर। v को ऊपर के दाँत और निचले होंठ से बोलते हैं: रिवर। नदी के लिए।"
+    examples:
+      "The river is long.":
+        native: "नदी लंबी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "river": "नदी"
+          "is": "है"
+          "long": "लंबा"
+      "I swim in the river.":
+        native: "मैं नदी में तैरता हूँ।"
+        bases:
+          "I": "मैं"
+          "swim": "तैरना"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "river": "नदी"
+  "en-2229":
+    native: "समुद्र"
+    notes:
+      "n1": "उच्चारण: सी। ea लंबा ‘ई’: सी। अंग्रेज़ी अक्षर C भी इसी तरह बोला जाता है।"
+    examples:
+      "The sea is blue.":
+        native: "समुद्र नीला है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "sea": "समुद्र"
+          "is": "है"
+          "blue": "नीला"
+      "I like the sea.":
+        native: "मुझे समुद्र पसंद है।"
+        bases:
+          "I": "मैं"
+          "like": "पसंद करना"
+          "the": "वह (ख़ास चीज़)"
+          "sea": "समुद्र"
+  "en-2230":
+    native: "झील"
+    notes:
+      "n1": "उच्चारण: लेक। a लंबा ‘ए’ (ei) है, और अंत का e चुप रहता है: लेक। झील के लिए।"
+    examples:
+      "The lake is cold.":
+        native: "झील ठंडी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "lake": "झील"
+          "is": "है"
+          "cold": "ठंडा"
+      "We swim in the lake.":
+        native: "हम झील में तैरते हैं।"
+        bases:
+          "We": "हम"
+          "swim": "तैरना"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "lake": "झील"
+  "en-2231":
+    native: "पहाड़ी"
+    notes:
+      "n1": "उच्चारण: हिल। i छोटा ‘इ’, और ll ‘ल’: हिल। mountain से छोटा।"
+    examples:
+      "This hill is high.":
+        native: "यह पहाड़ी ऊँची है।"
+        bases:
+          "This": "यह"
+          "hill": "पहाड़ी"
+          "is": "है"
+          "high": "ऊँचा"
+      "I walk up the hill.":
+        native: "मैं पहाड़ी पर चढ़ता हूँ।"
+        bases:
+          "I": "मैं"
+          "walk": "चलना"
+          "up": "ऊपर"
+          "the": "वह (ख़ास चीज़)"
+          "hill": "पहाड़ी"
+  "en-2232":
+    native: "पहाड़"
+    notes:
+      "n1": "उच्चारण: माउंटिन। ou ‘आउ’ है, और अंत का -tain ‘टिन’: माउंटिन। बड़ा पहाड़।"
+    examples:
+      "The mountain is very high.":
+        native: "पहाड़ बहुत ऊँचा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "mountain": "पहाड़"
+          "is": "है"
+          "very": "बहुत"
+          "high": "ऊँचा"
+      "I see a mountain.":
+        native: "मैं एक पहाड़ देखता हूँ।"
+        bases:
+          "I": "मैं"
+          "see": "देखना"
+          "a": "एक (कोई)"
+          "mountain": "पहाड़"
+  "en-2233":
+    native: "जंगल"
+    notes:
+      "n1": "उच्चारण: फ़ॉरिस्ट। or ‘ऑ’ छोटा, i ‘इ’, और st ‘स्ट’: फ़ॉरिस्ट। जंगल के लिए।"
+    examples:
+      "The forest is green.":
+        native: "जंगल हरा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "forest": "जंगल"
+          "is": "है"
+          "green": "हरा"
+      "I walk in the forest.":
+        native: "मैं जंगल में घूमता हूँ।"
+        bases:
+          "I": "मैं"
+          "walk": "चलना"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "forest": "जंगल"
+  "en-2234":
+    native: "समुद्र तट"
+    notes:
+      "n1": "उच्चारण: बीच। ea लंबा ‘ई’, और ch ‘च’: बीच। समुद्र का किनारा।"
+    examples:
+      "The beach is clean.":
+        native: "समुद्र तट साफ़ है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "beach": "समुद्र तट"
+          "is": "है"
+          "clean": "साफ़"
+      "We play at the beach.":
+        native: "हम समुद्र तट पर खेलते हैं।"
+        bases:
+          "We": "हम"
+          "play": "खेलना"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "beach": "समुद्र तट"
+  "en-2235":
+    native: "द्वीप"
+    notes:
+      "n1": "उच्चारण: आइलैंड। s चुप रहता है: आइलैंड। ‘आइस-लैंड’ नहीं।"
+    examples:
+      "This island is small.":
+        native: "यह द्वीप छोटा है।"
+        bases:
+          "This": "यह"
+          "island": "द्वीप"
+          "is": "है"
+          "small": "छोटा"
+      "I visit an island.":
+        native: "मैं एक द्वीप घूमने जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "visit": "घूमने जाना"
+          "an": "एक (कोई)"
+          "island": "द्वीप"
+  "en-2236":
+    native: "पुल"
+    notes:
+      "n1": "उच्चारण: ब्रिज। -dge में ‘ज’ जैसा: ब्रिज। पुल के लिए।"
+    examples:
+      "The bridge is long.":
+        native: "पुल लंबा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "bridge": "पुल"
+          "is": "है"
+          "long": "लंबा"
+      "Walk on the bridge.":
+        native: "पुल पर चलो।"
+        bases:
+          "Walk": "चलना"
+          "on": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "bridge": "पुल"
+  "en-2237":
+    native: "इमारत"
+    notes:
+      "n1": "उच्चारण: बिल्डिंग। ui ‘इ’ जैसा, और ng नाक से ‘ङ’: बिल्डिंग। इमारत के लिए।"
+    examples:
+      "This building is big.":
+        native: "यह इमारत बड़ी है।"
+        bases:
+          "This": "यह"
+          "building": "इमारत"
+          "is": "है"
+          "big": "बड़ा"
+      "The building is old.":
+        native: "इमारत पुरानी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "building": "इमारत"
+          "is": "है"
+          "old": "पुराना"
+  "en-2238":
+    native: "खेल का मैदान"
+    notes:
+      "n1": "उच्चारण: प्लेग्राउंड। ay ‘ए’ लंबा, और ou ‘आउ’: प्लेग्राउंड। बच्चों के खेलने की जगह।"
+    examples:
+      "Children play in the playground.":
+        native: "बच्चे खेल के मैदान में खेलते हैं।"
+        bases:
+          "Children": "बच्चे"
+          "play": "खेलना"
+          "in": "में"
+          "the": "वह (ख़ास चीज़)"
+          "playground": "खेल का मैदान"
+      "The playground is big.":
+        native: "खेल का मैदान बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "playground": "खेल का मैदान"
+          "is": "है"
+          "big": "बड़ा"
+  "en-2239":
+    native: "चिड़ियाघर"
+    notes:
+      "n1": "उच्चारण: ज़ू। oo लंबा ‘ऊ’, और z ‘ज़’: ज़ू। जानवरों को रखने की जगह।"
+    examples:
+      "We visit the zoo.":
+        native: "हम चिड़ियाघर जाते हैं।"
+        bases:
+          "We": "हम"
+          "visit": "घूमने जाना"
+          "the": "वह (ख़ास चीज़)"
+          "zoo": "चिड़ियाघर"
+      "The zoo is far.":
+        native: "चिड़ियाघर दूर है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "zoo": "चिड़ियाघर"
+          "is": "है"
+          "far": "दूर"
+  "en-2240":
+    native: "अदालत"
+    notes:
+      "n1": "उच्चारण: कोर्ट। ou ‘ओ’ लंबा, और t ‘ट’: कोर्ट। अदालत; खेल का कोर्ट भी court है।"
+    examples:
+      "The court is big.":
+        native: "अदालत बड़ी है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "court": "अदालत"
+          "is": "है"
+          "big": "बड़ा"
+      "I go to court.":
+        native: "मैं अदालत जाता हूँ।"
+        bases:
+          "I": "मैं"
+          "go": "जाना"
+          "to": "की ओर"
+          "court": "अदालत"
+  "en-2241":
+    native: "स्टेडियम"
+    notes:
+      "n1": "उच्चारण: स्टेडियम। d ‘ड’, और अंत का -ium ‘इयम’: स्टेडियम। खेल का बड़ा मैदान।"
+    examples:
+      "The stadium is big.":
+        native: "स्टेडियम बड़ा है।"
+        bases:
+          "The": "वह (ख़ास चीज़)"
+          "stadium": "स्टेडियम"
+          "is": "है"
+          "big": "बड़ा"
+      "We play cricket at the stadium.":
+        native: "हम स्टेडियम में क्रिकेट खेलते हैं।"
+        bases:
+          "We": "हम"
+          "play": "खेलना"
+          "cricket": "क्रिकेट"
+          "at": "पर"
+          "the": "वह (ख़ास चीज़)"
+          "stadium": "स्टेडियम"
+  "en-2242":
+    native: "छात्रावास"
+    notes:
+      "n1": "उच्चारण: हॉस्टल। h ‘ह’, और o छोटा ‘ऑ’: हॉस्टल। छात्रों के रहने की जगह।"
+    examples:
+      "I live in a hostel.":
+        native: "मैं छात्रावास में रहता हूँ।"
+        bases:
+          "I": "मैं"
+          "live": "रहना"
+          "in": "में"
+          "a": "एक (कोई)"
+          "hostel": "छात्रावास"
+      "This hostel is clean.":
+        native: "यह छात्रावास साफ़ है।"
+        bases:
+          "This": "यह"
+          "hostel": "छात्रावास"
+          "is": "है"
+          "clean": "साफ़"
