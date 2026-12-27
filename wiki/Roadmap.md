@@ -6,6 +6,7 @@ Generated from the GitHub releases, milestones and issues, and from the plans. D
 
 ## Released
 
+- **v0.18.0**
 - **v0.17.0**
 - **v0.16.0**
 - **v0.15.6**
@@ -342,6 +343,7 @@ A plan with no tracking issue is flagged.
 - [decks in a branch of their own](https://github.com/aaronified/fluenough/wiki/Plan-Decks-Branch), **no tracking issue**
 - [decks-live moves to a separate public repository](https://github.com/aaronified/fluenough/wiki/Plan-Decks-Repo-Split), **no tracking issue**
 - [the Dictionary](https://github.com/aaronified/fluenough/wiki/Plan-Dictionary), **no tracking issue**
+- [the English course, taught from Hindi and Bengali](https://github.com/aaronified/fluenough/wiki/Plan-English-Course) (Written already, as the model: `en-script-letters`, `en-script-capitals`, the), **no tracking issue**
 - [explain the mistake on a wrong grammar answer](https://github.com/aaronified/fluenough/wiki/Plan-Explain-Mistakes) (Written 2026-10-05), tracks #225
 - [a recent fit for FSRS, with the window chosen from the learner's own reviews](https://github.com/aaronified/fluenough/wiki/Plan-Fsrs-Recent-Fit), **no tracking issue**
 - [handwriting the script, stroke by stroke](https://github.com/aaronified/fluenough/wiki/Plan-Handwriting) (Written 2026-10-05), tracks #226
